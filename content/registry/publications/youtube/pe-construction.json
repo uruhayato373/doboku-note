@@ -1667,7 +1667,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joken-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-theme-junbi/youtube.json#shorts/point-joken-2",
       "relatedTo": "pe-construction/pe-hissu1-theme-junbi/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1693,7 +1693,8 @@
       },
       "times": {
         "rendered": "2026-11-27T12:51:52.675Z",
-        "uploaded": "2026-11-28T12:51:53.517Z"
+        "uploaded": "2026-11-28T12:51:53.517Z",
+        "scheduled": "2026-11-28T13:02:41.390Z"
       },
       "delivery": {
         "inputSha256": "e4948e52a07d20f01b3d8df5fbb1e1c32122ab63a42d653bc7ba7503fe429abc",
@@ -1710,7 +1711,10 @@
           "https://i9.ytimg.com/vi/8JURmR3aDSY/maxresdefault.jpg?sqp=CPibq9gG&rs=AOn4CLBkdici2hcf9NvroM554MxhxqAo6g",
           "https://i9.ytimg.com/vi/8JURmR3aDSY/sardefault.jpg?sqp=CPibq9gG&rs=AOn4CLDggxS6PyEt2orvo5NKlCGSwe3I6A"
         ],
-        "thumbnailAcceptedAt": "2026-11-28T12:51:57.299Z"
+        "thumbnailAcceptedAt": "2026-11-28T12:51:57.299Z",
+        "scheduleRequestedAt": "2026-11-28T13:02:37.644Z",
+        "scheduleAt": "2026-11-29T08:30:00Z",
+        "scheduledVerifiedAt": "2026-11-28T13:02:41.390Z"
       },
       "platform": {
         "id": "8JURmR3aDSY",
