@@ -732,7 +732,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kokufuku-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.json#shorts/point-kokufuku-2",
       "relatedTo": "pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.longform",
       "idException": "imported-before-cutover",
@@ -758,7 +758,8 @@
       },
       "times": {
         "rendered": "2026-11-27T12:55:43.582Z",
-        "uploaded": "2026-11-28T12:53:54.684Z"
+        "uploaded": "2026-11-28T12:53:54.684Z",
+        "scheduled": "2026-11-28T13:00:00.464Z"
       },
       "delivery": {
         "inputSha256": "da5a6f775aa49df9740f9f67948a5a1f080485dee949414c4b8e432954dcc94a",
@@ -775,7 +776,10 @@
           "https://i9.ytimg.com/vi/oHhm_QBQynA/maxresdefault.jpg?sqp=CPibq9gG&rs=AOn4CLB9kVCv8LQ4vY63e5JyhDbJ3_ZRhA",
           "https://i9.ytimg.com/vi/oHhm_QBQynA/sardefault.jpg?sqp=CPibq9gG&rs=AOn4CLCDZq3xoDz-yYdhvpnh0IWdAgzEsg"
         ],
-        "thumbnailAcceptedAt": "2026-11-28T12:53:58.950Z"
+        "thumbnailAcceptedAt": "2026-11-28T12:53:58.950Z",
+        "scheduleRequestedAt": "2026-11-28T12:59:57.146Z",
+        "scheduleAt": "2026-11-30T08:30:00Z",
+        "scheduledVerifiedAt": "2026-11-28T13:00:00.464Z"
       },
       "platform": {
         "id": "oHhm_QBQynA",
