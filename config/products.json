@@ -9003,7 +9003,7 @@
         "priceJpy": 1650,
         "royalty": 0.7,
         "chapterCount": 16,
-        "status": "draft",
+        "status": "ready",
         "builder": "scripts/build/build-essay-kindle.mjs",
         "buildSpec": "content/kindle/books/j-11/spec.json",
         "epub": "kindle-dist/j-11.epub",
