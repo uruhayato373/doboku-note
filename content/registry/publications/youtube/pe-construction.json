@@ -1732,7 +1732,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-junban-1",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-theme-junbi/youtube.json#shorts/point-junban-1",
       "relatedTo": "pe-construction/pe-hissu1-theme-junbi/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1757,13 +1757,38 @@
         "contentSha256": "9e70a81db5920dda46857432c8024a3fba356bd52aac19c2942d6a6e12fba297"
       },
       "times": {
-        "rendered": "2026-11-27T12:53:48.420Z"
+        "rendered": "2026-11-27T12:53:48.420Z",
+        "uploaded": "2026-11-28T12:52:54.584Z"
       },
       "delivery": {
         "inputSha256": "f05c4128cc3edd8e29a5d775f4d0fcd4d3afb4e8951d57a84efb48f97e8ecd53",
         "marker": "dn-single-3065c127d1ff1eda4a7b250573176602b1976919",
         "uploadRequestedAt": "2026-11-27T12:55:11.217Z",
-        "videoId": "Wja5slWNJK0"
+        "videoId": "Wja5slWNJK0",
+        "processedAt": "2026-11-28T12:52:53.751Z",
+        "thumbnailRequestedAt": "2026-11-28T12:52:54.617Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/default.jpg?sqp=CPibq9gG&rs=AOn4CLCiwR7kiam6Ezt6k5Hcyj3YS8o3Vw",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/mqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLBoJYDHeMhgmJ2P4xA4GmaE5UkItw",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/hqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLC_ttdX18UZ0-dPb3fvS2u-kRY-xg",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/sddefault.jpg?sqp=CPibq9gG&rs=AOn4CLB0P1BGVPI3ysWIcv3JOFnT_Lh49w",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/maxresdefault.jpg?sqp=CPibq9gG&rs=AOn4CLD06CPUT-DlZC__Kj9HT75xPv2ZlA",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/sardefault.jpg?sqp=CPibq9gG&rs=AOn4CLDuYno1z6ySNvME2YPStqAOy3_52Q"
+        ],
+        "thumbnailAcceptedAt": "2026-11-28T12:52:58.403Z"
+      },
+      "platform": {
+        "id": "Wja5slWNJK0",
+        "url": "https://www.youtube.com/watch?v=Wja5slWNJK0",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-theme-junbi/youtube.json#shorts/point-junban-1"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-28T12:52:58.403Z"
       }
     },
     {
