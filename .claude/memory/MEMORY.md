@@ -64,6 +64,7 @@
 - [/docs/URLフラットslug](feedback_sns_docs_url_flat_slug.md) — 接頭辞必須・pre-commit検証
 - [SSOT手書き禁止](feedback_ssot_no_hand_copies_self_verify.md) — 原文照合・仕様は実測
 - [SVG/画像生成の罠](feedback_svg_arrow_marker.md) — 矢印向き・再目視・auto-fit
+- [Codex画像の前検査](feedback_codex_cover_pregen_gate.md) — 文字を台帳と照合してから頼む・5:8外は即捨て
 - [YouTube表紙は先生POP](feedback_youtube_cover_teacher_pop.md) — 図解だけの表紙禁止・台帳一致と意匠を分けて報告
 - [動画は音声前に画面確認](feedback_video_visual_check_before_audio.md) — 全場面シートで表紙・本文、10秒シートで遷移
 - [報告前の実体確認](feedback_verify_your_excuses.md) — 理由検証・生成元・副産物・棚卸しは照合と障害履歴・ロックはpidで・macOS専用はCI安全に・8GBで重い検査は1本

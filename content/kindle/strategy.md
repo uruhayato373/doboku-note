@@ -83,13 +83,15 @@
 1 巻の流れ:
 1. spec を作り、台帳に `status: draft` と `plans` つきで行を足す
 2. `kindle-book-composer` が書き下ろしの前付け（はじめに・出題傾向・学習ガイド）と KDP の販売文（`config/kdp-memo.json` の `books[id]`）を書き、`npm run gen-kdp-memo`
-3. 表紙を作る（`npm run kindle-pop-cover`）
+3. 表紙を作る（`npm run kindle-pop-cover`）。生成は Codex の枠を使うので、頼む前に表紙 spec の `pop` を台帳の書名・副題に合わせる（元の本の `pop` を写したら年度・科目・問題数・合本・上下巻を全部書き換える）。食い違いはスクリプトが Codex を呼ぶ前に止める
 4. ビルド → `epubcheck`（エラー・警告 0）→ `npm run check-kindle-format`（入稿前の必須ゲート。可読性・章の改ページ・解答の改ページ・選択肢の連番）→ `kindle-book-qa`（原稿の完全性・構成・EPUB・KDP の規約・商品性の 5 軸）。FAIL は直して再ビルド
 5. Kindle Previewer 3 で目視（目次・改ページ・数式・画像）。GUI なので運営者が行う
 6. 合格したら台帳を `status: ready` にする
 7. 提出と出版は `/kdp-publish`（`kdp-operator`）。出版後は台帳に ASIN と `versionHistory` を記録する（記録先は台帳だけ）
 
 ## 6. つまずきやすい点
+
+- **表紙の作り直しで Codex の枠を無駄にする**（2026-11-29）: 元の本の `pop` を写した年度の巻で「令和 合本」「基礎科目」が残り、縦横比 2:3（1024×1536）の候補は採用の段まで気づかなかった。生成の前に `popCatalogErrors` が台帳の書名と照合して止め、5:8 でない候補は生成の直後に `.rejected.png` にして照合へ回さない
 
 - **選択肢の番号が全部「1.」になる**: 原稿の空行入りリストをパーサーが選択肢ごとの `<ol>` に分けると番号がリセットされる。`check-kindle-format` の R4 が止める（D 系で実発生）
 - **epubcheck は内容の破損を見ない**: 図の取り違え・番号のリセット・サイト専用部品の漏れは `kindle-book-qa` でしか出ない。複数冊の QA を見比べると系統的なバグが出る
