@@ -732,7 +732,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kokufuku-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.json#shorts/point-kokufuku-2",
       "relatedTo": "pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.longform",
       "idException": "imported-before-cutover",
@@ -757,13 +757,38 @@
         "contentSha256": "ef97402136004a78862438356744f259847198c84138ed64ad595c98d376376b"
       },
       "times": {
-        "rendered": "2026-11-27T12:55:43.582Z"
+        "rendered": "2026-11-27T12:55:43.582Z",
+        "uploaded": "2026-11-28T12:53:54.684Z"
       },
       "delivery": {
         "inputSha256": "da5a6f775aa49df9740f9f67948a5a1f080485dee949414c4b8e432954dcc94a",
         "marker": "dn-single-029ae394f784bf80db4049e358261455a84c2d7c",
         "uploadRequestedAt": "2026-11-27T12:57:05.033Z",
-        "videoId": "oHhm_QBQynA"
+        "videoId": "oHhm_QBQynA",
+        "processedAt": "2026-11-28T12:53:53.856Z",
+        "thumbnailRequestedAt": "2026-11-28T12:53:54.712Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/oHhm_QBQynA/default.jpg?sqp=CPibq9gG&rs=AOn4CLDNIkZhk5vxF8Trou89P0IxTKgTQg",
+          "https://i9.ytimg.com/vi/oHhm_QBQynA/mqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLDL240cLVlmkV_pQcxsmGKZq-d2lg",
+          "https://i9.ytimg.com/vi/oHhm_QBQynA/hqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLBLXlBF4TF4qahLOK0PYU7_oxirkg",
+          "https://i9.ytimg.com/vi/oHhm_QBQynA/sddefault.jpg?sqp=CPibq9gG&rs=AOn4CLBW-NomhnuSNKNZo_ueE9DsBS-04w",
+          "https://i9.ytimg.com/vi/oHhm_QBQynA/maxresdefault.jpg?sqp=CPibq9gG&rs=AOn4CLB9kVCv8LQ4vY63e5JyhDbJ3_ZRhA",
+          "https://i9.ytimg.com/vi/oHhm_QBQynA/sardefault.jpg?sqp=CPibq9gG&rs=AOn4CLCDZq3xoDz-yYdhvpnh0IWdAgzEsg"
+        ],
+        "thumbnailAcceptedAt": "2026-11-28T12:53:58.950Z"
+      },
+      "platform": {
+        "id": "oHhm_QBQynA",
+        "url": "https://www.youtube.com/watch?v=oHhm_QBQynA",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.json#shorts/point-kokufuku-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-28T12:53:58.950Z"
       }
     },
     {
