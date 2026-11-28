@@ -63,6 +63,29 @@ export function plansOf(book) {
   return [...(Array.isArray(book?.plans) ? book.plans : [])].sort((a, b) => String(a.date ?? '9999').localeCompare(String(b.date ?? '9999')))
 }
 
+/**
+ * 予定が済んだか（純粋）。済んだ日を記録した `done` か、台帳の状態から決まるもの（出版＝審査中か販売中・販売停止＝販売停止・価格変更＝今の価格）。
+ * 原稿の差し替えとセレクト加入は状態から分からないので、行ったら `npm run product -- plan-done kindle-<id> <action>` で `done` を書く
+ */
+export function planDone(book, plan) {
+  if (plan?.done) return true
+  if (plan?.action === 'publish') return ['in_review', 'live'].includes(book?.status)
+  if (plan?.action === 'unpublish') return book?.status === 'unpublished'
+  if (plan?.action === 'reprice') return plan.price != null && book?.priceJpy === plan.price
+  return false
+}
+
+/**
+ * 予定の状態（純粋）: done（済み）／ overdue（予定日を過ぎて済んでいない）／ due（todayKey から 7 日以内）／ planned
+ */
+export function planState(book, plan, todayKey) {
+  if (planDone(book, plan)) return 'done'
+  if (!plan?.date || !todayKey) return 'planned'
+  if (plan.date < todayKey) return 'overdue'
+  const weekEnd = new Date(Date.parse(`${todayKey}T00:00:00Z`) + 6 * 864e5).toISOString().slice(0, 10)
+  return plan.date <= weekEnd ? 'due' : 'planned'
+}
+
 /** まだ来ていない最初の予定（todayKey 以降）。無ければ過ぎた予定のうち最後のもの（遅れとして見せる）。無ければ null（純粋） */
 export function nextPlanOf(book, todayKey) {
   const plans = plansOf(book).filter((p) => p.date)
@@ -104,7 +127,7 @@ export function retireOrderErrors(books) {
   const errors = []
   for (const b of books ?? []) {
     if (b.status !== 'live') continue
-    for (const plan of plansOf(b).filter((p) => KINDLE_RETIRE_ACTIONS.includes(p.action))) {
+    for (const plan of plansOf(b).filter((p) => KINDLE_RETIRE_ACTIONS.includes(p.action) && !planDone(b, p))) {
       for (const id of b.supersededBy ?? []) {
         const n = byId.get(id)
         if (!n || n.status === 'live') continue
