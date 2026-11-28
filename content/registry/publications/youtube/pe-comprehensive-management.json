@@ -803,7 +803,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shibori-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.json#shorts/point-shibori-1",
       "relatedTo": "pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.longform",
       "idException": "imported-before-cutover",
@@ -829,7 +829,8 @@
       },
       "times": {
         "rendered": "2026-11-27T12:57:21.815Z",
-        "uploaded": "2026-11-28T12:55:05.381Z"
+        "uploaded": "2026-11-28T12:55:05.381Z",
+        "scheduled": "2026-11-28T13:01:21.951Z"
       },
       "delivery": {
         "inputSha256": "8b79397d23caa5402e778eeeb72e193020b86c291f29349abea358503e0e9120",
@@ -846,7 +847,10 @@
           "https://i9.ytimg.com/vi/LGxuBvpMfbU/maxresdefault.jpg?sqp=CKSeq9gG&rs=AOn4CLAah0Fi7FGLQ_2euz68qD90-tHmDA",
           "https://i9.ytimg.com/vi/LGxuBvpMfbU/sardefault.jpg?sqp=CKSeq9gG&rs=AOn4CLB-2fMz3iqU0HDs8DDXa2Li7hI6-w"
         ],
-        "thumbnailAcceptedAt": "2026-11-28T12:55:08.940Z"
+        "thumbnailAcceptedAt": "2026-11-28T12:55:08.940Z",
+        "scheduleRequestedAt": "2026-11-28T13:01:18.198Z",
+        "scheduleAt": "2026-11-30T22:30:00Z",
+        "scheduledVerifiedAt": "2026-11-28T13:01:21.951Z"
       },
       "platform": {
         "id": "LGxuBvpMfbU",
