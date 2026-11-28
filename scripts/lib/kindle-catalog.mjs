@@ -89,6 +89,34 @@ export function supersedeErrors(books) {
   return errors
 }
 
+/** 今の本を売り場から外す予定（原稿の差し替え・販売停止） */
+export const KINDLE_RETIRE_ACTIONS = ['replace-manuscript', 'unpublish']
+
+/**
+ * 廃止の順番の検査（純粋）: 販売中の本を外す予定（KINDLE_RETIRE_ACTIONS）は、置き換える巻（supersededBy）の公開の後でなければならない。
+ * 販売中の本は売れているので、新しい巻を全部出してから外す（2026-11-29 運営者の指示）。
+ * 置き換える巻は live か、公開の予定（publish）がその日より前にあること。
+ * @param {Array} books catalog の配列
+ * @returns {string[]} 問題の一覧
+ */
+export function retireOrderErrors(books) {
+  const byId = new Map((books ?? []).map((b) => [b.id, b]))
+  const errors = []
+  for (const b of books ?? []) {
+    if (b.status !== 'live') continue
+    for (const plan of plansOf(b).filter((p) => KINDLE_RETIRE_ACTIONS.includes(p.action))) {
+      for (const id of b.supersededBy ?? []) {
+        const n = byId.get(id)
+        if (!n || n.status === 'live') continue
+        const pub = plansOf(n).find((p) => p.action === 'publish')?.date
+        if (!pub) errors.push(`${b.id} の ${plan.action}（${plan.date}）: 置き換える ${id} に公開の予定が無い`)
+        else if (pub >= plan.date) errors.push(`${b.id} の ${plan.action}（${plan.date}）: 置き換える ${id} の公開（${pub}）より後にする`)
+      }
+    }
+  }
+  return errors
+}
+
 /**
  * spec.json の sources を、収録記事の一覧（パス・見出し・字数）にする（純粋）。
  * 見出しは frontmatter の title、無ければ最初の # 見出し、無ければファイルのパス。字数は frontmatter を除いた本文の文字数

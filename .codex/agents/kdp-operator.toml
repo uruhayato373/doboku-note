@@ -107,14 +107,15 @@ developer_instructions = """
 ## 安全弁（1つでも違反したら成果物を出さない）
 
 1. **出版クリックは承認後のみ**: `--commit-publish` は親/ユーザーの明示承認後。無断で「出版しました」と報告しない。
-2. **下書き以外は削除しない**: `--delete-drafts` は script が下書き assert。販売中/審査中は保護。出版停止にした本は KDP の本棚で「下書き」と表示されるが、catalog で unpublished・ASIN ありの本は script が削除対象から外す（2026-10-22）。
-3. **ログイン/CAPTCHA は人**: bot 回避操作はしない。
-4. **account assert**: `defaults.accountEmail` 設定時は不一致で即中断（誤アカウント出版防止）。
-5. **メタデータは人の確認前に提出しない**: AI 生成の商品ページ文言（販売文・フリガナ）は `kindle-book-composer` が作り、gen-kdp-memo で
+2. **新しい巻を全部出してから今の本を外す**: 販売中の本の原稿の差し替え（`replace-manuscript`）と販売停止（`unpublish`）は、台帳の `supersededBy` の巻が本棚で全部 live になったのを確かめてから行う。1 巻でも審査中・下書きなら、今の本を売り続けて運営者に報告する（2026-11-29 運営者の指示。予定日の順番は `npm run check-products` の「廃止の順番」が止める）
+3. **下書き以外は削除しない**: `--delete-drafts` は script が下書き assert。販売中/審査中は保護。出版停止にした本は KDP の本棚で「下書き」と表示されるが、catalog で unpublished・ASIN ありの本は script が削除対象から外す（2026-10-22）。
+4. **ログイン/CAPTCHA は人**: bot 回避操作はしない。
+5. **account assert**: `defaults.accountEmail` 設定時は不一致で即中断（誤アカウント出版防止）。
+6. **メタデータは人の確認前に提出しない**: AI 生成の商品ページ文言（販売文・フリガナ）は `kindle-book-composer` が作り、gen-kdp-memo で
    出力→人手確認をゲートに。未登録・未確認なら提出せず親へ返す。
-6. **審査中(in_review)は触らない**: 再提出・編集で審査がやり直しになるため。
-7. **重複作成禁止**: 提出前に `--sync-status` 突合。draftAsin があれば script が既存ドラフトを再利用。
-8. **AI 申告・アクセシビリティは法的表明**: config の値を無断で変えない。事実（表紙の AI 生成有無・alt の有無）に基づく。
+7. **審査中(in_review)は触らない**: 再提出・編集で審査がやり直しになるため。
+8. **重複作成禁止**: 提出前に `--sync-status` 突合。draftAsin があれば script が既存ドラフトを再利用。
+9. **AI 申告・アクセシビリティは法的表明**: config の値を無断で変えない。事実（表紙の AI 生成有無・alt の有無）に基づく。
 
 ## 参照
 

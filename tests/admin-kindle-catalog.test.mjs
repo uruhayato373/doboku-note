@@ -181,7 +181,7 @@ test('joinRoyalties: 同一 bookId が複数行に分かれていても合算し
 
 // ---- 台帳の欄（2026-11-28: 予定・置き換え・収録記事・受取の推移）----
 import {
-  KINDLE_STATUSES, KINDLE_PLAN_ACTIONS, plansOf, nextPlanOf, supersedeErrors, specContents, royaltyHistoryOf,
+  KINDLE_STATUSES, KINDLE_PLAN_ACTIONS, plansOf, nextPlanOf, supersedeErrors, retireOrderErrors, specContents, royaltyHistoryOf,
 } from '../scripts/lib/kindle-catalog.mjs'
 
 test('plansOf は日付の順、nextPlanOf は今日以降の最初の予定・無ければ過ぎた最後の予定', () => {
@@ -200,6 +200,21 @@ test('supersedeErrors: 相手が無い・逆向きの記録が無いものを出
   assert.equal(errs.length, 2)
   assert.ok(errs.some((e) => e.includes('c-04-r99 が正本に無い')))
   assert.ok(errs.some((e) => e.includes('supersedes に c-04 が無い')))
+})
+
+test('retireOrderErrors: 販売中の本は、置き換える巻の公開より後でなければ外さない（新しい巻を全部出してから廃止する）', () => {
+  const books = (retireDate, pub = '2027-03-01') => [
+    { id: 'c-04', status: 'live', supersededBy: ['c-04-r03', 'c-04-r04'], plans: [{ action: 'replace-manuscript', date: retireDate }] },
+    { id: 'c-04-r03', status: 'ready', supersedes: ['c-04'], plans: [{ action: 'publish', date: pub }] },
+    { id: 'c-04-r04', status: 'live', supersedes: ['c-04'] },
+  ]
+  assert.deepEqual(retireOrderErrors(books('2027-03-15')), [])
+  assert.ok(retireOrderErrors(books('2027-03-01'))[0].includes('c-04-r03 の公開（2027-03-01）より後'))
+  assert.ok(retireOrderErrors(books('2027-02-01'))[0].includes('より後'))
+  const noPlan = books('2027-03-15'); noPlan[1].plans = []
+  assert.ok(retireOrderErrors(noPlan)[0].includes('公開の予定が無い'))
+  // 販売停止済みの本・置き換え先が無い本は見ない
+  assert.deepEqual(retireOrderErrors([{ id: 'A-00', status: 'unpublished', supersededBy: ['x'], plans: [{ action: 'unpublish', date: '2020-01-01' }] }]), [])
 })
 
 test('specContents: 見出しは frontmatter の title → # 見出し → パス。字数は frontmatter を除いた空白以外の文字数', () => {
