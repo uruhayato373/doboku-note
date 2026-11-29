@@ -1562,7 +1562,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-wariburi-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1587,13 +1587,38 @@
         "contentSha256": "ca98ee54dfa4f42f936a0a6cad5859f5674441a977276b9a66384dcd42bed1a0"
       },
       "times": {
-        "rendered": "2026-11-29T12:59:21.062Z"
+        "rendered": "2026-11-29T12:59:21.062Z",
+        "uploaded": "2026-11-29T13:07:46.426Z"
       },
       "delivery": {
         "inputSha256": "dec11e5bd3ca81ee562f06a79c459215a0df16d8d7c782d48231f1b0599bbb7c",
         "marker": "dn-single-5ccb4ff588dae86c1a01e2b6346ae3827d1337a3",
         "uploadRequestedAt": "2026-11-29T13:00:37.654Z",
-        "videoId": "6d6cKxJfbYk"
+        "videoId": "6d6cKxJfbYk",
+        "processedAt": "2026-11-29T13:07:45.516Z",
+        "thumbnailRequestedAt": "2026-11-29T13:07:46.475Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/default.jpg?sqp=CPzFsNgG&rs=AOn4CLAsyvddmL6KFnXHljVV6rSljDNxAA",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/mqdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLA1Fu3marctHgCTE7H6bVPC3IBD7w",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/hqdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLC7P6n6MJ_dql9OSaJfelthiT-NRA",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/sddefault.jpg?sqp=CPzFsNgG&rs=AOn4CLAWAORx7MwrU8NYzz35L-64XVgR2A",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/maxresdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLCr2UqJtOGOlT8E_yhJ7s7GsVLWcg",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/sardefault.jpg?sqp=CPzFsNgG&rs=AOn4CLDyD6LMS24jABM6wfP16ukWqpAl-g"
+        ],
+        "thumbnailAcceptedAt": "2026-11-29T13:07:49.750Z"
+      },
+      "platform": {
+        "id": "6d6cKxJfbYk",
+        "url": "https://www.youtube.com/watch?v=6d6cKxJfbYk",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-29T13:07:49.750Z"
       }
     },
     {
