@@ -1556,10 +1556,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-wariburi-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/video",
+        "cover": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/cover",
+        "contact-sheet": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/contact-sheet",
+        "subtitles": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/subtitles"
+      },
+      "publishAt": "2026-12-02T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-29T12:59:20.868Z",
+          "digest": "1a0590aa8daf7805e133155a26156484c7c2d42b975b51648dd012f96719866d"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-29T12:59:20.868Z",
+        "contentSha256": "ca98ee54dfa4f42f936a0a6cad5859f5674441a977276b9a66384dcd42bed1a0"
+      },
+      "times": {
+        "rendered": "2026-11-29T12:59:21.062Z"
+      }
     },
     {
       "id": "pe-construction/pe-hissu1-risk-kakunin/youtube.longform",
