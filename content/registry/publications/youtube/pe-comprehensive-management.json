@@ -159,7 +159,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-rekkyo-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.json#shorts/point-rekkyo-2",
       "relatedTo": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -184,13 +184,38 @@
         "contentSha256": "e171d3a17aa3f749c775ede28eaf8c47253db2a6f87356c22a9c524afa88f783"
       },
       "times": {
-        "rendered": "2026-11-29T12:54:42.062Z"
+        "rendered": "2026-11-29T12:54:42.062Z",
+        "uploaded": "2026-11-29T13:06:34.650Z"
       },
       "delivery": {
         "inputSha256": "75c5b5ce0603ec56521461268a9b55edc6455c6c2bce84bc046cb6737ebc100d",
         "marker": "dn-single-fec24ca32b6f23d95a69f06d236e60dc55f02da4",
         "uploadRequestedAt": "2026-11-29T12:56:15.787Z",
-        "videoId": "9hn6-NVP1N4"
+        "videoId": "9hn6-NVP1N4",
+        "processedAt": "2026-11-29T13:06:33.920Z",
+        "thumbnailRequestedAt": "2026-11-29T13:06:34.690Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/9hn6-NVP1N4/default.jpg?sqp=CPzFsNgG&rs=AOn4CLBJPlYbt6UgB2D6Uc60SQewub3X2Q",
+          "https://i9.ytimg.com/vi/9hn6-NVP1N4/mqdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLBPM5C5Pf3OPJJqAlitPiM5jaZCBA",
+          "https://i9.ytimg.com/vi/9hn6-NVP1N4/hqdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLB5vrs-CRL-yGjomi0RgxjH8P70hA",
+          "https://i9.ytimg.com/vi/9hn6-NVP1N4/sddefault.jpg?sqp=CPzFsNgG&rs=AOn4CLDzh7ghvfyuxZtrdCpejiJbpKBDcw",
+          "https://i9.ytimg.com/vi/9hn6-NVP1N4/maxresdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLALJut_hfc9xuzPxZJSA_kVXjjXEQ",
+          "https://i9.ytimg.com/vi/9hn6-NVP1N4/sardefault.jpg?sqp=CPzFsNgG&rs=AOn4CLBwWir8R1TofrfUJijupBr9H9HrCA"
+        ],
+        "thumbnailAcceptedAt": "2026-11-29T13:06:38.315Z"
+      },
+      "platform": {
+        "id": "9hn6-NVP1N4",
+        "url": "https://www.youtube.com/watch?v=9hn6-NVP1N4",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.json#shorts/point-rekkyo-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-29T13:06:38.315Z"
       }
     },
     {
