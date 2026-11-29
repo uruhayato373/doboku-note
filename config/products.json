@@ -3794,7 +3794,7 @@
         "seriesVolume": 5,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "ready",
+        "status": "in_review",
         "builder": "scripts/build/build-essay-kindle.mjs",
         "buildSpec": "content/kindle/books/c-04-r07/spec.json",
         "epub": "kindle-dist/c-04-r07.epub",
@@ -3810,6 +3810,26 @@
         "supersedes": [
           "c-04",
           "c-I"
+        ],
+        "draftAsin": "A1G1I5RVR4OPCM",
+        "uploaded": {
+          "epub": {
+            "sha256": "de1cacba5eedf0223dad2f88810f561ee93edbc6f6d27d401143dcf2475af552",
+            "at": "2026-11-29T11:10:12+09:00",
+            "via": "new-draft"
+          },
+          "cover": {
+            "sha256": "e3a226803b78253f814f42a4c64073f4db76af7861750a399139fe25e8e341cf",
+            "at": "2026-11-29T11:10:12+09:00",
+            "via": "new-draft"
+          }
+        },
+        "versionHistory": [
+          {
+            "version": "1.0",
+            "date": "2026-11-29",
+            "change": "KDP出版申請（審査中）・draft A1G1I5RVR4OPCM"
+          }
         ]
       },
       "members": [],
@@ -4076,7 +4096,7 @@
         "seriesVolume": 5,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "ready",
+        "status": "in_review",
         "builder": "scripts/build/build-essay-kindle.mjs",
         "buildSpec": "content/kindle/books/c-05-r07/spec.json",
         "epub": "kindle-dist/c-05-r07.epub",
@@ -4092,6 +4112,26 @@
         "supersedes": [
           "c-05",
           "c-I"
+        ],
+        "draftAsin": "A2H9J1JPBTONGW",
+        "uploaded": {
+          "epub": {
+            "sha256": "f9d3fb5f8f7aae009460207a49c6ddfeade187297e4a1269e0fb2084a2c25992",
+            "at": "2026-11-29T11:13:11+09:00",
+            "via": "new-draft"
+          },
+          "cover": {
+            "sha256": "a62092c12cbdb3c4afca21fcf0eeb34ba165b9e6051ea5bbfd90376857981ca2",
+            "at": "2026-11-29T11:13:11+09:00",
+            "via": "new-draft"
+          }
+        },
+        "versionHistory": [
+          {
+            "version": "1.0",
+            "date": "2026-11-29",
+            "change": "KDP出版申請（審査中）・draft A2H9J1JPBTONGW"
+          }
         ]
       },
       "members": [],
