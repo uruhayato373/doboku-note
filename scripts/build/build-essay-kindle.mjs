@@ -27,6 +27,7 @@ import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { markAnswerBreak } from '../lib/kindle-answer-break.mjs'
+import { appealPageMd, takeAppeal } from '../lib/kindle-appeal.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -197,11 +198,16 @@ function main() {
 
   // 各記事 = 1章
   let chap = 0
+  const appeal = []
+  // サンプル（先頭の約 1 割）に入るよう、はじめにより前（扉・出典の次）に置く
+  const appealAt = pages.findIndex((p) => p.id === 'p-credit') + 1
   for (const srcRel of spec.sources) {
     const srcPath = resolve(REPO, srcRel)
     const { fm, body } = splitFrontmatter(readFileSync(srcPath, 'utf8'))
-    const cleaned = (spec.replaceText || []).reduce((t, [from, to]) => t.split(from).join(to),
+    const replaced = (spec.replaceText || []).reduce((t, [from, to]) => t.split(from).join(to),
       stripLinks(stripNoteCta(stripLines(stripNoteSections(body, dropRes)))))
+    // 章の冒頭の「こんな人」「わかること」は本の冒頭へ移す（Amazon のサンプルで見えるように）
+    const { md: cleaned, forWhom, learn } = takeAppeal(replaced)
     chap++
     const id = `chap-${String(chap).padStart(2, '0')}`
     // 章ラベル: fm.theme / fm.coverTitle（旧 C/F 系）→ spec.chapterLabel === 'headline' のときだけ V4 カバーの
@@ -209,11 +215,14 @@ function main() {
     // i/j 系（1級・2級土木）は coverTitle が YAML 配列で文字列のまま章ラベルに漏れるため、H1 の末尾を使う。
     const h1Tail = spec.chapterLabel === 'h1-tail' ? ((body.match(/^# (.+)$/m) || [])[1] || '').split('｜').pop().trim() : ''
     const label = h1Tail || fm.theme || fm.coverTitle || (spec.chapterLabel === 'headline' ? fm.headline : null) || basename(resolve(srcPath, '..'))
+    appeal.push({ label, forWhom, learn })
     pages.push({
       id, href: `${id}.xhtml`, label,
       content: xhtmlDoc(label, `<div class="essay">${markAnswerBreak(mdToXhtml(cleaned))}</div>`),
     })
   }
+  const appealMd = appealPageMd(appeal)
+  if (appealMd) pages.splice(appealAt, 0, { id: 'p-guide', href: 'p-guide.xhtml', label: 'この本でわかること', content: xhtmlDoc('この本でわかること', `<div class="front">${mdToXhtml(appealMd)}</div>`) })
   pages.push(reviewRequestPage())
 
   const resources = []
