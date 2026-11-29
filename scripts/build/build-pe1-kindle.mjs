@@ -29,6 +29,10 @@ import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { stripTags } from '../lib/strip-markup.mjs';
 import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
+import { fitFigures } from '../lib/kindle-figure.mjs'
+
+/** 図の src → 高さ/幅（画像を取り込むときに記録する） */
+const figureRatios = new Map()
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -216,6 +220,8 @@ async function preprocess(body, articleDir, images, imageSrc) {
     const { default: sharp } = await import('sharp')
     const buf = await sharp(t.local).flatten({ background: '#ffffff' }).jpeg({ quality: 88 }).toBuffer()
     images.set(t.href, buf)
+    const meta = await sharp(buf).metadata()
+    figureRatios.set(t.href, meta.height / meta.width)
     imageSrc.set(t.href, t.local)
   }
 
@@ -342,6 +348,7 @@ async function main() {
   mkdirSync(outDir, { recursive: true })
 
   const images = new Map() // href -> Buffer(JPEG)
+  figureRatios.clear()
   const imageSrc = new Map() // href -> local path（衝突検知用）
   const pages = []
 
@@ -405,6 +412,8 @@ async function main() {
     })
   }
   pages.push(reviewRequestPage())
+  // 図の大きさと位置（見出しだけ・図だけのページを減らす）
+  for (const page of pages) page.content = fitFigures(page.content, figureRatios)
 
   const resources = [...images.entries()].map(([href, data], i) => ({
     id: `img-${String(i + 1).padStart(3, '0')}`,

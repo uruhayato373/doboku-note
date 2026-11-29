@@ -26,3 +26,10 @@ test('記述式の章: 想定工事・模範解答と章内の h1。ans-break �
   assert.equal(count(out), 3)
   assert.equal(markSectionBreaks(out, 'essay'), out)
 })
+
+test('群の見出しは次の問題と一緒に改ページする。二度掛けても同じ', () => {
+  const html = '<h1>基礎（30問）</h1><h2>Ⅰ-3-5</h2><p>問</p><h2>Ⅰ-3-6</h2><p>問</p><p>4群 材料に関するもの</p>\n<h2>Ⅰ-4-1</h2>'
+  const out = markSectionBreaks(html, 'questions')
+  assert.ok(out.includes('<p class="sec-break">4群 材料に関するもの</p>\n<h2>Ⅰ-4-1</h2>'))
+  assert.equal(markSectionBreaks(out, 'questions'), out)
+})
