@@ -17,7 +17,7 @@
 // 検査する不変条件:
 //   R1 可読性     : style.css の body に font-family と line-height >= 1.5
 //   R2 章の分離   : 各章が改ページ境界で始まる（章が別 spine ファイル or 見出しに break-before:page）
-//   R3 解答の分離 : 択一問題集では解答が改ページ境界で始まる。記述式の章は対象外。
+//   R3 解答の分離 : 択一問題集では解答が改ページ境界で始まる。記述式は問題の見出しのある章で、答案側の最初の h2 が改ページ（h2.ans-break）で始まる。
 //
 // 使い方:
 //   node scripts/checks/check-kindle-format.mjs                       # scripts/kindle-dist/*.epub を全検査（手元に無ければ npm run asset-hydrate -- --group kindle-dist）
@@ -29,6 +29,7 @@ import { execFileSync } from 'node:child_process'
 import { readdirSync, existsSync } from 'node:fs'
 import { join, basename } from 'node:path'
 import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs'
+import { answerBreakMissing } from '../lib/kindle-answer-break.mjs'
 
 const MIN_LINE_HEIGHT = 1.5
 
@@ -99,8 +100,12 @@ function checkEpub(epub) {
   const essayChapters = questionFiles.length === 0 && chapterFiles.length > 0 && chapterFiles.every((e) =>
     /class="essay"/.test(readEntry(epub, e)))
   if (essayChapters) {
-    answerSeparated = true
-    mode = '記述式（章単位の模範答案。R3 対象外）'
+    // 問題の見出しがある章は、答案側の最初の見出しを改ページで始める（2026-11-29 運営者の指摘）
+    const missing = chapterFiles.map((e) => [e, answerBreakMissing(readEntry(epub, e))]).filter(([, m]) => m)
+    if (missing.length && !/h2\.ans-break\s*\{[^}]*break-before:\s*page/.test(css)) fails.push('R3: style.css に h2.ans-break の改ページが無い')
+    for (const [e, m] of missing) fails.push(`R3: ${basename(e)} ${m}`)
+    answerSeparated = missing.length === 0
+    mode = '記述式（問題のある章は答案側の見出しを改ページで始める）'
   } else if (answerFiles.length > 0) {
     // A 方式: 問題数と解答ファイル数が概ね一致していれば構造的に分離
     answerSeparated = true

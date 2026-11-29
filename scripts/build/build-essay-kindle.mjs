@@ -26,6 +26,7 @@ import { mdToXhtml } from '../lib/kindle-md.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
+import { markAnswerBreak } from '../lib/kindle-answer-break.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -210,7 +211,7 @@ function main() {
     const label = h1Tail || fm.theme || fm.coverTitle || (spec.chapterLabel === 'headline' ? fm.headline : null) || basename(resolve(srcPath, '..'))
     pages.push({
       id, href: `${id}.xhtml`, label,
-      content: xhtmlDoc(label, `<div class="essay">${mdToXhtml(cleaned)}</div>`),
+      content: xhtmlDoc(label, `<div class="essay">${markAnswerBreak(mdToXhtml(cleaned))}</div>`),
     })
   }
   pages.push(reviewRequestPage())
@@ -243,6 +244,7 @@ h1 { font-size: 1.4em; line-height: 1.4; margin: 1em 0 0.8em;
 h1:first-of-type, .front h1, .cover-title h1 { break-before: auto; page-break-before: auto; }
 h2 { font-size: 1.15em; margin: 1.4em 0 0.6em; padding: 0.3em 0.5em;
   background: #eef4f9; border-left: 4px solid #1a4a6e; color: #123a58; }
+h2.ans-break { break-before: page; page-break-before: always; }
 h3 { font-size: 1.05em; margin: 1.2em 0 0.5em; color: #123a58; }
 p { margin: 0 0 0.7em; }
 ul { margin: 0 0 1em; padding-left: 1.2em; }
