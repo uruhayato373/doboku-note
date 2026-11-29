@@ -8,6 +8,13 @@
  */
 export const SECTION_BREAK_CSS = `
 h1.sec-break, h2.sec-break, .front h1.sec-break, .front h2.sec-break { break-before: page; page-break-before: always; }
+/* 1〜2 行だけ次のページへはみ出すのを減らす（2026-11-29 運営者の指摘）。選択肢の一覧・要点の枠は途中で分けず、
+   見出しの直後では分けない。端末と文字の大きさで改ページ位置は変わるので、完全には防げない */
+ol.opts, .exampoint { break-inside: avoid; page-break-inside: avoid; }
+li { break-inside: avoid; page-break-inside: avoid; }
+li:last-child { break-before: avoid; page-break-before: avoid; }
+h1, h2, h3, .ans-head, .ep-head { break-after: avoid; page-break-after: avoid; }
+p, li { orphans: 3; widows: 3; }
 `
 
 const QUESTION = /^(問題|問\s*\d|第\s*\d+\s*問|[ⅠⅡⅢIV]+\s*[-－‐]\s*\d|演習\s*\d)/
