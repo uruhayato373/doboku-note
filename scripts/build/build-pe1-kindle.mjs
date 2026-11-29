@@ -30,6 +30,8 @@ import { stripTags } from '../lib/strip-markup.mjs';
 import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
 import { fitFigures } from '../lib/kindle-figure.mjs'
+import { cleanupMdx, collapseRules } from '../lib/kindle-cleanup.mjs'
+import { splitTex } from '../lib/kindle-math-split.mjs'
 
 /** 図の src → 高さ/幅（画像を取り込むときに記録する） */
 const figureRatios = new Map()
@@ -198,12 +200,16 @@ async function preprocess(body, articleDir, images, imageSrc) {
   const blocks = [...out.matchAll(/\$\$([\s\S]+?)\$\$/g)]
   for (const m of blocks) {
     hasMath = true
-    out = out.replace(m[0], push(`<div class="math">${await mathToMathml(m[1], true)}</div>`))
+    // 長い式は 1 つの MathML だと右端で切れるので、分けた式を並べて折り返せるようにする
+    const parts = splitTex(m[1])
+    const mathml = parts.length === 1 ? await mathToMathml(m[1], true) : (await Promise.all(parts.map((t) => mathToMathml(`\\displaystyle ${t}`, false)))).join(' ')
+    out = out.replace(m[0], () => push(`<div class="math">${mathml}</div>`))
   }
   const inlines = [...out.matchAll(/\$([^$\n]+?)\$/g)]
   for (const m of inlines) {
     hasMath = true
-    out = out.replace(m[0], push(await mathToMathml(m[1], false)))
+    const mathml = (await Promise.all(splitTex(m[1]).map((t) => mathToMathml(t, false)))).join(' ')
+    out = out.replace(m[0], () => push(mathml))
   }
 
   // 画像変換（sharp・重複 href は1回だけ）。href は年度スコープ付きで一意なので、
@@ -244,7 +250,7 @@ async function preprocess(body, articleDir, images, imageSrc) {
 const inlineMd = (s) => xesc(s.replace(/\[([^\]\n]+)\]\([^)\s]+\)/g, '$1')).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 
 function mdToXhtml(text) {
-  const lines = text.split('\n')
+  const lines = cleanupMdx(text).split('\n')
   const html = []
   let para = []
   let ul = []
@@ -279,6 +285,7 @@ function mdToXhtml(text) {
       if (!(next && /^- /.test(next))) flushUl()
     }
     else if (/^\d+$/.test(line.trim())) { flush(); html.push(line.trim()) } // トークン単独行
+    else if (/^#{4,6} /.test(line)) { flush(); html.push(`<h4>${inlineMd(line.replace(/^#+ /, ''))}</h4>`) }
     else if (/^### /.test(line)) { flush(); html.push(`<h3>${inlineMd(line.slice(4))}</h3>`) }
     else if (/^## /.test(line)) { flush(); html.push(`<h2>${inlineMd(line.slice(3))}</h2>`) }
     else if (/^# /.test(line)) { flush(); html.push(`<h1>${inlineMd(line.slice(2))}</h1>`) }
@@ -290,7 +297,7 @@ function mdToXhtml(text) {
     else { flushUl(); flushOl(); flushTable(); para.push(line) }
   }
   flush()
-  return html.join('\n')
+  return collapseRules(html.join('\n'))
 }
 
 function restoreTokens(html, tokens) {

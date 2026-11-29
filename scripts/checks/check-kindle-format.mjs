@@ -17,6 +17,7 @@
 // 検査する不変条件:
 //   R1 可読性     : style.css の body に font-family と line-height >= 1.5
 //   R2 章の分離   : 各章が改ページ境界で始まる（章が別 spine ファイル or 見出しに break-before:page）
+//   R7 共通の見た目: 見出しの帯・分けない指定・縦長の図の幅・原稿の書き方（# / 表 / MDX / コールアウト / note 向けの言い回し）の残り
 //   R6 節の区切り : はじめに・章の大きな節の見出しが改ページで始まる（kindle-section-break）
 //   R5 サンプルの訴求: 扉・出典の次のページ（p-guide / p-front / p-intro の順）に「こんな人」「わかること」がある
 //   R3 解答の分離 : 択一問題集では解答が改ページ境界で始まる。記述式は問題の見出しのある章で、答案側の最初の h2 が改ページ（h2.ans-break）で始まる。
@@ -33,6 +34,7 @@ import { join, basename } from 'node:path'
 import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs'
 import { answerBreakMissing, plainText } from '../lib/kindle-answer-break.mjs'
 import { markSectionBreaks } from '../lib/kindle-section-break.mjs'
+import { figureWidthPercent } from '../lib/kindle-figure.mjs'
 
 const MIN_LINE_HEIGHT = 1.5
 
@@ -48,6 +50,24 @@ function readEntry(epub, name) {
   } catch {
     return ''
   }
+}
+
+function readEntryBuffer(epub, name) {
+  try {
+    return execFileSync('unzip', ['-p', epub, name], { maxBuffer: 64 * 1024 * 1024 })
+  } catch {
+    return null
+  }
+}
+
+/** JPEG の 高さ/幅（読めなければ null） */
+function jpegRatio(buf) {
+  for (let i = 2; buf && i + 9 < buf.length;) {
+    if (buf[i] !== 0xff) { i++; continue }
+    if (buf[i + 1] >= 0xc0 && buf[i + 1] <= 0xc3) return buf.readUInt16BE(i + 5) / buf.readUInt16BE(i + 7)
+    i += 2 + buf.readUInt16BE(i + 2)
+  }
+  return null
 }
 
 function checkEpub(epub) {
@@ -125,6 +145,23 @@ function checkEpub(epub) {
     if (!usesAns) fails.push('R3: .ans に改ページ指定はあるが本文で .ans が使われていない')
   } else {
     fails.push('R3: 解答が改ページ境界で始まっていない（別 *a.xhtml も .ans break-before:page も無い＝ネタバレ懸念）')
+  }
+
+  // --- R7 共通の見た目と、原稿の書き方の残り ----------------------------------
+  if (!/h1 \{ background: #[0-9A-Fa-f]{6}; color: #ffffff;/.test(css)) fails.push('R7: 見出しの色の帯が style.css に無い（kindle-heading-band）')
+  if (!/ol\.opts, \.exampoint \{ break-inside: avoid/.test(css)) fails.push('R7: 選択肢の一覧・要点の枠を分けない指定が style.css に無い（kindle-section-break）')
+  for (const e of xhtmls) {
+    if (/nav\.xhtml$/.test(e)) continue
+    const html = readEntry(epub, e)
+    const text = plainText(html.replace(/<annotation[\s\S]*?<\/annotation>/g, ''))
+    const raw = [[/(^|\n)\s*#{1,6} /, '見出しの記号 #'], [/\|\s*:?-{3,}:?\s*\|/, '表の記号 |---|'], [/\{\/\*|\*\/\}/, 'MDX の注記'], [/&lt;\/?div\b/, 'div のタグ'], [/\[!\w+\]/, 'コールアウトの記号'], [/本記事|この記事|当記事|本マガジン|有料マガジン/, 'note 向けの言い回し']].find(([re]) => re.test(text))
+    if (raw) { fails.push(`R7: ${basename(e)} に${raw[1]}が本文として残っている`); break }
+    // 縦長の図は幅の指定が要る（見出しだけ・図だけのページになる）
+    for (const m of html.matchAll(/<img src="([^"]+\.jpg)"([^>]*?)\/>/g)) {
+      if (/style=/.test(m[2])) continue
+      const ratio = jpegRatio(readEntryBuffer(epub, `${e.slice(0, e.lastIndexOf('/') + 1)}${m[1]}`))
+      if (ratio && figureWidthPercent(ratio)) { fails.push(`R7: ${basename(e)} の縦長の図 ${m[1]} に幅の指定が無い（kindle-figure）`); break }
+    }
   }
 
   // --- R6 大きな節は新しいページから ------------------------------------------
