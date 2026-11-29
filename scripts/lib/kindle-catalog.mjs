@@ -63,6 +63,29 @@ export function plansOf(book) {
   return [...(Array.isArray(book?.plans) ? book.plans : [])].sort((a, b) => String(a.date ?? '9999').localeCompare(String(b.date ?? '9999')))
 }
 
+/**
+ * 予定が済んだか（純粋）。済んだ日を記録した `done` か、台帳の状態から決まるもの（出版＝審査中か販売中・販売停止＝販売停止・価格変更＝今の価格）。
+ * 原稿の差し替えとセレクト加入は状態から分からないので、行ったら `npm run product -- plan-done kindle-<id> <action>` で `done` を書く
+ */
+export function planDone(book, plan) {
+  if (plan?.done) return true
+  if (plan?.action === 'publish') return ['in_review', 'live'].includes(book?.status)
+  if (plan?.action === 'unpublish') return book?.status === 'unpublished'
+  if (plan?.action === 'reprice') return plan.price != null && book?.priceJpy === plan.price
+  return false
+}
+
+/**
+ * 予定の状態（純粋）: done（済み）／ overdue（予定日を過ぎて済んでいない）／ due（todayKey から 7 日以内）／ planned
+ */
+export function planState(book, plan, todayKey) {
+  if (planDone(book, plan)) return 'done'
+  if (!plan?.date || !todayKey) return 'planned'
+  if (plan.date < todayKey) return 'overdue'
+  const weekEnd = new Date(Date.parse(`${todayKey}T00:00:00Z`) + 6 * 864e5).toISOString().slice(0, 10)
+  return plan.date <= weekEnd ? 'due' : 'planned'
+}
+
 /** まだ来ていない最初の予定（todayKey 以降）。無ければ過ぎた予定のうち最後のもの（遅れとして見せる）。無ければ null（純粋） */
 export function nextPlanOf(book, todayKey) {
   const plans = plansOf(book).filter((p) => p.date)
@@ -83,6 +106,34 @@ export function supersedeErrors(books) {
         const o = byId.get(other)
         if (!o) errors.push(`${b.id}.${field}: ${other} が正本に無い`)
         else if (!(o[back] ?? []).includes(b.id)) errors.push(`${b.id}.${field}: ${other} の ${back} に ${b.id} が無い`)
+      }
+    }
+  }
+  return errors
+}
+
+/** 今の本を売り場から外す予定（原稿の差し替え・販売停止） */
+export const KINDLE_RETIRE_ACTIONS = ['replace-manuscript', 'unpublish']
+
+/**
+ * 廃止の順番の検査（純粋）: 販売中の本を外す予定（KINDLE_RETIRE_ACTIONS）は、置き換える巻（supersededBy）の公開の後でなければならない。
+ * 販売中の本は売れているので、新しい巻を全部出してから外す（2026-11-29 運営者の指示）。
+ * 置き換える巻は live か、公開の予定（publish）がその日より前にあること。
+ * @param {Array} books catalog の配列
+ * @returns {string[]} 問題の一覧
+ */
+export function retireOrderErrors(books) {
+  const byId = new Map((books ?? []).map((b) => [b.id, b]))
+  const errors = []
+  for (const b of books ?? []) {
+    if (b.status !== 'live') continue
+    for (const plan of plansOf(b).filter((p) => KINDLE_RETIRE_ACTIONS.includes(p.action) && !planDone(b, p))) {
+      for (const id of b.supersededBy ?? []) {
+        const n = byId.get(id)
+        if (!n || n.status === 'live') continue
+        const pub = plansOf(n).find((p) => p.action === 'publish')?.date
+        if (!pub) errors.push(`${b.id} の ${plan.action}（${plan.date}）: 置き換える ${id} に公開の予定が無い`)
+        else if (pub >= plan.date) errors.push(`${b.id} の ${plan.action}（${plan.date}）: 置き換える ${id} の公開（${pub}）より後にする`)
       }
     }
   }

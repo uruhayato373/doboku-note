@@ -116,7 +116,7 @@ monthly.md は `## 今月の成果目標`（3 つまで）だけ。今月のタ�
    - `.claude/knowledge/reference/todo-standards.md` — タスク記述フォーマット・タグ語彙・残す条件と削除条件の SSOT（backlog カードの書き方に迷ったらここを見る。専用の「todo-writing-guide」は新設しない方針＝本ドキュメントが唯一の真実源）
    - **定常運用の surfacer 群を実走**: `npm run --silent check-note-republish` /
      `node scripts/x/x-queue-surfacer.mjs` / `.claude/state/ig-reconcile/snapshot.json`（鮮度を見る）/
-     `check-*-due` 系。出力から今週の運用作業を選び weekly の「定常運用」節に書く
+     `check-*-due` 系 / `npm run --silent check-kindle-plans -- --week`（Kindle の今週の提出と遅れ。月初は `-- --month YYYY-MM` で月の件数）。出力から今週の運用作業を選び weekly の「定常運用」節に書く
      （backlog ID を介さない。真実源 → todo-standards.md §1-2「backlog の守備範囲」）
 
 2. **直近実績の確認**

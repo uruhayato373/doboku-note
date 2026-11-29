@@ -1310,6 +1310,7 @@ const kindleBook = z
         if (!KINDLE_PLAN_ACTIONS.includes(p?.action)) flag(ctx, ['plans', i, 'action'], `action は ${KINDLE_PLAN_ACTIONS.join(' / ')} のどれか`);
         if (!/^\d{4}-\d{2}-\d{2}$/.test(String(p?.date ?? ''))) flag(ctx, ['plans', i, 'date'], 'date は JST の日付（YYYY-MM-DD）');
         if (p?.price !== undefined && !(Number.isInteger(p.price) && p.price > 0)) flag(ctx, ['plans', i, 'price'], 'price は正の整数（円）');
+        if (p?.done !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(String(p.done))) flag(ctx, ['plans', i, 'done'], 'done は済んだ日（JST の YYYY-MM-DD）');
       });
     }
     for (const k of ['supersedes', 'supersededBy']) {

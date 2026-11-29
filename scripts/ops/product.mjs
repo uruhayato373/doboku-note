@@ -5,6 +5,7 @@
  * 使い方:
  *   npm run product -- list [--qualification <id>] [--tier pack|magazine|single]   # 一覧（id・層・系列・価格・収録数）
  *   npm run product -- show <id>                                                   # 1 商品の正本を表示
+ *   npm run product -- plan-done kindle-<書籍id> <action> [YYYY-MM-DD]                # Kindle の予定（原稿の差し替え・セレクト加入など）を済みにする（check-kindle-plans の遅れから外れる）
  *   npm run product -- set <id> <path> <json値>                                     # 例: set civil-2-x catalog.price '"¥2,480（8工事セット）"'（Kindle は kindle-<書籍id>）
  *   npm run product -- add <JSONファイル>                                            # 新しい商品を足す（1 件のオブジェクトか配列）。既にある id は止まる（書き換えは set）
  *                                                                                  #   Kindle の新しい巻は catalog.status "draft" と catalog.plans（action・date）を持たせて足す
@@ -31,6 +32,7 @@ import { syncIntroStandard, syncCovers, syncListings } from '../lib/product-note
 import { datasetPath } from '../lib/datasets.mjs';
 import { planNote } from '../lib/product-plan.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { todayJst } from '../lib/jst-date.mjs';
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -257,6 +259,17 @@ switch (cmd) {
   case 'show':
     process.stdout.write(canonicalJson(byIdOrDie(argv[1] ?? die('id が要る'))));
     break;
+  case 'plan-done': {
+    // Kindle の予定を済みにする（原稿の差し替え・セレクト加入は台帳の状態から分からないので、行った日を done に書く）
+    const [, id, action, date = todayJst()] = argv;
+    if (!id || !action) die('使い方: plan-done kindle-<書籍id> <action> [YYYY-MM-DD]');
+    const p = byIdOrDie(id);
+    const plan = (p.catalog?.plans ?? []).find((x) => x.action === action && !x.done);
+    if (!plan) die(`${id} に済んでいない ${action} の予定が無い`);
+    plan.done = date;
+    console.log(`[product] ${relative(ROOT, saveProduct(p))}  ${id} の ${action}（予定 ${plan.date}）を ${date} に済みにした`);
+    break;
+  }
   case 'set': {
     const [, id, path, json] = argv;
     if (!id || !path || json === undefined) die('使い方: set <id> <path> <json値>');

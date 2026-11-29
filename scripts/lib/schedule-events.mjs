@@ -46,7 +46,7 @@ import { youtubePublications } from './registry-youtube-view.mjs';
 import { loadVideoState } from './registry-video-state.mjs';
 import { loadXPosts } from './registry-x-store.mjs';
 import { parseTweetBlocks } from './x-tweets-md.mjs';
-import { KINDLE_CATALOG_SOURCE, KINDLE_PLAN_LABELS, loadKindleCatalog, plansOf } from './kindle-catalog.mjs';
+import { KINDLE_CATALOG_SOURCE, KINDLE_PLAN_LABELS, loadKindleCatalog, planDone, plansOf } from './kindle-catalog.mjs';
 import domainsConfig from '../../config/domains.json' with { type: 'json' };
 
 /**
@@ -479,7 +479,7 @@ export function mapKindleCatalog(books, relPath, todayKey) {
       const price = p.price ? ` ¥${p.price.toLocaleString('ja-JP')}` : '';
       events.push({
         id: `kindle-catalog:${b.id}:plan:${i}`, date, time: null, channel: 'kindle', kind: 'publish',
-        status: todayKey && date < todayKey ? 'overdue' : 'planned',
+        status: planDone(b, p) ? 'posted' : todayKey && date < todayKey ? 'overdue' : 'planned',
         label: `Kindle ${KINDLE_PLAN_LABELS[p.action] ?? p.action}${price}: ${b.title}`, detail: p.note ?? null,
         sourceId: 'kindle-catalog', sourcePath: relPath, ref: `${b.id}/plans/${i}`,
       });
