@@ -153,10 +153,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-rekkyo-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.json#shorts/point-rekkyo-2",
       "relatedTo": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.short.point-rekkyo-2/video",
+        "cover": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.short.point-rekkyo-2/cover",
+        "contact-sheet": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.short.point-rekkyo-2/contact-sheet",
+        "subtitles": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.short.point-rekkyo-2/subtitles"
+      },
+      "publishAt": "2026-12-01T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-29T12:54:41.871Z",
+          "digest": "fb4be4cefc679db8b6eb4dc3312233f7b8839674550fe9445dd77a791cf7f2d8"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-29T12:54:41.871Z",
+        "contentSha256": "e171d3a17aa3f749c775ede28eaf8c47253db2a6f87356c22a9c524afa88f783"
+      },
+      "times": {
+        "rendered": "2026-11-29T12:54:42.062Z"
+      }
     },
     {
       "id": "pe-comprehensive-management/cm-fugokaku-tenken/youtube.longform",
