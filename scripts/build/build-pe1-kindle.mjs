@@ -27,6 +27,7 @@ import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { stripTags } from '../lib/strip-markup.mjs';
+import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -111,6 +112,8 @@ async function preprocess(body, articleDir, images, imageSrc) {
   // サイトの別ページへの導線だけの節と段落は Kindle では行き先が無いので除く（サイトの原稿には残す）。
   // 「## 論点の出題傾向」は頻出論点ランキングへの案内の節で、残すと章の問題数（h2 の数）も 1 つ多くなる。
   // 解答速報の案内（令和8年度の自己採点ページへ送る段落）も同じ扱い（2026-11-28 Kindle 再編の QA で検出）
+  // 本文の途中にある MDX の import 行は Kindle では文字として印字される（2026-11-29・2級一次の 5 冊で発生）
+  out = out.replace(/^import [^\n]*from ['"][^'"\n]+['"];?[ \t]*\n?/gm, '')
   out = out.replace(/^## 論点の出題傾向\n[\s\S]*?(?=^## |(?![\s\S]))/m, '')
   out = out.replace(/^[^\n]*解答速報[^\n]*\n?/gm, '')
   // 関連記事の導線（サイトの別ページへのリンク集）。Kindle では行き先が無いので除く（2026-11-28 に g-01 の元記事へ入り、ビルドが止まった）
@@ -419,7 +422,7 @@ async function main() {
           `${spec.examName || DEFAULT_EXAM}「${spec.subtitle}」の過去問を全問解説した演習書。`,
         rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer),
       },
-      css: EPUB_CSS,
+      css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)),
       pages,
       resources,
     },
