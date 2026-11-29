@@ -6,9 +6,9 @@
  *   node scripts/build/measure-kindle-figures.mjs            # 全部測って書く
  *   node scripts/build/measure-kindle-figures.mjs --dry-run  # 書かずに件数だけ
  *
- * 幅を em で書くので、読者が文字の大きさを変えると図も一緒に変わる。大きい方の文字（上から 1 割の高さ）が
- * 本文の 1.3 倍になる幅（サイトの measure-figure-text-size と同じ考え方）。サイトは文字の多い図だけ測るが、
- * Kindle は 2 文字読めれば測る（縦長で文字の少ない図ほど大きくなりすぎるため）。
+ * 幅を em で書くので、読者が文字の大きさを変えると図も一緒に変わる。大きい方の文字（上から 4 分の 1 の高さ）が
+ * 本文と同じ大きさになる幅（サイトの measure-figure-text-size と同じ考え方で、倍率は kindle-figure.mjs）。サイトは文字の多い図だけ測るが、
+ * Kindle は日本語・数字が 2 つ読めれば測る（縦長で文字の少ない図ほど大きくなりすぎるため）。
  * 罠: Mac の手元専用（tesseract・identify）。図を足したり差し替えたりしたら回し直し、本を作り直す。
  *
  * npm run measure-kindle-figures — Kindle の図の中の文字を測り、本文に合わせた表示幅（em）の台帳を書く。取得の失敗が半分を超えたら exit 2
@@ -17,10 +17,9 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { join } from 'node:path'
 import { figureToPng, measureFigureText } from '../lib/figure-text-measure.mjs'
 import { loadKindleCatalog } from '../lib/kindle-catalog.mjs'
-import { kindleFigureEm, KINDLE_FIGURE_WIDTH_PATH } from '../lib/kindle-figure.mjs'
+import { kindleFigureEm, textHeight, KINDLE_FIGURE_WIDTH_PATH } from '../lib/kindle-figure.mjs'
 import { REPO_ROOT } from '../lib/repository-paths.mjs'
 
-const MIN_BOXES = 2
 const dryRun = process.argv.includes('--dry-run')
 
 const sources = new Set()
@@ -43,8 +42,9 @@ try {
   for (const src of [...sources].sort()) {
     const png = await figureToPng(src, dir)
     if (!png) { failed++; continue }
-    const { width, boxes, large } = measureFigureText(png)
-    if (boxes < MIN_BOXES || large <= 0) { tooFew++; continue }
+    const { width, words } = measureFigureText(png)
+    const large = textHeight(words)
+    if (large <= 0) { tooFew++; continue }
     ledger[src] = kindleFigureEm(width, large)
   }
 } finally {

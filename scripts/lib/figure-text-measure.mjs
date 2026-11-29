@@ -28,8 +28,9 @@ export async function figureToPng(src, dir) {
 export function measureFigureText(png) {
   const width = Number(execFileSync('identify', ['-format', '%w', png], { encoding: 'utf8' }))
   const tsv = execFileSync('tesseract', [png, 'stdout', '-l', 'jpn+eng', '--psm', '11', 'tsv'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })
-  const heights = tsv.split('\n').slice(1).map((line) => line.split('\t'))
+  const words = tsv.split('\n').slice(1).map((line) => line.split('\t'))
     .filter((c) => c.length >= 12 && c[11].trim() && Number(c[10]) >= MIN_CONF)
-    .map((c) => Number(c[9])).sort((a, b) => a - b)
-  return { width, boxes: heights.length, large: heights.length ? heights[Math.min(heights.length - 1, Math.floor(heights.length * 0.9))] : 0 }
+    .map((c) => ({ text: c[11].trim(), height: Number(c[9]) }))
+  const heights = words.map((w) => w.height).sort((a, b) => a - b)
+  return { width, words, boxes: heights.length, large: heights.length ? heights[Math.min(heights.length - 1, Math.floor(heights.length * 0.9))] : 0 }
 }
