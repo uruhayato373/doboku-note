@@ -32,6 +32,7 @@ import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { headingBandCss } from '../lib/kindle-heading-band.mjs'
+import { SECTION_BREAK_CSS } from '../lib/kindle-section-break.mjs'
 
 // 電子書籍（Kindle）→ サイトの UTM は契約（config/utm-templates.json の ebook.kindle）。campaign は書籍 ID の小文字、
 // content は置き場所（next＝学習をさらに進めたい方へ・author＝著者プロフィール）。DN-0947
@@ -779,7 +780,7 @@ function renderEpub(model, outDir) {
         description: `${t.examLabel}「${t.label}」の択一過去問（${YEAR_RANGE}）を論点別に再構成した暗記特化教材。`,
         rights: CREDIT_BODY,
       },
-      css: EPUB_CSS + headingBandCss('civil-construction-1'),
+      css: EPUB_CSS + headingBandCss('civil-construction-1') + SECTION_BREAK_CSS,
       pages,
     },
     { outDir, fileName: `${t.key}.epub` },
@@ -882,7 +883,7 @@ function renderGoubonEpub(models, outDir) {
         description: `${GOUBON.examLabel}の択一過去問（${YEAR_RANGE}）を論点別に再構成した暗記特化教材の全科目合本（6科目・全${totalQ}問）。`,
         rights: CREDIT_BODY,
       },
-      css: EPUB_CSS + headingBandCss('civil-construction-1'),
+      css: EPUB_CSS + headingBandCss('civil-construction-1') + SECTION_BREAK_CSS,
       pages,
     },
     { outDir, fileName: 'goubon.epub' },
