@@ -88,7 +88,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kanrikadai-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.json#shorts/point-kanrikadai-1",
       "relatedTo": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -114,7 +114,8 @@
       },
       "times": {
         "rendered": "2026-11-29T12:51:25.438Z",
-        "uploaded": "2026-11-29T12:54:20.698Z"
+        "uploaded": "2026-11-29T12:54:20.698Z",
+        "scheduled": "2026-11-29T13:04:14.897Z"
       },
       "delivery": {
         "inputSha256": "08f3bde2ce1d54be140a0ca9e55dc60f194ad8258c46849c5e68e689b6df787d",
@@ -131,7 +132,10 @@
           "https://i9.ytimg.com/vi/gja2i8d6wmw/maxresdefault.jpg?sqp=CPi-sNgG&rs=AOn4CLDoKeKryddMavaEOW2SOtNLwuZLUw",
           "https://i9.ytimg.com/vi/gja2i8d6wmw/sardefault.jpg?sqp=CPi-sNgG&rs=AOn4CLAc4Zi79vl7k-faifNIykhAKOxZ3A"
         ],
-        "thumbnailAcceptedAt": "2026-11-29T12:54:26.529Z"
+        "thumbnailAcceptedAt": "2026-11-29T12:54:26.529Z",
+        "scheduleRequestedAt": "2026-11-29T13:04:10.620Z",
+        "scheduleAt": "2026-12-01T08:30:00Z",
+        "scheduledVerifiedAt": "2026-11-29T13:04:14.897Z"
       },
       "platform": {
         "id": "gja2i8d6wmw",
