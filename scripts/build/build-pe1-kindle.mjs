@@ -28,6 +28,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { stripTags } from '../lib/strip-markup.mjs';
 import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
+import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -370,7 +371,7 @@ async function main() {
       const pre = await preprocess(body, null, images, imageSrc)
       pages.push({
         id: 'p-front', href: 'p-front.xhtml', label: 'はじめに・出題傾向と学習ガイド',
-        content: xhtmlDoc('はじめに', `<div class="front">${restoreTokens(mdToXhtml(pre.text), pre.tokens)}</div>`),
+        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(restoreTokens(mdToXhtml(pre.text), pre.tokens), 'front')}</div>`),
       })
     } else {
       console.warn(`WARN: 書き下ろし前付けが未作成: ${spec.frontMatter}（出版前に kindle-book-composer で作成すること）`)
@@ -399,7 +400,7 @@ async function main() {
       id: `chap-${String(i + 1).padStart(2, '0')}`,
       href: `chap-${String(i + 1).padStart(2, '0')}.xhtml`,
       label: `${label}（${qCount}問）`,
-      content: xhtmlDoc(label, inner),
+      content: xhtmlDoc(label, markSectionBreaks(inner, 'questions')),
       properties: pre.hasMath ? 'mathml' : undefined,
     })
   }
@@ -422,7 +423,7 @@ async function main() {
           `${spec.examName || DEFAULT_EXAM}「${spec.subtitle}」の過去問を全問解説した演習書。`,
         rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer),
       },
-      css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)),
+      css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)) + SECTION_BREAK_CSS,
       pages,
       resources,
     },
