@@ -40,11 +40,14 @@ export function takeAppeal(md) {
 /**
  * 本の冒頭に置く「この本でわかること」の Markdown（純粋）。どの章にも項目が無ければ null。
  * @param {{ label: string, forWhom: string[], learn: string[] }[]} chapters
+ * @param {string[]} [bookForWhom] 本全体の対象読者（spec.forWhom）
  */
-export function appealPageMd(chapters) {
+export function appealPageMd(chapters, bookForWhom = []) {
   const withItems = chapters.filter((c) => c.forWhom.length || c.learn.length)
   if (!withItems.length) return null
   const parts = ['# この本でわかること', '', '各章の対象と内容です。気になる章から読めます。', '']
+  // 章に「こんな人」の無い原稿の本は、spec の forWhom を本全体の対象として先頭に出す
+  if (bookForWhom.length) parts.push('**こんな人に**', '', ...bookForWhom.map((t) => `- ${t}`), '')
   chapters.forEach((c, i) => {
     if (!c.forWhom.length && !c.learn.length) return
     parts.push(`## 第${i + 1}章　${c.label}`, '')

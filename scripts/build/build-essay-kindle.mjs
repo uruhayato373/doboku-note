@@ -221,7 +221,7 @@ function main() {
       content: xhtmlDoc(label, `<div class="essay">${markAnswerBreak(mdToXhtml(cleaned))}</div>`),
     })
   }
-  const appealMd = appealPageMd(appeal)
+  const appealMd = appealPageMd(appeal, spec.forWhom)
   if (appealMd) pages.splice(appealAt, 0, { id: 'p-guide', href: 'p-guide.xhtml', label: 'この本でわかること', content: xhtmlDoc('この本でわかること', `<div class="front">${mdToXhtml(appealMd)}</div>`) })
   pages.push(reviewRequestPage())
 

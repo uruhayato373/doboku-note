@@ -17,6 +17,7 @@
 // 検査する不変条件:
 //   R1 可読性     : style.css の body に font-family と line-height >= 1.5
 //   R2 章の分離   : 各章が改ページ境界で始まる（章が別 spine ファイル or 見出しに break-before:page）
+//   R5 サンプルの訴求: 扉・出典の次のページ（p-guide / p-front / p-intro の順）に「こんな人」「わかること」がある
 //   R3 解答の分離 : 択一問題集では解答が改ページ境界で始まる。記述式は問題の見出しのある章で、答案側の最初の h2 が改ページ（h2.ans-break）で始まる。
 //
 // 使い方:
@@ -123,6 +124,12 @@ function checkEpub(epub) {
   } else {
     fails.push('R3: 解答が改ページ境界で始まっていない（別 *a.xhtml も .ans break-before:page も無い＝ネタバレ懸念）')
   }
+
+  // --- R5 サンプルで中身が分かる -------------------------------------------
+  // 扉・出典の次の本文ページ（無料サンプルに入る）に、対象読者と内容がある
+  const early = ['p-guide', 'p-front', 'p-intro'].map((n) => entries.find((e) => e.endsWith(`/${n}.xhtml`) || e === `${n}.xhtml`)).find(Boolean)
+  const earlyText = early ? readEntry(epub, early).replace(/<[^>]+>/g, '') : ''
+  if (!/こんな(人|方)/.test(earlyText) || !/わかること/.test(earlyText)) fails.push('R5: 冒頭（扉・出典の次）に「こんな人に」と「この本でわかること」が無い（無料サンプルで中身が分からない）')
 
   return { epub: basename(epub), fails, mode, hasBreakBefore }
 }
