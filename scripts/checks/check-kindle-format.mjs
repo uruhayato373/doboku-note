@@ -17,6 +17,7 @@
 // 検査する不変条件:
 //   R1 可読性     : style.css の body に font-family と line-height >= 1.5
 //   R2 章の分離   : 各章が改ページ境界で始まる（章が別 spine ファイル or 見出しに break-before:page）
+//   R6 節の区切り : はじめに・章の大きな節の見出しが改ページで始まる（kindle-section-break）
 //   R5 サンプルの訴求: 扉・出典の次のページ（p-guide / p-front / p-intro の順）に「こんな人」「わかること」がある
 //   R3 解答の分離 : 択一問題集では解答が改ページ境界で始まる。記述式は問題の見出しのある章で、答案側の最初の h2 が改ページ（h2.ans-break）で始まる。
 //
@@ -31,6 +32,7 @@ import { readdirSync, existsSync } from 'node:fs'
 import { join, basename } from 'node:path'
 import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs'
 import { answerBreakMissing, plainText } from '../lib/kindle-answer-break.mjs'
+import { markSectionBreaks } from '../lib/kindle-section-break.mjs'
 
 const MIN_LINE_HEIGHT = 1.5
 
@@ -123,6 +125,13 @@ function checkEpub(epub) {
     if (!usesAns) fails.push('R3: .ans に改ページ指定はあるが本文で .ans が使われていない')
   } else {
     fails.push('R3: 解答が改ページ境界で始まっていない（別 *a.xhtml も .ans break-before:page も無い＝ネタバレ懸念）')
+  }
+
+  // --- R6 大きな節は新しいページから ------------------------------------------
+  for (const e of xhtmls) {
+    const html = readEntry(epub, e)
+    const kind = /(^|\/)p-front\.xhtml$/.test(e) ? 'front' : /(^|\/)chap-\d+\.xhtml$/.test(e) ? (/class="essay"/.test(html) ? 'essay' : 'questions') : null
+    if (kind && markSectionBreaks(html, kind) !== html) { fails.push(`R6: ${basename(e)} の大きな節の見出しが改ページで始まっていない`); break }
   }
 
   // --- R5 サンプルで中身が分かる -------------------------------------------
