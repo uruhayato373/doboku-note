@@ -33,6 +33,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { headingBandCss } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS } from '../lib/kindle-section-break.mjs'
+import { mdToXhtml } from '../lib/kindle-md.mjs'
 
 // 電子書籍（Kindle）→ サイトの UTM は契約（config/utm-templates.json の ebook.kindle）。campaign は書籍 ID の小文字、
 // content は置き場所（next＝学習をさらに進めたい方へ・author＝著者プロフィール）。DN-0947
@@ -627,6 +628,8 @@ ul.expl li { margin-bottom: 0.7em; padding-left: 1.6em; text-indent: -1.6em; }
 .ok { font-weight: bold; color: #2f7a3e; }
 .ng { font-weight: bold; color: #a33333; }
 .dup { font-size: 0.85em; color: #666; }
+.tbl { border-collapse: collapse; margin: 0.8em 0; font-size: 0.95em; }
+.tbl td { border: 1px solid #999; padding: 0.2em 0.5em; }
 .cover-title { text-align: center; margin-top: 25%; }
 .cover-title h1 { border: none; font-size: 1.9em; color: #7a3e0c; }
 .cover-title .sub { font-size: 1.3em; margin-top: 0.5em; }
@@ -665,8 +668,9 @@ function questionXhtml(ch, item, idx) {
   const parts = [
     `<p class="chapnav">${ch.n}. ${xesc(ch.label)}（問 ${idx + 1}/${ch.items.length}）</p>`,
     `<div class="qhead"><span class="qno">問 ${idx + 1}</span><span class="qtag">［${xesc(qTag(q))}］</span></div>`,
-    `<p class="qbody">${xinline(q.body)}</p>`,
-    `<ol class="opts">${opts}</ol>`,
+    // 組合せ問題は本文に表や箇条書きを持つ。そのまま 1 段落にすると記号のまま印字される
+    /^\s*(\||- )/m.test(q.body) ? `<div class="qbody">${mdToXhtml(q.body)}</div>` : `<p class="qbody">${xinline(q.body)}</p>`,
+    ...(opts ? [`<ol class="opts">${opts}</ol>`] : []),
     '<p class="turn">正答・解説は次のページ ▶</p>',
   ]
   return xhtmlDoc(`問 ${idx + 1}［${qTag(q)}］`, parts.join('\n'))

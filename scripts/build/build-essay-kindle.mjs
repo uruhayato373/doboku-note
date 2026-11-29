@@ -30,6 +30,7 @@ import { markAnswerBreak } from '../lib/kindle-answer-break.mjs'
 import { appealPageMd, takeAppeal } from '../lib/kindle-appeal.mjs'
 import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
+import { cleanupNote, collapseRules } from '../lib/kindle-cleanup.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -191,7 +192,7 @@ function main() {
       const { body } = splitFrontmatter(readFileSync(fmPath, 'utf8'))
       pages.push({
         id: 'p-front', href: 'p-front.xhtml', label: 'はじめに',
-        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(mdToXhtml(stripLinks(stripNoteSections(body, dropRes))), 'front')}</div>`),
+        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(collapseRules(mdToXhtml(stripLinks(cleanupNote(stripNoteSections(body, dropRes))))), 'front')}</div>`),
       })
     } else {
       console.warn(`WARN: 書き下ろし前付けが未作成: ${spec.frontMatter}`)
@@ -207,7 +208,7 @@ function main() {
     const srcPath = resolve(REPO, srcRel)
     const { fm, body } = splitFrontmatter(readFileSync(srcPath, 'utf8'))
     const replaced = (spec.replaceText || []).reduce((t, [from, to]) => t.split(from).join(to),
-      stripLinks(stripNoteCta(stripLines(stripNoteSections(body, dropRes)))))
+      stripLinks(cleanupNote(stripNoteCta(stripLines(stripNoteSections(body, dropRes))))))
     // 章の冒頭の「こんな人」「わかること」は本の冒頭へ移す（Amazon のサンプルで見えるように）
     const { md: cleaned, forWhom, learn } = takeAppeal(replaced)
     chap++
@@ -220,7 +221,7 @@ function main() {
     appeal.push({ label, forWhom, learn })
     pages.push({
       id, href: `${id}.xhtml`, label,
-      content: xhtmlDoc(label, `<div class="essay">${markSectionBreaks(markAnswerBreak(mdToXhtml(cleaned)), 'essay')}</div>`),
+      content: xhtmlDoc(label, `<div class="essay">${markSectionBreaks(markAnswerBreak(collapseRules(mdToXhtml(cleaned))), 'essay')}</div>`),
     })
   }
   const appealMd = appealPageMd(appeal, spec.forWhom)

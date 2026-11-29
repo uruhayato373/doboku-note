@@ -8,7 +8,7 @@
 /** 抜き出す見出し（太字の 1 行）。kind は forWhom（対象読者）か learn（わかること） */
 const HEADS = [
   { kind: 'forWhom', re: /^\*\*こんな(人|方)[^*]*\*\*\s*$/ },
-  { kind: 'learn', re: /^\*\*この(章|記事|本|書)で(わかる|分かる)こと\*\*\s*$/ },
+  { kind: 'learn', re: /^\*\*(この(章|記事|本|書)|本章)で(わかる|分かる)こと\*\*\s*$/ },
 ]
 /** Kindle に無いもの（note の PDF 添付・マガジン・note への誘導） */
 const NOTE_ONLY = /PDF|マガジン|note/i
