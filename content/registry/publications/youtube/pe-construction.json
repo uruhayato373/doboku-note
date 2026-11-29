@@ -1491,10 +1491,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shusho-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/video",
+        "cover": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/cover",
+        "contact-sheet": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/contact-sheet",
+        "subtitles": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/subtitles"
+      },
+      "publishAt": "2026-12-02T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-29T12:56:59.232Z",
+          "digest": "0d500564634df1e78d6cd27daa828d6397d378caf8aa07d6c177b57520a484bf"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-29T12:56:59.232Z",
+        "contentSha256": "c770fe284ccd6ff578b209315ff593f6d71fdbb2a9410776b926cd39868a08fe"
+      },
+      "times": {
+        "rendered": "2026-11-29T12:56:59.425Z"
+      }
     },
     {
       "id": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2",
