@@ -323,6 +323,7 @@
     "check-youtube-funnels": "node scripts/checks/check-youtube-funnels.mjs",
     "check-channel-plan": "node scripts/checks/check-channel-plan.mjs",
     "metric-status": "node scripts/reports/report-metric-status.mjs",
+    "measure-kindle-figures": "node scripts/build/measure-kindle-figures.mjs",
     "check-kindle-plans": "node scripts/checks/check-kindle-plans.mjs",
     "check-youtube-plan": "node scripts/checks/check-youtube-plan.mjs",
     "check-youtube-covers": "node scripts/checks/check-youtube-covers.mjs",
