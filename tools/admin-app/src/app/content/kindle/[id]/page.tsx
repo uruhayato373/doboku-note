@@ -36,7 +36,8 @@ export default async function KindlePreviewPage({ params }: { params: Promise<{ 
         {v.coverUrl && (
           <figure className="m-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={v.coverUrl} alt="表紙" className="w-full border" />
+            {/* 表紙は 5:8、本文のページは 3:4。同じ高さで並べるため、3:4 の枠に収める */}
+            <img src={v.coverUrl} alt="表紙" className="aspect-[3/4] w-full border bg-muted object-contain" />
             <figcaption className="text-xs text-muted-foreground">表紙</figcaption>
           </figure>
         )}
