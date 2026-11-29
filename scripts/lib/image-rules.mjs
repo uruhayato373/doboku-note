@@ -10,13 +10,19 @@ import { paletteKeyOf } from './qualification-palette.mjs';
 
 export const loadImageRules = (root = REPO_ROOT) => readDataset(root, 'config.image-generation');
 
-/** 資格の色を生成指示の文へ。未知の資格は投げる（色を推測しない） */
-export function examPalette(exam, root = REPO_ROOT) {
+/** 資格の色（base・deep の 16 進）。未知の資格は投げる（色を推測しない） */
+export function examColors(exam, root = REPO_ROOT) {
   const tokens = readJson(root, `${DESIGN_TOKENS_REL}/note-cover-tokens.json`).exams;
   const key = paletteKeyOf(exam, root);
   const color = key ? tokens[key] : null;
   if (!color?.base) throw new Error(`資格の色が無い: ${exam}`);
-  return `主色 ${color.base} と濃色 ${color.deep}`;
+  return { base: color.base, deep: color.deep };
+}
+
+/** 資格の色を生成指示の文へ */
+export function examPalette(exam, root = REPO_ROOT) {
+  const { base, deep } = examColors(exam, root);
+  return `主色 ${base} と濃色 ${deep}`;
 }
 
 export const usesDiagramLed = (exam, root = REPO_ROOT) => loadImageRules(root).diagramLedExams.includes(exam);

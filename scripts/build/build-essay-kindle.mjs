@@ -28,6 +28,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { markAnswerBreak } from '../lib/kindle-answer-break.mjs'
 import { appealPageMd, takeAppeal } from '../lib/kindle-appeal.mjs'
+import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -236,7 +237,7 @@ function main() {
           `${spec.examName || DEFAULT_EXAM}「${spec.title}」の模範解答集。`,
         rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditBody),
       },
-      css: ESSAY_CSS,
+      css: ESSAY_CSS + headingBandCss(kindleQualification(spec.bookId)),
       pages,
       resources,
     },
