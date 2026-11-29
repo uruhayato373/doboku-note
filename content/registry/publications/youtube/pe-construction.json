@@ -1491,7 +1491,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shusho-1",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1516,7 +1516,38 @@
         "contentSha256": "c770fe284ccd6ff578b209315ff593f6d71fdbb2a9410776b926cd39868a08fe"
       },
       "times": {
-        "rendered": "2026-11-29T12:56:59.425Z"
+        "rendered": "2026-11-29T12:56:59.425Z",
+        "uploaded": "2026-11-29T12:58:49.292Z"
+      },
+      "delivery": {
+        "inputSha256": "0c4f9fcf4d356ba192b130804658bba56caba57d5f992ace863219bc495653dc",
+        "marker": "dn-single-fe88046a10e159d64bc7040825a15d72eaeff669",
+        "uploadRequestedAt": "2026-11-29T12:58:28.764Z",
+        "videoId": "0512LaTmEPU",
+        "processedAt": "2026-11-29T12:58:48.195Z",
+        "thumbnailRequestedAt": "2026-11-29T12:58:49.347Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/0512LaTmEPU/default.jpg?sqp=CKTBsNgG&rs=AOn4CLADc4cAN495DdYbkP5cAVx47r3vLw",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/mqdefault.jpg?sqp=CKTBsNgG&rs=AOn4CLBqYqdgIqH4e1bCEdY6eZ31ZB5jfQ",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/hqdefault.jpg?sqp=CKTBsNgG&rs=AOn4CLCA3bD3cTIOtRv7U3QkiG_sTdzgDQ",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/sddefault.jpg?sqp=CKTBsNgG&rs=AOn4CLD9beIgMOUJrJL71g1dkgTTXZqrfQ",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/maxresdefault.jpg?sqp=CKTBsNgG&rs=AOn4CLDqnJBk7q6vJlo7CC3rOaC4HjJjmA",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/sardefault.jpg?sqp=CKTBsNgG&rs=AOn4CLCRktipm6ADoIyRBf5WbMG1iSH74w"
+        ],
+        "thumbnailAcceptedAt": "2026-11-29T12:58:55.946Z"
+      },
+      "platform": {
+        "id": "0512LaTmEPU",
+        "url": "https://www.youtube.com/watch?v=0512LaTmEPU",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-29T12:58:55.946Z"
       }
     },
     {
