@@ -30,7 +30,7 @@ import { execFileSync } from 'node:child_process'
 import { readdirSync, existsSync } from 'node:fs'
 import { join, basename } from 'node:path'
 import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs'
-import { answerBreakMissing } from '../lib/kindle-answer-break.mjs'
+import { answerBreakMissing, plainText } from '../lib/kindle-answer-break.mjs'
 
 const MIN_LINE_HEIGHT = 1.5
 
@@ -128,7 +128,7 @@ function checkEpub(epub) {
   // --- R5 サンプルで中身が分かる -------------------------------------------
   // 扉・出典の次の本文ページ（無料サンプルに入る）に、対象読者と内容がある
   const early = ['p-guide', 'p-front', 'p-intro'].map((n) => entries.find((e) => e.endsWith(`/${n}.xhtml`) || e === `${n}.xhtml`)).find(Boolean)
-  const earlyText = early ? readEntry(epub, early).replace(/<[^>]+>/g, '') : ''
+  const earlyText = early ? plainText(readEntry(epub, early)) : ''
   if (!/こんな(人|方)/.test(earlyText) || !/わかること/.test(earlyText)) fails.push('R5: 冒頭（扉・出典の次）に「こんな人に」と「この本でわかること」が無い（無料サンプルで中身が分からない）')
 
   return { epub: basename(epub), fails, mode, hasBreakBefore }
