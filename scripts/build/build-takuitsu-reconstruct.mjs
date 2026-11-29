@@ -34,6 +34,7 @@ import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { headingBandCss } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS } from '../lib/kindle-section-break.mjs'
 import { mdToXhtml } from '../lib/kindle-md.mjs'
+import { ANSWER_CSS, answerHead } from '../lib/kindle-answer-style.mjs'
 
 // 電子書籍（Kindle）→ サイトの UTM は契約（config/utm-templates.json の ebook.kindle）。campaign は書籍 ID の小文字、
 // content は置き場所（next＝学習をさらに進めたい方へ・author＝著者プロフィール）。DN-0947
@@ -683,7 +684,7 @@ function answerXhtml(ch, item, idx) {
   const { q, dupYears } = item
   const parts = [
     `<p class="chapnav">${ch.n}. ${xesc(ch.label)}（問 ${idx + 1}/${ch.items.length}）　［${xesc(qTag(q))}］</p>`,
-    `<p class="ansband">正答　${q.correct}</p>`,
+    answerHead(`正答　${q.correct}`),
   ]
   const expls = [...(q.optionExplanations || [])]
     .filter((e) => e.text && e.text.trim())
@@ -784,7 +785,7 @@ function renderEpub(model, outDir) {
         description: `${t.examLabel}「${t.label}」の択一過去問（${YEAR_RANGE}）を論点別に再構成した暗記特化教材。`,
         rights: CREDIT_BODY,
       },
-      css: EPUB_CSS + headingBandCss('civil-construction-1') + SECTION_BREAK_CSS,
+      css: EPUB_CSS + headingBandCss('civil-construction-1') + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
     },
     { outDir, fileName: `${t.key}.epub` },
@@ -887,7 +888,7 @@ function renderGoubonEpub(models, outDir) {
         description: `${GOUBON.examLabel}の択一過去問（${YEAR_RANGE}）を論点別に再構成した暗記特化教材の全科目合本（6科目・全${totalQ}問）。`,
         rights: CREDIT_BODY,
       },
-      css: EPUB_CSS + headingBandCss('civil-construction-1') + SECTION_BREAK_CSS,
+      css: EPUB_CSS + headingBandCss('civil-construction-1') + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
     },
     { outDir, fileName: 'goubon.epub' },

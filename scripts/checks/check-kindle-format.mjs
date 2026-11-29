@@ -17,7 +17,7 @@
 // 検査する不変条件:
 //   R1 可読性     : style.css の body に font-family と line-height >= 1.5
 //   R2 章の分離   : 各章が改ページ境界で始まる（章が別 spine ファイル or 見出しに break-before:page）
-//   R7 共通の見た目: 見出しの帯・分けない指定・縦長の図の幅・原稿の書き方（# / 表 / MDX / コールアウト / note 向けの言い回し）の残り
+//   R7 共通の見た目: 見出しの帯・解答の見出しと要点の形・分けない指定・縦長の図の幅・原稿の書き方（# / 表 / MDX / コールアウト / note 向けの言い回し）の残り
 //   R6 節の区切り : はじめに・章の大きな節の見出しが改ページで始まる（kindle-section-break）
 //   R5 サンプルの訴求: 扉・出典の次のページ（p-guide / p-front / p-intro の順）に「こんな人」「わかること」がある
 //   R3 解答の分離 : 択一問題集では解答が改ページ境界で始まる。記述式は問題の見出しのある章で、答案側の最初の h2 が改ページ（h2.ans-break）で始まる。
@@ -156,6 +156,7 @@ function checkEpub(epub) {
     const text = plainText(html.replace(/<annotation[\s\S]*?<\/annotation>/g, ''))
     const raw = [[/(^|\n)\s*#{1,6} /, '見出しの記号 #'], [/\|\s*:?-{3,}:?\s*\|/, '表の記号 |---|'], [/\{\/\*|\*\/\}/, 'MDX の注記'], [/&lt;\/?div\b/, 'div のタグ'], [/\[!\w+\]/, 'コールアウトの記号'], [/本記事|この記事|当記事|本マガジン|有料マガジン/, 'note 向けの言い回し']].find(([re]) => re.test(text))
     if (raw) { fails.push(`R7: ${basename(e)} に${raw[1]}が本文として残っている`); break }
+    if (/<p class="ans-head"><strong>|<p class="ep-head"><strong>要点/.test(html)) { fails.push(`R7: ${basename(e)} の解答の見出し・要点の枠が旧い形（kindle-answer-style）`); break }
     // 縦長の図は幅の指定が要る（見出しだけ・図だけのページになる）
     for (const m of html.matchAll(/<img src="([^"]+\.jpg)"([^>]*?)\/>/g)) {
       if (/style=/.test(m[2])) continue

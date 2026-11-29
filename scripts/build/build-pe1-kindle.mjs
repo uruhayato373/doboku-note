@@ -32,6 +32,7 @@ import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-brea
 import { fitFigures } from '../lib/kindle-figure.mjs'
 import { cleanupMdx, collapseRules } from '../lib/kindle-cleanup.mjs'
 import { splitTex } from '../lib/kindle-math-split.mjs'
+import { ANSWER_CSS, styleAnswers } from '../lib/kindle-answer-style.mjs'
 
 /** 図の src → 高さ/幅（画像を取り込むときに記録する） */
 const figureRatios = new Map()
@@ -420,7 +421,7 @@ async function main() {
   }
   pages.push(reviewRequestPage())
   // 図の大きさと位置（見出しだけ・図だけのページを減らす）
-  for (const page of pages) page.content = fitFigures(page.content, figureRatios)
+  for (const page of pages) page.content = styleAnswers(fitFigures(page.content, figureRatios))
 
   const resources = [...images.entries()].map(([href, data], i) => ({
     id: `img-${String(i + 1).padStart(3, '0')}`,
@@ -439,7 +440,7 @@ async function main() {
           `${spec.examName || DEFAULT_EXAM}「${spec.subtitle}」の過去問を全問解説した演習書。`,
         rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer),
       },
-      css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)) + SECTION_BREAK_CSS,
+      css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)) + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
       resources,
     },
