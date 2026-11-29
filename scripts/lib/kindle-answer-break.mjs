@@ -18,7 +18,12 @@ export function answerBreakIndex(h2Texts) {
 }
 
 const H2 = /<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g
-const text = (html) => html.replace(/<[^>]+>/g, '')
+/** 見出しの中のタグを外した文字（判定と報告に使うだけで、HTML へは戻さない）。入れ子で残らないよう変わらなくなるまで外す */
+function text(html) {
+  let out = html
+  for (let prev = ''; prev !== out;) { prev = out; out = out.replace(/<[^>]*>/g, '') }
+  return out.replace(/[<>]/g, '')
+}
 
 /** XHTML の該当 h2 に class="ans-break" を付ける（純粋） */
 export function markAnswerBreak(html) {
