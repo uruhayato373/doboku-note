@@ -19,7 +19,7 @@ export function answerBreakIndex(h2Texts) {
 
 const H2 = /<h2(\s[^>]*)?>([\s\S]*?)<\/h2>/g
 /** 見出しの中のタグを外した文字（判定と報告に使うだけで、HTML へは戻さない）。入れ子で残らないよう変わらなくなるまで外す */
-function text(html) {
+export function plainText(html) {
   let out = html
   for (let prev = ''; prev !== out;) { prev = out; out = out.replace(/<[^>]*>/g, '') }
   return out.replace(/[<>]/g, '')
@@ -28,7 +28,7 @@ function text(html) {
 /** XHTML の該当 h2 に class="ans-break" を付ける（純粋） */
 export function markAnswerBreak(html) {
   const heads = [...html.matchAll(H2)]
-  const idx = answerBreakIndex(heads.map((m) => text(m[2])))
+  const idx = answerBreakIndex(heads.map((m) => plainText(m[2])))
   if (idx < 0) return html
   let n = -1
   return html.replace(H2, (all, attrs = '', inner) => {
@@ -43,7 +43,7 @@ export function markAnswerBreak(html) {
 /** 章に問題の見出しがあって、答案側の h2 に ans-break が付いていなければ説明を返す（無ければ null。純粋） */
 export function answerBreakMissing(html) {
   const heads = [...html.matchAll(H2)]
-  const idx = answerBreakIndex(heads.map((m) => text(m[2])))
+  const idx = answerBreakIndex(heads.map((m) => plainText(m[2])))
   if (idx < 0) return null
-  return /\bans-break\b/.test(heads[idx][1] ?? '') ? null : `「${text(heads[idx][2]).trim()}」が改ページで始まっていない（問題の直後に答案が見える）`
+  return /\bans-break\b/.test(heads[idx][1] ?? '') ? null : `「${plainText(heads[idx][2]).trim()}」が改ページで始まっていない（問題の直後に答案が見える）`
 }

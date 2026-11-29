@@ -33,4 +33,6 @@ test('appealPageMd: 章ごとに対象と内容を並べ、項目が無ければ
   assert.ok(md.startsWith('# この本でわかること'))
   assert.ok(md.includes('## 第1章　必須科目I') && !md.includes('第2章'))
   assert.equal(appealPageMd([{ label: 'x', forWhom: [], learn: [] }]), null)
+  // 章に「こんな人」が無い本は spec.forWhom を先頭に出す
+  assert.ok(appealPageMd([{ label: 'x', forWhom: [], learn: ['L'] }], ['W']).includes('**こんな人に**'))
 })

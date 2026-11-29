@@ -710,6 +710,10 @@ function renderEpub(model, outDir) {
 <strong>発行</strong>　${xesc(PUBLISHER)}</p></div>`)
   const introPage = xhtmlDoc('本書の使い方',
     `<div class="front"><h1>本書の使い方</h1>
+<p><strong>こんな人に</strong></p>
+<ul><li>${xesc(t.examLabel)}の「${xesc(t.label)}」を固めたい方</li><li>年度別でなく、同じ論点をまとめて演習したい方</li></ul>
+<p><strong>この本でわかること</strong></p>
+<ul><li>「${xesc(t.label)}」で繰り返し問われる論点と、覚える正しい知識のまとめ</li><li>論点ごとに並べ直した過去問（${YEAR_RANGE}）と選択肢ごとの正誤</li></ul>
 <p>本書は ${xesc(t.examLabel)}「${xesc(t.label)}」の択一過去問（${YEAR_RANGE}）を、<strong>年度別ではなく論点別</strong>に解体・再構成した暗記特化教材です。</p>
 <p>同じ論点の問題を年度をまたいで連続演習することで「どこが繰り返し問われるか」が体で分かります。各論点の冒頭には、過去問の正答選択肢から抽出した<strong>「論点まとめ（覚える正しい知識）」</strong>を配置しました。生の年度別過去問では得られない、横断・体系化された一冊です。</p>
 <p>1問ごとに「問題 → ページをめくって正答・解説」の順に進みます。正答・解説ページでは、各選択肢の記述が適当なものを<strong>○</strong>、誤っているものを<strong>×</strong>で示しています。</p>
@@ -809,6 +813,10 @@ function renderGoubonEpub(models, outDir) {
 <strong>発行</strong>　${xesc(PUBLISHER)}</p></div>`)
   const introPage = xhtmlDoc('本書の使い方',
     `<div class="front"><h1>本書の使い方</h1>
+<p><strong>こんな人に</strong></p>
+<ul><li>${xesc(GOUBON.examLabel)}の択一を一冊で固めたい方</li><li>年度別でなく、同じ論点をまとめて演習したい方</li></ul>
+<p><strong>この本でわかること</strong></p>
+<ul><li>繰り返し問われる論点と、覚える正しい知識のまとめ</li><li>論点ごとに並べ直した過去問（${YEAR_RANGE}）と選択肢ごとの正誤</li></ul>
 <p>本書は ${xesc(GOUBON.examLabel)}の択一過去問（${YEAR_RANGE}）を、<strong>年度別ではなく論点別</strong>に解体・再構成した暗記特化教材の<strong>全科目合本</strong>です。${models.map((m) => `「${xesc(m.theme.label)}」`).join('')}の6科目・全${totalQ}問を1冊に収録しています。</p>
 <p>同じ論点の問題を年度をまたいで連続演習することで「どこが繰り返し問われるか」が体で分かります。各論点の冒頭には、過去問の正答選択肢から抽出した<strong>「論点まとめ（覚える正しい知識）」</strong>を配置しました。</p>
 <p>1問ごとに「問題 → ページをめくって正答・解説」の順に進みます。正答・解説ページでは、各選択肢の記述が適当なものを<strong>○</strong>、誤っているものを<strong>×</strong>で示しています。</p>
