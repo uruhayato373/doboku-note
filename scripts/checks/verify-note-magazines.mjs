@@ -56,12 +56,16 @@ const curlJson = (url) => apiCurlJson(url, { retries: 2, delayMs: 2000 }).json;
 /** creator の全マガジンを取得（ページ送り）。 */
 function fetchAllMagazines() {
   const out = [];
-  for (let page = 1; page <= 20; page++) {
+  // 1 ページ 6 誌。上限を 20 ページにしていたため 121 誌目以降を読まず、2026-11-30 に 132 誌のうち 12 誌が収録記録から抜けた。
+  // 総数（totalCount）まで読み、足りなければ止める（検査ゼロを PASS と呼ばない）。
+  let total = null;
+  for (let page = 1; page <= 200; page++) {
     const d = curlJson(
       `https://note.com/api/v2/creators/${CREATOR}/contents?kind=magazine&page=${page}`
     );
     const data = d?.data;
     const contents = data?.contents ?? [];
+    if (Number.isInteger(data?.totalCount)) total = data.totalCount;
     if (contents.length === 0) break;
     for (const m of contents) {
       out.push({
@@ -75,6 +79,7 @@ function fetchAllMagazines() {
     }
     if (data?.isLastPage) break;
   }
+  if (total !== null && out.length !== total) throw new Error(`マガジン一覧が欠落: ${out.length}/${total}`);
   return out;
 }
 
