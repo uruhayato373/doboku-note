@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T21:31:35.580Z",
+  "updated_at": "2026-11-30T21:31:40.648Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -8790,7 +8790,7 @@
       "hypothesis": "/exam/rccm/guide/difference-pe は 6 語が11〜30位（最良 11 位・表示 15）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 6 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-24",
       "searchStrategy": {
         "cluster": "qualification",
@@ -8890,6 +8890,16 @@
             "sha": "2e457ce54d6e1a98ae70139379c3a659c93bb344",
             "at": "2026-10-24T04:47:29Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/40063412113"
+          }
+        },
+        {
+          "at": "2026-11-30T21:31:40.646Z",
+          "event": "closed",
+          "result": "negative",
+          "verdictHint": "worse",
+          "measurement": {
+            "pre": 14.6,
+            "post": 18
           }
         }
       ],
@@ -9006,7 +9016,10 @@
           "deltaPct": 23.3,
           "verdictHint": "worse"
         }
-      ]
+      ],
+      "result": "negative",
+      "learnings": "狙った検索語の平均順位が 14.6 → 18（表示 31 → 17）（運営者承認 2026-12-01。前後 28 日の自動計測で、季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:31:40.646Z"
     },
     {
       "id": "EXP-043",
