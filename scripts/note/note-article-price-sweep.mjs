@@ -5,12 +5,10 @@
  * 複数マガジンの収録記事（単品）の価格を一括変更する Playwright スクリプト。
  * note-edit-magazine.mjs の --articles ロジックを独立化・拡張。
  *
- * ⚠ 警告（2026-07-24 実証）: 本スクリプトは「有料エリア設定」を開いてライン位置を再設定せず
- *   「更新する」するため、**カスタム有料境界（paidBoundary）を持つ記事の境界を先頭リセット＝全ロック
- *   化する**（civil 経験記述 58 本で発生）。**機械ガード実装済み**: 対象 noteId をソース記事へ逆引きし
- *   paidBoundary 持ちが含まれたら既定 ABORT（exit 9）。承知の上なら `--allow-boundary-risk`＋実行後に
- *   必ず `note-update-body --commit` で境界再設定→`npm run check-note-structure` で FULL_LOCK=0 を実査。
- *   詳細: .claude/knowledge/reference/note-api-verification.md「有料境界（paidBoundary）のマガジン別 SSOT」。
+ * 有料境界（2026-11-30 に統一）: 価格を変える保存では、note が有料境界を引き直さず先頭側へずらすことがある
+ *   （2026-07-24 に 58 本・2026-11-30 に 535 本中 1 本）。有料記事は全部、原稿の paidBoundary に境界の位置を持つ
+ *   （check-note-price-consistency の L0 が止める）。価格を変えたあとは [6] で全記事の無料プレビューを公開 API で確かめ、
+ *   足りない記事だけ note-reanchor-boundary.mjs で原稿の位置へ付け直し、もう一度確かめる。直らなければ exit 1。
  *
  * 設計: 「システム Chrome（channel:'chrome'）＋永続プロファイル」方式。
  *   初回のみ手動ログイン（`npm run note-edit-session` で実施）→ セッション永続化済み前提。
@@ -40,6 +38,10 @@ import { join } from 'node:path';
 import { assertAccountGate, launchNoteContext } from '../lib/note-browser.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { curlJson as apiCurlJson } from '../lib/note-api.mjs';
+import { assertLiveBody, expectedFreePreviewMin } from '../lib/note-live-check.mjs';
+import { walkArticles, articleNoteId, frontmatterValue } from '../lib/note-attachments.mjs';
+import { spawnSync } from 'node:child_process';
+import { writeFileSync, mkdirSync } from 'node:fs';
 
 
 // ---- args ----
@@ -51,7 +53,6 @@ const PRICE = getArg('--price');
 const EXCLUDE = (getArg('--exclude') || '').split(',').map((s) => s.trim()).filter(Boolean); // 除外する note key（序章/無料リード等の保護）
 const NOTES_ARG = (getArg('--notes') || '').split(',').map((s) => s.trim()).filter(Boolean); // マガジン非所属の単独 note key（計算問題等）
 const COMMIT = argv.includes('--commit');
-const ALLOW_BOUNDARY_RISK = argv.includes('--allow-boundary-risk'); // カスタム paidBoundary 記事への価格変更を明示許可（境界破壊リスクを承知の上）
 
 if (!PRICE || (!MAGAZINES_ARG && !PATTERN && !NOTES_ARG.length)) {
   console.error(`使い方:
@@ -165,41 +166,6 @@ for (const a of toChange.slice(0, 20)) {
   console.log(`  ${a.key}: ¥${a.price} → ¥${PRICE}  "${a.name.slice(0, 40)}"`);
 }
 if (toChange.length > 20) console.log(`  ... 他 ${toChange.length - 20} 件`);
-
-// ---- 境界破壊ガード（2026-07-24 新設）----
-// 本スクリプトは価格変更時に「有料エリア設定」を開きライン未設定で更新するため、カスタム
-// paidBoundary を持つ記事の境界を先頭リセット＝FULL_LOCK 化する（civil 経験記述 58 本で実損）。
-// toChange の noteId をソース記事へ逆引きし、paidBoundary 持ちが含まれたら既定 ABORT。
-{
-  const { readdirSync, statSync, readFileSync, existsSync } = await import('node:fs');
-  const walkSrc = (dir, out = []) => {
-    if (!existsSync(dir)) return out;
-    for (const e of readdirSync(dir)) { const p = join(dir, e); if (statSync(p).isDirectory()) walkSrc(p, out); else if (/^article(-[^/]+)?\.md$/.test(e)) out.push(p); }
-    return out;
-  };
-  const id2pb = new Map();
-  for (const f of walkSrc(join(ROOT, 'content/note'))) {
-    const raw = readFileSync(f, 'utf8');
-    const id = (raw.match(/^noteId:[ \t]*["']?(n[0-9a-f]+)/m) || raw.match(/note\.com\/[^/]+\/n\/(n[0-9a-f]+)/) || [])[1];
-    const pb = (raw.match(/^paidBoundary:[ \t]*(.+)$/m) || [])[1];
-    if (id && pb) id2pb.set(id, pb.trim().replace(/^["']|["']$/g, ''));
-  }
-  const risky = toChange.filter((a) => id2pb.has(a.key));
-  if (risky.length && !ALLOW_BOUNDARY_RISK) {
-    console.error(`\n[GUARD] ABORT: カスタム paidBoundary を持つ記事 ${risky.length} 件が対象に含まれます。`);
-    console.error(`  本スクリプトは価格変更時に境界を先頭リセット（FULL_LOCK 化）します（実損実績あり）。`);
-    for (const a of risky.slice(0, 10)) console.error(`    ${a.key}  paidBoundary="${id2pb.get(a.key)}"`);
-    if (risky.length > 10) console.error(`    ... 他 ${risky.length - 10} 件`);
-    console.error(`\n  対処: (a) これらを --exclude で除外する、または`);
-    console.error(`        (b) --allow-boundary-risk を付けて実行後、必ず 'node scripts/note/note-reanchor-boundary.mjs --list <対象> --commit' で`);
-    console.error(`            境界だけを再設定する（本文・画像・PDF 添付に触れない。全文置換の note-update-body は添付を消し画像を再アップロードするので使わない）。`);
-    process.exit(9);
-  }
-  if (risky.length && ALLOW_BOUNDARY_RISK) {
-    console.log(`\n[GUARD] ⚠ paidBoundary 持ち ${risky.length} 件を --allow-boundary-risk で続行。`);
-    console.log(`  完了後、必ず note-update-body で境界再設定 → check-note-structure で FULL_LOCK=0 を実査すること。`);
-  }
-}
 
 if (!COMMIT) {
   console.log(`\n[dry-run] --commit を付けると実変更します。`);
@@ -346,6 +312,49 @@ for (const a of toChange) {
   }
 }
 
+// ---- 有料境界の確認と付け直し（2026-11-30）----
+// 保存した記事の無料プレビューが、原稿の境界より前の本文量から決めた下限を下回れば境界がずれている。
+console.log(`\n[6] 有料境界の確認`);
+const saved = toChange.filter((a) => !errors.some((e) => e.key === a.key));
+const srcById = new Map();
+for (const file of walkArticles(join(ROOT, 'content/note'))) {
+  const raw = readFileSync(file, 'utf8');
+  const id = articleNoteId(raw);
+  if (id) srcById.set(id, { rel: file.slice(ROOT.length + 1).replaceAll('\\', '/'), raw });
+}
+async function boundaryShort(a) {
+  const src = srcById.get(a.key);
+  if (!src || frontmatterValue(src.raw, 'notePricing') !== 'paid') return { skip: true };
+  const body = src.raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
+  const min = expectedFreePreviewMin(body, frontmatterValue(src.raw, 'paidBoundary'));
+  const r = await assertLiveBody(a.key, { paid: true, minFreeChars: min });
+  if (r.fetchError || r.unmeasurable) return { unmeasured: true };
+  return { short: r.freeShort, rel: src.rel, chars: r.freeChars, min };
+}
+let boundaryChecked = 0, boundaryUnmeasured = 0;
+const shortList = [];
+for (const a of saved) {
+  const r = await boundaryShort(a);
+  if (r.skip) continue;
+  if (r.unmeasured) { boundaryUnmeasured++; continue; }
+  boundaryChecked++;
+  if (r.short) { shortList.push({ a, ...r }); console.log(`  ⚠ ${a.key}: 無料プレビュー ${r.chars} 字（下限 ${r.min} 字）`); }
+}
+let stillShort = shortList.length;
+if (shortList.length) {
+  mkdirSync(join(ROOT, '.tmp'), { recursive: true });
+  const listFile = join(ROOT, '.tmp', 'price-sweep-reanchor.txt');
+  writeFileSync(listFile, shortList.map((x) => x.rel).join('\n') + '\n');
+  console.log(`  境界がずれた ${shortList.length} 本を note-reanchor-boundary で付け直す`);
+  spawnSync(process.execPath, [join(ROOT, 'scripts/note/note-reanchor-boundary.mjs'), '--list', listFile, '--commit'], { cwd: ROOT, stdio: 'inherit' });
+  stillShort = 0;
+  for (const x of shortList) {
+    const r = await boundaryShort(x.a);
+    if (r.unmeasured || r.short) { stillShort++; console.log(`  ✗ ${x.a.key}: 付け直した後も無料プレビューが足りない`); }
+  }
+}
+console.log(`  有料記事 ${boundaryChecked} 本を確かめた / 取得できず ${boundaryUnmeasured} 本 / ずれ ${shortList.length} 本・付け直し後も残る ${stillShort} 本`);
+
 console.log(`\n[結果]`);
 console.log(`  成功: ${success} / 失敗: ${failed}`);
 console.log(`  検証OK: ${verified} / 検証NG: ${notVerified}`);
@@ -357,4 +366,4 @@ if (errors.length) {
   }
 }
 
-process.exit(failed > 0 || notVerified > 0 ? 1 : 0);
+process.exit(failed > 0 || notVerified > 0 || stillShort > 0 || boundaryUnmeasured > 0 ? 1 : 0);
