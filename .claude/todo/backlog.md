@@ -219,6 +219,12 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1345] auth:login・auth:status の google が、権限の無いアカウントでも authenticated と出る
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
+
+起点: 月次レビュー（2026-11-01〜2026-11-30）。収集用プロファイルが doboku-note の権限の無い Google アカウントで入っていて、GSC は /search-console/not-verified（このプロパティへのアクセス権がありません）に着く。それでも auth:status は account/site/property assert OK（本文か URL に property の文字があれば通る）。登録リクエストは未ログインで失敗し続けた（#1743・DN-1319 の原因の候補）。完了条件: not-verified の画面を authenticated にしないことを回帰テストで固定する。
+
+
 ### [DN-1344] develop の CI が content-registry の遷移違反とテスト 2 件で赤い
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
 
