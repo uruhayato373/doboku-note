@@ -68,6 +68,7 @@ function LeafCard({ leaf }: { leaf: LeafView }) {
         <span className="ml-auto flex flex-wrap gap-1">
           <StatusBadge tone={s.tone}>{s.label}</StatusBadge>
           {leaf.focus && <StatusBadge tone="info">今月の重点</StatusBadge>}
+          {leaf.closedDns.length > 0 && <StatusBadge tone="warn" title={`閉じたカード: ${leaf.closedDns.join('・')}`}>更新の番</StatusBadge>}
         </span>
       </div>
       <p className="m-0 text-xs leading-relaxed text-muted-foreground">{leaf.evidence}</p>
@@ -211,6 +212,7 @@ export default async function IssuesPage({ searchParams }: { searchParams: Promi
                 {c.head && <div className={`font-semibold ${MARK_CLASS[c.mark]}`}>{c.head}</div>}
                 {c.text && <div className="text-muted-foreground">{c.text}</div>}
                 {c.dns.length > 0 && <div className="mt-0.5 flex flex-col">{c.dns.map((d) => <Dn key={d.id} dn={d} />)}</div>}
+                {c.closedDns.length > 0 && <div className="mt-0.5"><StatusBadge tone="warn" title={`閉じたカード: ${c.closedDns.join('・')}`}>更新の番</StatusBadge></div>}
               </WideCell>
             ),
           ];
