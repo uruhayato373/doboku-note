@@ -110,7 +110,9 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
     })),
     ...DETAIL_STATES.map((s) => ({ ...s, count: stateScope.filter((r) => inState(r, s.key)).length })).filter((s) => s.count > 0 || state === s.key),
   ];
-  const qualItems = view.qualifications.map((x) => ({ key: x.id, label: x.label, count: qualScope.filter((r) => r.qualification === x.id).length }));
+  const qualItems = view.qualifications
+    .map((x) => ({ key: x.id, label: x.label, count: qualScope.filter((r) => r.qualification === x.id).length }))
+    .filter((x) => x.count > 0 || qual === x.key);
   const noQualCount = qualScope.filter((r) => !r.qualification).length;
   if (noQualCount) qualItems.push({ key: NO_THEME, label: '未分類', count: noQualCount });
   const coverItems = view.coverCategories.map((category) => ({

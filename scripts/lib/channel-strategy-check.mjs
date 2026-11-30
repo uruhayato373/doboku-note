@@ -55,17 +55,42 @@ function actualPriceRows(products, articlePrices = {}) {
       if (COCONALA_STATUSES.has(c.status) && c.priceYen > 0) rows.push({ channel: 'coconala', band: null, yen: c.priceYen });
     }
   }
-  for (const yen of Object.values(articlePrices ?? {})) if (yen > 0) rows.push({ channel: 'note', band: '単品', yen });
+  const bodies = bundleBodyArticles(products, articlePrices);
+  for (const [path, yen] of Object.entries(articlePrices ?? {})) if (yen > 0) rows.push({ channel: 'note', band: '単品', yen, bundleBody: bodies.has(path) });
   return rows;
 }
 
+const notePriceOf = (c) => {
+  const m = /^¥\s?(\d[\d,]*)/.exec(String(c?.price ?? ''));
+  return m ? yenOf(m[1]) : null;
+};
+
 /**
- * チャネルごとの実際の価格の帯（最小〜最大と件数）。note は単品・マガジン・パックに分ける。価格を 1 件も読めないチャネルは空配列。
+ * パック・マガジンの商品の本体として売っている記事（その商品の members に直接入り、商品と同じ価格で売る記事）のパス。
+ * 記事 1 本でセットそのものを売る形で、単品の価格ではない（2026-12-01: まるごとパック 3 本が単品の帯を ¥11,800 まで広げた）。
+ * 価格の大きさでは切らず、商品との結び付きで判定する。
+ * @returns {Set<string>}
+ */
+export function bundleBodyArticles(products, articlePrices = {}) {
+  const out = new Set();
+  for (const p of products ?? []) {
+    if (p.channel !== 'note' || !['pack', 'magazine'].includes(p.tier)) continue;
+    const price = notePriceOf(p.catalog);
+    if (price == null) continue;
+    for (const path of p.members ?? []) if (articlePrices?.[path] === price) out.add(path);
+  }
+  return out;
+}
+
+/**
+ * チャネルごとの実際の価格の帯（最小〜最大と件数）。note は単品・マガジン・パックに分け、単品からはセットの本体の記事（bundleBodyArticles）を除く。価格を 1 件も読めないチャネルは空配列。
  * @returns {Record<string, Array<{ label: string|null, min: number, max: number, count: number }>>}
  */
 export function actualPriceBands(products, articlePrices = {}) {
   const out = { note: [], kindle: [], coconala: [] };
   for (const r of actualPriceRows(products, articlePrices)) {
+    // セットの本体の記事は、単品の帯に入れない（商品の側の帯に同じ価格で入っている）
+    if (r.bundleBody) continue;
     let band = out[r.channel].find((b) => b.label === r.band);
     if (!band) out[r.channel].push((band = { label: r.band, min: r.yen, max: r.yen, count: 0 }));
     band.min = Math.min(band.min, r.yen);

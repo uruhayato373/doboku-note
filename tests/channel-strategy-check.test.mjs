@@ -2,7 +2,7 @@
 // 2026-11-30 に note の価格とココナラの出品を作り替えたとき、fourP.price・fourC.cost の文が古いまま、どの検査も落ちなかった。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { actualPriceBands, actualPrices, channelPriceMismatches, yenTokens } from '../scripts/lib/channel-strategy-check.mjs';
+import { actualPriceBands, actualPrices, bundleBodyArticles, channelPriceMismatches, yenTokens } from '../scripts/lib/channel-strategy-check.mjs';
 import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { loadProducts } from '../scripts/lib/product-registry.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -91,4 +91,29 @@ test('actualPriceBands: チャネルごとの最小〜最大。note は型で分
   assert.deepEqual(b.coconala, [{ label: null, min: 2000, max: 5000, count: 3 }]);
   // 読めないチャネルは 0 円の帯を作らず空にする
   assert.deepEqual(actualPriceBands([], {}), { note: [], kindle: [], coconala: [] });
+});
+
+test('回帰: パックの本体として売る記事は単品の帯に入れない（照合の集合には残す）', () => {
+  const body = 'content/note/x/magazines/まるごとパック/article.md';
+  const inPack = 'content/note/x/magazines/まるごとパック/01/article.md';
+  const list = [
+    { id: 'pack', channel: 'note', tier: 'pack', catalog: { price: '¥11,800（二次まるごと）', published: true }, members: [body, inPack] },
+    { id: 'mag', channel: 'note', tier: 'magazine', catalog: { price: '¥1,480', published: true }, members: [] },
+  ];
+  // 高いだけの単品（どの商品の本体でもない）は単品のまま。価格の大きさでは切らない
+  const prices = { [body]: 11800, [inPack]: 980, 'content/note/x/高い単品/article.md': 11800 };
+  assert.deepEqual([...bundleBodyArticles(list, prices)], [body]);
+  const b = actualPriceBands(list, prices);
+  assert.deepEqual(b.note.find((x) => x.label === '単品'), { label: '単品', min: 980, max: 11800, count: 2 });
+  assert.deepEqual(actualPriceBands(list, { [body]: 11800, [inPack]: 980 }).note.find((x) => x.label === '単品'), { label: '単品', min: 980, max: 980, count: 1 });
+  assert.ok(actualPrices(list, { [body]: 11800 }).note.has(11800));
+});
+
+test('実データ: 単品の帯はセットの本体の記事を含まない', () => {
+  const { products: real, articlePrices: realPrices } = loadProducts();
+  const bodies = bundleBodyArticles(real, realPrices);
+  const single = actualPriceBands(real, realPrices).note.find((x) => x.label === '単品');
+  assert.ok(single && single.count > 0, '単品を 1 件も読めない');
+  const packMax = Math.max(...[...bodies].map((path) => realPrices[path]), 0);
+  if (bodies.size) assert.ok(single.max < packMax, `単品の上端 ${single.max} がセットの本体 ${packMax} 以上`);
 });
