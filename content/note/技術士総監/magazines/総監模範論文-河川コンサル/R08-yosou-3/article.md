@@ -9,7 +9,7 @@ noteId: "n3aee613f974f"
 title: "令和8年度 総監記述式 模範論文｜河川コンサル版（老朽化インフラ・予防保全／R8予想③）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -230,8 +230,8 @@ R8 予想テーマ × 河川コンサルペルソナでは、以下の 4 点が�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-3) — 河川コンサルの A 案・B 案で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-3) — 河川コンサル特有の「情 × 社環」「人 × 経」「安 × 経」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-3&utm_term=n3aee613f974f) — 河川コンサルの A 案・B 案で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-3&utm_term=n3aee613f974f) — 河川コンサル特有の「情 × 社環」「人 × 経」「安 × 経」トレードオフの解決フレーム集
 
 ---
 

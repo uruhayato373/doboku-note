@@ -8,7 +8,7 @@ noteId: n70c66ef964c0
 title: "令和8年度 総監記述式 模範論文｜自治体 砂防担当版（資源循環・サプライチェーン強靭化／R8予想②）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体砂防担当
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 砂防担当"
@@ -228,8 +228,8 @@ R8 予想テーマ × 砂防担当ペルソナでは、以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-2) — 砂防ダム維持管理・急傾斜地整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-2) — 砂防特有の「社環 × 経」「経 × 情」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-2&utm_term=n70c66ef964c0) — 砂防ダム維持管理・急傾斜地整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-2&utm_term=n70c66ef964c0) — 砂防特有の「社環 × 経」「経 × 情」トレードオフの解決フレーム集
 
 ---
 

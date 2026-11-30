@@ -10,7 +10,7 @@ noteUrl: "https://note.com/dobokunote/n/nf1531b01dc71"
 noteId: "nf1531b01dc71"
 title: "技術士 建設部門｜鉄道 R08 選択科目II-2 模範解答（II-2-1・II-2-2）"
 notePublishedAt: "2026-11-09"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜鉄道 R08 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

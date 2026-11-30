@@ -9,7 +9,7 @@ noteId: "n8369c2156f3f"
 title: "令和8年度 総監記述式 模範論文｜自治体 契約・調達担当版（経済安保・供給網強靱化／R8予想⑥）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 契約調達"
@@ -239,8 +239,8 @@ R8 予想テーマ × 契約・調達担当ペルソナでは、以下の 4 点�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r08-yosou-6) — 契約調達担当の A 案・B 案で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r08-yosou-6) — 調達担当特有の「経 × 安」「経 × 社環」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r08-yosou-6&utm_term=n8369c2156f3f) — 契約調達担当の A 案・B 案で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r08-yosou-6&utm_term=n8369c2156f3f) — 調達担当特有の「経 × 安」「経 × 社環」トレードオフの解決フレーム集
 
 ---
 

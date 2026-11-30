@@ -10,7 +10,7 @@ year: R05
 subject: sewerage
 exam_type: III
 title: "技術士 上下水道部門｜下水道 R05 選択科目III 模範解答"
-price: 780
+price: 1480
 coverTitle: "技術士 上下水道部門｜下水道 R05 選択科目III 模範解答"
 utmCampaign: pe-water-secondary
 cover:

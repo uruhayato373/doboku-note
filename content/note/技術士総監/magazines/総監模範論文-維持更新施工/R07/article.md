@@ -17,7 +17,7 @@ noteUrl: "https://note.com/dobokunote/n/n196d8a9f4f94"
 noteId: "n196d8a9f4f94"
 notePublishedAt: "2026-09-19"
 noteStatus: published
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜維持更新施工"

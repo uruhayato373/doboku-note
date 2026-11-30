@@ -9,7 +9,7 @@ noteUrl: "https://note.com/dobokunote/n/n9d9bdcfa422f"
 noteId: "n9d9bdcfa422f"
 title: "技術士 建設部門｜鉄道 R05 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-17"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜鉄道 R05 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

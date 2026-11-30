@@ -11,7 +11,7 @@ noteUrl: "https://note.com/dobokunote/n/n4448dca0797f"
 noteId: "n4448dca0797f"
 title: "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目III 予想問題＋模範解答"
 notePublishedAt: "2026-06-15"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目III 予想問題＋模範解答"
 utmCampaign: pe-construction-secondary
 cover:

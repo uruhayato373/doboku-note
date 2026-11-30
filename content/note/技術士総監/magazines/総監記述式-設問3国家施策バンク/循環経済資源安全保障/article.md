@@ -1,7 +1,7 @@
 ---
 notePricing: paid
 noteContentType: product
-price: 780
+price: 1480
 paidBoundary: "国家施策オプション"
 noteStatus: published
 noteUrl: https://note.com/dobokunote/n/n2c0a4227f49f

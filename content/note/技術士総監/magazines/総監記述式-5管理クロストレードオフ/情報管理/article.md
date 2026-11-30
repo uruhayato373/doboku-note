@@ -9,7 +9,7 @@ noteId: "nc9a3d01b8129"
 title: "総監記述式｜情報管理 × 他4管理のトレードオフと解決策"
 notePublishedAt: "2026-06-01"
 coverTitle: ["5管理クロストレードオフ", "情報管理 × 他4管理"]
-price: 780
+price: 1480
 paidBoundary: "情報 × 安全"
 noteStatus: published
 cover:

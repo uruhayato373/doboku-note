@@ -9,7 +9,7 @@ title: "令和8年度 総監記述式 模範論文｜道路橋梁コンサル版
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-道路橋梁コンサル
-price: 780
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"
@@ -236,8 +236,8 @@ R8 予想テーマ × 道路橋梁コンサルペルソナでは、以下の 4 �
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-5) — 橋梁長寿命化・道路改良設計で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-5) — 受注者固有の「情報 × 経済性」「情報 × 人的資源」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-5&utm_term=n83e70cc35432) — 橋梁長寿命化・道路改良設計で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-5&utm_term=n83e70cc35432) — 受注者固有の「情報 × 経済性」「情報 × 人的資源」トレードオフの解決フレーム集
 
 ---
 

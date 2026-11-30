@@ -9,7 +9,7 @@ noteId: nb4e6f088f0e8
 title: "令和8年度 総監記述式 R8予想問題｜AI社会 × 情報ガバナンス"
 notePublishedAt: 2026-05-25
 coverTitle: ["R8予想問題", "AI社会と情報ガバナンス"]
-price: 780
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜設問3"

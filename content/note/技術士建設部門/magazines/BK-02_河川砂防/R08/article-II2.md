@@ -10,7 +10,7 @@ noteUrl: "https://note.com/dobokunote/n/n4c84f9500f9e"
 noteId: "n4c84f9500f9e"
 title: "技術士 建設部門｜河川・砂防及び海岸・海洋 R08 選択科目II-2 模範解答（II-2-1・II-2-2）"
 notePublishedAt: "2026-11-09"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜河川・砂防及び海岸・海洋 R08 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

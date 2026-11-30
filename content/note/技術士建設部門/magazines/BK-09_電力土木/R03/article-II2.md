@@ -9,7 +9,7 @@ noteUrl: "https://note.com/dobokunote/n/n123b13c13595"
 noteId: "n123b13c13595"
 title: "技術士 建設部門｜電力土木 R03 選択科目II-2 模範解答（II-2-1・II-2-2の両方）"
 notePublishedAt: "2026-06-17"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜電力土木 R03 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

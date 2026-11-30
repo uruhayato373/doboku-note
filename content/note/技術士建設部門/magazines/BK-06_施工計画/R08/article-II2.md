@@ -10,7 +10,7 @@ noteId: "n99dc4e825a72"
 noteStatus: published
 title: "技術士 建設部門｜施工計画、施工設備及び積算 R08 選択科目II-2 模範解答（II-2-1・II-2-2）"
 notePublishedAt: "2026-11-09"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜施工計画、施工設備及び積算 R08 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

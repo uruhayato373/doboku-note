@@ -17,7 +17,7 @@ noteUrl: "https://note.com/dobokunote/n/n0ac50b21485f"
 noteId: "n0ac50b21485f"
 notePublishedAt: "2026-09-20"
 noteStatus: published
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜トンネルコンサル"

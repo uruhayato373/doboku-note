@@ -17,7 +17,7 @@ noteUrl: "https://note.com/dobokunote/n/nc53742c186c4"
 noteId: "nc53742c186c4"
 notePublishedAt: "2026-11-10"
 noteStatus: published
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜上下水道施工"

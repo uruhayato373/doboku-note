@@ -17,7 +17,7 @@ noteUrl: "https://note.com/dobokunote/n/ne9c5484ce0f7"
 noteId: "ne9c5484ce0f7"
 notePublishedAt: "2026-09-20"
 noteStatus: published
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路舗装施工"

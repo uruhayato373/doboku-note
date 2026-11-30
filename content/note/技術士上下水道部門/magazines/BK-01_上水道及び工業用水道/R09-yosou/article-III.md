@@ -12,7 +12,7 @@ forecast: true
 theme: "被災後の早期復旧・過疎地域の給水の持続"
 noteStatus: published
 title: "技術士 上下水道部門｜上水道及び工業用水道 R9予想 選択科目III 模範解答"
-price: 780
+price: 1480
 coverTitle: "技術士 上下水道部門｜上水道及び工業用水道 R9予想 選択科目III 模範解答"
 utmCampaign: pe-water-secondary
 cover:

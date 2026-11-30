@@ -9,7 +9,7 @@ noteUrl: "https://note.com/dobokunote/n/n22230cdeec20"
 noteId: "n22230cdeec20"
 title: "技術士 建設部門｜建設環境 R04 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-16"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜建設環境 R04 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

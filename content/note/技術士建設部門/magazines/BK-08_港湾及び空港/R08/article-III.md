@@ -10,7 +10,7 @@ noteUrl: "https://note.com/dobokunote/n/ndebefeb944fc"
 noteId: "ndebefeb944fc"
 title: "技術士 建設部門｜港湾及び空港 R08 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-11-09"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜港湾及び空港 R08 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

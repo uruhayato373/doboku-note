@@ -12,7 +12,7 @@ noteId: "n26297aa46164"
 title: "技術士 建設部門｜電力土木 R8予想 選択科目III 予想問題＋模範解答"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜電力土木 R8予想 選択科目III 予想問題＋模範解答"
 utmCampaign: pe-construction-secondary
 cover:

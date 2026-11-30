@@ -10,7 +10,7 @@ noteUrl: "https://note.com/dobokunote/n/ne337da816a9d"
 noteId: "ne337da816a9d"
 title: "技術士 建設部門｜道路 R06 選択科目II-1 模範解答（全4設問）"
 notePublishedAt: "2026-08-12"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜道路 R06 選択科目II-1 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

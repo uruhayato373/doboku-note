@@ -9,7 +9,7 @@ noteUrl: "https://note.com/dobokunote/n/n5704dfc67066"
 noteId: "n5704dfc67066"
 title: "技術士 建設部門｜電力土木 R04 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-17"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜電力土木 R04 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

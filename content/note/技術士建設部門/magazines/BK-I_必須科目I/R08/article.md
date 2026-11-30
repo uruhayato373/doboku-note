@@ -10,7 +10,7 @@ noteUrl: "https://note.com/dobokunote/n/nffbdcd25eaf7"
 noteId: "nffbdcd25eaf7"
 title: "技術士 建設部門｜必須科目 I R08 模範解答"
 notePublishedAt: "2026-11-09"
-price: 780
+price: 1480
 coverTitle: "技術士 建設部門｜必須科目 I R08 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

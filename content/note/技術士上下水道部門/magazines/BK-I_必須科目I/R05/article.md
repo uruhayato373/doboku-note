@@ -8,7 +8,7 @@ noteUrl: "https://note.com/dobokunote/n/ne7ae59f5318e"
 year: R05
 subject: required
 exam_type: I
-price: 780
+price: 1480
 noteStatus: published
 title: "技術士 上下水道部門｜必須科目 I R05 模範解答"
 coverTitle: "技術士 上下水道部門｜必須科目 I R05 模範解答"

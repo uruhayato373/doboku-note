@@ -8,7 +8,7 @@ noteId: nac04b7c0f4fe
 title: "令和8年度 総監記述式 模範論文｜自治体 公園緑地担当版（資源循環・公園施設の持続可能な更新管理／R8予想②）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体公園緑地担当
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"
@@ -228,8 +228,8 @@ R8 予想テーマ × 公園緑地担当ペルソナでは、以下の 4 点が�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-2) — 公園施設維持管理・新設整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-2) — 公園緑地特有の「社環 × 経」「安 × 経」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-2&utm_term=nac04b7c0f4fe) — 公園施設維持管理・新設整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-2&utm_term=nac04b7c0f4fe) — 公園緑地特有の「社環 × 経」「安 × 経」トレードオフの解決フレーム集
 
 ---
 

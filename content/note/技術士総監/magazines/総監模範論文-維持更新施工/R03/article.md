@@ -18,7 +18,7 @@ noteId: "nd411f1d72fdb"
 notePublishedAt: "2026-09-19"
 noteStatus: published
 noteDraftId: nd411f1d72fdb
-price: 500
+price: 1480
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜維持更新施工"
