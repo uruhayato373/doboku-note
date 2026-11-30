@@ -167,3 +167,32 @@ export function igPackToStage({ posted, scheduled = false }) {
   if (scheduled) return 'scheduled';
   return 'draft';
 }
+
+/**
+ * 状態の細目（共通ステージは変えず、同じステージに入るネイティブ状態を画面で見分けるための補助ラベル）。
+ * Kindle の ready（出品できる・運営者の承認待ち）と in_review（KDP の審査中）はどちらも review、
+ * ココナラの paused は理由（不在の一時休止 / 廃止）で意味が分かれる。細目の無い状態は null。
+ * attention は「人が動く番」の行（下書きのまま・承認待ち・理由の無い休止）。
+ * @param {string} channel
+ * @param {string} status ネイティブ status
+ * @param {string|null} [pauseReason]
+ * @returns {{ key: string, label: string, attention: boolean }|null}
+ */
+export function stageDetail(channel, status, pauseReason = null) {
+  if (channel === 'kindle') {
+    if (status === 'ready') return { key: 'approval', label: '承認待ち', attention: true };
+    if (status === 'in_review') return { key: 'in_review', label: '審査中', attention: false };
+    return null;
+  }
+  if (channel === 'coconala') {
+    if (status === 'draft') return { key: 'draft', label: '下書き', attention: true };
+    if (status === 'paused') {
+      if (pauseReason === 'absence') return { key: 'paused', label: '休止（不在）', attention: false };
+      if (pauseReason === 'retired') return { key: 'retired', label: '廃止', attention: false };
+      return { key: 'paused', label: '休止（理由なし）', attention: true };
+    }
+    if (status === 'archived') return { key: 'retired', label: '廃止', attention: false };
+    return null;
+  }
+  return null;
+}

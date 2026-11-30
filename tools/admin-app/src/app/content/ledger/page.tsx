@@ -6,7 +6,7 @@ import {
 import { PageHead } from '@/components/ui';
 import { channelById, type AdminChannelId } from '@/lib/channel-registry';
 import { loadLedgerView, type LedgerRow } from '@/lib/ledger';
-import { ctaDrift, drift, inState, jst, STATES, type Drift } from '@/lib/ledger-status';
+import { attentionRank, ctaDrift, DETAIL_STATES, drift, inState, jst, STATES, type Drift } from '@/lib/ledger-status';
 import { datasetPath } from '../../../../../../scripts/lib/datasets.mjs';
 import { DriftBadge } from './drift-badge';
 import { yen } from '@/lib/format';
@@ -19,16 +19,32 @@ export const dynamic = 'force-dynamic';
  * note の記事・導線・ココナラの照合は索引（npm run content-ledger）だけを読む。状態の判定は lib/ledger-status.ts。
  */
 
-type Query = { t?: string; c?: string; s?: string; cv?: string };
+type Query = { t?: string; q?: string; c?: string; s?: string; cv?: string };
 const NO_THEME = '__none';
 const NO_COVER = '__none';
 
-/** 販売列。note の有料記事・マガジンだけ数える。販売ログを読めないときは 0 件ではなく「?」 */
-function SalesCell({ r, salesOk }: { r: LedgerRow; salesOk: boolean }) {
-  if (r.channel !== 'note' || r.price === '無料') return <>—</>;
-  if (!salesOk) return <StatusBadge tone="bad" title={`${datasetPath('note.sales')} を読めない`}>?</StatusBadge>;
+const SALES_SOURCE: Record<string, string> = { note: 'note.sales', coconala: 'coconala.orders', kindle: 'kdp.royalties' };
+
+/** 売れる状態になったことのない行（無料の note・下書きのココナラ・KDP に出していない本）は販売を数えない */
+function sellable(r: LedgerRow): boolean {
+  if (r.sales) return true;
+  if (r.channel === 'note') return r.price !== '無料';
+  return r.published || r.ended;
+}
+
+/**
+ * 販売列。note＝販売額、ココナラ＝納品済み・完了の受注、Kindle＝受取（件数は記録に無い）。
+ * 記録を読めないときは 0 件ではなく「?」
+ */
+function SalesCell({ r, salesOk }: { r: LedgerRow; salesOk: Record<string, boolean> }) {
+  if (!sellable(r)) return <>—</>;
+  if (!salesOk[r.channel]) return <StatusBadge tone="bad" title={`${datasetPath(SALES_SOURCE[r.channel] ?? 'note.sales')} を読めない`}>?</StatusBadge>;
   if (!r.sales) return <span className="text-muted-foreground">0</span>;
-  return <span className="text-foreground" title={`最後に売れた日 ${r.sales.lastDate}`}>{r.sales.count} 件 {yen(r.sales.revenue)}</span>;
+  return (
+    <span className="text-foreground" title={`最後に売れた${r.channel === 'kindle' ? '月' : '日'} ${r.sales.lastDate}`}>
+      {r.sales.count != null ? `${r.sales.count} 件 ` : '受取 '}{yen(r.sales.revenue)}
+    </span>
+  );
 }
 
 const DRIFT_LABEL: Record<Drift['state'], string> = { ok: '済', drift: 'ずれ', blocked: '止', unknown: '?', none: '—' };
@@ -55,25 +71,29 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
   const channel = one(sp.c);
   const state = one(sp.s);
   const cover = one(sp.cv);
-  const now: Query = { t: theme ?? undefined, c: channel ?? undefined, s: state ?? undefined, cv: cover ?? undefined };
+  const qual = one(sp.q);
+  const now: Query = { t: theme ?? undefined, q: qual ?? undefined, c: channel ?? undefined, s: state ?? undefined, cv: cover ?? undefined };
 
   const view = loadLedgerView();
   // 終了した商品（ココナラのアーカイブ済み）は既定で隠す。状態「終了」を選んだときだけ出す
-  const everything = view.rows;
+  // 問題のある行を上に（ずれ・止まっている → 未分類 → 人が動く番）。同じ優先の中は元の並びのまま
+  const everything = view.rows.map((r, i) => ({ r, i, rank: attentionRank(r) })).sort((a, b) => a.rank - b.rank || a.i - b.i).map((x) => x.r);
   const all = state === 'ended' ? everything : everything.filter((r) => !r.ended);
   const hiddenEnded = everything.filter((r) => r.ended && (!channel || r.channel === channel)).length;
 
   const matchTheme = (r: LedgerRow) => !theme || (theme === NO_THEME ? r.themes.length === 0 : r.themes.includes(theme));
+  const matchQual = (r: LedgerRow) => !qual || (qual === NO_THEME ? !r.qualification : r.qualification === qual);
   const matchChannel = (r: LedgerRow) => !channel || r.channel === channel;
   const matchState = (r: LedgerRow) => !state || inState(r, state);
   const matchCover = (r: LedgerRow) => !cover || (r.channel === 'note' && r.kind === '記事' && (cover === NO_COVER ? !r.coverCategory : r.coverCategory === cover));
 
-  const rows = all.filter((r) => matchTheme(r) && matchChannel(r) && matchState(r) && matchCover(r));
+  const rows = all.filter((r) => matchTheme(r) && matchQual(r) && matchChannel(r) && matchState(r) && matchCover(r));
   // 各 facet の件数は「自分以外の facet を適用した後」で数える（/content/note と同じ）
-  const themeScope = all.filter((r) => matchChannel(r) && matchState(r) && matchCover(r));
-  const channelScope = all.filter((r) => matchTheme(r) && matchState(r) && matchCover(r));
-  const stateScope = all.filter((r) => matchTheme(r) && matchChannel(r) && matchCover(r));
-  const coverScope = all.filter((r) => matchTheme(r) && matchChannel(r) && matchState(r) && r.channel === 'note' && r.kind === '記事');
+  const themeScope = all.filter((r) => matchQual(r) && matchChannel(r) && matchState(r) && matchCover(r));
+  const channelScope = all.filter((r) => matchTheme(r) && matchQual(r) && matchState(r) && matchCover(r));
+  const stateScope = all.filter((r) => matchTheme(r) && matchQual(r) && matchChannel(r) && matchCover(r));
+  const qualScope = all.filter((r) => matchTheme(r) && matchChannel(r) && matchState(r) && matchCover(r));
+  const coverScope = all.filter((r) => matchTheme(r) && matchQual(r) && matchChannel(r) && matchState(r) && r.channel === 'note' && r.kind === '記事');
 
   const themeCounts = new Map<string, number>();
   for (const r of themeScope) for (const t of r.themes.length ? r.themes : [NO_THEME]) themeCounts.set(t, (themeCounts.get(t) ?? 0) + 1);
@@ -81,12 +101,18 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
     .sort((a, b) => b[1] - a[1])
     .map(([key, count]) => ({ key, count, label: key === NO_THEME ? '未分類' : view.themeLabel(key) }));
   const channelItems = view.channels.map((c) => ({ key: c.id, label: c.label, count: channelScope.filter((r) => r.channel === c.id).length }));
-  const stateItems = STATES.map((s) => ({
-    ...s,
-    count: s.key === 'ended'
-      ? everything.filter((r) => r.ended && matchTheme(r) && matchChannel(r) && matchCover(r)).length
-      : stateScope.filter((r) => inState(r, s.key)).length,
-  }));
+  const stateItems = [
+    ...STATES.map((s) => ({
+      ...s,
+      count: s.key === 'ended'
+        ? everything.filter((r) => r.ended && matchTheme(r) && matchQual(r) && matchChannel(r) && matchCover(r)).length
+        : stateScope.filter((r) => inState(r, s.key)).length,
+    })),
+    ...DETAIL_STATES.map((s) => ({ ...s, count: stateScope.filter((r) => inState(r, s.key)).length })).filter((s) => s.count > 0 || state === s.key),
+  ];
+  const qualItems = view.qualifications.map((x) => ({ key: x.id, label: x.label, count: qualScope.filter((r) => r.qualification === x.id).length }));
+  const noQualCount = qualScope.filter((r) => !r.qualification).length;
+  if (noQualCount) qualItems.push({ key: NO_THEME, label: '未分類', count: noQualCount });
   const coverItems = view.coverCategories.map((category) => ({
     key: category.id,
     label: category.label,
@@ -98,18 +124,19 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
   const channelLabel = new Map(view.channels.map((c) => [c.id, c.label]));
   const blockerLabel = (id: string | null) => (id ? view.blockers[id]?.label ?? id : undefined);
   const tools = channel ? channelById(channel as AdminChannelId)?.tabs ?? [] : [];
-  const filtered = Boolean(theme || channel || state || cover);
+  const filtered = Boolean(theme || qual || channel || state || cover);
   // チャネルで絞ったら列は同じ値だけになるので出さない。note だけは記事とマガジンが混ざるので種類を出す
   const kindCol = !channel ? 'チャネル' : channel === 'note' ? '種類' : null;
   const indexStale = view.index.generatedAt ? Date.now() - Date.parse(view.index.generatedAt) > 6 * 3_600_000 : false;
-  const title = [theme ? (theme === NO_THEME ? '未分類' : view.themeLabel(theme)) : null, channel ? channelLabel.get(channel) : null, cover ? view.coverCategoryLabel(cover === NO_COVER ? null : cover) : null]
+  const title = [theme ? (theme === NO_THEME ? '未分類' : view.themeLabel(theme)) : null, qual && !theme ? view.qualificationLabel(qual === NO_THEME ? null : qual) : null, channel ? channelLabel.get(channel) : null, cover ? view.coverCategoryLabel(cover === NO_COVER ? null : cover) : null]
     .filter(Boolean).join(' × ');
 
   const columns: DataTableColumn[] = [
     { key: 'title', label: 'タイトル' },
+    ...(qual && qual !== NO_THEME ? [] : [{ key: 'qualification', label: '資格' }]),
     ...(kindCol ? [{ key: 'kind', label: kindCol }] : []),
     { key: 'price', label: '価格' },
-    { key: 'sales', label: <span title={`note の販売履歴（${datasetPath('note.sales')}）の累計。マガジンは id、単品記事は題名で照合。マウスで最後に売れた日`}>販売</span> },
+    { key: 'sales', label: <span title="累計。note＝販売額／ココナラ＝納品済み・完了の受注の販売額／Kindle＝受取（件数の記録は無い）。マウスで最後に売れた日">販売</span> },
     { key: 'stage', label: '状態' },
     { key: 'body', label: <span title="公開ページが正本どおりか。note＝原稿の本文・タグ（同期の判定）／ココナラ＝タイトル・キャッチコピー・本文・販売状態（公開ページの照合）。済／ずれ（マウスで理由）／止＝反映できない／?＝照合していない">本文</span> },
     { key: 'image', label: <span title="note＝カバー画像が原稿どおりか／ココナラ＝承認済みの POP 画像が登録されているか">画像</span> },
@@ -121,15 +148,16 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
     const body = drift(r, 'body', blockerLabel);
     const image = drift(r, 'cover', blockerLabel);
     const cta = ctaDrift(r);
-    const paidNote = r.channel === 'note' && r.price !== '無料';
+    const stageLabel = r.detail?.label ?? r.stageLabel;
     return {
       id: r.key,
       values: {
         title: r.magazine ? `${r.title} ${r.magazine}` : r.title,
         kind: channel ? r.kind : `${channelLabel.get(r.channel) ?? r.channel}・${r.kind}`,
         price: r.price ?? null,
-        sales: !paidNote || !view.salesOk ? null : (r.sales?.revenue ?? 0),
-        stage: r.stageLabel,
+        qualification: r.qualification ? view.qualificationLabel(r.qualification) : null,
+        sales: !sellable(r) || !view.salesOk[r.channel] ? null : (r.sales?.revenue ?? 0),
+        stage: stageLabel,
         body: DRIFT_LABEL[body.state],
         image: DRIFT_LABEL[image.state],
         cta: DRIFT_LABEL[cta.state],
@@ -143,7 +171,9 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
                 { label: 'テーマ', value: themes },
                 { label: 'カバー分類', value: coverLabel === '—' ? null : coverLabel },
                 { label: '収録マガジン', value: r.magazine },
+                { label: '資格', value: r.qualification ? view.qualificationLabel(r.qualification) : null },
                 { label: '価格のずれ', value: r.live?.price.length ? r.live.price.join(' / ') : null },
+                { label: '価格の履歴', value: r.priceHistory.length ? <ul className="text-xs">{r.priceHistory.map((h) => <li key={h}>{h}</li>)}</ul> : null },
                 { label: '詳細', value: r.detailHref ? <Link href={r.detailHref}>開く</Link> : null },
                 { label: '公開ページ', value: r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer">開く</a> : null },
               ]}
@@ -158,7 +188,10 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
           </span>
         ),
         sales: <SalesCell r={r} salesOk={view.salesOk} />,
-        stage: <StatusBadge tone={r.published ? 'good' : 'neutral'}>{r.stageLabel}</StatusBadge>,
+        qualification: r.qualification
+          ? <span className="text-muted-foreground">{view.qualificationLabel(r.qualification)}</span>
+          : r.kind === '記事' ? <>—</> : <StatusBadge tone="warn">未分類</StatusBadge>,
+        stage: <StatusBadge tone={r.published ? 'good' : r.detail?.attention ? 'warn' : 'neutral'}>{stageLabel}</StatusBadge>,
         body: <DriftBadge {...body} />,
         image: <DriftBadge {...image} />,
         cta: <DriftBadge {...cta} />,
@@ -183,6 +216,7 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
             · <StatusBadge tone="warn">記事の販売 {view.unmatchedSales.reduce((a, u) => a + u.count, 0)} 件は原稿に当たらない</StatusBadge>
           </span>
         ) : null}
+        {view.unmatchedCoconalaOrders ? <span>· <StatusBadge tone="warn">ココナラの受注 {view.unmatchedCoconalaOrders} 件は出品に当たらない</StatusBadge></span> : null}
         {tools.map((t) => <Link key={t.href} href={t.href}>{t.label}</Link>)}
         {theme && view.lineupQualifications.has(theme.split(':')[0]) ? <Link href={`/content/lineup?q=${theme.split(':')[0]}`}>商品ラインナップ</Link> : null}
       </p>
@@ -205,6 +239,7 @@ export default async function LedgerPage({ searchParams }: { searchParams: Promi
     <>
       <FacetHead clearHref={filtered ? '/content/ledger' : null} />
       <Facet title="テーマ" items={facetItems(now, 't', theme, themeScope.length, themeItems)} />
+      <Facet title="資格" items={facetItems(now, 'q', qual, qualScope.length, qualItems)} />
       <Facet title="カバー分類（note 記事）" items={facetItems(now, 'cv', cover, coverScope.length, coverItems)} />
       <Facet title="チャネル" items={facetItems(now, 'c', channel, channelScope.length, channelItems)} />
       <Facet title="状態" items={facetItems(now, 's', state, stateScope.length, stateItems)} />

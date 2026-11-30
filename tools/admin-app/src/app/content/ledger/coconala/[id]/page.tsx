@@ -6,7 +6,7 @@ import { PageHead } from '@/components/ui';
 import { loadLedgerView, readApprovedThumbs } from '@/lib/ledger';
 import { jstDateTime, yen } from '@/lib/format';
 import { repoPath } from '@/lib/repo-root';
-import { readCatalog, readListings } from '../../../../../../../../scripts/lib/coconala-catalog.mjs';
+import { readCatalogFromProducts as readCatalog, readListings } from '../../../../../../../../scripts/lib/coconala-catalog.mjs';
 
 export const dynamic = 'force-dynamic';
 
