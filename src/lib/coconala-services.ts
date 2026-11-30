@@ -154,7 +154,6 @@ const SERVICES_RAW = {
     priceNote: '経験記述1本の診断（書き換え案なし）・3日',
     examScope: ['civil-1', 'civil-2'],
     weeklyCapacity: 5,
-    pauseReason: null,
     listedAt: '2026-11-30',
   },
   // S2: 主力。実測（2026-07-16・coconala-research）: 添削の中央値 ¥6,500、実売の第2集団は
