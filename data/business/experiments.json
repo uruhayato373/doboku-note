@@ -4011,18 +4011,19 @@
         "minVolume": 20,
         "note": "anchor は本番反映の翌日。反映が遅れたら直す。EXP-014（同じページ群の冒頭 CTA）とは指標が別（こちらは GSC クリック）"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-11T04:02:33.621Z",
       "started_at": "2026-10-11T04:02:33.621Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "partial",
+      "learnings": "クリック 9 → 38 と増えたが、事後窓に 10/25 の試験日が入り効果を分けられない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:37.309Z",
       "actions": [
         "2026-10-11: develop へ 2a8c72436（4 本の seoTitle・description・冒頭・試験概要へのリンク）。本番反映は次のデプロイ",
         "2026-10-22: 交絡の記録。PR #1182・#1183（記事末のテーマ・法令のカード、2級の過去問から教材ガイドへのリンク）を本番反映 2026-10-22 07:41 JST（main 8aba7dc86・cloudflare-deploy run 39687564101 成功・check-production-ssr exit 0）。4 ページの題名・説明・冒頭は変えていない。判定は 10/22 の前後を分けて読む（DN-0691）",
-        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する"
+        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する",
+        "2026-12-01: close partial（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）"
       ],
       "measurements": [
         {
@@ -4132,7 +4133,7 @@
         }
       ],
       "next_check_date": "2026-11-21",
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T21:34:37.309Z"
     },
     {
       "id": "EXP-021",
@@ -4173,17 +4174,18 @@
         "minVolume": 20,
         "note": "anchor は本番反映の翌日。5 本は母数が小さい（minVolume 20）ので、insufficient-data なら表示の多い 10 本へ広げて再判定"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-11T04:02:33.621Z",
       "started_at": "2026-10-11T04:02:33.621Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "partial",
+      "learnings": "クリック 3 → 10 と方向は良いが母数が小さい。30 本へ広げた EXP-057 で確かめる（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:37.309Z",
       "actions": [
         "2026-10-11: develop へ（5 本の seoTitle・description）。本番反映は次のデプロイ",
-        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する"
+        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する",
+        "2026-12-01: close partial（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）"
       ],
       "measurements": [
         {
@@ -4293,7 +4295,7 @@
         }
       ],
       "next_check_date": "2026-11-21",
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T21:34:37.309Z"
     },
     {
       "id": "EXP-022",
@@ -8205,14 +8207,14 @@
         "minVolume": 5,
         "note": "anchor は本番反映（2026-10-22 07:41 JST）の翌日。事前窓は本試験（10/4）の前後を含み、事後は試験後なので、需要の差を差し引いて読む。同じ日に記事末のテーマ・法令のカード（#1182・#1183）も出ている"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-22T03:29:12.020Z",
       "started_at": "2026-10-22T03:29:12.020Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "no-effect",
+      "learnings": "教材カードのクリックは 0 → 0。移した配置は費用がかからないので残す（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:37.309Z",
       "next_check_date": "2026-11-23",
       "actions": [
         "2026-10-22: PR #1183 で civil-1-pastexam-essay のカードと案内文を問題1 の details の直後へ移し、試験後に安全管理の記述を見直す読者向けの案内にした（カードは増やしていない）。本番反映 2026-10-22 07:41 JST（main 8aba7dc86・cloudflare-deploy run 39687564101 成功・check-production-ssr exit 0）。本番のページでカードの参照 2 件がどの details の外にもあることを確かめた（DN-0758）"
@@ -8222,6 +8224,11 @@
           "at": "2026-10-22T03:29:12.020Z",
           "event": "start",
           "note": "DN-0758 の完了条件（本番反映日・変更前の基線・次回確認日の記録）として起票し、本番反映済みなので running にした。効果は未測定"
+        },
+        {
+          "at": "2026-11-30T21:34:37.309Z",
+          "event": "close",
+          "note": "2026-12-01: close no-effect（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）"
         }
       ],
       "measurements": [
@@ -8351,7 +8358,8 @@
           "deltaPct": null,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "updated_at": "2026-11-30T21:34:37.309Z"
     },
     {
       "id": "EXP-040",
