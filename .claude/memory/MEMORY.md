@@ -41,7 +41,7 @@
 - [他人の未コミット作業](feedback_commit_others_wip_run_ci_gate.md) — 拾う前にaudit:ci・state取りこぼし・破棄せずブランチに積む
 - [新ツール配線](feedback_new_tool_doc_wiring.md) — doc-sync・handoff抽出
 - [添削は専門家が読む](feedback_tensaku_expert_reader.md) — 専門外は推測表現・例は空欄と注記・外部誘導なし
-- [確認省略と例外](feedback_no_confirmation.md) — 課金・公開取消不可は確認・状況の問いでマージしない
+- [確認省略と例外](feedback_no_confirmation.md) — 課金・公開取消不可は確認・状況の問いでマージしない・DMは最終文面を見せて「送って」を待つ
 - [総監スコープ規律](feedback_no_pe_construction_application.md) — 教材外H2禁止・新規作らない
 - [書籍逐語禁止](feedback_no_verbatim_book_reflection.md) — 出典のみ・オリジナル散文
 - [note3点セット](feedback_note_article_three_set_dod.md) — 公開前実検証・偽成功照合
@@ -104,7 +104,7 @@
 - [動画パック](project_video_content_pipeline.md) — YouTube基盤DN-0110
 - [SNS v7・IG](project_sns_v7_pivot.md) — BS投稿のみ・論点パック
 - [チャネル年間計画](project_channel_annual_plan.md) — 枠と型の台帳を一本化・保留の解除は別判断
-- [X返信の運用](project_x_reply_trial.md) — 人が承認・毎朝の承認リスト・11/17スパム判定タグ後は1日5件・10〜25分で毎回変える
+- [X返信の運用](project_x_reply_trial.md) — 人が承認・毎朝の承認リスト・11/17スパム判定で5件→11/23に10件・間隔は毎回変える・送る前にアカウント確認
 - [X運用](project_x_account_reboot_2026_06.md) — 凍結対策・偽成功確認
 - [Xの状態は台帳](project_x_state_in_registry.md) — status.jsonは無い・承認は月次計画ごと・ログイン処理と承認/停止はエージェント不可
 - [iOSアプリ](project_ios_app_spec_v1_1.md) — 技術士・土木の2本・全年度¥1,480
