@@ -1294,6 +1294,236 @@
       ],
       "commit": {},
       "leftover": []
+    },
+    {
+      "phase": "pre",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-30T12:18:08.070Z",
+      "finishedAt": "2026-11-30T13:01:05.844Z",
+      "stages": [
+        {
+          "id": "drive",
+          "title": "Drive の読み取り（note 同期の配布 PDF）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 2
+        },
+        {
+          "id": "auth",
+          "title": "ログインの確認と入り直し",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "auth-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 70
+        },
+        {
+          "id": "a8",
+          "title": "A8 の成果（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "a8-report-due",
+              "exit": 0
+            },
+            {
+              "id": "a8-ui-run",
+              "exit": 0
+            }
+          ],
+          "durationSec": 290
+        },
+        {
+          "id": "moshimo",
+          "title": "もしもの成果（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "moshimo-report-due",
+              "exit": 0
+            }
+          ],
+          "durationSec": 17
+        },
+        {
+          "id": "kdp",
+          "title": "KDP のロイヤリティ",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "kdp-report-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 71
+        },
+        {
+          "id": "note-traffic",
+          "title": "note のアクセス（月と 2026-11-23〜2026-11-29）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 64
+        },
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 23
+        },
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "- DM 10409404: 既読の問い合わせ （対象商品不明 / 記録を commit できず退避した（5 ファイル・/Users/minamidaisuke/Library/Logs/doboku-note/weekly-collect-setaside-20261130T123704-coconala）: commit が検査で落ちた: - room 18660481: priceYen 不一致（記録 3500 vs 実体 4500） / 運用・スキーマの真実源: .claude/knowledge/reference/coconala-operations.md / [pre-commit] check-coconala-orders で失敗（33 本目・11.1 秒）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 497
+        },
+        {
+          "id": "product-sales",
+          "title": "商品別の月次販売の台帳（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "business-records",
+          "title": "月の受取額と固定費の記録（前々月と前月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1
+        },
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "failed",
+          "reason": "- 登録リクエスト: Google に未ログイン",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": null,
+              "skipped": "この回は取得していない"
+            }
+          ],
+          "durationSec": 25
+        },
+        {
+          "id": "note-status",
+          "title": "note の公開状態・マガジン・題名と価格の照合（毎週）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1159
+        },
+        {
+          "id": "note-audit",
+          "title": "note の全記事の照合（構造・タグ・本文・カード・導線。月 1 回）",
+          "status": "skipped",
+          "reason": "月 1 回（27 日ごと）の照合で、前回（2026-11-14）から 16 日。次は 2026-12-11 以降の土曜",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "note-public-view",
+          "title": "note の公開画面の照合（公開 API・全件）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 207
+        },
+        {
+          "id": "competitors",
+          "title": "競合の公開データ（四半期）",
+          "status": "skipped",
+          "reason": "今の四半期の取得が済んでいる（note 2026-11-06・ココナラ 2026-10-01）",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        }
+      ],
+      "commit": {},
+      "leftover": []
     }
   ]
 }
