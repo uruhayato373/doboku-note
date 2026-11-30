@@ -9,6 +9,8 @@
  *   3. note-magazines.ts の生成ブロックと、ペルソナ別パックの導線・カバー設定・掲載文が正本と一致（npm run product -- gen --check と同じ判定）
  *   4. 収録の意図（members＋includes を展開）と、コミット済みの収録記録の突き合わせ（公開中のマガジンだけ）
  *      未公開の原稿（noteId 無し）は数えず「公開待ち」として件数だけ出す
+ *   5. 全商品が config/product-lineup.json の rules[<channel>] のどれかに当たる（Kindle は書籍 id で引く）。
+ *      当たらない商品はラインナップの画面と売上の帰属から外れる → 規則を足す（2026-11-30 に 20 件が外れたまま緑だった）
  * exit: 0 合格 / 1 違反あり・正本 0 件（検査不成立）
  */
 import { existsSync, readFileSync } from 'node:fs';
@@ -18,6 +20,8 @@ import {
   writeCoconalaBlock, syncArticlePrices, syncMagazineTexts,
 } from '../lib/product-registry.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
+import { readDataset } from '../lib/dataset-io.mjs';
+import { unclassifiedProducts } from '../lib/product-lineup.mjs';
 import { syncIntroStandard, syncCovers, syncListings, personaPacks } from '../lib/product-note-derive.mjs';
 
 const { products, errors } = loadProducts();
@@ -126,10 +130,19 @@ for (const p of products) {
   if (extra.length) violations.push(`${p.id}: 意図に無い収録 ${extra.length} 本（${extra.slice(0, 5).join(', ')}${extra.length > 5 ? ' …' : ''}）`);
 }
 
-console.log(`[check-products] 正本 ${products.length} 件（Kindle ${kindleCount} 冊・ココナラ ${coconalaCount} 件）/ 記事の単品価格 ${articleCheck.registered} 本 / 掲載文 ${magazineCheck.matched}/${magazineCheck.files} 本を照合 / 生成ブロック ${blocks} / ペルソナ別パック ${personaCount} 本（導線の規則 ${introCheck.rules}・掲載文 ${listingCheck.files}）/ 収録を照合 ${compared} 件（公開待ちの原稿 ${pendingTotal} 本は数えない）/ 原稿と結び付かない収録 ${noteOnly.length} 本 / 違反 ${violations.length} 件`);
+// 5. ラインナップの規則の網羅
+let lineupUnclassified = [];
+try {
+  lineupUnclassified = unclassifiedProducts(readDataset(ROOT, 'config.product-lineup'), products);
+  for (const x of lineupUnclassified) violations.push(`${x.id}: ${datasetPath('config.product-lineup')} の rules.${x.channel} のどの規則にも当たらない${x.key === x.id ? '' : `（書籍 id ${x.key || '無し'} で引く）`}→ 規則を足す`);
+} catch (e) {
+  violations.push(`ラインナップの規則を照合できない（${e.message}）`);
+}
+
+console.log(`[check-products] 正本 ${products.length} 件（Kindle ${kindleCount} 冊・ココナラ ${coconalaCount} 件）/ 記事の単品価格 ${articleCheck.registered} 本 / 掲載文 ${magazineCheck.matched}/${magazineCheck.files} 本を照合 / 生成ブロック ${blocks} / ペルソナ別パック ${personaCount} 本（導線の規則 ${introCheck.rules}・掲載文 ${listingCheck.files}）/ 収録を照合 ${compared} 件（公開待ちの原稿 ${pendingTotal} 本は数えない）/ 原稿と結び付かない収録 ${noteOnly.length} 本 / ラインナップの規則 ${products.length} 件を照合・未分類 ${lineupUnclassified.length} 件 / 違反 ${violations.length} 件`);
 if (noteOnly.length) console.log(`[check-products] 原稿の noteId と結び付かない収録（note 上で同じ題名の別 ID が入っているなど）:\n  ${noteOnly.join("\n  ")}`);
 if (violations.length) {
   for (const v of violations) console.error(`  ✗ ${v}`);
   process.exit(1);
 }
-console.log('[check-products] ✓ 正本・生成ブロック・収録の意図はそろっている');
+console.log('[check-products] ✓ 正本・生成ブロック・収録の意図・ラインナップの規則はそろっている');

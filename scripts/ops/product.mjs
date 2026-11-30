@@ -11,8 +11,9 @@
  *                                                                                  #   Kindle の新しい巻は catalog.status "draft" と catalog.plans（action・date）を持たせて足す
  *   npm run product -- add-member <id> <article.md> [...]  / remove-member <id> <article.md> [...]
  *   npm run product -- fmt                                                          # 正本ファイルを正規化して書き直す
- *   npm run product -- gen [--check]                                                # 生成物を書く: note-magazines.ts の生成ブロック・Kindle の catalog.json・ココナラの coconala-services.ts・
+ *   npm run product -- gen [--check]                                                # 生成物を書く: note-magazines.ts の生成ブロック・ココナラの coconala-services.ts・
  *                                                                                  #   記事の frontmatter の price（新しい記事の price は正本へ取り込む）・掲載文の機械用の欄（--check は差分で exit 1）
+ *                                                                                  #   Kindle の生成物は無い（一覧は正本の catalog をそのまま読む。catalog.json は 2026-11-20 に廃止）
  *   npm run product -- plan [--qualification <id>] [--json]                       # 正本とコミット済みの note 収録記録の差を、note への反映計画（作成・改称・価格・収録の追加と外し・退役）で出す
  *                                                                                  #   読むだけ（note には触らない）。実行は計画の各行に書いたコマンド（承認つきの従来スクリプト）
  *   npm run product -- price <content/note/…/article.md> <円>                      # note の記事の単品価格を変える（正本と frontmatter を同時に書く）

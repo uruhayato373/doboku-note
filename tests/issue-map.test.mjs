@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildDnIndex, dnTiming, dueJudgments, issueMapProblems, issueMapRouting, judgmentDue } from '../scripts/lib/issue-map.mjs';
+import { buildClosedCardIndex, buildDnIndex, closedCandidateCards, closedCardRefs, closedDnRefs, dnTiming, dueJudgments, issueMapProblems, issueMapRouting, judgmentDue } from '../scripts/lib/issue-map.mjs';
 import { monthlyReviewCompletion } from '../scripts/lib/monthly-review-completion.mjs';
 import { weeklyReviewCompletion } from '../scripts/lib/weekly-review-completion.mjs';
 import { buildReport, reviewPeriod } from '../scripts/lib/business-direction.mjs';
@@ -100,4 +100,43 @@ test('ココナラの評価件数は公開プロフィールの台帳から指�
   const facts = buildReport(ROOT, reviewPeriod('monthly')).sources.filter((f) => f.metric === 'coconalaReviews');
   assert.equal(facts.length, 1);
   assert.ok(Number.isInteger(facts[0].value));
+});
+
+test('閉じたカードの索引: done・dropped・swept で backlog に無い DN だけ（blocked と開いているカードは入らない）', () => {
+  const backlog = '## 🟡 中 — 重要度が中くらい\n\n### [DN-0012] 開き直したカード\n';
+  const closed = buildClosedCardIndex(backlog, [
+    { id: 'DN-0010', task: '完了', at: '2026-11-20', outcome: 'done' },
+    { id: 'DN-0011', task: '取りやめ', at: '2026-11-21', outcome: 'dropped' },
+    { id: 'DN-0012', task: '閉じたあと開き直した', at: '2026-11-22', outcome: 'done' },
+    { id: 'DN-0013', task: '止まっている', at: '2026-11-23', outcome: 'blocked' },
+    { id: 'DN-0014', task: '棚卸し', at: '2026-11-24', outcome: 'swept' },
+    { id: 'DN-0010', task: '完了（古い行）', at: '2026-10-01', outcome: 'done' },
+  ]);
+  assert.deepEqual([...closed.keys()].sort(), ['DN-0010', 'DN-0011', 'DN-0014']);
+  assert.equal(closed.get('DN-0010').closedAt, '2026-11-20');
+  assert.equal(closed.get('DN-0011').outcome, 'dropped');
+});
+
+test('閉じたカードを指したままの葉・calendar・商品候補だけを列挙する（開いている DN は出さない）', () => {
+  const closed = buildClosedCardIndex('', [
+    { id: 'DN-0010', task: '完了', at: '2026-11-20', outcome: 'done' },
+    { id: 'DN-0011', task: '取りやめ', at: '2026-11-21', outcome: 'dropped' },
+  ]);
+  const map = {
+    id: 'overall',
+    branches: [{ leaves: [{ id: '1-1', dns: ['DN-0010', 'DN-0020'] }, { id: '1-2', dns: ['DN-0020'] }, { id: '1-3' }] }],
+    calendar: { columns: [{ id: 'feb-apr' }, { id: 'may-jul' }], rows: [{ id: 'pe-cem', cells: [{ mark: 'prep' }, { mark: 'hot', dns: ['DN-0011', 'DN-0020'] }] }] },
+    judgments: [{ issues: ['A1'], dns: ['DN-0010'], picture: '絵' }],
+  };
+  assert.deepEqual(closedDnRefs(map, closed), [
+    { map: 'overall', kind: 'leaf', at: '1-1', dn: 'DN-0010', outcome: 'done', closedAt: '2026-11-20' },
+    { map: 'overall', kind: 'calendar', at: 'calendar pe-cem may-jul', dn: 'DN-0011', outcome: 'dropped', closedAt: '2026-11-21' },
+  ]);
+  const demand = { candidates: [{ id: 'PC-001', card: 'DN-0011' }, { id: 'PC-002', card: 'DN-0020' }, { id: 'PC-003' }] };
+  assert.deepEqual(closedCandidateCards(demand, closed), [{ candidate: 'PC-001', dn: 'DN-0011', outcome: 'dropped', closedAt: '2026-11-21' }]);
+  const all = closedCardRefs({ maps: [map] }, demand, closed);
+  assert.equal(all.refs.length, 2);
+  assert.equal(all.candidates.length, 1);
+  assert.deepEqual(all.checked, { leafDns: 3, calendarDns: 2, candidateCards: 2, closedCards: 2 });
+  assert.deepEqual(closedCardRefs({ maps: [map] }, demand, new Map()).refs, []);
 });
