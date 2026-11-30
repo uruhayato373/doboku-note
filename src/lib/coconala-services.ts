@@ -983,6 +983,7 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）と質問への回答・定員10名',
     examScope: ['pe-construction'],
     weeklyCapacity: 10,
+    serviceUrl: '',
   },
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-pe-water-monthly': {
@@ -995,6 +996,7 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）と質問への回答・定員10名',
     examScope: ['pe-water-supply'],
     weeklyCapacity: 10,
+    serviceUrl: '',
   },
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-pe-sokan-monthly': {
@@ -1007,6 +1009,7 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）・択一の質問 月10問・定員10名',
     examScope: ['pe-comprehensive-management'],
     weeklyCapacity: 10,
+    serviceUrl: '',
   },
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-cce-monthly': {
@@ -1019,6 +1022,7 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）・択一の質問 月10問・定員10名',
     examScope: ['concrete-chief-engineer'],
     weeklyCapacity: 10,
+    serviceUrl: '',
   },
   // </generated:products coconala>
 } as const satisfies Record<string, Omit<CoconalaService, 'price'>>;
