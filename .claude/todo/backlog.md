@@ -219,6 +219,12 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1344] develop の CI が content-registry の遷移違反とテスト 2 件で赤い
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
+
+起点: 月次レビュー（2026-11-01〜2026-11-30）。ci.yml が連続失敗（Issue #1805・#1807）。11/30 の run 46424657858 で、content-registry の R07（civil-construction-1/c1-keiken-kouji-gaiyou/youtube.short.point-ryakushiki-2 の draft → rendered）と unit test の 2612（公開商品の完成画像）・3424（sales.json の全件がマスに帰属）が失敗。完了条件: develop の ci.yml が success になる。
+
+
 ### [DN-1343] ココナラの月次集計が、月末より前の取引一覧を complete の 0 件として出す
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
 
