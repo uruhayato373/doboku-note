@@ -751,10 +751,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kouzou-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.json#shorts/point-kouzou-1",
       "relatedTo": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.short.point-kouzou-1/video",
+        "cover": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.short.point-kouzou-1/cover",
+        "contact-sheet": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.short.point-kouzou-1/contact-sheet",
+        "subtitles": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.short.point-kouzou-1/subtitles"
+      },
+      "publishAt": "2026-12-03T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-30T12:55:37.113Z",
+          "digest": "be9f94cf17c2d722ce52bc63118fa6dc637deaf46b7915beb31b5f30e5f661ca"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-30T12:55:37.113Z",
+        "contentSha256": "4f500cd19c99e321693b3f5c097d7a4e47c7f1d7bd382083fda38fde06256086"
+      },
+      "times": {
+        "rendered": "2026-11-30T12:55:37.302Z"
+      }
     },
     {
       "id": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.short.point-shisaku-2",
