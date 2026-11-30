@@ -17,7 +17,7 @@
  * ---------------------------------------------------------------------------
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, readFileSync, readdirSync, rmSync, statSync, statfsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, rmSync, rmdirSync, statSync, statfsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join, relative, dirname } from 'node:path';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
@@ -47,6 +47,10 @@ import { sha256File } from '../lib/asset-storage.mjs';
 import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs';
 import { canPruneDistFile, classifyDistFile, selectKindleWork } from '../lib/kindle-dist-cache.mjs';
 import { manifestEntriesCached } from '../lib/r2-object.mjs';
+import { loadDriveConfig, loadDriveManifest, toVaultRel, vaultRelFor } from '../lib/drive-vault.mjs';
+import { loadRegistry } from '../lib/content-registry.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
+import { finishedWorks, selectAudioChunkDirs, selectVerifiedPrune } from '../lib/local-media-prune.mjs';
 
 const HOME = homedir();
 const CONFIG_PATH = join(REPO_ROOT, datasetPath('config.disk-hygiene'));
@@ -380,6 +384,9 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
       'claude-workflow-transcripts',
       'kindle-dist-cache',
       'kindle-work',
+      'content-media',
+      'video-render',
+      'audio-chunks',
     ]) {
       items.push({ id, status: 'skipped', bytes: null, detail: 'quick では未検査（npm run check-disk-hygiene で見る）', actions: [] });
     }
@@ -405,6 +412,11 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
   items.push(kindleDistCacheItem(t));
   // --- Kindle の作業ファイル（ビルドの作業フォルダ・KDP のログ・~/Downloads の写し）-----
   items.push(kindleWorkItem(t));
+  // --- 動画の素材・描画の作業場（正本は Drive。クラウドで確かめ、公開が済んだ作品だけ）-----
+  const finished = safeFinishedWorks();
+  items.push(drivePruneItem({ id: 'content-media', dir: '.tmp/media', groupId: 'content-media', finished, t }));
+  items.push(drivePruneItem({ id: 'video-render', dir: '.tmp/video-render', groupId: 'video-render-artifact', finished, t }));
+  items.push(audioChunksItem(t));
 
   // --- ChatGPT/Codex アプリ内蔵ブラウザのキャッシュ（Windows・実測 330MB）-----
   // MSIX パッケージの LocalCache 配下。ChatGPT.exe が動いている間はファイルが開かれているので触らない。
@@ -621,6 +633,82 @@ function kindleWorkItem(t, nowMs = Date.now()) {
   };
 }
 
+/** 公開がすべて済んだ作品（台帳を読めなければ空＝何も消さない）。 */
+function safeFinishedWorks() {
+  try { return finishedWorks(loadRegistry(REPO_ROOT).publications); } catch { return new Set(); }
+}
+
+/** Drive のクラウドの一覧（rclone）から、repo 相対パス → sha256 を引く関数を作る。取れなければ null。 */
+function cloudShaLookup(group, driveEntries, driveConfig) {
+  const remote = `${driveConfig.cloud.rcloneRemote}:${driveConfig.cloud.remoteRoot}/${group.vaultDir}`;
+  const r = spawnSync('rclone', ['lsjson', '--hash', '--recursive', '--files-only', remote], { encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, timeout: 300_000 });
+  if (r.status !== 0) return null;
+  const cloud = new Map(JSON.parse(r.stdout || '[]').map((x) => [x.Path.normalize('NFC'), x.Hashes?.sha256 ?? null]));
+  return (rel) => {
+    const e = driveEntries[rel];
+    if (!e) return null;
+    return cloud.get(toVaultRel(e.vaultPath ?? vaultRelFor(rel, group)).replace(`${group.vaultDir}/`, '')) ?? null;
+  };
+}
+
+/** Drive に控えがあり、クラウドで sha256 を確かめられ、公開が済んだ作品のファイルを消す項目。 */
+function drivePruneItem({ id, dir, groupId, finished, t, nowMs = Date.now() }) {
+  const abs = join(REPO_ROOT, dir);
+  if (!existsSync(abs)) return { id, status: 'ok', bytes: 0, detail: '検査 0 件（置き場が無い）', actions: [] };
+  const locals = listFiles(abs).map((p) => {
+    const st = statSync(p);
+    return { rel: relative(REPO_ROOT, p).split('\\').join('/'), abs: p, bytes: st.size, mtimeMs: st.mtimeMs };
+  });
+  const bytes = locals.reduce((sum, f) => sum + f.bytes, 0);
+  let driveConfig, driveEntries, group;
+  try {
+    driveConfig = loadDriveConfig();
+    group = driveConfig.groups.find((g) => g.id === groupId);
+    driveEntries = loadDriveManifest().entries ?? {};
+  } catch (error) {
+    return { id, status: 'warn', bytes, detail: `検査不成立: Drive の台帳を読めない（${error.message}）・何も消さない`, actions: [] };
+  }
+  const cloudSha = group && cloudShaLookup(group, driveEntries, driveConfig);
+  if (!cloudSha) return { id, status: 'warn', bytes, detail: `検査 ${locals.length} 件 / 検査不成立: Drive のクラウドの一覧を取れない（rclone）・何も消さない`, actions: [] };
+  const { prune, keep } = selectVerifiedPrune(locals, { driveEntries, cloudSha, finished, nowMs, minAgeDays: t.videoMediaMinAgeDays });
+  const byRel = new Map(locals.map((f) => [f.rel, f]));
+  const files = prune.map((rel) => byRel.get(rel));
+  const freed = files.reduce((sum, f) => sum + f.bytes, 0);
+  return {
+    id,
+    status: 'ok',
+    bytes,
+    detail: `検査 ${locals.length} 件 / 整理候補 ${files.length} 件（${bytesHuman(freed)}）/ 残す: ${Object.entries(keep).map(([k, n]) => `${k} ${n}`).join('・') || 'なし'}`,
+    actions: files.length ? [{ kind: 'rm-files', path: dir, root: abs, files: files.map((f) => f.abs), bytes: freed, reason: `Drive のクラウドで sha256 一致・公開が済んだ作品・${t.videoMediaMinAgeDays} 日超（取り戻しは npm run media -- pull）` }] : [],
+  };
+}
+
+/** 音声検査の細切れ（MP4 から作り直せる途中のファイル）。 */
+function audioChunksItem(t, nowMs = Date.now()) {
+  const root = join(REPO_ROOT, '.tmp/media');
+  const dirs = [];
+  for (const exam of listDirs(root)) for (const work of listDirs(exam)) {
+    const p = join(work, 'work/factory/audio-chunks');
+    if (existsSync(p)) dirs.push({ rel: relative(REPO_ROOT, p).split('\\').join('/'), path: p, newestMtimeMs: newestMtime(p, 1) });
+  }
+  const picked = selectAudioChunkDirs(dirs, { nowMs, minAgeDays: t.audioChunkMaxAgeDays });
+  return {
+    id: 'audio-chunks',
+    status: 'ok',
+    bytes: dirs.reduce((sum, d) => sum + (dirBytes(d.path) || 0), 0),
+    detail: `検査 ${dirs.length} 件 / 整理候補 ${picked.length} 件`,
+    actions: picked.map((d) => ({ kind: 'rm', path: d.path, bytes: dirBytes(d.path) || 0, reason: `音声検査の細切れ（${t.audioChunkMaxAgeDays} 日超・MP4 から作り直せる）` })),
+  };
+}
+
+/** files を消したあと、root の下の空になったディレクトリを消す（root 自体は残す）。 */
+function removeEmptyDirsUnder(root, dir = root) {
+  let entries;
+  try { entries = readdirSync(dir, { withFileTypes: true }); } catch { return; }
+  for (const e of entries) if (e.isDirectory()) removeEmptyDirsUnder(root, join(dir, e.name));
+  if (dir !== root && readdirSync(dir).length === 0) rmdirSync(dir);
+}
+
 // --- fix -------------------------------------------------------------------
 
 /**
@@ -643,6 +731,13 @@ export function applyFixes(items, { dryRun = true, log = console.log } = {}) {
         if (action.kind === 'inspection-failed') throw new Error('process inspection unavailable');
         if (action.kind === 'rm') {
           rmSync(action.path, { recursive: true, force: true });
+        } else if (action.kind === 'rm-files') {
+          for (const f of action.files) rmSync(f, { force: true });
+          removeEmptyDirsUnder(action.root);
+          log(`${label} — ${action.files.length} 件削除`);
+          removed += action.files.length;
+          bytes += action.bytes || 0;
+          continue;
         } else if (action.kind === 'worktree-remove') {
           // --force は使わない（untracked が残っていれば git が拒否する＝最後の砦）。
           const r =

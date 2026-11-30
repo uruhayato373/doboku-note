@@ -18,7 +18,9 @@
     "claudeCleanupMaxDays": 7,
     "codexBrowserCacheMaxBytes": 104857600,
     "kindleDistMinAgeDays": 3,
-    "kindleWorkMaxAgeDays": 7
+    "kindleWorkMaxAgeDays": 7,
+    "videoMediaMinAgeDays": 14,
+    "audioChunkMaxAgeDays": 3
   },
   "allowedWorktreeRoots": [
     ".claude/worktrees",

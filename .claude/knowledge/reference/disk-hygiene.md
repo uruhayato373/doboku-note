@@ -39,7 +39,7 @@ Codex で作業した分は永久に掃除されない（実測で Codex の wor
 
 - 置き場は **`.claude/worktrees/`（Claude）と `~/.codex/worktrees/`（Codex）だけ**。
 - **`.tmp/` に置かない**。破棄可能な出力と worktree を混在させない。
-  （掃除は `.tmp/scratch` 限定で nested Git を保護する。置き場違反は検査が FAIL にする）
+  （`resources:clean` の掃除は `.tmp/scratch` 限定で nested Git を保護する。`.tmp` の作業ファイル（Kindle・動画）は下の表の専用の項目が、正本（R2・Drive）と照合してから消す。置き場違反は検査が FAIL にする）
 - マージしたら `git worktree remove <path>` を即実行する。ブランチは残るので履歴は失われない。
 - worktree の中で `npm run build` しない。E2E に要るときだけビルドし、終わったら消す。
 - 長期に残したい worktree は `git worktree lock <path>`。自動掃除の対象から外れる。
@@ -52,7 +52,10 @@ Codex で作業した分は永久に掃除されない（実測で Codex の wor
 |---|---|---|
 | `worktrees` | マージ済み worktree | merged／作業ツリーが clean／未 lock／24 時間以上静止／その配下を cwd にしているプロセスが無い。`git worktree remove` は **`--force` を使わない**（untracked が残っていれば git が拒否する＝最後の砦） |
 | `build-artifacts` | 現在の repo の `.next` / `out` / admin `.next` と日付付き dev-backup（14日超） | `resources:clean` と共通。リンク・追跡・登録アセット・nested Git・使用中・検査不成立を保護 |
-| `tmp-scratch` | `.tmp/scratch/` の7日超 | `resources:clean` の保護条件を適用。`.tmp` の他のファイルは残す |
+| `tmp-scratch` | `.tmp/scratch/` の7日超 | `resources:clean` の保護条件を適用。`.tmp` の他のファイルは下の専用の項目だけが消す |
+| `content-media` | `.tmp/media` の素材（14 日超・`videoMediaMinAgeDays`） | 正本は Drive（group `content-media`）。Drive の台帳に行があり、手元の大きさが台帳と一致し、Drive のクラウドの実体（`rclone lsjson --hash`）が台帳の sha256 と一致し、その作品の公開がすべて published・scheduled・stopped のものだけ（`scripts/lib/local-media-prune.mjs`）。台帳に無い手元だけのもの・制作中の作品・`_brand` は残す。rclone が一覧を返さなければ何も消さない。取り戻しは `npm run media -- pull --work <exam>/<work> --commit`、管理画面は手元に無い素材を Drive のマウントから返す |
+| `video-render` | `.tmp/video-render` の描画の作業場（同上） | 正本は Drive（group `video-render-artifact`）。条件は `content-media` と同じ。公開が済んでいない作品は、毎日の公開処理（`youtube-daily-release` の `media verify-render`）が手元を読むので残す |
+| `audio-chunks` | `.tmp/media/<exam>/<work>/work/factory/audio-chunks`（3 日超・`audioChunkMaxAgeDays`） | 音声検査（`video-factory audio-check`）の細切れ。MP4 から作り直せる。2026-11-30 以降は検査が終わると自分で消す |
 | `kindle-dist-cache` | `scripts/kindle-dist` の EPUB・表紙で、非公開 R2 と同じ版か R2 より古い版（3 日超・`kindleDistMinAgeDays`） | 正本は R2。手元の版が R2 より新しい・向きが決まらない・R2 に無いものは消さず WARN（`npm run check-kindle-dist-r2` で確かめて `asset-offload` で上げる） |
 | `kindle-work` | `.tmp/kindle-*`（ビルドの作業フォルダ・候補の `kindle-pop`）・`.tmp/kdp-*`（KDP のログ・画面の控え）・`~/Downloads/kindle-*.epub|jpg`（7 日超・`kindleWorkMaxAgeDays`） | `.tmp/kindle-preview` は残す（残っているのは R2 へ上げ損ねたページ画像の目録） |
 | `playwright-cache` | repo `.local` と中央認証プロファイルの許可リスト内キャッシュ（14日超） | ブラウザ使用中・リンク・検査不成立では残す。Cookies・Local Storage・IndexedDB・Service Workerは対象外 |

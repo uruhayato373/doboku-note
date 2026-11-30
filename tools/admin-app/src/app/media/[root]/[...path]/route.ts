@@ -13,6 +13,7 @@ import { DOCS_ROOT, NOTE_CONTENT_ROOT, SITE_CONTENT_ROOT, SNS_CONTENT_ROOT } fro
  * /media/{posts|sns|note|kindle|kindlepreview|docs}/... → リポジトリ内ルートへの static serve。
  * tools/admin/lib/media.mjs の traversal ガード + MIME allowlist を移植。
  * cmedia（手元の素材）・vault（Drive の素材）は Range・HEAD に対応する（動画・音声のシーク用）。読み取り専用（GET・HEAD のみ）。
+ * cmedia は手元に無ければ vault と同じに Drive のマウントから返す（毎日の掃除が Drive で確かめて手元から消すため）。
  * book（Drive の書籍の頁画像・切り出し図）は /media/book/<書籍ディレクトリ>/(pages|crops)/<file>。Drive の台帳に reference-book-page-image として載るものだけ（シリーズ企画の画像の確認用）。
  * kindle・kindlepreview は R2 が正本: 手元に無いか手元が R2 と大きさから違う（古いキャッシュ）ときは、非公開 R2 から読んで
  *   sha256 を確かめてメモリから返す（ディスクに書かない・R2 の URL は出さない）。
@@ -86,11 +87,14 @@ function safeRealpath(p: string): string | null {
 }
 
 async function serve(req: Request, params: Promise<{ root: string; path: string[] }>, withBody: boolean) {
-  const { root, path: segs } = await params;
+  const { root: requested, path: segs } = await params;
 
   let rel: string;
   try { rel = segs.map((s) => decodeURIComponent(s)).join('/'); } catch { return text('403 Forbidden', 403); }
   if (rel.split('/').some((s) => s === '..' || s === '.' || s === '')) return text('403 Forbidden', 403);
+
+  // 手元の素材（cmedia）は毎日の掃除が Drive で確かめてから消す。手元に無ければ Drive の素材（vault）として返す
+  const root = requested === 'cmedia' && !existsSync(join(MEDIA_ROOTS.cmedia, rel)) ? 'vault' : requested;
 
   let base: string | undefined;
   let expectedBytes: number | null = null;
