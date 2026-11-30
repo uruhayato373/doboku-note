@@ -69,3 +69,23 @@ export function sharedPolicyDocs(): SharedPolicyDoc[] {
 export function sharedPolicyDoc(slug: string): SharedPolicyDoc | undefined {
   return sharedPolicyDocs().find((d) => d.slug === slug);
 }
+
+/** このリポジトリへの適用（.claude/shared-policy/application.json）。無い・壊れていれば null */
+export interface SharedPolicyApplication {
+  application: string;
+  /** 適用を具体化する戦略文書（リポジトリ相対）。無ければ null */
+  strategySource: string | null;
+}
+
+export function sharedPolicyApplication(): SharedPolicyApplication | null {
+  const root = rootById('shared-policy')?.root;
+  if (!root) return null;
+  const file = join(root, 'application.json');
+  if (!existsSync(file)) return null;
+  try {
+    const json = JSON.parse(readFileSync(file, 'utf8')) as { application?: string; strategySource?: string };
+    return json.application ? { application: json.application, strategySource: json.strategySource ?? null } : null;
+  } catch {
+    return null;
+  }
+}
