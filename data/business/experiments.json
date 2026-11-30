@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T21:34:02.819Z",
+  "updated_at": "2026-11-30T21:34:08.038Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -6578,7 +6578,7 @@
       "hypothesis": "/exam/civil-construction-2/guide/career-agent-comparison は 5 語が11〜30位（最良 16 位・表示 13）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 起票時の検索語 5 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "career",
@@ -6673,6 +6673,16 @@
             "sha": "bf8ddba48dee7cc3df5a3ff0bbabdb6eab75dd46",
             "at": "2026-10-13T05:21:24Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38350557430"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:08.038Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 29.3,
+            "post": 61
           }
         }
       ],
@@ -6810,7 +6820,10 @@
           "deltaPct": 108.2,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "順位 29.3 → 61 だが表示 17 → 6 で悪化とは言えない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:08.038Z"
     },
     {
       "id": "EXP-033",
