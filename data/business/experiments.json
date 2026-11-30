@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T21:34:18.357Z",
+  "updated_at": "2026-11-30T21:34:23.510Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -8664,7 +8664,7 @@
       "hypothesis": "/exam/civil-construction-2/guide/overview は 3 語が11〜30位（最良 11 位・表示 22）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 3 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-24",
       "searchStrategy": {
         "cluster": "qualification",
@@ -8743,6 +8743,16 @@
             "sha": "2e457ce54d6e1a98ae70139379c3a659c93bb344",
             "at": "2026-10-24T04:47:29Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/40063412113"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:23.509Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 16,
+            "post": 74
           }
         }
       ],
@@ -8859,7 +8869,10 @@
           "deltaPct": 362.5,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "順位 16 → 74 だが表示 23 → 1 で判定できない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:23.509Z"
     },
     {
       "id": "EXP-042",
