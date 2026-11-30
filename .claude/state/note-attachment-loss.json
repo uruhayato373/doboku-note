@@ -1,6 +1,16 @@
 {
   "_doc": "本文更新で添付が失われ、再添付が未了の記事を負債として持つ台帳。note-attach-batch 成功時に自動で消える。ライブ実査（check-note-attachments --live --only <noteId>）で充足が確認できた場合も、根拠を resolved に残して pending から外す。",
-  "pending": [],
+  "pending": [
+    {
+      "noteId": "n4863a5b0659b",
+      "at": "2026-11-30T07:49:35.770Z",
+      "reason": "価格変更を中止: 保存前の添付が期待を下回る 0/1（エディタが壊れている疑い）",
+      "dropped": [
+        "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/建設部門-鋼コン-R08予想-III-予想問題と模範解答.pdf"
+      ],
+      "note": "再添付するまで負債。note-attach-batch 成功時に自動で消える"
+    }
+  ],
   "resolved": [
     {
       "noteId": "nded084d4f646",
