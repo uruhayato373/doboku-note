@@ -11154,6 +11154,36 @@
       "commit": "657de32a22fe",
       "verification": "PR #1770 の CI test 緑（tests/kdp-republish-preflight.test.mjs）",
       "note": "PR #1770 で原稿差し替え後の再出版の前に確認のチェックを入れ直すようにした"
+    },
+    {
+      "id": "DN-1340",
+      "at": "2026-11-30",
+      "task": "ココナラの公開中の出品で、よくある質問の更新と削除が保存されないことがある",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "doc",
+        "ref": ".claude/knowledge/reference/coconala-operations.md"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "7c3d2e765762",
+      "verification": "4418735 の公開ページで新しい FAQ を確認",
+      "note": "現象はアーカイブ中の出品（4317349）だけで、公開中の出品（4418735）では反映された。手順書に注意を追記（PR 1806）"
+    },
+    {
+      "id": "DN-1341",
+      "at": "2026-11-30",
+      "task": "ココナラのプロフィール文を、診断と月額の添削の出品の並びに直す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "7c3d2e765762",
+      "verification": "公開の出品ページに新しい文が出て、旧い提供中・休止中の記述が無いことを確認",
+      "note": "プロフィール文を診断と月額の添削の並びに直して coconala-profile で反映（PR 1806・運営者の依頼）"
     }
   ]
 }
