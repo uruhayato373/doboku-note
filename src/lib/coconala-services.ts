@@ -799,7 +799,7 @@ const SERVICES_RAW = {
   },
   'coconala-pe-oral-qa': {
     id: 'coconala-pe-oral-qa',
-    status: 'listed',
+    status: 'paused',
     serviceUrl: 'https://coconala.com/services/4486050',
     title: '技術士口頭試験｜経歴をコンピテンシーで整理します',
     shortTitle: '技術士 口頭試験 想定質問作成',
@@ -816,6 +816,7 @@ const SERVICES_RAW = {
       priceYen: 4000,
       until: '2026-11-12',
     }],
+    pauseReason: 'retired',
   },
   // ---- コンクリート主任技士（2026-09-23・試験出品）----
   // 本試験 2026-11-29。ココナラの出品は1件・レビュー0で、空白か需要不在かを判別できない（09 §D7）。
@@ -886,7 +887,7 @@ const SERVICES_RAW = {
   // 導線は主任技士 小論文 note の冒頭と有料部分末尾（cta:coconala-custom と同型）。
   'coconala-cce-essay-tensaku': {
     id: 'coconala-cce-essay-tensaku',
-    status: 'listed',
+    status: 'paused',
     serviceUrl: 'https://coconala.com/services/4425046',
     title: 'コンクリート主任技士の小論文を添削します',
     shortTitle: 'コンクリート主任技士 小論文 添削（1課題・48時間）',
@@ -896,6 +897,7 @@ const SERVICES_RAW = {
     examScope: ['concrete-chief-engineer'],
     weeklyCapacity: 2,
     listedAt: '2026-09-29',
+    pauseReason: 'retired',
   },
   // ---- コンクリート主任技士 小論文診断（2026-11-02 新設・DN-0941）----
   // 評価が4件しかなく閲覧はあるのに注文が来ない。安い入口で評価を集める（運営者が 2026-11-02 に ¥2,000 の診断を選択）。
@@ -918,7 +920,7 @@ const SERVICES_RAW = {
   // ---- 技術士 3 部門の出品計画（2026-11-12・content/coconala/出品計画_技術士_2026-11.md）----
   'coconala-pe-gyomu-tensaku': {
     id: 'coconala-pe-gyomu-tensaku',
-    status: 'listed',
+    status: 'paused',
     title: '技術士の業務内容の詳細720字を添削します',
     shortTitle: '技術士 業務内容の詳細 添削',
     description: '技術士第二次試験の受験申込書「業務内容の詳細」（720字以内）を、元発注者の技術士がテキストで添削する。立場と役割・課題・技術的提案・成果と評価のつながりを見て、口頭試験で聞かれやすい箇所も指摘する。建設部門・上下水道部門・総合技術監理部門に対応。代筆と経験していない業務の創作はしない。合格を保証するものではない。',
@@ -928,6 +930,7 @@ const SERVICES_RAW = {
     weeklyCapacity: 3,
     listedAt: '2026-11-12',
     serviceUrl: 'https://coconala.com/services/4502273',
+    pauseReason: 'retired',
   },
   // ---- 技術士 3 部門の出品計画（2026-11-12・content/coconala/出品計画_技術士_2026-11.md）----
   'coconala-pe-construction-tensaku': {

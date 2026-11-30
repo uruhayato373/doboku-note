@@ -108,12 +108,12 @@ https://note.com/dobokunote/m/m09d20bfd9738
 
 本パックは合格を保証するものではありません。
 
-購入前に試験の全体像だけ確認したい方は、[コンクリート主任技士 試験概要](https://doboku-note.com/exam/concrete-chief-engineer/guide/overview?utm_source=note&utm_medium=referral&utm_campaign=cce-marugoto&utm_content=guide-overview)を無料で公開しています。
+購入前に試験の全体像だけ確認したい方は、[コンクリート主任技士 試験概要](https://doboku-note.com/exam/concrete-chief-engineer/guide/overview?utm_source=note&utm_medium=referral&utm_campaign=cce-marugoto&utm_content=guide-overview&utm_term=n5395599af1f8)を無料で公開しています。
 
 <!-- cta:coconala-custom -->
-自分で書いた小論文を見てほしいときは、ココナラで個別に添削しています（書き直し1回込み）。本試験前の返却は11/25（水）までの受付分です。
+自分で書いた小論文を見てほしいときは、ココナラでまず診断（判定と直す順番）を受けられます。書き直しまで見てほしい方には、月額の添削もあります。
 
-https://coconala.com/services/4425046
+https://coconala.com/services/4484121
 
 ---
 

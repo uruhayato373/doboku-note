@@ -672,7 +672,7 @@
       "order": 33,
       "catalog": {
         "id": "coconala-cce-essay-tensaku",
-        "status": "listed",
+        "status": "paused",
         "serviceUrl": "https://coconala.com/services/4425046",
         "title": "コンクリート主任技士の小論文を添削します",
         "shortTitle": "コンクリート主任技士 小論文 添削（1課題・48時間）",
@@ -683,7 +683,8 @@
           "concrete-chief-engineer"
         ],
         "weeklyCapacity": 2,
-        "listedAt": "2026-09-29"
+        "listedAt": "2026-09-29",
+        "pauseReason": "retired"
       },
       "members": [],
       "includes": [],
@@ -950,7 +951,7 @@
       "order": 35,
       "catalog": {
         "id": "coconala-pe-gyomu-tensaku",
-        "status": "listed",
+        "status": "paused",
         "title": "技術士の業務内容の詳細720字を添削します",
         "shortTitle": "技術士 業務内容の詳細 添削",
         "description": "技術士第二次試験の受験申込書「業務内容の詳細」（720字以内）を、元発注者の技術士がテキストで添削する。立場と役割・課題・技術的提案・成果と評価のつながりを見て、口頭試験で聞かれやすい箇所も指摘する。建設部門・上下水道部門・総合技術監理部門に対応。代筆と経験していない業務の創作はしない。合格を保証するものではない。",
@@ -963,7 +964,8 @@
         ],
         "weeklyCapacity": 3,
         "listedAt": "2026-11-12",
-        "serviceUrl": "https://coconala.com/services/4502273"
+        "serviceUrl": "https://coconala.com/services/4502273",
+        "pauseReason": "retired"
       },
       "members": [],
       "includes": [],
@@ -1023,7 +1025,7 @@
       "order": 29,
       "catalog": {
         "id": "coconala-pe-oral-qa",
-        "status": "listed",
+        "status": "paused",
         "serviceUrl": "https://coconala.com/services/4486050",
         "title": "技術士口頭試験｜経歴をコンピテンシーで整理します",
         "shortTitle": "技術士 口頭試験 想定質問作成",
@@ -1046,7 +1048,8 @@
             "priceYen": 4000,
             "until": "2026-11-12"
           }
-        ]
+        ],
+        "pauseReason": "retired"
       },
       "members": [],
       "includes": [],
