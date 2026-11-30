@@ -1524,6 +1524,91 @@
       ],
       "commit": {},
       "leftover": []
+    },
+    {
+      "phase": "post",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-30T13:01:27.111Z",
+      "finishedAt": "2026-11-30T14:46:14.691Z",
+      "stages": [
+        {
+          "id": "note-live",
+          "title": "note の添付のライブ照合",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 134
+        },
+        {
+          "id": "note-sync",
+          "title": "note の記事の同期（本文・カバー・タグ）",
+          "status": "failed",
+          "reason": "[note-sync] ✗ content/note/RCCM/magazines/RCCM問題III-2026模範論文集/00-序章/article.md: [5b] ABORT: この記事はメンバーシップ特典マガジンに入っており、ラインを引かずに更新すると全文が会員限定になる。誰でも読める状態を保つなら --trial-line-bottom（ラインを末尾直前に置く）、意図して全文ロックしている記事なら --keep-member-lock で再実行する。保存せず中断。",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "note-sync-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 5654
+        },
+        {
+          "id": "note-sync-check",
+          "title": "note の反映の照合（公開 API）",
+          "status": "warn",
+          "reason": "[check-note-sync] ✗ 未反映 記事 897（止まっている 13）・マガジン 0。土曜の Mac の収集（weekly-collect の note-sync 段）が反映し、止まっている分は管理画面 /content/note-sync",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 484
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "only",
+      "only": "gsc",
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-30T21:39:47.580Z",
+      "finishedAt": "2026-11-30T21:40:15.124Z",
+      "stages": [
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "failed",
+          "reason": "- 登録リクエスト: Google に未ログイン",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": null,
+              "skipped": "この回は取得していない"
+            }
+          ],
+          "durationSec": 27
+        }
+      ],
+      "commit": {},
+      "leftover": []
     }
   ]
 }
