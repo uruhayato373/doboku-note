@@ -151,6 +151,7 @@ const MAGAZINES_RAW = {
   // ----- 総監記述式 完全パック（上段・全記事パック 2026年版）-----
   // 型 + 設問3 + R8 + 模範論文14ペルソナ + 精読 の全部入り（全18マガジン相当）。
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-geotechnical-consultant-magazine': {
     id: 'essay-geotechnical-consultant-magazine',
     published: true,
@@ -163,9 +164,9 @@ const MAGAZINES_RAW = {
     shortDescription: '令和3〜7年度、各年A・Bの2案。地盤調査・基礎設計の受注者として、技術品質・社内工程・技術者配置を統括する立場の答案モデル。',
     price: '¥3,980（5記事セット・単品合計¥7,400、約46%OFF）',
     badge: 'note 実務立場別 教材',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-maintenance-contractor-magazine': {
     id: 'essay-maintenance-contractor-magazine',
     published: true,
@@ -178,9 +179,9 @@ const MAGAZINES_RAW = {
     shortDescription: '令和3〜7年度、各年A・Bの2案。維持修繕・更新工事の施工者として、供用条件・施工品質・安全・要員配置を統括する立場の答案モデル。',
     price: '¥3,980（5記事セット・単品合計¥7,400、約46%OFF）',
     badge: 'note 実務立場別 教材',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-park-municipality-magazine': {
     id: 'essay-park-municipality-magazine',
     published: true,
@@ -192,9 +193,9 @@ const MAGAZINES_RAW = {
     description: 'R03〜R07 過去問（公園施設維持管理・老朽遊具更新版/防災公園新設・グリーンインフラ整備版の A案/B案 2 バージョン）+ R8予想6記事（気候変動適応・資源循環・老朽化インフラ・災害復旧・AI社会・経済安全保障）の計 11 記事。公園緑地担当（発注者）視点、5 管理間トレードオフが主軸。各記事に印刷用PDF付き。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-port-municipality-magazine': {
     id: 'essay-port-municipality-magazine',
     published: true,
@@ -206,9 +207,9 @@ const MAGAZINES_RAW = {
     description: 'R03〜R07 過去問（港湾施設維持管理版/岸壁改良・水深増深版の A案/B案 2 バージョン）+ R8予想6記事（気候変動適応・資源循環・老朽化インフラ・災害復旧・AI社会・経済安全保障）の計 11 記事。港湾担当（発注者）視点、物流機能維持・CNポート・5 管理間トレードオフが主軸。各記事に印刷用PDF付き。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-procurement-municipality-magazine': {
     id: 'essay-procurement-municipality-magazine',
     published: true,
@@ -221,7 +222,6 @@ const MAGAZINES_RAW = {
     shortDescription: 'R03〜R07 過去問（全 A/B 2 案）+ R8予想6記事 = 計11記事。調達・契約視点の決定版。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
   'essay-river-consultant-magazine': {
@@ -285,6 +285,7 @@ const MAGAZINES_RAW = {
     ctaPose: 'pointing',
   },
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-road-paving-contractor-magazine': {
     id: 'essay-road-paving-contractor-magazine',
     published: true,
@@ -297,9 +298,9 @@ const MAGAZINES_RAW = {
     shortDescription: 'R03〜R07、各年A・Bの2案。施工計画・合材製造・路上施工・交通規制を5管理で論じる答案モデル。',
     price: '¥3,980（5記事セット・単品合計¥7,400、約46%OFF）',
     badge: 'note 実務立場別 教材',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-sabo-municipality-magazine': {
     id: 'essay-sabo-municipality-magazine',
     published: true,
@@ -311,9 +312,9 @@ const MAGAZINES_RAW = {
     description: 'R03〜R07 過去問（砂防施設維持管理版/砂防堰堤新設・急傾斜地対策版の A案/B案 2 バージョン）+ R8予想6記事（気候変動適応・資源循環・老朽化インフラ・災害復旧・AI社会・経済安全保障）の計 11 記事。砂防担当（発注者）視点、土砂災害リスク管理・流域管理・5 管理間トレードオフが主軸。各記事に印刷用PDF付き。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-sewage-municipality-magazine': {
     id: 'essay-sewage-municipality-magazine',
     published: true,
@@ -325,9 +326,9 @@ const MAGAZINES_RAW = {
     description: 'R03〜R07 過去問（老朽管路更新版/浸水対策雨水幹線整備版の A案/B案 2 バージョン）+ R8予想6記事（気候変動適応・資源循環・老朽化インフラ・災害復旧・AI社会・経済安全保障）の計 11 記事。下水道担当（発注者）視点、5 管理間トレードオフが主軸。各記事に印刷用PDF付き。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-standards-municipality-magazine': {
     id: 'essay-standards-municipality-magazine',
     published: true,
@@ -340,9 +341,9 @@ const MAGAZINES_RAW = {
     shortDescription: 'R03〜R07 過去問（全 A/B 2 案）+ R8予想6記事 = 計11記事。情報管理・標準化視点の決定版。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-steel-concrete-consultant-magazine': {
     id: 'essay-steel-concrete-consultant-magazine',
     published: true,
@@ -355,9 +356,9 @@ const MAGAZINES_RAW = {
     shortDescription: 'R03〜R07、各年A・Bの2案。鋼橋設計・照査、診断、耐久性評価を5管理で論じる答案モデル。',
     price: '¥3,980（5記事セット・単品合計¥7,400、約46%OFF）',
     badge: 'note 実務立場別 教材',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-tunnel-consultant-magazine': {
     id: 'essay-tunnel-consultant-magazine',
     published: true,
@@ -370,9 +371,9 @@ const MAGAZINES_RAW = {
     shortDescription: 'R03〜R07、各年A・Bの2案。調査・設計、地質評価、診断・補修設計を5管理で論じる答案モデル。',
     price: '¥3,980（5記事セット・単品合計¥7,400、約46%OFF）',
     badge: 'note 実務立場別 教材',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-urban-consultant-magazine': {
     id: 'essay-urban-consultant-magazine',
     published: true,
@@ -384,9 +385,9 @@ const MAGAZINES_RAW = {
     description: 'R03〜R07 過去問（立地適正化計画策定支援版/市街地整備・再開発計画版の A案/B案 2 バージョン）+ R8予想6記事（気候変動適応・資源循環・老朽化インフラ・災害復旧・AI社会・経済安全保障）の計 11 記事。建設コンサル都市計画部門（受注者・調査設計者）視点、5管理トレードオフが主軸。各記事に印刷用PDF付き。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,480 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-urban-municipality-magazine': {
     id: 'essay-urban-municipality-magazine',
     published: true,
@@ -399,9 +400,9 @@ const MAGAZINES_RAW = {
     shortDescription: 'R03〜R07 + R8予想6記事 = 計11記事。立地適正化計画版/再開発事業版の A案/B案＋印刷用PDF付き。',
     price: '¥3,980（11記事セット・単品合計¥16,280、約76%OFF）',
     badge: 'note 限定',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'essay-water-consultant-magazine': {
     id: 'essay-water-consultant-magazine',
     published: true,
@@ -414,7 +415,6 @@ const MAGAZINES_RAW = {
     shortDescription: '令和3〜7年度、各年A・Bの2案。上下水道の調査・更新計画・設計を担う受注者として、技術品質・社内工程・技術者配置を統括する立場の答案モデル。',
     price: '¥3,980（5記事セット・単品合計¥7,400、約46%OFF）',
     badge: 'note 実務立場別 教材',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-10 新設（上下水道部門の合格者が総監を受ける導線。受注者視点・体験談なし）。
   // 2026-11-30 運営者の判断で ¥1,980 → ¥3,980（技術士の価格の見直し・EXP-069）
@@ -2227,6 +2227,7 @@ const MAGAZINES_RAW = {
   },
   // batch B/C（DN-0241）。2026-09-16 公開: note にマガジン作成（key m8bc3c8660afb）→ 必須I 11＋施工計画 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-construction-planning-pack': {
     id: 'pe-construction-construction-planning-pack',
     published: true,
@@ -2239,7 +2240,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋施工計画 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋施工計画 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,980 → ¥5,980（技術士の価格の見直し・EXP-069）
   'pe-construction-environment-magazine': {
@@ -2257,6 +2257,7 @@ const MAGAZINES_RAW = {
   },
   // batch B/C（DN-0241）。2026-09-16 公開: note にマガジン作成（key me506e9bdde6a）→ 必須I 11＋建設環境 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-environment-pack': {
     id: 'pe-construction-environment-pack',
     published: true,
@@ -2269,7 +2270,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋建設環境 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋建設環境 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,980 → ¥5,980（技術士の価格の見直し・EXP-069）
   'pe-construction-geotechnical-magazine': {
@@ -2357,6 +2357,7 @@ const MAGAZINES_RAW = {
   },
   // batch B/C（DN-0241）。2026-09-16 公開: note にマガジン作成（key m64bd0cbd7111）→ 必須I 11＋港湾空港 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-port-airport-pack': {
     id: 'pe-construction-port-airport-pack',
     published: true,
@@ -2369,7 +2370,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋港湾空港 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋港湾空港 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,980 → ¥5,980（技術士の価格の見直し・EXP-069）
   'pe-construction-power-civil-magazine': {
@@ -2387,6 +2387,7 @@ const MAGAZINES_RAW = {
   },
   // batch B/C（DN-0241）。2026-09-16 公開: note にマガジン作成（key m476ad50d2942）→ 必須I 11＋電力土木 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-power-civil-pack': {
     id: 'pe-construction-power-civil-pack',
     published: true,
@@ -2399,7 +2400,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋電力土木 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋電力土木 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥2,980 → ¥5,980（技術士の価格の見直し・EXP-069）
   'pe-construction-railway-magazine': {
@@ -2417,6 +2417,7 @@ const MAGAZINES_RAW = {
   },
   // batch B/C（DN-0241）。2026-09-16 公開: note にマガジン作成（key m98f92c18412e）→ 必須I 11＋鉄道 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-railway-pack': {
     id: 'pe-construction-railway-pack',
     published: true,
@@ -2429,7 +2430,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋鉄道 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋鉄道 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
   'pe-construction-railway-r07-set': {
@@ -2492,6 +2492,7 @@ const MAGAZINES_RAW = {
   // batch A 残（noteコンテンツ計画.md:261-273 のマトリクス）。2026-09-15 作成・公開時に noteUrl を埋める。
   // 2026-09-15 公開: note にマガジン作成（key m99468c7c717f）→ 必須I 11＋河川砂防 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-river-coast-pack': {
     id: 'pe-construction-river-coast-pack',
     published: true,
@@ -2504,7 +2505,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋河川砂防 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋河川砂防 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で ¥3,480 → ¥5,980（技術士の価格の見直し・EXP-069）
   'pe-construction-road-magazine': {
@@ -2583,6 +2583,7 @@ const MAGAZINES_RAW = {
   },
   // batch B/C（DN-0241）。2026-09-16 公開: note にマガジン作成（key m56b2dcc4cca2）→ 必須I 11＋鋼コン 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-steel-concrete-pack': {
     id: 'pe-construction-steel-concrete-pack',
     published: true,
@@ -2595,7 +2596,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋鋼コン 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋鋼コン 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
   'pe-construction-steel-concrete-r07-set': {
@@ -2641,6 +2641,7 @@ const MAGAZINES_RAW = {
   },
   // 2026-09-15 公開: note にマガジン作成（key m2029e394e260）→ 必須I 11＋トンネル 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-tunnel-pack': {
     id: 'pe-construction-tunnel-pack',
     published: true,
@@ -2653,7 +2654,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋トンネル 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋トンネル 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
   'pe-construction-tunnel-r07-set': {
@@ -2699,6 +2699,7 @@ const MAGAZINES_RAW = {
   },
   // 2026-09-15 公開: note にマガジン作成（key m5f63da67c0f3）→ 必須I 11＋都市計画 18＝29 記事を API で収録確認 → カバー SET。
   // 2026-11-30 運営者の判断で ¥4,980 → ¥9,800（技術士の価格の見直し・EXP-069）
+  // 2026-11-30 運営者の判断で売り場（サイトの案内・note のもくじ）に戻す。価格の段（単品→年度のセット→全年度→パック）の一番上の段として、全科目・全立場を見せるため
   'pe-construction-urban-planning-pack': {
     id: 'pe-construction-urban-planning-pack',
     published: true,
@@ -2711,7 +2712,6 @@ const MAGAZINES_RAW = {
     shortDescription: '必須I＋都市計画 全33記事。単品合計¥6,460が¥4,980（約23%OFF）。',
     price: '¥9,800（必須I＋都市計画 2マガジン・単品合計¥11,960、約18%OFF）',
     badge: 'note 限定 合格パック',
-    shelvedAt: '2026-11-02',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
   'pe-construction-urban-planning-r07-set': {
