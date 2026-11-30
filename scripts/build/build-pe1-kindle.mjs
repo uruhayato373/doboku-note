@@ -21,7 +21,7 @@
 //   markdown（見出し/番号付き選択肢/箇条書き/表/引用）→ 最小レンダラで XHTML 化
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
-import { resolve, basename, dirname } from 'node:path'
+import { resolve, basename, dirname, join } from 'node:path'
 import { writeEpub, xhtmlDoc, xesc } from '../lib/epub-writer.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
@@ -29,13 +29,16 @@ import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { stripTags } from '../lib/strip-markup.mjs';
 import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
-import { fitFigures } from '../lib/kindle-figure.mjs'
+import { fitFigures, KINDLE_FIGURE_WIDTH_PATH } from '../lib/kindle-figure.mjs'
 import { cleanupMdx, collapseRules } from '../lib/kindle-cleanup.mjs'
 import { splitTex } from '../lib/kindle-math-split.mjs'
 import { ANSWER_CSS, styleAnswers } from '../lib/kindle-answer-style.mjs'
 
 /** 図の src → 高さ/幅（画像を取り込むときに記録する） */
 const figureRatios = new Map()
+/** 図の src → 文字の大きさに合わせた表示幅（em） */
+const figureEms = new Map()
+const figureWidths = JSON.parse(readFileSync(join(REPO, KINDLE_FIGURE_WIDTH_PATH), 'utf8'))
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -170,7 +173,7 @@ async function preprocess(body, articleDir, images, imageSrc) {
     // media-type=image/jpeg と実体一致のため素通り。2026-07-20 b-heisei 出版不能の真因）
     const jpgName = basename(local).replace(/\.(svg|webp|png|jpg|jpeg)$/i, '.jpg')
     const href = `img/${artId}-${jpgName}`
-    imgTasks.push({ local, href })
+    imgTasks.push({ local, href, src })
     return push(`<div class="fig"><img src="${href}" alt="${xesc(alt)}"/></div>`)
   })
 
@@ -229,6 +232,7 @@ async function preprocess(body, articleDir, images, imageSrc) {
     images.set(t.href, buf)
     const meta = await sharp(buf).metadata()
     figureRatios.set(t.href, meta.height / meta.width)
+    if (figureWidths[t.src]) figureEms.set(t.href, figureWidths[t.src])
     imageSrc.set(t.href, t.local)
   }
 
@@ -357,6 +361,7 @@ async function main() {
 
   const images = new Map() // href -> Buffer(JPEG)
   figureRatios.clear()
+  figureEms.clear()
   const imageSrc = new Map() // href -> local path（衝突検知用）
   const pages = []
 
@@ -421,7 +426,7 @@ async function main() {
   }
   pages.push(reviewRequestPage())
   // 図の大きさと位置（見出しだけ・図だけのページを減らす）
-  for (const page of pages) page.content = styleAnswers(fitFigures(page.content, figureRatios))
+  for (const page of pages) page.content = styleAnswers(fitFigures(page.content, figureRatios, figureEms))
 
   const resources = [...images.entries()].map(([href, data], i) => ({
     id: `img-${String(i + 1).padStart(3, '0')}`,
