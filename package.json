@@ -497,6 +497,7 @@
     "note-sync-tags": "node scripts/note/note-sync-tags.mjs",
     "product": "node scripts/ops/product.mjs",
     "check-products": "node scripts/checks/check-products.mjs",
+    "check-channel-strategy": "node scripts/checks/check-channel-strategy.mjs",
     "product:db": "node scripts/ops/product-db.mjs",
     "note-magazine-delete": "node scripts/note/note-magazine-delete.mjs",
     "note-swap-author-banner": "node scripts/note/note-swap-author-banner.mjs",

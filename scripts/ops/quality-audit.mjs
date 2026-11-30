@@ -139,7 +139,7 @@ export const CHECKS = [
   { id: 'content-expansion', npm: 'check-content-expansion', timeout: 30_000, ci: true, note: '全教材の母数・記事/図/SNS対応表の整合。未確認・原典待ち・成果物変更を別表示し、構造PASSで制作完了とはしない' },
   { id: 'domains', npm: 'check-domains', timeout: 30_000, ci: true, note: '領域の正本（domains.json）と、スキル/エージェントの frontmatter domain・文書の割り当ての整合' },
   { id: 'capability-index', npm: 'check-doc-coupling', timeout: 30_000, ci: true, note: 'スキル・エージェントの一覧（skills-guide.md・agents-registry.md の生成区間）が frontmatter と一致。ずれたら npm run build-capability-index（2026-11-11 まで手書きの台帳で、pre-commit の staged だけが見ていた・DN-1131）' },
-  { id: 'issue-map', npm: 'check-issue-map', timeout: 30_000, ci: true, note: '事業イシューマップの指標・DN・競合の参照が実在するか。結果は PR の diff だけで決まる（更新の番は週次が --due で読む）' },
+  { id: 'issue-map', npm: 'check-issue-map', timeout: 30_000, ci: true, note: '事業イシューマップの指標・DN・競合の参照が実在するか。結果は PR の diff だけで決まる（更新の番と、閉じたカードを指したままの葉・calendar・商品候補は週次が --due で読む）' },
   { id: 'affiliate-placements', timeout: 90_000, ci: true, note: '転職アフィリエイトの配置ルール・案件と広告リンクの配線・広告リンクの許可リストを 1 検査で回す（配線と許可リストは 2026-10-27 まで pre-commit の staged だけで、CI では誰も見ていなかった）', steps: [
     { label: 'placements', npm: 'check-affiliate-placements', timeout: 60_000, note: '転職アフィリエイトの配置ルール（台帳 config.affiliate-placements）が案件（catalog の active・Red Line でない）・広告リンクの有無・面の語彙・カテゴリ・実験と整合し、同じ面に 2 ルールが重ならないか。MDX の手書き <CareerAffiliate> のカテゴリがルールに覆われているか（2026-10-07）。広告リンクの期限は壁時計依存なので affiliate-placements-upcoming（ops）が見る（2026-10-11）' },
     { label: 'wiring', npm: 'check-affiliate-wiring', timeout: 30_000, note: '案件の台帳（affiliate.catalog）・広告リンクの台帳（config.affiliate-mats）・コードのラベルが互いに実在するか（全量）' },
@@ -303,7 +303,8 @@ export const CHECKS = [
   { id: 'rccm-essay', npm: 'check-rccm-essay', timeout: 60_000, ci: true, note: 'RCCM 問題III 模範論文の出題条件（1,200〜1,600 字・指定用語「」4 語以上・問題再現節なし・paidBoundary 実在）。対象 0 件は exit 2＝検査不成立で赤（記事が 1 本も無い状態で緑にしない）' },
   { id: 'cce-essay', npm: 'check-cce-essay', timeout: 60_000, ci: true, note: 'コンクリート主任技士 小論文の模範答案の型（SSOT cce-essay-history.json の answerModel＝(1)〜(4)・字数帯・出題年一致。テーマ別は (3) に8立場、立場別は1立場で同テーマの (1)(4) 同文を H12 で止める）と、サイト/note の出題履歴ブロックが SSOT の生成結果と一致するか。対象 0 件は exit 2＝検査不成立' },
   { id: 'magazine-membership', npm: 'check-magazine-membership', timeout: 90_000, ci: true, note: 'マガジン収録の三軸（repo実数=frontmatter noteMagazine 集計 ↔ SoT price 件数 ↔ ライブ snapshot）＋軸D=束ね商品の記事key包含（fromMagazines "all"・2026-09-25 まるごとパック68本漏れ）。SoTとライブが同値で古びる事故(2026-08-24 ゼネコン/河川コンサル各2本未収録)は第三軸=repoでしか割れない。ネットワーク非依存(snapshot 読取のみ)' },
-  { id: 'products', npm: 'check-products', timeout: 90_000, ci: true, note: '商品の正本（台帳 config.products・DN-0492）: 型・id・参照先・note-magazines.ts 生成ブロックの一致・収録の意図×コミット済み収録記録。PR の差分だけで決まる（ネットワーク不使用）' },
+  { id: 'products', npm: 'check-products', timeout: 90_000, ci: true, note: '商品の正本（台帳 config.products・DN-0492）: 型・id・参照先・note-magazines.ts 生成ブロックの一致・収録の意図×コミット済み収録記録・全商品が product-lineup.json の規則に当たるか。PR の差分だけで決まる（ネットワーク不使用）' },
+  { id: 'channel-strategy', npm: 'check-channel-strategy', timeout: 60_000, ci: true, note: 'チャネル設計（台帳 config.channel-strategy）の fourP.price・fourC.cost に書いた金額が、そのチャネルで売っている商品の価格（台帳 config.products）のどれかと一致するか。PR の差分だけで決まる（2026-11-30: 価格を変えても写しが古いまま緑だった）' },
   { id: 'note-paid-cta', npm: 'check-note-paid-cta', timeout: 90_000, ci: true, note: '有料記事の L2 もくじ CTA が有料境界より前（無料プレビュー内）にあるか。末尾配置は非購入者に不可視' },
   { id: 'note-frontmatter-dup', npm: 'check-note-frontmatter-dup', timeout: 60_000, ci: true, note: 'frontmatter トップレベルキーの重複。YAML 重複キーで gray-matter が停止し PDF 生成が落ちる' },
   // 2026-10-24 に週次の content-quality-audit.yml から移した 5 本（残りの 11 本は既にここの ci:true にあった・DN-0817）。結果はリポジトリの差分だけで決まる

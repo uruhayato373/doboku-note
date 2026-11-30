@@ -119,6 +119,22 @@ export function classifySale(config, productId) {
   return classifyProduct(config.salesRules, id) ?? classifyProduct(config.rules?.note, id);
 }
 
+/** 商品の正本の 1 商品を rules に当てるときの id。Kindle は書籍 id（catalog.id）、note・ココナラは商品 id（admin の loadKindleItems と同じ） */
+export function lineupKey(product) {
+  return product.channel === 'kindle' ? String(product.catalog?.id ?? '') : product.id;
+}
+
+/**
+ * 商品の正本（config/products.json）のうち、rules[<channel>] のどの規則にも当たらない商品。
+ * 商品を足した・id を変えたのに規則を足し忘れると、ラインナップの画面と売上の帰属から黙って外れる（2026-11-30）。
+ * @returns {Array<{ id: string, channel: string, key: string }>}
+ */
+export function unclassifiedProducts(config, products) {
+  return (products ?? [])
+    .map((p) => ({ id: p.id, channel: p.channel, key: lineupKey(p) }))
+    .filter((x) => !classifyProduct(config.rules?.[x.channel], x.key));
+}
+
 /**
  * 正規化済み item 群をマトリクスへ組み立てる。
  * item: { channel, id, title, cells?, ... }。cells を持つ item（apps）はルールを通さない。
