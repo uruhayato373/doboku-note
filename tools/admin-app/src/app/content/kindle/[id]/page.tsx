@@ -9,11 +9,11 @@ export const dynamic = 'force-dynamic';
 
 /**
  * /content/kindle/<id> — 提出前の目視確認用に、表紙と EPUB のページ画像を並べる。
- * 画像は node scripts/build/render-kindle-preview.mjs --id <id> が .tmp/kindle-preview/<id>/ に出す。
+ * 画像は npm run kindle-preview -- --id <id> が作って非公開 R2（kindle-preview）へ上げる。ここは /media/kindlepreview が R2 から返す。
  */
 export default async function KindlePreviewPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const v = loadKindlePreview(decodeURIComponent(id));
+  const v = await loadKindlePreview(decodeURIComponent(id));
   if (!v) notFound();
 
   return (

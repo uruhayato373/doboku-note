@@ -2,7 +2,9 @@
 // asset-hydrate.mjs — 退避したアセットを手元へ取り戻す（DN-0111 Phase 3）。
 //
 // 解決順は 4 段。**上から順に試して、取れた時点で止める。**
-//   1. ローカル実体      — 既にある。何もしない（退避前・退避後どちらでも動く）
+//   1. ローカル実体      — 既にあり、bytes と sha256 が manifest と一致する。何もしない
+//      一致しないもの（手元が古い・手元にしか無い版）は「ずれ」として表示し exit 1。手元を黙って正にしない。
+//      R2 の版で置き換えるときだけ --force を付ける（手元にしか無い新しい版は先に asset-offload で上げる）
 //   2. cache             — 前回 R2 から取ったもの（.local/cache/assets・Git 非追跡）
 //   3. R2                — manifest の r2Key と sha256 を使って取得し、検証してから置く
 //   4. generator         — regenerable なグループだけ。コマンドを提示する（勝手には実行しない）
@@ -18,8 +20,9 @@
 //   node scripts/storage/asset-hydrate.mjs --path 'content/sources/textbook/コンクリート主任技師2022/'  # 前方一致で部分取得
 //   node scripts/storage/asset-hydrate.mjs --group note-cover-png --offline       # cache のみ
 //   node scripts/storage/asset-hydrate.mjs --group note-cover-png --dry-run       # 何をどこから取るかだけ出す
+//   node scripts/storage/asset-hydrate.mjs --group kindle-dist --force            # 手元のずれた版を R2 の版で置き換える
 //
-// exit 0 = 全件解決 / exit 1 = 解決できないものがある or 検査不成立
+// exit 0 = 全件解決 / exit 1 = 解決できないものがある・手元が manifest とずれている（--force なし）・検査不成立
 
 import { copyFileSync, existsSync, mkdirSync, renameSync, statSync, statfsSync, unlinkSync, utimesSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -41,6 +44,7 @@ const GROUP_ID = val('--group');
 const PATH_PREFIX = val('--path');
 const OFFLINE = flag('--offline');
 const DRY = flag('--dry-run');
+const FORCE = flag('--force');
 
 const mib = (b) => (b / 1048576).toFixed(1);
 
@@ -72,10 +76,13 @@ async function main() {
 
   console.log('[asset-hydrate] 対象 ' + targets.length + ' 件 / mode=' + (DRY ? 'DRY-RUN' : OFFLINE ? 'OFFLINE（cache のみ）' : 'ONLINE'));
 
-  const plan = { local: [], cache: [], r2: [], generator: [], unresolved: [] };
+  const plan = { local: [], drift: [], cache: [], r2: [], generator: [], unresolved: [] };
   for (const [logical, e] of targets) {
     const abs = join(REPO_ROOT, logical);
-    if (existsSync(abs)) { plan.local.push([logical, e]); continue; }
+    if (existsSync(abs)) {
+      if (fileBytes(abs) === e.bytes && sha256File(abs) === e.sha256) { plan.local.push([logical, e]); continue; }
+      if (!FORCE) { plan.drift.push([logical, e]); continue; }
+    }
     if (existsSync(cachePathFor(cfg, e.r2Key))) { plan.cache.push([logical, e]); continue; }
     if (!OFFLINE) { plan.r2.push([logical, e]); continue; }
     const g = cfg.groups.find((x) => x.id === e.group);
@@ -84,6 +91,7 @@ async function main() {
   }
 
   console.log('  ローカルに既にある: ' + plan.local.length);
+  console.log('  手元が manifest とずれている: ' + plan.drift.length + (plan.drift.length ? '（置き換えるなら --force）' : ''));
   console.log('  cache から復元    : ' + plan.cache.length);
   console.log('  R2 から取得       : ' + plan.r2.length + (OFFLINE ? '（--offline のため実行しない）' : ''));
   console.log('  再生成が要る      : ' + plan.generator.length);
@@ -173,7 +181,14 @@ async function main() {
 
   console.log('\n[asset-hydrate] 復元 ' + restored + ' 件 / 失敗 ' + failures.length + ' 件 / 解決不能 ' + plan.unresolved.length + ' 件');
   for (const f of failures.slice(0, 15)) console.error('  ' + f.logical + ' — ' + f.why);
+  if (plan.drift.length) {
+    console.error('\n  --- 手元が manifest（R2 の控え）とずれている（触っていない） ---');
+    for (const [p] of plan.drift.slice(0, 15)) console.error('  ' + p);
+    console.error('  手元が古いなら --force で R2 の版に置き換える。手元にしか無い新しい版なら先に asset-offload --commit で上げる。');
+    console.error('  向きは npm run check-kindle-dist-r2（kindle-dist の場合）で確かめる。');
+  }
   if (failures.length || plan.unresolved.length) throw new Error('Restore incomplete');
+  if (plan.drift.length) throw new Error('Local drift: ' + plan.drift.length + ' files differ from manifest');
   console.log('  ✓ 対象はすべて手元にある');
 }
 

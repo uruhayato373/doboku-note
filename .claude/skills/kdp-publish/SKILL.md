@@ -13,8 +13,8 @@ domain: product
 Playwright スクリプトで、判断（重複突合・出版可否）は `kdp-operator` が、未登録本のメタデータ（販売文）の生成は `kindle-book-composer` が担う。
 
 ```
-/kindle-build {id}  →  EPUB+表紙（kindle-dist/）
-        ↓  npm run sync-kindle-dist -- --downloads {id}   （~/Downloads へ配置）
+/kindle-build {id}  →  EPUB+表紙（作り直した分は sync-kindle-dist が非公開 R2 へ上げる＝正本）
+        ↓  kdp-batch / kdp-publish が R2 から ~/Downloads へ置き、終わったら消す
 /kdp-publish {id}   →  KDP 入稿（詳細→カテゴリー→アップロード→AI申告→価格→下書き）
         ↓  人が Kindle Previewer 目視・承認
 /kdp-publish {id} --commit-publish  →  出版（不可逆・審査へ）
@@ -42,7 +42,7 @@ CI からの提出（`ops-write.yml`）は廃止した。提出は運営者の�
 > 提出の上限（週 10 冊）と公開の期限は [strategy.md](../../../content/kindle/strategy.md) §4。各巻の公開の予定は台帳の `plans`。
 
 - **ローカル限定・ログイン済みプロファイル**: 初回のみ人が手動ログイン（CAPTCHA/2FA も人）。以降 `<auth root>/profiles/playwright-kdp-profile` にセッション保持で無人。未ログインなら script が最大2分待つ。
-- **EPUB/表紙が Downloads にある**: `npm run sync-kindle-dist -- --downloads <id>` で配置。
+- **EPUB/表紙は R2 が正本（手元に取っておく必要はない）**: `kdp-batch`・`kdp-publish` が使う直前に `~/Downloads/kindle-<id>.epub`・`kindle-cover-<id>.jpg` を置き、終わったら消す（`scripts/lib/kindle-stage.mjs`）。手元の `scripts/kindle-dist` に R2 と同じ版があれば写し、無いか古ければ R2 から sha256 を確かめて取る。手元の版が R2 より新しい（上げ忘れ）ときは止まるので、`npm run check-kindle-dist-r2` で向きを確かめて `asset-offload` で上げる。取得だけ確かめるときは `node scripts/kindle/kdp-batch.mjs --stage-only <id>`（KDP に触らない）。
 - **メタデータ登録済み**: `config/kdp-memo.json` books[id] が必要。未登録（C系/F系/e-02）は `kindle-book-composer`（担当タスク 3）で先に生成し、人が確認してから提出する。
 
 ## ケース別手順

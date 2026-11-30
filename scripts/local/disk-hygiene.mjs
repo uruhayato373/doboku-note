@@ -43,6 +43,10 @@ import {
 } from '../lib/disk-hygiene.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { sha256File } from '../lib/asset-storage.mjs';
+import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs';
+import { canPruneDistFile, classifyDistFile, selectKindleWork } from '../lib/kindle-dist-cache.mjs';
+import { manifestEntriesCached } from '../lib/r2-object.mjs';
 
 const HOME = homedir();
 const CONFIG_PATH = join(REPO_ROOT, datasetPath('config.disk-hygiene'));
@@ -374,6 +378,8 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
       'npm-cache',
       'npx-cache',
       'claude-workflow-transcripts',
+      'kindle-dist-cache',
+      'kindle-work',
     ]) {
       items.push({ id, status: 'skipped', bytes: null, detail: 'quick では未検査（npm run check-disk-hygiene で見る）', actions: [] });
     }
@@ -394,6 +400,11 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
         actions: [{ kind: 'resources-clean', category, path: category }] });
     }
   }
+
+  // --- Kindle の配布物のキャッシュ（正本は非公開 R2。R2 と同じか R2 が新しいものだけ消す）-----
+  items.push(kindleDistCacheItem(t));
+  // --- Kindle の作業ファイル（ビルドの作業フォルダ・KDP のログ・~/Downloads の写し）-----
+  items.push(kindleWorkItem(t));
 
   // --- ChatGPT/Codex アプリ内蔵ブラウザのキャッシュ（Windows・実測 330MB）-----
   // MSIX パッケージの LocalCache 配下。ChatGPT.exe が動いている間はファイルが開かれているので触らない。
@@ -561,6 +572,53 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
     items.push({ id: 'process-inspection', status: 'fail', bytes: null, detail: 'プロセス取得不成立・削除を停止', actions: [{ kind: 'inspection-failed', path: 'processes' }] });
   }
   return itemsForPlatform(items, platform);
+}
+
+/** 手元の scripts/kindle-dist を R2 の manifest と比べ、消してよいものを actions にする。手元にしか無い版は WARN で残す。 */
+function kindleDistCacheItem(t, nowMs = Date.now()) {
+  let files = [];
+  try { files = readdirSync(KINDLE_DIST_DIR).filter((f) => /\.(epub|jpg)$/.test(f)); } catch { /* 無ければ 0 件 */ }
+  const entries = manifestEntriesCached();
+  const actions = [];
+  const keepLocalOnly = [];
+  let bytes = 0;
+  for (const f of files) {
+    const abs = join(KINDLE_DIST_DIR, f);
+    const st = statSync(abs);
+    bytes += st.size;
+    const kind = classifyDistFile({ localSha: sha256File(abs), localMtimeMs: st.mtimeMs, entry: entries[`scripts/kindle-dist/${f}`] });
+    if (canPruneDistFile({ kind, localMtimeMs: st.mtimeMs, nowMs, minAgeDays: t.kindleDistMinAgeDays })) {
+      actions.push({ kind: 'rm', path: abs, bytes: st.size, reason: kind === 'same' ? 'R2 と同じ版（R2 から取り直せる）' : '手元が R2 より古い版' });
+    } else if (kind === 'local-newer' || kind === 'unknown' || kind === 'not-offloaded') keepLocalOnly.push(f);
+  }
+  return {
+    id: 'kindle-dist-cache',
+    status: keepLocalOnly.length ? 'warn' : 'ok',
+    bytes,
+    detail: `検査 ${files.length} 件 / 整理候補 ${actions.length} 件`
+      + (keepLocalOnly.length ? ` / R2 に上がっていない手元の版 ${keepLocalOnly.length} 件（消さない。npm run check-kindle-dist-r2 で確かめて asset-offload で上げる）: ${keepLocalOnly.slice(0, 3).join(' ')}` : ''),
+    actions,
+  };
+}
+
+/** Kindle の作業ファイルで、kindleWorkMaxAgeDays を過ぎたもの。 */
+function kindleWorkItem(t, nowMs = Date.now()) {
+  const list = (where, root) => {
+    try {
+      return readdirSync(root).map((name) => ({ where, name, path: join(root, name), newestMtimeMs: newestMtime(join(root, name), 2) }));
+    } catch { return []; }
+  };
+  const all = [...list('tmp', join(REPO_ROOT, '.tmp')), ...list('downloads', join(HOME, 'Downloads'))]
+    .filter((e) => selectKindleWork([{ ...e, newestMtimeMs: 0 }], { nowMs, maxAgeDays: 0 }).length);
+  const picked = selectKindleWork(all, { nowMs, maxAgeDays: t.kindleWorkMaxAgeDays });
+  const actions = picked.map((e) => ({ kind: 'rm', path: e.path, bytes: dirBytes(e.path) || 0, reason: `Kindle の作業ファイル（${t.kindleWorkMaxAgeDays} 日超・正本は R2 と台帳）` }));
+  return {
+    id: 'kindle-work',
+    status: 'ok',
+    bytes: all.reduce((s, e) => s + (dirBytes(e.path) || 0), 0),
+    detail: `検査 ${all.length} 件 / 整理候補 ${actions.length} 件`,
+    actions,
+  };
 }
 
 // --- fix -------------------------------------------------------------------

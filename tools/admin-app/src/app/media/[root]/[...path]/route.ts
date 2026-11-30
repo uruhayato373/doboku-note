@@ -5,6 +5,8 @@ import { repoPath } from '@/lib/repo-root';
 import { servePlan } from '../../../../../../../scripts/lib/media-serve.mjs';
 import { driveGroupFor, loadDriveConfig, loadDriveManifest, resolveVaultRoot, vaultAbsFor, vaultRelFor } from '../../../../../../../scripts/lib/drive-vault.mjs';
 import { parseMediaPath } from '../../../../../../../scripts/lib/media-paths.mjs';
+import { getVerifiedObjectCached, manifestEntryFor } from '../../../../../../../scripts/lib/r2-object.mjs';
+import { readPreviewPage } from '../../../../../../../scripts/lib/kindle-preview-store.mjs';
 import { DOCS_ROOT, NOTE_CONTENT_ROOT, SITE_CONTENT_ROOT, SNS_CONTENT_ROOT } from '../../../../../../../scripts/lib/repository-paths.mjs';
 
 /**
@@ -12,6 +14,8 @@ import { DOCS_ROOT, NOTE_CONTENT_ROOT, SITE_CONTENT_ROOT, SNS_CONTENT_ROOT } fro
  * tools/admin/lib/media.mjs の traversal ガード + MIME allowlist を移植。
  * cmedia（手元の素材）・vault（Drive の素材）は Range・HEAD に対応する（動画・音声のシーク用）。読み取り専用（GET・HEAD のみ）。
  * book（Drive の書籍の頁画像・切り出し図）は /media/book/<書籍ディレクトリ>/(pages|crops)/<file>。Drive の台帳に reference-book-page-image として載るものだけ（シリーズ企画の画像の確認用）。
+ * kindle・kindlepreview は R2 が正本: 手元に無いか手元が R2 と大きさから違う（古いキャッシュ）ときは、非公開 R2 から読んで
+ *   sha256 を確かめてメモリから返す（ディスクに書かない・R2 の URL は出さない）。
  * ローカル専用だが drive-by 読み出しを想定し許可ルート外は 403。
  */
 
@@ -32,6 +36,31 @@ const MEDIA_ROOTS: Record<string, string> = {
   // docs/ 本文の画像（docs/design/images/*.png など）。markdown.ts が本文の相対画像を /media/docs/... へ書き換える。
   docs: resolve(DOCS_ROOT),
 };
+
+/** R2 を正本にする root と、manifest の論理パスの接頭辞。 */
+const R2_BACKED: Record<string, string> = {
+  kindle: 'scripts/kindle-dist/',
+  kindlepreview: '.tmp/kindle-preview/',
+};
+
+async function serveFromR2(req: Request, logical: string, mime: string, withBody: boolean) {
+  let buffer: Buffer;
+  try {
+    ({ buffer } = await getVerifiedObjectCached(logical));
+  } catch {
+    return text('502 R2 から読めなかった', 502);
+  }
+  return serveBuffer(req, buffer, mime, withBody);
+}
+
+function serveBuffer(req: Request, buffer: Buffer, mime: string, withBody: boolean) {
+  const plan = servePlan({ size: buffer.length, expectedBytes: null, rangeHeader: req.headers.get('range'), mime });
+  if (plan.status === 409) return text(plan.body, 409);
+  const { status, headers, start, end } = plan;
+  if (status === 416) return new Response(null, { status, headers });
+  if (!withBody || buffer.length === 0) return new Response(null, { status, headers });
+  return new Response(new Uint8Array(buffer.subarray(start, end + 1)), { status, headers });
+}
 
 /** Drive vault の素材（実体が手元に落ちているものだけ配信する）。マウント先は応答に出さない。 */
 const VAULT_SUBDIR = '制作物/コンテンツ';
@@ -94,6 +123,25 @@ async function serve(req: Request, params: Promise<{ root: string; path: string[
     base = MEDIA_ROOTS[root];
   }
   if (!base) return text('403 Forbidden', 403);
+
+  if (R2_BACKED[root]) {
+    const mime = MIME[extname(rel).toLowerCase()];
+    if (!mime) return text('403 Forbidden', 403);
+    const logical = R2_BACKED[root] + rel;
+    const entry = manifestEntryFor(logical) as { bytes: number } | null;
+    const local = resolve(base, rel);
+    const localFresh = existsSync(local) && (!entry || statSync(local).size === Number(entry.bytes));
+    if (!localFresh) {
+      if (entry) return serveFromR2(req, logical, mime, withBody);
+      // ページ画像は台帳に載らず、冊ごとの目録（R2）が sha256 を持つ
+      const page = root === 'kindlepreview' ? /^([^/]+)\/(p-\d+\.png)$/.exec(rel) : null;
+      if (!page) return text('404 Not Found', 404);
+      let buffer: Buffer | null;
+      try { buffer = await readPreviewPage(page[1], page[2]); } catch { return text('502 R2 から読めなかった', 502); }
+      if (!buffer) return text('404 Not Found', 404);
+      return serveBuffer(req, buffer, mime, withBody);
+    }
+  }
 
   const baseReal = safeRealpath(base);
   if (!baseReal) return text('404 Not Found', 404);

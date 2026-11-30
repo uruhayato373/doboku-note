@@ -50,6 +50,7 @@ import { updateKindleCatalog } from '../lib/product-registry.mjs';
 import { loadKindleCatalog } from '../lib/kindle-catalog.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { stageDistFile, unstage } from '../lib/kindle-stage.mjs';
 
 const PROFILE = resolveProfileDir('kdp', { cwd: ROOT, repoRoot: ROOT });
 const PROXY = process.env.HTTPS_PROXY || process.env.HTTP_PROXY || '';
@@ -81,6 +82,9 @@ const defaults = getDefaults();
 
 // ── データ準備（book-less モードでは不要）─────────────────────────────────
 let book = null;
+// このプロセスが ~/Downloads へ置いた写し（終了時に消す）
+const selfStaged = [];
+process.on('exit', () => unstage(selfStaged));
 if (ID && (MODE_SET_PRICE || MODE_UPDATE_COVER) && !hasSpec(ID)) {
   // spec の無い既刊（A 系＝build-takuitsu-reconstruct 製）は catalog を価格・タイトルの真実源にする。
   const row = readCatalogRow(ID);
@@ -95,8 +99,15 @@ if (ID && (MODE_SET_PRICE || MODE_UPDATE_COVER) && !hasSpec(ID)) {
   book.cover = join(homedir(), 'Downloads', `kindle-cover-${ID}.jpg`);
   if (!MODE_DUMP && !MODE_DIAG_CAT && !MODE_PUBLISH_ONLY && !MODE_SET_PRICE && !MODE_UPDATE_COVER) {
     const requiredFiles = MODE_UPDATE_MANUSCRIPT ? [['EPUB', book.epub]] : [['EPUB', book.epub], ['表紙', book.cover]];
+    // ~/Downloads に無ければ、R2（正本）から置き、このプロセスの終わりに消す（kdp-batch 経由なら batch が置いて消す）
     for (const [label, f] of requiredFiles) {
-      if (!existsSync(f)) { console.error(`ABORT: ${label} が無い: ${f}\n（先に npm run sync-kindle-dist -- --downloads ${ID} で配置）`); process.exit(1); }
+      if (existsSync(f)) continue;
+      const file = label === 'EPUB' ? `${ID}.epub` : `${ID}.jpg`;
+      try {
+        const r = await stageDistFile(file, f);
+        selfStaged.push(f);
+        console.log(`[prep] ${label} を ~/Downloads に置いた（${r.from}・終了時に消す）`);
+      } catch (err) { console.error(`ABORT: ${label} を置けない: ${err.message}`); process.exit(1); }
     }
   }
   if (!book.catVerified) console.log(`[prep] ⚠ カテゴリー末端「${book.catLeaf}」は未検証。提出前に --diag-category で確認推奨`);
@@ -104,9 +115,15 @@ if (ID && (MODE_SET_PRICE || MODE_UPDATE_COVER) && !hasSpec(ID)) {
 }
 if (MODE_UPDATE_COVER) {
   // 表紙の真実源は private R2 の kindle/dist/<id>.jpg（手元は scripts/kindle-dist/・asset-hydrate -- --group kindle-dist で取り戻す）（A 系はファイル名が小文字）。
-  const candidates = getArg('--cover') ? [getArg('--cover')] : [ID, ID.toLowerCase()].map((n) => join(ROOT, 'scripts/kindle-dist', `${n}.jpg`));
-  book.cover = candidates.find((f) => existsSync(f));
-  if (!book.cover) { console.error(`ABORT: 表紙が無い: ${candidates.join(' / ')}\n（R2 に退避済み。npm run asset-hydrate -- --group kindle-dist で取り戻す）`); process.exit(1); }
+  if (getArg('--cover')) book.cover = existsSync(getArg('--cover')) ? getArg('--cover') : null;
+  else {
+    // 手元に R2 と同じ版があれば写し、無ければ R2 から取る（終了時に消す）
+    for (const n of [ID, ID.toLowerCase()]) {
+      const dest = join(homedir(), 'Downloads', `kindle-cover-${n}.jpg`);
+      try { await stageDistFile(`${n}.jpg`, dest); selfStaged.push(dest); book.cover = dest; break; } catch (err) { book.coverError = err.message; }
+    }
+  }
+  if (!book.cover) { console.error(`ABORT: 表紙を置けない: ${getArg('--cover') ?? book.coverError}`); process.exit(1); }
   if (!/\.jpe?g$/i.test(book.cover)) { console.error(`ABORT: 表紙は JPEG のみ: ${book.cover}`); process.exit(1); }
 }
 

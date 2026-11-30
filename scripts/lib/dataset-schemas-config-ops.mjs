@@ -1165,6 +1165,8 @@ export const ConfigDiskHygiene = z
         automationMaxAgeDays: posInt,
         claudeCleanupMaxDays: posInt,
         codexBrowserCacheMaxBytes: bytes,
+        kindleDistMinAgeDays: posInt.describe('手元の Kindle 配布物（R2 のキャッシュ）を、触らなくなってこの日数で消す'),
+        kindleWorkMaxAgeDays: posInt.describe('Kindle の作業ファイル（.tmp/kindle-*・.tmp/kdp-*・~/Downloads/kindle-*）をこの日数で消す'),
       })
       .strict()
       .superRefine((t, ctx) => {

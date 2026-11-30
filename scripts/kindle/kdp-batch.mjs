@@ -4,11 +4,15 @@
 // 使い方:
 //   node scripts/kindle/kdp-batch.mjs f-10 f-11 f-12        # 下書き→出版まで（不可逆）
 //   node scripts/kindle/kdp-batch.mjs --draft-only f-10     # 下書きまで
+//   node scripts/kindle/kdp-batch.mjs --stage-only f-10     # ~/Downloads へ置いて消すところまで（KDP に触らない・取得の確認用）
+//
+// EPUB・表紙は R2（kindle-dist）が正本。冊ごとに使う直前に ~/Downloads へ置き（手元に R2 と同じ版があれば写し、
+// 無ければ R2 から取る）、その冊が終わったら成功でも失敗でも消す（scripts/lib/kindle-stage.mjs）。
 //
 // 異常時は即停止する。特に「本の作成数制限」に当たったら、それ以降の id には触れない
 // （制限時は本が作成されないので状態は汚れない。回復してから残りを渡し直す）。
 import { execFileSync, spawnSync } from 'node:child_process'
-import { readFileSync, writeFileSync, copyFileSync, existsSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, rmSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { homedir } from 'node:os'
 import { todayJst } from '../lib/jst-date.mjs'
@@ -16,14 +20,15 @@ import { resolveProfileDir } from '../lib/playwright-auth-profile.mjs'
 import { updateKindleCatalog } from '../lib/product-registry.mjs'
 import { loadKindleCatalog } from '../lib/kindle-catalog.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs';
+import { stageDistFile, unstage } from '../lib/kindle-stage.mjs'
 
-const DIST = resolve(REPO, 'scripts/kindle-dist')
 const DL = resolve(homedir(), 'Downloads')
 const PROFILE = resolveProfileDir('kdp', { cwd: REPO, repoRoot: REPO })
 const TODAY = todayJst()
 
 const args = process.argv.slice(2)
 const draftOnly = args.includes('--draft-only')
+const stageOnly = args.includes('--stage-only')
 const ids = args.filter((a) => !a.startsWith('--'))
 if (!ids.length) { console.error('id を1つ以上指定する（例: node scripts/kindle/kdp-batch.mjs f-10 f-11）'); process.exit(1) }
 
@@ -76,33 +81,41 @@ const runStep = (id, extra, logName) => {
   return { code: r.status, log, logPath }
 }
 
+// 置いた写しは、どこで止まっても消す
+let staged = []
+const stop = (code) => { unstage(staged); process.exit(code) }
+
 let done = 0
 for (const id of ids) {
   const book = loadKindleCatalog().find((b) => b.id === id)
-  if (!book) { console.error(`STOP: ${id} が catalog に無い`); process.exit(1) }
+  if (!book) { console.error(`STOP: ${id} が catalog に無い`); stop(1) }
   if (book.status === 'live' || book.status === 'in_review') {
     console.log(`SKIP ${id}: status=${book.status}（提出済み）`); continue
   }
-  const epub = resolve(DIST, `${id}.epub`)
-  const cover = resolve(DIST, `${id}.jpg`)
-  if (!existsSync(epub) || !existsSync(cover)) { console.error(`STOP: ${id} の EPUB/表紙が ${DIST} に無い（R2 に退避済み。npm run asset-hydrate -- --group kindle-dist で取り戻す）`); process.exit(1) }
-  copyFileSync(epub, resolve(DL, `kindle-${id}.epub`))
-  copyFileSync(cover, resolve(DL, `kindle-cover-${id}.jpg`))
+  staged = [resolve(DL, `kindle-${id}.epub`), resolve(DL, `kindle-cover-${id}.jpg`)]
+  try {
+    const e = await stageDistFile(`${id}.epub`, staged[0])
+    const c = await stageDistFile(`${id}.jpg`, staged[1])
+    console.log(`${id} 配置: EPUB=${e.from} 表紙=${c.from}（~/Downloads）`)
+  } catch (err) {
+    console.error(`STOP: ${id} の EPUB/表紙を置けない: ${err.message}`); stop(1)
+  }
+  if (stageOnly) { unstage(staged); console.log(`${id} 配置を確認して消した（--stage-only）`); done++; continue }
 
   console.log(`\n=== ${id} 下書き ===`)
   cleanProfile()
   const d = runStep(id, [], 'draft')
   if (LIMIT_MARKS.some((re) => re.test(d.log))) {
     console.error(`STOP: ${id} で本の作成数制限に到達（本は作成されていない）。残り ${ids.slice(ids.indexOf(id)).join(' ')} は回復後に再投入する`)
-    process.exit(2)
+    stop(2)
   }
   if (d.code !== 0 || !/\[done\] DRAFT 完了/.test(d.log)) {
     console.error(`STOP: ${id} 下書き失敗（exit=${d.code}）→ ${d.logPath}`)
     console.error(d.log.split('\n').slice(-6).join('\n'))
-    process.exit(3)
+    stop(3)
   }
   console.log(`${id} 下書き OK`)
-  if (draftOnly) { done++; continue }
+  if (draftOnly) { unstage(staged); done++; continue }
 
   console.log(`=== ${id} 出版（不可逆）===`)
   cleanProfile()
@@ -110,11 +123,12 @@ for (const id of ids) {
   if (p.code !== 0 || !/出版リクエスト送信/.test(p.log)) {
     console.error(`STOP: ${id} 出版失敗（exit=${p.code}）→ ${p.logPath}`)
     console.error(p.log.split('\n').slice(-6).join('\n'))
-    process.exit(4)
+    stop(4)
   }
   const draftAsin = loadKindleCatalog().find((b) => b.id === id)?.draftAsin || '?'
   markInReview(id, draftAsin)
   console.log(`${id} 出版 OK（審査へ）／catalog=in_review`)
+  unstage(staged)
   done++
 }
 console.log(`\n完了: ${done}/${ids.length} 冊`)

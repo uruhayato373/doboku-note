@@ -86,7 +86,7 @@
 2. `kindle-book-composer` が書き下ろしの前付け（はじめに・出題傾向・学習ガイド）と KDP の販売文（`config/kdp-memo.json` の `books[id]`）を書き、`npm run gen-kdp-memo`
 3. 表紙を作る（`npm run kindle-pop-cover`）。生成は Codex の枠を使うので、頼む前に表紙 spec の `pop` を台帳の書名・副題に合わせる（元の本の `pop` を写したら年度・科目・問題数・合本・上下巻を全部書き換える）。食い違いはスクリプトが Codex を呼ぶ前に止める
 4. ビルド → `epubcheck`（エラー・警告 0）→ `npm run check-kindle-format`（入稿前の必須ゲート。可読性・章の改ページ・解答の改ページ・選択肢の連番）→ `kindle-book-qa`（原稿の完全性・構成・EPUB・KDP の規約・商品性の 5 軸）。FAIL は直して再ビルド
-5. Kindle Previewer 3 で目視（目次・改ページ・数式・画像）。GUI なので運営者が行う
+5. Kindle Previewer 3 で目視（目次・改ページ・数式・画像）。GUI なので運営者が行う。EPUB は `npm run asset-hydrate -- --path scripts/kindle-dist/<id>.epub` で手元に取る（3 日触らなければ毎日の掃除が消す）。端末の見た目の近似は `npm run kindle-preview -- --id <id>` が R2 へ上げ、管理画面 `/content/kindle/<id>` で見る
 6. 合格したら台帳を `status: ready` にする
 7. 提出と出版は `/kdp-publish`（`kdp-operator`）。出版後は台帳に ASIN と `versionHistory` を記録する（記録先は台帳だけ）
 
@@ -113,7 +113,7 @@
 - **epubcheck は内容の破損を見ない**: 図の取り違え・番号のリセット・サイト専用部品の漏れは `kindle-book-qa` でしか出ない。複数冊の QA を見比べると系統的なバグが出る
 - **拡張子 .svg の JPEG があると KDP が処理に失敗する**（epubcheck は通る）。詳細と原稿差し替え後の確認チェックの外れは memory の `.claude/memory/reference_kdp_price_change_gotchas.md` と `kdp-publish` スキル
 - **アーカイブは本棚から隠すだけ**: 販売中の本をアーカイブしても売れ続ける。販売停止は必ず出版停止をしてからアーカイブする。停止した本は本棚で「下書き」と表示されるが、下書きの一括削除の対象にしない
-- **版の管理**: EPUB を再アップしたら台帳の `version` を上げ、`versionHistory` に 1 行足す。配布物は `scripts/kindle-dist/<id の小文字>.(epub|jpg)` に置き、`node scripts/storage/asset-offload.mjs --group kindle-dist --include-untracked --commit` で private R2 へ上げる（手元に無ければ `npm run asset-hydrate -- --group kindle-dist`）
+- **版の管理**: EPUB を再アップしたら台帳の `version` を上げ、`versionHistory` に 1 行足す。配布物の正本は private R2（`kindle/dist/<id の小文字>.(epub|jpg)`）。`npm run sync-kindle-dist` が作り直した分を上げるので、手元に置いておく必要はない（提出・管理画面は R2 から読む。手元と R2 のずれは `npm run check-kindle-dist-r2`）
 
 ## 7. 内容の注意
 

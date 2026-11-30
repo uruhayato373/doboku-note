@@ -206,6 +206,25 @@
       ],
       "reason": "KDP へ入稿する EPUB（65）と表紙 jpg（72）。Git に入れると作り直すたびに履歴へ積まれる（2026-08-22 以降で 286 版・159MB）ので、CI が読む配布物は private R2 が原則（asset-storage-policy §1 ci）として 2026-10-12 に git から外した（DN-0562）。spec から決定的に再ビルドできる（regenerable）が、入稿済みの版を保全するため R2 を正本にする。人が入稿に使う控えは Drive vault。",
       "phase": "4-B"
+    },
+    {
+      "id": "kindle-preview",
+      "audience": "human",
+      "audienceException": "管理画面（/media/kindlepreview）がページ画像を 1 枚ずつ sha256 を確かめてメモリから返し、手元に残さない。Drive の同期フォルダは手元にファイルを落とすので目的に合わない。kindle-dist と同じ非公開 R2 に置けば、別の PC の管理画面でも追加の設定なしで見られる（2026-11-30 運営者の判断）。",
+      "match": {
+        "pathRegex": "^\\.tmp/kindle-preview/[^/]+/manifest\\.json$"
+      },
+      "bucket": "private",
+      "keyPrefix": "kindle/preview/",
+      "keyFrom": "stripPrefix:.tmp/kindle-preview/",
+      "visibilityFrom": "fixed:private",
+      "regenerable": true,
+      "generator": "npm run kindle-preview -- --id <id>",
+      "requiredBy": [
+        "tools/admin-app（/content/kindle/<id> のページ画像。/media/kindlepreview が R2 から返す）"
+      ],
+      "reason": "提出前の目視に使う EPUB のページ画像（1 冊で数十〜数百枚）の目録 manifest.json。台帳に載せるのは冊ごとの目録 1 件だけで、ページの PNG（kindle/preview/<id>/p-NNN.png）は目録が sha256 と bytes を持つ（台帳をページ数ぶん膨らませない）。手元に残すと冊数ぶん積もるので、作ったら非公開 R2 へ上げて手元から消す（2026-11-30 運営者の判断）。別の PC の管理画面でも同じ画像を見られる。EPUB から作り直せる（regenerable）。",
+      "phase": "4-B"
     }
   ]
 }

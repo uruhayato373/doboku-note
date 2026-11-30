@@ -22,6 +22,8 @@ import {
   kindleSpecPath,
 } from '../../../../scripts/lib/kindle-catalog.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
+import { manifestEntryFor } from '../../../../scripts/lib/r2-object.mjs';
+import { readPreviewManifestFromR2 } from '../../../../scripts/lib/kindle-preview-store.mjs';
 
 /**
  * kindle.ts — `/product/status?ch=kindle`（read-only）の表示モデル。
@@ -322,17 +324,30 @@ export interface KindlePreviewView {
   matchesEpub: boolean | null;
 }
 
-/** /content/kindle/<id> — EPUB のページ画像（.tmp/kindle-preview/<id>/manifest.json）を表示用に読む。 */
-export function loadKindlePreview(id: string): KindlePreviewView | null {
+type PreviewManifest = { epubSha256: string; generatedAt: string; pages: { file: string; item: string }[] };
+
+/** ページ画像の目録。手元（作った直後）にあれば手元、無ければ R2（kindle-preview group）から読む。どちらにも無ければ null。 */
+async function readPreviewManifest(id: string): Promise<PreviewManifest | null> {
+  const local = repoPath('.tmp', 'kindle-preview', id, 'manifest.json');
+  if (existsSync(local)) return JSON.parse(readFileSync(local, 'utf8')) as PreviewManifest;
+  try {
+    return (await readPreviewManifestFromR2(id)) as PreviewManifest | null;
+  } catch {
+    return null;
+  }
+}
+
+/** /content/kindle/<id> — EPUB のページ画像（R2 の kindle-preview・作った直後は .tmp/kindle-preview）を表示用に読む。 */
+export async function loadKindlePreview(id: string): Promise<KindlePreviewView | null> {
   const book = loadKindleCatalog().find((b: { id: string }) => b.id === id) as Record<string, unknown> | undefined;
   if (!book) return null;
-  const manifestPath = repoPath('.tmp', 'kindle-preview', id, 'manifest.json');
-  const manifest = existsSync(manifestPath)
-    ? (JSON.parse(readFileSync(manifestPath, 'utf8')) as { epubSha256: string; generatedAt: string; pages: { file: string; item: string }[] })
-    : null;
+  const manifest = await readPreviewManifest(id);
+  // 今の EPUB は R2 の版（正本）。R2 に無いときだけ手元を読む
   const epubRel = artifactRelPaths(book).epub as string | null;
+  const epubEntry = epubRel ? (manifestEntryFor(epubRel) as { sha256: string } | null) : null;
   const epubPath = epubRel ? repoPath(...epubRel.split('/')) : null;
-  const epubSha = epubPath && existsSync(epubPath) ? createHash('sha256').update(readFileSync(epubPath)).digest('hex') : null;
+  const epubSha = epubEntry?.sha256
+    ?? (epubPath && existsSync(epubPath) ? createHash('sha256').update(readFileSync(epubPath)).digest('hex') : null);
   return {
     id,
     title: (book.title as string) ?? id,

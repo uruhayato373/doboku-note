@@ -14,6 +14,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs'
 import { join, basename } from 'node:path'
 import { KINDLE_BOOKS_REL, KINDLE_BOOKS_ROOT, REPO_ROOT } from './repository-paths.mjs'
 import { datasetPath } from './datasets.mjs'
+import { manifestEntriesCached } from './r2-object.mjs'
 
 /** 書籍の行を持つファイル（商品の正本）のリポジトリ相対パス */
 export const KINDLE_CATALOG_SOURCE = datasetPath('config.products')
@@ -213,21 +214,36 @@ export function hasBuildRecipe(book) {
   return Boolean(book.buildSpec || (book.builder && book.buildTheme))
 }
 
-/** fs 検査: 冊ごとの実体確認。存在しない実体は exists:false（推測で埋めない）。 */
+/**
+ * 配布物（EPUB・表紙）の在りか。正本は R2（manifest の kindle-dist）で、手元はキャッシュ。
+ * 手元にあって R2 と大きさが合えば where:'local'、手元に無いか大きさが違えば（古いキャッシュ）where:'r2'、どちらにも無ければ exists:false（推測で埋めない）。
+ */
+export function distLocation(rel, entries = manifestEntriesCached()) {
+  if (!rel) return { rel, exists: false, bytes: 0, where: null }
+  const p = join(REPO_ROOT, rel)
+  const e = entries[rel]
+  const localBytes = existsSync(p) && statSync(p).isFile() ? statSync(p).size : null
+  // 手元が R2 と大きさから違う＝古い版のキャッシュ。R2 を正とする（sha256 の照合は check-kindle-dist-r2）
+  if (localBytes !== null && (!e || Number(e.bytes) === localBytes)) return { rel, exists: true, bytes: localBytes, where: 'local' }
+  if (e) return { rel, exists: true, bytes: Number(e.bytes) || 0, where: 'r2' }
+  return { rel, exists: false, bytes: 0, where: null }
+}
+
+/** fs 検査: 冊ごとの実体確認（配布物は手元か R2、構成 spec は手元）。存在しない実体は exists:false（推測で埋めない）。 */
 export function inspectKindleInventory(books) {
+  const entries = manifestEntriesCached()
   return books.map((book) => {
     const rel = artifactRelPaths(book)
-    const abs = (r) => (r ? join(REPO_ROOT, r) : null)
     const fileInfo = (r) => {
-      const p = abs(r)
+      const p = r ? join(REPO_ROOT, r) : null
       if (!p || !existsSync(p)) return { rel: r, exists: false, bytes: 0 }
       const st = statSync(p)
       return { rel: r, exists: st.isFile(), bytes: st.isFile() ? st.size : 0 }
     }
     return {
       id: book.id,
-      epub: fileInfo(rel.epub),
-      cover: fileInfo(rel.cover),
+      epub: distLocation(rel.epub, entries),
+      cover: distLocation(rel.cover, entries),
       buildSpec: rel.buildSpec ? fileInfo(rel.buildSpec) : null,
       rebuildable: hasBuildRecipe(book),
     }
@@ -406,12 +422,10 @@ export function selectSyncTargets(books, ids) {
   return { targets, skipped }
 }
 
-/** 表紙の配信 URL（media route 経由）。実在しないものは null にする（推測で埋めない）。 */
+/** 表紙の配信 URL（media route 経由。手元に無ければ route が R2 から読む）。手元にも R2 にも無いものは null（推測で埋めない）。 */
 export function coverMediaUrl(book) {
   const rel = artifactRelPaths(book)
-  if (!rel.cover) return null
-  const abs = join(REPO_ROOT, rel.cover)
-  if (!existsSync(abs)) return null
-  if (rel.cover.startsWith('scripts/kindle-dist/')) return `/media/kindle/${basename(rel.cover)}`
-  return null
+  if (!rel.cover || !rel.cover.startsWith('scripts/kindle-dist/')) return null
+  if (!distLocation(rel.cover).exists) return null
+  return `/media/kindle/${basename(rel.cover)}`
 }

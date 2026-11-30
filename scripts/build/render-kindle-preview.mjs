@@ -9,21 +9,29 @@
  * 描画: spine 順の各 XHTML を Chromium で開き、CSS 段組みで 600×800 のページに割って
  * 1 ページずつスクリーンショットする。Kindle の実描画とは完全には一致しない（近似）。
  *
- * 出力: .tmp/kindle-preview/<id>/p-NNN.png + manifest.json（epubSha256 で EPUB との鮮度を判定）
+ * 入力: EPUB は R2（kindle-dist）が正本。手元に同じ版があれば使い、無ければ R2 から一時ディレクトリへ取る（scripts/lib/kindle-stage.mjs）。
+ * 出力: ページの PNG は手元に書かず、非公開 R2 の kindle/preview/<id>/p-NNN.png へ直接上げて読み直して確かめる。
+ *   目録 .tmp/kindle-preview/<id>/manifest.json（epubSha256・各ページの sha256 と bytes）を書き、asset-offload（group kindle-preview）で
+ *   R2 へ上げて台帳に載せ、上がったら手元の目録も消す。管理画面は /media/kindlepreview が R2 から返す（scripts/lib/kindle-preview-store.mjs）。
+ *   目録を上げられなかったときは手元に残して exit 1。台帳（.claude/state/assets/manifest.json）が変わるので commit する。
+ *   描き直してページ数が減ると、前の版の後ろのページが R2 に残る（目録に載らないので画面には出ない）。
  *
  * 使い方:
- *   node scripts/build/render-kindle-preview.mjs --id j-03[,j-01,...]
- *   node scripts/build/render-kindle-preview.mjs --status ready      # catalog の status で一括
+ *   npm run kindle-preview -- --id j-03[,j-01,...]
+ *   npm run kindle-preview -- --status ready      # catalog の status で一括
  * ---------------------------------------------------------------------------
  */
 import { chromium } from 'playwright';
-import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync, mkdtempSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, mkdtempSync } from 'node:fs';
 import { join, posix } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { loadKindleCatalog, artifactRelPaths } from '../lib/kindle-catalog.mjs';
+import { stageDistFile } from '../lib/kindle-stage.mjs';
+import { putPreviewPage } from '../lib/kindle-preview-store.mjs';
+import { loadEnvLocal, makeS3 } from '../lib/asset-storage.mjs';
 
 const OUT_ROOT = join(REPO_ROOT, '.tmp/kindle-preview');
 const PAGE_W = 600;
@@ -68,6 +76,8 @@ const PAGINATE_CSS = `
   img { max-height: ${PAGE_H - PAD_Y * 2}px; object-fit: contain; }
 `;
 
+loadEnvLocal();
+const s3 = await makeS3();
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: PAGE_W, height: PAGE_H } });
 let ok = 0;
@@ -78,10 +88,12 @@ for (const book of targets) {
   try {
     if (book.missing) throw new Error('catalog に無い');
     const epubRel = artifactRelPaths(book).epub;
-    const epub = epubRel && join(REPO_ROOT, epubRel);
-    if (!epub || !existsSync(epub)) throw new Error(`EPUB が無い: ${epubRel || '(catalog.epub 未設定)'}`);
-    execFileSync('unzip', ['-qo', epub, '-d', tmp], { stdio: 'ignore' });
-    const spine = readSpine(tmp);
+    if (!epubRel) throw new Error('catalog.epub 未設定');
+    const epub = join(tmp, 'book.epub');
+    await stageDistFile(epubRel.split('/').pop(), epub);
+    const unzipped = join(tmp, 'x');
+    execFileSync('unzip', ['-qo', epub, '-d', unzipped], { stdio: 'ignore' });
+    const spine = readSpine(unzipped);
 
     const outDir = join(OUT_ROOT, book.id);
     rmSync(outDir, { recursive: true, force: true });
@@ -89,7 +101,7 @@ for (const book of targets) {
 
     const pages = [];
     for (const item of spine) {
-      await page.goto(`file://${join(tmp, item)}`, { waitUntil: 'load' });
+      await page.goto(`file://${join(unzipped, item)}`, { waitUntil: 'load' });
       await page.addStyleTag({ content: PAGINATE_CSS });
       // 段組みの中では break-before: page が効かないので、改ページ指定の要素を列の区切りに置き換える（解答の改ページを画像で確かめるため）
       await page.evaluate(() => {
@@ -103,8 +115,9 @@ for (const book of targets) {
       for (let n = 0; n < count; n++) {
         await page.evaluate((x) => { document.body.style.transform = `translateX(${-x}px)`; }, n * PAGE_W);
         const file = `p-${String(pages.length + 1).padStart(3, '0')}.png`;
-        await page.screenshot({ path: join(outDir, file) });
-        pages.push({ file, item, pageInItem: n + 1 });
+        const png = await page.screenshot();
+        const put = await putPreviewPage(book.id, file, png, { s3 });
+        pages.push({ file, item, pageInItem: n + 1, sha256: put.sha256, bytes: put.bytes });
       }
     }
 
@@ -113,6 +126,7 @@ for (const book of targets) {
       title: book.title,
       epub: epubRel,
       epubSha256: createHash('sha256').update(readFileSync(epub)).digest('hex'),
+      storage: 'r2',
       generatedAt: new Date().toISOString(),
       viewport: { width: PAGE_W, height: PAGE_H },
       pages,
@@ -129,5 +143,18 @@ for (const book of targets) {
 }
 await browser.close();
 
-console.log(`[render-kindle-preview] 対象 ${targets.length} 冊 / 描画 ${ok} 冊 / 失敗 ${failed.length} 冊${failed.length ? `（${failed.join(', ')}）` : ''} → ${OUT_ROOT}`);
-process.exitCode = failed.length ? 1 : 0;
+// 目録を R2 へ上げて台帳に載せ、上がったら手元の目録を消す（上げ損ねたら残す）
+let uploaded = true;
+if (ok > 0) {
+  const r = spawnSync(process.execPath, [join(REPO_ROOT, 'scripts/storage/asset-offload.mjs'), '--group', 'kindle-preview', '--include-untracked', '--skip-existing', '--commit'], { cwd: REPO_ROOT, encoding: 'utf8' });
+  uploaded = r.status === 0;
+  if (!uploaded) {
+    console.error('[render-kindle-preview] R2 へ上げられなかった。手元の .tmp/kindle-preview に残した');
+    console.error(((r.stdout || '') + (r.stderr || '')).split('\n').slice(-8).join('\n'));
+  } else {
+    for (const book of targets) if (!failed.includes(book.id)) rmSync(join(OUT_ROOT, book.id), { recursive: true, force: true });
+  }
+}
+
+console.log(`[render-kindle-preview] 対象 ${targets.length} 冊 / 描画 ${ok} 冊 / 失敗 ${failed.length} 冊${failed.length ? `（${failed.join(', ')}）` : ''} → ${uploaded ? `R2（kindle-preview）・手元は消した（台帳の変更を commit する）` : OUT_ROOT}`);
+process.exitCode = failed.length || !uploaded ? 1 : 0;

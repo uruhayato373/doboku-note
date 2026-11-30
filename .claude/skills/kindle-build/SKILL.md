@@ -42,7 +42,7 @@ Kindle 出版戦略（[strategy.md](../../../content/kindle/strategy.md) = 真�
 表紙は spec の `pop` から `npm run kindle-pop-cover` で作る（採用後は `adoptedImage`＋`content/kindle/books/<id>/pop-image.json` が正本。`adoptedImage` の無い旧本だけ `content/kindle/cover-backgrounds/`（Drive vault・Git 管理外） の背景から組版で再生成。下記「表紙」参照）。全書籍の状態・ASIN は [`config/products.json` の書籍の行](../../../config/products.json)（マスター登録簿）が真実源。
 
 - A系入力: `src/config/civil-1-exam-questions.json`（1,162問）。D/E系入力: 各 `content/site/**/article.mdx`（択一・全問完全解説）。C/F系入力: `content/note/**/article*.md`（記述式模範解答）
-- 出力: `.tmp/kindle-{id}/{id}.epub`。配布物は `scripts/kindle-dist/<id>.epub`（R2 が正本・git 追跡しない） + `<id>.jpg`（`npm run sync-kindle-dist` で spec から再生成）
+- 出力: `.tmp/kindle-{id}/{id}.epub`（作業フォルダ。sync-kindle-dist が写したら消す）。配布物は `scripts/kindle-dist/<id>.epub` + `<id>.jpg`。正本は非公開 R2 で、`npm run sync-kindle-dist` が作り直した分だけ R2 へ上げる（manifest を commit する）。手元の `scripts/kindle-dist` はキャッシュで、毎日の掃除（disk-hygiene の `kindle-dist-cache`）が R2 と同じか古いものを消す
 
 ### ビルダー別の要点（2026-07-11 拡張）
 
@@ -101,7 +101,7 @@ Kindle 出版戦略（[strategy.md](../../../content/kindle/strategy.md) = 真�
 - 元データ（`civil-1-exam-questions.json`＝サイト MDX 派生）の **HTML 数値エンティティ（`&#x2460;`=①等）・穴埋め空欄記号（▆/｜　｜）は `normalizeText` で復号/正規化**しないと Kindle で生文字列が見える
 - 巻末に**学習導線（doboku-note.com＋note マガジン）＋著者プロフィール**を UTM 付きで内蔵し、最後に全ビルダー共通の「レビューのお願い」（`scripts/lib/kindle-review-request.mjs`・見返りなしの中立文）を置く（`utm_source=kindle`）。XHTML 属性内の `&` は `&amp;` にエスケープ（生 `&` は epubcheck FATAL）
 
-**ファイル受け渡し**: `.tmp/` は隠しフォルダで KDP のファイル選択に出ない → **`~/Downloads/` にコピー**して渡す（EPUB＋表紙とも）
+**ファイル受け渡し**: `.tmp/` は隠しフォルダで KDP のファイル選択に出ないので、`kdp-batch`・`kdp-publish` が R2 から **`~/Downloads/`** へ置いて渡し、終わったら消す（EPUB＋表紙とも）
 
 **KDP 画面の入力値（A系の定番）**
 - ページを読む方向: **左から右（横書き）**
@@ -119,7 +119,8 @@ Kindle 出版戦略（[strategy.md](../../../content/kindle/strategy.md) = 真�
 
 - **KDP 新規/実績浅アカウントは本の作成数制限あり**（2026-07-11、d-03 提出時に到達）。数日〜で枠回復・売上/審査通過で緩和。**分割提出運用**が前提
 - **入稿メモ**: `npm run gen-kdp-memo <id...>` で共通テンプレ生成（共通項=著者 doboku-note/レーベル/AI申告/カテゴリ/フローは `config/kdp-memo.json` の defaults＝真実源、読取りは `scripts/lib/kdp-common.mjs`、固有値は books[id]、title/price/issuer は spec 自動取得）→ `.tmp/kdp-memo/KDP入力メモ_<id>.txt`（Git に残さない。入稿の直前に作って見る。2026-11-20 に追跡をやめ、A 系の旧書式 6 件は Drive の `アーカイブ/repo/` へ退避）。**KDP への実入稿・出版は後工程の `/kdp-publish`（`kdp-operator`）が自動化**
-- **配布物（R2 が正本）**: `npm run sync-kindle-dist -- --downloads` で ready 全冊を再ビルド→`kindle-dist/`＋`~/Downloads/kindle-<id>.(epub|cover.jpg)`（`adoptedImage` のある本の表紙は作り直さず採用済み JPEG を使う）
+- **配布物（R2 が正本）**: `npm run sync-kindle-dist` で ready 全冊を再ビルド→`kindle-dist/` に置き、作り直した分を R2 へ上げる（`adoptedImage` のある本の表紙は作り直さず採用済み JPEG を使う）。手元と R2 のずれは `npm run check-kindle-dist-r2`
+- **ページ画像（提出前の目視）**: `npm run kindle-preview -- --id <id>` が描いて非公開 R2（group `kindle-preview`）へ上げ、手元には残さない。管理画面 `/content/kindle/<id>` が R2 から表示する
 - **提出後**: `npm run product -- set kindle-<書籍id> catalog.asin '"B0…"'` と `catalog.status '"live"'` で正本（config/products.json）を更新する。一覧は台帳だけが持つので、文書には写さない
 
 ## 参照

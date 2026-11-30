@@ -18,6 +18,10 @@
 //   node scripts/storage/asset-offload.mjs --group note-cover-png --skip-existing # R2 に同 sha256 があれば省く
 //   node scripts/storage/asset-offload.mjs --group note-cover-png --only-new --include-untracked --commit
 //       # 台帳（manifest）にまだ無いものだけを退避する。既存の控え（中身が変わったものを含む）は上書きしない
+//   node scripts/storage/asset-offload.mjs --group kindle-dist --include-untracked --path scripts/kindle-dist/c-02-r07.epub --commit
+//       # --path（繰り返し可・前方一致）で対象を絞る。作り直した本だけを上げるときに使う（sync-kindle-dist が呼ぶ）
+//   手元が R2 より古い（manifest の verifiedAt より前に更新され、sha256 が違う）ファイルは上げない。
+//       # 古いキャッシュで新しい控えを上書きしないため（2026-11-30 に kindle-dist の手元 87 件が R2 より古かった）。上書きするなら --allow-older
 //   node scripts/storage/asset-offload.mjs --forget-group textbook-page-image [--commit]
 //       # Drive vault へ移し R2 側を purge した後、その group の manifest エントリを外す。
 //       # **各キーが drive-manifest.json に同じ sha256 で載っているときだけ**外す（fail-closed）。
@@ -31,7 +35,7 @@
 // npm run asset-offload — 追跡アセットを R2 へ退避（既定 dry-run・--commit で実行。upload 後に bytes と sha256 を R2 から読み直して検証してから manifest へ記録。ローカル削除と untrack はしない。**--verify** で追跡解除前の全件照合〔ローカル実体・manifest・R2 の 3 者一致〕を行い、--out に untrack できる一覧を書く。1 件でも欠ければ exit 1。**--only-new** は manifest に無いものだけを対象にし、中身が変わった既存の控えを上書きしない＝check-asset-storage の not-offloaded だけを直すとき）
 
 import { execFileSync } from 'node:child_process';
-import { existsSync, writeFileSync } from 'node:fs';
+import { existsSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   loadConfig, loadEnvLocal, makeS3, hasR2Credentials,
@@ -65,6 +69,8 @@ const GROUP_ID = val('--group');
 const FORGET_GROUP = val('--forget-group');
 const ALLOW_UNPRESERVED = flag('--allow-unpreserved');
 const LIMIT = Number(val('--limit', '0')) || 0;
+const PATHS = argv.flatMap((a, i) => (a === '--path' && argv[i + 1] ? [argv[i + 1]] : []));
+const ALLOW_OLDER = flag('--allow-older');
 // 直列だと 868 件で約 12 分かかった（571 MiB の up と、sha256 検証のための down で往復 1.1 GB）。
 // 旧 upload-sns-r2（2026-09-05 廃止）も同じ理由で 20 並列だった。既定 8 は R2 のレート制限に対して控えめな値。
 const CONCURRENCY = Math.max(1, Number(val('--concurrency', '8')) || 8);
@@ -208,6 +214,7 @@ async function main() {
     candidates = [...new Set([...tracked, ...others])];
   }
   let targets = candidates.filter((p) => groupFor(p, cfg)?.id === group.id);
+  if (PATHS.length) targets = targets.filter((p) => PATHS.some((pre) => toPosix(p).startsWith(toPosix(pre))));
   if (ONLY_NEW) {
     const known = loadManifest().entries || {};
     targets = targets.filter((p) => !known[toPosix(p)]);
@@ -289,6 +296,7 @@ async function main() {
 
   const manifest = loadManifestRaw();
   let uploaded = 0, skipped = 0, verified = 0;
+  const older = [];
   const failures = [];
 
   // 途中経過を定期的に manifest へ落とす。全件終わってから一度だけ書くと、868 件の
@@ -312,6 +320,10 @@ async function main() {
     // （2026-08-26 DN-0138 実測: 20 件のドリフトのうち 18 件を誤ってスキップした）。
     // bucket 名（実際に PUT した先）も一致条件に加える。
     if (SKIP_EXISTING && prev && prev.sha256 === localSha && prev.r2Key === r.key && prev.bucket === r.bucket) { skipped++; return; }
+    // 手元が R2 の控えより古い（控えを記録した後に手元が更新されていない）なら上書きしない
+    if (!ALLOW_OLDER && prev && prev.sha256 !== localSha && Date.parse(prev.verifiedAt ?? '') > statSync(r.abs).mtimeMs) {
+      older.push(r.path); return;
+    }
 
     try {
       const { readFileSync } = await import('node:fs');
@@ -393,7 +405,12 @@ async function main() {
   // 検証を通ったものだけを manifest へ残す。失敗があっても、通った分は記録して再実行を軽くする。
   const total = writeManifestAtomic(manifest);
 
-  console.log('\n[asset-offload] upload ' + uploaded + ' / 検証通過 ' + verified + ' / skip ' + skipped + ' / 失敗 ' + failures.length);
+  console.log('\n[asset-offload] upload ' + uploaded + ' / 検証通過 ' + verified + ' / skip ' + skipped + ' / 手元が古いので上げない ' + older.length + ' / 失敗 ' + failures.length);
+  if (older.length) {
+    console.warn('  --- 手元が R2 の控えより古い（上げていない。手元を R2 の版に戻すなら asset-hydrate --force） ---');
+    for (const p of older.slice(0, 10)) console.warn('  ' + p);
+    if (older.length > 10) console.warn('  ... ほか ' + (older.length - 10) + ' 件');
+  }
   console.log('  manifest 総エントリ: ' + total + '（' + '.claude/state/assets/manifest.json' + '）');
   if (failures.length) {
     console.error('  --- 失敗（manifest へ載せていない＝まだ退避できていない） ---');

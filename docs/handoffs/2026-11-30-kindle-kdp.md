@@ -26,9 +26,9 @@
 
 1. `git switch develop && git pull`、`npm ci`
 2. R2 の認証情報を、その PC の `.env.local` に置く（git には無い）。
-3. EPUB の取得：`npm run asset-hydrate -- --group kindle-dist`
+3. EPUB の取得は要らない（2026-11-30〜）。管理画面は表紙・ページ画像を R2 から表示し、`kdp-batch` は R2 から `~/Downloads` へ置いて終わったら消す
 4. KDP へのログイン（運営者）：`npm run auth:login -- --service kdp`（ログインの状態は PC ごと）
-5. ページ画像が要るときは作り直す：`npm run kindle-preview -- --id <id>`
+5. ページ画像は R2 に置く：`npm run kindle-preview -- --id <id>`（どの PC の管理画面でも見られる）
 6. 提出：`/kdp-publish`（`npm run kdp-batch -- <id> ...`）
 
-元の Mac にだけあるもの（引き継がない）：ページ画像（`.tmp/kindle-preview`）、一回限りの道具（`.tmp/kindle-reorg`）、`.claude/launch.json` の `admin-kindle` 設定、定期タスク（X 返信・YouTube 予約・週次）。
+元の Mac にだけあるもの（引き継がない）：一回限りの道具（`.tmp/kindle-reorg`）、`.claude/launch.json` の `admin-kindle` 設定、定期タスク（X 返信・YouTube 予約・週次）。

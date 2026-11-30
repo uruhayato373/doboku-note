@@ -16,7 +16,9 @@
     "worktreeIdleHours": 24,
     "automationMaxAgeDays": 3,
     "claudeCleanupMaxDays": 7,
-    "codexBrowserCacheMaxBytes": 104857600
+    "codexBrowserCacheMaxBytes": 104857600,
+    "kindleDistMinAgeDays": 3,
+    "kindleWorkMaxAgeDays": 7
   },
   "allowedWorktreeRoots": [
     ".claude/worktrees",

@@ -92379,6 +92379,16 @@
       "verifiedAt": "2026-11-29T22:43:04.183Z",
       "width": 1600,
       "height": 2560
+    },
+    ".tmp/kindle-preview/c-06-r07/manifest.json": {
+      "bucket": "private",
+      "r2Key": "kindle/preview/c-06-r07/manifest.json",
+      "sha256": "9148455a3aab7ba9b9ad2feca7d1a4ae16bc6339fdceab9de979f047c9d0a322",
+      "bytes": 16663,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-preview",
+      "verifiedAt": "2026-11-30T02:03:33.269Z"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",

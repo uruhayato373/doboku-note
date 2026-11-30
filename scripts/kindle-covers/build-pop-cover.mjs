@@ -15,7 +15,8 @@
  * 合否は人か ai-image-fidelity-auditor が決める。このスクリプトは合格と言わない。
  * 採用画像の正本は private R2 の kindle-dist（node scripts/storage/asset-offload.mjs --group kindle-dist --include-untracked --commit で上げる）。
  */
-import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { dirname, join, relative, resolve } from 'node:path'
 import sharp from 'sharp'
@@ -137,7 +138,10 @@ async function adopt(id) {
   writeFileSync(specPath(id), `${JSON.stringify({ bookId, adoptedImage: recordRel, ...rest }, null, 2)}\n`)
   console.log(`[pop] 採用: ${id} → ${rel(dest)}（sha256=${record.adopted.sha256}）`)
   console.log(`[pop] 制作記録: ${recordRel} / spec に adoptedImage を記録`)
-  console.log('[pop] 次: R2 へ上げる（asset-offload --group kindle-dist）→ KDP へ（kdp-publish --update-cover）')
+  // 採用した表紙は R2（正本）へ上げ、候補の作業フォルダは消す（手元に残さない）
+  execFileSync(process.execPath, [join(ROOT, 'scripts/storage/asset-offload.mjs'), '--group', 'kindle-dist', '--include-untracked', '--commit', '--path', rel(dest)], { cwd: ROOT, stdio: 'inherit' })
+  rmSync(join(ROOT, '.tmp/kindle-pop', id), { recursive: true, force: true })
+  console.log('[pop] R2 へ上げ、候補の作業フォルダを消した。manifest・制作記録・spec を commit する → KDP へ（kdp-publish --update-cover）')
 }
 
 if (args.adopt) await adopt(args.adopt)
