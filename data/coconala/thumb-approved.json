@@ -100,12 +100,12 @@
       "sha256": "6271e5c2ef5eb8c3ee9b3fdf3da6e43d3763ef58b5b70bf75b40690b79736ccc"
     },
     "coconala-pe-sokan-tensaku": {
-      "path": "content/coconala/assets/pop-20261112/thumb-pe-sokan-tensaku.png",
-      "sha256": "ecccc52bad9c8fb20bc43e6e21c9a263776e12c146fb3d976926ea008195fd47"
+      "path": "content/coconala/assets/pop-20261130/thumb-pe-sokan-shindan.png",
+      "sha256": "1d28378624d6f3cda010a7aba7119d7c5b431a0eb618f1e8d6e81660f9288fb0"
     },
     "coconala-pe-water-tensaku": {
-      "path": "content/coconala/assets/pop-20261112/thumb-pe-water-tensaku.png",
-      "sha256": "40160d998d695f478316d76199f16f6ba7b31ae76961d083ef7bc2ee7dd3b0ea"
+      "path": "content/coconala/assets/pop-20261130/thumb-pe-water-shindan.png",
+      "sha256": "3b3ded8a07c169dba54f2b26e8421c64bb5f6c54d52b43e194c55248ce54036a"
     },
     "coconala-pe-construction-monthly": {
       "path": "content/coconala/assets/pop-20261130/thumb-pe-construction-monthly.png",
@@ -122,6 +122,10 @@
     "coconala-cce-monthly": {
       "path": "content/coconala/assets/pop-20261130/thumb-cce-monthly.png",
       "sha256": "34af80785ba409c6a0a4d31b8d3815def253273398fcf13418a88923a0052654"
+    },
+    "coconala-shindan": {
+      "path": "content/coconala/assets/pop-20261130/thumb-shindan.png",
+      "sha256": "21edaf511d3fe0761676a0f33265fda9faeb32ed2a224dcba8c6b5a9393d1217"
     }
   }
 }

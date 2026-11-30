@@ -1097,11 +1097,11 @@
       "catalog": {
         "id": "coconala-pe-sokan-tensaku",
         "status": "listed",
-        "title": "技術士 総監の記述式論文を添削します",
-        "shortTitle": "技術士 総監 記述式添削",
-        "description": "技術士第二次試験 総合技術監理部門の筆記試験（記述式）の答案1問分を、総監の技術士がテキストで添削する。題意とのずれ・管理の視点・施策の具体性・管理間のトレードオフを見て、総評と直す順番を返す。作成代行はしない。合格を保証するものではない。",
+        "title": "技術士 総監の記述式論文を診断します",
+        "shortTitle": "技術士 総監 記述式の診断",
+        "description": "技術士第二次試験 総合技術監理部門の記述式の答案1問分を、総監の技術士が診断する。A/B/C の判定・直す順番・設問ごとの指摘を返す。書き換え案は出さない。代筆はしない。合格を保証するものではない。",
         "priceYen": 3500,
-        "priceNote": "記述式1問・3日",
+        "priceNote": "記述式1問の診断（書き換え案なし）・3日",
         "examScope": [
           "pe-comprehensive-management"
         ],
@@ -1157,11 +1157,11 @@
       "catalog": {
         "id": "coconala-pe-water-tensaku",
         "status": "listed",
-        "title": "技術士 上下水道部門の論文を添削します",
-        "shortTitle": "技術士 上下水道部門 論文添削",
-        "description": "技術士第二次試験 上下水道部門（上水道及び工業用水道・下水道）の筆記試験の答案1問分を、上下水道部門の技術士がテキストで添削する。題意とのずれ・課題の立て方・解決策の具体性・リスクと対策を見て、総評と直す順番を返す。作成代行はしない。合格を保証するものではない。",
-        "priceYen": 4000,
-        "priceNote": "1問・3日",
+        "title": "技術士 上下水道部門の論文を診断します",
+        "shortTitle": "技術士 上下水道部門 論文の診断",
+        "description": "技術士第二次試験 上下水道部門の答案1問分を、上下水道部門の技術士が診断する。A/B/C の判定・直す順番・設問ごとの指摘を返す。書き換え案は出さない。代筆はしない。合格を保証するものではない。",
+        "priceYen": 3000,
+        "priceNote": "1問の診断（書き換え案なし）・3日",
         "examScope": [
           "pe-water-supply"
         ],
@@ -1474,20 +1474,20 @@
       "order": 0,
       "catalog": {
         "id": "coconala-shindan",
-        "status": "paused",
-        "serviceUrl": "https://coconala.com/services/4317349",
+        "status": "listed",
+        "serviceUrl": "https://coconala.com/services/4545036",
         "title": "土木経験記述を技術士の元発注者が診断します",
         "shortTitle": "経験記述 合格診断",
-        "description": "1級・2級土木施工管理技士 第2次検定の施工経験記述（問題1）の下書き1テーマ分を、元自治体土木（発注者側）の目で診断。合格可能性の A/B/C 判定＋優先して直したい箇所 ワースト3＋字数チェックを返却する。診断のみで書き換え文は提供しない（書き換え案は添削サービスの担当）。",
-        "priceYen": 1500,
-        "priceNote": "1テーマ診断",
+        "description": "1級・2級土木施工管理技士 第2次検定の施工経験記述の下書き1本を、元自治体土木（発注者側）の目で診断する。A/B/C の判定・直す順番・設問ごとの指摘を返す。書き換え案は出さない。代筆はしない。合格を保証するものではない。",
+        "priceYen": 2000,
+        "priceNote": "経験記述1本の診断（書き換え案なし）・3日",
         "examScope": [
           "civil-1",
           "civil-2"
         ],
         "weeklyCapacity": 5,
-        "pauseReason": "retired",
-        "listedAt": "2026-07-18"
+        "pauseReason": null,
+        "listedAt": "2026-11-30"
       },
       "members": [],
       "includes": [],
