@@ -500,10 +500,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryakushiki-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-ryakushiki-2",
       "relatedTo": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.short.point-ryakushiki-2/video",
+        "cover": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.short.point-ryakushiki-2/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.short.point-ryakushiki-2/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.short.point-ryakushiki-2/subtitles"
+      },
+      "publishAt": "2026-12-04T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-30T13:02:55.676Z",
+          "digest": "6d82bd7e7fd663847cd85711a9ad6fe21cef4747047b75fdaf24a597d618b3c7"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-30T13:02:55.676Z",
+        "contentSha256": "e6a7e5dcff8d460beb9a8ba05bde76580b135e5df3bb90d25f5fc5b47422c15a"
+      },
+      "times": {
+        "rendered": "2026-11-30T13:02:55.867Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.longform",
