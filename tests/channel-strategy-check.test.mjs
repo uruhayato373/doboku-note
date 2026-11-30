@@ -2,7 +2,7 @@
 // 2026-11-30 に note の価格とココナラの出品を作り替えたとき、fourP.price・fourC.cost の文が古いまま、どの検査も落ちなかった。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { actualPrices, channelPriceMismatches, yenTokens } from '../scripts/lib/channel-strategy-check.mjs';
+import { actualPriceBands, actualPrices, channelPriceMismatches, yenTokens } from '../scripts/lib/channel-strategy-check.mjs';
 import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { loadProducts } from '../scripts/lib/product-registry.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -77,4 +77,18 @@ test('実データ: チャネル設計の価格の写しは商品の正本と一
   assert.deepEqual(r.mismatches, []);
   assert.deepEqual(r.noPrices, []);
   assert.ok(r.channels >= 3 && r.checked >= 10, JSON.stringify({ channels: r.channels, checked: r.checked }));
+});
+
+test('actualPriceBands: チャネルごとの最小〜最大。note は型で分け、記事の単品価格は「単品」に入る', () => {
+  const tiered = products.map((p) => ({ ...p, tier: { 'n-single': 'single', 'n-mag': 'magazine', 'n-pack-low': 'pack', 'n-pack': 'pack', 'n-old-pack': 'pack' }[p.id] }));
+  const b = actualPriceBands(tiered, articlePrices);
+  assert.deepEqual(b.note, [
+    { label: '単品', min: 480, max: 2980, count: 3 },
+    { label: 'マガジン', min: 5980, max: 5980, count: 1 },
+    { label: 'パック', min: 2380, max: 12800, count: 2 },
+  ]);
+  assert.deepEqual(b.kindle, [{ label: null, min: 980, max: 1650, count: 2 }]);
+  assert.deepEqual(b.coconala, [{ label: null, min: 2000, max: 5000, count: 3 }]);
+  // 読めないチャネルは 0 円の帯を作らず空にする
+  assert.deepEqual(actualPriceBands([], {}), { note: [], kindle: [], coconala: [] });
 });

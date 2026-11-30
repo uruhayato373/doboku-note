@@ -34,19 +34,47 @@ export function yenTokens(text) {
  */
 export function actualPrices(products, articlePrices = {}) {
   const sets = { note: new Set(), kindle: new Set(), coconala: new Set() };
+  for (const r of actualPriceRows(products, articlePrices)) sets[r.channel].add(r.yen);
+  return sets;
+}
+
+/** note の商品の型（products.json の tier）ごとの帯の名前。記事の単品価格は「単品」に入れる */
+const NOTE_BAND = { single: '単品', article: '単品', magazine: 'マガジン', pack: 'パック' };
+
+/** 今売っている・出す予定の商品の価格を 1 件 1 行で返す（actualPrices と actualPriceBands の共通の元） */
+function actualPriceRows(products, articlePrices = {}) {
+  const rows = [];
   for (const p of products ?? []) {
     const c = p.catalog ?? {};
     if (p.channel === 'note') {
       const m = c.published === true ? /^¥\s?(\d[\d,]*)/.exec(String(c.price ?? '')) : null;
-      if (m) sets.note.add(yenOf(m[1]));
+      if (m) rows.push({ channel: 'note', band: NOTE_BAND[p.tier] ?? 'その他', yen: yenOf(m[1]) });
     } else if (p.channel === 'kindle') {
-      if (KINDLE_STATUSES.has(c.status) && c.priceJpy > 0) sets.kindle.add(c.priceJpy);
+      if (KINDLE_STATUSES.has(c.status) && c.priceJpy > 0) rows.push({ channel: 'kindle', band: null, yen: c.priceJpy });
     } else if (p.channel === 'coconala') {
-      if (COCONALA_STATUSES.has(c.status) && c.priceYen > 0) sets.coconala.add(c.priceYen);
+      if (COCONALA_STATUSES.has(c.status) && c.priceYen > 0) rows.push({ channel: 'coconala', band: null, yen: c.priceYen });
     }
   }
-  for (const yen of Object.values(articlePrices ?? {})) if (yen > 0) sets.note.add(yen);
-  return sets;
+  for (const yen of Object.values(articlePrices ?? {})) if (yen > 0) rows.push({ channel: 'note', band: '単品', yen });
+  return rows;
+}
+
+/**
+ * チャネルごとの実際の価格の帯（最小〜最大と件数）。note は単品・マガジン・パックに分ける。価格を 1 件も読めないチャネルは空配列。
+ * @returns {Record<string, Array<{ label: string|null, min: number, max: number, count: number }>>}
+ */
+export function actualPriceBands(products, articlePrices = {}) {
+  const out = { note: [], kindle: [], coconala: [] };
+  for (const r of actualPriceRows(products, articlePrices)) {
+    let band = out[r.channel].find((b) => b.label === r.band);
+    if (!band) out[r.channel].push((band = { label: r.band, min: r.yen, max: r.yen, count: 0 }));
+    band.min = Math.min(band.min, r.yen);
+    band.max = Math.max(band.max, r.yen);
+    band.count += 1;
+  }
+  const order = ['単品', 'マガジン', 'パック', 'その他'];
+  out.note.sort((x, y) => order.indexOf(x.label) - order.indexOf(y.label));
+  return out;
 }
 
 /**
