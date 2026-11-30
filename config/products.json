@@ -748,7 +748,7 @@
       "order": 42,
       "catalog": {
         "id": "coconala-cce-monthly",
-        "status": "draft",
+        "status": "listed",
         "title": "コンクリート主任技士の小論文を月額で添削します",
         "shortTitle": "主任技士 小論文 月額の添削（月2本・択一の相談つき）",
         "description": "コンクリート主任技士試験の小論文を、元発注者の主任技士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認し、四肢択一の質問に月10問まで答える。定員10名。代筆はしない。合格を保証するものではない。",
@@ -757,7 +757,9 @@
         "examScope": [
           "concrete-chief-engineer"
         ],
-        "weeklyCapacity": 10
+        "weeklyCapacity": 10,
+        "listedAt": "2026-11-30",
+        "serviceUrl": "https://coconala.com/services/4544880"
       },
       "members": [],
       "includes": [],
@@ -888,7 +890,7 @@
       "order": 39,
       "catalog": {
         "id": "coconala-pe-construction-monthly",
-        "status": "draft",
+        "status": "listed",
         "title": "技術士 建設部門の論文を月額で添削します",
         "shortTitle": "技術士 建設部門 月額の添削（月2本）",
         "description": "技術士第二次試験 建設部門の答案（必須I・選択II・III、業務内容の詳細、口頭の想定問答）を、元発注者の技術士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認する。定員10名。代筆はしない。合格を保証するものではない。",
@@ -897,7 +899,9 @@
         "examScope": [
           "pe-construction"
         ],
-        "weeklyCapacity": 10
+        "weeklyCapacity": 10,
+        "listedAt": "2026-11-30",
+        "serviceUrl": "https://coconala.com/services/4544851"
       },
       "members": [],
       "includes": [],
@@ -1059,7 +1063,7 @@
       "order": 41,
       "catalog": {
         "id": "coconala-pe-sokan-monthly",
-        "status": "draft",
+        "status": "listed",
         "title": "技術士 総監の記述式を月額で添削します",
         "shortTitle": "技術士 総監 月額の添削（月2本・択一の相談つき）",
         "description": "技術士第二次試験 総合技術監理部門の記述式の答案（業務内容の詳細、口頭の想定問答を含む）を、元発注者の技術士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認し、択一の質問に月10問まで答える。定員10名。代筆はしない。合格を保証するものではない。",
@@ -1068,7 +1072,9 @@
         "examScope": [
           "pe-comprehensive-management"
         ],
-        "weeklyCapacity": 10
+        "weeklyCapacity": 10,
+        "listedAt": "2026-11-30",
+        "serviceUrl": "https://coconala.com/services/4544874"
       },
       "members": [],
       "includes": [],
@@ -1117,7 +1123,7 @@
       "order": 40,
       "catalog": {
         "id": "coconala-pe-water-monthly",
-        "status": "draft",
+        "status": "listed",
         "title": "技術士 上下水道部門の論文を月額で添削します",
         "shortTitle": "技術士 上下水道部門 月額の添削（月2本）",
         "description": "技術士第二次試験 上下水道部門の答案（必須I・選択II・III、業務内容の詳細、口頭の想定問答）を、元発注者の技術士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認する。定員10名。代筆はしない。合格を保証するものではない。",
@@ -1126,7 +1132,9 @@
         "examScope": [
           "pe-water-supply"
         ],
-        "weeklyCapacity": 10
+        "weeklyCapacity": 10,
+        "listedAt": "2026-11-30",
+        "serviceUrl": "https://coconala.com/services/4544868"
       },
       "members": [],
       "includes": [],

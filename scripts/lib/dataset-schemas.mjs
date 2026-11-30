@@ -1522,6 +1522,7 @@ export const CoconalaListings = z
           options: z.array(z.object({ title: z.string().min(1), priceYen: yen('オプションの価格'), deliveryDays: z.number().int().min(1) }).strict()),
           genreFacets: z.array(z.string().regex(/^\d+$/)),
           subscribable: z.boolean().optional().describe('定期購入（毎月の自動決済）で売る。テキストチャット・データ納品の出品だけ（2026-11-19）'),
+          checkboxGroups: z.record(z.string().min(1), z.array(z.string().min(1)).min(1)).optional().describe('カテゴリで増える必須のチェック欄（受講形式・用途・対応可能時間帯・レベル）。{ 見出し: [選ぶ項目] }（2026-11-30）'),
         })
         .strict(),
     ),
