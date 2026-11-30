@@ -21,11 +21,6 @@
       "at": "2026-11-10T05:29:29"
     },
     {
-      "noteId": "n4863a5b0659b",
-      "reason": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label=\"メニューを開く\"]').last()\n    - locator",
-      "at": "2026-11-14T09:06:54"
-    },
-    {
       "noteId": "n7b5e252a5f20",
       "reason": "更新フローが false を返した（保存せず中断）",
       "at": "2026-11-14T09:08:35"
