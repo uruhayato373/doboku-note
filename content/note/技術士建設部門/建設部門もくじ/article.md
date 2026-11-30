@@ -85,6 +85,17 @@ https://note.com/dobokunote/m/m0f3bc3933454
 - [鉄道 まるごと合格パック](https://note.com/dobokunote/m/m98f92c18412e) — 必須I＋鉄道、全33記事
 - [トンネル まるごと合格パック](https://note.com/dobokunote/m/m2029e394e260) — 必須I＋トンネル、全33記事
 
+### 1年度分だけ読む（年度のセット）
+
+直近の本試験を1年度分だけ読みたい方向けに、その年度の必須科目Iと選択科目（II-1・II-2・III）の4本をまとめたセットがあります。
+
+- 道路 — [令和7年度](https://note.com/dobokunote/m/md5a0fff97865)／[令和8年度](https://note.com/dobokunote/m/me624f21259e5)
+- トンネル — [令和7年度](https://note.com/dobokunote/m/me47bb0ef8e85)／[令和8年度](https://note.com/dobokunote/m/m4460aadaf506)
+- 鉄道 — [令和7年度](https://note.com/dobokunote/m/mcea7c9c7fa7a)／[令和8年度](https://note.com/dobokunote/m/m1282d174c52a)
+- 都市計画 — [令和7年度](https://note.com/dobokunote/m/m8fd3654832f9)／[令和8年度](https://note.com/dobokunote/m/m4ca2de284f65)
+- 鋼構造及びコンクリート — [令和7年度](https://note.com/dobokunote/m/m3442272a910e)／[令和8年度](https://note.com/dobokunote/m/ma9d740077ad3)
+- 土質及び基礎 — [令和7年度](https://note.com/dobokunote/m/m54e36ba8e443)／[令和8年度](https://note.com/dobokunote/m/m1137e46aaf9a)
+
 ### 選択科目の模範解答（自分の科目を1つ）
 
 必須科目Iに加えて、自分の受験する選択科目を1つそろえるのが基本の組み合わせです。

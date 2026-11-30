@@ -520,7 +520,7 @@ const MAGAZINES_RAW = {
     qualification: 'pe-comprehensive-management',
     title: '技術士 総合技術監理部門｜択一 過去問PDF 平成（平成21〜30年度 全400問・全選択肢解説）',
     description: '総合技術監理部門の択一式（平成21〜30年度 全400問）を、5つの管理を横断しつつ各選択肢に正誤の理由を付けて解説したA4印刷用PDF。管理の原則を問う平成期の良問で5管理の基礎を固める過去問演習教材。令和分と合わせて10年超を回せる。',
-    price: '¥980',
+    price: '¥1,480',
     badge: 'note 限定 PDF教材',
   },
   'tankan-takuitsu-reiwa-pdf': {
@@ -530,7 +530,7 @@ const MAGAZINES_RAW = {
     qualification: 'pe-comprehensive-management',
     title: '技術士 総合技術監理部門｜択一 過去問PDF 令和（令和元〜7年度 全280問・全選択肢解説）',
     description: '総合技術監理部門の択一式（令和元〜7年度 全280問）を、5つの管理を横断しつつ各選択肢に正誤の理由を付けて解説したA4印刷用PDF。直近ガイドラインを踏まえた出題にも対応した過去問演習教材。',
-    price: '¥980',
+    price: '¥1,480',
     badge: 'note 限定 PDF教材',
   },
   // ----- 総監 5管理クロストレードオフ (2026-06-01 全記事公開) -----
@@ -2301,10 +2301,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 合格パック',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m54e36ba8e443）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-geotechnical-r07-set': {
     id: 'pe-construction-geotechnical-r07-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m54e36ba8e443',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜土質基礎 令和7年度セット',
     title: '技術士 建設部門 2次｜土質及び基礎 令和7年度セット（必須科目I＋選択科目 4問）',
@@ -2315,10 +2316,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 年度セット',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m1137e46aaf9a）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-geotechnical-r08-set': {
     id: 'pe-construction-geotechnical-r08-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m1137e46aaf9a',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜土質基礎 令和8年度セット',
     title: '技術士 建設部門 2次｜土質及び基礎 令和8年度セット（必須科目I＋選択科目 4問）',
@@ -2432,10 +2434,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 合格パック',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（mcea7c9c7fa7a）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-railway-r07-set': {
     id: 'pe-construction-railway-r07-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/mcea7c9c7fa7a',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜鉄道 令和7年度セット',
     title: '技術士 建設部門 2次｜鉄道 令和7年度セット（必須科目I＋選択科目 4問）',
@@ -2446,10 +2449,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 年度セット',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m1282d174c52a）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-railway-r08-set': {
     id: 'pe-construction-railway-r08-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m1282d174c52a',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜鉄道 令和8年度セット',
     title: '技術士 建設部門 2次｜鉄道 令和8年度セット（必須科目I＋選択科目 4問）',
@@ -2540,10 +2544,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 合格パック',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（md5a0fff97865）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-road-r07-set': {
     id: 'pe-construction-road-r07-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/md5a0fff97865',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜道路 令和7年度セット',
     title: '技術士 建設部門 2次｜道路 令和7年度セット（必須科目I＋選択科目 4問）',
@@ -2554,10 +2559,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 年度セット',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（me624f21259e5）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-road-r08-set': {
     id: 'pe-construction-road-r08-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/me624f21259e5',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜道路 令和8年度セット',
     title: '技術士 建設部門 2次｜道路 令和8年度セット（必須科目I＋選択科目 4問）',
@@ -2598,10 +2604,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 合格パック',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m3442272a910e）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-steel-concrete-r07-set': {
     id: 'pe-construction-steel-concrete-r07-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m3442272a910e',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜鋼コン 令和7年度セット',
     title: '技術士 建設部門 2次｜鋼構造及びコンクリート 令和7年度セット（必須科目I＋選択科目 4問）',
@@ -2612,10 +2619,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 年度セット',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（ma9d740077ad3）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-steel-concrete-r08-set': {
     id: 'pe-construction-steel-concrete-r08-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/ma9d740077ad3',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜鋼コン 令和8年度セット',
     title: '技術士 建設部門 2次｜鋼構造及びコンクリート 令和8年度セット（必須科目I＋選択科目 4問）',
@@ -2656,10 +2664,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 合格パック',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（me47bb0ef8e85）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-tunnel-r07-set': {
     id: 'pe-construction-tunnel-r07-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/me47bb0ef8e85',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜トンネル 令和7年度セット',
     title: '技術士 建設部門 2次｜トンネル 令和7年度セット（必須科目I＋選択科目 4問）',
@@ -2670,10 +2679,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 年度セット',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m4460aadaf506）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-tunnel-r08-set': {
     id: 'pe-construction-tunnel-r08-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m4460aadaf506',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜トンネル 令和8年度セット',
     title: '技術士 建設部門 2次｜トンネル 令和8年度セット（必須科目I＋選択科目 4問）',
@@ -2714,10 +2724,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 合格パック',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m8fd3654832f9）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-urban-planning-r07-set': {
     id: 'pe-construction-urban-planning-r07-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m8fd3654832f9',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜都市計画 令和7年度セット',
     title: '技術士 建設部門 2次｜都市計画 令和7年度セット（必須科目I＋選択科目 4問）',
@@ -2728,10 +2739,11 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 年度セット',
   },
   // 2026-11-30 運営者の判断で新設（年度のセット）。KDP の年度の巻と同じく必須I と選択科目の4問。note でのマガジン作成はこの後
+  // 2026-11-30 note にマガジンを作成（m4ca2de284f65）・記事 4 本を収録・カバーを設定（API で確認）
   'pe-construction-urban-planning-r08-set': {
     id: 'pe-construction-urban-planning-r08-set',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m4ca2de284f65',
     qualification: 'pe-construction',
     noteTitle: '技術士 建設部門｜都市計画 令和8年度セット',
     title: '技術士 建設部門 2次｜都市計画 令和8年度セット（必須科目I＋選択科目 4問）',
