@@ -11,6 +11,7 @@ noteId: "n9200e4724d4d"
 title: "技術士 建設部門｜道路 R08 選択科目II-2 模範解答"
 notePublishedAt: "2026-11-09"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜道路 R08 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

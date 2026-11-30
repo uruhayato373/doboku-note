@@ -10,6 +10,7 @@ noteId: "n30f156fdce3c"
 title: "技術士 建設部門｜河川・砂防及び海岸・海洋 R06 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-15"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜河川・砂防及び海岸・海洋 R06 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

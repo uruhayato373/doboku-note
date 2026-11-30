@@ -12,6 +12,7 @@ noteId: "n76a35d3c2113"
 title: "技術士 建設部門｜施工計画、施工設備及び積算 R8予想 選択科目III 予想問題＋模範解答"
 notePublishedAt: "2026-06-16"
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜施工計画、施工設備及び積算 R8予想 選択科目III 予想問題＋模範解答"
 utmCampaign: pe-construction-secondary
 cover:

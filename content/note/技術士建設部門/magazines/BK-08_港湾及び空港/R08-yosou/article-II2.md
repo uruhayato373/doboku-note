@@ -12,6 +12,7 @@ noteId: "n93d409ee67fb"
 title: "技術士 建設部門｜港湾及び空港 R8予想 選択科目II-2 模範解答"
 notePublishedAt: "2026-06-17"
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜港湾及び空港 R8予想 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

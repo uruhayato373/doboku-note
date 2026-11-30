@@ -9,6 +9,7 @@ title: "令和3年度 総監記述式 模範論文｜河川コンサル版（デ
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-河川コンサル
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"

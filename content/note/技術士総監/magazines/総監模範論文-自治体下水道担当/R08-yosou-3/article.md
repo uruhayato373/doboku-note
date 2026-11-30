@@ -10,6 +10,7 @@ notePublishedAt: "2026-07-12"
 noteMagazine: 総監模範論文-自治体下水道担当
 noteStatus: published
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 下水道担当"

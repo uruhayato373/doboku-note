@@ -12,6 +12,7 @@ title: "技術士 建設部門｜鉄道 R8予想 選択科目II-1 予想問題�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 price: 1480
+paidBoundary: "予想問題"
 theme: "レール摩耗管理・鉄道橋梁の非破壊検査・駅バリアフリー化・鉄道盛土の耐震対策"
 coverTitle: "技術士 建設部門｜鉄道 R8予想 選択科目II-1 予想問題＋模範解答"
 utmCampaign: pe-construction-secondary

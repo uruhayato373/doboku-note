@@ -9,6 +9,7 @@ title: "令和4年度 総監記述式 模範論文｜公園緑地担当版（DX�
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体公園緑地担当
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"

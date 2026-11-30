@@ -10,6 +10,7 @@ noteId: "n54b982bc44e4"
 title: "技術士 建設部門｜施工計画、施工設備及び積算 R06 選択科目II-1 模範解答（全4設問）"
 notePublishedAt: "2026-06-16"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜施工計画、施工設備及び積算 R06 選択科目II-1 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

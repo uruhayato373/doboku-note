@@ -18,6 +18,7 @@ noteId: "ndcb5042509a7"
 notePublishedAt: "2026-11-10"
 noteStatus: published
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜上下水道施工"

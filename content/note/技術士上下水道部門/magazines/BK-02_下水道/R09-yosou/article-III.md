@@ -12,6 +12,7 @@ forecast: true
 noteStatus: published
 title: "技術士 上下水道部門｜下水道 R9予想 選択科目III 模範解答"
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 上下水道部門｜下水道 R9予想 選択科目III 模範解答"
 utmCampaign: pe-water-secondary
 cover:

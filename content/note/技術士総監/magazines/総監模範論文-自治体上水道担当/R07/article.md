@@ -9,6 +9,7 @@ title: "令和7年度 総監記述式 模範論文｜上水道担当版（少子
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体上水道担当
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"

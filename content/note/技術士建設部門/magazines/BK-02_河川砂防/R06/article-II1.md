@@ -10,6 +10,7 @@ noteId: "nab1fa68c9d5e"
 title: "技術士 建設部門｜河川・砂防及び海岸・海洋 R06 選択科目II-1 模範解答（全4設問）"
 notePublishedAt: "2026-06-15"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜河川・砂防及び海岸・海洋 R06 選択科目II-1 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

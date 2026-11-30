@@ -10,6 +10,7 @@ noteId: "n7c4de5d27342"
 title: "技術士 建設部門｜必須科目 I R05 模範解答"
 notePublishedAt: "2026-06-09"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜必須科目 I R05 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

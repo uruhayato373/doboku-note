@@ -10,6 +10,7 @@ noteId: "na172e2f0d780"
 title: "令和8年度 総監記述式 模範論文｜河川コンサル版（資源循環・グリーンインフラ／R8予想②）"
 noteUrl: "https://note.com/dobokunote/n/na172e2f0d780"
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"

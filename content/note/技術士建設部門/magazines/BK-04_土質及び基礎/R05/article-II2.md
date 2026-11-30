@@ -10,6 +10,7 @@ noteId: "n087bf371d1e8"
 title: "技術士 建設部門｜土質及び基礎 R05 選択科目II-2 模範解答（II-2-1・II-2-2）"
 notePublishedAt: "2026-06-16"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜土質及び基礎 R05 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

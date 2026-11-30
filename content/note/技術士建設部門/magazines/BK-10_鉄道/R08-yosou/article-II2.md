@@ -12,6 +12,7 @@ title: "技術士 建設部門｜鉄道 R8予想 選択科目II-2 予想問題�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 price: 1480
+paidBoundary: "予想問題"
 theme: "短時間豪雨による盛土・切土等の鉄道施設の被災復旧・営業線近接の鉄道高架橋耐震補強"
 coverTitle: "技術士 建設部門｜鉄道 R8予想 選択科目II-2 予想問題＋模範解答"
 utmCampaign: pe-construction-secondary

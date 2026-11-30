@@ -12,6 +12,7 @@ noteId: "n6cadab07edf8"
 title: "技術士 建設部門｜都市及び地方計画 R8予想 選択科目III 予想問題＋模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-15"
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜都市及び地方計画 R8予想 選択科目III 予想問題＋模範解答"
 utmCampaign: pe-construction-secondary
 cover:

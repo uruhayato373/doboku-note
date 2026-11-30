@@ -18,6 +18,7 @@ noteId: "n196d8a9f4f94"
 notePublishedAt: "2026-09-19"
 noteStatus: published
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜維持更新施工"

@@ -9,6 +9,7 @@ title: "令和5年度 総監記述式 模範論文｜下水道担当版（SWOT�
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体下水道担当
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 下水道担当"

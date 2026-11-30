@@ -10,6 +10,7 @@ notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-都市計画コンサル
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜都市計画コンサル"

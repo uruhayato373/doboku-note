@@ -11,6 +11,7 @@ noteId: "ncb69f6f34f9f"
 title: "技術士 建設部門｜道路 R06 選択科目II-2 模範解答"
 notePublishedAt: "2026-08-12"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜道路 R06 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

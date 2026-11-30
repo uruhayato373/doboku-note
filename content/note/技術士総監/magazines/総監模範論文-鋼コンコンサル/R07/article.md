@@ -18,6 +18,7 @@ noteId: "n09c2195b4678"
 notePublishedAt: "2026-09-20"
 noteStatus: published
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜鋼コンコンサル"

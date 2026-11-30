@@ -10,6 +10,7 @@ title: "令和8年度 総監記述式 模範論文｜ゼネコン版（経済安
 notePublishedAt: "2026-07-12"
 noteStatus: published
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"

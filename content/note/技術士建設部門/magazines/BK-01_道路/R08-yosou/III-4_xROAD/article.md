@@ -12,6 +12,7 @@ noteId: ne6c57911349b
 title: "技術士 建設部門｜道路 R8予想 選択科目III 予想④ xROADを核とした道路管理のDX深化（予想問題＋フル模範解答）"
 notePublishedAt: 2026-06-11
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜道路 R8予想 III 予想④ xROAD DX深化"
 utmCampaign: pe-construction-secondary
 cover:

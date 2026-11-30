@@ -10,6 +10,7 @@ noteId: "nbc90a82503db"
 title: "令和8年度 総監記述式 模範論文｜河川コンサル版（気候変動適応・流域治水の強靱化／R8予想①）"
 noteUrl: "https://note.com/dobokunote/n/nbc90a82503db"
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"

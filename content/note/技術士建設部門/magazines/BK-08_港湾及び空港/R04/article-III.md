@@ -10,6 +10,7 @@ noteId: "nf54279b546f7"
 title: "技術士 建設部門｜港湾及び空港 R04 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-17"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜港湾及び空港 R04 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

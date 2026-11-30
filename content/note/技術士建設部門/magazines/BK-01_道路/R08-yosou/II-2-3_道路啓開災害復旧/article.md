@@ -12,6 +12,7 @@ noteId: n6363519b0a28
 title: "技術士 建設部門｜道路 R8予想 選択科目II-2 予想③ 道路啓開・災害復旧の施工計画（予想問題＋フル模範解答）"
 notePublishedAt: 2026-06-11
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜道路 R8予想 II-2 予想③ 道路啓開・災害復旧"
 utmCampaign: pe-construction-secondary
 cover:

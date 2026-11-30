@@ -10,6 +10,7 @@ noteId: "ncfe9282efcd9"
 title: "技術士 建設部門｜鉄道 R04 選択科目II-1 模範解答（全4設問）"
 notePublishedAt: "2026-06-17"
 price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜鉄道 R04 選択科目II-1 模範解答（全4設問）"
 utmCampaign: pe-construction-secondary
 cover:

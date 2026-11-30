@@ -9,6 +9,7 @@ title: "令和7年度 総監記述式 模範論文｜自治体 河川担当版�
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体河川担当
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 河川担当"

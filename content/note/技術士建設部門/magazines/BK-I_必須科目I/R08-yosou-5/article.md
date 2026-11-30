@@ -12,6 +12,7 @@ noteId: "ndcab74303a04"
 title: "技術士 建設部門｜必須科目I R8予想⑤ 持続可能な国土・地域づくり（模範解答）"
 notePublishedAt: "2026-06-12"
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜必須科目I R8予想⑤ 持続可能な国土・地域づくり 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

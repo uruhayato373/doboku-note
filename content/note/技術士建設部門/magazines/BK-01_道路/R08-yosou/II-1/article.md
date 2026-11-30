@@ -12,6 +12,7 @@ noteId: nabb335218302
 title: "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）"
 notePublishedAt: 2026-06-11
 price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

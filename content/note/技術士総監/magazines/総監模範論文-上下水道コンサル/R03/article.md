@@ -18,6 +18,7 @@ noteId: "n72f2e133b7b7"
 notePublishedAt: "2026-09-19"
 noteStatus: published
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜上下水道コンサル"

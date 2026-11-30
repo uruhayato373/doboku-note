@@ -9,6 +9,7 @@ title: "令和3年度 総監記述式 模範論文｜道路橋梁コンサル版
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-道路橋梁コンサル
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"

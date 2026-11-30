@@ -9,6 +9,7 @@ title: "令和6年度 総監記述式 模範論文｜自治体 道路担当版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-自治体道路担当
 price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 道路担当"
