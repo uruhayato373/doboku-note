@@ -2853,6 +2853,44 @@
       },
       "slugs": [],
       "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-11-30T22-12-40Z",
+      "collectedAt": "2026-11-30T22:12:40.801Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 10,
+      "accepted": 10,
+      "alreadyIndexed": 0,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-first-stage/primary/r01-basic",
+        "/exam/concrete-diagnostician/guide/essay",
+        "/exam/pe-comprehensive-management/past-exams/h24-secondary",
+        "/laws/landslide-prevention-act",
+        "/laws/sabo-act",
+        "/exam/civil-construction-2/primary/r08-kouki",
+        "/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
+        "/exam/civil-construction-1/primary/h28-b",
+        "/standards/kinki/common/chapters/10-14",
+        "/standards/kinki/hikkei/chapters/4-4"
+      ],
+      "acceptedSlugs": [
+        "/exam/pe-first-stage/primary/r01-basic",
+        "/exam/concrete-diagnostician/guide/essay",
+        "/exam/pe-comprehensive-management/past-exams/h24-secondary",
+        "/laws/landslide-prevention-act",
+        "/laws/sabo-act",
+        "/exam/civil-construction-2/primary/r08-kouki",
+        "/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
+        "/exam/civil-construction-1/primary/h28-b",
+        "/standards/kinki/common/chapters/10-14",
+        "/standards/kinki/hikkei/chapters/4-4"
+      ]
     }
   ]
 }

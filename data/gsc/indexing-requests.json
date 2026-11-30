@@ -1,16 +1,193 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-11-30T21-39-48Z",
-  "collectedAt": "2026-11-30T21:39:48.107Z",
+  "runId": "2026-11-30T22-12-40Z",
+  "collectedAt": "2026-11-30T22:12:40.801Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "a4a4395a29",
+  "scriptVersion": "manual-in-app-browser",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 38,
-  "items": [],
-  "status": "not-signed-in"
+  "targetCount": 10,
+  "items": [
+    {
+      "slug": "/exam/pe-first-stage/primary/r01-basic",
+      "url": "https://doboku-note.com/exam/pe-first-stage/primary/r01-basic",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/exam/concrete-diagnostician/guide/essay",
+      "url": "https://doboku-note.com/exam/concrete-diagnostician/guide/essay",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/exam/pe-comprehensive-management/past-exams/h24-secondary",
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/h24-secondary",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "重複（Google が別の正規ページを選択）",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/laws/landslide-prevention-act",
+      "url": "https://doboku-note.com/laws/landslide-prevention-act",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/laws/sabo-act",
+      "url": "https://doboku-note.com/laws/sabo-act",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/exam/civil-construction-2/primary/r08-kouki",
+      "url": "https://doboku-note.com/exam/civil-construction-2/primary/r08-kouki",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
+      "url": "https://doboku-note.com/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/exam/civil-construction-1/primary/h28-b",
+      "url": "https://doboku-note.com/exam/civil-construction-1/primary/h28-b",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/standards/kinki/common/chapters/10-14",
+      "url": "https://doboku-note.com/standards/kinki/common/chapters/10-14",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    },
+    {
+      "slug": "/standards/kinki/hikkei/chapters/4-4",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/4-4",
+      "reachedVerdict": true,
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted",
+        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
+      }
+    }
+  ],
+  "status": "ok",
+  "summary": {
+    "inspected": 10,
+    "accepted": 10,
+    "alreadyIndexed": 0,
+    "unreadable": 0
+  }
 }
