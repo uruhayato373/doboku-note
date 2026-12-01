@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { fixCharCounts, insertExamFigures } from '../scripts/lib/kindle-essay-fix.mjs'
+import { dropBlocks, fixCharCounts, insertExamFigures } from '../scripts/lib/kindle-essay-fix.mjs'
 
 test('図は設問の末尾に入り、図が無い旨の注記は消える', () => {
   const md = ['**II-2-1** 模式図に示す。', '', '1. 述べよ。', '', '〔図（模式図）省略〕', '', '**II-2-2** 次の設問。', '', '---'].join('\n')
@@ -20,4 +20,9 @@ test('見出しの字数は本文の実際の字数になる。まとめの見�
   assert.equal(out[1], '### II-1-1（約200字）')
   assert.equal(out[5], '（答案用紙3枚以内）')
   assert.equal(out[6], '答案用紙1枚（約600字）')
+})
+
+test('導入の行は、続く箇条書きごと落とす。ほかの箇条書きは残す', () => {
+  const out = dropBlocks(['改訂ポイントを反映しています。', '', '- 一つ目', '- 二つ目', '', '本文', '- 残る'].join('\n'), ['改訂ポイント'])
+  assert.ok(!out.includes('一つ目') && out.includes('本文') && out.includes('- 残る'))
 })

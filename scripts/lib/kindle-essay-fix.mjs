@@ -57,3 +57,22 @@ export function fixCharCounts(md) {
     return line.replace(COUNT, `約${comma(Math.round(length / 10) * 10)}字`)
   }).join('\n')
 }
+
+/**
+ * 導入の行と、それに続く箇条書きを塊で落とす（純粋）。導入の行だけを落とすと、何の一覧か分からない箇条書きが残る。
+ * @param {string} md
+ * @param {string[]} patterns 導入の行に一致する正規表現
+ */
+export function dropBlocks(md, patterns) {
+  const res = patterns.map((p) => new RegExp(p))
+  const lines = md.split('\n')
+  const out = []
+  for (let i = 0; i < lines.length; i++) {
+    if (!res.some((r) => r.test(lines[i]))) { out.push(lines[i]); continue }
+    let j = i + 1
+    while (j < lines.length && lines[j].trim() === '') j++
+    while (j < lines.length && /^\s*[-*] /.test(lines[j])) j++
+    i = j - 1
+  }
+  return out.join('\n')
+}

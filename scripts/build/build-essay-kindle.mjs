@@ -17,6 +17,7 @@
 //                                //   "h1-tail" = 本文 H1 の最後の「｜」より後ろ（i/j 系。coverTitle が配列で使えないため）
 //     "forWhom": ["…"], "learn": ["…"] // 任意: 本全体の対象読者とわかること。learn があると冒頭の 1 ページは章ごとの項目を載せない（複数年度の本）
 //     "figures": { "<source>": [{ "question": "II-2-1", "files": ["content/kindle/figures/…png"] }] } // 任意: 試験問題の図を設問の直後に入れる
+//     "dropBlocks": ["改訂ポイント"] // 任意: 一致する行と、続く箇条書きを塊で落とす
 //     "recountChars": true      // 任意: 解答の「約N字」を本文の実際の字数にする
 //     "dropLines": ["^この教材は、"] // 任意: 一致する行を全章から除く（章ごとに繰り返す著者紹介・添削誘導など）
 //     "replaceText": [["この記事", "この章"]] // 任意: 章本文の語の置換（note 記事の言い回しを書籍向けにする）
@@ -34,7 +35,7 @@ import { appealPageMd, takeAppeal } from '../lib/kindle-appeal.mjs'
 import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
 import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
 import { cleanupNote, collapseRules } from '../lib/kindle-cleanup.mjs'
-import { figureToken, fixCharCounts, insertExamFigures } from '../lib/kindle-essay-fix.mjs'
+import { dropBlocks, figureToken, fixCharCounts, insertExamFigures } from '../lib/kindle-essay-fix.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -213,7 +214,7 @@ function main() {
     const srcPath = resolve(REPO, srcRel)
     const { fm, body } = splitFrontmatter(readFileSync(srcPath, 'utf8'))
     const replaced = (spec.replaceText || []).reduce((t, [from, to]) => t.split(from).join(to),
-      stripLinks(cleanupNote(stripNoteCta(stripLines(stripNoteSections(body, dropRes))))))
+      stripLinks(cleanupNote(stripNoteCta(stripLines(dropBlocks(stripNoteSections(body, dropRes), spec.dropBlocks ?? []))))))
     // 章の冒頭の「こんな人」「わかること」は本の冒頭へ移す（Amazon のサンプルで見えるように）
     const taken = takeAppeal(replaced)
     const { forWhom, learn } = taken
