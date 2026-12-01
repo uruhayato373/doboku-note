@@ -15100,24 +15100,6 @@
         "scripts/note-sync-routine.mjs（登録した版を保存）"
       ]
     },
-    "content/note/技術士総監/週次レビュー-テンプレ集/img/cover.png": {
-      "bucket": "private",
-      "r2Key": "note/covers/技術士総監/週次レビュー-テンプレ集/img/cover.png",
-      "sha256": "aa84a2c14388e6d5e6584426a5e1541410daca1c053c7104a1cbbb6db0b77172",
-      "bytes": 491595,
-      "visibility": "private",
-      "regenerable": false,
-      "group": "note-cover-png",
-      "verifiedAt": "2026-09-28T21:29:00.043Z",
-      "width": 1280,
-      "height": 670,
-      "logicalPath": "content/note/技術士総監/週次レビュー-テンプレ集/img/cover.png",
-      "mime": "image/png",
-      "generator": "scripts/generate-note-covers.mjs",
-      "requiredBy": [
-        "scripts/note-sync-routine.mjs（登録した版を保存）"
-      ]
-    },
     "content/note/技術士総監/道路担当の記述式テーマ選び/img/cover.png": {
       "bucket": "private",
       "r2Key": "note/covers/技術士総監/道路担当の記述式テーマ選び/img/cover.png",
