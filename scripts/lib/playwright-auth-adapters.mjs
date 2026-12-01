@@ -84,6 +84,9 @@ export function loadAuthAdapter(serviceId, options) {
       expectedMarkers: [property].filter(Boolean),
       // 未ログインの GSC は /login ではなく紹介ページ（/search-console/about）へ退避する。
       expiredPattern: /(?:\/search-console\/about|\/login|\/signin|ServiceLogin|InteractiveLogin)/i,
+      // 権限の無いアカウントは /search-console/not-verified に着く。URL に property が残るため marker だけでは通ってしまう。
+      noAccessUrlPattern: /\/search-console\/not-verified/i,
+      noAccessTextPattern: /このプロパティへのアクセス権がありません|アクセス権がありません/,
     };
   }
   if (serviceId === 'a8') {
@@ -142,6 +145,9 @@ export function classifyAuthSnapshot(adapter, snapshot) {
   }
   if (adapter.expiredPattern?.test(url)) {
     return { status: 'expired', reason: 'login画面へredirect' };
+  }
+  if (adapter.noAccessUrlPattern?.test(url) || adapter.noAccessTextPattern?.test(String(snapshot.text ?? ''))) {
+    return { status: 'expired', reason: '対象プロパティへのアクセス権が無いアカウントでログインしている（権限なし）' };
   }
   if (adapter.missingAssertReason || adapter.expectedMarkers.length === 0) {
     return { status: 'unknown', reason: adapter.missingAssertReason ?? 'account assertの期待値が無い' };
