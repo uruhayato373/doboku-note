@@ -15,6 +15,7 @@
 //     "creditBody": "…",        // 任意: 出典文を上書き（過去問非公開の RCCM 等）
 //     "chapterLabel": "headline" // 任意: 章ラベルに V4 カバーの cover.headline を使う（h 系）
 //                                //   "h1-tail" = 本文 H1 の最後の「｜」より後ろ（i/j 系。coverTitle が配列で使えないため）
+//     "forWhom": ["…"], "learn": ["…"] // 任意: 本全体の対象読者とわかること。learn があると冒頭の 1 ページは章ごとの項目を載せない（複数年度の本）
 //     "dropLines": ["^この教材は、"] // 任意: 一致する行を全章から除く（章ごとに繰り返す著者紹介・添削誘導など）
 //     "replaceText": [["この記事", "この章"]] // 任意: 章本文の語の置換（note 記事の言い回しを書籍向けにする）
 //   }
@@ -224,7 +225,7 @@ function main() {
       content: xhtmlDoc(label, `<div class="essay">${markSectionBreaks(markAnswerBreak(collapseRules(mdToXhtml(cleaned))), 'essay')}</div>`),
     })
   }
-  const appealMd = appealPageMd(appeal, spec.forWhom)
+  const appealMd = appealPageMd(appeal, spec.forWhom, spec.learn)
   if (appealMd) pages.splice(appealAt, 0, { id: 'p-guide', href: 'p-guide.xhtml', label: 'この本でわかること', content: xhtmlDoc('この本でわかること', `<div class="front">${mdToXhtml(appealMd)}</div>`) })
   pages.push(reviewRequestPage())
 

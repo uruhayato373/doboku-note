@@ -41,8 +41,14 @@ export function takeAppeal(md) {
  * 本の冒頭に置く「この本でわかること」の Markdown（純粋）。どの章にも項目が無ければ null。
  * @param {{ label: string, forWhom: string[], learn: string[] }[]} chapters
  * @param {string[]} [bookForWhom] 本全体の対象読者（spec.forWhom）
+ * @param {string[]} [bookLearn] 本全体でわかること（spec.learn）。指定すると章ごとの項目は載せず、本全体の 1 ページにする
+ *   （複数年度の本は、章の「この年度を受験する方」の項目が本全体に合わない）
  */
-export function appealPageMd(chapters, bookForWhom = []) {
+export function appealPageMd(chapters, bookForWhom = [], bookLearn = []) {
+  if (bookLearn.length) {
+    const list = (title, items) => (items.length ? [`**${title}**`, '', ...items.map((t) => `- ${t}`), ''] : [])
+    return ['# この本でわかること', '', ...list('こんな人に', bookForWhom), ...list('この本でわかること', bookLearn)].join('\n')
+  }
   const withItems = chapters.filter((c) => c.forWhom.length || c.learn.length)
   if (!withItems.length) return null
   const parts = ['# この本でわかること', '', '各章の対象と内容です。気になる章から読めます。', '']

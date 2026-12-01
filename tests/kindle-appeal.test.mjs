@@ -36,3 +36,9 @@ test('appealPageMd: 章ごとに対象と内容を並べ、項目が無ければ
   // 章に「こんな人」が無い本は spec.forWhom を先頭に出す
   assert.ok(appealPageMd([{ label: 'x', forWhom: [], learn: ['L'] }], ['W']).includes('**こんな人に**'))
 })
+
+test('本全体の learn を指定すると、章ごとの項目を載せず 1 ページにする（複数年度の本）', () => {
+  const md = appealPageMd([{ label: 'R03', forWhom: ['令和3年度を受験予定の方'], learn: ['章の項目'] }], ['この科目の受験者'], ['3年分の模範解答'])
+  assert.ok(md.includes('この科目の受験者') && md.includes('3年分の模範解答'))
+  assert.ok(!md.includes('受験予定') && !md.includes('章の項目'))
+})
