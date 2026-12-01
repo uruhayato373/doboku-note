@@ -90,7 +90,7 @@ test('note article classification uses published slug and safe title fallbacks',
 });
 test('coconala transaction snapshot supplies exact monthly orders and revenue',t=>{
  const root=fixture(t);
- writeFileSync(join(root,'data/coconala/orders-snapshot.json'),JSON.stringify({status:'ok',scan:{tabsOk:7,tabsTotal:7},orders:[
+ writeFileSync(join(root,'data/coconala/orders-snapshot.json'),JSON.stringify({status:'ok',fetchedAt:'2026-09-02T01:00:00Z',scan:{tabsOk:7,tabsTotal:7},orders:[
   {talkroomId:'1',soldOn:'2026-08-04',priceYen:2500},
   {talkroomId:'2',soldOn:'2026-08-06',priceYen:7500},
  ]}));
@@ -104,6 +104,12 @@ test('coconala transaction snapshot supplies exact monthly orders and revenue',t
  assert.equal(r.cells.find(c=>c.qualification==='civil-construction-1'&&c.metric==='coconalaRevenue').value,10000);
  assert.equal(r.cells.find(c=>c.qualification==='rccm'&&c.metric==='coconalaOrders').value,0);
  assert.equal(r.cells.find(c=>c.qualification==='pe-construction'&&c.metric==='coconalaOrders').coverage,'not-applicable');
+});
+test('coconala snapshot fetched before the period end is partial, not a complete zero',t=>{
+ const root=fixture(t);
+ writeFileSync(join(root,'data/coconala/orders-snapshot.json'),JSON.stringify({status:'ok',fetchedAt:'2026-08-21T00:45:00Z',scan:{tabsOk:7,tabsTotal:7},orders:[]}));
+ const r=buildReport(root,period,now);
+ for(const m of ['coconalaOrders','coconalaRevenue']){const c=r.cells.find(c=>c.qualification==='all'&&c.metric===m);assert.equal(c.coverage,'partial');assert.equal(c.value,0);}
 });
 test('daily users never summed and different windows never substituted',t=>{
  const root=fixture(t);mkdirSync(join(root,'data/ga4/reports'),{recursive:true});writeFileSync(join(root,'data/ga4/reports/2026-09-01.json'),JSON.stringify({schemaVersion:1,source:'ga4',date:'2026-09-01',reports:{date:{stamp:'2026-09-01T00-00-00',meta:period,rows:[{activeUsers:10},{activeUsers:10}]}}}));
@@ -250,6 +256,9 @@ test('KDP completeness counts only books live by the end of the month',()=>{
  assert.equal(all.value,750);assert.equal(all.coverage,'complete');assert.match(all.note,/2\/2 冊/);
  assert.equal(facts.find(f=>f.qualification==='rccm').value,50);
  assert.equal(facts.find(f=>f.qualification==='pe-construction').value,0);
+ // 後で非公開にした本も、対象月の販売は数える（母数は LIVE のまま）
+ const later=kdpMonthFacts({entry:{...entry,books:[...entry.books,{bookId:'u-01',royalty:15}]},catalogBooks:[...catalogBooks,{id:'u-01',status:'unpublished',publishedDate:'2026-07-01'}],path:'k'})[0];
+ assert.equal(later.value,765);assert.equal(later.coverage,'complete');
  // 月内に LIVE だった本が欠ければ partial のまま。推計値も partial。
  assert.equal(kdpMonthFacts({entry:{...entry,books:[entry.books[0]]},catalogBooks,path:'k'})[0].coverage,'partial');
  assert.equal(kdpMonthFacts({entry:{...entry,estimated:true},catalogBooks,path:'k'})[0].coverage,'partial');
