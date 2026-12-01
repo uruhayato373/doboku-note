@@ -57,13 +57,13 @@
       "hubs": [
         {
           "title": "技術士（建設部門）に受かるまでの地図：一次 → 必須・選択 → 業務内容の詳細 → 口頭",
-          "status": "idea",
+          "status": "decided",
           "positions": [
             "general-contractor",
             "consultant-engineer",
             "municipal-civil-engineer"
           ],
-          "note": "既存の資格トップ /exam/pe-construction と役割が重なる。作るなら資格トップの強化として扱い、別 URL にしない（食い合い防止）"
+          "note": "既存の資格トップ /exam/pe-construction と役割が重なる。作るなら資格トップの強化として扱い、別 URL にしない（食い合い防止）。2026-12-01 運営者が作ると決めた（資格トップ /exam/pe-construction の強化として作る）"
         }
       ]
     },
@@ -478,10 +478,12 @@
       "metric": "coconala-pe-oral-qa の閲覧・お気に入り・受注・評価（npm run coconala-analytics）",
       "judgeDate": "2027-02-05",
       "stopCondition": "口頭試験の最終日までに受注 0 なら、来季は note の想定問答に寄せて出品を休止する",
-      "nextCheck": "2026-12-15 と 2027-01-31 に閲覧と受注を読む",
+      "nextCheck": "単発（coconala-pe-oral-qa）は 2026-11-30 に休止し、月額の添削（建設・上下水道・総監）の対象に含めた。2026-12-15 と 2027-01-31 に閲覧と受注を読む（月額の受注で読む・2026-12-01 の月次で付け替え）",
       "status": "live",
       "productIds": [
-        "coconala-pe-oral-qa"
+        "coconala-pe-construction-monthly",
+        "coconala-pe-water-monthly",
+        "coconala-pe-sokan-monthly"
       ]
     },
     {
@@ -539,11 +541,13 @@
       "metric": "coconala-pe-gyomu-tensaku の閲覧・受注・評価（申込の時期 1〜4 月）",
       "judgeDate": "2027-04-30",
       "stopCondition": "申込締切までに受注 0 なら、型の note 記事への案内に寄せて出品を休止する",
-      "nextCheck": "2027-01-31 に閲覧を読み、2〜4 月はサイトの出願の手引きからの送客を見る",
+      "nextCheck": "単発（coconala-pe-gyomu-tensaku）は 2026-11-30 に休止し、月額の添削（建設・上下水道・総監）の対象に含めた。2027-01-31 に閲覧を読み、2〜4 月はサイトの出願の手引きからの送客を見る（月額の受注で読む・2026-12-01 の月次で付け替え）",
       "status": "live",
       "card": "DN-0911",
       "productIds": [
-        "coconala-pe-gyomu-tensaku"
+        "coconala-pe-construction-monthly",
+        "coconala-pe-water-monthly",
+        "coconala-pe-sokan-monthly"
       ]
     },
     {
