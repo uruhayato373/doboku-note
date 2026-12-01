@@ -325,6 +325,7 @@
     "metric-status": "node scripts/reports/report-metric-status.mjs",
     "measure-kindle-figures": "node scripts/build/measure-kindle-figures.mjs",
     "check-kindle-plans": "node scripts/checks/check-kindle-plans.mjs",
+    "kindle-schedule": "node scripts/kindle/plan-kindle-schedule.mjs",
     "check-youtube-plan": "node scripts/checks/check-youtube-plan.mjs",
     "check-youtube-covers": "node scripts/checks/check-youtube-covers.mjs",
     "check-video-publication": "node scripts/checks/check-video-publication.mjs",
