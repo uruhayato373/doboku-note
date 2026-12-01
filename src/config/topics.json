@@ -2335,5 +2335,87 @@
       "essay-standards-municipality-magazine",
       "cce-reiwa-owner-pack"
     ]
+  },
+  {
+    "slug": "owner-side-career",
+    "label": "発注者側へ移りたい人",
+    "facet": "audience",
+    "status": "incubating",
+    "seoTitle": "施工管理から発注者側へ移る｜自治体・国の土木職、発注者支援業務、建設コンサルタントの選び方と準備",
+    "description": "施工管理から発注者側（自治体・国の土木職、発注者支援業務、建設コンサルタント）へ移りたい人が、行き先を選び、要る資格の段取りを決め、動き方を確かめる順に読める記事の地図です。",
+    "demandEvidence": "GSC 2026-10-31〜11-27（data/gsc/reports/2026-11-27.json の page）: 公務員の系統の記事 5 本でクリック 42（public-servant-merit 14・public-servant-or-private 8・public-engineer-exam-study 8・public-engineer-salary-table 6・quit-public-engineer 6）。発注者支援・コンサルの記事は表示はあるがクリックは 0〜少数",
+    "introHeading": "施工管理から発注者側へ移るときは、この順番で読む",
+    "intro": [
+      "施工管理から発注者側へ移る道は、自治体・国の土木職、発注者支援業務、建設コンサルタントの三つに分かれます。仕事の中身も、求められる資格も、応募の窓口も違うので、まず行き先ごとの記事を読んで、自分に合う道を選ぶところから始めます。",
+      "行き先を選んだら、いまの資格で足りるかと、何をいつ取るかの段取りを決めます。そのうえで、自分の市場での位置、移る時期、応募書類と面接、サービスの選び方を確かめます。年収や待遇は行き先と条件で変わるため、記事の数字は目安として読み、募集要項で個別に確かめてください。"
+    ],
+    "roadmap": [
+      {
+        "label": "行き先1: 自治体・国の土木職（公務員）",
+        "summary": "自治体や国の土木職は、発注者として工事の計画・監督・検査を担います。働き方の違いや向き不向き、受験と処遇、辞めた人の事例までを順に確かめます。",
+        "docs": [
+          "civil-construction-1-guide-public-servant",
+          "civil-construction-1-guide-public-servant-or-private",
+          "civil-construction-1-guide-public-engineer-exam-study",
+          "civil-construction-1-guide-public-engineer-salary-table",
+          "civil-construction-1-public-servant-merit",
+          "civil-construction-1-guide-quit-public-engineer"
+        ]
+      },
+      {
+        "label": "行き先2: 発注者支援業務",
+        "summary": "施工管理の経験を、発注者の積算や工事監督を支える業務に生かす道です。仕事の中身と、施工管理との違いを読んで確かめます。",
+        "docs": [
+          "civil-construction-1-guide-hatchu-shien"
+        ]
+      },
+      {
+        "label": "行き先3: 建設コンサルタント",
+        "summary": "調査・計画・設計を受け持つ建設コンサルタントへ移る道です。会社の種類と業務の違いを押さえ、技術士やRCCMが転職でどう扱われるかを確かめます。",
+        "docs": [
+          "civil-construction-1-guide-consultant",
+          "civil-construction-1-guide-company-types",
+          "pe-construction-guide-career",
+          "rccm-guide-career-value"
+        ]
+      },
+      {
+        "label": "要る資格の段取りを決める",
+        "summary": "行き先が決まったら、いま持つ資格で足りるか、何をいつ取るかを並べます。進路の比較、資格ごとの評価の違い、年収や手当の見え方を読みます。",
+        "docs": [
+          "civil-construction-1-guide-career-path",
+          "civil-construction-1-guide-grade-comparison",
+          "civil-construction-1-guide-career-cases",
+          "civil-construction-1-guide-salary-up",
+          "civil-construction-1-guide-allowance"
+        ]
+      },
+      {
+        "label": "動き方を確かめる",
+        "summary": "移る前に、自分の市場での位置と時期を確かめ、応募書類と面接、サービスの選び方へ進みます。辞める前の相談先も合わせて読みます。",
+        "docs": [
+          "civil-construction-1-guide-market-value-check",
+          "civil-construction-1-guide-market-value",
+          "civil-construction-1-guide-career-consultation-before-quit",
+          "civil-construction-1-guide-timing",
+          "civil-construction-1-guide-age-career",
+          "civil-construction-1-guide-resume",
+          "civil-construction-1-guide-interview",
+          "civil-construction-1-guide-career-agents",
+          "civil-construction-1-guide-career-agent-comparison",
+          "civil-construction-1-guide-buildjob-review"
+        ]
+      }
+    ],
+    "tags": [
+      "発注者側への転職"
+    ],
+    "standardKeywords": [
+      "発注者支援業務"
+    ],
+    "featured": [
+      "civil-construction-1-guide-public-servant",
+      "civil-construction-1-public-servant-merit"
+    ]
   }
 ]
