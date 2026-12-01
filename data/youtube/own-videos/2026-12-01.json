@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-12-01T14:20:34.697Z",
+  "source": "yt-dlp のチャンネル一覧（/videos・/shorts。日本語表示の題名と英語表示の再生数を動画 ID で結合）",
+  "caveat": "再生数は累計で、公開日の新しい動画ほど小さい。視聴維持率・インプレッションのクリック率・流入元は一覧に無い（YouTube Analytics が要る）。Shorts の尺は一覧に出ないことがある",
+  "channel": {
+    "id": "UCHRnXPqoc0Hls8nXiK_ZYqA",
+    "handle": "@doboku-note",
+    "subscriberCount": 25
+  },
+  "summary": {
+    "longform": {
+      "sampled": 66,
+      "withViews": 66,
+      "totalViews": 2081,
+      "medianViews": 10,
+      "medianDurationSec": 207
+    },
+    "shorts": {
+      "sampled": 23,
+      "withViews": 23,
+      "totalViews": 3303,
+      "medianViews": 90,
+      "medianDurationSec": null
+    }
+  },
+  "lengthBuckets": [
+    {
+      "key": "under5",
+      "videos": 61,
+      "medianViews": 11
+    },
+    {
+      "key": "5to15",
+      "videos": 5,
+      "medianViews": 6
+    },
+    {
+      "key": "15to30",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "key": "30to60",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "key": "over60",
+      "videos": 0,
+      "medianViews": null
+    }
+  ],
+  "titleSignals": [
+    {
+      "word": "聞き流し",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "一問一答",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "総まとめ",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "まとめ",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "過去問",
+      "videos": 1,
+      "medianViews": 31
+    },
+    {
+      "word": "経験記述",
+      "videos": 6,
+      "medianViews": 4
+    },
+    {
+      "word": "解答速報",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "予想",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "模擬",
+      "videos": 0,
+      "medianViews": null
+    },
+    {
+      "word": "図解",
+      "videos": 0,
+      "medianViews": null
+    }
+  ],
+  "byFormat": [
+    {
+      "format": "single-topic-text",
+      "kind": "longform",
+      "stats": {
+        "sampled": 55,
+        "withViews": 55,
+        "totalViews": 1313,
+        "medianViews": 9,
+        "medianDurationSec": 214
+      }
+    },
+    {
+      "format": null,
+      "kind": "longform",
+      "stats": {
+        "sampled": 11,
+        "withViews": 11,
+        "totalViews": 768,
+        "medianViews": 31,
+        "medianDurationSec": 140
+      }
+    },
+    {
+      "format": "pack-shorts",
+      "kind": "short",
+      "stats": {
+        "sampled": 23,
+        "withViews": 23,
+        "totalViews": 3303,
+        "medianViews": 90,
+        "medianDurationSec": null
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": "B38s_RKLIGc",
+      "title": "【技術士 建設部門】建設部門｜Ⅲ の書き方 — 3枚75行を設問に沿って組み立てる",
+      "views": 0,
+      "durationSec": 232,
+      "kind": "longform",
+      "packId": "pe-iii-kakikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "dQV7Arl6naI",
+      "title": "【技術士 総監】総監 記述｜白書から課題を選ぶ",
+      "views": 1,
+      "durationSec": 177,
+      "kind": "longform",
+      "packId": "hakusho-kadai-erabu",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "HQK1qkkBi1k",
+      "title": "【1級土木】数量と積算を発注者の目で見る",
+      "views": 2,
+      "durationSec": 315,
+      "kind": "longform",
+      "packId": "owner-eye-suryo-sekisan",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "xlsa6X-FBGM",
+      "title": "【技術士 建設部門】建設部門｜Ⅱ-1 の書き方 — 600字を設問に沿って組み立てる",
+      "views": 2,
+      "durationSec": 205,
+      "kind": "longform",
+      "packId": "pe-ii1-kakikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "D1n_HBS1VOk",
+      "title": "【技術士 総監】総監｜業務経歴の書き方",
+      "views": 1,
+      "durationSec": 172,
+      "kind": "longform",
+      "packId": "gyoumu-keireki-kakikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "sZjSNIu5dgw",
+      "title": "【1級土木】設計変更を発注者はどう判断するか",
+      "views": 24,
+      "durationSec": 326,
+      "kind": "longform",
+      "packId": "owner-eye-sekkei-henkou-hantei",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "JPTvdXO7Ris",
+      "title": "【技術士 建設部門】建設部門｜業務内容の詳細 720 字の組み立て",
+      "views": 6,
+      "durationSec": 200,
+      "kind": "longform",
+      "packId": "pe-gyoumu-shousai-720",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "DrYUW7Rg5SA",
+      "title": "【1級土木】2級から1級、技術士へ進む順序",
+      "views": 4,
+      "durationSec": 257,
+      "kind": "longform",
+      "packId": "civil-license-ladder-order",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "JTJlEahRFwg",
+      "title": "【1級土木】発注者の仕事の中身",
+      "views": 5,
+      "durationSec": 222,
+      "kind": "longform",
+      "packId": "owner-career-shigoto",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "bK79HMYZlx8",
+      "title": "【1級土木】発注者の目で読む設計図書",
+      "views": 7,
+      "durationSec": 374,
+      "kind": "longform",
+      "packId": "owner-eye-sekkei-tosho",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "2T3NCge7Rcs",
+      "title": "【技術士 建設部門】技術士建設部門の口頭対策 — 深掘りの質問に事実で答える",
+      "views": 31,
+      "durationSec": 197,
+      "kind": "longform",
+      "packId": "pe-kojutsu-fukabori",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "X0VfQrMeE7U",
+      "title": "【技術士 建設部門】建設部門 口頭｜改訂コンピテンシーで変わる質問",
+      "views": 47,
+      "durationSec": 266,
+      "kind": "longform",
+      "packId": "pe-kojutsu-kaitei-competency",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "mdx48aakaV8",
+      "title": "【1級土木】工事検査で発注者が見るところ",
+      "views": 6,
+      "durationSec": 347,
+      "kind": "longform",
+      "packId": "owner-eye-kouji-kensa",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "khd3tYUoqsA",
+      "title": "【コンクリート主任技士】主任技士 小論文｜テーマの傾向と立場の選び方",
+      "views": 107,
+      "durationSec": 165,
+      "kind": "longform",
+      "packId": "shunin-theme-tachiba-erabi",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "aZreKyUqboo",
+      "title": "【1級土木】1級土木 経験記述｜落ちる答案の直し方",
+      "views": 2,
+      "durationSec": 215,
+      "kind": "longform",
+      "packId": "c1-keiken-ochiru-naoshikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "kOCP9eOjBQE",
+      "title": "【1級土木】1級土木 経験記述｜安全管理の書き方",
+      "views": 5,
+      "durationSec": 321,
+      "kind": "longform",
+      "packId": "c1-keiken-anzen-kakikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "a8q0a5RGzWI",
+      "title": "【1級土木】1級土木 経験記述｜工事概要の書き方",
+      "views": 3,
+      "durationSec": 294,
+      "kind": "longform",
+      "packId": "c1-keiken-kouji-gaiyou",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "gjpQLbv7KGI",
+      "title": "【技術士 総監】総監 記述｜落ちる答案の直し方",
+      "views": 4,
+      "durationSec": 192,
+      "kind": "longform",
+      "packId": "cm-ochiru-answer-naoshikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "sa2okjtyLl4",
+      "title": "【技術士 建設部門】建設部門 必須Ⅰ｜答案の組み立て — (2)の解決策に根拠を積む",
+      "views": 3,
+      "durationSec": 253,
+      "kind": "longform",
+      "packId": "pe-hissu1-konkyo-tsumikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "DR1vg8BGfac",
+      "title": "【技術士 総監】口頭試験 5管理のトレードオフを自分の経験で語る",
+      "views": 86,
+      "durationSec": 221,
+      "kind": "longform",
+      "packId": "sokan-kojutsu-tradeoff",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "ILYznk3YH84",
+      "title": "【技術士 総監】総監 記述｜5管理のトレードオフを答案に書く",
+      "views": 7,
+      "durationSec": 179,
+      "kind": "longform",
+      "packId": "cm-essay-tradeoff-kakikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "kkPWgzz_buQ",
+      "title": "【技術士 総監】総監 記述｜設問3の将来のリスクと克服策",
+      "views": 3,
+      "durationSec": 208,
+      "kind": "longform",
+      "packId": "cm-setsumon3-risk-kokufuku",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "C9D3ksRLEVE",
+      "title": "【技術士 建設部門】建設部門 必須Ⅰ｜テーマの読み方と準備の順序",
+      "views": 4,
+      "durationSec": 181,
+      "kind": "longform",
+      "packId": "pe-hissu1-theme-junbi",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "pFA-tQYJQTs",
+      "title": "【技術士 建設部門】建設部門 都市及び地方計画｜出題の読み方",
+      "views": 13,
+      "durationSec": 247,
+      "kind": "longform",
+      "packId": "pe-urban-planning-shutsudai-yomikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "AH31FCYkLKk",
+      "title": "【技術士 総監】総監 記述｜問題文の読み方",
+      "views": 5,
+      "durationSec": 206,
+      "kind": "longform",
+      "packId": "cm-mondaibun-yomikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "VQ0OLSQQCgc",
+      "title": "【技術士 建設部門】技術士建設部門 不合格の答案はどこで落ちるか — 評価項目に照らして点検する",
+      "views": 11,
+      "durationSec": 250,
+      "kind": "longform",
+      "packId": "pe-fugoukaku-toan",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "JDMeEBkcX5U",
+      "title": "【技術士 総監】総監｜落ちた原因を点検して学習を始め直す",
+      "views": 8,
+      "durationSec": 189,
+      "kind": "longform",
+      "packId": "cm-fugokaku-tenken",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "vn-RKeML8Ik",
+      "title": "【技術士 建設部門】建設部門 土質及び基礎｜出題の読み方",
+      "views": 18,
+      "durationSec": 226,
+      "kind": "longform",
+      "packId": "pe-geotechnical-shutsudai-yomikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "8PgWfKBlFaE",
+      "title": "【技術士 建設部門】道路｜出題の読み方",
+      "views": 12,
+      "durationSec": 219,
+      "kind": "longform",
+      "packId": "pe-road-shutsudai-yomikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "w5kX20cj5Yk",
+      "title": "【技術士 建設部門】インフラ老朽化と予防保全 — 維持管理テーマの論点整理",
+      "views": 8,
+      "durationSec": 189,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "IrhUBYTTpQI",
+      "title": "【技術士 建設部門】トンネル｜出題の読み方",
+      "views": 5,
+      "durationSec": 214,
+      "kind": "longform",
+      "packId": "pe-tunnel-shutsudai-yomikata",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "ywemm49EBPA",
+      "title": "【技術士 建設部門】答案構成のテンプレート — 課題抽出から効果・リスクまで",
+      "views": 0,
+      "durationSec": 159,
+      "kind": "longform",
+      "packId": "toan-kousei-template",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "AWiTjuOa1U4",
+      "title": "【技術士 建設部門】建設DX・i-Construction — 施策の全体像と論点",
+      "views": 2,
+      "durationSec": 172,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "ftCIz94eEgk",
+      "title": "【2級土木】経験記述の題材選び｜工事規模より自分の担当内容",
+      "views": 1,
+      "durationSec": 128,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "OWVe8ELcCHI",
+      "title": "【技術士 建設部門】模範解答の正しい使い方 — 写経では受からない",
+      "views": 5,
+      "durationSec": 108,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "GSoBmYYnmKQ",
+      "title": "技術士建設部門の口頭対策 — 業務経歴とコンピテンシーを結ぶ",
+      "views": 24,
+      "durationSec": 201,
+      "kind": "longform",
+      "packId": "pe-kojutsu-keireki",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "p-S-fsV6Kbw",
+      "title": "口頭試験の考え方 — 経歴を総監の言葉で語る",
+      "views": 7,
+      "durationSec": 158,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "MMRMmDWtyWo",
+      "title": "総監論文の三層構造 — 前提・施策・最大リスクの役割分担",
+      "views": 3,
+      "durationSec": 213,
+      "kind": "longform",
+      "packId": "sanso-kozo",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "C2Pyi5TE3UY",
+      "title": "【コンクリート主任技士】圧縮強度の合否｜平均と各回の2条件",
+      "views": 28,
+      "durationSec": 204,
+      "kind": "longform",
+      "packId": "shunin-kyoudo-hantei-2jouken",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "XxATevSq-KE",
+      "title": "【コンクリート主任技士】沈下ひび割れと乾燥収縮を見分ける",
+      "views": 27,
+      "durationSec": 233,
+      "kind": "longform",
+      "packId": "shunin-chinka-hibiware-genin",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "yOODuwkPXGk",
+      "title": "【技術士第一次】勾配ベクトルと最急勾配の長さ｜偏微分からノルムまで",
+      "views": 5,
+      "durationSec": 193,
+      "kind": "longform",
+      "packId": "pe1-kiso-gradient-length",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "9ADPE2fYSRs",
+      "title": "【コンクリート主任技士】初期材齢の3曲線｜温度上昇・貫入抵抗・ブリーディング",
+      "views": 21,
+      "durationSec": 100,
+      "kind": "longform",
+      "packId": "shunin-shoki-3kyokusen",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "-9UuHAQkt4o",
+      "title": "【技術士第一次】2/3多数決系の信頼度｜2個正常と3個正常を足す",
+      "views": 18,
+      "durationSec": 144,
+      "kind": "longform",
+      "packId": "pe1-kiso-2of3-reliability",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "LfGrUP0DahI",
+      "title": "【技術士第一次】1の補数と2の補数の違い｜+1で見分ける【基礎科目】",
+      "views": 9,
+      "durationSec": 230,
+      "kind": "longform",
+      "packId": "pe1-kiso-2s-complement",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "hGr1DpHXKZ8",
+      "title": "【技術士 第一次】技術士一次 基礎科目 シンプソン則の h は区間全体ではなく刻み幅",
+      "views": 13,
+      "durationSec": 212,
+      "kind": "longform",
+      "packId": "pe1-kiso-simpson-haba",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "OFGDtn0OQ_Q",
+      "title": "【コンクリート主任技士】管理限界と規格限界を混同しない — 管理図が安定でも製品は合格とは限らない",
+      "views": 33,
+      "durationSec": 208,
+      "kind": "longform",
+      "packId": "shunin-kanri-kikaku-genkai",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "-Oeh3Gi8-yU",
+      "title": "【技術士 第一次】技術士一次 基礎科目 XORとORの違いは真理値表の1行だけ",
+      "views": 9,
+      "durationSec": 230,
+      "kind": "longform",
+      "packId": "pe1-kiso-xor-shingihyou",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "678g4juk1NA",
+      "title": "【コンクリート主任技士】主任技士 セメント4化合物は強度が出る時期で並べる",
+      "views": 68,
+      "durationSec": 229,
+      "kind": "longform",
+      "packId": "shunin-cement-4kagoubutsu",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "T9t0ykZoKLk",
+      "title": "【コンクリート主任技士】主任技士 耐久性は対策より先に劣化機構を決める",
+      "views": 65,
+      "durationSec": 281,
+      "kind": "longform",
+      "packId": "shunin-rekka-taio",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "xhYEwdON8ps",
+      "title": "【技術士 第一次】技術士一次 基礎科目 ニュートン法の分母は高さを横の距離に直す",
+      "views": 11,
+      "durationSec": 249,
+      "kind": "longform",
+      "packId": "pe1-kiso-newton-hou",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "asNkuQvdIq0",
+      "title": "【技術士 第一次】技術士一次 基礎科目 直列と並列は接続点の名前から読む",
+      "views": 9,
+      "durationSec": 230,
+      "kind": "longform",
+      "packId": "pe1-kiso-kairo-setsuten",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "_4a6-sZrucQ",
+      "title": "【コンクリート主任技士】主任技士 配合計算を1問、絶対容積で最後まで解く",
+      "views": 66,
+      "durationSec": 240,
+      "kind": "longform",
+      "packId": "shunin-haigou-zettaiyouseki",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "DnFUe-knWns",
+      "title": "【技術士 第一次】技術士一次 基礎科目 ベクトルの射影を求める1つの手順",
+      "views": 10,
+      "durationSec": 227,
+      "kind": "longform",
+      "packId": "pe1-kiso-gyouretsu-vector",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "gRUKhWDZJhk",
+      "title": "【技術士 第一次】技術士一次 専門科目（建設）35問から25問の選び方",
+      "views": 18,
+      "durationSec": 231,
+      "kind": "longform",
+      "packId": "pe1-senmon-kensetsu-25mon",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "hevqxT9zH7A",
+      "title": "【技術士第一次試験】適性科目の正誤判定｜主語・数値・断定の3つの視点",
+      "views": 293,
+      "durationSec": 214,
+      "kind": "longform",
+      "packId": "pe1-tekisei-3shiten",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "RcIxuN7-uI0",
+      "title": "【コンクリート主任技士】直前期の過去問の回し方｜一巡→弱点再演習→設問の聞かれ方確認",
+      "views": 31,
+      "durationSec": 116,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "aMWOpun3m-0",
+      "title": "【コンクリート主任技士】小論文でやりがちな4つの見直し｜設問に答える答案へ直す",
+      "views": 101,
+      "durationSec": 120,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "z2KPTSlIP1I",
+      "title": "【コンクリート主任技士】直前期の優先順位｜分野を捨てずに固める方法",
+      "views": 123,
+      "durationSec": 171,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "p8fZi3a2Un8",
+      "title": "【技術士第一次試験】基礎科目は6問から3問をどう選ぶ？｜直前の2周の手順",
+      "views": 17,
+      "durationSec": 173,
+      "kind": "longform",
+      "packId": "pe1-kiso-senmon",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "mViqz6hWEeo",
+      "title": "【コンクリート主任技士】小論文は何から書く？ 項目と行数から骨子を作る",
+      "views": 234,
+      "durationSec": 138,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "xLQ5bqfUEOE",
+      "title": "【技術士第一次試験】3科目の構成と学習計画｜基礎・適性・専門をどう進める？",
+      "views": 8,
+      "durationSec": 176,
+      "kind": "longform",
+      "packId": "pe1-zentaizou",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "n7mNQ2VCflE",
+      "title": "【コンクリート主任技士】コンクリート主任技士の全体像 — 四肢択一×小論文の二本立て",
+      "views": 202,
+      "durationSec": 140,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "W-oc8NWXTR0",
+      "title": "【コンクリート主任技士】択一はどこから解く？ 過去の出題状況から学習順を決める",
+      "views": 54,
+      "durationSec": 154,
+      "kind": "longform",
+      "packId": null,
+      "format": null
+    },
+    {
+      "id": "7fEJR-WD8Ng",
+      "title": "【2級土木】品質管理の経験記述｜「試験した」から先の書き方",
+      "views": 45,
+      "durationSec": 111,
+      "kind": "longform",
+      "packId": "hinshitsu-touan-gutaika",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "GCyAWGoJthU",
+      "title": "【2級土木】安全管理の経験記述｜現場条件から答案を具体化する",
+      "views": 40,
+      "durationSec": 102,
+      "kind": "longform",
+      "packId": "anzen-touan-gutaika-kaitei",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "lNI2f_SjCTk",
+      "title": "【2級土木】土工の頻出点｜優先して覚える論点を整理する",
+      "views": 41,
+      "durationSec": 97,
+      "kind": "longform",
+      "packId": "gakka-2kyu-doko",
+      "format": "single-topic-text"
+    },
+    {
+      "id": "gja2i8d6wmw",
+      "title": "技術士 総監｜トレードオフの問題点は管理課題で書く #Shorts",
+      "views": 0,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "cm-essay-tradeoff-kakikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "LGxuBvpMfbU",
+      "title": "技術士 総監｜設問3の障害を並べる誤解 #Shorts",
+      "views": 1,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "cm-setsumon3-risk-kokufuku",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "oHhm_QBQynA",
+      "title": "技術士 総監｜設問3の克服策「体制を整える」の直し方 #Shorts",
+      "views": 0,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "cm-setsumon3-risk-kokufuku",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "Wja5slWNJK0",
+      "title": "技術士 建設部門｜必須Ⅰの準備は5つの手順 #Shorts",
+      "views": 204,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-hissu1-theme-junbi",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "8JURmR3aDSY",
+      "title": "技術士 建設部門｜必須Ⅰは題名より条件を読む #Shorts",
+      "views": 6,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-hissu1-theme-junbi",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "B6vcyayiQZg",
+      "title": "技術士 建設部門｜都市計画IIIの最後の問いを読み分ける #Shorts",
+      "views": 59,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-urban-planning-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "RzYF5hFOvrk",
+      "title": "技術士 建設部門｜都市計画II-1は説明だけで終えない #Shorts",
+      "views": 8,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-urban-planning-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "f-UHf-lgfJE",
+      "title": "技術士 総監｜問題文のテーマ・条件・要求はどれか #Shorts",
+      "views": 6,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "cm-mondaibun-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "KLruwGv6vx4",
+      "title": "技術士 総監｜問題文を頭から通して読む誤解 #Shorts",
+      "views": 11,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "cm-mondaibun-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "Ekpoa2V9SJI",
+      "title": "技術士 建設部門｜落ちた答案を点検する3手順 #Shorts",
+      "views": 12,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-fugoukaku-toan",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "kM9UoZfVDls",
+      "title": "技術士 総監｜不合格を勉強量のせいにしない #Shorts",
+      "views": 43,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "cm-fugokaku-tenken",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "Ct_83ApQ4H0",
+      "title": "技術士 建設部門｜土質及び基礎のIII、最後に何を答える？ #Shorts",
+      "views": 16,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-geotechnical-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "cBpCEAp40dg",
+      "title": "技術士 建設部門｜土質及び基礎のII-1は挙げる数を読む #Shorts",
+      "views": 187,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-geotechnical-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "Da1c1w3CT2c",
+      "title": "技術士 建設部門｜財源と人員の不足はインフラを群で捉える #Shorts",
+      "views": 150,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "hissu1-infra-roukyuuka",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "66fisLRxH4M",
+      "title": "技術士 建設部門｜道路はテーマ名だけでは書けない #Shorts",
+      "views": 439,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-road-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "LQiIN5sPBAo",
+      "title": "技術士 建設部門｜老朽化の課題は3つに分ける #Shorts",
+      "views": 203,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "hissu1-infra-roukyuuka",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "WTszra15S5U",
+      "title": "技術士 建設部門｜道路IIIは除外条件に線を引く #Shorts",
+      "views": 430,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-road-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "crYjMm6gzu8",
+      "title": "技術士 建設部門｜効果とリスクは対で書く #Shorts",
+      "views": 276,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "toan-kousei-template",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "6UZ-EUqFZXs",
+      "title": "技術士 建設部門｜トンネルはテーマ名より条件を読む #Shorts",
+      "views": 560,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-tunnel-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "HU2LFTMrl4Y",
+      "title": "技術士 建設部門｜必須Ⅰの答案は4ブロックで組む #Shorts",
+      "views": 231,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "toan-kousei-template",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "c5R1Y1Z87fs",
+      "title": "技術士 建設部門｜建設DXの手段は3階層で語る #Shorts",
+      "views": 90,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "hissu1-kensetsu-dx",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "nOml4YwNQJw",
+      "title": "技術士 建設部門｜トンネル開削底面で書かない用語 #Shorts",
+      "views": 193,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "pe-tunnel-shutsudai-yomikata",
+      "format": "pack-shorts"
+    },
+    {
+      "id": "OdKCHkNllG4",
+      "title": "技術士 建設部門｜建設DXの目的は4つに整理する #Shorts",
+      "views": 178,
+      "durationSec": null,
+      "kind": "short",
+      "packId": "hissu1-kensetsu-dx",
+      "format": "pack-shorts"
+    }
+  ]
+}
