@@ -1700,6 +1700,34 @@
       ],
       "commit": {},
       "leftover": []
+    },
+    {
+      "phase": "only",
+      "only": "note-sales",
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-12-01T21:20:12.320Z",
+      "finishedAt": "2026-12-01T21:21:03.589Z",
+      "stages": [
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "failed",
+          "reason": "2/2 本目（note-sales-fetch -- --month 2026-12 --commit）: ABORT: 明細行を 1 件も抽出できなかった（DOM 構造が想定と違う可能性・selector 要校正）",
+          "exits": [
+            0,
+            6
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 35
+        }
+      ],
+      "commit": {},
+      "leftover": []
     }
   ]
 }
