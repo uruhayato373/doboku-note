@@ -11285,6 +11285,19 @@
       "commit": "9ef0498f366f",
       "verification": null,
       "note": "4 問を原稿・配布 PDF に足し、2026-12-02 に note へ反映（PDF 貼り直し・有料境界は維持・API 検証 OK）"
+    },
+    {
+      "id": "DN-0368",
+      "at": "2026-12-02",
+      "task": "運営費用の記録方法を決め、受取額 − 費用を出す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "2e69cb6fc8df",
+      "verification": null,
+      "note": "固定費の表に Claude・ChatGPT・Cloudflare・note プレミアムの 10・11 月の実額（家計の明細）を入れ、costYen を記録（10 月 ¥58,193・11 月 ¥47,282）。按分は未決のまま全額"
     }
   ]
 }
