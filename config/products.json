@@ -2103,7 +2103,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-28",
+            "date": "2027-03-08",
             "price": 980
           }
         ],
@@ -2143,7 +2143,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-28",
+            "date": "2027-03-08",
             "price": 980
           }
         ],
@@ -2183,7 +2183,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-21",
+            "date": "2027-03-01",
             "price": 980
           }
         ],
@@ -2223,7 +2223,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-21",
+            "date": "2027-03-01",
             "price": 980
           }
         ],
@@ -2445,7 +2445,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-01-25",
+            "note": "3 年ごとの 2 巻（c-01-r0305・c-01-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-01-r0305",
+          "c-01-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -2463,7 +2473,7 @@
       "catalog": {
         "id": "c-01-r0305",
         "title": "技術士 建設部門 道路 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 道路 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -2474,12 +2484,61 @@
         "epub": "kindle-dist/c-01-r0305.epub",
         "cover": "kindle-dist/c-01-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-18",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-01"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-01-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 185,
+      "catalog": {
+        "id": "c-01-r0608",
+        "title": "技術士 建設部門 道路 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 道路 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-01-r0608/spec.json",
+        "epub": "kindle-dist/c-01-r0608.epub",
+        "cover": "kindle-dist/c-01-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-18",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-01"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2539,7 +2598,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-01-11",
+            "note": "3 年ごとの 2 巻（c-02-r0305・c-02-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-02-r0305",
+          "c-02-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -2557,7 +2626,7 @@
       "catalog": {
         "id": "c-02-r0305",
         "title": "技術士 建設部門 河川砂防 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 河川砂防 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -2568,12 +2637,61 @@
         "epub": "kindle-dist/c-02-r0305.epub",
         "cover": "kindle-dist/c-02-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-04",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-02"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-02-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 186,
+      "catalog": {
+        "id": "c-02-r0608",
+        "title": "技術士 建設部門 河川砂防 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 河川砂防 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-02-r0608/spec.json",
+        "epub": "kindle-dist/c-02-r0608.epub",
+        "cover": "kindle-dist/c-02-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-04",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-02"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2633,7 +2751,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-02-01",
+            "note": "3 年ごとの 2 巻（c-03-r0305・c-03-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-03-r0305",
+          "c-03-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -2651,7 +2779,7 @@
       "catalog": {
         "id": "c-03-r0305",
         "title": "技術士 建設部門 都市計画 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 都市計画 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -2662,12 +2790,61 @@
         "epub": "kindle-dist/c-03-r0305.epub",
         "cover": "kindle-dist/c-03-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-25",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-03"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-03-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 187,
+      "catalog": {
+        "id": "c-03-r0608",
+        "title": "技術士 建設部門 都市計画 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 都市計画 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-03-r0608/spec.json",
+        "epub": "kindle-dist/c-03-r0608.epub",
+        "cover": "kindle-dist/c-03-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-25",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-03"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2731,7 +2908,7 @@
           {
             "action": "unpublish",
             "date": "2026-12-21",
-            "note": "土質は 3 年ごとの 2 巻（c-04-r0305・c-04-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+            "note": "3 年ごとの 2 巻（c-04-r0305・c-04-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
           }
         ],
         "supersededBy": [
@@ -2755,7 +2932,7 @@
       "catalog": {
         "id": "c-04-r0305",
         "title": "技術士 建設部門 土質及び基礎 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 土質及び基礎 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -2795,7 +2972,7 @@
       "catalog": {
         "id": "c-04-r0608",
         "title": "技術士 建設部門 土質及び基礎 二次 模範解答【令和6〜8年度】",
-        "subtitle": "令和6〜8年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 土質及び基礎 3年版",
         "seriesVolume": 2,
         "priceJpy": 1650,
@@ -2946,9 +3123,16 @@
             "via": "update-cover"
           }
         },
-        "plans": [],
-        "supersedes": [
-          "c-05-r07"
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2026-12-28",
+            "note": "3 年ごとの 2 巻（c-05-r0305・c-05-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-05-r0305",
+          "c-05-r0608"
         ]
       },
       "members": [],
@@ -2967,7 +3151,7 @@
       "catalog": {
         "id": "c-05-r0305",
         "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 鋼構造及びコンクリート 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -2978,12 +3162,62 @@
         "epub": "kindle-dist/c-05-r0305.epub",
         "cover": "kindle-dist/c-05-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2026-12-21",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-05"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-05-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 188,
+      "catalog": {
+        "id": "c-05-r0608",
+        "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 鋼構造及びコンクリート 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-05-r0608/spec.json",
+        "epub": "kindle-dist/c-05-r0608.epub",
+        "cover": "kindle-dist/c-05-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2026-12-21",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-05",
+          "c-05-r07"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3018,7 +3252,7 @@
           {
             "action": "unpublish",
             "date": "2026-12-21",
-            "note": "令和7年度は販売中の c-05（R03〜R08）に入っている。審査が終わったら販売を止める"
+            "note": "令和7年度は c-05-r0608 に入る。2 巻が live になったら販売を止める"
           }
         ],
         "draftAsin": "A2H9J1JPBTONGW",
@@ -3042,7 +3276,7 @@
           }
         ],
         "supersededBy": [
-          "c-05"
+          "c-05-r0608"
         ]
       },
       "members": [],
@@ -3108,7 +3342,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-01-04",
+            "note": "3 年ごとの 2 巻（c-06-r0305・c-06-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-06-r0305",
+          "c-06-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -3126,7 +3370,7 @@
       "catalog": {
         "id": "c-06-r0305",
         "title": "技術士 建設部門 施工計画 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 施工計画 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -3137,12 +3381,61 @@
         "epub": "kindle-dist/c-06-r0305.epub",
         "cover": "kindle-dist/c-06-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2026-12-28",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-06"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-06-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 189,
+      "catalog": {
+        "id": "c-06-r0608",
+        "title": "技術士 建設部門 施工計画 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 施工計画 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-06-r0608/spec.json",
+        "epub": "kindle-dist/c-06-r0608.epub",
+        "cover": "kindle-dist/c-06-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2026-12-28",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-06"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3202,7 +3495,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-02-08",
+            "note": "3 年ごとの 2 巻（c-07-r0305・c-07-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-07-r0305",
+          "c-07-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -3220,7 +3523,7 @@
       "catalog": {
         "id": "c-07-r0305",
         "title": "技術士 建設部門 建設環境 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 建設環境 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -3231,12 +3534,61 @@
         "epub": "kindle-dist/c-07-r0305.epub",
         "cover": "kindle-dist/c-07-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-01",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-07"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-07-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 190,
+      "catalog": {
+        "id": "c-07-r0608",
+        "title": "技術士 建設部門 建設環境 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 建設環境 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-07-r0608/spec.json",
+        "epub": "kindle-dist/c-07-r0608.epub",
+        "cover": "kindle-dist/c-07-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-01",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-07"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3296,7 +3648,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-03-01",
+            "note": "3 年ごとの 2 巻（c-08-r0305・c-08-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-08-r0305",
+          "c-08-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -3314,7 +3676,7 @@
       "catalog": {
         "id": "c-08-r0305",
         "title": "技術士 建設部門 港湾及び空港 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 港湾及び空港 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -3325,12 +3687,61 @@
         "epub": "kindle-dist/c-08-r0305.epub",
         "cover": "kindle-dist/c-08-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-22",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-08"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-08-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 191,
+      "catalog": {
+        "id": "c-08-r0608",
+        "title": "技術士 建設部門 港湾及び空港 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 港湾及び空港 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-08-r0608/spec.json",
+        "epub": "kindle-dist/c-08-r0608.epub",
+        "cover": "kindle-dist/c-08-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-22",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-08"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3390,7 +3801,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-02-15",
+            "note": "3 年ごとの 2 巻（c-09-r0305・c-09-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-09-r0305",
+          "c-09-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -3408,7 +3829,7 @@
       "catalog": {
         "id": "c-09-r0305",
         "title": "技術士 建設部門 電力土木 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 電力土木 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -3419,12 +3840,61 @@
         "epub": "kindle-dist/c-09-r0305.epub",
         "cover": "kindle-dist/c-09-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-08",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-09"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-09-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 192,
+      "catalog": {
+        "id": "c-09-r0608",
+        "title": "技術士 建設部門 電力土木 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 電力土木 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-09-r0608/spec.json",
+        "epub": "kindle-dist/c-09-r0608.epub",
+        "cover": "kindle-dist/c-09-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-08",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-09"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3484,7 +3954,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-02-22",
+            "note": "3 年ごとの 2 巻（c-10-r0305・c-10-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-10-r0305",
+          "c-10-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -3502,7 +3982,7 @@
       "catalog": {
         "id": "c-10-r0305",
         "title": "技術士 建設部門 鉄道 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 鉄道 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -3513,12 +3993,61 @@
         "epub": "kindle-dist/c-10-r0305.epub",
         "cover": "kindle-dist/c-10-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-15",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-10"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-10-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 193,
+      "catalog": {
+        "id": "c-10-r0608",
+        "title": "技術士 建設部門 鉄道 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 鉄道 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-10-r0608/spec.json",
+        "epub": "kindle-dist/c-10-r0608.epub",
+        "cover": "kindle-dist/c-10-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-15",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-10"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3578,7 +4107,17 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "unpublish",
+            "date": "2027-01-18",
+            "note": "3 年ごとの 2 巻（c-11-r0305・c-11-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
+          }
+        ],
+        "supersededBy": [
+          "c-11-r0305",
+          "c-11-r0608"
+        ]
       },
       "members": [],
       "includes": [],
@@ -3596,7 +4135,7 @@
       "catalog": {
         "id": "c-11-r0305",
         "title": "技術士 建設部門 トンネル 二次 模範解答【令和3〜5年度】",
-        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
         "series": "C 技術士 建設部門 二次 トンネル 3年版",
         "seriesVolume": 1,
         "priceJpy": 1650,
@@ -3607,12 +4146,61 @@
         "epub": "kindle-dist/c-11-r0305.epub",
         "cover": "kindle-dist/c-11-r0305.jpg",
         "version": "1.0",
-        "plans": []
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-11",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-11"
+        ]
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-11-r0608",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 194,
+      "catalog": {
+        "id": "c-11-r0608",
+        "title": "技術士 建設部門 トンネル 二次 模範解答【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 トンネル 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-11-r0608/spec.json",
+        "epub": "kindle-dist/c-11-r0608.epub",
+        "cover": "kindle-dist/c-11-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-01-11",
+            "price": 1650
+          }
+        ],
+        "supersedes": [
+          "c-11"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 運営者の判断（11 科目を必須科目I なしの 3 年ごとの 2 巻にする・content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -5521,7 +6109,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-04",
+            "date": "2027-03-15",
             "price": 1650
           }
         ]
@@ -5567,7 +6155,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-04",
+            "date": "2027-03-15",
             "price": 1650
           }
         ]
@@ -5653,7 +6241,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2027-03-22",
             "price": 1650
           }
         ]
@@ -6391,7 +6979,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2027-03-22",
             "price": 1650
           }
         ]
