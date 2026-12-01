@@ -9,6 +9,7 @@
  *   npm run product -- set <id> <path> <json値>                                     # 例: set civil-2-x catalog.price '"¥2,480（8工事セット）"'（Kindle は kindle-<書籍id>）
  *   npm run product -- add <JSONファイル>                                            # 新しい商品を足す（1 件のオブジェクトか配列）。既にある id は止まる（書き換えは set）
  *                                                                                  #   Kindle の新しい巻は catalog.status "draft" と catalog.plans（action・date）を持たせて足す
+ *   npm run product -- remove <id> [...]                                          # KDP に出していない Kindle の行（draft・ready）を消す。置き換え関係で指されている行は消せない
  *   npm run product -- add-member <id> <article.md> [...]  / remove-member <id> <article.md> [...]
  *   npm run product -- fmt                                                          # 正本ファイルを正規化して書き直す
  *   npm run product -- gen [--check]                                                # 生成物を書く: note-magazines.ts の生成ブロック・ココナラの coconala-services.ts・
@@ -25,7 +26,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { tsImport } from 'tsx/esm/api';
 import {
-  ROOT, NOTE_MAGAZINES_TS, SNAPSHOT, PRODUCTS_REL, productGroups, blockGroupsIn, Product, loadProducts, saveProduct, saveProducts, addProducts, formatProducts, canonicalJson,
+  ROOT, NOTE_MAGAZINES_TS, SNAPSHOT, PRODUCTS_REL, productGroups, blockGroupsIn, Product, loadProducts, saveProduct, saveProducts, addProducts, removeProducts, formatProducts, canonicalJson,
   renderBlock, replaceBlock, BLOCK_BEGIN, BLOCK_END, noteKeyOf, singleKeyOf, writeCoconalaBlock, COCONALA_TS, syncArticlePrices, syncMagazineTexts, setArticlePrices,
 } from '../lib/product-registry.mjs';
 import { loadLineupConfig, classifyProduct } from '../lib/product-lineup.mjs';
@@ -299,6 +300,16 @@ switch (cmd) {
     if (!list.length) die('足す商品が 0 件', 1);
     try {
       console.log(`[product] ${relative(ROOT, addProducts(list))}  ${list.length} 件を足した: ${list.map((p) => p.id).join(', ')}`);
+    } catch (e) {
+      die(e.message, 1);
+    }
+    break;
+  }
+  case 'remove': {
+    const ids = argv.slice(1);
+    if (!ids.length) die('使い方: remove <id> [...]');
+    try {
+      console.log(`[product] ${relative(ROOT, removeProducts(ids))}  ${ids.length} 件を消した`);
     } catch (e) {
       die(e.message, 1);
     }
