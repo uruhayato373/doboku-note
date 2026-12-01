@@ -1,0 +1,33 @@
+{
+  "bookId": "s-03",
+  "kicker": "測量士 午後 記述式",
+  "titleLines": [
+    {
+      "text": "分野別の解き方",
+      "size": 200
+    },
+    {
+      "text": "過去問解説",
+      "size": 192
+    }
+  ],
+  "subLines": [
+    "令和4〜8年度"
+  ],
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "surveyor",
+    "kicker": "測量士 午後 記述式",
+    "title": "分野別の解き方",
+    "titleSub": "過去問解説",
+    "badge": [
+      "令和4〜8",
+      "午後"
+    ],
+    "redBand": "令和4〜8年度 必須と選択4分野を解説",
+    "navyBand": "計算の型20つき",
+    "scene": "航空写真とレーザ測量、路線の図面を広げた測量の現場",
+    "reference": "scripts/kindle-dist/c-05.jpg",
+    "footer": "測量士・技術士が制作"
+  }
+}
