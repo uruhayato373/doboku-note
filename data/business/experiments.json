@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T21:34:23.510Z",
+  "updated_at": "2026-12-01T22:31:48.660Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -11574,6 +11574,82 @@
         "2026-12-01 月次レビュー（2026-11）: 記録を実態に合わせた（マガジン・パックの値上げを含める）"
       ],
       "updated_at": "2026-11-30T22:55:06.120Z"
+    },
+    {
+      "id": "EXP-070",
+      "kind": "search-strategy",
+      "title": "施工管理の転職: /exam/civil-construction-1/guide/public-engineer-salary-table の11〜30位の検索語を10位以内へ",
+      "hypothesis": "/exam/civil-construction-1/guide/public-engineer-salary-table は 2 語が11〜30位（最良 13.1 位・表示 49）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
+      "target_metric": "対象ページ × 直す前の検索語 2 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
+      "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
+      "status": "proposed",
+      "created_at": "2026-12-02",
+      "searchStrategy": {
+        "cluster": "career",
+        "page": "/exam/civil-construction-1/guide/public-engineer-salary-table",
+        "contentPath": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+      },
+      "baseline": {
+        "measured_at": "2026-12-02",
+        "source": "data/gsc/reports/2026-11-27.json#page-query",
+        "period": {
+          "startDate": "2026-10-27",
+          "endDate": "2026-11-23"
+        },
+        "impressions": 49,
+        "clicks": 0,
+        "bestPosition": 13.1,
+        "queries": [
+          {
+            "query": "公務員 土木 年収",
+            "position": 14.3,
+            "impressions": 42,
+            "clicks": 0
+          },
+          {
+            "query": "公務員土木年収",
+            "position": 13.1,
+            "impressions": 7,
+            "clicks": 0
+          }
+        ]
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.position",
+        "scope": {
+          "pages": [
+            "/exam/civil-construction-1/guide/public-engineer-salary-table"
+          ],
+          "queries": [
+            "公務員 土木 年収",
+            "公務員土木年収"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 3,
+        "direction": "decrease",
+        "minEffect": 0.1,
+        "minVolume": 10
+      },
+      "history": [
+        {
+          "at": "2026-12-01T22:31:48.660Z",
+          "event": "recorded"
+        },
+        {
+          "at": "2026-12-01T22:31:48.660Z",
+          "event": "implemented",
+          "commit": "c4e5869654e8",
+          "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
+        }
+      ],
+      "implementation": {
+        "commit": "c4e5869654e8",
+        "at": "2026-12-02",
+        "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
+      }
     }
   ]
 }
