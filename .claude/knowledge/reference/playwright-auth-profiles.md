@@ -234,7 +234,7 @@ note は購入者一覧・売上管理を開くと端末ごとにパスワード
 | 収集用のプロファイル（`npm run auth:login` の窓・`~/Library/Application Support/doboku-note/playwright-auth/`） | 土曜の収集と note・KDP・ココナラ・ASP・GSC のスクリプト | `auth:login` で入る |
 | 普段の Chrome | 自動の作業には効かない | - |
 
-キーチェーンの自動の入り直し（`scripts/lib/credential-store.mjs`・`npm run auth:refresh`）が効くのは収集用のプロファイルだけ。登録済みは note・coconala・kdp（2026-12-01）。A8・もしも・afb は ID/PW の画面なので、登録すれば自動にできる（`security add-generic-password -s doboku-note-auth-<service> -a <ID> -w`）。KDP（指紋の 2 段階認証・機械では通さないと運営者が決定）と Google（2 段階認証・bot 判定）は自動にできず、切れたときに `auth:login` で手で入る。X・Instagram は収集用では使わない（X は内蔵ブラウザ）。
+キーチェーンの自動の入り直し（`scripts/lib/credential-store.mjs`・`npm run auth:refresh`）が効くのは収集用のプロファイルだけ。登録済みは note・coconala・kdp（2026-12-01）。A8・もしも・afb は stats47 と共用の項目（`stats47-measurement-a8`・`-moshimo`・`-afb`。`keychainServiceNames` が読む）で登録済みで、自動で入り直せる（土曜の収集の auth の段は 2026-11-30 に a8・moshimo を含む 5 件とも自動で入り直せた）。KDP は `doboku-note-auth-kdp` が登録済みだが（指紋の 2 段階認証・機械では通さないと運営者が決定）2 段階認証で止まり、Google（2 段階認証・bot 判定）は自動にしない。この 2 つは、切れたときに `auth:login` で手で入る。X・Instagram は収集用では使わない（X は内蔵ブラウザ）。
 
 ## セッションが収集の記録を読む（2026-10-24）
 

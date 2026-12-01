@@ -140,7 +140,7 @@
 
 **完了条件**: PR が develop に入り、運営者の `auth:login --service kdp`・ココナラの資格情報の登録・`auth:refresh` の後に `npm run auth:status -- --all` で kdp・a8・moshimo が authenticated。11/21 の土曜の収集で auth・kdp・a8・moshimo が ok。
 
-追記（2026-12-01）: A8・もしも・afb はキーチェーンに未登録だった。運営者が登録すれば自動の入り直しの対象になる。使い分けは playwright-auth-profiles.md
+追記（2026-12-01）: A8・もしも・afb は stats47 と共用の項目で登録済みで、自動で入り直せる。使い分けは playwright-auth-profiles.md
 
 
 
