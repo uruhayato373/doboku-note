@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "currency": "JPY",
   "source": "note クリエイターダッシュボード「販売履歴」（2026-07 以降は Playwright で read-only 取得し、月次総額をダッシュボード表示と突合）",
   "privacyNote": "購入者名・ハンドルはプライバシー保護のため記録しない（売上分析には date / product / price で十分）。",
@@ -2920,10 +2920,12 @@
       "fee": 44677
     },
     "2026-11": {
-      "fetchedAt": "2026-11-30T12:28:00.774Z",
+      "fetchedAt": "2026-12-01T21:20:13.375Z",
       "count": 62,
       "total": 154240,
-      "finalized": false
+      "finalized": true,
+      "net": 129169,
+      "fee": 25071
     }
   }
 }
