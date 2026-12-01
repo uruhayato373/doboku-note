@@ -15,6 +15,7 @@ import { REPO_ROOT } from './repository-paths.mjs';
 import { Product } from './dataset-schemas-config-business.mjs';
 import { listFiles } from './fs-walk.mjs';
 import { retireOrderErrors, supersedeErrors } from './kindle-catalog.mjs';
+import { weeklyLimitErrors } from './kindle-schedule.mjs';
 
 export { Product };
 export const ROOT = REPO_ROOT;
@@ -97,11 +98,13 @@ export function loadProducts() {
   const kindleBooks = products.filter((p) => p.channel === 'kindle').map((p) => p.catalog);
   for (const e of supersedeErrors(kindleBooks)) errors.push(`${PRODUCTS_REL}: Kindle の置き換え ${e}`);
   for (const e of retireOrderErrors(kindleBooks)) errors.push(`${PRODUCTS_REL}: Kindle の廃止の順番 ${e}`);
+  for (const e of weeklyLimitErrors(kindleBooks)) errors.push(`${PRODUCTS_REL}: Kindle の週の枠 ${e}`);
   if (!errors.length && raw !== canonicalFile(products, channels, articlePrices)) errors.push(`${PRODUCTS_REL}: 正規化されていない（npm run product -- fmt）`);
   return { products, channels, articlePrices, errors };
 }
 
-export const blockingErrors = (errors) => errors.filter((e) => !/正規化されていない/.test(e));
+// Kindle の予定の日付（週の枠の超過・廃止の順番）は書き込みで直すものなので、書くのは止めない（check-products は止める）
+export const blockingErrors = (errors) => errors.filter((e) => !/正規化されていない|Kindle の週の枠|Kindle の廃止の順番/.test(e));
 
 /** 商品を足す・置き換える（id で照合）。正本に正規化以外の問題があれば書かない。書いたファイルのパスを返す */
 export function saveProducts(list, { channels: nextChannels, articlePrices: nextPrices } = {}) {

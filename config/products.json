@@ -2100,19 +2100,53 @@
         "epub": "kindle-dist/b-h21.epub",
         "cover": "kindle-dist/b-h21.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-01",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-11-28 の Kindle 再編で b-heisei・b-reiwa を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-b-h2122",
+      "channel": "kindle",
+      "qualification": "pe-comprehensive-management",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 182,
+      "catalog": {
+        "id": "b-h2122",
+        "title": "技術士 総合技術監理部門 択一過去問完全解説【平成21〜22年度】",
+        "subtitle": "平成21〜22年度 択一式 全80問",
+        "series": "B 技術士 総合技術監理部門 択一 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/b-h2122/spec.json",
+        "epub": "kindle-dist/b-h2122.epub",
+        "cover": "kindle-dist/b-h2122.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-08",
+            "price": 980
+          }
+        ],
+        "supersedes": [
+          "b-heisei"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2138,13 +2172,7 @@
         "epub": "kindle-dist/b-h22.epub",
         "cover": "kindle-dist/b-h22.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-01",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
@@ -2176,19 +2204,53 @@
         "epub": "kindle-dist/b-h23.epub",
         "cover": "kindle-dist/b-h23.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-01",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-11-28 の Kindle 再編で b-heisei・b-reiwa を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-b-h2325",
+      "channel": "kindle",
+      "qualification": "pe-comprehensive-management",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 181,
+      "catalog": {
+        "id": "b-h2325",
+        "title": "技術士 総合技術監理部門 択一過去問完全解説【平成23〜25年度】",
+        "subtitle": "平成23〜25年度 択一式 全120問",
+        "series": "B 技術士 総合技術監理部門 択一 3年版",
+        "seriesVolume": 5,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/b-h2325/spec.json",
+        "epub": "kindle-dist/b-h2325.epub",
+        "cover": "kindle-dist/b-h2325.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-08",
+            "price": 980
+          }
+        ],
+        "supersedes": [
+          "b-heisei"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2214,13 +2276,7 @@
         "epub": "kindle-dist/b-h24.epub",
         "cover": "kindle-dist/b-h24.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-01",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
@@ -2252,13 +2308,7 @@
         "epub": "kindle-dist/b-h25.epub",
         "cover": "kindle-dist/b-h25.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-01",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
@@ -2290,19 +2340,53 @@
         "epub": "kindle-dist/b-h26.epub",
         "cover": "kindle-dist/b-h26.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-22",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-11-28 の Kindle 再編で b-heisei・b-reiwa を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-b-h2628",
+      "channel": "kindle",
+      "qualification": "pe-comprehensive-management",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 180,
+      "catalog": {
+        "id": "b-h2628",
+        "title": "技術士 総合技術監理部門 択一過去問完全解説【平成26〜28年度】",
+        "subtitle": "平成26〜28年度 択一式 全120問",
+        "series": "B 技術士 総合技術監理部門 択一 3年版",
+        "seriesVolume": 8,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/b-h2628/spec.json",
+        "epub": "kindle-dist/b-h2628.epub",
+        "cover": "kindle-dist/b-h2628.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-01",
+            "price": 980
+          }
+        ],
+        "supersedes": [
+          "b-heisei"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2328,13 +2412,7 @@
         "epub": "kindle-dist/b-h27.epub",
         "cover": "kindle-dist/b-h27.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-22",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
@@ -2366,13 +2444,7 @@
         "epub": "kindle-dist/b-h28.epub",
         "cover": "kindle-dist/b-h28.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-22",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
@@ -2404,19 +2476,54 @@
         "epub": "kindle-dist/b-h29.epub",
         "cover": "kindle-dist/b-h29.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-22",
-            "price": 980
-          }
-        ],
+        "plans": [],
         "questionCount": 40
       },
       "members": [],
       "includes": [],
       "memo": [
         "2026-11-28 の Kindle 再編で b-heisei・b-reiwa を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-b-h29r01",
+      "channel": "kindle",
+      "qualification": "pe-comprehensive-management",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 179,
+      "catalog": {
+        "id": "b-h29r01",
+        "title": "技術士 総合技術監理部門 択一過去問完全解説【平成29〜令和元年度】",
+        "subtitle": "平成29〜令和元年度 択一式 全120問",
+        "series": "B 技術士 総合技術監理部門 択一 3年版",
+        "seriesVolume": 11,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/b-h29r01/spec.json",
+        "epub": "kindle-dist/b-h29r01.epub",
+        "cover": "kindle-dist/b-h29r01.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-02-01",
+            "price": 980
+          }
+        ],
+        "supersedes": [
+          "b-reiwa",
+          "b-heisei"
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2483,6 +2590,12 @@
             "price": 980,
             "note": "販売停止中の本を巻として出版し直す"
           }
+        ],
+        "supersededBy": [
+          "b-h29r01",
+          "b-h2628",
+          "b-h2325",
+          "b-h2122"
         ]
       },
       "members": [],
@@ -2512,17 +2625,8 @@
         "epub": "kindle-dist/b-r01.epub",
         "cover": "kindle-dist/b-r01.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-22",
-            "price": 980
-          }
-        ],
-        "questionCount": 40,
-        "supersedes": [
-          "b-reiwa"
-        ]
+        "plans": [],
+        "questionCount": 40
       },
       "members": [],
       "includes": [],
@@ -2553,14 +2657,45 @@
         "epub": "kindle-dist/b-r02.epub",
         "cover": "kindle-dist/b-r02.jpg",
         "version": "1.0",
+        "plans": [],
+        "questionCount": 40
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で b-heisei・b-reiwa を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-b-r0204",
+      "channel": "kindle",
+      "qualification": "pe-comprehensive-management",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 178,
+      "catalog": {
+        "id": "b-r0204",
+        "title": "技術士 総合技術監理部門 択一過去問完全解説【令和2〜4年度】",
+        "subtitle": "令和2〜4年度 択一式 全120問",
+        "series": "B 技術士 総合技術監理部門 択一 3年版",
+        "seriesVolume": 14,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/b-r0204/spec.json",
+        "epub": "kindle-dist/b-r0204.epub",
+        "cover": "kindle-dist/b-r0204.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-02-22",
+            "date": "2027-01-25",
             "price": 980
           }
         ],
-        "questionCount": 40,
         "supersedes": [
           "b-reiwa"
         ]
@@ -2568,7 +2703,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で b-heisei・b-reiwa を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2594,17 +2729,8 @@
         "epub": "kindle-dist/b-r03.epub",
         "cover": "kindle-dist/b-r03.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-22",
-            "price": 980
-          }
-        ],
-        "questionCount": 40,
-        "supersedes": [
-          "b-reiwa"
-        ]
+        "plans": [],
+        "questionCount": 40
       },
       "members": [],
       "includes": [],
@@ -2635,17 +2761,8 @@
         "epub": "kindle-dist/b-r04.epub",
         "cover": "kindle-dist/b-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-15",
-            "price": 980
-          }
-        ],
-        "questionCount": 40,
-        "supersedes": [
-          "b-reiwa"
-        ]
+        "plans": [],
+        "questionCount": 40
       },
       "members": [],
       "includes": [],
@@ -2676,17 +2793,8 @@
         "epub": "kindle-dist/b-r05.epub",
         "cover": "kindle-dist/b-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-15",
-            "price": 980
-          }
-        ],
-        "questionCount": 40,
-        "supersedes": [
-          "b-reiwa"
-        ]
+        "plans": [],
+        "questionCount": 40
       },
       "members": [],
       "includes": [],
@@ -2717,17 +2825,8 @@
         "epub": "kindle-dist/b-r06.epub",
         "cover": "kindle-dist/b-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-15",
-            "price": 980
-          }
-        ],
-        "questionCount": 40,
-        "supersedes": [
-          "b-reiwa"
-        ]
+        "plans": [],
+        "questionCount": 40
       },
       "members": [],
       "includes": [],
@@ -2790,23 +2889,19 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-03-01",
+            "date": "2027-02-08",
             "note": "書名を「技術士 総合技術監理部門 択一過去問完全解説【令和7年度】」に変え、原稿を令和7年度の巻へ差し替える（ASIN を残す）。副題は「令和7年度 択一式 全40問」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           },
           {
             "action": "reprice",
-            "date": "2027-03-01",
+            "date": "2027-02-08",
             "price": 980,
             "note": "¥1250 → ¥980（年度の巻の価格）"
           }
         ],
         "supersededBy": [
-          "b-r01",
-          "b-r02",
-          "b-r03",
-          "b-r04",
-          "b-r05",
-          "b-r06"
+          "b-r0204",
+          "b-h29r01"
         ]
       },
       "members": [],
@@ -2874,16 +2969,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-02-01",
+            "date": "2027-01-04",
             "note": "書名を「技術士 建設部門 道路 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-01-r03",
-          "c-01-r04",
-          "c-01-r05",
-          "c-01-r06",
-          "c-01-r07"
+          "c-01-r0305"
         ]
       },
       "members": [],
@@ -2913,10 +3004,41 @@
         "epub": "kindle-dist/c-01-r03.epub",
         "cover": "kindle-dist/c-01-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-01 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-01-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 165,
+      "catalog": {
+        "id": "c-01-r0305",
+        "title": "技術士 建設部門 道路 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 道路 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-01-r0305/spec.json",
+        "epub": "kindle-dist/c-01-r0305.epub",
+        "cover": "kindle-dist/c-01-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-18",
+            "date": "2026-12-28",
             "price": 1650
           }
         ],
@@ -2928,7 +3050,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-01 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -2954,17 +3076,7 @@
         "epub": "kindle-dist/c-01-r04.epub",
         "cover": "kindle-dist/c-01-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-11",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-01",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -2995,17 +3107,7 @@
         "epub": "kindle-dist/c-01-r05.epub",
         "cover": "kindle-dist/c-01-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-01",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3036,17 +3138,7 @@
         "epub": "kindle-dist/c-01-r06.epub",
         "cover": "kindle-dist/c-01-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-01",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3077,17 +3169,7 @@
         "epub": "kindle-dist/c-01-r07.epub",
         "cover": "kindle-dist/c-01-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-01",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3156,16 +3238,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2026-12-28",
             "note": "書名を「技術士 建設部門 河川砂防 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-02-r03",
-          "c-02-r04",
-          "c-02-r05",
-          "c-02-r06",
-          "c-02-r07"
+          "c-02-r0305"
         ]
       },
       "members": [],
@@ -3195,10 +3273,41 @@
         "epub": "kindle-dist/c-02-r03.epub",
         "cover": "kindle-dist/c-02-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-02 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-02-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 166,
+      "catalog": {
+        "id": "c-02-r0305",
+        "title": "技術士 建設部門 河川砂防 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 河川砂防 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-02-r0305/spec.json",
+        "epub": "kindle-dist/c-02-r0305.epub",
+        "cover": "kindle-dist/c-02-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-18",
+            "date": "2026-12-21",
             "price": 1650
           }
         ],
@@ -3210,7 +3319,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-02 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3236,17 +3345,7 @@
         "epub": "kindle-dist/c-02-r04.epub",
         "cover": "kindle-dist/c-02-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-02",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3277,17 +3376,7 @@
         "epub": "kindle-dist/c-02-r05.epub",
         "cover": "kindle-dist/c-02-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-02",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3318,17 +3407,7 @@
         "epub": "kindle-dist/c-02-r06.epub",
         "cover": "kindle-dist/c-02-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-02",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3359,17 +3438,7 @@
         "epub": "kindle-dist/c-02-r07.epub",
         "cover": "kindle-dist/c-02-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-11-30",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-02",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3438,16 +3507,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2027-01-11",
             "note": "書名を「技術士 建設部門 都市計画 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-03-r03",
-          "c-03-r04",
-          "c-03-r05",
-          "c-03-r06",
-          "c-03-r07"
+          "c-03-r0305"
         ]
       },
       "members": [],
@@ -3477,10 +3542,41 @@
         "epub": "kindle-dist/c-03-r03.epub",
         "cover": "kindle-dist/c-03-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-03 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-03-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 167,
+      "catalog": {
+        "id": "c-03-r0305",
+        "title": "技術士 建設部門 都市計画 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 都市計画 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-03-r0305/spec.json",
+        "epub": "kindle-dist/c-03-r0305.epub",
+        "cover": "kindle-dist/c-03-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2027-01-04",
             "price": 1650
           }
         ],
@@ -3492,7 +3588,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-03 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3518,17 +3614,7 @@
         "epub": "kindle-dist/c-03-r04.epub",
         "cover": "kindle-dist/c-03-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-03",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3559,17 +3645,7 @@
         "epub": "kindle-dist/c-03-r05.epub",
         "cover": "kindle-dist/c-03-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-03",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3600,17 +3676,7 @@
         "epub": "kindle-dist/c-03-r06.epub",
         "cover": "kindle-dist/c-03-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-03",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3641,17 +3707,7 @@
         "epub": "kindle-dist/c-03-r07.epub",
         "cover": "kindle-dist/c-03-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-11-30",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-03",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3720,16 +3776,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-18",
+            "date": "2026-12-21",
             "note": "書名を「技術士 建設部門 土質及び基礎 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-04-r03",
-          "c-04-r04",
-          "c-04-r05",
-          "c-04-r06",
-          "c-04-r07"
+          "c-04-r0305"
         ]
       },
       "members": [],
@@ -3759,10 +3811,41 @@
         "epub": "kindle-dist/c-04-r03.epub",
         "cover": "kindle-dist/c-04-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-04 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-04-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 168,
+      "catalog": {
+        "id": "c-04-r0305",
+        "title": "技術士 建設部門 土質及び基礎 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 土質及び基礎 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-04-r0305/spec.json",
+        "epub": "kindle-dist/c-04-r0305.epub",
+        "cover": "kindle-dist/c-04-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2026-12-14",
             "price": 1650
           }
         ],
@@ -3774,7 +3857,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-04 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -3800,17 +3883,7 @@
         "epub": "kindle-dist/c-04-r04.epub",
         "cover": "kindle-dist/c-04-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-04",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3841,17 +3914,7 @@
         "epub": "kindle-dist/c-04-r05.epub",
         "cover": "kindle-dist/c-04-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-04",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3882,17 +3945,7 @@
         "epub": "kindle-dist/c-04-r06.epub",
         "cover": "kindle-dist/c-04-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-04",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -3929,10 +3982,6 @@
             "date": "2026-11-30",
             "price": 1650
           }
-        ],
-        "supersedes": [
-          "c-04",
-          "c-I"
         ],
         "draftAsin": "A1G1I5RVR4OPCM",
         "uploaded": {
@@ -4022,16 +4071,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2026-12-21",
             "note": "書名を「技術士 建設部門 鋼構造及びコンクリート 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-05-r03",
-          "c-05-r04",
-          "c-05-r05",
-          "c-05-r06",
-          "c-05-r07"
+          "c-05-r0305"
         ]
       },
       "members": [],
@@ -4061,10 +4106,41 @@
         "epub": "kindle-dist/c-05-r03.epub",
         "cover": "kindle-dist/c-05-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-05 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-05-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 169,
+      "catalog": {
+        "id": "c-05-r0305",
+        "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 鋼構造及びコンクリート 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-05-r0305/spec.json",
+        "epub": "kindle-dist/c-05-r0305.epub",
+        "cover": "kindle-dist/c-05-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2026-12-14",
             "price": 1650
           }
         ],
@@ -4076,7 +4152,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-05 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -4102,17 +4178,7 @@
         "epub": "kindle-dist/c-05-r04.epub",
         "cover": "kindle-dist/c-05-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-05",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4143,17 +4209,7 @@
         "epub": "kindle-dist/c-05-r05.epub",
         "cover": "kindle-dist/c-05-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-05",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4184,17 +4240,7 @@
         "epub": "kindle-dist/c-05-r06.epub",
         "cover": "kindle-dist/c-05-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-05",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4231,10 +4277,6 @@
             "date": "2026-11-30",
             "price": 1650
           }
-        ],
-        "supersedes": [
-          "c-05",
-          "c-I"
         ],
         "draftAsin": "A2H9J1JPBTONGW",
         "uploaded": {
@@ -4324,16 +4366,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2026-12-28",
             "note": "書名を「技術士 建設部門 施工計画 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-06-r03",
-          "c-06-r04",
-          "c-06-r05",
-          "c-06-r06",
-          "c-06-r07"
+          "c-06-r0305"
         ]
       },
       "members": [],
@@ -4363,10 +4401,41 @@
         "epub": "kindle-dist/c-06-r03.epub",
         "cover": "kindle-dist/c-06-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-06 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-06-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 170,
+      "catalog": {
+        "id": "c-06-r0305",
+        "title": "技術士 建設部門 施工計画 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 施工計画 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-06-r0305/spec.json",
+        "epub": "kindle-dist/c-06-r0305.epub",
+        "cover": "kindle-dist/c-06-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2026-12-21",
             "price": 1650
           }
         ],
@@ -4378,7 +4447,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-06 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -4404,17 +4473,7 @@
         "epub": "kindle-dist/c-06-r04.epub",
         "cover": "kindle-dist/c-06-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-06",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4445,17 +4504,7 @@
         "epub": "kindle-dist/c-06-r05.epub",
         "cover": "kindle-dist/c-06-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-06",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4486,17 +4535,7 @@
         "epub": "kindle-dist/c-06-r06.epub",
         "cover": "kindle-dist/c-06-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-06",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4527,17 +4566,7 @@
         "epub": "kindle-dist/c-06-r07.epub",
         "cover": "kindle-dist/c-06-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-11-30",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-06",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4606,16 +4635,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2027-01-11",
             "note": "書名を「技術士 建設部門 建設環境 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-07-r03",
-          "c-07-r04",
-          "c-07-r05",
-          "c-07-r06",
-          "c-07-r07"
+          "c-07-r0305"
         ]
       },
       "members": [],
@@ -4645,10 +4670,41 @@
         "epub": "kindle-dist/c-07-r03.epub",
         "cover": "kindle-dist/c-07-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-07 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-07-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 171,
+      "catalog": {
+        "id": "c-07-r0305",
+        "title": "技術士 建設部門 建設環境 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 建設環境 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-07-r0305/spec.json",
+        "epub": "kindle-dist/c-07-r0305.epub",
+        "cover": "kindle-dist/c-07-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-18",
+            "date": "2027-01-04",
             "price": 1650
           }
         ],
@@ -4660,7 +4716,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-07 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -4686,17 +4742,7 @@
         "epub": "kindle-dist/c-07-r04.epub",
         "cover": "kindle-dist/c-07-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-07",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4727,17 +4773,7 @@
         "epub": "kindle-dist/c-07-r05.epub",
         "cover": "kindle-dist/c-07-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-07",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4768,17 +4804,7 @@
         "epub": "kindle-dist/c-07-r06.epub",
         "cover": "kindle-dist/c-07-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-07",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4809,17 +4835,7 @@
         "epub": "kindle-dist/c-07-r07.epub",
         "cover": "kindle-dist/c-07-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-07",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -4888,16 +4904,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-02-01",
+            "date": "2027-01-25",
             "note": "書名を「技術士 建設部門 港湾及び空港 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-08-r03",
-          "c-08-r04",
-          "c-08-r05",
-          "c-08-r06",
-          "c-08-r07"
+          "c-08-r0305"
         ]
       },
       "members": [],
@@ -4927,6 +4939,37 @@
         "epub": "kindle-dist/c-08-r03.epub",
         "cover": "kindle-dist/c-08-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-08 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-08-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 172,
+      "catalog": {
+        "id": "c-08-r0305",
+        "title": "技術士 建設部門 港湾及び空港 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 港湾及び空港 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-08-r0305/spec.json",
+        "epub": "kindle-dist/c-08-r0305.epub",
+        "cover": "kindle-dist/c-08-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
@@ -4942,7 +4985,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-08 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -4968,17 +5011,7 @@
         "epub": "kindle-dist/c-08-r04.epub",
         "cover": "kindle-dist/c-08-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-08",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5009,17 +5042,7 @@
         "epub": "kindle-dist/c-08-r05.epub",
         "cover": "kindle-dist/c-08-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-08",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5050,17 +5073,7 @@
         "epub": "kindle-dist/c-08-r06.epub",
         "cover": "kindle-dist/c-08-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-08",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5091,17 +5104,7 @@
         "epub": "kindle-dist/c-08-r07.epub",
         "cover": "kindle-dist/c-08-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-08",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5170,16 +5173,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2027-01-18",
             "note": "書名を「技術士 建設部門 電力土木 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-09-r03",
-          "c-09-r04",
-          "c-09-r05",
-          "c-09-r06",
-          "c-09-r07"
+          "c-09-r0305"
         ]
       },
       "members": [],
@@ -5209,10 +5208,41 @@
         "epub": "kindle-dist/c-09-r03.epub",
         "cover": "kindle-dist/c-09-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-09 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-09-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 173,
+      "catalog": {
+        "id": "c-09-r0305",
+        "title": "技術士 建設部門 電力土木 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 電力土木 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-09-r0305/spec.json",
+        "epub": "kindle-dist/c-09-r0305.epub",
+        "cover": "kindle-dist/c-09-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-18",
+            "date": "2027-01-11",
             "price": 1650
           }
         ],
@@ -5224,7 +5254,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-09 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -5250,17 +5280,7 @@
         "epub": "kindle-dist/c-09-r04.epub",
         "cover": "kindle-dist/c-09-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-09",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5291,17 +5311,7 @@
         "epub": "kindle-dist/c-09-r05.epub",
         "cover": "kindle-dist/c-09-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-09",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5332,17 +5342,7 @@
         "epub": "kindle-dist/c-09-r06.epub",
         "cover": "kindle-dist/c-09-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-09",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5373,17 +5373,7 @@
         "epub": "kindle-dist/c-09-r07.epub",
         "cover": "kindle-dist/c-09-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-11-30",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-09",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5452,16 +5442,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-02-01",
+            "date": "2027-01-18",
             "note": "書名を「技術士 建設部門 鉄道 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-10-r03",
-          "c-10-r04",
-          "c-10-r05",
-          "c-10-r06",
-          "c-10-r07"
+          "c-10-r0305"
         ]
       },
       "members": [],
@@ -5491,10 +5477,41 @@
         "epub": "kindle-dist/c-10-r03.epub",
         "cover": "kindle-dist/c-10-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-10 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-10-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 174,
+      "catalog": {
+        "id": "c-10-r0305",
+        "title": "技術士 建設部門 鉄道 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 鉄道 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-10-r0305/spec.json",
+        "epub": "kindle-dist/c-10-r0305.epub",
+        "cover": "kindle-dist/c-10-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-18",
+            "date": "2027-01-11",
             "price": 1650
           }
         ],
@@ -5506,7 +5523,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-10 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -5532,17 +5549,7 @@
         "epub": "kindle-dist/c-10-r04.epub",
         "cover": "kindle-dist/c-10-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-11",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-10",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5573,17 +5580,7 @@
         "epub": "kindle-dist/c-10-r05.epub",
         "cover": "kindle-dist/c-10-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-28",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-10",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5614,17 +5611,7 @@
         "epub": "kindle-dist/c-10-r06.epub",
         "cover": "kindle-dist/c-10-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-10",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5655,17 +5642,7 @@
         "epub": "kindle-dist/c-10-r07.epub",
         "cover": "kindle-dist/c-10-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-07",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-10",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5734,16 +5711,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-01-25",
+            "date": "2027-01-04",
             "note": "書名を「技術士 建設部門 トンネル 二次 模範解答【令和8年度】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 必須科目I・選択科目II-1・II-2・III」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-11-r03",
-          "c-11-r04",
-          "c-11-r05",
-          "c-11-r06",
-          "c-11-r07"
+          "c-11-r0305"
         ]
       },
       "members": [],
@@ -5773,10 +5746,41 @@
         "epub": "kindle-dist/c-11-r03.epub",
         "cover": "kindle-dist/c-11-r03.jpg",
         "version": "1.0",
+        "plans": []
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で c-I・c-11 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-c-11-r0305",
+      "channel": "kindle",
+      "qualification": "pe-construction",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 175,
+      "catalog": {
+        "id": "c-11-r0305",
+        "title": "技術士 建設部門 トンネル 二次 模範解答【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+        "series": "C 技術士 建設部門 二次 トンネル 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-essay-kindle.mjs",
+        "buildSpec": "content/kindle/books/c-11-r0305/spec.json",
+        "epub": "kindle-dist/c-11-r0305.epub",
+        "cover": "kindle-dist/c-11-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2026-12-28",
             "price": 1650
           }
         ],
@@ -5788,7 +5792,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で c-I・c-11 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -5814,17 +5818,7 @@
         "epub": "kindle-dist/c-11-r04.epub",
         "cover": "kindle-dist/c-11-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-01-04",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-11",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5855,17 +5849,7 @@
         "epub": "kindle-dist/c-11-r05.epub",
         "cover": "kindle-dist/c-11-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-21",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-11",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5896,17 +5880,7 @@
         "epub": "kindle-dist/c-11-r06.epub",
         "cover": "kindle-dist/c-11-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-12-14",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-11",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -5937,17 +5911,7 @@
         "epub": "kindle-dist/c-11-r07.epub",
         "cover": "kindle-dist/c-11-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2026-11-30",
-            "price": 1650
-          }
-        ],
-        "supersedes": [
-          "c-11",
-          "c-I"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -6015,66 +5979,22 @@
         "plans": [
           {
             "action": "unpublish",
-            "date": "2027-02-08",
+            "date": "2027-01-25",
             "note": "年度ごとの巻に必須科目I を入れたので販売を止める（年度の巻が出そろってから）。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "c-01-r03",
-          "c-01-r04",
-          "c-01-r05",
-          "c-01-r06",
-          "c-01-r07",
-          "c-02-r03",
-          "c-02-r04",
-          "c-02-r05",
-          "c-02-r06",
-          "c-02-r07",
-          "c-03-r03",
-          "c-03-r04",
-          "c-03-r05",
-          "c-03-r06",
-          "c-03-r07",
-          "c-04-r03",
-          "c-04-r04",
-          "c-04-r05",
-          "c-04-r06",
-          "c-04-r07",
-          "c-05-r03",
-          "c-05-r04",
-          "c-05-r05",
-          "c-05-r06",
-          "c-05-r07",
-          "c-06-r03",
-          "c-06-r04",
-          "c-06-r05",
-          "c-06-r06",
-          "c-06-r07",
-          "c-07-r03",
-          "c-07-r04",
-          "c-07-r05",
-          "c-07-r06",
-          "c-07-r07",
-          "c-08-r03",
-          "c-08-r04",
-          "c-08-r05",
-          "c-08-r06",
-          "c-08-r07",
-          "c-09-r03",
-          "c-09-r04",
-          "c-09-r05",
-          "c-09-r06",
-          "c-09-r07",
-          "c-10-r03",
-          "c-10-r04",
-          "c-10-r05",
-          "c-10-r06",
-          "c-10-r07",
-          "c-11-r03",
-          "c-11-r04",
-          "c-11-r05",
-          "c-11-r06",
-          "c-11-r07"
+          "c-01-r0305",
+          "c-02-r0305",
+          "c-03-r0305",
+          "c-04-r0305",
+          "c-05-r0305",
+          "c-06-r0305",
+          "c-07-r0305",
+          "c-08-r0305",
+          "c-09-r0305",
+          "c-10-r0305",
+          "c-11-r0305"
         ]
       },
       "members": [],
@@ -6152,15 +6072,9 @@
         "plans": [
           {
             "action": "unpublish",
-            "date": "2027-04-26",
+            "date": "2026-12-07",
             "note": "合本の廃止（年度ごとの 7 巻に置き換える）。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
-        ],
-        "supersededBy": [
-          "d-r01",
-          "d-r02",
-          "d-r03",
-          "d-r04"
         ]
       },
       "members": [],
@@ -6219,25 +6133,7 @@
           }
         },
         "seriesVolume": 7,
-        "plans": [
-          {
-            "action": "replace-manuscript",
-            "date": "2027-04-19",
-            "note": "書名を「技術士第一次試験 過去問完全解説【令和7年度 基礎・適性・専門（建設部門）】」に変え、原稿を令和7年度の巻へ差し替える（ASIN を残す）。副題は「令和7年度 基礎・適性・専門 全80問」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
-          },
-          {
-            "action": "reprice",
-            "date": "2027-04-19",
-            "price": 1650,
-            "note": "¥980 → ¥1650（年度の巻の価格）"
-          }
-        ],
-        "supersededBy": [
-          "d-r01",
-          "d-r02",
-          "d-r03",
-          "d-r04"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -6302,25 +6198,7 @@
           }
         ],
         "seriesVolume": 6,
-        "plans": [
-          {
-            "action": "replace-manuscript",
-            "date": "2027-04-19",
-            "note": "書名を「技術士第一次試験 過去問完全解説【令和6年度 基礎・適性・専門（建設部門）】」に変え、原稿を令和6年度の巻へ差し替える（ASIN を残す）。副題は「令和6年度 基礎・適性・専門 全80問」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
-          },
-          {
-            "action": "reprice",
-            "date": "2027-04-19",
-            "price": 1650,
-            "note": "¥980 → ¥1650（年度の巻の価格）"
-          }
-        ],
-        "supersededBy": [
-          "d-r01",
-          "d-r02",
-          "d-r03",
-          "d-r04"
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -6392,26 +6270,9 @@
         "seriesVolume": 5,
         "plans": [
           {
-            "action": "replace-manuscript",
-            "date": "2027-04-19",
-            "note": "書名を「技術士第一次試験 過去問完全解説【令和5年度 基礎・適性・専門（建設部門）】」に変え、原稿を令和5年度の巻へ差し替える（ASIN を残す）。副題は「令和5年度 基礎・適性・専門 全80問」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
-          },
-          {
-            "action": "reprice",
-            "date": "2027-04-19",
-            "price": 1650,
-            "note": "¥980 → ¥1650（年度の巻の価格）"
-          },
-          {
             "action": "select-enroll",
             "date": "2027-04-19"
           }
-        ],
-        "supersededBy": [
-          "d-r01",
-          "d-r02",
-          "d-r03",
-          "d-r04"
         ]
       },
       "members": [],
@@ -6441,20 +6302,8 @@
         "epub": "kindle-dist/d-r01.epub",
         "cover": "kindle-dist/d-r01.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-12",
-            "price": 1650
-          }
-        ],
-        "questionCount": 80,
-        "supersedes": [
-          "d-01",
-          "d-02",
-          "d-03",
-          "d-00"
-        ]
+        "plans": [],
+        "questionCount": 80
       },
       "members": [],
       "includes": [],
@@ -6485,20 +6334,8 @@
         "epub": "kindle-dist/d-r02.epub",
         "cover": "kindle-dist/d-r02.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 80,
-        "supersedes": [
-          "d-01",
-          "d-02",
-          "d-03",
-          "d-00"
-        ]
+        "plans": [],
+        "questionCount": 80
       },
       "members": [],
       "includes": [],
@@ -6529,20 +6366,8 @@
         "epub": "kindle-dist/d-r03.epub",
         "cover": "kindle-dist/d-r03.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 80,
-        "supersedes": [
-          "d-01",
-          "d-02",
-          "d-03",
-          "d-00"
-        ]
+        "plans": [],
+        "questionCount": 80
       },
       "members": [],
       "includes": [],
@@ -6573,20 +6398,8 @@
         "epub": "kindle-dist/d-r04.epub",
         "cover": "kindle-dist/d-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 80,
-        "supersedes": [
-          "d-01",
-          "d-02",
-          "d-03",
-          "d-00"
-        ]
+        "plans": [],
+        "questionCount": 80
       },
       "members": [],
       "includes": [],
@@ -6662,16 +6475,12 @@
         "plans": [
           {
             "action": "replace-manuscript",
-            "date": "2027-02-15",
+            "date": "2027-01-25",
             "note": "書名を「2級土木施工管理技士 第1次検定 過去問完全解説【令和8年度 前期・後期】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 前期・後期 全132問」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
           }
         ],
         "supersededBy": [
-          "e-01-r03",
-          "e-01-r04",
-          "e-01-r05",
-          "e-01-r06",
-          "e-01-r07"
+          "e-01-r0305"
         ]
       },
       "members": [],
@@ -6701,14 +6510,45 @@
         "epub": "kindle-dist/e-01-r03.epub",
         "cover": "kindle-dist/e-01-r03.jpg",
         "version": "1.0",
+        "plans": [],
+        "questionCount": 122
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で e-01 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-e-01-r0305",
+      "channel": "kindle",
+      "qualification": "civil-construction-2",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 176,
+      "catalog": {
+        "id": "e-01-r0305",
+        "title": "2級土木施工管理技士 第1次検定 過去問完全解説【令和3〜5年度 前期・後期】",
+        "subtitle": "令和3〜5年度 前期・後期 全366問",
+        "series": "E 2級土木施工管理技士 第1次検定 3年版",
+        "seriesVolume": 3,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/e-01-r0305/spec.json",
+        "epub": "kindle-dist/e-01-r0305.epub",
+        "cover": "kindle-dist/e-01-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-02-08",
+            "date": "2027-01-18",
             "price": 1650
           }
         ],
-        "questionCount": 122,
         "supersedes": [
           "e-01"
         ]
@@ -6716,7 +6556,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で e-01 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -6742,17 +6582,8 @@
         "epub": "kindle-dist/e-01-r04.epub",
         "cover": "kindle-dist/e-01-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-01",
-            "price": 1650
-          }
-        ],
-        "questionCount": 122,
-        "supersedes": [
-          "e-01"
-        ]
+        "plans": [],
+        "questionCount": 122
       },
       "members": [],
       "includes": [],
@@ -6783,17 +6614,8 @@
         "epub": "kindle-dist/e-01-r05.epub",
         "cover": "kindle-dist/e-01-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-01",
-            "price": 1650
-          }
-        ],
-        "questionCount": 122,
-        "supersedes": [
-          "e-01"
-        ]
+        "plans": [],
+        "questionCount": 122
       },
       "members": [],
       "includes": [],
@@ -6824,17 +6646,8 @@
         "epub": "kindle-dist/e-01-r06.epub",
         "cover": "kindle-dist/e-01-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-01",
-            "price": 1650
-          }
-        ],
-        "questionCount": 132,
-        "supersedes": [
-          "e-01"
-        ]
+        "plans": [],
+        "questionCount": 132
       },
       "members": [],
       "includes": [],
@@ -6865,17 +6678,8 @@
         "epub": "kindle-dist/e-01-r07.epub",
         "cover": "kindle-dist/e-01-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-01",
-            "price": 1650
-          }
-        ],
-        "questionCount": 132,
-        "supersedes": [
-          "e-01"
-        ]
+        "plans": [],
+        "questionCount": 132
       },
       "members": [],
       "includes": [],
@@ -6950,26 +6754,9 @@
           }
         ],
         "seriesVolume": 13,
-        "plans": [
-          {
-            "action": "replace-manuscript",
-            "date": "2027-04-12",
-            "note": "書名を「1級土木施工管理技士 第1次検定 過去問完全解説【令和8年度 問題A・B】」に変え、原稿を令和8年度の巻へ差し替える（ASIN を残す）。副題は「令和8年度 問題A・B 全101問」。置き換える巻（supersededBy）が全部 live になったのを本棚で確かめてから行う。それまでは今の本を売り続ける"
-          }
-        ],
+        "plans": [],
         "supersededBy": [
-          "e-02-h26",
-          "e-02-h27",
-          "e-02-h28",
-          "e-02-h29",
-          "e-02-h30",
-          "e-02-r01",
-          "e-02-r02",
-          "e-02-r03",
-          "e-02-r04",
-          "e-02-r05",
-          "e-02-r06",
-          "e-02-r07"
+          "e-02-r0305"
         ]
       },
       "members": [],
@@ -6999,17 +6786,8 @@
         "epub": "kindle-dist/e-02-h26.epub",
         "cover": "kindle-dist/e-02-h26.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7040,17 +6818,8 @@
         "epub": "kindle-dist/e-02-h27.epub",
         "cover": "kindle-dist/e-02-h27.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7081,17 +6850,8 @@
         "epub": "kindle-dist/e-02-h28.epub",
         "cover": "kindle-dist/e-02-h28.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7122,17 +6882,8 @@
         "epub": "kindle-dist/e-02-h29.epub",
         "cover": "kindle-dist/e-02-h29.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-04-05",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7163,17 +6914,8 @@
         "epub": "kindle-dist/e-02-h30.epub",
         "cover": "kindle-dist/e-02-h30.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-29",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7204,17 +6946,8 @@
         "epub": "kindle-dist/e-02-r01.epub",
         "cover": "kindle-dist/e-02-r01.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-29",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7245,17 +6978,8 @@
         "epub": "kindle-dist/e-02-r02.epub",
         "cover": "kindle-dist/e-02-r02.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-29",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7286,14 +7010,45 @@
         "epub": "kindle-dist/e-02-r03.epub",
         "cover": "kindle-dist/e-02-r03.jpg",
         "version": "1.0",
+        "plans": [],
+        "questionCount": 96
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-11-28 の Kindle 再編で e-02 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-e-02-r0305",
+      "channel": "kindle",
+      "qualification": "civil-construction-1",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 177,
+      "catalog": {
+        "id": "e-02-r0305",
+        "title": "1級土木施工管理技士 第1次検定 過去問完全解説【令和3〜5年度 問題A・B】",
+        "subtitle": "令和3〜5年度 問題A・B 全288問",
+        "series": "E 1級土木施工管理技士 第1次検定 3年版",
+        "seriesVolume": 10,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "draft",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/e-02-r0305/spec.json",
+        "epub": "kindle-dist/e-02-r0305.epub",
+        "cover": "kindle-dist/e-02-r0305.jpg",
+        "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2027-02-08",
+            "date": "2027-01-25",
             "price": 1650
           }
         ],
-        "questionCount": 96,
         "supersedes": [
           "e-02"
         ]
@@ -7301,7 +7056,7 @@
       "members": [],
       "includes": [],
       "memo": [
-        "2026-11-28 の Kindle 再編で e-02 を年度ごとに分けた巻（content/kindle/strategy.md §2）"
+        "2026-12-01 KDP の週の枠を受けて 3 年ごとの巻にした（content/kindle/strategy.md §2）"
       ]
     },
     {
@@ -7327,17 +7082,8 @@
         "epub": "kindle-dist/e-02-r04.epub",
         "cover": "kindle-dist/e-02-r04.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-08",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7368,17 +7114,8 @@
         "epub": "kindle-dist/e-02-r05.epub",
         "cover": "kindle-dist/e-02-r05.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-08",
-            "price": 1650
-          }
-        ],
-        "questionCount": 96,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 96
       },
       "members": [],
       "includes": [],
@@ -7409,17 +7146,8 @@
         "epub": "kindle-dist/e-02-r06.epub",
         "cover": "kindle-dist/e-02-r06.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-08",
-            "price": 1650
-          }
-        ],
-        "questionCount": 101,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 101
       },
       "members": [],
       "includes": [],
@@ -7450,17 +7178,8 @@
         "epub": "kindle-dist/e-02-r07.epub",
         "cover": "kindle-dist/e-02-r07.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-02-08",
-            "price": 1650
-          }
-        ],
-        "questionCount": 101,
-        "supersedes": [
-          "e-02"
-        ]
+        "plans": [],
+        "questionCount": 101
       },
       "members": [],
       "includes": [],
@@ -8740,7 +8459,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-15",
+            "date": "2026-12-07",
             "price": 1650
           }
         ]
@@ -8786,7 +8505,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-15",
+            "date": "2026-12-07",
             "price": 1650
           }
         ]
@@ -8832,7 +8551,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-15",
+            "date": "2027-02-15",
             "price": 1650
           }
         ]
@@ -8878,7 +8597,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-15",
+            "date": "2027-02-15",
             "price": 1650
           }
         ]
@@ -8921,13 +8640,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-15",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -8970,7 +8683,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-15",
+            "date": "2027-02-22",
             "price": 1650
           }
         ]
@@ -9013,13 +8726,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-15",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9059,13 +8766,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9105,13 +8806,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9151,13 +8846,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9187,13 +8876,7 @@
         "epub": "kindle-dist/i-18b.epub",
         "cover": "kindle-dist/i-18b.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9235,13 +8918,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9281,13 +8958,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9327,13 +8998,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-22",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9373,13 +9038,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-29",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9419,13 +9078,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-29",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9465,13 +9118,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-29",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9699,13 +9346,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-08",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9735,13 +9376,7 @@
         "epub": "kindle-dist/j-11b.epub",
         "cover": "kindle-dist/j-11b.jpg",
         "version": "1.0",
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-08",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9786,7 +9421,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-08",
+            "date": "2027-02-22",
             "price": 1650
           }
         ]
@@ -9829,13 +9464,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-08",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9875,13 +9504,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-08",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
@@ -9921,13 +9544,7 @@
         ],
         "draftAsin": null,
         "publishedDate": null,
-        "plans": [
-          {
-            "action": "publish",
-            "date": "2027-03-08",
-            "price": 1650
-          }
-        ]
+        "plans": []
       },
       "members": [],
       "includes": [],
