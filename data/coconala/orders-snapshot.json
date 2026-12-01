@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-21T00:45:19.319Z",
+  "fetchedAt": "2026-12-01T12:52:25.884Z",
   "status": "ok",
   "source": "coconala.com /mypage/received_orders/*（Playwright・read-only）",
   "privacyNote": "購入者名・購入者ID・トークルーム本文・DM 本文は保存しない。保存するのは talkroomId / dmId / サービス / 金額 / 日付 / ステータス / 未返信 / 返信期限のみ。DM は subject（引用されたサービス名）だけを採る。送信者名と本文プレビューはブラウザ内で判定にのみ使い、結果のブール値（fromStaff / oneWay / violationRemoved）だけを残す。",
@@ -27,16 +27,16 @@
         "label": "取引中",
         "url": "https://coconala.com/mypage/received_orders/open",
         "ok": true,
-        "rows": 0,
-        "rawRows": 0
+        "rows": 2,
+        "rawRows": 2
       },
       {
         "key": "closed",
         "label": "完了",
         "url": "https://coconala.com/mypage/received_orders/closed",
         "ok": true,
-        "rows": 4,
-        "rawRows": 4
+        "rows": 7,
+        "rawRows": 7
       },
       {
         "key": "canceled",
@@ -58,14 +58,89 @@
         "label": "問い合わせ(DM)",
         "url": "https://coconala.com/message?fromMyPage=true",
         "ok": true,
-        "rows": 6
+        "rows": 7
       }
     ],
     "tabsOk": 7,
     "tabsTotal": 7,
-    "deadlineFailed": 0
+    "deadlineFailed": 2
   },
   "orders": [
+    {
+      "talkroomId": "18674072",
+      "talkroomUrl": "https://coconala.com/talkrooms/18674072",
+      "tab": "open",
+      "tabLabel": "取引中",
+      "serviceId": "coconala-pe-construction-tensaku",
+      "listingText": "技術士 建設部門の論文を元発注者が添削します 必須Iと選択IIIを1問、発注者の目で赤入れ",
+      "priceYen": 3000,
+      "soldOn": "2026-11-29",
+      "deliveryDueSet": false,
+      "statusLabel": "取引中",
+      "lastMessageAt": "11:40",
+      "unreplied": false,
+      "replyDueAt": null
+    },
+    {
+      "talkroomId": "18667322",
+      "talkroomUrl": "https://coconala.com/talkrooms/18667322",
+      "tab": "open",
+      "tabLabel": "取引中",
+      "serviceId": "coconala-cce-essay-shindan",
+      "listingText": "コンクリート主任技士の小論文1本を診断します 主任技士・元発注者が48時間でA/B/C判定と減点箇所を診断",
+      "priceYen": 2000,
+      "soldOn": "2026-11-28",
+      "deliveryDueSet": false,
+      "statusLabel": "クローズ待ち",
+      "lastMessageAt": "12:03",
+      "unreplied": false,
+      "replyDueAt": null
+    },
+    {
+      "talkroomId": "18661633",
+      "talkroomUrl": "https://coconala.com/talkrooms/18661633",
+      "tab": "closed",
+      "tabLabel": "完了",
+      "serviceId": "coconala-pe-construction-tensaku",
+      "listingText": "技術士 建設部門の論文を元発注者が添削します 必須Iと選択IIIを1問、発注者の目で赤入れ",
+      "priceYen": 3000,
+      "soldOn": "2026-11-26",
+      "deliveryDueSet": false,
+      "statusLabel": "完了",
+      "lastMessageAt": "11/30 15:56",
+      "unreplied": false,
+      "replyDueAt": null
+    },
+    {
+      "talkroomId": "18660481",
+      "talkroomUrl": "https://coconala.com/talkrooms/18660481",
+      "tab": "closed",
+      "tabLabel": "完了",
+      "serviceId": null,
+      "listingText": "技術士 総監の記述式論文を添削します 管理の視点とトレードオフまで赤入れ",
+      "priceYen": 4500,
+      "soldOn": "2026-11-26",
+      "deliveryDueSet": false,
+      "statusLabel": "完了",
+      "lastMessageAt": "11/28 14:57",
+      "unreplied": false,
+      "replyDueAt": null
+    },
+    {
+      "talkroomId": "18658304",
+      "talkroomUrl": "https://coconala.com/talkrooms/18658304",
+      "tab": "closed",
+      "tabLabel": "完了",
+      "serviceId": "coconala-cce-essay-shindan",
+      "listingText": "コンクリート主任技士の小論文1本を診断します 主任技士・元発注者が48時間でA/B/C判定と減点箇所を診断",
+      "priceYen": 2000,
+      "soldOn": "2026-11-26",
+      "deliveryDueSet": false,
+      "statusLabel": "完了",
+      "lastMessageAt": "11/28 07:02",
+      "unreplied": false,
+      "replyDueAt": null
+    },
     {
       "talkroomId": "18351970",
       "talkroomUrl": "https://coconala.com/talkrooms/18351970",
@@ -130,13 +205,24 @@
   "inquiries": [
     {
       "dmId": "10387969",
-      "dateText": "3日前",
+      "dateText": "5日前",
       "subject": "",
       "unread": false,
       "fromStaff": false,
       "oneWay": false,
       "violationRemoved": false,
       "dmUrl": "https://coconala.com/mypage/direct_message/10387969",
+      "serviceId": null
+    },
+    {
+      "dmId": "10409404",
+      "dateText": "5日前",
+      "subject": "",
+      "unread": false,
+      "fromStaff": false,
+      "oneWay": false,
+      "violationRemoved": false,
+      "dmUrl": "https://coconala.com/mypage/direct_message/10409404",
       "serviceId": null
     },
     {
