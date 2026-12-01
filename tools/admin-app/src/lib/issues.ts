@@ -1,6 +1,6 @@
 import { addDays, buildReport, reviewPeriod } from '../../../../scripts/lib/business-direction.mjs';
 import { readDataset } from '../../../../scripts/lib/dataset-io.mjs';
-import { judgmentDue, judgmentTiming, dnTiming, loadDnIndex } from '../../../../scripts/lib/issue-map.mjs';
+import { closedDnRefs, judgmentDue, judgmentTiming, dnTiming, loadClosedCardIndex, loadDnIndex } from '../../../../scripts/lib/issue-map.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 import { qualificationShortLabel } from '../../../../scripts/lib/qualification-names.mjs';
 import { loadRegistry } from '../../../../scripts/lib/qualification-registry.mjs';
@@ -89,12 +89,14 @@ export type LeafView = {
   competitors: CompetitorLink[];
   proposed: string[];
   map: { id: string; label: string } | null;
+  /** 閉じたカードを指したままの DN（あれば葉を更新する番）。無ければ空 */
+  closedDns: string[];
 };
 export type JudgmentView = { key: string; issues: string[]; picture: string; timing: DnRef[]; metrics: MetricValue[]; due: string | null };
 export type CalendarView = {
   columns: { id: string; label: string; sub: string }[];
   /** productCount は販売中の商品数（note 公開・KDP live・ココナラ listed）。受取 ÷ 商品数が作業時間の代わりの比較（作業の重さは見えない） */
-  rows: { id: string; label: string; sub: string | null; receiptsYen: number | null; productCount: number | null; cells: (Omit<Cell, 'dns'> & { dns: DnRef[] })[] }[];
+  rows: { id: string; label: string; sub: string | null; receiptsYen: number | null; productCount: number | null; cells: (Omit<Cell, 'dns'> & { dns: DnRef[]; closedDns: string[] })[] }[];
   notes: string[];
 };
 export type ComparisonView = { title: string; note: string; columns: string[]; rows: { label: string; cells: string[] }[] };
@@ -132,6 +134,12 @@ export function loadIssueView(mapId?: string): IssueView {
   const index = loadDnIndex(root) as Map<string, { id: string; title: string; status: string; due: string | null; when: string | null }>;
   const today = todayJst();
   const month = today.slice(0, 7);
+  // 閉じたカードを指したままの葉・calendar のマス（判定は scripts/lib/issue-map.mjs。npm run check-issue-map と同じ）
+  const closedAt = new Map<string, string[]>();
+  for (const r of closedDnRefs(raw, loadClosedCardIndex(root)) as { kind: string; at: string; dn: string }[]) {
+    const key = `${r.kind}:${r.at}`;
+    closedAt.set(key, [...(closedAt.get(key) ?? []), r.dn]);
+  }
   const period = reviewPeriod('monthly') as { startDate: string; endDate: string };
   const report = buildReport(root, period) as Report;
   const channels = loadChannelView();
@@ -194,6 +202,7 @@ export function loadIssueView(mapId?: string): IssueView {
         competitors: (l.competitors ?? []).map(competitorLink),
         proposed: (l.proposedMetrics ?? []).map((id) => doc.proposedMetrics.find((p) => p.id === id)?.label ?? id),
         map: linked ? { id: linked.id, label: linked.label } : null,
+        closedDns: closedAt.get(`leaf:${l.id}`) ?? [],
       };
     }),
   }));
@@ -222,7 +231,7 @@ export function loadIssueView(mapId?: string): IssueView {
             sub: r.sub ?? null,
             receiptsYen: ids.length ? ids.reduce((sum, id) => sum + (netOf.get(id) ?? 0), 0) : null,
             productCount: ids.length ? products.filter((p) => ids.includes(p.qualification) && onSale(p)).length : null,
-            cells: r.cells.map((c) => ({ ...c, dns: (c.dns ?? []).map(dnRef) })),
+            cells: r.cells.map((c, i) => ({ ...c, dns: (c.dns ?? []).map(dnRef), closedDns: closedAt.get(`calendar:calendar ${r.id} ${raw.calendar?.columns[i]?.id ?? `列${i + 1}`}`) ?? [] })),
           };
         }),
       }

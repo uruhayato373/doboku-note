@@ -10,6 +10,10 @@ import { loadProductSales, matchArticleSales, salesTitleKey, type ProductSales }
 import { artifactRelPaths, loadKindleCatalog } from '../../../../scripts/lib/kindle-catalog.mjs';
 import { isOnKdp, kindleDrift } from '../../../../scripts/lib/kindle-uploaded.mjs';
 import { datasetPath } from '../../../../scripts/lib/datasets.mjs';
+import { readDataset, readDatasetIf } from '../../../../scripts/lib/dataset-io.mjs';
+import { coconalaOrderTotals } from '../../../../scripts/lib/channel-economics.mjs';
+import { royaltyHistoryOf } from '../../../../scripts/lib/kindle-catalog.mjs';
+import { isQualificationRef, qualificationRank, qualificationShortLabel } from '../../../../scripts/lib/qualification-names.mjs';
 import { yen } from './format';
 
 /**
@@ -46,8 +50,17 @@ export interface LedgerRow {
   /** note 記事のカバー用途。商品行は null */
   coverCategory: string | null;
   price: string | null;
-  /** note の販売実績（data/note/sales.json の累計）。note 以外・販売ログを読めないときは null */
-  sales: ProductSales | null;
+  /** 資格（商品は正本 config/products.json の qualification、note の記事はテーマの資格）。資格に当たらなければ null */
+  qualification: string | null;
+  /**
+   * 販売実績の累計。note＝販売額（data/note/sales.json）／ココナラ＝納品済み・完了の受注の販売額（data/coconala/orders.json）／
+   * Kindle＝受取（data/kdp/royalties.json の書籍別。件数は記録に無いので count は null）。記録を読めない・売れていないときは null
+   */
+  sales: (Omit<ProductSales, 'count'> & { count: number | null }) | null;
+  /** 状態の細目（Kindle の承認待ち / 審査中、ココナラの下書き / 休止の理由）。無ければ null */
+  detail: { key: string; label: string; attention: boolean } | null;
+  /** 価格の履歴（古い順・表示用の文）。無ければ空 */
+  priceHistory: string[];
   /** note 記事の収録先（原稿の noteMagazine）。マガジン行と同じ中身を単品でも売っているかの手がかり */
   magazine: string | null;
   published: boolean;
@@ -76,8 +89,13 @@ export interface LedgerView {
   lineupQualifications: Set<string>;
   blockers: Record<string, { label: string; action: string }>;
   index: { ok: boolean; generatedAt: string | null; error: string | null; syncCounts: Record<string, number> | null; refreshing: boolean };
-  /** 販売ログを読めたか（読めなければ販売列は「?」で、0 件とは出さない） */
-  salesOk: boolean;
+  /** 資格の絞り込みの項目（registry の順・行のあるものだけ） */
+  qualifications: { id: string; label: string }[];
+  qualificationLabel: (id: string | null) => string;
+  /** チャネルごとに販売の記録を読めたか（読めなければ販売列は「?」で、0 件とは出さない） */
+  salesOk: Record<string, boolean>;
+  /** ココナラの受注のうち、商品の正本の出品に当たらなかった件数（販売列に入っていない） */
+  unmatchedCoconalaOrders: number;
   /** 原稿の題名へ当てられなかった単品記事の販売（productId ごと） */
   unmatchedSales: { id: string; count: number }[];
   sourceErrors: { channel: string; message: string }[];
@@ -193,6 +211,32 @@ export function loadLedgerView(): LedgerView {
   const sourceErrors: LedgerView['sourceErrors'] = [];
   const rows: LedgerRow[] = [];
 
+  // 資格は商品の正本（config/products.json）から引く。名前と並びは registry
+  const registry = readDataset(findRepoRoot(), 'config.qualification-registry');
+  const productQualification = new Map<string, string>();
+  try {
+    for (const p of (readDataset(findRepoRoot(), 'config.products').products ?? []) as { id: string; channel: string; qualification?: string; catalog?: { id?: string } }[]) {
+      if (p.qualification) productQualification.set(`${p.channel}:${p.channel === 'kindle' ? p.catalog?.id : p.id}`, p.qualification);
+    }
+  } catch (e) {
+    sourceErrors.push({ channel: 'products', message: (e as Error).message });
+  }
+  // ココナラ・Kindle の販売の記録。読めなければ null（0 件と区別する）
+  let cocoOrders: { serviceId?: string; status?: string }[] | null = null;
+  let royalties: unknown = null;
+  try { cocoOrders = (readDatasetIf(findRepoRoot(), 'coconala.orders')?.orders as typeof cocoOrders) ?? null; } catch { /* 壊れていれば「?」 */ }
+  try { royalties = readDatasetIf(findRepoRoot(), 'kdp.royalties'); } catch { /* 壊れていれば「?」 */ }
+  const cocoTotals = cocoOrders ? (coconalaOrderTotals(cocoOrders) as Map<string, ProductSales>) : null;
+  const cocoSeen = new Set<string>();
+  const productSales = (channel: string, id: string): LedgerRow['sales'] => {
+    if (channel === 'coconala') { cocoSeen.add(id); return cocoTotals?.get(id) ?? null; }
+    if (channel === 'kindle' && royalties) {
+      const h = royaltyHistoryOf(id, royalties) as { months: { month: string }[]; total: number };
+      return h.months.length ? { count: null, revenue: h.total, lastDate: h.months.at(-1)!.month } : null;
+    }
+    return null;
+  };
+
   const { index, error } = readNoteIndex();
   const sales = loadProductSales();
   const articleSales = sales ? matchArticleSales(sales.articles, (index?.notes ?? []).map((n) => n.title)) : null;
@@ -205,6 +249,9 @@ export function loadLedgerView(): LedgerView {
       url: n.noteUrl,
       themes: n.theme ? [stageTheme(themes, n.theme, [classifyNoteStage(themes, n.path)].filter(Boolean)) as string] : [],
       coverCategory: n.coverCategory ?? null,
+      qualification: n.theme && isQualificationRef(registry, n.theme) ? n.theme : null,
+      detail: null,
+      priceHistory: [],
       price: notePriceLabel(n.pricing, n.price),
       sales: articleSales?.byTitle.get(salesTitleKey(n.title)) ?? null,
       magazine: n.magazine,
@@ -284,8 +331,11 @@ export function loadLedgerView(): LedgerView {
           url: item.url,
           themes: productThemes(config, themes, item),
           coverCategory: null,
+          qualification: item.qualification ?? productQualification.get(`${channel}:${item.id}`) ?? null,
+          detail: item.detail ?? null,
+          priceHistory: item.priceHistory ?? [],
           price: item.price,
-          sales: channel === 'note' ? sales?.byMagazine.get(item.id) ?? null : null,
+          sales: channel === 'note' ? sales?.byMagazine.get(item.id) ?? null : productSales(channel, item.id),
           magazine: null,
           published: item.stage === 'published',
           stageLabel: item.ended ? '終了' : item.stageLabel,
@@ -308,12 +358,18 @@ export function loadLedgerView(): LedgerView {
     const skuSales = sku ? sales?.byMagazine.get(sku) : undefined;
     if (!skuSales) continue;
     r.sales = r.sales
-      ? { count: r.sales.count + skuSales.count, revenue: r.sales.revenue + skuSales.revenue, lastDate: r.sales.lastDate > skuSales.lastDate ? r.sales.lastDate : skuSales.lastDate }
+      ? { count: (r.sales.count ?? 0) + skuSales.count, revenue: r.sales.revenue + skuSales.revenue, lastDate: r.sales.lastDate > skuSales.lastDate ? r.sales.lastDate : skuSales.lastDate }
       : skuSales;
   }
 
+  const usedQualifications = new Set(rows.map((r) => r.qualification).filter(Boolean) as string[]);
   return {
     rows,
+    qualifications: [...usedQualifications]
+      .sort((a, b) => ((qualificationRank(registry, a) as number | null) ?? 999) - ((qualificationRank(registry, b) as number | null) ?? 999))
+      .map((id) => ({ id, label: qualificationShortLabel(registry, id) as string })),
+    qualificationLabel: (id) => (id ? (qualificationShortLabel(registry, id) as string) : '未分類'),
+    unmatchedCoconalaOrders: cocoTotals ? [...cocoTotals].filter(([id]) => !cocoSeen.has(id)).reduce((a, [, v]) => a + v.count, 0) : 0,
     channels: config.channels.filter((c) => c.id !== 'app'),
     themeLabel: (id) => themeLabel(themes, id) as string,
     themeShortLabel: (id) => themeShortLabel(themes, id) as string,
@@ -324,7 +380,7 @@ export function loadLedgerView(): LedgerView {
     blockers: index?.blockers ?? {},
     index: { ok: Boolean(index), generatedAt: index?.generatedAt ?? null, error, syncCounts: index?.counts?.sync ?? null, refreshing: refreshIndexIfStale(index?.generatedAt ?? null) },
     sourceErrors,
-    salesOk: Boolean(sales),
+    salesOk: { note: Boolean(sales), coconala: Boolean(cocoOrders), kindle: Boolean(royalties) },
     unmatchedSales: articleSales?.unmatched ?? [],
   };
 }

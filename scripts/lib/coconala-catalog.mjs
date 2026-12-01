@@ -9,6 +9,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { datasetPath } from './datasets.mjs';
+import { readDataset } from './dataset-io.mjs';
 import { REPO_ROOT as ROOT } from './repository-paths.mjs';
 
 export const CATALOG_PATH = join(ROOT, 'src/lib/coconala-services.ts');
@@ -74,4 +75,39 @@ export function readListings() {
   } catch {
     return {};
   }
+}
+
+/**
+ * 商品の正本（config/products.json）の channel=coconala から、parseCatalog と同じ形のカタログを作る（純粋）。
+ * 生成物 coconala-services.ts には無い qualification・priceHistory・resumeOn・archivedAt も載せる。並びは order の順。
+ * @param {Array<{ id: string, channel: string, qualification?: string, order?: number, catalog: Record<string, any> }>} products
+ */
+export function catalogFromProducts(products) {
+  const out = {};
+  const rows = (products ?? []).filter((p) => p.channel === 'coconala').sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+  for (const p of rows) {
+    const c = p.catalog ?? {};
+    out[p.id] = {
+      id: p.id,
+      status: c.status,
+      serviceUrl: c.serviceUrl ?? '',
+      priceYen: Number.isFinite(c.priceYen) ? c.priceYen : null,
+      title: c.title ?? '',
+      shortTitle: c.shortTitle ?? null,
+      listedAt: c.listedAt ?? null,
+      examScope: c.examScope ?? [],
+      pauseReason: c.pauseReason ?? null,
+      weeklyCapacity: c.weeklyCapacity,
+      qualification: p.qualification ?? null,
+      priceHistory: Array.isArray(c.priceHistory) ? c.priceHistory : [],
+      resumeOn: c.resumeOn ?? null,
+      archivedAt: c.archivedAt ?? null,
+    };
+  }
+  return out;
+}
+
+/** 商品の正本からカタログを読む（管理画面の読み元）。正本が無い・壊れていれば throw */
+export function readCatalogFromProducts(root = ROOT) {
+  return catalogFromProducts(readDataset(root, 'config.products').products);
 }

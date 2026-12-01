@@ -19,6 +19,15 @@ export const STATES: { key: string; label: string }[] = [
   { key: 'ended', label: '終了' },
 ];
 
+/** 状態の細目での絞り込み（scripts/lib/content-lifecycle.mjs の stageDetail の key）。該当のあるものだけ出す */
+export const DETAIL_STATES: { key: string; label: string }[] = [
+  { key: 'approval', label: '承認待ち（Kindle）' },
+  { key: 'in_review', label: '審査中（Kindle）' },
+  { key: 'draft', label: '下書き（ココナラ）' },
+  { key: 'paused', label: '休止（ココナラ）' },
+];
+const DETAIL_KEYS = new Set(DETAIL_STATES.map((s) => s.key));
+
 const PART_LABEL: Record<string, string> = { body: '本文', cover: 'カバー', tags: 'タグ', title: '題名' };
 // 未反映の理由（scripts/lib/note-sync-plan.mjs の classifySync・reasons）。本文の asset は「本文の画像・PDF だけ差し替えた」
 const REASON_LABEL: Record<string, string> = {
@@ -93,9 +102,20 @@ function hasDrift(r: LedgerRow): boolean {
 /** 状態の絞り込み（STATES の key）に当たるか。 */
 export function inState(r: LedgerRow, key: string): boolean {
   if (key === 'ended') return r.ended;
+  if (DETAIL_KEYS.has(key)) return r.detail?.key === key;
   if (key === 'published') return r.published;
   if (key === 'unpublished') return !r.published;
   if (key === 'cta') return CTA_DRIFT.has(r.ctaLive?.state ?? '');
   if (key === 'ready') return hasDrift(r);
   return r.sync?.status === key;
+}
+
+/**
+ * 並びの優先（小さいほど上）。0＝公開先とずれている・止まっている／1＝テーマが未分類・商品に資格が無い／2＝人が動く番（下書きのまま・承認待ち・理由の無い休止）／3＝問題なし。
+ */
+export function attentionRank(r: LedgerRow): number {
+  if (hasDrift(r) || r.sync?.status === 'blocked' || CTA_DRIFT.has(r.ctaLive?.state ?? '')) return 0;
+  if (r.themes.length === 0 || (r.kind !== '記事' && !r.qualification)) return 1;
+  if (r.detail?.attention) return 2;
+  return 3;
 }

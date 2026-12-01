@@ -34,19 +34,72 @@ export function yenTokens(text) {
  */
 export function actualPrices(products, articlePrices = {}) {
   const sets = { note: new Set(), kindle: new Set(), coconala: new Set() };
+  for (const r of actualPriceRows(products, articlePrices)) sets[r.channel].add(r.yen);
+  return sets;
+}
+
+/** note の商品の型（products.json の tier）ごとの帯の名前。記事の単品価格は「単品」に入れる */
+const NOTE_BAND = { single: '単品', article: '単品', magazine: 'マガジン', pack: 'パック' };
+
+/** 今売っている・出す予定の商品の価格を 1 件 1 行で返す（actualPrices と actualPriceBands の共通の元） */
+function actualPriceRows(products, articlePrices = {}) {
+  const rows = [];
   for (const p of products ?? []) {
     const c = p.catalog ?? {};
     if (p.channel === 'note') {
       const m = c.published === true ? /^¥\s?(\d[\d,]*)/.exec(String(c.price ?? '')) : null;
-      if (m) sets.note.add(yenOf(m[1]));
+      if (m) rows.push({ channel: 'note', band: NOTE_BAND[p.tier] ?? 'その他', yen: yenOf(m[1]) });
     } else if (p.channel === 'kindle') {
-      if (KINDLE_STATUSES.has(c.status) && c.priceJpy > 0) sets.kindle.add(c.priceJpy);
+      if (KINDLE_STATUSES.has(c.status) && c.priceJpy > 0) rows.push({ channel: 'kindle', band: null, yen: c.priceJpy });
     } else if (p.channel === 'coconala') {
-      if (COCONALA_STATUSES.has(c.status) && c.priceYen > 0) sets.coconala.add(c.priceYen);
+      if (COCONALA_STATUSES.has(c.status) && c.priceYen > 0) rows.push({ channel: 'coconala', band: null, yen: c.priceYen });
     }
   }
-  for (const yen of Object.values(articlePrices ?? {})) if (yen > 0) sets.note.add(yen);
-  return sets;
+  const bodies = bundleBodyArticles(products, articlePrices);
+  for (const [path, yen] of Object.entries(articlePrices ?? {})) if (yen > 0) rows.push({ channel: 'note', band: '単品', yen, bundleBody: bodies.has(path) });
+  return rows;
+}
+
+const notePriceOf = (c) => {
+  const m = /^¥\s?(\d[\d,]*)/.exec(String(c?.price ?? ''));
+  return m ? yenOf(m[1]) : null;
+};
+
+/**
+ * パック・マガジンの商品の本体として売っている記事（その商品の members に直接入り、商品と同じ価格で売る記事）のパス。
+ * 記事 1 本でセットそのものを売る形で、単品の価格ではない（2026-12-01: まるごとパック 3 本が単品の帯を ¥11,800 まで広げた）。
+ * 価格の大きさでは切らず、商品との結び付きで判定する。
+ * @returns {Set<string>}
+ */
+export function bundleBodyArticles(products, articlePrices = {}) {
+  const out = new Set();
+  for (const p of products ?? []) {
+    if (p.channel !== 'note' || !['pack', 'magazine'].includes(p.tier)) continue;
+    const price = notePriceOf(p.catalog);
+    if (price == null) continue;
+    for (const path of p.members ?? []) if (articlePrices?.[path] === price) out.add(path);
+  }
+  return out;
+}
+
+/**
+ * チャネルごとの実際の価格の帯（最小〜最大と件数）。note は単品・マガジン・パックに分け、単品からはセットの本体の記事（bundleBodyArticles）を除く。価格を 1 件も読めないチャネルは空配列。
+ * @returns {Record<string, Array<{ label: string|null, min: number, max: number, count: number }>>}
+ */
+export function actualPriceBands(products, articlePrices = {}) {
+  const out = { note: [], kindle: [], coconala: [] };
+  for (const r of actualPriceRows(products, articlePrices)) {
+    // セットの本体の記事は、単品の帯に入れない（商品の側の帯に同じ価格で入っている）
+    if (r.bundleBody) continue;
+    let band = out[r.channel].find((b) => b.label === r.band);
+    if (!band) out[r.channel].push((band = { label: r.band, min: r.yen, max: r.yen, count: 0 }));
+    band.min = Math.min(band.min, r.yen);
+    band.max = Math.max(band.max, r.yen);
+    band.count += 1;
+  }
+  const order = ['単品', 'マガジン', 'パック', 'その他'];
+  out.note.sort((x, y) => order.indexOf(x.label) - order.indexOf(y.label));
+  return out;
 }
 
 /**
