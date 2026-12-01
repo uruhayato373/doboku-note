@@ -823,7 +823,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shisaku-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.json#shorts/point-shisaku-2",
       "relatedTo": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -849,7 +849,8 @@
       },
       "times": {
         "rendered": "2026-11-30T12:58:07.598Z",
-        "uploaded": "2026-12-01T12:52:32.090Z"
+        "uploaded": "2026-12-01T12:52:32.090Z",
+        "scheduled": "2026-12-01T13:04:10.747Z"
       },
       "delivery": {
         "inputSha256": "66bd45c9774658e548dd8368a348cf69db1f521a642b86d8ae432e52a9920ecb",
@@ -866,7 +867,10 @@
           "https://i9.ytimg.com/vi/5G_M_PnBWcw/maxresdefault.jpg?sqp=CPiEu9gG&rs=AOn4CLACX3bVQxWL8t-AoyqLraFt9Yjvug",
           "https://i9.ytimg.com/vi/5G_M_PnBWcw/sardefault.jpg?sqp=CPiEu9gG&rs=AOn4CLBbrrTEDnL2An_0NzqLURCRCMlq3A"
         ],
-        "thumbnailAcceptedAt": "2026-12-01T12:52:35.635Z"
+        "thumbnailAcceptedAt": "2026-12-01T12:52:35.635Z",
+        "scheduleRequestedAt": "2026-12-01T13:04:07.036Z",
+        "scheduleAt": "2026-12-03T22:30:00Z",
+        "scheduledVerifiedAt": "2026-12-01T13:04:10.747Z"
       },
       "platform": {
         "id": "5G_M_PnBWcw",
