@@ -2891,6 +2891,46 @@
         "/standards/kinki/common/chapters/10-14",
         "/standards/kinki/hikkei/chapters/4-4"
       ]
+    },
+    {
+      "runId": "2026-12-01T22-40-43Z",
+      "collectedAt": "2026-12-01T22:40:43.698Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 12,
+      "accepted": 10,
+      "alreadyIndexed": 1,
+      "unreadable": 1,
+      "slugs": [
+        "/standards/kinki/hikkei/chapters/4-7",
+        "/standards/kinki/hikkei/chapters/5-2",
+        "/standards/kinki/hikkei/chapters/8-3",
+        "/standards/kyushu/hikkei-common-08/chapters/2-1",
+        "/standards/kyushu/hikkei-common-08/chapters/2-3",
+        "/standards/kyushu/hikkei-common-10/chapters/1-4",
+        "/standards/kyushu/hikkei-common-10/chapters/1-7",
+        "/standards/kyushu/hikkei-common-10/chapters/2-5",
+        "/standards/kyushu/hikkei-common-10/chapters/4-8",
+        "/standards/kyushu/management-manual/chapters/2-1",
+        "/standards/kyushu/management-manual/chapters/2-3",
+        "/standards/kyushu/management-manual/chapters/3-1"
+      ],
+      "acceptedSlugs": [
+        "/standards/kinki/hikkei/chapters/5-2",
+        "/standards/kinki/hikkei/chapters/8-3",
+        "/standards/kyushu/hikkei-common-08/chapters/2-3",
+        "/standards/kyushu/hikkei-common-10/chapters/1-4",
+        "/standards/kyushu/hikkei-common-10/chapters/1-7",
+        "/standards/kyushu/hikkei-common-10/chapters/2-5",
+        "/standards/kyushu/hikkei-common-10/chapters/4-8",
+        "/standards/kyushu/management-manual/chapters/2-1",
+        "/standards/kyushu/management-manual/chapters/2-3",
+        "/standards/kyushu/management-manual/chapters/3-1"
+      ]
     }
   ]
 }

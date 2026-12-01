@@ -1,193 +1,226 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-11-30T22-12-40Z",
-  "collectedAt": "2026-11-30T22:12:40.801Z",
+  "runId": "2026-12-01T22-40-43Z",
+  "collectedAt": "2026-12-01T22:40:43.698Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "manual-in-app-browser",
+  "scriptVersion": "af81f13deb",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 10,
+  "targetCount": 28,
   "items": [
     {
-      "slug": "/exam/pe-first-stage/primary/r01-basic",
-      "url": "https://doboku-note.com/exam/pe-first-stage/primary/r01-basic",
-      "reachedVerdict": true,
+      "slug": "/standards/kinki/hikkei/chapters/4-7",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/4-7",
       "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
+        "state": null,
+        "reason": null,
         "lastCrawl": null,
         "crawlAllowed": null,
         "indexingAllowed": null
       },
       "request": {
-        "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
-    },
-    {
-      "slug": "/exam/concrete-diagnostician/guide/essay",
-      "url": "https://doboku-note.com/exam/concrete-diagnostician/guide/essay",
-      "reachedVerdict": true,
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": null,
-        "crawlAllowed": null,
-        "indexingAllowed": null
+        "requested": false,
+        "status": "inspection-unreadable"
       },
-      "request": {
-        "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
+      "reachedVerdict": false
     },
     {
-      "slug": "/exam/pe-comprehensive-management/past-exams/h24-secondary",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/h24-secondary",
-      "reachedVerdict": true,
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "重複（Google が別の正規ページを選択）",
-        "lastCrawl": null,
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
-    },
-    {
-      "slug": "/laws/landslide-prevention-act",
-      "url": "https://doboku-note.com/laws/landslide-prevention-act",
-      "reachedVerdict": true,
+      "slug": "/standards/kinki/hikkei/chapters/5-2",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/5-2",
       "inspected": {
         "state": "not-indexed",
         "reason": "URL が Google に認識されていません",
         "lastCrawl": null,
+        "discoveredVia": "sitemap",
         "crawlAllowed": null,
         "indexingAllowed": null
       },
       "request": {
         "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
+        "status": "accepted"
+      },
+      "reachedVerdict": true
     },
     {
-      "slug": "/laws/sabo-act",
-      "url": "https://doboku-note.com/laws/sabo-act",
-      "reachedVerdict": true,
+      "slug": "/standards/kinki/hikkei/chapters/8-3",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/8-3",
       "inspected": {
         "state": "not-indexed",
         "reason": "検出 - インデックス未登録",
         "lastCrawl": null,
+        "discoveredVia": "sitemap",
         "crawlAllowed": null,
         "indexingAllowed": null
       },
       "request": {
         "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
+        "status": "accepted"
+      },
+      "reachedVerdict": true
     },
     {
-      "slug": "/exam/civil-construction-2/primary/r08-kouki",
-      "url": "https://doboku-note.com/exam/civil-construction-2/primary/r08-kouki",
-      "reachedVerdict": true,
+      "slug": "/standards/kyushu/hikkei-common-08/chapters/2-1",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-08/chapters/2-1",
+      "inspected": {
+        "state": "indexed",
+        "reason": null,
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": false,
+        "status": "already-indexed"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-08/chapters/2-3",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-08/chapters/2-3",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/11/25 12:42:49",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/1-4",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/1-4",
       "inspected": {
         "state": "not-indexed",
         "reason": "検出 - インデックス未登録",
         "lastCrawl": null,
+        "discoveredVia": "sitemap",
         "crawlAllowed": null,
         "indexingAllowed": null
       },
       "request": {
         "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
+        "status": "accepted"
+      },
+      "reachedVerdict": true
     },
     {
-      "slug": "/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
-      "url": "https://doboku-note.com/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
-      "reachedVerdict": true,
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/1-7",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/1-7",
       "inspected": {
         "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
+        "reason": "検出 - インデックス未登録",
         "lastCrawl": null,
+        "discoveredVia": "sitemap",
         "crawlAllowed": null,
         "indexingAllowed": null
       },
       "request": {
         "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
-    },
-    {
-      "slug": "/exam/civil-construction-1/primary/h28-b",
-      "url": "https://doboku-note.com/exam/civil-construction-1/primary/h28-b",
-      "reachedVerdict": true,
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": null,
-        "crawlAllowed": null,
-        "indexingAllowed": null
+        "status": "accepted"
       },
-      "request": {
-        "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
+      "reachedVerdict": true
     },
     {
-      "slug": "/standards/kinki/common/chapters/10-14",
-      "url": "https://doboku-note.com/standards/kinki/common/chapters/10-14",
-      "reachedVerdict": true,
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": null,
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
-    },
-    {
-      "slug": "/standards/kinki/hikkei/chapters/4-4",
-      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/4-4",
-      "reachedVerdict": true,
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/2-5",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/2-5",
       "inspected": {
         "state": "not-indexed",
         "reason": "URL が Google に認識されていません",
         "lastCrawl": null,
+        "discoveredVia": "sitemap",
         "crawlAllowed": null,
         "indexingAllowed": null
       },
       "request": {
         "requested": true,
-        "status": "accepted",
-        "detail": "アプリ内ブラウザの GSC 画面で手で送り、受理の表示を確かめた"
-      }
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/4-8",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/4-8",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/management-manual/chapters/2-1",
+      "url": "https://doboku-note.com/standards/kyushu/management-manual/chapters/2-1",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/management-manual/chapters/2-3",
+      "url": "https://doboku-note.com/standards/kyushu/management-manual/chapters/2-3",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/management-manual/chapters/3-1",
+      "url": "https://doboku-note.com/standards/kyushu/management-manual/chapters/3-1",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
     }
   ],
   "status": "ok",
   "summary": {
-    "inspected": 10,
+    "inspected": 12,
     "accepted": 10,
-    "alreadyIndexed": 0,
-    "unreadable": 0
+    "alreadyIndexed": 1,
+    "unreadable": 1
   }
 }
