@@ -219,6 +219,14 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1354] 公開日時を過ぎた YouTube ショート 2 本の日時を付け直す
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
+
+- 起点: 2026-12-01 の毎日の予約（youtube-daily run）の expired に、公開日時を過ぎたショートが 2 本残っている: `pe-comprehensive-management/cm-fugokaku-tenken/youtube.short.point-tenken-2`・`pe-construction/pe-fugoukaku-toan/youtube.short.point-ippanron-1`。
+- やること: 2 本の状態（uploaded_private か rendered か）を台帳で確かめ、日時を付け直して予約へ進める（DN-1239 の通常動画と同じく、uploaded_private の日時を付け直す経路が無い場合は運営者の判断：作り直す／止める）。
+- 完了条件: 次の毎日の予約で queue の expired が空になる。
+
+
 ### [DN-1353] 案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）
 タグ: [領域:管理] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-01]
 
