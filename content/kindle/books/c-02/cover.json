@@ -1,6 +1,6 @@
 {
   "bookId": "c-02",
-  "adoptedImage": "content/kindle/books/c-02/pop-image.json",
+  "adoptedImage": "content/kindle/cover-records/c-series-r08.pop-image.json",
   "background": "content/kindle/cover-backgrounds/a-04.png",
   "accent": "#33356B",
   "kicker": "技術士 建設部門 第二次試験",
@@ -24,11 +24,11 @@
     "title": "河川砂防",
     "titleSub": "模範解答集",
     "badge": [
-      "令和8",
-      "必須＋選択"
+      "R3〜R8",
+      "6年分"
     ],
-    "redBand": "令和8年度 本試験の模範解答",
-    "navyBand": "必須I・II-1・II-2・III 模範解答4本",
+    "redBand": "令和8年度 本試験まで収録",
+    "navyBand": "全18本 フル模範解答",
     "scene": "河川堤防・水門・砂防えん堤の現場",
     "reference": "scripts/kindle-dist/c-05.jpg"
   }

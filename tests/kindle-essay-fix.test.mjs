@@ -9,6 +9,12 @@ test('図は設問の末尾に入り、図が無い旨の注記は消える', ()
   assert.ok(out.indexOf('KFIG0') > out.indexOf('述べよ') && out.indexOf('KFIG0') < out.indexOf('**II-2-2**'))
 })
 
+test('原稿の図の目印（模式図の見出し・問題PDFの案内）も消える。本文の「模式図に示す」は残る', () => {
+  const md = ['**II-2-1** 模式図に示す。', '', '【模式図】', '', '（断面図は、問題PDFの2ページに掲載されています。幅30m（共同溝）。）', '', '**II-2-2** 次の設問。'].join('\n')
+  const out = insertExamFigures(md, [{ question: 'II-2-1', tokens: ['KFIG0'] }])
+  assert.ok(out.includes('模式図に示す') && !out.includes('【模式図】') && !out.includes('問題PDF'))
+})
+
 test('図を入れる設問が無ければ投げる', () => {
   assert.throws(() => insertExamFigures('本文', [{ question: 'II-2-9', tokens: ['KFIG0'] }]), /II-2-9/)
 })
