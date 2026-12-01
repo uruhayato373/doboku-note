@@ -164,3 +164,4 @@
 - [aidesigner](reference_aidesigner_mcp.md) — クレジット制約・inspire
 - [Codexへの委任](reference_codex_exec_delegation.md) — stdin閉じる・.git書込不可・listen不可・commitは親
 - [note コメント上限](reference_note_comment_rate_limit.md) — 1時間約10件・購入者限定欄・11/9の相手17人
+- [納品物の数字は数え直す](feedback_deliverable_numbers_recount.md) — 字数は容量でなく文字で・毎年の言い切りは年度ごとに照合
