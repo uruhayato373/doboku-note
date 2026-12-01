@@ -1,24 +1,21 @@
 {
   "bookId": "c-02-r0305",
   "title": "技術士 建設部門 河川砂防 二次 模範解答【令和3〜5年度】",
-  "subtitle": "令和3〜5年度 必須科目I・選択科目II-1・II-2・III",
+  "subtitle": "令和3〜5年度 選択科目II-1・II-2・III",
   "price": 1650,
   "examName": "技術士第二次試験",
   "sources": [
-    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R03/article.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R03/article-II1.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R03/article-II2.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R03/article-III.md",
-    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R04/article.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R04/article-II1.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R04/article-II2.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R04/article-III.md",
-    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R05/article.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R05/article-II1.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R05/article-II2.md",
     "content/note/技術士建設部門/magazines/BK-02_河川砂防/R05/article-III.md"
   ],
-  "description": "技術士第二次試験 建設部門「河川砂防」の令和3〜5年度に出題された必須科目I・選択科目II-1・II-2・IIIの模範解答を収録した演習書。",
+  "description": "技術士第二次試験 建設部門「河川砂防」の令和3〜5年度の選択科目II-1・II-2・IIIの模範解答を収録した演習書（全9章・24の設問と問題。必須科目I は含まない）。",
   "replaceText": [
     [
       "を担当した経験から実務的な視点を盛り込める",
@@ -194,16 +191,22 @@
     "^本記事は、?技術士第二次試験",
     "^本記事は.*(模範解答|解答例)",
     "^(本解答|各解答)は、設問が求める論点を「現状・課題",
-    "^\\*{0,2}反映点"
+    "^\\*{0,2}反映点",
+    "^本番では",
+    "^本記事は I-1・I-2 の両問",
+    "^予想問題ではありません",
+    "本試験で実際に出題された",
+    "^各解答は、設問",
+    "^選択科目(II-1|II-2|III)は.*科目で"
   ],
   "recountChars": true,
   "forWhom": [
     "技術士第二次試験 建設部門「河川砂防」を受験する方",
     "複数年度の実際の設問で、論文構成の型を練習したい方",
-    "必須科目Iから選択科目IIIまでの模範解答を、まとめて参照したい方"
+    "選択科目II-1・II-2・IIIの模範解答を、年度をまたいで参照したい方"
   ],
   "learn": [
-    "令和3〜5年度の必須科目I・選択科目II-1・II-2・IIIの設問と模範解答（12章）",
+    "令和3〜5年度の選択科目II-1・II-2・IIIの設問と模範解答（9章・24の設問と問題。必須科目I は含まない）",
     "各区分の設問が何を求めているかと、それに沿った答案の組み立て",
     "答案用紙の分量に合わせた論述の密度",
     "発注者の視点からの課題の整理と解決策の示し方"
