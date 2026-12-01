@@ -11204,6 +11204,23 @@
       "executor": "claude-code",
       "outcome": "dropped",
       "note": "2026-11-30 の運営者の判断で技術士のマガジン・パック 51 本と単品を一括で値上げしたので、1 本で試す案は取りやめ。判定は EXP-069（2027-08-07）で行う"
+    },
+    {
+      "id": "DN-1344",
+      "at": "2026-12-01",
+      "task": "develop の CI が content-registry の遷移違反とテスト 2 件で赤い",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "memory",
+        "ref": "feedback_r2_overwrite_breaks_other_branches"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "847e8bc2f364",
+      "verification": null,
+      "note": "11/30 の赤は develop の後続の変更で解消済み（ci.yml は 847e8bc2f3 で success）。12/1 12:06 の赤は R2 の台帳のずれで #1815 で修正"
     }
   ]
 }
