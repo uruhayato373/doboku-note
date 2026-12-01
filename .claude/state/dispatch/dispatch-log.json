@@ -11221,6 +11221,57 @@
       "commit": "847e8bc2f364",
       "verification": null,
       "note": "11/30 の赤は develop の後続の変更で解消済み（ci.yml は 847e8bc2f3 で success）。12/1 12:06 の赤は R2 の台帳のずれで #1815 で修正"
+    },
+    {
+      "id": "DN-1343",
+      "at": "2026-12-01",
+      "task": "ココナラの月次集計が、月末より前の取引一覧を complete の 0 件として出す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/business-direction.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "742dd51652af",
+      "verification": null,
+      "note": "#1818 で修正（回帰テスト付き）"
+    },
+    {
+      "id": "DN-1342",
+      "at": "2026-12-01",
+      "task": "KDP の月次集計が、後で非公開にした本の過去のロイヤリティを落とす",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/business-direction.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "742dd51652af",
+      "verification": null,
+      "note": "#1818 で修正（回帰テスト付き）"
+    },
+    {
+      "id": "DN-1345",
+      "at": "2026-12-01",
+      "task": "auth:login・auth:status の google が、権限の無いアカウントでも authenticated と出る",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "test"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "742dd51652af",
+      "verification": null,
+      "note": "#1819 で修正（tests/playwright-auth-google-noaccess.test.mjs・権限なしは expired）"
     }
   ]
 }

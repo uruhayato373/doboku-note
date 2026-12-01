@@ -296,24 +296,12 @@
 **完了条件**: 4 問が記事に入り、公開中の note に反映されている。
 
 
-### [DN-1345] auth:login・auth:status の google が、権限の無いアカウントでも authenticated と出る
-タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
-
-起点: 月次レビュー（2026-11-01〜2026-11-30）。収集用プロファイルが doboku-note の権限の無い Google アカウントで入っていて、GSC は /search-console/not-verified（このプロパティへのアクセス権がありません）に着く。それでも auth:status は account/site/property assert OK（本文か URL に property の文字があれば通る）。登録リクエストは未ログインで失敗し続けた（#1743・DN-1319 の原因の候補）。完了条件: not-verified の画面を authenticated にしないことを回帰テストで固定する。
 
 
 
 
-### [DN-1343] ココナラの月次集計が、月末より前の取引一覧を complete の 0 件として出す
-タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
-
-起点: 月次レビュー（2026-11-01〜2026-11-30）。取引一覧 orders-snapshot.json の取得が 11/21 のまま（11/28・11/30 の収集の coconala は失敗）なのに、business-review の coconalaOrders・coconalaRevenue は 2026-11 を complete の 0 件と出す。orders.json には 11/26 以降の受注がある。完了条件: 取得日が期間末より前なら complete にしないことを回帰テストで固定する。
 
 
-### [DN-1342] KDP の月次集計が、後で非公開にした本の過去のロイヤリティを落とす
-タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-01]
-
-起点: 月次レビュー（2026-10-01〜2026-10-31）の確定。kdpRoyalty の集計（kdpMonthFacts → kdpLiveBookIdsAsOf）は現在 unpublished の本を過去の月からも除く。2026-10 は f-12・f-15 の ¥15 が漏れ、集計欄 ¥10,541・受取額の内訳 ¥10,556 でずれた。完了条件: 対象月に販売中だった本を、後で非公開にしても数えることを回帰テストで固定する。
 
 
 
@@ -1128,6 +1116,7 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 1. p360〜p380 の各ページの標準図（横向き）を、題名から型（A-1 など）とページの対応表にする。テキスト層で拾えている題名は 9 件（A-1・A-2・C-1・C-2・E-1・E-2・F-3・H-1・H-2）
 2. 横向きのページを回転して、枠ごと（備考を含めるかを決める）切り出し、`scanned-figure-crop-auditor` で監査して `content/sources/standards/tohoku/reference/figures.json` に足す
 3. 題名を拾えていない型の図の置き場所を決める（章末にまとめる・ページの順に差し込むなど）。`config/standards-structure.json` の `documents["tohoku/reference"].standardFigureTitles` を有効にする
+- **注記 2026-12-01**: kazu-note は断酒・筋トレ・登山の軸に変わり、公務員ノートは終了（vault の 20261201_decision_kazu-noteは断酒・筋トレ・登山を軸にする）。
 
 **完了条件**: `npm run check-standard-articles -- tohoku/reference` の検査 20 が PASS で、`npm run standards-visual-review -- prepare --keys tohoku/reference/16-1` の目視判定が pass と台帳に記録される。
 
