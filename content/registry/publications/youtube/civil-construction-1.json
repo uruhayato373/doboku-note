@@ -460,7 +460,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-period-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-period-1",
       "relatedTo": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
       "idException": "imported-before-cutover",
@@ -486,7 +486,8 @@
       },
       "times": {
         "rendered": "2026-11-30T13:00:16.030Z",
-        "uploaded": "2026-12-01T12:53:37.315Z"
+        "uploaded": "2026-12-01T12:53:37.315Z",
+        "scheduled": "2026-12-01T13:00:00.992Z"
       },
       "delivery": {
         "inputSha256": "cbc5452a51576b3d7ecc02864952ed3fdfd5ad3446dcff52af967455f5c162da",
@@ -503,7 +504,10 @@
           "https://i9.ytimg.com/vi/EUcYqOdGKNE/maxresdefault.jpg?sqp=CPiEu9gG&rs=AOn4CLCt7mltepgQsQw8Yj2YA2HA8Ipwpg",
           "https://i9.ytimg.com/vi/EUcYqOdGKNE/sardefault.jpg?sqp=CPiEu9gG&rs=AOn4CLAPKhju4s_Mav-t9n4kaPGuP14C_Q"
         ],
-        "thumbnailAcceptedAt": "2026-12-01T12:53:41.482Z"
+        "thumbnailAcceptedAt": "2026-12-01T12:53:41.482Z",
+        "scheduleRequestedAt": "2026-12-01T12:59:57.036Z",
+        "scheduleAt": "2026-12-04T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-01T13:00:00.992Z"
       },
       "platform": {
         "id": "EUcYqOdGKNE",
