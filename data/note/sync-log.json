@@ -1,6 +1,316 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-01T02:42:01.653Z",
+      "finishedAt": "2026-12-01T03:25:37.023Z",
+      "plan": {
+        "synced": 0,
+        "ready": 47,
+        "blocked": 0,
+        "blockers": {},
+        "only": "content/note/コンクリート主任技士/"
+      },
+      "articles": {
+        "selected": 47,
+        "attempted": 46,
+        "updated": [
+          {
+            "path": "content/note/コンクリート主任技士/小論文もくじ/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-まるごとパック/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-01-生コン工場/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-01-生コン工場/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-01-生コン工場/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-01-生コン工場/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-01-生コン工場/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-02-プレキャスト工場/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-02-プレキャスト工場/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-02-プレキャスト工場/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-02-プレキャスト工場/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-02-プレキャスト工場/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-03-ゼネコン土木施工/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-03-ゼネコン土木施工/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-03-ゼネコン土木施工/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-03-ゼネコン土木施工/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-03-ゼネコン土木施工/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-04-維持管理補修/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-04-維持管理補修/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-04-維持管理補修/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-04-維持管理補修/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-04-維持管理補修/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-05-発注者監督員/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-05-発注者監督員/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-05-発注者監督員/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-05-発注者監督員/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-05-発注者監督員/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-06-ゼネコン建築施工/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-06-ゼネコン建築施工/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-06-ゼネコン建築施工/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-06-ゼネコン建築施工/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-06-ゼネコン建築施工/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-07-設計コンサル/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-07-設計コンサル/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-07-設計コンサル/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-07-設計コンサル/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-07-設計コンサル/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-08-試験検査機関/01-環境負荷低減/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-08-試験検査機関/02-耐久性の向上/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-08-試験検査機関/03-生産性向上DX/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-08-試験検査機関/04-気候変動と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-令和形式-08-試験検査機関/05-担い手不足と品質確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-小論文テーマ別-令和形式/00-出題傾向分析/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/magazines/コンクリート主任技士-直前暗記ノート/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/四肢択一-R8予想50問/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/コンクリート主任技士/配合計算-実戦演習/article.md",
+            "parts": [
+              "body"
+            ]
+          }
+        ],
+        "failed": [
+          {
+            "path": "content/note/コンクリート主任技士/コンクリート資格もくじ/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "配布 PDF を取り寄せられない: [drive-vault-sync] FAIL: 台帳に該当エントリが 0 件。検査不成立。"
+          }
+        ],
+        "deferred": []
+      },
+      "magazines": {
+        "attempted": 0,
+        "updated": [],
+        "failed": []
+      },
+      "problems": []
+    },
+    {
       "startedAt": "2026-12-01T01:32:24.574Z",
       "finishedAt": "2026-12-01T02:40:33.410Z",
       "plan": {
@@ -7139,37 +7449,6 @@
       "problems": [
         "Drive から配布 PDF を読めない（再起動しても 3 件続けて失敗）。PDF の要る記事は翌週へ回した（コピー失敗: Unknown system error -11: Unknown system error -11, read — content/note/RCCM/magazines/RCCM問題I-部門別業務経験例/05-河川砂防及び海岸海洋/RCCM問題I-河川砂防及び海岸海洋-業務経験記入例2本.pdf）"
       ]
-    },
-    {
-      "startedAt": "2026-11-07T08:35:58.864Z",
-      "finishedAt": "2026-11-07T08:38:08.102Z",
-      "plan": {
-        "synced": 0,
-        "ready": 0,
-        "blocked": 0,
-        "blockers": {},
-        "magazinesOnly": true
-      },
-      "articles": {
-        "selected": 0,
-        "attempted": 0,
-        "updated": [],
-        "failed": [],
-        "deferred": []
-      },
-      "magazines": {
-        "attempted": 2,
-        "updated": [
-          {
-            "key": "magazine:river-consultant"
-          },
-          {
-            "key": "magazine:water-municipality"
-          }
-        ],
-        "failed": []
-      },
-      "problems": []
     }
   ]
 }
