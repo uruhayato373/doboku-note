@@ -90,7 +90,7 @@
 2. `kindle-book-composer` が書き下ろしの前付け（はじめに・出題傾向・学習ガイド）と KDP の販売文（`config/kdp-memo.json` の `books[id]`）を書き、`npm run gen-kdp-memo`
 3. 表紙を作る（`npm run kindle-pop-cover`）。生成は Codex の枠を使うので、頼む前に表紙 spec の `pop` を台帳の書名・副題に合わせる（元の本の `pop` を写したら年度・科目・問題数・合本・上下巻を全部書き換える）。食い違いはスクリプトが Codex を呼ぶ前に止める
 4. ビルド → `epubcheck`（エラー・警告 0）→ `npm run check-kindle-format`（入稿前の必須ゲート。可読性・章の改ページ・解答の改ページ・選択肢の連番）→ `kindle-book-qa`（原稿の完全性・構成・EPUB・KDP の規約・商品性の 5 軸）。FAIL は直して再ビルド
-5. Kindle Previewer 3 で目視（目次・改ページ・数式・画像）。GUI なので運営者が行う
+5. 目次・章立ては管理画面の画像で確認し、改ページ・数式・画像・記号は原稿のアップロード後に KDP のオンラインプレビューアで目視する。運営者が行う
 6. 合格したら台帳を `status: ready` にする
 7. 提出と出版は `/kdp-publish`（`kdp-operator`）。出版後は台帳に ASIN と `versionHistory` を記録する（記録先は台帳だけ）
 

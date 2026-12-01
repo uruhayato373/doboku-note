@@ -1247,7 +1247,7 @@ function printChecklist(asin, up) {
     `   [x] AI申告(img=${book.aiDeclaration.images}) / アクセシビリティ=${book.accessibility}`,
     `   [x] KDPセレクト=${book.kdpSelect} / 70% / ¥${book.price}`, '',
     ' ★人が確認して出版（不可逆）:',
-    `   [ ] Kindle Previewer 目視（${book.previewNote || '選択肢連番・章構成'}）`,
+    `   [ ] 管理画面で目次を確認し、KDP のオンラインプレビューアで端末表示を目視（${book.previewNote || '選択肢連番・章構成'}）`,
     '   [ ] 内容・価格を最終確認 →「Kindle本を出版」（または --commit-publish で再実行）',
     '   [ ] 公開後: ASIN を catalog/08戦略doc/README の3箇所に記録',
     '========================================================', '',
