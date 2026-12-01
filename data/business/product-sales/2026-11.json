@@ -724,6 +724,16 @@
     },
     {
       "destination": "note",
+      "productId": "article:tankan-oral-complete",
+      "type": "article",
+      "destinationIds": [
+        "n6992933e3caf"
+      ],
+      "count": 2,
+      "amountYen": 5960
+    },
+    {
+      "destination": "note",
       "productId": "bk-steel-concrete-secondary-magazine",
       "type": "magazine",
       "destinationIds": [],
@@ -833,22 +843,6 @@
       ],
       "count": 1,
       "amountYen": 3480
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261121-6",
-      "type": "article",
-      "destinationIds": [],
-      "count": 1,
-      "amountYen": 2980
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261125-3",
-      "type": "article",
-      "destinationIds": [],
-      "count": 1,
-      "amountYen": 2980
     },
     {
       "destination": "note",
@@ -978,6 +972,14 @@
     },
     {
       "destination": "note",
+      "productId": "article:cce-reiwa-civil-contractor-durability",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 1480
+    },
+    {
+      "destination": "note",
       "productId": "article:cce-reiwa-civil-contractor-environment",
       "type": "article",
       "destinationIds": [],
@@ -994,27 +996,19 @@
     },
     {
       "destination": "note",
+      "productId": "article:cce-reiwa-maintenance-climate-quality",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 1480
+    },
+    {
+      "destination": "note",
       "productId": "article:ce-r8-mc-40",
       "type": "article",
       "destinationIds": [
         "n4563f6588ee0"
       ],
-      "count": 1,
-      "amountYen": 1480
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261123-4",
-      "type": "article",
-      "destinationIds": [],
-      "count": 1,
-      "amountYen": 1480
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261123-5",
-      "type": "article",
-      "destinationIds": [],
       "count": 1,
       "amountYen": 1480
     },
@@ -1035,6 +1029,30 @@
       ],
       "count": 1,
       "amountYen": 980
+    },
+    {
+      "destination": "note",
+      "productId": "article:bk-04-dositu-r08-ii1",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 780
+    },
+    {
+      "destination": "note",
+      "productId": "article:bk-04-dositu-r08-ii2",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 780
+    },
+    {
+      "destination": "note",
+      "productId": "article:bk-04-dositu-r08-iii",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 780
     },
     {
       "destination": "note",
@@ -1059,30 +1077,6 @@
       "destinationIds": [
         "n0bbd4a5a8b57"
       ],
-      "count": 1,
-      "amountYen": 780
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261129-0",
-      "type": "article",
-      "destinationIds": [],
-      "count": 1,
-      "amountYen": 780
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261129-1",
-      "type": "article",
-      "destinationIds": [],
-      "count": 1,
-      "amountYen": 780
-    },
-    {
-      "destination": "note",
-      "productId": "article:unknown-20261129-2",
-      "type": "article",
-      "destinationIds": [],
       "count": 1,
       "amountYen": 780
     },
