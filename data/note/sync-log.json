@@ -1,6 +1,37 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-01T01:29:47.350Z",
+      "finishedAt": "2026-12-01T01:30:56.127Z",
+      "plan": {
+        "synced": 0,
+        "ready": 1,
+        "blocked": 0,
+        "blockers": {},
+        "only": "content/note/技術士上下水道部門/magazines/BK-01_上水道及び工業用水道/R01/article-II1.md"
+      },
+      "articles": {
+        "selected": 1,
+        "attempted": 1,
+        "updated": [
+          {
+            "path": "content/note/技術士上下水道部門/magazines/BK-01_上水道及び工業用水道/R01/article-II1.md",
+            "parts": [
+              "body"
+            ]
+          }
+        ],
+        "failed": [],
+        "deferred": []
+      },
+      "magazines": {
+        "attempted": 0,
+        "updated": [],
+        "failed": []
+      },
+      "problems": []
+    },
+    {
       "startedAt": "2026-11-30T13:03:56.514Z",
       "finishedAt": "2026-11-30T14:37:47.566Z",
       "plan": {
@@ -7251,37 +7282,6 @@
         "Drive から配布 PDF を読めない（再起動しても 3 件続けて失敗）。PDF の要る記事は翌週へ回した（コピー失敗: Unknown system error -11: Unknown system error -11, read — content/note/RCCM/magazines/RCCM問題I-部門別業務経験例/05-河川砂防及び海岸海洋/RCCM問題I-河川砂防及び海岸海洋-業務経験記入例2本.pdf）",
         "マガジンカバーを Drive へ保存できなかった（drive-vault-sync）（[drive-vault-sync] FAIL: Unknown system error -11: Unknown system error -11, read）"
       ]
-    },
-    {
-      "startedAt": "2026-11-03T09:31:36.001Z",
-      "finishedAt": "2026-11-03T09:32:29.594Z",
-      "plan": {
-        "synced": 0,
-        "ready": 1,
-        "blocked": 0,
-        "blockers": {},
-        "only": "content/note/1級・2級土木/発注者支援の仕事選び-無料/"
-      },
-      "articles": {
-        "selected": 1,
-        "attempted": 1,
-        "updated": [
-          {
-            "path": "content/note/1級・2級土木/発注者支援の仕事選び-無料/article.md",
-            "parts": [
-              "body"
-            ]
-          }
-        ],
-        "failed": [],
-        "deferred": []
-      },
-      "magazines": {
-        "attempted": 0,
-        "updated": [],
-        "failed": []
-      },
-      "problems": []
     }
   ]
 }
