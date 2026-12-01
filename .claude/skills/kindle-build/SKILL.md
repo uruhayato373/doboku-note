@@ -72,7 +72,7 @@ Kindle 出版戦略（[strategy.md](../../../content/kindle/strategy.md) = 真�
 ```
 書籍ID / タイトル案 / サブタイトル案 / 価格（strategy.md §1・§2 の方針: 1 冊 ¥1,650 以下）/ 収録数・章構成
 検索キーワード 7 個案 / カテゴリ案 / EPUB パス / epubcheck 結果 / qa 5軸判定
-残ユーザー作業: 表紙 JPEG 1600×2560・KDP アップロード・Select 加入（全巻加入・台帳の plans に沿う）・Kindle Previewer 目視
+残ユーザー作業: 表紙 JPEG 1600×2560・KDP アップロード・Select 加入（全巻加入・台帳の plans に沿う）・管理画面の目次確認と KDP オンラインプレビューアの目視
 ```
 
 ## 検証
@@ -82,13 +82,13 @@ Kindle 出版戦略（[strategy.md](../../../content/kindle/strategy.md) = 真�
 - 収録問題数 = 台帳の期待値との突合（統計行）
 - essay系の漏れ検査: 展開 xhtml に `note.com`・`](` 生リンク・`をご覧ください`誘導・`R8予想`/`令和8`予想問題文脈 の残存 = 0
 - `U+FFFD` grep = 0（展開した xhtml に対して）
-- Kindle Previewer 3 の目視（目次遷移・改ページ・数式）は GUI のためユーザー作業として報告に明記
+- 目次・章立ては管理画面の画像で、端末表示（改ページ・数式・記号）は原稿のアップロード後に KDP のオンラインプレビューアで、運営者が目視する。ユーザー作業として報告に明記（Kindle Previewer 3 は使わない）
 
 ## トラブルシューティング
 
 - **epubcheck が無い**: `brew install epubcheck`（openjdk 同梱）。会社 PC 等で不可なら xmllint 代替（上記）
 - **収録数が期待値とズレる**: THEMES の include regex が複合設問を拾い過ぎ/漏らし。`--format md` で article.md を出し、論点見出しごとの件数を数えて regex を調整
-- **数式が崩れる（D系）**: KaTeX→MathML 変換は Kindle Previewer で要目視。崩れる場合は該当式を画像化にフォールバック（build-pe1-kindle.mjs のオプション）
+- **数式が崩れる（D系）**: KaTeX→MathML 変換は KDP のオンラインプレビューアで要目視。崩れる場合は該当式を画像化にフォールバック（build-pe1-kindle.mjs のオプション）
 - **論点まとめに他論点が混入（A系）**: 複合設問由来の既知の限界。qa の指摘箇所を subtopics regex の順序変更（先勝ち）で手当て
 
 ## KDP 入稿の実運用メモ（2026-07-08 A-01 出版で確立）

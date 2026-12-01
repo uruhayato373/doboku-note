@@ -106,7 +106,7 @@ target: kdp
   "manuscriptProcessing": "ok",
   "published": false,
   "catalogUpdated": true,
-  "operatorTodo": ["Kindle Previewer 目視", "承認後 --commit-publish"],
+  "operatorTodo": ["管理画面の目次確認と KDP オンラインプレビューアの目視", "承認後 --commit-publish"],
   "notes": "カテゴリー末端は技術士（検証済）"
 }
 ```

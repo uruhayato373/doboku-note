@@ -16,13 +16,13 @@ Playwright スクリプトで、判断（重複突合・出版可否）は `kdp-
 /kindle-build {id}  →  EPUB+表紙（kindle-dist/）
         ↓  npm run sync-kindle-dist -- --downloads {id}   （~/Downloads へ配置）
 /kdp-publish {id}   →  KDP 入稿（詳細→カテゴリー→アップロード→AI申告→価格→下書き）
-        ↓  人が Kindle Previewer 目視・承認
+        ↓  人が管理画面の目次と KDP オンラインプレビューアで目視・承認
 /kdp-publish {id} --commit-publish  →  出版（不可逆・審査へ）
 ```
 
 ## 実行する場所（2026-10-24〜）
 
-CI からの提出（`ops-write.yml`）は廃止した。提出は運営者の依頼を受けたセッションが、運営者の Mac の永続 profile で行う。不可逆（審査へ提出）なので、`--commit-publish` の前の Kindle Previewer での目視承認は省略しない。ログインが切れていたら、運営者が `npm run auth:login -- --service kdp` で入り直す（セッションから資格情報でログインしない）。
+CI からの提出（`ops-write.yml`）は廃止した。提出は運営者の依頼を受けたセッションが、運営者の Mac の永続 profile で行う。不可逆（審査へ提出）なので、`--commit-publish` の前の、管理画面の目次と KDP オンラインプレビューアでの目視承認は省略しない。ログインが切れていたら、運営者が `npm run auth:login -- --service kdp` で入り直す（セッションから資格情報でログインしない）。
 
 ## 前提
 

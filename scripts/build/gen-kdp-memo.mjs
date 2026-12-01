@@ -117,7 +117,8 @@ ${CATEGORY}
 ~/Downloads/kindle-${id}.epub をアップロード
 ■ 表紙
 ~/Downloads/kindle-cover-${id}.jpg をアップロード（自作を選択）
-■ Kindle Previewer で確認（重要）
+■ 端末表示の確認（重要）
+管理画面で目次と章立てを確認し、原稿のアップロード後に KDP のオンラインプレビューア（電子ペーパー・タブレット・スマホ）で表示を確かめる
 ${d.previewNote}
 
 
