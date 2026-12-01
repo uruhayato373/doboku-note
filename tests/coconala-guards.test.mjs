@@ -144,6 +144,12 @@ test('一致していれば違反ゼロ', () => {
   assert.deepEqual(violations, []);
 });
 
+test('取引一覧の金額がおひねり込みでも、記録の販売額＋おひねりと合えば違反ゼロ', () => {
+  const snap = [{ ...SNAP[0], priceYen: 3500 }];
+  assert.deepEqual(reconcileOrders(snap, [{ talkroomId: '1', serviceId: 'sv-a', priceYen: 2500, tipYen: 1000, date: '2026-08-04' }]).violations, []);
+  assert.equal(reconcileOrders(snap, [{ talkroomId: '1', serviceId: 'sv-a', priceYen: 2500, date: '2026-08-04' }]).violations.length, 1);
+});
+
 test('talkroomId が無い記録は追跡不能として警告', () => {
   const { warnings } = reconcileOrders([], [{ serviceId: 'sv-a', date: '2026-08-04' }]);
   assert.match(warnings[0], /talkroomId がありません/);
