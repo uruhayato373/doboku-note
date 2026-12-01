@@ -163,7 +163,8 @@ for (const file of files) {
         errors.push(`${label}: ココナラURLではない`);
       } else {
         const hit = coconala.get(bare(post.target));
-        if (!hit) errors.push(`${label}: ココナラ出品がカタログに無い ${bare(post.target)}`);
+        // 出し直して URL が変わった出品（2026-11-30 の土木の診断）を投稿済みの予定が指すのは直せないので、過去日は警告にする
+        if (!hit) (post.date < TODAY ? retainedWarnings : errors).push(`${label}: ココナラ出品がカタログに無い ${bare(post.target)}${post.date < TODAY ? "（投稿済みのため修正不能）" : ""}`);
         else if (hit.status !== "listed") (post.date < TODAY ? retainedWarnings : errors).push(`${label}: ココナラ "${hit.id}" は status:${hit.status}（受付終了へ送客${post.date < TODAY ? "・投稿済みのため修正不能" : ""}）`);
       }
     }

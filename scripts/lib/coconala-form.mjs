@@ -125,6 +125,30 @@ async function fillVueServiceForm(page, fields) {
       else log.push(`subscribable: ${fields.subscribable}`);
     }
   }
+  // カテゴリに応じて増える必須のチェック欄（受講形式・用途・対応可能時間帯・レベル・2026-11-30 実機確認）。
+  // 出品文の checkboxGroups に { 見出し: [選ぶ項目] } で書く。見出しの近くのチェック欄を項目名で選び、ほかは外す。
+  if (fields.checkboxGroups) {
+    // 画面の作り（2026-11-30 実機確認）: fieldset > legend の見出し、ul > li の中の label に項目名と、チェック欄（input か role=checkbox）
+    for (const [head, labels] of Object.entries(fields.checkboxGroups)) {
+      const set = page.locator('fieldset').filter({ has: page.locator('legend', { hasText: head }) });
+      if (await set.count() !== 1) { warnings.push(`${head} の欄が見つからない（${await set.count()} 件）`); continue; }
+      const items = set.locator('li');
+      const chosen = [];
+      for (let i = 0; i < await items.count(); i++) {
+        const li = items.nth(i);
+        const text = (await li.innerText()).trim();
+        const box = li.locator('input[type="checkbox"], [role="checkbox"]').first();
+        if (await box.count() !== 1) continue;
+        const isOn = async () => (await box.getAttribute('aria-checked')) === 'true' || await box.isChecked().catch(() => false);
+        if (labels.includes(text) !== await isOn()) { await li.locator('label').first().click(); await sleep(200); }
+        if (await isOn()) chosen.push(text);
+      }
+      const missing = labels.filter((l) => !chosen.includes(l));
+      const extra = chosen.filter((l) => !labels.includes(l));
+      if (missing.length || extra.length) warnings.push(`${head} を合わせられない（足りない: ${missing.join('・') || 'なし'}／余計: ${extra.join('・') || 'なし'}）`);
+      else log.push(`${head}: ${chosen.join('・')}`);
+    }
+  }
   if (fields.deliveryDays !== undefined) await fill('input[type="text"][id$="-days"]', fields.deliveryDays, 'deliveryDays');
   if (fields.orderLimit !== undefined) await fill('input[type="text"][id$="-order-limit"]', fields.orderLimit, 'orderLimit');
   if (fields.faq?.length) {

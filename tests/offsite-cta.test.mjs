@@ -49,7 +49,7 @@ test('主任技士の択一・教科書のページは、本試験の当日ま�
     const top = resolveOffsiteCta('concrete-chief-engineer', Date.parse('2026-12-01T12:00:00+09:00'));
     process.stdout.write(JSON.stringify({ before: before.map((i) => i.trackLabel), after: after.length, top: top.length }));
   `));
-  assert.deepEqual(out.before, ['offsite-coconala-cce-essay-tensaku']);
+  assert.deepEqual(out.before, ['offsite-coconala-cce-monthly']);
   assert.equal(out.after, 0);
   assert.equal(out.top, 2, '資格トップの導線（添削と診断）は試験後も残る（until を付けていない）');
 });

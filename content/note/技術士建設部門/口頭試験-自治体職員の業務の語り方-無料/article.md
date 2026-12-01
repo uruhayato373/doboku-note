@@ -254,6 +254,6 @@ https://note.com/dobokunote/n/n7279ca0d926f
 
 https://note.com/dobokunote/n/n7279ca0d926f
 
-自分の業務内容の詳細と経歴から、聞かれそうな質問と回答の骨子を人の手で作ってほしい方には、ココナラで想定質問の作成を受けています（テキスト完結・週2件まで）。
+自分の業務内容の詳細と経歴から、口頭試験の想定問答を人に見てほしい方には、ココナラの月額の添削（想定問答と業務内容の詳細も対象・月2本まで）を受けています。
 
-https://coconala.com/services/4486050
+https://coconala.com/services/4544851

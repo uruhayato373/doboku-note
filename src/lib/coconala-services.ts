@@ -145,17 +145,16 @@ const SERVICES_RAW = {
   // 「発注者＝審査する側」と真下で矛盾していた。
   'coconala-shindan': {
     id: 'coconala-shindan',
-    status: 'paused',
-    serviceUrl: 'https://coconala.com/services/4317349',
+    status: 'listed',
+    serviceUrl: 'https://coconala.com/services/4545036',
     title: '土木経験記述を技術士の元発注者が診断します',
     shortTitle: '経験記述 合格診断',
-    description: '1級・2級土木施工管理技士 第2次検定の施工経験記述（問題1）の下書き1テーマ分を、元自治体土木（発注者側）の目で診断。合格可能性の A/B/C 判定＋優先して直したい箇所 ワースト3＋字数チェックを返却する。診断のみで書き換え文は提供しない（書き換え案は添削サービスの担当）。',
-    priceYen: 1500,
-    priceNote: '1テーマ診断',
+    description: '1級・2級土木施工管理技士 第2次検定の施工経験記述の下書き1本を、元自治体土木（発注者側）の目で診断する。A/B/C の判定・直す順番・設問ごとの指摘を返す。書き換え案は出さない。代筆はしない。合格を保証するものではない。',
+    priceYen: 2000,
+    priceNote: '経験記述1本の診断（書き換え案なし）・3日',
     examScope: ['civil-1', 'civil-2'],
     weeklyCapacity: 5,
-    pauseReason: 'retired',
-    listedAt: '2026-07-18',
+    listedAt: '2026-11-30',
   },
   // S2: 主力。実測（2026-07-16・coconala-research）: 添削の中央値 ¥6,500、実売の第2集団は
   //   ¥5,000〜7,000 に密集（あつぼ¥5,000×31件 / 梅村¥7,000×28件 / Jaques¥6,500×25件）。
@@ -800,7 +799,7 @@ const SERVICES_RAW = {
   },
   'coconala-pe-oral-qa': {
     id: 'coconala-pe-oral-qa',
-    status: 'listed',
+    status: 'paused',
     serviceUrl: 'https://coconala.com/services/4486050',
     title: '技術士口頭試験｜経歴をコンピテンシーで整理します',
     shortTitle: '技術士 口頭試験 想定質問作成',
@@ -817,6 +816,7 @@ const SERVICES_RAW = {
       priceYen: 4000,
       until: '2026-11-12',
     }],
+    pauseReason: 'retired',
   },
   // ---- コンクリート主任技士（2026-09-23・試験出品）----
   // 本試験 2026-11-29。ココナラの出品は1件・レビュー0で、空白か需要不在かを判別できない（09 §D7）。
@@ -887,7 +887,7 @@ const SERVICES_RAW = {
   // 導線は主任技士 小論文 note の冒頭と有料部分末尾（cta:coconala-custom と同型）。
   'coconala-cce-essay-tensaku': {
     id: 'coconala-cce-essay-tensaku',
-    status: 'listed',
+    status: 'paused',
     serviceUrl: 'https://coconala.com/services/4425046',
     title: 'コンクリート主任技士の小論文を添削します',
     shortTitle: 'コンクリート主任技士 小論文 添削（1課題・48時間）',
@@ -897,6 +897,7 @@ const SERVICES_RAW = {
     examScope: ['concrete-chief-engineer'],
     weeklyCapacity: 2,
     listedAt: '2026-09-29',
+    pauseReason: 'retired',
   },
   // ---- コンクリート主任技士 小論文診断（2026-11-02 新設・DN-0941）----
   // 評価が4件しかなく閲覧はあるのに注文が来ない。安い入口で評価を集める（運営者が 2026-11-02 に ¥2,000 の診断を選択）。
@@ -919,7 +920,7 @@ const SERVICES_RAW = {
   // ---- 技術士 3 部門の出品計画（2026-11-12・content/coconala/出品計画_技術士_2026-11.md）----
   'coconala-pe-gyomu-tensaku': {
     id: 'coconala-pe-gyomu-tensaku',
-    status: 'listed',
+    status: 'paused',
     title: '技術士の業務内容の詳細720字を添削します',
     shortTitle: '技術士 業務内容の詳細 添削',
     description: '技術士第二次試験の受験申込書「業務内容の詳細」（720字以内）を、元発注者の技術士がテキストで添削する。立場と役割・課題・技術的提案・成果と評価のつながりを見て、口頭試験で聞かれやすい箇所も指摘する。建設部門・上下水道部門・総合技術監理部門に対応。代筆と経験していない業務の創作はしない。合格を保証するものではない。',
@@ -929,6 +930,7 @@ const SERVICES_RAW = {
     weeklyCapacity: 3,
     listedAt: '2026-11-12',
     serviceUrl: 'https://coconala.com/services/4502273',
+    pauseReason: 'retired',
   },
   // ---- 技術士 3 部門の出品計画（2026-11-12・content/coconala/出品計画_技術士_2026-11.md）----
   'coconala-pe-construction-tensaku': {
@@ -948,11 +950,11 @@ const SERVICES_RAW = {
   'coconala-pe-sokan-tensaku': {
     id: 'coconala-pe-sokan-tensaku',
     status: 'listed',
-    title: '技術士 総監の記述式論文を添削します',
-    shortTitle: '技術士 総監 記述式添削',
-    description: '技術士第二次試験 総合技術監理部門の筆記試験（記述式）の答案1問分を、総監の技術士がテキストで添削する。題意とのずれ・管理の視点・施策の具体性・管理間のトレードオフを見て、総評と直す順番を返す。作成代行はしない。合格を保証するものではない。',
+    title: '技術士 総監の記述式論文を診断します',
+    shortTitle: '技術士 総監 記述式の診断',
+    description: '技術士第二次試験 総合技術監理部門の記述式の答案1問分を、総監の技術士が診断する。A/B/C の判定・直す順番・設問ごとの指摘を返す。書き換え案は出さない。代筆はしない。合格を保証するものではない。',
     priceYen: 3500,
-    priceNote: '記述式1問・3日',
+    priceNote: '記述式1問の診断（書き換え案なし）・3日',
     examScope: ['pe-comprehensive-management'],
     weeklyCapacity: 2,
     listedAt: '2026-11-12',
@@ -962,11 +964,11 @@ const SERVICES_RAW = {
   'coconala-pe-water-tensaku': {
     id: 'coconala-pe-water-tensaku',
     status: 'listed',
-    title: '技術士 上下水道部門の論文を添削します',
-    shortTitle: '技術士 上下水道部門 論文添削',
-    description: '技術士第二次試験 上下水道部門（上水道及び工業用水道・下水道）の筆記試験の答案1問分を、上下水道部門の技術士がテキストで添削する。題意とのずれ・課題の立て方・解決策の具体性・リスクと対策を見て、総評と直す順番を返す。作成代行はしない。合格を保証するものではない。',
-    priceYen: 4000,
-    priceNote: '1問・3日',
+    title: '技術士 上下水道部門の論文を診断します',
+    shortTitle: '技術士 上下水道部門 論文の診断',
+    description: '技術士第二次試験 上下水道部門の答案1問分を、上下水道部門の技術士が診断する。A/B/C の判定・直す順番・設問ごとの指摘を返す。書き換え案は出さない。代筆はしない。合格を保証するものではない。',
+    priceYen: 3000,
+    priceNote: '1問の診断（書き換え案なし）・3日',
     examScope: ['pe-water-supply'],
     weeklyCapacity: 2,
     listedAt: '2026-11-12',
@@ -975,7 +977,7 @@ const SERVICES_RAW = {
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-pe-construction-monthly': {
     id: 'coconala-pe-construction-monthly',
-    status: 'draft',
+    status: 'listed',
     title: '技術士 建設部門の論文を月額で添削します',
     shortTitle: '技術士 建設部門 月額の添削（月2本）',
     description: '技術士第二次試験 建設部門の答案（必須I・選択II・III、業務内容の詳細、口頭の想定問答）を、元発注者の技術士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認する。定員10名。代筆はしない。合格を保証するものではない。',
@@ -983,12 +985,13 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）と質問への回答・定員10名',
     examScope: ['pe-construction'],
     weeklyCapacity: 10,
-    serviceUrl: '',
+    listedAt: '2026-11-30',
+    serviceUrl: 'https://coconala.com/services/4544851',
   },
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-pe-water-monthly': {
     id: 'coconala-pe-water-monthly',
-    status: 'draft',
+    status: 'listed',
     title: '技術士 上下水道部門の論文を月額で添削します',
     shortTitle: '技術士 上下水道部門 月額の添削（月2本）',
     description: '技術士第二次試験 上下水道部門の答案（必須I・選択II・III、業務内容の詳細、口頭の想定問答）を、元発注者の技術士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認する。定員10名。代筆はしない。合格を保証するものではない。',
@@ -996,12 +999,13 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）と質問への回答・定員10名',
     examScope: ['pe-water-supply'],
     weeklyCapacity: 10,
-    serviceUrl: '',
+    listedAt: '2026-11-30',
+    serviceUrl: 'https://coconala.com/services/4544868',
   },
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-pe-sokan-monthly': {
     id: 'coconala-pe-sokan-monthly',
-    status: 'draft',
+    status: 'listed',
     title: '技術士 総監の記述式を月額で添削します',
     shortTitle: '技術士 総監 月額の添削（月2本・択一の相談つき）',
     description: '技術士第二次試験 総合技術監理部門の記述式の答案（業務内容の詳細、口頭の想定問答を含む）を、元発注者の技術士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認し、択一の質問に月10問まで答える。定員10名。代筆はしない。合格を保証するものではない。',
@@ -1009,12 +1013,13 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）・択一の質問 月10問・定員10名',
     examScope: ['pe-comprehensive-management'],
     weeklyCapacity: 10,
-    serviceUrl: '',
+    listedAt: '2026-11-30',
+    serviceUrl: 'https://coconala.com/services/4544874',
   },
   // 2026-11-30 運営者の判断で新設（月額の添削・ココナラの定期購入・定員10）。入口は診断、続ける人は月額、の2段（docs/strategy/22 のココナラの節を更新する）
   'coconala-cce-monthly': {
     id: 'coconala-cce-monthly',
-    status: 'draft',
+    status: 'listed',
     title: 'コンクリート主任技士の小論文を月額で添削します',
     shortTitle: '主任技士 小論文 月額の添削（月2本・択一の相談つき）',
     description: 'コンクリート主任技士試験の小論文を、元発注者の主任技士が月2本まで添削する月額のサービス（ココナラの定期購入）。1本ごとに書き直しを確認し、四肢択一の質問に月10問まで答える。定員10名。代筆はしない。合格を保証するものではない。',
@@ -1022,7 +1027,8 @@ const SERVICES_RAW = {
     priceNote: '月額（定期購入）・月2本の添削（書き直し確認つき）・択一の質問 月10問・定員10名',
     examScope: ['concrete-chief-engineer'],
     weeklyCapacity: 10,
-    serviceUrl: '',
+    listedAt: '2026-11-30',
+    serviceUrl: 'https://coconala.com/services/4544880',
   },
   // </generated:products coconala>
 } as const satisfies Record<string, Omit<CoconalaService, 'price'>>;

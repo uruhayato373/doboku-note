@@ -49,7 +49,7 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `notePriceBasis` / `notePriceExempt` | PDF 商品の価格ルール（note より安く売らない）の基準／対象外の理由（§2.6・§6 検査10） |
 | `title` | ココナラのサービスタイトル（**25字未満・末尾「ます」必須**＝ココナラ側バリデーション。出品自動化が使う） |
 
-現行サービス（価格・状態の実値は商品の正本 `config/products.json` が真実源。ここでは id と役割のみ。売り方は 2026-11-30 から「入口＝診断・単発の添削、継続＝月額の添削」の 2 段で、判断は docs/strategy/04_収益化戦略.md。下の表に残る休止中の行の価格は、休止した時点の記録）:
+現行サービス（価格・状態の実値は商品の正本 `config/products.json` が真実源。ここでは id と役割のみ。売り方は 2026-11-30 から「入口＝診断、継続＝月額の添削」の 2 段で、判断は docs/strategy/04_収益化戦略.md。下の表に残る休止中の行の価格は、休止した時点の記録）:
 
 > 2026-10-04: 1級の第二次検定（10/4）が終わったため、1級の S 系・PDF はすべて受付休止（`absence`・`resumeOn: 2027-07-01` は目安）。本文に 10/4 向けの期日が残るので、来季の文面へ直してから再開する（DN-0310）。経験記述ブログ 12 本の送客先は 2級の全3テーマ版へ替えた。
 
@@ -91,7 +91,7 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `coconala-pe-sokan-tensaku` | 技術士 総監 記述式の添削（1問・3日・質問1往復込み）。2026-11-26 初受注（R8 再現論文）。購入直後の文・納品 PDF の構成（総評→直す順番→枚ごとの判定→引用つき赤入れ→組み直しの例→その年の条件→来年度に向けて）・送信前の自己点検 → `content/coconala/products/coconala-pe-sokan-tensaku/運用テンプレ.md` |
 | `coconala-pe-construction-tensaku` | 技術士 建設部門の論文添削（必須I・選択II・IIIのうち1問・3日・質問1往復込み）。2026-11-26 初受注（R8 必須I-1 再現論文）。必須Iで指摘になりやすい型と(3)の問い方の型 → `content/coconala/products/coconala-pe-construction-tensaku/運用テンプレ.md` |
 | `coconala-pe-water-tensaku` / `coconala-pe-gyomu-tensaku` | 技術士 上下水道部門の論文添削（1 問・3 日）／業務内容の詳細 720 字の添削（3 日）。2026-11-12 出品 |
-| `coconala-pe-construction-monthly` / `coconala-pe-water-monthly` / `coconala-pe-sokan-monthly` / `coconala-cce-monthly` | **月額の添削（定期購入・月 2 本・定員 10 名）**。総監と主任技士は択一の質問 月 10 問つき。2026-11-30 に正本へ入れた。**draft（未出品）**。出品は運営者の判断（単発の添削・診断を入口として残し、併売する） |
+| `coconala-pe-construction-monthly` / `coconala-pe-water-monthly` / `coconala-pe-sokan-monthly` / `coconala-cce-monthly` | **月額の添削（定期購入・月 2 本・定員 10 名）**。総監と主任技士は択一の質問 月 10 問つき。2026-11-30 に公開した。入口は診断（総監・上下水道は単発の添削を診断へ作り替え、建設部門は進行中の取引の納品後に作り替える） |
 
 **サイト内動線（記事内 CTA）**: `/links` ハブに加え、二次系の高適合記事の末尾にサービスを文脈 CTA として出す。配線 SoT は `src/lib/offsite-cta.ts`（slug→listed サービス・note の magazine-placement.ts と直交）、描画は `OffsiteCta` コンポーネント。listed のみ発火・外部 URL に UTM 非付与・クリックは `data-cta="coconala"`（AnalyticsProvider）・1ページ最大3枚・1級/2級は slug prefix で PDF を出し分け。対応表:
 
@@ -561,6 +561,9 @@ note-publish 流儀の決定的 Playwright。ログイン済みプロファイ�
 > アーカイブは「一覧に居ない＝既にアーカイブ済み」を skip 扱いにして冪等（初回実装で ng 誤検知した）。
 > 実行: `npm run coconala-pause -- --archive --all-retired --commit`
 > 初回適用＝2026-08-05（統廃合した C1/C4/C5/C6/C7 の 5 件・公開ページで「受付終了」を実測確認）。
+
+> [!warning] アーカイブ中の出品は編集できても反映されない（2026-11-30 実測）
+> アーカイブした出品（4317349）の編集画面は開けて「更新する」も成功するが、読み直すと元のままになる（本文・価格は反映された一方、よくある質問の変更・削除は戻った）。`coconala-edit` は保存後の読み直しで食い違いを出す。アーカイブ中の出品を作り直すときは新規に出品する（受付の再開も出品一覧に無いのでできない）。公開中の出品では、よくある質問の変更は反映される（4418735 で確認）。
 
 > [!important] `paused` は多義なので `pauseReason` で必ず区別する（2026-08-05 制定）
 > 同じ `status:'paused'` に**2つの理由**が同居する:

@@ -114,15 +114,15 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
   },
   {
     test: /^concrete-chief-engineer-guide-trends$/,
-    coconala: ['coconala-cce-essay-tensaku'],
+    coconala: ['coconala-cce-monthly'],
     coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '傾向を確認したら、小論文を人の目で確かめたい方へ。'),
   },
   {
-    // コンクリート主任技士: 資格トップと小論文ガイド。小論文の添削（骨子からの指導はオプション）。
+    // コンクリート主任技士: 資格トップと小論文ガイド。月額の添削（書き直しの確認つき）。
     // 2026-11-16: 診断（1本・A/B/C 判定のみ・¥2,000）を添削の隣に足す。/links にしか出ていなかった（DN-1222）
     test: /^concrete-chief-engineer(-guide-(essay|overview))?$/,
-    coconala: ['coconala-cce-essay-tensaku', 'coconala-cce-essay-shindan'],
-    coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文を人の目で確かめたい方・骨子から一緒に組み立てたい方へ。'),
+    coconala: ['coconala-cce-monthly', 'coconala-cce-essay-shindan'],
+    coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文を毎月、書き直しまで人の目で確かめたい方へ。'),
     coconalaCatchById: {
       'coconala-cce-essay-shindan': withTensakuDeadline('concrete-chief-engineer', 'exam', '書いた小論文1本の出来と、減点の大きい箇所だけを知りたい方へ。'),
     },
@@ -132,8 +132,8 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
     // note の口頭試験対策は magazine-placement が出す。こちらは本人の経歴から想定質問を作るテキスト完結のサービス。
     // 口頭試験の日付は exam-calendar に無いので until は付けない（出品を休止すれば listed から外れて消える）。
     test: /^pe-construction-koutou-shiken$/,
-    coconala: ['coconala-pe-oral-qa'],
-    coconalaCatch: '自分の業務経歴をコンピテンシーの言葉で説明できる形に、人の手で整理したい方へ。',
+    coconala: ['coconala-pe-construction-monthly'],
+    coconalaCatch: '口頭試験の想定問答も、月額の添削で見ます。',
   },
   {
     // 技術士 建設部門の論文の入口（必須Iの解答例・論文の書き方・選択科目の書き分け・論点キーワード）: 自分の答案を直してほしい読者（2026-11-12 出品）。
@@ -151,21 +151,21 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
     // 技術士 総監・上下水道の口頭試験: 筆記合格発表から 1 月末まで、資格トップと総監の令和の記述式の過去問に出す。
     // note の口頭試験の教材と同じ期間（config/site-cta-surfaces.json の after-event）だけ出す。
     test: /^pe-comprehensive-management(-r0[1-9]-secondary)?$/,
-    coconala: ['coconala-pe-oral-qa'],
-    coconalaCatch: '筆記に合格したら、業務経歴から想定質問と回答の骨子を人の手で整理したい方へ。',
+    coconala: ['coconala-pe-sokan-monthly'],
+    coconalaCatch: '口頭試験の想定問答も、月額の添削で見ます。',
     active: (now) => activeSeason('pe-comprehensive-management', now, 'after-event') !== null,
   },
   {
     test: /^pe-water-supply$/,
-    coconala: ['coconala-pe-oral-qa'],
-    coconalaCatch: '筆記に合格したら、業務経歴から想定質問と回答の骨子を人の手で整理したい方へ。',
+    coconala: ['coconala-pe-water-monthly'],
+    coconalaCatch: '口頭試験の想定問答も、月額の添削で見ます。',
     active: (now) => activeSeason('pe-water-supply', now, 'after-event') !== null,
   },
   {
-    // 技術士 総監の出願（業務経歴票）。業務内容の詳細の添削は建設・上下水道・総監に対応。
+    // 技術士 総監の出願（業務経歴票）。業務内容の詳細は総監の月額の添削の対象（2026-11-30・単独の添削は休止）。
     test: /^pe-comprehensive-management-exam-application-guide$/,
-    coconala: ['coconala-pe-gyomu-tensaku'],
-    coconalaCatch: '業務内容の詳細720字を、課題と成果のつながりまで添削します。',
+    coconala: ['coconala-pe-sokan-monthly'],
+    coconalaCatch: '業務内容の詳細も、月額の添削で課題と成果のつながりまで見ます。',
   },
   {
     // 技術士 上下水道部門の必須科目・選択科目のガイド。
@@ -177,7 +177,7 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
     // コンクリート主任技士: 択一の過去問・教科書（流入は資格トップに次いで多い）。択一と小論文は同じ日に受けるので、
     // 本試験の当日までだけ小論文の添削へ送る（2026-11-02 運営者承認・docs/strategy/22 §5 の打ち手 1）。
     test: /^concrete-chief-engineer-(primary|textbook)-/,
-    coconala: ['coconala-cce-essay-tensaku'],
+    coconala: ['coconala-cce-monthly'],
     coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文も同じ日の本試験です。択一の仕上げと並行して、小論文を人の目で確かめたい方へ。'),
     until: { examId: 'concrete-chief-engineer', eventId: 'exam' },
   },
