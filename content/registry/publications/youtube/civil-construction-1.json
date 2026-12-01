@@ -531,7 +531,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryakushiki-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-ryakushiki-2",
       "relatedTo": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
       "idException": "imported-before-cutover",
@@ -557,7 +557,8 @@
       },
       "times": {
         "rendered": "2026-11-30T13:02:55.867Z",
-        "uploaded": "2026-12-01T12:55:04.766Z"
+        "uploaded": "2026-12-01T12:55:04.766Z",
+        "scheduled": "2026-12-01T13:01:25.888Z"
       },
       "delivery": {
         "inputSha256": "5c530c8bc3f741fcf8d2472cabf88628c66fb3fd6c2c58025624805dd57fc083",
@@ -574,7 +575,10 @@
           "https://i9.ytimg.com/vi/4E5X_KI15mM/maxresdefault.jpg?sqp=CKSHu9gG&rs=AOn4CLC2ze1dgUs1Fw8ISccSXFjCtNOZmA",
           "https://i9.ytimg.com/vi/4E5X_KI15mM/sardefault.jpg?sqp=CKSHu9gG&rs=AOn4CLDCKIMlsF5y-LnV2q8j_LbiseFE1g"
         ],
-        "thumbnailAcceptedAt": "2026-12-01T12:55:08.339Z"
+        "thumbnailAcceptedAt": "2026-12-01T12:55:08.339Z",
+        "scheduleRequestedAt": "2026-12-01T13:01:21.976Z",
+        "scheduleAt": "2026-12-04T22:30:00Z",
+        "scheduledVerifiedAt": "2026-12-01T13:01:25.888Z"
       },
       "platform": {
         "id": "4E5X_KI15mM",
