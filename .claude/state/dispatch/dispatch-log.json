@@ -11272,6 +11272,19 @@
       "commit": "742dd51652af",
       "verification": null,
       "note": "#1819 で修正（tests/playwright-auth-google-noaccess.test.mjs・権限なしは expired）"
+    },
+    {
+      "id": "DN-1346",
+      "at": "2026-12-02",
+      "task": "総監口頭試験 完全準備システムに追加の深掘り 4 問を足して note に反映する",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "9ef0498f366f",
+      "verification": null,
+      "note": "4 問を原稿・配布 PDF に足し、2026-12-02 に note へ反映（PDF 貼り直し・有料境界は維持・API 検証 OK）"
     }
   ]
 }
