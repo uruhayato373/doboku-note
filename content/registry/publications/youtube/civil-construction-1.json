@@ -525,7 +525,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryakushiki-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-ryakushiki-2",
       "relatedTo": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
       "idException": "imported-before-cutover",
@@ -550,13 +550,38 @@
         "contentSha256": "e6a7e5dcff8d460beb9a8ba05bde76580b135e5df3bb90d25f5fc5b47422c15a"
       },
       "times": {
-        "rendered": "2026-11-30T13:02:55.867Z"
+        "rendered": "2026-11-30T13:02:55.867Z",
+        "uploaded": "2026-12-01T12:55:04.766Z"
       },
       "delivery": {
         "inputSha256": "5c530c8bc3f741fcf8d2472cabf88628c66fb3fd6c2c58025624805dd57fc083",
         "marker": "dn-single-3034e95525704181d1e1d49b898e1b91505b5136",
         "uploadRequestedAt": "2026-11-30T13:04:48.639Z",
-        "videoId": "4E5X_KI15mM"
+        "videoId": "4E5X_KI15mM",
+        "processedAt": "2026-12-01T12:55:03.923Z",
+        "thumbnailRequestedAt": "2026-12-01T12:55:04.798Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/4E5X_KI15mM/default.jpg?sqp=CKSHu9gG&rs=AOn4CLCc83kEl-gTfVrJzQzlWWV2LvSjMQ",
+          "https://i9.ytimg.com/vi/4E5X_KI15mM/mqdefault.jpg?sqp=CKSHu9gG&rs=AOn4CLD0Cly8X2fh5pkvqBOO_g8RcKSG0g",
+          "https://i9.ytimg.com/vi/4E5X_KI15mM/hqdefault.jpg?sqp=CKSHu9gG&rs=AOn4CLCwjSmFUlqlRzkU6TPIWyvxjkxn-w",
+          "https://i9.ytimg.com/vi/4E5X_KI15mM/sddefault.jpg?sqp=CKSHu9gG&rs=AOn4CLBPcNwOmkEmLyp7Adyxcgb_RxJR1g",
+          "https://i9.ytimg.com/vi/4E5X_KI15mM/maxresdefault.jpg?sqp=CKSHu9gG&rs=AOn4CLC2ze1dgUs1Fw8ISccSXFjCtNOZmA",
+          "https://i9.ytimg.com/vi/4E5X_KI15mM/sardefault.jpg?sqp=CKSHu9gG&rs=AOn4CLDCKIMlsF5y-LnV2q8j_LbiseFE1g"
+        ],
+        "thumbnailAcceptedAt": "2026-12-01T12:55:08.339Z"
+      },
+      "platform": {
+        "id": "4E5X_KI15mM",
+        "url": "https://www.youtube.com/watch?v=4E5X_KI15mM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-ryakushiki-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-01T12:55:08.339Z"
       }
     },
     {
