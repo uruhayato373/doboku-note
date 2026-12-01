@@ -22,7 +22,7 @@ Kindle 出版戦略（[strategy.md](../../../content/kindle/strategy.md) = 真�
 
 | 引数 | 必須 | 説明 |
 |---|---|---|
-| `書籍ID` | ✓ | 台帳（`config/products.json` の Kindle の catalog）にある書籍 id。巻の構成は [strategy.md](../../../content/kindle/strategy.md) §2（年度ごとの巻は `<元の id>-r03` の形。合本は廃止） |
+| `書籍ID` | ✓ | 台帳（`config/products.json` の Kindle の catalog）にある書籍 id。巻の構成は [strategy.md](../../../content/kindle/strategy.md) §2（分けた巻は `<元の id>-r0305` の形。分冊と重なる合本は廃止） |
 | `--skip-qa` | | kindle-book-qa 監査を省略（機械検証のみ。再ビルド時の途中確認用） |
 
 ## 書籍ID → ビルド定義の解決表
