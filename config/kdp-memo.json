@@ -47,6 +47,15 @@
         ],
         "leaf": "コンクリート診断士・コンクリート技士",
         "verified": true
+      },
+      "surveyor": {
+        "dropdowns": [
+          "Kindle本",
+          "資格・検定・就職",
+          "建築・土木"
+        ],
+        "leaf": "測量士",
+        "verified": false
       }
     },
     "categoryAssign": {
@@ -65,6 +74,9 @@
       ],
       "concrete": [
         "g-"
+      ],
+      "surveyor": [
+        "s-"
       ]
     }
   },
