@@ -4,9 +4,10 @@ import { applyKindleSchedule, buildKindleSchedule, publishQueue, slotWeekStart, 
 
 const volume = (id, status = 'ready', date = '2026-11-30') => ({ id, status, plans: [{ action: 'publish', date }] })
 const books = () => [
-  volume('b-r06'), volume('c-05-r07'), volume('c-04-r03'), volume('c-04-r06'), volume('e-02-h26', 'draft'),
+  volume('b-r0204'), volume('c-05-r0305'), volume('c-04-r0305', 'draft'), volume('i-11'), volume('i-03'),
   volume('c-04-r07', 'in_review'), volume('d-r04', 'in_review'),
-  { id: 'c-04', status: 'live', supersededBy: ['c-04-r03', 'c-04-r06', 'c-04-r07'], plans: [{ action: 'replace-manuscript', date: '2027-03-01' }] },
+  { id: 'c-04', status: 'live', supersededBy: ['c-04-r0305'], plans: [{ action: 'replace-manuscript', date: '2027-03-01' }] },
+  { id: 'held', status: 'ready', plans: [] },
 ]
 
 test('枠の週は日曜始まり', () => {
@@ -14,19 +15,19 @@ test('枠の週は日曜始まり', () => {
   assert.equal(slotWeekStart('2026-12-06'), '2026-12-06')
 })
 
-test('出す順は建設部門二次（科目ごとに新しい年度から）が先、制作中は最後', () => {
-  assert.deepEqual(publishQueue(books()).map((b) => b.id), ['c-04-r06', 'c-04-r03', 'c-05-r07', 'b-r06', 'e-02-h26'])
+test('出す順は系列の順（制作中の巻も系列の位置）。予定の無い巻は入れない', () => {
+  assert.deepEqual(publishQueue(books()).map((b) => b.id), ['i-03', 'c-04-r0305', 'c-05-r0305', 'b-r0204', 'i-11'])
 })
 
 test('年号をまたぐ系列も新しい年度から（令和が平成より先）', () => {
-  assert.deepEqual(publishQueue([volume('b-h29'), volume('b-r01'), volume('b-r06')]).map((b) => b.id), ['b-r06', 'b-r01', 'b-h29'])
+  assert.deepEqual(publishQueue([volume('b-h2628'), volume('b-h29r01'), volume('b-r0204')]).map((b) => b.id), ['b-r0204', 'b-h29r01', 'b-h2628'])
 })
 
 test('今週の枠を使い切っていれば翌週の月曜から週 2 冊ずつ。今の本の差し替えは置き換える巻が出た翌週', () => {
   const rows = books()
   const schedule = buildKindleSchedule(rows, '2026-12-01')
   assert.deepEqual([...schedule.publish], [
-    ['c-04-r06', '2026-12-07'], ['c-04-r03', '2026-12-07'], ['c-05-r07', '2026-12-14'], ['b-r06', '2026-12-14'], ['e-02-h26', '2026-12-21'],
+    ['i-03', '2026-12-07'], ['c-04-r0305', '2026-12-07'], ['c-05-r0305', '2026-12-14'], ['b-r0204', '2026-12-14'], ['i-11', '2026-12-21'],
   ])
   assert.deepEqual([...schedule.followUps], [['c-04', '2026-12-14']])
   applyKindleSchedule(rows, schedule)
@@ -34,8 +35,8 @@ test('今週の枠を使い切っていれば翌週の月曜から週 2 冊ず�
 })
 
 test('今週の枠が残っていれば今日の予定にする', () => {
-  const schedule = buildKindleSchedule([volume('c-04-r06')], '2026-12-09')
-  assert.equal(schedule.publish.get('c-04-r06'), '2026-12-09')
+  const schedule = buildKindleSchedule([volume('c-04-r0305')], '2026-12-09')
+  assert.equal(schedule.publish.get('c-04-r0305'), '2026-12-09')
 })
 
 test('週の枠を超える予定を出す', () => {

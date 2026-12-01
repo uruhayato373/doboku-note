@@ -13,45 +13,45 @@ export const KDP_WEEKLY_NEW_TITLES = 2
 const C_SUBJECT_ORDER = ['c-04', 'c-05', 'c-06', 'c-02', 'c-11', 'c-01', 'c-03', 'c-07', 'c-09', 'c-10', 'c-08']
 
 /**
- * 系列の順と公開の期限。先頭から枠を使う。
- * 1: 建設部門二次（売上の約 8 割・科目ごとに出し切ると今の本を R08 へ差し替えられる）
- * 2: 土木二次の想定工事など（KDP にまだ無い中身）
- * 3: 技術士一次 → 4: 土木一次の年度の巻 → 5: 総監択一（今の合本が中身を持っているので後でよい）
+ * 系列の順と公開の期限。先頭から枠を使う（新しい巻は 3 年ごと・strategy.md §2）。
+ * 1: 土木二次の今出せる 2 冊（3 年の巻を作る間の枠を使う） → 2: 建設部門二次（売上の約 8 割。出た科目から今の本を R06〜R08 へ差し替える）
+ * → 3: 土木一次 → 4: 総監択一 → 5: 土木二次の残り
  */
 export const KINDLE_QUEUE_GROUPS = [
+  { key: 'civil-second-first', label: '土木 第2次検定（先行）', match: /^i-0[34]$/, deadline: '2027-08-31' },
   // qualification-ssot: allow 公開順の系列の表示名（資格と区分と科目群をまとめた呼び名で、資格名の写しではない）
-  { key: 'pe-construction', label: '技術士 建設部門二次', match: /^c-\d\d-r\d\d$/, deadline: '2027-05-31' },
+  { key: 'pe-construction', label: '技術士 建設部門二次', match: /^c-\d\d-r\d{4}$/, deadline: '2027-05-31' },
+  { key: 'civil-first', label: '土木 第1次検定', match: /^e-\d\d-r\d{4}$/, deadline: '2027-05-31' },
+  { key: 'cem', label: '総監 択一', match: /^b-[rh]\d/, deadline: '2027-05-31' },
   { key: 'civil-second', label: '土木 第2次検定', match: /^[ij]-/, deadline: '2027-08-31' },
-  { key: 'pe-first', label: '技術士 第一次', match: /^d-r\d\d$/, deadline: '2027-09-30' },
-  { key: 'civil-first', label: '土木 第1次検定', match: /^e-\d\d-[rh]\d\d$/, deadline: '2027-05-31' },
-  { key: 'cem', label: '総監 択一', match: /^b-[rh]\d\d$/, deadline: '2027-05-31' },
 ]
 
 const addDays = (date, n) => new Date(Date.parse(`${date}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10)
 /** その日を含む枠の週の始まり（日曜） */
 export const slotWeekStart = (date) => addDays(date, -new Date(`${date}T00:00:00Z`).getUTCDay())
 
-const seriesOf = (id) => id.replace(/-[rh]\d\d$/, '')
-const eraYear = (id) => {
-  const m = /-([rh])(\d\d)$/.exec(id)
+// 年度の部分（-r0305・-h29r01 など）を除いた元の本の id と、その巻の最初の年度（令和は平成より新しい）
+const seriesOf = (id) => id.replace(/-[rh]\d[\drh]*$/, '')
+const startYear = (id) => {
+  const m = /-([rh])(\d\d)/.exec(id)
   return m ? (m[1] === 'r' ? 100 : 0) + Number(m[2]) : 0
 }
 
 /** まだ作っていない新しい巻（出品できる・制作中で、公開の予定が済んでいない） */
 const isQueued = (b) => (b.status === 'ready' || b.status === 'draft') && plansOf(b).some((p) => p.action === 'publish' && !p.done)
 
-/** 出す順（純粋）。制作中（draft）はどの系列でも最後に回す */
+/** 出す順（純粋）。予定のある未提出の巻だけが対象（予定を外した巻は保留） */
 export function publishQueue(books) {
   const rank = (b) => {
     const group = KINDLE_QUEUE_GROUPS.findIndex((g) => g.match.test(b.id))
     const subject = C_SUBJECT_ORDER.indexOf(b.id.slice(0, 4))
-    return [b.status === 'draft' ? 1 : 0, group < 0 ? KINDLE_QUEUE_GROUPS.length : group, group === 0 ? subject : 0]
+    return [group < 0 ? KINDLE_QUEUE_GROUPS.length : group, subject]
   }
   return (books ?? []).filter(isQueued).sort((a, b) => {
     const [ra, rb] = [rank(a), rank(b)]
     for (let i = 0; i < ra.length; i++) if (ra[i] !== rb[i]) return ra[i] - rb[i]
-    // 同じ元の本（年度の部分を除いた id）の中は新しい年度から。年度の無い id（土木二次）は id の順
-    return seriesOf(a.id).localeCompare(seriesOf(b.id)) || eraYear(b.id) - eraYear(a.id) || a.id.localeCompare(b.id, 'en', { numeric: true })
+    // 同じ元の本の中は新しい年度から。年度の無い id（土木二次）は id の順
+    return seriesOf(a.id).localeCompare(seriesOf(b.id)) || startYear(b.id) - startYear(a.id) || a.id.localeCompare(b.id, 'en', { numeric: true })
   })
 }
 
@@ -121,7 +121,7 @@ export function weeklyLimitErrors(books) {
 export function queueOutlook(books) {
   const queued = publishQueue(books)
   return KINDLE_QUEUE_GROUPS.map((g) => {
-    const dates = queued.filter((b) => g.match.test(b.id)).map((b) => plansOf(b).find((p) => p.action === 'publish' && !p.done)?.date).filter(Boolean).sort()
+    const dates = queued.filter((b) => KINDLE_QUEUE_GROUPS.find((x) => x.match.test(b.id)) === g).map((b) => plansOf(b).find((p) => p.action === 'publish' && !p.done)?.date).filter(Boolean).sort()
     return { label: g.label, count: dates.length, last: dates.at(-1) ?? null, deadline: g.deadline, late: dates.filter((d) => d > g.deadline).length }
   }).filter((r) => r.count > 0)
 }
