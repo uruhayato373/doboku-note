@@ -752,7 +752,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kouzou-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.json#shorts/point-kouzou-1",
       "relatedTo": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -778,7 +778,8 @@
       },
       "times": {
         "rendered": "2026-11-30T12:55:37.302Z",
-        "uploaded": "2026-12-01T12:51:11.187Z"
+        "uploaded": "2026-12-01T12:51:11.187Z",
+        "scheduled": "2026-12-01T13:02:50.423Z"
       },
       "delivery": {
         "inputSha256": "fdf90d28b01bc539ae5818a699db5de3ca8ed4eee148ebead9b92b785a9a1caf",
@@ -795,7 +796,10 @@
           "https://i9.ytimg.com/vi/L10h3BPwm7g/maxresdefault.jpg?sqp=CPiEu9gG&rs=AOn4CLDKuV-7gdiaDs6I4QJNBKdnY0uDtA",
           "https://i9.ytimg.com/vi/L10h3BPwm7g/sardefault.jpg?sqp=CPiEu9gG&rs=AOn4CLDg5CA5i1RTVaPYmvXLugC9XxcWZQ"
         ],
-        "thumbnailAcceptedAt": "2026-12-01T12:51:14.667Z"
+        "thumbnailAcceptedAt": "2026-12-01T12:51:14.667Z",
+        "scheduleRequestedAt": "2026-12-01T13:02:46.989Z",
+        "scheduleAt": "2026-12-03T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-01T13:02:50.423Z"
       },
       "platform": {
         "id": "L10h3BPwm7g",
