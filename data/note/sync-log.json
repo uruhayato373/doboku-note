@@ -1,6 +1,37 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-01T03:29:24.370Z",
+      "finishedAt": "2026-12-01T03:30:29.912Z",
+      "plan": {
+        "synced": 0,
+        "ready": 1,
+        "blocked": 0,
+        "blockers": {},
+        "only": "content/note/技術士建設部門/業務経歴票の書き方/article.md"
+      },
+      "articles": {
+        "selected": 1,
+        "attempted": 1,
+        "updated": [
+          {
+            "path": "content/note/技術士建設部門/業務経歴票の書き方/article.md",
+            "parts": [
+              "body"
+            ]
+          }
+        ],
+        "failed": [],
+        "deferred": []
+      },
+      "magazines": {
+        "attempted": 0,
+        "updated": [],
+        "failed": []
+      },
+      "problems": []
+    },
+    {
       "startedAt": "2026-12-01T03:27:56.025Z",
       "finishedAt": "2026-12-01T03:29:04.158Z",
       "plan": {
@@ -6855,37 +6886,6 @@
       "problems": [
         "Drive から配布 PDF を読めない（再起動しても 3 件続けて失敗）。PDF の要る記事は翌週へ回した（[note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う））"
       ]
-    },
-    {
-      "startedAt": "2026-11-10T00:09:43.219Z",
-      "finishedAt": "2026-11-10T00:11:18.860Z",
-      "plan": {
-        "synced": 0,
-        "ready": 21,
-        "blocked": 0,
-        "blockers": {},
-        "only": "content/note/技術士建設部門/magazines/BK-11"
-      },
-      "articles": {
-        "selected": 1,
-        "attempted": 1,
-        "updated": [
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-11_トンネル/R03/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          }
-        ],
-        "failed": [],
-        "deferred": []
-      },
-      "magazines": {
-        "attempted": 0,
-        "updated": [],
-        "failed": []
-      },
-      "problems": []
     }
   ]
 }
