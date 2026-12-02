@@ -39,12 +39,14 @@ test('/links は最初の資格リンクがスマホの 1 画面目に収まる'
   ).toBeLessThanOrEqual(viewportHeight);
 });
 
-test('/links のコンクリート資格は有料教材へ直接進め、全教材一覧も残す', async ({ page }) => {
+// コンクリート 3 資格は季節外はもくじを先頭にし、試験前だけ直前パックを先頭に出す（config/site-cta-surfaces.json・DN-1223）。
+// 先頭の行は日付で変わるので、note へ直接進めることと、もくじが常にあることだけを見る
+test('/links のコンクリート資格は note の教材へ進め、全教材の目次も残す', async ({ page }) => {
   await page.goto('/links');
   for (const id of ['concrete-engineer', 'concrete-chief-engineer']) {
     const href = await page.locator(`#exam-${id} a[data-cta="note"]`).first().getAttribute('href');
     expect(href).not.toBeNull();
-    expect(new URL(href!).pathname).toMatch(/^\/dobokunote\/m\//);
+    expect(new URL(href!).pathname).toMatch(/^\/dobokunote\/[mn]\//);
     // 全教材の一覧（コンクリート資格もくじ）も同じカードに残す
     await expect(page.locator(`#exam-${id} a[data-cta-label="mokuji-${id}"]`)).toHaveAttribute('href', /\/dobokunote\/n\//);
   }
