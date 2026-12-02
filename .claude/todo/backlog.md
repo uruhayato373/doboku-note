@@ -248,6 +248,69 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1372] 管理画面の販売の欠測が 0 と表示される
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 管理画面の台帳で、note の売上を読めなかったときに 0 ではなく欠測と出す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`tools/admin-app/src/lib/sales.ts:55-57` の loadProductSales は sales が配列でないとき `?? []` で空にして Map を返す。`ledger.ts:383` の salesOk.note が true になり、SalesCell は欠測の「?」ではなく 0 を出す（同じファイルの salesSummary は loaded:false を返す）。欠測を 0 に変えない（CLAUDE.md）。
+やること: loadProductSales も読めなかったことを返し、ledger で欠測として扱う。
+完了条件: sales が無いときに台帳が「?」を出すことをテストで確かめる。
+
+
+### [DN-1370] note を読む検査が共通部品を使わず、取得失敗を 0 件と数える
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: note の API とマガジン台帳を独自に読む検査を共通部品へ寄せ、取得失敗を欠測として扱う。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `scripts/checks/check-note-live-tags.mjs:53,64` と `audit-note-funnel.mjs:33,163` が curl で note API を独自に取り、error を見ずにタグ 0 件・空の本文として数える（`note-api.mjs:37` は curlJson を唯一の実装と明記）。(2) note-magazines.ts の独自パーサーが 3 つ（check-magazine-membership・verify-note-magazines・audit-note-funnel）あり区切りの解釈が違う。build-note-published-index は CLI の check-magazine-membership から parseSoT を import している。
+やること: (1) 2 本を note-api の fetchNote 系に置き換え、取得失敗は検査不成立にする。(2) `scripts/lib/note-catalog.mjs` を新設してパーサーを 1 つにし（または products.json の loadProducts を読む）、3 か所と build から使う。
+完了条件: API の error 応答で 0 件ではなく取得失敗と出るテスト、パーサーが 1 実装（grep）。
+
+
+### [DN-1368] 商品の販売台帳で、建設部門とココナラの行が送客先 ID に結びつかない
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 販売台帳の建設部門・ココナラの行の destinationIds が空になり、送客の引き当てが外れるのを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `scripts/lib/product-sales.mjs:49,76,84` の buildProductIndex は p.id（pe-construction-*）で登録し、noteSection は canonicalize 後の bk-* で引くので外れる（data/business/product-sales/2026-10.json の bk-geotechnical-pack ほか）。(2) coconalaSection（同 :141,155）は index を受け取らず destinationIds を [] で作る（2026-09 の coconala-tensaku-4theme ほか）。report-product-funnel のココナラ行は必ず外れる。
+やること: (1) 索引を canonicalizeProductId で揃える。(2) coconalaSection に index を渡し、serviceUrl の ID で引く。
+完了条件: 2026-09・2026-10 を作り直して両行に destinationIds が入ることをテストで確かめる。
+
+
+### [DN-1364] 記事の更新日が OGP・構造化データ・カードで別の日付になる
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 記事の更新日の優先順位を 1 か所に寄せ、OGP・JSON-LD・カードの食い違いを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/components/docs/DocPage.tsx:158-162`（OGP: lastRewrittenAt→updatedAt→publishedAt、dateModified を見ない）、`src/components/seo/StructuredData.tsx:184-191`（dateModified が先頭）、`src/components/category/CategorySections.tsx:22-25`（updatedAt→dateModified）の 3 通り。例: civil-construction-1/primary-r07-a は OGP 2026-04-04・JSON-LD 2026-11-28。
+やること: `src/lib/doc-dates.ts` を新設して優先順位を 1 つにし、3 か所から使う。
+完了条件: 3 か所が同じ関数を使い、primary-r07-a で同じ日付になることをテストで確かめる。
+
+
+### [DN-1363] 2級土木の過去問ナビが「学科」を「後期」と出し、モバイルで「問題前期」と表示する
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 2級土木の過去問ナビの見出しの誤りを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。資格トップ（`src/components/category/CategorySections.tsx:60-67`）は `row.single` で「学科」を出すが、`src/lib/past-exam-nav.ts:30,46-55` は single を捨て、HEADERS の civil-2 を ['前期','後期'] 固定で使う。`CategoryNavCard.tsx:85-91` は `問題${col1Header}` を付けるので「問題前期／問題後期」になる。
+やること: past-exam-nav に single を通し、見出しを資格トップと同じ決め方にする。
+完了条件: civil-2 の学科年度で「学科」が出ることをテストで確かめ、本番の 1 ページを curl で確認する。
+
+
+### [DN-1362] 総監の平成年度の過去問が、年度の新旧順に並ばない
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 総監の過去問一覧で平成年度の並びが崩れるのを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/lib/category-groups.ts:91` の pe-comprehensive は `slug.match(/r(\d+)/)` で令和だけを拾い、`management-h21` などの平成 20 記事はすべて '0' になって区分だけで並ぶ。
+やること: civil の primary 分岐が使う `slugYearRank`（同ファイル）に寄せる。
+完了条件: 総監の過去問一覧で h21〜h30 が年度順に出ることをテストで確かめる。
+
+
+### [DN-1361] 受験資格の判定ツールが、監理技術者補佐の経験を確かめずに「要件を満たす」と出す
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 1級土木の受験資格の判定ツールが、経験年数だけで「満たす」と出す誤りを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/app/tools/juken-shikaku/JukenShikakuClient.tsx:34-36,93-101` は `yearsNum >= c.years` だけで判定し、一次合格後 1 年の入力で監理技術者補佐の条件（補佐経験が要る）まで満たすと表示する。末尾の注記（214-235）と結果が矛盾する。
+やること: (1) 補佐経験の有無を入力に足すか、補佐の条件は「補佐としての経験がある場合」と結果の文言で条件付きにする。(2) 判定を `src/lib` の純関数に出してテストを書く。
+完了条件: 一次合格後 1 年・補佐経験なしの入力で「満たす」と出ないことをテストで確かめる。
+
+
 ### [DN-1360] todo:complete が他のカードも含む月間目標の行を丸ごと消す
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
@@ -2285,6 +2348,60 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
+
+### [DN-1373] 管理画面の重い経路（全画面での索引の作り直し・note 一覧の同期計画・Kindle の状態集計）を軽くする
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 管理画面で表示のたびに走る重い処理を、保存済みの索引の読み込みに置き換える。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `tools/admin-app/src/app/layout.tsx:38` の ledgerNav が全画面で loadLedgerView を呼び、索引が古いと build-content-ledger を起動する（台帳以外の画面でも）。(2) note 一覧（`content/note/page.tsx:163-164`）が表示のたびに 1083 記事を読み、noteSyncPlan が子プロセスを同期実行する（timeout 120 秒）。sync の状態は `.claude/state/content-ledger.json` に保存済み。(3) `lifecycle.ts:211-213` は status だけ要るのに loadKindleView（git log・原稿・ロイヤリティの読み込み）を呼ぶ。
+やること: (1) ナビは索引を読むだけにし、作り直しは台帳の画面に限る。(2) note 一覧は索引の sync 状態を読む。(3) loadKindleCatalog と kindleStatusToStage を使う。
+完了条件: 3 画面の表示が子プロセスを起動しないこと（コードで確認）と、表示内容が変わらないこと。
+
+
+### [DN-1371] OGP のタイトルの収まり検査が、生成側と違う分け方で文字数を測る
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: OGP のタイトルの分割を生成と検査で 1 実装にし、検査値を実画像と一致させる。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`scripts/checks/check-ogp-title-fit.mjs:55,71` の deriveMain は、`scripts/ogp-create/ogp-create.mjs:80,328-331` の deriveTitleParts が持つ typeLabel の除去と 3 行超えの折り直しを持たない。MAIN_FONT_TABLE と SAFE_W も 2 か所にある。
+やること: `scripts/ogp-create/lib/` に分割とフォント表を出し、両方から使う。
+完了条件: 検査と生成が同じ関数を使い、既存の OGP で検査の結果が変わらないか、変わった分を確認して記録する。
+
+
+### [DN-1369] 売上の資格の分類と KDP の対象判定を 1 か所に寄せる
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 売上を資格に振り分ける判定と、KDP の対象の判定が場所ごとに違うのを揃える。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) KDP の対象判定が `channel-economics.mjs:98-100`・`net-receipts.mjs:87-90`・`business-direction.mjs:288-295`・`product-sales.mjs:109-114` に分かれ、channel-economics だけ bookId:null の 132 行を unknown.kindle に入れる。(2) `market-inputs.mjs:61` は product-lineup の設定を直接渡すため saleProducts が無く、classifySale が常に正規表現へ落ちる。channel-economics は loadLineupConfig 経由で正本の商品を優先する。
+やること: (1) kindle-catalog.mjs に対象判定を 1 つ置き 4 か所から使う。(2) market-inputs を loadLineupConfig 経由にする。
+完了条件: 同じ月の売上を channel-economics と qualification-market で分類して資格ごとの合計が一致することをテストで確かめる。
+
+
+### [DN-1367] 試験後の文言の締切が、モジュールの読み込み時刻で固定される
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: offsite-cta の締切の文言を、表示判定と同じ now で作るようにする。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/lib/offsite-cta.ts:118,125,127,181,190-191` は OFFSITE_RULES の定数の中で `withTensakuDeadline` を既定の now で評価し、文字列に固定する。`resolveOffsiteCta` の now は表示の可否にしか効かず、テストで now を渡しても文言が変わらない。静的ビルドではビルド時刻で一貫するので実害は小さい。
+やること: 文言を resolveOffsiteCta の中で now から作る。
+完了条件: now を変えたテストで文言が変わることを確かめる。
+
+
+### [DN-1366] サイト内検索とページの旧 slug 探索の無駄な全件処理を減らす
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 検索のたびの全件取得と、静的生成での二乗規模の線形探索を減らす。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `src/lib/search/search-client.ts:105-137` は Pagefind の全結果に data() を呼んでから slice する（ページ送りのたびに呼ばれる）。絞り込みなしのときは表示分だけ取れる。(2) `src/lib/content-routes.ts:114-132` の findLegacySlugForPublicRoute は呼ぶたびに約 1630 記事を分類して線形探索し、exam ページでは generateMetadata と本体で 2 回呼ぶ。同じファイルの findDocByPublicPath は Map を使っている。
+やること: (1) カテゴリ未指定時は表示分だけ data() を取る。(2) getAllPublicDocRoutes から作る Map で引く。
+完了条件: 検索の結果と並びが変わらないこと（既存テスト）と、build 時間の前後を記録する。
+
+
+### [DN-1365] UI の中に写された外部リンクの rel・旧 URL の解決・FAQ の正規化を lib に寄せる
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: コンポーネントごとに写された 3 つの変換を共通部品に寄せる（note の参照元が消える不具合を含む）。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) rel: 本文だけ `src/lib/external-link-rel.ts` を使い、ExternalReferences・InlineParts・SpecSheetList は `noopener noreferrer` を直書きしている。参考資料の note.com リンクは noreferrer で参照元が消える（例: pe-comprehensive-management/ipbes）。(2) `InlineParts.tsx:10-13` の resolveHref は旧 `/docs/<slug>` の # と ? を捨て、`content-routes.ts:139-148` の rewriteLegacyDocUrls と契約が違う。(3) FAQ の q/a 正規化が `DocPage.tsx:129-136` と `StructuredData.tsx:103-112` に同じ実装で 2 つある。
+やること: (1) 3 か所を externalLinkRel に寄せる。(2) resolveHref を rewriteLegacyDocUrls と同じ扱いにする。(3) `src/lib/doc-faqs.ts` に寄せる。
+完了条件: 直書きの rel が 0 件（grep）、FAQ の正規化が 1 実装、既存テストが通る。
+
 
 ### [DN-1351] RCCM の令和9年度の問題III の模範論文を、公開テーマに合わせて作る（展開を続ける）
 タグ: [収益化] [領域:商品] [時期:2027-03..2027-07] [種類:制作] [起票:2026-12-01]
