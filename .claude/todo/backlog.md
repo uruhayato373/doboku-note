@@ -2349,6 +2349,15 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1374] アトミックデザインの差を詰める: 表示部品から取得と判定を外し、原子層の organisms を移す
+タグ: [領域:サイト] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
+
+要約: 原子層・分子層の部品から外部取得と業務判定を外し、ui に混ざった organisms の移動を 1 部品から始める。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。成熟度は「ディレクトリから層が読める」が 1（ui 88 ファイルに organisms が混在し、データを直接読む ui 部品が 9 個）。
+やること: (1) LinkCard（`src/components/ui/LinkCard/LinkCard.tsx:25`）を表示だけの部品と取得のラッパーに分け、表示情報が props で揃えば取得しない。(2) 管理画面の Freshness（`tools/admin-app/src/components/ui.tsx:20-40`）の鮮度判定を lib へ出し、描画は StatusBadge に寄せる。(3) AffiliateSlot を `src/components/ads` へ移し、import を更新する。
+完了条件: 3 つが別々の commit で入り、既存テストと `npm run check-architecture` が通る。次回の設計監査で atomic の項目 2・4 の成熟度を比べる。
+
+
 ### [DN-1373] 管理画面の重い経路（全画面での索引の作り直し・note 一覧の同期計画・Kindle の状態集計）を軽くする
 タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
 
