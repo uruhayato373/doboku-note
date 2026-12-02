@@ -18,9 +18,10 @@ export default function ZoomableFigure({ src, alt, children }: { src: string; al
         className="focus-ring group relative block w-full cursor-zoom-in"
       >
         {children}
+        {/* 半透明・薄い文字だとコントラスト 3.86 で Lighthouse の a11y を割る（2026-11-26〜 夜間が赤・DN-1318） */}
         <span
           aria-hidden="true"
-          className="absolute right-1.5 bottom-1.5 rounded-card-inline bg-(--paper)/90 px-1.5 py-0.5 text-[11px] text-(--ink-muted) opacity-80 group-hover:opacity-100"
+          className="absolute right-1.5 bottom-1.5 rounded-card-inline bg-(--paper) px-1.5 py-0.5 text-[11px] text-(--ink-body)"
         >
           拡大
         </span>
