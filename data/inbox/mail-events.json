@@ -1,8 +1,23 @@
 {
   "schemaVersion": 1,
   "description": "obsidian の mail-triage（毎日 cron）がメールから拾ったイベント。売上の正本ではない——正本は各リポのスクレイパーが取るログ。辞書は obsidian .claude/mail-rules.json",
-  "updatedAt": "2026-12-01T11:10:36.985Z",
+  "updatedAt": "2026-12-02T17:49:27.299Z",
   "events": [
+    {
+      "id": "1a2373ef8517b96a",
+      "receivedAt": "2026-12-02T14:53:22.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18674072"
+    },
+    {
+      "id": "1a234f230392caf1",
+      "receivedAt": "2026-12-02T04:10:16.000Z",
+      "account": "doboku",
+      "kind": "coconala-rating",
+      "label": "ココナラ 評価"
+    },
     {
       "id": "1a23104e2b83139d",
       "receivedAt": "2026-12-01T09:52:12.000Z",

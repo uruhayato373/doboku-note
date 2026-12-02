@@ -11,7 +11,7 @@ pe-comprehensive-management の新年度過去問（例 `r08-primary`）を追�
 
 その後 `npm run refresh-indexes`（または `build-backlinks` + `build-pillar-exam-questions`）で `past-exam-backlinks.json` / `exam-question-keywords.json` / `pillar-exam-questions.json` を再生成。検証は `grep -c 'r08-primary' src/config/past-exam-backlinks.json`。
 
-タグは `src/config/tags.json`（`{name,slug}` オブジェクト配列）に新年度タグ（例 `{name:"令和8年度",slug:"r08"}`）を追加しないと lint-frontmatter が LOW `tags-unknown` を出す。関連: [[project_r8_yosou_full_matrix_2026_07]]
+タグは `src/config/tags.json`（`{name,slug}` オブジェクト配列）に新年度タグ（例 `{name:"令和8年度",slug:"r08"}`）を追加しないと lint-frontmatter が LOW `tags-unknown` を出す。関連: [[project_kettei2026_r8_evergreen]]
 
 ---
 

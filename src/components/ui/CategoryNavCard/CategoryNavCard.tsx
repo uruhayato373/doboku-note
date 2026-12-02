@@ -64,7 +64,7 @@ function PastExamCard({ variant, currentSlug, categoryArticles, category }: { va
                 <tr key={year.yearCode} className={isCurrent ? 'bg-(--accent-fill)' : ''}>
                   <td className="py-1.5 pr-2 text-(--ink-body) font-medium whitespace-nowrap">{year.label}</td>
                   <td className="py-1.5 px-1 text-center"><CellLink slug={year.col1?.slug} label={data.col1Header} currentSlug={currentSlug} /></td>
-                  <td className="py-1.5 px-1 text-center"><CellLink slug={year.col2?.slug} label={data.col2Header} currentSlug={currentSlug} /></td>
+                  <td className="py-1.5 px-1 text-center"><CellLink slug={year.col2?.slug} label={year.col2Label ?? data.col2Header} currentSlug={currentSlug} /></td>
                   {data.col3Header && <td className="py-1.5 px-1 text-center"><CellLink slug={year.col3?.slug} label={data.col3Header} currentSlug={currentSlug} /></td>}
                 </tr>
               );
@@ -82,8 +82,8 @@ function PastExamCard({ variant, currentSlug, categoryArticles, category }: { va
           <thead>
             <tr className="border-b-2 border-(--rule-soft)">
               <th className="text-left py-3 px-4 font-semibold text-(--ink-body)">年度</th>
-              <th className="text-center py-3 px-4 font-semibold text-(--ink-body)">{data.col1Header === '択一' ? '択一式' : `問題${data.col1Header}`}</th>
-              <th className="text-center py-3 px-4 font-semibold text-(--ink-body)">{data.col2Header === '記述' ? '記述式' : `問題${data.col2Header}`}</th>
+              <th className="text-center py-3 px-4 font-semibold text-(--ink-body)">{data.col1Title}</th>
+              <th className="text-center py-3 px-4 font-semibold text-(--ink-body)">{data.col2Title}</th>
               {data.col3Header && <th className="text-center py-3 px-4 font-semibold text-(--ink-body)">第2次検定</th>}
             </tr>
           </thead>
@@ -93,8 +93,8 @@ function PastExamCard({ variant, currentSlug, categoryArticles, category }: { va
               return (
                 <tr key={year.yearCode} className={`border-b border-(--rule-soft) transition-colors ${isCurrent ? 'bg-(--accent-fill)' : 'hover:bg-(--accent-fill)'}`}>
                   <td className={`py-3 px-4 text-(--ink) ${isCurrent ? 'font-bold' : 'font-medium'}`}>{year.label}</td>
-                  <td className="py-3 px-4 text-center"><CellLink slug={year.col1?.slug} label={data.col1Header === '択一' ? '択一式' : `問題${data.col1Header}`} currentSlug={currentSlug} /></td>
-                  <td className="py-3 px-4 text-center"><CellLink slug={year.col2?.slug} label={data.col2Header === '記述' ? '記述式' : `問題${data.col2Header}`} currentSlug={currentSlug} /></td>
+                  <td className="py-3 px-4 text-center"><CellLink slug={year.col1?.slug} label={data.col1Title} currentSlug={currentSlug} /></td>
+                  <td className="py-3 px-4 text-center"><CellLink slug={year.col2?.slug} label={year.col2Label ?? data.col2Title} currentSlug={currentSlug} /></td>
                   {data.col3Header && <td className="py-3 px-4 text-center"><CellLink slug={year.col3?.slug} label="第2次検定" currentSlug={currentSlug} /></td>}
                 </tr>
               );

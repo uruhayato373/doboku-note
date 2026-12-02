@@ -94,7 +94,7 @@ node scripts/note/note-lint.mjs "<書いた article.md の絶対パス>"        
 - `content/note/技術士総監/総監マガジン構成_決定2026.md`（構成決定）
 - `.claude/shared-policy/STRUCTURE.md`（導入・無料部分・販売導線の 9 型・強化 6 部品）
 - `.claude/knowledge/reference/note-selling-structures.md`（記事タイプ別の早見表・機械ゲート・参照経路）
-- メモリ: [[feedback_essay_char_limit]] / [[feedback_essay_q2_prose]] / [[feedback_essay_q3_general_level]] / [[feedback_essay_persona_authentic_seat]] / [[feedback_essay_persona_field_label]] / [[feedback_no_price_in_mdx_body]] / [[feedback_whitepaper_source_check]]
+- メモリ: [[feedback_essay_char_limit]] / [[feedback_essay_q2_prose]] / [[feedback_essay_q3_general_level]] / [[feedback_essay_char_limit]] / [[feedback_essay_persona_field_label]] / [[feedback_no_price_in_mdx_body]] / [[feedback_whitepaper_source_check]]
 
 ## 採点（essay-qa が読む）
 
@@ -166,6 +166,6 @@ grep -nc "^> " "<path>"                                                  # block
 
 - `.claude/knowledge/reference/note-essay-review-checklist.md`（評価軸・しきい値・横展開ランブックの SSOT）
 - 字数ゲート: `scripts/content/essay-shisaku-charcount.mjs` / 見出し: `scripts/checks/check-essay-heading-structure.mjs` / note 互換: `scripts/note/note-lint.mjs`
-- メモリ: [[feedback_essay_char_limit]] / [[feedback_essay_q2_prose]] / [[feedback_essay_q3_general_level]] / [[feedback_essay_persona_authentic_seat]] / [[feedback_essay_persona_field_label]] / [[feedback_no_price_in_mdx_body]]
+- メモリ: [[feedback_essay_char_limit]] / [[feedback_essay_q2_prose]] / [[feedback_essay_q3_general_level]] / [[feedback_essay_char_limit]] / [[feedback_essay_persona_field_label]] / [[feedback_no_price_in_mdx_body]]
 
 自己点検の節（`答案の自己点検ポイント`・`読み手の視点での自己点検`）は、節の頭に「採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。」を置く。採点基準は公表されていないので、「採点者は〜を評価する」「減点される」と断定しない（`npm run check-note-overclaim` が止める）。

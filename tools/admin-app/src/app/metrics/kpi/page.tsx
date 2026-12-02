@@ -5,6 +5,8 @@ import { PageHead } from '@/components/ui';
 import { cn } from '@/lib/cn';
 import { GAP_LABEL, loadKpiView, type KpiCell } from '@/lib/kpi-tree';
 import { withUnit } from '@/lib/format';
+import MonthPicker from '@/components/MonthPicker';
+import { jstMonth } from '../../../../../../scripts/lib/jst-date.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -31,7 +33,10 @@ export default async function KpiTreePage({ searchParams }: { searchParams: Prom
     <>
       <PageHead title={`KPI ツリー（${v.month}）`} />
       <Stack>
-        <p className="m-0 text-sm"><Link href={`/?month=${v.month}`}>← KPI へ戻る</Link></p>
+        <div className="flex items-center gap-3 text-sm">
+          <Link href={`/?month=${v.month}`}>← KPI へ戻る</Link>
+          <MonthPicker month={v.month} max={jstMonth()} basePath="/metrics/kpi" />
+        </div>
         <TableFrame>
           <TableHeader>
             <TableRow>

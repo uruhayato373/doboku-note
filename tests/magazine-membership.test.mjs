@@ -20,10 +20,11 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 import {
-  auditMagazine, computeExpected, stagedRelevance, findMissing, inclusionSources, listNoteArticles, parseSoT,
+  auditMagazine, computeExpected, stagedRelevance, findMissing, inclusionSources, listNoteArticles,
   readArticleMeta, snapshotFreshness,
 } from '../scripts/checks/check-magazine-membership.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
+import { indexMagazines, noteMagazines } from '../scripts/lib/note-catalog.mjs';
 
 // ---- readArticleMeta ----
 
@@ -48,20 +49,18 @@ test('noteStatus が無い記事は noteUrl の有無で判定する（マガジ
   assert.equal(readArticleMeta('---\nnoteMagazine: L\n---\n').published, false);
 });
 
-// ---- parseSoT ----
+// ---- 台帳の要約（note-catalog.mjs の indexMagazines・DN-1370 で TS の正規表現から products.json の読み込みへ） ----
 
-const ENTRY = (price, desc) => `
-  'x-magazine': {
-    id: 'x-magazine',
-    published: true,
-    noteUrl: 'https://note.com/dobokunote/m/mabc123def456',
-    title: 'タイトル',
-    description:
-      '${desc}',
-    price: '${price}',
-    badge: 'note 限定',
-  },
-`;
+const ENTRY = (price, desc) => [{
+  id: 'x-magazine',
+  published: true,
+  noteUrl: 'https://note.com/dobokunote/m/mabc123def456',
+  title: 'タイトル',
+  description: desc,
+  price,
+  badge: 'note 限定',
+}];
+const parseSoT = indexMagazines;
 
 test('price の「N本セット」を軸 B として拾う', () => {
   const e = parseSoT(ENTRY('¥2,480（11本セット、単品比63%OFF）', 'x'))['x-magazine'];
@@ -159,7 +158,7 @@ test('片方の軸だけ取れるなら、その軸で判定する', () => {
 // ---- 現物 ----
 
 const CONFIG = () => JSON.parse(readFileSync(join(ROOT, 'config/note-magazine-membership.json'), 'utf8'));
-const SOT = () => parseSoT(readFileSync(join(ROOT, 'src/lib/note-magazines.ts'), 'utf8'));
+const SOT = () => indexMagazines(noteMagazines(ROOT));
 const dropDoc = (o) => Object.fromEntries(Object.entries(o ?? {}).filter(([k]) => !k.startsWith('_')));
 
 test('現物の config が指す id は全て note-magazines.ts に実在する（対象 0 件を PASS と呼ばない）', () => {

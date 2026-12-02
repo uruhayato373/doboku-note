@@ -55,7 +55,7 @@ doboku-note サイトの記事ページの note 有料マガジン/メンバー�
 **civil guide の出し分け**（bare slug＝`civil-construction-{1,2}-`剥ぎで判定）:
 - `CIVIL_EXAM_PREP_GUIDES` セット該当（試験系「重要ポイント」等）→ 会員lead+完成答案+旗艦。**このセットに漏れると guide は CTAゼロ**（2026-07-04 に施工計画/基礎工/安全管理/測量/建設機械/環境保全/keyword-2026 等10件の漏れを是正）
 - `CIVIL_SECONDARY_ADJACENT_GUIDES`（直前対策・civil-1のみ）→ 旗艦led
-- career/年収/転職・比較 residual → **EMPTY（note CTA出さない・意図的）**。転職アフィリ専任（[[feedback_affiliate_career_only]]）。ここに二次商品を出すのは二重ミスマッチで禁止
+- career/年収/転職・比較 residual → **EMPTY（note CTA出さない・意図的）**。転職アフィリ専任（[[project_affiliate_mat_ssot]]）。ここに二次商品を出すのは二重ミスマッチで禁止
 - **2級は secondary catch-all が無い**（1級はL438にあり）。civil-2の新secondary slugは明示ブランチ追加が必要
 
 **会員ラボ** `civil-membership-lab` は 2026-09-30 撤退。`retiredAt` つきで `published:false` のまま → `getMagazine()`(note-magazines.ts) が null → 全箇所で防御的に非表示。
@@ -82,7 +82,7 @@ doboku-note サイトの記事ページの note 有料マガジン/メンバー�
 - career 記事の CTA 検査は**必ずビルド後 HTML で**行う。MDX の grep は補助にしかならない
 - 自動配線（2・3）は `resolvePlacement` の入口 `isCareer` ガードで止まる（2026-09-22 に真実源 `isCareerDoc` へ寄せた）。カテゴリ別・slug 接頭辞別に判定を書き足さない
 - MDX に著者が明示的に置いた `<MagazineCard>` はガードの射程外。機械で一律に剥がさず判断を残す（2026-09-22 時点で 2 本が該当: `pe-comprehensive-management-public-engineer-qualification-map` と `civil-construction-1-guide-consultant`。いずれも RCCM 商品）
-- 関連: [[reference_site_magazine_cta_firing]]（CTA が出る/出ない条件）・[[feedback_affiliate_career_only]]
+- 関連: [[reference_site_magazine_cta_firing]]（CTA が出る/出ない条件）・[[project_affiliate_mat_ssot]]
 
 ## 枠ごとの効き（2026-10-02 実測・GA4 9/4〜10/1）
 冒頭 1 行 CTA（`MagazineTopBanner`）の全資格平均クリック率は 0.40%、本文の `<MagazineCard>` は 6.72%、中間 CTA は 1.47%。冒頭でも具体的で安い商品（択一 PDF 等）は 1.4〜2.5% 取れるが、高額のまとめ売り（まるごと・想定工事バンク・完全攻略）は 0.12〜0.19% で最低帯。**冒頭に高額バンドルを置かない**。冒頭バナーは長い catalog price 文字列で PC 幅のタイトルが幅 0（縦書き状）に崩れていた → 先頭金額のみ表示に是正（PR #841）。表示率の議論の前に、まず本番の描画を `a[data-cta-placement="article-top"]` の幅で実測する。

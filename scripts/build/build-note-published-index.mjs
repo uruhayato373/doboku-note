@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // content/note/**/article*.md の frontmatter から note 記事カタログを生成し、
 // .claude/state/note-published.json に書く。**読み取り専用の生成物**で、正本は各記事の
-// frontmatter（記事の値）と src/lib/note-magazines.ts（マガジンの値）。手で編集しない。
+// frontmatter（記事の値）と config/products.json の note のマガジン（note-catalog.mjs・マガジンの値）。手で編集しない。
 //
 // - items       = noteUrl を持つ記事（＝note に出たことがある記事）。消費側は「items にある＝公開済み」と読む
 // - unpublished = noteUrl の無い記事（下書き・未公開在庫）
@@ -25,7 +25,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname, relative, basename, sep } from 'node:path';
 import matter from 'gray-matter';
 import { listNoteArticleFiles, normalizeRepoPath } from '../lib/note-content-type.mjs';
-import { parseSoT } from '../checks/check-magazine-membership.mjs';
+import { indexMagazines, noteMagazines } from '../lib/note-catalog.mjs';
 import { jsonMatches, writeJsonIfChanged } from '../lib/write-generated.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -104,7 +104,7 @@ export function buildCatalog({ root = ROOT, files } = {}) {
     (item.noteUrl ? items : unpublished).push(item);
   }
   const byPath = (a, b) => a.path.localeCompare(b.path, 'ja');
-  const magazines = Object.values(parseSoT(readFileSync(join(root, 'src/lib/note-magazines.ts'), 'utf8')))
+  const magazines = Object.values(indexMagazines(noteMagazines(root)))
     .map(({ id, key, title, price, published }) => ({ id, key, title, price, published }))
     .sort((a, b) => a.id.localeCompare(b.id));
   return { items: items.sort(byPath), unpublished: unpublished.sort(byPath), magazines };

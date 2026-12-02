@@ -8,7 +8,7 @@ metadata:
 ## frontmatter を分離してから処理する（YAML indent 破壊防止）
 MDX 本文を正規表現で書き換える Node スクリプトは、必ず frontmatter（`---` で囲まれた YAML）を分離してから処理する。連続空白圧縮・行末空白 trim・改行コード正規化（`/\n+/g`）等は frontmatter に絶対に当てない。
 - **Why:** 2026-05-19、`result.replace(/  +/g, ' ')` が frontmatter の YAML indent（`    a:` の4空白）を1空白に圧縮し、pre-commit が HIGH 6件 reject（`bad indentation of a mapping entry at line 23, column 2`）。9ファイルを `git restore` で復旧する手戻り。
-- **How to apply:** `.tmp/` の MDX 一括処理スクリプトは次のテンプレを使う。書込みは `transformMdxFile`／`writeMdxFile` 経由（[[feedback_multi_session_concurrent_git]] と併せて）。
+- **How to apply:** `.tmp/` の MDX 一括処理スクリプトは次のテンプレを使う。書込みは `transformMdxFile`／`writeMdxFile` 経由（[[feedback_session_start_git_sync]] と併せて）。
 
 ```js
 const fmMatch = result.match(/^(---\n[\s\S]*?\n---\n)/);

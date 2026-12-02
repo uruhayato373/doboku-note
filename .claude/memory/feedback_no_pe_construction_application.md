@@ -18,7 +18,7 @@ CEM キーワードページの「5管理トレードオフの観点」H3 は**�
 
 ## 総監キーワードページは新規作成しない
 `.local/r2/posts/pe-comprehensive-management/{slug}/article.mdx` の新規作成は行わない（2026-04-18 ユーザー明示）。マッピング表で「新規作成候補」の33-34件も実装しない。既存690ページで試験範囲の大半はカバー済みで、新規追加より既存の品質向上を優先。
-- 教科書 §○-(X) の内容が既存ページに無い場合は最も近い既存ページに統合（例: `moving-average` → `correlation-analysis`、`v-model` → `waterfall` or `agile`）。統合先が無ければマッピング表に「統合先検討中」「補強対象外」と明記して放置可。keyword-qa 再採点・教科書補強は既存204マッピングのみ対象。関連: [[feedback_hub_strengthening_approach]]
+- 教科書 §○-(X) の内容が既存ページに無い場合は最も近い既存ページに統合（例: `moving-average` → `correlation-analysis`、`v-model` → `waterfall` or `agile`）。統合先が無ければマッピング表に「統合先検討中」「補強対象外」と明記して放置可。keyword-qa 再採点・教科書補強は既存204マッピングのみ対象。関連: [[project_gsc_pivot_2026_04]]
 
 ## 横断ガイドの5管理間トレードオフは核同士の対称関係で書く
 横断ガイド（`management-tradeoffs` 等の `group: guide`）の `### {管理A}×{管理B}` H3 は、**A と B の「核となる目標」が衝突する対称関係**として書く。解決手段の選択肢の二極化（「事後保全 vs 一律予防保全」）をトレードオフとして書かない。

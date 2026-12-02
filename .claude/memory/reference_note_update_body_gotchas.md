@@ -1,9 +1,10 @@
 ---
 name: reference_note_update_body_gotchas
-description: "note 公開済み記事のライブ反映（note-update-body / note-append-cta）の非自明な挙動。カード化でURLが切れる・複数行blockquote脱落・画像自動アップロード・有料記事の[5e]偽陰性・会員記事の試し読みライン・price-sweep境界破壊・タグ確定・URL見出し化・OGPカード削除不可・doboku-note.comカード化失敗"
+description: "note 公開済み記事のライブ反映（note-update-body / note-append-cta）の非自明な挙動。カード化でURLが切れる・複数行blockquote脱落・画像自動アップロード・有料記事の[5e]偽陰性・会員記事の試し読みライン・price-sweep境界破壊・タグ確定・URL見出し化・OGPカード削除不可・doboku-note.comカード化失敗／note live 修復・一括反映・監査の罠。note-live-audit 偽陽性3型・CDN確定待ち延長(NOTE_IMG_SETTLE_*)・--force-retry・--keep-boundary の境界崩れ(--boundary-h2)・一括sync(1記事1プロセス・PDF無し・ログイン切れ)"
 metadata:
   type: reference
 ---
+
 note 公開済み記事のライブ反映ツール（`scripts/note/note-update-body.mjs` 全文置換 / `scripts/note/note-append-cta.mjs` 末尾追記）の実測挙動（2026-07-13）。[[reference_note_update_body_gotchas]] [[reference_note_update_body_gotchas]] [[reference_note_status_reconciler]] と同系統。
 
 **8. `[5e] FAIL: 画像欠落(live=0)` は有料記事では系統的な偽陰性（2026-07-22 経験記述系73本再公開で実証）**
@@ -82,7 +83,7 @@ note 編集画面（ProseMirror）の**OGP カード（figure・embedded-service
 - **手動 UI**: note 編集画面で旧カードを人手削除（1本1分）
 - **republish**: `publish-note --update` でソースから再構築（ソースが正なら旧カード消滅）
 
-**関連の罠**: CTA の「イントロ文」を live で type すると**H2 見出しとして描画される**ことがある（目次を汚す）。冒頭カードのイントロは無料域だが H2 化に注意。**記事タイプ 有料→無料 の切替**は 記事タイプ radio が「無料」表示でも API が `is_limited:true` を返す状態がある（published が stale・primary ボタンが「試し読みエリアを設定」＝有料概念）＝自動 toggle は状態が曖昧で危険、手動 UI 推奨。真実源運用は [[project_r8_yosou_full_matrix_2026_07]] / note-funnel-architecture 原則8/9。
+**関連の罠**: CTA の「イントロ文」を live で type すると**H2 見出しとして描画される**ことがある（目次を汚す）。冒頭カードのイントロは無料域だが H2 化に注意。**記事タイプ 有料→無料 の切替**は 記事タイプ radio が「無料」表示でも API が `is_limited:true` を返す状態がある（published が stale・primary ボタンが「試し読みエリアを設定」＝有料概念）＝自動 toggle は状態が曖昧で危険、手動 UI 推奨。真実源運用は [[project_kettei2026_r8_evergreen]] / note-funnel-architecture 原則8/9。
 
 ---
 
@@ -116,3 +117,76 @@ note のリンクカード(figure 埋め込み)化（2026-06-30 実機検証で�
 - `memberTrial: bottom` の無料記事（is_limited・price 0）で、「公開に進む」の後に「試し読みエリアを設定」が出ず試し読みラインの画面が直接開くことがある。`publishLive` はこれを境界なしの無料記事と扱い、ラインを引かずに「更新する」を押す → note 側は確定せず公開は旧版のまま、なのに `[5e] OK`・`[OK] ライブ反映完了` が出てハッシュも記録される（`[5e]` は構造の崩れしか見ない）。
 - 見分け方: `.tmp/nu-done-<noteId>.png` が試し読み画面（「ラインをこの場所に変更」）のまま。公開 API の本文に、新しい本文にしか無い文字列が入っているかで確かめる。
 - 2026-10-05 に修正済み（DN-0542）: 試し読みの画面が直接開いても `memberTrial` に従ってラインを置くか中断し、反映後に `[5g]` で「新しい原稿の文が公開本文に出たか」を確かめる（出なければ FAIL・ハッシュを記録しない）。`[5g] 公開範囲に新しい文が無い更新` は確かめようのない更新という意味。
+
+## note live修復（旧 reference_note_live_audit_gotchas_2026_09）
+
+2026-09-18 に note-live-audit（08-31 以来 2 週連続赤）を緑に戻したときの罠。
+
+**偽陽性 3 型**
+- `noteStatus: reserved`（予約投稿）は noteUrl/noteId が書き戻されるが go-live 前で API が本文もタグも返さない → live-headings は「画像欠落 live=0」、live-tags は「0 タグ」になる。checker は reserved を対象外にして件数を出す（修正済み・[[reference_quality_audit_system]]）。go-live 後は `verify-note-status --fix` が published に戻す
+- check-note-structure の有料 probe は境界直後 30 字。無料側（テーマの読み解き等）に同じ文が再掲されていると、境界が正しくても PAYWALL_LEAK。probe は SoT の無料部分に無い行から選ぶ（修正済み・`tests/note-structure-probe.test.mjs`）
+- 未マージ branch で配信・予約した記事は develop の frontmatter が draft のままで membership-drip（スクリプトは削除済み）/ magazine-membership が偽赤。note API で実体を確認してから frontmatter だけ develop に取り込む（内容が同一なら後の merge と衝突しない）
+
+**live 修復の実務**
+- `note-update-body --commit` は画像の CDN 確定を待つ。Mac では 270s 上限で ABORT（未保存・安全）しがち → `NOTE_IMG_SETTLE_MIN_MS=420000 NOTE_IMG_SETTLE_PER_IMG_MS=180000`。8GB Mac は `DOBOKU_PW_MIN_FREE_MB=1024`
+- 過去に更新フローが中断した記事は `.claude/state/note-update-aborted.json` に記録され SKIP される。添付を約束しない記事なら `--force-retry` で復旧（工事119 は 08-25 の中断で 3 週間 FULL_LOCK だった）
+- `note-sync-tags --list --commit` は本文・境界に触らずタグ差分だけ追加（99 上限・目標 90）
+- `check-note-attachments:live --only <noteId>` は PDF を約束する記事しか対象にしない（対象 0 は「壊れていない」ではなく「射程外」）
+
+---
+
+## 画像CDN確定タイムアウト（会社PCプロキシ）
+
+note-update-body / note-publish が本文画像をアップロードすると、`blob:` プレビューが CDN URL に
+差し替わるのを待つ（`scripts/lib/note-images.mjs` の `settleUploads`）。既定は **min 90 秒 / 20 秒per枚**。
+
+**会社 PC（プロキシ経由）ではこれを超える。** 2026-08-04 の実測で、26 本バッチの 1 回目は
+14 本中 6 本が `[4.4] ABORT: 画像が CDN 確定せず` で中断した（3 本連続でバッチ自体も自動停止）。
+待ちを 4 倍にした 2 回目は 18 本中 13 本成功し、1 回目に失敗した記事も通った。
+
+- 延長: `NOTE_IMG_SETTLE_MIN_MS=240000 NOTE_IMG_SETTLE_PER_IMG_MS=60000`
+- **これは「待てば通る」失敗**。判定（blob: でない img が target 個）は緩めていない。
+- **中断しても保存しない**ので live は壊れない。ただし有料記事では、note のエディタが
+  「保存しない」で抜けても全文置換＋添付削除の状態を保持するため、
+  再実行前に人が記事を開いて添付の有無を確認すること（[[feedback_platform_only_artifacts_destroyed_by_bulk_ops]]）。
+- 回線の速い PC なら既定のままで通る可能性がある。**まず 1 本 dry-run して確かめてから**バッチを流す。
+
+関連: [[feedback_note_article_three_set_dod]] / [[feedback_metrics_cicd_supplied]]
+
+---
+
+## --keep-boundary で有料境界が冒頭へ動く
+
+`note-update-body --keep-boundary` は「既存の有料境界を動かさない」つもりの指定だが、
+**本文のブロック数が変わる更新では境界が記事冒頭へ移動する**。2026-07-31、コンクリート
+診断士の有料記事に CTA 段落を足して更新したところ、有料2本の無料プレビューが数百字まで
+縮んで公開された（購入判断の材料が読者に届かない状態）。
+
+**スクリプトは「[OK] ライブ反映完了」と正常終了する**。`--keep-boundary` の検証は
+「境界line が存在するか」だけで、**位置を見ていなかった**ため。公開ページを人が開くまで
+誰も気づけなかった。
+
+- **CTA・段落を足す更新では `--boundary-h2 "<境界H2>"` を使う**（`--keep-boundary` は
+  本文が1文字も増減しない更新に限る）
+- 2026-07-31 以降、`assertLiveBody({paid:true})` が無料プレビュー長を検査し、
+  `MIN_FREE_PREVIEW_CHARS`（600字）未満なら `note-publish` / `note-update-body` が FAIL する
+- 全件の実査は `node scripts/checks/check-note-structure.mjs` の `FREE_PREVIEW_COLLAPSE`（CRITICAL）。
+  従来の `FULL_LOCK` は `bodyLen<40` と厳しすぎて、この崩れ方を CRITICAL に上げられなかった
+
+関連: [[reference_note_update_body_gotchas]] [[reference_note_publish_price_field]]
+
+---
+
+## 一括反映の罠（2026-09-30）
+
+2026-09-30 にココナラ導線の重複解消で57記事を note-update-body --sync で流したときの罠。
+
+- worktree には配布 PDF（git 管理外）が無く、PDF 添付記事は `--reattach-pdf` 相当で本文を触らず中断する。メインの checkout から `rsync --include='*.pdf'` で持ち込むと通る（正規ルートは note-sync.sh が Drive から取り寄せる）。
+- `--list` で1プロセスに多数流すと、途中の1本の失敗（公開設定不到達など）以降「editor not loaded」「画像アップロード滞留」が連鎖して3連続失敗で ABORT。1記事1プロセスのループで流すと安定。
+- 途中で note のログインが切れた（account gate ABORT）。note はキーチェーン資格情報が無いので auth:refresh では戻らず、`npm run auth:login -- --service note` を運営者が実行。
+- 空きメモリガード（1200MB）で起動見送り → `DOBOKU_PW_MIN_FREE_MB=800`。
+- 会員特典マガジンの無料記事は trial-guard で止まる。live の試し読みラインが末尾なら frontmatter `memberTrial: bottom` で現状維持のまま反映できる。
+- 失敗記事は台帳で blocked になり次回 `--sync` で skip される → `--force-retry`。
+- 公開 API 本文でリンク重複を数えるとき、リンクカード1枚に同じ URL が data-src/href/表示で3回出る。`data-src` の数で数える。
+
+関連: [[reference_note_update_body_gotchas]] [[reference_note_publish_price_field]]

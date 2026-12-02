@@ -64,3 +64,11 @@ test('今の categories.json: グループ表示のカテゴリは全部 view �
     if (c.visible !== false && c.area !== 'laws') assert.ok(c.layout?.view, `${c.slug}: 表示中のカテゴリに view が無い（フラット表示になる）`);
   }
 });
+
+test('DN-1362: 総監の過去問は平成も令和も年度の新しい順に並び、同じ年度では択一が先', async () => {
+  const g = await import(toDataUrl('src/lib/category-groups.ts', new Map()));
+  const doc = (slug, tags = []) => ({ slug, category: 'pe-comprehensive-management', group: 'past-exam', tags, title: slug });
+  const docs = [doc('h21-secondary'), doc('h30-primary', ['択一式']), doc('r01-primary', ['択一式']), doc('h21-primary', ['択一式']), doc('h25-secondary')];
+  const past = g.groupDocs(docs, 'pe-comprehensive-management').find((x) => x.key === 'pastExam');
+  assert.deepEqual(past.docs.map((d) => d.slug), ['r01-primary', 'h30-primary', 'h25-secondary', 'h21-primary', 'h21-secondary']);
+});

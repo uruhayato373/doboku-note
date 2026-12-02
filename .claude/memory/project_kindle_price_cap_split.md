@@ -11,4 +11,4 @@ metadata:
 - まず全巻を ready まで作り、KDP への操作は台帳の `plans` に沿って 1 冊ずつ承認を得て行う。一覧は台帳と管理画面だけが持つ
 
 **Why:** Claude は同日「重なる本はセレクトを外し 35% で値上げ」を勧めたが、運営者はリスクを承知で併売・全巻セレクトを選んだ。Claude の見方（読者層の違いは規約で考慮されない）は strategy.md に 1 行と、通知が来たときの予備の案として残してある。この判断を蒸し返さない。
-**How to apply:** Kindle の価格・巻を決めるときは strategy.md §1・§2 に従う。KDP から規約の通知が来たら、strategy.md の予備の案（セレクトを外し 35% で値上げ・巻をまとめ直す）を運営者に示す。ASIN の扱いは [[feedback_kindle_dup_prevention]]、価格改定の罠は [[reference_kdp_price_change_gotchas]]。
+**How to apply:** Kindle の価格・巻を決めるときは strategy.md §1・§2 に従う。KDP から規約の通知が来たら、strategy.md の予備の案（セレクトを外し 35% で値上げ・巻をまとめ直す）を運営者に示す。ASIN の扱いは [[reference_kdp_price_change_gotchas]]、価格改定の罠は [[reference_kdp_price_change_gotchas]]。

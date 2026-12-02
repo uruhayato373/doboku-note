@@ -11,7 +11,7 @@ metadata:
 3. **段落は短く切る**（モバイル閲覧主体）。
 
 **How to apply:** CTA は「適切な導入文（マガジンの現行仕様・訴求価値、価格なし）→空行→URL単独行→空行→短い締め」。内容は公開済みマガジンの現行仕様に合わせる（旧版の年度範囲・字数を残さない）。
-**機械ゲート化済み（2026-06-12）**: `scripts/checks/check-note-magazine-cta.mjs` が ①markdown リンク形式のマガジン URL ②マガジン URL 同一行の¥ を検出し `scripts/note/note-lint.mjs`（pre-commit）と `/note-prepublish-review` Phase 1 から BLOCK（Generator=執筆と Evaluator=機械ゲートの分離）。真実源 content-principles.md §14-c。価格が別段落の旧来パターンは近接判定外。関連: [[feedback_prevention_over_patching]]
+**機械ゲート化済み（2026-06-12）**: `scripts/checks/check-note-magazine-cta.mjs` が ①markdown リンク形式のマガジン URL ②マガジン URL 同一行の¥ を検出し `scripts/note/note-lint.mjs`（pre-commit）と `/note-prepublish-review` Phase 1 から BLOCK（Generator=執筆と Evaluator=機械ゲートの分離）。真実源 content-principles.md §14-c。価格が別段落の旧来パターンは近接判定外。関連: [[feedback_gate_zero_coverage_false_pass]]
 
 ## 本文段落は1〜2文・~120字以下（content-principles §14-e）
 note はモバイル主体で1段落150〜300字の塊は読まれない。2026-06-12、建設部門入口16本で402段落中185段落（46%）が120字超・最長254〜321字だった。
@@ -29,4 +29,4 @@ L1総合案内・各資格L2もくじ。全送客がもくじに集約された�
 ## note は HTML 完全非対応
 markdown のサブセットのみ。`<details>`/`<summary>`（タグそのまま表示 or 常時展開）・`<table>` 拡張・`<div>`/`<span>`/`<style>`・カラム/タブ/アコーディオンは全て不可。
 - **Why:** 1問1答チェックリスト（問題を見せて答えは隠す→操作で答え合わせ）は note で成立しない。04ドラフト（1問1答20問）で `<details>` 20個を実装したが投稿時の機能破綻が確定し SNS 媒体（X / IG カルーセル / YouTube Shorts）へ全面移行（2026-04-29）。
-- **How to apply:** 企画時点で「読者操作で要素を切り替える」「答えを隠す」「動画埋め込み」が必要なら note でなく SNS／サイト本体（Next.js）。1問1答・クイズ・診断系→SNS（IG カルーセルは「Q→スワイプで A」と好相性、YouTube Shorts は「3秒考えて→答え」）。インタラクティブな診断・検索・フィルタ→サイト本体。note は「腰を据えて読む長文」「ストーリー」「テンプレート提供」「合格体験」に特化。SNS 用 draft は `docs/sns-drafts/`。markdown テーブルも非対応なので表は箇条書き（[[feedback_note_lint_quotepath_bypass]]）。
+- **How to apply:** 企画時点で「読者操作で要素を切り替える」「答えを隠す」「動画埋め込み」が必要なら note でなく SNS／サイト本体（Next.js）。1問1答・クイズ・診断系→SNS（IG カルーセルは「Q→スワイプで A」と好相性、YouTube Shorts は「3秒考えて→答え」）。インタラクティブな診断・検索・フィルタ→サイト本体。note は「腰を据えて読む長文」「ストーリー」「テンプレート提供」「合格体験」に特化。SNS 用 draft は `docs/sns-drafts/`。markdown テーブルも非対応なので表は箇条書き（[[feedback_note_catalog_regen]]）。

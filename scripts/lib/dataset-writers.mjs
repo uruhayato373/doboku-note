@@ -77,6 +77,7 @@ export const WRITERS = {
   'config.annual-roadmap': ['human'],
   'state.todo-claims': { writer: ['script:todo:claim', 'script:todo:complete', 'script:todo:release'], note: 'claim が記録を足し、complete と release が外す' },
   'state.weekly-review-draft': ['script:weekly-review:draft'],
+  'state.code-audit-last': ['skill:code-audit'],
   'state.backlog-verify-status': ['script:check-backlog-verify'],
 
   // ===== 商品 =====

@@ -68,6 +68,8 @@
 ### [DN-1357] note-publish の --use-draft で下書きの PDF 添付が消える・note-attach-file が paidBoundary を読まない
 タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
+要約: note公開で下書きのPDF添付が消える不具合を直し、添付が0件なら公開を失敗にする。
+
 起点: 2026-12-02、測量士補・測量士午前の過去問PDF（nc51711736b6f・n6a476ebdfea1）を「下書き作成 → note-attach-file --draft-only で PDF 添付 → note-publish --use-draft --commit」で公開したところ、公開時の本文の貼り直しで下書きの PDF カードが消え、約 1 時間 PDF なしで販売していた（同日に付け直し・ライブ添付 1 件を確認）。note-publish の [13] API 実体検証は添付を見ない。あわせて note-attach-file の境界の既定（試験問題|予想問題）が frontmatter の paidBoundary を読まず、--commit が exit 8 で止まった。
 やること: (1) note-publish.mjs で、記事 dir に *.pdf がある有料記事は、公開後に作者として添付数を数え 0 なら exit 非 0（または --use-draft で既存の PDF カードがある下書きは本文を貼り直さない）。(2) note-attach-file.mjs の BOUNDARY を frontmatter の paidBoundary から引く（note-publish と同じ）。(3) skill note-publish / note-attach-pdf の手順に「PDF 付きは公開後に添付する」を書く。
 完了条件: 回帰テストで、PDF のある記事の公開後に添付 0 件なら失敗することを確かめる。paidBoundary の記事で note-attach-file --commit が境界検証を通る。
@@ -75,6 +77,8 @@
 
 ### [DN-1356] 技術士一次の解答速報ページ（流入の4割）に、結果別の次の一手を正答表の直後へ置く
 タグ: [領域:商品] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 技術士一次の解答速報ページ（検索流入の4割）に、結果別の次の一手を正答表の直後へ置く。
 
 **起点**: 2026-12-02 の調べ（vault のセッション）。GSC の 2026-10-28〜11-24 で、サイト全体の検索クリック 15,582 件のうち 6,353 件（約41%）が `/exam/pe-first-stage/guide/r08-answers`（`content/site/pe-first-stage/guide-r08-answers/article.mdx`）に集まった。上位の検索語 20 件のうち 18 件が「技術士一次試験 解答（速報）」系。ところが試験翌日（11/23）から 9 日間の note 販売 26 件に、技術士一次の教材も、このページが案内している建設部門 必須科目I のマガジンも 1 件も無い。月別では検索クリックが 9 月 665 → 11 月 14,588 に増えたのに、検索 1 クリックあたりの収益は約 196 円 → 約 14 円に下がっている。
 
@@ -95,6 +99,8 @@
 ### [DN-1330] 添削・診断の結果の PDF を JSON から作るスクリプト（答案への印・氏名欄の除外・改ページの検査）を作る
 タグ: [領域:商品] [時期:2026-12] [種類:改善] [起票:2026-11-28]
 
+要約: 添削・診断結果のPDFを、JSONから自動で作るスクリプトを作る。
+
 **起点**: 2026-11-26（主任技士 診断 1 本目）と 11-28（2 本目）に、診断結果の PDF を、その場の HTML（`.tmp/coconala/talkrooms/*/shindan.html`）と Playwright の `page.pdf` で組んだ。中身は判定・優先して直したい箇所（番号・引用・行番号・理由）・観点表・次の一歩・書き方の方向・答案への印（行の黄色・番号・設問ごとの行数の括弧）。見出しだけがページの下に残る崩れを、目で見て直した。
 
 **やること**:
@@ -111,6 +117,8 @@
 
 ### [DN-1329] 資格をまたぐ添削の下書き役と確認役（tensaku-drafter・tensaku-qa と資格別プロファイル）を作る
 タグ: [領域:商品] [時期:2026-12] [種類:改善] [起票:2026-11-28]
+
+要約: 土木以外の資格にも使える、添削の下書き役と確認役のエージェントを作る。
 
 **起点**: 2026-11-26〜28 の総監 添削・建設部門 添削・主任技士 診断×2 は、対応するエージェントが無く毎回手作業だった（既存の `civil-keiken-tensaku-drafter` / `-qa` は土木の施工経験記述専用）。運営者が都度直した点: 判定が厳しすぎる（C→B・B→A）、専門外（建築行政）の制度を断定する、答案に無い事実で例を埋める、note・サイトの名前を書きかける（外部誘導）、採点者を名乗る言い方。
 
@@ -134,6 +142,8 @@
 ### [DN-1316] 土曜の収集で、doboku-note のプロファイルを使う Chrome が残っていると 8 段が起動を見送って失敗する
 タグ: [インフラ・計測] [領域:管理] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-28]
 
+要約: 土曜の収集で残ったChromeが原因で8段が起動できない問題を、事前の検知で防ぐ。
+
 起点: 週次レビュー（2026-11-23〜2026-11-29）。11/28 の土曜の収集で、pre の auth・a8・moshimo・kdp・note-traffic・note-sales・coconala・gsc と post の note-live が「起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200 ほか）」で失敗した（ログイン切れではない）。note-sync は連続失敗で中断。
 やること: 収集の前に残った Chrome を検知して知らせるか、収集の入口で待つ・閉じる仕組みを足す。失敗印の理由文（playwright-launch 起動を見送り）で「ログイン切れ」と切り分ける。
 完了条件: 次の土曜の収集で playwright-launch の起動見送りが 0 件。
@@ -147,6 +157,8 @@
 ### [DN-1239] YouTube の表紙の読み返し照合が通らず予約が止まる（4 本）
 タグ: [領域:商品] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-17]
 
+要約: YouTube表紙の読み返し照合が通らず止まっている4本を、照合方法を直して予約まで進める。
+
 - 起点: 2026-11-17 の毎日の予約（youtube-daily run）で、表紙の設定（thumbnails.set）は応答を得て thumbnailAcceptedAt まで記録されるのに、読み返しの照合（`scripts/lib/youtube-revision-publisher.mjs` の thumbnailVerified：delivery.thumbnailUrls のどれかが videos.list の snippet.thumbnails に完全一致するか）が通らず「表紙のAPI応答・読取が未確認」で止まる。通常動画 sokan-kojutsu-tachiba（run 44088160645）とショート point-kazu-1・point-risk-2（土質及び基礎）・point-haiin-1（総監 不合格点検）の計 4 本が uploaded_private のまま予約されない。約 1 時間後の再試行（run 44091114228・44091257007・44091406550）も同じ結果で、一時的な反映遅れではない見込み。URL は i9.ytimg.com の sqp・rs 署名つきで、読み返しで署名が変わっている疑い。後続の通常動画 3 本（c1-juken-junjo-2027・owner-eye-kantokuin・c2-juken-junjo-2027）は承認済みのまま投稿されず止まっている。
 - やること: 読み返しの thumbnails と記録した URL の実物を突き合わせ、照合を署名の変わらない部分（パスと表紙の実体）で行うよう直す。止まっている 4 本を予約まで進める。
 - 完了条件: 4 本が scheduled になり、次の毎日の予約で表紙の照合エラーが出ない。
@@ -158,6 +170,8 @@
 
 ### [DN-1212] 土曜の収集で KDP・A8・もしものログインが毎週切れるのを直す（失敗印の解除・入口の統一・事前の知らせ）
 タグ: [領域:管理] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-15] [進行中]
+
+要約: 土曜の収集でKDP・A8・もしものログインが毎週切れるのを、仕組みで直す。
 
 **起点**: 週次レビュー（2026-11-09〜2026-11-15）の申し送り。土曜の収集で KDP・A8・もしもが毎週ログイン切れになり、運営者は何度もログインしている。2026-11-15 の調査で、ログインの置き場は 1 か所（`~/Library/Application Support/doboku-note/playwright-auth`）で worktree・launchd のずれは無く、原因は次の 4 つと分かった。(1) 自動の入り直しの失敗印 `metadata/<service>.autologin-failed` が永久に残り、人がログインしても消えない（KDP 10/31・もしも 10/11）。(2) 収集のプロファイルに入る正規の入口が `npm run auth:login` だけなのに、別のブラウザでログインしていた。(3) `openAuthContext` がプロファイルだけで保つ種類にも古い state の Cookie を重ねる。(4) KDP ともしもの入口の URL が台帳・確認・自動ログインで食い違う。
 
@@ -176,6 +190,8 @@
 
 ### [DN-0998] CI を効率化し、PR から本番確認までの待ち時間を短くする
 タグ: [領域:管理] [時期:2026-11..2026-12] [種類:改善] [起票:2026-11-05]
+
+要約: CIの待ち時間を縮め、developが赤い時間を1日60分以下にする。
 
 **起点**: 2026-11-05、運営者が「CI が遅い」と指摘し、優先度を高くして起票するよう依頼した。note 商品の公開 1 回で、PR の CI と develop のゲートとデプロイを待つのに 20 分以上かかり、失敗すると繰り返す。
 
@@ -200,6 +216,8 @@
 ### [DN-0819] （DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる
 タグ: [インフラ・計測] [領域:管理] [時期:2026-11..2026-12] [種類:改善] [起票:2026-10-24] [進行中]
 
+要約: 土曜の収集が2週続けて全段成功することを確かめる。
+
 ログインが毎週切れる原因（失敗印・Cookie の上書き・入口の不一致）の修正は DN-1212 が扱う。
 
 **起点**: DN-0817 の段 1。土曜の収集（ログイン確認 → 読む収集 → note 同期 → GSC）は #1214・#1216 で実装済み。週次レビューは 2026-11-08 から運営者の指示で実行し、土曜の自動実行には含めない（#1452）。
@@ -216,6 +234,8 @@
 
 ### [DN-0500] 技術士一次試験 令和8年度（11/22）の解答速報ページを事前に用意し、公式正答の公開後すぐ埋める
 タグ: [SNS・マーケ] [領域:サイト] [時期:2026-11..2026-12] [種類:制作] [起票:2026-10-02] [期日:2026-11-22]
+
+要約: 技術士一次の令和8年度の解答速報ページを、公式正答の公開後3日以内に仕上げる。
 
 **起点**: 2026-10-02 の調査で、試験直後は「技術士一次試験 解答 令和8年度」の検索が集中する時期と判断した。現在の一次試験ページは Google の表示が月 251 回と少なく（GSC 9 月）、Bing の「技術士一次試験」（週 400〜660 表示・3〜5 位）が実質の入口。試験日に受け皿が無いと、年に一度の需要の山を取り逃す。
 
@@ -239,6 +259,8 @@
 ### [DN-0979] 添削の販売実績を積み、動画と公式LINEからの集客を作る
 タグ: [収益化] [領域:商品] [時期:2026-11..2026-12] [種類:改善] [起票:2026-11-04]
 
+要約: 添削の販売実績を積み、動画と公式LINEからの集客を作る。
+
 - **起点**: 2026-11-04 の本人判断。添削は有効で、できることはすべてやる。答案の内容は採点基準に合わせ、「現場ならこう書く」は差別化の軸にしない
 - **やること**: ① ココナラの受注を商品別に集計する ② 全資格の添削を出し続け、受注枠を決める ③ 販売実績の少なさを埋める（初回価格、お試し1テーマ、評価を依頼する運用）④ YouTube・X・公式LINE からココナラへ送る動線を試験の時期に合わせて作る（ココナラの本文に外部URLは書かない）
 - **根拠**: `docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md`、`data/coconala/market-research.json`
@@ -247,6 +269,22 @@
 
 
 ## 🟡 中 — 重要度が中くらい
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### [DN-1359] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
 タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
@@ -1658,20 +1696,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 **完了条件**: ガイド・出題履歴・当日ページに令和8年度の出題が入っている。
 
 
-### [DN-0867] 技術士一次（11/22）と主任技士（11/29）の試験翌日に deploy し、試験後の CTA へ切り替える
-タグ: [インフラ・計測] [領域:サイト] [時期:2026-11..2026-12] [種類:改善] [起票:2026-10-26] [期日:2026-11-30]
-
-**起点**: PR #1258 で、技術士一次と主任技士の冒頭 CTA・ココナラ添削の受付締めの文言を、試験日で切り替えるようにした。切り替えは**ビルド時の日付**で決まり、定期の再ビルドは無い（`cloudflare-deploy.yml` は main への push だけで動く）。deploy しないと、試験後も直前向けの商品と「11/25 までの受付なら間に合う」が出続ける。
-
-**済み**: 2026-10-26 に試験前の分（内部リンク・小論文ガイドの先頭カード・添削の受付締めの表示）を deploy した（main 5e8fe60c5・`check-production-ssr` exit 0）。手順 1 は 2026-11-23 12:31 の main（f45475ffc・Deploy 成功）で済んだ: 本番の技術士一次の資格トップ・概要・解答速報の冒頭が過去問 PDF（pe1-takuitsu-pdf）に替わり直前パックが消えたことを curl で確認、`check-production-ssr` exit 0（2026-11-23）。試験後の切り替えは下の 3 回が残る。
-
-**やること**:
-1. 11/23（月）以降に develop を main へ昇格して deploy する（`/deploy`・運営者の判断）。技術士一次の概要・解答速報・演習の冒頭が過去問 PDF に変わったことを curl で確かめる
-2. 11/26（木）以降に一度 deploy する（ココナラ添削の受付締めの文言が消える）
-3. 11/30（月）以降に deploy する。主任技士の概要・傾向・過去問・テキストの冒頭が試験後の商品に変わったことを確かめる
-4. 各回 `npm run check-production-ssr` が exit 0
-
-**完了条件**: 11/30 以降の deploy で両資格の試験後の CTA が本番に出ていて、`check-production-ssr` が exit 0。
 
 
 ### [DN-0859] note の 3 本（総監 トレードオフ思考・技術士 口頭試験対策 全部門共通・総監 口頭試験対策 完全版）に、タスクリスト記法の修正を反映する
@@ -2290,6 +2314,105 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
+
+### [DN-1378] 依存性逆転の差を詰める: 外部サービス（note API・R2）を差し替える口を作る
+タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-03]
+
+要約: note API と記事取得の R2 を引数で差し替えられるようにし、取得失敗をテストで再現できるようにする。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。成熟度は「外部依存の差し替え可能性」が 1（注入できるのは Instagram だけ）。
+やること: (1) `scripts/lib/note-api.mjs` の取得関数に `requestJson`・`sleep` の任意引数を足し、既定は今の curl の実装にする。偽の応答で状態分類とページ途中の失敗を確かめる。(2) `src/lib/docs.ts` の本文の取得を `readPost(relativePath)` として注入できるようにし、ローカルと R2 に分かれた公開判定を 1 関数にまとめる。
+完了条件: どちらもネットワークなしのテストで、取得失敗・非公開・欠落の扱いを確かめられる。
+
+
+### [DN-1377] 依存性逆転の差を詰める: 管理画面と CLI の分離・共有ライブラリから CLI への逆依存
+タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
+
+要約: 管理画面が CLI の標準出力を読む経路と、共有ライブラリが CLI を読み込む循環をなくす。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。
+やること: (1) note の同期計画の生成（`scripts/lib/note-sync-plan.mjs:54` が起こす check-note-republish を含む）を共有関数に出し、管理画面（`tools/admin-app/src/lib/note-sync.ts:45`・`note-status.ts:75`）は CLI を起こさずに非同期で呼ぶ。DN-1373 の (2) と同じ経路なので、どちらかで一緒に直す。(2) カバーの一覧（`scripts/lib/note-cover-inventory.mjs:97`）が生成 CLI から読んでいるマガジンの定義を、副作用のない共有モジュールへ出す。
+完了条件: (1) 管理画面の note の 2 画面が子プロセスを起こさない（コードで確認）。(2) `scripts/lib` から `scripts/build` への import が 1 本減り、`npm run check-architecture` が通る。
+
+
+### [DN-1376] DDD の差を詰める: note の価格モデルと GA4 の腐敗防止層
+タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
+
+要約: 表示文に埋まった note の価格を 1 つの変換関数で金額にし、GA4 の応答を入口で検証する。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。
+やること: (1) 価格の解析器 3 つ（`product-registry.mjs:374` の yenOf・`note-single-price.mjs:15` の priceNum・`product-note-derive.mjs:103` の listingPrices）を共通の変換関数に寄せ、受理条件と失敗の返し方をそろえる（工事数の解析は分ける）。(2) `scripts/lib/growth-pack.mjs` の foldLanding・foldEvents の入口で必須列・期間値・数値を検証し、不正は取得失敗（ok:false）として返す。
+完了条件: (1) 既存の価格表記をすべて同じ金額に変換するテスト。(2) 正当な 0 と欠測を区別するテスト。
+
+
+### [DN-1375] DDD の差を詰める: 商品カタログと売上の境界（生成物への逆流・資格の二系統・ココナラ帰属）
+タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
+
+要約: 売上が生成物を読む逆流と、資格・試験区分の決め方の二系統を解消する。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。
+やること: (1) `scripts/lib/sales-mapping.mjs:8,35` の 3 関数（note-magazines.ts を正規表現で読む）を `scripts/lib/note-catalog.mjs` の読み込みに置き換え、note-sales-fetch・check-sales-mapping の入力を正本にそろえる。(2) 正本の qualification・stage と product-lineup の規則の分類結果を照合する関数を足し、商品の検査に組み込む（`product-lineup.mjs:42,115`・`src/lib/note-product-classification.ts:19`）。(3) ココナラ受注の資格帰属を共通関数 1 つにし、`business-direction.mjs:445-449` と `sales-by-qualification.mjs:53` から呼ぶ。
+完了条件: (1) は note-magazines.ts を読む正規表現が sales-mapping から消える（grep）。(2) は不一致があれば検査が止める。(3) は両集計の資格別合計が一致するテスト。
+
+
+### [DN-1374] アトミックデザインの差を詰める: 表示部品から取得と判定を外し、原子層の organisms を移す
+タグ: [領域:サイト] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
+
+要約: 原子層・分子層の部品から外部取得と業務判定を外し、ui に混ざった organisms の移動を 1 部品から始める。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。成熟度は「ディレクトリから層が読める」が 1（ui 88 ファイルに organisms が混在し、データを直接読む ui 部品が 9 個）。
+やること: (1) LinkCard（`src/components/ui/LinkCard/LinkCard.tsx:25`）を表示だけの部品と取得のラッパーに分け、表示情報が props で揃えば取得しない。(2) 管理画面の Freshness（`tools/admin-app/src/components/ui.tsx:20-40`）の鮮度判定を lib へ出し、描画は StatusBadge に寄せる。(3) AffiliateSlot を `src/components/ads` へ移し、import を更新する。
+完了条件: 3 つが別々の commit で入り、既存テストと `npm run check-architecture` が通る。次回の設計監査で atomic の項目 2・4 の成熟度を比べる。
+
+
+### [DN-1373] 管理画面の重い経路（全画面での索引の作り直し・note 一覧の同期計画・Kindle の状態集計）を軽くする
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 管理画面で表示のたびに走る重い処理を、保存済みの索引の読み込みに置き換える。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `tools/admin-app/src/app/layout.tsx:38` の ledgerNav が全画面で loadLedgerView を呼び、索引が古いと build-content-ledger を起動する（台帳以外の画面でも）。(2) note 一覧（`content/note/page.tsx:163-164`）が表示のたびに 1083 記事を読み、noteSyncPlan が子プロセスを同期実行する（timeout 120 秒）。sync の状態は `.claude/state/content-ledger.json` に保存済み。(3) `lifecycle.ts:211-213` は status だけ要るのに loadKindleView（git log・原稿・ロイヤリティの読み込み）を呼ぶ。
+やること: (1) ナビは索引を読むだけにし、作り直しは台帳の画面に限る。(2) note 一覧は索引の sync 状態を読む。(3) loadKindleCatalog と kindleStatusToStage を使う。
+完了条件: 3 画面の表示が子プロセスを起動しないこと（コードで確認）と、表示内容が変わらないこと。
+
+
+### [DN-1371] OGP のタイトルの収まり検査が、生成側と違う分け方で文字数を測る
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: OGP のタイトルの分割を生成と検査で 1 実装にし、検査値を実画像と一致させる。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`scripts/checks/check-ogp-title-fit.mjs:55,71` の deriveMain は、`scripts/ogp-create/ogp-create.mjs:80,328-331` の deriveTitleParts が持つ typeLabel の除去と 3 行超えの折り直しを持たない。MAIN_FONT_TABLE と SAFE_W も 2 か所にある。
+やること: `scripts/ogp-create/lib/` に分割とフォント表を出し、両方から使う。
+完了条件: 検査と生成が同じ関数を使い、既存の OGP で検査の結果が変わらないか、変わった分を確認して記録する。
+
+
+### [DN-1369] 売上の資格の分類と KDP の対象判定を 1 か所に寄せる
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 売上を資格に振り分ける判定と、KDP の対象の判定が場所ごとに違うのを揃える。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) KDP の対象判定が `channel-economics.mjs:98-100`・`net-receipts.mjs:87-90`・`business-direction.mjs:288-295`・`product-sales.mjs:109-114` に分かれ、channel-economics だけ bookId:null の 132 行を unknown.kindle に入れる。(2) `market-inputs.mjs:61` は product-lineup の設定を直接渡すため saleProducts が無く、classifySale が常に正規表現へ落ちる。channel-economics は loadLineupConfig 経由で正本の商品を優先する。
+やること: (1) kindle-catalog.mjs に対象判定を 1 つ置き 4 か所から使う。(2) market-inputs を loadLineupConfig 経由にする。
+完了条件: 同じ月の売上を channel-economics と qualification-market で分類して資格ごとの合計が一致することをテストで確かめる。
+
+
+### [DN-1367] 試験後の文言の締切が、モジュールの読み込み時刻で固定される
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: offsite-cta の締切の文言を、表示判定と同じ now で作るようにする。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/lib/offsite-cta.ts:118,125,127,181,190-191` は OFFSITE_RULES の定数の中で `withTensakuDeadline` を既定の now で評価し、文字列に固定する。`resolveOffsiteCta` の now は表示の可否にしか効かず、テストで now を渡しても文言が変わらない。静的ビルドではビルド時刻で一貫するので実害は小さい。
+やること: 文言を resolveOffsiteCta の中で now から作る。
+完了条件: now を変えたテストで文言が変わることを確かめる。
+
+
+### [DN-1366] サイト内検索とページの旧 slug 探索の無駄な全件処理を減らす
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 検索のたびの全件取得と、静的生成での二乗規模の線形探索を減らす。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `src/lib/search/search-client.ts:105-137` は Pagefind の全結果に data() を呼んでから slice する（ページ送りのたびに呼ばれる）。絞り込みなしのときは表示分だけ取れる。(2) `src/lib/content-routes.ts:114-132` の findLegacySlugForPublicRoute は呼ぶたびに約 1630 記事を分類して線形探索し、exam ページでは generateMetadata と本体で 2 回呼ぶ。同じファイルの findDocByPublicPath は Map を使っている。
+やること: (1) カテゴリ未指定時は表示分だけ data() を取る。(2) getAllPublicDocRoutes から作る Map で引く。
+完了条件: 検索の結果と並びが変わらないこと（既存テスト）と、build 時間の前後を記録する。
+
+
+### [DN-1365] UI の中に写された外部リンクの rel・旧 URL の解決・FAQ の正規化を lib に寄せる
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: コンポーネントごとに写された 3 つの変換を共通部品に寄せる（note の参照元が消える不具合を含む）。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) rel: 本文だけ `src/lib/external-link-rel.ts` を使い、ExternalReferences・InlineParts・SpecSheetList は `noopener noreferrer` を直書きしている。参考資料の note.com リンクは noreferrer で参照元が消える（例: pe-comprehensive-management/ipbes）。(2) `InlineParts.tsx:10-13` の resolveHref は旧 `/docs/<slug>` の # と ? を捨て、`content-routes.ts:139-148` の rewriteLegacyDocUrls と契約が違う。(3) FAQ の q/a 正規化が `DocPage.tsx:129-136` と `StructuredData.tsx:103-112` に同じ実装で 2 つある。
+やること: (1) 3 か所を externalLinkRel に寄せる。(2) resolveHref を rewriteLegacyDocUrls と同じ扱いにする。(3) `src/lib/doc-faqs.ts` に寄せる。
+完了条件: 直書きの rel が 0 件（grep）、FAQ の正規化が 1 実装、既存テストが通る。
+
 
 ### [DN-1351] RCCM の令和9年度の問題III の模範論文を、公開テーマに合わせて作る（展開を続ける）
 タグ: [収益化] [領域:商品] [時期:2027-03..2027-07] [種類:制作] [起票:2026-12-01]

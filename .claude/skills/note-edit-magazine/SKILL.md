@@ -52,7 +52,7 @@ npm run note-edit-magazine -- --key m6854c7437d4d --dir "<magazineDir>" --articl
 ## やってはいけない
 
 - **`--dry-run` を飛ばしていきなり本番**（特にセレクタ変更後）。note の UI 変更で誤操作し得る。
-- 保存後の **API 検証を省略**して「完了」と報告する（[[feedback_publish_x_false_success]] と同じ偽成功の罠）。
+- 保存後の **API 検証を省略**して「完了」と報告する（[[feedback_x_suspension_guardrail]] と同じ偽成功の罠）。
 - 記事の **公開フローで価格以外（無料/有料・収録マガジン・ハッシュタグ）を変更**しない。
 
 ## 関連

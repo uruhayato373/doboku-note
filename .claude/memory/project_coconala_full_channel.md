@@ -1,6 +1,6 @@
 ---
 name: project_coconala_full_channel
-description: "ココナラ(dobokunote)の現況(2026-09-23: 出品20件・PDFはnote×1.1価格)・Playwright全自動化の要点・価格はしご・長期不在プロトコル・市場実測(技術士は見送り)"
+description: "ココナラ(dobokunote)の現況(2026-09-23: 出品20件・PDFはnote×1.1価格)・Playwright全自動化の要点・価格はしご・長期不在プロトコル・市場実測(技術士は見送り)／ココナラ価格編集の履歴と現行フォーム=固定価格候補・旧selectの偽成功事故・現行comboboxと警告時中止"
 metadata:
   type: project
 ---
@@ -51,3 +51,15 @@ metadata:
 - 入口＝診断（土木・主任技士・総監・上下水道は公開中、建設部門は取引の納品後に単発の添削から作り替え）、継続＝定期購入の月額の添削（月 2 本・定員 各 10 名・土木と主任技士と技術士 3 部門の 5 件を 2026-11-30 に公開）の 2 段。主任技士の単発の添削・業務内容の詳細の添削・口頭の経歴の整理は休止（月額に含める）。
 - 判断の正本は `docs/strategy/04_収益化戦略.md`「ココナラ: 入口と月額の 2 段」（旧 22 は 2026-12-01 に 04 へ統合して削除）。価格と状態は `config/products.json` だけ。`config/channel-strategy.json` の価格の文は写しで、`npm run check-channel-strategy` が正本と照合する。
 - 2026-11 の受注 5 件は技術士と主任技士で、土木は 0 件。試算では土木の月額は時間あたりの受取が技術士の月額より低い（イシューマップ 施工管理 T1）。
+
+## ココナラ価格（旧 reference_coconala_price_edit_gotchas）
+
+`scripts/coconala/coconala-edit.mjs --fields price --commit`（Playwright）でココナラ出品価格を反映する際の罠。下の `#ServicePrice` は 2026-07-22 時点の旧フォームの記録。
+
+2026-11-01 の現行フォームでは「サービス価格」combobox の固定価格候補を選ぶ。`coconala-edit` は入力警告があれば更新を中止する。保存後は公開ページの価格を照合する。
+
+- **価格は固定候補の select**（`#ServicePrice`・option text "N,NNN円"）。¥500刻み（…7,000/7,500/8,000/8,500…）で、**任意額不可**。例: ¥7,980 は選択肢に無く `selectOption` が Timeout。近い額（¥8,000 等）へ丸める。
+- **旧実装の偽成功事故**: 当時は価格 select が失敗しても warning のみで、旧価格のまま再公開して `ok:true` を返した。現行の既存出品編集は warning 時に更新を中止する。[[feedback_no_confirmation]] でも成功報告前に公開価格を照合する。
+- **option の value 属性 = 出品価格 × 1.10（買い手が見る手数料込み価格）**。ライブ値確認で `#ServicePrice` の value が 8800 なら出品価格は ¥8,000（8800/1.1）。3300→¥3,000。**value をそのまま出品価格と誤読しない**。
+- ライブ値の読み取り: 現行の編集ページ `/mypage/services/{id}` では「サービス価格」combobox の表示を読む。旧フォームの `#ServicePrice` は使わない。
+- 真実源は `config/products.json` の `catalog.priceYen`（`src/lib/coconala-services.ts` は生成物）。正本を直す→スクリプトを回す運用。[[reference_note_status_reconciler]] と同じ流儀。

@@ -80,7 +80,7 @@ content/sns/x/
 | `concrete-diagnosis`（コンクリート診断士） | `#コンクリート診断士` | 2026-08-13 追加。1 個で足りる（母数が小さくタグを増やしても薄まる） |
 | `rccm`（RCCM） | `#RCCM` `#建設コンサルタント` | 2026-09-15 追加。論点で `#管理技術力` 等を 1 個追加可。受験者は年 5,500 人規模でコンサル勤務が中心 |
 
-> タグの真実源は本表。過去の運用は [[feedback_x_base_hashtags]] / [[feedback_x_hashtag_count]]。
+> タグの真実源は本表。過去の運用は [[feedback_x_base_hashtags]] / [[feedback_x_suspension_guardrail]]。
 
 ## 5. 投稿型（試験別の使い分け）
 
@@ -193,7 +193,7 @@ PNGのコピーだけでは旧描画台帳の原稿hashが残る。採用後は�
 ## 9. 偽成功検証（publish-x）
 
 `publish-x` の「予約投稿完了」ログは**偽成功があり得る**（確定クリック不発バグの履歴）。
-報告前に **X 予約キューを仮想スクロールで全件ダンプして実体検証**する（[[feedback_publish_x_false_success]]）。
+報告前に **X 予約キューを仮想スクロールで全件ダンプして実体検証**する（[[feedback_x_suspension_guardrail]]）。
 `x-post-qa` はこの実査を採点項目に含める。
 
 ## 10. リプライ運用（フォロワー獲得の本質）

@@ -498,6 +498,11 @@ export const CHECKS = [
     id: 'script-imports', npm: 'check-script-imports', timeout: 60_000, ci: true,
     note: 'scripts/ .claude/ の相対 import が解決可能か（参照先の移動・削除への追随漏れ）',
   },
+  // 層の向き・循環参照・巨大ファイル・重複コードの新規分を止める（既存分は baseline・/code-audit で減らす。2026-12-02）
+  {
+    id: 'architecture', npm: 'check-architecture', timeout: 60_000, ci: true,
+    note: 'コード構造のラチェット（基準 scripts/lib/architecture-rules.mjs・baseline は台帳 state.quality-baselines の architecture）',
+  },
 ];
 
 // ops:true は ci:false 必須。ops を ci に混ぜると壁時計依存の赤が全 PR に出る（ヘッダ「設計」）。

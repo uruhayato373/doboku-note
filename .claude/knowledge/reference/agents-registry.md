@@ -40,7 +40,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | サイト | `metrics-analyzer` `search-intent-auditor` | `seo-fix-planner` | `civil-secondary-exam-writer` `figure-crop-worker` `guide-writer` `page-design-builder` `standards-table-writer` | `civil-textbook-rewriter` `guide-rewriter` `keyword-rewriter` `past-exam-rewriter` | `ai-image-fidelity-auditor` `article-proofreader` `exam-keyword-mapping-auditor` `figure-crop-auditor` `guide-qa` `keyword-qa` `past-exam-qa` `site-page-visual-auditor` `standards-page-visual-auditor` `svg-figure-auditor` | `guide-fact-checker` `standards-table-qa` `textbook-qa` | — | `gsc-index-auditor` | — |
 | SNS | — | — | `ig-carousel-writer` `video-script-writer` `x-post-writer` `x-reply-drafter` `x-repost-curator` `yt-shorts-title-writer` | — | `ig-carousel-qa` `video-content-qa` `video-review` `x-post-qa` `yt-shorts-publisher-qa` | — | — | — | — |
 | 教材 | — | — | — | — | — | `content-qa` | — | — | — |
-| 管理 | — | — | — | — | — | — | — | `doc-curator` `doc-sync-auditor` | `cli-runner` |
+| 管理 | — | — | — | — | — | `code-audit-verifier` | — | `doc-curator` `doc-sync-auditor` | `cli-runner` |
 
 **対象×役割**
 
@@ -89,6 +89,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | バックログ（backlog） | — | — | — | — | — | — | — | `backlog-curator` | — |
 | 文書（docs） | — | — | — | — | — | — | — | `doc-curator` `doc-sync-auditor` | — |
 | コマンド（command） | — | — | — | — | — | — | — | — | `cli-runner` |
+| コードの構造（重複・層・責務）（code） | — | — | — | — | — | `code-audit-verifier` | — | — | — |
 <!-- generated:agent-roles:end -->
 
 ## スキル → エージェント呼出マップ
@@ -109,6 +110,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | `/coconala-order` | `civil-keiken-tensaku-drafter` `civil-keiken-tensaku-qa` `coconala-order-drafter` |
 | `/coconala-publish` | `coconala-listing-operator` |
 | `/coconala-status` | `coconala-listing-operator` `coconala-order-drafter` `coconala-traffic-analyst` |
+| `/code-audit` | `code-audit-verifier` |
 | `/competitor-review` | `content-competitor-analyst` `sales-competitor-analyst` `x-post-qa` `x-post-writer` |
 | `/create-pop-image` | `ai-image-fidelity-auditor` `video-content-qa` `video-script-writer` `yt-shorts-publisher-qa` |
 | `/distill-proofread-learnings` | `keyword-qa` |
@@ -158,7 +160,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 ## エージェント一覧
 
 <!-- generated:agents:start（npm run build-capability-index が書く。手で直さない） -->
-エージェント 68 体（`.claude/agents/*.md` の frontmatter から生成。「呼び出すスキル」はスキルの本文に名前が出るもの）。
+エージェント 69 体（`.claude/agents/*.md` の frontmatter から生成。「呼び出すスキル」はスキルの本文に名前が出るもの）。
 
 | エージェント | 役割 | 対象 | 種別 | model | 領域 | 説明 | 呼び出すスキル |
 |---|---|---|---|---|---|---|---|
@@ -174,6 +176,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | `coconala-listing-operator` | 運用 | coconala | 編集可 | sonnet | product | ココナラの出品・修正・価格/状態・休止/再開を既存スクリプトで運用する。受注は対象外。Use when [ココナラに出品, 出品を修正, ココナラを休止]. | `/coconala-publish` `/coconala-status` |
 | `coconala-order-drafter` | 制作 | coconala-order | 編集可 | sonnet | product | ココナラの受注を記録と照合し、添削・骨子・PDF 送付の納品文面を下書きする。送信は運営者。Use when [ココナラで受注した, ココナラの納品文面を作って, /coconala-order]. | `/coconala-order` `/coconala-status` |
 | `coconala-traffic-analyst` | 分析 | coconala-traffic | 監査のみ | sonnet | product | ココナラの閲覧・お気に入り・撤退ラインを集計済み記録から解釈する。書かない。Use when [ココナラの数字が急変, 撤退ライン越え]. | `/coconala-status` |
+| `code-audit-verifier` | 照合 | code | 監査のみ | sonnet | ops | Codex のコード監査・設計監査の指摘を file:line と grep で実体に照合し、確認済み・誤り・不明に振り分ける Verifier。修正・起票はしない。Use when [/code-audit の裏取り]. | `/code-audit` |
 | `content-competitor-analyst` | 分析 | competitor-content | 監査のみ | sonnet | strategy | X・IG・YouTube の競合データから型・論点・再生の変化を差分案で返す。取得・編集は担当外。Use when [SNS 定点観測, 発信の競合評価]. | `/competitor-review` |
 | `content-qa` | 照合 | past-exam | 監査のみ | sonnet | material | PDF→MDX 変換の品質を5軸で評価する Evaluator（過去問・基準書中心）。 | `/exam-questions-import` `/improve-article` `/pdf-to-mdx` |
 | `doc-curator` | 監査 | docs | 監査のみ | sonnet | ops | 文書の肥大化・陳腐化・重複を外部実体に基づき監査し KEEP/TRIM/DELETE/CONSOLIDATE を返す Evaluator。編集はしない。 | `/doc-declutter` |
