@@ -248,6 +248,19 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1358] 測量士 計算対策問題集（図形で解く測量士計算対策2026）の原本確認と OCR
+タグ: [領域:教材] [時期:2026-12] [種類:制作] [起票:2026-12-02]
+
+起点: 図形で解く測量士 計算対策問題集（surveyor-calc-zukei-2026、649頁）の原本 PDF は p0001〜p0040 が同一の画像で、機械 OCR を保留している。他の頁の文字起こしも未着手（check-reference-book-pages が残り 649 頁を指摘）。
+
+やること:
+1. 運営者が Drive の原資料PDF/書籍/surveyor-calc-zukei-2026__図形で解く測量士計算対策2026 の原本を確かめ、正しい PDF か（重複撮影・取り違え）を判定する。
+2. 正しい PDF なら build-reference-book-pages で頁画像を作り、/pdf-to-mdx --scanned で機械 OCR する。差し替えが必要なら原本を入れ直す。
+3. OCR 後に .claude/state/content-expansion.json の surveyor-calc-zukei-2026（現在は原典待ちの 1 論点）を章・節の論点へ展開する。
+
+完了条件: npm run check-reference-book-pages が PASS し、config/reference-sources.json の当該書籍の bookBundle.ocrPending を外す。
+
+
 ### [DN-1355] note の売上の取得が、まだ販売の無い月で ABORT し、毎月の頭に土曜の収集が失敗になる
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
