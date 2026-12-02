@@ -2844,6 +2844,33 @@ const MAGAZINES_RAW = {
     price: '¥3,480（分野別マガジン＋計算の型20・単品合計¥4,460、約22%OFF）',
     badge: 'note 限定 合格パック',
   },
+  // 2026-12-02 作成（未公開）。
+  'surveyor-gozen-gogo-pack': {
+    id: 'surveyor-gozen-gogo-pack',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/mc48e18e91c1e',
+    qualification: 'surveyor',
+    title: '測量士｜午前＋午後 合格パック（午前 過去問PDF＋午後 まるごと合格パック）',
+    description: '測量士試験の午前（択一式）と午後（記述式）を1つにしたパック。午前の過去問PDF（全140問）と、午後のまるごと合格パック（分野別マガジン＋計算の型20）。単品合計¥4,960が¥3,980。',
+    shortTitle: '測量士 午前＋午後 合格パック',
+    shortDescription: '午前の過去問PDF＋午後のまるごと合格パック。単品合計¥4,960が¥3,980。',
+    price: '¥3,980（午前 過去問PDF＋午後 まるごと合格パック・単品合計¥4,960、約20%OFF）',
+    badge: 'note 限定 合格パック',
+    noteTitle: '測量士｜午前＋午後 合格パック',
+  },
+  // 2026-12-02 原稿作成（未公開）。PDF は build-takuitsu-pdf.mjs（spec=content/note/測量士/午前-過去問PDF/spec.json）。
+  'surveyor-gozen-pdf': {
+    id: 'surveyor-gozen-pdf',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n6a476ebdfea1',
+    qualification: 'surveyor',
+    title: '測量士 午前｜過去問PDF（令和4〜8年 全140問・全選択肢解説）',
+    description: '測量士試験の午前（択一式）の令和4〜8年 全5年分・140問を収録。全選択肢の正誤の理由と、計算問題の途中式を解説したA4印刷用PDF。問題冊子・解答解説の分冊つき。',
+    shortTitle: '測量士 午前 過去問PDF',
+    shortDescription: '午前の令和4〜8年 全140問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
   // 2026-10-28 公開（n1ac56686482b・¥1,480・境界=計算の型20）（DN-0899）。
   'surveyor-keisan-20': {
     id: 'surveyor-keisan-20',
@@ -2858,6 +2885,49 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 教材',
   },
   // </generated:products surveyor>
+
+  // <generated:products assistant-surveyor> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-02 原稿作成（未公開・境界=多角測量｜誤差と標準偏差の計算）。根拠は令和4〜8年の過去問解説のみ。
+  'assistant-surveyor-anki-note': {
+    id: 'assistant-surveyor-anki-note',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nd2bcabefd5d4',
+    qualification: 'assistant-surveyor',
+    title: '測量士補｜直前暗記ノート（一問一答100問・令和4〜8年の頻出論点と計算の型）',
+    description: '測量士補の択一式で5年に3回以上出た論点を、分野別の一問一答100問に整理した暗記ノート。計算の型つき。最初の分野（法規）は無料。',
+    shortTitle: '測量士補 直前暗記ノート',
+    shortDescription: '5年で3回以上出た論点を一問一答100問に。法規は無料。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
+  // 2026-12-02 作成（未公開）。
+  'assistant-surveyor-chokuzen-pack': {
+    id: 'assistant-surveyor-chokuzen-pack',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m7f5ec036d7af',
+    qualification: 'assistant-surveyor',
+    title: '測量士補｜直前パック（過去問PDF 全140問＋直前暗記ノート）',
+    description: '測量士補の択一式を直前期に2点で仕上げるパック。令和4〜8年 全140問の過去問PDF（全選択肢解説）と、一問一答100問の直前暗記ノート。単品合計¥2,460が¥1,980。',
+    shortTitle: '測量士補 直前パック',
+    shortDescription: '過去問PDF 全140問＋暗記100問の2点セット、単品合計¥2,460が¥1,980。',
+    price: '¥1,980（過去問PDF＋暗記ノート・単品合計¥2,460、約20%OFF）',
+    badge: 'note 限定 直前パック',
+    noteTitle: '測量士補｜直前パック',
+  },
+  // 2026-12-02 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/測量士補/過去問PDF/spec.json）。
+  'assistant-surveyor-pdf': {
+    id: 'assistant-surveyor-pdf',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nc51711736b6f',
+    qualification: 'assistant-surveyor',
+    title: '測量士補｜過去問PDF（令和4〜8年 全140問・全選択肢解説）',
+    description: '測量士補試験の令和4〜8年 全5年分・140問を収録。全選択肢の正誤の理由と、計算問題の途中式を解説したA4印刷用PDF。問題冊子・解答解説の分冊つき。',
+    shortTitle: '測量士補 過去問PDF',
+    shortDescription: '令和4〜8年 全140問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products assistant-surveyor>
 
   // <generated:products pavement-1> config/products.json から生成（npm run product -- gen）。手で直さない
   // 2026-10-28 公開（マガジン mc26a56a3a7c5・¥2,480）。序章 na287266cf068 と 3 本を収録（DN-0899）。

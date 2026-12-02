@@ -61,6 +61,11 @@
       },
       {
         "theme": "surveyor",
+        "pathPrefix": "測量士補/",
+        "why": "測量士補の note（過去問PDF・直前暗記ノート・直前パック）"
+      },
+      {
+        "theme": "surveyor",
         "pathPrefix": "測量士/",
         "why": "測量士・測量士補の note（午後記述の分野別マガジン・計算の型）"
       },
