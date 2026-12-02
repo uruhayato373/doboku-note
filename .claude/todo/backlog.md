@@ -248,6 +248,15 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1370] note を読む検査が共通部品を使わず、取得失敗を 0 件と数える
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: note の API とマガジン台帳を独自に読む検査を共通部品へ寄せ、取得失敗を欠測として扱う。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `scripts/checks/check-note-live-tags.mjs:53,64` と `audit-note-funnel.mjs:33,163` が curl で note API を独自に取り、error を見ずにタグ 0 件・空の本文として数える（`note-api.mjs:37` は curlJson を唯一の実装と明記）。(2) note-magazines.ts の独自パーサーが 3 つ（check-magazine-membership・verify-note-magazines・audit-note-funnel）あり区切りの解釈が違う。build-note-published-index は CLI の check-magazine-membership から parseSoT を import している。
+やること: (1) 2 本を note-api の fetchNote 系に置き換え、取得失敗は検査不成立にする。(2) `scripts/lib/note-catalog.mjs` を新設してパーサーを 1 つにし（または products.json の loadProducts を読む）、3 か所と build から使う。
+完了条件: API の error 応答で 0 件ではなく取得失敗と出るテスト、パーサーが 1 実装（grep）。
+
+
 ### [DN-1368] 商品の販売台帳で、建設部門とココナラの行が送客先 ID に結びつかない
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
