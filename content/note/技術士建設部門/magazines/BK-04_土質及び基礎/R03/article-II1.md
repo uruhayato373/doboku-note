@@ -9,7 +9,8 @@ noteUrl: "https://note.com/dobokunote/n/nace4835eedb8"
 noteId: "nace4835eedb8"
 title: "技術士 建設部門｜土質及び基礎 R03 選択科目II-1 模範解答（全4設問）"
 notePublishedAt: "2026-06-16"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜土質及び基礎 R03 選択科目II-1 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

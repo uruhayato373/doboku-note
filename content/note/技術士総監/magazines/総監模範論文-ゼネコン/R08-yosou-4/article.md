@@ -9,7 +9,8 @@ noteId: "nd141e59ed12a"
 title: "令和8年度 総監記述式 模範論文｜ゼネコン版（複合災害・災害復旧／R8予想④）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"
@@ -235,8 +236,8 @@ R8 予想テーマ × ゼネコン施工者ペルソナでは、以下の 4 点�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-general-contractor-r08-yosou-4) — ゼネコン A 案・B 案で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-general-contractor-r08-yosou-4) — ゼネコン版特有の「安全 × 経済性」「情報 × 安全」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-general-contractor-r08-yosou-4&utm_term=nd141e59ed12a) — ゼネコン A 案・B 案で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-general-contractor-r08-yosou-4&utm_term=nd141e59ed12a) — ゼネコン版特有の「安全 × 経済性」「情報 × 安全」トレードオフの解決フレーム集
 
 ---
 

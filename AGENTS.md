@@ -85,7 +85,7 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 
 ### 4. ゴール駆動で実行する
 - タスク着手前に「何が通れば完了か」を定義する。通常は担当 AI が調査→実装→検証まで完結する（[共同開発](.claude/knowledge/reference/codex-division-of-labor.md)）。DN-ID は [claim](.claude/knowledge/reference/todo-lifecycle.md) で二重着手を防ぐ
-- **UI/SSR 変更**: `curl` で `<main>` + 主要キーワード（土木/技術士）を確認（なぜ: Lighthouse は SSR 破壊を捕捉できない・measurement-incidents.md 2026-W16）
+- **UI/SSR 変更**: `curl` で `<main>` + 主要キーワード（土木/技術士）を確認（Lighthouse は SSR 破壊を捉えない）
 - **deploy**: `npm run deploy:main` で昇格する。失敗で止まるので、exit 0 のときだけ「完了」と報告する。exit 1 は失敗、exit 2 は検査不成立（手でつながない）
 - **コンテンツ編集完了条件**: MDX 追加・変更後は `npm run refresh-indexes` を実行してからコミット
 - **アセットの置き場は誰が使うかで決める**（サイトが配信→public R2／CI→private R2／人・手元だけ→Google Drive vault。迷ったら `/asset-route`）。画像追加・削除・OGP 供給の手順は `**/img/**` を開くと assets-images ルールが載る
@@ -110,11 +110,11 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - コードベース内に複数の書き方がある場合、平均化せず、どちらを採用するか明示してから書く。同じ判定を複数箇所に実装しない（lib に集約）
 
 ### 8. 書く前に読む
-- **提案・推奨の前に現物を確認する**: 「〜が無い／されていない」と断定する前に実物（`article.md`・frontmatter・既存 CTA・`note-magazines.ts`・公開状態）を Read し **file:line で裏取り**する。売上・計測データは「何が」起きたかは示すが「なぜ」は示さない。裏取りできないなら「未確認」と明示。計測の有無は `npm run metric-status` で確認
+- **提案・推奨の前に現物を確認する**: 「〜が無い／されていない」と断定する前に実物（`article.md`・frontmatter・既存 CTA・`note-magazines.ts`・公開状態）を Read し **file:line で裏取り**する。売上・計測データは「何が」起きたかは示すが「なぜ」は示さない。裏取りできないなら「未確認」と明示。**状態（計測・ログイン・公開）は答えるコマンドで読む**（`npm run cmd -- <語>` で探す。ログインは `auth:status -- --all`）
 - **情報の置き場（6 領域）**: `docs/`＝人が読む恒久判断／`content/`＝制作物と入力／`config/`＝事業の正本・設定／`data/`＝事業の記録／`.claude/`＝エージェント運用／`src/ tools/ scripts/`＝実装。タスクは `.claude/todo/backlog.md`（ID `DN-####`）、**GitHub Issue は使わない**。判断フロー → information-architecture.md
 - **SSOT 参照規律**: doc を移動・改名・統廃合したら参照を同一 commit で全更新（`check-doc-refs` / `check-relative-links` が止める）。スキル・エージェントを変えたら `npm run build-capability-index`（`check-doc-coupling`）。資格名・並び順は `qualification-registry.json` のみ（`check-qualification-ssot`）
 - **ドキュメント同期**: 参照・一覧・案内は機械検査（`check-doc-refs`・`check-doc-coupling`・`check-command-guidance`）が見る。`/doc-sync` は仕様を大きく変えたときに任意
-- MDX を追加・編集する前に content-authoring.md を Read する。`/schedule` で定期エージェントを作る前に `/routines` で重複・cron 衝突を確認する
+- `/schedule` で定期エージェントを作る前に `/routines` で重複・cron 衝突を確認する
 
 ### 9. テストは挙動だけでなく意図を検証する
 - **汎用の検証指示を足さない**: 「必ず最後に検証」「ダブルチェック」「サブエージェントで検証させる」は自律検証と重複して過剰検証になる。書いてよい検証は**決定的ゲートだけ**＝実行するコマンドと合格条件が特定できるもの（`curl` で `<main>`、`refresh-indexes`、`check-*` スクリプト）

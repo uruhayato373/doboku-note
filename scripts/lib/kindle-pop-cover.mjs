@@ -21,6 +21,63 @@ export function popErrors(pop) {
   return errors
 }
 
+const normText = (s) => String(s ?? '').normalize('NFKC').replace(/\s/g, '').replace(/元年/g, '1年').replace(/(令和|平成)元/g, '$11')
+  .replace(/第一次/g, '第1次').replace(/第二次/g, '第2次')
+/** 和暦の年を通し番号にする（平成 N → N、令和 N → 30 + N） */
+const yearNo = (era, n) => (era === '令和' ? 30 : 0) + Number(n)
+const yearLabel = (no) => (no > 30 ? `令和${no - 30}` : `平成${no}`)
+/** 書いてある年度の通し番号。「令和3〜8年度」のような範囲は間を全部含める */
+function yearsOf(s) {
+  const t = normText(s)
+  const out = new Set([...t.matchAll(/(令和|平成)(\d+)/g)].map((m) => yearNo(m[1], m[2])))
+  for (const m of t.matchAll(/(令和|平成)(\d+)年?度?[〜～\-–](令和|平成)?(\d+)/g)) {
+    for (let y = yearNo(m[1], m[2]); y <= yearNo(m[3] ?? m[1], m[4]); y++) out.add(y)
+  }
+  return out
+}
+const SEP = /[・、，,と及び＋+\/／]/g
+/** 片方に出たら、もう片方にも同じ組で出ていなければならない語の組（科目の範囲） */
+const SCOPE_SETS = [['基礎', '適性', '専門'], ['必須', '選択']]
+const STAGE_WORDS = ['第1次検定', '第2次検定', '第1次試験', '第2次試験', '学科試験', '実地試験']
+
+/**
+ * 表紙の文字が台帳の書名・副題と食い違っていないか。Codex に頼む前に止める（2026-11-29 運営者の指示）。
+ * 元の本の pop を写して年度の巻を作ったとき、「令和 合本」「基礎科目」のような別の本の文字が残り、生成をやり直した。
+ * 書名に無い情報（試験名の言い回し・問題数）は、書名の側に同じ種類の情報があるときだけ比べる。
+ * @param {object} pop 表紙 spec の pop
+ * @param {{ title?: string, subtitle?: string } | null} book loadKindleCatalog() の行
+ */
+export function popCatalogErrors(pop, book) {
+  if (!book?.title) return ['台帳にこの本の書名が無い。表紙の文字と照合できないので生成しない']
+  const catalog = normText(`${book.title}／${book.subtitle ?? ''}`)
+  const drawn = normText(popTexts(pop).join('／'))
+  const errors = []
+  if (!catalog.replace(SEP, '').includes(normText(pop.title).replace(SEP, ''))) errors.push(`pop.title「${pop.title}」が書名・副題に無い`)
+  const bookYears = yearsOf(catalog)
+  const popYears = yearsOf(drawn)
+  if (bookYears.size) {
+    for (const y of popYears) if (!bookYears.has(y)) errors.push(`表紙の年度「${yearLabel(y)}」が書名・副題の年度（${[...bookYears].map(yearLabel).join('・')}）に無い`)
+    if (bookYears.size === 1 && !popYears.size) errors.push(`書名の年度「${yearLabel([...bookYears][0])}」が表紙の文字に無い（丸い印か帯に入れる）`)
+  }
+  if (drawn.includes('合本') !== catalog.includes('合本')) errors.push(`「合本」の表示が食い違う（表紙 ${drawn.includes('合本') ? 'あり' : 'なし'}・書名 ${catalog.includes('合本') ? 'あり' : 'なし'}）`)
+  for (const [mark, words] of [['上', ['上巻', '（上）']], ['下', ['下巻', '（下）']]]) {
+    const inPop = words.some((w) => drawn.includes(normText(w)))
+    const inBook = words.some((w) => catalog.includes(normText(w)))
+    if (inPop !== inBook) errors.push(`${mark}巻の表示が食い違う（表紙 ${inPop ? 'あり' : 'なし'}・書名 ${inBook ? 'あり' : 'なし'}）`)
+  }
+  const bookStages = STAGE_WORDS.filter((w) => catalog.includes(w))
+  if (bookStages.length) for (const w of STAGE_WORDS) if (drawn.includes(w) && !bookStages.includes(w)) errors.push(`表紙の「${w}」が書名の「${bookStages.join('・')}」と違う`)
+  const bookCounts = [...catalog.matchAll(/全(\d+)問/g)].map((m) => m[0])
+  if (bookCounts.length) for (const m of drawn.matchAll(/全(\d+)問/g)) if (!bookCounts.includes(m[0])) errors.push(`表紙の「${m[0]}」が書名・副題の「${bookCounts.join('・')}」と違う`)
+  for (const set of SCOPE_SETS) {
+    const b = set.filter((w) => catalog.includes(w))
+    if (!b.length) continue
+    const a = set.filter((w) => drawn.includes(w))
+    if (a.join() !== b.join()) errors.push(`科目の範囲が食い違う（表紙 ${a.join('・') || 'なし'}／書名 ${b.join('・')}）`)
+  }
+  return errors
+}
+
 /** 表紙に描く文字の全部（目視の照合表に使う） */
 export function popTexts(pop) {
   return [pop.kicker, pop.title, pop.titleSub, ...(pop.badge ?? []), pop.redBand, pop.navyBand, pop.footer ?? DEFAULT_FOOTER].filter(Boolean)

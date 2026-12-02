@@ -7,7 +7,7 @@ utmCampaign: 99-human-resource-management
 noteUrl: https://note.com/dobokunote/n/nb010cafe207b
 noteId: "nb010cafe207b"
 title: "技術士 総監｜人的資源管理 キーワード精読ガイド｜択一・記述直結"
-price: 500
+price: 1480
 noteMagazine: 総監テキスト精読ガイド
 cover:
   variant: crop-safe-v4

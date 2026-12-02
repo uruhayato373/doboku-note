@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜都市計画コンサル版
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-都市計画コンサル
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜都市計画コンサル"
@@ -232,8 +233,8 @@ R8 予想テーマ × 都市計画コンサルペルソナでは、以下の 4 �
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r08-yosou-5) — 立地適正化・市街地整備のパターンで R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r08-yosou-5) — 都市計画特有の「情 × 経」「情 × 社環」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r08-yosou-5&utm_term=nb00fd908b43d) — 立地適正化・市街地整備のパターンで R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r08-yosou-5&utm_term=nb00fd908b43d) — 都市計画特有の「情 × 経」「情 × 社環」トレードオフの解決フレーム集
 
 ---
 

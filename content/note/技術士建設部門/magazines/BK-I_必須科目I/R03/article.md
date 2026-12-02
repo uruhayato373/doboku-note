@@ -9,7 +9,8 @@ noteUrl: "https://note.com/dobokunote/n/nb1ddc4eb7622"
 noteId: "nb1ddc4eb7622"
 title: "技術士 建設部門｜必須科目 I R03 模範解答"
 notePublishedAt: "2026-06-20"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜必須科目 I R03 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

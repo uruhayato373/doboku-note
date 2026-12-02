@@ -284,14 +284,15 @@ export function kdpMonthFacts({ entry, catalogBooks = [], qualificationOf = () =
   const period = { startDate: entry?.range?.start, endDate: entry?.range?.end };
   if (!validDay(period.startDate) || !validDay(period.endDate)) return [];
   const expectedBookIds = kdpLiveBookIdsAsOf(catalogBooks, period.endDate);
-  const expected = new Set(expectedBookIds);
+  // 合算は catalog の全冊（後で非公開にした本も、対象月に売れていれば数える）。母数（完全性）は対象月末までの LIVE のみ。
+  const known = new Set(catalogBooks.map(book => book.id));
   const books = Array.isArray(entry.books) ? entry.books : [];
   const found = new Set(books.map(book => book.bookId).filter(Boolean));
   const matched = expectedBookIds.filter(id => found.has(id)).length;
   const coverage = entry.estimated === false && expectedBookIds.length > 0 && matched === expectedBookIds.length ? 'complete' : 'partial';
   const note = `${entry.estimated ? '推計値' : '確定値'}。doboku-note書籍 ${matched}/${expectedBookIds.length} 冊（対象月末までにLIVE）をcatalogへ紐付け（共有KDP口座の他サイト書籍は除外）。販売額・入金額ではない。`;
   const sum = list => list.reduce((total, book) => total + (Number(book.royalty) || 0), 0);
-  const facts = [sourceFact('kdpRoyalty', sum(books.filter(book => expected.has(book.bookId))), period, path, 'all', coverage, `${note} 共有口座全体の合計は使わず、書籍別行を合算。`)];
+  const facts = [sourceFact('kdpRoyalty', sum(books.filter(book => known.has(book.bookId))), period, path, 'all', coverage, `${note} 共有口座全体の合計は使わず、書籍別行を合算。`)];
   for (const qualification of qualifications) {
     const selected = books.filter(book => qualificationOf(book.bookId) === qualification);
     facts.push(sourceFact('kdpRoyalty', sum(selected), period, path, qualification, coverage, `${note} 書籍IDの資格帰属で集計。`));
@@ -433,9 +434,11 @@ export function sourceFacts(root, c, period) {
     const logByRoom = new Map(log.map(order => [String(order.talkroomId), order]));
     const fullScan = snapshot.status === 'ok' && snapshot.scan?.tabsOk === snapshot.scan?.tabsTotal && snapshot.scan?.tabsTotal > 0;
     const mapped = orders.every(order => Number.isInteger(order.priceYen) && order.priceYen >= 0 && logByRoom.has(String(order.talkroomId)));
-    const coverage = fullScan && mapped ? 'complete' : 'partial';
+    // 取得が期間末より前なら、その後の受注を知らない。取得日が期間末の翌日以降のときだけ complete にする
+    const fetchedAfterPeriod = Boolean(snapshot.fetchedAt) && jst(snapshot.fetchedAt) > period.endDate;
+    const coverage = fullScan && mapped && fetchedAfterPeriod ? 'complete' : 'partial';
     const sourcePeriod = period;
-    const note = `取引管理 ${snapshot.scan?.tabsOk ?? 0}/${snapshot.scan?.tabsTotal ?? 0} タブ・対象月 ${orders.length} 件を受注の記録へ突合。キャンセルは除外。`;
+    const note = `取引管理 ${snapshot.scan?.tabsOk ?? 0}/${snapshot.scan?.tabsTotal ?? 0} タブ・対象月 ${orders.length} 件を受注の記録へ突合。キャンセルは除外。${fetchedAfterPeriod ? '' : `取得 ${snapshot.fetchedAt ? jst(snapshot.fetchedAt) : '不明'} は期間末より前で、その後の受注は含まない。`}`;
     put('coconalaOrders', orders.length, sourcePeriod, cocoOrdersPath, 'all', coverage, note);
     put('coconalaRevenue', orders.reduce((sum, order) => sum + (Number(order.priceYen) || 0), 0), sourcePeriod, cocoOrdersPath, 'all', coverage, `${note} 手数料控除前。`);
     for (const qualification of c.qualifications.map(q => q.id)) {

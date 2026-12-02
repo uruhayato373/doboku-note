@@ -1,5 +1,9 @@
 #!/usr/bin/env node
-/** Windows・Mac共通のPlaywright認証profile診断・login・status・安全移行CLI。 */
+/**
+ * Windows・Mac共通のPlaywright認証profile診断・login・status・安全移行CLI。
+ * npm run auth:status -- --all — ログインの状態・資格情報（キーチェーン、stats47 と共用の項目を含む）の有無・自動の入り直しの可否・最後の結果・失敗印を 1 コマンドで答える。
+ *   grep や security で即席に調べて「キーチェーン未登録」と誤らない。値は出さない。エージェントのセッションで見つからないときは「無し」でなく「未確認」。
+ */
 // npm run auth:migrate — 旧置き場のプロファイルを新 root へコピー（既定 dry-run・--commit。Cookie が最新の候補を選び、キャッシュは運ばない）
 // npm run auth:doctor — Playwright auth root の診断（Windows は旧 %LOCALAPPDATA% と Codex(MSIX) サンドボックスの取り残しも警告）
 import {
@@ -36,6 +40,7 @@ import { escapeRegExp } from '../lib/regexp-escape.mjs';
 
 import { importSharedState, recordAuthStatus } from '../lib/auth-session-refresh.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { authStatusExtras } from '../lib/auth-status-view.mjs';
 
 export { REPO_ROOT };
 
@@ -470,7 +475,12 @@ export async function executeAuthCommand(argv, context = {}) {
   if (args.command === 'status') {
     const ids = args.all ? serviceIds(context) : serviceIds(context, args.service);
     const results = [];
-    for (const service of ids) results.push(await statusAuthService(context, service));
+    const services = loadAuthRegistry({ cwd: context.repoRoot ?? REPO_ROOT }).services;
+    for (const service of ids) {
+      const result = await statusAuthService(context, service);
+      // 既存の欄はそのまま。資格情報・自動の入り直し・最後の結果・失敗印を足す（資格情報は有無だけ・値は読まない）
+      results.push({ ...result, ...authStatusExtras(service, services[service], authOptions(context), { env: context.env, platform: context.platform, exec: context.exec }) });
+    }
     return { ok: results.every((item) => item.ok), command: 'status', results };
   }
   throw new Error(`未知のcommand: ${args.command}`);

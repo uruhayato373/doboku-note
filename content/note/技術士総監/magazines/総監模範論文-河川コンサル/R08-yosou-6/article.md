@@ -9,7 +9,8 @@ noteId: "nd366d9af68b0"
 title: "令和8年度 総監記述式 模範論文｜河川コンサル版（経済安保・供給網強靱化／R8予想⑥）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -235,8 +236,8 @@ R8 予想テーマ × 河川コンサルペルソナでは、以下の 4 点が�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-6) — 河川コンサルの A 案・B 案で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-6) — 河川コンサル特有の「情 × 経」「人 × 経」「経 × 社環」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-6&utm_term=nd366d9af68b0) — 河川コンサルの A 案・B 案で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-consultant-r08-yosou-6&utm_term=nd366d9af68b0) — 河川コンサル特有の「情 × 経」「人 × 経」「経 × 社環」トレードオフの解決フレーム集
 
 ---
 

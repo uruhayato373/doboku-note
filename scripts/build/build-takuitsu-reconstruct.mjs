@@ -31,6 +31,10 @@ import { readJson } from '../lib/json-io.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
+import { headingBandCss } from '../lib/kindle-heading-band.mjs'
+import { SECTION_BREAK_CSS } from '../lib/kindle-section-break.mjs'
+import { mdToXhtml } from '../lib/kindle-md.mjs'
+import { ANSWER_CSS, answerHead } from '../lib/kindle-answer-style.mjs'
 
 // 電子書籍（Kindle）→ サイトの UTM は契約（config/utm-templates.json の ebook.kindle）。campaign は書籍 ID の小文字、
 // content は置き場所（next＝学習をさらに進めたい方へ・author＝著者プロフィール）。DN-0947
@@ -625,6 +629,8 @@ ul.expl li { margin-bottom: 0.7em; padding-left: 1.6em; text-indent: -1.6em; }
 .ok { font-weight: bold; color: #2f7a3e; }
 .ng { font-weight: bold; color: #a33333; }
 .dup { font-size: 0.85em; color: #666; }
+.tbl { border-collapse: collapse; margin: 0.8em 0; font-size: 0.95em; }
+.tbl td { border: 1px solid #999; padding: 0.2em 0.5em; }
 .cover-title { text-align: center; margin-top: 25%; }
 .cover-title h1 { border: none; font-size: 1.9em; color: #7a3e0c; }
 .cover-title .sub { font-size: 1.3em; margin-top: 0.5em; }
@@ -663,8 +669,9 @@ function questionXhtml(ch, item, idx) {
   const parts = [
     `<p class="chapnav">${ch.n}. ${xesc(ch.label)}（問 ${idx + 1}/${ch.items.length}）</p>`,
     `<div class="qhead"><span class="qno">問 ${idx + 1}</span><span class="qtag">［${xesc(qTag(q))}］</span></div>`,
-    `<p class="qbody">${xinline(q.body)}</p>`,
-    `<ol class="opts">${opts}</ol>`,
+    // 組合せ問題は本文に表や箇条書きを持つ。そのまま 1 段落にすると記号のまま印字される
+    /^\s*(\||- )/m.test(q.body) ? `<div class="qbody">${mdToXhtml(q.body)}</div>` : `<p class="qbody">${xinline(q.body)}</p>`,
+    ...(opts ? [`<ol class="opts">${opts}</ol>`] : []),
     '<p class="turn">正答・解説は次のページ ▶</p>',
   ]
   return xhtmlDoc(`問 ${idx + 1}［${qTag(q)}］`, parts.join('\n'))
@@ -677,7 +684,7 @@ function answerXhtml(ch, item, idx) {
   const { q, dupYears } = item
   const parts = [
     `<p class="chapnav">${ch.n}. ${xesc(ch.label)}（問 ${idx + 1}/${ch.items.length}）　［${xesc(qTag(q))}］</p>`,
-    `<p class="ansband">正答　${q.correct}</p>`,
+    answerHead(`正答　${q.correct}`),
   ]
   const expls = [...(q.optionExplanations || [])]
     .filter((e) => e.text && e.text.trim())
@@ -710,6 +717,10 @@ function renderEpub(model, outDir) {
 <strong>発行</strong>　${xesc(PUBLISHER)}</p></div>`)
   const introPage = xhtmlDoc('本書の使い方',
     `<div class="front"><h1>本書の使い方</h1>
+<p><strong>こんな人に</strong></p>
+<ul><li>${xesc(t.examLabel)}の「${xesc(t.label)}」を固めたい方</li><li>年度別でなく、同じ論点をまとめて演習したい方</li></ul>
+<p><strong>この本でわかること</strong></p>
+<ul><li>「${xesc(t.label)}」で繰り返し問われる論点と、覚える正しい知識のまとめ</li><li>論点ごとに並べ直した過去問（${YEAR_RANGE}）と選択肢ごとの正誤</li></ul>
 <p>本書は ${xesc(t.examLabel)}「${xesc(t.label)}」の択一過去問（${YEAR_RANGE}）を、<strong>年度別ではなく論点別</strong>に解体・再構成した暗記特化教材です。</p>
 <p>同じ論点の問題を年度をまたいで連続演習することで「どこが繰り返し問われるか」が体で分かります。各論点の冒頭には、過去問の正答選択肢から抽出した<strong>「論点まとめ（覚える正しい知識）」</strong>を配置しました。生の年度別過去問では得られない、横断・体系化された一冊です。</p>
 <p>1問ごとに「問題 → ページをめくって正答・解説」の順に進みます。正答・解説ページでは、各選択肢の記述が適当なものを<strong>○</strong>、誤っているものを<strong>×</strong>で示しています。</p>
@@ -774,7 +785,7 @@ function renderEpub(model, outDir) {
         description: `${t.examLabel}「${t.label}」の択一過去問（${YEAR_RANGE}）を論点別に再構成した暗記特化教材。`,
         rights: CREDIT_BODY,
       },
-      css: EPUB_CSS,
+      css: EPUB_CSS + headingBandCss('civil-construction-1') + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
     },
     { outDir, fileName: `${t.key}.epub` },
@@ -809,6 +820,10 @@ function renderGoubonEpub(models, outDir) {
 <strong>発行</strong>　${xesc(PUBLISHER)}</p></div>`)
   const introPage = xhtmlDoc('本書の使い方',
     `<div class="front"><h1>本書の使い方</h1>
+<p><strong>こんな人に</strong></p>
+<ul><li>${xesc(GOUBON.examLabel)}の択一を一冊で固めたい方</li><li>年度別でなく、同じ論点をまとめて演習したい方</li></ul>
+<p><strong>この本でわかること</strong></p>
+<ul><li>繰り返し問われる論点と、覚える正しい知識のまとめ</li><li>論点ごとに並べ直した過去問（${YEAR_RANGE}）と選択肢ごとの正誤</li></ul>
 <p>本書は ${xesc(GOUBON.examLabel)}の択一過去問（${YEAR_RANGE}）を、<strong>年度別ではなく論点別</strong>に解体・再構成した暗記特化教材の<strong>全科目合本</strong>です。${models.map((m) => `「${xesc(m.theme.label)}」`).join('')}の6科目・全${totalQ}問を1冊に収録しています。</p>
 <p>同じ論点の問題を年度をまたいで連続演習することで「どこが繰り返し問われるか」が体で分かります。各論点の冒頭には、過去問の正答選択肢から抽出した<strong>「論点まとめ（覚える正しい知識）」</strong>を配置しました。</p>
 <p>1問ごとに「問題 → ページをめくって正答・解説」の順に進みます。正答・解説ページでは、各選択肢の記述が適当なものを<strong>○</strong>、誤っているものを<strong>×</strong>で示しています。</p>
@@ -873,7 +888,7 @@ function renderGoubonEpub(models, outDir) {
         description: `${GOUBON.examLabel}の択一過去問（${YEAR_RANGE}）を論点別に再構成した暗記特化教材の全科目合本（6科目・全${totalQ}問）。`,
         rights: CREDIT_BODY,
       },
-      css: EPUB_CSS,
+      css: EPUB_CSS + headingBandCss('civil-construction-1') + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
     },
     { outDir, fileName: 'goubon.epub' },

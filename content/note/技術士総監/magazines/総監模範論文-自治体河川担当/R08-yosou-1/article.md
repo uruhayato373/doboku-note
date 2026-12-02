@@ -8,7 +8,8 @@ noteId: nb6d3380a2467
 title: "令和8年度 総監記述式 模範論文｜自治体 河川担当版（気候変動適応・流域治水／R8予想①）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体河川担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 河川担当"
@@ -217,8 +218,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r08-1) — 堤防維持管理・河川改修で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r08-1) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r08-1&utm_term=nb6d3380a2467) — 堤防維持管理・河川改修で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r08-1&utm_term=nb6d3380a2467) — 各トレードオフの解決フレーム集
 
 ---
 

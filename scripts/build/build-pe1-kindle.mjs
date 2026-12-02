@@ -21,12 +21,24 @@
 //   markdown（見出し/番号付き選択肢/箇条書き/表/引用）→ 最小レンダラで XHTML 化
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
-import { resolve, basename, dirname } from 'node:path'
+import { resolve, basename, dirname, join } from 'node:path'
 import { writeEpub, xhtmlDoc, xesc } from '../lib/epub-writer.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
 import { stripTags } from '../lib/strip-markup.mjs';
+import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
+import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
+import { fitFigures, KINDLE_FIGURE_WIDTH_PATH } from '../lib/kindle-figure.mjs'
+import { cleanupMdx, collapseRules } from '../lib/kindle-cleanup.mjs'
+import { splitTex } from '../lib/kindle-math-split.mjs'
+import { ANSWER_CSS, styleAnswers } from '../lib/kindle-answer-style.mjs'
+
+/** 図の src → 高さ/幅（画像を取り込むときに記録する） */
+const figureRatios = new Map()
+/** 図の src → 文字の大きさに合わせた表示幅（em） */
+const figureEms = new Map()
+const figureWidths = JSON.parse(readFileSync(join(REPO, KINDLE_FIGURE_WIDTH_PATH), 'utf8'))
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -35,7 +47,7 @@ const PUBLISHER = 'doboku-note'
 const DEFAULT_EXAM = '技術士第一次試験'
 const DEFAULT_ISSUER = '公益社団法人 日本技術士会'
 const creditBody = (examName, issuer = DEFAULT_ISSUER) =>
-  `${issuer}が実施する${examName}の過去問題を出典としています。問題文の著作権は出典元に帰属します。解答・解説および科目別・複数年度の編集・再構成は著者によるものです。`
+  `${issuer}が実施する${examName}の過去問題を出典としています。問題文の著作権は出典元に帰属します。解答・解説および編集・再構成は著者によるものです。`
 const DISCLAIMER =
   '本書は正確を期して作成していますが、内容を保証するものではありません。法令・制度は改正されることがあるため、受験にあたっては必ず最新の一次情報をご確認ください。'
 
@@ -108,6 +120,13 @@ async function preprocess(body, articleDir, images, imageSrc) {
   // RelatedKeywords（関連キーワードリンク）は items={[...]} を含む自己完結タグで、
   // 未処理だと解説末尾に生の JSX/JSON が露出する（全 D/B 本で漏出を QA が検出）。
   out = out.replace(/<RelatedKeywords[\s\S]*?\/>/g, '')
+  // サイトの別ページへの導線だけの節と段落は Kindle では行き先が無いので除く（サイトの原稿には残す）。
+  // 「## 論点の出題傾向」は頻出論点ランキングへの案内の節で、残すと章の問題数（h2 の数）も 1 つ多くなる。
+  // 解答速報の案内（令和8年度の自己採点ページへ送る段落）も同じ扱い（2026-11-28 Kindle 再編の QA で検出）
+  // 本文の途中にある MDX の import 行は Kindle では文字として印字される（2026-11-29・2級一次の 5 冊で発生）
+  out = out.replace(/^import [^\n]*from ['"][^'"\n]+['"];?[ \t]*\n?/gm, '')
+  out = out.replace(/^## 論点の出題傾向\n[\s\S]*?(?=^## |(?![\s\S]))/m, '')
+  out = out.replace(/^[^\n]*解答速報[^\n]*\n?/gm, '')
   // 関連記事の導線（サイトの別ページへのリンク集）。Kindle では行き先が無いので除く（2026-11-28 に g-01 の元記事へ入り、ビルドが止まった）
   out = out.replace(/<SeeAlso[\s\S]*?\/>/g, '')
   // CareerAffiliate（転職アフィリの広告枠）はサイト専用。未処理だと生 JSX が本文に露出し、
@@ -124,6 +143,10 @@ async function preprocess(body, articleDir, images, imageSrc) {
     const title = (props.match(/title="((?:[^"\\]|\\.)*)"/) || [])[1] || ''
     return `\n\n${title ? `**${title}**\n\n` : ''}${inner.trim()}\n\n`
   })
+
+  // 図のキャプション（<p className="text-center">図 …</p>）は中央寄せの段落へ。未処理だと JSX の文字列がそのまま本文に出る
+  // （2026-11-28 1級土木 第1次検定の年度別の巻の QA で検出・81 か所）
+  out = out.replace(/<p className="text-center">([\s\S]*?)<\/p>/g, (_, t) => push(`<p class="cap">${xesc(t.trim())}</p>`))
 
   // 画像 → img（webp/png/svg は sharp で JPEG 化して同梱）。
   // `<ArticleImage .../>`（総監・技術士系）と生の `<img .../>`（1級土木 primary-* 等）の
@@ -150,7 +173,7 @@ async function preprocess(body, articleDir, images, imageSrc) {
     // media-type=image/jpeg と実体一致のため素通り。2026-07-20 b-heisei 出版不能の真因）
     const jpgName = basename(local).replace(/\.(svg|webp|png|jpg|jpeg)$/i, '.jpg')
     const href = `img/${artId}-${jpgName}`
-    imgTasks.push({ local, href })
+    imgTasks.push({ local, href, src })
     return push(`<div class="fig"><img src="${href}" alt="${xesc(alt)}"/></div>`)
   })
 
@@ -181,12 +204,16 @@ async function preprocess(body, articleDir, images, imageSrc) {
   const blocks = [...out.matchAll(/\$\$([\s\S]+?)\$\$/g)]
   for (const m of blocks) {
     hasMath = true
-    out = out.replace(m[0], push(`<div class="math">${await mathToMathml(m[1], true)}</div>`))
+    // 長い式は 1 つの MathML だと右端で切れるので、分けた式を並べて折り返せるようにする
+    const parts = splitTex(m[1])
+    const mathml = parts.length === 1 ? await mathToMathml(m[1], true) : (await Promise.all(parts.map((t) => mathToMathml(`\\displaystyle ${t}`, false)))).join(' ')
+    out = out.replace(m[0], () => push(`<div class="math">${mathml}</div>`))
   }
   const inlines = [...out.matchAll(/\$([^$\n]+?)\$/g)]
   for (const m of inlines) {
     hasMath = true
-    out = out.replace(m[0], push(await mathToMathml(m[1], false)))
+    const mathml = (await Promise.all(splitTex(m[1]).map((t) => mathToMathml(t, false)))).join(' ')
+    out = out.replace(m[0], () => push(mathml))
   }
 
   // 画像変換（sharp・重複 href は1回だけ）。href は年度スコープ付きで一意なので、
@@ -203,6 +230,9 @@ async function preprocess(body, articleDir, images, imageSrc) {
     const { default: sharp } = await import('sharp')
     const buf = await sharp(t.local).flatten({ background: '#ffffff' }).jpeg({ quality: 88 }).toBuffer()
     images.set(t.href, buf)
+    const meta = await sharp(buf).metadata()
+    figureRatios.set(t.href, meta.height / meta.width)
+    if (figureWidths[t.src]) figureEms.set(t.href, figureWidths[t.src])
     imageSrc.set(t.href, t.local)
   }
 
@@ -225,7 +255,7 @@ async function preprocess(body, articleDir, images, imageSrc) {
 const inlineMd = (s) => xesc(s.replace(/\[([^\]\n]+)\]\([^)\s]+\)/g, '$1')).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 
 function mdToXhtml(text) {
-  const lines = text.split('\n')
+  const lines = cleanupMdx(text).split('\n')
   const html = []
   let para = []
   let ul = []
@@ -237,8 +267,9 @@ function mdToXhtml(text) {
   const flushTable = () => {
     if (!table.length) return
     const rows = table
-      .filter((r) => !/^\|[\s:-]+\|/.test(r))
-      .filter((r) => !/^[|\s:-]+$/.test(r))
+      // 区切り行（|---|:---:|）だけを除く。先頭のセルが空の見出し行（|  | (ア) | (イ) |）を区切り行と
+      // 取り違えて落とすと、組合せ問題の列名が消えて解けなくなる（2026-11-28 総監 択一 b-r02〜r06 の QA で検出）
+      .filter((r) => !r.replace(/^\||\|$/g, '').split('|').every((c) => /^\s*:?-+:?\s*$/.test(c)))
       .map((r) => r.replace(/^\||\|$/g, '').split('|').map((c) => `<td>${inlineMd(c.trim())}</td>`).join(''))
       .map((cells) => `<tr>${cells}</tr>`)
     html.push(`<table class="tbl">${rows.join('')}</table>`)
@@ -259,6 +290,7 @@ function mdToXhtml(text) {
       if (!(next && /^- /.test(next))) flushUl()
     }
     else if (/^\d+$/.test(line.trim())) { flush(); html.push(line.trim()) } // トークン単独行
+    else if (/^#{4,6} /.test(line)) { flush(); html.push(`<h4>${inlineMd(line.replace(/^#+ /, ''))}</h4>`) }
     else if (/^### /.test(line)) { flush(); html.push(`<h3>${inlineMd(line.slice(4))}</h3>`) }
     else if (/^## /.test(line)) { flush(); html.push(`<h2>${inlineMd(line.slice(3))}</h2>`) }
     else if (/^# /.test(line)) { flush(); html.push(`<h1>${inlineMd(line.slice(2))}</h1>`) }
@@ -270,7 +302,7 @@ function mdToXhtml(text) {
     else { flushUl(); flushOl(); flushTable(); para.push(line) }
   }
   flush()
-  return html.join('\n')
+  return collapseRules(html.join('\n'))
 }
 
 function restoreTokens(html, tokens) {
@@ -298,6 +330,7 @@ ol.opts li { margin-bottom: 0.3em; }
   padding: 0.4em 0.7em; margin: 0.6em 0; }
 .ep-head { margin: 0 0 0.3em; }
 .fig { text-align: center; margin: 0.8em 0; }
+.cap { text-align: center; font-size: 0.9em; color: #555; margin: 0.2em 0 0.8em; }
 .fig img { max-width: 100%; }
 .math { text-align: center; margin: 0.6em 0; }
 table.tbl { border-collapse: collapse; margin: 0.6em 0; }
@@ -327,6 +360,8 @@ async function main() {
   mkdirSync(outDir, { recursive: true })
 
   const images = new Map() // href -> Buffer(JPEG)
+  figureRatios.clear()
+  figureEms.clear()
   const imageSrc = new Map() // href -> local path（衝突検知用）
   const pages = []
 
@@ -356,7 +391,7 @@ async function main() {
       const pre = await preprocess(body, null, images, imageSrc)
       pages.push({
         id: 'p-front', href: 'p-front.xhtml', label: 'はじめに・出題傾向と学習ガイド',
-        content: xhtmlDoc('はじめに', `<div class="front">${restoreTokens(mdToXhtml(pre.text), pre.tokens)}</div>`),
+        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(restoreTokens(mdToXhtml(pre.text), pre.tokens), 'front')}</div>`),
       })
     } else {
       console.warn(`WARN: 書き下ろし前付けが未作成: ${spec.frontMatter}（出版前に kindle-book-composer で作成すること）`)
@@ -376,7 +411,7 @@ async function main() {
     const articleDir = resolve(srcPath, '..')
 
     const pre = await preprocess(body, articleDir, images, imageSrc)
-    const qCount = (body.match(/^## /gm) || []).length
+    const qCount = (pre.text.match(/^## /gm) || []).length // 前処理で除いた節（論点の出題傾向など）を数えない
     qTotal += qCount
     if (pre.hasMath) mathPages++
 
@@ -385,11 +420,13 @@ async function main() {
       id: `chap-${String(i + 1).padStart(2, '0')}`,
       href: `chap-${String(i + 1).padStart(2, '0')}.xhtml`,
       label: `${label}（${qCount}問）`,
-      content: xhtmlDoc(label, inner),
+      content: xhtmlDoc(label, markSectionBreaks(inner, 'questions')),
       properties: pre.hasMath ? 'mathml' : undefined,
     })
   }
   pages.push(reviewRequestPage())
+  // 図の大きさと位置（見出しだけ・図だけのページを減らす）
+  for (const page of pages) page.content = styleAnswers(fitFigures(page.content, figureRatios, figureEms))
 
   const resources = [...images.entries()].map(([href, data], i) => ({
     id: `img-${String(i + 1).padStart(3, '0')}`,
@@ -405,10 +442,10 @@ async function main() {
         author: AUTHOR,
         publisher: PUBLISHER,
         description: spec.description ||
-          `${spec.examName || DEFAULT_EXAM}「${spec.subtitle}」の過去問を複数年度収録し全問解説した演習書。`,
+          `${spec.examName || DEFAULT_EXAM}「${spec.subtitle}」の過去問を全問解説した演習書。`,
         rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer),
       },
-      css: EPUB_CSS,
+      css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)) + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
       resources,
     },

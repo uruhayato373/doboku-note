@@ -9,7 +9,8 @@ noteUrl: "https://note.com/dobokunote/n/n0ed4e5d4dd17"
 noteId: "n0ed4e5d4dd17"
 title: "技術士 建設部門｜土質及び基礎 R07 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-06-16"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜土質及び基礎 R07 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

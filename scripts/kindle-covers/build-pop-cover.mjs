@@ -9,11 +9,13 @@
  *       候補を 1600×2560 の JPEG にして catalog の表紙の置き場へ書き、制作記録（content/kindle/books/<id>/pop-image.json）を残し、
  *       spec に adoptedImage を足す（npm run sync-kindle-dist はこの本の表紙を作り直さない）。
  *
+ * Codex を呼ぶ前に、表紙の文字（pop）を台帳の書名・副題と照合し、食い違えば止める（popCatalogErrors）。
+ * 生成した候補が 5:8 でなければ、その場で .rejected.png にして確認用の画像を作らず、1 枚も残らなければ exit 1。
  * 採用の前に、文字の一覧と画像を 1 文字ずつ照合する（誤字・欠け・余計な文字・手指・顔と印の重なり）。
  * 合否は人か ai-image-fidelity-auditor が決める。このスクリプトは合格と言わない。
  * 採用画像の正本は private R2 の kindle-dist（node scripts/storage/asset-offload.mjs --group kindle-dist --include-untracked --commit で上げる）。
  */
-import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { dirname, join, relative, resolve } from 'node:path'
 import sharp from 'sharp'
@@ -21,7 +23,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs'
 import { generateWithCodexAsync } from '../lib/codex-image.mjs'
 import { examPalette, loadImageRules } from '../lib/image-rules.mjs'
 import { artifactRelPaths, kindleBookFile, kindleCoverSpecPath, loadKindleCatalog } from '../lib/kindle-catalog.mjs'
-import { buildKindlePopPrompt, kindleRatioOk, popErrors, popTexts } from '../lib/kindle-pop-cover.mjs'
+import { buildKindlePopPrompt, kindleRatioOk, popCatalogErrors, popErrors, popTexts } from '../lib/kindle-pop-cover.mjs'
 import { todayJst } from '../lib/jst-date.mjs'
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs'
 
@@ -43,8 +45,10 @@ const readSpec = (id) => JSON.parse(readFileSync(specPath(id), 'utf8'))
 const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex')
 const rel = (path) => relative(ROOT, path)
 
+const catalogRow = (id) => loadKindleCatalog().find((b) => b.id === id || b.id.toLowerCase() === id.toLowerCase()) ?? null
+
 function coverDest(id) {
-  const row = loadKindleCatalog().find((b) => b.id === id || b.id.toLowerCase() === id.toLowerCase())
+  const row = catalogRow(id)
   const cover = row ? artifactRelPaths(row).cover : null
   return join(ROOT, cover ?? `scripts/kindle-dist/${id}.jpg`)
 }
@@ -53,6 +57,13 @@ async function generate(id) {
   const spec = readSpec(id)
   const errors = popErrors(spec.pop)
   if (errors.length) { console.error(`ABORT ${id}: ${errors.join(' / ')}`); process.exit(1) }
+  // Codex の枠を使う前に、表紙の文字を台帳の書名・副題と照合する（元の本の pop を写した文字の残りで作り直さない）
+  const mismatch = popCatalogErrors(spec.pop, catalogRow(spec.bookId ?? id))
+  if (mismatch.length) {
+    console.error(`ABORT ${id}: 表紙の文字が台帳と食い違う。cover.json の pop か台帳の書名を直してから生成する（Codex は呼んでいない）`)
+    for (const e of mismatch) console.error(`  - ${e}`)
+    process.exit(1)
+  }
   const rules = loadImageRules(ROOT)
   if (!rules.formats.kindle) { console.error('ABORT: 画像生成の共通ルール（config.image-generation）に formats.kindle が無い'); process.exit(1) }
   const prompt = buildKindlePopPrompt(spec.pop, rules, examPalette(spec.pop.exam, ROOT))
@@ -72,9 +83,17 @@ async function generate(id) {
   })
   console.log(`[pop] ${id}: 候補 ${made.length}/${n} 枚`)
   if (!made.length) { console.error('FAIL: 画像が 1 枚も出なかった（codex の画像生成を確認）'); process.exit(1) }
+  // 縦横比が 5:8 から外れた候補は、確認用の画像を作らずにその場で外す（照合と採用の手間を使わない）
+  const usable = []
   for (const file of made) {
     const meta = await sharp(file).metadata()
-    const ok = kindleRatioOk(meta.width, meta.height)
+    if (!kindleRatioOk(meta.width, meta.height)) {
+      const rejected = file.replace(/\.png$/, '.rejected.png')
+      renameSync(file, rejected)
+      console.error(`  REJECT ${rel(rejected)}  ${meta.width}×${meta.height} は 5:8 ではない（採用不可）`)
+      continue
+    }
+    usable.push(file)
     const sheet = file.replace(/\.png$/, '-review.jpg')
     const big = await sharp(file).resize({ width: 640 }).toBuffer()
     const bigMeta = await sharp(big).metadata()
@@ -82,8 +101,9 @@ async function generate(id) {
     await sharp({ create: { width: 640 + 24 + 136, height: bigMeta.height, channels: 3, background: '#ffffff' } })
       .composite([{ input: big, left: 0, top: 0 }, { input: thumb, left: 664, top: 0 }])
       .jpeg({ quality: 85 }).toFile(sheet)
-    console.log(`  ${rel(file)}  ${meta.width}×${meta.height}${ok ? '' : '  ← 縦横比が 5:8 から外れている（採用不可・作り直す）'}  確認用: ${rel(sheet)}`)
+    console.log(`  ${rel(file)}  ${meta.width}×${meta.height}  確認用: ${rel(sheet)}`)
   }
+  if (!usable.length) { console.error(`FAIL ${id}: 5:8 の候補が 1 枚も無い。照合に回さず作り直す`); process.exit(1) }
   console.log('[pop] 描くべき文字（1 文字ずつ照合する）:')
   for (const text of popTexts(spec.pop)) console.log(`  - ${text}`)
 }

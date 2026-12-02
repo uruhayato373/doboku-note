@@ -9,7 +9,8 @@ noteUrl: "https://note.com/dobokunote/n/ne22d00b0e7a2"
 noteId: "ne22d00b0e7a2"
 title: "技術士 建設部門｜鋼構造及びコンクリート R03 選択科目II-2 模範解答"
 notePublishedAt: "2026-06-16"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜鋼構造及びコンクリート R03 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

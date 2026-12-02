@@ -45361,6 +45361,1280 @@
           }
         }
       ]
+    },
+    {
+      "sourceId": "surveyor-calc-strategy",
+      "scopeNote": "OCRの目次（全19章）から章単位の論点を立て、サイト記事との対応は語の一致による目次レベルの対応づけ。本文・数値の照合は未実施で、対応ありは「一部対応」までに留める。",
+      "units": [
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:01",
+          "need": "撮影高度・縮尺・地上画素寸法（GSD）を図から式へ組み立てる",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第1章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:02",
+          "need": "撮影基線長・コース間隔・撮影枚数を重複度から求める",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第2章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            },
+            {
+              "path": "content/site/surveyor/guide-gogo-bunya/article.mdx",
+              "sha256": "1dae0d5ba8bf564c7ad628d6d8a0232519d727b0b41cfb6b89ae511ff29f4b17"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:03",
+          "need": "2点間距離・方向角・座標値の関係を符号まで整理する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第3章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:04",
+          "need": "往復観測の高低差・最確値・加重平均を使い分ける",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第4章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "74f6ee376273dda69a221303a7c1875844cf8814372ce548434662db51b77e93"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:05",
+          "need": "単曲線の要素（接線長・曲線長など）を図から求める",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第5章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:06",
+          "need": "標尺補正（温度補正・膨張）の向きを判断する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第6章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "74f6ee376273dda69a221303a7c1875844cf8814372ce548434662db51b77e93"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:07",
+          "need": "多角測量の方位角計算と座標閉合差の配分を手順で解く",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第7章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/guide-gogo-bunya/article.mdx",
+              "sha256": "1dae0d5ba8bf564c7ad628d6d8a0232519d727b0b41cfb6b89ae511ff29f4b17"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:08",
+          "need": "平均値・標準偏差・標準誤差の違いを式で区別する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第8章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:09",
+          "need": "座標法による敷地面積の計算と端数処理",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第9章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "74f6ee376273dda69a221303a7c1875844cf8814372ce548434662db51b77e93"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:10",
+          "need": "視差差から比高・標高を求める",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第10章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:65 (p0005)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "f37777062eba75b0dc8de55101eac0111963057f609e416f21cb329099ed9532"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:11",
+          "need": "GNSS基線解析と3次元座標変換の関係を整理する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第11章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-04.md:419 (p0173)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:12",
+          "need": "クロソイド曲線の要素を計算する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第12章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-04.md:546 (p0180)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:13",
+          "need": "水準網の環閉合差を路線距離で配分する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第13章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-04.md:709 (p0190)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:14",
+          "need": "偏心補正計算で角度の補正量を求める",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第14章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-05.md:223 (p0208)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:15",
+          "need": "正規分布・信頼区間・最小観測回数を判断する",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第15章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-05.md:417 (p0220)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:16",
+          "need": "縦断曲線補正・計画高計算",
+          "content": "unreviewed",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第16章に当たる語（縦断曲線）がサイトの測量士・測量士補の記事に見当たらない。対応の有無を本文で確かめるまで未確認とする。",
+          "locators": [
+            "part-05.md:728 (p0240)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:17",
+          "need": "縮尺係数・投影面距離補正の向きと大きさ",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第17章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md (目次p0005〜p0006)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "15cff9f42db2049933c36488dc33618d762fc81287c0019a955320785649fdb5"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/guide-gogo-bunya/article.mdx",
+              "sha256": "1dae0d5ba8bf564c7ad628d6d8a0232519d727b0b41cfb6b89ae511ff29f4b17"
+            },
+            {
+              "path": "content/site/surveyor/guide-gogo-kotaekata/article.mdx",
+              "sha256": "1aa8151842412d3772558482e398710b84ab7ad9bf4f4a16a5673095f59c7c67"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:18",
+          "need": "誤差伝播の法則で合成誤差を求める",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第18章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-06.md:332 (p0262)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "abfe6ddaf7369c0af31748463eef6bc7fb3857b298092e58ca19f850c81ffe7f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "cd10ea515695e3888a8d2feba4472389d52c8abb6a5d2e24865ab584a7ba7146"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "831d00c516d7212413ea423e3fc399758b3e2316b1856d5fa84058647eb5b194"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-calc-strategy",
+          "id": "surveyor-calc-strategy:19",
+          "need": "土量計算（両断面平均法・メッシュ法）",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の第19章に当たる計算型をサイトの過去問・ガイドの語と対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md (目次p0005〜p0006)",
+            "part-01.md (目次 p0005〜p0006)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "4987b42239abacca260bc952c635612d950aee67f7862c132aad3cc3f4db88e4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceId": "surveyor-assistant-200q",
+      "scopeNote": "OCRの目次（章1〜10と巻末資料）から章単位の論点を立て、サイト記事との対応は分野名による目次レベルの対応づけ。問題・解説の本文照合は未実施で、対応ありは「一部対応」までに留める。",
+      "units": [
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:01",
+          "need": "合格のための全体戦略：出題の中心・時間配分・計算の共通手順",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:781 (p0036)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "f37777062eba75b0dc8de55101eac0111963057f609e416f21cb329099ed9532"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "74f6ee376273dda69a221303a7c1875844cf8814372ce548434662db51b77e93"
+            },
+            {
+              "path": "content/site/surveyor/guide-study-plan/article.mdx",
+              "sha256": "8fef84ee25717558085d47bf299fdc2d0514730104dbb86679baf354cea82c6f"
+            },
+            {
+              "path": "content/site/surveyor/guide-difficulty/article.mdx",
+              "sha256": "dc5d531d33cf727796ac1546296b7e95310c47f1851727b04e7d4d59ac939bff"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:02",
+          "need": "基礎数学・誤差（角度と三角関数・誤差の扱い）",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-01.md:828 (p0038)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "74f6ee376273dda69a221303a7c1875844cf8814372ce548434662db51b77e93"
+            },
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:03",
+          "need": "測量法規・技術者倫理",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-02.md:321 (p0079)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "f37777062eba75b0dc8de55101eac0111963057f609e416f21cb329099ed9532"
+            },
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:04",
+          "need": "TS・角度・距離・トラバース",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-03.md:327 (p0128)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:05",
+          "need": "GNSS測量",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-04.md:350 (p0177)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:06",
+          "need": "水準測量",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-05.md:231 (p0214)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:07",
+          "need": "測図測量・写真測量・GIS・三次元点群",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-06.md:117 (p0251)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:08",
+          "need": "応用測量（路線・面積・土量など）",
+          "content": "partial",
+          "evidenceLevel": "topic-map",
+          "reason": "目次の章に当たる分野を、測量士補の択一式過去問とガイドの分野別解説に対応づけた段階。サイトの該当語が過去問の解説にあることを語の一致で確かめただけで、本文の深さと数値は未照合。",
+          "locators": [
+            "part-07.md:147 (p0301)",
+            "part-01.md:778 (目次)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "14c0ef5410a3e9ed105930a65865a721523bdecd765d6161060304ba70545085"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "347e2bea7ba59d572f21d9454e85e3cf28eeead8090c27a0b5ad5dfcd7d56938"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "9dcf03d493e6ba0a615f6fc85b9325f47391301afcffb119a3fc85861aa945a5"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "d9e2c07785461fceb6e6d656e0865dc516e2bd497775742f9bdf9729a35e0ce7"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:09",
+          "need": "模擬試験1・2（各28問）で本番の時間配分を練習する",
+          "content": "unreviewed",
+          "evidenceLevel": "topic-map",
+          "reason": "サイトに模擬試験形式の演習や公式・直前チェックの一覧に当たる記事があるか未確認。本文を読んで対応を判断するまで未確認とする。",
+          "locators": [
+            "part-07.md:551 (p0334)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            }
+          ]
+        },
+        {
+          "sourceId": "surveyor-assistant-200q",
+          "id": "surveyor-assistant-200q:10",
+          "need": "巻末資料（公式一覧・法規チェック・直前チェック・旧科目名の対応・三角関数表）で直前の抜けを確かめる",
+          "content": "unreviewed",
+          "evidenceLevel": "topic-map",
+          "reason": "サイトに模擬試験形式の演習や公式・直前チェックの一覧に当たる記事があるか未確認。本文を読んで対応を判断するまで未確認とする。",
+          "locators": [
+            "part-10.md:153 (p0449)"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "図解の要否は未判断。原本の図は流用しない。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "SNS・商品への展開は未判断。"
+          },
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "3e47561e88335bf13e335357e57ba6229339cd76d8b2ebfa588da9fedd497783"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceId": "surveyor-calc-zukei-2026",
+      "scopeNote": "原本PDFのp0001〜p0040が同一画像でOCR保留のため、本書の章・節は未確認。原典待ちの1単位で登録し、運営者の原本確認（DN-1358）後に章単位へ展開する。",
+      "units": [
+        {
+          "sourceId": "surveyor-calc-zukei-2026",
+          "id": "surveyor-calc-zukei-2026:01",
+          "need": "図形を使った測量士の計算問題の解き方（本書の章構成は原本確認後に確定）",
+          "content": "blocked",
+          "evidenceLevel": "source-unavailable",
+          "reason": "原本PDFのp0001〜p0040が同じ画像で、正しい原本か確認できていない。OCRも未実施のため本文を読めず、サイトとの対応は判断しない。",
+          "locators": [
+            "原本PDF p0001〜p0040（同一画像・OCR保留）",
+            "config/reference-sources.json の bookBundle.ocrPending"
+          ],
+          "visual": {
+            "decision": "unreviewed",
+            "reason": "本文を読めないため未判断。"
+          },
+          "derivative": {
+            "decision": "unreviewed",
+            "reason": "本文を読めないため未判断。"
+          },
+          "artifacts": [],
+          "backlogIds": [
+            "DN-1358"
+          ]
+        }
+      ]
     }
   ]
 }

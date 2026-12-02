@@ -10,7 +10,8 @@ noteUrl: "https://note.com/dobokunote/n/n7a618a6dadf7"
 noteId: "n7a618a6dadf7"
 title: "技術士 建設部門｜鉄道 R08 選択科目III 模範解答（III-1・III-2）"
 notePublishedAt: "2026-11-09"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜鉄道 R08 選択科目III 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

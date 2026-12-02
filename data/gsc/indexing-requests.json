@@ -1,16 +1,226 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-11-27T23-41-24Z",
-  "collectedAt": "2026-11-27T23:41:24.549Z",
+  "runId": "2026-12-01T22-40-43Z",
+  "collectedAt": "2026-12-01T22:40:43.698Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "dded0074d2",
+  "scriptVersion": "af81f13deb",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 38,
-  "items": [],
-  "status": "not-signed-in"
+  "targetCount": 28,
+  "items": [
+    {
+      "slug": "/standards/kinki/hikkei/chapters/4-7",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/4-7",
+      "inspected": {
+        "state": null,
+        "reason": null,
+        "lastCrawl": null,
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": false,
+        "status": "inspection-unreadable"
+      },
+      "reachedVerdict": false
+    },
+    {
+      "slug": "/standards/kinki/hikkei/chapters/5-2",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/5-2",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kinki/hikkei/chapters/8-3",
+      "url": "https://doboku-note.com/standards/kinki/hikkei/chapters/8-3",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-08/chapters/2-1",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-08/chapters/2-1",
+      "inspected": {
+        "state": "indexed",
+        "reason": null,
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": false,
+        "status": "already-indexed"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-08/chapters/2-3",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-08/chapters/2-3",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/11/25 12:42:49",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/1-4",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/1-4",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/1-7",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/1-7",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/2-5",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/2-5",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/hikkei-common-10/chapters/4-8",
+      "url": "https://doboku-note.com/standards/kyushu/hikkei-common-10/chapters/4-8",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/management-manual/chapters/2-1",
+      "url": "https://doboku-note.com/standards/kyushu/management-manual/chapters/2-1",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/management-manual/chapters/2-3",
+      "url": "https://doboku-note.com/standards/kyushu/management-manual/chapters/2-3",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/kyushu/management-manual/chapters/3-1",
+      "url": "https://doboku-note.com/standards/kyushu/management-manual/chapters/3-1",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    }
+  ],
+  "status": "ok",
+  "summary": {
+    "inspected": 12,
+    "accepted": 10,
+    "alreadyIndexed": 1,
+    "unreadable": 1
+  }
 }

@@ -8,7 +8,8 @@ noteId: n60ab56033d14
 title: "令和8年度 総監記述式 模範論文｜道路橋梁コンサル版（気候変動適応・道路防災と橋梁の適応設計／R8予想①）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-道路橋梁コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"
@@ -232,8 +233,8 @@ R8 予想テーマ × 道路橋梁コンサルペルソナでは、以下の 4 �
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-1) — 橋梁長寿命化・道路改良設計で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-1) — 受注者固有の「情報 × 経済性」「社環 × 安全」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-1&utm_term=n60ab56033d14) — 橋梁長寿命化・道路改良設計で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r08-yosou-1&utm_term=n60ab56033d14) — 受注者固有の「情報 × 経済性」「社環 × 安全」トレードオフの解決フレーム集
 
 ---
 

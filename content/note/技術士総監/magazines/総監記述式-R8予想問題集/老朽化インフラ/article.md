@@ -9,7 +9,8 @@ noteId: naace4eeaa230
 title: "令和8年度 総監記述式 R8予想問題｜老朽化インフラ × 予防保全"
 notePublishedAt: 2026-05-25
 coverTitle: ["R8予想問題", "老朽化インフラの予防保全"]
-price: 780
+price: 1480
+paidBoundary: "予想問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜設問3"

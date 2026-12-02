@@ -7,17 +7,21 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "price",
-      "fetchedAt": "2026-11-21T00:42:01.939Z",
-      "dashboardCount": 32,
-      "recordedCount": 32
+      "fetchedAt": "2026-11-30T12:28:00.774Z",
+      "dashboardCount": 62,
+      "recordedCount": 62
     },
     "amazon": {
       "status": "partial",
       "provisional": true,
       "amountBasis": "royalty",
-      "fetchedAt": "2026-11-21T00:39:50.786Z",
+      "fetchedAt": "2026-11-30T12:26:14.253Z",
       "note": "件数は KDP レポートに無い（推計ロイヤリティの円だけ）。行の無い doboku-note の本は計測済み・0 円",
-      "reason": "月末より前の取得（残りの日の販売が入っていない）"
+      "reason": "月末より前の取得（残りの日の販売が入っていない）",
+      "unresolvedBookIds": [
+        "c-05-r07",
+        "c-04-r07"
+      ]
     },
     "coconala": {
       "status": "partial",
@@ -30,7 +34,7 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-11-21T00:34:06.902Z",
+      "fetchedAt": "2026-11-30T12:21:45.541Z",
       "note": "案件別の単月レポート。count は発生件数（キャンセルを含む）、amountYen は確定報酬。発生 0 の案件は行が無い＝計測済み・0 件",
       "otherPrograms": 84
     },
@@ -38,11 +42,25 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-11-21T00:36:51.889Z",
+      "fetchedAt": "2026-11-30T12:24:46.033Z",
       "note": "画面で観測した案件だけを収録。行のない案件は未計測。承認は後日の取得で変わり得る"
     }
   },
   "rows": [
+    {
+      "destination": "a8",
+      "productId": "coconala",
+      "destinationIds": [
+        "4B3RUY+AINQAI+2PEO+1NIX2A",
+        "4B3RUY+AINQAI+2PEO+1HMAQQ"
+      ],
+      "count": 1,
+      "amountYen": 100,
+      "grossYen": 100,
+      "approvedCount": 1,
+      "pendingYen": 0,
+      "clicks": 39
+    },
     {
       "destination": "amazon",
       "productId": "kindle-c-06",
@@ -51,19 +69,8 @@
         "B0HB37CTYN"
       ],
       "count": null,
-      "amountYen": 4211,
-      "kenpYen": 15
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-c-04",
-      "bookId": "c-04",
-      "destinationIds": [
-        "B0HB3KWZBD"
-      ],
-      "count": null,
-      "amountYen": 3269,
-      "kenpYen": 122
+      "amountYen": 5518,
+      "kenpYen": 273
     },
     {
       "destination": "amazon",
@@ -73,41 +80,19 @@
         "B0HBR2F6KZ"
       ],
       "count": null,
-      "amountYen": 3219,
-      "kenpYen": 72
+      "amountYen": 5382,
+      "kenpYen": 137
     },
     {
       "destination": "amazon",
-      "productId": "kindle-c-05",
-      "bookId": "c-05",
+      "productId": "kindle-c-04",
+      "bookId": "c-04",
       "destinationIds": [
-        "B0HB3CL6C7"
+        "B0HB3KWZBD"
       ],
       "count": null,
-      "amountYen": 2219,
-      "kenpYen": 121
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-c-03",
-      "bookId": "c-03",
-      "destinationIds": [
-        "B0HB3BLV94"
-      ],
-      "count": null,
-      "amountYen": 2107,
-      "kenpYen": 9
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-e-02",
-      "bookId": "e-02",
-      "destinationIds": [
-        "B0H3GX3HNW"
-      ],
-      "count": null,
-      "amountYen": 1524,
-      "kenpYen": 1524
+      "amountYen": 3402,
+      "kenpYen": 255
     },
     {
       "destination": "amazon",
@@ -117,8 +102,74 @@
         "B0HB3JF9QZ"
       ],
       "count": null,
-      "amountYen": 1267,
+      "amountYen": 3365,
       "kenpYen": 218
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-03",
+      "bookId": "c-03",
+      "destinationIds": [
+        "B0HB3BLV94"
+      ],
+      "count": null,
+      "amountYen": 3306,
+      "kenpYen": 159
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-05",
+      "bookId": "c-05",
+      "destinationIds": [
+        "B0HB3CL6C7"
+      ],
+      "count": null,
+      "amountYen": 3277,
+      "kenpYen": 130
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-01",
+      "bookId": "c-01",
+      "destinationIds": [
+        "B0HB3374VL"
+      ],
+      "count": null,
+      "amountYen": 2292,
+      "kenpYen": 194
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-11",
+      "bookId": "c-11",
+      "destinationIds": [
+        "B0HBR397N3"
+      ],
+      "count": null,
+      "amountYen": 2098,
+      "kenpYen": 0
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-e-02",
+      "bookId": "e-02",
+      "destinationIds": [
+        "B0H3GX3HNW"
+      ],
+      "count": null,
+      "amountYen": 1665,
+      "kenpYen": 1665
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-d-01",
+      "bookId": "d-01",
+      "destinationIds": [
+        "B0H8JHYGH9"
+      ],
+      "count": null,
+      "amountYen": 1269,
+      "kenpYen": 1269
     },
     {
       "destination": "amazon",
@@ -133,36 +184,25 @@
     },
     {
       "destination": "amazon",
-      "productId": "kindle-c-11",
-      "bookId": "c-11",
-      "destinationIds": [
-        "B0HBR397N3"
-      ],
-      "count": null,
-      "amountYen": 1049,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
       "productId": "kindle-g-02",
       "bookId": "g-02",
       "destinationIds": [
         "B0HGXLGJ5Y"
       ],
       "count": null,
-      "amountYen": 893,
-      "kenpYen": 99
+      "amountYen": 1024,
+      "kenpYen": 230
     },
     {
       "destination": "amazon",
-      "productId": "kindle-d-01",
-      "bookId": "d-01",
+      "productId": "kindle-d-02",
+      "bookId": "d-02",
       "destinationIds": [
-        "B0H8JHYGH9"
+        "B0H8L2WXBY"
       ],
       "count": null,
-      "amountYen": 788,
-      "kenpYen": 788
+      "amountYen": 629,
+      "kenpYen": 629
     },
     {
       "destination": "amazon",
@@ -174,17 +214,6 @@
       "count": null,
       "amountYen": 629,
       "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-d-02",
-      "bookId": "d-02",
-      "destinationIds": [
-        "B0H8L2WXBY"
-      ],
-      "count": null,
-      "amountYen": 187,
-      "kenpYen": 187
     },
     {
       "destination": "amazon",
@@ -205,8 +234,19 @@
         "B0HBQSYKZ6"
       ],
       "count": null,
-      "amountYen": 54,
-      "kenpYen": 54
+      "amountYen": 82,
+      "kenpYen": 82
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-d-00",
+      "bookId": "d-00",
+      "destinationIds": [
+        "B0H96JKYCX"
+      ],
+      "count": null,
+      "amountYen": 59,
+      "kenpYen": 59
     },
     {
       "destination": "amazon",
@@ -232,14 +272,14 @@
     },
     {
       "destination": "amazon",
-      "productId": "kindle-c-01",
-      "bookId": "c-01",
+      "productId": "kindle-c-08",
+      "bookId": "c-08",
       "destinationIds": [
-        "B0HB3374VL"
+        "B0HB3H3N7Y"
       ],
       "count": null,
-      "amountYen": 22,
-      "kenpYen": 22
+      "amountYen": 34,
+      "kenpYen": 34
     },
     {
       "destination": "amazon",
@@ -249,8 +289,19 @@
         "B0HGXCGGS2"
       ],
       "count": null,
-      "amountYen": 13,
-      "kenpYen": 13
+      "amountYen": 17,
+      "kenpYen": 17
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-b-reiwa",
+      "bookId": "b-reiwa",
+      "destinationIds": [
+        "B0H94Y52ZL"
+      ],
+      "count": null,
+      "amountYen": 12,
+      "kenpYen": 12
     },
     {
       "destination": "amazon",
@@ -262,17 +313,6 @@
       "count": null,
       "amountYen": 12,
       "kenpYen": 12
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-b-reiwa",
-      "bookId": "b-reiwa",
-      "destinationIds": [
-        "B0H94Y52ZL"
-      ],
-      "count": null,
-      "amountYen": 7,
-      "kenpYen": 7
     },
     {
       "destination": "amazon",
@@ -357,28 +397,6 @@
       "bookId": "b-heisei",
       "destinationIds": [
         "B0H9KZQZQZ"
-      ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-c-08",
-      "bookId": "c-08",
-      "destinationIds": [
-        "B0HB3H3N7Y"
-      ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-d-00",
-      "bookId": "d-00",
-      "destinationIds": [
-        "B0H96JKYCX"
       ],
       "count": null,
       "amountYen": 0,
@@ -592,7 +610,7 @@
       "amountYen": 0,
       "grossYen": 0,
       "approvedCount": 0,
-      "clicks": 10
+      "clicks": 40
     },
     {
       "destination": "moshimo",
@@ -604,7 +622,7 @@
       "amountYen": 0,
       "grossYen": 0,
       "approvedCount": 0,
-      "clicks": 8
+      "clicks": 14
     },
     {
       "destination": "moshimo",
@@ -616,7 +634,7 @@
       "amountYen": 0,
       "grossYen": 0,
       "approvedCount": 0,
-      "clicks": 2
+      "clicks": 5
     },
     {
       "destination": "moshimo",
@@ -640,7 +658,7 @@
       "amountYen": 0,
       "grossYen": 0,
       "approvedCount": 0,
-      "clicks": 2
+      "clicks": 3
     },
     {
       "destination": "moshimo",
@@ -653,6 +671,36 @@
       "grossYen": 0,
       "approvedCount": 0,
       "clicks": 2
+    },
+    {
+      "destination": "note",
+      "productId": "cce-goukaku-civil-contractor-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "ma8f11487f4cc"
+      ],
+      "count": 3,
+      "amountYen": 11940
+    },
+    {
+      "destination": "note",
+      "productId": "cce-reiwa-civil-contractor-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m1b555fe40131"
+      ],
+      "count": 4,
+      "amountYen": 9920
+    },
+    {
+      "destination": "note",
+      "productId": "essay-complete-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m171222175fac"
+      ],
+      "count": 1,
+      "amountYen": 9800
     },
     {
       "destination": "note",
@@ -676,6 +724,16 @@
     },
     {
       "destination": "note",
+      "productId": "article:tankan-oral-complete",
+      "type": "article",
+      "destinationIds": [
+        "n6992933e3caf"
+      ],
+      "count": 2,
+      "amountYen": 5960
+    },
+    {
+      "destination": "note",
       "productId": "bk-steel-concrete-secondary-magazine",
       "type": "magazine",
       "destinationIds": [],
@@ -694,13 +752,49 @@
     },
     {
       "destination": "note",
-      "productId": "cce-reiwa-civil-contractor-pack",
+      "productId": "bk-construction-planning-pack",
+      "type": "magazine",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 4980
+    },
+    {
+      "destination": "note",
+      "productId": "bk-geotechnical-pack",
+      "type": "magazine",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 4980
+    },
+    {
+      "destination": "note",
+      "productId": "pe-water-sewerage-pack",
       "type": "magazine",
       "destinationIds": [
-        "m1b555fe40131"
+        "m3646734d1da0"
+      ],
+      "count": 1,
+      "amountYen": 4980
+    },
+    {
+      "destination": "note",
+      "productId": "pe-water-supply-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m065030fea952"
+      ],
+      "count": 1,
+      "amountYen": 4980
+    },
+    {
+      "destination": "note",
+      "productId": "ce-marugoto-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m348b2a4b8362"
       ],
       "count": 2,
-      "amountYen": 4960
+      "amountYen": 4760
     },
     {
       "destination": "note",
@@ -714,13 +808,23 @@
     },
     {
       "destination": "note",
-      "productId": "cce-goukaku-civil-contractor-pack",
+      "productId": "cce-goukaku-precast-pack",
       "type": "magazine",
       "destinationIds": [
-        "ma8f11487f4cc"
+        "m3daa98f03bef"
       ],
       "count": 1,
       "amountYen": 3980
+    },
+    {
+      "destination": "note",
+      "productId": "essay-road-paving-contractor-magazine",
+      "type": "magazine",
+      "destinationIds": [
+        "mb671a0340871"
+      ],
+      "count": 2,
+      "amountYen": 3960
     },
     {
       "destination": "note",
@@ -742,6 +846,14 @@
     },
     {
       "destination": "note",
+      "productId": "bk-construction-planning-secondary-magazine",
+      "type": "magazine",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 2980
+    },
+    {
+      "destination": "note",
       "productId": "article:cce-reiwa-civil-contractor-workforce",
       "type": "article",
       "destinationIds": [],
@@ -750,10 +862,50 @@
     },
     {
       "destination": "note",
+      "productId": "article:pipe-work-1-r8-yosou",
+      "type": "article",
+      "destinationIds": [
+        "n44c518675a51"
+      ],
+      "count": 1,
+      "amountYen": 2480
+    },
+    {
+      "destination": "note",
+      "productId": "cce-reiwa-building-contractor-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m0595b4b179e0"
+      ],
+      "count": 1,
+      "amountYen": 2480
+    },
+    {
+      "destination": "note",
       "productId": "cce-reiwa-design-consultant-pack",
       "type": "magazine",
       "destinationIds": [
         "m0dff629807db"
+      ],
+      "count": 1,
+      "amountYen": 2480
+    },
+    {
+      "destination": "note",
+      "productId": "cce-reiwa-maintenance-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m155421580ea3"
+      ],
+      "count": 1,
+      "amountYen": 2480
+    },
+    {
+      "destination": "note",
+      "productId": "cce-reiwa-precast-pack",
+      "type": "magazine",
+      "destinationIds": [
+        "m7937821e86a7"
       ],
       "count": 1,
       "amountYen": 2480
@@ -770,13 +922,13 @@
     },
     {
       "destination": "note",
-      "productId": "ce-marugoto-pack",
+      "productId": "essay-river-consultant-magazine",
       "type": "magazine",
       "destinationIds": [
-        "m348b2a4b8362"
+        "m32132ecb3033"
       ],
       "count": 1,
-      "amountYen": 2380
+      "amountYen": 2480
     },
     {
       "destination": "note",
@@ -790,11 +942,39 @@
     },
     {
       "destination": "note",
+      "productId": "tankan-reading-guide",
+      "type": "magazine",
+      "destinationIds": [
+        "m607bf095b02a"
+      ],
+      "count": 1,
+      "amountYen": 1980
+    },
+    {
+      "destination": "note",
+      "productId": "tradeoff-5kanri",
+      "type": "magazine",
+      "destinationIds": [
+        "m921fbe060575"
+      ],
+      "count": 1,
+      "amountYen": 1980
+    },
+    {
+      "destination": "note",
       "productId": "article:cce-mix-calculation-practice",
       "type": "article",
       "destinationIds": [
         "n5a55ae6dc16b"
       ],
+      "count": 1,
+      "amountYen": 1480
+    },
+    {
+      "destination": "note",
+      "productId": "article:cce-reiwa-civil-contractor-durability",
+      "type": "article",
+      "destinationIds": [],
       "count": 1,
       "amountYen": 1480
     },
@@ -816,6 +996,14 @@
     },
     {
       "destination": "note",
+      "productId": "article:cce-reiwa-maintenance-climate-quality",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 1480
+    },
+    {
+      "destination": "note",
       "productId": "article:ce-r8-mc-40",
       "type": "article",
       "destinationIds": [
@@ -826,6 +1014,14 @@
     },
     {
       "destination": "note",
+      "productId": "article:tankan-oral-exam",
+      "type": "article",
+      "destinationIds": [],
+      "count": 2,
+      "amountYen": 1000
+    },
+    {
+      "destination": "note",
       "productId": "article:tankan-takuitsu-heisei-pdf",
       "type": "article",
       "destinationIds": [
@@ -833,6 +1029,30 @@
       ],
       "count": 1,
       "amountYen": 980
+    },
+    {
+      "destination": "note",
+      "productId": "article:bk-04-dositu-r08-ii1",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 780
+    },
+    {
+      "destination": "note",
+      "productId": "article:bk-04-dositu-r08-ii2",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 780
+    },
+    {
+      "destination": "note",
+      "productId": "article:bk-04-dositu-r08-iii",
+      "type": "article",
+      "destinationIds": [],
+      "count": 1,
+      "amountYen": 780
     },
     {
       "destination": "note",
@@ -862,7 +1082,7 @@
     },
     {
       "destination": "note",
-      "productId": "article:tankan-oral-exam",
+      "productId": "article:tankan-retake-analysis",
       "type": "article",
       "destinationIds": [],
       "count": 1,
@@ -871,7 +1091,7 @@
   ],
   "excluded": {
     "amazon": {
-      "rows": 35,
+      "rows": 36,
       "royaltyYen": 0,
       "reason": "書籍 ID が付かない行（stats47 など同じ KDP 口座のほかの本。doboku-note の ASIN に当たらない）"
     }

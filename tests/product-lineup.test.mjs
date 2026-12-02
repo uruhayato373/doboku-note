@@ -14,7 +14,9 @@ import {
   buildLineup,
   cellKeys,
   withStages,
+  unclassifiedProducts,
 } from '../scripts/lib/product-lineup.mjs';
+import { loadProducts } from '../scripts/lib/product-registry.mjs';
 
 const CONFIG = {
   qualifications: [
@@ -90,4 +92,35 @@ test('withStages: 試験区分は exam-formats から付け、無い資格は検
   assert.deepEqual(config.qualifications[0].stages, [{ id: 'first', label: '一次' }]);
   assert.deepEqual(config.qualifications[1].stages, []);
   assert.ok(validateLineupConfig(config).some((e) => e.includes('nofmt: 試験区分が無い')));
+});
+
+test('unclassifiedProducts: 規則に当たらない商品を返し、Kindle は書籍 id（catalog.id）で引く', () => {
+  const rules = {
+    coconala: [{ match: '^coconala-pe-construction-', cells: ['pe:written'] }],
+    kindle: [{ match: '^e-01$', cells: ['civil-1:first'] }],
+    note: [{ match: '^civil-1-', cells: ['civil-1:second'] }],
+  };
+  const products = [
+    { id: 'civil-1-pack', channel: 'note', catalog: {} },
+    { id: 'coconala-pe-construction-tensaku', channel: 'coconala', catalog: {} },
+    { id: 'coconala-pe-water-tensaku', channel: 'coconala', catalog: {} },
+    { id: 'kindle-e-01', channel: 'kindle', catalog: { id: 'e-01' } },
+    { id: 'kindle-e-01-r03', channel: 'kindle', catalog: { id: 'e-01-r03' } },
+  ];
+  assert.deepEqual(unclassifiedProducts({ rules }, products), [
+    { id: 'coconala-pe-water-tensaku', channel: 'coconala', key: 'coconala-pe-water-tensaku' },
+    { id: 'kindle-e-01-r03', channel: 'kindle', key: 'e-01-r03' },
+  ]);
+  // 2026-12-01 に足した形の規則なら当たる
+  const fixed = { rules: { ...rules, coconala: [...rules.coconala, { match: '^coconala-pe-water-', cells: ['pe:written'] }], kindle: [{ match: '^e-01(-|$)', cells: ['civil-1:first'] }] } };
+  assert.deepEqual(unclassifiedProducts(fixed, products), []);
+  // 規則の無いチャネルの商品は全部が未分類（黙って落とさない）
+  assert.equal(unclassifiedProducts({ rules: {} }, products).length, products.length);
+});
+
+test('実データ: 商品の正本の全商品がラインナップの規則に当たる（検査対象 0 件を合格にしない）', () => {
+  const { products, errors } = loadProducts();
+  assert.deepEqual(errors, []);
+  for (const channel of ['note', 'coconala', 'kindle']) assert.ok(products.some((p) => p.channel === channel), `${channel} の商品を読めていない`);
+  assert.deepEqual(unclassifiedProducts(loadLineupConfig(), products), []);
 });

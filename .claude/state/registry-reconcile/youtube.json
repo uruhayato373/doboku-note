@@ -1,13 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-27T05:21:25.601Z",
+  "checkedAt": "2026-12-01T12:12:09.232Z",
   "channel": "youtube",
-  "targets": 103,
-  "checked": 103,
-  "observed": 103,
+  "targets": 111,
+  "checked": 111,
+  "observed": 111,
   "advanced": [
-    "civil-construction-1/owner-eye-sekkei-tosho/youtube.longform",
-    "pe-construction/pe-fugoukaku-toan/youtube.short.point-tejun-2"
+    "civil-construction-1/owner-eye-suryo-sekisan/youtube.longform",
+    "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.short.point-kanrikadai-1",
+    "pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.short.point-kokufuku-2",
+    "pe-comprehensive-management/cm-setsumon3-risk-kokufuku/youtube.short.point-shibori-1",
+    "pe-comprehensive-management/hakusho-kadai-erabu/youtube.longform",
+    "pe-construction/pe-iii-kakikata/youtube.longform"
   ],
   "findings": []
 }

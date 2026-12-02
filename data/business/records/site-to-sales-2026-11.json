@@ -1,0 +1,3738 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-11",
+  "period": {
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30"
+  },
+  "joinKey": "note 商品ID（カタログ商品は src/lib/note-magazines.ts の id、カタログ外の単品は sales.json の article:<slug>）",
+  "clicks": {
+    "status": "window-mismatch",
+    "file": "data/ga4/reports/2026-11-27.json#cta-clicks-by-label",
+    "window": {
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-26"
+    },
+    "overlapDays": 26,
+    "outsideDays": 2,
+    "labelRows": 273,
+    "total": 596,
+    "resolved": 559,
+    "unresolved": [
+      {
+        "label": "category-pe-comprehensive-management-hub-mokuji-docs-sb",
+        "clicks": 4,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "category-pe-construction-hub-mokuji-docs-sb",
+        "clicks": 4,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "mokuji-pe-comprehensive-management",
+        "clicks": 4,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "category-pe-comprehensive-management-hub-mokuji-mob",
+        "clicks": 3,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "pe-first-stage:quiz_result:random",
+        "clicks": 3,
+        "reason": "label の商品IDがカタログに無い"
+      },
+      {
+        "label": "category-pe-comprehensive-management-hub-mokuji-footer",
+        "clicks": 2,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "category-pe-comprehensive-management-hub-mokuji-sb",
+        "clicks": 2,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "home-note-hero",
+        "clicks": 2,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "mokuji-pe-construction",
+        "clicks": 2,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "category-civil-construction-1-hub-mokuji-mob",
+        "clicks": 1,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "category-civil-construction-2-hub-mokuji-footer",
+        "clicks": 1,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "category-concrete-diagnostician-hub-mokuji-mob",
+        "clicks": 1,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "category-pe-construction-hub-mokuji-sb",
+        "clicks": 1,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "category-rccm-hub-mokuji-mob",
+        "clicks": 1,
+        "reason": "無料もくじ記事への送客（商品を特定しない）"
+      },
+      {
+        "label": "mokuji-civil-1",
+        "clicks": 1,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "mokuji-civil-2",
+        "clicks": 1,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "mokuji-concrete-diagnosis",
+        "clicks": 1,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "mokuji-tankan",
+        "clicks": 1,
+        "reason": "面だけの label（商品IDを含まない。2026-08-22 より前の形式か、商品を持たない導線）"
+      },
+      {
+        "label": "pe-first-stage:quiz_result:review",
+        "clicks": 1,
+        "reason": "label の商品IDがカタログに無い"
+      },
+      {
+        "label": "pe-first-stage:quiz_result:year",
+        "clicks": 1,
+        "reason": "label の商品IDがカタログに無い"
+      }
+    ]
+  },
+  "noteReferral": {
+    "status": "partial-month",
+    "file": "data/note/referrers/2026-10.json",
+    "fetchedAt": "2026-11-21T00:40:58.616Z",
+    "siteReferredViews": 229,
+    "totalViews": 4497,
+    "noReferrerViews": 1507,
+    "note": null,
+    "dashboardSales": null,
+    "perProduct": "unresolvable",
+    "perProductReason": "note の流入元はアカウント全体の月次値のみで、記事・マガジン別に出ない"
+  },
+  "sales": {
+    "count": 62,
+    "revenue": 154240,
+    "resolved": 62,
+    "unresolved": [],
+    "reconciliation": {
+      "dashboardYen": null,
+      "logYen": 154240,
+      "status": "unverified",
+      "source": null,
+      "fetchedAt": null
+    }
+  },
+  "products": [
+    {
+      "productId": "cce-goukaku-civil-contractor-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 3,
+      "revenue": 11940,
+      "containedIn": [],
+      "containedArticleSales": 5,
+      "containedArticleRevenue": 7400,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-civil-contractor-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 22,
+      "impressions": 188,
+      "sales": 4,
+      "revenue": 9920,
+      "containedIn": [],
+      "containedArticleSales": 5,
+      "containedArticleRevenue": 7400,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 22
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-complete-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 10,
+      "impressions": 356,
+      "sales": 1,
+      "revenue": 9800,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "keyword-2026-inline-2-mid",
+          "clicks": 3
+        },
+        {
+          "placement": "r08-secondary-inline-1-end",
+          "clicks": 3
+        },
+        {
+          "placement": "exam-index-inline-1",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-goukaku-namacon-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 2,
+      "revenue": 7960,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-oral-guide",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 13,
+      "impressions": 2591,
+      "sales": 4,
+      "revenue": 7920,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "category-pe-construction-hub-after-result-docs-sb",
+          "clicks": 3
+        },
+        {
+          "placement": "category-pe-construction-hub-after-result-footer",
+          "clicks": 3
+        },
+        {
+          "placement": "category-pe-construction-hub-after-result-home",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-steel-concrete-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 8,
+      "impressions": 114,
+      "sales": 2,
+      "revenue": 5960,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-construction-r08-steel-concrete-inline-1-end",
+          "clicks": 5
+        },
+        {
+          "placement": "pe-construction-r08-steel-concrete-ii-1-3-inline-1-end",
+          "clicks": 1
+        },
+        {
+          "placement": "pe-construction-r08-steel-concrete-ii-2-2-inline-1-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe1-chokuzen-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 52,
+      "impressions": 10714,
+      "sales": 3,
+      "revenue": 5940,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-first-stage-guide-r08-answers-top",
+          "clicks": 27
+        },
+        {
+          "placement": "(none)",
+          "clicks": 10
+        },
+        {
+          "placement": "tools-kakomon-quiz-pe-first-stage",
+          "clicks": 9
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-construction-planning-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 1,
+      "sales": 1,
+      "revenue": 4980,
+      "containedIn": [],
+      "containedArticleSales": 1,
+      "containedArticleRevenue": 780,
+      "topPlacements": [
+        {
+          "placement": "pec-construction-planning-themes",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-geotechnical-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 9,
+      "sales": 1,
+      "revenue": 4980,
+      "containedIn": [],
+      "containedArticleSales": 3,
+      "containedArticleRevenue": 2340,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-water-sewerage-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 12,
+      "sales": 1,
+      "revenue": 4980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-water-supply-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 23,
+      "sales": 1,
+      "revenue": 4980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "ce-marugoto-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 239,
+      "sales": 2,
+      "revenue": 4760,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-engineer-guide-study-plan-top-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-goukaku-building-contractor-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 3980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-goukaku-precast-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 3980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-road-paving-contractor-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 2,
+      "revenue": 3960,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-required-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 29,
+      "impressions": 6178,
+      "sales": 1,
+      "revenue": 3480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-r08-answers",
+          "clicks": 9
+        },
+        {
+          "placement": "required-exam-themes",
+          "clicks": 5
+        },
+        {
+          "placement": "hissu-kamoku-kaitourei-mid",
+          "clicks": 3
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "surveyor-gogo-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 20,
+      "sales": 1,
+      "revenue": 3480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-construction-planning-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 3,
+      "impressions": 75,
+      "sales": 1,
+      "revenue": 2980,
+      "containedIn": [],
+      "containedArticleSales": 1,
+      "containedArticleRevenue": 780,
+      "topPlacements": [
+        {
+          "placement": "pe-construction-r08-construction-planning-inline-1-en",
+          "clicks": 2
+        },
+        {
+          "placement": "construction-planning-exam-themes",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261121-6",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 2980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261125-3",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 2980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:cce-reiwa-civil-contractor-workforce",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 2,
+      "revenue": 2960,
+      "containedIn": [
+        "cce-essay-reiwa-pack",
+        "cce-goukaku-civil-contractor-pack",
+        "cce-marugoto-pack",
+        "cce-reiwa-civil-contractor-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-maintenance-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 7,
+      "impressions": 183,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 1,
+      "containedArticleRevenue": 1480,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 7
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-precast-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 7,
+      "impressions": 191,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 7
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-design-consultant-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 6,
+      "impressions": 135,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 6
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-building-contractor-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 151,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-testing-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 125,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-river-consultant-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 14,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pattern-essay-river-consultant-body",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pipe-work-1-r8-yosou",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 17,
+      "sales": 1,
+      "revenue": 2480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pipe-work-guide-kotei-hyo-top-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "tankan-reading-guide",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 34,
+      "impressions": 4766,
+      "sales": 1,
+      "revenue": 1980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "keyword-2026-inline-1",
+          "clicks": 6
+        },
+        {
+          "placement": "equipment-characteristics-top",
+          "clicks": 2
+        },
+        {
+          "placement": "pe-construction-river-coast-ronbun-keyword-top",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-maintenance-contractor-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 1980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "tradeoff-5kanri",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 14,
+      "sales": 1,
+      "revenue": 1980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "ce-r8-mc-40",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 5,
+      "impressions": 135,
+      "sales": 1,
+      "revenue": 1480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-engineer-textbook-materials-top",
+          "clicks": 2
+        },
+        {
+          "placement": "concrete-engineer-primary-materials-top-mid",
+          "clicks": 1
+        },
+        {
+          "placement": "concrete-engineer-primary-properties-testing-top-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-mix-calculation-practice",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 297,
+      "sales": 1,
+      "revenue": 1480,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-chief-engineer-primary-mix-design-top-mid",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:cce-reiwa-civil-contractor-environment",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 1480,
+      "containedIn": [
+        "cce-essay-reiwa-pack",
+        "cce-goukaku-civil-contractor-pack",
+        "cce-marugoto-pack",
+        "cce-reiwa-civil-contractor-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:cce-reiwa-civil-contractor-productivity",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 1480,
+      "containedIn": [
+        "cce-essay-reiwa-pack",
+        "cce-goukaku-civil-contractor-pack",
+        "cce-marugoto-pack",
+        "cce-reiwa-civil-contractor-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261123-4",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 1480,
+      "containedIn": [
+        "cce-essay-reiwa-pack",
+        "cce-goukaku-civil-contractor-pack",
+        "cce-marugoto-pack",
+        "cce-reiwa-civil-contractor-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261123-5",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 1480,
+      "containedIn": [
+        "cce-essay-reiwa-pack",
+        "cce-goukaku-maintenance-pack",
+        "cce-marugoto-pack",
+        "cce-reiwa-maintenance-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:tankan-oral-exam",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 2,
+      "revenue": 1000,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "tankan-takuitsu-heisei-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 30,
+      "sales": 1,
+      "revenue": 980,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "tankan-h21-primary",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:bk-construction-planning-r08-ii2",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 780,
+      "containedIn": [
+        "pe-construction-construction-planning-magazine",
+        "pe-construction-construction-planning-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:bk-tunnel-r8-yosou-ii2",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 780,
+      "containedIn": [
+        "pe-construction-tunnel-magazine",
+        "pe-construction-tunnel-pack"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261129-0",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 780,
+      "containedIn": [
+        "pe-construction-geotechnical-magazine",
+        "pe-construction-geotechnical-pack",
+        "pe-construction-geotechnical-r08-set"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261129-1",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 780,
+      "containedIn": [
+        "pe-construction-geotechnical-magazine",
+        "pe-construction-geotechnical-pack",
+        "pe-construction-geotechnical-r08-set"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:unknown-20261129-2",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 780,
+      "containedIn": [
+        "pe-construction-geotechnical-magazine",
+        "pe-construction-geotechnical-pack",
+        "pe-construction-geotechnical-r08-set"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "ce-anki-note",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 15,
+      "sales": 1,
+      "revenue": 780,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "article:tankan-retake-analysis",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 1,
+      "revenue": 500,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe1-takuitsu-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 72,
+      "impressions": 14871,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-first-stage-guide-r08-answers-top",
+          "clicks": 19
+        },
+        {
+          "placement": "tools-kakomon-quiz-pe-first-stage",
+          "clicks": 7
+        },
+        {
+          "placement": "pe-first-stage-r07-construction-top",
+          "clicks": 5
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe1-anki-note",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 59,
+      "impressions": 7597,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-first-stage-guide-aptitude-subject-top",
+          "clicks": 4
+        },
+        {
+          "placement": "pe-first-stage-r07-water-supply-top",
+          "clicks": 4
+        },
+        {
+          "placement": "pe-first-stage-guide-construction-subject-top",
+          "clicks": 3
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-namacon-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 36,
+      "impressions": 190,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 36
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-r8-mc-50",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 27,
+      "impressions": 1253,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-chief-engineer-primary-materials-top",
+          "clicks": 13
+        },
+        {
+          "placement": "concrete-chief-engineer-primary-properties-top",
+          "clicks": 7
+        },
+        {
+          "placement": "concrete-chief-engineer-primary-construction-top",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-takuitsu-chokuzen-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 19,
+      "impressions": 1917,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "(none)",
+          "clicks": 6
+        },
+        {
+          "placement": "category-concrete-chief-engineer-hub-seasonal-mob",
+          "clicks": 5
+        },
+        {
+          "placement": "guide-trends-chokuzen",
+          "clicks": 3
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "tankan-oral-complete",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 13,
+      "impressions": 1181,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "category-pe-comprehensive-management-hub-after-result-docs-sb",
+          "clicks": 4
+        },
+        {
+          "placement": "category-pe-comprehensive-management-hub-after-result-mob",
+          "clicks": 4
+        },
+        {
+          "placement": "category-pe-comprehensive-management-hub-after-result-footer",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-essay-reiwa-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 11,
+      "impressions": 192,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 6,
+      "containedArticleRevenue": 8880,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-themes",
+          "clicks": 11
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-experience-essay",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 10,
+      "impressions": 445,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "secondary-experience-writing-examples-needs-answer",
+          "clicks": 2
+        },
+        {
+          "placement": "secondary-r07-needs-answer",
+          "clicks": 2
+        },
+        {
+          "placement": "secondary-r08-q1",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "tankan-takuitsu-reiwa-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 8,
+      "impressions": 628,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "r08-primary-lead",
+          "clicks": 3
+        },
+        {
+          "placement": "r08-primary-top",
+          "clicks": 2
+        },
+        {
+          "placement": "frequent-topics-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "surveyor-gogo-bunya-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 7,
+      "impressions": 658,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "(none)",
+          "clicks": 2
+        },
+        {
+          "placement": "surveyor-guide-overview-top",
+          "clicks": 2
+        },
+        {
+          "placement": "surveyor-guide-overview-top-end",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-essay-mokuji",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 6,
+      "impressions": 596,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-chief-engineer-guide-essay-top",
+          "clicks": 6
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pipe-work-sekou-kijutsu-bank",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 6,
+      "impressions": 266,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-sekou-kijutsu-end",
+          "clicks": 5
+        },
+        {
+          "placement": "pipe-work-guide-sekou-kijutsu-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-reiwa-owner-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 5,
+      "impressions": 163,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-persona-pack",
+          "clicks": 5
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "ce-chokuzen-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 5,
+      "impressions": 813,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "(none)",
+          "clicks": 1
+        },
+        {
+          "placement": "category-concrete-engineer-hub-seasonal-footer",
+          "clicks": 1
+        },
+        {
+          "placement": "category-concrete-engineer-hub-seasonal-sb",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-reading-guide",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 5,
+      "impressions": 1468,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-engineer-assignment-top",
+          "clicks": 1
+        },
+        {
+          "placement": "guide-strategy-top",
+          "clicks": 1
+        },
+        {
+          "placement": "textbook-building-standards-inline-1",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-river-coast-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 5,
+      "impressions": 116,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "river-coast-exam-themes",
+          "clicks": 2
+        },
+        {
+          "placement": "pe-construction-r01-river-coast-inline-1-end",
+          "clicks": 1
+        },
+        {
+          "placement": "pe-construction-r07-river-coast-inline-1-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-anki-note",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 4,
+      "impressions": 169,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "secondary-experience-writing-guide-needs-memory",
+          "clicks": 2
+        },
+        {
+          "placement": "c2-written-guide-anki",
+          "clicks": 1
+        },
+        {
+          "placement": "secondary-r07-needs-memory",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-road-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 4,
+      "impressions": 107,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-construction-r07-road-inline-1-end",
+          "clicks": 1
+        },
+        {
+          "placement": "pe-construction-r08-road-ii-2-1-inline-1-end",
+          "clicks": 1
+        },
+        {
+          "placement": "road-exam-themes",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai3-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 4,
+      "impressions": 152,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-mondai3-themes-2026",
+          "clicks": 1
+        },
+        {
+          "placement": "pe-cm-qualification-map",
+          "clicks": 1
+        },
+        {
+          "placement": "rccm-eligibility-application",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "surveyor-keisan-20",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 4,
+      "impressions": 57,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "surveyor-guide-gogo-bunya-mid",
+          "clicks": 4
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-tunnel-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 3,
+      "impressions": 27,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 1,
+      "containedArticleRevenue": 780,
+      "topPlacements": [
+        {
+          "placement": "pe-construction-r04-tunnel-inline-1-end",
+          "clicks": 1
+        },
+        {
+          "placement": "pe-construction-r08-tunnel-inline-1-end",
+          "clicks": 1
+        },
+        {
+          "placement": "tunnel-exam-themes",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-takuitsu-98-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 3,
+      "impressions": 95,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-diagnostician-textbook-investigation-top-end",
+          "clicks": 1
+        },
+        {
+          "placement": "concrete-diagnostician-textbook-maintenance-top-end",
+          "clicks": 1
+        },
+        {
+          "placement": "concrete-diagnostician-textbook-variation-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-geotechnical-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 63,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 3,
+      "containedArticleRevenue": 2340,
+      "topPlacements": [
+        {
+          "placement": "geotechnical-exam-themes",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-anki-note",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 556,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-chief-engineer-textbook-materials-top",
+          "clicks": 1
+        },
+        {
+          "placement": "concrete-chief-engineer-textbook-properties-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-essay-complete-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 7,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-complete-pack",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-essay-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 50,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "(none)",
+          "clicks": 1
+        },
+        {
+          "placement": "concrete-diagnostician-guide-essay-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-niji-marugoto-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 264,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "secondary-r08-top",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-takuitsu-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 147,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "c2-exam-overview-lead",
+          "clicks": 1
+        },
+        {
+          "placement": "primary-r03-zenki-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-road-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 68,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "management-tradeoffs-economy-human",
+          "clicks": 1
+        },
+        {
+          "placement": "persona-guide-road-municipality",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "note:ndf7ddb3f0a97",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 2,
+      "impressions": 21,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [
+        "essay-complete-pack",
+        "tankan-reading-guide"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "(none)",
+          "clicks": 2
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "r8-essay-forecast",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 92,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "essay-strategy-kyotsu",
+          "clicks": 1
+        },
+        {
+          "placement": "r8-essay-keyword-forecast-inline-1",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-template",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 2,
+      "impressions": 56,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-mondai1-keiken-ronbun",
+          "clicks": 1
+        },
+        {
+          "placement": "gyoumu-keireki-hyou-rccm",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-marugoto-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 231,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 6,
+      "containedArticleRevenue": 8880,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-marugoto",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-marugoto-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 47,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-diagnostician-guide-overview-top-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-structure-case-bank",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 6,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-essay-structure-pack",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "ce-mix-jis-practice",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 316,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "concrete-engineer-primary-mix-design-top-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-experience-essay",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 302,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-earthwork-key-points-inline-2-mid",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-keiken-complete-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 41,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "secondary-experience-writing-examples-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-takuitsu-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 166,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "primary-r07-b-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-r8-mock3-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 8,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "c2-secondary-start-mock3",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-road-consultant-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 9,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "persona-guide-road-consultant",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-port-airport-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 29,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "port-airport-exam-themes",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-road-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 16,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pec-road-themes",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-oral-general-guide",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 104,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "competency-revision-r8-oral-general",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-water-required-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 63,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-water-supply-guide-overview-top-end",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-water-sewerage-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 12,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "guide-sentaku-sewerage",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-water-supply-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 22,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "pe-water-supply-guide-sentaku-kamoku-top",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-road",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 14,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "persona-expansion-guide",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-steel-concrete",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 12,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "persona-expansion-guide",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-takuitsu-yosou-50",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 1,
+      "impressions": 28,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [
+        {
+          "placement": "mondai2-4-takuitsu",
+          "clicks": 1
+        }
+      ],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-geotechnical-r08-set",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 3,
+      "containedArticleRevenue": 2340,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cce-goukaku-maintenance-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 0,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 1,
+      "containedArticleRevenue": 1480,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-tunnel-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 1,
+      "containedArticleRevenue": 780,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-building-facility-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 4,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-problem-a-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 7,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-problem-b-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 6,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-road-bridge-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 5,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "cd-water-underground-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 5,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-anki-note",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 2,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-chokuzen-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 80,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-combo-essay",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-gakka-kijutsu",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 67,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-ichiji-ronten",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 162,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-keiken-water-treatment-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-pastexam-essay",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 5,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-r8-bunseki",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 5,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-1-r8-mock3-pdf",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-chokuzen-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 177,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-gakka-kijutsu",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 64,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-keiken-earthwork-slope-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-keiken-river-disaster-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-keiken-water-drainage-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 3,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-koji-bank",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 41,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-niji-marugoto-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 790,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-pastexam-essay",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 134,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-r8-bunseki",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 450,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "civil-2-reading-guide",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 270,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-core-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 18,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-general-contractor-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 12,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-park-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-port-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-procurement-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-river-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 7,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-sabo-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-sewage-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 2,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-standards-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-urban-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-water-consultant-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 1,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-water-contractor-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 2,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "essay-water-municipality-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 6,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "note:n4424bc5ce1c9",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 8,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [
+        "essay-complete-pack",
+        "tankan-reading-guide"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "note:n9f48dd4d895a",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 13,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [
+        "essay-complete-pack",
+        "tankan-reading-guide"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "note:nb010cafe207b",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 32,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [
+        "essay-complete-pack",
+        "tankan-reading-guide"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "note:nb68184641be8",
+      "kind": "article",
+      "inCatalog": false,
+      "clicks": 0,
+      "impressions": 19,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [
+        "essay-complete-pack",
+        "tankan-reading-guide"
+      ],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pavement-1-keiken-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 170,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pavement-1-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 11,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pavement-1-sentaku-hinshutsu",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 8,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pavement-2-keiken",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 7,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-environment-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 9,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-port-airport-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 2,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-power-civil-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 13,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-railway-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 11,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "pe-construction-urban-planning-magazine",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 19,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-anki-note",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 8,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-marugoto-pack",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 197,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-geotechnical",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 17,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-river-coast",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 14,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-sewer",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 19,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    },
+    {
+      "productId": "rccm-mondai1-water",
+      "kind": "catalog",
+      "inCatalog": true,
+      "clicks": 0,
+      "impressions": 19,
+      "sales": 0,
+      "revenue": 0,
+      "containedIn": [],
+      "containedArticleSales": 0,
+      "containedArticleRevenue": 0,
+      "topPlacements": [],
+      "siteReferredViews": null,
+      "status": {
+        "clicks": "window-mismatch",
+        "sales": "unverified",
+        "siteReferredViews": "unresolvable"
+      }
+    }
+  ],
+  "summary": {
+    "products": 155,
+    "productsWithClicks": 70,
+    "productsWithSales": 46,
+    "productsWithClicksAndSales": 24
+  },
+  "limitations": [
+    "クリックと購入者を結合していない（note の販売履歴に流入識別子が無い）。同月に並べた診断値で、因果 attribution ではない。",
+    "containedArticleSales は収録単品の売上を各収録マガジンへ重複して載せた非加算値。"
+  ],
+  "inputs": {
+    "ga4": "data/ga4/reports/2026-11-27.json#cta-clicks-by-label",
+    "noteReferrers": "data/note/referrers/2026-10.json",
+    "sales": "data/note/sales.json",
+    "salesLogUpdatedAt": "2026-11-30",
+    "catalog": "src/lib/note-magazines.ts（190 商品）",
+    "magazineSnapshot": "data/note/magazines.json（2026-11-30T12:47:51.758Z）"
+  }
+}

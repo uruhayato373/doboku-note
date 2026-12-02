@@ -28,19 +28,20 @@
 - [hub強化とSEO判断](feedback_hub_strengthening_approach.md) — クエリ整合・即noindex禁止
 - [IGパック記録](feedback_ig_pack_posted_json.md) — posted.json・配色は現物確認
 - [Kindle重複防止](feedback_kindle_dup_prevention.md) — 差替えでASIN維持
-- [シェルの失敗で停止](feedback_shell_fail_fast.md) — assert失敗後のGit操作禁止・巨大JSONはparseで確認
+- [シェルの失敗で停止](feedback_shell_fail_fast.md) — assert失敗後のGit操作禁止・巨大JSONはparseで確認・zshは変数を空白で分けない
 - [CLI を import しない](feedback_cli_import_executes.md) — 読み込み確認で実行が始まる・ログイン済みブラウザが開く
 - [スクリプト編集安全](feedback_mdx_script_frontmatter_safety.md) — frontmatter分離・Python CR・引用符なしheredoc禁止
 - [計測はCI供給](feedback_metrics_cicd_supplied.md) — PSIはfield・GAはSSR
 - [競合の空きの確かめ方](feedback_competitor_ledger_before_claims.md) — 立ち位置の台帳・市場の検索・報告も裏取り
 - [計測の仕組みの前に](feedback_measure_before_building_tracking.md) — 既存データと規模を先に見る
-- [並行セッションgit](feedback_multi_session_concurrent_git.md) — pathspec commit・復元禁止
+- [並行セッションgit](feedback_multi_session_concurrent_git.md) — pathspec commit・復元禁止・取り込めなければ一時worktreeでcherry-pick
+- [承認済み画像は上書きしない](feedback_approved_asset_no_overwrite.md) — 案は別名・承認台帳は運営者の指示で
 - [worktreeの管理外データ](feedback_worktree_ignored_data.md) — 中身をコピー・tracked未コミットは脇へ
 - [成否は実体で確認](feedback_commit_result_check.md) — commit後HEAD・grepで隠さない・args実物
 - [他人の未コミット作業](feedback_commit_others_wip_run_ci_gate.md) — 拾う前にaudit:ci・state取りこぼし・破棄せずブランチに積む
 - [新ツール配線](feedback_new_tool_doc_wiring.md) — doc-sync・handoff抽出
 - [添削は専門家が読む](feedback_tensaku_expert_reader.md) — 専門外は推測表現・例は空欄と注記・外部誘導なし
-- [確認省略と例外](feedback_no_confirmation.md) — 課金・公開取消不可は確認・状況の問いでマージしない
+- [確認省略と例外](feedback_no_confirmation.md) — 課金・公開取消不可は確認・状況の問いでマージしない・DMは最終文面を見せて「送って」を待つ
 - [総監スコープ規律](feedback_no_pe_construction_application.md) — 教材外H2禁止・新規作らない
 - [書籍逐語禁止](feedback_no_verbatim_book_reflection.md) — 出典のみ・オリジナル散文
 - [note3点セット](feedback_note_article_three_set_dod.md) — 公開前実検証・偽成功照合
@@ -63,6 +64,7 @@
 - [/docs/URLフラットslug](feedback_sns_docs_url_flat_slug.md) — 接頭辞必須・pre-commit検証
 - [SSOT手書き禁止](feedback_ssot_no_hand_copies_self_verify.md) — 原文照合・仕様は実測
 - [SVG/画像生成の罠](feedback_svg_arrow_marker.md) — 矢印向き・再目視・auto-fit
+- [Codex画像の前検査](feedback_codex_cover_pregen_gate.md) — 文字を台帳と照合してから頼む・5:8外は即捨て
 - [YouTube表紙は先生POP](feedback_youtube_cover_teacher_pop.md) — 図解だけの表紙禁止・台帳一致と意匠を分けて報告
 - [動画は音声前に画面確認](feedback_video_visual_check_before_audio.md) — 全場面シートで表紙・本文、10秒シートで遷移
 - [報告前の実体確認](feedback_verify_your_excuses.md) — 理由検証・生成元・副産物・棚卸しは照合と障害履歴・ロックはpidで・macOS専用はCI安全に・8GBで重い検査は1本
@@ -102,7 +104,7 @@
 - [動画パック](project_video_content_pipeline.md) — YouTube基盤DN-0110
 - [SNS v7・IG](project_sns_v7_pivot.md) — BS投稿のみ・論点パック
 - [チャネル年間計画](project_channel_annual_plan.md) — 枠と型の台帳を一本化・保留の解除は別判断
-- [X返信の運用](project_x_reply_trial.md) — 人が承認・毎朝の承認リスト・11/17スパム判定タグ後は1日5件・10〜25分で毎回変える
+- [X返信の運用](project_x_reply_trial.md) — 人が承認・毎朝の承認リスト・11/17スパム判定で5件→11/23に10件・間隔は毎回変える・送る前にアカウント確認
 - [X運用](project_x_account_reboot_2026_06.md) — 凍結対策・偽成功確認
 - [Xの状態は台帳](project_x_state_in_registry.md) — status.jsonは無い・承認は月次計画ごと・ログイン処理と承認/停止はエージェント不可
 - [iOSアプリ](project_ios_app_spec_v1_1.md) — 技術士・土木の2本・全年度¥1,480
@@ -116,6 +118,7 @@
 - [二次学科記述](project_civil_niji_gakka_line.md) — 5SKU公開・エディタ罠
 - [ココナラ](project_coconala_full_channel.md) — 20出品・はしご・不在休止
 - [Kindle出版](project_kindle_publishing_launch.md) — 42冊・提出ペース
+- [Kindleの再編](project_kindle_price_cap_split.md) — 併売・全巻セレクト・¥1,650以下で年度分冊・合本廃止
 - [コンクリ主任技士](project_concrete_chief_engineer.md) — 過去問257問・令和形式小論文
 - [コンクリ診断士](project_concrete_diagnostician.md) — 18記事・権利確認済
 - [総監マガジン構成](project_kettei2026_r8_evergreen.md) — 14ペルソナ7記事標準
@@ -137,7 +140,7 @@
 - [hookのgit変数](reference_hook_env_leaks_into_tests.md) — pre-commit内のテストがcommit用indexを壊す
 - [Win Bash罠](reference_git_show_ref_path_false_pass.md) — git show偽PASS・gh jq
 - [容量・速度](reference_mac_disk_reclaim.md) — check-disk-hygiene・EDRビルド
-- [長時間ジョブ](reference_background_jobs_die_with_session.md) — launchctl submit・スリープ遅延
+- [長時間ジョブ](reference_background_jobs_die_with_session.md) — launchctl submit・スリープ遅延・すぐ失敗すると再起動し続ける
 - [CI/workflow罠](reference_ci_quality_gate_fixes.md) — quality:audit赤・actionlint・npm ci
 - [CI暗号state](reference_ci_encrypted_state_gotchas.md) — rclone・symlink・redact
 - [品質検査基盤](reference_quality_audit_system.md) — audit・census・旧URL参照
@@ -161,3 +164,5 @@
 - [aidesigner](reference_aidesigner_mcp.md) — クレジット制約・inspire
 - [Codexへの委任](reference_codex_exec_delegation.md) — stdin閉じる・.git書込不可・listen不可・commitは親
 - [note コメント上限](reference_note_comment_rate_limit.md) — 1時間約10件・購入者限定欄・11/9の相手17人
+- [納品物の数字は数え直す](feedback_deliverable_numbers_recount.md) — 字数は容量でなく文字で・毎年の言い切りは年度ごとに照合
+- [R2 上書きで他ブランチが落ちる](feedback_r2_overwrite_breaks_other_branches.md) — 同じキーを上げ直したら台帳を develop へ即反映

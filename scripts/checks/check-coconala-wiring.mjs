@@ -2,8 +2,9 @@
 /**
  * check-coconala-wiring.mjs — ココナラ・チャネルの配線ドリフト ガード
  * ---------------------------------------------------------------------------
- * 背景: ココナラは「カタログ（src/lib/coconala-services.ts）＝価格/状態/URL の SoT」と
+ * 背景: ココナラは「カタログ（正本は config/products.json の channel coconala）＝価格/状態/URL」と
  *   「state（data/coconala/*.json）＝受注・KPI の実績」の二層で管理する。
+ *   src/lib/coconala-services.ts は正本からの生成物（npm run product -- gen）で、手で書かない。
  *   両者が乖離すると、①出品済みなのにサイト導線が出ない/空 URL を出す
  *   ②存在しない serviceId で受注記録が積まれる ③価格改定が実績と食い違う、が起きる。
  *   本ガードは決定論的にその整合を検査する（CLAUDE.md 原則5＝判断不要な検証はコードで）。

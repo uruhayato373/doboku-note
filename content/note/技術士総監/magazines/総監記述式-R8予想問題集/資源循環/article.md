@@ -9,7 +9,8 @@ noteId: n5116639ee21f
 title: "令和8年度 総監記述式 R8予想問題｜資源循環 × サプライチェーン強靭化"
 notePublishedAt: 2026-05-25
 coverTitle: ["R8予想問題", "資源循環"]
-price: 780
+price: 1480
+paidBoundary: "予想問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜設問3"

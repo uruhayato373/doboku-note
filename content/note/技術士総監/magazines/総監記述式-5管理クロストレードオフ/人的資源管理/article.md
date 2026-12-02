@@ -9,7 +9,7 @@ noteId: "nc62f62f5c507"
 title: "総監記述式｜人的資源管理 × 他4管理のトレードオフと解決策"
 notePublishedAt: "2026-06-01"
 coverTitle: ["5管理クロストレードオフ", "人的資源管理 × 他4管理"]
-price: 780
+price: 1480
 paidBoundary: "人的資源 × 安全"
 noteStatus: published
 cover:

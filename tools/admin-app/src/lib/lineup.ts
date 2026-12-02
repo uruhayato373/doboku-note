@@ -10,8 +10,9 @@ import {
   coconalaStatusToStage,
   kindleStatusToStage,
   STAGE_LABELS,
+  stageDetail,
 } from '../../../../scripts/lib/content-lifecycle.mjs';
-import { readCatalog as readCoconalaCatalog } from '../../../../scripts/lib/coconala-catalog.mjs';
+import { readCatalogFromProducts as readCoconalaCatalog } from '../../../../scripts/lib/coconala-catalog.mjs';
 import { loadKindleCatalog, coverMediaUrl } from '../../../../scripts/lib/kindle-catalog.mjs';
 
 import { magazines } from './content';
@@ -44,6 +45,12 @@ export interface LineupItem {
   cells?: string[];
   /** 恒久に終えた商品（ココナラの pauseReason:'retired'＝アーカイブ済み）。台帳は既定で隠す */
   ended?: boolean;
+  /** 状態の細目（content-lifecycle の stageDetail。Kindle の承認待ち / 審査中、ココナラの下書き / 休止の理由） */
+  detail?: { key: string; label: string; attention: boolean } | null;
+  /** 商品の正本の資格（ココナラだけここで入る。note・Kindle は台帳側で正本から引く） */
+  qualification?: string | null;
+  /** 価格の履歴（古い順・表示用の文） */
+  priceHistory?: string[];
 }
 
 export interface LineupRow {
@@ -119,7 +126,7 @@ export function loadNoteItems(): LineupItem[] {
 }
 
 export function loadCoconalaItems(): LineupItem[] {
-  const catalog = readCoconalaCatalog() as Record<string, { id: string; status: string; serviceUrl: string; priceYen: number | null; title: string; shortTitle: string | null; pauseReason: string | null }>;
+  const catalog = readCoconalaCatalog() as Record<string, { id: string; status: string; serviceUrl: string; priceYen: number | null; title: string; shortTitle: string | null; pauseReason: string | null; qualification: string | null; priceHistory: { priceYen?: number; until?: string }[] }>;
   return Object.values(catalog).map((s) => {
     const stage = coconalaStatusToStage(s.status, s.pauseReason) ?? 'unknown';
     return {
@@ -132,12 +139,15 @@ export function loadCoconalaItems(): LineupItem[] {
       url: s.serviceUrl || null,
       coverUrl: null,
       ended: s.status === 'paused' && s.pauseReason === 'retired',
+      detail: stageDetail('coconala', s.status, s.pauseReason),
+      qualification: s.qualification,
+      priceHistory: s.priceHistory.map((h) => `${h.priceYen != null ? yen(h.priceYen) : '—'}（${h.until ?? '?'} まで）`),
     };
   });
 }
 
 export function loadKindleItems(): LineupItem[] {
-  return loadKindleCatalog().map((b: { id: string; title: string; priceJpy: number; status: string; asin: string | null }) => {
+  return loadKindleCatalog().map((b: { id: string; title: string; priceJpy: number; status: string; asin: string | null; priceHistory?: { date?: string; from?: number; to?: number }[] }) => {
     const stage = kindleStatusToStage(b.status) ?? 'unknown';
     return {
       channel: 'kindle',
@@ -148,6 +158,8 @@ export function loadKindleItems(): LineupItem[] {
       stageLabel: stageLabel(stage),
       url: b.status === 'live' && b.asin ? `https://www.amazon.co.jp/dp/${b.asin}` : null,
       coverUrl: coverMediaUrl(b),
+      detail: stageDetail('kindle', b.status),
+      priceHistory: (b.priceHistory ?? []).map((h) => `${h.date ?? '?'} ${h.from != null ? yen(h.from) : '—'} → ${h.to != null ? yen(h.to) : '—'}`),
     };
   });
 }

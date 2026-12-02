@@ -79,8 +79,10 @@ const fields = {
   purchaseNote: lst.purchaseNote,
   priceYen: svc.priceYen,
   deliveryDays: lst.deliveryDays,
+  orderLimit: svc.weeklyCapacity,
   faq: lst.faq,
   subscribable: lst.subscribable,
+  checkboxGroups: lst.checkboxGroups,
 };
 console.log(`[prep] service=${SERVICE} title="${(svc.title || '').slice(0, 30)}" price=¥${svc.priceYen} cat=${lst.category.master}/${lst.category.sub} mode=${COMMIT ? 'COMMIT(公開)' : 'DRAFT(下書き)'}`);
 

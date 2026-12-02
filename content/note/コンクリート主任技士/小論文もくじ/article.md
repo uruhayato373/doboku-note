@@ -69,7 +69,7 @@ cover:
 一覧は教材を選ぶためのものです。構成や出題傾向から確認したい方は、先に次の記事を読めます。
 
 - [小論文の出題傾向分析](https://note.com/dobokunote/n/n39ce3c33eaa8)
-- [小論文の書き方・構成・実務との結び付け方](https://doboku-note.com/exam/concrete-chief-engineer/guide/essay?utm_source=note&utm_medium=referral&utm_campaign=cce-essay-index&utm_content=guide-essay)
+- [小論文の書き方・構成・実務との結び付け方](https://doboku-note.com/exam/concrete-chief-engineer/guide/essay?utm_source=note&utm_medium=referral&utm_campaign=cce-essay-index&utm_content=guide-essay&utm_term=n3ced0cbfbb42)
 
 有料教材では、説明だけではつかみにくい「業務との関係」や「今後の対策」を、立場ごとの完成した文章で確認できます。読んだ後は、同じテーマで自分の経験を使って書き、役割や判断の具体性を比べてみてください。
 
@@ -206,9 +206,9 @@ cover:
 複数の役割を担当している方や、立場による書き分けを比較したい方には[令和形式・全40答案集](https://note.com/dobokunote/m/m97a0049a10de)があります。択一教材もまとめて使う場合は[主任技士まるごとパック](https://note.com/dobokunote/m/m09d20bfd9738)の収録内容を確認できます。必要な立場が1つなら、その立場の5テーマ集から選べます。
 
 <!-- cta:coconala-custom -->
-自分で書いた小論文を見てほしいときは、ココナラで個別に添削しています（書き直し1回込み）。本試験前の返却は11/25（水）までの受付分です。
+自分で書いた小論文を見てほしいときは、ココナラでまず診断（判定と直す順番）を受けられます。書き直しまで見てほしい方には、月額の添削もあります。
 
-https://coconala.com/services/4425046
+https://coconala.com/services/4484121
 
 <!-- cta:concrete-mokuji -->
 技士・主任技士・診断士の教材全体は、[コンクリート資格もくじ](https://note.com/dobokunote/n/nd59f471c9214)へ戻って確認してください。

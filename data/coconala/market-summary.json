@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-26T10:25:28.852Z",
+  "generatedAt": "2026-12-01T11:45:03.139Z",
   "fetchedAt": "2026-10-26T10:21:47.333Z",
   "source": "data/coconala/market-research.json",
   "note": "エージェント参照用の派生 SSOT。生データは source を read。再生成: npm run coconala-research -- --summary-only",
@@ -2839,6 +2839,72 @@
           "reviews": 6,
           "segment": "tensaku",
           "url": "https://coconala.com/services/3627734"
+        }
+      ]
+    },
+    {
+      "keyword": "中小企業診断士",
+      "totalHits": 776,
+      "collected": 120,
+      "priceYen": {
+        "min": 100,
+        "median": 5500,
+        "mean": 21188,
+        "max": 250000
+      },
+      "segments": {
+        "tensaku": 10,
+        "soudan": 19,
+        "daiko": 15,
+        "other": 13,
+        "shindan": 60,
+        "kyozai": 3
+      },
+      "topByReviews": [
+        {
+          "title": "職場の人間関係・今後の働き方・愚痴他ご相談承ります",
+          "seller": "ヒロ☆カウンセリング＆コンサルティング",
+          "priceYen": 100,
+          "rating": 5,
+          "reviews": 5190,
+          "segment": "soudan",
+          "url": "https://coconala.com/services/1646875"
+        },
+        {
+          "title": "ＰｏｗｅｒＰｏｉｎｔ資料作成いたします",
+          "seller": "ぷら＠中小企業診断士",
+          "priceYen": 5000,
+          "rating": 4.9,
+          "reviews": 414,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/1222480"
+        },
+        {
+          "title": "仕事や職場１分１００円タロットで占います",
+          "seller": "高次元鑑定",
+          "priceYen": 100,
+          "rating": 5,
+          "reviews": 179,
+          "segment": "shindan",
+          "url": "https://coconala.com/services/2067566"
+        },
+        {
+          "title": "事業計画書のテンプレート（解説動画付）を販売します",
+          "seller": "ヤマダオフィス",
+          "priceYen": 5000,
+          "rating": 4.9,
+          "reviews": 152,
+          "segment": "other",
+          "url": "https://coconala.com/services/801849"
+        },
+        {
+          "title": "小規模事業者持続化補助金の計画書の作成を支援します",
+          "seller": "nara consultant",
+          "priceYen": 25000,
+          "rating": 4.9,
+          "reviews": 103,
+          "segment": "shindan",
+          "url": "https://coconala.com/services/2173875"
         }
       ]
     }

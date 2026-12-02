@@ -12,7 +12,8 @@ forecast: true
 theme: "老朽管路×耐震"
 noteStatus: published
 title: "技術士 上下水道部門｜必須科目I R9予想 老朽管路・耐震 模範解答"
-price: 780
+price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 上下水道部門｜必須科目I R9予想 老朽管路・耐震 模範解答"
 utmCampaign: pe-water-secondary
 cover:

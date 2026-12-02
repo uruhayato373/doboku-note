@@ -10,7 +10,8 @@ noteUrl: "https://note.com/dobokunote/n/n5b4a27a3ab18"
 noteId: "n5b4a27a3ab18"
 title: "技術士 建設部門｜道路 R05 選択科目II-1 模範解答（全4設問）"
 notePublishedAt: "2026-08-12"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 建設部門｜道路 R05 選択科目II-1 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

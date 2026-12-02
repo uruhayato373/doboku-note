@@ -2805,6 +2805,132 @@
       },
       "slugs": [],
       "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-11-28T22-40-09Z",
+      "collectedAt": "2026-11-28T22:40:09.629Z",
+      "mode": "commit",
+      "status": "not-signed-in",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "slugs": [],
+      "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-11-29T22-40-05Z",
+      "collectedAt": "2026-11-29T22:40:05.110Z",
+      "mode": "commit",
+      "status": "not-signed-in",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "slugs": [],
+      "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-11-30T12-37-35Z",
+      "collectedAt": "2026-11-30T12:37:35.725Z",
+      "mode": "commit",
+      "status": "not-signed-in",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "slugs": [],
+      "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-11-30T21-39-48Z",
+      "collectedAt": "2026-11-30T21:39:48.107Z",
+      "mode": "commit",
+      "status": "not-signed-in",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "slugs": [],
+      "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-11-30T22-12-40Z",
+      "collectedAt": "2026-11-30T22:12:40.801Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 10,
+      "accepted": 10,
+      "alreadyIndexed": 0,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-first-stage/primary/r01-basic",
+        "/exam/concrete-diagnostician/guide/essay",
+        "/exam/pe-comprehensive-management/past-exams/h24-secondary",
+        "/laws/landslide-prevention-act",
+        "/laws/sabo-act",
+        "/exam/civil-construction-2/primary/r08-kouki",
+        "/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
+        "/exam/civil-construction-1/primary/h28-b",
+        "/standards/kinki/common/chapters/10-14",
+        "/standards/kinki/hikkei/chapters/4-4"
+      ],
+      "acceptedSlugs": [
+        "/exam/pe-first-stage/primary/r01-basic",
+        "/exam/concrete-diagnostician/guide/essay",
+        "/exam/pe-comprehensive-management/past-exams/h24-secondary",
+        "/laws/landslide-prevention-act",
+        "/laws/sabo-act",
+        "/exam/civil-construction-2/primary/r08-kouki",
+        "/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword",
+        "/exam/civil-construction-1/primary/h28-b",
+        "/standards/kinki/common/chapters/10-14",
+        "/standards/kinki/hikkei/chapters/4-4"
+      ]
+    },
+    {
+      "runId": "2026-12-01T22-40-43Z",
+      "collectedAt": "2026-12-01T22:40:43.698Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 12,
+      "accepted": 10,
+      "alreadyIndexed": 1,
+      "unreadable": 1,
+      "slugs": [
+        "/standards/kinki/hikkei/chapters/4-7",
+        "/standards/kinki/hikkei/chapters/5-2",
+        "/standards/kinki/hikkei/chapters/8-3",
+        "/standards/kyushu/hikkei-common-08/chapters/2-1",
+        "/standards/kyushu/hikkei-common-08/chapters/2-3",
+        "/standards/kyushu/hikkei-common-10/chapters/1-4",
+        "/standards/kyushu/hikkei-common-10/chapters/1-7",
+        "/standards/kyushu/hikkei-common-10/chapters/2-5",
+        "/standards/kyushu/hikkei-common-10/chapters/4-8",
+        "/standards/kyushu/management-manual/chapters/2-1",
+        "/standards/kyushu/management-manual/chapters/2-3",
+        "/standards/kyushu/management-manual/chapters/3-1"
+      ],
+      "acceptedSlugs": [
+        "/standards/kinki/hikkei/chapters/5-2",
+        "/standards/kinki/hikkei/chapters/8-3",
+        "/standards/kyushu/hikkei-common-08/chapters/2-3",
+        "/standards/kyushu/hikkei-common-10/chapters/1-4",
+        "/standards/kyushu/hikkei-common-10/chapters/1-7",
+        "/standards/kyushu/hikkei-common-10/chapters/2-5",
+        "/standards/kyushu/hikkei-common-10/chapters/4-8",
+        "/standards/kyushu/management-manual/chapters/2-1",
+        "/standards/kyushu/management-manual/chapters/2-3",
+        "/standards/kyushu/management-manual/chapters/3-1"
+      ]
     }
   ]
 }

@@ -27,7 +27,7 @@
  *   allowlist: config/note-price-consistency.json
  *
  *   L0 正本の欠落（2026-10-01 追加） — 公開済み（noteUrl/noteId あり）の記事に title が無い・見出し 1 が title と違う・
- *                          有料なのに price が無い。note のライブに対しては原稿が正（題名は frontmatter、単品価格は
+ *                          有料なのに price・paidBoundary（有料境界の位置・2026-11-30 から必須）が無い。note のライブに対しては原稿が正（題名は frontmatter、単品価格は
  *                          config/products.json の articlePrices が正本で frontmatter はその写し）。欠けると
  *                          台帳は推測（見出し 1・「有料」）しか出せず、live 照合（check-note-structure）も素通りする。
  *
@@ -84,6 +84,7 @@ const byMagazine = new Map(); // magazine -> Map(price -> [relPath])
 const magazineSeries = new Map(); // magazine -> series
 const missingTitle = [];
 const missingPrice = [];
+const missingBoundary = [];
 const h1Mismatch = [];
 let publishedCount = 0;
 for (const file of listFiles(absBase, { match: (_p, name) => /^article(-[^/]+)?\.md$/.test(name) })) {
@@ -101,6 +102,8 @@ for (const file of listFiles(absBase, { match: (_p, name) => /^article(-[^/]+)?\
     const h1 = (src.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '').match(/^#[ \t]+(.+?)[ \t]*\r?$/m) || [])[1];
     if (title && h1 && h1 !== title) h1Mismatch.push(`${rel}（見出し 1「${h1}」≠ title「${title}」）`);
     if (paid && !(Number(priceRaw) > 0)) missingPrice.push(rel);
+    // 有料境界の位置は全有料記事で原稿に書く（2026-11-30 運営者の判断で統一。既定に頼る記事があると、道具ごとに扱いが分かれた）
+    if (paid && !/^paidBoundary:[ \t]*\S/m.test(fmText)) missingBoundary.push(rel);
   }
   if (!paid) continue;
   if (!priceRaw) continue; // 未公開の price 欠落は note-publish が公開時に止める
@@ -126,6 +129,7 @@ const violations = [];
 // --- L0: 正本の欠落 ---
 if (missingTitle.length) violations.push({ level: 'L0', scope: '公開済みなのに title が無い', detail: `${missingTitle.length} 本`, majority: null, samples: missingTitle.slice(0, 12) });
 if (h1Mismatch.length) violations.push({ level: 'L0', scope: '公開済みで見出し 1 が title と違う', detail: `${h1Mismatch.length} 本`, majority: null, samples: h1Mismatch.slice(0, 12) });
+if (missingBoundary.length) violations.push({ level: 'L0', scope: '公開済みの有料記事なのに paidBoundary（有料境界の位置）が無い', detail: `${missingBoundary.length} 本`, majority: null, samples: missingBoundary.slice(0, 12) });
 if (missingPrice.length) violations.push({ level: 'L0', scope: '公開済みの有料記事なのに price が無い', detail: `${missingPrice.length} 本`, majority: null, samples: missingPrice.slice(0, 12) });
 
 // --- L1: マガジン内一貫性 ---

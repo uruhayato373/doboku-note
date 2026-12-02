@@ -472,6 +472,18 @@
           "role": "点検"
         },
         {
+          "command": "check-kindle-plans",
+          "label": "Kindle の新刊の公開の予定と実績・今週の枠",
+          "stage": "受取・販売",
+          "role": "点検"
+        },
+        {
+          "command": "kindle-schedule",
+          "label": "出せなかった週の Kindle の予定の組み直し（週の枠）",
+          "stage": "受取・販売",
+          "role": "判断"
+        },
+        {
           "command": "report-product-funnel",
           "label": "商品への送客から販売まで（販売先の ID でつなぐ）",
           "stage": "受取・販売",

@@ -11,7 +11,8 @@ noteUrl: "https://note.com/dobokunote/n/n11815f9d9ce2"
 noteId: "n11815f9d9ce2"
 title: "技術士 建設部門｜河川砂防 R8予想 選択科目II-2 模範解答"
 notePublishedAt: "2026-06-15"
-price: 780
+price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜河川砂防 R8予想 選択科目II-2 模範解答"
 utmCampaign: pe-construction-secondary
 cover:

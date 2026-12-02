@@ -13,6 +13,28 @@ import { loadMonthReceipts } from './net-receipts-ledger.mjs';
 
 const round = (n) => Math.round(n);
 
+/** 売上に数えるココナラの受注の状態（納品済み・取引完了）。進行中・キャンセルは数えない */
+export const COCONALA_DONE_STATUSES = ['closed', 'delivered'];
+const isDoneOrder = (o) => COCONALA_DONE_STATUSES.includes(o.status);
+
+/**
+ * ココナラの受注を出品（serviceId）ごとに集計する（純粋・販売額＝手数料控除前）。
+ * @param {Array<{ serviceId?: string, priceYen?: number, date?: string, status?: string }>} orders
+ * @returns {Map<string, { count: number, revenue: number, lastDate: string }>}
+ */
+export function coconalaOrderTotals(orders) {
+  const out = new Map();
+  for (const o of orders ?? []) {
+    if (!isDoneOrder(o) || !o.serviceId) continue;
+    const agg = out.get(o.serviceId) ?? { count: 0, revenue: 0, lastDate: '' };
+    agg.count += 1;
+    agg.revenue += Number(o.priceYen) || 0;
+    if ((o.date ?? '') > agg.lastDate) agg.lastDate = o.date;
+    out.set(o.serviceId, agg);
+  }
+  return out;
+}
+
 /** 期間の開始（note の記録の最初の月）から今月までの YYYY-MM */
 function monthsBetween(from, to) {
   const out = [];
@@ -77,7 +99,7 @@ export function buildChannelView(root, { today = todayJst() } = {}) {
     for (const b of v.books ?? []) add(kindleByCatalogId.get(String(b.bookId).toLowerCase())?.qualification ?? 'unknown', 'kindle', b.royalty ?? 0);
   }
   for (const o of cocoOrders) {
-    if (!['closed', 'delivered'].includes(o.status)) continue;
+    if (!isDoneOrder(o)) continue;
     add(cocoById.get(o.serviceId)?.qualification ?? 'unknown', 'coconala', round((o.priceYen ?? 0) * keep.coconala));
   }
 
@@ -99,7 +121,7 @@ export function buildChannelView(root, { today = todayJst() } = {}) {
   const kPrices = liveKindle.map((p) => p.catalog.priceJpy).sort((a, b) => a - b);
   const kMedian = kPrices.length ? kPrices[Math.floor(kPrices.length / 2)] : null;
   if (kMedian) unit.push({ channel: 'kindle', item: `KDP・公開中 ${kPrices.length} 冊の中央値`, sales: null, avgPrice: kMedian, netPerSale: round(kMedian * keep.kindle), estimated: true });
-  const doneOrders = cocoOrders.filter((o) => ['closed', 'delivered'].includes(o.status));
+  const doneOrders = cocoOrders.filter(isDoneOrder);
   if (doneOrders.length) {
     const avg = doneOrders.reduce((a, o) => a + (o.priceYen ?? 0), 0) / doneOrders.length;
     unit.push({ channel: 'coconala', item: 'ココナラ・受注', sales: doneOrders.length, avgPrice: round(avg), netPerSale: round(avg * keep.coconala), estimated: false });

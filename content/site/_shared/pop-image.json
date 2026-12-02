@@ -2443,6 +2443,194 @@
           "result": "原寸相当と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を別エージェントが目視で確認"
         }
       }
+    },
+    "surveyor-pdf": {
+      "qualification": "surveyor",
+      "material": "pdf",
+      "source": [
+        "surveyor-gozen-pdf"
+      ],
+      "evidence": [
+        "src/lib/note-magazines.ts#surveyor-gozen-pdf"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "測量士",
+          "title": "択一PDF",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
+            "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
+          },
+          {
+            "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
+            "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape, 1600×800 or equivalent. Reference 1 is the approved Japanese teacher identity: preserve face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest. Reference 2 supplies the approved disciplined website composition, flat color panels, no scenery. Replace ALL reference wording. Use solid #1f5f8b dark qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「測量士」, large bold headline 「択一PDF」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, wrap a long label into two lines if necessary, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME mature Japanese male teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual individual product name, year/subject coverage and price will appear as separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction. Preserve aspect ratio; no stretched or cropped poster.",
+        "original": {
+          "filename": "exec-d3990d62-70ed-4483-b4bd-5dc1d6d25894.png",
+          "sha256": "b922dbc73eb9554b8fd32e86f46305533043abb451eaa72ab1c87fdc1d9ab472"
+        },
+        "output": {
+          "path": "content/site/surveyor/_shared/img/cta-pdf-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/surveyor/_shared/img/cta-pdf-body-v1.webp?v=b9bf5578d454",
+          "sha256": "b9bf5578d454defb8c055dda77f2176d89c821ec320881fe76884ddd4b9172b6",
+          "bytes": 102286,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-02",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "assistant-surveyor-pdf": {
+      "qualification": "assistant-surveyor",
+      "material": "pdf",
+      "source": [
+        "assistant-surveyor-pdf"
+      ],
+      "evidence": [
+        "src/lib/note-magazines.ts#assistant-surveyor-pdf"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "測量士補",
+          "title": "択一PDF",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
+            "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
+          },
+          {
+            "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
+            "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape, 1600×800 or equivalent. Reference 1 is the approved Japanese teacher identity: preserve face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest. Reference 2 supplies the approved disciplined website composition, flat color panels, no scenery. Replace ALL reference wording. Use solid #1f5f8b dark qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「測量士補」, large bold headline 「択一PDF」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, wrap a long label into two lines if necessary, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME mature Japanese male teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual individual product name, year/subject coverage and price will appear as separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction. Preserve aspect ratio; no stretched or cropped poster.",
+        "original": {
+          "filename": "exec-a2ba21c1-2ea2-416a-b2ec-dc22addcac4d.png",
+          "sha256": "4fedfca7a93f1b6f5de608a9a404143a0a13aba293b36b80bbef91df24ab51b3"
+        },
+        "output": {
+          "path": "content/site/surveyor/_shared/img/cta-assistant-pdf-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/surveyor/_shared/img/cta-assistant-pdf-body-v1.webp?v=8a991b7c5fa0",
+          "sha256": "8a991b7c5fa04d1c719a86300ecf148deb7083a44afa73c5239883f9caaec299",
+          "bytes": 100826,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-02",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "assistant-surveyor-notes": {
+      "qualification": "assistant-surveyor",
+      "material": "notes",
+      "source": [
+        "assistant-surveyor-anki-note"
+      ],
+      "evidence": [
+        "src/lib/note-magazines.ts#assistant-surveyor-anki-note"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "測量士補",
+          "title": "要点整理",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
+            "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
+          },
+          {
+            "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
+            "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape, 1600×800 or equivalent. Reference 1 is the approved Japanese teacher identity: preserve face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest. Reference 2 supplies the approved disciplined website composition, flat color panels, no scenery. Replace ALL reference wording. Use solid #1f5f8b dark qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「測量士補」, large bold headline 「要点整理」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, wrap a long label into two lines if necessary, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME mature Japanese male teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual individual product name, year/subject coverage and price will appear as separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction. Preserve aspect ratio; no stretched or cropped poster.",
+        "original": {
+          "filename": "exec-0c5bafec-fb9b-4ef1-bb15-c63608dbba49.png",
+          "sha256": "fe5aea0f9f769ef117e903d929498379ff9962d7b08618e7f80b7f523c2dbc75"
+        },
+        "output": {
+          "path": "content/site/surveyor/_shared/img/cta-assistant-notes-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/surveyor/_shared/img/cta-assistant-notes-body-v1.webp?v=423e58da1f1c",
+          "sha256": "423e58da1f1c6cb6de2220f9d4504e64347fcf8acaf1c130c34c486ba866a55d",
+          "bytes": 114560,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-02",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "assistant-surveyor-pack": {
+      "qualification": "assistant-surveyor",
+      "material": "pack",
+      "source": [
+        "assistant-surveyor-chokuzen-pack"
+      ],
+      "evidence": [
+        "src/lib/note-magazines.ts#assistant-surveyor-chokuzen-pack"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "測量士補",
+          "title": "教材パック",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
+            "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
+          },
+          {
+            "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
+            "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape, 1600×800 or equivalent. Reference 1 is the approved Japanese teacher identity: preserve face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest. Reference 2 supplies the approved disciplined website composition, flat color panels, no scenery. Replace ALL reference wording. Use solid #1f5f8b dark qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「測量士補」, large bold headline 「教材パック」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, wrap a long label into two lines if necessary, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME mature Japanese male teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual individual product name, year/subject coverage and price will appear as separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction. Preserve aspect ratio; no stretched or cropped poster.",
+        "original": {
+          "filename": "exec-571234c5-889d-414a-9f83-b86e2bfcefd7.png",
+          "sha256": "4e510c92a9dea2f9a4e8a8853f405eb05c20afadcdd1b62597247b99d6def538"
+        },
+        "output": {
+          "path": "content/site/surveyor/_shared/img/cta-assistant-pack-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/surveyor/_shared/img/cta-assistant-pack-body-v1.webp?v=94a850a21c79",
+          "sha256": "94a850a21c791a10d8fde17fb3cc520ead419809484fe4f92224c36171bbb7ff",
+          "bytes": 114194,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-02",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
     }
   },
   "tiles": {
@@ -2961,6 +3149,43 @@
       },
       "review": {
         "date": "2026-11-04",
+        "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+      }
+    },
+    "assistant-surveyor": {
+      "format": {
+        "width": 1374,
+        "height": 1145
+      },
+      "copy": {
+        "qualification": "測量士補",
+        "title": "学習教材",
+        "button": "教材の内容を見る"
+      },
+      "references": [
+        {
+          "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
+          "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
+        },
+        {
+          "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
+          "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+        }
+      ],
+      "prompt": "Generate ONE complete finished raster website CTA banner, exactly 6:5 landscape, 1200×1000 or equivalent. Reference 1 is the approved Japanese teacher identity: preserve face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest. Reference 2 supplies the approved disciplined website composition, flat color panels, no scenery. Replace ALL reference wording. Use solid #1f5f8b dark qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「測量士補」, large bold headline 「学習教材」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, wrap a long label into two lines if necessary, preserving exact spelling. Headline and qualification hierarchy large and legible at 300px width. SAME mature Japanese male teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual individual product name, year/subject coverage and price will appear as separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction. Preserve aspect ratio; no stretched or cropped poster.",
+      "original": {
+        "filename": "exec-350a0f37-72b2-4e22-b567-f27d83baa5f5.png",
+        "sha256": "7bfacd24b3ccccf1541f1104e243e28d0a368cbd02f9fb30427fd15c8f470013"
+      },
+      "output": {
+        "path": "content/site/surveyor/_shared/img/cta-assistant-tile-v1.webp",
+        "url": "https://storage.doboku-note.com/posts/surveyor/_shared/img/cta-assistant-tile-v1.webp?v=edba11751f44",
+        "sha256": "edba11751f44e24ccf3349235049961e47c29d1595d69938bb85dd3572f550a7",
+        "bytes": 124478,
+        "quality": 85
+      },
+      "review": {
+        "date": "2026-12-02",
         "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
       }
     }

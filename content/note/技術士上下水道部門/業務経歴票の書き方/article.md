@@ -205,6 +205,6 @@ https://note.com/dobokunote/n/n1fcaf65dc75b
 
 https://note.com/dobokunote/n/n1f06f66b158e
 
-書いた「業務内容の詳細」を合格者に見てほしい方には、ココナラで720字の添削を受けています（建設・上下水道・総監に対応・テキスト完結）。
+書いた「業務内容の詳細」を人に見てほしい方には、ココナラの月額の添削（業務内容の詳細も対象・月2本まで）を受けています。
 
-https://coconala.com/services/4502273
+https://coconala.com/services/4544868

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T03:25:13.583Z",
+  "updated_at": "2026-12-01T22:31:48.660Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -1106,14 +1106,14 @@
         },
         "note": "GA4 と GSC は窓が一致しない（出所を跨いで割らない）。cta_placement は 2026-07-25 作成で、窓の始端 07-16 までの 9 日分は (not set)＝遡及不可であり配線欠落ではない。"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-08-21T06:30:00.000Z",
       "started_at": "2026-08-21T06:58:24.000Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "partial",
+      "learnings": "career の検索クリックは 0 から出るようになり（2026-10-27〜11-23 の高意図の検索語で表示 893・クリック 13）、affiliate クリックも 11 → 21 に増えたが、本文中間の CTR は目標 0.41% に届かず（10/20 の判定で 0.18%）、A8 の確定は 2026-11 の ¥100 だけで案件の勝敗を決める 3 件に届かない。悩み起点の構成で検索の入口はできたが、転職広告のクリックと成果には結び付いていない。続きは EXP-054（市場価値の記事）・EXP-055（案件の出し分け）・EXP-068（橋渡しの位置）で測る（運営者承認 2026-12-01）",
+      "closed_at": "2026-11-30T22:55:06.120Z",
       "actions": [
         "2026-08-21: Phase 01 基線レポート（npm run report-career-funnel）を新設し基線を凍結",
         "2026-08-21: Phase 02 キャリア hub 新設・hub↔5柱 双方向・柱へ未接続 13→0・サービス比較を公表値の横並びへ",
@@ -1125,16 +1125,10 @@
         "2026-09-26: 記事サイドバーの転職広告を撤去（DN-0322・ユーザー決定）。A8ピクセルは本文の転職広告、無ければ記事末バナーで1ページ1発。本番でGA4クリック送信とピクセルのリクエストを確認。記事末の存廃は10/20の判定で決める",
         "2026-10-07: 2級を建設JOBs へ替えるため、2級を含むビルドジョブのルール PL-0001・0003・0004・0006・0007 を閉じ、2級を除いて PL-0013〜0017 で続けた（2級のキャリア記事は PL-0018・0019 でビルドジョブのまま）。10/20 の判定は閉じた前後の窓を混ぜずに読む（ルール別の数字は report-career-funnel の byRule）",
         "2026-10-11: 非キャリア記事の記事末バナー（PL-0015 ビルドジョブ・PL-0005 DX コンサル）を運営者決定で閉じた（28 日で article-end 面 4,161 表示 0 クリック・DN-0695）。10/20 の判定は記事末を除いた面（本文カード・本文中間・hub・ツール）で読む。EXP-017/018 の記事末（PL-0022・0026・0039）は各実験の判定日まで残す",
-        "2026-10-20: 第 2 波の 28 日後判定（DN-0261）。affiliate クリック 11→21・高意図 query 表示 33→178・career の GSC クリック>0 は達成、本文中間 CTR 0.18%（目標 0.41% 未達）、確定成果 ¥0。運営者の決定で継続し、記事末バナー（2 サイクル 0 クリック）を外す（DN-0779）。裁定ログ affiliate-operations.md 2026-10-20"
+        "2026-10-20: 第 2 波の 28 日後判定（DN-0261）。affiliate クリック 11→21・高意図 query 表示 33→178・career の GSC クリック>0 は達成、本文中間 CTR 0.18%（目標 0.41% 未達）、確定成果 ¥0。運営者の決定で継続し、記事末バナー（2 サイクル 0 クリック）を外す（DN-0779）。裁定ログ affiliate-operations.md 2026-10-20",
+        "2026-12-01: close partial（月次レビュー 2026-11・運営者承認）。後継 EXP-054・055・068"
       ],
-      "pending_user_actions": [
-        {
-          "action": "記事末撤去（DN-0779）の deploy から 28 日後に npm run report-career-funnel を再実行し、2026-10-20 の観測（裁定ログ）と比べる"
-        },
-        {
-          "action": "A8 の月次成果を取り込む（npm run a8-ui:fetch -- --month YYYY-MM／要ログイン）。確定 3 件未満では案件の勝敗を決めない"
-        }
-      ],
+      "pending_user_actions": [],
       "next_check_date": "2026-11-17",
       "resume_criteria": "deploy 後に started_at と next_check_date（deploy+28日）を入れて status=running へ。再計測は npm run report-career-funnel。判定は cta_placement 作成日（2026-07-25）以降の窓で行う。実装の詳細は git 履歴（2026-08-21 のキャリアファネル再設計コミット群）、恒久ルールは affiliate-operations.md。close 時に note キャリア L2 を作るかを判断する（GSC クリックが 0 から動き hub→柱 の遷移が観測できたときだけ作る。既存L1/L2再編は2026-09-05にライブ反映済み。判断の根拠は affiliate-operations.md「note キャリア L2 は『先に作らない』」）。"
     },
@@ -4011,18 +4005,19 @@
         "minVolume": 20,
         "note": "anchor は本番反映の翌日。反映が遅れたら直す。EXP-014（同じページ群の冒頭 CTA）とは指標が別（こちらは GSC クリック）"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-11T04:02:33.621Z",
       "started_at": "2026-10-11T04:02:33.621Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "partial",
+      "learnings": "クリック 9 → 38 と増えたが、事後窓に 10/25 の試験日が入り効果を分けられない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:37.309Z",
       "actions": [
         "2026-10-11: develop へ 2a8c72436（4 本の seoTitle・description・冒頭・試験概要へのリンク）。本番反映は次のデプロイ",
         "2026-10-22: 交絡の記録。PR #1182・#1183（記事末のテーマ・法令のカード、2級の過去問から教材ガイドへのリンク）を本番反映 2026-10-22 07:41 JST（main 8aba7dc86・cloudflare-deploy run 39687564101 成功・check-production-ssr exit 0）。4 ページの題名・説明・冒頭は変えていない。判定は 10/22 の前後を分けて読む（DN-0691）",
-        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する"
+        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する",
+        "2026-12-01: close partial（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）"
       ],
       "measurements": [
         {
@@ -4132,7 +4127,7 @@
         }
       ],
       "next_check_date": "2026-11-21",
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T21:34:37.309Z"
     },
     {
       "id": "EXP-021",
@@ -4173,17 +4168,18 @@
         "minVolume": 20,
         "note": "anchor は本番反映の翌日。5 本は母数が小さい（minVolume 20）ので、insufficient-data なら表示の多い 10 本へ広げて再判定"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-11T04:02:33.621Z",
       "started_at": "2026-10-11T04:02:33.621Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "partial",
+      "learnings": "クリック 3 → 10 と方向は良いが母数が小さい。30 本へ広げた EXP-057 で確かめる（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:37.309Z",
       "actions": [
         "2026-10-11: develop へ（5 本の seoTitle・description）。本番反映は次のデプロイ",
-        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する"
+        "2026-11-15 月次レビュー（2026-10）: 延長（次回日なし → 2026-11-21）。理由: 11/13 の自動計測が develop への書き戻しで失敗し（DN-1189）、事後窓の値が記録されていない。判定に要る値が無いので判定しない。書き戻しの復旧後の週次で判定する",
+        "2026-12-01: close partial（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）"
       ],
       "measurements": [
         {
@@ -4293,7 +4289,7 @@
         }
       ],
       "next_check_date": "2026-11-21",
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T21:34:37.309Z"
     },
     {
       "id": "EXP-022",
@@ -6035,7 +6031,7 @@
       "hypothesis": "/exam/pe-construction/guide/nanido-goukakuritsu は 12 語が11〜30位（最良 10.7 位・表示 33）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 起票時の検索語 12 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "qualification",
@@ -6180,6 +6176,16 @@
             "at": "2026-10-13T05:21:24Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38350557430"
           }
+        },
+        {
+          "at": "2026-11-30T21:33:57.254Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 16.7,
+            "post": null
+          }
         }
       ],
       "implementation": {
@@ -6316,7 +6322,10 @@
           "deltaPct": null,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "狙った検索語の表示が 33 → 0 で順位を測れない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:33:57.254Z"
     },
     {
       "id": "EXP-031",
@@ -6325,7 +6334,7 @@
       "hypothesis": "/exam/civil-construction-1/guide/hatchu-shien は 3 語が11〜30位（最良 18.5 位・表示 18）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 起票時の検索語 3 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "career",
@@ -6406,6 +6415,16 @@
             "sha": "bf8ddba48dee7cc3df5a3ff0bbabdb6eab75dd46",
             "at": "2026-10-13T05:21:24Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38350557430"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:02.818Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 20,
+            "post": null
           }
         }
       ],
@@ -6543,7 +6562,10 @@
           "deltaPct": null,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "狙った検索語の表示が 20 → 0 で順位を測れない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:02.818Z"
     },
     {
       "id": "EXP-032",
@@ -6552,7 +6574,7 @@
       "hypothesis": "/exam/civil-construction-2/guide/career-agent-comparison は 5 語が11〜30位（最良 16 位・表示 13）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 起票時の検索語 5 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "career",
@@ -6647,6 +6669,16 @@
             "sha": "bf8ddba48dee7cc3df5a3ff0bbabdb6eab75dd46",
             "at": "2026-10-13T05:21:24Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38350557430"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:08.038Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 29.3,
+            "post": 61
           }
         }
       ],
@@ -6784,7 +6816,10 @@
           "deltaPct": 108.2,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "順位 29.3 → 61 だが表示 17 → 6 で悪化とは言えない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:08.038Z"
     },
     {
       "id": "EXP-033",
@@ -6793,7 +6828,7 @@
       "hypothesis": "/exam/civil-construction-2/guide/textbooks は 3 語が11〜30位（最良 12 位・表示 10）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 起票時の検索語 3 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "qualification",
@@ -6874,6 +6909,16 @@
             "sha": "bf8ddba48dee7cc3df5a3ff0bbabdb6eab75dd46",
             "at": "2026-10-13T05:21:24Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38350557430"
+          }
+        },
+        {
+          "at": "2026-11-30T21:31:35.579Z",
+          "event": "closed",
+          "result": "negative",
+          "verdictHint": "worse",
+          "measurement": {
+            "pre": 13.8,
+            "post": 15.7
           }
         }
       ],
@@ -7011,7 +7056,10 @@
           "deltaPct": 13.8,
           "verdictHint": "worse"
         }
-      ]
+      ],
+      "result": "negative",
+      "learnings": "狙った検索語の平均順位が 13.8 → 15.7（表示 13 → 17）（運営者承認 2026-12-01。前後 28 日の自動計測で、季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:31:35.579Z"
     },
     {
       "id": "EXP-034",
@@ -7238,7 +7286,7 @@
       "hypothesis": "/exam/pe-comprehensive-management/guide/exam-index は 5 語が11〜30位（最良 24.3 位・表示 30）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 5 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "qualification",
@@ -7331,6 +7379,16 @@
             "sha": "b960d76b683315295322f2a70911a162022ede79",
             "at": "2026-10-13T08:33:52Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38369551066"
+          }
+        },
+        {
+          "at": "2026-11-30T21:31:45.768Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "no-effect",
+          "measurement": {
+            "pre": 23.6,
+            "post": 25
           }
         }
       ],
@@ -7468,7 +7526,10 @@
           "deltaPct": 5.9,
           "verdictHint": "no-effect"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "狙った検索語の平均順位が 23.6 → 25（表示 28 → 17）（運営者承認 2026-12-01。前後 28 日の自動計測で、季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:31:45.768Z"
     },
     {
       "id": "EXP-036",
@@ -7477,7 +7538,7 @@
       "hypothesis": "/exam/civil-construction-1/guide/difficulty は 4 語が11〜30位（最良 16 位・表示 10）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 4 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "qualification",
@@ -7563,6 +7624,16 @@
             "sha": "b960d76b683315295322f2a70911a162022ede79",
             "at": "2026-10-13T08:33:52Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38369551066"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:13.235Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 20.3,
+            "post": null
           }
         }
       ],
@@ -7700,7 +7771,10 @@
           "deltaPct": null,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "狙った検索語の表示が 10 → 0 で順位を測れない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:13.235Z"
     },
     {
       "id": "EXP-037",
@@ -7709,7 +7783,7 @@
       "hypothesis": "/exam/pe-construction/keywords/port-airport-exam-themes は 1 語が11〜30位（最良 10.5 位・表示 8）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 1 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-13",
       "searchStrategy": {
         "cluster": "qualification",
@@ -7774,6 +7848,16 @@
             "sha": "b960d76b683315295322f2a70911a162022ede79",
             "at": "2026-10-13T08:33:52Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/38369551066"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:18.356Z",
+          "event": "closed",
+          "result": "partial",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 10.3,
+            "post": 8.8
           }
         }
       ],
@@ -7911,7 +7995,10 @@
           "deltaPct": -14.6,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "partial",
+      "learnings": "順位 10.3 → 8.8 で 10 位以内に入ったが表示は 9 → 9 と少ない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:18.356Z"
     },
     {
       "id": "EXP-038",
@@ -8114,14 +8201,14 @@
         "minVolume": 5,
         "note": "anchor は本番反映（2026-10-22 07:41 JST）の翌日。事前窓は本試験（10/4）の前後を含み、事後は試験後なので、需要の差を差し引いて読む。同じ日に記事末のテーマ・法令のカード（#1182・#1183）も出ている"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-22T03:29:12.020Z",
       "started_at": "2026-10-22T03:29:12.020Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "no-effect",
+      "learnings": "教材カードのクリックは 0 → 0。移した配置は費用がかからないので残す（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:37.309Z",
       "next_check_date": "2026-11-23",
       "actions": [
         "2026-10-22: PR #1183 で civil-1-pastexam-essay のカードと案内文を問題1 の details の直後へ移し、試験後に安全管理の記述を見直す読者向けの案内にした（カードは増やしていない）。本番反映 2026-10-22 07:41 JST（main 8aba7dc86・cloudflare-deploy run 39687564101 成功・check-production-ssr exit 0）。本番のページでカードの参照 2 件がどの details の外にもあることを確かめた（DN-0758）"
@@ -8131,6 +8218,11 @@
           "at": "2026-10-22T03:29:12.020Z",
           "event": "start",
           "note": "DN-0758 の完了条件（本番反映日・変更前の基線・次回確認日の記録）として起票し、本番反映済みなので running にした。効果は未測定"
+        },
+        {
+          "at": "2026-11-30T21:34:37.309Z",
+          "event": "close",
+          "note": "2026-12-01: close no-effect（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）"
         }
       ],
       "measurements": [
@@ -8260,7 +8352,8 @@
           "deltaPct": null,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "updated_at": "2026-11-30T21:34:37.309Z"
     },
     {
       "id": "EXP-040",
@@ -8269,7 +8362,7 @@
       "hypothesis": "/exam/civil-construction-2/guide/r08-secondary-answers は 15 語が11〜30位（最良 10.8 位・表示 33）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 15 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-24",
       "searchStrategy": {
         "cluster": "qualification",
@@ -8433,6 +8526,16 @@
             "at": "2026-10-24T04:47:29Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/40063412113"
           }
+        },
+        {
+          "at": "2026-11-30T21:31:30.407Z",
+          "event": "closed",
+          "result": "success",
+          "verdictHint": "improved",
+          "measurement": {
+            "pre": 13.6,
+            "post": 8.8
+          }
         }
       ],
       "implementation": {
@@ -8551,7 +8654,10 @@
       ],
       "actions": [
         "2026-11-01: 週次の検索改善で、このページの seoTitle を「二次試験」表記と解答の公表有無に合わせて変えた（38e5aec8c）。GSC の # 付きの節の URL が計測中の除外をすり抜けて候補に出ていたため（DN-0923・PR #1350 で修正）。判定時は 11/1 以降をこの変更との交絡として扱う"
-      ]
+      ],
+      "result": "success",
+      "learnings": "狙った検索語の平均順位が 13.6 → 8.8（表示 63 → 28）（運営者承認 2026-12-01。前後 28 日の自動計測で、季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:31:30.407Z"
     },
     {
       "id": "EXP-041",
@@ -8560,7 +8666,7 @@
       "hypothesis": "/exam/civil-construction-2/guide/overview は 3 語が11〜30位（最良 11 位・表示 22）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 3 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-24",
       "searchStrategy": {
         "cluster": "qualification",
@@ -8639,6 +8745,16 @@
             "sha": "2e457ce54d6e1a98ae70139379c3a659c93bb344",
             "at": "2026-10-24T04:47:29Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/40063412113"
+          }
+        },
+        {
+          "at": "2026-11-30T21:34:23.509Z",
+          "event": "closed",
+          "result": "no-effect",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 16,
+            "post": 74
           }
         }
       ],
@@ -8755,7 +8871,10 @@
           "deltaPct": 362.5,
           "verdictHint": "insufficient-data"
         }
-      ]
+      ],
+      "result": "no-effect",
+      "learnings": "順位 16 → 74 だが表示 23 → 1 で判定できない（運営者承認 2026-12-01。前後 28 日の自動計測・目安 insufficient-data。季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:34:23.509Z"
     },
     {
       "id": "EXP-042",
@@ -8764,7 +8883,7 @@
       "hypothesis": "/exam/rccm/guide/difference-pe は 6 語が11〜30位（最良 11 位・表示 15）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 6 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-24",
       "searchStrategy": {
         "cluster": "qualification",
@@ -8864,6 +8983,16 @@
             "sha": "2e457ce54d6e1a98ae70139379c3a659c93bb344",
             "at": "2026-10-24T04:47:29Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/40063412113"
+          }
+        },
+        {
+          "at": "2026-11-30T21:31:40.646Z",
+          "event": "closed",
+          "result": "negative",
+          "verdictHint": "worse",
+          "measurement": {
+            "pre": 14.6,
+            "post": 18
           }
         }
       ],
@@ -8980,7 +9109,10 @@
           "deltaPct": 23.3,
           "verdictHint": "worse"
         }
-      ]
+      ],
+      "result": "negative",
+      "learnings": "狙った検索語の平均順位が 14.6 → 18（表示 31 → 17）（運営者承認 2026-12-01。前後 28 日の自動計測で、季節と同時施策は分けていない）",
+      "closed_at": "2026-11-30T21:31:40.646Z"
     },
     {
       "id": "EXP-043",
@@ -9264,6 +9396,11 @@
           "at": "2026-11-23T05:09:24.241Z",
           "event": "note",
           "summary": "2026-11-23 の棚卸しで、台帳のカード「悩みのハブ「施工管理から発注者側へ移りたい人の地図」の候補を作り、運営者の決定後に育成中で出す（EXP-045）」の残作業をこの実験の未了の作業へ移した"
+        },
+        {
+          "at": "2026-12-01T22:02:17.000Z",
+          "event": "decision",
+          "summary": "2026-12-02 の月次の裁定（運営者）: 続ける。ハブの候補（キャリア記事 45 本を移る先 × 要る資格で並べたもの）を Claude が作って運営者に出し、決まったら DN-1200 で作る。判定日 2027-03-31 は変えない"
         }
       ],
       "demand": {
@@ -9280,7 +9417,7 @@
         "card": "DN-0907"
       },
       "started_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-01T22:02:17.000Z",
       "pending_user_actions": [
         {
           "action": "キャリア記事 45 本を移る先 × 要る資格で並べたハブの候補を運営者に出し、決まったら noindex で作る（DN-1200 で制作）。転職アフィリの枠は EXP-043 と重ねない"
@@ -9293,7 +9430,7 @@
       "hypothesis": "立場のテーマは「自治体の土木職」だけ。建設部門の選択科目マガジンの買い手はコンサルの技術者が多いと推測される。コンサルの技術者向けの記事（技術士・RCCM・総監のコンサルのペルソナ）を 1 つのテーマに束ねれば、記事末からの回遊と教材のクリックが増える",
       "target_metric": "テーマのページの internal_nav_click（topic-page）と教材の枠の note CTA クリック、記事末の「この記事のテーマ」からの送客（topic-hub:hub）。公開後 56 日",
       "target_delta": "記事末からテーマへの送客クリックが 56 日で 20 以上、教材の枠のクリックが 5 以上",
-      "status": "running",
+      "status": "proposed",
       "created_at": "2026-10-28",
       "next_check_date": "2027-02-28",
       "baseline": {
@@ -9322,6 +9459,11 @@
           "at": "2026-11-23T05:09:24.239Z",
           "event": "note",
           "summary": "2026-11-23 の棚卸しで、台帳のカード「運営者が決めた立場のテーマを育成中で作り、EXP-046 を始める」の残作業をこの実験の未了の作業へ移した"
+        },
+        {
+          "at": "2026-12-01T22:02:17.000Z",
+          "event": "decision",
+          "summary": "2026-12-02 の月次の裁定（運営者）: 保留。立場「建設コンサルタントの技術者」は demand-map で candidate のままで作ると決まっておらず、running のまま未着手で延長が続くため proposed に戻す。読み手が重なる「建設部門に受かるまでの地図」（DN-1352）の結果を見てから作るかを決める。保留のあいだの作業（立場のタグ・テーマのページ）は pending_user_actions から外し、作ると決めたら戻す"
         }
       ],
       "demand": {
@@ -9338,12 +9480,7 @@
         "card": "DN-0915"
       },
       "started_at": "2026-11-15",
-      "updated_at": "2026-11-15",
-      "pending_user_actions": [
-        {
-          "action": "決まった立場について、記事に立場のタグを付け、topics.json に facet: audience のテーマを育成中で作り、教材の枠を置く。running にして反映日を history に書き、demand-map.json の position を live にする"
-        }
-      ]
+      "updated_at": "2026-12-01T22:02:17.000Z"
     },
     {
       "id": "EXP-047",
@@ -10189,7 +10326,7 @@
       "target_delta": "判断の目安ではなく記録の完走を見る。6 週の各週で (1)〜(3) が取れ、(1) のクリックと (2) の販売が同じ商品 ID で並べば計測は使える。クリック率は表示 100 件未満の週は読まない。販売がクリックより多い週は note 内の購入（サイト外）と読み、送客の効果とは言わない。11/22（試験日）の後はサイトの案内が過去問 PDF 合本（pe1-takuitsu-pdf）へ切り替わる設計（src/lib/magazine-placement.ts）なので、試験前と試験後を分けて読み、試験後に表示が 0 になることも計測が正しい確認に使う",
       "status": "running",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-11-21",
+      "next_check_date": "2026-12-16",
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/ga4/reports/2026-10-31.json（cta-clicks-by-label・page、窓 2026-10-03〜10-30）と data/business/product-sales/2026-10.json",
@@ -10261,9 +10398,14 @@
           "at": "2026-11-03T06:14:47.000Z",
           "event": "start",
           "note": "本番デプロイ e5e10a6f1（cloudflare-deploy run 41587875655・check-production-ssr exit 0）。本番の /exam/pe-first-stage/guide/overview で product_click（mfa3fcffdd85d・note・article-top）と product_impression（n466132e6fd74・note・article-end・1 秒後）が出ることを gtag の差し替えで確認（GA4 へは送っていない）"
+        },
+        {
+          "at": "2026-11-30T22:55:06.120Z",
+          "event": "extend",
+          "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-16）。記録の予定は 6 週（2026-12-15 まで）。完走してから読む"
         }
       ],
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T22:55:06.120Z"
     },
     {
       "id": "EXP-053",
@@ -10273,7 +10415,7 @@
       "target_delta": "各案 1,000 表示以上で、text のクリック率が image の 1.5 倍以上なら本文中の既定を text にする。0.67 倍以下なら image を残す。その間は延長して 6 週（2026-12-15）で判定する。案ごとのクリック合計が 30 に届かないうちは途中経過として読むだけ",
       "status": "running",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-11-21",
+      "next_check_date": "2026-12-16",
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/ga4/reports/2026-10-02.json と 2026-10-31.json の cta-clicks-by-label（note_cta_impression / note_cta_click）",
@@ -10329,9 +10471,14 @@
           "at": "2026-11-23T05:09:24.238Z",
           "event": "note",
           "summary": "2026-11-23 の棚卸しで、台帳のカード「本文中の note 案内を POP 画像と文字のカードで A/B し、既定を決める（EXP-053）」の残作業をこの実験の未了の作業へ移した"
+        },
+        {
+          "at": "2026-11-30T22:55:06.120Z",
+          "event": "extend",
+          "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-16）。2026-10-30〜11-26 は image 1.21%（108/8,937）・text 1.82%（145/7,960）で 1.50 倍。基準の 1.5 倍の境目なので、予定の 6 週（12-15）で判定する"
         }
       ],
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-11-30T22:55:06.120Z",
       "pending_user_actions": [
         {
           "action": "判定し、本文中の note 案内の既定を決めて負けた側の案のコード（src/lib/note-body-experiment.mjs ほか）を消す。集計は npm run report-note-body-experiment"
@@ -10346,7 +10493,7 @@
       "target_delta": "公開後 8 週で、(1) 新規記事のクリックが閲覧の 3% 以上 (2) 転職アフィリの発生が月 2 件以上（今は半年で 2 件）。確定は承認の遅れがあるので 3 か月後に読む。届かなければ記事の位置と導線を見直す",
       "status": "running",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-11-21",
+      "next_check_date": "2026-12-29",
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/business/product-sales/2026-05〜10・data/analysis/career-funnel.md（2026-10-31）",
@@ -10389,9 +10536,14 @@
           "at": "2026-11-03T07:46:30.000Z",
           "event": "start",
           "note": "本番デプロイ cf37bd33a。/exam/civil-construction-1/guide/market-value-check が HTTP 200 で、career-multi-register のカード 2 枚（ビルドジョブ・建設JOBs）が出ることを確かめた"
+        },
+        {
+          "at": "2026-11-30T22:55:06.120Z",
+          "event": "extend",
+          "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-29）。判定は公開後 8 週（2026-12-29）。11 月の発生は未取得"
         }
       ],
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T22:55:06.120Z"
     },
     {
       "id": "EXP-055",
@@ -10401,7 +10553,7 @@
       "target_delta": "8 週で、閲覧 1,000 回あたりの発生・確定額がハイクラスでビルドジョブを下回らず、閲覧あたりクリックが 0.67 倍を下回らなければ技術士（建設部門）をハイクラスにする。両案の合計が 40 クリックに届くまでは途中経過",
       "status": "running",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-11-21",
+      "next_check_date": "2026-12-29",
       "businessContext": {
         "qualification": "pe-construction",
         "readerNeed": "技術士の資格と経験を、施工管理の現場以外（発注者支援・コンサル・管理職）でも評価されるかを知りたい",
@@ -10436,6 +10588,11 @@
           "date": "2026-11-08T00:00:00.000Z",
           "action": "baseline",
           "summary": "週次レビュー W45: 同時比較のため前後の基線を使わない旨を baseline に記録。"
+        },
+        {
+          "at": "2026-11-30T22:55:06.120Z",
+          "event": "extend",
+          "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-29）。判定は 8 週。両案の合計クリックが基準の 40 に届いていない（dx-consulting 2 クリック）"
         }
       ],
       "baseline": {
@@ -10443,7 +10600,7 @@
         "note": "訪問者ごとに 2 案を同時に出し分ける比較で、前後の基線は使わない。案ごとの閲覧あたりクリックと発生・確定額を同じ期間で比べる（target_delta のとおり）。",
         "source": "design"
       },
-      "updated_at": "2026-11-15"
+      "updated_at": "2026-11-30T22:55:06.120Z"
     },
     {
       "id": "EXP-056",
@@ -11088,8 +11245,8 @@
       "status": "running",
       "created_at": "2026-11-09",
       "started_at": "2026-11-09",
-      "next_check_date": "2026-11-30",
-      "updated_at": "2026-11-09T04:22:32.184Z",
+      "next_check_date": "2027-02-28",
+      "updated_at": "2026-11-30T22:55:06.120Z",
       "businessContext": {
         "qualification": "pe-construction",
         "readerNeed": "技術士一次の受験直後に正答を確かめ、合格ラインとの差と次に何をするか（二次の建設部門へ進む準備を含む）を決めたい",
@@ -11128,6 +11285,11 @@
           "at": "2026-11-23T05:09:24.237Z",
           "event": "note",
           "summary": "2026-11-23 の棚卸しで、台帳のカード「解答速報は正答を無料のまま、解説と次の一手を登録の特典にしてリスト化を試す」の残作業をこの実験の未了の作業へ移した"
+        },
+        {
+          "at": "2026-11-30T22:55:06.120Z",
+          "event": "extend",
+          "note": "月次レビュー（2026-11）: 延長（2026-11-30 → 2027-02-28）。速報ページの平均順位は 6.3 → 4.2（2026-10-28〜11-24）で悪化していない。登録件数（Brevo）は運営者が読む。合格発表（2027 年 2 月・日付未発表）の後に続行か拡大かを判定する"
         }
       ]
     },
@@ -11216,10 +11378,10 @@
       "hypothesis": "手動の枠は記事・基準書を 1,500 字ごと・過去問を 3 問ごとに最大 30 枠置き、右の欄の下にも縦長の枠を最大 40 枠並べていた。長い基準書の章（/standards/kinki/common/chapters/1-3）では 1 ページ 71 枠になり、本番の AdSense は上から約 19 枠しか処理せず右の欄が空白のままだった（2026-11-23 実測）。本文を自動広告のページ内広告に任せ、手動は右の欄（組の 2 枠＋最後の追従ブロック 1 枠）と記事末に絞れば、処理されない枠が無くなり、表示 1,000 回あたりの収益は手動だけのときより下がらない。読み進め（1 セッションあたりのページ数・平均エンゲージメント時間）も悪くしない。過去問の問題と解答のあいだに自動広告が入って読み進めが落ちるなら、除外する領域を足すか手動に戻す",
       "target_metric": "AdSense 推定収益（business-direction の adsenseRevenue）と表示回数 1,000 回あたりの収益（data/ga4/reports の page-adsense）・1 セッションあたりのページ数と平均エンゲージメント時間（読み進めの悪化の見張り）",
       "target_delta": "置き換えの deploy から 28 日で、表示 1,000 回あたりの収益が置き換え前（手動だけ・2026-11-23 から deploy の前日まで）より 10% 以上下がらず、1 セッションあたりのページ数の低下が 5% 以内",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-11-23",
-      "next_check_date": "2026-12-28",
-      "updated_at": "2026-11-23T01:52:19.122Z",
+      "next_check_date": "2027-01-06",
+      "updated_at": "2026-12-01T22:09:59.000Z",
       "businessContext": {
         "qualification": "all",
         "readerNeed": "広告で読み進めを邪魔されずに、問題と解説を続けて読みたい",
@@ -11227,11 +11389,6 @@
         "metricId": "adsenseRevenue",
         "reviewRecord": "data/business/records/review-2026-11-21T04-37-45-265Z-d2f725dc-9d00-4b85-8415-484d8387e5ef.json"
       },
-      "pending_user_actions": [
-        {
-          "action": "PR #1720（feat/rail-follow-auto-ads）を本番へ出すのと同時に、AdSense の管理画面の「サイトごと」で自動広告のページ内広告を有効にし（ページあたりの最大広告数と広告どうしの最小距離を決める）、サイドレールを切る。設定の変更なので運営者の操作。deploy の日を start の基準日にする"
-        }
-      ],
       "history": [
         {
           "at": "2026-11-23T03:00:00.000Z",
@@ -11241,8 +11398,19 @@
           "at": "2026-11-23T01:52:19.122Z",
           "event": "note",
           "summary": "前提の変更: 当初は「手動だけで 3 週の基準を取り 12/14 ごろに自動広告を足して比べる」計画だったが、手動の枠が多すぎて AdSense が上から約 19 枠しか処理しないと分かり、運営者判断で本文の手動の枠を自動広告に置き換える PR #1720 を出した。比較を「置き換えの前後」に書き換える"
+        },
+        {
+          "at": "2026-12-01T22:02:17.000Z",
+          "event": "decision",
+          "summary": "2026-12-02 の月次の裁定（運営者）: 続ける。コード（#1720）は 2026-11-26 に本番へ入っている。残りは AdSense の管理画面の設定（運営者の操作）で、今週中に行い、設定した日を start の基準日にする。12/7 に設定の有無を確かめる"
+        },
+        {
+          "at": "2026-12-01T22:09:59.000Z",
+          "event": "start",
+          "summary": "2026-12-02 に開始（運営者の指示）。AdSense の「サイトごと」で自動広告オン・ページ内のバナー広告オン・サイドレール広告オフを画面で確認した（変更はしていない。いつ設定されたかは画面から分からないので、確認した日を基準日にした）。前後 28 日で比べ、2027-01-06 に判定する。比べる前の期間は 2026-11-04〜12-01（#1720 の本番反映 11/26 を含む点に注意）"
         }
-      ]
+      ],
+      "started_at": "2026-12-02"
     },
     {
       "id": "EXP-067",
@@ -11370,6 +11538,118 @@
           }
         }
       ]
+    },
+    {
+      "id": "EXP-069",
+      "title": "技術士の単品を ¥1,480 に上げ、年度のセット（¥2,480）を足し、マガジン・パック 51 本も値上げして、段ごとの件数と金額を見る",
+      "hypothesis": "技術士の単品（建設部門・上下水道・総監の公開中の有料 536 本）は主に ¥780 で、KDP の年度の巻（4 問 ¥1,650）より 1 問あたりが高い一方、全年度のマガジン（¥2,980）は 1 本 ¥142 と安く、段の差がはっきりしない。単品を ¥1,480 にし、建設部門の売れ筋 6 科目に R07・R08 の年度のセット（必須I と選択科目の 4 問・¥2,480）を足せば、単品の件数は減っても 1 件の単価が上がり、年度のセットと全年度のマガジンへ移る人が増えて、技術士の note 売上は前年の同じ時期を下回らない",
+      "target_metric": "技術士（建設部門・上下水道・総監）の note の単品の件数と金額、年度のセット 12 本の件数と金額、全年度のマガジン・パックの件数と金額（data/note/sales.json）",
+      "target_delta": "2027-05-01〜07-31（筆記の直前期）に、技術士の単品の金額が前年同期（2026-05-11〜07-31・単品 132 件）の金額以上、かつ単品・年度のセット・マガジンの合計が前年同期以上。続けない基準: 単品の件数が前年同期の半分未満で、年度のセットとマガジンの増えた分で埋まらない",
+      "status": "running",
+      "created_at": "2026-11-30",
+      "started_at": "2026-11-30",
+      "next_check_date": "2027-08-07",
+      "businessContext": {
+        "qualification": "pe-construction",
+        "readerNeed": "技術士の二次の受験者が、自分の科目の本試験の模範解答を、必要な量だけ手ごろに手に入れる",
+        "verifiedGap": "技術士の単品は 2026-05〜11 に 149 件・¥114,180（うち予想 103 件・6〜7 月に集中）。全年度のマガジンは 1 本 ¥110〜142 で KDP の年度の巻 6 冊（約 ¥9,900）より安い（.tmp/note-price-review-2026-11-30.md）",
+        "metricId": "noteRevenue",
+        "reviewRecord": "data/business/records/review-2026-11-21T04-37-45-265Z-d2f725dc-9d00-4b85-8415-484d8387e5ef.json"
+      },
+      "baseline": {
+        "measured_at": "2026-11-30",
+        "source": "data/note/sales.json（2026-05-11〜11-18）",
+        "peSingles": {
+          "count": 149,
+          "amount": 114180,
+          "forecastCount": 103
+        },
+        "note": "2026-11-30 にマガジン・パック 51 本も値上げした（develop 553ca400f7・運営者の判断）。この実験で、単品・年度のセット・マガジン・パックを同じ期間で一緒に読む"
+      },
+      "actions": [
+        "2026-11-30 台帳の単品価格を ¥1,480 に（develop 6c2f2593d4）",
+        "2026-11-30 note の実物の単品価格を ¥1,480 に（launchd ジョブ com.doboku.note-price）",
+        "2026-11-30 台帳のマガジン・パック 51 本を値上げ（develop 553ca400f7）",
+        "2026-11-30 年度のセット 12 本を公開済みにし、建設部門のもくじに載せた（develop ab7ea2d0f7）",
+        "2026-12-01 月次レビュー（2026-11）: 記録を実態に合わせた（マガジン・パックの値上げを含める）"
+      ],
+      "updated_at": "2026-11-30T22:55:06.120Z"
+    },
+    {
+      "id": "EXP-070",
+      "kind": "search-strategy",
+      "title": "施工管理の転職: /exam/civil-construction-1/guide/public-engineer-salary-table の11〜30位の検索語を10位以内へ",
+      "hypothesis": "/exam/civil-construction-1/guide/public-engineer-salary-table は 2 語が11〜30位（最良 13.1 位・表示 49）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
+      "target_metric": "対象ページ × 直す前の検索語 2 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
+      "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
+      "status": "proposed",
+      "created_at": "2026-12-02",
+      "searchStrategy": {
+        "cluster": "career",
+        "page": "/exam/civil-construction-1/guide/public-engineer-salary-table",
+        "contentPath": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+      },
+      "baseline": {
+        "measured_at": "2026-12-02",
+        "source": "data/gsc/reports/2026-11-27.json#page-query",
+        "period": {
+          "startDate": "2026-10-27",
+          "endDate": "2026-11-23"
+        },
+        "impressions": 49,
+        "clicks": 0,
+        "bestPosition": 13.1,
+        "queries": [
+          {
+            "query": "公務員 土木 年収",
+            "position": 14.3,
+            "impressions": 42,
+            "clicks": 0
+          },
+          {
+            "query": "公務員土木年収",
+            "position": 13.1,
+            "impressions": 7,
+            "clicks": 0
+          }
+        ]
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.position",
+        "scope": {
+          "pages": [
+            "/exam/civil-construction-1/guide/public-engineer-salary-table"
+          ],
+          "queries": [
+            "公務員 土木 年収",
+            "公務員土木年収"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 3,
+        "direction": "decrease",
+        "minEffect": 0.1,
+        "minVolume": 10
+      },
+      "history": [
+        {
+          "at": "2026-12-01T22:31:48.660Z",
+          "event": "recorded"
+        },
+        {
+          "at": "2026-12-01T22:31:48.660Z",
+          "event": "implemented",
+          "commit": "c4e5869654e8",
+          "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
+        }
+      ],
+      "implementation": {
+        "commit": "c4e5869654e8",
+        "at": "2026-12-02",
+        "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
+      }
     }
   ]
 }

@@ -8,7 +8,8 @@ noteUrl: "https://note.com/dobokunote/n/n2d113373e46d"
 year: R04
 subject: required
 exam_type: I
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 noteStatus: published
 title: "技術士 上下水道部門｜必須科目 I R04 模範解答"
 coverTitle: "技術士 上下水道部門｜必須科目 I R04 模範解答"

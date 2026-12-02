@@ -9,7 +9,8 @@ noteId: n0c52cfabab78
 title: "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化"
 notePublishedAt: 2026-05-25
 coverTitle: ["R8予想問題", "経済安全保障"]
-price: 780
+price: 1480
+paidBoundary: "予想問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜設問3"

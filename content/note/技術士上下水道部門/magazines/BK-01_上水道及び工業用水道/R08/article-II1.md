@@ -10,7 +10,8 @@ subject: water-supply
 exam_type: II-1
 noteStatus: published
 title: "技術士 上下水道部門｜上水道及び工業用水道 R08 選択科目II-1 模範解答"
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 coverTitle: "技術士 上下水道部門｜上水道及び工業用水道 R08 選択科目II-1 模範解答"
 utmCampaign: pe-water-secondary
 cover:

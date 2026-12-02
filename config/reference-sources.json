@@ -9283,6 +9283,105 @@
         "kind": "external",
         "url": "https://www.cbr.mlit.go.jp/architecture/kensetsugijutsu/doboku_shiyousyo/r08.htm"
       }
+    },
+    {
+      "id": "surveyor-calc-zukei-2026",
+      "title": "2026年基準 図形で解く 測量士 計算対策問題集",
+      "shortTitle": "図形で解く 測量士 2026",
+      "shelf": "測量士・測量士補",
+      "class": "commercial-book",
+      "origin": {
+        "kind": "drive",
+        "vaultDir": "原資料PDF/書籍/surveyor-calc-zukei-2026__図形で解く測量士計算対策2026"
+      },
+      "bookBundle": {
+        "directory": "surveyor-calc-zukei-2026__図形で解く測量士計算対策2026",
+        "transcriptDir": "content/sources/books/surveyor-calc-zukei-2026__図形で解く測量士計算対策2026/ocr",
+        "renderProfile": {
+          "mode": "pymupdf-single",
+          "rotation": 0,
+          "jpegQuality": 92,
+          "ocrWidth": 2200,
+          "cropWidth": 2600
+        },
+        "sourceFiles": [
+          {
+            "order": 1,
+            "legacyVaultPath": "原資料PDF/書籍/2026年基準 図形で解く 測量士 計算対策問題集.pdf",
+            "originalName": "2026年基準 図形で解く 測量士 計算対策問題集.pdf",
+            "expectedPdfPages": 649,
+            "section": "全巻"
+          }
+        ],
+        "ocrPending": {
+          "backlogId": "DN-1358"
+        }
+      },
+      "notes": "2026-12-02 に Google Drive の参考資料/資格試験/測量士(補) から原資料PDF/書籍 へコピーして登録。画像だけのPDF（機械OCRのみ・内部利用）。"
+    },
+    {
+      "id": "surveyor-calc-strategy",
+      "title": "行間を可視化する 測量士 計算問題の戦略図",
+      "shortTitle": "行間可視化 測量士 戦略図",
+      "shelf": "測量士・測量士補",
+      "class": "commercial-book",
+      "origin": {
+        "kind": "drive",
+        "vaultDir": "原資料PDF/書籍/surveyor-calc-strategy__行間を可視化する測量士計算問題の戦略図"
+      },
+      "bookBundle": {
+        "directory": "surveyor-calc-strategy__行間を可視化する測量士計算問題の戦略図",
+        "transcriptDir": "content/sources/books/surveyor-calc-strategy__行間を可視化する測量士計算問題の戦略図/ocr",
+        "renderProfile": {
+          "mode": "pymupdf-single",
+          "rotation": 0,
+          "jpegQuality": 92,
+          "ocrWidth": 2200,
+          "cropWidth": 2600
+        },
+        "sourceFiles": [
+          {
+            "order": 1,
+            "legacyVaultPath": "原資料PDF/書籍/行間を可視化する 測量士 計算問題の戦略図.pdf",
+            "originalName": "行間を可視化する 測量士 計算問題の戦略図.pdf",
+            "expectedPdfPages": 297,
+            "section": "全巻"
+          }
+        ]
+      },
+      "notes": "2026-12-02 に Google Drive の参考資料/資格試験/測量士(補) から原資料PDF/書籍 へコピーして登録。画像だけのPDF（機械OCRのみ・内部利用）。"
+    },
+    {
+      "id": "surveyor-assistant-200q",
+      "title": "測量士補 合格問題集200問",
+      "shortTitle": "測量士補 200問",
+      "shelf": "測量士・測量士補",
+      "class": "commercial-book",
+      "origin": {
+        "kind": "drive",
+        "vaultDir": "原資料PDF/書籍/surveyor-assistant-200q__測量士補合格問題集200問"
+      },
+      "bookBundle": {
+        "directory": "surveyor-assistant-200q__測量士補合格問題集200問",
+        "transcriptDir": "content/sources/books/surveyor-assistant-200q__測量士補合格問題集200問/ocr",
+        "renderProfile": {
+          "mode": "pymupdf-single",
+          "rotation": 0,
+          "jpegQuality": 92,
+          "ocrWidth": 2200,
+          "cropWidth": 2600
+        },
+        "sourceFiles": [
+          {
+            "order": 1,
+            "legacyVaultPath": "原資料PDF/書籍/測量士補 合格問題集200問.pdf",
+            "originalName": "測量士補 合格問題集200問.pdf",
+            "expectedPdfPages": 463,
+            "section": "全巻"
+          }
+        ]
+      },
+      "notes": "2026-12-02 に Google Drive の参考資料/資格試験/測量士(補) から原資料PDF/書籍 へコピーして登録。画像だけのPDF（機械OCRのみ・内部利用）。"
     }
   ]
 }

@@ -17,7 +17,8 @@ noteUrl: "https://note.com/dobokunote/n/n36ac16557cd7"
 noteId: "n36ac16557cd7"
 notePublishedAt: "2026-09-20"
 noteStatus: published
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜トンネルコンサル"

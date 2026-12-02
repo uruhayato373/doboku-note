@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "generatedBy": "npm run product-sales",
+  "coverage": {
+    "note": {
+      "status": "unmeasured",
+      "reason": "note の販売履歴（note.sales）に月の取得記録（months）が無い"
+    },
+    "amazon": {
+      "status": "unmeasured",
+      "reason": "KDP のロイヤリティ（kdp.royalties）に月の取得が無い"
+    },
+    "coconala": {
+      "status": "unmeasured",
+      "reason": "売上履歴の取得（2026-11-21）が月より前"
+    },
+    "a8": {
+      "status": "unmeasured",
+      "reason": "A8 の月次レポート（a8.report-log）に月の行が無い"
+    },
+    "moshimo": {
+      "status": "unmeasured",
+      "reason": "もしものサイト別月次成果が未取得"
+    }
+  },
+  "rows": []
+}
