@@ -248,6 +248,15 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1368] 商品の販売台帳で、建設部門とココナラの行が送客先 ID に結びつかない
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 販売台帳の建設部門・ココナラの行の destinationIds が空になり、送客の引き当てが外れるのを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `scripts/lib/product-sales.mjs:49,76,84` の buildProductIndex は p.id（pe-construction-*）で登録し、noteSection は canonicalize 後の bk-* で引くので外れる（data/business/product-sales/2026-10.json の bk-geotechnical-pack ほか）。(2) coconalaSection（同 :141,155）は index を受け取らず destinationIds を [] で作る（2026-09 の coconala-tensaku-4theme ほか）。report-product-funnel のココナラ行は必ず外れる。
+やること: (1) 索引を canonicalizeProductId で揃える。(2) coconalaSection に index を渡し、serviceUrl の ID で引く。
+完了条件: 2026-09・2026-10 を作り直して両行に destinationIds が入ることをテストで確かめる。
+
+
 ### [DN-1364] 記事の更新日が OGP・構造化データ・カードで別の日付になる
 タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
