@@ -6,6 +6,7 @@ import { CONTACT_EMAIL, SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { getCategoryBySlug, getCategoryHubPath, getCategoryLabel } from '@/lib/categories';
 import { categoryBreadcrumbHead } from '@/lib/category-breadcrumb';
 import { getPublicDocPath } from '@/lib/content-routes';
+import { docLatestAt, docPublishedAt } from '@/lib/doc-dates';
 import { getOgpImageUrl } from '@/lib/r2-image-loader';
 import { qualificationLabel } from "@/lib/qualification-names";
 
@@ -172,17 +173,8 @@ export default function StructuredData({ type, docMeta }: StructuredDataProps) {
               "@type": "Organization",
               name: "doboku-note",
             },
-            datePublished:
-              docMeta.publishedAt ||
-              docMeta.created ||
-              undefined,
-            dateModified:
-              docMeta.dateModified ||
-              docMeta.lastRewrittenAt ||
-              docMeta.updatedAt ||
-              docMeta.publishedAt ||
-              docMeta.created ||
-              undefined,
+            datePublished: docPublishedAt(docMeta),
+            dateModified: docLatestAt(docMeta),
             mainEntityOfPage: {
               "@type": "WebPage",
               "@id": `${baseUrl}${getPublicDocPath(docMeta.slug)}`,
