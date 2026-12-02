@@ -2847,8 +2847,8 @@ const MAGAZINES_RAW = {
   // 2026-12-02 作成（未公開）。
   'surveyor-gozen-gogo-pack': {
     id: 'surveyor-gozen-gogo-pack',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/mc48e18e91c1e',
     qualification: 'surveyor',
     title: '測量士｜午前＋午後 合格パック（午前 過去問PDF＋午後 まるごと合格パック）',
     description: '測量士試験の午前（択一式）と午後（記述式）を1つにしたパック。午前の過去問PDF（全140問）と、午後のまるごと合格パック（分野別マガジン＋計算の型20）。単品合計¥4,960が¥3,980。',
@@ -2856,6 +2856,7 @@ const MAGAZINES_RAW = {
     shortDescription: '午前の過去問PDF＋午後のまるごと合格パック。単品合計¥4,960が¥3,980。',
     price: '¥3,980（午前 過去問PDF＋午後 まるごと合格パック・単品合計¥4,960、約20%OFF）',
     badge: 'note 限定 合格パック',
+    noteTitle: '測量士｜午前＋午後 合格パック',
   },
   // 2026-12-02 原稿作成（未公開）。PDF は build-takuitsu-pdf.mjs（spec=content/note/測量士/午前-過去問PDF/spec.json）。
   'surveyor-gozen-pdf': {
@@ -2902,8 +2903,8 @@ const MAGAZINES_RAW = {
   // 2026-12-02 作成（未公開）。
   'assistant-surveyor-chokuzen-pack': {
     id: 'assistant-surveyor-chokuzen-pack',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m7f5ec036d7af',
     qualification: 'assistant-surveyor',
     title: '測量士補｜直前パック（過去問PDF 全140問＋直前暗記ノート）',
     description: '測量士補の択一式を直前期に2点で仕上げるパック。令和4〜8年 全140問の過去問PDF（全選択肢解説）と、一問一答100問の直前暗記ノート。単品合計¥2,460が¥1,980。',
@@ -2911,6 +2912,7 @@ const MAGAZINES_RAW = {
     shortDescription: '過去問PDF 全140問＋暗記100問の2点セット、単品合計¥2,460が¥1,980。',
     price: '¥1,980（過去問PDF＋暗記ノート・単品合計¥2,460、約20%OFF）',
     badge: 'note 限定 直前パック',
+    noteTitle: '測量士補｜直前パック',
   },
   // 2026-12-02 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/測量士補/過去問PDF/spec.json）。
   'assistant-surveyor-pdf': {
