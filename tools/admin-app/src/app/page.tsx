@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { PageHead } from '@/components/ui';
+import MonthPicker from '@/components/MonthPicker';
 import { Grid, Section, Stack } from '@/components/layout';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
@@ -74,7 +75,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ m
           <Button asChild variant="outline" size="sm">
             <Link href={`/?month=${shiftMonth(v.month, -1)}`}>← 前の月</Link>
           </Button>
-          <Button variant="secondary" size="sm" disabled>{v.month}</Button>
+          <MonthPicker month={v.month} max={thisMonth} basePath="/" />
           {next <= thisMonth && (
             <Button asChild variant="outline" size="sm">
               <Link href={`/?month=${next}`}>次の月 →</Link>
