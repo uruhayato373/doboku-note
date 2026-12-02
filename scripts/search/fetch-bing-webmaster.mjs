@@ -20,13 +20,13 @@
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
-import dotenv from 'dotenv';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 import { normalizeBing, redactKey } from '../lib/bing-webmaster.mjs';
 import { addDays, jst } from '../lib/business-direction.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 
-dotenv.config({ path: '.env.local', quiet: true });
+loadLocalEnv();
 
 const TAG = '[bing-webmaster]';
 const API = 'https://ssl.bing.com/webmaster/api.svc/json';

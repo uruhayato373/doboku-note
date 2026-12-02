@@ -18,6 +18,7 @@ import { loadRegistry, loadRegistryConfig } from '../lib/content-registry.mjs';
 import { upsertPublications } from '../lib/content-registry-write.mjs';
 import { reconcileYoutube } from '../lib/registry-reconcile.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
 const DRY = process.argv.includes('--dry');
 const OUT = '.claude/state/registry-reconcile/youtube.json';
@@ -26,15 +27,7 @@ const log = (...a) => console.log('[registry-reconcile]', ...a);
 class Inconclusive extends Error {}
 
 function loadEnv() {
-  const env = { ...process.env };
-  const p = join(ROOT, '.env.local');
-  if (existsSync(p)) {
-    for (const line of readFileSync(p, 'utf8').split('\n')) {
-      const m = line.match(/^([A-Z0-9_]+)=(.*)$/);
-      if (m && !env[m[1]]) env[m[1]] = m[2].trim();
-    }
-  }
-  return env;
+  return { ...loadLocalEnv() };
 }
 
 /** videoId → 観測（取れなかった id は入らない） */

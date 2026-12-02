@@ -56,7 +56,7 @@ import {
   sharedStatePath,
   submitLoginForm,
 } from '../lib/auth-session-refresh.mjs';
-import { agentSession, credentialStoreSupported, hasSecret, readFirstCredential } from '../lib/credential-store.mjs';
+import { credentialsBlocked, credentialStoreSupported, hasSecret, readFirstCredential } from '../lib/credential-store.mjs';
 import { withAuthLock } from '../lib/playwright-auth-lock.mjs';
 import {
   ensureAuthDirectories,
@@ -131,7 +131,7 @@ async function pageSignals(page) {
  * 実行はオーナーと土曜の Mac 収集（2026-10-01: エージェントが自動ログインを走らせて失敗印を付けた）。
  * credential-store も同じ条件で読まないが、ここで先に止めて「資格情報が無い」と誤って言わない。
  */
-const AGENT_RUN = agentSession();
+const CREDENTIALS_BLOCKED = credentialsBlocked();
 
 const submitCredential = submitLoginForm;
 
@@ -200,8 +200,8 @@ async function refresh(service) {
     if (existsSync(failMark) && !failMarkDecision({ markText: readFileSync(failMark, 'utf8'), markMtimeMs: statSync(failMark).mtimeMs }).retry) {
       return { ...result, status: 'blocked', reason: `前回の自動ログインが失敗したため停止中。npm run auth:login -- --service ${service} で入り直す` };
     }
-    if (AGENT_RUN) {
-      return { ...result, status: 'agent_skipped', reason: 'エージェント（Claude Code）からの実行では資格情報でログインしない。土曜の Mac 収集（weekly-collect）かオーナーがターミナルで実行する' };
+    if (CREDENTIALS_BLOCKED) {
+      return { ...result, status: 'agent_skipped', reason: 'DOBOKU_BLOCK_CREDENTIALS=1 のため資格情報でログインしない' };
     }
     const cred = storedCredential(service);
     if (!cred) {

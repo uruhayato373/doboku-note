@@ -8,7 +8,9 @@ import {
   readFirstCredential,
   readSecret,
   readServiceCredential,
-  agentSession,
+  credentialsBlocked,
+  envSecretName,
+  readEnvSecret,
 } from '../scripts/lib/credential-store.mjs';
 import { AUTO_LOGIN, classifyLoginOutcome } from '../scripts/lib/auth-session-refresh.mjs';
 
@@ -74,14 +76,25 @@ test('note・ココナラのログイン後判定', () => {
   assert.equal(classifyLoginOutcome('coconala', { url: 'https://coconala.com/login', hasPassword: true, hasChallenge: false }), 'login_failed');
 });
 
-test('エージェント（CLAUDECODE=1）からの実行では資格情報ストアを呼ばずに null（2026-10-01 の誤実行の再発防止）', () => {
+test('既定は Claude Code（CLAUDECODE=1）からも読む。DOBOKU_BLOCK_CREDENTIALS=1 のときだけ呼ばずに null（運営者判断 2026-12-02）', () => {
   let called = 0;
   const exec = () => { called++; return b64({ user: 'u', password: 'secret' }); };
-  const agent = { CLAUDECODE: '1' };
-  assert.equal(agentSession(agent), true);
-  assert.equal(agentSession({}), false);
-  assert.equal(readSecret('doboku-note-auth-coconala', { platform: 'win32', exec, env: agent }), null);
-  assert.equal(readFirstCredential(['a', 'b'], { platform: 'win32', exec, env: agent }), null);
-  assert.equal(readServiceCredential('coconala', { platform: 'win32', exec, env: agent }), null);
+  assert.equal(credentialsBlocked({ CLAUDECODE: '1' }), false);
+  assert.deepEqual(readSecret('doboku-note-auth-coconala', { platform: 'win32', exec, env: { CLAUDECODE: '1' } }), { user: 'u', password: 'secret' });
+  const blocked = { DOBOKU_BLOCK_CREDENTIALS: '1' };
+  called = 0;
+  assert.equal(readSecret('doboku-note-auth-coconala', { platform: 'win32', exec, env: blocked }), null);
+  assert.equal(readFirstCredential(['a', 'b'], { platform: 'win32', exec, env: blocked }), null);
+  assert.equal(readServiceCredential('coconala', { platform: 'win32', exec, env: blocked }), null);
+  assert.equal(readEnvSecret('GA4_PROPERTY_ID', { platform: 'darwin', exec, env: blocked }), null);
   assert.equal(called, 0);
+});
+
+test('API の秘密は doboku-note-env-<VAR> のパスワード欄だけを -w で読み、無ければ null', () => {
+  const calls = [];
+  const exec = (cmd, args) => { calls.push(args); if (args[2] === envSecretName('GA4_PROPERTY_ID')) return '123456\n'; throw new Error('not found'); };
+  assert.equal(readEnvSecret('GA4_PROPERTY_ID', { platform: 'darwin', exec, env: {} }), '123456');
+  assert.equal(readEnvSecret('NOPE', { platform: 'darwin', exec, env: {} }), null);
+  assert.deepEqual(calls[0], ['find-generic-password', '-s', 'doboku-note-env-GA4_PROPERTY_ID', '-w']);
+  assert.equal(readEnvSecret('GA4_PROPERTY_ID', { platform: 'linux', exec, env: {} }), null);
 });

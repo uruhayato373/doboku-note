@@ -38,15 +38,10 @@ import fs from 'fs';
 import path from 'path';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as root } from '../lib/repository-paths.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
-// .env.local があれば読む（ローカル実行用。CI では env から渡る）
-const envPath = path.join(root, '.env.local');
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, 'utf8').split('\n')) {
-    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
-    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
-  }
-}
+// 環境変数（env → .env.local → キーチェーン）
+loadLocalEnv();
 
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID;
 const ACCESS_KEY = process.env.CLOUDFLARE_R2_ACCESS_KEY_ID;

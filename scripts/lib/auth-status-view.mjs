@@ -7,17 +7,16 @@ import { existsSync } from 'node:fs';
 import { dirname, basename } from 'node:path';
 import { readJsonIf } from './json-io.mjs';
 import { execFileSync } from 'node:child_process';
-import { agentSession, credentialStoreSupported, hasSecret } from './credential-store.mjs';
+import { credentialStoreSupported, hasSecret } from './credential-store.mjs';
 import { failMarkPath, keychainServiceNames, lastStatusPath } from './auth-session-refresh.mjs';
 
 const LABEL = { own: '自分の項目', shared: '共用の項目（stats47）', none: '無し', unknown: '未確認' };
 
 /**
  * 資格情報の有無。有る → 自分の項目 / 共用の項目、無い → 無し。
- * 確かめられないときは「未確認」（推測で「無し」にしない）: 対応外の OS、項目名が決まらない、
- * エージェントのセッション（CLAUDECODE=1）で見つからないとき（サンドボックス等で読めない場合と区別できない）。
+ * 確かめられないときは「未確認」（推測で「無し」にしない）: 対応外の OS、項目名が決まらないとき。
  */
-export function describeCredential(service, entry = {}, { env = process.env, platform = process.platform, exec = execFileSync } = {}) {
+export function describeCredential(service, entry = {}, { platform = process.platform, exec = execFileSync } = {}) {
   const names = keychainServiceNames(service);
   const own = entry.credential?.storeItem ?? names[0] ?? null;
   const shared = entry.credential?.sharedStoreItem ?? names[1] ?? null;
@@ -26,7 +25,7 @@ export function describeCredential(service, entry = {}, { env = process.env, pla
   if (!credentialStoreSupported(platform)) return done('unknown');
   if (own && hasSecret(own, { platform, exec })) return done('own', own);
   if (shared && hasSecret(shared, { platform, exec })) return done('shared', shared);
-  return agentSession(env) ? done('unknown') : done('none');
+  return done('none');
 }
 
 export function describeAutoLogin(entry = {}) {

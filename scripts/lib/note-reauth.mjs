@@ -18,7 +18,7 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
-import { agentSession, readServiceCredential } from './credential-store.mjs';
+import { credentialsBlocked, readServiceCredential } from './credential-store.mjs';
 import { resolveMetadataPath } from './playwright-auth-profile.mjs';
 
 export const NOTE_REAUTH = Object.freeze({
@@ -55,7 +55,7 @@ export async function isNoteReauthPage(page) {
 export async function passNoteReauth(page, {
   markPath,
   readCredential = () => readServiceCredential('note'),
-  isAgent = () => agentSession(),
+  isAgent = () => credentialsBlocked(),
   waitMs = 15000,
   sleep = (ms) => new Promise((r) => setTimeout(r, ms)),
 } = {}) {

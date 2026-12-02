@@ -188,8 +188,14 @@ Windows と Mac の双方で note の別プロセス再利用・worktree 非依�
 
 - 読み取り専用の収集 script（`playwright-auth-profiles.json` の `services.<id>.collectors`）は、resolver がセッションでは profile を返さない（`AUTH_AGENT_COLLECT_REFUSED`）。土曜の収集が付ける `DOBOKU_WEEKLY_COLLECT=1` のときだけ通る
 - 書き込み script（同 `writers`＝note の公開・ココナラの出品編集・KDP 提出・X 投稿など）は、運営者が頼んだときに限りセッションから既存の profile で動かしてよい。各 operator/skill の dry-run→`--commit` ゲートに従う
-- `credential-store` はセッションでは資格情報ストアを読まない。`auth-session-refresh` は `agent_skipped`、note の売上ページの再確認は ABORT、ASP は未ログインのまま止まる（2026-10-01: エージェントが note の再確認とココナラの自動ログインを走らせた再発防止）
-- 書き込みの途中でログインが切れていたら、運営者が `npm run auth:login -- --service <id>` で入り直す。セッションから資格情報で入らない
+- `credential-store` はセッションからも資格情報ストアを読む（2026-12-02 の運営者判断。毎朝・毎週の予定タスクが Claude のセッションで動くため）。止めたいときだけ `DOBOKU_BLOCK_CREDENTIALS=1`（`auth-session-refresh` は `agent_skipped`、ASP は未ログインのまま止まる）。2026-10-01 にエージェントの自動ログインでココナラに失敗印が付いた経緯から 2026-12-01 までは既定で止めていた。X・Instagram・Google は `autoLogin: false` のまま
+- 自動ログインで通らない（2 段階認証・CAPTCHA）ときは、運営者が `npm run auth:login -- --service <id>` で入り直す
+
+## API の秘密（2026-12-02）
+
+GA4・GSC・YouTube・R2・Cloudflare などの API の秘密は、CI では GitHub Secrets、手元の Mac ではキーチェーンの `doboku-note-env-<変数名>`（アカウント欄＝変数名・パスワード欄＝値）に置く。スクリプトは `scripts/lib/local-env.mjs` の `loadLocalEnv` で「env → `.env.local` → キーチェーン」の順に読む。対象の変数は同ファイルの `ENV_SECRET_GROUPS`。GSC・GA4 のサービスアカウント鍵は JSON 本体を `GOOGLE_SERVICE_ACCOUNT_KEY_JSON` に置き、`loadLocalEnv` がリポジトリの外（`~/Library/Application Support/doboku-note/credentials/`・0600）へ書き出して `GOOGLE_SERVICE_ACCOUNT_KEY_PATH` を渡す。
+
+Mac を替えたら `npm run auth:setup` で不足を一覧にし、表示されたコマンドで 1 つずつ登録する（`--register <変数名>`・鍵は `--from-file`・ログインは `--register-login <id>`・`.env.local` からの移し替えは `--import-env-local`）。
 
 ## 資格情報の正本（2026-10-01）
 
