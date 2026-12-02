@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolStatus, ToolSources } from '@/components/tools/ToolParts';
+import { SECOND_ROUTES, judgeSecond, requirementsOf } from '@/lib/juken-shikaku.mjs';
 
 /**
  * 土木施工管理技士 受験資格チェッカー（クライアント）。
@@ -22,56 +23,6 @@ type Exam = "first" | "second";
 const FIRST_AGE: Record<Grade, number> = { "civil-1": 19, "civil-2": 17 };
 const GRADE_LABEL: Record<Grade, string> = { "civil-1": "1級", "civil-2": "2級" }; // qualification-ssot: allow 級（1級・2級）の表示で資格名ではない
 
-type Condition = { label: string; years: number; note?: string };
-type Route = { key: string; label: string; conditions: Condition[] };
-
-const SECOND_ROUTES: Record<Grade, Route[]> = {
-  "civil-1": [
-    {
-      key: "c1-1st",
-      label: "1級 第一次検定 合格",
-      conditions: [
-        { label: "1級一次合格後の実務経験", years: 5 },
-        { label: "うち特定実務経験1年以上を含む場合", years: 3, note: "特定実務経験＝請負4,500万円以上の工事での施工管理経験" },
-        { label: "監理技術者補佐としての実務経験", years: 1, note: "1級一次合格後・施工体制台帳で専任配置を証明" },
-      ],
-    },
-    {
-      key: "c2-2nd",
-      label: "2級 第二次検定（旧実地）合格",
-      conditions: [
-        { label: "2級二次合格後の実務経験", years: 5 },
-        { label: "うち特定実務経験1年以上を含む場合", years: 3, note: "特定実務経験＝請負4,500万円以上の工事での施工管理経験" },
-      ],
-    },
-    {
-      key: "pe",
-      label: "技術士 第二次試験 合格",
-      conditions: [
-        { label: "技術士二次合格後の実務経験", years: 5 },
-        { label: "うち特定実務経験1年以上を含む場合", years: 3 },
-      ],
-    },
-  ],
-  "civil-2": [
-    {
-      key: "c2-1st",
-      label: "2級 第一次検定 合格",
-      conditions: [{ label: "2級一次合格後の実務経験", years: 3 }],
-    },
-    {
-      key: "c1-1st",
-      label: "1級 第一次検定 合格",
-      conditions: [{ label: "1級一次合格後の実務経験", years: 1 }],
-    },
-    {
-      key: "pe",
-      label: "技術士 第二次試験 合格",
-      conditions: [{ label: "技術士二次合格後の実務経験", years: 1 }],
-    },
-  ],
-};
-
 const OK = "var(--color-positive)";
 const NG = "var(--color-danger)";
 
@@ -81,6 +32,8 @@ export default function JukenShikakuClient({ related }: { related?: React.ReactN
   const [age, setAge] = useState("");
   const [routeKey, setRouteKey] = useState("c1-1st");
   const [years, setYears] = useState("");
+  const [hasSpecific, setHasSpecific] = useState(false);
+  const [hasAssistant, setHasAssistant] = useState(false);
 
   const routes = SECOND_ROUTES[grade];
   const route = routes.find((r) => r.key === routeKey) ?? routes[0]!;
@@ -91,13 +44,10 @@ export default function JukenShikakuClient({ related }: { related?: React.ReactN
   const firstOk = ageNum != null && ageNum >= FIRST_AGE[grade];
 
   const condResults = useMemo(
-    () =>
-      route.conditions.map((c) => ({
-        ...c,
-        met: yearsNum != null && yearsNum >= c.years,
-      })),
-    [route, yearsNum],
+    () => judgeSecond(route, yearsNum, { specific: hasSpecific, assistant: hasAssistant }),
+    [route, yearsNum, hasSpecific, hasAssistant],
   );
+  const reqs = requirementsOf(route);
   const secondAnyMet = condResults.some((c) => c.met);
 
   const btn = "focus-ring px-3 py-1.5 rounded-card-content text-sm font-bold border transition-colors";
@@ -184,6 +134,23 @@ export default function JukenShikakuClient({ related }: { related?: React.ReactN
               />
               <span className="ml-2 text-sm text-(--ink-body)">年</span>
             </div>
+            {reqs.length > 0 && (
+              <div className="flex flex-col gap-2">
+                <div className={TOOL_LABEL}>該当する経験（短縮の条件）</div>
+                {reqs.includes("specific") && (
+                  <label className="flex items-center gap-2 text-sm text-(--ink-body)">
+                    <input type="checkbox" checked={hasSpecific} onChange={(e) => setHasSpecific(e.target.checked)} />
+                    特定実務経験を1年以上含む
+                  </label>
+                )}
+                {reqs.includes("assistant") && (
+                  <label className="flex items-center gap-2 text-sm text-(--ink-body)">
+                    <input type="checkbox" checked={hasAssistant} onChange={(e) => setHasAssistant(e.target.checked)} />
+                    監理技術者補佐として専任で配置された経験がある
+                  </label>
+                )}
+              </div>
+            )}
           </div>
         )}
       </ToolPanel>
@@ -224,7 +191,11 @@ export default function JukenShikakuClient({ related }: { related?: React.ReactN
                   </span>
                   <span className="text-(--ink-body)">
                     <strong className="text-(--ink)">{c.label} {c.years}年以上</strong>
-                    {yearsNum != null && !c.met && <span className="text-(--ink-muted)">（あと{Math.max(0, c.years - yearsNum)}年）</span>}
+                    {yearsNum != null && !c.met && (
+                      <span className="text-(--ink-muted)">
+                        {c.missing ? "（該当する経験のチェックが要ります）" : `（あと${Math.max(0, c.years - yearsNum)}年）`}
+                      </span>
+                    )}
                     {c.note && <span className="block text-[12px] text-(--ink-muted) mt-0.5">{c.note}</span>}
                   </span>
                 </li>
