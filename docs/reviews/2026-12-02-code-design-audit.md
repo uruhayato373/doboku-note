@@ -58,8 +58,8 @@ updated: 2026-12-02
 
 | 差分 | 現状（根拠） | 最小の次の一歩 |
 |---|---|---|
-| ID の言語が揺れて結合が外れる | 販売台帳の索引はカタログ ID、売上は台帳 ID（bk-*）で引き、`destinationIds` が空になる（`scripts/lib/product-sales.mjs:49,76`） | **DN-1368 で修正済み**（PR #1847）。コード監査と設計監査の両方が同じ箇所を指した |
-| 売上が生成物の書式に依存（境界の逆流） | `scripts/lib/sales-mapping.mjs:8,35` の 3 関数が `note-magazines.ts` を正規表現で読む（note-sales-fetch・check-sales-mapping が使用） | `scripts/lib/note-catalog.mjs`（DN-1370 で新設）または loadProducts から作る形に置き換える |
+| ID の言語が揺れて結合が外れる | 販売台帳の索引はカタログ ID、売上は台帳 ID（bk-*）で引き、`destinationIds` が空になる（`scripts/lib/product-sales.mjs:49,76`） | **修正済み**（PR #1847）。コード監査と設計監査の両方が同じ箇所を指した |
+| 売上が生成物の書式に依存（境界の逆流） | `scripts/lib/sales-mapping.mjs:8,35` の 3 関数が `note-magazines.ts` を正規表現で読む（note-sales-fetch・check-sales-mapping が使用） | `scripts/lib/note-catalog.mjs`（PR #1847 で新設）または loadProducts から作る形に置き換える |
 | 資格・試験区分の決め方が二系統 | 売上の帰属は正本の qualification・stage、ラインナップとサイトの分類は ID の正規表現（`product-lineup.mjs:42,115`・`src/lib/note-product-classification.ts:19`）。両者の一致は誰も検査していない | 正本の qualification・stage と規則の分類結果を照合する関数を足し、商品の検査に組み込む |
 | ココナラの資格帰属が 2 実装 | 事業計測は serviceId の接頭辞と grade の直書き（`business-direction.mjs:445-449`）、資格別集計は規則（`sales-by-qualification.mjs:53`） | 受注から資格を解く共通関数を 1 つ作り、両方から呼ぶ |
 | 価格モデルが表示文の中にある | note の価格を金額へ戻す解析器が 3 つあり受理条件が違う（`product-registry.mjs:374`・`note-single-price.mjs:15`・`product-note-derive.mjs:103`）。スキーマも価格を金額型で縛っていない | 共通の価格変換関数を作り 3 か所を置き換える（工事数の解析は分ける） |

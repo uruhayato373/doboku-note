@@ -11337,6 +11337,142 @@
       "commit": "f27a4c56cfff",
       "verification": "npm run deploy:main exit 0（run 46845229286）・本番 HTML の <main> 内の商品リンク順",
       "note": "11/30 以降の deploy として 2026-12-02 に main 29edbd61b を昇格（deploy:main exit 0・check-production-ssr exit 0）。主任技士の概要・傾向の冒頭は令和形式テーマ別、過去問・テキストの冒頭は配合計算12問（試験後の商品）を本番 HTML で確認。技術士一次は 11/23 の deploy で済"
+    },
+    {
+      "id": "DN-1360",
+      "at": "2026-12-03",
+      "task": "todo:complete が他のカードも含む月間目標の行を丸ごと消す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/todo-lifecycle.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/todo-lifecycle.test.mjs",
+      "note": "PR #1845 でマージ済み"
+    },
+    {
+      "id": "DN-1361",
+      "at": "2026-12-03",
+      "task": "受験資格の判定ツールが、監理技術者補佐の経験を確かめずに「要件を満たす」と出す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/juken-shikaku.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/juken-shikaku.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1362",
+      "at": "2026-12-03",
+      "task": "総監の平成年度の過去問が、年度の新旧順に並ばない",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/category-layout.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/category-layout.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1363",
+      "at": "2026-12-03",
+      "task": "2級土木の過去問ナビが「学科」を「後期」と出し、モバイルで「問題前期」と表示する",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/past-exam-nav.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/past-exam-nav.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1364",
+      "at": "2026-12-03",
+      "task": "記事の更新日が OGP・構造化データ・カードで別の日付になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/doc-dates.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/doc-dates.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1372",
+      "at": "2026-12-03",
+      "task": "管理画面の販売の欠測が 0 と表示される",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/admin-product-sales.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/admin-product-sales.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1368",
+      "at": "2026-12-03",
+      "task": "商品の販売台帳で、建設部門とココナラの行が送客先 ID に結びつかない",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/product-sales.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/product-sales.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1370",
+      "at": "2026-12-03",
+      "task": "note を読む検査が共通部品を使わず、取得失敗を 0 件と数える",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-catalog.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/note-catalog.test.mjs",
+      "note": "PR #1847 でマージ済み"
     }
   ]
 }
