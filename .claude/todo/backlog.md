@@ -2331,6 +2331,15 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1369] 売上の資格の分類と KDP の対象判定を 1 か所に寄せる
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 売上を資格に振り分ける判定と、KDP の対象の判定が場所ごとに違うのを揃える。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) KDP の対象判定が `channel-economics.mjs:98-100`・`net-receipts.mjs:87-90`・`business-direction.mjs:288-295`・`product-sales.mjs:109-114` に分かれ、channel-economics だけ bookId:null の 132 行を unknown.kindle に入れる。(2) `market-inputs.mjs:61` は product-lineup の設定を直接渡すため saleProducts が無く、classifySale が常に正規表現へ落ちる。channel-economics は loadLineupConfig 経由で正本の商品を優先する。
+やること: (1) kindle-catalog.mjs に対象判定を 1 つ置き 4 か所から使う。(2) market-inputs を loadLineupConfig 経由にする。
+完了条件: 同じ月の売上を channel-economics と qualification-market で分類して資格ごとの合計が一致することをテストで確かめる。
+
+
 ### [DN-1367] 試験後の文言の締切が、モジュールの読み込み時刻で固定される
 タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
 
