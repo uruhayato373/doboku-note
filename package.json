@@ -371,6 +371,7 @@
     "check-sales-mapping": "node scripts/checks/check-sales-mapping.mjs",
     "check-scheduled-exec-branch": "node scripts/checks/check-scheduled-exec-branch.mjs",
     "check-script-imports": "node scripts/checks/check-script-imports.mjs",
+    "check-architecture": "node scripts/checks/check-architecture.mjs",
     "check-seo-build": "node scripts/checks/check-seo-build.mjs",
     "check-seo-build:ci": "node scripts/checks/check-seo-build.mjs --ci",
     "record-seo-build-summary": "node scripts/fetch/record-seo-build-summary.mjs",

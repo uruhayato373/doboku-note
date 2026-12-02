@@ -156,6 +156,12 @@ export const GATES = [
     match: (f) => CODE_FILE.test(f),
     cmd: () => ['node', 'scripts/checks/check-knip-ratchet.mjs'],
   },
+  {
+    id: 'architecture',
+    // 層の向き・循環参照・巨大ファイル・重複コードの新規分（2026-12-02・/code-audit の層 1）。サイトの src も見る。手元 0.5 秒
+    match: (f) => CODE_FILE.test(f) || /^src\/.+\.(mjs|cjs|js|ts|tsx)$/.test(f),
+    cmd: () => ['node', 'scripts/checks/check-architecture.mjs'],
+  },
   // ---- 2026-10-20 に足した台帳・配線の整合（DN-0790）。09-14〜10-20 に develop の CI を赤くした回数（失敗した実行の数）を
   // 添える。どれも全量で手元 1 秒前後なので、ファイル指定なしで回す。
   {
