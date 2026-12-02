@@ -198,3 +198,28 @@ export function parsePrevention(raw, { npmScripts = new Set(), pathExists = () =
   if (type === 'none' && r.length < 5) return { ok: false, error: 'none: には残すものが無い理由を書く' };
   return { ok: true, type, ref: r };
 }
+
+/**
+ * monthly.md / weekly.md から完了した ID を外す。
+ * その ID だけを指す行は消し、ほかの DN も含む行は残して当該 ID の記述だけ取り除く（DN-1360）。
+ * @returns {{ text: string, removed: number, trimmed: number }}
+ */
+export function removeTaskFromPlanText(text, id) {
+  const eol = text.includes('\r\n') ? '\r\n' : '\n';
+  const sep = '[・、,/]';
+  let removed = 0;
+  let trimmed = 0;
+  const out = [];
+  for (const line of text.split(eol)) {
+    if (!line.includes(id)) { out.push(line); continue; }
+    const others = (line.match(/DN-\d{4}/g) ?? []).filter((x) => x !== id);
+    if (!others.length) { removed++; continue; }
+    const next = line
+      .replace(new RegExp(`${id}${sep}`), '')
+      .replace(new RegExp(`${sep}${id}`), '')
+      .replace(id, '');
+    trimmed++;
+    out.push(next);
+  }
+  return { text: out.join(eol), removed, trimmed };
+}

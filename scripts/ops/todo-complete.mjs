@@ -11,7 +11,7 @@
  *
  * --commit が通ったら次を行う（処方箋4の機械化できる範囲）:
  *   4. dispatch-log へ ID・outcome・plan・commit・verification・note を記録する
- *   5. monthly.md / weekly.md から当該 ID の行を削除する（あれば）
+ *   5. monthly.md / weekly.md から当該 ID を外す（その ID だけの行は削除・他の DN も含む行は ID だけ除去）
  *   6. backlog カードを削除する
  *   7. claims.json から記録を消す
  *   8. schema・task-plan-links・dispatch-log の検査を再実行する
@@ -30,7 +30,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
-import { checkCompleteReadiness, parsePrevention, readClaimsStore, CLAIMS_PATH } from '../lib/todo-lifecycle.mjs';
+import { checkCompleteReadiness, parsePrevention, removeTaskFromPlanText, readClaimsStore, CLAIMS_PATH } from '../lib/todo-lifecycle.mjs';
 import { deleteCard } from './backlog-edit.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { listPlanUnits } from '../lib/plan-units.mjs';
@@ -96,12 +96,10 @@ const card = readiness.card;
 for (const path of [MONTHLY, WEEKLY]) {
   if (!existsSync(path)) continue;
   const raw = readFileSync(path, 'utf8');
-  const eol = raw.includes('\r\n') ? '\r\n' : '\n';
-  const lines = raw.split(eol);
-  const kept = lines.filter((l) => !l.includes(id));
-  if (kept.length !== lines.length) {
-    writeFileSync(path, kept.join(eol), 'utf8');
-    console.log(`[todo-complete] ${path} から ${id} を含む行を ${lines.length - kept.length} 行削除`);
+  const r = removeTaskFromPlanText(raw, id);
+  if (r.removed || r.trimmed) {
+    writeFileSync(path, r.text, 'utf8');
+    console.log(`[todo-complete] ${path} から ${id} を外した（行削除 ${r.removed}・他カードと共有の行は ID だけ除去 ${r.trimmed}）`);
   }
 }
 

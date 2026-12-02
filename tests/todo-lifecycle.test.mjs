@@ -10,6 +10,7 @@ import {
   releaseTask,
   checkCompleteReadiness,
   parsePrevention,
+  removeTaskFromPlanText,
   readClaimsStore,
   emptyClaimsStore,
 } from '../scripts/lib/todo-lifecycle.mjs';
@@ -230,4 +231,21 @@ test('staleClaims: startedAt から期限を過ぎた claim と読めない clai
   assert.equal(stale[0].ageDays, 21);
   assert.equal(stale[1].ageDays, null);
   assert.deepEqual(staleClaims({ claims: [] }, now), []);
+});
+
+test('removeTaskFromPlanText: DN が 1 つの行は消し、複数含む行は ID だけ外して残す', () => {
+  const text = [
+    '| DN-0867 | 単独の行 | 当方 |',
+    '1. **目標** — 文言の外し（DN-0867・DN-0875）、記録まで',
+    '2. **別目標** — DN-0100・DN-0867 を通す',
+    '| DN-0999 | 無関係 | 当方 |',
+  ].join('\n');
+  const r = removeTaskFromPlanText(text, 'DN-0867');
+  assert.equal(r.removed, 1);
+  assert.equal(r.trimmed, 2);
+  assert.deepEqual(r.text.split('\n'), [
+    '1. **目標** — 文言の外し（DN-0875）、記録まで',
+    '2. **別目標** — DN-0100 を通す',
+    '| DN-0999 | 無関係 | 当方 |',
+  ]);
 });
