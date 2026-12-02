@@ -248,6 +248,15 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1364] 記事の更新日が OGP・構造化データ・カードで別の日付になる
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 記事の更新日の優先順位を 1 か所に寄せ、OGP・JSON-LD・カードの食い違いを直す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/components/docs/DocPage.tsx:158-162`（OGP: lastRewrittenAt→updatedAt→publishedAt、dateModified を見ない）、`src/components/seo/StructuredData.tsx:184-191`（dateModified が先頭）、`src/components/category/CategorySections.tsx:22-25`（updatedAt→dateModified）の 3 通り。例: civil-construction-1/primary-r07-a は OGP 2026-04-04・JSON-LD 2026-11-28。
+やること: `src/lib/doc-dates.ts` を新設して優先順位を 1 つにし、3 か所から使う。
+完了条件: 3 か所が同じ関数を使い、primary-r07-a で同じ日付になることをテストで確かめる。
+
+
 ### [DN-1363] 2級土木の過去問ナビが「学科」を「後期」と出し、モバイルで「問題前期」と表示する
 タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
