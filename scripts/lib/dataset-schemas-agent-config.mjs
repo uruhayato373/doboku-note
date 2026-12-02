@@ -118,6 +118,15 @@ const PlaywrightAuthProfiles = z
             .array(relPath)
             .describe('ログインを要る読み取り専用の収集 script。エージェントのセッションでは拒否し、土曜の Mac 収集と運営者の端末だけが実行する。write 系の名前は不可'),
           writers: z.array(relPath).describe('運営者の依頼で行う投稿・編集 script（エージェントのセッションでも許可）'),
+          session: z
+            .object({
+              domains: z.array(text).describe('認証 cookie を探す domain（サブドメインも含む）'),
+              loginMarkers: z.array(text).optional().describe('ログインを表す cookie の名前（実機で確かめたものだけ。無ければ事前確認は「確認できない」）'),
+              unreadable: text.optional().describe('cookie の期限では判定できない理由'),
+            })
+            .strict()
+            .optional()
+            .describe('ブラウザを開かない事前確認（scripts/lib/session-preflight.mjs）が読む認証 cookie'),
           credential: z
             .object({
               label: text,

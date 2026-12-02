@@ -37,6 +37,14 @@
         "scripts/note/note-swap-author-banner.mjs",
         "scripts/note/note-reanchor-boundary.mjs"
       ],
+      "session": {
+        "domains": [
+          "note.com"
+        ],
+        "loginMarkers": [
+          "_note_session_v5"
+        ]
+      },
       "credential": {
         "label": "note",
         "storeItem": "doboku-note-auth-note",
@@ -77,6 +85,11 @@
         "scripts/coconala/coconala-blog-delete-draft.mjs",
         "scripts/coconala/coconala-rate-buyer.mjs"
       ],
+      "session": {
+        "domains": [
+          "coconala.com"
+        ]
+      },
       "credential": {
         "label": "ココナラ",
         "storeItem": "doboku-note-auth-coconala",
@@ -104,6 +117,14 @@
       "writers": [
         "scripts/kindle/kdp-publish.mjs"
       ],
+      "session": {
+        "domains": [
+          "amazon.co.jp"
+        ],
+        "loginMarkers": [
+          "at-acbjp"
+        ]
+      },
       "credential": {
         "label": "Amazon KDP",
         "storeItem": "doboku-note-auth-kdp",
@@ -130,9 +151,18 @@
         "scripts/x-repost/x-repost-discover.ts"
       ],
       "writers": [
-          "scripts/publish-x/publish-x.ts",
+        "scripts/publish-x/publish-x.ts",
         "scripts/x-repost/x-repost-exec.ts"
       ],
+      "session": {
+        "domains": [
+          "x.com",
+          "twitter.com"
+        ],
+        "loginMarkers": [
+          "auth_token"
+        ]
+      },
       "credential": {
         "label": "X",
         "storeItem": "doboku-note-auth-x",
@@ -159,6 +189,14 @@
       "writers": [
         "scripts/publish-ig-bs/publish-ig-bs.ts"
       ],
+      "session": {
+        "domains": [
+          "instagram.com"
+        ],
+        "loginMarkers": [
+          "sessionid"
+        ]
+      },
       "credential": {
         "label": "Instagram",
         "storeItem": "doboku-note-auth-instagram",
@@ -184,6 +222,15 @@
         "scripts/search/fetch-ga4-ui-csv.mjs"
       ],
       "writers": [],
+      "session": {
+        "domains": [
+          "google.com"
+        ],
+        "loginMarkers": [
+          "SID",
+          "__Secure-1PSID"
+        ]
+      },
       "credential": {
         "label": "Google（GSC・GA4）",
         "storeItem": "doboku-note-auth-google",
@@ -213,6 +260,14 @@
       "writers": [
         "scripts/affiliate/affiliate-apply.mjs"
       ],
+      "session": {
+        "domains": [
+          "a8.net"
+        ],
+        "loginMarkers": [
+          "JSESSIONID"
+        ]
+      },
       "credential": {
         "label": "A8.net",
         "storeItem": "doboku-note-auth-a8",
@@ -239,6 +294,14 @@
         "scripts/ops/auth-session-refresh.mjs"
       ],
       "writers": [],
+      "session": {
+        "domains": [
+          "moshimo.com"
+        ],
+        "loginMarkers": [
+          "MsmSession"
+        ]
+      },
       "credential": {
         "label": "もしもアフィリエイト",
         "storeItem": "doboku-note-auth-moshimo",
@@ -265,6 +328,12 @@
         "scripts/affiliate/affiliate-status.mjs"
       ],
       "writers": [],
+      "session": {
+        "domains": [
+          "afi-b.com"
+        ],
+        "unreadable": "state を別プロセスへ持ち出せず、取得のたびに同じ画面の中でログインする（AUTO_LOGIN.afb.inProcessOnly）"
+      },
       "credential": {
         "label": "afb",
         "storeItem": "doboku-note-auth-afb",
