@@ -216,10 +216,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-joukyou-2",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-joukyou-2/video",
+        "cover": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-joukyou-2/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-joukyou-2/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-joukyou-2/subtitles"
+      },
+      "publishAt": "2026-12-05T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-02T21:57:48.501Z",
+          "digest": "b443b3c1e055272776b47dc4da003e221c5c50fb4c50d88161423635313e2803"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-02T21:57:48.501Z",
+        "contentSha256": "3c65883c41e0a1208ce022b2731d44e37e05cd169ec776c8c34686c335e0ad0a"
+      },
+      "times": {
+        "rendered": "2026-12-02T21:57:48.686Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-katsudou-1",
