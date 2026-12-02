@@ -9312,7 +9312,10 @@
             "expectedPdfPages": 649,
             "section": "全巻"
           }
-        ]
+        ],
+        "ocrPending": {
+          "backlogId": "DN-1358"
+        }
       },
       "notes": "2026-12-02 に Google Drive の参考資料/資格試験/測量士(補) から原資料PDF/書籍 へコピーして登録。画像だけのPDF（機械OCRのみ・内部利用）。"
     },
