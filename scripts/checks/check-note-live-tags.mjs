@@ -30,7 +30,7 @@
 import { readFileSync, existsSync, writeSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { isUnmeasurable } from '../lib/note-live-check.mjs';
+import { fetchNote } from '../lib/note-api.mjs';
 import { MAX_FETCH_FAIL_RATE, fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { REPO_ROOT, NOTE_CONTENT_ROOT as ROOT, AGENT_CONFIG_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
@@ -50,28 +50,13 @@ const ALLOW = cfg.allow || {};
 
 const sleep = (ms) => spawnSync(process.execPath, ['-e', `setTimeout(()=>{},${ms})`]);
 
-function liveTagCount(noteId, retries = 3) {
-  let lastErr = 'unknown';
-  for (let a = 0; a <= retries; a++) {
-    const r = spawnSync('curl', [
-      '-sS', '-m', '30', '--ssl-no-revoke',
-      '-H', 'User-Agent: Mozilla/5.0', '-H', 'Accept: application/json',
-      `https://note.com/api/v3/notes/${noteId}`,
-    ], { encoding: 'utf-8', maxBuffer: 32 * 1024 * 1024 });
-    const out = (r.stdout || '').trim();
-    if (out.startsWith('{')) {
-      try {
-        const d = JSON.parse(out)?.data || {};
-        // 未ログインで中身が返らない記事（メンバーシップ限定等）は tag=0 に見えるが、それは
-        // 「タグが無い」ではなく「読めない」。不足に数えると存在するタグを欠落と誤診する。
-        return { n: (d.hashtag_notes || []).length, unmeasurable: isUnmeasurable(d), error: null };
-      } catch (e) { lastErr = `parse: ${String(e.message || e)}`; }
-    } else {
-      lastErr = (r.stderr || '').trim().split('\n')[0] || `non-json (${out.slice(0, 40)})`;
-    }
-    if (a < retries) sleep(1200 * (a + 1)); // バックオフ（レート制限対策）
-  }
-  return { n: null, unmeasurable: false, error: lastErr };
+// note API の取得は共通部品（note-api.mjs の fetchNote）に任せる。エラー応答・削除済みはタグ 0 ではなく
+// 取得失敗として数える（以前は error を見ずに 0 本＝不足と数えていた・DN-1370）。
+async function liveTagCount(noteId) {
+  const r = await fetchNote(noteId, { retries: 3, delayMs: 1200, timeoutSec: 30 });
+  if (r.state === 'unknown' || r.state === 'dead') return { n: null, unmeasurable: false, error: r.error ?? r.state };
+  // 未ログインで中身が返らない記事（メンバーシップ限定等）は「タグが無い」ではなく「読めない」
+  return { n: r.tags, unmeasurable: r.state === 'unmeasurable', error: null };
 }
 
 // 対象の列挙: --list があればそれ、無ければ content/note の公開済み（noteId あり）全件。
@@ -108,7 +93,7 @@ let done = 0;
 for (const t of targets) {
   if (done++) sleep(THROTTLE_MS);
   if (!JSON_OUT && done % 50 === 0) process.stderr.write(`  ...${done}/${targets.length}\n`);
-  const { n, unmeasurable: unmeas, error } = liveTagCount(t.noteId);
+  const { n, unmeasurable: unmeas, error } = await liveTagCount(t.noteId);
   if (error != null && n == null) { fetchFail++; continue; }
   // 計測不能は不足でも充足でもない。数を出さずに別枠へ（実体は著者ログインで確認する）。
   if (unmeas) { unmeasurable.push({ ...t, n: null }); continue; }
