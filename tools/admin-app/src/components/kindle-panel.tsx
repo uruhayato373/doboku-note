@@ -156,7 +156,7 @@ const TABS = [
 export async function KindlePanel({ tab }: { tab?: string }) {
   const current = TABS.some((t) => t.id === tab) ? tab : 'books';
   const view = await loadKindleView();
-  const { books, summary, freshnessOk, royalties, relatedDocs } = view;
+  const { books, summary, freshnessState, royalties, relatedDocs } = view;
 
   return (
     <>
@@ -168,7 +168,7 @@ export async function KindlePanel({ tab }: { tab?: string }) {
         <StatCard label="販売停止" value={summary.byStatus.unpublished ?? 0} />
         <StatCard label="審査中" value={summary.byStatus.in_review ?? 0} />
         <StatCard label="予定あり（過ぎた）" value={`${summary.plannedCount}（${summary.overdueCount}）`} />
-        <StatCard label="鮮度 stale" value={freshnessOk ? summary.staleCount : '検査不成立'} />
+        <StatCard label="鮮度 stale" value={freshnessState === 'ok' ? summary.staleCount : freshnessState === 'pending' ? '計算中' : '検査不成立'} />
         <StatCard label="直近月ロイヤリティ" value={royalties?.ok ? `${yen(royalties.total?.royalty)}${royalties.estimated ? '(推計)' : ''}` : '未取得'} />
       </div>
 
@@ -178,7 +178,8 @@ export async function KindlePanel({ tab }: { tab?: string }) {
         ))}
       </FilterBar>
 
-      {!freshnessOk && <p className="text-sm project-warning-text">鮮度検査が実行できなかった</p>}
+      {freshnessState === 'pending' && <p className="text-sm text-muted-foreground">鮮度を計算中（30 秒ほど）。後で再読み込みする</p>}
+      {freshnessState === 'failed' && <p className="text-sm project-warning-text">鮮度検査が実行できなかった</p>}
 
       {current === 'books' && (summary.staleCount > 0 || summary.notRebuildableCount > 0) && (
         <PanelCard title="整合・鮮度">
