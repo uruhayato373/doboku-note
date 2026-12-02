@@ -24,7 +24,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { google } from 'googleapis';
-import dotenv from 'dotenv';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 
@@ -69,7 +69,7 @@ export function classifyAdminError(e) {
 }
 
 function client(scope) {
-  dotenv.config({ path: '.env.local', quiet: true });
+  loadLocalEnv();
   const keyPath = process.env.GOOGLE_SERVICE_ACCOUNT_KEY_PATH;
   if (!keyPath) throw Object.assign(new Error('GOOGLE_SERVICE_ACCOUNT_KEY_PATH が未設定'), { unavailable: true });
   const credentials = JSON.parse(readFileSync(keyPath, 'utf8'));

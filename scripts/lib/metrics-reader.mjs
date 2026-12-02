@@ -17,13 +17,13 @@
 import { BetaAnalyticsDataClient } from "@google-analytics/data";
 import { google } from "googleapis";
 import { readFileSync, existsSync } from "node:fs";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "./local-env.mjs";
 import { datasetPath } from "./datasets.mjs";
 import { GSC_PROPERTY, SITE_ORIGIN } from "./site-identity.mjs";
 import { GSC_FINAL_LAG_DAYS, addDays, isoWeekKey, jst, reviewPeriod } from "./business-direction.mjs";
 import { isCliEntry } from './cli-run.mjs';
 
-dotenv.config({ path: ".env.local" });
+loadLocalEnv();
 
 const GSC_DELAY_DAYS = 3; // GSC data has ~3 day delay
 const PSI_TARGET_URL = `${SITE_ORIGIN}/`; // デフォルトは root 1 URL のみ計測

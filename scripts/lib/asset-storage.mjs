@@ -25,6 +25,7 @@
  * 自宅端末か CI で行い、ローカルでは --dry-run / --offline で完結できるようにしてある。
  */
 
+import { loadLocalEnv } from './local-env.mjs';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { closeSync, createReadStream, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, renameSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
@@ -74,16 +75,11 @@ export function loadConfig() {
 }
 
 /**
- * .env.local を読む。CI では env 直供給なので上書きしない。
+ * 環境変数を読み込む（env → .env.local → キーチェーン。scripts/lib/local-env.mjs の loadLocalEnv）。
  * 値は返さず process.env へ載せるだけ（呼び出し側がログへ出さないようにするため）。
  */
 export function loadEnvLocal() {
-  const p = join(REPO_ROOT, '.env.local');
-  if (!existsSync(p)) return;
-  for (const line of readFileSync(p, 'utf-8').split('\n')) {
-    const m = line.match(/^([A-Z0-9_]+)=(.+)$/);
-    if (m && !process.env[m[1]]) process.env[m[1]] = m[2];
-  }
+  loadLocalEnv();
 }
 
 /** credential が揃っているか。値そのものは返さない（ログ・例外メッセージへ漏らさない）。 */

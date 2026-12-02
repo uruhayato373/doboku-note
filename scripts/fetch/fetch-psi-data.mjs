@@ -30,14 +30,14 @@
 import { google } from "googleapis";
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { dirname, join } from "path";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "../lib/local-env.mjs";
 import { runPool } from "../lib/worker-pool.mjs";
 import { datasetDir, datasetPath } from "../lib/datasets.mjs";
 import { GSC_PROPERTY } from "../lib/site-identity.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 import { sleep } from '../lib/sleep.mjs';
 
-dotenv.config({ path: ".env.local" });
+loadLocalEnv();
 
 // ── Config ──
 

@@ -20,7 +20,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { join } from "path";
 import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
 import { getDateRange, validateRange } from "../lib/gsc-date-range.mjs";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "../lib/local-env.mjs";
 import { fetchGscPages } from "../lib/gsc-pagination.mjs";
 import { GSC_PROPERTY } from "../lib/site-identity.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
@@ -94,7 +94,7 @@ function parseArgs() {
 // ── Auth ──
 
 export function getAuth() {
-  dotenv.config({ path: ".env.local", quiet: true });
+  loadLocalEnv();
   const keyPath = process.env.GOOGLE_SERVICE_ACCOUNT_KEY_PATH;
 
   if (!keyPath || !existsSync(keyPath)) throw new Error("GSC credential file unavailable; check GOOGLE_SERVICE_ACCOUNT_KEY_PATH");

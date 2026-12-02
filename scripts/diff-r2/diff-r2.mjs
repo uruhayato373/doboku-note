@@ -16,15 +16,10 @@ import fs from 'fs';
 import path from 'path';
 import { REPO_ROOT as root, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
-// Load .env.local
-const envPath = path.join(root, '.env.local');
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, 'utf8').split('\n')) {
-    const match = line.match(/^([A-Z0-9_]+)=(.+)$/);
-    if (match && !process.env[match[1]]) process.env[match[1]] = match[2];
-  }
-}
+// 環境変数（env → .env.local → キーチェーン）
+loadLocalEnv();
 
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID;
 const ACCESS_KEY = process.env.CLOUDFLARE_R2_ACCESS_KEY_ID;

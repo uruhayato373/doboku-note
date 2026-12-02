@@ -25,14 +25,14 @@
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import dotenv from 'dotenv';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 import { addDays, GSC_FINAL_LAG_DAYS, jst } from '../lib/business-direction.mjs';
 import { packPeriods, foldLanding, foldEvents, foldGsc, foldGscTotal } from '../lib/growth-pack.mjs';
 import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll, isLimited } from '../lib/ga4-client.mjs';
 import { getAuth, fetchSearchAnalytics } from '../fetch-gsc-data/fetch-gsc-data.mjs';
 import { datasetDir, datasetPath } from '../lib/datasets.mjs';
 
-dotenv.config({ path: '.env.local', quiet: true });
+loadLocalEnv();
 
 const TAG = '[growth-pack]';
 const OUT_DIR = datasetDir('analysis.growth-pack');

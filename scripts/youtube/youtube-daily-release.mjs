@@ -23,10 +23,11 @@ import { nextSlot, readPolicy, uploadsLeft } from '../lib/video-publish-gate.mjs
 import { releaseQueue, shortRestoreArgs } from '../lib/youtube-daily-release.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
 const command = process.argv[2] ?? 'queue';
 // R2 への配置（registry stage-youtube・stage-youtube-renders-r2）は環境変数の資格情報を読む。子の工程へ引き継ぐため最初に読み込む
-if (existsSync(join(ROOT, '.env.local'))) process.loadEnvFile(join(ROOT, '.env.local'));
+loadLocalEnv();
 
 function queue({ longformPerDay } = {}) {
   const policy = readPolicy(ROOT);

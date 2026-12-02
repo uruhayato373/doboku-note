@@ -34,10 +34,10 @@ import { join } from "path";
 import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
 import { datasetPath } from "../lib/datasets.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "../lib/local-env.mjs";
 import { SPAM_REFERRAL_SOURCES } from "../lib/ga4-client.mjs";
 
-dotenv.config({ path: ".env.local" });
+loadLocalEnv();
 
 // ── Config ──
 

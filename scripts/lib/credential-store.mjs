@@ -90,21 +90,23 @@ function runWindowsCred(name, exec, probe) {
 }
 
 /**
- * エージェント（Claude Code が実行するコマンドには CLAUDECODE=1 が付く）からの実行か。
- * 資格情報での入力はオーナーと土曜の Mac 収集が行い、エージェントは走らせない（2026-10-01: エージェントが
- * note の再確認とココナラの自動ログインを走らせ、ココナラに失敗印を付けた）。
+ * 資格情報ストアの読み出しを止めているか。既定は止めない（Claude Code の予定タスク・セッションからも読む）。
+ * `DOBOKU_BLOCK_CREDENTIALS=1` で止める（手元で一時的に自動入力を避けたいときの非常口）。
+ * 経緯: 2026-10-01 にエージェントの自動ログインでココナラに失敗印が付き、CLAUDECODE=1 では読まない設計にした。
+ * 2026-12-02 の運営者判断で、毎朝・毎週の予定タスクが Claude のセッションで動くため既定を「読む」へ戻した。
+ * 凍結の危険がある X・Instagram・Google は台帳（playwright-auth-profiles.json）の autoLogin で別に止めている。
  */
-export function agentSession(env = process.env) {
-  return env.CLAUDECODE === '1';
+export function credentialsBlocked(env = process.env) {
+  return env.DOBOKU_BLOCK_CREDENTIALS === '1';
 }
 
-let agentNoticeShown = false;
+let blockedNoticeShown = false;
 
-/** 1 つの項目名を読む。登録なし・読めない・未対応 OS・エージェントからの実行はすべて null。 */
+/** 1 つの項目名を読む。登録なし・読めない・未対応 OS・読み出し停止中はすべて null。 */
 export function readSecret(name, { platform = process.platform, exec = execFileSync, env = process.env } = {}) {
-  if (agentSession(env)) {
-    if (!agentNoticeShown) console.error('[credential-store] エージェント（Claude Code）からの実行では資格情報ストアを読まない。資格情報での入力はオーナーと土曜の Mac 収集が行う');
-    agentNoticeShown = true;
+  if (credentialsBlocked(env)) {
+    if (!blockedNoticeShown) console.error('[credential-store] DOBOKU_BLOCK_CREDENTIALS=1 のため資格情報ストアを読まない');
+    blockedNoticeShown = true;
     return null;
   }
   if (platform === 'darwin') return readMacKeychain(name, exec);
@@ -194,6 +196,40 @@ export function storedAccounts(names, { platform = process.platform, exec = exec
 /** 項目名ごとに登録の有無だけを返す（storedAccounts の present）。 */
 export function presentSecrets(names, options = {}) {
   return Object.fromEntries(Object.entries(storedAccounts(names, options)).map(([n, v]) => [n, v.present]));
+}
+
+/** API の秘密（環境変数 1 つ分）を置く項目名。アカウント欄は変数名、パスワード欄が値。 */
+export const ENV_SECRET_PREFIX = 'doboku-note-env-';
+export function envSecretName(varName) {
+  return `${ENV_SECRET_PREFIX}${varName}`;
+}
+
+function readMacPasswordOnly(name, exec) {
+  try {
+    const out = exec('security', ['find-generic-password', '-s', name, '-w'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    const value = String(out).replace(/\n$/, '');
+    return value || null;
+  } catch { return null; }
+}
+
+/**
+ * API の秘密を 1 つ読む（項目 doboku-note-env-<VAR> のパスワード欄）。無ければ null。
+ * 値はログ・引数・ファイル名へ出さない。読み込みの入口は scripts/lib/local-env.mjs の loadLocalEnv だけ。
+ */
+export function readEnvSecret(varName, { platform = process.platform, exec = execFileSync, env = process.env } = {}) {
+  if (credentialsBlocked(env)) return null;
+  const name = envSecretName(varName);
+  if (platform === 'darwin') {
+    // 16 進で表示される長い値（JSON の鍵など）も -w は生の文字列で返す
+    return readMacPasswordOnly(name, exec);
+  }
+  if (platform === 'win32') {
+    try {
+      const { password } = JSON.parse(Buffer.from(String(runWindowsCred(name, exec, false)).trim(), 'base64').toString('utf8'));
+      return password || null;
+    } catch { return null; }
+  }
+  return null;
 }
 
 /** この OS で資格情報ストアを使えるか。 */
