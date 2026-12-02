@@ -248,6 +248,15 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1372] 管理画面の販売の欠測が 0 と表示される
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+要約: 管理画面の台帳で、note の売上を読めなかったときに 0 ではなく欠測と出す。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`tools/admin-app/src/lib/sales.ts:55-57` の loadProductSales は sales が配列でないとき `?? []` で空にして Map を返す。`ledger.ts:383` の salesOk.note が true になり、SalesCell は欠測の「?」ではなく 0 を出す（同じファイルの salesSummary は loaded:false を返す）。欠測を 0 に変えない（CLAUDE.md）。
+やること: loadProductSales も読めなかったことを返し、ledger で欠測として扱う。
+完了条件: sales が無いときに台帳が「?」を出すことをテストで確かめる。
+
+
 ### [DN-1370] note を読む検査が共通部品を使わず、取得失敗を 0 件と数える
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
 
