@@ -614,6 +614,12 @@
           "label": "R2 公開バケットに残す理由の無いオブジェクト",
           "stage": "基盤の点検",
           "role": "点検"
+        },
+        {
+          "command": "check-architecture",
+          "label": "コードの構造（層の向き・循環・巨大ファイル・重複）の新規分と解消（/code-audit の層 1）",
+          "stage": "基盤の点検",
+          "role": "点検"
         }
       ],
       "procedure": [

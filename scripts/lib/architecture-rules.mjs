@@ -64,3 +64,15 @@ export const DUP_WINDOW = 15;
 /** 重複・巨大の対象から外すファイル（生成物・データの表・テストの仮データ） */
 export const isGeneratedOrData = (f) =>
   /\/(generated|__generated__|fixtures)\//.test(f) || /\.generated\.(m?js|ts)$/.test(f) || /dataset-schemas/.test(f);
+
+/**
+ * /code-audit（Codex の意味監査）の領域。1 回の codex exec で読ませる単位。
+ * 前回の監査から変更のない領域は読ませない（トークンを使わない）。
+ */
+export const AUDIT_AREAS = {
+  components: { dirs: ['src/components'], focus: 'UI の層（ui＝原子層・layout・機能別）の切り方、同じ役割のコンポーネントの重複、表示とデータ取得の混在、props の肥大' },
+  'site-core': { dirs: ['src/lib', 'src/app', 'src/hooks', 'src/config'], focus: 'ドメイン（資格・過去問・記事・商品）の境界、ページ（app）に漏れた業務ロジック、lib 内の同じ判定の別実装、データ取得の重複' },
+  'scripts-lib': { dirs: ['scripts/lib'], focus: '同じ判定・同じ読み込みの別実装（共通部品に寄せるべきもの）、部品の責務の混在、似た名前の部品の重複、使われ方に対して過剰な抽象' },
+  'scripts-checks': { dirs: ['scripts/checks'], focus: '検査どうしの重複（同じ対象を別の検査が見ている）、検査の中に書かれた判定で scripts/lib に寄せるべきもの、CLI と部品の分離' },
+  admin: { dirs: ['tools/admin-app/src'], focus: '管理画面と本体（scripts・src）の境界、画面ごとの同じ集計の別実装、サーバーとクライアントの責務の混在' },
+};
