@@ -145,6 +145,8 @@
     "check-auth-freshness": "node scripts/checks/check-auth-freshness.mjs",
     "auth:refresh": "node scripts/ops/auth-session-refresh.mjs",
     "auth:setup": "node scripts/ops/auth-setup.mjs",
+    "auth:preflight": "node scripts/ops/session-preflight.mjs",
+    "auth:daily": "node scripts/ops/session-preflight.mjs --relogin --write --notify",
     "check-task-plan-links": "node scripts/checks/check-task-plan-links.mjs",
     "todo:claim": "node scripts/ops/todo-claim.mjs",
     "todo:release": "node scripts/ops/todo-release.mjs",

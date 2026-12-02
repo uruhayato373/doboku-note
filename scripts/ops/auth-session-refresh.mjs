@@ -20,7 +20,8 @@
  * 守ること（stats47 と同じ）:
  *   - ID/PW は scripts/lib/credential-store.mjs からだけ読む。ログ・引数・ファイルへ出さない
  *   - 2FA / CAPTCHA / 追加確認は突破しない。human_required で止めて通知する
- *   - 自動ログインの失敗は 1 回で止め、失敗印（auth root の metadata/<service>.autologin-failed）を残す。
+ *   - 2FA・CAPTCHA・ID/PW 不通は 1 回で止め、失敗印（auth root の metadata/<service>.autologin-failed）を残す。
+ *     判定できない失敗（error など）は metadata/<service>.undetermined-count で数え、2 回続いたら印を書く（stats47 と同じ・2026-12-02）。
  *     人のログイン成功まで停止する。画面側の error だけ 7 日後に再試行する
  *   - 共用口座以外（KDP・note・ココナラ）は doboku-note 専用の項目だけを使う
  *
@@ -41,7 +42,7 @@
  * ---------------------------------------------------------------------------
  */
 import { execFileSync } from 'node:child_process';
-import { chmodSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import {
   AUTO_LOGIN,
@@ -49,6 +50,9 @@ import {
   clearAuthFailure,
   failMarkDecision,
   failMarkPath,
+  decideFailureMark,
+  undeterminedCountPath,
+  UNDETERMINED_LIMIT,
   importSharedState,
   detectChallenge,
   keychainServiceNames,
@@ -217,6 +221,14 @@ async function refresh(service) {
         ? `2FA/CAPTCHA 等の人の確認が必要（npm run auth:login -- --service ${service}）${status.reason ? `・${status.reason}` : ''}`
         : `自動ログイン後も authenticated にならない（${status.reason ?? status.status}）`;
       mkdirSync(dirname(failMark), { recursive: true });
+      const countPath = undeterminedCountPath(service, authOptions);
+      const previous = existsSync(countPath) ? Number(readFileSync(countPath, 'utf8').trim()) || 0 : 0;
+      const decision = decideFailureMark(status.status, previous);
+      if (!decision.mark) {
+        writeFileSync(countPath, `${decision.count}\n`, { mode: 0o600 });
+        return { ...result, status: status.status, reason: `${reason}（判定できない失敗 ${decision.count} 回目・${UNDETERMINED_LIMIT} 回続いたら失敗印）` };
+      }
+      rmSync(countPath, { force: true });
       writeFileSync(failMark, `${new Date().toISOString()} ${status.status} ${reason}\n`, { mode: 0o600 });
       return { ...result, status: status.status === 'authenticated' ? 'ok' : status.status, reason };
     }

@@ -197,6 +197,12 @@ GA4・GSC・YouTube・R2・Cloudflare などの API の秘密は、CI では Git
 
 Mac を替えたら `npm run auth:setup` で不足を一覧にし、表示されたコマンドで 1 つずつ登録する（`--register <変数名>`・鍵は `--from-file`・ログインは `--register-login <id>`・`.env.local` からの移し替えは `--import-env-local`）。
 
+## 毎朝の事前確認と入り直し（2026-12-02）
+
+`npm run auth:preflight` はブラウザを開かず、各プロファイルの Cookies（SQLite）と state から認証 cookie の名前と期限だけを読み、サービスごとに 有効 / 期限が近い（3 日以内）/ 切れている / 自動ログイン失敗 / 確認できない に分ける（`scripts/lib/session-preflight.mjs`・stats47 の移植）。cookie の名前と domain の正本は台帳の `services.<id>.session`（`loginMarkers`。実機で確かめた名前だけ書く。ココナラは未確認で「確認できない」）。
+
+毎朝 6:30 の launchd `login-check.sh` は `--relogin --write` で呼ぶ。切れた・切れそうで `autoLogin: true` かつ失敗印の無いサービスだけ `auth-session-refresh` を 1 回起動し、残りを `~/Library/Logs/login-check/latest.md` に書いて通知する（予定タスク doboku-daily の段 1 がそれを読む）。手で回すときは `npm run auth:daily`（通知つき）。判定できない失敗（error など）は `metadata/<service>.undetermined-count` で数え、2 回続いたら失敗印を書く（2FA・CAPTCHA・ID/PW 不通は 1 回で印）。
+
 ## 資格情報の正本（2026-10-01）
 
 ログインが必要な全サービス（note・ココナラ・KDP・X・Instagram・Google・A8・もしも・afb）の ID/PW は、各 PC の OS 資格情報ストア（Mac キーチェーン / Windows 資格情報マネージャー）に `doboku-note-auth-<service>` で登録する。方針の正本は `.claude/config/playwright-auth-profiles.json` の `services.<id>.credential`（`autoLogin`＝切れたら自動で入り直すか・`policyNote`＝理由）と `credentialPolicy`（登録コマンド・定期実行）。X・Instagram・Google は `autoLogin: false`（凍結・2 段階認証）で、資格情報は人がログインするときのために保管する。afb は state を別プロセスへ持ち出せないので、`asp-browser.mjs` の `openAsp` が同じプロセスで資格情報を使って 1 回だけログインする（`AUTO_LOGIN.afb.inProcessOnly`）。A8・もしも・afb は stats47 と同じ口座なので、`doboku-note-auth-<service>` が無ければ stats47 の `stats47-measurement-<service>`（`sharedStoreItem`）で入る（`keychainServiceNames`。2026-10-30 に `openAsp` と afb もこの順に揃えた）。ログイン ID の正本も各 PC の資格情報ストア（このリポジトリは公開なので ID を書かない）。状態は管理画面の 管理 ＞ ログインと資格情報（`/ops/auth`）で見る（開いた PC の登録だけが見える。ID だけを読んで表示し、パスワードは取り出さない＝`credential-store.mjs` の `storedAccounts`）。
