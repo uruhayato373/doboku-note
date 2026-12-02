@@ -2,7 +2,7 @@
 name: code-audit
 category: dev
 description: >
-  コードの重複・層の向き・責務の混在を、機械検査→Codex の意味監査→Sonnet の裏取り→起票で継続的に見直す。Use when user asks to [コード監査, 冗長なコードを探す, 依存の向きを確認, /code-audit].
+  コードの重複・責務の混在（月次・変更分）と、アトミックデザイン・DDD・依存性逆転の理想形との差（四半期）を、機械検査→Codex→Sonnet の裏取りで監査する。Use when user asks to [コード監査, 設計監査, 冗長なコードを探す, 依存の向きを確認, /code-audit].
 domain: ops
 ---
 
