@@ -2349,6 +2349,15 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1373] 管理画面の重い経路（全画面での索引の作り直し・note 一覧の同期計画・Kindle の状態集計）を軽くする
+タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 管理画面で表示のたびに走る重い処理を、保存済みの索引の読み込みに置き換える。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `tools/admin-app/src/app/layout.tsx:38` の ledgerNav が全画面で loadLedgerView を呼び、索引が古いと build-content-ledger を起動する（台帳以外の画面でも）。(2) note 一覧（`content/note/page.tsx:163-164`）が表示のたびに 1083 記事を読み、noteSyncPlan が子プロセスを同期実行する（timeout 120 秒）。sync の状態は `.claude/state/content-ledger.json` に保存済み。(3) `lifecycle.ts:211-213` は status だけ要るのに loadKindleView（git log・原稿・ロイヤリティの読み込み）を呼ぶ。
+やること: (1) ナビは索引を読むだけにし、作り直しは台帳の画面に限る。(2) note 一覧は索引の sync 状態を読む。(3) loadKindleCatalog と kindleStatusToStage を使う。
+完了条件: 3 画面の表示が子プロセスを起動しないこと（コードで確認）と、表示内容が変わらないこと。
+
+
 ### [DN-1371] OGP のタイトルの収まり検査が、生成側と違う分け方で文字数を測る
 タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
 
