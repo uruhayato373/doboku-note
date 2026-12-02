@@ -248,6 +248,15 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1359] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+- **起点 (2026-12-02)**: 新しい Mac mini（hostname `daisukenomac-mini`）へ移行中。clone・`npm ci`・`.env.local` は済み。経緯と全体の残りは obsidian vault の `dairy/2026-W49.md`「Mac mini の移行の残り」。
+- **やること**: (1) `npm run auth:login -- --service <名>` で note・coconala・kdp・x・youtube などに入り直す（今は全サービス `profile未作成`）。(2) `~/Library/Application Support/doboku-note/weekly-review.sh` の出どころを MacBook で確かめ、`npm run weekly-review:install` で足りるか見る。(3) `credentials/`（サービスアカウントキー）が要るか確かめ、要れば MacBook から渡して `.env.local` のパスを直す。(4) launchd の `com.doboku-note.gsc-indexing` を `~/Library/LaunchAgents.staged/` から有効にする（`disk-hygiene` は有効済み）。(5) 予定タスク `doboku-daily`・`doboku-weekly-collect` と手順書 2 件（`x-reply-morning-list-2`・`doboku-youtube-daily-release`）の権限モードを画面で直し、MacBook 側を止めてから有効にする。`codex` / `claude` の CLI も要るか決める。
+- **注意**: `login-check.sh`（Application Support）は誤って「全て有効」を出す（JSON のキーが `services` でなく `results`）。直すまで当てにしない。
+- **完了条件**: `npm run auth:status -- --all` が全サービス authenticated。二重実行を避けるため MacBook 側の予定タスク・launchd を止めたことを確かめる。
+
+
 ### [DN-1358] 測量士 計算対策問題集（図形で解く測量士計算対策2026）の原本確認と OCR
 タグ: [領域:教材] [時期:2026-12] [種類:制作] [起票:2026-12-02]
 
