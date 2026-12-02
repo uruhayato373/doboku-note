@@ -10,6 +10,7 @@
 - [管理画面UI](feedback_admin_ui_for_humans.md) — 人が見る画面、必要値のみ
 - [アフィリ転職のみ](feedback_affiliate_career_only.md) — 講座廃止・同一matピクセル監査
 - [自動化の置き場](feedback_cloud_routines_minimized.md) — ルーティン0・CIはIssue通知
+- [PRはAuto-fix常時オン](feedback_pr_autofix_always_on.md) — 作ったら聞かずに set_monitor・auto-merge はしない
 - [マガジン再収録](feedback_magazine_atomic_recollection.md) — 1答案1記事・切り口を消さない
 - [記事構成規約](feedback_content_structure.md) — 図・太字・3000字・価格直書き禁止
 - [デプロイ規律](feedback_deploy_discipline.md) — 性質別ブランチ・PRはエージェントで見張り緑ならsquash（既定）・3点commit・PRの向き先・squash判定・準備ブランチはdraft PR
