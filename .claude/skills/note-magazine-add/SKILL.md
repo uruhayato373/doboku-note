@@ -53,7 +53,7 @@ npm run note-magazine-add -- --target m171222175fac --notes nXXXXXXXX --commit
 ## やってはいけない
 
 - 新ターゲット/UI 変更直後に `--limit 1` 確認を飛ばしていきなり全件 `--commit`。
-- 追加後の **API 検証を省略**して「完了」と報告（[[feedback_publish_x_false_success]] 偽成功の罠）。
+- 追加後の **API 検証を省略**して「完了」と報告（[[feedback_x_suspension_guardrail]] 偽成功の罠）。
 - `miss>0`（target-not-in-dialog 等）を放置して完了扱い → 必ず再実行で 0 にする。
 
 ## 関連

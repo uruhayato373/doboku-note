@@ -4,7 +4,7 @@ description: "note カバー関連。V5全量差し替えの手順と罠（新�
 metadata:
   type: reference
 ---
-> **2026-09-29 以降の仕組み**: 一括差し替えツール・CI 供給・`note-update-cover` は廃止。カバーは記事単位の同期の一部（[[project_note_article_sync]]）。判定は CI `note-sync-live.yml`、反映は Mac の launchd `note-sync`。デザインを変えたら `note-cover-tokens.json` の `designVersion` を上げる。下の罠（editor のカバー削除先行・8GB Mac のメモリガード・マガジン同定）は今も有効。
+> **2026-09-29 以降の仕組み**: 一括差し替えツール・CI 供給・`note-update-cover` は廃止。カバーは記事単位の同期の一部（[[project_note_write_automation]]）。判定は CI `note-sync-live.yml`、反映は Mac の launchd `note-sync`。デザインを変えたら `note-cover-tokens.json` の `designVersion` を上げる。下の罠（editor のカバー削除先行・8GB Mac のメモリガード・マガジン同定）は今も有効。
 
 2026-09-17 の note カバー V5 全量差し替え（PR #516・`claude/note-cover-v5-rollout`）で確立した手順と罠。
 
@@ -30,7 +30,7 @@ metadata:
 ## 2026-09-19 完走時の追記
 - 公開反映 856/858・マガジン 65/65 で完了（記録 `data/note/cover-rollout/2026-09-17.json` status: done）。PR #516 は develop 着地・deploy 済み
 - **マガジン内の ¥100 記事**（総監記述式 序章 2 本）は editor に有料エリア設定が無く `note-update-cover` が「更新する」を見つけられず CLI は fail になるが、editor はカバーを「更新する」前に live へ書くので **API の eyecatch 変化＋price/status 不変で完了と判定**する
-- 数時間の runner は Claude Code セッションと運命を共にする → `launchctl submit`（[[reference_background_jobs_die_with_session]]）。ただし submit ジョブは終了後に**自動再起動**するので、完了を確認したら即 `launchctl remove`（2 周目が走り W8 収録が二重実行される寸前だった）
+- 数時間の runner は Claude Code セッションと運命を共にする → `launchctl submit`（[[reference_mac_disk_reclaim]]）。ただし submit ジョブは終了後に**自動再起動**するので、完了を確認したら即 `launchctl remove`（2 周目が走り W8 収録が二重実行される寸前だった）
 - 保留 12（予約 7・下書き 3・noteId 無し 2）は公開後に差し替え＝DN-0256
 
 ---

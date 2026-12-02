@@ -3,7 +3,7 @@
  * report-seo-rewrite-targets.mjs — seoTitle・description を検索語に合わせる候補のページを、GSC の page×query から出す。
  *
  * 平均 4〜20 位で表示があるのにクリックが少ないページは、順位より検索結果のタイトル・説明が検索の問いに答えていないことが多い
- * （CTR の打ち手。.claude/memory/feedback_hub_strengthening_approach.md）。1 ページごとに上位の検索語と、今の seoTitle・description を並べる。
+ * （CTR の打ち手。.claude/memory/project_gsc_pivot_2026_04.md）。1 ページごとに上位の検索語と、今の seoTitle・description を並べる。
  *
  *   node scripts/reports/report-seo-rewrite-targets.mjs --area pe-construction [--min-impressions 40] [--limit 40] [--date 2026-11-08] [--out .tmp/seo-targets]
  *   area: 資格のカテゴリ（/exam/<area>/…）・practice・standards

@@ -1,10 +1,11 @@
 ---
 name: reference_shared_worktree_autostash_hazard
-description: "git worktree 運用の罠一式。共有.gitのautostash巻き込み・main派生の重複作業・フック鮮度の偽陽性・Bashガード・node_modules/生成物欠落・Turbopack symlink拒否(--webpack)・next dev 1dir1プロセス"
+description: "git worktree 運用の罠一式。共有.gitのautostash巻き込み・main派生の重複作業・フック鮮度の偽陽性・Bashガード・node_modules/生成物欠落・Turbopack symlink拒否(--webpack)・next dev 1dir1プロセス／worktree で git 管理外のデータ（書籍の文字起こし・網羅の判定）を使うときは、リンクでなく中身をコピーし、tracked の未コミットは脇へ置いて rebase する"
 metadata:
   type: reference
 ---
-複数worktreeが共有 `.git`（`.git/worktrees/<name>`）を持つ本プロジェクトでの、2026-07-15 に実際にぶつかった2つの非自明ハザード。[[feedback_session_start_git_sync]] [[feedback_multi_session_concurrent_git]] と同系統（§1/§10 の具体例）。
+
+複数worktreeが共有 `.git`（`.git/worktrees/<name>`）を持つ本プロジェクトでの、2026-07-15 に実際にぶつかった2つの非自明ハザード。[[feedback_session_start_git_sync]] [[feedback_session_start_git_sync]] と同系統（§1/§10 の具体例）。
 
 **1. `git stash` / `git checkout <other>` は別セッションの autostash を巻き込む**
 - stash entry は共有 `.git` にグローバル保存される。別セッションの `rebase --autostash` 等が残した `stash@{0}: autostash` が存在する状態で、自分の worktree で（clean tree に対し無害のつもりで）`git stash` → `checkout origin/develop` → `checkout 戻る` → `git stash pop` すると、**その autostash（他人の textbook PNG 群等）が自分の作業ツリーに pop され binary CONFLICT**。
@@ -113,7 +114,7 @@ FATAL ... Symlink [project]/node_modules is invalid, it points out of the filesy
 
 2026-10-08: Codex の `archive_worktree` 後にも、共有先の親リポ `node_modules` が空になり、`npm ci` で復元した。管理ツール経由でも先に共有junctionを外す。PowerShellでは対象が `Junction` で参照先が親リポの `node_modules` と一致することを確認し、`Remove-Item -LiteralPath <link> -Force`（`-Recurse` なし）でリンクだけを削除して、参照先の主要パッケージが残ることを確認してからarchiveする。
 
-関連: [[feedback_multi_session_concurrent_git]]（複数セッション常態下では admin 作業も worktree 隔離が安全）
+関連: [[feedback_session_start_git_sync]]（複数セッション常態下では admin 作業も worktree 隔離が安全）
 
 ---
 
@@ -129,8 +130,19 @@ Next 16 (Turbopack) は **同一プロジェクトディレクトリに対する
 
 admin が 3021 に縛られる理由は OAuth/webhook/CORS ではなく、手順書が 3021 前提であること。
 
-関連: [[feedback_multi_session_concurrent_git]] / [[reference_shared_worktree_autostash_hazard]]
+関連: [[feedback_session_start_git_sync]] / [[reference_shared_worktree_autostash_hazard]]
 
 ## worktree で dev 検証するときの preview 起動（2026-10-02 実測・Mac）
 `preview_start` は**本体の** `.claude/launch.json` しか読まない（worktree 側に足しても "No server named"）。`npm run dev` は predev で `kill-port 3020` を実行し**別セッションの dev を殺す**ので使わない。本体の launch.json に一時エントリ `{"runtimeExecutable":"bash","runtimeArgs":["-c","cd <worktree> && exec npx next dev --webpack -p 3031"],"port":3031}` を足して起動し、検証後に必ず削除する（diff が空に戻ることを確認）。
 - E2E を worktree で回すとき（2026-10-21 実測）: `E2E_DEV=1` は port 3020 固定で `reuseExistingServer`（playwright.config.ts）。3020 が空いていれば一時エントリを `next dev --webpack -p 3020 <worktree>` にして起動し、worktree で `E2E_DEV=1 node node_modules/@playwright/test/cli.js test <spec> --project=desktop-chromium -g <名前>` と回せる（launch.json は起動直後に戻す）。worktree には生成物の `public/quiz/*.json` が無く、`npm test` の e2e-execution（`playwright test --list`）が ENOENT で落ちるので、先に `node scripts/build/build-quiz-data.mjs`
+
+## worktreeの管理外データ（旧 feedback_worktree_ignored_data）
+
+worktree には git 管理外のファイル（`content/sources/books/<dir>/ocr/*.md`・`coverage/*.json`）が無い。持ち込むときの罠（2026-10-10・DN-0591）:
+
+- `ocr/` は README.md だけ git 管理のディレクトリなので、worktree にも空でない `ocr/` がある。`[ -e ocr ] || ln -s …` はリンクを張らず、続く `cp -R <src>/ocr <dst>/ocr` は `ocr/ocr/` に入れ子でコピーした。中身を入れるときは `cp -R <src>/ocr/. <dst>/ocr/`
+- `audit-reference-book-coverage` はシンボリックリンクを辿らないので、リンクでは「文字起こしが無い」になる。コピーする
+- `--rejudge` などで tracked の要約（`.claude/state/book-coverage.json`）が未コミットのまま変わると、`git rebase` が止まる。stash は共有なので使わず、そのファイルを一時置き場へ cp → `git checkout --` → rebase → 戻す
+
+**Why:** 本体のツリーを汚さずに判定・展開を回すため（[[feedback_session_start_git_sync]]）。
+**How to apply:** worktree で書籍の網羅を回す前に、対象の書籍だけ `ocr/.`・`coverage/.` をコピーし、終わったら worktree ごと消す。

@@ -71,7 +71,7 @@ NotebookLM で得た「白書数字 → 5管理間トレードオフ → 解決�
 公開できるのは doboku-note だけ。E-E-A-T の "E"（Experience）の真打ち。
 
 **How to apply**: テーマ記事の本文を充実させる時は、AI 代筆ではなく受験者本人の
-思考プロセスを反映する。MDX 編集前に [[feedback_no_pe_construction_application]] [[feedback_hub_strengthening_approach]]
+思考プロセスを反映する。MDX 編集前に [[feedback_no_pe_construction_application]] [[project_gsc_pivot_2026_04]]
 も併せて参照。
 
 ## 関連プロジェクト

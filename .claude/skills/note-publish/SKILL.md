@@ -26,7 +26,7 @@ CI からの公開・更新（`ops-write.yml`）は廃止した。note への書
 1. **account=dobokunote を assert**（不一致は即中断・1記事も触らない。誤公開事故の再発防止）
 2. **既定は draft**（下書き保存のみ）。実公開は `--commit` 必須
 3. `--commit` でも **有料境界が「試験問題/予想問題」H2 の直前にあるか検証**してからのみ投稿（`boundaryBeforeExam=false` は公開中断）
-4. 即時公開後は note 公開ページを実取得し **無料プレビュー/カード/価格** を実体検証。予約投稿では公開前の public API が 404 になるため、公開設定画面の表示日時が指定日時と一致した場合だけ確定する（[[feedback_publish_x_false_success]] 偽成功ガード）
+4. 即時公開後は note 公開ページを実取得し **無料プレビュー/カード/価格** を実体検証。予約投稿では公開前の public API が 404 になるため、公開設定画面の表示日時が指定日時と一致した場合だけ確定する（[[feedback_x_suspension_guardrail]] 偽成功ガード）
 
 ## 使い方
 

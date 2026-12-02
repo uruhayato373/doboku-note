@@ -8,76 +8,55 @@
 ## Feedback
 - [生成CTAの画像採用](feedback_generated_cta_asset_fidelity.md) — 完成画像をR2配信・比率維持
 - [管理画面UI](feedback_admin_ui_for_humans.md) — 人が見る画面、必要値のみ
-- [アフィリ転職のみ](feedback_affiliate_career_only.md) — 講座廃止・同一matピクセル監査
 - [自動化の置き場](feedback_cloud_routines_minimized.md) — ルーティン0・CIはIssue通知
-- [PRはAuto-fix常時オン](feedback_pr_autofix_always_on.md) — 作ったら聞かずに set_monitor・auto-merge はしない
 - [マガジン再収録](feedback_magazine_atomic_recollection.md) — 1答案1記事・切り口を消さない
 - [記事構成規約](feedback_content_structure.md) — 図・太字・3000字・価格直書き禁止
-- [デプロイ規律](feedback_deploy_discipline.md) — 性質別ブランチ・PRはエージェントで見張り緑ならsquash（既定）・3点commit・PRの向き先・squash判定・準備ブランチはdraft PR
-- [直pushもCIゲート](feedback_direct_push_ci_gate.md) — スキル・config・追跡解除は audit:ci 後・merge 前に FAILURE 0 件を読む
-- [総監論文執筆規約](feedback_essay_char_limit.md) — 600字・散文・一般レベル
-- [総監ペルソナ採否](feedback_essay_persona_authentic_seat.md) — 経験座限定・ADRが真実源
+- [デプロイ規律](feedback_deploy_discipline.md) — 性質別ブランチ・PR は Auto-fix を聞かずに有効化・直pushも audit:ci
+- [総監論文の規約](feedback_essay_char_limit.md) — 600字・散文・ペルソナは経験座限定
 - [キーワードサイクル](feedback_exam_keyword_cycle_completeness.md) — 全RelatedKeywords処理
 - [過去問PDF突合](feedback_exam_pdf_cross_reference.md) — 全問を原典と視覚照合
-- [noteカタログ再生成](feedback_note_catalog_regen.md) — note原稿を変えたらbuild-note-catalog
+- [note原稿を変えたら](feedback_note_catalog_regen.md) — build-note-catalog・quotepath=false 必須
 - [校正学習は自動で入れる](feedback_proofread_learnings_auto_apply.md) — 2回以上は承認待ちにせず即反映
 - [MDX整形の委任](feedback_subagent_mdx_acceptance.md) — textlint・lint・facts照合を受入れ条件に
 - [発表当日の再確認](feedback_recheck_official_on_result_day.md) — 発送日は発表ページで変わる
 - [言い切りと制度の事実](feedback_note_overclaim_and_exam_facts.md) — 採点を断定しない・制度は公表ページで照合・指摘時は6手順
 - [事実の一次照合](feedback_factcheck_guide_facts.md) — 制度・白書・URL・科目外・条文は条の範囲だけ
-- [ゲート偽PASS](feedback_gate_zero_coverage_false_pass.md) — 検査0件の緑・否定の単発判定
-- [hub強化とSEO判断](feedback_hub_strengthening_approach.md) — クエリ整合・即noindex禁止
-- [IGパック記録](feedback_ig_pack_posted_json.md) — posted.json・配色は現物確認
-- [Kindle重複防止](feedback_kindle_dup_prevention.md) — 差替えでASIN維持
+- [ゲート偽PASSと仕組み化](feedback_gate_zero_coverage_false_pass.md) — 検査0件の緑・手動ゲートは素通り
+- [IGパック記録と照合](feedback_ig_pack_posted_json.md) — posted.json・verify-ig-status・--now偽陰性
 - [シェルの失敗で停止](feedback_shell_fail_fast.md) — assert失敗後のGit操作禁止・巨大JSONはparseで確認・zshは変数を空白で分けない
 - [CLI を import しない](feedback_cli_import_executes.md) — 読み込み確認で実行が始まる・ログイン済みブラウザが開く
 - [スクリプト編集安全](feedback_mdx_script_frontmatter_safety.md) — frontmatter分離・Python CR・引用符なしheredoc禁止
-- [計測はCI供給](feedback_metrics_cicd_supplied.md) — PSIはfield・GAはSSR
+- [計測はCI供給](feedback_metrics_cicd_supplied.md) — PSIはfield・GAはSSR・仕組みの前に既存データと規模
 - [競合の空きの確かめ方](feedback_competitor_ledger_before_claims.md) — 立ち位置の台帳・市場の検索・報告も裏取り
-- [計測の仕組みの前に](feedback_measure_before_building_tracking.md) — 既存データと規模を先に見る
-- [並行セッションgit](feedback_multi_session_concurrent_git.md) — pathspec commit・復元禁止・取り込めなければ一時worktreeでcherry-pick
 - [承認済み画像は上書きしない](feedback_approved_asset_no_overwrite.md) — 案は別名・承認台帳は運営者の指示で
-- [worktreeの管理外データ](feedback_worktree_ignored_data.md) — 中身をコピー・tracked未コミットは脇へ
-- [成否は実体で確認](feedback_commit_result_check.md) — commit後HEAD・grepで隠さない・args実物
 - [他人の未コミット作業](feedback_commit_others_wip_run_ci_gate.md) — 拾う前にaudit:ci・state取りこぼし・破棄せずブランチに積む
 - [新ツール配線](feedback_new_tool_doc_wiring.md) — doc-sync・handoff抽出
 - [添削は専門家が読む](feedback_tensaku_expert_reader.md) — 専門外は推測表現・例は空欄と注記・外部誘導なし
 - [確認省略と例外](feedback_no_confirmation.md) — 課金・公開取消不可は確認・状況の問いでマージしない・DMは最終文面を見せて「送って」を待つ
 - [総監スコープ規律](feedback_no_pe_construction_application.md) — 教材外H2禁止・新規作らない
 - [書籍逐語禁止](feedback_no_verbatim_book_reflection.md) — 出典のみ・オリジナル散文
-- [note3点セット](feedback_note_article_three_set_dod.md) — 公開前実検証・偽成功照合
+- [note公開の完了条件](feedback_note_article_three_set_dod.md) — 3点セット・偽成功照合・PDF は公開後に添付
 - [note書式規約](feedback_note_cta_no_price_linkcard.md) — 価格なしカード・短段落
-- [PDF は公開後に添付](feedback_note_pdf_attach_after_publish.md) — --use-draft は PDF カードを消す・添付数を見て完了
-- [note日本語パス素通り](feedback_note_lint_quotepath_bypass.md) — quotepath=false必須
 - [noteマガジン運営](feedback_note_magazine_cover_display.md) — カバー表示・snapshot・配線
 - [Opus/Sonnet分業](feedback_opus_sonnet_split.md) — 親Opus・子Sonnet・Fable条件
 - [Gemini の採点は不採用](feedback_gemini_text_public_only.md) — 見逃し多く振り分けに使わない・画像生成不可
 - [PDFオンデマンド](feedback_pdf_on_demand_only.md) — 必要時のみ・Mac完走
 - [総監過去問折衷案](feedback_pe_pastexam_answer_compromise.md) — 解説圧縮・問題図に答え禁止
 - [ライブ一括操作の罠](feedback_platform_only_artifacts_destroyed_by_bulk_ops.md) — SoT外の添付破壊
-- [再発防止の仕組み化](feedback_prevention_over_patching.md) — 手動ゲートは素通り
-- [X予約偽成功](feedback_publish_x_false_success.md) — キュー実体検証
-- [X返信の表示遅れ](reference_x_reply_send_lag.md) — 押し直さず入力欄で判定
 - [レビュー申し送り台帳](feedback_review_tasks_to_backlog.md) — DN起票・backlog罠
 - [カードの閉じ方](feedback_backlog_close_via_todo_complete.md) — 手で消さずclaim→complete
 - [検証タグは develop の script](feedback_backlog_verify_tag_unmerged_script.md) — 未マージの script を書くと CI 赤
 - [週次の遅れ取り戻し](feedback_weekly_review_late_catchup.md) — 旧週削除のリンク・対応済み照合・publish型停止
-- [着手前git同期](feedback_session_start_git_sync.md) — fetch・PR squash巻込み
+- [着手前git同期・並行セッション](feedback_session_start_git_sync.md) — fetch・PR squash巻込み・pathspec commit・復元禁止
 - [/docs/URLフラットslug](feedback_sns_docs_url_flat_slug.md) — 接頭辞必須・pre-commit検証
 - [SSOT手書き禁止](feedback_ssot_no_hand_copies_self_verify.md) — 原文照合・仕様は実測
-- [SVG/画像生成の罠](feedback_svg_arrow_marker.md) — 矢印向き・再目視・auto-fit
 - [Codex画像の前検査](feedback_codex_cover_pregen_gate.md) — 文字を台帳と照合してから頼む・5:8外は即捨て
-- [YouTube表紙は先生POP](feedback_youtube_cover_teacher_pop.md) — 図解だけの表紙禁止・台帳一致と意匠を分けて報告
-- [動画は音声前に画面確認](feedback_video_visual_check_before_audio.md) — 全場面シートで表紙・本文、10秒シートで遷移
-- [報告前の実体確認](feedback_verify_your_excuses.md) — 理由検証・生成元・副産物・棚卸しは照合と障害履歴・ロックはpidで・macOS専用はCI安全に・8GBで重い検査は1本
+- [YouTube表紙と画面確認](feedback_youtube_cover_teacher_pop.md) — 先生POP・音声前に全場面シートで確認
+- [報告前の実体確認](feedback_verify_your_excuses.md) — 理由検証・commit後HEAD・grepで隠さない・ロックはpid
 - [Workflow運用の罠](feedback_workflow_orchestration_gotchas.md) — 並行2本・git禁止明記・一時パス共有
-- [SNS保留の確認](feedback_sns_hold_check_before_proposing.md) — SNSカード提案前に保留指示を確認
-- [決定済みの確認](feedback_existing_decision_before_strategy_answer.md) — 方針の問いは先に台帳と判断記録を引く
-- [Xタグ個数](feedback_x_hashtag_count.md) — #技術士 #総監+種別
-- [X返信の言い方](feedback_x_reply_peer_tone.md) — 横に並ぶ・評価語と指図を書かない
-- [X返信は趣味垢でも送る](feedback_x_reply_hobby_account_not_skip.md) — 見るのは本人の受験の投稿か
-- [X凍結ガードレール](feedback_x_suspension_guardrail.md) — 重複・連投・同時刻回避
-- [X返信の同時送信](feedback_x_reply_parallel_session_send.md) — 送る前に返信タブの時刻・.tmp の一覧は読み直す
+- [決定済み・保留の確認](feedback_existing_decision_before_strategy_answer.md) — 方針の問いは台帳と判断記録・SNSは保留指示
+- [X返信の作法](feedback_x_reply_peer_tone.md) — 横に並ぶ言い方・趣味垢も送る・同時送信と表示遅れの罠
+- [X投稿の安全](feedback_x_suspension_guardrail.md) — 凍結回避・タグ個数・予約の偽成功はキュー実体で検証
 - [内部ブラウザの確認窓](reference_inapp_browser_confirm_dialog.md) — confirm は出ず自動キャンセル・対象を限って差し替え
 - [ログインは auth:login だけ](feedback_login_only_via_auth_login.md) — 他のブラウザは収集に効かない・失敗印・KDP は端末を記憶
 - [knip裏取りとworktree npm](feedback_knip_grep_scope_and_worktree_npm.md) — repo全体grep・symlink実体化
@@ -88,71 +67,60 @@
 - [3層・合格者戦略](project_v3_strategy.md) — 運営者は総監合格済・言及ルール
 - [資格展開SSOT](project_qualification_expansion_ssot.md) — 展開判断・行政書士取得決定
 - [NSM・領域・週次](project_nsm.md) — 月受取額NSM・8領域・週次
-- [モデル前提](project_model_assumptions.md) — Opus5.5前提・棚卸し済
-- [サブスクのみ](project_subscription_only.md) — API不使用・判断軸は枠と速度
+- [モデル前提](project_model_assumptions.md) — Opus5.5前提・サブスクのみ（API不使用）
 - [分類SSOT](project_content_taxonomy.md) — 領域×資格×型×タグ
-- [GSC/SEO方針](project_gsc_pivot_2026_04.md) — CTA最適化・AdSense再開2026-11・ピラー
+- [GSC/SEO方針](project_gsc_pivot_2026_04.md) — CTA最適化・ピラー・クエリ整合・即noindex禁止
 - [集客・誘導への重点移行](project_access_funnel_phase_2026_11.md) — 技術士はnote側・土木は持ち越し・棚の不足はDN台帳
 - [収益診断](project_revenue_diagnosis_2026_06.md) — 受取額・note流入元実測
 - [note収益戦略](project_note_revenue_strategy_2026.md) — 価格ラダー・競合・精読スコープ
 - [売れ筋パック](project_pack_lineup_2026_09.md) — 3軸19SKU・EXP-011
-- [アフィリ運用](project_affiliate_mat_ssot.md) — mat SSOT・3ASP・A8
+- [アフィリ運用](project_affiliate_mat_ssot.md) — mat SSOT・3ASP・転職のみ・ピクセル監査
 - [ビルドジョブ](project_buildjob_impressions_campaign.md) — 8/31期限・競合genba
 - [アセット置き場](project_asset_audience_routing.md) — site/ci/human・軽量化
 - [共通仕様書](project_standards_chapters.md) — 344章・ページ画像・E2E
-- [CI暗号化state](project_ci_encrypted_state_login_collectors.md) — CI可否・Obsidian記録
-- [図版SVG規約](project_svg_figure_governance.md) — 5層・4:5キャンバス
+- [図版SVG規約](project_svg_figure_governance.md) — 5層・4:5・矢印向き・再目視
 - [OGP・カバー](project_ogp_design_ssot.md) — OGP SSOT・G2色
 - [動画パック](project_video_content_pipeline.md) — YouTube基盤DN-0110
 - [SNS v7・IG](project_sns_v7_pivot.md) — BS投稿のみ・論点パック
 - [チャネル年間計画](project_channel_annual_plan.md) — 枠と型の台帳を一本化・保留の解除は別判断
-- [X返信の運用](project_x_reply_trial.md) — 人が承認・毎朝の承認リスト・11/17スパム判定で5件→11/23に10件・間隔は毎回変える・送る前にアカウント確認
-- [X運用](project_x_account_reboot_2026_06.md) — 凍結対策・偽成功確認
-- [Xの状態は台帳](project_x_state_in_registry.md) — status.jsonは無い・承認は月次計画ごと・ログイン処理と承認/停止はエージェント不可
+- [X運用](project_x_account_reboot_2026_06.md) — 凍結対策・返信は人が承認（1日5件）・状態は台帳
 - [iOSアプリ](project_ios_app_spec_v1_1.md) — 技術士・土木の2本・全年度¥1,480
-- [note書込自動化](project_note_write_automation.md) — Playwright・CTAインフラ
-- [note記事同期](project_note_article_sync.md) — 記事単位同期・ライブ照合
-- [1級一次キー誤り](project_civil1_primary_answer_key_errors.md) — 転記バグ・H29原典
-- [1級図の答え漏れ](project_civil1_figure_answer_leak.md) — 再抽出パイプライン
+- [note書込自動化・同期](project_note_write_automation.md) — Playwright・CTAインフラ・記事単位同期とライブ照合
+- [1級一次の誤り](project_civil1_primary_answer_key_errors.md) — 正答キー転記バグ・図の答え漏れ再抽出
 - [土木guide展開](project_civil1_textbook_to_guide_expansion.md) — 非公開textbook根拠
 - [書籍→ガイド](project_book_to_guide_expansion.md) — 逐語断ち手順・OCR27冊・brief見出しの罠・workflow一括展開
 - [土木経験記述note](project_civil1_flagship_pack.md) — 旗艦100工事・字数ゲート
 - [二次学科記述](project_civil_niji_gakka_line.md) — 5SKU公開・エディタ罠
-- [ココナラ](project_coconala_full_channel.md) — 20出品・はしご・不在休止
+- [ココナラ](project_coconala_full_channel.md) — 20出品・はしご・不在休止・500円刻みと偽成功
 - [Kindle出版](project_kindle_publishing_launch.md) — 42冊・提出ペース
 - [Kindleの再編](project_kindle_price_cap_split.md) — 併売・全巻セレクト・¥1,650以下で年度分冊・合本廃止
 - [コンクリ主任技士](project_concrete_chief_engineer.md) — 過去問257問・令和形式小論文
 - [コンクリ診断士](project_concrete_diagnostician.md) — 18記事・権利確認済
-- [総監マガジン構成](project_kettei2026_r8_evergreen.md) — 14ペルソナ7記事標準
-- [R8総監サイクル](project_r8_yosou_full_matrix_2026_07.md) — 84セル・的中の帰属
+- [総監マガジン・R8サイクル](project_kettei2026_r8_evergreen.md) — 14ペルソナ7記事・84セル・的中の帰属
 - [白書テーマ記事](project_mlit_theme_articles.md) — 合格体験・AI代筆禁止
 - [建設部門(二次)](project_pe_construction_secondary.md) — BK全12公開・入口記事
 - [RCCM展開](project_rccm_launch_2026_09.md) — note5商品・サイト稼働
 
 ## Reference
-- [note実機反映](reference_note_update_body_gotchas.md) — blockquote脱落・境界・カード不可・会員記事の偽完了
-- [note live修復](reference_note_live_audit_gotchas_2026_09.md) — 偽陽性・CDN待ち・一括反映
+- [note実機反映・live修復](reference_note_update_body_gotchas.md) — blockquote脱落・境界・偽陽性・CDN待ち・一括反映
 - [note公開手順](reference_note_publish_price_field.md) — price必須・会員限定・PDF・バンドル
 - [note照合系](reference_note_status_reconciler.md) — ステータス/再公開ドリフト/タグ
 - [noteカバー](reference_note_cover_v5_rollout.md) — V5差替・live反映の罠
 - [売れる型SSOT](reference_note_selling_structures.md) — 9型＋6部品・誠実ガード
 - [サイトCTA配線](reference_site_magazine_cta_firing.md) — 発火条件・career CTA確認
-- [worktree罠](reference_shared_worktree_autostash_hazard.md) — autostash・hook・Turbopack
+- [worktree罠](reference_shared_worktree_autostash_hazard.md) — autostash・hook・Turbopack・管理外データはコピー
 - [git重操作罠](reference_partial_clone_repack_hazard.md) — partial clone・gc・日付真実源・push前の;連結・誤shallow・not our ref
 - [hookのgit変数](reference_hook_env_leaks_into_tests.md) — pre-commit内のテストがcommit用indexを壊す
 - [Win Bash罠](reference_git_show_ref_path_false_pass.md) — git show偽PASS・gh jq
-- [容量・速度](reference_mac_disk_reclaim.md) — check-disk-hygiene・EDRビルド
-- [長時間ジョブ](reference_background_jobs_die_with_session.md) — launchctl submit・スリープ遅延・すぐ失敗すると再起動し続ける
-- [CI/workflow罠](reference_ci_quality_gate_fixes.md) — quality:audit赤・actionlint・npm ci
-- [CI暗号state](reference_ci_encrypted_state_gotchas.md) — rclone・symlink・redact
+- [容量・速度・長時間ジョブ](reference_mac_disk_reclaim.md) — check-disk-hygiene・launchctl submit
+- [CI/workflow罠](reference_ci_quality_gate_fixes.md) — quality:audit赤・actionlint・npm ci・暗号state・CI可否
 - [品質検査基盤](reference_quality_audit_system.md) — audit・census・旧URL参照
 - [図・OGP資産](reference_figure_provenance_system.md) — audit-figures・孤児OGP・巻込み
 - [過去問結線](reference_new_pastexam_backlink_wiring.md) — exam-keyword-map・YEAR_ORDER
 - [ブラウザ測定罠](reference_browser_transition_measure_artifact.md) — transition・Tailwind transform
 - [GSC診断](reference_gsc_diagnosis_toolkit.md) — 診断スクリプト・UI罠
-- [KDP罠](reference_kdp_price_change_gotchas.md) — 価格改定・svg-JPEG・自動化
-- [Drive vault](reference_book_sources_drive_vault.md) — 移設構造・マウントの罠
-- [Drive台帳のずれ](reference_drive_vault_ledger_drift.md) — 本体停止ETIMEDOUT・同時書込で消える・CIはWARNに沈む
+- [KDP罠](reference_kdp_price_change_gotchas.md) — 価格改定・svg-JPEG・差替えでASIN維持
+- [Drive vault](reference_book_sources_drive_vault.md) — 移設構造・マウントの罠・台帳のずれ
 - [スキャンOCR](reference_scanned_pdf_pipeline.md) — 市販書籍は機械OCRのみ・旧視覚OCR罠
 - [保存版の過去問](reference_wayback_past_exam_gotchas.md) — CDX・brotli・数字字形・正答HTML
 - [土木PDF所在](reference_civil_pdfs.md) — docs/textbook配下
@@ -160,8 +128,6 @@
 - [競合調査](reference_competitors_civil.md) — 土木・総監・pejp・YT解析
 - [アフィリ/Gmail](reference_affiliate_status_mail_vs_playwright.md) — 二経路確認・Gmail MCP
 - [AdSenseとGA4のアカウント](reference_adsense_ga4_accounts.md) — 別アカウント・11/23リンク・以前は欠測
-- [ココナラ価格](reference_coconala_price_edit_gotchas.md) — 500円刻み・偽成功
-- [IG照合](reference_ig_publish_reconcile.md) — verify-ig-status・--now偽陰性
 - [YouTube予約](reference_youtube_schedule.md) — publishAt・quota・60秒
 - [aidesigner](reference_aidesigner_mcp.md) — クレジット制約・inspire
 - [Codexへの委任](reference_codex_exec_delegation.md) — stdin閉じる・.git書込不可・listen不可・commitは親

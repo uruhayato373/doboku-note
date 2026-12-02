@@ -14,4 +14,4 @@ metadata:
 - 「ログインしたのに切れる」と言われたら、先に `npm run auth:status -- --all` と auth root の `metadata/*.autologin-failed` を見る。置き場のずれ（worktree・launchd）は原因ではない（どこから実行しても同じ場所）。
 - キーチェーンの資格情報での入り直し（`npm run auth:refresh`）はエージェントの実行では走らない設計。運営者の端末か土曜の収集で回す。
 
-関連: [[project_ci_encrypted_state_login_collectors]]・[[feedback_verify_your_excuses]]
+関連: [[reference_ci_quality_gate_fixes]]・[[feedback_verify_your_excuses]]

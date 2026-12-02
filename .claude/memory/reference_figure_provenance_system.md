@@ -23,7 +23,7 @@ metadata:
 **重要な判断（この土台で確定した方針）**:
 - ボケ図＝ラプラシアン分散で機械検出可（digital 800+/スキャン 18-118）。**rescan33は全てconcrete-chief**（PDF無し・書籍スキャン低品質）。civil/pe はゼロ（鮮明）。
 - **過去問のデータグラフはSVG化禁止**＝図の幾何が答えそのもの・ボケ元から誤答を誘発。→再スキャンが正。SVGは構造が本文確定できる模式図のみ。
-- 写り込み(recrop)は既存から再クロップで直る。答え漏らしの公開×掲載は既に0化済み [[project_civil1_figure_answer_leak]]。
+- 写り込み(recrop)は既存から再クロップで直る。答え漏らしの公開×掲載は既に0化済み [[project_civil1_primary_answer_key_errors]]。
 
 **出典の正本（2026-10-07〜）**: 図ごとの出典（`vault:` 相対の PDF・ページ・dpi）は `config/figure-sources.json` の `provenance` だけが持つ（判定台帳と manual_needs から 186 件を移した。判定台帳は合否・理由・判定したときの画素数（px）だけ）。`figure-review-queue -- record` が書く。切り出し枠・回転はまだ残らないので同じ画像は作り直せない（DN-0555）。原典の候補は記事の `sources:` → `config/reference-sources.json`（書籍の PDF・向き・OCR、白書の `vaultCopies`）から `scripts/lib/figure-source-wiring.mjs` が引く。
 
@@ -49,7 +49,7 @@ metadata:
 
 `scripts/build/generate-note-covers.mjs`（`note-cover` 系）と `npm run ogp -- --all` は**全 dir を走査して再生成**する。自分の対象だけでなく、**他記事/他マガジンのカバー(cover.png/svg)・OGP を tracked変更(` M`) や untracked(`??`) として作業ツリーに残す**（カバーはバイト差で M になることがある）。
 
-**Why:** 並行セッション常態下で、これらを `git add -A` すると他テリトリの成果物を巻き込んで壊す（[[feedback_multi_session_concurrent_git]] と同型）。実際 note キーワード記事6本制作時、generate-note-covers が 1級2級土木 経験記述・総監 模範論文の cover を13件 ` M` 化した。
+**Why:** 並行セッション常態下で、これらを `git add -A` すると他テリトリの成果物を巻き込んで壊す（[[feedback_session_start_git_sync]] と同型）。実際 note キーワード記事6本制作時、generate-note-covers が 1級2級土木 経験記述・総監 模範論文の cover を13件 ` M` 化した。
 
 **How to apply:**
 - **`generate-note-covers.mjs` は位置引数でターゲット指定できる**＝全dir再生成を回避できる（2026-07-19 確認）。`node scripts/build/generate-note-covers.mjs "<記事dir名の部分文字列>"`（例 `"R8解答速報"`）で1記事だけ生成。完全一致 or 部分一致で解決。**引数無しで走らせない**（585ドラフト全再生成→巻き込み）。出力は記事dir直下でなく `img/cover.png` + `img/cover.svg`。

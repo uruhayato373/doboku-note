@@ -339,7 +339,7 @@ note でマガジンを作成する際は、**マガジン名・説明・価格�
 | 受注者系（公開品質化 完了） | 都市計画コンサル | ✅ **公開品質化完了（2026-06-11）**。R08二記事化（気候変動適応/資源循環）・全ゲートGREEN（600字超0/答案箇条書き0/blockquote0/文体0/note-lint OK/U+FFFD0/見出し0/meta-lint0）・7記事アセット完備（cover/hashtags/PDF＋PDF訴求）。受注者視点厳守（設問2＝自社の調査設計高度化/提案、設問3＝国家施策はOK）。残=note実投稿→URL反映→published:true（user/Mac側） |
 | 受注者系（公開品質化 完了・repo） | ゼネコン / 河川コンサル / 道路橋梁コンサル | ✅ **repo 公開品質化完了（2026-06-15 検証）**: 全ゲートGREEN（charcount --strict 通過＝600字超0／答案箇条書き0／blockquote0／文体0）。ゼネコン・河川コンサルは per-persona R08 を**決定2026で撤回**しR8予想問題集フラッグシップへ集約＝過去問evergreen 5記事で確定。道路橋梁コンサルは R08二記事化済（7記事）。受注者視点厳守。残=note実投稿（ゼネコン/河川コンサル=既存マガジン再投稿で de-blockquote/掲載文反映・道路橋梁コンサル=新規投稿）→URL反映→published:true（user/Mac側）。実行記録＝`docs/handoffs/2026-06-10-pe-essay-contractor-personas-cloud.md` |
 
-進捗メモリ: `project_essay_persona_water_municipality`（上水道）、`feedback_essay_magazine_meta_yaml_retired`（掲載文/価格規約）、`feedback_essay_persona_authentic_seat`（採否）。
+進捗メモリ: `project_essay_persona_water_municipality`（上水道）、`feedback_essay_magazine_meta_yaml_retired`（掲載文/価格規約）、`feedback_essay_char_limit`（採否）。
 
 ## 参照
 
