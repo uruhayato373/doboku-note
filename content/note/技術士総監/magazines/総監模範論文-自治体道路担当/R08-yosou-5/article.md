@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 道路担当版�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-自治体道路担当
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 道路担当"
@@ -32,7 +33,7 @@ cover:
 
 - R8 予想テーマ（**生成 AI × 情報ガバナンス**）の予想問題文と出題予想根拠
 - 当テーマ × 自治体 道路担当ペルソナ × 3,000 字級フル模範論文
-- 採点者視点でのチェックポイント（R8 予想特有の論点）
+- 読み手の視点での自己点検（R8 予想特有の論点）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -174,7 +175,9 @@ AI の活用促進とリスク管理を両立させるため、近い将来に�
 
 体制再設計の観点では既存資格の更新研修への AI 単元組込で人材育成を制度化し、現職技術者の再教育と若手の段階的育成で人材供給の空白を埋める。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 AI 社会 × 情報ガバナンステーマでは、以下の 3 点が評価軸になると想定します。
 
@@ -186,8 +189,8 @@ AI 社会 × 情報ガバナンステーマでは、以下の 3 点が評価軸�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-5) — 橋梁長寿命化・バイパス整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-5) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-5&utm_term=nc068e28f54c9) — 橋梁長寿命化・バイパス整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-5&utm_term=nc068e28f54c9) — 各トレードオフの解決フレーム集
 
 ---
 

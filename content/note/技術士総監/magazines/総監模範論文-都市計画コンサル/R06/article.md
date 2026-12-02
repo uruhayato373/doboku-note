@@ -8,7 +8,8 @@ noteId: nde3bc5606fad
 title: "令和6年度 総監記述式 模範論文｜都市計画コンサル版（カーボンニュートラル）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-都市計画コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜都市計画コンサル"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 市街地整備計画・再開発基本計画業務**（整備型） — 市街地再開発・拠点整備プロジェクト経験が中心の人向け
 - GIS 分析・カーボン収支シミュレーション・再エネ誘導ゾーニングの論点の組み合わせ方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン（都市計画コンサル業務特化）
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -66,7 +67,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r06&utm_term=nde3bc5606fad) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -224,9 +225,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、既存ストックの省エネ改修率が低迷していることである（**経済性管理 × 社会環境管理** の対立）。賃貸住宅では家主と入居者のコスト・便益の非対称性（スプリット・インセンティブ問題）で改修が先送りされやすく、地方・低所得層ほど CN の恩恵から取り残される社会的公正の問題でもある。克服策として、経済性管理の観点では、省エネ改修した賃貸住宅の家主の固定資産税を減額し入居者に光熱費削減分を返還する仕組みでこれを解消する。社会環境管理の観点では、改修促進の優先ゾーンを指定し補助率を上乗せする集中投資を行い、空き家・老朽住宅の解体・集約も同時推進する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) 現状取組を「GIS カーボン収支評価や LCA が未実装で効果の定量化ができていない」と限界づけることで、(2) の施策（GIS モデル導入・エネルギー面的利用統合・副産物 LCA 組込み）の必然性が立ちます。都市計画コンサルの場合、「見える化の欠如」が現状課題の核心です
 - (2) のトレードオフは「人的資源管理 × 経済性管理」（専門人材不足 vs. 業務委託費超過）と「社会環境管理 × 経済性管理」（合意形成コスト vs. 事業性）が都市計画コンサルペルソナの王道ペアです。道路担当の「経済性 × 社会環境」と形は似ていますが、「発注者の仕様書義務化」ではなく「受注者が成果物に組み込む」という受注者視点での論じ方に変える必要があります
@@ -237,8 +240,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r06&utm_term=nde3bc5606fad) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-consul-r06&utm_term=nde3bc5606fad) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

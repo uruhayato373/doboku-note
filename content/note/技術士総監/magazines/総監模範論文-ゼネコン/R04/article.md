@@ -8,7 +8,8 @@ noteId: n73f47e6e564e
 title: "令和4年度 総監記述式 模範論文｜ゼネコン版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-ゼネコン
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"
@@ -35,7 +36,7 @@ cover:
 - ICT 施工から自動運転建機・支店オペレーションセンターへの業態変革
 - 13 週工程（現状診断 3 週・実現目標 3 週・取組内容 4 週・関係機関 2 週・取りまとめ 1 週）と「関係機関打合せを最重要に置く」根拠
 - 5 管理間トレードオフを「**安全×経済性×情報**（DX 取組）」「**安全×情報×経済性**（最大障害）」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -68,7 +69,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04&utm_term=n73f47e6e564e) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -106,7 +107,7 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 - **立場**: 工事部長（複数現場の総括、安全衛生管理、原価管理、技術調整）。本論文では DX 推進タスクフォースのリーダーを兼務
 - **前提条件**: i-Construction による ICT 施工は標準化済み、BIM/CIM は大型案件で部分導入、自動化建機・遠隔施工は試行段階、来年度から 5 か年の DX 推進計画を策定するタスクフォースが立ち上がる
 
-ゼネコンペルソナの他の管理対象パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04) を参照してください。
+ゼネコンペルソナの他の管理対象パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04&utm_term=n73f47e6e564e) を参照してください。
 
 ## A 案 設問（１）事業や組織の内容とデジタル技術の利用の変遷
 
@@ -274,21 +275,23 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: 安全管理の観点では、センサーの冗長配置・閾値管理・熟練技術者による現地確認の併用を支店標準とする。情報管理の観点では、AI 診断根拠の記録・監査、欠測検知アラート、データガバナンスの ISO 準拠運用を整備する。経済性管理の観点では、段階導入で投資リスクを限定し、各段階の検知精度・無事故実績を発注者・本社に開示して信頼を積み上げる。三者は KPI（検知精度・データ欠測率・LCC 削減率）で追跡し、四半期ごとに調整する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R4 ゼネコン版は「i-Construction の延長 → 自動運転による業態変革 → 安全リスクとの両立」の三段で書く。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R4 ゼネコン版は「i-Construction の延長 → 自動運転による業態変革 → 安全リスクとの両立」の三段で書く。自己点検で確かめたい 4 点：
 
 - (1) では過去のデジタル技術利用と現在の状況を変遷として描き、「副作用」（属人化・データ孤立）を明示する。これが (2)(3) の伏線になる
-- (2) では「ICT 施工 → 自動運転建機」のように業態変革を伴う取組を選ぶ。単なるツール導入は DX ではないため減点対象
+- (2) では「ICT 施工 → 自動運転建機」のように業態変革を伴う取組を選ぶ。単なるツール導入は DX ではないため趣旨が伝わりにくい
 - (3) のタスクフォース工程は時期・期間・内容を工程ごとに列挙し、最重要工程を選んで根拠を述べる。「関係機関打合せ」を最重要に置くとゼネコンの実態が立つ
-- 最大障害は「自動化と人作業の混在による安全リスク」のように複数管理にまたがる構造的リスクを選ぶ。技術論だけの障害は採点者から見て浅い
+- 最大障害は「自動化と人作業の混在による安全リスク」のように複数管理にまたがる構造的リスクを選ぶ。技術論だけの障害は読み手から見て浅い
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04) — 必須科目の問題文全文と他ペルソナの模範論文例
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04) — 段階的実施・KPI 連動などのフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04&utm_term=n73f47e6e564e) — 必須科目の問題文全文と他ペルソナの模範論文例
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r04&utm_term=n73f47e6e564e) — 段階的実施・KPI 連動などのフレーム集
 
 ---
 

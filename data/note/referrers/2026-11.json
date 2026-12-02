@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-11",
+  "fetchedAt": "2026-12-01T12:47:26.718Z",
+  "source": "note ダッシュボード「アクセス状況」（Playwright read-only・自己閲覧を含む）。流入元は閲覧の経路であり購入経路ではない",
+  "period": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "monthly": [
+    {
+      "month": "2025-12",
+      "sources": {
+        "no referrer": 0,
+        "note.com": 0,
+        "Google": 0,
+        "www.bing.com": 0,
+        "search.yahoo.co.jp": 0,
+        "doboku-note.com": 0,
+        "X": 0,
+        "notification": 0,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 0
+      },
+      "total": 0
+    },
+    {
+      "month": "2026-01",
+      "sources": {
+        "no referrer": 0,
+        "note.com": 0,
+        "Google": 0,
+        "www.bing.com": 0,
+        "search.yahoo.co.jp": 0,
+        "doboku-note.com": 0,
+        "X": 0,
+        "notification": 0,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 0
+      },
+      "total": 0
+    },
+    {
+      "month": "2026-02",
+      "sources": {
+        "no referrer": 0,
+        "note.com": 0,
+        "Google": 0,
+        "www.bing.com": 0,
+        "search.yahoo.co.jp": 0,
+        "doboku-note.com": 0,
+        "X": 0,
+        "notification": 0,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 0
+      },
+      "total": 0
+    },
+    {
+      "month": "2026-03",
+      "sources": {
+        "no referrer": 0,
+        "note.com": 0,
+        "Google": 0,
+        "www.bing.com": 0,
+        "search.yahoo.co.jp": 0,
+        "doboku-note.com": 0,
+        "X": 0,
+        "notification": 0,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 0
+      },
+      "total": 0
+    },
+    {
+      "month": "2026-04",
+      "sources": {
+        "no referrer": 0,
+        "note.com": 9,
+        "Google": 0,
+        "www.bing.com": 2,
+        "search.yahoo.co.jp": 0,
+        "doboku-note.com": 0,
+        "X": 0,
+        "notification": 0,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 0
+      },
+      "total": 11
+    },
+    {
+      "month": "2026-05",
+      "sources": {
+        "no referrer": 164,
+        "note.com": 913,
+        "Google": 148,
+        "www.bing.com": 35,
+        "search.yahoo.co.jp": 61,
+        "doboku-note.com": 0,
+        "X": 25,
+        "notification": 2,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 7
+      },
+      "total": 1355
+    },
+    {
+      "month": "2026-06",
+      "sources": {
+        "no referrer": 1207,
+        "note.com": 3822,
+        "Google": 792,
+        "www.bing.com": 513,
+        "search.yahoo.co.jp": 250,
+        "doboku-note.com": 0,
+        "X": 9,
+        "notification": 24,
+        "service.smt.docomo.ne.jp": 8,
+        "copilot.microsoft.com": 13,
+        "other": 48
+      },
+      "total": 6686
+    },
+    {
+      "month": "2026-07",
+      "sources": {
+        "no referrer": 3515,
+        "note.com": 5134,
+        "Google": 2614,
+        "www.bing.com": 1292,
+        "search.yahoo.co.jp": 878,
+        "doboku-note.com": 0,
+        "X": 30,
+        "notification": 8,
+        "service.smt.docomo.ne.jp": 6,
+        "copilot.microsoft.com": 10,
+        "other": 52
+      },
+      "total": 13539
+    },
+    {
+      "month": "2026-08",
+      "sources": {
+        "no referrer": 4438,
+        "note.com": 1607,
+        "Google": 614,
+        "www.bing.com": 290,
+        "search.yahoo.co.jp": 242,
+        "doboku-note.com": 0,
+        "X": 9,
+        "notification": 3,
+        "service.smt.docomo.ne.jp": 2,
+        "copilot.microsoft.com": 7,
+        "other": 22
+      },
+      "total": 7234
+    },
+    {
+      "month": "2026-09",
+      "sources": {
+        "no referrer": 9987,
+        "note.com": 1663,
+        "Google": 798,
+        "www.bing.com": 615,
+        "search.yahoo.co.jp": 279,
+        "doboku-note.com": 76,
+        "X": 4,
+        "notification": 7,
+        "service.smt.docomo.ne.jp": 8,
+        "copilot.microsoft.com": 4,
+        "other": 20
+      },
+      "total": 13461
+    },
+    {
+      "month": "2026-10",
+      "sources": {
+        "no referrer": 10441,
+        "note.com": 1564,
+        "Google": 710,
+        "www.bing.com": 659,
+        "search.yahoo.co.jp": 230,
+        "doboku-note.com": 292,
+        "X": 17,
+        "notification": 1,
+        "service.smt.docomo.ne.jp": 7,
+        "copilot.microsoft.com": 1,
+        "other": 17
+      },
+      "total": 13939
+    },
+    {
+      "month": "2026-11",
+      "sources": {
+        "no referrer": 2447,
+        "note.com": 2420,
+        "Google": 2123,
+        "www.bing.com": 240,
+        "search.yahoo.co.jp": 569,
+        "doboku-note.com": 334,
+        "X": 140,
+        "notification": 6,
+        "service.smt.docomo.ne.jp": 10,
+        "copilot.microsoft.com": 0,
+        "other": 30
+      },
+      "total": 8319
+    },
+    {
+      "month": "2026-12",
+      "sources": {
+        "no referrer": 17,
+        "note.com": 34,
+        "Google": 44,
+        "www.bing.com": 6,
+        "search.yahoo.co.jp": 12,
+        "doboku-note.com": 6,
+        "X": 27,
+        "notification": 0,
+        "service.smt.docomo.ne.jp": 0,
+        "copilot.microsoft.com": 0,
+        "other": 0
+      },
+      "total": 146
+    }
+  ],
+  "targetMonth": {
+    "month": "2026-11",
+    "sources": {
+      "no referrer": 2447,
+      "note.com": 2420,
+      "Google": 2123,
+      "www.bing.com": 240,
+      "search.yahoo.co.jp": 569,
+      "doboku-note.com": 334,
+      "X": 140,
+      "notification": 6,
+      "service.smt.docomo.ne.jp": 10,
+      "copilot.microsoft.com": 0,
+      "other": 30
+    },
+    "total": 8319
+  },
+  "pie": [
+    {
+      "source": "no referrer",
+      "pv": 2447,
+      "share": 29.4
+    },
+    {
+      "source": "note.com",
+      "pv": 2420,
+      "share": 29.1
+    },
+    {
+      "source": "Google",
+      "pv": 2123,
+      "share": 25.5
+    },
+    {
+      "source": "search.yahoo.co.jp",
+      "pv": 569,
+      "share": 6.8
+    },
+    {
+      "source": "doboku-note.com",
+      "pv": 334,
+      "share": 4
+    },
+    {
+      "source": "www.bing.com",
+      "pv": 240,
+      "share": 2.9
+    },
+    {
+      "source": "X",
+      "pv": 140,
+      "share": 1.7
+    },
+    {
+      "source": "www.youtube.com",
+      "pv": 15,
+      "share": 0.2
+    },
+    {
+      "source": "service.smt.docomo.ne.jp",
+      "pv": 10,
+      "share": 0.1
+    },
+    {
+      "source": "www.aocr.org",
+      "pv": 9,
+      "share": 0.1
+    },
+    {
+      "source": "other",
+      "pv": 12,
+      "share": 0.1
+    }
+  ],
+  "summary": {
+    "impressions": 78191,
+    "pageViews": 8319,
+    "likes": 88,
+    "comments": 2,
+    "salesYen": 154240
+  }
+}

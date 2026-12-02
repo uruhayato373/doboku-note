@@ -1,0 +1,130 @@
+{
+  "cadence": "monthly",
+  "runKey": "2026-11",
+  "ranAt": "2026-11-30T21:26:55.361Z",
+  "checks": [
+    {
+      "command": "check-workflow-health",
+      "label": "重要 workflow の健全性",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[check-workflow-health] ✗ 1 本が不健全",
+      "seconds": 15
+    },
+    {
+      "command": "check-business-direction",
+      "label": "事業方針の設定と履歴",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[business-direction] PASS: 4資格 / 34指標 / 263履歴。計測 28/104（対象外 66）",
+      "seconds": 3
+    },
+    {
+      "command": "check-backlog-health",
+      "label": "バックログの健全性",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-backlog-health] カード 176 件を実検査（判定はしない・候補の列挙のみ）",
+      "seconds": 5
+    },
+    {
+      "command": "check-exam-calendar",
+      "label": "試験日程の整合",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-exam-calendar] OK: 2026-09-26確認済み — 資格 19 件 / 日付 108 件を実照合・未発表の期間 16 件を検査、906 ファイルを走査（禁止パターン 8 種）",
+      "seconds": 1
+    },
+    {
+      "command": "check-past-exam-inventory",
+      "label": "過去問の年度在庫",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-past-exam-inventory] OK（WARN 0 件）",
+      "seconds": 0
+    },
+    {
+      "command": "check-r2-orphans",
+      "label": "R2 公開バケットの孤児",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[check-r2-orphans] doboku-note: 16282 件を実検査（List 17 回）/ 残す理由あり 16281 / 削除リストに載り未削除 1 / 孤児 0 / 孤児だが参照あり 0",
+      "seconds": 10
+    }
+  ],
+  "issues": [
+    {
+      "number": 1217,
+      "title": "[auto] weekly-collect: 土曜の収集（ログインが要る取得と書き込み）が完了しませんでした",
+      "createdAt": "2026-10-24T08:55:15Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1460,
+      "title": "[auto] ops: 投稿・配信・販売計測に遅れがあります",
+      "createdAt": "2026-11-08T01:48:04Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1475,
+      "title": "[auto] report-checks: quality-audit の report 区分に FAIL があります",
+      "createdAt": "2026-11-09T09:50:58Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1743,
+      "title": "[auto] gsc-indexing-local: GSC の登録リクエストが失敗した",
+      "createdAt": "2026-11-24T22:41:26Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1768,
+      "title": "[auto] e2e-nightly: develop 夜間 E2E 失敗",
+      "createdAt": "2026-11-26T23:05:00Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1769,
+      "title": "[auto] lighthouse-nightly: develop 夜間 Lighthouse 失敗",
+      "createdAt": "2026-11-26T23:31:56Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1805,
+      "title": "[auto] pre-merge: Pre-merge check が赤（develop）",
+      "createdAt": "2026-11-30T09:05:49Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1807,
+      "title": "[auto] workflow-health: 重要 workflow が赤いまま/動いていません",
+      "createdAt": "2026-11-30T11:31:54Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1808,
+      "title": "[auto] growth-triage: 計測ダイジェストが週次レビューで処分・反映されていません",
+      "createdAt": "2026-11-30T11:36:42Z",
+      "labels": [
+        "automation-failure"
+      ]
+    }
+  ],
+  "alerts": []
+}

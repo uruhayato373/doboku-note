@@ -8,7 +8,8 @@ noteId: nd2351ea1b435
 title: "令和5年度 総監記述式 模範論文｜砂防担当版（SWOT・戦略立案）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体砂防担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 砂防担当"
@@ -35,7 +36,7 @@ cover:
 - 「継続的に土砂災害から人命・財産を守る主体」として組織を描く方法と、維持管理組織と整備組織で変わる SWOT 項目の立て方
 - A 案・B 案それぞれの 3 戦略をクロス（S×O / W×O / W×T）で立案する構成
 - 各戦略で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン（砂防業務特化版）
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -64,7 +65,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r05&utm_term=nd2351ea1b435) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -241,9 +242,11 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **障害と克服策**（トレードオフ）: 人的資源管理 × 経済性管理 の観点では、ナレッジ構築は熟練職員に多大な工数を要し通常業務を圧迫する一方、遠隔臨場機器整備とスライド条項運用に追加の予算と人員が要る。また安全管理の観点では、遠隔臨場の映像確認では急峻地特有の局所崩壊や地下水浸出など現地でなければ把握できない安全リスクを見落とすおそれがある。これに対し、ナレッジ構築は重大事例・繰り返し変状した地質箇所に絞り音声入力 AI で省力化する。遠隔臨場は標準工事に適用し、急峻地・地すべり警戒区域内の工事は現地立会を必須として安全を確保する。スライド条項の早期発動は財政部門との事前合意でルール化する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) で「経営資源」「アウトプット」「業務プロセス」を明示することで R5 特有の組織視点が立ちます。砂防組織の場合、アウトプットを「施設の機能維持」または「新設施設の供給」と明確に区別して書くことが重要です
 - (2) SWOT は各 2 項目を厳守します。強み・弱みは内部要因（人材・ノウハウ・データ等）、機会・脅威は外部要因（技術進展・補助制度・気候変動等）と明確に区別します
@@ -254,8 +257,8 @@ R5 の SWOT 分析は「組織として継続的にアウトプットを出す�
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r05) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r05) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r05&utm_term=nd2351ea1b435) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r05&utm_term=nd2351ea1b435) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
 
 ---
 

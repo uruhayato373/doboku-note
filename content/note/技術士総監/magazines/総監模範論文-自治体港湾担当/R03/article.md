@@ -8,7 +8,8 @@ noteId: n6d097784a683
 title: "令和3年度 総監記述式 模範論文｜港湾担当版（データ利活用）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 岸壁改良・水深増深事業版** — 新設・改良プロジェクトの経験が中心の人向け
 - A 案＝UAV/水中ドローン点検データのAI解析・港湾施設情報プラットフォーム、B 案＝BIM/CIM 活用・船舶動静データによる物流効率化・カーボンニュートラル港湾計画策定
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r03&utm_term=n6d097784a683) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -208,9 +209,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **人的資源管理**の観点では、港湾オペレーション統合管理プラットフォームを運用・管理できる港湾工学・IT・サイバーセキュリティの複合知識を持つ技術者の確保・育成が最大の課題となる。地方自治体の港湾管理者が単独でこれだけの専門人材を育成・確保することは困難であり、民間港湾運営者との官民連携（コンセッション型管理）や国土交通省のカーボンニュートラルポート推進事業との協調が前提となる。**社会環境管理**の観点では、AI 荷役・自律制御の導入により港湾労働者の雇用が大幅に変容するため、地域雇用への影響を事前に評価し、漁協・荷役事業者・地域コミュニティとの対話を経た段階的な導入計画が不可欠である。また、サイバーセキュリティ上の脆弱性が港湾機能を一時的に停止させるリスクがあることから、港湾の基幹インフラとしての冗長性確保と事業継続計画（BCP）の整備も同時に進める必要がある。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**。「水中部が潜水士目視に依存しており定量評価が難しい」といった港湾固有の現状を書くと採点者への説得力が増します
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**。「水中部が潜水士目視に依存しており定量評価が難しい」といった港湾固有の現状を書くと読み手への説得力が増します
 2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件）。A 案は「安全管理・経済性管理」「情報管理・社会環境管理」、B 案は「人的資源管理・経済性管理」「情報管理・社会環境管理」のように分野名を必ず括弧書きで明示してください
 3. **(2) 2 手法は補完関係になると論旨が強くなります**（A 案＝水中ドローン AI 点検でデータを取得→プラットフォームで関係者共有、B 案＝BIM/CIM でデータ統合→AIS で物流効率・環境効果を定量化）
 4. **(3) の課題・リスクは「データ利用可能性・技術実現可能性」は対象外です。組織・人材・地域の海洋利用秩序・雇用影響といった社会的課題の視点で述べます**
@@ -220,8 +223,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r03&utm_term=n6d097784a683) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r03&utm_term=n6d097784a683) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

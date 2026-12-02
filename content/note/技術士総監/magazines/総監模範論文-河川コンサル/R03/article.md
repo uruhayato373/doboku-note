@@ -8,7 +8,8 @@ noteId: nb1c19c73e1a7
 title: "令和3年度 総監記述式 模範論文｜河川コンサル版（データ利活用）"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-河川コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -35,7 +36,7 @@ cover:
 - 「流域 GIS クラウド統合 × 水文 AI 解析」と「住民共有プラットフォーム」の 2 施策で属人化と社会環境管理を両軸で立てる論じ筋
 - 5〜10 年後の流域マネジメントサービスで地域特化型の差別化に持ち込むパターン
 - 5 管理間トレードオフを「経済性 × 情報 × 人的資源」「情報 × 社会環境 × 経済性」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -70,7 +71,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r03&utm_term=nb1c19c73e1a7) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -223,21 +224,23 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 情報管理の観点では、劣化予測モデルの不確実性を施設管理者にどう説明するかが最大の課題であり、説明不足は補修・更新の判断を誤らせるため、算定根拠と前提条件の透明性確保が必須となる。人的資源管理の観点では、デジタルツインを運用・解釈できる人材は中堅コンサルでは希少なため、大学・研究機関との継続連携と複数の専門家による体制構築が課題となる。社会環境管理の観点では、予測結果が特定施設の更新先送りや早期更新を示した場合、施設管理者の予算制約と住民の安全要請の間で合意形成の混乱を招くため、段階的な開示と丁寧な説明の制度設計が必要となる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R3 河川コンサル版は「案件単位の現状」を率直に認めた上で、現実的な 2 施策 + 将来の差別化を組み立てる。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R3 河川コンサル版は「案件単位の現状」を率直に認めた上で、現実的な 2 施策 + 将来の差別化を組み立てる。自己点検で確かめたい 4 点：
 
 - (1) では「案件単位でしか活用できていない」「流域単位の統合は未確立」など中堅コンサルのリアルな制約を率直に書く。前文で「不十分でも記してよい」とあるので減点にならない
 - (2) では流域 GIS クラウド統合（属人化解消の本丸）と住民共有プラットフォーム（社会環境管理の差別化）の 2 軸で書く。各施策で 2 つ以上の管理視点からリスクを必ず記す
 - (3) では「気候変動 × 生態系 × 社会変化」のように、5〜10 年後にデータと AI モデルが揃う領域を選ぶ。技術論だけでなく、不確実性の社会的扱いまで踏み込むのが定石
-- 全体を通じて「中堅・地域密着」という前提を一貫させる。大手と同じ方策を書くと採点者から見て不自然になる
+- 全体を通じて「中堅・地域密着」という前提を一貫させる。大手と同じ方策を書くと読み手から見て不自然になる
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r03) — 必須科目の問題文全文と前文分析・論文骨子
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r03) — 段階的実施・合意形成・ISMS などのフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r03&utm_term=nb1c19c73e1a7) — 必須科目の問題文全文と前文分析・論文骨子
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r03&utm_term=nb1c19c73e1a7) — 段階的実施・合意形成・ISMS などのフレーム集
 
 ---
 

@@ -8,7 +8,8 @@ noteId: "n30d34b67a8c5"
 noteStatus: published
 title: "令和8年度 総監記述式 模範論文｜自治体 道路担当版（気候変動適応・グリーンインフラ／R8予想①）"
 noteMagazine: 総監模範論文-自治体道路担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 道路担当"
@@ -32,7 +33,7 @@ cover:
 - 当テーマ × 自治体 道路担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 道路法面・橋梁防災の維持管理版** — 点検診断・防災補強業務の経験が中心の人向け
   - **B 案: バイパス新設・道路改良版** — 道路新設・拡幅などの整備プロジェクト経験が中心の人向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点）
+- 読み手の視点での自己点検（R8 予想特有の論点）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -188,7 +189,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、自律的な交通規制・避難誘導が誤作動やサイバー攻撃のリスクを内包し、人命に直結する判断を機械に委ねることへの社会的受容性が低いことです（**情報管理 × 安全管理** の対立）。克服策として、ルール整備の観点では、道路管理施設の AI 自律制御に関する法的位置付けと誤作動時の責任分担を関連規則の改正で明確化します。情報管理の観点では、AI 判断の根拠を管理者がリアルタイムで確認できる「説明可能 AI（XAI）」を採用し、重要な規制判断は人間の最終承認を要件とする「ヒューマン・イン・ザ・ループ」設計とします。体制再設計の観点では、単一自治体では困難な夜間・休日の広域監視を、流域単位の「統合交通管理センター」に集約して人員と設備を効率化します。安全管理の観点では、道路管理施設をサイバーセキュリティの重要インフラ保護計画に組み込み、防護体制を確立します。
 
-## 採点者視点でのチェックポイント（R8 予想特有の論点）
+## 読み手の視点での自己点検（R8 予想特有の論点）
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定します。
 
@@ -201,8 +204,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-1) — 橋梁長寿命化・バイパス整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-1) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-1&utm_term=n30d34b67a8c5) — 橋梁長寿命化・バイパス整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-1&utm_term=n30d34b67a8c5) — 各トレードオフの解決フレーム集
 
 ---
 

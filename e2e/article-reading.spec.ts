@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('多問の過去問は折りたたみ番号一覧と問1への直行で読める', async ({ page }) => {
+test('多問の過去問は折りたたみ番号一覧から問1へ直行できる', async ({ page }) => {
   await page.goto('/exam/civil-construction-1/primary/r07-a');
   const nav = page.getByRole('navigation', { name: '問題番号へ移動' });
   await expect(nav.locator('details')).not.toHaveAttribute('open', '');
@@ -11,8 +11,8 @@ test('多問の過去問は折りたたみ番号一覧と問1への直行で読�
     const r = el.getBoundingClientRect();
     return r.width >= 44 && r.height >= 44;
   }))).toBe(true);
-  await nav.locator('summary').click();
-  await nav.getByRole('link', { name: '問1から読む' }).click();
+  // 「問1から読む」は 2026-11-26 に外した（問1 はすぐ下にある・QuestionJumpNav.tsx）。番号の 1 から直行できることを見る
+  await chips.first().click();
   const heading = page.locator('main .prose-blog h2').first();
   await expect(heading).toBeInViewport();
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /全66問/);

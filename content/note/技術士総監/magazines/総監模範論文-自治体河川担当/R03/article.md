@@ -8,7 +8,8 @@ noteId: n20e3021691e8
 title: "令和3年度 総監記述式 模範論文｜自治体 河川担当版（データ利活用）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体河川担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 河川担当"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 河川改修事業版** — 河川改修・護岸整備の新設プロジェクト経験が中心の人向け
 - A 案＝ドローン点検・河川巡視センサ統合・GIS住民向け浸水リスク開示、B 案＝3次元出来形管理・ICT施工データ統合・河川デジタルツイン
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -64,7 +65,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r03&utm_term=n20e3021691e8) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -209,7 +210,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **経済性管理**の観点では、AUV・マルチビームソナーの全管内展開とデジタルツインの長期運用には大規模な初期投資・保守費が必要となり、数十年に及ぶ運用費を治水安全度向上効果と緊急復旧費削減でどう回収するかの費用対効果の説明設計が不可欠である。**社会環境管理**の観点では、河道変動シミュレーション結果の不確実性（降雨予測・流砂量推定の誤差）を住民・議会へ誠実に開示しなければ行政への不信を招くリスクがある。克服策として、AUVは重要区間から段階的に導入し、結果は予測の幅を明示して第三者（国土技術政策総合研究所等）の技術検証を経てから公表する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状課題を率直に示します**（「十分に活用できていない」と認めることで後段の施策提案に説得力が生まれる）
 2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件。分野名が明記されていないと採点対象外になるリスクがある）
@@ -221,8 +224,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r03&utm_term=n20e3021691e8) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r03&utm_term=n20e3021691e8) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

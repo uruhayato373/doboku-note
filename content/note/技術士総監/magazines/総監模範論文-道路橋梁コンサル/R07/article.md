@@ -8,7 +8,8 @@ noteId: n0b70cfdf4ec8
 title: "令和7年度 総監記述式 模範論文｜道路橋梁コンサル版（少子高齢化）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-道路橋梁コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 橋梁点検・補修設計業務版** — 既存施設の維持管理コンサルティング経験が中心の人向け
   - **B 案: 道路設計・4 車線化検討業務版** — 道路改良・拡幅・新設設計の経験が中心の人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、コンサルタントならではの 5 管理間トレードオフパターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r07&utm_term=n0b70cfdf4ec8) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -221,11 +222,13 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害とその克服策**: 最も重大な障害は、医療・介護 AI の普及に診療・介護報酬の抜本改定が必要で、既存事業者の反発やデータプライバシーへの懸念が実装を阻むことである（**情報管理 × 経済性管理** のトレードオフ）。克服策として、情報管理では、個人情報保護法に基づく安全管理基準を明確化し、匿名加工・同意取得の手続きを整備して信頼を高める。経済性管理では、診療・介護報酬の加算でデジタル対応事業者を優遇し、小規模事業者向け補助金で導入の初期障壁を下げる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。コンサルタントペルソナで採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
-- (1) 現在の施策（アドバイザー制度・CIM 導入）の「問題点」を明示することで、(2) の施策（AI 点検・デジタル化）の必然性が立ちます（採点者は接続の論理性を見ています）
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。コンサルタントペルソナで自己点検で確かめたいのは次の点です。
+
+- (1) 現在の施策（アドバイザー制度・CIM 導入）の「問題点」を明示することで、(2) の施策（AI 点検・デジタル化）の必然性が立ちます（接続の論理性が問われるところです）
 - (2) では施策ごとに必ずトレードオフを書きます。コンサルタントらしいトレードオフは「情報管理 × 経済性管理」「情報管理 × 人的資源管理」「情報管理 × 安全管理」が典型です
 - (3) では事業・組織の枠を超えた国家スケールの 2 施策（建設 DX 推進・社会保障改革）を①②③の構成で書ききります。②有効性と実現性には世界情勢・経済財政政策・厚生労働政策の動向を必ず言及します
 - 全体を通じて受注者（コンサルタント）の権限（業務仕様の変革提案・業界横断連携・発注者への DX 牽引）を活かした施策を提示し、「発注者の代理人」として業界変革を主導する視点を出します
@@ -234,8 +237,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r07&utm_term=n0b70cfdf4ec8) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r07&utm_term=n0b70cfdf4ec8) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

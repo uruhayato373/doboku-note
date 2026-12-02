@@ -8,7 +8,8 @@ noteId: n3aa6948dbaf8
 title: "令和4年度 総監記述式 模範論文｜下水道担当版（DX推進）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体下水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 下水道担当"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -76,7 +77,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r04&utm_term=n3aa6948dbaf8) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -270,7 +271,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: 導入初期は「予測値は参考情報、最終判断はオペレーターが行う補助制御モード」で運用し、検証を経て自律制御の範囲を拡大する責任範囲明確化プロトコルを制定する。予測誤差の許容基準と誤制御時の報告・検証フローを事前に整備し、実績を蓄積して予測モデルを継続改善する。あわせて国交省・気象庁との技術協議で XRAIN データの精度向上要請を行い、防災担当部門との合同訓練で運用体制の実効性を定期確認する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用**（情報管理・人的資源管理の課題）**が(3)の最大障害につながる伏線になります**
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、単なるデジタル化**（GIS 導入・調査電子化）**と明確に区別します**
@@ -281,8 +284,8 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r04&utm_term=n3aa6948dbaf8) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r04&utm_term=n3aa6948dbaf8) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

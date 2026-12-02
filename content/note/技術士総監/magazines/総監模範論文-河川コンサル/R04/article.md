@@ -8,7 +8,8 @@ noteId: nf5c45c995254
 title: "令和4年度 総監記述式 模範論文｜河川コンサル版（DX 推進計画）"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-河川コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -35,7 +36,7 @@ cover:
 - 流域治水運営支援サブスクへの業態変革と住民共有プラットフォーム
 - 13 週工程（現状診断 3 週・実現目標 3 週・取組内容 4 週・関係機関 2 週・取りまとめ 1 週）と「関係機関打合せを最重要に置く」根拠
 - 5 管理間トレードオフを「経済性 × 情報 × 社会環境」「情報 × 社会環境 × 人的資源 × 経済性」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -70,7 +71,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r04&utm_term=nf5c45c995254) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -274,21 +275,23 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: 情報管理の観点では、点検・設計データ様式を国の点検要領・BIM/CIM 標準に準拠させ、施設管理者横断で共通化する。社会環境管理の観点では、施設管理者の保全計画策定を伴走支援し、データ活用の意義を共有して継続利用を促す。人的資源管理の観点では、自治体担当向けの「維持管理 DX 伴走支援パッケージ」を契約に含め、当部門の若手を出向させる。これらにより DX 推進・データ標準化・施設管理者支援・コスト抑制の四者のトレードオフを KPI で追跡し四半期ごとに調整する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R4 河川コンサル版は「単発業務 → サブスク型サービス → 住民協働 DX」の三段で書く。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R4 河川コンサル版は「単発業務 → サブスク型サービス → 住民協働 DX」の三段で書く。自己点検で確かめたい 4 点：
 
 - (1) では過去のデジタル技術利用と現在の状況を変遷として描き、「副作用」（属人化・データ分散・高齢者取り残し）を明示する。これが (2)(3) の伏線になる
-- (2) では「単発受注 → サブスク型」のように業態変革を伴う取組を選ぶ。単なるツール導入は DX ではないため減点対象
+- (2) では「単発受注 → サブスク型」のように業態変革を伴う取組を選ぶ。単なるツール導入は DX ではないため趣旨が伝わりにくい
 - (3) のタスクフォース工程は時期・期間・内容を工程ごとに列挙し、最重要工程を選んで根拠を述べる。「関係機関打合せ」を最重要に置くと河川コンサルの実態が立つ
-- 最大障害は「DX が住民・自治体の DX リテラシー差で機能しないリスク」のように複数管理にまたがる構造的リスクを選ぶ。技術論だけの障害は採点者から見て浅い
+- 最大障害は「DX が住民・自治体の DX リテラシー差で機能しないリスク」のように複数管理にまたがる構造的リスクを選ぶ。技術論だけの障害は読み手から見て浅い
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r04) — 必須科目の問題文全文と他ペルソナの模範論文例
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r04) — 段階的実施・合意形成・KPI 連動などのフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r04&utm_term=nf5c45c995254) — 必須科目の問題文全文と他ペルソナの模範論文例
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r04&utm_term=nf5c45c995254) — 段階的実施・合意形成・KPI 連動などのフレーム集
 
 ---
 

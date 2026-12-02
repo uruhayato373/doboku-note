@@ -174,9 +174,21 @@
         ]
       },
       {
-        "match": "^coconala-sokan-",
+        "match": "^coconala-(sokan-|pe-sokan-)",
         "cells": [
           "pe-comprehensive-management:written"
+        ]
+      },
+      {
+        "match": "^coconala-pe-(construction|gyomu)-",
+        "cells": [
+          "pe-construction:written"
+        ]
+      },
+      {
+        "match": "^coconala-pe-water-",
+        "cells": [
+          "pe-water-supply:written"
         ]
       },
       {
@@ -219,13 +231,13 @@
         ]
       },
       {
-        "match": "^e-01$",
+        "match": "^e-01(-|$)",
         "cells": [
           "civil-construction-2:first"
         ]
       },
       {
-        "match": "^e-02$",
+        "match": "^e-02(-|$)",
         "cells": [
           "civil-construction-1:first"
         ]
@@ -276,6 +288,18 @@
         "match": "^j-",
         "cells": [
           "civil-construction-2:second"
+        ]
+      },
+      {
+        "match": "^s-01$",
+        "cells": [
+          "assistant-surveyor:written"
+        ]
+      },
+      {
+        "match": "^s-0[23]$",
+        "cells": [
+          "surveyor:written"
         ]
       }
     ]

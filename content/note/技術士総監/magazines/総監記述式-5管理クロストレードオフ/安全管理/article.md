@@ -9,7 +9,7 @@ noteId: "n771c1f2357f0"
 title: "総監記述式｜安全管理 × 他4管理のトレードオフと解決策"
 notePublishedAt: "2026-06-01"
 coverTitle: ["5管理クロストレードオフ", "安全管理 × 他4管理"]
-price: 780
+price: 1480
 paidBoundary: "安全 × 経済性"
 noteStatus: published
 cover:

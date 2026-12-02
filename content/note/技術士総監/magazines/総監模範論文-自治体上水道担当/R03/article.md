@@ -8,7 +8,8 @@ noteId: n091c74c3fb2d
 title: "令和3年度 総監記述式 模範論文｜上水道担当版（データ利活用）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体上水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 浄水場改修・高度浄水処理導入版** — 浄水施設の改良・新設プロジェクト経験が中心の人向け
 - A 案＝管路劣化診断 AI・GIS アセットマネジメント・デジタルツイン管網監視、B 案＝水質センサリアルタイム解析・維持管理 BIM 統合・AI 漏水予兆検知
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r03&utm_term=n091c74c3fb2d) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -212,7 +213,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **人的資源管理**の観点では、AI による自律運転基盤の監視・維持に必要なデータサイエンス人材の確保が、地方自治体の採用環境では極めて困難である。AI 運転の判定根拠を水道技術者が解釈できる説明可能な AI（XAI）の採用、および近隣自治体・大学・高専との連携協定による人材の共同活用を事業計画に組み込む必要がある。**社会環境管理**の観点では、スマートメーターによる個人別の水使用パターンデータは高い個人識別性を持つ。漏水検知と運転最適化という目的の範囲でのみ利用することを条例・規程で明示し、第三者監査を受けながら市民への透明性を確保することが、制度的な受容条件となる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**
 2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件）
@@ -224,8 +227,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r03&utm_term=n091c74c3fb2d) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r03&utm_term=n091c74c3fb2d) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

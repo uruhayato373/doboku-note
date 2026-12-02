@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 砂防担当版�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-自治体砂防担当
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 砂防担当"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 砂防担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 砂防ダム・急傾斜地崩壊防止施設の維持管理版** — 既存砂防施設の点検・補修・長寿命化の発注経験が中心の方向け
   - **B 案: 砂防堰堤新設・急傾斜地対策工事版** — 新設・整備プロジェクトの経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・砂防担当に問われる流域管理の書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・砂防担当に問われる流域管理の書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -214,21 +215,23 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、広域再編が砂防・治山・道路防災等の縦割り行政の解体と自治体間の合意形成を伴い、統廃合対象地域の住民の反対も強いことである（**社会環境管理 × 人的資源管理** の対立）。克服策として、ルール整備の観点では、広域維持管理機構の設置根拠法を整備し、施設の統廃合基準・移管手続きを明確化する。社会環境管理の観点では、住民説明会と代替安全対策を組み合わせて合意形成を丁寧に進める。人的資源管理の観点では、広域機構への職員派遣・技術継承の仕組みを国費で支援する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマ × 砂防担当ペルソナでは、以下の 4 点が評価軸になると想定する。
 
 1. **「個別施設管理の限界」と「群としての広域マネジメント」が問われる**: 施設単位の事後保全から、予防保全型のアセットマネジメントと広域連携（群マネ）までを視野に入れた発想を明示する。個別施設の補修計画に閉じる論文は評点が低い
 2. **「管理行為」の明示が必須**: 点検データ活用・アセット登録だけでなく、ルール整備（砂防施設長寿命化計画への予防保全目標明記・広域維持管理機構の設置根拠法）と体制再設計（広域連携の調整主体・技術系職員の広域配置）を必ず含める
 3. **「経済性 × 安全」「経済性 × 社会環境」のトレードオフが頻出**: 砂防固有のトレードオフ（予防保全の先行投資 vs 緊急対応優先・施設統廃合の効率化 vs 地元の新設整備期待）を具体的に論じると、道路・河川担当との差別化が図れる
-4. **「予防保全への転換」「広域連携」が王道**: 単一施設・単一事務所に閉じず、LCC 最小化の考え方と流域・広域単位での一体管理を組み込む構造が高評価につながる
+4. **「予防保全への転換」「広域連携」が王道**: 単一施設・単一事務所に閉じず、LCC 最小化の考え方と流域・広域単位での一体管理を組み込む構造が説得力につながる
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-3) — 砂防ダム維持管理・急傾斜地整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-3) — 砂防特有の「経済性 × 安全」「経済性 × 社会環境」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-3&utm_term=n6d3b511edb57) — 砂防ダム維持管理・急傾斜地整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-3&utm_term=n6d3b511edb57) — 砂防特有の「経済性 × 安全」「経済性 × 社会環境」トレードオフの解決フレーム集
 
 ---
 

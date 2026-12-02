@@ -1,8 +1,200 @@
 {
   "schemaVersion": 1,
   "description": "obsidian の mail-triage（毎日 cron）がメールから拾ったイベント。売上の正本ではない——正本は各リポのスクレイパーが取るログ。辞書は obsidian .claude/mail-rules.json",
-  "updatedAt": "2026-11-26T04:21:09.156Z",
+  "updatedAt": "2026-12-01T11:10:36.985Z",
   "events": [
+    {
+      "id": "1a23104e2b83139d",
+      "receivedAt": "2026-12-01T09:52:12.000Z",
+      "account": "doboku",
+      "kind": "coconala-monthly",
+      "label": "ココナラ 月次の出品レポート",
+      "month": "2026年11月",
+      "views": 1190,
+      "sold": 5
+    },
+    {
+      "id": "1a22fe99f634c5c7",
+      "receivedAt": "2026-12-01T04:42:49.000Z",
+      "account": "kazu",
+      "kind": "search-console-milestone",
+      "label": "Search Console クリック数の到達"
+    },
+    {
+      "id": "1a22f8ea3a326829",
+      "receivedAt": "2026-12-01T03:03:25.000Z",
+      "account": "doboku",
+      "kind": "coconala-accepted",
+      "label": "ココナラ 納品の承諾",
+      "talkroomId": "18667322"
+    },
+    {
+      "id": "1a22745333f5ae73",
+      "receivedAt": "2026-11-29T12:26:15.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18674072"
+    },
+    {
+      "id": "1a2273b2024c657c",
+      "receivedAt": "2026-11-29T12:15:15.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18661633"
+    },
+    {
+      "id": "1a2273a66a0551b5",
+      "receivedAt": "2026-11-29T12:14:28.000Z",
+      "account": "doboku",
+      "kind": "coconala-order",
+      "label": "ココナラ 新規購入",
+      "talkroomId": "18674072"
+    },
+    {
+      "id": "1a2273997b2bfcd4",
+      "receivedAt": "2026-11-29T12:13:34.000Z",
+      "account": "doboku",
+      "kind": "coconala-accepted",
+      "label": "ココナラ 納品の承諾",
+      "talkroomId": "18661633"
+    },
+    {
+      "id": "1a226ff9c9be2a55",
+      "receivedAt": "2026-11-29T11:10:15.000Z",
+      "account": "doboku",
+      "kind": "coconala-rating",
+      "label": "ココナラ 評価"
+    },
+    {
+      "id": "1a220eb3a9b277bb",
+      "receivedAt": "2026-11-28T06:50:16.000Z",
+      "account": "doboku",
+      "kind": "coconala-rating",
+      "label": "ココナラ 評価"
+    },
+    {
+      "id": "1a220c4c35dcf9b3",
+      "receivedAt": "2026-11-28T06:08:14.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18667322"
+    },
+    {
+      "id": "1a220a0d5f6fb656",
+      "receivedAt": "2026-11-28T05:29:00.000Z",
+      "account": "doboku",
+      "kind": "coconala-accepted",
+      "label": "ココナラ 納品の承諾",
+      "talkroomId": "18660481"
+    },
+    {
+      "id": "1a2209f8fc7c1c80",
+      "receivedAt": "2026-11-28T05:27:37.000Z",
+      "account": "doboku",
+      "kind": "coconala-tip",
+      "label": "ココナラ 追加支払い（おひねり）",
+      "amountYen": 1000,
+      "talkroomId": "18660481"
+    },
+    {
+      "id": "1a2209c77137e5d3",
+      "receivedAt": "2026-11-28T05:24:13.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18660481"
+    },
+    {
+      "id": "1a2205348177e600",
+      "receivedAt": "2026-11-28T04:04:17.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18661633"
+    },
+    {
+      "id": "1a21fecb60c99c62",
+      "receivedAt": "2026-11-28T02:12:16.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18667322"
+    },
+    {
+      "id": "1a21fe3363570114",
+      "receivedAt": "2026-11-28T02:01:53.000Z",
+      "account": "doboku",
+      "kind": "coconala-order",
+      "label": "ココナラ 新規購入",
+      "talkroomId": "18667322"
+    },
+    {
+      "id": "1a21f07d9d69652b",
+      "receivedAt": "2026-11-27T22:02:17.000Z",
+      "account": "doboku",
+      "kind": "coconala-accepted",
+      "label": "ココナラ 納品の承諾",
+      "talkroomId": "18658304"
+    },
+    {
+      "id": "1a21cd5beec43bdb",
+      "receivedAt": "2026-11-27T11:48:19.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18660481"
+    },
+    {
+      "id": "1a21a3cfdcb6b521",
+      "receivedAt": "2026-11-26T23:42:13.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18661633"
+    },
+    {
+      "id": "1a2185c71151ba09",
+      "receivedAt": "2026-11-26T14:57:19.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18661633"
+    },
+    {
+      "id": "1a218580e5737035",
+      "receivedAt": "2026-11-26T14:52:33.000Z",
+      "account": "doboku",
+      "kind": "coconala-order",
+      "label": "ココナラ 新規購入",
+      "talkroomId": "18661633"
+    },
+    {
+      "id": "1a217bd18b31d417",
+      "receivedAt": "2026-11-26T12:03:17.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18660481"
+    },
+    {
+      "id": "1a217bc37c037099",
+      "receivedAt": "2026-11-26T12:02:19.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18660481"
+    },
+    {
+      "id": "1a21791bb0bb9393",
+      "receivedAt": "2026-11-26T11:15:56.000Z",
+      "account": "doboku",
+      "kind": "coconala-order",
+      "label": "ココナラ 新規購入",
+      "talkroomId": "18660481"
+    },
     {
       "id": "1a215adc149bb37a",
       "receivedAt": "2026-11-26T02:27:17.000Z",

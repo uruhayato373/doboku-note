@@ -8,7 +8,8 @@ noteId: n36947b13406f
 title: "令和7年度 総監記述式 模範論文｜自治体 契約・調達担当版（少子高齢化）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体契約調達担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 契約調達"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 入札・契約制度運用版** — 総合評価落札方式・予定価格積算・入札参加資格・契約事務を所管する人向け
   - **B 案: 工事検査・契約変更管理版** — 設計変更・スライド条項・工事成績評定・完成検査を所管する人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、契約・調達業務に沿ったトレードオフの王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r07&utm_term=n36947b13406f) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -244,9 +245,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **社会環境管理**: 地域維持型 JV や共同企業体の活用で複数の地元業者が一つの契約に参画できるようにし、受注集中を避けて施工力を幅広く維持する
 - **安全管理**: 包括委託や中長期契約の範囲は計画的に対応できる定常業務を基本とし、災害対応など不確実性の高い業務は応援協定で補完する
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。自己点検で確かめたいのは次の点です。
 
 - (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます。発注の平準化や工期延長を「やってはいるが財政・運用の制約で十分に効いていない」と率直に書くと、(2) で別施策を導入する理由が明確になります
 - (2) では施策ごとに必ずトレードオフを書きます。契約・調達担当の業務特性に即した対立軸を選ぶと説得力が増します（A 案: 人的資源管理×経済性管理 / 経済性管理×社会環境管理、B 案: 経済性管理×人的資源管理 / 経済性管理×安全管理）。担い手確保のコストと予算、省人化と地元業者の存続、効率と品質・安全という発注者が実際に悩む軸を据えます
@@ -257,8 +260,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r07&utm_term=n36947b13406f) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r07&utm_term=n36947b13406f) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

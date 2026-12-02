@@ -8,7 +8,8 @@ noteId: nf412aece7166
 title: "令和5年度 総監記述式 模範論文｜上水道担当版（SWOT・戦略立案）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体上水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -35,7 +36,7 @@ cover:
 - 「組織として継続的にアウトプットを出す主体」の描き方と、上水道担当特有の SWOT 項目の立て方
 - A 案・B 案それぞれの 3 戦略をクロス（S×O / W×O / W×T）で立案する構成
 - 各戦略で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -64,7 +65,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r05&utm_term=nf412aece7166) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -241,9 +242,11 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **障害と克服策**（トレードオフ）: 社会環境管理 × 経済性管理 の観点では、広域連携の拡大は各自治体の議会・首長の合意形成を要し、意思決定の長期化が課題となり、共同調達では事業体間の仕様の違いが標準化を阻む。また、人的資源管理の観点では、ナレッジアーカイブの構築は中堅職員の業務を圧迫し、退職が近いベテランからの情報収集に制約がある。これに対し、合意形成は「まず薬品共同調達」など費用対効果の見えやすい領域から始め、実績を示しつつ連携範囲を拡大する。ナレッジアーカイブは「設計判断事例集」から着手し、ベテランの残存期間中に最優先で記録する。退職予定者には退職前 1 年間の技術継承を職務命令に位置付け工数を確保する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) で「経営資源」「アウトプット」「業務プロセス」を明示することで R5 特有の組織視点が立ちます。上水道担当では「安定給水の継続提供」がアウトプットの核心であることを意識して記述します
 - (2) SWOT は各 2 項目を厳守します。上水道担当は「老朽化財源不足（内部 W）」と「料金収入減少（外部 T）」を混同しやすいため、内部／外部の区別を徹底します
@@ -254,8 +257,8 @@ R5 の SWOT 分析は「組織として継続的にアウトプットを出す�
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r05) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r05) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r05&utm_term=nf412aece7166) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r05&utm_term=nf412aece7166) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
 
 ---
 

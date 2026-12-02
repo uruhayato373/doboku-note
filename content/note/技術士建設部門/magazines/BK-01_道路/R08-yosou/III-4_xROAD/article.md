@@ -11,7 +11,8 @@ noteUrl: https://note.com/dobokunote/n/ne6c57911349b
 noteId: ne6c57911349b
 title: "技術士 建設部門｜道路 R8予想 選択科目III 予想④ xROADを核とした道路管理のDX深化（予想問題＋フル模範解答）"
 notePublishedAt: 2026-06-11
-price: 780
+price: 1480
+paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜道路 R8予想 III 予想④ xROAD DX深化"
 utmCampaign: pe-construction-secondary
 cover:
@@ -43,7 +44,7 @@ cover:
 - 令和8年度 道路 選択科目III「xROADを核とした道路管理のDX深化」の**予想設問全文**
 - 「課題3つ→最重要課題の解決策→残余リスク対策」3段構成の論述戦略
 - R07で出た「xROAD」と重複しない「予防保全への転換（深化）」のアングルの取り方
-- フル模範解答（約1,760字）と採点者視点のチェックポイント
+- フル模範解答（約1,760字）と読み手の視点での自己点検
 - 問題文＋フル模範解答を印刷できる**PDF付き**（答案用紙への手書き書き写し練習に活用可）
 
 **選択科目III R8予想テーマ網羅シリーズ**（全4テーマ）

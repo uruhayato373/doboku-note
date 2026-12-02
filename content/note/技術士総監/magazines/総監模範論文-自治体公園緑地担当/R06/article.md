@@ -8,7 +8,8 @@ noteId: n592d78ee92de
 title: "令和6年度 総監記述式 模範論文｜公園緑地担当版（カーボンニュートラル）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体公園緑地担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 都市公園新設・グリーンインフラ整備**（新設・整備型） — 公園新設・防災公園整備のプロジェクト経験が中心の人向け
 - 遊具更新の低炭素素材活用・太陽光照明・指定管理者への CN 義務化、グリーンインフラ・雨水浸透・樹木 CO2 吸収量計測の組み合わせ方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -61,7 +62,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r06&utm_term=n592d78ee92de) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -217,9 +218,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、居住・都市機能の集約に対する住民の合意形成である（**社会環境管理 × 人的資源管理**）。郊外からの移転や公園・公共交通の再編は住民生活に直接影響し、技術論だけでは突破できず、地方の人口減少という構造問題と結びつく。克服策として、社会環境管理の観点では将来の人口・財政・環境リスクを住民に可視化し、緑地転換を「環境資産」と位置付ける対話型の合意形成を構築する。経済性管理の観点では、集約区間の住民に EV デマンド交通や MaaS を提供する。情報管理の観点では、人口動態・緑地吸収量をデジタルで一元管理し判断根拠の客観性を担保する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) 現状取組を「個別施策の集合に留まる・定量的な把握が欠如」と限界づけることで (2) の施策の必然性が立ちます。公園緑地担当では「指定管理者まで含めた管理全体の CO2 把握ができていない」という課題設定が有効です
 - (2) では公園緑地担当に特有の「**社会環境管理 × 経済性管理**」のペアでトレードオフを立てます。CN 条件の義務化が指定管理費の高騰・競争性低下を招くという対立構造が王道パターンです。LCA・J-クレジット活用フレームで「定量化→市場価値化→財源確保」の流れを明示すると評価が高まります
@@ -230,8 +233,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r06&utm_term=n592d78ee92de) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r06&utm_term=n592d78ee92de) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

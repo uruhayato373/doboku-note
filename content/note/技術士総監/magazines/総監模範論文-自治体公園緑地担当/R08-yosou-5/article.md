@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 公園緑地担�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-自治体公園緑地担当
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 公園緑地担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 公園管理DX・生成AI活用推進版** — 既存公園の点検・更新・長寿命化の発注経験が中心の方向け
   - **B 案: AI活用型公園基本計画策定・市民参加版** — 新設・整備プロジェクトの経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・公園緑地担当に問われる市民協働の書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・公園緑地担当に問われる市民協働の書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -219,21 +220,23 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、AI活用による効率化を優先するあまり対面参加の機会が縮小され、AIに不慣れな住民が政策形成から排除されることである（**社会環境管理 × 人的資源管理** の対立）。克服策として、ルール整備の観点では、対面・紙媒体の参加チャネル維持を行政サービス提供指針に明記し後退させない。人的資源管理の観点では、自治体職員向けにAI活用と対面対応を組み合わせるファシリテーション研修を実施する。社会環境管理の観点では、住民向け相談窓口・出前講座を整備し、AIに不慣れな層の不安を解消する救済制度・透明化の仕組みを設ける。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマ × 公園緑地担当ペルソナでは、以下の 4 点が評価軸になると想定する。
 
 1. **「AI活用」と「情報ガバナンス」の両立論点が必須**: AI導入による効率化・利便性向上だけでなく、個人情報保護・AI出力の精度検証を 5 管理の言語で対で論じる。導入効果のみを書く論文は評点が低い
 2. **「管理行為」の明示が必須**: 技術導入（AI点検支援・チャットボット・デジタルツイン）だけでなく、ルール整備（AI関連法の明確化・行政サービス提供指針）と体制再設計（分野横断統括機関・相談窓口機能）を必ず含める
 3. **「情報 × 社環」「経済性 × 人資」のトレードオフが頻出**: 公園緑地固有のトレードオフ（利用者サービス向上のためのデータ活用 vs 個人情報保護の厳格化・AI活用ツール導入コスト vs 技術職員不足）を具体的に論じると、他分野担当との差別化が図れる
-4. **「市民・指定管理者との合意形成」が公園緑地版の独自論点**: 公園は市民の日常生活に密着し、AIを介した情報発信・意見集約への住民の受け止め方が他インフラと異なる。代替チャネルの確保と市民協働の仕組みを組み込む構造が高評価につながる
+4. **「市民・指定管理者との合意形成」が公園緑地版の独自論点**: 公園は市民の日常生活に密着し、AIを介した情報発信・意見集約への住民の受け止め方が他インフラと異なる。代替チャネルの確保と市民協働の仕組みを組み込む構造が説得力につながる
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-5) — 公園施設維持管理・基本計画策定で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-5) — 公園緑地特有の「情報 × 社環」「経済性 × 人資」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-5&utm_term=nf276b3f84e14) — 公園施設維持管理・基本計画策定で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r08-yosou-5&utm_term=nf276b3f84e14) — 公園緑地特有の「情報 × 社環」「経済性 × 人資」トレードオフの解決フレーム集
 
 ---
 

@@ -8,7 +8,8 @@ noteId: n0e692235f34f
 title: "令和7年度 総監記述式 模範論文｜自治体 技術基準担当版（少子高齢化）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体技術基準担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 技術基準"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 設計基準・標準仕様・積算基準の策定改定版** — 県の技術標準のナレッジ管理・周知を所管する人向け
   - **B 案: BIM/CIM・電子納品・技術情報 DB 整備版** — デジタル技術情報基盤の蓄積・継承を所管する人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、技術基準担当の業務に沿ったトレードオフの王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r07&utm_term=n0e692235f34f) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -244,11 +245,13 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **人的資源管理**: 技術情報基盤には判断の根拠・考え方を併記し、研修や OJT で教材として理解の継承を図る
 - **人的資源管理 × 経済性管理**: ベテランの暗黙知の記録を本人任せにせず、退職前の一定期間を知識移転の役割に位置づけ、再雇用や非常勤での関与を制度化し、記録は頻出・重要な判断に絞る
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
-- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（採点者は接続の論理性を見ています）。技術基準担当なら「簡素化・標準化したが、標準外の判断力や根拠理解の継承が進まない」という方向で書くと、(2) でデータベース化・継承基盤を導入する理由が明確になります
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。自己点検で確かめたいのは次の点です。
+
+- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（接続の論理性が問われるところです）。技術基準担当なら「簡素化・標準化したが、標準外の判断力や根拠理解の継承が進まない」という方向で書くと、(2) でデータベース化・継承基盤を導入する理由が明確になります
 - (2) では施策ごとに必ずトレードオフを書きます。技術基準担当の業務特性（基準改定・設計照査・積算・電子納品運用）に即したトレードオフを選ぶと説得力が増します（A案: 情報管理×経済性管理 / 安全管理×経済性管理、B案: 情報管理×人的資源管理 / 安全管理×経済性管理）
 - (3) では事業・組織の枠を超えた国家スケールの 2 施策（基準の標準化・電子化による発注者の省力化と地域建設業の技術力維持 / デジタル技術情報による発注者ノウハウの世代間継承）を①②③の構成で書ききります。②有効性と実現性には世界情勢・経済財政政策・厚生労働政策の動向を必ず言及します
 - 全体を通じて発注者の権限（基準の標準化・簡素化、設計照査ツールの整備、電子納品要領・CIM 活用方針の運用、発注者間の連携）を活かした施策を提示します。受注者任せではなく「発注者として何をするか」という視点が総監らしさの核心です
@@ -257,8 +260,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r07&utm_term=n0e692235f34f) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r07&utm_term=n0e692235f34f) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

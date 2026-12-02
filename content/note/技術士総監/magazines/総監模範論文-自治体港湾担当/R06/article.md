@@ -8,7 +8,8 @@ noteId: nabbf69816b36
 title: "令和6年度 総監記述式 模範論文｜港湾担当版（カーボンニュートラル）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 岸壁改良・水深増深事業版** — 新設・改良プロジェクトの経験が中心の人向け
 - AI・ドローン点検、LCA 補修、洋上風力対応岸壁整備、水素バンカリング、カーボンニュートラルポート（CNP）形成計画の組み合わせ方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの港湾版パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -61,7 +62,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r06&utm_term=nabbf69816b36) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -217,9 +218,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、代替燃料船の建造・運航コストが従来船より大幅に高く、中小規模の内航海運事業者が設備更新投資を単独で賄えない点である（**経済性管理 × 人的資源管理** の対立）。内航海運は中小・零細事業者が多く、支援がなければ市場の大部分が取り残される。代替燃料に習熟した船員の養成も急務で、人材不足が技術転換の速度を制約する。克服策として、グリーンイノベーション基金による建造補助を中小事業者にも重点配分し、船員の代替燃料教育を海技士養成カリキュラムに組み込む。国際安全規則の策定に日本が主導参加し、国内技術を国際標準に織り込むことで、技術輸出と国内市場の拡大を同時に実現する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) 現状取組を「個別施策の集合に留まる・定量管理の仕組みが未整備」と限界づけることで (2) の施策の必然性が立ちます。港湾版では「水中点検の CO2 を計測できていない」「船団燃料の排出量が工程別に把握されていない」など業務固有の限界を具体的に書くと説得力が増します
 - (2) では港湾業務特有のトレードオフを立てます。道路版の「経済性 × 社会環境」に加え、港湾版では「情報管理 × 安全管理」（水中映像の精度と危険作業の回避）や「経済性管理 × 安全管理」（電動建機の導入コストと燃料切れリスク）のような組み合わせが有効です
@@ -230,8 +233,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r06&utm_term=nabbf69816b36) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r06&utm_term=nabbf69816b36) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

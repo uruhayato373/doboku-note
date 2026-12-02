@@ -303,7 +303,7 @@
     },
     "/strategy/policy": {
       "kind": "page",
-      "question": "判断の共通方針は何か。"
+      "question": "判断の共通方針と、戦略文書はどれか。"
     },
     "/strategy/policy/[...path]": {
       "kind": "detail",

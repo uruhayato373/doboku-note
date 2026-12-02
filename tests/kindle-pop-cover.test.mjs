@@ -2,7 +2,8 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { buildKindlePopPrompt, kindleRatioOk, popErrors, popTexts, DEFAULT_FOOTER } from '../scripts/lib/kindle-pop-cover.mjs'
+import { buildKindlePopPrompt, kindleRatioOk, popCatalogErrors, popErrors, popTexts, DEFAULT_FOOTER } from '../scripts/lib/kindle-pop-cover.mjs'
+import { loadKindleCatalog } from '../scripts/lib/kindle-catalog.mjs'
 import { examPalette, loadImageRules } from '../scripts/lib/image-rules.mjs'
 import { KINDLE_BOOKS_ROOT, REPO_ROOT } from '../scripts/lib/repository-paths.mjs'
 
@@ -28,6 +29,38 @@ test('必須の文言が欠けた pop は生成しない', () => {
   assert.ok(popErrors(noRed).some((e) => e.includes('redBand')))
   assert.ok(popErrors({ ...POP, badge: ['R3〜R8'] }).some((e) => e.includes('badge')))
   assert.throws(() => buildKindlePopPrompt(noRed, loadImageRules(REPO_ROOT), 'x'))
+})
+
+test('表紙の文字が台帳の書名と食い違う pop は、Codex に頼む前に止める（2026-11-29 の作り直しの再発防止）', () => {
+  const book = { title: '技術士第一次試験 過去問完全解説【令和元年度 基礎・適性・専門（建設部門）】', subtitle: '令和元年度 基礎・適性・専門 全80問' }
+  const pop = { ...POP, kicker: '過去問完全解説', title: '技術士 第一次試験', titleSub: '基礎・適性・専門', badge: ['令和元', '3科目'], redBand: '令和元年度 本試験の全問を収録', navyBand: '基礎・適性・専門 全80問' }
+  assert.deepEqual(popCatalogErrors(pop, book), [])
+  // 元の本の文字が残った例
+  assert.ok(popCatalogErrors({ ...pop, badge: ['令和', '合本'] }, book).some((e) => e.includes('合本')))
+  assert.ok(popCatalogErrors({ ...pop, titleSub: '基礎科目', navyBand: '基礎科目 全35問' }, book).some((e) => e.includes('科目の範囲')))
+  assert.ok(popCatalogErrors({ ...pop, badge: ['令和2', '3科目'] }, book).some((e) => e.includes('令和2')))
+  assert.ok(popCatalogErrors({ ...pop, navyBand: '基礎・適性・専門 全70問' }, book).some((e) => e.includes('全70問')))
+  assert.ok(popCatalogErrors({ ...pop, title: '技術士 第二次試験' }, book).some((e) => e.includes('pop.title')))
+  assert.ok(popCatalogErrors({ ...pop, badge: ['令和元', '上巻'] }, book).some((e) => e.includes('上巻')))
+  // 範囲の書名は、範囲の中の年度なら通す
+  assert.deepEqual(popCatalogErrors({ ...POP, badge: ['令和8', '6年分'] }, { title: '技術士 建設部門 道路 模範解答集', subtitle: '令和3〜8年度' }), [])
+  assert.ok(popCatalogErrors(POP, null).length)
+})
+
+test('未提出の巻（draft・ready）の表紙の文字は台帳の書名と食い違わない', () => {
+  let checked = 0
+  const bad = []
+  for (const book of loadKindleCatalog().filter((b) => b.status === 'draft' || b.status === 'ready')) {
+    const file = join(KINDLE_BOOKS_ROOT, book.id, 'cover.json')
+    if (!existsSync(file)) continue
+    const { pop } = JSON.parse(readFileSync(file, 'utf8'))
+    if (!pop) continue
+    checked++
+    const errors = popCatalogErrors(pop, book)
+    if (errors.length) bad.push(`${book.id}: ${errors.join(' / ')}`)
+  }
+  assert.ok(checked > 0, '照合した巻が 0')
+  assert.deepEqual(bad, [])
 })
 
 test('縦横比が 5:8 から 1% を超えて外れた原本は採用しない', () => {

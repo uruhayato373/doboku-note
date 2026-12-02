@@ -13,7 +13,7 @@ import {
   STAGES, STAGE_LABELS, emptyCounts, tally,
   videoStatusToStage, siteDocToStage, noteToStage, coconalaStatusToStage,
   kindleStatusToStage,
-  igPackToStage,
+  igPackToStage, stageDetail,
 } from '../scripts/lib/content-lifecycle.mjs';
 import { publicationStage } from '../scripts/lib/content-registry.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -89,4 +89,19 @@ test('site / note / ig: 実体ベースの写像', () => {
   assert.equal(igPackToStage({ posted: { id: 'x' } }), 'published');
   assert.equal(igPackToStage({ posted: null, scheduled: true }), 'scheduled');
   assert.equal(igPackToStage({ posted: null }), 'draft');
+});
+
+test('stageDetail: 同じステージに入る状態を見分ける（ステージは変えない）', () => {
+  assert.equal(kindleStatusToStage('ready'), kindleStatusToStage('in_review'));
+  assert.equal(stageDetail('kindle', 'ready').label, '承認待ち');
+  assert.equal(stageDetail('kindle', 'in_review').label, '審査中');
+  assert.notEqual(stageDetail('kindle', 'ready').key, stageDetail('kindle', 'in_review').key);
+  assert.equal(stageDetail('kindle', 'live'), null);
+  assert.deepEqual(stageDetail('coconala', 'draft'), { key: 'draft', label: '下書き', attention: true });
+  assert.equal(stageDetail('coconala', 'paused', 'absence').label, '休止（不在）');
+  assert.equal(stageDetail('coconala', 'paused', 'retired').key, 'retired');
+  // 理由の無い休止は「廃止」へ黙って寄せず、人が見る行にする
+  assert.deepEqual(stageDetail('coconala', 'paused'), { key: 'paused', label: '休止（理由なし）', attention: true });
+  assert.equal(stageDetail('coconala', 'listed'), null);
+  assert.equal(stageDetail('note', 'draft'), null);
 });

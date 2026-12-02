@@ -8,7 +8,8 @@ noteId: nbca9de8b4e36
 title: "令和8年度 総監記述式 模範論文｜自治体 下水道担当版（気候変動適応・浸水対策／R8予想①）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体下水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 下水道担当"
@@ -32,7 +33,7 @@ cover:
 - 当テーマ × 自治体 下水道担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 浸水対策・雨水管渠整備版** — 雨水管渠・調整池の整備・改良プロジェクト経験が中心の方向け
   - **B 案: グリーンインフラ・流出抑制版** — 雨水浸透・貯留やグリーンインフラの制度運用経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点）
+- 読み手の視点での自己点検（R8 予想特有の論点）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -211,7 +212,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、分散した小規模施設の維持管理が手間に比して採算が合わず、担い手が定着しないことである。担い手が消滅すれば施設は目詰まりで機能を失う（**人的資源管理 × 経済性管理** の対立）。克服策として、ルール整備の観点では、流出抑制施設の維持管理を地域事業者に委ねる包括委託の枠組みを整え、機能維持の成果に応じた支払い方式を導入する。人的資源管理の観点では、清掃作業員から機能診断技術者への育成プログラムを地場業界団体と共同で運営し、デジタル診断人材を地域内で育てる。体制再設計の観点では、複数の流出抑制施設を流域単位で束ねて委託ロットを確保し、地域事業者の継続的な収益基盤を成立させる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定する。
 
@@ -224,8 +227,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r08-1) — 浸水対策・流出抑制で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r08-1) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r08-1&utm_term=nbca9de8b4e36) — 浸水対策・流出抑制で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r08-1&utm_term=nbca9de8b4e36) — 各トレードオフの解決フレーム集
 
 ---
 

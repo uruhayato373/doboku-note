@@ -8,7 +8,8 @@ noteId: ne001e519f261
 title: "令和5年度 総監記述式 模範論文｜自治体 都市計画担当版（SWOT・戦略立案）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体都市計画担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 都市計画"
@@ -35,7 +36,7 @@ cover:
 - 「組織として継続的にアウトプットを出す主体」の描き方と、組織種別で変わる SWOT 項目の立て方
 - A 案・B 案それぞれの 3 戦略をクロス（S×O / W×O / W×T）で立案する構成
 - 各戦略で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -81,7 +82,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r05&utm_term=ne001e519f261) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -264,9 +265,11 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **障害と克服策**（トレードオフ）: 人的資源管理 × 情報管理 の観点では、事例集の整備には熟練職員の工数が必要で繁忙期と重なると業務が輻輳し、権利者情報・事業収支等の機密情報のデータベース化には情報漏洩防止とアクセス管理が課題となる。経済性管理 × 社会環境管理 の観点では、補助対象事業費の上限引き上げ交渉が必要だが、見通しが立たない段階で変動分を地権者・市の負担と明示すると事業合意が崩れかねない。これに対し、事例集の対象を難航事例・類例のない補助申請事案に絞り短期集中で完成させ、データベースはアクセス制限付きサーバー、権利者個人情報は別系統で厳格管理する。事業費変動リスクは国・県との制度運用改善協議を進めつつ、地権者には確定情報と変動可能性を峻別して説明する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) で「経営資源」「アウトプット」「業務プロセス」を明示することで R5 特有の組織視点が立ちます。都市計画行政は「計画策定」「制度運用」「事業コーディネート」の複合業務であるため、業務プロセスを「調査・分析」「計画策定・決定」「推進・評価」の三段で整理すると論旨が明確になります。
 - (2) SWOT は各 2 項目を厳守します。強み・弱みは内部要因（人材・データ・ノウハウ・スキル）、機会・脅威は外部要因（制度・国の財政支援・人口動態・市場環境）と区別します。都市計画行政の強みは「GISデータ蓄積量」「多機関調整実績」、弱みは「法制度知識の属人化」「財務分析スキルの不足」が典型です。
@@ -277,8 +280,8 @@ R5 の SWOT 分析は「組織として継続的にアウトプットを出す�
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r05) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r05) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r05&utm_term=ne001e519f261) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r05&utm_term=ne001e519f261) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
 
 ---
 

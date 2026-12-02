@@ -9,7 +9,8 @@ noteId: "n0c254f7d88d9"
 title: "令和8年度 総監記述式 模範論文｜自治体 上水道担当版（経済安保・供給網強靱化／R8予想⑥）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 上水道担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 浄水用薬品調達安定化・国内代替転換事業版** — 浄水場運転管理・薬品調達の実務経験が中心の方向け
   - **B 案: 管路資機材調達安定化・広域備蓄体制強化事業版** — 管路整備・資機材調達の実務経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・上水道担当に問われる経済安全保障対応の書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・上水道担当に問われる経済安全保障対応の書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -213,7 +214,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、地場製造業の高齢化・後継者不足が進み、育成支援を強化しても技能継承が需要の縮小速度に追いつかないことである（**人的資源管理 × 社会環境管理** の対立）。克服策として、ルール整備の観点では事業承継支援の優先枠を資機材製造業に設ける。体制再設計の観点では複数の中小製造業者による共同技能継承拠点を設け、単独企業では負担しきれない育成投資を業界横断で分散する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定する。
 
@@ -226,8 +229,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-6) — 管路更新・浄水場改修パターンで R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-6) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-6&utm_term=n0c254f7d88d9) — 管路更新・浄水場改修パターンで R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-6&utm_term=n0c254f7d88d9) — 各トレードオフの解決フレーム集
 
 ---
 

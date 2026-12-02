@@ -1090,8 +1090,28 @@ function resolvePlacementRaw(
 
   // 測量士（2026-10-28 に商品を公開・DN-0899）: 午後記述の分野別マガジンを主力にし、
   //   午後記述ガイドと午前の過去問（計算の基礎が重なる）には計算の型20 を本文中間に添える。
+  //   2026-12-02: 測量士補（surveyor-primary-*・surveyor-guide-assistant-*）は直前パックと過去問PDF、
+  //   午前（surveyor-gozen-*・surveyor-guide-gozen-bunya）は午前の過去問PDFと午前＋午後の合格パック。
+  //   新商品は公開前（noteUrl 空）のあいだ getMagazine が null を返すので、そのあいだは従来の午後マガジンを top に残し
+  //   （CTA ゼロページを作らない）、公開されたら自動で新しい枠へ切り替わる。
   if (slug.startsWith('surveyor-')) {
-    const keisan = slug === 'surveyor-guide-gogo-bunya' || slug.startsWith('surveyor-primary-');
+    if (slug.startsWith('surveyor-primary-') || slug.startsWith('surveyor-guide-assistant-')) {
+      const keisan = slug === 'surveyor-guide-assistant-keisan' || slug.startsWith('surveyor-primary-');
+      return {
+        top: slot(getMagazine('assistant-surveyor-chokuzen-pack') ? 'assistant-surveyor-chokuzen-pack' : 'surveyor-gogo-bunya-magazine', slug, 'top'),
+        inline: [
+          slot('assistant-surveyor-pdf', slug, 'inline-1'),
+          ...(keisan ? [slot('surveyor-keisan-20', slug, 'inline-2')] : []),
+        ],
+      };
+    }
+    if (slug.startsWith('surveyor-gozen-') || slug === 'surveyor-guide-gozen-bunya') {
+      return {
+        top: slot(getMagazine('surveyor-gozen-pdf') ? 'surveyor-gozen-pdf' : 'surveyor-gogo-bunya-magazine', slug, 'top'),
+        inline: [slot('surveyor-gozen-gogo-pack', slug, 'inline-1')],
+      };
+    }
+    const keisan = slug === 'surveyor-guide-gogo-bunya';
     return {
       top: slot(slug === 'surveyor-guide-study-plan' ? 'surveyor-gogo-pack' : 'surveyor-gogo-bunya-magazine', slug, 'top'),
       inline: keisan ? [slot('surveyor-keisan-20', slug, 'inline-1')] : [],

@@ -8,7 +8,8 @@ noteId: n6478ba1037d9
 title: "令和5年度 総監記述式 模範論文｜ゼネコン版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-ゼネコン
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"
@@ -35,7 +36,7 @@ cover:
 - 「大手の規模・技術蓄積 × 短期決算の制約」を、安全管理を中核軸として 3 戦略で立体化
 - A（自動化施工差別化）/ B（働き方改革・KM・CCUS）/ C（地域連携で担い手不足と資材高騰に対応）の 3 戦略パターン
 - 5 管理間トレードオフを「**安全×経済性×情報**」「**情報×人的資源×経済性**」「**経済性×社会環境×人的資源**」で立てる王道パターン
-- 採点者視点でのチェックポイント（5 項目）
+- 読み手の視点での自己点検（5 項目）
 
 ---
 
@@ -68,7 +69,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05&utm_term=n6478ba1037d9) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -109,7 +110,7 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 - **立場**: 工事部長（複数現場の総括、安全衛生管理、原価管理、技術調整）
 - **前提条件**: 不安定な時代の中で組織の持続的発展戦略が必要、2024 年問題への対応・脱炭素・DX 需要への対応が急務
 
-ゼネコンペルソナの他の組織パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05) を参照してください。
+ゼネコンペルソナの他の組織パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05&utm_term=n6478ba1037d9) を参照してください。
 
 ## A 案 設問（１）組織の概要
 
@@ -231,22 +232,24 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **③障害と克服策**: 経済性管理の観点では、共同利用・共同調達・教育投資の利益配分や責任分担で他社と摩擦が生じやすいため、運営規約・配分式・撤退条件を文書化し、小規模案件で運用検証してから拡大する。社会環境管理の観点では、大手主導の連携は中小の主体性を奪う懸念があるため、運営委員会を地域中小も含む合議制とする。人的資源管理の観点では、支店間・地域間の人材融通は本人のキャリア意向と衝突しうるため、本人の同意を前提に出向ベースで運用する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 ゼネコン版は「大手の規模・技術蓄積 × 短期決算の制約」を、安全管理を中核軸として 3 戦略で立体化する。採点者がチェックする 5 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 ゼネコン版は「大手の規模・技術蓄積 × 短期決算の制約」を、安全管理を中核軸として 3 戦略で立体化する。自己点検で確かめたい 5 点：
 
 - (1) 組織概要では「大手ゼネコン」「土木支店」「全国ネットワーク」「労災ゼロの安全衛生体制」を前提として明示し、(2) の SWOT 8 項目の根拠とする
-- (2) では強み・弱みに「四半期決算プレッシャー」「現場分散」など大手特有の弱みを書く。きれい事だけだと採点者から見て表層的
+- (2) では強み・弱みに「四半期決算プレッシャー」「現場分散」など大手特有の弱みを書く。きれい事だけだと読み手から見て表層的
 - (3) では A/B/C を選ぶのが定石。D（撤退）は大手では選びにくく、C（地域連携）で大手の責任ある立場を示すのが論文として強い
 - 各戦略で必ず **異なる管理間のトレードオフ** を書く（同一管理内のトレードオフは R5 問題文の指示違反）。ゼネコン版では「**安全 × 経済性 × 情報**」の三角形を主軸に、戦略 1 で必ず安全管理を主役に置く
-- SWOT 8 項目は戦略でほぼ全て活用する。立てたが使われない項目があると「SWOT を使い切っていない」と採点者から減点される
+- SWOT 8 項目は戦略でほぼ全て活用する。立てたが使われない項目があると「SWOT を使い切っていない」と読み手に伝わってしまう
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05) — 必須科目の問題文全文と SWOT 分析の前文・図、他ペルソナの模範論文例
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05) — 段階的実施・合意形成などのフレーム集
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05&utm_term=n6478ba1037d9) — 必須科目の問題文全文と SWOT 分析の前文・図、他ペルソナの模範論文例
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r05&utm_term=n6478ba1037d9) — 段階的実施・合意形成などのフレーム集
 
 ---
 

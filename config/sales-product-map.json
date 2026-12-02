@@ -650,6 +650,27 @@
         },
         {
           "names": [
+            "測量士補｜過去問PDF"
+          ],
+          "productId": "article:assistant-surveyor-pdf",
+          "note": "（¥1,480・2026-12-02）"
+        },
+        {
+          "names": [
+            "測量士補｜直前暗記ノート"
+          ],
+          "productId": "article:assistant-surveyor-anki-note",
+          "note": "（¥980・2026-12-02）"
+        },
+        {
+          "names": [
+            "測量士 午前｜過去問PDF"
+          ],
+          "productId": "article:surveyor-gozen-pdf",
+          "note": "（¥1,480・2026-12-02）"
+        },
+        {
+          "names": [
             "1級舗装 応用試験 選択問題（問2〜5）の頻出論点"
           ],
           "productId": "article:pavement-1-sentaku-hinshutsu",
@@ -968,7 +989,8 @@
         },
         {
           "names": [
-            "総監口頭試験 完全準備システム｜想定25問と立場別回答例"
+            "総監口頭試験 完全準備システム｜想定25問と立場別回答例",
+            "総監口頭試験 完全準備システム｜筆記合格発表から本番までのロードマップと4領域・計25問の想定問答バンク"
           ],
           "productId": "article:tankan-oral-complete"
         },
@@ -1070,14 +1092,14 @@
     {
       "id": "coconala",
       "label": "ココナラ（type: article・非 note チャネル・2026-07-16〜）",
-      "note": "productId は `coconala:<serviceId>` 形式（接頭辞でチャネル判別＝`channel` フィールドは持たない）。\n入力ソースが note と異なる: note ダッシュボードの貼付ではなく、`data/coconala/orders.json`\n（`/coconala-order` が受注時に追記）から月次で転記する。`status: 'closed'`（または `delivered`）の\nレコードだけを sales.json へ移し、`price` は orders.json の `priceYen`（手数料差引前）をそのまま使う。\nアーカイブ済み（2026-08-05 の統廃合で恒久廃止・新規売上は発生しない）:\n`coconala-bunseki-pdf`（出題分析）／`coconala-1kyu-kakomon-pdf`・`coconala-2kyu-kakomon-pdf`（過去問模範答案）／\n`coconala-1kyu-gakka-pdf`・`coconala-2kyu-gakka-pdf`（学科記述攻略）。\n過去の売上を転記する場合は productId をそのまま使う（id はカタログに残っており `check-coconala-wiring` も通る）。\n分析・学科攻略はフルパックに、過去問模範答案は模範答案セットに統合された。\nid の実在は `npm run check-coconala-wiring` が pre-commit で機械検証する（カタログに無い `coconala:*` は commit を止める）。命名規則 → `.claude/knowledge/reference/sales-tracking.md`、運用 SSOT → `.claude/knowledge/reference/coconala-operations.md`",
+      "note": "productId は `coconala:<serviceId>` 形式（接頭辞でチャネル判別＝`channel` フィールドは持たない）。\n入力ソースが note と異なる: note ダッシュボードの貼付ではなく、`data/coconala/orders.json`\n（`/coconala-order` が受注時に追記）から月次で転記する。`status: 'closed'`（または `delivered`）の\nレコードだけを sales.json へ移し、`price` は orders.json の `priceYen`（手数料差引前）をそのまま使う。\nアーカイブ済み（2026-08-05 の統廃合で恒久廃止・新規売上は発生しない）:\n`coconala-bunseki-pdf`（出題分析）／`coconala-1kyu-kakomon-pdf`・`coconala-2kyu-kakomon-pdf`（過去問模範答案）／\n`coconala-1kyu-gakka-pdf`・`coconala-2kyu-gakka-pdf`（学科記述攻略）。\n過去の売上を転記する場合は productId をそのまま使う（id はカタログに残っており `check-coconala-wiring` も通る）。\n分析・学科攻略はフルパックに、過去問模範答案は模範答案セットに統合された。\nid の実在は `npm run check-coconala-wiring` が pre-commit で機械検証する（カタログに無い `coconala:*` は commit を止める）。命名規則 → `.claude/knowledge/reference/sales-tracking.md`、運用 SSOT → `.claude/knowledge/reference/coconala-operations.md`\n価格はここに書かない（正本は config/products.json）。出品中・下書きの id も同じ `coconala:<serviceId>` の形で記録する。",
       "entries": [
         {
           "names": [
             "経験記述 合格診断"
           ],
           "productId": "coconala:coconala-shindan",
-          "note": "coconala-shindan（¥1,500）",
+          "note": "coconala-shindan",
           "examples": [
             "coconala-shindan"
           ]
@@ -1087,7 +1109,7 @@
             "経験記述 添削（2テーマセット）"
           ],
           "productId": "coconala:coconala-tensaku-set",
-          "note": "coconala-tensaku-set（¥6,000）",
+          "note": "coconala-tensaku-set",
           "examples": [
             "coconala-tensaku-set"
           ]
@@ -1097,7 +1119,7 @@
             "経験記述 添削（4テーマセット）"
           ],
           "productId": "coconala:coconala-tensaku-4theme",
-          "note": "coconala-tensaku-4theme（¥12,000）",
+          "note": "coconala-tensaku-4theme",
           "examples": [
             "coconala-tensaku-4theme"
           ]
@@ -1108,7 +1130,7 @@
             "経験記述 答案作成（ヒアリング）"
           ],
           "productId": "coconala:coconala-sakusei",
-          "note": "（旧 ） coconala-sakusei（¥8,000）",
+          "note": "（旧 ） coconala-sakusei",
           "examples": [
             "coconala-sakusei"
           ]
@@ -1119,7 +1141,7 @@
             "経験記述 答案作成 4テーマ"
           ],
           "productId": "coconala:coconala-sakusei-4theme",
-          "note": "（旧 ） coconala-sakusei-4theme（**¥20,000**・2026-09-25 改定・旧¥16,000）",
+          "note": "（旧 ） coconala-sakusei-4theme",
           "examples": [
             "coconala-sakusei-4theme"
           ]
@@ -1129,7 +1151,7 @@
             "2級土木経験記述の書き方を骨子から指導します"
           ],
           "productId": "coconala:coconala-2kyu-sakusei",
-          "note": "coconala-2kyu-sakusei（¥7,000）",
+          "note": "coconala-2kyu-sakusei",
           "examples": [
             "coconala-2kyu-sakusei"
           ]
@@ -1139,7 +1161,7 @@
             "2級土木経験記述の全3テーマを骨子から指導します"
           ],
           "productId": "coconala:coconala-2kyu-sakusei-3theme",
-          "note": "coconala-2kyu-sakusei-3theme（¥10,000）",
+          "note": "coconala-2kyu-sakusei-3theme",
           "examples": [
             "coconala-2kyu-sakusei-3theme"
           ]
@@ -1149,7 +1171,7 @@
             "1級 経験記述 模範答案セット PDF"
           ],
           "productId": "coconala:coconala-kanseitoan-pdf",
-          "note": "coconala-kanseitoan-pdf（**¥5,500**・2026-09-23 改定・旧¥5,000）",
+          "note": "coconala-kanseitoan-pdf",
           "examples": [
             "coconala-kanseitoan-pdf"
           ]
@@ -1159,7 +1181,7 @@
             "2級 経験記述 模範答案セット PDF"
           ],
           "productId": "coconala:coconala-2kyu-kanseitoan-pdf",
-          "note": "coconala-2kyu-kanseitoan-pdf（**¥5,000**・2026-09-23 改定・旧¥4,000）",
+          "note": "coconala-2kyu-kanseitoan-pdf",
           "examples": [
             "coconala-2kyu-kanseitoan-pdf"
           ]
@@ -1169,7 +1191,7 @@
             "1級 二次 予想模擬試験 PDF"
           ],
           "productId": "coconala:coconala-1kyu-moshi-pdf",
-          "note": "coconala-1kyu-moshi-pdf（**¥3,500**・2026-09-23 改定・旧¥2,500）",
+          "note": "coconala-1kyu-moshi-pdf",
           "examples": [
             "coconala-1kyu-moshi-pdf"
           ]
@@ -1179,7 +1201,7 @@
             "2級 二次 予想模擬試験 PDF"
           ],
           "productId": "coconala:coconala-2kyu-moshi-pdf",
-          "note": "coconala-2kyu-moshi-pdf（**¥3,000**・2026-09-23 改定・旧¥2,000）",
+          "note": "coconala-2kyu-moshi-pdf",
           "examples": [
             "coconala-2kyu-moshi-pdf"
           ]
@@ -1189,7 +1211,7 @@
             "1級 二次 教材フルパック PDF"
           ],
           "productId": "coconala:coconala-1kyu-full-pdf",
-          "note": "coconala-1kyu-full-pdf（**¥12,000**・2026-09-23 改定・旧¥10,000）",
+          "note": "coconala-1kyu-full-pdf",
           "examples": [
             "coconala-1kyu-full-pdf"
           ]
@@ -1199,7 +1221,7 @@
             "2級 二次 教材フルパック PDF"
           ],
           "productId": "coconala:coconala-2kyu-full-pdf",
-          "note": "coconala-2kyu-full-pdf（**¥10,000**・2026-09-23 改定・旧¥7,000）",
+          "note": "coconala-2kyu-full-pdf",
           "examples": [
             "coconala-2kyu-full-pdf"
           ]
@@ -1209,7 +1231,7 @@
             "1級 二次 プレミアム（教材＋添削）"
           ],
           "productId": "coconala:coconala-1kyu-premium",
-          "note": "coconala-1kyu-premium（**¥17,000**・2026-09-23 改定・旧¥15,000・週1枠）",
+          "note": "coconala-1kyu-premium",
           "examples": [
             "coconala-1kyu-premium"
           ]
@@ -1219,7 +1241,7 @@
             "経験記述 AI設計キット（DL）"
           ],
           "productId": "coconala:coconala-civil-keiken-kit",
-          "note": "coconala-civil-keiken-kit（¥8,000）",
+          "note": "coconala-civil-keiken-kit",
           "examples": [
             "coconala-civil-keiken-kit"
           ]
@@ -1229,7 +1251,7 @@
             "総監 出題テーマ分析 PDF"
           ],
           "productId": "coconala:coconala-sokan-bunseki-pdf",
-          "note": "coconala-sokan-bunseki-pdf（¥2,500）",
+          "note": "coconala-sokan-bunseki-pdf",
           "examples": [
             "coconala-sokan-bunseki-pdf"
           ]
@@ -1239,7 +1261,7 @@
             "RCCM 択一 予想50問＋一問一答 PDF"
           ],
           "productId": "coconala:coconala-rccm-takuitsu-pdf",
-          "note": "coconala-rccm-takuitsu-pdf（¥3,000・2026-09-23 新設）",
+          "note": "coconala-rccm-takuitsu-pdf",
           "examples": [
             "coconala-rccm-takuitsu-pdf"
           ]
@@ -1249,7 +1271,7 @@
             "技術士 口頭試験 想定問答 PDF"
           ],
           "productId": "coconala:coconala-pe-oral-pdf",
-          "note": "coconala-pe-oral-pdf（¥3,500・同上）",
+          "note": "coconala-pe-oral-pdf",
           "examples": [
             "coconala-pe-oral-pdf"
           ]
@@ -1259,7 +1281,7 @@
             "RCCM 問題I テンプレ＋記入例 PDF"
           ],
           "productId": "coconala:coconala-rccm-mondai1-pdf",
-          "note": "coconala-rccm-mondai1-pdf（¥4,500・同上）",
+          "note": "coconala-rccm-mondai1-pdf",
           "examples": [
             "coconala-rccm-mondai1-pdf"
           ]
@@ -1269,7 +1291,7 @@
             "コンクリート主任技士 小論文 PDF"
           ],
           "productId": "coconala:coconala-cce-essay-pdf",
-          "note": "coconala-cce-essay-pdf（¥3,000・同上）",
+          "note": "coconala-cce-essay-pdf",
           "examples": [
             "coconala-cce-essay-pdf"
           ]
@@ -1279,7 +1301,7 @@
             "コンクリート主任技士 択一直前パック PDF"
           ],
           "productId": "coconala:coconala-cce-takuitsu-pdf",
-          "note": "coconala-cce-takuitsu-pdf（¥3,500・同上）",
+          "note": "coconala-cce-takuitsu-pdf",
           "examples": [
             "coconala-cce-takuitsu-pdf"
           ]
@@ -1289,7 +1311,7 @@
             "技術士 口頭試験 想定質問作成"
           ],
           "productId": "coconala:coconala-pe-oral-qa",
-          "note": "coconala-pe-oral-qa（¥5,000・同上・週2枠）",
+          "note": "coconala-pe-oral-qa",
           "examples": [
             "coconala-pe-oral-qa"
           ]

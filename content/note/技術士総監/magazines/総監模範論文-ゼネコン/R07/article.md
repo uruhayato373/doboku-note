@@ -8,7 +8,8 @@ noteId: na742409b8d49
 title: "令和7年度 総監記述式 模範論文｜ゼネコン版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-ゼネコン
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"
@@ -35,7 +36,7 @@ cover:
 - 「2024 年問題 × 担い手不足 × 自動化」の三角形を中核に据える構成
 - 自動化建機・遠隔施工と外国人技能者の体系的活用（多言語安全教育・特定技能 2 号）の組合せ
 - 5 管理間トレードオフを「**経済性×安全×人的資源**」「**人的資源×安全×経済性**」「**安全×人的資源×経済性**」「**情報×経済性**」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -68,7 +69,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07&utm_term=na742409b8d49) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -106,7 +107,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **立場**: 工事部長（複数現場の総括、安全衛生管理、原価管理、技術調整）
 - **前提条件**: 2024 年問題（時間外労働規制）への対応中、若手離職が継続、外国人技能実習生・特定技能の活用拡大、自動化建機は部分導入段階
 
-ゼネコンペルソナの他の組織パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07) を参照してください。
+ゼネコンペルソナの他の組織パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07&utm_term=na742409b8d49) を参照してください。
 
 ## A 案 設問（１）事業や組織の内容と少子高齢化への対応状況
 
@@ -226,9 +227,11 @@ ICT 施工は土工・舗装で効果が高いが、橋梁上部工・トンネ�
 
 **③重大な障害と克服策**: 最も重大な障害は、データの標準化・連携が不十分なまま AI・DX を推進すると情報の分断や誤活用が生じる点である。加えて、IT 投資余力の乏しい中小企業と大手との生産性格差が拡大しうる。克服策として、データ定義・管理ルールを省庁横断で統一して段階的に連携を拡大し（情報管理）、中小企業向けの補助・税制優遇・公的クラウドで導入障壁を下げる（経済性管理）。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 ゼネコン版は「2024 年問題 × 担い手不足 × 自動化」の三角形を中核に書く。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R7 ゼネコン版は「2024 年問題 × 担い手不足 × 自動化」の三角形を中核に書く。自己点検で確かめたい 4 点：
 
 - (1) 既存施策（ICT 施工・週休 2 日・外国人活用）の限界を率直に明示することで、(2) の自動化建機の必然性が立つ
 - (2) では各施策で必ずトレードオフを書く。ゼネコン版では「安全管理」が常に中核のトレードオフ要因になるのが特徴
@@ -239,8 +242,8 @@ R7 ゼネコン版は「2024 年問題 × 担い手不足 × 自動化」の三�
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07&utm_term=na742409b8d49) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r07&utm_term=na742409b8d49) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

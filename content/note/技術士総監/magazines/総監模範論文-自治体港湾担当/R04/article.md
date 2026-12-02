@@ -8,7 +8,8 @@ noteId: ne72c937ea310
 title: "令和4年度 総監記述式 模範論文｜港湾担当版（DX推進）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 港湾行政特有のトレードオフ（安全管理 × 経済性管理、情報管理 × 人的資源管理）を設問ごとに明示する方法
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -65,7 +66,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r04&utm_term=ne72c937ea310) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -259,7 +260,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: 第 1〜2 年度は成果物形式を「デジタル出来形管理または従来方式＋デジタル化移行計画提出」の選択制とし、全業者が参加しやすい経過措置を設ける。並行して県主催の港湾 BIM・マルチビーム測量研修を地元業者向けに年 2 回開催（国交省の港湾整備 DX 推進補助を活用）し、地域業者の能力を段階的に底上げする。市場の対応力向上を確認しながら義務化比率を段階的に引き上げることで、経済性管理（価格競争の維持）と社会環境管理（地元業者の受発注機会の確保）のバランスを保つ。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用が(3)の最大障害につながる伏線になります。** 港湾版ではデータ品質のばらつき・熟練職員の暗黙知・委託業者の能力格差が副作用として機能します。
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、単なる電子化・測量機器の高度化と区別します。** 水中カメラ・音響測深機の導入は「デジタル技術の利用」、意思決定・台帳管理の変革が「DX」です。
@@ -272,8 +275,8 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r04&utm_term=ne72c937ea310) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r04&utm_term=ne72c937ea310) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

@@ -1,9 +1,10 @@
 ---
 name: reference_ci_quality_gate_fixes
-description: "CI・workflow の罠。quality:audit:ci 赤の修復(content-quality-ratchet/note-funnel)・WASM actionlint の plain scalar クラッシュ・scheduled workflow は main 版・素の npm ci は ERESOLVE(.npmrc 解消済み)・cta:pack-top lint 衝突は解消済み"
+description: "CI・workflow の罠。quality:audit:ci 赤の修復(content-quality-ratchet/note-funnel)・WASM actionlint の plain scalar クラッシュ・scheduled workflow は main 版・素の npm ci は ERESOLVE(.npmrc 解消済み)・cta:pack-top lint 衝突は解消済み／encrypted-state CI 化で踏んだ罠 — rclone の不在キー exit 0 / worktree で npm install すると symlink が実体化 / import 時の profile 解決が CI オフライン検査を落とす / redact が公開鍵を伏せる / zsh の env $VAR / Business Suite の marker は asset_id／暗号化 storageState の hosted CI は coconala/a8/note(traffic) のみ成立。google/instagram/kdp/afb/x は不可。IGはGraph API不使用。Obsidian日次記録の実体(obsidian repoのActions)を含む"
 metadata:
   type: reference
 ---
+
 `Pre-merge check` の `build` が赤い時、多くは `npm run quality:audit:ci` の個別チェック失敗。個別再現＝各 npm script を直接実行（`quality-audit.mjs` の `npm:` フィールド参照）。2026-07-23 に頻出2ゲートを修復した手順:
 
 **content-quality-ratchet**（`check-content-quality:ci` = `lint-mdx-mobile.mjs --all --baseline --ci`）
@@ -73,5 +74,40 @@ GitHub Actions の **scheduled（cron）workflow はデフォルトブランチ 
 
 **現在は解消**: `scripts/checks/check-note-magazine-cta.mjs:21-26,73-80` が `<!-- cta:pack-top -->` / `<!-- cta:pack-top-light -->` ブロック内を免除（`inPackTop`）。2026-09-22 実測で `cta:pack-top` 224 本・`cta:pack-top-light` 3 本・`cta:*-mokuji` 875 本が check-note-funnel と pre-commit を全通過。
 
-**How to apply:** この衝突を理由に作業を止めない。ただし**同一行に ¥ を書くと今も落ちる**（価格正本は `src/lib/note-magazines.ts`）。`cta:pack-top-light` は config に無い手書き 3 本で `wire-note-funnel-cta --sync-managed` では保守されない（手で直す）。関連 [[project_r8_yosou_full_matrix_2026_07]]
+**How to apply:** この衝突を理由に作業を止めない。ただし**同一行に ¥ を書くと今も落ちる**（価格正本は `src/lib/note-magazines.ts`）。`cta:pack-top-light` は config に無い手書き 3 本で `wire-note-funnel-cta --sync-managed` では保守されない（手で直す）。関連 [[project_kettei2026_r8_evergreen]]
 - develop の audit が `asset-hydrate --group kindle-dist`（など private R2 の復元）で数件だけ「R2 取得に失敗」になるときは、R2 へ上げた後の `.claude/state/assets/manifest.json` の更新がコミットされていない疑いを先に見る（2026-11-10 d-00〜d-03・別セッションが 08:03 に offload して manifest を作業ツリーに残したまま）。手元の実物・manifest の作業ツリー差分・products/catalog の SHA を照合し、一致すれば manifest だけ pathspec でコミット。asset-offload --skip-existing は dry-run ではスキップ判定しない。
+
+## CI暗号state（旧 reference_ci_encrypted_state_gotchas）
+
+2026-09-21（PR #549/#550）の実測。
+
+- **rclone `cat` / `lsjson` は存在しないキーでも exit 0**（空出力 / `[]`）。S3 互換に見せるアダプタ（`scripts/lib/rclone-s3-adapter.mjs`）は `[]` を NoSuchKey/NotFound に写像しないと `JSON.parse('')` で「Unexpected end of JSON input」になる。CAS（IfMatch）は rclone に無い
+- **worktree で `npm install` すると node_modules の symlink が 985MB の実体コピーに化ける**。復元は `rm -rf node_modules && ln -s <main>/node_modules`。未マージの依存は main で `npm install --no-save` して全 worktree に見せる
+- **共有セッション lib（note-browser / coconala-session）は import 時に `resolveProfileDir` を呼んではいけない**。CI の quality-audit（ci:true の check-coconala-blog・unit-tests）が browser を開かないのに CI 判定で落ちた。profile は launch の瞬間に解決（`profileDir()`）。回帰テストは `tests/playwright-auth-ci-gate.test.mjs`
+- **`redactAuthDiagnostic` は 40 字超の英数字列を全部伏せる**ので age の公開 recipient（`age1…`）まで `[REDACTED]` になり keygen の出力が使えなかった。`keyHint === 'recipient'` で除外
+- **zsh は `env $VAR cmd` の `$VAR` を word-split しない**。「CI 模擬で collector を回した」つもりが実はローカル profile で動いていた。env は 1 行に直書きする（または `${=VAR}`）
+- **Business Suite（instagram）の `auth:status` は旧 marker（ハンドル/ページ名）だと常に `unknown`**。プランナー本文にアカウント名が出ない（img/aria）。ログイン済みなら URL に `asset_id=<ページ ID>` が付くので、それを marker にする（`ig-account.json businessSuite.assetId`）
+- **`verify-ig-status` の exit 2 はドリフト（正常動作）**。慢性（published_UNrecorded 47）なので workflow では収集成功扱いにし、exit 1（ライブ取得失敗）だけ失敗にする
+- 既存 write スクリプトの「dry-run」は下書き保存＝それ自体が書き込み。plan hash を dry-run 出力から取る設計は成立しない → repo の inputs ハッシュで決める
+
+**Why:** どれも「緑に見えて実は別のものを検査していた」型。**How to apply:** encrypted-state / ops-write を触るとき、CI 模擬は env を直書きし、offline 検査を `GITHUB_ACTIONS=true` で回して import が通るか見る。
+
+## CI暗号化state（旧 project_ci_encrypted_state_login_collectors）
+
+2026-09-21 に 3 PR を起票（#548 API 経路・#549 encrypted-state 基盤・#550 書き込み。#550 は #549 に積む）。ユーザー決定: self-hosted runner ではなく暗号化 state を hosted CI へ、X は投稿も Playwright で頻度ゲート付き、書き込みも CI（承認は dispatch の plan hash / 承認済みキュー）。**Instagram は Meta の利用制限で Graph API トークンを発行できない**ため、照合（verify-ig-status）も予約投稿（publish-ig-bs）も Business Suite セッションの Playwright で CI 化（Graph API 系コードは dispatch 専用で待機）。
+
+**設計の核**: Mac の `auth:export` が storageState を age 暗号化して private R2 `auth-state/<svc>/{state.age,state.prev.age,manifest.json}` へ（転送は rclone `doboku-r2`・Mac に R2 key を置かない方針を維持）。CI は `auth:ci-restore` で RUNNER_TEMP 配下に復元。resolver が CI を自動検出し、`DOBOKU_AUTH_SESSION_MODE=encrypted-state` + tmp root + allowlist（`ci.readOnlyScripts` / `writeScripts` は `DOBOKU_CI_WRITE_PLAN_SHA256` 必須）以外は拒否。plan hash は**ブラウザを開かず repo の inputs から**決める（ops-write）。X は queue 項目の hash。identity は Mac の auth root `age/identity.txt`（0600）と Secret のみ、公開 recipient はレジストリに commit 済み。
+
+**実 CI の結論（2026-09-21・全サービス export 後に canary）**: hosted runner（datacenter IP・headless Chrome）で成立したのは **coconala（全工程・毎回緑）・a8（3 レポート。period-daily は headless で期間入力欄が見つからず対象外）・note（traffic・添付 live 615 本 67 分・会員限定。売上 note-sales-fetch は購入者一覧のパスワード再確認で ABORT＝ローカル儀式）** の 3 つだけ。**google と instagram（Business Suite）は CI で 1 回使った直後に Google/Meta がセッションを全面失効（Mac も CI 書き戻しも expired）**、kdp は Amazon が再認証要求（Mac も失効）、x は「セキュリティ検証の実行」ボット挑戦、afb は別プロセスへ持ち出せない。これらは `ci.enabled:false`。brain はユーザー決定で撤退（CI 対象外）。残す経路は Mac 自身を self-hosted runner にする以外に無い。cron: a8 月・coconala 火・note 水（06:20 JST）。
+
+**Why:** 計測の欠落（sales/kdp/coconala/A8/GSC UI の freshness 赤）はローカル儀式依存が原因。ログインだけ人が残し、以後の定期取得と承認済み書き込みを機械に渡す。
+
+**How to apply:** 「CI で authenticated が 1 回出た」を成功と呼ばず、**CI 実行後に Mac 側 `auth:status` が authenticated のままか**まで確認する。Google/Meta/Amazon 系は hosted CI に載せない。Mac 側セッションが失効したら `npm run auth:login -- --service <svc>` で回復（google/instagram/kdp は 2026-09-21 に失効中）。書き込み（ops-write / scheduled-publish）は基盤のみで canary 未実施。手順は handoff 2026-09-21。関連 [[reference_ci_quality_gate_fixes]]
+
+**2026-09-22 追記（証拠ベース再監査）**: cron は main に載ったが **event=schedule の実績は 0 件**、緑は全部 `workflow_dispatch`（canary）。「cron 稼働中」は誤り＝正しくは「cron 定義済み・初回 schedule 発火は未実証」。`check-workflow-health` は event を区別せず dispatch 成功が cron 停止を永久にマスクしていた（契約「手動成功による異常隠蔽」）→ PR #569 で `auditSchedule`（event=schedule のみで発火の有無/鮮度を判定）と workflow-health.json の schedule 契約を追加（設定する行が無くなり 2026-10-25 に撤去）。3 サービスは freshness ゲート（a8-report-due/coconala-analytics/sales-freshness 月次照合 ¥71,640 一致）が緑で記録に接続済み。**stats47 は実 schedule で GSC/ココナラ/afb が pass**しており「google は hosted CI 不可」は未確定（disabled は維持）。段階 4（実 schedule 起動）・5（別日連続 2 回）は翌日以降観測＝handoff 2026-09-22。
+
+**2026-09-23 ユーザー決定: Instagram は Graph API を使わない**（Meta の制限が解けても戻さない）。`fetch-ig-insights` / `ig-graph-publish` は使わず、インサイトは欠測のまま扱う。照合・予約投稿は Playwright 経路のみ。
+
+## 統合: Obsidian 活動記録の実体（旧 obsidian_sync_routines・2026-08-05 実測）
+doboku-note の commit 進捗を Obsidian vault（`uruhayato373/obsidian`・private）へ日次記録する仕組みの**実体は obsidian リポジトリ側の GitHub Actions**（`github-activity-log.yml` 3時間おき＋日曜バックフィル、`weekly-progress.yml`）で、doboku-note 側には何も無いのが正常。認証は obsidian repo の `secrets.GH_PAT`、対象リポは `fetch.js` の `REPOS`（doboku-note・stats47）。旧 Claude Schedule routine 2本（`trig_015qRPqz…`・`trig_019xPxsZ…`）は消滅済み（404）＝「稼働中」と思って新規 routine を足さない。
+- **罠:** GitHub commits API は `sha` 無しだとデフォルトブランチ（main）だけ返す。日々の作業は develop に積むため昇格しない日の活動が静かに0件になる→`REPOS` を `{repo, branches:['main','develop']}` にしてブランチごとに取得しフル SHA で dedupe（obsidian repo `79415aa`）。「記録されていない」と言われたらまず cron 遅延とブランチの取りこぼしを疑う。動作確認 `gh api repos/uruhayato373/obsidian/contents/dairy/$(date +%F).md --jq .content | base64 -d`、手動発火 `gh workflow run github-activity-log.yml --repo uruhayato373/obsidian`。

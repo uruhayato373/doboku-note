@@ -237,6 +237,7 @@ const CoconalaOrderRow = z
     serviceId: z.string().min(1).describe('src/lib/coconala-services.ts の id'),
     talkroomId: z.string().regex(/^\d+$/).describe('トークルーム ID（取引の一意キー）'),
     priceYen: yen('販売額（手数料差引前）'),
+    tipYen: yen('おひねり（取引の合計額に含まれる。販売額とは別に書く）').optional(),
     grade: z.union([z.literal(1), z.literal(2)]).nullable().describe('級。級の無い商品は null'),
     status: z.enum(['received', 'delivered', 'revised', 'closed']).describe('received → delivered → revised → closed。received 以外は納品日時がある'),
     replyDueAt: isoTime('返信期限').nullable(),
@@ -1522,6 +1523,7 @@ export const CoconalaListings = z
           options: z.array(z.object({ title: z.string().min(1), priceYen: yen('オプションの価格'), deliveryDays: z.number().int().min(1) }).strict()),
           genreFacets: z.array(z.string().regex(/^\d+$/)),
           subscribable: z.boolean().optional().describe('定期購入（毎月の自動決済）で売る。テキストチャット・データ納品の出品だけ（2026-11-19）'),
+          checkboxGroups: z.record(z.string().min(1), z.array(z.string().min(1)).min(1)).optional().describe('カテゴリで増える必須のチェック欄（受講形式・用途・対応可能時間帯・レベル）。{ 見出し: [選ぶ項目] }（2026-11-30）'),
         })
         .strict(),
     ),

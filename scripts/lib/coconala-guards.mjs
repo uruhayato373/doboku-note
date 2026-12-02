@@ -138,8 +138,10 @@ export function reconcileOrders(snapOrders, logOrders) {
     if (s.serviceId && l.serviceId !== s.serviceId) {
       violations.push(`room ${s.talkroomId}: serviceId 不一致（記録 "${l.serviceId}" vs 実体 "${s.serviceId}"）`);
     }
-    if (typeof s.priceYen === 'number' && typeof l.priceYen === 'number' && s.priceYen !== l.priceYen) {
-      violations.push(`room ${s.talkroomId}: priceYen 不一致（記録 ${l.priceYen} vs 実体 ${s.priceYen}）`);
+    // 取引一覧の金額はおひねりを含む合計。記録の販売額（定価）とおひねりを足して比べる
+    const recorded = typeof l.priceYen === 'number' ? l.priceYen + (l.tipYen ?? 0) : null;
+    if (typeof s.priceYen === 'number' && recorded !== null && s.priceYen !== recorded) {
+      violations.push(`room ${s.talkroomId}: priceYen 不一致（記録 ${l.priceYen}${l.tipYen ? `＋おひねり ${l.tipYen}` : ''} vs 実体 ${s.priceYen}）`);
     }
     if (s.soldOn && l.date && s.soldOn !== l.date) {
       violations.push(`room ${s.talkroomId}: 販売日 不一致（記録 ${l.date} vs 実体 ${s.soldOn}）`);

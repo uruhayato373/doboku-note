@@ -8,7 +8,8 @@ noteId: nf758c94fddb8
 title: "令和7年度 総監記述式 模範論文｜公園緑地担当版（少子高齢化）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体公園緑地担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 都市公園施設の維持管理・老朽遊具更新版** — 維持管理・更新の発注経験が中心の人向け
   - **B 案: 都市公園新設・グリーンインフラ整備版** — 防災公園や新設公園の整備経験が中心の人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、公園緑地担当として総監らしいトレードオフを立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r07&utm_term=nf758c94fddb8) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -244,11 +245,13 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **情報管理**: 匿名加工・同意取得の標準手続きを整備し、医療・公園・介護のデータを連携する「地域包括ケアデータ基盤」でグリーンケアの効果検証を可能にする
 - **社会環境管理**: 厚生労働省・国土交通省・環境省の合同推進会議を設置し、省庁横断の補助制度を策定して縦割りの壁を解消する
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
-- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（採点者は「設問 (1) の問題点が設問 (2) の課題に論理的に接続しているか」を見ています）
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。自己点検で確かめたいのは次の点です。
+
+- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（確認したいのは「設問 (1) の問題点が設問 (2) の課題に論理的に接続しているか」という点です）
 - (2) では施策ごとに必ずトレードオフを書きます。公園緑地担当の業務特性に合ったペア（**経済性 × 安全管理**、**人的資源管理 × 経済性**、**安全管理 × 人的資源管理**、**経済性 × 社会環境管理**）を選び、道路・河川担当と異なる視点で差別化します
 - (3) では事業・組織の枠を超えた国家スケールの 2 施策を①②③の構成で書ききります。②有効性と実現性には世界情勢・経済財政政策・厚生労働政策の動向を必ず言及します
 - 全体を通じて発注者の権限（設計仕様への要求盛り込み・指定管理者への義務付け・Park-PFI 活用・広域連携）を活かした施策を提示します。「設計監督の立場でできること」と「国家施策として提言すること」の対比が論文の説得力を高めます
@@ -257,8 +260,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r07&utm_term=nf758c94fddb8) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r07&utm_term=nf758c94fddb8) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

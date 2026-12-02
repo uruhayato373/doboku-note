@@ -8,7 +8,8 @@ noteId: nf5f4b1485562
 title: "令和4年度 総監記述式 模範論文｜自治体 都市計画担当版（DX推進）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体都市計画担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 都市計画"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、都市計画行政での変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 都市計画行政特有の 5 管理間トレードオフ（コンパクト化の強制と住民合意・移転補償、GIS情報共有と個人情報保護）のパターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -76,7 +77,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r04&utm_term=nf5f4b1485562) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -270,7 +271,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 これらを実行するうえで最も重大な障害は、トレードオフとして、社会環境管理 × 人的資源管理の観点では、デジタル合意形成によって参加機会が広がる反面、地権者（特に高齢者）のデジタルリテラシーにばらつきがあるため、VRデジタル内覧やウェブ上の権利変換シミュレーションを使いこなせない地権者が合意形成から実質的に取り残され、合意形成の代表性・公平性を損なって後日の法的紛争リスクを高める点である。あわせて、経済性管理の観点では、特定ベンダーへのロックインが生じた場合、将来の運用コスト増大が事業費を圧迫するリスクがある。これに対し、克服策としては、デジタルツール導入後も対面説明会・紙書類の配布は廃止せず、デジタルと対面のハイブリッド運用を第1〜3年度の移行期間は継続する。地域支援員（地区の民生委員や地権者組合の若手後継者）を DX サポーターとして養成し、高齢地権者のスマートフォン操作を個別支援する仕組みを整備する。ベンダーロックイン対策は、調達段階で IFC・CityGML 等のオープンデータ形式での納品を要件に明示し、将来の移行コストを契約で担保する。国交省の PPP/PFI 推進補助金を活用し、初期整備費の 3 分の 2 を国費で賄う計画とする。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用が(3)の最大障害につながる伏線になります**
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、GIS 導入・CAD 化といった単なるデジタル化と明確に区別します**
@@ -283,8 +286,8 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r04&utm_term=nf5f4b1485562) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r04&utm_term=nf5f4b1485562) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

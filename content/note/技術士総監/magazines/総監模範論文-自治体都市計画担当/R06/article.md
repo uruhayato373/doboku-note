@@ -8,7 +8,8 @@ noteId: nfc3e05a10a2d
 title: "令和6年度 総監記述式 模範論文｜自治体 都市計画担当版（カーボンニュートラル）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体都市計画担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 都市計画"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 駅前市街地再開発事業版** — 面的整備・まちづくりプロジェクトの経験が中心の人向け
 - GIS・PLATEAU・都市モニタリング、PPP/PFI・民間活力導入、住民合意形成の組み合わせ方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -70,7 +71,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r06&utm_term=nfc3e05a10a2d) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -236,9 +237,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ---
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) 現状取組を「個別施策の集合に留まる」「定量的管理が未確立」と限界づけることで (2) の施策の必然性が立ちます。都市計画担当の場合、「コンパクト化の効果を数値で示せていない」「LCA 評価が未整備」という表現が有効です
 - (2) では都市計画担当ならではの権限（開発許可・都市計画決定・総合評価落札方式）を活かした施策の進め方を論じます。「GIS・PLATEAU を活用した定量管理」「ZEB 条件の仕様書への明記」「PPP/PFI スキームの活用」が王道の組み立てです
@@ -249,8 +252,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r06&utm_term=nfc3e05a10a2d) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r06&utm_term=nfc3e05a10a2d) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

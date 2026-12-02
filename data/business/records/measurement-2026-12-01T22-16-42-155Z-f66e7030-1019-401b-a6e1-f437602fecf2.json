@@ -1,0 +1,19 @@
+{
+  "kind": "measurement",
+  "qualification": "all",
+  "period": {
+    "startDate": "2026-10-01",
+    "endDate": "2026-10-31"
+  },
+  "channel": "operations",
+  "subject": "costYen",
+  "coverage": "complete",
+  "source": "固定費の表（config/operating-costs.json）の 4 項目: Claude（Anthropic・Max 20x） 36,113円・ChatGPT（OpenAI） 16,800円・Cloudflare（Pages・R2） 4,780円・note プレミアム 500円。表に無い費用（変動費・単発の購入）は含めない。record-operating-costs で記録。",
+  "values": {
+    "costYen": 58193
+  },
+  "supersedes": "data/business/records/measurement-2026-12-01T22-16-21-735Z-f0a30b46-5ed0-44ce-b4b0-420163b2ad6b.json",
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01T22:16:42.155Z",
+  "strategyHash": "871a000443a1eeecbbcd6ef4b4d08b61cc5ac1bd6b376f1574d4d884e8efc825"
+}

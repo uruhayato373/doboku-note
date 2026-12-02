@@ -25,7 +25,7 @@ cover:
 
 この教材は、技術士（総合技術監理部門）を持つ元・地方自治体の土木職（発注者）がつくっています。1級・2級土木施工管理技士にも自分で合格しており、受験者と同じ答案を書いた当事者です。
 
-総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「評価される書き方」を整理しています。
+総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「伝わりやすい書き方」を整理しています。
 
 **こんな人のための記事です**
 
@@ -38,10 +38,10 @@ cover:
 
 - 令和6年度 問題1 の試験問題（公式・再掲）— 設問1=品質管理／設問2=工程管理
 - 3工事のフル模範答案（主任技術者レベル）
-  - 想定工事①：プレキャストボックスカルバート据付工事
-  - 想定工事②：地盤改良工（深層混合処理工法）
-  - 想定工事③：河川 床固め・根固めブロック工
-- 設問1と設問2の書き分け／置換ガイド／採点者視点
+- 想定工事①：プレキャストボックスカルバート据付工事
+- 想定工事②：地盤改良工（深層混合処理工法）
+- 想定工事③：河川 床固め・根固めブロック工
+- 設問1と設問2の書き分け／置換ガイド／読み手の視点
 
 ---
 
@@ -197,7 +197,9 @@ R06 は品質管理（設問1）＋工程管理（設問2）の2テーマ必答�
 - **設問2**（工程）：遅延の原因（制約条件）と影響する工種、短縮・予防の手段を自分の現場の実態に置き換える
 - **数値**：【〇〇】 をすべて自分の現場の実数値に差し替える（設計値・管理基準値・施工実績値）
 
-## 採点者視点のチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 - 設問1（品質）と設問2（工程）が評価軸の異なる論点で書けているか。
 - 品質：確保すべき品質項目・規格値・試験方法が入っているか。
@@ -213,8 +215,8 @@ R06 は品質管理（設問1）＋工程管理（設問2）の2テーマ必答�
 
 **関連リンク**
 
-- 施工経験記述 出題傾向と対策（無料・doboku-note）: [施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r06&utm_content=civil-construction-2-secondary-experience-writing-guide)
-- 令和6年度 第2次検定（無料・doboku-note）: [令和6年度 第2次検定](https://doboku-note.com/exam/civil-construction-2/secondary/r06?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r06&utm_content=civil-construction-2-secondary-r06)
+- 施工経験記述 出題傾向と対策（無料・doboku-note）: [施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r06&utm_content=civil-construction-2-secondary-experience-writing-guide&utm_term=n66ad9f2e4630)
+- 令和6年度 第2次検定（無料・doboku-note）: [令和6年度 第2次検定](https://doboku-note.com/exam/civil-construction-2/secondary/r06?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r06&utm_content=civil-construction-2-secondary-r06&utm_term=n66ad9f2e4630)
 
 ---
 

@@ -43,10 +43,10 @@ test('上下水道・舗装・管工事・測量の教材と、複数資格向�
   for (const id of ['pe-water-supply', 'pavement', 'pipe-work', 'surveyor']) {
     assert.ok(catalog.find((exam) => exam.id === id)?.materials.length, `${id} に教材がある`);
   }
-  for (const id of ['pe-construction', 'pe-comprehensive-management', 'pe-water-supply']) {
+  // 業務内容の詳細と口頭の単独の添削は 2026-11-30 に休止し、各部門の月額の添削に含めた
+  for (const [id, monthly] of [['pe-construction', 'coconala-pe-construction-monthly'], ['pe-comprehensive-management', 'coconala-pe-sokan-monthly'], ['pe-water-supply', 'coconala-pe-water-monthly']]) {
     const support = catalog.find((exam) => exam.id === id).support.map((product) => product.id);
-    assert.ok(support.includes('coconala-pe-gyomu-tensaku'));
-    assert.ok(support.includes('coconala-pe-oral-qa'));
+    assert.ok(support.includes(monthly));
   }
   for (const id of ['civil-construction-1', 'civil-construction-2']) {
     assert.ok(catalog.find((exam) => exam.id === id).support.some((product) => product.id === 'coconala-tensaku-4theme'));

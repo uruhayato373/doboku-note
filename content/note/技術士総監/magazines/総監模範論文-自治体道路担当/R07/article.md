@@ -8,7 +8,8 @@ noteId: n7c9fd7e0fc16
 title: "令和7年度 総監記述式 模範論文｜自治体 道路担当版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-自治体道路担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 道路担当"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 橋梁長寿命化版** — 維持管理の経験が中心の人向け
   - **B 案: バイパス整備版** — 新設プロジェクトの経験が中心の人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、各設問で総監らしいトレードオフを立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r07&utm_term=n7c9fd7e0fc16) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -244,12 +245,14 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **情報管理**: 個人情報保護法に基づく安全管理基準を明確化し、匿名加工・同意取得の標準手続きを整備してデータ活用の信頼を高める
 - **経済性管理**: 診療・介護報酬の加算制度でデジタル対応事業者を優遇し、小規模事業者向け補助金で導入コストの初期障壁を下げる
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
-- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（採点者は接続の論理性を見ています）
-- (2) では施策ごとに必ずトレードオフを書きます。書かないと「総監らしさ」が出ず減点されます
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。自己点検で確かめたいのは次の点です。
+
+- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（接続の論理性が問われるところです）
+- (2) では施策ごとに必ずトレードオフを書きます。書かないと「総監らしさ」が出ず伝わりにくくなります
 - (3) では事業・組織の枠を超えた国家スケールの 2 施策（労働力確保・社会保障改革）を①②③の構成で書ききります
 - ②有効性と実現性には世界情勢・経済財政政策・厚生労働政策の動向を必ず言及します
 - 全体を通じて発注者の権限（仕様書義務化・補助金活用・自治体間連携）を活かした施策を提示します
@@ -258,8 +261,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r07&utm_term=n7c9fd7e0fc16) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r07&utm_term=n7c9fd7e0fc16) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

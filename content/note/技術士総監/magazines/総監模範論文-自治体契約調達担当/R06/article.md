@@ -8,7 +8,8 @@ noteId: n4d5eccdd7502
 title: "令和6年度 総監記述式 模範論文｜自治体 契約・調達担当版（カーボンニュートラル）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体契約調達担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 契約調達"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 工事検査・契約変更管理版** — 設計変更・工事成績評定・完成検査・環境性能の確認を所管する人向け
 - 総合評価での CN 加点（脱炭素建機・低炭素材の評価項目）、グリーン調達・環境配慮型入札、ライフサイクル CO2 を考慮した積算、契約での環境性能要求、地域業者の CN 対応力育成の組み立て方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン（契約・調達担当向け）
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r06&utm_term=n4d5eccdd7502) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -221,9 +222,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、地方の中小建設業に脱炭素対応の投資余力と人材が乏しく、補助があっても担い手不足で対応が進まないことである（**経済性管理 × 人的資源管理** の対立）。我が国の重要課題の視点では、建設業の担い手の高齢化・人手不足という構造問題そのものである。克服策として、設備補助に加え、近隣の自治体・業界団体が共同で研修や機械の共同利用を行う仕組みを支援し、一社では負いきれない投資と育成の負担を地域で分かち合えるようにする。発注の平準化を国が後押しすることも重要である。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) 現状取組を「個別工事ごとの断片的な運用にとどまる」「効果を数値で把握できていない」と限界づけることで、(2) の施策（総合評価への CN 評価導入・ライフサイクル CO2 積算・環境性能の評定反映）の必然性が立ちます。契約・調達担当は「調達という手段はあるのに体系化できていない」という発注者特有の限界をここで必ず入れます
 - (2) では「経済性 × 社会環境」「経済性 × 人的資源」という契約・調達担当らしいペアでトレードオフを明確に立てます。CN 調達のコスト増（経済性）と、脱炭素・地域業者の維持（社会環境）の対立は、契約担当が実際に悩む固有の論点として有効です
@@ -234,8 +237,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r06&utm_term=n4d5eccdd7502) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r06&utm_term=n4d5eccdd7502) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

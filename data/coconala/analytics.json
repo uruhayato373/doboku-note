@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-21T00:49:56.248Z",
-  "fetchedOnJst": "2026-11-21",
+  "fetchedAt": "2026-12-01T12:57:12.478Z",
+  "fetchedOnJst": "2026-12-01",
   "status": "ok",
   "source": "coconala.com /mypage/analytics（Playwright・read-only・書き込みなし）",
   "caveats": [
@@ -11,67 +11,53 @@
   ],
   "period": {
     "services": {
-      "from": "2026-10-22",
-      "to": "2026-11-20",
+      "from": "2026-11-01",
+      "to": "2026-11-30",
       "label": "過去30日間",
       "windowDays": 30
     },
     "blogs": {
-      "from": "2026-10-23",
-      "to": "2026-11-21",
+      "from": "2026-11-02",
+      "to": "2026-12-01",
       "label": "過去30日間",
       "windowDays": 30
     }
   },
   "totals": {
     "impressions": null,
-    "views": 770,
-    "orders": 0,
-    "salesYen": 0,
-    "favorites": 2,
+    "views": 1190,
+    "orders": 5,
+    "salesYen": 9500,
+    "favorites": 3,
     "masked": [
       "impressions"
     ]
   },
   "services": [
     {
+      "serviceId": "coconala-shindan",
+      "numericId": "4545036",
+      "catalogStatus": "listed",
+      "title": "土木経験記述を技術士の元発注者が診断します",
+      "ok": true,
+      "impressions": null,
+      "views": 5,
+      "orders": 0,
+      "favorites": 0,
+      "masked": [
+        "impressions"
+      ]
+    },
+    {
       "serviceId": "coconala-tensaku-4theme",
       "numericId": "4418735",
       "catalogStatus": "listed",
-      "title": "1級・2級土木の二次答案を月3回添削します",
+      "title": "1級・2級土木の二次答案を月2本添削します",
       "ok": true,
       "impressions": null,
-      "views": 63,
+      "views": 88,
       "orders": 0,
       "favorites": 0,
-      "masked": [
-        "impressions"
-      ]
-    },
-    {
-      "serviceId": "coconala-pe-oral-qa",
-      "numericId": "4486050",
-      "catalogStatus": "listed",
-      "title": "技術士口頭試験｜経歴をコンピテンシーで整理します",
-      "ok": true,
-      "impressions": null,
-      "views": 64,
-      "orders": 0,
-      "favorites": 0,
-      "masked": [
-        "impressions"
-      ]
-    },
-    {
-      "serviceId": "coconala-cce-essay-tensaku",
-      "numericId": "4425046",
-      "catalogStatus": "listed",
-      "title": "コンクリート主任技士の小論文を添削します",
-      "ok": true,
-      "impressions": null,
-      "views": 161,
-      "orders": 0,
-      "favorites": 1,
       "masked": [
         "impressions"
       ]
@@ -83,23 +69,9 @@
       "title": "コンクリート主任技士の小論文1本を診断します",
       "ok": true,
       "impressions": null,
-      "views": 52,
-      "orders": 0,
+      "views": 209,
+      "orders": 2,
       "favorites": 1,
-      "masked": [
-        "impressions"
-      ]
-    },
-    {
-      "serviceId": "coconala-pe-gyomu-tensaku",
-      "numericId": "4502273",
-      "catalogStatus": "listed",
-      "title": "技術士の業務内容の詳細720字を添削します",
-      "ok": true,
-      "impressions": null,
-      "views": 19,
-      "orders": 0,
-      "favorites": 0,
       "masked": [
         "impressions"
       ]
@@ -111,9 +83,9 @@
       "title": "技術士 建設部門の論文を元発注者が添削します",
       "ok": true,
       "impressions": null,
-      "views": 17,
-      "orders": 0,
-      "favorites": 0,
+      "views": 86,
+      "orders": 2,
+      "favorites": 1,
       "masked": [
         "impressions"
       ]
@@ -122,11 +94,11 @@
       "serviceId": "coconala-pe-sokan-tensaku",
       "numericId": "4502262",
       "catalogStatus": "listed",
-      "title": "技術士 総監の記述式論文を添削します",
+      "title": "技術士 総監の記述式論文を診断します",
       "ok": true,
       "impressions": null,
-      "views": 20,
-      "orders": 0,
+      "views": 86,
+      "orders": 1,
       "favorites": 0,
       "masked": [
         "impressions"
@@ -136,10 +108,66 @@
       "serviceId": "coconala-pe-water-tensaku",
       "numericId": "4502267",
       "catalogStatus": "listed",
-      "title": "技術士 上下水道部門の論文を添削します",
+      "title": "技術士 上下水道部門の論文を診断します",
       "ok": true,
       "impressions": null,
-      "views": 20,
+      "views": 45,
+      "orders": 0,
+      "favorites": 0,
+      "masked": [
+        "impressions"
+      ]
+    },
+    {
+      "serviceId": "coconala-pe-construction-monthly",
+      "numericId": "4544851",
+      "catalogStatus": "listed",
+      "title": "技術士 建設部門の論文を月額で添削します",
+      "ok": true,
+      "impressions": null,
+      "views": 6,
+      "orders": 0,
+      "favorites": 0,
+      "masked": [
+        "impressions"
+      ]
+    },
+    {
+      "serviceId": "coconala-pe-water-monthly",
+      "numericId": "4544868",
+      "catalogStatus": "listed",
+      "title": "技術士 上下水道部門の論文を月額で添削します",
+      "ok": true,
+      "impressions": null,
+      "views": 8,
+      "orders": 0,
+      "favorites": 0,
+      "masked": [
+        "impressions"
+      ]
+    },
+    {
+      "serviceId": "coconala-pe-sokan-monthly",
+      "numericId": "4544874",
+      "catalogStatus": "listed",
+      "title": "技術士 総監の記述式を月額で添削します",
+      "ok": true,
+      "impressions": null,
+      "views": 3,
+      "orders": 0,
+      "favorites": 0,
+      "masked": [
+        "impressions"
+      ]
+    },
+    {
+      "serviceId": "coconala-cce-monthly",
+      "numericId": "4544880",
+      "catalogStatus": "listed",
+      "title": "コンクリート主任技士の小論文を月額で添削します",
+      "ok": true,
+      "impressions": null,
+      "views": 4,
       "orders": 0,
       "favorites": 0,
       "masked": [
@@ -148,12 +176,6 @@
     }
   ],
   "skipped": [
-    {
-      "serviceId": "coconala-shindan",
-      "catalogStatus": "paused",
-      "pauseReason": "retired",
-      "reason": "公開中でないため分析ページが存在しない"
-    },
     {
       "serviceId": "coconala-tensaku-set",
       "catalogStatus": "paused",
@@ -317,6 +339,12 @@
       "reason": "公開中でないため分析ページが存在しない"
     },
     {
+      "serviceId": "coconala-pe-oral-qa",
+      "catalogStatus": "paused",
+      "pauseReason": "retired",
+      "reason": "公開中でないため分析ページが存在しない"
+    },
+    {
       "serviceId": "coconala-cce-essay-pdf",
       "catalogStatus": "paused",
       "pauseReason": "retired",
@@ -333,6 +361,18 @@
       "catalogStatus": "paused",
       "pauseReason": "retired",
       "reason": "公開中でないため分析ページが存在しない"
+    },
+    {
+      "serviceId": "coconala-cce-essay-tensaku",
+      "catalogStatus": "paused",
+      "pauseReason": "retired",
+      "reason": "公開中でないため分析ページが存在しない"
+    },
+    {
+      "serviceId": "coconala-pe-gyomu-tensaku",
+      "catalogStatus": "paused",
+      "pauseReason": "retired",
+      "reason": "公開中でないため分析ページが存在しない"
     }
   ],
   "blogs": [
@@ -341,56 +381,56 @@
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 15
+      "views": 13
     },
     {
       "title": "経験記述の数値、どこに何を入れるか｜5箇所と整合チェック",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 11
+      "views": 4
     },
     {
       "title": "経験記述は工事概要で落ちる｜対象工事・数量・立場の書き方",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 14
+      "views": 10
     },
     {
       "title": "経験記述の技術的課題「珍しい工事」でなくていい理由",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 10
+      "views": 7
     },
     {
       "title": "経験記述の工程管理、遅延要因から評価まで書く手順",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 17
+      "views": 9
     },
     {
       "title": "2級 二次 予想模試の使い方｜丸付けで終わらせない3段階",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 16
+      "views": 8
     },
     {
       "title": "1級土木二次 直前2週間の過ごし方｜経験記述と学科記述",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 13
+      "views": 7
     },
     {
       "title": "【第5回】経験記述の安全管理、品質管理と同じ手順で書く",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 9
+      "views": 5
     },
     {
       "title": "【第4回】経験記述の品質管理、設問1〜評価まで書く手順",
@@ -404,42 +444,42 @@
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-25",
-      "views": 11
+      "views": 8
     },
     {
       "title": "2級の経験記述はどこまで書けば通る？1級との基準の違い",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-24",
-      "views": 14
+      "views": 10
     },
     {
       "title": "2級土木 二次 予想模試の見本｜設問1問と復習の進め方",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-09-23",
-      "views": 13
+      "views": 5
     },
     {
       "title": "【第3回】経験記述は予想テーマで書く練習｜週1回5ステップ",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-08-17",
-      "views": 13
+      "views": 8
     },
     {
       "title": "【第2回】経験記述が独学で伸びない理由｜自己採点が成立しない構造",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-08-13",
-      "views": 10
+      "views": 6
     },
     {
       "title": "【第1回】経験記述で落ちる答案に共通する3つの型｜1級・2級土木",
       "kind": "記事",
       "status": "公開中",
       "postedOn": "2026-08-12",
-      "views": 12
+      "views": 8
     }
   ],
   "scan": {
@@ -451,16 +491,16 @@
         "ok": true,
         "cards": 5,
         "blogs": 15,
-        "serviceCards": 8
+        "serviceCards": 13
       },
       {
         "key": "services",
         "label": "サービス別",
         "url": "https://coconala.com/mypage/analytics/{id}",
         "ok": true,
-        "rows": 8,
-        "expected": 8,
-        "skipped": 31
+        "rows": 10,
+        "expected": 10,
+        "skipped": 33
       }
     ],
     "ok": 2,

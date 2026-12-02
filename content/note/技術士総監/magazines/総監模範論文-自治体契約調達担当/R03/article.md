@@ -8,7 +8,8 @@ noteId: ne93ccf5e81eb
 title: "令和3年度 総監記述式 模範論文｜自治体 契約・調達担当版（データ利活用）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体契約調達担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 契約調達"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 工事検査・契約変更管理版** — 設計変更・スライド条項・工事成績評定・完成検査を所管する人向け
 - A 案＝入札・契約データの統合と入札参加状況の分析・積算 AI による設計書チェック・ダンピング検知の高度化、B 案＝設計変更データベースの整備・工事成績データの可視化と発注者間共有・施工データを用いた検査支援
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r03&utm_term=ne93ccf5e81eb) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -208,10 +209,12 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **情報管理**の観点では、受注者の施工データを検査に直接用いる場合、データの真正性（改ざんされていないこと）の確保が前提となり、データの取得・提出・保管の各段階で信頼性を担保する仕組みと、検査記録としての適切な保存・管理ルールが必要になる。**社会環境管理**の観点では、発注者間で評定・検査データを共有することが、地域の施工条件や受注者の実情を捨象した画一的な評価基準への収れんを招くと、地域建設業の多様性や担い手確保に悪影響を及ぼしかねない。共有基盤の運用ルールを発注者間で合意形成し、各団体が地域の実情を反映して基準を運用できる裁量を制度的に残すこと、また検査の最終判断は発注者である職員が担う原則を維持することが重要である。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**
-2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — 採点上の減点事由として最も頻出）
+2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — 書き漏らしやすい点）
 3. **(2) 2 手法は補完関係になると論旨が強くなります**（A 案＝入札・契約データ統合で競争性を可視化→積算 DB・ダンピング検知で適正価格を確保、B 案＝評定・検査データ分析で品質を底上げ→設計変更・スライド事例 DB で契約変更の公正性を確保）
 4. **(3) の課題・リスクは「データ利用可能性・技術実現可能性」は対象外です。組織・人材・社会環境・情報管理の視点で述べます**
 5. **発注者としての立場**（積算審査・予定価格の決定・低入札価格調査・設計変更の承認・工事成績評定・近隣自治体との連携）**を施策に織り込みます**
@@ -220,8 +223,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r03&utm_term=ne93ccf5e81eb) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r03&utm_term=ne93ccf5e81eb) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

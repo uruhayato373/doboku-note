@@ -8,7 +8,8 @@ noteId: n8e7af5581870
 title: "令和4年度 総監記述式 模範論文｜道路橋梁コンサル版（DX推進）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-道路橋梁コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→発注者・協力会社調整→計画取りまとめ）
 - 受注者コンサルならではのトレードオフ（品質管理 × 経済性管理、情報管理 × 社会環境管理）の王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -66,7 +67,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r04&utm_term=n8e7af5581870) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -262,7 +263,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: 当面は GIS 連携が容易なシステムを採用している発注者をパイロット対象に選定し、実績と費用対効果を実証する。並行して、国土交通省が推進する「3D 都市モデル（PLATEAU）」および「インフラデータプラットフォーム」との標準 API 準拠を設計段階から組み込み、自社プラットフォームを標準規格に対応させることで連携コストの共通化を図る。旧式システムの自治体には、段階的なシステム更新の補助制度（デジタル田園都市国家構想交付金）の活用を提案し、発注者側の整備を促す。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用が(2)の問題点・(3)の最大障害につながる伏線になります**（副作用を「技術課題」だけでなく「組織・業態の構造問題」として捉えると(2)のDXにつながりやすい）
 2. **(2) 受注者コンサルとして「ビジネスモデル・提供価値の変革」であることを強調し、単なる電子化・デジタル化と区別します**（コンサルのDXは成果物納品から継続価値提供へのモデル転換が核心）
@@ -275,8 +278,8 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r04&utm_term=n8e7af5581870) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r04&utm_term=n8e7af5581870) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

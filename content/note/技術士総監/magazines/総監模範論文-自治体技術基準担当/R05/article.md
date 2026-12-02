@@ -8,7 +8,8 @@ noteId: na52c2d77c330
 title: "令和5年度 総監記述式 模範論文｜自治体 技術基準担当版（SWOT・戦略立案）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体技術基準担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 技術基準"
@@ -35,7 +36,7 @@ cover:
 - 「組織として継続的にアウトプットを出す主体」の描き方と、組織種別で変わる SWOT 項目の立て方
 - A 案・B 案それぞれの 3 戦略をクロス（S×O / W×O / W×T）で立案する構成
 - 各戦略で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの技術基準担当版パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -64,7 +65,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-tech-standard-muni-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-tech-standard-muni-r05&utm_term=na52c2d77c330) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -241,9 +242,11 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **障害と克服策**（トレードオフ）：人的資源管理 × 社会環境管理 の観点では、研修とデータ作成の負荷が発注者職員と地元業者の通常業務を圧迫する一方、ICT 対応できない中小業者を置き去りに要件を厳格化すれば地元建設産業が競争から脱落し災害時の即応体制が脆弱化し、育成と普及の推進と地域の施工体制の維持が対立する。これに対し、研修はeラーニングと現場 OJT を組み合わせて負荷を平準化する。経過措置と支援窓口で中小業者の取りこぼしを防ぎつつ段階的に要件を引き上げ、総合評価落札方式での加点により地元業者が投資を回収できる見通しを示す。属人集中はガイドラインと事例集の整備で解消する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) で「経営資源」「アウトプット」「業務プロセス」を明示することで R5 特有の組織視点が立ちます。技術基準担当では「個別構造物ではなく、全所属に供給する基準・仕様・データという無形のアウトプット」を明確に言語化することが重要です
 - (2) SWOT は各 2 項目を厳守します。強み・弱みは内部要因（横断的権限・ナレッジ集約・専門人材・合意形成コスト等）、機会・脅威は外部要因（デジタル技術進展・国基準高度化・現場の技術力低下・技術環境変化等）と区別します
@@ -254,8 +257,8 @@ R5 の SWOT 分析は「組織として継続的にアウトプットを出す�
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-tech-standard-muni-r05) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-tech-standard-muni-r05) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-tech-standard-muni-r05&utm_term=na52c2d77c330) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-tech-standard-muni-r05&utm_term=na52c2d77c330) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
 
 ---
 

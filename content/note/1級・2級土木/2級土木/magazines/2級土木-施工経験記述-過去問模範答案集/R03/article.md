@@ -25,7 +25,7 @@ cover:
 
 この教材は、技術士（総合技術監理部門）を持つ元・地方自治体の土木職（発注者）がつくっています。1級・2級土木施工管理技士にも自分で合格しており、受験者と同じ答案を書いた当事者です。
 
-総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「評価される書き方」を整理しています。
+総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「伝わりやすい書き方」を整理しています。
 
 **こんな人のための記事です**
 
@@ -37,10 +37,10 @@ cover:
 
 - 令和3年度 問題1 の試験問題（公式・再掲）
 - 安全管理・品質管理の**両テーマのフル模範答案**（3工事・主任技術者レベル）
-  - 想定工事①：宅地造成 土工事
-  - 想定工事②：場所打ち杭＋橋台躯体工事
-  - 想定工事③：軟弱地盤上の道路盛土工事
-- 自分の現場への置換ガイド／採点者視点のチェックポイント
+- 想定工事①：宅地造成 土工事
+- 想定工事②：場所打ち杭＋橋台躯体工事
+- 想定工事③：軟弱地盤上の道路盛土工事
+- 自分の現場への置換ガイド／読み手の視点での自己点検
 
 ---
 
@@ -218,7 +218,9 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 2級は主任技術者・現場代理人レベルの管理が書ければ十分。安全管理は交通誘導員の配置のみの記述が不可なので、誘導員を扱う場合は他の対策と組み合わせる。
 
-## 採点者視点のチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 - 防止すべき災害（または確保すべき品質項目）が**1つに具体的に絞られている**か。
 - (2) の各検討項目に「理由（〜のため）」が付いているか。
@@ -234,8 +236,8 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **関連リンク**
 
-- 施工経験記述 出題傾向と対策（無料・doboku-note）: [施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r03&utm_content=civil-construction-2-secondary-experience-writing-guide)
-- 令和3年度 第2次検定（無料・doboku-note）: [令和3年度 第2次検定](https://doboku-note.com/exam/civil-construction-2/secondary/r03?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r03&utm_content=civil-construction-2-secondary-r03)
+- 施工経験記述 出題傾向と対策（無料・doboku-note）: [施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r03&utm_content=civil-construction-2-secondary-experience-writing-guide&utm_term=nb9f0937b7773)
+- 令和3年度 第2次検定（無料・doboku-note）: [令和3年度 第2次検定](https://doboku-note.com/exam/civil-construction-2/secondary/r03?utm_source=note&utm_medium=referral&utm_campaign=civil2-keiken-past-r03&utm_content=civil-construction-2-secondary-r03&utm_term=nb9f0937b7773)
 
 ---
 

@@ -16,13 +16,13 @@ Playwright スクリプトで、判断（重複突合・出版可否）は `kdp-
 /kindle-build {id}  →  EPUB+表紙（kindle-dist/）
         ↓  npm run sync-kindle-dist -- --downloads {id}   （~/Downloads へ配置）
 /kdp-publish {id}   →  KDP 入稿（詳細→カテゴリー→アップロード→AI申告→価格→下書き）
-        ↓  人が Kindle Previewer 目視・承認
+        ↓  人が管理画面の目次と KDP オンラインプレビューアで目視・承認
 /kdp-publish {id} --commit-publish  →  出版（不可逆・審査へ）
 ```
 
 ## 実行する場所（2026-10-24〜）
 
-CI からの提出（`ops-write.yml`）は廃止した。提出は運営者の依頼を受けたセッションが、運営者の Mac の永続 profile で行う。不可逆（審査へ提出）なので、`--commit-publish` の前の Kindle Previewer での目視承認は省略しない。ログインが切れていたら、運営者が `npm run auth:login -- --service kdp` で入り直す（セッションから資格情報でログインしない）。
+CI からの提出（`ops-write.yml`）は廃止した。提出は運営者の依頼を受けたセッションが、運営者の Mac の永続 profile で行う。不可逆（審査へ提出）なので、`--commit-publish` の前の、管理画面の目次と KDP オンラインプレビューアでの目視承認は省略しない。ログインが切れていたら、運営者が `npm run auth:login -- --service kdp` で入り直す（セッションから資格情報でログインしない）。
 
 ## 前提
 
@@ -37,7 +37,9 @@ CI からの提出（`ops-write.yml`）は廃止した。提出は運営者の�
 >
 > **回復までの見積りは「数日」ではない**（実測）。2026-07-27 に 10 冊目で到達し、**3 日後の 07-30 に
 > 1 冊だけ試しても同じモーダルで弾かれた**。日次リセット型ではない。提出日の実績と推定は
-> 戦略ドキュメント [strategy.md](../../../content/kindle/strategy.md)「提出ペースと作成数制限」を参照。
+> **2026-11-29 の実測**: モーダルの文言が「本の作成数上限に達しました／このフォーマットの週間タイトル作成数が上限に達しました。制限は日曜日の午前 0 時 (UTC) にリセットされます」に変わった。リセットの 2 時間後（日曜 11:10 JST）に新しい本を 2 冊（c-04-r07・c-05-r07）作ったところで 3 冊目が止まった。既存の本の原稿差し替え（11/28 に 20 冊）は数に入らないとみられる。上限の冊数は公表されていないので、次のリセット（日曜 09:00 JST）の後に 1 冊ずつ出して数える
+>
+> 新しい本の週の上限・出す順・公開の期限は [strategy.md](../../../content/kindle/strategy.md) §4。各巻の公開の予定は台帳の `plans`（出せなかった週があれば `npm run kindle-schedule -- --commit` で組み直す）。
 
 - **ローカル限定・ログイン済みプロファイル**: 初回のみ人が手動ログイン（CAPTCHA/2FA も人）。以降 `<auth root>/profiles/playwright-kdp-profile` にセッション保持で無人。未ログインなら script が最大2分待つ。
 - **EPUB/表紙が Downloads にある**: `npm run sync-kindle-dist -- --downloads <id>` で配置。
@@ -56,11 +58,11 @@ node scripts/kindle/kdp-publish.mjs --id <id>
 ```
 node scripts/kindle/kdp-publish.mjs --id <id> --publish-only --commit-publish
 ```
-→ draftAsin の価格ページへ直行して「Kindle本を出版」。価格/ロイヤリティが期待値と不一致なら出版せず停止。
+→ draftAsin の content で「回答が正しいことを確認」を付け直し、「保存して続行」で価格ページへ進んで「Kindle本を出版」。価格/ロイヤリティが期待値と不一致なら出版せず停止。`--commit-publish` が無ければ出版しない。
 
 > **`--publish-only` を付ける**（2026-07-27 の実運用で確立）。`--commit-publish` 単独は
 > **全フローを最初からやり直す**ため約1分では終わらない。`--publish-only` は詳細/カテゴリーに
-> 触れず価格ページへ直行する。
+> 触れず content から価格ページへ進む（2026-11-27 から価格ページへの直行はやめた・DN-1310）。
 >
 > 全フローのやり直し自体は 2026-08-03 に通るようにした（下記「途中で落ちた本の再開」）。
 
@@ -111,7 +113,7 @@ npm run kdp-batch -- --draft-only f-10       # 下書きまで
 回復後に残りの id を `kdp-batch` へ渡して再開する。**「数日で回復」は誤り**——2026-07-27 の到達後、
 3 日経った 07-30 に 1 冊だけ試しても弾かれた（実測）。回復判定は推測せず、1 冊だけ提出を試して
 確かめる（制限に当たっても**本は作成されない**ので状態は汚れない）。まとめて出さず分割する。
-提出日の実績と上限の推定 → [strategy.md](../../../content/kindle/strategy.md)「提出ペースと作成数制限」。
+提出のペースと公開の期限 → [strategy.md](../../../content/kindle/strategy.md) §4。
 
 ### 状態同期（LIVE 化の記録・重複突合）
 ```
@@ -166,12 +168,17 @@ node scripts/kindle/kdp-publish.mjs --diag-category --asin <既存draft ASIN>
 
 ### 既刊の原稿・表紙の差し替え
 ```
-node scripts/kindle/kdp-publish.mjs --id <id> --update-manuscript [--commit]                 # 原稿(EPUB)だけ・下書き保存まで
+node scripts/kindle/kdp-publish.mjs --id <id> --update-manuscript [--commit [--commit-publish]] # 原稿(EPUB)だけ
 node scripts/kindle/kdp-publish.mjs --id <id> --update-cover [--commit [--commit-publish]]    # 表紙だけ・既定 scripts/kindle-dist/<id>.jpg
 ```
 
+**販売ページへ出す手順（2026-11-27・DN-1310）**: 差し替えは `--commit` で下書き保存まで、`--commit-publish` を足すと同じ実行で再出版まで進む（原稿・表紙のどちらも同じ）。
+1. `--commit` だけで実行し、下書き保存と再読込での確認（原稿は「原稿チェックが完了しました」とファイル名、表紙はサムネイルの版）を通す
+2. 運営者の承認後に `--commit --commit-publish` を付けて実行する。content で「回答が正しいことを確認」のチェックを付け直し、「保存して続行」で価格ページへ進み、JP 価格が catalog の priceJpy と一致したら出版を押す（スクリプトの `republishFromContent`）。このチェックは運営者の申告への同意なので、出版の承認を得てから付ける
+3. 下書き保存だけ済ませて後から出す場合は `--publish-only --commit-publish`。これも価格ページへ直行せず content を経由してチェックを付け直す（直行すると「この項目は必須です」×2 で止まる・2026-11-27 c-I）
+
 **上げた版の記録（2026-09-29）**: 新規の下書き保存・出版・原稿の差し替え・表紙の差し替えが成功すると、上げた EPUB・表紙の sha256 と日時を `catalog.json` の各冊の `uploaded` に書く（`scripts/lib/kindle-uploaded.mjs`）。管理画面のコンテンツ台帳（`/content/ledger?c=kindle`）は、手元でビルドしてある版とこの記録を比べて「本文（EPUB）・画像（表紙）」の済・ずれを出す。KDP の公開ページは機械で照合しないので、ずれ＝「手元を直したがまだ入稿していない」の意味。公開中・審査中の48冊は 2026-09-29 の手元の版を上げた版とみなして記録した（`via: baseline`）。
-両モードとも catalog の live＋ASIN、本棚の「販売中」行、コンテンツページのタイトル/ASIN を照合してから触る（details/pricing は触らない。表紙の再出版だけ pricing で価格一致を確かめて出版ボタンを押す）。修正版は**既存差し替え**（新規作成禁止・[[kindle-dup-prevention]]）。編集ページは Amazon の再認証（/ap/signin）を挟むことがあり、パスワードは人がブラウザで入れる。
+両モードとも catalog の live＋ASIN、本棚の「販売中」行、コンテンツページのタイトル/ASIN を照合してから触る（details/pricing は触らない。再出版するときだけ pricing で価格一致を確かめて出版ボタンを押す）。修正版は**既存差し替え**（新規作成禁止・[[kindle-dup-prevention]]）。編集ページは Amazon の再認証（/ap/signin）を挟むことがあり、パスワードは人がブラウザで入れる。
 
 ## kdp-operator への委譲
 
@@ -202,4 +209,4 @@ node scripts/kindle/kdp-publish.mjs --id <id> --update-cover [--commit [--commit
 - `config/kdp-memo.json` — KDP 入稿 SSOT
 - `config/products.json`（channel kindle）— 全書籍レジストリ
 - [/kindle-build](../kindle-build/SKILL.md) — 前工程（EPUB 生成）
-- [strategy.md](../../../content/kindle/strategy.md) — 出版戦略・出版済み一覧
+- [strategy.md](../../../content/kindle/strategy.md) — 方針・巻の構成・公開の期限（一覧は台帳 `config/products.json` の Kindle の catalog）

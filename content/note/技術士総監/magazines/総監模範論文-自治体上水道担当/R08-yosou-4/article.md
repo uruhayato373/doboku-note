@@ -9,7 +9,8 @@ noteId: "n1f366c01d865"
 title: "令和8年度 総監記述式 模範論文｜自治体 上水道担当版（複合災害・災害復旧／R8予想④）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 上水道担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 管路被災復旧・応急給水体制強化事業版** — 断水復旧・応急給水・広域相互応援の実務経験が中心の方向け
   - **B 案: 浄水場災害対応力強化・広域水融通事業版** — 浄水施設の災害対応・代替浄水確保の実務経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・上水道担当に問われる複合災害対応の書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・上水道担当に問われる複合災害対応の書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -213,7 +214,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、事業者ごとに異なる情報様式と運用文化が標準化と相互運用を妨げることである（**情報管理 × 人的資源管理** の対立）。克服策として、ルール整備の観点では、浄水場の被災状況・復旧計画の様式を全国標準化する。情報管理の観点では、プラットフォームを平時の図上訓練に用いて費用対効果を可視化する。人的資源管理の観点では、分野横断合同訓練で事業体間の運用文化の差を埋め、プラットフォーム運用の習熟を広げる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定する。
 
@@ -226,8 +229,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-4) — 管路更新・浄水場改修パターンで R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-4) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-4&utm_term=n1f366c01d865) — 管路更新・浄水場改修パターンで R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-4&utm_term=n1f366c01d865) — 各トレードオフの解決フレーム集
 
 ---
 

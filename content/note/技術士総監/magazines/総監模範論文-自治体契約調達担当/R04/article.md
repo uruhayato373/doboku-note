@@ -8,7 +8,8 @@ noteId: ndcdef82f0f2d
 title: "令和4年度 総監記述式 模範論文｜自治体 契約・調達担当版（DX推進）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体契約調達担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 契約調達"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -65,7 +66,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r04&utm_term=ndcdef82f0f2d) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -259,7 +260,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: 導入初期は施工データを検査の参考情報と位置づけ、重要な出来形・品質項目は従来どおり職員の現地確認と併用する補助運用とし、データの取得・提出・保管の各段階で真正性を担保する手順（電子署名・タイムスタンプ・改ざん検知）を整えたうえで、検証実績を積みながら直接活用の範囲を段階的に拡大する。最終的な合否判定は発注者である職員が担う原則を維持し、データ真正性に疑義が生じた場合の再検査・報告フローを事前に定める。あわせて国・県の検査基準との整合を確認し、近隣自治体と基準の考え方を共有して水準を確保する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用**（情報管理・人的資源管理の課題）**が(3)の最大障害につながる伏線になります**
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、単なるデジタル化**（電子入札の導入・評定の電子化）**と明確に区別します**
@@ -271,8 +274,8 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r04&utm_term=ndcdef82f0f2d) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-procurement-muni-r04&utm_term=ndcdef82f0f2d) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

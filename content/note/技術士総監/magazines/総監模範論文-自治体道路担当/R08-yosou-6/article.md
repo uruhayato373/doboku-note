@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 道路担当版�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-自治体道路担当
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 道路担当"
@@ -32,7 +33,7 @@ cover:
 
 - R8 予想テーマ（**経済安全保障 × サプライチェーン強靱化**）の予想問題文と出題予想根拠
 - 当テーマ × 自治体 道路担当ペルソナ × 3,000 字級フル模範論文
-- 採点者視点でのチェックポイント（R8 予想特有の論点）
+- 読み手の視点での自己点検（R8 予想特有の論点）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -170,7 +171,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 体制再設計の観点では、単一事業者・自治体ごとの調達を広域・分野横断の調達調整機構へ集約し、規格部材の備蓄・融通・需要予測を束ね規模の経済で移行コストを吸収する。人的資源管理の観点では、事業者向け講習と先行適用での実証を通じて習熟を段階的に広げる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 経済安全保障テーマでは、以下の 4 点が評価軸になると想定します。
 
@@ -183,8 +186,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-6) — 橋梁長寿命化・バイパス整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-6) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-6&utm_term=n92f56b8bb528) — 橋梁長寿命化・バイパス整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-r08-6&utm_term=n92f56b8bb528) — 各トレードオフの解決フレーム集
 
 ---
 

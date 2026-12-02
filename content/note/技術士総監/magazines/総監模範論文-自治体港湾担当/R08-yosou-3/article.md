@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 港湾担当版�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -34,7 +35,7 @@ cover:
 - 当テーマ × 自治体 港湾担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 港湾施設の維持管理・老朽化対策版** — 岸壁・防波堤の長寿命化や補修の発注経験が中心の方向け
   - **B 案: 岸壁改良・水深増深事業版** — 岸壁改良・耐震・新設プロジェクトの経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・港湾担当に問われる広域連携の書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・港湾担当に問われる広域連携の書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -214,7 +215,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、予防保全が平時には投資の必要性を理解されにくく、当年度収支を優先する財政規律と衝突することである（**安全管理 × 経済性管理** の対立）。重大事故が顕在化して初めて評価される時間軸のずれが施策の継続を阻む。克服策として、ルール整備の観点では、健全度に応じた対策を港湾・漁港横断で法定し、点検・診断標準を国が定めて予防保全の価値を制度に内部化する。情報管理の観点では、港湾・漁港の施設情報を国レベルで統合し健全度・劣化予測を恒常モニタリングして費用対効果を可視化する。経済性管理の観点では、予防保全の前倒し投資を将来の更新費増と重大事故の損失を回避する保険料と位置づけ、30 年総コストで安価と示し財政規律との整合を図る。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定する。
 
@@ -227,8 +230,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-3) — 岸壁長寿命化・岸壁改良で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-3) — 港湾特有の「安全 × 経済」「情報 × 経」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-3&utm_term=n65e591fba3d3) — 岸壁長寿命化・岸壁改良で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-3&utm_term=n65e591fba3d3) — 港湾特有の「安全 × 経済」「情報 × 経」トレードオフの解決フレーム集
 
 ---
 

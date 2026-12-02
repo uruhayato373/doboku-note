@@ -8,7 +8,8 @@ noteId: n93a52010e38f
 title: "令和3年度 総監記述式 模範論文｜自治体 下水道担当版（データ利活用）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体下水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 下水道担当"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 浸水対策・雨水管渠整備版** — 新設・改良事業の発注経験が中心の人向け
 - A 案＝管内カメラ調査データ AI 診断・管路 GIS 台帳と住民浸水情報の統合・デジタルツイン下水道網シミュレーション、B 案＝流域浸水リスクマップとリアルタイム雨水流量統合・施工 BIM/CIM データの維持管理引き継ぎ・自律型ポンプ場遠隔制御
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -76,7 +77,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r03&utm_term=n93a52010e38f) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -221,10 +222,12 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **安全管理**の観点では、AI 制御システムが大雨時に誤動作した場合、ポンプの過負荷・停止や制御不能な大量排水が発生し、流域住民への大規模な浸水被害をもたらすリスクがある。自律制御と手動制御の切替基準を明確化し、異常検知時には即座に手動制御に移行するフェイルセーフ設計を実装する必要がある。また AI 制御の判断根拠を担当者がリアルタイムに確認できる監視システム（説明可能な AI）を併設し、人間が最終的な意思決定を担保できる体制を維持することが重要である。**社会環境管理**の観点では、ポンプ場の排水タイミングは下流の河川水位・受益者の生活環境に直接影響するため、AI 制御の運用ルールを地域住民・河川管理者・農業用水管理者等の関係者と合意形成した上で策定しなければならない。特に農業用水の取水時期と排水タイミングの競合が生じる地域では、ステークホルダーとの調整プロセスを先行させる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**
-2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — 採点上の減点事由として最も頻出）
+2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — 書き漏らしやすい点）
 3. **(2) 2 手法は補完関係になると論旨が強くなります**（A 案＝AI 診断で管路状態を可視化→GIS 統合・住民開示で合意形成、B 案＝浸水リスク住民共有→BIM/CIM 施工データ統合で維持管理引き継ぎ）
 4. **(3) の課題・リスクは「データ利用可能性・技術実現可能性」は対象外です。組織・人材・社会環境・安全管理の視点で述べます**
 5. **発注者としての権限**（施工計画書の承認・仕様書への義務化・補助金活用・近隣自治体との広域連携）**を施策に織り込みます**
@@ -233,8 +236,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r03&utm_term=n93a52010e38f) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sewage-muni-r03&utm_term=n93a52010e38f) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

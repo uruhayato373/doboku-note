@@ -8,7 +8,8 @@ noteId: n767f1efc5976
 title: "令和3年度 総監記述式 模範論文｜ゼネコン版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-ゼネコン
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"
@@ -35,7 +36,7 @@ cover:
 - 施工データ統合プラットフォームと 3D 完成形管理の 2 施策で「現場孤立」を解消する論じ筋
 - 5〜10 年後の AI 自律施工とデジタルツイン現場で支店オペセン化する将来像
 - 5 管理間トレードオフを「**経済性×情報×人的資源**」「**情報×経済性×社会環境**」「**安全×情報×人的資源×社会環境**」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -68,7 +69,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03&utm_term=n767f1efc5976) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -107,7 +108,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **立場**: 工事部長（複数現場の総括、安全衛生管理、原価管理、技術調整）
 - **前提条件**: ICT 施工は標準化済みだが BIM/CIM・建機 IoT データは現場ごとに孤立、AI 解析は試行段階
 
-ゼネコンペルソナの他の管理対象パターン（橋梁・トンネル・ダム等）への置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03) を参照してください。
+ゼネコンペルソナの他の管理対象パターン（橋梁・トンネル・ダム等）への置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03&utm_term=n767f1efc5976) を参照してください。
 
 ## A 案 設問（１）事業の内容と現在のデータ利活用の状況
 
@@ -215,21 +216,23 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③課題やリスク**（データ利用可能性・技術実現性は対象外）: 安全管理の観点では、センサー異常やデータ欠測を見逃すと劣化進行の検知漏れが致命的損傷につながるため、冗長設計と閾値管理・現地確認の併用が必須となる。情報管理の観点では、常時モニタリングデータの所有権・公表範囲が発注者・利用者の利害に関わるため、データガバナンスの制度化が必要となる。人的資源管理の観点では、点検技術者の役割が「現地で診る側」から「データを解釈する側」へ変わり、組織的な学び直し（リスキリング）が必要となる。社会環境管理の観点では、予防保全への転換と予算配分の見直しについて発注者・住民の理解を得るには時間と説明責任が求められる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R3 ゼネコン版は「現場孤立」を率直に認めた上で、現実的な 2 施策 + 将来の自律施工を組み立てる。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R3 ゼネコン版は「現場孤立」を率直に認めた上で、現実的な 2 施策 + 将来の自律施工を組み立てる。自己点検で確かめたい 4 点：
 
 - (1) では「現場ごとに孤立」「BIM/CIM の属人化」など大手でも残るリアルな制約を率直に書く。前文で「不十分でも記してよい」とあるので減点にならない
 - (2) では支店内統合（プラットフォーム）と発注者連携（3D 完成形）の 2 軸で書く。各施策で 2 つ以上の管理視点からリスクを必ず記す
 - (3) では「AI 自律施工」のように、5〜10 年後にデータと AI が揃う領域を選ぶ。技術論だけでなく、説明可能性・安全リスク・社会的受容まで踏み込むのが定石
-- 全体を通じて「ゼネコン土木支店」という前提を一貫させる。発注者と同じ方策を書くと採点者から見て不自然になる
+- 全体を通じて「ゼネコン土木支店」という前提を一貫させる。発注者と同じ方策を書くと読み手から見て不自然になる
 
 ---
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03) — 必須科目の問題文全文と前文分析・論文骨子
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03) — 段階的実施・合意形成などのフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03&utm_term=n767f1efc5976) — 必須科目の問題文全文と前文分析・論文骨子
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r03&utm_term=n767f1efc5976) — 段階的実施・合意形成などのフレーム集
 
 ---
 

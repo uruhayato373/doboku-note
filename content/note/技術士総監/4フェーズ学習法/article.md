@@ -29,7 +29,7 @@ cover:
 
 ---
 
-総合技術監理部門（総監）の合格率は一般部門より低く、出題範囲も「5 管理 + キーワード集 650 項目」と広範です。「直前に過去問を回せばなんとかなる」感覚で臨むと、6 月時点で記述式の骨子練習が間に合わず、択一式も伸び悩みます。
+総合技術監理部門（総監）は、出題範囲が 5 つの管理とキーワード集にまたがり、広範です。「直前に過去問を回せばなんとかなる」感覚で臨むと、6 月時点で記述式の骨子練習が間に合わず、択一式も伸び悩みます。
 
 それでも今から間に合わせたい方には、5 管理を試験頻出順に整理した精読ガイドがあります（マガジン）。択一・記述に直結する論点を 5 本にまとめており、フェーズ 2 の本格学習を加速できます。
 
@@ -46,11 +46,11 @@ https://note.com/dobokunote/m/m607bf095b02a
 
 - **4 月**：受験申込（業務経歴 5 つと業務内容の詳細を記載）
 - 7 月中旬（日曜）：筆記試験（択一式 40 問 2 時間 + 記述式 600 字×5 枚 3 時間 30 分）
-- **10 月下旬**：筆記試験合格発表
+- **11 月上旬**：筆記試験合格発表（令和8年度は11月4日）
 - **12 月〜翌 1 月**：口頭試験（筆記合格者のみ）
 - **翌 3 月**：最終合格発表（技術士登録可）
 
-詳細は [試験インデックス（doboku-note）](https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy) を参照してください。
+詳細は [試験インデックス（doboku-note）](https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy&utm_term=n6f9854578518) を参照してください。
 
 ![1年間スケジュール — 4フェーズ ガントチャート](./img/figure-1-gantt.png)
 
@@ -95,9 +95,9 @@ https://note.com/dobokunote/m/m607bf095b02a
 
 ### このフェーズで完璧を求めない
 
-7 割の理解で次に進むのが鉄則です。キーワード集を完全理解してからフェーズ 2 に進もうとすると、本格学習の時間が削られます。**理解の深化はフェーズ 2 以降で行う**前提で、まずは全体地図を頭に入れます。
+7 割の理解で次に進むのがおすすめです。キーワード集を完全理解してからフェーズ 2 に進もうとすると、本格学習の時間が削られます。**理解の深化はフェーズ 2 以降で行う**前提で、まずは全体地図を頭に入れます。
 
-> キーワード集 2026 の 650 以上の全項目は [doboku-note のキーワード集ページ](https://doboku-note.com/exam/pe-comprehensive-management/guide/keyword-2026?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy) でスマホからも確認できます。通勤時間の通読に最適です。
+> キーワード集 2026 の 650 以上の全項目は [doboku-note のキーワード集ページ](https://doboku-note.com/exam/pe-comprehensive-management/guide/keyword-2026?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy&utm_term=n6f9854578518) でスマホからも確認できます。通勤時間の通読に最適です。
 
 ![Phase 1（前年12月〜2月）タスク詳細](./img/figure-5-phase1-tasks.png)
 
@@ -186,12 +186,12 @@ https://note.com/dobokunote/n/nc360aaa381b0
 - **記述式の解答を全文再現**する。記憶が新鮮なうちにメモを残すのが最重要
 - 自分が「何を」「どの順序で」「どんなトレードオフで」書いたかを記録
 
-### 8 月〜10 月（合格発表前）
+### 8 月〜11 月上旬（合格発表前）
 
 - 受験申込書を見直し、**業務経歴の説明を 5 管理の視点で再整理**
 - 記述式の論文を改めて読み返し、自分の主張を整理（「なぜその施策を選んだのか」「他の選択肢は何があったか」「トレードオフをどう判断したか」）
 
-### 10 月下旬（筆記合格発表）以降
+### 11 月上旬（筆記合格発表）以降
 
 - **筆記合格時**: 口頭試験対策を本格化。業務経歴の 5 業務それぞれを 5 管理視点で説明できるよう整理、模擬面接を 2-3 回実施
 - **不合格時**: 翌年度受験に向けた敗因分析（採点票が届くまで 2-3 ヶ月、その間は休息も含めて）
@@ -258,10 +258,10 @@ https://note.com/dobokunote/n/nc360aaa381b0
 
 体系的な解説・過去問演習は doboku-note でカバーしています。
 
-- [総監 試験インデックス](https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy) — 試験日程・出題構成・学習ロードマップの全体像
-- [キーワード集 2026](https://doboku-note.com/exam/pe-comprehensive-management/guide/keyword-2026?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy) — 650 以上のキーワード解説（フェーズ 1 通読用）
-- [記述式試験 戦略ガイド](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-exam-strategy?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy) — 三層構造・600 字×5 枚の時間配分（フェーズ 3 直前用）
-- [合格戦略ページ](https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-passing-strategy?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy) — 合格率から逆算した得点目標
+- [総監 試験インデックス](https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy&utm_term=n6f9854578518) — 試験日程・出題構成・学習ロードマップの全体像
+- [キーワード集 2026](https://doboku-note.com/exam/pe-comprehensive-management/guide/keyword-2026?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy&utm_term=n6f9854578518) — 650 以上のキーワード解説（フェーズ 1 通読用）
+- [記述式試験 戦略ガイド](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-exam-strategy?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy&utm_term=n6f9854578518) — 三層構造・600 字×5 枚の時間配分（フェーズ 3 直前用）
+- [合格戦略ページ](https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-passing-strategy?utm_source=note&utm_medium=referral&utm_campaign=4-phase-learning-strategy&utm_term=n6f9854578518) — 合格率から逆算した得点目標
 
 ## フェーズ別のおすすめ note 記事
 

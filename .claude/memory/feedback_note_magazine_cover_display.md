@@ -19,9 +19,9 @@ metadata:
 ## 収録を増やしたら同じ commit で snapshot 再生成（2026-09-24）
 `note-magazine-add-articles --commit` で収録を増やしたら `npm run verify-note-magazines -- --contents --json` で `data/note/magazines-snapshot.json` を作り直して commit する。
 - **Why:** 2026-09-24 に会員お題ラボへ W9・W10 を収録（8→10）したが snapshot を直さず、`check-magazine-membership`（CI ゲート）が「ライブ 8」で赤になり無関係な PR #608・#609 の build まで落ちた。ライブの収録数は snapshot 経由でしか CI に見えない。
-- **How to apply:** 収録・会員特典の収録を触ったら snapshot 再生成→`npm run check-magazine-membership` 緑→commit まで1セット。SoT の件数表記（`src/lib/note-magazines.ts`）が変わる場合も同 commit。カードを閉じる前の docs 参照確認は todo-complete の doc-refs 検査（PR #611）が止める。関連: [[feedback_multi_session_concurrent_git]]
+- **How to apply:** 収録・会員特典の収録を触ったら snapshot 再生成→`npm run check-magazine-membership` 緑→commit まで1セット。SoT の件数表記（`src/lib/note-magazines.ts`）が変わる場合も同 commit。カードを閉じる前の docs 参照確認は todo-complete の doc-refs 検査（PR #611）が止める。関連: [[feedback_session_start_git_sync]]
 
 ## 新マガジン追加は note-magazines.ts 登録だけでは実行系に配線されない（2026-07-01）
 2026-07-01 の2級 想定工事バンクで顕在化した修正漏れ: `keiken-charcount.mjs` の探索フィルタが「経験記述」substring 限定で dir 名に含まない想定工事バンクを一括スキップ（36本の解答欄字数チェックが素通り）／`check-note-charlimits`（pre-commit 字数ゲート）は建設部門 BK 限定で土木 keiken は対象外／essay-writer/qa の型リスト・sales-product-map.json の productId マッピングも未追記。check-doc-coupling は skill/agent の追加削除・description 変更しか見ず「新コンテンツ型が既存の実行系に配線されたか」は無防備だった。
 - **配線チェックリスト**（`note-magazines.ts` の MAGAZINES_RAW 直前コメントに明文化）: 1. cover: `generate-magazine-covers.mjs` / `generate-magazine-sidebar-banners.mjs` に定義 2. 売上: `config/sales-product-map.json` の productId マッピング 3. keiken 系なら `keiken-charcount.mjs` の探索フィルタに判別語追加（`check-magazine-wiring.mjs` が pre-commit で漏れを機械検知＝本命の再発防止） 4. Generator/Evaluator の対応型: `essay-writer（資格 civil-keiken）.md` 等＋`agents-registry.md` 5. `/doc-sync` を1回。
-- `keiken-charcount.mjs` は `--staged --strict` で pre-commit ゲート化済み（土木 keiken 全体をカバー）。`check-magazine-wiring.mjs` が「答案マーカーを持つマガジンが字数ツールの探索対象に入っているか」を機械検証。[[feedback_prevention_over_patching]] の具体適用。
+- `keiken-charcount.mjs` は `--staged --strict` で pre-commit ゲート化済み（土木 keiken 全体をカバー）。`check-magazine-wiring.mjs` が「答案マーカーを持つマガジンが字数ツールの探索対象に入っているか」を機械検証。[[feedback_gate_zero_coverage_false_pass]] の具体適用。

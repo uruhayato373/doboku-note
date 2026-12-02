@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 砂防担当版�
 notePublishedAt: "2026-07-12"
 noteStatus: published
 noteMagazine: 総監模範論文-自治体砂防担当
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 砂防担当"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 砂防担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: AI土砂災害予測・警戒避難情報高度化事業版** — 降雨・地盤変位データを用いたAI予測モデル、警戒避難情報発令の実務経験が中心の方向け
   - **B 案: 渓流監視カメラAI画像解析・偽情報対策事業版** — 渓流監視カメラのAI画像解析、SNS等の防災情報発信・偽情報対応の実務経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・砂防担当に問われるAI活用と情報ガバナンスの書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・砂防担当に問われるAI活用と情報ガバナンスの書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -214,7 +215,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、AI検証人材の育成に時間を要し、AI導入の広がる速度に人材供給が追いつかないことである（**人的資源管理 × 経済性管理** の対立）。克服策として、ルール整備の観点では救済制度の運営財源をAI活用で生まれた効率化の一部から計画的に振り向ける。体制再設計の観点では現職技術者の再教育と若手の段階的育成を組み合わせ、人材供給の空白を埋める。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマ × 砂防担当ペルソナでは、以下の 4 点が評価軸になると想定する。
 
@@ -227,8 +230,8 @@ R8 予想テーマ × 砂防担当ペルソナでは、以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-5) — 砂防ダム維持管理・急傾斜地整備で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-5) — 砂防特有の「経済性 × 安全」「情報 × 人的資源」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-5&utm_term=n8faf5e433ed9) — 砂防ダム維持管理・急傾斜地整備で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r08-5&utm_term=n8faf5e433ed9) — 砂防特有の「経済性 × 安全」「情報 × 人的資源」トレードオフの解決フレーム集
 
 ---
 

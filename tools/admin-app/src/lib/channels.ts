@@ -1,4 +1,6 @@
 import { buildChannelView } from '../../../../scripts/lib/channel-economics.mjs';
+import { actualPriceBands, channelPriceMismatches } from '../../../../scripts/lib/channel-strategy-check.mjs';
+import { readDataset } from '../../../../scripts/lib/dataset-io.mjs';
 import { loadRegistry } from '../../../../scripts/lib/qualification-registry.mjs';
 import { qualificationShortLabel } from '../../../../scripts/lib/qualification-names.mjs';
 import { findRepoRoot } from './repo-root';
@@ -38,6 +40,10 @@ export interface ChannelView {
   fees: Record<ChannelId, { label: string; keepRate: number; basis: string; source: string; checkedAt: string }>;
   channels: Channel[];
   swot: { strengths: string[]; weaknesses: string[]; opportunities: string[]; threats: string[] };
+  /** 商品の正本から引いた実際の価格の帯（note は単品・マガジン・パック）。読めないチャネルは空 */
+  priceBands: Record<ChannelId, { label: string | null; min: number; max: number; count: number }[]>;
+  /** 4P の価格・4C の費用の文にあって、正本のどの商品の価格でもない金額（あれば文を直す番） */
+  priceStale: Record<ChannelId, { fourP: number[]; fourC: number[] }>;
 }
 
 export function loadChannelView(): ChannelView {
@@ -47,8 +53,16 @@ export function loadChannelView(): ChannelView {
   const byQualification = Object.entries(view.byQualification as Record<string, { note: number; kindle: number; coconala: number }>)
     .map(([id, v]) => ({ id, label: id === 'unknown' ? '不明' : id === 'multiple' ? '複数資格' : (qualificationShortLabel(registry, id) ?? id), ...v }))
     .sort((a, b) => b.note + b.kindle + b.coconala - (a.note + a.kindle + a.coconala));
+  // 価格の写しの照合（npm run check-channel-strategy と同じ実装）
+  const registryOfProducts = readDataset(root, 'config.products') as { products: unknown[]; articlePrices?: Record<string, number> };
+  const priceStale: ChannelView['priceStale'] = { note: { fourP: [], fourC: [] }, kindle: { fourP: [], fourC: [] }, coconala: { fourP: [], fourC: [] } };
+  for (const m of channelPriceMismatches(view.strategy, registryOfProducts).mismatches as { channel: ChannelId; field: string; yen: number }[]) {
+    priceStale[m.channel]?.[m.field.startsWith('fourP') ? 'fourP' : 'fourC'].push(m.yen);
+  }
   return {
-    ...(view as unknown as Omit<ChannelView, 'byQualification' | 'fees' | 'channels' | 'swot'>),
+    ...(view as unknown as Omit<ChannelView, 'byQualification' | 'fees' | 'channels' | 'swot' | 'priceBands' | 'priceStale'>),
+    priceBands: actualPriceBands(registryOfProducts.products, registryOfProducts.articlePrices) as ChannelView['priceBands'],
+    priceStale,
     byQualification,
     fees: view.strategy.fees,
     channels: view.strategy.channels,

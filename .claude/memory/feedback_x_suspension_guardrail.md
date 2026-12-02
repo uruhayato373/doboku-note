@@ -1,6 +1,6 @@
 ---
 name: feedback_x_suspension_guardrail
-description: "X投稿の運用規約: 凍結(2026-06-12)を踏まえたガードレール(重複テンプレ・連投・同時刻一括予約・同一URL反復・自動エンゲージ回避)"
+description: "X投稿の運用規約: 凍結(2026-06-12)を踏まえたガードレール(重複テンプレ・連投・同時刻一括予約・同一URL反復・自動エンゲージ回避)／Xハッシュタグは3-4個(ベース#技術士 #総監+種別1-2)・#技術士総監はベースから外し#総合技術監理部門は要点投稿限定。真実源docs/sns/x/README.md／publish-x の「予約投稿完了」ログは信用せず X 予約キューを実体検証する。確定クリック不発の偽成功事故と check-x-length の Windows 空振り"
 metadata:
   type: feedback
 ---
@@ -17,4 +17,35 @@ metadata:
 実装箇所: policy §11（SSOT）/ `x-post-writer`（執筆時の自己点検＋品質ガード）/ `x-post-qa`（重大減点ゲート・5軸に薄まらないブロッキング判定）/ `publish-x` SKILL（投稿頻度・間隔の警告節）/ `docs/sns/x/README.md`（やってはいけない/やるべき）。
 
 **Why:** Playwright 自動投稿・1問1答パック・angle-slice は重複/自動化臭の高い投稿を量産しうる。文字数やリンク404と同格のブロッキングリスクとして扱わないと再凍結する。
-**How to apply:** X 投稿を書く/予約する前に policy §11 を読む。writer 出力は `x-post-qa` の凍結リスク・ゲートを通す。`publish-x` の日時引数は同時刻で並べずジッタを入れ1回数本に留める。関連: [[feedback_publish_x_false_success]] [[feedback_x_hashtag_count]]
+**How to apply:** X 投稿を書く/予約する前に policy §11 を読む。writer 出力は `x-post-qa` の凍結リスク・ゲートを通す。`publish-x` の日時引数は同時刻で並べずジッタを入れ1回数本に留める。関連: [[feedback_x_suspension_guardrail]] [[feedback_x_suspension_guardrail]]
+
+## Xタグ個数（旧 feedback_x_hashtag_count）
+
+X ツイートのハッシュタグは **3-4個推奨**（IG/note の20-30個運用とは別系統）。
+
+**ベース（2026-05-29 改訂・ユーザー指示）**: `#技術士 #総監`（先頭固定・計12 weight=#技術士7/#総監5）＋種別タグ1-2個＝計3-4個。当初（2026-05-25）のベースは `#技術士 #技術士総監` だったが、ユーザーが目視で `#技術士` の流入有効性を確認し、`#技術士総監`（11 weight）をベースから外した。`#総合技術監理部門`（17 weight）は重いので告知・節目（W-3/W-2/W-1 等）の要点投稿に限定。軽量タグで 280字の余白を確保し種別タグ枠を広げたい意向。X は日本語2/字・URL23固定・上限280で重いタグは即オーバー（実例: 035-① が2タグで既に274/280）。今後の X 投稿（tweets.md）から適用し、予約済みの投稿は遡及変更しない。
+
+**Why（個数）:** X 公式のスパム判定にハッシュタグ数の直接ルールは無いが、5個以上は業者・自動投稿の印象でエンゲージメントが下がる傾向（Buffer/HubSpot 2015-2019 の研究と Musk 体制後の For You アルゴリズム挙動）。1個だけだと検索面の取りこぼしが大きい。
+
+**種別ごとの追加1-2個:**
+- D 過去問クイズ: `#過去問対策 #<該当管理>`
+- N note 予告: `#模範論文 #<テーマ>`
+- C カウントダウン: `#試験対策 #社会人の勉強垢`
+- M 合格者メタ: `#勉強法 #リスキリング` or `#論文対策`
+- S 応援: `#勉強垢 #受験勉強`
+
+**真実源（必読）:** `docs/sns/x/README.md`「ハッシュタグ運用ルール（2026-05-29 改訂）」節。`publish-x/SKILL.md` と `social-post/SKILL.md` からも参照。90個プール（IG/note 用・X には流用しない）は [[project_x_account_reboot_2026_06]]・`docs/note/R8予想問題/hashtags.txt` 等の hashtags.txt は IG/note 用20-25個ローテーション。関連: [[feedback_x_suspension_guardrail]]
+
+## X予約偽成功（旧 feedback_publish_x_false_success）
+
+publish-x.ts の「✅ 予約投稿完了」ログは投稿成功の証拠にならない。X 予約キュー（`https://x.com/compose/post/unsent/scheduled`）を Playwright で開き、仮想スクロールで全セルをロードして実体（本文マッチ＋送信時刻）を確認するまで「完了」と報告しない。プロフィール（`x.com/<handle>`）のポスト数で即時投稿の誤爆も併せて確認する。
+
+**Why:** 2026-05-29、総監 X ドラフト034/035/036 の9件を予約したつもりが、キューに1件も入っていなかった（偽成功）。原因は予約確定の最終ボタン `getByTestId("tweetButton").click()` が X の React onClick を発火できず compose が閉じない（=保存されない）のに、その手前の `予約モード確認OK` だけで success を返していたこと。即時投稿側は同問題を Ctrl+Enter に切替済みだったが予約側のコードだけ旧 `.click()` のまま＋クリック後検証なしだった。修正: 予約側も `Ctrl+Enter` 確定＋compose 閉鎖をループ検証し、閉じなければ中止（偽成功を物理的に出さない）。加えて clipboard paste 不発で textbox 空のまま進む偽成功も `innerText` 読み戻し＋`keyboard.insertText` フォールバック＋空なら中止のガードを追加。
+
+**2026-06-03 追加の2学び（土木145本予約時）:**
+- **コメント混入バグ**: `tweets.md` の `## Tweet` 見出し直後に `<!-- 投稿予定: … -->` 注記を置くと、publish-x.ts のブロックパーサがそれを本文に含めて投稿していた（dry-runで文字数277=注記込みと判明）。`parseTweetMd` の body 抽出に `.replace(/<!--[\s\S]*?-->/g,"")` を追加して修正（commit 31e2bd52a）。注記付きドラフトを投稿する前は必ず dry-run で本文プレビューを確認する。
+- **検証ダンプのスクロール上限**: 予約キューが大きい（総監149＋土木145＝約294件）と、`[role="dialog"]` 内 innerText 蓄積ダンプは**チャンクのlazy-loadが約190件（時系列で〜9月頭）で頭打ち**になり、それ以降（9/14以降）が全件未到達＝偽陰性になる。`scrollTop=scrollHeight` 強制ジャンプでも576行で停止し10/25末尾に届かなかった。**境界が日付できれいに揃う（≤早9月は全ヒット／≥9/14は全ミス）場合はスケジュール失敗ではなくダンプ到達不足を疑う**。少数キュー時代（〜173件）は同コードで全件取得できていた。当面は小さいキュー or 月別少数ニードルでの実査に留め、巨大キュー全件ダンプは未解決（mouse.wheel 連打 or 正しいスクロールコンテナ特定が要検討）。
+
+**How to apply:** publish-x で投稿したら必ずキュー実体検証スクリプトを走らせる（`.tmp/verify-final.mjs` パターン: scheduled タブを cellInnerDiv 末尾 scrollIntoView で全件ロード→本文 regex マッチ＋送信時刻ヒストグラム＋プロフィールポスト数）。ログの「完了」だけで報告しない。ただし上記の通り巨大キューではダンプが末尾に届かないので、未検出が後半日付に固まる場合は到達不足を切り分ける。関連: [[feedback_verify_your_excuses]] [[project_x_account_reboot_2026_06]]（90件予約完了の記録も同バグで一部しか入っていない可能性があり要再検証）。なお `scripts/checks/check-x-length.mjs` は Windows で末尾の `import.meta.url === \`file://${process.argv[1]}\`` ガードがパス表記差（`file:///C:/…` vs `file://C:\…`）で常に false になり main() 不実行＝無条件 EXIT0 の偽パス（`pathToFileURL` 比較へ要修正）。文字数検証は publish-x 内蔵 guard（>280 で中止）を真実源にする。
+
+**2026-10-27 逆向きの事故（予約のつもりが即時投稿）:** `publish-x.ts 112`（22 本）を予約の日時を渡さずに実行し、6 分で 22 本を即時投稿した。日時が無いと即時投稿に落ちる作りで、tweets.md の題の日時は読まれない。dry-run のログに「即時投稿」と出ていたのに、画像の添付行だけを見て予約だと思い込んだ。PR #1269 で、日時も `--immediate` も無ければ起動前に止め、即時は 1 回 1 本に限った（`scripts/lib/x-post-mode.mjs`）。予約は必ず本数ぶんの `YYYY-MM-DDTHH:MM` を渡し、dry-run は「予約」「即時」の行まで読む。投稿の削除は運営者の手作業になる。

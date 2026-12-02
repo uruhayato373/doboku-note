@@ -8,7 +8,8 @@ noteId: n3f8af99c6705
 title: "令和5年度 総監記述式 模範論文｜河川コンサル版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-河川コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -35,7 +36,7 @@ cover:
 - 「地域密着 × 規模の限界」という表裏一体の構造を 3 戦略で立体化
 - A（S×O：強みのある領域への差別化拡大）/ B（W×O：DX 属人化脱却）/ C（S×T：地域密着で大手対抗・自治体予算減対応）の 3 戦略パターン
 - 5 管理間トレードオフを「人的資源 × 経済性」「情報 × 人的資源 × 経済性 × 社会環境」「経済性 × 社会環境 × 人的資源」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -70,7 +71,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r05&utm_term=n3f8af99c6705) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -231,9 +232,11 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **③障害と克服策**: 経済性管理の観点では、包括契約は単発の点検委託より工数が増すため、「地域密着・継続支援」を付加価値として明示し、3〜5 年の継続契約化で安定収入を確保する。人的資源管理の観点では、施設管理者との関係はベテランの経験に依存し引き継ぎが難しいため、若手を協議や現地調査に同行させ関係構築を継承する仕組みを制度化する。これにより、地域密着の差別化（社会環境管理）と業務効率化（経済性管理）の間で生じるトレードオフを調整する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 河川コンサル版は「地域密着 × 規模の限界」という表裏一体の構造を 3 戦略で立体化する。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 河川コンサル版は「地域密着 × 規模の限界」という表裏一体の構造を 3 戦略で立体化する。自己点検で確かめたい 4 点：
 
 - (1) 組織概要では「中堅規模」「河川・砂防専門」「流域知見」「住民折衝実績」という前提を明示し、(2) の SWOT で論じる 8 項目の根拠とする
 - (2) では強み・弱み・機会・脅威それぞれが「組織活動で変えうるか／無関係か」の境界を意識して書く（前文の定義に従う）
@@ -244,8 +247,8 @@ R5 河川コンサル版は「地域密着 × 規模の限界」という表裏�
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r05) — 必須科目の問題文全文と SWOT 分析の前文・図、他ペルソナの模範論文例
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r05) — 段階的実施・合意形成などのフレーム集
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r05&utm_term=n3f8af99c6705) — 必須科目の問題文全文と SWOT 分析の前文・図、他ペルソナの模範論文例
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r05&utm_term=n3f8af99c6705) — 段階的実施・合意形成などのフレーム集
 
 ---
 

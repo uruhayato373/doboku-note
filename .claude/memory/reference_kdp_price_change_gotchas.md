@@ -1,9 +1,10 @@
 ---
 name: reference_kdp_price_change_gotchas
-description: "KDP の罠。価格改定(70%帯¥1,650・日本35%・AI申告必須・偽成功)・.svg拡張子のJPEGで処理失敗・kdp-publish 自動化の仕様"
+description: "KDP の罠。価格改定(70%帯¥1,650・日本35%・AI申告必須・偽成功)・.svg拡張子のJPEGで処理失敗・kdp-publish 自動化の仕様／Kindle修正版アップは既存タイトルへ差し替え(新規作成禁止・ASIN不変)。提出後ASIN即catalog記録"
 metadata:
   type: reference
 ---
+
 2026-09-23 の Kindle 価格改定（3段階）で実測した KDP の罠。
 
 - **70% 帯は ¥250〜¥1,650**（KDP 価格ページの告知。旧 ¥1,250）。¥1,250 の本は 70% のまま ¥1,650 まで上げられる（未判断）。
@@ -13,7 +14,7 @@ metadata:
 - 本棚は先頭10冊しか DOM に無い。内部ID（title-setup）は ASIN で本棚検索した行のリンクから取る（`--sync-status` が catalog.draftAsin を補完）。
 - ブラウザ操作は空きメモリ 2GB 未満でガードが止める。本棚1枚程度なら `DOBOKU_PW_MIN_FREE_MB=1200`。
 
-関連: [[feedback_kindle_dup_prevention]] [[project_kindle_publishing_launch]]
+関連: [[reference_kdp_price_change_gotchas]] [[project_kindle_publishing_launch]]
 
 ---
 
@@ -28,3 +29,18 @@ metadata:
 **KDP出版の自動化（2026-07-20 システム化・PR #416 base=develop）**: `/kdp-publish` スキル＋`kdp-operator` エージェント（Orchestrator）＋`scripts/kindle/kdp-publish.mjs`（Playwright・永続プロファイル `.local/playwright-kdp-profile`・channel:chrome）。SSOT=`config/kdp-memo.json` の `defaults`（共通申告/カテゴリー経路/account）＋読取り一元化 `scripts/lib/kdp-common.mjs`（gen-kdp-memo と共用＝二重定義解消）。フラグ: `--id <id>`（新規提出・下書きまで）／`--commit-publish`（出版）／`--sync-status`／`--list-drafts`／`--delete-drafts <ASIN>`（下書きassert）／`--dump --page`／`--diag-category`。**draftAsin を catalog に永続化して重複作成防止**。**原稿判定は「ファイルの処理が完了しました/原稿チェックが完了しました」文言まで待つ**（表紙の「正常にアップロード」で早合点しない）。カテゴリー末端は**「場所」パネルのチェックボックス**（技術士系: Kindle本>資格・検定・就職>工学・技術・環境>☑技術士／A・E系: >建築・土木>☑〔未検証・要 --diag-category〕）。**AI設問で画像=AI生成を選ぶとツール名必須（defaults.aiDeclaration.imageTool）**。CAPTCHA/ログイン/最終「出版」承認は人。未実装=既刊差し替え `--update-manuscript`（手順予約のみ）。`defaults.accountEmail`=null（assert スキップ・検出値をログ）。
 
 **原稿差し替え後の確認チェック（2026-11-10・C 系 12 冊の改版）**: `--update-manuscript` のあと出版すると「この項目は必須です」×2 で止まる。原因はコンテンツページの AI 申告欄とアクセシビリティ欄にある「新しい原稿または表紙画像をアップロードされたようです…自分の回答が正しいことを確認」の 2 つのチェック（`[role=checkbox]` の div・`aria-checked`）が外れること。`--publish-only` は入れない。これは運営者の申告への同意なので、エージェントが入れるには運営者の明示の許可が要る（「出版して」だけでは自動の判定に止められた。「確認チェックを入れてよい」で通った）。入れたら「保存して続行」で価格ページへ移るまで 10 秒ほど待ってから次へ（6 秒で次のページへ移ると保存が途中の冊が出る）。
+
+## Kindle重複防止（旧 feedback_kindle_dup_prevention）
+
+KDP出版は完全手作業（専用publishエージェント無し）。**修正版のアップロードは必ず「既存タイトルを開いて原稿ファイルだけ差し替え→再出版」でやる。新規作成は禁止**（ASINを変えない）。
+
+**Why**: e-01（2級土木択一）で、旧著者「架」版を7/12提出（ASIN B0H8KH1N6G）→ 正版に直すとき既存差し替えでなく新規作成でやり直し → 別ASIN B0H8ZZMM7R（7/15）が発番され、Amazon上に同じ本が2つできた（片方は下書きに戻して放置）。重複コンテンツ規約リスク＋レビュー/売上分散。
+
+**How to apply**:
+- 修正版は KDP 本棚の既存タイトル → 原稿差し替え → 再出版（ASIN維持）
+- **提出したら下書き段階でも即 商品の正本（config/products.json の書籍の行）に asin と status を記録**（ASINは下書き作成時点で発番済）。次セッションが「もう存在する」と気づけ、二重作成を防ぐ
+- 新規バッチ公開の前に必ず KDP 本棚 or catalog で「既に提出済みでないか」を確認（2026-07-15、d-01/d-02/A-00 が catalog では ready/in_review のまま実際は LIVE だった＝突合しないと重複を作る）
+- 不要な重複下書きは KDP で削除（売上ゼロ＝完全削除可）
+- catalog SSOT の突合は KDP 本棚スクショを読んで asin/status を照合するのが確実
+
+関連 [[project_kindle_publishing_launch]]・[[feedback_platform_only_artifacts_destroyed_by_bulk_ops]]（有料公開済みは下書き戻し不可だが Kindle 下書きは削除可）

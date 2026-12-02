@@ -29,12 +29,12 @@ cover:
 
 この教材は、技術士（総合技術監理部門）を持つ元・地方自治体の土木職（発注者）がつくっています。コンクリート主任技士・コンクリート診断士にも自分で合格しており、小論文・記述式を書いた当事者です。
 
-総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「評価される書き方」を整理しています。
+総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「伝わりやすい書き方」を整理しています。
 
 **こんな人のための記事です**
 
 - 択一と小論文の両方を、教材を探し回らずに一括でそろえたい
-- 小論文で何を書けば実務経験として評価されるのかが分からない
+- 小論文で何を書けば実務経験として伝わるのかが分からない
 - 計算問題と予想問題まで含めて、直前期に回せる形にしておきたい
 
 **この記事でわかること**
@@ -108,12 +108,12 @@ https://note.com/dobokunote/m/m09d20bfd9738
 
 本パックは合格を保証するものではありません。
 
-購入前に試験の全体像だけ確認したい方は、[コンクリート主任技士 試験概要](https://doboku-note.com/exam/concrete-chief-engineer/guide/overview?utm_source=note&utm_medium=referral&utm_campaign=cce-marugoto&utm_content=guide-overview)を無料で公開しています。
+購入前に試験の全体像だけ確認したい方は、[コンクリート主任技士 試験概要](https://doboku-note.com/exam/concrete-chief-engineer/guide/overview?utm_source=note&utm_medium=referral&utm_campaign=cce-marugoto&utm_content=guide-overview&utm_term=n5395599af1f8)を無料で公開しています。
 
 <!-- cta:coconala-custom -->
-自分で書いた小論文を見てほしいときは、ココナラで個別に添削しています（書き直し1回込み）。本試験前の返却は11/25（水）までの受付分です。
+自分で書いた小論文を見てほしいときは、ココナラでまず診断（判定と直す順番）を受けられます。書き直しまで見てほしい方には、月額の添削もあります。
 
-https://coconala.com/services/4425046
+https://coconala.com/services/4484121
 
 ---
 

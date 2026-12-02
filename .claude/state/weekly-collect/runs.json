@@ -1037,6 +1037,697 @@
       ],
       "commit": {},
       "leftover": []
+    },
+    {
+      "phase": "pre",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-28T00:30:16.943Z",
+      "finishedAt": "2026-11-28T01:24:31.181Z",
+      "stages": [
+        {
+          "id": "drive",
+          "title": "Drive の読み取り（note 同期の配布 PDF）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 3
+        },
+        {
+          "id": "auth",
+          "title": "ログインの確認と入り直し",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note / 検算 auth-freshness: [auth-freshness] FAIL 対象 5 件 / 実検査 5 件 / 要ログイン 4 件 / 要確認 4 件",
+          "exits": [],
+          "verify": [
+            {
+              "id": "auth-freshness",
+              "exit": 1
+            }
+          ],
+          "durationSec": 241
+        },
+        {
+          "id": "a8",
+          "title": "A8 の成果（前月と当月）",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 2516: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-",
+          "exits": [],
+          "verify": [
+            {
+              "id": "a8-report-due",
+              "exit": 0
+            },
+            {
+              "id": "a8-ui-run",
+              "exit": 0
+            }
+          ],
+          "durationSec": 241
+        },
+        {
+          "id": "moshimo",
+          "title": "もしもの成果（前月と当月）",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note",
+          "exits": [],
+          "verify": [
+            {
+              "id": "moshimo-report-due",
+              "exit": 0
+            }
+          ],
+          "durationSec": 242
+        },
+        {
+          "id": "kdp",
+          "title": "KDP のロイヤリティ",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note",
+          "exits": [],
+          "verify": [
+            {
+              "id": "kdp-report-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 241
+        },
+        {
+          "id": "note-traffic",
+          "title": "note のアクセス（月と 2026-11-16〜2026-11-22）",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note",
+          "exits": [],
+          "verify": [],
+          "durationSec": 241
+        },
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note",
+          "exits": [],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 241
+        },
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note",
+          "exits": [],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 241
+        },
+        {
+          "id": "product-sales",
+          "title": "商品別の月次販売の台帳（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "business-records",
+          "title": "月の受取額と固定費の記録（前々月と前月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1
+        },
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 13206: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note",
+          "exits": [],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": null,
+              "skipped": "この回は取得していない"
+            }
+          ],
+          "durationSec": 240
+        },
+        {
+          "id": "note-status",
+          "title": "note の公開状態・マガジン・題名と価格の照合（毎週）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1095
+        },
+        {
+          "id": "note-audit",
+          "title": "note の全記事の照合（構造・タグ・本文・カード・導線。月 1 回）",
+          "status": "skipped",
+          "reason": "月 1 回（27 日ごと）の照合で、前回（2026-11-14）から 14 日。次は 2026-12-11 以降の土曜",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "note-public-view",
+          "title": "note の公開画面の照合（公開 API・全件）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 200
+        },
+        {
+          "id": "competitors",
+          "title": "競合の公開データ（四半期）",
+          "status": "skipped",
+          "reason": "今の四半期の取得が済んでいる（note 2026-11-06・ココナラ 2026-10-01）",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "post",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-28T01:27:58.341Z",
+      "finishedAt": "2026-11-28T01:54:47.999Z",
+      "stages": [
+        {
+          "id": "note-live",
+          "title": "note の添付のライブ照合",
+          "status": "failed",
+          "reason": "[playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 8385: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-profile / pid 8424: /Users/minamidaisuke/Library/Application Support/doboku-note/playwright-auth/profiles/playwright-note-p",
+          "exits": [],
+          "verify": [],
+          "durationSec": 240
+        },
+        {
+          "id": "note-sync",
+          "title": "note の記事の同期（本文・カバー・タグ）",
+          "status": "failed",
+          "reason": "[note-sync] ✗ content/note/コンクリート診断士/magazines/コンクリート診断士-想定構造物8ケース/08-擁壁-初期欠陥中性化/article.md: 結果なし（連続失敗で中断された可能性）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "note-sync-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 813
+        },
+        {
+          "id": "note-sync-check",
+          "title": "note の反映の照合（公開 API）",
+          "status": "warn",
+          "reason": "[check-note-sync] ✗ 未反映 記事 977（止まっている 25）・マガジン 0。土曜の Mac の収集（weekly-collect の note-sync 段）が反映し、止まっている分は管理画面 /content/note-sync",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 553
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "pre",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-30T12:18:08.070Z",
+      "finishedAt": "2026-11-30T13:01:05.844Z",
+      "stages": [
+        {
+          "id": "drive",
+          "title": "Drive の読み取り（note 同期の配布 PDF）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 2
+        },
+        {
+          "id": "auth",
+          "title": "ログインの確認と入り直し",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "auth-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 70
+        },
+        {
+          "id": "a8",
+          "title": "A8 の成果（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "a8-report-due",
+              "exit": 0
+            },
+            {
+              "id": "a8-ui-run",
+              "exit": 0
+            }
+          ],
+          "durationSec": 290
+        },
+        {
+          "id": "moshimo",
+          "title": "もしもの成果（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "moshimo-report-due",
+              "exit": 0
+            }
+          ],
+          "durationSec": 17
+        },
+        {
+          "id": "kdp",
+          "title": "KDP のロイヤリティ",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "kdp-report-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 71
+        },
+        {
+          "id": "note-traffic",
+          "title": "note のアクセス（月と 2026-11-23〜2026-11-29）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 64
+        },
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 23
+        },
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "- DM 10409404: 既読の問い合わせ （対象商品不明 / 記録を commit できず退避した（5 ファイル・/Users/minamidaisuke/Library/Logs/doboku-note/weekly-collect-setaside-20261130T123704-coconala）: commit が検査で落ちた: - room 18660481: priceYen 不一致（記録 3500 vs 実体 4500） / 運用・スキーマの真実源: .claude/knowledge/reference/coconala-operations.md / [pre-commit] check-coconala-orders で失敗（33 本目・11.1 秒）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 497
+        },
+        {
+          "id": "product-sales",
+          "title": "商品別の月次販売の台帳（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "business-records",
+          "title": "月の受取額と固定費の記録（前々月と前月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1
+        },
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "failed",
+          "reason": "- 登録リクエスト: Google に未ログイン",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": null,
+              "skipped": "この回は取得していない"
+            }
+          ],
+          "durationSec": 25
+        },
+        {
+          "id": "note-status",
+          "title": "note の公開状態・マガジン・題名と価格の照合（毎週）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1159
+        },
+        {
+          "id": "note-audit",
+          "title": "note の全記事の照合（構造・タグ・本文・カード・導線。月 1 回）",
+          "status": "skipped",
+          "reason": "月 1 回（27 日ごと）の照合で、前回（2026-11-14）から 16 日。次は 2026-12-11 以降の土曜",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "note-public-view",
+          "title": "note の公開画面の照合（公開 API・全件）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 207
+        },
+        {
+          "id": "competitors",
+          "title": "競合の公開データ（四半期）",
+          "status": "skipped",
+          "reason": "今の四半期の取得が済んでいる（note 2026-11-06・ココナラ 2026-10-01）",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "post",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-30T13:01:27.111Z",
+      "finishedAt": "2026-11-30T14:46:14.691Z",
+      "stages": [
+        {
+          "id": "note-live",
+          "title": "note の添付のライブ照合",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 134
+        },
+        {
+          "id": "note-sync",
+          "title": "note の記事の同期（本文・カバー・タグ）",
+          "status": "failed",
+          "reason": "[note-sync] ✗ content/note/RCCM/magazines/RCCM問題III-2026模範論文集/00-序章/article.md: [5b] ABORT: この記事はメンバーシップ特典マガジンに入っており、ラインを引かずに更新すると全文が会員限定になる。誰でも読める状態を保つなら --trial-line-bottom（ラインを末尾直前に置く）、意図して全文ロックしている記事なら --keep-member-lock で再実行する。保存せず中断。",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "note-sync-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 5654
+        },
+        {
+          "id": "note-sync-check",
+          "title": "note の反映の照合（公開 API）",
+          "status": "warn",
+          "reason": "[check-note-sync] ✗ 未反映 記事 897（止まっている 13）・マガジン 0。土曜の Mac の収集（weekly-collect の note-sync 段）が反映し、止まっている分は管理画面 /content/note-sync",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 484
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "only",
+      "only": "gsc",
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-11-30T21:39:47.580Z",
+      "finishedAt": "2026-11-30T21:40:15.124Z",
+      "stages": [
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "failed",
+          "reason": "- 登録リクエスト: Google に未ログイン",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": null,
+              "skipped": "この回は取得していない"
+            }
+          ],
+          "durationSec": 27
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "only",
+      "only": "note-sales,note-traffic,coconala,gsc,product-sales",
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-12-01T12:46:16.385Z",
+      "finishedAt": "2026-12-01T13:01:16.692Z",
+      "stages": [
+        {
+          "id": "note-traffic",
+          "title": "note のアクセス（月と 2026-11-23〜2026-11-29）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 134
+        },
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "failed",
+          "reason": "1/2 本目（note-sales-fetch -- --month 2026-11 --commit）: PENDING: 2026-11 の note 売上はまだ集計中（note は毎月 2 日に確定）。2026-12-02 以降に再実行する。1 バイトも書き込まない / 2/2 本目（note-sales-fetch -- --month 2026-12 --commit）: ABORT: 明細行を 1 件も抽出できなかった（DOM 構造が想定と違う可能性・selector 要校正）",
+          "exits": [
+            8,
+            6
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 31
+        },
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "- DM 10409404: 既読の問い合わせ （対象商品不明 / 記録を commit できず退避した（5 ファイル・/Users/minamidaisuke/Library/Logs/doboku-note/weekly-collect-setaside-20261201T125806-coconala）: commit が検査で落ちた: - room 18660481: priceYen 不一致（記録 3500 vs 実体 4500） / 運用・スキーマの真実源: .claude/knowledge/reference/coconala-operations.md / [pre-commit] check-coconala-orders で失敗（33 本目・18.3 秒）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 529
+        },
+        {
+          "id": "product-sales",
+          "title": "商品別の月次販売の台帳（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 1
+        },
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": 0
+            }
+          ],
+          "durationSec": 153
+        }
+      ],
+      "commit": {},
+      "leftover": []
+    },
+    {
+      "phase": "only",
+      "only": "note-sales",
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-12-01T21:20:12.320Z",
+      "finishedAt": "2026-12-01T21:21:03.589Z",
+      "stages": [
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "failed",
+          "reason": "2/2 本目（note-sales-fetch -- --month 2026-12 --commit）: ABORT: 明細行を 1 件も抽出できなかった（DOM 構造が想定と違う可能性・selector 要校正）",
+          "exits": [
+            0,
+            6
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 35
+        }
+      ],
+      "commit": {},
+      "leftover": []
     }
   ]
 }

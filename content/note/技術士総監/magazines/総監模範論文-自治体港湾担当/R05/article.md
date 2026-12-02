@@ -8,7 +8,8 @@ noteId: nde3c1bb980cb
 title: "令和5年度 総監記述式 模範論文｜港湾担当版（SWOT・戦略立案）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -35,7 +36,7 @@ cover:
 - 「港湾及び空港分野の発注・監督に携わった経験から」を軸とした組織描写と、業務特性に即した SWOT 項目の立て方
 - A 案・B 案それぞれの 3 戦略をクロス（A・B・C パターン）で立案する構成
 - 各戦略で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの港湾担当版パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -64,7 +65,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和5年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r05) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和5年度 必須科目（記述式）I-2「SWOT 分析と戦略立案」です。前文（SWOT 分析の手法・図1図2 の説明）の全文は [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r05&utm_term=nde3c1bb980cb) に掲載しています。ここでは解答すべき設問と、設問が前提とする SWOT の枠組みを再掲します。
 
 SWOT 分析では、内部環境としての「強み（S）」「弱み（W）」、外部環境としての「機会（O）」「脅威（T）」の4要因に着目する。内部環境（S・W）は組織の活動や努力によって変えうるもの（人材・設備・技術・ノウハウ等の経営資源、組織文化等の無形資源）、外部環境（O・T）は組織の活動や努力とは無関係又は変更が困難なもの（技術的要因・経済的要因・政治的要因・社会的要因、顧客や市場の変化、競合の動向等）とする。各要因の項目を掛け合わせるクロス分析には次の4パターンがある。
 
@@ -241,9 +242,11 @@ SWOT 分析では、内部環境としての「強み（S）」「弱み（W）�
 
 **障害と克服策**（トレードオフ）: 人的資源管理 × 経済性管理 の観点では、熟練職員の判断のナレッジ化は通常業務を圧迫し、遠隔臨場機器・可視化基盤の整備費とモニタリング先行調査費も加わり、人員負荷とコストが膨らむ。また、安全管理 × 情報管理 の観点では、海洋工事は波浪・潮流で現地状況が急変しやすく、遠隔映像だけでは重要な変状を見落とす恐れがある。これに対し、ナレッジ化は重点事例に絞り音声入力 AI で省力化する。機器・可視化基盤は近隣港湾管理者と共同調達し、モニタリングは設計業務委託に組み込む。遠隔臨場では重要工程に静止画＋動画の冗長記録を課し、海象急変時の現地確認トリガー条件を施工計画書に明記する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R5 の SWOT 分析は「組織として継続的にアウトプットを出す主体」を描きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) で「経営資源」「アウトプット」「業務プロセス」を明示することで R5 特有の組織視点が立ちます。港湾担当版では「潜水点検データ・GIS 施設台帳」「海象・水深データ」など海洋インフラ固有の資源を明示することが差別化になります
 - (2) SWOT は各 2 項目を厳守します。強み・弱みは内部要因（組織の努力で変えられるもの）、機会・脅威は外部要因（組織の努力では変えられないもの）と区別します。カーボンニュートラル港湾化は国の施策として「機会（O）」に、台風強大化は「脅威（T）」に位置付けるのが基本です
@@ -254,8 +257,8 @@ R5 の SWOT 分析は「組織として継続的にアウトプットを出す�
 
 **doboku-note の関連ガイド**
 
-- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r05) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r05) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
+- [令和5年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r05&utm_term=nde3c1bb980cb) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r05&utm_term=nde3c1bb980cb) — 段階的実施・合意形成・リスクベース判断フレームの定義と他ペアでの応用例
 
 ---
 

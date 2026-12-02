@@ -15,6 +15,10 @@
 //     "creditBody": "…",        // 任意: 出典文を上書き（過去問非公開の RCCM 等）
 //     "chapterLabel": "headline" // 任意: 章ラベルに V4 カバーの cover.headline を使う（h 系）
 //                                //   "h1-tail" = 本文 H1 の最後の「｜」より後ろ（i/j 系。coverTitle が配列で使えないため）
+//     "forWhom": ["…"], "learn": ["…"] // 任意: 本全体の対象読者とわかること。learn があると冒頭の 1 ページは章ごとの項目を載せない（複数年度の本）
+//     "figures": { "<source>": [{ "question": "II-2-1", "files": ["content/kindle/figures/…png"] }] } // 任意: 試験問題の図を設問の直後に入れる
+//     "dropBlocks": ["改訂ポイント"] // 任意: 一致する行と、続く箇条書きを塊で落とす
+//     "recountChars": true      // 任意: 解答の「約N字」を本文の実際の字数にする
 //     "dropLines": ["^この教材は、"] // 任意: 一致する行を全章から除く（章ごとに繰り返す著者紹介・添削誘導など）
 //     "replaceText": [["この記事", "この章"]] // 任意: 章本文の語の置換（note 記事の言い回しを書籍向けにする）
 //   }
@@ -26,6 +30,12 @@ import { mdToXhtml } from '../lib/kindle-md.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
+import { markAnswerBreak } from '../lib/kindle-answer-break.mjs'
+import { appealPageMd, takeAppeal } from '../lib/kindle-appeal.mjs'
+import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.mjs'
+import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
+import { cleanupNote, collapseRules } from '../lib/kindle-cleanup.mjs'
+import { dropBlocks, figureToken, fixCharCounts, insertExamFigures } from '../lib/kindle-essay-fix.mjs'
 
 const AUTHOR = 'doboku-note'
 const PUBLISHER = 'doboku-note'
@@ -187,7 +197,7 @@ function main() {
       const { body } = splitFrontmatter(readFileSync(fmPath, 'utf8'))
       pages.push({
         id: 'p-front', href: 'p-front.xhtml', label: 'はじめに',
-        content: xhtmlDoc('はじめに', `<div class="front">${mdToXhtml(stripLinks(stripNoteSections(body, dropRes)))}</div>`),
+        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(collapseRules(mdToXhtml(stripLinks(cleanupNote(stripNoteSections(body, dropRes))))), 'front')}</div>`),
       })
     } else {
       console.warn(`WARN: 書き下ろし前付けが未作成: ${spec.frontMatter}`)
@@ -196,11 +206,25 @@ function main() {
 
   // 各記事 = 1章
   let chap = 0
+  const images = [] // 差し込んだ図（EPUB の資源）
+  const appeal = []
+  // サンプル（先頭の約 1 割）に入るよう、はじめにより前（扉・出典の次）に置く
+  const appealAt = pages.findIndex((p) => p.id === 'p-credit') + 1
   for (const srcRel of spec.sources) {
     const srcPath = resolve(REPO, srcRel)
     const { fm, body } = splitFrontmatter(readFileSync(srcPath, 'utf8'))
-    const cleaned = (spec.replaceText || []).reduce((t, [from, to]) => t.split(from).join(to),
-      stripLinks(stripNoteCta(stripLines(stripNoteSections(body, dropRes)))))
+    const replaced = (spec.replaceText || []).reduce((t, [from, to]) => t.split(from).join(to),
+      stripLinks(cleanupNote(stripNoteCta(stripLines(dropBlocks(stripNoteSections(body, dropRes), spec.dropBlocks ?? []))))))
+    // 章の冒頭の「こんな人」「わかること」は本の冒頭へ移す（Amazon のサンプルで見えるように）
+    const taken = takeAppeal(replaced)
+    const { forWhom, learn } = taken
+    const figures = (spec.figures?.[srcRel] ?? []).map((f) => ({ question: f.question, tokens: f.files.map((file) => {
+      const token = figureToken(images.length)
+      images.push({ token, href: `img/${basename(file)}`, data: readFileSync(resolve(REPO, file)), question: f.question })
+      return token
+    }) }))
+    const withFigures = figures.length ? insertExamFigures(taken.md, figures) : taken.md
+    const cleaned = spec.recountChars ? fixCharCounts(withFigures) : withFigures
     chap++
     const id = `chap-${String(chap).padStart(2, '0')}`
     // 章ラベル: fm.theme / fm.coverTitle（旧 C/F 系）→ spec.chapterLabel === 'headline' のときだけ V4 カバーの
@@ -208,14 +232,18 @@ function main() {
     // i/j 系（1級・2級土木）は coverTitle が YAML 配列で文字列のまま章ラベルに漏れるため、H1 の末尾を使う。
     const h1Tail = spec.chapterLabel === 'h1-tail' ? ((body.match(/^# (.+)$/m) || [])[1] || '').split('｜').pop().trim() : ''
     const label = h1Tail || fm.theme || fm.coverTitle || (spec.chapterLabel === 'headline' ? fm.headline : null) || basename(resolve(srcPath, '..'))
+    appeal.push({ label, forWhom, learn })
     pages.push({
       id, href: `${id}.xhtml`, label,
-      content: xhtmlDoc(label, `<div class="essay">${mdToXhtml(cleaned)}</div>`),
+      content: xhtmlDoc(label, `<div class="essay">${images.reduce((html, img) => html.replace(`<p>${img.token}</p>`, `<div class="fig"><img src="${img.href}" alt="${img.question} 試験問題の図"/><p class="fig-credit">出典：公益社団法人 日本技術士会の試験問題の図</p></div>`), markSectionBreaks(markAnswerBreak(collapseRules(mdToXhtml(cleaned))), 'essay'))}</div>`),
     })
   }
+  const appealMd = appealPageMd(appeal, spec.forWhom, spec.learn)
+  if (appealMd) pages.splice(appealAt, 0, { id: 'p-guide', href: 'p-guide.xhtml', label: 'この本でわかること', content: xhtmlDoc('この本でわかること', `<div class="front">${mdToXhtml(appealMd)}</div>`) })
   pages.push(reviewRequestPage())
 
   const resources = []
+  for (const [i, img] of images.entries()) resources.push({ id: `exam-fig-${i}`, href: img.href, mediaType: 'image/png', data: img.data })
   const epubPath = writeEpub(
     {
       meta: {
@@ -226,7 +254,7 @@ function main() {
           `${spec.examName || DEFAULT_EXAM}「${spec.title}」の模範解答集。`,
         rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditBody),
       },
-      css: ESSAY_CSS,
+      css: ESSAY_CSS + headingBandCss(kindleQualification(spec.bookId)) + SECTION_BREAK_CSS,
       pages,
       resources,
     },
@@ -237,12 +265,16 @@ function main() {
 }
 
 const ESSAY_CSS = `
+.fig { text-align: center; margin: 1em 0; }
+.fig img { max-width: 100%; height: auto; }
+.fig-credit { font-size: 0.75em; text-align: right; }
 body { font-family: serif; line-height: 1.8; margin: 0 4%; }
 h1 { font-size: 1.4em; line-height: 1.4; margin: 1em 0 0.8em;
   border-bottom: 2px solid #1a4a6e; padding-bottom: 0.3em; color: #123a58; break-before: page; page-break-before: always; }
 h1:first-of-type, .front h1, .cover-title h1 { break-before: auto; page-break-before: auto; }
 h2 { font-size: 1.15em; margin: 1.4em 0 0.6em; padding: 0.3em 0.5em;
   background: #eef4f9; border-left: 4px solid #1a4a6e; color: #123a58; }
+h2.ans-break { break-before: page; page-break-before: always; }
 h3 { font-size: 1.05em; margin: 1.2em 0 0.5em; color: #123a58; }
 p { margin: 0 0 0.7em; }
 ul { margin: 0 0 1em; padding-left: 1.2em; }

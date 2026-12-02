@@ -8,7 +8,8 @@ noteId: n0ad8d7f7685c
 title: "令和6年度 総監記述式 模範論文｜道路橋梁コンサル版（カーボンニュートラル）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-道路橋梁コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 道路設計・4車線化検討業務**（改良型） — 新設・改良プロジェクトの経験が中心の人向け
 - LCA を活用した補修設計の CO2 最適化、BIM/CIM による設計業務の排出見える化、施工 CX（カーボントランスフォーメーション）への設計段階からのアプローチの組み合わせ方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r06&utm_term=n0ad8d7f7685c) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -222,9 +223,11 @@ CN に関連する取組として、設計業務の段階で交通量予測と�
 
 **③重大な障害と克服策**: 最も重大な障害は、居住・都市機能の集約に対する住民の合意形成の困難さである（**社会環境管理 × 人的資源管理** の対立）。生活道路・公共交通の再編は住民生活に直接影響し、技術論・財政論だけでは突破できず、地方の人口減少と地域経済の疲弊にも結びつく。克服策として、社会環境管理では、将来の人口・財政・環境リスクを可視化し、コンサルが第三者的立場で対話型の意思決定プロセスをファシリテートする。経済性管理では、集約区間に自動運転のデマンド交通や MaaS を代替手段として提供する。情報管理では、人口動態・交通量・インフラ健全度をデジタルで一元管理し判断根拠の客観性を担保する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。建設コンサルタント（受注者）ペルソナの論文を採点者が読む際にチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。建設コンサルタント（受注者）ペルソナの論文を読む際にチェックしたいのは次の 4 点です。
 
 - (1) 現状取組を「施策が定性的・個別対応にとどまり CO2 削減効果の定量管理サイクルが確立されていない」と限界づけることで、(2) の施策の必然性（LCA データベース整備・BIM/CIM 導入等）が生まれます。「努力はしている、しかし定量化できていない」という構造が有効です
 - (2) では「経済性 × 人的資源管理」または「情報管理 × 安全管理」のペアでトレードオフを立てます。発注者（自治体）と異なり、受注者（コンサルタント）視点では「新技術の導入コスト・習熟コスト vs. 受注競争力」という業務収益性と技術革新のトレードオフが際立ちます
@@ -235,8 +238,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r06&utm_term=n0ad8d7f7685c) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r06&utm_term=n0ad8d7f7685c) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

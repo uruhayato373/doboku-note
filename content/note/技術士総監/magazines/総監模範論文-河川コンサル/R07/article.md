@@ -8,7 +8,8 @@ noteId: n5792ae9f09dc
 title: "令和7年度 総監記述式 模範論文｜河川コンサル版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-河川コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -35,7 +36,7 @@ cover:
 - 「住民・自治体・コンサル」三者すべての担い手不足を中核に据える構成
 - 流域住民参画 DX 化＋ピア・サポートと、自治体河川管理包括支援＋若手出向ローテの 2 施策
 - 5 管理間トレードオフを「社会環境 × 経済性」「人的資源 × 経済性 × 社会環境」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -70,7 +71,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r07&utm_term=n5792ae9f09dc) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -226,9 +227,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、集約されない中山間地・離島・過疎集落の生活インフラ維持コストの増大と移住促進策の効果の限界である。集約外地域の安全水準維持（安全管理）と分散した住民へのサービスコスト（経済性管理）、地域コミュニティの文化的価値の保全（社会環境管理）が競合する。克服策として、地域運営組織（RMO）の法的整備と財政支援に、ドローン物流・遠隔医療等の技術補完を組み合わせ、集約と残留地域支援の二本立てで臨む。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 河川コンサル版は「住民・自治体・コンサル」の三者すべての担い手不足を中核に書く。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R7 河川コンサル版は「住民・自治体・コンサル」の三者すべての担い手不足を中核に書く。自己点検で確かめたい 4 点：
 
 - (1) 既存施策（オンライン併用・協議会代行・OJT 教材）の限界を率直に明示することで、(2) のピア・サポートと包括支援の必然性が立つ
 - (2) では各施策で必ずトレードオフを書く。河川コンサル版では「社会環境管理」が常に主役のトレードオフ要因になるのが特徴
@@ -239,8 +242,8 @@ R7 河川コンサル版は「住民・自治体・コンサル」の三者す�
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r07) — 合意形成・段階的実施などのフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r07&utm_term=n5792ae9f09dc) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r07&utm_term=n5792ae9f09dc) — 合意形成・段階的実施などのフレーム集
 
 ---
 

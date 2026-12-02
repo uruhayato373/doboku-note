@@ -8,7 +8,8 @@ noteId: n54e8536f36b0
 title: "令和3年度 総監記述式 模範論文｜自治体 公園緑地担当版（データ利活用）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体公園緑地担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 都市公園新設・グリーンインフラ整備版** — 新設・整備プロジェクトの経験が中心の人向け
 - A 案＝IoT センサ遊具点検・GIS 施設台帳統合ダッシュボード・デジタルツイン公園監視、B 案＝BIM/CIM 設計データ統合・グリーンインフラ機能評価プラットフォーム・都市緑地デジタルツイン
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r03&utm_term=n54e8536f36b0) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -208,7 +209,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **情報管理**の観点では、AIカメラによる利用者データの常時収集は市民のプライバシーに関わり、特に子どもが多い公園での映像解析への懸念は強い。匿名化・目的外利用の禁止・保管期間の短縮を条例で規定し、住民参加型の策定プロセスを経ることが社会的受容の前提となる。**経済性管理**の観点では、都市スケールの構築・維持コストは単一自治体では賄いにくく、広域連携または国・都道府県との共同整備が必要である。環境価値を自然資本として貨幣換算し整備費と比較する便益フレームの確立が求められる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**（R3 は「十分に利活用できていない状況を記すことを妨げない」と明記）
 2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件、A 案方法1＝安全管理・経済性管理、方法2＝社会環境管理・人的資源管理、B 案方法1＝経済性管理・人的資源管理、方法2＝社会環境管理・安全管理）
@@ -220,8 +223,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r03&utm_term=n54e8536f36b0) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r03&utm_term=n54e8536f36b0) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

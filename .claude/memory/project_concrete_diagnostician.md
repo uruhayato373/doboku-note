@@ -17,7 +17,7 @@ metadata:
 
 **公開ゲート**: 公開時は (1) テキスト図の精密トリミング/SVG化（現状ラフな頁領域クロップ＝原典本文画像を含み著作権上も要差替え）(2) `refresh-indexes` 実行（並行セッション競合回避のため未実行）(3) visible:true + published:true。[[project_concrete_chief_engineer]] の姉妹 vertical。
 
-**並行セッション事故**: 作業中、別セッションが同一ブランチ `feat/concrete-chief-engineer` で並行コミットし `git add` が診断士PDF(`04062a1c4`)と初期版テキスト(`7c670c675`)を巻込。修正版上書き済。[[feedback_multi_session_concurrent_git]]。
+**並行セッション事故**: 作業中、別セッションが同一ブランチ `feat/concrete-chief-engineer` で並行コミットし `git add` が診断士PDF(`04062a1c4`)と初期版テキスト(`7c670c675`)を巻込。修正版上書き済。[[feedback_session_start_git_sync]]。
 
 
 **2026-09-12 権利確認確定（DN-0195 削除）**: 運営者が「確認済みとして着手」を選択。根拠＝演習 8 本すべて冒頭 Callout でオリジナル設問と明示・raster 8 点は全て AI 生成（MDX の `{/* source: AI 生成画像 */}` が真実源・`figure-sources.json` の textbook-scan ラベルは 2026-09-12 に ai-generated へ是正）・deep 逐語 0／264 組。結論は reference-sources.json の notes に記録。テキスト 6 章の深掘り（DN-0193）は主任技士と同じ Reader→親→Writer→Evaluator の brief 方式（プロンプトは scratchpad `cd-reader/writer/qa-*`）。記述式の模範答案は note 商品なので記事には「思考フレーム」H2 だけ置き答案例は書かない。

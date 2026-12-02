@@ -8,7 +8,8 @@ noteId: nb72e08d411a4
 title: "令和3年度 総監記述式 模範論文｜道路橋梁コンサル版（データ利活用）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-道路橋梁コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜道路橋梁コンサル"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 道路 4 車線化検討・設計業務版** — 改良設計・新設型プロジェクトの経験が中心の人向け
 - A 案＝点群データ活用による損傷評価高度化・補修設計 BIM/CIM 統合・劣化予測 AI 活用、B 案＝交通シミュレーション × ETC2.0 データ統合・環境負荷評価 GIS・道路 BIM/CIM ライフサイクル管理
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をコンサルの業務文脈でどう立てるかの王道パターン
-- 採点者視点でのチェックポイント（受注者コンサル特有の着目点含む）
+- 読み手の視点での自己点検（受注者コンサル特有の着目点含む）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -64,7 +65,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r03&utm_term=nb72e08d411a4) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -209,10 +210,12 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **経済性管理**の観点では、設計成果物引き渡し後の継続サービスに対して発注者が追加費用を支出する根拠を、性能保証・LCC 削減効果として定量的に示す必要がある。現行の公共調達制度（単価・積算基準）が成果物単発契約を前提としており、継続サービス型の報酬設計を組み込む制度的枠組みが整備されていない。業界団体・国土交通省との制度化の協議を並行して進めることが必要である。**社会環境管理**の観点では、走行データ（個々の車両の軌跡・速度・操作履歴）は運転者の個人情報に関わる部分を含み、コンサルがそのデータを継続保有・解析することに対する社会的受容と法的根拠の確立が前提条件となる。設計フィードバックへの利用に限定した厳格な匿名化処理・第三者監査の仕組みを整え、利用目的と保管期間を利用者（運転者）に開示する手順を確立する必要がある。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、受注者**（コンサル）**としての業務特性**（発注者折衝・協力会社管理・成果物品質管理）**を前面に出した現状課題を率直に示します**
-2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — この記載漏れはそれだけで減点対象）
+2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — この記載漏れはそれだけで要件を欠く）
 3. **(2) 2 手法は補完関係になると論旨が強くなります**（A 案＝AI 損傷判定で評価精度を上げ → BIM/CIM 統合で設計品質と発注者連携を強化、B 案＝需要予測の精度向上 → 住民合意支援の可視化で社会環境管理を補強）
 4. **(3) の課題・リスクは「データ利用可能性・技術実現可能性」は対象外です。コンサルの業務モデル・組織体制・制度的枠組み・社会的受容の視点で述べます**（コンサルペルソナでは「長期継続サービス型への制度的障壁」「融合人材育成」が有力な論点）
 5. **受注者コンサルとしての権限**（業務計画書への仕様明記・標準成果物仕様の提案・業界ガイドライン策定への関与）**を施策に織り込み、「発注者に依存するだけでなく自ら制度化を働きかける立場」を示すと総監らしさが出ます**
@@ -221,8 +224,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r03&utm_term=nb72e08d411a4) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-road-consul-r03&utm_term=nb72e08d411a4) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

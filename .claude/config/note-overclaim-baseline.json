@@ -1,0 +1,12 @@
+{
+  "_doc": "check-note-overclaim の基準線（note 記事のリポジトリ相対パス → 根拠の無い言い切りの件数）。増やさない。記事を直したら npm run check-note-overclaim -- --update で下げる（0 件なら行が消える）。基準線に無い記事は 0 件が条件。語の一覧は scripts/lib/note-overclaim.mjs。2026-11-27 に作成。",
+  "files": {
+    "content/note/RCCM/magazines/RCCM問題I-業務経験論文テンプレ/article.md": 1,
+    "content/note/技術士水産部門/magazines/BK-01_水産土木/R06/article-II1.md": 1,
+    "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-1/article.md": 1,
+    "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-3/article.md": 2,
+    "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-4/article.md": 1,
+    "content/note/技術士総監/トレードオフ思考/article.md": 4,
+    "content/note/技術士総監/記述式の書き方/article.md": 1
+  }
+}

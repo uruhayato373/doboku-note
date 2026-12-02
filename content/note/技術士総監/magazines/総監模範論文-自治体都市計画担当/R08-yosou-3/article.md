@@ -9,7 +9,8 @@ title: "令和8年度 総監記述式 模範論文｜自治体 都市計画担�
 notePublishedAt: "2026-07-12"
 noteMagazine: 総監模範論文-自治体都市計画担当
 noteStatus: published
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 都市計画"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 都市計画担当ペルソナ × 3,000字級フル模範論文（2 バージョン収録）
   - **A 案: 公共施設再編・立地適正化整合版** — 学校・庁舎支所等の公共施設マネジメントが中心の人向け
   - **B 案: 広域連携・地域インフラ群再生戦略マネジメント版** — 複数市町にまたがる都市基盤施設の広域再編が中心の人向け
-- 採点者視点でのチェックポイント（R8予想特有の論点）
+- 読み手の視点での自己点検（R8予想特有の論点）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -207,7 +208,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、育成・派遣制度の運営財源の確保が、国・地方いずれの財政にとっても大きな負担となり、他の社会保障関連施策との予算競合が生じることである（**人的資源管理 × 経済性管理** の対立）。克服策として、体制再設計の観点では、国・都道府県・市町村の役割分担を明確化し、育成は国、派遣調整は都道府県、受入は市町村という三層の運営体制を構築する。経済性管理の観点では、育成・派遣に要する経費の一部を地方交付税措置とすることで、財政力の弱い自治体でも人材確保の負担を軽減する。
 
-## 採点者視点でのチェックポイント（R8 予想特有の論点）
+## 読み手の視点での自己点検（R8 予想特有の論点）
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が都市計画担当ペルソナの評価軸になると想定する：
 
@@ -220,8 +223,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が都市�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-3) — 公共施設マネジメント・広域連携で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-3) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-3&utm_term=n75e8307c3701) — 公共施設マネジメント・広域連携で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-3&utm_term=n75e8307c3701) — 各トレードオフの解決フレーム集
 
 ---
 

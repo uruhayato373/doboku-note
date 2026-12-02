@@ -37,7 +37,7 @@ note の**売り場（価格・マガジン・収録・カバー・PDF 添付・
 
 | スクリプト | 用途 | 引数 |
 |---|---|---|
-| `note-article-price-sweep.mjs` | マガジン収録記事／単独記事の価格一括変更 | `{--pattern <id>｜--magazines <key,...>｜--notes <key,...>} --price <price> [--exclude <key,...>] [--commit]`（`--exclude`=序章/無料リード保護、`--notes`=マガジン非所属の単独note）。**⚠ カスタム paidBoundary を持つ記事の境界を先頭リセット＝全ロック化する**（civil経験記述58本で実損）→ 対象にpaidBoundary持ちが含まれると既定ABORT(exit9)。`--allow-boundary-risk` で上書き時は事後に境界再設定＋実査が必須。**PDF 添付の保存前ゲート付き**（エディタ遷移を3回までリトライ／期待本数を下回れば保存せず skip／保存後に減れば note-attachment-loss.json へ記録） |
+| `note-article-price-sweep.mjs` | マガジン収録記事／単独記事の価格一括変更 | `{--pattern <id>｜--magazines <key,...>｜--notes <key,...>} --price <price> [--exclude <key,...>] [--commit]`（`--exclude`=序章/無料リード保護、`--notes`=マガジン非所属の単独note）。**有料境界は保存でずれることがある**（2026-07-24 に58本・2026-11-30 に535本中1本）ので、保存の後に全記事の無料プレビューを公開 API で確かめ、ずれた記事だけ `note-reanchor-boundary` で原稿の paidBoundary の位置へ付け直す（[6]・直らなければ exit 1）。**PDF 添付の保存前ゲート付き**（エディタ遷移を3回までリトライ／期待本数を下回れば保存せず skip／保存後に減れば note-attachment-loss.json へ記録） |
 | `note-convert-to-paid.mjs` | **無料で公開済みの記事を有料化**（price+paidBoundary設定→更新→API検証） | `{--list <file>｜--article <path>} --commit`。**背景**: note-publish は `isPaid = notePricing==='paid' && price>0` 判定のため、`price:` 欄が無い paid 記事を**無料公開**する事故がある（2026-07-24、完全攻略パック等21本）。本ツールで既存無料note を有料化（note-publish は noteUrl あると skip＝新規専用のため既存有料化には本ツールが必要）。要 `price:`(>0)+`paidBoundary` frontmatter |
 | `note-edit-magazine.mjs` | マガジン設定（タイトル/説明/価格）編集 | `--key <key> --txt <note掲載文.txt> [--articles] [--dry-run]`。**既定で保存する**（`--commit` は無い。試すときは `--dry-run`） |
 
@@ -88,13 +88,11 @@ note の**売り場（価格・マガジン・収録・カバー・PDF 添付・
 0. **正本を先に変える**（2026-10-06〜・DN-0492）: 価格の正本は `config/products.json`（記事の単品価格は `articlePrices`・マガジンは `catalog.price`）。記事は `npm run product -- price <article.md> <円>`（frontmatter も同時に書く）、マガジンは `npm run product -- set <id> catalog.price ...` のあと `npm run product -- gen`（掲載文の機械用の欄と生成物を合わせる）。frontmatter の `price` や `note-magazines.ts` を手で直さない（`check-products` が止める）
 1. **対象特定**: 正本（`npm run product -- list`）から `pe-construction-*` の published:true を抽出
 2. **現状確認**: `verify-note-magazines.mjs --contents` で現在価格を確認
-3. **dry-run**: `note-article-price-sweep.mjs --pattern pe-construction --price 780`（**paidBoundary持ちが含まれるとABORT**。含まれる場合は 3a へ）
-   - 3a. **境界破壊回避**: カスタム境界記事を `--exclude` で外す、または `--allow-boundary-risk` を承知の上で付す（後者は 6b 必須）
+3. **dry-run**: `note-article-price-sweep.mjs --pattern pe-construction --price 780`
 4. **確認**: 変更対象を親に報告、承認を得る
 5. **実行**: `note-article-price-sweep.mjs ... --price 780 --commit`
 6. **検証**: 変更後の価格を note API で確認
-   - 6b. **境界実査（--allow-boundary-risk 使用時 必須）**: **まず実査、再設定は壊れていた場合のみ**。`npm run check-note-structure` は会社 PC では Node fetch がプロキシで遮断され全件 FETCH_ERR でも exit 0＝偽 PASS になるため、`curl --ssl-no-revoke` でライブ無料本文を取り **ソースの paidBoundary 直前の末尾と末尾一致**で突合する（手順 → note-api-verification.md）。壊れていた記事だけ `node scripts/note/note-update-body.mjs --list <対象> --commit` で再設定する（無事な記事への本文全文再送は別の事故要因になるので回さない）。
-     - 2026-07-28 実測: 完全攻略パック 18 本を `--allow-boundary-risk` で ¥500→¥1,980 に変更したが、境界破壊は **18/18 で再現せず**（無料プレビュー末尾が全件一致）。ただし 07-24 の実損 58 本は事実なので**ガードは維持**し、実査は毎回行う。
+   - 6b. **境界の確認**: スクリプトの [6] が全記事の無料プレビューを確かめ、ずれた記事を付け直す。`付け直し後も残る` が 0 本で、`取得できず` が 0 本であることを読む。
 7. **正本の確認**: 0 で変えた正本と note のライブが一致することを `npm run verify-note-magazines` と `npm run check-products` で確かめる（`note-magazines.ts` は生成物なので Edit しない）
 
 ### ケース2: マガジン新設

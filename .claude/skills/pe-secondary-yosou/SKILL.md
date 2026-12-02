@@ -58,7 +58,7 @@ domain: product
 | `railway` | 鉄道 | BK-10 | `BK-10_鉄道` | **発注者経験** |
 | `power-civil` | 電力土木 | BK-11 | `BK-11_電力土木` | **発注者経験** |
 
-> **BK-04〜11 は全て運営者の合格科目外**。記事内では「合格者」表記を使わず「**元・地方自治体の土木職（発注者）として {当該分野} の発注・監督に携わった経験**」で訴求する（[[feedback_essay_persona_authentic_seat]]）。道路（合格科目）のみ合格者表記可。
+> **BK-04〜11 は全て運営者の合格科目外**。記事内では「合格者」表記を使わず「**元・地方自治体の土木職（発注者）として {当該分野} の発注・監督に携わった経験**」で訴求する（[[feedback_essay_char_limit]]）。道路（合格科目）のみ合格者表記可。
 
 ## ワークフロー（親オーケストレーション）
 
@@ -124,4 +124,4 @@ domain: product
 - `.claude/agents/pe-secondary-exam-factcheck.md`（外部事実照合・WebSearch）
 - `.claude/agents/pe-secondary-exam-qa.md`（6軸構造採点・forecast ゲート）
 - `.claude/knowledge/reference/agents-registry.md` / `.claude/knowledge/reference/skills-guide.md`
-- メモリ: [[project_pe_construction_bk_magazines]] / [[feedback_essay_persona_authentic_seat]] / [[feedback_shared_index_commit_safety]] / [[feedback_no_price_in_mdx_body]]
+- メモリ: [[project_pe_construction_bk_magazines]] / [[feedback_essay_char_limit]] / [[feedback_shared_index_commit_safety]] / [[feedback_no_price_in_mdx_body]]

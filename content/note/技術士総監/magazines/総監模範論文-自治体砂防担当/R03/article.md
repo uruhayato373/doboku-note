@@ -8,7 +8,8 @@ noteId: neacfe1985cdf
 title: "令和3年度 総監記述式 模範論文｜自治体 砂防担当版（データ利活用）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体砂防担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 砂防担当"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 急傾斜地崩壊防止施設 新設整備版** — 新設工事・施工監督の経験が中心の人向け
 - A 案＝センサ・カメラ遠隔監視統合・土砂移動シミュレーション連携・デジタルツイン流域監視、B 案＝UAV 測量 3D モデル統合・住民向け危険度マップ可視化・AI 崩壊予兆検知
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r03&utm_term=neacfe1985cdf) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -212,7 +213,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **人的資源管理**の観点では、AI 崩壊予兆検知モデルの精度管理・更新・運用には地盤工学とデータサイエンスを横断した専門性が必要であり、地方自治体の砂防担当部署で人材を内製化することは困難である。国土交通省・大学・研究機関との連携協定に基づく技術支援体制を整備し、AI モデルの判定根拠を担当職員が理解・検証できる説明可能 AI（XAI）の採用を要件化することが必要である。**社会環境管理**の観点では、AI が「崩壊リスク高」と警告した際に行政が避難情報を発令しなかった結果として崩壊が発生した場合、AI への過信または行政判断の放棄として社会的責任問題が生じるリスクがある。AI の警告はあくまで判断支援情報であり、最終的な避難情報発令の権限と責任は首長にあることを制度的に明確化し、運用体制を整備したうえで導入する必要がある。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**。砂防担当特有の「急峻地・遠隔地・少人数管理」という制約を背景に課題を立てると論旨に説得力が出ます。
 2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件）。砂防領域では「安全管理 vs 経済性管理」「社会環境管理 vs 情報管理」のペアが自然なトレードオフになります。
@@ -224,8 +227,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r03&utm_term=neacfe1985cdf) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-sabo-muni-r03&utm_term=neacfe1985cdf) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

@@ -8,7 +8,8 @@ noteId: n3a7afe94c3cb
 title: "令和7年度 総監記述式 模範論文｜上水道担当版（少子高齢化）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体上水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 老朽管路の更新・耐震化事業**（維持管理型） — 配水管路の発注・監督経験が中心の人向け
   - **B 案: 浄水場改修・高度浄水処理導入事業**（新設・改良型） — 浄水施設の整備・改良経験が中心の人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、水道担当者らしいトレードオフを立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r07&utm_term=n3a7afe94c3cb) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -244,12 +245,14 @@ SCADA は「見える化」「警報通知」には有効だが、水質の微�
 - **人的資源管理**: 研修受講を業務の一部に位置付け、代替要員確保を含む「人員調整支援」を広域連携に組み込む。専門能力を昇任・給与に反映する人事制度を国が推奨する。
 - **経済性管理**: 研修基盤の構築・運用費用は国費で一括手当てし、自治体が負担しない共有インフラとして整備して均等なアクセスを確保する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
-- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（採点者は接続の論理性を見ています）。水道担当の場合は「SCADA・GIS 導入済みだが熟練者の暗黙知を統合できていない」という問題点が (2) の IoT・AI・広域化施策への自然な橋渡しになります
-- (2) では施策ごとに必ずトレードオフを書きます。水道担当らしいトレードオフは「経済性管理（コスト削減）× 安全管理（断水リスク）」「社会環境管理（料金・合意）× 経済性管理（広域化コスト分担）」が典型パターンです。書かないと「総監らしさ」が出ず減点されます
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。自己点検で確かめたいのは次の点です。
+
+- (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます（接続の論理性が問われるところです）。水道担当の場合は「SCADA・GIS 導入済みだが熟練者の暗黙知を統合できていない」という問題点が (2) の IoT・AI・広域化施策への自然な橋渡しになります
+- (2) では施策ごとに必ずトレードオフを書きます。水道担当らしいトレードオフは「経済性管理（コスト削減）× 安全管理（断水リスク）」「社会環境管理（料金・合意）× 経済性管理（広域化コスト分担）」が典型パターンです。書かないと「総監らしさ」が出ず伝わりにくくなります
 - (3) では事業・組織の枠を超えた国家スケールの 2 施策（水道広域化・技術人材育成）を①②③の構成で書ききります。②有効性と実現性には世界情勢・経済財政政策・厚生労働政策の動向を必ず言及します
 - 全体を通じて発注者の権限（発注仕様書への要件義務付け・自治体間連携の主導・国の補助制度活用・住民への料金説明責任）を活かした施策を提示します
 
@@ -257,8 +260,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r07&utm_term=n3a7afe94c3cb) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r07&utm_term=n3a7afe94c3cb) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

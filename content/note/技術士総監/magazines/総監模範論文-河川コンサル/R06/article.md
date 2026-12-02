@@ -8,7 +8,8 @@ noteId: n0c57fc5085c9
 title: "令和6年度 総監記述式 模範論文｜河川コンサル版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-河川コンサル
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜河川コンサル"
@@ -35,7 +36,7 @@ cover:
 - 「自社の直接排出は限定的 → 本業を通じた流域 CN 貢献」を主軸に据える構成
 - グリーンインフラ・自然再興（OECM）と流域カーボン会計（J-クレジット連携）の 2 軸
 - 5 管理間トレードオフを「社会環境 × 経済性 × 安全」「情報 × 経済性 × 社会環境」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -70,7 +71,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r06&utm_term=n0c57fc5085c9) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -228,9 +229,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、再エネ適地の偏在による系統制約と出力変動、発電所の立地をめぐる地域との調整である。これは総監の経済性管理（系統投資の負担）と社会環境管理（立地と環境・利水の調整）のトレードオフであり、我が国が直面する重要課題の視点では、化石燃料の輸入依存と地政学リスクというエネルギー安全保障の問題でもある。克服策として、系統の広域整備を国主導で進め、水力では治水・利水・発電を両立する流域単位のダム運用と地域裨益スキームで合意を図る。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 河川コンサル版は「自社の直接排出は限定的 → 本業を通じた流域 CN 貢献」を主軸に書く。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 河川コンサル版は「自社の直接排出は限定的 → 本業を通じた流域 CN 貢献」を主軸に書く。自己点検で確かめたい 4 点：
 
 - (1) コンサルの自社 GHG 排出は限定的という現実を率直に認め、(2) で本業を通じた貢献に展開する論理を明示する
 - (2) ではグリーンインフラと流域カーボン会計の 2 軸で書く。流域単位で吸収源を増やすスケールで論じると、コンサルの計画策定の付加価値が立つ
@@ -241,8 +244,8 @@ R6 河川コンサル版は「自社の直接排出は限定的 → 本業を通
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r06) — 合意形成・段階的実施・LCA などフレーム集
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r06&utm_term=n0c57fc5085c9) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-r06&utm_term=n0c57fc5085c9) — 合意形成・段階的実施・LCA などフレーム集
 
 ---
 

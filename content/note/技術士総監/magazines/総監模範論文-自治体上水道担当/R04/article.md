@@ -8,7 +8,8 @@ noteId: n94b74263adf5
 title: "令和4年度 総監記述式 模範論文｜上水道担当版（DX推進）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体上水道担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -65,7 +66,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r04&utm_term=n94b74263adf5) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -259,7 +260,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **克服策**: AI の判断ログ（入力データ・出力値・信頼度スコア）と人間の承認記録を一元管理する専用情報基盤を設計し、水道法上の水質管理記録と同一の保全期間で保存する。段階的適用（昼間帯→夜間帯）の移行期間中は、旧来の手動操作と AI 自動化を並行運用し、運転員が AI の判断プロセスを理解しながら判断能力を維持できる習熟訓練を義務化する。広域連携による共同調達でシステム単価を引き下げ、初期投資にはデジタル田園都市推進交付金と水道施設整備費補助を組み合わせて活用する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用が(3)の最大障害につながる伏線になります** — A 案では「GIS 台帳が意思決定に接続されていない」副作用が IoT 予兆検知 DX の最大障害（初期投資の説明困難）に連なり、B 案では「データ形式不統一・ベテラン依存」が AI 説明責任の最大障害に連なる構成になっています
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、単なる電子化と区別します** — A 案は「漏水調査装置の高度化（デジタル技術の利用）」と「管路管理の意思決定プロセスの変革（DX）」を明確に区別します。B 案は「SCADA 更新（デジタル技術の利用）」と「AI による運転判断プロセスの変革（DX）」を区別します
@@ -272,8 +275,8 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r04&utm_term=n94b74263adf5) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r04&utm_term=n94b74263adf5) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

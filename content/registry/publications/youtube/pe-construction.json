@@ -963,7 +963,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tejun-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-tejun-2",
       "relatedTo": "pe-construction/pe-fugoukaku-toan/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1015,13 +1015,14 @@
       "platform": {
         "id": "Ekpoa2V9SJI",
         "url": "https://www.youtube.com/watch?v=Ekpoa2V9SJI",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-tejun-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-27T05:21:25.601Z"
         },
         "relatedVideoId": "VQ0OLSQQCgc",
-        "desiredRelatedVideoId": "VQ0OLSQQCgc"
+        "desiredRelatedVideoId": "VQ0OLSQQCgc",
+        "publishedAt": "2026-11-26T22:30:16.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -1255,7 +1256,7 @@
       "work": "pe-gyoumu-shousai-720",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-gyoumu-shousai-720/youtube.longform/cover",
         "scene-001": "pe-construction/pe-gyoumu-shousai-720/youtube.longform/scene-001",
@@ -1316,11 +1317,12 @@
       "platform": {
         "id": "JPTvdXO7Ris",
         "url": "https://www.youtube.com/watch?v=JPTvdXO7Ris",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-gyoumu-shousai-720/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-29T03:56:27.646Z"
+        },
+        "publishedAt": "2026-11-28T11:30:05.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -1489,10 +1491,70 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shusho-1",
-      "status": "draft",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/video",
+        "cover": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/cover",
+        "contact-sheet": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/contact-sheet",
+        "subtitles": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-shusho-1/subtitles"
+      },
+      "publishAt": "2026-12-02T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-29T12:56:59.232Z",
+          "digest": "0d500564634df1e78d6cd27daa828d6397d378caf8aa07d6c177b57520a484bf"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-29T12:56:59.232Z",
+        "contentSha256": "c770fe284ccd6ff578b209315ff593f6d71fdbb2a9410776b926cd39868a08fe"
+      },
+      "times": {
+        "rendered": "2026-11-29T12:56:59.425Z",
+        "uploaded": "2026-11-29T12:58:49.292Z",
+        "scheduled": "2026-11-29T13:05:28.353Z"
+      },
+      "delivery": {
+        "inputSha256": "0c4f9fcf4d356ba192b130804658bba56caba57d5f992ace863219bc495653dc",
+        "marker": "dn-single-fe88046a10e159d64bc7040825a15d72eaeff669",
+        "uploadRequestedAt": "2026-11-29T12:58:28.764Z",
+        "videoId": "0512LaTmEPU",
+        "processedAt": "2026-11-29T12:58:48.195Z",
+        "thumbnailRequestedAt": "2026-11-29T12:58:49.347Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/0512LaTmEPU/default.jpg?sqp=CKTBsNgG&rs=AOn4CLADc4cAN495DdYbkP5cAVx47r3vLw",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/mqdefault.jpg?sqp=CKTBsNgG&rs=AOn4CLBqYqdgIqH4e1bCEdY6eZ31ZB5jfQ",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/hqdefault.jpg?sqp=CKTBsNgG&rs=AOn4CLCA3bD3cTIOtRv7U3QkiG_sTdzgDQ",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/sddefault.jpg?sqp=CKTBsNgG&rs=AOn4CLD9beIgMOUJrJL71g1dkgTTXZqrfQ",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/maxresdefault.jpg?sqp=CKTBsNgG&rs=AOn4CLDqnJBk7q6vJlo7CC3rOaC4HjJjmA",
+          "https://i9.ytimg.com/vi/0512LaTmEPU/sardefault.jpg?sqp=CKTBsNgG&rs=AOn4CLCRktipm6ADoIyRBf5WbMG1iSH74w"
+        ],
+        "thumbnailAcceptedAt": "2026-11-29T12:58:55.946Z",
+        "scheduleRequestedAt": "2026-11-29T13:05:24.739Z",
+        "scheduleAt": "2026-12-02T08:30:00Z",
+        "scheduledVerifiedAt": "2026-11-29T13:05:28.353Z"
+      },
+      "platform": {
+        "id": "0512LaTmEPU",
+        "url": "https://www.youtube.com/watch?v=0512LaTmEPU",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1"
+        },
+        "relatedVideoId": "sa2okjtyLl4",
+        "desiredRelatedVideoId": "sa2okjtyLl4"
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-29T12:58:55.946Z"
+      }
     },
     {
       "id": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2",
@@ -1500,10 +1562,70 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-wariburi-2",
-      "status": "draft",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/video",
+        "cover": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/cover",
+        "contact-sheet": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/contact-sheet",
+        "subtitles": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.short.point-wariburi-2/subtitles"
+      },
+      "publishAt": "2026-12-02T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-29T12:59:20.868Z",
+          "digest": "1a0590aa8daf7805e133155a26156484c7c2d42b975b51648dd012f96719866d"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-29T12:59:20.868Z",
+        "contentSha256": "ca98ee54dfa4f42f936a0a6cad5859f5674441a977276b9a66384dcd42bed1a0"
+      },
+      "times": {
+        "rendered": "2026-11-29T12:59:21.062Z",
+        "uploaded": "2026-11-29T13:07:46.426Z",
+        "scheduled": "2026-11-30T12:55:12.921Z"
+      },
+      "delivery": {
+        "inputSha256": "dec11e5bd3ca81ee562f06a79c459215a0df16d8d7c782d48231f1b0599bbb7c",
+        "marker": "dn-single-5ccb4ff588dae86c1a01e2b6346ae3827d1337a3",
+        "uploadRequestedAt": "2026-11-29T13:00:37.654Z",
+        "videoId": "6d6cKxJfbYk",
+        "processedAt": "2026-11-29T13:07:45.516Z",
+        "thumbnailRequestedAt": "2026-11-29T13:07:46.475Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/default.jpg?sqp=CPzFsNgG&rs=AOn4CLAsyvddmL6KFnXHljVV6rSljDNxAA",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/mqdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLA1Fu3marctHgCTE7H6bVPC3IBD7w",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/hqdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLC7P6n6MJ_dql9OSaJfelthiT-NRA",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/sddefault.jpg?sqp=CPzFsNgG&rs=AOn4CLAWAORx7MwrU8NYzz35L-64XVgR2A",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/maxresdefault.jpg?sqp=CPzFsNgG&rs=AOn4CLCr2UqJtOGOlT8E_yhJ7s7GsVLWcg",
+          "https://i9.ytimg.com/vi/6d6cKxJfbYk/sardefault.jpg?sqp=CPzFsNgG&rs=AOn4CLDyD6LMS24jABM6wfP16ukWqpAl-g"
+        ],
+        "thumbnailAcceptedAt": "2026-11-29T13:07:49.750Z",
+        "scheduleRequestedAt": "2026-11-30T12:55:09.689Z",
+        "scheduleAt": "2026-12-02T22:30:00Z",
+        "scheduledVerifiedAt": "2026-11-30T12:55:12.921Z"
+      },
+      "platform": {
+        "id": "6d6cKxJfbYk",
+        "url": "https://www.youtube.com/watch?v=6d6cKxJfbYk",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2"
+        },
+        "relatedVideoId": "sa2okjtyLl4",
+        "desiredRelatedVideoId": "sa2okjtyLl4"
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-29T13:07:49.750Z"
+      }
     },
     {
       "id": "pe-construction/pe-hissu1-risk-kakunin/youtube.longform",
@@ -1666,10 +1788,71 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joken-2",
-      "status": "draft",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-theme-junbi/youtube.json#shorts/point-joken-2",
       "relatedTo": "pe-construction/pe-hissu1-theme-junbi/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-joken-2/video",
+        "cover": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-joken-2/cover",
+        "contact-sheet": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-joken-2/contact-sheet",
+        "subtitles": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-joken-2/subtitles"
+      },
+      "publishAt": "2026-11-29T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-27T12:51:52.483Z",
+          "digest": "ffa992a56f5151644d496cfe293c84bc95e1c9ef1f72211a351fb070ceb0af7c"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-27T12:51:52.483Z",
+        "contentSha256": "4734d4f3337fdc185cce30dcd1c167bb2d5e4d3b7e95171a2e454ef86d634487"
+      },
+      "times": {
+        "rendered": "2026-11-27T12:51:52.675Z",
+        "uploaded": "2026-11-28T12:51:53.517Z",
+        "scheduled": "2026-11-28T13:02:41.390Z"
+      },
+      "delivery": {
+        "inputSha256": "e4948e52a07d20f01b3d8df5fbb1e1c32122ab63a42d653bc7ba7503fe429abc",
+        "marker": "dn-single-f6dbca5323435b6e4e0242251fa0632587cb70ee",
+        "uploadRequestedAt": "2026-11-27T12:53:23.822Z",
+        "videoId": "8JURmR3aDSY",
+        "processedAt": "2026-11-28T12:51:52.516Z",
+        "thumbnailRequestedAt": "2026-11-28T12:51:53.547Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/8JURmR3aDSY/default.jpg?sqp=CPibq9gG&rs=AOn4CLAYCrESKv1A5te8kdOuc19744wMUA",
+          "https://i9.ytimg.com/vi/8JURmR3aDSY/mqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLAJyhqX9WMrUtFlrzh-WRcSKE5qeQ",
+          "https://i9.ytimg.com/vi/8JURmR3aDSY/hqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLDz2FSnyoxfIH5hWmEtLlVEbGKkeQ",
+          "https://i9.ytimg.com/vi/8JURmR3aDSY/sddefault.jpg?sqp=CPibq9gG&rs=AOn4CLAsn7xFndFpJuSZ0SNga_L9NeijOQ",
+          "https://i9.ytimg.com/vi/8JURmR3aDSY/maxresdefault.jpg?sqp=CPibq9gG&rs=AOn4CLBkdici2hcf9NvroM554MxhxqAo6g",
+          "https://i9.ytimg.com/vi/8JURmR3aDSY/sardefault.jpg?sqp=CPibq9gG&rs=AOn4CLDggxS6PyEt2orvo5NKlCGSwe3I6A"
+        ],
+        "thumbnailAcceptedAt": "2026-11-28T12:51:57.299Z",
+        "scheduleRequestedAt": "2026-11-28T13:02:37.644Z",
+        "scheduleAt": "2026-11-29T08:30:00Z",
+        "scheduledVerifiedAt": "2026-11-28T13:02:41.390Z"
+      },
+      "platform": {
+        "id": "8JURmR3aDSY",
+        "url": "https://www.youtube.com/watch?v=8JURmR3aDSY",
+        "privacy": "public",
+        "evidence": {
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-30T04:30:54.275Z"
+        },
+        "relatedVideoId": "C9D3ksRLEVE",
+        "desiredRelatedVideoId": "C9D3ksRLEVE",
+        "publishedAt": "2026-11-29T08:30:07.000Z"
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-28T12:51:57.299Z"
+      }
     },
     {
       "id": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-junban-1",
@@ -1677,17 +1860,78 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-junban-1",
-      "status": "draft",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-theme-junbi/youtube.json#shorts/point-junban-1",
       "relatedTo": "pe-construction/pe-hissu1-theme-junbi/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-junban-1/video",
+        "cover": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-junban-1/cover",
+        "contact-sheet": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-junban-1/contact-sheet",
+        "subtitles": "pe-construction/pe-hissu1-theme-junbi/youtube.short.point-junban-1/subtitles"
+      },
+      "publishAt": "2026-11-29T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-11-27T12:53:48.229Z",
+          "digest": "61d19aa354f54d699f0a489a8c82f4141708386d7f832e8199aa3aa8f83dc97b"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-27T12:53:48.229Z",
+        "contentSha256": "9e70a81db5920dda46857432c8024a3fba356bd52aac19c2942d6a6e12fba297"
+      },
+      "times": {
+        "rendered": "2026-11-27T12:53:48.420Z",
+        "uploaded": "2026-11-28T12:52:54.584Z",
+        "scheduled": "2026-11-28T13:03:47.684Z"
+      },
+      "delivery": {
+        "inputSha256": "f05c4128cc3edd8e29a5d775f4d0fcd4d3afb4e8951d57a84efb48f97e8ecd53",
+        "marker": "dn-single-3065c127d1ff1eda4a7b250573176602b1976919",
+        "uploadRequestedAt": "2026-11-27T12:55:11.217Z",
+        "videoId": "Wja5slWNJK0",
+        "processedAt": "2026-11-28T12:52:53.751Z",
+        "thumbnailRequestedAt": "2026-11-28T12:52:54.617Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/default.jpg?sqp=CPibq9gG&rs=AOn4CLCiwR7kiam6Ezt6k5Hcyj3YS8o3Vw",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/mqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLBoJYDHeMhgmJ2P4xA4GmaE5UkItw",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/hqdefault.jpg?sqp=CPibq9gG&rs=AOn4CLC_ttdX18UZ0-dPb3fvS2u-kRY-xg",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/sddefault.jpg?sqp=CPibq9gG&rs=AOn4CLB0P1BGVPI3ysWIcv3JOFnT_Lh49w",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/maxresdefault.jpg?sqp=CPibq9gG&rs=AOn4CLD06CPUT-DlZC__Kj9HT75xPv2ZlA",
+          "https://i9.ytimg.com/vi/Wja5slWNJK0/sardefault.jpg?sqp=CPibq9gG&rs=AOn4CLDuYno1z6ySNvME2YPStqAOy3_52Q"
+        ],
+        "thumbnailAcceptedAt": "2026-11-28T12:52:58.403Z",
+        "scheduleRequestedAt": "2026-11-28T13:03:44.156Z",
+        "scheduleAt": "2026-11-29T22:30:00Z",
+        "scheduledVerifiedAt": "2026-11-28T13:03:47.684Z"
+      },
+      "platform": {
+        "id": "Wja5slWNJK0",
+        "url": "https://www.youtube.com/watch?v=Wja5slWNJK0",
+        "privacy": "public",
+        "evidence": {
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-30T04:30:54.275Z"
+        },
+        "relatedVideoId": "C9D3ksRLEVE",
+        "desiredRelatedVideoId": "C9D3ksRLEVE",
+        "publishedAt": "2026-11-29T22:30:32.000Z"
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-11-28T12:52:58.403Z"
+      }
     },
     {
       "id": "pe-construction/pe-ii1-kakikata/youtube.longform",
       "work": "pe-ii1-kakikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-ii1-kakikata/youtube.longform/cover",
         "scene-001": "pe-construction/pe-ii1-kakikata/youtube.longform/scene-001",
@@ -1748,11 +1992,12 @@
       "platform": {
         "id": "xlsa6X-FBGM",
         "url": "https://www.youtube.com/watch?v=xlsa6X-FBGM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-ii1-kakikata/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-30T04:30:54.275Z"
+        },
+        "publishedAt": "2026-11-30T03:15:25.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -1841,7 +2086,7 @@
       "work": "pe-iii-kakikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-iii-kakikata/youtube.longform/cover",
         "scene-001": "pe-construction/pe-iii-kakikata/youtube.longform/scene-001",
@@ -1903,11 +2148,12 @@
       "platform": {
         "id": "B38s_RKLIGc",
         "url": "https://www.youtube.com/watch?v=B38s_RKLIGc",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-iii-kakikata/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-01T12:12:09.232Z"
+        },
+        "publishedAt": "2026-12-01T11:30:27.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -2790,7 +3036,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-setsumei-1",
-      "status": "uploaded_private",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-urban-planning-shutsudai-yomikata/youtube.json#shorts/point-setsumei-1",
       "relatedTo": "pe-construction/pe-urban-planning-shutsudai-yomikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -2816,7 +3062,8 @@
       },
       "times": {
         "rendered": "2026-11-26T12:55:47.094Z",
-        "uploaded": "2026-11-26T13:08:27.809Z"
+        "uploaded": "2026-11-26T13:08:27.809Z",
+        "scheduled": "2026-11-27T12:51:26.754Z"
       },
       "delivery": {
         "inputSha256": "a87e377d2b9f849b72610a7e334a28c83f0f07b85188d5b943cb65c736459abf",
@@ -2833,18 +3080,22 @@
           "https://i9.ytimg.com/vi/RzYF5hFOvrk/maxresdefault.jpg?sqp=CPzcoNgG&rs=AOn4CLDiKnb-9WjX8FEruQlLXaM5fFW3sg",
           "https://i9.ytimg.com/vi/RzYF5hFOvrk/sardefault.jpg?sqp=CPzcoNgG&rs=AOn4CLBiA5K0VKqxpp1Ryb6eGxMt5uaiGQ"
         ],
-        "thumbnailAcceptedAt": "2026-11-26T13:08:31.487Z"
+        "thumbnailAcceptedAt": "2026-11-26T13:08:31.487Z",
+        "scheduleRequestedAt": "2026-11-27T12:51:23.262Z",
+        "scheduleAt": "2026-11-28T08:30:00Z",
+        "scheduledVerifiedAt": "2026-11-27T12:51:26.754Z"
       },
       "platform": {
         "id": "RzYF5hFOvrk",
         "url": "https://www.youtube.com/watch?v=RzYF5hFOvrk",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-urban-planning-shutsudai-yomikata/youtube.json#shorts/point-setsumei-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-29T03:56:27.646Z"
         },
         "relatedVideoId": "pFA-tQYJQTs",
-        "desiredRelatedVideoId": "pFA-tQYJQTs"
+        "desiredRelatedVideoId": "pFA-tQYJQTs",
+        "publishedAt": "2026-11-28T08:30:02.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -2857,7 +3108,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shugo-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-urban-planning-shutsudai-yomikata/youtube.json#shorts/point-shugo-2",
       "relatedTo": "pe-construction/pe-urban-planning-shutsudai-yomikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -2909,13 +3160,14 @@
       "platform": {
         "id": "B6vcyayiQZg",
         "url": "https://www.youtube.com/watch?v=B6vcyayiQZg",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-urban-planning-shutsudai-yomikata/youtube.json#shorts/point-shugo-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-11-29T03:56:27.646Z"
         },
         "relatedVideoId": "pFA-tQYJQTs",
-        "desiredRelatedVideoId": "pFA-tQYJQTs"
+        "desiredRelatedVideoId": "pFA-tQYJQTs",
+        "publishedAt": "2026-11-28T22:30:02.000Z"
       },
       "thumbnail": {
         "status": "set",

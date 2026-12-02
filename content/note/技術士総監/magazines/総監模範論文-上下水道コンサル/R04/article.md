@@ -17,7 +17,8 @@ noteUrl: "https://note.com/dobokunote/n/n96cdad253411"
 noteId: "n96cdad253411"
 notePublishedAt: "2026-09-19"
 noteStatus: published
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜上下水道コンサル"
@@ -66,7 +67,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 出典：[日本技術士会・令和4年度 必須科目の原問題](https://www.engineer.or.jp/c_topics/008/attached/attach_8867_2.pdf)。
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-consul-r04) に掲載しています。ここでは、原問の要求項目と枚数制約を保って設問を整理しています。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-consul-r04&utm_term=n96cdad253411) に掲載しています。ここでは、原問の要求項目と枚数制約を保って設問を整理しています。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -206,7 +207,9 @@ DXを単なるデジタル技術の利用ではなくデジタル技術を活用
 
 最大の障害は、効率を優先した標準様式では地域固有の浸水原因や住民の懸念を十分説明できないことである。経済性管理と社会環境管理のトレードオフに対し、共通図と個別説明を分け、固有条件の確認時間を確保する。説明上の誤解と差戻しを定期に検証し、標準化を適用しない条件も定める。発注者との対話を省力化で削らず、減らした転記時間を判断支援へ振り向ける。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 - R04 は設問（2）が各案1取組、設問（3）が13週で策定する5か年計画です。国家施策や二つの独立施策へ置き換えない点が基本です。
 - A 案は条件変更の承認工程、B 案は解析から説明までの工程を変えています。三次元化や自動計算の道具名だけで終わらせず、仕事の流れの前後差を示します。

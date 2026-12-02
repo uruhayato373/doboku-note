@@ -1,6 +1,6 @@
 ---
 name: project_coconala_full_channel
-description: "ココナラ(dobokunote)の現況(2026-09-23: 出品20件・PDFはnote×1.1価格)・Playwright全自動化の要点・価格はしご・長期不在プロトコル・市場実測(技術士は見送り)"
+description: "ココナラ(dobokunote)の現況(2026-09-23: 出品20件・PDFはnote×1.1価格)・Playwright全自動化の要点・価格はしご・長期不在プロトコル・市場実測(技術士は見送り)／ココナラ価格編集の履歴と現行フォーム=固定価格候補・旧selectの偽成功事故・現行comboboxと警告時中止"
 metadata:
   type: project
 ---
@@ -40,9 +40,26 @@ metadata:
 残: 2級版C3/C4は売れ行き次第で横展開（backlog・spec既存）。deploy（/links反映）はユーザー判断。関連 [[reference_note_publish_price_field]]・[[feedback_no_confirmation]]（商品画像はGemini API＝.env.local GEMINI_API_KEY）。
 
 ## 統合: 第3チャネルの判断と運用知見（旧 coconala_tensaku_channel・2026-07-16〜08-06）
-- 2026-07-16 オーナー決定「まずできることをすべて展開して感触を掴む」。**当時の位置づけは「主戦場は合格ラボ（会員）、ココナラは価格アンカー兼感触計測」。2026-09-30 の会員制撤退・2026-11-17 の運営者決定（月額の会員制は今後やらない）で、現行は note=買い切りの本店／ココナラ=人が手を入れる商品（診断・添削・指導）の売り場（docs/strategy/22_チャネル別商品設計2026-11.md §5）。**実測 `data/coconala/market-research.json`（`npm run coconala-research`・1,073件）: 土木の添削中央値¥6,500（第2集団¥5,000〜7,000）、首位ちゃんさと技師がレビュー寡占（本人も元公務員土木＝「元公務員」は差別化にならない）、診断セグメントは競合1件で空白。**技術士（126件）は展開見送り＝データが当初仮説を否定**（添削中央値¥3,000・総監は出品8件/実売2件で市場ほぼ無し・売れ筋はサイトが無料公開している内容）。価格是正 S2 ¥8,000→¥6,000。
+- 2026-07-16 オーナー決定「まずできることをすべて展開して感触を掴む」。**当時の位置づけは「主戦場は合格ラボ（会員）、ココナラは価格アンカー兼感触計測」。2026-09-30 の会員制撤退・2026-11-17 の運営者決定（月額の会員制は今後やらない）で、現行は note=買い切りの本店／ココナラ=人が手を入れる商品（診断・添削・指導）の売り場（docs/strategy/04_収益化戦略.md §5）。**実測 `data/coconala/market-research.json`（`npm run coconala-research`・1,073件）: 土木の添削中央値¥6,500（第2集団¥5,000〜7,000）、首位ちゃんさと技師がレビュー寡占（本人も元公務員土木＝「元公務員」は差別化にならない）、診断セグメントは競合1件で空白。**技術士（126件）は展開見送り＝データが当初仮説を否定**（添削中央値¥3,000・総監は出品8件/実売2件で市場ほぼ無し・売れ筋はサイトが無料公開している内容）。価格是正 S2 ¥8,000→¥6,000。
 - 管理: 運用 SSOT `.claude/knowledge/reference/coconala-operations.md`、カタログ `src/lib/coconala-services.ts`（`status:'listed'`+serviceUrl で /links 導線が自動発火）、`coconala-listing-operator`・`coconala-order-drafter`・`coconala-traffic-analyst`・`/coconala-order`・`/coconala-status`、ガード `check-coconala-wiring`（pre-commit）・`check-coconala-orders`、売上は `coconala:<serviceId>` 接頭辞、添削工数削減 `/keiken-tensaku`（目標10分/本）。**UI 自動操作の線引き: 出品/修正/価格反映/棚の出し入れ/受注・DM 収集は自動化、トークルームの返信送信だけ運営者。外部誘導禁止**（ココナラ文面に note/サイト URL を書かない・導線は /links→ココナラの一方向）。
 - **はしご再構成（2026-08-05）**: 初受注（C8 模試¥2,500）の直後に購入者が「出題分析とは全く違うのか」と DM→C系単品は外から買い分けできない設計欠陥が露呈。級ごとに模試→模範答案セット（¥5,000/¥4,000）→教材フルパック（¥10,000/¥7,000）＋最上位 C12 プレミアム ¥15,000（教材18冊＋添削2テーマ・週1枠）へ。**価格の天井は実測 ¥10,000**（物量では超えられず、労働を足して初めて上の帯）。廃止5件は archived（片道・解除導線なし）。価格刻みは ¥10,000以下=500円・超=1,000円（端数入力不可）。見積りは相手ユーザー宛（DM からのみ・添付5個上限）。同一顧客が翌々日に見積りで上位購入し計¥10,000＝はしごが機能（記録スキーマに `quote` を追加し価格一致検査を差し替え）。ココナラは同一取引に2つの販売日を出す→突合キーの一覧側（入金日）に合わせる。
 - **長期不在プロトコル**: 購入から48時間以内に連絡しないと自動キャンセルされ PDF も手作業送付→無人で売れる商品は無く、**不在中は全件受付休止が既定**（休暇モードは無い）。`paused` は `pauseReason`（`retired`＝恒久廃止/`absence`＝一時休止）で必ず区別（無いと一括復帰で廃止商品が復活）。復帰 `npm run coconala-pause -- --resume --absence --commit`、**`--all-listed` は使わない**。戻し忘れは `check-coconala-wiring` が `resumeOn` 超過で警告（`scripts/lib/coconala-guards.mjs`・tests 25件）。
 - 計測の教訓: 受注の実体は機械で採る（`npm run coconala-orders`、購入者名・本文は保存しない）／受注一覧だけでは購入前 DM を落とす→DM 一覧も採る（開かない＝既読にしない）／納品予定日の登録だけで「未返信」が false に反転するが48h 期限バナーは残る→`unreplied` で期限判定しない／出品一覧は1ページ10件でページ送り。スクレイパー教訓: 長時間 I/O は逐次永続化、数字を含むテキストに `replace(/\s/g,'')` は禁物、networkidle でなくセレクタ待ち、検証は構造（class）で照合。
 - 未了のユーザー操作（backlog 🔴 起票済み）: 初添削の `tensakuMinutes` 実測→週枠再判断。
+
+## 2026-11-30 以降の売り方（2026-12-01 追記）
+- 入口＝診断（土木・主任技士・総監・上下水道は公開中、建設部門は取引の納品後に単発の添削から作り替え）、継続＝定期購入の月額の添削（月 2 本・定員 各 10 名・土木と主任技士と技術士 3 部門の 5 件を 2026-11-30 に公開）の 2 段。主任技士の単発の添削・業務内容の詳細の添削・口頭の経歴の整理は休止（月額に含める）。
+- 判断の正本は `docs/strategy/04_収益化戦略.md`「ココナラ: 入口と月額の 2 段」（旧 22 は 2026-12-01 に 04 へ統合して削除）。価格と状態は `config/products.json` だけ。`config/channel-strategy.json` の価格の文は写しで、`npm run check-channel-strategy` が正本と照合する。
+- 2026-11 の受注 5 件は技術士と主任技士で、土木は 0 件。試算では土木の月額は時間あたりの受取が技術士の月額より低い（イシューマップ 施工管理 T1）。
+
+## ココナラ価格（旧 reference_coconala_price_edit_gotchas）
+
+`scripts/coconala/coconala-edit.mjs --fields price --commit`（Playwright）でココナラ出品価格を反映する際の罠。下の `#ServicePrice` は 2026-07-22 時点の旧フォームの記録。
+
+2026-11-01 の現行フォームでは「サービス価格」combobox の固定価格候補を選ぶ。`coconala-edit` は入力警告があれば更新を中止する。保存後は公開ページの価格を照合する。
+
+- **価格は固定候補の select**（`#ServicePrice`・option text "N,NNN円"）。¥500刻み（…7,000/7,500/8,000/8,500…）で、**任意額不可**。例: ¥7,980 は選択肢に無く `selectOption` が Timeout。近い額（¥8,000 等）へ丸める。
+- **旧実装の偽成功事故**: 当時は価格 select が失敗しても warning のみで、旧価格のまま再公開して `ok:true` を返した。現行の既存出品編集は warning 時に更新を中止する。[[feedback_no_confirmation]] でも成功報告前に公開価格を照合する。
+- **option の value 属性 = 出品価格 × 1.10（買い手が見る手数料込み価格）**。ライブ値確認で `#ServicePrice` の value が 8800 なら出品価格は ¥8,000（8800/1.1）。3300→¥3,000。**value をそのまま出品価格と誤読しない**。
+- ライブ値の読み取り: 現行の編集ページ `/mypage/services/{id}` では「サービス価格」combobox の表示を読む。旧フォームの `#ServicePrice` は使わない。
+- 真実源は `config/products.json` の `catalog.priceYen`（`src/lib/coconala-services.ts` は生成物）。正本を直す→スクリプトを回す運用。[[reference_note_status_reconciler]] と同じ流儀。

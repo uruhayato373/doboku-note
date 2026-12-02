@@ -8,7 +8,8 @@ noteId: n0de62aaedfe0
 title: "令和6年度 総監記述式 模範論文｜自治体 河川担当版（カーボンニュートラル）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体河川担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 河川担当"
@@ -35,7 +36,7 @@ cover:
   - **B 案: 河川改修事業版** — 新設・改良プロジェクトの経験が中心の人向け
 - ドローン点検・河川センサー網・GIS 解析・グリーンインフラのCN化における組み合わせ方
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -48,7 +49,7 @@ https://note.com/dobokunote/m/m32a8a5b3b473
 
 技術士総合技術監理部門 令和6年度 記述式試験（テーマ：カーボンニュートラル）を、**○○県○○土木事務所 河川砂防課担当**（発注者） の立場で **A 案: 堤防・護岸維持管理版**（維持管理） と **B 案: 河川改修事業版**（新設・改良） の 2 つの管理対象パターンで解いた模範論文です。維持管理視点・改修新設視点の双方で CN 化の論じ方を併記します。
 
-**本記事の構成**: 前半（A 案）は堤防・護岸維持管理版の完全模範論文、後半（B 案）は河川改修事業版の完全模範論文を併記しています。巡視・点検・補修の経験が中心なら A 案、改修・掘削・護岸新設プロジェクトの経験が中心なら B 案を本番選択の基準にしてください。なお、各設問を自分の業務に置き換える前提で参照してください。そのまま丸写しせず、事業名・数値・管内の特性を自分のものに差し替えることが、採点者に響く論文の第一歩です。
+**本記事の構成**: 前半（A 案）は堤防・護岸維持管理版の完全模範論文、後半（B 案）は河川改修事業版の完全模範論文を併記しています。巡視・点検・補修の経験が中心なら A 案、改修・掘削・護岸新設プロジェクトの経験が中心なら B 案を本番選択の基準にしてください。なお、各設問を自分の業務に置き換える前提で参照してください。そのまま丸写しせず、事業名・数値・管内の特性を自分のものに差し替えることが、読み手に伝わる論文の第一歩です。
 
 全14ペルソナのフル模範論文（R03〜R07）に、答案の「型」・設問(3)・R8予想まで全部入りの「完全パック」なら、自分の業務に最も近い書き方を分野横断で選べます。
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r06&utm_term=n0de62aaedfe0) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -225,9 +226,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ---
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。採点者がチェックするのは次の 4 点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 年の構造変革」で書きます。自己点検で確かめたいのは次の 4 点です。
 
 - (1) 現状取組を「個別施策の集合に留まる」「定量評価の仕組みが欠如」と限界づけることで、(2) の施策の必然性が立ちます。河川行政では「LCC 最小化 × CN 目標の両立を財政部門に数値で示せない」という構造課題を現状整理で明記することが効果的です
 - (2) では 5 管理のトレードオフを河川行政ならではのペアで立てます。「安全管理 × 社会環境」（植生護岸の洗掘リスク）、「情報管理 × 経済性」（ドローンデータのコスト）、「人的資源 × 情報管理」（ICT スキル格差）が河川担当の王道ペアです。CN 系では LCA フレームの適用が有効です
@@ -238,8 +241,8 @@ R6 の CN テーマは「現状取組の限界 → 施策の組合せ → 2050 �
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r06) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r06&utm_term=n0de62aaedfe0) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r06&utm_term=n0de62aaedfe0) — LCA・外部不経済の内部化・段階的実施フレームの定義と他ペアでの応用例
 
 ---
 

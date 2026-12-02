@@ -8,7 +8,8 @@ noteId: nf63ad0256f90
 title: "令和4年度 総監記述式 模範論文｜公園緑地担当版（DX推進）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体公園緑地担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 公園緑地"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -65,7 +66,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r04&utm_term=nf63ad0256f90) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -259,7 +260,9 @@ BIM-GIS 統合の実務障壁（職員スキル・コンサル対応能力・シ
 
 **克服策**: 第1〜2年度は成果物形式を「BIM-GIS 統合または 2D 設計＋移行計画提出」の選択制とし、全コンサルが参加できる経過措置を設ける。並行して市主催の BIM-GIS 習熟研修を地域コンサル向けに年 2 回開催（国交省のグリーンインフラ推進補助を活用）し、中小コンサルの能力底上げを図る。また BIM-GIS 統合の標準テンプレートと効果評価標準手順書を市側で整備し、コンサル側の習熟負荷を下げる。市場全体の対応力を高めながら義務化比率を段階的に引き上げる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用が(3)の最大障害につながる伏線になります**（A 案: 指定管理者とのデータ連携コスト、B 案: コンサル対応能力ばらつき）
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、単なる電子化や台帳システム導入と区別します。公園管理でいえば「事後補修から予測的スマート保全への転換」「設計〜効果評価〜維持管理の一体化」がDXの核心です**
@@ -272,8 +275,8 @@ BIM-GIS 統合の実務障壁（職員スキル・コンサル対応能力・シ
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r04&utm_term=nf63ad0256f90) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-park-muni-r04&utm_term=nf63ad0256f90) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

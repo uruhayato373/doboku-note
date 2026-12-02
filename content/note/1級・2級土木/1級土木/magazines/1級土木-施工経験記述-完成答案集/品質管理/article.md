@@ -10,7 +10,7 @@ title: "1級土木 施工経験記述｜品質管理 完成答案集（場所打
 notePublishedAt: 2026-06-02
 coverTitle: ["1級土木 施工経験記述", "品質管理 完成答案集"]
 price: 1480
-paidBoundary: "品質管理の答案で採点者が見るポイント"
+paidBoundary: "品質管理の答案の自己点検ポイント"
 cover:
   variant: crop-safe-v4
   leadIn: "1級土木｜施工経験記述"
@@ -25,14 +25,14 @@ cover:
 
 この教材は、技術士（総合技術監理部門）を持つ元・地方自治体の土木職（発注者）がつくっています。1級・2級土木施工管理技士にも自分で合格しており、受験者と同じ答案を書いた当事者です。
 
-総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「評価される書き方」を整理しています。
+総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「伝わりやすい書き方」を整理しています。
 
 **こんな人のための記事です**
 
 - 1級土木施工管理技士 第2次検定の問題1（施工経験記述）で「品質管理」を準備したい
 - 監理技術者レベルの品質管理を、完成した文章で確認したい
 - 令和6年度以降の現行形式（2テーマ必答・各2項目）と旧形式（3項目）の両方に備えたい
-- 採点者がどこで減点するのかを知り、自分の答案を直したい
+- 読み手の立場で、どこが伝わりにくいかを知り、自分の答案を直したい
 
 **この記事でわかること**
 
@@ -40,7 +40,7 @@ cover:
 - 現行形式（令和6年度〜）と旧形式（令和5年度以前）の両方の書き方
 - もう一方の管理項目との組合せ早見表（R06-R07 は2テーマ必答のため）
 - 完成答案を自分の経験した工事に置き換える手順（置換ガイド）
-- 減点される典型的なNG答案と、その合格答案への直し方／採点者視点のチェックポイント
+- 伝わりにくい典型的なNG答案と、その合格答案への直し方／読み手の視点での自己点検
 
 ---
 
@@ -60,9 +60,11 @@ https://note.com/dobokunote/m/m8290970a7f05
 
 https://note.com/dobokunote/n/n4fde0f62dc20
 
-## 品質管理の答案で採点者が見るポイント
+## 品質管理の答案の自己点検ポイント
 
-1級の品質管理は「監理技術者として、所定の品質（規格値）をどう計画し、管理し、確認したか」を問う。採点者は次を見ている。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+1級の品質管理は「監理技術者として、所定の品質（規格値）をどう計画し、管理し、確認したか」を問う。自己点検では、次を確かめる。
 
 - 確保すべき品質項目と**規格値・管理基準**が明示されているか。
 - 品質を脅かす現場条件（地盤・材料・気象・運搬）と技術的課題が具体的か。
@@ -120,7 +122,7 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 ## もう一方の管理項目との組合せ早見表（R06-R07 対策）
 
-令和6年度以降は設問1・設問2で異なる管理項目が固定で出題される（例: 品質×環境対策）。品質管理を設問1で書く場合、設問2で問われやすい管理項目との「同一工事内での切り分け」を準備しておく。
+令和6年度以降は設問1・設問2で別の管理項目が問われる（令和6年度は安全管理＋施工計画、令和7年度は品質管理＋環境対策）。品質管理を設問1で書く場合、設問2で問われやすい管理項目との「同一工事内での切り分け」を準備しておく。
 
 - **環境対策**：場所打ち杭の安定液・泥水・余剰土の適正処理／濁水処理（→環境対策の記事へ）
 - **工程管理**：段階施工に伴う載荷期間をネットワークに織り込み工期を確保（→工程管理の記事へ）
@@ -162,13 +164,13 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 品質管理は「規格値 → それを脅かす条件 → 検討 → 試験を伴う処置 → 規格値達成の評価」が連鎖する。工種を変えるときは規格値・試験方法もセットで入れ替える。
 
-## 減点される典型NG答案 → 合格答案
+## 伝わりにくい典型NG答案 → 合格答案
 
 **NG例**（規格値も試験もない）
 
 > 杭のコンクリートの品質が重要なので、しっかり管理して良い杭を造った。
 
-(1) 品質項目が不明、(2) 検討の理由がない、(3) 規格値・試験が書かれず「良い杭」と主観的、の3点で減点される。
+(1) 品質項目が不明、(2) 検討の理由がない、(3) 規格値・試験が書かれず「良い杭」と主観的、の3点で伝わりにくくなる。
 
 **合格答案への直し方**
 
@@ -176,7 +178,7 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 主観語を**規格値・試験・管理値**に置き換えるだけで、1級の答案として成立する。
 
-## 採点者視点のチェックポイント
+## 読み手の視点での自己点検
 
 - 品質項目と**規格値・管理基準**が明示されているか。
 - 監理技術者として**計画段階の品質確保**（事前検討・工法比較）に触れているか。
@@ -188,8 +190,8 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **関連リンク**
 
-- 施工経験記述 出題傾向と対策（無料・doboku-note）: [施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-quality&utm_content=civil-construction-1-secondary-experience-writing-guide)
-- 施工経験記述 改善例（無料・doboku-note）: [施工経験記述 改善例](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-quality&utm_content=civil-construction-1-secondary-experience-writing-examples)
+- 施工経験記述 出題傾向と対策（無料・doboku-note）: [施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-quality&utm_content=civil-construction-1-secondary-experience-writing-guide&utm_term=n00a296b3089f)
+- 施工経験記述 改善例（無料・doboku-note）: [施工経験記述 改善例](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-quality&utm_content=civil-construction-1-secondary-experience-writing-examples&utm_term=n00a296b3089f)
 
 ---
 

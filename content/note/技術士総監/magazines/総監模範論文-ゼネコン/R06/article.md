@@ -8,7 +8,8 @@ noteId: n892eecd2a776
 title: "令和6年度 総監記述式 模範論文｜ゼネコン版"
 notePublishedAt: 2026-05-21
 noteMagazine: 総監模範論文-ゼネコン
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜ゼネコン"
@@ -36,7 +37,7 @@ cover:
 - 低炭素コンクリート・電動建機・建設副産物・物流（モーダルシフト + AI 配車）の組合せ
 - 設問(3)を建設の専門に閉じず、再エネ主力電源化・カーボンプライシングという国家規模・分野横断の施策で論じる方法
 - 5 管理間トレードオフを「**経済性×安全×情報**」「**経済性×人的資源×社会環境**」「**経済性×社会環境＋国家課題視点**」で立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -69,7 +70,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和6年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
+本記事が解答するのは、技術士総合技術監理部門 令和6年度 必須科目（記述式）I-2「カーボンニュートラル（CN）」です。前文（CN の定義・2050 年長期戦略など出題の背景）の全文は [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06&utm_term=n892eecd2a776) に掲載しています。ここでは解答すべき設問を再掲します（解答中、カーボンニュートラルは CN と略す）。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、CN 実現に向けた施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、2050 年 CN 達成に向け我が国が取るべき施策について（3）の問いに答えよ。
 
@@ -113,7 +114,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **立場**: 工事部長（複数現場の総括、安全衛生管理、原価管理、技術調整）
 - **前提条件**: 全社 CN 中期計画策定済み、施工現場での CO2 計測は試行段階、低炭素コンクリート・電動建機は技術検証中、建設副産物の再利用は標準化済み
 
-ゼネコンペルソナの他の組織パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06) を参照してください。
+ゼネコンペルソナの他の組織パターンへの置き換えは [ゼネコン向け 模範論文ハブ](https://doboku-note.com/exam/pe-comprehensive-management/guide/pattern-essay-general-contractor?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06&utm_term=n892eecd2a776) を参照してください。
 
 ## A 案 設問（１）事業や組織の内容と CN に関連する取組状況
 
@@ -229,9 +230,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、炭素価格の上昇がエネルギー多消費産業の国際競争力を損ない、生産拠点が規制の緩い国へ流出する炭素リーケージである。これは総監の経済性管理（企業のコスト負担）と社会環境管理（排出削減）のトレードオフであり、我が国が直面する重要課題の視点では、産業空洞化・雇用・物価・家計の負担に直結する。克服策として、価格は段階的かつ予見可能な形で引き上げ、輸入品にも同等の炭素コストを課す国境調整措置を整備し、税収を脱炭素投資や家計に還元して、国際競争力と排出削減を両立させる。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R6 ゼネコン版は「Scope 1+2 の限界 → Scope 3 への展開 → 国家規模の CN 施策」の三段階で書く。採点者がチェックする 4 点：
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R6 ゼネコン版は「Scope 1+2 の限界 → Scope 3 への展開 → 国家規模の CN 施策」の三段階で書く。自己点検で確かめたい 4 点：
 
 - (1) 既存施策の限界（Scope 1+2 で 20% 削減が頭打ち）を率直に明示することで、(2) の Scope 3 展開の必然性が立つ
 - (2) では低炭素資材・電動建機（直接排出）と建設副産物・物流（間接排出）を組み合わせ、サプライチェーン全体での削減を論じる
@@ -242,8 +245,8 @@ R6 ゼネコン版は「Scope 1+2 の限界 → Scope 3 への展開 → 国家�
 
 **doboku-note の関連ガイド**
 
-- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06) — 段階的実施・合意形成・LCA などフレーム集
+- [令和6年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r06-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06&utm_term=n892eecd2a776) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-gc-r06&utm_term=n892eecd2a776) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

@@ -5,11 +5,16 @@
  * 使い方:
  *   npm run product -- list [--qualification <id>] [--tier pack|magazine|single]   # 一覧（id・層・系列・価格・収録数）
  *   npm run product -- show <id>                                                   # 1 商品の正本を表示
+ *   npm run product -- plan-done kindle-<書籍id> <action> [YYYY-MM-DD]                # Kindle の予定（原稿の差し替え・セレクト加入など）を済みにする（check-kindle-plans の遅れから外れる）
  *   npm run product -- set <id> <path> <json値>                                     # 例: set civil-2-x catalog.price '"¥2,480（8工事セット）"'（Kindle は kindle-<書籍id>）
+ *   npm run product -- add <JSONファイル>                                            # 新しい商品を足す（1 件のオブジェクトか配列）。既にある id は止まる（書き換えは set）
+ *                                                                                  #   Kindle の新しい巻は catalog.status "draft" と catalog.plans（action・date）を持たせて足す
+ *   npm run product -- remove <id> [...]                                          # KDP に出していない Kindle の行（draft・ready）を消す。置き換え関係で指されている行は消せない
  *   npm run product -- add-member <id> <article.md> [...]  / remove-member <id> <article.md> [...]
  *   npm run product -- fmt                                                          # 正本ファイルを正規化して書き直す
- *   npm run product -- gen [--check]                                                # 生成物を書く: note-magazines.ts の生成ブロック・Kindle の catalog.json・ココナラの coconala-services.ts・
+ *   npm run product -- gen [--check]                                                # 生成物を書く: note-magazines.ts の生成ブロック・ココナラの coconala-services.ts・
  *                                                                                  #   記事の frontmatter の price（新しい記事の price は正本へ取り込む）・掲載文の機械用の欄（--check は差分で exit 1）
+ *                                                                                  #   Kindle の生成物は無い（一覧は正本の catalog をそのまま読む。catalog.json は 2026-11-20 に廃止）
  *   npm run product -- plan [--qualification <id>] [--json]                       # 正本とコミット済みの note 収録記録の差を、note への反映計画（作成・改称・価格・収録の追加と外し・退役）で出す
  *                                                                                  #   読むだけ（note には触らない）。実行は計画の各行に書いたコマンド（承認つきの従来スクリプト）
  *   npm run product -- price <content/note/…/article.md> <円>                      # note の記事の単品価格を変える（正本と frontmatter を同時に書く）
@@ -21,7 +26,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { tsImport } from 'tsx/esm/api';
 import {
-  ROOT, NOTE_MAGAZINES_TS, SNAPSHOT, PRODUCTS_REL, productGroups, blockGroupsIn, Product, loadProducts, saveProduct, saveProducts, formatProducts, canonicalJson,
+  ROOT, NOTE_MAGAZINES_TS, SNAPSHOT, PRODUCTS_REL, productGroups, blockGroupsIn, Product, loadProducts, saveProduct, saveProducts, addProducts, removeProducts, formatProducts, canonicalJson,
   renderBlock, replaceBlock, BLOCK_BEGIN, BLOCK_END, noteKeyOf, singleKeyOf, writeCoconalaBlock, COCONALA_TS, syncArticlePrices, syncMagazineTexts, setArticlePrices,
 } from '../lib/product-registry.mjs';
 import { loadLineupConfig, classifyProduct } from '../lib/product-lineup.mjs';
@@ -29,6 +34,7 @@ import { syncIntroStandard, syncCovers, syncListings } from '../lib/product-note
 import { datasetPath } from '../lib/datasets.mjs';
 import { planNote } from '../lib/product-plan.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { todayJst } from '../lib/jst-date.mjs';
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -255,6 +261,17 @@ switch (cmd) {
   case 'show':
     process.stdout.write(canonicalJson(byIdOrDie(argv[1] ?? die('id が要る'))));
     break;
+  case 'plan-done': {
+    // Kindle の予定を済みにする（原稿の差し替え・セレクト加入は台帳の状態から分からないので、行った日を done に書く）
+    const [, id, action, date = todayJst()] = argv;
+    if (!id || !action) die('使い方: plan-done kindle-<書籍id> <action> [YYYY-MM-DD]');
+    const p = byIdOrDie(id);
+    const plan = (p.catalog?.plans ?? []).find((x) => x.action === action && !x.done);
+    if (!plan) die(`${id} に済んでいない ${action} の予定が無い`);
+    plan.done = date;
+    console.log(`[product] ${relative(ROOT, saveProduct(p))}  ${id} の ${action}（予定 ${plan.date}）を ${date} に済みにした`);
+    break;
+  }
   case 'set': {
     const [, id, path, json] = argv;
     if (!id || !path || json === undefined) die('使い方: set <id> <path> <json値>');
@@ -269,6 +286,33 @@ switch (cmd) {
     console.log(`[product] ${relative(ROOT, saveProduct(p))}`);
     // ココナラの coconala-services.ts は正本からの生成物なので、書き換えたらその場で作り直す
     if (p.channel === 'coconala' && writeCoconalaBlock()) console.log(`[product] ${relative(ROOT, COCONALA_TS)}`);
+    break;
+  }
+  case 'add': {
+    const file = argv[1] ?? die('使い方: add <JSONファイル>（1 件のオブジェクトか配列）');
+    let list;
+    try {
+      const json = JSON.parse(readFileSync(file, 'utf8'));
+      list = Array.isArray(json) ? json : [json];
+    } catch (e) {
+      die(`JSON を読めない: ${file}（${e.message}）`);
+    }
+    if (!list.length) die('足す商品が 0 件', 1);
+    try {
+      console.log(`[product] ${relative(ROOT, addProducts(list))}  ${list.length} 件を足した: ${list.map((p) => p.id).join(', ')}`);
+    } catch (e) {
+      die(e.message, 1);
+    }
+    break;
+  }
+  case 'remove': {
+    const ids = argv.slice(1);
+    if (!ids.length) die('使い方: remove <id> [...]');
+    try {
+      console.log(`[product] ${relative(ROOT, removeProducts(ids))}  ${ids.length} 件を消した`);
+    } catch (e) {
+      die(e.message, 1);
+    }
     break;
   }
   case 'add-member':

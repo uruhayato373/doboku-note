@@ -91,6 +91,13 @@ for (const book of targets) {
     for (const item of spine) {
       await page.goto(`file://${join(tmp, item)}`, { waitUntil: 'load' });
       await page.addStyleTag({ content: PAGINATE_CSS });
+      // 段組みの中では break-before: page が効かないので、改ページ指定の要素を列の区切りに置き換える（解答の改ページを画像で確かめるため）
+      await page.evaluate(() => {
+        for (const el of document.body.querySelectorAll('*')) {
+          const cs = getComputedStyle(el);
+          if (cs.breakBefore === 'page' || cs.pageBreakBefore === 'always') el.style.breakBefore = 'column';
+        }
+      });
       await page.evaluate(() => document.fonts.ready);
       const count = await page.evaluate((w) => Math.max(1, Math.ceil(document.body.scrollWidth / w)), PAGE_W);
       for (let n = 0; n < count; n++) {

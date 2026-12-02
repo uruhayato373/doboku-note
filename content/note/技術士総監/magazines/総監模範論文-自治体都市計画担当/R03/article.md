@@ -8,7 +8,8 @@ noteId: na1b32751a6d5
 title: "令和3年度 総監記述式 模範論文｜自治体 都市計画担当版（データ利活用）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体都市計画担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 都市計画"
@@ -34,7 +35,7 @@ cover:
   - **B 案: 市街地再開発事業版** — 駅前整備・まちづくり事業の経験が中心の人向け
 - A 案＝人口動態GIS分析・PLATEAU都市3Dモデル活用・デジタルツイン型都市モニタリング、B 案＝権利者属性データ統合・VR合意形成ツール・スマートシティデータ統合基盤
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -74,7 +75,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r03&utm_term=na1b32751a6d5) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -225,7 +226,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **人的資源管理**の観点では、IoT基盤・スマートシティデータの運用・分析ができる専門職を市街地整備課・都市計画課が内部で確保することは、採用難が深刻な地方都市では極めて困難である。データ運用を民間事業者（再開発ビルの管理組合・PPP事業者）に委託すれば、行政が事業効果の判断権を失うリスクがある（**社会環境管理**：行政の技術的自律性の喪失）。克服策として、再開発ビルの管理組合規約にデータ共有義務を盛り込み、データの所有権を市が保持しながら分析業務のみを委託する契約スキームを設計する。また、近隣自治体との共同運用・国土交通省のスマートシティ実装支援事業を活用し、費用と人材の分散を図る。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します** — 都市計画業務では「データが庁内分散管理で統合されていない」「紙台帳管理のリスク」という実態を率直に示すことが設問の趣旨に沿います
 2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件）— 括弧書き（**情報管理**・**社会環境管理**・**経済性管理**等）で分野名を答案に明記する
@@ -237,8 +240,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r03&utm_term=na1b32751a6d5) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r03&utm_term=na1b32751a6d5) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

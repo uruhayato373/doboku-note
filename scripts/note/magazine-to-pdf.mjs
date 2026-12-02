@@ -36,6 +36,8 @@
 //     [[記入欄表:工事名|工期|あなたの立場]]   ラベル付きの記入表（| 区切り）
 //     [[解答欄:5]]                          穴埋め用の〔1〕〜〔5〕記入マス
 //     [[改ページ]]                          改ページ
+//   問題の見出し（試験問題・予想問題・再掲）がある記事は、指定しなくても解答の見出しの前で改ページする
+//   （scripts/lib/pdf-answer-break.mjs）。
 //   markdown の空コードフェンス(```)は空白として潰れて何も印字されないため、
 //   記入欄はこのマーカーで明示する（2026-08-04・C8/C9 模試で記入余白ゼロが発覚）。
 
@@ -49,6 +51,8 @@ import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
+import { extract } from '../lib/magazine-extract.mjs'
+import { markPdfBreaks } from '../lib/pdf-answer-break.mjs'
 
 // 既定は会社 PC（Windows）の Chrome パス。Mac/CI 等では CHROME_PATH 環境変数で上書きする。
 const CHROME = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
@@ -62,39 +66,6 @@ function parseArgs(argv) {
   }
   if (!args.spec) throw new Error('--spec <path> を指定してください')
   return args
-}
-
-// from 見出し〜to 見出し直前(exclusive)を切り出す。末尾の区切り線 --- は除去。
-function sliceRange(content, fromRe, toRe) {
-  const s = content.match(new RegExp(fromRe, 'm'))
-  if (!s) throw new Error(`include.from が見つかりません: ${fromRe}`)
-  const after = content.slice(s.index)
-  const e = toRe ? after.match(new RegExp(toRe, 'm')) : null
-  const body = e ? after.slice(0, e.index) : after
-  return body.trim().replace(/\s*\n---\s*$/, '').trim()
-}
-
-// from〜to 直前(lookahead)を除去。同一パターンが複数回出る場合(予想問題1/2 など)も
-// 全件除去するため global。
-function dropRange(text, fromRe, toRe) {
-  const re = new RegExp(`${fromRe}[\\s\\S]*?(?=${toRe})`, 'gm')
-  return text.replace(re, '')
-}
-
-function extract(content, article) {
-  const h1 = (content.match(/^#\s+.+$/m) || [''])[0]
-  const includes = article.include && article.include.length ? article.include : [{ from: '^#\\s+', to: null }]
-  let body = includes.map((r) => sliceRange(content, r.from, r.to)).join('\n\n---\n\n')
-  // H1 は下の `md` で先頭に別途置くため、本文側に残った H1 を落とす。
-  // include 省略時の既定範囲 `^#\s+`（H1〜末尾）や、H1 を含む include 指定だと
-  // タイトルが 2 回印字される（2026-07-31 実測: 設問3施策バンク12本・5管理クロスTO6本）。
-  body = body.replace(/^\s*#\s+.+(\r?\n)+/, '')
-  for (const r of article.exclude || []) {
-    if (!r.to) throw new Error('exclude には to が必要です')
-    body = dropRange(body, r.from, r.to)
-  }
-  const title = article.title || (h1.match(/^#\s+(.+)$/) || [, ''])[1]
-  return { md: `${h1}\n\n${body.trim()}\n`, title }
 }
 
 const processor = remark().use(remarkGfm).use(remarkHtml)
@@ -200,6 +171,10 @@ function buildHtml(title, bodyHtml) {
   }
   .af-cell i { display: block; height: 10mm; }
   .af-break { break-before: page; page-break-before: always; height: 0; }
+  /* 問題と解答を別ページにする（pdf-answer-break）。解答の始まりは帯の色を変える */
+  h2.page-top { break-before: page; page-break-before: always; margin-top: 0; }
+  hr:has(+ h2.page-top) { display: none; }
+  h2.answer-head { background: #2f7a3e; border-left-color: #f2c200; color: #fff; }
 </style></head><body>
 ${bodyHtml}
 </body></html>`
@@ -242,7 +217,7 @@ async function main() {
     const { content } = matter(raw)
     const { md, title } = extract(content, art)
 
-    const bodyHtml = renderAnswerFields(cjkStrong(String(await processor.process(md))))
+    const bodyHtml = markPdfBreaks(renderAnswerFields(cjkStrong(String(await processor.process(md)))))
     const slug = art.out.replace(/[\\/:*?"<>|]/g, '_')
     const htmlPath = join(workDir, `${slug}.html`)
     const pdfTmp = join(workDir, `${slug}.pdf`)

@@ -1,7 +1,7 @@
 ---
 notePricing: paid
 noteContentType: product
-price: 500
+price: 1480
 noteStatus: published
 noteUrl: "https://note.com/dobokunote/n/n2853d617272e"
 noteId: "n2853d617272e"

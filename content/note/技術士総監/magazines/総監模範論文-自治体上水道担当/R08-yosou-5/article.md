@@ -9,7 +9,8 @@ noteId: "nd7d6ade980dc"
 title: "令和8年度 総監記述式 模範論文｜自治体 上水道担当版（生成AI・情報ガバナンス／R8予想⑤）"
 notePublishedAt: "2026-07-12"
 noteStatus: published
-price: 780
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 上水道担当"
@@ -33,7 +34,7 @@ cover:
 - 当テーマ × 自治体 上水道担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 浄水場・管路運用のAI需要予測・漏水検知活用事業版** — 浄水場運転管理・管路管理でのAI/データ活用の実務経験が中心の方向け
   - **B 案: スマート水道メーター・お客様サービスDX事業版** — 給水課・お客様センター等スマートメーター・住民対応AIの実務経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・上水道担当に問われるAI活用と情報ガバナンスの書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・上水道担当に問われるAI活用と情報ガバナンスの書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -213,7 +214,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、AI検証人材の育成とデジタル格差是正の両方に継続的な投資を要し、どちらを優先するかで限られた予算が競合することである（**人的資源管理 × 経済性管理** の対立）。克服策として、ルール整備の観点では代替チャネルの運営財源をAI活用で生まれた効率化分から計画的に振り向ける。体制再設計の観点では窓口職員の研修と住民向け相談会を一体的に運営し、人材育成と社会受容性確保を同じ体制で効率的に進める。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定する。
 
@@ -226,8 +229,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-5) — 管路更新・浄水場改修パターンで R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-5) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-5&utm_term=nd7d6ade980dc) — 管路更新・浄水場改修パターンで R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-water-muni-r08-5&utm_term=nd7d6ade980dc) — 各トレードオフの解決フレーム集
 
 ---
 

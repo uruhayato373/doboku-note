@@ -8,7 +8,8 @@ noteId: n1a75d0e04cd8
 title: "令和8年度 総監記述式 模範論文｜自治体 都市計画担当版（気候変動適応・コンパクトシティ／R8予想①）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体都市計画担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 都市計画"
@@ -32,7 +33,7 @@ cover:
 - 当テーマ × 自治体 都市計画担当ペルソナ × 3,000字級フル模範論文（2 バージョン収録）
   - **A 案: 立地適正化計画の推進版** — 居住誘導・都市機能誘導の制度運用が中心の人向け
   - **B 案: 市街地再開発・防災まちづくり版** — 拠点再開発・高台移転などの整備事業が中心の人向け
-- 採点者視点でのチェックポイント（R8予想特有の論点）
+- 読み手の視点での自己点検（R8予想特有の論点）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -214,7 +215,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、流域単位の調整が上流・下流の市町村間で「自分の市街地を遊水地にされる」という利害対立を生み、合意形成が極めて困難になることである（**社会環境管理 × 経済性管理** の対立）。克服策として、体制再設計の観点では、流域協議組織は最終的な土地利用決定権を各市町村に留保する二層制とし、遊水機能を引き受ける自治体へファンドからの財政移転と固定資産税の減収補填を制度化して負担の公平を担保する。経済性管理の観点では、遊水地転換に協力した土地の所有者へ多面的機能支払い・カーボンクレジットを組み合わせた所得補償を設計し、グリーンインフラの治水・環境効果を貨幣換算して受益自治体が応分の負担を行う流域内の費用分担ルールを法定化する。
 
-## 採点者視点でのチェックポイント（R8 予想特有の論点）
+## 読み手の視点での自己点検（R8 予想特有の論点）
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が都市計画担当ペルソナの評価軸になると想定する：
 
@@ -227,8 +230,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が都市�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-1) — 立地適正化計画・再開発事業で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-1) — 各トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-1&utm_term=n1a75d0e04cd8) — 立地適正化計画・再開発事業で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-urban-muni-r08-1&utm_term=n1a75d0e04cd8) — 各トレードオフの解決フレーム集
 
 ---
 

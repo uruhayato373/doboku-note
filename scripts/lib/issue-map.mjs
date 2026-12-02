@@ -24,6 +24,77 @@ export function loadDnIndex(root) {
   return buildDnIndex(readFileSync(join(root, TODO_DIR, 'backlog.md'), 'utf8'), readDatasetIf(root, 'state.dispatch-log')?.entries);
 }
 
+/** カードを閉じた outcome（完了・取りやめ・棚卸しで消した）。blocked は backlog に残るので入らない */
+const CLOSED_OUTCOMES = new Set(['done', 'dropped', 'swept']);
+
+/**
+ * 閉じたカードの索引: DN → { id, title, outcome, closedAt }。dispatch-log で done / dropped / swept になり、backlog にカードが無い DN だけ。
+ * buildDnIndex（参照の実在の検査用・done だけ）と分けてある: こちらは「指したままの台帳」を更新の番に出すためで、CI の合否には使わない。
+ * 同じ DN の行が複数あれば、閉じた日が最も新しい行を採る。
+ */
+export function buildClosedCardIndex(backlogText, dispatchEntries) {
+  const open = new Set(parseBacklog(backlogText).map((c) => c.id).filter(Boolean));
+  const index = new Map();
+  for (const e of dispatchEntries ?? []) {
+    if (!e.id || !CLOSED_OUTCOMES.has(e.outcome) || open.has(e.id)) continue;
+    const prev = index.get(e.id);
+    if (!prev || (e.at ?? '') >= (prev.closedAt ?? '')) index.set(e.id, { id: e.id, title: e.task ?? null, outcome: e.outcome, closedAt: e.at ?? null });
+  }
+  return index;
+}
+
+export function loadClosedCardIndex(root) {
+  return buildClosedCardIndex(readFileSync(join(root, TODO_DIR, 'backlog.md'), 'utf8'), readDatasetIf(root, 'state.dispatch-log')?.entries);
+}
+
+/**
+ * マップ 1 枚の葉（branches[].leaves[].dns）と calendar（rows[].cells[].dns）のうち、閉じたカードを指したままの参照。
+ * judgments の DN は judgmentDue が見るので、ここでは数えない。
+ * @returns {Array<{ map: string, kind: 'leaf'|'calendar', at: string, dn: string, outcome: string, closedAt: string|null }>}
+ */
+export function closedDnRefs(map, closedIndex) {
+  const out = [];
+  const push = (kind, at, id) => {
+    const c = closedIndex.get(id);
+    if (c) out.push({ map: map.id, kind, at, dn: id, outcome: c.outcome, closedAt: c.closedAt });
+  };
+  for (const leaf of (map.branches ?? []).flatMap((b) => b.leaves ?? [])) for (const id of leaf.dns ?? []) push('leaf', leaf.id, id);
+  const columns = map.calendar?.columns ?? [];
+  for (const row of map.calendar?.rows ?? []) {
+    row.cells.forEach((cell, i) => {
+      for (const id of cell.dns ?? []) push('calendar', `calendar ${row.id} ${columns[i]?.id ?? `列${i + 1}`}`, id);
+    });
+  }
+  return out;
+}
+
+/**
+ * 悩みと商品候補の地図（config/demand-map.json）の candidates[].card のうち、閉じたカードを指したままの候補。
+ * @returns {Array<{ candidate: string, dn: string, outcome: string, closedAt: string|null }>}
+ */
+export function closedCandidateCards(demandMap, closedIndex) {
+  return (demandMap.candidates ?? []).flatMap((c) => {
+    const closed = c.card ? closedIndex.get(c.card) : null;
+    return closed ? [{ candidate: c.id, dn: c.card, outcome: closed.outcome, closedAt: closed.closedAt }] : [];
+  });
+}
+
+/**
+ * 週次・月次が --due で読む「閉じたカードを指したままの台帳」。葉・calendar・商品候補をまとめ、実検査数（checked）も返す。
+ * 管理画面も同じものを使えるよう、読み込みと判定を分けてある（判定は closedDnRefs・closedCandidateCards）。
+ */
+export function closedCardRefs(doc, demandMap, closedIndex) {
+  const count = (xs) => xs.reduce((a, x) => a + (x.dns?.length ?? 0), 0);
+  const leaves = doc.maps.flatMap((m) => (m.branches ?? []).flatMap((b) => b.leaves ?? []));
+  const cells = doc.maps.flatMap((m) => (m.calendar?.rows ?? []).flatMap((r) => r.cells));
+  const candidates = (demandMap?.candidates ?? []).filter((c) => c.card);
+  return {
+    refs: doc.maps.flatMap((m) => closedDnRefs(m, closedIndex)),
+    candidates: demandMap ? closedCandidateCards(demandMap, closedIndex) : [],
+    checked: { leafDns: count(leaves), calendarDns: count(cells), candidateCards: candidates.length, closedCards: closedIndex.size },
+  };
+}
+
 /** 時期（YYYY-MM か YYYY-MM..YYYY-MM）の最終日 */
 function endOfWhen(raw) {
   const w = parseWhen(raw);

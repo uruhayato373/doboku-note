@@ -8,7 +8,8 @@ noteId: n86d2a21be870
 title: "令和7年度 総監記述式 模範論文｜港湾担当版（少子高齢化）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -33,7 +34,7 @@ cover:
   - **A 案: 岸壁・防波堤長寿命化修繕版** — 維持管理の経験が中心の人向け
   - **B 案: 岸壁改良・水深増深版** — 新設・改良プロジェクトの経験が中心の人向け
 - 設問の三層構造（現在 → 5 年以内 → 我が国施策）の組み立て方と、各設問で総監らしいトレードオフを立てる王道パターン
-- 採点者視点でのチェックポイント（4 項目）
+- 読み手の視点での自己点検（4 項目）
 
 ---
 
@@ -62,7 +63,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和7年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r07) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r07&utm_term=n86d2a21be870) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -244,9 +245,11 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 - **社会環境管理**: 港湾管理者が「CNP 形成協議会」を関係者網羅で設置し、エネルギー転換による雇用・税収の波及効果を可視化して合意形成を進める
 - **経済性管理**: 国の港湾整備事業補助率を CNP 採択港湾に上乗せする「CNP 優先採択制度」を設け、自治体の財政負担を軽減し早期整備を促す
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
 
-R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。採点者がチェックするのは次の点です。
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
+
+R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → 我が国の国家施策」で書きます。自己点検で確かめたいのは次の点です。
 
 - (1) 現在の施策に「問題点」を明示することで、(2) の施策の必然性が立ちます。包括委託の業者依存・フレキシブル工期の事務負担増を正直に書き、だからこそ ICT 導入・BIM 化が必要という接続を論理的に示すことが重要です
 - (2) では施策ごとに必ずトレードオフを書きます。港湾版では「安全管理 × 経済性管理」（ROV 導入コスト vs 潜水リスク）、「情報管理 × 人的資源管理」（BIM 化工数 vs ベテラン依存脱却）など、港湾・空港分野の発注業務に特有のペアを選ぶことで「港湾の経験からの論文」であることが伝わります
@@ -257,8 +260,8 @@ R7 の三層構造は「現在の限界 → 5 年以内の現実的施策 → �
 
 **doboku-note の関連ガイド**
 
-- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r07) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r07) — 段階的実施・合意形成・LCA などフレーム集
+- [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r07&utm_term=n86d2a21be870) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r07&utm_term=n86d2a21be870) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

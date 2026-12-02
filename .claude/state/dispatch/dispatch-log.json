@@ -11069,6 +11069,261 @@
       "commit": "1797df9f5ad1",
       "verification": null,
       "note": "todo-complete.mjs 経由で完了処理"
+    },
+    {
+      "id": "DN-1305",
+      "at": "2026-11-27",
+      "task": "コンクリート技士 施工の章：暑中の35℃を示方書の荷卸し時と誤記",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "単発の誤記。主任技士版（:318）は打込み時で正しく、同種の誤記の横展開は無い"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "b1deb2247635",
+      "verification": "refresh-indexes exit 0・U+FFFD 0",
+      "note": "施工の章:230 を打込み時・上限の標準35℃に直し、2023年制定版の35℃超の扱いの追加を書き添えた（b1deb22476）。根拠は土木学会 2023-10-03 改訂発表"
+    },
+    {
+      "id": "DN-1307",
+      "at": "2026-11-27",
+      "task": "総監 記述式: 問題文の新しい条件を拾って型に落とす手順を教材にする（R8 地方創生の事例から）",
+      "tier": "mid",
+      "kind": "制作",
+      "prevention": {
+        "type": "none",
+        "ref": "制作カード"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ee90edd54afb",
+      "verification": "lint-mdx-mobile PASS・refresh-indexes exit 0・pre-commit OK",
+      "note": "サイトの論文戦略ガイド（essay-exam-strategy）に R3〜R8 のその年だけの条件の表・条件を一覧にする手順・東京圏の組織の受け手の決め方・取組×テーマの言い換え表を追加（ee90edd54a）。総監 Kindle f-01〜16 の前書き（be8072c332）とココナラ添削 PDF にも反映済み"
+    },
+    {
+      "id": "DN-1308",
+      "at": "2026-11-28",
+      "task": "note-comment-reply がスレッド返信の UI に対応しておらず、--submit で投稿されない",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-comment-thread.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "657de32a22fe",
+      "verification": "PR #1770 の CI test 緑（tests/note-comment-thread.test.mjs）",
+      "note": "PR #1770 で note-comment-reply をスレッド返信の UI（コメント ID 指定→吹き出し→返信欄→送信）に対応させた"
+    },
+    {
+      "id": "DN-1309",
+      "at": "2026-11-28",
+      "task": "note-update-body の --article 実行が frontmatter の memberTrial を読まず、試し読みラインを置かずに更新を押す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-trial-flow.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "657de32a22fe",
+      "verification": "PR #1770 の CI test 緑（tests/note-trial-flow.test.mjs・note-live-update-verify.test.mjs）",
+      "note": "PR #1770 で --article 実行でも frontmatter の memberTrial を読み、試し読み画面を待って読み直す。反映の確認を本文で行う"
+    },
+    {
+      "id": "DN-1310",
+      "at": "2026-11-28",
+      "task": "kdp-publish の原稿差し替えに再出版の手順が無く、--publish-only では「この項目は必須です」で止まる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/kdp-republish-preflight.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "657de32a22fe",
+      "verification": "PR #1770 の CI test 緑（tests/kdp-republish-preflight.test.mjs）",
+      "note": "PR #1770 で原稿差し替え後の再出版の前に確認のチェックを入れ直すようにした"
+    },
+    {
+      "id": "DN-1340",
+      "at": "2026-11-30",
+      "task": "ココナラの公開中の出品で、よくある質問の更新と削除が保存されないことがある",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "doc",
+        "ref": ".claude/knowledge/reference/coconala-operations.md"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "7c3d2e765762",
+      "verification": "4418735 の公開ページで新しい FAQ を確認",
+      "note": "現象はアーカイブ中の出品（4317349）だけで、公開中の出品（4418735）では反映された。手順書に注意を追記（PR 1806）"
+    },
+    {
+      "id": "DN-1341",
+      "at": "2026-11-30",
+      "task": "ココナラのプロフィール文を、診断と月額の添削の出品の並びに直す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "7c3d2e765762",
+      "verification": "公開の出品ページに新しい文が出て、旧い提供中・休止中の記述が無いことを確認",
+      "note": "プロフィール文を診断と月額の添削の並びに直して coconala-profile で反映（PR 1806・運営者の依頼）"
+    },
+    {
+      "id": "DN-1231",
+      "at": "2026-12-01",
+      "task": "暗い配色でインフィード広告の背景が白く浮く",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "2026-11 の月次の関門: 暗い配色の見た目だけで、片付けの期間の起票基準に合わない（運営者承認 2026-12-01）"
+    },
+    {
+      "id": "DN-0945",
+      "at": "2026-12-01",
+      "task": "売れているパック 1 本で値上げを試し、パックの価格の方針を決める",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "2026-11-30 の運営者の判断で技術士のマガジン・パック 51 本と単品を一括で値上げしたので、1 本で試す案は取りやめ。判定は EXP-069（2027-08-07）で行う"
+    },
+    {
+      "id": "DN-1344",
+      "at": "2026-12-01",
+      "task": "develop の CI が content-registry の遷移違反とテスト 2 件で赤い",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "memory",
+        "ref": "feedback_r2_overwrite_breaks_other_branches"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "847e8bc2f364",
+      "verification": null,
+      "note": "11/30 の赤は develop の後続の変更で解消済み（ci.yml は 847e8bc2f3 で success）。12/1 12:06 の赤は R2 の台帳のずれで #1815 で修正"
+    },
+    {
+      "id": "DN-1343",
+      "at": "2026-12-01",
+      "task": "ココナラの月次集計が、月末より前の取引一覧を complete の 0 件として出す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/business-direction.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "742dd51652af",
+      "verification": null,
+      "note": "#1818 で修正（回帰テスト付き）"
+    },
+    {
+      "id": "DN-1342",
+      "at": "2026-12-01",
+      "task": "KDP の月次集計が、後で非公開にした本の過去のロイヤリティを落とす",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/business-direction.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "742dd51652af",
+      "verification": null,
+      "note": "#1818 で修正（回帰テスト付き）"
+    },
+    {
+      "id": "DN-1345",
+      "at": "2026-12-01",
+      "task": "auth:login・auth:status の google が、権限の無いアカウントでも authenticated と出る",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "test"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "742dd51652af",
+      "verification": null,
+      "note": "#1819 で修正（tests/playwright-auth-google-noaccess.test.mjs・権限なしは expired）"
+    },
+    {
+      "id": "DN-1346",
+      "at": "2026-12-02",
+      "task": "総監口頭試験 完全準備システムに追加の深掘り 4 問を足して note に反映する",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "9ef0498f366f",
+      "verification": null,
+      "note": "4 問を原稿・配布 PDF に足し、2026-12-02 に note へ反映（PDF 貼り直し・有料境界は維持・API 検証 OK）"
+    },
+    {
+      "id": "DN-0368",
+      "at": "2026-12-02",
+      "task": "運営費用の記録方法を決め、受取額 − 費用を出す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "2e69cb6fc8df",
+      "verification": null,
+      "note": "固定費の表に Claude・ChatGPT・Cloudflare・note プレミアムの 10・11 月の実額（家計の明細）を入れ、costYen を記録（10 月 ¥58,193・11 月 ¥47,282）。按分は未決のまま全額"
+    },
+    {
+      "id": "DN-0305",
+      "at": "2026-12-02",
+      "task": "「業務経験 → 資格」カード（EXP-012）の反応を見て、入口記事を増やすか・文言や位置を変えるかを決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "11124f2dfcd7",
+      "verification": "data/business/experiments.json EXP-012 result/learnings・docs/strategy/13 の追記",
+      "note": "EXP-012 の判定と学びは 11/26 に記録済み。立場の出し分けは続け、判定は EXP-068 に寄せる旨を 13 番に記録（運営者判断 2026-12-02）"
+    },
+    {
+      "id": "DN-0844",
+      "at": "2026-12-02",
+      "task": "EXP-012 の判定（11/26）を受けて、自治体の土木担当・コンクリートの両シリーズの改善（導線と次の章の優先）を決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "11124f2dfcd7",
+      "verification": "docs/strategy/18_シリーズ方針.md の着手の条件",
+      "note": "導線は EXP-068 の結果待ち、補強は自治体の土木担当 A-51 以降を先に書くと 18 番に記録（運営者判断 2026-12-02）"
     }
   ]
 }

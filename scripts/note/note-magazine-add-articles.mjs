@@ -18,7 +18,7 @@
  *   3. --probe: 1記事目で実 DOM のボタン/メニュー文言をダンプ（セレクタ確定支援）。
  *   4. 各ステップ .tmp/ にスクショ。
  *   5. 完了後 note API でターゲット収録数・対象記事の収録を実体検証
- *      （[[feedback_publish_x_false_success]] 偽成功の罠を回避）。
+ *      （[[feedback_x_suspension_guardrail]] 偽成功の罠を回避）。
  *
  * 実行環境: Windows(会社PC)で動作確認済（2026-06-15、完全パックへ63記事を投入し API 検証）。
  *   channel:'chrome'＋ignoreHTTPSErrors で社内プロキシ(TLS傍受)を越える。Mac でも可。

@@ -12,6 +12,8 @@ import { todayJst } from '../../../../../../scripts/lib/jst-date.mjs';
 import { reviewWeekLabel } from '../../../../../../scripts/lib/review-week.mjs';
 import { readWeeklyDraft, reviewChecks, weeklyLaunchd } from '../../../../../../scripts/lib/review-automation.mjs';
 import { documentLink } from '../../../../../../scripts/lib/page-documents.mjs';
+import { readDatasetIf } from '../../../../../../scripts/lib/dataset-io.mjs';
+import { judgeLedger } from '../../../../../../scripts/lib/experiment-due.mjs';
 import { jstDateTime } from '@/lib/format';
 import { GAP_LABEL } from '@/lib/kpi-tree';
 import { StatusBadge, type Tone, DataTable, DetailSheet, DetailText, PanelCard, StatCard, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
@@ -215,13 +217,47 @@ export function Checklist({ procedure }: { procedure: Procedure }) {
   );
 }
 
-function Count({ label, value }: { label: string; value: React.ReactNode }) {
+function Count({ label, value, href }: { label: string; value: React.ReactNode; href?: string }) {
   return (
     <div className="flex flex-col border-l-[3px] border-border py-1 pl-3">
       <span className="text-xs text-muted-foreground">{label}</span>
-      <span className="text-2xl font-bold tabular-nums">{value}</span>
+      <span className="text-2xl font-bold tabular-nums">{href ? <Link href={href}>{value}</Link> : value}</span>
     </div>
   );
+}
+
+/** 期限の来た実験（npm run check-experiment-due と同じ判定＝scripts/lib/experiment-due.mjs） */
+export type DueExperiment = { id: string; title: string; kinds: string[]; nextCheckDate: string | null; todo: string };
+const DUE_KIND: Record<string, { label: string; tone: Tone }> = {
+  MEASURE_DUE: { label: '再計測', tone: 'warn' },
+  VERDICT_DUE: { label: '裁定', tone: 'warn' },
+  CLOSE_DUE: { label: '閉じる', tone: 'warn' },
+  DECIDE_DUE: { label: '開始か中止', tone: 'warn' },
+  PENDING: { label: '人の作業待ち', tone: 'info' },
+  NO_BASELINE: { label: '基準値なし', tone: 'bad' },
+};
+const DUE_COLUMNS: DataTableColumn[] = [
+  { key: 'title', label: '実験', wrap: true },
+  { key: 'kinds', label: '種別' },
+  { key: 'next', label: '次の確認日' },
+  { key: 'todo', label: 'やること', wrap: true, sortable: false },
+];
+
+/** 期限の来た実験の一覧。台帳を読めなければ「未取得」、0 件なら「なし」 */
+export function DueExperiments({ due }: { due: DueExperiment[] | null }) {
+  if (!due) return <p className="m-0 text-sm text-muted-foreground">未取得</p>;
+  if (due.length === 0) return <p className="m-0 text-sm text-muted-foreground">なし</p>;
+  const rows: DataTableRow[] = due.map((e) => ({
+    id: e.id,
+    values: { title: `${e.id} ${e.title}`, kinds: e.kinds.map((k) => DUE_KIND[k]?.label ?? k).join('・'), next: e.nextCheckDate, todo: e.todo },
+    cells: {
+      title: <span><span className="font-mono text-xs text-muted-foreground">{e.id}</span> {e.title}</span>,
+      kinds: <span className="flex flex-wrap gap-1">{e.kinds.map((k) => <StatusBadge key={k} tone={DUE_KIND[k]?.tone ?? 'neutral'}>{DUE_KIND[k]?.label ?? k}</StatusBadge>)}</span>,
+      next: e.nextCheckDate ?? '—',
+      todo: <span className="line-clamp-2 text-xs" title={e.todo}>{e.todo}</span>,
+    },
+  }));
+  return <DataTable columns={DUE_COLUMNS} rows={rows} pageSize={20} />;
 }
 
 /** 選んだ回の判断（人が読む）と、今の回だけ人が決めるバックログのカード。 */
@@ -252,7 +288,7 @@ export function Outcome({ c, review, gate }: { c: Cadence; review: Review | null
               <Grid min="sm">
                 {c.id === 'weekly' ? (
                   <>
-                    <Count label="判断待ち" value={gate.weekly.decisions.length} />
+                    <Count label="判断待ち" value={gate.weekly.decisions.length} href="/todo?t=hold" />
                     <Count label="期日切れ" value={gate.weekly.overdue.length} />
                   </>
                 ) : (
@@ -297,6 +333,8 @@ export type ReviewData = {
   options: RunOption[];
   selected: Selected;
   gate: Gate | null;
+  /** 期限の来た実験。台帳を読めなければ null（0 件と区別する） */
+  dueExperiments: DueExperiment[] | null;
   automation: Automation;
 };
 
@@ -342,6 +380,23 @@ export function loadReview(cadenceId: 'weekly' | 'monthly', runKey?: string): Re
       return null;
     }
   })();
+  const dueExperiments = ((): DueExperiment[] | null => {
+    try {
+      const ledger = readDatasetIf(root, 'business.experiments') as { experiments?: unknown[] } | null;
+      if (!Array.isArray(ledger?.experiments)) return null;
+      const { due } = judgeLedger(ledger.experiments) as { due: { id: string; title: string; review: string; nextCheckDate: string | null; reasons: { kind: string; detail: string }[] }[] };
+      return due.map((d) => ({
+        id: d.id,
+        title: d.title,
+        kinds: d.reasons.map((r) => r.kind),
+        nextCheckDate: d.nextCheckDate,
+        // 人の作業が残っていればその中身、無ければ期限の理由
+        todo: (d.reasons.find((r) => r.kind === 'PENDING') ?? d.reasons[0])?.detail.replace(/^要人手 \d+ 件: /, '') ?? d.review,
+      }));
+    } catch {
+      return null;
+    }
+  })();
   const cadence = cadences.find((c) => c.id === cadenceId);
   const runs = buildRunHistory(root, cadenceId, { limit: 8 }) as Run[];
   // 今の回（対象期間が未記録ならその期間）を先頭に、過去の回を新しい順に並べる
@@ -373,6 +428,7 @@ export function loadReview(cadenceId: 'weekly' | 'monthly', runKey?: string): Re
     options,
     selected: { key, period: selectedPeriod, gaps, review, verdict: verdictOf(key), reasons: verdictOf(key) === 'ok' ? [] : verdictReasons(runs.find((r) => r.key === key)), current: key === keys[0] },
     gate,
+    dueExperiments,
     automation: loadAutomation(root, cadenceId, key),
   };
 }
@@ -448,6 +504,11 @@ export function ReviewBody({ d, cadenceId, tab, base }: { d: ReviewData; cadence
         <>
           <Current sel={d.selected} cadenceId={cadenceId} />
           {d.cadence && <Outcome c={d.cadence} review={d.selected.review} gate={d.selected.current ? d.gate : null} />}
+          {d.selected.current && (
+            <Section title="期限の来た実験">
+              <DueExperiments due={d.dueExperiments} />
+            </Section>
+          )}
         </>
       )}
       {current === 'steps' && d.procedure && <Checklist procedure={d.procedure} />}

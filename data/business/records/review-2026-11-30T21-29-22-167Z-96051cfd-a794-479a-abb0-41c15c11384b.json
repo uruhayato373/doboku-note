@@ -1,0 +1,45 @@
+{
+  "kind": "review",
+  "qualification": "all",
+  "cadence": "monthly",
+  "period": {
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30"
+  },
+  "status": "provisional",
+  "snapshot": "data/business/records/snapshot-2026-11-30T21-28-51-592Z-74670c2c-107d-42ba-a274-72f4c97e3aaa.json",
+  "qualificationsReviewed": [
+    "civil-construction-1",
+    "pe-comprehensive-management",
+    "pe-construction",
+    "rccm"
+  ],
+  "findings": "11 月は確定前。note の販売は 62 件 ¥154,240（手数料控除前・11/30 取得・未確定）で、10 月確定の 22 件 ¥67,680 を上回る。内訳は建設部門 12 件 ¥31,860・総監 11 件 ¥24,660・1級土木 0・RCCM 0（部分）。KDP は推計 ¥35,351。受取額は note の確定（12/2）と KDP の確定（12/16 以降）前のため未記録。ココナラは取引一覧の取得が 11/21 のままで、集計の 0 件は使わない（DN-1343。orders.json には 11/26 以降の受注がある）。GA4・GSC の 11 月の月次値と費用は欠測。",
+  "decision": "重点 4 資格と目標 ¥100,000 は変えない（確定前の値で動かさない）。1級土木と RCCM の 0 件は 10 月の試験後の谷と読むが、部分値で原因は未確認。目標の達否は受取額の確定後に判定する。",
+  "nextAction": "(1) 12/19 に GA4・GSC・note・KDP の確定値で書き直す。(2) 期限の来た実験の裁定（DN-1320）とバックログの関門の処分を運営者が決める。(3) ココナラの集計（DN-1343）と develop の CI の赤（DN-1344）を直す。",
+  "experimentIds": [
+    "EXP-008",
+    "EXP-020",
+    "EXP-021",
+    "EXP-030",
+    "EXP-031",
+    "EXP-032",
+    "EXP-033",
+    "EXP-035",
+    "EXP-036",
+    "EXP-037",
+    "EXP-039",
+    "EXP-040",
+    "EXP-041",
+    "EXP-042",
+    "EXP-052",
+    "EXP-053",
+    "EXP-054",
+    "EXP-055",
+    "EXP-063"
+  ],
+  "nextReviewDate": "2026-12-19",
+  "schemaVersion": 1,
+  "createdAt": "2026-11-30T21:29:22.167Z",
+  "strategyHash": "f243cf4fd3ee9e9c43c7d54ab7f0ba85cf3730f50249cfb5efa62acc83316dc6"
+}

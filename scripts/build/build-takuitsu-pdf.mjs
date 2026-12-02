@@ -87,6 +87,9 @@ async function preprocess(body, images, imageSrc) {
   const push = (html) => { tokens.push(html); return TOK(tokens.length - 1) }
   let out = body
 
+  // 選択肢を囲む list-plain の div（サイト用の整形）は紙面では不要。生タグが漏れるので外す。
+  out = out.replace(/<div className="list-plain">\s*/g, '').replace(/\s*<\/div>/g, '\n')
+
   // MDX の実装コメントは紙面へ出さない。
   out = out.replace(/\{\/\*[\s\S]*?\*\/\}/g, '')
 
@@ -175,6 +178,10 @@ async function preprocess(body, images, imageSrc) {
     hasMath = true
     out = out.replace(m[0], push(await mathToMathml(m[1], false)))
   }
+
+  // 上付き・下付き（生タグが紙面に漏れる）と MDX のエスケープ \{ \}（数式の外のみ。数式は上でトークン化済み）
+  out = out.replace(/<(sup|sub)>([^<]*)<\/\1>/g, (whole, tag, text) => push(`<${tag}>${xesc(text)}</${tag}>`))
+  out = out.replace(/\\([{}])/g, '$1')
 
   // 画像変換（sharp・年度スコープ href で一意・衝突は停止して機械検知）
   for (const t of imgTasks) {

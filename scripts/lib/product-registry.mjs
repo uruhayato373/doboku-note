@@ -14,6 +14,8 @@ import { datasetPath } from './datasets.mjs';
 import { REPO_ROOT } from './repository-paths.mjs';
 import { Product } from './dataset-schemas-config-business.mjs';
 import { listFiles } from './fs-walk.mjs';
+import { retireOrderErrors, supersedeErrors } from './kindle-catalog.mjs';
+import { weeklyLimitErrors } from './kindle-schedule.mjs';
 
 export { Product };
 export const ROOT = REPO_ROOT;
@@ -93,11 +95,16 @@ export function loadProducts() {
     const orders = products.filter((p) => p.channel === ch).map((p) => p.order);
     if (new Set(orders).size !== orders.length) errors.push(`${PRODUCTS_REL}: ${ch} の order が重複`);
   }
+  const kindleBooks = products.filter((p) => p.channel === 'kindle').map((p) => p.catalog);
+  for (const e of supersedeErrors(kindleBooks)) errors.push(`${PRODUCTS_REL}: Kindle の置き換え ${e}`);
+  for (const e of retireOrderErrors(kindleBooks)) errors.push(`${PRODUCTS_REL}: Kindle の廃止の順番 ${e}`);
+  for (const e of weeklyLimitErrors(kindleBooks)) errors.push(`${PRODUCTS_REL}: Kindle の週の枠 ${e}`);
   if (!errors.length && raw !== canonicalFile(products, channels, articlePrices)) errors.push(`${PRODUCTS_REL}: 正規化されていない（npm run product -- fmt）`);
   return { products, channels, articlePrices, errors };
 }
 
-export const blockingErrors = (errors) => errors.filter((e) => !/正規化されていない/.test(e));
+// Kindle の予定の日付（週の枠の超過・廃止の順番）は書き込みで直すものなので、書くのは止めない（check-products は止める）
+export const blockingErrors = (errors) => errors.filter((e) => !/正規化されていない|Kindle の週の枠|Kindle の廃止の順番/.test(e));
 
 /** 商品を足す・置き換える（id で照合）。正本に正規化以外の問題があれば書かない。書いたファイルのパスを返す */
 export function saveProducts(list, { channels: nextChannels, articlePrices: nextPrices } = {}) {
@@ -113,6 +120,58 @@ export function saveProducts(list, { channels: nextChannels, articlePrices: next
 
 export function saveProduct(product) {
   return saveProducts([product]);
+}
+
+/**
+ * 新しい商品を足す（npm run product -- add）。既にある id は足さない（書き換えは set）。
+ * Kindle とココナラは order が同じチャネルの中で重ならないこと。問題があれば throw して書かない
+ */
+export function addProducts(list) {
+  const next = list.map((p) => Product.parse(p));
+  const { products } = loadProducts();
+  const ids = new Set(products.map((p) => p.id));
+  const seen = new Set();
+  for (const p of next) {
+    if (ids.has(p.id)) throw new Error(`既にある商品: ${p.id}（書き換えは npm run product -- set）`);
+    if (seen.has(p.id)) throw new Error(`同じ id を 2 回足そうとした: ${p.id}`);
+    seen.add(p.id);
+  }
+  for (const ch of ['kindle', 'coconala']) {
+    const orders = [...products, ...next].filter((p) => p.channel === ch).map((p) => p.order);
+    if (new Set(orders).size !== orders.length) throw new Error(`${ch} の order が重なる（足す商品の order を変える）`);
+  }
+  return saveProducts(next);
+}
+
+/**
+ * 消せない理由の一覧（純粋）。消せるのは KDP に一度も出していない Kindle の行（draft・ready で ASIN なし）で、残る行から置き換え関係で指されていないものだけ。
+ * 出した本の行は ASIN と版の記録なので消さない
+ */
+export function removalErrors(products, ids) {
+  const byId = new Map(products.map((p) => [p.id, p]));
+  const targets = new Set(ids);
+  const bookIds = new Set(ids.map((id) => byId.get(id)?.catalog?.id));
+  const errors = [];
+  for (const id of ids) {
+    const p = byId.get(id);
+    if (!p) errors.push(`${id}: 商品が無い`);
+    else if (p.channel !== 'kindle') errors.push(`${id}: 消せるのは Kindle の行だけ`);
+    else if (!['draft', 'ready'].includes(p.catalog.status) || p.catalog.asin || p.catalog.draftAsin) errors.push(`${id}: KDP に出した本の行は消さない（${p.catalog.status}）`);
+  }
+  for (const p of products.filter((x) => x.channel === 'kindle' && !targets.has(x.id))) {
+    for (const ref of [...(p.catalog.supersedes ?? []), ...(p.catalog.supersededBy ?? [])]) if (bookIds.has(ref)) errors.push(`${p.id}: 消す ${ref} を置き換え関係で指している（先に外す）`);
+  }
+  return errors;
+}
+
+/** 出品前の Kindle の行を消す（npm run product -- remove）。理由が 1 つでもあれば throw して書かない */
+export function removeProducts(ids) {
+  const { products, channels, articlePrices, errors } = loadProducts();
+  const blocking = [...blockingErrors(errors), ...removalErrors(products, ids)];
+  if (blocking.length) throw new Error(`消さない:\n  ${blocking.join('\n  ')}`);
+  const targets = new Set(ids);
+  writeFileSync(PRODUCTS_FILE, canonicalFile(products.filter((p) => !targets.has(p.id)), channels, articlePrices));
+  return PRODUCTS_FILE;
 }
 
 /** 正本を正規化して書き直す（型エラーの商品は落とさないよう、問題があれば書かない） */

@@ -8,7 +8,8 @@ noteId: n9b7dcf6f4791
 title: "令和3年度 総監記述式 模範論文｜自治体 技術基準担当版（データ利活用）"
 notePublishedAt: 2026-06-11
 noteMagazine: 総監模範論文-自治体技術基準担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 技術基準"
@@ -34,7 +35,7 @@ cover:
   - **B 案: BIM/CIM・電子納品・技術情報 DB 整備版** — デジタル技術情報基盤の蓄積・継承を所管する人向け
 - A 案＝技術基準改定への現場データフィードバック・積算単価データの統合活用・技術基準データベースの全所属共有、B 案＝設計成果と工事完成図書の電子納品データ蓄積・CIM モデルの維持管理活用・技術情報の横断検索基盤
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 
 ---
 
@@ -63,7 +64,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和3年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r03) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和3年度 必須科目（記述式）I-2「データ利活用」です。前文（出題の背景）の全文は [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r03&utm_term=n9b7dcf6f4791) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、あるいはよく知っている事業又はプロジェクト（以下「事業・プロジェクト等」という。）を1つ取り上げ、その目的や創出している成果物等を踏まえ、その事業・プロジェクト等にデータを利活用することに関して総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。
 
@@ -208,10 +209,12 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **総合技術監理の視点からの課題・リスク**: **人的資源管理**の観点では、劣化予測の結果を読み解き、維持管理・更新の判断に活かせる職員の確保・育成が課題である。土木技術職員の高齢化と採用難が進むなか、判断力を内部で育てなければ、外部依存で発注者としての主体性が失われる。近隣団体との共同研修や、判断根拠を確認できる仕組みで克服する。**社会環境管理**の観点では、特定地域の劣化度や更新の後回しが断片的に公表されると住民の不安や不公平感を招くため、公表情報の粒度と説明方法を住民・議会と合意する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 4 要素**（収集・活用・留意点・問題点）**を漏れなく記述し、現状の課題を率直に示します**
-2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — 採点上の減点事由として最も頻出）
+2. **(2) 各方法で「5 管理のうち 2 つ以上」を解答欄に分野名明記で記述します**（必須要件 — 書き漏らしやすい点）
 3. **(2) 2 手法は補完関係になると論旨が強くなります**（A 案＝基準 DB・現場フィードバック統合で改定を高度化→適用実績データで基準と実態を整合、B 案＝電子納品データ横断検索で設計成果を再利用→CIM・出来形を維持管理へ引き継ぎ）
 4. **(3) の課題・リスクは「データ利用可能性・技術実現可能性」は対象外です。組織・人材・社会環境・安全管理の視点で述べます**
 5. **発注者としての立場**（技術基準の策定改定・標準仕様への反映・電子納品要領の運用・CIM 活用方針の決定・発注者間の連携）**を施策に織り込みます**
@@ -220,8 +223,8 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **doboku-note の関連ガイド**
 
-- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r03) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r03) — 段階的実施・合意形成・LCA などフレーム集
+- [令和3年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r03-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r03&utm_term=n9b7dcf6f4791) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-standards-muni-r03&utm_term=n9b7dcf6f4791) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

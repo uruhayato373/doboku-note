@@ -1,5 +1,61 @@
 {
   "schemaVersion": 1,
   "_doc": "運営の固定費の表。月ごとに繰り返す費用を 1 行ずつ書く（monthlyYen は税込の月額・年払いは 12 で割る）。from は計上を始める月、to は終わる月（続いていれば書かない）。土曜の収集が npm run record-operating-costs で前月分を事業の計測記録（costYen）へ書く。金額を直したら同じコマンドで取り直す（前の記録は訂正先として残る）。表に無い費用は含めない。",
-  "items": []
+  "items": [
+    {
+      "id": "claude-2026-10",
+      "label": "Claude（Anthropic・Max 20x）",
+      "monthlyYen": 36113,
+      "from": "2026-10",
+      "to": "2026-10",
+      "note": "10/16 請求 $220。Obsidian の家計の明細（memos/家計/明細_2026.csv・楽天カード確定明細）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    },
+    {
+      "id": "claude-2026-11",
+      "label": "Claude（Anthropic・Max 20x）",
+      "monthlyYen": 36525,
+      "from": "2026-11",
+      "to": "2026-11",
+      "note": "11/16 請求 $220。Obsidian の家計の明細（memos/家計/明細_2026.csv・楽天カード確定明細）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    },
+    {
+      "id": "chatgpt-2026-10",
+      "label": "ChatGPT（OpenAI）",
+      "monthlyYen": 16800,
+      "from": "2026-10",
+      "to": "2026-10",
+      "note": "10/24 請求。Obsidian の家計の明細（memos/家計/明細_2026.csv・楽天カード確定明細）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    },
+    {
+      "id": "chatgpt-2026-11",
+      "label": "ChatGPT（OpenAI）",
+      "monthlyYen": 3000,
+      "from": "2026-11",
+      "to": "2026-11",
+      "note": "11/22 請求。Obsidian の家計の明細（memos/家計/明細_2026.csv・楽天カード確定明細）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    },
+    {
+      "id": "cloudflare-2026-10",
+      "label": "Cloudflare（Pages・R2）",
+      "monthlyYen": 4780,
+      "from": "2026-10",
+      "to": "2026-10",
+      "note": "10/15 請求。stats47 と共用の可能性あり。Obsidian の家計の明細（memos/家計/明細_2026.csv）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    },
+    {
+      "id": "cloudflare-2026-11",
+      "label": "Cloudflare（Pages・R2）",
+      "monthlyYen": 7257,
+      "from": "2026-11",
+      "to": "2026-11",
+      "note": "11/15 請求。stats47 と共用の可能性あり。Obsidian の家計の明細（memos/家計/明細_2026.csv）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    },
+    {
+      "id": "note-premium",
+      "label": "note プレミアム",
+      "monthlyYen": 500,
+      "from": "2026-10",
+      "note": "毎月 1 日。Obsidian の家計の明細（memos/家計/明細_2026.csv）の実額。按分前の全額（按分率は未決・確定申告SSOT）"
+    }
+  ]
 }

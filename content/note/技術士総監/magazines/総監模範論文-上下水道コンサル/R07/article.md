@@ -17,7 +17,8 @@ noteUrl: "https://note.com/dobokunote/n/na61b5e0c0170"
 noteId: "na61b5e0c0170"
 notePublishedAt: "2026-09-19"
 noteStatus: published
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜上下水道コンサル"
@@ -66,7 +67,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 出典：[日本技術士会・令和7年度 必須科目の原問題](https://www.engineer.or.jp/c_topics/011/attached/attach_11181_2.pdf)。
 
-本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-consul-r07) に掲載しています。ここでは、原問の要求項目と枚数制約を保って設問を整理しています。
+本記事が解答するのは、技術士総合技術監理部門 令和7年度 必須科目（記述式）I-2「少子高齢化」です。前文（少子高齢化の現状など出題の背景）の全文は [令和7年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-water-consul-r07&utm_term=na61b5e0c0170) に掲載しています。ここでは、原問の要求項目と枚数制約を保って設問を整理しています。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織を1つ取り上げ、その目的や創出している成果物等を踏まえ、少子高齢化に伴う課題と施策について総合技術監理の視点から以下の（1）〜（2）の問いに答えよ。さらに、取り上げた事業や組織の枠を超え、少子高齢化に伴う諸課題に対して我が国において取るべき施策について（3）の問いに答えよ。
 
@@ -210,7 +211,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最大の障害は、集約による効率向上が遠方の住民の負担増となり、地域の納得を得られないことである。経済性管理と社会環境管理のトレードオフに対し、施設を減らす前に利用者の移動時間と支援の必要性を調べ、代替手段を試行する。デジタル操作が難しい人には対面と電話を残し、地域の支援者を育てる。災害や通信障害で支援が途切れる場合の代替経路も確保する。施設数の削減だけを成果とせず、利用できない人が増えていないかを点検し、地域差に応じて配置を見直す。国は試行結果を共有し、地域で続けられる運営人材の育成を支援する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 - 設問（1）は各案1施策です。A 案はペアでの指導、B 案は調査チェックシートとし、限界から設問（2）の必要性へつなげています。
 - A 案は技能の継承と就業継続、B 案は現地負担の再配分と設計の引継ぎを扱います。受注者が設計チームを運営する判断を中心にしています。

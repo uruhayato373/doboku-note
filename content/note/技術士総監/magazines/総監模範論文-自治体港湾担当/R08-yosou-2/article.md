@@ -8,7 +8,8 @@ noteId: n75673ae193b9
 title: "令和8年度 総監記述式 模範論文｜自治体 港湾担当版（資源循環・サプライチェーン強靭化／R8予想②）"
 notePublishedAt: 2026-06-10
 noteMagazine: 総監模範論文-自治体港湾担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 港湾担当"
@@ -32,7 +33,7 @@ cover:
 - 当テーマ × 自治体 港湾担当ペルソナ × 3,000 字級フル模範論文（2 バージョン収録）
   - **A 案: 港湾施設の維持管理・老朽化対策版** — 岸壁・防波堤の長寿命化や補修の発注経験が中心の方向け
   - **B 案: 岸壁改良・水深増深事業版** — 岸壁改良・耐震・新設プロジェクトの経験が中心の方向け
-- 採点者視点でのチェックポイント（R8 予想特有の論点・港湾担当に問われる広域連携の書き方）
+- 読み手の視点での自己点検（R8 予想特有の論点・港湾担当に問われる広域連携の書き方）
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -213,7 +214,9 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 **③重大な障害と克服策**: 最も重大な障害は、資材循環センターの整備・運営に巨額投資が必要で、電力・製造・廃棄物処理の複数省庁にまたがる規制と港湾用途外使用規制との調整が複雑なことである（**社会環境管理 × 経済性管理** の対立）。克服策として、ルール整備の観点では、港湾法に洋上風力関連インフラ資材管理の特例規定を創設し、複数省庁の規制を CNポート推進法（仮称）へ一本化する。体制再設計の観点では、港湾管理者・電力会社・廃棄物処理業者・製造業者が出資する港湾エネルギー資源循環公社（SPV）を設立し、民間投資を呼び込みつつ公的関与で公益性を担保する。経済性管理の観点では、ブレード廃棄物処理の義務化で処理費用を SPV に安定的に流入させ、事業の収益性を確保する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価軸になると想定する。
 
@@ -226,8 +229,8 @@ R8 予想テーマでは、過去問対策に加えて以下の 4 点が評価�
 
 **doboku-note の関連ガイド**
 
-- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-2) — 岸壁長寿命化・岸壁改良で R5/R6/R7 + R8 予想を書ききる
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-2) — 港湾特有の「社環 × 経」「経 × 情」トレードオフの解決フレーム集
+- [1 パターン × 複数年度流用戦略](https://doboku-note.com/exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-2&utm_term=n75673ae193b9) — 岸壁長寿命化・岸壁改良で R5/R6/R7 + R8 予想を書ききる
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-port-muni-r08-2&utm_term=n75673ae193b9) — 港湾特有の「社環 × 経」「経 × 情」トレードオフの解決フレーム集
 
 ---
 

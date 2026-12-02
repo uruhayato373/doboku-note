@@ -8,7 +8,8 @@ noteId: n5803667f9cbb
 title: "令和4年度 総監記述式 模範論文｜自治体 河川担当版（DX推進）"
 notePublishedAt: 2026-06-09
 noteMagazine: 総監模範論文-自治体河川担当
-price: 500
+price: 1480
+paidBoundary: "試験問題"
 cover:
   variant: crop-safe-v4
   leadIn: "総監 記述式｜自治体 河川担当"
@@ -36,7 +37,7 @@ cover:
 - 「デジタル技術の利用」と「DX」を書き分け、過去の変遷を「効用と副作用」付きで記述する方法
 - 13 週タスクフォースの 6 工程スケジュール設計（現状分析→課題構造化→目標設定→取組検討→関係機関調整→計画取りまとめ）
 - 各設問で総監らしいトレードオフ（5 管理間の対立）をどう立てるかの王道パターン
-- 採点者視点でのチェックポイント
+- 読み手の視点での自己点検
 - **本記事の模範論文を印刷できる PDF 付き** — 答案用紙への手書き書き写し練習に使えます（購入者は本記事からダウンロード可）
 
 ---
@@ -66,7 +67,7 @@ https://note.com/dobokunote/n/n3ed4c77ceed6
 
 ## 試験問題（令和4年度 必須科目 I-2）
 
-本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r04) に掲載しています。ここでは解答すべき設問を再掲します。
+本記事が解答するのは、技術士総合技術監理部門 令和4年度 必須科目（記述式）I-2「DX推進」です。前文（DXとデジタル技術の利用の区別など出題の背景）の全文は [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r04&utm_term=n5803667f9cbb) に掲載しています。ここでは解答すべき設問を再掲します。
 
 あなたがこれまでに経験した、若しくはよく知っている事業や組織に関するデジタル技術の利用の変遷を振り返り、今後のDX推進に向けた現実的な計画について、総合技術監理の視点から以下の（1）〜（3）の問いに答えよ。なお、過去の変遷は「デジタル技術の利用」、最近・未来のビジネスやプロセスの変革は「DX」として区別する。
 
@@ -260,11 +261,13 @@ CIM 導入の実務障壁（職員スキル・コンサル能力・予算不足�
 
 **克服策**: 第 1〜2 年度は成果物形式を「CIM または 2D＋CIM 移行計画提出」の選択制とし、全コンサルが参加しやすい経過措置を設ける。並行して県主催の CIM 習熟研修を地元コンサル向けに年 2 回開催（社会資本整備総合交付金を活用）し中小コンサルの能力を底上げする。安全管理上の対応として、CIM 義務化の第 1〜2 年度は ICT 施工・CIM を適用した工事の施工監理チェックリストを整備し、データ不整合が発生した場合の従来監理への切り戻し手順を事前に定めておくことで、施工段階の安全確保と DX 推進を両立する。
 
-## 採点者視点でのチェックポイント
+## 読み手の視点での自己点検
+
+採点基準は公表されていません。以下は、筆者が読み手の立場で見た自己点検の観点です。
 
 1. **(1) 変遷の効用と副作用を両方記述します。副作用が(3)の最大障害につながる伏線になります**（例: A 案では「入力負担増・データ活用不十分」が「AI 予測への理解不足・説明困難」につながる）
 2. **(2) 「ビジネスやプロセスの変革」である点を強調し、単なる電子化**（デジタル技術の利用）**と明確に区別します**
-3. **(2) 利点・問題点それぞれで5管理のうち2つ以上の視点から記述します**（必須要件。安全管理・情報管理・経済性管理・人的資源管理の4つを組み合わせると高評価になります）
+3. **(2) 利点・問題点それぞれで5管理のうち2つ以上の視点から記述します**（必須要件。安全管理・情報管理・経済性管理・人的資源管理の4つを組み合わせると説得力が増します）
 4. **(3) タスクフォースは組織横断**（技術・IT・財務・防災）**と外部専門家の両方を含めると現実性が高まります**（河川砂防では防災・水防担当の参加が論文の説得力を増します）
 5. **(3) 最大障害は「(2)の取組を5か年で拡大・定着させる過程で顕在化する構造的リスク」を特定します**。5管理間のトレードオフ（経済性 × 社会環境、安全 × 情報）を明示するのが総監らしい書き方です
 6. **発注者の権限**（仕様書義務化・補助金活用・コンサル研修支援）**を施策に明示します**。河川砂防担当ならではの権限として「洪水リスク評価に基づく補修優先度の説明」を財政部門・議会への説得根拠として活用できます
@@ -273,8 +276,8 @@ CIM 導入の実務障壁（職員スキル・コンサル能力・予算不足�
 
 **doboku-note の関連ガイド**
 
-- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r04) — 必須科目の問題文全文と他ペルソナの解き方
-- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r04) — 段階的実施・合意形成・LCA などフレーム集
+- [令和4年度 総監記述式 過去問解説](https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r04-secondary?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r04&utm_term=n5803667f9cbb) — 必須科目の問題文全文と他ペルソナの解き方
+- [5 管理間トレードオフ 頻出パターンと解決フレーム](https://doboku-note.com/exam/pe-comprehensive-management/guide/management-tradeoffs?utm_source=note&utm_medium=referral&utm_campaign=essay-river-muni-r04&utm_term=n5803667f9cbb) — 段階的実施・合意形成・LCA などフレーム集
 
 ---
 

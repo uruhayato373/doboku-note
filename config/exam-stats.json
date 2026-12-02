@@ -782,41 +782,45 @@
     "surveyor": {
       "label": "測量士試験",
       "issuer": "国土交通省 国土地理院",
-      "source": "https://www.gsi.go.jp/soumu/soumu20250708_00001.html",
+      "source": "https://www.gsi.go.jp/LAW/SHIKEN/past.html",
       "latest": {
-        "year": "R7",
-        "fiscalYear": 2025,
-        "examinees": 3703,
-        "passers": 1487,
-        "passRate": 40.2
+        "year": "R8",
+        "fiscalYear": 2026,
+        "examinees": 3966,
+        "passers": 961,
+        "passRate": 24.2
       },
-      "note": "申込者数は公表されていない。2026-09-26 に公式発表で照合。",
+      "note": "申込者数は公表されていない。2026-12-01 に国土地理院の実施結果の一覧で照合（令和8年5月17日実施）。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-01",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],
-        "notPublished": ["申込者数"]
+        "notPublished": [
+          "申込者数"
+        ]
       }
     },
     "assistant-surveyor": {
       "label": "測量士補試験",
       "issuer": "国土交通省 国土地理院",
-      "source": "https://www.gsi.go.jp/soumu/soumu20250626_00001.html",
+      "source": "https://www.gsi.go.jp/LAW/SHIKEN/past.html",
       "latest": {
-        "year": "R7",
-        "fiscalYear": 2025,
-        "examinees": 13363,
-        "passers": 6837,
-        "passRate": 51.2
+        "year": "R8",
+        "fiscalYear": 2026,
+        "examinees": 12269,
+        "passers": 5447,
+        "passRate": 44.4
       },
-      "note": "申込者数は公表されていない。2026-09-26 に公式発表で照合。",
+      "note": "申込者数は公表されていない。2026-12-01 に国土地理院の実施結果の一覧で照合（令和8年5月17日実施）。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-01",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],
-        "notPublished": ["申込者数"]
+        "notPublished": [
+          "申込者数"
+        ]
       }
     },
     "geological-survey-engineer": {

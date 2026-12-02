@@ -49,6 +49,7 @@ export function mdToXhtml(text) {
       if (!(next && /^- /.test(next))) flushUl()
     }
     else if (/^\d+$/.test(line.trim())) { flush(); html.push(line.trim()) } // トークン単独行
+    else if (/^#{4,6} /.test(line)) { flush(); html.push(`<h4>${inlineMd(line.replace(/^#+ /, ''))}</h4>`) }
     else if (/^### /.test(line)) { flush(); html.push(`<h3>${inlineMd(line.slice(4))}</h3>`) }
     else if (/^## /.test(line)) { flush(); html.push(`<h2>${inlineMd(line.slice(3))}</h2>`) }
     else if (/^# /.test(line)) { flush(); html.push(`<h1>${inlineMd(line.slice(2))}</h1>`) }

@@ -10,7 +10,7 @@ export const dynamic = 'force-dynamic';
 /**
  * /strategy/channels — チャネル設計（人が見る画面）。数字（KGI・KPI・受取・手取り）／4P・4C／SWOT をタブで切り替える。
  * 組み立ては scripts/lib/channel-economics.mjs（npm run channel-economics と同じ実装）。正本は config/channel-strategy.json、
- * 判断の文章は docs/strategy/22_チャネル別商品設計2026-11.md（手数料の根拠・KPI の理由はここに出さず正本と文書が持つ）。
+ * 判断の文章は docs/strategy/04_収益化戦略.md（手数料の根拠・KPI の理由はここに出さず正本と文書が持つ）。
  */
 const CHANNEL_LABEL: Record<ChannelId, string> = { note: 'note', kindle: 'KDP', coconala: 'ココナラ' };
 const TABS = [
@@ -138,7 +138,18 @@ function Numbers({ v }: { v: View }) {
   );
 }
 
+/** 価格の欄: 文の横に正本の実際の価格の帯を出し、文の金額が正本に無ければ「要更新」を付ける */
+function PriceText({ text, stale }: { text: string; stale: number[] }) {
+  return (
+    <>
+      {text}
+      {stale.length > 0 && <> <StatusBadge tone="warn" title={`商品の正本に無い金額: ${stale.map((y) => yen(y)).join('・')}`}>要更新</StatusBadge></>}
+    </>
+  );
+}
+
 function Mix({ v }: { v: View }) {
+  const band = (b: View['priceBands'][ChannelId][number]) => `${b.label ? `${b.label} ` : ''}${b.min === b.max ? yen(b.min) : `${yen(b.min)}〜${yen(b.max)}`}`;
   return (
     <Stack>
       {v.channels.map((c) => (
@@ -150,7 +161,16 @@ function Mix({ v }: { v: View }) {
             {(
               [
                 ['商品', c.fourP.product, c.fourC.customerValue],
-                ['価格', c.fourP.price, c.fourC.cost],
+                [
+                  '価格',
+                  <>
+                    <PriceText text={c.fourP.price} stale={v.priceStale[c.id]?.fourP ?? []} />
+                    <span className="mt-0.5 block text-xs text-muted-foreground tabular-nums">
+                      実際: {v.priceBands[c.id]?.length ? v.priceBands[c.id].map(band).join('・') : '未取得'}
+                    </span>
+                  </>,
+                  <PriceText key="cost" text={c.fourC.cost} stale={v.priceStale[c.id]?.fourC ?? []} />,
+                ],
                 ['売り場', c.fourP.place, c.fourC.convenience],
                 ['販促', c.fourP.promotion, c.fourC.communication],
               ] as const
