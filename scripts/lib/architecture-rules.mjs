@@ -76,3 +76,52 @@ export const AUDIT_AREAS = {
   'scripts-checks': { dirs: ['scripts/checks'], focus: '検査どうしの重複（同じ対象を別の検査が見ている）、検査の中に書かれた判定で scripts/lib に寄せるべきもの、CLI と部品の分離' },
   admin: { dirs: ['tools/admin-app/src'], focus: '管理画面と本体（scripts・src）の境界、画面ごとの同じ集計の別実装、サーバーとクライアントの責務の混在' },
 };
+
+/**
+ * /code-audit --lens design（理想形との差分監査）の観点。四半期に 1 回、全体を読む。
+ * 作り直しの提案はしない。理想形に対して「何が足りないか・どこが問題か」と、最小の次の一歩だけを出す。
+ * ideal は Codex が比べる物差し（成熟度 0〜3 で採点する）。
+ */
+export const DESIGN_AREAS = {
+  atomic: {
+    dirs: ['src/components', 'tools/admin-app/src/components'],
+    principle: 'アトミックデザイン',
+    ideal: [
+      'atoms（ボタン・バッジなど単機能）→ molecules → organisms → templates → pages の一方向で、下の層は上の層を知らない',
+      '下の層（atoms・molecules）はデータ取得・ファイル読み込み・業務判定を持たず、props だけで描く（表示専用）',
+      '同じ役割の部品は 1 つ（似たカード・似た表が機能ごとに別実装されていない）',
+      'ディレクトリの切り方から層が読める（ui に機能の部品が混ざらない、機能のフォルダに汎用部品が埋もれない）',
+    ],
+  },
+  domain: {
+    dirs: ['src/lib', 'src/config', 'scripts/lib'],
+    principle: 'ドメイン駆動設計',
+    ideal: [
+      '境界づけられたコンテキスト（資格・過去問・記事・商品カタログ・売上・各販売チャネル・計測）ごとにモジュールがまとまり、境界が読める',
+      '1 つの概念の判定・計算は 1 か所（ドメインの規則が UI・CLI・検査に散らばらない）',
+      'ユビキタス言語: 同じ概念に同じ名前（id・slug・productId・key などの呼び分けが揺れない）',
+      '外部サービス（note・ココナラ・KDP・GA4・GSC）の形は腐敗防止層で変換し、ドメインの内側に生の API の形を持ち込まない',
+      'ドメインのモデルが文字列の都度パース（正規表現・split）ではなく型と変換関数で表される',
+    ],
+  },
+  dependency: {
+    dirs: ['src', 'scripts', 'tools/admin-app/src'],
+    principle: '依存性逆転・安定依存',
+    ideal: [
+      '依存は「不安定（よく変わる UI・CLI）→ 安定（ドメインの規則・型）」の向き。安定したモジュールほど多くから依存される',
+      'ドメインの規則は I/O（fs・ネットワーク・子プロセス・環境変数）に直接依存せず、読み書きは境界の外（アダプタ）に置く',
+      '外部サービスやストレージへの依存は抽象（関数の引数・インターフェース）越しで、テストで差し替えられる',
+      'アプリ（サイト・管理画面）が CLI やスクリプトの内部に依存しない。共有するものは共有ライブラリに出す',
+    ],
+  },
+};
+
+/** 依存の集計の単位（モジュール）。src/components/ui・scripts/lib・tools/admin-app/src/lib のように 2〜3 階層で束ねる */
+export function moduleOf(file) {
+  const p = file.split('/');
+  if (p[0] === 'tools') return p.slice(0, Math.min(p.length - 1, 4)).join('/');
+  if (p[0] === 'src' && (p[1] === 'components' || p[1] === 'app')) return p.slice(0, Math.min(p.length - 1, 3)).join('/');
+  if (p[0] === 'src') return p.slice(0, 2).join('/');
+  if (p[0] === 'scripts') return p.slice(0, Math.min(p.length - 1, 2)).join('/') || 'scripts';
+  return p[0];
+}

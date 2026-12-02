@@ -1,7 +1,7 @@
 ---
 name: code-audit-verifier
 description: >
-  Codex のコード監査の指摘を file:line と grep で実体に照合し、確認済み・誤り・不明に振り分ける Verifier。修正・起票はしない。Use when [/code-audit の裏取り].
+  Codex のコード監査・設計監査の指摘を file:line と grep で実体に照合し、確認済み・誤り・不明に振り分ける Verifier。修正・起票はしない。Use when [/code-audit の裏取り].
 model: sonnet
 effort: medium
 tools: Read, Glob, Grep, Bash
@@ -27,6 +27,7 @@ target: code
    - `performance`: 実際に繰り返し実行される経路か（呼び出し元・ループ）を確かめる。起動 1 回きりなら「実害小」
 3. `fix` が指す寄せ先（ファイル・関数）が実在するか。無ければ「寄せ先なし（新設が要る）」と書く
 4. brief の「機械検査が既に拾っているもの」と同じなら `duplicate-of-gate`
+5. 設計監査（`--lens design`・指摘に `ideal` と `nextStep` がある）は、理想形そのものの是非は判定しない。照合するのは (a) evidence の箇所が指摘どおりの状態か (b) `count` の件数が grep で再現するか（±2 割は可。外れたら数え直した値を counts に）(c) `nextStep` が 1 回の PR の大きさか（作り直しなら note に「大きすぎる」）。`maturity` の採点は照合しない
 
 ## 判定
 - `confirmed`: 実物で確かめられた。実害も読める

@@ -13,6 +13,9 @@
  *   node scripts/code-audit/prepare.mjs --all          # 全領域
  *   node scripts/code-audit/prepare.mjs --area admin   # 1 領域
  *   node scripts/code-audit/prepare.mjs --record admin # 監査済みとして HEAD を記録する
+ *   node scripts/code-audit/prepare.mjs --lens design          # 設計監査（理想形との差分）の brief 3 本。前回から 90 日未満なら「監査不要」
+ *   node scripts/code-audit/prepare.mjs --lens design --all    # 日数に関係なく作る
+ *   node scripts/code-audit/prepare.mjs --record design        # 設計監査を済みとして記録する
  *   --out <dir>（既定 .tmp/code-audit）・--json
  *
  * exit: 0 / 1 引数不正・git 失敗
@@ -27,6 +30,10 @@ import { listFiles } from '../lib/fs-walk.mjs';
 import { CODE_EXT } from '../lib/import-graph.mjs';
 import { AUDIT_AREAS, LAYER_RULES, LARGE_FILE_LINES, DUP_WINDOW } from '../lib/architecture-rules.mjs';
 import { analyze } from '../checks/check-architecture.mjs';
+import { buildDesignBriefs } from './design-brief.mjs';
+
+/** 設計監査（--lens design）の間隔。四半期 */
+const DESIGN_INTERVAL_DAYS = 90;
 
 const argv = process.argv.slice(2);
 const arg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -38,15 +45,38 @@ const readLast = () => (existsSync(LAST) ? JSON.parse(readFileSync(LAST, 'utf8')
 
 const recordArea = arg('--record');
 if (recordArea) {
-  if (!AUDIT_AREAS[recordArea]) { console.error(`未知の領域: ${recordArea}（${Object.keys(AUDIT_AREAS).join('・')}）`); process.exit(1); }
+  if (recordArea !== 'design' && !AUDIT_AREAS[recordArea]) { console.error(`未知の領域: ${recordArea}（${Object.keys(AUDIT_AREAS).join('・')}）`); process.exit(1); }
   const last = readLast();
   // feature ブランチは squash で消えるので、develop との分岐点を記録する（develop 上なら HEAD と同じ）
   let head;
   try { head = git('merge-base', 'HEAD', 'origin/develop'); } catch { head = git('rev-parse', 'HEAD'); }
-  last.areas[recordArea] = { head, auditedAt: todayJst() };
+  if (recordArea === 'design') last.design = { head, auditedAt: todayJst() };
+  else last.areas[recordArea] = { head, auditedAt: todayJst() };
   mkdirSync(dirname(LAST), { recursive: true });
   writeFileSync(LAST, JSON.stringify(last, null, 2) + '\n');
-  console.log(`[code-audit] ${recordArea} を監査済みとして記録（${last.areas[recordArea].head.slice(0, 12)}）`);
+  console.log(`[code-audit] ${recordArea} を監査済みとして記録（${head.slice(0, 12)}）`);
+  process.exit(0);
+}
+
+if (arg('--lens') === 'design') {
+  const last = readLast();
+  const prev = last.design?.auditedAt;
+  const ageDays = prev ? Math.floor((Date.parse(todayJst()) - Date.parse(prev)) / 86400000) : null;
+  if (!argv.includes('--all') && ageDays != null && ageDays < DESIGN_INTERVAL_DAYS) {
+    console.log(`[code-audit] 設計監査は ${prev}（${ageDays} 日前）に済み。次は ${DESIGN_INTERVAL_DAYS} 日後 → 監査不要（Codex は起動しない）`);
+    process.exit(0);
+  }
+  const arch = analyze(ROOT);
+  const known = [...arch.keys.layer, ...arch.keys.size, ...arch.keys.duplicate];
+  const { briefs, scanned } = buildDesignBriefs(ROOT, known);
+  if (!scanned.files || !scanned.edges) { console.error('[code-audit] 検査不成立: 走査 0 件'); process.exit(1); }
+  for (const [area, md] of Object.entries(briefs)) {
+    const out = join(OUT, `design-${area}`, 'brief.md');
+    mkdirSync(dirname(out), { recursive: true });
+    writeFileSync(out, md);
+    console.log(`[code-audit] design-${area} → ${out.slice(ROOT.length + 1)}`);
+  }
+  console.log(`[code-audit] ${scanned.files} ファイル / import ${scanned.edges} 件から材料を作った（前回の設計監査: ${prev ?? 'なし'}）`);
   process.exit(0);
 }
 
