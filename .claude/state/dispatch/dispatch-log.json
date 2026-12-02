@@ -11298,6 +11298,32 @@
       "commit": "2e69cb6fc8df",
       "verification": null,
       "note": "固定費の表に Claude・ChatGPT・Cloudflare・note プレミアムの 10・11 月の実額（家計の明細）を入れ、costYen を記録（10 月 ¥58,193・11 月 ¥47,282）。按分は未決のまま全額"
+    },
+    {
+      "id": "DN-0305",
+      "at": "2026-12-02",
+      "task": "「業務経験 → 資格」カード（EXP-012）の反応を見て、入口記事を増やすか・文言や位置を変えるかを決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "11124f2dfcd7",
+      "verification": "data/business/experiments.json EXP-012 result/learnings・docs/strategy/13 の追記",
+      "note": "EXP-012 の判定と学びは 11/26 に記録済み。立場の出し分けは続け、判定は EXP-068 に寄せる旨を 13 番に記録（運営者判断 2026-12-02）"
+    },
+    {
+      "id": "DN-0844",
+      "at": "2026-12-02",
+      "task": "EXP-012 の判定（11/26）を受けて、自治体の土木担当・コンクリートの両シリーズの改善（導線と次の章の優先）を決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "11124f2dfcd7",
+      "verification": "docs/strategy/18_シリーズ方針.md の着手の条件",
+      "note": "導線は EXP-068 の結果待ち、補強は自治体の土木担当 A-51 以降を先に書くと 18 番に記録（運営者判断 2026-12-02）"
     }
   ]
 }
