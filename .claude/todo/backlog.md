@@ -2349,6 +2349,15 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1375] DDD の差を詰める: 商品カタログと売上の境界（生成物への逆流・資格の二系統・ココナラ帰属）
+タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
+
+要約: 売上が生成物を読む逆流と、資格・試験区分の決め方の二系統を解消する。
+起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。
+やること: (1) `scripts/lib/sales-mapping.mjs:8,35` の 3 関数（note-magazines.ts を正規表現で読む）を `scripts/lib/note-catalog.mjs` の読み込みに置き換え、note-sales-fetch・check-sales-mapping の入力を正本にそろえる。(2) 正本の qualification・stage と product-lineup の規則の分類結果を照合する関数を足し、商品の検査に組み込む（`product-lineup.mjs:42,115`・`src/lib/note-product-classification.ts:19`）。(3) ココナラ受注の資格帰属を共通関数 1 つにし、`business-direction.mjs:445-449` と `sales-by-qualification.mjs:53` から呼ぶ。
+完了条件: (1) は note-magazines.ts を読む正規表現が sales-mapping から消える（grep）。(2) は不一致があれば検査が止める。(3) は両集計の資格別合計が一致するテスト。
+
+
 ### [DN-1374] アトミックデザインの差を詰める: 表示部品から取得と判定を外し、原子層の organisms を移す
 タグ: [領域:サイト] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
 
