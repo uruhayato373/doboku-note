@@ -4,6 +4,10 @@ notePricing: free
 noteSeries: 総合案内
 noteContentType: index
 utmCampaign: 103-surveyor-index
+noteStatus: published
+notePublishedAt: "2026-12-02"
+noteId: "na5dac4363f1a"
+noteUrl: "https://note.com/dobokunote/n/na5dac4363f1a"
 coverTitle:
   - 測量士・測量士補
   - 対策コンテンツもくじ
@@ -44,9 +48,9 @@ cover:
 
 2つの資格の違い・試験の構成・日程は、無料の試験概要ガイドで確認できます。
 
-[測量士・測量士補とは｜違い・試験の構成・合格基準](https://doboku-note.com/exam/surveyor/guide/overview?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
+[測量士・測量士補とは｜違い・試験の構成・合格基準](https://doboku-note.com/exam/surveyor/guide/overview?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
 
-[願書から試験までの月別の学習計画](https://doboku-note.com/exam/surveyor/guide/study-plan?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
+[願書から試験までの月別の学習計画](https://doboku-note.com/exam/surveyor/guide/study-plan?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
 
 ---
 
@@ -66,8 +70,8 @@ https://note.com/dobokunote/m/m7f5ec036d7af
 
 無料の分野別ガイドも用意しています。
 
-- [測量士補 択一式の出題分野ガイド](https://doboku-note.com/exam/surveyor/guide/assistant-takuitsu?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
-- [測量士補 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/assistant-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
+- [測量士補 択一式の出題分野ガイド](https://doboku-note.com/exam/surveyor/guide/assistant-takuitsu?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
+- [測量士補 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/assistant-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
 
 ---
 
@@ -79,7 +83,7 @@ https://note.com/dobokunote/n/n6a476ebdfea1
 
 無料の分野別ガイドで、出題分野の見方を先に確認できます。
 
-[測量士 午前 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/gozen-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
+[測量士 午前 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/gozen-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
 
 ---
 
@@ -99,8 +103,8 @@ https://note.com/dobokunote/m/m4e12a51c1834
 
 無料の午後ガイドもあります。
 
-- [測量士 午後 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/gogo-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
-- [測量士 午後 記述式の答え方](https://doboku-note.com/exam/surveyor/guide/gogo-kotaekata?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index)
+- [測量士 午後 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/gogo-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
+- [測量士 午後 記述式の答え方](https://doboku-note.com/exam/surveyor/guide/gogo-kotaekata?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
 
 ---
 

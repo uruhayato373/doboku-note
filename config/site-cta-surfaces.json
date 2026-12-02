@@ -72,9 +72,8 @@
       ]
     },
     "surveyor": {
-      "lead": "product",
-      "product": "surveyor-gogo-bunya-magazine",
-      "reason": "note に測量士のもくじが無い"
+      "lead": "mokuji",
+      "tile": { "title1": "過去問PDF・暗記", "title2": "午後記述・合格パック" }
     },
     "pavement": {
       "lead": "product",
