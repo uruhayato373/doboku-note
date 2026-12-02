@@ -2322,6 +2322,15 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1366] サイト内検索とページの旧 slug 探索の無駄な全件処理を減らす
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: 検索のたびの全件取得と、静的生成での二乗規模の線形探索を減らす。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) `src/lib/search/search-client.ts:105-137` は Pagefind の全結果に data() を呼んでから slice する（ページ送りのたびに呼ばれる）。絞り込みなしのときは表示分だけ取れる。(2) `src/lib/content-routes.ts:114-132` の findLegacySlugForPublicRoute は呼ぶたびに約 1630 記事を分類して線形探索し、exam ページでは generateMetadata と本体で 2 回呼ぶ。同じファイルの findDocByPublicPath は Map を使っている。
+やること: (1) カテゴリ未指定時は表示分だけ data() を取る。(2) getAllPublicDocRoutes から作る Map で引く。
+完了条件: 検索の結果と並びが変わらないこと（既存テスト）と、build 時間の前後を記録する。
+
+
 ### [DN-1365] UI の中に写された外部リンクの rel・旧 URL の解決・FAQ の正規化を lib に寄せる
 タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
 
