@@ -289,6 +289,18 @@
         "cells": [
           "civil-construction-2:second"
         ]
+      },
+      {
+        "match": "^s-01$",
+        "cells": [
+          "assistant-surveyor:written"
+        ]
+      },
+      {
+        "match": "^s-0[23]$",
+        "cells": [
+          "surveyor:written"
+        ]
       }
     ]
   },
