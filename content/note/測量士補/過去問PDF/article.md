@@ -2,7 +2,10 @@
 notePricing: paid
 noteContentType: product
 utmCampaign: assistant-surveyor-pdf
-noteStatus: draft
+notePublishedAt: "2026-12-02"
+noteId: "nc51711736b6f"
+noteUrl: "https://note.com/dobokunote/n/nc51711736b6f"
+noteStatus: published
 price: 1480
 paidBoundary: "PDF のダウンロードと使い方"
 title: "測量士補｜過去問PDF（令和4〜8年 全140問・全選択肢解説）"

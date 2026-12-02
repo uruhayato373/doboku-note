@@ -3,7 +3,10 @@ notePricing: paid
 noteSeries: 測量士補-直前暗記ノート
 noteContentType: product
 utmCampaign: assistant-surveyor-anki-note
-noteStatus: draft
+notePublishedAt: "2026-12-02"
+noteId: "nd2bcabefd5d4"
+noteUrl: "https://note.com/dobokunote/n/nd2bcabefd5d4"
+noteStatus: published
 price: 980
 paidBoundary: "多角測量｜誤差と標準偏差の計算"
 coverTitle: ["測量士補", "直前暗記ノート"]

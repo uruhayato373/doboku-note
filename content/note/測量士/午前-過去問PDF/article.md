@@ -2,7 +2,10 @@
 notePricing: paid
 noteContentType: product
 utmCampaign: surveyor-gozen-pdf
-noteStatus: draft
+notePublishedAt: "2026-12-02"
+noteId: "n6a476ebdfea1"
+noteUrl: "https://note.com/dobokunote/n/n6a476ebdfea1"
+noteStatus: published
 price: 1480
 paidBoundary: "PDF のダウンロードと使い方"
 title: "測量士 午前｜過去問PDF（令和4〜8年 全140問・全選択肢解説）"

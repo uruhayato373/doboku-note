@@ -2860,8 +2860,8 @@ const MAGAZINES_RAW = {
   // 2026-12-02 原稿作成（未公開）。PDF は build-takuitsu-pdf.mjs（spec=content/note/測量士/午前-過去問PDF/spec.json）。
   'surveyor-gozen-pdf': {
     id: 'surveyor-gozen-pdf',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n6a476ebdfea1',
     qualification: 'surveyor',
     title: '測量士 午前｜過去問PDF（令和4〜8年 全140問・全選択肢解説）',
     description: '測量士試験の午前（択一式）の令和4〜8年 全5年分・140問を収録。全選択肢の正誤の理由と、計算問題の途中式を解説したA4印刷用PDF。問題冊子・解答解説の分冊つき。',
@@ -2889,8 +2889,8 @@ const MAGAZINES_RAW = {
   // 2026-12-02 原稿作成（未公開・境界=多角測量｜誤差と標準偏差の計算）。根拠は令和4〜8年の過去問解説のみ。
   'assistant-surveyor-anki-note': {
     id: 'assistant-surveyor-anki-note',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nd2bcabefd5d4',
     qualification: 'assistant-surveyor',
     title: '測量士補｜直前暗記ノート（一問一答100問・令和4〜8年の頻出論点と計算の型）',
     description: '測量士補の択一式で5年に3回以上出た論点を、分野別の一問一答100問に整理した暗記ノート。計算の型つき。最初の分野（法規）は無料。',
@@ -2915,8 +2915,8 @@ const MAGAZINES_RAW = {
   // 2026-12-02 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/測量士補/過去問PDF/spec.json）。
   'assistant-surveyor-pdf': {
     id: 'assistant-surveyor-pdf',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nc51711736b6f',
     qualification: 'assistant-surveyor',
     title: '測量士補｜過去問PDF（令和4〜8年 全140問・全選択肢解説）',
     description: '測量士補試験の令和4〜8年 全5年分・140問を収録。全選択肢の正誤の理由と、計算問題の途中式を解説したA4印刷用PDF。問題冊子・解答解説の分冊つき。',
