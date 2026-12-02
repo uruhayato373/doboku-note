@@ -1491,7 +1491,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-shusho-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1543,13 +1543,14 @@
       "platform": {
         "id": "0512LaTmEPU",
         "url": "https://www.youtube.com/watch?v=0512LaTmEPU",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-shusho-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-02T18:31:20.683Z"
         },
         "relatedVideoId": "sa2okjtyLl4",
-        "desiredRelatedVideoId": "sa2okjtyLl4"
+        "desiredRelatedVideoId": "sa2okjtyLl4",
+        "publishedAt": "2026-12-02T08:30:17.000Z"
       },
       "thumbnail": {
         "status": "set",
