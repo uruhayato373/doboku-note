@@ -40,7 +40,10 @@ const recordArea = arg('--record');
 if (recordArea) {
   if (!AUDIT_AREAS[recordArea]) { console.error(`未知の領域: ${recordArea}（${Object.keys(AUDIT_AREAS).join('・')}）`); process.exit(1); }
   const last = readLast();
-  last.areas[recordArea] = { head: git('rev-parse', 'HEAD'), auditedAt: todayJst() };
+  // feature ブランチは squash で消えるので、develop との分岐点を記録する（develop 上なら HEAD と同じ）
+  let head;
+  try { head = git('merge-base', 'HEAD', 'origin/develop'); } catch { head = git('rev-parse', 'HEAD'); }
+  last.areas[recordArea] = { head, auditedAt: todayJst() };
   mkdirSync(dirname(LAST), { recursive: true });
   writeFileSync(LAST, JSON.stringify(last, null, 2) + '\n');
   console.log(`[code-audit] ${recordArea} を監査済みとして記録（${last.areas[recordArea].head.slice(0, 12)}）`);
