@@ -13,7 +13,7 @@
  * Usage:
  *   npm run todo:add -- --title "…" --tier 高|中|低|判断待ち --kind 不具合|改善|意思決定|制作 --domain 商品 \
  *     --body-file .tmp/card.md [--category 収益化] [--when 2026-10[..2026-11]] [--due 2026-10-12] [--verify <npm script>]
- *     [--trailer "Co-Authored-By: …"] [--commit]
+ *     [--summary "一覧に出す 1 行の要約"] [--trailer "Co-Authored-By: …"] [--commit]
  *   --body "…" でも可（起点・やること・完了条件を書く）。--commit が無ければ組み立てたカードを表示するだけ。
  *   最後の行に起票した ID だけを出す（報告にそのまま書く）。手元の checkout へは git pull で取り込む。
  * exit: 0 成功 / 1 検査違反・push 失敗 / 2 引数不正
@@ -137,8 +137,10 @@ function main() {
   if (!KINDS.includes(a.kind)) usage(`--kind は ${KINDS.join(' / ')}（指定: ${a.kind ?? 'なし'}）`);
   if (a.kind === '定期') usage('定期の作業は backlog に置かない（todo-standards.md §1-2）');
   for (const w of filingWarnings({ kind: a.kind, tierEmoji })) console.error(`[todo-add] 注意: ${w}`);
-  const body = a['body-file'] ? readFileSync(a['body-file'], 'utf8') : a.body;
-  if (!body || !body.trim()) usage('--body か --body-file で本文（起点・やること・完了条件）を書く');
+  const rawBody = a['body-file'] ? readFileSync(a['body-file'], 'utf8') : a.body;
+  if (!rawBody || !rawBody.trim()) usage('--body か --body-file で本文（起点・やること・完了条件）を書く');
+  // 管理画面の一覧に出す 1 行の要約（人が読む用）。本文に「要約:」が無ければ先頭へ足す
+  const body = a.summary && !/^要約[:：]/m.test(rawBody) ? `要約: ${a.summary.trim()}\n${rawBody}` : rawBody;
   const today = todayJst();
   // 🔴・🟡 は [時期:] が必須。指定が無ければ期日の月、それも無ければ今月にする
   const when = a.when ?? (['🔴', '🟡'].includes(tierEmoji) ? (a.due ? a.due.slice(0, 7) : today.slice(0, 7)) : undefined);
