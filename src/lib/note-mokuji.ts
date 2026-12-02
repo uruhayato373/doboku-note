@@ -30,11 +30,14 @@ const FUNNEL_KEY_BY_EXAM: Partial<Record<ExamKey, string>> = {
   'concrete-chief': 'concrete-chief',
   'concrete-diagnosis': 'concrete-diagnosis',
   'pe-water-supply': 'pe-water-supply',
+  // 測量士・測量士補は L2 が 1 本（測量士もくじ）。未公開の間は noteUrl が空で null を返す
+  surveyor: 'surveyor',
 };
 
 /** 資格の L2 もくじ（無ければ null）。pe-first-stage は未整備。 */
 export function mokujiFor(key: ExamKey): FunnelL2 | null {
   const funnelKey = FUNNEL_KEY_BY_EXAM[key];
   if (!funnelKey) return null;
-  return EXAMS[funnelKey]?.L2 ?? null;
+  const l2 = EXAMS[funnelKey]?.L2;
+  return l2?.noteUrl ? l2 : null;
 }

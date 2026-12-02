@@ -506,6 +506,22 @@
         "magazineName": "土質基礎 令和8年度",
         "proof": "必須I・II-1・II-2・III",
         "benefit": "本試験4問の模範解答"
+      },
+      {
+        "id": "assistant-surveyor-chokuzen-pack",
+        "magazineDir": "content/note/測量士補/magazines/測量士補-直前パック",
+        "qualifier": "測量士補 択一式",
+        "magazineName": "直前パック",
+        "proof": "過去問140問＋暗記100問",
+        "benefit": "令和4〜8年の全選択肢解説"
+      },
+      {
+        "id": "surveyor-gozen-gogo-pack",
+        "magazineDir": "content/note/測量士/magazines/測量士-午前午後-合格パック",
+        "qualifier": "測量士 午前＋午後",
+        "magazineName": "合格パック",
+        "proof": "午前140問＋午後の型20",
+        "benefit": "公式の解答例と照合済み"
       }
     ]
   },
