@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
+import { splitNumbered, splitTodoBody } from '@/lib/todo-body';
 import { DataTable, DetailList, DetailSheet, Facet, FacetHead, FacetShell, PanelCard, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, type DataTableColumn, type DataTableRow, type FacetItem, type Tone } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { MonthlyReviewPlan } from '@/components/MonthlyReviewPlan';
@@ -79,6 +80,38 @@ function facetItems(
   ];
 }
 
+/** 本文を「要約・起点・やること・完了条件」の見出し付きで出す。ラベルが無いカードは全文をそのまま出す。 */
+function BodySections({ body }: { body: string }) {
+  if (!body) return null;
+  const { summary, sections, rest } = splitTodoBody(body);
+  return (
+    <>
+      {summary ? <p className="text-base font-medium leading-relaxed">{summary}</p> : null}
+      {sections.map(({ label, text }) => {
+        const steps = label === 'やること' ? splitNumbered(text) : null;
+        return (
+          <section key={label}>
+            <h3 className="mb-1 text-sm font-semibold">{label}</h3>
+            {steps ? (
+              <ol className="list-decimal space-y-1 pl-5 leading-relaxed">
+                {steps.map((t) => <li key={t}>{t}</li>)}
+              </ol>
+            ) : (
+              <div className="md-prose" dangerouslySetInnerHTML={{ __html: renderMarkdown(text) }} />
+            )}
+          </section>
+        );
+      })}
+      {rest ? (
+        <section>
+          {summary || sections.length ? <h3 className="mb-1 text-sm font-semibold">補足</h3> : <h3 className="mb-1 text-sm font-semibold">詳細</h3>}
+          <div className="md-prose" dangerouslySetInnerHTML={{ __html: renderMarkdown(rest) }} />
+        </section>
+      ) : null}
+    </>
+  );
+}
+
 function TaskLink({ card, docRefs }: { card: TodoCard; docRefs?: { slug: string; title: string }[] }) {
   const prompt = buildPrompt(card);
   return (
@@ -92,17 +125,12 @@ function TaskLink({ card, docRefs }: { card: TodoCard; docRefs?: { slug: string;
           { label: '場所', value: <a href={vscodeLink(card.abs, card.line)}>{card.path}:{card.line}</a> },
         ]}
       />
-      {card.body ? (
-        <section>
-          <h3 className="mb-1 text-sm font-semibold">詳細</h3>
-          <div className="md-prose" dangerouslySetInnerHTML={{ __html: renderMarkdown(card.body) }} />
-        </section>
-      ) : null}
-      <section>
-        <h3 className="mb-1 text-sm font-semibold">prompt</h3>
-        <pre className="mono todo-prompt-pre">{prompt}</pre>
+      <BodySections body={card.body} />
+      <details>
+        <summary className="cursor-pointer text-sm font-semibold">エージェント用 prompt</summary>
+        <pre className="mono todo-prompt-pre mt-2">{prompt}</pre>
         <CopyButton text={prompt} />
-      </section>
+      </details>
     </DetailSheet>
   );
 }
@@ -244,6 +272,9 @@ function BacklogTable({
             </TableCell>
             <TableCell className="whitespace-normal min-w-0 [overflow-wrap:anywhere]">
               <TaskLink card={card} docRefs={card.id ? docRefs.get(card.id) : undefined} />
+              {splitTodoBody(card.body).summary ? (
+                <p className="m-0 mt-0.5 text-xs text-muted-foreground">{splitTodoBody(card.body).summary}</p>
+              ) : null}
               <div className="todo-task-meta">
                 {card.id ? <span className="todo-id">{card.id}</span> : null}
                 {card.wip ? <StatusBadge tone="warn">進行中</StatusBadge> : null}
