@@ -103,9 +103,10 @@ function sortDocs(docs: DocMeta[], group: DocGroupKey, category: string) {
       });
     } else if (group === 'pastExam') {
       docs.sort((a, b) => {
-        const yearA = a.slug?.match(/r(\d+)/)?.[1] || '0';
-        const yearB = b.slug?.match(/r(\d+)/)?.[1] || '0';
-        if (yearB !== yearA) return parseInt(yearB) - parseInt(yearA);
+        // 平成（h21〜h30）も令和も同じ年度の並びで比べる（以前は r+数字だけを拾い、平成がすべて 0 になっていた・DN-1362）
+        const yearA = slugYearRank(a.slug) ?? -1;
+        const yearB = slugYearRank(b.slug) ?? -1;
+        if (yearB !== yearA) return yearB - yearA;
         const isPrimaryA = a.tags?.includes('択一式') ? 0 : 1;
         const isPrimaryB = b.tags?.includes('択一式') ? 0 : 1;
         return isPrimaryA - isPrimaryB;

@@ -140,3 +140,11 @@ test('A8 は単月の案件別の行を数え、a8mat から案件へ引き当�
   // 案件別を単月で取っていない月は口座全体だけ
   assert.equal(buildProductSales({ month: '2026-09', products, mats, salesLog, royalties, revenue, orders, reportLog: log }).coverage.a8.status, 'unmeasured');
 });
+
+test('DN-1368: 建設部門（台帳は bk-*）とココナラの行も販売先の ID を持つ', () => {
+  const ps = [...products, { id: 'pe-construction-geotechnical-pack', channel: 'note', catalog: { noteUrl: 'https://note.com/dobokunote/m/m0123456789ab' } }];
+  const log = { months: { '2026-09': { fetchedAt: '2026-10-14T00:00:00.000Z', count: 1, finalized: true } }, sales: [{ date: '2026-09-05', productId: 'bk-geotechnical-pack', type: 'magazine', price: 2980 }] };
+  const l = buildProductSales({ month: '2026-09', products: ps, salesLog: log, royalties, revenue, orders, reportLog });
+  assert.deepEqual(l.rows.find((r) => r.productId === 'bk-geotechnical-pack').destinationIds, ['m0123456789ab']);
+  assert.deepEqual(l.rows.find((r) => r.destination === 'coconala').destinationIds, ['111']);
+});

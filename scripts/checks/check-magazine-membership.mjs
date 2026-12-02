@@ -10,7 +10,7 @@
  *
  * なぜ既存の verify-note-magazines で捕まらないか:
  *   あれは **SoT ↔ ライブ** の 2 者突合。SoT の件数表記も古びていればライブと一致して緑が出る。
- *   （そもそも parseSoT は description の件数を読んでいない。）
+ *   （そもそも台帳の要約 indexMagazines は description の件数をゲートに使わない。）
  *   **両方が同じ値で古びると、その 2 者を比べる検査は永久に緑**になる。第三軸が要る。
  *
  * 三軸:
@@ -54,10 +54,10 @@ import { join } from 'node:path';
 import { datasetPath, freshnessDays } from '../lib/datasets.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { indexMagazines, noteMagazines } from '../lib/note-catalog.mjs';
 import { exitWith, runMain, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
 
 const NOTE_DIR = join(ROOT, 'content/note');
-const SOT_PATH = join(ROOT, 'src/lib/note-magazines.ts');
 const CONFIG_PATH = join(ROOT, datasetPath('config.note-magazine-membership'));
 const SNAPSHOT_PATH = join(ROOT, datasetPath('note.magazines'));
 
@@ -89,37 +89,6 @@ export function readArticleMeta(source) {
   const st = /^noteStatus:\s*(\S+)/m.exec(fm)?.[1].replace(/^["']|["']$/g, '') ?? null;
   const hasUrl = /^noteUrl:\s*\S/m.test(fm);
   return { label, published: st ? st === 'published' : hasUrl };
-}
-
-/**
- * note-magazines.ts をエントリ単位に切り出す（純関数・テストから使う）。
- *
- * TS を評価せずテキストで読む。この検査のためにビルド依存を増やさない。
- * **SoT には手を入れない**（id / published / noteUrl の行順契約は読むだけ）。
- */
-export function parseSoT(source) {
-  const out = {};
-  for (const block of source.split(/\n\s{2}'/).slice(1)) {
-    const id = /id: '([^']+)'/.exec(block)?.[1];
-    if (!id) continue;
-    const key = /note\.com\/dobokunote\/m\/(m[0-9a-f]+)/.exec(block)?.[1] ?? null;
-
-    // 軸 B のゲートは price の「（N本セット」「（N記事セット」だけを見る。
-    // ここは「この価格で何本受け取れるか」を表す単一目的の位置で、曖昧さが無い。
-    // description の散文は**小計を含む**ため総数として読めない（実例: 道路の
-    // 「…4テーマ＝計9記事）…（全24記事）」。前者は予想問題の内訳で総数ではない）。
-    const price = /price: '([^']*)'/.exec(block)?.[1] ?? '';
-    const pm = /（(\d+)(?:本|記事)セット/.exec(price);
-    const declared = pm ? { kind: pm[0].includes('記事セット') ? 'N記事セット' : 'N本セット', n: Number(pm[1]) } : null;
-
-    // description の件数は参考情報（非ゲート）。総数表現は「全N記事」「計 N 記事」の 2 系統。
-    const desc = block.replace(/price: '[^']*'/, '');
-    const mentions = [...desc.matchAll(/[全計]\s?(\d+)\s?記事/g)].map((m) => Number(m[1]));
-
-    const published = /published: (true|false)/.exec(block)?.[1] === 'true';
-    out[id] = { id, key, declared, mentions, price, published, title: /title: '([^']+)'/.exec(block)?.[1] ?? '' };
-  }
-  return out;
 }
 
 /** snapshot の鮮度を判定する（純関数・テストから使う）。 */
@@ -291,7 +260,7 @@ function main(argv = process.argv.slice(2)) {
   }
 
   // --- 軸 B: SoT ---
-  const sot = parseSoT(readFileSync(SOT_PATH, 'utf8'));
+  const sot = indexMagazines(noteMagazines(ROOT));
   for (const [label, id] of Object.entries(labelMap)) {
     if (!sot[id]) fail(`config の labels["${label}"] が指す id "${id}" が note-magazines.ts に無い`);
   }

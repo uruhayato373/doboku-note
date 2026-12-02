@@ -46,7 +46,8 @@ export function buildProductIndex(products, mats = []) {
   const kindleByBookId = new Map();
   for (const p of products ?? []) {
     const c = p.catalog ?? {};
-    if (p.channel === 'note') for (const url of [c.noteUrl, c.landingUrl]) add(p.id, 'note', noteKeyOf(url));
+    // 売上台帳は建設部門を bk-* で持つ（canonicalizeProductId）。カタログの pe-construction-* と両方で引けるようにする（DN-1368）
+    if (p.channel === 'note') for (const url of [c.noteUrl, c.landingUrl]) for (const id of new Set([p.id, canonicalizeProductId(p.id)])) add(id, 'note', noteKeyOf(url));
     if (p.channel === 'coconala') add(p.id, 'coconala', serviceIdOf(c.serviceUrl));
     if (p.channel === 'kindle') {
       add(p.id, 'amazon', c.asin);
@@ -138,7 +139,7 @@ function kindleSection(month, royalties, index) {
   };
 }
 
-function coconalaSection(month, revenue, orders) {
+function coconalaSection(month, revenue, orders, index) {
   if (!revenue?.fetchedAt) return { coverage: { status: 'unmeasured', reason: 'ココナラの売上履歴（coconala.revenue）が無い' }, rows: [] };
   const fetchedDay = revenue.fetchedAt.slice(0, 10);
   if (fetchedDay < `${month}-01`) return { coverage: { status: 'unmeasured', reason: `売上履歴の取得（${fetchedDay}）が月より前` }, rows: [] };
@@ -152,7 +153,7 @@ function coconalaSection(month, revenue, orders) {
       unresolved.push(String(r.talkroomId));
       continue;
     }
-    const row = byId.get(productId) ?? { destination: 'coconala', productId, destinationIds: [], count: 0, amountYen: 0 };
+    const row = byId.get(productId) ?? { destination: 'coconala', productId, destinationIds: index.toDestination.get(productId) ?? [], count: 0, amountYen: 0 };
     if (r.kind === 'service') row.count += 1;
     row.amountYen += Number(r.netYen) || 0;
     byId.set(productId, row);
@@ -233,7 +234,7 @@ export function buildProductSales({ month, products, mats = [], salesLog, royalt
   const index = buildProductIndex(products, mats);
   const note = noteSection(month, salesLog, index);
   const kindle = kindleSection(month, royalties, index);
-  const coconala = coconalaSection(month, revenue, orders);
+  const coconala = coconalaSection(month, revenue, orders, index);
   const a8 = a8Section(month, reportLog, index);
   const moshimo = moshimoSection(month, moshimoReport, catalog, index, moshimoSiteId);
   const rows = [...note.rows, ...kindle.rows, ...coconala.rows, ...a8.rows, ...moshimo.rows].sort((a, b) => a.destination.localeCompare(b.destination) || b.amountYen - a.amountYen || a.productId.localeCompare(b.productId));

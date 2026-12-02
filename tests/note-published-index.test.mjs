@@ -11,7 +11,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { magazineResolver, toItem } from '../scripts/build/build-note-published-index.mjs';
-import { parseSoT } from '../scripts/checks/check-magazine-membership.mjs';
+import { indexMagazines } from '../scripts/lib/note-catalog.mjs';
 
 const resolve = magazineResolver({
   labels: { 'A-本体': 'a-magazine', 'B-本体': 'b-magazine' },
@@ -54,9 +54,11 @@ test('不正な日付・価格は null、H1 が無ければ frontmatter title', 
   assert.equal('magazine' in item, false);
 });
 
-test('parseSoT はマガジンの公開状態を読む', () => {
-  const src = "const MAGAZINES_RAW = {\n  'x': {\n    id: 'x-mag',\n    published: true,\n    noteUrl: 'https://note.com/dobokunote/m/mabc123',\n    title: 'X',\n  },\n  'y': {\n    id: 'y-mag',\n    published: false,\n    noteUrl: '',\n    title: 'Y',\n  },\n};";
-  const sot = parseSoT(src);
+test('indexMagazines はマガジンの公開状態と key を読む（台帳は products.json・DN-1370）', () => {
+  const sot = indexMagazines([
+    { id: 'x-mag', published: true, noteUrl: 'https://note.com/dobokunote/m/mabc123', title: 'X' },
+    { id: 'y-mag', published: false, noteUrl: '', title: 'Y' },
+  ]);
   assert.equal(sot['x-mag'].published, true);
   assert.equal(sot['x-mag'].key, 'mabc123');
   assert.equal(sot['y-mag'].published, false);
