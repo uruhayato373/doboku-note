@@ -46,6 +46,7 @@
 - [書籍逐語禁止](feedback_no_verbatim_book_reflection.md) — 出典のみ・オリジナル散文
 - [note3点セット](feedback_note_article_three_set_dod.md) — 公開前実検証・偽成功照合
 - [note書式規約](feedback_note_cta_no_price_linkcard.md) — 価格なしカード・短段落
+- [PDF は公開後に添付](feedback_note_pdf_attach_after_publish.md) — --use-draft は PDF カードを消す・添付数を見て完了
 - [note日本語パス素通り](feedback_note_lint_quotepath_bypass.md) — quotepath=false必須
 - [noteマガジン運営](feedback_note_magazine_cover_display.md) — カバー表示・snapshot・配線
 - [Opus/Sonnet分業](feedback_opus_sonnet_split.md) — 親Opus・子Sonnet・Fable条件
