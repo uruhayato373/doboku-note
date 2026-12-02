@@ -93171,6 +93171,32 @@
       "regenerable": true,
       "group": "kindle-dist",
       "verifiedAt": "2026-12-01T23:17:28.876Z"
+    },
+    "content/site/surveyor/guide-gozen-bunya/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/surveyor/guide-gozen-bunya/ogp.png",
+      "sha256": "cf70ff5929acae13eaa6fbd0a031ee040779aecc4865140eae7985d3439ac24e",
+      "bytes": 57775,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-02T02:00:52.450Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "e1798dd097a653d9"
+    },
+    "content/site/surveyor/guide-assistant-bunya/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/surveyor/guide-assistant-bunya/ogp.png",
+      "sha256": "821d9980e23b6aa98120ce4430867e320b9c7f49481d6fcadc14ff22c170e034",
+      "bytes": 55598,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-02T02:00:52.457Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "1ce006e0bfc35464"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
