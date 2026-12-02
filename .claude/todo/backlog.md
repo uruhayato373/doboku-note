@@ -65,6 +65,14 @@
 
 ## 🔴 高 — 重要度が高い
 
+### [DN-1357] note-publish の --use-draft で下書きの PDF 添付が消える・note-attach-file が paidBoundary を読まない
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-02]
+
+起点: 2026-12-02、測量士補・測量士午前の過去問PDF（nc51711736b6f・n6a476ebdfea1）を「下書き作成 → note-attach-file --draft-only で PDF 添付 → note-publish --use-draft --commit」で公開したところ、公開時の本文の貼り直しで下書きの PDF カードが消え、約 1 時間 PDF なしで販売していた（同日に付け直し・ライブ添付 1 件を確認）。note-publish の [13] API 実体検証は添付を見ない。あわせて note-attach-file の境界の既定（試験問題|予想問題）が frontmatter の paidBoundary を読まず、--commit が exit 8 で止まった。
+やること: (1) note-publish.mjs で、記事 dir に *.pdf がある有料記事は、公開後に作者として添付数を数え 0 なら exit 非 0（または --use-draft で既存の PDF カードがある下書きは本文を貼り直さない）。(2) note-attach-file.mjs の BOUNDARY を frontmatter の paidBoundary から引く（note-publish と同じ）。(3) skill note-publish / note-attach-pdf の手順に「PDF 付きは公開後に添付する」を書く。
+完了条件: 回帰テストで、PDF のある記事の公開後に添付 0 件なら失敗することを確かめる。paidBoundary の記事で note-attach-file --commit が境界検証を通る。
+
+
 ### [DN-1356] 技術士一次の解答速報ページ（流入の4割）に、結果別の次の一手を正答表の直後へ置く
 タグ: [領域:商品] [時期:2026-12] [種類:改善] [起票:2026-12-02]
 
