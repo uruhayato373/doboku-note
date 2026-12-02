@@ -30,7 +30,7 @@ domain: ops
 3. 領域ごとに Codex を background で起こす（並行は 2 本まで）。呼び方は `.claude/codex/code-audit.md` の冒頭。出力は `.tmp/code-audit/<領域>/findings.json`
 4. findings.json が JSON として読めることを `node -e "JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'))" <path>` で確かめる。読めなければ `codex.log` を見て同じ領域を 1 回だけ起こし直す
 5. 領域ごとに `code-audit-verifier` を起こし、findings.json と brief のパスを渡す（同時 2 体まで）
-6. 親が `confirmed` だけを見て採否を決める。似た指摘は 1 枚に束ね、`npm run todo:add -- --summary "…"` で起票する（種類は改善、領域は管理）。`minor` は起票しない
+6. 親が `confirmed` だけを見て採否を決める。似た指摘は 1 枚に束ね、`npm run todo:add -- --body-file …` で起票する（本文の先頭に `要約:`、起点に file:line。読者や数字に誤りが出るものは種類 不具合・tier 中、ほかは 改善・低。領域はサイトか管理）。`minor` は起票しない
 7. 監査した領域ごとに `node scripts/code-audit/prepare.mjs --record <領域>` で監査済み commit（develop との分岐点。squash で消えない）を記録し、`.claude/state/code-audit/last.json` を develop へ commit する
 8. 報告: 領域ごとの指摘数 → confirmed 数 → 起票したカード番号
 
