@@ -11324,6 +11324,19 @@
       "commit": "11124f2dfcd7",
       "verification": "docs/strategy/18_シリーズ方針.md の着手の条件",
       "note": "導線は EXP-068 の結果待ち、補強は自治体の土木担当 A-51 以降を先に書くと 18 番に記録（運営者判断 2026-12-02）"
+    },
+    {
+      "id": "DN-0867",
+      "at": "2026-12-02",
+      "task": "技術士一次（11/22）と主任技士（11/29）の試験翌日に deploy し、試験後の CTA へ切り替える",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "f27a4c56cfff",
+      "verification": "npm run deploy:main exit 0（run 46845229286）・本番 HTML の <main> 内の商品リンク順",
+      "note": "11/30 以降の deploy として 2026-12-02 に main 29edbd61b を昇格（deploy:main exit 0・check-production-ssr exit 0）。主任技士の概要・傾向の冒頭は令和形式テーマ別、過去問・テキストの冒頭は配合計算12問（試験後の商品）を本番 HTML で確認。技術士一次は 11/23 の deploy で済"
     }
   ]
 }
