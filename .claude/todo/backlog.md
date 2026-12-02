@@ -2322,6 +2322,15 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1365] UI の中に写された外部リンクの rel・旧 URL の解決・FAQ の正規化を lib に寄せる
+タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
+
+要約: コンポーネントごとに写された 3 つの変換を共通部品に寄せる（note の参照元が消える不具合を含む）。
+起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) rel: 本文だけ `src/lib/external-link-rel.ts` を使い、ExternalReferences・InlineParts・SpecSheetList は `noopener noreferrer` を直書きしている。参考資料の note.com リンクは noreferrer で参照元が消える（例: pe-comprehensive-management/ipbes）。(2) `InlineParts.tsx:10-13` の resolveHref は旧 `/docs/<slug>` の # と ? を捨て、`content-routes.ts:139-148` の rewriteLegacyDocUrls と契約が違う。(3) FAQ の q/a 正規化が `DocPage.tsx:129-136` と `StructuredData.tsx:103-112` に同じ実装で 2 つある。
+やること: (1) 3 か所を externalLinkRel に寄せる。(2) resolveHref を rewriteLegacyDocUrls と同じ扱いにする。(3) `src/lib/doc-faqs.ts` に寄せる。
+完了条件: 直書きの rel が 0 件（grep）、FAQ の正規化が 1 実装、既存テストが通る。
+
+
 ### [DN-1351] RCCM の令和9年度の問題III の模範論文を、公開テーマに合わせて作る（展開を続ける）
 タグ: [収益化] [領域:商品] [時期:2027-03..2027-07] [種類:制作] [起票:2026-12-01]
 
