@@ -271,6 +271,7 @@ const CIVIL_EXAM_PREP_GUIDES: ReadonlySet<string> = new Set([
   'guide-hydraulics-basics',            // 1級 土木一般の水理
   'guide-structural-mechanics-basics',  // 1級 工学基礎の構造力学
   'guide-vs-pe',                        // 施工管理技士と技術士の違い（受験選択＝guide-1-vs-2 と同枠）
+  'guide-goukaku-pattern-koumuin',      // 1級 公務員技術者の合格体験記に共通する型（学習法＝guide-study-method と同枠）
 ]);
 
 const CIVIL_SECONDARY_ADJACENT_GUIDES: ReadonlySet<string> = new Set([
