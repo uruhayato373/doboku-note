@@ -13,6 +13,7 @@ cover:
   hiSuffix: "が朝・通勤など"
   benefit: "家族と職場の巻き込み方"
   badge: false
+  pop: cover-pop.80cacfb2.png
 draft: true
 ---
 

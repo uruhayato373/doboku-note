@@ -13,6 +13,7 @@ cover:
   hiSuffix: "が始められない"
   benefit: "始められない人の手がかり"
   badge: false
+  pop: cover-pop.e9b493e9.png
 draft: true
 ---
 

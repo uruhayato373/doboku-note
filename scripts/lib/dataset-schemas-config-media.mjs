@@ -948,7 +948,7 @@ export const ConfigImageGeneration = z
     diagramLedExams: z.array(z.string().min(1)).describe('POP ではなく図解主体にする資格'),
     references: z.object({ coverStyle: z.string().min(1), character: z.string().min(1), bodyStyle: z.string().min(1) }).strict().describe('参照画像'),
     antiAi: z.object({ version: z.number().int().positive(), avoid: z.string().min(1), real: z.string().min(1), tone: z.string().min(1) }).strict().describe('AI っぽく見せないための指示の部品'),
-    formats: z.object({ longform: imageFormat, shorts: imageFormat, kindle: imageFormat }).strict().describe('媒体別の寸法と安全域'),
+    formats: z.object({ longform: imageFormat, shorts: imageFormat, kindle: imageFormat, note: imageFormat }).strict().describe('媒体別の寸法と安全域'),
     routes: z.array(z.object({
       id: z.string().min(1), label: z.string().min(1), kind: z.enum(['script', 'manual']),
       entry: z.string().min(1).describe('入口のファイル'), audit: z.string().min(1).describe('独立監査の担当。無ければ none'),
@@ -957,6 +957,15 @@ export const ConfigImageGeneration = z
       articlePhoto: z.object({
         style: z.string().min(40).describe('記事の写真すべてに共通する生成の指示（比率・写実・文字やロゴを入れない・実在の機種の形）。写真ごとの被写体は provenance の prompt'),
         redraw: z.string().min(40).describe('市販書の写真を元に描き直すときに足す指示（構図・配置をなぞらない・元の文字や注記を写さない）。gen-article-photo --based-on が使う'),
+      }).strict(),
+      notePop: z.object({
+        lines: z.array(z.string().min(1)).min(1).describe('note 記事の POP 見出し画像の指示。{frame}・{lead}・{headline}・{proofLine}・{benefitLine}・{badgeLine}・{textRule}・{popStyle}・{palette}・{scene}・{pose}・{teacherIdentity}・{teacherBody} を差し込む（scripts/lib/note-pop-cover.mjs）'),
+        proofLine: z.string().min(1).describe('強調の行（{proof}）。原稿に hi が無ければ行ごと出さない'),
+        benefitLine: z.string().min(1).describe('読後価値の帯の行（{benefit}）。原稿に benefit が無ければ行ごと出さない'),
+        badgeLine: z.string().min(1).describe('左下の帯の行（{badge}）。原稿が cover.badge: false なら行ごと出さない'),
+        defaultScene: z.string().min(1).describe('原稿に cover.scene が無いときの場面'),
+        defaultPose: z.string().min(1).describe('原稿に cover.pose が無いときの先生の姿勢'),
+        reference: z.string().min(1).describe('添付する承認済みの POP 画像（リポジトリ相対。手元に無ければ Drive vault から読む）'),
       }).strict(),
       ogpBackground: z.object({
         lines: z.array(z.string().min(1)).min(1).describe('OGP の資格別の背景（mono-tag の下地）の指示。{label}・{motif}・{color} を差し込む'),
