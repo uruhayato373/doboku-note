@@ -282,23 +282,13 @@
 
 ## 🟡 中 — 重要度が中くらい
 
-### [DN-1389] 合格体験記の集計記事（無料）6 本を note に公開し、サイトの合格パターン記事へ NoteLink を足す
+### [DN-1389] サイトの合格パターン記事 2 本へ、合格体験記の集計記事（note・公開済み）6 本への NoteLink を足す
 タグ: [領域:商品] [時期:2026-12] [種類:制作] [起票:2026-12-03]
 
-要約: 合格体験記の集計記事（無料）6 本を note に公開し、サイトの合格パターン記事 2 本へ NoteLink を足す。
-起点: 2026-12-03、運営者が架空の人物の短編をやめ、公務員の合格体験記（1級土木 24 人・技術士 80 人）を数えた集計記事にすると決めた。原稿・ハッシュタグ・台帳・冒頭 CTA の除外は develop に入れ済み（content/note/1級・2級土木/1級土木/合格体験記-集計-* の 3 本、content/note/技術士建設部門/合格体験記-集計-* の 3 本。すべて draft: true）。表紙は Codex の POP（cover.pop）で、採用は note-pop-cover の PR で入る。
-やること:
-(1) `node scripts/note/note-publish.mjs`（既定は dry-run）で確認し、問題なければ 6 本を `--commit` で公開する。公開後に noteId・noteUrl が frontmatter へ書き戻されること、公開 API で noteId が実在すること、`check-note-live-headings` で見出しが最後まで読めることを確かめる
-(2) サイトの整理記事 2 本（content/site/civil-construction-1/guide-goukaku-pattern-koumuin/・content/site/pe-construction/goukaku-pattern-koumuin/）の「次のステップ」に、集計記事 3 本ずつへの NoteLink を足す（リンクカードの画像は表紙から /images/note-links/ に webp で。`check-note-link-cards` が通ること）
-完了条件: 6 本が note で公開され、サイトの整理記事 2 本から各 3 本へたどれる。
-
-
-
-
-
-
-
-
+要約: サイトの合格パターン記事 2 本の「次のステップ」に、note の集計記事 3 本ずつへの NoteLink を足す。
+起点: 2026-12-03、公務員の合格体験記を数えた無料の集計記事 6 本を note に公開した（content/note/1級・2級土木/1級土木/合格体験記-集計-* の 3 本、content/note/技術士建設部門/合格体験記-集計-* の 3 本。noteUrl は各 frontmatter）。
+やること: content/site/civil-construction-1/guide-goukaku-pattern-koumuin/ と content/site/pe-construction/goukaku-pattern-koumuin/ に、それぞれの資格の 3 本への NoteLink を足す（リンクカードの画像は表紙から /images/note-links/ に webp で）。
+完了条件: `check-note-link-cards` が通り、サイトの整理記事 2 本から各 3 本へたどれる。
 
 ### [DN-1382] 基準書の章のタイトル・説明を、GSC の検索語に合わせて直す（鍵の登録後）
 タグ: [収益化] [領域:サイト] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-03]
