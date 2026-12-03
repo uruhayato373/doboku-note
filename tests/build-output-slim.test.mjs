@@ -21,9 +21,9 @@ test('noindex のページは検索の索引へ入れない', () => {
   assert.equal(isIndexableHtml('<head><meta name="robots" content="index, follow"/></head><body>noindex</body>'), true);
 });
 
-test('章をまとめるのは近畿版と本文が同じ文書だけ', () => {
+test('章をまとめるのは国交省版（正本）と本文が同じ文書だけ', () => {
   const comparison = { rows: [{ agencyId: 'chubu', documentId: 'common', status: 'identical' }, { agencyId: 'shikoku', documentId: 'common', status: 'different' }] };
   assert.equal(isMergedChapterDocument(comparison, 'chubu', 'common'), true);
   assert.equal(isMergedChapterDocument(comparison, 'shikoku', 'common'), false);
-  assert.deepEqual(mergedChapterRedirectRules(comparison), ['/standards/chubu/common/chapters/* /standards/kinki/common/chapters/:splat 301']);
+  assert.deepEqual(mergedChapterRedirectRules(comparison), ['/standards/chubu/common/chapters/* /standards/mlit/common/chapters/:splat 301']);
 });

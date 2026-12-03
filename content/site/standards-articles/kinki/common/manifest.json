@@ -18,8 +18,8 @@
     "pageCount": 78,
     "note": "表紙・目次。構造化の対象外（原典の逐語ページで参照する）。"
   },
-  "indexable": true,
-  "indexableReason": "canonical",
+  "indexable": false,
+  "indexableReason": "canonical-common=mlit",
   "duplicateOf": null,
   "audit": {
     "totalPages": 660,
@@ -475,7 +475,7 @@
       "tableOutcomes": {
         "restored-override": 3
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -648,7 +648,7 @@
         "restored-override": 3,
         "override-verbatim": 3
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -1142,7 +1142,7 @@
         "restored-standards-list": 1,
         "restored-override": 5
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -1203,7 +1203,7 @@
       "tableOutcomes": {
         "restored-override": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -1705,7 +1705,7 @@
         "restored-override": 22,
         "restored": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -1826,7 +1826,7 @@
       "tableOutcomes": {
         "restored-override": 2
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -3131,7 +3131,7 @@
         "restored": 3,
         "override-verbatim": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -3714,7 +3714,7 @@
         "restored-standards-list": 1,
         "restored-override": 3
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -3894,7 +3894,7 @@
         "tables": 0
       },
       "tableOutcomes": {},
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -4218,7 +4218,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -5088,7 +5088,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -6022,7 +6022,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -6267,7 +6267,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -6505,7 +6505,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -6912,7 +6912,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -7174,7 +7174,7 @@
         "restored-standards-list": 1,
         "restored-override": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -7753,7 +7753,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -8014,7 +8014,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -8153,7 +8153,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -8299,7 +8299,7 @@
         "tables": 0
       },
       "tableOutcomes": {},
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -8399,7 +8399,7 @@
         "tables": 0
       },
       "tableOutcomes": {},
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -8962,7 +8962,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -9254,7 +9254,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -9644,7 +9644,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -10092,7 +10092,7 @@
       "tableOutcomes": {
         "restored": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -10274,7 +10274,7 @@
         "tables": 0
       },
       "tableOutcomes": {},
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -10430,7 +10430,7 @@
         "tables": 0
       },
       "tableOutcomes": {},
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -10937,7 +10937,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -11440,7 +11440,7 @@
         "restored-standards-list": 1,
         "restored-override": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -11995,7 +11995,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -12438,7 +12438,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -13004,7 +13004,7 @@
         "restored-standards-list": 1,
         "restored-override": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -13335,7 +13335,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -13590,7 +13590,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -13860,7 +13860,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -14044,7 +14044,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -14246,7 +14246,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -14500,7 +14500,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -14675,7 +14675,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -14788,7 +14788,7 @@
       "tableOutcomes": {
         "restored-standards-list": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -15716,7 +15716,7 @@
         "restored-standards-list": 1,
         "restored-override": 2
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -15855,7 +15855,7 @@
         "restored-standards-list": 1,
         "restored": 1
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     },
@@ -16887,7 +16887,7 @@
         "restored-standards-list": 1,
         "restored-override": 2
       },
-      "indexable": true,
+      "indexable": false,
       "duplicateOf": null,
       "reviewStatus": "clean"
     }

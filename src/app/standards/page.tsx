@@ -25,7 +25,7 @@ export const metadata: Metadata = buildPageMetadata({
 
 // 章が深い階層に並ぶ文書は、一覧から直接たどれるようにする（未クロールの章が多い 4 文書）。
 const MAJOR_DOCUMENTS = [
-  { agencyId: 'kinki', documentId: 'common', label: '土木工事共通仕様書', note: '近畿地方整備局' },
+  { agencyId: 'mlit', documentId: 'common', label: '土木工事共通仕様書', note: '国土交通省（各地方整備局共通）' },
   { agencyId: 'kinki', documentId: 'hikkei', label: '土木請負工事必携', note: '近畿地方整備局' },
   { agencyId: 'kyushu', documentId: 'management-manual', label: '土木工事施工管理の手引き', note: '九州地方整備局' },
   { agencyId: 'mlit', documentId: 'sekou-kanri-kijun', label: '土木工事施工管理基準及び規格値（案）', note: '国土交通省' },

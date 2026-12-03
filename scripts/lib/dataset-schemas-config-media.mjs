@@ -313,6 +313,7 @@ export const ConfigStandardsStructure = z
     comparison: z
       .object({
         _comment: doc().optional(),
+        baseline: agencyDoc.optional().describe('比較の基準（正本）の文書。国交省の HTML 版 mlit/common。無ければ canonical.commonAgencyId の common'),
         separateDocuments: z
           .array(z.object({ document: agencyDoc, reason: z.string().min(1) }).strict())
           .describe('地域差分の行比較から外す文書（章立てはあるが別の仕様書）'),
