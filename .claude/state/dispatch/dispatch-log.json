@@ -11473,6 +11473,36 @@
       "commit": "08eb4be91e38",
       "verification": "node --test tests/note-catalog.test.mjs",
       "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1386",
+      "at": "2026-12-03",
+      "task": "コンクリート診断士の既存ガイド（overview・study-method）を JCI の一次情報と食い違う箇所で直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "記事作成時の guide-fact-checker 運用で捕捉済み。既存記事の一次情報ずれは個別に照合するしかなく機械ゲート化できない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "605d446d1dee",
+      "verification": "guide-fact-checker 照合で要修正0（技術士の区分の書き方を修正後）・lint-mdx-mobile・textlint・dev で4ページ200",
+      "note": "todo-complete.mjs 経由で完了処理"
+    },
+    {
+      "id": "DN-1387",
+      "at": "2026-12-03",
+      "task": "舗装施工管理技術者の既存ガイドに、受験資格の区分②〜④・実務経験の数え方・一般試験免除の申請手順・返金条件を一次情報で足す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "605d446d1dee",
+      "verification": "R08manual_1.pdf を原本で確認・guide-fact-checker の指摘反映・lint-mdx-mobile・textlint・dev で2ページ200",
+      "note": "todo-complete.mjs 経由で完了処理"
     }
   ]
 }
