@@ -195,9 +195,9 @@ function matchPeConstructionEssay(slug: string): MagazineId | null {
   if (/^pe-construction-(guide-required-essay|pe-secondary-essay-guide|setsumon-bunkai|aimai-hyougen-sahou|suikou-checklist|shiken-toujitsu-tejun|keyword-note-tsukurikata|secondary-study-method|gyoumu-keireki-hyou)$/.test(slug)) {
     return 'pe-construction-required-magazine';
   }
-  // 必須科目I の論点になるテーマ記事（海外展開・耐震）と、受験の意味を考える記事も入口の必須科目I へ（DN-0890）。
+  // 必須科目I の論点になるテーマ記事（海外展開・耐震）と、受験の意味・受かり方を考える記事も入口の必須科目I へ（DN-0890）。
   // ページ単位の検査がもくじタイルを導線に数えていた間、商品の導線が 0 のまま公開されていた。
-  if (/^pe-construction-(infra-system-overseas|seismic-damage-lessons|seismic-isolation-damping|public-servant-merit)$/.test(slug)) {
+  if (/^pe-construction-(infra-system-overseas|seismic-damage-lessons|seismic-isolation-damping|public-servant-merit|goukaku-pattern-koumuin)$/.test(slug)) {
     return 'pe-construction-required-magazine';
   }
   return null;
