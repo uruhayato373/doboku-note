@@ -46,7 +46,7 @@ MDX 内で使える主要コンポーネント（`src/lib/component-loader/index
 - `<div className="list-plain">` — 原典番号付き列挙（本文に `(1)(2)`/`①…` が既にある転記リスト＝設問・選択肢正誤・論述フレーム等）を囲むと disc マーカーを抑制し、原典番号を唯一のマーカーにする（`・(1)` の二重マーカー回避）。前後に空行を空けて Markdown リストを囲む。`details` 内でも可。**原典番号のない通常の箇条書きには使わない**。番号を自前で付けたい仕様書調リストは `<SpecSheetList>`（あちらは自前マーカーを付けるため原典番号列挙には不可）
 - `<Timeline>`, `<PdcaCycle>` — 時系列・サイクル表示
 - `<SeeAlso href="/docs/slug" title="..." reason="..." />` — 内部 doboku-note ページへの「あわせて読みたい」カード
-- `<NoteLink url="..." title="..." description="..." imageSrc="/images/note-links/*.webp" />` — **note 記事への画像付き導線カード**（有料単品は `kind="product" price="..."`）
+- `<NoteLink url="..." title="..." description="..." imageSrc="/images/note-links/*.webp" />` — **note 記事への画像付き導線カード**（有料単品は `kind="product" price="..."`）。表紙の文字を見せたい記事は `variant="cover"`（表紙から `npm run note-link-cover` で作る）を `<NoteLinkGroup>` で 2 列に並べる
 - `<LinkCard url="..." title="..." description="..." siteName="..." imageUrl="..." />` — 一般外部 URL のカード（OGP 画像を左に本来比で表示する横型カード。モバイルは画像を上に縦積み）
 - `<MagazineCard id="..." utmContent="..." />` — note magazine（有料）販売ページへの本文中カード（SoT 解決版・既定は画像中心の `<MagazineHeroCta>` を描画。列挙時のみ `variant="inline"`。記事末尾/サイドバーのタイルは placement 経由で自動配置）
 

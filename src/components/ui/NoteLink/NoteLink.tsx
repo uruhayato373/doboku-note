@@ -28,6 +28,11 @@ interface NoteLinkProps {
   readonly trackLabel?: string;
   /** GA4 の配置別集計。 */
   readonly placement?: string;
+  /**
+   * 見た目。`cover` は note の表紙（文字入り・1280:670）を上に横幅いっぱいで出す縦長のカード。
+   * 画像は `npm run note-link-cover` で表紙から作る。複数枚は `<NoteLinkGroup>` で 2 列に並べる。
+   */
+  readonly variant?: "square" | "cover";
 }
 
 /** note URL から計測ラベルを導く。例: .../n/nc360aaa381b0 → note-nc360aaa381b0 */
@@ -56,6 +61,7 @@ export default function NoteLink({
   price,
   trackLabel,
   placement = "article-body",
+  variant = "square",
 }: NoteLinkProps) {
   const isProduct = kind === "product";
   const image = isProduct && imageFamily ? noteCtaFamilyImage(imageFamily) : undefined;
@@ -63,6 +69,9 @@ export default function NoteLink({
     image={{ ...image, alt: `${title}。教材の内容を見る（note）`, caption: { title, description: description ?? '', price } }}
     trackLabel={trackLabel ?? trackLabelFromUrl(url)} placement={placement} compact className={`my-6 ${CTA_STACK_WIDTH}`} />;
 
+  const cover = variant === "cover";
+  const kindLabel = isProduct ? "note 有料教材" : "note 解説記事";
+  // 記事の .prose a の下線は not-prose より詳細度が高く、カードの文字に線が出るので no-underline! で消す
   return (
     <a
       href={url}
@@ -71,23 +80,30 @@ export default function NoteLink({
       data-cta={isProduct ? "note" : "note-article"}
       data-cta-label={trackLabel ?? trackLabelFromUrl(url)}
       data-cta-placement={placement}
-      className={`card-surface-content focus-ring not-prose group my-6 block ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
+      className={`card-surface-content focus-ring not-prose group my-6 block no-underline! ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
     >
-      <div className="flex flex-col sm:flex-row">
-        <div className="relative w-full sm:w-[240px] shrink-0 aspect-square bg-(--bg)">
-          <Image
-            src={imageSrc}
-            alt=""
-            fill
-            className="object-cover group-hover:scale-105 transition-transform duration-300"
-            sizes="(max-width: 640px) 100vw, 240px"
-          />
-          <MagazineBadge>{isProduct ? "note 有料教材" : "note 解説記事"}</MagazineBadge>
-        </div>
+      <div className={cover ? "flex flex-col" : "flex flex-col sm:flex-row"}>
+        {cover ? (
+          // 表紙は左上に見出しの帯があるので、バッジは重ねずに文字の側へ出す
+          <div className="relative w-full aspect-[1280/670] bg-(--bg)">
+            <Image src={imageSrc} alt="" fill className="object-cover" sizes="(max-width: 640px) 100vw, 360px" />
+          </div>
+        ) : (
+          <div className="relative w-full sm:w-[240px] shrink-0 aspect-square bg-(--bg)">
+            <Image
+              src={imageSrc}
+              alt=""
+              fill
+              className="object-cover group-hover:scale-105 transition-transform duration-300"
+              sizes="(max-width: 640px) 100vw, 240px"
+            />
+            <MagazineBadge>{kindLabel}</MagazineBadge>
+          </div>
+        )}
         <div className="min-w-0 flex-1 p-3 sm:p-4">
           <div className="flex items-start justify-between gap-2 mb-1.5">
             <span className="text-[11px] text-ink-muted font-medium">
-              {isProduct ? "doboku-note 連動教材" : "note（dobokunote）"}
+              {cover ? kindLabel : isProduct ? "doboku-note 連動教材" : "note（dobokunote）"}
             </span>
             <ExternalLink className="w-3.5 h-3.5 text-(--ink-muted) group-hover:text-brand dark:group-hover:text-brand transition-colors shrink-0" />
           </div>

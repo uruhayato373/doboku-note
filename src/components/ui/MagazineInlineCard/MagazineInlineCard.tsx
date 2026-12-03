@@ -49,7 +49,7 @@ export default function MagazineInlineCard({
       data-cta="note"
       data-cta-label={`${magazineId}:${trackLabel ?? "unknown"}`}
       data-cta-placement={placement}
-      className={`card-surface-content focus-ring not-prose group my-6 block ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
+      className={`card-surface-content focus-ring not-prose group my-6 block no-underline! ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
     >
       <div className="flex min-h-[112px] flex-row">
         <div className="relative aspect-6/5 w-24 shrink-0 self-center overflow-hidden bg-(--bg) sm:w-[180px]">
