@@ -31,7 +31,7 @@ export default function StandardsAttribution({ document, item, pages }: { docume
           <>
             {'（'}
             <a href={document.landing} target="_blank" rel="noopener noreferrer" className={linkClass}>原典ページ</a>
-            {document.sourceUrl && (
+            {document.sourceUrl && document.sourceKind !== 'html' && (
               <>
                 {' / '}
                 <a href={pages ? `${document.sourceUrl.split('#')[0]}#page=${pages.first}` : document.sourceUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>

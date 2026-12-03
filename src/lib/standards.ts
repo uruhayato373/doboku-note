@@ -31,6 +31,8 @@ export type StandardDocument = {
   title: string;
   landing: string;
   sourceUrl: string | null;
+  /** 原本の形。HTML 版（国交省の共通仕様書）は PDF のページを持たない。無ければ PDF */
+  sourceKind?: 'pdf' | 'html';
   sourceSha256: string;
   sourceBytes: number;
   pages: number;
