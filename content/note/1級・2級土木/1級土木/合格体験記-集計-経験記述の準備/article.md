@@ -13,6 +13,7 @@ cover:
   hiSuffix: "7人"
   benefit: "1つの工事を組み替える準備"
   badge: false
+  pop: cover-pop.e2537862.png
 draft: true
 ---
 

@@ -13,6 +13,7 @@ cover:
   hiSuffix: "が回数を記載"
   benefit: "落ちた後の立て直し方"
   badge: false
+  pop: cover-pop.d7d0902f.png
 draft: true
 ---
 

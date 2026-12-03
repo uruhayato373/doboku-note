@@ -13,6 +13,7 @@ cover:
   hiSuffix: "21人"
   benefit: "添削と模擬面接の頼り先"
   badge: false
+  pop: cover-pop.82cebb7a.png
 draft: true
 ---
 

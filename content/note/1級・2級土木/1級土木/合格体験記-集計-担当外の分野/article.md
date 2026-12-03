@@ -13,6 +13,7 @@ cover:
   hiSuffix: "が割り切り"
   benefit: "得意分野から固める順番"
   badge: false
+  pop: cover-pop.4b1fa71c.png
 draft: true
 ---
 
