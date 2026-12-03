@@ -105,6 +105,7 @@
 ## Reference
 - [note実機反映・live修復](reference_note_update_body_gotchas.md) — blockquote脱落・境界・偽陽性・CDN待ち・一括反映
 - [note公開手順](reference_note_publish_price_field.md) — price必須・会員限定・PDF・バンドル
+- [noteタグ上限30](reference_note_hashtag_cap_30.md) — 2026-12-03 から・超えると無言で保存されない・422 は PUT で見る
 - [note照合系](reference_note_status_reconciler.md) — ステータス/再公開ドリフト/タグ
 - [noteカバー](reference_note_cover_v5_rollout.md) — V5差替・live反映の罠
 - [売れる型SSOT](reference_note_selling_structures.md) — 9型＋6部品・誠実ガード

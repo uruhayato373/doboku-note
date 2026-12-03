@@ -3,6 +3,10 @@ notePricing: free
 noteSeries: 合格体験記の集計（公務員）
 noteContentType: learning
 utmCampaign: pe-construction-goukaku-shukei-2
+noteStatus: published
+notePublishedAt: "2026-12-03"
+noteId: "n93e8ebb0acba"
+noteUrl: "https://note.com/dobokunote/n/n93e8ebb0acba"
 title: "【技術士】勉強の時間はどう作ったか｜公務員80人の合格体験記を集計"
 coverTitle: ["勉強の時間は", "どう作ったか"]
 cover:
@@ -14,7 +18,6 @@ cover:
   benefit: "家族と職場の巻き込み方"
   badge: false
   pop: cover-pop.80cacfb2.png
-draft: true
 ---
 
 # 【技術士】勉強の時間はどう作ったか｜公務員80人の合格体験記を集計
@@ -97,7 +100,7 @@ draft: true
 
 口頭試験を申込書から組み立てる、論文を国の資料で整理する、人に見てもらう、朝と通勤で続ける。件数つきで7つの型にまとめています。
 
-[公務員技術者80人の合格体験記から見えた、技術士の受かり方のパターン](https://doboku-note.com/exam/pe-construction/guide/goukaku-pattern-koumuin?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-goukaku-shukei-2)
+[公務員技術者80人の合格体験記から見えた、技術士の受かり方のパターン](https://doboku-note.com/exam/pe-construction/guide/goukaku-pattern-koumuin?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-goukaku-shukei-2&utm_term=n93e8ebb0acba)
 
 最新の試験制度は、受験する年度の受験申込み案内で確かめてください。
 

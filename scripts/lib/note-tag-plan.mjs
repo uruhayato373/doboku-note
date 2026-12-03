@@ -3,11 +3,15 @@
 // note-sync-tags が使う。ライブ（note API の hashtag_notes）と原稿を突き合わせ、
 //   missing … 原稿にあってライブに無い
 //   extra   … ライブにあって原稿に無い（prune のときだけ削除対象）
-//   addable … missing のうち上限 99 に収まる分（prune なら extra を消した後の空きで数える）
-// を返す。note は上限 99 を超える保存を全体ごと拒否するため、addable は必ず上限内に切る。
+//   addable … missing のうち上限に収まる分（prune なら extra を消した後の空きで数える）
+// を返す。note は上限を超える保存を全体ごと拒否するため、addable は必ず上限内に切る。
 import { escapeRegExp } from './regexp-escape.mjs';
 
-export const NOTE_TAG_CAP = 99;
+// 1 記事のハッシュタグの上限。2026-12-03 に note が 99 から 30 へ下げた（保存の PUT が 422「1つの記事につき、ハッシュタグは30個までのみ登録できます」）。
+// 上限を超えると「投稿する」「更新する」を押しても画面に何も出ずに保存されない。
+export const NOTE_TAG_CAP = 30;
+// 原稿とライブのタグの下限（上限が 30 になったので、上限の 3 分の 2 を最低線にする）
+export const NOTE_TAG_MIN = 20;
 
 // note のタグは大文字小文字を区別しない（原稿 GX を足してもライブは既存の gx のまま・2026-09-23 実測）。
 // 比較はこのキーで行い、大文字小文字だけの違いは「一致」とみなす（消して足し直しても変わらないため）。

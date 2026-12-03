@@ -50,6 +50,7 @@ import { todayJst } from '../lib/jst-date.mjs';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { NOTE_PLACEHOLDER_RE } from '../lib/note-publication-state.mjs';
+import { NOTE_TAG_CAP } from '../lib/note-tag-plan.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { stripHtmlComments } from '../lib/strip-markup.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
@@ -123,7 +124,9 @@ const cover = await (async () => {
 })();
 const tagsCandidates = [typeSuffix && join(dir, `hashtags-${typeSuffix}.txt`), join(dir, 'hashtags.txt')].filter(Boolean);
 const tagsFile = tagsCandidates.find(existsSync);
-const tags = tagsFile ? readFileSync(tagsFile, 'utf8').split(/\r?\n/).map((s) => s.trim().replace(/^#/, '')).filter(Boolean).slice(0, 99) : [];
+const tags = tagsFile ? readFileSync(tagsFile, 'utf8').split(/\r?\n/).map((s) => s.trim().replace(/^#/, '')).filter(Boolean) : [];
+// note は上限を超えるタグの記事を保存しない（画面には何も出ない）。黙って切らずに原稿を直させる
+if (tags.length > NOTE_TAG_CAP) { console.error(`ABORT: ${relative(ROOT, tagsFile)} のタグが ${tags.length} 個。note の上限 ${NOTE_TAG_CAP} 個以内に減らしてから公開する`); process.exit(1); }
 const isPaid = notePricing === 'paid' && price > 0;
 // メンバーシップ限定公開（2026-08-06 実装）。note の公開設定は「記事タイプ=無料」のまま
 // 「記事の追加 → メンバーシップ」タブで公開範囲を選ぶ二段構えで、有料(is_paid)とは別軸。
@@ -648,16 +651,33 @@ try {
     // --- 即時公開（既存）---
     const submit = page.getByRole('button', { name: '投稿する', exact: true });
     if (await submit.count()) {
-      await submit.first().click(); await sleep(5000);
-      const close = page.getByRole('button', { name: '閉じる' }); if (await close.count()) { await close.first().click(); await sleep(1500); }
-      publishedUrl = page.url();
-      console.log('[12] 投稿する clicked → published:', publishedUrl);
-      writeBack(publishedUrl, todayJst());
+      // 押した後に公開の画面を離れたか（「投稿する」が消えたか）で確かめる。保存を拒否されると画面に何も出ずに残る
+      // （2026-12-03: タグの上限超過の 422 で、押したのに下書きのまま frontmatter に published を書いた）
+      let posted = false;
+      for (let attempt = 0; attempt < 2 && !posted; attempt++) {
+        await submit.first().click();
+        for (let i = 0; i < 10 && !posted; i++) { await sleep(1000); posted = !(await submit.count()); }
+      }
+      if (!posted) {
+        await page.screenshot({ path: join(ROOT, '.tmp/np-not-posted.png') }).catch(() => {});
+        console.error('[12] FAIL: 「投稿する」を押しても公開の画面を離れない（note が保存を拒否）→ 公開されていない。frontmatter は書かない');
+        process.exitCode = 3;
+      }
+      const close = page.getByRole('button', { name: '閉じる' }); if (posted && await close.count()) { await close.first().click(); await sleep(1500); }
+      publishedUrl = posted ? page.url() : null;
+      if (posted) console.log('[12] 投稿する clicked → published:', publishedUrl);
+      if (posted) writeBack(publishedUrl, todayJst());
       // [13] 公開後 API 実体検証: URL見出し / 空引用 / 画像の欠落・過多 / 太字記号 / 存在しないサイトリンク（偽成功ガードの一部）
-      const pubId = (publishedUrl.match(/n[0-9a-f]{12}/) || [])[0];
+      const pubId = ((publishedUrl || '').match(/n[0-9a-f]{12}/) || [])[0];
       if (pubId) {
-        const chk = await assertLiveBody(pubId, { expectedImgs, paid: isPaid, minFreeChars, sourceUrls: extractSourceUrls(body) });
-        if (chk.fetchError) console.log(`[13] WARN: API検証未達（${chk.fetchError}）→ 手動確認: curl --ssl-no-revoke https://note.com/api/v3/notes/${pubId}`);
+        const check = () => assertLiveBody(pubId, { expectedImgs, paid: isPaid, minFreeChars, sourceUrls: extractSourceUrls(body) });
+        let chk = await check();
+        // 公開 API が not_found＝公開されていない（「投稿する」が効かず下書きのまま・幻 noteId）。反映待ちを 1 分見てから落とす
+        for (let i = 0; i < 4 && /^not_found/.test(chk.fetchError || ''); i++) { await sleep(15000); chk = await check(); }
+        if (/^not_found/.test(chk.fetchError || '')) {
+          console.error(`[13] FAIL: 公開 API に ${pubId} が無い（not_found）。下書きのまま公開されていない。frontmatter の noteUrl・noteId・notePublishedAt・noteStatus を戻して再公開する`);
+          process.exitCode = 2;
+        } else if (chk.fetchError) console.log(`[13] WARN: API検証未達（${chk.fetchError}）→ 手動確認: curl --ssl-no-revoke https://note.com/api/v3/notes/${pubId}`);
         else if (!chk.ok) {
           console.error(`[13] FAIL: 公開本文に不整合: ${formatLiveIssues(chk, expectedImgs)} → note-update-body --commit で修復`); process.exitCode = 2;
         } else console.log(`[13] API 実体検証 OK（URL見出し0 空引用0 太字記号0 リンク切れ0 img=${chk.imgLive}）`);

@@ -47,7 +47,19 @@ export function isUnmeasurable(data) {
 }
 
 /**
- * public API の data をそのまま取る（curl 経路・リトライ付き）。取れなければ { data: null, error }。
+ * public API の応答（JSON 文字列）を { data, error } にする。
+ * 記事が無い（公開されていない）とき note は 404 で `{"error":{"type":"not_found"}}` を返す。
+ * これを空の data として扱うと、本文 0 字の「破損なし」に見えて公開の偽成功を通す（2026-12-03 実測・ncb27fb31a190）。
+ */
+export function parseNoteApiResponse(out) {
+  const json = JSON.parse(out);
+  if (json?.error) return { data: null, error: `${json.error.type || 'error'}: ${json.error.message || ''}`.trim() };
+  if (!json?.data) return { data: null, error: 'no data' };
+  return { data: json.data, error: null };
+}
+
+/**
+ * public API の data をそのまま取る（curl 経路・リトライ付き）。取れなければ { data: null, error }（未公開の 404 も error）。
  * 生の項目（remained_file_num・eyecatch など）が要る検査は check-note-public-view が使う。
  */
 export async function fetchNoteData(noteId, { retries = 2, delayMs = 3000 } = {}) {
@@ -60,7 +72,12 @@ export async function fetchNoteData(noteId, { retries = 2, delayMs = 3000 } = {}
     ], { encoding: 'utf-8', maxBuffer: 32 * 1024 * 1024 });
     const out = (r.stdout || '').trim();
     if (out.startsWith('{')) {
-      try { return { data: JSON.parse(out)?.data || {}, error: null }; } catch (e) { lastErr = `parse: ${String(e.message || e)}`; }
+      try {
+        const parsed = parseNoteApiResponse(out);
+        // not_found は再試行しても変わらない（公開直後の反映待ちは呼び出し側が待つ）
+        if (parsed.data || /^not_found/.test(parsed.error)) return parsed;
+        lastErr = parsed.error;
+      } catch (e) { lastErr = `parse: ${String(e.message || e)}`; }
     } else {
       lastErr = (r.stderr || '').trim().split('\n')[0] || `non-json (${out.slice(0, 40)})`;
     }

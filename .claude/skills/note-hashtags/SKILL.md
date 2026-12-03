@@ -2,14 +2,14 @@
 name: note-hashtags
 category: social
 description: >
-  note 公開用ドラフトからハッシュタグ（上限99個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags].
+  note 公開用ドラフトからハッシュタグ（上限30個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags].
 user-invocable: true
 domain: product
 ---
 
-# /note-hashtags — note ハッシュタグ 99 個生成
+# /note-hashtags — note ハッシュタグ 30 個生成
 
-note.com は記事 1 本に最大 99 個までハッシュタグを設定でき、検索流入の主要導線。本スキルは記事内容を解析して上限まで活用したリストを生成し、`{article_dir}/hashtags.txt` に保存する。
+note.com は記事 1 本に最大 30 個までハッシュタグを設定でき（2026-12-03 に 99 から下がった。超えると公開も更新も保存されない）、検索流入の主要導線。本スキルは記事内容を解析して上限まで活用したリストを生成し、`{article_dir}/hashtags.txt` に保存する。
 
 ## 引数
 
@@ -21,7 +21,7 @@ note.com は記事 1 本に最大 99 個までハッシュタグを設定でき�
 |---|---|
 | `{slug}` | 対象記事ディレクトリ名（例: `総監択一式17年分分析`）。slug の先頭一致でも解決可 |
 | `--article {suffix}` | 対象 article ファイルのサフィックス（例: `--article II1` → `article-II1.md` を解析して `hashtags-II1.txt` を出力）。省略時は `article.md` → `hashtags.txt` |
-| `--max N` | 上限を 99 から N 個に縮める（既定: 99） |
+| `--max N` | 上限を 30 から N 個に縮める（既定: 30） |
 
 ## 出力ファイル
 
@@ -44,7 +44,7 @@ note.com は記事 1 本に最大 99 個までハッシュタグを設定でき�
 - コメント・空行・グループ区切り **禁止**
 - 重複禁止（大文字小文字違いも同じタグ。note は区別しない）
 - `-` `.` `/` を含むタグ禁止（note のタグ欄が受け付けず、ライブと永久にずれる）。`_` に置き換える（`i_Construction`・`BIM_CIM`・`地方創生2_0`）。`check-note-hashtags` が止める
-- 行数は 99 以下（既定）
+- 行数は 20〜30（`NOTE_TAG_MIN`〜`NOTE_TAG_CAP`・`scripts/lib/note-tag-plan.mjs`）
 - 改行コードはプロジェクト標準（macOS は LF）
 
 ## 生成ロジック
@@ -105,7 +105,7 @@ grep -oE '\*\*[^*]+\*\*' "$F" | sort -u
 1. 該当する全テンプレートを結合
 2. 内部リンク slug から派生ハッシュタグを追加
 3. **重複削除**（同一文字列）
-4. 99 個（または `--max N`）を超える場合は **記事特有キーワード優先** で残す（コアテンプレートより記事独自シグナルを優先）
+4. 30 個（または `--max N`）を超える場合は **記事特有キーワード優先** で残す（コアテンプレートより記事独自シグナルを優先）
 5. 1 行 1 個で書き出し
 
 ### Step 4: 検証
@@ -119,7 +119,7 @@ echo "コメント: $(grep -cE '^#[[:space:]]' "$F")"
 echo "重複: $(sort "$F" | uniq -d | wc -l | tr -d ' ')"
 ```
 
-期待値: `総行数 == ハッシュタグ行数 ≤ 99 / 空行 0 / コメント 0 / 重複 0`。
+期待値: `総行数 == ハッシュタグ行数 20〜30 / 空行 0 / コメント 0 / 重複 0`。
 
 ## 報告フォーマット
 
@@ -129,7 +129,7 @@ echo "重複: $(sort "$F" | uniq -d | wc -l | tr -d ' ')"
 対象: content/note/{slug}/article.md
 出力: content/note/{slug}/hashtags.txt
 
-生成タグ: N 個（上限 99）
+生成タグ: N 個（上限 30）
 内訳:
 - コアテンプレート: M 個
 - 記事特有: K 個（slug から N 個抽出）
@@ -143,7 +143,7 @@ echo "重複: $(sort "$F" | uniq -d | wc -l | tr -d ' ')"
 |---|---|
 | `/social-post note ...` | note 本文の **生成** |
 | `/note-hashtags` | note ハッシュタグの **生成** |
-| `node scripts/note/backfill-note-hashtags.mjs` | 既存の hashtags.txt が 90 個未満のとき、同じマガジン・同じ資格の実在タグから補う（新語は作らない） |
+| `node scripts/note/backfill-note-hashtags.mjs` | 既存の hashtags.txt が 20 個未満のとき、同じマガジン・同じ資格の実在タグから補う（新語は作らない） |
 | `/note-prepublish-review` | 公開前統合チェック（hashtags.txt 存在を Phase 1 で検証） |
 | `note-link-injector` agent | 本文へのリンク注入 |
 
@@ -152,7 +152,7 @@ echo "重複: $(sort "$F" | uniq -d | wc -l | tr -d ' ')"
 - **対象は `content/note/` 配下のみ**
 - **既存 hashtags.txt があれば上書き**（バックアップは取らない、git で履歴管理）
 - **記事 1 本ずつ実行**（バルク非対応）。**バルクで記事を作るワークフロー（学科ライン・想定工事バンク等）は、各記事へ本スキルを必ず回す**。省くと 10 個等の過少 hashtags.txt が公開に到達する（2026-07-05、civil 二次学科13本が10個・LP がライブ3個で発覚）。
-- **過少生成ガード（二段）**: ①`check-note-3set.mjs`（`note-lint` pre-commit）が公開状態の `hashtags.txt` のタグ数 `< MIN_TAGS`（既定 40）を BLOCK。②**`check-note-hashtags.mjs`（pre-commit `--staged` ＋ CI 全量）が 90 個未満を BLOCK**（2026-07 新設・下限を90へ強制。有効レンジ 90〜99）。存在だけでなく個数も強制。真実源 [content-principles.md](../../knowledge/reference/content-principles.md) §14-d
-- **公開済み記事へのタグ差分追加**: `scripts/note/note-sync-tags.mjs`（本文非破壊・note上限99・不足分をlive照合で追加）。ライブが上限99で埋まり足せないときは `--prune` で原稿に無いタグを外してから足す。下記「公開後のライブ反映は手動」の自動化版
+- **個数ガード（二段）**: ①`check-note-3set.mjs`（`note-lint` pre-commit）が公開状態の `hashtags.txt` のタグ数 20 未満を BLOCK。②`check-note-hashtags.mjs`（pre-commit `--staged` ＋ CI 全量）が 20 個未満を BLOCK し、staged の原稿は上限 30 超えも BLOCK（上限前の 90〜99 個の既存原稿は全量では数だけ出す）。真実源 [content-principles.md](../../knowledge/reference/content-principles.md) §14-d
+- **公開済み記事へのタグ差分追加**: `scripts/note/note-sync-tags.mjs`（本文非破壊・note上限30・不足分をlive照合で追加）。ライブが上限で埋まり足せないときは `--prune` で原稿に無いタグを外してから足す。下記「公開後のライブ反映は手動」の自動化版
 - **公開後のライブ反映は手動**: note は公開済み記事のハッシュタグ編集を「更新する」フローで保存しない（有料/限定記事で確認・2026-07-05）。`hashtags.txt` を note の編集画面で全選択コピペ → 更新するのが確実
 - **slug → hashtag マップは本ファイルが真実源**。新カテゴリ・新キーワードを追加するときは本 SKILL.md を編集
