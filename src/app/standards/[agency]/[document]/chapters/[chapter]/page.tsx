@@ -22,6 +22,8 @@ import StandardChapterPager from '@/components/standards/StandardChapterPager';
 import QualificationBridge from '@/components/ui/QualificationBridge/QualificationBridge';
 import { StandardsEndBanner, StandardsInlineBanner } from '@/components/standards/StandardsAffiliateBanners';
 import { planInlineSlots, withInlineSlots } from '@/lib/standards-inline-slots.mjs';
+import { linkStandardClauses } from '@/lib/standards-clause-resolver';
+import StandardClauseLink from '@/components/standards/StandardClauseLink';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
 import rehypeHeadingIds from '@/lib/rehype-heading-ids';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
@@ -135,6 +137,8 @@ export default async function StandardChapterPage({ params }: { params: Promise<
     table: StandardScrollTable,
     // 実際に置く面だけを渡し、短い章でピクセルの持ち主が消えないようにする
     StandardsInlineBanner: ({ slot }: { slot: string }) => <StandardsInlineBanner slot={slot} inlineSlots={inlineSlots} />,
+    // 本文中の条文の参照（第1編1-1-1-22 など）のリンク（linkStandardClauses が置く）
+    StandardClauseLink,
   };
 
   return (
@@ -185,7 +189,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
             <div className="mt-7">
               {preamble && (
                 <div className="prose-blog mb-6">
-                  <SafeMdx source={preamble} components={components} options={mdxOptions} />
+                  <SafeMdx source={linkStandardClauses(entry, preamble)} components={components} options={mdxOptions} />
                 </div>
               )}
               <StandardSectionIndex document={entry} chapter={target} />
@@ -195,7 +199,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
               className="prose-blog mt-7 [&>h2:first-child]:mt-0"
               data-standards-chapter={target.chapterId}
             >
-              <SafeMdx source={withInlineSlots(markdown)} components={components} options={mdxOptions} />
+              <SafeMdx source={withInlineSlots(linkStandardClauses(entry, markdown))} components={components} options={mdxOptions} />
             </div>
           )}
 
