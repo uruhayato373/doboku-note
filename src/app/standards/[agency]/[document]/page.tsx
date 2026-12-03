@@ -23,6 +23,7 @@ import {
   groupChaptersByBook,
   standardChapterHeading,
   standardChapterPath,
+  standardChapterRegionalLabel,
 } from '@/lib/standards-articles';
 import { getTopicsForStandardDocument } from '@/lib/topics';
 import { buildStandardDocumentStructuredData } from '@/lib/standards-structured-data';
@@ -111,7 +112,7 @@ export default async function StandardDocumentPage({ params }: { params: Promise
                       key={chapter.chapterId}
                       href={standardChapterPath(entry, chapter)}
                       title={standardChapterHeading(chapter)}
-                      meta={`${chapter.sections.length}節`}
+                      meta={[standardChapterRegionalLabel(entry, chapter), `${chapter.sections.length}節`].filter(Boolean).join(' · ')}
                       tone="ink"
                       arrow
                       data={{ 'data-cta': 'nav', 'data-cta-label': 'standards-chapter' }}

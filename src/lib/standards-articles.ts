@@ -277,6 +277,22 @@ export function isStandardChapterIndexable(
   return [...(row.changedChapterIds ?? []), ...(row.amendedChapterIds ?? [])].includes(chapter.chapterId);
 }
 
+/**
+ * 共通仕様書の文書ページの章の一覧に添える印。国交省版（正本）と違う章は「違いあり」、局の訂正・追加のある章は
+ * 「訂正・追加あり」、国交省版へまとめる章は「国交省版」。国交省版そのもの・共通仕様書以外は null。
+ */
+export function standardChapterRegionalLabel(
+  document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
+  chapter: Pick<StandardChapter, 'chapterId'>,
+): string | null {
+  const row = (comparisonJson as { rows: Array<{ agencyId: string; documentId: string; status: string; changedChapterIds?: string[]; amendedChapterIds?: string[] }> }).rows
+    .find((entry) => entry.agencyId === document.agencyId && entry.documentId === document.documentId);
+  if (!row || (row.status !== 'different' && row.status !== 'identical')) return null;
+  if (row.changedChapterIds?.includes(chapter.chapterId)) return '違いあり';
+  if (row.amendedChapterIds?.includes(chapter.chapterId)) return '訂正・追加あり';
+  return hasOwnStandardChapterPage(document, chapter) ? null : '国交省版';
+}
+
 /** 国交省版と本文がすべて同じ文書か。章ページは作らず、国交省版へまとめる（standards-chapter-merge.mjs） */
 export function isStandardChapterMerged(agencyId: string, documentId: string): boolean {
   return isMergedChapterDocument(comparisonJson, agencyId, documentId);

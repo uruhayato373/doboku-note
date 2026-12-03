@@ -1,13 +1,12 @@
 import Link from 'next/link';
 import comparisonJson from '@/../content/site/standards-articles/comparison.json';
-import { getStandardChapters, standardChapterHeading, standardChapterPath } from '@/lib/standards-articles';
 import { getStandardDocument, standardDocumentPath, type StandardDocument } from '@/lib/standards';
 
 /**
  * 共通仕様書の文書ページの冒頭に出す「国交省版（正本）との関係」（2026-12-03・国交省版を正本にした作り直し）。
  *   国交省版 … 各地方整備局がこの版をそのまま使うか、一部を変えているか（局ごと）
  *   同じ局   … 本文が国交省版と同じこと。章は国交省版のページで読む
- *   違う局   … 国交省版と違う章・訂正・追加を差し込んだ章だけを挙げ、それ以外は国交省版
+ *   違う局   … 国交省版と違う章だけを局の版で載せること（章ごとの印は文書ページの章の一覧・standardChapterRegionalLabel）
  * 判定は comparison.json（条ごとの比較・build-standards-comparison）。共通仕様書以外の文書には出さない。
  */
 type Row = {
@@ -19,20 +18,6 @@ const rows = (comparisonJson as unknown as { rows: Row[]; baseline: string }).ro
 const [baseAgency = 'mlit', baseDocument = 'common'] = (comparisonJson as unknown as { baseline: string }).baseline.split('/');
 const linkClass = 'text-(--accent) underline underline-offset-4';
 const boxClass = 'mt-4 mb-8 rounded-card-sm border border-(--rule-soft) px-4 py-3 text-[14px] leading-[1.8] text-(--ink-body) dark:border-(--rule-soft)';
-
-function chapterLinks(row: Row, ids: string[]) {
-  const document = getStandardDocument(row.agencyId, row.documentId);
-  const chapters = getStandardChapters(row.agencyId, row.documentId).filter((c) => ids.includes(c.chapterId));
-  if (!document) return null;
-  return chapters.map((chapter, index) => (
-    <span key={chapter.chapterId}>
-      {index > 0 && '・'}
-      <Link href={standardChapterPath(document, chapter)} data-cta="nav" data-cta-label="standards-regional-relation" className={linkClass}>
-        {standardChapterHeading(chapter)}
-      </Link>
-    </span>
-  ));
-}
 
 export default function StandardRegionalRelation({ document }: { document: StandardDocument }) {
   if (document.role !== 'common') return null;
@@ -77,15 +62,14 @@ export default function StandardRegionalRelation({ document }: { document: Stand
   if (changed.length === 0 && amended.length === 0) {
     return (
       <aside data-standards-regional-relation="same" className={boxClass}>
-        {document.agencyName}の土木工事共通仕様書は、{baseLink}と本文が同じです。章は国交省版のページで読めます。
+        {baseLink}と本文が同じです。章は国交省版のページで読めます。
       </aside>
     );
   }
+  // 一覧の前の説明は短く（check-standards-density の proseBeforeContent・60 字以下）。章ごとの違いは章の一覧の印で示す
   return (
     <aside data-standards-regional-relation="differ" className={boxClass}>
-      <p>{document.agencyName}の土木工事共通仕様書は、{baseLink}を土台にしています。国交省版と違うのは次の章だけで、ほかの章は国交省版のページで読めます。</p>
-      {changed.length > 0 && <p className="mt-1"><span className="font-bold text-(--ink)">文言が違う章：</span>{chapterLinks(row, changed)}</p>}
-      {amended.length > 0 && <p className="mt-1"><span className="font-bold text-(--ink)">局の訂正・追加がある章：</span>{chapterLinks(row, amended)}</p>}
+      {baseLink}と違う章だけを局の版で載せ、ほかは国交省版へ案内します。
     </aside>
   );
 }

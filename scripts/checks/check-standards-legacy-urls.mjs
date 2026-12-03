@@ -19,6 +19,7 @@ import { sleep } from '../lib/sleep.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { chapterHome } from '../../src/lib/standards-chapter-merge.mjs';
 import { datasetDir } from '../lib/datasets.mjs';
+import { isCliEntry } from '../lib/cli-run.mjs';
 
 const args = parseCliArgs({ live: { type: 'boolean' }, limit: { type: 'string' } });
 const ARTICLES = join(SITE_CONTENT_ROOT, 'standards-articles');
@@ -116,4 +117,4 @@ async function main() {
   process.exit(failures.length > 0 ? 1 : 0);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) await main();
+if (isCliEntry(import.meta.url)) await main();
