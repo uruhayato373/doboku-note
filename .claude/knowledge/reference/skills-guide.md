@@ -85,7 +85,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/ig-post-create` | sns | 退役したInstagram旧A/B過去問パックの生成仕様。現行の新規投稿には使わず、content/sns/instagram/README.md の個別登録を使う。 |
 | `/note-attach-pdf` | product | note 記事の本文末尾（有料記事は有料エリア内）に印刷用 PDF を添付するブラウザ CLI（既定 dry/probe・更新は --commit）。Use when user says "note記事にPDFを添付", "マガジンのPDFが未添付", "/note-attach-pdf". |
 | `/note-edit-magazine` | product | note 有料マガジンの設定と収録記事の単品価格を、note掲載文.txt（単一SoT）の値へ反映するブラウザ CLI（初回は --dry-run・保存後に API 検証）。Use when user says "note マガジン編集", "note 価格変更", "マガジン設定更新". |
-| `/note-hashtags` | product | note 公開用ドラフトからハッシュタグ（上限99個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags]. |
+| `/note-hashtags` | product | note 公開用ドラフトからハッシュタグ（上限30個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags]. |
 | `/note-magazine-add` | product | 既存の note 記事を有料マガジンへ収録するブラウザ CLI（差分は API から自動算出・既定 dry-run・実追加は --commit）。Use when user says "マガジンに記事を追加", "完全パックに収録", "マガジン収録". |
 | `/note-magazine-cover` | product | note 有料マガジンの見出し画像を _cover.png から設定するブラウザ CLI（既定 probe・保存は --commit）。Use when user says "noteマガジンのカバーを設定", "マガジン画像が未登録", "/note-magazine-cover". |
 | `/note-magazine-create` | product | note 有料マガジンを note掲載文.txt 駆動で新規作成する（編集は note-edit-magazine）。Use when user says [noteマガジン作成, note有料マガジンを作る, /note-magazine-create]. |

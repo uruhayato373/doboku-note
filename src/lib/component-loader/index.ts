@@ -12,6 +12,7 @@ const commonLoaders = {
   SpecSheetList: () => import("@/components/ui/SpecSheetList/SpecSheetList").then((m) => m.default),
   LinkCard: () => import("@/components/ui/LinkCard/LinkCard").then((m) => m.default),
   NoteLink: () => import("@/components/ui/NoteLink/NoteLink").then((m) => m.default),
+  NoteLinkGroup: () => import("@/components/ui/NoteLinkGroup/NoteLinkGroup").then((m) => m.default),
   MagazineInlineCard: () => import("@/components/ui/MagazineInlineCard/MagazineInlineCard").then((m) => m.default),
   MagazineCard: () => import("@/components/ui/MagazineCard/MagazineCard").then((m) => m.default),
   MagazineHeroCta: () => import("@/components/ui/MagazineHeroCta/MagazineHeroCta").then((m) => m.default),

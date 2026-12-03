@@ -753,7 +753,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kouzou-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.json#shorts/point-kouzou-1",
       "relatedTo": "pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -805,13 +805,14 @@
       "platform": {
         "id": "L10h3BPwm7g",
         "url": "https://www.youtube.com/watch?v=L10h3BPwm7g",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-comprehensive-management/cm-ochiru-answer-naoshikata/youtube.json#shorts/point-kouzou-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-03T22:19:02.625Z"
         },
         "relatedVideoId": "gjpQLbv7KGI",
-        "desiredRelatedVideoId": "gjpQLbv7KGI"
+        "desiredRelatedVideoId": "gjpQLbv7KGI",
+        "publishedAt": "2026-12-03T08:30:14.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -1419,7 +1420,7 @@
       "work": "hakusho-tsunagu-jitsuen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-comprehensive-management/hakusho-tsunagu-jitsuen/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/hakusho-tsunagu-jitsuen/youtube.longform/scene-001",
@@ -1481,11 +1482,12 @@
       "platform": {
         "id": "v4uJmsMI4Zk",
         "url": "https://www.youtube.com/watch?v=v4uJmsMI4Zk",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-comprehensive-management/hakusho-tsunagu-jitsuen/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-03T22:19:02.625Z"
+        },
+        "publishedAt": "2026-12-03T11:30:11.000Z"
       },
       "thumbnail": {
         "status": "set",

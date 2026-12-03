@@ -1563,7 +1563,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-wariburi-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2",
       "relatedTo": "pe-construction/pe-hissu1-konkyo-tsumikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1615,13 +1615,14 @@
       "platform": {
         "id": "6d6cKxJfbYk",
         "url": "https://www.youtube.com/watch?v=6d6cKxJfbYk",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-konkyo-tsumikata/youtube.json#shorts/point-wariburi-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-03T22:19:02.625Z"
         },
         "relatedVideoId": "sa2okjtyLl4",
-        "desiredRelatedVideoId": "sa2okjtyLl4"
+        "desiredRelatedVideoId": "sa2okjtyLl4",
+        "publishedAt": "2026-12-02T22:30:29.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -2010,7 +2011,7 @@
       "work": "pe-ii2-kakikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-ii2-kakikata/youtube.longform/cover",
         "scene-001": "pe-construction/pe-ii2-kakikata/youtube.longform/scene-001",
@@ -2071,11 +2072,12 @@
       "platform": {
         "id": "XYu8FAp6xQs",
         "url": "https://www.youtube.com/watch?v=XYu8FAp6xQs",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-ii2-kakikata/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-03T22:19:02.625Z"
+        },
+        "publishedAt": "2026-12-03T03:15:22.000Z"
       },
       "thumbnail": {
         "status": "set",

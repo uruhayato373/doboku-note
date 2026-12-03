@@ -35,6 +35,15 @@ npm run note-character-covers -- --filter 工程管理
 - 人物は右端へ縦横比を保って収める。人物は補助要素なので狭いカードでは腕や小物が切れてもよいが、顔を残す。左右反転はしない。
 - コピーは原稿の`cover`／`coverTitle`と既存マガジン定義から取る。補完する定義は[設定](../../../config/note-covers.json)に限定する。公開URL・価格は販売カタログから確認し、ここへ複製しない。
 
+## Codex の POP 見出し画像（記事・2026-12-03 から新しい記事の既定）
+
+2026-12-03 に運営者が note の表紙を Codex に統一すると決めた。新しく公開する記事から Codex で文字まで描いた POP 画像にし、公開済みの記事は売上・閲覧の多い順に差し替える（一度に全件は作り直さない）。作り方は `npm run note-pop-cover`（[CLI](../../../scripts/note/note-pop-cover.mjs)）の 2 段:
+
+1. `npm run note-pop-cover -- --article <記事のパスの一部>` … 原稿の `cover:` の文言（下の「文言」と同じ欄。左下の帯だけ任意の `badge` で変えられる・既定は「<肩書>が解説」・`badge: false` で帯を描かない。場面と姿勢は任意の `scene`・`pose`）から指示を組み、候補と確認用の画像を `.tmp/note-pop/` に出す。価格・合格の保証の語、24 字を超える文字、主見出しの欠けは Codex を呼ぶ前に止まる。1280:670 から 2% を超えて外れた候補は採用できない（Codex は 1724×912 のように少しずれて返すので、2% 以内は描画のときにはみ出した側だけを中央で削る。文字と顔は上下 4%・左右 5% の内側に描かせている）
+2. 描く文字を 1 文字ずつ照合して（人か `ai-image-fidelity-auditor`）、`--adopt <記事> --candidate <png> --review "<確かめたこと>"` で採用する。画像は記事の `img/cover-pop.<sha8>.png`（Git 管理外・Drive vault の `note-article-cover-pop`）に置き、`cover.pop` にファイル名を、制作記録を記事のフォルダの `pop-image.json` に書く
+
+`cover.pop` のある記事は、上の表のどの入口も V5 の組版ではなくこの画像を 1280×670 にして使う（手元に無ければ Drive vault から読む）。`cover.pop` は入力ハッシュに入るので、採用・差し替えのあとの土曜の同期で note のカバーが登録し直される。指示文の部品は `config/image-generation.json` の `formats.note`・`prompts.notePop`（参照画像は承認済みのココナラ POP）。`cover.pop` の無い記事とマガジンは、これまでどおり V5 で描く。
+
 ## 写真カバー（マガジン・試験中）
 
 `config/note-covers.json` の `magazineText.<id>.photo` に元写真のファイル名を書いたマガジンは、先生の絵の代わりに、左に資格色の文字欄、右に Codex の写真を置く。文言は `magazineText` の正本を使う。元写真は `<magazineDir>/_cover-photo.png`（Git 管理外・Drive vault の `note-magazine-cover-photo`）で、作り直すと別の画像になるので原本として保存する。手元に無ければ Drive vault から読み、どちらにも無ければ生成を失敗させる。設定を `develop` へ入れると、次の note 同期で live のカバーが差し替わる。設計は [画像運用設計](../../../docs/operations/画像運用設計.md)。
@@ -62,7 +71,7 @@ note は同じ画像を表示面ごとに別の範囲で切る（出典: note �
 | card | 320×168 | リンクカード |
 | related | 中央974×670を160×110 | 人気・関連記事 |
 
-文言は frontmatter `cover:`（`variant: crop-safe-v4` は現行も必須の値で、V5 はこの文言フィールドを読む）に分解して書く。記事は `leadIn`（資格・対象 8〜18字）→ `headline`（主題 4〜8字）→ `hi`＋`hiSuffix`（数字・分類 合計2〜7字）→ `benefit`（読後価値 8〜15字）。マガジンは `config/note-covers.json` の `magazineText` に `qualifier` / `magazineName` / `proof` / `benefit` を書く。`chips` は描画されず、指定すると警告する。価格と自動で同期できない記事本数は画像へ入れない。人物・資格色・文字は決定論的レンダラーで描き、文字だけを画像生成に任せない（POP の生成経路は [キャラクターPOP画像方針](../reference/pop-image-policy.md)）。
+文言は frontmatter `cover:`（`variant: crop-safe-v4` は現行も必須の値で、V5 はこの文言フィールドを読む）に分解して書く。記事は `leadIn`（資格・対象 8〜18字）→ `headline`（主題 4〜8字）→ `hi`＋`hiSuffix`（数字・分類 合計2〜7字）→ `benefit`（読後価値 8〜15字）。マガジンは `config/note-covers.json` の `magazineText` に `qualifier` / `magazineName` / `proof` / `benefit` を書く。`chips` は描画されず、指定すると警告する。価格と自動で同期できない記事本数は画像へ入れない。V5 では人物・資格色・文字を決定論的レンダラーで描く。Codex の POP 見出し画像（上の節）は同じ文言を Codex に描かせ、採用の前に 1 文字ずつ照合する（POP の生成経路は [キャラクターPOP画像方針](../reference/pop-image-policy.md)）。
 
 ## ポーズの使い分け
 

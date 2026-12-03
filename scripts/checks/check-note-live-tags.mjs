@@ -34,10 +34,12 @@ import { fetchNote } from '../lib/note-api.mjs';
 import { MAX_FETCH_FAIL_RATE, fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { REPO_ROOT, NOTE_CONTENT_ROOT as ROOT, AGENT_CONFIG_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { NOTE_TAG_MIN } from '../lib/note-tag-plan.mjs';
 
 const CONFIG_PATH = join(AGENT_CONFIG_ROOT, 'note-live-tags-allow.json');
 const CONFIG = relative(REPO_ROOT, CONFIG_PATH).split('\\').join('/'); // 表示用（リポジトリからの相対）
-const GOAL = 90;
+// 下限は原稿と同じ（2026-12-03 に note の上限が 30 へ下がり、90 は入らなくなった）
+const GOAL = NOTE_TAG_MIN;
 const THROTTLE_MS = 250;
 
 const argv = process.argv.slice(2);

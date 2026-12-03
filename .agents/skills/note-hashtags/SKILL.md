@@ -2,7 +2,7 @@
 name: note-hashtags
 category: social
 description: >
-  note 公開用ドラフトからハッシュタグ（上限99個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags].
+  note 公開用ドラフトからハッシュタグ（上限30個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags].
 user-invocable: true
 domain: product
 ---
