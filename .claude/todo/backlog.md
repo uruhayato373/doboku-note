@@ -1045,6 +1045,7 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 - 章ページの 1 セッションあたりページ数（基線 1.07）と、`internal_nav_click` の label standards-related・standards-region・standards-entry-chapter
 - `qualification_bridge_*` の placement standards-bridge-sidebar
 - 転職アフィリエイトの配置ルール PL-0056〜0064 ごとの表示・クリック（`npm run report-career-funnel` の byRule）と A8・もしもの成果
+- 本文中に、章と内容が合う実務・試験の記事を 1 つ置く案（例: 近畿 1-3 → /practice/formwork-removal-timing・千 PV あたり 106 円）も判定のときに検討する。2026-12-03 の実測で、右の欄の試験・実務への線は表示 2,600 超でクリック 1、基準書の中の線（章・文書・目次）はクリック 336。本文の条文の参照は PR 1852 でリンクにした（効果は DN-1381）
 - 結果で、枠の数・案件・サイズを残すか減らすかを決め、affiliate-operations.md の裁定ログに書く
 
 完了条件: 上の数値と判断が裁定ログにあり、変えるなら配置ルールに until を入れて閉じている。
