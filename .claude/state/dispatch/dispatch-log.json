@@ -11503,6 +11503,26 @@
       "commit": "605d446d1dee",
       "verification": "R08manual_1.pdf を原本で確認・guide-fact-checker の指摘反映・lint-mdx-mobile・textlint・dev で2ページ200",
       "note": "todo-complete.mjs 経由で完了処理"
+    },
+    {
+      "id": "DN-1383",
+      "at": "2026-12-03",
+      "task": "技術士の合格体験記（再構成・note）の価格・表紙を決めて公開し、サイトの合格パターン記事へ NoteLink を足す",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "運営者の判断（2026-12-03）で、3 人 1 本の有料案を 1 人 1 本の無料短編 6 本へ置き換えた。後継は DN-1388"
+    },
+    {
+      "id": "DN-1385",
+      "at": "2026-12-03",
+      "task": "1級土木の合格体験記（再構成・note）の価格・表紙を決めて公開し、サイトの合格パターン記事へ NoteLink を足す",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "運営者の判断（2026-12-03）で、3 人 1 本の有料案を 1 人 1 本の無料短編 6 本へ置き換えた。後継は DN-1388"
     }
   ]
 }

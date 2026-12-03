@@ -296,16 +296,8 @@
 
 
 
-### [DN-1385] 1級土木の合格体験記（再構成・note）の価格・表紙を決めて公開し、サイトの合格パターン記事へ NoteLink を足す
-タグ: [領域:商品] [時期:2026-12] [種類:制作] [起票:2026-12-03]
-
-note 原稿 content/note/1級・2級土木/1級土木/公務員技術者の合格体験記-再構成/（draft: true）は価格・表紙が未決。技術士版 DN-1383 と同じ手順: (1) 価格を決めて frontmatter と台帳へ (2) 表紙 cover を指定 (3) 公開後、サイト記事 content/site/civil-construction-1/guide-goukaku-pattern-koumuin の「次のステップ」付近に URL 入りの NoteLink を置く（/images/note-links/*.webp の画像が要る）。完了条件: npm run note-unpublished から消え、check-note-link-cards が通る。
 
 
-### [DN-1383] 技術士の合格体験記（再構成・note）の価格・表紙を決めて公開し、サイトの合格パターン記事へ NoteLink を足す
-タグ: [領域:商品] [時期:2026-12] [種類:制作] [起票:2026-12-03]
-
-note 原稿 content/note/技術士建設部門/公務員技術者の合格体験記-再構成/（draft: true）は価格・表紙が未決。公開時に (1) 価格を決めて frontmatter と台帳へ (2) 表紙 cover を指定 (3) 公開後、サイト記事 content/site/pe-construction/goukaku-pattern-koumuin の「次のステップ」付近に URL 入りの NoteLink を置く（建設部門用の /images/note-links/*.webp が無いので画像を用意する）。完了条件: npm run note-unpublished から消え、check-note-link-cards が通る。
 
 
 ### [DN-1382] 基準書の章のタイトル・説明を、GSC の検索語に合わせて直す（鍵の登録後）
