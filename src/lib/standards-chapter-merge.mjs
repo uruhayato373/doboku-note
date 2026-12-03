@@ -6,7 +6,8 @@
 export const CHAPTER_BASELINE = { agencyId: 'kinki', documentId: 'common' };
 
 export function mergedChapterDocuments(comparison) {
-  return comparison.rows.filter((row) => row.status === 'identical');
+  // 本文が同じでも、地方の訂正・追加を差し込んだ文書（中国版）はまとめない。まとめると差し込みが画面に出ない
+  return comparison.rows.filter((row) => row.status === 'identical' && !(row.amendedChapterIds?.length > 0));
 }
 
 export function isMergedChapterDocument(comparison, agencyId, documentId) {
