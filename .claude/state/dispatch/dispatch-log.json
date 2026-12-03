@@ -11533,6 +11533,19 @@
       "executor": "claude-code",
       "outcome": "dropped",
       "note": "集計記事への書き直しで対象とタイトルが変わったため新カードへ RESEED。後継は DN-1389"
+    },
+    {
+      "id": "DN-1389",
+      "at": "2026-12-04",
+      "task": "サイトの合格パターン記事 2 本へ、合格体験記の集計記事（note・公開済み）6 本への NoteLink を足す",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ded8661ab0fc",
+      "verification": "check-note-link-cards が通り、dev サーバーで 2 ページとも 3 枚のカードが画像付きで出ることを確かめた",
+      "note": "合格パターン記事 2 本の次のステップに、集計記事 3 本ずつの NoteLink を足した（ded8661ab）"
     }
   ]
 }
