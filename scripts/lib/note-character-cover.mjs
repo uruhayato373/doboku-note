@@ -238,16 +238,60 @@ function magazineTypography(copy, measure) {
   };
 }
 
-/** 写真カバーの元写真。手元に無ければ Drive vault から読む（週次の同期は収集用の worktree で動く） */
-function magazinePhoto(root, input) {
-  const repoRel = `${input.magazineDir}/${input.cover.photo}`;
+/** 原本の画像（写真カバーの元写真・採用した POP 見出し画像）。手元に無ければ Drive vault から読む（週次の同期は収集用の worktree で動く） */
+function vaultBackedImage(root, repoRel, label) {
   const local = join(root, repoRel);
   if (existsSync(local)) return readFileSync(local);
   const cfg = loadDriveConfig();
   const group = driveGroupFor(repoRel, cfg);
   const { root: vaultRoot, reason } = resolveVaultRoot();
-  if (!group || !vaultRoot) throw new Error(`写真カバーの元写真が無い: ${repoRel}（${reason ?? 'group 未登録'}）`);
+  if (!group || !vaultRoot) throw new Error(`${label}が無い: ${repoRel}（${reason ?? 'group 未登録'}）`);
   return readFileSync(vaultAbsFor(vaultRoot, vaultRelFor(repoRel, group)));
+}
+
+const magazinePhoto = (root, input) => vaultBackedImage(root, `${input.magazineDir}/${input.cover.photo}`, '写真カバーの元写真');
+
+/** 左下の帯の既定（V5 の描画と Codex の POP の両方が使う）。肩書は資格ごとに上書きできる（note-cover-tokens.json exams.*.authority・既定は総監） */
+export function authorityBadge(input) {
+  const who = input.palette?.authority || '総監';
+  return input.magazine ? `${who}が制作` : `${who}が解説`;
+}
+
+/**
+ * POP 見出し画像の縦横比の許容。Codex は 1.91:1 を頼んでも 1724×912（1.89:1・1.06% ずれ）のように少しずれて返す（2026-12-03 実測）。
+ * 指示で文字と顔を上下 4%・左右 5% の内側に置かせているので、2% までのはみ出しは中央で削っても文字は切れない。
+ */
+const NOTE_POP_RATIO_TOLERANCE = 0.02;
+const canvasRatio = () => NOTE_CHARACTER_CANVAS.width / NOTE_CHARACTER_CANVAS.height;
+
+/** 生成された原本の縦横比が 1280:670 から許容の内か。外れたら引き伸ばさずに作り直す */
+export function notePopRatioOk(width, height) {
+  return Math.abs(width / height - canvasRatio()) / canvasRatio() <= NOTE_POP_RATIO_TOLERANCE;
+}
+
+/** 1280:670 に合わせて中央で削る範囲（はみ出した側だけ・許容の内なので文字の安全域には届かない） */
+export function notePopCropBox(width, height) {
+  if (width / height > canvasRatio()) {
+    const w = Math.round(height * canvasRatio());
+    return { left: Math.floor((width - w) / 2), top: 0, width: w, height };
+  }
+  const h = Math.round(width / canvasRatio());
+  return { left: 0, top: Math.floor((height - h) / 2), width, height: h };
+}
+
+/**
+ * 採用した POP 見出し画像（Codex で文字まで描いた原本・scripts/note/note-pop-cover.mjs）を 1280×670 にする。
+ * 縦横比は採用のときに許容の内を確かめている。ここでも外れていたら引き伸ばさずに止める。
+ */
+async function renderAdoptedPopCover(root, input) {
+  if (!input.popPath) throw new Error('cover.pop があるのに popPath が無い（note-cover-inventory の buildArticleTarget を通す）');
+  const source = vaultBackedImage(root, input.popPath, '採用した POP 見出し画像');
+  const meta = await sharp(source).metadata();
+  if (!notePopRatioOk(meta.width, meta.height)) throw new Error(`POP 見出し画像の縦横比が 1280:670 から外れている（${meta.width}×${meta.height}）: ${input.popPath}`);
+  const buffer = await sharp(source).extract(notePopCropBox(meta.width, meta.height))
+    .resize(NOTE_CHARACTER_CANVAS.width, NOTE_CHARACTER_CANVAS.height, { fit: 'fill', kernel: 'lanczos3' }).png().toBuffer();
+  return { buffer, copy: coverCopy(input), layout: null, pose: 'pop', poseReason: '採用した POP 見出し画像', characterBox: null,
+    sourceSha256: createHash('sha256').update(source).digest('hex'), measuredHeadlineNodes: [], measuredTextNodes: [] };
 }
 
 /** 写真カバー: 左に資格色の文字欄、右に写真。文字はマガジン一覧の帯（上下を切った範囲）に収める */
@@ -335,6 +379,7 @@ async function renderMagazineCharacterCover(root, input) {
 
 export async function renderNoteCharacterCover(root, input) {
   if (input.magazine) return renderMagazineCharacterCover(root, input);
+  if (input.cover?.pop) return renderAdoptedPopCover(root, input);
   const ctx = context(root);
   const measure = (text, size) => ctx.font.getAdvanceWidth(text, size);
   const copy = coverCopy(input);
@@ -363,9 +408,7 @@ export async function renderNoteCharacterCover(root, input) {
   const tint = /^#[0-9a-f]{6}$/i.test(band) ? `${band}18` : '#eaf2fa';
   const leadSize = fitted(copy.lead, ...leadFit(L));
   const leadWidth = Math.min(790, Math.max(490, Math.ceil(measure(copy.lead, leadSize) + 54)));
-  // 解説者の肩書は資格ごとに上書きできる（note-cover-tokens.json exams.*.authority・既定は総監）
-  const who = input.palette?.authority || '総監';
-  const authority = input.magazine ? `${who}が制作` : `${who}が解説`;
+  const authority = authorityBadge(input);
   const children = [
     at(0, 0, 1280, 670, [], { background: `linear-gradient(125deg, #ffffff 0%, #f8fafc 58%, ${tint} 100%)` }),
     at(10, 10, 1260, 650, [], { border: `5px solid ${band}`, borderRadius: 8 }),

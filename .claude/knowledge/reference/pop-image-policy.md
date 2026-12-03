@@ -44,6 +44,7 @@ Shortsの操作UI用安全域は、重要な文字と顔を避ける範囲とし
 - 同一商品・同一媒体の再出力は承認PNGをそのまま使う。ココナラは `node scripts/coconala/coconala-thumb.mjs --service coconala-tensaku-set` のように既存CLIでSHA照合してコピーできる。
 - 横長・縦長への展開は原本を参照して再配置する。完成PNGの引き伸ばし・文字や顔が切れる中央クロップで済ませない。noteの表示領域、SNSの操作UIと重ならない安全域は媒体側の正典に従う。
 - Kindle の表紙はすべて `npm run kindle-pop-cover`（[表紙ビルダー](../../../scripts/kindle-covers/README.md)）で作る。文字まで画像生成で描き、候補の生成 → 文字の 1 文字ずつの照合 → 採用の 2 段。文言は表紙 spec の `pop` が正本、制作記録は `content/kindle/books/<id>/pop-image.json`（2026-11-10 に C 系 12 冊の見本を運営者が承認し一本化）。
+- note の記事の表紙は、新しく公開する記事から `npm run note-pop-cover` で作る（2026-12-03 に運営者が Codex に統一すると決めた。文字まで画像生成で描き、候補 → 1 文字ずつの照合 → 採用の 2 段。公開済みは売上・閲覧の多い順に差し替える）。手順と描画の仕組みは [noteカバー](../design-system/note-cover-character-v5.md) の「Codex の POP 見出し画像」。
 - noteは [noteカバー](../design-system/note-cover-character-v5.md)、SNSは [SNS画像](./sns-image-policy.md)、ココナラは [運用](./coconala-operations.md) を参照する。寸法・公開コマンドをここへ重複管理しない。
 - 方針の適用と既存レンダラーの実装状況は別。既存CLIを実行するだけでPOP版になるとは扱わない。対応していなければ画像生成ツールで媒体別原稿を作るか、依頼された範囲でテンプレートを改修する。
 

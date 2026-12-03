@@ -53,6 +53,8 @@ export function buildArticleTarget(sourceRoot, absPath, { tokens, config, regist
   const title = data.title || content.match(/^#\s+(.+)$/m)?.[1];
   const suffix = absPath.match(/[/\\]article(-[^/\\]+)?\.md$/)?.[1] || '';
   const imagePath = toPosix(relative(sourceRoot, join(dirname(absPath), 'img', `cover${suffix}.png`)));
+  // 採用した POP 見出し画像（cover.pop）がある記事だけ、その置き場を入力に足す（無い記事の入力ハッシュは変えない＝再登録を起こさない）
+  const pop = data.cover?.pop ? { popPath: toPosix(relative(sourceRoot, join(dirname(absPath), 'img', String(data.cover.pop)))) } : {};
   return {
     key: source, kind: 'article', source, sourceSha256: hashBytes(raw), imagePath,
     previousImageSha256: existsSync(join(sourceRoot, imagePath)) ? hashBytes(readFileSync(join(sourceRoot, imagePath))) : null,
@@ -61,6 +63,7 @@ export function buildArticleTarget(sourceRoot, absPath, { tokens, config, regist
     input: {
       cover: { ...data.cover, ...config.articleOverrides[source] }, coverTitle: data.coverTitle, title, examKey, category: coverExamNames(examKey, { registry, tokens })?.badge,
       palette: { band: exam[data.cover?.tone || (data.notePricing === 'paid' ? 'deep' : 'base')] || exam.base, authority: exam.authority },
+      ...pop,
     },
   };
 }

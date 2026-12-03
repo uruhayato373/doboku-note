@@ -349,6 +349,22 @@
       "reason": "note マガジンの写真カバーの元写真。作り直すと別の画像になるので原本として保存する。カバーの描画が使う。"
     },
     {
+      "id": "note-article-cover-pop",
+      "status": "active",
+      "audience": "human",
+      "match": {
+        "pathRegex": "^content/note/.+/img/cover-pop(-[^/]+)?\\.[0-9a-f]{8}\\.png$"
+      },
+      "vaultDir": "制作物/note記事カバーPOP",
+      "keyFrom": "stripPrefix:content/note/",
+      "regenerable": false,
+      "generator": "Codex（scripts/note/note-pop-cover.mjs）",
+      "requiredBy": [
+        "scripts/lib/note-character-cover.mjs"
+      ],
+      "reason": "note 記事の POP 見出し画像（Codex で文字まで描いて採用した原本）。作り直すと別の画像になるので原本として保存する。カバーの描画と週次の同期が使う。"
+    },
+    {
       "id": "note-cover-pop-preview",
       "status": "active",
       "audience": "human",

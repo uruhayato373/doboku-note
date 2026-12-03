@@ -43,6 +43,12 @@
       "minWidth": 960,
       "bottomZone": 0,
       "frame": "媒体: Kindle電子書籍の表紙。縦長 5:8（1600×2560相当）。出力画像は幅:高さ＝5:8（例 992×1586）で作る。2:3（1024×1536）・3:4・正方形は採用できないので出さない。Amazonの検索結果の小さなサムネイル（幅約136px）でも題名・丸い印・帯の文字が読める構成にする。背景は四辺まで連続させ、無地の余白帯を作らない。人物の身体と文字を画面の端で切らない。"
+    },
+    "note": {
+      "width": 1280,
+      "height": 670,
+      "bottomZone": 0,
+      "frame": "媒体: noteの記事の見出し画像。横長 1.91:1（1280×670相当）。出力画像は幅:高さ＝1.91:1（例 1536×804）で作る。3:2（1536×1024）・16:9・4:3・正方形は採用できないので出さない。noteの一覧の小さなカード（幅約320px）でも主見出しが読める構成にする。意味ある文字と顔は左右5%・上下4%の内側に置く。背景は四辺まで連続させ、無地の余白帯を作らない。人物の身体と文字を画面の端で切らない。"
     }
   },
   "routes": [
@@ -79,6 +85,13 @@
       "label": "Kindle の表紙（POP・文字まで生成）",
       "kind": "script",
       "entry": "scripts/kindle-covers/build-pop-cover.mjs",
+      "audit": "ai-image-fidelity-auditor"
+    },
+    {
+      "id": "note-pop-cover",
+      "label": "note 記事の見出し画像（POP・文字まで生成）",
+      "kind": "script",
+      "entry": "scripts/note/note-pop-cover.mjs",
       "audit": "ai-image-fidelity-auditor"
     },
     {
@@ -172,6 +185,27 @@
           "motif": "橋梁・河川・道路インフラの俯瞰的な抽象ライン"
         }
       ]
+    },
+    "notePop": {
+      "lines": [
+        "添付の承認済みPOP画像は、先生の同一性と、文字組・帯・強調の意匠の参考にだけ使う。添付の文字・商品名・背景の構図は写さず、下の文字と場面で描き直す。doboku-noteの資格学習用のnote記事の見出し画像を作る。",
+        "{frame}",
+        "最上部の資格名の帯（左寄せ・太字・資格の主色の地に白文字）: 「{lead}」。",
+        "最も大きく見せる主見出し（左側に1〜2行・資格の濃色の極太文字に白い縁取り）: 「{headline}」。",
+        "{proofLine}",
+        "{benefitLine}",
+        "{badgeLine}",
+        "文字列は上記の指定どおりだけ。{textRule}評価の星も入れない。",
+        "{popStyle}資格の色は{palette}。",
+        "背景は{scene}の明るいイラストで、四辺まで連続させる。文字の後ろは明るく単純にして、文字を大きくする。",
+        "参照画像の先生を右側に、{pose}で描く。{teacherIdentity}{teacherBody}文字と人物の顔を重ねない。"
+      ],
+      "proofLine": "主見出しの下に、赤い極太文字で強調: 「{proof}」。",
+      "benefitLine": "その下に、資格の濃色の地に白文字の角丸の帯: 「{benefit}」。",
+      "badgeLine": "左下の黄色の帯に資格の濃色の文字: 「{badge}」。",
+      "defaultScene": "日本の土木現場（資格と記事の主題に合う工種）",
+      "defaultPose": "読者に指さして説明するポーズ",
+      "reference": "content/coconala/assets/pop-20260927/thumb-1kyu-full-pdf.png"
     }
   }
 }
