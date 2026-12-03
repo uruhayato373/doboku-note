@@ -764,10 +764,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-kadai-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.json#shorts/point-kadai-1",
       "relatedTo": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.short.point-kadai-1/video",
+        "cover": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.short.point-kadai-1/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.short.point-kadai-1/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.short.point-kadai-1/subtitles"
+      },
+      "publishAt": "2026-12-06T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-03T23:04:02.143Z",
+          "digest": "2c88357c41900b98675ed088a06b3f25044f0afcae21187095342bd18336ddb6"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-03T23:04:02.143Z",
+        "contentSha256": "f6667dfa6cbb8e49bb6bad6fe4abee19f65607d1d21c2ea878b687e178b59eb9"
+      },
+      "times": {
+        "rendered": "2026-12-03T23:04:02.339Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.short.point-okiba-2",
