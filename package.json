@@ -463,6 +463,7 @@
     "tighten-ratchets": "node scripts/ops/tighten-ratchets.mjs",
     "lint": "eslint src/",
     "note-account-name": "node scripts/note/note-account-name.mjs",
+    "note-profile-bio": "node scripts/note/note-profile-bio.mjs",
     "note-append-cta": "node scripts/note/note-append-cta.mjs",
     "note-append-list-links": "node scripts/note/note-append-list-links.mjs",
     "note-update-partial": "node scripts/note/note-update-partial.mjs",
