@@ -93782,6 +93782,19 @@
       "width": 1200,
       "height": 630,
       "srcHash": "54b44afc94d69c52"
+    },
+    "content/site/concrete-diagnostician/guide-juken-tejun/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/concrete-diagnostician/guide-juken-tejun/ogp.png",
+      "sha256": "0fb6864bc0c65e7c48bc893240c7f1011c80fc312af2a42c99960d3f6eac2535",
+      "bytes": 529728,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-03T06:53:51.720Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "d8882a845e835da7"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
