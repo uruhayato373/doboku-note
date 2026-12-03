@@ -6,11 +6,11 @@
   "scope": "MLIT regional civil-works common specifications and bureau companion/Hikkei-equivalent documents",
   "totals": {
     "agencies": 11,
-    "documents": 73,
+    "documents": 74,
     "pages": 11378,
     "parts": 280,
     "sourceBytes": 204338303,
-    "markdownBytes": 32858007,
+    "markdownBytes": 34345757,
     "replacementCharacters": 0,
     "visualReviewedPages": 939,
     "pendingVisualPages": 0,
@@ -20,7 +20,7 @@
     {
       "agencyId": "mlit",
       "agencyName": "国土交通省",
-      "documentCount": 1,
+      "documentCount": 2,
       "pages": 269,
       "partCount": 6
     },
@@ -4199,6 +4199,28 @@
           "bytes": 127502
         }
       ],
+      "unreadableRanges": []
+    },
+    {
+      "agencyId": "mlit",
+      "agencyName": "国土交通省",
+      "documentId": "common",
+      "role": "common",
+      "title": "土木工事共通仕様書（案）令和8年3月",
+      "landing": "https://www.mlit.go.jp/tec/r08dobokukoujikyoutsuusiyousyo/",
+      "sourceUrl": "https://www.mlit.go.jp/tec/r08dobokukoujikyoutsuusiyousyo/",
+      "sourceKind": "html",
+      "sourceSha256": "aad56ed5d44ef5f3d38b42bd712ad67316d610137af86036ed2bb5229dbf212c",
+      "sourceBytes": 0,
+      "pages": 0,
+      "partCount": 0,
+      "markdownBytes": 1487750,
+      "replacementCharacters": 0,
+      "visualReviewedPages": 0,
+      "pendingVisualPages": 0,
+      "edition": "令和8年3月",
+      "sourceFile": null,
+      "parts": [],
       "unreadableRanges": []
     },
     {
