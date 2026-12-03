@@ -24,6 +24,8 @@ import { StandardsEndBanner, StandardsInlineBanner } from '@/components/standard
 import { planInlineSlots, withInlineSlots } from '@/lib/standards-inline-slots.mjs';
 import { linkStandardClauses } from '@/lib/standards-clause-resolver';
 import StandardClauseLink from '@/components/standards/StandardClauseLink';
+import StandardArticleNotes from '@/components/standards/StandardArticleNotes';
+import { withArticleNotes } from '@/lib/standards-article-notes';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
 import { rehypeStandardHeadingIds, withStandardHeadingIds } from '@/lib/standards-heading-ids.mjs';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
@@ -140,6 +142,8 @@ export default async function StandardChapterPage({ params }: { params: Promise<
     StandardsInlineBanner: ({ slot }: { slot: string }) => <StandardsInlineBanner slot={slot} inlineSlots={inlineSlots} />,
     // 本文中の条文の参照（第1編1-1-1-22 など）のリンク（linkStandardClauses が置く）
     StandardClauseLink,
+    // 国交省版の条の「地方整備局との違い」の注記（withArticleNotes が置く）
+    StandardArticleNotes,
   };
 
   return (
@@ -200,7 +204,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
               className="prose-blog mt-7 [&>h2:first-child]:mt-0"
               data-standards-chapter={target.chapterId}
             >
-              <SafeMdx source={withInlineSlots(linkStandardClauses(entry, markdown))} components={components} options={mdxOptions} />
+              <SafeMdx source={withArticleNotes(withInlineSlots(linkStandardClauses(entry, markdown)), entry)} components={components} options={mdxOptions} />
             </div>
           )}
 
