@@ -36,10 +36,10 @@ import { datasetPath } from '../lib/datasets.mjs';
 import { NOTE_CREATOR as CREATOR } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { curlJson as apiCurlJson, fetchNote } from '../lib/note-api.mjs';
+import { magazineKeyOf, noteMagazines } from '../lib/note-catalog.mjs';
 import { loadProducts, blockingErrors, PRODUCTS_REL } from '../lib/product-registry.mjs';
 import { priceNum, singleTargets, fetchable, reconcileSinglePrices } from '../lib/note-single-price.mjs';
 
-const SOT_PATH = join(ROOT, 'src/lib/note-magazines.ts');
 const SNAPSHOT_PATH = join(ROOT, datasetPath('note.magazines'));
 
 const args = process.argv.slice(2);
@@ -103,35 +103,17 @@ function fetchMagazineNotes(key) {
   return out;
 }
 
-/** note-magazines.ts（SoT）から id / published / noteUrl / noteTitle / price / retiredAt を抽出。 */
+/** マガジン台帳（正本 config/products.json・note-catalog.mjs）から id / published / noteUrl / noteTitle / price / retiredAt を取る。 */
 function parseSoT() {
-  const ts = readFileSync(SOT_PATH, 'utf-8');
-  const entries = [];
-  // id / published / noteUrl はこの順で固定（ファイル規約）
-  const re = /id:\s*'([^']+)',\s*published:\s*(true|false),\s*noteUrl:\s*'([^']*)'/g;
-  let m;
-  const indices = [];
-  while ((m = re.exec(ts)) !== null) {
-    indices.push({ id: m[1], published: m[2] === 'true', noteUrl: m[3], at: m.index });
-  }
-  for (let i = 0; i < indices.length; i++) {
-    const cur = indices[i];
-    const next = indices[i + 1];
-    const slice = ts.slice(cur.at, next ? next.at : ts.length);
-    const pm = slice.match(/price:\s*'([^']*)'/);
-    const tm = slice.match(/noteTitle:\s*'((?:[^'\\]|\\.)*)'/);
-    const keyMatch = cur.noteUrl.match(/\/m\/(m[0-9a-f]+)/);
-    entries.push({
-      id: cur.id,
-      published: cur.published,
-      noteUrl: cur.noteUrl,
-      key: keyMatch ? keyMatch[1] : null,
-      priceStr: pm ? pm[1] : null,
-      noteTitle: tm ? tm[1].replace(/\\(.)/g, '$1') : null,
-      retired: /retiredAt:\s*'/.test(slice),
-    });
-  }
-  return entries;
+  return noteMagazines(ROOT).map((m) => ({
+    id: m.id,
+    published: m.published === true,
+    noteUrl: m.noteUrl ?? '',
+    key: magazineKeyOf(m.noteUrl),
+    priceStr: m.price ?? null,
+    noteTitle: m.noteTitle ?? null,
+    retired: Boolean(m.retiredAt),
+  }));
 }
 
 /** note掲載文.txt（SoT）↔ note 公開状態 突合（--vs-txt）。 */

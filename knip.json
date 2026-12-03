@@ -11,6 +11,7 @@
     "tests/**/*.mjs"
   ],
   "ignore": [
+    ".claude/worktrees/**",
     ".claude/config/shadcn-reference/**",
     ".claude/workflows/**"
   ],

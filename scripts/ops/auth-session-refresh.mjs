@@ -20,7 +20,8 @@
  * 守ること（stats47 と同じ）:
  *   - ID/PW は scripts/lib/credential-store.mjs からだけ読む。ログ・引数・ファイルへ出さない
  *   - 2FA / CAPTCHA / 追加確認は突破しない。human_required で止めて通知する
- *   - 自動ログインの失敗は 1 回で止め、失敗印（auth root の metadata/<service>.autologin-failed）を残す。
+ *   - 2FA・CAPTCHA・ID/PW 不通は 1 回で止め、失敗印（auth root の metadata/<service>.autologin-failed）を残す。
+ *     判定できない失敗（error など）は metadata/<service>.undetermined-count で数え、2 回続いたら印を書く（stats47 と同じ・2026-12-02）。
  *     人のログイン成功まで停止する。画面側の error だけ 7 日後に再試行する
  *   - 共用口座以外（KDP・note・ココナラ）は doboku-note 専用の項目だけを使う
  *
@@ -41,7 +42,7 @@
  * ---------------------------------------------------------------------------
  */
 import { execFileSync } from 'node:child_process';
-import { chmodSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import {
   AUTO_LOGIN,
@@ -49,6 +50,9 @@ import {
   clearAuthFailure,
   failMarkDecision,
   failMarkPath,
+  decideFailureMark,
+  undeterminedCountPath,
+  UNDETERMINED_LIMIT,
   importSharedState,
   detectChallenge,
   keychainServiceNames,
@@ -56,7 +60,7 @@ import {
   sharedStatePath,
   submitLoginForm,
 } from '../lib/auth-session-refresh.mjs';
-import { agentSession, credentialStoreSupported, hasSecret, readFirstCredential } from '../lib/credential-store.mjs';
+import { credentialsBlocked, credentialStoreSupported, hasSecret, readFirstCredential } from '../lib/credential-store.mjs';
 import { withAuthLock } from '../lib/playwright-auth-lock.mjs';
 import {
   ensureAuthDirectories,
@@ -131,7 +135,7 @@ async function pageSignals(page) {
  * 実行はオーナーと土曜の Mac 収集（2026-10-01: エージェントが自動ログインを走らせて失敗印を付けた）。
  * credential-store も同じ条件で読まないが、ここで先に止めて「資格情報が無い」と誤って言わない。
  */
-const AGENT_RUN = agentSession();
+const CREDENTIALS_BLOCKED = credentialsBlocked();
 
 const submitCredential = submitLoginForm;
 
@@ -200,8 +204,8 @@ async function refresh(service) {
     if (existsSync(failMark) && !failMarkDecision({ markText: readFileSync(failMark, 'utf8'), markMtimeMs: statSync(failMark).mtimeMs }).retry) {
       return { ...result, status: 'blocked', reason: `前回の自動ログインが失敗したため停止中。npm run auth:login -- --service ${service} で入り直す` };
     }
-    if (AGENT_RUN) {
-      return { ...result, status: 'agent_skipped', reason: 'エージェント（Claude Code）からの実行では資格情報でログインしない。土曜の Mac 収集（weekly-collect）かオーナーがターミナルで実行する' };
+    if (CREDENTIALS_BLOCKED) {
+      return { ...result, status: 'agent_skipped', reason: 'DOBOKU_BLOCK_CREDENTIALS=1 のため資格情報でログインしない' };
     }
     const cred = storedCredential(service);
     if (!cred) {
@@ -217,6 +221,14 @@ async function refresh(service) {
         ? `2FA/CAPTCHA 等の人の確認が必要（npm run auth:login -- --service ${service}）${status.reason ? `・${status.reason}` : ''}`
         : `自動ログイン後も authenticated にならない（${status.reason ?? status.status}）`;
       mkdirSync(dirname(failMark), { recursive: true });
+      const countPath = undeterminedCountPath(service, authOptions);
+      const previous = existsSync(countPath) ? Number(readFileSync(countPath, 'utf8').trim()) || 0 : 0;
+      const decision = decideFailureMark(status.status, previous);
+      if (!decision.mark) {
+        writeFileSync(countPath, `${decision.count}\n`, { mode: 0o600 });
+        return { ...result, status: status.status, reason: `${reason}（判定できない失敗 ${decision.count} 回目・${UNDETERMINED_LIMIT} 回続いたら失敗印）` };
+      }
+      rmSync(countPath, { force: true });
       writeFileSync(failMark, `${new Date().toISOString()} ${status.status} ${reason}\n`, { mode: 0o600 });
       return { ...result, status: status.status === 'authenticated' ? 'ok' : status.status, reason };
     }

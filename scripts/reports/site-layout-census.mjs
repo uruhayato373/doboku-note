@@ -30,7 +30,7 @@ export function classifyPath(path) {
   if (!p.length) pageKind = 'home';
   else if (p[0] === 'exam' && p.length === 2) pageKind = 'exam-category';
   else if ((p[0] === 'exam' && p.length === 4) || (['practice', 'laws'].includes(p[0]) && p.length === 2)) pageKind = 'doc';
-  else if (p[0] === 'standards') pageKind = p[3] === 'chapters' && p[5] === 'sections' && p.length === 7 ? 'standards-section' : p[3] === 'chapters' && p.length === 5 ? 'standards-chapter' : 'standards-list';
+  else if (p[0] === 'standards') pageKind = p.length === 4 && /^\d+-\d+-\d+$/.test(p[3]) ? 'standards-section' : p.length === 4 && /^\d+-\d+$/.test(p[3]) ? 'standards-chapter' : 'standards-list';
   else if (p[0] === 'topics') pageKind = p.length > 1 ? 'topic' : 'topic-list';
   else if (p[0] === 'laws') pageKind = 'laws-list';
   else if (p[0] === 'tools') pageKind = 'tool';

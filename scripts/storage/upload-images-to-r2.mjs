@@ -22,15 +22,10 @@ import fs from 'fs';
 import path from 'path';
 import { REPO_ROOT as root, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { toPosix } from '../lib/posix-path.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
-// Load .env.local
-const envPath = path.join(root, '.env.local');
-if (fs.existsSync(envPath)) {
-  for (const line of fs.readFileSync(envPath, 'utf8').split('\n')) {
-    const match = line.match(/^([A-Z0-9_]+)=(.+)$/);
-    if (match && !process.env[match[1]]) process.env[match[1]] = match[2];
-  }
-}
+// 環境変数（env → .env.local → キーチェーン）
+loadLocalEnv();
 const contentDir = SITE_CONTENT_ROOT;
 
 // R2 のキーは常に '/' 区切り。Windows の path.join は '\\' を返すため正規化する

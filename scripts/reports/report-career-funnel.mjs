@@ -204,7 +204,7 @@ export function pageContextOf(path, index, slugOf) {
   if (exam) return { pageKind: "category", category: exam[1], isCareerDoc: false };
   if (p === "/practice") return { pageKind: "category", category: "civil-practice", isCareerDoc: false };
   if (p.startsWith("/tools/")) return { pageKind: "tool", category: null, isCareerDoc: false };
-  if (/^\/standards\/[^/]+\/[^/]+\/chapters\//.test(p)) return { pageKind: "standards", category: null, isCareerDoc: false };
+  if (/^\/standards\/[^/]+\/[^/]+\/(chapters\/|\d+-\d+)/.test(p)) return { pageKind: "standards", category: null, isCareerDoc: false };
   if (p === "/standards" || p.startsWith("/standards/")) return { pageKind: "standards-list", category: null, isCareerDoc: false };
   if (p === "/topics" || p.startsWith("/topics/")) return { pageKind: "topic", category: null, isCareerDoc: false };
   if (p === "/laws") return { pageKind: "laws-list", category: null, isCareerDoc: false };

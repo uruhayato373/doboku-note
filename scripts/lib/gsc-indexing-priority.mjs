@@ -55,7 +55,7 @@ export function pageType(path) {
     return { key, chain: [key, `exam/*/${seg[2]}`, "exam"], qualification: seg[1] };
   }
   if (top === "standards") {
-    const kind = seg.includes("chapters") ? "chapters" : /^part-\d+$/.test(seg.at(-1)) ? "part" : seg.length <= 2 ? "org-hub" : "std-hub";
+    const kind = seg.includes("chapters") || /^\d+-\d+(-\d+)?$/.test(seg[3] ?? "") ? "chapters" : /^part-\d+$/.test(seg.at(-1)) ? "part" : seg.length <= 2 ? "org-hub" : "std-hub";
     return { key: `standards/${kind}`, chain: [`standards/${kind}`, "standards"], qualification: null };
   }
   if (seg.length <= 1 && !["practice", "tools", "topics"].includes(top)) return { key: "site/top", chain: ["site/top"], qualification: null }; // /・/about・/contact・/privacy ほか

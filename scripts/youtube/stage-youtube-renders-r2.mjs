@@ -16,6 +16,7 @@ import {
 import { loadVideoState } from '../lib/registry-video-state.mjs';
 import { partitionByFinalApproval } from '../lib/media-preview.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
 const DRIVE_MANIFEST_PATH = join(ROOT, '.claude/state/assets/drive-manifest.json');
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
@@ -35,15 +36,7 @@ const DRIVE_MANIFEST = existsSync(DRIVE_MANIFEST_PATH)
   : { entries: {} };
 
 function loadEnv() {
-  const env = { ...process.env };
-  const p = join(ROOT, '.env.local');
-  if (existsSync(p)) {
-    for (const line of readFileSync(p, 'utf8').split(/\r?\n/)) {
-      const m = line.match(/^([A-Z0-9_]+)=(.*)$/);
-      if (m && !env[m[1]]) env[m[1]] = m[2].trim();
-    }
-  }
-  return env;
+  return { ...loadLocalEnv() };
 }
 
 function sha256Buffer(buffer) {

@@ -40,7 +40,7 @@
 import { writeFileSync, mkdirSync, existsSync } from "fs";
 import { join } from "path";
 import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "../lib/local-env.mjs";
 import { resolveWindow } from "../lib/ga4-snapshot.mjs";
 import { ga4FromEnv, japanFilter, runReportAll, isLimited } from "../lib/ga4-client.mjs";
 import {
@@ -56,7 +56,7 @@ import {
 import { buildAffiliateExperimentRequest, parseAffiliateExperimentRows, summarizeAffiliateExperiment } from "../lib/affiliate-experiment-report.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 
-dotenv.config({ path: ".env.local" });
+loadLocalEnv();
 
 const DEFAULT_DAYS = 28;
 const PRODUCT_REFERRAL_EVENTS = ["product_impression", "product_click"];

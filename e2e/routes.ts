@@ -9,7 +9,7 @@ export const representativeRoutes = [
   '/exam/pe-comprehensive-management/keywords/alarp-principle',
   '/exam/civil-construction-1/secondary/r06',
   '/exam/civil-construction-1/textbook/network-schedule',
-  '/standards/kinki/common/chapters/1-3',
+  '/standards/mlit/common/1-3',
   '/tools/keiken-charcount',
   '/search?q=コンクリート',
 ] as const;

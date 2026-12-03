@@ -1,9 +1,8 @@
 import 'server-only';
 
 import { getStandardDocuments, type StandardDocument } from '@/lib/standards';
-import { getStandardChapters, hasStandardChapters, standardChapterPath, type StandardChapter } from '@/lib/standards-articles';
-import { standardSectionPath } from '@/lib/standards-section-split.mjs';
-import { generateHeadingId } from '@/lib/toc';
+import { getStandardChapters, hasStandardChapters, standardChapterPath, standardSectionPagePath, type StandardChapter } from '@/lib/standards-articles';
+import { standardSectionAnchor } from '@/lib/standards-heading-ids.mjs';
 
 /**
  * 右の欄を 編 → 章 → 節 の 1 本の目次にする文書＝章を構造化した文書（manifest のある文書）。
@@ -24,7 +23,7 @@ export type StandardTreeSection = { number: number; title: string; href: string 
 
 /**
  * 節のリンク先。節ページに分けた章は節ページ、分けていない章は章ページの見出しアンカー
- * （アンカーは rehypeHeadingIds と同じ generateHeadingId から導出する）。
+ * （アンカーは standards-heading-ids.mjs の番号の規則・#3-2-6）。
  */
 export function standardTreeSections(
   document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
@@ -33,12 +32,12 @@ export function standardTreeSections(
 ): StandardTreeSection[] {
   const chapterPath = standardChapterPath(document, chapter);
   return chapter.sections.map((section) => {
-    const anchor = `#${generateHeadingId(section.headingText)}`;
+    const anchor = `#${standardSectionAnchor(chapter.chapterId, section.number)}`;
     return {
       number: section.number,
       title: section.title,
       href: chapter.splitBySection
-        ? standardSectionPath(document, chapter, section.number)
+        ? standardSectionPagePath(document, chapter, section.number)
         : samePage ? anchor : `${chapterPath}${anchor}`,
     };
   });

@@ -12,6 +12,7 @@ import StandardsAttribution from '@/components/standards/StandardsAttribution';
 import { StandardsEndBanner, StandardsRailBanner } from '@/components/standards/StandardsAffiliateBanners';
 import { buildPageMetadata } from '@/lib/metadata';
 import { getStandardDocuments, getStandardsCatalog, standardDocumentPath } from '@/lib/standards';
+import { groupAgencyDocuments } from '@/lib/standards-labels.mjs';
 import { standardsAgencyPath, standardsDocumentPath } from '@/lib/route-paths';
 
 const { totals } = getStandardsCatalog();
@@ -24,14 +25,13 @@ export const metadata: Metadata = buildPageMetadata({
 
 // 章が深い階層に並ぶ文書は、一覧から直接たどれるようにする（未クロールの章が多い 4 文書）。
 const MAJOR_DOCUMENTS = [
-  { agencyId: 'kinki', documentId: 'common', label: '土木工事共通仕様書', note: '近畿地方整備局' },
+  { agencyId: 'mlit', documentId: 'common', label: '土木工事共通仕様書', note: '国土交通省（各地方整備局共通）' },
   { agencyId: 'kinki', documentId: 'hikkei', label: '土木請負工事必携', note: '近畿地方整備局' },
   { agencyId: 'kyushu', documentId: 'management-manual', label: '土木工事施工管理の手引き', note: '九州地方整備局' },
   { agencyId: 'mlit', documentId: 'sekou-kanri-kijun', label: '土木工事施工管理基準及び規格値（案）', note: '国土交通省' },
 ];
 
 const rowLink = 'focus-ring flex min-h-11 items-center justify-between gap-3 px-2 py-2 text-(--ink) transition-colors hover:bg-(--accent-fill) hover:text-(--accent)';
-const MAX_AGENCY_DOCS = 3;
 
 export default function StandardsPage() {
   const catalog = getStandardsCatalog();
@@ -82,21 +82,27 @@ export default function StandardsPage() {
             <ul className="grid gap-x-4 sm:grid-cols-2" data-standards-list="agencies">
               {catalog.agencies.map((agency) => {
                 const documents = getStandardDocuments(agency.agencyId);
-                const shown = documents.slice(0, MAX_AGENCY_DOCS);
-                const rest = documents.length - shown.length;
+                const groups = groupAgencyDocuments(documents);
                 return (
                   <li key={agency.agencyId} className="border-b border-(--rule-soft) pb-2">
                     <Link href={standardsAgencyPath(agency.agencyId)} data-cta="nav" data-cta-label="standards-agency" className={rowLink}>
                       <span className="font-bold">{agency.agencyName}</span>
                       <Arrow className="text-(--accent)" />
                     </Link>
-                    <ul className="flex flex-wrap gap-x-3 px-2 text-[13px] leading-[1.7]">
-                      {shown.map((document) => (
-                        <li key={document.documentId}>
-                          <Link href={standardDocumentPath(document)} data-cta="nav" data-cta-label="standards-document" className="text-(--accent) hover:underline">{document.title}</Link>
+                    <ul className="px-2 pb-1 text-sm">
+                      {groups.map((group) => (
+                        <li key={group.document.documentId}>
+                          <Link
+                            href={group.count > 1 ? standardsAgencyPath(agency.agencyId) : standardDocumentPath(group.document)}
+                            title={group.count > 1 ? `${agency.agencyName}の${group.label}` : group.title}
+                            data-cta="nav"
+                            data-cta-label="standards-document"
+                            className="focus-ring block py-1.5 pl-3 text-(--accent) hover:underline"
+                          >
+                            {group.label}
+                          </Link>
                         </li>
                       ))}
-                      {rest > 0 && <li className="text-(--ink-muted)">ほか{rest}文書</li>}
                     </ul>
                   </li>
                 );

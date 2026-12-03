@@ -14,7 +14,7 @@ import { datasetPath } from '../lib/datasets.mjs';
 import { readJsonIf, writeJson } from '../lib/json-io.mjs';
 import { MoshimoReport } from '../lib/dataset-schemas.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
-import { agentSession } from '../lib/credential-store.mjs';
+import { credentialsBlocked } from '../lib/credential-store.mjs';
 
 const args = parseCliArgs({ month: { type: 'string' }, check: { type: 'boolean' }, help: { type: 'boolean', alias: '-h' } });
 if (args.help) {
@@ -32,7 +32,7 @@ if (args.help) {
       console.log(`${m}: 取得 ${state.observedRows} 件・検算 ${state.records.length} 件`);
     }
   } else {
-    if (agentSession()) throw new Error('成果取得はエージェント外の土曜の収集で実行する（ログインを代行しない）');
+    if (credentialsBlocked()) throw new Error('DOBOKU_BLOCK_CREDENTIALS=1 のため成果を取得しない（ログインを代行しない）');
     if (root.targetSiteName !== 'doboku-note') throw new Error('対象サイトが doboku-note でない');
     const period = moshimoMonthRange(month, today);
     const qs = new URLSearchParams({ from_date: period.from.replaceAll('-', '/'), to_date: period.to.replaceAll('-', '/'), terminal_type: '0', order: 'result_price_d' });

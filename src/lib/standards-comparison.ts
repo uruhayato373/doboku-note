@@ -34,6 +34,8 @@ type StandardComparisonRow = {
   sameChapters: number;
   changedChapters: number;
   changedChapterIds: string[];
+  /** 地方の訂正・追加を差し込んだ章（中国版）。本文が同じでも基準へまとめない */
+  amendedChapterIds?: string[];
   removedLines: number;
   addedLines: number;
 };

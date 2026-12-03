@@ -17,11 +17,11 @@ import { withFeedAds } from '@/lib/feed-ads';
 import { feedAdBudget } from '@/lib/feed-ads-budget';
 import { compareExamYearDesc, examYearLabel, examYearRank } from '@/lib/exam-year.mjs';
 import { groupExamYears } from '@/lib/exam-year-grid';
+import { docLatestAt } from '@/lib/doc-dates';
 
 /** カード表示用の更新日を YYYY.MM.DD で返す（取れなければ null）。LatestArticles と同じ整形。 */
 function cardDate(doc: DocMeta): string | null {
-  const iso = doc.updatedAt ?? doc.dateModified ?? doc.lastRewrittenAt ?? doc.publishedAt ?? doc.created;
-  return formatDotDate(iso);
+  return formatDotDate(docLatestAt(doc));
 }
 
 export function DocCard({ doc }: { doc: DocMeta }) {

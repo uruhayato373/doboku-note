@@ -49,13 +49,25 @@ export interface ProductSales { count: number; revenue: number; lastDate: string
  * マガジンは productId（note-magazines.ts の id。建設部門の bk-* は ctaProductIdFromSalesProductId で読み替える）で引く。単品記事の productId（article:<slug>）は原稿のパスと
  * 結び付いていないので、題名で原稿へ当てる（matchArticleSales）。
  */
-export function loadProductSales(): { byMagazine: Map<string, ProductSales>; articles: (ProductSales & { id: string; titles: string[] })[] } | null {
-  let sales: SaleRow[];
+export function loadProductSales(): ProductSalesIndex | null {
+  let data: { sales?: unknown };
   try {
-    sales = (JSON.parse(readFileSync(repoPath(datasetPath('note.sales')), 'utf8')) as { sales?: SaleRow[] }).sales ?? [];
+    data = JSON.parse(readFileSync(repoPath(datasetPath('note.sales')), 'utf8')) as { sales?: unknown };
   } catch {
     return null;
   }
+  return productSalesFrom(data);
+}
+
+type ProductSalesIndex = { byMagazine: Map<string, ProductSales>; articles: (ProductSales & { id: string; titles: string[] })[] };
+
+/**
+ * 販売履歴の JSON から集計する。sales が配列でなければ null（読めなかった＝欠測。0 件にしない・DN-1372。
+ * salesSummary と同じ扱い。以前は `?? []` で空にし、台帳が欠測の「?」ではなく 0 を出していた）。
+ */
+export function productSalesFrom(data: { sales?: unknown }): ProductSalesIndex | null {
+  if (!Array.isArray(data.sales)) return null;
+  const sales = data.sales as SaleRow[];
   const byId = new Map<string, ProductSales & { titles: Set<string> }>();
   for (const s of sales) {
     if (!s.productId) continue;

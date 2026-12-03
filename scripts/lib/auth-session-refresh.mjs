@@ -190,6 +190,23 @@ export function clearAuthFailure(service, options = {}) {
   const path = failMarkPath(service, options);
   rmSync(path, { force: true });
   rmSync(`${path}.png`, { force: true });
+  rmSync(undeterminedCountPath(service, options), { force: true });
+}
+
+/** 判定できなかった失敗（画面の読み違い・一時的なエラー）を続けて何回まで許すか。stats47 の UNDETERMINED_LIMIT と同じ */
+export const UNDETERMINED_LIMIT = 2;
+export function undeterminedCountPath(service, options = {}) {
+  return join(dirname(resolveMetadataPath(service, options)), `${service}.undetermined-count`);
+}
+
+/**
+ * 自動ログインが通らなかったとき、失敗印を書くか。2FA・CAPTCHA（human_required）と ID/PW 不通（login_failed）は 1 回で印を書く
+ * （アカウントロックと別口座の混入を避ける）。それ以外（error など判定できないもの）は続けて UNDETERMINED_LIMIT 回目で印を書く。
+ */
+export function decideFailureMark(status, previousCount = 0) {
+  if (status === 'human_required' || status === 'login_failed') return { mark: true, count: 0 };
+  const count = previousCount + 1;
+  return { mark: count >= UNDETERMINED_LIMIT, count };
 }
 export function lastStatusPath(service, options = {}) {
   return join(dirname(resolveMetadataPath(service, options)), `${service}.last-status.json`);

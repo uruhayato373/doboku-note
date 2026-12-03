@@ -26,6 +26,7 @@ import { readFileSync, existsSync, statSync } from "node:fs";
 import { join, dirname, resolve, relative } from "node:path";
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { stripComments } from '../lib/import-graph.mjs';
 
 const ROOTS = ["scripts"];
 const EXT = /\.(mjs|mts|js|cjs)$/;
@@ -45,25 +46,7 @@ const PATTERNS = [
   /(?:^|[^.\w])import\s*\(\s*['"](\.[^'"]+)['"]\s*\)/g,
 ];
 
-/**
- * コメント行を空行へ潰す（行番号を保つ）。行ベースの単純判定にしている。
- *
- * これをしないと、ヘッダコメントの使用例（`import { x } from` に続く相対パス）を
- * 実 import と誤認して落ちる（自作直後に 4 件の偽陽性を出した）。
- *
- * 文字単位で状態機械を書くと**正規表現リテラルを文字列と誤認して壊れる**
- * （`['"]` の `'` を文字列開始と読んで以降が全部ずれた・実装直後に踏んだ）。
- * 実 import が「行頭が // や * の行」に現れることは無いので、行判定で十分。
- */
-function stripComments(src) {
-  return src
-    .split("\n")
-    .map((l) => {
-      const t = l.trimStart();
-      return t.startsWith("//") || t.startsWith("*") || t.startsWith("/*") ? "" : l;
-    })
-    .join("\n");
-}
+// コメント行の除去は import-graph.mjs と共通（ヘッダの使用例を実 import と誤認しないため）
 
 const files = ROOTS.flatMap((r) => listFiles(join(ROOT, r), {
   allowMissing: true,

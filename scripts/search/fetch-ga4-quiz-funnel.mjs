@@ -4,11 +4,11 @@ import { BetaAnalyticsDataClient } from '@google-analytics/data';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { reportIdOf, writeReport } from '../lib/metric-reports.mjs';
-import dotenv from 'dotenv';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 import { resolveWindow } from '../lib/ga4-snapshot.mjs';
 import { QUIZ_FUNNEL_EVENT_NAMES } from '../lib/quiz-premium-funnel.mjs';
 
-dotenv.config({ path: '.env.local' });
+loadLocalEnv();
 
 const PAGE_PATH = '/tools/kakomon-quiz';
 const argv = process.argv.slice(2);

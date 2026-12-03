@@ -19,7 +19,7 @@
  * npm run measure-experiments — measure仕様の前後比較と、measurementPlan.kind=affiliate-designの案別実測を追記。後者は保存済みga4.affiliate-experimentを使用し、未取得・打切り・同じ取得は追記しない。既定dry-run、--commitで台帳へ書く。CIはfetch-metricsのpublish内。売上は窓にかかる全月が確定・検算されるまで途中扱い
  */
 import { readFileSync } from 'node:fs';
-import dotenv from 'dotenv';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 import { jst } from '../lib/business-direction.mjs';
 import { normPath, foldGsc } from '../lib/growth-pack.mjs';
 import { specErrors, specHash, measureWindows, verdictHint, deltaPct, sumSales, sumGscPages, alreadyMeasured, inScope, salesWindowFinalized } from '../lib/experiment-measure.mjs';
@@ -33,7 +33,7 @@ import { recordAffiliateExperimentMeasurements } from '../lib/affiliate-experime
 import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll } from '../lib/ga4-client.mjs';
 import { getAuth, fetchSearchAnalytics } from '../fetch-gsc-data/fetch-gsc-data.mjs';
 
-dotenv.config({ path: '.env.local', quiet: true });
+loadLocalEnv();
 
 const TAG = '[measure-experiments]';
 const LEDGER = datasetPath('business.experiments');

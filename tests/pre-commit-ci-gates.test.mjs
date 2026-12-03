@@ -15,7 +15,7 @@ test('planGates: staged のパスに応じて回す検査と対象を決める',
     'content/note/magazines/x/article.md',
     'src/lib/foo.ts',
   ]);
-  assert.deepEqual(plan.map((g) => g.id), ['katex-warnings', 'note-paid-cta', 'products', 'affiliate-placements', 'keiken-answer-split', 'unit-tests', 'content-series', 'topic-wiring', 'generated-indexes']);
+  assert.deepEqual(plan.map((g) => g.id), ['katex-warnings', 'note-paid-cta', 'products', 'affiliate-placements', 'keiken-answer-split', 'unit-tests', 'architecture', 'content-series', 'topic-wiring', 'generated-indexes']);
   const katex = plan.find((g) => g.id === 'katex-warnings');
   assert.equal(katex.files.length, 2);
   assert.deepEqual(katex.cmd(katex.files).slice(0, 3), ['node', 'scripts/checks/audit-katex-warnings.mjs', '--strict']);
@@ -29,10 +29,10 @@ test('planGates: staged のパスに応じて回す検査と対象を決める',
   assert.deepEqual(planGates(['content/site/a/img/x.svg']).map((g) => g.id), ['image-assets']);
   assert.deepEqual(planGates(['content/site/a/img/photo-x.webp']).map((g) => g.id), ['image-assets']);
   assert.deepEqual(only(['config/products.json']), ['products', 'kindle-prices'], '商品の正本は Kindle の価格の写し（spec）とも突き合わせる（DN-0998）');
-  assert.deepEqual(only(['src/lib/coconala-services.ts']), ['products']);
+  assert.deepEqual(only(['src/lib/coconala-services.ts']), ['products', 'architecture'], 'サイトのコードは構造のラチェットも回す');
   // 転職アフィリエイトの配置ルールと、それが突き合わせる正本
   for (const f of ['config/affiliate-placements.json', 'config/affiliate-mats.json', 'config/cta-placements.json', 'data/affiliate/catalog.json', 'src/config/affiliate-creatives.ts']) {
-    assert.deepEqual(only([f]), ['affiliate-placements'], f);
+    assert.deepEqual(only([f]).filter((id) => id !== 'architecture'), ['affiliate-placements'], f);
   }
 });
 

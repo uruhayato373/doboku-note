@@ -1,3 +1,4 @@
+
 import { notFound } from 'next/navigation';
 import { getDoc, getAllDocsMeta, getDocsMetaByCategory, type DocMeta } from '@/lib/docs';
 import PageShell from '@/components/layout/PageShell';
@@ -58,6 +59,7 @@ import { affiliateSlotPreview } from '@/lib/affiliate-slot-preview.mjs';
 import type React from 'react';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { externalLinkRel } from '@/lib/external-link-rel';
+import { docLatestAt, docModifiedAt } from '@/lib/doc-dates';
 
 
 
@@ -158,11 +160,7 @@ export async function buildDocMetadata(slugStr: string): Promise<Metadata> {
   const description = normalizeMetaDescription(doc.meta.description || doc.meta.title);
 
   const publishedTime = toISOStringSafe(doc.meta.publishedAt);
-  const modifiedTime = toISOStringSafe(
-    doc.meta.lastRewrittenAt ||
-    doc.meta.updatedAt ||
-    doc.meta.publishedAt
-  );
+  const modifiedTime = toISOStringSafe(docLatestAt(doc.meta));
 
   // 幽霊ページ（公開60日以上 impressions=0 等）は frontmatter noindex:true で
   // 検索インデックスから除外。follow:true で内部リンク資産（回遊・トピック権威）は保持。
@@ -212,7 +210,7 @@ export async function renderDocPage(slugStr: string) {
   const category = doc.meta.category;
   const faqs = normalizeFaqs(doc.meta.faqs);
   const publishedAt = doc.meta.publishedAt || doc.meta.created;
-  const updatedAt = doc.meta.updatedAt || doc.meta.dateModified;
+  const updatedAt = docModifiedAt(doc.meta);
   const authorDates = {
     ...(publishedAt ? { publishedAt } : {}),
     ...(updatedAt ? { updatedAt } : {}),
@@ -345,7 +343,7 @@ export async function renderDocPage(slugStr: string) {
                 groupHref={category && getCategoryJumps(category).some((j) => j.href === `#sec-${docGroup}`) ? `${getCategoryHubPath(category)}#sec-${docGroup}` : null}
                 description={doc.meta.description}
                 publishedAt={doc.meta.publishedAt || doc.meta.created}
-                updatedAt={doc.meta.updatedAt || doc.meta.dateModified}
+                updatedAt={docModifiedAt(doc.meta)}
               />
               {showTableOfContents && (
                 <div className="mb-6">
@@ -387,7 +385,7 @@ export async function renderDocPage(slugStr: string) {
                 variant="footer"
                 tags={doc.meta.tags as string[] | undefined}
                 publishedAt={doc.meta.publishedAt || doc.meta.created}
-                updatedAt={doc.meta.updatedAt || doc.meta.dateModified}
+                updatedAt={docModifiedAt(doc.meta)}
               />
             </article>
 

@@ -18,7 +18,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 ## カテゴリ別クイックリファレンス
 
 <!-- generated:skills:start（npm run build-capability-index が書く。手で直さない） -->
-スキル 97 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
+スキル 98 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
 
 ### コンテンツ制作（authoring）
 
@@ -104,6 +104,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | スキル | 領域 | 説明 |
 |---|---|---|
 | `/asset-route` | ops | Git 外アセットの置き場を「誰が使うか」で決める（サイト配信→public R2・CI→private R2・人/手元→Drive vault）。Use when user asks to [アセットの置き場, R2 か Drive か, 退避先を決める, asset-route]. |
+| `/code-audit` | ops | コードの重複・責務の混在（月次・変更分）と、アトミックデザイン・DDD・依存性逆転の理想形との差（四半期）を、機械検査→Codex→Sonnet の裏取りで監査する。Use when user asks to [コード監査, 設計監査, 冗長なコードを探す, 依存の向きを確認, /code-audit]. |
 | `/create-skill` | ops | 新しいスキルの作成ガイドを提供する。Use when user asks to [スキルを作りたい, 新しいスキル, /create-skill]. |
 | `/deploy` | ops | develop→mainブランチ経由でCloudflare Pagesにデプロイする。Use when user asks to [デプロイ, 本番反映, /deploy]. |
 | `/diff-r2` | ops | ローカル `content/site/` と Cloudflare R2 バケット `doboku-note`（prefix `posts/`）の 差分を双方向でレポートする。Use when user asks to [r2の差分, r2とローカルの比較, diff r2, r2 同期確認]. |

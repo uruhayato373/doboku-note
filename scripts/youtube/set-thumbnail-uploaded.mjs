@@ -6,6 +6,7 @@ import { parseArgs } from 'node:util';
 import { google } from 'googleapis';
 import { thumbnailInput, updateThumbnail } from '../lib/youtube-thumbnail-update.mjs';
 import { REPO_ROOT as root } from '../lib/repository-paths.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 const { values: args } = parseArgs({ options: {
   'video-id': { type: 'string' }, image: { type: 'string' }, 'channel-file': { type: 'string' },
   'expect-sha256': { type: 'string' }, 'check-live': { type: 'boolean' },
@@ -23,14 +24,7 @@ async function main() {
     console.log(JSON.stringify({ ...input, targets: 1, checkedLive: 0, changed: 0, mode: 'local-dry-run' }, null, 2));
     return;
   }
-  const env = { ...process.env };
-  const envFile = join(root, '.env.local');
-  if (existsSync(envFile)) {
-    for (const line of readFileSync(envFile, 'utf8').split(/\r?\n/)) {
-      const m = line.match(/^([A-Z0-9_]+)=(.*)$/);
-      if (m && !env[m[1]]) env[m[1]] = m[2].trim().replace(/^(["'])(.*)\1$/, '$2');
-    }
-  }
+  const env = { ...loadLocalEnv() };
   if (['YOUTUBE_CLIENT_ID', 'YOUTUBE_CLIENT_SECRET', 'YOUTUBE_REFRESH_TOKEN'].some(k => !env[k])) throw new Error('YouTube API資格情報がありません。実体確認0件・外部変更0件');
   const auth = new google.auth.OAuth2(env.YOUTUBE_CLIENT_ID, env.YOUTUBE_CLIENT_SECRET);
   auth.setCredentials({ refresh_token: env.YOUTUBE_REFRESH_TOKEN });

@@ -10,6 +10,7 @@ import { join } from 'node:path';
 import { GetObjectCommand, PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
 import { loadVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
 const RENDER_ROOT = join(ROOT, '.tmp/video-render');
@@ -32,15 +33,7 @@ const max = Math.max(1, Number(arg('--max', '999')) || 999);
 const concurrency = Math.min(8, Math.max(1, Number(arg('--concurrency', '4')) || 4));
 
 function loadEnv() {
-  const env = { ...process.env };
-  const p = join(ROOT, '.env.local');
-  if (existsSync(p)) {
-    for (const line of readFileSync(p, 'utf8').split(/\r?\n/)) {
-      const m = line.match(/^([A-Z0-9_]+)=(.*)$/);
-      if (m && !env[m[1]]) env[m[1]] = m[2].trim();
-    }
-  }
-  return env;
+  return { ...loadLocalEnv() };
 }
 
 function sha256(buffer) {

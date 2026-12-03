@@ -1,3 +1,4 @@
+import StandardRegionalRelation from '@/components/standards/StandardRegionalRelation';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import LinkRow, { LinkRowList } from '@/components/ui/LinkRow/LinkRow';
@@ -21,8 +22,8 @@ import {
   getStandardChapters,
   groupChaptersByBook,
   standardChapterHeading,
-  isStandardChapterMerged,
   standardChapterPath,
+  standardChapterRegionalLabel,
 } from '@/lib/standards-articles';
 import { getTopicsForStandardDocument } from '@/lib/topics';
 import { buildStandardDocumentStructuredData } from '@/lib/standards-structured-data';
@@ -50,7 +51,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     description:
       chapterCount > 0
         ? `${entry.agencyName}「${entry.title}」を編・章・節の構造で読める全${chapterCount}章。`
-        : `${entry.agencyName}「${entry.title}」（全${entry.pages.toLocaleString('ja-JP')}ページ）の文書情報と出典。`,
+        : `${entry.agencyName}「${entry.title}」（全${entry.pages > 0 ? `${entry.pages.toLocaleString('ja-JP')}ページ` : 'HTML 版'}）の文書情報と出典。`,
     path: standardDocumentPath(entry),
   });
   // 同じ要綱を他の機関・版でも収録している文書（設定 editionCanonical）と、近畿以外の共通仕様書（本文の 98.7% が同じ・
@@ -93,15 +94,13 @@ export default async function StandardDocumentPage({ params }: { params: Promise
           { label: entry.agencyName, href: standardsAgencyPath(entry.agencyId) },
         ]}
         title={entry.title}
-        meta={<span className="text-sm">{entry.edition} · {chapters.length > 0 ? `${chapters.length}章 · ` : ''}{entry.pages.toLocaleString('ja-JP')}ページ</span>}
+        meta={<span className="text-sm">{entry.edition} · {chapters.length > 0 ? `${chapters.length}章 · ` : ''}{entry.pages > 0 ? `${entry.pages.toLocaleString('ja-JP')}ページ` : 'HTML 版'}</span>}
       />
         <div className="pt-5">
+        <StandardRegionalRelation document={entry} />
         {books.length > 0 && (
           <section aria-labelledby="chapters" className="mb-8">
             <h2 id="chapters" className="text-2xl font-bold text-(--ink)">章から読む</h2>
-            {isStandardChapterMerged(agency, document) && (
-              <p className="mt-2 text-[13px] text-(--ink-muted)">章は近畿地方整備局版のページで表示します（本文は同一）。</p>
-            )}
             {books.map((book) => (
               <div key={book.bookNumber} className="mt-5">
                 <h3 className="text-lg font-bold text-(--ink)">
@@ -113,7 +112,7 @@ export default async function StandardDocumentPage({ params }: { params: Promise
                       key={chapter.chapterId}
                       href={standardChapterPath(entry, chapter)}
                       title={standardChapterHeading(chapter)}
-                      meta={`${chapter.sections.length}節`}
+                      meta={[standardChapterRegionalLabel(entry, chapter), `${chapter.sections.length}節`].filter(Boolean).join(' · ')}
                       tone="ink"
                       arrow
                       data={{ 'data-cta': 'nav', 'data-cta-label': 'standards-chapter' }}

@@ -5,7 +5,7 @@ import { BetaAnalyticsDataClient } from '@google-analytics/data';
 import { google } from 'googleapis';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import dotenv from 'dotenv';
+import { loadLocalEnv } from '../lib/local-env.mjs';
 import { direction, duePeriods, weekPeriod, addDays, GSC_FINAL_LAG_DAYS, jst, records, currentRecords, samePeriod, saveRecord } from '../lib/business-direction.mjs';
 import { GSC_PROPERTY, SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { REPO_ROOT as root } from '../lib/repository-paths.mjs';
@@ -17,7 +17,7 @@ const CAMPAIGN_ROW_LIMIT = 10000;
 /** GA4 と AdSense をリンクした日（JST）。GA4 は遡って入らないので、これより前に始まる期間の AdSense 収益は欠測（0 円ではない）として載せない */
 const ADSENSE_LINKED_FROM = '2026-11-23';
 const args = process.argv.slice(2);
-dotenv.config({ path: '.env.local', quiet: true });
+loadLocalEnv();
 /** 正規表現のメタ文字をすべてエスケープする（GSC の includingRegex に渡す） */
 const field = (fieldName, value, matchType = 'EXACT') => ({ filter: { fieldName, stringFilter: { matchType, value } } });
 async function run() {

@@ -165,7 +165,7 @@ export function summarizeStatus(ledger, candidates, { now = new Date() } = {}) {
 export function listCandidates(articlesRoot = ARTICLES_ROOT) {
   const chapterUrls = new Map();
   for (const url of standardsRenderTargets(articlesRoot, { scope: 'all' })) {
-    const m = url.match(/^\/standards\/([^/]+)\/([^/]+)\/chapters\/([^/]+)/);
+    const m = url.match(/^\/standards\/([^/]+)\/([^/]+)\/(\d+-\d+)(?:-\d+)?$/);
     if (!m) continue;
     const key = `${m[1]}/${m[2]}/${m[3]}`;
     if (!chapterUrls.has(key)) chapterUrls.set(key, []);

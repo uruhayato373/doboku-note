@@ -18,7 +18,7 @@
  */
 import { writeFileSync, mkdirSync, existsSync } from "fs";
 import { dirname } from "path";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "../lib/local-env.mjs";
 import { getDaysRange } from "../lib/ga4-snapshot.mjs";
 import { ga4FromEnv, japanFilter, runReportAll, isLimited } from "../lib/ga4-client.mjs";
 import { summarize } from "../lib/web-vitals-rum.mjs";
@@ -26,7 +26,7 @@ import { datasetPath } from "../lib/datasets.mjs";
 import { todayJst } from "../lib/jst-date.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 
-dotenv.config({ path: ".env.local", quiet: true });
+loadLocalEnv();
 
 const TAG = "[fetch-ga4-web-vitals]";
 

@@ -134,8 +134,8 @@ test('listCandidates: 中身が異なる章だけを、manifest のハッシュ�
   const list = listCandidates();
   assert.ok(list.length > 100, `章 ${list.length}`);
   assert.ok(list.every((c) => /^[a-f0-9]{64}$/.test(c.outputSha256)));
-  assert.ok(list.some((c) => c.key === 'kinki/common/3-2'));
-  // 近畿と同じ中身の他機関の共通仕様書（北陸など）は対象にしない
+  assert.ok(list.some((c) => c.key === 'mlit/common/3-2'));
+  // 国交省版と同じ中身の他機関の共通仕様書（北陸など）は対象にしない
   assert.ok(!list.some((c) => c.key === 'hokuriku/common/1-2'));
 });
 

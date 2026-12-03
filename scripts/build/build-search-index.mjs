@@ -27,7 +27,7 @@ async function main() {
     const content = readFileSync(path, 'utf8');
     if (!isIndexableHtml(content)) continue;
     let searchContent = content;
-    const chapter = relative(OUT, path).replaceAll('\\', '/').match(/^standards\/([^/]+)\/([^/]+)\/chapters\/([^/]+)\/index.html$/u);
+    const chapter = relative(OUT, path).replaceAll('\\', '/').match(/^standards\/([^/]+)\/([^/]+)\/(\d+-\d+)\/index.html$/u);
     if (chapter) {
       const root = join(ARTICLES_ROOT, chapter[1], chapter[2]);
       const manifestPath = join(root, 'manifest.json');

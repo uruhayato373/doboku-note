@@ -20,9 +20,9 @@ test('共用の項目（stats47）だけがあるサービスは「共用の項�
   assert.equal(describeCredential('a8', services.a8, { env: {}, platform: 'darwin', exec: execWith([]) }).state, 'none');
 });
 
-test('エージェントのセッションで見つからないときは「無し」と推測せず「未確認」、対応外の OS も「未確認」', () => {
+test('Claude Code のセッションでも資格情報ストアを読むので、見つからなければ「無し」。対応外の OS は「未確認」（2026-12-02）', () => {
   const agent = { CLAUDECODE: '1' };
-  assert.equal(describeCredential('a8', services.a8, { env: agent, platform: 'darwin', exec: execWith([]) }).label, '未確認');
+  assert.equal(describeCredential('a8', services.a8, { env: agent, platform: 'darwin', exec: execWith([]) }).state, 'none');
   assert.equal(describeCredential('a8', services.a8, { env: agent, platform: 'darwin', exec: execWith(['stats47-measurement-a8']) }).state, 'shared');
   assert.equal(describeCredential('a8', services.a8, { env: {}, platform: 'linux', exec: execWith([]) }).state, 'unknown');
 });

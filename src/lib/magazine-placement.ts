@@ -195,9 +195,9 @@ function matchPeConstructionEssay(slug: string): MagazineId | null {
   if (/^pe-construction-(guide-required-essay|pe-secondary-essay-guide|setsumon-bunkai|aimai-hyougen-sahou|suikou-checklist|shiken-toujitsu-tejun|keyword-note-tsukurikata|secondary-study-method|gyoumu-keireki-hyou)$/.test(slug)) {
     return 'pe-construction-required-magazine';
   }
-  // 必須科目I の論点になるテーマ記事（海外展開・耐震）と、受験の意味を考える記事も入口の必須科目I へ（DN-0890）。
+  // 必須科目I の論点になるテーマ記事（海外展開・耐震）と、受験の意味・受かり方を考える記事も入口の必須科目I へ（DN-0890）。
   // ページ単位の検査がもくじタイルを導線に数えていた間、商品の導線が 0 のまま公開されていた。
-  if (/^pe-construction-(infra-system-overseas|seismic-damage-lessons|seismic-isolation-damping|public-servant-merit)$/.test(slug)) {
+  if (/^pe-construction-(infra-system-overseas|seismic-damage-lessons|seismic-isolation-damping|public-servant-merit|goukaku-pattern-koumuin)$/.test(slug)) {
     return 'pe-construction-required-magazine';
   }
   return null;
@@ -271,6 +271,7 @@ const CIVIL_EXAM_PREP_GUIDES: ReadonlySet<string> = new Set([
   'guide-hydraulics-basics',            // 1級 土木一般の水理
   'guide-structural-mechanics-basics',  // 1級 工学基礎の構造力学
   'guide-vs-pe',                        // 施工管理技士と技術士の違い（受験選択＝guide-1-vs-2 と同枠）
+  'guide-goukaku-pattern-koumuin',      // 1級 公務員技術者の合格体験記に共通する型（学習法＝guide-study-method と同枠）
 ]);
 
 const CIVIL_SECONDARY_ADJACENT_GUIDES: ReadonlySet<string> = new Set([
@@ -1011,7 +1012,7 @@ function resolvePlacementRaw(
     return { top: slot(isAfterExamDay('concrete-engineer', 'exam') ? 'ce-anki-note' : 'ce-chokuzen-pack', slug, 'top'), inline: [] };
   }
 
-  if (/^concrete-diagnostician-guide-(study-method|trends)$/.test(slug)) {
+  if (/^concrete-diagnostician-guide-(study-method|trends|juken-tejun)$/.test(slug)) {
     return { top: slot('cd-marugoto-pack', slug, 'top'), inline: [] };
   }
   if (/^concrete-diagnostician-textbook-(deterioration|investigation|maintenance|variation)$/.test(slug)) {

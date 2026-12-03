@@ -11324,6 +11324,185 @@
       "commit": "11124f2dfcd7",
       "verification": "docs/strategy/18_シリーズ方針.md の着手の条件",
       "note": "導線は EXP-068 の結果待ち、補強は自治体の土木担当 A-51 以降を先に書くと 18 番に記録（運営者判断 2026-12-02）"
+    },
+    {
+      "id": "DN-0867",
+      "at": "2026-12-02",
+      "task": "技術士一次（11/22）と主任技士（11/29）の試験翌日に deploy し、試験後の CTA へ切り替える",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "f27a4c56cfff",
+      "verification": "npm run deploy:main exit 0（run 46845229286）・本番 HTML の <main> 内の商品リンク順",
+      "note": "11/30 以降の deploy として 2026-12-02 に main 29edbd61b を昇格（deploy:main exit 0・check-production-ssr exit 0）。主任技士の概要・傾向の冒頭は令和形式テーマ別、過去問・テキストの冒頭は配合計算12問（試験後の商品）を本番 HTML で確認。技術士一次は 11/23 の deploy で済"
+    },
+    {
+      "id": "DN-1360",
+      "at": "2026-12-03",
+      "task": "todo:complete が他のカードも含む月間目標の行を丸ごと消す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/todo-lifecycle.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/todo-lifecycle.test.mjs",
+      "note": "PR #1845 でマージ済み"
+    },
+    {
+      "id": "DN-1361",
+      "at": "2026-12-03",
+      "task": "受験資格の判定ツールが、監理技術者補佐の経験を確かめずに「要件を満たす」と出す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/juken-shikaku.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/juken-shikaku.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1362",
+      "at": "2026-12-03",
+      "task": "総監の平成年度の過去問が、年度の新旧順に並ばない",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/category-layout.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/category-layout.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1363",
+      "at": "2026-12-03",
+      "task": "2級土木の過去問ナビが「学科」を「後期」と出し、モバイルで「問題前期」と表示する",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/past-exam-nav.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/past-exam-nav.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1364",
+      "at": "2026-12-03",
+      "task": "記事の更新日が OGP・構造化データ・カードで別の日付になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/doc-dates.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/doc-dates.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1372",
+      "at": "2026-12-03",
+      "task": "管理画面の販売の欠測が 0 と表示される",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/admin-product-sales.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/admin-product-sales.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1368",
+      "at": "2026-12-03",
+      "task": "商品の販売台帳で、建設部門とココナラの行が送客先 ID に結びつかない",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/product-sales.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/product-sales.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1370",
+      "at": "2026-12-03",
+      "task": "note を読む検査が共通部品を使わず、取得失敗を 0 件と数える",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-catalog.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "08eb4be91e38",
+      "verification": "node --test tests/note-catalog.test.mjs",
+      "note": "PR #1847 でマージ済み"
+    },
+    {
+      "id": "DN-1386",
+      "at": "2026-12-03",
+      "task": "コンクリート診断士の既存ガイド（overview・study-method）を JCI の一次情報と食い違う箇所で直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "記事作成時の guide-fact-checker 運用で捕捉済み。既存記事の一次情報ずれは個別に照合するしかなく機械ゲート化できない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "605d446d1dee",
+      "verification": "guide-fact-checker 照合で要修正0（技術士の区分の書き方を修正後）・lint-mdx-mobile・textlint・dev で4ページ200",
+      "note": "todo-complete.mjs 経由で完了処理"
+    },
+    {
+      "id": "DN-1387",
+      "at": "2026-12-03",
+      "task": "舗装施工管理技術者の既存ガイドに、受験資格の区分②〜④・実務経験の数え方・一般試験免除の申請手順・返金条件を一次情報で足す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "605d446d1dee",
+      "verification": "R08manual_1.pdf を原本で確認・guide-fact-checker の指摘反映・lint-mdx-mobile・textlint・dev で2ページ200",
+      "note": "todo-complete.mjs 経由で完了処理"
     }
   ]
 }

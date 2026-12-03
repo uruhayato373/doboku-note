@@ -19,47 +19,29 @@
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { execFileSync } from 'node:child_process';
 import { MAX_FETCH_FAIL_RATE } from '../lib/inconclusive-gate.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { fetchNoteDetails } from '../lib/note-api.mjs';
+import { noteMagazines } from '../lib/note-catalog.mjs';
 
 const CI = process.argv.includes('--ci');
 // --live: 公開記事の CTA が「ライブ note に反映済みか」を note 公開 API(body+embedded)で機械検証する（D5）。
 // ソースのマーカー(D1)はあってもライブ未反映＝再投稿もれ、を検出する（2026-06-18 に総監19本で実害化）。
 // 実証済みの curl --ssl-no-revoke を shell-out（会社PCプロキシ・CI 双方で疎通）。
 const LIVE = process.argv.includes('--live');
-// note 公開記事 API を取得し body+embedded_contents の結合文字列を返す（取得不能は null）。
-function fetchLiveBlob(noteId) {
-  try {
-    const out = execFileSync('curl', [
-      '-s',
-      '--ssl-no-revoke',
-      '--max-time', '25',
-      '-H', 'User-Agent: Mozilla/5.0',
-      '-H', 'Accept: application/json',
-      `https://note.com/api/v3/notes/${noteId}`,
-    ], { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 });
-    const d = JSON.parse(out); const data = d.data || d;
-    return JSON.stringify(data.body || '') + JSON.stringify(data.embedded_contents || []);
-  } catch { return null; }
+// note 公開記事 API を取得し body+embedded_contents の結合文字列を返す。取得失敗・エラー応答は null（CTA 欠落と数えない・DN-1370）。
+async function fetchLiveBlob(noteId) {
+  if (!/^n[0-9a-f]{6,}$/.test(noteId)) return null;
+  const { data } = await fetchNoteDetails(noteId, { timeoutSec: 25 });
+  return data ? JSON.stringify(data.body || '') + JSON.stringify(data.embedded_contents || []) : null;
 }
 const CONFIG = readDataset(ROOT, 'config.note-funnel');
-const magSrc = readFileSync(join(ROOT, 'src/lib/note-magazines.ts'), 'utf8');
-
-// note-magazines.ts から公開済みマガジン {id, noteId} を抽出
+// 公開済みマガジン {id, noteId}（台帳の正本 config/products.json・note-catalog.mjs）
 function publishedMagazines() {
-  const out = [];
-  const re = /\{[\s\S]*?id:\s*'([^']+)'[\s\S]*?published:\s*(true|false)[\s\S]*?noteUrl:\s*'([^']*)'[\s\S]*?\}/g;
-  let m;
-  while ((m = re.exec(magSrc))) {
-    const [, id, published, noteUrl] = m;
-    if (published === 'true' && noteUrl) {
-      const noteId = (noteUrl.match(/\/m\/([a-z0-9]+)/) || [])[1] || '';
-      out.push({ id, noteId, noteUrl });
-    }
-  }
-  return out;
+  return noteMagazines(ROOT)
+    .filter((m) => m.published === true && m.noteUrl)
+    .map((m) => ({ id: m.id, noteId: (m.noteUrl.match(/\/m\/([a-z0-9]+)/) || [])[1] || '', noteUrl: m.noteUrl }));
 }
 // 売り場から外した商品（catalog.shelvedAt・DN-0944）は note で販売を続けるが、もくじには載せない
 const SHELVED = new Set(readDataset(ROOT, 'config.products').products.filter((p) => p.catalog?.shelvedAt).map((p) => p.id));
@@ -160,7 +142,7 @@ for (const [key, ex] of Object.entries(CONFIG.exams)) {
     if (LIVE) {
       const noteId = fm(raw, 'noteId') || (url.match(/\/n\/([a-z0-9]+)/) || [])[1] || '';
       if (noteId && noteId !== 'TBD') {
-        const blob = fetchLiveBlob(noteId);
+        const blob = await fetchLiveBlob(noteId);
         liveChecked++;
         if (blob === null) {
           liveWarn.push(`[${key}] 「${name}」live 取得失敗（noteId=${noteId}）`);

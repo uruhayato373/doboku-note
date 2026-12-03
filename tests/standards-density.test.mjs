@@ -20,8 +20,8 @@ test('templateOf: out/ の名前からテンプレートを引く', () => {
   assert.equal(templateOf('standards.html'), 'top');
   assert.equal(templateOf('standards/kinki.html'), 'agency');
   assert.equal(templateOf('standards/kinki/common.html'), 'document');
-  assert.equal(templateOf('standards/mlit/x/chapters/9-4.html'), 'chapter');
-  assert.equal(templateOf('standards/mlit/x/chapters/9-4/sections/1.html'), 'section');
+  assert.equal(templateOf('standards/mlit/x/9-4.html'), 'chapter');
+  assert.equal(templateOf('standards/mlit/x/9-4-1.html'), 'section');
   for (const p of ['standards/data.html', 'standards/compare.html', 'standards/a/b/part-01.html', 'about.html', 'standards/a/b/toc.json']) {
     assert.equal(templateOf(p), null, p);
   }
@@ -78,8 +78,8 @@ const FULL = {
   'standards.html': 'pass-top',
   'standards/a.html': 'pass-agency',
   'standards/a/b.html': 'pass-agency',
-  'standards/a/b/chapters/1.html': 'pass-chapter',
-  'standards/a/b/chapters/1/sections/1.html': 'pass-chapter',
+  'standards/a/b/1-1.html': 'pass-chapter',
+  'standards/a/b/1-1-1.html': 'pass-chapter',
   'standards/data.html': 'too-much-prose',
 };
 
@@ -106,7 +106,7 @@ test('違反が 1 つあれば exit 1 でページとルールを挙げる', () 
 test('out/standards が無い・テンプレートが 0 ページは検査不成立（exit 2）', () => {
   assert.equal(run(join(tmpdir(), 'standards-density-missing-' + Date.now())).status, 2);
   const noSection = { ...FULL };
-  delete noSection['standards/a/b/chapters/1/sections/1.html'];
+  delete noSection['standards/a/b/1-1-1.html'];
   const out = makeOut(noSection);
   try {
     const r = run(out);

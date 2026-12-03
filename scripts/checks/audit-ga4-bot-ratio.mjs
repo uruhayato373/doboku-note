@@ -24,10 +24,10 @@ import { BetaAnalyticsDataClient } from "@google-analytics/data";
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { join } from "path";
 import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
-import dotenv from "dotenv";
+import { loadLocalEnv } from "../lib/local-env.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 
-dotenv.config({ path: ".env.local" });
+loadLocalEnv();
 
 const DEFAULT_DAYS = 14;
 const DEFAULT_MIN_USERS = 5;

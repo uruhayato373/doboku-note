@@ -13,6 +13,7 @@ import SectionBlock from '@/components/layout/SectionBlock';
 import AffiliateSlot from '@/components/ui/AffiliateSlot/AffiliateSlot';
 import AdSlot from '@/components/ads/AdSlot';
 import { getStandardsCatalog } from '@/lib/standards';
+import { docLatestAt } from '@/lib/doc-dates';
 
 const categories = categoriesData as CategoryDef[];
 const standardsTotals = getStandardsCatalog().totals;
@@ -39,11 +40,7 @@ function pickRecent(allMeta: DocMeta[], n: number): LatestArticle[] {
     .filter((m) => !m.hideFromHome)
     .filter((m) => m.title && !m.title.startsWith("§"))
     .map((m) => {
-      const dateStr =
-        m.updatedAt ||
-        m.dateModified ||
-        m.publishedAt ||
-        m.created;
+      const dateStr = docLatestAt(m);
       const date = dateStr ? new Date(dateStr) : null;
       return { meta: m, ts: date && !Number.isNaN(date.getTime()) ? date.getTime() : 0 };
     })
@@ -55,7 +52,7 @@ function pickRecent(allMeta: DocMeta[], n: number): LatestArticle[] {
       title: meta.shortTitle || meta.title,
       category: meta.category,
       categoryLabel: meta.category ? labelByCategory.get(meta.category) : undefined,
-      date: meta.updatedAt || meta.dateModified || meta.publishedAt || meta.created,
+      date: docLatestAt(meta),
       tags: (meta.tags || []).filter((t) => !isStructuralTag(t)),
       image: getCardImage(meta),
     }));
