@@ -3,6 +3,10 @@ notePricing: free
 noteSeries: 合格体験記の集計（公務員）
 noteContentType: learning
 utmCampaign: pe-construction-goukaku-shukei-1
+noteStatus: published
+notePublishedAt: "2026-12-03"
+noteId: "n875ab08e9f77"
+noteUrl: "https://note.com/dobokunote/n/n875ab08e9f77"
 title: "【技術士】受かったのは何回目だったか｜公務員80人の合格体験記を集計"
 coverTitle: ["受かったのは", "何回目だったか"]
 cover:
@@ -14,7 +18,6 @@ cover:
   benefit: "落ちた後の立て直し方"
   badge: false
   pop: cover-pop.d7d0902f.png
-draft: true
 ---
 
 # 【技術士】受かったのは何回目だったか｜公務員80人の合格体験記を集計
@@ -105,7 +108,7 @@ draft: true
 
 口頭試験を申込書から組み立てる、論文を国の資料で整理する、人に見てもらう、朝と通勤で続ける。件数つきで7つの型にまとめています。
 
-[公務員技術者80人の合格体験記から見えた、技術士の受かり方のパターン](https://doboku-note.com/exam/pe-construction/guide/goukaku-pattern-koumuin?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-goukaku-shukei-1)
+[公務員技術者80人の合格体験記から見えた、技術士の受かり方のパターン](https://doboku-note.com/exam/pe-construction/guide/goukaku-pattern-koumuin?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-goukaku-shukei-1&utm_term=n875ab08e9f77)
 
 最新の試験制度は、受験する年度の受験申込み案内で確かめてください。
 

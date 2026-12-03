@@ -3,6 +3,10 @@ notePricing: free
 noteSeries: 合格体験記の集計（公務員）
 noteContentType: learning
 utmCampaign: c1-goukaku-shukei-3
+noteStatus: published
+notePublishedAt: "2026-12-03"
+noteId: "ndc9e3ec03310"
+noteUrl: "https://note.com/dobokunote/n/ndc9e3ec03310"
 title: "【1級土木施工管理技士】合格の決め手で最多は「経験記述の準備」｜公務員24人の合格体験記を集計"
 coverTitle: ["合格の決め手で最多は", "経験記述の準備"]
 cover:
@@ -14,7 +18,6 @@ cover:
   benefit: "1つの工事を組み替える準備"
   badge: false
   pop: cover-pop.e2537862.png
-draft: true
 ---
 
 # 【1級土木施工管理技士】合格の決め手で最多は「経験記述の準備」｜公務員24人の合格体験記を集計
@@ -104,7 +107,7 @@ draft: true
 
 過去問の反復、通勤とすき間時間、経験記述の組み替え、始めることの壁。件数つきで7つの型にまとめています。
 
-[公務員技術者24人の合格体験記から見えた、1級土木施工管理技士の受かり方](https://doboku-note.com/exam/civil-construction-1/guide/goukaku-pattern-koumuin?utm_source=note&utm_medium=referral&utm_campaign=c1-goukaku-shukei-3)
+[公務員技術者24人の合格体験記から見えた、1級土木施工管理技士の受かり方](https://doboku-note.com/exam/civil-construction-1/guide/goukaku-pattern-koumuin?utm_source=note&utm_medium=referral&utm_campaign=c1-goukaku-shukei-3&utm_term=ndc9e3ec03310)
 
 受検資格や試験の形は年度で変わります。受ける年度の「受検の手引」で確かめてください。
 
