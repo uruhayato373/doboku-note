@@ -195,6 +195,8 @@ function main() {
     let removedLines = 0;
     let addedLines = 0;
     const changedChapterIds = [];
+    // 地方の訂正・追加を差し込んだ章（中国版）。本文は基準と同じでも、差し込みがあるので基準へまとめない
+    const amendedChapterIds = manifest.chapters.filter((chapter) => (chapter.amendments?.rows ?? 0) > 0).map((chapter) => chapter.chapterId);
     for (const chapter of manifest.chapters) {
       const baselineChapter = baselineByChapter.get(chapter.chapterId);
       if (baselineChapter?.outputSha256 === chapter.outputSha256) {
@@ -242,6 +244,7 @@ function main() {
       sameChapters,
       changedChapters: changedChapterIds.length,
       changedChapterIds,
+      amendedChapterIds,
       removedLines,
       addedLines,
     });
