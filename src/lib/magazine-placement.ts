@@ -1012,7 +1012,7 @@ function resolvePlacementRaw(
     return { top: slot(isAfterExamDay('concrete-engineer', 'exam') ? 'ce-anki-note' : 'ce-chokuzen-pack', slug, 'top'), inline: [] };
   }
 
-  if (/^concrete-diagnostician-guide-(study-method|trends)$/.test(slug)) {
+  if (/^concrete-diagnostician-guide-(study-method|trends|juken-tejun)$/.test(slug)) {
     return { top: slot('cd-marugoto-pack', slug, 'top'), inline: [] };
   }
   if (/^concrete-diagnostician-textbook-(deterioration|investigation|maintenance|variation)$/.test(slug)) {
