@@ -28,7 +28,7 @@ import { spawnSync } from 'node:child_process';
 import { join, dirname, relative } from 'node:path';
 import { chromium } from 'playwright';
 import { recordPublishedTagHash } from '../lib/note-republish-hash.mjs';
-import { NOTE_TAG_CAP, isExactSync, planTagSync, verifyTagSync } from '../lib/note-tag-plan.mjs';
+import { NOTE_TAG_CAP, NOTE_TAG_MIN, isExactSync, planTagSync, verifyTagSync } from '../lib/note-tag-plan.mjs';
 import { applyTagsOnSettings, readNoteAsAuthor, tagsOfNote } from '../lib/note-tag-editor.mjs';
 import { publishLive } from '../lib/note-live-publish.mjs';
 import { leanContextOptions } from '../lib/playwright-launch.mjs';
@@ -45,7 +45,7 @@ const MAX_ADD = Number(getArg('--max-add') || 0) || Infinity; // テスト用: 1
 // 公開 API の読み取り間隔。900本を 0.25 秒間隔で読んだ直後に note.com 全体が 403（CloudFront）になった
 // （2026-09-23・約1分で解除）。一括では 1 秒空け、403 は待って読み直し、続くなら止める。
 const THROTTLE_MS = Number(getArg('--throttle-ms') || 1000);
-const GOAL = 90;     // ライブで満たしたい下限
+const GOAL = NOTE_TAG_MIN; // ライブで満たしたい下限（原稿と同じ・note の上限が 30 になったので 90 から変更）
 const ARTICLE = getArg('--article');
 const LIST = getArg('--list');
 const PROFILE = resolveProfileDir('note', { cwd: ROOT, repoRoot: ROOT });
@@ -143,7 +143,7 @@ for (const a of articles) {
   const plan = planTagSync({ live, desired, prune: PRUNE });
   const note = plan.overflow ? ` (上限${NOTE_TAG_CAP}で${plan.overflow}件は追加不可)` : '';
   const extraNote = PRUNE ? ` 削除${plan.extra.length}` : (plan.extraCount ? ` 余分=${plan.extraCount}（--prune で削除）` : '');
-  console.log(`[plan] ${noteId} live=${live.length} desired=${desired.length} 不足=${plan.missing.length}${extraNote} → 追加${plan.addable.length}で live=${plan.willBe}${plan.willBe < GOAL ? ' ⚠<90' : ''}${note}  ${a.replace(/^content\/note\//, '')}`);
+  console.log(`[plan] ${noteId} live=${live.length} desired=${desired.length} 不足=${plan.missing.length}${extraNote} → 追加${plan.addable.length}で live=${plan.willBe}${plan.willBe < GOAL ? ` ⚠<${GOAL}` : ''}${note}  ${a.replace(/^content\/note\//, '')}`);
   if (plan.changed) plans.push({ a, noteId, tagsFile, desired, plan, missing: plan.addable, extra: plan.extra, liveCount: live.length });
   else if (isExactSync(plan)) recordInSync(tagsFile);
 }
@@ -201,7 +201,7 @@ try {
       if (!(await publishLive(page, p.noteId, undefined, p.isPaid, { preserveLines: true, onSettings, screenshotPrefix: 'nst' }))) { fail++; continue; }
       console.log('[5] 更新する');
 
-      // 検証: API 再取得でライブが目標(≥90)に達したか。note 上限ゆえ desired 全一致でなく件数で判定。
+      // 検証: API 再取得でライブが目標（NOTE_TAG_MIN 以上）に達したか。note 上限ゆえ desired 全一致でなく件数で判定。
       await sleep(3000);
       const got = p.viaLogin ? await authedTags(p.noteId) : await liveTags(p.noteId);
       if (got?.blocked) { console.error('[6] ✗ note.com が 403（アクセス制限）→ 残りを中断'); fail++; break; }
@@ -218,7 +218,7 @@ try {
         partial++; continue;
       }
       console.log(`[6] API検証OK（live=${after.length}・目標${GOAL}達成）`);
-      // ライブが ≥90 に達した＝タグ意図を反映。source タグ hash を in-sync 化（以降の source 変更は再度 drift）。
+      // ライブが目標に達した＝タグ意図を反映。source タグ hash を in-sync 化（以降の source 変更は再度 drift）。
       if (recordPublishedTagHash(relative(ROOT, p.tagsFile))) console.log('[6b] タグハッシュ記録（in-sync）');
       ok++;
     } catch (e) { console.error(`[FAIL] ${p.noteId}: ${e.message.split('\n')[0]}`); fail++; }
