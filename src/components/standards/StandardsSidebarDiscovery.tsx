@@ -97,7 +97,7 @@ function RegionalVersions({ document, chapter }: { document: StandardDocument; c
             href={version.href}
             title={regionLabel(version.agencyNames)}
             current={version.current}
-            description={!version.current && version.changed ? <span className="font-bold text-warn">この章に本文の違いあり</span> : undefined}
+            description={!version.current && version.changed ? <span className="font-bold text-(--warn-text-emphasis)">この章に本文の違いあり</span> : undefined}
           />
         ))}
       </LinkRowList>

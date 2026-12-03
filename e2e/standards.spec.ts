@@ -75,7 +75,7 @@ test('文書ページの主導線が「章から読む」で、章記事へ移�
   await expect(page.getByRole('heading', { name: '原典PDFページで確認する' })).toHaveCount(0);
 
   await page.getByRole('link', { name: /第3章 無筋・鉄筋コンクリート/ }).first().click();
-  await expect(page).toHaveURL(/\/standards\/kinki\/common\/chapters\/1-3$/);
+  await expect(page).toHaveURL(/\/standards\/mlit\/common\/1-3$/);
   await expect(page.locator('main h1')).toContainText('第3章 無筋・鉄筋コンクリート');
 });
 
@@ -109,7 +109,7 @@ test('第1編から第2編へ切り替わる箇所が別の章記事に分かれ
   if (testInfo.project.name === 'mobile-chromium') await nav.locator(':scope > summary').click();
   await nav.locator('[data-standards-nav="tree"] summary').filter({ hasText: '材料編' }).click();
   await nav.locator('a[href="/standards/mlit/common/2-1"]').click();
-  await expect(page).toHaveURL(/\/standards\/kinki\/common\/chapters\/2-1$/);
+  await expect(page).toHaveURL(/\/standards\/mlit\/common\/2-1$/);
   await expect(page.locator('main h1')).toContainText('第1章 一般事項');
   await expect(page.locator('main').first()).toContainText('第2編 材料編');
 });
@@ -154,7 +154,7 @@ test('章記事のナビが現在章を強調し、モバイルでは折りた�
   const firstSection = sidebar.locator('[data-standards-nav="sections"] a').first();
   const href = await firstSection.getAttribute('href');
   expect(href).toBeTruthy();
-  await expect(page.locator(`[data-standards-chapter="1-3"] ${href}`)).toBeVisible();
+  await expect(page.locator(`[data-standards-chapter="1-3"] [id="${href!.slice(1)}"]`)).toBeVisible();
   // 目次の下の回遊（関連記事・他の地方整備局の同じ章）。右の欄は固定も欄内スクロールもしない（2026-11-15）ので、
   // 目次は全高で出て、関連記事の枠はその下にある。最初の画面に入ることは求めず、目次の後に出ることを確かめる。
   const related = sidebar.getByRole('heading', { name: 'この章を実務・試験で深める' });
@@ -162,7 +162,8 @@ test('章記事のナビが現在章を強調し、モバイルでは折りた�
   const treeBottom = await sidebar.locator('[data-standards-nav="tree"]').evaluate((el) => el.getBoundingClientRect().bottom);
   const relatedTop = await related.evaluate((el) => el.getBoundingClientRect().top);
   expect(relatedTop).toBeGreaterThan(treeBottom);
-  await expect(sidebar.locator('[data-standards-nav="regions"] [aria-current="page"]')).toContainText('近畿');
+  // 国交省版は、同じ本文の地方整備局をまとめて 1 行に出す（違いのある局だけ別の行のリンク）
+  await expect(sidebar.locator('[data-standards-nav="regions"] [aria-current="page"]')).toContainText('国土交通省');
   await expect(sidebar.locator('[data-standards-nav="regions"] a')).not.toHaveCount(0);
 });
 
@@ -219,7 +220,7 @@ test('章の途中で終わる part と、章の途中から始まる part の�
 
 test('最大の章（167ページ）は節ページに分かれ、節目次から目的の節へ移れる', async ({ page }, testInfo) => {
   // 3-2 は 18 節 167 ページ（本文約 488KB）。章ページは節の一覧にし、本文は
-  // /chapters/3-2/sections/{節} の節ページで出す（config/standards-structure.json の sectionPages）。
+  // /standards/mlit/common/3-2-{節} の節ページで出す（config/standards-structure.json の sectionPages）。
   await page.goto('/standards/mlit/common/3-2');
   await expect(page.locator('[data-standards-section-index="3-2"] > ol > li')).toHaveCount(18);
 
@@ -233,7 +234,7 @@ test('最大の章（167ページ）は節ページに分かれ、節目次か�
   await links.nth(9).click();
 
   // 第10節の節ページへ移り、本文がそこにある（節目次は現在の節を強調する）
-  await expect(page).toHaveURL(/\/standards\/kinki\/common\/chapters\/3-2\/sections\/10$/);
+  await expect(page).toHaveURL(/\/standards\/mlit\/common\/3-2-10$/);
   await expect(page.locator('main article h1')).toContainText('第10節');
   await expect(page.locator('[data-standards-chapter="3-2"][data-standards-section="10"] h2').first()).toBeVisible();
 
@@ -251,7 +252,7 @@ test('章記事の OGP がサイト既定ではなく章ごとの画像を指す
   const image = page.locator('meta[property="og:image"]');
   await expect(image).toHaveAttribute(
     'content',
-    /\/posts\/standards-articles\/kinki\/common\/chapters\/1-3\/ogp\.png$/,
+    /\/posts\/standards-articles\/mlit\/common\/chapters\/1-3\/ogp\.png$/,
   );
   await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary_large_image');
 });
