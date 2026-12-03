@@ -62,7 +62,9 @@ if (!fs.existsSync(CATALOG)) {
   process.exit(2)
 }
 const catalog = JSON.parse(fs.readFileSync(CATALOG, 'utf8'))
-const targets = catalog.documents.filter((d) => (ROLE === 'all' ? true : d.role === ROLE))
+// HTML 版を原本にした文書（国交省の共通仕様書 mlit/common）は PDF のページ画像を持たないので対象外（件数は出す）
+const htmlSourced = catalog.documents.filter((d) => d.sourceKind === 'html')
+const targets = catalog.documents.filter((d) => d.sourceKind !== 'html' && (ROLE === 'all' ? true : d.role === ROLE))
 if (targets.length === 0) {
   console.error(`[check-standards-page-images] ✗ 対象 0 件（role=${ROLE}）。検査不成立`)
   process.exit(2)
@@ -173,7 +175,7 @@ for (const doc of targets) {
   }
 }
 
-console.log(`[check-standards-page-images] 対象 ${targets.length} 文書 / manifest 実検査 ${checkedManifests} 件`)
+console.log(`[check-standards-page-images] 対象 ${targets.length} 文書 / manifest 実検査 ${checkedManifests} 件（HTML 版が原本で対象外 ${htmlSourced.length} 文書）`)
 console.log(`[check-standards-page-images] 実体がある文書 ${docsWithLocalBytes} 件（repo ${docsInRepo} / vault ${docsInVault}）/ 画像 sha256 実照合 ${checkedPages} 枚${DEEP ? '（--deep 全件）' : `（各文書 約${SAMPLE} 枚のサンプル。全件は --deep）`}`)
 if (companionLabelled.length) console.log(`[check-standards-page-images] companion の版面ページ番号（編-ページ形）を拾えた数: ${companionLabelled.filter((s) => !s.includes(' 0/')).length}/${companionLabelled.length} 文書（0 件は失敗にしない）`)
 for (const w of warns) console.warn(`  ! ${w}`)
