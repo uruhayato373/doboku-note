@@ -631,7 +631,8 @@
     "note-replace-intro": "node scripts/note/note-replace-intro.mjs",
     "moshimo-report": "node scripts/affiliate/moshimo-report.mjs",
     "dev:ad-preview": "AFFILIATE_SLOT_PREVIEW=1 npm run dev",
-    "standards:mlit-common": "node scripts/standards/build-mlit-common.mjs"
+    "standards:mlit-common": "node scripts/standards/build-mlit-common.mjs",
+    "check-standards-legacy-urls": "node scripts/checks/check-standards-legacy-urls.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1141.0",
