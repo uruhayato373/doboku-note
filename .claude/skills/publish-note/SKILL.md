@@ -34,7 +34,7 @@ browser-use CLI（Chrome プロファイル経由）で **note.com/dobokunote** 
 | 有料フラグ | frontmatter `is_paid` / `price_jpy` | frontmatter **`notePricing: paid`** / **`price: 500`** |
 | 有料境界マーカー | 本文中 `ここから先は有料部分:` 行 | **既定＝`## 試験問題`/`## 予想問題` 行の直前**（intro・「この記事でわかること」・冒頭CTA は無料プレビュー、試験問題＋解答以降が有料）。**境界見出しはコンテンツ型ごとに上書き可**＝Windows/Playwright 版 `note-publish.mjs` が frontmatter `paidBoundary`（H2 見出しの先頭一致 regex）または `--boundary-regex` を読む。**1級土木 完全攻略パック（工事別）は `paidBoundary: 品質管理`**（導入＋冒頭CTA＋想定工事概要が無料・5管理の完成答案以降が有料）。境界が見つからなければ公開中断（boundaryBeforeExam ゲート） |
 | マガジン名/説明/価格 | 各 vertical の設定 | **`総監模範論文-<persona>/note掲載文.txt`** からコピペ |
-| ハッシュタグ | 記事内 | **`<RXX>/hashtags.txt`**（**90 個以上必須**〜99・**1 行 1 タグ**＝`#` 接頭辞・改行区切り。space 区切り単一行は note 側で 1 タグ扱いになる不良。`npm run check-note-hashtags` が機械検査、`--staged` で pre-commit ゲート。note-publish は 99 で打ち切り） |
+| ハッシュタグ | 記事内 | **`<RXX>/hashtags.txt`**（**20〜30 個**・note の上限 30・**1 行 1 タグ**＝`#` 接頭辞・改行区切り。space 区切り単一行は note 側で 1 タグ扱いになる不良。`npm run check-note-hashtags` が機械検査、`--staged` で pre-commit ゲート。note-publish は 99 で打ち切り） |
 | アイキャッチ | 生成画像 | **`<RXX>/img/cover.png`** |
 | 購入特典PDF | なし | **`<RXX>/模範論文-*.pdf`**（有料エリアに添付。**Windows/Playwright では `note-attach-pdf`〔`note-attach-file.mjs`〕で自動化済**＝本 browser-use 系では半自動） |
 | 公開URL記録 | `note-published.json`（items） | **各記事 frontmatter `noteUrl`/`noteId`** ＋ `src/lib/note-magazines.ts`（マガジンURL・published） |
@@ -203,7 +203,7 @@ browser-use --headed --profile "$NOTE_PROFILE" state 2>&1 > /tmp/note-acct.txt
 - **Playwright 版も目次挿入に対応済（2026-07-02）**＝`note-publish.mjs`（新規公開・Phase 6.5）と `note-update-body.mjs`（全文置換後の再挿入・4.5）が H2>=3 で本文先頭に note ネイティブ目次（`#toc-setting`）を挿入する（`--no-toc` で抑止）。目次は Phase 4.5（browser-use）だけの手作業ではなくなった。検証は screenshot 目視（`.tmp/np-toc.png` / `.tmp/nu-toc-*.png`）
 - **macOS 実行の注意（note-update-body）**: 本文全置換の「全選択」は Meta+A（Ctrl+A は行頭移動で空化に失敗→本文二重化）。`note-publish.mjs` は /new 空エディタ paste なので影響なし。無料記事の `--commit` は「更新する」まで自動完走（2026-07-14 実証で旧「未対応」は解消）
 - **メンバーシップ連携記事（price=0 だが会員限定）**: `note-update-body` は3段の試し読みフロー（`公開に進む → 試し読みエリアを設定 → 更新する`）に対応。入口LP（まるごとパック等）の無料プレビュー復旧は `--trial-line-bottom`（試し読みラインを末尾-1に設置。絶対末尾は全ロックに戻る罠あり）。無料設定のまま意図して全文ロックしている記事は `--keep-member-lock`。無料記事でどちらも無いと試し読み画面で中断する（ラインなしの更新で全文会員限定になる事故の防止・2026-09-23〜）。試し読みの画面が直接開く回も同じく判定・中断し、反映後は `[5g]` で本文の更新を確かめる（2026-10-05〜）。詳細 SSOT: `.claude/knowledge/reference/note-api-verification.md`「メンバーシップ試し読みフロー」
-- **公開済み記事へのタグ差分追加**: `scripts/note/note-sync-tags.mjs`（本文非破壊・note上限99・不足分をlive照合で追加。上限99で足せないときは `--prune` で原稿に無いタグを外してから足す）。note-update-body は単発では本文専用だが、`--sync`（未反映の部品だけ）や `--parts body,cover,tags` でカバー・タグも 1 回の更新に含められる（Mac の週次 note-sync はこちらで記事単位にまとめて反映する）。タグdrift は `check-note-republish` が surface
+- **公開済み記事へのタグ差分追加**: `scripts/note/note-sync-tags.mjs`（本文非破壊・note上限30・不足分をlive照合で追加。上限99で足せないときは `--prune` で原稿に無いタグを外してから足す）。note-update-body は単発では本文専用だが、`--sync`（未反映の部品だけ）や `--parts body,cover,tags` でカバー・タグも 1 回の更新に含められる（Mac の週次 note-sync はこちらで記事単位にまとめて反映する）。タグdrift は `check-note-republish` が surface
 - **frontmatter の note* 行**: `note-publish.mjs` の公開後 writeback は `noteUrl`/`noteId`/`notePublishedAt`/`noteStatus` を **行が無ければ挿入**する（`setFmField`・2026-07-02 是正）。旧実装は replace-only で、テンプレに note* 行が無い記事は URL 記録が無音失敗し、`note-publish-magazine` の冪等ガード（noteUrl 有無）も効かず一括重複公開の危険があった
 - **Phase 7-Tags**: `<RXX>/hashtags.txt` の内容を入力
 - 予約日時があれば予約投稿、なければ「今すぐ公開」または下書き保存のみ

@@ -294,8 +294,8 @@ node scripts/checks/check-note-price-consistency.mjs --json      # 機械可読
 
 | トラック | ゲート | 見るもの |
 |---|---|---|
-| ソース | `npm run check-note-hashtags` | `content/note/**/hashtags*.txt` が90個以上か。pre-commit（staged）＋ CI 全量 |
-| ライブ | `npm run check-note-live-tags` | note API の `hashtag_notes` が90個以上か。curl 経路・土曜の収集の note-audit 段（月 1 回） |
+| ソース | `npm run check-note-hashtags` | `content/note/**/hashtags*.txt` が20個以上か（staged は上限30以内も）。pre-commit（staged）＋ CI 全量 |
+| ライブ | `npm run check-note-live-tags` | note API の `hashtag_notes` が20個以上か（2026-12-03 に note の上限が 30 へ下がったため 90 から変更）。curl 経路・土曜の収集の note-audit 段（月 1 回） |
 
 土曜の収集は 2026-11-14 に note の照合を 2 段に分けた（DN-1196）。毎週の note-status 段は公開状態・マガジン・題名と価格の 4 本、月 1 回（前回から 27 日）の note-audit 段は全記事を 1 本ずつ見る構造・タグ・本文・カード・導線の 5 本。すぐ見たいときは運営者が `node scripts/ops/weekly-collect.mjs --only note-audit` で回す。note-audit 段（`scripts/lib/weekly-collect-plan.mjs`）はこのタグ検査だけでなく、`check-note-structure --ci` / `check-note-live-headings` / `audit-note-cards` / `verify-note-status --ci --snapshot` / `verify-note-magazines --vs-txt --contents --json` / `check-magazine-membership --ci` / `audit-note-funnel --live --ci` / `note-reconcile-title-price --commit` を同じ段で順に回す。ログインは要らないが、直すにはログインが要るので土曜に寄せ、その日のレビューが結果を読む（2026-10-25 まで CI の note-live-audit.yml・DN-0847）。指摘は段の warn、取得失敗が支配的な検査不成立は failed（Issue channel weekly-collect）。
 
