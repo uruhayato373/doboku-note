@@ -281,10 +281,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-katsudou-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-katsudou-1",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-katsudou-1/video",
+        "cover": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-katsudou-1/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-katsudou-1/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-katsudou-1/subtitles"
+      },
+      "publishAt": "2026-12-05T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-03T22:51:17.257Z",
+          "digest": "113d77f824092dbd43b71d62927d5a91cb865f65282f7f648de58a403cbac5e7"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-03T22:51:17.257Z",
+        "contentSha256": "2d10b9a1d5d06de257c9232ecdb47fe35edd64cb4bda48a0afac37b1224cee19"
+      },
+      "times": {
+        "rendered": "2026-12-03T22:51:17.448Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
