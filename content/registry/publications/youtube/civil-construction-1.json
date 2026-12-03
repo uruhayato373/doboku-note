@@ -216,7 +216,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-joukyou-2",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -241,13 +241,38 @@
         "contentSha256": "3c65883c41e0a1208ce022b2731d44e37e05cd169ec776c8c34686c335e0ad0a"
       },
       "times": {
-        "rendered": "2026-12-02T21:57:48.686Z"
+        "rendered": "2026-12-02T21:57:48.686Z",
+        "uploaded": "2026-12-03T22:17:10.460Z"
       },
       "delivery": {
         "inputSha256": "63f1b0c1c1bd8cd42847a008824214340aa6b137be01480c0378c33c291b16ed",
         "marker": "dn-single-dd0aa55ce0f79f01e89ffe901b9b292b008e2d03",
         "uploadRequestedAt": "2026-12-02T21:59:43.339Z",
-        "videoId": "vEMIHwo6NCc"
+        "videoId": "vEMIHwo6NCc",
+        "processedAt": "2026-12-03T22:17:09.731Z",
+        "thumbnailRequestedAt": "2026-12-03T22:17:10.481Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/vEMIHwo6NCc/default.jpg?sqp=COTTx9gG&rs=AOn4CLBQeJF7c7XDJNh9tNpC6js84-_L-g",
+          "https://i9.ytimg.com/vi/vEMIHwo6NCc/mqdefault.jpg?sqp=COTTx9gG&rs=AOn4CLDG8vvzH_Z7K_vekGiewJqu6sVi0g",
+          "https://i9.ytimg.com/vi/vEMIHwo6NCc/hqdefault.jpg?sqp=COTTx9gG&rs=AOn4CLCKsVn91X-13KYtZYi_RMIljRvcVw",
+          "https://i9.ytimg.com/vi/vEMIHwo6NCc/sddefault.jpg?sqp=COTTx9gG&rs=AOn4CLDd-on4vzpFZS3cTvBTnj7ExGW_WQ",
+          "https://i9.ytimg.com/vi/vEMIHwo6NCc/maxresdefault.jpg?sqp=COTTx9gG&rs=AOn4CLCUT63lnK0f-xNbLujGKlGkqlaTpw",
+          "https://i9.ytimg.com/vi/vEMIHwo6NCc/sardefault.jpg?sqp=COTTx9gG&rs=AOn4CLBu7urZyZFWZP76r1B6xAd1Z3frjA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-03T22:17:13.787Z"
+      },
+      "platform": {
+        "id": "vEMIHwo6NCc",
+        "url": "https://www.youtube.com/watch?v=vEMIHwo6NCc",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-joukyou-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-03T22:17:13.787Z"
       }
     },
     {
