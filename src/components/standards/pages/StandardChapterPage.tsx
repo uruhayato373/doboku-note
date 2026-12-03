@@ -25,7 +25,7 @@ import { planInlineSlots, withInlineSlots } from '@/lib/standards-inline-slots.m
 import { linkStandardClauses } from '@/lib/standards-clause-resolver';
 import StandardClauseLink from '@/components/standards/StandardClauseLink';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
-import rehypeHeadingIds from '@/lib/rehype-heading-ids';
+import { rehypeStandardHeadingIds, withStandardHeadingIds } from '@/lib/standards-heading-ids.mjs';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeShortTableCells from '@/lib/rehype-short-table-cells';
 import { buildPageMetadata } from '@/lib/metadata';
@@ -40,6 +40,8 @@ import {
   standardChapterOgpUrl,
   standardChapterPreamble,
   isStandardChapterMerged,
+  hasOwnStandardChapterPage,
+  isStandardChapterIndexable,
   standardChapterPath,
 } from '@/lib/standards-articles';
 import { getTopicsForStandardText } from '@/lib/topics';
@@ -52,11 +54,10 @@ import { getAreaLabel } from '@/lib/content-taxonomy';
 
 type Params = { agency: string; document: string; chapter: string };
 
-export const dynamicParams = false;
 
-export function generateStaticParams(): Params[] {
+export function chapterPageParams(): Params[] {
   return getStandardDocuments().filter((document) => !isStandardChapterMerged(document.agencyId, document.documentId)).flatMap((document) =>
-    getStandardChapters(document.agencyId, document.documentId).map((chapter) => ({
+    getStandardChapters(document.agencyId, document.documentId).filter((chapter) => hasOwnStandardChapterPage(document, chapter)).map((chapter) => ({
       agency: document.agencyId,
       document: document.documentId,
       chapter: chapter.chapterId,
@@ -64,7 +65,7 @@ export function generateStaticParams(): Params[] {
   );
 }
 
-export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
+export async function chapterPageMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { agency, document, chapter } = await params;
   const resolved = getStandardChapter(agency, document, chapter);
   if (!resolved) return { title: '章が見つかりません', robots: { index: false, follow: false } };
@@ -94,7 +95,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   };
   // 同一原本を 9 機関が公開しているため、canonical 機関以外の章は noindex, follow にする
   // （読める状態は保ちつつ重複クロールを作らない）。判定の真実源は manifest の indexable。
-  return target.indexable ? withImage : { ...withImage, robots: { index: false, follow: true } };
+  return isStandardChapterIndexable(entry, target) ? withImage : { ...withImage, robots: { index: false, follow: true } };
 }
 
 export default async function StandardChapterPage({ params }: { params: Promise<Params> }) {
@@ -108,8 +109,8 @@ export default async function StandardChapterPage({ params }: { params: Promise<
   const inlinePlan = target.splitBySection ? null : planInlineSlots(markdown);
   const inlineSlots = inlinePlan ? inlinePlan.insertAt.map(({ slot }) => slot) : [];
   // 節ページに分けた章は本文が節の一覧なので、右の欄の下に続く束の見積もりは前置きの字数だけ
-  // 右の欄の最後の追従ブロックの目次（本文の 節・条。id は rehypeHeadingIds と同じ規則）
-  const followHeadings = extractHeadings(preamble ?? markdown, 2, 3);
+  // 右の欄の最後の追従ブロックの目次（本文の 節・条。id は standards-heading-ids.mjs の番号の規則）
+  const followHeadings = withStandardHeadingIds(extractHeadings(preamble ?? markdown, 2, 3), target.chapterId);
   const railGroups = standardsSidebarContinuation(entry, target, inlinePlan?.chars ?? preamble?.length ?? 0);
   const relatedTopics = getTopicsForStandardText(entry, markdown);
   const referencedDocuments = getReferencedStandardDocuments(entry, markdown);
@@ -124,7 +125,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
   const mdxOptions = {
     blockJS: false as const,
     blockDangerousJS: true as const,
-    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [rehypeHeadingIds, rehypeScrollableFocus, rehypeShortTableCells] },
+    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: target.chapterId }), rehypeScrollableFocus, rehypeShortTableCells] },
   };
   const components = {
     pre: StandardVerbatimTable,

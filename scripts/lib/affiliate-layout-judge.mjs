@@ -19,7 +19,7 @@ import { impressionKeyCounts } from './affiliate-link-keys.mjs';
 
 /** サイトマップの章パスに対応する本文。節一覧になった章は代表から除く。 */
 export function readStandardsChapter(path) {
-  const match = /^\/standards\/([^/]+)\/([^/]+)\/chapters\/([^/]+)$/.exec(path ?? '');
+  const match = /^\/standards\/([^/]+)\/([^/]+)\/(\d+-\d+)$/.exec(path ?? '');
   if (!match) return null;
   const [, agency, document, chapter] = match;
   const root = join(SITE_CONTENT_ROOT, 'standards-articles', agency, document);
@@ -135,11 +135,11 @@ export function selectTargets({ rules, sitemapPaths, categories, docsBySlug, rea
     if (p) add({ id: 'tool', kind: 'tool', label: 'ツール', path: p, pageKind: 'tool' });
   }
   if (kinds.has('standards')) {
-    const chapters = paths.filter((p) => /^\/standards\/[^/]+\/[^/]+\/chapters\/[^/]+$/.test(p)).flatMap((path) => {
+    const chapters = paths.filter((p) => /^\/standards\/[^/]+\/[^/]+\/\d+-\d+$/.test(p)).flatMap((path) => {
       const markdown = readChapter(path);
       return markdown === null ? [] : [{ path, markdown, chars: planInlineSlots(markdown).chars }];
     }).sort((a, b) => a.chars - b.chars || a.path.localeCompare(b.path));
-    const fixed = chapters.find((c) => c.path === '/standards/mlit/sekou-kanri-kijun/chapters/2-1');
+    const fixed = chapters.find((c) => c.path === '/standards/mlit/sekou-kanri-kijun/2-1');
     const selected = [
       ['standards', '公的基準の長い表', fixed],
       ['standards-median', '公的基準の中央の長さ', median(chapters)],

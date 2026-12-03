@@ -1,11 +1,18 @@
 import { standardChapterHeading } from '@/lib/standards-chapter-labels';
 import type { StandardChapter, StandardChapterSection } from '@/lib/standards-articles';
 import type { StandardDocument } from '@/lib/standards';
-import { generateHeadingId } from '@/lib/toc';
+import { standardArticleAnchor, standardSectionAnchor } from '@/lib/standards-heading-ids.mjs';
 import { CONTACT_EMAIL, SITE_ORIGIN } from '@/config/site-identity.mjs';
-import { standardSectionPath } from '@/lib/standards-section-split.mjs';
-import { standardsChapterPath, standardsDocumentPath } from '@/lib/route-paths';
+import { standardsChapterPath, standardsDocumentPath, standardsSectionPath } from '@/lib/route-paths';
+import { chapterHome } from '@/lib/standards-chapter-merge.mjs';
+import comparisonJson from '@/../content/site/standards-articles/comparison.json';
 import { getAreaLabel } from '@/lib/content-taxonomy';
+
+/** 節ページの URL（国交省版へまとめる章は国交省版の節。standards-articles.ts の standardSectionPagePath と同じ答え・server-only を避けて直接引く） */
+function sectionPagePath(document: Pick<StandardDocument, 'agencyId' | 'documentId'>, chapter: Pick<StandardChapter, 'chapterId'>, sectionNumber: number): string {
+  const home = chapterHome(comparisonJson, document.agencyId, document.documentId, chapter.chapterId);
+  return standardsSectionPath(home.agencyId, home.documentId, chapter.chapterId, sectionNumber);
+}
 
 const SITE_ORGANIZATION_ID = `${SITE_ORIGIN}/#organization`;
 
@@ -190,9 +197,9 @@ export function buildStandardChapterStructuredData(
   chapter.sections.forEach((section, sectionIndex) => {
     // 節ページに分けた章は、節・条の URL を節ページ側へ向ける（章ページには本文が無い）
     const sectionPageUrl = chapter.splitBySection
-      ? absoluteUrl(standardSectionPath(document, chapter, section.number))
+      ? absoluteUrl(sectionPagePath(document, chapter, section.number))
       : null;
-    const sectionUrl = sectionPageUrl ?? `${chapterUrl}#${generateHeadingId(section.headingText)}`;
+    const sectionUrl = sectionPageUrl ?? `${chapterUrl}#${standardSectionAnchor(chapter.chapterId, section.number)}`;
     const sectionId = `${chapterUrl}#section-${chapter.bookNumber}-${chapter.chapterNumber}-${section.number}`;
     const articleRefs = section.articles.map((article) => ({
       '@id': `${chapterUrl}#clause-${articleKey(article).idSuffix}`,
@@ -221,7 +228,7 @@ export function buildStandardChapterStructuredData(
         identifier: article.number,
         position: articleIndex + 1,
         pageStart: article.page,
-        url: `${sectionPageUrl ?? chapterUrl}#${generateHeadingId(article.headingText)}`,
+        url: `${sectionPageUrl ?? chapterUrl}#${standardArticleAnchor(article.number)}`,
         isPartOf: { '@id': sectionId },
         ...(text ? { text } : {}),
       });
@@ -239,7 +246,7 @@ export function buildStandardChapterStructuredData(
       identifier: article.number,
       position: articleIndex + 1,
       pageStart: article.page,
-      url: `${chapterUrl}#${generateHeadingId(article.headingText)}`,
+      url: `${chapterUrl}#${standardArticleAnchor(article.number)}`,
       isPartOf: { '@id': chapterId },
       ...(text ? { text } : {}),
     };
@@ -338,7 +345,7 @@ export function buildStandardSectionStructuredData(
   const chapterUrl = absoluteUrl(
     standardsChapterPath(document.agencyId, document.documentId, chapter.chapterId),
   );
-  const sectionUrl = absoluteUrl(standardSectionPath(document, chapter, section.number));
+  const sectionUrl = absoluteUrl(sectionPagePath(document, chapter, section.number));
   const sectionId = `${chapterUrl}#section-${chapter.bookNumber}-${chapter.chapterNumber}-${section.number}`;
   const breadcrumb = [
     { name: 'ホーム', item: SITE_ORIGIN },

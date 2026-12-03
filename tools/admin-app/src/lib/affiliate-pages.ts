@@ -8,7 +8,7 @@ import { articleImagePlacements, articlePixelCandidates } from '../../../../src/
 import { chooseArticlePixels } from '../../../../src/lib/article-affiliate-pixels.mjs';
 import vocab from '../../../../config/cta-placements.json';
 import { getStandardDocuments } from '../../../../src/lib/standards';
-import { getStandardChapterPresentation, getStandardChapters, getStandardChapterSection, isStandardChapterMerged, readStandardChapterMarkdown, standardChapterPath } from '../../../../src/lib/standards-articles';
+import { getStandardChapterPresentation, getStandardChapters, getStandardChapterSection, hasOwnStandardChapterPage, isStandardChapterMerged, readStandardChapterMarkdown, standardChapterPath } from '../../../../src/lib/standards-articles';
 import { standardSectionPath } from '../../../../src/lib/standards-section-split.mjs';
 import { planInlineSlots } from '../../../../src/lib/standards-inline-slots.mjs';
 import { resolvePlacements } from '../../../../src/lib/affiliate-placement';
@@ -40,7 +40,8 @@ export async function getAffiliatePages(now = Date.now()) {
   const placements = resolvePlacements({ pageKind: 'standards' }, now);
   const standards = getStandardDocuments()
     .filter((d) => !isStandardChapterMerged(d.agencyId, d.documentId))
-    .flatMap((document) => getStandardChapters(document.agencyId, document.documentId).flatMap((chapter) => {
+    // 国交省版へまとめる章（北陸・四国・中国の「同じ章」）は国交省版のページなので、その局では数えない
+    .flatMap((document) => getStandardChapters(document.agencyId, document.documentId).filter((chapter) => hasOwnStandardChapterPage(document, chapter)).flatMap((chapter) => {
       // 分割した章の入口は節の一覧。本文を持つ節ページを列挙する。
       const bodies = chapter.splitBySection
         ? chapter.sections.map((section) => {

@@ -2,13 +2,13 @@ import Link from 'next/link';
 import Arrow from '@/components/ui/Arrow/Arrow';
 import type { StandardDocument } from '@/lib/standards';
 import type { StandardChapter } from '@/lib/standards-articles';
-import { standardSectionPath } from '@/lib/standards-section-split.mjs';
-import { generateHeadingId } from '@/lib/toc';
+import { standardSectionPagePath } from '@/lib/standards-articles';
+import { standardArticleAnchor } from '@/lib/standards-heading-ids.mjs';
 
 /**
  * 節ページに分けた章（splitBySection）の章ページ本文。節ごとに条の見出しまで並べ、
  * 条は節ページの該当アンカーへ直接飛べるようにする（章ページで探していた条にそのまま届く）。
- * アンカーは generateHeadingId（本文の見出しへ ID を振る関数と同じ）で導出する。
+ * アンカーは standards-heading-ids.mjs の番号の規則（本文の見出しへ ID を振る関数と同じ）。
  */
 export default function StandardSectionIndex({
   document,
@@ -22,7 +22,7 @@ export default function StandardSectionIndex({
       <h2 id="chapter-sections" className="text-2xl font-bold text-(--ink)">節から読む</h2>
       <ol className="mt-5 space-y-4">
         {chapter.sections.map((section) => {
-          const href = standardSectionPath(document, chapter, section.number);
+          const href = standardSectionPagePath(document, chapter, section.number);
           return (
             <li key={section.number} className="border border-(--rule-soft) bg-(--paper) dark:border-(--rule-soft)">
               <Link
@@ -42,7 +42,7 @@ export default function StandardSectionIndex({
                   {section.articles.map((article) => (
                     <li key={article.number}>
                       <Link
-                        href={`${href}#${generateHeadingId(article.headingText)}`}
+                        href={`${href}#${standardArticleAnchor(article.number)}`}
                         className="focus-ring inline-flex min-h-8 items-center text-(--ink-body) hover:text-(--accent) hover:underline"
                       >
                         {article.title}

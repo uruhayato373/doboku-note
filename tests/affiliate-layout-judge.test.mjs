@@ -135,8 +135,8 @@ test('代表の記事は転職広告が出る記事から選び、ツールは�
 });
 
 test('基準書は固定の表・字数中央値・見出しあり中央値と一覧を選ぶ', () => {
-  const fixed = '/standards/mlit/sekou-kanri-kijun/chapters/2-1';
-  const paths = [fixed, ...['a', 'b', 'c', 'd'].map((n) => `/standards/test/book/chapters/${n}`)];
+  const fixed = '/standards/mlit/sekou-kanri-kijun/2-1';
+  const paths = [fixed, ...['1-1', '1-2', '1-3', '1-4'].map((n) => `/standards/test/book/${n}`)];
   const bodies = new Map(paths.map((p, i) => [p, `${i > 2 ? '## 一\n## 二\n' : ''}${'字'.repeat((i + 1) * 1000)}`]));
   const rules = [rule('s1', 'standards-inline', 'buildjob', { pageKind: 'standards' }), rule('s2', 'standards-list-end', 'buildjob', { pageKind: 'standards-list' })];
   const targets = selectTargets({ rules, sitemapPaths: [...paths, '/standards'], categories: [], docsBySlug: new Map(), readChapter: (path) => bodies.get(path) });
@@ -146,7 +146,7 @@ test('基準書は固定の表・字数中央値・見出しあり中央値と�
 
 test('基準書の期待する本文中の面は本文の計画に一致する', () => {
   const rules = ['standards-inline', 'standards-inline-2', 'standards-inline-3', 'standards-rail', 'standards-rail-2', 'standards-rail-3', 'standards-end'].map((slot, i) => rule(`s${i}`, slot, 'buildjob', { pageKind: 'standards' }));
-  const page = { pageKind: 'standards', path: '/standards/test/book/chapters/a' };
+  const page = { pageKind: 'standards', path: '/standards/test/book/1-1' };
   assert.deepEqual(Object.keys(expectedSlots(rules, page, NOW, () => '短い本文')), ['standards-rail', 'standards-rail-2', 'standards-rail-3', 'standards-end']);
   const long = Array.from({ length: 10 }, () => '字'.repeat(1000)).join('\n\n');
   assert.equal(Object.keys(expectedSlots(rules, page, NOW, () => long)).length, 7);

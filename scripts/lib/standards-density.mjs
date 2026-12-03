@@ -5,8 +5,8 @@
  *   standards.html                                  → top
  *   standards/<agency>.html                         → agency（data・compare は対象外）
  *   standards/<agency>/<document>.html              → document
- *   standards/<agency>/<document>/chapters/<c>.html → chapter
- *   standards/<agency>/<document>/chapters/<c>/sections/<s>.html → section
+ *   standards/<agency>/<document>/<編-章>.html       → chapter（2026-12-03 に URL を番号の形へ）
+ *   standards/<agency>/<document>/<編-章-節>.html    → section
  * part-NN のページと上のどれにも当たらないパスは null（検査しない）。
  * 閾値は config/standards-page-density.json。マーカー契約は同ファイルの description を参照。
  */
@@ -26,8 +26,8 @@ export function templateOf(relPath) {
   if (NON_AGENCY.has(parts[1])) return null;
   if (n === 2) return 'agency';
   if (n === 3) return 'document';
-  if (n === 5 && parts[3] === 'chapters') return 'chapter';
-  if (n === 7 && parts[3] === 'chapters' && parts[5] === 'sections') return 'section';
+  if (n === 4 && /^\d+-\d+$/.test(parts[3])) return 'chapter';
+  if (n === 4 && /^\d+-\d+-\d+$/.test(parts[3])) return 'section';
   return null;
 }
 

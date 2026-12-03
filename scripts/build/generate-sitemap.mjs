@@ -142,11 +142,12 @@ function getUrlMeta(urlPath, slug) {
   // 基準類の章記事。編・章・節で構造化した検索インデックスの中心（逐語の分冊ページより上に置く）。
   // 改訂は年単位なので changefreq は yearly。canonical でない機関の章は noindex なので
   // out/ の robots メタ検査（下の noindex 除外）で自動的にここへ来ない。
-  if (/^\/standards\/[^/]+\/[^/]+\/chapters\/[^/]+$/.test(urlPath)) {
+  // URL は番号の形（/standards/<機関>/<文書>/<編-章>・節ページは <編-章-節>。2026-12-03）
+  if (/^\/standards\/[^/]+\/[^/]+\/\d+-\d+$/.test(urlPath)) {
     return { priority: '0.7', changefreq: 'yearly' };
   }
   // 長い章（一般施工など）を分けた節ページ。章ページは節の一覧になり、本文はここにある。
-  if (/^\/standards\/[^/]+\/[^/]+\/chapters\/[^/]+\/sections\/[^/]+$/.test(urlPath)) {
+  if (/^\/standards\/[^/]+\/[^/]+\/\d+-\d+-\d+$/.test(urlPath)) {
     return { priority: '0.7', changefreq: 'yearly' };
   }
   // 法令ページ（/laws/<参考文献の id>・DN-0731）。法令の解説と、その法令を扱う記事・計画の束ね

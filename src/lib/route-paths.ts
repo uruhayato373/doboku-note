@@ -18,6 +18,10 @@ export const standardsAgencyPath = (agencyId: string): string => `/standards/${a
 /** 公的基準の文書（/standards/<機関>/<文書>） */
 export const standardsDocumentPath = (agencyId: string, documentId: string): string => `${standardsAgencyPath(agencyId)}/${documentId}`;
 
-/** 公的基準の章（/standards/<機関>/<文書>/chapters/<章>） */
+/** 公的基準の章（/standards/<機関>/<文書>/<編-章>。例 /standards/mlit/common/3-2） */
 export const standardsChapterPath = (agencyId: string, documentId: string, chapterId: string): string =>
-  `${standardsDocumentPath(agencyId, documentId)}/chapters/${chapterId}`;
+  `${standardsDocumentPath(agencyId, documentId)}/${chapterId}`;
+
+/** 公的基準の節ページ（章を節ページに分けたときだけ。/standards/<機関>/<文書>/<編-章-節>。例 /standards/mlit/common/3-2-6） */
+export const standardsSectionPath = (agencyId: string, documentId: string, chapterId: string, sectionNumber: number | string): string =>
+  `${standardsChapterPath(agencyId, documentId, chapterId)}-${sectionNumber}`;

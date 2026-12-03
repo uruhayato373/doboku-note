@@ -12,6 +12,7 @@ import { REPO_ROOT, SITE_CONTENT_ROOT } from '../scripts/lib/repository-paths.mj
 import {
   PART_URL,
   isGeneratedPartRule,
+  legacyStandardsRedirectRules,
   loadStandardsLibrary,
   standardPartRedirectRules,
   standardPartTarget,
@@ -34,7 +35,11 @@ test('src/ に逐語ページのルートが無い', () => {
   const routes = listFiles(join(REPO_ROOT, 'src', 'app', 'standards'), { ext: '.tsx' })
     .map((file) => relative(REPO_ROOT, file).split('\\').join('/'))
     .filter((path) => path.includes('[part]'));
-  assert.deepEqual(routes, []);
+  // [part] は章（編-章）と節（編-章-節）のページ。part-NN の逐語ページではない
+  assert.deepEqual(routes, ['src/app/standards/[agency]/[document]/[part]/page.tsx']);
+  const source = readFileSync(join(REPO_ROOT, routes[0]), 'utf8');
+  assert.doesNotMatch(source, /part-\d/u);
+  assert.ok(source.includes('\\d+-\\d+'), '[part] が章・節の番号の形だけを受けていない');
 });
 
 test('全分冊の旧 URL が _redirects の静的ルールで 1 件ずつ転送される', () => {
@@ -46,8 +51,11 @@ test('全分冊の旧 URL が _redirects の静的ルールで 1 件ずつ転送
   assert.equal(rules.length, partCount);
   for (const rule of rules) assert.ok(lines.has(rule), `_redirects に無い: ${rule}`);
   // 動的ルール（splat・placeholder）でまとめない（書き漏らしが黙って文書ページへ流れる）
+  // 例外は旧 /chapters/<章> の転送だけ（legacyStandardsRedirectRules が決める。ほかの動的ルールは置かない）
+  const legacy = legacyStandardsRedirectRules();
   const dynamic = [...lines].filter((line) => line.startsWith('/standards/') && !/\/chapters\/\* /.test(line) && /[*:]/.test(line.split(/\s+/)[0] ?? ''));
-  assert.deepEqual(dynamic, []);
+  assert.deepEqual(dynamic.sort(), [...legacy.dynamicRules].sort());
+  for (const rule of legacy.staticRules) assert.ok(lines.has(rule), `_redirects に無い（旧章・節 URL）: ${rule}`);
   assert.ok(isGeneratedPartRule('/standards/:agency/:document/part-* /standards/:agency/:document 301'));
 });
 
@@ -60,8 +68,8 @@ test('行き先の型: ページを含む章、節ページに分けた章は節
     ],
   }];
   assert.equal(standardPartTarget(library, 'a', 'd', 'part-01'), '/standards/a/d');
-  assert.equal(standardPartTarget(library, 'a', 'd', 'part-01', 10), '/standards/a/d/chapters/1-1');
-  assert.equal(standardPartTarget(library, 'a', 'd', 'part-01', 33), '/standards/a/d/chapters/3-2/sections/4');
-  assert.equal(standardPartTarget(library, 'a', 'd', 'part-01', 25), '/standards/a/d/chapters/3-2');
+  assert.equal(standardPartTarget(library, 'a', 'd', 'part-01', 10), '/standards/a/d/1-1');
+  assert.equal(standardPartTarget(library, 'a', 'd', 'part-01', 33), '/standards/a/d/3-2-4');
+  assert.equal(standardPartTarget(library, 'a', 'd', 'part-01', 25), '/standards/a/d/3-2');
   assert.equal(standardPartTarget(library, 'a', 'd', 'part-09', 10), null);
 });

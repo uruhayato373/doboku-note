@@ -22,10 +22,10 @@ const scope = process.env.STANDARDS_RENDER_SCOPE === 'all' ? 'all' : 'distinct';
 const targets = standardsRenderTargets('content/site/standards-articles', { scope }) as string[];
 
 test('描画の対象が manifest と比較データから決まっている（検査ゼロを合格にしない）', () => {
-  // 近畿版 43 章＋節ページ、北海道版 43 章＋節ページ、差分のある地域版の章
+  // 国交省版（正本）43 章＋節ページ、北海道版 43 章＋節ページ、違いのある地域版の章
   expect(targets.length).toBeGreaterThan(100);
   expect(targets.some((url) => url.startsWith('/standards/hokkaido/'))).toBeTruthy();
-  expect(targets.some((url) => !url.startsWith('/standards/kinki/') && !url.startsWith('/standards/hokkaido/'))).toBeTruthy();
+  expect(targets.some((url) => !url.startsWith('/standards/mlit/') && !url.startsWith('/standards/hokkaido/'))).toBeTruthy();
 });
 
 for (const url of targets) {

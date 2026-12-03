@@ -8,8 +8,8 @@ import { getSiteAssetR2Url } from '@/lib/r2-image-loader';
 import { chapterPreambleText, sectionPageMarkdown, splitChapterBySection } from '@/lib/standards-section-split.mjs';
 import { standardBookLabel } from '@/lib/standards-chapter-labels';
 import comparisonJson from '@/../content/site/standards-articles/comparison.json';
-import { standardsChapterPath } from '@/lib/route-paths';
-import { CHAPTER_BASELINE, isMergedChapterDocument } from '@/lib/standards-chapter-merge.mjs';
+import { standardsChapterPath, standardsSectionPath } from '@/lib/route-paths';
+import { chapterHome, isMergedChapterDocument } from '@/lib/standards-chapter-merge.mjs';
 
 export { standardBookLabel, standardChapterHeading } from '@/lib/standards-chapter-labels';
 
@@ -231,11 +231,53 @@ export function standardChapterPath(
   document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
   chapter: Pick<StandardChapter, 'chapterId'>,
 ): string {
-  const home = isStandardChapterMerged(document.agencyId, document.documentId) ? CHAPTER_BASELINE : document;
+  const home = standardChapterHome(document, chapter);
   return standardsChapterPath(home.agencyId, home.documentId, chapter.chapterId);
 }
 
-/** 近畿版と本文が同じ文書か。章ページは作らず、近畿版へまとめる（standards-chapter-merge.mjs） */
+/** 節ページの URL（/standards/<機関>/<文書>/<章>-<節>）。章と同じく、まとめる章は国交省版の節へ */
+export function standardSectionPagePath(
+  document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
+  chapter: Pick<StandardChapter, 'chapterId'>,
+  sectionNumber: number,
+): string {
+  const home = standardChapterHome(document, chapter);
+  return standardsSectionPath(home.agencyId, home.documentId, chapter.chapterId, sectionNumber);
+}
+
+/** 章のページがある文書（国交省版へまとめる章は国交省版・standards-chapter-merge.mjs） */
+function standardChapterHome(
+  document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
+  chapter: Pick<StandardChapter, 'chapterId'>,
+): { agencyId: string; documentId: string } {
+  return chapterHome(comparisonJson, document.agencyId, document.documentId, chapter.chapterId);
+}
+
+/** 章ページを自分で持つ章か（国交省版へまとめる章は持たない） */
+export function hasOwnStandardChapterPage(
+  document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
+  chapter: Pick<StandardChapter, 'chapterId'>,
+): boolean {
+  const home = standardChapterHome(document, chapter);
+  return home.agencyId === document.agencyId && home.documentId === document.documentId;
+}
+
+/**
+ * 章ページを検索に載せるか。manifest の indexable（国交省版・共通仕様書以外の文書）に加え、
+ * 地方整備局版のうち国交省版と違う章・訂正・追加を差し込んだ章（その局にしか無い本文）も載せる。
+ */
+export function isStandardChapterIndexable(
+  document: Pick<StandardDocument, 'agencyId' | 'documentId'>,
+  chapter: Pick<StandardChapter, 'chapterId' | 'indexable'>,
+): boolean {
+  if (chapter.indexable) return true;
+  const row = (comparisonJson as { rows: Array<{ agencyId: string; documentId: string; status: string; changedChapterIds?: string[]; amendedChapterIds?: string[] }> }).rows
+    .find((entry) => entry.agencyId === document.agencyId && entry.documentId === document.documentId);
+  if (!row || (row.status !== 'different' && row.status !== 'identical')) return false;
+  return [...(row.changedChapterIds ?? []), ...(row.amendedChapterIds ?? [])].includes(chapter.chapterId);
+}
+
+/** 国交省版と本文がすべて同じ文書か。章ページは作らず、国交省版へまとめる（standards-chapter-merge.mjs） */
 export function isStandardChapterMerged(agencyId: string, documentId: string): boolean {
   return isMergedChapterDocument(comparisonJson, agencyId, documentId);
 }

@@ -73,11 +73,12 @@ export function sectionPageMarkdown(lines) {
 }
 
 /**
- * 節ページの URL。
+ * 節ページの URL（/standards/<機関>/<文書>/<編-章-節>。route-paths.ts の standardsSectionPath と同じ形）。
+ * 国交省版へのまとめは見ない（サイトのリンクは standards-articles.ts の standardSectionPagePath を使う）。
  * @param {{ agencyId: string, documentId: string }} document
  * @param {{ chapterId: string }} chapter
  * @param {number} sectionNumber
  */
 export function standardSectionPath(document, chapter, sectionNumber) {
-  return `/standards/${document.agencyId}/${document.documentId}/chapters/${chapter.chapterId}/sections/${sectionNumber}`;
+  return `/standards/${document.agencyId}/${document.documentId}/${chapter.chapterId}-${sectionNumber}`;
 }

@@ -51,8 +51,7 @@ test('全文書: 置いたリンクはすべて実在の章・節ページの見
   const script = `
     import { getStandardDocuments } from './src/lib/standards.ts';
     import { getStandardChapters, isStandardChapterMerged, readStandardChapterMarkdown, standardChapterPath } from './src/lib/standards-articles.ts';
-    import { standardSectionPath } from './src/lib/standards-section-split.mjs';
-    import { generateHeadingId } from './src/lib/heading-id.mjs';
+    import { standardArticleAnchor, standardSectionAnchor } from './src/lib/standards-heading-ids.mjs';
     import { linkStandardClauses } from './src/lib/standards-clause-resolver.ts';
     const targets = new Map();
     const add = (path, id) => { if (!targets.has(path)) targets.set(path, new Set()); if (id) targets.get(path).add(id); };
@@ -61,10 +60,9 @@ test('全文書: 置いたリンクはすべて実在の章・節ページの見
       const chapterPath = standardChapterPath(d, c);
       add(chapterPath);
       for (const s of c.sections) {
-        const page = c.splitBySection ? chapterPath + '/sections/' + s.number : chapterPath;
-        add(page, c.splitBySection ? null : generateHeadingId(s.headingText));
-        if (c.splitBySection) add(standardSectionPath(d, c, s.number));
-        for (const a of s.articles) add(page, generateHeadingId(a.headingText));
+        const page = c.splitBySection ? chapterPath + '-' + s.number : chapterPath;
+        add(page, c.splitBySection ? null : standardSectionAnchor(c.chapterId, s.number));
+        for (const a of s.articles) add(page, standardArticleAnchor(a.number));
       }
     }
     let chapters = 0, links = 0; const broken = [], changed = [];

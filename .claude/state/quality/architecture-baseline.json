@@ -68,7 +68,7 @@
       "scripts/note/note-magazine-add-articles.mjs ⇄ scripts/note/note-magazine-remove-articles.mjs",
       "scripts/quality-cycle/cem/lib/quality-state.mjs ⇄ scripts/quality-cycle/civil-textbook/lib/civil-state.mjs",
       "scripts/search/fetch-ga4-ui-csv.mjs ⇄ scripts/search/fetch-gsc-ui-csv.mjs",
-      "src/app/standards/[agency]/[document]/chapters/[chapter]/page.tsx ⇄ src/app/standards/[agency]/[document]/chapters/[chapter]/sections/[section]/page.tsx"
+      "src/components/standards/pages/StandardChapterPage.tsx ⇄ src/components/standards/pages/StandardSectionPage.tsx"
     ]
   }
 }

@@ -167,10 +167,10 @@ export default function StandardsComparePage() {
               <div className="border-t border-(--rule-soft) px-5 py-5">
                 <div className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px]">
                   <Link
-                    href={`/standards/kinki/common/chapters/${change.chapterId}`}
+                    href={standardsChapterPath('mlit', 'common', change.chapterId)}
                     className="focus-ring inline-flex min-h-11 items-center text-(--accent) hover:underline"
                   >
-                    比較基準の近畿版
+                    国交省版（正本）
                   </Link>
                   <Link
                     href={standardsChapterPath(change.agencyId, 'common', change.chapterId)}

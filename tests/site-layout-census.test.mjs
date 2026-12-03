@@ -24,7 +24,7 @@ test('path classification follows the actual route hierarchy', () => {
     '/': 'home', '/exam/c/': 'exam-category', '/exam/c/primary/test': 'doc', '/exam/c/past-exams/test': 'doc',
     '/practice/concrete': 'doc', '/laws/labor': 'doc', '/laws': 'laws-list', '/practice': 'other', '/exam': 'other',
     '/standards': 'standards-list', '/standards/a/d': 'standards-list',
-    '/standards/a/d/chapters/1': 'standards-chapter', '/standards/a/d/chapters/1/sections/2': 'standards-section',
+    '/standards/a/d/1-1': 'standards-chapter', '/standards/a/d/1-1-2': 'standards-section',
     '/topics': 'topic-list', '/topics/foo': 'topic', '/tools/foo': 'tool', '/about': 'other',
   };
   for (const [path, kind] of Object.entries(cases)) assert.equal(classifyPath(path).pageKind, kind, path);

@@ -1,6 +1,5 @@
 import 'server-only';
 
-import { generateHeadingId } from './heading-id.mjs';
 import { buildClauseIndex, linkClauseReferences, lookupClause } from './standards-clause-links.mjs';
 import { getStandardChapters, standardChapterPath } from './standards-articles';
 import { getStandardDocuments, type StandardDocument } from './standards';
@@ -20,7 +19,6 @@ function indexOf(document: StandardDocument): ClauseIndex {
   if (!index) {
     index = buildClauseIndex(getStandardChapters(document.agencyId, document.documentId), {
       chapterHref: (chapter: { chapterId: string }) => standardChapterPath(document, chapter),
-      anchorOf: generateHeadingId,
     });
     indexCache.set(key, index);
   }
