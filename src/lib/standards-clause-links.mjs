@@ -31,7 +31,9 @@ export function buildClauseIndex(chapters, { chapterHref, anchorOf }) {
         sections.set(sectionKey, chapter.splitBySection ? sectionBase : `${base}#${anchorOf(section.headingText)}`);
       }
       for (const article of section.articles ?? []) {
-        if (!articles.has(article.number)) articles.set(article.number, `${sectionBase}#${anchorOf(article.headingText)}`);
+        // 特記仕様書は条番号に「特仕」を付ける（特仕1-2-3-1）。本文の参照は「特仕」1-2-3-1 と番号だけを書く
+        const number = article.number.replace(/^\D+/, '');
+        if (!articles.has(number)) articles.set(number, `${sectionBase}#${anchorOf(article.headingText)}`);
       }
     }
   }
