@@ -20,6 +20,8 @@ import StandardReferenceLinks from '@/components/standards/StandardReferenceLink
 import QualificationBridge from '@/components/ui/QualificationBridge/QualificationBridge';
 import { StandardsEndBanner, StandardsInlineBanner } from '@/components/standards/StandardsAffiliateBanners';
 import { planInlineSlots, withInlineSlots } from '@/lib/standards-inline-slots.mjs';
+import { linkStandardClauses } from '@/lib/standards-clause-resolver';
+import StandardClauseLink from '@/components/standards/StandardClauseLink';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
 import rehypeHeadingIds from '@/lib/rehype-heading-ids';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
@@ -128,6 +130,8 @@ export default async function StandardSectionPage({ params }: { params: Promise<
     // はみ出すときだけキーボードで操作でき、案内を出す（scrollable-region-focusable）
     table: StandardScrollTable,
     StandardsInlineBanner: ({ slot }: { slot: string }) => <StandardsInlineBanner slot={slot} inlineSlots={inlineSlots} />,
+    // 本文中の条文の参照（第1編1-1-1-22 など）のリンク（linkStandardClauses が置く）
+    StandardClauseLink,
   };
 
   return (
@@ -188,7 +192,7 @@ export default async function StandardSectionPage({ params }: { params: Promise<
             data-standards-chapter={chapter.chapterId}
             data-standards-section={section.number}
           >
-            <SafeMdx source={withInlineSlots(markdown)} components={components} options={mdxOptions} />
+            <SafeMdx source={withInlineSlots(linkStandardClauses(entry, markdown))} components={components} options={mdxOptions} />
           </div>
 
           <nav aria-label="前後の節" className="mt-8 border-t border-(--rule-soft) pt-6">
