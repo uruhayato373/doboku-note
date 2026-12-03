@@ -71,6 +71,7 @@ export default function NoteLink({
 
   const cover = variant === "cover";
   const kindLabel = isProduct ? "note 有料教材" : "note 解説記事";
+  // 記事の .prose a の下線は not-prose より詳細度が高く、カードの文字に線が出るので no-underline! で消す
   return (
     <a
       href={url}
@@ -79,7 +80,7 @@ export default function NoteLink({
       data-cta={isProduct ? "note" : "note-article"}
       data-cta-label={trackLabel ?? trackLabelFromUrl(url)}
       data-cta-placement={placement}
-      className={`card-surface-content focus-ring not-prose group my-6 block ${cover ? "no-underline!" : ""} ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
+      className={`card-surface-content focus-ring not-prose group my-6 block no-underline! ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
     >
       <div className={cover ? "flex flex-col" : "flex flex-col sm:flex-row"}>
         {cover ? (
