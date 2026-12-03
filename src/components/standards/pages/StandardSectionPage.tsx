@@ -22,8 +22,10 @@ import { StandardsEndBanner, StandardsInlineBanner } from '@/components/standard
 import { planInlineSlots, withInlineSlots } from '@/lib/standards-inline-slots.mjs';
 import { linkStandardClauses } from '@/lib/standards-clause-resolver';
 import StandardClauseLink from '@/components/standards/StandardClauseLink';
+import StandardArticleNotes from '@/components/standards/StandardArticleNotes';
+import { withArticleNotes } from '@/lib/standards-article-notes';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
-import rehypeHeadingIds from '@/lib/rehype-heading-ids';
+import { rehypeStandardHeadingIds, withStandardHeadingIds } from '@/lib/standards-heading-ids.mjs';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeShortTableCells from '@/lib/rehype-short-table-cells';
 import { buildPageMetadata } from '@/lib/metadata';
@@ -35,10 +37,12 @@ import {
   standardChapterHeading,
   standardChapterOgpUrl,
   isStandardChapterMerged,
+  hasOwnStandardChapterPage,
+  isStandardChapterIndexable,
   standardChapterPath,
+  standardSectionPagePath,
   standardSectionPageRange,
 } from '@/lib/standards-articles';
-import { standardSectionPath } from '@/lib/standards-section-split.mjs';
 import { getTopicsForStandardText } from '@/lib/topics';
 import { buildStandardSectionStructuredData } from '@/lib/standards-structured-data';
 import { standardsAgencyPath } from '@/lib/route-paths';
@@ -46,13 +50,12 @@ import { getAreaLabel } from '@/lib/content-taxonomy';
 
 type Params = { agency: string; document: string; chapter: string; section: string };
 
-export const dynamicParams = false;
 
 /** 節ページは splitBySection の章（manifest。判定は build-standard-articles.mjs）だけに作る。 */
-export function generateStaticParams(): Params[] {
+export function sectionPageParams(): Params[] {
   return getStandardDocuments().filter((document) => !isStandardChapterMerged(document.agencyId, document.documentId)).flatMap((document) =>
     getStandardChapters(document.agencyId, document.documentId)
-      .filter((chapter) => chapter.splitBySection)
+      .filter((chapter) => chapter.splitBySection && hasOwnStandardChapterPage(document, chapter))
       .flatMap((chapter) =>
         chapter.sections.map((section) => ({
           agency: document.agencyId,
@@ -70,7 +73,7 @@ function resolve(params: Params) {
   return getStandardChapterSection(params.agency, params.document, params.chapter, number);
 }
 
-export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
+export async function sectionPageMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const resolved = resolve(await params);
   if (!resolved) return { title: '節が見つかりません', robots: { index: false, follow: false } };
   const { document: entry, chapter, section } = resolved;
@@ -81,7 +84,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       `${entry.agencyName}「${entry.title}」${chapter.title} ${section.headingText}の全文。` +
       `${section.articles.length}条を条・項の構造で読めます` +
       `${articleNames ? `（${articleNames} ほか）` : ''}。`,
-    path: standardSectionPath(entry, chapter, section.number),
+    path: standardSectionPagePath(entry, chapter, section.number),
   });
   // OGP は章のカードを使う（機関名 + 第N編 + 第M章）。節ごとには作らない。
   const ogpUrl = standardChapterOgpUrl(entry, chapter);
@@ -94,7 +97,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     twitter: { card: 'summary_large_image', title: `${section.headingText}｜${chapter.title}`, images: [ogpUrl] },
   };
   // 索引の可否は章と同じ（canonical 機関以外は noindex, follow）。
-  return chapter.indexable ? withImage : { ...withImage, robots: { index: false, follow: true } };
+  return isStandardChapterIndexable(entry, chapter) ? withImage : { ...withImage, robots: { index: false, follow: true } };
 }
 
 export default async function StandardSectionPage({ params }: { params: Promise<Params> }) {
@@ -104,8 +107,8 @@ export default async function StandardSectionPage({ params }: { params: Promise<
   const { document: entry, chapter, section, index, markdown } = resolved;
   const inlinePlan = planInlineSlots(markdown);
   const inlineSlots = inlinePlan.insertAt.map(({ slot }) => slot);
-  // 右の欄の最後の追従ブロックの目次（本文の 節・条。id は rehypeHeadingIds と同じ規則）
-  const followHeadings = extractHeadings(markdown, 2, 3);
+  // 右の欄の最後の追従ブロックの目次（本文の 節・条。id は standards-heading-ids.mjs の番号の規則）
+  const followHeadings = withStandardHeadingIds(extractHeadings(markdown, 2, 3), chapter.chapterId);
   const railGroups = standardsSidebarContinuation(entry, chapter, inlinePlan.chars);
   const pages = standardSectionPageRange(chapter, index);
   const previous = chapter.sections[index - 1];
@@ -118,7 +121,7 @@ export default async function StandardSectionPage({ params }: { params: Promise<
   const mdxOptions = {
     blockJS: false as const,
     blockDangerousJS: true as const,
-    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [rehypeHeadingIds, rehypeScrollableFocus, rehypeShortTableCells] },
+    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: chapter.chapterId }), rehypeScrollableFocus, rehypeShortTableCells] },
   };
   const components = {
     pre: StandardVerbatimTable,
@@ -132,6 +135,8 @@ export default async function StandardSectionPage({ params }: { params: Promise<
     StandardsInlineBanner: ({ slot }: { slot: string }) => <StandardsInlineBanner slot={slot} inlineSlots={inlineSlots} />,
     // 本文中の条文の参照（第1編1-1-1-22 など）のリンク（linkStandardClauses が置く）
     StandardClauseLink,
+    // 国交省版の条の「地方整備局との違い」の注記（withArticleNotes が置く）
+    StandardArticleNotes,
   };
 
   return (
@@ -192,13 +197,13 @@ export default async function StandardSectionPage({ params }: { params: Promise<
             data-standards-chapter={chapter.chapterId}
             data-standards-section={section.number}
           >
-            <SafeMdx source={withInlineSlots(linkStandardClauses(entry, markdown))} components={components} options={mdxOptions} />
+            <SafeMdx source={withArticleNotes(withInlineSlots(linkStandardClauses(entry, markdown)), entry)} components={components} options={mdxOptions} />
           </div>
 
           <nav aria-label="前後の節" className="mt-8 border-t border-(--rule-soft) pt-6">
             <PrevNextPair
-              prev={previous ? { href: standardSectionPath(entry, chapter, previous.number), title: previous.headingText } : null}
-              next={next ? { href: standardSectionPath(entry, chapter, next.number), title: next.headingText } : null}
+              prev={previous ? { href: standardSectionPagePath(entry, chapter, previous.number), title: previous.headingText } : null}
+              next={next ? { href: standardSectionPagePath(entry, chapter, next.number), title: next.headingText } : null}
               prevLabel="前の節"
               nextLabel="次の節"
               data={{ 'data-cta': 'nav', 'data-cta-label': 'standards-section-nav' }}

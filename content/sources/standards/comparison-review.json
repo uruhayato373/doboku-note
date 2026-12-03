@@ -1,0 +1,1923 @@
+{
+  "_comment": "国交省版（正本）と地方整備局版の条で、機械で同じと言えなかったものの判定（scripts/build/build-standards-comparison.mjs が読む）。キーは 文書|条|正本の中身のハッシュ|整備局版の中身のハッシュ。どちらかの本文が変わるとキーが変わり、もう一度判定が要る。",
+  "entries": {
+    "chubu/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chubu/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "chugoku/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-6-1|7e3e8aeca99106c2|05def21034535f22": {
+      "verdict": "different",
+      "kind": "regional",
+      "reason": "他方に『1. アスファルト混合物事前審査制度』の項目が追加されている。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "hokuriku/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kanto/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kinki/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "kyushu/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-1-1-12|518e23f3f12aedbc|f42cb3704e128145": {
+      "verdict": "different",
+      "kind": "regional",
+      "reason": "国交省版は「○○地方整備局」、地方版は「四国地方整備局」と地方名が入っている。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-3-3|1a36969810b21ee9|aca6f4f7c161dbfa": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル表記と全角半角の違いのみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-3-6|19f403fe3872e6f0|98b19858c75f73b4": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表の蒸発残留分が基準『60以下』に対し『60以上』、貯蔵安定度が『1以上』に対し『1以下』と値が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-6-3|b9d214b8fb9bb7b2|5b5905d63c07e662": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-6-9|72e4b0e56aa20370|465d50af1c48180d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合・行の分割の差のみで、数値・単位は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "shikoku/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-1-1-13|6d394838b775fa9a|526f475030b24335": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-1-1が画像か否かと注の改行差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-1-1-37|6571d00332aea1d5|5083098455ad177f": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-1-3の結合セル・全角半角差のみで、文言・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-1-1-39|adb550e29ba93438|eab8c24069a1d119": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "法令81件の名称・改正年・法律番号が一致し、差はe-Govリンクとリスト記法のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-2-3-1|cd6ec426da9c6cb0|9ff0cc7d4c6e0583": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表1-2-1の（同左）表記・結合セル・読点の有無のみの差で、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-2-3-3|26369d82c48b0d4c|798f6c7b3f002cf8": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-2-4-1|0513848b337cd91d|a8e14fc1e398d040": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。相互参照が『第1編1-1-1-22建設副産物』に対し『1-1-1-21』と異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-2-4-3|719a476ccef8c4f9|9dcb6b87cbc83394": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-2が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|1-2-4-4|c74532f3ff296d18|667adf22124e8392": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図1-2-3が画像かテキスト化図かの表現差のみで、本文は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-3-2|d4de89b461a8d06d|f230b14e71aaf783": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表2-2-1(2)プレパックド等が画像かテキスト表かの差のみで、本文・数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-3-3|1a36969810b21ee9|e5f3d492278715e7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "粒度表の見出し構造と「見かけ/見掛け」等の表記差のみで数値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-3-4|7b67f2e95be5b141|7d6b882214bd39b9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・注の改行・単位表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-3-5|89f8dc2ee9f11f26|41976ac3029f4be4": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・脚注配置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-3-6|19f403fe3872e6f0|758d073f7e375694": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。乳剤の蒸発残留分が「60以下」に対し「60以上」、貯蔵安定度が「1以上」に対し「1以下」など数値の向きが異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-6-2|f281c872b54edc1a|0ce8704026cd9dda": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表のセル結合・全角半角の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-8-1|f681f7fdbcc9ff85|ba5db8443e88ce1e": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表2-2-21の項目名が国交省版「トルエン可溶」、他版「トルエン可溶分」で異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|2-2-8-3|26a43287ead8185a|2a2081391b750e4e": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの結合・「路上表層再生用」ラベル位置の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-1-1-7|b34dc32f7a321954|cab187600afb8ac9": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-1-2の見出し構造・注記の改行の差のみで、内容は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-3-2|be75e30020bb1bf0|fe77b3c1214a7dc2": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し構造・単位表記の位置の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-3-31|4415c6dc703ee8f3|91912ba814c20bf7": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "塗装禁止条件表が行分割されているだけで、値・文言は一致。図は画像と図版で表現差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-3-32|0caa3fd497ca0171|e4920611feb0b2a2": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-12注2が「「†」付きが30cm規格、「‡」付きが50cm規格」に対し「()書きは30cm規格、[]書きは50cm規格」で記述が異なる。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-3-33|273d3db12ee20caa|7373323404bf8aa0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の「(同上)」「(同左)」と参考資料表の画像/テキストの差のみ(「確保しいること」の誤記を除き同一)。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-5-3|461fcc1594f7d5af|acebbfd0ee0951ed": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "図が画像かテキストかの差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-6-3|b9d214b8fb9bb7b2|0497d235282d0781": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-21 飽和度が異なる（国交省版⑤⑥は75～90、他版は75～85）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-6-7|a5c544250214d68e|7170c41afa73e0f1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "上層路盤表や式が一方で画像のみの差で、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-6-9|72e4b0e56aa20370|aa1a13c4b00d144c": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・結合セル表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-6-11|3f06def4e78969d1|d3c75caa1714598d": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の結合セル・（同左）の表記差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-6-12|bb7d387cff956239|a385021c13ab714b": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の体裁・画像化・改行の差のみで、数値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-12-2|fb6a3b40700fb3b7|61dff698b312b2b0": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表3-2-43が画像、（同上）表記の差のみで、値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-12-3|132c719274b49077|0c85403f7104e210": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の繰り返しセル・(同上)・画像/テキスト差だけで、数値・規格は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-12-8|57964fc51c7aae49|04013f7e5ec45a2a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表見出しの分割・結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|3-2-12-11|4774189bc1c572a5|32a92dcc0a71df31": {
+      "verdict": "same",
+      "kind": "national-variant",
+      "reason": "国交省の HTML 版と PDF 版（全地方整備局版と同じ）の食い違い。地方の違いではない。表3-2-59 ふっ素系中塗の行が、他版では「コンクリート塗装用エポキシ樹脂塗料中塗」等に置き換わっている（国交省版はコンクリート塗装用ふっ素樹脂塗料用中塗）。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|6-1-7-2|fd9f3845019a0c21|8056c0d481e6fad1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し結合と単位の上付き(cm2)の欠落程度の差のみ。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|10-14-4-7|cfb50a67294f2f02|f22f1c4b0b0cb56a": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表の見出し・単位列の結合の差のみで値は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    },
+    "tohoku/common|10-16-5-2|c930d6da84b0b9a7|3de1348bca951fe1": {
+      "verdict": "same",
+      "kind": "representation",
+      "reason": "表10-16-1の単位列の位置と全角半角差のみで、値・文言は一致。",
+      "reviewedAt": "2026-12-03",
+      "reviewer": "sonnet+parent"
+    }
+  }
+}

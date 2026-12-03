@@ -5,6 +5,7 @@ import { getAllTopics, getTopicDocs, type Topic } from '@/lib/topics';
 import { getStandardDocument, getStandardsCatalog, type StandardDocument } from '@/lib/standards';
 import { getStandardChapter, getStandardChapters, standardChapterPath, type StandardChapter } from '@/lib/standards-articles';
 import { getStandardsComparison } from '@/lib/standards-comparison';
+import { chapterHome } from '@/lib/standards-chapter-merge.mjs';
 
 /**
  * 基準書ページの右の欄の回遊（2026-11-13）。
@@ -100,14 +101,14 @@ export function getStandardRelatedDocs(topics: Topic[], limit = 3): StandardRela
 export type StandardRegionalVersion = {
   agencyNames: string[];
   href: string;
-  /** この章に近畿版との差分がある */
+  /** この章が国交省版（正本）と違う、または局の訂正・追加がある */
   changed: boolean;
   current: boolean;
 };
 
 /**
  * 共通仕様書の章を、ほかの地方整備局ではどう読めるか。
- * 近畿版と本文が同じ地域は近畿版の章へまとめる（standards-chapter-merge.mjs と同じ判定＝comparison.json の identical）。
+ * 国交省版（正本）とこの章が同じ局は国交省版の章へまとめる（standards-chapter-merge.mjs の chapterHome と同じ判定）。
  * 文書の組み立てが違う（北海道）・原本の重複（沖縄）は章の対応が取れないので出さない。
  */
 export function getStandardRegionalVersions(document: StandardDocument, chapter: StandardChapter): StandardRegionalVersion[] {
@@ -118,29 +119,33 @@ export function getStandardRegionalVersions(document: StandardDocument, chapter:
   const agencyName = (agencyId: string) =>
     getStandardsCatalog().agencies.find((agency) => agency.agencyId === agencyId)?.agencyName ?? agencyId;
 
-  const identical = comparison.rows.filter((row) => row.status === 'identical');
-  const different = comparison.rows.filter((row) => row.status === 'different');
+  // 章ごとに、国交省版（正本）と同じ局と、その章が違う・訂正追加のある局に分ける（standards-chapter-merge.mjs の chapterHome）
+  const compared = comparison.rows.filter((row) => row.status === 'identical' || row.status === 'different');
+  const onBase = compared.filter((row) => {
+    const home = chapterHome(comparison, row.agencyId, row.documentId, chapter.chapterId);
+    return home.agencyId === baseAgency && home.documentId === baseDocument;
+  });
+  const own = compared.filter((row) => !onBase.includes(row));
   const baseChapter = getStandardChapter(baseAgency, baseDocument, chapter.chapterId);
   const versions: StandardRegionalVersion[] = [];
   const currentKey = `${document.agencyId}/${document.documentId}`;
 
   if (baseChapter) {
-    const merged = identical.some((row) => `${row.agencyId}/${row.documentId}` === currentKey);
     versions.push({
-      agencyNames: [agencyName(baseAgency), ...identical.map((row) => agencyName(row.agencyId))],
+      agencyNames: [agencyName(baseAgency), ...onBase.map((row) => agencyName(row.agencyId))],
       href: standardChapterPath(baseChapter.document, baseChapter.chapter),
       changed: false,
-      current: currentKey === comparison.baseline || merged,
+      current: currentKey === comparison.baseline || onBase.some((row) => `${row.agencyId}/${row.documentId}` === currentKey),
     });
   }
-  for (const row of different) {
+  for (const row of own) {
     const target = getStandardDocument(row.agencyId, row.documentId);
     const targetChapter = target && getStandardChapters(row.agencyId, row.documentId).find((entry) => entry.chapterId === chapter.chapterId);
     if (!target || !targetChapter) continue;
     versions.push({
       agencyNames: [agencyName(row.agencyId)],
       href: standardChapterPath(target, targetChapter),
-      changed: row.changedChapterIds.includes(chapter.chapterId),
+      changed: true,
       current: `${row.agencyId}/${row.documentId}` === currentKey,
     });
   }

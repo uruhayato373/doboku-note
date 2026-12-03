@@ -3,7 +3,7 @@
   "_comment": "土木工事共通仕様書の構造化（レイヤー2）の設定。パーサーの例外補正はコードに条件を足さずここへ集約する。真実源の説明は scripts/lib/standards-structure.mjs 冒頭。",
   "canonical": {
     "_comment": "同一内容を 9 機関が公開しているため、role=common は 1 機関だけを検索インデックス対象にする。既定は src/lib/standards.ts の isStandardPartIndexable と同じ kinki。ここを変えると章記事の indexable が切り替わる。 工事必携に綴じられた要綱・要領の重複収録は機関でなく版で決める（editionCanonical）。",
-    "commonAgencyId": "kinki"
+    "commonAgencyId": "mlit"
   },
   "build": {
     "_comment": "生成対象。catalog の文書のうち、編・章の構造を持つものを構造化する。共通仕様書 8 文書と北海道開発局の道路・河川工事仕様書（共通仕様書に当たる 1 工事仕様書）の 9 文書は柱（running header）で章を切る。2026-10-19 に共通仕様書の章立てを持つ地方版 3 文書（中部の特記仕様書・東北の共通特記仕様書・北海道開発局独自）を加えた。柱の形・条番号・印刷ページ番号の違いは documents.* の方言の設定で吸収する（scripts/lib/standards-structure.mjs の dialectOf）。okinawa/common は chugoku/common と原本 SHA-256 が完全一致する重複なので生成しない（文書ページが chugoku へ誘導する）。除外理由は skipped に機械可読で持ち、check-standard-articles が「未対象を黙って緑にしていないか」を検査する。 2026-10-19 に工事必携の要綱・要領 4 文書（九州 hikkei-common-08・09・10、沖縄 hikkei-08）を加えた。見出しの形が文書ごとに違うので章の始まりを設定の目次で持つ（chapterSource: outline）。計 16 文書。 同日に地方版の大冊子 8 文書（東北 参考資料・近畿 必携・九州 施工管理の手引き・北陸 必携・四国 マニュアル・北海道 付録・関東 マニュアル・国交省 施工管理基準）を加えた。計 24 文書。",
@@ -163,6 +163,7 @@
   },
   "comparison": {
     "_comment": "地域差分（build-standards-comparison・/standards/compare）から外す文書。章立てはあるが近畿版の地域版ではない別の仕様書で、行差分を取ると表記の揺れ（／と/、表の折返し）が大半を占めて実差分が埋もれる。",
+    "baseline": "mlit/common",
     "separateDocuments": [
       {
         "document": "hokkaido/common",

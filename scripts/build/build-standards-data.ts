@@ -27,6 +27,15 @@ import type { StandardDocument, StandardsCatalog } from '../../src/lib/standards
 import { SITE_ORIGIN } from '../../src/config/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { stripTags } from '../lib/strip-markup.mjs';
+import { standardsChapterPath } from '../../src/lib/route-paths';
+import { chapterHome } from '../../src/lib/standards-chapter-merge.mjs';
+import comparisonJson from '../../content/site/standards-articles/comparison.json';
+
+/** 章ページの URL（国交省版へまとめる章は国交省版の章） */
+const standardChapterHtmlPath = (document: Pick<StandardDocument, 'agencyId' | 'documentId'>, chapter: Pick<StandardChapter, 'chapterId'>): string => {
+  const home = chapterHome(comparisonJson, document.agencyId, document.documentId, chapter.chapterId);
+  return standardsChapterPath(home.agencyId, home.documentId, chapter.chapterId);
+};
 
 const PUBLIC_ROOT = resolve(ROOT, 'public');
 const OUTPUT_ROOT = resolve(PUBLIC_ROOT, 'standards-data');
@@ -192,7 +201,7 @@ function documentIndex(
     chapters: manifest.chapters.map((chapter) => ({
       id: chapter.chapterId,
       title: chapter.title,
-      html: `${SITE_ORIGIN}/standards/${document.agencyId}/${document.documentId}/chapters/${chapter.chapterId}`,
+      html: `${SITE_ORIGIN}${standardChapterHtmlPath(document, chapter)}`,
       markdown: `${SITE_ORIGIN}${standardsDataPath(document, chapter, 'md')}`,
       jsonLd: `${SITE_ORIGIN}${standardsDataPath(document, chapter, 'jsonld')}`,
       sourcePages: [chapter.firstPage, chapter.lastPage],

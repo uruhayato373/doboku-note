@@ -12,7 +12,7 @@ test('scope all は既定の対象をすべて含み、比較の外の文書（�
   assert.ok(distinct.length > 100);
   assert.ok(distinct.every((url) => all.includes(url)));
   assert.ok(!distinct.some((url) => url.startsWith('/standards/hokkaido/local/')));
-  assert.ok(all.includes('/standards/hokkaido/local/chapters/2-2'));
+  assert.ok(all.includes('/standards/hokkaido/local/2-2'));
   // 共通仕様書で中身が基準と同じ文書（identical）は all でも重ねて描画しない
   assert.ok(!all.some((url) => url.startsWith('/standards/kanto/common/')));
   assert.equal(new Set(all).size, all.length);

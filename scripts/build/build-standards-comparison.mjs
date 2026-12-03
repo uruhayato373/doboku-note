@@ -1,18 +1,24 @@
 #!/usr/bin/env node
 
-// npm run build-standards-comparison — 近畿版を基準に各地方整備局版の本文差分を章・行単位で生成（`content/site/standards-articles/comparison.json`）
+// npm run build-standards-comparison — 国交省版（正本）を基準に、各地方整備局版の本文の違いを条単位で生成（`content/site/standards-articles/comparison.json`）
+// 罠: 機械で同じと言えない条は台帳 content/sources/standards/comparison-review.json の判定が要る。未判定があると .tmp/standards-comparison/pending.json を書いて exit 1（記録は書き換えない）
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { parseJson, readJsonIf } from '../lib/json-io.mjs';
 import { stripAmendmentBlocks } from '../lib/standards-amendments.mjs';
+import * as articleTools from '../lib/standards-article-compare.mjs';
+
+const { compareArticles } = articleTools;
 
 const ARTICLES_ROOT = join(ROOT, 'content', 'site', 'standards-articles');
 const CATALOG_PATH = join(ROOT, 'content', 'site', 'standards-library', 'catalog.json');
 const CONFIG_PATH = join(ROOT, datasetPath('config.standards-structure'));
 const OUTPUT_PATH = join(ARTICLES_ROOT, 'comparison.json');
+const REVIEW_PATH = join(ROOT, 'content', 'sources', 'standards', 'comparison-review.json');
+const PENDING_PATH = join(ROOT, '.tmp', 'standards-comparison', 'pending.json');
 
 function readManifest(agencyId, documentId) {
   return readJsonIf(ARTICLES_ROOT, join(agencyId, documentId, 'manifest.json'));
@@ -139,12 +145,31 @@ function toHunks(operations) {
   return hunks;
 }
 
-function compareChapter(baselinePath, targetPath) {
-  const before = normalizeMarkdownLines(readFileSync(baselinePath, 'utf8'));
-  // 中国版に差し込んだ中国地方整備局の訂正・追加（と章冒頭の案内）は共通仕様書の本文ではないので比べない
-  const after = normalizeMarkdownLines(stripAmendmentBlocks(readFileSync(targetPath, 'utf8')));
-  const hunks = toHunks(diffLines(before, after));
+/**
+ * 章 1 本を条ごとに比べ、違う条の行差分（見出しを文脈にした hunk）を返す。
+ * 中国版に差し込んだ地方の訂正・追加（と章冒頭の案内）は共通仕様書の本文ではないので比べない。
+ */
+function compareChapter(baselinePath, targetPath, target, review, pending) {
+  const result = compareArticles(readFileSync(baselinePath, 'utf8'), stripAmendmentBlocks(readFileSync(targetPath, 'utf8')), { target, review });
+  for (const item of result.pending) pending.push({ target, number: item.number, key: item.key, base: item.base.body.trim(), other: item.target.body.trim() });
+  const hunks = [];
+  const base = new Map();
+  const other = new Map();
+  if (result.different.length || result.onlyBase.length || result.onlyTarget.length) {
+    const { splitArticles } = articleTools;
+    for (const [n, a] of splitArticles(readFileSync(baselinePath, 'utf8'))) base.set(n, a);
+    for (const [n, a] of splitArticles(stripAmendmentBlocks(readFileSync(targetPath, 'utf8')))) other.set(n, a);
+  }
+  for (const number of [...result.different, ...result.onlyBase, ...result.onlyTarget]) {
+    const before = base.has(number) ? normalizeMarkdownLines(base.get(number).body) : [];
+    const after = other.has(number) ? normalizeMarkdownLines(other.get(number).body) : [];
+    for (const hunk of toHunks(diffLines(before, after))) {
+      hunks.push({ ...hunk, context: (base.get(number) ?? other.get(number)).heading });
+    }
+  }
   return {
+    differentArticles: [...result.different, ...result.onlyBase, ...result.onlyTarget],
+    pending: result.pending.length,
     removedLines: hunks.reduce((sum, hunk) => sum + hunk.removedCount, 0),
     addedLines: hunks.reduce((sum, hunk) => sum + hunk.addedCount, 0),
     hunks,
@@ -154,8 +179,10 @@ function compareChapter(baselinePath, targetPath) {
 function main() {
   const catalog = parseJson(readFileSync(CATALOG_PATH, 'utf8'), CATALOG_PATH);
   const config = parseJson(readFileSync(CONFIG_PATH, 'utf8'), CONFIG_PATH);
-  const baselineAgencyId = config.canonical.commonAgencyId;
-  const baselineDocumentId = 'common';
+  // 比較の基準（正本）。索引の判定（canonical.commonAgencyId）とは別に設定で持つ
+  const [baselineAgencyId, baselineDocumentId] = (config.comparison?.baseline ?? `${config.canonical.commonAgencyId}/common`).split('/');
+  const review = parseJson(readFileSync(REVIEW_PATH, 'utf8'), REVIEW_PATH).entries ?? {};
+  const pending = [];
   const baselineManifest = readManifest(baselineAgencyId, baselineDocumentId);
   if (!baselineManifest) throw new Error(`比較基準 manifest がありません: ${baselineAgencyId}/${baselineDocumentId}`);
 
@@ -209,9 +236,9 @@ function main() {
       }
       const baselinePath = join(ARTICLES_ROOT, baselineAgencyId, baselineDocumentId, baselineChapter.file);
       const targetPath = join(ARTICLES_ROOT, document.agencyId, document.documentId, chapter.file);
-      const comparison = compareChapter(baselinePath, targetPath);
-      // 出典ページ番号だけの差は normalizeMarkdownLines で除外済み。実差分が0なら同一扱いに戻す。
-      if (comparison.removedLines === 0 && comparison.addedLines === 0) {
+      const comparison = compareChapter(baselinePath, targetPath, `${document.agencyId}/${document.documentId}`, review, pending);
+      // 条ごとに同じ（機械の一致か台帳の判定）なら同一扱い
+      if (comparison.differentArticles.length === 0) {
         sameChapters += 1;
         continue;
       }
@@ -223,13 +250,14 @@ function main() {
         agencyName: document.agencyName,
         chapterId: chapter.chapterId,
         chapterTitle: chapter.title,
+        articleIds: comparison.differentArticles,
         removedLines: comparison.removedLines,
         addedLines: comparison.addedLines,
         hunks: comparison.hunks,
       });
     }
 
-    const isBaseline = document.agencyId === baselineAgencyId;
+    const isBaseline = document.agencyId === baselineAgencyId && document.documentId === baselineDocumentId;
     rows.push({
       agencyId: document.agencyId,
       agencyName: document.agencyName,
@@ -255,7 +283,7 @@ function main() {
     asOf: catalog.asOf,
     generatedAt: catalog.generatedAt,
     baseline: `${baselineAgencyId}/${baselineDocumentId}`,
-    method: '章Markdownから生成器コメント・SourceRef・空白差を除外し、Myers差分で行単位比較',
+    method: '国交省版（正本）と条ごとに、本文（表の外）と表のセルの集合を正規化して比較。機械で同じと言えない条は台帳 comparison-review.json の判定。違う条だけ行差分を出す',
     summary: {
       commonDocuments: rows.length,
       structuredDocuments: rows.filter((row) => row.structured).length,
@@ -268,6 +296,12 @@ function main() {
     changes,
   };
 
+  if (pending.length > 0) {
+    mkdirSync(join(PENDING_PATH, '..'), { recursive: true });
+    writeFileSync(PENDING_PATH, `${JSON.stringify(pending, null, 2)}\n`);
+    console.error(`[standards-comparison] 未判定の条 ${pending.length} 件（${new Set(pending.map((p) => p.number)).size} 条）。${PENDING_PATH} を判定して ${REVIEW_PATH} に入れる。記録は書き換えていない`);
+    process.exit(1);
+  }
   writeFileSync(OUTPUT_PATH, `${JSON.stringify(output, null, 2)}\n`);
   console.log(
     `[standards-comparison] ${rows.length}文書 / 実差分 ${changes.length}章 / ${output.summary.changeHunks}箇所`,

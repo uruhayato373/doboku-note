@@ -4,6 +4,8 @@
 // 原文の文字は変えない。解決できない参照・見出し・コード・既存のリンク・HTML/JSX の行・自分自身の条は触らない。
 
 /** 条（第N編 は任意）・節・章の参照。長い形から先に当てる。 */
+import { standardArticleAnchor, standardSectionAnchor } from './standards-heading-ids.mjs';
+
 const REF_RE = /(第(\d+)編第(\d+)章第(\d+)節)|(第(\d+)編第(\d+)章)(?!第\d+節)|((?:第(\d+)編)?(?<![\d－表図式真-])(\d+)-(\d+)-(\d+)-(\d+)(?![\d-]))/g;
 /** 参照の直前を見て、どの文書を指すかを決める語（「共仕」「特仕」は中部などの略記） */
 const COMMON_HINT = /(共仕|共通仕様書)[」』]?\s*$/;
@@ -14,9 +16,9 @@ const ARTICLE_HEADING_RE = /^#{1,6}\s+(\d+-\d+-\d+-\d+)/;
 /**
  * 文書の章の目録から、参照の番号 → 行き先の索引を作る。
  * @param {Array<{ chapterId: string, bookNumber: number, chapterNumber: number, splitBySection?: boolean, sections: Array<{ number: number, headingText: string, articles: Array<{ number: string, headingText: string }> }> }>} chapters
- * @param {{ chapterHref: (chapter: object) => string, anchorOf: (headingText: string) => string }} paths
+ * @param {{ chapterHref: (chapter: object) => string }} paths 章の URL（国交省版へのまとめは呼ぶ側が決める）
  */
-export function buildClauseIndex(chapters, { chapterHref, anchorOf }) {
+export function buildClauseIndex(chapters, { chapterHref }) {
   const articles = new Map();
   const sections = new Map();
   const chaptersByKey = new Map();
@@ -25,15 +27,15 @@ export function buildClauseIndex(chapters, { chapterHref, anchorOf }) {
     const chapterKey = `${chapter.bookNumber}-${chapter.chapterNumber}`;
     if (!chaptersByKey.has(chapterKey)) chaptersByKey.set(chapterKey, base);
     for (const section of chapter.sections ?? []) {
-      const sectionBase = chapter.splitBySection ? `${base}/sections/${section.number}` : base;
+      const sectionBase = chapter.splitBySection ? `${base}-${section.number}` : base;
       const sectionKey = `${chapterKey}-${section.number}`;
       if (!sections.has(sectionKey)) {
-        sections.set(sectionKey, chapter.splitBySection ? sectionBase : `${base}#${anchorOf(section.headingText)}`);
+        sections.set(sectionKey, chapter.splitBySection ? sectionBase : `${base}#${standardSectionAnchor(chapter.chapterId, section.number)}`);
       }
       for (const article of section.articles ?? []) {
         // 特記仕様書は条番号に「特仕」を付ける（特仕1-2-3-1）。本文の参照は「特仕」1-2-3-1 と番号だけを書く
         const number = article.number.replace(/^\D+/, '');
-        if (!articles.has(number)) articles.set(number, `${sectionBase}#${anchorOf(article.headingText)}`);
+        if (!articles.has(number)) articles.set(number, `${sectionBase}#${standardArticleAnchor(article.number)}`);
       }
     }
   }

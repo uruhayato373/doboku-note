@@ -39,6 +39,8 @@ const OUT = join(REPO_ROOT, 'content', 'site', 'standards-articles', 'mlit', 'co
 const SOURCES = join(REPO_ROOT, 'content', 'sources', 'standards', 'mlit', 'common');
 const CONFIG = JSON.parse(readFileSync(join(REPO_ROOT, datasetPath('config.standards-structure')), 'utf8'));
 const SPLIT_BYTES = CONFIG.sectionPages?.minOutputBytes ?? Infinity;
+// 索引に載せるのは設定 canonical.commonAgencyId の共通仕様書だけ（src/lib/standards.ts の isStandardPartIndexable と同じ）
+const CANONICAL = CONFIG.canonical?.commonAgencyId === 'mlit';
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
 
 const args = parseCliArgs({ fetch: { type: 'boolean' } });
@@ -202,7 +204,7 @@ async function main() {
       splitBySection: chapter.sections.length >= 2 && outputBytes >= SPLIT_BYTES,
       sections: chapter.sections,
       stats: { sections: chapter.sections.length, articles: chapter.sections.reduce((n, s) => n + s.articles.length, 0) },
-      indexable: false,
+      indexable: CANONICAL,
       duplicateOf: null,
       reviewStatus: 'clean',
     };
@@ -216,8 +218,8 @@ async function main() {
     documentTitle: '土木工事共通仕様書（案）令和8年3月',
     documentRole: 'common',
     source: { kind: 'html', url: MLIT_COMMON_BASE },
-    indexable: false,
-    indexableReason: 'not-yet-canonical',
+    indexable: CANONICAL,
+    indexableReason: CANONICAL ? 'canonical' : `canonical-common=${CONFIG.canonical.commonAgencyId}`,
     duplicateOf: null,
     chapters: manifestChapters,
   };

@@ -21,9 +21,10 @@ function pagesOf(articlesRoot, agencyId, documentId, chapterIds) {
   const urls = [];
   for (const chapter of readJson(join(articlesRoot, agencyId, documentId), 'manifest.json').chapters) {
     if (chapterIds && !chapterIds.has(chapter.chapterId)) continue;
-    const base = `/standards/${agencyId}/${documentId}/chapters/${chapter.chapterId}`;
+    // URL は番号の形（/standards/<機関>/<文書>/<編-章>・節ページは <編-章-節>。src/lib/route-paths.ts）
+    const base = `/standards/${agencyId}/${documentId}/${chapter.chapterId}`;
     urls.push(base);
-    if (chapter.splitBySection) for (const section of chapter.sections) urls.push(`${base}/sections/${section.number}`);
+    if (chapter.splitBySection) for (const section of chapter.sections) urls.push(`${base}-${section.number}`);
   }
   return urls;
 }
@@ -42,8 +43,10 @@ export function standardsRenderTargets(articlesRoot, { scope = 'distinct' } = {}
     if (row.status === 'different-document-structure') {
       for (const url of pagesOf(articlesRoot, row.agencyId, row.documentId)) targets.add(url);
     }
-    if (row.status === 'different') {
-      for (const url of pagesOf(articlesRoot, row.agencyId, row.documentId, new Set(row.changedChapterIds))) targets.add(url);
+    // 違う章と、地方の訂正・追加を差し込んだ章（中国版）は、その局の章ページがある（standards-chapter-merge.mjs）
+    const own = new Set([...(row.changedChapterIds ?? []), ...(row.amendedChapterIds ?? [])]);
+    if ((row.status === 'different' || row.status === 'identical') && own.size > 0) {
+      for (const url of pagesOf(articlesRoot, row.agencyId, row.documentId, own)) targets.add(url);
     }
   }
   if (scope === 'all') {

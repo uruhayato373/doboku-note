@@ -49,8 +49,9 @@ test('実務記事の記事末と共通仕様書の章末に置かれている',
   const footer = read('src/components/docs/ArticleFooter.tsx');
   assert.match(footer, /shouldShowQualificationBridge\(category, slugStr\)/);
   assert.match(footer, /placement="practice-footer"/);
-  const chapter = read('src/app/standards/[agency]/[document]/chapters/[chapter]/page.tsx');
-  assert.match(chapter, /placement="standards-chapter-footer"/);
+  for (const page of ['StandardChapterPage', 'StandardSectionPage']) {
+    assert.match(read(`src/components/standards/pages/${page}.tsx`), /placement="standards-chapter-footer"/, page);
+  }
 });
 
 test('週次の GA4 取得（growth-pack・CTA クリック）にイベントが登録されている', () => {

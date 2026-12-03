@@ -11,7 +11,7 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CHAPTER_BASELINE, isMergedChapterDocument, mergedChapterDocuments } from '../../src/lib/standards-chapter-merge.mjs';
+import { CHAPTER_BASELINE, chapterHome, mergedChapterDocuments } from '../../src/lib/standards-chapter-merge.mjs';
 import { SITE_CONTENT_ROOT } from './repository-paths.mjs';
 
 const CATALOG = join(SITE_CONTENT_ROOT, 'standards-library', 'catalog.json');
@@ -29,27 +29,58 @@ export function loadStandardsLibrary() {
   });
 }
 
-/** 近畿版へまとめた文書の章 URL の転送（_redirects の動的ルール） */
-export function mergedChapterRedirectRules(comparison) {
-  return mergedChapterDocuments(comparison).map(
-    (row) => `${documentPath(row)}/chapters/* ${documentPath(CHAPTER_BASELINE)}/chapters/:splat 301`,
-  );
-}
-
 function documentPath(document) {
   return `/standards/${document.agencyId}/${document.documentId}`;
 }
 
+/** 新しい形の章・節の URL（/standards/<機関>/<文書>/<編-章>[-<節>]。src/lib/route-paths.ts と同じ形） */
+const chapterPath = (home, chapterId) => `${documentPath(home)}/${chapterId}`;
+const sectionPath = (home, chapterId, number) => `${chapterPath(home, chapterId)}-${number}`;
+/** 2026-12-03 までの形（/chapters/<章>・/chapters/<章>/sections/<節>） */
+const legacyChapterPath = (document, chapterId) => `${documentPath(document)}/chapters/${chapterId}`;
+const legacySectionPath = (document, chapterId, number) => `${legacyChapterPath(document, chapterId)}/sections/${number}`;
+
+const readComparison = () => JSON.parse(readFileSync(join(ARTICLES_ROOT, 'comparison.json'), 'utf8'));
+
+/**
+ * 旧 URL（/chapters/<章>[/sections/<節>]）→ 新しい URL の転送（2026-12-03・国交省版を正本にし URL を番号の形へ）。
+ * - 静的: 節ページの全件（<章>-<節> の連結を Cloudflare の placeholder に頼らない）と、違いのある整備局版で
+ *   国交省版へまとめる章（北陸・四国・中国の「同じ章」）
+ * - 動的: 文書ごと国交省版へまとめる局の章（/standards/<局>/common/chapters/:chapter → 国交省版）と、
+ *   それ以外の章の一般形（/standards/:agency/:document/chapters/:chapter → /standards/:agency/:document/:chapter）
+ * @returns {{ staticRules: string[], dynamicRules: string[] }}
+ */
+export function legacyStandardsRedirectRules(library = loadStandardsLibrary(), comparison = readComparison()) {
+  const staticRules = [];
+  const merged = new Set(mergedChapterDocuments(comparison).map((row) => `${row.agencyId}/${row.documentId}`));
+  for (const document of library) {
+    if (document.chapters.length === 0) continue;
+    const key = `${document.agencyId}/${document.documentId}`;
+    for (const chapter of document.chapters) {
+      const home = chapterHome(comparison, document.agencyId, document.documentId, chapter.chapterId);
+      const moved = home.agencyId !== document.agencyId || home.documentId !== document.documentId;
+      if (moved && !merged.has(key)) staticRules.push(`${legacyChapterPath(document, chapter.chapterId)} ${chapterPath(home, chapter.chapterId)} 301`);
+      if (!chapter.splitBySection) continue;
+      for (const section of chapter.sections) {
+        staticRules.push(`${legacySectionPath(document, chapter.chapterId, section.number)} ${sectionPath(home, chapter.chapterId, section.number)} 301`);
+      }
+    }
+  }
+  const dynamicRules = [
+    ...[...merged].sort().map((key) => `/standards/${key}/chapters/:chapter ${documentPath(CHAPTER_BASELINE)}/:chapter 301`),
+    '/standards/:agency/:document/chapters/:chapter /standards/:agency/:document/:chapter 301',
+  ];
+  return { staticRules, dynamicRules };
+}
+
 /** 原本のページ番号 page を含む章（節）のパス。無ければ文書ページ */
-export function standardPageTarget(document, page) {
+export function standardPageTarget(document, page, comparison = readComparison()) {
   const chapter = document.chapters.find((entry) => entry.firstPage <= page && page <= entry.lastPage);
   if (!chapter) return documentPath(document);
-  const comparison = JSON.parse(readFileSync(join(ARTICLES_ROOT, 'comparison.json'), 'utf8'));
-  const home = isMergedChapterDocument(comparison, document.agencyId, document.documentId) ? CHAPTER_BASELINE : document;
-  const chapterPath = `${documentPath(home)}/chapters/${chapter.chapterId}`;
-  if (!chapter.splitBySection) return chapterPath;
+  const home = chapterHome(comparison, document.agencyId, document.documentId, chapter.chapterId);
+  if (!chapter.splitBySection) return chapterPath(home, chapter.chapterId);
   const section = chapter.sections.find((entry) => entry.firstPage <= page && page <= entry.lastPage);
-  return section ? `${chapterPath}/sections/${section.number}` : chapterPath;
+  return section ? sectionPath(home, chapter.chapterId, section.number) : chapterPath(home, chapter.chapterId);
 }
 
 /**
@@ -69,8 +100,9 @@ export function standardPartTarget(library, agencyId, documentId, partSlug, page
  * 章のある文書は分冊の先頭ページを含む章・節へ、章の無い文書は文書ページへ。
  */
 export function standardPartRedirectRules(library = loadStandardsLibrary()) {
+  const comparison = readComparison();
   return library.flatMap((document) =>
-    document.parts.map((part) => `${documentPath(document)}/${part.slug} ${standardPageTarget(document, part.firstPage)} 301`),
+    document.parts.map((part) => `${documentPath(document)}/${part.slug} ${standardPageTarget(document, part.firstPage, comparison)} 301`),
   );
 }
 

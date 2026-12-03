@@ -26,8 +26,7 @@ export function standardsExploreItems(betweenCards?: ReactNode): RailItem[] {
   });
 
   return [
-    // 全国版（近畿版にまとめた共通の本文）の入口の章。トップから章へ 1 クリックで入れる
-    standardEntryChaptersItem('kinki', '共通仕様書を章から読む'),
+    standardEntryChaptersItem('mlit', '共通仕様書を章から読む'),
     { kind: 'career', node: betweenCards },
     {
       kind: 'nav',

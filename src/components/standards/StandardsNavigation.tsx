@@ -18,7 +18,7 @@ import {
   standardChapterPath,
   type StandardChapter,
 } from '@/lib/standards-articles';
-import { generateHeadingId } from '@/lib/toc';
+import { standardArticleAnchor } from '@/lib/standards-heading-ids.mjs';
 import { standardsAgencyPath } from '@/lib/route-paths';
 import { getTopicsForStandardDocument } from '@/lib/topics';
 import { getStandardDefaultTopics } from '@/lib/standards-discovery';
@@ -197,7 +197,7 @@ function DocumentTreeNav({
                                   <ol>
                                     {articles.map((article) => (
                                       <li key={article.number}>
-                                        <a href={`#${generateHeadingId(article.headingText)}`} className="focus-ring">
+                                        <a href={`#${standardArticleAnchor(article.number)}`} className="focus-ring">
                                           {article.title}
                                         </a>
                                       </li>

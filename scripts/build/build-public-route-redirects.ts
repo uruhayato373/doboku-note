@@ -8,7 +8,7 @@ import { getAllCategories, getCategoryHubPath } from '../../src/lib/categories';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { planDocRedirects, isGeneratedDocRule } from '../lib/docs-redirect-plan.mjs';
 import { ROUTE_TABLE_PREFIX, isLegacyPath } from '../lib/legacy-routes.mjs';
-import { isGeneratedPartRule, mergedChapterRedirectRules, standardPartRedirectRules } from '../lib/standards-part-targets.mjs';
+import { isGeneratedPartRule, legacyStandardsRedirectRules, standardPartRedirectRules } from '../lib/standards-part-targets.mjs';
 import comparison from '../../content/site/standards-articles/comparison.json';
 
 const path = join(REPO_ROOT, 'public/_redirects');
@@ -69,6 +69,8 @@ const routes = plan.staticRoutes;
 const routeTable = [...plan.coveredRoutes].sort((a, b) => a.path.localeCompare(b.path));
 // 基準類の逐語ページ（part-NN）は公開をやめた（2026-10-26）。行き先は standards-part-targets.mjs が決める。
 const partRules = standardPartRedirectRules();
+// 基準書の旧 URL（/chapters/<章>[/sections/<節>]）→ 番号の形（2026-12-03）。行き先は standards-part-targets.mjs
+const legacyStandards = legacyStandardsRedirectRules(undefined, comparison);
 const generated = [
   startMarker,
   '# /docs flat URLs → intent-based canonical URLs (one-to-one, permanent)',
@@ -85,11 +87,14 @@ const generated = [
   '# Standards verbatim part pages (removed 2026-10-26) → the chapter or section holding the first page of each part (document page if no chapters)',
   ...partRules,
   '',
+  '# Standards chapter/section URLs before 2026-12-03 (/chapters/<c>[/sections/<s>]) → numbered URLs; sections and regional chapters identical to the MLIT edition',
+  ...legacyStandards.staticRules,
+  '',
   '# Dynamic redirects must remain after every static redirect (Cloudflare Pages contract)',
   ...dynamicRedirects.filter((line) => !isGeneratedStandardsRule(line)),
-  '# Standards chapter data is served from R2; chapters identical to the Kinki edition live on its pages',
+  '# Standards chapter data is served from R2; old chapter URLs → numbered URLs (bureaus identical to the MLIT edition → its pages)',
   STANDARDS_DATA_RULE,
-  ...mergedChapterRedirectRules(comparison),
+  ...legacyStandards.dynamicRules,
   '# /docs slugs that follow the public-URL rule: longest prefix first (first match wins), after every static rule',
   ...plan.dynamicRules.map((rule) => `${rule.from} ${rule.to} 301`),
   endMarker,

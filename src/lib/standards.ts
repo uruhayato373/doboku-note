@@ -146,9 +146,8 @@ export function isStandardPartIndexable(document: StandardDocument): boolean {
   if (document.duplicateOf) return false;
   if (getStandardEditionDuplicate(document)) return false;
   // Regional common specifications largely share the same national body.
-  // Index the Kinki seed edition and all unique companion manuals; other
   // bureaus remain fully readable but noindex to avoid a duplicate crawl set.
-  return document.role !== 'common' || document.agencyId === 'kinki';
+  return document.role !== 'common' || document.agencyId === structureConfig.canonical.commonAgencyId;
 }
 
 export function standardDocumentPath(document: Pick<StandardDocument, 'agencyId' | 'documentId'>): string {
