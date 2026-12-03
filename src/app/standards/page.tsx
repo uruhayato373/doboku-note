@@ -32,8 +32,6 @@ const MAJOR_DOCUMENTS = [
 ];
 
 const rowLink = 'focus-ring flex min-h-11 items-center justify-between gap-3 px-2 py-2 text-(--ink) transition-colors hover:bg-(--accent-fill) hover:text-(--accent)';
-// 種類ごとにまとめた数（九州は共通仕様書・必携・手引き・保安施設の 4 種類）。
-const MAX_AGENCY_DOCS = 4;
 
 export default function StandardsPage() {
   const catalog = getStandardsCatalog();
@@ -85,31 +83,26 @@ export default function StandardsPage() {
               {catalog.agencies.map((agency) => {
                 const documents = getStandardDocuments(agency.agencyId);
                 const groups = groupAgencyDocuments(documents);
-                const shown = groups.slice(0, MAX_AGENCY_DOCS);
-                const rest = groups.slice(MAX_AGENCY_DOCS).reduce((sum, group) => sum + group.count, 0);
                 return (
                   <li key={agency.agencyId} className="border-b border-(--rule-soft) pb-2">
                     <Link href={standardsAgencyPath(agency.agencyId)} data-cta="nav" data-cta-label="standards-agency" className={rowLink}>
                       <span className="font-bold">{agency.agencyName}</span>
                       <Arrow className="text-(--accent)" />
                     </Link>
-                    <ul className="flex flex-wrap gap-x-3 px-2 text-[13px] leading-[1.7]">
-                      {shown.map((group) => (
+                    <ul className="px-2 pb-1 text-sm">
+                      {groups.map((group) => (
                         <li key={group.document.documentId}>
                           <Link
                             href={group.count > 1 ? standardsAgencyPath(agency.agencyId) : standardDocumentPath(group.document)}
-                            title={group.count > 1 ? `${agency.agencyName}の${group.label}（${group.count}文書）` : group.title}
+                            title={group.count > 1 ? `${agency.agencyName}の${group.label}` : group.title}
                             data-cta="nav"
                             data-cta-label="standards-document"
-                            className="text-(--accent) hover:underline"
+                            className="focus-ring block py-1.5 pl-3 text-(--accent) hover:underline"
                           >
                             {group.label}
                           </Link>
-                          {group.count > 1 && <span className="ml-1 text-(--ink-muted)">{group.count}文書</span>}
-                          {group.edition && <span className="ml-1 text-xs text-(--ink-muted)">{group.edition}</span>}
                         </li>
                       ))}
-                      {rest > 0 && <li className="text-(--ink-muted)">ほか{rest}文書</li>}
                     </ul>
                   </li>
                 );

@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { getCatalog } from '../scripts/lib/standards-structure.mjs';
-import { groupAgencyDocuments, standardEditionShort, standardKindLabel } from '../src/lib/standards-labels.mjs';
+import { groupAgencyDocuments, standardKindLabel } from '../src/lib/standards-labels.mjs';
 
-// 基準書一覧の機関カードは、正式名ではなく種類名（＋短い版）で並べる。
+// 基準書一覧の機関カードは、正式名ではなく種類名だけを縦に並べる。
 
 test('種類名: 共通特記仕様書・局版・必携の各要領を取り違えない', () => {
   assert.equal(standardKindLabel('土木工事共通特記仕様書 令和8年4月'), '共通特記仕様書');
@@ -14,13 +14,6 @@ test('種類名: 共通特記仕様書・局版・必携の各要領を取り違
   assert.equal(standardKindLabel('土木工事現場必携 工事書類作成マニュアル編 令和6年3月版（令和7年1月訂正反映）'), '工事書類作成マニュアル');
   assert.equal(standardKindLabel('令和8年度版 道路・河川工事仕様書 5 北海道開発局独自'), '工事仕様書（局独自）');
   assert.equal(standardKindLabel('どれにも当たらない文書'), null);
-});
-
-test('版: 月・年度・R表記を短くする', () => {
-  assert.equal(standardEditionShort('土木工事共通仕様書 令和8年6月改訂版'), 'R8.6');
-  assert.equal(standardEditionShort('土木工事共通仕様書 令和8年度版'), 'R8年度');
-  assert.equal(standardEditionShort('土木工事電子書類作成マニュアル R8.3'), 'R8.3');
-  assert.equal(standardEditionShort('土木工事書類作成マニュアル'), null);
 });
 
 test('収録中の全機関で、種類名が機関名を含まず、同じ種類が 1 行にまとまる', () => {
