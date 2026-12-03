@@ -293,17 +293,6 @@
 完了条件: 6 本が note で公開され、サイトの整理記事 2 本から各 3 本へたどれる。
 
 
-### [DN-1388] 合格体験記（再構成）の無料短編 6 本を note に公開し、サイトの合格パターン記事へ NoteLink を足す
-タグ: [収益化] [領域:商品] [時期:2026-12] [種類:制作] [起票:2026-12-03]
-
-要約: 合格体験記（再構成）の無料短編 6 本を note に公開し、サイトの合格パターン記事 2 本へ NoteLink を足す。
-起点: 2026-12-03、運営者が「全部無料で集客用」と決め、3 人 1 本の有料案（旧 DN-1383・DN-1385）を 1 人 1 本の無料短編 6 本へ置き換えた。原稿・ハッシュタグ・台帳・冒頭 CTA の除外は develop に入れ済み（content/note/1級・2級土木/1級土木/合格体験記-再構成-* の 3 本、content/note/技術士建設部門/合格体験記-再構成-* の 3 本。すべて draft: true）。
-やること:
-(1) 運営者が表紙（`node scripts/build/generate-note-covers.mjs 合格体験記-再構成` でローカル生成）を確認する
-(2) `node scripts/note/note-publish.mjs`（既定は dry-run）で確認し、問題なければ 6 本を `--commit` で公開する。公開後に台帳へ noteId・noteUrl が書き戻されること、公開 API で noteId が実在すること、`check-note-live-headings` で見出しが最後まで読めることを確かめる
-(3) サイトの整理記事 2 本（content/site/civil-construction-1/guide-goukaku-pattern-koumuin/・content/site/pe-construction/goukaku-pattern-koumuin/）の「次のステップ」に、3 本の短編への NoteLink を足す（リンクカードの画像は短編の表紙から /images/note-links/ に webp で。`check-note-link-cards` が通ること）
-完了条件: 6 本が note で公開され、サイトの整理記事 2 本から各 3 本へたどれる。
-
 
 
 

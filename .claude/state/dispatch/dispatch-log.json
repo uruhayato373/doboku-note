@@ -11523,6 +11523,16 @@
       "executor": "claude-code",
       "outcome": "dropped",
       "note": "運営者の判断（2026-12-03）で、3 人 1 本の有料案を 1 人 1 本の無料短編 6 本へ置き換えた。後継は DN-1388"
+    },
+    {
+      "id": "DN-1388",
+      "at": "2026-12-03",
+      "task": "合格体験記（再構成）の無料短編 6 本を note に公開し、サイトの合格パターン記事へ NoteLink を足す",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "集計記事への書き直しで対象とタイトルが変わったため新カードへ RESEED。後継は DN-1389"
     }
   ]
 }
