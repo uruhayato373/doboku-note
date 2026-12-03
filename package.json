@@ -465,6 +465,7 @@
     "note-account-name": "node scripts/note/note-account-name.mjs",
     "note-profile-bio": "node scripts/note/note-profile-bio.mjs",
     "note-append-cta": "node scripts/note/note-append-cta.mjs",
+    "note-link-cover": "node scripts/build/note-link-cover.mjs",
     "note-append-list-links": "node scripts/note/note-append-list-links.mjs",
     "note-update-partial": "node scripts/note/note-update-partial.mjs",
     "build-note-funnel-partial-specs": "node scripts/build/build-note-funnel-partial-specs.mjs",
