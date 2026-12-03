@@ -15,6 +15,7 @@ paths:
 - デザイントークンを使う（`rounded-card-*` / `shadow-card-*`）。`dark:border-*` を必ず書く。インライン `borderColor` 禁止。色は `brand` / `ink-strong` / `ink-body` / `ink-muted` / `positive` / `warn` / `danger`（真実源: `src/styles/globals.css` の `--color-*`）
 - トークン体系は二系統: editorial `--accent/--paper/--ink/--rule`＝ページ/prose、`--color-*`＝SVG 図版＋Tailwind semantic。レイアウト体系（PageShell/PageHeader/MetaCard）・記事 prose・禁止パターンは [design-system.md](../knowledge/design-system/design-system.md)。自己点検は `node scripts/checks/lint-ui.mjs`、合否は `/design-review`（`page-design-builder` は自分で合格と言わない）
 - `next/font` は render-blocking、`next/dynamic` を RSC に使うと LCP 悪化。metadata の title template は自動付与（個別に suffix を含めると重複）。計測ピクセル `<img>` は `suppressHydrationWarning` 必須。Tailwind の `content` に無いファイルのクラスは生成されない
+- **画面の変更は運営者が見ながら進める**: 着手前に dev サーバー（`npm run dev`・3020）を内部ブラウザで対象ページに開き、今の画面を撮る。変更のたびに同じタブで再表示し、できたら変更前と同じ位置の画面を並べて見せる。PR を作ったあとも、運営者が見終わる（マージか「戻してよい」）までは作業ツリーを変更ブランチのまま置く（develop へ戻すとプレビューが旧表示に戻り、見ながら直せない）。やむを得ず戻すときは、今の画面が旧表示であることと切り替えのブランチ名を先に言う
 - **この Next.js は学習データと違う**。書く前に `node_modules/next/dist/docs/` の該当ガイドを読む（CLAUDE.md 末尾ブロック）
 
 ## 検査スクリプトを書くとき（CLAUDE.md §9「検査ゼロを PASS と呼ばない」の実装側）

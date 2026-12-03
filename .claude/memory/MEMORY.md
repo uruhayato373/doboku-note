@@ -11,6 +11,7 @@
 - [自動化の置き場](feedback_cloud_routines_minimized.md) — ルーティン0・CIはIssue通知
 - [マガジン再収録](feedback_magazine_atomic_recollection.md) — 1答案1記事・切り口を消さない
 - [記事構成規約](feedback_content_structure.md) — 図・太字・3000字・価格直書き禁止
+- [画面は見せながら直す](feedback_ui_change_live_preview.md) — 内部ブラウザで前後を並べる・見終わるまで develop に戻らない
 - [デプロイ規律](feedback_deploy_discipline.md) — 性質別ブランチ・PR は Auto-fix を聞かずに有効化・直pushも audit:ci
 - [総監論文の規約](feedback_essay_char_limit.md) — 600字・散文・ペルソナは経験座限定
 - [キーワードサイクル](feedback_exam_keyword_cycle_completeness.md) — 全RelatedKeywords処理
