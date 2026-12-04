@@ -65,6 +65,20 @@
 
 ## 🔴 高 — 重要度が高い
 
+### [DN-1393] 毎日の予約のショート承認の commit が台帳の遷移（draft → rendered）で develop のゲートを落とす
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-05]
+
+要約: 日次予約のショート承認が台帳の遷移検査で develop を赤くする（赤の時間の主因）
+**起点**: 2026-12-05 の DN-0998 の計測（`npm run ci:stats -- --limit 500 --failures`・12/02〜12/04）。develop のゲートの失敗 5 回のうち 4 回が content-registry で、どれも `scripts/youtube/youtube-daily-release.mjs` の「ショート … を方針で承認し、非公開で投稿する」の commit（044c8e83d・37719494d・cbcade2b0・157f5a918）。失敗の中身は `R07 …/youtube.short.point-okiba-2: draft → rendered は遷移に無い`（`config/content-registry.json` の transitions）。直後の「Record verified YouTube publication state」で戻るので、develop が赤になる時間の主な原因になっている（12/02〜04 で赤 188.9 分・目標は 1 日 60 分以下）。
+
+**やること**:
+1. 日次の予約（`pushRegistry`）が、承認の途中の状態を飛ばして 1 回の commit で draft → rendered と書いている経路を突き止める（shorts-factory・registry の承認 CLI のどこで描画済みの行を作るか）。
+2. 遷移を 1 段ずつ記録するか（段ごとに commit）、正しい経路なら transitions に足すかを決めて直す。検査（R07）は緩める前に、運営者が決めた遷移の意図を `video-factory.md` で確かめる。
+3. 専用の worktree の commit で pre-commit が content-registry を当てていない理由を確かめ、当たるようにする。
+
+**完了条件**: 次の毎日の予約の commit で develop のゲートが content-registry で落ちない。回帰テストで、承認の commit の遷移が transitions を通ることを確かめる。
+
+
 ### [DN-1392] Kindle 建設部門二次の分冊の効果を、施工計画・土質及び基礎で確かめて続けるか決める
 タグ: [領域:商品] [時期:2027-01] [種類:意思決定] [起票:2026-12-04] [期日:2027-01-16]
 
