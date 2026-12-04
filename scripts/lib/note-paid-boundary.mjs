@@ -1,0 +1,76 @@
+/**
+ * note-paid-boundary.mjs — note 有料記事の境界見出し（paidBoundary）の解決と、添付 PDF の公開後ゲート
+ *
+ * 境界の優先順位は CLI の --boundary-regex > 原稿 frontmatter の paidBoundary > 既定「試験問題|予想問題」。
+ * note-publish と note-attach-file が同じ規則で引く（2026-12-02、note-attach-file だけ既定のまま
+ * paidBoundary を読まず、測量士の過去問 PDF の再公開が境界検証 NG＝exit 8 で止まった・DN-1357）。
+ */
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { escapeRegExp } from './regexp-escape.mjs';
+
+export const DEFAULT_PAID_BOUNDARY = '試験問題|予想問題';
+
+/** frontmatter の 1 行の値（引用符を外す）。無ければ ''。 */
+export function frontmatterValue(raw, key) {
+  const fm = String(raw).match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+  const m = fm.match(new RegExp('^' + escapeRegExp(key) + ':\\s*(?:"(.*?)"|\'(.*?)\'|(.+?))\\s*$', 'm'));
+  return (m || []).slice(1).find(Boolean) || '';
+}
+
+/** 境界見出しの regex 文字列（H2 innerText の先頭一致に使う）。 */
+export function resolvePaidBoundary({ cli = '', paidBoundary = '' } = {}) {
+  return cli || paidBoundary || DEFAULT_PAID_BOUNDARY;
+}
+
+/**
+ * 添付する PDF の置き場（記事 dir か dir/pdf）から、noteId（公開キー）か noteDraftId が一致する
+ * article*.md を逆引きする。見つからなければ null。
+ */
+export function findArticleForNote(fileAbs, noteKey) {
+  const dir = dirname(fileAbs).replace(/\\/g, '/');
+  const keyRe = new RegExp(`^(?:noteId|noteDraftId):\\s*["']?${escapeRegExp(noteKey)}["']?\\s*$`, 'm');
+  for (const d of [...new Set([dir, dir.replace(/\/pdf$/, '')])]) {
+    if (!existsSync(d)) continue;
+    for (const n of readdirSync(d)) {
+      if (!/^article(-[^/\\]+)?\.md$/.test(n)) continue;
+      const path = join(d, n);
+      const raw = readFileSync(path, 'utf8');
+      if (keyRe.test(raw)) return { path, raw };
+    }
+  }
+  return null;
+}
+
+/**
+ * 有料エリア画面の並び（h1/h2/h3/p/button の tag と text）から、ライン「このラインより先を有料にする」が
+ * 境界見出しの直前にあるかを判定する（pure）。間に本文が 1 つでもあれば NG。
+ * @param {{tag:string,text:string}[]} seq
+ */
+export function boundaryVerdict(seq, boundary) {
+  const bre = new RegExp('^(' + boundary + ')');
+  const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.text || ''));
+  const hIdx = seq.findIndex((el) => el.tag === 'H2' && bre.test((el.text || '').trim()));
+  let between = 0;
+  if (lineIdx >= 0 && hIdx > lineIdx) {
+    for (let i = lineIdx + 1; i < hIdx; i++) {
+      const tx = (seq[i].text || '').trim();
+      if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++;
+    }
+  }
+  return { lineIdx, hIdx, between, boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 };
+}
+
+/**
+ * 公開後の添付ゲート（pure）。記事 dir に PDF がある記事は、作者として数えた公開ページの添付が
+ * 1 件以上で初めて商品になる。0 件・数えられないときは失敗（exit 9）。
+ * @param {{pdfCount:number, liveCount:number|null}} p liveCount=null は数えられなかった
+ */
+export function pdfAttachmentGate({ pdfCount, liveCount }) {
+  if (!pdfCount) return { ok: true, exitCode: 0, reason: 'PDF なし' };
+  if (liveCount === null || liveCount === undefined || Number.isNaN(liveCount)) {
+    return { ok: false, exitCode: 9, reason: '公開ページの添付を数えられない' };
+  }
+  if (liveCount < 1) return { ok: false, exitCode: 9, reason: `記事 dir に PDF が ${pdfCount} 件あるのに公開ページの添付が 0 件` };
+  return { ok: true, exitCode: 0, reason: `公開ページの添付 ${liveCount} 件` };
+}

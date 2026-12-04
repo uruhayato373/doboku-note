@@ -74,6 +74,7 @@ note の埋め込み検出は **`keyboard.type`（実入力）で起動し、syn
 ## 既知の限界・運用
 
 - 1記事ずつ実行（バッチは呼び側でループ）。既定の `/new` で予約に失敗したときはログの editor URL から noteId を取り、`--use-draft <noteId>` で同じ下書きを再利用する。既に作った重複下書きは `note-delete-note.mjs --list-drafts` で同定して削除する。
+- **PDF 付きの記事は公開してから添付する**（`note-publish --commit` → `note-attach-file --commit`）。下書きへ先に添付して `--use-draft` で公開すると、本文の貼り直しで PDF カードが消える（2026-12-02 に約 1 時間 PDF なしで販売・DN-1357）。そのため PDF 添付のある下書きを再利用しようとすると、何も変えずに exit 3 で止まる。公開後の `[14]` は記事 dir に PDF があると公開ページの添付を作者として数え、0 件なら exit 9（添付を終えれば exit 0）。
 - **冪等**: frontmatter に `noteUrl`（https）があれば**スキップ**（バッチ再実行で重複公開しない）。公開成功時に `noteUrl`/`noteId`/`notePublishedAt`/`noteStatus`（published／予約=reserved）を**当該 article.md frontmatter へ自動記録**。
 - スクショ: `.tmp/np-boundary.png`（境界画面）/ `.tmp/np-final.png`（最終）。
 - 公開後 URL は記事 frontmatter `noteUrl`/`noteId` と `note-magazines.ts`（マガジン全記事公開後に `published:true`）へ反映する（[[feedback_no_price_in_mdx_body]]・真実源 `src/lib/note-magazines.ts`）。
