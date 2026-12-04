@@ -114,10 +114,10 @@
 
 **完了条件**: ページが上の順に直って公開され、直してから 4 週間の「このページ → 案内先のクリック → 販売」の数字がこのカードに書かれている。
 
-**進み（2026-12-05）**: 1・2 を実装（PR 待ち）。正答表・自己採点・合否の目安の直後に「## 結果別の次の一手」を置いた。合格圏は 業務経歴票の書き方（`/exam/pe-construction/guide/gyoumu-keireki-hyou`）→ 必須科目I の書き方 → `MagazineCard pe-construction-required-magazine`（utmContent `guide-r08-answers-next-pass`。末尾の同カードは外した）。上下水道部門は `/exam/pe-water-supply/guide/overview` へ。目安の前後・届かなかった人は 無料演習（全 1,830 問）・学習計画 → `MagazineCard pe1-takuitsu-pdf`（utmContent `guide-r08-answers-next-retry`）。「試験までにできる直前対策」は `<details>` に畳み、戻し方を MDX コメントに書いた（次の試験前に details を外して H2 に戻す）。
+**進み（2026-12-05）**: 1・2 を実装（PR 待ち）。正答表・自己採点・合否の目安の直後に「## 結果別の次の一手」を置いた。合格圏は 業務経歴票の書き方（`/exam/pe-construction/guide/gyoumu-keireki-hyou`）→ 必須科目I の書き方 → `MagazineCard pe-construction-required-magazine`（utmContent は従来の `guide-r08-answers` のまま＝過去のクリックと続けて比べる。末尾の同カードは外した）。上下水道部門は `/exam/pe-water-supply/guide/overview` へ。目安の前後・届かなかった人は 無料演習（全 1,830 問）・学習計画 → `MagazineCard pe1-takuitsu-pdf`（utmContent `guide-r08-answers-next-retry`）。「試験までにできる直前対策」は `<details>` に畳み、戻し方を MDX コメントに書いた（次の試験前に details を外して H2 に戻す）。
 - 技術士一次の「通年プラン」は `config/products.json` に無い（通年プランは土木の会員だけ）。一次の教材は過去問PDF 合本を案内した。直前パック（`pe1-chokuzen-pack`）は試験日 11/22 前提の文面なので使っていない。
 - 3（Brevo の登録件数）: このリポジトリに Brevo の API キー・取得スクリプトが無く、取れなかった。件数は運営者が Brevo の管理画面でリスト「技術士一次 R8 速報」（list #3・運営者のテスト登録 1 件は除く）を読む（EXP-063 の 11/30 の読み取りと同じ）。登録後のメールの流れは件数を見てから決める。
-- 4（計測）は未着手。マージ・本番反映の日から 4 週間、上の 2 つの utmContent でクリックを分けて読む。
+- 4（計測）は未着手。マージ・本番反映の日から 4 週間、`guide-r08-answers`（合格圏）と `guide-r08-answers-next-retry`（来年の一次）でクリックを分けて読む。
 
 **メモ（ローカル AI の試し）**: 同じ検索語 20 件を Mac のローカル AI（Ollama・qwen3:4b）で「資格・悩み → 教材」に結び付けたところ、資格と悩みのタグはおおむね合ったが、教材の選択は「試験は実施済み」の前提を無視して直前パックや無関係の総監 R8 予想を選ぶ誤りが約 3 割あった。結び付けはスクリプトの対応表で決め、ローカル AI はタグ付けだけに使う。
 
