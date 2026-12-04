@@ -216,7 +216,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-joukyou-2",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -242,7 +242,8 @@
       },
       "times": {
         "rendered": "2026-12-02T21:57:48.686Z",
-        "uploaded": "2026-12-03T22:17:10.460Z"
+        "uploaded": "2026-12-03T22:17:10.460Z",
+        "scheduled": "2026-12-04T21:57:03.222Z"
       },
       "delivery": {
         "inputSha256": "63f1b0c1c1bd8cd42847a008824214340aa6b137be01480c0378c33c291b16ed",
@@ -259,7 +260,10 @@
           "https://i9.ytimg.com/vi/vEMIHwo6NCc/maxresdefault.jpg?sqp=COTTx9gG&rs=AOn4CLCUT63lnK0f-xNbLujGKlGkqlaTpw",
           "https://i9.ytimg.com/vi/vEMIHwo6NCc/sardefault.jpg?sqp=COTTx9gG&rs=AOn4CLBu7urZyZFWZP76r1B6xAd1Z3frjA"
         ],
-        "thumbnailAcceptedAt": "2026-12-03T22:17:13.787Z"
+        "thumbnailAcceptedAt": "2026-12-03T22:17:13.787Z",
+        "scheduleRequestedAt": "2026-12-04T21:56:59.721Z",
+        "scheduleAt": "2026-12-05T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-04T21:57:03.222Z"
       },
       "platform": {
         "id": "vEMIHwo6NCc",
