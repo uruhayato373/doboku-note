@@ -7109,38 +7109,6 @@
       "memo": []
     },
     {
-      "id": "kindle-s-01",
-      "channel": "kindle",
-      "qualification": "assistant-surveyor",
-      "stage": "written",
-      "series": "other",
-      "tier": "book",
-      "persona": null,
-      "order": 195,
-      "catalog": {
-        "id": "s-01",
-        "title": "測量士補 過去問完全解説【令和4〜8年度】",
-        "subtitle": "令和4〜8年度 全140問",
-        "series": "S 測量士・測量士補 年度別",
-        "seriesVolume": 1,
-        "priceJpy": 980,
-        "royalty": 0.7,
-        "status": "ready",
-        "builder": "scripts/build/build-pe1-kindle.mjs",
-        "buildSpec": "content/kindle/books/s-01/spec.json",
-        "epub": "kindle-dist/s-01.epub",
-        "cover": "kindle-dist/s-01.jpg",
-        "version": "1.0",
-        "plans": []
-      },
-      "members": [],
-      "includes": [],
-      "memo": [
-        "2026-12-02 試験 5/16 の前に出し切るため KDP の公開の順の先頭（kindle-schedule.mjs の surveyor 系列）",
-        "2026-12-04 公開の予定を外して保留（R06〜R08・R04〜R05 の 2 巻に分けたため。一度も公開していない）"
-      ]
-    },
-    {
       "id": "kindle-s-01-r0405",
       "channel": "kindle",
       "qualification": "assistant-surveyor",
@@ -7212,38 +7180,6 @@
       "includes": [],
       "memo": [
         "2026-12-04 運営者決定で R06〜R08 と R04〜R05 の 2 巻に分けた（strategy.md §1 の「年度で並ぶ本は分冊」）"
-      ]
-    },
-    {
-      "id": "kindle-s-02",
-      "channel": "kindle",
-      "qualification": "surveyor",
-      "stage": "written",
-      "series": "other",
-      "tier": "book",
-      "persona": null,
-      "order": 196,
-      "catalog": {
-        "id": "s-02",
-        "title": "測量士 午前 過去問完全解説【令和4〜8年度】",
-        "subtitle": "令和4〜8年度 全140問",
-        "series": "S 測量士・測量士補 年度別",
-        "seriesVolume": 2,
-        "priceJpy": 980,
-        "royalty": 0.7,
-        "status": "ready",
-        "builder": "scripts/build/build-pe1-kindle.mjs",
-        "buildSpec": "content/kindle/books/s-02/spec.json",
-        "epub": "kindle-dist/s-02.epub",
-        "cover": "kindle-dist/s-02.jpg",
-        "version": "1.0",
-        "plans": []
-      },
-      "members": [],
-      "includes": [],
-      "memo": [
-        "2026-12-02 試験 5/16 の前に出し切るため KDP の公開の順の先頭",
-        "2026-12-04 公開の予定を外して保留（R06〜R08・R04〜R05 の 2 巻に分けたため。一度も公開していない）"
       ]
     },
     {
