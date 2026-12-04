@@ -139,6 +139,12 @@ function safeAuthRoot() {
   }
 }
 
+/** doboku-note の Playwright プロファイル置き場（auth root の profiles）。解決できなければ null。
+ * platform を注入できるように（テストで darwin を Windows 上で再現）ネイティブ join を使わない。 */
+export function profilesRootFor(authRoot = safeAuthRoot(), platform = process.platform) {
+  return authRoot ? (platform === 'win32' ? win32 : posix).join(authRoot, 'profiles') : null;
+}
+
 /**
  * 起動前ガード（副作用: プロセス一覧の取得のみ）。通らなければ LaunchGuardError を投げる。
  * @param {{ env?: object, platform?: NodeJS.Platform, freeMemBytes?: number|null, totalMemBytes?: number, processRows?: object[]|null, authRoot?: string|null }} [options]
@@ -155,8 +161,7 @@ export function guardBrowserLaunch(options = {}) {
 
   const authRoot = options.authRoot !== undefined ? options.authRoot : safeAuthRoot();
   const rows = options.processRows !== undefined ? options.processRows : listProcesses({ platform });
-  // platform を注入できるように（テストで darwin を Windows 上で再現）ネイティブ join を使わない。
-  const profilesRoot = authRoot ? (platform === 'win32' ? win32 : posix).join(authRoot, 'profiles') : null;
+  const profilesRoot = profilesRootFor(authRoot, platform);
   const otherBrowsers = profilesRoot ? browsersUsingProfilesUnder(rows, profilesRoot, { platform }) : null;
 
   const verdict = evaluateLaunchGuard({

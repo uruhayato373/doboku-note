@@ -15,18 +15,20 @@ export function parseNoteSyncRun(text) {
 }
 
 /**
- * 空きメモリの関所（scripts/lib/playwright-launch.mjs の LaunchGuardError・code LOW_MEMORY）がブラウザの起動を見送った印。
- * 子プロセスは記事の行を 1 行も出さずに終わるので、印が無いと全記事が「結果なし」の失敗に見えた（DN-0954）。
+ * 起動の関所（scripts/lib/playwright-launch.mjs の LaunchGuardError）がブラウザの起動を見送った印。
+ * 子プロセスは記事の行を 1 行も出さずに終わるので、印が無いと全記事が「結果なし」の失敗に見えた
+ * （空きメモリ LOW_MEMORY は DN-0954。2026-11-28 は別の Chrome が稼働中の BROWSER_ALREADY_RUNNING で同じことが起きた・DN-1316）。
  */
-export function lowMemoryReason(text) {
-  if (!/LaunchGuardError|LOW_MEMORY/.test(text)) return null;
+export function launchBlockedReason(text) {
   const m = text.match(/空きメモリ (\d+)MB < 閾値 (\d+)MB/);
-  return `low-memory: 空きメモリ不足でブラウザを起動しなかった${m ? `（${m[1]}MB < 閾値 ${m[2]}MB）` : ''}`;
+  if (m || /LOW_MEMORY/.test(text)) return `low-memory: 空きメモリ不足でブラウザを起動しなかった${m ? `（${m[1]}MB < 閾値 ${m[2]}MB）` : ''}`;
+  if (/BROWSER_ALREADY_RUNNING|プロファイルを使う Chrome が既に稼働中/.test(text)) return 'browser-busy: doboku-note のプロファイルを使う Chrome が稼働中でブラウザを起動しなかった（ログイン切れではない）';
+  return null;
 }
 
 export function classifyNoteSyncRun(items, text) {
   const results = parseNoteSyncRun(text);
-  const lowMemory = lowMemoryReason(text);
+  const launchBlocked = launchBlockedReason(text);
   const updated = [], failed = [], deferred = [];
   const limitIndex = items.findIndex((item) => results[item.noteId] === 'attachment-daily-limit');
   for (const [index, item] of items.entries()) {
@@ -35,8 +37,8 @@ export function classifyNoteSyncRun(items, text) {
     if (result === 'ok') updated.push(entry);
     else if (limitIndex >= 0 && index >= limitIndex && (!result || result === 'attachment-daily-limit')) {
       deferred.push({ ...entry, reason: 'attachment-daily-limit' });
-    } else if (lowMemory && !result) deferred.push({ ...entry, reason: lowMemory }); // 起動していないので失敗に数えず次回へ
+    } else if (launchBlocked && !result) deferred.push({ ...entry, reason: launchBlocked }); // 起動していないので失敗に数えず次回へ
     else failed.push({ ...entry, reason: result || '結果なし（連続失敗で中断された可能性）' });
   }
-  return { updated, failed, deferred, attempted: Object.keys(results).length, dailyLimit: limitIndex >= 0, lowMemory: Boolean(lowMemory) };
+  return { updated, failed, deferred, attempted: Object.keys(results).length, dailyLimit: limitIndex >= 0, launchBlocked };
 }
