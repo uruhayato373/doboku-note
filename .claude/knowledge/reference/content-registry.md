@@ -93,7 +93,7 @@ config/content-registry.json          チャネル×形式・アカウント・I
 - 予約解除後の `uploaded_private`・予約日時なしでは、旧承認を履歴として保持する。予定が変わったため旧ハッシュの不一致は R07 の INFO にし、非公開化の記録保存を妨げない。再予約時は不一致を FAIL とし、公開・stage の最終承認ゲートも引き続き止める。
 - 初回通常動画のハッシュつき承認は `registry -- publish-youtube` が今の画面・文面・素材と照らし、違えば停止する。転送用の `stage-youtube-renders-r2.mjs` も `finalApprovalGate` を通す。
 - 公開済み・非公開アップロード済み動画の概要欄を改める `legacy-funnel` 同期は、新しい文面のハッシュ付き最終承認を運営者本人が記録してから実行する。古い `grandfathered` 承認は使えない。`youtube-sync-funnel.mjs` が旧/新の本文SHA、公開範囲、動画ID、承認を照合し、API更新後に読み戻す。AIは `approval.by=user` を代行記録しない。
-- 検査 R07 は比較元（`--base`・CI は PR の base か直前のコミット＝`REGISTRY_BASE`）から状態が変わった行の遷移を見る。`stopped(unverified-legacy)→published` は証拠つきだけ。
+- 検査 R07 は比較元（`--base`・CI は PR の base か直前のコミット＝`REGISTRY_BASE`）から状態が変わった行の遷移を見る。`stopped(unverified-legacy)→published` は証拠つきだけ。比較元から何段か進めた変更（毎日の予約が qa_passed → approved → rendered を 1 回の push に入れるなど）は、transitions をたどって行き着けるなら経路を INFO に出して通し、行き着けない遷移（終端の stopped から戻すなど）だけ FAIL にする（`transitionPath`・DN-1393・2026-12-05）。途中の承認と最後の状態の証拠は、状態の必須欄の検査が見る。pre-commit は比較元を持たないので、遷移は CI でだけ見る。
 
 ## 素材の置き場
 
