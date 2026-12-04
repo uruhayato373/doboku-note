@@ -1,0 +1,116 @@
+{
+  "slug": "pe-first-stage-r08-aptitude",
+  "year": "R08",
+  "sub": "aptitude",
+  "audited_at": "2026-12-05T06:30:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 15,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 15,
+    "option_checked_count": 75,
+    "source_pages_checked": 14,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 15,
+    "expected_count": 15,
+    "details_count": 15,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典14ページを1問ずつ照合し、15問・75肢の問題文・表・選択肢に不一致がないこと、公式正答15問と一致し各問の✅が正答肢にのみ付いていることを機械で確認した。原典に図はなく追加なし。frontmatter の sources のうち、解説が依拠していない environment-basic-act・circular-society-basic-act（Ⅱ-12 は法律でなく環境政策の用語定義）を外し、Ⅱ-7（ウ）に公益通報者保護法第3条第3号ホ、Ⅱ-9 に著作権法第17条第2項、Ⅱ-15 にパワハラ指針の根拠を補った。"
+  },
+  "fact_check": {
+    "checked_at": "2026-12-05T06:30:00+09:00",
+    "task": "DN-0500",
+    "verdicts": {
+      "confirmed": "一次情報で確定・解説はそのまま",
+      "confirmed-fixed": "一次情報で確定し解説を補強・修正",
+      "unconfirmable": "一次情報で確定できず、根拠のない理由・数値を外して公式正答の範囲に弱めた"
+    },
+    "items": [
+      {
+        "q": "Ⅱ-1イ",
+        "verdict": "confirmed",
+        "sources": [
+          "https://laws.e-gov.go.jp/api/1/lawdata/358AC0000000025"
+        ],
+        "note": "技術士法第47条第1項は「技術士を補助する場合」。原典の「代行する場合」は条文と異なり × で正しい"
+      },
+      {
+        "q": "Ⅱ-1ア・ウ・エ",
+        "verdict": "confirmed",
+        "sources": [
+          "https://laws.e-gov.go.jp/api/1/lawdata/358AC0000000025"
+        ],
+        "note": "第45条（秘密保持）・第45条の2（公益確保）・第47条の2（水準を向上させ）の文言と一致"
+      },
+      {
+        "q": "Ⅱ-5",
+        "verdict": "confirmed",
+        "sources": [
+          "https://laws.e-gov.go.jp/api/1/lawdata/507AC0000000053"
+        ],
+        "note": "第3条第2項〜第5項。経済社会・安全保障・国際競争力・著作権の侵害・透明性の確保・国際的協調と一致"
+      },
+      {
+        "q": "Ⅱ-7ウ",
+        "verdict": "confirmed-fixed",
+        "sources": [
+          "https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000122"
+        ],
+        "note": "第3条第3号ホ（書面通報から20日を経過しても調査通知がない場合）を明記して根拠を具体化"
+      },
+      {
+        "q": "Ⅱ-7イ",
+        "verdict": "confirmed",
+        "sources": [
+          "https://laws.e-gov.go.jp/api/1/lawdata/416AC0000000122"
+        ],
+        "note": "第3条第1号（役務提供先等への通報）"
+      },
+      {
+        "q": "Ⅱ-3",
+        "verdict": "confirmed",
+        "sources": [],
+        "note": "特許法・実用新案法・種苗法の保護対象の定義は公知の制度どおり。公式正答と一致"
+      },
+      {
+        "q": "Ⅱ-9",
+        "verdict": "confirmed-fixed",
+        "sources": [
+          "https://laws.e-gov.go.jp/api/1/lawdata/345AC0000000048"
+        ],
+        "note": "著作権法第17条第2項（方式主義を採らない）を明記"
+      },
+      {
+        "q": "Ⅱ-14エ",
+        "verdict": "confirmed",
+        "sources": [
+          "https://www.meti.go.jp/policy/anpo/daigaku/guidance5.pdf"
+        ],
+        "note": "貿易外省令第9条第2項の許可例外（出願に必要な最小限の技術提供）。号数は版で異なるため解説に番号は書かない"
+      },
+      {
+        "q": "Ⅱ-14ウ",
+        "verdict": "confirmed",
+        "sources": [
+          "https://www.meti.go.jp/policy/anpo/daigaku/seminer/r6/meti.pdf"
+        ],
+        "note": "国内でも非居住者への提供は規制対象（みなし輸出）"
+      },
+      {
+        "q": "Ⅱ-15",
+        "verdict": "confirmed-fixed",
+        "sources": [
+          "https://www.mhlw.go.jp/content/11900000/001701369.pdf"
+        ],
+        "note": "パワハラ指針（令和2年告示第5号）の例示と一致。根拠の指針を解説に明記"
+      }
+    ]
+  }
+}
