@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 公開済み note 記事の本文末尾（有料エリア内）へ PDF 等を添付して再保存する。--note <noteKey> --file <path>。既定は probe（挿入メニューのダンプのみ・保存しない）、--draft-only で下書き保存、--commit で実保存。
-// 罠: 有料境界が「試験問題|予想問題」直前に保たれているか再保存前に検証し、崩れたら中断。既添付なら再公開のみ（複数添付は --force）。account が dobokunote でなければ中断。詳細は下のブロックコメント。
+// 罠: 有料境界（--boundary-regex > 原稿 frontmatter の paidBoundary > 既定「試験問題|予想問題」）直前に保たれているか再保存前に検証し、崩れたら中断。原稿は PDF の置き場から noteId/noteDraftId で逆引きする。既添付なら再公開のみ（複数添付は --force）。account が dobokunote でなければ中断。詳細は下のブロックコメント。
 /**
  * note-attach-file.mjs
  * ---------------------------------------------------------------------------
@@ -21,17 +21,18 @@
  *   node scripts/note/note-attach-file.mjs --note <noteKey> --file <pdf path> --commit   # 実保存
  *
  * 安全弁（収益アカウント）: account=dobokunote assert / 既定 probe /
- *   有料境界が「試験問題|予想問題」直前に保たれていることを再保存前に検証（崩れたら中断）。
+ *   有料境界（--boundary-regex > 原稿の paidBoundary > 既定「試験問題|予想問題」）直前に保たれていることを
+ *   再保存前に検証（崩れたら中断）。原稿は PDF の置き場（記事 dir か dir/pdf）から noteId/noteDraftId で逆引きする。
  * ---------------------------------------------------------------------------
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { recordPublishedAssetHash } from '../lib/note-republish-hash.mjs';
-import { join, dirname } from 'node:path';
+import { join } from 'node:path';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
-import { listAttachedFiles, countEmbeds, saveAttachmentDraft } from '../lib/note-attach.mjs';
-import { escapeRegExp } from '../lib/regexp-escape.mjs';
+import { listAttachedFiles, countEmbeds, saveAttachmentDraft, countLiveAttachments } from '../lib/note-attach.mjs';
+import { boundaryVerdict, findArticleForNote, frontmatterValue, resolvePaidBoundary } from '../lib/note-paid-boundary.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
 
@@ -48,9 +49,6 @@ const NOTE = getArg('--note');
 const FILE = getArg('--file');
 if (!NOTE || !FILE) { console.error('--note <key> --file <pdf> required'); process.exit(1); }
 if (COMMIT && DRAFT_ONLY) { console.error('--commit と --draft-only は同時指定できません'); process.exit(1); }
-// 有料境界の見出し regex（H2 innerText 先頭一致）。既定=総監/建設の「試験問題/予想問題」。
-// 他コンテンツ型（例: 直前暗記ノート）は --boundary-regex で上書き（note-publish の paidBoundary と対応）。
-const BOUNDARY = getArg('--boundary-regex') || '試験問題|予想問題';
 const fileAbs = FILE.startsWith('/') || /^[A-Za-z]:/.test(FILE) ? FILE : join(ROOT, FILE);
 // 配布 PDF は Git 追跡外（2026-09-05 から Google Drive vault・人 tier。それ以前は private R2）。
 // 新規 clone や別 PC では実体が無いので、台帳（R2 → Drive の順）に載っていれば取りに行ってから添付する。
@@ -63,6 +61,11 @@ if (!existsSync(fileAbs)) {
     process.exit(1);
   }
 }
+// 有料境界の見出し regex（H2 innerText 先頭一致）。note-publish と同じ規則:
+// --boundary-regex > 原稿 frontmatter の paidBoundary > 既定「試験問題|予想問題」（DN-1357）。
+const article = findArticleForNote(fileAbs, NOTE);
+const BOUNDARY = resolvePaidBoundary({ cli: getArg('--boundary-regex') || '', paidBoundary: article ? frontmatterValue(article.raw, 'paidBoundary') : '' });
+console.log(`[prep] 原稿=${article ? article.path : '逆引きできず'} 境界=${BOUNDARY}`);
 console.log(`[prep] note=${NOTE} file=${fileAbs} mode=${COMMIT ? 'COMMIT' : DRAFT_ONLY ? 'DRAFT_ONLY' : 'PROBE'}`);
 
 const ctx = await launchNoteContext();
@@ -217,14 +220,9 @@ try {
     await sleep(2500);
   }
   // 検証（クリック後 or 既存どちらも最終確認）: 線が試験問題の直前にあるか
-  const v = await page.evaluate((bStr) => {
-    const bre = new RegExp('^(' + bStr + ')');
-    const seq = Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'));
-    const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.innerText || ''));
-    const hIdx = seq.findIndex((el) => el.tagName === 'H2' && bre.test((el.innerText || '').trim()));
-    let between = 0; if (lineIdx >= 0 && hIdx > lineIdx) for (let i = lineIdx + 1; i < hIdx; i++) { const tx = (seq[i].innerText || '').trim(); if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++; }
-    return { lineIdx, hIdx, between, boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 };
-  }, BOUNDARY);
+  const seq = await page.evaluate(() => Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'))
+    .map((el) => ({ tag: el.tagName, text: el.innerText || '' })));
+  const v = boundaryVerdict(seq, BOUNDARY);
   console.log('[5b] boundary verify:', JSON.stringify(v));
   boundaryOk = v.boundaryBeforeExam;
   await page.screenshot({ path: join(ROOT, '.tmp/attach-boundary.png') }).catch(() => {});
@@ -251,14 +249,9 @@ try {
   //    「更新するを押せた」＝添付できた ではない。有料エリアの添付カードは未ログインでは
   //    見えないので、ログイン済みの本コンテキストで数えるのが唯一の実測手段。
   if (COMMIT) {
-    await page.goto(`${NOTE_BASE}/n/${NOTE}`, { waitUntil: 'domcontentloaded' });
-    await sleep(3000);
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-    await sleep(2000);
-    const liveFiles = await page.evaluate(() => [...document.querySelectorAll('a')]
-      .filter((a) => /api\/v2\/attachments\/download/.test(a.getAttribute('href') || '')).length);
-    console.log(`[7] ライブ添付リンク数: ${liveFiles}`);
-    if (liveFiles < 1) {
+    const liveFiles = await countLiveAttachments(page, `${NOTE_BASE}/n/${NOTE}`);
+    console.log(`[7] ライブ添付リンク数: ${liveFiles ?? '数えられず'}`);
+    if (!(liveFiles >= 1)) {
       console.error('[7] ★偽成功: 再公開できたのにライブに添付カードが無い → 添付は失敗している★');
       exitCode = 9;
     }
@@ -282,18 +275,7 @@ if (COMMIT && exitCode === 0 && !wasFreeArticle) {
 // PDF の置き場（記事 dir）から noteId 一致の article*.md を逆引きしてキーにする。
 if (COMMIT && exitCode === 0) {
   try {
-    const dir = dirname(fileAbs).replace(/\\/g, '/');
-    const cands = [dir, dir.replace(/\/pdf$/, '')];
-    let hit = null;
-    for (const d of cands) {
-      if (!existsSync(d)) continue;
-      for (const n of readdirSync(d)) {
-        if (!/^article(-[^/\\]+)?\.md$/.test(n)) continue;
-        const raw = readFileSync(`${d}/${n}`, 'utf8');
-        if (new RegExp(`noteId:\\s*["']?${escapeRegExp(NOTE)}["']?`).test(raw)) { hit = `${d}/${n}`; break; }
-      }
-      if (hit) break;
-    }
+    const hit = article?.path.replace(/\\/g, '/');
     if (hit) {
       const rel = hit.replace(/^.*?(content\/note\/)/, '$1');
       if (recordPublishedAssetHash(rel)) console.log(`[hash] アセットハッシュ更新: ${rel}`);
