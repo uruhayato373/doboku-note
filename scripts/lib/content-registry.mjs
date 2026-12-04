@@ -117,6 +117,34 @@ export function canTransition(cfg, from, to, channel = null) {
   return Boolean(channel && (cfg.status.transitionsByChannel?.[channel]?.[from] ?? []).includes(to));
 }
 
+/**
+ * from から to へ、遷移表の 1 段ずつの遷移をたどって行き着ける経路（両端を含む）。行き着けなければ null。
+ * 比較元から何段か進めた変更（毎日の予約が qa_passed → approved → rendered を 1 回の commit・push で書くなど）を、
+ * 正しい経路を通ったものとして読むために使う。途中の状態で要る欄（承認・証拠）は、最後の状態の必須欄の検査が見る（DN-1393）。
+ * @param {any} cfg @param {string} from @param {string} to @param {string | null} [channel]
+ * @returns {string[] | null}
+ */
+export function transitionPath(cfg, from, to, channel = null) {
+  if (from === to) return [from];
+  const next = (s) => [...(cfg.status.transitions[s] ?? []), ...(channel ? cfg.status.transitionsByChannel?.[channel]?.[s] ?? [] : [])];
+  const prev = new Map([[from, null]]);
+  const queue = [from];
+  while (queue.length) {
+    const s = queue.shift();
+    for (const n of next(s)) {
+      if (prev.has(n)) continue;
+      prev.set(n, s);
+      if (n === to) {
+        const path = [n];
+        for (let c = s; c !== null; c = prev.get(c)) path.unshift(c);
+        return path;
+      }
+      queue.push(n);
+    }
+  }
+  return null;
+}
+
 /** 公開の状態 → content-lifecycle の段階（全チャネル共通の 1 本の写像） */
 export function publicationStage(status) {
   return videoStatusToStage(status, true);
