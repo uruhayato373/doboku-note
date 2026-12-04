@@ -1,0 +1,75 @@
+{
+  "slug": "pe-first-stage-r08-construction",
+  "year": "R08",
+  "sub": "construction",
+  "audited_at": "2026-12-05T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": [
+      "Ⅲ-5・6・17 の誤答肢の解説で、何を取り違えた値かを具体化（Ⅲ-5②は支間中央のたわみ、Ⅲ-5④は中央集中荷重の係数 1/48、Ⅲ-6④⑤は半径の式への直径の代入、Ⅲ-17①②は流速を2乗しない値）",
+      "Ⅲ-7・13・29 の解説から一次資料で確認できない根拠を外し、公式正答の範囲に弱めた"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないこと、公式正答35問と一致すること、各問の ❌ が正答肢（不適切・誤りの肢）に付いていることを確認した。図はⅢ-5・6・17の3点で、図以外の本文の写り込み・切れ・答えの情報がないこと、原典に図のある問題が他にないことを確認した。"
+  },
+  "fact_check": {
+    "checked_at": "2026-12-05T12:30:00+09:00",
+    "task": "DN-0500",
+    "verdicts": {
+      "confirmed": "一次情報で確定・解説はそのまま",
+      "confirmed-fixed": "一次情報で確定し解説を修正",
+      "unconfirmable": "一次情報で確定できず、根拠のない理由・数値を外して公式正答の範囲に弱めた"
+    },
+    "items": [
+      {
+        "q": "Ⅲ-22②",
+        "verdict": "confirmed",
+        "sources": [
+          "https://www.qsr.mlit.go.jp/miyazaki/kasen/oyodo/seibi/seibi.html",
+          "https://www.pref.mie.lg.jp/KASEN/HP/84410046843.htm"
+        ],
+        "note": "河川整備計画の対象期間は当面おおむね20〜30年（個別計画では30年とするものもある）。計画高水流量などの基本となるべき事項は河川整備基本方針"
+      },
+      {
+        "q": "Ⅲ-7⑤",
+        "verdict": "unconfirmable",
+        "sources": [
+          "https://www.mlit.go.jp/road/sign/kijyun/pdf/hashikouka.pdf"
+        ],
+        "note": "道路橋示方書の有効長の条文を一次資料で確認できず。まわし溶接の理由づけ（応力集中の緩和・のど厚）を外し、公式正答の範囲に弱めた"
+      },
+      {
+        "q": "Ⅲ-29②",
+        "verdict": "confirmed-fixed",
+        "sources": [
+          "https://www.mlit.go.jp/road/sign/pavement3.html",
+          "https://www.mlit.go.jp/notice/noticedata/sgml/070/79000106/79000106.html"
+        ],
+        "note": "車道及び側帯の必須の性能指標は疲労破壊輪数・塑性変形輪数・平たん性で確定、浸透水量は雨水を浸透させる構造で追加。路肩全体・バス停の扱いは確認できず、その断定を外した"
+      },
+      {
+        "q": "Ⅲ-13①②",
+        "verdict": "unconfirmable",
+        "sources": [
+          "https://ura.sec.tsukuba.ac.jp/?p=6578"
+        ],
+        "note": "公式正答は②で、解説は正答と矛盾しない。①の「2000年を過ぎるまで国の政策としてまったく考慮されていなかった」は単独の大学ページ1件しか根拠がなく確定できないため、解説で裏取り未了と明記し、公式正答に従い適切な記述として扱った。②の解説の文意が崩れていた箇所を直した"
+      }
+    ]
+  }
+}

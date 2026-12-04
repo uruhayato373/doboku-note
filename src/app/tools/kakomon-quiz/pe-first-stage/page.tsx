@@ -61,6 +61,7 @@ const QUIZ_CONFIG: KakomonQuizConfig = {
     { subject: "water-supply", label: "上下水道部門" },
   ],
   placeholderYears: [
+    { year: "r08", yearLabel: "令和8年度", parts: ["basic", "aptitude", "construction"], count: 80 },
     { year: "r07", yearLabel: "令和7年度", parts: ["basic", "aptitude", "construction"], count: 80 },
     { year: "r06", yearLabel: "令和6年度", parts: ["basic", "aptitude", "construction"], count: 80 },
     { year: "r05", yearLabel: "令和5年度", parts: ["basic", "aptitude", "construction"], count: 80 },
@@ -79,10 +80,10 @@ const QUIZ_CONFIG: KakomonQuizConfig = {
     { year: "h23", yearLabel: "平成23年度", parts: ["basic", "aptitude", "construction"], count: 75 },
   ],
   placeholderSubjects: [
-    { subject: "basic", subjectLabel: "基礎科目", count: 470 },
-    { subject: "aptitude", subjectLabel: "適性科目", count: 240 },
-    { subject: "construction", subjectLabel: "専門科目（建設部門）", count: 560 },
-    { subject: "water-supply", subjectLabel: "専門科目（上下水道部門）", count: 560 },
+    { subject: "basic", subjectLabel: "基礎科目", count: 500 },
+    { subject: "aptitude", subjectLabel: "適性科目", count: 255 },
+    { subject: "construction", subjectLabel: "専門科目（建設部門）", count: 595 },
+    { subject: "water-supply", subjectLabel: "専門科目（上下水道部門）", count: 595 },
   ],
   noteCta: {
     id: "pe1-takuitsu-pdf",
@@ -91,8 +92,8 @@ const QUIZ_CONFIG: KakomonQuizConfig = {
     description: "3科目7年分を一冊に集約。間違いへ直接メモして紙で反復したい方向け",
   },
   detailCta: {
-    href: "/exam/pe-first-stage/primary/r07-basic",
-    title: "令和7年度 基礎科目の詳しい解説",
+    href: "/exam/pe-first-stage/primary/r08-basic",
+    title: "令和8年度 基礎科目の詳しい解説",
     description: "計算過程・図・試験で押さえる要点まで元記事で確認",
   },
 };
