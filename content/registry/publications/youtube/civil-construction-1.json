@@ -287,7 +287,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-katsudou-1",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-katsudou-1",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -312,13 +312,38 @@
         "contentSha256": "2d10b9a1d5d06de257c9232ecdb47fe35edd64cb4bda48a0afac37b1224cee19"
       },
       "times": {
-        "rendered": "2026-12-03T22:51:17.448Z"
+        "rendered": "2026-12-03T22:51:17.448Z",
+        "uploaded": "2026-12-04T22:02:05.183Z"
       },
       "delivery": {
         "inputSha256": "89a43e8bfe127fa66b0ac65ada13cd96a60f9458a6123050389d50820fbc3bd7",
         "marker": "dn-single-2224fa94b690926f9e4bc3da90a16c2c0fc4646e",
         "uploadRequestedAt": "2026-12-03T22:53:13.716Z",
-        "videoId": "8HS2xfnMb1I"
+        "videoId": "8HS2xfnMb1I",
+        "processedAt": "2026-12-04T22:02:04.390Z",
+        "thumbnailRequestedAt": "2026-12-04T22:02:05.219Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/8HS2xfnMb1I/default.jpg?sqp=CODvzNgG&rs=AOn4CLCJ3Hq8QLPdiX90jfLYWfBwasNl-A",
+          "https://i9.ytimg.com/vi/8HS2xfnMb1I/mqdefault.jpg?sqp=CODvzNgG&rs=AOn4CLCXVVi5YPAvDHKFuTFSFFA8Q6IZaA",
+          "https://i9.ytimg.com/vi/8HS2xfnMb1I/hqdefault.jpg?sqp=CODvzNgG&rs=AOn4CLCholgXfLLK5gAbrA8Mxarn9qkbew",
+          "https://i9.ytimg.com/vi/8HS2xfnMb1I/sddefault.jpg?sqp=CODvzNgG&rs=AOn4CLCrQrkUNZ5iAxUp-k2jW-ZwBDL56A",
+          "https://i9.ytimg.com/vi/8HS2xfnMb1I/maxresdefault.jpg?sqp=CODvzNgG&rs=AOn4CLBZudGMCdoM_CltD3s5HrKLudVCYg",
+          "https://i9.ytimg.com/vi/8HS2xfnMb1I/sardefault.jpg?sqp=CODvzNgG&rs=AOn4CLDuR7vhhoWxetZUIVFpFyRLdHwVjg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-04T22:02:09.147Z"
+      },
+      "platform": {
+        "id": "8HS2xfnMb1I",
+        "url": "https://www.youtube.com/watch?v=8HS2xfnMb1I",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-katsudou-1"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-04T22:02:09.147Z"
       }
     },
     {
