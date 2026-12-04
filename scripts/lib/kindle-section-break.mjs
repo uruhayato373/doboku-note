@@ -8,6 +8,9 @@
  */
 export const SECTION_BREAK_CSS = `
 h1.sec-break, h2.sec-break, p.sec-break, .front h1.sec-break, .front h2.sec-break { break-before: page; page-break-before: always; }
+/* 改ページで始まる見出しは上の余白を持たない。強制改ページの直後の上の余白はページの頭でも残り、
+   解答（.ans。余白 0）のページと問題のページで頭の位置がずれる（2026-12-04 運営者の指摘） */
+h1.sec-break, h2.sec-break, .front h1.sec-break, .front h2.sec-break, h2.ans-break { margin-top: 0; }
 /* 1〜2 行だけ次のページへはみ出すのを減らす（2026-11-29 運営者の指摘）。選択肢の一覧・要点の枠は途中で分けず、
    見出しの直後では分けない。端末と文字の大きさで改ページ位置は変わるので、完全には防げない */
 ol.opts, .exampoint { break-inside: avoid; page-break-inside: avoid; }

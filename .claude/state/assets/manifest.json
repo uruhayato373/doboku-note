@@ -93114,7 +93114,7 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-01T23:17:16.324Z",
+      "verifiedAt": "2026-12-04T07:37:08.456Z",
       "width": 1600,
       "height": 2560
     },
@@ -93126,7 +93126,7 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-01T23:17:16.413Z",
+      "verifiedAt": "2026-12-04T07:37:08.751Z",
       "width": 1600,
       "height": 2560
     },
@@ -93138,19 +93138,19 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-01T23:17:16.432Z",
+      "verifiedAt": "2026-12-04T07:37:07.377Z",
       "width": 1600,
       "height": 2560
     },
     "scripts/kindle-dist/s-03.epub": {
       "bucket": "private",
       "r2Key": "kindle/dist/s-03.epub",
-      "sha256": "5d8cf22049ef241e9cb76328aa971447e9d84df5bb81fe2cdfc7e5d1e1213eb3",
-      "bytes": 87883,
+      "sha256": "30ef398a8a3020522b3c400542d1108e4542608eb1633d1108f32122cefd4e1a",
+      "bytes": 89378,
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-01T23:17:28.260Z"
+      "verifiedAt": "2026-12-04T07:37:08.154Z"
     },
     "scripts/kindle-dist/s-01.epub": {
       "bucket": "private",
@@ -93160,7 +93160,7 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-01T23:17:28.591Z"
+      "verifiedAt": "2026-12-04T07:37:08.063Z"
     },
     "scripts/kindle-dist/s-02.epub": {
       "bucket": "private",
@@ -93170,7 +93170,7 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-01T23:17:28.876Z"
+      "verifiedAt": "2026-12-04T07:37:08.528Z"
     },
     "content/site/surveyor/guide-gozen-bunya/ogp.png": {
       "bucket": "public",
@@ -93799,22 +93799,22 @@
     "scripts/kindle-dist/s-01-r0405.epub": {
       "bucket": "private",
       "r2Key": "kindle/dist/s-01-r0405.epub",
-      "sha256": "fd98680664d0eb1f0f3fdda06de12face1c1487f77919bbda4e84ffdeba87003",
-      "bytes": 1019098,
+      "sha256": "827e7014383bb90a35d5b39e1cd4fb23e2cdb2c31f3969c46d3ae8703f0a0d58",
+      "bytes": 1019241,
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.284Z"
+      "verifiedAt": "2026-12-04T07:37:07.373Z"
     },
     "scripts/kindle-dist/s-01-r0608.epub": {
       "bucket": "private",
       "r2Key": "kindle/dist/s-01-r0608.epub",
-      "sha256": "42ae547cd47794f72ff9650ec0bd2005ae66d870f25d83169b71c9ee94f68303",
-      "bytes": 1554319,
+      "sha256": "bd68692e6e5499bfc34730fc0b5db04c02f06ecf46c96215382521362c9957ce",
+      "bytes": 1554464,
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.374Z"
+      "verifiedAt": "2026-12-04T07:37:07.557Z"
     },
     "scripts/kindle-dist/s-01-r0405.jpg": {
       "bucket": "private",
@@ -93824,19 +93824,19 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.388Z",
+      "verifiedAt": "2026-12-04T07:37:07.405Z",
       "width": 1600,
       "height": 2560
     },
     "scripts/kindle-dist/s-02-r0405.epub": {
       "bucket": "private",
       "r2Key": "kindle/dist/s-02-r0405.epub",
-      "sha256": "7d9d7096e9ea4a309d5b5631dc44e275110ad1ba9f67c90df6dd874a40fc1a60",
-      "bytes": 2416013,
+      "sha256": "fd978058b496ed8240f4cc1c564461f8da6895aad401c9edb0612fa4bb3b6f5e",
+      "bytes": 2416157,
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.453Z"
+      "verifiedAt": "2026-12-04T07:37:07.507Z"
     },
     "scripts/kindle-dist/s-02-r0608.jpg": {
       "bucket": "private",
@@ -93846,19 +93846,19 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.472Z",
+      "verifiedAt": "2026-12-04T07:37:08.459Z",
       "width": 1600,
       "height": 2560
     },
     "scripts/kindle-dist/s-02-r0608.epub": {
       "bucket": "private",
       "r2Key": "kindle/dist/s-02-r0608.epub",
-      "sha256": "8a787d400ca1d4b197645940f8284955304a08a1fde25594d1083ee991f6e1a1",
-      "bytes": 2981922,
+      "sha256": "6adc803e48bb1f4d1d1537cf30ce4506185f73bbc608a62bd87bbc605d372faa",
+      "bytes": 2982064,
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.550Z"
+      "verifiedAt": "2026-12-04T07:37:08.514Z"
     },
     "scripts/kindle-dist/s-01-r0608.jpg": {
       "bucket": "private",
@@ -93868,7 +93868,7 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.552Z",
+      "verifiedAt": "2026-12-04T07:37:07.505Z",
       "width": 1600,
       "height": 2560
     },
@@ -93880,7 +93880,7 @@
       "visibility": "private",
       "regenerable": true,
       "group": "kindle-dist",
-      "verifiedAt": "2026-12-04T05:33:38.616Z",
+      "verifiedAt": "2026-12-04T07:37:07.804Z",
       "width": 1600,
       "height": 2560
     }
