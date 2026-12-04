@@ -43,12 +43,20 @@ export function findArticleForNote(fileAbs, noteKey) {
 }
 
 /**
+ * 境界見出しの先頭一致 regex。境界は「|」区切りの見出しの候補として扱い、各候補は文字どおりに照合する
+ * （CLI・原稿から来る文字列を regex として実行しない。「2. コンクリート工」の「.」も文字のまま）。
+ */
+export function boundaryHeadingRe(boundary) {
+  return new RegExp('^(?:' + String(boundary).split('|').map(escapeRegExp).join('|') + ')');
+}
+
+/**
  * 有料エリア画面の並び（h1/h2/h3/p/button の tag と text）から、ライン「このラインより先を有料にする」が
  * 境界見出しの直前にあるかを判定する（pure）。間に本文が 1 つでもあれば NG。
  * @param {{tag:string,text:string}[]} seq
  */
 export function boundaryVerdict(seq, boundary) {
-  const bre = new RegExp('^(' + boundary + ')');
+  const bre = boundaryHeadingRe(boundary);
   const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.text || ''));
   const hIdx = seq.findIndex((el) => el.tag === 'H2' && bre.test((el.text || '').trim()));
   let between = 0;

@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { countLiveAttachments } from '../scripts/lib/note-attach.mjs';
 import {
-  DEFAULT_PAID_BOUNDARY, boundaryVerdict, findArticleForNote, frontmatterValue, pdfAttachmentGate, resolvePaidBoundary,
+  DEFAULT_PAID_BOUNDARY, boundaryHeadingRe, boundaryVerdict, findArticleForNote, frontmatterValue, pdfAttachmentGate, resolvePaidBoundary,
 } from '../scripts/lib/note-paid-boundary.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
@@ -94,6 +94,14 @@ test('paidBoundary の記事で note-attach-file の境界検証が通る', () =
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test('境界は「|」区切りの候補を文字どおりに照合する（regex として実行しない）', () => {
+  const re = boundaryHeadingRe('試験問題|予想問題');
+  assert.ok(re.test('試験問題 1') && re.test('予想問題') && !re.test('解説 試験問題'));
+  assert.ok(boundaryHeadingRe('2. コンクリート工').test('2. コンクリート工の要点'));
+  assert.ok(!boundaryHeadingRe('2. コンクリート工').test('2X コンクリート工'));
+  assert.ok(!boundaryHeadingRe('.*').test('本文'));
 });
 
 test('note-attach-file は境界を原稿の paidBoundary から引き、既定の固定値を直書きしない', () => {
