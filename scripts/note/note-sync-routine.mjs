@@ -210,11 +210,14 @@ async function syncArticles(items) {
       console.log(`${TAG} 添付の日次上限で停止（更新 ${updated.length}・失敗 ${failed.length}・翌日以降 ${deferred.length}）。残りは次回の反映計画に残す`);
       return { updated, failed, deferred, attempted, stopped: true };
     }
-    if (results.lowMemory) {
-      // 空きメモリの関所が起動を見送った。続けても同じなので、残りを次回へ回して止める（失敗には数えない・DN-0954）
-      defer(items.slice(i), 'low-memory');
-      problems.push('空きメモリ不足でブラウザを起動できず、残りの記事を次回へ回した（Claude Desktop・Chrome を閉じて取り直す）');
-      console.log(`${TAG} 空きメモリ不足で停止（更新 ${updated.length}・失敗 ${failed.length}・次回へ ${deferred.length}）`);
+    if (results.launchBlocked) {
+      // 起動の関所（空きメモリ・別の Chrome が稼働中）が起動を見送った。続けても同じなので、残りを次回へ回して止める（失敗には数えない・DN-0954・DN-1316）
+      const busy = results.launchBlocked.startsWith('browser-busy');
+      defer(items.slice(i), busy ? 'browser-busy' : 'low-memory');
+      problems.push(busy
+        ? '起動見送り（ログイン切れではない）: doboku-note のプロファイルを使う Chrome が稼働中でブラウザを起動できず、残りの記事を次回へ回した（その作業が終わってから取り直す）'
+        : '空きメモリ不足でブラウザを起動できず、残りの記事を次回へ回した（Claude Desktop・Chrome を閉じて取り直す）');
+      console.log(`${TAG} ${busy ? '別の Chrome が稼働中' : '空きメモリ不足'}で停止（更新 ${updated.length}・失敗 ${failed.length}・次回へ ${deferred.length}）`);
       return { updated, failed, deferred, attempted, stopped: true };
     }
     console.log(`${TAG} 記事 ${i}/${items.length}（更新 ${updated.length}・失敗 ${failed.length}・翌週へ ${deferred.length}・1 記事 ${(perArticleMs({ articles: tried, elapsedMs: spentMs }) / 60_000).toFixed(1)} 分）`);

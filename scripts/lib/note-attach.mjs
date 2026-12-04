@@ -42,6 +42,24 @@ export async function saveAttachmentDraft(page, { noteId, expectedFile }) {
   return { ok: files.includes(expectedFile), reason: files.includes(expectedFile) ? null : '再読込後に対象PDFがない', files };
 }
 
+/**
+ * 公開ページ（ログイン済みの作者コンテキスト）に載っている添付ダウンロードリンクの数。
+ * 有料エリアの添付カードは未ログインでは見えないので、作者として数えるのが唯一の実測手段。
+ * 開けない・数えられないときは null（呼び出し側は失敗として扱う）。
+ */
+export async function countLiveAttachments(page, noteUrl) {
+  try {
+    await page.goto(noteUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForTimeout(3000);
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await page.waitForTimeout(2000);
+    return await page.evaluate(() => [...document.querySelectorAll('a')]
+      .filter((a) => /api\/v2\/attachments\/download/.test(a.getAttribute('href') || '')).length);
+  } catch {
+    return null;
+  }
+}
+
 /** note の添付アップロードの API（attachFileInEditor が応答を控える） */
 export const UPLOAD_API = /\/api\/v\d+\/attachments\/upload/;
 

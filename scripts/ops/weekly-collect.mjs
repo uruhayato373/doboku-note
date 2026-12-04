@@ -8,7 +8,11 @@
  * （他のセッションは記録と、その最終取得日を読む）。運営者が手元で取り直すときは端末から `--only <段>` で呼ぶ。
  *
  * 1 段ずつ:
+ *   - 回の入口で、doboku-note のプロファイルを使う Chrome が残っていないかを見る（scripts/lib/stale-browser.mjs・DN-1316）。
+ *     親の居ない取り残し（Playwright の Node が落ちた後の Chrome）だけを閉じ、閉じる前に pid・プロファイルをログと回の記録（run.browsers）へ残す。
+ *     親の居るもの（人の auth:login・別の作業）は閉じずに最大 20 分待ち、残ったら親のコマンドを添えて知らせる
  *   - browser の段は、ブラウザの空き（scripts/lib/playwright-launch.mjs の guardBrowserLaunch）を最大 5 分待ってから回す
+ *   - 失敗の理由には原因の札（【起動見送り（ログイン切れではない）】・【ログイン切れ】）を付け、stage.causes にも残す
  *   - 各コマンドに timeout。超えたらプロセスグループごと止める（Chrome を残して次の段を「既に稼働中」で落とさない）
  *   - 段の verify（取った記録の検算・quality-audit の cadence:'collect'）を最後に回し、落ちたら段を failed にする（DN-0847）
  *   - 失敗しても次の段へ進む。結果は state.weekly-collect（.claude/state/weekly-collect/runs.json）へ残す
@@ -40,7 +44,8 @@ import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { commitAndPush, onBranch, pushToDevelop } from '../lib/routine-commit.mjs';
 import { commitStageRecords } from '../lib/weekly-collect-commit.mjs';
 import { WEEKLY_REVIEW_LOG } from '../lib/review-automation.mjs';
-import { buildStages, commandFailureReason, judgeRuns, previousMonth, resumePlan, runPassed, stageStatus, verifyFailureReason } from '../lib/weekly-collect-plan.mjs';
+import { heldNotice, settleStaleBrowsers } from '../lib/stale-browser.mjs';
+import { buildStages, commandFailureReason, judgeRuns, labelFailureReason, previousMonth, resumePlan, runPassed, stageStatus, verifyFailureReason } from '../lib/weekly-collect-plan.mjs';
 import { jstMonth, todayJst } from '../lib/jst-date.mjs';
 import { CHECKS, resolveCommand } from './quality-audit.mjs';
 
@@ -49,6 +54,8 @@ const RUNS_ID = 'state.weekly-collect';
 const KEEP_RUNS = 30;
 const BROWSER_WAIT_TRIES = 5;
 const BROWSER_WAIT_MS = 60_000;
+/** 回の入口で、持ち主の居る Chrome が終わるのを待つ上限（段ごとの待ち BROWSER_WAIT_* とは別） */
+const ENTRY_BROWSER_WAIT_MS = 20 * 60_000;
 const OUTPUT_TAIL = 8_000;
 // 記録の置き場（login-collectors の書き戻しと同じ範囲＋この収集の結果）
 const ADD_PATHS = 'data';
@@ -88,12 +95,29 @@ function selectStages(stages) {
   return stages.filter((s) => s.phase === args.phase);
 }
 
+/** 残った Chrome を片付けて待つ（取り残しは閉じ、持ち主の居るものは待つ）。閉じた・残ったものは run.browsers に残す。settleStaleBrowsers の結果を返す */
+async function settleBrowsers(run, waitMs, { recordHeld = true } = {}) {
+  const r = await settleStaleBrowsers({ waitMs, intervalMs: BROWSER_WAIT_MS, log: (m) => console.log(`${TAG} ${m}`) });
+  run.browsers ??= { closed: [], closeFailed: [], held: [] };
+  run.browsers.closed.push(...r.closed.map((b) => ({ ...b, at: nowIso() })));
+  run.browsers.closeFailed.push(...r.closeFailed);
+  if (r.status === 'held' && recordHeld) run.browsers.held.push({ at: nowIso(), browsers: r.held });
+  if (r.status === 'unknown') console.log(`${TAG} ${r.notice}`);
+  return r;
+}
+
 /** ブラウザの空きを待つ。空かなければ理由を返す */
-async function waitForBrowser() {
+async function waitForBrowser(run) {
+  // 段の前でも取り残しは閉じる（前の段が残したもの）。持ち主の居るものはこの下の空き待ちに任せる
+  await settleBrowsers(run, 0, { recordHeld: false });
   for (let i = 1; i <= BROWSER_WAIT_TRIES; i += 1) {
     try { guardBrowserLaunch(); return null; } catch (e) {
       if (!(e instanceof LaunchGuardError)) throw e;
-      if (i === BROWSER_WAIT_TRIES) return e.message;
+      if (i === BROWSER_WAIT_TRIES) {
+        // 長い user-data-dir の並びより、プロファイル名と持ち主（親のコマンド）の方が次の手を決めやすい
+        const r = e.code === 'BROWSER_ALREADY_RUNNING' ? await settleBrowsers(run, 0, { recordHeld: false }) : null;
+        return r?.status === 'held' ? heldNotice(r.held, Math.round(((BROWSER_WAIT_TRIES - 1) * BROWSER_WAIT_MS) / 60_000)) : e.message;
+      }
       console.log(`${TAG} ブラウザが空くのを待つ ${i}/${BROWSER_WAIT_TRIES - 1}（${e.code}）`);
       await new Promise((r) => setTimeout(r, BROWSER_WAIT_MS));
     }
@@ -162,7 +186,7 @@ async function runVerify(stage, result, runsBefore = {}) {
   return failures;
 }
 
-async function runStage(stage) {
+async function runStage(stage, run) {
   const started = Date.now();
   const result = { id: stage.id, title: stage.title, status: 'skipped', reason: '', exits: [], verify: [], durationSec: 0 };
   const reasons = [];
@@ -170,10 +194,10 @@ async function runStage(stage) {
   if (stage.skip) {
     reasons.push(stage.skip);
   } else {
-    const busy = stage.browser ? await waitForBrowser() : null;
+    const busy = stage.browser ? await waitForBrowser(run) : null;
     if (busy) {
       result.status = 'failed';
-      reasons.push(busy.slice(0, 300));
+      reasons.push(busy.slice(0, 600));
     } else {
       const outputs = [];
       for (const [index, cmd] of stage.commands.entries()) {
@@ -194,7 +218,9 @@ async function runStage(stage) {
   }
   const verifyFailures = await runVerify(stage, result, runsBefore);
   if (verifyFailures.length) { result.status = 'failed'; reasons.push(...verifyFailures); }
-  result.reason = reasons.join(' / ').slice(0, 900);
+  const labeled = result.status === 'failed' ? labelFailureReason(reasons.join(' / ')) : { causes: [], reason: reasons.join(' / ') };
+  result.reason = labeled.reason.slice(0, 900);
+  if (labeled.causes.length) result.causes = labeled.causes;
   result.durationSec = Math.round((Date.now() - started) / 1000);
   return result;
 }
@@ -314,8 +340,13 @@ async function main() {
   const addPaths = [ADD_PATHS, ...new Set(selected.flatMap((s) => s.addPaths ?? []))].join(',');
   // 前の回の取り残しは、最初の段の記録に混ぜない
   { const p = commitPending('前の回の残り', addPaths); if (p) problems.push(p); }
+  if (selected.some((s) => s.browser && !s.skip)) {
+    const r = await settleBrowsers(run, ENTRY_BROWSER_WAIT_MS);
+    // 段は落とさない（各段が自分の空き待ちで判定し、理由に【起動見送り】の札を付ける）。残った Chrome は run.browsers.held に残る
+    if (r.status === 'held') console.log(`${TAG} ${r.notice}`);
+  }
   for (const stage of selected) {
-    const r = await runStage(stage);
+    const r = await runStage(stage, run);
     // selfCommits の段も、時間切れなどで自分の commit の外に残した記録をここで拾う
     const p = commitStage(stage, r, addPaths);
     if (p) problems.push(`${stage.id}: ${p}`);

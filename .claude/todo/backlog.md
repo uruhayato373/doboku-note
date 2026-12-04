@@ -65,6 +65,22 @@
 
 ## 🔴 高 — 重要度が高い
 
+### [DN-1393] 毎日の予約のショート承認の commit が台帳の遷移（draft → rendered）で develop のゲートを落とす
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-05]
+
+要約: 日次予約のショート承認が台帳の遷移検査で develop を赤くする（赤の時間の主因）
+**起点**: 2026-12-05 の DN-0998 の計測（`npm run ci:stats -- --limit 500 --failures`・12/02〜12/04）。develop のゲートの失敗 5 回のうち 4 回が content-registry で、どれも `scripts/youtube/youtube-daily-release.mjs` の「ショート … を方針で承認し、非公開で投稿する」の commit（044c8e83d・37719494d・cbcade2b0・157f5a918）。失敗の中身は `R07 …/youtube.short.point-okiba-2: draft → rendered は遷移に無い`（`config/content-registry.json` の transitions）。直後の「Record verified YouTube publication state」で戻るので、develop が赤になる時間の主な原因になっている（12/02〜04 で赤 188.9 分・目標は 1 日 60 分以下）。
+
+**やること**:
+1. 日次の予約（`pushRegistry`）が、承認の途中の状態を飛ばして 1 回の commit で draft → rendered と書いている経路を突き止める（shorts-factory・registry の承認 CLI のどこで描画済みの行を作るか）。
+2. 遷移を 1 段ずつ記録するか（段ごとに commit）、正しい経路なら transitions に足すかを決めて直す。検査（R07）は緩める前に、運営者が決めた遷移の意図を `video-factory.md` で確かめる。
+3. 専用の worktree の commit で pre-commit が content-registry を当てていない理由を確かめ、当たるようにする。
+
+**完了条件**: 次の毎日の予約の commit で develop のゲートが content-registry で落ちない。回帰テストで、承認の commit の遷移が transitions を通ることを確かめる。
+- 進み（2026-12-05）: 経路は承認の CLI が qa_passed → approved → rendered と正しく進めているが、毎日の予約は 1 回の commit・push にまとめ、CI は push の前後（REGISTRY_BASE）で比べるので draft → rendered に見えていた。段ごとに commit しても同じ push に入れば落ちるため、R07 を「transitions をたどって行き着けるなら経路を INFO に出して通す・行き着けない遷移だけ FAIL」に直した（`transitionPath`。途中の承認と最後の状態の証拠は状態の必須欄の検査が見る）。pre-commit は比較元を持たないので遷移は CI だけが見る（3 の答え）。落ちた比較元 64db67313 で、修正前 FAIL → 修正後 PASS。残り: マージ後の毎日の予約で develop のゲートが content-registry で落ちないことの確認。
+- マージ（2026-12-05）: PR #1870 をマージ済み。次の毎日の予約の commit で develop のゲートが content-registry で落ちないことを確かめて閉じる。
+
+
 ### [DN-1392] Kindle 建設部門二次の分冊の効果を、施工計画・土質及び基礎で確かめて続けるか決める
 タグ: [領域:商品] [時期:2027-01] [種類:意思決定] [起票:2026-12-04] [期日:2027-01-16]
 
@@ -83,6 +99,7 @@
 (2) 当日: Search Console にサイトマップを送り直し、旧 URL（近畿 1-3 など上位）と新 URL を URL 検査に掛ける
 (3) 28 日後: 基準書の GSC の表示・クリック・平均順位（基線: 11/2〜29 で表示 3,078・クリック 163・平均順位 10.7）と GA4 のセッションを比べ、旧 URL の表示が新 URL へ移ったかを見る
 完了条件: (1)(2) が通り、(3) の比較を記録して、落ちていれば原因（転送・canonical・索引）を起票している。
+- 進み（2026-12-05）: (1) 済み。`check-standards-legacy-urls --live` で旧 URL 738 件すべてが本番で新 URL に着く。`/standards/mlit/common/1-3` は 200・index・canonical 自分・OGP 画像 200。(2) サイトマップは本番反映（12/03 16:35 JST）の後の 12/04 19:29 JST に CI（fetch-metrics）が送り直し済み（data/gsc/sitemaps.json・2,140 件）。URL 検査は手元の Mac に GSC の鍵（GOOGLE_SERVICE_ACCOUNT_KEY_PATH）が無く未実施＝運営者の `npm run auth:setup` か、週次の index-coverage audit（CI）の結果で代える。残り: (3) 28 日後（2026-12-31 ごろ）の比較。
 
 
 ### [DN-1357] note-publish の --use-draft で下書きの PDF 添付が消える・note-attach-file が paidBoundary を読まない
@@ -93,6 +110,7 @@
 起点: 2026-12-02、測量士補・測量士午前の過去問PDF（nc51711736b6f・n6a476ebdfea1）を「下書き作成 → note-attach-file --draft-only で PDF 添付 → note-publish --use-draft --commit」で公開したところ、公開時の本文の貼り直しで下書きの PDF カードが消え、約 1 時間 PDF なしで販売していた（同日に付け直し・ライブ添付 1 件を確認）。note-publish の [13] API 実体検証は添付を見ない。あわせて note-attach-file の境界の既定（試験問題|予想問題）が frontmatter の paidBoundary を読まず、--commit が exit 8 で止まった。
 やること: (1) note-publish.mjs で、記事 dir に *.pdf がある有料記事は、公開後に作者として添付数を数え 0 なら exit 非 0（または --use-draft で既存の PDF カードがある下書きは本文を貼り直さない）。(2) note-attach-file.mjs の BOUNDARY を frontmatter の paidBoundary から引く（note-publish と同じ）。(3) skill note-publish / note-attach-pdf の手順に「PDF 付きは公開後に添付する」を書く。
 完了条件: 回帰テストで、PDF のある記事の公開後に添付 0 件なら失敗することを確かめる。paidBoundary の記事で note-attach-file --commit が境界検証を通る。
+- マージ（2026-12-05）: PR #1868 をマージ済み（回帰テストは通過）。paidBoundary の記事で note-attach-file --commit が境界検証を通ることを実機で確かめて閉じる。
 
 
 ### [DN-1356] 技術士一次の解答速報ページ（流入の4割）に、結果別の次の一手を正答表の直後へ置く
@@ -114,7 +132,14 @@
 
 **完了条件**: ページが上の順に直って公開され、直してから 4 週間の「このページ → 案内先のクリック → 販売」の数字がこのカードに書かれている。
 
+**進み（2026-12-05）**: 1・2 を実装（PR 待ち）。正答表・自己採点・合否の目安の直後に「## 結果別の次の一手」を置いた。合格圏は 業務経歴票の書き方（`/exam/pe-construction/guide/gyoumu-keireki-hyou`）→ 必須科目I の書き方 → `MagazineCard pe-construction-required-magazine`（utmContent は従来の `guide-r08-answers` のまま＝過去のクリックと続けて比べる。末尾の同カードは外した）。上下水道部門は `/exam/pe-water-supply/guide/overview` へ。目安の前後・届かなかった人は 無料演習（全 1,830 問）・学習計画 → `MagazineCard pe1-takuitsu-pdf`（utmContent `guide-r08-answers-next-retry`）。「試験までにできる直前対策」は `<details>` に畳み、戻し方を MDX コメントに書いた（次の試験前に details を外して H2 に戻す）。
+- 技術士一次の「通年プラン」は `config/products.json` に無い（通年プランは土木の会員だけ）。一次の教材は過去問PDF 合本を案内した。直前パック（`pe1-chokuzen-pack`）は試験日 11/22 前提の文面なので使っていない。
+- 3（Brevo の登録件数）: このリポジトリに Brevo の API キー・取得スクリプトが無く、取れなかった。件数は運営者が Brevo の管理画面でリスト「技術士一次 R8 速報」（list #3・運営者のテスト登録 1 件は除く）を読む（EXP-063 の 11/30 の読み取りと同じ）。登録後のメールの流れは件数を見てから決める。
+- 4（計測）は未着手。マージ・本番反映の日から 4 週間、`guide-r08-answers`（合格圏）と `guide-r08-answers-next-retry`（来年の一次）でクリックを分けて読む。
+
 **メモ（ローカル AI の試し）**: 同じ検索語 20 件を Mac のローカル AI（Ollama・qwen3:4b）で「資格・悩み → 教材」に結び付けたところ、資格と悩みのタグはおおむね合ったが、教材の選択は「試験は実施済み」の前提を無視して直前パックや無関係の総監 R8 予想を選ぶ誤りが約 3 割あった。結び付けはスクリプトの対応表で決め、ローカル AI はタグ付けだけに使う。
+- マージ（2026-12-05）: PR #1867 をマージ済み。本番反映から 4 週間のクリック・販売の数字をこのカードに書いて閉じる。
+
 
 ### [DN-1330] 添削・診断の結果の PDF を JSON から作るスクリプト（答案への印・氏名欄の除外・改ページの検査）を作る
 タグ: [領域:商品] [時期:2026-12] [種類:改善] [起票:2026-11-28]
@@ -165,13 +190,9 @@
 要約: 土曜の収集で残ったChromeが原因で8段が起動できない問題を、事前の検知で防ぐ。
 
 起点: 週次レビュー（2026-11-23〜2026-11-29）。11/28 の土曜の収集で、pre の auth・a8・moshimo・kdp・note-traffic・note-sales・coconala・gsc と post の note-live が「起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200 ほか）」で失敗した（ログイン切れではない）。note-sync は連続失敗で中断。
-やること: 収集の前に残った Chrome を検知して知らせるか、収集の入口で待つ・閉じる仕組みを足す。失敗印の理由文（playwright-launch 起動を見送り）で「ログイン切れ」と切り分ける。
+やること: fix/dn-1316-stale-chrome（収集の入口で親の居ない Playwright の Chrome だけを記録してから閉じ、親の居るものは最大 20 分待って親のコマンドを添えて知らせる・段の理由に【起動見送り（ログイン切れではない）】【ログイン切れ】の札）をマージし、次の土曜の収集で確かめる。11/28 は note のプロファイルの Chrome の pid が段ごとに入れ替わっており（13200→2516→8385）、別の作業が同じプロファイルで動いていた疑いがある（持ち主は未確認）。残った場合は runs.json の `run.browsers.held` の親のコマンドで持ち主を突き止めて止める。
 完了条件: 次の土曜の収集で playwright-launch の起動見送りが 0 件。
-
-
-
-
-
+- マージ（2026-12-05）: PR #1869 をマージ済み。次の土曜の収集で playwright-launch の起動見送りが 0 件かを確かめて閉じる。
 
 
 ### [DN-1239] YouTube の表紙の読み返し照合が通らず予約が止まる（4 本）
@@ -186,6 +207,7 @@
 - 進み（2026-11-25）: 残る通常動画 sokan-kojutsu-tachiba（videoId Xw8Slj7Q340）は、表紙ではなく公開日時（publishAt 2026-11-24T11:30Z）が過ぎて止まっている（dry-run の blocker は future-slot-missing-or-expired だけ）。uploaded_private の行に日時を付け直す経路が無い: unapprove は approved・rendered の行だけ（scripts/lib/video-factory.mjs:399）、wire は qa_passed だけ、publishAt を変えると digest が変わり delivery.inputSha256 と合わず止まる。**運営者の判断待ち**: (a) unapprove・reschedule に uploaded_private の日時を付け直す経路を足す (b) stop して作り直す (c) 上げ直す。表紙の照合（#1729）の実機での確認は、この 1 本が予約に進んだときに行う。
 - 決定と進み（2026-11-25）: 運営者の決定で「止めて中身から作り直す」（検査 duplicate-media-publication は緩めない）。改訂行 …/youtube.longform.republish（公開日時 2026-12-10T03:15Z）を作った（af0df2a9fd）。中身は語りを変えずに場面を分け、長い静止画面（冒頭の表紙 5.4 秒・20 秒以上の静止 3 か所）を減らす。新しい画像 6 枚は判定 ok、残りは axis の 1 枚（安全域の逸脱で fail。注記を外して再設計し、残り 2 回）。Codex の画像生成が利用上限で止まった（12:15 解除）。storyboard.json と script.md の変更は未コミット（画像がそろうまで check-video-content B20 で commit できない）。**次**: axis の生成 → render（--refresh-draft）→ 新旧の sha と preview の注意の比較 → video-content-qa → 運営者の stop（旧行・superseded）と approve visual・final → R2 転送・予約 → ショート 2 本の関連動画を改訂版へ付け替え。
 - 予約まで完了（2026-11-25）: 改訂版 …/youtube.longform.republish を videoId Eo_YxLM9mlg で 2026-12-10T03:15Z に scheduled（run 45551641383）。表紙の読み返し照合（#1729 のパス照合）は実機で通った。画面確認の数値は冒頭の表紙 5.4→1.7 秒・20 秒超の静止 3→0・注意なし。表紙は「験」が画像生成で 6 回崩れたため、運営者の判断で見出しを「口頭試問」に変更（ヘルメット上端 4.3% は運営者が許容）。承認は方針（config/video-auto-publish.json）で、再採点 2.33・BLOCK 0・画面確認 pass・音声 0.982。旧行 …/youtube.longform（Xw8Slj7Q340・private）は、運営者の決定で足した方針の入口 `video-factory retire-superseded` で superseded に止めた（#1748）。表紙の見出しの注記の対策は #1747。**残り**: (2) ショート point-tachiba-1・point-tejun-2（draft・relatedTo は旧行）は、改訂版が公開される 12/10 以降に関連先を付け替える (3) 次の毎日の予約で表紙の照合エラーが出ないことを確かめて閉じる。
+- 確認（2026-12-05）: 11/26〜12/04 の毎日の予約で表紙の照合エラーは出ていない（Record verified YouTube publication state が続いている）。残りは (2) 改訂版の公開（12/10）後にショート point-tachiba-1・point-tejun-2 の関連先を付け替えることだけ。
 
 
 ### [DN-1212] 土曜の収集で KDP・A8・もしものログインが毎週切れるのを直す（失敗印の解除・入口の統一・事前の知らせ）
@@ -229,8 +251,7 @@
 
 - 統合（2026-11-23 の棚卸し・旧カード「CI の構成変更（PR #1540）の 1 週間後の計測を取り直す」から）: PR #1540 の 1 週間後に npm run ci:stats -- --limit 500 --failures で取消・失敗・赤の時間を取り直し、pre-commit の穴 3 種（magazine-cta-reachability・media-references・backlog-schema）の赤を記録する。基準は変更前 9 時間で成功 10・取消 18・失敗 8・run 6.9 分・赤 約 4 時間
 - 目標と残り（2026-11-25）: 所要時間は PR の ci 7.0 分・develop 7.8 分・デプロイ 7.3 分で安定しており、縮めるのは赤。**目標は develop が赤だった時間を 1 日 60 分以下・ゲートの失敗率 5% 以下**（11/24〜25 は 218 分・13/85）。取消 30/85 は develop の同時実行で待ちの run が次の push に置き換わったもので、手を入れない。動画の台帳・表紙の 3 検査（content-registry・youtube-covers・youtube-cover-handoff）を pre-commit に足し、夜間 E2E から基準書の描画と a11y を外した（PR #1749・運営者判断。表の崩れは PR・手動の実行・/standards-visual-review で見る。再開手順は e2e.yml の注記）。**残り**: 12/2 以降に `npm run ci:stats -- --limit 500 --failures` で目標と比べる（夜間の変更は main へ昇格した後に効く）。目標に届かなければ、読めた失敗の上位を同じ形で GATE に足す。build の飛ばし・E2E の統合・UNIT_TEST_RULES の名前対応・CI 成功時の通知（上の統合項目）は目標に届いた後に要否を決める。
-
-
+- 計測（2026-12-05）: `npm run ci:stats -- --limit 500 --failures`（12/02 11:06Z〜12/04 20:33Z・約 57 時間）で develop が赤だった時間 188.9 分（1 日あたり約 79 分）・ゲート 49 回で失敗 5（10%）・取消 7。目標（1 日 60 分以下・失敗率 5% 以下）に届かない。失敗 5 のうち 4 は content-registry で、どれも毎日の予約のショート承認の commit（DN-1393 で起票）。もう 1 は unit-tests。DN-1393 を直してから取り直す。
 
 
 ### [DN-0819] （DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる
@@ -272,8 +293,9 @@
 
 **進捗（2026-11-24）**: 正答が掲載された（正答ページ attach_4106_3.pdf・題名が「令和8年度まで」）。速報ページに基礎・適性・建設・上下水道の正答表を載せた（PDF の生テキストと全 115 問を照合）。**試験問題の PDF は 11/24 時点で「過去問題（第一次試験）」（/c_categories/index02021.html）に未掲載**（令和7年度まで）。手順 2 の 4 ページと水産 1 ページは問題 PDF の掲載を待って起稿する（R7 の問題ページは c_topics/011/011457.html の形）。
 **確認（2026-11-25）**: 日本技術士会の「過去問題（第一次試験）」はまだ令和7年度まで。令和8年度の問題 PDF は未掲載。
-
-
+- 確認（2026-12-05）: 日本技術士会の「過去問題（第一次試験）」に令和8年度の問題 PDF が掲載された（c_topics/012/attached/attach_12s03001e_1〜5.pdf）。手順 2（基礎・適性・建設・上下水道の 4 ページと水産 1 ページ）に着手できる。
+- 進捗（2026-12-05）: 原本 23 本を取得し Drive へ退避・台帳登録（7b422f3c7）。令和8年度の 5 ページ（r08-basic・aptitude・construction・water-supply・fisheries）を起稿→別担当の全問全肢の原典照合→事実の裏取り（確かめられない数値は弱めた）で仕上げ、演習（1,945 問・17 回）・科目ガイド・速報ページ・年度検査へつないだ（PR feat/dn-0500-pe1-r08）。マージで完了条件を満たす。残り: 図の表示幅の計測（measure-figure-text-size は tesseract が要り、この Mac に無いので未計測。表示は既定幅）。
+- マージ（2026-12-05）: PR #1871 をマージ済み。本番へデプロイして 5 ページの公開を確かめて閉じる。
 
 
 ### [DN-0979] 添削の販売実績を積み、動画と公式LINEからの集客を作る

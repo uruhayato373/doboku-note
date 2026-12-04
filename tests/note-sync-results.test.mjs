@@ -25,7 +25,7 @@ test('missing output and ordinary failure are never turned into quota deferral o
 test('空きメモリの関所で起動しなかった回は、全記事を失敗でなく low-memory の延期にする（DN-0954）', () => {
   const out = 'LaunchGuardError: 空きメモリ 1055MB < 閾値 1200MB。Claude Desktop / ChatGPT / Chrome のタブを閉じてから再実行\n    at guardBrowserLaunch\n';
   const result = classifyNoteSyncRun(items, out);
-  assert.equal(result.lowMemory, true);
+  assert.match(result.launchBlocked, /^low-memory/);
   assert.equal(result.failed.length, 0);
   assert.equal(result.deferred.length, 4);
   assert.match(result.deferred[0].reason, /^low-memory: 空きメモリ不足でブラウザを起動しなかった（1055MB < 閾値 1200MB）$/);
@@ -33,7 +33,15 @@ test('空きメモリの関所で起動しなかった回は、全記事を失�
 
 test('空きメモリの印が無ければ、記事の行の無い記事は従来どおり「結果なし」の失敗', () => {
   const result = classifyNoteSyncRun(items, '');
-  assert.equal(result.lowMemory, false);
+  assert.equal(result.launchBlocked, null);
   assert.equal(result.failed.length, 4);
   assert.match(result.failed[0].reason, /^結果なし/);
+});
+
+test('別の Chrome が稼働中で起動を見送った回も、全記事を失敗でなく browser-busy の延期にする（DN-1316）', () => {
+  const out = 'LaunchGuardError: [playwright-launch] 起動を見送り: doboku-note のプロファイルを使う Chrome が既に稼働中（pid 13200: /x/profiles/playwright-note-profile）\n';
+  const result = classifyNoteSyncRun(items, out);
+  assert.equal(result.failed.length, 0);
+  assert.equal(result.deferred.length, 4);
+  assert.match(result.deferred[0].reason, /^browser-busy: .*ログイン切れではない/);
 });

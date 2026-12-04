@@ -11,7 +11,7 @@ import { createHash } from 'node:crypto';
 import { longformInputHash } from './longform-render-integrity.mjs';
 import { acceptedApproval } from './video-publish-gate.mjs';
 import {
-  CHANNEL_DATASET, approvalHash, approvalParts, canTransition, canonicalJson, idShapeIssues, loadRegistry, loadRegistryConfig, parsePubId, pubIdOf, requiresApproval, resolveCopy,
+  CHANNEL_DATASET, approvalHash, approvalParts, canTransition, canonicalJson, transitionPath, idShapeIssues, loadRegistry, loadRegistryConfig, parsePubId, pubIdOf, requiresApproval, resolveCopy,
 } from './content-registry.mjs';
 import { datasetDir } from './datasets.mjs';
 import { readDatasetIf } from './dataset-io.mjs';
@@ -132,7 +132,12 @@ export function checkRegistry(root, opts = {}) {
           if (b.stopReason !== 'unverified-legacy' || !p.platform?.evidence) issues.push(issue('FAIL', 'R07', p.id, `stopped（${b.stopReason}）から published へ戻せるのは unverified-legacy に証拠（platform.evidence）を付けたときだけ`));
           continue;
         }
-        if (!canTransition(cfg, b.status, p.status, p.channel)) issues.push(issue('FAIL', 'R07', p.id, `${b.status} → ${p.status} は遷移に無い（コンテンツ台帳の設定の transitions）`));
+        if (canTransition(cfg, b.status, p.status, p.channel)) continue;
+        // 比較元から何段か進めた変更（1 回の push に複数の工程が入る）は、遷移表の経路で行き着けるなら通す。
+        // 途中の承認・最後の状態の証拠は下の「状態の必須欄と承認ハッシュ」が見る（DN-1393・2026-12-05）
+        const path = transitionPath(cfg, b.status, p.status, p.channel);
+        if (path) issues.push(issue('INFO', 'R07', p.id, `${b.status} → ${p.status} を経路 ${path.join(' → ')} として読んだ（比較元から何段か進んだ）`));
+        else issues.push(issue('FAIL', 'R07', p.id, `${b.status} → ${p.status} は遷移の経路に無い（コンテンツ台帳の設定の transitions）`));
       }
     }
   }

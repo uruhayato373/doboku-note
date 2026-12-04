@@ -61,7 +61,8 @@ node scripts/checks/check-note-attachments.mjs --live   # 期待本数 vs ライ
 ## 冪等・安全弁
 
 - **冪等**: 出典URLを除いたPDFファイル名が既にあれば再添付しない。`--draft-only` は利用可能な保存ボタンで保存し、再読込して要求ファイル名を検証する。`--commit` は再公開のみ実行する。バッチは done-log でスキップ・**失敗で停止→再実行で再開**。
-- `--boundary-regex "<H2先頭一致>"` で記事の `paidBoundary` に合わせる（既定は「試験問題|予想問題」）。口頭教材などは固有の見出しを指定する。
+- 境界は `--boundary-regex` > 原稿 frontmatter の `paidBoundary` > 既定「試験問題|予想問題」の順で決まる（`note-publish` と同じ）。原稿は PDF の置き場（記事 dir か `dir/pdf`）から `noteId`/`noteDraftId` で逆引きし、ログの `[prep] 原稿=… 境界=…` で確かめる。逆引きできない置き場の PDF だけ `--boundary-regex` を渡す。
+- **PDF 付きの新規記事は公開してから添付する**（`note-publish --commit` → このツールの `--commit`）。`--draft-only` で下書きへ添付してから `note-publish --use-draft` で公開すると、本文の貼り直しで添付が消える（2026-12-02・DN-1357。`note-publish` は添付のある下書きの再利用を exit 3 で止める）。
 - **境界が崩れたら再公開しない**（無料漏れ防止のゲート）。
 - **ユーザー起動限定**（`disable-model-invocation`）＋サブエージェント化しない（決定的フロー＝原則5）。
 - 実績: BK-02 河川砂防・BK-03 都市計画 各18記事を添付（公開ページで有料維持＋ダウンロードカード実在を全件実査）。

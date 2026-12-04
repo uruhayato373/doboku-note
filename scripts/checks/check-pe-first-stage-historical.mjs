@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-// 技術士第一次試験 H23-H30 の公開前ラチェット。
+// 技術士第一次試験 H23-H30 と R08（以降の新年度）の公開前ラチェット。
 // OCR由来の「意味を保つつもりの言い換え」で誤答肢が正しい文へ変わった事故と、
 // 正答番号だけを根拠にした循環解説を機械的に再発防止する。
 
@@ -8,7 +8,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 
-const YEARS = ['h23', 'h24', 'h25', 'h26', 'h27', 'h28', 'h29', 'h30'];
+const YEARS = ['h23', 'h24', 'h25', 'h26', 'h27', 'h28', 'h29', 'h30', 'r08'];
 const SUBJECTS = {
   basic: 30,
   aptitude: 15,
@@ -100,8 +100,8 @@ function latexOutsideMath(line) {
   return /\\(?:begin|end)\{(?:bmatrix|matrix|array)\}|\\(?:delta|sigma|phi|sqrt)(?:[_^{\s])/.test(outside);
 }
 
-// 専門科目（上下水道部門）は平成23〜令和7年度と令和元年度再試験の全回（各35問）。
-const WATER_YEARS = ['h23', 'h24', 'h25', 'h26', 'h27', 'h28', 'h29', 'h30', 'r01', 'r01-retry', 'r02', 'r03', 'r04', 'r05', 'r06', 'r07'];
+// 専門科目（上下水道部門）は平成23〜令和8年度と令和元年度再試験の全回（各35問）。
+const WATER_YEARS = ['h23', 'h24', 'h25', 'h26', 'h27', 'h28', 'h29', 'h30', 'r01', 'r01-retry', 'r02', 'r03', 'r04', 'r05', 'r06', 'r07', 'r08'];
 const PAGES = [
   ...YEARS.flatMap((year) => Object.keys(SUBJECTS).map((subject) => ({ year, subject, expected: expectedCount(year, subject) }))),
   ...WATER_YEARS.map((year) => ({ year, subject: 'water-supply', expected: 35 })),

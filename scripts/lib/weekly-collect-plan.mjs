@@ -305,6 +305,28 @@ export function commandFailureReason({ argv, index, total, line, timedOut = fals
   return `${index + 1}/${total} 本目（${run.join(' ')}）: ${body}`.slice(0, 300);
 }
 
+const LAUNCH_BLOCKED = /起動を見送り|起動見送り|LaunchGuardError|BROWSER_ALREADY_RUNNING|LOW_MEMORY|空きメモリ \d+MB < 閾値/;
+const LOGIN_EXPIRED = /未ログイン|ログイン切れ|needs-login|human_required|login_failed|autologin-failed|reauth-failed|auth:login|ログインし直|入り直/;
+export const FAILURE_CAUSE_LABELS = Object.freeze({ 'launch-blocked': '起動見送り（ログイン切れではない）', login: 'ログイン切れ' });
+
+/**
+ * 段の失敗の理由文から原因を切り分ける（pure・DN-1316）。2026-11-28 に「Chrome が既に稼働中で起動を見送り」の 8 段が
+ * ログイン切れと並んで見えた。起動見送り（ブラウザの空き・空きメモリの関所）は入り直しても直らないので分けて書く。
+ * @returns {('launch-blocked'|'login')[]}
+ */
+export function failureCauses(reason) {
+  const text = String(reason ?? '');
+  return [...(LAUNCH_BLOCKED.test(text) ? ['launch-blocked'] : []), ...(LOGIN_EXPIRED.test(text) ? ['login'] : [])];
+}
+
+/** 失敗の理由の頭に原因の札を付ける（pure）。札が既にあれば付け直さない */
+export function labelFailureReason(reason) {
+  const causes = failureCauses(reason);
+  const text = String(reason ?? '');
+  if (!causes.length || text.startsWith('【')) return { causes, reason: text };
+  return { causes, reason: `【${causes.map((c) => FAILURE_CAUSE_LABELS[c]).join('・')}】${text}` };
+}
+
 /** 合格の判定: 全段が ok・warn・skipped で、書き戻しに問題が無い（pure） */
 export function runPassed(run) {
   return run.stages.every((s) => ['ok', 'warn', 'skipped'].includes(s.status)) && !run.commit?.problem && !run.leftover?.length;

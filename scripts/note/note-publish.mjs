@@ -55,6 +55,8 @@ import { launchNoteContext } from '../lib/note-browser.mjs';
 import { stripHtmlComments } from '../lib/strip-markup.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { listAttachedFiles, countLiveAttachments } from '../lib/note-attach.mjs';
+import { resolvePaidBoundary, pdfAttachmentGate } from '../lib/note-paid-boundary.mjs';
 
 
 const argv = process.argv.slice(2);
@@ -146,7 +148,7 @@ const h2count = (body.match(/^##\s+/gm) || []).length;
 const wantToc = !argv.includes('--no-toc') && h2count >= 3;
 // 有料境界の見出し regex（H2 の innerText 先頭一致）。既定=総監/建設の「試験問題/予想問題」。
 // 他コンテンツ型は frontmatter `paidBoundary` か `--boundary-regex` で上書き（例: 1級土木 工事別パック=「品質管理」）。
-const BOUNDARY = getArg('--boundary-regex') || fmField('paidBoundary') || '試験問題|予想問題';
+const BOUNDARY = resolvePaidBoundary({ cli: getArg('--boundary-regex') || '', paidBoundary: fmField('paidBoundary') });
 const minFreeChars = isPaid ? expectedFreePreviewMin(body, BOUNDARY) : 0;
 // live 検証の期待画像数。有料は API 本文が paywall 切断されるため「境界より前の画像枚数」。
 let expectedImgs = bodyImages.length;
@@ -200,6 +202,15 @@ try {
     try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); }
     catch { console.error('ABORT: editor not loaded (draft ' + reuseDraft + ')'); await ctx.close(); process.exit(3); }
     await sleep(2000);
+    // 本文を貼り直すと下書きの PDF 添付カードごと消える（markdown に添付は無く paste で戻らない）。
+    // 2026-12-02、下書きへ添付してから --use-draft で公開し、約 1 時間 PDF なしで販売した（DN-1357）。
+    // 触る前に止める。PDF 付きの記事は「公開 → note-attach-file --commit で添付」の順で行う。
+    const draftFiles = await listAttachedFiles(page);
+    if (draftFiles.length) {
+      console.error(`ABORT: 下書き ${reuseDraft} に PDF 添付がある（${draftFiles.join(' / ')}）。本文を貼り直すと添付が消えるので何も変えずに止める`);
+      console.error('  → 公開してから添付する: 下書きの PDF カードをエディタで外すか --no-reuse-draft で新規に公開し、公開後に note-attach-file --commit');
+      await ctx.close(); process.exit(3);
+    }
     const ed = page.locator('[contenteditable=true]').first();
     await ed.click(); await sleep(400);
     await page.keyboard.press(process.platform === 'darwin' ? 'Meta+a' : 'Control+a'); await sleep(300);
@@ -705,20 +716,24 @@ try {
   }
   await page.screenshot({ path: join(ROOT, '.tmp/np-final.png') });
 
-  // [14] PDF 商品の未完成ガード（2026-07-28 新設）
+  // [14] PDF 商品の未完成ガード（2026-07-28 新設・2026-12-05 に実測へ変更＝DN-1357）
   //   note の PDF 添付はプラットフォーム機能で markdown に現れない＝「公開した」と
   //   「PDF を配れる状態にした」が別工程。公開だけして添付を忘れても SoT からは分からず、
   //   購入者が代金を払って PDF を受け取れない状態で売れ続ける（1級一次PDF ¥1,980 で発生）。
-  //   記事 dir に PDF があるなら、公開は「未完成」として非ゼロで終わらせる。
+  //   記事 dir に PDF があるなら、公開ページの添付を作者として数え、0 件（数えられない）なら非ゼロで終わらせる。
+  //   [13] の API 実体検証は添付を見ない（有料エリアの添付は未ログインの API に出ない）。
   if (COMMIT && publishedUrl) {
     const pdfDirs = [dir, join(dir, 'pdf')].filter((d) => existsSync(d));
     const pdfs = pdfDirs.flatMap((d) => readdirSync(d).filter((f) => /\.pdf$/i.test(f)).map((f) => join(d, f)));
-    if (pdfs.length) {
-      const pubId = (publishedUrl.match(/n[0-9a-f]{12}/) || [])[0] || '<noteId>';
-      console.error(`\n[14] ★未完成: 記事 dir に PDF が ${pdfs.length} 件ある＝この記事は添付まで終えて初めて商品になる★`);
-      for (const p of pdfs) console.error(`  node scripts/note/note-attach-file.mjs --note ${pubId} --file "${relative(ROOT, p).replace(/\\/g, '/')}" --commit`);
-      console.error('  添付後の確認: node scripts/checks/check-note-attachments.mjs --live --only ' + pubId);
-      process.exitCode = 9;
+    const pubId = (publishedUrl.match(/n[0-9a-f]{12}/) || [])[0] || '';
+    const liveCount = pdfs.length && pubId && !sched ? await countLiveAttachments(page, `${NOTE_BASE}/n/${pubId}`) : null;
+    const gate = pdfAttachmentGate({ pdfCount: pdfs.length, liveCount });
+    if (pdfs.length) console.log(`[14] PDF 添付の実測: 記事 dir の PDF=${pdfs.length} 公開ページの添付=${liveCount ?? '数えられず'}${sched ? '（予約投稿のため未公開）' : ''}`);
+    if (!gate.ok) {
+      console.error(`\n[14] ★未完成: ${gate.reason}＝この記事は添付まで終えて初めて商品になる★`);
+      for (const p of pdfs) console.error(`  node scripts/note/note-attach-file.mjs --note ${pubId || '<noteId>'} --file "${relative(ROOT, p).replace(/\\/g, '/')}" --commit`);
+      console.error('  添付後の確認: node scripts/checks/check-note-attachments.mjs --live --only ' + (pubId || '<noteId>'));
+      process.exitCode = gate.exitCode;
     }
   }
   console.log('RESULT:', JSON.stringify({ mode: COMMIT ? 'commit' : 'draft', boundaryOk, publishedUrl }));
