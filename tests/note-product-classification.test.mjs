@@ -66,7 +66,7 @@ test('一次PDFの自動配線は収録年度・科目を守り、収録外は�
   for (const p of result.covered) { assert.equal(p.id, 'pe1-takuitsu-pdf'); assert.equal(p.top, p.id); }
   for (const p of result.outside) {
     assert.equal(p.id, null, p.s);
-    assert.equal(p.top, p.s.includes('r08') ? null : 'pe1-anki-note', p.s);
+    assert.equal(p.top, 'pe1-anki-note', p.s);
   }
   assert.deepEqual(result.career, { inline: [] });
   assert.equal(result.guide, 'pe1-anki-note');

@@ -476,8 +476,8 @@ function buildPeFirstStageDataset({ exam, examLabel, srcPath }) {
     count: questions.filter((q) => q.subject === subject).length,
   }));
   const unscored = questions.filter((q) => q.correct == null);
-  if (questions.length !== 1830 || unscored.length !== 4) {
-    throw new Error(`pe-first-stage: ${questions.length}問 / 採点対象外${unscored.length}問（期待 1830 / 4）`);
+  if (questions.length !== 1945 || unscored.length !== 4) {
+    throw new Error(`pe-first-stage: ${questions.length}問 / 採点対象外${unscored.length}問（期待 1945 / 4）`);
   }
   if (new Set(questions.map((q) => q.id)).size !== questions.length) {
     throw new Error('pe-first-stage: 問題IDが重複しています');
@@ -495,12 +495,12 @@ function buildPeFirstStageDataset({ exam, examLabel, srcPath }) {
   if (unscored.some((q) => !expectedUnscored.has(q.id)) || [...expectedUnscored].some((id) => !unscored.some((q) => q.id === id))) {
     throw new Error(`pe-first-stage: 採点対象外IDが想定外 ${unscored.map((q) => q.id).join(', ')}`);
   }
-  const expectedSubjects = { basic: 470, aptitude: 240, construction: 560, 'water-supply': 560 };
+  const expectedSubjects = { basic: 500, aptitude: 255, construction: 595, 'water-supply': 595 };
   if (subjects.some(({ subject, count }) => count !== expectedSubjects[subject])) {
     throw new Error(`pe-first-stage: 科目件数が想定外 ${subjects.map(({ subject, count }) => `${subject}=${count}`).join(', ')}`);
   }
   // 1 回分＝基礎・適性・専門 2 部門（H23・H24 は基礎が 25 問）
-  if (years.length !== 16 || years.some(({ year, count }) => count !== (['h23', 'h24'].includes(year) ? 110 : 115))) {
+  if (years.length !== 17 || years.some(({ year, count }) => count !== (['h23', 'h24'].includes(year) ? 110 : 115))) {
     throw new Error(`pe-first-stage: 年度件数が想定外 ${years.map(({ year, count }) => `${year}=${count}`).join(', ')}`);
   }
   return {

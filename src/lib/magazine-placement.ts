@@ -1019,16 +1019,16 @@ function resolvePlacementRaw(
     return { top: slot('cd-takuitsu-98-pdf', slug, 'top'), inline: [] };
   }
 
-  // 旧年度・再試験は560問PDFの収録外。年度に依存しない要点整理へ案内する。
-  if (/^pe-first-stage-(h(?:2[3-9]|30)|r01-retry)-(basic|aptitude|construction)$/.test(slug)) {
+  // 旧年度・再試験・令和8年度は560問PDF（令和元〜7年度）の収録外。年度に依存しない要点整理へ案内する。
+  if (/^pe-first-stage-(h(?:2[3-9]|30)|r01-retry|r08)-(basic|aptitude|construction)$/.test(slug)) {
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [] };
   }
   // 上下水道・水産の専門教材は未発売。全部門共通の基礎・適性だけを対象として案内する。
-  if (/^pe-first-stage-(?:(?:h(?:2[3-9]|30)|r0[1-7](?:-retry)?)-water-supply|guide-water-supply-subject)$/.test(slug)) {
+  if (/^pe-first-stage-(?:(?:h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-water-supply|guide-water-supply-subject)$/.test(slug)) {
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [],
       scopeNotice: '基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、上下水道の専門科目は含みません。' };
   }
-  if (/^pe-first-stage-(?:h(?:2[3-9]|30)|r0[1-7](?:-retry)?)-fisheries$/.test(slug)) {
+  if (/^pe-first-stage-(?:h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-fisheries$/.test(slug)) {
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [],
       scopeNotice: '基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、水産部門の専門科目は含みません。' };
   }
