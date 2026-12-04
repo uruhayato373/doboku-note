@@ -17,19 +17,21 @@ const C_SUBJECT_ORDER = ['c-06', 'c-04', 'c-05', 'c-02', 'c-11', 'c-01', 'c-03',
 
 /**
  * 系列の順と公開の期限。先頭から枠を使う（出す本の範囲は strategy.md §2）。
- * 0: 測量士・測量士補（2026-12-02 運営者の指示で先頭。試験 5/16 の前に出し切る）→ 1: 建設部門二次（売上の約 8 割。週に 1 科目の 2 巻） → 2: 土木一次 → 3: 総監択一 → 4: 土木二次
+ * 0: 測量士・測量士補（2026-12-02 運営者の指示で先頭。試験 5/16 の前に出し切る。過去問は 2026-12-04 に R06〜R08・R04〜R05 の 2 巻に分け、どの本も新しい年度の巻から出す）→ 1: 建設部門二次（売上の約 8 割。週に 1 科目の 2 巻） → 2: 土木一次 → 3: 総監択一 → 4: 土木二次
  * 土木二次の今出せる 2 冊（i-03・i-04）は 2026-12-04 の運営者決定で先行をやめ、土木二次の系列に戻した（試験 10 月・期限 8 月末に間に合い、空いた 2 枠で建設部門二次が 1 週早まる）
  * 予定の無い系列・巻は並ばない
  */
 export const KINDLE_QUEUE_GROUPS = [
   // qualification-ssot: allow 公開順の系列の表示名（資格名の写しではない）
-  { key: 'surveyor', label: '測量士・測量士補', match: /^s-\d\d$/, deadline: '2027-03-31' },
+  { key: 'surveyor', label: '測量士・測量士補', match: /^s-\d\d(-r\d{4})?$/, deadline: '2027-03-31' },
   // qualification-ssot: allow 公開順の系列の表示名（資格と区分と科目群をまとめた呼び名で、資格名の写しではない）
   { key: 'pe-construction', label: '技術士 建設部門二次', match: /^c-\d\d-r\d{4}$/, deadline: '2027-05-31' },
   { key: 'civil-first', label: '土木 第1次検定', match: /^e-\d\d-r\d{4}$/, deadline: '2027-05-31' },
   { key: 'cem', label: '総監 択一', match: /^b-[rh]\d/, deadline: '2027-05-31' },
   { key: 'civil-second', label: '土木 第2次検定', match: /^[ij]-/, deadline: '2027-08-31' },
 ]
+
+const SURVEYOR_GROUP = KINDLE_QUEUE_GROUPS.findIndex((g) => g.key === 'surveyor')
 
 const addDays = (date, n) => new Date(Date.parse(`${date}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10)
 /** その日を含む枠の週の始まり（日曜） */
@@ -55,6 +57,8 @@ export function publishQueue(books) {
   return (books ?? []).filter(isQueued).sort((a, b) => {
     const [ra, rb] = [rank(a), rank(b)]
     for (let i = 0; i < ra.length; i++) if (ra[i] !== rb[i]) return ra[i] - rb[i]
+    // 測量士は本をまたいで新しい年度の巻から（測量士補と午前の R06〜R08 を先に揃える）。年度の無い巻（午後）はその後
+    if (ra[0] === SURVEYOR_GROUP) return startYear(b.id) - startYear(a.id) || a.id.localeCompare(b.id, 'en', { numeric: true })
     // 同じ元の本の中は新しい年度から。年度の無い id（土木二次）は id の順
     return seriesOf(a.id).localeCompare(seriesOf(b.id)) || startYear(b.id) - startYear(a.id) || a.id.localeCompare(b.id, 'en', { numeric: true })
   })

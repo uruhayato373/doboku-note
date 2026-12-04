@@ -23,6 +23,10 @@ test('建設部門二次は施工計画（c-06）から。科目の中は新し�
   assert.deepEqual(publishQueue([volume('c-04-r0608'), volume('c-06-r0305'), volume('c-06-r0608')]).map((b) => b.id), ['c-06-r0608', 'c-06-r0305', 'c-04-r0608'])
 })
 
+test('測量士は本をまたいで新しい年度の巻から。年度の無い午後は最後', () => {
+  assert.deepEqual(publishQueue([volume('s-03'), volume('s-02-r0405'), volume('s-01-r0405'), volume('s-02-r0608'), volume('s-01-r0608')]).map((b) => b.id), ['s-01-r0608', 's-02-r0608', 's-01-r0405', 's-02-r0405', 's-03'])
+})
+
 test('年号をまたぐ系列も新しい年度から（令和が平成より先）', () => {
   assert.deepEqual(publishQueue([volume('b-h2628'), volume('b-h29r01'), volume('b-r0204')]).map((b) => b.id), ['b-r0204', 'b-h29r01', 'b-h2628'])
 })

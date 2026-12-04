@@ -291,13 +291,13 @@
         ]
       },
       {
-        "match": "^s-01$",
+        "match": "^s-01(-r\\d{4})?$",
         "cells": [
           "assistant-surveyor:written"
         ]
       },
       {
-        "match": "^s-0[23]$",
+        "match": "^s-0[23](-r\\d{4})?$",
         "cells": [
           "surveyor:written"
         ]

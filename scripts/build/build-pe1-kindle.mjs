@@ -127,6 +127,9 @@ async function preprocess(body, articleDir, images, imageSrc) {
   out = out.replace(/^import [^\n]*from ['"][^'"\n]+['"];?[ \t]*\n?/gm, '')
   out = out.replace(/^## 論点の出題傾向\n[\s\S]*?(?=^## |(?![\s\S]))/m, '')
   out = out.replace(/^[^\n]*解答速報[^\n]*\n?/gm, '')
+  // 分野別の出題傾向のガイドへ送る段落（「…5年で3回以上出た論点は[…の出題傾向](/exam/…)にまとめています。」）も同じ扱い。
+  // 年度で分けた巻では「5年」が誤りになり、行き先も本の中に無い（2026-12-04 測量士の分冊の QA で検出）
+  out = out.replace(/^[^\n]*\[[^\]\n]*出題傾向\]\(\/[^)\n]*\)[^\n]*\n?/gm, '')
   // 関連記事の導線（サイトの別ページへのリンク集）。Kindle では行き先が無いので除く（2026-11-28 に g-01 の元記事へ入り、ビルドが止まった）
   out = out.replace(/<SeeAlso[\s\S]*?\/>/g, '')
   // CareerAffiliate（転職アフィリの広告枠）はサイト専用。未処理だと生 JSX が本文に露出し、
