@@ -66,7 +66,7 @@
 ## 🔴 高 — 重要度が高い
 
 ### [DN-1393] 毎日の予約のショート承認の commit が台帳の遷移（draft → rendered）で develop のゲートを落とす
-タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-05]
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-05] [進行中]
 
 要約: 日次予約のショート承認が台帳の遷移検査で develop を赤くする（赤の時間の主因）
 **起点**: 2026-12-05 の DN-0998 の計測（`npm run ci:stats -- --limit 500 --failures`・12/02〜12/04）。develop のゲートの失敗 5 回のうち 4 回が content-registry で、どれも `scripts/youtube/youtube-daily-release.mjs` の「ショート … を方針で承認し、非公開で投稿する」の commit（044c8e83d・37719494d・cbcade2b0・157f5a918）。失敗の中身は `R07 …/youtube.short.point-okiba-2: draft → rendered は遷移に無い`（`config/content-registry.json` の transitions）。直後の「Record verified YouTube publication state」で戻るので、develop が赤になる時間の主な原因になっている（12/02〜04 で赤 188.9 分・目標は 1 日 60 分以下）。
@@ -77,7 +77,7 @@
 3. 専用の worktree の commit で pre-commit が content-registry を当てていない理由を確かめ、当たるようにする。
 
 **完了条件**: 次の毎日の予約の commit で develop のゲートが content-registry で落ちない。回帰テストで、承認の commit の遷移が transitions を通ることを確かめる。
-
+- 進み（2026-12-05）: 経路は承認の CLI が qa_passed → approved → rendered と正しく進めているが、毎日の予約は 1 回の commit・push にまとめ、CI は push の前後（REGISTRY_BASE）で比べるので draft → rendered に見えていた。段ごとに commit しても同じ push に入れば落ちるため、R07 を「transitions をたどって行き着けるなら経路を INFO に出して通す・行き着けない遷移だけ FAIL」に直した（`transitionPath`。途中の承認と最後の状態の証拠は状態の必須欄の検査が見る）。pre-commit は比較元を持たないので遷移は CI だけが見る（3 の答え）。落ちた比較元 64db67313 で、修正前 FAIL → 修正後 PASS。残り: マージ後の毎日の予約で develop のゲートが content-registry で落ちないことの確認。
 
 ### [DN-1392] Kindle 建設部門二次の分冊の効果を、施工計画・土質及び基礎で確かめて続けるか決める
 タグ: [領域:商品] [時期:2027-01] [種類:意思決定] [起票:2026-12-04] [期日:2027-01-16]
