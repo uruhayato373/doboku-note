@@ -1799,10 +1799,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-keitou-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-keitou-1",
       "relatedTo": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-keitou-1/video",
+        "cover": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-keitou-1/cover",
+        "contact-sheet": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-keitou-1/contact-sheet",
+        "subtitles": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-keitou-1/subtitles"
+      },
+      "publishAt": "2026-12-07T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-04T22:05:10.405Z",
+          "digest": "4e5f3558712720a302178d6e5142162cdfa391b3932c469a87a07657d1ca0891"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-04T22:05:10.405Z",
+        "contentSha256": "37ec0649858fa448da131620e09babeeef5f6e1a034126e28a2c8d1bdd71c254"
+      },
+      "times": {
+        "rendered": "2026-12-04T22:05:10.593Z"
+      }
     },
     {
       "id": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2",
