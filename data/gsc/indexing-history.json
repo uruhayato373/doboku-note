@@ -2975,6 +2975,35 @@
         "/exam/pe-comprehensive-management/keywords/labor-tribunal-act",
         "/exam/pe-comprehensive-management/keywords/sexual-harassment"
       ]
+    },
+    {
+      "runId": "2026-12-03T22-50-43Z",
+      "collectedAt": "2026-12-03T22:50:43.382Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 10,
+      "accepted": 1,
+      "alreadyIndexed": 9,
+      "unreadable": 0,
+      "slugs": [
+        "/standards/kinki/hikkei/chapters/4-7",
+        "/standards/kyushu/hikkei-common-08/chapters/2-1",
+        "/standards/kyushu/management-manual/chapters/4-1",
+        "/standards/kyushu/management-manual/chapters/4-3",
+        "/standards/kyushu/management-manual/chapters/5-2",
+        "/standards/kyushu/management-manual/chapters/5-7",
+        "/standards/mlit/sekou-kanri-kijun/chapters/9-7",
+        "/standards/tohoku/reference/chapters/35-1",
+        "/standards/tohoku/special/chapters/10-4",
+        "/exam/pe-comprehensive-management/keywords/pollution-control-manager"
+      ],
+      "acceptedSlugs": [
+        "/exam/pe-comprehensive-management/keywords/pollution-control-manager"
+      ]
     }
   ]
 }

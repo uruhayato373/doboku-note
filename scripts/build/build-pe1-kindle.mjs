@@ -127,6 +127,9 @@ async function preprocess(body, articleDir, images, imageSrc) {
   out = out.replace(/^import [^\n]*from ['"][^'"\n]+['"];?[ \t]*\n?/gm, '')
   out = out.replace(/^## 論点の出題傾向\n[\s\S]*?(?=^## |(?![\s\S]))/m, '')
   out = out.replace(/^[^\n]*解答速報[^\n]*\n?/gm, '')
+  // 分野別の出題傾向のガイドへ送る段落（「…5年で3回以上出た論点は[…の出題傾向](/exam/…)にまとめています。」）も同じ扱い。
+  // 年度で分けた巻では「5年」が誤りになり、行き先も本の中に無い（2026-12-04 測量士の分冊の QA で検出）
+  out = out.replace(/^[^\n]*\[[^\]\n]*出題傾向\]\(\/[^)\n]*\)[^\n]*\n?/gm, '')
   // 関連記事の導線（サイトの別ページへのリンク集）。Kindle では行き先が無いので除く（2026-11-28 に g-01 の元記事へ入り、ビルドが止まった）
   out = out.replace(/<SeeAlso[\s\S]*?\/>/g, '')
   // CareerAffiliate（転職アフィリの広告枠）はサイト専用。未処理だと生 JSX が本文に露出し、
@@ -314,7 +317,7 @@ const EPUB_CSS = `
 body { font-family: serif; line-height: 1.7; margin: 0 4%; }
 h1 { font-size: 1.5em; line-height: 1.4; margin: 1em 0 0.8em;
   border-bottom: 3px solid #1d5a8a; padding-bottom: 0.3em; color: #0c3a5e; }
-h2 { font-size: 1.15em; margin: 1.4em 0 0.6em; padding: 0.3em 0.5em;
+h2 { font-size: 1.15em; margin: 0 0 0.6em; padding: 0.3em 0.5em;
   background: #e8f0f7; border-left: 4px solid #1d5a8a; color: #0c3a5e;
   break-before: page; page-break-before: always; }
 h3 { font-size: 1.05em; margin: 1.2em 0 0.5em; color: #0c3a5e; }
@@ -343,7 +346,7 @@ blockquote { margin: 0.4em 0 0.8em; padding: 0.2em 0.8em; border-left: 3px solid
 .cover-title .author { margin-top: 3em; font-size: 1.1em; }
 .front { margin-top: 2em; }
 .front h1 { border-bottom: none; }
-.front h2 { break-before: auto; page-break-before: auto; }
+.front h2 { break-before: auto; page-break-before: auto; margin-top: 1.4em; }
 .credit { font-size: 0.9em; color: #444; line-height: 1.9; }
 hr { border: none; border-top: 1px solid #ddd; margin: 1em 0; }
 `

@@ -65,6 +65,14 @@
 
 ## 🔴 高 — 重要度が高い
 
+### [DN-1392] Kindle 建設部門二次の分冊の効果を、施工計画・土質及び基礎で確かめて続けるか決める
+タグ: [領域:商品] [時期:2027-01] [種類:意思決定] [起票:2026-12-04] [期日:2027-01-16]
+
+起点: 2026-12-04 運営者決定で出す順を組み直した（測量士 3 巻 → 建設部門二次を施工計画から → 総監択一 → 土木二次。kindle-schedule.mjs）。施工計画（c-06-r0608 12/14・c-06-r0305 12/21）と土質及び基礎（c-04-r0608 12/21・c-04-r0305 12/28）が先に出る。
+やること: 2027-01-16 前後に運営者が weekly-collect --only kdp で取り直した data/kdp/royalties.json を読み、2 科目の受取（分冊 2 巻＋今の本＋1 年の巻の合計）を分ける前（2026-09〜11 の月平均。c-06 は 11 月だけ突出しているので 3 か月で見る）と比べる。content/kindle/strategy.md §4「分冊の見直し」に従い、落ちていれば残りの科目の公開と販売停止を止めて運営者に諮る。
+完了条件: 比べた数字と、続ける／止めるの判断が strategy.md か判断記録に書かれている。
+
+
 ### [DN-1384] 基準書を国交省版の正本・番号の URL にした変更を本番に出したあと、旧 URL の着地と検索の変化を確かめる
 タグ: [インフラ・計測] [領域:サイト] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-03]
 
@@ -281,6 +289,15 @@
 
 
 ## 🟡 中 — 重要度が中くらい
+
+### [DN-1390] 通常動画 4 本（10〜15分の看板・思考系）を VOICEVOX・rclone を入れて在庫まで仕上げる
+タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-12-04] [期日:2026-12-15]
+
+- 起点: 2026-12-04、10〜15分の看板・思考系の通常動画 4 本（c1-keiken-omoikomi-top3・c2-niji-gakka-mihon・c1-keiken-shudai-rireki・c1-ichiji-derujun-tokuten）を video-factory（stock: true）に回した。画像 174 枚は生成・監査とも合格し、Drive vault へ写した（台帳は f806a371b）。描画の段で、この Mac（/Users/mini）に VOICEVOX エンジン（~/voicevox_engine/macos-arm64/run）が無く 4 本とも produce で止まった。採用表紙 4 枚の Drive の --cloud 照合も rclone が無く未了（commit 前の youtube-cover-handoff が止める）。
+- 退避: パックの変更（storyboard・cover-design・新規 pop-image.json）は .tmp/handoff/2026-12-04-longform-4packs.patch（git apply で戻す）。画像の実体は .tmp/media/<資格>/<作品>/work/ と Drive vault。
+- やること: (1) 運営者が rclone（curl https://rclone.org/install.sh | sudo bash → rclone config create doboku-gdrive drive）と VOICEVOX を入れる (2) git apply でパッチを戻す (3) 表紙 4 枚を drive-vault-sync --group content-media --verify --deep --cloud --commit --paths-file で登録 (4) Workflow video-factory を 4 本・from なし・stock: true で回し直す（画像は plan.json の合格を引き継ぐので作り直さない見込み）
+- 完了条件: 4 本が在庫（関門通過・commit）に入り、check-youtube-cover-handoff が通る。公開予定の 1 本目は 2026-12-22（年間計画 y27-c1-mindset-keiken-1・ready 12-15）。
+
 
 
 ### [DN-1382] 基準書の章のタイトル・説明を、GSC の検索語に合わせて直す（鍵の登録後）
@@ -2356,6 +2373,12 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
+
+### [DN-1391] KDP レポートの通貨行が読めず marketplaces が null で記録される（11/30 以降）
+タグ: [領域:商品] [種類:不具合] [起票:2026-12-04]
+
+scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 変更の可能性）」の WARN。2026-11 と 2026-12 の royalties.json は marketplaces:null（10 月までは日本/JPY の行あり）。書籍別 87/87 冊・合計・KENP ページの照合は通っているので金額は影響なし。--dump で生テキストを取り、通貨行のパターンを較正する。完了条件: 次回取得で WARN が出ず marketplaces が記録される。
+
 
 
 

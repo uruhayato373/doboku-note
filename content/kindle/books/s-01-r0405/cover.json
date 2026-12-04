@@ -1,7 +1,7 @@
 {
-  "bookId": "s-02",
-  "adoptedImage": "content/kindle/books/s-02/pop-image.json",
-  "kicker": "測量士 午前",
+  "bookId": "s-01-r0405",
+  "adoptedImage": "content/kindle/books/s-01-r0405/pop-image.json",
+  "kicker": "測量士補",
   "titleLines": [
     {
       "text": "過去問",
@@ -13,22 +13,22 @@
     }
   ],
   "subLines": [
-    "令和4〜8年度 全140問"
+    "令和4〜5年度 全56問"
   ],
   "brand": "doboku-note",
   "pop": {
-    "exam": "surveyor",
-    "kicker": "測量士 午前",
+    "exam": "assistant-surveyor",
+    "kicker": "測量士補",
     "title": "過去問",
     "titleSub": "完全解説",
     "badge": [
-      "令和4〜8",
-      "午前"
+      "令和4〜5",
+      "択一"
     ],
-    "redBand": "令和4〜8年度 本試験の全問を収録",
-    "navyBand": "午前 択一式 全140問",
+    "redBand": "令和4〜5年度 本試験の全問を収録",
+    "navyBand": "択一式 全56問",
     "scene": "トータルステーションとGNSSで測量する屋外の現場",
-    "reference": "scripts/kindle-dist/c-05.jpg",
+    "reference": "scripts/kindle-dist/s-01-r0608.jpg",
     "footer": "測量士・技術士が制作"
   }
 }

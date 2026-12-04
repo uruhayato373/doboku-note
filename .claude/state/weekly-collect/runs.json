@@ -1728,6 +1728,34 @@
       ],
       "commit": {},
       "leftover": []
+    },
+    {
+      "phase": "only",
+      "only": "kdp",
+      "host": "DAISUKEnoMac-mini.local",
+      "startedAt": "2026-12-04T04:38:08.244Z",
+      "finishedAt": "2026-12-04T04:41:13.508Z",
+      "stages": [
+        {
+          "id": "kdp",
+          "title": "KDP のロイヤリティ",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "kdp-report-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 174
+        }
+      ],
+      "commit": {},
+      "leftover": []
     }
   ]
 }

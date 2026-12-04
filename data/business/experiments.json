@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T22:31:48.660Z",
+  "updated_at": "2026-12-04T11:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -1811,6 +1811,28 @@
           "salesLedgerThrough": "2026-11-18",
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:16.374Z",
+          "specHash": "d28a7d59daa2",
+          "metric": "sales.revenue",
+          "pre": {
+            "startDate": "2026-08-20",
+            "endDate": "2026-09-16",
+            "value": 0,
+            "volume": 0
+          },
+          "post": {
+            "startDate": "2026-09-17",
+            "endDate": "2026-11-30",
+            "value": 32860,
+            "volume": 13
+          },
+          "complete": true,
+          "salesLedgerThrough": "2026-11-29",
+          "deltaPct": null,
+          "verdictHint": "target-missed"
         }
       ],
       "history": [
@@ -3094,6 +3116,28 @@
           "salesLedgerThrough": "2026-11-18",
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:16.374Z",
+          "specHash": "8bf703a65759",
+          "metric": "sales.revenue",
+          "pre": {
+            "startDate": "2026-09-08",
+            "endDate": "2026-10-05",
+            "value": 0,
+            "volume": 0
+          },
+          "post": {
+            "startDate": "2026-10-06",
+            "endDate": "2026-11-29",
+            "value": 66120,
+            "volume": 19
+          },
+          "complete": true,
+          "salesLedgerThrough": "2026-11-29",
+          "deltaPct": null,
+          "verdictHint": "target-met"
         }
       ],
       "history": [
@@ -9949,6 +9993,27 @@
           "complete": false,
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:17.258Z",
+          "specHash": "f1f7a25df97f",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 11.6,
+            "volume": 33
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
+            "value": 4,
+            "volume": 1
+          },
+          "complete": false,
+          "deltaPct": -65.5,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -10126,6 +10191,27 @@
           "post": {
             "startDate": "2026-11-04",
             "endDate": "2026-11-23",
+            "value": null,
+            "volume": 0
+          },
+          "complete": false,
+          "deltaPct": null,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:18.360Z",
+          "specHash": "d5c7c2ad533d",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 14.7,
+            "volume": 18
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
             "value": null,
             "volume": 0
           },
@@ -10314,6 +10400,27 @@
           },
           "complete": false,
           "deltaPct": -19.7,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:19.389Z",
+          "specHash": "1ad8bd757b35",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 13.2,
+            "volume": 24
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
+            "value": 11.7,
+            "volume": 35
+          },
+          "complete": false,
+          "deltaPct": -11.4,
           "verdictHint": "in-progress"
         }
       ]
@@ -10909,6 +11016,27 @@
           "complete": false,
           "deltaPct": -68.3,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:20.073Z",
+          "specHash": "31cfe26bb7fa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 13.9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "value": 4.7,
+            "volume": 95
+          },
+          "complete": false,
+          "deltaPct": -66.2,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11085,6 +11213,27 @@
           "complete": false,
           "deltaPct": -35.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:21.543Z",
+          "specHash": "468d433eddfa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 14.4,
+            "volume": 16
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "value": 8.3,
+            "volume": 11
+          },
+          "complete": false,
+          "deltaPct": -42.4,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11233,6 +11382,27 @@
           "complete": false,
           "deltaPct": 13,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:22.992Z",
+          "specHash": "eb944b78c4da",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 6.9,
+            "volume": 15
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "value": 7.8,
+            "volume": 6
+          },
+          "complete": false,
+          "deltaPct": 13,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11342,7 +11512,7 @@
       "created_at": "2026-11-16",
       "started_at": "2026-11-16",
       "next_check_date": "2026-12-14",
-      "updated_at": "2026-11-15T22:38:59.071Z",
+      "updated_at": "2026-12-04T11:00:00.000Z",
       "businessContext": {
         "qualification": "all",
         "readerNeed": "記事を読み進めながら、次に読む記事や転職の選択肢に自然に気づきたい",
@@ -11370,6 +11540,9 @@
           "event": "implemented",
           "change": "目次を本文の上へ・右の欄の下に続く束（#1619）、本文末の回遊のサムネイル化（#1620）、基準書・資格トップの右の欄（段 3）。本番反映は main への deploy 後"
         }
+      ],
+      "actions": [
+        "2026-12-04: EXP-071 で本文中の転職バナーを外す（運営者判断）。affiliate_cta_impression の +50% は EXP-071 の本番反映の前日までの窓で読む"
       ]
     },
     {
@@ -11381,7 +11554,7 @@
       "status": "running",
       "created_at": "2026-11-23",
       "next_check_date": "2027-01-06",
-      "updated_at": "2026-12-01T22:09:59.000Z",
+      "updated_at": "2026-12-04T11:00:00.000Z",
       "businessContext": {
         "qualification": "all",
         "readerNeed": "広告で読み進めを邪魔されずに、問題と解説を続けて読みたい",
@@ -11410,7 +11583,10 @@
           "summary": "2026-12-02 に開始（運営者の指示）。AdSense の「サイトごと」で自動広告オン・ページ内のバナー広告オン・サイドレール広告オフを画面で確認した（変更はしていない。いつ設定されたかは画面から分からないので、確認した日を基準日にした）。前後 28 日で比べ、2027-01-06 に判定する。比べる前の期間は 2026-11-04〜12-01（#1720 の本番反映 11/26 を含む点に注意）"
         }
       ],
-      "started_at": "2026-12-02"
+      "started_at": "2026-12-02",
+      "actions": [
+        "2026-12-04: EXP-071（本文中の転職バナーの撤去）が事後窓に入る。反映日以降の RPM は自動広告と撤去の合算として読み、撤去の寄与は EXP-071 側で前後を比べる"
+      ]
     },
     {
       "id": "EXP-067",
@@ -11582,7 +11758,7 @@
       "hypothesis": "/exam/civil-construction-1/guide/public-engineer-salary-table は 2 語が11〜30位（最良 13.1 位・表示 49）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 2 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-12-02",
       "searchStrategy": {
         "cluster": "career",
@@ -11631,7 +11807,8 @@
         "lagDays": 3,
         "direction": "decrease",
         "minEffect": 0.1,
-        "minVolume": 10
+        "minVolume": 10,
+        "anchor": "2026-12-02"
       },
       "history": [
         {
@@ -11643,13 +11820,60 @@
           "event": "implemented",
           "commit": "c4e5869654e8",
           "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
+        },
+        {
+          "at": "2026-12-04T10:31:15.030Z",
+          "event": "deployed",
+          "commit": "c4e5869654e8",
+          "deploy": {
+            "id": 46845229286,
+            "sha": "29edbd61bb917c3ec146e0df6a76fd6dd2bcde3a",
+            "at": "2026-12-02T08:59:20Z",
+            "url": "https://github.com/uruhayato373/doboku-note/actions/runs/46845229286"
+          }
         }
       ],
       "implementation": {
         "commit": "c4e5869654e8",
         "at": "2026-12-02",
         "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
-      }
+      },
+      "started_at": "2026-12-02",
+      "next_check_date": "2027-01-05"
+    },
+    {
+      "id": "EXP-071",
+      "title": "記事本文の中の転職バナーを外し（転職記事は残す）、空いた場所を AdSense の自動広告に任せて、ページあたりの AdSense 収益を上げる",
+      "hypothesis": "本文中の転職バナー（article-banner の 1〜3 枚目・基準書の本文中 3 枚）は 28 日で過去問ページだけで表示約 3.5 万・クリック 21（約 0.06%）、基準書はクリック 0 で、A8 の確定は 2026-11 で ¥100 だった。一方 AdSense は 1 週で推定約 ¥1,330（自動広告が 85%・過去問系の RPM 約 ¥50）。本文の転職バナーを外せば本文の区切りが自動広告のページ内広告に渡り、閲覧 1,000 回あたりの AdSense 収益が上がる。転職の発生は、押されている面（右の欄・ツール・トップ・資格トップ・転職記事の本文）を残すので減らない",
+      "target_metric": "AdSense 推定収益（business-direction の adsenseRevenue）と、data/ga4/reports の page-adsense の閲覧 1,000 回あたりの収益（過去問系・全体）。守る指標は note_cta_click の閲覧あたりの率・1 セッションあたりのページ数・A8 の転職の発生件数",
+      "target_delta": "本番反映から 28 日で、閲覧 1,000 回あたりの AdSense 収益が反映前（2026-12-02〜反映の前日・自動広告に置き換えた後）より 10% 以上高い。note_cta_click の率と 1 セッションあたりのページ数の低下は 5% 以内。転職の発生は月 1 件を下回らない（今の水準）。届かなければ本文の転職バナーを戻すかを月次で決める",
+      "status": "proposed",
+      "created_at": "2026-12-04",
+      "next_check_date": "2027-01-05",
+      "businessContext": {
+        "qualification": "all",
+        "readerNeed": "広告で読み進めを邪魔されずに、問題と解説を続けて読みたい",
+        "verifiedGap": "本文中の転職バナーは表示が多いのにほとんど押されず（GA4 2026-10-30〜11-26 の affiliate-by-page）、同じ場所は自動広告のほうが閲覧あたりの収益が大きい。2026-11-15 の「バナーをできるだけ多く」（DN-1214/1215）を本文に限って戻す（2026-12-04 運営者判断）",
+        "metricId": "adsenseRevenue",
+        "reviewRecord": "data/business/records/review-2026-11-30T21-29-22-167Z-96051cfd-a794-479a-abb0-41c15c11384b.json"
+      },
+      "baseline": {
+        "measured_at": "2026-12-04",
+        "source": "data/ga4/reports/2026-11-27.json の adUnit-adsense・page-adsense（2026-11-20〜11-26）と affiliate-by-page（2026-10-30〜11-26）",
+        "adsenseWeeklyRevenueYen": 1326,
+        "pastExamRpmYen": 50,
+        "inbodyAffiliateImpressionsPastExam": 35189,
+        "inbodyAffiliateClicksPastExam": 21,
+        "note": "2026-11-20〜26 は本文の自動広告への置き換え（EXP-066・12/02）の前。判定の基準は 12/02〜反映の前日の値を CI の週次レポートから取り直す"
+      },
+      "actions": [
+        "config/affiliate-placements.json の本文中の面（article-banner / -2 / -3・standards-inline / -2 / -3）のルールを until で閉じ、転職記事（tags: career）がある資格（1級土木・技術士建設部門・RCCM ほか）は careerDoc only のルールを足して本文のバナーを残す（2級は既存の PL-0104〜0106 を残す）",
+        "右の欄・記事末・資格トップ・ツール・トップ・検索とトピックの右の欄の転職バナーは残す",
+        "EXP-066（本文の自動広告）と期間が重なるので、EXP-066 は反映日以降を両方の合算として読む。EXP-065 の転職の表示は反映の前日までの窓で読む",
+        "AdSense 管理画面の広告の負荷は今は変えない。2 週目の RPM を見て運営者が決める",
+        "本番反映の日を started_at にして running にする（/deploy の後）"
+      ],
+      "updated_at": "2026-12-04T11:00:00.000Z"
     }
   ]
 }

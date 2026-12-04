@@ -2907,7 +2907,7 @@
         "plans": [
           {
             "action": "unpublish",
-            "date": "2027-01-04",
+            "date": "2027-01-11",
             "note": "3 年ごとの 2 巻（c-04-r0305・c-04-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
           }
         ],
@@ -2946,7 +2946,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-28",
+            "date": "2027-01-04",
             "price": 1650
           }
         ],
@@ -2986,7 +2986,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "price": 1650
           }
         ],
@@ -3032,7 +3032,7 @@
           },
           {
             "action": "unpublish",
-            "date": "2026-12-21",
+            "date": "2027-01-04",
             "note": "令和7年度は c-04-r0608 に入る。2 巻が live になったら販売を止める"
           }
         ],
@@ -3126,7 +3126,7 @@
         "plans": [
           {
             "action": "unpublish",
-            "date": "2027-01-11",
+            "date": "2027-01-18",
             "note": "3 年ごとの 2 巻（c-05-r0305・c-05-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
           }
         ],
@@ -3165,7 +3165,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-04",
+            "date": "2027-01-11",
             "price": 1650
           }
         ],
@@ -3205,7 +3205,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-28",
+            "date": "2027-01-04",
             "price": 1650
           }
         ],
@@ -3251,7 +3251,7 @@
           },
           {
             "action": "unpublish",
-            "date": "2026-12-21",
+            "date": "2027-01-11",
             "note": "令和7年度は c-05-r0608 に入る。2 巻が live になったら販売を止める"
           }
         ],
@@ -3345,7 +3345,7 @@
         "plans": [
           {
             "action": "unpublish",
-            "date": "2027-01-18",
+            "date": "2027-01-04",
             "note": "3 年ごとの 2 巻（c-06-r0305・c-06-r0608）に分ける。2 巻が live になったのを本棚で確かめてから販売を止める。書名・副題は変えられないので原稿の差し替えはしない"
           }
         ],
@@ -3384,7 +3384,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-11",
+            "date": "2026-12-28",
             "price": 1650
           }
         ],
@@ -3424,7 +3424,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-01-04",
+            "date": "2026-12-21",
             "price": 1650
           }
         ],
@@ -6017,7 +6017,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-14",
+            "date": "2027-03-22",
             "price": 1650
           }
         ]
@@ -6063,7 +6063,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-21",
+            "date": "2027-03-29",
             "price": 1650
           }
         ]
@@ -6109,7 +6109,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-22",
+            "date": "2027-03-29",
             "price": 1650
           }
         ]
@@ -6155,7 +6155,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-29",
+            "date": "2027-04-05",
             "price": 1650
           }
         ]
@@ -6241,7 +6241,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-03-29",
+            "date": "2027-04-05",
             "price": 1650
           }
         ]
@@ -6979,7 +6979,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2027-04-05",
+            "date": "2027-04-12",
             "price": 1650
           }
         ]
@@ -7109,77 +7109,151 @@
       "memo": []
     },
     {
-      "id": "kindle-s-01",
+      "id": "kindle-s-01-r0405",
       "channel": "kindle",
       "qualification": "assistant-surveyor",
       "stage": "written",
       "series": "other",
       "tier": "book",
       "persona": null,
-      "order": 195,
+      "order": 198,
       "catalog": {
-        "id": "s-01",
-        "title": "測量士補 過去問完全解説【令和4〜8年度】",
-        "subtitle": "令和4〜8年度 全140問",
+        "id": "s-01-r0405",
+        "title": "測量士補 過去問完全解説【令和4〜5年度】",
+        "subtitle": "令和4〜5年度 全56問",
         "series": "S 測量士・測量士補 年度別",
         "seriesVolume": 1,
-        "priceJpy": 980,
+        "priceJpy": 1650,
         "royalty": 0.7,
         "status": "ready",
         "builder": "scripts/build/build-pe1-kindle.mjs",
-        "buildSpec": "content/kindle/books/s-01/spec.json",
-        "epub": "kindle-dist/s-01.epub",
-        "cover": "kindle-dist/s-01.jpg",
+        "buildSpec": "content/kindle/books/s-01-r0405/spec.json",
+        "epub": "kindle-dist/s-01-r0405.epub",
+        "cover": "kindle-dist/s-01-r0405.jpg",
         "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-07",
-            "price": 980
+            "date": "2026-12-14",
+            "price": 1650
           }
         ]
       },
       "members": [],
       "includes": [],
       "memo": [
-        "2026-12-02 試験 5/16 の前に出し切るため KDP の公開の順の先頭（kindle-schedule.mjs の surveyor 系列）"
+        "2026-12-04 運営者決定で R06〜R08 と R04〜R05 の 2 巻に分けた（strategy.md §1 の「年度で並ぶ本は分冊」）"
       ]
     },
     {
-      "id": "kindle-s-02",
+      "id": "kindle-s-01-r0608",
+      "channel": "kindle",
+      "qualification": "assistant-surveyor",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 199,
+      "catalog": {
+        "id": "s-01-r0608",
+        "title": "測量士補 過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 全84問",
+        "series": "S 測量士・測量士補 年度別",
+        "seriesVolume": 2,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/s-01-r0608/spec.json",
+        "epub": "kindle-dist/s-01-r0608.epub",
+        "cover": "kindle-dist/s-01-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2026-12-07",
+            "price": 1650
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-04 運営者決定で R06〜R08 と R04〜R05 の 2 巻に分けた（strategy.md §1 の「年度で並ぶ本は分冊」）"
+      ]
+    },
+    {
+      "id": "kindle-s-02-r0405",
       "channel": "kindle",
       "qualification": "surveyor",
       "stage": "written",
       "series": "other",
       "tier": "book",
       "persona": null,
-      "order": 196,
+      "order": 200,
       "catalog": {
-        "id": "s-02",
-        "title": "測量士 午前 過去問完全解説【令和4〜8年度】",
-        "subtitle": "令和4〜8年度 全140問",
+        "id": "s-02-r0405",
+        "title": "測量士 午前 過去問完全解説【令和4〜5年度】",
+        "subtitle": "令和4〜5年度 全56問",
         "series": "S 測量士・測量士補 年度別",
-        "seriesVolume": 2,
-        "priceJpy": 980,
+        "seriesVolume": 3,
+        "priceJpy": 1650,
         "royalty": 0.7,
         "status": "ready",
         "builder": "scripts/build/build-pe1-kindle.mjs",
-        "buildSpec": "content/kindle/books/s-02/spec.json",
-        "epub": "kindle-dist/s-02.epub",
-        "cover": "kindle-dist/s-02.jpg",
+        "buildSpec": "content/kindle/books/s-02-r0405/spec.json",
+        "epub": "kindle-dist/s-02-r0405.epub",
+        "cover": "kindle-dist/s-02-r0405.jpg",
         "version": "1.0",
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-07",
-            "price": 980
+            "date": "2026-12-14",
+            "price": 1650
           }
         ]
       },
       "members": [],
       "includes": [],
       "memo": [
-        "2026-12-02 試験 5/16 の前に出し切るため KDP の公開の順の先頭"
+        "2026-12-04 運営者決定で R06〜R08 と R04〜R05 の 2 巻に分けた（strategy.md §1 の「年度で並ぶ本は分冊」）"
+      ]
+    },
+    {
+      "id": "kindle-s-02-r0608",
+      "channel": "kindle",
+      "qualification": "surveyor",
+      "stage": "written",
+      "series": "other",
+      "tier": "book",
+      "persona": null,
+      "order": 201,
+      "catalog": {
+        "id": "s-02-r0608",
+        "title": "測量士 午前 過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 全84問",
+        "series": "S 測量士・測量士補 年度別",
+        "seriesVolume": 4,
+        "priceJpy": 1650,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/s-02-r0608/spec.json",
+        "epub": "kindle-dist/s-02-r0608.epub",
+        "cover": "kindle-dist/s-02-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2026-12-07",
+            "price": 1650
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-04 運営者決定で R06〜R08 と R04〜R05 の 2 巻に分けた（strategy.md §1 の「年度で並ぶ本は分冊」）"
       ]
     },
     {
@@ -7196,7 +7270,7 @@
         "title": "測量士 午後 記述式 分野別の解き方と過去問解説【令和4〜8年度】",
         "subtitle": "令和4〜8年度 必須No.1・選択No.2〜5と計算の型20",
         "series": "S 測量士・測量士補 年度別",
-        "seriesVolume": 3,
+        "seriesVolume": 5,
         "priceJpy": 1650,
         "royalty": 0.7,
         "status": "ready",
@@ -7208,7 +7282,7 @@
         "plans": [
           {
             "action": "publish",
-            "date": "2026-12-14",
+            "date": "2026-12-21",
             "price": 1650
           }
         ]
