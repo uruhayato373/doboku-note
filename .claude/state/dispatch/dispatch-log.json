@@ -11546,6 +11546,23 @@
       "commit": "ded8661ab0fc",
       "verification": "check-note-link-cards が通り、dev サーバーで 2 ページとも 3 枚のカードが画像付きで出ることを確かめた",
       "note": "合格パターン記事 2 本の次のステップに、集計記事 3 本ずつの NoteLink を足した（ded8661ab）"
+    },
+    {
+      "id": "DN-0500",
+      "at": "2026-12-05",
+      "task": "技術士一次試験 令和8年度（11/22）の解答速報ページを事前に用意し、公式正答の公開後すぐ埋める",
+      "tier": "high",
+      "kind": "制作",
+      "prevention": {
+        "type": "none",
+        "ref": "制作タスクで不具合の修正ではない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "975b4c48dc60",
+      "verification": "curl で本番5ページの h2 数と正答数が原稿の問題数と一致・check-production-ssr 2 URL 通過",
+      "note": "本番（c6ce0eec3）で令和8年度の5ページ（基礎30・適性15・建設35・上下水道35・水産35問）が HTTP 200・全見出しと正答で表示されることを確かめた。図の表示幅は tesseract が無く未計測（既定幅で表示）"
     }
   ]
 }
