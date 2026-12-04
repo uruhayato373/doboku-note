@@ -861,7 +861,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-okiba-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.json#shorts/point-okiba-2",
       "relatedTo": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -886,13 +886,38 @@
         "contentSha256": "184305d46dd5c538ea737e435650e315e3dc3a7a898c8c79186ce6daf2c0aa40"
       },
       "times": {
-        "rendered": "2026-12-03T23:35:44.182Z"
+        "rendered": "2026-12-03T23:35:44.182Z",
+        "uploaded": "2026-12-04T22:05:06.118Z"
       },
       "delivery": {
         "inputSha256": "3cccff6b1a7c3a246acb8d93564f1ad712f9bb2613eb12797b987e36c420b469",
         "marker": "dn-single-559c4066dc0a43e5178a6246be721298c2351bbf",
         "uploadRequestedAt": "2026-12-04T00:24:43.328Z",
-        "videoId": "OqHyjlF13kM"
+        "videoId": "OqHyjlF13kM",
+        "processedAt": "2026-12-04T22:05:05.337Z",
+        "thumbnailRequestedAt": "2026-12-04T22:05:06.140Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/OqHyjlF13kM/default.jpg?sqp=CIzyzNgG&rs=AOn4CLAN8CM8EF_370fsQjXqkWW0woAotg",
+          "https://i9.ytimg.com/vi/OqHyjlF13kM/mqdefault.jpg?sqp=CIzyzNgG&rs=AOn4CLCMHggdIj5M3ml41hOHJmBbvTWVeg",
+          "https://i9.ytimg.com/vi/OqHyjlF13kM/hqdefault.jpg?sqp=CIzyzNgG&rs=AOn4CLDpgXBJruHu0dwRV7UIaCaj-b3hnQ",
+          "https://i9.ytimg.com/vi/OqHyjlF13kM/sddefault.jpg?sqp=CIzyzNgG&rs=AOn4CLCIvg1qQXQA5u0peqCIhf_QipNixg",
+          "https://i9.ytimg.com/vi/OqHyjlF13kM/maxresdefault.jpg?sqp=CIzyzNgG&rs=AOn4CLCE60Iu2t5ylL_RCIYUy2vW11R52Q",
+          "https://i9.ytimg.com/vi/OqHyjlF13kM/sardefault.jpg?sqp=CIzyzNgG&rs=AOn4CLBLKSXeO5j-EXB4zta35soapg4zFQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-04T22:05:09.528Z"
+      },
+      "platform": {
+        "id": "OqHyjlF13kM",
+        "url": "https://www.youtube.com/watch?v=OqHyjlF13kM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.json#shorts/point-okiba-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-04T22:05:09.528Z"
       }
     },
     {
