@@ -543,7 +543,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-period-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-period-1",
       "relatedTo": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
       "idException": "imported-before-cutover",
@@ -595,13 +595,14 @@
       "platform": {
         "id": "EUcYqOdGKNE",
         "url": "https://www.youtube.com/watch?v=EUcYqOdGKNE",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-period-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-04T11:40:51.668Z"
         },
         "relatedVideoId": "a8q0a5RGzWI",
-        "desiredRelatedVideoId": "a8q0a5RGzWI"
+        "desiredRelatedVideoId": "a8q0a5RGzWI",
+        "publishedAt": "2026-12-04T08:30:25.000Z"
       },
       "thumbnail": {
         "status": "set",
