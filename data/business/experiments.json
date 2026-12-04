@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T22:31:48.660Z",
+  "updated_at": "2026-12-04T10:31:22.992Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -1811,6 +1811,28 @@
           "salesLedgerThrough": "2026-11-18",
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:16.374Z",
+          "specHash": "d28a7d59daa2",
+          "metric": "sales.revenue",
+          "pre": {
+            "startDate": "2026-08-20",
+            "endDate": "2026-09-16",
+            "value": 0,
+            "volume": 0
+          },
+          "post": {
+            "startDate": "2026-09-17",
+            "endDate": "2026-11-30",
+            "value": 32860,
+            "volume": 13
+          },
+          "complete": true,
+          "salesLedgerThrough": "2026-11-29",
+          "deltaPct": null,
+          "verdictHint": "target-missed"
         }
       ],
       "history": [
@@ -3094,6 +3116,28 @@
           "salesLedgerThrough": "2026-11-18",
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:16.374Z",
+          "specHash": "8bf703a65759",
+          "metric": "sales.revenue",
+          "pre": {
+            "startDate": "2026-09-08",
+            "endDate": "2026-10-05",
+            "value": 0,
+            "volume": 0
+          },
+          "post": {
+            "startDate": "2026-10-06",
+            "endDate": "2026-11-29",
+            "value": 66120,
+            "volume": 19
+          },
+          "complete": true,
+          "salesLedgerThrough": "2026-11-29",
+          "deltaPct": null,
+          "verdictHint": "target-met"
         }
       ],
       "history": [
@@ -9949,6 +9993,27 @@
           "complete": false,
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:17.258Z",
+          "specHash": "f1f7a25df97f",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 11.6,
+            "volume": 33
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
+            "value": 4,
+            "volume": 1
+          },
+          "complete": false,
+          "deltaPct": -65.5,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -10126,6 +10191,27 @@
           "post": {
             "startDate": "2026-11-04",
             "endDate": "2026-11-23",
+            "value": null,
+            "volume": 0
+          },
+          "complete": false,
+          "deltaPct": null,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:18.360Z",
+          "specHash": "d5c7c2ad533d",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 14.7,
+            "volume": 18
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
             "value": null,
             "volume": 0
           },
@@ -10314,6 +10400,27 @@
           },
           "complete": false,
           "deltaPct": -19.7,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:19.389Z",
+          "specHash": "1ad8bd757b35",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 13.2,
+            "volume": 24
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-11-30",
+            "value": 11.7,
+            "volume": 35
+          },
+          "complete": false,
+          "deltaPct": -11.4,
           "verdictHint": "in-progress"
         }
       ]
@@ -10909,6 +11016,27 @@
           "complete": false,
           "deltaPct": -68.3,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:20.073Z",
+          "specHash": "31cfe26bb7fa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 13.9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "value": 4.7,
+            "volume": 95
+          },
+          "complete": false,
+          "deltaPct": -66.2,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11085,6 +11213,27 @@
           "complete": false,
           "deltaPct": -35.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:21.543Z",
+          "specHash": "468d433eddfa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 14.4,
+            "volume": 16
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
+            "value": 8.3,
+            "volume": 11
+          },
+          "complete": false,
+          "deltaPct": -42.4,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11227,6 +11376,27 @@
           "post": {
             "startDate": "2026-11-12",
             "endDate": "2026-11-23",
+            "value": 7.8,
+            "volume": 6
+          },
+          "complete": false,
+          "deltaPct": 13,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-04T10:31:22.992Z",
+          "specHash": "eb944b78c4da",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 6.9,
+            "volume": 15
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-11-30",
             "value": 7.8,
             "volume": 6
           },
@@ -11582,7 +11752,7 @@
       "hypothesis": "/exam/civil-construction-1/guide/public-engineer-salary-table は 2 語が11〜30位（最良 13.1 位・表示 49）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 2 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-12-02",
       "searchStrategy": {
         "cluster": "career",
@@ -11631,7 +11801,8 @@
         "lagDays": 3,
         "direction": "decrease",
         "minEffect": 0.1,
-        "minVolume": 10
+        "minVolume": 10,
+        "anchor": "2026-12-02"
       },
       "history": [
         {
@@ -11643,13 +11814,26 @@
           "event": "implemented",
           "commit": "c4e5869654e8",
           "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
+        },
+        {
+          "at": "2026-12-04T10:31:15.030Z",
+          "event": "deployed",
+          "commit": "c4e5869654e8",
+          "deploy": {
+            "id": 46845229286,
+            "sha": "29edbd61bb917c3ec146e0df6a76fd6dd2bcde3a",
+            "at": "2026-12-02T08:59:20Z",
+            "url": "https://github.com/uruhayato373/doboku-note/actions/runs/46845229286"
+          }
         }
       ],
       "implementation": {
         "commit": "c4e5869654e8",
         "at": "2026-12-02",
         "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
-      }
+      },
+      "started_at": "2026-12-02",
+      "next_check_date": "2027-01-05"
     }
   ]
 }
