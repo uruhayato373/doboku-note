@@ -5,7 +5,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import {
-  approvalHash, idShapeIssues, loadRegistryConfig, parsePubId, pubIdOf, requiresApproval, visualDigest,
+  approvalHash, idShapeIssues, loadRegistryConfig, parsePubId, pubIdOf, requiresApproval, transitionPath, visualDigest,
 } from '../scripts/lib/content-registry.mjs';
 import { VOICEVOX_CREDIT_STATUSES, checkRegistry, voicevoxCreditIssues } from '../scripts/lib/content-registry-check.mjs';
 import { immutableConflict } from '../scripts/lib/drive-vault.mjs';
@@ -227,4 +227,24 @@ test('R13: 今の台帳は違反 0 件で、概要欄を照合した行が 1 件
   const r = checkRegistry(ROOT);
   assert.deepEqual(r.issues.filter((i) => i.code === 'R13' && i.severity === 'FAIL'), []);
   assert.ok(r.counts.voicevoxChecked > 0);
+});
+
+test('R07: 比較元から何段か進めた遷移は経路があれば通し、経路の無い遷移は止める（DN-1393）', () => {
+  const r = (publications, basePublications) => checkRegistry(ROOT, { cfg, reg: { works: [work()], publications, media: [] }, driveManifest: { entries: {} }, aiLedger: { figures: {} }, packs: new Map(), basePublications });
+  const transitionIssues = (res, sev) => res.issues.filter((i) => i.code === 'R07' && i.severity === sev && /→/.test(i.message));
+  // draft → qa_passed（1 段）は今までどおり何も出さない
+  assert.equal(transitionIssues(r([pub({ status: 'qa_passed' })], [pub({ status: 'draft' })]), 'INFO').length, 0);
+  // draft → approved（qa_passed を経る 2 段）は経路として INFO で読み、遷移の FAIL にしない
+  const multi = r([pub({ status: 'approved' })], [pub({ status: 'draft' })]);
+  assert.equal(transitionIssues(multi, 'FAIL').length, 0);
+  assert.match(transitionIssues(multi, 'INFO')[0].message, /draft → qa_passed → approved/);
+  // 経路の無い遷移（終端の stopped → draft）は止める
+  assert.equal(transitionIssues(r([pub({ status: 'draft' })], [pub({ status: 'stopped', stopReason: 'user-decision' })]), 'FAIL').length, 1);
+});
+
+test('transitionPath: 遷移表をたどった最短の経路を返し、行き着けなければ null', () => {
+  assert.deepEqual(transitionPath(cfg, 'draft', 'rendered', 'youtube'), ['draft', 'qa_passed', 'approved', 'rendered']);
+  assert.deepEqual(transitionPath(cfg, 'draft', 'draft'), ['draft']);
+  assert.equal(transitionPath(cfg, 'stopped', 'draft'), null);
+  assert.deepEqual(transitionPath(cfg, 'published', 'draft'), ['published', 'refresh_due', 'draft']);
 });
