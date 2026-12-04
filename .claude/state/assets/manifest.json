@@ -93795,6 +93795,94 @@
       "width": 1200,
       "height": 630,
       "srcHash": "d8882a845e835da7"
+    },
+    "scripts/kindle-dist/s-01-r0405.epub": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-01-r0405.epub",
+      "sha256": "fd98680664d0eb1f0f3fdda06de12face1c1487f77919bbda4e84ffdeba87003",
+      "bytes": 1019098,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.284Z"
+    },
+    "scripts/kindle-dist/s-01-r0608.epub": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-01-r0608.epub",
+      "sha256": "42ae547cd47794f72ff9650ec0bd2005ae66d870f25d83169b71c9ee94f68303",
+      "bytes": 1554319,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.374Z"
+    },
+    "scripts/kindle-dist/s-01-r0405.jpg": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-01-r0405.jpg",
+      "sha256": "0256f78143bd7f5316b22d8956b4d6e2ac31ce77f47cf60ab03181a6aa036315",
+      "bytes": 881175,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.388Z",
+      "width": 1600,
+      "height": 2560
+    },
+    "scripts/kindle-dist/s-02-r0405.epub": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-02-r0405.epub",
+      "sha256": "7d9d7096e9ea4a309d5b5631dc44e275110ad1ba9f67c90df6dd874a40fc1a60",
+      "bytes": 2416013,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.453Z"
+    },
+    "scripts/kindle-dist/s-02-r0608.jpg": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-02-r0608.jpg",
+      "sha256": "4f94dba974111a43bdb59daaa75c6d21717a5821e4e40154a503b209c5fc2c34",
+      "bytes": 939072,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.472Z",
+      "width": 1600,
+      "height": 2560
+    },
+    "scripts/kindle-dist/s-02-r0608.epub": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-02-r0608.epub",
+      "sha256": "8a787d400ca1d4b197645940f8284955304a08a1fde25594d1083ee991f6e1a1",
+      "bytes": 2981922,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.550Z"
+    },
+    "scripts/kindle-dist/s-01-r0608.jpg": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-01-r0608.jpg",
+      "sha256": "59c5da4f1bd45491259567d840e4383da02ff4792d427ffc37234c49f6073b20",
+      "bytes": 959405,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.552Z",
+      "width": 1600,
+      "height": 2560
+    },
+    "scripts/kindle-dist/s-02-r0405.jpg": {
+      "bucket": "private",
+      "r2Key": "kindle/dist/s-02-r0405.jpg",
+      "sha256": "8a32d5c2e1ca028738d757d6578ca2ed80f200b3058dcccb58c339f1c335b2a3",
+      "bytes": 880950,
+      "visibility": "private",
+      "regenerable": true,
+      "group": "kindle-dist",
+      "verifiedAt": "2026-12-04T05:33:38.616Z",
+      "width": 1600,
+      "height": 2560
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
