@@ -116,7 +116,8 @@ function stripNoteCta(body) {
       if (!/^\s*<!--\s*cta:[\w-]+\s*-->\s*$/.test(lines[i])) { kept.push(lines[i]); continue }
       // CTA の直前に置かれた区切りも一緒に落とす（残すと孤立 <hr/> になる）
       while (kept.length && /^\s*$/.test(kept[kept.length - 1])) kept.pop()
-      if (kept.length && /^\s*---+\s*$/.test(kept[kept.length - 1])) kept.pop()
+      const ruleBefore = kept.length && /^\s*---+\s*$/.test(kept[kept.length - 1])
+      if (ruleBefore) kept.pop()
       // マーカー行からブロック内の最後の URL 行までを捨てる。URL が無い形もありうるので上限を切る。
       // 2026-09-28: ココナラ導線（cta:coconala-custom・DN-0268）は URL が 2 本で note.com を含まないため、
       // 旧式（最初の note URL まで）ではマーカーだけ落ちて案内文が本文に残った。
@@ -127,6 +128,13 @@ function stripNoteCta(body) {
         if (/(note|coconala)\.com\//.test(lines[j])) last = j
       }
       if (last >= 0) i = last   // URL が見つからなければマーカー行だけ捨てる
+      // 区切りで前後を挟んだ CTA（`---` / CTA / `---`）は後ろの区切りも落とす。
+      // 2026-12-04: s-03 で前だけ落ちて後ろの <hr/> が見出しの前に 1 本残った。
+      if (ruleBefore) {
+        let k = i + 1
+        while (k < lines.length && /^\s*$/.test(lines[k])) k++
+        if (k < lines.length && /^\s*---+\s*$/.test(lines[k])) i = k
+      }
     }
     out = kept.join('\n')
   }
