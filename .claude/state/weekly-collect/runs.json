@@ -1990,6 +1990,60 @@
         "closeFailed": [],
         "held": []
       }
+    },
+    {
+      "phase": "post",
+      "only": null,
+      "host": "minamidaisukenonotobukkukonpyuta.local",
+      "startedAt": "2026-12-05T01:11:14.904Z",
+      "finishedAt": "2026-12-05T02:46:22.992Z",
+      "stages": [
+        {
+          "id": "note-live",
+          "title": "note の添付のライブ照合",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 124
+        },
+        {
+          "id": "note-sync",
+          "title": "note の記事の同期（本文・カバー・タグ）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "note-sync-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 5088
+        },
+        {
+          "id": "note-sync-check",
+          "title": "note の反映の照合（公開 API）",
+          "status": "warn",
+          "reason": "[check-note-sync] ✗ 未反映 記事 727（止まっている 13）・マガジン 0。土曜の Mac の収集（weekly-collect の note-sync 段）が反映し、止まっている分は管理画面 /content/note-sync",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 480
+        }
+      ],
+      "commit": {},
+      "leftover": [],
+      "browsers": {
+        "closed": [],
+        "closeFailed": [],
+        "held": []
+      }
     }
   ]
 }
