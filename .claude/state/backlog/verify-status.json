@@ -1,34 +1,26 @@
 {
   "_doc": "check-backlog-verify が前回の status を覚えておくための状態。red → green の遷移だけが「完了の疑い」で、常時 green は [検証:] の指定が完了判定になっていない疑い（surfacer を指している）。",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-05",
   "coverage": {
     "candidateCards": 6,
-    "targetedCards": 4,
-    "notDueCards": 2,
-    "targeted": 3,
-    "executed": 3,
-    "pass": 2,
-    "fail": 1,
+    "targetedCards": 5,
+    "notDueCards": 1,
+    "targeted": 4,
+    "executed": 4,
+    "pass": 4,
+    "fail": 0,
     "timeout": 0,
     "inconclusive": 0,
     "skipped": 0
   },
   "notDue": [
     {
-      "id": "DN-0596",
-      "title": "YouTube の数値（自社は月次・競合は四半期）を GitHub Actions で定期取得し、取り忘れで前回比が切れないようにする",
-      "command": "check-competitor-scan-due",
-      "when": "2026-12",
+      "id": "DN-0224",
+      "title": "教材の原典待ち論点を復旧し記事・図解・SNSとの対応を再照合する",
+      "command": "check-content-expansion:linked",
+      "when": "2027-02",
       "due": null,
-      "reason": "開始予定 2026-12（検証日 2026-11-28）"
-    },
-    {
-      "id": "DN-0186",
-      "title": "Windows端末のR2・Google Drive接続を整え、クラウド実体監査を成立させる",
-      "command": "resources:cloud",
-      "when": "2026-12",
-      "due": null,
-      "reason": "開始予定 2026-12（検証日 2026-11-28）"
+      "reason": "開始予定 2027-02（検証日 2026-12-05）"
     }
   ],
   "commands": {
@@ -40,90 +32,119 @@
       "alwaysGreen": true,
       "outcome": "pass",
       "exitCode": 0,
-      "startedAt": "2026-11-28T04:27:14.071Z",
-      "durationMs": 8254,
-      "monoMs": 8254,
+      "startedAt": "2026-12-05T02:52:36.681Z",
+      "durationMs": 7497,
+      "monoMs": 7497,
       "sleptMs": 0,
-      "loadavg1": 5.07,
+      "loadavg1": 1.62,
       "timeoutMs": 180000,
-      "outputLog": ".tmp/backlog-verify/2026-11-28T04-27-14.069Z/check-standard-articles.log",
+      "outputLog": ".tmp/backlog-verify/2026-12-05T02-52-36.680Z/check-standard-articles.log",
       "failedTests": [],
-      "stdoutTail": "    (注) 差分だけを載せる文書: 9-9: 節が 0 件\n    (注) 差分だけを載せる文書: 10-1: 節が 0 件\n[5/21] 見出しレベルの飛び越しなし ... PASS (検査 7 見出し)\n[6/21] U+FFFD ゼロ ... PASS (検査 31 ファイル)\n[7/21] 原典ページリンクが有効 ... PASS (検査 249 SourceRef)\n[8/21] sourcePages が実在 ... PASS (検査 311 ページ参照（sourcePages 276 + sourceParts 35）)\n[9/21] source SHA-256 が catalog と一致 ... PASS (検査 7 ハッシュ（文書 1 + part 6）)\n[10/21] outputSha256 が記録され一致 ... PASS (検査 30 章)\n[11/21] 未処理行・低確信行なし ... PASS (検査 2 台帳（rejects 0 件 / reviewQueue 0 件）)\n[12/21] 同一章の重複 indexable なし（全文書横断） ... PASS (検査 837 章（うち indexable 407 件）)\n[13/21] catalog 全文書の被覆と除外理由の実証（全文書横断） ... PASS (検査 73 文書（catalog 全件）)\n    (注) 内訳: 生成 24 / no-book-chapter-structure 48 / duplicate-source 1（うち除外理由の実データ検証 49 件）\n[14/21] 表の復元が台帳と一致し GFM が可逆 ... PASS (検査 245 表)\n    (注) GFM 0 件・基準類の一覧 0 件・原本照合の組み直し 244 件（うち原典との一致確認 245 件） / 版面保持 1 件・理由内訳 override-verbatim 1\n[15/21] 章ごとの OGP 画像がそろっている ... PASS (検査 30 章)\n    (注) ローカル実体 0 件 / 退避台帳のみ 30 件 / 台帳に載っている 30 件（生成: npm run build-standards-ogp）\n[16/21] 節ページの切り出しが台帳と一致 ... PASS (検査 30 章)\n    (注) 節ページに分けた章 0 件・節ページ 0 件（基準 200000 バイト以上）\n[17/21] 文の途中で段落が切れていない（基準以下） ... PASS (検査 30 章)\n    (注) 文の途中の改行の候補 1 件（基準 1）\n[18/21] 表から外れた断片が増えていない（基準以下） ... PASS (検査 30 章)\n    (注) 表の前後の短い段落 177 件（基準 177）\n[19/21] 壊れた表（見出しも中身も空・全行が空の列）が無い ... PASS (検査 30 章)\n[20/21] 図の SourceRef・表の領域の図のキャプションごとに原本から切り出した画像がある ... PASS (検査 4 図の SourceRef（画像あり 4・台帳 4）)\n[21/21] grouped表示・検索全文が解決済み全セルを保持 ... PASS (検査 245 表（解決済み 18214 セル、フォールバック 0 件）)\n\n合計: 対象文書 24 件 / PASS 481 ・ WARN 0 ・ FAIL 0 ・ 検査不成立 0\n図（検査 20）: 画像があるべき図の SourceRef 231 件を実検査 / 画像が入った図 231 件\n判定: 全検査 PASS\n",
+      "stdoutTail": "    (注) 差分だけを載せる文書: 9-9: 節が 0 件\n    (注) 差分だけを載せる文書: 10-1: 節が 0 件\n[5/21] 見出しレベルの飛び越しなし ... PASS (検査 7 見出し)\n[6/21] U+FFFD ゼロ ... PASS (検査 31 ファイル)\n[7/21] 原典ページリンクが有効 ... PASS (検査 249 SourceRef)\n[8/21] sourcePages が実在 ... PASS (検査 311 ページ参照（sourcePages 276 + sourceParts 35）)\n[9/21] source SHA-256 が catalog と一致 ... PASS (検査 7 ハッシュ（文書 1 + part 6）)\n[10/21] outputSha256 が記録され一致 ... PASS (検査 30 章)\n[11/21] 未処理行・低確信行なし ... PASS (検査 2 台帳（rejects 0 件 / reviewQueue 0 件）)\n[12/21] 同一章の重複 indexable なし（全文書横断） ... PASS (検査 837 章（うち indexable 364 件）)\n[13/21] catalog 全文書の被覆と除外理由の実証（全文書横断） ... PASS (検査 74 文書（catalog 全件）)\n    (注) 内訳: 生成 24 / no-book-chapter-structure 49 / duplicate-source 1（うち除外理由の実データ検証 50 件）\n[14/21] 表の復元が台帳と一致し GFM が可逆 ... PASS (検査 245 表)\n    (注) GFM 0 件・基準類の一覧 0 件・原本照合の組み直し 244 件（うち原典との一致確認 245 件） / 版面保持 1 件・理由内訳 override-verbatim 1\n[15/21] 章ごとの OGP 画像がそろっている ... PASS (検査 30 章)\n    (注) ローカル実体 0 件 / 退避台帳のみ 30 件 / 台帳に載っている 30 件（生成: npm run build-standards-ogp）\n[16/21] 節ページの切り出しが台帳と一致 ... PASS (検査 30 章)\n    (注) 節ページに分けた章 0 件・節ページ 0 件（基準 200000 バイト以上）\n[17/21] 文の途中で段落が切れていない（基準以下） ... PASS (検査 30 章)\n    (注) 文の途中の改行の候補 1 件（基準 1）\n[18/21] 表から外れた断片が増えていない（基準以下） ... PASS (検査 30 章)\n    (注) 表の前後の短い段落 177 件（基準 177）\n[19/21] 壊れた表（見出しも中身も空・全行が空の列）が無い ... PASS (検査 30 章)\n[20/21] 図の SourceRef・表の領域の図のキャプションごとに原本から切り出した画像がある ... PASS (検査 4 図の SourceRef（画像あり 4・台帳 4）)\n[21/21] grouped表示・検索全文が解決済み全セルを保持 ... PASS (検査 245 表（解決済み 18214 セル、フォールバック 0 件）)\n\n合計: 対象文書 24 件 / PASS 481 ・ WARN 0 ・ FAIL 0 ・ 検査不成立 0\n図（検査 20）: 画像があるべき図の SourceRef 231 件を実検査 / 画像が入った図 231 件\n判定: 全検査 PASS\n",
       "stderrTail": "",
       "reason": null,
       "cards": [
         {
-          "line": 787,
+          "line": 1271,
           "tier": "mid",
           "kind": "不具合",
           "title": "東北の参考資料 16-1 の保安施設の標準図（横向きの 1 ページ 1 図）を原本から切り出して入れる"
         },
         {
-          "line": 800,
+          "line": 1285,
           "tier": "mid",
           "kind": "不具合",
           "title": "基準書 kinki/hikkei の 2 章が画面の目視判定で不合格（19-2・36-1）"
         }
       ],
-      "at": "2026-11-28"
+      "at": "2026-12-05"
     },
-    "check-youtube-funnels": {
-      "cmd": "check-youtube-funnels",
+    "check-competitor-scan-due": {
+      "cmd": "check-competitor-scan-due",
       "status": "green",
       "before": null,
       "turnedGreen": false,
       "alwaysGreen": false,
       "outcome": "pass",
       "exitCode": 0,
-      "startedAt": "2026-11-28T04:27:22.326Z",
-      "durationMs": 321,
-      "monoMs": 321,
+      "startedAt": "2026-12-05T02:52:44.179Z",
+      "durationMs": 287,
+      "monoMs": 287,
       "sleptMs": 0,
-      "loadavg1": 4.84,
+      "loadavg1": 1.73,
       "timeoutMs": 180000,
-      "outputLog": ".tmp/backlog-verify/2026-11-28T04-27-14.069Z/check-youtube-funnels.log",
+      "outputLog": ".tmp/backlog-verify/2026-12-05T02-52-36.680Z/check-competitor-scan-due.log",
+      "failedTests": [],
+      "stdoutTail": "[競合再スキャン:note] OK: 前回 2026-11-06（29日前・次回まで61日）\n[競合再スキャン:coconala] OK: 前回 2026-10-01（65日前・次回まで25日）\n[競合再スキャン:x] OK: 前回 2026-11-15（20日前・次回まで70日）\n[競合再スキャン:ig] 保留: SNS 保留中（2026-10-17〜）（前回 2026-07-20）\n[競合再スキャン:youtube] OK: 前回 2026-11-06（29日前・次回まで61日）\n[競合再スキャン:courses] OK: 前回 2026-11-05（30日前・次回まで150日）\n[競合再スキャン:market] OK: 前回 2026-12-01（4日前・次回まで86日）\n[競合再スキャン:demand] OK: 前回 2026-10-28（38日前・次回まで52日）\n[競合再スキャン:positions] DUE: 分析 2026-11-06 → /competitor-review の手順 2・3 で立ち位置を読み直す（取得の最新 2026-11-15）\n",
+      "stderrTail": "",
+      "reason": null,
+      "cards": [
+        {
+          "line": 1890,
+          "tier": "mid",
+          "kind": "改善",
+          "title": "YouTube の数値（自社は月次・競合は四半期）を GitHub Actions で定期取得し、取り忘れで前回比が切れないようにする"
+        }
+      ],
+      "at": "2026-12-05"
+    },
+    "check-youtube-funnels": {
+      "cmd": "check-youtube-funnels",
+      "status": "green",
+      "before": "green",
+      "turnedGreen": false,
+      "alwaysGreen": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "startedAt": "2026-12-05T02:52:44.466Z",
+      "durationMs": 220,
+      "monoMs": 220,
+      "sleptMs": 0,
+      "loadavg1": 1.75,
+      "timeoutMs": 180000,
+      "outputLog": ".tmp/backlog-verify/2026-12-05T02-52-36.680Z/check-youtube-funnels.log",
       "failedTests": [],
       "stdoutTail": "check-youtube-funnels: 公開・予約・private 83 本、2026-10-31以降の新ルール 72 本\n結果: PASS（FAIL 0）\n",
       "stderrTail": "",
       "reason": null,
       "cards": [
         {
-          "line": 1758,
+          "line": 2211,
           "tier": "mid",
           "kind": "改善",
           "title": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定"
         }
       ],
-      "at": "2026-11-28"
+      "at": "2026-12-05"
     },
-    "check-content-expansion:linked": {
-      "cmd": "check-content-expansion:linked",
-      "status": "red",
-      "before": "red",
+    "resources:cloud": {
+      "cmd": "resources:cloud",
+      "status": "green",
+      "before": null,
       "turnedGreen": false,
       "alwaysGreen": false,
-      "outcome": "fail",
-      "exitCode": 1,
-      "startedAt": "2026-11-28T04:27:22.648Z",
-      "durationMs": 562,
-      "monoMs": 563,
+      "outcome": "pass",
+      "exitCode": 0,
+      "startedAt": "2026-12-05T02:52:44.687Z",
+      "durationMs": 65482,
+      "monoMs": 65483,
       "sleptMs": 0,
-      "loadavg1": 4.84,
+      "loadavg1": 1.75,
       "timeoutMs": 180000,
-      "outputLog": ".tmp/backlog-verify/2026-11-28T04-27-14.069Z/check-content-expansion_linked.log",
+      "outputLog": ".tmp/backlog-verify/2026-12-05T02-52-36.680Z/resources_cloud.log",
       "failedTests": [],
-      "stdoutTail": "  よくわかる最新コンクリートの基本と仕組み 第5版: 5 論点\n  建設業AI経営: 5 論点\n  建設業法のツボとコツがゼッタイにわかる本 第3版: 8 論点\n  マンガでわかる2級土木施工管理技士 第一次検定 2026年版: 26 論点\n  よくわかる最新土木技術の基本と仕組み: 12 論点\n  図解入門 よくわかる最新 気象災害の基本と仕組み: 5 論点\n  建設業向けClaude Code実践活用ガイド: 5 論点\n  技術士 建設部門『論文対策キーワード』（運営者が著作権を保有）: 150 論点\n  第713回建設技術講習会 これからのインフラの維持管理・更新（全日本建設技術協会・令和7年8月・青森市）: 1 論点\n  第714回建設技術講習会 道路行政の課題、港湾・漁港行政の課題（全日本建設技術協会・令和7年9月・高松市）: 1 論点\n  第715回建設技術講習会 公共工事の品質確保と入札契約の適正化（全日本建設技術協会・令和7年10月・甲府市）: 1 論点\n  第716回建設技術講習会 これからの公共事業と建設技術者のあり方（全日本建設技術協会・令和7年10月・さいたま市）: 1 論点\n  第717回建設技術講習会 上水道行政の課題・下水道行政の課題（全日本建設技術協会・令和7年11月・岐阜市）: 1 論点\n  第718回建設技術講習会 都市行政の課題・河川行政の課題（全日本建設技術協会・令和7年11月・和歌山市）: 1 論点\n  第719回建設技術講習会 i-Constructionとインフラ分野のDX（全日本建設技術協会・令和7年12月・長崎市）: 1 論点\n  第720回建設技術講習会 工事積算（土木・建築）の動向とi-Constructionの取組（全日本建設技術協会・令和8年1月・宮崎市）: 1 論点\n  第721回建設技術講習会 災害に強い安全な国土づくり（全日本建設技術協会・令和8年1月・奈良市）: 1 論点\n  第722回建設技術講習会 災害復旧（全日本建設技術協会・令和8年2月・岡山市）: 1 論点\n  第727回建設技術講習会 道路行政の課題、港湾・漁港行政の課題（全日本建設技術協会・令和8年10月・津市）: 1 論点\n  令和7年度実地研修会 明石海峡大橋（全日本建設技術協会・令和7年6月・神戸市 他）: 1 論点\n  令和7年度実地研修会 東日本大震災の復興と現状（全日本建設技術協会・令和7年7月・仙台市 他）: 1 論点\n  令和7年度実地研修会 横浜環状南線の整備と東京湾アクアラインの維持管理（全日本建設技術協会・令和7年9月・横浜市 他）: 1 論点\n  令和7年度実地研修会 大河津分水路改修事業（全日本建設技術協会・令和7年10月・新潟市 他）: 1 論点\n  令和7年度実地研修会 平成30年7月豪雨災害からの復旧・復興（全日本建設技術協会・令和7年11月・広島市 他）: 1 論点\n  月刊「建設」Vol.68（2024年）全日本建設技術協会 機関誌: 1 論点\n  月刊「建設」Vol.69（2025年）全日本建設技術協会 機関誌: 1 論点\n  月刊「建設」Vol.70（2026年）全日本建設技術協会 機関誌: 1 論点\n未完了があります。教材の対応づけ・制作・公開・効果を区別してください。\n[content-expansion] backlog 担当の論点 8 件 / 未完了 8 件（DN-0224）\n",
+      "stdoutTail": "      \"status\": \"verified\",\n      \"bytes\": 469308\n    },\n    {\n      \"provider\": \"r2\",\n      \"path\": \"content/site/concrete-chief-engineer/primary-construction/site-thumb.webp\",\n      \"status\": \"verified\",\n      \"bytes\": 65798\n    },\n    {\n      \"provider\": \"drive\",\n      \"path\": \"content/sources/books/civil-technology-basics__最新土木技術の基本と仕組み/pages/p0068.jpg\",\n      \"status\": \"verified\",\n      \"bytes\": 325452\n    },\n    {\n      \"provider\": \"drive\",\n      \"path\": \"content/sources/books/pe-construction-keyword-book__技術士建設部門論文対策キーワード/pages/p0051.jpg\",\n      \"status\": \"verified\",\n      \"bytes\": 1104640\n    },\n    {\n      \"provider\": \"drive\",\n      \"path\": \"content/sources/books/construction-business-act-tips-3rd__建設業法のツボとコツ第3版/pages/p0295.jpg\",\n      \"status\": \"verified\",\n      \"bytes\": 371032\n    }\n  ]\n}\n",
       "stderrTail": "",
       "reason": null,
       "cards": [
         {
-          "line": 2187,
-          "tier": "low",
-          "kind": "改善",
-          "title": "教材の原典待ち論点を復旧し記事・図解・SNSとの対応を再照合する"
+          "line": 2260,
+          "tier": "mid",
+          "kind": "不具合",
+          "title": "Windows端末のR2・Google Drive接続を整え、クラウド実体監査を成立させる"
         }
       ],
-      "at": "2026-11-28"
+      "at": "2026-12-05"
     }
   }
 }

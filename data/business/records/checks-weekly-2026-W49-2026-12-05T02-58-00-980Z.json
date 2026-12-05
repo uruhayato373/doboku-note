@@ -1,0 +1,143 @@
+{
+  "cadence": "weekly",
+  "runKey": "2026-W49",
+  "ranAt": "2026-12-05T02:58:00.980Z",
+  "checks": [
+    {
+      "command": "check-workflow-health",
+      "label": "重要 workflow の健全性",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[check-workflow-health] ✗ 1 本が不健全",
+      "seconds": 12
+    },
+    {
+      "command": "node:check-backlog-health",
+      "label": "バックログの健全性",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-backlog-health] カード 201 件を実検査（判定はしない・候補の列挙のみ）",
+      "seconds": 60
+    },
+    {
+      "command": "check-taxonomy-wiring",
+      "label": "分類と回遊の配線",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "- GSC 2026-11-04〜2026-12-01: テーマページ 17 件・クリック 1・表示 133（上位: /topics/municipal-civil-engineers 38、/topics 22、/topics/tunnels 22、/topics/ports-coasts 9、/topics/water-sewerage 8）",
+      "seconds": 2
+    },
+    {
+      "command": "standards-visual-review:status",
+      "label": "基準書の章ページの画面の目視判定",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[standards-visual-review] 対象 556 章（中身が異なる章） / 判定済み 0（不合格 0・うち起票済み 0） / 中身が変わり判定待ち 32 / 未判定 524 / 最後の実行 2026-11-15",
+      "seconds": 0
+    },
+    {
+      "command": "site-visual-review:status",
+      "label": "サイトの代表ページの全画面幅の点検",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[site-visual-review] 設定 16 ページ × 6 幅 / 判定済み 16（不合格 0・うち起票済み 0） / 未判定 0 / 最後の実行 2026-11-24",
+      "seconds": 0
+    },
+    {
+      "command": "quality:audit:weekly",
+      "label": "土曜の週次の点検（quality-audit の cadence weekly）",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[quality-audit] weekly 区分の失敗: todo-claims-stale, egov-drift, coconala-live, competitor-scan-due, search-triage",
+      "seconds": 174
+    }
+  ],
+  "issues": [
+    {
+      "number": 1460,
+      "title": "[auto] ops: 投稿・配信・販売計測に遅れがあります",
+      "createdAt": "2026-11-08T01:48:04Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1475,
+      "title": "[auto] report-checks: quality-audit の report 区分に FAIL があります",
+      "createdAt": "2026-11-09T09:50:58Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1807,
+      "title": "[auto] workflow-health: 重要 workflow が赤いまま/動いていません",
+      "createdAt": "2026-11-30T11:31:54Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1808,
+      "title": "[auto] growth-triage: 計測ダイジェストが週次レビューで処分・反映されていません",
+      "createdAt": "2026-11-30T11:36:42Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1865,
+      "title": "[auto] fetch-metrics: 計測アラート（1 件）",
+      "createdAt": "2026-12-04T10:31:53Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1872,
+      "title": "[auto] gsc-indexing-local: GSC の登録リクエストが失敗した",
+      "createdAt": "2026-12-04T22:48:00Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1873,
+      "title": "[auto] gsc-auto-review: 土曜の GSC の記録層（週次観測・coverage）が完了しませんでした",
+      "createdAt": "2026-12-05T02:46:43Z",
+      "labels": [
+        "automation-failure"
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "number": 122,
+      "severity": "medium",
+      "package": "glob",
+      "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+      "createdAt": "2026-12-01T04:17:27Z"
+    },
+    {
+      "number": 125,
+      "severity": "high",
+      "package": "minimatch",
+      "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+      "createdAt": "2026-12-01T18:55:05Z"
+    },
+    {
+      "number": 127,
+      "severity": "critical",
+      "package": "cross-spawn",
+      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+      "createdAt": "2026-12-02T09:05:15Z"
+    },
+    {
+      "number": 128,
+      "severity": "medium",
+      "package": "minimatch",
+      "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+      "createdAt": "2026-12-02T09:05:16Z"
+    }
+  ]
+}
