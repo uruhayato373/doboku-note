@@ -86,23 +86,33 @@ export function foldEvents(report) {
   return [...byKey.values()];
 }
 
-/** GSC searchanalytics の結果（fetchSearchAnalytics の戻り値）を { page, query?, clicks, impressions, position } へ。 */
+/**
+ * GSC searchanalytics の結果（fetchSearchAnalytics の戻り値）を { page, query?, clicks, impressions, position } へ。
+ * 検索結果の見出しへのリンク（`#…` の URL）は、同じ表示を URL ごとに数え直した行になる（本体 634 表示に対し
+ * `#` の 7 行が各 124〜625 表示・0 クリック。2026-12-05）。`#` を落として足すと表示が数倍に膨らみ、
+ * CTR が実際の数分の一に見える。同じ (page, query) の行は、表示は最大の行、クリックは合計、順位は最大表示の行を採る。
+ */
 export function foldGsc(result) {
   const dims = result.meta.dimensions;
   const iPage = dims.indexOf('page'), iQuery = dims.indexOf('query');
+  const byKey = new Map();
+  for (const r of result.rows) {
+    const page = normPath(r.keys[iPage]);
+    const query = iQuery >= 0 ? r.keys[iQuery] : undefined;
+    const key = `${page}\u0000${query ?? ''}`;
+    const position = Math.round(r.position * 10) / 10;
+    const cur = byKey.get(key);
+    if (!cur) { byKey.set(key, { page, ...(iQuery >= 0 ? { query } : {}), clicks: r.clicks, impressions: r.impressions, position }); continue; }
+    cur.clicks += r.clicks;
+    if (r.impressions > cur.impressions) Object.assign(cur, { impressions: r.impressions, position });
+  }
   return {
     startDate: result.meta.startDate,
     endDate: result.meta.endDate,
     rowCount: result.meta.row_count,
     truncated: result.meta.truncated === true,
     meta: result.meta,
-    rows: result.rows.map((r) => ({
-      page: normPath(r.keys[iPage]),
-      ...(iQuery >= 0 ? { query: r.keys[iQuery] } : {}),
-      clicks: r.clicks,
-      impressions: r.impressions,
-      position: Math.round(r.position * 10) / 10,
-    })),
+    rows: [...byKey.values()],
   };
 }
 
