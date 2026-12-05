@@ -297,6 +297,14 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1398] GSC の見出しへのリンク（# の URL）の表示を足しているほかの集計を直す
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-05]
+
+起点: 2026-12-05、DN-1395 の「2.2 位で CTR 3.1%」が、GSC の見出しへのリンク（`#` の URL）の行の表示を足した誤りだったと分かった（measurement-incidents.md 2026-12-05）。週次の改善候補（`scripts/lib/growth-pack.mjs` の `foldGsc`）は PR #1875 で直した。12-04 の記録では `#` の行が page×query の表示の 61%（41 ページ）を占める。
+やること: `#` を落として GSC の表示を足すほかの集計を洗い出して直す。候補は `scripts/lib/url-normalization.mjs` の joinKey を使うもの（report-search-growth・build-popular-pages・content-expansion・quality-progress・internal-inbound・report-career-funnel・google-console-ssot）と、`report-search-opportunities`。GA4 のページ別（# が付かない）や、別ページ（旧 URL）を寄せる足し算は対象外。
+完了条件: GSC の page／page×query の表示を足す集計がすべて、`#` だけ違う行を表示の最大で 1 行に寄せていて、それぞれに回帰テストがある。
+
+
 ### [DN-1394] コンクリート技士の解答速報 2 ページの競合を整理する
 タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-05]
 
