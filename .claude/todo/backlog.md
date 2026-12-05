@@ -2875,6 +2875,14 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
 
 ## 🟣 判断待ち — ユーザーの意思決定が必要
 
+### [DN-1400] MacBook の Claude 予定タスクを退避した。Mac mini で必要な定例を決めて登録する
+タグ: [エージェント・SSOT] [種類:意思決定] [起票:2026-12-06] [領域:管理]
+
+- **経緯 (2026-12-06)**: 2026-12-05 に stats47 の週次の取得が MacBook の予定タスクから意図せず起動した調査の一環で、MacBook の `~/.claude/scheduled-tasks/` にある土木ノートの定例 9 件を `~/.claude/scheduled-tasks-disabled/` へ退避した (削除はしていない)。
+- **退避した 9 件**: `doboku-daily`・`doboku-weekly-collect`・`doboku-weekly-review`・`doboku-monthly-review`・`doboku-youtube-daily-release`・`doboku-rebuild-after-civil1-exam`・`doboku-rebuild-after-civil2-exam`・`x-reply-morning-list`・`x-reply-morning-list-2`。`morning-login-check` (stats47 と共用) も退避した。
+- **次**: Mac mini に同じ定例が必要なら、退避先の `SKILL.md` を元に登録する。試験後の再ビルド 2 件 (10/4・10/25) は日付が過ぎているので、登録せず捨ててよいか判断する。
+- **完了条件**: 土木ノートの定例ごとに、Mac mini で動かす・捨てるを決めて、結果が分かる。
+
 ### [DN-1337] Kindle 全巻: 前付けの「公益目的による引用」の言い方を決め、✅❌ の実機表示を KDP のオンラインプレビューアで確かめる
 タグ: [領域:商品] [種類:意思決定] [起票:2026-11-28]
 
