@@ -287,7 +287,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-katsudou-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-katsudou-1",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -313,7 +313,8 @@
       },
       "times": {
         "rendered": "2026-12-03T22:51:17.448Z",
-        "uploaded": "2026-12-04T22:02:05.183Z"
+        "uploaded": "2026-12-04T22:02:05.183Z",
+        "scheduled": "2026-12-05T07:39:09.964Z"
       },
       "delivery": {
         "inputSha256": "89a43e8bfe127fa66b0ac65ada13cd96a60f9458a6123050389d50820fbc3bd7",
@@ -330,7 +331,10 @@
           "https://i9.ytimg.com/vi/8HS2xfnMb1I/maxresdefault.jpg?sqp=CODvzNgG&rs=AOn4CLBZudGMCdoM_CltD3s5HrKLudVCYg",
           "https://i9.ytimg.com/vi/8HS2xfnMb1I/sardefault.jpg?sqp=CODvzNgG&rs=AOn4CLDuR7vhhoWxetZUIVFpFyRLdHwVjg"
         ],
-        "thumbnailAcceptedAt": "2026-12-04T22:02:09.147Z"
+        "thumbnailAcceptedAt": "2026-12-04T22:02:09.147Z",
+        "scheduleRequestedAt": "2026-12-05T07:39:06.101Z",
+        "scheduleAt": "2026-12-05T22:30:00Z",
+        "scheduledVerifiedAt": "2026-12-05T07:39:09.964Z"
       },
       "platform": {
         "id": "8HS2xfnMb1I",
