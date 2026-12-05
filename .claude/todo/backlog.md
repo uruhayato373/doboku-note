@@ -2355,6 +2355,14 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1399] Lighthouse CI 経由の古い glob（Dependabot #131）を片付ける
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-06]
+
+起点: 2026-12-05、Dependabot の警告 4 件を PR #1877 で直した後、main への反映で警告 #131（glob <=14.0.5・medium・development）が残った。経路は `@lhci/cli` → rimraf 3 → glob 7.2.3。rimraf 3 は glob 7 の API を使うので、glob だけを overrides で 14 に上げると壊れる。
+やること: `@lhci/cli` を rimraf 4 以降を使う版へ上げられるか確かめる。無理なら、rimraf を overrides で新しい版にしても `@lhci/cli`（PSI・Lighthouse の計測で使う）が動くかを `npm run cmd -- lhci` で使っている入口から確かめる。どちらも無理なら、開発用で外から届かない経路である理由を書いて警告を dismiss する（運営者の判断）。
+完了条件: Dependabot の open 警告が 0 件、または dismiss の理由が記録されている。
+
+
 ### [DN-1397] CTR の低い 2 配置（article-rail・article-banner-end）を見直す
 タグ: [収益化] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-05]
 
