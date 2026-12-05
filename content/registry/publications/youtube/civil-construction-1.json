@@ -874,7 +874,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-okiba-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.json#shorts/point-okiba-2",
       "relatedTo": "civil-construction-1/c1-keiken-ochiru-naoshikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -900,7 +900,8 @@
       },
       "times": {
         "rendered": "2026-12-03T23:35:44.182Z",
-        "uploaded": "2026-12-04T22:05:06.118Z"
+        "uploaded": "2026-12-04T22:05:06.118Z",
+        "scheduled": "2026-12-05T07:41:32.556Z"
       },
       "delivery": {
         "inputSha256": "3cccff6b1a7c3a246acb8d93564f1ad712f9bb2613eb12797b987e36c420b469",
@@ -917,7 +918,10 @@
           "https://i9.ytimg.com/vi/OqHyjlF13kM/maxresdefault.jpg?sqp=CIzyzNgG&rs=AOn4CLCE60Iu2t5ylL_RCIYUy2vW11R52Q",
           "https://i9.ytimg.com/vi/OqHyjlF13kM/sardefault.jpg?sqp=CIzyzNgG&rs=AOn4CLBLKSXeO5j-EXB4zta35soapg4zFQ"
         ],
-        "thumbnailAcceptedAt": "2026-12-04T22:05:09.528Z"
+        "thumbnailAcceptedAt": "2026-12-04T22:05:09.528Z",
+        "scheduleRequestedAt": "2026-12-05T07:41:28.813Z",
+        "scheduleAt": "2026-12-06T22:30:00Z",
+        "scheduledVerifiedAt": "2026-12-05T07:41:32.556Z"
       },
       "platform": {
         "id": "OqHyjlF13kM",
