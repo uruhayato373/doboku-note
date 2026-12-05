@@ -1,9 +1,9 @@
 {
-  "measuredAt": "2026-11-30",
-  "inspected": 728,
-  "target": 728,
+  "measuredAt": "2026-12-05",
+  "inspected": 730,
+  "target": 730,
   "fetchFail": 0,
-  "satisfied": 728,
+  "satisfied": 730,
   "missingPromised": [],
   "missingSilent": [],
   "missing": [],
@@ -18,7 +18,7 @@
   "recoveredInConfirm": [],
   "measurement": {
     "method": "public-api-with-author-fallback",
-    "apiSatisfied": 728,
+    "apiSatisfied": 730,
     "browserTargets": 0,
     "browserInspected": 0,
     "apiMeasurements": [
@@ -3661,6 +3661,16 @@
         "noteId": "na3ad4130a85f",
         "live": 3,
         "want": 3
+      },
+      {
+        "noteId": "n6a476ebdfea1",
+        "live": 1,
+        "want": 1
+      },
+      {
+        "noteId": "nc51711736b6f",
+        "live": 1,
+        "want": 1
       }
     ]
   }
