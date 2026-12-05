@@ -37,6 +37,7 @@ import { matchesPage } from "../../src/lib/affiliate-placement-core.mjs";
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from "../lib/fs-walk.mjs";
+import { foldFragmentRows } from "../lib/gsc-fragment-fold.mjs";
 
 const CONFIG = join(ROOT, datasetPath("config.career-funnel"));
 const SITE_DIR = join(ROOT, "content/site");
@@ -586,7 +587,7 @@ function main() {
 
   const gscBySlug = new Map();
   let gscCareerRows = 0;
-  for (const r of gscPageQuery.rows ?? []) {
+  for (const r of foldFragmentRows(gscPageQuery.rows ?? [], { queryIndex: 1 })) {
     const [url, query] = r.keys ?? [];
     if (!url) continue;
     const slug = slugFromKey(url);
@@ -642,7 +643,7 @@ function main() {
   let hiImpr = 0;
   let hiClicks = 0;
   const hiRows = [];
-  for (const r of gscPageQuery.rows ?? []) {
+  for (const r of foldFragmentRows(gscPageQuery.rows ?? [], { queryIndex: 1 })) {
     const [url, query] = r.keys ?? [];
     if (!query || !isHighIntentQuery(query, terms)) continue;
     hiImpr += r.impressions ?? 0;

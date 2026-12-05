@@ -9,6 +9,7 @@
  */
 
 import { readFileSync, writeFileSync } from "fs";
+import { foldFragmentRows } from "../lib/gsc-fragment-fold.mjs";
 import { readJsonOrReport } from "../lib/metric-reports.mjs";
 import { SITE_ORIGIN } from "../lib/site-identity.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
@@ -59,7 +60,7 @@ function main() {
   }
 
   const data = readJsonOrReport(".", opts.pageData);
-  const rows = data.rows || [];
+  const rows = foldFragmentRows(data.rows || []);
 
   // hub に該当する行を抽出
   const hubRows = [];
