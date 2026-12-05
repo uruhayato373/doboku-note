@@ -648,7 +648,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryakushiki-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-ryakushiki-2",
       "relatedTo": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
       "idException": "imported-before-cutover",
@@ -700,13 +700,14 @@
       "platform": {
         "id": "4E5X_KI15mM",
         "url": "https://www.youtube.com/watch?v=4E5X_KI15mM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-kouji-gaiyou/youtube.json#shorts/point-ryakushiki-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-05T04:44:39.362Z"
         },
         "relatedVideoId": "a8q0a5RGzWI",
-        "desiredRelatedVideoId": "a8q0a5RGzWI"
+        "desiredRelatedVideoId": "a8q0a5RGzWI",
+        "publishedAt": "2026-12-04T22:30:03.000Z"
       },
       "thumbnail": {
         "status": "set",
