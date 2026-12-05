@@ -3,6 +3,7 @@
 //
 // 週の定義は business-direction の reviewPeriod('weekly')＝前の完了した月〜日（JST）。事業記録・週次レビューと
 // 同じ窓にすることで、GA4 の 7 日（木〜水）・GSC の別窓・レビュー本文（土〜金）がずれていた問題を解消する。
+import { foldFragmentRows } from './gsc-fragment-fold.mjs';
 import { reviewPeriod, isoWeekKey, weekPeriod, addDays } from './business-direction.mjs';
 
 /** { week, period, baseline } を返す。week 指定がなければ today 基準の前の完了週。 */
@@ -95,24 +96,17 @@ export function foldEvents(report) {
 export function foldGsc(result) {
   const dims = result.meta.dimensions;
   const iPage = dims.indexOf('page'), iQuery = dims.indexOf('query');
-  const byKey = new Map();
-  for (const r of result.rows) {
-    const page = normPath(r.keys[iPage]);
+  const rows = foldFragmentRows(result.rows, { pageIndex: iPage, queryIndex: iQuery, pageKey: normPath }).map((r) => {
     const query = iQuery >= 0 ? r.keys[iQuery] : undefined;
-    const key = `${page}\u0000${query ?? ''}`;
-    const position = Math.round(r.position * 10) / 10;
-    const cur = byKey.get(key);
-    if (!cur) { byKey.set(key, { page, ...(iQuery >= 0 ? { query } : {}), clicks: r.clicks, impressions: r.impressions, position }); continue; }
-    cur.clicks += r.clicks;
-    if (r.impressions > cur.impressions) Object.assign(cur, { impressions: r.impressions, position });
-  }
+    return { page: r.keys[iPage], ...(iQuery >= 0 ? { query } : {}), clicks: r.clicks, impressions: r.impressions, position: Math.round(r.position * 10) / 10 };
+  });
   return {
     startDate: result.meta.startDate,
     endDate: result.meta.endDate,
     rowCount: result.meta.row_count,
     truncated: result.meta.truncated === true,
     meta: result.meta,
-    rows: [...byKey.values()],
+    rows,
   };
 }
 

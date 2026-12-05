@@ -12,6 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { datasetPath, latestFile } from './datasets.mjs';
+import { foldFragmentRows } from './gsc-fragment-fold.mjs';
 import { listReports } from './metric-reports.mjs';
 import { SITE_ORIGIN } from './site-identity.mjs';
 import { readJson } from './json-io.mjs';
@@ -161,7 +162,8 @@ export function listPageQuerySnapshots(root) {
  */
 export function summarizeCluster(cluster, rows, striking, { byPage = new Map(), dispatchById = new Map() } = {}) {
   const re = new RegExp(cluster.queryPattern, 'i');
-  const mine = rows.filter((r) => re.test(r.keys[1]));
+  // 見出しリンク（#）の行は同じ表示の数え直し。足さずに 1 行へ畳む（gsc-fragment-fold）
+  const mine = foldFragmentRows(rows, { queryIndex: 1 }).filter((r) => re.test(r.keys[1]));
   const impressions = mine.reduce((s, r) => s + r.impressions, 0);
   const clicks = mine.reduce((s, r) => s + r.clicks, 0);
   const weightedPos = impressions ? mine.reduce((s, r) => s + r.position * r.impressions, 0) / impressions : null;

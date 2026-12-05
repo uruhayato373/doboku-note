@@ -30,6 +30,7 @@ import { buildAliasMap, countTopicDirections, topicEligibility, lacksSubjectTags
 import { needsTopic, topicsOfDoc } from '../../src/lib/topic-membership.mjs';
 import { rankRelated } from '../../src/lib/related-core.mjs';
 import { lawTopicIndex, topicsOfLaw, lawsOfTopic } from '../../src/lib/law-topic-core.mjs';
+import { foldFragmentRows } from '../lib/gsc-fragment-fold.mjs';
 import { collectPublishedDocs, diffPublishedSlugs } from '../lib/published-docs.mjs';
 
 const NAME = 'report-taxonomy-wiring';
@@ -154,7 +155,7 @@ const topicNoteClicks = ga4 ? (ga4.data.rows ?? []).filter((r) => r.eventName ==
 const topicsIndexClicks = ga4 ? (ga4.data.rows ?? []).filter((r) => r.eventName === 'internal_nav_click' && String(r.label).startsWith('topics-index:')).reduce((a, r) => a + (r.eventCount ?? 0), 0) : null;
 const gsc = latestReport(ROOT, 'gsc.page');
 const topicPages = gsc
-  ? (gsc.data.rows ?? []).filter((r) => /\/topics(\/|$)/.test(String(r.page ?? r.keys?.[0] ?? '')))
+  ? foldFragmentRows(gsc.data.rows ?? []).filter((r) => /\/topics(\/|$)/.test(String(r.page ?? r.keys?.[0] ?? '')))
     .map((r) => ({ page: String(r.page ?? r.keys?.[0]).replace(/^https?:\/\/[^/]+/, ''), clicks: r.clicks ?? 0, impressions: r.impressions ?? 0 }))
     .sort((a, b) => b.impressions - a.impressions)
   : null;

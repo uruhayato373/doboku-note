@@ -17,6 +17,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs';
 import { datasetFiles, datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { SITE_ORIGIN } from '../../src/config/site-identity.mjs';
+import { foldFragmentRows } from '../lib/gsc-fragment-fold.mjs';
 
 const args = parseCliArgs({
   area: { type: 'string' },
@@ -65,9 +66,9 @@ function mdxOf(p) {
   return null;
 }
 
-/** 同じページの行（見出しの URL 違い）を足し合わせる。順位は表示で重み付けした平均 */
+/** 同じページの行（見出しの URL 違い）は gsc-fragment-fold で 1 つにしてから、別 URL を足し合わせる。順位は表示で重み付けした平均 */
 const byPath = new Map();
-for (const r of report.page?.rows ?? []) {
+for (const r of foldFragmentRows(report.page?.rows ?? [])) {
   const path = pathOf(r.keys[0]);
   const a = byPath.get(path) ?? { path, clicks: 0, impressions: 0, pw: 0 };
   a.clicks += r.clicks; a.impressions += r.impressions; a.pw += r.position * r.impressions;
@@ -80,7 +81,7 @@ const targets = inspected
   .sort((a, b) => b.impressions - a.impressions)
   .slice(0, args.limit);
 
-const pq = report['page-query']?.rows ?? [];
+const pq = foldFragmentRows(report['page-query']?.rows ?? [], { queryIndex: 1 });
 const out = targets.map((t) => {
   const qm = new Map();
   for (const r of pq) {

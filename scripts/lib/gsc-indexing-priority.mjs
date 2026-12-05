@@ -19,6 +19,7 @@
  * （全資格の同じ節 → /exam 全体の順）の平均で代用する（未登録率は自分の型のまま）。代用したことは types[].basis に残す。
  */
 import { isLegacyPath } from "./legacy-routes.mjs";
+import { foldFragmentRows } from "./gsc-fragment-fold.mjs";
 
 /** 平均表示を自分の型の登録済みページから取るのに要る本数（これ未満は上位のまとまりで代用する） */
 export const MIN_INDEXED_FOR_OWN_MEAN = 3;
@@ -96,7 +97,7 @@ export function buildIndexingPriority({
 }) {
   const canon = (p) => (isLegacyPath(p) ? legacyRoutes.get(p) ?? p : p);
   const demand = new Map();
-  for (const r of gscPageRows ?? []) {
+  for (const r of foldFragmentRows(gscPageRows ?? [])) {
     const p = canon(toPath(r.keys?.[0]));
     const d = demand.get(p) ?? { impressions: 0, clicks: 0 };
     d.impressions += Number(r.impressions) || 0;

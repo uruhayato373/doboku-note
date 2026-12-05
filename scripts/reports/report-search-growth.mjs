@@ -39,6 +39,7 @@ import { latestReportRef, readJsonOrReport } from "../lib/metric-reports.mjs";
 import { listUnitSsot, rawDir, readUnitSsot, urlsPath } from "../lib/google-console-ssot.mjs";
 import { REPO_ROOT, STATE_ROOT } from "../lib/repository-paths.mjs";
 import { SITE_ORIGIN } from "../lib/site-identity.mjs";
+import { foldFragmentRows } from "../lib/gsc-fragment-fold.mjs";
 
 const OUT_DIR = join(STATE_ROOT, "improvements");
 const relOut = (p) => relative(REPO_ROOT, p).split("\\").join("/");
@@ -154,9 +155,9 @@ function loadGscPage() {
   const map = new Map();
   if (!f) return { map, file: null };
   const j = readJsonOrReport(".", f);
-  for (const r of j?.rows || []) {
-    const page = r.keys?.[0];
-    if (!page || !/^https?:/i.test(page)) continue;
+  for (const r of foldFragmentRows((j?.rows || []).filter((x) => x.keys?.[0]))) {
+    const page = r.keys[0];
+    if (!/^https?:/i.test(page)) continue;
     const key = toJoinKey(page);
     const cur = map.get(key) || { clicks: 0, impressions: 0, ctrSum: 0, posSum: 0, n: 0 };
     cur.clicks += r.clicks || 0;

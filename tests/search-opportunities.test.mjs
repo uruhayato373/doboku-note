@@ -39,7 +39,7 @@ test('# 付きの節の URL はページ単位に束ね、record と同じペー
   ];
   const c = summarizeCluster(cluster, rows, striking);
   assert.deepEqual(c.candidates.map((p) => p.page), ['/standards/okinawa']);
-  assert.equal(c.candidates[0].impressions, 8);
+  assert.equal(c.candidates[0].impressions, 4, '# の行は同じ表示の数え直し。足さず最大の行を採る（DN-1398）');
 });
 
 test('帯の境目は設定の minPosition だけが決める（10.3 位は上位・境目の上下で取りこぼさない）', () => {
