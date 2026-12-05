@@ -11610,6 +11610,23 @@
       "commit": "de525a3355bb",
       "verification": "GSC 生データ data/gsc/reports/2026-12-04.json と照合・validate-mdx 通過",
       "note": "前提の「2.2 位で CTR 3.1%」は GSC の見出しへのリンク（# の URL）の表示を足した計測の誤りで、生の行では 1.8 位・CTR 19.9%（ページ全体 4.2 位・22.9%）。題名は変えず、古い予告が残っていた説明文と冒頭を今の中身（公式正答・科目別の解説ページ）に合わせた（de525a335）。計測は PR #1875、ほかの集計は DN-1398"
+    },
+    {
+      "id": "DN-1398",
+      "at": "2026-12-05",
+      "task": "GSC の見出しへのリンク（# の URL）の表示を足しているほかの集計を直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/gsc-fragment-fold.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "752d86eddefc",
+      "verification": "tests/gsc-fragment-fold.test.mjs 7 件と CI の test・audit・build が緑",
+      "note": "GSC の page／page×query の表示を足す集計 11 本を共通の foldFragmentRows（# だけ違う行は表示を最大で 1 行に）にそろえた（PR #1876・752d86edd）。週次の改善候補は PR #1875"
     }
   ]
 }
