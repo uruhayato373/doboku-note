@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-01T12:52:25.884Z",
+  "fetchedAt": "2026-12-05T00:43:32.651Z",
   "status": "ok",
   "source": "coconala.com /mypage/received_orders/*（Playwright・read-only）",
   "privacyNote": "購入者名・購入者ID・トークルーム本文・DM 本文は保存しない。保存するのは talkroomId / dmId / サービス / 金額 / 日付 / ステータス / 未返信 / 返信期限のみ。DM は subject（引用されたサービス名）だけを採る。送信者名と本文プレビューはブラウザ内で判定にのみ使い、結果のブール値（fromStaff / oneWay / violationRemoved）だけを残す。",
@@ -27,16 +27,16 @@
         "label": "取引中",
         "url": "https://coconala.com/mypage/received_orders/open",
         "ok": true,
-        "rows": 2,
-        "rawRows": 2
+        "rows": 1,
+        "rawRows": 1
       },
       {
         "key": "closed",
         "label": "完了",
         "url": "https://coconala.com/mypage/received_orders/closed",
         "ok": true,
-        "rows": 7,
-        "rawRows": 7
+        "rows": 8,
+        "rawRows": 8
       },
       {
         "key": "canceled",
@@ -63,7 +63,7 @@
     ],
     "tabsOk": 7,
     "tabsTotal": 7,
-    "deadlineFailed": 2
+    "deadlineFailed": 1
   },
   "orders": [
     {
@@ -76,23 +76,23 @@
       "priceYen": 3000,
       "soldOn": "2026-11-29",
       "deliveryDueSet": false,
-      "statusLabel": "取引中",
-      "lastMessageAt": "11:40",
+      "statusLabel": "納品確認待ち",
+      "lastMessageAt": "12/03 21:36",
       "unreplied": false,
       "replyDueAt": null
     },
     {
       "talkroomId": "18667322",
       "talkroomUrl": "https://coconala.com/talkrooms/18667322",
-      "tab": "open",
-      "tabLabel": "取引中",
+      "tab": "closed",
+      "tabLabel": "完了",
       "serviceId": "coconala-cce-essay-shindan",
       "listingText": "コンクリート主任技士の小論文1本を診断します 主任技士・元発注者が48時間でA/B/C判定と減点箇所を診断",
       "priceYen": 2000,
       "soldOn": "2026-11-28",
       "deliveryDueSet": false,
-      "statusLabel": "クローズ待ち",
-      "lastMessageAt": "12:03",
+      "statusLabel": "完了",
+      "lastMessageAt": "12/01 12:03",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -204,25 +204,25 @@
   ],
   "inquiries": [
     {
-      "dmId": "10387969",
-      "dateText": "5日前",
-      "subject": "",
-      "unread": false,
-      "fromStaff": false,
-      "oneWay": false,
-      "violationRemoved": false,
-      "dmUrl": "https://coconala.com/mypage/direct_message/10387969",
-      "serviceId": null
-    },
-    {
       "dmId": "10409404",
-      "dateText": "5日前",
+      "dateText": "13時間前",
       "subject": "",
       "unread": false,
       "fromStaff": false,
       "oneWay": false,
       "violationRemoved": false,
       "dmUrl": "https://coconala.com/mypage/direct_message/10409404",
+      "serviceId": null
+    },
+    {
+      "dmId": "10387969",
+      "dateText": "11月26日",
+      "subject": "",
+      "unread": false,
+      "fromStaff": false,
+      "oneWay": false,
+      "violationRemoved": false,
+      "dmUrl": "https://coconala.com/mypage/direct_message/10387969",
       "serviceId": null
     },
     {

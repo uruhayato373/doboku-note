@@ -178,8 +178,9 @@ async function latestGscBySlug(root) {
   const out = new Map();
   if (!latest) return { bySlug: out, file: null, period: null };
   const data = latest.data;
-  for (const r of data.rows ?? []) {
-    const slug = slugFromKey(r.keys?.[0]);
+  const { foldFragmentRows } = await import('./gsc-fragment-fold.mjs');
+  for (const r of foldFragmentRows((data.rows ?? []).filter((x) => x.keys?.[0]))) {
+    const slug = slugFromKey(r.keys[0]);
     if (!slug) continue;
     const prev = out.get(slug) ?? { impressions: 0, clicks: 0 };
     out.set(slug, { impressions: prev.impressions + (r.impressions ?? 0), clicks: prev.clicks + (r.clicks ?? 0) });

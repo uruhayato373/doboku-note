@@ -10,6 +10,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { slugFromKey } from './url-normalization.mjs';
+import { foldFragmentRows } from './gsc-fragment-fold.mjs';
 import { latestReport } from './metric-reports.mjs';
 
 const SLUG_PREFIX = 'pe-comprehensive-management-';
@@ -20,7 +21,7 @@ function loadJson(p) {
 
 function loadLatestGscPage(root) {
   const r = latestReport(root, 'gsc.page');
-  return r ? { ...r.data, file: r.ref } : { rows: [], file: null };
+  return r ? { ...r.data, rows: foldFragmentRows(r.data.rows ?? []), file: r.ref } : { rows: [], file: null };
 }
 
 // 旧 /docs/pe-comprehensive-management-{slug} と 2026-08-22 移行後の新 URL

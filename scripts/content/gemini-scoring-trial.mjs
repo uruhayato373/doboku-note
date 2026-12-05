@@ -34,6 +34,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 import { geminiInteract, parseJsonReply, sleepMs } from '../lib/gemini-api.mjs';
 import { countMetrics, stripFrontmatter } from '../lib/page-quality-profiles.mjs';
+import { foldFragmentRows } from '../lib/gsc-fragment-fold.mjs';
 
 const TRIAL_FILE = datasetPath('state.gemini-trial');
 const DEFAULT_MODEL = 'gemini-3.8-flash';
@@ -191,7 +192,7 @@ function select({ limit, sampleEach }) {
   const relOf = urlToRelIndex();
   const impressions = new Map();
   let unmatched = 0;
-  for (const r of rows) {
+  for (const r of foldFragmentRows(rows)) {
     const rel = relOf(r.keys[0]);
     if (!rel) { unmatched += 1; continue; }
     impressions.set(rel, (impressions.get(rel) ?? 0) + r.impressions);

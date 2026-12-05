@@ -11546,6 +11546,87 @@
       "commit": "ded8661ab0fc",
       "verification": "check-note-link-cards が通り、dev サーバーで 2 ページとも 3 枚のカードが画像付きで出ることを確かめた",
       "note": "合格パターン記事 2 本の次のステップに、集計記事 3 本ずつの NoteLink を足した（ded8661ab）"
+    },
+    {
+      "id": "DN-0500",
+      "at": "2026-12-05",
+      "task": "技術士一次試験 令和8年度（11/22）の解答速報ページを事前に用意し、公式正答の公開後すぐ埋める",
+      "tier": "high",
+      "kind": "制作",
+      "prevention": {
+        "type": "none",
+        "ref": "制作タスクで不具合の修正ではない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "975b4c48dc60",
+      "verification": "curl で本番5ページの h2 数と正答数が原稿の問題数と一致・check-production-ssr 2 URL 通過",
+      "note": "本番（c6ce0eec3）で令和8年度の5ページ（基礎30・適性15・建設35・上下水道35・水産35問）が HTTP 200・全見出しと正答で表示されることを確かめた。図の表示幅は tesseract が無く未計測（既定幅で表示）"
+    },
+    {
+      "id": "DN-1162",
+      "at": "2026-12-05",
+      "task": "コンクリート技士 令和8年度の当日ページの、試験翌週のクリックと検索語を記録する",
+      "tier": "mid",
+      "kind": "改善",
+      "prevention": {
+        "type": "none",
+        "ref": "記録のタスクで不具合ではない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "761bb38c6d52",
+      "verification": "gsc-management.md に 2026-12-05 の節がある（761bb38c6）",
+      "note": "コンクリート技士の当日ページの試験翌週の記録を gsc-management.md 2026-12-05 に書いた（28日 7,593 クリック・CTR 32.7%・3.5位、山はサイト全体 11-29 6,250、上位語「コンクリート技士 解答速報」2,229）"
+    },
+    {
+      "id": "DN-1116",
+      "at": "2026-12-05",
+      "task": "試験日の翌週に、技術士一次（11/22）とコンクリート技士（11/29）の当日ページの山と行き先を記録する",
+      "tier": "mid",
+      "kind": "改善",
+      "prevention": {
+        "type": "none",
+        "ref": "記録のタスクで不具合ではない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "761bb38c6d52",
+      "verification": "761bb38c6 で gsc-management.md と docs/editorial の型の文書を更新・pre-commit 65 本 OK",
+      "note": "2 本の山・検索語・行き先（GA4 のサイト内・note・アフィリのクリック、AdSense、note 販売）を gsc-management.md 2026-12-05 に、効いた点・効かなかった点を当日ページの型の文書に書いた。ページ別の日別は CI の記録に無く、サイト全体の日別から読んだ（11-24 欠測）"
+    },
+    {
+      "id": "DN-1395",
+      "at": "2026-12-05",
+      "task": "技術士一次の解答速報の CTR を上げる（2.2 位で CTR 3.1%）",
+      "tier": "high",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "de525a3355bb",
+      "verification": "GSC 生データ data/gsc/reports/2026-12-04.json と照合・validate-mdx 通過",
+      "note": "前提の「2.2 位で CTR 3.1%」は GSC の見出しへのリンク（# の URL）の表示を足した計測の誤りで、生の行では 1.8 位・CTR 19.9%（ページ全体 4.2 位・22.9%）。題名は変えず、古い予告が残っていた説明文と冒頭を今の中身（公式正答・科目別の解説ページ）に合わせた（de525a335）。計測は PR #1875、ほかの集計は DN-1398"
+    },
+    {
+      "id": "DN-1398",
+      "at": "2026-12-05",
+      "task": "GSC の見出しへのリンク（# の URL）の表示を足しているほかの集計を直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/gsc-fragment-fold.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "752d86eddefc",
+      "verification": "tests/gsc-fragment-fold.test.mjs 7 件と CI の test・audit・build が緑",
+      "note": "GSC の page／page×query の表示を足す集計 11 本を共通の foldFragmentRows（# だけ違う行は表示を最大で 1 行に）にそろえた（PR #1876・752d86edd）。週次の改善候補は PR #1875"
     }
   ]
 }

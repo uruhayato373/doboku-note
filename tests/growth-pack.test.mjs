@@ -69,6 +69,22 @@ test('foldGsc compacts rows and keeps truncation', () => {
   assert.equal(out.meta.row_count, 1);
 });
 
+test('見出しへのリンク（# の URL）の行は表示を足さず、同じ表示として 1 行に寄せる', () => {
+  const out = foldGsc({
+    meta: { dimensions: ['page', 'query'], startDate: '2026-11-04', endDate: '2026-12-01', row_count: 4, truncated: false },
+    rows: [
+      { keys: ['https://doboku-note.com/a', 'q'], clicks: 126, impressions: 634, ctr: 0.199, position: 1.8 },
+      { keys: ['https://doboku-note.com/a#x', 'q'], clicks: 0, impressions: 625, ctr: 0, position: 2.3 },
+      { keys: ['https://doboku-note.com/a#y', 'q'], clicks: 2, impressions: 522, ctr: 0.004, position: 2.3 },
+      { keys: ['https://doboku-note.com/b', 'q'], clicks: 1, impressions: 10, ctr: 0.1, position: 5 },
+    ],
+  });
+  assert.deepEqual(out.rows, [
+    { page: '/a', query: 'q', clicks: 128, impressions: 634, position: 1.8 },
+    { page: '/b', query: 'q', clicks: 1, impressions: 10, position: 5 },
+  ]);
+});
+
 test('GSC 全体の空応答・指標欠測は 0 集計へ変換しない', () => {
   const meta = { dimensions: [], startDate: '2026-10-05', endDate: '2026-10-11', row_count: 1, truncated: false };
   const row = { clicks: 303, impressions: 5000, ctr: 0.0606, position: 10 };

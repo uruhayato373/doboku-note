@@ -1,0 +1,32 @@
+{
+  "kind": "review",
+  "qualification": "all",
+  "cadence": "weekly",
+  "period": {
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-29"
+  },
+  "status": "provisional",
+  "snapshot": "data/business/records/snapshot-2026-12-05T03-04-45-822Z-79db70d7-9f72-4672-9f2c-89d6b6e0efbd.json",
+  "qualificationsReviewed": [
+    "civil-construction-1",
+    "pe-comprehensive-management",
+    "pe-construction",
+    "rccm"
+  ],
+  "findings": "W48 窓（11/23〜11/29）。技術士一次（11/22）とコンクリート技士・主任技士（11/29）の解答速報が当たり、Google 流入は GA4 10,722 セッション（基線週平均 3,164 の約 3.4 倍）・GSC クリック 12,323（基線 3,118.5・+295.2%）。牽引は pe-first-stage/guide/r08-answers（1,100→5,222）と concrete-engineer/guide/r08-answers（9→3,659）。一方、通常の過去問・ガイド系（pe-first-stage 本体・basic-subject・r05-basic）と civil-construction-2 の速報は急落しており、試験後の季節要因が主と読むが、索引の問題かは未確認。affiliate_cta_click 25（基線 9.8）・coconala_cta_click 8（3.3）・note_cta_click 166（149.5）。クイズは quiz_start 22（基線 230.3・-90.4%）。note 販売 19 件 ¥49,940（部分・前週比 件数 +11.8%・売上 +3.0%）、資格別は総監 3 件 ¥5,460・建設部門 4 件 ¥7,320・1級土木と RCCM は 0 件（いずれも部分）。ココナラ 5 件。月の受取額は 2026-11 が ¥172,068（note ¥129,169 確定・ココナラ ¥7,410 確定・KDP ¥35,489 推計）で目標 ¥100,000 を超えた。2026-12 は途中 ¥29,988。資格別 KPI の自然検索・Google クリック・各流入元・note CTA・演習開始は未取得（fetch-business-metrics が worktree に認証情報が無く失敗。0 ではない）。自然検索人数の参考値は全体 11,469・日本 11,439（data/business/weekly/2026-W48.json）。Instagram の指標は取得しない決定のため欠測のまま。",
+  "decision": "重点 4 資格と、サイトと note 教材の品質優先を維持する。運営者の居ない実行のため方針の変更はしない。技術士一次の解答速報の CTR 改善（DN-1395）・コンクリート技士の 2 ページ競合の整理（DN-1394）・通常ページ急落の原因確認（DN-1396）・低 CTR 配置の見直し（DN-1397）を起票した。期限の来た実験の close（EXP-011・016・053・056・063・066）と判断待ち 7 件は見送り・承認待ち。欠測（資格別 KPI の自然検索ほか）があるため provisional とする。",
+  "nextAction": "(1) 運営者の端末で fetch-business-metrics --week 2026-W48 --commit を実行して欠測を埋める。(2) DN-1395 を最優先で着手する（解答速報は試験後の寿命が短い）。(3) 期限の来た実験の裁定（DN-1320）。(4) 12/12 の土曜の収集を全段 rc=0 にし、GSC の記録層（#1873）の認証を入れ直す。",
+  "experimentIds": [
+    "EXP-011",
+    "EXP-016",
+    "EXP-053",
+    "EXP-056",
+    "EXP-063",
+    "EXP-066"
+  ],
+  "nextReviewDate": "2026-12-15",
+  "schemaVersion": 1,
+  "createdAt": "2026-12-05T03:05:00.371Z",
+  "strategyHash": "871a000443a1eeecbbcd6ef4b4d08b61cc5ac1bd6b376f1574d4d884e8efc825"
+}

@@ -1799,7 +1799,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-keitou-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-keitou-1",
       "relatedTo": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1825,7 +1825,8 @@
       },
       "times": {
         "rendered": "2026-12-04T22:05:10.593Z",
-        "uploaded": "2026-12-04T22:08:26.361Z"
+        "uploaded": "2026-12-04T22:08:26.361Z",
+        "scheduled": "2026-12-05T07:42:39.143Z"
       },
       "delivery": {
         "inputSha256": "aa01285ecc848428ef7f9364d7a318d65c4dcc4267b6a2fbfd08c54c8eb80f63",
@@ -1842,7 +1843,10 @@
           "https://i9.ytimg.com/vi/kRx9h1MpxBs/maxresdefault.jpg?sqp=CIzyzNgG&rs=AOn4CLDTW5lh2iUK7CEmmMi1U1YdXJ17pQ",
           "https://i9.ytimg.com/vi/kRx9h1MpxBs/sardefault.jpg?sqp=CIzyzNgG&rs=AOn4CLCsPBt4TT9ujBdyG2RG4W8buyGF6A"
         ],
-        "thumbnailAcceptedAt": "2026-12-04T22:08:30.189Z"
+        "thumbnailAcceptedAt": "2026-12-04T22:08:30.189Z",
+        "scheduleRequestedAt": "2026-12-05T07:42:35.399Z",
+        "scheduleAt": "2026-12-07T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-05T07:42:39.143Z"
       },
       "platform": {
         "id": "kRx9h1MpxBs",
@@ -1851,7 +1855,9 @@
         "evidence": {
           "kind": "publisher-live-check",
           "ref": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-keitou-1"
-        }
+        },
+        "relatedVideoId": "khd3tYUoqsA",
+        "desiredRelatedVideoId": "khd3tYUoqsA"
       },
       "thumbnail": {
         "status": "set",

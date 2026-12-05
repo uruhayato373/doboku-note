@@ -18,6 +18,7 @@
  * usage: node scripts/reports/report-ga4-gsc-crosswalk.mjs [--min-impr 50] [--low-ctr 0.01] [--json]
  */
 import { pickGscPage } from "../lib/ga4-snapshot.mjs";
+import { foldFragmentRows } from "../lib/gsc-fragment-fold.mjs";
 import { latestReportRef, readJsonOrReport } from "../lib/metric-reports.mjs";
 
 function arg(name, def) {
@@ -60,7 +61,8 @@ for (const r of ga4.rows || ga4.data || []) {
 }
 // GSC: page→{impressions,clicks,ctr,position}
 const gscMap = new Map();
-for (const r of gsc.rows || []) {
+// 見出しリンク（#）の行は同じ表示の数え直し。1 行に畳んでから（後勝ちで本体を上書きしない）
+for (const r of foldFragmentRows(gsc.rows || [])) {
   const key = normPath(r.keys?.[0]);
   gscMap.set(key, {
     impressions: r.impressions ?? 0,

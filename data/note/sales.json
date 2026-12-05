@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-05",
   "currency": "JPY",
   "source": "note クリエイターダッシュボード「販売履歴」（2026-07 以降は Playwright で read-only 取得し、月次総額をダッシュボード表示と突合）",
   "privacyNote": "購入者名・ハンドルはプライバシー保護のため記録しない（売上分析には date / product / price で十分）。",
@@ -2868,6 +2868,48 @@
       "title": "技術士 建設部門｜口頭試験対策 — 令和8年度 改訂コンピテンシー対応の想定問答バンクと合格発表後の準備ロードマップ",
       "type": "article",
       "price": 1980
+    },
+    {
+      "date": "2026-12-04",
+      "productId": "article:pe-water-gyomu-keireki-720",
+      "title": "技術士 上下水道部門｜業務経歴票「業務内容の詳細」720字 模範例集 — 上水道・下水道 8例の型と、自分の業務への置き換え方",
+      "type": "article",
+      "price": 1480
+    },
+    {
+      "date": "2026-12-04",
+      "productId": "article:pipe-work-1-r8-yosou",
+      "title": "1級管工事施工管理技士 第二次検定 令和8年度 出題予想と模範解答（問題4 空調・問題5 衛生）",
+      "type": "article",
+      "price": 2480
+    },
+    {
+      "date": "2026-12-04",
+      "productId": "essay-complete-pack",
+      "title": "技術士 総監 記述式 完全パック｜21ペルソナ222記事",
+      "type": "magazine",
+      "price": 12800
+    },
+    {
+      "date": "2026-12-04",
+      "productId": "bk-i-required-essay-magazine",
+      "title": "技術士 建設部門｜必須科目I 模範解答集 R3-R8",
+      "type": "magazine",
+      "price": 5980
+    },
+    {
+      "date": "2026-12-03",
+      "productId": "cd-structure-case-bank",
+      "title": "診断士 記述式｜構造物別8ケース",
+      "type": "magazine",
+      "price": 3980
+    },
+    {
+      "date": "2026-12-03",
+      "productId": "cd-essay-magazine",
+      "title": "コンクリート診断士 記述式｜模範答案集",
+      "type": "magazine",
+      "price": 2980
     }
   ],
   "months": {
@@ -2920,12 +2962,18 @@
       "fee": 44677
     },
     "2026-11": {
-      "fetchedAt": "2026-12-01T21:20:13.375Z",
+      "fetchedAt": "2026-12-05T00:39:49.308Z",
       "count": 62,
       "total": 154240,
       "finalized": true,
       "net": 129169,
       "fee": 25071
+    },
+    "2026-12": {
+      "fetchedAt": "2026-12-05T00:40:14.083Z",
+      "count": 6,
+      "total": 29700,
+      "finalized": false
     }
   }
 }

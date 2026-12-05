@@ -3,6 +3,7 @@
 //
 // 週の定義は business-direction の reviewPeriod('weekly')＝前の完了した月〜日（JST）。事業記録・週次レビューと
 // 同じ窓にすることで、GA4 の 7 日（木〜水）・GSC の別窓・レビュー本文（土〜金）がずれていた問題を解消する。
+import { foldFragmentRows } from './gsc-fragment-fold.mjs';
 import { reviewPeriod, isoWeekKey, weekPeriod, addDays } from './business-direction.mjs';
 
 /** { week, period, baseline } を返す。week 指定がなければ today 基準の前の完了週。 */
@@ -86,23 +87,26 @@ export function foldEvents(report) {
   return [...byKey.values()];
 }
 
-/** GSC searchanalytics の結果（fetchSearchAnalytics の戻り値）を { page, query?, clicks, impressions, position } へ。 */
+/**
+ * GSC searchanalytics の結果（fetchSearchAnalytics の戻り値）を { page, query?, clicks, impressions, position } へ。
+ * 検索結果の見出しへのリンク（`#…` の URL）は、同じ表示を URL ごとに数え直した行になる（本体 634 表示に対し
+ * `#` の 7 行が各 124〜625 表示・0 クリック。2026-12-05）。`#` を落として足すと表示が数倍に膨らみ、
+ * CTR が実際の数分の一に見える。同じ (page, query) の行は、表示は最大の行、クリックは合計、順位は最大表示の行を採る。
+ */
 export function foldGsc(result) {
   const dims = result.meta.dimensions;
   const iPage = dims.indexOf('page'), iQuery = dims.indexOf('query');
+  const rows = foldFragmentRows(result.rows, { pageIndex: iPage, queryIndex: iQuery, pageKey: normPath }).map((r) => {
+    const query = iQuery >= 0 ? r.keys[iQuery] : undefined;
+    return { page: r.keys[iPage], ...(iQuery >= 0 ? { query } : {}), clicks: r.clicks, impressions: r.impressions, position: Math.round(r.position * 10) / 10 };
+  });
   return {
     startDate: result.meta.startDate,
     endDate: result.meta.endDate,
     rowCount: result.meta.row_count,
     truncated: result.meta.truncated === true,
     meta: result.meta,
-    rows: result.rows.map((r) => ({
-      page: normPath(r.keys[iPage]),
-      ...(iQuery >= 0 ? { query: r.keys[iQuery] } : {}),
-      clicks: r.clicks,
-      impressions: r.impressions,
-      position: Math.round(r.position * 10) / 10,
-    })),
+    rows,
   };
 }
 

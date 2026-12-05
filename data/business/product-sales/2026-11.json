@@ -4,10 +4,10 @@
   "generatedBy": "npm run product-sales",
   "coverage": {
     "note": {
-      "status": "partial",
-      "provisional": true,
+      "status": "measured",
+      "provisional": false,
       "amountBasis": "price",
-      "fetchedAt": "2026-11-30T12:28:00.774Z",
+      "fetchedAt": "2026-12-05T00:39:49.308Z",
       "dashboardCount": 62,
       "recordedCount": 62
     },
@@ -15,34 +15,32 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "royalty",
-      "fetchedAt": "2026-11-30T12:26:14.253Z",
+      "fetchedAt": "2026-12-04T04:39:52.333Z",
       "note": "件数は KDP レポートに無い（推計ロイヤリティの円だけ）。行の無い doboku-note の本は計測済み・0 円",
-      "reason": "月末より前の取得（残りの日の販売が入っていない）",
       "unresolvedBookIds": [
         "c-05-r07",
         "c-04-r07"
       ]
     },
     "coconala": {
-      "status": "partial",
-      "provisional": true,
+      "status": "measured",
+      "provisional": false,
       "amountBasis": "net",
-      "fetchedAt": "2026-11-21T00:50:41.052Z",
+      "fetchedAt": "2026-12-05T00:48:48.163Z",
       "note": "クローズ日で計上・手数料控除後。おひねり（tip）は金額に入れ、件数に数えない"
     },
     "a8": {
-      "status": "partial",
-      "provisional": true,
+      "status": "measured",
+      "provisional": false,
       "amountBasis": "approved",
-      "fetchedAt": "2026-11-30T12:21:45.541Z",
-      "note": "案件別の単月レポート。count は発生件数（キャンセルを含む）、amountYen は確定報酬。発生 0 の案件は行が無い＝計測済み・0 件",
-      "otherPrograms": 84
+      "fetchedAt": "2026-12-05T00:32:43.050Z",
+      "note": "案件別の単月レポート。count は発生件数（キャンセルを含む）、amountYen は確定報酬。発生 0 の案件は行が無い＝計測済み・0 件"
     },
     "moshimo": {
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-11-30T12:24:46.033Z",
+      "fetchedAt": "2026-12-05T00:37:58.862Z",
       "note": "画面で観測した案件だけを収録。行のない案件は未計測。承認は後日の取得で変わり得る"
     }
   },
@@ -59,7 +57,7 @@
       "grossYen": 100,
       "approvedCount": 1,
       "pendingYen": 0,
-      "clicks": 39
+      "clicks": 42
     },
     {
       "destination": "amazon",
@@ -135,8 +133,8 @@
         "B0HB3374VL"
       ],
       "count": null,
-      "amountYen": 2292,
-      "kenpYen": 194
+      "amountYen": 2407,
+      "kenpYen": 309
     },
     {
       "destination": "amazon",
@@ -168,8 +166,8 @@
         "B0H8JHYGH9"
       ],
       "count": null,
-      "amountYen": 1269,
-      "kenpYen": 1269
+      "amountYen": 1285,
+      "kenpYen": 1285
     },
     {
       "destination": "amazon",
@@ -601,6 +599,33 @@
       "kenpYen": 0
     },
     {
+      "destination": "coconala",
+      "productId": "coconala-pe-sokan-tensaku",
+      "destinationIds": [
+        "4502262"
+      ],
+      "count": 1,
+      "amountYen": 3510
+    },
+    {
+      "destination": "coconala",
+      "productId": "coconala-pe-construction-tensaku",
+      "destinationIds": [
+        "4502256"
+      ],
+      "count": 1,
+      "amountYen": 2340
+    },
+    {
+      "destination": "coconala",
+      "productId": "coconala-cce-essay-shindan",
+      "destinationIds": [
+        "4484121"
+      ],
+      "count": 1,
+      "amountYen": 1560
+    },
+    {
       "destination": "moshimo",
       "productId": "buildjob",
       "destinationIds": [
@@ -736,7 +761,9 @@
       "destination": "note",
       "productId": "bk-steel-concrete-secondary-magazine",
       "type": "magazine",
-      "destinationIds": [],
+      "destinationIds": [
+        "md38f1de30c31"
+      ],
       "count": 2,
       "amountYen": 5960
     },
@@ -754,7 +781,9 @@
       "destination": "note",
       "productId": "bk-construction-planning-pack",
       "type": "magazine",
-      "destinationIds": [],
+      "destinationIds": [
+        "m8bc3c8660afb"
+      ],
       "count": 1,
       "amountYen": 4980
     },
@@ -762,7 +791,9 @@
       "destination": "note",
       "productId": "bk-geotechnical-pack",
       "type": "magazine",
-      "destinationIds": [],
+      "destinationIds": [
+        "m621daa62a087"
+      ],
       "count": 1,
       "amountYen": 4980
     },
@@ -830,7 +861,9 @@
       "destination": "note",
       "productId": "bk-i-required-essay-magazine",
       "type": "magazine",
-      "destinationIds": [],
+      "destinationIds": [
+        "m0f3bc3933454"
+      ],
       "count": 1,
       "amountYen": 3480
     },
@@ -848,7 +881,9 @@
       "destination": "note",
       "productId": "bk-construction-planning-secondary-magazine",
       "type": "magazine",
-      "destinationIds": [],
+      "destinationIds": [
+        "m1562f66d9654"
+      ],
       "count": 1,
       "amountYen": 2980
     },
