@@ -11644,6 +11644,23 @@
       "commit": "b2f2dfbed628",
       "verification": "gh run list --workflow e2e.yml --event schedule で 12-04・12-05 が success",
       "note": "夜間 E2E は 12-04・12-05 の 2 晩続けて緑、#1768 は 12-02 に自動で閉じた。12-03 の赤は基準書（近畿地方整備局の章）の期待値で、同日の fix/e2e-standards-mlit で直っていた"
+    },
+    {
+      "id": "DN-1394",
+      "at": "2026-12-06",
+      "task": "コンクリート技士の解答速報 2 ページの競合を整理する",
+      "tier": "mid",
+      "kind": "改善",
+      "prevention": {
+        "type": "none",
+        "ref": "改善のタスクで不具合ではない"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "7ac09561810b",
+      "verification": "curl で本番 2 ページに相互の href が各 1 件",
+      "note": "別の試験のページなので主従は付けず題名も変えない。重なりの本体「コンクリート主任技士 解答速報」に合わせ、両ページの冒頭に同じ日のもう一方の試験のページへの案内を置いた（b53238017）。本番（91fddfca9）で 2 ページとも相互のリンクを curl で確認"
     }
   ]
 }
