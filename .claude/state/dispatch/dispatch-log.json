@@ -11597,6 +11597,19 @@
       "commit": "761bb38c6d52",
       "verification": "761bb38c6 で gsc-management.md と docs/editorial の型の文書を更新・pre-commit 65 本 OK",
       "note": "2 本の山・検索語・行き先（GA4 のサイト内・note・アフィリのクリック、AdSense、note 販売）を gsc-management.md 2026-12-05 に、効いた点・効かなかった点を当日ページの型の文書に書いた。ページ別の日別は CI の記録に無く、サイト全体の日別から読んだ（11-24 欠測）"
+    },
+    {
+      "id": "DN-1395",
+      "at": "2026-12-05",
+      "task": "技術士一次の解答速報の CTR を上げる（2.2 位で CTR 3.1%）",
+      "tier": "high",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "de525a3355bb",
+      "verification": "GSC 生データ data/gsc/reports/2026-12-04.json と照合・validate-mdx 通過",
+      "note": "前提の「2.2 位で CTR 3.1%」は GSC の見出しへのリンク（# の URL）の表示を足した計測の誤りで、生の行では 1.8 位・CTR 19.9%（ページ全体 4.2 位・22.9%）。題名は変えず、古い予告が残っていた説明文と冒頭を今の中身（公式正答・科目別の解説ページ）に合わせた（de525a335）。計測は PR #1875、ほかの集計は DN-1398"
     }
   ]
 }
