@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "fetchedAt": "2026-12-05T00:38:06.852Z",
+  "source": {
+    "site": "doboku-note",
+    "siteId": "672381",
+    "url": "https://af.moshimo.com/af/shop/report/kpi/promotion?from_date=2026%2F12%2F01&to_date=2026%2F12%2F05&terminal_type=0&order=result_price_d&shop_site_id=672381"
+  },
+  "period": {
+    "from": "2026-12-01",
+    "to": "2026-12-05"
+  },
+  "observedRows": 6,
+  "records": [
+    {
+      "programId": "4183",
+      "programName": "建築転職｜建築系技術者に特化した転職エージェントの求職者面談",
+      "impressions": 11,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "2228",
+      "programName": "グローバル・外資系・ハイクラスの転職支援サービス【Samurai Job】無料会員登録",
+      "impressions": 322,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "7487",
+      "programName": "NewMA｜DX・戦略・AIコンサル転職支援サービスの新規会員登録",
+      "impressions": 138,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "7797",
+      "programName": "MyVisionエージェント｜ハイクラス転職エージェントの無料キャリア面談",
+      "impressions": 928,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "6353",
+      "programName": "ビルドジョブ｜建設業界特化の転職エージェントの無料キャリア面談",
+      "impressions": 9333,
+      "clicks": 6,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "6154",
+      "programName": "コンストワーク｜施工管理の転職サポート無料会員登録",
+      "impressions": 5720,
+      "clicks": 1,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    }
+  ]
+}
