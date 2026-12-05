@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-05",
   "source": "ココナラ「サービス・ブログ分析」を npm run coconala-analytics（Playwright・read-only）で収集し、--append-kpi で upsert する。数値は対象期間の累計（既定30日ローリング）であって週次増分ではない。手動貼付も引き続き可。",
   "howToUpdate": "npm run coconala-analytics -- --append-kpi → weekly / blogsWeekly を weekOf 単位で upsert → npm run check-coconala-analytics で鮮度・欠測・整合を確認 → /coconala-status で撤退ライン判定。",
   "weekly": [
@@ -1211,12 +1211,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-cce-essay-shindan",
-      "views": 209,
+      "views": 225,
       "favorites": 1,
       "orders": 2,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1225,12 +1225,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-cce-monthly",
-      "views": 4,
+      "views": 16,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1239,12 +1239,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-pe-construction-monthly",
-      "views": 6,
+      "views": 20,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1253,12 +1253,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-pe-construction-tensaku",
-      "views": 86,
+      "views": 100,
       "favorites": 1,
       "orders": 2,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1267,12 +1267,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-pe-sokan-monthly",
-      "views": 3,
+      "views": 20,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1281,12 +1281,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-pe-sokan-tensaku",
-      "views": 86,
+      "views": 107,
       "favorites": 0,
       "orders": 1,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1295,12 +1295,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-pe-water-monthly",
-      "views": 8,
+      "views": 21,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1309,12 +1309,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-pe-water-tensaku",
-      "views": 45,
+      "views": 64,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1323,12 +1323,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-shindan",
-      "views": 5,
+      "views": 17,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -1337,12 +1337,12 @@
     {
       "weekOf": "2026-11-30",
       "serviceId": "coconala-tensaku-4theme",
-      "views": 88,
+      "views": 89,
       "favorites": 0,
       "orders": 0,
       "period": {
-        "from": "2026-11-01",
-        "to": "2026-11-30"
+        "from": "2026-11-05",
+        "to": "2026-12-04"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3312,11 +3312,11 @@
       "slug": "2kyu-doko-made-kaku",
       "blogId": "814642",
       "title": "2級の経験記述はどこまで書けば通る？1級との基準の違い",
-      "views": 10,
+      "views": 7,
       "postedOn": "2026-09-24",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3327,11 +3327,11 @@
       "slug": "2kyu-moshi-mihon",
       "blogId": "813777",
       "title": "2級土木 二次 予想模試の見本｜設問1問と復習の進め方",
-      "views": 5,
+      "views": 4,
       "postedOn": "2026-09-23",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3342,11 +3342,11 @@
       "slug": "2kyu-moshi-tsukaikata",
       "blogId": "815113",
       "title": "2級 二次 予想模試の使い方｜丸付けで終わらせない3段階",
-      "views": 8,
+      "views": 5,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3357,11 +3357,11 @@
       "slug": "anzen-kanri-kakikata",
       "blogId": "815072",
       "title": "【第5回】経験記述の安全管理、品質管理と同じ手順で書く",
-      "views": 5,
+      "views": 3,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3372,11 +3372,11 @@
       "slug": "chokuzen-2shukan-roadmap",
       "blogId": "815110",
       "title": "1級土木二次 直前2週間の過ごし方｜経験記述と学科記述",
-      "views": 7,
+      "views": 9,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3387,11 +3387,11 @@
       "slug": "dokugaku-tensaku-genkai",
       "blogId": "791954",
       "title": "【第2回】経験記述が独学で伸びない理由｜自己採点が成立しない構造",
-      "views": 6,
+      "views": 5,
       "postedOn": "2026-08-13",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3402,11 +3402,11 @@
       "slug": "gijutsuteki-kadai-gokai",
       "blogId": "815118",
       "title": "経験記述の技術的課題「珍しい工事」でなくていい理由",
-      "views": 7,
+      "views": 6,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3417,11 +3417,11 @@
       "slug": "hinshitsu-kanri-kakikata",
       "blogId": "815069",
       "title": "【第4回】経験記述の品質管理、設問1〜評価まで書く手順",
-      "views": 6,
+      "views": 4,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3432,11 +3432,11 @@
       "slug": "jibun-de-kaku-ka-tsukuru-ka",
       "blogId": "815126",
       "title": "経験記述が書けないとき｜人に借りていいのは骨子と赤入れまで",
-      "views": 13,
+      "views": 11,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3447,11 +3447,11 @@
       "slug": "koji-gaiyou-de-otosu",
       "blogId": "815121",
       "title": "経験記述は工事概要で落ちる｜対象工事・数量・立場の書き方",
-      "views": 10,
+      "views": 8,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3462,11 +3462,11 @@
       "slug": "koutei-kanri-kakikata",
       "blogId": "815116",
       "title": "経験記述の工程管理、遅延要因から評価まで書く手順",
-      "views": 9,
+      "views": 8,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3480,8 +3480,8 @@
       "views": 8,
       "postedOn": "2026-08-12",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3492,11 +3492,11 @@
       "slug": "suuchi-no-irekata",
       "blogId": "815124",
       "title": "経験記述の数値、どこに何を入れるか｜5箇所と整合チェック",
-      "views": 4,
+      "views": 3,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3507,11 +3507,11 @@
       "slug": "tensaku-akaire-3",
       "blogId": "815068",
       "title": "経験記述の直しは効く順番から｜添削で最初に見る4点",
-      "views": 8,
+      "views": 6,
       "postedOn": "2026-09-25",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
@@ -3522,11 +3522,11 @@
       "slug": "yosou-mondai-kaku-renshu",
       "blogId": "794012",
       "title": "【第3回】経験記述は予想テーマで書く練習｜週1回5ステップ",
-      "views": 8,
+      "views": 7,
       "postedOn": "2026-08-17",
       "period": {
-        "from": "2026-11-02",
-        "to": "2026-12-01"
+        "from": "2026-11-06",
+        "to": "2026-12-05"
       },
       "windowDays": 30,
       "cumulative": true,
