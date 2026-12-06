@@ -2882,6 +2882,12 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
 - **退避した 9 件**: `doboku-daily`・`doboku-weekly-collect`・`doboku-weekly-review`・`doboku-monthly-review`・`doboku-youtube-daily-release`・`doboku-rebuild-after-civil1-exam`・`doboku-rebuild-after-civil2-exam`・`x-reply-morning-list`・`x-reply-morning-list-2`。`morning-login-check` (stats47 と共用) も退避した。
 - **次**: Mac mini に同じ定例が必要なら、退避先の `SKILL.md` を元に登録する。試験後の再ビルド 2 件 (10/4・10/25) は日付が過ぎているので、登録せず捨ててよいか判断する。
 - **完了条件**: 土木ノートの定例ごとに、Mac mini で動かす・捨てるを決めて、結果が分かる。
+- **Mac mini の棚卸し (2026-12-06・読むだけ)**: `/Users/minamidaisuke` は `/Users/mini` へのリンクなので、指示文の絶対パスは通る。12-03〜12-05 は MacBook と Mac mini の両方で doboku の定例が動いていた (12-05 朝は YouTube の予約を両方が実行。Mac mini の yt-release の記録 07:02〜07:08、MacBook の関連動画の記録 07:09)。
+  - 予定タスク `doboku-daily` (毎日 06:54): Mac mini で有効。12-03〜12-06 に毎朝実行 (12-06 は途中で停止)。手順書の `doboku-youtube-daily-release` に `scripts/registry.mjs` の参照切れ (実体は `scripts/ops/registry.mjs`)
+  - 予定タスク `doboku-weekly-collect` (土 08:40): Mac mini で有効。12-05 に実行したが、段 1 が呼ぶ `~/Library/Application Support/doboku-note/weekly-review.sh` が無く、収集は MacBook だけが行った。このままだと 12-12 の収集は動かない
+  - 手順書 `doboku-weekly-review`・`x-reply-morning-list-2`・`doboku-youtube-daily-release`: Mac mini にある (一覧には出ない)。`doboku-monthly-review`・`x-reply-morning-list`・試験後の再ビルド 2 件・`morning-login-check` は Mac mini に無い
+  - launchd `com.minamidaisuke.login-check` (06:30): Mac mini で毎朝動いている (latest.md 12-06 06:30)。`disk-hygiene` (04:17): 毎日 OK。`gsc-indexing` (07:40): Mac mini に無い。MacBook の 12-05 07:42 を最後に止まっている
+  - crontab: なし
 
 ### [DN-1337] Kindle 全巻: 前付けの「公益目的による引用」の言い方を決め、✅❌ の実機表示を KDP のオンラインプレビューアで確かめる
 タグ: [領域:商品] [種類:意思決定] [起票:2026-11-28]
