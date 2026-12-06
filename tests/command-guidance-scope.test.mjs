@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
-import { findBrokenInSource, DOC_SCOPES, WORKFLOW_SCOPE } from '../scripts/checks/check-command-guidance.mjs';
+import { findBrokenInSource, findMissingRepoPaths, DOC_SCOPES, WORKFLOW_SCOPE, PROMPT_SCOPE } from '../scripts/checks/check-command-guidance.mjs';
 
 const pkgScripts = { build: 'x', 'refresh-indexes': 'x' };
 const exists = (rel) => rel === 'scripts/real.mjs';
@@ -51,6 +51,8 @@ test('走査範囲に skills・knowledge・agents・docs・workflows が入っ�
   const j = JSON.parse(out);
   assert.ok(j.docFiles >= 100, `正典・手順書の走査が ${j.docFiles} 本（100 未満＝範囲が狭まった）`);
   assert.ok(j.workflowFiles >= 10, `ワークフローの走査が ${j.workflowFiles} 本`);
+  assert.equal(PROMPT_SCOPE, 'scripts/scheduled');
+  assert.ok(j.promptFiles >= 5, `予定タスクの指示文の走査が ${j.promptFiles} 本`);
   assert.equal(j.inconclusive, false);
   assert.deepEqual(j.broken, []);
 });
@@ -62,4 +64,13 @@ test('git grep の出力は CRLF の行も読む（DN-0780: Windows の checkout
   assert.deepEqual(parseGrepLines(crlf).map((m) => [m[1], m[2], m[3]]), parseGrepLines(lf).map((m) => [m[1], m[2], m[3]]));
   assert.equal(parseGrepLines(crlf).length, 2);
   assert.ok(!parseGrepLines(crlf)[0][3].endsWith('\r'));
+});
+
+test('予定タスクの指示文は、バッククォートで囲んだリポジトリ内のパスの実在を見る（例示の <…> は数えない・DN-1400）', () => {
+  const real = 'config/' + 'x-reply-trial.json';
+  const gone = 'scripts/scheduled/tasks/' + 'no-such-task.md';
+  const src = ['`' + real + '` を読む', '`' + gone + '` を読む', '`docs/reviews/weekly/<週>-review.md` に書く', '`$HOME/doboku-note` で'].join('\n');
+  const r = findMissingRepoPaths('t.md', src, (p) => p === real);
+  assert.equal(r.refs, 2);
+  assert.deepEqual(r.broken.map((b) => b.ref), [gone]);
 });

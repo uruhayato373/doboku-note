@@ -29,6 +29,8 @@
 //   - 正典・手順書: CLAUDE.md・AGENTS.md・.claude/rules・.claude/skills・.claude/knowledge・.claude/agents・docs/ の .md
 //     （1 だけ見る。node パスは例示が混ざる）。docs/handoffs・docs/reviews・.claude/todo は時点の記録なので見ない
 //   - ワークフロー: .github/workflows の .yml（1・2 とも見る。actionlint はコマンドの実在を見ない）
+//   - 予定タスクの指示文: scripts/scheduled の .md（1・2 に加え、バッククォートで囲んだリポジトリ内のパスの実在も見る）。
+//     ~/.claude/scheduled-tasks の SKILL.md はこれを読むだけなので、移設で指示文が古くなると定例が黙って止まる（DN-1400・2026-12-06）
 //   広げる前は scripts・CLAUDE.md・AGENTS.md・commands.md・rules だけで、skills・knowledge に実在しない
 //   `npm run` が 7 件（character-frames・youtube-covers ほか）あっても誰にも掛からなかった。
 //
@@ -74,6 +76,20 @@ const NODE_PATH_RE = /node ((?:scripts|\.claude\/scripts)\/[A-Za-z0-9._/-]+\.mjs
 export const DOC_SCOPES = ['.claude/rules', '.claude/skills', '.claude/knowledge', '.claude/agents', 'docs'];
 const DOC_EXCLUDE = [/^docs\/handoffs\//, /^docs\/reviews\//];
 export const WORKFLOW_SCOPE = '.github/workflows';
+/** 予定タスクの指示文（.md）。人が読む例示ではなく実行される手順なので、node パスとファイルの実在まで見る。 */
+export const PROMPT_SCOPE = 'scripts/scheduled';
+const REPO_PATH_RE = /`((?:\.claude|scripts|config|src|data|content|docs)\/[^`<>*\s]+)`/g;
+
+/** 指示文のバッククォートで囲んだリポジトリ内のパスのうち、実在しないもの。`<…>`・`*` を含む例示は数えない。純関数。 */
+export function findMissingRepoPaths(file, src, exists) {
+  const broken = [];
+  let refs = 0;
+  for (const m of new Set([...src.matchAll(REPO_PATH_RE)].map((x) => x[1]))) {
+    refs += 1;
+    if (!exists(m)) broken.push({ file, kind: 'path-prompt', ref: m });
+  }
+  return { broken, refs };
+}
 
 function tracked(paths, pred) {
   return execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z', ...paths], {
@@ -136,6 +152,7 @@ function main() {
     ...tracked(DOC_SCOPES, (f) => f.endsWith('.md') && !DOC_EXCLUDE.some((re) => re.test(f))),
   ])].filter((f) => exists(f));
   const workflowFiles = tracked([WORKFLOW_SCOPE], (f) => f.endsWith('.yml') || f.endsWith('.yaml'));
+  const promptFiles = tracked([PROMPT_SCOPE], (f) => f.endsWith('.md'));
 
   const broken = [];
   let refNpm = 0;
@@ -158,6 +175,14 @@ function main() {
   for (const f of workflowFiles) {
     const r = findBrokenInSource(f, read(f), { pkgScripts, exists, checkPaths: true, kindNpm: 'npm-workflow', kindPath: 'path-workflow' });
     broken.push(...r.broken); refWorkflow += r.refNpm + r.refPath;
+  }
+
+  // 予定タスクの指示文も実行される手順。npm run・node パス・指しているファイルの実在を見る。
+  let refPrompt = 0;
+  for (const f of promptFiles) {
+    const r = findBrokenInSource(f, read(f), { pkgScripts, exists, checkPaths: true, kindNpm: 'npm-prompt', kindPath: 'path-prompt' });
+    const p = findMissingRepoPaths(f, read(f), exists);
+    broken.push(...r.broken, ...p.broken); refPrompt += r.refNpm + r.refPath + p.refs;
   }
 
   // 3. --pull の案内（スクリプト・正典・手順書・README・.gitignore の注記）。backlog・handoff・review は経緯の記録、tests は dry-run を確かめる側なので見ない
@@ -189,20 +214,21 @@ function main() {
 
   const result = {
     headerFiles: headers.checked, headerMissing: headers.missing.length,
-    files: files.length, docFiles: docFiles.length, workflowFiles: workflowFiles.length,
-    scopes: { docs: ['CLAUDE.md', 'AGENTS.md', ...DOC_SCOPES], workflows: WORKFLOW_SCOPE },
-    refNpm, refPath, refDoc, refWorkflow, refPull, broken,
+    files: files.length, docFiles: docFiles.length, workflowFiles: workflowFiles.length, promptFiles: promptFiles.length,
+    scopes: { docs: ['CLAUDE.md', 'AGENTS.md', ...DOC_SCOPES], workflows: WORKFLOW_SCOPE, prompts: PROMPT_SCOPE },
+    refNpm, refPath, refDoc, refWorkflow, refPrompt, refPull, broken,
   };
   // 検査ゼロを PASS と呼ばない（CLAUDE.md §9）
   const inconclusive = files.length < 100 || refNpm + refPath < 100 || docFiles.length < 100 || refDoc < 20
-    || workflowFiles.length < 10 || refWorkflow < 20 || refPull < 10 || headers.checked < 100;
+    || workflowFiles.length < 10 || refWorkflow < 20 || promptFiles.length < 5 || refPrompt < 20 || refPull < 10 || headers.checked < 100;
   if (JSON_OUT) {
     console.log(JSON.stringify({ ...result, inconclusive }, null, 2));
   } else {
     console.log('[check-command-guidance] ' + files.length + ' スクリプト + ' + docFiles.length
-      + ' 正典・手順書 + ' + workflowFiles.length + ' ワークフローを実検査 / 案内 ' + (refNpm + refPath + refDoc + refWorkflow)
+      + ' 正典・手順書 + ' + workflowFiles.length + ' ワークフロー + ' + promptFiles.length + ' 予定タスクの指示文を実検査 / 案内 '
+      + (refNpm + refPath + refDoc + refWorkflow + refPrompt)
       + ' 件（npm run ' + refNpm + ' / node パス ' + refPath + ' / doc の npm run ' + refDoc + ' / workflow ' + refWorkflow
-      + '）/ drive-vault-sync の取り戻しの案内 ' + refPull + ' 件 / script の起動ファイル ' + headers.checked
+      + ' / 指示文 ' + refPrompt + '）/ drive-vault-sync の取り戻しの案内 ' + refPull + ' 件 / script の起動ファイル ' + headers.checked
       + ' 本の冒頭コメント（無い ' + headers.missing.length + ' 本・基準 ' + NO_HEADER_BASELINE.length + ' 本）');
     if (inconclusive) console.error('✗ 走査結果が異常に少ない＝抽出が壊れている疑い（検査不成立）');
     for (const b of broken.slice(0, 25)) console.error('  [壊れ] ' + b.file + ': ' + b.ref);
