@@ -482,6 +482,7 @@ scripts/kindle-dist/*.jpg
 # 手元で必要なら npm run refresh-indexes（演習データは npm run dev の predev でも作る）。
 public/llms.txt
 public/llms-full.txt
+src/config/llms-extra.json
 public/data/pe-cem-frequent-topics.csv
 public/quiz/civil-1.json
 public/quiz/pe-first-stage.json

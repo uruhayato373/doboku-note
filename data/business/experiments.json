@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T20:26:43.365Z",
+  "updated_at": "2026-12-06T08:51:53.143Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -10014,6 +10014,27 @@
           "complete": false,
           "deltaPct": -65.5,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:38.828Z",
+          "specHash": "f1f7a25df97f",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 11.6,
+            "volume": 33
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 4.5,
+            "volume": 2
+          },
+          "complete": true,
+          "deltaPct": -61.2,
+          "verdictHint": "insufficient-data"
         }
       ]
     },
@@ -10218,6 +10239,27 @@
           "complete": false,
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:39.605Z",
+          "specHash": "d5c7c2ad533d",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 14.7,
+            "volume": 18
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": null,
+            "volume": 0
+          },
+          "complete": true,
+          "deltaPct": null,
+          "verdictHint": "insufficient-data"
         }
       ]
     },
@@ -10422,6 +10464,27 @@
           "complete": false,
           "deltaPct": -11.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:40.168Z",
+          "specHash": "1ad8bd757b35",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 13.2,
+            "volume": 24
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 11.8,
+            "volume": 37
+          },
+          "complete": true,
+          "deltaPct": -10.6,
+          "verdictHint": "improved"
         }
       ]
     },
@@ -11037,6 +11100,27 @@
           "complete": false,
           "deltaPct": -66.2,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:40.770Z",
+          "specHash": "31cfe26bb7fa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 13.9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-02",
+            "value": 4.6,
+            "volume": 97
+          },
+          "complete": false,
+          "deltaPct": -66.9,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11234,6 +11318,27 @@
           "complete": false,
           "deltaPct": -42.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:41.322Z",
+          "specHash": "468d433eddfa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 14.4,
+            "volume": 16
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-02",
+            "value": 8.3,
+            "volume": 11
+          },
+          "complete": false,
+          "deltaPct": -42.4,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11402,6 +11507,27 @@
           },
           "complete": false,
           "deltaPct": 13,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:41.839Z",
+          "specHash": "eb944b78c4da",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 6.9,
+            "volume": 15
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-02",
+            "value": 6.9,
+            "volume": 7
+          },
+          "complete": false,
+          "deltaPct": 0,
           "verdictHint": "in-progress"
         }
       ]
@@ -11876,6 +12002,49 @@
       ],
       "updated_at": "2026-12-04T20:26:43.365Z",
       "started_at": "2026-12-04"
+    },
+    {
+      "id": "EXP-072",
+      "title": "Bing で表示の多い入口 3 本の説明文に合格率・合格発表日を出し、Bing のクリック率を上げる",
+      "hypothesis": "Bing では資格名だけの検索語で 4〜6 位に出るが、クリック率は 1〜2% 台。説明文に答えの数字（合格率・合格発表日）が無く、コンクリート技士は試験後も題名が試験日のまま。説明文と題名を今の中身に合わせるとクリック率が上がる",
+      "target_metric": "対象 3 ページの Bing Webmaster のページ別クリック率（本番反映の前 28 日・後 28 日。週のバケットで、行の無い週は欠測）",
+      "target_delta": "クリック率が 20% 以上良くなる（直す前 1.11%・表示 5224・4 週分）。前後どちらかの表示が 3,000 未満なら判定不能。Google の順位と表示が落ちていないことを GSC で併せて見る",
+      "status": "proposed",
+      "created_at": "2026-12-06",
+      "actions": [
+        "1級・2級の試験概要の description に令和7年度の合格率を出した（2級は合格率の表と本文にも令和7年度を追加）",
+        "コンクリート技士の概要の seoTitle と description を試験後の内容（合格発表 2027-01-15）にした",
+        "技術士一次の試験概要は EXP-052 の対象なので外した。ほかの入口 6 本は題名・説明が検索語に合っていたので直していない"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-06",
+        "source": "bing-webmaster",
+        "note": "data/bing/snapshots/2026-12-06.json の 2026-11-06〜2026-12-03: 表示 5224・クリック率 1.11%（/exam/civil-construction-1/guide/exam-overview 1039 回 1.25% / /exam/civil-construction-2/guide/exam-overview 1024 回 0.59% / /exam/concrete-engineer/guide/overview 3161 回 1.23%）"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "bing.ctr",
+        "scope": {
+          "pages": [
+            "/exam/civil-construction-1/guide/exam-overview",
+            "/exam/civil-construction-2/guide/exam-overview",
+            "/exam/concrete-engineer/guide/overview"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.2,
+        "minVolume": 3000
+      },
+      "history": [
+        {
+          "date": "2026-12-06T00:00:00.000Z",
+          "action": "proposed",
+          "summary": "記事の修正は develop の 83af296f3。本番へ出た日を started_at にして running へ移す（/nsm-experiment start）"
+        }
+      ]
     }
   ]
 }

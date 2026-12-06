@@ -216,7 +216,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-joukyou-2",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -268,13 +268,14 @@
       "platform": {
         "id": "vEMIHwo6NCc",
         "url": "https://www.youtube.com/watch?v=vEMIHwo6NCc",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-joukyou-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-06T04:17:57.231Z"
         },
         "relatedVideoId": "kOCP9eOjBQE",
-        "desiredRelatedVideoId": "kOCP9eOjBQE"
+        "desiredRelatedVideoId": "kOCP9eOjBQE",
+        "publishedAt": "2026-12-05T08:30:15.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -287,7 +288,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-katsudou-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-katsudou-1",
       "relatedTo": "civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -339,13 +340,14 @@
       "platform": {
         "id": "8HS2xfnMb1I",
         "url": "https://www.youtube.com/watch?v=8HS2xfnMb1I",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-anzen-kakikata/youtube.json#shorts/point-katsudou-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-06T04:17:57.231Z"
         },
         "relatedVideoId": "kOCP9eOjBQE",
-        "desiredRelatedVideoId": "kOCP9eOjBQE"
+        "desiredRelatedVideoId": "kOCP9eOjBQE",
+        "publishedAt": "2026-12-05T22:30:13.000Z"
       },
       "thumbnail": {
         "status": "set",

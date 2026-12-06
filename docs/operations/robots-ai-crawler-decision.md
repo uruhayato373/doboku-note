@@ -12,7 +12,7 @@ title: robots.txt と AI クローラーの運用方針 — ADR
 
 案A の再検討条件のうち 2 つが満たされた。(1) 計測: GA4 の bot-audit で AI 由来の参照元を数えられる（2026-09-26〜10-09 の 14 日で copilot.com 28 人・chatgpt.com 6 人。Copilot は Bing の索引を使うので既に流入がある）。(2) 構造変化: 2026-10 の検索流入は Bing のクリックが Google の約 10 倍で、ChatGPT 検索などが使う Bing 系の経路の比重が大きい。
 
-効果と zero-click の実害は、GA4 の AI 参照元（chatgpt.com・perplexity.ai・claude.ai・copilot.com）の人数と、同じ期間の GSC・Bing のクリック、note への送客で読む。AI 経由が増えず検索クリックだけが落ちる形が 2 か月続いたら、案A へ戻すかを判断する。
+効果と zero-click の実害は、GA4 の AI 参照元（chatgpt.com・perplexity.ai・claude.ai・copilot.com）の人数と、同じ期間の GSC・Bing のクリック、note への送客で読む。AI 経由が増えず検索クリックだけが落ちる形が 2 か月続いたら、案A へ戻すかを判断する。この条件は `npm run report-ai-referrals` が月次の事業記録（`aiAssistantUsers` と `gscClicks`）から判定し、月次レビューで読む（2026-12-06。AI 経由の記録は 2026-12 分から始まるので、判定が成立するのは連続 3 か月がそろう 2027-03 以降）。
 
 Cloudflare のエッジでは、学習用の GPTBot だけが 403 で、AI 検索のエージェントは 200 で通る（2026-10-11 に User-Agent を変えて実測）。Cloudflare 側の設定は変えていない。
 

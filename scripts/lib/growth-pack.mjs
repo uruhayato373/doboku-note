@@ -25,10 +25,14 @@ export function normPath(u) {
  * 流入元のグループ。自然検索は検索エンジン別（google / bing / yahoo / organic-other）に分ける。
  * GA4 の Organic Search には bot 疑いの bing が大量に混ざるため（measurement-incidents 2026-09-03）、
  * google だけを GSC と突合し、bing は Bing Webmaster と別に照合する。
+ *
+ * AI アシスタントは参照元の名前で先に判定する。GA4 の区分は参照元ごとに揺れ（chatgpt.com は AI Assistant、
+ * utm_source=openai は別の区分に入る・measurement-incidents 2026-12-06）、区分だけで数えると実態より小さく出る。
  */
-export function sourceGroup(channel, source, organicSources = ['google', 'bing', 'yahoo']) {
+export function sourceGroup(channel, source, organicSources = ['google', 'bing', 'yahoo'], aiSources = []) {
+  const s = String(source ?? '').toLowerCase();
+  if (aiSources.includes(s)) return 'ai-assistant';
   if (channel === 'Organic Search') {
-    const s = String(source ?? '').toLowerCase();
     return organicSources.includes(s) ? s : 'organic-other';
   }
   return String(channel || '(other)').toLowerCase().replace(/\s+/g, '-');
@@ -49,7 +53,7 @@ function rangeIndex(headers) {
  * landingPage × sessionSource × sessionDefaultChannelGroup × dateRange を、page × group ごとの
  * week / base の合計へ畳む。activeUsers は重複排除値なので group をまたいで足さない（行ごとの値のまま合算しない）。
  */
-export function foldLanding(report, { organicSources } = {}) {
+export function foldLanding(report, { organicSources, aiSources } = {}) {
   const h = report.dimensionHeaders;
   const iPage = h.indexOf('landingPage'), iSrc = h.indexOf('sessionSource'), iCh = h.indexOf('sessionDefaultChannelGroup'), iRange = rangeIndex(h);
   const metrics = report.metricHeaders;
@@ -57,7 +61,7 @@ export function foldLanding(report, { organicSources } = {}) {
   for (const r of report.rows) {
     const d = r.dimensionValues.map((x) => x.value);
     const page = normPath(d[iPage]);
-    const group = sourceGroup(d[iCh], d[iSrc], organicSources);
+    const group = sourceGroup(d[iCh], d[iSrc], organicSources, aiSources);
     const which = d[iRange] === 'week' ? 'week' : 'base';
     const key = `${page}\u0000${group}`;
     if (!byKey.has(key)) byKey.set(key, { page, group, week: {}, base: {} });

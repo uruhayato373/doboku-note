@@ -509,6 +509,28 @@ export const ConfigSearchStrategy = z
       })
       .strict()
       .describe('上位なのにクリック率が極端に低い検索語（週次レビューが読む。report-search-opportunities の topLowCtr）'),
+    bing: z
+      .object({
+        striking: z
+          .object({
+            minPosition: z.number().min(1).describe('Bing で改善候補にする順位の下限（Bing の順位は GSC より上に集まるので帯を別に持つ）'),
+            maxPosition: z.number().min(1).describe('Bing で改善候補にする順位の上限'),
+          })
+          .strict()
+          .superRefine((s, ctx) => {
+            if (s.minPosition >= s.maxPosition) flag(ctx, ['minPosition'], 'minPosition は maxPosition より小さい');
+          }),
+        lowCtr: z
+          .object({
+            days: posInt.describe('合算する日数（Bing のページ別は週のバケット）'),
+            minImpressions: posInt.describe('この表示回数以上のページだけを見る'),
+            maxCtr: z.number().min(0).max(1).describe('クリック率がこれ以下なら出す'),
+          })
+          .strict(),
+      })
+      .strict()
+      .optional()
+      .describe('Bing Webmaster の読み方（検索語の候補の帯と、表示が多いのにクリック率が低いページ。report-search-opportunities の [Bing]）'),
     cycle: z
       .object({
         improvePerWeek: posInt.describe('週次レビューが 1 週に直して記録する改善の件数（直せる候補がこれより少なければその数）。週次の完了条件 triage --check --weekly が数える'),
@@ -641,6 +663,7 @@ export const ConfigGrowthCycle = z
     baselineDays: posInt.describe('基線の日数'),
     gscCountry: z.string().regex(/^[a-z]{3}$/),
     organicSources: nonEmptyStrings.describe('自然検索とみなす GA4 の source'),
+    aiSources: nonEmptyStrings.optional().describe('AI アシスタントとみなす GA4 の source（GA4 の区分にかかわらず ai-assistant へ寄せる）'),
     events: nonEmptyStrings.describe('週次で取る GA4 のイベント'),
     digest: z
       .object({

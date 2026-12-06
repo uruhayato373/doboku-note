@@ -8,7 +8,7 @@
       "work": "cd-mondai-b-kakikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform/scene-001",
@@ -68,11 +68,12 @@
       "platform": {
         "id": "DehBBjBBI88",
         "url": "https://www.youtube.com/watch?v=DehBBjBBI88",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-diagnostician/cd-mondai-b-kakikata/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-06T04:17:57.231Z"
+        },
+        "publishedAt": "2026-12-06T03:15:35.000Z"
       },
       "thumbnail": {
         "status": "set",

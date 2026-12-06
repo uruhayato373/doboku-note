@@ -102,6 +102,7 @@
 (3) 28 日後: 基準書の GSC の表示・クリック・平均順位（基線: 11/2〜29 で表示 3,078・クリック 163・平均順位 10.7）と GA4 のセッションを比べ、旧 URL の表示が新 URL へ移ったかを見る
 完了条件: (1)(2) が通り、(3) の比較を記録して、落ちていれば原因（転送・canonical・索引）を起票している。
 - 進み（2026-12-05）: (1) 済み。`check-standards-legacy-urls --live` で旧 URL 738 件すべてが本番で新 URL に着く。`/standards/mlit/common/1-3` は 200・index・canonical 自分・OGP 画像 200。(2) サイトマップは本番反映（12/03 16:35 JST）の後の 12/04 19:29 JST に CI（fetch-metrics）が送り直し済み（data/gsc/sitemaps.json・2,140 件）。URL 検査は手元の Mac に GSC の鍵（GOOGLE_SERVICE_ACCOUNT_KEY_PATH）が無く未実施＝運営者の `npm run auth:setup` か、週次の index-coverage audit（CI）の結果で代える。残り: (3) 28 日後（2026-12-31 ごろ）の比較。
+- 索引の基線（2026-12-06 追記）: 12/4 の URL 検査（data/gsc/url-inspection/2026-12-04T02-46-31.json）で、基準書は「重複・Google が別の正規を選択」16 件、「クロール済み・未登録」3 件、「URL が Google に認識されていません」446 件。どれも URL 変更（12/3 本番）直後の移行中の状態なので手は入れず、(3) の比較でこの件数がどう動いたかを併せて読む。別の論点: 同じ指針が tohoku/reference/18-x と kinki/hikkei/12-x の両方に index 可で載っている。片方を noindex にするかは運営者の判断（12 月末の件数を見てから決める）。
 
 
 ### [DN-1357] note-publish の --use-draft で下書きの PDF 添付が消える・note-attach-file が paidBoundary を読まない
@@ -293,13 +294,6 @@
 
 
 
-### [DN-1394] コンクリート技士の解答速報 2 ページの競合を整理する
-タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-05]
-
-起点: 週次レビュー（2026-11-30〜2026-12-06）。計測トリアージ OPP-ce933d27e6。「コンクリート技士 解答速報」で /exam/concrete-engineer/guide/r08-answers と /exam/concrete-chief-engineer/guide/r08-answers の 2 ページが同じ検索語で競合している（期待 219 クリック/週）。
-数字の訂正（2026-12-05）: 期待の 219 クリック/週は、技士のページの見出しへのリンク（`#` の URL）の表示を足した誤りで膨らんでいた（本体 5,214 表示が 21,034 に・measurement-incidents.md 2026-12-05・DN-1398）。生の行（11-04〜12-01）では技士のページが 2.4 位・5,214 表示・2,229 クリック（CTR 43%）、主任技士のページは 9.9 位・906 表示・93 クリック。競合は小さく、技士の山は過ぎたので、着手前に主任技士の試験後の受け皿（DN-0872）とあわせて、やる価値があるかを決め直す。
-やること: 別の試験のページなので主従は付けず、題名も変えない。重なりの本体は「コンクリート主任技士 解答速報」（技士のページ 4.0 位・285 クリック／主任技士のページ 4.3 位・241 クリック・11-04〜12-01）なので、両ページの冒頭に同じ日のもう一方の試験のページへの案内を 1 行ずつ置いた（b53238017・develop）。残りは本番への反映だけ。
-完了条件: 相互の案内が本番の 2 ページに出ている（curl で確認）。
 
 
 ### [DN-1390] 通常動画 4 本（10〜15分の看板・思考系）を VOICEVOX・rclone を入れて在庫まで仕上げる
@@ -659,13 +653,6 @@
 完了条件: lighthouse-nightly が緑・#1769 が閉じる。
 
 
-### [DN-1317] develop 夜間 E2E が 11/26 から失敗し続けている（#1768）原因を突き止めて直す
-タグ: [インフラ・計測] [領域:管理] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-28]
-
-起点: 週次レビュー（2026-11-23〜2026-11-29）。develop 夜間 E2E が 11/26 から失敗し続けている（Issue #1768・run 46078294443 ほか）。
-やること: 失敗の原因を突き止めて直す。
-完了条件: e2e-nightly が 2 晩続けて緑・#1768 が閉じる。
-確認（2026-12-05）: #1768 は 12-02 に自動で閉じた。夜間は 12-02 緑・12-03 赤（基準書の近畿地方整備局の章の期待値。同日の fix/e2e-standards-mlit で修正）・12-04 緑。残りは 12-05 の夜が緑なら閉じる。
 
 
 ### [DN-1315] ココナラ 経験記述 合格診断の FAQ の回答が更新されない（「減点ワースト3」が残る）
@@ -2369,6 +2356,14 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1399] Lighthouse CI 経由の古い glob（Dependabot #131）を片付ける
+タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-06]
+
+起点: 2026-12-05、Dependabot の警告 4 件を PR #1877 で直した後、main への反映で警告 #131（glob <=14.0.5・medium・development）が残った。経路は `@lhci/cli` → rimraf 3 → glob 7.2.3。rimraf 3 は glob 7 の API を使うので、glob だけを overrides で 14 に上げると壊れる。
+やること: `@lhci/cli` を rimraf 4 以降を使う版へ上げられるか確かめる。無理なら、rimraf を overrides で新しい版にしても `@lhci/cli`（PSI・Lighthouse の計測で使う）が動くかを `npm run cmd -- lhci` で使っている入口から確かめる。どちらも無理なら、開発用で外から届かない経路である理由を書いて警告を dismiss する（運営者の判断）。
+完了条件: Dependabot の open 警告が 0 件、または dismiss の理由が記録されている。
+
+
 ### [DN-1397] CTR の低い 2 配置（article-rail・article-banner-end）を見直す
 タグ: [収益化] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-05]
 
@@ -2880,6 +2875,34 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
 
 
 ## 🟣 判断待ち — ユーザーの意思決定が必要
+
+### [DN-1400] MacBook の Claude 予定タスクを退避した。Mac mini で必要な定例を決めて登録する
+タグ: [エージェント・SSOT] [種類:意思決定] [起票:2026-12-06] [領域:管理]
+
+- **経緯 (2026-12-06)**: 2026-12-05 に stats47 の週次の取得が MacBook の予定タスクから意図せず起動した調査の一環で、MacBook の `~/.claude/scheduled-tasks/` にある土木ノートの定例 9 件を `~/.claude/scheduled-tasks-disabled/` へ退避した (削除はしていない)。
+- **退避した 9 件**: `doboku-daily`・`doboku-weekly-collect`・`doboku-weekly-review`・`doboku-monthly-review`・`doboku-youtube-daily-release`・`doboku-rebuild-after-civil1-exam`・`doboku-rebuild-after-civil2-exam`・`x-reply-morning-list`・`x-reply-morning-list-2`。`morning-login-check` (stats47 と共用) も退避した。
+- **次**: Mac mini に同じ定例が必要なら、退避先の `SKILL.md` を元に登録する。試験後の再ビルド 2 件 (10/4・10/25) は日付が過ぎているので、登録せず捨ててよいか判断する。
+- **完了条件**: 土木ノートの定例ごとに、Mac mini で動かす・捨てるを決めて、結果が分かる。
+- **Mac mini の棚卸し (2026-12-06・読むだけ)**: `/Users/minamidaisuke` は `/Users/mini` へのリンクなので、指示文の絶対パスは通る。12-03〜12-05 は MacBook と Mac mini の両方で doboku の定例が動いていた (12-05 朝は YouTube の予約を両方が実行。Mac mini の yt-release の記録 07:02〜07:08、MacBook の関連動画の記録 07:09)。
+  - 予定タスク `doboku-daily` (毎日 06:54): Mac mini で有効。12-03〜12-06 に毎朝実行 (12-06 は途中で停止)。手順書の `doboku-youtube-daily-release` に `scripts/registry.mjs` の参照切れ (実体は `scripts/ops/registry.mjs`)
+  - 予定タスク `doboku-weekly-collect` (土 08:40): Mac mini で有効。12-05 に実行したが、段 1 が呼ぶ `~/Library/Application Support/doboku-note/weekly-review.sh` が無く、収集は MacBook だけが行った。このままだと 12-12 の収集は動かない
+  - 手順書 `doboku-weekly-review`・`x-reply-morning-list-2`・`doboku-youtube-daily-release`: Mac mini にある (一覧には出ない)。`doboku-monthly-review`・`x-reply-morning-list`・試験後の再ビルド 2 件・`morning-login-check` は Mac mini に無い
+  - launchd `com.minamidaisuke.login-check` (06:30): Mac mini で毎朝動いている (latest.md 12-06 06:30)。`disk-hygiene` (04:17): 毎日 OK。`gsc-indexing` (07:40): Mac mini に無い。MacBook の 12-05 07:42 を最後に止まっている
+  - crontab: なし
+- **反映 (2026-12-06・オーナー承認済み)**:
+  1. `npm run gsc-indexing:install` で launchd `com.doboku-note.gsc-indexing` (毎日 07:40) を登録した。作業用の `.claude/worktrees/weekly-collect` は初回に自分で作る
+  2. `npm run weekly-review:install` で launchd `com.doboku-note.weekly-review` (土 9:30・起動時にも判定) を登録し、`~/Library/Application Support/doboku-note/weekly-review.sh` を作った。登録時の起動は「今週の収集は済んでいる」で何もせず終わった
+  3. 予定タスク `doboku-weekly-collect` を土 12:30 (ずらしを含め 12:40 前後) に移し、段 1 を「launchd のログを読むだけ」にした。旧指示文は `~/.claude/scheduled-tasks-backup/` に退避
+  4. 手順書 `doboku-youtube-daily-release` の `scripts/registry.mjs` を `scripts/ops/registry.mjs` に直した (旧版は同じ退避先)
+  5. 指示文 5 本を `scripts/scheduled/tasks/` に入れ (PR #1878)、予定タスク `doboku-daily`・`doboku-weekly-collect` は `git show origin/develop:scripts/scheduled/tasks/<名前>.md` を読むだけにした。参照の実在は `check-command-guidance` が見る。旧指示文は `~/.claude/scheduled-tasks-backup/*.SKILL.20261206b.md`
+- **Mac mini の資格情報の整理 (2026-12-06・オーナー承認済み)**: 値はすべて Mac mini のキーチェーン（`npm run auth:setup` で一覧）。
+  - ログイン: `auth:refresh` で A8・もしも・KDP がキーチェーンから入り直し、ココナラは `doboku-note-auth-coconala` を新規登録。Google のブラウザログインは権限のあるアカウントで入り直した。Instagram は未ログイン（収集では使わない）
+  - Google API: 本命のサービスアカウントは `mac-145@`（GSC・GA4 とも権限あり）。新しい鍵を 1 本作ってキーチェーンと GitHub Secrets `GOOGLE_SERVICE_ACCOUNT_KEY_JSON` に入れ、古い鍵は削除。`GA4_PROPERTY_ID` もキーチェーンへ。手元と CI で GSC・GA4 の取得を確認
+  - `doboku-note@` サービスアカウント（GA4 権限なし・CI 未使用）は無効化だけした。鍵 2 本（4/10・5/11）とアカウント本体、GSC の「ユーザーと権限」の登録が残っている
+  - YouTube: OAuth クライアント「デスクトップ クライアント: 1」に新しいシークレットを足し、dobokunotecom でリフレッシュトークンを取り直してキーチェーンへ（チャンネル doboku-note `UCHRnXPq…` を確認）。GitHub Secrets `YOUTUBE_CLIENT_SECRET` も新しい値にし、CI の YouTube Analytics で 102/102 本を確認。古いシークレット（2026-05-10 作成・末尾 l1Cl）は無効化だけした
+  - `.env.local` の R2 の鍵 3 つは `auth:setup -- --import-env-local` でキーチェーンへ移し、行を消した。`GEMINI_API_KEY` は移す前から無効（401）で、使うのは不採用の試行（DN-0939）だけなので削除した
+- **12-12 以降にやること（Mac mini の資格情報）**: 無効化の後に何も止まっていないことを確かめてから、(1) YouTube の古いクライアント シークレット（末尾 l1Cl）を削除、(2) `doboku-note@` サービスアカウントの鍵 2 本・アカウント本体・GSC のユーザー登録を削除。止まったものがあれば、Google Cloud の画面で「有効にする」で戻せる
+- **残り**: 12-07 07:40 の `~/Library/Logs/doboku-note/gsc-indexing.log` と origin の `chore(gsc-local)` の commit、12-07 06:54 の `doboku-daily` が git の指示文を読んで 3 段を回したこと、12-12 の `weekly-review.log` と `chore(weekly-collect)` の commit・12:40 の予定タスクの実行を確かめたら、このカードを消す
 
 ### [DN-1337] Kindle 全巻: 前付けの「公益目的による引用」の言い方を決め、✅❌ の実機表示を KDP のオンラインプレビューアで確かめる
 タグ: [領域:商品] [種類:意思決定] [起票:2026-11-28]

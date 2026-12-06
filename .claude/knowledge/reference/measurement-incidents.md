@@ -8,6 +8,13 @@ title: 計測・検証事故の記録
 
 個別事例は時系列の逆順（新しい順）で追記する。各事例は「現象 / 根本原因 / 気づきの遅延理由（or 検出経緯）/ 適用した対策 / 教訓」を明記する。
 
+## 2026-12-06 — AI アシスタントの流入を GA4 の区分だけで数え、実態の 3 分の 1 しか見えていなかった疑い
+
+- **何が起きたか**: 週次の成長パックは流入元を GA4 の区分（`sessionDefaultChannelGroup`）で分けており、「AI Assistant」は週 87〜120 セッションだった。一方、bot 監査（`ga4.bot-audit`・2026-11-22〜12-05 の 14 日）では参照元 `openai` が 317 人、`chatgpt.com` が 122 人いる。`openai` は ChatGPT が付ける `utm_source=openai` で、区分が「AI Assistant」に入っていない見立て。
+- **未確認の点**: `openai` がどの区分に入っているか（Organic Search の「その他」か Referral か）は、手元に GA4 の鍵が無く問い合わせていない。保存済みの成長パックは区分で畳んだ後なので、過去分からは切り分けられない。
+- **対処**: 区分に頼らず、参照元の名前（`config/growth-cycle.json` の `aiSources`）で `ai-assistant` に寄せる（`scripts/lib/growth-pack.mjs` の `sourceGroup`）。どの区分に入っていても同じ結果になる。bot 監査は AI の参照元を人数の下限に満たなくても残し、セッション数も書く。事業記録には `aiAssistantUsers` を足した。
+- **読み方**: この変更の前後で `ai-assistant` の行は連続しない（変更後に増えた分は集計の直しで、流入の増加ではない）。区分の確定は、変更後の最初の成長パックで `organic-other` と `referral` のどちらが減ったかで読む。新しい AI の参照元が bot 監査に出たら `aiSources` に足す。
+
 ## 2026-12-05 — 見出しへのリンク（`#` の URL）の表示を足して、CTR が実際の数分の一に見えた
 
 - 症状: 週次の改善候補が「技術士 一次試験解答速報 令和 8年 は 2.2 位なのに CTR 3.1%」（OPP-d7aa77c108・DN-1395）と出た。GSC の生の行では同じ検索語は 634 表示・126 クリック・1.8 位・CTR 19.9%。コンクリート技士の共食い（OPP-ce933d27e6・DN-1394）も、本体 5,214 表示が 21,034 に膨らんでいた。
@@ -1216,6 +1223,12 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 ### 2026-09-05 フォローアップ（自動監査ではbot判定せず）
 
 最新14日（2026-08-21〜09-03）のbot監査でbingは2,683 users、googleは82 users。ただしbingは日本比率99.4%、engagement 71.3%で、実装済みのbot署名には該当せず`flagged:false`だった。したがって、件数の逆転だけでbotとして除外しない。Bing Webmasterとの突合と、device・landing・新規/再訪の実査ができるまで「疑わしいが未確定」を維持する。残務はDN-0135へ集約した。
+
+### 2026-12-06 フォローアップ（Bing Webmaster との突合は 0.7 倍・クリック率は Bing の記録で読む）
+
+W48（2026-11-23〜29）の成長ダイジェストで、GA4 の bing 自然検索 3,168 セッションに対し Bing Webmaster のクリックは 4,564（0.7 倍）。GA4 の方が少ないので、bing のセッションが bot で水増しされているという読みはこの週の数字では支持されない（`bingSessionsPerClickMax` の 3 倍も超えていない）。Bing の改善は Bing Webmaster の記録（`data/bing/snapshots`）で読む。
+
+読むときの罠: Bing Webmaster の検索語別・ページ別は**週ごとにクリックの多い上位 100 行だけ**を返す。行の無い週は 0 ではなく欠測で、クリック 0 のページは記録に出ない。検索語別の合計は日次合計のクリックの 1〜3 割、ページ別は 6〜8 割しかない。`report-search-opportunities` の `[Bing]` と実験の `bing.ctr` は、見た行数と週の数を一緒に出す。
 
 ## 2026-04-25: Cloudflare Bot 保護で外部 RSS/Atom Validator が 403
 

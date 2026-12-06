@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
   "description": "obsidian の mail-triage（毎日 cron）がメールから拾ったイベント。売上の正本ではない——正本は各リポのスクレイパーが取るログ。辞書は obsidian .claude/mail-rules.json",
-  "updatedAt": "2026-12-05T03:48:23.174Z",
+  "updatedAt": "2026-12-06T03:28:00.592Z",
   "events": [
+    {
+      "id": "1a245ed1467f0130",
+      "receivedAt": "2026-12-05T11:18:13.000Z",
+      "account": "doboku",
+      "kind": "coconala-message",
+      "label": "ココナラ 購入者からの連絡（要返信）",
+      "talkroomId": "18674072"
+    },
+    {
+      "id": "1a244cfe92437eeb",
+      "receivedAt": "2026-12-05T06:06:45.000Z",
+      "account": "doboku",
+      "kind": "note-payout",
+      "label": "note 振込依頼（月次の出金）",
+      "amountYen": 128899,
+      "acceptedAt": "2026/12/05",
+      "payDate": "2026年12月末予定"
+    },
     {
       "id": "1a240c5a6c70dc5f",
       "receivedAt": "2026-12-04T11:17:04.000Z",

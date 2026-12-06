@@ -1,29 +1,9 @@
 {
   "aborted": [
     {
-      "noteId": "nd88d5ec77f2d",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-10-24T07:59:28"
-    },
-    {
-      "noteId": "n653cd1b3ee71",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-10-24T08:09:47"
-    },
-    {
-      "noteId": "nd4320a66d09f",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-10-24T08:10:37"
-    },
-    {
       "noteId": "nfe8bc37ce88e",
       "reason": "attachment-daily-limit",
       "at": "2026-11-10T05:29:29"
-    },
-    {
-      "noteId": "n7b5e252a5f20",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-11-14T09:08:35"
     },
     {
       "noteId": "n783dce3314e0",
@@ -31,44 +11,79 @@
       "at": "2026-11-14T09:16:52"
     },
     {
-      "noteId": "n4c437543784a",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-11-14T09:18:45"
-    },
-    {
-      "noteId": "n7b703556f9f7",
-      "reason": "page.goto: net::ERR_ABORTED at https://editor.note.com/notes/n7b703556f9f7/edit\nCall log:\n  - navigating to \"https://edi",
-      "at": "2026-11-14T09:26:57"
-    },
-    {
-      "noteId": "ndfdb0800f462",
-      "reason": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n",
-      "at": "2026-11-14T09:33:59"
-    },
-    {
-      "noteId": "nddd74430c395",
-      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://editor.note.com/notes/nddd74430c395/edit\", wai",
-      "at": "2026-11-14T09:35:10"
-    },
-    {
-      "noteId": "n09be9089e1d9",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-11-14T09:36:50"
-    },
-    {
       "noteId": "nffa7e4e03391",
       "reason": "img-lost",
       "at": "2026-11-27T12:46:44"
     },
     {
-      "noteId": "n6f9854578518",
-      "reason": "page.evaluate: Target page, context or browser has been closed",
-      "at": "2026-11-27T12:52:46"
-    },
-    {
       "noteId": "n801ee5046624",
       "reason": "trial-guard",
       "at": "2026-11-30T13:15:08"
+    },
+    {
+      "noteId": "nd92b376b1d98",
+      "reason": "pdf-missing",
+      "at": "2026-12-06T04:08:20"
+    },
+    {
+      "noteId": "nbec1d52f7ce2",
+      "reason": "pdf-missing",
+      "at": "2026-12-06T04:08:28"
+    },
+    {
+      "noteId": "n2ba40dbf7829",
+      "reason": "pdf-missing",
+      "at": "2026-12-06T04:08:57"
+    },
+    {
+      "noteId": "n132f4d1d4cb8",
+      "reason": "pdf-missing",
+      "at": "2026-12-06T04:09:04"
+    },
+    {
+      "noteId": "n387bc30586d6",
+      "reason": "pdf-missing",
+      "at": "2026-12-06T04:09:11"
+    },
+    {
+      "noteId": "n13d4168399f9",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:01:03"
+    },
+    {
+      "noteId": "n9fc82753f2ee",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:02:34"
+    },
+    {
+      "noteId": "ndfa29476367f",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:04:05"
+    },
+    {
+      "noteId": "n94ee119b3cb9",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:06:04"
+    },
+    {
+      "noteId": "n82d4eca32241",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:07:34"
+    },
+    {
+      "noteId": "nb90bd267149a",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:09:03"
+    },
+    {
+      "noteId": "ncfe9282efcd9",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:10:33"
+    },
+    {
+      "noteId": "n578c05c6e283",
+      "reason": "更新フローが false を返した（保存せず中断）",
+      "at": "2026-12-06T05:12:03"
     }
   ],
   "_note": "2026-08-18: 旧形式（理由が汎用文字列）の 13 件のうち 11 件を public API でライブ実査し、published・本文 5,517〜112,841 字・画像ありで破損なしを確認したため解除した。残る 2 件は is_limited=true で未ログイン API では本文が返らず計測不能なので、--force-retry のゲートを維持する（計測不能を「無事」と読み替えない）。 2026-09-30: 手動反映の中断で止まった 6 件（ブラウザ終了・同時起動による editor 未ロード。いずれも保存前）を public API で実査し、published・無料本文 3,913〜6,595 字・is_limited=false で破損なしを確認したため解除した。"

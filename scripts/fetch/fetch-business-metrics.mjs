@@ -11,6 +11,7 @@ import { GSC_PROPERTY, SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { REPO_ROOT as root } from '../lib/repository-paths.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { campaignClickTotals } from '../lib/metric-status.mjs';
+import { datasetPath } from '../lib/datasets.mjs';
 
 /** sessionCampaignName 別の note_cta_click の行の上限。これに届いたら打ち切りの疑いで値を載せない */
 const CAMPAIGN_ROW_LIMIT = 10000;
@@ -28,6 +29,7 @@ async function run() {
   const ga = new BetaAnalyticsDataClient({ credentials });
   const auth = new google.auth.GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/webmasters.readonly'] });
   const gsc = google.searchconsole({ version: 'v1', auth });
+  const aiSources = JSON.parse(readFileSync(datasetPath('config.growth-cycle'), 'utf8')).aiSources ?? [];
   const monthlyOnly = args.includes('--monthly');
   const weekIndex = args.indexOf('--week');
   const explicitPeriod = weekIndex >= 0 ? weekPeriod(args[weekIndex + 1]) : null;
@@ -58,6 +60,12 @@ async function run() {
         values[metric] = Number(report.rows?.[0]?.metricValues?.[0]?.value ?? 0);
         social.push(report);
       }
+      // AI アシスタント経由のサイト利用者。GA4 の区分は参照元ごとに揺れるので、参照元の名前（config/growth-cycle.json の aiSources）で数える
+      if (qualification === 'all' && aiSources.length) {
+        const [report] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'activeUsers' }], dimensionFilter: { andGroup: { expressions: [field('country', 'Japan'), { filter: { fieldName: 'sessionSource', inListFilter: { values: aiSources } } }] } } });
+        values.aiAssistantUsers = Number(report.rows?.[0]?.metricValues?.[0]?.value ?? 0);
+        social.push(report);
+      }
       // X・動画（utm_campaign）からの教材クリック（DN-1086）。キャンペーン別に取り、集合は metric-status と共有する。資格別には割らない
       let campaignLimited = false;
       if (qualification === 'all') {
@@ -71,7 +79,8 @@ async function run() {
         const [ads] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'totalAdRevenue' }, { name: 'publisherAdImpressions' }], ...(qualification === 'all' ? {} : { dimensionFilter: field('pagePath', `/exam/${qualification}/`, 'BEGINS_WITH') }) });
         const adImpressions = Number(ads.rows?.[0]?.metricValues?.[1]?.value ?? 0);
         // 広告の表示が 0 回なら、リンクが外れたか権限が消えた疑い。0 円を記録せず欠測にする（欠測を 0 に変換しない）
-        if (adImpressions > 0) values.adsenseRevenue = Number(ads.rows?.[0]?.metricValues?.[0]?.value ?? 0);
+        // GA4 は円でも小数（例 2787.238415）を返す。記録は整数の円しか受けないので四捨五入する（小数のままだと記録全体が拒否され、その週の計測がすべて失われる）
+        if (adImpressions > 0) values.adsenseRevenue = Math.round(Number(ads.rows?.[0]?.metricValues?.[0]?.value ?? 0));
         else console.log(`[business-metrics] ${qualification} ${period.startDate}〜${period.endDate}: 広告の表示 0 回。AdSense 収益は欠測として載せない（GA4 とのリンクを確かめる）`);
       }
       const limited = campaignLimited || users.metadata?.subjectToThresholding || events.metadata?.subjectToThresholding || social.some((r) => r.metadata?.subjectToThresholding) || users.metadata?.samplingMetadatas?.length || events.metadata?.samplingMetadatas?.length || social.some((r) => r.metadata?.samplingMetadatas?.length);
@@ -94,4 +103,4 @@ async function run() {
   console.log(`[business-metrics] ${pending.length}集計検査、${count}記録追記。個人情報なし`);
 }
 // exit 1 = 取得失敗、exit 2 = 明示の --monthly が確定前で取得対象外（検査不成立）。
-run().catch((e) => { const reason = ['credentials-unavailable', 'property-mismatch', 'gsc-final-data-not-yet-due'].includes(e.message) ? e.message : 'api-or-network-failed'; console.error(`[business-metrics] 取得不成立 (${reason})。未取得値は記録しません。`); process.exitCode = reason === 'gsc-final-data-not-yet-due' ? 2 : 1; });
+run().catch((e) => { const reason = ['credentials-unavailable', 'property-mismatch', 'gsc-final-data-not-yet-due'].includes(e.message) ? e.message : 'api-or-network-failed'; console.error(`[business-metrics] 取得不成立 (${reason})。未取得値は記録しません。`); if (reason === 'api-or-network-failed') console.error(`[business-metrics] 詳細: ${String(e?.code ?? '')} ${String(e?.message ?? e).slice(0, 300)}`); process.exitCode = reason === 'gsc-final-data-not-yet-due' ? 2 : 1; });

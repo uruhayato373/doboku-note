@@ -1,122 +1,122 @@
 {
   "schemaVersion": 1,
-  "generated_at": "2026-11-28T00:20:55.607Z",
+  "generated_at": "2026-12-05T22:55:46.007Z",
   "results": [
     {
       "url": "https://doboku-note.com/",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:18:53.322Z",
+      "fetched_at": "2026-12-05T22:53:58.060Z",
       "scores": {
-        "performance": 54,
+        "performance": 74,
         "accessibility": 97,
         "best_practices": 100,
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 6514.476159083471,
-        "TBT_ms": 585.9999999999991,
-        "CLS": 0.003803597830173995,
-        "FCP_ms": 1051.0415234685438,
-        "TTI_ms": 13401.295297594295,
-        "SI_ms": 9383.754835542328
+        "LCP_ms": 5188.830353695221,
+        "TBT_ms": 16,
+        "CLS": 0,
+        "FCP_ms": 1692.2767938712118,
+        "TTI_ms": 6294.5466466139005,
+        "SI_ms": 6153.617239708712
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -130,124 +130,124 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:28.433Z",
+      "analysis_utc": "2026-12-05T22:53:43.116Z",
       "final_url": "https://doboku-note.com/"
     },
     {
       "url": "https://doboku-note.com/search",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:18:40.708Z",
+      "fetched_at": "2026-12-05T22:53:59.119Z",
       "scores": {
-        "performance": 61,
+        "performance": 58,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 66
       },
       "lab_data": {
-        "LCP_ms": 4713.2161451884085,
-        "TBT_ms": 36.5,
+        "LCP_ms": 4671.268783773881,
+        "TBT_ms": 76,
         "CLS": 0.4834519118478613,
-        "FCP_ms": 1051.0058690179628,
-        "TTI_ms": 6972.03759300323,
-        "SI_ms": 3863.5455428863165
+        "FCP_ms": 1051.0243905133038,
+        "TTI_ms": 6752.614135211121,
+        "SI_ms": 5236.705900474022
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -261,124 +261,124 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:27.152Z",
+      "analysis_utc": "2026-12-05T22:53:43.256Z",
       "final_url": "https://doboku-note.com/search"
     },
     {
       "url": "https://doboku-note.com/exam",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:18:46.552Z",
+      "fetched_at": "2026-12-05T22:54:00.017Z",
       "scores": {
-        "performance": 73,
+        "performance": 71,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 904.596101653322,
-        "TBT_ms": 285.5,
+        "LCP_ms": 1985.8355223076499,
+        "TBT_ms": 100.5,
         "CLS": 0.4834519118478613,
-        "FCP_ms": 904.596101653322,
-        "TTI_ms": 6399.369370241098,
-        "SI_ms": 3113.10075502923
+        "FCP_ms": 1985.8355223076499,
+        "TTI_ms": 6442.24427888995,
+        "SI_ms": 6062.633566433887
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -392,124 +392,124 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:28.273Z",
+      "analysis_utc": "2026-12-05T22:53:43.541Z",
       "final_url": "https://doboku-note.com/exam"
     },
     {
       "url": "https://doboku-note.com/exam/civil-construction-1/guide/strategy",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:18:41.466Z",
+      "fetched_at": "2026-12-05T22:54:04.942Z",
       "scores": {
-        "performance": 98,
+        "performance": 90,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 1201.0042166534804,
-        "TBT_ms": 14.5,
+        "LCP_ms": 1895.4070436054058,
+        "TBT_ms": 170,
         "CLS": 0.01966090585081862,
-        "FCP_ms": 1201.0042166534804,
-        "TTI_ms": 5845.7189749406625,
-        "SI_ms": 3790.732685784802
+        "FCP_ms": 1895.4070436054058,
+        "TTI_ms": 7404.515848742887,
+        "SI_ms": 6543.944092136288
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -523,1847 +523,13 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:27.205Z",
+      "analysis_utc": "2026-12-05T22:53:43.602Z",
       "final_url": "https://doboku-note.com/exam/civil-construction-1/guide/strategy"
     },
     {
       "url": "https://doboku-note.com/exam/civil-construction-1/guide/four-management",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:18.241Z",
-      "scores": {
-        "performance": 69,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1229.001850710315,
-        "TBT_ms": 1028.4999999999998,
-        "CLS": 0,
-        "FCP_ms": 1229.001850710315,
-        "TTI_ms": 12546.685606075785,
-        "SI_ms": 8646.275055360915
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:43.762Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/guide/four-management"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/primary/r07-a",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:01.771Z",
-      "scores": {
-        "performance": 87,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 2707.3439997435344,
-        "TBT_ms": 95,
-        "CLS": 0.051456352830113516,
-        "FCP_ms": 1351.0010319459113,
-        "TTI_ms": 11951.296845410929,
-        "SI_ms": 8399.399583224327
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:43.285Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/primary/r07-a"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/primary/h26-a",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:19.778Z",
-      "scores": {
-        "performance": 81,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1351.001331978766,
-        "TBT_ms": 493.99980971731907,
-        "CLS": 0.01723076323480607,
-        "FCP_ms": 1351.001331978766,
-        "TTI_ms": 10549.344430768859,
-        "SI_ms": 6282.599574018886
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:49.607Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/primary/h26-a"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/secondary/r07",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:10.891Z",
-      "scores": {
-        "performance": 97,
-        "accessibility": 93,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1201.003684534513,
-        "TBT_ms": 91,
-        "CLS": 0.01837513189120481,
-        "FCP_ms": 1201.003684534513,
-        "TTI_ms": 8460.522072148313,
-        "SI_ms": 4239.7457195868565
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:18:55.057Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/secondary/r07"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/secondary/concrete-basics",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:34.979Z",
-      "scores": {
-        "performance": 91,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1501,
-        "TBT_ms": 315.9999999999991,
-        "CLS": 0,
-        "FCP_ms": 1501,
-        "TTI_ms": 12009.112529640079,
-        "SI_ms": 3977.0920546554853
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:04.202Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/secondary/concrete-basics"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:43.116Z",
-      "scores": {
-        "performance": 93,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1374.002263069352,
-        "TBT_ms": 244.5,
-        "CLS": 0.01815258261652456,
-        "FCP_ms": 1374.002263069352,
-        "TTI_ms": 8189.0185282934035,
-        "SI_ms": 4452.852742530615
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:13.576Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/quality-overview",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:47.063Z",
-      "scores": {
-        "performance": 92,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1201.0059701894488,
-        "TBT_ms": 270,
-        "CLS": 0,
-        "FCP_ms": 1201.0059701894488,
-        "TTI_ms": 8332.033738510498,
-        "SI_ms": 4264.552253968829
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:20.628Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/textbook/quality-overview"
-    },
-    {
-      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/schedule-overview",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:34.921Z",
-      "scores": {
-        "performance": 98,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1201.002254628478,
-        "TBT_ms": 2,
-        "CLS": 0,
-        "FCP_ms": 1201.002254628478,
-        "TTI_ms": 5851.260559176706,
-        "SI_ms": 3784.7541224525557
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:21.393Z",
-      "final_url": "https://doboku-note.com/exam/civil-construction-1/textbook/schedule-overview"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:08.663Z",
-      "scores": {
-        "performance": 93,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1201.0060575513407,
-        "TBT_ms": 256,
-        "CLS": 0,
-        "FCP_ms": 1201.0060575513407,
-        "TTI_ms": 8035.881386865765,
-        "SI_ms": 4112.412988682393
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:38.075Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-passing-strategy",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:19:50.868Z",
-      "scores": {
-        "performance": 100,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1201.0028308284668,
-        "TBT_ms": 8,
-        "CLS": 0.01821463388882147,
-        "FCP_ms": 1201.0028308284668,
-        "TTI_ms": 5935.4658437775115,
-        "SI_ms": 2567.236461395068
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:36.605Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-passing-strategy"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-primary",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:11.982Z",
-      "scores": {
-        "performance": 91,
-        "accessibility": 100,
-        "best_practices": 92,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1351.0007934140315,
-        "TBT_ms": 229,
-        "CLS": 0.01874226858562818,
-        "FCP_ms": 1351.0007934140315,
-        "TTI_ms": 8448.015599073447,
-        "SI_ms": 5726.274679828965
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:45.967Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-primary"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-primary",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:25.785Z",
-      "scores": {
-        "performance": 85,
-        "accessibility": 97,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1501.00369886111,
-        "TBT_ms": 401.50000000000045,
-        "CLS": 0.01874226858562818,
-        "FCP_ms": 1501.00369886111,
-        "TTI_ms": 10035.726879150048,
-        "SI_ms": 5763.5013864247985
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:50.241Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-primary"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:06.008Z",
-      "scores": {
-        "performance": 93,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1051.010279019853,
-        "TBT_ms": 24.5,
-        "CLS": 0.01708458296506665,
-        "FCP_ms": 1051.010279019853,
-        "TTI_ms": 11306.38222791597,
-        "SI_ms": 6992.407463324571
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:19:52.488Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/followership",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:32.673Z",
-      "scores": {
-        "performance": 89,
-        "accessibility": 100,
-        "best_practices": 100,
-        "seo": 100
-      },
-      "lab_data": {
-        "LCP_ms": 1051.009474561022,
-        "TBT_ms": 350,
-        "CLS": 0.0001176395422958257,
-        "FCP_ms": 1051.009474561022,
-        "TTI_ms": 7870.054979828098,
-        "SI_ms": 4671.362379008833
-      },
-      "field_data": {
-        "LCP": {
-          "percentile": 990,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 2500,
-              "proportion": 0.9404
-            },
-            {
-              "min": 2500,
-              "max": 4000,
-              "proportion": 0.0239
-            },
-            {
-              "min": 4000,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "INP": {
-          "percentile": 94,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 200,
-              "proportion": 0.9444
-            },
-            {
-              "min": 200,
-              "max": 500,
-              "proportion": 0.0453
-            },
-            {
-              "min": 500,
-              "proportion": 0.0103
-            }
-          ],
-          "category": "FAST"
-        },
-        "CLS": {
-          "percentile": 4,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 10,
-              "proportion": 0.8528
-            },
-            {
-              "min": 10,
-              "max": 25,
-              "proportion": 0.1115
-            },
-            {
-              "min": 25,
-              "proportion": 0.0357
-            }
-          ],
-          "category": "FAST"
-        },
-        "FCP": {
-          "percentile": 925,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 1800,
-              "proportion": 0.9416
-            },
-            {
-              "min": 1800,
-              "max": 3000,
-              "proportion": 0.0302
-            },
-            {
-              "min": 3000,
-              "proportion": 0.0281
-            }
-          ],
-          "category": "FAST"
-        },
-        "TTFB": {
-          "percentile": 464,
-          "distributions": [
-            {
-              "min": 0,
-              "max": 800,
-              "proportion": 0.9143
-            },
-            {
-              "min": 800,
-              "max": 1800,
-              "proportion": 0.0594
-            },
-            {
-              "min": 1800,
-              "proportion": 0.0263
-            }
-          ],
-          "category": "FAST"
-        }
-      },
-      "field_availability": {
-        "url_level": false,
-        "origin_level": true,
-        "origin_fallback": true,
-        "url_overall_category": "FAST",
-        "origin_overall_category": "FAST"
-      },
-      "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:20:08.809Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/followership"
-    },
-    {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agile",
-      "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:30.273Z",
+      "fetched_at": "2026-12-05T22:54:25.337Z",
       "scores": {
         "performance": 96,
         "accessibility": 100,
@@ -2371,110 +537,110 @@
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 1051.0188272524088,
-        "TBT_ms": 138.5,
+        "LCP_ms": 1201.0017370015557,
+        "TBT_ms": 193.5,
         "CLS": 0,
-        "FCP_ms": 1051.0188272524088,
-        "TTI_ms": 7864.115246895186,
-        "SI_ms": 4088.39101570215
+        "FCP_ms": 1201.0017370015557,
+        "TTI_ms": 7822.012182106501,
+        "SI_ms": 3342.775767542333
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -2488,124 +654,124 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:20:10.947Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agile"
+      "analysis_utc": "2026-12-05T22:54:00.382Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/guide/four-management"
     },
     {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/activity-abc",
+      "url": "https://doboku-note.com/exam/civil-construction-1/primary/r07-a",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:30.181Z",
+      "fetched_at": "2026-12-05T22:54:24.036Z",
       "scores": {
-        "performance": 93,
+        "performance": 66,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 1051.008025629664,
-        "TBT_ms": 26,
-        "CLS": 0.01829458456658864,
-        "FCP_ms": 1051.008025629664,
-        "TTI_ms": 8293.075225279881,
-        "SI_ms": 7291.793772779527
+        "LCP_ms": 5541.198495460658,
+        "TBT_ms": 240.5,
+        "CLS": 0.05073347284286434,
+        "FCP_ms": 1501,
+        "TTI_ms": 12192.218545819076,
+        "SI_ms": 9077.242608882165
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -2619,13 +785,537 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:20:13.758Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/activity-abc"
+      "analysis_utc": "2026-12-05T22:54:01.176Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/primary/r07-a"
     },
     {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agenda-21",
+      "url": "https://doboku-note.com/exam/civil-construction-1/primary/h26-a",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:43.532Z",
+      "fetched_at": "2026-12-05T22:54:17.975Z",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1351.000373324841,
+        "TBT_ms": 29,
+        "CLS": 0.01738599533602054,
+        "FCP_ms": 1351.000373324841,
+        "TTI_ms": 8351.508034466204,
+        "SI_ms": 5944.247463602105
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:01.892Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/primary/h26-a"
+    },
+    {
+      "url": "https://doboku-note.com/exam/civil-construction-1/secondary/r07",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:54:28.461Z",
+      "scores": {
+        "performance": 95,
+        "accessibility": 97,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1201.002762363797,
+        "TBT_ms": 158,
+        "CLS": 0.01837513189120481,
+        "FCP_ms": 1201.002762363797,
+        "TTI_ms": 11010.13435852024,
+        "SI_ms": 4911.318645255884
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:07.287Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/secondary/r07"
+    },
+    {
+      "url": "https://doboku-note.com/exam/civil-construction-1/secondary/concrete-basics",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:54:45.245Z",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1501.0013029393212,
+        "TBT_ms": 146,
+        "CLS": 0,
+        "FCP_ms": 1501.0013029393212,
+        "TTI_ms": 8020.513804813329,
+        "SI_ms": 3598.7550234193677
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:20.090Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/secondary/concrete-basics"
+    },
+    {
+      "url": "https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:54:51.727Z",
+      "scores": {
+        "performance": 95,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1351,
+        "TBT_ms": 184,
+        "CLS": 0.01857620187932076,
+        "FCP_ms": 1351,
+        "TTI_ms": 7739.5099675021975,
+        "SI_ms": 4333.579714955642
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:26.426Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide"
+    },
+    {
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/quality-overview",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:54:44.131Z",
       "scores": {
         "performance": 98,
         "accessibility": 100,
@@ -2633,110 +1323,110 @@
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 1051.0063892823118,
-        "TBT_ms": 68,
-        "CLS": 0.001254821784488808,
-        "FCP_ms": 1051.0063892823118,
-        "TTI_ms": 8389.55127280269,
-        "SI_ms": 3593.8656932680474
+        "LCP_ms": 1201.0046708318532,
+        "TBT_ms": 156.5,
+        "CLS": 0,
+        "FCP_ms": 1201.0046708318532,
+        "TTI_ms": 7809.029541496191,
+        "SI_ms": 2915.4134878493714
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -2750,124 +1440,124 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:20:27.453Z",
-      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agenda-21"
+      "analysis_utc": "2026-12-05T22:54:27.410Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/textbook/quality-overview"
     },
     {
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/alarp-principle",
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/schedule-overview",
       "strategy": "mobile",
-      "fetched_at": "2026-11-28T00:20:55.606Z",
+      "fetched_at": "2026-12-05T22:54:48.489Z",
       "scores": {
-        "performance": 92,
+        "performance": 99,
         "accessibility": 100,
         "best_practices": 100,
         "seo": 100
       },
       "lab_data": {
-        "LCP_ms": 1051.019126859598,
-        "TBT_ms": 260.5,
+        "LCP_ms": 1201.0022374503014,
+        "TBT_ms": 36.5,
         "CLS": 0,
-        "FCP_ms": 1051.019126859598,
-        "TTI_ms": 7727.117257388794,
-        "SI_ms": 4334.175360637613
+        "FCP_ms": 1201.0022374503014,
+        "TTI_ms": 8272.012343267501,
+        "SI_ms": 3359.1788486298174
       },
       "field_data": {
         "LCP": {
-          "percentile": 990,
+          "percentile": 972,
           "distributions": [
             {
               "min": 0,
               "max": 2500,
-              "proportion": 0.9404
+              "proportion": 0.9417
             },
             {
               "min": 2500,
               "max": 4000,
-              "proportion": 0.0239
+              "proportion": 0.0223
             },
             {
               "min": 4000,
-              "proportion": 0.0357
+              "proportion": 0.0359
             }
           ],
           "category": "FAST"
         },
         "INP": {
-          "percentile": 94,
+          "percentile": 91,
           "distributions": [
             {
               "min": 0,
               "max": 200,
-              "proportion": 0.9444
+              "proportion": 0.9478
             },
             {
               "min": 200,
               "max": 500,
-              "proportion": 0.0453
+              "proportion": 0.0437
             },
             {
               "min": 500,
-              "proportion": 0.0103
+              "proportion": 0.0085
             }
           ],
           "category": "FAST"
         },
         "CLS": {
-          "percentile": 4,
+          "percentile": 6,
           "distributions": [
             {
               "min": 0,
               "max": 10,
-              "proportion": 0.8528
+              "proportion": 0.8207
             },
             {
               "min": 10,
               "max": 25,
-              "proportion": 0.1115
+              "proportion": 0.1433
             },
             {
               "min": 25,
-              "proportion": 0.0357
+              "proportion": 0.036
             }
           ],
           "category": "FAST"
         },
         "FCP": {
-          "percentile": 925,
+          "percentile": 908,
           "distributions": [
             {
               "min": 0,
               "max": 1800,
-              "proportion": 0.9416
+              "proportion": 0.9394
             },
             {
               "min": 1800,
               "max": 3000,
-              "proportion": 0.0302
+              "proportion": 0.0329
             },
             {
               "min": 3000,
-              "proportion": 0.0281
+              "proportion": 0.0278
             }
           ],
           "category": "FAST"
         },
         "TTFB": {
-          "percentile": 464,
+          "percentile": 445,
           "distributions": [
             {
               "min": 0,
               "max": 800,
-              "proportion": 0.9143
+              "proportion": 0.9189
             },
             {
               "min": 800,
               "max": 1800,
-              "proportion": 0.0594
+              "proportion": 0.0561
             },
             {
               "min": 1800,
-              "proportion": 0.0263
+              "proportion": 0.025
             }
           ],
           "category": "FAST"
@@ -2881,7 +1571,1317 @@
         "origin_overall_category": "FAST"
       },
       "lcp_element": null,
-      "analysis_utc": "2026-11-28T00:20:32.853Z",
+      "analysis_utc": "2026-12-05T22:54:30.479Z",
+      "final_url": "https://doboku-note.com/exam/civil-construction-1/textbook/schedule-overview"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:03.990Z",
+      "scores": {
+        "performance": 73,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 5461.70844668911,
+        "TBT_ms": 57,
+        "CLS": 0,
+        "FCP_ms": 1201.0029574470427,
+        "TTI_ms": 7381.518631198802,
+        "SI_ms": 7239.538789524924
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:46.033Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-index"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-passing-strategy",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:07.924Z",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1201.005712258453,
+        "TBT_ms": 173.5,
+        "CLS": 0.01821463388882147,
+        "FCP_ms": 1201.005712258453,
+        "TTI_ms": 7329.0239438833505,
+        "SI_ms": 2461.5317623619594
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:47.435Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/exam-passing-strategy"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-primary",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:04.401Z",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1501.0003068263522,
+        "TBT_ms": 38,
+        "CLS": 0.01874226858562818,
+        "FCP_ms": 1501.0003068263522,
+        "TTI_ms": 8417.505668681537,
+        "SI_ms": 4210.392573804607
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:50.385Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-primary"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-primary",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:09.910Z",
+      "scores": {
+        "performance": 90,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 2165.7031584356637,
+        "TBT_ms": 101,
+        "CLS": 0.01891111785216537,
+        "FCP_ms": 2165.7031584356637,
+        "TTI_ms": 7596.028875033446,
+        "SI_ms": 6643.913298750195
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:54:53.785Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r05-primary"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:20.504Z",
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1051.0166690722215,
+        "TBT_ms": 4,
+        "CLS": 0.003803597830173995,
+        "FCP_ms": 1051.0166690722215,
+        "TTI_ms": 5466.783239575843,
+        "SI_ms": 6637.295373348827
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:55:05.634Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r07-secondary"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/followership",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:23.526Z",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1051.005600797482,
+        "TBT_ms": 4,
+        "CLS": 0.0001176395422958257,
+        "FCP_ms": 1051.005600797482,
+        "TTI_ms": 4452.26988283106,
+        "SI_ms": 4455.987570061247
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:55:06.351Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/followership"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agile",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:27.873Z",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1051.0062718980967,
+        "TBT_ms": 34,
+        "CLS": 0,
+        "FCP_ms": 1051.0062718980967,
+        "TTI_ms": 7883.540109502463,
+        "SI_ms": 3138.560204707765
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:55:09.874Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agile"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/activity-abc",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:26.057Z",
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1051.00519395526,
+        "TBT_ms": 17,
+        "CLS": 0.01829458456658864,
+        "FCP_ms": 1051.00519395526,
+        "TTI_ms": 5414.775819176848,
+        "SI_ms": 3143.961552839131
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:55:11.721Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/activity-abc"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agenda-21",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:46.006Z",
+      "scores": {
+        "performance": 91,
+        "accessibility": 100,
+        "best_practices": 77,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1051.0048178490633,
+        "TBT_ms": 170.9999999999991,
+        "CLS": 0.0003987905511302732,
+        "FCP_ms": 1051.0048178490633,
+        "TTI_ms": 12558.52345798523,
+        "SI_ms": 7110.560770477667
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:55:22.637Z",
+      "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/agenda-21"
+    },
+    {
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/alarp-principle",
+      "strategy": "mobile",
+      "fetched_at": "2026-12-05T22:55:41.250Z",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "lab_data": {
+        "LCP_ms": 1051.006831320521,
+        "TBT_ms": 20,
+        "CLS": 0,
+        "FCP_ms": 1051.006831320521,
+        "TTI_ms": 5490.833268530938,
+        "SI_ms": 3805.718947608667
+      },
+      "field_data": {
+        "LCP": {
+          "percentile": 972,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 2500,
+              "proportion": 0.9417
+            },
+            {
+              "min": 2500,
+              "max": 4000,
+              "proportion": 0.0223
+            },
+            {
+              "min": 4000,
+              "proportion": 0.0359
+            }
+          ],
+          "category": "FAST"
+        },
+        "INP": {
+          "percentile": 91,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 200,
+              "proportion": 0.9478
+            },
+            {
+              "min": 200,
+              "max": 500,
+              "proportion": 0.0437
+            },
+            {
+              "min": 500,
+              "proportion": 0.0085
+            }
+          ],
+          "category": "FAST"
+        },
+        "CLS": {
+          "percentile": 6,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 10,
+              "proportion": 0.8207
+            },
+            {
+              "min": 10,
+              "max": 25,
+              "proportion": 0.1433
+            },
+            {
+              "min": 25,
+              "proportion": 0.036
+            }
+          ],
+          "category": "FAST"
+        },
+        "FCP": {
+          "percentile": 908,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 1800,
+              "proportion": 0.9394
+            },
+            {
+              "min": 1800,
+              "max": 3000,
+              "proportion": 0.0329
+            },
+            {
+              "min": 3000,
+              "proportion": 0.0278
+            }
+          ],
+          "category": "FAST"
+        },
+        "TTFB": {
+          "percentile": 445,
+          "distributions": [
+            {
+              "min": 0,
+              "max": 800,
+              "proportion": 0.9189
+            },
+            {
+              "min": 800,
+              "max": 1800,
+              "proportion": 0.0561
+            },
+            {
+              "min": 1800,
+              "proportion": 0.025
+            }
+          ],
+          "category": "FAST"
+        }
+      },
+      "field_availability": {
+        "url_level": false,
+        "origin_level": true,
+        "origin_fallback": true,
+        "url_overall_category": "FAST",
+        "origin_overall_category": "FAST"
+      },
+      "lcp_element": null,
+      "analysis_utc": "2026-12-05T22:55:25.309Z",
       "final_url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/alarp-principle"
     }
   ]
