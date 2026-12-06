@@ -2894,6 +2894,13 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
   3. 予定タスク `doboku-weekly-collect` を土 12:30 (ずらしを含め 12:40 前後) に移し、段 1 を「launchd のログを読むだけ」にした。旧指示文は `~/.claude/scheduled-tasks-backup/` に退避
   4. 手順書 `doboku-youtube-daily-release` の `scripts/registry.mjs` を `scripts/ops/registry.mjs` に直した (旧版は同じ退避先)
   5. 指示文 5 本を `scripts/scheduled/tasks/` に入れ (PR #1878)、予定タスク `doboku-daily`・`doboku-weekly-collect` は `git show origin/develop:scripts/scheduled/tasks/<名前>.md` を読むだけにした。参照の実在は `check-command-guidance` が見る。旧指示文は `~/.claude/scheduled-tasks-backup/*.SKILL.20261206b.md`
+- **Mac mini の資格情報の整理 (2026-12-06・オーナー承認済み)**: 値はすべて Mac mini のキーチェーン（`npm run auth:setup` で一覧）。
+  - ログイン: `auth:refresh` で A8・もしも・KDP がキーチェーンから入り直し、ココナラは `doboku-note-auth-coconala` を新規登録。Google のブラウザログインは権限のあるアカウントで入り直した。Instagram は未ログイン（収集では使わない）
+  - Google API: 本命のサービスアカウントは `mac-145@`（GSC・GA4 とも権限あり）。新しい鍵を 1 本作ってキーチェーンと GitHub Secrets `GOOGLE_SERVICE_ACCOUNT_KEY_JSON` に入れ、古い鍵は削除。`GA4_PROPERTY_ID` もキーチェーンへ。手元と CI で GSC・GA4 の取得を確認
+  - `doboku-note@` サービスアカウント（GA4 権限なし・CI 未使用）は無効化だけした。鍵 2 本（4/10・5/11）とアカウント本体、GSC の「ユーザーと権限」の登録が残っている
+  - YouTube: OAuth クライアント「デスクトップ クライアント: 1」に新しいシークレットを足し、dobokunotecom でリフレッシュトークンを取り直してキーチェーンへ（チャンネル doboku-note `UCHRnXPq…` を確認）。GitHub Secrets `YOUTUBE_CLIENT_SECRET` も新しい値にし、CI の YouTube Analytics で 102/102 本を確認。古いシークレット（2026-05-10 作成・末尾 l1Cl）は無効化だけした
+  - `.env.local` の R2 の鍵 3 つは `auth:setup -- --import-env-local` でキーチェーンへ移し、行を消した。`GEMINI_API_KEY` は移す前から無効（401）で、使うのは不採用の試行（DN-0939）だけなので削除した
+- **12-12 以降にやること（Mac mini の資格情報）**: 無効化の後に何も止まっていないことを確かめてから、(1) YouTube の古いクライアント シークレット（末尾 l1Cl）を削除、(2) `doboku-note@` サービスアカウントの鍵 2 本・アカウント本体・GSC のユーザー登録を削除。止まったものがあれば、Google Cloud の画面で「有効にする」で戻せる
 - **残り**: 12-07 07:40 の `~/Library/Logs/doboku-note/gsc-indexing.log` と origin の `chore(gsc-local)` の commit、12-07 06:54 の `doboku-daily` が git の指示文を読んで 3 段を回したこと、12-12 の `weekly-review.log` と `chore(weekly-collect)` の commit・12:40 の予定タスクの実行を確かめたら、このカードを消す
 
 ### [DN-1337] Kindle 全巻: 前付けの「公益目的による引用」の言い方を決め、✅❌ の実機表示を KDP のオンラインプレビューアで確かめる
