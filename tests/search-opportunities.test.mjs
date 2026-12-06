@@ -185,3 +185,40 @@ test('dailyBaseline: 最新の窓と、重ならない直前の窓の 1 日あ�
   assert.equal(b.previous.medianClicks, 130, '重なる窓（3 日ずれ）は飛ばして、重ならない直前の窓を比べる');
   assert.equal(dailyBaseline([]), null);
 });
+
+test('Bing の候補の帯は設定の bing.striking だけが持ち、表示の下限は GSC と同じ計測の型から引く', async () => {
+  const { bingStriking } = await import('../scripts/lib/search-opportunities.mjs');
+  const { readFileSync } = await import('node:fs');
+  const config = JSON.parse(readFileSync(new URL('../config/search-strategy.json', import.meta.url), 'utf8'));
+  const b = bingStriking(config);
+  assert.equal(b.minPosition, config.bing.striking.minPosition);
+  assert.equal(b.maxPosition, config.bing.striking.maxPosition);
+  assert.equal(b.minImpressions, config.cycle.measure.minVolume);
+  assert.ok(b.minPosition < config.striking.minPosition, 'Bing の順位は上に集まるので、帯は GSC より上から始まる');
+  // 設定に bing が無ければ GSC と同じ帯
+  const { bing, ...noBing } = config;
+  assert.equal(bingStriking(noBing).minPosition, config.striking.minPosition);
+  // GSC の帯では候補にならない 5 位の語が、Bing の帯では候補になる
+  const rows = [{ date: '2026-11-27', query: '技術士一次試験', impressions: 500, clicks: 5, avgImpressionPosition: 5 }];
+  assert.equal(summarizeBing({ queryPattern: '技術士' }, rows, candidateStriking(config), 28).candidates.length, 0);
+  assert.equal(summarizeBing({ queryPattern: '技術士' }, rows, b, 28).candidates.length, 1);
+});
+
+test('bingLowCtrPages: 表示が多くクリック率が低いページを、見た行数・週の数つきで出す（行の無い週は欠測で 0 にしない）', async () => {
+  const { bingLowCtrPages } = await import('../scripts/lib/search-opportunities.mjs');
+  const S2 = 'https://doboku-note.com';
+  const cfg = { days: 28, minImpressions: 1000, maxCtr: 0.04 };
+  const rows = [
+    { date: '2026-11-06', page: `${S2}/exam/a/overview`, impressions: 600, clicks: 6, avgImpressionPosition: 5 },
+    { date: '2026-11-27', page: `${S2}/exam/a/overview/`, impressions: 600, clicks: 12, avgImpressionPosition: 7 }, // 末尾の / は同じページ
+    { date: '2026-11-27', page: `${S2}/exam/b`, impressions: 2000, clicks: 200, avgImpressionPosition: 4 },       // クリック率が高い
+    { date: '2026-11-27', page: `${S2}/exam/c`, impressions: 900, clicks: 0, avgImpressionPosition: 6 },          // 表示不足
+    { date: '2026-10-02', page: `${S2}/exam/a/overview`, impressions: 9000, clicks: 0, avgImpressionPosition: 5 }, // 窓の外
+  ];
+  const r = bingLowCtrPages(rows, cfg);
+  assert.equal(r.checkedRows, 4);
+  assert.equal(r.buckets, 2);
+  assert.equal(r.pagesSeen, 3);
+  assert.deepEqual(r.pages, [{ page: '/exam/a/overview', impressions: 1200, clicks: 18, ctr: 0.015, position: 6, weeks: 2, missedClicks: 30 }]);
+  assert.deepEqual(bingLowCtrPages([], cfg), { checkedRows: 0, buckets: 0, pagesSeen: 0, pages: [] });
+});

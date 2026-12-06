@@ -319,12 +319,53 @@ export function summarizeBing(cluster, rows, striking, days, endDate) {
   return { queries: all.length, top10: all.filter((q) => q.position != null && inTop(q.position, striking)).length, candidates };
 }
 
-/** 最新の Bing Webmaster の記録（台帳 bing.snapshots）。無ければ null。 */
+/** Bing の候補の帯（設定の bing.striking。無ければ GSC と同じ帯）。表示の下限は GSC と同じく計測の型から引く。 */
+export function bingStriking(config) {
+  return { ...candidateStriking(config), ...(config.bing?.striking ?? {}) };
+}
+
+/** Bing のページ URL を正規のパスへ（オリジン・# と ? 以降・末尾の / を落とす）。 */
+const bingPagePath = (url) => String(url ?? '').replace(/^https?:\/\/[^/]+/, '').replace(/[#?].*$/, '').replace(/(.)\/$/, '$1') || '/';
+
+/**
+ * Bing で表示が多いのにクリック率が低いページ（題名・説明の見直しの候補）。rows = sections.page.rows（週のバケット）。
+ * Bing Webmaster のページ別は週ごとにクリックの多い行だけを返すので、行の無い週は 0 ではなく欠測。
+ * そのため「見た行数・週の数・ページ数」を一緒に返し、ページごとに行のあった週の数（weeks）を付ける。
+ * 並びは「基準のクリック率まで上げたら増えるクリック」（表示 ×（maxCtr − クリック率））の多い順。
+ */
+export function bingLowCtrPages(rows, { days, minImpressions, maxCtr }, endDate) {
+  const end = Date.parse(endDate ?? rows.map((r) => r.date).sort().at(-1));
+  const byPage = new Map();
+  const buckets = new Set();
+  let checkedRows = 0;
+  for (const r of rows) {
+    const age = (end - Date.parse(r.date)) / DAY;
+    if (!(age >= 0 && age < days)) continue;
+    checkedRows++;
+    buckets.add(r.date);
+    const page = bingPagePath(r.page);
+    const g = byPage.get(page) ?? { page, impressions: 0, clicks: 0, posSum: 0, weeks: new Set() };
+    g.impressions += r.impressions ?? 0;
+    g.clicks += r.clicks ?? 0;
+    if (r.avgImpressionPosition > 0) g.posSum += r.avgImpressionPosition * (r.impressions ?? 0);
+    g.weeks.add(r.date);
+    byPage.set(page, g);
+  }
+  const pages = [...byPage.values()]
+    .map((g) => ({ page: g.page, impressions: g.impressions, clicks: g.clicks, ctr: g.impressions ? Math.round((g.clicks / g.impressions) * 10000) / 10000 : null, position: g.impressions && g.posSum ? Math.round((g.posSum / g.impressions) * 10) / 10 : null, weeks: g.weeks.size }))
+    .filter((p) => p.impressions >= minImpressions && p.ctr != null && p.ctr <= maxCtr)
+    .map((p) => ({ ...p, missedClicks: Math.round(p.impressions * maxCtr - p.clicks) }))
+    .sort((a, b) => b.missedClicks - a.missedClicks || b.impressions - a.impressions);
+  return { checkedRows, buckets: buckets.size, pagesSeen: byPage.size, pages };
+}
+
+/** 最新の Bing Webmaster の記録（台帳 bing.snapshots）。無ければ null。pageRows はページ別の区画が取れた回だけ。 */
 function latestBing(root) {
   const file = latestFile(root, 'bing.snapshots');
   if (!file) return null;
   const data = JSON.parse(readFileSync(join(root, file), 'utf8'));
-  return data.sections?.query?.ok ? { file, rows: data.sections.query.rows ?? [] } : null;
+  if (!data.sections?.query?.ok) return null;
+  return { file, rows: data.sections.query.rows ?? [], pageRows: data.sections.page?.ok ? data.sections.page.rows ?? [] : null };
 }
 
 /** 直してよい候補（全クラスター・表示の多い順・同じページは表示の多いクラスターの 1 件だけ）。 */
@@ -384,10 +425,11 @@ export function buildSearchOpportunities(root, { maxCandidates, asOf } = {}) {
   const byPage = experimentsByPage(ledger.experiments);
 
   const bing = latestBing(root);
+  const bingBand = bingStriking(config);
   const days = windowDays(latest.data.meta);
   const all = config.clusters.map((c) => {
     const now = summarizeCluster(c, latest.data.rows, striking, { byPage, dispatchById });
-    const b = bing ? summarizeBing(c, bing.rows, striking, days) : null;
+    const b = bing ? summarizeBing(c, bing.rows, bingBand, days) : null;
     const before = prev ? summarizeCluster(c, prev.data.rows, striking) : null;
     return {
       ...now,
@@ -422,6 +464,9 @@ export function buildSearchOpportunities(root, { maxCandidates, asOf } = {}) {
     source: latest.file,
     previous: prev ? { startDate: prev.data.meta.startDate, endDate: prev.data.meta.endDate, source: prev.file } : null,
     bingSource: bing?.file ?? null,
+    bingBands: bandLabels(bingBand),
+    // ページ別の区画が取れていない回・設定の無いときは null（0 件と区別する）
+    bingLowCtr: bing?.pageRows && config.bing?.lowCtr ? bingLowCtrPages(bing.pageRows, config.bing.lowCtr) : null,
     clusters,
     fileable,
     triage,

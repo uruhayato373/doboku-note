@@ -54,6 +54,15 @@ if (process.argv.includes('--json')) {
     }
   }
 
+  if (r.bingLowCtr) {
+    const t = r.config.bing.lowCtr;
+    const b = r.bingLowCtr;
+    console.log(`
+■ [Bing] 表示が多いのにクリック率が低いページ（直近 ${t.days} 日・表示 ${t.minImpressions} 以上・CTR ${t.maxCtr * 100}% 以下）: ${b.pages.length} ページ`);
+    console.log(`  見た行 ${b.checkedRows}（${b.buckets} 週・${b.pagesSeen} ページ）。週ごとにクリックの多い行だけが入るので、行の無い週は欠測`);
+    for (const p of b.pages.slice(0, 15)) console.log(`  - ${p.page}  表示 ${p.impressions}・クリック ${p.clicks}・CTR ${(p.ctr * 100).toFixed(1)}%・${p.position ?? '—'}位・${p.weeks} 週分（基準まで上げると +${p.missedClicks}）`);
+  } else console.log('\n■ [Bing] ページ別の記録が無い（取得失敗か設定なし）— 検査不成立');
+
   for (const c of r.clusters) {
     console.log(`\n■ ${c.label}: 検索語 ${c.queries} / 表示 ${c.impressions}${d(c.impressions, c.previous?.impressions)} / クリック ${c.clicks} / ${top} ${c.top10}${d(c.top10, c.previous?.top10)} / ${striking} ${c.striking} / 平均 ${c.avgPosition ?? '—'}位`);
     for (const p of c.candidates) {
@@ -63,7 +72,7 @@ if (process.argv.includes('--json')) {
     }
     if (c.candidateTotal > c.candidates.length) console.log(`  …ほか ${c.candidateTotal - c.candidates.length} ページ`);
     if (c.bing) {
-      console.log(`  [Bing] 検索語 ${c.bing.queries} / ${top} ${c.bing.top10} / ${striking}の候補 ${c.bing.candidateTotal}（ページは Bing の集計に無い）`);
+      console.log(`  [Bing] 検索語 ${c.bing.queries} / ${r.bingBands.top} ${c.bing.top10} / ${r.bingBands.striking}の候補 ${c.bing.candidateTotal}（ページは Bing の集計に無い）`);
       for (const q of c.bing.candidates) console.log(`      ${q.position}位 ${q.impressions}回  ${q.query}`);
     }
   }

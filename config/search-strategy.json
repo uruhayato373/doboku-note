@@ -12,6 +12,17 @@
     "minImpressions": 20,
     "maxCtr": 0.03
   },
+  "bing": {
+    "striking": {
+      "minPosition": 4,
+      "maxPosition": 15
+    },
+    "lowCtr": {
+      "days": 84,
+      "minImpressions": 1000,
+      "maxCtr": 0.04
+    }
+  },
   "cycle": {
     "improvePerWeek": 3,
     "legacyGraceDays": 28,

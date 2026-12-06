@@ -59,6 +59,10 @@ key は `config/indexnow.json` と `public/<key>.txt` の一致が前提（公�
 失敗（非 2xx・sitemap/key が読めない）は `automation-failure` Issue。Google の index には無関係＝本 doc の
 coverage 指標は動かない。効果は GA4 の `Organic Search` のうち Bing セッションで見る（GSC には出ない）。
 
+Bing 側のクロールと索引の数は、毎週金曜の `fetch-bing-webmaster` が `data/bing/snapshots/<日付>.json` の
+`sections.crawl`（日次の `inIndex`・`crawledPages`・4xx/5xx）と `crawlIssues`・`feeds` に残す。
+`/sitemap.xml` が Bing に未登録のときだけ、同じ実行が `SubmitFeed` で送る（`feeds.sitemap.submitted`）。
+
 ## 旧 URL の一時 sitemap（2026-09-24〜2026-11-04・DN-0290）
 
 2026-08-22 の URL 移行後も旧 `/docs` が表示の 32%（28 日で 4,487 / 14,183）を取り、新 URL 18 件が「Google が旧 URL を正規に選択」の重複だった（2026-09-23）。

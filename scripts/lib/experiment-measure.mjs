@@ -3,7 +3,7 @@
 //
 // measure 仕様（experiments[].measure・任意）:
 //   { specVersion: 1,
-//     metric: 'gsc.clicks' | 'gsc.impressions' | 'gsc.position' | 'ga4.sessions' | 'ga4.event:<eventName>' | 'sales.revenue' | 'sales.count',
+//     metric: 'gsc.clicks' | 'gsc.impressions' | 'gsc.position' | 'bing.ctr' | 'ga4.sessions' | 'ga4.event:<eventName>' | 'sales.revenue' | 'sales.count',
 //     scope: { pages?: string[], pagePrefix?: string, queries?: string[]（gsc.* だけ・ページ×検索語で測る）, source?: 'google' | 'all', productPrefix?: string, productIds?: string[] },
 //     anchor?: 'YYYY-MM-DD'（既定 started_at の日付）, preDays: 28, postDays: 28, lagDays: 3,
 //     direction: 'increase' | 'decrease', minEffect: 0.1（相対）, minVolume: 20,
@@ -13,7 +13,7 @@
 import { createHash } from 'node:crypto';
 import { addDays, GSC_FINAL_LAG_DAYS } from './business-direction.mjs';
 
-const METRIC = /^(gsc\.(clicks|impressions|position)|ga4\.sessions|ga4\.event:[a-z0-9_]+|sales\.(revenue|count))$/;
+const METRIC = /^(gsc\.(clicks|impressions|position)|bing\.ctr|ga4\.sessions|ga4\.event:[a-z0-9_]+|sales\.(revenue|count))$/;
 
 /** 仕様の検査。エラーの配列（空なら有効）。 */
 export function specErrors(spec) {
@@ -61,6 +61,9 @@ export function completeOn(spec, startedAt) {
   return addDays(postEndFull, GSC_FINAL_LAG_DAYS);
 }
 
+/** 率・順位のように、窓の日数で割らずにそのまま比べる指標。 */
+const isRateMetric = (metric) => metric === 'gsc.position' || metric === 'bing.ctr';
+
 const days = (w) => Math.round((Date.parse(w.endDate) - Date.parse(w.startDate)) / 86400000) + 1;
 
 /**
@@ -76,7 +79,7 @@ export function verdictHint(spec, pre, post, windows) {
   }
   const minVolume = spec.minVolume ?? 20;
   if (pre.value == null || post.value == null || (pre.volume ?? 0) < minVolume || (post.volume ?? 0) < minVolume) return 'insufficient-data';
-  const isRate = spec.metric === 'gsc.position';
+  const isRate = isRateMetric(spec.metric);
   const a = isRate ? pre.value : pre.value / days(windows.pre);
   const b = isRate ? post.value : post.value / days(windows.post);
   if (a === 0) return b > 0 ? (spec.direction === 'increase' ? 'improved' : 'worse') : 'no-effect';
@@ -91,7 +94,7 @@ export function verdictHint(spec, pre, post, windows) {
 /** 比較用の日あたり差分（%）。position はそのまま差。 */
 export function deltaPct(spec, pre, post, windows) {
   if (pre.value == null || post.value == null) return null;
-  if (spec.metric === 'gsc.position') return pre.value ? Math.round(((post.value - pre.value) / pre.value) * 1000) / 10 : null;
+  if (isRateMetric(spec.metric)) return pre.value ? Math.round(((post.value - pre.value) / pre.value) * 1000) / 10 : null;
   const a = pre.value / days(windows.pre), b = post.value / days(windows.post);
   return a ? Math.round(((b - a) / a) * 1000) / 10 : null;
 }
@@ -118,6 +121,23 @@ export function sumGscPages(rows, spec) {
   if (spec.metric === 'gsc.position') return { value: impressions ? Math.round((hit.reduce((a, r) => a + r.position * r.impressions, 0) / impressions) * 10) / 10 : null, volume: impressions };
   return spec.metric === 'gsc.clicks' ? { value: clicks, volume: clicks } : { value: impressions, volume: impressions };
 }
+
+/**
+ * Bing Webmaster のページ別（週のバケット・date はバケットの開始日）を scope と窓で絞り、クリック率を出す（bing.ctr）。
+ * バケットが窓にまるごと入る週だけを数える（窓をまたぐ週は前後どちらにも入れない）。
+ * Bing は週ごとにクリックの多い行だけを返すので、行の無い週は 0 ではなく欠測。weeks（行のあった週の数）を一緒に返し、
+ * 1 行も無ければ value は null（判定は insufficient-data）。volume は表示回数。
+ */
+export function sumBingPages(rows, spec, window) {
+  const path = (url) => String(url ?? '').replace(/^https?:\/\/[^/]+/, '').replace(/[#?].*$/, '').replace(/(.)\/$/, '$1') || '/';
+  const hit = rows.filter((r) => inScope(path(r.page), spec.scope) && r.date >= window.startDate && addDays(r.date, 6) <= window.endDate);
+  const clicks = hit.reduce((a, r) => a + (r.clicks ?? 0), 0);
+  const impressions = hit.reduce((a, r) => a + (r.impressions ?? 0), 0);
+  return { value: impressions ? Math.round((clicks / impressions) * 10000) / 10000 : null, volume: impressions, weeks: new Set(hit.map((r) => r.date)).size };
+}
+
+/** Bing の記録が窓の終わりまで届いているか（最後のバケットの 7 日目が窓の終わり以降）。届いていなければ途中経過。 */
+export const bingCovers = (rows, window) => rows.some((r) => addDays(r.date, 6) >= window.endDate);
 
 /**
  * 同じ仕様・同じ事後窓の自動計測が既にあるか（冪等性）。途中（complete=false）の計測しか無い窓は、

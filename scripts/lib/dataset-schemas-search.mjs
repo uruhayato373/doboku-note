@@ -823,6 +823,14 @@ const bingPosition = {
   avgImpressionPosition: z.number().describe('表示されたときの平均順位'),
 };
 
+/** 応答に無い項目は null で残す（0 と読まない） */
+const bingCount = (what) => z.number().min(0).nullable().describe(what);
+const bingExtra = (rowShape) =>
+  z.discriminatedUnion('ok', [
+    z.strictObject({ ok: z.literal(true), rows: z.array(z.looseObject(rowShape)) }),
+    z.strictObject({ ok: z.literal(false), error: z.string().min(1) }),
+  ]);
+
 /** Bing Webmaster の検索指標（1 回の取得）。区画は query・page・traffic の 3 つで、全部失敗なら書かれない */
 export const BingSnapshots = z
   .strictObject({
@@ -834,7 +842,20 @@ export const BingSnapshots = z
       query: bingSection({ ...bingBase, query: z.string(), ...bingPosition }),
       page: bingSection({ ...bingBase, page: z.string(), ...bingPosition }),
       traffic: bingSection(bingBase),
+      crawl: bingSection({ date: jstDate('日付'), crawledPages: bingCount('クロールしたページ数'), inIndex: bingCount('Bing の索引に入っているページ数'), code4xx: bingCount('4xx の数'), code5xx: bingCount('5xx の数'), crawlErrors: bingCount('クロールエラーの数') }).optional().describe('GetCrawlStats（日次。2026-12 に追加したので、それより前の記録には無い）'),
     }),
+    crawlIssues: bingExtra({ url: z.string(), httpCode: z.number().nullable(), inLinks: z.number().nullable() }).optional().describe('GetCrawlIssues（クロールで問題のあった URL）'),
+    feeds: z
+      .discriminatedUnion('ok', [
+        z.strictObject({
+          ok: z.literal(true),
+          rows: z.array(z.looseObject({ url: z.string(), urlCount: z.number().nullable() })),
+          sitemap: z.strictObject({ url: z.url(), listed: z.boolean().describe('取得時点で Bing に登録済みだったか'), submitted: z.boolean().describe('未登録だったのでこの回に SubmitFeed で送ったか') }),
+        }),
+        z.strictObject({ ok: z.literal(false), error: z.string().min(1) }),
+      ])
+      .optional()
+      .describe('GetFeeds（Bing に登録済みの sitemap）'),
   })
   .superRefine((s, ctx) => {
     const sections = Object.entries(s.sections);

@@ -36,5 +36,37 @@ export function normalizeBing(kind, body, { since = null } = {}) {
   return rows.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
 }
 
+/**
+ * GetCrawlStats（日次・直近 6 か月）→ クロールと索引の数。InIndex が Bing の索引に入っているページ数。
+ * 項目名は Microsoft の文書の応答例のとおり。応答に無い項目は 0 ではなく null で残す（無いものを 0 と読まない）。
+ */
+const CRAWL_FIELDS = { crawledPages: 'CrawledPages', inIndex: 'InIndex', inLinks: 'InLinks', code2xx: 'Code2xx', code301: 'Code301', code302: 'Code302', code4xx: 'Code4xx', code5xx: 'Code5xx', allOtherCodes: 'AllOtherCodes', blockedByRobotsTxt: 'BlockedByRobotsTxt', crawlErrors: 'CrawlErrors', containsMalware: 'ContainsMalware' };
+const orNull = (v) => (v == null || !Number.isFinite(Number(v)) ? null : Number(v));
+export function normalizeBingCrawl(body, { since = null } = {}) {
+  const rows = [];
+  for (const r of Array.isArray(body?.d) ? body.d : []) {
+    const date = parseBingDate(r.Date);
+    if (!date || (since && date < since)) continue;
+    rows.push({ date, ...Object.fromEntries(Object.entries(CRAWL_FIELDS).map(([k, src]) => [k, orNull(r[src])])) });
+  }
+  return rows.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+}
+
+/** GetCrawlIssues → クロールで問題のあった URL（issues は Bing の列挙値の数値か名前をそのまま残す）。 */
+export function normalizeBingIssues(body) {
+  return (Array.isArray(body?.d) ? body.d : []).map((r) => ({ url: String(r.Url ?? ''), httpCode: orNull(r.HttpCode), issues: r.Issues ?? null, inLinks: orNull(r.InLinks) }));
+}
+
+/** GetFeeds → Bing に登録済みの sitemap・フィード。 */
+export function normalizeBingFeeds(body) {
+  return (Array.isArray(body?.d) ? body.d : []).map((r) => ({ url: String(r.Url ?? ''), type: r.Type ?? null, status: r.Status ?? null, urlCount: orNull(r.UrlCount), submitted: parseBingDate(r.Submitted), lastCrawled: parseBingDate(r.LastCrawled) }));
+}
+
+/** sitemap が Bing に登録済みか（URL の末尾の / と大文字小文字の違いは同じとみなす）。 */
+export const hasFeed = (feeds, sitemapUrl) => {
+  const norm = (u) => String(u ?? '').toLowerCase().replace(/\/$/, '');
+  return feeds.some((f) => norm(f.url) === norm(sitemapUrl));
+};
+
 /** API キーを含む URL をログへ出さないための伏せ字。 */
 export const redactKey = (s) => String(s ?? '').replace(/apikey=[^&\s]+/gi, 'apikey=***');
