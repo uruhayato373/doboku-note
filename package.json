@@ -751,13 +751,11 @@
     "glob": {
       "minimatch": "^11.0.1"
     },
-    "rimraf": {
-      "glob": {
-        "minimatch": "^3.1.5"
-      }
-    },
     "textlint": {
       "glob": "^14.0.6"
+    },
+    "@lhci/cli": {
+      "chrome-launcher": "^1.2.1"
     },
     "get-uri": {
       "basic-ftp": "6.2.4"
