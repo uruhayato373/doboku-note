@@ -1,29 +1,9 @@
 {
   "aborted": [
     {
-      "noteId": "nd88d5ec77f2d",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-10-24T07:59:28"
-    },
-    {
-      "noteId": "n653cd1b3ee71",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-10-24T08:09:47"
-    },
-    {
-      "noteId": "nd4320a66d09f",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-10-24T08:10:37"
-    },
-    {
       "noteId": "nfe8bc37ce88e",
       "reason": "attachment-daily-limit",
       "at": "2026-11-10T05:29:29"
-    },
-    {
-      "noteId": "n7b5e252a5f20",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-11-14T09:08:35"
     },
     {
       "noteId": "n783dce3314e0",
@@ -31,39 +11,9 @@
       "at": "2026-11-14T09:16:52"
     },
     {
-      "noteId": "n4c437543784a",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-11-14T09:18:45"
-    },
-    {
-      "noteId": "n7b703556f9f7",
-      "reason": "page.goto: net::ERR_ABORTED at https://editor.note.com/notes/n7b703556f9f7/edit\nCall log:\n  - navigating to \"https://edi",
-      "at": "2026-11-14T09:26:57"
-    },
-    {
-      "noteId": "ndfdb0800f462",
-      "reason": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n",
-      "at": "2026-11-14T09:33:59"
-    },
-    {
-      "noteId": "nddd74430c395",
-      "reason": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://editor.note.com/notes/nddd74430c395/edit\", wai",
-      "at": "2026-11-14T09:35:10"
-    },
-    {
-      "noteId": "n09be9089e1d9",
-      "reason": "更新フローが false を返した（保存せず中断）",
-      "at": "2026-11-14T09:36:50"
-    },
-    {
       "noteId": "nffa7e4e03391",
       "reason": "img-lost",
       "at": "2026-11-27T12:46:44"
-    },
-    {
-      "noteId": "n6f9854578518",
-      "reason": "page.evaluate: Target page, context or browser has been closed",
-      "at": "2026-11-27T12:52:46"
     },
     {
       "noteId": "n801ee5046624",
