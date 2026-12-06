@@ -71,7 +71,8 @@ async function run() {
         const [ads] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'totalAdRevenue' }, { name: 'publisherAdImpressions' }], ...(qualification === 'all' ? {} : { dimensionFilter: field('pagePath', `/exam/${qualification}/`, 'BEGINS_WITH') }) });
         const adImpressions = Number(ads.rows?.[0]?.metricValues?.[1]?.value ?? 0);
         // 広告の表示が 0 回なら、リンクが外れたか権限が消えた疑い。0 円を記録せず欠測にする（欠測を 0 に変換しない）
-        if (adImpressions > 0) values.adsenseRevenue = Number(ads.rows?.[0]?.metricValues?.[0]?.value ?? 0);
+        // GA4 は円でも小数（例 2787.238415）を返す。記録は整数の円しか受けないので四捨五入する（小数のままだと記録全体が拒否され、その週の計測がすべて失われる）
+        if (adImpressions > 0) values.adsenseRevenue = Math.round(Number(ads.rows?.[0]?.metricValues?.[0]?.value ?? 0));
         else console.log(`[business-metrics] ${qualification} ${period.startDate}〜${period.endDate}: 広告の表示 0 回。AdSense 収益は欠測として載せない（GA4 とのリンクを確かめる）`);
       }
       const limited = campaignLimited || users.metadata?.subjectToThresholding || events.metadata?.subjectToThresholding || social.some((r) => r.metadata?.subjectToThresholding) || users.metadata?.samplingMetadatas?.length || events.metadata?.samplingMetadatas?.length || social.some((r) => r.metadata?.samplingMetadatas?.length);
@@ -94,4 +95,4 @@ async function run() {
   console.log(`[business-metrics] ${pending.length}集計検査、${count}記録追記。個人情報なし`);
 }
 // exit 1 = 取得失敗、exit 2 = 明示の --monthly が確定前で取得対象外（検査不成立）。
-run().catch((e) => { const reason = ['credentials-unavailable', 'property-mismatch', 'gsc-final-data-not-yet-due'].includes(e.message) ? e.message : 'api-or-network-failed'; console.error(`[business-metrics] 取得不成立 (${reason})。未取得値は記録しません。`); process.exitCode = reason === 'gsc-final-data-not-yet-due' ? 2 : 1; });
+run().catch((e) => { const reason = ['credentials-unavailable', 'property-mismatch', 'gsc-final-data-not-yet-due'].includes(e.message) ? e.message : 'api-or-network-failed'; console.error(`[business-metrics] 取得不成立 (${reason})。未取得値は記録しません。`); if (reason === 'api-or-network-failed') console.error(`[business-metrics] 詳細: ${String(e?.code ?? '')} ${String(e?.message ?? e).slice(0, 300)}`); process.exitCode = reason === 'gsc-final-data-not-yet-due' ? 2 : 1; });
