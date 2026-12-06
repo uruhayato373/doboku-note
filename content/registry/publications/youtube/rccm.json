@@ -8,7 +8,7 @@
       "work": "rccm-mondai1-keiken-kakikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "rccm/rccm-mondai1-keiken-kakikata/youtube.longform/cover",
         "scene-001": "rccm/rccm-mondai1-keiken-kakikata/youtube.longform/scene-001",
@@ -70,11 +70,12 @@
       "platform": {
         "id": "81uGKwwkWnM",
         "url": "https://www.youtube.com/watch?v=81uGKwwkWnM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/rccm/rccm-mondai1-keiken-kakikata/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-06T04:17:57.231Z"
+        },
+        "publishedAt": "2026-12-05T11:30:33.000Z"
       },
       "thumbnail": {
         "status": "set",

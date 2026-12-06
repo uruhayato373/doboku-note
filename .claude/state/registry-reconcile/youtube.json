@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T04:44:39.362Z",
+  "checkedAt": "2026-12-06T04:17:57.231Z",
   "channel": "youtube",
   "targets": 120,
   "checked": 120,
   "observed": 120,
   "advanced": [
-    "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.short.point-ryakushiki-2",
-    "pe-construction/pe-environment-shutsudai-yomikata/youtube.longform"
+    "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-joukyou-2",
+    "civil-construction-1/c1-keiken-anzen-kakikata/youtube.short.point-katsudou-1",
+    "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform",
+    "rccm/rccm-mondai1-keiken-kakikata/youtube.longform"
   ],
   "findings": []
 }
