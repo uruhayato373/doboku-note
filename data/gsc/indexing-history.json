@@ -3016,6 +3016,45 @@
       },
       "slugs": [],
       "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-12-06T22-40-07Z",
+      "collectedAt": "2026-12-06T22:40:07.134Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 11,
+      "accepted": 10,
+      "alreadyIndexed": 1,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/concrete-chief-engineer/primary/durability",
+        "/exam/pe-construction/guide/pe-secondary-essay-guide",
+        "/exam/pe-comprehensive-management/past-exams/r02-primary",
+        "/exam/civil-construction-2/primary/h21",
+        "/exam/civil-construction-1/textbook/construction-byproduct-recycle",
+        "/practice/material-selection-receiving",
+        "/exam/pe-comprehensive-management/keywords/demand-forecasting",
+        "/exam/pe-comprehensive-management/past-exams/h21-secondary",
+        "/practice/reference-values",
+        "/exam/pe-comprehensive-management/past-exams/h27-primary",
+        "/exam/pe-comprehensive-management/keywords/clearance-level"
+      ],
+      "acceptedSlugs": [
+        "/exam/concrete-chief-engineer/primary/durability",
+        "/exam/pe-construction/guide/pe-secondary-essay-guide",
+        "/exam/pe-comprehensive-management/past-exams/r02-primary",
+        "/exam/civil-construction-2/primary/h21",
+        "/exam/civil-construction-1/textbook/construction-byproduct-recycle",
+        "/practice/material-selection-receiving",
+        "/exam/pe-comprehensive-management/past-exams/h21-secondary",
+        "/practice/reference-values",
+        "/exam/pe-comprehensive-management/past-exams/h27-primary",
+        "/exam/pe-comprehensive-management/keywords/clearance-level"
+      ]
     }
   ]
 }
