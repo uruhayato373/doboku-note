@@ -10,7 +10,10 @@
  */
 
 const RULE_FIELDS = ['description', 'action', 'expression', 'enabled'];
-const BOT_BOOLEAN_KEYS = ['fight_mode', 'enable_js', 'using_latest_model', 'auto_update_model', 'suppress_session_score'];
+const BOT_BOOLEAN_KEYS = ['fight_mode', 'enable_js', 'using_latest_model', 'auto_update_model', 'suppress_session_score', 'is_robots_txt_managed'];
+// AI ボットの遮断（block / disabled / only_on_ad_pages）と AI Labyrinth（enabled / disabled）。管理画面で切り替わると
+// AI 検索からの参照が止まる（robots-ai-crawler-decision.md）。項目名は GET /zones/{id}/bot_management の文書どおり。
+const BOT_STRING_KEYS = ['ai_bots_protection', 'crawler_protection'];
 
 const normalizeRule = (rule) => {
   const out = {};
@@ -48,6 +51,9 @@ export function normalizeZoneConfig(raw) {
   if (!botRaw.unavailable) {
     for (const key of BOT_BOOLEAN_KEYS) {
       if (typeof botRaw[key] === 'boolean') botManagement[key] = botRaw[key];
+    }
+    for (const key of BOT_STRING_KEYS) {
+      if (typeof botRaw[key] === 'string') botManagement[key] = botRaw[key];
     }
   }
 

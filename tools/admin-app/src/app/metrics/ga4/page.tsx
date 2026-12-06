@@ -62,6 +62,34 @@ function Section({
   );
 }
 
+interface SourceAuditRow {
+  source: string;
+  totalUsers: number;
+  sessions?: number;
+  foreignRatio: number;
+  engagementRate: number;
+  ai?: boolean;
+  [k: string]: unknown;
+}
+
+/** 参照元別（週次の bot 監査の報告。AI アシスタントの参照元は人数が少なくても残る）。 */
+function SourceAudit({ snap }: { snap: SnapshotFile | null }) {
+  const rows = (loadSnapshot<SourceAuditRow>(snap)?.rows ?? []).slice().sort((a, b) => (b.totalUsers || 0) - (a.totalUsers || 0));
+  const top = rows.filter((r, i) => i < 20 || r.ai);
+  const cols: DataTableCol<SourceAuditRow>[] = [
+    { key: 'source', label: '参照元', render: (r) => (r.ai ? `${r.source}（AI）` : r.source) },
+    { key: 'totalUsers', label: 'ユーザー', num: true, render: (r) => fmt.int(r.totalUsers) },
+    { key: 'sessions', label: 'セッション', num: true, render: (r) => (r.sessions == null ? '—' : fmt.int(r.sessions)) },
+    { key: 'engagementRate', label: 'エンゲージ率', num: true, render: (r) => fmt.pct(r.engagementRate) },
+    { key: 'foreignRatio', label: '海外比率', num: true, render: (r) => fmt.pct(r.foreignRatio) },
+  ];
+  return (
+    <PanelCard title="参照元別" description={<Freshness snapshot={snap} />}>
+      <DataTable {...toDataTable(cols, top)} />
+    </PanelCard>
+  );
+}
+
 export default async function Ga4Page({
   searchParams,
 }: {
@@ -109,7 +137,7 @@ export default async function Ga4Page({
         </Stack>
       </PanelCard>}
 
-      {tab === 'source' && <Section title="参照元別" snap={latestSnapshot('ga4.source')} dimKey="source" dimLabel="参照元" limit={20} />}
+      {tab === 'source' && <SourceAudit snap={latestSnapshot('ga4.bot-audit')} />}
       {tab === 'sns' && (
         <Section
           title="SNS 流入（source / medium）"

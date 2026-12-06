@@ -32,6 +32,16 @@ test('paths and source groups normalise for joining GA4 with GSC', () => {
   assert.equal(sourceGroup('Organic Social', 'x'), 'organic-social');
 });
 
+test('AI sources group as ai-assistant whatever channel GA4 assigned', () => {
+  const ai = ['openai', 'chatgpt.com'];
+  assert.equal(sourceGroup('Organic Search', 'openai', undefined, ai), 'ai-assistant');
+  assert.equal(sourceGroup('Referral', 'OpenAI', undefined, ai), 'ai-assistant');
+  assert.equal(sourceGroup('AI Assistant', 'chatgpt.com', undefined, ai), 'ai-assistant');
+  assert.equal(sourceGroup('AI Assistant', 'unknown-bot', undefined, ai), 'ai-assistant');
+  assert.equal(sourceGroup('Referral', 'example.com', undefined, ai), 'referral');
+  assert.equal(sourceGroup('Organic Search', 'openai'), 'organic-other', '設定が無ければ従来どおり');
+});
+
 test('foldLanding sums week/base per page×group via the named dateRange column', () => {
   const report = {
     dimensionHeaders: ['landingPage', 'sessionSource', 'sessionDefaultChannelGroup', 'dateRange'],

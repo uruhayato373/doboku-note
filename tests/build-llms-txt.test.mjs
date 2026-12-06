@@ -64,3 +64,18 @@ test('ハブ URL: exam は /exam/<slug>、他の領域はその領域のハブ',
   assert.equal(hubPathFor('civil-construction-1', categories, areas), '/exam/civil-construction-1');
   assert.equal(hubPathFor('civil-practice', categories, areas), '/practice');
 });
+
+test('llms-full.txt は無料ツールと基準書の章を記事の後ろに並べ、冒頭に件数を書く', () => {
+  const pages = collectPages({ docs, registry, categories, pathFor });
+  const extra = {
+    tools: [{ path: '/tools/kakomon-quiz', title: '過去問 無料演習', description: '4択で演習。' }],
+    standards: [{ path: '/standards/mlit/common/1-1', title: '共通仕様書 第1章 総則', description: '本文と解説。' }],
+  };
+  const out = buildFull({ pages, registry, categories, extra, origin: 'https://example.test' });
+  assert.match(out, /無料ツール 1 ページ・公的基準の章 1 ページ/);
+  assert.match(out, /## 無料ツール（過去問の演習・現場の計算）（1 ページ）\n\n- \[過去問 無料演習\]\(https:\/\/example.test\/tools\/kakomon-quiz\) — 4択で演習。/);
+  assert.match(out, /- \[共通仕様書 第1章 総則\]\(https:\/\/example.test\/standards\/mlit\/common\/1-1\)/);
+  assert.ok(out.indexOf('## 無料ツール') > out.indexOf('## 土木施工の実務'));
+  const plain = buildFull({ pages, registry, categories, origin: 'https://example.test' });
+  assert.doesNotMatch(plain, /無料ツール|公的基準の章/);
+});

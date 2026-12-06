@@ -25,6 +25,7 @@ import { isCliEntry } from '../lib/cli-run.mjs';
 const DOC_META = join(REPO_ROOT, 'src/config/doc-meta-index.json');
 const CATEGORIES = join(REPO_ROOT, 'src/config/categories.json');
 const TAXONOMY = join(REPO_ROOT, 'src/config/content-taxonomy.json');
+const EXTRA = join(REPO_ROOT, 'src/config/llms-extra.json');
 const OUT_INDEX = join(REPO_ROOT, 'public/llms.txt');
 const OUT_FULL = join(REPO_ROOT, 'public/llms-full.txt');
 const MAIN_PAGES_PER_QUALIFICATION = 12;
@@ -106,11 +107,12 @@ export function buildIndex({ pages, registry, categories, areas, origin = SITE_O
   return `${L.join('\n')}\n`;
 }
 
-export function buildFull({ pages, registry, categories, origin = SITE_ORIGIN }) {
+export function buildFull({ pages, registry, categories, extra = { tools: [], standards: [] }, origin = SITE_ORIGIN }) {
   const cat = (slug) => categories.find((c) => c.slug === slug);
   const L = [];
   L.push('# doboku-note 全ページインデックス（LLM 引用用）', '');
-  L.push(`${origin} の公開記事 ${pages.total} ページ。1 行 1 ページ: [タイトル](URL) — 概要。資格の並びは qualification-registry、URL は正規公開パス。`, '');
+  const others = extra.tools.length + extra.standards.length;
+  L.push(`${origin} の公開記事 ${pages.total} ページ${others ? `と、無料ツール ${extra.tools.length} ページ・公的基準の章 ${extra.standards.length} ページ` : ''}。1 行 1 ページ: [タイトル](URL) — 概要。資格の並びは qualification-registry、URL は正規公開パス。`, '');
   const section = (label, list) => {
     if (!list || list.length === 0) return;
     L.push(`## ${label}（${list.length} ページ）`, '');
@@ -119,6 +121,9 @@ export function buildFull({ pages, registry, categories, origin = SITE_ORIGIN })
   };
   for (const id of pages.order) section(qualificationLabel(registry, id), pages.byCat.get(id));
   for (const slug of pages.otherCats) section(cat(slug)?.label ?? slug, pages.byCat.get(slug));
+  // 記事以外のページ。過去問の演習ツールと基準書の章は AI アシスタントからの着地が多い（2026-12-06）。章は検索に載せるものだけ
+  section('無料ツール（過去問の演習・現場の計算）', extra.tools);
+  section('公的基準の章（共通仕様書・要領）', extra.standards);
   return `${L.join('\n').trimEnd()}\n`;
 }
 
@@ -134,7 +139,13 @@ function main() {
     process.exitCode = 2;
     return;
   }
-  const outputs = [[OUT_INDEX, buildIndex({ pages, registry, categories, areas })], [OUT_FULL, buildFull({ pages, registry, categories })]];
+  if (!existsSync(EXTRA)) {
+    console.error('[build-llms-txt] src/config/llms-extra.json が無い（検査不成立: npm run build-llms-txt は先に build-llms-extra.ts を回す。node で直接呼んだなら npm run 経由にする）');
+    process.exitCode = 2;
+    return;
+  }
+  const extra = JSON.parse(readFileSync(EXTRA, 'utf8'));
+  const outputs = [[OUT_INDEX, buildIndex({ pages, registry, categories, areas })], [OUT_FULL, buildFull({ pages, registry, categories, extra })]];
   let changed = 0;
   for (const [path, body] of outputs) {
     const same = existsSync(path) && readFileSync(path, 'utf8') === body;
@@ -142,7 +153,7 @@ function main() {
     changed += 1;
     if (!check) writeFileSync(path, body);
   }
-  console.log(`[build-llms-txt] 公開記事 ${pages.total} 件（資格 ${pages.order.length}・その他カテゴリ ${pages.otherCats.length}・正規パス無しで除外 ${pages.skipped}）/ ${check ? '差分' : '書換'} ${changed} ファイル`);
+  console.log(`[build-llms-txt] 公開記事 ${pages.total} 件（資格 ${pages.order.length}・その他カテゴリ ${pages.otherCats.length}・正規パス無しで除外 ${pages.skipped}）・ツール ${extra.tools.length} 件・基準書の章 ${extra.standards.length} 件 / ${check ? '差分' : '書換'} ${changed} ファイル`);
   if (check && changed) process.exitCode = 1;
 }
 

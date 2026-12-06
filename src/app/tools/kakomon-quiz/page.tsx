@@ -7,6 +7,7 @@ import { SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { quizQuestionCount, quizYearCount, quizYearRange } from "@/lib/quiz-summary";
 import { toolByHref } from "@/lib/tools";
 import ToolPageShell from "@/components/tools/ToolPageShell";
+import ToolStructuredData from "@/components/seo/ToolStructuredData";
 
 const tool = toolByHref("/tools/kakomon-quiz");
 
@@ -47,6 +48,12 @@ export default function KakomonQuizPage() {
         </>
       }
     >
+      <ToolStructuredData
+        path="/tools/kakomon-quiz"
+        name={tool.title}
+        description={`1級土木施工管理技士 第一次検定の過去問 ${quizYearRange("civil-1")} 全${quizQuestionCount("civil-1")}問を、即採点と全選択肢の解説つきで無料演習できる4択クイズ。`}
+        about="1級土木施工管理技士 第一次検定"
+      />
       <KakomonQuizClient />
       <QuizNoteProducts products={NOTE_PRODUCTS} placement="tools-kakomon-quiz" />
     </ToolPageShell>

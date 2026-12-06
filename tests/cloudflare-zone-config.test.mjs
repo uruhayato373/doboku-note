@@ -95,3 +95,11 @@ test('hasDrift: added/removed/changed いずれかがあれば true、全て空�
   assert.equal(hasDrift({ added: [], removed: ['y'], changed: [] }), true);
   assert.equal(hasDrift({ added: [], removed: [], changed: [{ path: 'z', from: 1, to: 2 }] }), true);
 });
+
+test('normalizeZoneConfig: AI ボットの遮断・管理 robots.txt・AI Labyrinth を追跡し、切替を差分に出す', () => {
+  const before = normalizeZoneConfig({ botManagement: { fight_mode: false, ai_bots_protection: 'disabled', is_robots_txt_managed: false, crawler_protection: 'disabled', ai_bots_protection_note: 1 } });
+  assert.deepEqual(before.botManagement, { fight_mode: false, is_robots_txt_managed: false, ai_bots_protection: 'disabled', crawler_protection: 'disabled' });
+  const after = normalizeZoneConfig({ botManagement: { fight_mode: false, ai_bots_protection: 'block', is_robots_txt_managed: false, crawler_protection: 'disabled' } });
+  const diff = diffZoneConfig(before, after);
+  assert.ok(diff.changed.some((c) => (c.path ?? c) === 'botManagement.ai_bots_protection'));
+});

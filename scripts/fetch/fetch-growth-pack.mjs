@@ -82,7 +82,7 @@ async function main() {
       metrics: [{ name: 'sessions' }, { name: 'engagedSessions' }, { name: 'activeUsers' }, { name: 'keyEvents' }],
       dimensionFilter: andFilter([japanFilter(), spamExclusion()]),
     });
-    return { rowCount: report.rowCount, truncated: report.truncated, limited: isLimited(report.metadata), rows: foldLanding(report, { organicSources: cfg.organicSources }) };
+    return { rowCount: report.rowCount, truncated: report.truncated, limited: isLimited(report.metadata), rows: foldLanding(report, { organicSources: cfg.organicSources, aiSources: cfg.aiSources }) };
   });
 
   await run('ga4Events', async () => {

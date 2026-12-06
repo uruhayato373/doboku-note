@@ -9,6 +9,16 @@
     "bing",
     "yahoo"
   ],
+  "aiSources": [
+    "openai",
+    "chatgpt.com",
+    "perplexity",
+    "perplexity.ai",
+    "copilot.com",
+    "copilot.microsoft.com",
+    "claude.ai",
+    "gemini.google.com"
+  ],
   "events": [
     "page_view",
     "note_cta_click",

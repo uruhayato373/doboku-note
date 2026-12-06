@@ -375,6 +375,18 @@
       }
     },
     {
+      "id": "aiAssistantUsers",
+      "stage": "集客",
+      "label": "AI アシスタント経由のサイト利用者",
+      "unit": "人",
+      "definition": "GA4・日本・セッションの参照元が config/growth-cycle.json の aiSources（openai・chatgpt.com・perplexity・copilot・claude.ai・gemini）のどれかのアクティブユーザー。期間全体を重複排除した値。GA4 の区分（AI Assistant）は参照元ごとに揺れるので、区分ではなく参照元の名前で数える。目標は置かず、AI クローラーの許可（docs/operations/robots-ai-crawler-decision.md）の効果を検索クリックと並べて読む。",
+      "channel": "GA4",
+      "supply": "ci",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
       "id": "youtubeCampaignClicks",
       "stage": "送客",
       "label": "動画からの教材クリック",
