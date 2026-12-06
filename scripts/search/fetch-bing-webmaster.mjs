@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * fetch-bing-webmaster.mjs — Bing Webmaster Tools API から検索クエリ・ページ・日次トラフィックを取得する。
+ * fetch-bing-webmaster.mjs — Bing Webmaster Tools API から検索クエリ・ページ・日次トラフィックと、クロール・索引の数、クロールの問題、登録済みの sitemap を取得する。
+ * sitemap（/sitemap.xml）が Bing に未登録のときだけ SubmitFeed で送る。
  *
  * なぜ: GA4 の Organic Search は bing が google の数十倍（2026-09 の 14 日で 2,683 対 82 users）で、
  * bot 混入の疑いを GA4 だけでは確かめられない。Bing 側の実クリック・表示と照合し、成長ダイジェストでは
@@ -21,7 +22,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { loadLocalEnv } from '../lib/local-env.mjs';
-import { normalizeBing, redactKey } from '../lib/bing-webmaster.mjs';
+import { normalizeBing, normalizeBingCrawl, normalizeBingIssues, normalizeBingFeeds, hasFeed, redactKey } from '../lib/bing-webmaster.mjs';
 import { addDays, jst } from '../lib/business-direction.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
@@ -30,7 +31,19 @@ loadLocalEnv();
 
 const TAG = '[bing-webmaster]';
 const API = 'https://ssl.bing.com/webmaster/api.svc/json';
-const ENDPOINTS = { query: 'GetQueryStats', page: 'GetPageStats', traffic: 'GetRankAndTrafficStats' };
+const ENDPOINTS = { query: 'GetQueryStats', page: 'GetPageStats', traffic: 'GetRankAndTrafficStats', crawl: 'GetCrawlStats' };
+const SITEMAP_URL = `${SITE_ORIGIN}/sitemap.xml`;
+
+async function call(method, siteUrl, key, body = null) {
+  const qs = body ? `apikey=${encodeURIComponent(key)}` : `siteUrl=${encodeURIComponent(siteUrl)}&apikey=${encodeURIComponent(key)}`;
+  const res = await fetch(`${API}/${method}?${qs}`, body
+    ? { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8', Accept: 'application/json' }, body: JSON.stringify(body) }
+    : { headers: { Accept: 'application/json' } });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`HTTP ${res.status}: ${text.slice(0, 200)}`);
+  return JSON.parse(text);
+}
+const fail = (e) => ({ ok: false, error: redactKey(e?.message ?? e).slice(0, 300) });
 
 async function main() {
   const key = process.env.BING_WEBMASTER_API_KEY;
@@ -43,17 +56,33 @@ async function main() {
   const since = addDays(today, -84);
   const out = { schemaVersion: 1, siteUrl, fetchedAt: new Date().toISOString(), since, sections: {} };
   for (const [kind, method] of Object.entries(ENDPOINTS)) {
-    const url = `${API}/${method}?siteUrl=${encodeURIComponent(siteUrl)}&apikey=${encodeURIComponent(key)}`;
     try {
-      const res = await fetch(url, { headers: { Accept: 'application/json' } });
-      const text = await res.text();
-      if (!res.ok) throw new Error(`HTTP ${res.status}: ${text.slice(0, 200)}`);
-      const rows = normalizeBing(kind, JSON.parse(text), { since });
-      out.sections[kind] = { ok: true, rows };
+      const body = await call(method, siteUrl, key);
+      out.sections[kind] = { ok: true, rows: kind === 'crawl' ? normalizeBingCrawl(body, { since }) : normalizeBing(kind, body, { since }) };
     } catch (e) {
-      out.sections[kind] = { ok: false, error: redactKey(e?.message ?? e).slice(0, 300) };
+      out.sections[kind] = fail(e);
     }
   }
+  // クロールで問題のあった URL と、登録済みの sitemap。sitemap が未登録のときだけ送る（毎週送り直さない）
+  try {
+    out.crawlIssues = { ok: true, rows: normalizeBingIssues(await call('GetCrawlIssues', siteUrl, key)) };
+  } catch (e) {
+    out.crawlIssues = fail(e);
+  }
+  try {
+    const rows = normalizeBingFeeds(await call('GetFeeds', siteUrl, key));
+    const listed = hasFeed(rows, SITEMAP_URL);
+    let submitted = false;
+    if (!listed && !process.argv.includes('--dry-run')) {
+      await call('SubmitFeed', siteUrl, key, { siteUrl, feedUrl: SITEMAP_URL });
+      submitted = true;
+    }
+    out.feeds = { ok: true, rows, sitemap: { url: SITEMAP_URL, listed, submitted } };
+  } catch (e) {
+    out.feeds = fail(e);
+  }
+  for (const [name, s] of [['crawlIssues', out.crawlIssues], ['feeds', out.feeds]]) console.log(`${TAG} ${name}: ${s.ok ? `${s.rows.length} 件${s.sitemap ? `（sitemap ${s.sitemap.listed ? '登録済み' : s.sitemap.submitted ? '未登録だったので送信' : '未登録・dry-run のため未送信'}）` : ''}` : `失敗 ${s.error}`}`);
+  const extraFailed = [out.crawlIssues, out.feeds].filter((s) => !s.ok).length;
   const entries = Object.entries(out.sections);
   const failed = entries.filter(([, s]) => !s.ok);
   for (const [kind, s] of entries) console.log(`${TAG} ${kind}: ${s.ok ? `${s.rows.length} 行` : `失敗 ${s.error}`}`);
@@ -65,7 +94,7 @@ async function main() {
     writeFileSync(file, `${JSON.stringify(out)}\n`);
     console.log(`${TAG} → ${file}`);
   }
-  return failed.length ? 1 : 0;
+  return failed.length || extraFailed ? 1 : 0;
 }
 
 main().then(
