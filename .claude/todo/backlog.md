@@ -304,6 +304,7 @@
 (4) 本番反映後: 直した URL（総監キーワード 14 本・総監の過去問・似たページ 4 組・2級 h21）を data/gsc/indexing-priority.txt の先頭へ移す（反映前に移すと毎朝の送信が先に走り、14 日の再送待ちに入る）。
 (5) 本番反映後: EXP-072（Bing の入口 3 ページの CTR）を /nsm-experiment start で running にし、判定日を入れる。
 (6) 本番反映後: 過去問クイズ 2 ページ（/tools/kakomon-quiz と /tools/kakomon-quiz/pe-first-stage）に WebApplication の JSON-LD が出ているかを curl で確かめる。
+進捗（2026-12-07）: 本番へ出た（main 390c793d2）。(4) 23 件を優先リストの先頭へ移した。(5) EXP-072 を running にした（判定 2027-01-11）。(6) 2 ページとも WebApplication が 1 件。llms-full.txt は基準書 427 行・ツール 13 行。残りは (1)〜(3)。
 完了条件: (1)〜(3) の結果を記録し、(4)(5) を実施し、(6) で application/ld+json に WebApplication が 1 件ずつあることを確かめている。
 
 
