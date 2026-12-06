@@ -2888,6 +2888,12 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
   - 手順書 `doboku-weekly-review`・`x-reply-morning-list-2`・`doboku-youtube-daily-release`: Mac mini にある (一覧には出ない)。`doboku-monthly-review`・`x-reply-morning-list`・試験後の再ビルド 2 件・`morning-login-check` は Mac mini に無い
   - launchd `com.minamidaisuke.login-check` (06:30): Mac mini で毎朝動いている (latest.md 12-06 06:30)。`disk-hygiene` (04:17): 毎日 OK。`gsc-indexing` (07:40): Mac mini に無い。MacBook の 12-05 07:42 を最後に止まっている
   - crontab: なし
+- **反映 (2026-12-06・オーナー承認済み)**:
+  1. `npm run gsc-indexing:install` で launchd `com.doboku-note.gsc-indexing` (毎日 07:40) を登録した。作業用の `.claude/worktrees/weekly-collect` は初回に自分で作る
+  2. `npm run weekly-review:install` で launchd `com.doboku-note.weekly-review` (土 9:30・起動時にも判定) を登録し、`~/Library/Application Support/doboku-note/weekly-review.sh` を作った。登録時の起動は「今週の収集は済んでいる」で何もせず終わった
+  3. 予定タスク `doboku-weekly-collect` を土 12:30 (ずらしを含め 12:40 前後) に移し、段 1 を「launchd のログを読むだけ」にした。旧指示文は `~/.claude/scheduled-tasks-backup/` に退避
+  4. 手順書 `doboku-youtube-daily-release` の `scripts/registry.mjs` を `scripts/ops/registry.mjs` に直した (旧版は同じ退避先)
+- **残り**: 12-07 07:40 の `~/Library/Logs/doboku-note/gsc-indexing.log` と origin の `chore(gsc-local)` の commit、12-12 の `weekly-review.log` と `chore(weekly-collect)` の commit・12:40 の予定タスクの実行を確かめたら、このカードを消す。指示文を git (`scripts/scheduled/`) に入れて予定タスクは読むだけにする案は、別のカードで判断する
 
 ### [DN-1337] Kindle 全巻: 前付けの「公益目的による引用」の言い方を決め、✅❌ の実機表示を KDP のオンラインプレビューアで確かめる
 タグ: [領域:商品] [種類:意思決定] [起票:2026-11-28]
