@@ -102,6 +102,7 @@
 (3) 28 日後: 基準書の GSC の表示・クリック・平均順位（基線: 11/2〜29 で表示 3,078・クリック 163・平均順位 10.7）と GA4 のセッションを比べ、旧 URL の表示が新 URL へ移ったかを見る
 完了条件: (1)(2) が通り、(3) の比較を記録して、落ちていれば原因（転送・canonical・索引）を起票している。
 - 進み（2026-12-05）: (1) 済み。`check-standards-legacy-urls --live` で旧 URL 738 件すべてが本番で新 URL に着く。`/standards/mlit/common/1-3` は 200・index・canonical 自分・OGP 画像 200。(2) サイトマップは本番反映（12/03 16:35 JST）の後の 12/04 19:29 JST に CI（fetch-metrics）が送り直し済み（data/gsc/sitemaps.json・2,140 件）。URL 検査は手元の Mac に GSC の鍵（GOOGLE_SERVICE_ACCOUNT_KEY_PATH）が無く未実施＝運営者の `npm run auth:setup` か、週次の index-coverage audit（CI）の結果で代える。残り: (3) 28 日後（2026-12-31 ごろ）の比較。
+- 索引の基線（2026-12-06 追記）: 12/4 の URL 検査（data/gsc/url-inspection/2026-12-04T02-46-31.json）で、基準書は「重複・Google が別の正規を選択」16 件、「クロール済み・未登録」3 件、「URL が Google に認識されていません」446 件。どれも URL 変更（12/3 本番）直後の移行中の状態なので手は入れず、(3) の比較でこの件数がどう動いたかを併せて読む。別の論点: 同じ指針が tohoku/reference/18-x と kinki/hikkei/12-x の両方に index 可で載っている。片方を noindex にするかは運営者の判断（12 月末の件数を見てから決める）。
 
 
 ### [DN-1357] note-publish の --use-draft で下書きの PDF 添付が消える・note-attach-file が paidBoundary を読まない
