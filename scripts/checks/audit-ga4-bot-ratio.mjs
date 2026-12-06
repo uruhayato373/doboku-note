@@ -26,6 +26,8 @@ import { join } from "path";
 import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
 import { loadLocalEnv } from "../lib/local-env.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
+import { buildSourceAuditRows, aiSourceTotals } from "../lib/ga4-source-audit.mjs";
+import { datasetPath } from "../lib/datasets.mjs";
 
 loadLocalEnv();
 
@@ -103,29 +105,6 @@ async function fetchSourceUsers(client, propertyId, dateRange, countryFilter, li
     });
   }
   return map;
-}
-
-function buildReport(allMap, jpMap, foreignMap, minUsers) {
-  const sources = new Set([...allMap.keys(), ...jpMap.keys(), ...foreignMap.keys()]);
-  const rows = [];
-  for (const source of sources) {
-    const all = allMap.get(source) || { users: 0, sessions: 0, engagementRate: 0 };
-    const jp = jpMap.get(source) || { users: 0 };
-    const foreign = foreignMap.get(source) || { users: 0 };
-    if (all.users < minUsers) continue;
-    const foreignRatio = all.users > 0 ? foreign.users / all.users : 0;
-    rows.push({
-      source,
-      totalUsers: all.users,
-      jpUsers: jp.users,
-      foreignUsers: foreign.users,
-      foreignRatio,
-      engagementRate: all.engagementRate,
-      flagged: foreignRatio >= FOREIGN_RATIO_THRESHOLD,
-    });
-  }
-  rows.sort((a, b) => b.totalUsers - a.totalUsers);
-  return rows;
 }
 
 function loadExistingSpamList() {
@@ -207,7 +186,9 @@ async function main() {
   ]);
 
   const existingSpam = loadExistingSpamList();
-  const rows = buildReport(allMap, jpMap, foreignMap, opts.minUsers);
+  const aiSources = JSON.parse(readFileSync(datasetPath("config.growth-cycle"), "utf8")).aiSources ?? [];
+  const rows = buildSourceAuditRows(allMap, jpMap, foreignMap, { minUsers: opts.minUsers, threshold: FOREIGN_RATIO_THRESHOLD, aiSources });
+  const ai = aiSourceTotals(rows);
 
   printReport(rows, dateRange, opts.minUsers, existingSpam);
 
@@ -220,6 +201,8 @@ async function main() {
   console.log(
     `\n全体: total=${totals.allUsers} / jp=${totals.jpUsers} / foreign=${totals.foreignUsers} (海外 ${(foreignRatio * 100).toFixed(1)}%)`
   );
+
+  console.log(ai ? `AI アシスタント: ${ai.sources} 参照元 / ${ai.users} 人 / ${ai.sessions} セッション` : "AI アシスタント: 該当する参照元の行なし");
 
   const outPath = writeReport(".", "ga4.bot-audit", { meta: { ...dateRange, minUsers: opts.minUsers, threshold: FOREIGN_RATIO_THRESHOLD }, totals, rows }).ref;
   console.log(`\n出力: ${outPath}`);

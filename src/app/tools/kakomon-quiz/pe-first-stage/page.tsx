@@ -9,6 +9,7 @@ import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
 import { SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { withNoteUtm } from "@/lib/note-utm";
 import AffiliateSlot from "@/components/ui/AffiliateSlot/AffiliateSlot";
+import ToolStructuredData from "@/components/seo/ToolStructuredData";
 import SeeAlso from "@/components/ui/SeeAlso/SeeAlso";
 import { isAfterExamDay } from "@/lib/exam-dates";
 import { toolByHref } from "@/lib/tools";
@@ -116,6 +117,12 @@ export default function PeFirstStageQuizPage() {
             <strong className="text-(--ink)">基礎・適性・専門（建設部門・上下水道部門）</strong>の{quizYearRange('pe-first-stage')}と令和元年度再試験・全{quizQuestionCount('pe-first-stage')}問を、年度別・科目別・ランダム・間違い復習で解けます。図と数式もそのまま表示します。
           </>
         }
+      />
+      <ToolStructuredData
+        path="/tools/kakomon-quiz/pe-first-stage"
+        name={tool.title}
+        description={`技術士第一次試験の基礎科目・適性科目・専門科目（建設部門・上下水道部門）の過去問 ${quizYearRange('pe-first-stage')}と令和元年度再試験 全${quizQuestionCount('pe-first-stage')}問を、即採点と全選択肢の解説つきで無料演習できる。`}
+        about="技術士第一次試験"
       />
       <KakomonQuizClient config={QUIZ_CONFIG} />
       <div className={`${READING_CONTAINER} pb-6`}>

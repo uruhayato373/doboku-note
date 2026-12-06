@@ -307,6 +307,8 @@ const Ga4Sections = z.strictObject({
           z.looseObject({
             source: z.string(),
             totalUsers: count('参照元の全ユーザー'),
+            sessions: count('セッション').optional(),
+            ai: z.literal(true).optional().describe('AI アシスタントの参照元（成長サイクルの設定の aiSources）。人数の下限に満たなくても残す'),
             jpUsers: count('国内ユーザー'),
             foreignUsers: count('海外ユーザー'),
             foreignRatio: rate('海外ユーザー ÷ 全ユーザー'),
@@ -319,7 +321,7 @@ const Ga4Sections = z.strictObject({
     .superRefine((r, ctx) => {
       r.rows.forEach((row, i) => {
         if (row.flagged !== row.foreignRatio >= r.meta.threshold) flag(ctx, ['rows', i, 'flagged'], `flagged=${row.flagged} が海外比率 ${row.foreignRatio} としきい値 ${r.meta.threshold} と合わない`);
-        if (row.totalUsers < r.meta.minUsers) flag(ctx, ['rows', i, 'totalUsers'], `全ユーザー ${row.totalUsers} が下限 ${r.meta.minUsers} に満たない行は書かれない`);
+        if (row.totalUsers < r.meta.minUsers && !row.ai) flag(ctx, ['rows', i, 'totalUsers'], `全ユーザー ${row.totalUsers} が下限 ${r.meta.minUsers} に満たない行は書かれない`);
       });
     })
     .optional(),

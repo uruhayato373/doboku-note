@@ -663,6 +663,7 @@ export const ConfigGrowthCycle = z
     baselineDays: posInt.describe('基線の日数'),
     gscCountry: z.string().regex(/^[a-z]{3}$/),
     organicSources: nonEmptyStrings.describe('自然検索とみなす GA4 の source'),
+    aiSources: nonEmptyStrings.optional().describe('AI アシスタントとみなす GA4 の source（GA4 の区分にかかわらず ai-assistant へ寄せる）'),
     events: nonEmptyStrings.describe('週次で取る GA4 のイベント'),
     digest: z
       .object({

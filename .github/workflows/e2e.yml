@@ -47,6 +47,7 @@ on:
       - "scripts/checks/check-public-bloat.mjs"
       - "scripts/build/build-frequent-topics.mjs"
       - "scripts/build/build-llms-txt.mjs"
+      - "scripts/build/build-llms-extra.ts"
       - "scripts/build/build-popular-pages.mjs"
       - "scripts/build/build-public-route-redirects.ts"
       - "scripts/build/build-quiz-data.mjs"

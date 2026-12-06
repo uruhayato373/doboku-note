@@ -11,6 +11,7 @@ import { GSC_PROPERTY, SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { REPO_ROOT as root } from '../lib/repository-paths.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { campaignClickTotals } from '../lib/metric-status.mjs';
+import { datasetPath } from '../lib/datasets.mjs';
 
 /** sessionCampaignName 別の note_cta_click の行の上限。これに届いたら打ち切りの疑いで値を載せない */
 const CAMPAIGN_ROW_LIMIT = 10000;
@@ -28,6 +29,7 @@ async function run() {
   const ga = new BetaAnalyticsDataClient({ credentials });
   const auth = new google.auth.GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/webmasters.readonly'] });
   const gsc = google.searchconsole({ version: 'v1', auth });
+  const aiSources = JSON.parse(readFileSync(datasetPath('config.growth-cycle'), 'utf8')).aiSources ?? [];
   const monthlyOnly = args.includes('--monthly');
   const weekIndex = args.indexOf('--week');
   const explicitPeriod = weekIndex >= 0 ? weekPeriod(args[weekIndex + 1]) : null;
@@ -56,6 +58,12 @@ async function run() {
       if (qualification === 'all') for (const [source, metric] of [['youtube', 'youtubeUsers'], ['x', 'xUsers'], ['instagram', 'instagramUsers']]) {
         const [report] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'activeUsers' }], dimensionFilter: { andGroup: { expressions: [field('country', 'Japan'), field('sessionSource', source)] } } });
         values[metric] = Number(report.rows?.[0]?.metricValues?.[0]?.value ?? 0);
+        social.push(report);
+      }
+      // AI アシスタント経由のサイト利用者。GA4 の区分は参照元ごとに揺れるので、参照元の名前（config/growth-cycle.json の aiSources）で数える
+      if (qualification === 'all' && aiSources.length) {
+        const [report] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'activeUsers' }], dimensionFilter: { andGroup: { expressions: [field('country', 'Japan'), { filter: { fieldName: 'sessionSource', inListFilter: { values: aiSources } } }] } } });
+        values.aiAssistantUsers = Number(report.rows?.[0]?.metricValues?.[0]?.value ?? 0);
         social.push(report);
       }
       // X・動画（utm_campaign）からの教材クリック（DN-1086）。キャンペーン別に取り、集合は metric-status と共有する。資格別には割らない

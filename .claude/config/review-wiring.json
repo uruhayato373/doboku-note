@@ -514,6 +514,12 @@
           "role": "判断"
         },
         {
+          "command": "report-ai-referrals",
+          "label": "AI アシスタント経由の月次推移と AI クローラー許可の見直し条件",
+          "stage": "検索",
+          "role": "判断"
+        },
+        {
           "command": "report-taxonomy-wiring",
           "label": "分類と回遊の配線（昇格・取りこぼし・回遊の質・ラベル別クリック）",
           "stage": "検索",
