@@ -1,0 +1,18 @@
+{
+  "kind": "measurement",
+  "qualification": "pe-construction",
+  "period": {
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-29"
+  },
+  "channel": "GSC",
+  "subject": "aggregate",
+  "coverage": "partial",
+  "source": "GSC Search Analytics API sc-domain:doboku-note.com・日本/Web/final・太平洋時間。dimensions=[]・aggregation=byPage・取得1行。正規URLのpageフィルタ。Google側で明細が欠落し得るため下限。",
+  "values": {
+    "gscClicks": 5
+  },
+  "schemaVersion": 1,
+  "createdAt": "2026-12-06T01:42:47.598Z",
+  "strategyHash": "871a000443a1eeecbbcd6ef4b4d08b61cc5ac1bd6b376f1574d4d884e8efc825"
+}

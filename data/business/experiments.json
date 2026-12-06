@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T20:26:43.365Z",
+  "updated_at": "2026-12-06T01:44:41.839Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -10014,6 +10014,27 @@
           "complete": false,
           "deltaPct": -65.5,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:38.828Z",
+          "specHash": "f1f7a25df97f",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 11.6,
+            "volume": 33
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 4.5,
+            "volume": 2
+          },
+          "complete": true,
+          "deltaPct": -61.2,
+          "verdictHint": "insufficient-data"
         }
       ]
     },
@@ -10218,6 +10239,27 @@
           "complete": false,
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:39.605Z",
+          "specHash": "d5c7c2ad533d",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 14.7,
+            "volume": 18
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": null,
+            "volume": 0
+          },
+          "complete": true,
+          "deltaPct": null,
+          "verdictHint": "insufficient-data"
         }
       ]
     },
@@ -10422,6 +10464,27 @@
           "complete": false,
           "deltaPct": -11.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:40.168Z",
+          "specHash": "1ad8bd757b35",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-04",
+            "endDate": "2026-10-31",
+            "value": 13.2,
+            "volume": 24
+          },
+          "post": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 11.8,
+            "volume": 37
+          },
+          "complete": true,
+          "deltaPct": -10.6,
+          "verdictHint": "improved"
         }
       ]
     },
@@ -11037,6 +11100,27 @@
           "complete": false,
           "deltaPct": -66.2,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:40.770Z",
+          "specHash": "31cfe26bb7fa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 13.9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-02",
+            "value": 4.6,
+            "volume": 97
+          },
+          "complete": false,
+          "deltaPct": -66.9,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11234,6 +11318,27 @@
           "complete": false,
           "deltaPct": -42.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:41.322Z",
+          "specHash": "468d433eddfa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 14.4,
+            "volume": 16
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-02",
+            "value": 8.3,
+            "volume": 11
+          },
+          "complete": false,
+          "deltaPct": -42.4,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -11402,6 +11507,27 @@
           },
           "complete": false,
           "deltaPct": 13,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-06T01:44:41.839Z",
+          "specHash": "eb944b78c4da",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 6.9,
+            "volume": 15
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-02",
+            "value": 6.9,
+            "volume": 7
+          },
+          "complete": false,
+          "deltaPct": 0,
           "verdictHint": "in-progress"
         }
       ]

@@ -2,7 +2,7 @@
   "week_id": "2026-W48",
   "year": 2026,
   "week": 48,
-  "generated_at": "2026-12-04T10:30:34.210Z",
+  "generated_at": "2026-12-06T01:44:12.612Z",
   "ranges": {
     "ga4": {
       "this": {
@@ -286,17 +286,17 @@
     "url": "https://doboku-note.com/",
     "strategy": "mobile",
     "scores": {
-      "performance": 64,
-      "accessibility": 96,
+      "performance": 92,
+      "accessibility": 100,
       "best_practices": 100,
       "seo": 100
     },
     "lab_data": {
-      "LCP_ms": 6901.29836699714,
-      "TBT_ms": 232.49999999999932,
+      "LCP_ms": 2851.0632908096095,
+      "TBT_ms": 59.5,
       "CLS": 0,
-      "FCP_ms": 1750.1952035464478,
-      "TTI_ms": 9387.528738416062
+      "FCP_ms": 1051.0186149440028,
+      "TTI_ms": 9050.644935050488
     }
   },
   "gsc": {

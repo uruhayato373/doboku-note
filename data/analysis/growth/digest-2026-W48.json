@@ -10,7 +10,7 @@
     "endDate": "2026-11-22",
     "days": 28
   },
-  "generatedAt": "2026-12-04T10:31:23.510Z",
+  "generatedAt": "2026-12-06T01:44:42.489Z",
   "pack": "data/analysis/growth/pack-2026-W48.json",
   "inputs": [
     {
@@ -21,13 +21,13 @@
     },
     {
       "name": "monetization-coverage",
-      "file": "data/analysis/monetization/coverage-2026-12-04T10-30-37.json",
+      "file": "data/analysis/monetization/coverage-2026-12-06T01-44-16.json",
       "coverage": "complete",
       "note": null
     },
     {
       "name": "bing-webmaster",
-      "file": "data/bing/snapshots/2026-12-04.json",
+      "file": "data/bing/snapshots/2026-12-06.json",
       "coverage": "complete",
       "note": null
     }
@@ -133,9 +133,9 @@
       "ctrPct": 15.67,
       "pageRows": {
         "scope": "all-countries",
-        "count": 1699,
+        "count": 1467,
         "clicks": 12691,
-        "impressions": 197885,
+        "impressions": 87037,
         "byPageTotalClicks": 12682,
         "byPageTotalImpressions": 196645
       }
@@ -266,11 +266,11 @@
       }
     ]
   },
-  "candidates": 304,
-  "suppressed": 21,
+  "candidates": 237,
+  "suppressed": 17,
   "notSurfaced": {
-    "seo": 59,
-    "revenue": 111
+    "seo": 51,
+    "revenue": 108
   },
   "surfaced": [
     {
@@ -292,6 +292,26 @@
         "defer"
       ],
       "review": "/nsm-experiment close EXP-011"
+    },
+    {
+      "id": "OPP-4d2e56e0e5",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-050",
+        "reasons": "MEASURE_DUE+VERDICT_DUE"
+      },
+      "title": "EXP-050（資格名: /exam/civil-construction-1/secondary/r04 の11〜30位の検索語を10位以内へ）: next_check_date 2026-12-05 を超過 / 自動計測の事後窓が完了（gsc.position 14.7→—・目安 insufficient-data）。裁定して close する",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-05"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "npm run search-improvement -- close --id EXP-050 --result <success|partial|no-effect|negative> --learning \"…\" --commit"
     },
     {
       "id": "OPP-64aee3d27f",
@@ -374,6 +394,46 @@
       "review": "/nsm-experiment measure EXP-063"
     },
     {
+      "id": "OPP-c1422219d2",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-049",
+        "reasons": "MEASURE_DUE+VERDICT_DUE"
+      },
+      "title": "EXP-049（資格名: /exam/civil-construction-2/secondary/r07 の11〜30位の検索語を10位以内へ）: next_check_date 2026-12-05 を超過 / 自動計測の事後窓が完了（gsc.position 11.6→4.5・目安 insufficient-data）。裁定して close する",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-05"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "npm run search-improvement -- close --id EXP-049 --result <success|partial|no-effect|negative> --learning \"…\" --commit"
+    },
+    {
+      "id": "OPP-f2651eb949",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-051",
+        "reasons": "MEASURE_DUE+VERDICT_DUE"
+      },
+      "title": "EXP-051（土木公務員: /practice/owner-safety-responsibility の11〜30位の検索語を10位以内へ）: next_check_date 2026-12-05 を超過 / 自動計測の事後窓が完了（gsc.position 13.2→11.8・目安 improved）。裁定して close する",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-05"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "npm run search-improvement -- close --id EXP-051 --result <success|partial|no-effect|negative> --learning \"…\" --commit"
+    },
+    {
       "id": "OPP-fed9ec38bd",
       "category": "experiment",
       "type": "experiment-due",
@@ -392,68 +452,6 @@
         "defer"
       ],
       "review": "/nsm-experiment measure EXP-066"
-    },
-    {
-      "id": "OPP-ce933d27e6",
-      "category": "seo",
-      "type": "seo-cannibalization",
-      "key": {
-        "page": "/exam/concrete-engineer/guide/r08-answers",
-        "query": "コンクリート技士 解答速報"
-      },
-      "title": "「コンクリート技士 解答速報」で 2 ページが競合（/exam/concrete-engineer/guide/r08-answers / /exam/concrete-chief-engineer/guide/r08-answers）",
-      "metrics": {
-        "impressions35d": 21929,
-        "clicks35d": 2194,
-        "pages": [
-          {
-            "page": "/exam/concrete-engineer/guide/r08-answers",
-            "impressions": 21034,
-            "position": 2.2
-          },
-          {
-            "page": "/exam/concrete-chief-engineer/guide/r08-answers",
-            "impressions": 895,
-            "position": 9.7
-          }
-        ]
-      },
-      "expectedWeeklyGain": {
-        "value": 219.1,
-        "unit": "searchClicks"
-      },
-      "qualification": null,
-      "contentPath": "content/site/concrete-engineer/guide-r08-answers/article.mdx",
-      "suggest": [
-        "experiment",
-        "backlog"
-      ]
-    },
-    {
-      "id": "OPP-d7aa77c108",
-      "category": "seo",
-      "type": "seo-high-impr-low-ctr",
-      "key": {
-        "page": "/exam/pe-first-stage/guide/r08-answers",
-        "query": "技術士 一次試験解答速報 令和 8年"
-      },
-      "title": "「技術士 一次試験解答速報 令和 8年」は平均 2.2 位なのに CTR 3.1%（期待 15%）",
-      "metrics": {
-        "impressions35d": 4026,
-        "clicks35d": 125,
-        "ctr": 3.1,
-        "position": 2.2
-      },
-      "expectedWeeklyGain": {
-        "value": 95.8,
-        "unit": "searchClicks"
-      },
-      "qualification": null,
-      "contentPath": "content/site/pe-first-stage/guide-r08-answers/article.mdx",
-      "suggest": [
-        "experiment",
-        "backlog"
-      ]
     },
     {
       "id": "OPP-9575c98127",
@@ -528,25 +526,50 @@
       ]
     },
     {
-      "id": "OPP-fd66bf1a3d",
-      "category": "revenue",
-      "type": "revenue-placement-ctr",
+      "id": "OPP-c1ace0a9ff",
+      "category": "seo",
+      "type": "seo-traffic-drop",
       "key": {
-        "placement": "article-rail"
+        "page": "/exam/pe-first-stage/primary/r07-construction",
+        "query": null
       },
-      "title": "配置 article-rail は表示 19154（28 日）で CTR 0.04%（配置の中央値 0.08%）",
+      "title": "/exam/pe-first-stage/primary/r07-construction の検索クリックが週 0（基線の週平均 18.8・-100%）",
       "metrics": {
-        "impressions28d": 19154,
-        "clicks28d": 7,
-        "ctrPct": 0.04,
-        "medianCtrPct": 0.08
+        "weekClicks": 0,
+        "baseWeeklyClicks": 18.8,
+        "deltaPct": -100
       },
       "expectedWeeklyGain": {
-        "value": 2,
-        "unit": "ctaClicks"
+        "value": 18.8,
+        "unit": "searchClicks"
       },
+      "qualification": null,
+      "contentPath": "content/site/pe-first-stage/r07-construction/article.mdx",
       "suggest": [
-        "experiment",
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-d8f57882aa",
+      "category": "seo",
+      "type": "seo-traffic-drop",
+      "key": {
+        "page": "/exam/pe-first-stage/primary/r06-construction",
+        "query": null
+      },
+      "title": "/exam/pe-first-stage/primary/r06-construction の検索クリックが週 1（基線の週平均 19.3・-94.8%）",
+      "metrics": {
+        "weekClicks": 1,
+        "baseWeeklyClicks": 19.3,
+        "deltaPct": -94.8
+      },
+      "expectedWeeklyGain": {
+        "value": 18.3,
+        "unit": "searchClicks"
+      },
+      "qualification": null,
+      "contentPath": "content/site/pe-first-stage/r06-construction/article.mdx",
+      "suggest": [
         "backlog"
       ]
     },
@@ -574,26 +597,49 @@
       ]
     },
     {
-      "id": "OPP-adcfc9f4b6",
+      "id": "OPP-923fb00199",
       "category": "revenue",
-      "type": "revenue-placement-ctr",
+      "type": "revenue-page-cta-rate",
       "key": {
-        "placement": "article-banner-end"
+        "page": "/exam/pe-first-stage/primary/r01-retry-basic"
       },
-      "title": "配置 article-banner-end は表示 11538（28 日）で CTR 0.03%（配置の中央値 0.08%）",
+      "title": "/exam/pe-first-stage/primary/r01-retry-basic の CTA クリック率 0.12%（サイト平均 0.37%）",
       "metrics": {
-        "impressions28d": 11538,
-        "clicks28d": 4,
-        "ctrPct": 0.03,
-        "medianCtrPct": 0.08
+        "ctaImpressions35d": 1718,
+        "ctaClicks35d": 2,
+        "ctrPct": 0.12,
+        "siteCtrPct": 0.37
       },
       "expectedWeeklyGain": {
-        "value": 1.3,
+        "value": 0.9,
         "unit": "ctaClicks"
       },
       "suggest": [
-        "experiment",
-        "backlog"
+        "backlog",
+        "experiment"
+      ]
+    },
+    {
+      "id": "OPP-1d00e4fd6e",
+      "category": "revenue",
+      "type": "revenue-page-cta-rate",
+      "key": {
+        "page": "/exam/pe-first-stage/primary/r06-construction"
+      },
+      "title": "/exam/pe-first-stage/primary/r06-construction の CTA クリック率 0.18%（サイト平均 0.37%）",
+      "metrics": {
+        "ctaImpressions35d": 1709,
+        "ctaClicks35d": 3,
+        "ctrPct": 0.18,
+        "siteCtrPct": 0.37
+      },
+      "expectedWeeklyGain": {
+        "value": 0.7,
+        "unit": "ctaClicks"
+      },
+      "suggest": [
+        "backlog",
+        "experiment"
       ]
     }
   ]
