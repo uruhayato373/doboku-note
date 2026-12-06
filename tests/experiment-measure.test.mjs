@@ -77,3 +77,31 @@ test('a sales window is final only when every month was fetched after note final
   assert.equal(salesWindowFinalized({ '2026-08': { finalized: true }, '2026-09': { finalized: false }, '2026-10': { finalized: true } }, pre, post), false);
   assert.equal(salesWindowFinalized(undefined, pre, post), false);
 });
+
+test('bing.ctr: weekly buckets fully inside the window are summed into a click rate, missing weeks stay missing, and the rate is compared as-is', async () => {
+  const { sumBingPages, bingCovers } = await import('../scripts/lib/experiment-measure.mjs');
+  const s = spec({ metric: 'bing.ctr', scope: { pages: ['/exam/a/overview'] }, minVolume: 100 });
+  assert.deepEqual(specErrors(s), []);
+  const S = 'https://doboku-note.com';
+  const rows = [
+    { date: '2026-11-06', page: `${S}/exam/a/overview`, impressions: 1000, clicks: 20 },
+    { date: '2026-11-13', page: `${S}/exam/a/overview/`, impressions: 1000, clicks: 30 },
+    { date: '2026-11-13', page: `${S}/exam/b`, impressions: 5000, clicks: 500 },          // scope の外
+    { date: '2026-11-27', page: `${S}/exam/a/overview`, impressions: 800, clicks: 40 },   // 窓をまたぐ週は数えない
+    { date: '2026-12-04', page: `${S}/exam/a/overview`, impressions: 1000, clicks: 60 },
+  ];
+  const pre = { startDate: '2026-11-06', endDate: '2026-11-30' };
+  const post = { startDate: '2026-12-04', endDate: '2026-12-31' };
+  assert.deepEqual(sumBingPages(rows, s, pre), { value: 0.025, volume: 2000, weeks: 2 });
+  assert.deepEqual(sumBingPages(rows, s, post), { value: 0.06, volume: 1000, weeks: 1 });
+  // 行が 1 つも無い窓は 0 ではなく null（判定は insufficient-data）
+  const none = sumBingPages(rows, s, { startDate: '2026-09-01', endDate: '2026-09-28' });
+  assert.deepEqual(none, { value: null, volume: 0, weeks: 0 });
+  const w = { pre, post, complete: true };
+  assert.equal(verdictHint(s, sumBingPages(rows, s, pre), sumBingPages(rows, s, post), w), 'improved');
+  assert.equal(verdictHint(s, none, sumBingPages(rows, s, post), w), 'insufficient-data');
+  assert.equal(deltaPct(s, { value: 0.025 }, { value: 0.06 }, w), 140);
+  // 記録が事後窓の終わりまで届いていなければ途中経過
+  assert.equal(bingCovers(rows, post), false);
+  assert.equal(bingCovers([...rows, { date: '2026-12-25', page: `${S}/x`, impressions: 1, clicks: 0 }], post), true);
+});

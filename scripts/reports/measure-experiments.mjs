@@ -22,9 +22,9 @@ import { readFileSync } from 'node:fs';
 import { loadLocalEnv } from '../lib/local-env.mjs';
 import { jst } from '../lib/business-direction.mjs';
 import { normPath, foldGsc } from '../lib/growth-pack.mjs';
-import { specErrors, specHash, measureWindows, verdictHint, deltaPct, sumSales, sumGscPages, alreadyMeasured, inScope, salesWindowFinalized } from '../lib/experiment-measure.mjs';
+import { specErrors, specHash, measureWindows, verdictHint, deltaPct, sumSales, sumGscPages, sumBingPages, bingCovers, alreadyMeasured, inScope, salesWindowFinalized } from '../lib/experiment-measure.mjs';
 import { buildContentIndex } from '../lib/content-index.mjs';
-import { datasetPath } from '../lib/datasets.mjs';
+import { datasetPath, latestFile } from '../lib/datasets.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { writeDataset } from '../lib/dataset-write.mjs';
 import { latestReport } from '../lib/metric-reports.mjs';
@@ -97,6 +97,18 @@ async function main() {
     console.error(`${TAG} 検査不成立: ${e.message}`);
     return 2;
   }
+  // Bing は CI が週 1 回書く記録（bing.snapshots）のページ別を読む。無い・区画が失敗なら検査不成立（0 と読まない）
+  let bingRows = null;
+  if (needs('bing.')) {
+    const file = latestFile('.', 'bing.snapshots');
+    const page = file ? JSON.parse(readFileSync(file, 'utf8')).sections?.page : null;
+    if (!page?.ok) {
+      console.error(`${TAG} 検査不成立: Bing Webmaster のページ別の記録が無い（${file ?? 'bing.snapshots なし'}）`);
+      return 2;
+    }
+    bingRows = page.rows ?? [];
+    console.log(`${TAG} Bing のページ別 ${bingRows.length} 行（${file}）`);
+  }
   const salesLedger = needs('sales.') ? JSON.parse(readFileSync(SALES, 'utf8')) : { sales: [] };
   const sales = salesLedger.sales;
   // 売上は note の確定日（翌月 2 日）以降に取得・検算された月だけを確定扱いにする（未確定を target-missed と誤読しない）
@@ -111,10 +123,12 @@ async function main() {
     const windows = measureWindows(spec, e.started_at, today);
     if (!windows) { waiting++; console.log(`${TAG} ${e.id}: 事後窓が未開始（GSC 確定前）`); continue; }
     if (spec.metric.startsWith('sales.') && !salesWindowFinalized(salesLedger.months, windows.pre, windows.post)) windows.complete = false;
+    if (spec.metric.startsWith('bing.') && !bingCovers(bingRows, windows.post)) windows.complete = false;
     const hash = specHash(spec);
     if (alreadyMeasured(e, hash, windows.post, windows.complete)) { skipped++; continue; }
     try {
       const v = spec.metric.startsWith('sales.') ? { pre: sumSales(sales, spec, windows.pre), post: sumSales(sales, spec, windows.post) }
+        : spec.metric.startsWith('bing.') ? { pre: sumBingPages(bingRows, spec, windows.pre), post: sumBingPages(bingRows, spec, windows.post) }
         : spec.metric.startsWith('ga4.') ? await ga4Value(ga4, spec, windows)
           : await gscValue(gscAuth, spec, windows, legacy);
       const m = {

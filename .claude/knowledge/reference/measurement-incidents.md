@@ -1224,6 +1224,12 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 
 最新14日（2026-08-21〜09-03）のbot監査でbingは2,683 users、googleは82 users。ただしbingは日本比率99.4%、engagement 71.3%で、実装済みのbot署名には該当せず`flagged:false`だった。したがって、件数の逆転だけでbotとして除外しない。Bing Webmasterとの突合と、device・landing・新規/再訪の実査ができるまで「疑わしいが未確定」を維持する。残務はDN-0135へ集約した。
 
+### 2026-12-06 フォローアップ（Bing Webmaster との突合は 0.7 倍・クリック率は Bing の記録で読む）
+
+W48（2026-11-23〜29）の成長ダイジェストで、GA4 の bing 自然検索 3,168 セッションに対し Bing Webmaster のクリックは 4,564（0.7 倍）。GA4 の方が少ないので、bing のセッションが bot で水増しされているという読みはこの週の数字では支持されない（`bingSessionsPerClickMax` の 3 倍も超えていない）。Bing の改善は Bing Webmaster の記録（`data/bing/snapshots`）で読む。
+
+読むときの罠: Bing Webmaster の検索語別・ページ別は**週ごとにクリックの多い上位 100 行だけ**を返す。行の無い週は 0 ではなく欠測で、クリック 0 のページは記録に出ない。検索語別の合計は日次合計のクリックの 1〜3 割、ページ別は 6〜8 割しかない。`report-search-opportunities` の `[Bing]` と実験の `bing.ctr` は、見た行数と週の数を一緒に出す。
+
 ## 2026-04-25: Cloudflare Bot 保護で外部 RSS/Atom Validator が 403
 
 ### 現象

@@ -497,7 +497,7 @@ const AffiliateDesignMeasurement = z
  */
 const ExperimentMeasure = z.looseObject({
   specVersion: z.literal(1),
-  metric: z.string().min(1).describe('gsc.clicks / gsc.impressions / gsc.position / ga4.sessions / ga4.event:<名前> / sales.revenue / sales.count'),
+  metric: z.string().min(1).describe('gsc.clicks / gsc.impressions / gsc.position / bing.ctr / ga4.sessions / ga4.event:<名前> / sales.revenue / sales.count'),
   scope: z.looseObject({
     pages: z.array(z.string()).optional(),
     pagePrefix: z.string().optional(),
