@@ -2893,7 +2893,8 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
   2. `npm run weekly-review:install` で launchd `com.doboku-note.weekly-review` (土 9:30・起動時にも判定) を登録し、`~/Library/Application Support/doboku-note/weekly-review.sh` を作った。登録時の起動は「今週の収集は済んでいる」で何もせず終わった
   3. 予定タスク `doboku-weekly-collect` を土 12:30 (ずらしを含め 12:40 前後) に移し、段 1 を「launchd のログを読むだけ」にした。旧指示文は `~/.claude/scheduled-tasks-backup/` に退避
   4. 手順書 `doboku-youtube-daily-release` の `scripts/registry.mjs` を `scripts/ops/registry.mjs` に直した (旧版は同じ退避先)
-- **残り**: 12-07 07:40 の `~/Library/Logs/doboku-note/gsc-indexing.log` と origin の `chore(gsc-local)` の commit、12-12 の `weekly-review.log` と `chore(weekly-collect)` の commit・12:40 の予定タスクの実行を確かめたら、このカードを消す。指示文を git (`scripts/scheduled/`) に入れて予定タスクは読むだけにする案は、別のカードで判断する
+  5. 指示文 5 本を `scripts/scheduled/tasks/` に入れ (PR #1878)、予定タスク `doboku-daily`・`doboku-weekly-collect` は `git show origin/develop:scripts/scheduled/tasks/<名前>.md` を読むだけにした。参照の実在は `check-command-guidance` が見る。旧指示文は `~/.claude/scheduled-tasks-backup/*.SKILL.20261206b.md`
+- **残り**: 12-07 07:40 の `~/Library/Logs/doboku-note/gsc-indexing.log` と origin の `chore(gsc-local)` の commit、12-07 06:54 の `doboku-daily` が git の指示文を読んで 3 段を回したこと、12-12 の `weekly-review.log` と `chore(weekly-collect)` の commit・12:40 の予定タスクの実行を確かめたら、このカードを消す
 
 ### [DN-1337] Kindle 全巻: 前付けの「公益目的による引用」の言い方を決め、✅❌ の実機表示を KDP のオンラインプレビューアで確かめる
 タグ: [領域:商品] [種類:意思決定] [起票:2026-11-28]
