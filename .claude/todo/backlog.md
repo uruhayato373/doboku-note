@@ -292,13 +292,6 @@
 
 ## 🟡 中 — 重要度が中くらい
 
-### [DN-1402] アップロード済みで非公開のまま公開日時を過ぎた通常動画 2 本を、予約し直すか止める
-タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-07] [進行中]
-
-要約: YouTube の非公開のまま日時切れの通常動画 2 本の処置
-- 起点: 2026-12-07、公開日時を過ぎて投稿されていない通常動画を洗い出した。`civil-construction-1/c1-keiken-hacchusha-yomu`（videoId rkoe3GSxmU4・予定 2026-11-20T11:30Z）と `civil-construction-1/c1-keiken-hinshitsu-kakikata`（rq-yaYcnseU・予定 2026-11-22T03:15Z）は、アップロードは済んでいる（delivery.uploadRequestedAt あり・oEmbed 403＝非公開で存在）のに、台帳は rendered のままで公開されていない。delivery があるので `video-factory unapprove` では戻せない。同じ日に、delivery の無い 5 本は承認を外して在庫へ戻した（54f10d4c4）。
-- やること: registry-reconcile（audit-funnel）で 2 本の実体（非公開・予約の有無）を確かめ、台帳を uploaded_private に合わせる。そのうえで DN-1239 と同じく運営者が決める: 文面の publishAt を未来に直して承認し直し `registry -- reschedule` で予約し直す／止める。
-- 完了条件: 2 本が scheduled か stopped になり、`youtube-daily -- queue` の残りと台帳が食い違わない。
 
 
 ### [DN-1401] アクセス向上 3 点（Bing・索引・AI 検索）の実データ確認と本番反映後の作業
