@@ -501,7 +501,7 @@
       "work": "c1-keiken-hinshitsu-kakikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform/scene-001",
@@ -523,7 +523,9 @@
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#longform",
       "publishAt": "2026-12-12T03:15:00Z",
       "times": {
-        "rendered": "2026-12-07T12:29:29.242Z"
+        "rendered": "2026-12-07T12:29:29.242Z",
+        "uploaded": "2026-12-07T12:33:30.133Z",
+        "scheduled": "2026-12-07T12:33:39.168Z"
       },
       "review": {
         "visual": {
@@ -537,6 +539,39 @@
         "by": "policy",
         "at": "2026-12-07T12:29:00.397Z",
         "contentSha256": "8f8b06d590c943a5dfe0a6edd5866a2b685bd13b6b2f5ec01aae4feb82c050cf"
+      },
+      "delivery": {
+        "inputSha256": "b3d0b1c52b8971b30d44124d852a238a2bd2eb57ca53482cbad615ca569a3131",
+        "marker": "dn-single-d9c95f978e787739ba2dcae8e87f6fac67d37306",
+        "uploadRequestedAt": "2026-12-07T12:32:45.404Z",
+        "videoId": "JRTCqMLXA8Y",
+        "processedAt": "2026-12-07T12:33:29.293Z",
+        "thumbnailRequestedAt": "2026-12-07T12:33:30.187Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/JRTCqMLXA8Y/default.jpg?sqp=CMjN2tgG&rs=AOn4CLCLjzIav5STpSxLBewmknZSUhXWmg",
+          "https://i9.ytimg.com/vi/JRTCqMLXA8Y/mqdefault.jpg?sqp=CMjN2tgG&rs=AOn4CLDKlAUwWlv5yg6Zz650135ZOoHIiQ",
+          "https://i9.ytimg.com/vi/JRTCqMLXA8Y/hqdefault.jpg?sqp=CMjN2tgG&rs=AOn4CLCl2FZx547ENORvconGhwQ33Do_gQ",
+          "https://i9.ytimg.com/vi/JRTCqMLXA8Y/sddefault.jpg?sqp=CMjN2tgG&rs=AOn4CLAeJtfcUyMoyxgKV2kp_1F5S74zRA",
+          "https://i9.ytimg.com/vi/JRTCqMLXA8Y/maxresdefault.jpg?sqp=CMjN2tgG&rs=AOn4CLDwMDgUored67xqmYF7uA0L54DSYA",
+          "https://i9.ytimg.com/vi/JRTCqMLXA8Y/fhddefault.jpg?sqp=CMjN2tgG&rs=AOn4CLCr53AUXKtGdCucwmk10_b3R3Vkmg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-07T12:33:34.591Z",
+        "scheduleRequestedAt": "2026-12-07T12:33:35.689Z",
+        "scheduleAt": "2026-12-12T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-07T12:33:39.168Z"
+      },
+      "platform": {
+        "id": "JRTCqMLXA8Y",
+        "url": "https://www.youtube.com/watch?v=JRTCqMLXA8Y",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-07T12:33:34.591Z"
       }
     },
     {
