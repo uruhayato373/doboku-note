@@ -293,7 +293,7 @@
 ## 🟡 中 — 重要度が中くらい
 
 ### [DN-1402] アップロード済みで非公開のまま公開日時を過ぎた通常動画 2 本を、予約し直すか止める
-タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-07]
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-07] [進行中]
 
 要約: YouTube の非公開のまま日時切れの通常動画 2 本の処置
 - 起点: 2026-12-07、公開日時を過ぎて投稿されていない通常動画を洗い出した。`civil-construction-1/c1-keiken-hacchusha-yomu`（videoId rkoe3GSxmU4・予定 2026-11-20T11:30Z）と `civil-construction-1/c1-keiken-hinshitsu-kakikata`（rq-yaYcnseU・予定 2026-11-22T03:15Z）は、アップロードは済んでいる（delivery.uploadRequestedAt あり・oEmbed 403＝非公開で存在）のに、台帳は rendered のままで公開されていない。delivery があるので `video-factory unapprove` では戻せない。同じ日に、delivery の無い 5 本は承認を外して在庫へ戻した（54f10d4c4）。
