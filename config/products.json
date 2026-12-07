@@ -4283,7 +4283,7 @@
         "series": "D 技術士一次 科目別",
         "priceJpy": 1480,
         "royalty": 0.35,
-        "status": "live",
+        "status": "unpublished",
         "submittedDate": "2026-07-16",
         "publishedDate": "2026-07-23",
         "builder": "scripts/build/build-pe1-kindle.mjs",
@@ -4307,6 +4307,11 @@
             "version": "1.1",
             "date": "2026-09-04",
             "change": "修正版EPUBへ差し替え。原稿チェック完了・正常保存・誤字脱字0件を再確認。KDP Select早期解除をサポートへ申請"
+          },
+          {
+            "version": "1.1",
+            "date": "2026-12-07",
+            "change": "KDP で出版停止（合本の廃止・科目別 d-01〜d-03 と中身が重なる）。本棚は「下書き 未出版」を確認"
           }
         ],
         "draftAsin": "A3CP4T0YDLYMJM",
