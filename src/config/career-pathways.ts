@@ -162,7 +162,8 @@ const NEED_RULES: ReadonlyArray<{ readonly need: CareerNeed; readonly patterns: 
   { need: "application", patterns: ["resume", "interview", "-timing"] },
   { need: "workstyle", patterns: ["white-company", "job-reality", "women"] },
   { need: "quit-or-stay", patterns: ["quit"] },
-  { need: "pay", patterns: ["salary", "allowance", "career-cases"] },
+  // 合格発表と合格後のガイド（2026-12-08）は、合格を手当・年収にどう結び付けるかが主題なので pay に置く。
+  { need: "pay", patterns: ["salary", "allowance", "career-cases", "guide-after-pass"] },
   { need: "market-value", patterns: ["market-value", "grade-comparison"] },
   {
     need: "career-path",
