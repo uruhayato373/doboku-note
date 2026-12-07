@@ -20,7 +20,14 @@
         "variant": "write",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/cover-pop.84b0ae82.png",
+        "sha256": "84b0ae824fbac446dc6b4273a1c3fee05f907f2776a9376037cbb7312880fc11",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "7813f279fa215a7f36998392d6eecc7a1d136ce0536f149f1aa5844985380cc0"
+      }
     }
   }
 }

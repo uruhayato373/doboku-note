@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-keiken-omoikomi-top3/work/cover-pop.eed8699d.png",
+        "sha256": "eed8699d3a3bb80b4c84e38d32f639b7099ec9ab34f49e321597d07e90fe7211",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "b939dd1f63ece64e77b2b9300f1b78c60e028c3bd1c9bfcaf490b06bbd339491"
+      }
     }
   }
 }
