@@ -864,7 +864,7 @@
       "work": "keiken-teishutsumae-tenken",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-2/keiken-teishutsumae-tenken/youtube.longform/cover",
         "scene-001": "civil-construction-2/keiken-teishutsumae-tenken/youtube.longform/scene-001",
@@ -900,13 +900,42 @@
         "contentSha256": "a877520852bc1627c17530195fe06992d443b5cfe586a39be9e589f520ef8021"
       },
       "times": {
-        "rendered": "2026-11-25T12:54:06.526Z"
+        "rendered": "2026-11-25T12:54:06.526Z",
+        "uploaded": "2026-12-07T12:23:28.246Z",
+        "scheduled": "2026-12-07T12:23:40.903Z"
       },
       "delivery": {
         "inputSha256": "14bc0d37f702cbc95689a205f83007bddc095d211efa17fda0936cd4dc7635fa",
         "marker": "dn-single-1ccdcac1992442f6a09cb7c3f8604d5b4e3fe3fa",
         "uploadRequestedAt": "2026-11-25T12:57:18.155Z",
-        "videoId": "LIv0qIKNP-w"
+        "videoId": "LIv0qIKNP-w",
+        "processedAt": "2026-12-07T12:23:27.449Z",
+        "thumbnailRequestedAt": "2026-12-07T12:23:28.337Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/default.jpg?sqp=CPDI2tgG&rs=AOn4CLBHHHo77oPMhVpeYKwhOsr9L-oD0g",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/mqdefault.jpg?sqp=CPDI2tgG&rs=AOn4CLAN0Mn40R2fxqftuPc6HWRaGG-29Q",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/hqdefault.jpg?sqp=CPDI2tgG&rs=AOn4CLDky83-DSjfdLdknCXa-ygoG6mmIg",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/sddefault.jpg?sqp=CPDI2tgG&rs=AOn4CLCEoSiiM5Bg4HX44molUEvg7hm-8w",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/maxresdefault.jpg?sqp=CPDI2tgG&rs=AOn4CLAuveVDsl_9IXJi4H77i1sVhzgsTw",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/fhddefault.jpg?sqp=CPDI2tgG&rs=AOn4CLBg4EVyui9rgVVoBv6bE0eb15UOog"
+        ],
+        "thumbnailAcceptedAt": "2026-12-07T12:23:32.350Z",
+        "scheduleRequestedAt": "2026-12-07T12:23:36.943Z",
+        "scheduleAt": "2026-12-11T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-07T12:23:40.903Z"
+      },
+      "platform": {
+        "id": "LIv0qIKNP-w",
+        "url": "https://www.youtube.com/watch?v=LIv0qIKNP-w",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-2/keiken-teishutsumae-tenken/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-07T12:23:32.350Z"
       }
     }
   ]
