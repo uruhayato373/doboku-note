@@ -2119,7 +2119,7 @@
           "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-cover.301471e2.png",
           "sha256": "301471e20b81132188e54302e168fecf43b3d5bc184d231c880440932a80c21a"
         },
-        "generatedAt": "2026-12-07T11:49:09.818Z"
+        "generatedAt": "2026-12-07T11:58:41.457Z"
       },
       "copy": {
         "exam": "civil-construction-1",
@@ -2142,7 +2142,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-07T11:49:09.818Z",
+        "checkedAt": "2026-12-07T11:58:41.457Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "文字・人物・構図: 指定の4つの文字列が一字ずつ一致し、先生キャラの特徴も指示どおりで崩れが無い",
         "userImageReview": "pending"
@@ -2173,7 +2173,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-answer.3f8c6eb7.png",
               "sha256": "3f8c6eb7239c166b8b7f249034b8c03734371a9ac00ffbac82bc6921005ac7a6"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/answer-diagram.23472e9c.png",
@@ -2187,7 +2187,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2210,7 +2210,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-stance.3ad604d8.png",
               "sha256": "3ad604d8d9bc5bb975ab4bc094ebe0bdfaa3dde745b4e6d113ebeb47f9f712ee"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/stance-diagram.97123556.png",
@@ -2224,9 +2224,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
+            "reason": "見出し「この動画の見方」が指示と一字一句一致し崩れなし。資料束から集計、確認(?)、日程注意へ進む4アイコンで本文の趣旨に矛盾せず、余計な文字・人物なし",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -2247,7 +2247,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-pain.fa1e4c27.png",
               "sha256": "fa1e4c271a1b30d8ff4d57f663f35f74d7ad21e3e269591fd93a699b63030c55"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/pain-diagram.4ab5876b.png",
@@ -2261,7 +2261,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2284,7 +2284,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-q1-place.ae16df76.png",
               "sha256": "ae16df7627bc12106238e6e5e820d540f40420ca33724e5d7a9762775039df4a"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/q1-place-diagram.04cb2a11.png",
@@ -2298,7 +2298,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2321,7 +2321,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-q1-outline.406a7179.png",
               "sha256": "406a7179c96220b968370ce5a8662c39c2570ed396ac695efd39303c8bd84582"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/q1-outline-diagram.f6de9afe.png",
@@ -2335,7 +2335,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2358,7 +2358,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-q1-questions.cb79f2b1.png",
               "sha256": "cb79f2b1c349245ac34dd25c31900e1433941a30f8ea850cfb3da7570e25c7fb"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/q1-questions-diagram.a4bd9d93.png",
@@ -2372,7 +2372,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2395,7 +2395,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-q1-warn.ff0a6a0a.png",
               "sha256": "ff0a6a0a171724bca7f38e255d8e89b1895a2e86e5e733a0ce994c0b32c6bc30"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/q1-warn-diagram.4521d0ab.png",
@@ -2409,7 +2409,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2432,7 +2432,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-q1-meaning.735dcce4.png",
               "sha256": "735dcce4a627003a39906aad94050fc11bfe740e61056175fe05e0e836a5167c"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/q1-meaning-diagram.8def9eeb.png",
@@ -2446,7 +2446,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2469,7 +2469,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-h-intro.69944e37.png",
               "sha256": "69944e37e2add8c3d8e6d9acbb4b0b22bbc163754a032e6bf7a006ffab6a2002"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/h-intro-diagram.fd3cff9c.png",
@@ -2483,7 +2483,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2506,7 +2506,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-h-1.c5c2df85.png",
               "sha256": "c5c2df85a9e5a223fe944edad702264eaf07dcfea2f198ef6f7ff199896e1819"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/h-1-diagram.4e461d2f.png",
@@ -2520,7 +2520,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2543,7 +2543,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-h-2.335b94aa.png",
               "sha256": "335b94aad7882f9222662325ed87bddd2eaa487c3b55f8a19a9b94b24be766ae"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/h-2-diagram.ac58c14e.png",
@@ -2557,7 +2557,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2580,7 +2580,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-h-3.82da091a.png",
               "sha256": "82da091ab8d12d3bbeed427ca7ff5360949c0abc020c4428a62688ca2746d6e0"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/h-3-diagram.29156353.png",
@@ -2594,7 +2594,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2617,7 +2617,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-h-tally.4b878b6f.png",
               "sha256": "4b878b6fbadbf6527dad5272e2f2abc50b6f81252e7b12ded216365a874e2147"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/h-tally-diagram.57f32315.png",
@@ -2631,7 +2631,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2654,7 +2654,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-h-read.db92f2c0.png",
               "sha256": "db92f2c048218dfda412fbbff8ba57cb281d500b874bb144df345994faf05077"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/h-read-diagram.fff595db.png",
@@ -2668,7 +2668,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2691,7 +2691,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r6-change.039cf54a.png",
               "sha256": "039cf54ab2035e48de56c000738e5a8afae82759d7a94f9a820cf5adaef3dc9f"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r6-change-diagram.58f5482e.png",
@@ -2705,7 +2705,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2728,7 +2728,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r6-five.0bc5d2db.png",
               "sha256": "0bc5d2db9b887e71f999ba1353de28812b70d6a5732ffeca572d9ecdd812b4fc"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r6-five-diagram.a07bacd2.png",
@@ -2742,7 +2742,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2765,7 +2765,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r6-diff.fa69c281.png",
               "sha256": "fa69c281b9f97e72b2c94d4304efac2a0158f0bc4c18279a5cb0c9810762594d"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r6-diff-diagram.2af35101.png",
@@ -2779,7 +2779,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2802,7 +2802,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-q1-cell.c2afb963.png",
               "sha256": "c2afb963c2d644fb96711c2a8994060c053f3e69e2247f6881021b4d7490d4a8"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/q1-cell-diagram.9788948d.png",
@@ -2816,7 +2816,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2839,7 +2839,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r6.5a754adb.png",
               "sha256": "5a754adbf9bed8643049ae61d56c184cba365d93c9c5536970fb8be296158581"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r6-diagram.cee7d063.png",
@@ -2853,7 +2853,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2876,7 +2876,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r7.f87d54d7.png",
               "sha256": "f87d54d725c9e6f6dc6269300f2b5f5f4b8b365000224a889470fc8f8e8f0653"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r7-diagram.5fda1766.png",
@@ -2890,7 +2890,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2913,7 +2913,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r8.e088040e.png",
               "sha256": "e088040e7377a322afa327748c8faa6e61b8242ce0cacff786509b0c62e1efae"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r8-diagram.96435385.png",
@@ -2927,7 +2927,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2950,7 +2950,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r8-q2.672dc188.png",
               "sha256": "672dc188923e14c329496d3f366484170342bd94b400b9b81ef101e6797fa9d2"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r8-q2-diagram.57de0c0b.png",
@@ -2964,7 +2964,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -2987,7 +2987,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r-three.8d97f4d9.png",
               "sha256": "8d97f4d9b8677f2ae66a5d5a66eb45e52b7361809b5e4c19d36961b8b7110955"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r-three-diagram.e66d9df0.png",
@@ -3001,7 +3001,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3024,7 +3024,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-r-safeq.795eb80a.png",
               "sha256": "795eb80a2203d02de4642331591c46617b19ab10267dff3cb09d141f02b5a06a"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/r-safeq-diagram.6b6fec70.png",
@@ -3038,7 +3038,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3061,7 +3061,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-total.396355d1.png",
               "sha256": "396355d15a67368a4cc878d2ce7c2a8cb70a8bfe901717aa780adb774d684338"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/total-diagram.7fb22a3f.png",
@@ -3075,7 +3075,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し『十六年の指定回数』が一字も違わず描かれ余計な文字なし。点の数は安全8・品質7・工程2・計画1・環境1で説明と一致し、アイコンも項目に合う",
             "userReview": "pending",
@@ -3098,7 +3098,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-rev-safety.f9677453.png",
               "sha256": "f9677453cc072e0ee858c13937624ead5e95e62f5d6fad76002ba5790f484c3a"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/rev-safety-diagram.8766dc99.png",
@@ -3112,7 +3112,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3135,7 +3135,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-rev-quality.79a7ad83.png",
               "sha256": "79a7ad838fb76a4de9628c7503fd084b477931b264c8b63f0b6f6ffa4d97bc62"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/rev-quality-diagram.62c33d36.png",
@@ -3149,7 +3149,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3172,7 +3172,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-rev-rest.1623eda2.png",
               "sha256": "1623eda2dbd207d67d1ed3e934786a02a89e0a0b69a8aab489efed2dde6096b1"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/rev-rest-diagram.88d56257.png",
@@ -3186,7 +3186,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3209,7 +3209,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-rev-streak.9afd6ce9.png",
               "sha256": "9afd6ce95973cbfb3cf3211cbf5c1da8738ab63197c70f679e802c134b6c98a8"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/rev-streak-diagram.877d41b7.png",
@@ -3223,7 +3223,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3246,7 +3246,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-rev-rare.3c22d448.png",
               "sha256": "3c22d448fac90ce17880aa1c206832170dbba26bb368280af5a15b89799e9d08"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/rev-rare-diagram.6c3e21e1.png",
@@ -3260,7 +3260,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと3つの図内文字が指示と1字ずつ一致し誤字・擬似文字なし。図: 13個の丸の年表で黄色1点が1回を示し、令和8年度の丸へ矢印でつながり本文と矛盾せず破綻もない",
             "userReview": "pending",
@@ -3283,7 +3283,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-total-warn.47f54b45.png",
               "sha256": "47f54b45903c424824d90d3abc95e82030401766993f4c022a042c559768c945"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/total-warn-diagram.0adc4a26.png",
@@ -3297,7 +3297,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3320,7 +3320,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-y9-open.e92f7f95.png",
               "sha256": "e92f7f9516ba260268d6a1ffb711f8edaf1f386b36eba4994561ac20c1510b95"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/y9-open-diagram.0fb2ce06.png",
@@ -3334,7 +3334,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3357,7 +3357,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-y9-combo.e77a1d5c.png",
               "sha256": "e77a1d5c946d8eebf9e22fbd365273f636f8bff214da523f411b60b1bf5116d2"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/y9-combo-diagram.41b8853b.png",
@@ -3371,7 +3371,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3394,7 +3394,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-y9-avoid.4350edd8.png",
               "sha256": "4350edd8568ad252ab8d64102f17f5380c51906820f39a3c12478af18a9ccd9c"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/y9-avoid-diagram.7b491f6e.png",
@@ -3408,7 +3408,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3431,7 +3431,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-y9-both.4127ace2.png",
               "sha256": "4127ace2e0ec75aae976b583277a234509f3a26e85ebc0db49d0c9b48cbd3c47"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/y9-both-diagram.c479634b.png",
@@ -3445,7 +3445,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3468,7 +3468,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-y9-one.7a82b21c.png",
               "sha256": "7a82b21cf6ffe41c33ceff127fb7d38f900bdd86f8f2bd632c7f81bda34ab307"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/y9-one-diagram.20eff039.png",
@@ -3482,7 +3482,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3505,7 +3505,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-y9-pick.3417cad0.png",
               "sha256": "3417cad01a8e427c1db9d0a9637d6cf8cbbebce63bcdbe7ddc4c1aa576a7941f"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/y9-pick-diagram.6d5bc79a.png",
@@ -3519,7 +3519,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3542,7 +3542,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p-order.24b9aada.png",
               "sha256": "24b9aada6651b97dee364f623088d347e3dbedb9b7c7bf3e3d9d9278cc416dc6"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p-order-diagram.59ccf68e.png",
@@ -3556,7 +3556,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3579,7 +3579,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p1-term.b9056ec3.png",
               "sha256": "b9056ec397bda9871a5e9c7047e942ba83a08526b8f3f1ff79406574b14cb797"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p1-term-diagram.a9db430a.png",
@@ -3593,7 +3593,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3616,7 +3616,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p1-role.89ef77cf.png",
               "sha256": "89ef77cf7fc404f2df0ef871f7a45c92a8a4f521cebe48ce5b04f5138cde3dc7"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p1-role-diagram.991beac2.png",
@@ -3630,7 +3630,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3653,7 +3653,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p2-intro.82730338.png",
               "sha256": "82730338c9cfd5c754c092417b25279b1620f9679ec250591b090748494a383e"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p2-intro-diagram.11baa88c.png",
@@ -3667,7 +3667,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3690,7 +3690,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p2-a.7648527c.png",
               "sha256": "7648527c2f0beeeb519f990418f940fbe521274950ac054487f1f6f26fea97c0"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p2-a-diagram.338e71b6.png",
@@ -3704,7 +3704,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3727,7 +3727,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p2-b.33fd94c9.png",
               "sha256": "33fd94c97f3cea2c1bf4b84c9fda79f4251b31da23f4fd8f72572a56d91e1fc6"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p2-b-diagram.e4a1fdfb.png",
@@ -3741,7 +3741,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3764,7 +3764,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p2-one.97779a0c.png",
               "sha256": "97779a0c9f460ba3b1f0d517413748d6c3a5fcef47cc0bd9ea0a6f19f08da68c"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p2-one-diagram.753739bc.png",
@@ -3778,7 +3778,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3801,7 +3801,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p-q.fc67f808.png",
               "sha256": "fc67f8088f489dd3108519bf8edf8ccb8ec6249adb0c815af74f11f0743d7232"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p-q-diagram.a6ea7258.png",
@@ -3815,7 +3815,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3838,7 +3838,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p-split.7f57fd07.png",
               "sha256": "7f57fd07532f39601aef0745b51513364c966ad15a08237b4f503bc5e9e1372a"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p-split-diagram.7fb3b6cd.png",
@@ -3852,7 +3852,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3875,7 +3875,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p3-nums.925b5a45.png",
               "sha256": "925b5a45d13ce33fa1b893ec838c7444912c37532fdb2e0aec2eed101ef27351"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p3-nums-diagram.f73c6ff9.png",
@@ -3889,7 +3889,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3912,7 +3912,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-p-end.6d80bf9d.png",
               "sha256": "6d80bf9dbebd7f4f99490ed9798e89f3028cd29413b0706c042a0228bb7f91eb"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/p-end-diagram.6567c437.png",
@@ -3926,7 +3926,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3949,7 +3949,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-sum1.dd63abdf.png",
               "sha256": "dd63abdf468411a3873195c7914618f8144584f0428c2e42e1a291830c13d5a0"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/sum1-diagram.a9b0e782.png",
@@ -3963,7 +3963,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -3986,7 +3986,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-sum2.91d43af6.png",
               "sha256": "91d43af6a64aa43ff1030f78a8e101fdeb7bb3beb98cc27fa020936420cfa387"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/sum2-diagram.eb6f8fdc.png",
@@ -4000,7 +4000,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -4023,7 +4023,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-sum3.d90103c8.png",
               "sha256": "d90103c88b14152b3327758bc421ca8f0bef755751a8ef5960259b6c3529075f"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/sum3-diagram.2f773591.png",
@@ -4037,7 +4037,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -4060,7 +4060,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-check.93b533a3.png",
               "sha256": "93b533a31b2989a41e4a004fdc1a4bdcdc18507059f7c6e802f86c1a2dc85bbc"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/check-diagram.ff1782f2.png",
@@ -4074,7 +4074,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -4097,7 +4097,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-next.b2efe938.png",
               "sha256": "b2efe9386fdd5e0b1a4a2798889004eda3e7673bb31359003aa1152a6f2e2e0d"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/next-diagram.f496cea4.png",
@@ -4111,7 +4111,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -4134,7 +4134,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-scope.6fb945ff.png",
               "sha256": "6fb945ff6b9470e44789ce348cebbfad07aab41bf3cf4c49afa745bbaa958523"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/scope-diagram.2224ecee.png",
@@ -4148,7 +4148,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",
@@ -4171,7 +4171,7 @@
               "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/factory/raw-cta.8e1c13b4.png",
               "sha256": "8e1c13b4cd2b7afea1dc7bf6de370e5c8b1c8de2d2cfa46dd178ba878169329c"
             },
-            "generatedAt": "2026-12-07T11:49:09.818Z"
+            "generatedAt": "2026-12-07T11:58:41.457Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-keiken-shudai-rireki/work/cta-diagram.bee63bd0.png",
@@ -4185,7 +4185,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:49:09.818Z",
+            "checkedAt": "2026-12-07T11:58:41.457Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字を指示と一字ずつ照合して一致し、図の意味が説明と矛盾せず崩れも無い",
             "userReview": "pending",

@@ -1190,6 +1190,21 @@
         "expected": 3692,
         "heard": 3539
       }
+    },
+    "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform": {
+      "videoSha256": "88ce34856df00beace850dbd9dab6ac5a3089bc86f079970fb9f2d45efbbd80b",
+      "at": "2026-12-07T12:02:13.686Z",
+      "similarity": 0.97,
+      "sceneSimilarityMin": 0.848,
+      "sceneSimilarityMinScene": 19,
+      "sceneCount": 56,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 4241,
+        "heard": 4032
+      }
     }
   }
 }
