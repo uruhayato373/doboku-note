@@ -321,13 +321,6 @@
 
 
 
-### [DN-1390] 通常動画 4 本（10〜15分の看板・思考系）を VOICEVOX・rclone を入れて在庫まで仕上げる
-タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-12-04] [期日:2026-12-15]
-
-- 起点: 2026-12-04、10〜15分の看板・思考系の通常動画 4 本（c1-keiken-omoikomi-top3・c2-niji-gakka-mihon・c1-keiken-shudai-rireki・c1-ichiji-derujun-tokuten）を video-factory（stock: true）に回した。画像 174 枚は生成・監査とも合格し、Drive vault へ写した（台帳は f806a371b）。描画の段で、この Mac（/Users/mini）に VOICEVOX エンジン（~/voicevox_engine/macos-arm64/run）が無く 4 本とも produce で止まった。採用表紙 4 枚の Drive の --cloud 照合も rclone が無く未了（commit 前の youtube-cover-handoff が止める）。
-- 退避: パックの変更（storyboard・cover-design・新規 pop-image.json）は .tmp/handoff/2026-12-04-longform-4packs.patch（git apply で戻す）。画像の実体は .tmp/media/<資格>/<作品>/work/ と Drive vault。
-- やること: (1) 運営者が rclone（curl https://rclone.org/install.sh | sudo bash → rclone config create doboku-gdrive drive）と VOICEVOX を入れる (2) git apply でパッチを戻す (3) 表紙 4 枚を drive-vault-sync --group content-media --verify --deep --cloud --commit --paths-file で登録 (4) Workflow video-factory を 4 本・from なし・stock: true で回し直す（画像は plan.json の合格を引き継ぐので作り直さない見込み）
-- 完了条件: 4 本が在庫（関門通過・commit）に入り、check-youtube-cover-handoff が通る。公開予定の 1 本目は 2026-12-22（年間計画 y27-c1-mindset-keiken-1・ready 12-15）。
 
 
 
