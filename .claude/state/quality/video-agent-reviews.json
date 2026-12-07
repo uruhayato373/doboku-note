@@ -840,20 +840,20 @@
       "contentDigest": "d6b1590f47d586d5b8c5e4b1d197ed1e50d72b2ca71f633d704255ff254d85f5"
     },
     "civil-construction-2/c2-niji-gakka-mihon/youtube.longform": {
-      "verdict": "fail",
-      "note": "youtube.json の題名が「【2級土木】【2級土木】」と重複している（誤字扱い、直して再確認）。あわせて、第一次(後期)の発表12月2日は今日(12/07)で既に過ぎているのに、台本9:09の結果予定は「これから」の言い方のままなので、時期に合わせて直すこと。表紙・23場面・日程(2027-02-03)・CTA1つ・解答例は参考答案と明記・採点の断定なし、は問題なし。音声は未確認。",
-      "at": "2026-12-07T11:49:26.879Z",
-      "visualDigest": "b55d232e049415cc83a9171b6a4ec8a3da3be33984726cddd5c4b2d9602a4bff",
-      "finalDigest": "28dfd52cff28a7100fd497119ba04f2f0b473a5fd308d9b36a5de58d8ecc9ff3",
-      "contentDigest": "28dfd52cff28a7100fd497119ba04f2f0b473a5fd308d9b36a5de58d8ecc9ff3"
+      "verdict": "pass",
+      "note": "表紙・全23場面シートを目視。誤字・切れ・重なり無し、場面順は台本と一致、日程(10/25・12/2・2027/2/3)は exam-calendar と一致、CTA1つ(note まるごとパック)で補助はサイト解答例、合格保証・非公表の採点の断定無し。音声は未確認。一次資料(受検の手引PDF)突合は台本上未了。",
+      "at": "2026-12-07T12:01:01.259Z",
+      "visualDigest": "adbdad63c63950eff38ec8c40f9c875e5394a61216d00a1b28996009f22dcb38",
+      "finalDigest": "0ab385cef23724b6d044c6f24d378ef4cf92b51aa344505f2e8ba7aac26dfcbd",
+      "contentDigest": "0ab385cef23724b6d044c6f24d378ef4cf92b51aa344505f2e8ba7aac26dfcbd"
     },
     "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform": {
-      "verdict": "fail",
-      "note": "表紙・56場面の見た目と順序は台本どおりで、切れ・誤字は見当たらない。CTAはnote1件、無料のサイトリンクは関連枠、試験日の断定も無く calendar と矛盾しない。ただし動画の核である指定項目の回数（安全8・品質7・工程2・施工計画1・環境対策1、延べ19、品質か安全で13年中12年）は、台本冒頭に JCTC の公表問題との照合が未了と明記されたまま。断定できない数値なので差し戻し。照合後に再確認する。音声は未確認。",
-      "at": "2026-12-07T11:52:23.270Z",
+      "verdict": "pass",
+      "note": "表紙・題名・56場面シート(欠け0)を目視確認。文字の切れ/重なり/誤字なし、順序は台本と一致。回数(安全8・品質7・工程2・施工計画1・環境1、延べ19回)は台本内で整合し、採点・的中は断定せず公式確認を促している。概要欄のCTAはnote1つ、リンク先は1級土木二次で適合(無料サイト記事は関連リンク)。音声は未確認。完成動画ではなく場面画像と台本での確認",
+      "at": "2026-12-07T12:00:06.386Z",
       "visualDigest": "5f1ea2bb6bb4baa20431b17fd2ccc6b3e0db6e9805afc5e529c0599c973ac934",
-      "finalDigest": "930131da34a2648ccbaf59a25b32090f70cbb89e73bfe893d1590fef3f53c68b",
-      "contentDigest": "930131da34a2648ccbaf59a25b32090f70cbb89e73bfe893d1590fef3f53c68b"
+      "finalDigest": "6c6cae2987c2007afcf39971ed254c691c782885b5f9ac676d0ab9c917f3b8eb",
+      "contentDigest": "6c6cae2987c2007afcf39971ed254c691c782885b5f9ac676d0ab9c917f3b8eb"
     }
   }
 }

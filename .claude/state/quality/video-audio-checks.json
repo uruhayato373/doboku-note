@@ -1154,6 +1154,42 @@
         "expected": 4067,
         "heard": 3899
       }
+    },
+    "civil-construction-2/c2-niji-gakka-mihon/youtube.longform": {
+      "videoSha256": "1e45d417e2bb3e35a1d3ebec79cb40b5a4c663e0440685468de72cdcacae2444",
+      "at": "2026-12-07T12:01:34.499Z",
+      "similarity": 0.949,
+      "sceneSimilarityMin": 0.863,
+      "sceneSimilarityMinScene": 21,
+      "sceneCount": 23,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 5,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 19,
+          "token": "120分",
+          "expected": "ヒャクニジュップン"
+        },
+        {
+          "scene": 21,
+          "token": "1問",
+          "expected": "イチモン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3692,
+        "heard": 3539
+      }
     }
   }
 }

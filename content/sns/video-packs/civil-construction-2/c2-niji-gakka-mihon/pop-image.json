@@ -898,7 +898,7 @@
           "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-cover.178c7693.png",
           "sha256": "178c7693e7edd4b2b6be0cdb05c0e0bf829cbdf32f62c9fcbebde073031df857"
         },
-        "generatedAt": "2026-12-07T11:46:54.057Z"
+        "generatedAt": "2026-12-07T11:59:51.379Z"
       },
       "copy": {
         "exam": "civil-construction-2",
@@ -921,7 +921,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-07T11:46:54.057Z",
+        "checkedAt": "2026-12-07T11:59:51.379Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "指示の4文字列(2級土木 二次/学科記述/1問丸ごと解説/総監・元発注者)を一字ずつ照合し一致。先生の黒縁眼鏡・ひげ・白ヘルメット・紺作業服と反射帯、手の形も破綻なし",
         "userImageReview": "pending"
@@ -952,7 +952,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-misread.51fd0493.png",
               "sha256": "51fd0493ff0815fe9c412bafb35c50ba07f4249bc837ca625a2a8451bbd216e9"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/misread-diagram.eaaa12c4.png",
@@ -966,7 +966,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し「よくある思い込み」誤字なし。配点メーターと穴埋め欄の2つの×図解で本文と矛盾なく、崩れなし",
             "userReview": "pending",
@@ -989,7 +989,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-overview.4c0f52e0.png",
               "sha256": "4c0f52e065b221d42f7e6dbfa30eb3fb93741240553219ad519512acb00e9e37"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/overview-diagram.40b8783f.png",
@@ -1003,7 +1003,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの指定文字列(10/25 14〜16時・120分、問題1、問題2〜9(8問)、60%以上・非公表)が一字一致",
             "userReview": "pending",
@@ -1026,7 +1026,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-keiken-history.c5c30e05.png",
               "sha256": "c5c30e05ccf5f26babb7975ce3908e96c6c5a47f68ae021dba7f9268242bf6af"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/keiken-history-diagram.333848e2.png",
@@ -1040,7 +1040,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと令和3〜5/6/7/8年度の4ブロックの文字が指示と一致。品質+工程・安全+工程・品質+安全のアイコンも整合",
             "userReview": "pending",
@@ -1063,7 +1063,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-keiken-prepare.db091c5e.png",
               "sha256": "db091c5e309734b03a2c95561a0d3c0b1db4f0ad9f0afd2f67e68f663afca32a"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/keiken-prepare-diagram.cf5ec357.png",
@@ -1077,7 +1077,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの指定文字列が一致。安全・品質・工程の3アイコンと注意2点に崩れなし(「事」にわずかな色むらのみ)",
             "userReview": "pending",
@@ -1100,7 +1100,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-gakka-structure.06576ace.png",
               "sha256": "06576ace03c5837f766137d04ef461375c23bdf302a4c171390aefa2f5c639d4"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/gakka-structure-diagram.f8c9b13f.png",
@@ -1114,7 +1114,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと「問題2〜5:必須」「問題6か7」「問題8か9」「2問解答すると減点・選択欄に○印」が指示どおり",
             "userReview": "pending",
@@ -1137,7 +1137,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-gakka-areas.fb48f08a.png",
               "sha256": "fb48f08a9405a18d6f0546b4984c3bf80d41a1fbfce5336762de9935668762ac"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/gakka-areas-diagram.466883a3.png",
@@ -1151,7 +1151,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し「学科記述の6分野」と3組6分野の文字が指示どおり。ショベル・コンクリ塊等の図も妥当",
             "userReview": "pending",
@@ -1174,7 +1174,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-gakka-forms.84d56628.png",
               "sha256": "84d566281abb4d40f3b9b2c8daae5ce62e0ef0e1a47ad0ba51a8840ee1510acd"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/gakka-forms-diagram.cb3d3b3f.png",
@@ -1188,7 +1188,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し「3つの出題形式」と穴埋め・用語説明・対策列挙の3文字列が一致、アイコンも内容と整合",
             "userReview": "pending",
@@ -1211,7 +1211,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-form-term.dd090822.png",
               "sha256": "dd0908224c74381beb06e81c7251dd2ec75f0d07e8919c471fdf73c6d65627fb"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/form-term-diagram.18e14036.png",
@@ -1225,7 +1225,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "3用語の定義文が指示と一字一致。スペーサ・コールドジョイント・ブリーディングの図は概念として妥当",
             "userReview": "pending",
@@ -1248,7 +1248,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-form-measure.c77484a9.png",
               "sha256": "c77484a98fcdad381ae1fbd0735f86a915f62d1c9e3a926879f6f9f326db3e2f"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/form-measure-diagram.ea331a22.png",
@@ -1262,7 +1262,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し誤字なし。移動式クレーンのアウトリガと敷鉄板、地盤確認の図は本文(設置地盤・敷鉄板)と整合し構造破綻なし",
             "userReview": "pending",
@@ -1285,7 +1285,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-q5-intro.c58cc392.png",
               "sha256": "c58cc3929b7b9b0fd962664586371f20cf8f870af813ee11c7b0e6a6e70a6c13"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/q5-intro-diagram.a8ef2943.png",
@@ -1299,7 +1299,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの指定文字列(①〜④から2つ選ぶ・番号+目的または留意点・(例)同一不可・2つ同一不可)が一致",
             "userReview": "pending",
@@ -1322,7 +1322,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step1-read.b6d852f5.png",
               "sha256": "b6d852f54183165a800723c3c70f392a1132ce0906cb8f30bf9feb51546e9802"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step1-read-diagram.652062c4.png",
@@ -1336,7 +1336,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの指定文字列が一致。3つ目の禁止アイコンがやや崩れているが文字は正確で読み手を誤らせない",
             "userReview": "pending",
@@ -1359,7 +1359,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step2-choose.428d069f.png",
               "sha256": "428d069ffdbc351cfd5b6907f4f55d92c5b06dbfd6dfb55ed2dd5d59950d025b"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step2-choose-diagram.3b2cc633.png",
@@ -1373,7 +1373,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "植生(①②)と構造物(③④)の分類・書き切れる工法を選ぶ・例②張芝工と③吹付工(本動画の例)が指示と一致",
             "userReview": "pending",
@@ -1396,7 +1396,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step3-form.3c9eadec.png",
               "sha256": "3c9eadec09d252cd49bf579cf1bbad5e06ddf72ad4c948ddb52fb9578cb88afd"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step3-form-diagram.1589d214.png",
@@ -1410,7 +1410,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し「STEP3 書き方の型」誤字なし。左の悪い例(×)から結論先行の型へ流れる図で本文と矛盾しない",
             "userReview": "pending",
@@ -1433,7 +1433,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step3-example.c9d2fd54.png",
               "sha256": "c9d2fd54aebca3b18857968c22aa2d8652c4e4e1f173979bc2b6b58bb4458d35"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step3-example-diagram.690d2f1e.png",
@@ -1447,7 +1447,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "3つの指定文字列と注記が一字一致。浸食を張芝で防ぐ図と吹付の厚さ一定/はね返り上への吹付×の図も本文と整合",
             "userReview": "pending",
@@ -1470,7 +1470,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step3-purpose.01384c4e.png",
               "sha256": "01384c4ef2d7bf9d0f6ed508d57f937a0465490a51d45fa3a97c3b92559468b9"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step3-purpose-diagram.2600d6f3.png",
@@ -1484,7 +1484,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと目的/留意点の説明文・使い分けは本動画の整理・結論の一文から始める、が指示どおり",
             "userReview": "pending",
@@ -1507,7 +1507,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step3-others.cea63b5f.png",
               "sha256": "cea63b5fa9aa617ca35ba8bf4151aafe3f0d7b35731258af8aa268640bec3295"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step3-others-diagram.f8ae945a.png",
@@ -1521,7 +1521,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "①種子散布工(乾燥期)・④枠工・細かい手順は動画では扱わない、が一字一致。散布と枠工の図も妥当",
             "userReview": "pending",
@@ -1544,7 +1544,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step4-partial.e3de8b29.png",
               "sha256": "e3de8b29a6a98a1e8a15ff60b813bd330109d4b7bdf2696e2ea5061024c464d4"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step4-partial-diagram.743d81a3.png",
@@ -1558,7 +1558,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4つの指定文字列(採点基準・部分点は非公表/書いた分だけ/白紙にしない/指示の言葉に応える語を文中に置く)が一致",
             "userReview": "pending",
@@ -1581,7 +1581,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-step5-check.b395fd89.png",
               "sha256": "b395fd89c885ea548b4d03d10a42c1894c164f31236ea021cf0b592a82ccce5a"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/step5-check-diagram.446ff79c.png",
@@ -1595,7 +1595,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4項目の点検文が指示どおり一字一致、チェックアイコンに崩れなし",
             "userReview": "pending",
@@ -1618,7 +1618,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-time-120.7a14977b.png",
               "sha256": "7a14977b5367bb72288e1fc3a597a3f9999417543a8b929dc45392bbae87ed53"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/time-120-diagram.63669dab.png",
@@ -1632,7 +1632,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの指定文字列(120分の通し・直前期に一度・書き切れる問題から埋める案・自分で試して決める)が一致",
             "userReview": "pending",
@@ -1641,10 +1641,10 @@
         },
         {
           "sceneId": "after-exam",
-          "inputSha256": "e1dc7e5b14bc665d08e57eb8defd7aed0fc3999f64dfa33a277aa10fe816f526",
+          "inputSha256": "37257c1a282672e0963fb0a4cbf427ebbba55af28ec4f23e525569274f0f64e8",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『結果までに知っておくこと』。 図に入れる文字: 『第一次（後期）の発表：12月2日』 『第二次の発表：2027年2月3日（水）』 『同日受検は一次が基準未満だと二次は採点されない』 『通知は全体の結果のみ・不合格は評定BかC』。 この場面の説明（文字にしない）: 最後に、結果までの予定を三つだけ押さえます。後期の第一次検定の合格発表は12月2日、二次検定の合格発表は2027年2月3日です。第一次と二次を同じ日に受けた方は、第一次が合格基準に届かないと二次は採点されません。そして成績の通知は全体の結果だけで、不合格なら評定のBかCが付き、設問ごとの得点は分かりません。答案の振り返り方は、無料のnoteにまとめてあります。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『結果までに知っておくこと』。 図に入れる文字: 『第一次（後期）の発表：12月2日（発表済み）』 『第二次の発表：2027年2月3日（水）』 『同日受検は一次が基準未満だと二次は採点されない』 『通知は全体の結果のみ・不合格は評定BかC』。 この場面の説明（文字にしない）: 最後に、結果までの予定を三つだけ押さえます。後期の第一次検定の合格発表は12月2日にありました。二次検定の合格発表は2027年2月3日です。第一次と二次を同じ日に受けた方は、第一次が合格基準に届かないと二次は採点されません。そして成績の通知は全体の結果だけで、不合格なら評定のBかCが付き、設問ごとの得点は分かりません。答案の振り返り方は、無料のnoteにまとめてあります。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -1652,26 +1652,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-after-exam.e0fbe4c6.png",
-              "sha256": "e0fbe4c65a009a3cb736b6d8d948ffbd0e6d299cb5f351977642b82785435ef6"
+              "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-after-exam.6ae8a305.png",
+              "sha256": "6ae8a305dd77e5aedec2e40c76301947ef9f14055c890962c1e21f34ce359910"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
-            "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/after-exam-diagram.0a69e155.png",
-            "sha256": "0a69e155f3ebe1dffc5ce89a267b06405f7fd83d5b027d82836b73163eccb875",
+            "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/after-exam-diagram.82a6b329.png",
+            "sha256": "82a6b3293ccf5958d5ef5cf4f532d0e2148562e2a101251ed7cbf49597cbc742",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "e0fbe4c65a009a3cb736b6d8d948ffbd0e6d299cb5f351977642b82785435ef6"
+            "sourceSha256": "6ae8a305dd77e5aedec2e40c76301947ef9f14055c890962c1e21f34ce359910"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "12月2日・2027年2月3日(水)・同日受検は一次が基準未満だと二次は採点されない・評定BかC、が指示どおり一字一致",
+            "reason": "文字: 見出しと4つの文言が指示と一字一句一致し、誤字・余計な文字・括弧そのものの描画なし。図はカレンダーと拡声器で内容に合い、崩れなし（見出しが上端に近いが欠けはない）",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -1692,7 +1692,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-recap.141d76cc.png",
               "sha256": "141d76ccac25e861da8ccfcbc41fd15e40458490cf42efba84aefbe09fb9bffb"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/recap-diagram.88a737af.png",
@@ -1706,7 +1706,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4項目(3つの管理項目・必須と選択・読み方→選び方→書き方→部分点・点検で指示外れを防ぐ)が一致",
             "userReview": "pending",
@@ -1729,7 +1729,7 @@
               "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/factory/raw-cta.b93fb428.png",
               "sha256": "b93fb428aa4434eef9f77518290e75705535aa55b588c41c991864a8c2fcf923"
             },
-            "generatedAt": "2026-12-07T11:46:54.057Z"
+            "generatedAt": "2026-12-07T11:59:51.379Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-2/c2-niji-gakka-mihon/work/cta-diagram.22ffc3a0.png",
@@ -1743,7 +1743,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-07T11:46:54.057Z",
+            "checkedAt": "2026-12-07T11:59:51.379Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3つの指定文字列(二次検定まるごとパック(note)・経験記述+学科記述+直前対策・令和8年度の解答例はサイトで公開)が一致、価格・URL等の余計な文字なし",
             "userReview": "pending",
