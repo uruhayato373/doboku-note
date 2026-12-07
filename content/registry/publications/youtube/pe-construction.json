@@ -1335,7 +1335,7 @@
       "work": "pe-hissu1-jikan-haibun",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-hissu1-jikan-haibun/youtube.longform/cover",
         "scene-001": "pe-construction/pe-hissu1-jikan-haibun/youtube.longform/scene-001",
@@ -1397,11 +1397,12 @@
       "platform": {
         "id": "aI4MOqaKh_o",
         "url": "https://www.youtube.com/watch?v=aI4MOqaKh_o",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-jikan-haibun/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-07T04:36:57.505Z"
+        },
+        "publishedAt": "2026-12-06T11:30:01.000Z"
       },
       "thumbnail": {
         "status": "set",
