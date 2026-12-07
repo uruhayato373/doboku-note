@@ -62,7 +62,9 @@ export function assertProcessed(video, item) {
   // YouTube sometimes omits durationMs even when fileDetailsAvailability=available.
   // The displayed whole-second duration can exceed the MP4 duration by just over
   // one second (202.987s became PT3M24S). Exact bytes and streams are checked below.
-  if ((hasPreciseDuration && (!Number.isFinite(preciseDuration) || Math.abs(preciseDuration - item.media.duration) > 0.1)) || Math.abs(durationSeconds(video.contentDetails.duration) - item.media.duration) > 1.1) throw new Error(`Replacement duration differs: API=${video.contentDetails.duration}, file=${preciseDuration}s, source=${item.media.duration}s`);
+  // The registry keeps durationSec to 0.1s, so a 120.3s upload against a 120.4s record differs by
+  // 0.10000000000000853 in floating point and must still pass (2026-12-07: three uploads stalled on it).
+  if ((hasPreciseDuration && (!Number.isFinite(preciseDuration) || Math.abs(preciseDuration - item.media.duration) > 0.1 + 1e-6)) || Math.abs(durationSeconds(video.contentDetails.duration) - item.media.duration) > 1.1) throw new Error(`Replacement duration differs: API=${video.contentDetails.duration}, file=${preciseDuration}s, source=${item.media.duration}s`);
   if (Number(video.fileDetails?.fileSize) !== item.media.bytes) throw new Error('Replacement uploaded file size differs');
   if (!video.fileDetails?.videoStreams || !video.fileDetails?.audioStreams) return false;
   const stream = video.fileDetails?.videoStreams?.[0];
