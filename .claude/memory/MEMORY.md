@@ -63,6 +63,7 @@
 - [knip裏取りとworktree npm](feedback_knip_grep_scope_and_worktree_npm.md) — repo全体grep・symlink実体化
 - [売り場から外す線引き](feedback_shelving_unsold_products.md) — 試験日で判定・唯一のCTAは残す・無料は数値
 - [スクリプトの移動](feedback_script_move_main_workflow_shim.md) — main の定義が旧パスを呼ぶ・転送を残して 2 段
+- [worktreeの描画作業場](feedback_worktree_remove_render_dirs.md) — 消す前にメインへ写す・Drive退避・毎日の予約はメインからしか写さない
 
 ## Project
 - [3層・合格者戦略](project_v3_strategy.md) — 運営者は総監合格済・言及ルール
