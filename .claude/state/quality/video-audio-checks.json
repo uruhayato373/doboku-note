@@ -1033,6 +1033,127 @@
         "expected": 3851,
         "heard": 3690
       }
+    },
+    "civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform": {
+      "videoSha256": "3e697b1b4110435f96531d8390a4b4e3b47ff51292d38f91287dc43393e89ffa",
+      "at": "2026-12-07T11:54:04.025Z",
+      "similarity": 0.957,
+      "sceneSimilarityMin": 0.785,
+      "sceneSimilarityMinScene": 16,
+      "sceneCount": 48,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 7,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 7,
+          "token": "12問",
+          "expected": "ジュウニモン"
+        },
+        {
+          "scene": 9,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 9,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 9,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 10,
+          "token": "5年",
+          "expected": "ゴネン"
+        },
+        {
+          "scene": 18,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 19,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 19,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 19,
+          "token": "10問",
+          "expected": "ジュウモン"
+        },
+        {
+          "scene": 20,
+          "token": "4問",
+          "expected": "ヨンモン"
+        },
+        {
+          "scene": 21,
+          "token": "2問",
+          "expected": "ニモン"
+        },
+        {
+          "scene": 21,
+          "token": "1問",
+          "expected": "イチモン"
+        },
+        {
+          "scene": 21,
+          "token": "34問",
+          "expected": "サンジュウヨンモン"
+        },
+        {
+          "scene": 22,
+          "token": "6問",
+          "expected": "ロクモン"
+        },
+        {
+          "scene": 23,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 34,
+          "token": "9問",
+          "expected": "キュウモン"
+        },
+        {
+          "scene": 34,
+          "token": "6問",
+          "expected": "ロクモン"
+        },
+        {
+          "scene": 45,
+          "token": "9問",
+          "expected": "キュウモン"
+        },
+        {
+          "scene": 47,
+          "token": "PDF",
+          "expected": "ピイディイエフ"
+        }
+      ],
+      "maxVolumeDb": -0.9,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 4067,
+        "heard": 3899
+      }
     }
   }
 }
