@@ -292,6 +292,14 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1403] affiliate:status の afb がサイトを doboku-note に切り替えずに読み、サイト帰属の検査で止まる
+タグ: [領域:アフィリエイト] [時期:2026-12] [種類:不具合] [起票:2026-12-08]
+
+起点: 2026-12-08 に運営者が npm run affiliate:status を実行。A8・もしもは読めたが、afb は「サイト帰属 NG: サイト ID 不一致: 期待 984453 / 実際 959426」で止まった。959426 は stats47 の afb サイト（affiliate-operations.md の表）。site-guard は正しく止めているので、直すのは読む前のサイト切り替え（afb の既定サイトは stats47）。afb の申請中（ビズリーチ）と RSG建設転職などの状態は、これが直るまで unknown のまま。
+やること: (1) scripts/affiliate の afb 取得でサイト切り替え（partner_site_id=984453 の選択）が呼ばれているか、選択後の read-back が実際の画面と合っているかを確かめる。(2) 直したら運営者の端末で affiliate:status を再実行し、afb が読めることを確かめる。site-guard を警告で続行する形には戻さない。
+完了条件: affiliate:status の afb が判定不能にならず、ドリフトの照合まで進む。
+
+
 
 
 ### [DN-1401] アクセス向上 3 点（Bing・索引・AI 検索）の実データ確認と本番反映後の作業
