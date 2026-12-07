@@ -28,7 +28,7 @@
     {
       "qualification": "civil-construction-1",
       "event": "secondResult",
-      "skip": "合格発表の検索の実績が無い（2026-08〜11 の GSC）。年度のページ civil-construction-1/secondary-r08 で受ける"
+      "page": "civil-construction-1/guide-after-pass"
     },
     {
       "qualification": "concrete-engineer",
@@ -38,7 +38,8 @@
     {
       "qualification": "concrete-chief-engineer",
       "event": "result",
-      "card": "DN-0872"
+      "card": "DN-0872",
+      "page": "concrete-chief-engineer/guide-r08-answers"
     },
     {
       "qualification": "civil-construction-2",
