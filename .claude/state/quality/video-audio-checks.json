@@ -1012,6 +1012,229 @@
         "expected": 1103,
         "heard": 1045
       }
+    },
+    "civil-construction-1/c1-keiken-omoikomi-top3/youtube.longform": {
+      "videoSha256": "2c8c39c47ef0af2b0246879923d19547437ed215ea0896a196934c7dc5f518d1",
+      "at": "2026-12-07T12:51:13.582Z",
+      "similarity": 0.962,
+      "sceneSimilarityMin": 0.868,
+      "sceneSimilarityMinScene": 9,
+      "sceneCount": 47,
+      "tokenMisreads": [
+        {
+          "scene": 34,
+          "token": "60",
+          "expected": "ロクジュウ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3851,
+        "heard": 3683
+      }
+    },
+    "civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform": {
+      "videoSha256": "e9ce6df305c2d44b2731d140589ee37763ed59c2409c41ac6981eff42d003497",
+      "at": "2026-12-07T12:51:52.303Z",
+      "similarity": 0.951,
+      "sceneSimilarityMin": 0.642,
+      "sceneSimilarityMinScene": 27,
+      "sceneCount": 48,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 1,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 7,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 7,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 7,
+          "token": "12問",
+          "expected": "ジュウニモン"
+        },
+        {
+          "scene": 9,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 9,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 9,
+          "token": "54",
+          "expected": "ゴジュウヨン"
+        },
+        {
+          "scene": 9,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 10,
+          "token": "5年",
+          "expected": "ゴネン"
+        },
+        {
+          "scene": 13,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 13,
+          "token": "6問",
+          "expected": "ロクモン"
+        },
+        {
+          "scene": 13,
+          "token": "4問",
+          "expected": "ヨンモン"
+        },
+        {
+          "scene": 18,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 19,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 19,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 19,
+          "token": "10問",
+          "expected": "ジュウモン"
+        },
+        {
+          "scene": 20,
+          "token": "4問",
+          "expected": "ヨンモン"
+        },
+        {
+          "scene": 21,
+          "token": "2問",
+          "expected": "ニモン"
+        },
+        {
+          "scene": 21,
+          "token": "1問",
+          "expected": "イチモン"
+        },
+        {
+          "scene": 21,
+          "token": "34問",
+          "expected": "サンジュウヨンモン"
+        },
+        {
+          "scene": 22,
+          "token": "6問",
+          "expected": "ロクモン"
+        },
+        {
+          "scene": 23,
+          "token": "No",
+          "expected": "ノオ"
+        },
+        {
+          "scene": 34,
+          "token": "9問",
+          "expected": "キュウモン"
+        },
+        {
+          "scene": 34,
+          "token": "6問",
+          "expected": "ロクモン"
+        },
+        {
+          "scene": 45,
+          "token": "6問",
+          "expected": "ロクモン"
+        },
+        {
+          "scene": 47,
+          "token": "PDF",
+          "expected": "ピイディイエフ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 4067,
+        "heard": 3853
+      }
+    },
+    "civil-construction-2/c2-niji-gakka-mihon/youtube.longform": {
+      "videoSha256": "1e45d417e2bb3e35a1d3ebec79cb40b5a4c663e0440685468de72cdcacae2444",
+      "at": "2026-12-07T12:50:00.094Z",
+      "similarity": 0.949,
+      "sceneSimilarityMin": 0.863,
+      "sceneSimilarityMinScene": 21,
+      "sceneCount": 23,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 5,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 19,
+          "token": "120分",
+          "expected": "ヒャクニジュップン"
+        },
+        {
+          "scene": 21,
+          "token": "1問",
+          "expected": "イチモン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3692,
+        "heard": 3539
+      }
+    },
+    "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform": {
+      "videoSha256": "88ce34856df00beace850dbd9dab6ac5a3089bc86f079970fb9f2d45efbbd80b",
+      "at": "2026-12-07T12:49:26.821Z",
+      "similarity": 0.97,
+      "sceneSimilarityMin": 0.848,
+      "sceneSimilarityMinScene": 19,
+      "sceneCount": 56,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 4241,
+        "heard": 4032
+      }
     }
   }
 }

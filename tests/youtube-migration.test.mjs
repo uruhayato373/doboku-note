@@ -52,6 +52,12 @@ test('processing checks reject truncation, wrong account, and missing audio', ()
   v.contentDetails.duration = 'PT41S'; v.fileDetails.audioStreams = []; assert.throws(() => assertProcessed(v, item), /stream/);
   v.snippet.channelId = 'other'; assert.throws(() => assertProcessed(v, item), /Wrong/);
 });
+test('precise duration allows the 0.1s rounding of the record but not more', () => {
+  const rec = { ...item, media: { ...item.media, duration: 120.4 } };
+  const v = structuredClone(processed); v.contentDetails.duration = 'PT2M1S'; v.fileDetails.durationMs = '120300';
+  assert.equal(assertProcessed(v, rec), true);
+  v.fileDetails.durationMs = '120250'; assert.throws(() => assertProcessed(v, rec), /duration/);
+});
 test('processed status waits for stream metadata before checking stream integrity', () => {
   const v = structuredClone(processed);
   delete v.fileDetails;

@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/cover-pop.dbad596b.png",
+        "sha256": "dbad596bec93d0b024abfbd391f6ddca6394f48c74b3ef6551ad4247e84bee65",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "72d6a5e2e77bfc7ee1990f59da100197284bee7c4eca6aa731dafae86d2f7f65"
+      }
     }
   }
 }

@@ -294,15 +294,26 @@
 
 
 
+### [DN-1401] アクセス向上 3 点（Bing・索引・AI 検索）の実データ確認と本番反映後の作業
+タグ: [インフラ・計測] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-06]
+
+要約: Bing・索引・AI 検索の変更（PR 1881・1882 と記事の修正）の実データでの確認と、本番反映後に行う 2 つの作業。
+起点: 2026-12-06 にアクセス向上の 3 点（Bing の改善サイクル・索引の取りこぼし 47 件・AI 検索の計測と入口）を develop へ入れた。鍵が CI にしか無いもの・本番反映後でないと意味が無いものが残っている。
+やること:
+(1) 次の金曜の fetch-metrics のあと: Bing のスナップショット（data/bing/snapshots の最新）に crawl・crawlIssues・feeds が入り、sitemap が登録済み（listed か submitted）になっているか。失敗していれば API の項目名か権限を直す。
+(2) 同じ取得のあと: 事業記録に aiAssistantUsers が入ったか、bot 監査の行に sessions と ai が付いたか。成長パックで ai-assistant が増えた分、organic-other と referral のどちらが減ったかを読み、openai の GA4 の区分を measurement-incidents（2026-12-06 の項）の「未確認の点」に書き足す。
+(3) Cloudflare の設定追跡で bot 設定 3 項目の「追加」の差分が 1 回出る。値（ai_bots_protection が disabled か）を見て基準線を締め直す。
+(4) 本番反映後: 直した URL（総監キーワード 14 本・総監の過去問・似たページ 4 組・2級 h21）を data/gsc/indexing-priority.txt の先頭へ移す（反映前に移すと毎朝の送信が先に走り、14 日の再送待ちに入る）。
+(5) 本番反映後: EXP-072（Bing の入口 3 ページの CTR）を /nsm-experiment start で running にし、判定日を入れる。
+(6) 本番反映後: 過去問クイズ 2 ページ（/tools/kakomon-quiz と /tools/kakomon-quiz/pe-first-stage）に WebApplication の JSON-LD が出ているかを curl で確かめる。
+進捗（2026-12-07）: 本番へ出た（main 390c793d2）。(4) 23 件を優先リストの先頭へ移した。(5) EXP-072 を running にした（判定 2027-01-11）。(6) 2 ページとも WebApplication が 1 件。llms-full.txt は基準書 427 行・ツール 13 行。残りは (1)〜(3)。
+完了条件: (1)〜(3) の結果を記録し、(4)(5) を実施し、(6) で application/ld+json に WebApplication が 1 件ずつあることを確かめている。
 
 
-### [DN-1390] 通常動画 4 本（10〜15分の看板・思考系）を VOICEVOX・rclone を入れて在庫まで仕上げる
-タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-12-04] [期日:2026-12-15]
 
-- 起点: 2026-12-04、10〜15分の看板・思考系の通常動画 4 本（c1-keiken-omoikomi-top3・c2-niji-gakka-mihon・c1-keiken-shudai-rireki・c1-ichiji-derujun-tokuten）を video-factory（stock: true）に回した。画像 174 枚は生成・監査とも合格し、Drive vault へ写した（台帳は f806a371b）。描画の段で、この Mac（/Users/mini）に VOICEVOX エンジン（~/voicevox_engine/macos-arm64/run）が無く 4 本とも produce で止まった。採用表紙 4 枚の Drive の --cloud 照合も rclone が無く未了（commit 前の youtube-cover-handoff が止める）。
-- 退避: パックの変更（storyboard・cover-design・新規 pop-image.json）は .tmp/handoff/2026-12-04-longform-4packs.patch（git apply で戻す）。画像の実体は .tmp/media/<資格>/<作品>/work/ と Drive vault。
-- やること: (1) 運営者が rclone（curl https://rclone.org/install.sh | sudo bash → rclone config create doboku-gdrive drive）と VOICEVOX を入れる (2) git apply でパッチを戻す (3) 表紙 4 枚を drive-vault-sync --group content-media --verify --deep --cloud --commit --paths-file で登録 (4) Workflow video-factory を 4 本・from なし・stock: true で回し直す（画像は plan.json の合格を引き継ぐので作り直さない見込み）
-- 完了条件: 4 本が在庫（関門通過・commit）に入り、check-youtube-cover-handoff が通る。公開予定の 1 本目は 2026-12-22（年間計画 y27-c1-mindset-keiken-1・ready 12-15）。
+
+
+
 
 
 

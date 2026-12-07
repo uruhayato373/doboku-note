@@ -11661,6 +11661,36 @@
       "commit": "7ac09561810b",
       "verification": "curl で本番 2 ページに相互の href が各 1 件",
       "note": "別の試験のページなので主従は付けず題名も変えない。重なりの本体「コンクリート主任技士 解答速報」に合わせ、両ページの冒頭に同じ日のもう一方の試験のページへの案内を置いた（b53238017）。本番（91fddfca9）で 2 ページとも相互のリンクを curl で確認"
+    },
+    {
+      "id": "DN-1390",
+      "at": "2026-12-07",
+      "task": "通常動画 4 本（10〜15分の看板・思考系）を VOICEVOX・rclone を入れて在庫まで仕上げる",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "a4190bcf4975",
+      "verification": "check-youtube-cover-handoff 不整合 0・check-content-registry PASS・youtube-daily queue の残り通常動画 9",
+      "note": "4 本（omoikomi-top3・ichiji-derujun-tokuten・keiken-shudai-rireki・niji-gakka-mihon）を在庫（qa_passed＋完成動画）まで仕上げた。差し戻し 2 本は題名の重複・12/2 の言い方・回数の公表問題 16 年度照合を直して再制作。素材 186 件は Drive とクラウドで照合済み"
+    },
+    {
+      "id": "DN-1402",
+      "at": "2026-12-07",
+      "task": "アップロード済みで非公開のまま公開日時を過ぎた通常動画 2 本を、予約し直すか止める",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/youtube-migration.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "74525a9946b9",
+      "verification": "YouTube API で 3 本の publishAt を確認・旧 2 本は videos.list 0 件・在庫 9 本の verify-render 全件一致",
+      "note": "2 本を上げ直して予約（kCPpfns-PfA 12/11 20:30・JRTCqMLXA8Y 12/12 12:15 JST）。旧 rkoe3GSxmU4・rq-yaYcnseU は運営者の指示で削除。原因の長さ照合の誤差は PR #1883 で修正（回帰テストあり）し、LIv0qIKNP-w も 12/11 12:15 に予約。在庫 9 本の描画の作業場はメインと Drive に揃えた"
     }
   ]
 }

@@ -38,7 +38,7 @@
       "sceneId": "stance",
       "start": 28,
       "end": 45,
-      "narration": "この数は、当サイトの過去問記事から数えた値です。受検の年は、公式の問題と手引で必ず確かめてください。採点基準は公表されていないので、採点は断言しません。令和九年度の話も、的中の約束ではありません。",
+      "narration": "この数は、公表された各年度の問題で数えた値です。受検の年は、公式の問題と手引で必ず確かめてください。採点基準は公表されていないので、採点は断言しません。令和九年度の話も、的中の約束ではありません。",
       "caption": "数はサイト記事から数えた値",
       "visual": {
         "kind": "compare",
@@ -1281,5 +1281,12 @@
       },
       "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261207",
+    "coverRevision": "cover-pop-20261207",
+    "layout": "diagram-led"
+  }
 }

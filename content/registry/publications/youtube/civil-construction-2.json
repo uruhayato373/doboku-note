@@ -102,7 +102,7 @@
       "work": "c2-juken-junjo-2027",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "qa_passed",
       "media": {
         "cover": "civil-construction-2/c2-juken-junjo-2027/youtube.longform/cover",
         "scene-001": "civil-construction-2/c2-juken-junjo-2027/youtube.longform/scene-001",
@@ -122,20 +122,6 @@
         "subtitles": "civil-construction-2/c2-juken-junjo-2027/youtube.longform/subtitles"
       },
       "copy": "content/sns/video-packs/civil-construction-2/c2-juken-junjo-2027/youtube.json#longform",
-      "publishAt": "2026-11-26T11:30:00Z",
-      "review": {
-        "visual": {
-          "status": "approved",
-          "by": "policy",
-          "at": "2026-11-17T12:51:05.703Z",
-          "digest": "1ff03871e685c711f9826bc5b0637e5ee08abf92f517b39cb0d49938eac734fc"
-        }
-      },
-      "approval": {
-        "by": "policy",
-        "at": "2026-11-17T12:51:05.703Z",
-        "contentSha256": "13826ec04e3a7b5862a31c3b6a2fa8b7bf54f2d56c9a3a75f02529911cad4309"
-      },
       "times": {
         "rendered": "2026-11-17T12:58:11.195Z"
       }
@@ -145,7 +131,36 @@
       "work": "c2-niji-gakka-mihon",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed"
+      "status": "qa_passed",
+      "media": {
+        "cover": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/cover",
+        "scene-001": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-001",
+        "scene-002": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-002",
+        "scene-003": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-003",
+        "scene-004": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-004",
+        "scene-005": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-005",
+        "scene-006": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-006",
+        "scene-007": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-007",
+        "scene-008": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-008",
+        "scene-009": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-009",
+        "scene-010": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-010",
+        "scene-011": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-011",
+        "scene-012": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-012",
+        "scene-013": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-013",
+        "scene-014": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-014",
+        "scene-015": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-015",
+        "scene-016": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-016",
+        "scene-017": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-017",
+        "scene-018": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-018",
+        "scene-019": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-019",
+        "scene-020": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-020",
+        "scene-021": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-021",
+        "scene-022": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-022",
+        "scene-023": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-023",
+        "video": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/video",
+        "subtitles": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/civil-construction-2/c2-niji-gakka-mihon/youtube.json#longform"
     },
     {
       "id": "civil-construction-2/gakka-2kyu-doko/youtube.longform",
@@ -849,7 +864,7 @@
       "work": "keiken-teishutsumae-tenken",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-2/keiken-teishutsumae-tenken/youtube.longform/cover",
         "scene-001": "civil-construction-2/keiken-teishutsumae-tenken/youtube.longform/scene-001",
@@ -885,13 +900,42 @@
         "contentSha256": "a877520852bc1627c17530195fe06992d443b5cfe586a39be9e589f520ef8021"
       },
       "times": {
-        "rendered": "2026-11-25T12:54:06.526Z"
+        "rendered": "2026-11-25T12:54:06.526Z",
+        "uploaded": "2026-12-07T12:23:28.246Z",
+        "scheduled": "2026-12-07T12:23:40.903Z"
       },
       "delivery": {
         "inputSha256": "14bc0d37f702cbc95689a205f83007bddc095d211efa17fda0936cd4dc7635fa",
         "marker": "dn-single-1ccdcac1992442f6a09cb7c3f8604d5b4e3fe3fa",
         "uploadRequestedAt": "2026-11-25T12:57:18.155Z",
-        "videoId": "LIv0qIKNP-w"
+        "videoId": "LIv0qIKNP-w",
+        "processedAt": "2026-12-07T12:23:27.449Z",
+        "thumbnailRequestedAt": "2026-12-07T12:23:28.337Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/default.jpg?sqp=CPDI2tgG&rs=AOn4CLBHHHo77oPMhVpeYKwhOsr9L-oD0g",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/mqdefault.jpg?sqp=CPDI2tgG&rs=AOn4CLAN0Mn40R2fxqftuPc6HWRaGG-29Q",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/hqdefault.jpg?sqp=CPDI2tgG&rs=AOn4CLDky83-DSjfdLdknCXa-ygoG6mmIg",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/sddefault.jpg?sqp=CPDI2tgG&rs=AOn4CLCEoSiiM5Bg4HX44molUEvg7hm-8w",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/maxresdefault.jpg?sqp=CPDI2tgG&rs=AOn4CLAuveVDsl_9IXJi4H77i1sVhzgsTw",
+          "https://i9.ytimg.com/vi/LIv0qIKNP-w/fhddefault.jpg?sqp=CPDI2tgG&rs=AOn4CLBg4EVyui9rgVVoBv6bE0eb15UOog"
+        ],
+        "thumbnailAcceptedAt": "2026-12-07T12:23:32.350Z",
+        "scheduleRequestedAt": "2026-12-07T12:23:36.943Z",
+        "scheduleAt": "2026-12-11T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-07T12:23:40.903Z"
+      },
+      "platform": {
+        "id": "LIv0qIKNP-w",
+        "url": "https://www.youtube.com/watch?v=LIv0qIKNP-w",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-2/keiken-teishutsumae-tenken/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-07T12:23:32.350Z"
       }
     }
   ]
