@@ -822,6 +822,38 @@
       "visualDigest": "ec55467124a445d878ff839b7090bead38e3af0e0ecb43a7ec43c3915ae6eaa4",
       "finalDigest": "2a44da6758acd2c1675229218a9c04587be0f79432f61ef88d390857af2c9cac",
       "contentDigest": "3c314e6432cc7197ef0b57ed7e8d7c1b0cf7cc51e39ced938f10bfb76ba9c904"
+    },
+    "civil-construction-1/c1-keiken-omoikomi-top3/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・47場面の一覧と台本の順序が一致。文字の切れ・誤字なし。CTAは主1(note)+無料サイト記事で資格・時期と整合、試験日は断定せず公式確認を促す。合格率は出典記事の値、採点は非公表と明記し合格保証なし。音声は未確認。完成動画(video)は未確認で、passは描画/次工程へ進んでよいの意味",
+      "at": "2026-12-07T11:44:26.149Z",
+      "visualDigest": "882ae4d9e32705dbe21d587062142465861f67cdd85115aa68368586e47f2525",
+      "finalDigest": "d0b8946bd8e4f5bc17c2f10ffd3af88054ee0c6914581615b29e70ebeb7d9b38",
+      "contentDigest": "d0b8946bd8e4f5bc17c2f10ffd3af88054ee0c6914581615b29e70ebeb7d9b38"
+    },
+    "civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名と中身が一致。48場面の順序は台本どおりで文字の切れ・重なり・誤字なし。主CTAはnote-magazine1つ、無料サイト記事は補助。2027年度は手引で照合すると断りあり、試験日の断定なし、合格保証なし。音声は未確認。場面画像48枚あり(欠け0)。pass=描画/予約へ進んでよい。",
+      "at": "2026-12-07T11:47:16.249Z",
+      "visualDigest": "0b8b6f091a07fe9d9ad90e328d7635119f0d9950383ed327f900913eaf3ce206",
+      "finalDigest": "d6b1590f47d586d5b8c5e4b1d197ed1e50d72b2ca71f633d704255ff254d85f5",
+      "contentDigest": "d6b1590f47d586d5b8c5e4b1d197ed1e50d72b2ca71f633d704255ff254d85f5"
+    },
+    "civil-construction-2/c2-niji-gakka-mihon/youtube.longform": {
+      "verdict": "fail",
+      "note": "youtube.json の題名が「【2級土木】【2級土木】」と重複している（誤字扱い、直して再確認）。あわせて、第一次(後期)の発表12月2日は今日(12/07)で既に過ぎているのに、台本9:09の結果予定は「これから」の言い方のままなので、時期に合わせて直すこと。表紙・23場面・日程(2027-02-03)・CTA1つ・解答例は参考答案と明記・採点の断定なし、は問題なし。音声は未確認。",
+      "at": "2026-12-07T11:49:26.879Z",
+      "visualDigest": "b55d232e049415cc83a9171b6a4ec8a3da3be33984726cddd5c4b2d9602a4bff",
+      "finalDigest": "28dfd52cff28a7100fd497119ba04f2f0b473a5fd308d9b36a5de58d8ecc9ff3",
+      "contentDigest": "28dfd52cff28a7100fd497119ba04f2f0b473a5fd308d9b36a5de58d8ecc9ff3"
+    },
+    "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform": {
+      "verdict": "fail",
+      "note": "表紙・56場面の見た目と順序は台本どおりで、切れ・誤字は見当たらない。CTAはnote1件、無料のサイトリンクは関連枠、試験日の断定も無く calendar と矛盾しない。ただし動画の核である指定項目の回数（安全8・品質7・工程2・施工計画1・環境対策1、延べ19、品質か安全で13年中12年）は、台本冒頭に JCTC の公表問題との照合が未了と明記されたまま。断定できない数値なので差し戻し。照合後に再確認する。音声は未確認。",
+      "at": "2026-12-07T11:52:23.270Z",
+      "visualDigest": "5f1ea2bb6bb4baa20431b17fd2ccc6b3e0db6e9805afc5e529c0599c973ac934",
+      "finalDigest": "930131da34a2648ccbaf59a25b32090f70cbb89e73bfe893d1590fef3f53c68b",
+      "contentDigest": "930131da34a2648ccbaf59a25b32090f70cbb89e73bfe893d1590fef3f53c68b"
     }
   }
 }

@@ -1012,6 +1012,27 @@
         "expected": 1103,
         "heard": 1045
       }
+    },
+    "civil-construction-1/c1-keiken-omoikomi-top3/youtube.longform": {
+      "videoSha256": "42f528e0f622c79ab8849d29dd64e3d9cf3d85d9e7a9622915f491b4acacf9dc",
+      "at": "2026-12-07T11:53:24.484Z",
+      "similarity": 0.963,
+      "sceneSimilarityMin": 0.868,
+      "sceneSimilarityMinScene": 9,
+      "sceneCount": 47,
+      "tokenMisreads": [
+        {
+          "scene": 34,
+          "token": "60",
+          "expected": "ロクジュウ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3851,
+        "heard": 3690
+      }
     }
   }
 }
