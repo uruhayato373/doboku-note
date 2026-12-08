@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h29-information-engineering",
+  "year": "H29",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問の問題文と選択肢、Ⅲ-31の呼損率表の全15値、図4点に不一致がないことを確認した。Ⅲ-1・6・10・14・15・17・19・30の誤答肢の解説を、検算値と設問の語に合わせて直した（Ⅲ-6の約8.40・約14.45、Ⅲ-10肢4のP/D、Ⅲ-14の1画素8バイト・256バイト）。"
+  }
+}
