@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r01-information-engineering",
+  "year": "R01",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": [
+      "Ⅲ-12: 肢3の解説「(0,1,0) で値が 1、与えられた式は 0」→「値が 0、与えられた式は 1」（問題文・選択肢は原典と一致）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問175肢と図q4・q5・q9・q19・q27に不一致（表の値・欠け・答えの写り込み）がないことを確認した。Ⅲ-12肢3の真理値の向きを訂正し、Ⅲ-9は電話機1台当たりの呼量として条件を明記、Ⅲ-6肢3はRFC 4514/4512に沿ってDNの記述を具体化、Ⅲ-11肢3・Ⅲ-22肢1・Ⅲ-25肢2・Ⅲ-29肢4・Ⅲ-30肢2/4/5は確かめられた範囲に弱めた。"
+  }
+}
