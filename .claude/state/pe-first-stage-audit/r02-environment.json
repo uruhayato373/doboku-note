@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r02-environment",
+  "year": "R02",
+  "sub": "environment",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 20,
+    "issues": [
+      "Ⅲ-35: 政府間科学－政策プラットフォーム→政府間科学―政策プラットフォーム（原典の長音ダッシュ）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典20ページを1問ずつ照合し、35問・175肢の問題文・選択肢の食い違いはⅢ-35の記号1箇所のみで修正した。Ⅲ-5・10・11・12・14・17・22・24・25・26の解説を環境省等で確かめ、確かめられた数値（Ⅲ-5の達成率、Ⅲ-10のHFCs 4.7%増、Ⅲ-24の測定21件中超過2件、Ⅲ-25の244万頭）を入れ、確かめられない理由づけ（Ⅲ-12・14・17・22・25・26）は設問の語・数値だけに弱めた。"
+  }
+}
