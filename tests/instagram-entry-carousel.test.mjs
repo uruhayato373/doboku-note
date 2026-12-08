@@ -37,8 +37,9 @@ for (const type of ['1', '5']) {
       assert.equal(png.readUInt32BE(16), 1080);
       assert.equal(png.readUInt32BE(20), 1350);
       const svg = readFileSync(join(dir, file.replace('.png', '.svg')), 'utf8');
-      assert.match(svg, /出典：doboku-note/);
-      assert.match(svg, /原稿確認 2026-12-09/);
+      const source = sample.sources.find((s) => s.id === sample.slides[index].source);
+      assert.ok(svg.includes(`${source.kind === 'guide' ? '詳しくは' : '出典'}：${source.label}`));
+      assert.ok(svg.includes(`原稿確認 ${sample.checkedAt}`));
       assert.ok(svg.includes(stages[index]));
     }
     const second = readFileSync(join(dir, '01-slide.svg'), 'utf8');
@@ -48,6 +49,14 @@ for (const type of ['1', '5']) {
     const caption = readFileSync(join(result.dir, 'carousel/caption.txt'), 'utf8');
     assert.equal(caption.split('プロフィールのリンク→資格の入口').length - 1, 1);
     assert.ok(!caption.includes('https://'));
+    assert.ok(caption.includes('\n出典\n'));
+    assert.ok(caption.includes('\n詳しくは（無料ガイド）\n'));
+    assert.ok(!caption.includes('出典（サイト記事の要約）'));
+    const [primary, guides] = caption.split('詳しくは（無料ガイド）');
+    for (const source of sample.sources) {
+      assert.ok((source.kind === 'guide' ? guides : primary).includes(source.name));
+      assert.ok(!(source.kind === 'guide' ? primary : guides).includes(source.name));
+    }
     const story = new URL(readFileSync(join(result.dir, 'story-link.txt'), 'utf8').trim());
     assert.equal(story.searchParams.get('utm_campaign'), 'ig-entry-w01');
     assert.equal(story.searchParams.get('utm_content'), 'story-w01');

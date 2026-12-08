@@ -98,7 +98,7 @@ function renderSlide(pack, slide, index, character) {
   parts.push(rect(80, 928, 920, 162, brand.tint, 16));
   parts.push(t('note', slide.note, 104, 946, 868, guide ? 62 : 124, 38, guide ? 1 : 2, brand.deep));
   if (guide) parts.push(t('cta', [CTA], 104, 1010, 868, 58, 44, 1, brand.deep));
-  parts.push(t('source', [`出典：${source.label}`, `原稿確認 ${pack.checkedAt}`], 80, 1116, 920, 90, 28, 2, colors.ink.body));
+  parts.push(t('source', [`${source.kind === 'guide' ? '詳しくは' : '出典'}：${source.label}`, `原稿確認 ${pack.checkedAt}`], 80, 1116, 920, 90, 28, 2, colors.ink.body));
   parts.push(rect(0, 1240, 1080, 110, brand.tint));
   parts.push(t('handle', [`@${IG_HANDLE}`], 80, 1270, 650, 46, 30, 1, brand.deep));
   parts.push(t('footer', ['資格の入口'], 820, 1270, 180, 46, 30, 1, brand.deep));
@@ -131,7 +131,11 @@ export async function buildEntryCarousel(input, output = dirname(input)) {
   const character = await renderCharacterFrame(REPO_ROOT, { pose: pack.coverPose ?? 'thinking', frame: 'bust', width: 320 });
   const slides = pack.slides.map((s, i) => renderSlide(pack, s, i, character));
   checkText(slides);
-  const caption = `${pack.caption.trim()}\n\n${CTA}\n\n出典（サイト記事の要約）\n${pack.sources.map((s) => `・${s.name}`).join('\n')}\n原稿確認：${pack.checkedAt}\n`;
+  const references = [
+    ['出典', pack.sources.filter((s) => s.kind !== 'guide')],
+    ['詳しくは（無料ガイド）', pack.sources.filter((s) => s.kind === 'guide')],
+  ].filter(([, sources]) => sources.length).map(([heading, sources]) => `${heading}\n${sources.map((s) => `・${s.name}`).join('\n')}`).join('\n\n');
+  const caption = `${pack.caption.trim()}\n\n${CTA}\n\n${references}\n原稿確認：${pack.checkedAt}\n`;
   if ([...caption].length > 2200) throw new Error('caption が2200文字を超過');
   const dir = join(output, 'carousel', 'img');
   const names = slides.map((_, i) => `${String(i).padStart(2, '0')}-${i === 0 ? 'cover' : i === 5 ? 'guide' : 'slide'}`);
