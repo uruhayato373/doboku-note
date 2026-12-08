@@ -94070,6 +94070,32 @@
       "width": 1200,
       "height": 630,
       "srcHash": "f9179c79f6dac091"
+    },
+    "content/site/civil-practice/eigyosho-gijutsusha-shikaku/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/civil-practice/eigyosho-gijutsusha-shikaku/ogp.png",
+      "sha256": "2a1f72e48289f03b57f5850640a090aa975edfc6d7cd9d9b8d5120cce4a5833f",
+      "bytes": 88677,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-08T00:41:46.036Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "881e8b40f9f3146e"
+    },
+    "content/site/civil-construction-1/guide-consultant-transition/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/civil-construction-1/guide-consultant-transition/ogp.png",
+      "sha256": "b0a5f1c7b93cd96b0351821c8e3f6722b956cd39e412953e5f478ccbf296ac97",
+      "bytes": 582359,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-08T00:41:46.291Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "2421be8d6d4c78d9"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
