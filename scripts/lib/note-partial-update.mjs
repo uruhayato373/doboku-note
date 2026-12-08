@@ -182,7 +182,17 @@ export function headingIntegrity(before, after, { targetHeading } = {}) {
  */
 export function topCtaLiveCheck(html, { ctaProbe, targetHeading }) {
   const failures = [];
-  const text = (frag) => String(frag).replace(/<[^>]*>/g, '').replace(/</g, '').replace(/\s+/g, ' ');
+  // 比較用にタグの外の文字だけを残す（HTML には戻さない。正規表現の置換を重ねる形は CodeQL が不完全な除去とみなす）
+  const text = (frag) => {
+    let out = '';
+    let inTag = false;
+    for (const ch of String(frag)) {
+      if (ch === '<') inTag = true;
+      else if (ch === '>' && inTag) inTag = false;
+      else if (!inTag) out += ch;
+    }
+    return out.replace(/\s+/g, ' ');
+  };
   const quotes = [...(html || '').matchAll(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => text(m[1]));
   if (!quotes.some((q) => q.includes(ctaProbe))) failures.push('cta-not-in-blockquote');
   const { h2, h3 } = headingsFromHtml(html);
