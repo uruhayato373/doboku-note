@@ -12173,6 +12173,50 @@
           "summary": "DN-1120 の計測を実験台帳へ移した（カードは閉じる）。"
         }
       ]
+    },
+    {
+      "id": "EXP-075",
+      "title": "スクレーパー（重機）とブラインド訓練の 2 本の題名・説明を、実際に表示が多い検索語に合わせてクリック率を上げる",
+      "hypothesis": "scraper は表示の多い語が「スクレーパー 重機」「モータースクレーパー」（1.2 位・表示 134・クリック 0）なのに題名がスクレープドーザ中心で、blind-drill は 3.9 位でも説明が定義に直接答えていないため、クリックされていない",
+      "target_metric": "2 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
+      "target_delta": "2 ページ合計のクリックが 1.5 倍。順位が 3 位以上下がったら題名を戻す",
+      "status": "running",
+      "created_at": "2026-12-08",
+      "started_at": "2026-12-08",
+      "next_check_date": "2027-01-12",
+      "updated_at": "2026-12-08T09:00:00.000Z",
+      "actions": [
+        "textbook-scraper: seoTitle を「スクレーパー（重機）とは｜モータスクレーパ・被けん引式・スクレープドーザの違いと運搬距離」に、説明の先頭をスクレーパーの定義に変更（DN-1404）",
+        "blind-drill: 説明の先頭を「ブラインド訓練とは」の定義に変更（seoTitle は 11/12 に変更済みのまま・DN-1323）"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-08",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-06.json の 2026-11-05〜12-02（ページ別）: textbook/scraper クリック 23・表示 1,436・CTR 1.6%・4.5 位 / keywords/blind-drill 8・567・1.4%・4.3 位。クエリ: スクレーパー 重機 1/238・5.9 位、モータースクレーパー 0/134・1.2 位、ブラインド訓練とは 2/168・3.9 位"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/exam/civil-construction-1/textbook/scraper",
+            "/exam/pe-comprehensive-management/keywords/blind-drill"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 1500
+      },
+      "history": [
+        {
+          "date": "2026-12-08T09:00:00.000Z",
+          "action": "start",
+          "summary": "DN-1404・DN-1323 の処置として記録。本番反映は次の deploy。"
+        }
+      ]
     }
   ]
 }

@@ -11900,6 +11900,88 @@
       "executor": "claude-code",
       "outcome": "dropped",
       "note": "棚卸し（2026-12-08・運営者の承認）で DN-0819 へ統合した。修正は PR #1869 でマージ済みで、起動見送り 0 件の確認は DN-0819 の段ごとの確認に移した"
+    },
+    {
+      "id": "DN-1264",
+      "at": "2026-12-08",
+      "task": "12/1 以降に出し切った X の下書き 5 フォルダ（112・113・117・118・120）を消し、retire-x で台帳を片付ける",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "570df25e5811",
+      "verification": "registry retire-x: 下書きフォルダの無い X の作品 0 件・check-content-registry --base origin/develop FAIL 0・check-gate-coverage 12 ゲート妥当",
+      "note": "5 フォルダは削除済みで、retire-x の対象 0 件"
+    },
+    {
+      "id": "DN-1393",
+      "at": "2026-12-08",
+      "task": "毎日の予約のショート承認の commit が台帳の遷移（draft → rendered）で develop のゲートを落とす",
+      "tier": "high",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/content-registry.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "570df25e5811",
+      "verification": "gh run list --branch develop --limit 60 の failure に content-registry 由来が 0・tests/content-registry.test.mjs に transitionPath の回帰テスト",
+      "note": "PR #1870 のマージ（12/05）以降、develop の直近 60 回の run に content-registry の失敗が無い"
+    },
+    {
+      "id": "DN-1396",
+      "at": "2026-12-08",
+      "task": "技術士一次の通常ページの検索クリック急落を確かめる（basic-subject・r05-basic・pe-first-stage）",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "570df25e5811",
+      "verification": "data/gsc/reports の 11-18〜12-06 の 8 版のページ別の行を比較",
+      "note": "原因は試験後の季節要因（索引ではない）。28 日窓の GSC（ページ別）: basic-subject 162/1,361・7.5 位（10/26〜11/22）→ 131/1,200・7.6 位（11/05〜12/02）、r05-basic 90/606・4.6 位 → 80/593・5.3 位、pe-first-stage 79/418・14.2 位 → 58/429・15.5 位。表示は試験日（11/22）を含む窓で最大になり、順位はほぼ変わらない"
+    },
+    {
+      "id": "DN-1322",
+      "at": "2026-12-08",
+      "task": "2級建築 経験記述ガイドの検索クリックが週 0 になった原因（索引状態か季節か）を確かめる",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "570df25e5811",
+      "verification": "data/gsc/reports の 11-18〜12-06 の 8 版のページ別の行を比較",
+      "note": "原因は季節（索引ではない）。2kyu-keiken-kijutsu は 28 日窓で 67/824・8.4 位（10/19〜11/15）→ 27/467・8.3 位（11/05〜12/02）。順位は変わらず表示が 43% 減っており、表示とクリックは続いている（週 0 ではなく週 7 前後）。索引の対処は不要"
+    },
+    {
+      "id": "DN-0924",
+      "at": "2026-12-08",
+      "task": "2級二次の配点・部分点ページの title と冒頭を「2次試験 配点」の検索に合わせる（1.5 位で CTR 5.9%）",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "570df25e5811",
+      "verification": "data/gsc/reports/2026-12-06.json の query 行",
+      "note": "比較: 「2級土木施工管理技士 2次試験 配点」は修正前 1.5 位・CTR 5.88% → 11/05〜12/02 は表示 5・クリック 0・6.4 位。試験後で表示が 1 桁になり CTR は判定できない（判定保留）。来季の試験期（2027-10）に読むなら EXP 化する"
+    },
+    {
+      "id": "DN-1323",
+      "at": "2026-12-08",
+      "task": "「ブラインド訓練とは」の題名と説明を検索意図に合わせて CTR を上げる",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "570df25e5811",
+      "verification": "experiments.json の EXP-075・check-search-improvements PASS",
+      "note": "blind-drill の説明の先頭を「ブラインド訓練とは」の定義に直し（seoTitle は 11/12 変更済み）、EXP-075 に基準値（8/567・1.4%・4.3 位）と判定日 2027-01-12 を記録"
     }
   ]
 }

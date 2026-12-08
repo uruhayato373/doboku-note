@@ -67,20 +67,6 @@
 
 
 
-### [DN-1393] 毎日の予約のショート承認の commit が台帳の遷移（draft → rendered）で develop のゲートを落とす
-タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-05]
-
-要約: 日次予約のショート承認が台帳の遷移検査で develop を赤くする（赤の時間の主因）
-**起点**: 2026-12-05 の DN-0998 の計測（`npm run ci:stats -- --limit 500 --failures`・12/02〜12/04）。develop のゲートの失敗 5 回のうち 4 回が content-registry で、どれも `scripts/youtube/youtube-daily-release.mjs` の「ショート … を方針で承認し、非公開で投稿する」の commit（044c8e83d・37719494d・cbcade2b0・157f5a918）。失敗の中身は `R07 …/youtube.short.point-okiba-2: draft → rendered は遷移に無い`（`config/content-registry.json` の transitions）。直後の「Record verified YouTube publication state」で戻るので、develop が赤になる時間の主な原因になっている（12/02〜04 で赤 188.9 分・目標は 1 日 60 分以下）。
-
-**やること**:
-1. 日次の予約（`pushRegistry`）が、承認の途中の状態を飛ばして 1 回の commit で draft → rendered と書いている経路を突き止める（shorts-factory・registry の承認 CLI のどこで描画済みの行を作るか）。
-2. 遷移を 1 段ずつ記録するか（段ごとに commit）、正しい経路なら transitions に足すかを決めて直す。検査（R07）は緩める前に、運営者が決めた遷移の意図を `video-factory.md` で確かめる。
-3. 専用の worktree の commit で pre-commit が content-registry を当てていない理由を確かめ、当たるようにする。
-
-**完了条件**: 次の毎日の予約の commit で develop のゲートが content-registry で落ちない。回帰テストで、承認の commit の遷移が transitions を通ることを確かめる。
-- 進み（2026-12-05）: 毎日の予約は承認の各段を 1 回の push にまとめ、CI は push の前後で比べるので draft → rendered に見えていた。R07 を「transitions をたどって行き着けるなら INFO で通す・行き着けない遷移だけ FAIL」に直した（`transitionPath`・PR #1870 でマージ済み）。pre-commit は比較元を持たないので遷移は CI だけが見る。
-- 残り: マージ後の毎日の予約の commit で develop のゲートが content-registry で落ちないことを確かめて閉じる（2026-12-08 時点、直近 60 回の develop の run に content-registry の失敗は無い）。
 
 ### [DN-1384] 基準書を国交省版の正本・番号の URL にした変更を本番に出したあと、旧 URL の着地と検索の変化を確かめる
 タグ: [インフラ・計測] [領域:サイト] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-03]
@@ -1902,14 +1888,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 **完了条件**: Windows に `auth-session-refresh` のタスクが無く、R2 に `auth-state/` が無く、3 の判断が backlog かこのカードに記録されている。`git grep -l DOBOKU_AUTH .github` は 0 件（確認済み）。
 
 
-### [DN-0924] 2級二次の配点・部分点ページの title と冒頭を「2次試験 配点」の検索に合わせる（1.5 位で CTR 5.9%）
-タグ: [コンテンツ品質] [領域:サイト] [時期:2026-11..2026-12] [種類:改善] [起票:2026-11-01]
-
-**起点**: 週次トリアージ（data/analysis/growth/digest-2026-W43.json）の OPP-5dd26ae975: 「2級土木施工管理技士 2次試験 配点」は平均 1.5 位なのに CTR 5.88%（期待 15%）（期待効果 1.2 searchClicks/週）。原稿: `content/site/civil-construction-2/secondary-grading-and-partial-credit/article.mdx`
-
-**やること**: 2026-11-29 以降に「2級土木施工管理技士 2次試験 配点」の CTR を GSC で見て、修正前（平均 1.5 位・CTR 5.88%）と比べ、結果をこのカードに記録する。title・seoTitle・description・冒頭は修正済み（develop 021323cbb2）。
-
-**完了条件**: title・description・冒頭が直って develop に入り、28 日後に同じ検索語の CTR を比べた記録がカードに残る
 
 
 ### [DN-0946] coconala-delete-draft を新しい出品フォームに対応させる
@@ -1947,12 +1925,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 完了条件: 見直しが本番に出て、2 週後の CTR がこのカードに書かれている。
 
 
-### [DN-1396] 技術士一次の通常ページの検索クリック急落を確かめる（basic-subject・r05-basic・pe-first-stage）
-タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-05]
-
-起点: 週次レビュー（2026-11-30〜2026-12-06）。計測トリアージ OPP-9575c98127・OPP-e80a37bab9・OPP-b75cf088df（3 件を束ねる）。技術士一次の通常ページ（/exam/pe-first-stage/basic-subject・r05-basic・pe-first-stage 本体）の検索クリックが急落した。
-やること: GSC で試験後の季節要因か索引の問題かを確かめる。季節なら結果を書いて close、索引なら別カードにする。
-完了条件: 原因（季節／索引）が GSC の数字つきでこのカードに書かれている。
 
 
 ### [DN-1391] KDP レポートの通貨行が読めず marketplaces が null で記録される（11/30 以降）
@@ -2108,20 +2080,8 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 やること: 競合の再スキャン（/competitor-review）を回すか、期限を見直す。
 完了条件: competitor-scan-due が PASS になる。
 
-### [DN-1323] 「ブラインド訓練とは」の題名と説明を検索意図に合わせて CTR を上げる
-タグ: [収益化] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-11-28]
-
-起点: 週次レビュー（2026-11-23〜2026-11-29）。計測トリアージ OPP-4d2d1ae380。「ブラインド訓練とは」で平均 3.1 位なのに CTR 0.33%（期待 17.7 クリック/週）。
-やること: 該当ページの題名と説明を検索意図に合わせる。
-完了条件: 題名と説明を直して develop へ反映し、search-improvement に記録する。
 
 
-### [DN-1322] 2級建築 経験記述ガイドの検索クリックが週 0 になった原因（索引状態か季節か）を確かめる
-タグ: [収益化] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-11-28]
-
-起点: 週次レビュー（2026-11-23〜2026-11-29）。計測トリアージ OPP-acfa195f69。/exam/building-construction/guide/2kyu-keiken-kijutsu の検索クリックが週 0（基線 16.8）になった。季節だけでは 0 を説明しきれない。
-やること: 索引状態（GSC の URL 検査）を確かめ、索引か季節かを切り分ける。
-完了条件: 原因が索引・季節のどちらかに特定され、索引の問題なら対処が起票される。
 
 ### [DN-1302] コンクリート技士の教材の規定値を、JISC の閲覧の再開後に JIS の表の数値で照合する
 タグ: [領域:商品] [時期:2027-06] [種類:改善] [起票:2026-11-25]
@@ -2141,14 +2101,6 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 
 **完了条件**: 再開承認後の対象記事について、二重公開なく実URLと公開記録が一致する。
 
-### [DN-1264] 12/1 以降に出し切った X の下書き 5 フォルダ（112・113・117・118・120）を消し、retire-x で台帳を片付ける
-タグ: [領域:SNS] [時期:2026-12] [種類:改善] [起票:2026-11-21]
-
-**起点**: 2026-11-21、DN-0612 P7 で古い X の下書き 43 フォルダを消した。11/30 まで予約が残る 5 フォルダ（112-pe-first-stage-final-2026-11・113-concrete-chief-final-2026-11・117-pe-oral-w1-2026-11・118-pe-oral-rest-2026-11・120-pe-oral-coconala-w2-2026-11）は残した。
-
-**やること**: 12/1 以降、5 フォルダの予約が全部出たら (1) `npm run x-own-metrics` のあと `npm run registry -- reconcile-x --commit` で投稿済みへ照合する (2) 照合できずに scheduled のまま残る行があれば運営者に `npm run registry -- stop --pub <ID> --reason unverified-legacy` を頼む (3) 5 フォルダを `git rm -r` し、`npm run registry -- retire-x --commit` で台帳を片付ける（draft の行は消え、published の行は copy を外して残る） (4) `.claude/state/sns/x-card-render.json` に消したフォルダの項目があれば外す。
-
-**完了条件**: `npm run registry -- retire-x` が「下書きフォルダの無い X の作品 0 件」、`node scripts/checks/check-content-registry.mjs --base origin/develop` が FAIL 0、`node scripts/checks/check-gate-coverage.mjs` が通る（check-x-utm の下限 10 を割らないこと。残る tweets.md は 10）。
 
 
 
