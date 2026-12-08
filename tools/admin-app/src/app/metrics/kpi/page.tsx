@@ -10,7 +10,7 @@ import { jstMonth } from '../../../../../../scripts/lib/jst-date.mjs';
 
 export const dynamic = 'force-dynamic';
 
-/** トップから開く詳細: KPI ツリーの全指標を資格別に並べる（docs/strategy/15_KPIツリー.md）。 */
+/** トップから開く詳細: KPI ツリーの全指標を資格別に並べる（docs/strategy/10_KPIツリー.md）。 */
 /** 階層ごとの字下げ（頂点 / チャネル / 入口）。 */
 const INDENT = ['pl-2', 'pl-6', 'pl-10'] as const;
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "_doc": "docs/marketing/02_チャネル動線設計.md（チャネル横断の役割）・docs/marketing/06_動画コンテンツ運用設計.md（動画）。チャネルの年間の枠と型の正本。slots・entries・cycle・metrics は YouTube、channels は X・Instagram の枠と型を持つ。枠の stance は config.competitor-positions の立ち位置を指す。materials は entries と primaryCta に無い材料だけを持ち、写さない。編集後は check-channel-plan・check-youtube-plan・check-competitor-positions を通す",
+  "_doc": "docs/marketing/02_チャネル動線設計.md（チャネル横断の役割）・docs/marketing/05_動画コンテンツ運用設計.md（動画）。チャネルの年間の枠と型の正本。slots・entries・cycle・metrics は YouTube、channels は X・Instagram の枠と型を持つ。枠の stance は config.competitor-positions の立ち位置を指す。materials は entries と primaryCta に無い材料だけを持ち、写さない。編集後は check-channel-plan・check-youtube-plan・check-competitor-positions を通す",
   "updatedAt": "2026-11-23",
   "cycle": {
     "id": "2026-11_2027-10",
@@ -296,7 +296,7 @@
             "demand": "未検証。総監・建設部門の投稿の反応の中央値は 0（2026-08-13）。受取は 6〜7 月に 64% が集中するので、反応ではなく販売の時期で本数を置く",
             "evidence": [
               ".claude/knowledge/reference/x-post-policy.md:281",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "サイト利用者と口頭教材の販売の時期を見る"
           },
@@ -355,7 +355,7 @@
             "demand": "未検証。総監・建設部門の投稿の反応の中央値は 0（2026-08-13）。受取は 6〜7 月に 64% が集中するので、反応ではなく販売の時期で本数を置く",
             "evidence": [
               ".claude/knowledge/reference/x-post-policy.md:281",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "サイト利用者と口頭教材の販売の時期を見る"
           },
@@ -517,7 +517,7 @@
             "demand": "未検証。総監・建設部門の投稿の反応の中央値は 0（2026-08-13）。受取は 6〜7 月に 64% が集中するので、反応ではなく販売の時期で本数を置く",
             "evidence": [
               ".claude/knowledge/reference/x-post-policy.md:281",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "サイト利用者を見て本数を見直す"
           },
@@ -570,7 +570,7 @@
             "demand": "未検証。総監・建設部門の投稿の反応の中央値は 0（2026-08-13）。受取は 6〜7 月に 64% が集中するので、反応ではなく販売の時期で本数を置く",
             "evidence": [
               ".claude/knowledge/reference/x-post-policy.md:281",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "サイト利用者を見て本数を見直す"
           },
@@ -742,7 +742,7 @@
             "demand": "未検証。総監・建設部門の投稿の反応の中央値は 0（2026-08-13）。受取は 6〜7 月に 64% が集中するので、反応ではなく販売の時期で本数を置く",
             "evidence": [
               ".claude/knowledge/reference/x-post-policy.md:281",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "反応が 0 のままなら販売の時期だけに絞る"
           },
@@ -802,7 +802,7 @@
             "demand": "未検証。総監・建設部門の投稿の反応の中央値は 0（2026-08-13）。受取は 6〜7 月に 64% が集中するので、反応ではなく販売の時期で本数を置く",
             "evidence": [
               ".claude/knowledge/reference/x-post-policy.md:281",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "反応が 0 のままなら販売の時期だけに絞る"
           },
@@ -1019,7 +1019,7 @@
             "value": "論点を無料で示し、模範論文は note で買う",
             "demand": "未検証。X の RCCM は投稿の実績が少ない",
             "evidence": [
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "本数は増やさず、販売の時期を見る"
           },
@@ -1437,7 +1437,7 @@
           ],
           "publicationFormat": "reel",
           "evidence": [
-            "docs/marketing/06_動画コンテンツ運用設計.md"
+            "docs/marketing/05_動画コンテンツ運用設計.md"
           ],
           "decision": "DN-1006"
         }
@@ -1615,7 +1615,7 @@
             "demand": "未検証。土木・技術士の受験特化は手薄に見えるが、認証壁で不在は断定できない（2026-07-04 の調査）。旧投稿は 11/1 に整理し、新しい投稿の実績は無い",
             "evidence": [
               "docs/reviews/competitors/2026-07_SNS.md:15",
-              "docs/strategy/04_収益化戦略.md:122"
+              "docs/strategy/03_収益化戦略.md:122"
             ],
             "next": "転用の手間とサイト利用者を見る"
           },
@@ -1864,9 +1864,9 @@
         "value": "口頭で聞かれる構造を無料で示し、想定問答は note で買う",
         "demand": "11〜1月は受取の谷で、口頭試験で埋められる可能性がある（仮説）。総監は手取りの累計 ¥210,208",
         "evidence": [
-          "docs/strategy/04_収益化戦略.md:124",
-          "docs/strategy/04_収益化戦略.md:125",
-          "docs/marketing/05_YouTube戦略_技術士総監.md:162"
+          "docs/strategy/03_収益化戦略.md:124",
+          "docs/strategy/03_収益化戦略.md:125",
+          "docs/marketing/04_YouTube戦略_技術士総監.md:162"
         ],
         "next": "動画ごとの平均視聴率と、口頭教材の販売の時期を見る"
       }
@@ -1909,8 +1909,8 @@
         "value": "聞かれる筋道を無料で示し、想定問答は note で買う",
         "demand": "11月の発表は建設部門の年間最大の送客窓と位置づけている（仮説）。建設部門は手取りの累計が最大",
         "evidence": [
-          "docs/marketing/08_YouTube戦略_技術士建設部門.md:75",
-          "docs/strategy/04_収益化戦略.md:124"
+          "docs/marketing/07_YouTube戦略_技術士建設部門.md:75",
+          "docs/strategy/03_収益化戦略.md:124"
         ],
         "next": "口頭教材の販売の時期と動画の公開を比べる"
       }
@@ -1951,7 +1951,7 @@
         "value": "学習順序と答案の型を無料で示し、模範解答は note で買う",
         "demand": "未検証。再挑戦を始める時期に順序を示す",
         "evidence": [
-          "docs/marketing/08_YouTube戦略_技術士建設部門.md:42"
+          "docs/marketing/07_YouTube戦略_技術士建設部門.md:42"
         ],
         "next": "書き分けの動画が検索から再生されるかを見る"
       },
@@ -2002,7 +2002,7 @@
         "value": "択一と記述の配分を無料で示し、型は note で買う",
         "demand": "落ちた原因の診断を軸にした商品は検索に見当たらない（立ち位置 cm-restart）。再生の需要は未検証",
         "evidence": [
-          "docs/marketing/05_YouTube戦略_技術士総監.md:52"
+          "docs/marketing/04_YouTube戦略_技術士総監.md:52"
         ],
         "next": "3 か月後に総監の平均視聴率を他資格と比べる"
       },
@@ -2130,7 +2130,7 @@
         "value": "白書から答案へつなぐ手順を無料で示し、模範論文は note で買う",
         "demand": "未検証。白書を題名に出す動画は検索の上位に少ない（立ち位置 cm-essay）",
         "evidence": [
-          "docs/marketing/05a_YouTube競合分析_技術士総監_2026-06.md"
+          "docs/marketing/04a_YouTube競合分析_技術士総監_2026-06.md"
         ],
         "next": "視聴維持と教材のクリックを見る"
       }
@@ -2173,8 +2173,8 @@
         "value": "設問の読み方を無料で示し、答案の型と施策集は note で買う",
         "demand": "受取の 64% が 6〜7 月に集中する。総監は note の主力の一つ",
         "evidence": [
-          "docs/strategy/04_収益化戦略.md:122",
-          "docs/strategy/04_収益化戦略.md:124"
+          "docs/strategy/03_収益化戦略.md:122",
+          "docs/strategy/03_収益化戦略.md:124"
         ],
         "next": "動画の公開後に該当商品の販売が動くかを note の販売記録で見る"
       },
@@ -2222,9 +2222,9 @@
         "value": "キーワードの一問一答を耳で反復し、問題演習は PDF で買う",
         "demand": "総監の聞き流しは競合が空白。需要の数字は土木の「一問一答」「聞き流し」の再生中央値で、総監での実績は未検証",
         "evidence": [
-          "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md:40",
-          "docs/marketing/05_YouTube戦略_技術士総監.md:102",
-          "docs/marketing/05a_YouTube競合分析_技術士総監_2026-06.md:100"
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md:40",
+          "docs/marketing/04_YouTube戦略_技術士総監.md:102",
+          "docs/marketing/04a_YouTube競合分析_技術士総監_2026-06.md:100"
         ],
         "next": "1級土木の一問一答の試作の結果を見てから本数を決める。公開後は平均視聴時間と択一 PDF の販売を見る"
       }
@@ -2264,7 +2264,7 @@
         "value": "確認の順序を無料で示し、模範論文は note で買う",
         "demand": "受取の 64% が 6〜7 月に集中する",
         "evidence": [
-          "docs/strategy/04_収益化戦略.md:122"
+          "docs/strategy/03_収益化戦略.md:122"
         ],
         "next": "直前 4 週の視聴維持と販売を見る"
       }
@@ -2314,7 +2314,7 @@
         "value": "書き分けを通して無料で示し、科目別の模範解答は note で買う",
         "demand": "ぺんたは 15〜30 分の動画が最も伸びている。書き分けを主題にした長い動画は検索の上位に少ない（立ち位置 pc-split）",
         "evidence": [
-          "docs/marketing/08a_YouTube競合分析_技術士建設部門_2026-09.md"
+          "docs/marketing/07a_YouTube競合分析_技術士建設部門_2026-09.md"
         ],
         "next": "単論点の動画と比べて、視聴維持と教材のクリックを見る"
       }
@@ -2364,7 +2364,7 @@
         "value": "通して見せ、科目別の模範解答は note で買う",
         "demand": "ぺんたは 15〜30 分の動画が最も伸びている。自社は未検証",
         "evidence": [
-          "docs/marketing/08a_YouTube競合分析_技術士建設部門_2026-09.md"
+          "docs/marketing/07a_YouTube競合分析_技術士建設部門_2026-09.md"
         ],
         "next": "単論点の動画と視聴維持と教材のクリックを比べる"
       }
@@ -2414,7 +2414,7 @@
         "value": "出題テーマの読み方を無料で示し、科目別の模範解答は note で買う",
         "demand": "動画で全科目を揃えた連載は検索に見当たらない（立ち位置 pc-subject）。note は小泉の科目別の部屋が先行する。自社の科目別マガジンも揃っている",
         "evidence": [
-          "docs/marketing/08_YouTube戦略_技術士建設部門.md:42"
+          "docs/marketing/07_YouTube戦略_技術士建設部門.md:42"
         ],
         "next": "科目ごとにマガジンの販売が動くかを note の販売記録で見る"
       },
@@ -2461,8 +2461,8 @@
         "value": "論点の地図を無料で示し、模範解答は note で買う",
         "demand": "受取の 64% が 6〜7 月に集中する。建設部門は手取りの累計が最大",
         "evidence": [
-          "docs/strategy/04_収益化戦略.md:122",
-          "docs/strategy/04_収益化戦略.md:124"
+          "docs/strategy/03_収益化戦略.md:122",
+          "docs/strategy/03_収益化戦略.md:124"
         ],
         "next": "必須マガジンの販売と動画の公開を比べる"
       },
@@ -2510,7 +2510,7 @@
         "value": "時間配分を無料で示し、模範解答は note で買う",
         "demand": "受取の 64% が 6〜7 月に集中する",
         "evidence": [
-          "docs/strategy/04_収益化戦略.md:122"
+          "docs/strategy/03_収益化戦略.md:122"
         ],
         "next": "直前 4 週の視聴維持と販売を見る"
       }
@@ -2594,7 +2594,7 @@
         "demand": "未検証。2級は検索流入が多いが、販売は少ない",
         "evidence": [
           "data/gsc/reports/2026-11-05.json",
-          "docs/strategy/04_収益化戦略.md:124"
+          "docs/strategy/03_収益化戦略.md:124"
         ],
         "next": "検索から動画へ人が来るかを見る"
       }
@@ -2634,9 +2634,9 @@
         "value": "頻出を耳で反復し、論点集と過去問は note で買う",
         "demand": "ちゃんさとの聞き流しは再生中央値 19,545、1級一次は 18,656。競合 321 本でも 30〜60 分が最高",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:75",
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:76",
-          "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md:37"
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:75",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:76",
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md:37"
         ],
         "next": "最初の 1 本で平均視聴時間を見て残りを決める"
       },
@@ -2683,8 +2683,8 @@
         "value": "全体を耳で一周し、過去問は note で買う",
         "demand": "ちゃんさとの聞き流しは再生中央値 19,545。ただし対象が2級一次だと 6,622",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:75",
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:80"
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:75",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:80"
         ],
         "next": "1級の聞き流しと平均視聴時間を比べる"
       }
@@ -2725,8 +2725,8 @@
         "value": "論点の一問一答を無料で示し、全問の演習は PDF で買う",
         "demand": "題名に「一問一答」の 10 本は再生中央値 51,500、ちゃんさとの過去問解説は 13,936",
         "evidence": [
-          "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md:40",
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:77"
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md:40",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:77"
         ],
         "next": "20 問の試作を目視してから本数を決める"
       }
@@ -2766,8 +2766,8 @@
         "value": "同じ形式の無料版を解き、有料の 3 回分へ進む",
         "demand": "ちゃんさとの模擬テストは再生中央値 12,598 で、note の模試 ¥1,980 へつないでいる",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:79",
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:11"
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:79",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:11"
         ],
         "next": "無料版の視聴維持と模試の販売を見る"
       }
@@ -2808,7 +2808,7 @@
         "value": "逆算の計画を無料で示し、二次の教材は note で買う",
         "demand": "ちゃんさとは一次の合格発表日の添削の案内が反応最大（いいね 48）",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:101"
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:101"
         ],
         "next": "合格発表の週の販売を見る"
       }
@@ -2849,8 +2849,8 @@
         "value": "答案のどこを見られるかを無料で示し、完成答案は note で買う",
         "demand": "経験記述は再生が少ない（中央値 6,850）が、売上の主力。ちゃんさとの販売は 995 件",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:81",
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:15"
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:81",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:15"
         ],
         "next": "再生ではなくココナラと note への遷移で判断する"
       },
@@ -2899,7 +2899,7 @@
         "value": "添削の過程を見せ、自分の答案はココナラで頼む",
         "demand": "ちゃんさとの販売は 995 件。自社の添削の受注は実績が少ない",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:15",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:15",
           ".claude/todo/backlog.md:110"
         ],
         "next": "購入前相談の「何で知ったか」で動画起点を数える"
@@ -2940,7 +2940,7 @@
         "value": "出題の読み方を無料で示し、対策は note で買う",
         "demand": "ちゃんさとの出題予想は再生中央値 13,300",
         "evidence": [
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md:78"
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:78"
         ],
         "next": "予想の動画の検索流入を見る"
       }
@@ -3031,7 +3031,7 @@
         "value": "型を無料で示し、模範小論文は note で買う",
         "demand": "他社の動画に小論文を題名に出すものは検索で見当たらない（立ち位置 cc-essay-video）。視聴の需要は未検証",
         "evidence": [
-          "docs/marketing/09a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md"
+          "docs/marketing/08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md"
         ],
         "next": "2026 年の 28 日の視聴維持を見る"
       },
@@ -3170,7 +3170,7 @@
         "value": "論点の地図を無料で示し、問題演習は note で買う",
         "demand": "未検証。診断士は未企画で、2027-03 頃の判断と決めている",
         "evidence": [
-          "docs/marketing/09_YouTube戦略_コンクリート技士・主任技士.md:70"
+          "docs/marketing/08_YouTube戦略_コンクリート技士・主任技士.md:70"
         ],
         "next": "企画の判断のときに続けるかを決める"
       }
@@ -3211,7 +3211,7 @@
         "value": "全体を耳で一周し、演習は PDF で買う",
         "demand": "競合の 30〜60 分は再生中央値が最も高い。技術士一次での実績は未検証",
         "evidence": [
-          "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md:37"
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md:37"
         ],
         "next": "2026 年の直前動画の結果を見て本数を決める"
       }
@@ -3374,7 +3374,7 @@
         "value": "採点する側が答案のどこで止まるかを無料で示し、完成答案は note で買う",
         "demand": "未検証。発注者の視点を題名に出す動画は競合 35 本中 1 本",
         "evidence": [
-          "docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md",
+          "docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md",
           "config/competitor-positions.json"
         ],
         "next": "既存の単論点の動画（再生中央値 4 回）と、再生・視聴維持・note への流入を 4〜8 週で比べる"
@@ -3415,8 +3415,8 @@
         "value": "16 年分の指定項目を無料で一望させ、5 管理の答案は note で買う",
         "demand": "未検証。出題予想・傾向の動画はちゃんさとで再生中央値 13,300",
         "evidence": [
-          "docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md",
-          "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md"
+          "docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md"
         ],
         "next": "既存の単論点の動画（再生中央値 4 回）と、再生・視聴維持・note への流入を 4〜8 週で比べる"
       }
@@ -3454,10 +3454,10 @@
         "reader": "一次の範囲が広く、どこから手をつけどこを捨てるか分からない",
         "harm": "A（資格の取得）。合格という目標への近道を探している",
         "value": "分野構成と得点の組み立てを無料で示し、論点ごとの頻度表は note で買う",
-        "demand": "未検証。競合の土木の動画は 30〜60 分の長尺が再生中央値 21,000（07c）",
+        "demand": "未検証。競合の土木の動画は 30〜60 分の長尺が再生中央値 21,000（06c）",
         "evidence": [
-          "docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md",
-          "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"
+          "docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md",
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"
         ],
         "next": "既存の単論点の動画（再生中央値 4 回）と、再生・視聴維持・note への流入を 4〜8 週で比べる"
       }
@@ -3497,7 +3497,7 @@
         "value": "出題履歴とサイトで公開済みの 1 問の解き方を無料で示し、残りの解説と暗記は note で買う",
         "demand": "2級の R8 二次の解答ページはサイト最多のセッション（試験直後の答え合わせの需要）",
         "evidence": [
-          "docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md",
+          "docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md",
           "content/site/civil-construction-2/guide-r08-secondary-answers/article.mdx"
         ],
         "next": "既存の単論点の動画（再生中央値 4 回）と、再生・視聴維持・note への流入を 4〜8 週で比べる"
@@ -3538,7 +3538,7 @@
         "value": "1級と技術士の記述式の違いを無料で示し、技術士の教材へつなぐ",
         "demand": "未検証。先の 4 本の結果を見てから採否を決める",
         "evidence": [
-          "docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md"
+          "docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md"
         ],
         "next": "既存の単論点の動画（再生中央値 4 回）と、再生・視聴維持・note への流入を 4〜8 週で比べる"
       }
@@ -4764,7 +4764,7 @@
       "ready": "2026-12-15",
       "target": "2026-12-22",
       "priority": "P2",
-      "note": "docs/marketing/11 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
+      "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
     {
       "id": "y27-c2-kanban-niji-1",
@@ -4777,7 +4777,7 @@
       "ready": "2026-12-21",
       "target": "2026-12-29",
       "priority": "P2",
-      "note": "docs/marketing/11 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
+      "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
     {
       "id": "y27-c1-kanban-keiken-1",
@@ -4790,7 +4790,7 @@
       "ready": "2026-12-26",
       "target": "2027-01-05",
       "priority": "P2",
-      "note": "docs/marketing/11 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
+      "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
     {
       "id": "y27-c1-kanban-ichiji-1",
@@ -4803,7 +4803,7 @@
       "ready": "2027-01-19",
       "target": "2027-01-26",
       "priority": "P2",
-      "note": "docs/marketing/11 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
+      "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
     {
       "id": "y27-c1-mindset-next-pe-1",

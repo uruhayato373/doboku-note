@@ -10,7 +10,7 @@ import { ENTRY_KIND_LABELS } from '@/lib/doc-kind';
 export type TopicArea = 'exam' | 'practice' | 'standards' | 'laws';
 export type TopicArticle = { href: string; title: string; description: string; category: string; categoryLabel: string; categoryOrder: number; area: TopicArea; kind: string; image: CardImage; subgroup?: string | undefined };
 
-// 一覧は 領域（資格試験／施工実務／公的基準）→ 資格・カテゴリ の順に区切る（05_情報アーキテクチャ.md の三方向）
+// 一覧は 領域（資格試験／施工実務／公的基準）→ 資格・カテゴリ の順に区切る（04_情報アーキテクチャ.md の三方向）
 const AREAS: TopicArea[] = ['laws', 'exam', 'practice', 'standards'];
 
 // 資格の中の小分け（総監のキーワード集の節など）。小分けの無い記事は最後にまとめる

@@ -507,7 +507,7 @@ export function chapterPacket(basis, config, ctx, vaultRoot, seriesId, itemId, a
 
 // ---- 章の骨子（content/sources/series/<シリーズ id>/<項目 id>.md） ------------------------------------------
 //
-// 章（仕事の場面）から出発するシリーズは、章 → 論点 → 根拠 の向きでつなぐ（docs/strategy/18「章の骨子と根拠の配線」）。
+// 章（仕事の場面）から出発するシリーズは、章 → 論点 → 根拠 の向きでつなぐ（docs/strategy/12「章の骨子と根拠の配線」）。
 // 骨子は自分の言葉の論点だけを持ち、市販書籍の見出し・文は入れない（本の項目は id だけで指す）。
 // 形（book-coverage-expansion.md §4）:
 //   ---

@@ -7,7 +7,7 @@ import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 import { findRepoRoot } from './repo-root';
 
 /**
- * kpi-tree.ts — トップ（KPI）の表示モデル。docs/strategy/15_KPIツリー.md のツリーを、
+ * kpi-tree.ts — トップ（KPI）の表示モデル。docs/strategy/10_KPIツリー.md のツリーを、
  * 事業レポート（scripts/lib/business-direction.mjs の buildReport）の資格別セルから組み立てる。
  * 値は足さない・推計しない。未計測は null のまま渡す。
  */
@@ -39,7 +39,7 @@ export type KpiView = {
   search: { period: string | null; topLabel: string | null; clusters: { label: string; top10: number; prevTop10: number | null; impressions: number }[] };
 };
 
-/** ツリーの並び（15_KPIツリー.md）。depth 0 は頂点、1 はチャネルの金額、2 はその入口。 */
+/** ツリーの並び（10_KPIツリー.md）。depth 0 は頂点、1 はチャネルの金額、2 はその入口。 */
 const TREE: { label: string; rows: { id: string; depth: 0 | 1 | 2 }[] }[] = [
   { label: '受取', rows: [{ id: 'netReceipts', depth: 0 }] },
   { label: 'note', rows: [{ id: 'noteRevenue', depth: 1 }, { id: 'noteSales', depth: 2 }, { id: 'notePv', depth: 2 }, { id: 'noteImpressions', depth: 2 }] },

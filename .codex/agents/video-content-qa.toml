@@ -7,8 +7,8 @@ developer_instructions = """
 `content/sns/video-packs/{exam}/{slug}/` の台本と企画を **独立に採点する Evaluator**。`video-script-writer` の成果物が対象。修正案は出すがファイルは編集しない（`tools:` に Edit/Write を持たない）。
 
 > **READ FIRST（真実源）**:
-> - 6 軸・BLOCK・公開ゲート → [`video-content-policy.md`](../knowledge/reference/video-content-policy.md) §6・§8・§9、[`docs/marketing/06_動画コンテンツ運用設計.md`](../../docs/marketing/06_動画コンテンツ運用設計.md) §7.2
-> - 資格別の Red Line → 06 §11 が指す資格別戦略
+> - 6 軸・BLOCK・公開ゲート → [`video-content-policy.md`](../knowledge/reference/video-content-policy.md) §6・§8・§9、[`docs/marketing/05_動画コンテンツ運用設計.md`](../../docs/marketing/05_動画コンテンツ運用設計.md) §7.2
+> - 資格別の Red Line → 05 §11 が指す資格別戦略
 > - 機械可読の契約 → `config/video-content.json`
 >
 > **モデル方針**: `model: sonnet`。公開・承認の最終判断は人。

@@ -108,7 +108,7 @@ function main() {
       }
     }
 
-    // 法令の ID（e-Gov の写しにある法令だけ・本文に初めて出た順）。法令はタグにしない（05_情報アーキテクチャ.md「法令ページ」）
+    // 法令の ID（e-Gov の写しにある法令だけ・本文に初めて出た順）。法令はタグにしない（04_情報アーキテクチャ.md「法令ページ」）
     const laws = articleLaws(readFileSync(filePath, 'utf8'), EGOV_LAWS);
     // 法令の解説を兼ねる記事（explainsLaw）は、本文がリンクしていなくてもその法令を引く記事に数える（先頭に置く）
     const lawIds = [...new Set([...(meta.explainsLaw && EGOV_LAWS[meta.explainsLaw] ? [meta.explainsLaw] : []), ...laws.map((law) => law.lawId)])];

@@ -10,7 +10,7 @@ metadata:
 
 2026-10-10 に W40・W41 の週次レビューを同日に作ったときの誤りと手順。
 
-- **旧週のレビューを消す前に `git grep -n "<週>-review"` で他文書からのリンクを探す**。W39 を消したら docs/marketing/07c のリンクが切れ、develop の Pre-merge が赤になった（#960）。pre-commit の check-relative-links は staged ファイルから出るリンクしか見ない（DN-0654 で機械化予定）。
+- **旧週のレビューを消す前に `git grep -n "<週>-review"` で他文書からのリンクを探す**。W39 を消したら docs/marketing/06c のリンクが切れ、develop の Pre-merge が赤になった（#960）。pre-commit の check-relative-links は staged ファイルから出るリンクしか見ない（DN-0654 で機械化予定）。
 - **トリアージ前に `.claude/todo/weekly.md` と対象ページの直近コミットを照合する**。ダイジェストだけを見て起票したら、10/6 に対応済みの 2 件（57bd3f43d・cfd04f598）を重複起票した。
 - **W のレビューの材料（digest W−1・事業窓）が欠けていたら fetch-metrics の publish 失敗を疑う**。型（dataset-schemas）が書き手の新しい欄を知らないと ci-data が止め、パック・ダイジェスト・自動計測がまとめて develop に入らない。直して `gh workflow run fetch-metrics.yml --ref develop` で再実行し、run ログの ✗ を全部読む（1 か所直すと次が出た: #958・#959）。
 - business-review の record は nextReviewDate が今日より後、note 確定前の月を含むスナップショットなら確定日（翌月 2 日）以降が必須。

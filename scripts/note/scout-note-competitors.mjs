@@ -14,7 +14,7 @@
  *   - data/note/competitors/YYYY-MM-DD.json … 日付つき時系列（台帳 note.competitors・コミット）。最新は時系列の最新を読む
  *   - 部分実行（--handle・--exam）は時系列に書かず .tmp/note.competitors-partial.json に置く
  * 対象ハンドルは config/competitors.json の note（--handle で ad-hoc 上書き）。
- * 分析記録の真実源は docs/strategy/09_販売チャネル競合分析.md。
+ * 分析記録の真実源は docs/strategy/06_販売チャネル競合分析.md。
  *
  * 取得経路（会社 PC プロキシ対策・verify-note-magazines.mjs と同方式）:
  *   - HTTP(S)_PROXY を curl が自動利用 ／ curl に --ssl-no-revoke（失効確認回避が必須）

@@ -60,7 +60,7 @@ metadata:
 - 建設部門: BK-I ¥2,480 / 科目パック ¥4,980 / BK-01 道路 ¥3,980
 
 ## 統合: 競合分析（旧 note_competitive_analysis_2026 / note_competitor_intel_pipeline）
-- 最大競合は sosou_nino（総監メンバーシップ¥9,900/月・約63マガジン・フォロワー約3,740）。価格は現行維持（安売り競争に入らない）。差別化は「発注者視点＋合格体験＋迷わせない導線」（3分で1冊が決まる診断ハブ＝17ペルソナ診断ハブ）。真実源 `docs/strategy/09_販売チャネル競合分析.md`（実価格の真実源は note-magazines.ts）。
+- 最大競合は sosou_nino（総監メンバーシップ¥9,900/月・約63マガジン・フォロワー約3,740）。価格は現行維持（安売り競争に入らない）。差別化は「発注者視点＋合格体験＋迷わせない導線」（3分で1冊が決まる診断ハブ＝17ペルソナ診断ハブ）。真実源 `docs/strategy/06_販売チャネル競合分析.md`（実価格の真実源は note-magazines.ts）。
 - 競合機械調査パイプライン（2026-07-20）: `npm run scout-note-competitors`（公開API・時系列 `data/note/history/competitors-YYYY-MM-DD.json`・drift 検出）→`sales-competitor-analyst`（audit-only・competitor-positions の差分案を出すだけで09は直接書かない）→`/competitor-review --platform`（親が承認後 Edit）。ハンドル SSOT `config/note-competitors.json`、他チャネル `.claude/config/{ch}-competitors.json`。稼働は note と coconala（`scout-coconala-competitors.mjs`）。X（凍結リスクで監督必須）・IG は未実装。Brain は 2026-09-26 撤退。四半期90日の期限 surfacer `check-competitor-scan-due`（weekly-review が surface）。有料本文は paywall で取得不可＝タイトル/価格/スキ数/投稿日まで。coconala 知見: profile の出品カードは推薦カルーセルと同一 DOM（他社混入）→販売実績のみ clean、価格は market-research.json 由来。ちゃんさと技師＝note 低価格入口/coconala 高単価本体の2ch階段。白地=学科記述/模試/年度別/2級専業。
 
 ## 統合: 精読ガイドのスコープと価格表記（旧 paid_note_scope / paid_note_pricing）
@@ -71,4 +71,4 @@ metadata:
 → [[project_pack_lineup_2026_09]] を参照。
 
 ## 2026-11-30 の価格の段（2026-12-01 追記）
-技術士（建設部門・上下水道・総監）は 単品 ¥1,480 → 年度のセット ¥2,480 → 全年度のマガジン → パック の 4 段に作り直し、マガジン・パック 51 本も値上げした（EXP-069・判定は 2027-05〜07 の筆記期を前年同期と比べる）。「パック 1 本で先に試す」案（DN-0945）は取りやめ。判断の正本は `docs/strategy/04_収益化戦略.md`「note の価格の段」、価格は `config/products.json`。両 noteコンテンツ計画.md の本文の価格は改定前の記録（冒頭に注記）。技術士 R9 の年度更新の順番は両計画の「台帳から移した企画」へ移した（旧 docs/strategy/23 は削除）。
+技術士（建設部門・上下水道・総監）は 単品 ¥1,480 → 年度のセット ¥2,480 → 全年度のマガジン → パック の 4 段に作り直し、マガジン・パック 51 本も値上げした（EXP-069・判定は 2027-05〜07 の筆記期を前年同期と比べる）。「パック 1 本で先に試す」案（DN-0945）は取りやめ。判断の正本は `docs/strategy/03_収益化戦略.md`「note の価格の段」、価格は `config/products.json`。両 noteコンテンツ計画.md の本文の価格は改定前の記録（冒頭に注記）。技術士 R9 の年度更新の順番は両計画の「台帳から移した企画」へ移した（旧 docs/strategy/23 は削除）。

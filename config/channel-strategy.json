@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_doc": "販売チャネル（note・KDP・ココナラ）ごとの役割・売る商品・手数料・SWOT・4P（売る側）と 4C（買う側）・KGI/KPI の正本（2026-11-02・判断の文章は docs/strategy/04_収益化戦略.md。価格と状態の正本は config/products.json で、ここの価格の帯は写し）。管理画面 戦略＞資格と市場＞チャネル設計 と npm run channel-economics がここと売上の台帳（note.sales・kdp.royalties・coconala.revenue・coconala.analytics）を読む。手数料は公表料率（checkedAt に確かめた日）。月の受取は net-receipts.mjs（確定月の実績）を使い、note の 1 件あたりの手取りは確定月の実績の控除後の割合（2026-05〜09 は 83.9%）で出す。公表料率は KDP の推計と参照用。KPI の目標は 2026-11-02 に運営者が承認した（status: approved）。",
+  "_doc": "販売チャネル（note・KDP・ココナラ）ごとの役割・売る商品・手数料・SWOT・4P（売る側）と 4C（買う側）・KGI/KPI の正本（2026-11-02・判断の文章は docs/strategy/03_収益化戦略.md。価格と状態の正本は config/products.json で、ここの価格の帯は写し）。管理画面 戦略＞資格と市場＞チャネル設計 と npm run channel-economics がここと売上の台帳（note.sales・kdp.royalties・coconala.revenue・coconala.analytics）を読む。手数料は公表料率（checkedAt に確かめた日）。月の受取は net-receipts.mjs（確定月の実績）を使い、note の 1 件あたりの手取りは確定月の実績の控除後の割合（2026-05〜09 は 83.9%）で出す。公表料率は KDP の推計と参照用。KPI の目標は 2026-11-02 に運営者が承認した（status: approved）。",
   "fees": {
     "note": {
       "label": "note",

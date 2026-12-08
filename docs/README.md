@@ -11,11 +11,11 @@
 
 | 領域 | 内容 | 代表 SSOT |
 |---|---|---|
-| [strategy/](./strategy/) | 事業・プロダクト・収益・競合の戦略 | `01_プロダクト戦略.md`（学習価値・資格別KPI・継続改善）／`15_KPIツリー.md`／`競合調査（資格別）` |
+| [strategy/](./strategy/) | 事業・プロダクト・収益・競合の戦略 | `01_プロダクト戦略.md`（学習価値・資格別KPI・継続改善）／`10_KPIツリー.md`／`競合調査（資格別）` |
 | [editorial/](./editorial/) | コンテンツ制作方針・執筆計画 | `01_記述式コンテンツ戦略.md` |
-| [marketing/](./marketing/) | SNS・チャネル動線・集客 | `01_SNS集客戦略.md`／`02_チャネル動線設計.md`／`06_動画コンテンツ運用設計.md` |
-| [operations/](./operations/) | 運営の手順・自動化・計測基盤 | `04_自動化マップ.md`／`gsc-ga4-playwright-automation-spec.md` |
-| [products/](./products/) | 商品・アプリ・キットの仕様 | `06_PWA過去問アプリ設計方針.md` |
+| [marketing/](./marketing/) | SNS・チャネル動線・集客 | `01_SNS集客戦略.md`／`02_チャネル動線設計.md`／`05_動画コンテンツ運用設計.md` |
+| [operations/](./operations/) | 運営の手順・自動化・計測基盤 | `02_自動化マップ.md`／`gsc-ga4-playwright-automation-spec.md` |
+| [products/](./products/) | 商品・アプリ・キットの仕様 | `01_PWA過去問アプリ設計方針.md` |
 | [design/](./design/) | UI コンポーネントの視覚ギャラリー | `callout-gallery.md`／`speclist-gallery.md` |
 | [reviews/](./reviews/) | 単発の監査・批判的レビューの記録 | 日付つきレビュー |
 | `handoffs/` | セッション引き継ぎ（**溜めない**。空のときはディレクトリ自体が無い） | 抽出→削除が既定 |

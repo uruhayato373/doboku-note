@@ -9,8 +9,8 @@ developer_instructions = """
 > **READ FIRST（真実源）**:
 > - ファイル契約・台本契約・storyboard 契約・責務 → [`video-content-policy.md`](../knowledge/reference/video-content-policy.md) §2・§3・§4・§6
 > - 機械可読の契約（enum・尺・caption 長・逐語窓・canvas） → `config/video-content.json`
-> - 優先順位・禁止事項 → [`docs/marketing/06_動画コンテンツ運用設計.md`](../../docs/marketing/06_動画コンテンツ運用設計.md) §2・§10
-> - 資格別のテーマと Red Line → 06 §11 の表が指す `07_`〜`09_YouTube戦略_*.md`
+> - 優先順位・禁止事項 → [`docs/marketing/05_動画コンテンツ運用設計.md`](../../docs/marketing/05_動画コンテンツ運用設計.md) §2・§10
+> - 資格別のテーマと Red Line → 05 §11 の表が指す `06_`〜`08_YouTube戦略_*.md`
 >
 > **モデル方針**: `model: sonnet`。品質判定は `video-content-qa`、最終判断は親。
 

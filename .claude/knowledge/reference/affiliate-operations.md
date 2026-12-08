@@ -17,7 +17,7 @@ A8 / もしも / afb の 3 ASP を横断する。
 2026-06-25 改定。**講座/教材/添削（SAT・独学サポート）と書籍（BookCard）アフィリエイトを完全廃止**した。
 
 > [!important] 2026-11-03 運営者指示: 転職アフィリは「維持」から「育てる」へ
-> 収益化戦略（docs/strategy/04_収益化戦略.md 現在の方針 4）を変えた。軸は「まず市場価値を確かめる」ための 2〜3 社への登録の説明と導線（EXP-054）、技術士（建設部門）のハイクラスの比較（EXP-055）。設計は docs/marketing/転職アフィリエイト訴求設計.md §13。この文書の重なり・古い記述の整理は DN-0950。
+> 収益化戦略（docs/strategy/03_収益化戦略.md 現在の方針 4）を変えた。軸は「まず市場価値を確かめる」ための 2〜3 社への登録の説明と導線（EXP-054）、技術士（建設部門）のハイクラスの比較（EXP-055）。設計は docs/marketing/転職アフィリエイト訴求設計.md §13。この文書の重なり・古い記述の整理は DN-0950。
 
 理由＝これらは「学習にお金を払う財布」を取りに行くが、その財布は doboku-note の **note 有料商品と同一**で、外部講座へ送客すると自社の高粗利商品をカニバる。note 有料は月 ¥114k の実証済みエンジン、一方で講座/書籍アフィリはクリックほぼゼロだった。
 
@@ -661,9 +661,9 @@ A8 側の `clicks` は参考値）。A8 から取るのは**成果（発生件�
 
 - [a8-affiliate-pipeline.md](a8-affiliate-pipeline.md) — A8 固有（案件開拓 scout ＋ 成果 CSV 取込）
 - [measurement-incidents.md](measurement-incidents.md) — 計測データの罠
-- `docs/strategy/04_収益化戦略.md` — 収益化戦略
+- `docs/strategy/03_収益化戦略.md` — 収益化戦略
 - 記事側の設計（サイト S1〜S27・note N1〜N12）は完了し、計画書は 2026-09-27 に削除（原文 commit 747fab5d9 の「08_転職アフィリ記事ビルド計画」）。引用する事実の年次照合は backlog DN-0401
-- `docs/operations/09_BuildJob収益最大化スプリント.md` — 公式数値の扱いと禁止表現（高意図 slug の本体は `src/config/affiliate-creatives.ts`）
+- `docs/operations/04_BuildJob収益最大化スプリント.md` — 公式数値の扱いと禁止表現（高意図 slug の本体は `src/config/affiliate-creatives.ts`）
 
 ### 2026-09-08（対象条件の照合と相談準備）
 

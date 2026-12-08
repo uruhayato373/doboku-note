@@ -360,7 +360,7 @@
       "platform": "iOS",
       "status": "draft",
       "price": "無料DL＋全年度 ¥1,480（試験ごとの買い切り）",
-      "note": "DN-0453。第一次試験だけで先に出す（審査提出の期限 2026-11-08）。総監はアップデートで足す（DN-0627）。2026-10-10 時点で画面・問題表示・買い切りのコードまで（手元の ~/doboku-quiz-ios）、Xcode プロジェクトは未作成。提出には macOS 15.6 以降と Xcode 26 が要る。方針は docs/products/07_iOS択一アプリ試作方針.md。",
+      "note": "DN-0453。第一次試験だけで先に出す（審査提出の期限 2026-11-08）。総監はアップデートで足す（DN-0627）。2026-10-10 時点で画面・問題表示・買い切りのコードまで（手元の ~/doboku-quiz-ios）、Xcode プロジェクトは未作成。提出には macOS 15.6 以降と Xcode 26 が要る。方針は docs/products/02_iOS択一アプリ試作方針.md。",
       "cells": [
         "pe-first-stage:first",
         "pe-comprehensive-management:written"

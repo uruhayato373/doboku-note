@@ -89,7 +89,7 @@ if (args.check) {
   }
   L.push('', '## 四半期の外の調査', '');
   L.push(research.last ? `- 前回: ${research.last.date} ${research.last.qualification}（${research.last.scope}）` : '- 前回: なし');
-  L.push(`- 次: ${research.next}・期限 ${research.dueDate}${research.due ? '（DUE）' : ''}。手順は docs/strategy/21「悩みの軸」の運用`);
+  L.push(`- 次: ${research.next}・期限 ${research.dueDate}${research.due ? '（DUE）' : ''}。手順は docs/strategy/13「悩みの軸」の運用`);
   if (view.errors.length) L.push('', '## 正本の不整合', '', ...view.errors.map((e) => `- ${e}`));
   console.log(L.join('\n'));
 }

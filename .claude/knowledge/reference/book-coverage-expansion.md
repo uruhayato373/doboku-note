@@ -135,7 +135,7 @@ Writer は写真を作らない。返答に「写真を入れたい位置（直�
 
 ### 章の骨子（台帳で管理する brief）
 
-章（仕事の場面）から出発するシリーズ（自治体の土木担当など）は、brief を `.tmp` に捨てず、章の骨子として `content/sources/series/<シリーズ id>/<項目 id>.md` に残す（docs/strategy/18「章の骨子と根拠の配線」）。論点ごとに根拠をぶら下げ、`check-content-series` が検査する。
+章（仕事の場面）から出発するシリーズ（自治体の土木担当など）は、brief を `.tmp` に捨てず、章の骨子として `content/sources/series/<シリーズ id>/<項目 id>.md` に残す（docs/strategy/12「章の骨子と根拠の配線」）。論点ごとに根拠をぶら下げ、`check-content-series` が検査する。
 
 ```markdown
 ---

@@ -2,7 +2,7 @@
  * youtube-listing.mjs — YouTube のチャンネル一覧（/videos・/shorts）を yt-dlp で読み、動画ごとの再生数・尺を返す。
  *
  * 一覧（browse）だけを使い、動画の再生用 API（player）は呼ばない。player はクラウドの IP でロボット確認に止まりやすく、
- * 映像本体は 403 になる（docs/marketing/07c §3）。一覧は止まりにくい。
+ * 映像本体は 403 になる（docs/marketing/06c §3）。一覧は止まりにくい。
  * 日本語表示の一覧は「1.2万回」を数値にできない（yt-dlp が null を返す）ので、題名は日本語表示、再生数は英語表示の
  * 一覧から取り、動画 ID で結合する。投稿日は一覧に無い。
  *
@@ -20,7 +20,7 @@ export function median(values) {
   return xs.length % 2 ? xs[mid] : Math.round((xs[mid - 1] + xs[mid]) / 2);
 }
 
-/** 尺の区分（分）。07c の集計と同じ区切り */
+/** 尺の区分（分）。06c の集計と同じ区切り */
 export const LENGTH_BUCKETS = [
   { key: 'under5', label: '5分未満', min: 0, max: 300 },
   { key: '5to15', label: '5〜15分', min: 300, max: 900 },
