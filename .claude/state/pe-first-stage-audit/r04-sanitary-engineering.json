@@ -1,0 +1,30 @@
+{
+  "slug": "pe-first-stage-r04-sanitary-engineering",
+  "year": "R04",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 16,
+    "issues": [
+      "Ⅲ-23: 問題文の句読点「，」→原典「、」（本文の読点）",
+      "Ⅲ-24: 肢5「フェノール類含有量」→原典「フエノール類含有量」（解説の同語も合わせた）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典16ページを1問ずつ照合し、35問・175肢の問題文と選択肢を突き合わせて上記2か所を直した。Ⅲ-4・18・19・22・23・32・35の解説は、告示1292号全文・JIS K 0094・省令・環境省の合同発表等で根拠を確かめて書き直した（Ⅲ-29は通達の式 I=I′(100−A)/100 と一致を確認）。図（Ⅲ-11・15）は原典と合い、答えの写り込みはない。"
+  }
+}

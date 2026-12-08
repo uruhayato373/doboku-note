@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r03-sanitary-engineering",
+  "year": "R03",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 14,
+    "issues": [
+      "Ⅲ-16: 選択肢5つを1行にまとめていた→1肢ずつ空行で区切った形に直した（原典は1行表記）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典14ページを1問ずつ照合し、35問・175肢の問題文・選択肢・Ⅲ-20の図・Ⅲ-21の表の値に不一致がないことを確認した。Ⅲ-5は熱伝導率の数値、Ⅲ-10は底部・上部の保守点検空間の数値、Ⅲ-7肢3は分岐位置の理由づけを一次情報で確かめられず外して設問と選択肢から言える範囲に弱め、Ⅲ-17肢1の解説の注記を直した。Ⅲ-25の2000年度比77％減は環境白書の記述で確認した。"
+  }
+}

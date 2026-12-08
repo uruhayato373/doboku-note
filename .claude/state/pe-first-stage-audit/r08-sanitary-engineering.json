@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r08-sanitary-engineering",
+  "year": "R08",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 14,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典14ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図に不一致がないことを確認した。Ⅲ-3・12・16・25・26・28・29・30・34・35の解説を、環境省の資料や都県の要領で確かめられた範囲に絞り、根拠のない理由づけと推測の誤答理由を外した（Ⅲ-16は貯湯槽60℃以上、Ⅲ-25は第7条検査の6項目と第11条検査の5項目、Ⅲ-34は令和6年度の施設数1,550に合わせた）。"
+  }
+}

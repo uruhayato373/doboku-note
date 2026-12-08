@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h25-sanitary-engineering",
+  "year": "H25",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 16,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典16ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図に不一致がないことを確認した（問題文の修正なし）。Ⅲ-10・11・31の解説から根拠のない理由づけを外し、Ⅲ-32は環境監視施設が管理施設に区分されることを環境省の指針の記載で確かめて直した。"
+  }
+}

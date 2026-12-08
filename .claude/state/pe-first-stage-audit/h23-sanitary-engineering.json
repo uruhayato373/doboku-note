@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h23-sanitary-engineering",
+  "year": "H23",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問・175肢の問題文・選択肢・図（Ⅳ-1、Ⅳ-8の比エンタルピーR=50・S=41を含む）に不一致がないことを確認した。Ⅳ-26の正答が1になっていたのを公式の5（環境監視施設は管理施設）へ直し、Ⅳ-1・11・16・25・26・28・31の解説を、一次情報で確かめられた範囲（環境省のごみ総排出量4,625万トン・994 g/人日）の言い切りと、設問の語に限った記述に改めた。✅/❌をⅣ-20・23・26で規則に合わせた。"
+  }
+}

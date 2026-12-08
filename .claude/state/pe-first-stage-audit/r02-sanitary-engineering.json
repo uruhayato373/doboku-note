@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r02-sanitary-engineering",
+  "year": "R02",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 14,
+    "issues": [
+      "Ⅲ-28: 選択肢が1行に並置→原典どおり1肢ずつ空行で区切った形に変更（文言の食い違いはなし）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典14ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないこと（Ⅲ-8・20・25・33の表とA/B欄の並びと内容を含む）を確認した。Ⅲ-9・12・16・22・25・30・32・35の解説から根拠のない言い回しを外し、環境省の平成30年度公共用水域水質測定結果・平成29年度産業廃棄物排出量調査、生活環境影響調査指針の留意事項、災害廃棄物対策行動指針、厚生労働省の建築物環境衛生管理基準の説明で裏取りして書き直した。Ⅲ-9・12は一次情報で確かめられず、設問と選択肢から言える範囲にとどめた。"
+  }
+}
