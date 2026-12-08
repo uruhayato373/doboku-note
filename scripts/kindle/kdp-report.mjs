@@ -227,7 +227,15 @@ try {
     if (DUMP) writeFileSync(join(TMP, `kdp-pmr-${MONTH}.txt`), ptxt);
     const { scanned, rows } = parseKdpMarketplaces(ptxt);
     // 「1 行も読めなかった（故障）」と「読めたが実績ゼロ」を区別する
-    if (!scanned) { pmrMonthOk = false; console.log('[3] WARN: 通貨行を 1 行も読めず（UI 変更の可能性）→ marketplaces は null 記録'); }
+    if (!scanned) {
+      pmrMonthOk = false;
+      console.log('[3] WARN: 通貨行を 1 行も読めず（UI 変更の可能性）→ marketplaces は null 記録');
+      // 較正の手がかり（DN-1391）: 通貨コードを含む行を、タブも見える形でログに残す。--dump でなくても CI のログから読める
+      const hints = ptxt.split('\n').filter((l) => /JPY|USD|円|¥/.test(l)).slice(0, 8);
+      writeFileSync(join(TMP, `kdp-pmr-${MONTH}.txt`), ptxt);
+      console.log(`[3] 通貨・金額を含む行 ${hints.length} 件（先頭 8 件）:`);
+      for (const l of hints) console.log(`    ${JSON.stringify(l.slice(0, 200))}`);
+    }
     else { marketplaces = rows; console.log(`[3] マーケットプレイス ${scanned} 行を検査 / 実績あり ${rows.length} 件`); }
   }
 

@@ -3,7 +3,7 @@ import test from 'node:test';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { egovLinksOf, linkIssues, registryIssues, amendedSince, isLawSource, referencedLawIds, plainLawTitle } from '../scripts/lib/egov-laws.mjs';
+import { classifyEgovResponse, egovLinksOf, linkIssues, registryIssues, amendedSince, isLawSource, referencedLawIds, plainLawTitle } from '../scripts/lib/egov-laws.mjs';
 import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
@@ -87,4 +87,16 @@ test('法令名のルビのタグを外して親文字だけを残す（写し�
   assert.equal(plainLawTitle('激<Ruby>甚<Rt>じん</Rt></Ruby>災害に対処するための特別の財政援助等に関する法律'), '激甚災害に対処するための特別の財政援助等に関する法律');
   const laws = readDataset(REPO_ROOT, 'config.egov-laws').laws;
   assert.deepEqual(Object.values(laws).filter((l) => /</.test(l.title)).map((l) => l.title), []);
+});
+
+test('classifyEgovResponse: 無い ID は 404/400 だけ。レート制限・5xx・本文なしの 200 は取得失敗で missing にしない（DN-1299）', () => {
+  const ok = JSON.stringify({ law_full_text: { tag: 'Law' }, law_info: {} });
+  assert.ok(classifyEgovResponse(200, ok).law);
+  assert.deepEqual(classifyEgovResponse(404, JSON.stringify({ message: 'not found' })), { error: 'not found', missing: true });
+  assert.equal(classifyEgovResponse(400, JSON.stringify({ message: 'bad id' })).missing, true);
+  for (const [status, body] of [[429, JSON.stringify({ message: 'Too Many Requests' })], [503, '<html>maintenance</html>'], [500, JSON.stringify({ message: 'x' })], [200, JSON.stringify({ message: 'busy' })], [0, '']]) {
+    const r = classifyEgovResponse(status, body);
+    assert.ok(r.error, `${status} は取得失敗`);
+    assert.notEqual(r.missing, true, `${status} を missing にしない`);
+  }
 });
