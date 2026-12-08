@@ -7,6 +7,7 @@
  *   npm run youtube-daily -- queue          # 今日の作業の一覧（書かない）
  *   npm run youtube-daily -- run            # 関連動画の済んだショートの予約 → 通常動画 → ショートの投稿（非公開）
  *
+ * run は先に、公開日時を過ぎた投稿済みのショート（queue の expired）へ空き枠を付け直す（registry retime-short・DN-1354）。
  * Studio の関連動画は API で設定できないので、queue の needRelated をブラウザで設定し、
  * `npm run registry -- record-related` で記録してから run を流す（毎晩、親の 20:30 の公開の後）。
  * run は他のセッションと作業ツリーを共有しない専用の worktree で回す（develop へ commit・push する）。
@@ -19,7 +20,8 @@ import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { shortsStatus } from '../lib/shorts-factory.mjs';
 import { dispatchAndWatch } from '../lib/publish-sync.mjs';
-import { nextSlot, readPolicy, uploadsLeft } from '../lib/video-publish-gate.mjs';
+import { readPolicy, uploadsLeft } from '../lib/video-publish-gate.mjs';
+import { nextShortPublishAt } from '../lib/shorts-release.mjs';
 import { releaseQueue, shortRestoreArgs } from '../lib/youtube-daily-release.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
@@ -91,10 +93,7 @@ function releaseShort(item, policy) {
     if (!row) throw new Error(`${item.pub}: 公開行を作れなかった`);
   }
   if (row.status === 'draft' || (row.status === 'qa_passed' && !row.publishAt)) {
-    const future = reg.publications.filter((p) => p.channel === 'youtube' && p.publishAt && p.status !== 'stopped' && p.id !== row.id && Date.parse(p.publishAt) > Date.now());
-    const publishAt = nextSlot(future.filter((p) => p.format === 'short').map((p) => p.publishAt), policy.shorts, Date.now(), {
-      notBefore: item.notBefore, leadHours: policy.minLeadHours, allTaken: future.map((p) => p.publishAt), dayTotal: policy.maxPublishPerDay,
-    });
+    const publishAt = nextShortPublishAt(reg.publications, row, policy, { notBefore: item.notBefore });
     node('scripts/ops/registry.mjs', 'prepare-short', '--pub', row.id, '--publish-at', publishAt, '--commit');
   }
   row = loadRegistry(ROOT).publications.find((p) => p.id === item.pub);
@@ -131,9 +130,13 @@ function run() {
     for (const pack of replaced) node('scripts/youtube/video-factory.mjs', 'unapprove', '--pack', pack);
     pushRegistry(`content(video): 前倒しの前に承認した通常動画 ${replaced.length} 本の承認を外し、空き枠から日時を付け直す`);
   }
-  const q = queue();
+  let q = queue();
   const done = [], failed = [];
   const attempt = (kind, id, fn) => { try { fn(); done.push(`${kind} ${id}`); } catch (e) { failed.push({ kind, id, error: e.message.slice(0, 800) }); } };
+  // 関連動画を設定できないまま公開日時を過ぎた投稿済みのショートは、空き枠へ日時を付け直す（関連動画が未記録なら Studio で設定してから次の実行で予約・DN-1354）
+  for (const pub of q.expired) attempt('retime-short', pub, () => { node('scripts/ops/registry.mjs', 'retime-short', '--pub', pub, '--commit'); pushRegistry(`content(video): ショート ${pub} の公開日時を付け直す`); });
+  // 関連動画を記録済みの行は、付け直した日時で同じ実行の予約に進む
+  if (q.expired.length) q = queue();
   for (const pub of q.toSchedule) attempt('schedule-short', pub, () => scheduleShort(pub));
   if (q.longforms.length) {
     const packs = q.longforms.map((l) => l.pack).join(',');

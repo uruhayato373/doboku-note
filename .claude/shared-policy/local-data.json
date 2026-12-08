@@ -11,17 +11,27 @@
     "public/pagefind/",
     "public/standards-data/",
     "src/config/doc-meta-index.json",
-    ".local/resource-audit/"
+    ".local/resource-audit/",
+    ".lighthouseci/",
+    ".local/cache/",
+    "public/data/",
+    "public/llms.txt",
+    "public/llms-full.txt",
+    "public/quiz/",
+    "src/config/pillar-exam-questions.json",
+    "src/config/tag-dictionary.json"
   ],
   "offloaded": [
-    { "path": "content/**", "ledger": "npm run check-asset-storage（R2）・npm run check-drive-vault（Google Drive）" }
+    { "path": "content/**", "ledger": "npm run check-asset-storage（R2）・npm run check-drive-vault（Google Drive）" },
+    { "path": "scripts/kindle-dist/", "ledger": "npm run sync-kindle-dist で再生成・公開済みの版の正本は private R2（npm run check-asset-storage）" }
   ],
   "device": [
     ".claude/settings.local.json",
     ".local/playwright-*/",
     ".obsidian/",
     "docs/.obsidian/",
-    ".claude/worktrees/"
+    ".claude/worktrees/",
+    ".local/affiliate-status/"
   ],
   "secret": [
     "credentials/",

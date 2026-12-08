@@ -27,6 +27,7 @@
  *   npm run registry -- unschedule --pub <公開 ID> --reason <理由>   # 予約を外す（scheduled → uploaded_private・後で予約し直せる）
  *   npm run registry -- reschedule --pub <公開 ID>   # 外した予約の公開日時を戻す（承認した文面の publishAt だけ。YouTube への予約は youtube-single-publish の publish）
  *   npm run registry -- prepare-short --pub <ショートの公開 ID> --publish-at <日時> [--commit]  # 在庫のショートの素材・関連動画・公開日時を台帳に入れる（承認の前）
+ *   npm run registry -- retime-short --pub <ショートの公開 ID> [--publish-at <日時>] [--commit]  # 公開日時を過ぎた投稿済みのショートに空き枠の日時を付け直し、方針の承認を書き直す（DN-1354）
  *   npm run registry -- stage-youtube --pub <公開 ID> [--commit]   # 初回の投稿の動画と表紙を CI へ渡す private R2 に置く
  *   npm run registry -- reanchor-render --media <素材の ID> [--commit]                  # 表紙だけを変えた後に完成動画の記録を今の制作入力へ結び直す（DN-1146）
  *   npm run registry -- auto-approve-short --pub <ショートの公開 ID>                     # prepare-short の判定を通し直して方針で承認する（shorts.autoApprove）
@@ -349,6 +350,31 @@ async function prepareShort() {
   writeJson(ROOT, copyFile, release);
   writePublication(plan.pub, plan.patch);
   console.log(`準備した: ${plan.pub.id}（${plan.pub.status} → qa_passed・関連 ${plan.parent.id}・公開 ${plan.patch.publishAt}）。次: 運営者の approve（visual → final）`);
+}
+
+/**
+ * 関連動画を設定できないまま公開日時を過ぎた投稿済みのショート（uploaded_private）に、公開日時を付け直す（DN-1354・2026-12-08 運営者の決定）。
+ * 公開日時（行と youtube.json の文面）と方針の承認（公開日時が digest に入る）を書き直す。関連動画の記録（platform.relatedVideoId）は触らない。
+ * 次は Studio で関連動画を設定 → record-related → youtube-daily run（予約）。--publish-at を省くと親の公開の後の空き枠を選ぶ
+ */
+async function retimeShort() {
+  const { retimeShortPlan } = await import('../lib/shorts-release.mjs');
+  const { SCHEDULE_DELIVERY_KEYS } = await import('../lib/youtube-revision-publisher.mjs');
+  if (!args.pub) throw new Error('retime-short には --pub <ショートの公開 ID> が要る');
+  const plan = retimeShortPlan(ROOT, { pubId: args.pub, publishAt: args['publish-at'] });
+  console.log(JSON.stringify(plan.summary, null, 2));
+  if (!args.commit) { console.log('dry-run（台帳へは書いていない）。書くときは --commit'); return; }
+  const { pub } = plan;
+  const [copyFile, copyKey] = String(pub.copy ?? '').split('#');
+  const copy = readJsonIf(ROOT, copyFile);
+  const item = copyKey?.startsWith('shorts/') ? copy?.shorts?.find((s) => s.key === copyKey.slice('shorts/'.length)) : null;
+  if (!item) throw new Error(`${pub.id}: 文面（${pub.copy}）が読めない`);
+  item.publishAt = plan.publishAt;
+  writeJson(ROOT, copyFile, copy);
+  // 予約の実行記録は publishAt と対なので一緒に消す。投稿と表紙の記録は残す
+  const delivery = Object.fromEntries(Object.entries(pub.delivery ?? {}).filter(([key]) => !SCHEDULE_DELIVERY_KEYS.includes(key)));
+  writePublication(pub, { publishAt: plan.publishAt, approval: plan.approval, ...(pub.delivery ? { delivery } : {}), reason: `公開日時を付け直した（元 ${plan.previousPublishAt}・関連動画を設定できないまま過ぎた）` });
+  console.log(`公開日時を付け直した: ${pub.id}（${plan.previousPublishAt} → ${plan.publishAt}・uploaded_private のまま・方針の承認を書き直した）。次: Studio で関連動画を設定 → record-related → youtube-daily run`);
 }
 
 /**
@@ -681,9 +707,9 @@ async function replaceYoutubeCover() {
   console.log(JSON.stringify(await applyCoverReplace(ROOT, plan, google.youtube({ version: 'v3', auth, retry: false })), null, 2));
 }
 
-const commands = { 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
+const commands = { 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
 if (!commands[command]) {
-  console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|import-x|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
+  console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|import-x|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|retime-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
   process.exit(2);
 }
 await commands[command]();
