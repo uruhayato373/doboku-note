@@ -55,3 +55,21 @@ test('「公開する」は完了画面へ進んだときだけ成功にする',
   assert.equal(isPublishDone('公開する', 'https://coconala.com/mypage/services/4486050'), false);
   assert.equal(isPublishDone('下書きで保存', 'https://coconala.com/mypage/services_lists'), true);
 });
+
+import { judgeImageReplace } from '../scripts/lib/coconala-form.mjs';
+
+test('画像の差し替え判定: 1 枚だけで先頭が新しければ ok', () => {
+  assert.equal(judgeImageReplace({ beforeFirst: 'old', after: ['new'] }).ok, true);
+});
+
+test('画像の差し替え判定: 古い画像が先頭に残り 2 枚あれば失敗（DN-1142 の再現）', () => {
+  const r = judgeImageReplace({ beforeFirst: 'old', after: ['old', 'new'] });
+  assert.equal(r.ok, false);
+  assert.match(r.reason, /2 枚/);
+});
+
+test('画像の差し替え判定: 1 枚でも先頭が差し替え前と同じなら失敗、0 枚も失敗', () => {
+  assert.equal(judgeImageReplace({ beforeFirst: 'old', after: ['old'] }).ok, false);
+  assert.equal(judgeImageReplace({ beforeFirst: 'old', after: [] }).ok, false);
+  assert.equal(judgeImageReplace({ beforeFirst: null, after: ['new'] }).ok, true);
+});

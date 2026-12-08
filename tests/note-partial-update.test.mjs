@@ -8,6 +8,7 @@ import {
   sameAttachmentSnapshot,
   headingIntegrity,
   buildTopCtaHtml,
+  topCtaLiveCheck,
 } from '../scripts/lib/note-partial-update.mjs';
 import { headingsFromHtml } from '../scripts/lib/note-live-check.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -143,4 +144,19 @@ test('冒頭 CTA はキーボード入力の経路を持たない（HTML 差し�
   assert.match(fn, /insertAdjacentHTML\('beforebegin'/);
   assert.match(fn, /cardifyBareUrls/);
   assert.doesNotMatch(fn, /keyboard/);
+});
+
+const LIVE_OK = `<p>リード</p><blockquote><p>${CTA}</p><figure embedded-service="external-article"></figure></blockquote><h2>R8 で何が出るのか</h2><p>本文</p><h2>出題傾向</h2>`;
+
+test('冒頭 CTA のライブ検証: CTA が引用ブロック・直後の見出しが h2 のまま・60 字超の見出し 0 なら通す', () => {
+  assert.deepEqual(topCtaLiveCheck(LIVE_OK, { ctaProbe: CTA.slice(0, 20), targetHeading: 'R8 で何が出るのか' }), { ok: true, failures: [] });
+});
+
+test('冒頭 CTA のライブ検証: 2026-09-23 の崩れ（CTA が h2・見出しが割れる）は 4 種の失敗で止める', () => {
+  const broken = `<p>リード</p><h2>${CTA}</h2><p>R</p><figure embedded-service="external-article"></figure><p>8 で何が出るのか</p><h2>出題傾向</h2>`;
+  const r = topCtaLiveCheck(broken, { ctaProbe: CTA.slice(0, 20), targetHeading: 'R8 で何が出るのか' });
+  assert.equal(r.ok, false);
+  for (const f of ['cta-not-in-blockquote', 'cta-in-heading', 'split-before-card']) assert.ok(r.failures.includes(f), f);
+  assert.ok(r.failures.some((f) => f.startsWith('target-h2:')));
+  assert.ok(r.failures.some((f) => f.startsWith('long-heading:')));
 });
