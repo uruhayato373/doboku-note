@@ -12116,6 +12116,16 @@
       "commit": "ab862ac7c5be",
       "verification": "config/products.json の coconala-pe-construction-monthly（status listed）・04 の追記",
       "note": "まとめ添削セットは出さない。2026-11-30 に建設部門の月額の添削（coconala-pe-construction-monthly・月 2 本・必須I・選択II・III を含む）を出品済みで、続けて添削したい人はそこで受ける。理由を 04_収益化戦略.md「ココナラ: 入口と月額の 2 段」に 1 行で記録"
+    },
+    {
+      "id": "DN-1164",
+      "at": "2026-12-08",
+      "task": "ショートを親 15 本から 30 本作る Workflow を、設計済みの 10 本（台本 QA 前）から再開する",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "2026-12-08 運営者の判断で中止。親 15 本から 30 本のショートは作らない（画像生成のプランは 11/22 に下げ済み、試行 DN-1001 の判定は 12/15）。設計済み 10 本の shorts-design.json と youtube.json の行は在庫候補として残す"
     }
   ]
 }
