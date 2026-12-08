@@ -12090,6 +12090,32 @@
       "commit": "70c3a9da2788",
       "verification": "curl で本番の <title>・data/business/experiments.json の EXP-075",
       "note": "seoTitle を「スクレーパー（重機）とは｜…」、description を定義と 3 種・運搬距離から始まる形に直した（54c2aa83e）。本番の title で確認（main a08bd6520）。実験台帳 EXP-075 に基準（23/1,436・4.5 位）と判定日 2027-01-12 を登録済み"
+    },
+    {
+      "id": "DN-1325",
+      "at": "2026-12-08",
+      "task": "ココナラで総監 記述式の添削の定期購入（月1〜2本・12月開始）を出すか決める（購入者の需要あり）",
+      "tier": "mid",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ab862ac7c5be",
+      "verification": "config/products.json の coconala-pe-sokan-monthly（status listed・listedAt 2026-11-30）",
+      "note": "2026-11-30 の運営者の判断で、総監の月額の添削（coconala-pe-sokan-monthly・月額 ¥5,000・月 2 本＋択一の質問 月 10 問・定員 10 名）を出品済み（https://coconala.com/services/4544874）。方針は 04_収益化戦略.md「ココナラ: 入口と月額の 2 段」"
+    },
+    {
+      "id": "DN-1326",
+      "at": "2026-12-08",
+      "task": "建設部門の必須I・選択II・IIIのまとめ添削セットを出すか、購入者の回答を待って決める",
+      "tier": "mid",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ab862ac7c5be",
+      "verification": "config/products.json の coconala-pe-construction-monthly（status listed）・04 の追記",
+      "note": "まとめ添削セットは出さない。2026-11-30 に建設部門の月額の添削（coconala-pe-construction-monthly・月 2 本・必須I・選択II・III を含む）を出品済みで、続けて添削したい人はそこで受ける。理由を 04_収益化戦略.md「ココナラ: 入口と月額の 2 段」に 1 行で記録"
     }
   ]
 }
