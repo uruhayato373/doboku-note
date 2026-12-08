@@ -1061,7 +1061,7 @@
       "work": "c1-keiken-omoikomi-top3",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/c1-keiken-omoikomi-top3/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-keiken-omoikomi-top3/youtube.longform/scene-001",
@@ -1130,7 +1130,42 @@
         "contentSha256": "d55db3dd6d7ba3289bb197c2cd73b2a07620382e719f5a8740f45652ce35234f"
       },
       "times": {
-        "rendered": "2026-12-08T21:58:08.014Z"
+        "rendered": "2026-12-08T21:58:08.014Z",
+        "uploaded": "2026-12-08T22:03:13.687Z",
+        "scheduled": "2026-12-08T22:03:23.939Z"
+      },
+      "delivery": {
+        "inputSha256": "8b8314ae71d0cfea317dab6aabeaf7596fe5b6d96ee0ab6c6623ba863b3745b1",
+        "marker": "dn-single-25d2a8437b78245236a6738609ec2aa2e3fd5687",
+        "uploadRequestedAt": "2026-12-08T22:01:13.030Z",
+        "videoId": "mkvh-CKMXuA",
+        "processedAt": "2026-12-08T22:03:12.885Z",
+        "thumbnailRequestedAt": "2026-12-08T22:03:13.801Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/mkvh-CKMXuA/default.jpg?sqp=COD74dgG&rs=AOn4CLCtJaCE7EncTAprPgGVRx-Gt9o8dA",
+          "https://i9.ytimg.com/vi/mkvh-CKMXuA/mqdefault.jpg?sqp=COD74dgG&rs=AOn4CLAY-jPJoWDMGFPBINeH45zOrEjhsQ",
+          "https://i9.ytimg.com/vi/mkvh-CKMXuA/hqdefault.jpg?sqp=COD74dgG&rs=AOn4CLBSKNL90NjNvyFqATnS_IUI0zEYNQ",
+          "https://i9.ytimg.com/vi/mkvh-CKMXuA/sddefault.jpg?sqp=COD74dgG&rs=AOn4CLA7F7P5v4asIPtrhhBMob67rPfEmA",
+          "https://i9.ytimg.com/vi/mkvh-CKMXuA/maxresdefault.jpg?sqp=COD74dgG&rs=AOn4CLDSzalpAW1t35rmEtE3ZPIDL20N7A",
+          "https://i9.ytimg.com/vi/mkvh-CKMXuA/fhddefault.jpg?sqp=COD74dgG&rs=AOn4CLCLuj_OQ3K8NsuCA_9GFvb39mUgMw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-08T22:03:18.688Z",
+        "scheduleRequestedAt": "2026-12-08T22:03:19.972Z",
+        "scheduleAt": "2026-12-13T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-08T22:03:23.939Z"
+      },
+      "platform": {
+        "id": "mkvh-CKMXuA",
+        "url": "https://www.youtube.com/watch?v=mkvh-CKMXuA",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-omoikomi-top3/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-08T22:03:18.688Z"
       }
     },
     {
