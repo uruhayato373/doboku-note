@@ -32,12 +32,15 @@ export interface OffsiteCtaItem {
   readonly affiliate: boolean;
 }
 
+/** 締切つきの文言は now で作る（モジュール読み込み時刻で固定しない） */
+type CatchText = string | ((now: number) => string);
+
 interface OffsiteRule {
   readonly test: RegExp;
   readonly coconala?: readonly string[];
-  readonly coconalaCatch?: string;
+  readonly coconalaCatch?: CatchText;
   /** 出品ごとに文言を変えるとき（添削と診断を並べるなど）。無い出品は coconalaCatch */
-  readonly coconalaCatchById?: Readonly<Record<string, string>>;
+  readonly coconalaCatchById?: Readonly<Record<string, CatchText>>;
   /** この試験の当日までだけ出す（翌日からのビルドでは出さない）。試験前だけ意味のある導線に使う */
   readonly until?: { readonly examId: string; readonly eventId: string };
   /** この時期だけ出す（偽の間は次のルールへ進む）。口頭試験のように期間で決まる導線に使う */
@@ -58,13 +61,13 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
     // 施工経験記述（1級）: 読者が自分の工事で答案を書く高 intent ページ。人の添削と骨子からの指導が最も刺さる。
     test: /^civil-construction-1-secondary-experience-writing-(guide|examples)$/,
     coconala: ['coconala-tensaku-4theme'],
-    coconalaCatch: beforeExamCatch('civil-construction-1', 'second', '全5テーマの答案を24時間で見てほしい方へ。'),
+    coconalaCatch: (now) => beforeExamCatch('civil-construction-1', 'second', '全5テーマの答案を24時間で見てほしい方へ。', now),
   },
   {
     // 施工経験記述（2級）。
     test: /^civil-construction-2-secondary-experience-writing-(guide|examples|by-theme)$/,
     coconala: ['coconala-tensaku-4theme'],
-    coconalaCatch: beforeExamCatch('civil-construction-2', 'second', '全3テーマの答案を24時間で見てほしい方へ。'),
+    coconalaCatch: (now) => beforeExamCatch('civil-construction-2', 'second', '全3テーマの答案を24時間で見てほしい方へ。', now),
   },
   {
     // 1級 二次 年度別過去問（secondary-r03〜r09）: 模範答案を読んだあとに自分の答案を見てもらう。
@@ -115,16 +118,16 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
   {
     test: /^concrete-chief-engineer-guide-trends$/,
     coconala: ['coconala-cce-monthly'],
-    coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '傾向を確認したら、小論文を人の目で確かめたい方へ。'),
+    coconalaCatch: (now) => withTensakuDeadline('concrete-chief-engineer', 'exam', '傾向を確認したら、小論文を人の目で確かめたい方へ。', now),
   },
   {
     // コンクリート主任技士: 資格トップと小論文ガイド。月額の添削（書き直しの確認つき）。
     // 2026-11-16: 診断（1本・A/B/C 判定のみ・¥2,000）を添削の隣に足す。/links にしか出ていなかった（DN-1222）
     test: /^concrete-chief-engineer(-guide-(essay|overview))?$/,
     coconala: ['coconala-cce-monthly', 'coconala-cce-essay-shindan'],
-    coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文を毎月、書き直しまで人の目で確かめたい方へ。'),
+    coconalaCatch: (now) => withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文を毎月、書き直しまで人の目で確かめたい方へ。', now),
     coconalaCatchById: {
-      'coconala-cce-essay-shindan': withTensakuDeadline('concrete-chief-engineer', 'exam', '書いた小論文1本の出来と、減点の大きい箇所だけを知りたい方へ。'),
+      'coconala-cce-essay-shindan': (now) => withTensakuDeadline('concrete-chief-engineer', 'exam', '書いた小論文1本の出来と、減点の大きい箇所だけを知りたい方へ。', now),
     },
   },
   {
@@ -178,10 +181,14 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
     // 本試験の当日までだけ小論文の添削へ送る（2026-11-02 運営者承認・docs/strategy/22 §5 の打ち手 1）。
     test: /^concrete-chief-engineer-(primary|textbook)-/,
     coconala: ['coconala-cce-monthly'],
-    coconalaCatch: withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文も同じ日の本試験です。択一の仕上げと並行して、小論文を人の目で確かめたい方へ。'),
+    coconalaCatch: (now) => withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文も同じ日の本試験です。択一の仕上げと並行して、小論文を人の目で確かめたい方へ。', now),
     until: { examId: 'concrete-chief-engineer', eventId: 'exam' },
   },
 ];
+
+function resolveCatch(text: CatchText, now: number): string {
+  return typeof text === 'function' ? text(now) : text;
+}
 
 /**
  * 記事 slug に対して出す外部チャネル CTA を解決する。
@@ -202,7 +209,7 @@ export function resolveOffsiteCta(slug: string, now: number = Date.now()): Offsi
         href: coconalaAffiliateHref(svc.serviceUrl),
         shortTitle: svc.shortTitle,
         price: svc.price,
-        catch: rule.coconalaCatchById?.[id] ?? rule.coconalaCatch ?? '',
+        catch: resolveCatch(rule.coconalaCatchById?.[id] ?? rule.coconalaCatch ?? '', now),
         trackLabel: `offsite-${id}`,
         affiliate: true,
       });
