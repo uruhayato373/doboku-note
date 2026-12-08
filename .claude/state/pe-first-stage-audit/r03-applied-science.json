@@ -1,0 +1,33 @@
+{
+  "slug": "pe-first-stage-r03-applied-science",
+  "year": "R03",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 13,
+    "issues": [
+      "Ⅲ-1〜35 の問題文・選択肢: 句読点の「、」→原典の「，」（157行。数式どうしの間と Ⅲ-3 ⑤ は「、」のまま）",
+      "Ⅲ-15 ③ 解説: 設問が気体の種類を限定しないことを明記し、理想気体では温度不変・実在気体ではわずかに低下と具体化",
+      "Ⅲ-27 ⑤ 解説: 右横ずれは左ステップ・左横ずれは右ステップの雁行配列と具体化し、根拠のない記述を弱めた",
+      "Ⅲ-32 ④ 解説: SP法を非分極電極による地表の電位差測定と電位異常の平面マッピングと具体化",
+      "Ⅲ-34 ② 解説: 地形条件の理由づけを外し、設問の語との食い違いだけに限定"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典13ページを1問ずつ照合し、問題文・選択肢の数値・式・否定語に不一致がないことを確認し、句読点を原典に戻した。Ⅲ-1・2・5・10 の計算を検算し、Ⅲ-1 は g=9.8 m/s² と明記済み。Ⅲ-15・27・32・34 の解説を具体化または弱めた。"
+  }
+}
