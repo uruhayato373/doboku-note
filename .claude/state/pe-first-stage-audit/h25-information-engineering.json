@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h25-information-engineering",
+  "year": "H25",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T20:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 21,
+    "issues": [
+      "Ⅲ-28: 表の主キーの下線なし→資格表の資格番号、所属団体表の団体コードと資格番号に下線（原典どおり）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "図8問（Ⅲ-5・6・7・14・20・26・34・35）を原典と見比べ、図と表の値が一致することを確かめた。Ⅲ-28の主キーの下線を足し、Ⅲ-10・13・15・29の理由づけをRFC 8200・4193・3550と設問の語に沿って書き直した。"
+  }
+}

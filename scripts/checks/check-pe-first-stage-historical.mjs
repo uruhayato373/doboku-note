@@ -134,8 +134,10 @@ for (const { year, subject, expected } of PAGES) {
     for (const [label, actual] of Object.entries({ questions, answers, details, points })) {
       if (actual !== expected) errors.push(`${id}: ${label}=${actual}（期待${expected}）`);
     }
+    // 汎用解説の検査は解説（<details> の中）だけに当てる。原典の問題文の語句（例「説明として適切なもの」）は対象外
+    const explanations = [...text.matchAll(/^<details>$([\s\S]*?)^<\/details>$/gm)].map((m) => m[1]).join('\n');
     for (const pattern of FORBIDDEN) {
-      if (pattern.test(text)) errors.push(`${id}: 循環・汎用解説が残存 ${pattern}`);
+      if (pattern.test(explanations)) errors.push(`${id}: 循環・汎用解説が残存 ${pattern}`);
     }
     const repeatedOptions = text.split(/^##\s+/m).slice(1).flatMap((block) => {
       const question = block.split('\n')[0];

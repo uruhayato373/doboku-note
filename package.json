@@ -366,6 +366,7 @@
     "instagram-reels:publish": "node scripts/instagram/publish-instagram-video-pack-reels.mjs",
     "instagram-reels:verify-planner": "node scripts/checks/verify-instagram-planner.mjs",
     "instagram-reels:prune": "node scripts/instagram/prune-instagram-video-pack-reels.mjs",
+    "instagram:highlights": "node scripts/instagram/build-qualification-highlights.mjs",
     "check-instagram-reels": "node scripts/checks/check-instagram-video-pack-reels.mjs",
     "check-instagram-profile-funnel": "node scripts/checks/check-instagram-profile-funnel.mjs",
     "youtube-longform:stage": "node scripts/youtube/stage-youtube-renders-r2.mjs",

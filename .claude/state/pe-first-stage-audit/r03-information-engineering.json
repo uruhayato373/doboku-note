@@ -1,0 +1,32 @@
+{
+  "slug": "pe-first-stage-r03-information-engineering",
+  "year": "R03",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T21:30:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 19,
+    "issues": [
+      "Ⅲ-29: 原典の構成図が原稿に無い→p016 の図を img/q29.webp として追加",
+      "Ⅲ-21: 解説①〜③の「どの組合せからも得られない」→各肢の値（18/62・9/26・9/18）を示す記述へ修正",
+      "Ⅲ-20: 解説④の年代の言い切り→ILOG JRules 4.0（2002 年）に基づく記述へ修正",
+      "Ⅲ-32: 解説⑤の「実装必須」の言い切り→「IPsec の利用を前提に設計」へ弱めた"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典19ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないことを確認した（Ⅲ-5 ⑤の括弧も原典どおり）。Ⅲ-29 の図を追加し、Ⅲ-21 の誤った解説を値で書き直した。Ⅲ-20・32 は一次情報で確かめられた範囲に弱めた。"
+  }
+}
