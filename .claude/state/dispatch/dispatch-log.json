@@ -12178,6 +12178,67 @@
       "commit": "1158253304e9",
       "verification": "node --test tests/weekly-collect-plan.test.mjs tests/weekly-review-launchd.test.mjs",
       "note": "PR #1595（2026-11-14）で重い照合の頻度を下げ（note-audit を間隔ごと・公開ページの撮影を --review のときだけ）、RunAtLoad と --resume-plan で途中終了した範囲を回し直す。前段は 108〜129 分→39〜54 分。後段の残りは note 同期（反映の本作業）で、頻度は今のままと運営者が承認（2026-12-08）"
+    },
+    {
+      "id": "DN-1230",
+      "at": "2026-12-08",
+      "task": "検索結果の広告に競合のココナラ出品が出ている（AdSense で広告主をブロック）",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "運営者の判断（2026-12-08）で AdSense の競合広告のブロックはやめる"
+    },
+    {
+      "id": "DN-0525",
+      "at": "2026-12-08",
+      "task": "note カバー・マガジンカバーの未退避と R2 台帳との不一致を、Drive をマウントした Mac で保全する",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-asset-storage"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0aa4078194bd",
+      "verification": "npm run -s check-asset-storage",
+      "note": "2026-12-08 に Mac mini のメイン作業ツリーで check-asset-storage が exit 0（manifest 6,038・R2 照合 6 件で不一致 0）。local-newer・未退避は 0"
+    },
+    {
+      "id": "DN-1212",
+      "at": "2026-12-08",
+      "task": "土曜の収集で KDP・A8・もしものログインが毎週切れるのを直す（失敗印の解除・入口の統一・事前の知らせ）",
+      "tier": "high",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-auth-freshness"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0aa4078194bd",
+      "verification": "npm run -s auth:status -- --all",
+      "note": "#1606 で失敗印の解除・入口の統一・事前の知らせを入れた。A8・もしもは収集ごとに資格情報で入り直し 12/5 の土曜は ok。KDP は指紋の 2 段階認証のため、月初の取得前に運営者が auth:login で入る運用にする（運営者判断 2026-12-08）"
+    },
+    {
+      "id": "DN-1315",
+      "at": "2026-12-08",
+      "task": "ココナラ 経験記述 合格診断の FAQ の回答が更新されない（「減点ワースト3」が残る）",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "scripts/lib/coconala-form.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0aa4078194bd",
+      "verification": "grep -n DN-1315 scripts/lib/coconala-form.mjs",
+      "note": "経験記述 合格診断の FAQ の「減点ワースト3」は 12/8 時点で公開ページに残るが、運営者の判断（2026-12-08）でそのままにする。保存後に読み直して食い違いを exit 2 にする検査は coconala-form.mjs に入っている"
     }
   ]
 }
