@@ -298,6 +298,10 @@ export function gateEnv(gate, env = process.env) {
 export function failureLines(output, context = 4) {
   const lines = output.split('\n');
   const picked = [];
+  // node:test の既定の reporter は spec（✖ failing tests: の節に assert の差分が全部出る）。TAP の `not ok` だけだと
+  // 落ちた行が拾えず、末尾 25 行に差分（unclassified の一覧）が入らなかった（DN-1303）。差分は長いので 80 行まで
+  const specAt = lines.findIndex((line) => /^✖ failing tests:/.test(line));
+  if (specAt >= 0) picked.push(...lines.slice(specAt, specAt + 80));
   lines.forEach((line, i) => {
     if (/^\s*not ok \d+/.test(line)) picked.push(...lines.slice(i, i + 1 + context));
   });

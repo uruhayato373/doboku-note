@@ -23,8 +23,7 @@ import { youtubePublications } from '../../../../scripts/lib/registry-youtube-vi
 import { loadXPosts } from '../../../../scripts/lib/registry-x-store.mjs';
 import { publicationStage } from '../../../../scripts/lib/content-registry.mjs';
 import { articlesIndex, magazines, noteArticleCounts } from './content';
-import { loadKindleView } from './kindle';
-import { KINDLE_CATALOG_SOURCE } from '../../../../scripts/lib/kindle-catalog.mjs';
+import { KINDLE_CATALOG_SOURCE, loadKindleCatalog } from '../../../../scripts/lib/kindle-catalog.mjs';
 import { findRepoRoot, repoPath } from './repo-root';
 
 /**
@@ -206,11 +205,10 @@ async function kindleLifecycle(): Promise<ChannelLifecycle> {
   const href = '/product/status?ch=kindle';
   const source = `${KINDLE_CATALOG_SOURCE} の Kindle の書籍（status）`;
   try {
-    // loadKindleView は git log を非同期実行する（同期版は next dev の単一プロセスを
-    // ブロックし並行リクエストを詰まらせるため 2026-08-28 に async化）。
-    const view = await loadKindleView();
+    // status だけ要るので、カタログを直接読む（loadKindleView の git log・原稿・ロイヤリティの読み込みは不要・DN-1373）
+    const books = loadKindleCatalog() as { status?: string }[];
     const counts = emptyCounts();
-    for (const b of view.books) tally(counts, kindleStatusToStage(b.status));
+    for (const b of books) tally(counts, kindleStatusToStage(b.status ?? 'unknown'));
     return done('kindle', 'Kindle', href, source, counts);
   } catch (e) {
     return failed('kindle', 'Kindle', href, source, (e as Error).message);

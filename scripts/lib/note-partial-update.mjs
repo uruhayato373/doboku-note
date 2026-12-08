@@ -1,7 +1,7 @@
 /**
  * note 部分更新の純粋関数。ブラウザ操作と分離し、spec と PDF 添付不変条件をテスト可能にする。
  */
-import { MAX_HEADING_CHARS, isLongHeading } from './note-live-check.mjs';
+import { MAX_HEADING_CHARS, isLongHeading, headingsFromHtml, findLongHeadings, findSplitBeforeCard } from './note-live-check.mjs';
 
 const SUPPORTED = new Set([
   'replaceText',
@@ -169,5 +169,28 @@ export function headingIntegrity(before, after, { targetHeading } = {}) {
   }
   const long = (h) => [...(h.h2 || []), ...(h.h3 || [])].filter(isLongHeading).length;
   if (long(after) > long(before)) failures.push(`long-heading:${long(before)}→${long(after)}`);
+  return { ok: failures.length === 0, failures };
+}
+
+/**
+ * 冒頭 CTA を差し替えた後のライブ HTML の合否（DN-0272・純関数）。
+ * 実機で確かめる 3 条件を、同じ判定で回帰テストにも使えるようにしたもの:
+ *  - CTA の文が引用ブロック（blockquote）の中にあり、見出し（h2/h3）になっていない
+ *  - 直後の見出し（targetHeading）が h2 のまま 1 つだけある（「R」＋カード＋段落に割れていない）
+ *  - 60 字を超える見出しが 0
+ * @returns {{ok:boolean, failures:string[]}}
+ */
+export function topCtaLiveCheck(html, { ctaProbe, targetHeading }) {
+  const failures = [];
+  const text = (frag) => String(frag).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ');
+  const quotes = [...(html || '').matchAll(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => text(m[1]));
+  if (!quotes.some((q) => q.includes(ctaProbe))) failures.push('cta-not-in-blockquote');
+  const { h2, h3 } = headingsFromHtml(html);
+  if ([...h2, ...h3].some((h) => h.includes(ctaProbe))) failures.push('cta-in-heading');
+  const n = h2.filter((h) => h === targetHeading).length;
+  if (n !== 1) failures.push(`target-h2:${targetHeading.slice(0, 20)}=${n}`);
+  if (findSplitBeforeCard(html).length) failures.push('split-before-card');
+  const long = findLongHeadings(html).length;
+  if (long) failures.push(`long-heading:${long}`);
   return { ok: failures.length === 0, failures };
 }

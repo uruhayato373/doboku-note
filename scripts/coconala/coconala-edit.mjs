@@ -25,7 +25,7 @@ import { join } from 'node:path';
 import {
   ROOT, launchContext, waitForLogin, assertAccount, sleep, readCatalog, readListings, writeBackCatalog, resolveImagePath,
 } from '../lib/coconala-session.mjs';
-import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageSlots, listSubmitButtons, readServiceForm, diffServiceFields } from '../lib/coconala-form.mjs';
+import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageSlots, readImageKeys, judgeImageReplace, listSubmitButtons, readServiceForm, diffServiceFields } from '../lib/coconala-form.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -83,7 +83,7 @@ if (ONLY.length) {
   for (const k of ONLY) { const fk = keyMap[k] || k; if (fk in allFields) fields[fk] = allFields[fk]; }
   // category を触るなら provisionFormat も保持不要（部分更新）
 }
-console.log(`[prep] edit service=${SERVICE} id=${numericId} fields=${ONLY.length ? ONLY.join(',') : 'ALL'} mode=${COMMIT ? 'COMMIT(反映)' : svc.status === 'draft' ? 'DRAFT(下書き)' : 'DRY-RUN(公開済み・送信しない)'}`);
+console.log(`[prep] edit service=${SERVICE} id=${numericId} fields=${ONLY.length ? ONLY.join(',') : IMAGE_ONLY ? 'IMAGE_ONLY(画像のみ)' : 'ALL'} mode=${COMMIT ? 'COMMIT(反映)' : svc.status === 'draft' ? 'DRAFT(下書き)' : 'DRY-RUN(公開済み・送信しない)'}`);
 
 mkdirSync(join(ROOT, '.tmp/coconala'), { recursive: true });
 const shot = (n) => join(ROOT, '.tmp/coconala', n);
@@ -106,11 +106,13 @@ try {
   const LIVE_DRY_RUN = !COMMIT && !(await listSubmitButtons(page)).includes('下書きで保存');
   if (LIVE_DRY_RUN) console.log('[edit] dry-run: 公開中サービスの編集画面。画像は触らず、入力と更新ボタンの存在だけ確かめる（反映は --commit）');
 
+  let beforeFirstImage = null;
   // 画像アップロード（--image）。IMAGE_ONLY なら本文フィールドは触らない（画像だけ更新）。
   if (IMAGE_ABS && LIVE_DRY_RUN) {
     const slots = await readImageSlots(page);
     console.log(`[edit] dry-run 画像: 現在 ${slots.length} 枚 → ${REPLACE_IMAGE ? '差し替え' : '追加'}予定 ${IMAGE_ABS}（未実行）`);
   } else if (IMAGE_ABS) {
+    if (REPLACE_IMAGE) beforeFirstImage = (await readImageKeys(page))[0] || null;
     const ir = REPLACE_IMAGE
       ? await replaceImage(page, IMAGE_ABS, { tag: '[edit]' })
       : await uploadImage(page, IMAGE_ABS, { tag: '[edit]', force: FORCE_IMAGE });
@@ -154,8 +156,20 @@ try {
       r.ok = false;
     } else console.log('[edit] 保存後に読み直し: 入れた文字の欄はすべて正本どおり');
   }
+  // 画像の差し替えは、保存後に読み直して 1 枚だけ・先頭が新しいことを確かめる（ok:true だけでは古い画像が残っていた・DN-1142）
+  let imageCheck = null;
+  if (COMMIT && r.ok && REPLACE_IMAGE && IMAGE_ABS) {
+    await sleep(3000);
+    await page.goto(`https://coconala.com/mypage/services/${numericId}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    try { await page.waitForLoadState('networkidle', { timeout: 15000 }); } catch {}
+    await sleep(3000);
+    const j = judgeImageReplace({ beforeFirst: beforeFirstImage, after: await readImageKeys(page) });
+    imageCheck = j.ok ? 'ok' : 'mismatch';
+    if (j.ok) console.log('[edit] 保存後に画像を読み直し: 1 枚だけ・先頭は新しい画像');
+    else { console.error(`[edit] ★画像の差し替えが反映されていない: ${j.reason}`); process.exitCode = 1; }
+  }
   if (!r.ok) process.exitCode = 2;
-  console.log('RESULT:', JSON.stringify({ service: SERVICE, id: numericId, mode: COMMIT ? 'commit' : r.dryRun ? 'dry-run' : 'draft', ok: r.ok, readBack }));
+  console.log('RESULT:', JSON.stringify({ service: SERVICE, id: numericId, mode: COMMIT ? 'commit' : r.dryRun ? 'dry-run' : 'draft', ok: r.ok, readBack, imageCheck }));
 } finally {
   await ctx.close();
 }

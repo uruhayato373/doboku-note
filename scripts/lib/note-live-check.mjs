@@ -316,7 +316,7 @@ export function countSotLongHeadings(markdownBody, limitLine = Infinity) {
  */
 export function findSplitBeforeCard(html) {
   const hits = [];
-  for (const m of (html || '').matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>\s*<figure\b[^>]*embedded-service/g)) {
+  for (const m of (html || '').matchAll(/<p\b[^>]*>((?:(?!<\/p>)[\s\S])*)<\/p>\s*<figure\b[^>]*embedded-service/g)) {
     const text = decodeEntities(stripTags(m[1])).trim();
     if (text.length >= 1 && text.length <= 2) hits.push(text);
   }
