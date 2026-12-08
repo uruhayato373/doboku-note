@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h23-environment",
+  "year": "H23",
+  "sub": "environment",
+  "audited_at": "2026-12-08T19:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": [
+      "Ⅳ-7: 原稿が足していた「表の数値の単位はいずれも［m³］である。」を削除し，各肢を原典の表見出しどおり「理論酸素量［m³］」「理論燃焼ガス量［m³］」の形に改めた"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し，35問の問題文と選択肢は表見出しの単位表記（Ⅳ-7）を除き一致した。公式正答35問とも一致。Ⅳ-2⑤（JIS K 0311 Ⅰ形装置の構成）・Ⅳ-4④・Ⅳ-9②・Ⅳ-11⑤（環境省告示の5年以内・40歳以上は3年以内）・Ⅳ-14⑤・Ⅳ-29①・Ⅳ-34③（自然環境保全法第14条・第22条）・Ⅳ-35⑤（自然公園法施行規則第11条）の解説を一次情報で確かめて具体化または弱めた。"
+  }
+}
