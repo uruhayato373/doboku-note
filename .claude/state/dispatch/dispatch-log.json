@@ -12077,6 +12077,19 @@
       "commit": "0a9a8837e835",
       "verification": "tests/egov-laws.test.mjs pass 10・npm run egov-laws -- --sync exit 0",
       "note": "PR #1888 で応答の判定を classifyEgovResponse に分け、PR #1891 で law_data の 404 を法令一覧（/laws?law_id=）で確かめ、一覧に在る ID は missing でなく取得失敗（前回の写しを保持）として扱うようにした。--sync は exit 0、本当に無い ID だけが missing に出る"
+    },
+    {
+      "id": "DN-1404",
+      "at": "2026-12-08",
+      "task": "「スクレーパとは」（8.6 位・表示 187・クリック 0）に、scraper の記事の題名か冒頭で答える",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "70c3a9da2788",
+      "verification": "curl で本番の <title>・data/business/experiments.json の EXP-075",
+      "note": "seoTitle を「スクレーパー（重機）とは｜…」、description を定義と 3 種・運搬距離から始まる形に直した（54c2aa83e）。本番の title で確認（main a08bd6520）。実験台帳 EXP-075 に基準（23/1,436・4.5 位）と判定日 2027-01-12 を登録済み"
     }
   ]
 }
