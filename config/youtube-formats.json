@@ -1,5 +1,5 @@
 {
-  "_doc": "docs/marketing/06_動画コンテンツ運用設計.md（横断の方針）・docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md（根拠）",
+  "_doc": "docs/marketing/05_動画コンテンツ運用設計.md（横断の方針）・docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md（根拠）",
   "schemaVersion": 1,
   "updated": "2026-11-23",
   "description": "YouTube の動画の型（何を・何分で・どこへ送るか）と採否の状態の正本。status は active（公開中）・trial（試作・比較中）・proposed（提案・未承認）・paused（止めた）・rejected（やらない）。採否はユーザーが決め、decision の backlog カードで判断し、ここの status を書き換える。根拠は evidence の文書。動画パックの契約は config/video-content.json、パックごとの公開状態はコンテンツ台帳 content/registry（写しの video-content-status.json は 2026-10-09 に消えた。読み手は scripts/lib/registry-video-state.mjs の loadVideoState）。数値の記録は data/youtube/own-videos（自社・月次）と data/youtube/competitors（競合・四半期）で、取得は npm run youtube-own-metrics・npm run scout-youtube-competitors。titleSignals は題名で型を見分ける語（両スクリプトが再生中央値を集計する）。",
@@ -18,7 +18,7 @@
       "lengthMinutes": { "min": 2, "max": 6 },
       "ctaKinds": ["note-magazine", "coconala-service", "site-article", "links-hub"],
       "producedBy": "動画パック（content/sns/video-packs）を render-longform で描く現行の形",
-      "evidence": ["docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"],
+      "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-0601",
       "note": "2026-09〜10 に公開した土木の通常動画の型。2026-10-08 時点で公開70本の再生中央値4回・尺の中央値2.5分。図解版との比較で置き換えるかを決める"
     },
@@ -30,7 +30,7 @@
       "lengthMinutes": { "min": 3, "max": 8 },
       "ctaKinds": ["note-magazine", "coconala-service", "site-article", "links-hub"],
       "producedBy": "render-longform の visual.character・compare・sheet（video-content-policy §4）",
-      "evidence": ["docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"],
+      "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-0601",
       "note": "試作1本（未公開・音声なし）。Mac で音声付きにして1本公開し、旧版 koji-gaiyo-7items と28日の再生・視聴維持を比べる（実行は DN-0601）。2026-10-08 の判断: 比べる視聴維持を DN-0597 で取れるようになってから公開する"
     },
@@ -42,7 +42,7 @@
       "lengthMinutes": { "min": 20, "max": 60 },
       "ctaKinds": ["note-magazine", "links-hub"],
       "producedBy": "compilation.json（章立てと冒頭・章の区切り・締めの語り）→ npm run build-video-compilation が承認済みパックの場面から storyboard.json を生成 → render-longform（新しい台本は書かない）",
-      "evidence": ["docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"],
+      "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-0599",
       "note": "競合の土木の動画321本で、30〜60分は再生中央値21,000回、題名に「聞き流し」を含む19本は30,000回（2026-10-08）。2026-10-08 にユーザーが試作に採用。最初の1本は2級の直前総まとめ（15章・設計尺26分・2級の試験 10/25 の前に公開予定）。音声付きの描画・承認・公開は DN-0599"
     },
@@ -54,7 +54,7 @@
       "lengthMinutes": { "min": 20, "max": 90 },
       "ctaKinds": ["note-magazine", "site-article"],
       "producedBy": "未実装。過去問データから穴埋めの問題と答えのカードを作り、VOICEVOX で読み上げる",
-      "evidence": ["docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"],
+      "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-0600",
       "note": "建設資格データ研究所が同じ型（VOICEVOX）で90分・24,735回。日建学院の「一問一答」10本は再生中央値51,500回。作る仕組みは DN-0600。2026-10-08 の判断: 2027年1〜3月に着手（2級前期・1級一次の前）。2026-11-10 に試行で採用（DN-1004）。日建学院の数字は大手の看板込みなので、自社の見込みは研究所の数字で見る。本数は DN-0600 の 20 問の試作を目視してから決める"
     },
@@ -66,7 +66,7 @@
       "lengthMinutes": { "min": 5, "max": 12 },
       "ctaKinds": ["coconala-service"],
       "producedBy": "render-longform の sheet・compare と red-pen の先生",
-      "evidence": ["docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md", "docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md"],
+      "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md", "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md"],
       "decision": "DN-1004",
       "note": "伏せ字の架空答案だけを使い、実在の受検者の答案は同意なしに使わない。2026-10-08 の判断では見送り（総まとめを先に進める）。2026-11-04 に添削へ力を入れると決めたので、DN-1004 で採否を決め直す。2026-11-10 に試行で採用（ちゃんさとのココナラ添削 995 件が需要の根拠。送り先のココナラ商品は既にある）"
     },
@@ -78,7 +78,7 @@
       "lengthMinutes": { "min": 0.5, "max": 1 },
       "ctaKinds": [],
       "producedBy": "shorts-factory。外部リンクではなく関連動画で通常動画へ送る",
-      "evidence": ["docs/marketing/06_動画コンテンツ運用設計.md"],
+      "evidence": ["docs/marketing/05_動画コンテンツ運用設計.md"],
       "decision": "DN-1001",
       "note": "旧工程のショートは 2026-11-10 に YouTube から消した（公開 0 本）。新しい通常動画 1 本につき 2 本を派生させる試行から作り直す（DN-1001）。関連動画は Studio で設定してから予約する"
     },
@@ -90,9 +90,9 @@
       "lengthMinutes": { "min": 8, "max": 20 },
       "ctaKinds": ["note-magazine"],
       "producedBy": "動画パックの通常の工程（新しい描画は要らない）。r8-yosou-dashikata・r8-yosou-theme を出題実績と一次資料で改稿して使う",
-      "evidence": ["docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md", "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"],
+      "evidence": ["docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md", "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-1004",
-      "note": "ちゃんさとの出題予想・傾向は16本で再生中央値13,300。的中の断定と予想の連番はしない（08 §7）。2026-11-10 に 1級土木 二次だけ試行で採用（DN-1004）。総監は需要の根拠が無く、建設部門は根拠が土木の数字の流用で BONTA が予想問題型を長く続けている（08a）ため、両方の枠を外した。技術士で使うなら、その資格の需要の根拠を取ってから枠を足す"
+      "note": "ちゃんさとの出題予想・傾向は16本で再生中央値13,300。的中の断定と予想の連番はしない（08 §7）。2026-11-10 に 1級土木 二次だけ試行で採用（DN-1004）。総監は需要の根拠が無く、建設部門は根拠が土木の数字の流用で BONTA が予想問題型を長く続けている（07a）ため、両方の枠を外した。技術士で使うなら、その資格の需要の根拠を取ってから枠を足す"
     },
     {
       "id": "moshi-free",
@@ -102,7 +102,7 @@
       "lengthMinutes": { "min": 10, "max": 30 },
       "ctaKinds": ["note-magazine", "coconala-service"],
       "producedBy": "未実装。既存の模試から問題数を絞る。問題・考える間・答えの表示は quiz-tts と共通にする（DN-0600）",
-      "evidence": ["docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md"],
+      "evidence": ["docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md"],
       "decision": "DN-0600",
       "note": "ちゃんさとの模擬テストは9本で再生中央値12,598。無料の8問から note の有料版3回分へつないでいる。2027 年度版の模試が別途要る。2026-11-10 に保留（DN-1004）: 送り先にする 1級一次の有料模試がまだ無い。商品ができたら採否を決める"
     },
@@ -114,9 +114,9 @@
       "lengthMinutes": { "min": 20, "max": 40 },
       "ctaKinds": ["site-article", "note-magazine"],
       "producedBy": "未実装。2027 年の 1 級一次から、正答公表前は「速報・暫定」と明示し訂正の出し方を決めた形で始める（DN-0604）",
-      "evidence": ["docs/marketing/07a_YouTube競合分析_土木施工管理技士_2026-09.md", "docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md"],
+      "evidence": ["docs/marketing/06a_YouTube競合分析_土木施工管理技士_2026-09.md", "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-1004",
-      "note": "07a §3 で試験直後の窓として指摘。ひげごろーの1級二次の解答速報（ライブ）は24,205回。2026-10-10 の運営者判断で 2026 年はやらない（10/25 の 2 級二次を含む）。2026-10-06〜11-02 の検索では2級の R8 二次の解答ページが5,222クリック（全体8,137の64%）で、試験直後の答え合わせの需要は確か。再開するかは 2027 年の枠で判断する"
+      "note": "06a §3 で試験直後の窓として指摘。ひげごろーの1級二次の解答速報（ライブ）は24,205回。2026-10-10 の運営者判断で 2026 年はやらない（10/25 の 2 級二次を含む）。2026-10-06〜11-02 の検索では2級の R8 二次の解答ページが5,222クリック（全体8,137の64%）で、試験直後の答え合わせの需要は確か。再開するかは 2027 年の枠で判断する"
     },
     {
       "id": "kanban-survey",
@@ -126,7 +126,7 @@
       "lengthMinutes": { "min": 10, "max": 15 },
       "ctaKinds": ["note-magazine", "site-article"],
       "producedBy": "動画パックの通常の工程（スライド＋声・顔出しなし）。サイトで無料公開している表と図をそのまま使い、年度ではなくテーマの出題履歴で切る",
-      "evidence": ["docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md", "docs/marketing/07_YouTube戦略_土木施工管理技士.md"],
+      "evidence": ["docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md", "docs/marketing/06_YouTube戦略_土木施工管理技士.md"],
       "decision": null,
       "note": "2026-11-23 にユーザーが試行で採用。最初は 1級・2級土木の 3 本（c1-keiken-shudai-rireki・c1-ichiji-derujun-tokuten・c2-niji-gakka-mihon）。週 1 本で出し、4〜8 週で既存の単論点の動画（再生中央値 4 回）と再生・視聴維持・note への流入を比べる。年度別の通し解説はしない（07 §10）。商品の「出る順」の全表と日割りは出さない"
     },
@@ -138,7 +138,7 @@
       "lengthMinutes": { "min": 10, "max": 15 },
       "ctaKinds": ["note-magazine", "site-article"],
       "producedBy": "動画パックの通常の工程（スライド＋声・顔出しなし）。悪い例は伏せ字の架空例だけ使い、良い例の完成文は出さない",
-      "evidence": ["docs/marketing/11_YouTube長尺10分の骨子_土木施工管理技士.md", "docs/marketing/07_YouTube戦略_土木施工管理技士.md"],
+      "evidence": ["docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md", "docs/marketing/06_YouTube戦略_土木施工管理技士.md"],
       "decision": null,
       "note": "2026-11-23 にユーザーが試行で採用。看板の網羅型（kanban-survey）の次に観る動画として置く。最初は 1級・2級土木の 1 本（c1-keiken-omoikomi-top3）、技術士の段は候補 1 本（c1-next-pe-construction）。判定は kanban-survey と同じ 4〜8 週"
     }

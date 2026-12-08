@@ -44,5 +44,5 @@ reels の wav/mp4 等の再生成可能バイナリは git に溜め込まず Go
 - バイナリ退避運用: `.claude/knowledge/reference/sns-archive-policy.md`
 - SNS 集客戦略: `docs/marketing/01_SNS集客戦略.md`
 - 5 チャネル動線設計: `docs/marketing/02_チャネル動線設計.md`
-- 動画コンテンツ横断設計: `docs/marketing/06_動画コンテンツ運用設計.md`
+- 動画コンテンツ横断設計: `docs/marketing/05_動画コンテンツ運用設計.md`
 - 動画パック作業契約: `.claude/knowledge/reference/video-content-policy.md`

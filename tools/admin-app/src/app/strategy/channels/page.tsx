@@ -10,7 +10,7 @@ export const dynamic = 'force-dynamic';
 /**
  * /strategy/channels — チャネル設計（人が見る画面）。数字（KGI・KPI・受取・手取り）／4P・4C／SWOT をタブで切り替える。
  * 組み立ては scripts/lib/channel-economics.mjs（npm run channel-economics と同じ実装）。正本は config/channel-strategy.json、
- * 判断の文章は docs/strategy/04_収益化戦略.md（手数料の根拠・KPI の理由はここに出さず正本と文書が持つ）。
+ * 判断の文章は docs/strategy/03_収益化戦略.md（手数料の根拠・KPI の理由はここに出さず正本と文書が持つ）。
  */
 const CHANNEL_LABEL: Record<ChannelId, string> = { note: 'note', kindle: 'KDP', coconala: 'ココナラ' };
 const TABS = [

@@ -85,4 +85,4 @@ position 5-15 で頭打ちの hub は本文を大規模に書き直さず、**se
 ## 近接トピックは削除せず差別化＋相互リンク（2026-06-02）
 近接トピックの複数ページを見つけても安易に「重複→削除/301統合」しない。切り口（intent / seoTitle）が違えば差別化シグナル＋相互リンクでクラスタ化して両方活かす。
 - **Why:** 検索カニバリの実害は「同一クエリで正面競合」したときだけ。切り口が分かれ相互リンクされていれば両立し検索面積（impressions）も増える。Civil の guide-grade-comparison / guide-1-vs-2 / study-method / study-plan / 年収トリオは seoTitle と SeeAlso/RelatedKeywords で既に差別化済みクラスタだったのに、当初「一律削除」案を出しユーザーに是正された。
-- **How to apply:** (1) seoTitle・狙うクエリ・相互リンクを精査（既に住み分け済みでないか）(2) 切り口が違えば差別化補強（shortTitle 衝突解消・cross-link）で残す。同一クエリの正面競合が**実データ（GSC）で確認**できて初めて canonical 選定＋301を検討 (3) live・indexed ページの削除/統合は SEO 影響大＝自動実行せず必ず承認。未デプロイの自作重複のみ即削除可。戦略の真実源 `docs/project/04_運営/06_seo-note-synergy-strategy.md`。関連: [[feedback_sns_docs_url_flat_slug]]
+- **How to apply:** (1) seoTitle・狙うクエリ・相互リンクを精査（既に住み分け済みでないか）(2) 切り口が違えば差別化補強（shortTitle 衝突解消・cross-link）で残す。同一クエリの正面競合が**実データ（GSC）で確認**できて初めて canonical 選定＋301を検討 (3) live・indexed ページの削除/統合は SEO 影響大＝自動実行せず必ず承認。未デプロイの自作重複のみ即削除可。戦略の真実源 `docs/project/04_運営/03_seo-note-synergy-strategy.md`。関連: [[feedback_sns_docs_url_flat_slug]]

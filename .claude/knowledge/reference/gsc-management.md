@@ -41,7 +41,7 @@ Google Search Console の継続管理（インデックス被覆・検索パフ�
 | `gsc-request-indexing` | Script（Playwright・**Mac の launchd が毎日 10 件**（`npm run gsc-indexing:install`）・土曜の収集も同じ処理・手動も可） | 未登録 URL を URL 検査で診断し、**インデックス登録をリクエスト**（既定 dry-run・`--commit` gate・上限 10 件/回）。crawled-not-indexed への直接レバー。**discovered-not-indexed（未クロール）には強制クロールとしてより直接に効く**。入力は `--from-ssot` / `--urls` / `--file`（正規パス。旧 `/docs/slug` は `_redirects` の 301 先へ自動変換） | SSOT または URL 一覧 → `data/gsc/indexing-{requests,history}.json` |
 | `gsc-local-routine` | 土曜の Mac 収集（`weekly-collect` の gsc 段・`scripts/search/gsc-local-routine.mjs`） | ログインしたブラウザが要る GSC 作業（登録リクエスト 10 件・月次 UI CSV）を Mac 自身で回す。収集用 worktree（`.claude/worktrees/weekly-collect`）で実行し台帳を push。未ログインは段が失敗として記録される。運営者が取り直すなら収集用 worktree の端末で `node scripts/ops/weekly-collect.mjs --only gsc`（登録リクエストは 20 時間ルールで間引かれることがある）。**hosted runner は Google が失効させ、self-hosted runner は公開リポジトリで fork PR に Mac 上のコード実行を許しうるため使わない**（2026-09-24）。毎日の launchd `gsc-local` は 2026-10-24 に廃止（DN-0817） | 順位表・UI → `gsc-indexing/*`・`gsc-ui/last-run.json`・`gsc-ui/ssot/` |
 | `check-gsc-sitemaps` | Script（surfacer・オフライン） | `data/gsc/sitemaps.json` を見て、記録が古い・robots.txt の sitemap が GSC に未登録・送信失敗（権限不足）・エラー・14 日以上未読み込みなら DUE。旧 URL sitemap のリダイレクト警告は数えない。weekly-review-guard が毎週 job summary へ | `sitemaps-latest.json` → DUE |
-| `search-improvement` | Script（週次レビューが record/triage/close、CI fetch-metrics が sync・28日計測） | 11〜30 位の帯の候補→改善→本番反映起点の前後計測。入口 `/weekly-review`、詳細 [検索キーワード戦略](../../../docs/strategy/16_検索キーワード戦略.md) | `experiments.json`（kind search-strategy）。旧 `data/gsc/rank-watch/<月>.jsonl` は 2026-10-13 廃止後の不変アーカイブ（書き手なし） |
+| `search-improvement` | Script（週次レビューが record/triage/close、CI fetch-metrics が sync・28日計測） | 11〜30 位の帯の候補→改善→本番反映起点の前後計測。入口 `/weekly-review`、詳細 [検索キーワード戦略](../../../docs/strategy/11_検索キーワード戦略.md) | `experiments.json`（kind search-strategy）。旧 `data/gsc/rank-watch/<月>.jsonl` は 2026-10-13 廃止後の不変アーカイブ（書き手なし） |
 | `check-experiment-due` | Script（surfacer） | 実験台帳の再計測/close 期限（サイクルの最後の輪）。weekly-review が列挙 | `experiments.json` → DUE 一覧 |
 | `search-growth:cem-plan` | Script（月次・ローカル手動） | 総監 crawled-not-indexed の 5 分類再分類（下記「総監 CNI 5分類の運用ルール」） | URL Inspection 履歴 → `improvements/cem-index-consolidation-*.{json,md}` |
 | 機械履歴 | `data/gsc/index-coverage.json` | indexed_ratio の時系列と、資格別（`/exam/<資格>/` 配下）の検査数・登録数・率（`by_qualification`）。URL 検査のバッチ（`data/gsc/url-inspection/`）は新しい 2 回分しか残さないので、資格別はバッチから数え直さずここを読む | CI が append |
@@ -466,7 +466,7 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
 - 権威性レバー1/3 実施: frequent-topics の CSV 全量公開（562 論点。`public/data/pe-cem-frequent-topics.csv`）
   ＋方法論強化（カバー率85.4%・分類率99.6%を明記）、内部配線（hub=exam-index・過去問18本・
   カテゴリ配置修正=examGuideへ移動・R8行の補完）。アウトリーチキットを
-  `docs/marketing/04_被リンク獲得アウトリーチ.md` に起案（送信はユーザー担当）
+  `docs/marketing/03_被リンク獲得アウトリーチ.md` に起案（送信はユーザー担当）
 - 効果判定は 28 日後 2026-09-25、56 日後 2026-10-23
 
 ### 2026-08-28（週次・自動レビュー）
@@ -552,7 +552,7 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
 - 打ち手 1（PR #517）: pre-commit が frontmatter だけの一括 commit（tags 付与・sources 結線）でも `dateModified` を更新し、**2 週間で sitemap 1,556 件中 1,209 件の lastmod が「更新」扱い**になっていた。本文・title・seoTitle・description が変わらない diff では据え置く。lastmod を信用できる信号に戻し、再クロール枠を未クロール側へ回す
 - 打ち手 2（同 PR）: `gsc-request-indexing` を正規パス対応にし、検出-未登録 10 本へ登録リクエスト送信（受理 10 / button-not-found 1 = law-compliance の重複判定ページ / 上限持ち越し 2）。EXP-006（crawled-not-indexed 対象）と違い、今回の対象は**未クロール**なので「強制クロール」として直接効く前提。効果は 9/24 の中間 Inspection と 10/1 月次で読む
 - 打ち手 3（同 PR）: R8 予想問題テーマ 6 本の `hideFromCategory` を外す（被リンク 1 本＝sitemap 中で最弱・6 本とも未登録）
-- 打ち手 4（ユーザー承認・同 PR）: `/standards/` の逐語分冊 `part-N` **133 件を sitemap から一時除外**（1,556→1,423）。実測は被リンク中央値 4 本・4 週で表示 104・クリック 3。近畿 `chapters/N` 43 件は IA 設計（05_情報アーキテクチャ.md）で検索の主導線なので残す。noindex ではなくページ・内部リンク・index 済み 25 件はそのまま。**復帰条件**: `/exam/` の索引率が 70% へ戻る、または 10/1 月次で再判断（`generate-sitemap.mjs` の除外 1 行を消すだけ）
+- 打ち手 4（ユーザー承認・同 PR）: `/standards/` の逐語分冊 `part-N` **133 件を sitemap から一時除外**（1,556→1,423）。実測は被リンク中央値 4 本・4 週で表示 104・クリック 3。近畿 `chapters/N` 43 件は IA 設計（04_情報アーキテクチャ.md）で検索の主導線なので残す。noindex ではなくページ・内部リンク・index 済み 25 件はそのまま。**復帰条件**: `/exam/` の索引率が 70% へ戻る、または 10/1 月次で再判断（`generate-sitemap.mjs` の除外 1 行を消すだけ）
 - 触らない: インターフェアリングフロート seoTitle 実験（8/26 開始・判定 9/23）
 - 次回: 9/24 頃に `index-coverage.yml` を workflow_dispatch で中間計測（quota 1,516/2,000）→ 10/1 月次で本判定。残る優先 URL（`.tmp/gsc-priority-urls.txt` の 43 件目以降）は日次上限 10 件で継続
 

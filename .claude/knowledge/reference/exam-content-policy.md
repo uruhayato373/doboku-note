@@ -146,7 +146,7 @@ doboku-note は複数の資格試験を扱うが、試験ごとに「**何を / 
 
 ## Part 4: 新資格を追加するときの手順
 
-- **資格の正本に登録する（最初に行う）**: `config/qualification-registry.json` で `portfolio` を `active` にする（候補として既にあれば `candidate` から変える）。日程 `exam-calendar.json`・受験者数 `exam-stats.json`・出題形式 `exam-formats.json` の同 id を公式で照合し直して `checkedBy: self` にし、`scripts/checks/check-exam-calendar.mjs` の `expected` に公式日付を、`config/product-lineup.json` に資格の行（商品の分類先。試験区分は `exam-formats.json` の stages から自動で付くので書かない）を足す。四者の id の整合は `npm run check-exam-calendar` が止める。過去問を取得する資格は `config/past-exam-inventory.json` にも同じ id で年度の行を足す（整合と取得の催促は `npm run check-past-exam-inventory`。台帳に無い資格は検査しない）。展開を決める前の判断材料は `npm run qualification-market`（管理画面 戦略＞資格と市場＞展開の判断）、判断の記録は `docs/strategy/06_多資格展開戦略.md`。管理画面「資格と市場 ＞ 資格一覧」（`/strategy/qualifications`）で候補の日程・受験者数を確認できる
+- **資格の正本に登録する（最初に行う）**: `config/qualification-registry.json` で `portfolio` を `active` にする（候補として既にあれば `candidate` から変える）。日程 `exam-calendar.json`・受験者数 `exam-stats.json`・出題形式 `exam-formats.json` の同 id を公式で照合し直して `checkedBy: self` にし、`scripts/checks/check-exam-calendar.mjs` の `expected` に公式日付を、`config/product-lineup.json` に資格の行（商品の分類先。試験区分は `exam-formats.json` の stages から自動で付くので書かない）を足す。四者の id の整合は `npm run check-exam-calendar` が止める。過去問を取得する資格は `config/past-exam-inventory.json` にも同じ id で年度の行を足す（整合と取得の催促は `npm run check-past-exam-inventory`。台帳に無い資格は検査しない）。展開を決める前の判断材料は `npm run qualification-market`（管理画面 戦略＞資格と市場＞展開の判断）、判断の記録は `docs/strategy/05_多資格展開戦略.md`。管理画面「資格と市場 ＞ 資格一覧」（`/strategy/qualifications`）で候補の日程・受験者数を確認できる
 0. `src/config/categories.json` に entry を足し、`area`（exam / practice / standards / laws）と許可する `groups`（＝表示順）を宣言する。カテゴリページの表示の決まりは同じ entry の `layout` に書く（`view`＝ビュー・`sort`＝記事型の中の並べ替え・`ogpExamKey`＝OGP の外枠の色・`groupLabels`/`groupDescriptions`＝記事型の見出しと説明・`jumps`＝「学習を始める」。DN-0793。`tests/category-layout.test.mjs` が架空のカテゴリで確かめる）。コードに資格ごとの分岐を足さない。記事型の定義と許可表は [content-taxonomy.md](./content-taxonomy.md) §3（`npm run check-content-taxonomy` が強制）
 1. Part 1 の「試験別の整備方針差分」表に新しい列を追加して整備方針を決定
 2. Part 2 の「コンテンツ別レビュー視点」表にも対応する列を追加
@@ -238,7 +238,7 @@ figure-canvas 標準で別途作図する。構成を独自編集へ転換した
 ほかに `ArticleFooter` は、資格ページと同じ並びの「前の記事・次に読む」（`NextInSeries`）と、技術士第一次試験の過去問から二次の入口へのカード（`ExamStepBridge`・`src/lib/exam-step-bridge.ts`）を出す。
 共通仕様書の章記事にも同じカードを置く。本文へ同じ訴求を書き足さない。対象・文言・遷移先の真実源は
 `src/config/qualification-bridge.ts`、方針と判定基準は
-[13_土木公務員SEO戦略2026-08.md](../../../docs/strategy/13_土木公務員SEO戦略2026-08.md)「非受験層を受験者へ育てる導線」。
+[08_土木公務員SEO戦略2026-08.md](../../../docs/strategy/08_土木公務員SEO戦略2026-08.md)「非受験層を受験者へ育てる導線」。
 
 **公開配線（2026-08-27 完了分）**: `visible:true` 化に伴い `SearchFilters.tsx` の `CATEGORIES` に追加、
 `StructuredData.tsx` の `getExamName` に `civil-practice` の case を追加。ヘッダー/フッターの

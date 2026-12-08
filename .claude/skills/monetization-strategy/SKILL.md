@@ -145,7 +145,7 @@ doboku-note に適した収益化モデルを 3-5 案生成する。以下のカ
 ...
 ```
 
-会話内で出力する（恒久保存が必要な結論は `docs/strategy/04_収益化戦略.md` を更新）。
+会話内で出力する（恒久保存が必要な結論は `docs/strategy/03_収益化戦略.md` を更新）。
 
 ## 注意事項
 
@@ -159,6 +159,6 @@ doboku-note に適した収益化モデルを 3-5 案生成する。以下のカ
 - `.claude/knowledge/reference/affiliate-operations.md` — 転職アフィリの配置面・EPC・A8 月次成果の運用の真実源
 - `.claude/knowledge/reference/sales-tracking.md` — note 売上 SSOT（data/note/sales.json・productId 命名）
 - `docs/operations/計測基盤強化ロードマップ.md` — 計測基盤Tier 2/3の完了判断と、個別購入attributionを断定しない境界
-- `docs/strategy/04_収益化戦略.md` — 収益化戦略の恒久文書（結論はここへ）
+- `docs/strategy/03_収益化戦略.md` — 収益化戦略の恒久文書（結論はここへ）
 - `config/business-direction.json` — 重点資格・KPI の定義
 - 原典: Pawel Huryn の Monetization Strategy フレームワーク

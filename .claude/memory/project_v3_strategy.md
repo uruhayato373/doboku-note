@@ -20,7 +20,7 @@ metadata:
 - E-01〜E-04（解答再現¥1,980/論文「私はこう書いた」¥2,480/学習ログ¥1,480/口頭対策¥2,980）は試験後Phase R-1〜R-3で投入
 - X/SNSの体験軸は「合格者の権威」を使ってよい（私が2026-06に作った051-056のX体験軸は旧記憶で過度に保守化した＝「合格と断定しない」。合格者ポジションで強化する余地あり）
 
-**真実源**: `docs/project/01_戦略/04_収益化戦略.md`（§コンテンツ価値〔運営者は総監合格済み〕・2026-05-22改訂）／`docs/note/技術士総監/noteコンテンツ計画.md`（Context・Red Line・段階別投下プラン、運営者ステータス改訂2026-05-22）。関連: [[project_note_write_automation]] / [[project_note_essay_magazines_2026_05]]
+**真実源**: `docs/project/01_戦略/03_収益化戦略.md`（§コンテンツ価値〔運営者は総監合格済み〕・2026-05-22改訂）／`docs/note/技術士総監/noteコンテンツ計画.md`（Context・Red Line・段階別投下プラン、運営者ステータス改訂2026-05-22）。関連: [[project_note_write_automation]] / [[project_note_essay_magazines_2026_05]]
 
 ## 統合: 3層アーキテクチャ（旧 architecture）
 - 資格ごとに「ここだけで合格できる」体験を提供する試験対策ハブ。Obsidian（ステージング）→ doboku-note（プロダクション）→ PWA 過去問アプリ（資格別 PWA × 共通エンジン）の3層。真実源は CLAUDE.md と `docs/strategy/02_設計思想.md`。

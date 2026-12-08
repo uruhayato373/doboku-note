@@ -27,7 +27,7 @@ title: 計測・検証事故の記録
 
 - 症状: 夜間の全件 E2E が 1,402 件中 1 件だけ落ち（`e2e/desktop.spec.ts`・右の欄の下の AdSense の枠数）、自動 Issue #1708 が立って `deploy:main` が止まった。画面は正しく、#1706 で枠の決まり（2,500px ごと・最大 3 → 624px で 1 枠目・以降 1,000px ごと・最大 40）を変えたのに、検査が CSS の式を写したまま古かった。
 - 根本原因: (1) デザインの数値を検査に写していた。(2) その spec は PR の E2E に入っておらず、変えた PR では落ちなかった。(3) 夜間の失敗は種類を問わずデプロイを止めた。直近 30 回の夜間の失敗 5 回は、確認できた範囲ですべて検査の期待値・設計の問題で、画面が壊れた失敗は 0 件。
-- 是正（2026-11-23）: デザイン由来の確認にタグ `@layout` を付けて夜間は別の段で回し、失敗は channel `e2e-layout-nightly`（`deploy:main` を止めない）。デザインの数値は検査に写さず不変条件だけを見る。PR の E2E に `desktop.spec`・`ad-coverage.spec` を足した。正本は `.github/workflows/e2e.yml` と `docs/operations/12_Playwright_E2E導入設計.md`。
+- 是正（2026-11-23）: デザイン由来の確認にタグ `@layout` を付けて夜間は別の段で回し、失敗は channel `e2e-layout-nightly`（`deploy:main` を止めない）。デザインの数値は検査に写さず不変条件だけを見る。PR の E2E に `desktop.spec`・`ad-coverage.spec` を足した。正本は `.github/workflows/e2e.yml` と `docs/operations/05_Playwright_E2E導入設計.md`。
 - 教訓: 見た目の値を変える PR では、`git grep` で検査がその値を写していないかを見る。写すなら、真実源（CSS・設定）から読む。
 
 ## 2026-11-17 — 隠れたブラウザの画面で AdSense の枠を「埋まらない」と判断し、枠を畳む修正が本番の広告を消した

@@ -1,6 +1,6 @@
 # 建築施工管理技士（1級・2級）note コンテンツ計画（2026-11-04 策定・DN-0892 の調査）
 
-> 位置づけ: `docs/strategy/06_多資格展開戦略.md` の 2026-11-04 判断（建築を候補から active へ昇格）と、`docs/strategy/04_収益化戦略.md` 方針 4（展開できる商品をすべて展開する）に基づく商品案。無料ガイド 3 本は公開済み（`content/site/building-construction/`・DN-0342）。公開の期日は DN-0892 のとおり 2027-07-31。価格は案で、実価格・公開状態の正本は `config/products.json` と `src/lib/note-magazines.ts`（登録は制作カードで行う）。受験者数は `config/exam-stats.json`（R7 第二次: 1級 18,160 人・2級 18,320 人）。
+> 位置づけ: `docs/strategy/05_多資格展開戦略.md` の 2026-11-04 判断（建築を候補から active へ昇格）と、`docs/strategy/03_収益化戦略.md` 方針 4（展開できる商品をすべて展開する）に基づく商品案。無料ガイド 3 本は公開済み（`content/site/building-construction/`・DN-0342）。公開の期日は DN-0892 のとおり 2027-07-31。価格は案で、実価格・公開状態の正本は `config/products.json` と `src/lib/note-magazines.ts`（登録は制作カードで行う）。受験者数は `config/exam-stats.json`（R7 第二次: 1級 18,160 人・2級 18,320 人）。
 
 ## 0. 判断の契約（共通事業方針）
 

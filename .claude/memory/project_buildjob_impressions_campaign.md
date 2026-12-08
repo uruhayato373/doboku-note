@@ -22,7 +22,7 @@ metadata:
 ## 統合: 高意図 slug 優先スプリント（旧 buildjob_sprint_2026_07・2026-07-14）
 - 高意図キャリア slug（真実源 `HIGH_INTENT_CAREER_SLUGS`＝`src/config/affiliate-creatives.ts`・現在36）はキャンペーン中だけ建設JOBs A/B から除外し BuildJob 100% 固定（`isKensetsuJobsArmEffective`）。**9/1 に `isCampaignActive()`=false で slug ハッシュ A/B へ自動復帰＝コード削除不要。**判定はサイドバー/記事末/本文中間の3面共有＝1ページ1ピクセル維持。`resolveBuildJobCopy(slug)` が訴求を「資格・経験で狙える求人/年収相場を確認」へ（景表法リスクの数値＝163万/50,529人/4.8は**恒久不掲載**）。`npm run report-buildjob-affiliate` で面別/EPC 集計。
 - GA4 `event_label`（CTA label）は 2026-07-07 登録済み（遡及なし）。by-label が `(not set)` だったのは取得期間が登録日より前だっただけ→07-07 以降で再取得すれば面別に分解される。
-- 真実源 `docs/operations/09_BuildJob収益最大化スプリント.md`（2026-09-08 から旧記録。現行の配置は affiliate-operations.md）。9/1 以降は GKS/建設JOBs/BuildJob の EPC 実績（A8 成果÷GA4 by-label クリック・~2026-09 判定）で再配分。note 有料商品とのカニバリ回避のため学習意図は対象外。
+- 真実源 `docs/operations/04_BuildJob収益最大化スプリント.md`（2026-09-08 から旧記録。現行の配置は affiliate-operations.md）。9/1 以降は GKS/建設JOBs/BuildJob の EPC 実績（A8 成果÷GA4 by-label クリック・~2026-09 判定）で再配分。note 有料商品とのカニバリ回避のため学習意図は対象外。
 
 ## 統合: 競合 genba-career.com（旧 competitor_genba_career・2026-08-24 実読）
 運営者ペルソナが唯一正面から重なる競合（RION＝地場コンサル→公務員→発注者支援・RCCM保有・技術士受験中・71記事・有料なし）。ビルドジョブ（A8・当時の公開 EPC 942 円・2026-09-08 検証で 319.52 円）を同一キーワードに置き成果を直接取り合う。

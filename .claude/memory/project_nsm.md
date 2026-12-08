@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-2026-09-27 に運営者が NSM を「月間オーガニック検索流入ユーザー（organicUsers）」から **手数料等控除後の月の受取額（`netReceipts`）** へ切り替え、全体目標を **月 ¥100,000** と決めた。ツリーと追加 KPI は `docs/strategy/15_KPIツリー.md`、機械正本は `config/business-direction.json` の `northStar`。
+2026-09-27 に運営者が NSM を「月間オーガニック検索流入ユーザー（organicUsers）」から **手数料等控除後の月の受取額（`netReceipts`）** へ切り替え、全体目標を **月 ¥100,000** と決めた。ツリーと追加 KPI は `docs/strategy/10_KPIツリー.md`、機械正本は `config/business-direction.json` の `northStar`。
 
 **Why:** organicUsers は大半が Bing（Google は月100クリック前後）で、売上の大半は note の中の検索・回遊で起きる。流入を頂点にすると売上と連動しない。受取額・費用・作業時間は 2026-09 時点で一度も計測されていなかった。
 
@@ -15,7 +15,7 @@ metadata:
 `data/experiments.json` が唯一の真実源。NSM／実験／GSC／インデックス／「昨日の続き」等の文脈、または open question の「次何する？」では先にこれを Read し、`status==='running'` の `pending_user_actions` を surface、`next_check_date` 到来なら `/weekly-improve` の measure を提案。期限 surfacer は `npm run check-experiment-due -- --json` の1本（判定は `scripts/lib/experiment-due.mjs`・旧 check-experiments-due は削除・DN-0252）。週次レビューはこの JSON を転記するだけで手で期限計算しない。
 
 ## 統合: 領域モデル（旧 domain_model・2026-09-26）
-事業を8領域（戦略/計画/商品/アフィリエイト/サイト/SNS/教材/管理）で束ねる。正本 `config/domains.json`、考え方 `docs/strategy/14_領域モデル.md`。
+事業を8領域（戦略/計画/商品/アフィリエイト/サイト/SNS/教材/管理）で束ねる。正本 `config/domains.json`、考え方 `docs/strategy/09_領域モデル.md`。
 - **Why:** 収益拡大の打ち手が多く、同じ分類で優先順位とスケジュールを持つため。ユーザーはエージェント・スキル・文書まで同じ領域で整理することを求めた。
 - **How to apply:** 新スキル/エージェントは frontmatter `domain:` 必須、新しい docs/reference は domains.json `documents` に割当、backlog カードは `[領域:]` 必須（check-domains / check-backlog-schema が止める）。置き場（ディレクトリ）は作業の種類で決め、領域のためには移さない。横断視点（計測・品質・動線）は独立領域にせず対象領域へ割り振る。年間計画 annual.md は四半期×領域で日付・受験者数を書かない。
 

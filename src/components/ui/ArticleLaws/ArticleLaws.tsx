@@ -2,7 +2,7 @@
  * 記事末尾の「この記事の根拠法令」カード（DN-0731）。
  *
  * 記事の本文の e-Gov 法令検索へのリンクから、引いている法令と条を集めて並べる（src/lib/egov-links.mjs の articleLaws）。
- * 法令の分類はタグで作らない（付け忘れと手入れが要る・docs/strategy/05_情報アーキテクチャ.md「法令ページ」）。
+ * 法令の分類はタグで作らない（付け忘れと手入れが要る・docs/strategy/04_情報アーキテクチャ.md「法令ページ」）。
  * 法令名は、法令ページ（/laws/・DN-0731）がある法令はそこへ、無い法令は e-Gov の法令のページへつなぐ（pageLinks）。条は e-Gov の条へ。
  * 法令ごとに、同じ法令を引く他の記事（他の資格・実務を先に）を並べる（siblings。src/lib/article-end-wiring.ts の
  * resolveLawSiblings が選ぶ）。計測は記事の一覧だけを data-cta="nav"（label law-siblings）で囲む（e-Gov への外部リンクは数えない）。

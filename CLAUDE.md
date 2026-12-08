@@ -4,7 +4,7 @@
 
 ## プロジェクトコンテキスト
 
-**設計思想** — ユーザーが「ここだけで合格できる」体験を資格ごとに提供する試験対策ハブ。Obsidian（ステージング）→ doboku-note（プロダクション）→ PWA 過去問演習アプリ（資格別 PWA × 共通エンジン）の流れでコンテンツを管理。収益の柱は `docs/strategy/04_収益化戦略.md`。詳細: `docs/strategy/02_設計思想.md`、`docs/strategy/01_プロダクト戦略.md`、`docs/products/06_PWA過去問アプリ設計方針.md`
+**設計思想** — ユーザーが「ここだけで合格できる」体験を資格ごとに提供する試験対策ハブ。Obsidian（ステージング）→ doboku-note（プロダクション）→ PWA 過去問演習アプリ（資格別 PWA × 共通エンジン）の流れでコンテンツを管理。収益の柱は `docs/strategy/03_収益化戦略.md`。詳細: `docs/strategy/02_設計思想.md`、`docs/strategy/01_プロダクト戦略.md`、`docs/products/01_PWA過去問アプリ設計方針.md`
 
 **事業の判断基準** — 「図で理解し、過去問で確かめ、答案に活かす。」資格×学習段階の課題を軸に、正確な教材、note/ココナラ販売、受取・費用・運営時間まで確認する。判断理由の正典は `docs/strategy/01_プロダクト戦略.md`、重点資格・KPI定義の機械SSOTは `config/business-direction.json`。管理画面 `/metrics/business` と SEO・週次/月次レビュー・戦略エージェントはこの設定を参照する。計測/目標/判断は `data/business/records/` に追記、改善状態は既存 `experiments.json`、単発実装はbacklog。図数・記事数・順位だけを成功にせず、欠測を0や利益へ変換しない。手順は `.claude/knowledge/reference/business-review.md`、週次は `/weekly-review`、月次は `/monthly-review`。 共通原則は[共通事業方針](.claude/shared-policy/POLICY.md)(管理画面は「戦略」→「方針」)と[個別適用](.claude/shared-policy/application.json)。企画・収益化・週次/月次計画の前に読み、判断契約を出力へ反映する。正本はこのリポジトリではなくObsidian vaultの`memos/共通事業方針SSOT.md`。写しは手編集せず policy:check / policy:sync を使う。詳細は`.claude/rules/shared-business-policy.md`。<!-- doc-ref:ignore -->
 
@@ -24,7 +24,7 @@ docs/                        # 人が読む恒久文書（strategy / editorial /
 scripts/ tools/admin-app/    # 検査・自動化スクリプト／運営管理画面（ローカル専用・npm run admin）
 ```
 
-**URL**: 公開 URL は検索意図別に `/exam/`（資格試験）・`/practice/`（土木施工実務）・`/standards/`（共通仕様書・実務参考資料）・`/laws/`（法令の解説）・`/topics/`（横断トピック）へ分割する。旧 `/docs/*` は対応する正規 URL へ 1 対 1 で恒久転送。詳細 → [05_情報アーキテクチャ.md](docs/strategy/05_情報アーキテクチャ.md)
+**URL**: 公開 URL は検索意図別に `/exam/`（資格試験）・`/practice/`（土木施工実務）・`/standards/`（共通仕様書・実務参考資料）・`/laws/`（法令の解説）・`/topics/`（横断トピック）へ分割する。旧 `/docs/*` は対応する正規 URL へ 1 対 1 で恒久転送。詳細 → [04_情報アーキテクチャ.md](docs/strategy/04_情報アーキテクチャ.md)
 
 **頻用コマンド**（ほかは `npm run cmd -- <語>` で探す。用途と罠は冒頭コメント）
 

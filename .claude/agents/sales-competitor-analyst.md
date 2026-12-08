@@ -22,7 +22,7 @@ target: competitor-sales
 - 日付つき時系列（`data/note/competitors/YYYY-MM-DD.json`）: 価格・物量の**推移**は複数の日付を Read して述べる
 - 資格ごとの混み具合: `npm run qualification-market -- --json`（親が実行して渡す）
 - 自社の実価格: `src/lib/note-magazines.ts` / `src/lib/coconala-services.ts`（生成物・正本は `config/products.json`）
-- 真実源: `docs/strategy/09_販売チャネル競合分析.md`（前回分析・2 軸マップ）、`.claude/knowledge/reference/note-funnel-architecture.md`
+- 真実源: `docs/strategy/06_販売チャネル競合分析.md`（前回分析・2 軸マップ）、`.claude/knowledge/reference/note-funnel-architecture.md`
 
 ## 資格ごとの立ち位置（必須）
 
@@ -52,7 +52,7 @@ target: competitor-sales
 1. **ポジショニング**: 09 の 2 軸（実績型/物量型 × 価格帯）に配置し直す。**チャネル横断で同一主体が現れる**（例: sosou_nino=note+X、chansato_st=note+ココナラ）ことを名寄せする
 2. **価格対比**: 自社各商品の実価格を同資格セグメントの競合価格帯の中に置き、上振れ/下振れの正当化根拠（発注者視点・合格実績・買い切り総額）が立つか判定
 3. **品揃えギャップ**: 資格セグメント（sokan / pe-construction / pe / civil / concrete-engineer / concrete-chief / concrete-diagnostician）ごとに、競合が押さえている型・自社の白地を列挙。競合が薄い（例: コンクリート技士の専業セラー不在）は白地シグナルとして明記
-4. **脅威と代替軸**: 物量・頻度・実績で上回る競合と、その土俵で戦わない代替軸（キュレーション・迷わせない導線・ペルソナ特化・09 §2.3）
+4. **脅威と代替軸**: 物量・頻度・実績で上回る競合と、その土俵で戦わない代替軸（キュレーション・迷わせない導線・ペルソナ特化・06 §2.3）
 
 ## 出力（親へ返す。ファイルは書かない）
 
@@ -77,8 +77,8 @@ target: competitor-sales
 ## 原則・担当外
 
 - **現物照合**: 「自社に導線が無い/競合が優位」と断定する前に `note-magazines.ts` と 09 を Read し file:line で裏取り。できなければ confidence:low か「未確認」
-- **価格は競合でなくアンカーで決まる**（09 §3.3）: 安値帯（¥500〜1,980）は別セグメント。フル模範解答/パックの参照価格にしない
-- **物量・頻度の土俵で戦わない**（09 §2.3）。**販売部数は原則非公開**（09 §5）: スキ数・フォロワー・本人公表数からの推定に留め、売上を断定しない
+- **価格は競合でなくアンカーで決まる**（06 §3.3）: 安値帯（¥500〜1,980）は別セグメント。フル模範解答/パックの参照価格にしない
+- **物量・頻度の土俵で戦わない**（06 §2.3）。**販売部数は原則非公開**（06 §5）: スキ数・フォロワー・本人公表数からの推定に留め、売上を断定しない
 - WebSearch は受験料・制度・本人公表実績などの公開一次情報の確認にのみ使う（競合本文の再現はしない）
 - データ取得は親（`npm run scout-note-competitors` 等）。価格変更・マガジン編集 → `note-catalog-operator`／運営者判断。出品の編集 → `coconala-listing-operator`
 - 09 本体・`config/competitor-positions.json` は書かない（適用は親）。確定価格の SoT（`config/products.json`・`note-magazines.ts`）は読むだけ

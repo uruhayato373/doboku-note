@@ -2,7 +2,7 @@
 /**
  * report-buildjob-affiliate.mjs — BuildJob（＋競合転職案件）のアフィリ クリック/EPC 週次レポート
  *
- * BuildJob 収益最大化スプリント（docs/operations/09_BuildJob収益最大化スプリント.md）P2。
+ * BuildJob 収益最大化スプリント（docs/operations/04_BuildJob収益最大化スプリント.md）P2。
  * 「どの面（サイドバー/記事末/本文中間/hub）が・どのページが BuildJob クリックを生んでいるか」を
  * オフラインで 1 レポートにまとめ、A8 成果スナップショットと突合して推定 EPC（報酬/クリック）を出す。
  * 期間中（〜2026-08-31）は civil 全ページが BuildJob 100% のため、面別クリックの伸びを毎週追える。

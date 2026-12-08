@@ -253,7 +253,7 @@ const textExtensions = new Set([".md", ".mdx", ".json", ".ts", ".mjs"]);
 // 主張なので、実在しなくなった瞬間に除外自体が誤りになる。
 const PATH_LITERAL_ROOTS = [
   { glob: "content/sources/textbook", startsWith: "コンクリート主任技師20", why: "content/sources/textbook/コンクリート主任技師20xx" },
-  { glob: "docs/marketing", startsWith: "09_YouTube戦略_コンクリート技士", why: "docs/marketing/09_YouTube戦略_コンクリート技士・主任技士.md" },
+  { glob: "docs/marketing", startsWith: "08_YouTube戦略_コンクリート技士", why: "docs/marketing/08_YouTube戦略_コンクリート技士・主任技士.md" },
 ];
 function walk(dir) {
   return listFiles(dir, {

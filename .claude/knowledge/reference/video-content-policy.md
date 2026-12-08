@@ -4,7 +4,7 @@ title: 動画コンテンツ運用ポリシー
 
 # 動画コンテンツ運用ポリシー
 
-動画パックを生成・検査・派生・照合するときに、エージェント、スキル、スクリプト、管理画面が共有する作業契約。事業判断と優先順位は [動画コンテンツ運用設計](../../../docs/marketing/06_動画コンテンツ運用設計.md) を参照する。
+動画パックを生成・検査・派生・照合するときに、エージェント、スキル、スクリプト、管理画面が共有する作業契約。事業判断と優先順位は [動画コンテンツ運用設計](../../../docs/marketing/05_動画コンテンツ運用設計.md) を参照する。
 
 機械可読の契約（enum・状態遷移・UTM・尺・逐語 window）は `config/video-content.json` が SSOT。checker（`npm run check-video-content`）・fixture（`tests/fixtures/video-content/`）・将来の admin parser はこの config を読む。本書と config がずれたら config 側の `updated` を進めて両方を同一 commit で直す。
 
@@ -16,7 +16,7 @@ title: 動画コンテンツ運用ポリシー
 | 派生制作物 | 既存の `content/sns/{instagram,x,youtube}/` | 各チャネルpolicyに従う入力 |
 | 公開・照合状態 | コンテンツ台帳 `content/registry/`（YouTube は 2026-10-09 に切り替え済みの正本）。写しの `video-content-status.json` は 2026-10-09 に消した。既存動画パックの読み手・書き手は `scripts/lib/registry-video-state.mjs` の入口（`loadVideoState`・`saveVideoState`）を通す。`revisionOf` 付き改訂行はこの投影の対象外で、専用の改訂投稿入力と台帳で管理し、既存publisherへ渡さない（Instagram のリールの状態は Instagram の台帳（`content/registry/publications/instagram/`）が正本で、`loadVideoState` の派生物の形には `instagramReel` を含めない。[content-registry.md](content-registry.md)） | URL、videoId、status、計測鮮度 |
 | 再生成可能バイナリ | Google Drive vault `制作物/動画レンダー/`（`video-render-artifact`。人しか使わない＝サイトも CI も読まない。真実源 [asset-storage-policy.md](asset-storage-policy.md) §1） | mp4、wav、字幕、frame、生成済み画像 |
-| 戦略・判断 | `docs/marketing/06_動画コンテンツ運用設計.md` | 優先順位、KPI、段階実装 |
+| 戦略・判断 | `docs/marketing/05_動画コンテンツ運用設計.md` | 優先順位、KPI、段階実装 |
 | 動画の型と採否・自社チャンネル | `config/youtube-formats.json`（台帳 `config.youtube-formats`） | 型（単論点・図解・総まとめ・一問一答 等）の status・尺・送り先・根拠・判断カード |
 | チャンネルの数値の記録 | `data/youtube/own-videos/{date}.json`（月次・`npm run youtube-own-metrics`・毎月 1 日 JST に `youtube-own-metrics.yml` が回す。止まると `check-youtube-own-freshness` が ops で鳴る）・`data/youtube/analytics/{date}.json`（28日窓・`npm run youtube-analytics`）・`data/youtube/competitors/{date}.json`（四半期・`npm run scout-youtube-competitors`） | 一覧の累計再生・尺、Analytics APIの平均視聴時間・視聴率・流入元・維持率曲線（動画ごとの `retention`・場面への重ね方は §計測、`npm run youtube-retention-summary`）、競合の再生中央値と前回比。Analytics はOAuth検証後にCIを有効化する。サムネイルのインプレッション・CTRはAnalytics APIで取得できないため別の取得元が要る |
 
@@ -143,7 +143,7 @@ compare の本文は 36px 未満にしない（収まらなければ例外で止
 
 全場面の意匠確認は `node scripts/youtube/video-scene-sheet.mjs <packId>`（先に `render-longform`）で行う。render-manifest の採用PNGだけを順に並べ、表紙を含む場面数 `N/N` と各画像SHAが一致しないと停止する。確認時はコマンドが返したパス、または台帳の `scene-sheet` 素材が指すSHA付きファイルを開く。同じpreviewフォルダに残る古い `scene-sheet-13.jpg` 等をファイル名だけで選ばない。1枚目と残り全場面の意匠を確認し、10秒間隔のコンタクトシートは画面遷移用に使う。`npm run media -- preview --pub <公開ID> --commit` は全場面シートも `scene-sheet` 素材として台帳とローカル素材へ登録し、続く `npm run media -- sync --work <資格>/<作品> --commit` でDriveへ保存する。
 
-公開前の画面確認は `npm run video-preview-sheet -- --pack-dir <パック>`（先に `render-longform --skip-tts`。台帳の公開 ID から回すときは `npm run media -- preview --pub`）で行う。数値（冒頭の表紙の秒数・直前と同じ画面・20秒以上同じ画面が続く箇所）は `render-manifest.json` と PNG だけで出るので動画も ffmpeg も要らず、ffmpeg が無いと無音プレビューとコンタクトシートは作れず exit 2（検査不成立）になる。閾値は `config/video-content.json` の `visualCheck`。手で回すときは、先に全場面シートの `N/N` と1枚目の表紙・残り全画像を確認する。続いて `--skip-tts` の PNG と字幕から設計尺どおりの無音プレビューを作り、10秒ごとに1枚切り出したコンタクトシートで画面遷移を確認する（下のコマンド。`<dir>` は `.tmp/video-render/{packId}`。設計尺は台本の長さからの見積もりで、音声付きの実尺とは異なる。Mac の Homebrew 版 ffmpeg は libass を持たず `ass` フィルタが無いので、`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg` を使う）。見るのは、冒頭10秒以内に表紙から本題へ移るか、同じ画面が20秒以上続かないか、文字のはみ出し・語の途中での改行・吹き出しと人物の重なりがないか。試作の比較（10秒ごとの比較で直前と同じ画面だった回数は、旧形式40回中32回、図解版19回中2回）と競合の画面分析は [07c](../../../docs/marketing/07c_YouTube競合動画の画面分析_2026-10.md)。
+公開前の画面確認は `npm run video-preview-sheet -- --pack-dir <パック>`（先に `render-longform --skip-tts`。台帳の公開 ID から回すときは `npm run media -- preview --pub`）で行う。数値（冒頭の表紙の秒数・直前と同じ画面・20秒以上同じ画面が続く箇所）は `render-manifest.json` と PNG だけで出るので動画も ffmpeg も要らず、ffmpeg が無いと無音プレビューとコンタクトシートは作れず exit 2（検査不成立）になる。閾値は `config/video-content.json` の `visualCheck`。手で回すときは、先に全場面シートの `N/N` と1枚目の表紙・残り全画像を確認する。続いて `--skip-tts` の PNG と字幕から設計尺どおりの無音プレビューを作り、10秒ごとに1枚切り出したコンタクトシートで画面遷移を確認する（下のコマンド。`<dir>` は `.tmp/video-render/{packId}`。設計尺は台本の長さからの見積もりで、音声付きの実尺とは異なる。Mac の Homebrew 版 ffmpeg は libass を持たず `ass` フィルタが無いので、`/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg` を使う）。見るのは、冒頭10秒以内に表紙から本題へ移るか、同じ画面が20秒以上続かないか、文字のはみ出し・語の途中での改行・吹き出しと人物の重なりがないか。試作の比較（10秒ごとの比較で直前と同じ画面だった回数は、旧形式40回中32回、図解版19回中2回）と競合の画面分析は [06c](../../../docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md)。
 
 ```bash
 node -e 'const d=process.argv[1],m=require(`./${d}/render-manifest.json`),L=m.scenes.map(s=>`file img/${s.png}\nduration ${s.designSec}`);L.push(`file img/${m.scenes.at(-1).png}`);console.log(L.join("\n"))' <dir> > <dir>/preview.txt
@@ -367,7 +367,7 @@ ThreadsはX本文の機械的な複製先にしない。packから「質問」�
 - schema/状態/ゲート変更: 本書、fixture、checker、管理画面parser
 - 新agent・新skill: `npm run build-capability-index`（一覧は生成物）
 - 新チャネル派生: `content/sns/README.md` と各channel policy
-- 戦略・KPI変更: `docs/marketing/06_動画コンテンツ運用設計.md`
+- 戦略・KPI変更: `docs/marketing/05_動画コンテンツ運用設計.md`
 
 ### 確認済みPNGを使うカバー
 

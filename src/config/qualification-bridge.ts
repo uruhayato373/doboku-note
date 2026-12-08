@@ -4,7 +4,7 @@
  * なぜ要るか: `/practice/`・`/standards/` の読者は業務の悩みで検索して来ており、資格を意識していない。
  *   実務記事は本文に試験文脈を入れない規約（exam-content-policy「土木施工の実務」）なので、
  *   本文の外（記事末）に 1 枚だけ「いまの業務経験は資格に使える」ことを示し、立場別の入口へ送る。
- *   方針の真実源: docs/strategy/13_土木公務員SEO戦略2026-08.md「非受験層を受験者へ育てる導線」。
+ *   方針の真実源: docs/strategy/08_土木公務員SEO戦略2026-08.md「非受験層を受験者へ育てる導線」。
  *
  * 計測: カード root の data-cta="qualification-bridge" で表示（qualification_bridge_impression・label=card）、
  *   各リンクの data-cta-label=key でクリック（qualification_bridge_click・label=key）を送る。

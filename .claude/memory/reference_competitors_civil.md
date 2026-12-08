@@ -13,7 +13,7 @@ metadata:
 | 過去問ドットコム | kakomonn.com | Webクイズ+解説。13年分。50資格横展開でSEO強い |
 | 施工管理ドットコム | sekou-kanri.com | PDF配布18年分（最大）。法人講座。解説なし |
 | どぼくじら | dobokujira.com | PDF配布17年分。暗記ファイル販売・記述添削 |
-| ちゃんさと/土木LIBRARY | chansato.com | PDF+Web解説10年分。著者権威性あり。**YouTube @chansato8(1.34万)→ココナラ添削995件の最大手**。全チャネル動線は docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md（2026-09-23 実測） |
+| ちゃんさと/土木LIBRARY | chansato.com | PDF+Web解説10年分。著者権威性あり。**YouTube @chansato8(1.34万)→ココナラ添削995件の最大手**。全チャネル動線は docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md（2026-09-23 実測） |
 | 施工管理求人.com | sekou-kyujin.com | Webクイズ抜粋。転職エージェント連携 |
 | 施工管理合格ネット | sekou-net.jp | 有料動画講座 |
 
@@ -93,7 +93,7 @@ metadata:
 
 ## 競合YouTube動画の映像解析の手順と罠
 
-2026-09-23 のちゃんさと全131本分析（成果は docs/marketing/07b_販売動線分析_ちゃんさと_2026-09.md）で確立した手順と罠。
+2026-09-23 のちゃんさと全131本分析（成果は docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md）で確立した手順と罠。
 
 - **動画DLは既存 yt-dlp では 403**: /opt/homebrew/bin/yt-dlp は agent-reach の venv（~/.agent-reach-venv）の 2026.06.09 で、メタデータ・字幕は取れるが映像 DL は 403（SABR/PO token）。node@20 は yt-dlp が unsupported 扱い。**deno を brew で入れ（2026-09-23 導入済み）、最新 yt-dlp を別 venv に入れて `--js-runtimes deno`** で通る。agent-reach の venv は触らない。それでも 403 が数%出るので失敗分は再実行。
 - **シーン検出は `-skip_frame nokey` だと0件**（白背景スライドは差分が小さい）。`fps=1,scale=320:-2,select='gt(scene,0.08)'` のフルデコードで1本2〜3秒。
