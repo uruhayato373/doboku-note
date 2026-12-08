@@ -11777,6 +11777,129 @@
       "commit": "bbc28c6f290b",
       "verification": "本番 curl で r07-water-supply の <main を確認・EXP-056 の actions に判定の時期を記録",
       "note": "流入上位 30 ページを機械で点検（対象 30・検査 30）し、行き先の無かった技術士一次 上下水道の過去問 8 本にリンクを追加（PR #1886・本番 589e2ddf6）。判定は EXP-056 に記録（2027 年の試験期に前年同期と比較）"
+    },
+    {
+      "id": "DN-1318",
+      "at": "2026-12-08",
+      "task": "develop 夜間 Lighthouse が 11/26 から閾値割れ（#1769）の原因を突き止める",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "原因は一時的な閾値割れで、夜間の Lighthouse CI 自体が検知の仕組み"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ce04d7f71bb6",
+      "verification": "gh issue view 1769 が CLOSED・gh run list の scheduled 4 連続 success",
+      "note": "棚卸し: Issue #1769 は閉じており、定期の Lighthouse CI が 4 回続けて成功"
+    },
+    {
+      "id": "DN-1399",
+      "at": "2026-12-08",
+      "task": "Lighthouse CI 経由の古い glob（Dependabot #131）を片付ける",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ce04d7f71bb6",
+      "verification": "gh api dependabot/alerts で open 0 件",
+      "note": "棚卸し: Dependabot 警告 #131 は fixed、未解決の警告 0 件"
+    },
+    {
+      "id": "DN-1320",
+      "at": "2026-12-08",
+      "task": "期限の来た実験 22 件の裁定を運営者に諮る",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ce04d7f71bb6",
+      "verification": "data/business/experiments.json の 22 件の status と next_check_date を照合",
+      "note": "棚卸し: 22 件はすべて判定済みか、判定日が先の実行中（12/8 に EXP-049〜051 を裁定）"
+    },
+    {
+      "id": "DN-0990",
+      "at": "2026-12-08",
+      "task": "建設行政の体系の穴を埋める（新規 3 章・法令ページ 2 本・既存 5 章の補強）",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ce04d7f71bb6",
+      "verification": "check-content-series PASS（違反 0・骨子 89 本を実検査）・4 commit が origin/main の祖先",
+      "note": "棚卸し: 新規 3 章・法令 2 本・補強 5 章の commit が main にある"
+    },
+    {
+      "id": "DN-0186",
+      "at": "2026-12-08",
+      "task": "Windows端末のR2・Google Drive接続を整え、クラウド実体監査を成立させる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "端末の資格情報の未設定が原因で、resources:cloud が検査不成立を非 0 で知らせる"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ce04d7f71bb6",
+      "verification": "npm run resources:cloud exit 0",
+      "note": "棚卸し: resources:cloud が exit 0 で、Drive の実体照合が verified。運用は Mac に集約済み"
+    },
+    {
+      "id": "DN-0861",
+      "at": "2026-12-08",
+      "task": "転送の見直し: 2026-08-22 の旧 /docs・/category → 正規 URL の転送を外せるか判断する",
+      "tier": "low",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "棚卸し（2026-12-08・運営者の承認）で DN-0860 へ統合した。対象と見直し時期（2027-09）は DN-0860 の一覧に移した"
+    },
+    {
+      "id": "DN-0862",
+      "at": "2026-12-08",
+      "task": "転送の見直し: 2026-09〜10 の GSC 404 の救済ルールを外せるか判断する",
+      "tier": "low",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "棚卸し（2026-12-08・運営者の承認）で DN-0860 へ統合した。対象と見直し時期（2027-10）は DN-0860 の一覧に移した"
+    },
+    {
+      "id": "DN-0863",
+      "at": "2026-12-08",
+      "task": "転送の見直し: 2026-10-26 の基準類の逐語ページ part-NN の転送を外せるか判断する",
+      "tier": "low",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "棚卸し（2026-12-08・運営者の承認）で DN-0860 へ統合した。対象と見直し時期（2027-11）は DN-0860 の一覧に移した"
+    },
+    {
+      "id": "DN-1080",
+      "at": "2026-12-08",
+      "task": "答案の骨子の図を入れた道路の設問ページ 3 本と入れていないページを比べ、図を広げるかを決める",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "棚卸し（2026-12-08・運営者の承認）で DN-1061 へ統合した。図の比較は DN-1061 のやること 4 に移した"
+    },
+    {
+      "id": "DN-1316",
+      "at": "2026-12-08",
+      "task": "土曜の収集で、doboku-note のプロファイルを使う Chrome が残っていると 8 段が起動を見送って失敗する",
+      "tier": "high",
+      "kind": "不具合",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "棚卸し（2026-12-08・運営者の承認）で DN-0819 へ統合した。修正は PR #1869 でマージ済みで、起動見送り 0 件の確認は DN-0819 の段ごとの確認に移した"
     }
   ]
 }
