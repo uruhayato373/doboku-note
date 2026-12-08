@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h29-sanitary-engineering",
+  "year": "H29",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 16,
+    "issues": [
+      "Ⅲ-22: 解説の✅/❌が逆（「用いられない」肢1が✅、他が❌）→肢1のみ❌、肢2〜5を✅"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典16ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・数式（Ⅲ-9の表・Ⅲ-14の式を含む）に不一致がないことを確認した。Ⅲ-22の✅/❌を直し、Ⅲ-4肢5・Ⅲ-26肢2・Ⅲ-27・Ⅲ-34肢5の解説を一次情報の範囲に合わせて直した。"
+  }
+}
