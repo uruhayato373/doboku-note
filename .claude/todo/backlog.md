@@ -1992,13 +1992,6 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 完了条件: 3 画面の表示が子プロセスを起動しないこと（コードで確認）と、表示内容が変わらないこと。
 
 
-### [DN-1371] OGP のタイトルの収まり検査が、生成側と違う分け方で文字数を測る
-タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02]
-
-要約: OGP のタイトルの分割を生成と検査で 1 実装にし、検査値を実画像と一致させる。
-起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`scripts/checks/check-ogp-title-fit.mjs:55,71` の deriveMain は、`scripts/ogp-create/ogp-create.mjs:80,328-331` の deriveTitleParts が持つ typeLabel の除去と 3 行超えの折り直しを持たない。MAIN_FONT_TABLE と SAFE_W も 2 か所にある。
-やること: `scripts/ogp-create/lib/` に分割とフォント表を出し、両方から使う。
-完了条件: 検査と生成が同じ関数を使い、既存の OGP で検査の結果が変わらないか、変わった分を確認して記録する。
 
 
 ### [DN-1369] 売上の資格の分類と KDP の対象判定を 1 か所に寄せる
@@ -2010,13 +2003,6 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 完了条件: 同じ月の売上を channel-economics と qualification-market で分類して資格ごとの合計が一致することをテストで確かめる。
 
 
-### [DN-1367] 試験後の文言の締切が、モジュールの読み込み時刻で固定される
-タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
-
-要約: offsite-cta の締切の文言を、表示判定と同じ now で作るようにする。
-起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。`src/lib/offsite-cta.ts:118,125,127,181,190-191` は OFFSITE_RULES の定数の中で `withTensakuDeadline` を既定の now で評価し、文字列に固定する。`resolveOffsiteCta` の now は表示の可否にしか効かず、テストで now を渡しても文言が変わらない。静的ビルドではビルド時刻で一貫するので実害は小さい。
-やること: 文言を resolveOffsiteCta の中で now から作る。
-完了条件: now を変えたテストで文言が変わることを確かめる。
 
 
 ### [DN-1366] サイト内検索とページの旧 slug 探索の無駄な全件処理を減らす
@@ -2028,13 +2014,6 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 完了条件: 検索の結果と並びが変わらないこと（既存テスト）と、build 時間の前後を記録する。
 
 
-### [DN-1365] UI の中に写された外部リンクの rel・旧 URL の解決・FAQ の正規化を lib に寄せる
-タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-02]
-
-要約: コンポーネントごとに写された 3 つの変換を共通部品に寄せる（note の参照元が消える不具合を含む）。
-起点: 2026-12-02 の初回 /code-audit（Codex の意味監査 → code-audit-verifier の裏取りで confirmed）。(1) rel: 本文だけ `src/lib/external-link-rel.ts` を使い、ExternalReferences・InlineParts・SpecSheetList は `noopener noreferrer` を直書きしている。参考資料の note.com リンクは noreferrer で参照元が消える（例: pe-comprehensive-management/ipbes）。(2) `InlineParts.tsx:10-13` の resolveHref は旧 `/docs/<slug>` の # と ? を捨て、`content-routes.ts:139-148` の rewriteLegacyDocUrls と契約が違う。(3) FAQ の q/a 正規化が `DocPage.tsx:129-136` と `StructuredData.tsx:103-112` に同じ実装で 2 つある。
-やること: (1) 3 か所を externalLinkRel に寄せる。(2) resolveHref を rewriteLegacyDocUrls と同じ扱いにする。(3) `src/lib/doc-faqs.ts` に寄せる。
-完了条件: 直書きの rel が 0 件（grep）、FAQ の正規化が 1 実装、既存テストが通る。
 
 
 ### [DN-1351] RCCM の令和9年度の問題III の模範論文を、公開テーマに合わせて作る（展開を続ける）

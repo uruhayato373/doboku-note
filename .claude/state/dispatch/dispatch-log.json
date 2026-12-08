@@ -11982,6 +11982,45 @@
       "commit": "570df25e5811",
       "verification": "experiments.json の EXP-075・check-search-improvements PASS",
       "note": "blind-drill の説明の先頭を「ブラインド訓練とは」の定義に直し（seoTitle は 11/12 変更済み）、EXP-075 に基準値（8/567・1.4%・4.3 位）と判定日 2027-01-12 を記録"
+    },
+    {
+      "id": "DN-1367",
+      "at": "2026-12-08",
+      "task": "試験後の文言の締切が、モジュールの読み込み時刻で固定される",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "4ad6dd7a507b",
+      "verification": "tests/offsite-cta.test.mjs・PR #1889 の CI（test・build・audit）pass",
+      "note": "PR #1889 で締切の文言を now から作る関数にし、now を変えると文言が変わる回帰テストを足した"
+    },
+    {
+      "id": "DN-1371",
+      "at": "2026-12-08",
+      "task": "OGP のタイトルの収まり検査が、生成側と違う分け方で文字数を測る",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "4ad6dd7a507b",
+      "verification": "check-ogp-title-fit の前後比較・PR #1889 の CI pass",
+      "note": "PR #1889 で scripts/ogp-create/lib/ogp-title.mjs に寄せ、生成と検査が同じ関数を使う。guide 429 件の検査は NG 0 のまま、自動タイトル 4 件の文字サイズが変わった（どれも 56px 以上で合否は不変・PR 本文に記録）"
+    },
+    {
+      "id": "DN-1365",
+      "at": "2026-12-08",
+      "task": "UI の中に写された外部リンクの rel・旧 URL の解決・FAQ の正規化を lib に寄せる",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "4ad6dd7a507b",
+      "verification": "tests/site-lib-consolidation.test.mjs・PR #1889 の CI pass",
+      "note": "PR #1889 で 3 コンポーネントの rel を externalLinkRel に、resolveHref を rewriteLegacyDocUrls に、FAQ の正規化を src/lib/doc-faqs.ts の 1 実装に寄せた。対象 3 ファイルの直書き rel は 0"
     }
   ]
 }
