@@ -11708,6 +11708,23 @@
       "commit": "36567e041afd",
       "verification": "gsc-indexing-local 12/7・12/8 sent（develop の chore(gsc-local) commit）・#1743 closed",
       "note": "12/7・12/8 の実行が成功し Issue #1743 が閉じた。コードの変更なし"
+    },
+    {
+      "id": "DN-1298",
+      "at": "2026-12-08",
+      "task": "外部リンクの切れ 21 件（404・DNS 不在）を移転先へ差し替えるか外す（Issue #1475）",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-external-links"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "774b2857bc67",
+      "verification": "npm run check-external-links: 対象 5902 / 実検査 5692 / 切れ 0",
+      "note": "22 件を移転先・上位ページへ差し替え、5 件はリンクを外した（PR #1885・本番 337a6dfbe）"
     }
   ]
 }
