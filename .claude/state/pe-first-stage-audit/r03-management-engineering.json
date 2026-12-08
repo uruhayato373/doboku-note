@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r03-management-engineering",
+  "year": "R03",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 16,
+    "issues": [
+      "Ⅲ-22: 問題文の読点（$…$の範囲外の「、」）→原典どおり「，」（下表は，／であり，／のうち，／なお，）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典16ページを1問ずつ照合し、35問・175肢と図3点（q22・q23・q27）に欠け・答えの写り込みがないこと、公式正答35問との一致を確認した。Ⅲ-1・4・6・11・33・34・35の解説をJIS Z 8141・Z 26000・Q 9024の原文で裏取りして理由を具体化し、確かめられない言い切りを外した。"
+  }
+}
