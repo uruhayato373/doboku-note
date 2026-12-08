@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h28-sanitary-engineering",
+  "year": "H28",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T17:10:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問・175肢の問題文・選択肢・数値・記号・図(q6・q15)に食い違いがないことを確認した。Ⅲ-1の床面温度の解説とⅢ-10④の解説の言い回しのみ直した。✅/❌の機械照合の食い違い1問はⅢ-23（「影響が最も少ない」を否定文と誤判定）で、原稿は正しい。"
+  }
+}
