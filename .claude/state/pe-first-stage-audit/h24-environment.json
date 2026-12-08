@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h24-environment",
+  "year": "H24",
+  "sub": "environment",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないことを確認した（原典の誤記「ブロン―ブロンケ」「ほとんどにオゾン」「生息生育」は原典どおり）。Ⅳ-17は水質基準に関する省令の施行（平成16年4月）と経過措置終了（平成17年3月末）を厚生労働省通知で確認して解説に加え、Ⅳ-19の肢1とⅣ-24の解説を一次情報で確かめられない理由づけを外して書き直した。"
+  }
+}
