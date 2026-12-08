@@ -12021,6 +12021,19 @@
       "commit": "4ad6dd7a507b",
       "verification": "tests/site-lib-consolidation.test.mjs・PR #1889 の CI pass",
       "note": "PR #1889 で 3 コンポーネントの rel を externalLinkRel に、resolveHref を rewriteLegacyDocUrls に、FAQ の正規化を src/lib/doc-faqs.ts の 1 実装に寄せた。対象 3 ファイルの直書き rel は 0"
+    },
+    {
+      "id": "DN-1321",
+      "at": "2026-12-08",
+      "task": "「2級土木施工管理技士 2次試験 解答例」で競合する 3 ページの正規の受け皿を決めて整理する",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "e70f104b82f5",
+      "verification": "GSC page-query の 3 ページ比較・refresh-indexes",
+      "note": "GSC（11/05〜12/02）で「2級土木施工管理技士 2次試験 解答例」は /secondary/r08 が 2.1 位・50 クリック。正規は r08 とし、ガイドは title・shortTitle から「解答例」を外して「解答速報・見直し方・合格発表日」に寄せた（seoTitle は 11/01 に変更済み）。r08 からガイドへのリンク文も合わせた。r07 は「令和7年」付きの検索で別の意図なので現状維持。noindex はしない"
     }
   ]
 }
