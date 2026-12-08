@@ -59,6 +59,7 @@ import { affiliateSlotPreview } from '@/lib/affiliate-slot-preview.mjs';
 import type React from 'react';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { externalLinkRel } from '@/lib/external-link-rel';
+import { normalizeFaqs } from '@/lib/doc-faqs';
 import { docLatestAt, docModifiedAt } from '@/lib/doc-dates';
 
 
@@ -126,15 +127,6 @@ function toISOStringSafe(value: unknown): string | undefined {
   if (!value) return undefined;
   const d = new Date(value as string);
   return Number.isNaN(d.getTime()) ? undefined : d.toISOString();
-}
-
-function normalizeFaqs(faqs: DocMeta['faqs']) {
-  if (!Array.isArray(faqs)) return [];
-  return faqs.flatMap((faq) => {
-    const q = 'q' in faq ? faq.q : faq.question;
-    const a = 'a' in faq ? faq.a : faq.answer;
-    return q.trim() && a.trim() ? [{ q, a }] : [];
-  });
 }
 
 /** Metadata shared by the canonical exam/practice/standards route wrappers. */

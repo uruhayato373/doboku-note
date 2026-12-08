@@ -111,24 +111,27 @@ export function findDocByPublicPath(path: string): { slug: string; category: str
   return slug && category ? { slug, category } : null;
 }
 
+// 公開ルート → 旧 slug。索引の並びで最初の記事を採る（重複しても従来の線形探索と同じ結果）
+let byRouteKey: Map<string, string> | null = null;
+function routeKey(area: PublicArea, category: string, group: string | null, localSlug: string): string {
+  return [area, category, group ?? '', localSlug].join('\0');
+}
+
 export function findLegacySlugForPublicRoute(
   area: PublicArea,
   category: string,
   group: string | null,
   localSlug: string,
 ): string | null {
-  for (const [legacySlug, indexed] of Object.entries(docs)) {
-    const route = getPublicDocRoute({ slug: legacySlug, ...indexed } as DocMeta);
-    if (
-      route.area === area &&
-      route.category === category &&
-      route.group === group &&
-      route.localSlug === localSlug
-    ) {
-      return legacySlug;
+  if (!byRouteKey) {
+    byRouteKey = new Map();
+    for (const [legacySlug, indexed] of Object.entries(docs)) {
+      const route = getPublicDocRoute({ slug: legacySlug, ...indexed } as DocMeta);
+      const key = routeKey(route.area, route.category, route.group, route.localSlug);
+      if (!byRouteKey.has(key)) byRouteKey.set(key, legacySlug);
     }
   }
-  return null;
+  return byRouteKey.get(routeKey(area, category, group, localSlug)) ?? null;
 }
 
 export function isKnownPublicGroup(segment: string): boolean {

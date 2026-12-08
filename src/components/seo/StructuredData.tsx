@@ -6,6 +6,7 @@ import { CONTACT_EMAIL, SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { getCategoryBySlug, getCategoryHubPath, getCategoryLabel } from '@/lib/categories';
 import { categoryBreadcrumbHead } from '@/lib/category-breadcrumb';
 import { getPublicDocPath } from '@/lib/content-routes';
+import { normalizeFaqs, type DocFaq } from '@/lib/doc-faqs';
 import { docLatestAt, docPublishedAt } from '@/lib/doc-dates';
 import { getOgpImageUrl } from '@/lib/r2-image-loader';
 import { qualificationLabel } from "@/lib/qualification-names";
@@ -98,20 +99,7 @@ function getExamName(category: string | undefined): string {
   return (category && getCategoryBySlug(category)?.label) || "土木系資格試験";
 }
 
-type FAQEntry = { q: string; a: string };
-type RawFAQEntry = FAQEntry | { question: string; answer: string };
-
-function getFAQs(meta: DocMeta): FAQEntry[] {
-  const raw = meta.faqs;
-  if (!Array.isArray(raw)) return [];
-  return raw.flatMap((item: RawFAQEntry) => {
-    const q = "q" in item ? item.q : item.question;
-    const a = "a" in item ? item.a : item.answer;
-    return q.trim().length > 0 && a.trim().length > 0 ? [{ q, a }] : [];
-  });
-}
-
-function generateFAQSchema(faqs: FAQEntry[]) {
+function generateFAQSchema(faqs: DocFaq[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -247,7 +235,7 @@ export default function StructuredData({ type, docMeta }: StructuredDataProps) {
       ? generateBreadcrumbSchema(meta, baseUrl)
       : null;
 
-  const faqEntries = meta ? getFAQs(meta) : [];
+  const faqEntries = meta ? normalizeFaqs(meta.faqs) : [];
   const faqData = faqEntries.length > 0 ? generateFAQSchema(faqEntries) : null;
 
   return (

@@ -53,3 +53,20 @@ test('主任技士の択一・教科書のページは、本試験の当日ま�
   assert.equal(out.after, 0);
   assert.equal(out.top, 2, '資格トップの導線（添削と診断）は試験後も残る（until を付けていない）');
 });
+
+test('締切つきの文言は resolveOffsiteCta に渡した now で決まる（読み込み時刻で固定しない）', () => {
+  const out = JSON.parse(tsx(`
+    import { resolveOffsiteCta } from './src/lib/offsite-cta.ts';
+    const catchOf = (slug, d) => resolveOffsiteCta(slug, Date.parse(d + 'T00:00:00+09:00')).map((i) => i.catch);
+    process.stdout.write(JSON.stringify({
+      keikenBefore: catchOf('civil-construction-1-secondary-experience-writing-guide', '2026-06-01'),
+      keikenAfter: catchOf('civil-construction-1-secondary-experience-writing-guide', '2027-12-01'),
+      cceBefore: catchOf('concrete-chief-engineer', '2026-06-01'),
+      cceAfter: catchOf('concrete-chief-engineer', '2027-12-01'),
+    }));
+  `));
+  assert.match(out.keikenBefore[0], /本試験前に、/);
+  assert.doesNotMatch(out.keikenAfter[0], /本試験前に、/);
+  assert.ok(out.cceBefore.every((t) => t.includes('本試験に間に合います')));
+  assert.ok(out.cceAfter.every((t) => !t.includes('本試験に間に合います')));
+});

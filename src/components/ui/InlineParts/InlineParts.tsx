@@ -4,12 +4,12 @@
  */
 
 import type { InlinePart } from '@/lib/inline-links';
-import { getPublicDocPath } from '@/lib/content-routes';
+import { rewriteLegacyDocUrls } from '@/lib/content-routes';
+import { externalLinkRel } from '@/lib/external-link-rel';
 
-// 旧 /docs/{slug} は本文と同じく正規 URL へ置き換える（転送を経由させない）
+// 旧 /docs/{slug} は本文と同じく正規 URL へ置き換える（転送を経由させない・# と ? は残す）
 export function resolveHref(url: string): string {
-  const legacy = url.match(/^\/docs\/([^/?#]+)/);
-  return legacy?.[1] ? getPublicDocPath(legacy[1]) : url;
+  return rewriteLegacyDocUrls(url);
 }
 
 export default function InlineParts({ parts }: { parts: InlinePart[] }) {
@@ -23,7 +23,7 @@ export default function InlineParts({ parts }: { parts: InlinePart[] }) {
           <a
             key={i}
             href={href}
-            {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+            {...(external ? { target: '_blank', rel: externalLinkRel(href) } : {})}
             className="text-(--accent) underline underline-offset-2 hover:no-underline"
           >
             {part.text}

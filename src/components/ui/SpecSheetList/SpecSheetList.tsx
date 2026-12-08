@@ -29,6 +29,7 @@ import katex from "katex";
 import type { ReactNode } from "react";
 import styles from "./SpecSheetList.module.css";
 import { resolveHref } from "@/components/ui/InlineParts/InlineParts";
+import { externalLinkRel } from "@/lib/external-link-rel";
 
 type ListItem = { content: ReactNode } | string | ReactNode;
 
@@ -79,7 +80,7 @@ function parseInlineLinks(text: string): ReactNode {
       <a
         key={`l-${i}`}
         href={href}
-        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        {...(external ? { target: "_blank", rel: externalLinkRel(href) } : {})}
         className="text-(--accent) underline underline-offset-2 hover:no-underline"
       >
         {parseInlineBoldCode(link[1] ?? "")}
