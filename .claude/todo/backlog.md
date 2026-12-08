@@ -812,14 +812,6 @@
 **完了条件**: 2027-03-31 の判定を記録した。
 
 
-### [DN-1298] 外部リンクの切れ 21 件（404・DNS 不在）を移転先へ差し替えるか外す（Issue #1475）
-タグ: [領域:サイト] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-24]
-
-起点: DN-1273（Issue #1475・quality-audit の report 区分の external-links が FAIL）。2026-11-24 に手元で npm run check-external-links を回した結果、対象 5,766 URL・実検査 5,548・切れ 21・確かめられない 218。切れ 21 件（404・410・DNS 不在）: HTTP 404: https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002026292.pdf�HTTP 404: https://www.jctc.jp/wjctcp/wp-content/uploads/2025/10/20251027d_mondaib1.pdf�HTTP 404: https://leica-geosystems.com/ja�ENOTFOUND: https://www.labor.tokyo/�ENOTFOUND: https://jiban.co.jp/jbn/�HTTP 404: https://www.jpci.or.jp/eeee/v55/550603.pdf�HTTP 404: https://www.mlit.go.jp/toshi/city_plan/content/001880861.pdf�HTTP 404: https://www.eorc.jaxa.jp/ALOS/jp/alos-2/a2_about_j.htm�HTTP 404: https://docs.qgis.org/4.2/en/docs/user_manual/working_with_projections/working_with_projections.html�HTTP 404: https://docs.qgis.org/4.2/en/docs/user_manual/processing_algs/qgis/vectoroverlay.html#intersection�HTTP 404: https://www.mlit.go.jp/page/content/002024029.pdf�HTTP 404: https://www.mlit.go.jp/en/toshi/city_plan/content/001741220.pdf�ENOTFOUND: https://knowledge-makers.com/fishbone-diagram/�ENOTFOUND: https://www.jpc-nd.or.jp/�ENOTFOUND: https://kankyobusiness.jp/content/20240600019698�ENOTFOUND: https://www.jkms.gr.jp/�ENOTFOUND: https://www.jilpt.go.jp/institute/research/2018/179.html�HTTP 404: https://www.ogis-ri.co.jp/column/kr/126.html�ENOTFOUND: https://www.igsap.org/�HTTP 404: https://jvndb.jvn.jp/�HTTP 404: https://www.qsr.mlit.go.jp/kyugi/site_files/file/15_m_rakusekiboshimo(rokkunetto。
-
-やること: 各 URL を使っている記事を grep で探し、移転先の一次資料へ差し替えるか、代わりが無ければリンクを外して出典名だけ残す。ENOTFOUND は手元の DNS の一時的な失敗もあり得るので、先に dig か curl で確かめ直す。
-
-完了条件: npm run check-external-links の『切れ』が 0 件になり、次の週次の report で #1475 が自動で閉じる。
 
 
 ### [DN-1294] 1級管工事 第二次の予想の当たり外れと売上・クリックを試験後 14 日以内に記録し、来季の商品設計へ渡す
@@ -1173,6 +1165,8 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ### [DN-1120] 営業所技術者の要件を資格で満たす入口記事を書き、建設業の経営と法務シリーズから施工管理の教材へ導線を引く
 タグ: [収益化] [領域:サイト] [時期:2026-12] [種類:制作] [起票:2026-11-11]
+
+経過（2026-12-08）: 入口記事 `/practice/eigyosho-gijutsusha-shikaku` を公開し、許可要件・経審の記事から結線した（PR #1885）。残りは、戦略文書 3 本（01・18・24）の記述を公開済みに書き換えてからカードを閉じること。
 
 **起点**: 2026-11-11 の運営者との検討で、建設業許可・経審から施工管理の教材へ送る導線を、「技術者がいない」という悩みを入口にして作ると決めた（方向と検討の経緯は DN-1119 と `docs/strategy/24_土木の情報拠点と副業の入口2026-11.md`）。「建設業の経営と法務」シリーズ（`construction-business`・14 章・2026-10-15〜16 公開）は、GSC 2026-10-12〜11-08 の上位 1,000 ページに 1 章だけ（`foreign-workers-site-check`・クリック 1・表示 7）。シリーズは法務の解説で、悩みから入る記事が無い。`license-requirements` は検定合格で実務経験が縮む扱いを書いているが、2級土木の教材への導線は無い。
 
@@ -2079,6 +2073,8 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ### [DN-0468] 定年後・転身キャリアのガイド 2 本（技術系公務員の再任用／建設コンサル・発注者支援への転身）を書く
 タグ: [SNS・マーケ] [領域:サイト] [時期:2026-12..2027-02] [種類:制作] [起票:2026-09-30]
+
+経過（2026-12-08）: 2 本目（建設コンサル・発注者支援への転身）を `/exam/civil-construction-1/guide/consultant-transition` で公開（PR #1885）。残りは 1 本目（技術系公務員の再任用）で、運営者の発注者経験が一次情報になる。
 
 **起点**: 旧 docs/strategy/17（定年後・独立キャリアの拡充計画。2026-11-02 に削除・記録は git 履歴）の順 1。GSC（2026-08-28〜09-24）で「公務員 土木 資格」が約 22 表示・9〜11 位、「役職定年制」4、「管理職 定年」2。
 
