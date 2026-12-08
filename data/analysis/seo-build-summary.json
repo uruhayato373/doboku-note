@@ -691,14 +691,12 @@
     },
     {
       "date": "2026-12-08",
-      "generatedAt": "2026-12-08T01:25:13.002Z",
+      "generatedAt": "2026-12-08T01:31:09.798Z",
       "sitemapUrls": 2209,
       "checked": 2209,
-      "errors": 3,
+      "errors": 0,
       "warnings": 427,
-      "errorsByCode": {
-        "broken_internal_link": 3
-      },
+      "errorsByCode": {},
       "warningsByCode": {
         "jsonld_recommended_missing": 427
       }
