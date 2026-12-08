@@ -148,7 +148,7 @@
       "work": "c1-juken-junjo-2027",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/c1-juken-junjo-2027/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-juken-junjo-2027/youtube.longform/scene-001",
@@ -169,7 +169,9 @@
       },
       "copy": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#longform",
       "times": {
-        "rendered": "2026-12-08T21:58:24.875Z"
+        "rendered": "2026-12-08T21:58:24.875Z",
+        "uploaded": "2026-12-08T22:07:25.840Z",
+        "scheduled": "2026-12-08T22:07:34.206Z"
       },
       "publishAt": "2026-12-14T03:15:00Z",
       "review": {
@@ -184,6 +186,39 @@
         "by": "policy",
         "at": "2026-12-08T21:54:24.793Z",
         "contentSha256": "1c0a80b7984ad28d0b4389b5e24d29cc36379082b713f088ffa399a1ccd9a238"
+      },
+      "delivery": {
+        "inputSha256": "501a6c145a213ebde7296ebb6036be49ef1de605162637a53b1e4d917ffb1416",
+        "marker": "dn-single-b8757edaddbd561803798d8dbac5e4fd7fdfe4c9",
+        "uploadRequestedAt": "2026-12-08T22:06:40.479Z",
+        "videoId": "0IYCJfMzKoU",
+        "processedAt": "2026-12-08T22:07:25.090Z",
+        "thumbnailRequestedAt": "2026-12-08T22:07:25.904Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/0IYCJfMzKoU/default.jpg?sqp=CIz-4dgG&rs=AOn4CLCCOT5SlzkY7JTEGIoZTzkuWTYjZA",
+          "https://i9.ytimg.com/vi/0IYCJfMzKoU/mqdefault.jpg?sqp=CIz-4dgG&rs=AOn4CLBreEYGNdhVMQ5NINCQmhekhnzasQ",
+          "https://i9.ytimg.com/vi/0IYCJfMzKoU/hqdefault.jpg?sqp=CIz-4dgG&rs=AOn4CLA-5ckK39SjOsUQpz2ujTkz3HQ97Q",
+          "https://i9.ytimg.com/vi/0IYCJfMzKoU/sddefault.jpg?sqp=CIz-4dgG&rs=AOn4CLBd9Y2BcOYkSjX93d6t9q_PSyFSSw",
+          "https://i9.ytimg.com/vi/0IYCJfMzKoU/maxresdefault.jpg?sqp=CIz-4dgG&rs=AOn4CLBh5C60GHzwGdUE8n1C6lKvlq0NgQ",
+          "https://i9.ytimg.com/vi/0IYCJfMzKoU/fhddefault.jpg?sqp=CIz-4dgG&rs=AOn4CLBHhLyRH2aLcrFX5r3QmvdL8xB1rA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-08T22:07:29.114Z",
+        "scheduleRequestedAt": "2026-12-08T22:07:30.322Z",
+        "scheduleAt": "2026-12-14T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-08T22:07:34.206Z"
+      },
+      "platform": {
+        "id": "0IYCJfMzKoU",
+        "url": "https://www.youtube.com/watch?v=0IYCJfMzKoU",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-08T22:07:29.114Z"
       }
     },
     {
