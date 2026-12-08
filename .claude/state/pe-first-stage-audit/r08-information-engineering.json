@@ -1,0 +1,34 @@
+{
+  "slug": "pe-first-stage-r08-information-engineering",
+  "year": "R08",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": [
+      "Ⅲ-2③解説: JPKIとGPKIを別基盤と断定→設問の語に基づく記述へ弱めた",
+      "Ⅲ-3解説・⑤: 減衰やクロストーク・光ファイバの理由づけ→設問の数値だけの記述へ",
+      "Ⅲ-7③解説: 設問の組合せと合わない→適合度改善ではないと明記",
+      "Ⅲ-18⑤解説: 等号の矛盾との誤った理由→価格ちょうどで買えない",
+      "Ⅲ-20④解説: PCAPの断定→人員に関するコスト要因",
+      "Ⅲ-16解説: 1文を2文に分割"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、問題文・選択肢・図（Ⅲ-1・8・18・23）・コード・BNFの不一致が無いことを確認した。Ⅲ-4・5・8・19・23・24・27を検算し、Ⅲ-3・17・20は一次情報の検索で数値と名称を確かめた。根拠の弱い理由づけを設問の語だけの記述に直した。"
+  }
+}
