@@ -12060,6 +12060,23 @@
       "commit": "fdca1b257d47",
       "verification": "check-competitor-scan-due で positions OK・check-competitor-positions rc=0",
       "note": "positions だけが DUE（分析 11-06〜11-12 < X の取得 11-15）。content-competitor-analyst で X の 11-15 取得を読み直し、主張の変わる資格は無し（pe-cm・pe-construction・concrete-diagnostician は数字のみ）。全 12 件の reviewedOn を 2026-12-08 にし、古くなった limits の文言を直した。主張の追加案（civil に LICEN0202・pc-yosou-serial の理由）は確度 low〜medium のため入れていない"
+    },
+    {
+      "id": "DN-1299",
+      "at": "2026-12-08",
+      "task": "egov-laws --sync が実在する法令 ID（建築基準法 325AC0000000201 など 7 本）を『e-Gov に無い ID』と出して exit 1 になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/egov-laws.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0a9a8837e835",
+      "verification": "tests/egov-laws.test.mjs pass 10・npm run egov-laws -- --sync exit 0",
+      "note": "PR #1888 で応答の判定を classifyEgovResponse に分け、PR #1891 で law_data の 404 を法令一覧（/laws?law_id=）で確かめ、一覧に在る ID は missing でなく取得失敗（前回の写しを保持）として扱うようにした。--sync は exit 0、本当に無い ID だけが missing に出る"
     }
   ]
 }
