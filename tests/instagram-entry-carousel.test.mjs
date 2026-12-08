@@ -95,3 +95,29 @@ test('投稿器に混入する余分なPNGがあると停止する', (t) => {
   assert.equal(rerun.status, 1);
   assert.match(rerun.stderr, /余分なPNG/);
 });
+
+test('POP: 6枚・文字検査・出典と配置条件を保持し、長いコピーは拒否', (t) => {
+  const pop = readJson(SNS_CONTENT_ROOT, 'instagram/civil-1/keyword-packs/entry-w01-meaning/pop/slides.json');
+  const result = run(t, (pack) => Object.assign(pack, pop));
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /対象 54 \/ 検査 54 \/ 行 \d+ \/ 不合格 0/);
+  const dir = join(result.dir, 'carousel/img');
+  const pngs = readdirSync(dir).filter((file) => file.endsWith('.png'));
+  assert.equal(pngs.length, 6);
+  for (const file of pngs) {
+    const png = readFileSync(join(dir, file));
+    assert.equal(png.readUInt32BE(16), 1080);
+    assert.equal(png.readUInt32BE(20), 1350);
+    const svg = readFileSync(join(dir, file.replace('.png', '.svg')), 'utf8');
+    assert.ok(svg.includes(`原稿確認 ${pop.checkedAt}`));
+  }
+  const conditions = readFileSync(join(dir, '03-slide.svg'), 'utf8');
+  for (const text of ['専任の監理技術者', '専任特例', '有効期間', '雇用関係', '出典：国交省', '全国建設研修センター']) assert.ok(conditions.includes(text));
+  const failed = run(t, (pack) => {
+    Object.assign(pack, structuredClone(pop));
+    pack.slides[1].body[0] = '幅'.repeat(40);
+  });
+  assert.equal(failed.status, 1);
+  assert.match(failed.stderr, /2.amount: はみ出し/);
+  assert.equal(existsSync(join(failed.dir, 'carousel')), false);
+});
