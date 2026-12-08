@@ -64,20 +64,37 @@ export function fetchEgovLaw(lawId, { tries = 3, gapMs = 400 } = {}) {
   return last;
 }
 
-function fetchOnce(lawId) {
-  let body;
-  try {
-    body = execFileSync('curl', ['-s', '--ssl-no-revoke', '--max-time', '60', `${EGOV_API}/law_data/${lawId}?law_full_text_format=json`], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
-  } catch (e) {
-    return { error: `取得できない（${e.message.split('\n')[0]}）` };
-  }
+/**
+ * API の応答（HTTP ステータスと本文）を「写し」か「取得失敗」か「本当に無い ID」に分ける（純関数）。
+ * 無い ID は HTTP 404/400 だけ。レート制限（429）・サーバー側の失敗（5xx）・HTTP 200 でも本文が無い応答は
+ * 一時的な取得失敗で、missing にしない（2026-11-24・実在の法令 7 本が「e-Gov に無い ID」で --sync が exit 1 になった・DN-1299）。
+ * @returns {{ error: string, missing?: boolean } | { law: object }}
+ */
+export function classifyEgovResponse(status, body) {
   let d;
   try {
     d = JSON.parse(body);
   } catch {
-    return { error: '応答が JSON でない' };
+    return { error: `応答が JSON でない（HTTP ${status || '不明'}）` };
   }
-  if (!d.law_full_text) return { error: d.message ?? '本文が無い', missing: true };
+  const message = d?.message ?? '本文が無い';
+  if (status === 404 || status === 400) return { error: message, missing: true };
+  if (status !== 200) return { error: `取得できない（HTTP ${status || '不明'}・${message}）` };
+  if (!d.law_full_text) return { error: `本文が無い応答（HTTP 200・${message}）` };
+  return { law: d };
+}
+
+function fetchOnce(lawId) {
+  let out;
+  try {
+    out = execFileSync('curl', ['-s', '--ssl-no-revoke', '--max-time', '60', '-w', '\n%{http_code}', `${EGOV_API}/law_data/${lawId}?law_full_text_format=json`], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+  } catch (e) {
+    return { error: `取得できない（${e.message.split('\n')[0]}）` };
+  }
+  const cut = out.lastIndexOf('\n');
+  const verdict = classifyEgovResponse(Number(out.slice(cut + 1)), out.slice(0, cut));
+  if (!verdict.law) return verdict;
+  const d = verdict.law;
   const articles = [];
   const walk = (n) => {
     if (!n || typeof n !== 'object') return;

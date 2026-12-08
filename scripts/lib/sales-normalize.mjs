@@ -198,3 +198,34 @@ export function reconcileTotal(entries, dashboardTotal) {
   const expected = Number(dashboardTotal) || 0;
   return { ok: computed === expected, computed, expected, diff: computed - expected };
 }
+
+/**
+ * 販売履歴の明細が 0 行のとき、止めるか正常（販売 0 件の月）として続けるかを、売上管理の表示総額で決める。
+ * 総額が ¥0 なら販売の無い月（月初の取得）。総額が読めない・¥0 でないのに 0 行は DOM の崩れなので止める（DN-1355）。
+ * @param {number} rowCount 抽出した明細の行数
+ * @param {number|null} dashboardTotal 売上管理の表示総額（読めなければ null）
+ * @returns {'rows'|'empty-month'|'abort'}
+ */
+export function emptyDetailVerdict(rowCount, dashboardTotal) {
+  if (rowCount > 0) return 'rows';
+  return dashboardTotal === 0 ? 'empty-month' : 'abort';
+}
+
+/**
+ * productId が引けず unknown になった売上のうち、公開中の記事（note-published.json）の題名と一致するもの。
+ * 公開中の記事の売上が unknown で台帳に入ると資格に分類できず書き戻しが止まる（3 回手で直した・DN-1262）ので、
+ * 呼び出し側は書く前に止めて、手当表（SINGLE_ARTICLE_TITLE_RULES）へ 1 行足させる。
+ * @param {Array<{title: string, date: string, productId: string}>} entries
+ * @param {Array<{title?: string, path?: string, utmCampaign?: string, status?: string}>} publishedItems
+ */
+export function publishedUnresolved(entries, publishedItems) {
+  const norm = (t) => String(t || '').normalize('NFKC').replace(/\s+/g, ' ').trim();
+  const byTitle = new Map();
+  for (const item of publishedItems || []) {
+    if (item?.status && item.status !== 'published') continue;
+    if (item?.title) byTitle.set(norm(item.title), item);
+  }
+  return (entries || [])
+    .filter((e) => String(e.productId).startsWith('article:unknown-') && byTitle.has(norm(e.title)))
+    .map((e) => ({ title: e.title, date: e.date, path: byTitle.get(norm(e.title)).path ?? null, utmCampaign: byTitle.get(norm(e.title)).utmCampaign ?? null }));
+}

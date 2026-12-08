@@ -232,3 +232,30 @@ test('resolveSaleEntry: 想定工事バンクの初売れを unknown にしな�
   const miss = resolveSaleEntry({ title: '索引に無い記事', date: '2026-10-21' }, [], 0, index);
   assert.equal(miss.productId, 'article:unknown-20261021-0');
 });
+
+test('emptyDetailVerdict: 販売の無い月（明細 0 行・総額 ¥0）は正常、総額が読めない・¥0 でないのに 0 行は止める（DN-1355）', async () => {
+  const { emptyDetailVerdict } = await import('../scripts/lib/sales-normalize.mjs');
+  assert.equal(emptyDetailVerdict(0, 0), 'empty-month');
+  assert.equal(emptyDetailVerdict(0, 12340), 'abort');
+  assert.equal(emptyDetailVerdict(0, null), 'abort');
+  assert.equal(emptyDetailVerdict(3, 0), 'rows');
+  assert.equal(reconcileTotal([], 0).ok, true, '0 件の月は検算も通る');
+});
+
+test('publishedUnresolved: 公開中の記事の題名で unknown になった売上だけを拾う（DN-1262）', async () => {
+  const { publishedUnresolved } = await import('../scripts/lib/sales-normalize.mjs');
+  const published = [
+    { title: 'コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜生産性向上・DX｜令和形式', path: 'content/note/x/article.md', utmCampaign: 'cce-reiwa-civil-contractor-productivity', status: 'published' },
+    { title: '下書き記事', path: 'content/note/y/article.md', status: 'draft' },
+  ];
+  const entries = [
+    { date: '2026-11-15', title: 'コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜生産性向上・DX｜令和形式', productId: 'article:unknown-20261115-0' },
+    { date: '2026-11-15', title: '公開記事ではない昔の商品', productId: 'article:unknown-20261115-1' },
+    { date: '2026-11-15', title: '下書き記事', productId: 'article:unknown-20261115-2' },
+    { date: '2026-11-16', title: 'コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜生産性向上・DX｜令和形式', productId: 'article:cce-reiwa-civil-contractor-productivity' },
+  ];
+  const hit = publishedUnresolved(entries, published);
+  assert.equal(hit.length, 1);
+  assert.equal(hit[0].path, 'content/note/x/article.md');
+  assert.equal(hit[0].utmCampaign, 'cce-reiwa-civil-contractor-productivity');
+});

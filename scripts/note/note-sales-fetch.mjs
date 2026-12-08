@@ -49,7 +49,7 @@ import { resolveProfileDir } from '../lib/playwright-auth-profile.mjs';
 import { chromium } from 'playwright';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { resolveKnownSaleEntry, resolveSaleEntry, reconcileTotal, canonicalizeProductId } from '../lib/sales-normalize.mjs';
+import { resolveKnownSaleEntry, resolveSaleEntry, reconcileTotal, canonicalizeProductId, emptyDetailVerdict, publishedUnresolved } from '../lib/sales-normalize.mjs';
 import { bankArticleIndex } from '../lib/note-bank-articles.mjs';
 import { catalogMagazines } from '../lib/sales-mapping.mjs';
 import { leanContextOptions } from '../lib/playwright-launch.mjs';
@@ -215,11 +215,7 @@ try {
     return rows;
   });
 
-  if (rawRows.length === 0) {
-    console.error('ABORT: 明細行を 1 件も抽出できなかった（DOM 構造が想定と違う可能性・selector 要校正）');
-    await ctx.close();
-    process.exit(6);
-  }
+  // 明細 0 行は、売上管理の総額を読んでから止めるか決める（販売の無い月は正常・DN-1355）
   console.log(`[3] 明細 ${rawRows.length} 件を抽出`);
 
   // 3. 売上管理（月次総額）
@@ -248,6 +244,13 @@ try {
   }
   const dashboardTotal = Number(dashboardTotalText.replace(/,/g, ''));
   console.log(`[4] 売上管理 表示総額: ¥${dashboardTotal.toLocaleString()}`);
+  const detailVerdict = emptyDetailVerdict(rawRows.length, dashboardTotal);
+  if (detailVerdict === 'abort') {
+    console.error(`ABORT: 明細行を 1 件も抽出できなかったのに表示総額は ¥${dashboardTotal.toLocaleString()}（DOM 構造が想定と違う可能性・selector 要校正）`);
+    await ctx.close();
+    process.exit(6);
+  }
+  if (detailVerdict === 'empty-month') console.log(`[4] ${MONTH_ARG} は販売 0 件（明細 0 行・表示総額 ¥0）。0 件の月として扱う`);
 
   // 4. 正規化・検算
   const magazines = loadMagazines();
@@ -274,6 +277,17 @@ try {
     process.exit(2);
   }
   console.log('[5] 検算 OK');
+
+  // 公開中の記事の売上は unknown のまま書かない（資格に分類できず書き戻しが止まる・DN-1262）
+  const publishedPath = join(ROOT, datasetPath('state.note-published'));
+  const stuck = publishedUnresolved(entries, existsSync(publishedPath) ? JSON.parse(readFileSync(publishedPath, 'utf8')).items : []);
+  if (stuck.length > 0) {
+    console.error(`ABORT: 公開中の記事の売上 ${stuck.length} 件の productId を引けない。1 バイトも書き込まない`);
+    for (const x of stuck) console.error(`  - ${x.date} 「${x.title}」 ${x.path ?? ''}（utmCampaign: ${x.utmCampaign ?? '無し'}）`);
+    console.error('  scripts/lib/sales-normalize.mjs の SINGLE_ARTICLE_TITLE_RULES に題名と productId（sales-product-map の命名規則）を 1 行足して再実行する');
+    await ctx.close();
+    process.exit(9);
+  }
 
   const unresolvedCount = entries.filter((e) => e.productId.startsWith('article:unknown-')).length;
   if (unresolvedCount > 0) {

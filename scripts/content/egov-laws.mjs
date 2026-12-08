@@ -60,6 +60,7 @@ function sync() {
   const missing = Object.entries(got).filter(([, v]) => v.missing);
   console.log(`[${NAME}] 法令 ${ids.length} 本を取得 / 取得失敗 ${failed.length} / e-Gov に無い ID ${missing.length}`);
   for (const [id] of missing) console.error(`  ✗ ${id}: e-Gov に無い法令 ID（記事か台帳の ID を直す）`);
+  for (const [id, v] of failed) console.error(`  ! ${id}: 取得失敗（${v.error}）。前の写しを残す`);
   if (fetchFailDominant(failed.length, ids.length)) {
     console.error(`[${NAME}] 検査不成立: 取得失敗が多い（${failed.length}/${ids.length}）。写しは書かない`);
     process.exitCode = 2;
