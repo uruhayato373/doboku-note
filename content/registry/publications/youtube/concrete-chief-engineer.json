@@ -1799,7 +1799,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-keitou-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-keitou-1",
       "relatedTo": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1851,13 +1851,14 @@
       "platform": {
         "id": "kRx9h1MpxBs",
         "url": "https://www.youtube.com/watch?v=kRx9h1MpxBs",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-keitou-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-08T08:35:35.163Z"
         },
         "relatedVideoId": "khd3tYUoqsA",
-        "desiredRelatedVideoId": "khd3tYUoqsA"
+        "desiredRelatedVideoId": "khd3tYUoqsA",
+        "publishedAt": "2026-12-07T08:30:32.000Z"
       },
       "thumbnail": {
         "status": "set",

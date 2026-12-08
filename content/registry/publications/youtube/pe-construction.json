@@ -1636,7 +1636,7 @@
       "work": "pe-hissu1-risk-kakunin",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-hissu1-risk-kakunin/youtube.longform/cover",
         "scene-001": "pe-construction/pe-hissu1-risk-kakunin/youtube.longform/scene-001",
@@ -1697,11 +1697,12 @@
       "platform": {
         "id": "o1-_v4BnN68",
         "url": "https://www.youtube.com/watch?v=o1-_v4BnN68",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-hissu1-risk-kakunin/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-08T08:35:35.163Z"
+        },
+        "publishedAt": "2026-12-07T11:30:07.000Z"
       },
       "thumbnail": {
         "status": "set",
