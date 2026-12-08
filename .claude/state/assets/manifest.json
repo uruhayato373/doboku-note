@@ -94096,6 +94096,19 @@
       "width": 1200,
       "height": 630,
       "srcHash": "2421be8d6d4c78d9"
+    },
+    "content/site/pe-comprehensive-management/public-engineer-after-60/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/pe-comprehensive-management/public-engineer-after-60/ogp.png",
+      "sha256": "6d58d910e63ae7b330f2cdbc590acdc8ee165d3c32956bed4ace6b6b3453af01",
+      "bytes": 591846,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-08T01:25:02.785Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "3c16809297ac3f1b"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
