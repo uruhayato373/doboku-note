@@ -173,6 +173,13 @@ function main() {
     console.error('ERROR: twitter CLI（agent-reach）が見つかりません（~/.local/bin/twitter）。');
     process.exit(1);
   }
+  // 投稿用 @doboku373 で認証された CLI では読まない（§11.7・DN-1034）。個人アカ uruhayato373 と確かめられないときも止める
+  const who = spawnSync(TW, ['whoami'], { encoding: 'utf-8', timeout: 30000 });
+  const whoText = `${who.stdout || ''}${who.stderr || ''}`;
+  if (who.error || !/uruhayato373/i.test(whoText)) {
+    console.error(`ERROR: twitter CLI の認証先が個人アカウント uruhayato373 と確かめられないので止める（§11.7）。whoami: ${who.error?.code || whoText.trim().slice(0, 120) || '出力なし'}`);
+    process.exit(2);
+  }
   let competitors;
   if (HANDLE_OVERRIDE) competitors = [{ handle: HANDLE_OVERRIDE }];
   else competitors = JSON.parse(readFileSync(CONFIG_PATH, 'utf-8')).x.competitors ?? [];
