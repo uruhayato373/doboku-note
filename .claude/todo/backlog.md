@@ -356,6 +356,7 @@
 - 起点: 2026-12-01 の毎日の予約（youtube-daily run）の expired に、公開日時を過ぎたショートが 2 本残っている: `pe-comprehensive-management/cm-fugokaku-tenken/youtube.short.point-tenken-2`・`pe-construction/pe-fugoukaku-toan/youtube.short.point-ippanron-1`。
 - やること: 2 本の状態（uploaded_private か rendered か）を台帳で確かめ、日時を付け直して予約へ進める（DN-1239 の通常動画と同じく、uploaded_private の日時を付け直す経路が無い場合は運営者の判断：作り直す／止める）。
 - 完了条件: 次の毎日の予約で queue の expired が空になる。
+- 決定と対応（2026-12-08）: 運営者の判断で「日時を付け直して予約に戻す」。投稿済み（uploaded_private）の行を付け直す経路が無かったので、PR #1895 で `registry retime-short` を足し、`youtube-daily run` が expired を先に空き枠へ付け直すようにした（方針の承認だけ新しい日時で書き直す）。2 本とも関連動画は記録済みで、次の毎日の定例（doboku-daily の段 3）で付け直し→予約まで進む見込み。残りはその実行結果の確認（queue の expired が空・2 本が scheduled）。
 
 
 ### [DN-1353] 案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）
