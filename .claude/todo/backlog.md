@@ -908,20 +908,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 - 進み（2026-12-08）: エージェントのセッションでは `affiliate:status` がログインの要る収集として止まる（AUTH_AGENT_COLLECT_REFUSED）ため、台帳は 11/13〜14 のまま。もしも 11 件・A8 4 件・afb 1 件が applying。運営者の端末で `npm run affiliate:status` → 承認があれば `-- --write` で台帳を更新する。同日、合格発表の日に人が来るページ（1級・2級の合格後ガイド、コンクリート 2 試験の速報）から市場価値の手順へつないだので、承認された登録型の案件はそこへ効く。
 
 
-### [DN-1164] ショートを親 15 本から 30 本作る Workflow を、設計済みの 10 本（台本 QA 前）から再開する
-タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-11-13]
-
-**起点**: 2026-11-13、運営者の決定でショートの試行の上限を 6 → 36 に広げ（`config/channel-annual-plan.json` の `shortsRule.trial.max`・DN-1001）、枠の割り当ての無い親 15 本から 30 本を作る Workflow（`shorts-factory`）を流し、運営者の指示で途中で止めた。
-
-**いまの状態**: 口頭試験 5 本・総監 5 本の親（10 本）の設計（`shorts-design.json`）と `youtube.json` の公開行は 36cc9cbbd で develop に入っている（台本 QA・画像・描画は未着手）。残りの 5 本（`pe-construction/pe-gyoumu-shousai-720`・`pe-ii1-kakikata`・`pe-ii2-kakikata`・`pe-iii-kakikata`・`rccm/rccm-mondai3-ronbun-kata`）は設計も未着手。
-
-**やること**:
-1. Workflow（設計→台本QA（yt-shorts-publisher-qa）→plan・generate→監査（ai-image-fidelity-auditor）→adopt・render→画面確認→audio-check・stock）を組み、設計済みの 10 本は台本 QA から、残り 5 本は設計から流す。担当は判断の段が Sonnet、コマンドだけの段は Haiku・low。画像の並行は 2 本まで、描画と在庫入れは直列、エージェントに git を使わせない
-2. 在庫に入ったパックごとに commit し、develop へ PR で入れる。Workflow を正式に置くなら `.claude/workflows/` に足して registry を更新する
-
-**注意**: `prepare-video-pack-shorts`（旧い公開行の一括生成）は今の動画パックで止まるので使わない。
-
-**完了条件**: 対象の親 15 本のショートが在庫に入り（`npm run shorts-factory -- status` で stocked）、develop に入っている。
 
 
 ### [DN-1160] 総監キーワード 3〜5 ページで、題名と冒頭に「出題例・過去問での問われ方・似た語との違い」を出す形を試し、クリック数で判定する
