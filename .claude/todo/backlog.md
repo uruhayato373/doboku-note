@@ -1012,18 +1012,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 **完了条件**: ツールが本番に出て、点数の根拠（告示・資料）がページに示され、経審の章と施工管理のガイドからつながっている。公開から 28 日の表示・クリック・検索語を記録した。
 
-### [DN-1086] X・動画からの教材クリックを暦の週・月で取り、動画の 0 行の理由を確かめる
-タグ: [領域:管理] [時期:2026-11..2026-12] [種類:改善] [起票:2026-11-10]
-
-**起点**: 2026-11-10、事業レポートの欠測の実査（PR #1501・#1502）。X・動画からの教材クリック（`xCampaignClicks`・`youtubeCampaignClicks`）は 28 日窓の GA4 レポート（`ga4.campaign-note-cta`）からしか読めず、週次・月次のセルには「別期間」としか出ない。`youtubeCampaignClicks` は取得はできているが該当の行が 0 件で、計測漏れか本当に 0 かを確かめていない。
-
-**やること**:
-1. `scripts/fetch/fetch-business-metrics.mjs` に `sessionCampaignName` 別の `note_cta_click` の問い合わせを足し、完了した週・月の値を measurement の `values.xCampaignClicks`・`values.youtubeCampaignClicks` に入れる。キャンペーンの集合は `scripts/lib/metric-status.mjs` の `campaignNames` を共有する（絞り込みを 2 か所に書かない）。
-2. `youtubeCampaignClicks` が 0 行の理由を確かめる。動画の説明欄・固定コメントの UTM の `utm_campaign` が動画パックの id と一致しているかを、公開済みの動画 1 本で見る。
-
-**完了条件**: 金曜の CI（`fetch-metrics.yml`）のあと、直近の完了した週のセルに X からの教材クリックが値で入る。`youtubeCampaignClicks` は 0 行の理由が記録されている（UTM の不一致なら直す）。GA4 の API は会社 PC から叩けないので、確かめるのは CI の実行結果。
-
-**進捗（2026-11-12・PR #1564）**: 1 は実装した（`note_cta_click` を `sessionCampaignName` 別に取り、完了した週・月の `values.xCampaignClicks`・`values.youtubeCampaignClicks` に入れる。該当行の無い週は 0 にせず値なし）。2 の 0 行の理由: UTM は 91 本とも正しい。GA4 の campaign にパック id は 27 本出るが、各 2〜4 セッション・エンゲージ 0・2〜6 秒で、`youtube / video` 全体も 53 セッション・直帰 1・平均 4 秒。サイトの CTA まで届かずに離れている（概要欄の先頭のリンクは note へ直行で GA4 から見えない）。記録は measurement-incidents.md の 2026-11-12。残りは、金曜の CI の取得で値が入ることの確認
 
 
 ### [DN-1075] 技術士 建設部門の設問ページを残る 6 科目（R07・R08・約 96 本）へ広げるかを決め、広げる
