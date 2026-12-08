@@ -2,7 +2,7 @@
 
 keyword-qa が、資格 `cem` で呼ばれたときに最初に読む。対象は `content/site/pe-comprehensive-management/` の `group: keyword` 全件と、横断トレードオフガイド（`management-tradeoffs` 等）の §23 構造チェック。
 
-> **READ FIRST（真実源）**: 5 軸ルーブリック・加重計算・採点フローの最新仕様は [`docs/editorial/02_採点ルーブリック方針.md`](../../../../docs/editorial/02_採点ルーブリック方針.md)。本書は総監に固有の判定規則（類型・§22/§23・散文化・boilerplate）と出力例だけを持つ。
+> **READ FIRST（真実源）**: 5 軸ルーブリック・加重計算・採点フローの最新仕様は [`.claude/knowledge/reference/keyword-qa-rubric.md`](../../../knowledge/reference/keyword-qa-rubric.md)。本書は総監に固有の判定規則（類型・§22/§23・散文化・boilerplate）と出力例だけを持つ。
 
 5 軸の定義・重み・合格ライン・0 軸クランプ・計算例 → 同ファイル §「5 軸ルーブリック」「加重スコア計算」。
 
@@ -139,7 +139,7 @@ description の本文 contract として扱うのは boilerplate を除いた残
 
 ### lint カテゴリ → 採点軸の強制ルール
 
-`docs/editorial/02_採点ルーブリック方針.md` の「採点フロー」と同期:
+`.claude/knowledge/reference/keyword-qa-rubric.md` の「採点フロー」と同期:
 
 - `9-1` / `9-3` / `9-5` / `9-6` 違反 → 原則軸 **1 点以下に強制**
 - `9-7`（教材外実務応用 H2）→ 原則軸 **2 点以下に減点** + 指摘「該当 H2 を削除」
@@ -190,7 +190,7 @@ weighted < 2.5 → /quality-cycle --mode rewrite に渡す
 
 ## 参照（総監）
 
-- [`docs/editorial/02_採点ルーブリック方針.md`](../../../../docs/editorial/02_採点ルーブリック方針.md) — **真実源**（ルーブリック詳細・採点フロー・改善議論）
+- [`.claude/knowledge/reference/keyword-qa-rubric.md`](../../../knowledge/reference/keyword-qa-rubric.md) — **真実源**（ルーブリック詳細・採点フロー・改善議論）
 - [`.claude/knowledge/reference/content-principles.md`](../../../knowledge/reference/content-principles.md) — §1-18 コンテンツ原則
 - `.claude/skills/keyword-page/SKILL.md` — Generator 側のルール
 - `.claude/skills/review-mobile/SKILL.md` — モバイル視認性の詳細

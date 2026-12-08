@@ -518,6 +518,7 @@
     ".claude/knowledge/reference/gsc-management.md": "site",
     ".claude/knowledge/reference/ig-carousel-policy.md": "sns",
     ".claude/knowledge/reference/ig-carousel-skill.md": "sns",
+    ".claude/knowledge/reference/keyword-qa-rubric.md": "site",
     ".claude/knowledge/reference/image-policy.md": "site",
     ".claude/knowledge/reference/implementation-handoff.md": "ops",
     ".claude/knowledge/reference/information-architecture.md": "ops",
@@ -667,6 +668,7 @@
     ],
     "/content/articles": [
       "docs/editorial/02_採点ルーブリック方針.md",
+      ".claude/knowledge/reference/keyword-qa-rubric.md",
       "docs/editorial/03_リライト方法論方針.md",
       "docs/editorial/07_2級土木サイト現状分析.md",
       "docs/design/callout-gallery.md",
@@ -690,7 +692,7 @@
     ],
     "/quality": [
       "docs/operations/画像運用設計.md",
-      "docs/editorial/02_採点ルーブリック方針.md",
+      ".claude/knowledge/reference/keyword-qa-rubric.md",
       "docs/editorial/03_リライト方法論方針.md"
     ],
     "/affiliate": [

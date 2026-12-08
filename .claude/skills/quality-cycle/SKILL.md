@@ -102,7 +102,7 @@ SKILL.md では `--profile` フラグを受け取って適切な scripts ディ�
 
 | profile | 採点 | リライト |
 |---|---|---|
-| `cem` | [`docs/editorial/02_採点ルーブリック方針.md`](../../../docs/editorial/02_採点ルーブリック方針.md) | [`docs/editorial/03_リライト方法論方針.md`](../../../docs/editorial/03_リライト方法論方針.md) |
+| `cem` | [`.claude/knowledge/reference/keyword-qa-rubric.md`](../../knowledge/reference/keyword-qa-rubric.md) | [`docs/editorial/03_リライト方法論方針.md`](../../../docs/editorial/03_リライト方法論方針.md) |
 | `civil-textbook` | `templates/civil-textbook.md` | `templates/civil-textbook.md` |
 
 エージェント:
@@ -217,7 +217,7 @@ unscored → scored → rewriting → needs-review → verified → approved
 
 ## 参照
 
-- [`docs/editorial/02_採点ルーブリック方針.md`](../../../docs/editorial/02_採点ルーブリック方針.md) — **真実源** cem 採点ルーブリック・改善議論
+- [`.claude/knowledge/reference/keyword-qa-rubric.md`](../../knowledge/reference/keyword-qa-rubric.md) — **真実源** cem 採点ルーブリック・改善議論
 - [`docs/editorial/03_リライト方法論方針.md`](../../../docs/editorial/03_リライト方法論方針.md) — **真実源** cem 拡張パターン A-G・改善議論
 - `templates/cem.md` — CEM プロファイル運用スペック（パス・スクリプト）
 - `templates/civil-textbook.md` — civil-textbook プロファイル運用スペック
