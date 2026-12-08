@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h27-management-engineering",
+  "year": "H27",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 22,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典22ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図に食い違いがないこと、q9・12・17・22・27・30の図に欠けと答えの写り込みがないことを確認した。Ⅲ-17のレーダーチャート読み取り値と計算問題の誤答肢を検算した。Ⅲ-2・18・21・28・29の肢の理由を具体化した。"
+  }
+}

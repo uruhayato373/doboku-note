@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r01-management-engineering",
+  "year": "R01",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文・選択肢・図5点（q13・15・18・19・28、欠け・答えの写り込みなし）に不一致がないことを確認した。解説は、Ⅲ-35のモーションマインド（JIS Z 8141の定義は心構え）、Ⅲ-33の各段階の割り当て（厚生労働省のOSHMSの段階）、Ⅲ-26・28・30・12・20・5の理由の乏しい文を、確かめられた範囲で具体的な理由に書き直した。"
+  }
+}

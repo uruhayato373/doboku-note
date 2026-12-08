@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r07-management-engineering",
+  "year": "R07",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 19,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典19ページと図7枚（q14・16・17・20・22・29・32）を1問ずつ照合し、問題文・選択肢・表・図に食い違いがないこと、計算問題の正答と誤答肢の値が合うことを確認した。JIS系の肢のうちⅢ-2・21・33は確かめられた範囲（国交省資料の一貫パレチゼーション、プロセス産業の区分）で解説を具体化し、確かめられない言い切りを弱めた。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "pe-first-stage-h29-management-engineering",
+  "year": "H29",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": [
+      "Ⅲ-26: J1・J2・J3・M1・M2・M3（平文の数字）→J₁・J₂・J₃・M₁・M₂・M₃（原典の下付き）",
+      "Ⅲ-34: 図の alt の機種名（ベルト式・ローラ式・小車輪式）→形状の記述に直した（原典の図に機種名の表記はない）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図（q14・16・17・23・26・31・34）に不一致がないこと（Ⅲ-26の下付き表記を除く）、Ⅲ-16・17・23・26・28・29の正答肢と誤答肢の値を検算して一致することを確認した。JIS Z 8141:2001（kikakurui）でⅢ-4・5・6・8・32の用語定義を確かめ、Ⅲ-4・6・32の解説を定義の文言に合わせた。Ⅲ-13は旧版8原則と2015年版7原則を区別し、Ⅲ-19・24の根拠の言い切りを弱めた。"
+  }
+}
