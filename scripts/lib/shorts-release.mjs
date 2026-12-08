@@ -10,11 +10,14 @@
 import { loadRegistry } from './content-registry.mjs';
 import { loadDriveManifest } from './drive-vault.mjs';
 import { readJson } from './json-io.mjs';
-import { audioProblems, readPolicy } from './video-publish-gate.mjs';
+import { audioProblems, nextSlot, readPolicy } from './video-publish-gate.mjs';
+import { approvalState } from './media-review.mjs';
 import { jstDayOf } from './jst-date.mjs';
 import { aiProvenance } from './image-origin.mjs';
 
 const VIDEO_ID = /^[\w-]{11}$/;
+/** ショートの公開を親の公開から何時間空けるか。毎晩の実行（親の 20:30 の公開の後）で関連動画を設定できる間 */
+export const SHORT_AFTER_PARENT_HOURS = 10;
 
 /** 同じ作品の、関連動画にできる通常動画（予約済みか公開済み・外部 ID あり）。改訂版も含む */
 export function liveParents(publications, exam, work) {
@@ -103,5 +106,54 @@ export function prepareShortPlan(root, { pubId, publishAt, now = Date.now() }) {
     pub, exam: pub.exam, dir, parent, media, ledger,
     patch: { media: Object.fromEntries(media.map((m) => [m.role, m.id])), relatedTo: parent.id, publishAt, status: 'qa_passed' },
     summary: { pub: pub.id, publishAt, relatedTo: parent.id, parentVideoId: parent.platform.id, parentPublishAt: parent.publishAt ?? null, media: media.map((m) => `${m.role} ${m.sha256.slice(0, 8)}`) },
+  };
+}
+
+/** ショートの公開日時の空き枠。notBefore（親の公開から SHORT_AFTER_PARENT_HOURS 後など）以降で、ショートと全体の上限を守る */
+export function nextShortPublishAt(publications, pub, policy, { notBefore, now = Date.now() }) {
+  const future = publications.filter((p) => p.channel === 'youtube' && p.publishAt && p.status !== 'stopped' && p.id !== pub.id && Date.parse(p.publishAt) > now);
+  return nextSlot(future.filter((p) => p.format === 'short').map((p) => p.publishAt), policy.shorts, now, {
+    notBefore, leadHours: policy.minLeadHours, allTaken: future.map((p) => p.publishAt), dayTotal: policy.maxPublishPerDay,
+  });
+}
+
+/**
+ * 付け直しの判定（台帳の行だけで決まる部分）。付け直せるなら新しい公開日時と親の行を返し、だめなら投げる。
+ * publishAt を省くと親の公開の後の空き枠を選ぶ。承認の digest が今の中身と合うかは呼び出し側が finalValid で渡す
+ */
+export function retimeDecision(publications, pub, { publishAt = null, policy, finalValid = true, now = Date.now() }) {
+  if (!pub || pub.channel !== 'youtube' || pub.format !== 'short' || !pub.variant || pub.revisionOf) throw new Error(`初回のショートの公開行ではない: ${pub?.id}`);
+  if (pub.status !== 'uploaded_private' || !VIDEO_ID.test(pub.platform?.id ?? '')) throw new Error(`${pub.id}: 投稿済み（uploaded_private）ではない（${pub.status}）`);
+  if (!(Date.parse(pub.publishAt) <= now + 10 * 60_000)) throw new Error(`${pub.id}: 公開日時 ${pub.publishAt} はまだ先（付け直すのは過ぎた行だけ）`);
+  if (pub.approval?.by !== 'policy') throw new Error(`${pub.id}: 方針の承認ではない（${pub.approval?.by ?? '承認なし'}）。運営者が承認し直す`);
+  if (!policy.shorts?.autoApprove) throw new Error('ショートの方針の承認が無効（台帳 config.video-auto-publish の shorts.autoApprove）');
+  if (!finalValid) throw new Error(`${pub.id}: 今の承認が中身と合わない（日時以外が変わっている）。付け直さない`);
+  const parent = publications.find((p) => p.id === pub.relatedTo);
+  if (!parent) throw new Error(`${pub.id}: 関連先の通常動画が台帳に無い（${pub.relatedTo}）`);
+  const parentAt = parent.publishAt ?? parent.platform?.publishedAt;
+  const at = publishAt ?? nextShortPublishAt(publications, pub, policy, { now, notBefore: new Date(Date.parse(parentAt) + SHORT_AFTER_PARENT_HOURS * 3_600_000).toISOString() });
+  const problems = slotProblems(publications, pub, at, parent, { now, leadHours: policy.minLeadHours ?? 24, dailyMax: policy.maxPublishPerDay });
+  if (problems.length) throw new Error(`${pub.id}: ${problems.join('・')}`);
+  return { publishAt: at, parent, parentAt };
+}
+
+/**
+ * 関連動画を設定できないまま公開日時を過ぎた投稿済みのショート（uploaded_private）に、公開日時を付け直す中身を組み立てる（DN-1354）。
+ * 公開日時は承認の digest に入るので、方針の承認（by policy）だけを新しい日時で書き直す。運営者の承認（by user）は人が承認し直す。
+ * 問題があれば投げる（何も書かない）。
+ */
+export function retimeShortPlan(root, { pubId, publishAt = null, now = Date.now() }) {
+  const reg = loadRegistry(root);
+  const pub = reg.publications.find((p) => p.id === pubId);
+  if (!pub) throw new Error(`台帳に無い: ${pubId}`);
+  const policy = readPolicy(root);
+  const mediaById = new Map(reg.media.map((m) => [m.id, m]));
+  const decision = retimeDecision(reg.publications, pub, { publishAt, policy, now, finalValid: approvalState(root, pub, mediaById).final.valid });
+  const state = approvalState(root, { ...pub, publishAt: decision.publishAt }, mediaById);
+  if (!state.final.current) throw new Error(`${pub.id}: 承認の digest を作れない`);
+  return {
+    pub, publishAt: decision.publishAt, previousPublishAt: pub.publishAt,
+    approval: { by: 'policy', at: new Date(now).toISOString(), contentSha256: state.final.current },
+    summary: { pub: pub.id, previousPublishAt: pub.publishAt, publishAt: decision.publishAt, relatedTo: decision.parent.id, parentPublishAt: decision.parentAt ?? null, relatedRecorded: Boolean(pub.platform.relatedVideoId) },
   };
 }
