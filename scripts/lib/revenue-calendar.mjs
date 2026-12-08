@@ -23,7 +23,7 @@ export function phasesFor(target, examDate) {
     { phase: 'peak-start', date: w(target.peakFromWeeks), label: '販売の山 開始', detail: `試験の ${target.peakFromWeeks} 週前〜${target.peakToWeeks} 週前` },
     { phase: 'peak-end', date: w(target.peakToWeeks), label: '販売の山 終了', detail: `試験の ${target.peakToWeeks} 週前` },
     { phase: 'judgment', date: addDays(examDate, target.judgmentDaysAfter), label: '判定（売上の山と原因を見る）', detail: `試験の ${target.judgmentDaysAfter} 日後` },
-    // ココナラの添削は試験の 4〜8 週前だけ開き、試験の翌日に休止する（docs/strategy/03 §5・DN-0942）。再開は CTA の切り替えと同じ日
+    // ココナラの添削は試験の 4〜8 週前だけ開き、試験の翌日に休止する（docs/strategy/03「ココナラ: 入口と月額の 2 段」・DN-0942）。再開は CTA の切り替えと同じ日
     ...(target.coconalaServices?.length
       ? [
           { phase: 'coconala-open', date: w(target.ctaSwitchWeeks), label: 'ココナラの添削の再開', detail: `${target.coconalaServices.join('・')}（npm run coconala-pause -- --resume）` },
