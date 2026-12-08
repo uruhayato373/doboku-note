@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r06-sanitary-engineering",
+  "year": "R06",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 15,
+    "issues": [
+      "全問の問題文・選択肢の読点: 、→，（原典は「，」。Ⅲ-1〜35の設問・選択肢・Ⅲ-19の条件文・Ⅲ-14の括弧内を含む156行）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典15ページを1問ずつ照合し、数値・単位・否定語・表（Ⅲ-17）に不一致がなく、読点のみ原典の「，」へ戻した。Ⅲ-4・18・34・35は根拠を確認できない理由づけを「と考えられる」「未確認」に弱め、Ⅲ-34の矛盾した記述（準好気性構造）を整理した。"
+  }
+}
