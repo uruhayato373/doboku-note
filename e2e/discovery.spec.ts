@@ -22,12 +22,16 @@ test('追加した技術士2資格で検索結果を絞り込める', async ({ p
   page.on('request', request => { if (/\/fragment\//.test(request.url())) fragments++; });
   await page.goto('/search?q=コンクリート', { waitUntil: 'domcontentloaded' });
   await expect(page.getByText(/「コンクリート」の検索結果:/)).toBeVisible({ timeout: 60_000 });
-  const initialFragments = fragments;
+  // 資格を絞らない検索は表示する分（1 ページ 10 件前後）だけ取る（DN-1366）
+  expect(fragments).toBeLessThanOrEqual(20);
+  // 資格の絞り込みはパスで決まるので、最初の 1 回だけ全件を取る。以後の絞り込み・ページ送りでは取り直さない
+  let afterFirstFilter = -1;
   for (const [label, prefix] of [
     ['技術士 第一次試験', '/exam/pe-first-stage/'],
     // 絞り込みボタンはカテゴリの名前＝qualification-registry.json の正式名（ページの title は seoTitle で別）
     ['技術士（建設部門）', '/exam/pe-construction/'],
   ] as const) {
+    if (afterFirstFilter < 0 && label !== '技術士 第一次試験') afterFirstFilter = fragments;
     await page.getByRole('button', { name: label, exact: true }).click();
     await expect.poll(async () => {
       const paths = await page.locator('[data-cta-label="search-results"] > a').evaluateAll(a => a.map(x => x.getAttribute('href') ?? ''));
@@ -39,7 +43,7 @@ test('追加した技術士2資格で検索結果を絞り込める', async ({ p
   const first = await page.locator('[data-cta-label="search-results"] > a').first().getAttribute('href');
   await page.getByRole('button', { name: '次へ', exact: true }).click();
   await expect(page.locator('[data-cta-label="search-results"] > a').first()).not.toHaveAttribute('href', first!);
-  expect(fragments).toBe(initialFragments);
+  expect(fragments).toBe(afterFirstFilter);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
