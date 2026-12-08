@@ -23,6 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
 import { wrapTitle, pickFontSize } from '../ogp-create/lib/ogp-text.mjs';
+import { MAIN_FONT_TABLE, SAFE_W, EXPLICIT_WRAP, resolveContentType, deriveTitleParts, wrapAutoMain } from '../ogp-create/lib/ogp-title.mjs';
 import { PHOTO_TITLE_WIDTH } from '../ogp-create/lib/ogp-templates.mjs';
 import { availablePhotoVersion } from '../lib/site-photo.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
@@ -45,34 +46,17 @@ const textConfig = readDataset(REPO_ROOT, 'config.ogp-settings').text;
 const categories = JSON.parse(readFileSync('src/config/categories.json', 'utf8'));
 const catLabel = new Map(categories.map((c) => [c.slug, c.label]));
 
-// ogp-create.mjs と同じ主題フォント設定
-const MAIN_FONT_TABLE = [88, 80, 72, 64, 56, 48, 42];
-const SAFE_W = 1200 - 144 - 8; // LAYOUT_CONSTANTS.WIDTH - 144 - 8
-const NEW_WRAP_CFG = { ...textConfig, breakAt: [] };
-const EXPLICIT_WRAP = { breakBefore: [], breakAt: [], charCountFallback: 9999, budouX: { enabled: false } };
-
-// deriveTitleParts（資格名を除いた主題）相当
-const normJP = (s) => String(s).replace(/[\s　（）()・、。,.\-—–｜|:：]/g, '');
-function deriveMain(rawTitle, examLabel) {
-  const normLabel = normJP(examLabel);
-  let segs = String(rawTitle).split(/\s*[｜|]\s*|\s+[—–]\s+/).map((s) => s.trim()).filter(Boolean);
-  const strip = (seg) => {
-    const parts = seg.split(/\s+/).filter(Boolean);
-    let i = 0;
-    while (i < parts.length) { const w = normJP(parts[i]); if (!w) { i++; continue; } if (normLabel && normLabel.includes(w)) { i++; continue; } break; }
-    return parts.slice(i).join(' ');
-  };
-  segs = segs.map(strip).filter((s) => s && normJP(s) !== normLabel);
-  if (segs.length === 0) segs = [String(rawTitle)];
-  return segs[0];
-}
+// 主題の分割・折返し・フォント表は生成（ogp-create.mjs）と同じ lib/ogp-title.mjs を使う（DN-1371）
 
 // 写真のあるページは photo-scrim（文字は左 PHOTO_TITLE_WIDTH に収める）、無いページは mono-tag の幅
 async function mainFontOf(data, cat, local) {
   const width = availablePhotoVersion(cat, local) ? PHOTO_TITLE_WIDTH : SAFE_W;
   let lines;
   if (data.ogp?.title) lines = await wrapTitle(data.ogp.title, EXPLICIT_WRAP);
-  else lines = await wrapTitle(deriveMain(data.title || '', catLabel.get(cat) || ''), NEW_WRAP_CFG);
+  else {
+    const { main } = deriveTitleParts(data.title || '', catLabel.get(cat) || '', resolveContentType(data.group, data.category)?.label);
+    lines = await wrapAutoMain(main, textConfig);
+  }
   return { font: pickFontSize(lines, { fontSizeTable: MAIN_FONT_TABLE, safetyWidth: width }), lines };
 }
 

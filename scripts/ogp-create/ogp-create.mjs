@@ -52,54 +52,10 @@ function resolveAccentColor(category) {
   return coverTokens.exams?.[key]?.base || null;
 }
 
-// コンテンツ種別（frontmatter `group`）→ OGP 種別バッジ（ラベル + アイコン）。
-// 資格＝外枠色 と直交する第2軸。サムネ一覧で「青枠＝1級土木 × 過去問バッジ」のように
-// 種別を一目で判別させる。アイコン名は ogp-templates.mjs の G2_ICON_PATHS に存在するもの。
-const GROUP_TO_TYPE = {
-  guide: { label: 'ガイド', icon: 'map' },
-  'past-exam': { label: '過去問', icon: 'pen' },
-  primary: { label: '過去問', icon: 'pen' },
-  secondary: { label: '過去問', icon: 'pen' },
-  textbook: { label: 'テキスト', icon: 'layers' },
-  keyword: { label: 'キーワード', icon: 'target' },
-  pillar: { label: 'まとめ', icon: 'flag' },
-};
-function resolveContentType(group, category) {
-  if (category === 'concrete-engineer' && group === 'primary') {
-    return { label: '演習', icon: 'pen' };
-  }
-  return GROUP_TO_TYPE[group] || null;
-}
-
-// ダークレイアウト用: タイトルから資格名（kicker と重複）を除き主題/サブへ分割する。
-// 区切り（｜ / — / –）でセグメント分割 → 各セグメント先頭の資格ラベル語・種別ラベル語を除去 →
-// 空や資格名そのものになったセグメントを捨て、先頭=主題・残り=サブ。最善努力（完璧化は ogp.title）。
-function normJP(s) {
-  return String(s).replace(/[\s　（）()・、。,.\-—–｜|:：]/g, '');
-}
-function deriveTitleParts(rawTitle, examLabel, typeLabel) {
-  const normLabel = normJP(examLabel);
-  const normType = typeLabel ? normJP(typeLabel) : '';
-  let segs = String(rawTitle).split(/\s*[｜|]\s*|\s+[—–]\s+/).map(s => s.trim()).filter(Boolean);
-  const stripLeading = (seg) => {
-    const parts = seg.split(/\s+/).filter(Boolean);
-    let i = 0;
-    while (i < parts.length) {
-      const w = normJP(parts[i]);
-      if (!w) { i++; continue; }
-      if ((normLabel && normLabel.includes(w)) || (normType && w === normType)) { i++; continue; }
-      break;
-    }
-    return parts.slice(i).join(' ');
-  };
-  segs = segs.map(stripLeading).filter(s => s && normJP(s) !== normLabel);
-  if (segs.length === 0) segs = [String(rawTitle)];
-  return { main: segs[0], sub: segs.slice(1).join(' ') };
-}
-
 import { renderTemplate, LAYOUT_CONSTANTS, PHOTO_TITLE_WIDTH } from './lib/ogp-templates.mjs';
 import { CATEGORY_TO_EXAM_KEY } from './lib/category-exam-key.mjs';
 import { wrapTitle, pickFontSize } from './lib/ogp-text.mjs';
+import { MAIN_FONT_TABLE, SAFE_W, EXPLICIT_WRAP, resolveContentType, deriveTitleParts, wrapAutoMain } from './lib/ogp-title.mjs';
 import { REPO_ROOT as PROJECT_ROOT, SITE_CONTENT_ROOT, FONTS_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
 import { datasetDir, datasetPath } from '../lib/datasets.mjs';
 import { requireLocalAsset } from '../lib/asset-storage.mjs';
@@ -316,19 +272,14 @@ async function generateOne({ fullPath, fullSlug, fonts, args, stats }) {
   //    \n の改行をそのまま尊重し、自動の資格名除去・記号改行・budoux は一切行わない
   //    （1 ページずつ改行を作り込むための per-page 制御。フォントは横幅に合わせ自動調整）。
   //  - 未指定時 = 自動モード: deriveTitleParts（資格名除去＋区切り分割）＋ font 相応の折返し。
-  const MAIN_FONT_TABLE = [88, 80, 72, 64, 56, 48, 42];
-  const SAFE_W = LAYOUT_CONSTANTS.WIDTH - 144 - 8;
   let mainLines, subLines;
   if (data.ogp?.title) {
-    const EXPLICIT_WRAP = { breakBefore: [], breakAt: [], charCountFallback: 9999, budouX: { enabled: false } };
     mainLines = await wrapTitle(data.ogp.title, EXPLICIT_WRAP);
     subLines = data.ogp?.subtitle ? await wrapTitle(data.ogp.subtitle, EXPLICIT_WRAP) : [];
   } else {
     const NEW_WRAP_CFG = { ...textConfig, breakAt: [] };
     const { main, sub } = deriveTitleParts(sourceTitle, categoryLabel, contentType?.label);
-    mainLines = await wrapTitle(main, NEW_WRAP_CFG);
-    // 長い主題は 1 行を長めに折り直す。10 字折りのままだと法令名が 5 行になり、副題と詰まる（2026-11-07）
-    if (mainLines.length > 3) mainLines = await wrapTitle(main, { ...NEW_WRAP_CFG, charCountFallback: 15 });
+    mainLines = await wrapAutoMain(main, textConfig);
     const mfApprox = pickFontSize(mainLines, { ...NEW_WRAP_CFG, fontSizeTable: MAIN_FONT_TABLE, safetyWidth: SAFE_W });
     // サブは小フォント（≒主題×0.46・最小26px）で 1 行に多く入る。主題と同じ13字で折ると不要に改行
     // されるため、サブfont と横幅から 1 行最大文字数を出し、記号/スペースでの過剰改行も避ける。

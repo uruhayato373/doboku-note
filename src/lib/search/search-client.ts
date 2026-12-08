@@ -48,7 +48,9 @@ type PagefindData = {
 };
 
 let pf: PagefindModule | null = null;
-let cachedQuery: { q: string; entries: Promise<SearchIndexEntry[]> } | null = null;
+type PagefindResult = Awaited<ReturnType<PagefindModule['search']>>['results'][number];
+// results は Pagefind の検索結果（data() は未取得）。entryAt は取得済みの 1 件ずつの表示データ
+let cachedQuery: { q: string; results: Promise<PagefindResult[]>; entryAt: Map<number, Promise<SearchIndexEntry>> } | null = null;
 
 async function getPagefind(): Promise<PagefindModule> {
   if (pf) return pf;
@@ -100,27 +102,41 @@ export async function search(query: SearchQuery): Promise<SearchResult> {
 
   if (!q) return { posts: [], total: 0, page, totalPages: 0, query: "" };
 
-  // 資格切替・ページ送りで同じ全件データを再取得しない。
+  // 資格切替・ページ送りで同じ結果を再取得しない。
   // 保持は直近1検索だけ。失敗した取得は次の操作で再試行できる。
   if (cachedQuery?.q !== q) {
-    const entries = (async () => {
-      const engine = await getPagefind();
-      const raw = await engine.search(q);
-      return (await Promise.all(raw.results.map(r => r.data()))).map(toEntry);
-    })();
-    const cached = { q, entries };
+    const results = (async () => (await (await getPagefind()).search(q)).results)();
+    const cached = { q, results, entryAt: new Map<number, Promise<SearchIndexEntry>>() };
     cachedQuery = cached;
-    void entries.catch(() => { if (cachedQuery === cached) cachedQuery = null; });
+    void results.catch(() => { if (cachedQuery === cached) cachedQuery = null; });
   }
-  let entries = await cachedQuery.entries;
+  const cached = cachedQuery;
+  const results = await cached.results;
+  const entryAt = (i: number) => {
+    let entry = cached.entryAt.get(i);
+    if (!entry) {
+      entry = results[i]!.data().then(toEntry);
+      cached.entryAt.set(i, entry);
+      void entry.catch(() => { if (cached.entryAt.get(i) === entry) cached.entryAt.delete(i); });
+    }
+    return entry;
+  };
 
+  // カテゴリはパスから決まるので、絞り込むときだけ全件の data() が要る。未指定なら表示する分だけ取る
+  let total: number;
+  let paged: SearchIndexEntry[];
   if (query.category) {
-    entries = entries.filter((e) => e.category === query.category);
+    const all = await Promise.all(results.map((_, i) => entryAt(i)));
+    const filtered = all.filter((e) => e.category === query.category);
+    total = filtered.length;
+    paged = filtered.slice((page - 1) * limit, page * limit);
+  } else {
+    total = results.length;
+    const start = Math.max(0, (page - 1) * limit);
+    const end = Math.min(total, page * limit);
+    paged = await Promise.all(Array.from({ length: Math.max(0, end - start) }, (_, k) => entryAt(start + k)));
   }
-
-  const total = entries.length;
   const totalPages = Math.ceil(total / limit);
-  const paged = entries.slice((page - 1) * limit, page * limit);
 
   return { posts: paged, total, page, totalPages, query: q };
 }

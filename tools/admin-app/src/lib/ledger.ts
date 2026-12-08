@@ -183,7 +183,7 @@ function refreshIndexIfStale(generatedAt: string | null): boolean {
   }
 }
 
-function readNoteIndex(): { index: NoteIndex | null; error: string | null } {
+export function readNoteIndex(): { index: NoteIndex | null; error: string | null } {
   try {
     return { index: JSON.parse(readFileSync(repoPath('.claude', 'state', 'content-ledger.json'), 'utf8')) as NoteIndex, error: null };
   } catch (e) {
@@ -204,7 +204,8 @@ function productThemes(config: LineupConfig, themes: ThemeCtx, item: LineupItem)
   return [...stagesByQ].map(([q, st]) => stageTheme(themes, q, st) as string);
 }
 
-export function loadLedgerView(): LedgerView {
+/** rebuild:false なら索引が古くても作り直しを起動しない（サイドメニューなど台帳以外の画面から呼ぶとき・DN-1373） */
+export function loadLedgerView({ rebuild = true }: { rebuild?: boolean } = {}): LedgerView {
   const config = loadLineupConfig(findRepoRoot()) as LineupConfig;
   const themes = loadThemes(findRepoRoot());
   const coverCategories = loadNoteCoverCategories(findRepoRoot());
@@ -378,7 +379,7 @@ export function loadLedgerView(): LedgerView {
     coverCategoryLabel: (id) => noteCoverCategoryLabel(coverCategories, id) as string,
     lineupQualifications: new Set(config.qualifications.map((q) => q.id)),
     blockers: index?.blockers ?? {},
-    index: { ok: Boolean(index), generatedAt: index?.generatedAt ?? null, error, syncCounts: index?.counts?.sync ?? null, refreshing: refreshIndexIfStale(index?.generatedAt ?? null) },
+    index: { ok: Boolean(index), generatedAt: index?.generatedAt ?? null, error, syncCounts: index?.counts?.sync ?? null, refreshing: rebuild ? refreshIndexIfStale(index?.generatedAt ?? null) : false },
     sourceErrors,
     salesOk: { note: Boolean(sales), coconala: Boolean(cocoOrders), kindle: Boolean(royalties) },
     unmatchedSales: articleSales?.unmatched ?? [],
@@ -388,7 +389,7 @@ export function loadLedgerView(): LedgerView {
 /** サイドメニュー用: 制作物のあるテーマ（件数の多い順・短い名前）とチャネル。読めなければ空。 */
 export function ledgerNav(): { themes: { id: string; label: string }[]; channels: { id: string; label: string }[] } {
   try {
-    const view = loadLedgerView();
+    const view = loadLedgerView({ rebuild: false });
     const themeCount = new Map<string, number>();
     const channelCount = new Map<string, number>();
     for (const r of view.rows) {

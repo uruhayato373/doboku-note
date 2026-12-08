@@ -353,6 +353,38 @@ export async function uploadImage(page, imgPath, { tag = '[img]', force = false 
   return { ok: after > before, added: after > before, before, after, reason: after > before ? undefined : 'アップロード後も画像枚数が増えない' };
 }
 
+/**
+ * 画像の差し替え後の状態を判定する（純関数・DN-1142）。
+ * replaceImage の ok:true は「入れた」だけで、古い画像が先頭に残っていても返っていた。
+ * 保存後に読み直した画像の識別子（src か背景 URL）の並びで、1 枚だけ・先頭が差し替え前と違うことを確かめる。
+ * @param {{beforeFirst: string|null, after: string[]}} p
+ * @returns {{ok:boolean, reason?:string}}
+ */
+export function judgeImageReplace({ beforeFirst, after }) {
+  const list = Array.isArray(after) ? after.filter(Boolean) : [];
+  if (list.length === 0) return { ok: false, reason: '差し替え後に画像が 0 枚（読み取れない or 消えた）' };
+  if (list.length !== 1) return { ok: false, reason: `差し替え後の画像が ${list.length} 枚（1 枚だけのはず）` };
+  if (beforeFirst && list[0] === beforeFirst) return { ok: false, reason: '先頭の画像が差し替え前と同じ（古い画像が残っている）' };
+  return { ok: true };
+}
+
+/** 画像の識別子の一覧を読むだけ（media-tile の img src か背景 URL。旧スロットは data-id）。 */
+export function readImageKeys(page) {
+  return page.evaluate(() => {
+    const tiles = [...document.querySelectorAll('[data-testid="media-tile"]')];
+    if (tiles.length) {
+      return tiles.map((t) => {
+        const img = t.querySelector('img');
+        if (img) return img.getAttribute('src') || '';
+        const m = (t.getAttribute('style') || '').match(/url\(["']?([^"')]+)/);
+        return m ? m[1] : t.textContent.trim().slice(0, 40);
+      });
+    }
+    return [...document.querySelectorAll('.js_thumbnail-wrapper.-image-exists .thumbnail.js_image-thumbnail')]
+      .map((d) => d.getAttribute('data-id') || d.getAttribute('style') || '');
+  });
+}
+
 /** 画像スロット（アップロード済み画像）を読むだけ。画面は変えない。 */
 export function readImageSlots(page) {
   return page.evaluate(() =>

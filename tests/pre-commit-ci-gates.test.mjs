@@ -209,3 +209,39 @@ test('DN-0998: 動画パックと台帳を stage したら、台帳・表紙・�
   assert.deepEqual(ids(['.claude/state/assets/drive-manifest.json']).filter((id) => VIDEO.includes(id)), ['youtube-cover-handoff']);
   assert.deepEqual(ids(['content/sns/x/review.json']).filter((id) => VIDEO.includes(id)), [], '動画パックの外は回さない');
 });
+
+test('failureLines: spec reporter の落ちたテストの節（assert の差分＝unclassified の一覧）も残す（DN-1303）', () => {
+  const out = [
+    '✔ a (1ms)',
+    '✖ 実際の note の記事はすべてテーマに分類できる (3ms)',
+    'ℹ fail 1',
+    '✖ failing tests:',
+    '',
+    'test at tests/content-theme.test.mjs:58:1',
+    '✖ 実際の note の記事はすべてテーマに分類できる (3ms)',
+    '  AssertionError: Expected values to be strictly deep-equal:',
+    "  + actual - expected\n  + [ 'x/article.md' ]",
+    ...Array.from({ length: 40 }, (_, i) => `tail ${i}`),
+  ].join('\n');
+  const picked = failureLines(out);
+  assert.ok(picked.some((l) => l.includes("'x/article.md'")), '差分の中身が残る');
+  assert.ok(picked.length > 25, '末尾 25 行より広く拾う');
+  assert.deepEqual(failureLines('✔ a\nℹ fail 0'), []);
+});
+
+test('大きいマージ（249 ファイル）の staged でも、unit-tests は重複なく 1 本の node --test に束ね、hook の git 変数を外す（DN-1303）', () => {
+  const staged = [
+    ...Array.from({ length: 120 }, (_, i) => `content/note/1級・2級土木/x${i}/article.md`),
+    ...Array.from({ length: 80 }, (_, i) => `content/site/civil-construction-1/a${i}/article.mdx`),
+    ...Array.from({ length: 30 }, (_, i) => `scripts/lib/m${i}.mjs`),
+    ...Array.from({ length: 19 }, (_, i) => `tests/t${i}.test.mjs`),
+  ];
+  assert.equal(staged.length, 249);
+  const tests = unitTestsFor(staged);
+  assert.equal(new Set(tests).size, tests.length, 'テストの重複なし');
+  assert.ok(tests.includes('tests/content-theme.test.mjs'));
+  const gate = planGates(staged).find((g) => g.id === 'unit-tests');
+  assert.deepEqual(gate.cmd(gate.files).slice(0, 2), ['node', '--test']);
+  const env = gateEnv(gate, { GIT_INDEX_FILE: '/x/index', GIT_DIR: '/x', PATH: '/bin' });
+  assert.deepEqual(env, { PATH: '/bin' });
+});

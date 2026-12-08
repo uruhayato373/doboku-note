@@ -10,6 +10,7 @@
  */
 
 import type { ReferenceItem } from '@/lib/extract-references';
+import { externalLinkRel } from '@/lib/external-link-rel';
 import InlineParts, { resolveHref } from '@/components/ui/InlineParts/InlineParts';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
 import MetaListItem from '@/components/ui/MetaListItem/MetaListItem';
@@ -35,7 +36,7 @@ export default function ExternalReferences({ references }: ExternalReferencesPro
               <a
                 href={resolveHref(item.url)}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel={externalLinkRel(resolveHref(item.url))}
                 className="block group"
               >
                 <MetaListItem title={item.title} source={item.source} />

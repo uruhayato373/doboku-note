@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T01:03:30.988Z",
+  "updated_at": "2026-12-08T02:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -10829,7 +10829,8 @@
       },
       "actions": [
         "src/components/ui/TextbookNav/ExamYearNav.tsx を記事末に追加（PR #1388）",
-        "2級の経験記述ガイド、1級・2級の試験概要、RCCM の概要に ctaLabel つきの SeeAlso を追加"
+        "2級の経験記述ガイド、1級・2級の試験概要、RCCM の概要に ctaLabel つきの SeeAlso を追加",
+        "2026-12-08: 流入上位 30 ページ（GA4 2026-12-06 の集計）を機械で点検（対象 30・検査 30）。本文に次の行き先が無かった技術士一次 上下水道の過去問 R01〜R08 の 8 本に、対策ガイドへの SeeAlso と前後年度・同年度の他科目への RelatedKeywords を追加（PR #1886・本番 589e2ddf6）。回遊の部品と配置は EXP-065・068・071 の実行中のため変えていない。判定は target_delta のとおり 2027 年の試験期に前年同期と比べる（技術士一次は 2027-11 の試験の前後）"
       ],
       "baseline": {
         "measured_at": "2026-11-08",
@@ -10842,7 +10843,8 @@
           "action": "baseline",
           "summary": "週次レビュー W45: 新設の導線のため変更前 0 を baseline に記録。"
         }
-      ]
+      ],
+      "updated_at": "2026-12-08T02:00:00.000Z"
     },
     {
       "id": "EXP-057",
@@ -12092,6 +12094,129 @@
       "started_at": "2026-12-07",
       "next_check_date": "2027-01-11",
       "updated_at": "2026-12-07"
+    },
+    {
+      "id": "EXP-073",
+      "title": "5〜9 位で CTR の低い 4 本の題名と説明を検索語に合わせ、クリック率を上げる",
+      "hypothesis": "上位に居ながらクリックが少ないのは、題名と説明が検索語（〜とは・試験時間・経験論文）にそのまま答えていないため",
+      "target_metric": "4 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
+      "target_delta": "4 ページ合計のクリックが 1.5 倍。順位が 3 位以上下がるページが 2 本以上なら題名を戻す。RCCM は試験期外なので表示の減りを併せて読む",
+      "status": "running",
+      "created_at": "2026-12-08",
+      "started_at": "2026-12-08",
+      "next_check_date": "2027-01-12",
+      "updated_at": "2026-12-08T02:00:00.000Z",
+      "actions": [
+        "construction-inspection-types: seoTitle を「既済部分検査とは｜…」に、説明の先頭を既済部分検査の定義に変更（PR #1885・本番 337a6dfbe）",
+        "textbook-shovel-excavator: 説明の先頭をクラムシェル・ドラグラインの定義に変更（PR #1885）",
+        "concrete-engineer/guide-difference-chief: seoTitle と説明に試験時間（技士 2 時間・主任技士 3 時間）を追加（PR #1885）",
+        "rccm/guide-mondai1-keiken-ronbun: seoTitle を「RCCM 経験論文（問題1）の書き方」に変更（PR #1886・本番 589e2ddf6）",
+        "DN-1114 の残り: 会計実地検査は EXP-058。型枠の脱型強度（11/25 改訂済み・上位は官公庁の PDF）、総監 R08 記述（CTR 10.9% に回復）、1級 経験記述ガイド（試験後で表示 109）、RCCM 択一（表示 86）は後回し"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-08",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-06.json の 2026-11-05〜12-02（ページ別）: construction-inspection-types クリック 14・表示 893・CTR 1.6%・5.4 位 / textbook/shovel-excavator 8・554・1.4%・6.6 位 / concrete-engineer/guide/difference-chief 5・745・0.7%・9.0 位 / rccm/guide/mondai1-keiken-ronbun 8・514・1.6%・4.8 位。合計 クリック 35・表示 2706"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/practice/construction-inspection-types",
+            "/exam/civil-construction-1/textbook/shovel-excavator",
+            "/exam/concrete-engineer/guide/difference-chief",
+            "/exam/rccm/guide/mondai1-keiken-ronbun"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 1500
+      },
+      "history": [
+        {
+          "date": "2026-12-08T02:00:00.000Z",
+          "action": "start",
+          "summary": "DN-1114 の処置として記録。3 本は 2026-12-08 の本番 337a6dfbe、RCCM は同日の 589e2ddf6 で反映。"
+        }
+      ]
+    },
+    {
+      "id": "EXP-074",
+      "title": "営業所技術者の入口記事で、事業者向けの検索語（技術者の要件）に表示が出るかを確かめる",
+      "hypothesis": "一人親方・中小建設業者は資格の勉強では検索しないが、営業所技術者の要件でつまずく語では検索し、そこから 2級・1級土木の教材へ送れる",
+      "target_metric": "/practice/eigyosho-gijutsusha-shikaku の GSC の表示・クリック・検索語（公開から 28 日・84 日）",
+      "target_delta": "28 日で事業者向けの語（営業所技術者・専任技術者・実務経験 証明 など）に表示が出る。84 日で表示 300 以上なら同じ切り口の記事を広げ、出なければ受験者向けの入口（資格手当・取るメリット）に絞る",
+      "status": "running",
+      "created_at": "2026-12-08",
+      "started_at": "2026-12-08",
+      "next_check_date": "2027-01-05",
+      "updated_at": "2026-12-08T02:00:00.000Z",
+      "actions": [
+        "入口記事 /practice/eigyosho-gijutsusha-shikaku を公開（PR #1885・本番 337a6dfbe）。license-requirements・keishin-bidder-qualification と相互リンク",
+        "2級土木の概要・1級土木の試験概要と双方向にリンク（PR #1886・本番 589e2ddf6）。記事内に 2級の経験記述の教材の案内",
+        "題名は制度の名前（営業所技術者・旧専任技術者）に寄せた。悩みの語が出るかは 28 日の検索語で確かめて題名を見直す",
+        "84 日の判定は 2027-03-02。28 日の記録のあと next_check_date をこの日に進める"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-08",
+        "source": "design",
+        "note": "新規ページのため変更前の値は 0。シリーズ「建設業の経営と法務」14 章は GSC 2026-10-12〜11-08 の上位 1,000 ページに 1 章だけ（クリック 1・表示 7）"
+      },
+      "history": [
+        {
+          "date": "2026-12-08T02:00:00.000Z",
+          "action": "start",
+          "summary": "DN-1120 の計測を実験台帳へ移した（カードは閉じる）。"
+        }
+      ]
+    },
+    {
+      "id": "EXP-075",
+      "title": "スクレーパー（重機）とブラインド訓練の 2 本の題名・説明を、実際に表示が多い検索語に合わせてクリック率を上げる",
+      "hypothesis": "scraper は表示の多い語が「スクレーパー 重機」「モータースクレーパー」（1.2 位・表示 134・クリック 0）なのに題名がスクレープドーザ中心で、blind-drill は 3.9 位でも説明が定義に直接答えていないため、クリックされていない",
+      "target_metric": "2 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
+      "target_delta": "2 ページ合計のクリックが 1.5 倍。順位が 3 位以上下がったら題名を戻す",
+      "status": "running",
+      "created_at": "2026-12-08",
+      "started_at": "2026-12-08",
+      "next_check_date": "2027-01-12",
+      "updated_at": "2026-12-08T09:00:00.000Z",
+      "actions": [
+        "textbook-scraper: seoTitle を「スクレーパー（重機）とは｜モータスクレーパ・被けん引式・スクレープドーザの違いと運搬距離」に、説明の先頭をスクレーパーの定義に変更（DN-1404）",
+        "blind-drill: 説明の先頭を「ブラインド訓練とは」の定義に変更（seoTitle は 11/12 に変更済みのまま・DN-1323）"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-08",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-06.json の 2026-11-05〜12-02（ページ別）: textbook/scraper クリック 23・表示 1,436・CTR 1.6%・4.5 位 / keywords/blind-drill 8・567・1.4%・4.3 位。クエリ: スクレーパー 重機 1/238・5.9 位、モータースクレーパー 0/134・1.2 位、ブラインド訓練とは 2/168・3.9 位"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/exam/civil-construction-1/textbook/scraper",
+            "/exam/pe-comprehensive-management/keywords/blind-drill"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 1500
+      },
+      "history": [
+        {
+          "date": "2026-12-08T09:00:00.000Z",
+          "action": "start",
+          "summary": "DN-1404・DN-1323 の処置として記録。本番反映は次の deploy。"
+        }
+      ]
     }
   ]
 }

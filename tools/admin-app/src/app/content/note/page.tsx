@@ -9,7 +9,7 @@ import {
   noteRepoRelPath,
   type NoteArticle,
 } from '@/lib/content';
-import { noteSyncPlan, type SyncItem, type SyncPart } from '@/lib/note-sync';
+import { noteSyncPlanFromIndex, type SyncItem, type SyncPart } from '@/lib/note-sync';
 
 export const dynamic = 'force-dynamic';
 
@@ -161,7 +161,7 @@ export default async function ContentNotePage({
   };
 
   const all = noteArticles();
-  const plan = noteSyncPlan();
+  const plan = noteSyncPlanFromIndex();
   const syncByPath = new Map<string, SyncItem>(plan.items.map((s) => [s.path, s]));
   const syncOf = (i: NoteArticle) => syncByPath.get(noteRepoRelPath(i.rel)) ?? null;
   const isReady = (i: NoteArticle) => plan.ok && syncOf(i)?.status === 'ready';
