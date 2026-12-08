@@ -153,7 +153,7 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 - 投稿は太平洋時間の 1 日の割当（`maxUploadsPerDay` 4 本）の範囲。`uploadPriority: longform`（2026-11-12 の決定）の間は、在庫の通常動画が尽きるまで割当を全部通常動画に使い、先の日付の予約を早く埋める（公開は 1 日 2 本のまま）。ショートの投稿はその後に回る。ショートの在庫がある作品の通常動画を先に出す。
 - ショートの公開は親の公開の 10 時間後以降の枠（`SHORT_AFTER_PARENT_HOURS`）。親が公開されてから、その夜の実行で関連動画を設定して予約できる間を空ける。
 - `run` は develop へ commit・push する。他のセッションと作業ツリーを共有しない専用の worktree で回す（未コミットの変更があると止まる）。
-- `expired` は関連動画を設定できないまま公開日時を過ぎたショート。日時を付け直す。
+- `expired` は関連動画を設定できないまま公開日時を過ぎた投稿済み（uploaded_private）のショート。`run` が空き枠（親の公開の 10 時間後以降）へ付け直し、方針の承認（公開日時は承認の digest に入る）も書き直す。手で打つなら `npm run registry -- retime-short --pub <ID> [--publish-at <日時>] [--commit]`（dry-run が既定・運営者の承認の行は止まる）。付け直した後は、関連動画が未記録なら Studio で設定して `record-related`、記録済みなら次の `run` が予約する（DN-1354）。
 - 予約の後の段は `node --env-file=.env.local scripts/youtube/video-factory.mjs status --r2` で見る。`verify` は公開日時を過ぎても毎朝の照合（reconcile）で published になっていない行、`cleanup-pending` は R2 の転送ファイル（video/render/<作品>/）が残る行で、予約を実体で確かめてから `video-factory cleanup --packs …` で消す（DN-1070）。
 - 直すまで出さない作品は `config/video-auto-publish.json` の `hold`（作品・理由・カード）に書く。通常動画・ショート・承認の付け直しのどれも出さない。直したら行を消す。
 - 前倒しの間は、前倒しより前に承認して未投稿の通常動画（`toReplace`）の承認を `run` が外し、空き枠から日時を付け直して同じ流れに乗せる（承認は予約の前に関門で書き直す）。改訂版（diagram-led）は DN-0670 の判断待ちで対象外。
