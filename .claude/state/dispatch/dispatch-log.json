@@ -12165,6 +12165,19 @@
       "commit": "f8730bc5fac9",
       "verification": "check-doc-refs・check-relative-links・check-doc-coupling・check-domains・PR #1894 の CI pass",
       "note": "5 件とも運営者が決め（2026-12-08）、実施した。(1) CLAUDE.md は正本を指す形に（63f457ed9）。(2)〜(5) は PR #1894: marketing 本体の市場・競合を結論＋参照に縮め、古いレビュー 2 本は結論の抽出を確かめて削除、採点規約を .claude/knowledge/reference/keyword-qa-rubric.md へ移し、docs を各ディレクトリの連番に改名（35 件・引用約 1,000 件・旧→新の表は docs/README.md）、更新日を「最終更新」に統一"
+    },
+    {
+      "id": "DN-1196",
+      "at": "2026-12-08",
+      "task": "土曜の収集を軽くし（重い照合の頻度を下げる）、再起動で途中終了した段を自動で回し直す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "1158253304e9",
+      "verification": "node --test tests/weekly-collect-plan.test.mjs tests/weekly-review-launchd.test.mjs",
+      "note": "PR #1595（2026-11-14）で重い照合の頻度を下げ（note-audit を間隔ごと・公開ページの撮影を --review のときだけ）、RunAtLoad と --resume-plan で途中終了した範囲を回し直す。前段は 108〜129 分→39〜54 分。後段の残りは note 同期（反映の本作業）で、頻度は今のままと運営者が承認（2026-12-08）"
     }
   ]
 }
