@@ -3055,6 +3055,47 @@
         "/exam/pe-comprehensive-management/past-exams/h27-primary",
         "/exam/pe-comprehensive-management/keywords/clearance-level"
       ]
+    },
+    {
+      "runId": "2026-12-07T22-40-07Z",
+      "collectedAt": "2026-12-07T22:40:07.514Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 13,
+      "accepted": 10,
+      "alreadyIndexed": 3,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-comprehensive-management/keywords/demand-forecasting",
+        "/exam/pe-comprehensive-management/keywords/csv",
+        "/exam/pe-comprehensive-management/keywords/de-jure-standard",
+        "/exam/pe-comprehensive-management/keywords/e-waste",
+        "/exam/pe-comprehensive-management/keywords/global-hr-development",
+        "/exam/pe-comprehensive-management/keywords/human-development-index",
+        "/exam/pe-comprehensive-management/keywords/labor-relations-adjustment-act",
+        "/exam/pe-comprehensive-management/keywords/lifecycle-assessment",
+        "/exam/pe-comprehensive-management/keywords/recruitment-management",
+        "/exam/pe-comprehensive-management/keywords/reliability-block-diagram",
+        "/exam/pe-comprehensive-management/keywords/surcharge",
+        "/exam/pe-comprehensive-management/keywords/wellbeing-org",
+        "/standards/shikoku/manual"
+      ],
+      "acceptedSlugs": [
+        "/exam/pe-comprehensive-management/keywords/csv",
+        "/exam/pe-comprehensive-management/keywords/e-waste",
+        "/exam/pe-comprehensive-management/keywords/global-hr-development",
+        "/exam/pe-comprehensive-management/keywords/human-development-index",
+        "/exam/pe-comprehensive-management/keywords/labor-relations-adjustment-act",
+        "/exam/pe-comprehensive-management/keywords/recruitment-management",
+        "/exam/pe-comprehensive-management/keywords/reliability-block-diagram",
+        "/exam/pe-comprehensive-management/keywords/surcharge",
+        "/exam/pe-comprehensive-management/keywords/wellbeing-org",
+        "/standards/shikoku/manual"
+      ]
     }
   ]
 }

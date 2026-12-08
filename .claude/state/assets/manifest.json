@@ -94044,6 +94044,32 @@
       "verifiedAt": "2026-12-06T05:12:05.372Z",
       "width": 1280,
       "height": 670
+    },
+    "content/site/civil-construction-1/guide-after-pass/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/civil-construction-1/guide-after-pass/ogp.png",
+      "sha256": "d2022f96fd67f3424ff497ebc562dd7f52e9099fa072bf2c7b0b97558a062287",
+      "bytes": 586435,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-07T22:45:25.448Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "0226c57d2d185a33"
+    },
+    "content/site/civil-construction-2/guide-after-pass/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/civil-construction-2/guide-after-pass/ogp.png",
+      "sha256": "5265496fa117f06e76b7239be19d4be29ae02a8ae1ddec741845a70681543eb3",
+      "bytes": 658942,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-07T22:45:25.696Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "f9179c79f6dac091"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
