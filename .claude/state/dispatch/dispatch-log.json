@@ -12239,6 +12239,23 @@
       "commit": "0aa4078194bd",
       "verification": "grep -n DN-1315 scripts/lib/coconala-form.mjs",
       "note": "経験記述 合格診断の FAQ の「減点ワースト3」は 12/8 時点で公開ページに残るが、運営者の判断（2026-12-08）でそのままにする。保存後に読み直して食い違いを exit 2 にする検査は coconala-form.mjs に入っている"
+    },
+    {
+      "id": "DN-1034",
+      "at": "2026-12-08",
+      "task": "twitter CLI の認証先が投稿用の @doboku373 になっていて、X ポリシー §11.7 と違う",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "scripts/x/scout-x-competitors.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "be4bbc716e1d",
+      "verification": "node scripts/x/scout-x-competitors.mjs --handle test; test $? -eq 2",
+      "note": "PR #1897: scout-x-competitors は twitter whoami に uruhayato373 が無ければ exit 2（@doboku373・CLI 無しを含む）。§11.7 に追記。Mac mini に CLI は入れず、読み取りは Yahoo!リアルタイム検索（運営者判断 2026-12-08）"
     }
   ]
 }
