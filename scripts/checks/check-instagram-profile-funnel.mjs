@@ -10,13 +10,15 @@ import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { utmChannel } from '../lib/utm-contract.mjs';
 import { InstagramPinnedPopImage } from '../lib/dataset-schemas-content.mjs';
+import { loadRegistry } from '../lib/content-registry.mjs';
 
 const account = readDataset(REPO_ROOT, 'config.ig-account');
 const problems = checkInstagramProfileFunnel(account, utmChannel('instagram.bio'), SITE_ORIGIN);
 const base = join(REPO_ROOT, 'content/sns/instagram/profile-pinned');
 const manifest = readDataset(REPO_ROOT, 'config.instagram-pinned');
 const drive = readDataset(REPO_ROOT, 'state.drive-manifest');
-problems.push(...checkInstagramPinnedPlan(account, manifest));
+problems.push(...checkInstagramPinnedPlan(account, manifest, loadRegistry(REPO_ROOT).publications));
+let checkedMaterials = 0;
 for (const post of manifest.posts) {
   const dir = join(base, post.key);
   const cover = join(dir, 'carousel/img/00-cover.png');
@@ -29,6 +31,7 @@ for (const post of manifest.posts) {
     continue;
   }
   const meta = InstagramPinnedPopImage.parse(JSON.parse(readFileSync(provenance, 'utf8')));
+  checkedMaterials++;
   const coverRel = `content/sns/instagram/profile-pinned/${post.key}/carousel/img/00-cover.png`;
   const routeRel = `content/sns/instagram/profile-pinned/${post.key}/carousel/img/01-route.png`;
   if (drive.entries?.[coverRel]?.sha256 !== meta.output?.sha256 || !drive.entries?.[routeRel]?.sha256) {
@@ -44,7 +47,7 @@ for (const post of manifest.posts) {
   }
   if (readFileSync(caption, 'utf8').trim() !== post.caption) problems.push(`${post.key}: キャプション原稿がマニフェストと違う`);
 }
-console.log(`[instagram-profile-funnel] 1プロフィール・1リンク・固定投稿${manifest.posts.length}本を検査 / 違反 ${problems.length} 件`);
+console.log(`[instagram-profile-funnel] 1プロフィール・1リンク・固定計画${account.profile.pinnedPosts.length}本・旧固定投稿${checkedMaterials}本を検査（原稿・来歴の対象${manifest.posts.length}本） / 違反 ${problems.length} 件`);
 for (const problem of problems) console.error(`FAIL ${problem}`);
 if (problems.length) process.exit(1);
 console.log('PASS');

@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import matter from 'gray-matter';
 import { REPO_ROOT, SNS_CONTENT_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
+import { datasetPath } from '../lib/datasets.mjs';
 import { readJson, writeJson } from '../lib/json-io.mjs';
 import { loadRegistry, orderedQualifications, qualificationShortLabel, qualificationBadgeLabel } from '../lib/qualification-registry.mjs';
 import { SITE_ORIGIN, IG_HANDLE } from '../lib/site-identity.mjs';
@@ -163,7 +164,7 @@ const unconfirmed = rows.filter((s) => s.target.status === '未確認');
 const howto = [
   '# 資格別ハイライト：スマホ貼付手順', '',
   '**保存方針:** SVG・この手順書・stories.json・生成スクリプトは Git 管理対象。PNG は再生成物なので Git 管理しない（既存 .gitignore の content/sns/instagram/**/*.png に該当）。人が使うため、長期保管先は既存 Drive vault の「制作物/IGレンダー/」（ig-rendered-image）。今回はローカル生成のみ、Drive 転送は未実施。PNG はこのフォルダからスマホへ AirDrop 等で転送する。', '',
-  `**戦略照合:** ${strategy} の本文は、制作時に前工程の .tmp/ig-strategy/02-codex.log の最終差分109行で確認した。${strategyExists ? '現在は原本ファイルも存在する。' : '現在の作業フォルダには原本ファイルがなく、正式配置は未了。'} 「資格の入口・販売を押さない」に合わせる。戦略内の用途別ハイライト案は今回の資格別入口の依頼で置き換え、6週のフィード試行計画は変更しない。`, '',
+  `**戦略照合:** ${strategy} の「資格の入口・販売を押さない」に合わせる。2026-12-09承認の資格別構成を採用し、6週のフィード試行計画は変更しない。`, '',
   '## 構成', '',
   `重点は business-direction の qualifications、名称と順番は qualification-registry に従う。${groups.length} ハイライト・ストーリー ${rows.length} 枚・カバー ${groups.length} 枚。`, '',
   '| ハイライト名 | 構成 | カバー |', '|---|---|---|',
@@ -181,11 +182,11 @@ const howto = [
   '操作名・カバー選択欄・リンクの文字編集欄は端末で未確認。実機に表示される同等の操作を選ぶ。ハイライトの画面上の並びが提案順になるかも実機で確認する。', '',
   '手順の参照: [Meta公式・ストーリーズとハイライト](https://en-gb.facebook.com/business/learn/lessons/instagram-stories)、[Instagram公式・アーカイブとカバー](https://en-gb.facebook.com/business/news/instagram/stories-highlights-and-archive)、[リンクスタンプのテキスト設定](https://buffer.com/resources/how-to-add-link-to-instagram-story/)。旧 build-stories.mjs の「24時間後は追加不可」は採用していない。', '',
   '## 既存ハイライトの差し替え', '',
-  `設定上の現行名: ${account.profile.highlights.join(' / ')}。実アカウントの状態は未確認。`, '',
+  `設定上の差し替え先: ${account.profile.highlights.join(' / ')}。実アカウントへの反映・状態確認は未実施。`, '',
   `1. 現行の各ハイライトをスマホで確認し、残すストーリーを記録する。新しい素材は ${[...groups].reverse().map((g) => g.label).join(' → ')} の順に、資格内は 01 から追加する。「はじめに」は最後に更新する。更新時に並びが変わる場合への対処で、表示順の保証ではない。`,
   '2. 同じ資格の既存ハイライトがあればそこへ新しい2〜3枚を追加し、動作を確認してから旧ストーリーをハイライトから外す。既存がなければ新規作成する。新素材の確認前に旧入口を消さない。',
   '3. 「無料教材」「答案・添削」に残す導線がないことを確認してから、そのハイライトを整理する。アーカイブ内の元ストーリー削除とは区別する。',
-  '4. カバーと名前を表に合わせ、プロフィール上の表示を確認する。config の変更案は .tmp/ig-strategy/03-config-proposal.md。今回は設定を書き換えていない。', '',
+  `4. カバーと名前を表に合わせ、プロフィール上の表示を確認する。差し替え先の正本は ${datasetPath('config.ig-account')} の profile.highlights。設定への反映と実機での差し替え完了を区別する。`, '',
   '## 画像ごとの URL とスタンプ文言', '',
   `URL は全${rows.length}枚で別の utm_content（資格ID-番号、はじめには intro-番号）。キャンペーンは ig-highlight、source=instagram、medium=social。リンク先はサイトの資格ハブまたは無料 note L2 のみ。`, '',
   '| 画像 | スタンプ文言 | 貼り付ける URL |', '|---|---|---|',

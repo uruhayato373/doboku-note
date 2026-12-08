@@ -2,8 +2,8 @@
 export function checkInstagramProfileFunnel(account, utm, siteOrigin) {
   const problems = [];
   const bio = account?.profile?.bio ?? '';
-  if (!bio.includes('技術士一次') || !bio.includes('コンクリート') || !bio.includes('リンク')) {
-    problems.push('自己紹介に優先資格とリンク案内が揃っていない');
+  if (!bio.includes('1級土木') || !bio.includes('無料ガイド') || !bio.includes('リンク')) {
+    problems.push('自己紹介に1級土木の入口と無料ガイドへのリンク案内が揃っていない');
   }
   let url;
   try { url = new URL(account?.profile?.websiteUrl); }
@@ -23,18 +23,32 @@ export function checkInstagramProfileFunnel(account, utm, siteOrigin) {
   return problems;
 }
 
-/** 固定投稿の計画が、作成済みのカルーセルと同じ3本を指すことを検査する。 */
-export function checkInstagramPinnedPlan(account, manifest) {
+/** 固定計画と旧固定専用原稿を別々に検査する。planned は素材・URL未作成を許し、予約以降は公開台帳と照合する。 */
+export function checkInstagramPinnedPlan(account, manifest, publications = []) {
   const problems = [];
   const pins = account?.profile?.pinnedPosts ?? [];
   const posts = manifest?.posts ?? [];
-  if (pins.length !== 3 || posts.length !== 3) problems.push('固定投稿の計画と原稿は3本ずつ必要');
-  for (let i = 0; i < Math.min(pins.length, posts.length); i++) {
+  if (pins.length !== 3 || posts.length !== 3) problems.push('固定投稿の計画と旧固定専用原稿は3本ずつ必要');
+  if (new Set(pins.map((pin) => pin.key)).size !== pins.length) problems.push('固定投稿のIDが重複している');
+  for (let i = 0; i < pins.length; i++) {
     const pin = pins[i];
-    const post = posts[i];
-    if (pin.order !== i + 1 || pin.key !== post.key) problems.push(`固定投稿 ${i + 1} の順序・IDが原稿と違う`);
+    if (pin.order !== i + 1) problems.push(`固定投稿 ${i + 1} の順序が不正`);
     if (!['planned', 'scheduled', 'published', 'pinned'].includes(pin.status)) problems.push(`${pin.key}: 固定状態が不正`);
-    if (pin.status === 'pinned' && !pin.url) problems.push(`${pin.key}: 実表示URLのない固定完了記録`);
+    if (['published', 'pinned'].includes(pin.status) && !pin.url) problems.push(`${pin.key}: 実表示URLのない公開・固定完了記録`);
+    if (pin.status === 'planned') continue;
+    // 固定専用・通常枠とも、key は登録した素材フォルダの末尾と一致させる。
+    const matches = publications.filter((p) => p.channel === 'instagram' && p.format === 'carousel' && p.legacyKey?.split('/').at(-1) === pin.key);
+    if (matches.length !== 1) {
+      problems.push(`${pin.key}: 公開台帳のカルーセルを1件に特定できない`);
+      continue;
+    }
+    const publication = matches[0];
+    const expectedStatus = pin.status === 'pinned' ? 'published' : pin.status;
+    if (publication.status !== expectedStatus) problems.push(`${pin.key}: 固定計画と公開台帳の状態が違う`);
+    if (pin.url && pin.url !== publication.platform?.url) problems.push(`${pin.key}: 実表示URLが公開台帳と違う`);
+  }
+  // 旧3件は固定解除後も原稿・公開履歴を残す。新計画との配列位置の一致は求めない。
+  for (const post of posts) {
     if (post.caption?.length > 2200 || !post.caption?.includes('プロフィールのリンク') || !post.caption?.includes('無料') || !post.caption?.includes('教材')) {
       problems.push(`${post.key}: キャプションの長さまたは導線が不足`);
     }
