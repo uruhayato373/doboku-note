@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r02-management-engineering",
+  "year": "R02",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T21:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 19,
+    "issues": [
+      "Ⅲ-18: 図の alt が答えを示唆する書き方（図1だけ傾きの向きが逆）→図①から図⑤の5つの折れ線図という中立な記述に変更"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典19ページと図7枚を1問ずつ照合し、35問・175肢の問題文・選択肢・表に不一致がないこと（Ⅲ-16 の K=4.0 の 0.00031671 は原典の印刷どおり）を確認した。Ⅲ-3 は JIS Z 8141:2001、Ⅲ-22 は JIS Q 21500:2018、Ⅲ-31 は JIS Z 8115:2019 の本文で、Ⅲ-29 は日本VE協会の公開資料で確かめ、確かめられた範囲に解説を書き直した。Ⅲ-4・6・8・16・24 の解説も具体化した。"
+  }
+}
