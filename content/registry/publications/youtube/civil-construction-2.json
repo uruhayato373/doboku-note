@@ -131,7 +131,7 @@
       "work": "c2-niji-gakka-mihon",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/cover",
         "scene-001": "civil-construction-2/c2-niji-gakka-mihon/youtube.longform/scene-001",
@@ -174,6 +174,9 @@
         "by": "policy",
         "at": "2026-12-08T21:54:24.371Z",
         "contentSha256": "559c5ec9df0f67d4f95bf169518cac98e5d6a8fe37e2e6332d97c9d25bbbcc16"
+      },
+      "times": {
+        "rendered": "2026-12-08T21:58:17.356Z"
       }
     },
     {
