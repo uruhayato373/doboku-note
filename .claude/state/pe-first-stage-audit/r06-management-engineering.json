@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r06-management-engineering",
+  "year": "R06",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 21,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典21ページを1問ずつ照合し、問題文・選択肢の食い違いなし（Ⅲ-15・20の数式を挟む「、」は原典「，」だが BROKEN_MATH 回避のため据え置き）。計算問題（Ⅲ-5・9・14・15・20・25・27）は誤答肢の値も検算した。Ⅲ-1・3・18・31・34・35の解説を、JIS Z 0111・JIS Q 9024（kikakurui）、農林水産省資料、IE解説記事で確かめた範囲に書き直した。図4点（q6・9・14・18）は欠け・答えの写り込みなし。"
+  }
+}
