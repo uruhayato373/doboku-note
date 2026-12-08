@@ -12126,6 +12126,32 @@
       "executor": "claude-code",
       "outcome": "dropped",
       "note": "2026-12-08 運営者の判断で中止。親 15 本から 30 本のショートは作らない（画像生成のプランは 11/22 に下げ済み、試行 DN-1001 の判定は 12/15）。設計済み 10 本の shorts-design.json と youtube.json の行は在庫候補として残す"
+    },
+    {
+      "id": "DN-0770",
+      "at": "2026-12-08",
+      "task": "check-local-data の PDF 以外の申告外 185 件を local-data.json に区分するか置き場へ移す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "061769079cc9",
+      "verification": "check-local-data の classify（申告外 0）・check-drive-vault ✓",
+      "note": "申告外は 2026-12-08 時点で 28 件（185 件から減っていた）。すべて gitignore 済みの生成物・配布物・端末の状態で、消さずに local-data.json へ区分した（.lighthouseci・.local/cache・public/data・llms・quiz・src/config の生成 2 本＝regenerable、scripts/kindle-dist＝offloaded（sync-kindle-dist・private R2）、.local/affiliate-status＝device）。新しい区分でメインの作業ツリーを照合して申告外 0・期限切れ 0、check-drive-vault は整合"
+    },
+    {
+      "id": "DN-0771",
+      "at": "2026-12-08",
+      "task": "手元データの期限切れ（.tmp・.claude/state）を片付ける",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "061769079cc9",
+      "verification": "check-local-data の classify（stale 0・staging 122 件はすべて上限内）",
+      "note": "2026-12-08 に測り直すと staging の上限超えは 0 件（.tmp の上限 14 日を過ぎたファイル 0）。運営者と一緒に片付けた分（11-24 の PDF 384 本など）と以後の運用で解消済み。申告外 28 件は DN-0770 で区分した"
     }
   ]
 }

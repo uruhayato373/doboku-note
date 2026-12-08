@@ -1422,16 +1422,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 **完了条件**: 総監 トレードオフ思考の公開ページ（有料は購入者の表示）に `[ ]` が出ていない。
 
-### [DN-0771] 手元データの期限切れ（.tmp・.claude/state）を片付ける
-タグ: [インフラ・計測] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-10-19]
-
-**起点**: obsidian の TODO マスタ ^t-0016（3リポ共通）を各リポへ展開（2026-10-19）。方針は .claude/shared-policy/LOCAL-DATA.md。2026-10-19 の `npm run check-local-data` で staging の上限超えが 1,985 件（主に `.tmp/` 1.2GB と `.claude/state/` の下書き。`.tmp/kindle-pop` 430MB など採用済みかもしれない成果物も混ざる）。
-
-**やること**: 上限超えを1件ずつ「採用済み→置き場（R2・Drive・原稿）へ移す」「使い捨て→消す」に分ける。今後の使い捨ては `.tmp/scratch/` に出す。
-
-**完了条件**: `npm run check-local-data` の staging 上限超えが 0 件。
-
-**止まっている所**: 1 件ずつ「置き場へ移す／消す」の判断が要り、消すのは取り消せないので、運営者と一緒に進める（2026-10-21 オーナー決定）。件数は着手時に `npm run check-local-data` で測り直す（2026-10-21 は上限超え 5,858 件）。
 
 ### [DN-0756] R2画像の更新後も同じURLのCDNキャッシュが旧版を返す
 タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-10-16]
@@ -2059,16 +2049,6 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 
 完了条件: 4 群とも、外した群は _redirects と表から消え、外さなかった群は理由と次の見直し時期が表に書かれている。
 
-### [DN-0770] check-local-data の PDF 以外の申告外 185 件を local-data.json に区分するか置き場へ移す
-タグ: [インフラ・計測] [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-10-19]
-
-**起点**: 「手元の PDF を Google ドライブに移す」（obsidian の TODO マスタ ^t-0003）の残り。PDF は 2026-11-24 に片付き、check-drive-vault は FAIL 0・WARN 0、手元にしか無い PDF は 0 件（.tmp と .local/cache の作業用 384 本は運営者の承認で削除）。置き場の決め方は .claude/shared-policy/LOCAL-DATA.md と asset-storage-policy.md §1。
-
-**やること**: `npm run check-local-data` の PDF 以外の申告外（2026-11-24 時点 185 件。config/ogp/backgrounds・.claude/pdfs など）を、local-data.json に区分するか置き場へ移す。件数は着手時に測り直す。
-
-**完了条件**: npm run check-local-data と npm run check-drive-vault が通る。
-
-**注意**: Drive へ `--force` で反映する前に、手元と vault のどちらが新しいかを見る（2026-11-24 に 27 件を古い版で上書きして戻した。検査は #1735 で vault-newer を分け、--pull を案内する）。
 
 ### [DN-0600] 過去問記事から一問一答（読み上げ）を作る生成器と quiz 形式のレンダーを作り、1級一次の 1 分野 20 問を試作する
 タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-10-08]
