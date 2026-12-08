@@ -11691,6 +11691,23 @@
       "commit": "74525a9946b9",
       "verification": "YouTube API で 3 本の publishAt を確認・旧 2 本は videos.list 0 件・在庫 9 本の verify-render 全件一致",
       "note": "2 本を上げ直して予約（kCPpfns-PfA 12/11 20:30・JRTCqMLXA8Y 12/12 12:15 JST）。旧 rkoe3GSxmU4・rq-yaYcnseU は運営者の指示で削除。原因の長さ照合の誤差は PR #1883 で修正（回帰テストあり）し、LIv0qIKNP-w も 12/11 12:15 に予約。在庫 9 本の描画の作業場はメインと Drive に揃えた"
+    },
+    {
+      "id": "DN-1319",
+      "at": "2026-12-08",
+      "task": "GSC の登録リクエスト（gsc-indexing-local）が 11/24・11/27 に失敗した（#1743）原因を直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "一過性の失敗で再発なし。失敗時は CI が Issue を立てる既存の通知で足りる"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "36567e041afd",
+      "verification": "gsc-indexing-local 12/7・12/8 sent（develop の chore(gsc-local) commit）・#1743 closed",
+      "note": "12/7・12/8 の実行が成功し Issue #1743 が閉じた。コードの変更なし"
     }
   ]
 }
