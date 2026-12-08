@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h24-applied-science",
+  "year": "H24",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 10,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典10ページを1問ずつ照合し、問題文・選択肢に不一致がないこと（数式間の「、」は許容）を確認した。Ⅳ-28は不適切選択の規則に合わせて正答2のみ❌・他を✅に直し、Ⅳ-4・6・10の誤答肢の解説を検算値に基づく具体的な文に、Ⅳ-25・26は確かめられない理由づけ（200℃など）を外した書き方に改めた。"
+  }
+}
