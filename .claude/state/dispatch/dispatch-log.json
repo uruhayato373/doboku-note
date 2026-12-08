@@ -11725,6 +11725,58 @@
       "commit": "774b2857bc67",
       "verification": "npm run check-external-links: 対象 5902 / 実検査 5692 / 切れ 0",
       "note": "22 件を移転先・上位ページへ差し替え、5 件はリンクを外した（PR #1885・本番 337a6dfbe）"
+    },
+    {
+      "id": "DN-1120",
+      "at": "2026-12-08",
+      "task": "営業所技術者の要件を資格で満たす入口記事を書き、建設業の経営と法務シリーズから施工管理の教材へ導線を引く",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "bbc28c6f290b",
+      "verification": "本番 curl で <main と相互リンクを確認・guide-fact-checker 誤り 0・check-doc-refs 通過",
+      "note": "入口記事を公開し、許可要件・経審の 2 章と 2級・1級土木のガイドを双方向に結線（PR #1885・#1886・本番 589e2ddf6）。28 日・84 日の判定は EXP-074 へ移した。戦略文書 01・18・24 を公開済みに書き換えた"
+    },
+    {
+      "id": "DN-0468",
+      "at": "2026-12-08",
+      "task": "定年後・転身キャリアのガイド 2 本（技術系公務員の再任用／建設コンサル・発注者支援への転身）を書く",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "bbc28c6f290b",
+      "verification": "check-guide-length 429 件通過・check-career-separation 通過・guide-fact-checker 誤り 0・本番 curl <main 1 件",
+      "note": "2 本とも公開: 再任用（/exam/pe-comprehensive-management/guide/public-engineer-after-60・公表資料だけで執筆、運営者判断 2026-12-08）とコンサル転身（/exam/civil-construction-1/guide/consultant-transition）。キーワード 3 本・資格一覧・既存 2 本から結線、note 導線なし"
+    },
+    {
+      "id": "DN-1114",
+      "at": "2026-12-08",
+      "task": "順位の割に CTR が低い 6 ページの題名・冒頭を、判定待ちの消化後に 1 本ずつ直す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "bbc28c6f290b",
+      "verification": "search-improvement status: 改善の記録なし 0・判定待ち 0",
+      "note": "判定待ち EXP-049/050/051 を閉じた。6 本の処置: RCCM 経験論文=EXP-073、会計実地検査=EXP-058、型枠の脱型強度・総監 R08 記述・1級 経験記述ガイド・RCCM 択一=後回し（理由は EXP-073 の actions）"
+    },
+    {
+      "id": "DN-0975",
+      "at": "2026-12-08",
+      "task": "流入上位 30 ページの回遊を直す（1 セッション 1.29 ページ）",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "bbc28c6f290b",
+      "verification": "本番 curl で r07-water-supply の <main を確認・EXP-056 の actions に判定の時期を記録",
+      "note": "流入上位 30 ページを機械で点検（対象 30・検査 30）し、行き先の無かった技術士一次 上下水道の過去問 8 本にリンクを追加（PR #1886・本番 589e2ddf6）。判定は EXP-056 に記録（2027 年の試験期に前年同期と比較）"
     }
   ]
 }
