@@ -12047,6 +12047,19 @@
       "commit": "d2d8c8686857",
       "verification": "data/business/records/measurement-2026-11-15・2026-12-06 の values",
       "note": "CI の取得で完了した週・月の values.xCampaignClicks に値が入った（2026-11-02〜08 週=3・10 月=4・11 月=3）。youtubeCampaignClicks の 0 行は UTM の不一致ではなく、概要欄のリンクを開いたのが人でなかったため（エンゲージ 0・数秒）。理由は measurement-incidents.md の 2026-11-12 に記録済み"
+    },
+    {
+      "id": "DN-1324",
+      "at": "2026-12-08",
+      "task": "quality:audit weekly の competitor-scan-due が 2 週続けて FAIL なので競合の再スキャンを回す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "fdca1b257d47",
+      "verification": "check-competitor-scan-due で positions OK・check-competitor-positions rc=0",
+      "note": "positions だけが DUE（分析 11-06〜11-12 < X の取得 11-15）。content-competitor-analyst で X の 11-15 取得を読み直し、主張の変わる資格は無し（pe-cm・pe-construction・concrete-diagnostician は数字のみ）。全 12 件の reviewedOn を 2026-12-08 にし、古くなった limits の文言を直した。主張の追加案（civil に LICEN0202・pc-yosou-serial の理由）は確度 low〜medium のため入れていない"
     }
   ]
 }

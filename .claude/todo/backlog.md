@@ -2044,12 +2044,6 @@ scripts/kindle/kdp-report.mjs の [3] で「通貨行を 1 行も読めず（UI 
 **完了条件**: 出す・見送るを決めて記録している。出す場合は、収益カレンダーに再開日と公開日が載っている。
 
 
-### [DN-1324] quality:audit weekly の competitor-scan-due が 2 週続けて FAIL なので競合の再スキャンを回す
-タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-11-28]
-
-起点: 週次レビュー（2026-11-23〜2026-11-29）。quality:audit weekly の competitor-scan-due が 2 週続けて FAIL。
-やること: 競合の再スキャン（/competitor-review）を回すか、期限を見直す。
-完了条件: competitor-scan-due が PASS になる。
 
 
 
