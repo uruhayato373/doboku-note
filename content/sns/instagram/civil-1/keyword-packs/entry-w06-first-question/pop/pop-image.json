@@ -1,0 +1,268 @@
+{
+  "policy": ".claude/knowledge/reference/pop-image-policy.md",
+  "designVersion": "pop-20260927",
+  "revision": "entry-pop-20261209",
+  "source": {
+    "path": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/pop/slides.json",
+    "originalPath": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/slides.json",
+    "originalSha256": "bb97ac5a09cecb2549c2b2b85ea3565455c551b7932970205794753bf28998a9",
+    "sha256": "e3237891d42cf456c41481982aa916a4a0212892b84042042d7c1c62b9f14e58"
+  },
+  "channel": "instagram",
+  "format": {
+    "carousel": [
+      1080,
+      1350
+    ],
+    "reel": [
+      1080,
+      1920
+    ],
+    "generatedOriginal": [
+      1122,
+      1402
+    ]
+  },
+  "copy": {
+    "path": "slides.json",
+    "title": [
+      "1級土木、",
+      "まず過去問1問"
+    ],
+    "body": [
+      "今週の学習、何から始める？"
+    ],
+    "note": [
+      "最初は、",
+      "疑問を見つける。"
+    ],
+    "source": "study",
+    "authority": null,
+    "exactGeneratedLines": [
+      "今週の学習、何から始める？",
+      "1級土木、",
+      "まず過去問1問",
+      "最初は、",
+      "疑問を見つける。"
+    ],
+    "copySha256": "519a5026fe1a3880933a1d1381aa844c0da5c9c623150d7691e5a05707dbc44b"
+  },
+  "evidence": "既存slides.jsonの照合済み本文・captionを短縮。新事実なし。全文の出典とcaptionを保持。",
+  "references": [
+    {
+      "path": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/pop/cover/cover-pop-20261209-v2.png",
+      "sha256": "e4e9ae33c5e782e4e30d91e6661d33d5a01c7a0a18345411f7fbf310d3ecba7b",
+      "purpose": "2026-12-09運営者採用済みW1 POP・先生同一性・3段文字組み"
+    }
+  ],
+  "pose": "片手に開いた無地の問題集を持ち、もう片方の手に持つ鉛筆の先をそのページへ向ける。",
+  "prompt": "Use case: ads-marketing / identity-preserve.\n参照画像は運営者採用済みW1のInstagram表紙。新しい週の表紙を同じ先生・絵柄・文字の強さ・白と紺と黄色の意匠で制作。参照の古い文言は一切写さない。\n出力は厳密な縦4:5の1024×1280ピクセル。2:3、3:4、正方形は禁止。\n以下の5行だけを各1回、一字も変えずに描く。\n<exact_text>\n今週の学習、何から始める？\n1級土木、\nまず過去問1問\n最初は、\n疑問を見つける。\n</exact_text>\n上段は1行目の問いを青い水平長方形の中に白い極太字。中央は2・3行目を画面最大の紺の極太ゴシック＋白と黄色の輪郭で大きく。下段左は4・5行目を黄色の水平長方形に紺の極太字。下段右に先生を大きく。文字と顔・手を重ねず、句読点も隠さない。\n先生は参照と同一の40代男性、同じ顔の輪郭・眼鏡・眉・目・短髪・軽いひげ。無地の白い安全ヘルメット、紺の作業服・白シャツ・紺ネクタイ・黄白の反射帯。セミリアル寄りアニメ調。若返らせない。\n今回のポーズ：片手に開いた無地の問題集を持ち、もう片方の手に持つ鉛筆の先をそのページへ向ける。\n手は左右1本ずつ、指は5本、自然な関節。小物は無地で文字を追加しない。上半身は下端に自然につながる。\n白背景、主色#1E73C8・濃色#155293・白・黄色。文字の輪郭も含め左右64px以上の安全余白。顔と文字は四辺から5%以上内側へ。文字と人物は十分大きく。\n帯・文字は水平。斜め帯・平行四辺形・円・ドット・網点・放射線・星・装飾アイコンは禁止。ブランド名、URL、ページ番号、出典、確認日、肩書き、価格、英語、ロゴ、署名、合格や昇給の約束、指定外の説明を描かない。\n",
+  "generation": {
+    "limit": 2,
+    "count": 1,
+    "selectedAttempt": 1,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "Codex built-in image_gen",
+        "prompt": "Use case: ads-marketing / identity-preserve.\n参照画像は運営者採用済みW1のInstagram表紙。新しい週の表紙を同じ先生・絵柄・文字の強さ・白と紺と黄色の意匠で制作。参照の古い文言は一切写さない。\n出力は厳密な縦4:5の1024×1280ピクセル。2:3、3:4、正方形は禁止。\n以下の5行だけを各1回、一字も変えずに描く。\n<exact_text>\n今週の学習、何から始める？\n1級土木、\nまず過去問1問\n最初は、\n疑問を見つける。\n</exact_text>\n上段は1行目の問いを青い水平長方形の中に白い極太字。中央は2・3行目を画面最大の紺の極太ゴシック＋白と黄色の輪郭で大きく。下段左は4・5行目を黄色の水平長方形に紺の極太字。下段右に先生を大きく。文字と顔・手を重ねず、句読点も隠さない。\n先生は参照と同一の40代男性、同じ顔の輪郭・眼鏡・眉・目・短髪・軽いひげ。無地の白い安全ヘルメット、紺の作業服・白シャツ・紺ネクタイ・黄白の反射帯。セミリアル寄りアニメ調。若返らせない。\n今回のポーズ：片手に開いた無地の問題集を持ち、もう片方の手に持つ鉛筆の先をそのページへ向ける。\n手は左右1本ずつ、指は5本、自然な関節。小物は無地で文字を追加しない。上半身は下端に自然につながる。\n白背景、主色#1E73C8・濃色#155293・白・黄色。文字の輪郭も含め左右64px以上の安全余白。顔と文字は四辺から5%以上内側へ。文字と人物は十分大きく。\n帯・文字は水平。斜め帯・平行四辺形・円・ドット・網点・放射線・星・装飾アイコンは禁止。ブランド名、URL、ページ番号、出典、確認日、肩書き、価格、英語、ロゴ、署名、合格や昇給の約束、指定外の説明を描かない。\n",
+        "promptSha256": "66e9626582578df4f2281b4347266f42c8f68429a4987e19c8ead2797706b106",
+        "copyCheck": {
+          "target": 5,
+          "checked": 5,
+          "failed": 0,
+          "texts": [
+            "今週の学習、何から始める？",
+            "1級土木、",
+            "まず過去問1問",
+            "最初は、",
+            "疑問を見つける。"
+          ],
+          "sourceSha256": "ebd438d97239e6c0be238109a4e1ddaae81385df9799cbeefc5414646fd3d725",
+          "promptSha256": "66e9626582578df4f2281b4347266f42c8f68429a4987e19c8ead2797706b106",
+          "checkedBeforeGeneration": true
+        },
+        "output": {
+          "path": "cover/cover-pop-20261209-attempt1.original.png",
+          "sha256": "f5bc405af93753e9b524feced23d186793cca65d682fdf938bf524a501f9863e",
+          "width": 1122,
+          "height": 1402
+        },
+        "ratioCheck": {
+          "expected": "4:5",
+          "widthDeviationPixels": 0.40000000000009095,
+          "tolerancePixels": 1,
+          "passed": true
+        },
+        "selected": true,
+        "review": "原寸1122×1402・幅360pxで5行を照合。誤字・文字切れなし。参照の顔・服装を保持し、指定ポーズを確認。"
+      }
+    ]
+  },
+  "storage": {
+    "png": "ig-rendered-image",
+    "mp4": "sns-archived-media",
+    "state": "Git除外のローカル保持。Drive転送・台帳更新は未実施。"
+  },
+  "review": {
+    "checkedAt": "2026-12-09",
+    "operatorApproval": "W1の形式採用済み。新規W2〜W6各画像の個別承認は未確認。",
+    "coverGeneratedText": {
+      "target": 5,
+      "checked": 5,
+      "failed": 0,
+      "method": "生成前にexact_textとslides.jsonを機械照合。生成後は原寸1122×1402と幅360pxで全5行を目視。"
+    },
+    "referenceSha": {
+      "target": 1,
+      "checked": 1,
+      "failed": 0
+    },
+    "sourcePreservation": {
+      "target": 6,
+      "checked": 6,
+      "failed": 0,
+      "method": "全6枚を元原稿・captionと意味照合。caption・出典全文・型・送り先と元原稿SHAは機械照合。",
+      "conditions": "第一次と第二次の区別・1問だけで十分ではない・理由を確認・無理な予定にしない条件を保持。"
+    },
+    "carouselTextBoxes": {
+      "target": 31,
+      "checked": 31,
+      "lines": 41,
+      "failed": 0
+    },
+    "reelTextBoxesAtMotionEndpoints": {
+      "target": 50,
+      "checked": 50,
+      "lines": 66,
+      "failed": 0
+    },
+    "rasterCoverExcludedFromTextBBox": true,
+    "coverOriginalImagesViewed": 1,
+    "carouselImagesViewedAtOriginal": 6,
+    "carouselImagesViewedAt360": 6,
+    "reelOneSecondFramesViewed": 28,
+    "actualDurationSeconds": 28,
+    "decodedVideoFrames": 840,
+    "audioTracks": 0,
+    "visualResult": "文字切れ・文字の重なりなし。表紙はW1の先生と同一性を保持、5週で異なる内容に対応したポーズ。本文は装飾なし。毎秒0〜27秒の28コマで表紙→要点3場面→CTAの順序と表示を確認。",
+    "tests": {
+      "target": 15,
+      "passed": 15,
+      "failed": 0
+    },
+    "gitIgnorePatterns": {
+      "target": 15,
+      "checked": 15,
+      "failed": 0,
+      "method": "ignoreライブラリでpackの.gitignoreを照合。git操作なし。"
+    },
+    "sheets": [
+      "/Users/mini/doboku-note/.tmp/ig-strategy/09-covers-sheet.png",
+      "/Users/mini/doboku-note/.tmp/ig-strategy/09-bodies-sheet.png",
+      "/Users/mini/doboku-note/.claude/worktrees/ig-pop-w2w6/.tmp/entry-pop/09/w6-carousel-360.png",
+      "/Users/mini/doboku-note/.claude/worktrees/ig-pop-w2w6/.tmp/entry-pop/09/w6-reel-0.png",
+      "/Users/mini/doboku-note/.claude/worktrees/ig-pop-w2w6/.tmp/entry-pop/09/w6-reel-1.png",
+      "/Users/mini/doboku-note/.claude/worktrees/ig-pop-w2w6/.tmp/entry-pop/09/w6-reel-2.png",
+      "/Users/mini/doboku-note/.claude/worktrees/ig-pop-w2w6/.tmp/entry-pop/09/w6-reel-3.png"
+    ],
+    "limitations": [
+      "実InstagramアプリのUI重なり・圧縮後表示は未確認",
+      "視聴者の読了時間・新規表紙の運営者個別承認は未確認",
+      "Drive保全・台帳登録・公開予約は未実施（依頼範囲外）"
+    ]
+  },
+  "publication": "未公開",
+  "output": {
+    "path": "cover/cover-pop-20261209.png",
+    "sha256": "e48a959616fd21df86e98b88c35752ea330af431bbfad48121d860635b5e2b20",
+    "width": 1080,
+    "height": 1350,
+    "normalization": "4:5から幅差0.4pxはW1同様の1px以内の丸め許容。全体を保持し1080×1350へ縮小。"
+  },
+  "outputs": {
+    "carousel": [
+      {
+        "path": "carousel/img/00-cover.png",
+        "sha256": "e48a959616fd21df86e98b88c35752ea330af431bbfad48121d860635b5e2b20",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "path": "carousel/img/01-slide.png",
+        "sha256": "b534cf1a03d63c757170b17329afac8d6cc72ae3cce35126f2ea6028d48e3a49",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "path": "carousel/img/02-slide.png",
+        "sha256": "bac8002ccaa572c54b6e4c6dff56406bec7f403fed9052837090896ab743c259",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "path": "carousel/img/03-slide.png",
+        "sha256": "28298e40be749a98f55019c45f8e602c66cfda73cd487378ed6ef9116e6bd88e",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "path": "carousel/img/04-slide.png",
+        "sha256": "4573e3e231bdea90c9a98133a32b8597f2f0b6b78e6f88f6a75961ea94565862",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "path": "carousel/img/05-guide.png",
+        "sha256": "d85328d48511e5ab98aca35c1cbc4569fd745296e39b2c96ff301fb61850b155",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "reel": {
+      "path": "reel/reel.mp4",
+      "sha256": "c761a170cd1bf929aab0ea1d1634cebdae77e41823f7196ec401dc83c7cd38ee",
+      "width": 1080,
+      "height": 1920,
+      "durationSeconds": 28,
+      "fps": 30,
+      "audioTracks": 0
+    },
+    "storyboard": {
+      "path": "reel/storyboard.json",
+      "sha256": "1fe08e916f5722f73104ea684263fd8deec172e14f9105add1704a04eb124832"
+    }
+  },
+  "textCounts": [
+    {
+      "slide": 1,
+      "original": 62,
+      "pop": 37
+    },
+    {
+      "slide": 2,
+      "original": 97,
+      "pop": 63
+    },
+    {
+      "slide": 3,
+      "original": 99,
+      "pop": 75
+    },
+    {
+      "slide": 4,
+      "original": 103,
+      "pop": 59
+    },
+    {
+      "slide": 5,
+      "original": 96,
+      "pop": 48
+    },
+    {
+      "slide": 6,
+      "original": 75,
+      "pop": 52
+    }
+  ]
+}

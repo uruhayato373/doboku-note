@@ -70,7 +70,6 @@ function validatePack(pack) {
       if (slide.title.length !== 2 || slide.body.length !== bodyLines || slide.note.length > [2, 3, 2, 3, 1, 1][i]) throw new Error(`slide ${i + 1}: POPの行数が不正`);
     }
   }
-  if (pack.layout === 'pop' && pack.type !== '1') throw new Error('POPは型1のみ対応');
 }
 
 // 描画する全<text>は必ずここを通す。文字数近似ではなく、PNGと同じresvgで境界を取る。

@@ -109,8 +109,8 @@ function setPop(pack, dir, height = 1350) {
   pack.coverImage = { path: 'cover.png', sha256: sha(png), copySha256: sha(JSON.stringify({ title, body, note })) };
 }
 
-test('POP: 採用表紙と本文5枚・装飾なし・1行の出典・長いコピーは拒否', (t) => {
-  const result = run(t, setPop);
+for (const type of ['1', '5']) test(`POP 型${type}: 採用表紙と本文5枚・装飾なし・1行の出典・長いコピーは拒否`, (t) => {
+  const result = run(t, (pack, dir) => { setPop(pack, dir); pack.type = type; });
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /対象 31 \/ 検査 31 \/ 行 \d+ \/ 不合格 0/);
   const dir = join(result.dir, 'carousel/img');
