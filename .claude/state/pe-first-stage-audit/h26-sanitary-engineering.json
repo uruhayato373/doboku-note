@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h26-sanitary-engineering",
+  "year": "H26",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文と選択肢・図（Ⅲ-1・9・23）に不一致がないことを確認した。Ⅲ-7・12・14・23・28・31・32・35の解説を一次情報（環境省マスタープラン、ダイオキシン類ガイドライン、自治体の消防審査基準等）で確かめ、確かめられない理由づけは選択肢の語で言える内容に弱めた。"
+  }
+}
