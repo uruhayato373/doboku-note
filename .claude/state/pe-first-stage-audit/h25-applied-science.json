@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h25-applied-science",
+  "year": "H25",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 13,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典13ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないこと、計算問題（Ⅲ-5・12）の正答と誤答の値を検算したことを確認した。Ⅲ-31の天水線の式は Craig（1961）で確認し、Ⅲ-32の飽和土のP波速度の数値は出典で一定値と確定できないため外した。Ⅲ-3・10・16・22ほか数肢の解説を具体的な理由に書き直した。図は原典になく追加なし。"
+  }
+}
