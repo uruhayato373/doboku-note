@@ -1,11 +1,12 @@
 {
   "policy": ".claude/knowledge/reference/pop-image-policy.md",
-  "designVersion": "entry-pop-pilot-v1",
+  "designVersion": "pop-20260927",
+  "revision": "entry-pop-v2-20261209",
   "source": {
-    "path": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/slides.json",
-    "sha256": "0ad1b1565d3b097f8c150f2107d1c5e5414f93ff55c35a05368eab35b70e662e",
-    "caption": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/carousel/caption.txt",
-    "captionSha256": "01062756f3a1b9eb3b69b31ebdc74b12b59aeead456702cb42244e4b30321b25"
+    "path": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/pop/slides.json",
+    "sha256": "19d27460d636aceea4049929300f42b40267bca5077268c3a72791504bb1bef7",
+    "originalPath": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/slides.json",
+    "originalSha256": "0ad1b1565d3b097f8c150f2107d1c5e5414f93ff55c35a05368eab35b70e662e"
   },
   "channel": "instagram",
   "format": {
@@ -18,51 +19,183 @@
       1920
     ]
   },
-  "copy": "slides.json",
-  "evidence": "../slides.json の確認済みコピーのみ。金額・配置条件・資格の範囲を維持。",
+  "copy": {
+    "path": "slides.json",
+    "title": [
+      "1級土木、",
+      "取る意味は？"
+    ],
+    "body": [
+      "2級を持つ自分の、次は？"
+    ],
+    "note": [
+      "軸は、次に",
+      "担いたい仕事。"
+    ],
+    "source": "career",
+    "authority": null,
+    "exactGeneratedLines": [
+      "2級を持つ自分の、次は？",
+      "1級土木、",
+      "取る意味は？",
+      "軸は、次に",
+      "担いたい仕事。"
+    ],
+    "copySha256": "1caf41b863ff2309a736ad81b5a405fdcff4da75d8f9ba029711aaeb112151fd"
+  },
+  "evidence": "slides.json の確認済み文言のみ。新たな資格名・制度数値・合格や昇給の約束は追加しない。出典の全文はcaptionとsourcesに保持。",
   "references": [
     {
-      "purpose": "意匠の承認見本（Drive原本を目視、画像自体の転用なし）",
       "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
+      "vaultPath": "制作物/ココナラ/pop-20260927/thumb-tensaku-set.png",
+      "purpose": "承認済み1級土木POPの絵柄・文字組み",
+      "expectedSha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6",
       "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
     },
     {
-      "purpose": "合成に使用した承認済み人物・thinking/bust",
       "path": "content/sns/_assets/character/thinking.png",
-      "sha256": "9effcfc973c5ec7083e60ab3fd7fa57cadd03b2f69b209cdf1d4deb2ba3007ac",
-      "expectedSha256": "9effcfc973c5ec7083e60ab3fd7fa57cadd03b2f69b209cdf1d4deb2ba3007ac"
+      "purpose": "承認済み先生の同一性・thinkingポーズ",
+      "expectedSha256": "9effcfc973c5ec7083e60ab3fd7fa57cadd03b2f69b209cdf1d4deb2ba3007ac",
+      "sha256": "9effcfc973c5ec7083e60ab3fd7fa57cadd03b2f69b209cdf1d4deb2ba3007ac"
+    },
+    {
+      "path": "content/note/1級・2級土木/1級土木/合格体験記-集計-始めること/img/cover-pop.e9b493e9.png",
+      "vaultPath": "制作物/note記事カバーPOP/1級・2級土木/1級土木/合格体験記-集計-始めること/img/cover-pop.e9b493e9.png",
+      "purpose": "採用済みnoteの1級土木POP・極太文字",
+      "expectedSha256": "e9b493e9c64e56f6636669c67b76a95b04e210bdb598ac29e4c152359840fca8",
+      "sha256": "e9b493e9c64e56f6636669c67b76a95b04e210bdb598ac29e4c152359840fca8"
     }
   ],
-  "prompt": null,
-  "production": "画像生成なし。既存人物素材とSVG組版。renderCharacterFrameでSHA確認・縮小のみ。",
+  "prompt": "Use case: ads-marketing / identity-preserve.\n添付の承認済み画像を参照してInstagramカルーセル1枚目のPOPポスターを制作する。\n参照1はココナラの採用画像。先生の顔・絵柄と極太文字組みの強さの見本。参照2は承認済みthinkingポーズの同一人物。参照3はnoteの採用画像で文字の強さの見本。参照の文字は写さない。\n出力は必ず縦の4:5、1080×1350相当（例えば1024×1280）。2:3や3:4ではない。4:5キャンバス全体を使う。\n描く文字は次の5行だけ。各行を一度だけ、一字も変えずに描く。これ以外の文字は禁止。\n<exact_text>\n2級を持つ自分の、次は？\n1級土木、\n取る意味は？\n軸は、次に\n担いたい仕事。\n</exact_text>\n見せる順序: 上段に1行目の問いを太字。中央上から大きく2行目・3行目を置き、1級土木が対象であることを最も強く見せる。下段左に4・5行目を黄色の四角い強調ボックスで大きく置き、下段右に先生の上半身を大きく描く。先生は顎に手を添え考える自然なポーズ、もう片方の腕は胸の下で支える。顔の輪郭・眼鏡・眉・目・短髪・軽いひげの同一性を参照から厳密に維持し、若返らせたり別人に作り変えない。\n40代男性、セミリアル寄りアニメ調、無地の白い安全ヘルメット、紺の作業服・白シャツ・紺ネクタイ、黄白の反射帯。手は左右1本ずつ、指は5本、自然な関節。\nnote・ココナラと同じ、力強い極太ゴシック文字と必要な太い輪郭。主色#1E73C8、濃色#155293、白、黄色。明るい白背景を基本に紺・青の見出し、黄色の強調。顔と文字を重ねず、全ての文字と顔を四辺から5%以上内側に置く。先生は胸上の構図で下端に自然につながる。\n背景は単純。円・ドット・網点・斜めの帯・放射線・星・装飾アイコン・小さな文字・バッジは一切描かない。文字と人物だけで力強さを出す。\n資格名や文言の追加・言い換えは禁止。ブランド名・URL・ページ番号・出典・確認日・総監の肩書き・価格・英語・ロゴ・署名を描かない。合格や昇給を約束する表現は禁止。\n最終修正指示: 文字の輪郭も含め左右に最低64px相当の余白を確保する。特に左の文字や下段の句点を画像端や人物で隠さない。青い上段と黄色い補足ボックスは水平の長方形だけ。平行四辺形・斜め帯は禁止。強い極太文字は維持するが文字自体も水平に置く。画像は厳密な4:5の1024×1280ピクセルで生成。",
+  "generation": {
+    "limit": 2,
+    "count": 2,
+    "selectedAttempt": 2,
+    "attempts": [
+      {
+        "attempt": 1,
+        "tool": "Codex built-in image_gen",
+        "prompt": "Use case: ads-marketing / identity-preserve.\n添付の承認済み画像を参照してInstagramカルーセル1枚目のPOPポスターを制作する。\n参照1はココナラの採用画像。先生の顔・絵柄と極太文字組みの強さの見本。参照2は承認済みthinkingポーズの同一人物。参照3はnoteの採用画像で文字の強さの見本。参照の文字は写さない。\n出力は必ず縦の4:5、1080×1350相当（例えば1024×1280）。2:3や3:4ではない。4:5キャンバス全体を使う。\n描く文字は次の5行だけ。各行を一度だけ、一字も変えずに描く。これ以外の文字は禁止。\n<exact_text>\n2級を持つ自分の、次は？\n1級土木、\n取る意味は？\n軸は、次に\n担いたい仕事。\n</exact_text>\n見せる順序: 上段に1行目の問いを太字。中央上から大きく2行目・3行目を置き、1級土木が対象であることを最も強く見せる。下段左に4・5行目を黄色の四角い強調ボックスで大きく置き、下段右に先生の上半身を大きく描く。先生は顎に手を添え考える自然なポーズ、もう片方の腕は胸の下で支える。顔の輪郭・眼鏡・眉・目・短髪・軽いひげの同一性を参照から厳密に維持し、若返らせたり別人に作り変えない。\n40代男性、セミリアル寄りアニメ調、無地の白い安全ヘルメット、紺の作業服・白シャツ・紺ネクタイ、黄白の反射帯。手は左右1本ずつ、指は5本、自然な関節。\nnote・ココナラと同じ、力強い極太ゴシック文字と必要な太い輪郭。主色#1E73C8、濃色#155293、白、黄色。明るい白背景を基本に紺・青の見出し、黄色の強調。顔と文字を重ねず、全ての文字と顔を四辺から5%以上内側に置く。先生は胸上の構図で下端に自然につながる。\n背景は単純。円・ドット・網点・斜めの帯・放射線・星・装飾アイコン・小さな文字・バッジは一切描かない。文字と人物だけで力強さを出す。\n資格名や文言の追加・言い換えは禁止。ブランド名・URL・ページ番号・出典・確認日・総監の肩書き・価格・英語・ロゴ・署名を描かない。合格や昇給を約束する表現は禁止。",
+        "promptSha256": "e0ba56121f02a42378d80480343c9a5ba78baf0bfc8377561212b41a1d93e568",
+        "copyCheck": {
+          "target": 5,
+          "checked": 5,
+          "failed": 0,
+          "texts": [
+            "2級を持つ自分の、次は？",
+            "1級土木、",
+            "取る意味は？",
+            "軸は、次に",
+            "担いたい仕事。"
+          ],
+          "sourceSha256": "96a0e793588fd4d5b6e18bc9eebf613ef40ea660fa6bf3a0da70a71cd6e282e3",
+          "promptSha256": "e0ba56121f02a42378d80480343c9a5ba78baf0bfc8377561212b41a1d93e568",
+          "checkedBeforeGeneration": true
+        },
+        "output": {
+          "path": "cover/cover-pop-20261209-v2-attempt1.rejected.png",
+          "sha256": "1f9b8917aa884bfb85fa3c9ee1336f33ae31c798ae5810adf0e72a2952414737",
+          "width": 1122,
+          "height": 1402
+        },
+        "ratioCheck": {
+          "expected": "4:5",
+          "widthDeviationPixels": 0.40000000000009095,
+          "tolerancePixels": 1,
+          "reason": "整数ピクセルの丸めだけ許容。外れた候補は.rejected.pngとして採用禁止",
+          "passed": true
+        },
+        "selected": false,
+        "review": "不採用：文字の安全余白が乏しく、上段と補足ボックスの傾きが残る。"
+      },
+      {
+        "attempt": 2,
+        "tool": "Codex built-in image_gen",
+        "prompt": "Use case: ads-marketing / identity-preserve.\n添付の承認済み画像を参照してInstagramカルーセル1枚目のPOPポスターを制作する。\n参照1はココナラの採用画像。先生の顔・絵柄と極太文字組みの強さの見本。参照2は承認済みthinkingポーズの同一人物。参照3はnoteの採用画像で文字の強さの見本。参照の文字は写さない。\n出力は必ず縦の4:5、1080×1350相当（例えば1024×1280）。2:3や3:4ではない。4:5キャンバス全体を使う。\n描く文字は次の5行だけ。各行を一度だけ、一字も変えずに描く。これ以外の文字は禁止。\n<exact_text>\n2級を持つ自分の、次は？\n1級土木、\n取る意味は？\n軸は、次に\n担いたい仕事。\n</exact_text>\n見せる順序: 上段に1行目の問いを太字。中央上から大きく2行目・3行目を置き、1級土木が対象であることを最も強く見せる。下段左に4・5行目を黄色の四角い強調ボックスで大きく置き、下段右に先生の上半身を大きく描く。先生は顎に手を添え考える自然なポーズ、もう片方の腕は胸の下で支える。顔の輪郭・眼鏡・眉・目・短髪・軽いひげの同一性を参照から厳密に維持し、若返らせたり別人に作り変えない。\n40代男性、セミリアル寄りアニメ調、無地の白い安全ヘルメット、紺の作業服・白シャツ・紺ネクタイ、黄白の反射帯。手は左右1本ずつ、指は5本、自然な関節。\nnote・ココナラと同じ、力強い極太ゴシック文字と必要な太い輪郭。主色#1E73C8、濃色#155293、白、黄色。明るい白背景を基本に紺・青の見出し、黄色の強調。顔と文字を重ねず、全ての文字と顔を四辺から5%以上内側に置く。先生は胸上の構図で下端に自然につながる。\n背景は単純。円・ドット・網点・斜めの帯・放射線・星・装飾アイコン・小さな文字・バッジは一切描かない。文字と人物だけで力強さを出す。\n資格名や文言の追加・言い換えは禁止。ブランド名・URL・ページ番号・出典・確認日・総監の肩書き・価格・英語・ロゴ・署名を描かない。合格や昇給を約束する表現は禁止。\n最終修正指示: 文字の輪郭も含め左右に最低64px相当の余白を確保する。特に左の文字や下段の句点を画像端や人物で隠さない。青い上段と黄色い補足ボックスは水平の長方形だけ。平行四辺形・斜め帯は禁止。強い極太文字は維持するが文字自体も水平に置く。画像は厳密な4:5の1024×1280ピクセルで生成。",
+        "promptSha256": "18f2e47250e8aa82e5ceee2c891b46783b2f54c674c20c48676da6e1ce3d0a70",
+        "copyCheck": {
+          "target": 5,
+          "checked": 5,
+          "failed": 0,
+          "texts": [
+            "2級を持つ自分の、次は？",
+            "1級土木、",
+            "取る意味は？",
+            "軸は、次に",
+            "担いたい仕事。"
+          ],
+          "checkedBeforeGeneration": true,
+          "promptSha256": "18f2e47250e8aa82e5ceee2c891b46783b2f54c674c20c48676da6e1ce3d0a70"
+        },
+        "output": {
+          "path": "cover/cover-pop-20261209-v2-attempt2.png",
+          "sha256": "ec72202c0c23d1d5ac181b63c564e63dd965d971ba01f4ebf744d2bff65bd329",
+          "width": 1122,
+          "height": 1402
+        },
+        "ratioCheck": {
+          "expected": "4:5",
+          "widthDeviationPixels": 0.40000000000009095,
+          "tolerancePixels": 1,
+          "reason": "整数ピクセルの丸めだけ許容。外れた候補は.rejected.pngとして採用禁止",
+          "passed": true
+        },
+        "selected": true,
+        "review": "採用候補：5行を原寸・幅360pxで照合。余計な文字なし。顔・眼鏡・ひげ・服装を承認参照と目視照合。"
+      }
+    ]
+  },
+  "production": "表紙はCodex ImageGen。1122×1402の生成原本をsharpのcontainで全体保持し1080×1350へ縮小。本文は装飾を削除したpopレイアウト。リールは同じ採用PNGをx=0,y=180,width=1080,height=1350で配置し0〜3秒表示。",
   "output": [
     {
+      "path": "cover/cover-pop-20261209-v2.png",
+      "sha256": "e4e9ae33c5e782e4e30d91e6661d33d5a01c7a0a18345411f7fbf310d3ecba7b",
+      "width": 1080,
+      "height": 1350
+    },
+    {
       "path": "carousel/img/00-cover.png",
-      "sha256": "3cf9db1e9608d3eb87d10a4fe0637539ef06a0141a5e7944cd5585a39b81b623"
+      "sha256": "e4e9ae33c5e782e4e30d91e6661d33d5a01c7a0a18345411f7fbf310d3ecba7b",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "carousel/img/01-slide.png",
-      "sha256": "eb78f138e2755570aa678e7246abc228eb43b14966c2cc15554bbee6fb18944b"
+      "sha256": "de4722a25e9c3c62b62e5b23cd62807511bdd559b3475d053c461d8546d31b8f",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "carousel/img/02-slide.png",
-      "sha256": "1515c259a447167cd52d57033d38c7a9a00a72db970dc7db6c4c1d6d6d16f0d3"
+      "sha256": "b19f23cf595a81d79c616383b5d7fac83f044d1d3044302abf7c5b3799e24503",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "carousel/img/03-slide.png",
-      "sha256": "123a80ff6d01a2d79bc2b8b8672343f0ebf24494d543ff267eb522f9e9a04781"
+      "sha256": "6fd13d7e839f8509c6abf955501f10e95638f88cc90d2562836835e3a6416631",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "carousel/img/04-slide.png",
-      "sha256": "84c9fb0123507a94489035400aa688f0b21e4d69224533dc9a307d474464c545"
+      "sha256": "290e1f979240f5721d28132dd5d0f35c9117762e2adc7b5db0a7204c2336f42b",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "carousel/img/05-guide.png",
-      "sha256": "5fc8391983371ea3aa5769d04f158be4a72c2f9e5c19162bba55f349593ea197"
+      "sha256": "3ac476e3c66ad805c38b0adc02d51901dc76546060de70b1dbd23aae4ac337b7",
+      "width": 1080,
+      "height": 1350
     },
     {
       "path": "reel/reel.mp4",
-      "sha256": "a3148dc3fa9e6fa88ee7946494cdde382bfea685935cd15a43ec60e0d441e71c"
+      "sha256": "4701e7106a86bf7403bd4feaf7376e14bc9e51647595e1c64ad15666f1286ca4",
+      "width": 1080,
+      "height": 1920,
+      "durationSeconds": 28,
+      "audioTracks": 0
     }
   ],
   "textCounts": [
@@ -100,39 +233,67 @@
   "storage": {
     "png": "ig-rendered-image",
     "mp4": "sns-archived-media",
-    "state": "ローカル試作。Driveへの転送・台帳更新なし。"
+    "state": "Git除外のローカル作業セット。ユーザー指定により外部転送・台帳更新なし。生成原本は同一再生成できないため保持し、採用後のDrive保存は未実施。"
   },
   "review": {
     "checkedAt": "2026-12-09",
+    "operatorApproval": "未確認",
+    "coverGeneratedText": {
+      "target": 5,
+      "checked": 5,
+      "failed": 0,
+      "method": "生成前はexact_textとslides.jsonを機械照合、生成後は原寸と幅360pxで目視照合"
+    },
+    "referenceSha": {
+      "target": 3,
+      "checked": 3,
+      "failed": 0
+    },
     "carouselTextBoxes": {
-      "target": 54,
-      "checked": 54,
+      "target": 31,
+      "checked": 31,
+      "lines": 41,
       "failed": 0
     },
     "reelTextBoxesAtMotionEndpoints": {
-      "target": 80,
-      "checked": 80,
+      "target": 50,
+      "checked": 50,
+      "lines": 66,
       "failed": 0
     },
-    "carouselImagesViewed": 6,
+    "rasterCoverExcludedFromTextBBox": true,
+    "carouselImagesViewedAtOriginal": 6,
+    "carouselImagesViewedAt360": 6,
     "reelOneSecondFramesViewed": 28,
-    "reelAdditionalFramesViewed": [
-      0,
-      6,
-      11,
-      839
-    ],
-    "tests": {
-      "target": 9,
-      "passed": 9
-    },
     "actualDurationSeconds": 28,
     "decodedVideoFrames": 840,
     "audioTracks": 0,
+    "sheets": [
+      "/Users/mini/doboku-note/.tmp/ig-strategy/08-carousel-sheet.png",
+      "/Users/mini/doboku-note/.tmp/ig-strategy/08-reel-sheet.png"
+    ],
     "limitations": [
       "実InstagramアプリのUI・圧縮後表示は未確認",
-      "視聴者による読了時間・運営者の意匠採用判断は未確認"
-    ]
+      "視聴者の読了時間・運営者の意匠採用判断は未確認",
+      "Drive保全・台帳登録は未実施"
+    ],
+    "tests": {
+      "target": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "gitIgnorePatterns": {
+      "target": 16,
+      "checked": 16,
+      "failed": 0,
+      "method": "ignoreライブラリでルートとpackの.gitignoreを照合（git操作なし）"
+    },
+    "reelOpeningCover": {
+      "checked": 1,
+      "meanAbsoluteChannelError": 2.8027594878829447,
+      "threshold": 3,
+      "method": "0秒フレームの表紙領域と採用PNGの全画素を比較（H.264圧縮差）"
+    }
   },
   "publication": "未公開"
 }

@@ -1,18 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, readdirSync, rmSync, existsSync, mkdirSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { REPO_ROOT, SNS_CONTENT_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { readJson, writeJson } from '../scripts/lib/json-io.mjs';
+import { svgToPng } from '../scripts/sns/lib/svg-to-png.mjs';
 
 const sample = readJson(SNS_CONTENT_ROOT, 'instagram/civil-1/keyword-packs/entry-w01-meaning/slides.json');
 function run(t, edit = () => {}) {
   const dir = mkdtempSync(join(tmpdir(), 'ig-entry-'));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   const pack = structuredClone(sample);
-  edit(pack);
+  edit(pack, dir);
   writeJson(dir, 'slides.json', pack);
   const result = spawnSync(process.execPath, [join(REPO_ROOT, 'scripts/instagram/build-entry-carousel.mjs'), '--input', join(dir, 'slides.json')], { cwd: tmpdir(), encoding: 'utf8', timeout: 120000 });
   assert.ifError(result.error);
@@ -96,11 +98,21 @@ test('投稿器に混入する余分なPNGがあると停止する', (t) => {
   assert.match(rerun.stderr, /余分なPNG/);
 });
 
-test('POP: 6枚・文字検査・出典と配置条件を保持し、長いコピーは拒否', (t) => {
-  const pop = readJson(SNS_CONTENT_ROOT, 'instagram/civil-1/keyword-packs/entry-w01-meaning/pop/slides.json');
-  const result = run(t, (pack) => Object.assign(pack, pop));
+const pop = readJson(SNS_CONTENT_ROOT, 'instagram/civil-1/keyword-packs/entry-w01-meaning/pop/slides.json');
+// Git外の生成原本がないCIでも、PNGの接続・改変検知を検査する。
+function setPop(pack, dir, height = 1350) {
+  Object.assign(pack, structuredClone(pop));
+  const png = svgToPng(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="${height}"><rect width="1080" height="${height}" fill="white"/><rect x="64" y="64" width="700" height="300" fill="blue"/></svg>`);
+  writeFileSync(join(dir, 'cover.png'), png);
+  const { title, body, note } = pack.slides[0];
+  const sha = (x) => createHash('sha256').update(x).digest('hex');
+  pack.coverImage = { path: 'cover.png', sha256: sha(png), copySha256: sha(JSON.stringify({ title, body, note })) };
+}
+
+test('POP: 採用表紙と本文5枚・装飾なし・1行の出典・長いコピーは拒否', (t) => {
+  const result = run(t, setPop);
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /対象 54 \/ 検査 54 \/ 行 \d+ \/ 不合格 0/);
+  assert.match(result.stdout, /対象 31 \/ 検査 31 \/ 行 \d+ \/ 不合格 0/);
   const dir = join(result.dir, 'carousel/img');
   const pngs = readdirSync(dir).filter((file) => file.endsWith('.png'));
   assert.equal(pngs.length, 6);
@@ -109,15 +121,40 @@ test('POP: 6枚・文字検査・出典と配置条件を保持し、長いコ�
     assert.equal(png.readUInt32BE(16), 1080);
     assert.equal(png.readUInt32BE(20), 1350);
     const svg = readFileSync(join(dir, file.replace('.png', '.svg')), 'utf8');
-    assert.ok(svg.includes(`原稿確認 ${pop.checkedAt}`));
+    if (file === '00-cover.png') {
+      assert.deepEqual(png, readFileSync(join(result.dir, 'cover.png')));
+      assert.match(svg, /<image /);
+      assert.ok(!svg.includes('<text'));
+    } else {
+      assert.ok(svg.includes(`原稿確認 ${pop.checkedAt}`));
+      assert.equal((svg.match(/出典：/gu) ?? []).length, 1);
+      assert.ok(!/<circle|<path|資格の入口 \/ W1|@/u.test(svg));
+      const text = [...svg.matchAll(/<text[^>]*>(.*?)<\/text>/gu)].map((m) => m[1]);
+      assert.match(text.at(-1), /^出典：.+｜原稿確認 \d{4}-\d{2}-\d{2}$/u);
+    }
   }
   const conditions = readFileSync(join(dir, '03-slide.svg'), 'utf8');
   for (const text of ['専任の監理技術者', '専任特例', '有効期間', '雇用関係', '出典：国交省', '全国建設研修センター']) assert.ok(conditions.includes(text));
-  const failed = run(t, (pack) => {
-    Object.assign(pack, structuredClone(pop));
+  const failed = run(t, (pack, dir) => {
+    setPop(pack, dir);
     pack.slides[1].body[0] = '幅'.repeat(40);
   });
   assert.equal(failed.status, 1);
   assert.match(failed.stderr, /2.amount: はみ出し/);
   assert.equal(existsSync(join(failed.dir, 'carousel')), false);
 });
+
+for (const [name, edit, error] of [
+  ['表紙なし', (p) => { delete p.coverImage; }, /採用PNG/],
+  ['表紙SHA違い', (p) => { p.coverImage.sha256 = '0'.repeat(64); }, /画像SHAが不一致/],
+  ['表紙原稿変更', (p) => { p.slides[0].title[0] = '2級土木、'; }, /原稿SHAが不一致/],
+  ['表紙寸法違い', (p, dir) => setPop(p, dir, 1080), /1080×1350/],
+  ['出典1行の幅超過', (p) => { p.sources[0].footerLabel = '出典'.repeat(80); }, /source: はみ出し/],
+]) {
+  test(`POP ${name}: 出力前に拒否`, (t) => {
+    const result = run(t, (pack, dir) => { setPop(pack, dir); edit(pack, dir); });
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, error);
+    assert.equal(existsSync(join(result.dir, 'carousel')), false);
+  });
+}

@@ -7,7 +7,9 @@
  * 改行は原稿の配列で指定（自動縮小なし）。日本語システムフォントが必要。
  * PNGはGit除外の再生成物。台帳登録・転送・投稿・git操作は行わない。
  */
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import sharp from 'sharp';
 import { basename, dirname, join, resolve } from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import { spawnSync } from 'node:child_process';
@@ -114,38 +116,45 @@ function renderSlide(pack, slide, index, character) {
   return { source: svg(parts.join('\n')), boxes };
 }
 
-// POPも既存の文字境界検査を使う。図形・人物は自作図＋承認済み透過素材のみ。
-function renderPopSlide(pack, slide, index, character, { reel = false, progress = 1 } = {}) {
+const sha256 = (value) => createHash('sha256').update(value).digest('hex');
+
+async function loadPopCover(pack, input) {
+  const cover = pack.coverImage;
+  if (!cover?.path || !cover.sha256 || !cover.copySha256) throw new Error('POP表紙の採用PNG・SHA・原稿SHAが必要');
+  const { title, body, note } = pack.slides[0];
+  if (cover.copySha256 !== sha256(JSON.stringify({ title, body, note }))) throw new Error('POP表紙の原稿SHAが不一致（画像の再確認が必要）');
+  const buffer = readFileSync(resolve(dirname(input), cover.path));
+  if (sha256(buffer) !== cover.sha256) throw new Error('POP表紙の画像SHAが不一致');
+  const metadata = await sharp(buffer).metadata();
+  if (metadata.format !== 'png' || metadata.width !== 1080 || metadata.height !== 1350) throw new Error('POP表紙は1080×1350 PNGが必要');
+  console.log('POP表紙: 対象 1 / 検査 1 / SHA・原稿SHA・寸法一致（焼付文字は目視検査）');
+  return { buffer };
+}
+
+// 表紙は採用PNG、本文は文字と強調ボックスだけ。焼付文字の確認はpop-image.jsonに残す。
+function renderPopSlide(pack, slide, index, cover, { reel = false, progress = 1 } = {}) {
   const boxes = [];
   const height = reel ? 1920 : 1350;
   const offset = reel ? 180 : 0;
   const white = colors.surface.page;
+  if (index === 0) {
+    // 同一の4:5表紙を全体保持。リールも0秒から表示し、顔・文字をクロップしない。
+    const y = reel ? 180 : 0;
+    return { source: svg(`${rect(0, 0, 1080, height, white)}<image x="0" y="${y}" width="1080" height="1350" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,${cover.buffer.toString('base64')}"/>`, height), boxes, height };
+  }
   const ink = popTheme.accent;
   const yellow = '#FFC53D'; // 承認キャラクターのブランド色（character-asset-policy）。
-  const dark = [0, 5].includes(index);
+  const dark = index === 5;
   const fg = dark ? white : ink;
   const w = reel ? 824 : 936;
   const t = (id, lines, x, y, width, h, size, max = lines.length, fill = fg) =>
     textBox(boxes, `${index + 1}.${id}`, lines, x, y + offset, width, h, size, max, fill);
   const r = (x, y, width, h, fill, radius = 24) => rect(x, y + offset, width, h, fill, radius);
-  const image = (x, y, width, h) => `<image x="${x}" y="${y + offset}" width="${width}" height="${h}" preserveAspectRatio="xMidYMax meet" href="data:image/png;base64,${character.buffer.toString('base64')}"/>`;
-  const bg = [rect(0, 0, 1080, height, dark ? popTheme.deep : white),
-    `<path d="M780 0H1080V${height}H1020L260 ${height}H0Z" fill="${popTheme.base}" opacity="${dark ? '.7' : '.07'}"/>`,
-    `<circle cx="1050" cy="${height - 100}" r="290" fill="${yellow}" opacity=".16"/>`,
-    ...Array.from({ length: 7 }, (_, i) => `<circle cx="${930 + (i % 3) * 40}" cy="${160 + Math.floor(i / 3) * 40}" r="6" fill="${dark ? white : popTheme.base}" opacity=".3"/>`)];
+  const bg = [rect(0, 0, 1080, height, dark ? popTheme.deep : white)];
   const parts = [
-    r(64, 60, 360, 62, dark ? yellow : ink, 31),
-    t('section', ['資格の入口 / W1'], 88, 68, 320, 46, 32, 1, dark ? ink : white),
-    ...(!reel ? [t('page', [`${index + 1} / 6`], 908, 74, 100, 48, 30)] : []),
+    t('page', [`${index + 1} / 6`], reel ? 788 : 908, 74, 100, 48, 30),
   ];
-  if (index === 0) {
-    parts.push(t('body', slide.body, 64, 180, w, 70, 44, 1));
-    parts.push(t('title', slide.title, 64, 280, w, 330, reel ? 112 : 124, 2, white));
-    parts.push(r(64, 650, 470, 200, yellow));
-    parts.push(t('note', slide.note, 88, 676, 420, 160, 48, 2, ink));
-    parts.push(`<circle cx="${reel ? 730 : 780}" cy="${850 + offset}" r="${reel ? 190 : 210}" fill="${white}"/>`);
-    parts.push(image(reel ? 510 : 600, 640, 380, 430));
-  } else if (index === 1) {
+  if (index === 1) {
     parts.push(t('title', slide.title, 64, 190, w, 240, 82, 2));
     parts.push(r(64, 490, w, 300, ink));
     parts.push(t('amount', [slide.body[0]], 88, 520, w - 48, 130, 94, 1, yellow));
@@ -165,21 +174,18 @@ function renderPopSlide(pack, slide, index, character, { reel = false, progress 
     slide.body.forEach((line, j) => {
       const y = 480 + j * 182;
       parts.push(r(64, y, w, 146, j ? brand.tint : yellow));
-      parts.push(`<path d="M91 ${y + 68 + offset}l19 21 36-45" fill="none" stroke="${ink}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`);
-      parts.push(t(`check${j}`, [line], 166, y + 36, w - 128, 88, 56, 1, ink));
+      parts.push(t(`check${j}`, [line], 88, y + 36, w - 48, 88, 56, 1, ink));
     });
     parts.push(t('note', slide.note, 64, 884, w, 174, 36, 3));
   } else if (index === 4) {
     parts.push(r(64, 200, w, 160, brand.tint));
     parts.push(t('now', [slide.title[0]], 106, 234, w - 84, 108, 80, 1, ink));
-    parts.push(`<path d="M${reel ? 465 : 520} ${398 + offset}v80m-30-28 30 30 30-30" fill="none" stroke="${popTheme.base}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`);
     parts.push(r(64, 516, w, 160, yellow));
     parts.push(t('next', [slide.title[1]], 106, 550, w - 84, 108, 80, 1, ink));
     parts.push(t('body', slide.body, 64, 744, w, 180, 58, 2));
     parts.push(t('note', slide.note, 64, 964, w, 68, 40, 1));
   } else {
     parts.push(t('title', slide.title, 64, 180, w, 300, 108, 2));
-    parts.push(`<path d="M${reel ? 790 : 900} ${520 + offset}h60v110l-30-24-30 24Z" fill="${yellow}"/>`);
     parts.push(r(64, 680, w, 268, yellow));
     parts.push(t('body', slide.body, 88, 708, w - 48, 224, 48, 3, ink));
     parts.push(t('note', slide.note, 64, 988, w, 58, 36, 1));
@@ -187,12 +193,10 @@ function renderPopSlide(pack, slide, index, character, { reel = false, progress 
   const sourceIds = slide.sources ?? [slide.source];
   const source = sourceIds.map((id) => pack.sources.find((s) => s.id === id));
   if (source.some((s) => !s)) throw new Error('POP出典IDが不正');
-  const footer = [t('source', source.map((s) => `${s.kind === 'guide' ? '詳しくは' : '出典'}：${s.label}`), 64, 1100, w, 84, 26, 2),
-    t('date', [`原稿確認 ${pack.checkedAt}`], 64, 1192, w, 42, 26, 1),
-    t('handle', [`@${IG_HANDLE}`], 64, 1270, w, 48, 30, 1)];
+  const footer = [t('source', [`出典：${source.map((s) => s.footerLabel ?? s.label).join('／')}｜原稿確認 ${pack.checkedAt}`], 64, reel ? 1370 : 1254, w, 42, reel ? 20 : 22, 1)];
   // 0.4秒だけ36px→0pxを移動。冒頭の問いは最初のフレームから全て見える。
   const dx = reel ? 36 * (1 - progress) ** 3 : 0;
-  const footerIds = new Set(['source', 'date', 'handle'].map((id) => `${index + 1}.${id}`));
+  const footerIds = new Set([`${index + 1}.source`]);
   const movedBoxes = boxes.map((box) => footerIds.has(box.id) ? box : {
     ...box, x: box.x + dx, source: `<g transform="translate(${dx} 0)">${box.source}</g>`,
   });
@@ -222,7 +226,9 @@ function checkText(slides) {
 export async function buildEntryCarousel(input, output = dirname(input), { reelPath } = {}) {
   const pack = readJson(dirname(input), basename(input));
   validatePack(pack);
-  const character = await renderCharacterFrame(REPO_ROOT, { pose: pack.coverPose ?? 'thinking', frame: 'bust', width: pack.layout === 'pop' ? 408 : 320 });
+  const character = pack.layout === 'pop'
+    ? await loadPopCover(pack, input)
+    : await renderCharacterFrame(REPO_ROOT, { pose: pack.coverPose ?? 'thinking', frame: 'bust', width: 320 });
   const render = pack.layout === 'pop' ? renderPopSlide : renderSlide;
   const slides = pack.slides.map((s, i) => render(pack, s, i, character));
   checkText(slides);
@@ -237,7 +243,7 @@ export async function buildEntryCarousel(input, output = dirname(input), { reelP
   // 投稿器は全PNGを読む。旧ファイルが混ざった場合は削除せず明示的に止める。
   const extras = existsSync(dir) ? readdirSync(dir).filter((name) => /\.png$/iu.test(name) && !names.includes(name.slice(0, -4))) : [];
   if (extras.length) throw new Error(`出力先に余分なPNG: ${extras.join(', ')}`);
-  const pngs = slides.map((s) => svgToPng(s.source, { width: canvas.width }));
+  const pngs = slides.map((s, i) => pack.layout === 'pop' && i === 0 ? character.buffer : svgToPng(s.source, { width: canvas.width }));
   mkdirSync(dir, { recursive: true });
   for (const [i, slide] of slides.entries()) {
     writeFileSync(join(dir, `${names[i]}.svg`), slide.source);

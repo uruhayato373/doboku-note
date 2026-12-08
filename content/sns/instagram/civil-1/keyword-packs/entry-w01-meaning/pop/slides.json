@@ -11,21 +11,24 @@
       "name": "国土交通省「監理技術者制度運用マニュアル」（令和7年2月1日適用、確認2026-12-09）",
       "label": "国交省「監理技術者制度」2025年",
       "path": "https://www.mlit.go.jp/totikensangyo/const/content/001859191.pdf",
-      "section": "二－一・二－二：設置／二－三：職務／二－四：雇用関係／四：資格者証・講習"
+      "section": "二－一・二－二：設置／二－三：職務／二－四：雇用関係／四：資格者証・講習",
+      "footerLabel": "国交省"
     },
     {
       "id": "qual",
       "name": "国土交通省「監理技術者／主任技術者となり得る国家資格等一覧」（令和7年12月18日、確認2026-12-09）",
       "label": "国交省「国家資格等一覧」2025年",
       "path": "https://www.mlit.go.jp/totikensangyo/const/content/001619998.pdf",
-      "section": "1頁：1級土木・2級土木（土木）の土木工事業欄／3頁の備考"
+      "section": "1頁：1級土木・2級土木（土木）の土木工事業欄／3頁の備考",
+      "footerLabel": "国交省「国家資格等一覧」"
     },
     {
       "id": "lecture",
       "name": "全国建設研修センター「監理技術者講習」（確認2026-12-09）",
       "label": "全国建設研修センター／2026年確認",
       "path": "https://www.jctc.jp/lecture/about/",
-      "section": "監理技術者講習とは／有効期間。掲載の条項番号は転載せず国交省マニュアルを優先"
+      "section": "監理技術者講習とは／有効期間。掲載の条項番号は転載せず国交省マニュアルを優先",
+      "footerLabel": "全国建設研修センター"
     },
     {
       "id": "career",
@@ -33,7 +36,8 @@
       "label": "doboku-note「資格のキャリアパス」",
       "path": "content/site/civil-construction-1/guide-career-path/article.mdx",
       "section": "各段階で「できること」の違い／資格を増やしても変わらないこと／次のステップ",
-      "kind": "guide"
+      "kind": "guide",
+      "footerLabel": "doboku-note「資格のキャリアパス」"
     },
     {
       "id": "market",
@@ -41,7 +45,8 @@
       "label": "doboku-note「1級の市場価値」",
       "path": "content/site/civil-construction-1/guide-market-value/article.mdx",
       "section": "1級でできること：監理技術者になれる／転職市場での活かし方。待遇数値は転記しない",
-      "kind": "guide"
+      "kind": "guide",
+      "footerLabel": "doboku-note「1級の市場価値」"
     }
   ],
   "slides": [
@@ -140,5 +145,10 @@
       "source": "market"
     }
   ],
-  "layout": "pop"
+  "layout": "pop",
+  "coverImage": {
+    "path": "cover/cover-pop-20261209-v2.png",
+    "sha256": "e4e9ae33c5e782e4e30d91e6661d33d5a01c7a0a18345411f7fbf310d3ecba7b",
+    "copySha256": "1caf41b863ff2309a736ad81b5a405fdcff4da75d8f9ba029711aaeb112151fd"
+  }
 }
