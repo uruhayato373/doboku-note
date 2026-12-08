@@ -12152,6 +12152,19 @@
       "commit": "061769079cc9",
       "verification": "check-local-data の classify（stale 0・staging 122 件はすべて上限内）",
       "note": "2026-12-08 に測り直すと staging の上限超えは 0 件（.tmp の上限 14 日を過ぎたファイル 0）。運営者と一緒に片付けた分（11-24 の PDF 384 本など）と以後の運用で解消済み。申告外 28 件は DN-0770 で区分した"
+    },
+    {
+      "id": "DN-1278",
+      "at": "2026-12-08",
+      "task": "docs の点検で出た、運営者の判断が要る 5 件を決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "f8730bc5fac9",
+      "verification": "check-doc-refs・check-relative-links・check-doc-coupling・check-domains・PR #1894 の CI pass",
+      "note": "5 件とも運営者が決め（2026-12-08）、実施した。(1) CLAUDE.md は正本を指す形に（63f457ed9）。(2)〜(5) は PR #1894: marketing 本体の市場・競合を結論＋参照に縮め、古いレビュー 2 本は結論の抽出を確かめて削除、採点規約を .claude/knowledge/reference/keyword-qa-rubric.md へ移し、docs を各ディレクトリの連番に改名（35 件・引用約 1,000 件・旧→新の表は docs/README.md）、更新日を「最終更新」に統一"
     }
   ]
 }
