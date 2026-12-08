@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r06-information-engineering",
+  "year": "R06",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 21,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典21ページを1問ずつ照合し、35問・175肢の問題文・選択肢・コードブロック・表・数式に不一致がないことを確認した。計算問題（Ⅲ-3・5・8・15・17・21・31）を検算し、Ⅲ-6の桁位置（左から5番目）とⅢ-15の誤答肢の辺数（M=5は11本）を直した。Ⅲ-19はJIS Z 8115、Ⅲ-26は原典の多重度を確認し、Ⅲ-5・15・16・17・18・21・25の肢の理由を具体化した。"
+  }
+}
