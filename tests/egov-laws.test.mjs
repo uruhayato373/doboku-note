@@ -3,7 +3,7 @@ import test from 'node:test';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { classifyEgovResponse, egovLinksOf, linkIssues, registryIssues, amendedSince, isLawSource, referencedLawIds, plainLawTitle } from '../scripts/lib/egov-laws.mjs';
+import { classifyEgovResponse, resolveMissing, egovLinksOf, linkIssues, registryIssues, amendedSince, isLawSource, referencedLawIds, plainLawTitle } from '../scripts/lib/egov-laws.mjs';
 import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
@@ -99,4 +99,15 @@ test('classifyEgovResponse: 無い ID は 404/400 だけ。レート制限・5xx
     assert.ok(r.error, `${status} は取得失敗`);
     assert.notEqual(r.missing, true, `${status} を missing にしない`);
   }
+});
+
+test('resolveMissing: law_data が 404 でも法令の一覧に載っていれば missing にしない（DN-1299）', () => {
+  const missing = { error: '指定のパラメータで取得できる法令本文ファイルは存在しません。', missing: true };
+  const listed = resolveMissing(missing, 1);
+  assert.equal(listed.missing, undefined);
+  assert.match(listed.error, /本文ファイルがまだ無い/);
+  assert.deepEqual(resolveMissing(missing, 0), missing);
+  assert.deepEqual(resolveMissing(missing, null), missing);
+  const ok = { law: {} };
+  assert.equal(resolveMissing(ok, 0), ok);
 });

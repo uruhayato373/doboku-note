@@ -84,6 +84,26 @@ export function classifyEgovResponse(status, body) {
   return { law: d };
 }
 
+/**
+ * law_data が 404 を返しても、法令の一覧（/laws?law_id=）に載っていれば実在する。改正の施行直後などで
+ * 本文ファイルがまだ作られていないだけなので、missing にせず取得失敗として前の写しを残す（純関数・DN-1299）。
+ * 2026-12-08: 都市公園法施行令など 3 本は /laws で CurrentEnforced（施行 2026-11-24）なのに law_data が 404 だった。
+ */
+export function resolveMissing(verdict, listedCount) {
+  if (!verdict?.missing) return verdict;
+  if (Number(listedCount) > 0) return { error: `本文ファイルがまだ無い（法令の一覧には ${listedCount} 件ある・改正の施行直後など）` };
+  return verdict;
+}
+
+function listedCount(lawId) {
+  try {
+    const out = execFileSync('curl', ['-s', '--ssl-no-revoke', '--max-time', '60', `${EGOV_API}/laws?law_id=${lawId}`], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
+    return JSON.parse(out)?.total_count ?? null;
+  } catch {
+    return null;
+  }
+}
+
 function fetchOnce(lawId) {
   let out;
   try {
@@ -92,7 +112,8 @@ function fetchOnce(lawId) {
     return { error: `取得できない（${e.message.split('\n')[0]}）` };
   }
   const cut = out.lastIndexOf('\n');
-  const verdict = classifyEgovResponse(Number(out.slice(cut + 1)), out.slice(0, cut));
+  const first = classifyEgovResponse(Number(out.slice(cut + 1)), out.slice(0, cut));
+  const verdict = first.missing ? resolveMissing(first, listedCount(lawId)) : first;
   if (!verdict.law) return verdict;
   const d = verdict.law;
   const articles = [];
