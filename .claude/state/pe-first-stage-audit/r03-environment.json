@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r03-environment",
+  "year": "R03",
+  "sub": "environment",
+  "audited_at": "2026-12-08T18:30:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないこと（単一桁の数字は原典で全角、複数桁は半角であることを拡大画像で確認）を確かめた。Ⅲ-19肢1（窓は原則閉めた条件）とⅢ-20肢1（強熱減量は磁器製るつぼ、はかりびんは乾燥減量用）は環境省の手引書・底質調査方法の原文で裏取りし、Ⅲ-17肢5・Ⅲ-26・Ⅲ-29肢3・Ⅲ-32肢5の解説を具体化した。"
+  }
+}
