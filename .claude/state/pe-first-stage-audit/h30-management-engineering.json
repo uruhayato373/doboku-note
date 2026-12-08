@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h30-management-engineering",
+  "year": "H30",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図（q6・8・10・26・34）に不一致がないことを確認した。計算問題（Ⅲ-8・10・19・22・23・27・29・30）は正答だけでなく誤答の肢も検算した。Ⅲ-5（1TMU=0.00001時間）とⅢ-35（強度率×1,000）を一次資料で確かめ、Ⅲ-31・34・35で理由のない肢の解説を具体的な理由に書き直した。"
+  }
+}
