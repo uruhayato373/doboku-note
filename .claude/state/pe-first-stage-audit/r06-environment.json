@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r06-environment",
+  "year": "R06",
+  "sub": "environment",
+  "audited_at": "2026-12-08T18:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": [
+      "Ⅲ-16: 正答 5（✅/❌ の付け方も 5 が不適切）→ 公式正答 4（肢4 のみ ❌、肢5 は ✅）。問題文・選択肢の食い違いではなく解説側の正答表記の訂正"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文と選択肢に食い違いが無いことを確かめた。解説は環境省・国土交通省・振動規制法施行規則・JIS K 0102・底質調査方法の原文等で裏取りし、Ⅲ-16 の正答を公式の4へ直したほか、Ⅲ-3・6・9・10・13・14・21・22・23・25・28・29・30・33・34・35 の理由づけを一次情報に合わせて直した。図は原典になく追加なし。"
+  }
+}
