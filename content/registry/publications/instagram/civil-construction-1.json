@@ -40,6 +40,44 @@
       "platform": {
         "privacy": "scheduled"
       }
+    },
+    {
+      "id": "civil-construction-1/c1-kw-entry-w02-first-checks/instagram.carousel",
+      "work": "c1-kw-entry-w02-first-checks",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-1/keyword-packs/entry-w02-first-checks",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w02-first-checks/carousel/caption.txt",
+      "status": "scheduled",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2026-12-22T20:30:00+09:00",
+      "approval": {
+        "by": "user",
+        "contentSha256": null,
+        "grandfathered": true
+      },
+      "platform": {
+        "privacy": "scheduled"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-kw-entry-w02-first-checks/instagram.reel",
+      "work": "c1-kw-entry-w02-first-checks",
+      "account": "instagram:main",
+      "format": "reel",
+      "legacyKey": "civil-1/keyword-packs/entry-w02-first-checks",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w02-first-checks/reels/caption.txt",
+      "status": "scheduled",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2026-12-24T20:30:00+09:00",
+      "approval": {
+        "by": "user",
+        "contentSha256": null,
+        "grandfathered": true
+      },
+      "platform": {
+        "privacy": "scheduled"
+      }
     }
   ]
 }

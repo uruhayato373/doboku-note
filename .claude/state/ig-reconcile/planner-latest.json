@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-09T13:15:41.459Z",
+  "checkedAt": "2026-12-09T13:23:52.240Z",
   "account": "dobokunotecom",
-  "expected": "2026-12-17T20:30",
-  "expectedText": "2級を持つ自分",
+  "expected": "2026-12-24T20:30",
+  "expectedText": null,
   "verificationScope": "calendar-time-slot",
   "postIdentityVerified": false,
   "calendarReady": true,
@@ -10,8 +10,8 @@
   "monthFound": true,
   "timeFound": true,
   "dateTimeFound": true,
-  "textFound": false,
-  "pass": false,
+  "textFound": true,
+  "pass": true,
   "daySlots": {
     "10日": [
       "6:00",
@@ -21,6 +21,12 @@
       "20:30"
     ],
     "17日": [
+      "20:30"
+    ],
+    "22日": [
+      "20:30"
+    ],
+    "24日": [
       "20:30"
     ]
   },
@@ -33,6 +39,12 @@
       "20:30"
     ],
     "2026-12-17": [
+      "20:30"
+    ],
+    "2026-12-22": [
+      "20:30"
+    ],
+    "2026-12-24": [
       "20:30"
     ]
   },
