@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r04-applied-science",
+  "year": "R04",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T19:30:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 12,
+    "issues": [
+      "Ⅲ-2: 肢5「鉛直投げ上げ運動」→「鉛直投射運動」"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典12ページを1問ずつ照合し、Ⅲ-2 肢5の1語を直した。計算問題（Ⅲ-1・4・6・9・12・19）は検算し解説と一致。Ⅲ-7（ダイヤモンド2000 W/(m・K)以上）、Ⅲ-25（87Rb半減期を約490億年へ）、Ⅲ-24（World Nuclear Association の品位に合わせ貫入岩型の説明を具体化）、Ⅲ-34 肢4を調べて弱め直した。図は原典になく追加なし。"
+  }
+}

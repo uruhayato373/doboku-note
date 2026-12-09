@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_doc": "docs/reviews/critical/2026-11-01-revenue-focus-and-ops-slimming.md §3 / docs/strategy/04_収益化戦略.md 冒頭「現在の方針」。試験日は exam-calendar.json が正本で、ここは「試験日から何週前・何日後に何をするか」だけを持つ。日付は scripts/lib/revenue-calendar.mjs が試験日から出し、npm run schedule-view に出る。",
+  "_doc": "docs/reviews/critical/2026-11-01-revenue-focus-and-ops-slimming.md §3 / docs/strategy/03_収益化戦略.md 冒頭「現在の方針」。試験日は exam-calendar.json が正本で、ここは「試験日から何週前・何日後に何をするか」だけを持つ。日付は scripts/lib/revenue-calendar.mjs が試験日から出し、npm run schedule-view に出る。",
   "description": "資格ごとの収益カレンダーの設定。試験日（exam-calendar.json の events[examEvent]）を起点に、制作の開始・サイトの CTA と note 導線の切り替え・販売の山・判定の日付を出す。試験日が未発表の年は日付を推測せず、予定にも出さない（未発表として一覧する）。",
   "targets": [
     {

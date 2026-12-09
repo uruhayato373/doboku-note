@@ -1,0 +1,45 @@
+{
+  "source": "../slides.json",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "audio": "none",
+  "durationSeconds": 28,
+  "animation": {
+    "type": "slide-in",
+    "seconds": 0.4,
+    "fromX": 36,
+    "toX": 0,
+    "easing": "cubic-out",
+    "hookVisibleAtSeconds": 0
+  },
+  "scenes": [
+    {
+      "slide": 0,
+      "seconds": 3,
+      "purpose": "冒頭の問い"
+    },
+    {
+      "slide": 2,
+      "seconds": 7,
+      "purpose": "要点1：担える役割"
+    },
+    {
+      "slide": 3,
+      "seconds": 8,
+      "purpose": "要点2：配置の条件"
+    },
+    {
+      "slide": 4,
+      "seconds": 4,
+      "purpose": "要点3：勤務先で確認"
+    },
+    {
+      "slide": 5,
+      "seconds": 6,
+      "purpose": "保存と無料ガイドの案内"
+    }
+  ]
+}

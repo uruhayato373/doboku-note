@@ -178,7 +178,7 @@ const OFFSITE_RULES: readonly OffsiteRule[] = [
   },
   {
     // コンクリート主任技士: 択一の過去問・教科書（流入は資格トップに次いで多い）。択一と小論文は同じ日に受けるので、
-    // 本試験の当日までだけ小論文の添削へ送る（2026-11-02 運営者承認・docs/strategy/22 §5 の打ち手 1）。
+    // 本試験の当日までだけ小論文の添削へ送る（2026-11-02 運営者承認・docs/strategy/03「ココナラ: 入口と月額の 2 段」）。
     test: /^concrete-chief-engineer-(primary|textbook)-/,
     coconala: ['coconala-cce-monthly'],
     coconalaCatch: (now) => withTensakuDeadline('concrete-chief-engineer', 'exam', '小論文も同じ日の本試験です。択一の仕上げと並行して、小論文を人の目で確かめたい方へ。', now),

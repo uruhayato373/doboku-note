@@ -1,0 +1,36 @@
+{
+  "slug": "pe-first-stage-r05-information-engineering",
+  "year": "R05",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T13:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 20,
+    "issues": [
+      "Ⅲ-3: BNFの引用符と記号の表記→原典どおりに修正（山括弧は &lt; &gt; で記述）",
+      "Ⅲ-8 肢3: 記号の「+」→原典の「（+，／）」どおりに修正",
+      "Ⅲ-6 肢4・5: 解説を選択肢の内容に合わせて修正",
+      "Ⅲ-7 肢3・5: 解説を選択肢の内容に合わせて修正",
+      "Ⅲ-14 肢5: 解説の分類を設計フェーズ→保守フェーズ（IPA「つながる世界の開発指針」指針13）に修正",
+      "Ⅲ-19 肢5: 解説の確かめられない件数（18行・11件）を削除し、設問の語（All-pair法と直交配列表の出現回数の違い）だけの記述に修正",
+      "Ⅲ-22 肢4: 解説の確かめられない断定を、設問の条件と異なる点だけの記述に修正",
+      "Ⅲ-26 肢2・5: 解説の（b）（c）を JIS X 25010 の使用性の副特性（アクセシビリティ・ユーザインタフェース快美性）として明記"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典20ページを1問ずつ照合し、35問・175肢の問題文と選択肢が原典と一致すること、図5枚が原典どおりであることを確認した。Ⅲ-3・6・7・8の表記と解説、Ⅲ-14・19・22・26の解説を原典・IPA指針の位置づけに合わせて修正した。"
+  }
+}

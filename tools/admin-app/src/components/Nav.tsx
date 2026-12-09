@@ -44,7 +44,7 @@ export type NavDomain = { id: string; label: string; nav: Tab[] };
 
 /**
  * サイドバーの情報設計（2026-09-26）。グループ＝事業の領域、項目＝その領域の判断に使う画面だけ。
- * 名前・並び・画面の正本は domains.json（nav・navKinds・navRules）、考え方は docs/strategy/14_領域モデル.md。
+ * 名前・並び・画面の正本は domains.json（nav・navKinds・navRules）、考え方は docs/strategy/09_領域モデル.md。
  * チャネルや SNS はサイドバーの枝にせず画面内のタブにする。グループ名は領域の概要（/domains/<id>）へのリンク。
  * 動的に展開する枝（商品ラインナップ＝資格、教材一覧＝棚）だけ href で差し込み、計画の層（/todo?f=）には件数を付ける。
  */

@@ -23,6 +23,7 @@ import { matchNoteProductPage } from './note-product-classification';
 import { extractReferencesSection } from './extract-references';
 import { isAfterExamDay } from './exam-dates';
 import { activeSeason, surfaceLeadProductId } from './cta-surfaces';
+import { PE_FIRST_STAGE_OTHER_DEPTS, PE_FIRST_STAGE_SUBJECTS } from './pe-first-stage-subjects';
 
 export interface PlacementSlot {
   readonly magazineId: MagazineId;
@@ -1028,9 +1029,13 @@ function resolvePlacementRaw(
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [],
       scopeNotice: '基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、上下水道の専門科目は含みません。' };
   }
-  if (/^pe-first-stage-(?:h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-fisheries$/.test(slug)) {
+  // 建設・上下水道以外の部門の専門科目（水産・衛生工学・経営工学・情報工学・応用理学・環境）も同じ。部門名は slug から引く
+  const pe1Dept = /^pe-first-stage-(?:h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-([a-z-]+)$/.exec(slug)?.[1];
+  const pe1DeptSubject = PE_FIRST_STAGE_SUBJECTS.find((s) => s.key === pe1Dept && PE_FIRST_STAGE_OTHER_DEPTS.has(s.key));
+  if (pe1DeptSubject) {
+    const dept = pe1DeptSubject.label;
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [],
-      scopeNotice: '基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、水産部門の専門科目は含みません。' };
+      scopeNotice: `基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、${dept}部門の専門科目は含みません。` };
   }
 
   // 11. 高流入なのに note 導線が無かった 5 面（DN-0128・2026-08-25）。

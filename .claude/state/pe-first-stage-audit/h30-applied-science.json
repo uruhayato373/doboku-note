@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h30-applied-science",
+  "year": "H30",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 12,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典12ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないことを確認した。解説はⅢ-1・5・17・22を検算し、Ⅲ-1肢3・Ⅲ-17肢4・Ⅲ-22肢5の理由づけを修正、Ⅲ-7・15・28・33・35を一次情報（環境省の水質基準、リボザイム、職場のあんぜんサイト等）で確かめて数値の補正と言い過ぎの明示、確かめられない説明の弱めを行った。"
+  }
+}

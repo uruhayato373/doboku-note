@@ -12077,6 +12077,185 @@
       "commit": "0a9a8837e835",
       "verification": "tests/egov-laws.test.mjs pass 10・npm run egov-laws -- --sync exit 0",
       "note": "PR #1888 で応答の判定を classifyEgovResponse に分け、PR #1891 で law_data の 404 を法令一覧（/laws?law_id=）で確かめ、一覧に在る ID は missing でなく取得失敗（前回の写しを保持）として扱うようにした。--sync は exit 0、本当に無い ID だけが missing に出る"
+    },
+    {
+      "id": "DN-1404",
+      "at": "2026-12-08",
+      "task": "「スクレーパとは」（8.6 位・表示 187・クリック 0）に、scraper の記事の題名か冒頭で答える",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "70c3a9da2788",
+      "verification": "curl で本番の <title>・data/business/experiments.json の EXP-075",
+      "note": "seoTitle を「スクレーパー（重機）とは｜…」、description を定義と 3 種・運搬距離から始まる形に直した（54c2aa83e）。本番の title で確認（main a08bd6520）。実験台帳 EXP-075 に基準（23/1,436・4.5 位）と判定日 2027-01-12 を登録済み"
+    },
+    {
+      "id": "DN-1325",
+      "at": "2026-12-08",
+      "task": "ココナラで総監 記述式の添削の定期購入（月1〜2本・12月開始）を出すか決める（購入者の需要あり）",
+      "tier": "mid",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ab862ac7c5be",
+      "verification": "config/products.json の coconala-pe-sokan-monthly（status listed・listedAt 2026-11-30）",
+      "note": "2026-11-30 の運営者の判断で、総監の月額の添削（coconala-pe-sokan-monthly・月額 ¥5,000・月 2 本＋択一の質問 月 10 問・定員 10 名）を出品済み（https://coconala.com/services/4544874）。方針は 04_収益化戦略.md「ココナラ: 入口と月額の 2 段」"
+    },
+    {
+      "id": "DN-1326",
+      "at": "2026-12-08",
+      "task": "建設部門の必須I・選択II・IIIのまとめ添削セットを出すか、購入者の回答を待って決める",
+      "tier": "mid",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ab862ac7c5be",
+      "verification": "config/products.json の coconala-pe-construction-monthly（status listed）・04 の追記",
+      "note": "まとめ添削セットは出さない。2026-11-30 に建設部門の月額の添削（coconala-pe-construction-monthly・月 2 本・必須I・選択II・III を含む）を出品済みで、続けて添削したい人はそこで受ける。理由を 04_収益化戦略.md「ココナラ: 入口と月額の 2 段」に 1 行で記録"
+    },
+    {
+      "id": "DN-1164",
+      "at": "2026-12-08",
+      "task": "ショートを親 15 本から 30 本作る Workflow を、設計済みの 10 本（台本 QA 前）から再開する",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "2026-12-08 運営者の判断で中止。親 15 本から 30 本のショートは作らない（画像生成のプランは 11/22 に下げ済み、試行 DN-1001 の判定は 12/15）。設計済み 10 本の shorts-design.json と youtube.json の行は在庫候補として残す"
+    },
+    {
+      "id": "DN-0770",
+      "at": "2026-12-08",
+      "task": "check-local-data の PDF 以外の申告外 185 件を local-data.json に区分するか置き場へ移す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "061769079cc9",
+      "verification": "check-local-data の classify（申告外 0）・check-drive-vault ✓",
+      "note": "申告外は 2026-12-08 時点で 28 件（185 件から減っていた）。すべて gitignore 済みの生成物・配布物・端末の状態で、消さずに local-data.json へ区分した（.lighthouseci・.local/cache・public/data・llms・quiz・src/config の生成 2 本＝regenerable、scripts/kindle-dist＝offloaded（sync-kindle-dist・private R2）、.local/affiliate-status＝device）。新しい区分でメインの作業ツリーを照合して申告外 0・期限切れ 0、check-drive-vault は整合"
+    },
+    {
+      "id": "DN-0771",
+      "at": "2026-12-08",
+      "task": "手元データの期限切れ（.tmp・.claude/state）を片付ける",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "061769079cc9",
+      "verification": "check-local-data の classify（stale 0・staging 122 件はすべて上限内）",
+      "note": "2026-12-08 に測り直すと staging の上限超えは 0 件（.tmp の上限 14 日を過ぎたファイル 0）。運営者と一緒に片付けた分（11-24 の PDF 384 本など）と以後の運用で解消済み。申告外 28 件は DN-0770 で区分した"
+    },
+    {
+      "id": "DN-1278",
+      "at": "2026-12-08",
+      "task": "docs の点検で出た、運営者の判断が要る 5 件を決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "f8730bc5fac9",
+      "verification": "check-doc-refs・check-relative-links・check-doc-coupling・check-domains・PR #1894 の CI pass",
+      "note": "5 件とも運営者が決め（2026-12-08）、実施した。(1) CLAUDE.md は正本を指す形に（63f457ed9）。(2)〜(5) は PR #1894: marketing 本体の市場・競合を結論＋参照に縮め、古いレビュー 2 本は結論の抽出を確かめて削除、採点規約を .claude/knowledge/reference/keyword-qa-rubric.md へ移し、docs を各ディレクトリの連番に改名（35 件・引用約 1,000 件・旧→新の表は docs/README.md）、更新日を「最終更新」に統一"
+    },
+    {
+      "id": "DN-1196",
+      "at": "2026-12-08",
+      "task": "土曜の収集を軽くし（重い照合の頻度を下げる）、再起動で途中終了した段を自動で回し直す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "1158253304e9",
+      "verification": "node --test tests/weekly-collect-plan.test.mjs tests/weekly-review-launchd.test.mjs",
+      "note": "PR #1595（2026-11-14）で重い照合の頻度を下げ（note-audit を間隔ごと・公開ページの撮影を --review のときだけ）、RunAtLoad と --resume-plan で途中終了した範囲を回し直す。前段は 108〜129 分→39〜54 分。後段の残りは note 同期（反映の本作業）で、頻度は今のままと運営者が承認（2026-12-08）"
+    },
+    {
+      "id": "DN-1230",
+      "at": "2026-12-08",
+      "task": "検索結果の広告に競合のココナラ出品が出ている（AdSense で広告主をブロック）",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "dropped",
+      "note": "運営者の判断（2026-12-08）で AdSense の競合広告のブロックはやめる"
+    },
+    {
+      "id": "DN-0525",
+      "at": "2026-12-08",
+      "task": "note カバー・マガジンカバーの未退避と R2 台帳との不一致を、Drive をマウントした Mac で保全する",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-asset-storage"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0aa4078194bd",
+      "verification": "npm run -s check-asset-storage",
+      "note": "2026-12-08 に Mac mini のメイン作業ツリーで check-asset-storage が exit 0（manifest 6,038・R2 照合 6 件で不一致 0）。local-newer・未退避は 0"
+    },
+    {
+      "id": "DN-1212",
+      "at": "2026-12-08",
+      "task": "土曜の収集で KDP・A8・もしものログインが毎週切れるのを直す（失敗印の解除・入口の統一・事前の知らせ）",
+      "tier": "high",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-auth-freshness"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0aa4078194bd",
+      "verification": "npm run -s auth:status -- --all",
+      "note": "#1606 で失敗印の解除・入口の統一・事前の知らせを入れた。A8・もしもは収集ごとに資格情報で入り直し 12/5 の土曜は ok。KDP は指紋の 2 段階認証のため、月初の取得前に運営者が auth:login で入る運用にする（運営者判断 2026-12-08）"
+    },
+    {
+      "id": "DN-1315",
+      "at": "2026-12-08",
+      "task": "ココナラ 経験記述 合格診断の FAQ の回答が更新されない（「減点ワースト3」が残る）",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "scripts/lib/coconala-form.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "0aa4078194bd",
+      "verification": "grep -n DN-1315 scripts/lib/coconala-form.mjs",
+      "note": "経験記述 合格診断の FAQ の「減点ワースト3」は 12/8 時点で公開ページに残るが、運営者の判断（2026-12-08）でそのままにする。保存後に読み直して食い違いを exit 2 にする検査は coconala-form.mjs に入っている"
+    },
+    {
+      "id": "DN-1034",
+      "at": "2026-12-08",
+      "task": "twitter CLI の認証先が投稿用の @doboku373 になっていて、X ポリシー §11.7 と違う",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "scripts/x/scout-x-competitors.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "be4bbc716e1d",
+      "verification": "node scripts/x/scout-x-competitors.mjs --handle test; test $? -eq 2",
+      "note": "PR #1897: scout-x-competitors は twitter whoami に uruhayato373 が無ければ exit 2（@doboku373・CLI 無しを含む）。§11.7 に追記。Mac mini に CLI は入れず、読み取りは Yahoo!リアルタイム検索（運営者判断 2026-12-08）"
     }
   ]
 }

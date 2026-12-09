@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h27-information-engineering",
+  "year": "H27",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 21,
+    "issues": [
+      "Ⅲ-3: 3列の表の画像(q3a)→Markdownの表に置換"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典21ページを1問ずつ照合し、問題文と選択肢に不一致はなく、図11枚に答えの写り込みが無いことを確認した。Ⅲ-3・11・13・16・20・24・27・28・29・30・31の解説を具体化し、Ⅲ-3の3列の表をMarkdownにした。Ⅲ-29はUML仕様の退場点・浅い履歴状態の説明に合わせた。"
+  }
+}

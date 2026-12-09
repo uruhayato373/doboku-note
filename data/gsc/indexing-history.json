@@ -3096,6 +3096,46 @@
         "/exam/pe-comprehensive-management/keywords/wellbeing-org",
         "/standards/shikoku/manual"
       ]
+    },
+    {
+      "runId": "2026-12-08T22-40-07Z",
+      "collectedAt": "2026-12-08T22:40:07.866Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 14,
+      "accepted": 8,
+      "alreadyIndexed": 5,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-comprehensive-management/keywords/demand-forecasting",
+        "/exam/pe-comprehensive-management/keywords/de-jure-standard",
+        "/exam/pe-comprehensive-management/keywords/lifecycle-assessment",
+        "/exam/civil-construction-1/primary/r07-a",
+        "/exam/pe-first-stage/primary/r01-aptitude",
+        "/exam/surveyor/guide/assistant-bunya",
+        "/exam/surveyor/guide/gozen-bunya",
+        "/standards/kinki/hikkei",
+        "/standards/mlit/common",
+        "/exam/pe-construction/guide/goukaku-pattern-koumuin",
+        "/exam/pe-first-stage/primary/h24-water-supply",
+        "/practice/bridge-periodic-inspection",
+        "/practice/quality-record-site-bcp",
+        "/exam/pe-construction/past-exams/r07-geotechnical-iii-2"
+      ],
+      "acceptedSlugs": [
+        "/exam/civil-construction-1/primary/r07-a",
+        "/exam/pe-first-stage/primary/r01-aptitude",
+        "/exam/surveyor/guide/assistant-bunya",
+        "/exam/surveyor/guide/gozen-bunya",
+        "/standards/kinki/hikkei",
+        "/standards/mlit/common",
+        "/exam/pe-first-stage/primary/h24-water-supply",
+        "/practice/quality-record-site-bcp"
+      ]
     }
   ]
 }

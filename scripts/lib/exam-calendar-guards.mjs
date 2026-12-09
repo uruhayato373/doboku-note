@@ -16,7 +16,7 @@
  */
 export const PATH_LITERALS = [
   /コンクリート主任技師20/g, // content/sources/textbook/コンクリート主任技師2022|2024（ローカル PDF 名・実在）
-  /09_YouTube戦略_コンクリート技士・主任技士\.md/g, // docs/marketing の実在ファイル名。版表で直後に更新日（YYYY-MM-DD）が並ぶと日付近接ルールが誤検知する
+  /08_YouTube戦略_コンクリート技士・主任技士\.md/g, // docs/marketing の実在ファイル名。版表で直後に更新日（YYYY-MM-DD）が並ぶと日付近接ルールが誤検知する
 ];
 /**
  * 禁止パターンを走査する置き場（リポジトリ相対）。pre-commit（scripts/lib/pre-commit-steps.mjs）は、staged の変更が

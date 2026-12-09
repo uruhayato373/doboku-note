@@ -24,7 +24,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 
 ## 役割と対象
 
-役割（analyst 分析・planner 企画・writer 制作・rewriter 直す・qa 採点・verifier 照合・operator 運用・auditor 監査・runner 実行）と対象（記事の型・売り場・計測など）でエージェントを引く表。資格では分けない（資格は呼び出し時に渡す）。同じ役割と対象が2体以上あるところは、違いを `config/domains.json` の agentOverlaps に書く。領域ごとの「決める・判断の場・空白の担い手」と文書・記事の持ち主は [14_領域モデル](../../../docs/strategy/14_領域モデル.md) と管理画面 `/domains/<領域>`。
+役割（analyst 分析・planner 企画・writer 制作・rewriter 直す・qa 採点・verifier 照合・operator 運用・auditor 監査・runner 実行）と対象（記事の型・売り場・計測など）でエージェントを引く表。資格では分けない（資格は呼び出し時に渡す）。同じ役割と対象が2体以上あるところは、違いを `config/domains.json` の agentOverlaps に書く。領域ごとの「決める・判断の場・空白の担い手」と文書・記事の持ち主は [09_領域モデル](../../../docs/strategy/09_領域モデル.md) と管理画面 `/domains/<領域>`。
 
 <!-- generated:agent-roles:start（npm run build-capability-index が書く。手で直さない） -->
 役割と対象は各エージェントの frontmatter の `role:`・`target:`（語彙と重複の説明は領域の正本の agentRoles・agentTargets・agentOverlaps。`npm run check-domains` が止める）。

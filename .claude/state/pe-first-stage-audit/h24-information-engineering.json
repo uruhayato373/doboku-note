@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h24-information-engineering",
+  "year": "H24",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T22:30:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 22,
+    "issues": [
+      "Ⅳ-35: 図 q35 の右端が欠け、右軸「検出累積バグ件数」と右の縦線が無かった→原典ページから切り直して追加"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典22ページを1問ずつ照合し、35問・175肢の問題文・選択肢・図・表に不一致がないことを確認した。Ⅳ-5・10・15・16・18・19・24・26・29・32・33・34 は値を検算し、Ⅳ-24・33 の誤答肢の説明（12・15、0.69・0.81）を数値で書き直した。Ⅳ-13・30・31 は Web で確かめられた範囲（Ruby のマーク＆スイープ、スタブとドライバ、保険は転嫁）に絞り、Ⅳ-21・23 の理由づけも具体化した。Ⅳ-35 の図を右軸ごと切り直した。"
+  }
+}

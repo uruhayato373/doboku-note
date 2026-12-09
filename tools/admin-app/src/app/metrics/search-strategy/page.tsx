@@ -14,7 +14,7 @@ import { num } from '@/lib/format';
 export const dynamic = 'force-dynamic';
 
 /**
- * 検索 ＞ キーワード戦略。クラスター（docs/strategy/16_検索キーワード戦略.md）ごとの推移（shadcn dashboard-01 の SectionCards の形）と、
+ * 検索 ＞ キーワード戦略。クラスター（docs/strategy/11_検索キーワード戦略.md）ごとの推移（shadcn dashboard-01 の SectionCards の形）と、
  * 改善候補の帯で表示のある検索語をページ単位に束ねた改善候補（クラスターのタブ＋Data Table）、直した改善の実験（直す→本番反映→計測→判定）と週次の処置。
  * 組み立て・帯の境目と表示名・印は scripts/lib/search-opportunities.mjs と search-improvement.mjs（CLI と同じ）。ここは並べるだけ。
  */

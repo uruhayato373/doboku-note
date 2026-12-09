@@ -22,7 +22,7 @@ domain: strategy
 
 ## 事業の週次判断（最初と最後）
 
-`docs/strategy/01_プロダクト戦略.md` と `config/business-direction.json` が基準。**読む順は KPI ツリー（`docs/strategy/15_KPIツリー.md`）に従う**: 頂点の月の受取額（`netReceipts`）と目標の差を先に確認し、週次では直近の完了月を参照するだけにして、原因の候補は前週から落ちた段・目標を割っている段（チャネル → 入口）に絞る。`npm run business-review -- report --json` で資格別 KPI・欠測・レビュー期日を確認する。収集後は `.claude/knowledge/reference/business-review.md` の手順で snapshot と weekly の review を追記する（資格別に「実測／未確認／判断／次の一手」・実験 ID と次回日。欠測は provisional、同じ期間の書き直しは supersedes。機械履歴は削除しない。JSON を明示して commit）。月次の方針・目標の変更は `/monthly-review` へ渡す。
+`docs/strategy/01_プロダクト戦略.md` と `config/business-direction.json` が基準。**読む順は KPI ツリー（`docs/strategy/10_KPIツリー.md`）に従う**: 頂点の月の受取額（`netReceipts`）と目標の差を先に確認し、週次では直近の完了月を参照するだけにして、原因の候補は前週から落ちた段・目標を割っている段（チャネル → 入口）に絞る。`npm run business-review -- report --json` で資格別 KPI・欠測・レビュー期日を確認する。収集後は `.claude/knowledge/reference/business-review.md` の手順で snapshot と weekly の review を追記する（資格別に「実測／未確認／判断／次の一手」・実験 ID と次回日。欠測は provisional、同じ期間の書き直しは supersedes。機械履歴は削除しない。JSON を明示して commit）。月次の方針・目標の変更は `/monthly-review` へ渡す。
 
 **配線の正本**: このスキル（本ファイルと `references/`）が実行するコマンドは `.claude/config/review-wiring.json` の weekly に段（KPI ツリー）と役割（判断／点検）付きで載せる（check-review-wiring が食い違いを止める）。**起票したカードの本文の起点は「週次レビュー（開始日〜終了日）」で始める**（管理画面がレビュー由来のカードを数える）。
 

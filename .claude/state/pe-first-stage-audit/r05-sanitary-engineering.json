@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r05-sanitary-engineering",
+  "year": "R05",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 15,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典15ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表の値に不一致がないことを確認した。根拠が弱い解説（Ⅲ-11肢5・Ⅲ-12肢5・Ⅲ-13肢2・Ⅲ-15肢1・Ⅲ-16肢2・Ⅲ-23・Ⅲ-27・Ⅲ-31〜34、Ⅲ-8肢1・Ⅲ-30肢1・2）を、設問と公式正答から言える範囲に弱めるか計算で裏取りできる形に直した。"
+  }
+}

@@ -2,7 +2,7 @@
 
 このディレクトリが note.com 記事の唯一の真実源（SSOT）です。2026-05-29 に試験別ディレクトリへ再編、**2026-06-11 に戦略 SSOT の体系を整理**しました。
 
-本書は **note チャネルの資格別実行 SSOT**（価格・リリース・マガジン）です。全資格共通の**横断戦略**（プロダクト・設計思想・事業・収益化方針）は [docs/strategy/README.md](../../docs/strategy/README.md)（売り方の判断は [04_収益化戦略.md](../../docs/strategy/04_収益化戦略.md)） を参照。
+本書は **note チャネルの資格別実行 SSOT**（価格・リリース・マガジン）です。全資格共通の**横断戦略**（プロダクト・設計思想・事業・収益化方針）は [docs/strategy/README.md](../../docs/strategy/README.md)（売り方の判断は [03_収益化戦略.md](../../docs/strategy/03_収益化戦略.md)） を参照。
 
 ## 戦略 SSOT の体系（どこを読むか）
 
@@ -16,7 +16,7 @@
 | 全記事を横断して引く（URL・ID・状態・価格・所属マガジン） | `.claude/state/note-published.json`（frontmatter と note-magazines.ts から生成。`npm run build-note-catalog`） |
 | 記事・マガジンへの回遊/購入導線（資格別 3 層） | `.claude/knowledge/reference/note-funnel-architecture.md`（監査は `npm run audit-note-funnel`、機械可読は `config/note-funnel.json`） |
 | 両資格リリース計画 | `技術士総監/noteコンテンツ計画.md` の「📅 統合リリースカレンダー 2026-07〜12」 |
-| 価格の競合対比妥当性 | `docs/strategy/09_販売チャネル競合分析.md`（判断記録） |
+| 価格の競合対比妥当性 | `docs/strategy/06_販売チャネル競合分析.md`（判断記録） |
 
 ## 構造
 

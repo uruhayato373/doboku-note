@@ -1,0 +1,31 @@
+{
+  "slug": "pe-first-stage-h23-information-engineering",
+  "year": "H23",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 22,
+    "issues": [
+      "Ⅳ-13: 図①③⑤の解説が戻り線の位置を曖昧に書いていた→原典の図の線の位置どおりに具体化",
+      "Ⅳ-16: 肢2の解説の WPA と AES の言い切り→確認できた範囲に弱めた",
+      "Ⅳ-22: 肢5の解説の約21億バイト→約22.7億バイト（2.11 G バイトを 2 の 30 乗で換算）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典22ページを1問ずつ照合し、35問・175肢の問題文と選択肢、Ⅳ-26の表、Ⅳ-27の選択肢と主キーの下線に不一致がないことを確認した。図12枚は欠け・答えの写り込みなし（切り直し不要）。Ⅳ-6・9・10・12・18・21・22の計算を検算し、Ⅳ-13は図①〜⑤を読み直して解説を具体化、Ⅳ-31の完全性・可用性の定義は JIS Q 27000:2019 で確認した。"
+  }
+}

@@ -49,7 +49,7 @@ export const SOURCES = [
     srcPath: 'content/site/pe-first-stage',
   },
   // 総監の択一。Web 演習は未公開なので public/quiz へは書かない（web: false）。
-  // iOS アプリの書き出し（scripts/build/build-ios-quiz-bundle.mjs）だけが使う（docs/products/07_iOS択一アプリ試作方針.md）
+  // iOS アプリの書き出し（scripts/build/build-ios-quiz-bundle.mjs）だけが使う（docs/products/02_iOS択一アプリ試作方針.md）
   {
     exam: 'cem',
     examLabel: '技術士第二次試験 総合技術監理部門 択一式',

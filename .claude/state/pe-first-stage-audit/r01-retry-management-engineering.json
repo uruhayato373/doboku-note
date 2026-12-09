@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r01-retry-management-engineering",
+  "year": "R01-retry",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 16,
+    "issues": [
+      "図q16の alt: 図⑤を折れ線グラフ→管理図（原典の図⑤は中心線と限界線つきの管理図）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典16ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図(q6・q8・q16)に不一致がないことを確認した。Ⅲ-8の要素時間(2,5,3,5,8,8,7,10,2,4)は原典の図と一致、Ⅲ-8・9・28・31は誤答肢も検算済み。JIS Z 8141・Q 31000・Z 8103と外務省のSDGs資料で、Ⅲ-7・20・23・35の解説を確かめ、Ⅲ-7・23・35の解説を一次情報の語に合わせた。"
+  }
+}

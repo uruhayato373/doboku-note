@@ -1,0 +1,154 @@
+{
+  "type": "1",
+  "checkedAt": "2026-12-09",
+  "campaign": "ig-entry-w01",
+  "guideUrl": "https://doboku-note.com/exam/civil-construction-1/guide/engineer-assignment",
+  "coverPose": "thinking",
+  "caption": "2級を持つ自分が、1級土木を取る意味は？\n\n考える軸は、次に担いたい仕事です。土木一式工事では、2級土木施工管理技士（土木）は主任技術者に、1級土木施工管理技士は主任技術者に加え監理技術者にもなれる資格です。技士補とは区別して考えます。\n\n発注者から直接工事を請け負う特定建設業者は、その工事の下請契約の請負代金の総額が税込5,000万円以上（建築一式は8,000万円以上）の場合、監理技術者を置きます。元請の受注額だけで決める基準ではありません。\n\n専任の監理技術者（専任特例を含む）には資格者証の交付と監理技術者講習の受講が必要。資格者証・講習の有効期間、業種、雇用関係などの配置条件を確認します。取得だけで配置や昇給を約束するものではありません。\n\n次に担いたい仕事と必要な資格・経験を勤務先で確かめてみましょう。詳しく読む方は「1級土木→無料で学ぶ→受験ガイド」へ。",
+  "sources": [
+    {
+      "id": "manual",
+      "name": "国土交通省「監理技術者制度運用マニュアル」（令和7年2月1日適用、確認2026-12-09）",
+      "label": "国交省「監理技術者制度」2025年",
+      "path": "https://www.mlit.go.jp/totikensangyo/const/content/001859191.pdf",
+      "section": "二－一・二－二：設置／二－三：職務／二－四：雇用関係／四：資格者証・講習",
+      "footerLabel": "国交省"
+    },
+    {
+      "id": "qual",
+      "name": "国土交通省「監理技術者／主任技術者となり得る国家資格等一覧」（令和7年12月18日、確認2026-12-09）",
+      "label": "国交省「国家資格等一覧」2025年",
+      "path": "https://www.mlit.go.jp/totikensangyo/const/content/001619998.pdf",
+      "section": "1頁：1級土木・2級土木（土木）の土木工事業欄／3頁の備考",
+      "footerLabel": "国交省「国家資格等一覧」"
+    },
+    {
+      "id": "lecture",
+      "name": "全国建設研修センター「監理技術者講習」（確認2026-12-09）",
+      "label": "全国建設研修センター／2026年確認",
+      "path": "https://www.jctc.jp/lecture/about/",
+      "section": "監理技術者講習とは／有効期間。掲載の条項番号は転載せず国交省マニュアルを優先",
+      "footerLabel": "全国建設研修センター"
+    },
+    {
+      "id": "career",
+      "name": "doboku-note「土木施工管理技士のキャリアパス」（原稿確認2026-12-09）",
+      "label": "doboku-note「資格のキャリアパス」",
+      "path": "content/site/civil-construction-1/guide-career-path/article.mdx",
+      "section": "各段階で「できること」の違い／資格を増やしても変わらないこと／次のステップ",
+      "kind": "guide",
+      "footerLabel": "doboku-note「資格のキャリアパス」"
+    },
+    {
+      "id": "market",
+      "name": "doboku-note「1級土木施工管理技士の市場価値」（原稿確認2026-12-09）",
+      "label": "doboku-note「1級の市場価値」",
+      "path": "content/site/civil-construction-1/guide-market-value/article.mdx",
+      "section": "1級でできること：監理技術者になれる／転職市場での活かし方。待遇数値は転記しない",
+      "kind": "guide",
+      "footerLabel": "doboku-note「1級の市場価値」"
+    }
+  ],
+  "slides": [
+    {
+      "title": [
+        "1級土木、",
+        "取る意味は？"
+      ],
+      "body": [
+        "2級を持つ自分の、次は？"
+      ],
+      "note": [
+        "軸は、次に",
+        "担いたい仕事。"
+      ],
+      "source": "career"
+    },
+    {
+      "title": [
+        "下請総額が",
+        "分かれ目"
+      ],
+      "body": [
+        "5,000万円以上",
+        "監理技術者を配置"
+      ],
+      "note": [
+        "発注者から直接請け負う特定建設業者",
+        "税込／建築一式は8,000万円以上"
+      ],
+      "source": "manual"
+    },
+    {
+      "title": [
+        "1級で、",
+        "役割が広がる"
+      ],
+      "body": [
+        "2級土木（土木）",
+        "主任技術者",
+        "1級土木",
+        "主任＋監理技術者"
+      ],
+      "note": [
+        "土木一式／技士の比較（技士補は別）"
+      ],
+      "source": "qual"
+    },
+    {
+      "title": [
+        "合格したら",
+        "即配置？"
+      ],
+      "body": [
+        "資格者証＋講習",
+        "業種・雇用関係"
+      ],
+      "note": [
+        "専任の監理技術者（専任特例含む）は",
+        "資格者証・講習が必要。有効期間も確認。",
+        "配置・昇給は取得だけで決まりません。"
+      ],
+      "source": "manual",
+      "sources": [
+        "manual",
+        "lecture"
+      ]
+    },
+    {
+      "title": [
+        "今の仕事",
+        "次に担いたい仕事"
+      ],
+      "body": [
+        "必要な資格・経験を",
+        "勤務先で確認"
+      ],
+      "note": [
+        "今すぐ受けない選択も。"
+      ],
+      "source": "career"
+    },
+    {
+      "title": [
+        "保存して",
+        "読み返す"
+      ],
+      "body": [
+        "プロフィールのリンク",
+        "1級土木 → 無料で学ぶ",
+        "→ 受験ガイド"
+      ],
+      "note": [
+        "無料ガイド「1級の市場価値」"
+      ],
+      "source": "market"
+    }
+  ],
+  "layout": "pop",
+  "coverImage": {
+    "path": "cover/cover-pop-20261209-v2.png",
+    "sha256": "e4e9ae33c5e782e4e30d91e6661d33d5a01c7a0a18345411f7fbf310d3ecba7b",
+    "copySha256": "1caf41b863ff2309a736ad81b5a405fdcff4da75d8f9ba029711aaeb112151fd"
+  }
+}

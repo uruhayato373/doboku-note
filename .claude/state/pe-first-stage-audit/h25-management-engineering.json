@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h25-management-engineering",
+  "year": "H25",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 20,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典20ページと図7枚を1問ずつ照合し、問題文・選択肢の食い違いは無かった。解説は、Ⅲ-3・5・34・35・25を設問の条件と一次情報（JIS Z 0111・JIS Z 8115 など）で確かめた範囲に書き直し、Ⅲ-9の長い文を分けた。"
+  }
+}

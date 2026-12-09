@@ -24,7 +24,8 @@
 const ANSWER_LINE = /\*\*正[答解]\s*[：:]\s*([^*\n]+)\*\*/;
 const DIGITS = /[0-9０-９]+/g;
 // 選ぶ向きが否定（正答が ❌）になる語。「該当しない」等は向きが文から決まらないので入れない（上の 4.）
-const WRONG = /(不適|適当でない|適切でない|妥当でない|誤(?!差)|正しくない)/u;
+// 「不適合品率」の不適は否定の問いではない
+const WRONG = /(不適(?!合)|適当でない|適切でない|妥当でない|誤(?!差)|正しくない)/u;
 const RIGHT = /(適当|適切|正しい|妥当)/u;
 const NEGATION = /(ない|不|誤(?!差))/u;
 const COUNT = /(いくつ|の数)/u;
@@ -33,6 +34,7 @@ const COMBINATION = /組合せ/u;
 // 他の述語を挟まないものだけ（句点の前に別の文が入る場合は読まない）。○×を組み合わせる問い（「含まれるものを○、含まれないものを×として」）は
 // 選ぶ対象が組合せなので対象外
 const NOT_APPLY = /(該当しない|必要としない|必要のない|適用されない|対象とならない|対象にならない|含まれ(?:て)?いない|含まれない|(?:項目|反応|同一)(?:では|で)ない)(?:[^。？?]{0,24}?)(?:どれか|いくつか|選べ)/u;
+const NOT_APPLY_AS = /(該当しない|必要としない|適用されない|対象とならない|対象にならない|含まれない)ものとして/u;
 const MARK_PAIR = /[○〇][^。]*[×✕]|[×✕][^。]*[○〇]/u;
 // 問いの文で、選ぶ対象を述べる部分（「…適当でないものはどれか」の「適当でない」）
 const POLARITY_PHRASE = /([^、，,。\s]{1,24}?)(?:もの|語句|記述|数値)(?:の組合せ|の数)?(?:として)?[、，,]?\s*(?:は|を)?[、，,]?\s*(?:次の|下記の|以下の)?(?:うち)?[、，,]?\s*(?:どれか|いくつか|選べ)/u;
@@ -70,12 +72,16 @@ export function stemPolarity(stem) {
   const question = questionSentence(stem);
   if (!question) return null;
   if (COUNT.test(question)) return 'count';
+  const notApply = !COMBINATION.test(question) && !MARK_PAIR.test(question) && NOT_APPLY.test(question);
+  // 「該当しないものとして，最も適切なもの」は選ぶもの自体が「該当しない」側なので、「最も適切」より先に読む
+  // （「該当しない作業について，最も適切なもの」は記述を選ぶ問いなので肯定のまま）
+  if (notApply && NOT_APPLY_AS.test(question)) return 'neg';
   const phrase = question.match(POLARITY_PHRASE)?.[1];
   if (phrase) {
     if (WRONG.test(phrase)) return 'neg';
     if (RIGHT.test(phrase) && !NEGATION.test(phrase.replace(RIGHT, ''))) return 'pos';
   }
-  if (!COMBINATION.test(question) && !MARK_PAIR.test(question) && NOT_APPLY.test(question)) return 'neg';
+  if (notApply) return 'neg';
   return null;
 }
 

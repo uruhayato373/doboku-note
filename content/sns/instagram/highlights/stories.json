@@ -1,0 +1,310 @@
+{
+  "groups": [
+    {
+      "id": "intro",
+      "label": "はじめに",
+      "badge": "はじめに",
+      "slides": [
+        {
+          "title": [
+            "自分の資格から",
+            "学び始めよう"
+          ],
+          "body": [
+            "無料のガイド・解説へ。",
+            "まずは受ける資格を選びます。"
+          ],
+          "tag": "資格を選ぶ",
+          "stamp": "資格別の入口へ",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/page.tsx"
+          },
+          "file": "01-intro/story-01.png",
+          "url": "https://doboku-note.com/exam?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=intro-01"
+        },
+        {
+          "title": [
+            "ひとつ学んで",
+            "理解を確かめる"
+          ],
+          "body": [
+            "図で理解し、過去問で確かめる。",
+            "資格ごとのページから始めよう。"
+          ],
+          "tag": "学び方",
+          "stamp": "無料の学習ページへ",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/page.tsx"
+          },
+          "file": "01-intro/story-02.png",
+          "url": "https://doboku-note.com/exam?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=intro-02"
+        }
+      ],
+      "folder": "01-intro"
+    },
+    {
+      "id": "civil-construction-1",
+      "label": "1級土木",
+      "badge": "1級土木",
+      "slides": [
+        {
+          "title": [
+            "施工の知識を",
+            "答案につなぐ"
+          ],
+          "body": [
+            "第一次・第二次検定を学ぶ方へ",
+            "図解と過去問から始めましょう。"
+          ],
+          "tag": "こんな方へ",
+          "stamp": "この資格の学習案内",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/civil-construction-1",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (civil-construction-1, area=exam)"
+          },
+          "file": "02-civil-construction-1/story-01.png",
+          "url": "https://doboku-note.com/exam/civil-construction-1?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=civil-construction-1-01"
+        },
+        {
+          "title": [
+            "施工の流れを",
+            "図でつかむ"
+          ],
+          "body": [
+            "試験ガイド・教科書・過去問を",
+            "いま学びたい分野から。"
+          ],
+          "tag": "無料で学ぶ",
+          "stamp": "無料ガイド・解説へ",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/civil-construction-1",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (civil-construction-1, area=exam)"
+          },
+          "file": "02-civil-construction-1/story-02.png",
+          "url": "https://doboku-note.com/exam/civil-construction-1?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=civil-construction-1-02"
+        },
+        {
+          "title": [
+            "学ぶ順番を",
+            "もくじで探す"
+          ],
+          "body": [
+            "無料記事と教材の場所を一覧に。",
+            "もくじ自体は無料で読めます。"
+          ],
+          "tag": "教材のもくじ",
+          "stamp": "無料のもくじを見る",
+          "target": {
+            "baseUrl": "https://note.com/dobokunote/n/n4fde0f62dc20",
+            "status": "リポジトリ確認済み",
+            "evidence": "note-funnel (exams.civil.L2) + content/note/1級・2級土木/土木もくじ/article.md (free / published / URL・ID一致)"
+          },
+          "file": "02-civil-construction-1/story-03.png",
+          "url": "https://note.com/dobokunote/n/n4fde0f62dc20?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=civil-construction-1-03"
+        }
+      ],
+      "folder": "02-civil-construction-1"
+    },
+    {
+      "id": "pe-construction",
+      "label": "技術士 建設部門",
+      "badge": "建設部門",
+      "slides": [
+        {
+          "title": [
+            "専門知識を",
+            "論述につなぐ"
+          ],
+          "body": [
+            "第二次試験の必須・選択科目を学ぶ方へ",
+            "論点の整理から始めましょう。"
+          ],
+          "tag": "こんな方へ",
+          "stamp": "この資格の学習案内",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/pe-construction",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (pe-construction, area=exam)"
+          },
+          "file": "03-pe-construction/story-01.png",
+          "url": "https://doboku-note.com/exam/pe-construction?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=pe-construction-01"
+        },
+        {
+          "title": [
+            "解答の論点を",
+            "過去問で学ぶ"
+          ],
+          "body": [
+            "試験ガイドと年度別の解説を",
+            "自分の科目に合わせて読む。"
+          ],
+          "tag": "無料で学ぶ",
+          "stamp": "無料ガイド・解説へ",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/pe-construction",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (pe-construction, area=exam)"
+          },
+          "file": "03-pe-construction/story-02.png",
+          "url": "https://doboku-note.com/exam/pe-construction?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=pe-construction-02"
+        },
+        {
+          "title": [
+            "学ぶ順番を",
+            "もくじで探す"
+          ],
+          "body": [
+            "無料記事と教材の場所を一覧に。",
+            "もくじ自体は無料で読めます。"
+          ],
+          "tag": "教材のもくじ",
+          "stamp": "無料のもくじを見る",
+          "target": {
+            "baseUrl": "https://note.com/dobokunote/n/n7279ca0d926f",
+            "status": "リポジトリ確認済み",
+            "evidence": "note-funnel (exams.pe-construction.L2) + content/note/技術士建設部門/建設部門もくじ/article.md (free / published / URL・ID一致)"
+          },
+          "file": "03-pe-construction/story-03.png",
+          "url": "https://note.com/dobokunote/n/n7279ca0d926f?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=pe-construction-03"
+        }
+      ],
+      "folder": "03-pe-construction"
+    },
+    {
+      "id": "pe-comprehensive-management",
+      "label": "技術士 総監",
+      "badge": "総監",
+      "slides": [
+        {
+          "title": [
+            "5管理を",
+            "つなげて学ぶ"
+          ],
+          "body": [
+            "択一・記述式を学ぶ方へ",
+            "管理どうしの関係から整理しよう。"
+          ],
+          "tag": "こんな方へ",
+          "stamp": "この資格の学習案内",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/pe-comprehensive-management",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (pe-comprehensive-management, area=exam)"
+          },
+          "file": "04-pe-comprehensive-management/story-01.png",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=pe-comprehensive-management-01"
+        },
+        {
+          "title": [
+            "キーワードを",
+            "図でつなぐ"
+          ],
+          "body": [
+            "用語の関係を整理したら、",
+            "過去問で理解を確かめる。"
+          ],
+          "tag": "無料で学ぶ",
+          "stamp": "無料ガイド・解説へ",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/pe-comprehensive-management",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (pe-comprehensive-management, area=exam)"
+          },
+          "file": "04-pe-comprehensive-management/story-02.png",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=pe-comprehensive-management-02"
+        },
+        {
+          "title": [
+            "学ぶ順番を",
+            "もくじで探す"
+          ],
+          "body": [
+            "無料記事と教材の場所を一覧に。",
+            "もくじ自体は無料で読めます。"
+          ],
+          "tag": "教材のもくじ",
+          "stamp": "無料のもくじを見る",
+          "target": {
+            "baseUrl": "https://note.com/dobokunote/n/n3ed4c77ceed6",
+            "status": "リポジトリ確認済み",
+            "evidence": "note-funnel (exams.tankan.L2) + content/note/技術士総監/総監もくじ/article.md (free / published / URL・ID一致)"
+          },
+          "file": "04-pe-comprehensive-management/story-03.png",
+          "url": "https://note.com/dobokunote/n/n3ed4c77ceed6?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=pe-comprehensive-management-03"
+        }
+      ],
+      "folder": "04-pe-comprehensive-management"
+    },
+    {
+      "id": "rccm",
+      "label": "RCCM",
+      "badge": "RCCM",
+      "slides": [
+        {
+          "title": [
+            "業務の経験を",
+            "論文につなぐ"
+          ],
+          "body": [
+            "試験A・試験Bを学ぶ方へ",
+            "経験と管理の視点を整理しよう。"
+          ],
+          "tag": "こんな方へ",
+          "stamp": "この資格の学習案内",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/rccm",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (rccm, area=exam)"
+          },
+          "file": "05-rccm/story-01.png",
+          "url": "https://doboku-note.com/exam/rccm?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=rccm-01"
+        },
+        {
+          "title": [
+            "試験の全体像を",
+            "ガイドでつかむ"
+          ],
+          "body": [
+            "各問題で何を準備するか、",
+            "無料のガイドから確認する。"
+          ],
+          "tag": "無料で学ぶ",
+          "stamp": "無料ガイド・解説へ",
+          "target": {
+            "baseUrl": "https://doboku-note.com/exam/rccm",
+            "status": "リポジトリ確認済み",
+            "evidence": "src/app/exam/[category]/page.tsx + src/config/categories.json (rccm, area=exam)"
+          },
+          "file": "05-rccm/story-02.png",
+          "url": "https://doboku-note.com/exam/rccm?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=rccm-02"
+        },
+        {
+          "title": [
+            "学ぶ順番を",
+            "もくじで探す"
+          ],
+          "body": [
+            "無料記事と教材の場所を一覧に。",
+            "もくじ自体は無料で読めます。"
+          ],
+          "tag": "教材のもくじ",
+          "stamp": "無料のもくじを見る",
+          "target": {
+            "baseUrl": "https://note.com/dobokunote/n/nd297cb9b31e0",
+            "status": "リポジトリ確認済み",
+            "evidence": "note-funnel (exams.rccm.L2) + content/note/RCCM/RCCMもくじ/article.md (free / published / URL・ID一致)"
+          },
+          "file": "05-rccm/story-03.png",
+          "url": "https://note.com/dobokunote/n/nd297cb9b31e0?utm_source=instagram&utm_medium=social&utm_campaign=ig-highlight&utm_content=rccm-03"
+        }
+      ],
+      "folder": "05-rccm"
+    }
+  ]
+}

@@ -932,7 +932,7 @@ function lintCalloutStructure(lines, raw, filePath, findings) {
  */
 function isExamArchive(filePath) {
   // 技術士第一次: 通常回と同年度再試験（guide は対象に含めない）
-  if (/pe-first-stage[\\\/][hr]\d{2}(?:-retry)?-(?:basic|aptitude|construction|water-supply)[\\\/]/.test(filePath)) return true;
+  if (/pe-first-stage[\\\/][hr]\d{2}(?:-retry)?-(?:basic|aptitude|construction|water-supply|sanitary-engineering|management-engineering|information-engineering|applied-science|environment)[\\\/]/.test(filePath)) return true;
   // PE 形式: r05-primary/, h28-secondary/, r05-essay-river-consultant/
   if (/[\\\/](?:r|h)\d{2}-(?:primary|secondary|essay)/.test(filePath)) return true;
   // Civil 形式: primary-r05-a/, primary-h28-b/, secondary-r03/, secondary-concrete-past-problems/

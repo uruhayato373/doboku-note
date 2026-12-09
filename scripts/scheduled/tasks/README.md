@@ -9,6 +9,7 @@ Claude アプリの予定タスク（`~/.claude/scheduled-tasks/<名前>/SKILL.m
 | doboku-youtube-daily-release.md | doboku-daily の段3 |
 | doboku-weekly-collect.md | 予定タスク doboku-weekly-collect（土曜 12:30。収集は launchd の weekly-review.sh が 9:30 に済ませる） |
 | doboku-weekly-review.md | doboku-weekly-collect の段2 |
+| doboku-monthly-review.md | 予定タスク doboku-monthly-review（毎週土曜 15:31・期限の来た月だけ回す） |
 
 - パスは `$HOME/doboku-note` かリポジトリ相対で書く（Mac ごとのユーザー名を書かない）。
 - 案内する `npm run` と `node <パス>` の実在は `npm run check-command-guidance` が見る。

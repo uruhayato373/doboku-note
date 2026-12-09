@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r04-management-engineering",
+  "year": "R04",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 20,
+    "issues": [
+      "Ⅲ-14: 肢3「人々の積極的参加」→「人々の積極的参画」"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典20ページを1問ずつ照合し、Ⅲ-14肢3の1語のみ原典に合わせた。Ⅲ-8・10・24・25・26・27の正答と誤答の肢の値を検算し一致。図5点（q10・16・21・25・33）は原典と同一で欠け・答えの写り込みなし。JIS Z 8141:2001・Z 0111:2006で定義を確かめ、Ⅲ-2・4・5・9・30・31の解説を定義の語に合わせ、Ⅲ-24・33の誤答肢の理由を具体化した。"
+  }
+}

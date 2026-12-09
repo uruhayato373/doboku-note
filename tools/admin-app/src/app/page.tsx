@@ -15,7 +15,7 @@ export const dynamic = 'force-dynamic';
 /**
  * トップ = KPI。一目で分かる最小限だけを上に出す: 受取額と目標 → どこから売れたか（チャネル別・資格別の販売額）
  * → 入口（サイト・検索クラスター）。受取額は週次で更新する 3 つの台帳から直接合計し（net-receipts.mjs の monthReceipts）、
- * 月の途中や確定前でも取得分を出す。既定は今月（途中経過）。KPI ツリーの全行と集客の推移は別ページ（下部のカードから開く）（docs/strategy/15_KPIツリー.md）。
+ * 月の途中や確定前でも取得分を出す。既定は今月（途中経過）。KPI ツリーの全行と集客の推移は別ページ（下部のカードから開く）（docs/strategy/10_KPIツリー.md）。
  */
 const RECEIPT_STATUS: Record<ReceiptChannel['status'], { label: string; tone: Tone }> = {
   final: { label: '確定', tone: 'good' },

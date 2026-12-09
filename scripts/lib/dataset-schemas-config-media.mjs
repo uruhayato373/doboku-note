@@ -1260,7 +1260,7 @@ const ContentSeries = z
     id: z.string().regex(/^[a-z0-9][a-z0-9-]*$/).describe('シリーズの id。バックログのカードの本文に書くと管理画面がつなぐ'),
     title: z.string().min(1),
     audience: z.string().min(1).describe('読者'),
-    area: z.enum(['practice', 'exam', 'standards', 'topics']).describe('記事を置く公開領域（05_情報アーキテクチャ）'),
+    area: z.enum(['practice', 'exam', 'standards', 'topics']).describe('記事を置く公開領域（04_情報アーキテクチャ）'),
     policy: z.string().startsWith('docs/').describe('判断の記録（置き場・根拠資料の扱い・着手の条件）'),
     gate: z.string().min(1).optional().describe('着手の条件（満たすまで新規記事を書かない）'),
     entry: z

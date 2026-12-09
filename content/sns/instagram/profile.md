@@ -2,7 +2,7 @@
 title: Instagram プロフィール文案
 purpose: Instagramプロフィールの設計理由・変更履歴。実際の表示名・bio・URLは `config/ig-account.json` がSSOT。
 characterLimit: 150
-lastUpdated: 2026-10-31
+lastUpdated: 2026-12-09
 appliesTo: Instagram のプロフィール欄（自己紹介）
 personaQualifications:
   - 1級土木施工管理技士
@@ -29,17 +29,17 @@ Instagram アカウント `@dobokunotecom` のプロフィール設計理由と�
 | 項目 | 上限 | 備考 |
 |---|---|---|
 | 表示名 (Name) | 30 字 | 検索インデックス対象（最重要） |
-| ユーザー名 | 30 字 | `@dobokunotecom`（X と統一済み・運用中） |
+| ユーザー名 | 30 字 | `@dobokunotecom`（X は別アカウント） |
 | 自己紹介 (Bio) | **150 字** | X (160) より 10 字きつい |
 | サイトへのリンク | 1 個 | UTM付きの `/links` を採用。実プロフィールには別にFacebookページのリンクもある。実値は `config/ig-account.json` |
 
-## チャネル役割（戦略 v6）
+## チャネル役割（2026-12-09承認）
 
-- IG = **SEO・カタログ動線**（→サイト→note）
-- ストック教材として「保存して試験前日に見返す」が独占ジョブ
-- bio は「保存」「見返す」のキーワードを優先（IG ユーザー動機との一致）
+2級から1級土木を考える人の「取る意味が仕事と結び付かない」「着手できない」を扱う。HARMはA（資格選択・成長）が主、待遇のMは従。表示名とbioで対象読者・判断できる内容・無料ガイドの入口を伝える。有料教材は学習開始後、体系的な答案例や練習材料が必要な人が選ぶ。
 
-詳細: `docs/marketing/01_SNS集客戦略.md` v6 §2
+需要・送客効果は未検証。型①・⑤を各3本、週1本×6週で保存・無料学習への移動・工数を確かめる。範囲と判断は [資格の入口戦略](../../../docs/marketing/12_Instagram戦略_資格の入口.md)、年間枠は `config/channel-annual-plan.json` を参照する。他枠・リールの保留は継続する。
+
+設定は承認済みの差し替え予定値であり、実アカウントへの反映・読み戻しは未実施。
 
 ---
 
@@ -48,10 +48,10 @@ Instagram アカウント `@dobokunotecom` のプロフィール設計理由と�
 ### 表示名（30 字以内）
 
 ```
-doboku-note｜技術士総監・1級土木 対策
+架｜2級から1級土木へ・資格の入口
 ```
 
-文字数: 21 字。検索で「技術士」「総監」「1級土木」が拾える。
+「2級から1級へ」という読者の段階と「資格の入口」という役割を示す。実値と文字数上限は設定を参照する。
 
 ### ユーザー名
 
@@ -74,17 +74,19 @@ https://doboku-note.com/links?utm_source=instagram&utm_medium=social&utm_campaig
 ## Bio 採用版
 
 ```
-技術士一次・コンクリート技士／主任技士を図解
+2級の次に、1級土木を考える方へ
+取る意味・選び方・始め方を図で整理
 元・自治体土木職｜技術士（建設・総監）
-過去問・記述・小論文を1テーマずつ
-無料解説と有料教材は下のリンクから↓
+無料ガイドは下のリンク→「1級土木」へ
 ```
 
 現在値は `config/ig-account.json` の `profile.bio` を参照する。
 
 ### 上部の固定投稿（計画）
 
-`config/ig-account.json` の `profile.pinnedPosts` が順番と状態の正本。2026-10-31 の実プロフィールでは固定投稿を確認できなかった。新規来訪者向けの3本（①資格別スタートガイド、②技術士一次、③コンクリート技士・主任技士）は `config/instagram-pinned.json` と `profile-pinned/` の各カルーセルで制作し、11月2日09:00／12:00／18:00 JSTのQA通過状態まで準備した。表紙はPOP、2枚目は簡潔な経路図。投稿・固定の実表示を読み戻した後にのみ `status` を更新する。
+`config/ig-account.json` の `profile.pinnedPosts` が順番と状態の正本。試行のW1・W3・W2を固定する計画で、未制作のため `planned`・URLなし。通常の6本に含め、固定専用素材を追加制作しない。素材フォルダ末尾は設定の `key` に合わせ、`civil-1/keyword-packs/` から年間枠へ個別登録する。予約以降は検査で公開台帳と照合し、実URLの読み戻し後に `published`、実機の固定表示確認後にだけ `pinned` にする。
+
+`config/instagram-pinned.json` は旧固定専用3件（資格別スタートガイド・技術士一次・コンクリート）の制作原稿として維持する。公開URL・状態は `content/registry/publications/instagram/` に保存済み。旧3件の素材・公開履歴を残し、固定解除と投稿削除を区別する。プロフィール検査も新計画と旧素材を別々に検査する。
 
 ### 旧採用版（案A・138 字・資格列挙型・〜2026-07-19）
 
@@ -98,7 +100,7 @@ https://doboku-note.com/links?utm_source=instagram&utm_medium=social&utm_campaig
 
 ---
 
-## 予備版
+## 旧予備版（履歴）
 
 ### 案B（note 誘導強化・140 字）
 
@@ -125,7 +127,11 @@ https://doboku-note.com/links?utm_source=instagram&utm_medium=social&utm_campaig
 
 ---
 
-## ストーリーズハイライト構成（推奨）
+## ストーリーズハイライト構成（2026-12-09承認）
+
+資格別の5分類を採用する。名称・順序は `config/ig-account.json` の `profile.highlights`、素材と実機での差し替えは [HOWTO](highlights/HOWTO.md) を参照する。用途別の「取る意味／最初の一週／無料ガイド」案は採用しない。無料学習ページと無料もくじを案内し、旧「無料教材」「答案・添削」は新しい入口の動作確認後に整理する。
+
+## 旧ハイライト構想・運用メモ（履歴、再実行しない）
 
 bio 直下に固定表示できる丸アイコン。プロフィール訪問者の目的別ナビとして機能。
 最大 5 個までフィード可視（それ以上は横スクロール）。1 ハイライトあたり最大 100 ストーリー収納可能。
@@ -218,7 +224,7 @@ node scripts/instagram/build-stories.mjs --pack r07-pack-01
 - 「合格者」と「合格済み」の表記方針はメモリ `project_operator_pe_comprehensive_pass.md` 準拠。年度はぼかす
 - IG bio リンクは 1 個のみ。複数 URL を貼りたい場合は `/links` のセクション構成を更新する（Linktree への切替は基本不要）
 - IG はハッシュタグを bio に入れず、投稿側で 20-25 個運用（戦略 v5 §IG セクション）
-- 採用版の文字数: 138 字（150 字制限内に 12 字の余裕。絵文字を 1-2 個追加する場合は別途文字数チェック必要）
+- 現行の文字数と導線は `npm run check-datasets`・`npm run check-instagram-profile-funnel` で確認する。
 
 ## 文字数チェックコマンド（参考）
 

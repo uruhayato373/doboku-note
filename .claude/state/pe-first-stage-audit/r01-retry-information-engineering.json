@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r01-retry-information-engineering",
+  "year": "R01-retry",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図（Ⅲ-13・15・17）に不一致がないことを確認した。Ⅲ-22を83（内部モジュール除外、104は21を加えた値、53は30を除いた値）と検算し、Ⅲ-2・3・22・25の解説の根拠の弱い理由づけを具体的な語・値に直した。"
+  }
+}

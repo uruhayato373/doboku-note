@@ -31,8 +31,14 @@ test('一次の過去問ページはすべて科目が読め、リンク先は /
   const dir = join(ROOT, 'content/site/pe-first-stage');
   const slugs = readdirSync(dir).filter((d) => /^(h|r)\d{2}-/.test(d) && existsSync(join(dir, d, 'article.mdx')));
   assert.ok(slugs.length >= 80, `検査対象 ${slugs.length} 件`);
+  // 二次の入口ページがサイトに無い部門（衛生工学・環境など）はカードを出さない。
+  const withSecondStage = /-(?:basic|aptitude|construction|water-supply|fisheries)$/;
   for (const d of slugs) {
     const card = resolveExamStepBridge('pe-first-stage', 'primary', `pe-first-stage-${d}`);
+    if (!withSecondStage.test(d)) {
+      assert.equal(card, null, `二次の入口が無い部門にカードが出る: ${d}`);
+      continue;
+    }
     assert.ok(card, `科目が読めない: ${d}`);
     for (const l of card.links) assert.ok(!l.href.startsWith('/docs/'), `${d}: ${l.href}`);
   }

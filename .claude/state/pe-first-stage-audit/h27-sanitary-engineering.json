@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h27-sanitary-engineering",
+  "year": "H27",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 14,
+    "issues": [
+      "Ⅲ-28: 4列の表→1肢1行の記述（値は原典と一致）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典14ページを1問ずつ照合し35問・175肢の問題文・選択肢・図（Ⅲ-14・17）に不一致なし。Ⅲ-18の印を規則に合わせ、Ⅲ-28の4列表を1肢1行に直し、Ⅲ-11の解説から確かめられないパン形・パンカルーバ形の説明を外した。Ⅲ-26（958 g・3.79億t）・Ⅲ-30（90.4%）・Ⅲ-27（法第6条第2項）は環境省・e-Govで確認。"
+  }
+}

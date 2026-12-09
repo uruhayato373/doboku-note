@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r05-environment",
+  "year": "R05",
+  "sub": "environment",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 21,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典21ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表（Ⅲ-8・Ⅲ-17の〇は原典どおり記号の〇）・図に不一致がないことを確認した。解説はⅢ-7（湖沼法第25条第1項）、Ⅲ-10（環境省の産廃集計の数値）、Ⅲ-11（ガイドラインの区分）、Ⅲ-16、Ⅲ-17（改正は令和3年4月1日施行）、Ⅲ-33（ICRIは1994年）などを一次情報で裏取りして直し、確かめられなかったⅢ-9・Ⅲ-18の理由づけは弱めた。"
+  }
+}

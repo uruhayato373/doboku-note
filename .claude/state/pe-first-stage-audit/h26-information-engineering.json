@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h26-information-engineering",
+  "year": "H26",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 22,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典22ページを1問ずつ照合し、35問・175肢と図8点に不一致がないことを確認した。Ⅲ-7の印を否定の問いの向きに直し、Ⅲ-8・11・16・24の理由づけを設問の条件と図の多重度から書き直した。Ⅲ-4・32の解説内の番号付き一覧は箇条書きにした。"
+  }
+}

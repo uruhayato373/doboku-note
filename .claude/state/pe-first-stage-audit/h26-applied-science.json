@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h26-applied-science",
+  "year": "H26",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 14,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典14ページを1問ずつ照合し、問題文・選択肢の数値・語句・記号に不一致はなかった(数式を含む行の読点は検査器の制約で「、」のまま)。計算問題(Ⅲ-6,13,14,15)は正答を検算し、Ⅲ-14は体心立方格子の原子2個で7.1、1個で3.6、4個で14.2となることを確認した。Ⅲ-20・25・26・32の解説は一次情報で確かめられた範囲(SEG Wikiの最大オフセットの目安、地震本部の活断層の活動度と活動間隔)に書き直した。"
+  }
+}

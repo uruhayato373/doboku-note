@@ -49,7 +49,7 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `notePriceBasis` / `notePriceExempt` | PDF 商品の価格ルール（note より安く売らない）の基準／対象外の理由（§2.6・§6 検査10） |
 | `title` | ココナラのサービスタイトル（**25字未満・末尾「ます」必須**＝ココナラ側バリデーション。出品自動化が使う） |
 
-現行サービス（価格・状態の実値は商品の正本 `config/products.json` が真実源。ここでは id と役割のみ。売り方は 2026-11-30 から「入口＝診断、継続＝月額の添削」の 2 段で、判断は docs/strategy/04_収益化戦略.md。下の表に残る休止中の行の価格は、休止した時点の記録）:
+現行サービス（価格・状態の実値は商品の正本 `config/products.json` が真実源。ここでは id と役割のみ。売り方は 2026-11-30 から「入口＝診断、継続＝月額の添削」の 2 段で、判断は docs/strategy/03_収益化戦略.md。下の表に残る休止中の行の価格は、休止した時点の記録）:
 
 > 2026-10-04: 1級の第二次検定（10/4）が終わったため、1級の S 系・PDF はすべて受付休止（`absence`・`resumeOn: 2027-07-01` は目安）。本文に 10/4 向けの期日が残るので、来季の文面へ直してから再開する（DN-0310）。経験記述ブログ 12 本の送客先は 2級の全3テーマ版へ替えた。
 
@@ -79,7 +79,7 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `coconala-civil-keiken-kit` | K1 制作物（DLキット）テスト出品。1級・2級 施工経験記述の**自作 AI 設計キット**（Claude Code＋Node.js 前提・provision_format=2）。`status:'draft'`。公開前ゲート=(1) 納品ZIPは外部URL(note/サイト)除去版へ差替（安全弁#2）、(2) `/coconala-publish --commit`。客層が限定される test 出品 |
 | `coconala-sokan-bunseki-pdf` | K2 単発PDF（テスト出品）。**総監** 記述式I-2 出題テーマ分析（provision_format=3・PDF は write_pdf 生成＝外部URL0件・`assets/pdf/coconala-sokan-bunseki.pdf`）。有料note施策バンク本文は非転載（分析/読み方に限定＝非カニバリ）。`status:'draft'`。総監はココナラ客層が薄い前提の test |
 | `coconala-rccm-mondai3-pdf` | R1 RCCM 問題III 模範論文 PDF（序章＋公開6テーマ＝7冊）。納品物は `build-coconala-content-pdf.mjs --product R1` で生成（2026-09-23 に初めて作成。それまで出品中なのに納品物が無かった） |
-| `coconala-rccm-takuitsu-pdf` | R2 RCCM 択一 PDF 2冊（予想50問＋一問一答159問・¥3,000）。`--product R2`。試験 CBT 期間（〜10/31）向けの季節商品。判断→[09 §D7](../../../docs/strategy/09_販売チャネル競合分析.md) |
+| `coconala-rccm-takuitsu-pdf` | R2 RCCM 択一 PDF 2冊（予想50問＋一問一答159問・¥3,000）。`--product R2`。試験 CBT 期間（〜10/31）向けの季節商品。判断→[06 §D7](../../../docs/strategy/06_販売チャネル競合分析.md) |
 | `coconala-rccm-mondai1-pdf` | R3 RCCM 問題I テンプレ＋受験部門の記入例2本（¥4,500）。`--product R3`（テンプレ1冊＋6部門）。購入時メッセージで部門を確認してから送る |
 | `coconala-cce-essay-pdf` / `coconala-cce-takuitsu-pdf` | K1 コンクリート主任技士 小論文 PDF5冊（¥3,000）／K2 択一直前パック PDF3冊（¥3,500）。`--product K1`/`K2`。需要未検証の試験出品（本試験 11/29 後に販売実績で継続判断＝backlog DN-0265）。**2026-09-30 に `status:'paused'`・`pauseReason:'retired'`**（販売0のまま、主任技士は「添削＋完全パック」の2件に絞った） |
 | `coconala-cce-full-pdf` | **retired（2026-10-05 ユーザー決定で主任技士の PDF から撤退・ライブの休止とアーカイブは DN-0540）**。K3 コンクリート主任技士 **完全パック** PDF9冊（令和形式の小論文6冊＝note の `00-出題傾向分析`＋テーマ別5冊〔1冊に8立場・原稿は `content/sources/cce-persona-essays/令和形式テーマ別-8立場/`〕、択一直前パック3冊・¥8,000）。¥8,000 は note 旧価格（reiwa ¥3,980＋直前 ¥2,980）の ×1.1 で決めた。2026-10-03 に note をテーマ別から 1立場1本の40本へ組み替え、同じ中身の note 商品が無くなったため価格ルールの対象外（`notePriceExempt`）。旧形式の小論文5冊は入れない。`--product K3`。2026-09-30 出品（services/4426935）。同日 K1/K2 を `coconala-pause` で受付休止済み。出題履歴の SSOT は `config/cce-essay-history.json`、運用は `/cce-essay-cycle` |
@@ -326,7 +326,7 @@ DM 一覧 = `/message?fromMyPage=true`、行 = `a.c-messageItemWrap[href="/mypag
   → 共通の誤りは匿名化して添削事例アーカイブへ
 ```
 
-出品の内容修正（`npm run coconala-edit -- --commit`）は、保存後に編集画面を開き直して、入れた文字の欄（題名・キャッチ・本文・購入時のお願い・FAQ）が正本どおりかを確かめる。送信が成功と出ても欄が古いままのことがある（2026-11-28 に FAQ だけ保存されなかった・DN-1315）。食い違いは exit 2 で欄の名前を出す。
+出品の内容修正（`npm run coconala-edit -- --commit`）は、保存後に編集画面を開き直して、入れた文字の欄（題名・キャッチ・本文・購入時のお願い・FAQ）が正本どおりかを確かめる。送信が成功と出ても欄が古いままのことがある（2026-11-28 に経験記述 合格診断の FAQ だけ保存されなかった。2026-12-08 の運営者判断で、その 1 文はそのまま残す）。食い違いは exit 2 で欄の名前を出す。
 
 納品の実務メモ: 複数冊を **ZIP でまとめて送るときは解凍手順を一文添える**（2026-08-07 に購入者が実際につまずいた）。
 購入時メッセージには**納品形態（PDF か・何冊か）を明記**する——初回の質問はここに集中した。
@@ -758,5 +758,5 @@ note-publish 流儀の決定的 Playwright。ログイン済みプロファイ�
 - 出品文面の**構成の型**: [STRUCTURE.md](../../shared-policy/STRUCTURE.md)「強化コンポーネント」（C系PDF=直適用／S系人力=翻案・詳細は展開キット §3）
 - 添削パイプライン: `/keiken-tensaku`（`civil-keiken-tensaku-drafter`）／添削テンプレ: [2級経験記述-添削テンプレ.md](../../../content/note/1級・2級土木/2級土木/2級経験記述-添削テンプレ.md)
 - 売上: [sales-tracking.md](sales-tracking.md)（`coconala:<serviceId>` 命名）
-- チャネルの位置づけ: note は買い切りの本店、ココナラは人が手を入れる商品（診断・添削・指導）の売り場。売り方の判断は [04_収益化戦略.md](../../../docs/strategy/04_収益化戦略.md)「ココナラ: 入口と月額の 2 段」
+- チャネルの位置づけ: note は買い切りの本店、ココナラは人が手を入れる商品（診断・添削・指導）の売り場。売り方の判断は [03_収益化戦略.md](../../../docs/strategy/03_収益化戦略.md)「ココナラ: 入口と月額の 2 段」
 - エージェント: `.claude/agents/coconala-listing-operator.md`（出品）・`coconala-order-drafter.md`（受注の下書き）・`coconala-traffic-analyst.md`（閾値越えの解釈） ／ スキル: `/coconala-publish`（出品・修正）・`/coconala-order`（受注）・`/coconala-status`（KPI）

@@ -1,6 +1,6 @@
 {
   "$schema": "https://doboku-note.com/schema/video-content.json",
-  "description": "動画パック（DN-0110）の機械可読契約。人間向け真実源は .claude/knowledge/reference/video-content-policy.md、戦略は docs/marketing/06_動画コンテンツ運用設計.md。checker(check-video-content)・fixture(tests/fixtures/video-content)・将来の admin parser が参照する。",
+  "description": "動画パック（DN-0110）の機械可読契約。人間向け真実源は .claude/knowledge/reference/video-content-policy.md、戦略は docs/marketing/05_動画コンテンツ運用設計.md。checker(check-video-content)・fixture(tests/fixtures/video-content)・将来の admin parser が参照する。",
   "schemaVersion": 1,
   "updated": "2026-10-08",
   "paths": {
@@ -77,7 +77,7 @@
   },
   "verbatim": {
     "windowChars": 80,
-    "note_": "正規化（空白除去）した script 本文が sourceRef 本文と windowChars 連続一致したら逐語転用として FAIL（docs/marketing/06 §10「サイトや有料 note 本文の逐語転用」禁止の機械化）。"
+    "note_": "正規化（空白除去）した script 本文が sourceRef 本文と windowChars 連続一致したら逐語転用として FAIL（docs/marketing/05 §10「サイトや有料 note 本文の逐語転用」禁止の機械化）。"
   },
   "visualCheck": {
     "contactSheetEverySec": 10,

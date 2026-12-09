@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic';
  * /ops/mac — Mac の自動実行（read-only・DN-0851）。人が見る画面なので、土曜の流れ（収集の前 → GSC の記録 → 週次レビュー →
  * 収集の後）の段ごとの結果と、収集の段のうち落ちたものの理由だけを出す。判定は既存の部品のまま
  * （収集＝weekly-collect-plan の judgeRuns、GSC の記録＝check-gsc-auto-review --json の gates、レビュー＝review-automation の weeklyLaunchd）。
- * ログの置き場・取り直しのコマンドは scripts/scheduled/weekly-review.sh と docs/operations/04_自動化マップ.md にある。
+ * ログの置き場・取り直しのコマンドは scripts/scheduled/weekly-review.sh と docs/operations/02_自動化マップ.md にある。
  */
 export default async function MacAutomationsPage() {
   const v = loadAutomations();

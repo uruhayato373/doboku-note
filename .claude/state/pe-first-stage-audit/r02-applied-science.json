@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r02-applied-science",
+  "year": "R02",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 12,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典12ページを1問ずつ照合し、35問・175肢の問題文と選択肢に不一致がないことを確認した。計算問題（Ⅲ-1・4・5・6）は正誤の肢とも検算した。Ⅲ-10は技術士会の正答表の注記（不適切とする正答が二つあり全員に得点）で確認し、Ⅲ-13肢3の文言の向きの読み替え、Ⅲ-31・32の肢を一次情報の範囲で具体化した。"
+  }
+}

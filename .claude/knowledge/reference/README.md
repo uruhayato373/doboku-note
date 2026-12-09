@@ -65,6 +65,7 @@ title: .claude/knowledge/reference/ 索引
 | [.claude/knowledge/reference/sales-tracking.md](./sales-tracking.md) | note 売上管理 SSOT（販売履歴・productId 命名規則・月次集計・運用フロー）。手動転記→`/record-sales`→親が正規化→`data/note/sales.json` | 販売履歴を記録・集計するとき、新商品の productId を追加するとき |
 | [.claude/knowledge/reference/notebooklm-cli-gotchas.md](./notebooklm-cli-gotchas.md) | notebooklm CLI（Python v0.3.4）の挙動クセ集（venv exe で proxy 通らず 503・list で exit 1 false-positive・全角括弧の cmd.exe 解析破綻・source add --title 無効化 等） | notebooklm を呼ぶ新規スクリプト・skill 設計時／既存 wrapper の挙動確認時 |
 | [.claude/knowledge/reference/content-principles.md](./content-principles.md) | コンテンツ品質ルールの真実源（ExamPoint 個数・参考資料構成・Callout 12 種使い分け等） | キーワードページ執筆・評価時 |
+| [.claude/knowledge/reference/keyword-qa-rubric.md](./keyword-qa-rubric.md) | キーワードページ採点ルーブリックの真実源（keyword-qa 5 軸・重み・合格ライン・採点フロー・同期更新リスト） | keyword-qa / quality-cycle（cem）で採点するとき・軸を変えるとき |
 | [.claude/knowledge/design-system/design-system.md](../design-system/design-system.md) | サイト UI・記事タイポグラフィのデザイン**単一 SSOT**（トークン体系・レイアウト体系 PageShell/PageHeader/MetaCard・記事 prose・5 原則・禁止パターン・更新手順）。トークン値の真実源は `src/styles/globals.css`（editorial `--accent/--paper/--ink/--rule`＝ページ/prose、`--color-*`＝SVG 図版＋Tailwind semantic の二系統） | コンポーネント作成・ページ改修・SVG 図版作成・色選定時 |
 | [video-content-policy.md](./video-content-policy.md) | 動画パックのSSOT境界・schema・状態・Generator/Evaluator責務・機械ゲート・公開契約 | YouTube通常動画を核にShorts/IG/Xへ派生するとき、動画管理画面・スキル・エージェントを実装するとき |
 | [video-factory.md](./video-factory.md) | 通常動画の量産工程（画像の生成・独立監査・採用・描画・確認）を回すとき |
@@ -107,7 +108,7 @@ title: .claude/knowledge/reference/ 索引
 | [docs/strategy/README.md](../../../docs/strategy/README.md) | 戦略の入口・索引（トピック軸＝何の戦略か × 資格軸＝どの資格か の2軸ナビ、横断戦略 ↔ 各 noteコンテンツ計画.md の相互リンク） | 「この戦略はどこ？」と迷ったとき・各資格の戦略入口を辿るとき |
 | `docs/strategy/01_プロダクト戦略.md` | 学習価値・重点資格・KPI解釈・継続改善の判断理由の正典 | 戦略の全体像を把握したいとき・意思決定の根拠を確認するとき |
 | `docs/strategy/01_プロダクト戦略.md` | v3 事業戦略 | 収益化・差別化戦略の確認時 |
-| `docs/strategy/04_収益化戦略.md` | 収益化戦略（v3＋v8 注記）。note 個別価格・リリース計画の真実源は各試験の noteコンテンツ計画.md へ移譲済み | note・YouTube・PWA/iOS アプリ戦略検討時 |
+| `docs/strategy/03_収益化戦略.md` | 収益化戦略（v3＋v8 注記）。note 個別価格・リリース計画の真実源は各試験の noteコンテンツ計画.md へ移譲済み | note・YouTube・PWA/iOS アプリ戦略検討時 |
 | `docs/marketing/01_SNS集客戦略.md` | SNS 集客戦略 v7（Instagram を一次制作チャネルに格上げ・YouTube Shorts は IG Reels mp4 の二次展開に再定義、X＝合格者発信の信頼／note 誘導動線。X 凍結対応は x-post-policy §11、総監 YT は 05 が独立 SSOT。全体像は本書と 02_チャネル動線設計.md） | SNS 投稿設計・YouTube/Instagram 自動化検討時 |
 | `content/note/README.md` | note 記事 SSOT 索引（試験別構造・戦略 SSOT 体系）。戦略・Red Line・価格企画の真実源は各試験の noteコンテンツ計画.md（`技術士総監/`・`技術士建設部門/`・`1級・2級土木/`）、実価格・noteUrl は `src/lib/note-magazines.ts` | note コンテンツ発売・受験期コンテンツ設計時 |
 | `docs/marketing/02_チャネル動線設計.md` | 5 チャネル動線設計 v2（X / YouTube / Instagram / note / サイトの統合ファネル設計、UTM 統一フォーマット、季節 × チャネルマトリクス、4 Phase 実装ロードマップ） | チャネル間動線・UTM 設計・季節調整検討時、note ↔ サイト境界ルール確認時 |

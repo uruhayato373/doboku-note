@@ -8,7 +8,7 @@
  * 完成 mp4/wav は Google Drive vault へ、状態はコンテンツ台帳（content/registry）へ）。
  *
  * 会社PC（VOICEVOX/ffmpeg なし）では --skip-tts で PNG + ASS + render-manifest.json まで生成し、
- * mp4 合成は Mac または GitHub Actions で同コマンドを完走させる（戦略 06 §5.3）。
+ * mp4 合成は Mac または GitHub Actions で同コマンドを完走させる（戦略 05 §5.3）。
  *
  * Usage:
  *   node scripts/build/render-longform.mjs --pack-dir content/sns/video-packs/{exam}/{slug} [--skip-tts] [--speaker <VOICEVOX ID>] [--loudnorm]

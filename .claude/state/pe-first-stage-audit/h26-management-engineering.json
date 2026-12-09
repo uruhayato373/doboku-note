@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h26-management-engineering",
+  "year": "H26",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、問題文・選択肢・表・図（q7・9・17・18・21・24・32）に食い違いがないこと、Ⅲ-19肢1の記号が傍線なしのXであることを確かめた。JIS Z 8141（準備段取作業・余裕・作業管理・余力管理・POP・改良保全・予知保全）とJIS Z 0111を一次資料で照合し、Ⅲ-3・4・5・12・28・29・31・32の解説を具体化した。Ⅲ-28は平衡状態の前提を、Ⅲ-29は各肢の限界利益を明記した。"
+  }
+}

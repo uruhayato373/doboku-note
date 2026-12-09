@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-h23-management-engineering",
+  "year": "H23",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": [
+      "Ⅳ-16: ③の「で、判定は」→原典どおり「で，判定は」（数式範囲外の読点）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、問題文・選択肢・表・図（Ⅳ-14・22）は原典と一致した（読点1か所のみ修正）。計算問題Ⅳ-2・10・20・22・27・28・29は正答と誤答の肢の値まで検算した。Ⅳ-21はJIS Z 8115、Ⅳ-34はJIS Z 0108の定義で解説を直し、確かめられなかったⅣ-15・17・35の理由づけは設問の語だけに弱めた。"
+  }
+}

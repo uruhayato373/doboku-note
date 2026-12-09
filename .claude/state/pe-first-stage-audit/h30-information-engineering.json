@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h30-information-engineering",
+  "year": "H30",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、35問の問題文・選択肢・Ⅲ-6の表・Ⅲ-24の表は原典と一致した。Ⅲ-9は選択肢が波形図のみで、図に5つの波形が揃っていることを確認した。Ⅲ-4・Ⅲ-5・Ⅲ-20・Ⅲ-26の解説を具体化した。"
+  }
+}

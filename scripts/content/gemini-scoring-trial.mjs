@@ -55,7 +55,7 @@ const FAMILIES = {
   'cem-qa': {
     axes: { structure: '構造', mobile: 'モバイル視認性', principle: 'コンテンツ原則', reference: '参考資料', linking: '関連付け' },
     weights: { structure: 0.3, mobile: 0.25, principle: 0.2, reference: 0.15, linking: 0.1 },
-    rubric: { file: join(DOCS_ROOT, 'editorial', '02_採点ルーブリック方針.md'), from: '## 5 軸ルーブリック', to: '## 採点フロー' },
+    rubric: { file: join(CLAUDE_ROOT, 'knowledge', 'reference', 'keyword-qa-rubric.md'), from: '## 5 軸ルーブリック', to: '## 採点フロー' },
   },
   'civil-construction-qa': {
     axes: { structure: '構造', principle: 'テキスト原則', mobile: 'モバイル視認性', figures: '図表の適切性', reference: '参考資料・関連付け' },

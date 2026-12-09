@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r05-applied-science",
+  "year": "R05",
+  "sub": "applied-science",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 13,
+    "issues": [
+      "Ⅲ-1〜35 全問: 問題文・選択肢の読点「、」→原典の「，」（256箇所。数式どうしの間の17箇所のみ公開前検査の都合で「、」のまま）"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典13ページを1問ずつ照合し、35問・175肢の数値・単位・式・否定語に食い違いがないこと（Ⅲ-8 肢4の10の2乗を拡大して確認）と、計算問題Ⅲ-1・2・3・5・11・13の解説の計算を検算した。問題文・選択肢の句読点を原典どおりに戻し、Ⅲ-16 肢1（水の臨界点と臨界密度）・Ⅲ-32 肢1（速度が連続的に増える構造で波線が弧を描いて地表へ戻る）・Ⅲ-18 肢5（北半球の季節変動）の解説を具体化した。図は原典になく追加なし。"
+  }
+}

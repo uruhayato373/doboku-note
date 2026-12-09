@@ -1,0 +1,45 @@
+{
+  "source": "../slides.json",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "audio": "none",
+  "durationSeconds": 28,
+  "animation": {
+    "type": "slide-in",
+    "seconds": 0.4,
+    "fromX": 36,
+    "toX": 0,
+    "easing": "cubic-out",
+    "hookVisibleAtSeconds": 0
+  },
+  "scenes": [
+    {
+      "slide": 0,
+      "seconds": 3,
+      "purpose": "冒頭の問い"
+    },
+    {
+      "slide": 2,
+      "seconds": 7,
+      "purpose": "要点1：受ける年度の公式案内を開く"
+    },
+    {
+      "slide": 3,
+      "seconds": 8,
+      "purpose": "要点2：今週の予定に学習の枠は？"
+    },
+    {
+      "slide": 4,
+      "seconds": 4,
+      "purpose": "要点3：今週は確認メモ1枚"
+    },
+    {
+      "slide": 5,
+      "seconds": 6,
+      "purpose": "保存と無料ガイドの案内"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ import { findRepoRoot, repoPath } from './repo-root';
 /**
  * video-outcomes.ts — 動画パックの「公開状態 × 送客成果」を join する（read-only）。
  *
- * 設計（docs/marketing/06_動画コンテンツ運用設計.md §6・§9）:
+ * 設計（docs/marketing/05_動画コンテンツ運用設計.md §6・§9）:
  *   - 計測は **CI 供給が正**。ここでは GA4 の campaign（`data/ga4/reports/<日付>.json`）
  *     （fetch-metrics.yml が週次で取得）を読むだけで、ライブ API を叩かない
  *     （会社 PC はプロキシで外部 API を遮断・measurement-incidents.md）。

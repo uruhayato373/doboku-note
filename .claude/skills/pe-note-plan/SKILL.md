@@ -32,7 +32,7 @@ note の段階投下は `content/note/技術士総監/noteコンテンツ計画.
 ### Step 1: 入力資料を読む（read のみ・改変しない）
 
 1. **段階投下方針**: `content/note/技術士総監/noteコンテンツ計画.md` — Phase 区分・Red Line・無料/有料の線引き
-2. **収益化親戦略**: `docs/strategy/04_収益化戦略.md`・`content/note/技術士総監/noteコンテンツ計画.md` の参照先
+2. **収益化親戦略**: `docs/strategy/03_収益化戦略.md`・`content/note/技術士総監/noteコンテンツ計画.md` の参照先
 3. **magazine 在庫**: `content/note/magazines/総監模範論文-{属性}/R0X/` と `content/note/magazines/総監テキスト精読ガイド/5管理-*/` の存在状況（どの属性 × 年度・どの管理が公開済み/未着手か）
 4. **単体 note 記事**: `content/note/*/article.md` の `notePricing` / `notePublishedAt` / `noteUrl`（公開済みか・無料か有料か）
 5. **価格**: 正本は `config/products.json`（マガジン/セット価格は `catalog.price`・単品は `articlePrices`。`note-magazines.ts` と記事の frontmatter `price:` はその写し）。**模範論文ペルソナ別マガジンに `_meta.yaml` は無い**（2026-06-09 廃止）。精読ガイド等で価格 yaml を持つ商品は `project_paid_note_pricing` メモ参照
@@ -86,7 +86,7 @@ note の段階投下は `content/note/技術士総監/noteコンテンツ計画.
 ## 参照
 
 - `content/note/技術士総監/noteコンテンツ計画.md` — 段階投下方針・Red Line（最重要入力）
-- `docs/strategy/04_収益化戦略.md` — 親戦略
+- `docs/strategy/03_収益化戦略.md` — 親戦略
 - `.claude/skills/pe-essay-cycle/SKILL.md` — 統括オーケストレーター（`--mode plan` から本スキルを呼ぶ）
 - `.claude/skills/pe-essay-draft/SKILL.md` — 提案後に実際の記事を作る Generator
 - `.claude/skills/note-prepublish-review/SKILL.md` — 公開前ゲート

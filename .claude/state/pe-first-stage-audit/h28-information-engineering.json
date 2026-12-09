@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h28-information-engineering",
+  "year": "H28",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 18,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典18ページを1問ずつ照合し、問題文・選択肢・コード・表・図3点に不一致がないこと、Ⅲ-1・9・11・12・13・20・32・33の正誤の肢まで検算して一致することを確認した。Ⅲ-26の解説を図③④の曲線の形に合わせて書き直し、Ⅲ-4・5・8・9・13・24・27・28の肢の解説を具体化または弱めた。Ⅲ-29はRFC 6335で区分を確認した。"
+  }
+}

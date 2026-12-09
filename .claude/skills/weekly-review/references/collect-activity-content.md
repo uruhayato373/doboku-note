@@ -45,7 +45,7 @@
   「問題が無い」ではなく「見ていない」）。
 - **ココナラの閲覧・お気に入り・撤退ラインの解釈**: 毎週は起動しない。**閾値越え（`/coconala-status` の手順4が出す撤退ライン該当・工数警告・満枠、または `check-coconala-analytics` が出す KPI の急変・鮮度 FAIL 以外の異常）が出た週だけ** `coconala-traffic-analyst`（sonnet・分析役）を 1 回起動し、入力は `kpi.json`・`analytics.json`・`orders.json` と上の `check-*` の出力だけにして、返り値（変化・考えられる理由・次の手）を「## コンテンツ実績」のココナラの小節に入れる。異常のない週は `check-coconala-orders` の `actions[]` の列挙で済ませる。KPI の記録は土曜の収集の coconala 段が行い、解釈役は書かない。
 - **教材からの展開**: `npm run check-content-expansion -- --json` で全教材の未確認・必要制作・原典待ち・確認後の変更を確認する。判定手順は `.claude/knowledge/reference/content-expansion.md`、対応表は管理画面 `/materials`（教材ページの「要確認のみ」）。対象0件や概念名の対応だけを完了にしない。残務は既存backlog IDへ接続し、公開・予約・効果は各チャネルと事業レビューのSSOTで別に確認する。
-- **検索キーワード戦略（直す・記録・本番反映・判定・処置。その週のうちに回し、カードに積まない）**: 実験台帳（`experiments.json` の kind `search-strategy`）で回す（`docs/strategy/16_検索キーワード戦略.md`「改善サイクル」）。
+- **検索キーワード戦略（直す・記録・本番反映・判定・処置。その週のうちに回し、カードに積まない）**: 実験台帳（`experiments.json` の kind `search-strategy`）で回す（`docs/strategy/11_検索キーワード戦略.md`「改善サイクル」）。
   1. `npm run search-improvement -- sync --commit`（記録した commit を含む本番デプロイの日から計測を始める。CI も毎週回すので差分が無ければ何もしない）
   2. **直す**: `npm run report-search-opportunities -- --json` の `fileable[]`（直してよい候補。`lastResult` は前回の判定）を表示の多い順に `config.cycle.improvePerWeek` 件、develop で直して commit・push する（title・seoTitle・description・冒頭の答え・見出し・内部リンク。MDX の規約と refresh-indexes に従う。前回が効果なしのページは同じ直し方を繰り返さない。新規ページは作らない。冒頭に答えの段落を足すと「〜ます。」の 3 文連続〔content-quality 15-1〕に掛かりやすいので、常体へ逃げず、です・ます の中で文末を変える。サブエージェントに任せるときもこれを指示に入れる）。
   3. **記録する**: 直したページごとに `npm run search-improvement -- record --page <path> --change "何を直したか" --commit`（commit は develop に入ったもの。`--commit` の後は `git pull --ff-only` で取り込む）

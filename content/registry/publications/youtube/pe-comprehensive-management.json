@@ -393,7 +393,7 @@
         "contact-sheet": "pe-comprehensive-management/cm-fugokaku-tenken/youtube.short.point-tenken-2/contact-sheet",
         "subtitles": "pe-comprehensive-management/cm-fugokaku-tenken/youtube.short.point-tenken-2/subtitles"
       },
-      "publishAt": "2026-11-22T22:30:00Z",
+      "publishAt": "2026-12-09T22:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -404,8 +404,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-21T13:00:31.639Z",
-        "contentSha256": "d6d633bbc78f3b70a415fc25fe53af0ea601406bc7b166a3c36c210fffe1a287"
+        "at": "2026-12-08T21:53:10.369Z",
+        "contentSha256": "ef86e77d64a84a9050190980c0c8eef4d983fb5699bc30e3473ea342a09885b7"
       },
       "times": {
         "rendered": "2026-11-21T13:00:31.827Z",
@@ -442,7 +442,8 @@
       "thumbnail": {
         "status": "set",
         "setAt": "2026-11-22T12:59:57.380Z"
-      }
+      },
+      "reason": "公開日時を付け直した（元 2026-11-22T22:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "pe-comprehensive-management/cm-mondaibun-yomikata/youtube.longform",

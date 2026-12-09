@@ -102,9 +102,16 @@ function latexOutsideMath(line) {
 
 // 専門科目（上下水道部門）は平成23〜令和8年度と令和元年度再試験の全回（各35問）。
 const WATER_YEARS = ['h23', 'h24', 'h25', 'h26', 'h27', 'h28', 'h29', 'h30', 'r01', 'r01-retry', 'r02', 'r03', 'r04', 'r05', 'r06', 'r07', 'r08'];
+// 2026-12-08 に足すと決めた部門（衛生工学・経営工学・情報工学・応用理学・環境。全回・各35問・解説つき）。
+// 部門ごとに別の PR で入るので、1 ページも無い部門は「未着手」と出して数えない。1 ページでもあれば全回をそろえて検査する。
+const MORE_DEPTS = ['sanitary-engineering', 'management-engineering', 'information-engineering', 'applied-science', 'environment'];
+const pageExists = (id) => existsSync(resolve(ROOT, 'content/site/pe-first-stage', id, 'article.mdx'));
+const startedDepts = MORE_DEPTS.filter((subject) => WATER_YEARS.some((year) => pageExists(`${year}-${subject}`)));
+const notStartedDepts = MORE_DEPTS.filter((subject) => !startedDepts.includes(subject));
 const PAGES = [
   ...YEARS.flatMap((year) => Object.keys(SUBJECTS).map((subject) => ({ year, subject, expected: expectedCount(year, subject) }))),
   ...WATER_YEARS.map((year) => ({ year, subject: 'water-supply', expected: 35 })),
+  ...startedDepts.flatMap((subject) => WATER_YEARS.map((year) => ({ year, subject, expected: 35 }))),
 ];
 
 for (const { year, subject, expected } of PAGES) {
@@ -127,8 +134,10 @@ for (const { year, subject, expected } of PAGES) {
     for (const [label, actual] of Object.entries({ questions, answers, details, points })) {
       if (actual !== expected) errors.push(`${id}: ${label}=${actual}（期待${expected}）`);
     }
+    // 汎用解説の検査は解説（<details> の中）だけに当てる。原典の問題文の語句（例「説明として適切なもの」）は対象外
+    const explanations = [...text.matchAll(/^<details>$([\s\S]*?)^<\/details>$/gm)].map((m) => m[1]).join('\n');
     for (const pattern of FORBIDDEN) {
-      if (pattern.test(text)) errors.push(`${id}: 循環・汎用解説が残存 ${pattern}`);
+      if (pattern.test(explanations)) errors.push(`${id}: 循環・汎用解説が残存 ${pattern}`);
     }
     const repeatedOptions = text.split(/^##\s+/m).slice(1).flatMap((block) => {
       const question = block.split('\n')[0];
@@ -257,3 +266,4 @@ if (errors.length) {
 }
 
 console.log(`[check-pe-first-stage-historical] PASS ${checkedPages}ページ / ${checkedQuestions}問（原典監査・構造・汎用解説ラチェット${skipAudit ? '・監査記録は未検査' : ''}）`);
+if (notStartedDepts.length) console.log(`[check-pe-first-stage-historical] 未着手の部門 ${notStartedDepts.length} 件（ページが無いので検査していない）: ${notStartedDepts.join('・')}`);

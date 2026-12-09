@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-h24-sanitary-engineering",
+  "year": "H24",
+  "sub": "sanitary-engineering",
+  "audited_at": "2026-12-08T17:30:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図に不一致がないこと、Ⅳ-9の画像（図と2表）に答えの写り込みがなく表の値が原典どおりであること、Ⅳ-6の記号（α₀・αᵢ・λ₁・λ₂）が原典と一致することを確認した。Ⅳ-29は施行規則第4条第1項第7号（余熱利用は要件外）、Ⅳ-35は環境省マスタープラン本文（復興資材はコンクリートくず・木くずは木質ボード等）、Ⅳ-26は性能指針5％・7％と規則10％を一次情報で確認し、Ⅳ-28は環境省「日本の廃棄物処理」の設置場所別の順で書き直した。Ⅳ-6・9・18・21の誤選択肢の理由づけ（実際の値と合わない根拠）と、確かめられなかったⅣ-24・31の理由づけを設問の条件に即した記述へ直した。"
+  }
+}

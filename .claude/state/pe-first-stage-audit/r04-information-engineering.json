@@ -1,0 +1,29 @@
+{
+  "slug": "pe-first-stage-r04-information-engineering",
+  "year": "R04",
+  "sub": "information-engineering",
+  "audited_at": "2026-12-08T21:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 23,
+    "issues": [
+      "Ⅲ-12: 問題文「オブジェクトプログラムとし，そのプロセス」→原典「とし、そのプロセス」"
+    ]
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典23ページを1問ずつ照合し、35問・175肢の問題文と選択肢が一致すること（Ⅲ-12の読点のみ修正）、図6点に答えの写り込みがないことを確認した。Ⅲ-3肢3・Ⅲ-17・Ⅲ-21肢2・Ⅲ-23の解説は一次情報で確かめられない理由づけを外して設問の語に沿う形にし、Ⅲ-24は著作権法第10条第3項・第15条第2項をe-Govで、Ⅲ-22のITS開発分野9つを公開資料で確認した。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "pe-first-stage-r08-management-engineering",
+  "year": "R08",
+  "sub": "management-engineering",
+  "audited_at": "2026-12-08T12:00:00+09:00",
+  "answer_check": {
+    "status": "pass",
+    "verified_count": 35,
+    "mismatches": []
+  },
+  "visual_check": {
+    "status": "pass",
+    "checked_count": 35,
+    "option_checked_count": 175,
+    "source_pages_checked": 17,
+    "issues": []
+  },
+  "structure_check": {
+    "status": "pass",
+    "exam_point_count": 35,
+    "expected_count": 35,
+    "details_count": 35,
+    "frontmatter_ok": true,
+    "missing_questions": [],
+    "notes": "原典17ページを1問ずつ照合し、35問・175肢の問題文・選択肢・表・図5点（q6・13・17・19・21）に食い違いがないこと、Ⅲ-6・13・19・24・27・30の誤答の肢の値も検算して合うことを確認した。Ⅲ-2はJIS Z 8002、Ⅲ-4・9はJIS Z 8141、Ⅲ-32はJIS Z 8115の定義に合わせて肢の根拠を具体化し、Ⅲ-21の肢5は図の四分位の幅に沿って書き直し、Ⅲ-24・27の根拠のない文を直した。"
+  }
+}
