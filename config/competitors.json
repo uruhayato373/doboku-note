@@ -585,6 +585,18 @@
     "_note": "Instagram 競合アカウント一覧。scripts/instagram/scout-ig-competitors.mjs が読む。handle = instagram.com/{handle} の {handle}。exams は qualification-registry.json の資格 id（npm run check-qualification-market が検査）。IG は受験対策特化が手薄（07 の所見＝先行者優位・ただし認証壁ゆえ『競合不在』は断定不可・要定点観測）。シードは 07 の SNS競合節由来。取得は自セッション Playwright 閲覧・read-only・四半期（IG セッションは投稿運用 publish-ig-bs と共有リソース＝セッション切れ時は best-effort 格下げ）。分析真実源は 06_販売チャネル競合分析.md、コンテンツ型軸は 07。",
     "competitors": [
       {
+        "handle": "303geos",
+        "label": "303geos",
+        "exams": [
+          "civil-construction-2",
+          "pavement-1",
+          "pavement-2",
+          "rccm"
+        ],
+        "note": "note の 303geos のプロフィールからリンクしている Instagram（同一主体）",
+        "entity": "303geos"
+      },
+      {
         "handle": "civil10engineer",
         "label": "技術士パパ",
         "exams": [
@@ -640,6 +652,18 @@
   "x": {
     "_note": "X(旧Twitter) 競合アカウント一覧。scripts/x/scout-x-competitors.mjs が読む。handle = x.com/{handle} の {handle}（@なし）。exams は qualification-registry.json の資格 id（npm run check-qualification-market が検査）。シードは docs/reviews/competitors/README.md の「SNS競合」節（2026-07-04・多くは要確認）由来＝scout 実行時にライブ検証する。取得は read-only・四半期・安全弁必須（x-post-policy.md §11）。分析真実源は 06_販売チャネル競合分析.md（価格/品揃え軸）、コンテンツ型/エンゲージ軸は 07 の SNS競合節。",
     "competitors": [
+      {
+        "handle": "303geos",
+        "label": "303geos",
+        "exams": [
+          "civil-construction-2",
+          "pavement-1",
+          "pavement-2",
+          "rccm"
+        ],
+        "note": "note の 303geos のプロフィールからリンクしている X（同一主体）。建設ソフトと資格の合格法を投稿",
+        "entity": "303geos"
+      },
       {
         "handle": "sosou_nino",
         "label": "小泉士郎",
