@@ -582,6 +582,16 @@
     "_note": "Instagram 競合アカウント一覧。scripts/instagram/scout-ig-competitors.mjs が読む。handle = instagram.com/{handle} の {handle}。exams は qualification-registry.json の資格 id（npm run check-qualification-market が検査）。IG は受験対策特化が手薄（07 の所見＝先行者優位・ただし認証壁ゆえ『競合不在』は断定不可・要定点観測）。シードは 07 の SNS競合節由来。取得は自セッション Playwright 閲覧・read-only・四半期（IG セッションは投稿運用 publish-ig-bs と共有リソース＝セッション切れ時は best-effort 格下げ）。分析真実源は 06_販売チャネル競合分析.md、コンテンツ型軸は 07。",
     "competitors": [
       {
+        "handle": "civil10engineer",
+        "label": "技術士パパ",
+        "exams": [
+          "pe-construction",
+          "pe-comprehensive-management"
+        ],
+        "note": "YouTube 技術士パパ のチャンネルの公式リンクにある Instagram（同一主体）",
+        "entity": "gijutsushi-papa"
+      },
+      {
         "handle": "chiiki.sekokan",
         "label": "地域開発研究所(公式)",
         "exams": [
