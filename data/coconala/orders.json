@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-09-26T22:45+09:00",
+  "updatedAt": "2026-12-09T09:40+09:00",
   "currency": "JPY",
   "source": "ココナラの受注を /coconala-order（coconala-operator）で1件ずつ追記する。実体は `npm run coconala-orders` が採る orders-snapshot.json（read-only Playwright）で、`npm run check-coconala-orders` が talkroomId で突合する。",
   "privacyNote": "購入者名・購入者ID・提出原稿・トークルーム本文は記録しない（個人情報をリポジトリに残さない）。記録するのは日付・serviceId・金額・級・進捗・所要時間・talkroomId・納品成果物のみ。事例化する場合は匿名化して content/note/1級・2級土木/メンバーシップ/添削事例アーカイブ/ へ。",
@@ -399,6 +399,19 @@
         "dueAt": "2026-12-18",
         "verified": "運営者の「送って」で内部ブラウザから送信。確認画面で星4項目が5とコメントを確かめ、送信後に「評価を受け付けました」が出て、トークルームの状態が「評価未入力」から「クローズ待ち」に変わり「評価を入力する」が消えたことを確認"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "serviceId": "coconala-pe-construction-monthly",
+      "talkroomId": "18714610",
+      "priceYen": 4000,
+      "grade": null,
+      "status": "received",
+      "replyDueAt": "2026-12-10T01:00+09:00",
+      "deliveredAt": null,
+      "artifacts": [],
+      "tensakuMinutes": null,
+      "memo": "2026-12-08 00:37 定期購入の1回目が開始（monaka_y68・リピーター・3件目。11/29 の添削のあと月額を希望していた）。トークルームのクローズは 2027-01-07。12/8 00:40 に前のトークルーム（18674072）で申し込み完了の連絡。12/9 08:42 購入者から「自動キャンセルの通知が来たのでひとまず送る・添削内容は後で相談」。2026-12-09 に受付の返信を送付（運営者の「送って」・coconala-send で送信後に本文 1 件を確認・状態が要連絡→取引中に変わり期限の表示が消えたことを確認）。返信: 今月分（1/7 まで）は添削 2 本まで・1 本ごとに書き直しの確認まで／論文と問題文がそろったら送ってもらう・受け取り後にお返しの目安を伝える／答案を送る前の相談も受ける。答案はまだ受け取っていない。"
     }
   ]
 }
