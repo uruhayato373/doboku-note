@@ -13,7 +13,7 @@ import sharp from 'sharp';
 import { basename, dirname, join, resolve } from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import { spawnSync } from 'node:child_process';
-import { REPO_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
+import { REPO_ROOT, DESIGN_TOKENS_ROOT, FONTS_ROOT } from '../lib/repository-paths.mjs';
 import { readJson } from '../lib/json-io.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
@@ -27,6 +27,9 @@ const { colors, canvas } = tokens;
 const brand = colors.brand.presets[colors.brand.active];
 const popTheme = readJson(DESIGN_TOKENS_ROOT, 'note-cover-tokens.json').exams['civil-1'];
 const font = 'Hiragino Sans, Noto Sans CJK JP, Noto Sans JP, sans-serif';
+// CI（Ubuntu）には日本語フォントが無いので、同梱の Noto Sans JP を測定に読み込ませる
+const FONT_FILE = join(FONTS_ROOT, 'NotoSansJP-Bold.ttf');
+const RESVG_FONT = { font: { loadSystemFonts: true, fontFiles: existsSync(FONT_FILE) ? [FONT_FILE] : [] } };
 const CTA = 'プロフィールのリンク→資格の入口';
 const types = {
   '1': ['疑問', '関係する仕事', '資格と役割', '変わらないこと', '自分への質問', '無料ガイド'],
@@ -211,7 +214,7 @@ function checkText(slides) {
     checked++;
     lineCount += box.lines.length;
     if (box.lines.length > box.maxLines || box.lines.some((s) => /[\r\n\t]/u.test(s))) failures.push(`${box.id}: 行数超過・行内改行 (${box.lines.length}/${box.maxLines})`);
-    const b = new Resvg(svg(box.source, 1920)).getBBox();
+    const b = new Resvg(svg(box.source, 1920), RESVG_FONT).getBBox();
     if (!b || !Number.isFinite(b.width) || b.width <= 0 || b.height <= 0) {
       failures.push(`${box.id}: 文字を描画できず検査不成立（フォントを確認）`);
     } else if (b.x < box.x || b.y < box.y || b.x + b.width > box.x + box.width || b.y + b.height > box.y + box.height || b.x < 0 || b.y < 0 || b.x + b.width > canvas.width || b.y + b.height > box.canvasHeight) {
