@@ -1,0 +1,35 @@
+{
+  "bookId": "d-06-r0305",
+  "adoptedImage": "content/kindle/books/d-06-r0305/pop-image.json",
+  "accent": "#16365C",
+  "kicker": "技術士第一次試験",
+  "titleLines": [
+    {
+      "text": "専門科目",
+      "size": 300
+    },
+    {
+      "text": "応用理学部門",
+      "size": 180
+    }
+  ],
+  "subLines": [
+    "令和3〜5年度 105問"
+  ],
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "pe-first-stage",
+    "kicker": "過去問完全解説",
+    "title": "技術士 第一次試験",
+    "titleSub": "専門科目 応用理学部門",
+    "badge": [
+      "令和3〜5",
+      "3年分"
+    ],
+    "redBand": "令和3〜5年度 本試験を収録",
+    "navyBand": "全105問 完全解説",
+    "scene": "地層が見える崖の露頭、地質調査のボーリング、気象観測の設備",
+    "reference": "scripts/kindle-dist/c-05.jpg",
+    "pose": "片手で現場を示すポーズ"
+  }
+}

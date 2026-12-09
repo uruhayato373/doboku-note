@@ -12256,6 +12256,23 @@
       "commit": "be4bbc716e1d",
       "verification": "node scripts/x/scout-x-competitors.mjs --handle test; test $? -eq 2",
       "note": "PR #1897: scout-x-competitors は twitter whoami に uruhayato373 が無ければ exit 2（@doboku373・CLI 無しを含む）。§11.7 に追記。Mac mini に CLI は入れず、読み取りは Yahoo!リアルタイム検索（運営者判断 2026-12-08）"
+    },
+    {
+      "id": "DN-1419",
+      "at": "2026-12-09",
+      "task": "技術士一次の過去問で表記ゆれ辞書が原典の問題文を書き換えていないか照合し、問題文を検査の対象から外す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/lint-ja-fix-official.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "8165cef0a3d3",
+      "verification": "node --test tests/lint-ja-fix-official.test.mjs",
+      "note": "lint-ja --fix で過去問の公式問題の逐語を直さないようにした。技術士一次 10 科目・部門の問題文の置換後の語 1,313 か所を原典 PDF の OCR と照合し、5 部門の 34 か所を原典の表記へ戻した（他の 5 科目・部門は差分 0）"
     }
   ]
 }

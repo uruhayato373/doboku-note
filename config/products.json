@@ -4290,7 +4290,7 @@
         "buildSpec": "content/kindle/books/d-00/spec.json",
         "epub": "kindle-dist/d-00.epub",
         "cover": "kindle-dist/d-00.jpg",
-        "version": "1.1",
+        "version": "1.2",
         "notes": "2026-07-23 LIVE確認。2026-09-04 修正版EPUBを既刊へ差し替え、KDP原稿チェック完了・正常保存・誤字脱字0件を再確認。KDP Selectは2026-10-14 PDTまで登録中、自動更新OFFを実機確認。同日、note版とのデジタル独占競合を解消するためKDPサポートへ早期解除を申請（回答待ち）。分冊 d-01/d-02/d-03 との重複コンテンツ規約は審査で実態確認。 2026-09-23 KDP 価格ページで日本の実効レート 35% を実測（KDP セレクト登録なし表示・プランのラジオは 70% のまま）。早期解除が通った可能性。価格は据え置き・要再判断。 2026-10-26 運営者判断（DN-0871）で価格を ¥990 → ¥1,250 に改定（kdp-publish --set-price --commit・日本の実効レート 35% を確認・本棚の表示価格 ¥1,250・販売中）。",
         "versionHistory": [
           {
@@ -4312,6 +4312,11 @@
             "version": "1.1",
             "date": "2026-12-07",
             "change": "KDP で出版停止（合本の廃止・科目別 d-01〜d-03 と中身が重なる）。本棚は「下書き 未出版」を確認"
+          },
+          {
+            "version": "1.2",
+            "date": "2026-12-09",
+            "change": "本文の崩れを直して作り直し（コードの囲みの記号が文字のまま出ていた）。R2 を差し替え・公開停止中のため入稿はしない"
           }
         ],
         "draftAsin": "A3CP4T0YDLYMJM",
@@ -4375,7 +4380,7 @@
         "buildSpec": "content/kindle/books/d-01/spec.json",
         "epub": "kindle-dist/d-01.epub",
         "cover": "kindle-dist/d-01.jpg",
-        "version": "1.0",
+        "version": "1.1",
         "notes": "KDP 本棚の突合で LIVE 判明(2026-07-15確認)。提出が著者統一(7/11)前後の境目のため、LIVE 版の内部 EPUB が最新 QA 版と一致するかは未確認。",
         "versionHistory": [
           {
@@ -4387,6 +4392,11 @@
             "version": "1.0",
             "date": "2026-07-15",
             "change": "KDP 本棚突合で LIVE 確認・ASIN=B0H8JHYGH9"
+          },
+          {
+            "version": "1.1",
+            "date": "2026-12-09",
+            "change": "本文の崩れを直して作り直し（コードの囲みの記号が文字のまま出ていた）。R2 を差し替え・KDP は未再入稿"
           }
         ],
         "draftAsin": "ADZQN2E5RIR1",
@@ -4402,7 +4412,13 @@
             "via": "update-cover"
           }
         },
-        "plans": []
+        "plans": [
+          {
+            "action": "replace-manuscript",
+            "date": "2026-12-14",
+            "note": "1.1 の原稿へ差し替える（ASIN を残す・書名と価格は変えない）。入稿は運営者の承認後"
+          }
+        ]
       },
       "members": [],
       "includes": [],
@@ -4545,6 +4561,376 @@
       "members": [],
       "includes": [],
       "memo": []
+    },
+    {
+      "id": "kindle-d-04-r0305",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 202,
+      "catalog": {
+        "id": "d-04-r0305",
+        "title": "技術士第一次試験 専門科目（衛生工学部門）過去問完全解説【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 105問",
+        "series": "D 技術士一次 衛生工学部門 3年版",
+        "seriesVolume": 1,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-04-r0305/spec.json",
+        "epub": "kindle-dist/d-04-r0305.epub",
+        "cover": "kindle-dist/d-04-r0305.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-04-19",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-04-r0608",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 203,
+      "catalog": {
+        "id": "d-04-r0608",
+        "title": "技術士第一次試験 専門科目（衛生工学部門）過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 105問",
+        "series": "D 技術士一次 衛生工学部門 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-04-r0608/spec.json",
+        "epub": "kindle-dist/d-04-r0608.epub",
+        "cover": "kindle-dist/d-04-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-04-12",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-05-r0305",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 204,
+      "catalog": {
+        "id": "d-05-r0305",
+        "title": "技術士第一次試験 専門科目（環境部門）過去問完全解説【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 105問",
+        "series": "D 技術士一次 環境部門 3年版",
+        "seriesVolume": 1,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-05-r0305/spec.json",
+        "epub": "kindle-dist/d-05-r0305.epub",
+        "cover": "kindle-dist/d-05-r0305.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-04-26",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-05-r0608",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 205,
+      "catalog": {
+        "id": "d-05-r0608",
+        "title": "技術士第一次試験 専門科目（環境部門）過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 105問",
+        "series": "D 技術士一次 環境部門 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-05-r0608/spec.json",
+        "epub": "kindle-dist/d-05-r0608.epub",
+        "cover": "kindle-dist/d-05-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-04-19",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-06-r0305",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 206,
+      "catalog": {
+        "id": "d-06-r0305",
+        "title": "技術士第一次試験 専門科目（応用理学部門）過去問完全解説【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 105問",
+        "series": "D 技術士一次 応用理学部門 3年版",
+        "seriesVolume": 1,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-06-r0305/spec.json",
+        "epub": "kindle-dist/d-06-r0305.epub",
+        "cover": "kindle-dist/d-06-r0305.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-05-03",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-06-r0608",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 207,
+      "catalog": {
+        "id": "d-06-r0608",
+        "title": "技術士第一次試験 専門科目（応用理学部門）過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 105問",
+        "series": "D 技術士一次 応用理学部門 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-06-r0608/spec.json",
+        "epub": "kindle-dist/d-06-r0608.epub",
+        "cover": "kindle-dist/d-06-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-04-26",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-07-r0305",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 208,
+      "catalog": {
+        "id": "d-07-r0305",
+        "title": "技術士第一次試験 専門科目（経営工学部門）過去問完全解説【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 105問",
+        "series": "D 技術士一次 経営工学部門 3年版",
+        "seriesVolume": 1,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-07-r0305/spec.json",
+        "epub": "kindle-dist/d-07-r0305.epub",
+        "cover": "kindle-dist/d-07-r0305.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-05-10",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-07-r0608",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 209,
+      "catalog": {
+        "id": "d-07-r0608",
+        "title": "技術士第一次試験 専門科目（経営工学部門）過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 105問",
+        "series": "D 技術士一次 経営工学部門 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-07-r0608/spec.json",
+        "epub": "kindle-dist/d-07-r0608.epub",
+        "cover": "kindle-dist/d-07-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-05-03",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-08-r0305",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 210,
+      "catalog": {
+        "id": "d-08-r0305",
+        "title": "技術士第一次試験 専門科目（情報工学部門）過去問完全解説【令和3〜5年度】",
+        "subtitle": "令和3〜5年度 105問",
+        "series": "D 技術士一次 情報工学部門 3年版",
+        "seriesVolume": 1,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-08-r0305/spec.json",
+        "epub": "kindle-dist/d-08-r0305.epub",
+        "cover": "kindle-dist/d-08-r0305.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-05-17",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
+    },
+    {
+      "id": "kindle-d-08-r0608",
+      "channel": "kindle",
+      "qualification": "pe-first-stage",
+      "stage": "first",
+      "series": "first",
+      "tier": "book",
+      "persona": null,
+      "order": 211,
+      "catalog": {
+        "id": "d-08-r0608",
+        "title": "技術士第一次試験 専門科目（情報工学部門）過去問完全解説【令和6〜8年度】",
+        "subtitle": "令和6〜8年度 105問",
+        "series": "D 技術士一次 情報工学部門 3年版",
+        "seriesVolume": 2,
+        "priceJpy": 980,
+        "royalty": 0.7,
+        "status": "ready",
+        "builder": "scripts/build/build-pe1-kindle.mjs",
+        "buildSpec": "content/kindle/books/d-08-r0608/spec.json",
+        "epub": "kindle-dist/d-08-r0608.epub",
+        "cover": "kindle-dist/d-08-r0608.jpg",
+        "version": "1.0",
+        "plans": [
+          {
+            "action": "publish",
+            "date": "2027-05-10",
+            "price": 980
+          }
+        ]
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-09 運営者の判断（新しく公開した5部門の専門科目を、3年ごとの直近2巻ずつKindleにする・content/kindle/strategy.md §2）"
+      ]
     },
     {
       "id": "kindle-e-01",

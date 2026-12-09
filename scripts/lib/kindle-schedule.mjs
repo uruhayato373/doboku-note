@@ -29,6 +29,8 @@ export const KINDLE_QUEUE_GROUPS = [
   { key: 'civil-first', label: '土木 第1次検定', match: /^e-\d\d-r\d{4}$/, deadline: '2027-05-31' },
   { key: 'cem', label: '総監 択一', match: /^b-[rh]\d/, deadline: '2027-05-31' },
   { key: 'civil-second', label: '土木 第2次検定', match: /^[ij]-/, deadline: '2027-08-31' },
+  // 2026-12-09 運営者決定: 技術士一次 専門科目の新しい 5 部門（衛生工学・環境・応用理学・経営工学・情報工学）を 3 年ごとの直近 2 巻ずつ。試験 11 月・期限 9 月末（strategy.md §4）
+  { key: 'pe-first', label: '技術士 第一次試験', match: /^d-\d\d-r\d{4}$/, deadline: '2027-09-30' },
 ]
 
 const SURVEYOR_GROUP = KINDLE_QUEUE_GROUPS.findIndex((g) => g.key === 'surveyor')

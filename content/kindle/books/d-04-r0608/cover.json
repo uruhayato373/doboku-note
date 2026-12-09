@@ -1,0 +1,35 @@
+{
+  "bookId": "d-04-r0608",
+  "adoptedImage": "content/kindle/books/d-04-r0608/pop-image.json",
+  "accent": "#16365C",
+  "kicker": "技術士第一次試験",
+  "titleLines": [
+    {
+      "text": "専門科目",
+      "size": 300
+    },
+    {
+      "text": "衛生工学部門",
+      "size": 180
+    }
+  ],
+  "subLines": [
+    "令和6〜8年度 105問"
+  ],
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "pe-first-stage",
+    "kicker": "過去問完全解説",
+    "title": "技術士 第一次試験",
+    "titleSub": "専門科目 衛生工学部門",
+    "badge": [
+      "令和6〜8",
+      "3年分"
+    ],
+    "redBand": "令和8年度 本試験まで収録",
+    "navyBand": "全105問 完全解説",
+    "scene": "浄水場のろ過池と下水処理場の反応タンク、建物の空調設備",
+    "reference": "scripts/kindle-dist/c-05.jpg",
+    "pose": "片手で現場を示すポーズ"
+  }
+}
