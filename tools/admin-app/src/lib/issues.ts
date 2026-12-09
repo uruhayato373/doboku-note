@@ -1,3 +1,4 @@
+import { competitorEntityId } from '../../../../scripts/lib/competitor-entities.mjs';
 import { addDays, buildReport, reviewPeriod } from '../../../../scripts/lib/business-direction.mjs';
 import { readDataset } from '../../../../scripts/lib/dataset-io.mjs';
 import { closedDnRefs, judgmentDue, judgmentTiming, dnTiming, loadClosedCardIndex, loadDnIndex } from '../../../../scripts/lib/issue-map.mjs';
@@ -129,7 +130,7 @@ export function loadIssueView(mapId?: string): IssueView {
   const root = findRepoRoot();
   const doc = readDataset(root, 'config.issue-map') as RawDoc;
   const raw = doc.maps.find((m) => m.id === mapId) ?? (doc.maps[0] as RawMap);
-  const competitors = readDataset(root, 'config.competitors') as Record<string, { competitors: { handle: string; label: string }[] }>;
+  const competitors = readDataset(root, 'config.competitors') as Record<string, { competitors: { handle: string; label: string; entity?: string }[] }>;
   const registry = loadRegistry(root);
   const index = loadDnIndex(root) as Map<string, { id: string; title: string; status: string; due: string | null; when: string | null }>;
   const today = todayJst();
@@ -176,9 +177,9 @@ export function loadIssueView(mapId?: string): IssueView {
   };
   const competitorLink = (ref: string): CompetitorLink => {
     const [slot, handle] = ref.split(':') as [string, string];
-    const label = competitors[slot]?.competitors.find((c) => c.handle === handle)?.label ?? ref;
-    const q = new URLSearchParams(slot === 'courses' ? { channel: 'courses', handle } : { handle });
-    return { ref, label, href: `/strategy/competitors?${q}` };
+    const row = competitors[slot]?.competitors.find((c) => c.handle === handle);
+    const q = new URLSearchParams({ entity: competitorEntityId(slot, row ?? { handle }) });
+    return { ref, label: row?.label ?? ref, href: `/strategy/competitors?${q}` };
   };
   const labelOfQualifications = (ids: string[]) => ids.map((id) => qualificationShortLabel(registry, id) ?? id).join('・');
 
