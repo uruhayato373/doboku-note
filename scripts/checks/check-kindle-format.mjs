@@ -31,7 +31,7 @@
 import { execFileSync } from 'node:child_process'
 import { readdirSync, existsSync } from 'node:fs'
 import { join, basename } from 'node:path'
-import { KINDLE_DIST_DIR } from '../lib/kindle-catalog.mjs'
+import { KINDLE_DIST_DIR, loadKindleCatalog } from '../lib/kindle-catalog.mjs'
 import { answerBreakMissing, plainText } from '../lib/kindle-answer-break.mjs'
 import { markSectionBreaks } from '../lib/kindle-section-break.mjs'
 import { figureWidthPercent } from '../lib/kindle-figure.mjs'
@@ -186,9 +186,13 @@ const args = process.argv.slice(2)
 let targets = args
 if (targets.length === 0) {
   const dir = KINDLE_DIST_DIR
-  targets = existsSync(dir)
-    ? readdirSync(dir).filter((f) => f.endsWith('.epub')).map((f) => join(dir, f))
-    : []
+  // 台帳に載っている本の配布物だけを見る。台帳から外した巻（一度も出さずに消した s-01・s-02 など）の EPUB は
+  // R2 に残っていて取り戻されるが、読者に届かないので検査の対象にしない（2026-12-09・新しい検査項目が s-02 で落ちた）
+  const listed = new Set(loadKindleCatalog().map((b) => b.epub && basename(b.epub)).filter(Boolean))
+  const all = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.epub')) : []
+  const unlisted = all.filter((f) => !listed.has(f))
+  if (unlisted.length) console.log(`[check-kindle-format] 台帳に無い EPUB ${unlisted.length} 冊は対象外: ${unlisted.join(' ')}`)
+  targets = all.filter((f) => listed.has(f)).map((f) => join(dir, f))
 }
 targets = targets.filter((t) => existsSync(t))
 
