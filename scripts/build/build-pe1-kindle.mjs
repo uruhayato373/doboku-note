@@ -180,6 +180,18 @@ async function preprocess(body, articleDir, images, imageSrc) {
     return push(`<div class="fig"><img src="${href}" alt="${xesc(alt)}"/></div>`)
   })
 
+  // 要点の枠の中の数式は、枠ごとトークンにすると後段の数式変換に届かず `$O(n \\log n)$` が生で出る（2026-12-09 情報工学 QA）。
+  // 先に枠の中の $…$ だけ MathML のトークンにする。items は JSX の文字列なので `\\` を `\` に戻してから変換する
+  for (const blk of [...out.matchAll(/<ExamPoint[\s\S]*?(?:<\/ExamPoint>|\/>)/g)]) {
+    let conv = blk[0]
+    for (const m of [...blk[0].matchAll(/\$([^$\n]+?)\$/g)]) {
+      const tex = m[1].replace(/\\\\/g, '\\')
+      const mathml = (await Promise.all(splitTex(tex).map((t) => mathToMathml(t, false)))).join(' ')
+      conv = conv.replace(m[0], () => push(mathml))
+    }
+    if (conv !== blk[0]) out = out.replace(blk[0], () => conv)
+  }
+
   // ExamPoint（インライン型 <ExamPoint>一文</ExamPoint>）→ 要点ボックス。
   // 2級土木 primary 等で使用。props 自己終了型より先に処理し greedy 誤マッチを防ぐ。
   out = out.replace(/<ExamPoint>([\s\S]*?)<\/ExamPoint>/g, (whole, text) =>
@@ -255,7 +267,14 @@ async function preprocess(body, articleDir, images, imageSrc) {
 
 // ---- 最小 markdown → XHTML レンダラ ---------------------------------------
 // 本文の Markdown リンク（e-Gov の条文など）は Kindle では押して確かめる先にならず、生の記法が見えるので文字だけにする（2026-11-26）
-const inlineMd = (s) => xesc(s.replace(/\[([^\]\n]+)\]\([^)\s]+\)/g, '$1')).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+// 原稿の文字参照（MDX で `<<` を `&lt;&lt;`・波括弧を `&#123;` と書いた所）は文字に戻してから xesc する。戻さないと `&amp;lt;` になり記号名のまま印字される（2026-12-09 情報工学 R06 Ⅲ-26 で検出）
+const decodeEntities = (s) => s.replace(/&(lt|gt|amp|quot|#\d+|#x[0-9a-f]+);/gi, (m, e) => {
+  const named = { lt: '<', gt: '>', amp: '&', quot: '"' }[e.toLowerCase()]
+  if (named) return named
+  return String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : Number(e.slice(1)))
+})
+// `…` のインラインコードは等幅にする（記号のまま出ると読者には意味の無い文字になる。2026-12-09 情報工学 QA）
+const inlineMd = (s) => xesc(decodeEntities(s.replace(/\[([^\]\n]+)\]\([^)\s]+\)/g, '$1'))).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`\n]+)`/g, '<code>$1</code>')
 
 function mdToXhtml(text) {
   const lines = cleanupMdx(text).split('\n')
@@ -266,7 +285,8 @@ function mdToXhtml(text) {
   let table = []
   const flushP = () => { if (para.length) { html.push(`<p>${para.map(inlineMd).join('<br/>')}</p>`); para = [] } }
   const flushUl = () => { if (ul.length) { html.push(`<ul>${ul.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ul>`); ul = [] } }
-  const flushOl = () => { if (ol.length) { html.push(`<ol class="opts">${ol.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ol>`); ol = [] } }
+  // 選択肢の中の字下げした続きの行（条件の式など）は同じ項目の改行として出す
+  const flushOl = () => { if (ol.length) { html.push(`<ol class="opts">${ol.map((t) => `<li>${t.split('\n').map(inlineMd).join('<br/>')}</li>`).join('')}</ol>`); ol = [] } }
   const flushTable = () => {
     if (!table.length) return
     const rows = table
@@ -283,15 +303,26 @@ function mdToXhtml(text) {
   for (let i = 0; i < lines.length; i++) {
     const raw = lines[i]
     const line = raw.replace(/\s+$/, '')
+    // コードの囲み（```言語 〜 ```）は字下げと記号をそのまま等幅で出す。段落として扱うと囲みの記号が印字され、
+    // 字下げも消える（2026-12-09 情報工学のプログラムの問題で検出）
+    if (/^```/.test(line.trim())) {
+      flush()
+      const body = []
+      while (++i < lines.length && !/^```\s*$/.test(lines[i].trim())) body.push(lines[i].replace(/\s+$/, ''))
+      html.push(`<pre class="code"><code>${xesc(decodeEntities(body.join('\n')))}</code></pre>`)
+      continue
+    }
     if (!line.trim()) {
       // 空行: 段落・表は閉じる。ただしリスト(ol/ul)は次の非空行が同種リストの続きなら
       // 閉じない。原稿は選択肢間に空行を挟む loose list で、閉じると各項目が別 <ol> 化し
       // 番号が毎回 1 にリセットされる（全選択肢が「1.」表示になる実害を QA で検出）。
       const next = lines.slice(i + 1).map((l) => l.replace(/\s+$/, '')).find((l) => l.trim())
       flushP(); flushTable()
-      if (!(next && /^\d+\.\s/.test(next))) flushOl()
+      if (!(next && (/^\d+\.\s/.test(next) || (ol.length && /^\s{2,}\S/.test(next))))) flushOl()
       if (!(next && /^- /.test(next))) flushUl()
     }
+    // 選択肢の続きの行（項目の後に字下げで書いた行。2026-12-09 経営工学 R07 Ⅲ-24 で、選択肢が 1 項目ずつの ol に分かれ全部「1.」になった）
+    else if (ol.length && /^\s{2,}\S/.test(line) && !/^\s*\d+\.\s/.test(line)) { ol[ol.length - 1] += `\n${line.trim()}` }
     else if (/^\d+$/.test(line.trim())) { flush(); html.push(line.trim()) } // トークン単独行
     else if (/^#{4,6} /.test(line)) { flush(); html.push(`<h4>${inlineMd(line.replace(/^#+ /, ''))}</h4>`) }
     else if (/^### /.test(line)) { flush(); html.push(`<h3>${inlineMd(line.slice(4))}</h3>`) }
@@ -309,7 +340,10 @@ function mdToXhtml(text) {
 }
 
 function restoreTokens(html, tokens) {
-  return html.replace(/(\d+)/g, (_, i) => tokens[Number(i)])
+  // 要点の枠の中の数式はトークンの中のトークンなので、残りが無くなるまで戻す
+  let prev
+  do { prev = html; html = html.replace(/(\d+)/g, (_, i) => tokens[Number(i)]) } while (html !== prev)
+  return html
 }
 
 // ---- EPUB CSS --------------------------------------------------------------
@@ -322,6 +356,8 @@ h2 { font-size: 1.15em; margin: 0 0 0.6em; padding: 0.3em 0.5em;
   break-before: page; page-break-before: always; }
 h3 { font-size: 1.05em; margin: 1.2em 0 0.5em; color: #0c3a5e; }
 p { margin: 0 0 0.6em; }
+code { font-family: monospace; }
+pre.code { font-family: monospace; font-size: 0.85em; line-height: 1.45; white-space: pre-wrap; margin: 0.4em 0 0.8em; padding: 0.4em 0.6em; background: #f5f5f5; border: 1px solid #ddd; }
 ul { margin: 0 0 1em; padding-left: 1.2em; }
 li { margin-bottom: 0.4em; }
 ol.opts { margin: 0.4em 0 0.6em; padding-left: 1.6em; }

@@ -154,7 +154,7 @@ function checkEpub(epub) {
     if (/nav\.xhtml$/.test(e)) continue
     const html = readEntry(epub, e)
     const text = plainText(html.replace(/<annotation[\s\S]*?<\/annotation>/g, ''))
-    const raw = [[/(^|\n)\s*#{1,6} /, '見出しの記号 #'], [/\|\s*:?-{3,}:?\s*\|/, '表の記号 |---|'], [/\{\/\*|\*\/\}/, 'MDX の注記'], [/&lt;\/?div\b/, 'div のタグ'], [/\[!\w+\]/, 'コールアウトの記号'], [/本記事|この記事|当記事|本マガジン|有料マガジン/, 'note 向けの言い回し']].find(([re]) => re.test(text))
+    const raw = [[/(^|\n)\s*#{1,6} /, '見出しの記号 #'], [/\|\s*:?-{3,}:?\s*\|/, '表の記号 |---|'], [/\{\/\*|\*\/\}/, 'MDX の注記'], [/&lt;\/?div\b/, 'div のタグ'], [/```/, 'コードの囲みの記号 ```'], [/`[^`\n]+`/, 'インラインコードの記号 `'], [/\$[^$\n]*\\[a-zA-Z]+[^$\n]*\$/, '変換されていない数式 $…$'], [/&amp;(?:lt|gt|amp|quot|#\d+);/, '二重に変換した文字参照（&amp;lt; など）'], [/\[!\w+\]/, 'コールアウトの記号'], [/本記事|この記事|当記事|本マガジン|有料マガジン/, 'note 向けの言い回し']].find(([re]) => re.test(text))
     if (raw) { fails.push(`R7: ${basename(e)} に${raw[1]}が本文として残っている`); break }
     if (/<p class="ans-head"><strong>|<p class="ep-head"><strong>要点/.test(html)) { fails.push(`R7: ${basename(e)} の解答の見出し・要点の枠が旧い形（kindle-answer-style）`); break }
     // 縦長の図は幅の指定が要る（見出しだけ・図だけのページになる）
