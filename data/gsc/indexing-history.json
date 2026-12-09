@@ -3136,6 +3136,62 @@
         "/exam/pe-first-stage/primary/h24-water-supply",
         "/practice/quality-record-site-bcp"
       ]
+    },
+    {
+      "runId": "2026-12-09T22-40-06Z",
+      "collectedAt": "2026-12-09T22:40:06.895Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 28,
+      "accepted": 10,
+      "alreadyIndexed": 18,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-comprehensive-management/keywords/demand-forecasting",
+        "/exam/pe-comprehensive-management/keywords/de-jure-standard",
+        "/exam/pe-comprehensive-management/keywords/lifecycle-assessment",
+        "/exam/pe-construction/guide/goukaku-pattern-koumuin",
+        "/practice/bridge-periodic-inspection",
+        "/exam/pe-construction/past-exams/r07-geotechnical-iii-2",
+        "/standards/chubu/special/1-1",
+        "/standards/chubu/special/1-2",
+        "/standards/chubu/special/1-3",
+        "/standards/chubu/special/10-1",
+        "/standards/chubu/special/10-11",
+        "/standards/chubu/special/10-13",
+        "/standards/chubu/special/10-14",
+        "/standards/chubu/special/10-15",
+        "/standards/chubu/special/10-16",
+        "/standards/chubu/special/10-2",
+        "/standards/chubu/special/10-3",
+        "/standards/chubu/special/10-4",
+        "/standards/chubu/special/10-5",
+        "/standards/chubu/special/10-6",
+        "/standards/chubu/special/10-7",
+        "/standards/chubu/special/10-8",
+        "/standards/chubu/special/2-1",
+        "/standards/chubu/special/2-2",
+        "/standards/chubu/special/3-1",
+        "/standards/chubu/special/3-2",
+        "/standards/chubu/special/6-1",
+        "/standards/chubu/special/6-2"
+      ],
+      "acceptedSlugs": [
+        "/exam/pe-construction/past-exams/r07-geotechnical-iii-2",
+        "/standards/chubu/special/1-2",
+        "/standards/chubu/special/1-3",
+        "/standards/chubu/special/10-13",
+        "/standards/chubu/special/10-3",
+        "/standards/chubu/special/10-7",
+        "/standards/chubu/special/2-1",
+        "/standards/chubu/special/2-2",
+        "/standards/chubu/special/6-1",
+        "/standards/chubu/special/6-2"
+      ]
     }
   ]
 }
