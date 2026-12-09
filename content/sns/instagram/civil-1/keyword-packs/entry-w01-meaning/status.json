@@ -1,0 +1,45 @@
+{
+  "carousel": {
+    "channel": "business-suite",
+    "status": "scheduled",
+    "scheduled_at": "2026-12-15T20:30:00.000+09:00",
+    "posted_at": null,
+    "image_count": 6,
+    "uploaded_image_order": [
+      {
+        "file": "carousel/img/00-cover.png",
+        "remotePath": "/v/t39.30808-6/932672134_122126437065302388_2111585783430419077_n.jpg"
+      },
+      {
+        "file": "carousel/img/01-slide.png",
+        "remotePath": "/v/t39.30808-6/932200619_122126437107302388_2324344713788608721_n.jpg"
+      },
+      {
+        "file": "carousel/img/02-slide.png",
+        "remotePath": "/v/t39.30808-6/932201425_122126437179302388_5470517885126392476_n.jpg"
+      },
+      {
+        "file": "carousel/img/03-slide.png",
+        "remotePath": "/v/t39.30808-6/932672143_122126437275302388_2795954792864360035_n.jpg"
+      },
+      {
+        "file": "carousel/img/04-slide.png",
+        "remotePath": "/v/t39.30808-6/936689758_122126437335302388_5725005891689550037_n.jpg"
+      },
+      {
+        "file": "carousel/img/05-guide.png",
+        "remotePath": "/v/t39.30808-6/933195378_122126437407302388_2889990091670779869_n.jpg"
+      }
+    ],
+    "updated_at": "2026-12-09T22:11:18.965+09:00"
+  },
+  "reel": {
+    "channel": "business-suite",
+    "status": "scheduled",
+    "scheduled_at": "2026-12-17T20:30:00.000+09:00",
+    "posted_at": null,
+    "video": "reels/video.mp4",
+    "source": ".",
+    "updated_at": "2026-12-09T22:14:43.340+09:00"
+  }
+}

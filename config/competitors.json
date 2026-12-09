@@ -12,7 +12,8 @@
           "pe-construction",
           "pe-water-supply"
         ],
-        "note": "最大競合。総監のサブスクが主力・物量最大手（記事・マガジンの数で他を圧倒）"
+        "note": "最大競合。総監のサブスクが主力・物量最大手（記事・マガジンの数で他を圧倒）",
+        "entity": "koizumi-shiro"
       },
       {
         "handle": "gijyutsushi",
@@ -21,7 +22,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "R8必須の問題別模範解答＋おまけ・A判定実績訴求"
+        "note": "R8必須の問題別模範解答＋おまけ・A判定実績訴求。YouTube 技術士パパ のチャンネルの公式リンクにある note（同一主体）",
+        "entity": "gijutsushi-papa"
       },
       {
         "handle": "gijutsushisokan",
@@ -38,7 +40,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "1級2級土木 経験記述添削（ココナラが主戦場）"
+        "note": "1級2級土木 経験記述添削（ココナラが主戦場）",
+        "entity": "chansato"
       },
       {
         "handle": "kensetsu_dx_data",
@@ -56,7 +59,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "まとめノート（中価格）と模擬試験（低価格）・中規模"
+        "note": "まとめノート（中価格）と模擬試験（低価格）・中規模",
+        "entity": "miyabi-labo"
       },
       {
         "handle": "petenconsul",
@@ -167,7 +171,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "検索『技術士二次試験』で発掘。note本体は無料でロックオン講座(有料通信)へ誘導＝07 YouTube競合と同一主体"
+        "note": "検索『技術士二次試験』で発掘。note本体は無料でロックオン講座(有料通信)へ誘導＝07 YouTube競合と同一主体",
+        "entity": "takumi-lockon"
       },
       {
         "handle": "i_love_concrete",
@@ -193,7 +198,8 @@
           "pe-first-stage",
           "rccm"
         ],
-        "note": "技術士一次のブラウザ問題集（過去問＋自作問題）と適性科目テーマ分析を販売"
+        "note": "技術士一次のブラウザ問題集（過去問＋自作問題）と適性科目テーマ分析を販売",
+        "entity": "gijutsusha-kyoshitsu"
       },
       {
         "handle": "shino40",
@@ -251,7 +257,8 @@
           "pavement-2",
           "rccm"
         ],
-        "note": "舗装の応用試験の予想問題と解説。ココナラの 303geos と同一主体か要確認"
+        "note": "舗装の応用試験の予想問題と解説。ココナラの 303geos と同一主体（名前と自己紹介が同じ）",
+        "entity": "303geos"
       },
       {
         "handle": "great_stork8925",
@@ -371,7 +378,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "1級2級土木 経験記述添削の最大手(09で最大競合の一つ)。note=chansato_st と同一主体。主力の経験記述添削は /services/1690708"
+        "note": "1級2級土木 経験記述添削の最大手(09で最大競合の一つ)。note=chansato_st と同一主体。主力の経験記述添削は /services/1690708",
+        "entity": "chansato"
       },
       {
         "handle": "804799",
@@ -380,7 +388,8 @@
           "civil-construction-2",
           "rccm"
         ],
-        "note": "2級土木 出題分析・経験記述解答例予想。年度予想型"
+        "note": "2級土木 出題分析・経験記述解答例予想。年度予想型",
+        "entity": "303geos"
       },
       {
         "handle": "578238",
@@ -506,7 +515,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。建設×総監の論文指導・口頭準備"
+        "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。建設×総監の論文指導・口頭準備",
+        "entity": "gijutsushi-papa"
       },
       {
         "handle": "1005143",
@@ -575,6 +585,28 @@
     "_note": "Instagram 競合アカウント一覧。scripts/instagram/scout-ig-competitors.mjs が読む。handle = instagram.com/{handle} の {handle}。exams は qualification-registry.json の資格 id（npm run check-qualification-market が検査）。IG は受験対策特化が手薄（07 の所見＝先行者優位・ただし認証壁ゆえ『競合不在』は断定不可・要定点観測）。シードは 07 の SNS競合節由来。取得は自セッション Playwright 閲覧・read-only・四半期（IG セッションは投稿運用 publish-ig-bs と共有リソース＝セッション切れ時は best-effort 格下げ）。分析真実源は 06_販売チャネル競合分析.md、コンテンツ型軸は 07。",
     "competitors": [
       {
+        "handle": "303geos",
+        "label": "303geos",
+        "exams": [
+          "civil-construction-2",
+          "pavement-1",
+          "pavement-2",
+          "rccm"
+        ],
+        "note": "note の 303geos のプロフィールからリンクしている Instagram（同一主体）",
+        "entity": "303geos"
+      },
+      {
+        "handle": "civil10engineer",
+        "label": "技術士パパ",
+        "exams": [
+          "pe-construction",
+          "pe-comprehensive-management"
+        ],
+        "note": "YouTube 技術士パパ のチャンネルの公式リンクにある Instagram（同一主体）",
+        "entity": "gijutsushi-papa"
+      },
+      {
         "handle": "chiiki.sekokan",
         "label": "地域開発研究所(公式)",
         "exams": [
@@ -621,13 +653,26 @@
     "_note": "X(旧Twitter) 競合アカウント一覧。scripts/x/scout-x-competitors.mjs が読む。handle = x.com/{handle} の {handle}（@なし）。exams は qualification-registry.json の資格 id（npm run check-qualification-market が検査）。シードは docs/reviews/competitors/README.md の「SNS競合」節（2026-07-04・多くは要確認）由来＝scout 実行時にライブ検証する。取得は read-only・四半期・安全弁必須（x-post-policy.md §11）。分析真実源は 06_販売チャネル競合分析.md（価格/品揃え軸）、コンテンツ型/エンゲージ軸は 07 の SNS競合節。",
     "competitors": [
       {
+        "handle": "303geos",
+        "label": "303geos",
+        "exams": [
+          "civil-construction-2",
+          "pavement-1",
+          "pavement-2",
+          "rccm"
+        ],
+        "note": "note の 303geos のプロフィールからリンクしている X（同一主体）。建設ソフトと資格の合格法を投稿",
+        "entity": "303geos"
+      },
+      {
         "handle": "sosou_nino",
         "label": "小泉士郎",
         "exams": [
           "pe-comprehensive-management",
           "pe-construction"
         ],
-        "note": "最大競合(note)。X ハンドル未確定(sosou_nino は note 用・CLI で not_found)＝07 の『X 突出インフル不在・note主導線』と整合。X 実ハンドル判明後に差し替え"
+        "note": "最大競合(note)。X ハンドル未確定(sosou_nino は note 用・CLI で not_found)＝07 の『X 突出インフル不在・note主導線』と整合。X 実ハンドル判明後に差し替え",
+        "entity": "koizumi-shiro"
       },
       {
         "handle": "gijutushiindex",
@@ -644,7 +689,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "建設×総監2部門・ゼネコン15年。導線=note/YouTube"
+        "note": "建設×総監2部門・ゼネコン15年。導線=note/YouTube",
+        "entity": "gijutsushi-papa"
       },
       {
         "handle": "suger_sensei",
@@ -669,7 +715,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "note=miyabi_labo と同一主体。まとめノート"
+        "note": "note=miyabi_labo と同一主体。まとめノート",
+        "entity": "miyabi-labo"
       },
       {
         "handle": "Yurii6ww",
@@ -868,7 +915,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "市場スキャン（npm run scan-qualification-market）で検出。対象資格はタイトル条件つき 1 万再生以上の動画がある資格"
+        "note": "市場スキャン（npm run scan-qualification-market）で検出。対象資格はタイトル条件つき 1 万再生以上の動画がある資格",
+        "entity": "chansato"
       },
       {
         "handle": "UCqaXKUagxeOtwhg5CVt3rNQ",
@@ -1044,7 +1092,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "04a・07a。通信講座 技術士Lock-On へ誘導（note fine_takumi296 と同一主体）"
+        "note": "04a・07a。通信講座 技術士Lock-On へ誘導（note fine_takumi296 と同一主体）",
+        "entity": "takumi-lockon"
       },
       {
         "handle": "UCaX_vHnFzw4iVOhTjvPtP5A",
@@ -1188,7 +1237,8 @@
           "pe-construction",
           "pe-first-stage"
         ],
-        "note": "建設と総監の必須・選択の解答戦略。note とココナラと同一主体"
+        "note": "建設と総監の必須・選択の解答戦略。note とココナラと同一主体",
+        "entity": "gijutsushi-papa"
       },
       {
         "handle": "UCgCKh2Sv-8XNMnH26uywD9Q",
@@ -1212,7 +1262,8 @@
         "exams": [
           "pe-first-stage"
         ],
-        "note": "技術士一次の解説。note の 20260729 と同一主体か要確認"
+        "note": "技術士一次の解説。note の 20260729 と同一主体（チャンネルの公式リンク）",
+        "entity": "gijutsusha-kyoshitsu"
       },
       {
         "handle": "UCSBccXB4skV7xbARBwP_XGA",
@@ -1250,7 +1301,9 @@
       { "handle": "human-academy", "label": "ヒューマンアカデミー", "exams": ["civil-construction-1"], "note": "総合スクールの通信講座" },
       { "handle": "nosen", "label": "能セン", "exams": ["civil-construction-1"], "note": "経験記述の添削だけを安く売る" },
       { "handle": "cic", "label": "CIC", "exams": ["civil-construction-1"], "note": "施工管理の専門スクールの Web 講座" },
-      { "handle": "tac", "label": "TAC", "exams": ["civil-construction-1"], "note": "資格スクールの大手。高価格の総合コース" }
+      { "handle": "tac", "label": "TAC", "exams": ["civil-construction-1"], "note": "資格スクールの大手。高価格の総合コース" },
+      { "handle": "lock-on", "label": "技術士Lock-On（匠習作）", "exams": ["pe-construction", "pe-comprehensive-management"], "note": "技術士二次の通信講座。添削は受講生だけが買える。ブログ・YouTube・X・note から LINE へ誘導する", "entity": "takumi-lockon" },
+      { "handle": "gijutsusha-kyoshitsu", "label": "技術者の教室（資格対策アプリ）", "exams": ["pe-first-stage", "pe-construction", "pe-environment", "pe-water-supply", "rccm", "assistant-surveyor"], "note": "ブラウザで動く資格対策アプリ。鍵は note の販売記事で買う。YouTube の公式リンクにある問題集サイト", "entity": "gijutsusha-kyoshitsu" }
     ]
   }
 }
