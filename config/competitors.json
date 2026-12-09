@@ -12,7 +12,8 @@
           "pe-construction",
           "pe-water-supply"
         ],
-        "note": "最大競合。総監のサブスクが主力・物量最大手（記事・マガジンの数で他を圧倒）"
+        "note": "最大競合。総監のサブスクが主力・物量最大手（記事・マガジンの数で他を圧倒）",
+        "entity": "koizumi-shiro"
       },
       {
         "handle": "gijyutsushi",
@@ -38,7 +39,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "1級2級土木 経験記述添削（ココナラが主戦場）"
+        "note": "1級2級土木 経験記述添削（ココナラが主戦場）",
+        "entity": "chansato"
       },
       {
         "handle": "kensetsu_dx_data",
@@ -56,7 +58,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "まとめノート（中価格）と模擬試験（低価格）・中規模"
+        "note": "まとめノート（中価格）と模擬試験（低価格）・中規模",
+        "entity": "miyabi-labo"
       },
       {
         "handle": "petenconsul",
@@ -167,7 +170,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "検索『技術士二次試験』で発掘。note本体は無料でロックオン講座(有料通信)へ誘導＝07 YouTube競合と同一主体"
+        "note": "検索『技術士二次試験』で発掘。note本体は無料でロックオン講座(有料通信)へ誘導＝07 YouTube競合と同一主体",
+        "entity": "takumi-lockon"
       },
       {
         "handle": "i_love_concrete",
@@ -371,7 +375,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "1級2級土木 経験記述添削の最大手(09で最大競合の一つ)。note=chansato_st と同一主体。主力の経験記述添削は /services/1690708"
+        "note": "1級2級土木 経験記述添削の最大手(09で最大競合の一つ)。note=chansato_st と同一主体。主力の経験記述添削は /services/1690708",
+        "entity": "chansato"
       },
       {
         "handle": "804799",
@@ -627,7 +632,8 @@
           "pe-comprehensive-management",
           "pe-construction"
         ],
-        "note": "最大競合(note)。X ハンドル未確定(sosou_nino は note 用・CLI で not_found)＝07 の『X 突出インフル不在・note主導線』と整合。X 実ハンドル判明後に差し替え"
+        "note": "最大競合(note)。X ハンドル未確定(sosou_nino は note 用・CLI で not_found)＝07 の『X 突出インフル不在・note主導線』と整合。X 実ハンドル判明後に差し替え",
+        "entity": "koizumi-shiro"
       },
       {
         "handle": "gijutushiindex",
@@ -669,7 +675,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "note=miyabi_labo と同一主体。まとめノート"
+        "note": "note=miyabi_labo と同一主体。まとめノート",
+        "entity": "miyabi-labo"
       },
       {
         "handle": "Yurii6ww",
@@ -868,7 +875,8 @@
           "civil-construction-1",
           "civil-construction-2"
         ],
-        "note": "市場スキャン（npm run scan-qualification-market）で検出。対象資格はタイトル条件つき 1 万再生以上の動画がある資格"
+        "note": "市場スキャン（npm run scan-qualification-market）で検出。対象資格はタイトル条件つき 1 万再生以上の動画がある資格",
+        "entity": "chansato"
       },
       {
         "handle": "UCqaXKUagxeOtwhg5CVt3rNQ",
@@ -1044,7 +1052,8 @@
           "pe-construction",
           "pe-comprehensive-management"
         ],
-        "note": "04a・07a。通信講座 技術士Lock-On へ誘導（note fine_takumi296 と同一主体）"
+        "note": "04a・07a。通信講座 技術士Lock-On へ誘導（note fine_takumi296 と同一主体）",
+        "entity": "takumi-lockon"
       },
       {
         "handle": "UCaX_vHnFzw4iVOhTjvPtP5A",
@@ -1250,7 +1259,8 @@
       { "handle": "human-academy", "label": "ヒューマンアカデミー", "exams": ["civil-construction-1"], "note": "総合スクールの通信講座" },
       { "handle": "nosen", "label": "能セン", "exams": ["civil-construction-1"], "note": "経験記述の添削だけを安く売る" },
       { "handle": "cic", "label": "CIC", "exams": ["civil-construction-1"], "note": "施工管理の専門スクールの Web 講座" },
-      { "handle": "tac", "label": "TAC", "exams": ["civil-construction-1"], "note": "資格スクールの大手。高価格の総合コース" }
+      { "handle": "tac", "label": "TAC", "exams": ["civil-construction-1"], "note": "資格スクールの大手。高価格の総合コース" },
+      { "handle": "lock-on", "label": "技術士Lock-On（匠習作）", "exams": ["pe-construction", "pe-comprehensive-management"], "note": "技術士二次の通信講座。添削は受講生だけが買える。ブログ・YouTube・X・note から LINE へ誘導する", "entity": "takumi-lockon" }
     ]
   }
 }
