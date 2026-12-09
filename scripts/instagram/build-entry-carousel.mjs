@@ -13,7 +13,7 @@ import sharp from 'sharp';
 import { basename, dirname, join, resolve } from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import { spawnSync } from 'node:child_process';
-import { REPO_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
+import { REPO_ROOT, DESIGN_TOKENS_ROOT, FONTS_ROOT } from '../lib/repository-paths.mjs';
 import { readJson } from '../lib/json-io.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
@@ -28,7 +28,7 @@ const brand = colors.brand.presets[colors.brand.active];
 const popTheme = readJson(DESIGN_TOKENS_ROOT, 'note-cover-tokens.json').exams['civil-1'];
 const font = 'Hiragino Sans, Noto Sans CJK JP, Noto Sans JP, sans-serif';
 // CI（Ubuntu）には日本語フォントが無いので、同梱の Noto Sans JP を測定に読み込ませる
-const FONT_FILE = join(REPO_ROOT, 'scripts/assets/fonts/NotoSansJP-Bold.ttf');
+const FONT_FILE = join(FONTS_ROOT, 'NotoSansJP-Bold.ttf');
 const RESVG_FONT = { font: { loadSystemFonts: true, fontFiles: existsSync(FONT_FILE) ? [FONT_FILE] : [] } };
 const CTA = 'プロフィールのリンク→資格の入口';
 const types = {
