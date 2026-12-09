@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "channel": "instagram",
+  "exam": "civil-construction-1",
+  "publications": [
+    {
+      "id": "civil-construction-1/c1-kw-entry-w01-meaning/instagram.carousel",
+      "work": "c1-kw-entry-w01-meaning",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-1/keyword-packs/entry-w01-meaning",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c1-start-2027"
+    },
+    {
+      "id": "civil-construction-1/c1-kw-entry-w01-meaning/instagram.reel",
+      "work": "c1-kw-entry-w01-meaning",
+      "account": "instagram:main",
+      "format": "reel",
+      "legacyKey": "civil-1/keyword-packs/entry-w01-meaning",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/reels/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c1-start-2027"
+    }
+  ]
+}
