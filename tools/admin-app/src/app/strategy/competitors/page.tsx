@@ -1,8 +1,11 @@
+import Link from 'next/link';
 import { DataTable, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import SectionTabs from '@/components/SectionTabs';
+import CompetitorEntityPanel from '@/components/competitor-entity-panel';
+import { COURSE_COLUMNS, courseRow } from '@/components/competitor-courses';
 import CompetitorPositionsPanel from '@/components/competitor-positions-panel';
-import { loadCompetitorView, loadCourseView, type CompetitorRow, type CourseRow } from '@/lib/competitors';
+import { entityIdResolver, loadCompetitorEntity, loadCompetitorView, loadCourseView, type CompetitorRow } from '@/lib/competitors';
 import { loadPositionView } from '@/lib/competitor-positions';
 import { num, yen } from '@/lib/format';
 
@@ -35,18 +38,7 @@ const COLUMNS: DataTableColumn[] = [
   { key: 'rating', label: '評価', num: true },
 ];
 
-const COURSE_COLUMNS: DataTableColumn[] = [
-  { key: 'label', label: '講座', wrap: true },
-  { key: 'exams', label: '資格', wrap: true },
-  { key: 'price', label: '最低価格', num: true },
-  { key: 'offers', label: 'コース', wrap: true, sortable: false },
-  { key: 'scope', label: '範囲', wrap: true, sortable: false },
-  { key: 'onPass', label: '合格時', wrap: true, sortable: false },
-  { key: 'onFail', label: '不合格時', wrap: true, sortable: false },
-  { key: 'source', label: '出典', sortable: false },
-];
-
-function ChannelNav({ current }: { current: 'coconala' | 'courses' | 'positions' }) {
+function ChannelNav({ current }: { current?: 'coconala' | 'courses' | 'positions' }) {
   return (
     <FilterBar className="mb-2!">
       <FilterChip active={current === 'positions'} href="/strategy/competitors?channel=positions">資格別の立ち位置</FilterChip>
@@ -59,6 +51,7 @@ function ChannelNav({ current }: { current: 'coconala' | 'courses' | 'positions'
 function CoursesView({ handle, examLabels }: { handle?: string; examLabels: Record<string, string> }) {
   const view = loadCourseView();
   const rows = view.rows.filter((r) => !handle || r.handle === handle);
+  const entityId = entityIdResolver();
   return (
     <>
       <PageHead title="競合" sub={view.observedDate ? `観測 ${md(view.observedDate)}` : undefined} />
@@ -66,39 +59,24 @@ function CoursesView({ handle, examLabels }: { handle?: string; examLabels: Reco
       <ChannelNav current="courses" />
       {handle && <FilterBar className="mb-3!"><FilterChip href="/strategy/competitors?channel=courses">すべて {view.rows.length}</FilterChip></FilterBar>}
       {view.reading && <p className="mb-3 text-sm">{view.reading}</p>}
-      <DataTable columns={COURSE_COLUMNS} rows={rows.map((r) => courseRow(r, examLabels))} pageSize={50} />
+      <DataTable columns={COURSE_COLUMNS} rows={rows.map((r) => courseRow(r, examLabels, entityId('courses', r.handle)))} pageSize={50} />
     </>
   );
 }
 
-function courseRow(r: CourseRow, examLabels: Record<string, string>): DataTableRow {
-  const small = (t: string | null) => <span className="text-xs">{t ?? '記載なし'}</span>;
-  const exams = r.exams.map((e) => examLabels[e] ?? e).join('・');
-  return {
-    id: r.handle,
-    values: { label: r.label, exams, price: Math.min(...r.offers.map((o) => o.priceYen)), offers: null, scope: r.scope, onPass: r.onPass, onFail: r.onFail, source: null },
-    cells: {
-      exams: <span className="text-xs">{exams}</span>,
-      price: yen(Math.min(...r.offers.map((o) => o.priceYen))),
-      offers: (
-        <span className="flex flex-col text-xs">
-          {r.offers.map((o) => <span key={o.name} className="whitespace-nowrap">{o.name} {yen(o.priceYen)}{o.orMore ? '〜' : ''}</span>)}
-        </span>
-      ),
-      scope: small(r.scope),
-      onPass: small(r.onPass),
-      onFail: small(r.onFail),
-      source: (
-        <a href={r.sourceUrl} target="_blank" rel="noreferrer" className="text-xs">
-          {r.sourceKind === 'official' ? '公式' : '比較記事'}
-        </a>
-      ),
-    },
-  };
-}
-
-export default async function CompetitorsPage({ searchParams }: { searchParams: Promise<{ exam?: string; channel?: string; handle?: string; position?: string }> }) {
-  const { exam, channel, handle, position } = await searchParams;
+export default async function CompetitorsPage({ searchParams }: { searchParams: Promise<{ exam?: string; channel?: string; handle?: string; position?: string; entity?: string }> }) {
+  const { exam, channel, handle, position, entity } = await searchParams;
+  if (entity) {
+    const entityView = loadCompetitorEntity(entity);
+    return (
+      <>
+        <PageHead title="競合" sub={entityView?.label ?? entity} />
+        <SectionTabs set="market" current="/strategy/competitors" />
+        <ChannelNav />
+        <CompetitorEntityPanel view={entityView} examLabels={loadCompetitorView().examLabels} />
+      </>
+    );
+  }
   if (channel === 'positions') {
     return (
       <>
@@ -114,6 +92,7 @@ export default async function CompetitorsPage({ searchParams }: { searchParams: 
   const exams = [...new Set(view.rows.flatMap((r) => r.exams))].sort((a, b) =>
     (view.examLabels[a] ?? a).localeCompare(view.examLabels[b] ?? b, 'ja'),
   );
+  const entityId = entityIdResolver();
   const rows = view.rows
     .filter((r) => (!exam || r.exams.includes(exam)) && (!handle || r.handle === handle))
     .sort((a, b) => (b.revenueYen ?? -1) - (a.revenueYen ?? -1));
@@ -143,8 +122,8 @@ export default async function CompetitorsPage({ searchParams }: { searchParams: 
         <DataTable
           columns={COLUMNS}
           rows={[
-            ...(!handle && (!exam || view.self.exams.includes(exam)) ? [toRow(view.self, view.examLabels, true)] : []),
-            ...rows.map((r) => toRow(r, view.examLabels)),
+            ...(!handle && (!exam || view.self.exams.includes(exam)) ? [toRow(view.self, view.examLabels, undefined, true)] : []),
+            ...rows.map((r) => toRow(r, view.examLabels, entityId('coconala', r.handle))),
           ]}
           pageSize={100}
         />
@@ -154,7 +133,7 @@ export default async function CompetitorsPage({ searchParams }: { searchParams: 
 }
 
 /** 自社の行は太字（先頭に置く。他の行と同じ列・同じ並べ替え）。 */
-function toRow(r: CompetitorRow, examLabels: Record<string, string>, self?: boolean): DataTableRow {
+function toRow(r: CompetitorRow, examLabels: Record<string, string>, entityId?: string, self?: boolean): DataTableRow {
   const bold = (node: React.ReactNode) => (self ? <span className="font-semibold">{node}</span> : node);
   const exams = r.exams.map((e) => examLabels[e] ?? e).join('・');
   return {
@@ -180,6 +159,7 @@ function toRow(r: CompetitorRow, examLabels: Record<string, string>, self?: bool
           <DetailSheet trigger={r.label} title={r.label}>
             <DetailText title="変化" items={r.changes} />
             <a href={`https://coconala.com/users/${r.handle}`} target="_blank" rel="noreferrer">ココナラのページ</a>
+            {entityId && <Link href={`/strategy/competitors?entity=${encodeURIComponent(entityId)}`}>この相手のすべて</Link>}
           </DetailSheet>
         ),
       ),

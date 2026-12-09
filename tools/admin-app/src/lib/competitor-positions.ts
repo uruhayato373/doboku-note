@@ -2,6 +2,7 @@ import { examPresence, loadCompetitorPositionsAudit, positionLabel, rivalFacts, 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { readDataset } from '../../../../scripts/lib/dataset-io.mjs';
+import { competitorEntityId } from '../../../../scripts/lib/competitor-entities.mjs';
 import { findRepoRoot } from './repo-root';
 
 export type PositionRow = {
@@ -9,7 +10,7 @@ export type PositionRow = {
   label: string;
   summary: string;
   reviewedOn: string;
-  rivals: { channel: string; label: string; holds: string; facts: string; date: string }[];
+  rivals: { channel: string; entity: string; label: string; holds: string; facts: string; date: string }[];
   stances: { stage: string; text: string; why: string; state: string; probe: string; slots: number }[];
   avoid: { text: string; why: string }[];
   limits: string[];
@@ -86,7 +87,8 @@ export function slotReader(root: string, plan: { entries: unknown[] }) {
 export function loadPositionView(): PositionView {
   const { ledger, tracked, market, scan, snapshots, plan, registry, audit, planAudit } = loadCompetitorPositionsAudit(findRepoRoot());
   const slots = [...plan.slots, ...plan.channels.x.slots, ...plan.channels.instagram.slots];
-  const labelOf = (channel: string, handle: string) => tracked[channel]?.competitors?.find((c: { handle: string }) => c.handle === handle)?.label ?? handle;
+  const rowOf = (channel: string, handle: string) => tracked[channel]?.competitors?.find((c: { handle: string }) => c.handle === handle);
+  const labelOf = (channel: string, handle: string) => rowOf(channel, handle)?.label ?? handle;
   const rows: PositionRow[] = (ledger.positions as LedgerPosition[]).map((p) => ({
     id: p.id,
     label: positionLabel(p, registry),
@@ -97,7 +99,7 @@ export function loadPositionView(): PositionView {
     rivals: p.rivals.map((r) => {
       const facts = rivalFacts(r, snapshots);
       const presence = examPresence(r, p.exams, market, scan);
-      return { channel: CHANNEL_LABEL[r.channel] ?? r.channel, label: labelOf(r.channel, r.handle), holds: r.holds, facts: [presence, facts.text].filter(Boolean).join(' ／ '), date: facts.date ?? '—' };
+      return { channel: CHANNEL_LABEL[r.channel] ?? r.channel, entity: competitorEntityId(r.channel, rowOf(r.channel, r.handle) ?? { handle: r.handle }), label: labelOf(r.channel, r.handle), holds: r.holds, facts: [presence, facts.text].filter(Boolean).join(' ／ '), date: facts.date ?? '—' };
     }),
     stances: p.stances.map((a) => ({
       stage: a.stage,

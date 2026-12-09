@@ -1,9 +1,10 @@
+import Link from 'next/link';
 import { DataTable, DetailText, FilterBar, FilterChip, type DataTableCol, toDataTable } from '@/components/admin';
 import { STANCE_STATE, type PositionRow, type PositionView } from '@/lib/competitor-positions';
 
 const RIVAL_COLUMNS: DataTableCol<PositionRow['rivals'][number]>[] = [
   { key: 'channel', label: 'チャネル' },
-  { key: 'label', label: '相手', wrap: true },
+  { key: 'label', label: '相手', wrap: true, render: (r) => <Link href={`/strategy/competitors?entity=${encodeURIComponent(r.entity)}`}>{r.label}</Link> },
   { key: 'holds', label: '押さえている所', wrap: true, sortable: false },
   { key: 'facts', label: '実測', wrap: true, sortable: false },
   { key: 'date', label: '取得日' },

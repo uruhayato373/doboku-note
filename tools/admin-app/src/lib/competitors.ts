@@ -1,6 +1,8 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { readLatest } from '../../../../scripts/lib/dataset-io.mjs';
+import { readDataset, readLatest } from '../../../../scripts/lib/dataset-io.mjs';
+import { competitorEntityId, groupCompetitorEntities } from '../../../../scripts/lib/competitor-entities.mjs';
+import { loadCompetitorPositionsAudit, positionLabel, rivalFacts } from '../../../../scripts/lib/competitor-positions.mjs';
 import { datasetFiles, datasetPath } from '../../../../scripts/lib/datasets.mjs';
 import { listedCoconalaServices } from '../../../../src/lib/coconala-services';
 import { findRepoRoot } from './repo-root';
@@ -211,4 +213,114 @@ export type CourseView = { observedDate: string | null; reading: string | null; 
 export function loadCourseView(): CourseView {
   const latest = readLatest(findRepoRoot(), 'courses.competitors')?.data as { observedDate: string; reading: string; competitors: CourseRow[] } | undefined;
   return { observedDate: latest?.observedDate ?? null, reading: latest?.reading ?? null, rows: latest?.competitors ?? [] };
+}
+
+// ---- 1 社ページ（?entity=）。同じ相手のチャネルをまたぐアカウントを束ね、観測・立ち位置・文書を並べる ----
+
+export type EntityAccount = {
+  channel: string;
+  channelLabel: string;
+  handle: string;
+  label: string;
+  url: string | null;
+  /** 最新の取得物の日付。未取得は null */
+  date: string | null;
+  state: 'measured' | 'missing' | 'failed';
+  /** 最新の取得物からの数字（講座は offers で別に出す） */
+  facts: string;
+  /** 前回の取得からの変化（取得物の drift） */
+  changes: string[];
+  /** 講座の企業の観測（courses のときだけ） */
+  course: CourseRow | null;
+};
+export type EntityPosition = { id: string; label: string; channelLabel: string; holds: string };
+export type EntityView = {
+  id: string;
+  label: string;
+  exams: string[];
+  accounts: EntityAccount[];
+  positions: EntityPosition[];
+  docs: string[];
+};
+
+/** 競合の調査の文書の置き場（docs/reviews/competitors/README.md の決まり） */
+const COMPETITOR_DOC_DIRS = ['docs/reviews/competitors', 'docs/marketing', 'docs/strategy'];
+
+const ENTITY_CHANNEL_LABEL: Record<string, string> = { note: 'note', youtube: 'YouTube', x: 'X', instagram: 'Instagram', coconala: 'ココナラ', courses: '講座' };
+
+function accountUrl(channel: string, handle: string, course: CourseRow | null): string | null {
+  switch (channel) {
+    case 'note': return `https://note.com/${handle}`;
+    case 'youtube': return `https://www.youtube.com/channel/${handle}`;
+    case 'x': return `https://x.com/${handle}`;
+    case 'instagram': return `https://www.instagram.com/${handle}/`;
+    case 'coconala': return `https://coconala.com/users/${handle}`;
+    case 'courses': return course?.sourceUrl ?? null;
+    default: return null;
+  }
+}
+
+/** 相手の id（competitors.json の entity、無ければ `<チャネル>:<handle>`）から 1 社ページの表示モデルを作る。無ければ null */
+export function loadCompetitorEntity(id: string): EntityView | null {
+  const { ledger, tracked, snapshots, registry } = loadCompetitorPositionsAudit(findRepoRoot());
+  const entity = (groupCompetitorEntities(tracked) as { id: string; label: string; exams: string[]; accounts: { channel: string; handle: string; label: string }[] }[]).find((e) => e.id === id);
+  if (!entity) return null;
+  const qualifications = (registry as { qualifications: { id: string; label: string }[] }).qualifications;
+  const courses = loadCourseView();
+  const mine = new Set(entity.accounts.map((a) => `${a.channel}:${a.handle}`));
+
+  const accounts: EntityAccount[] = entity.accounts.map((a) => {
+    const course = a.channel === 'courses' ? (courses.rows.find((r) => r.handle === a.handle) ?? null) : null;
+    const snap = (snapshots as Record<string, { date: string; data: { drift?: { handle: string; detail?: string; type: string }[] } }>)[a.channel];
+    const f = rivalFacts(a, snapshots) as { date: string | null; state: EntityAccount['state']; text: string };
+    const measured = a.channel === 'courses' ? (course ? 'measured' : 'missing') : f.state;
+    return {
+      channel: a.channel,
+      channelLabel: ENTITY_CHANNEL_LABEL[a.channel] ?? a.channel,
+      handle: a.handle,
+      label: a.label,
+      url: accountUrl(a.channel, a.handle, course),
+      date: a.channel === 'courses' ? (course ? courses.observedDate : null) : f.date,
+      state: measured,
+      facts: a.channel === 'courses' ? (course ? '' : '未取得') : f.text.replace(/^全体: /, ''),
+      changes: (snap?.data.drift ?? []).filter((d) => d.handle === a.handle).map((d) => d.detail ?? d.type),
+      course,
+    };
+  });
+
+  type Ledger = { positions: { id: string; exams: string[]; topic?: string; read: string[]; rivals: { channel: string; handle: string; holds: string }[]; stances: { evidence?: string[] }[] }[] };
+  const positions: EntityPosition[] = [];
+  const docs = new Set<string>();
+  for (const p of (ledger as Ledger).positions) {
+    const hits = p.rivals.filter((r) => mine.has(`${r.channel}:${r.handle}`));
+    if (!hits.length) continue;
+    for (const r of hits) positions.push({ id: p.id, label: positionLabel(p, registry) as string, channelLabel: ENTITY_CHANNEL_LABEL[r.channel] ?? r.channel, holds: r.holds });
+    for (const d of [...p.read, ...p.stances.flatMap((s) => s.evidence ?? [])]) docs.add(d.replace(/:\d+$/, ''));
+  }
+  // 立ち位置に入っていない相手も、調査の文書が handle を書いていれば結ぶ
+  const root = findRepoRoot();
+  for (const dir of COMPETITOR_DOC_DIRS) {
+    for (const name of readdirSync(join(root, dir)).filter((n) => n.endsWith('.md'))) {
+      const text = readFileSync(join(root, dir, name), 'utf8');
+      if (entity.accounts.some((a) => text.includes(a.handle))) docs.add(`${dir}/${name}`);
+    }
+  }
+
+  return {
+    id: entity.id,
+    label: entity.label,
+    exams: entity.exams.map((e) => qualifications.find((q) => q.id === e)?.label ?? e),
+    accounts,
+    positions,
+    docs: [...docs].filter((d) => d.startsWith('docs/')).sort(),
+  };
+}
+
+/** (チャネル, handle) から 1 社ページの id を引く。追跡リストに無ければ `<チャネル>:<handle>` */
+export function entityIdResolver(): (channel: string, handle: string) => string {
+  const tracked = readDataset(findRepoRoot(), 'config.competitors') as Record<string, { competitors?: { handle: string; entity?: string }[] }>;
+  return (channel, handle) => {
+    const row = tracked[channel]?.competitors?.find((c) => c.handle === handle);
+    return competitorEntityId(channel, row ?? { handle });
+  };
 }
