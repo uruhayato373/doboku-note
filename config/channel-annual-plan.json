@@ -1375,12 +1375,19 @@
       "operation": {
         "status": "active",
         "since": "2026-12-09",
-        "note": "運営者決定によりig-c1-start-2027の型①・⑤を各3本、週1本×6週だけ試行する。他の枠・リールは保留を継続。6本後は次の承認まで予約を増やさない。詳細はdocs/marketing/12_Instagram戦略_資格の入口.md"
+        "note": "運営者決定によりig-c1-start-2027の型①・⑤を各3組（カルーセル＋リール）、週1組×6週だけ試行する。他の枠・リールは保留を継続。6組後は次の承認まで予約を増やさない。詳細はdocs/marketing/12_Instagram戦略_資格の入口.md"
       },
       "enforceFrom": "2026-12-01",
       "weeklyMax": 1,
       "peakWeeklyMax": 2,
       "peaks": [
+        {
+          "window": {
+            "from": "2026-12",
+            "to": "2027-01"
+          },
+          "why": "資格の入口の試行。毎週カルーセルとリールを1組で出す（2026-12-09決定）"
+        },
         {
           "window": {
             "from": "2027-05",
@@ -1438,6 +1445,20 @@
             "docs/marketing/05_動画コンテンツ運用設計.md"
           ],
           "decision": "DN-1006"
+        },
+        {
+          "id": "ig-reel-from-carousel",
+          "label": "カルーセルから作るPOPリール",
+          "status": "trial",
+          "role": "attract",
+          "ctaKinds": [
+            "links-hub"
+          ],
+          "publicationFormat": "reel",
+          "evidence": [
+            "docs/marketing/12_Instagram戦略_資格の入口.md"
+          ],
+          "decision": "2026-12-09 運営者決定（資格の入口6組）"
         }
       ],
       "slots": [
@@ -1445,7 +1466,8 @@
           "id": "ig-c1-start-2027",
           "exam": "civil-construction-1",
           "formats": [
-            "ig-carousel-zukai"
+            "ig-carousel-zukai",
+            "ig-reel-from-carousel"
           ],
           "title": "2級から1級へ・資格の入口6週試行",
           "stance": "civil-start",
@@ -1461,7 +1483,7 @@
             "kind": "links-hub",
             "targets": []
           },
-          "count": 6,
+          "count": 12,
           "salesMax": 0,
           "parents": [
             "c1-start-2027"
@@ -1480,7 +1502,7 @@
             "status": "accepted",
             "packs": [],
             "products": [],
-            "make": "型①この資格、何のために取る？と型⑤受けようと思った週にすることを各3本。公開資料をもとに各6枚のカルーセルを制作する",
+            "make": "型①この資格、何のために取る？と型⑤受けようと思った週にすることを各3組。公開資料をもとに各6枚のカルーセルと、同じPOP表紙・本文から作る無音リールを1組にする",
             "angles": [
               "howto",
               "conclusion"

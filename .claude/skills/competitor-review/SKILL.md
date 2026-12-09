@@ -11,7 +11,7 @@ domain: strategy
 
 競合の**公開データ（価格/品揃え/フォロワー/更新頻度/エンゲージ）を再取得**し、前回スナップショットからの変化を起点に差別化ポジションを再評価する。四半期サイクル。note / ココナラの機械取得は土曜の Mac の収集（weekly-collect の `competitors` 段・四半期の最初の土曜だけ）が行い（旧 `competitor-scan.yml` は 2026-10-26 に外した・Instagram は SNS 保留で取らない）、本スキルは取得済みデータの意味評価を担う。X と YouTube は `npm run check-competitor-scan-due` が DUE を返したとき、または重要な競合の動きを察知したときに手動取得から回す。
 
-`--platform note|x|ig|coconala|youtube|all`（既定 all。講座の企業は手順の中の目視の項）。**誰を追跡するか**の正本は `config/competitors.json`（取得元ごとの枠）（`exams` は `qualification-registry.json` の資格 id・`npm run check-qualification-market` が検査）、**資格ごとの混み具合**の正本は市場スキャン（`data/analysis/qualification-market/*.json`・検索語とタイトル条件は `market-scan.json`）で、並べて見るのは `npm run qualification-market`／管理画面 戦略＞資格と市場＞展開の判断。文章の真実源: 価格/品揃え軸=[06_販売チャネル競合分析.md](../../../docs/strategy/06_販売チャネル競合分析.md)、コンテンツ型/エンゲージ軸=[競合調査（資格別）](../../../docs/reviews/competitors/README.md) の SNS競合節。
+`--platform note|x|ig|coconala|youtube|all`（既定 all。講座の企業は手順の中の目視の項）。**誰を追跡するか**の正本は `config/competitors.json`（取得元ごとの枠）（`exams` は `qualification-registry.json` の資格 id・`npm run check-qualification-market` が検査）、**資格ごとの混み具合**の正本は市場スキャン（`data/analysis/qualification-market/*.json`・検索語とタイトル条件は `market-scan.json`）で、並べて見るのは `npm run qualification-market`／管理画面 戦略＞資格と市場＞展開の判断。数字は取得データ `data/<チャネル>/competitors/`（講座の企業は `data/courses/competitors/`）だけが持ち、文書は経緯と読み取りだけ（置き場の決まりは [競合調査（資格別）](../../../docs/reviews/competitors/README.md) の「扱う軸と境界」）。読み取りの文書: 価格・品揃え=[06_販売チャネル競合分析.md](../../../docs/strategy/06_販売チャネル競合分析.md)、コンテンツ型・エンゲージ=[2026-07_SNS.md](../../../docs/reviews/competitors/2026-07_SNS.md)。1 社ごとの見え方は管理画面「戦略 > 競合」の 1 社ページ。
 
 ## 手順
 
@@ -60,8 +60,8 @@ npm run scout-youtube-competitors               # YouTube（追跡チャンネ�
 
 どちらの出力も `config/competitor-positions.json` の差分案に統一されている。
 
-- 入力: `npm run competitor-position`（現在の立ち位置と実測）、各チャネルの `snapshot.json`（`drift[]` を起点に）、資格ごとの混み具合 `npm run qualification-market -- --json`、参照 09・07・`src/lib/note-magazines.ts`・`src/lib/coconala-services.ts`（自社実価格）
-- 出力: 観点別の評価＋**`competitor-positions.json` の差分案**（§5・文章の修正案ではない。09・07 の文章に波及する節は節番号だけ）
+- 入力: `npm run competitor-position`（現在の立ち位置と実測）、各チャネルの `snapshot.json`（`drift[]` を起点に）、資格ごとの混み具合 `npm run qualification-market -- --json`、参照 06_販売チャネル競合分析.md・2026-07_SNS.md・`src/lib/note-magazines.ts`・`src/lib/coconala-services.ts`（自社実価格）
+- 出力: 観点別の評価＋**`competitor-positions.json` の差分案**（§5・文章の修正案ではない。06・2026-07_SNS.md の文章に波及する節は節番号だけ）
 - audit-only（取得・価格変更・doc への直接書込みはしない）
 
 ### 3. 反映（ユーザー承認 → 親が適用）
@@ -69,7 +69,7 @@ npm run scout-youtube-competitors               # YouTube（追跡チャンネ�
 - **資格ごとの結論は `config/competitor-positions.json` へ入れる**（文書へ写さない）。取得で数字が変わっただけなら、読み直して `reviewedOn` を更新する。主張が変わったら `rivals`・`avoid`・`stances`・`limits` を直す
 - 適用後に `npm run check-competitor-positions` を通す。市場の検索で目立つ相手の見落とし、空きの主張の崩れ、文章への観測値の写し、年間の枠の参照切れで止まる
 - 検索語が足りない主張は `config/market-scan.json` の `probeKeywords` に足して `npm run scan-qualification-market -- --qualification <id>` で取り直す
-- analyst の差分案を**ユーザーに提示**し、承認を得てから親が該当 doc（価格/品揃え→09・エンゲージ/コンテンツ型→07）を Edit で更新
+- analyst の差分案を**ユーザーに提示**し、承認を得てから親が適用する。結論は `competitor-positions.json`、観測は `data/`、文書（06・2026-07_SNS.md など）には経緯と読み取りだけを書き、数字は写さない（README の決まり）
 - **鉄則（現物照合）**: 自社価格を書くときは `note-magazines.ts`/`coconala-services.ts` を Read して file:line で裏取り。裏取りできない主張は confidence:low か「未確認」
 
 ## 安全弁（チャネル別）
