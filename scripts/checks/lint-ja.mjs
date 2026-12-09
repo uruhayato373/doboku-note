@@ -14,6 +14,7 @@
 //   node scripts/checks/lint-ja.mjs --staged   # pre-commit / CI 用（staged の content/site/**/*.mdx のみ・違反で exit 1）
 //   node scripts/checks/lint-ja.mjs --all      # 全件 report（content/site/**/*.mdx・違反があっても exit 0）
 //   node scripts/checks/lint-ja.mjs --files a.mdx b.mdx  # 指定した MDX だけ（staged と同じ判定・違反で exit 1。コミット前に作業中の記事を確かめる）
+//   node scripts/checks/lint-ja.mjs --fix --files a.mdx  # 機械修正（prh・全角英数）を当ててから検査する。過去問の公式問題の逐語は直さない（DN-1419。`npx textlint --fix` は問題文の原文まで書き換えるので使わない）
 //
 // npm run lint:ja — 日本語校正（textlint + prh）。staged の content/site/**\/*.mdx だけの表記ゆれ・全角英数を検出（pre-commit と quality:audit:ci に同梱・DN-0239）。辞書は prh.yml、ルール定義は .textlintrc.json。過去問（技術士一次・建設部門・総監・土木の第1次/第2次検定・1級土木 二次の分野別過去問・測量士）の公式問題の逐語と、解説で選択肢の原文を引いた部分は対象外（`scripts/lib/official-question-text.mjs`。lint-mdx-mobile の 15-x と同じ判定）
 //
@@ -22,10 +23,12 @@
 // node scripts/checks/lint-ja.mjs --files <a.mdx> … — 指定した MDX だけを staged と同じ判定で検査（違反で exit 1）。コミット前・サブエージェントの自己確認用（stage できない担当でも pre-commit と同じ結果を見られる）
 
 import { execFileSync, spawnSync } from 'node:child_process';
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join, relative, resolve, sep } from 'node:path';
 import { createRequire } from 'node:module';
-import { hasOfficialQuestionMark, officialTextRanges } from '../lib/official-question-text.mjs';
+import { hasOfficialQuestionMark, officialTextRanges, restoreOfficialText } from '../lib/official-question-text.mjs';
+import { readMdxFile, writeMdxFile } from '../lib/mdx-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
 
@@ -92,6 +95,40 @@ const scope = inCi ? `CI・${process.env.REGISTRY_BASE} との差分` : mode;
 if (files.length === 0) {
   console.log(`[lint-ja --${mode}] 対象 0 件（${scope} に該当する MDX の変更なし）`);
   __exit(0);
+}
+
+// --fix: 機械修正（prh・全角英数）を当て、過去問ページの公式問題の逐語だけは修正前に戻す（DN-1419）。
+// `npx textlint --fix` を直に当てると問題文の原文の表記まで書き換わる。修正を当てたあと、下の検査で残りを出す。
+if (__argv.includes('--fix')) {
+  if (mode === 'all') {
+    console.error('[lint-ja --fix] --all とは併用しない（--files か --staged の対象だけを直す）');
+    __exit(2);
+  }
+  const tmp = mkdtempSync(join(tmpdir(), 'lint-ja-fix-'));
+  try {
+    for (const file of files) {
+      const abs = resolve(ROOT, file);
+      const { raw, eol } = readMdxFile(abs);
+      const work = join(tmp, 'article.mdx');
+      writeFileSync(work, raw);
+      const r = spawnSync(process.execPath, [TEXTLINT_BIN, '--config', join(ROOT, '.textlintrc.json'), '--fix', work], { cwd: ROOT, encoding: 'utf8' });
+      if (r.status === null || r.error) {
+        console.error(`[lint-ja --fix] 実行不成立: ${file} ${r.error ? r.error.message : (r.stderr || '').slice(0, 300)}`);
+        __exit(2);
+      }
+      const merged = restoreOfficialText(raw, readFileSync(work, 'utf8'));
+      if (merged === null) {
+        console.error(`[lint-ja --fix] 行数が変わり公式問題の範囲を戻せないため書かない: ${file}`);
+        __exit(2);
+      }
+      if (merged !== raw) {
+        writeMdxFile(abs, merged, eol);
+        console.log(`[lint-ja --fix] 直した: ${file}`);
+      }
+    }
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
 }
 
 // 全件（1,280+ファイル）を1プロセスへ一括投入すると textlint 子プロセスが
@@ -173,7 +210,7 @@ if (failedBatches > 0) {
 
 if ((mode === 'staged' || mode === 'files') && totalErrors > 0) {
   console.error(
-    `\n[lint-ja --${mode}] ${totalErrors} 件の表記ゆれ/校正指摘があります。'npx textlint --fix <file>' で機械修正可能な項目は自動修正されます。`,
+    `\n[lint-ja --${mode}] ${totalErrors} 件の表記ゆれ/校正指摘があります。機械修正できる項目は 'node scripts/checks/lint-ja.mjs --fix --files <file>' で直す（'npx textlint --fix' は過去問の問題文の原文まで書き換えるので使わない・DN-1419）。`,
   );
   __exit(1);
 }
