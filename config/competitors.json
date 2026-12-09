@@ -1302,7 +1302,8 @@
       { "handle": "nosen", "label": "能セン", "exams": ["civil-construction-1"], "note": "経験記述の添削だけを安く売る" },
       { "handle": "cic", "label": "CIC", "exams": ["civil-construction-1"], "note": "施工管理の専門スクールの Web 講座" },
       { "handle": "tac", "label": "TAC", "exams": ["civil-construction-1"], "note": "資格スクールの大手。高価格の総合コース" },
-      { "handle": "lock-on", "label": "技術士Lock-On（匠習作）", "exams": ["pe-construction", "pe-comprehensive-management"], "note": "技術士二次の通信講座。添削は受講生だけが買える。ブログ・YouTube・X・note から LINE へ誘導する", "entity": "takumi-lockon" }
+      { "handle": "lock-on", "label": "技術士Lock-On（匠習作）", "exams": ["pe-construction", "pe-comprehensive-management"], "note": "技術士二次の通信講座。添削は受講生だけが買える。ブログ・YouTube・X・note から LINE へ誘導する", "entity": "takumi-lockon" },
+      { "handle": "gijutsusha-kyoshitsu", "label": "技術者の教室（資格対策アプリ）", "exams": ["pe-first-stage", "pe-construction", "pe-environment", "pe-water-supply", "rccm", "assistant-surveyor"], "note": "ブラウザで動く資格対策アプリ。鍵は note の販売記事で買う。YouTube の公式リンクにある問題集サイト", "entity": "gijutsusha-kyoshitsu" }
     ]
   }
 }

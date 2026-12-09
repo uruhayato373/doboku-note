@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "observedDate": "2026-12-09",
-  "method": "公式ページの目視。自動取得はしていない。技術士Lock-On は 2026-12-09 に観測した。ほかの 7 社は 2026-11-05 の観測を引き継いでおり、この日には見直していない。",
+  "method": "公式ページの目視。自動取得はしていない。技術士Lock-On と技術者の教室は 2026-12-09 に観測した。ほかの 7 社は 2026-11-05 の観測を引き継いでおり、この日には見直していない。",
   "reading": "「合格するまで払い切り」の講座は無い。作業の上限は題数 × シーズンで決め、不合格は延長・翌年割引で次の年の客にし、合格時の返金で合格体験記（信用）を買っている。 技術士Lock-On は添削を受講生にしか売らず、受講料に質問と面談を含めて伴走で囲い込む。",
   "competitors": [
     {
@@ -206,6 +206,80 @@
         }
       ],
       "scope": "期間は試験の年の 10 月末まで。質問はチャットで無制限、Zoom の 1 対 1 面談、2〜6 月の毎週のライブ講座、動画 100 本超。添削は 9/1 から試験前日まで受付、返却は最長 36 時間。模擬口頭は Zoom 55 分",
+      "onPass": null,
+      "onFail": null
+    },
+    {
+      "handle": "gijutsusha-kyoshitsu",
+      "label": "技術者の教室（資格対策アプリ）",
+      "exams": [
+        "pe-first-stage",
+        "pe-construction",
+        "pe-environment",
+        "pe-water-supply",
+        "rccm",
+        "assistant-surveyor"
+      ],
+      "sourceKind": "official",
+      "sourceUrl": "https://gijutsusha-kyoshitsu.netlify.app/",
+      "offers": [
+        {
+          "name": "測量士補",
+          "priceYen": 1200,
+          "orMore": false
+        },
+        {
+          "name": "技術士一次 基礎・適性",
+          "priceYen": 1200,
+          "orMore": false
+        },
+        {
+          "name": "技術士一次 建設部門",
+          "priceYen": 1000,
+          "orMore": false
+        },
+        {
+          "name": "技術士一次 環境部門",
+          "priceYen": 1000,
+          "orMore": false
+        },
+        {
+          "name": "技術士一次 機械部門",
+          "priceYen": 1000,
+          "orMore": false
+        },
+        {
+          "name": "技術士一次 電気電子部門",
+          "priceYen": 1000,
+          "orMore": false
+        },
+        {
+          "name": "技術士一次 上下水道部門",
+          "priceYen": 1000,
+          "orMore": false
+        },
+        {
+          "name": "RCCM 問題Ⅱ",
+          "priceYen": 1000,
+          "orMore": false
+        },
+        {
+          "name": "RCCM 問題Ⅳ 河川砂防",
+          "priceYen": 1200,
+          "orMore": false
+        },
+        {
+          "name": "RCCM 問題Ⅳ 鋼構造",
+          "priceYen": 1200,
+          "orMore": false
+        },
+        {
+          "name": "RCCM 問題Ⅳ 道路",
+          "priceYen": 1200,
+          "orMore": false
+        }
+      ],
+      "scope": "アプリごとの買い切り（税込）。鍵は note の販売記事で買う。想定問題・過去問・模擬試験・重要キーワード・弱点分析。登録なしで 10 問とキーワード 10 語を試せる。技術士二次の口頭試験のアプリもあるが、ページに価格の記載が無い",
       "onPass": null,
       "onFail": null
     }
