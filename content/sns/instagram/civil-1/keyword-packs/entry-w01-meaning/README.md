@@ -15,6 +15,6 @@ node --test tests/instagram-entry-carousel.test.mjs
 
 各枚の `source` と `sources[].section` を対応させた。一次情報は名称・版または確認日を記録し、サイト記事は `kind: guide` として「詳しくは」に表示する。問い・行動の提案は編集上の提案であり、効果を実測した主張ではない。合格・昇給・転職成功の保証、架空の体験談、待遇の数値は含めない。
 
-CTA先は `content/site/civil-construction-1/guide-market-value/article.mdx`。ストーリーのcampaignは `ig-entry-w01`、contentは `story-w01`。固定CTAは見本に合わせ、6枚目で「1級土木→無料で学ぶ→受験ガイド」と補足する。プロフィールとストーリーの外部実表示は未確認。
+CTA先（ストーリーのリンク）は `content/site/civil-construction-1/guide-engineer-assignment/article.mdx`（監理技術者の配置の話に合わせ 2026-12-09 に market-value から変更）。ストーリーのcampaignは `ig-entry-w01`、contentは `story-w01`。固定CTAは見本に合わせ、6枚目で「1級土木→無料で学ぶ→受験ガイド」と補足する。プロフィールとストーリーの外部実表示は未確認。
 
 確認日：2026-12-09。描画・目視の記録は今回の `06-summary.md`・`06-factcheck.md` を参照。
