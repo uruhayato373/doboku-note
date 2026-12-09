@@ -10,8 +10,17 @@
       "format": "carousel",
       "legacyKey": "civil-1/keyword-packs/entry-w01-meaning",
       "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/carousel/caption.txt",
-      "status": "draft",
-      "planSlot": "ig-c1-start-2027"
+      "status": "scheduled",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2026-12-15T20:30:00+09:00",
+      "approval": {
+        "by": "user",
+        "contentSha256": null,
+        "grandfathered": true
+      },
+      "platform": {
+        "privacy": "scheduled"
+      }
     },
     {
       "id": "civil-construction-1/c1-kw-entry-w01-meaning/instagram.reel",
@@ -20,8 +29,17 @@
       "format": "reel",
       "legacyKey": "civil-1/keyword-packs/entry-w01-meaning",
       "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/reels/caption.txt",
-      "status": "draft",
-      "planSlot": "ig-c1-start-2027"
+      "status": "scheduled",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2026-12-17T20:30:00+09:00",
+      "approval": {
+        "by": "user",
+        "contentSha256": null,
+        "grandfathered": true
+      },
+      "platform": {
+        "privacy": "scheduled"
+      }
     }
   ]
 }
