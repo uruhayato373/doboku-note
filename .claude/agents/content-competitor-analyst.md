@@ -20,7 +20,7 @@ target: competitor-content
 - Instagram: `data/instagram/competitors/` の最新（`npm run ci-data -- latest instagram.competitors`）。取れるのはフォロワー/フォロー/投稿数まで（個別投稿のエンゲージは未対応）。SNS 保留中は取っていないので日付を添えて読む
 - YouTube（動画の中身）: `data/youtube/competitors/` の最新（`npm run ci-data -- latest youtube.competitors`。チャンネルごとの通常動画100本の再生・尺の区分・題名の語ごとの再生中央値。drift は subscribers と new-videos）。自社の同じ物差しは `data/youtube/own-videos/` の最新、動画の型と採否は `config/youtube-formats.json`
 - 資格ごとの混み具合: `npm run qualification-market -- --json`（市場スキャン `data/analysis/qualification-market/*.json` と `competitors.json` の youtube の登録者数。親が実行して渡す）
-- 真実源: `docs/reviews/competitors/README.md`（SNS 競合節＝伸びている型・差別化示唆）、`docs/marketing/05a_YouTube競合分析_*`・`07a_*`・`07c_*`・`08a_*`・`09a_*`
+- 真実源: `docs/reviews/competitors/README.md`（SNS 競合節＝伸びている型・差別化示唆）、`docs/marketing/04a_YouTube競合分析_技術士総監_2026-06.md`・`06a_YouTube競合分析_土木施工管理技士_2026-09.md`・`06c_YouTube競合動画の画面分析_2026-10.md`・`07a_YouTube競合分析_技術士建設部門_2026-09.md`・`08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md`
 
 ## 資格ごとの立ち位置（必須）
 
@@ -62,7 +62,7 @@ target: competitor-content
 ### 4. 未確認 / 要追加取得
 ```
 
-confidence（high/mid/low）を付け、推定は「推定」と明示。反映先は SNS 競合節（`## SNS 競合（X / Instagram / YouTube）`）で、価格・品揃え軸（09）と混同しない。
+confidence（high/mid/low）を付け、推定は「推定」と明示。反映先は SNS 競合節（`## SNS 競合（X / Instagram / YouTube）`）で、価格・品揃え軸（06_販売チャネル競合分析.md）と混同しない。
 
 ## 担当外
 
