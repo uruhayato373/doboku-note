@@ -16,7 +16,7 @@ MDX コンテンツを書く・編集するときの詳細ルール集。
 演習データ（`public/quiz/*.json`）・`public/llms*.txt`・頻出論点の CSV は git で追跡しない生成物（DN-0804・2026-10-21）。本番の build と E2E は先に refresh-indexes を回して作り、手元では `npm run refresh-indexes`（演習データは `npm run dev` の predev でも作る）。commit に含めなくてよい。
 
 **書き終えたときの決定的ゲート**（2026-10-06・サブエージェントの整形が pre-commit で 67 件止まった）:
-- `npx textlint <file>` を 0 件にする。pre-commit の `lint-ja --staged` は**ファイル全体**を見るので、触っていない既存行の全角数字・prh も commit を止める。`--fix` は prh と全角数字を直すが、送り仮名の置換が動詞の活用（〜ります・〜て）に当たっていないか diff を見る
+- `npx textlint <file>` を 0 件にする。pre-commit の `lint-ja --staged` は**ファイル全体**を見るので、触っていない既存行の全角数字・prh も commit を止める。機械修正は `node scripts/checks/lint-ja.mjs --fix --files <file>`（prh と全角数字を直し、過去問の公式問題の逐語は直さない。`npx textlint --fix` は問題文の原文まで書き換えるので過去問ページに当てない・DN-1419）。送り仮名の置換が動詞の活用（〜ります・〜て）に当たっていないか diff を見る
 - 表→箇条書き・長文の分割など構造だけを変えた編集は `npm run check-mdx-facts -- <file>` で数値と「」の語の減少 0 を確かめる（減少が説明できるなら commit に理由を書く）
 - サブエージェントに MDX の整形を任せるときは、この 2 つと `node scripts/checks/lint-mdx-mobile.mjs <file>` の結果を受入れ条件として依頼文に書く
 

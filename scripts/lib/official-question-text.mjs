@@ -91,3 +91,28 @@ export function blankOfficialQuestionLines(lines, marked) {
   // 見出し行は残す（文体検査が節の区切りに使う）
   return official.size === 0 ? lines : lines.map((line, i) => (official.has(i + 1) && !/^#{1,6}\s/.test(line) ? '' : line));
 }
+
+/**
+ * 機械修正（textlint --fix）の結果から、公式問題の逐語の範囲だけを修正前に戻す（DN-1419）。
+ * 2026-12-08: 技術士一次 5 部門の取り込みで全文に `textlint --fix` を当て、prh が問題文の表記
+ * （「組み合わせ」「か所」など）を書き換えた。検査（lint-ja）は範囲を外していたが、修正は外していなかった。
+ * 行全体が原文の行は修正前の行、解説の引用行は引用部分（先頭〜桁）が修正前と同じときだけ残りの修正を採る。
+ * @param {string} original 修正前の全文
+ * @param {string} fixed 修正後の全文
+ * @returns {string | null} 戻した全文。行数が変わっていて対応が取れなければ null
+ */
+export function restoreOfficialText(original, fixed) {
+  if (!hasOfficialQuestionMark(original)) return fixed;
+  const before = original.split(/\r?\n/);
+  const after = fixed.split(/\r?\n/);
+  if (before.length !== after.length) return null;
+  const ranges = officialTextRanges(original);
+  return after
+    .map((line, i) => {
+      const end = ranges.get(i + 1);
+      if (end === undefined) return line;
+      if (end === Infinity) return before[i];
+      return line.slice(0, end) === before[i].slice(0, end) ? line : before[i];
+    })
+    .join('\n');
+}
