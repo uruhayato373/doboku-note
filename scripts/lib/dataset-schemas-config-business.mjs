@@ -9,6 +9,7 @@
 import { z } from 'zod';
 import { jstDate, month, yen, flag, uniqueBy, BUSINESS_CHANNELS, METRIC_SUPPLIES } from './dataset-schema-parts.mjs';
 import { KINDLE_STATUSES, KINDLE_PLAN_ACTIONS } from './kindle-catalog.mjs';
+import { loneEntities } from './competitor-entities.mjs';
 
 /** 資格・ファミリー・テーマなどの id（英小文字・数字・ハイフン） */
 const QID = z.string().regex(/^[a-z0-9][a-z0-9-]*$/, '英小文字・数字・ハイフンだけ');
@@ -307,6 +308,11 @@ const competitorSlot = z
             label: text,
             exams: z.array(QID).min(1).describe('競合する資格 id（qualification-registry.json）'),
             note: text.describe('性格（何者か・導線・同一主体）だけを書く。価格・件数・日付などの観測値は data/ の実測へ（tests/competitors-notes.test.mjs）'),
+            entity: z
+              .string()
+              .regex(/^[a-z0-9-]+$/, '小文字・数字・ハイフン')
+              .optional()
+              .describe('同じ相手がチャネルをまたぐときに各行へ同じ値を書く（scripts/lib/competitor-entities.mjs が束ねる）。単独の相手には書かない'),
           })
           .strict(),
       )
@@ -327,6 +333,9 @@ export const ConfigCompetitors = z
     courses: competitorSlot.describe('講座の企業。観測は台帳 courses.competitors'),
   })
   .strict()
+  .superRefine((c, ctx) => {
+    for (const id of loneEntities(c)) flag(ctx, [], `entity ${id} が 1 行にしか無い（束ねる相手が無い。付け忘れか綴り違い）`);
+  })
   .meta({ title: '競合の追跡リスト' });
 
 // ---- 資格ごとの競合の立ち位置（config/competitor-positions.json） --------------------------------
