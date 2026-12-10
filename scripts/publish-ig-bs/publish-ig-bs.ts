@@ -35,7 +35,7 @@
  * 引数:
  *   <pack>            content/sns/instagram 配下のパスか、絶対/相対パス。
  *                     carousel/img/*.png + carousel/caption.txt を含むディレクトリ（img/ caption.txt 直下も可）
- *   --schedule <dt>   予約日時 JST（YYYY-MM-DDTHH:MM）。Meta 制約: 約20分後〜カルーセル75日／リール29日先
+ *   --schedule <dt>   予約日時 JST（YYYY-MM-DDTHH:MM）。Meta 制約: 約20分後〜今日から29日後の日付まで（カルーセル・リール共通）
  *   --now             予約せず即時公開（fail-safe が緩むため非推奨。明示時のみ）
  *   --dry-run         予約確定の手前で停止しスクショ（実投稿しない）
  *   --pause           schedule ステップ手前で page.pause()（Inspector でセレクタ採取）
@@ -50,13 +50,15 @@ import { uploadInstagramImagesInOrder } from "../lib/instagram-image-upload.mjs"
 import { leanContextOptions } from "../lib/playwright-launch.mjs";
 import { IG_HANDLE } from "../lib/site-identity.mjs";
 import { jstClock } from "../lib/jst-date.mjs";
+import { checkConfirmationText, checkDateReadback, jstScheduleParts, scheduleRangeError } from "../lib/ig-schedule-date.mjs";
 import { escapeRegExp } from "../lib/regexp-escape.mjs";
 import { REPO_ROOT as PROJECT_ROOT } from "../lib/repository-paths.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 
 // ─── 設定 ─────────────────────────────────────────────
 const IG_DIR = path.join(PROJECT_ROOT, "content/sns/instagram");
-const PROFILE_DIR = resolveProfileDir("instagram", { cwd: PROJECT_ROOT, repoRoot: PROJECT_ROOT });
+// ログインの profile は起動時に引く（CI では引くだけで AUTH_CI_NO_LOGIN を投げるため、引数の検査より前に引かない）
+const profileDir = (): string => resolveProfileDir("instagram", { cwd: PROJECT_ROOT, repoRoot: PROJECT_ROOT });
 const DEBUG_DIR = path.join(PROJECT_ROOT, ".local/playwright-ig-bs-debug");
 
 const IG_CAPTION_LIMIT = 2200; // Instagram キャプション上限（文字数）
@@ -634,17 +636,49 @@ async function fillCaption(page: Page, caption: string): Promise<boolean> {
   return true;
 }
 
+// ─── 日付欄の読み戻し（DN-1422）──────────────────────────
+// 日付欄は受け付けない日付（約 1 か月より先）を無言で捨て、既定の「明日」のまま残す。
+// 入力後・確定直前に表示値を読み戻し、指定日と違えば止める（--dry-run でも同じ所で止まる）。
+async function verifyDateFields(page: Page, when: Date): Promise<boolean> {
+  const inputs = SEL.dateInputs(page);
+  const n = await inputs.count();
+  const values: string[] = [];
+  for (let i = 0; i < n; i++) values.push(await inputs.nth(i).inputValue().catch(() => ""));
+  const check = checkDateReadback(jstScheduleParts(when).date, values);
+  if (check.ok) return true;
+  console.error(`🚨 日付欄が指定日を受け付けていません（指定 ${check.expected} / 表示 ${values.join(", ") || "なし"}）— 中止`);
+  console.error("   Business Suite の日付欄は約 1 か月より先を受け付けません。近い日付になってから予約してください。");
+  await shot(page, "schedule-date-rejected");
+  return false;
+}
+
+// 確定後の画面に出た予約日時を指定と照合する。違えば台帳へ書かずに止める。
+async function verifyConfirmedDate(page: Page, when: Date, text: string): Promise<boolean> {
+  const check = checkConfirmationText(text, when);
+  if (check.status === "match") {
+    console.log(`📅 確定画面の日時を照合 OK（${check.expected}）`);
+    return true;
+  }
+  if (check.status === "unverified") {
+    console.log(`⚠️  確定画面に日時の表示が無く照合できません（入力欄の読み戻しは一致）。プランナーで ${check.expected} を確かめてください`);
+    return true;
+  }
+  console.error(`🚨 確定画面の日時が指定と違います（指定 ${check.expected} / 画面 ${check.found.join(", ")}）— 台帳へ書きません`);
+  console.error("   Business Suite の予約済み一覧から誤った日時の投稿を削除してください。");
+  await shot(page, "schedule-date-mismatch");
+  return false;
+}
+
+const bodyText = (page: Page): Promise<string> => page.locator("body").innerText().catch(() => "");
+
 // ─── 日付・時刻欄の入力（カルーセル/リール 共通。2026-06-09 実測ウィジェット）──
 //   日付: input[placeholder="yyyy/mm/dd"]（複数あれば全て＝FB/IG 両行）
 //   時/分: role="spinbutton"。値は .value ではなく aria-valuenow（ゼロ埋め無し "8"）。
 //          keyboard.type で設定し aria-valuenow を parseInt 比較で検証＋リトライ（分が既定値のまま残る事故対策）。
 async function fillDateTimeFields(page: Page, when: Date): Promise<boolean> {
-  const yyyy = when.getFullYear();
-  const mm = String(when.getMonth() + 1).padStart(2, "0");
-  const dd = String(when.getDate()).padStart(2, "0");
-  const HH = String(when.getHours()).padStart(2, "0");
-  const MM = String(when.getMinutes()).padStart(2, "0");
-  const dateStr = `${yyyy}/${mm}/${dd}`;
+  const parts = jstScheduleParts(when);
+  const [HH, MM] = parts.time.split(":");
+  const dateStr = parts.field;
 
   const dateInputs = SEL.dateInputs(page);
   const dCount = await dateInputs.count();
@@ -663,6 +697,7 @@ async function fillDateTimeFields(page: Page, when: Date): Promise<boolean> {
     await page.keyboard.press("Escape").catch(() => {}); // カレンダーポップを閉じる
     await page.waitForTimeout(300);
   }
+  if (!(await verifyDateFields(page, when))) return false;
 
   const fillVerified = async (el: Locator, value: string, label: string): Promise<boolean> => {
     const target = parseInt(value, 10);
@@ -697,6 +732,7 @@ async function fillDateTimeFields(page: Page, when: Date): Promise<boolean> {
   }
 
   await page.waitForTimeout(500);
+  if (!(await verifyDateFields(page, when))) return false;
   await shot(page, "schedule-filled");
   console.log(`🗓  予約日時セット: ${dateStr} ${HH}:${MM}（日付欄 ${dCount} 個）`);
   return true;
@@ -769,6 +805,7 @@ async function publish(page: Page, pack: Pack, when: Date | null, keepFb: boolea
       return true;
     }
 
+    if (!(await verifyDateFields(page, when))) return false;
     const btn = await firstVisible([SEL.scheduleConfirm(page)], 5000);
     if (!btn) {
       console.error("🚨 予約確定ボタン「日時を指定」が見つかりません");
@@ -801,6 +838,7 @@ async function publish(page: Page, pack: Pack, when: Date | null, keepFb: boolea
       await shot(page, "schedule-not-saved");
       return false;
     }
+    const confirmText = await bodyText(page);
     // アップセルモーダルが出ていれば「後で」で閉じる
     const later = await firstVisible([
       page.getByRole("button", { name: "後で" }),
@@ -810,9 +848,10 @@ async function publish(page: Page, pack: Pack, when: Date | null, keepFb: boolea
       await clickResilient(later);
       await page.waitForTimeout(800);
     }
+    await shot(page, "scheduled-done");
+    if (!(await verifyConfirmedDate(page, when, `${confirmText}\n${await bodyText(page)}`))) return false;
 
     console.log("✅ 予約投稿 完了（要・実体確認: プランナーで予約キューを目視）");
-    await shot(page, "scheduled-done");
     return true;
   }
 
@@ -1068,7 +1107,7 @@ async function setReelCover(page: Page, coverPath: string | null): Promise<boole
 }
 
 // 予約後の成功モーダルを検知して「後で」で閉じる（カルーセルと共通の出し分けに対応）
-async function awaitSuccessAndDismiss(page: Page): Promise<boolean> {
+async function awaitSuccessAndDismiss(page: Page, texts: string[] = []): Promise<boolean> {
   const successModal = async (): Promise<boolean> => {
     const t = await page
       .getByText(/日時が指定されました|時間を節約|別の投稿を日時指定|予約しました|スケジュール(し|され)|投稿を予約|シェアされました|Scheduled/i)
@@ -1083,6 +1122,7 @@ async function awaitSuccessAndDismiss(page: Page): Promise<boolean> {
     await page.waitForTimeout(500);
     if (await successModal()) { done = true; console.log("📅 予約成功モーダルを検出"); break; }
   }
+  texts.push(await bodyText(page));
   if (!done) {
     // Metaは予約自体を受理してプランナーへ反映した後も、作成画面を「しばらくお待ちください」
     // のまま返さないことがある（2026-09-04に2件連続でプランナー実体を確認）。
@@ -1158,6 +1198,7 @@ async function publishReel(page: Page, pack: Pack, when: Date | null, keepFb: bo
       await shot(page, "dry-run-reel-scheduled-ready");
       return true;
     }
+    if (!(await verifyDateFields(page, when))) return false;
     const btn = await firstVisible([SEL.reelScheduleConfirm(page)], 5000);
     if (!btn) {
       console.error("🚨 確定ボタン「公開日時を指定」が見つかりません");
@@ -1165,13 +1206,16 @@ async function publishReel(page: Page, pack: Pack, when: Date | null, keepFb: bo
       return false;
     }
     await clickResilient(btn);
-    if (!(await awaitSuccessAndDismiss(page))) {
+    const texts: string[] = [];
+    if (!(await awaitSuccessAndDismiss(page, texts))) {
       console.error("🚨 リール予約の成功を確認できません");
       await shot(page, "reel-schedule-not-saved");
       return false;
     }
-    console.log("✅ リール予約 完了（要・実体確認: プランナーで予約キューを目視）");
     await shot(page, "reel-scheduled-done");
+    texts.push(await bodyText(page));
+    if (!(await verifyConfirmedDate(page, when, texts.join("\n")))) return false;
+    console.log("✅ リール予約 完了（要・実体確認: プランナーで予約キューを目視）");
     return true;
   }
 
@@ -1273,17 +1317,12 @@ function parseArgs(): Cli {
     process.exit(1);
   }
 
-  // Meta 予約制約（2026-09-04 実画面）:
-  // カルーセルは最大75日先、リールは最大29日先。
+  // Meta 予約制約（2026-12-10 実測・DN-1422）: 20 分後〜今日から 29 日後の日付まで。
+  // それより先は日付欄が無言で既定日に戻るため、ブラウザを開く前に止める。
   if (when) {
-    const diffMin = (when.getTime() - Date.now()) / 60000;
-    if (diffMin < 20) {
-      console.error(`🚨 予約は最低 20 分後（Meta 制約）。指定は ${Math.round(diffMin)} 分後`);
-      process.exit(1);
-    }
-    const maxDays = reel ? 29 : 75;
-    if (diffMin > maxDays * 24 * 60) {
-      console.error(`🚨 ${reel ? "リール" : "カルーセル"}予約は最大 ${maxDays} 日先（Meta 制約）`);
+    const rangeError = scheduleRangeError(when);
+    if (rangeError) {
+      console.error(`🚨 ${rangeError}`);
       process.exit(1);
     }
   }
@@ -1293,6 +1332,7 @@ function parseArgs(): Cli {
 
 // ─── メイン ────────────────────────────────────────────
 async function launch(): Promise<{ context: BrowserContext; page: Page }> {
+  const PROFILE_DIR = profileDir();
   if (!fs.existsSync(PROFILE_DIR)) fs.mkdirSync(PROFILE_DIR, { recursive: true });
   const context = await chromium.launchPersistentContext(PROFILE_DIR, leanContextOptions({
     headless: false,
@@ -1331,10 +1371,10 @@ async function main() {
         throw new Error("batch item は packArg と schedule(YYYY-MM-DDTHH:MM) が必須です");
       }
       const when = new Date(`${item.schedule}+09:00`);
-      const diffMin = (when.getTime() - Date.now()) / 60000;
       const kind = item.kind ?? "reel";
       if (!["carousel", "reel"].includes(kind)) throw new Error("batch kind が不正です");
-      if (diffMin < 20 || diffMin > (kind === "reel" ? 29 : 75) * 24 * 60) throw new Error(`batch 予約範囲外: ${item.schedule}`);
+      const rangeError = scheduleRangeError(when);
+      if (rangeError) throw new Error(`batch 予約範囲外: ${item.schedule}（${rangeError}）`);
       return { pack: loadPack(item.packArg, kind), when };
     });
     await preflightLedger(prepared);

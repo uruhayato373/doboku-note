@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T02:00:00.000Z",
+  "updated_at": "2026-12-10T10:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -12215,6 +12215,52 @@
           "date": "2026-12-08T09:00:00.000Z",
           "action": "start",
           "summary": "DN-1404・DN-1323 の処置として記録。本番反映は次の deploy。"
+        }
+      ]
+    },
+    {
+      "id": "EXP-076",
+      "title": "過去問を持つ資格トップ 4 本（1級・2級土木・測量士・総監）の題名を「過去問一覧｜年度・問数」にし、「資格名 過去問」の検索の入口にする",
+      "hypothesis": "題名が「過去問一覧｜年度・問数」の資格トップ（主任技士・技術士一次）は「資格名 過去問」で上位に出る。題名が資格名だけの 4 本は過去問を収録しているのに検索語と合わず、表示されていない",
+      "target_metric": "4 ページの GSC の表示回数（主）。クリックと順位は補助",
+      "target_delta": "本番反映の後 28 日で、4 ページ合計の表示が前 28 日（126）の 2 倍以上。総監のトップ（7.9 位・クリック 11）の順位が 3 位以上下がったら総監だけ題名を戻す。1級・2級土木は試験期外（一次は 6〜7 月）なので、表示が増えなくても 2027-06 に読み直す",
+      "status": "running",
+      "created_at": "2026-12-10",
+      "started_at": "2026-12-10",
+      "next_check_date": "2027-01-21",
+      "updated_at": "2026-12-10T10:00:00.000Z",
+      "actions": [
+        "src/config/categories.json の 4 資格に seoTitle を追加し、説明に収録年度と問数を記載（PR #1916）。1級土木 18 年度分・1,743 問／2級土木 18 回分・1,128 問／測量士・測量士補 令和4〜8年度・計 280 問／総監 平成21〜令和8年度・択一 720 問（本文の見出しを数えた値）",
+        "コンクリート技士・診断士は演習がオリジナル問題なので対象外（過去問と書かない）"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-10",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-06.json の 2026-11-05〜12-02（ページ別）: /exam/civil-construction-1 クリック 0・表示 29・12.1 位 / /exam/civil-construction-2 0・15・11.8 位 / /exam/surveyor 0・3・39.7 位 / /exam/pe-comprehensive-management 11・79・7.9 位。合計 クリック 11・表示 126。比較の目安: /exam/concrete-chief-engineer 446・1,668・4.6 位（「コンクリート主任技士 過去問」は 2.2 位・228 クリック）"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.impressions",
+        "scope": {
+          "pages": [
+            "/exam/civil-construction-1",
+            "/exam/civil-construction-2",
+            "/exam/surveyor",
+            "/exam/pe-comprehensive-management"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 1.0,
+        "minVolume": 100
+      },
+      "history": [
+        {
+          "date": "2026-12-10T10:00:00.000Z",
+          "action": "start",
+          "summary": "GSC の資格トップの比較から記録。PR #1916（develop 向け）。本番反映は次の deploy で、判定日はその 28 日後＋遅れ 7 日を見込んで 2027-01-21。"
         }
       ]
     }

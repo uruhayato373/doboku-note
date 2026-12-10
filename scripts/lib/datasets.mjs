@@ -227,6 +227,7 @@ export const DATASETS = [
   d('x.own-posts', 'data/x/own-posts/{date}.json', 'series', 'sns', '自分の X 投稿の反応', { retain: { family: 'x', keepAll: true }, schema: 'XOwnPosts' }),
   d('x.reposted', 'data/x/reposted.json', 'ledger', 'sns', 'X で引用リポストした投稿', { schema: 'XReposted' }),
   d('x.reply-log', 'data/x/reply-log.json', 'ledger', 'sns', 'X の返信の送信記録（相手はハッシュのみ）', { schema: 'XReplyLog' }),
+  d('x.bookmarks', 'data/x/bookmarks.json', 'ledger', 'sns', 'X でブックマークした投稿の判定（相手はハッシュ・原本は Drive）', { schema: 'XBookmarks' }),
   d('x.competitors', 'data/x/competitors/{date}.json', 'series', 'strategy', 'X の競合アカウント（全社の通常実行だけ）', { retain: { family: 'competitors', keepAll: true }, freshness: { warnDays: 90 }, schema: 'XCompetitors' }),
   // Instagram・YouTube
   d('instagram.competitors', 'data/instagram/competitors/{date}.json', 'series', 'strategy', 'Instagram の競合アカウント（全社の通常実行だけ）', { retain: { family: 'competitors', keepAll: true }, freshness: { warnDays: 90 }, schema: 'InstagramCompetitors' }),

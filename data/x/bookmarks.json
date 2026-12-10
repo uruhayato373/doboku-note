@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "_doc": "X でブックマークした投稿の判定。収集は scripts/x/x-bookmarks-collect.mjs（土曜の収集の段 x-bookmarks）、判定は /x-bookmarks。リポジトリは公開なので相手はハッシュ、本文・画像・リンク先は Drive vault の driveFolder にだけ置く。",
+  "bookmarks": []
+}

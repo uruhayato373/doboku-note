@@ -68,6 +68,8 @@
 
 
 
+
+
 ### [DN-1384] 基準書を国交省版の正本・番号の URL にした変更を本番に出したあと、旧 URL の着地と検索の変化を確かめる
 タグ: [インフラ・計測] [領域:サイト] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-03]
 
@@ -221,58 +223,34 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1423] Kindle s-02-r0405 の EPUB に変換されていない数式が残り、手元の quality:audit:ci が落ちる
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-10]
+
+要約: 手元の scripts/kindle-dist/s-02-r0405.epub（2026-12-04 作成・Git 管理外）で check-kindle-format が R7（chap-02.xhtml に変換されていない数式 $…$ が本文として残る）を出し、手元の quality:audit:ci が fail 1 になる。
+起点: 2026-12-10、develop へ直接 push する前の quality:audit:ci（pass 142 / fail 1）。CI の develop は成功している（EPUB は Git に無く CI では検査されない）。
+やること: (1) s-02-r0405 の chap-02 の原稿で数式が変換されない箇所を特定する。(2) 原稿か変換を直して EPUB を作り直す。(3) KDP に提出済みの巻なら差し替えが要るかを確かめる。
+完了条件: npm run check-kindle-format が 5/5 PASS。
 
 
-### [DN-1418] 技術士 建設部門 土質及び基礎の設問ページ（R07・R08）を道路と同じ型で作る
-タグ: [領域:サイト] [時期:2026-12] [種類:制作] [起票:2026-12-08]
+### [DN-1421] Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する
+タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-12-09]
 
-**起点**: DN-1061 の判断（2026-12-08・運営者「今広げる」）。道路の設問ページ 16 本（R07・R08、11/10 公開）は公開 3 週で表示約 260・クリック約 13・平均順位 4〜9 位で、用語の検索（設計基準交通量・連携協力道路制度など）から入っている。科目の年度ページの表示（GSC 11/05〜12/02）は 土質及び基礎 が 299・クリック 21 で、道路（434）と同じ水準。
-
-**やること**:
-1. `node scripts/content/pe-question-pages.mjs scaffold --year r07 --subject geotechnical --write` と `--year r08` で骨組みを作る（published: false）。
-2. 道路の 16 本と同じ型で、論点の解説・問われていること・観点・失点を書く。`node scripts/content/pe-question-pages.mjs claims --year <年度> --subject geotechnical` で出た照合が要る文は一次資料で確かめる。書き終えたページから published: true。
-3. `npm run check-pe-question-pages`・`npm run refresh-indexes` を通して develop へ。
-
-**完了条件**: 土質及び基礎の R07・R08 の設問ページが公開され、check-pe-question-pages が通っている。公開日をこのカードに書く。
+2026-12-09 にiPhoneミラーリングで文字だけの旧版ストーリーを出し、ハイライト「はじめに」を作ったが、フィードに資格の入口の投稿がまだ無いのとPOP版でないため、運営者の判断で全部削除した。
+- 作り直し: content/sns/instagram/highlights/ のカバー5枚・ストーリー14枚を先生POP版にする（1級土木はW1〜W6の表紙を流用、総監・建設部門・RCCMは新規。Codexに依頼）。
+- 登録の時期: W1カルーセル公開（2026-12-15 20:30）以降。W1のストーリーを先に出し、ハイライトは1日1資格。
+- 既存ハイライト「技術士総監」は差し替えか残すかをこのとき決める。
+- 手順と罠: memory reference_iphone_mirroring_instagram（文字入力は全画面操作・削除メニューは落ち着いてから押す）。
+- 完了条件: dobokunotecom のプロフィールにPOP版ハイライト5本（はじめに・1級土木・技術士 建設部門・技術士 総監・RCCM）が並び、各ストーリーのリンクスタンプが stories.json の URL と一致する。
 
 
-### [DN-1417] 技術士 建設部門 施工計画、施工設備及び積算の設問ページ（R07・R08）を道路と同じ型で作る
-タグ: [領域:サイト] [時期:2026-12] [種類:制作] [起票:2026-12-08]
-
-**起点**: DN-1061 の判断（2026-12-08・運営者「今広げる」）。道路の設問ページ 16 本（R07・R08、11/10 公開）は公開 3 週で表示約 260・クリック約 13・平均順位 4〜9 位で、用語の検索（設計基準交通量・連携協力道路制度など）から入っている。科目の年度ページの表示（GSC 11/05〜12/02）は 施工計画、施工設備及び積算 が 440・クリック 34 で、道路（434）と同じ水準。
-
-**やること**:
-1. `node scripts/content/pe-question-pages.mjs scaffold --year r07 --subject construction-planning --write` と `--year r08` で骨組みを作る（published: false）。
-2. 道路の 16 本と同じ型で、論点の解説・問われていること・観点・失点を書く。`node scripts/content/pe-question-pages.mjs claims --year <年度> --subject construction-planning` で出た照合が要る文は一次資料で確かめる。書き終えたページから published: true。
-3. `npm run check-pe-question-pages`・`npm run refresh-indexes` を通して develop へ。
-
-**完了条件**: 施工計画、施工設備及び積算の R07・R08 の設問ページが公開され、check-pe-question-pages が通っている。公開日をこのカードに書く。
 
 
-### [DN-1416] 技術士 建設部門 河川、砂防及び海岸・海洋の設問ページ（R07・R08）を道路と同じ型で作る
-タグ: [領域:サイト] [時期:2026-12] [種類:制作] [起票:2026-12-08]
-
-**起点**: DN-1061 の判断（2026-12-08・運営者「今広げる」）。道路の設問ページ 16 本（R07・R08、11/10 公開）は公開 3 週で表示約 260・クリック約 13・平均順位 4〜9 位で、用語の検索（設計基準交通量・連携協力道路制度など）から入っている。科目の年度ページの表示（GSC 11/05〜12/02）は 河川、砂防及び海岸・海洋 が 468・クリック 15 で、道路（434）と同じ水準。
-
-**やること**:
-1. `node scripts/content/pe-question-pages.mjs scaffold --year r07 --subject river-coast --write` と `--year r08` で骨組みを作る（published: false）。
-2. 道路の 16 本と同じ型で、論点の解説・問われていること・観点・失点を書く。`node scripts/content/pe-question-pages.mjs claims --year <年度> --subject river-coast` で出た照合が要る文は一次資料で確かめる。書き終えたページから published: true。
-3. `npm run check-pe-question-pages`・`npm run refresh-indexes` を通して develop へ。
-
-**完了条件**: 河川、砂防及び海岸・海洋の R07・R08 の設問ページが公開され、check-pe-question-pages が通っている。公開日をこのカードに書く。
 
 
-### [DN-1415] 技術士 建設部門 鋼構造及びコンクリートの設問ページ（R07・R08）を道路と同じ型で作る
-タグ: [領域:サイト] [時期:2026-12] [種類:制作] [起票:2026-12-08]
 
-**起点**: DN-1061 の判断（2026-12-08・運営者「今広げる」）。道路の設問ページ 16 本（R07・R08、11/10 公開）は公開 3 週で表示約 260・クリック約 13・平均順位 4〜9 位で、用語の検索（設計基準交通量・連携協力道路制度など）から入っている。科目の年度ページの表示（GSC 11/05〜12/02）は 鋼構造及びコンクリート が 474・クリック 33 で、道路（434）と同じ水準。
 
-**やること**:
-1. `node scripts/content/pe-question-pages.mjs scaffold --year r07 --subject steel-concrete --write` と `--year r08` で骨組みを作る（published: false）。
-2. 道路の 16 本と同じ型で、論点の解説・問われていること・観点・失点を書く。`node scripts/content/pe-question-pages.mjs claims --year <年度> --subject steel-concrete` で出た照合が要る文は一次資料で確かめる。書き終えたページから published: true。
-3. `npm run check-pe-question-pages`・`npm run refresh-indexes` を通して develop へ。
 
-**完了条件**: 鋼構造及びコンクリートの R07・R08 の設問ページが公開され、check-pe-question-pages が通っている。公開日をこのカードに書く。
+
 
 
 
