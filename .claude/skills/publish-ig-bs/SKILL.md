@@ -78,7 +78,7 @@ npx tsx scripts/publish-ig-bs/publish-ig-bs.ts post \
 | パラメータ | 必須 | 説明 |
 |---|---|---|
 | `post <pack>` | ✓ | パックのパス。`content/sns/instagram` 相対 or 絶対/プロジェクト相対。`carousel/img/*.png` + `carousel/caption.txt`（または直下 `img/` + `caption.txt`）を含むこと |
-| `--schedule <dt>` | ※ | 予約日時 JST（`YYYY-MM-DDTHH:MM`）。Meta 制約: 約20分後〜カルーセル75日先／リール29日先。`--now` と排他 |
+| `--schedule <dt>` | ※ | 予約日時 JST（`YYYY-MM-DDTHH:MM`）。Meta 制約: 約20分後〜今日から29日後の日付まで（カルーセル・リール共通・2026-12-10 実測）。それより先は日付欄が無言で既定日に戻るため CLI が止める。入力後と確定前に日付欄を読み戻し、確定画面の日時も照合してから台帳へ書く（DN-1422）。`--now` と排他 |
 | `--now` | ※ | 予約せず即時公開（fail-safe が緩むため非推奨。検証用） |
 | `--dry-run` | - | 確定の手前で停止しスクショ（**初回・セレクタ更新後は必須**） |
 | `--pause` | - | schedule 手前で `page.pause()`（Playwright Inspector でセレクタ採取） |
