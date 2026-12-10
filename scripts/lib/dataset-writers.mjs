@@ -50,6 +50,7 @@ export const WRITERS = {
   'coconala.market-research': ['script:coconala-research', 'automation:weekly-review'],
   'coconala.market-summary': ['script:coconala-research', 'automation:weekly-review'],
   'x.competitors': ['script:scout-x-competitors'],
+  'x.bookmarks': { writer: ['file:scripts/x/x-bookmarks-collect.mjs', 'automation:weekly-review', 'skill:x-bookmarks'], note: '未判定の行は収集（土曜の収集の段 x-bookmarks）、summary・kind・verdict・reason・destination・triagedAt は /x-bookmarks の判定' },
   'instagram.competitors': ['script:scout-ig-competitors'],
   'youtube.competitors': ['script:scout-youtube-competitors'],
   'business.measurement': {

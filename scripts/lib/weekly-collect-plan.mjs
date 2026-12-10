@@ -4,7 +4,7 @@
  * ログインが要る取得と書き込みは、土曜の週次レビュー（scripts/scheduled/weekly-review.sh）の前後でこの表の順に 1 本ずつ回す。
  * Claude Code の中（CLAUDECODE=1）では資格情報が読めないので、収集は必ず `claude -p` の外の bash から呼ぶ。
  * 前（pre）はレビューが読む記録、後（post）は時間がかかる照合と note への書き込み。
- * X・Instagram の段は SNS 保留中なので置かない（再開時に足す）。
+ * X・Instagram の投稿と反応の段は SNS 保留中なので置かない（再開時に足す）。X のブックマークの読み取り（x-bookmarks）だけは置く（2026-12-10・運営者の依頼）。
  *
  * 段の項目:
  *   id・title・phase（pre|post）・timeoutMin・browser（起動前にブラウザの空きを待つ）・selfCommits（自分で commit・push する）
@@ -240,6 +240,11 @@ export function buildStages({ today = todayJst(), kdpMonths = [], competitorScan
         argv: ['scripts/checks/check-note-public-view.mjs', '--api-only', '--out', `${NOTE_PUBLIC_VIEW_LOCAL_DIR}/report.json`],
         ok: [0], warn: [1], failPattern: '検査不成立',
       }],
+    },
+    {
+      // ブックマークの新しい分だけを読み、原本を Drive vault へ、未判定の行を台帳 x.bookmarks へ足す。判定は週次レビューの /x-bookmarks
+      id: 'x-bookmarks', phase: 'pre', title: 'X のブックマーク（新しい分）', timeoutMin: 30, browser: true,
+      commands: [{ argv: ['scripts/x/x-bookmarks-collect.mjs'] }],
     },
     {
       id: 'competitors', phase: 'pre', title: '競合の公開データ（四半期）', timeoutMin: 40, browser: true,

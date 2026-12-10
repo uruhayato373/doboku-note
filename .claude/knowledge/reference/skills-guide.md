@@ -18,7 +18,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 ## カテゴリ別クイックリファレンス
 
 <!-- generated:skills:start（npm run build-capability-index が書く。手で直さない） -->
-スキル 98 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
+スキル 99 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
 
 ### コンテンツ制作（authoring）
 
@@ -151,6 +151,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/routines` | ops | クラウドルーティンを一覧・監査する（重複・残骸 one-shot・平文シークレット・cron 衝突・無効）。新規作成前の重複確認にも使う。Use when user asks to [ルーティン一覧, ルーティン監査, routine 重複チェック, /routines]. |
 | `/weekly-improve` | strategy | 週次の計測→改善サイクル（GSC/GA4 取得→metrics-analyzer→/nsm-experiment→pending 再計測）を1コマンドで回す軽量オーケストレータ。Use when user asks to [週次改善, 改善ループ, 今週の改善候補, /weekly-improve]. |
 | `/weekly-review` | strategy | 前週の成果・KPI・学びを振り返るレビューを生成する。Use when user asks to [週次レビュー, 先週の振り返り, /weekly-review]. |
+| `/x-bookmarks` | sns | X（@doboku373）でブックマークした投稿を、土曜の収集が足した台帳 data/x/bookmarks.json の未判定の行から読み、採用・参考・対象外に判定して、採用は backlog の DN カードへ渡す。Use when user asks to [X のブックマークを整理, ブックマークを判定, ブックマーク台帳, /x-bookmarks]. |
 
 ### UI/UX（ui）
 
