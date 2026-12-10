@@ -1899,7 +1899,7 @@
       "format": "longform",
       "variant": "republish",
       "revisionOf": "pe-comprehensive-management/sokan-kojutsu-tachiba/youtube.longform",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-comprehensive-management/sokan-kojutsu-tachiba/youtube.revision-republish.json",
       "media": {
         "cover": "pe-comprehensive-management/sokan-kojutsu-tachiba/work/candidate-cover",
@@ -1964,11 +1964,12 @@
       "platform": {
         "id": "Eo_YxLM9mlg",
         "url": "https://www.youtube.com/watch?v=Eo_YxLM9mlg",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-comprehensive-management/sokan-kojutsu-tachiba/youtube.revision-republish.json"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-10T11:34:46.556Z"
+        },
+        "publishedAt": "2026-12-10T03:15:30.000Z"
       },
       "times": {
         "uploaded": "2026-11-25T05:11:21.837Z",
