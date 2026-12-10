@@ -728,6 +728,42 @@ export const XReposted = z
   .strict()
   .meta({ title: 'X の引用リポスト' });
 
+/**
+ * X のブックマーク台帳（data/x/bookmarks.json）。リポジトリは公開でブックマークは本人にしか見えないので、
+ * 相手はハッシュ・本文と画像とリンク先は Drive の driveFolder にだけ置く。判定は .claude/skills/x-bookmarks/SKILL.md
+ */
+const XBookmarkRow = z
+  .object({
+    id: z.string().regex(/^\d+$/),
+    authorHash: z.string().regex(/^[0-9a-f]{12}$/).describe('相手のハンドルのハッシュ（返信の台帳の userHash と同じ作り）'),
+    postedAt: z.string().nullable().describe('投稿の時刻（画面の time の datetime）'),
+    collectedWeek: z.string().regex(/^\d{4}-W\d{2}$/).describe('取り込んだ ISO 週（X はブックマークした日時を出さない）'),
+    driveFolder: z.string().regex(/^Xブックマーク\//).describe('Drive vault のルートからの相対パス'),
+    verdict: z.enum(['untriaged', 'adopt', 'reference', 'not-applicable']),
+    summary: z.string().min(10).optional().describe('自分の言葉で 1〜2 文。原文を写さない'),
+    kind: z.enum(['exam-content', 'product', 'sns-format', 'competitor', 'tool-technique', 'other']).optional(),
+    reason: z.string().min(5).optional(),
+    destination: z.object({ ledger: z.literal('backlog'), id: z.string().regex(/^DN-\d{4}$/) }).strict().optional(),
+    triagedAt: jstDate('判定日').optional(),
+  })
+  .strict()
+  .superRefine((b, ctx) => {
+    if (b.verdict === 'untriaged') return;
+    for (const k of ['summary', 'kind', 'reason', 'triagedAt']) {
+      if (b[k] === undefined) ctx.addIssue({ code: 'custom', path: [k], message: `判定した行（${b.verdict}）は ${k} が要る` });
+    }
+    if (b.verdict === 'adopt' && !b.destination) ctx.addIssue({ code: 'custom', path: ['destination'], message: 'adopt は渡し先（backlog の DN-ID）が要る' });
+  });
+
+export const XBookmarks = z
+  .object({
+    schemaVersion: z.literal(1),
+    _doc: z.string().optional(),
+    bookmarks: z.array(XBookmarkRow).superRefine(uniqueBy((b) => b.id, '投稿 ID')),
+  })
+  .strict()
+  .meta({ title: 'X のブックマーク台帳' });
+
 /** YouTube の投稿済み（data/youtube/posted.jsonl・1 行 1 本） */
 export const YoutubePosted = z
   .array(

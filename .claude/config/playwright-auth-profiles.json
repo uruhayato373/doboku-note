@@ -148,6 +148,7 @@
       "collectors": [
         "scripts/x/x-own-metrics.mjs",
         "scripts/x/x-sync-status.mjs",
+        "scripts/x/x-bookmarks-collect.mjs",
         "scripts/x-repost/x-repost-discover.ts"
       ],
       "writers": [
