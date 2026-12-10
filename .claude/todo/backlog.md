@@ -223,6 +223,15 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1423] Kindle s-02-r0405 の EPUB に変換されていない数式が残り、手元の quality:audit:ci が落ちる
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-10]
+
+要約: 手元の scripts/kindle-dist/s-02-r0405.epub（2026-12-04 作成・Git 管理外）で check-kindle-format が R7（chap-02.xhtml に変換されていない数式 $…$ が本文として残る）を出し、手元の quality:audit:ci が fail 1 になる。
+起点: 2026-12-10、develop へ直接 push する前の quality:audit:ci（pass 142 / fail 1）。CI の develop は成功している（EPUB は Git に無く CI では検査されない）。
+やること: (1) s-02-r0405 の chap-02 の原稿で数式が変換されない箇所を特定する。(2) 原稿か変換を直して EPUB を作り直す。(3) KDP に提出済みの巻なら差し替えが要るかを確かめる。
+完了条件: npm run check-kindle-format が 5/5 PASS。
+
+
 ### [DN-1421] Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する
 タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-12-09]
 
