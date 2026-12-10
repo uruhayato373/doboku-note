@@ -57,7 +57,8 @@ import { parseCliArgs } from "../lib/cli-args.mjs";
 
 // ─── 設定 ─────────────────────────────────────────────
 const IG_DIR = path.join(PROJECT_ROOT, "content/sns/instagram");
-const PROFILE_DIR = resolveProfileDir("instagram", { cwd: PROJECT_ROOT, repoRoot: PROJECT_ROOT });
+// ログインの profile は起動時に引く（CI では引くだけで AUTH_CI_NO_LOGIN を投げるため、引数の検査より前に引かない）
+const profileDir = (): string => resolveProfileDir("instagram", { cwd: PROJECT_ROOT, repoRoot: PROJECT_ROOT });
 const DEBUG_DIR = path.join(PROJECT_ROOT, ".local/playwright-ig-bs-debug");
 
 const IG_CAPTION_LIMIT = 2200; // Instagram キャプション上限（文字数）
@@ -1331,6 +1332,7 @@ function parseArgs(): Cli {
 
 // ─── メイン ────────────────────────────────────────────
 async function launch(): Promise<{ context: BrowserContext; page: Page }> {
+  const PROFILE_DIR = profileDir();
   if (!fs.existsSync(PROFILE_DIR)) fs.mkdirSync(PROFILE_DIR, { recursive: true });
   const context = await chromium.launchPersistentContext(PROFILE_DIR, leanContextOptions({
     headless: false,
