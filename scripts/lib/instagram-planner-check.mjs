@@ -1,9 +1,18 @@
-/** Assign every visible calendar cell its real date, including adjacent-month cells. */
-export function assessInstagramPlanner({ body, days, chips, expected = '', expectedText = '' }) {
+function readYearMonth(body) {
   const monthFirst = body.match(/(?:^|\n)\s*(\d{1,2})月\s*(\d{4})年/);
   const yearFirst = body.match(/(?:^|\n)\s*(\d{4})年\s*(\d{1,2})月/);
-  const year = Number(monthFirst?.[2] ?? yearFirst?.[1]);
-  const month = Number(monthFirst?.[1] ?? yearFirst?.[2]);
+  return { year: Number(monthFirst?.[2] ?? yearFirst?.[1]), month: Number(monthFirst?.[1] ?? yearFirst?.[2]) };
+}
+
+/** プランナーの本文から表示中の月（YYYY-MM）を読む。読めなければ null。 */
+export function visibleMonthOf(body) {
+  const { year, month } = readYearMonth(body);
+  return Number.isInteger(year) && month >= 1 && month <= 12 ? `${year}-${String(month).padStart(2, '0')}` : null;
+}
+
+/** Assign every visible calendar cell its real date, including adjacent-month cells. */
+export function assessInstagramPlanner({ body, days, chips, expected = '', expectedText = '' }) {
+  const { year, month } = readYearMonth(body);
   const cells = [...new Map(days.map(d => [`${d.x}:${d.y}`, d])).values()].sort((a, b) => a.y - b.y || a.x - b.x);
   const calendarReady = Number.isInteger(year) && month >= 1 && month <= 12 && cells.length >= 28;
   const daySlots = {}, dateSlots = {};

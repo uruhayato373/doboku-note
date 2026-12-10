@@ -12273,6 +12273,23 @@
       "commit": "8165cef0a3d3",
       "verification": "node --test tests/lint-ja-fix-official.test.mjs",
       "note": "lint-ja --fix で過去問の公式問題の逐語を直さないようにした。技術士一次 10 科目・部門の問題文の置換後の語 1,313 か所を原典 PDF の OCR と照合し、5 部門の 34 か所を原典の表記へ戻した（他の 5 科目・部門は差分 0）"
+    },
+    {
+      "id": "DN-1422",
+      "at": "2026-12-10",
+      "task": "publish-ig-bs が予約日付の反映を確かめず偽成功する（1/12・1/19 指定が 12/10 で予約された）",
+      "tier": "high",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/ig-schedule-date.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "26da5b324ef4",
+      "verification": "node --test tests/ig-schedule-date.test.mjs（範囲外の --dry-run が exit 1）・実機 --dry-run で 2027-01-12 指定が『日付欄が指定日を受け付けていません』で中止・verify-instagram-planner --expect 2027-01-05T20:30 が 1 月へ送って pass",
+      "note": "publish-ig-bs: 受付範囲を今日から29日後の日付までに改め（2026-12-10 実測 1/8 可・1/9 不可）、日付欄の読み戻しと確定画面の日時照合を追加。verify-instagram-planner に --month と月送りを追加"
     }
   ]
 }
