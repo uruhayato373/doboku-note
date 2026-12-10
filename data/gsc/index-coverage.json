@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04T02:57:58.964Z",
+  "updated_at": "2026-12-10T16:24:30.786Z",
   "entries": [
     {
       "date": "2026-04-27",
@@ -955,6 +955,99 @@
         }
       },
       "batch_file": "2026-12-04T02-46-31.json",
+      "notes": "weekly cron (index-coverage.yml・周回 2 回で全件)"
+    },
+    {
+      "date": "2026-12-10",
+      "run_at": "2026-12-10T16:24:30.786Z",
+      "sitemap_urls": 2293,
+      "inspected": 2293,
+      "indexed": 1981,
+      "discovered_not_indexed": 147,
+      "crawled_not_indexed": 9,
+      "redirect": 0,
+      "not_found": 0,
+      "excluded_noindex": 0,
+      "other": 156,
+      "indexed_ratio": 0.864,
+      "by_qualification": {
+        "building-construction": {
+          "inspected": 5,
+          "indexed": 5,
+          "ratio": 1
+        },
+        "civil-construction-1": {
+          "inspected": 188,
+          "indexed": 185,
+          "ratio": 0.9840425531914894
+        },
+        "civil-construction-2": {
+          "inspected": 61,
+          "indexed": 60,
+          "ratio": 0.9836065573770492
+        },
+        "concrete-chief-engineer": {
+          "inspected": 20,
+          "indexed": 20,
+          "ratio": 1
+        },
+        "concrete-diagnostician": {
+          "inspected": 19,
+          "indexed": 18,
+          "ratio": 0.9473684210526315
+        },
+        "concrete-engineer": {
+          "inspected": 18,
+          "indexed": 18,
+          "ratio": 1
+        },
+        "pavement": {
+          "inspected": 6,
+          "indexed": 6,
+          "ratio": 1
+        },
+        "pe-comprehensive-management": {
+          "inspected": 731,
+          "indexed": 726,
+          "ratio": 0.9931600547195623
+        },
+        "pe-construction": {
+          "inspected": 238,
+          "indexed": 237,
+          "ratio": 0.9957983193277311
+        },
+        "pe-first-stage": {
+          "inspected": 181,
+          "indexed": 180,
+          "ratio": 0.994475138121547
+        },
+        "pe-fisheries": {
+          "inspected": 4,
+          "indexed": 4,
+          "ratio": 1
+        },
+        "pe-water-supply": {
+          "inspected": 4,
+          "indexed": 4,
+          "ratio": 1
+        },
+        "pipe-work": {
+          "inspected": 4,
+          "indexed": 4,
+          "ratio": 1
+        },
+        "rccm": {
+          "inspected": 8,
+          "indexed": 8,
+          "ratio": 1
+        },
+        "surveyor": {
+          "inspected": 19,
+          "indexed": 19,
+          "ratio": 1
+        }
+      },
+      "batch_file": "2026-12-10T16-16-03.json",
       "notes": "weekly cron (index-coverage.yml・周回 2 回で全件)"
     }
   ]
