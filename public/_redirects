@@ -118,9 +118,6 @@
 /docs/civil-construction-2-secondary-grading-and-partial-credit /exam/civil-construction-2/guide/secondary-grading-and-partial-credit 301
 /docs/civil-construction-2-secondary-last-two-weeks-plan /exam/civil-construction-2/guide/secondary-last-two-weeks-plan 301
 /docs/civil-construction-2-secondary-written-questions-guide /exam/civil-construction-2/guide/secondary-written-questions-guide 301
-/docs/it-passport-guide-bunya /exam/it-passport/guide/bunya 301
-/docs/it-passport-guide-overview /exam/it-passport/guide/overview 301
-/docs/it-passport-guide-study-plan /exam/it-passport/guide/study-plan 301
 /docs/pe-comprehensive-management-course-selection-guide /exam/pe-comprehensive-management/guide/course-selection-guide 301
 /docs/pe-comprehensive-management-essay-exam-strategy /exam/pe-comprehensive-management/guide/essay-exam-strategy 301
 /docs/pe-comprehensive-management-essay-pattern-cross-year-application /exam/pe-comprehensive-management/guide/essay-pattern-cross-year-application 301
@@ -555,6 +552,10 @@
 # route /docs/concrete-engineer-textbook-mix-design /exam/concrete-engineer/textbook/mix-design
 # route /docs/concrete-engineer-textbook-production-qc /exam/concrete-engineer/textbook/production-qc
 # route /docs/concrete-engineer-textbook-properties-testing /exam/concrete-engineer/textbook/properties-testing
+# route /docs/it-passport-guide-bunya /exam/it-passport/guide/bunya
+# route /docs/it-passport-guide-koumuin /exam/it-passport/guide/koumuin
+# route /docs/it-passport-guide-overview /exam/it-passport/guide/overview
+# route /docs/it-passport-guide-study-plan /exam/it-passport/guide/study-plan
 # route /docs/it-passport-primary-r01-management /exam/it-passport/primary/r01-management
 # route /docs/it-passport-primary-r01-strategy /exam/it-passport/primary/r01-strategy
 # route /docs/it-passport-primary-r01-technology /exam/it-passport/primary/r01-technology
@@ -2503,6 +2504,7 @@
 /docs/pe-first-stage-guide-* /exam/pe-first-stage/guide/:splat 301
 /docs/it-passport-primary-* /exam/it-passport/primary/:splat 301
 /docs/pe-fisheries-guide-* /exam/pe-fisheries/guide/:splat 301
+/docs/it-passport-guide-* /exam/it-passport/guide/:splat 301
 /docs/surveyor-primary-* /exam/surveyor/primary/:splat 301
 /docs/pe-construction-* /exam/pe-construction/past-exams/:splat 301
 /docs/pipe-work-guide-* /exam/pipe-work/guide/:splat 301
