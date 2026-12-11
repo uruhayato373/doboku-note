@@ -28,6 +28,8 @@ const EXAM_THEME: Record<string, ExamTheme> = {
   // 水産部門は note 記事が無く note-cover-tokens.json に専用色を置けない（dead-entry）ので、技術士の濃紺を共有する（DN-1099）
   "pe-fisheries": { bar: "bg-(--exam-pe)", hoverBorder: "hover:border-(--exam-pe)" },
   "it-passport": { bar: "bg-(--exam-it-passport)", hoverBorder: "hover:border-(--exam-it-passport)" },
+  "fundamental-information-engineer": { bar: "bg-(--exam-fundamental-information-engineer)", hoverBorder: "hover:border-(--exam-fundamental-information-engineer)" },
+  "applied-information-engineer": { bar: "bg-(--exam-applied-information-engineer)", hoverBorder: "hover:border-(--exam-applied-information-engineer)" },
 };
 const FALLBACK_THEME: ExamTheme = { bar: "bg-(--accent)", hoverBorder: "hover:border-(--accent)" };
 

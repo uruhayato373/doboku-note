@@ -29,7 +29,8 @@ export type ExamKey =
   | 'rccm'
   | 'surveyor'
   | 'pavement'
-  | 'pipe-work';
+  | 'pipe-work'
+  | 'it-passport';
 
 /**
  * 商品の資格（config/products.json の qualification＝registry の資格 id か group id）→ 資格キー。
@@ -53,6 +54,7 @@ export const QUALIFICATION_TO_EXAM_KEY: Readonly<Record<string, ExamKey>> = {
   rccm: 'rccm',
   surveyor: 'surveyor',
   'assistant-surveyor': 'surveyor',
+  'it-passport': 'it-passport',
   // まとまり（registry の groups）で指す商品も同じブランドへ（画像のパレットと揃える・DN-1012）
   surveying: 'surveyor',
   pavement: 'pavement',
@@ -158,6 +160,11 @@ export const EXAM_BRAND: Record<ExamKey, ExamBrand> = {
   'pipe-work': {
     label: qualificationShortLabel('pipe-work'),
     themeVar: '--exam-pipe-work',
+  },
+  // ITパスポート（2026-12-11 展開）。背景イラスト未整備のためテーマ色のベタ塗り。
+  'it-passport': {
+    label: qualificationShortLabel('it-passport'),
+    themeVar: '--exam-it-passport',
   },
   'pe-water-supply': {
     label: qualificationShortLabel('pe-water-supply'),

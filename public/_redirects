@@ -113,6 +113,9 @@
 
 # BEGIN GENERATED PUBLIC ROUTES
 # /docs flat URLs → intent-based canonical URLs (one-to-one, permanent)
+/docs/applied-information-engineer-guide-gogo-erabikata /exam/applied-information-engineer/guide/gogo-erabikata 301
+/docs/applied-information-engineer-guide-overview /exam/applied-information-engineer/guide/overview 301
+/docs/applied-information-engineer-guide-study-plan /exam/applied-information-engineer/guide/study-plan 301
 /docs/civil-construction-1-keyword-2026 /exam/civil-construction-1/guide/keyword-2026 301
 /docs/civil-construction-1-public-servant-merit /exam/civil-construction-1/guide/public-servant-merit 301
 /docs/civil-construction-2-secondary-grading-and-partial-credit /exam/civil-construction-2/guide/secondary-grading-and-partial-credit 301
@@ -246,6 +249,24 @@
 /docs/pe-construction-urban-planning-ronbun-keyword /exam/pe-construction/keywords/urban-planning-ronbun-keyword 301
 
 # Table of /docs slugs covered by the dynamic prefix rules below. Comments only (not Cloudflare rules); read by sitemap/RSS/URL checks
+# route /docs/applied-information-engineer-primary-r05a-management /exam/applied-information-engineer/primary/r05a-management
+# route /docs/applied-information-engineer-primary-r05a-strategy /exam/applied-information-engineer/primary/r05a-strategy
+# route /docs/applied-information-engineer-primary-r05a-technology /exam/applied-information-engineer/primary/r05a-technology
+# route /docs/applied-information-engineer-primary-r05h-management /exam/applied-information-engineer/primary/r05h-management
+# route /docs/applied-information-engineer-primary-r05h-strategy /exam/applied-information-engineer/primary/r05h-strategy
+# route /docs/applied-information-engineer-primary-r05h-technology /exam/applied-information-engineer/primary/r05h-technology
+# route /docs/applied-information-engineer-primary-r06a-management /exam/applied-information-engineer/primary/r06a-management
+# route /docs/applied-information-engineer-primary-r06a-strategy /exam/applied-information-engineer/primary/r06a-strategy
+# route /docs/applied-information-engineer-primary-r06a-technology /exam/applied-information-engineer/primary/r06a-technology
+# route /docs/applied-information-engineer-primary-r06h-management /exam/applied-information-engineer/primary/r06h-management
+# route /docs/applied-information-engineer-primary-r06h-strategy /exam/applied-information-engineer/primary/r06h-strategy
+# route /docs/applied-information-engineer-primary-r06h-technology /exam/applied-information-engineer/primary/r06h-technology
+# route /docs/applied-information-engineer-primary-r07a-management /exam/applied-information-engineer/primary/r07a-management
+# route /docs/applied-information-engineer-primary-r07a-strategy /exam/applied-information-engineer/primary/r07a-strategy
+# route /docs/applied-information-engineer-primary-r07a-technology /exam/applied-information-engineer/primary/r07a-technology
+# route /docs/applied-information-engineer-primary-r07h-management /exam/applied-information-engineer/primary/r07h-management
+# route /docs/applied-information-engineer-primary-r07h-strategy /exam/applied-information-engineer/primary/r07h-strategy
+# route /docs/applied-information-engineer-primary-r07h-technology /exam/applied-information-engineer/primary/r07h-technology
 # route /docs/building-construction-guide-1kyu-keiken-kijutsu /exam/building-construction/guide/1kyu-keiken-kijutsu
 # route /docs/building-construction-guide-2kyu-keiken-kijutsu /exam/building-construction/guide/2kyu-keiken-kijutsu
 # route /docs/building-construction-guide-niji-difficulty /exam/building-construction/guide/niji-difficulty
@@ -552,6 +573,36 @@
 # route /docs/concrete-engineer-textbook-mix-design /exam/concrete-engineer/textbook/mix-design
 # route /docs/concrete-engineer-textbook-production-qc /exam/concrete-engineer/textbook/production-qc
 # route /docs/concrete-engineer-textbook-properties-testing /exam/concrete-engineer/textbook/properties-testing
+# route /docs/fundamental-information-engineer-guide-from-it-passport /exam/fundamental-information-engineer/guide/from-it-passport
+# route /docs/fundamental-information-engineer-guide-kamoku-b /exam/fundamental-information-engineer/guide/kamoku-b
+# route /docs/fundamental-information-engineer-guide-overview /exam/fundamental-information-engineer/guide/overview
+# route /docs/fundamental-information-engineer-guide-study-plan /exam/fundamental-information-engineer/guide/study-plan
+# route /docs/fundamental-information-engineer-primary-h29a-management /exam/fundamental-information-engineer/primary/h29a-management
+# route /docs/fundamental-information-engineer-primary-h29a-strategy /exam/fundamental-information-engineer/primary/h29a-strategy
+# route /docs/fundamental-information-engineer-primary-h29a-technology /exam/fundamental-information-engineer/primary/h29a-technology
+# route /docs/fundamental-information-engineer-primary-h29h-management /exam/fundamental-information-engineer/primary/h29h-management
+# route /docs/fundamental-information-engineer-primary-h29h-strategy /exam/fundamental-information-engineer/primary/h29h-strategy
+# route /docs/fundamental-information-engineer-primary-h29h-technology /exam/fundamental-information-engineer/primary/h29h-technology
+# route /docs/fundamental-information-engineer-primary-h30a-management /exam/fundamental-information-engineer/primary/h30a-management
+# route /docs/fundamental-information-engineer-primary-h30a-strategy /exam/fundamental-information-engineer/primary/h30a-strategy
+# route /docs/fundamental-information-engineer-primary-h30a-technology /exam/fundamental-information-engineer/primary/h30a-technology
+# route /docs/fundamental-information-engineer-primary-h30h-management /exam/fundamental-information-engineer/primary/h30h-management
+# route /docs/fundamental-information-engineer-primary-h30h-strategy /exam/fundamental-information-engineer/primary/h30h-strategy
+# route /docs/fundamental-information-engineer-primary-h30h-technology /exam/fundamental-information-engineer/primary/h30h-technology
+# route /docs/fundamental-information-engineer-primary-h31h-management /exam/fundamental-information-engineer/primary/h31h-management
+# route /docs/fundamental-information-engineer-primary-h31h-strategy /exam/fundamental-information-engineer/primary/h31h-strategy
+# route /docs/fundamental-information-engineer-primary-h31h-technology /exam/fundamental-information-engineer/primary/h31h-technology
+# route /docs/fundamental-information-engineer-primary-r01a-management /exam/fundamental-information-engineer/primary/r01a-management
+# route /docs/fundamental-information-engineer-primary-r01a-strategy /exam/fundamental-information-engineer/primary/r01a-strategy
+# route /docs/fundamental-information-engineer-primary-r01a-technology /exam/fundamental-information-engineer/primary/r01a-technology
+# route /docs/fundamental-information-engineer-primary-r05-kamoku-a /exam/fundamental-information-engineer/primary/r05-kamoku-a
+# route /docs/fundamental-information-engineer-primary-r05-kamoku-b /exam/fundamental-information-engineer/primary/r05-kamoku-b
+# route /docs/fundamental-information-engineer-primary-r06-kamoku-a /exam/fundamental-information-engineer/primary/r06-kamoku-a
+# route /docs/fundamental-information-engineer-primary-r06-kamoku-b /exam/fundamental-information-engineer/primary/r06-kamoku-b
+# route /docs/fundamental-information-engineer-primary-r07-kamoku-a /exam/fundamental-information-engineer/primary/r07-kamoku-a
+# route /docs/fundamental-information-engineer-primary-r07-kamoku-b /exam/fundamental-information-engineer/primary/r07-kamoku-b
+# route /docs/fundamental-information-engineer-primary-r08-kamoku-a /exam/fundamental-information-engineer/primary/r08-kamoku-a
+# route /docs/fundamental-information-engineer-primary-r08-kamoku-b /exam/fundamental-information-engineer/primary/r08-kamoku-b
 # route /docs/it-passport-guide-bunya /exam/it-passport/guide/bunya
 # route /docs/it-passport-guide-koumuin /exam/it-passport/guide/koumuin
 # route /docs/it-passport-guide-overview /exam/it-passport/guide/overview
@@ -1884,6 +1935,8 @@
 /category/pavement /exam/pavement 301
 /category/surveyor /exam/surveyor 301
 /category/it-passport /exam/it-passport 301
+/category/fundamental-information-engineer /exam/fundamental-information-engineer 301
+/category/applied-information-engineer /exam/applied-information-engineer 301
 /category/building-construction /exam/building-construction 301
 /category/civil-practice /practice 301
 /category/laws /laws 301
@@ -2482,6 +2535,9 @@
 /standards/tohoku/common/chapters/:chapter /standards/mlit/common/:chapter 301
 /standards/:agency/:document/chapters/:chapter /standards/:agency/:document/:chapter 301
 # /docs slugs that follow the public-URL rule: longest prefix first (first match wins), after every static rule
+/docs/fundamental-information-engineer-primary-* /exam/fundamental-information-engineer/primary/:splat 301
+/docs/fundamental-information-engineer-guide-* /exam/fundamental-information-engineer/guide/:splat 301
+/docs/applied-information-engineer-primary-* /exam/applied-information-engineer/primary/:splat 301
 /docs/concrete-chief-engineer-textbook-* /exam/concrete-chief-engineer/textbook/:splat 301
 /docs/concrete-chief-engineer-primary-* /exam/concrete-chief-engineer/primary/:splat 301
 /docs/concrete-diagnostician-textbook-* /exam/concrete-diagnostician/textbook/:splat 301

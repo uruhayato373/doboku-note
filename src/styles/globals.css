@@ -945,6 +945,8 @@
     --exam-pe-fisheries: #0f6e5f;    /* 水産部門＝海の緑（note-cover-tokens.json exams.pe-fisheries.base と同一） */
     --exam-pipe-work: #1d6a7a;       /* 管工事＝配管の青緑（note カバーの管工事色と同一） */
     --exam-it-passport: #9a6b1e;     /* ITパスポート＝ブロンズ（note 商品が無いので note-cover-tokens.json exams.common.base を共有） */
+    --exam-fundamental-information-engineer: #2f6f8f; /* 基本情報技術者＝スチールブルー */
+    --exam-applied-information-engineer: #5b4b9a;     /* 応用情報技術者＝インディゴ */
 
     /* CTA バナー画像上の文字色。背景イラスト（cta-bg/*.webp）は常に明色でテーマ非追従のため、
        文字はダーク固定にして可読性を担保する（.dark で上書きしない＝両テーマで同値）。 */
@@ -1070,6 +1072,8 @@
     --exam-pe-fisheries: #5cbfae;
     --exam-pipe-work: #5fb3c4;
     --exam-it-passport: #c99a4e;
+    --exam-fundamental-information-engineer: #6fb3d1;
+    --exam-applied-information-engineer: #9d8fdc;
 
     /* Editorial palette — Soft Editorial dark (2026-07)。
        paper を bg より 1 段明るくしカードに浮遊感を与える。ink 系は寒色寄せで accent と色温度統一。 */

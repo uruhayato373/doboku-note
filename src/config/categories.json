@@ -724,5 +724,93 @@
         }
       ]
     }
+  },
+  {
+    "slug": "fundamental-information-engineer",
+    "qualification": "fundamental-information-engineer",
+    "label": "基本情報技術者",
+    "seoTitle": "基本情報技術者 過去問一覧｜科目A・科目B の公開問題と午前 計584問の解答と解説",
+    "subtitle": "科目A・科目B の解説と学習計画",
+    "description": "基本情報技術者試験（IPA）の対策。令和5〜8年度の公開問題（科目A・科目B）と、平成29〜令和元年度の午前 6 回分を、IPA の解答例と照合した正答と選択肢ごとの解説つきで収録。科目B の擬似言語は値を追って解説。基本情報技術者・応用情報技術者の合格者が整理したノート。",
+    "variant": "pe",
+    "area": "exam",
+    "groups": [
+      "guide",
+      "primary"
+    ],
+    "order": 40,
+    "layout": {
+      "view": "concrete",
+      "sort": "concrete",
+      "ogpExamKey": "common",
+      "groupLabels": {
+        "guide": "受験ガイド",
+        "primary": "公開問題・午前（過去問）"
+      },
+      "groupDescriptions": {
+        "guide": "試験の仕組み・科目B の解き方・学習計画",
+        "primary": "令和5〜8年度の公開問題（科目A・科目B）と平成29〜令和元年度の午前。IPA の解答例と照合した正答と解説"
+      },
+      "jumps": [
+        {
+          "href": "#sec-guide",
+          "label": "受験ガイド",
+          "goal": "試験を知る"
+        },
+        {
+          "href": "#sec-primary",
+          "label": "過去問",
+          "goal": "過去問を解く"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "applied-information-engineer",
+    "qualification": "applied-information-engineer",
+    "label": "応用情報技術者",
+    "seoTitle": "応用情報技術者 過去問一覧｜令和5〜7年度の午前 480問と午後の解答と解説",
+    "subtitle": "午前の解説と午後の解答の組み立て方",
+    "description": "応用情報技術者試験（IPA）の対策。令和5〜7年度の 6 回分について、午前 480 問を IPA の解答例と照合した正答と選択肢ごとの解説つきで収録し、午後は設問ごとに解答例と採点講評から解答の組み立て方を整理。現行の試験は 2026 年度で終わり、2027 年度から新しい試験制度へ移ります。",
+    "variant": "pe",
+    "area": "exam",
+    "groups": [
+      "guide",
+      "primary",
+      "secondary"
+    ],
+    "order": 41,
+    "layout": {
+      "view": "concrete",
+      "sort": "concrete",
+      "ogpExamKey": "common",
+      "groupLabels": {
+        "guide": "受験ガイド",
+        "primary": "午前（科目A）過去問",
+        "secondary": "午後（科目B）の解説"
+      },
+      "groupDescriptions": {
+        "guide": "試験の仕組みと新制度・午後の選び方・学習計画",
+        "primary": "令和5〜7年度の午前 6 回分を分野別に。IPA の解答例と照合した正答と選択肢ごとの解説",
+        "secondary": "令和5〜7年度の午後の設問ごとに、IPA の解答例と採点講評から解答の組み立て方を整理"
+      },
+      "jumps": [
+        {
+          "href": "#sec-guide",
+          "label": "受験ガイド",
+          "goal": "試験を知る"
+        },
+        {
+          "href": "#sec-primary",
+          "label": "午前",
+          "goal": "午前を解く"
+        },
+        {
+          "href": "#sec-secondary",
+          "label": "午後",
+          "goal": "午後の書き方を知る"
+        }
+      ]
+    }
   }
 ]

@@ -940,5 +940,28 @@
         "guide-study-plan"
       ]
     }
+  },
+  "fundamental-information-engineer": {
+    "examGuide": {
+      "title": "受験ガイド",
+      "description": "試験の仕組み・科目B の解き方・学習計画",
+      "slugs": [
+        "guide-overview",
+        "guide-kamoku-b",
+        "guide-study-plan",
+        "guide-from-it-passport"
+      ]
+    }
+  },
+  "applied-information-engineer": {
+    "examGuide": {
+      "title": "受験ガイド",
+      "description": "試験の仕組みと新制度への移行・午後の選び方・学習計画",
+      "slugs": [
+        "guide-overview",
+        "guide-gogo-erabikata",
+        "guide-study-plan"
+      ]
+    }
   }
 }
