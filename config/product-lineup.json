@@ -163,6 +163,12 @@
         "cells": [
           "assistant-surveyor:written"
         ]
+      },
+      {
+        "match": "^it-passport-",
+        "cells": [
+          "it-passport:written"
+        ]
       }
     ],
     "coconala": [

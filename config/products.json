@@ -11908,6 +11908,85 @@
       ]
     },
     {
+      "id": "it-passport-anki-note",
+      "channel": "note",
+      "qualification": "it-passport",
+      "stage": "written",
+      "series": "other",
+      "tier": "single",
+      "persona": null,
+      "catalog": {
+        "id": "it-passport-anki-note",
+        "published": false,
+        "noteUrl": "",
+        "title": "ITパスポート｜直前暗記ノート（一問一答150問・令和元〜8年度の頻出論点と計算の型）",
+        "description": "ITパスポートの令和元〜8年度で繰り返し出た論点を、分野別の一問一答150問に整理した暗記ノート。計算の型つき。最初の分野は無料。",
+        "shortTitle": "ITパスポート 直前暗記ノート",
+        "shortDescription": "繰り返し出た論点を一問一答150問に。最初の分野は無料。",
+        "price": "¥980",
+        "badge": "note 限定 教材"
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-11 台帳のみ登録（未公開）。原稿は別担当が執筆中。"
+      ]
+    },
+    {
+      "id": "it-passport-chokuzen-pack",
+      "channel": "note",
+      "qualification": "it-passport",
+      "stage": "written",
+      "series": "other",
+      "tier": "magazine",
+      "persona": null,
+      "catalog": {
+        "id": "it-passport-chokuzen-pack",
+        "published": false,
+        "noteUrl": "",
+        "title": "ITパスポート｜直前パック（過去問PDF 全800問＋直前暗記ノート）",
+        "description": "ITパスポートを直前期に2点で仕上げるパック。令和元〜8年度 全800問の過去問PDF（全選択肢解説）と、一問一答150問の直前暗記ノート。単品合計¥2,460が¥1,980。",
+        "shortTitle": "ITパスポート 直前パック",
+        "shortDescription": "過去問PDF 全800問＋暗記150問の2点セット、単品合計¥2,460が¥1,980。",
+        "price": "¥1,980（過去問PDF＋暗記ノート・単品合計¥2,460、約20%OFF）",
+        "badge": "note 限定 直前パック",
+        "noteTitle": "ITパスポート｜直前パック"
+      },
+      "members": [],
+      "includes": [
+        "it-passport-anki-note",
+        "it-passport-pdf"
+      ],
+      "memo": [
+        "2026-12-11 作成（未公開）。"
+      ]
+    },
+    {
+      "id": "it-passport-pdf",
+      "channel": "note",
+      "qualification": "it-passport",
+      "stage": "written",
+      "series": "other",
+      "tier": "single",
+      "persona": null,
+      "catalog": {
+        "id": "it-passport-pdf",
+        "published": false,
+        "noteUrl": "",
+        "title": "ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）",
+        "description": "ITパスポート試験の令和元〜8年度 全800問を収録。全選択肢の正誤の理由と計算問題の途中式を解説したA4印刷用PDF。問題冊子・解答解説の分冊つき。",
+        "shortTitle": "ITパスポート 過去問PDF",
+        "shortDescription": "令和元〜8年度 全800問を全選択肢解説つきのA4印刷用PDFに。",
+        "price": "¥1,480",
+        "badge": "note 限定 PDF教材"
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-11 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/ITパスポート/過去問PDF/spec.json）。"
+      ]
+    },
+    {
       "id": "pavement-1-keiken-magazine",
       "channel": "note",
       "qualification": "pavement-1",
@@ -14687,6 +14766,7 @@
     "content/note/1級・2級土木/2級土木/magazines/2級土木-施工経験記述-過去問模範答案集/R07/article.md": 1480,
     "content/note/1級・2級土木/2級土木/magazines/2級土木-施工経験記述-過去問模範答案集/R08/article.md": 1480,
     "content/note/1級・2級土木/2級土木/一次択一-過去問PDF/article.md": 1980,
+    "content/note/ITパスポート/過去問PDF/article.md": 1480,
     "content/note/RCCM/magazines/RCCM問題I-業務経験論文テンプレ/article.md": 1980,
     "content/note/RCCM/magazines/RCCM問題I-部門別業務経験例/01-上水道/article.md": 1980,
     "content/note/RCCM/magazines/RCCM問題I-部門別業務経験例/02-下水道/article.md": 1980,
