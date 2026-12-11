@@ -5,8 +5,13 @@
  * 読み手はスマホで貼る運営者。PNG は Git 除外・Drive 保管対象（本 CLI は転送しない）。
  * build-stories.mjs の画像＋手順書出力を踏襲。旧パック前提・実行副作用があるため import しない。
  * 正本の重点資格・順序・無料 L2 を毎回読み、外部アクセス・投稿・git 操作は行わない。
+ * POP 版（DN-1421）: highlights/pop/<フォルダ>/hero.png（Codex が生成した正方形の先生 POP。Git 外）を
+ * カバーにそのまま使い、ストーリーは同じ絵＋見出しの黄色帯＋吹き出し＋ブランド表記で組む。
+ * 罠: 絵が 1 つでも無ければ止める（旧版と POP 版を混ぜない）。追跡する SVG は絵を相対パスで参照し、
+ * base64 を埋め込むのは PNG の描画時だけ（SVG に埋めると 1 枚 1MB 超がリポジトリに入る）。
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import sharp from 'sharp';
 import { join } from 'node:path';
 import matter from 'gray-matter';
 import { REPO_ROOT, SNS_CONTENT_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
@@ -17,6 +22,7 @@ import { loadRegistry, orderedQualifications, qualificationShortLabel, qualifica
 import { SITE_ORIGIN, IG_HANDLE } from '../lib/site-identity.mjs';
 import { buildUtmUrl } from '../lib/utm-builder.mjs';
 import { svgToPng } from '../sns/lib/svg-to-png.mjs';
+import { examColors } from '../lib/image-rules.mjs';
 
 const output = join(SNS_CONTENT_ROOT, 'instagram', 'highlights');
 const registry = loadRegistry(REPO_ROOT);
@@ -87,7 +93,7 @@ function noteTarget(id) {
 }
 
 const groups = [{
-  id: 'intro', label: 'はじめに', badge: 'はじめに',
+  id: 'intro', label: 'はじめに', badge: 'はじめに', colors: { base: brand.primary, deep: brand.deep },
   slides: [
     { title: ['自分の資格から', '学び始めよう'], body: ['無料のガイド・解説へ。', 'まずは受ける資格を選びます。'], tag: '資格を選ぶ', stamp: '資格別の入口へ', target: siteTarget() },
     { title: ['ひとつ学んで', '理解を確かめる'], body: ['図で理解し、過去問で確かめる。', '資格ごとのページから始めよう。'], tag: '学び方', stamp: '無料の学習ページへ', target: siteTarget() },
@@ -96,7 +102,7 @@ const groups = [{
   const c = copy[q.id];
   if (!c) throw new Error(`重点資格のコピーを追加してください: ${q.id}`);
   return {
-    id: q.id, label: qualificationShortLabel(registry, q.id), badge: qualificationBadgeLabel(registry, q.id),
+    id: q.id, label: qualificationShortLabel(registry, q.id), badge: qualificationBadgeLabel(registry, q.id), colors: examColors(q.id),
     slides: [
       { title: c.headline, body: c.body, tag: 'こんな方へ', stamp: 'この資格の学習案内', target: siteTarget(q.id) },
       { title: c.learning, body: c.learningBody, tag: '無料で学ぶ', stamp: '無料ガイド・解説へ', target: siteTarget(q.id) },
@@ -110,51 +116,75 @@ function text(x, y, value, size, fill = colors.ink.strong, anchor = 'start') {
   return `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" text-anchor="${anchor}">${esc(value)}</text>`;
 }
 function svg(height, content, label) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="${height}" viewBox="0 0 1080 ${height}" role="img"><title>${esc(label)}</title><g font-family="Hiragino Sans, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-weight="700">${content}</g></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="${height}" viewBox="0 0 1080 ${height}" role="img"><title>${esc(label)}</title><g font-family="Hiragino Sans, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-weight="900">${content}</g></svg>\n`;
 }
-function renderStory(group, slide, index) {
+// 吹き出しの一言（行き先が無料のページだけなので「無料」と言える。購入は押さない）
+const bubbles = {
+  '資格を選ぶ': ['まずは', 'ここから！'],
+  '学び方': ['図→過去問', 'の順で！'],
+  'こんな方へ': ['まずは', 'ここから！'],
+  '無料で学ぶ': ['無料で', '読めます！'],
+  '教材のもくじ': ['もくじは', '無料！'],
+};
+const POP = { ink: '#111111', yellow: '#FFE600', red: '#E53935', white: '#FFFFFF' };
+function renderStory(group, slide, index, heroHref) {
+  const { base, deep } = group.colors;
+  const bubble = bubbles[slide.tag];
+  if (!bubble) throw new Error(`吹き出しの一言が無い: ${slide.tag}`);
   return svg(1920, [
-    `<rect width="1080" height="1920" fill="${colors.surface.page}"/>`,
-    `<rect width="1080" height="32" fill="${brand.primary}"/>`,
-    `<rect x="80" y="210" width="8" height="64" rx="4" fill="${brand.primary}"/>`,
-    text(112, 258, group.label, 44, brand.deep),
-    text(1000, 258, `${index + 1} / ${group.slides.length}`, 32, brand.deep, 'end'),
-    text(80, 392, slide.tag, 38, brand.primary),
-    ...slide.title.map((line, i) => text(80, 550 + i * 118, line, 86)),
-    `<path d="M80 754H208" stroke="${brand.primary}" stroke-width="8"/>`,
-    ...slide.body.map((line, i) => text(80, 870 + i * 72, line, 42, colors.ink.body)),
-    text(540, 1125, '下のリンクから読めます', 38, brand.deep, 'middle'),
+    `<rect width="1080" height="1920" fill="${POP.white}"/>`,
+    `<rect width="1080" height="1180" fill="${base}"/>`,
+    text(60, 92, 'doboku-note', 40, POP.white),
+    text(1020, 92, `${index + 1} / ${group.slides.length}`, 36, POP.white, 'end'),
+    `<rect x="380" y="128" width="320" height="64" rx="32" fill="${POP.yellow}" stroke="${POP.ink}" stroke-width="6"/>`,
+    text(540, 173, slide.tag, 38, POP.ink, 'middle'),
+    `<rect x="152" y="222" width="616" height="616" fill="${POP.ink}"/>`,
+    `<image href="${heroHref}" x="160" y="230" width="600" height="600"/>`,
+    '<g transform="rotate(-5 900 640)">',
+    `<path d="M800 560 H1040 a20 20 0 0 1 20 20 V700 a20 20 0 0 1 -20 20 H800 a20 20 0 0 1 -20 -20 V665 L700 660 L780 615 V580 a20 20 0 0 1 20 -20 Z" fill="${POP.white}" stroke="${POP.ink}" stroke-width="6"/>`,
+    ...bubble.map((line, i) => text(920, 628 + i * 56, line, 44, POP.red, 'middle')),
+    '</g>',
+    `<rect x="60" y="868" width="960" height="220" rx="18" fill="${POP.yellow}" stroke="${POP.ink}" stroke-width="8"/>`,
+    ...slide.title.map((line, i) => text(540, 958 + i * 98, line, 84, POP.ink, 'middle')),
+    text(540, 1148, '▼ 下のリンクから読めます', 40, POP.white, 'middle'),
     '<!-- リンクスタンプ安全域: x=160..920, y=1200..1540。画像には何も描かない。 -->',
-    `<rect x="0" y="1650" width="1080" height="270" fill="${brand.tint}"/>`,
-    text(80, 1730, `@${IG_HANDLE}`, 30, brand.deep),
-    text(1000, 1730, '資格の入口', 30, brand.deep, 'end'),
+    ...slide.body.map((line, i) => text(540, 1630 + i * 70, line, 46, POP.ink, 'middle')),
+    `<rect x="0" y="1790" width="1080" height="130" fill="${deep}"/>`,
+    text(60, 1868, `@${IG_HANDLE}`, 36, POP.white),
+    text(1020, 1868, '資格の入口', 36, POP.yellow, 'end'),
   ].join('\n'), `${group.label}｜${slide.title.join('')}`);
 }
-function renderCover(group) {
-  return svg(1080, [
-    `<rect width="1080" height="1080" fill="${brand.primary}"/>`,
-    `<circle cx="540" cy="540" r="430" fill="none" stroke="${colors.surface.page}" stroke-width="5"/>`,
-    `<path d="M470 390H610" stroke="${colors.surface.page}" stroke-width="12"/>`,
-    text(540, 590, group.badge, 110, colors.surface.page, 'middle'),
-  ].join('\n'), `${group.label} カバー`);
+function renderCover(group, heroHref) {
+  return svg(1080, `<image href="${heroHref}" x="0" y="0" width="1080" height="1080"/>`, `${group.label} カバー`);
 }
+
+const popDir = join(output, 'pop');
+const heroOf = (folder) => join(popDir, folder, 'hero.png');
+groups.forEach((group, order) => { group.folder = `${String(order + 1).padStart(2, '0')}-${group.id}`; });
+const missingHero = groups.filter((g) => !existsSync(heroOf(g.folder))).map((g) => `pop/${g.folder}/hero.png`);
+if (missingHero.length) throw new Error(`POP の絵が無い（Codex で生成してから実行。旧版と混ぜない）: ${missingHero.join(', ')}`);
 
 mkdirSync(output, { recursive: true });
 let pngCount = 0;
-for (const [order, group] of groups.entries()) {
-  group.folder = `${String(order + 1).padStart(2, '0')}-${group.id}`;
+for (const group of groups) {
   const dir = join(output, group.folder);
+  const hero = readFileSync(heroOf(group.folder));
+  const heroData = `data:image/png;base64,${hero.toString('base64')}`;
+  const heroRel = `../pop/${group.folder}/hero.png`;
   mkdirSync(dir, { recursive: true });
-  const save = (name, source) => {
-    writeFileSync(join(dir, `${name}.svg`), source);
-    writeFileSync(join(dir, `${name}.png`), svgToPng(source, { width: 1080 }));
+  // 追跡する SVG は絵を相対パスで指し、PNG は同じ SVG に絵を埋めて描く
+  const save = (name, render) => {
+    writeFileSync(join(dir, `${name}.svg`), render(heroRel));
+    writeFileSync(join(dir, `${name}.png`), svgToPng(render(heroData), { width: 1080 }));
     pngCount++;
   };
-  save('cover', renderCover(group));
+  writeFileSync(join(dir, 'cover.svg'), renderCover(group, heroRel));
+  writeFileSync(join(dir, 'cover.png'), await sharp(hero).resize(1080, 1080).png().toBuffer());
+  pngCount++;
   for (const [index, slide] of group.slides.entries()) {
     slide.file = `${group.folder}/story-${String(index + 1).padStart(2, '0')}.png`;
     slide.url = buildUtmUrl(slide.target.baseUrl, { channel: 'instagram', format: 'story', campaign: 'ig-highlight', content: `${group.id}-${String(index + 1).padStart(2, '0')}`, source: 'instagram', medium: 'social' });
-    save(`story-${String(index + 1).padStart(2, '0')}`, renderStory(group, slide, index));
+    save(`story-${String(index + 1).padStart(2, '0')}`, (href) => renderStory(group, slide, index, href));
   }
 }
 writeJson(output, 'stories.json', { groups });
@@ -197,7 +227,7 @@ const howto = [
   ...[...new Map(rows.map((s) => [s.target.baseUrl, s.target])).values()].map((t) => `| ${t.baseUrl} | ${t.status} | ${t.evidence} |`), '',
   '## 再生成', '',
   'リポジトリで `node scripts/instagram/build-qualification-highlights.mjs` を実行する。既存の utm-builder と svg-to-png を使用し、外部サービスには接続しない。コピーはスクリプト、資格名・優先資格・リンクは各正本から取得する。旧 build-stories / build-highlight-materials の廃止済み過去問パックは生成しない。', '',
-  'ストーリーは 1080×1920、カバーは 1080×1080。日本語フォント Hiragino Sans または Noto Sans CJK JP / Noto Sans JP のある端末で実行する。再生成後は全 PNG を開いて文字と円形カバーの収まりを確認する。今回の確認結果は .tmp/ig-strategy/03-summary.md。', '',
+  'POP 版の絵は Codex が生成した正方形の pop/<フォルダ>/hero.png（Git 外・生成記録は同じフォルダの pop-image.json）。5 つ揃わないと止まる。カバーはこの絵をそのまま 1080×1080 に縮小する。ストーリーは 1080×1920。日本語フォント Hiragino Sans または Noto Sans CJK JP / Noto Sans JP のある端末で実行する。再生成後は全 PNG を開いて文字と円形カバーの収まりを確認する。今回の確認結果は .tmp/ig-strategy/03-summary.md。', '',
 ].join('\n');
 writeFileSync(join(output, 'HOWTO.md'), howto);
 console.log(`対象 ${groups.length} ハイライト / ${rows.length} ストーリー: PNG ${pngCount}/${rows.length + groups.length} 枚生成。URL 確認 ${rows.length - unconfirmed.length}/${rows.length} 件。`);

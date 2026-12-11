@@ -1,0 +1,61 @@
+{
+  "policy": ".claude/knowledge/reference/pop-image-policy.md",
+  "revision": "highlight-pop-v1-20261211",
+  "card": "DN-1421",
+  "channel": "instagram",
+  "use": "ハイライトのカバー（円形に切り抜かれる）と、同じハイライトのストーリーの上半分の絵",
+  "format": {
+    "generated": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "cover": [
+      1080,
+      1080
+    ]
+  },
+  "copy": {
+    "exactText": [
+      "RCCM"
+    ],
+    "colors": {
+      "base": "#9C3D1E",
+      "deep": "#742D15"
+    }
+  },
+  "references": [
+    {
+      "path": "content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png",
+      "purpose": "承認済みの1級土木ハイライト絵（同じ構図・画風・先生の顔の正本）",
+      "sha256": "bc391728a4dc81e628544de241cc1c98a5d1b0dbc14f36c904097ecd37081b25"
+    },
+    {
+      "path": "content/sns/_assets/character/smile.png",
+      "purpose": "承認済み先生のポーズ参照",
+      "sha256": "d5ec0eb67916b3605bdc5ce084502939f26b845d435e4fb9652d021139e0e707"
+    }
+  ],
+  "generation": {
+    "tool": "Codex built-in image_gen（codex exec）",
+    "attempts": 1,
+    "rejected": 0,
+    "prompt": "画像を4枚生成して保存する作業です。コードの編集・git 操作・ほかのファイルの変更はしないでください。\n\nCodex の組み込み画像生成（image_gen）で、Instagram ハイライトのカバー用 POP 画像を4枚作ります。\nすでに承認された見本 /Users/mini/doboku-note/content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png と同じ構図・画風・文字の強さで、資格名・色・ポーズだけを変えます。\n各画像は最大2回まで。1回目で文字が崩れた・余計な文字が出た・人物が別人になった場合だけ作り直し、そのとき1回目は同じフォルダに hero.rejected.png として残す。\n\n参照画像（毎回添付する。参照の文字は写さない）:\n- 見本: /Users/mini/doboku-note/content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png（構図・画風・先生の顔の正本）\n- 各画像ごとのポーズ参照（下に記載）\n\n共通の生成指示（各画像で {…} を置き換える）:\nUse case: ads-marketing / identity-preserve.\n出力は正方形 1:1（1024×1024）。Instagram のハイライトのカバーで、表示時は円形に切り抜かれる。重要な文字と顔は、中心から半径 40% の円の内側に収める。四隅は背景だけにする。\n描く文字は exact_text の行だけ。各行を一度だけ、一字も変えずに描く。これ以外の文字は禁止。\n構図: 上半分の中央に資格名を白か黄色の極太ゴシックで大きく、太い黒の輪郭付きで水平に置く（2行のときは1行目を小さめ、2行目を最も大きく）。下半分の中央に先生の胸から上を大きく描く。文字と顔は重ねない。\n親しみやすいPOPな教材デザイン。白と黄色の極太文字に、少量の赤。資格の色は主色 {主色} と濃色 {濃色}。背景はこの色の単色〜ゆるいグラデーションで四辺まで連続させる。円・ドット・網点・放射線・星・装飾アイコン・バッジ・小さな文字は描かない。\n先生は見本と同じ顔、黒髪、黒縁眼鏡、軽いひげ、無地の白ヘルメット、紺の作業服とネクタイ、黄白の反射帯。40代男性、セミリアル寄りアニメ調。顔の輪郭・眼鏡・眉・目・短髪・ひげの同一性を見本から厳密に保ち、若返らせたり別人にしない。{ポーズ}\n誤字、余計な文字、英語、URL、価格、合格保証、ロゴ、署名は入れない。\n\n1) 保存先 /Users/mini/doboku-note/content/sns/instagram/highlights/pop/01-intro/hero.png\n   exact_text: 「はじめに」の1行\n   主色 #1858B5、濃色 #0E3F87\n   ポーズ参照 /Users/mini/doboku-note/content/sns/_assets/character/wave.png\n   ポーズ: にこやかに正面を向き、片手を顔の横で軽く振る（手は1本だけ見せ、指5本・自然な関節）。\n\n2) 保存先 /Users/mini/doboku-note/content/sns/instagram/highlights/pop/03-pe-construction/hero.png\n   exact_text: 1行目「技術士」、2行目「建設部門」\n   主色 #33356B、濃色 #24264F\n   ポーズ参照 /Users/mini/doboku-note/content/sns/_assets/character/smile.png\n   ポーズ: 落ち着いた笑顔で正面を向く。手は描かない。\n\n3) 保存先 /Users/mini/doboku-note/content/sns/instagram/highlights/pop/04-pe-comprehensive-management/hero.png\n   exact_text: 1行目「技術士」、2行目「総監」\n   主色 #16365C、濃色 #0E2645\n   ポーズ参照 /Users/mini/doboku-note/content/sns/_assets/character/thinking.png\n   ポーズ: 穏やかな笑顔で、少し考える表情。手は描かない。\n\n4) 保存先 /Users/mini/doboku-note/content/sns/instagram/highlights/pop/05-rccm/hero.png\n   exact_text: 「RCCM」の1行（半角の大文字4文字。これは英語禁止の例外として描く）\n   主色 #9C3D1E、濃色 #742D15\n   ポーズ参照 /Users/mini/doboku-note/content/sns/_assets/character/smile.png\n   ポーズ: にこやかに正面を向く。手は描かない。\n\n保存後、1024×1024 でなければ全体を保ったまま 1024×1024 に縮小して保存する（切り抜かない）。\n終わったら、画像ごとに保存先・生成回数・生成原寸・使ったプロンプト全文を短く報告してください。\n",
+    "promptSha256": "1428c945d63ccf9445ac477c1d6266131672fc67f099b20935a41070c6d61aa1"
+  },
+  "output": {
+    "path": "content/sns/instagram/highlights/pop/05-rccm/hero.png",
+    "sha256": "1c6a0062a1d9223acd4cbe8a721897b35e2f8c91ad655704bd0815393d205d5c",
+    "git": "除外（content/sns/instagram/**/*.png）"
+  },
+  "review": {
+    "checked": "2026-12-11",
+    "by": "Claude（原寸・円形切り抜き・ストーリー組版で目視）",
+    "textMatch": true,
+    "approvedByOperator": "未（一覧を送付して確認待ち）"
+  },
+  "publication": "未公開（W1 公開 2026-12-15 以降にストーリーとハイライトへ）"
+}

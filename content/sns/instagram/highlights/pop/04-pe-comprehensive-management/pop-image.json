@@ -1,0 +1,67 @@
+{
+  "policy": ".claude/knowledge/reference/pop-image-policy.md",
+  "revision": "highlight-pop-v2-20261211",
+  "card": "DN-1421",
+  "channel": "instagram",
+  "use": "ハイライトのカバー（円形に切り抜かれる）と、同じハイライトのストーリーの上半分の絵",
+  "format": {
+    "generated": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "cover": [
+      1080,
+      1080
+    ]
+  },
+  "copy": {
+    "exactText": [
+      "技術士",
+      "総監"
+    ],
+    "colors": {
+      "base": "#16365C",
+      "deep": "#0E2645"
+    }
+  },
+  "references": [
+    {
+      "path": "content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png",
+      "purpose": "承認済みの1級土木ハイライト絵（同じ構図・画風・先生の顔の正本）",
+      "sha256": "bc391728a4dc81e628544de241cc1c98a5d1b0dbc14f36c904097ecd37081b25"
+    },
+    {
+      "path": "content/sns/_assets/character/thinking.png",
+      "purpose": "承認済み先生のポーズ参照",
+      "sha256": "9effcfc973c5ec7083e60ab3fd7fa57cadd03b2f69b209cdf1d4deb2ba3007ac"
+    }
+  ],
+  "generation": {
+    "tool": "Codex built-in image_gen（codex exec）",
+    "attempts": 2,
+    "rejected": 1,
+    "prompt": "画像を1枚だけ生成して保存する作業です。コードの編集・git 操作・ほかのファイルの変更はしないでください。\n\nCodex の組み込み画像生成（image_gen）で、作り直しを1回だけ行い、\n/Users/mini/doboku-note/content/sns/instagram/highlights/pop/04-pe-comprehensive-management/hero.png に上書き保存してください（前の版は同じフォルダの hero.rejected.png に退避済み）。\n生成原寸が 1024×1024 でなければ、全体を保ったまま 1024×1024 に縮小して保存する（切り抜かない）。\n\n参照画像（添付して使う。参照の文字は写さない）:\n1. /Users/mini/doboku-note/content/sns/instagram/highlights/pop/04-pe-comprehensive-management/hero.rejected.png — 前の版。構図・文字・先生の顔とポーズはこれをそのまま保つ。変えるのは背景の色だけ\n2. /Users/mini/doboku-note/content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png — 先生の顔の正本\n\n作り直しの理由: 前の版は背景が明るい青になり、別のカバー（明るい青 #1E73C8・#1858B5）と見分けにくい。\n\n生成指示:\nUse case: ads-marketing / identity-preserve.\n出力は正方形 1:1（1024×1024）。Instagram のハイライトのカバーで、表示時は円形に切り抜かれる。重要な文字と顔は、中心から半径 40% の円の内側に収める。四隅は背景だけにする。\n描く文字は次の2行だけ。各行を一度だけ、一字も変えずに描く。これ以外の文字は禁止。\n<exact_text>\n技術士\n総監\n</exact_text>\n構図は参照1と同じ: 上に1行目を小さめ、2行目を最も大きく、白か黄色の極太ゴシックに太い黒の輪郭で水平に置く。下半分の中央に先生の胸から上。穏やかな笑顔で少し考える表情、片手を顎に添える（手は1本だけ、指5本、自然な関節）。文字と顔は重ねない。\n背景は濃い紺: 主色 #16365C、濃色 #0E2645。全体を暗い紺の単色〜ゆるいグラデーションにし、明るい青・水色・鮮やかな青は使わない。いちばん明るい所でも #1E4A7A より暗くする。背景は四辺まで連続させる。円・ドット・網点・放射線・星・装飾アイコン・バッジ・小さな文字は描かない。\n親しみやすいPOPな教材デザイン。白と黄色の極太文字に、少量の赤。\n先生は参照と同じ顔、黒髪、黒縁眼鏡、軽いひげ、無地の白ヘルメット、紺の作業服とネクタイ、黄白の反射帯。40代男性、セミリアル寄りアニメ調。顔の同一性を厳密に保ち、若返らせたり別人にしない。作業服の紺が背景に埋もれないよう、人物の輪郭は太い黒線ではっきり描く。\n誤字、余計な文字、英語、URL、価格、合格保証、ロゴ、署名は入れない。\n\n終わったら、保存先・生成回数・生成原寸・使ったプロンプト全文を短く報告してください。\n",
+    "promptSha256": "4fcf3f7b68534458a5780db06edb9bde81b4cd96cca239c06f5a6620113c6162",
+    "rejectedReason": "1回目は背景が明るい青になり、はじめに・1級土木と見分けにくい（運営者が濃い紺での作り直しを指示）",
+    "rejectedOutput": {
+      "path": "content/sns/instagram/highlights/pop/04-pe-comprehensive-management/hero.rejected.png",
+      "sha256": "067ca099c2c22977c48912961113d328d1046703be8c2e38f31121e7b8db9630"
+    }
+  },
+  "output": {
+    "path": "content/sns/instagram/highlights/pop/04-pe-comprehensive-management/hero.png",
+    "sha256": "4935acdb78017aa30c18a51696e9323300a7918d809e4045de6f0d1e336384af",
+    "git": "除外（content/sns/instagram/**/*.png）"
+  },
+  "review": {
+    "checked": "2026-12-11",
+    "by": "Claude（原寸・円形切り抜き・ストーリー組版で目視）",
+    "textMatch": true,
+    "approvedByOperator": "未（濃い紺版を送付して確認待ち）"
+  },
+  "publication": "未公開（W1 公開 2026-12-15 以降にストーリーとハイライトへ）"
+}
