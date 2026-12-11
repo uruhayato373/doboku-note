@@ -93,8 +93,8 @@
     { "id": "steel-structure-diagnostician", "label": "土木鋼構造診断士", "family": "survey-inspection", "portfolio": "candidate" },
     { "id": "sme-management-consultant", "label": "中小企業診断士", "family": "business-legal", "portfolio": "candidate" },
     { "id": "it-passport", "label": "ITパスポート", "family": "information-technology", "portfolio": "active" },
-    { "id": "fundamental-information-engineer", "label": "基本情報技術者", "family": "information-technology", "portfolio": "candidate", "decision": { "summary": "2026-12-11 に展開を決定。令和5〜8年度の公開問題と平成29〜令和元年度の午前を載せる PR で展開中に切り替える。新制度（2027年度〜）でも試験は続く", "ref": "docs/strategy/05_多資格展開戦略.md" } },
-    { "id": "applied-information-engineer", "label": "応用情報技術者", "family": "information-technology", "portfolio": "candidate", "decision": { "summary": "2026-12-11 に展開を決定（同日の「横展開しない」を運営者が改めた）。令和5〜7年度の午前と午後を載せる PR で展開中に切り替える。現行の試験は2026年度後期（2027-03）で終わるので新しい回は足さず、2027-03 に新制度の試験へ移すか決める", "ref": "docs/strategy/05_多資格展開戦略.md" } },
+    { "id": "fundamental-information-engineer", "label": "基本情報技術者", "family": "information-technology", "portfolio": "active", "decision": { "summary": "2026-12-11 に展開を決定。令和5〜8年度の公開問題と平成29〜令和元年度の午前から展開中。新制度（2027年度〜）でも試験は続く", "ref": "docs/strategy/05_多資格展開戦略.md" } },
+    { "id": "applied-information-engineer", "label": "応用情報技術者", "family": "information-technology", "portfolio": "active", "decision": { "summary": "2026-12-11 に展開を決定（同日の「横展開しない」を運営者が改めた）。令和5〜7年度の午前と午後から展開中。現行の試験は2026年度後期（2027-03）で終わるので新しい回は足さず、2027-03 に新制度の試験へ移すか決める", "ref": "docs/strategy/05_多資格展開戦略.md" } },
     { "id": "administrative-scrivener", "label": "行政書士", "family": "business-legal", "portfolio": "candidate", "decision": { "summary": "2026-12-11 に展開を決定。運営者は合格済み（行政書士会は未登録）。試験問題の掲載は試験研究センターの許諾が要るので過去問は載せず、ガイド・法令ページ・自作の一問一答と記述式で作る。記事を載せる PR で展開中に切り替える。書類作成の受託は登録の後", "ref": "docs/strategy/05_多資格展開戦略.md" } }
   ]
 }

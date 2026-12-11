@@ -4158,6 +4158,90 @@
       }
     },
     {
+      "id": "ipa-fe-public-questions",
+      "title": "基本情報技術者試験 公開問題（科目A・科目B）と解答例（独立行政法人情報処理推進機構）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/index.html"
+      },
+      "appliesTo": [
+        "content/site/fundamental-information-engineer/primary-r*-kamoku-*/article.mdx"
+      ]
+    },
+    {
+      "id": "ipa-fe-past-questions",
+      "title": "基本情報技術者試験 過去問題（午前）と解答例（独立行政法人情報処理推進機構）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html"
+      },
+      "appliesTo": [
+        "content/site/fundamental-information-engineer/primary-*-technology/article.mdx",
+        "content/site/fundamental-information-engineer/primary-*-management/article.mdx",
+        "content/site/fundamental-information-engineer/primary-*-strategy/article.mdx"
+      ]
+    },
+    {
+      "id": "ipa-ap-past-questions",
+      "title": "応用情報技術者試験 過去問題（午前・午後）・解答例・採点講評（独立行政法人情報処理推進機構）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html"
+      },
+      "appliesTo": [
+        "content/site/applied-information-engineer/primary-*/article.mdx",
+        "content/site/applied-information-engineer/secondary-*/article.mdx"
+      ]
+    },
+    {
+      "id": "ipa-fe-statistics",
+      "title": "基本情報技術者試験 統計資料（独立行政法人情報処理推進機構）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/reports/toukei_fe.html"
+      }
+    },
+    {
+      "id": "ipa-exam-statistics",
+      "title": "情報処理技術者試験 統計資料（独立行政法人情報処理推進機構）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/reports/toukei.html"
+      }
+    },
+    {
+      "id": "ipa-exam-guide-2026",
+      "title": "情報処理技術者試験 令和8年度 案内書（採点方式・配点・合格基準）（独立行政法人情報処理推進機構）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/2026/rcu1hd000001b4i8-att/08z_toku_06.pdf"
+      }
+    },
+    {
+      "id": "ipa-exam-reform-2027",
+      "title": "情報処理技術者試験の新たな試験制度について（独立行政法人情報処理推進機構・2026年3月31日）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2025/20260331.html"
+      }
+    },
+    {
+      "id": "ipa-past-question-usage",
+      "title": "試験に関するよくある質問（過去問題の使用方法）（独立行政法人情報処理推進機構）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/faq.html"
+      }
+    },
+    {
       "id": "gsi-level-survey",
       "title": "水準点の測量（国土地理院）",
       "class": "government-publication",

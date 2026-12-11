@@ -902,5 +902,30 @@
     "name": "テクノロジ系",
     "slug": "it-passport-technology",
     "class": "qualification"
+  },
+  {
+    "name": "基本情報技術者",
+    "slug": "fundamental-information-engineer",
+    "class": "qualification"
+  },
+  {
+    "name": "応用情報技術者",
+    "slug": "applied-information-engineer",
+    "class": "qualification"
+  },
+  {
+    "name": "科目A",
+    "slug": "ipa-kamoku-a",
+    "class": "qualification"
+  },
+  {
+    "name": "科目B",
+    "slug": "ipa-kamoku-b",
+    "class": "qualification"
+  },
+  {
+    "name": "応用情報 午後",
+    "slug": "applied-information-gogo",
+    "class": "qualification"
   }
 ]

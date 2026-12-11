@@ -78,5 +78,17 @@
     "qualification": "it-passport",
     "order": 39,
     "label": "ITパスポート"
+  },
+  {
+    "slug": "fundamental-information-engineer",
+    "qualification": "fundamental-information-engineer",
+    "order": 40,
+    "label": "基本情報技術者"
+  },
+  {
+    "slug": "applied-information-engineer",
+    "qualification": "applied-information-engineer",
+    "order": 41,
+    "label": "応用情報技術者"
   }
 ]
