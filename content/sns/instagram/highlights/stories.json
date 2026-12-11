@@ -4,6 +4,10 @@
       "id": "intro",
       "label": "はじめに",
       "badge": "はじめに",
+      "colors": {
+        "base": "#1858B5",
+        "deep": "#0E3F87"
+      },
       "slides": [
         {
           "title": [
@@ -50,6 +54,10 @@
       "id": "civil-construction-1",
       "label": "1級土木",
       "badge": "1級土木",
+      "colors": {
+        "base": "#1E73C8",
+        "deep": "#155293"
+      },
       "slides": [
         {
           "title": [
@@ -115,6 +123,10 @@
       "id": "pe-construction",
       "label": "技術士 建設部門",
       "badge": "建設部門",
+      "colors": {
+        "base": "#33356B",
+        "deep": "#24264F"
+      },
       "slides": [
         {
           "title": [
@@ -180,6 +192,10 @@
       "id": "pe-comprehensive-management",
       "label": "技術士 総監",
       "badge": "総監",
+      "colors": {
+        "base": "#16365C",
+        "deep": "#0E2645"
+      },
       "slides": [
         {
           "title": [
@@ -245,6 +261,10 @@
       "id": "rccm",
       "label": "RCCM",
       "badge": "RCCM",
+      "colors": {
+        "base": "#9C3D1E",
+        "deep": "#742D15"
+      },
       "slides": [
         {
           "title": [

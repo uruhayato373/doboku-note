@@ -1,0 +1,61 @@
+{
+  "policy": ".claude/knowledge/reference/pop-image-policy.md",
+  "revision": "highlight-pop-v1-20261211",
+  "card": "DN-1421",
+  "channel": "instagram",
+  "use": "ハイライトのカバー（円形に切り抜かれる）と、同じハイライトのストーリーの上半分の絵",
+  "format": {
+    "generated": [
+      1254,
+      1254
+    ],
+    "saved": [
+      1024,
+      1024
+    ],
+    "cover": [
+      1080,
+      1080
+    ]
+  },
+  "copy": {
+    "exactText": [
+      "1級土木"
+    ],
+    "colors": {
+      "base": "#1E73C8",
+      "deep": "#155293"
+    }
+  },
+  "references": [
+    {
+      "path": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/pop/cover/cover-pop-20261209-v2.png",
+      "purpose": "承認済み1級土木 Instagram POP（W1 表紙）の絵柄・文字組み",
+      "sha256": "e4e9ae33c5e782e4e30d91e6661d33d5a01c7a0a18345411f7fbf310d3ecba7b"
+    },
+    {
+      "path": "content/sns/_assets/character/smile.png",
+      "purpose": "承認済み先生のポーズ参照",
+      "sha256": "d5ec0eb67916b3605bdc5ce084502939f26b845d435e4fb9652d021139e0e707"
+    }
+  ],
+  "generation": {
+    "tool": "Codex built-in image_gen（codex exec）",
+    "attempts": 1,
+    "rejected": 0,
+    "prompt": "画像を1枚だけ生成して保存する作業です。コードの編集・git 操作・ほかのファイルの変更はしないでください。\n\nCodex の組み込み画像生成（image_gen）で、Instagram ハイライトのカバー用 POP 画像を作り、\n/Users/mini/doboku-note/content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png に PNG で保存してください。\n1回目で文字が崩れた・余計な文字が出た場合に限り、もう1回だけ生成し直してよい（最大2回）。2回目を作った場合、1回目は hero.rejected.png として同じフォルダに残す。\n\n参照画像（添付して使う。参照の文字は写さない）:\n1. /Users/mini/doboku-note/content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning/pop/cover/cover-pop-20261209-v2.png — 承認済みの1級土木 Instagram POP。先生の顔・絵柄・極太文字組みの見本\n2. /Users/mini/doboku-note/content/sns/_assets/character/smile.png — 承認済みの先生（同一人物）の笑顔\n\n生成指示:\nUse case: ads-marketing / identity-preserve.\n出力は正方形 1:1（1024×1024）。Instagram のハイライトのカバーで、表示時は円形に切り抜かれる。重要な文字と顔は、中心から半径 40% の円の内側に収める。四隅は背景だけにする。\n描く文字は次の1行だけ。一度だけ、一字も変えずに描く。これ以外の文字は禁止。\n<exact_text>\n1級土木\n</exact_text>\n構図: 上半分の中央に「1級土木」を白か黄色の極太ゴシックで大きく、太い黒の輪郭付きで水平に置く。下半分の中央に先生の胸から上を大きく、にこやかに正面を向く姿で描く。文字と顔は重ねない。\n親しみやすいPOPな教材デザイン。白と黄色の極太文字に、少量の赤。資格の色は主色 #1E73C8 と濃色 #155293。背景はこの青系の単色〜ゆるいグラデーションで四辺まで連続させる。円・ドット・網点・放射線・星・装飾アイコン・バッジ・小さな文字は描かない。\n先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、無地の白ヘルメット、紺の作業服とネクタイ、黄白の反射帯。40代男性、セミリアル寄りアニメ調。顔の輪郭・眼鏡・眉・目・短髪・ひげの同一性を参照から厳密に保ち、若返らせたり別人にしない。手は描かないか、描くなら左右1本ずつ・指5本・自然な関節。\n誤字、余計な文字、英語、URL、価格、合格保証、ロゴ、署名は入れない。\n\n終わったら、保存したファイルのパス・生成した回数・実寸（ピクセル）・使ったプロンプト全文を短く報告してください。\n",
+    "promptSha256": "07268497fa7fa192689c0c695d050ec19101039bf00371787ef984113379bd6b"
+  },
+  "output": {
+    "path": "content/sns/instagram/highlights/pop/02-civil-construction-1/hero.png",
+    "sha256": "bc391728a4dc81e628544de241cc1c98a5d1b0dbc14f36c904097ecd37081b25",
+    "git": "除外（content/sns/instagram/**/*.png）"
+  },
+  "review": {
+    "checked": "2026-12-11",
+    "by": "Claude（原寸・円形切り抜き・ストーリー組版で目視）",
+    "textMatch": true,
+    "approvedByOperator": "2026-12-11 見本2で「この形で作って」"
+  },
+  "publication": "未公開（W1 公開 2026-12-15 以降にストーリーとハイライトへ）"
+}
