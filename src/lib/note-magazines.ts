@@ -2971,6 +2971,36 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 PDF教材',
   },
   // </generated:products it-passport>
+  // <generated:products fundamental-information-engineer> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-11 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/基本情報技術者/過去問PDF/spec*.json）。note の添付は 1 日 10 回までなので、公開は添付と同じ日に行う。
+  'fe-pdf': {
+    id: 'fe-pdf',
+    published: false,
+    noteUrl: '',
+    qualification: 'fundamental-information-engineer',
+    title: '基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）',
+    description: '基本情報技術者試験の公開問題 令和5〜8年度（科目A・科目B）104問と午前 6回・480問を収録。全選択肢の正誤の理由と科目Bのトレースを解説したA4印刷用PDF。4分冊。',
+    shortTitle: '基本情報 過去問PDF',
+    shortDescription: '公開問題104問＋午前480問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products fundamental-information-engineer>
+  // <generated:products applied-information-engineer> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-11 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/応用情報技術者/過去問PDF/spec-r0*.json）。note の添付は 1 日 10 回までなので、公開は添付と同じ日に行う。
+  'ap-pdf': {
+    id: 'ap-pdf',
+    published: false,
+    noteUrl: '',
+    qualification: 'applied-information-engineer',
+    title: '応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）',
+    description: '応用情報技術者試験の午前 令和5〜7年度 6回・全480問を収録。全選択肢の正誤の理由と計算問題の途中式を解説したA4印刷用PDF。年度別の3分冊。',
+    shortTitle: '応用情報 午前 過去問PDF',
+    shortDescription: '令和5〜7年度の午前 全480問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products applied-information-engineer>
 
   // <generated:products pavement-1> config/products.json から生成（npm run product -- gen）。手で直さない
   // 2026-10-28 公開（マガジン mc26a56a3a7c5・¥2,480）。序章 na287266cf068 と 3 本を収録（DN-0899）。
