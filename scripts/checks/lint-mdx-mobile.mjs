@@ -938,7 +938,7 @@ function isExamArchive(filePath) {
   // Civil 形式: primary-r05-a/, primary-h28-b/, secondary-r03/, secondary-concrete-past-problems/
   if (/civil-construction-[12][\\\/](?:primary|secondary)-/.test(filePath)) return true;
   // 年度付きの過去問（測量士 surveyor/primary-r07/ 等）。2026-10-06: 測量士の正答記号に 9-6 の誤検知 HIGH が 140 件出ていた
-  if (/[\\\/](?:primary|secondary)-(?:r|h)\d{2}(?:[\\\/]|-)/.test(filePath)) return true;
+  if (/[\\\/](?:primary|secondary)-(?:r|h)\d{2}[ah]?(?:[\\\/]|-)/.test(filePath)) return true;
   // コンクリート主任技士 形式: 分野別過去問 primary-materials/, primary-construction/ 等
   if (/concrete-chief-engineer[\\\/]primary-/.test(filePath)) return true;
   // コンクリート診断士 形式: 分野別過去問 primary-deterioration/, primary-investigation/ 等
