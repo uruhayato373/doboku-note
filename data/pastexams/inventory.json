@@ -27892,6 +27892,496 @@
           ]
         }
       ]
+    },
+    "fundamental-information-engineer": {
+      "dir": "content/sources/past-exams/基本情報技術者",
+      "official": {
+        "page": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/index.html",
+        "windowYears": null,
+        "publishLagDays": null,
+        "policy": "CBT 化後（令和5年度〜）は年 1 回、科目A・科目B の一部を公開問題として掲載する。令和元年度秋期までは午前・午後の全問を掲載し、令和2〜4年度は非公開。IPA が公表した過去問題は、問題集やテキストへの使用に許諾・使用料が不要で、出典（年度・期・試験区分・時間区分・問番号）の明記が条件（IPA の FAQ）。令和5〜8年度の公開問題と、平成29年度春期〜令和元年度秋期の午前だけを取得した（午後と平成28年度以前は未取得）。"
+      },
+      "otherSources": [],
+      "years": [
+        {
+          "year": 2017,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "秋期 午前 解答例",
+              "file": "H29秋/H29秋_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午前 問題",
+              "file": "H29秋/H29秋_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午前 解答例",
+              "file": "H29春/H29春_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午前 問題",
+              "file": "H29春/H29春_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2018,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "秋期 午前 解答例",
+              "file": "H30秋/H30秋_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午前 問題",
+              "file": "H30秋/H30秋_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午前 解答例",
+              "file": "H30春/H30春_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_fe_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午前 問題",
+              "file": "H30春/H30春_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_fe_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2019,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "春期 午前 解答例",
+              "file": "H31春/H31春_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000ddiw-att/2019h31h_fe_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午前 問題",
+              "file": "H31春/H31春_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000ddiw-att/2019h31h_fe_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午前 解答例",
+              "file": "R01秋/R01秋_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午前 問題",
+              "file": "R01秋/R01秋_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "科目A 解答例",
+              "file": "R05/R05_科目A_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_a_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目A 公開問題",
+              "file": "R05/R05_科目A_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_a_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "科目B 解答例",
+              "file": "R05/R05_科目B_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_b_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目B 公開問題",
+              "file": "R05/R05_科目B_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_b_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "科目A 解答例",
+              "file": "R06/R06_科目A_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_a_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目A 公開問題",
+              "file": "R06/R06_科目A_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_a_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "科目B 解答例",
+              "file": "R06/R06_科目B_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_b_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目B 公開問題",
+              "file": "R06/R06_科目B_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_b_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "科目A 解答例",
+              "file": "R07/R07_科目A_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_a_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目A 公開問題",
+              "file": "R07/R07_科目A_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_a_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "科目B 解答例",
+              "file": "R07/R07_科目B_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_b_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目B 公開問題",
+              "file": "R07/R07_科目B_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_b_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2026,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "科目A 解答例",
+              "file": "R08/R08_科目A_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_a_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目A 公開問題",
+              "file": "R08/R08_科目A_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_a_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "科目B 解答例",
+              "file": "R08/R08_科目B_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_b_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "科目B 公開問題",
+              "file": "R08/R08_科目B_公開問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_b_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
+    "applied-information-engineer": {
+      "dir": "content/sources/past-exams/応用情報技術者",
+      "official": {
+        "page": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html",
+        "windowYears": null,
+        "publishLagDays": null,
+        "policy": "令和7年度秋期までは午前・午後の問題、解答例、午後の採点講評を掲載する。2026年度（CBT）の問題は非公開。IPA が公表した過去問題は、問題集やテキストへの使用に許諾・使用料が不要で、出典（年度・期・試験区分・時間区分・問番号）の明記が条件（IPA の FAQ）。令和5〜7年度の 6 回分だけを取得した（令和4年度以前は未取得）。"
+      },
+      "otherSources": [],
+      "years": [
+        {
+          "year": 2023,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "秋期 午前 解答例",
+              "file": "R05秋/R05秋_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05a_ap_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午前 問題",
+              "file": "R05秋/R05秋_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05a_ap_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午後 解答例",
+              "file": "R05秋/R05秋_午後_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05a_ap_pm_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午後 採点講評",
+              "file": "R05秋/R05秋_午後_採点講評.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05a_ap_pm_cmnt.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午後 問題",
+              "file": "R05秋/R05秋_午後_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05a_ap_pm_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午前 解答例",
+              "file": "R05春/R05春_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_ap_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午前 問題",
+              "file": "R05春/R05春_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_ap_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午後 解答例",
+              "file": "R05春/R05春_午後_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_ap_pm_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午後 採点講評",
+              "file": "R05春/R05春_午後_採点講評.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_ap_pm_cmnt.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午後 問題",
+              "file": "R05春/R05春_午後_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/ps6vr70000010d6y-att/2023r05h_ap_pm_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "秋期 午前 解答例",
+              "file": "R06秋/R06秋_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06a_ap_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午前 問題",
+              "file": "R06秋/R06秋_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06a_ap_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午後 解答例",
+              "file": "R06秋/R06秋_午後_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06a_ap_pm_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午後 採点講評",
+              "file": "R06秋/R06秋_午後_採点講評.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06a_ap_pm_cmnt.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午後 問題",
+              "file": "R06秋/R06秋_午後_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06a_ap_pm_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午前 解答例",
+              "file": "R06春/R06春_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_ap_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午前 問題",
+              "file": "R06春/R06春_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_ap_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午後 解答例",
+              "file": "R06春/R06春_午後_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_ap_pm_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午後 採点講評",
+              "file": "R06春/R06春_午後_採点講評.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_ap_pm_cmnt.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午後 問題",
+              "file": "R06春/R06春_午後_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_ap_pm_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "answer",
+              "section": "秋期 午前 解答例",
+              "file": "R07秋/R07秋_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07a_ap_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午前 問題",
+              "file": "R07秋/R07秋_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07a_ap_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午後 解答例",
+              "file": "R07秋/R07秋_午後_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07a_ap_pm_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "秋期 午後 採点講評",
+              "file": "R07秋/R07秋_午後_採点講評.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07a_ap_pm_cmnt.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "秋期 午後 問題",
+              "file": "R07秋/R07秋_午後_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07a_ap_pm_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午前 解答例",
+              "file": "R07春/R07春_午前_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_am_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午前 問題",
+              "file": "R07春/R07春_午前_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_am_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午後 解答例",
+              "file": "R07春/R07春_午後_解答例.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "春期 午後 採点講評",
+              "file": "R07春/R07春_午後_採点講評.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_cmnt.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "question",
+              "section": "春期 午後 問題",
+              "file": "R07春/R07春_午後_問題.pdf",
+              "sourceUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        }
+      ]
     }
   }
 }
