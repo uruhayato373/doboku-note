@@ -1815,6 +1815,28 @@
         "pending": ["令和9年度（2027年）の日程（令和8年度の案内のみ公表）"],
         "notPublished": []
       }
+    },
+    "it-passport": {
+      "label": "ITパスポート試験",
+      "year": 2026,
+      "source": "https://www3.jitec.ipa.go.jp/JitesCbt/index.html",
+      "events": {},
+      "periods": {
+        "exam": {
+          "label": "CBT 試験（全国の試験会場）",
+          "window": "年間を通じて随時実施（受験者が試験会場と日時を選んで申し込む）"
+        }
+      },
+      "note": "CBT（Computer Based Testing）方式で年間を通じて随時実施され、全国共通の試験日はない。合格発表は受験月ごとに翌月中旬（令和8年10月度は 2026-11-20 発表）。2027年度から新しい試験制度（シラバス案 Ver.0.1・2026-08-31 掲載）へ移る予定。2026-12-11 に IPA の iパス トップページと試験内容のページで照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [
+          "2027年度からの新試験制度の開始時期と内容（シラバス案の段階）"
+        ],
+        "notPublished": []
+      }
     }
   }
 }

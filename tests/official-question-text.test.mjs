@@ -148,7 +148,7 @@ const LEGACY_PAGE = new RegExp(
     String.raw`|civil-construction-[12][\\/](?:primary-[a-z0-9-]+|secondary-[rh]\d{2}|secondary-[a-z-]+-past-problems)` +
     String.raw`|pe-comprehensive-management[\\/][hr]\d{2}-primary|surveyor[\\/]primary-r\d{2})[\\/]article\.mdx$`,
 );
-const QUESTION_HEADING_LINE = /^(?:##\s+(?:[ⅠⅡⅢⅣIVX]+[-－]\d|問題\s*(?:No\.\s*)?\d|No\.\s*\d)|#{2,3}\s+(?:令和|平成)(?:\d+|元)年度)/m;
+const QUESTION_HEADING_LINE = /^(?:##\s+(?:[ⅠⅡⅢⅣIVX]+[-－]\d|問題\s*(?:No\.\s*)?\d|問\d|No\.\s*\d)|#{2,3}\s+(?:令和|平成)(?:\d+|元)年度)/m;
 
 test('印を持つページの集合は、置き換え前の正規表現の対象ページを全て含み、余分なページは設問の見出しを持つ（DN-0565）', () => {
   const files = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z', 'content/site'], { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 1 << 26 })
@@ -172,4 +172,9 @@ test('印の読み取り: frontmatter の officialQuestions: true だけ。false
   assert.equal(hasOfficialQuestionMark('---\ntitle: x\n---\nofficialQuestions: true\n'), false);
   assert.equal(hasOfficialQuestionMark('officialQuestions: true\n'), false);
   assert.equal(isOfficialQuestionFile(join(REPO_ROOT, 'content/site/no-such/article.mdx')), false);
+});
+
+test('ITパスポートの設問見出し「## 問N」から解説の <details> までが公式問題の逐語', () => {
+  const r = officialTextRanges('## 問1\n\n本文\n\n| a | b | c | d |\n\n<details>\n解説\n## 問2\n本文2');
+  assert.deepEqual([...r.keys()], [1, 2, 3, 4, 5, 6, 9, 10]);
 });

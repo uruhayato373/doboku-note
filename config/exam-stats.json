@@ -894,6 +894,39 @@
         "pending": ["R8 第2次試験の統計（2027-01-13 合格発表後）"],
         "notPublished": []
       }
+    },
+    "it-passport": {
+      "label": "ITパスポート試験",
+      "issuer": "独立行政法人情報処理推進機構（IPA）",
+      "source": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/statistics.html",
+      "latest": {
+        "year": "R7",
+        "fiscalYear": 2025,
+        "applicants": 307266,
+        "examinees": 271352,
+        "passers": 132012,
+        "passRate": 48.6
+      },
+      "history": [
+        {
+          "year": "R6",
+          "fiscalYear": 2024,
+          "applicants": 309068,
+          "examinees": 273905,
+          "passers": 134617,
+          "passRate": 49.1
+        }
+      ],
+      "note": "年度（4月度〜翌3月度）の累計。令和8年度は 4〜10月度の累計で応募 153,055・受験 135,565・合格 66,475（49.0%）。CBT で毎月実施のため月度ごとの統計もある。2026-12-11 に IPA の統計資料（令和8年10月分）の推移表で照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [
+          "令和8年度の通年の統計（2027年3月度の結果の公表後）"
+        ],
+        "notPublished": []
+      }
     }
   },
   "peSecondaryDivisions": {

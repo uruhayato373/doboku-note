@@ -944,6 +944,7 @@
     --exam-pe-water-supply: #0e6e8c; /* 上下水道部門＝シアン（note-cover-tokens.json exams.pe-water-supply.base と同一） */
     --exam-pe-fisheries: #0f6e5f;    /* 水産部門＝海の緑（note-cover-tokens.json exams.pe-fisheries.base と同一） */
     --exam-pipe-work: #1d6a7a;       /* 管工事＝配管の青緑（note カバーの管工事色と同一） */
+    --exam-it-passport: #9a6b1e;     /* ITパスポート＝ブロンズ（note 商品が無いので note-cover-tokens.json exams.common.base を共有） */
 
     /* CTA バナー画像上の文字色。背景イラスト（cta-bg/*.webp）は常に明色でテーマ非追従のため、
        文字はダーク固定にして可読性を担保する（.dark で上書きしない＝両テーマで同値）。 */
@@ -1068,6 +1069,7 @@
     --exam-pe-water-supply: #5bb5d1;
     --exam-pe-fisheries: #5cbfae;
     --exam-pipe-work: #5fb3c4;
+    --exam-it-passport: #c99a4e;
 
     /* Editorial palette — Soft Editorial dark (2026-07)。
        paper を bg より 1 段明るくしカードに浮遊感を与える。ink 系は寒色寄せで accent と色温度統一。 */

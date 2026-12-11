@@ -137,6 +137,7 @@ const PAGE_GATE_CATEGORIES = new Set(['pe-water-supply', 'pe-fisheries', 'civil-
 // ページ単位の検査から外すカテゴリと理由。記事のあるカテゴリは検査対象かここのどちらかに入れる（入れ忘れは検査不成立で止める）。
 const PAGE_GATE_EXCLUDED: Record<string, string> = {
   'civil-practice': '土木施工の実務記事。本文と記事末に有料教材を出さず、テーマのページで資格の記事と教材に出会う設計（content-taxonomy.md §6-3）',
+  'it-passport': 'このカテゴリは教材（note 商品）を作っていない（2026-12-11 に過去問とガイドだけで展開）。商品を出したら PAGE_GATE_CATEGORIES へ移す', // qualification-ssot: allow 検査から外す理由の一覧で、資格名の対応表ではない
   laws: '法令の解説。どの資格の読者も読むので 1 つの教材へ送らず、実務記事と同じくテーマのページから教材へつなぐ（DN-0890 で決めた）',
 };
 

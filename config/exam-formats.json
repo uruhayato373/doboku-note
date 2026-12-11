@@ -1312,6 +1312,31 @@
         "pending": [],
         "notPublished": []
       }
+    },
+    "it-passport": {
+      "stages": [
+        {
+          "key": "written",
+          "label": "CBT 試験",
+          "types": [
+            "mcq"
+          ],
+          "detail": "四肢択一式の小問100問を120分で解く（CBT）。ストラテジ系35問程度・マネジメント系20問程度・テクノロジ系45問程度。IRT による評価点で、総合評価点 600 点以上かつ分野別評価点がそれぞれ 300 点以上で合格（1,000 点満点）。100問のうち 8 問は評価に使わない"
+        }
+      ],
+      "pastExams": {
+        "questions": "public",
+        "answers": "public",
+        "note": "IPA が実際に出題した問題から 100 問を「公開問題」として年度ごとに公開し、解答例も公開している。過去問題の使用は許諾・使用料が不要（出典の明記が条件。著作権は放棄していない）",
+        "source": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/questions.html"
+      },
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [],
+        "notPublished": []
+      }
     }
   }
 }

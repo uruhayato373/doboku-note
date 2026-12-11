@@ -56,7 +56,10 @@ export function parseAnswerLine(text) {
   if (/参照/u.test(t)) return { kind: 'essay', numbers: [] };
   if (/(全員|得点|正解扱い|なし)/u.test(t) && !/又は|または/u.test(t)) return { kind: 'void', numbers: [] };
   const numbers = [...new Set((t.match(DIGITS) ?? []).map((d) => Number(toAscii(d))))].filter((n) => n >= 1 && n <= 9);
-  return numbers.length ? { kind: 'numbers', numbers } : { kind: 'unknown', numbers: [] };
+  if (numbers.length) return { kind: 'numbers', numbers };
+  // 選択肢をア〜エで書く試験（ITパスポートの公開問題）は記号を 1〜5 の番号に写す（ア=1）。記号は 1 文字ずつ独立したものだけ読む
+  const kana = [...new Set((t.match(/(?<![ァ-ヶー])[アイウエオ](?![ァ-ヶー])/gu) ?? []).map((k) => 'アイウエオ'.indexOf(k) + 1))];
+  return kana.length ? { kind: 'numbers', numbers: kana } : { kind: 'unknown', numbers: [] };
 }
 
 /** 問いの文（最後の「どれか」「選べ」の文） */
