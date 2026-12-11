@@ -57,8 +57,8 @@ export function parseAnswerLine(text) {
   if (/(全員|得点|正解扱い|なし)/u.test(t) && !/又は|または/u.test(t)) return { kind: 'void', numbers: [] };
   const numbers = [...new Set((t.match(DIGITS) ?? []).map((d) => Number(toAscii(d))))].filter((n) => n >= 1 && n <= 9);
   if (numbers.length) return { kind: 'numbers', numbers };
-  // 選択肢をア〜エで書く試験（ITパスポートの公開問題）は記号を 1〜5 の番号に写す（ア=1）。記号は 1 文字ずつ独立したものだけ読む
-  const kana = [...new Set((t.match(/(?<![ァ-ヶー])[アイウエオ](?![ァ-ヶー])/gu) ?? []).map((k) => 'アイウエオ'.indexOf(k) + 1))];
+  // 選択肢をア〜エで書く試験（ITパスポートの公開問題）は記号を番号に写す（ア=1。基本情報の科目B はコ=10 まで）。記号は 1 文字ずつ独立したものだけ読む
+  const kana = [...new Set((t.match(/(?<![ァ-ヶー])[アイウエオカキクケコ](?![ァ-ヶー])/gu) ?? []).map((k) => 'アイウエオカキクケコ'.indexOf(k) + 1))];
   return kana.length ? { kind: 'numbers', numbers: kana } : { kind: 'unknown', numbers: [] };
 }
 
