@@ -2933,8 +2933,8 @@ const MAGAZINES_RAW = {
   // 2026-12-11 台帳のみ登録（未公開）。原稿は別担当が執筆中。
   'it-passport-anki-note': {
     id: 'it-passport-anki-note',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nce22e57bfc19',
     qualification: 'it-passport',
     title: 'ITパスポート｜直前暗記ノート（一問一答150問・令和元〜8年度の頻出論点と計算の型）',
     description: 'ITパスポートの令和元〜8年度で繰り返し出た論点を、分野別の一問一答150問に整理した暗記ノート。計算の型つき。最初の分野は無料。',
@@ -2960,8 +2960,8 @@ const MAGAZINES_RAW = {
   // 2026-12-11 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/ITパスポート/過去問PDF/spec.json）。
   'it-passport-pdf': {
     id: 'it-passport-pdf',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n806e0bea55fd',
     qualification: 'it-passport',
     title: 'ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）',
     description: 'ITパスポート試験の令和元〜8年度 全800問を収録。全選択肢の正誤の理由と計算問題の途中式を解説したA4印刷用PDF。年度別の3分冊。',

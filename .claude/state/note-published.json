@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-11T11:53:38.987Z",
+  "updatedAt": "2026-12-11T12:13:32.073Z",
   "items": [
     {
       "slug": "1級・2級土木/1級土木/1級経験記述R6新形式と設問書き分け",
@@ -6891,6 +6891,41 @@
       "magazines": [],
       "utmCampaign": "civil-career-support-role",
       "title": "発注者支援への転職｜仕事内容・常駐先・配属変更で確認したいこと"
+    },
+    {
+      "slug": "ITパスポート/magazines/ITパスポート-直前暗記ノート",
+      "path": "content/note/ITパスポート/magazines/ITパスポート-直前暗記ノート/article.md",
+      "exam": "ITパスポート",
+      "magazine": "ITパスポート-直前暗記ノート",
+      "noteUrl": "https://note.com/dobokunote/n/nce22e57bfc19",
+      "noteId": "nce22e57bfc19",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "pricing": "paid",
+      "price": 980,
+      "contentType": "product",
+      "series": "ITパスポート-直前暗記ノート",
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "it-passport-anki-note",
+      "title": "ITパスポート｜直前暗記ノート（一問一答150問・令和元〜8年度の頻出論点と計算の型）"
+    },
+    {
+      "slug": "ITパスポート/過去問PDF",
+      "path": "content/note/ITパスポート/過去問PDF/article.md",
+      "exam": "ITパスポート",
+      "noteUrl": "https://note.com/dobokunote/n/n806e0bea55fd",
+      "noteId": "n806e0bea55fd",
+      "status": "published",
+      "publishedAt": "2026-12-11",
+      "pricing": "paid",
+      "price": 1480,
+      "contentType": "product",
+      "series": null,
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "it-passport-pdf",
+      "title": "ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）"
     },
     {
       "slug": "RCCM/magazines/RCCM問題I-業務経験論文テンプレ",
@@ -21417,41 +21452,6 @@
   ],
   "unpublished": [
     {
-      "slug": "ITパスポート/magazines/ITパスポート-直前暗記ノート",
-      "path": "content/note/ITパスポート/magazines/ITパスポート-直前暗記ノート/article.md",
-      "exam": "ITパスポート",
-      "magazine": "ITパスポート-直前暗記ノート",
-      "noteUrl": null,
-      "noteId": null,
-      "status": "draft",
-      "publishedAt": null,
-      "pricing": "paid",
-      "price": 980,
-      "contentType": "product",
-      "series": "ITパスポート-直前暗記ノート",
-      "noteMagazine": null,
-      "magazines": [],
-      "utmCampaign": "it-passport-anki-note",
-      "title": "ITパスポート｜直前暗記ノート（一問一答150問・令和元〜8年度の頻出論点と計算の型）"
-    },
-    {
-      "slug": "ITパスポート/過去問PDF",
-      "path": "content/note/ITパスポート/過去問PDF/article.md",
-      "exam": "ITパスポート",
-      "noteUrl": null,
-      "noteId": null,
-      "status": "draft",
-      "publishedAt": null,
-      "pricing": "paid",
-      "price": 1480,
-      "contentType": "product",
-      "series": null,
-      "noteMagazine": null,
-      "magazines": [],
-      "utmCampaign": "it-passport-pdf",
-      "title": "ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）"
-    },
-    {
       "slug": "技術士水産部門/magazines/BK-01_水産土木/R01",
       "path": "content/note/技術士水産部門/magazines/BK-01_水産土木/R01/article-II1.md",
       "exam": "技術士水産部門",
@@ -22874,7 +22874,7 @@
       "key": null,
       "title": "ITパスポート｜直前暗記ノート（一問一答150問・令和元〜8年度の頻出論点と計算の型）",
       "price": "¥980",
-      "published": false
+      "published": true
     },
     {
       "id": "it-passport-chokuzen-pack",
@@ -22888,7 +22888,7 @@
       "key": null,
       "title": "ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）",
       "price": "¥1,480",
-      "published": false
+      "published": true
     },
     {
       "id": "pavement-1-keiken-magazine",

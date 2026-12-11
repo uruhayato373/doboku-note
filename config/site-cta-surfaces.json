@@ -90,8 +90,9 @@
       "reason": "note の商品がまだ無い（DN-1098・販売の時期は運営者の判断）"
     },
     "it-passport": {
-      "lead": "none",
-      "reason": "note の商品がまだ無い（2026-12-11 に過去問とガイドだけで展開・商品は流入を見て運営者が決める）"
+      "lead": "product",
+      "product": "it-passport-pdf",
+      "reason": "note に ITパスポートのもくじが無い"
     },
     "fundamental-information-engineer": {
       "lead": "none",

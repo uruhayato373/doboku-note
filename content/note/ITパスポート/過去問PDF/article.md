@@ -2,7 +2,10 @@
 notePricing: paid
 noteContentType: product
 utmCampaign: it-passport-pdf
-noteStatus: draft
+notePublishedAt: "2026-12-11"
+noteId: "n806e0bea55fd"
+noteUrl: "https://note.com/dobokunote/n/n806e0bea55fd"
+noteStatus: published
 price: 1480
 paidBoundary: "PDF のダウンロードと使い方"
 title: "ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）"
@@ -16,6 +19,8 @@ cover:
   benefit: "8回分を紙で解き切れる"
 ---
 # ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）
+
+**【お知らせ】PDF は 2026年12月12日に添付します。添付が終わるまでは購入をお待ちください。**
 
 **こんな人のための記事です**
 

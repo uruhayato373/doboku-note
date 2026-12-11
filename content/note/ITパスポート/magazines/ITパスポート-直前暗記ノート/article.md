@@ -3,7 +3,10 @@ notePricing: paid
 noteSeries: ITパスポート-直前暗記ノート
 noteContentType: product
 utmCampaign: it-passport-anki-note
-noteStatus: draft
+notePublishedAt: "2026-12-11"
+noteId: "nce22e57bfc19"
+noteUrl: "https://note.com/dobokunote/n/nce22e57bfc19"
+noteStatus: published
 price: 980
 paidBoundary: "ストラテジ系｜財務と損益の計算"
 coverTitle: ["ITパスポート", "直前暗記ノート"]
