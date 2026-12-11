@@ -67,7 +67,7 @@
 
 ## Project
 - [3層・合格者戦略](project_v3_strategy.md) — 運営者は総監合格済・言及ルール
-- [資格展開SSOT](project_qualification_expansion_ssot.md) — 展開判断・行政書士取得決定
+- [資格展開SSOT](project_qualification_expansion_ssot.md) — 展開判断・行政書士は合格済み（代行は登録後）
 - [NSM・領域・週次](project_nsm.md) — 月受取額NSM・8領域・週次
 - [モデル前提](project_model_assumptions.md) — Opus5.5前提・サブスクのみ（API不使用）
 - [分類SSOT](project_content_taxonomy.md) — 領域×資格×型×タグ
