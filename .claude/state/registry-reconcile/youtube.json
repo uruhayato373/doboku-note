@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T07:57:11.485Z",
+  "checkedAt": "2026-12-10T11:34:46.556Z",
   "channel": "youtube",
   "targets": 127,
   "checked": 127,
   "observed": 127,
   "advanced": [
-    "civil-construction-2/keiken-koji-gaiyo-kakikata/youtube.longform",
-    "rccm/rccm-mondai3-ronbun-kata/youtube.longform"
+    "civil-construction-2/keiken-anzen-kakikata/youtube.longform",
+    "civil-construction-2/keiken-hinshitsu-kakikata/youtube.longform",
+    "pe-comprehensive-management/sokan-kojutsu-tachiba/youtube.longform.republish"
   ],
   "findings": []
 }

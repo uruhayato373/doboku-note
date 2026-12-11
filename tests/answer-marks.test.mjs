@@ -122,6 +122,10 @@ test('記述式・全員得点は数えるだけで照合しない', () => {
   assert.equal(parseAnswerLine('受験者全員に得点（出題不備）').kind, 'void');
   assert.deepEqual(parseAnswerLine('3 又は 4（公式に両方を正答扱い）'), { kind: 'numbers', numbers: [3, 4] });
   assert.deepEqual(parseAnswerLine('(2), (4)').numbers, [2, 4]);
+  // ア〜エの記号で書く正答（ITパスポートの公開問題）はア=1 の番号に写す。語の一部のカタカナは読まない
+  assert.deepEqual(parseAnswerLine('ウ'), { kind: 'numbers', numbers: [3] });
+  assert.deepEqual(parseAnswerLine('エ'), { kind: 'numbers', numbers: [4] });
+  assert.equal(parseAnswerLine('ウイルス').kind, 'unknown');
 });
 
 test('問いの向き: 適当でない・不適切は否定、適当な・最も適切なは肯定、「なければならない」は照合しない', () => {

@@ -31,6 +31,11 @@ export function yearOfCode(code) {
  * 資格ごとの配線。quizExam は build-quiz-data.mjs の SOURCES の exam（civil-2 は演習データの JSON を直接読む）。
  * locate(id, q) は { year, article, no, question: RegExp, answer: RegExp } を返す。question・answer は在庫台帳のファイルの section に当てる。
  */
+// ITパスポートの公開問題の分野の境目（[ストラテジ系の最後, マネジメント系の最後]）。新しい年度を載せたら足す
+const IT_PASSPORT_FIELD_BOUNDS = {
+  r01: [35, 55], r02: [35, 55], r03: [35, 55], r04: [35, 54], r05: [35, 55], r06: [35, 55], r07: [35, 55], r08: [34, 54],
+};
+
 export const LEDGER_EXAMS = {
   'civil-construction-1': {
     quizExam: 'civil-1',
@@ -120,6 +125,25 @@ export const LEDGER_EXAMS = {
       return { year: yearOfCode(m[1]), article: q?.article || `surveyor/primary-${m[1]}`, no: `No.${Number(m[2])}`, question: /筆記/, answer: /筆記/ };
     },
   },
+  // ITパスポートの公開問題（年度ごとに 100 問を分野別の 3 記事に分けて載せる。分野の境目は年度で違う）。ID は rNN-NNN（問番号 3 桁）
+  'it-passport': {
+    quizExam: 'it-passport',
+    source: { kind: 'mdx', dir: 'it-passport', article: /^primary-r\d{2}-(?:strategy|management|technology)$/, headingId: (h, slug) => {
+      const m = /^問(\d+)$/.exec(h);
+      return m ? `${slug.split('-')[1]}-${m[1].padStart(3, '0')}` : null;
+    } },
+    locate(id, q) {
+      const m = /^(r\d{2})-(\d{3})$/.exec(id);
+      if (!m) return null;
+      const no = Number(m[2]);
+      // 分野の境目（ストラテジ系の最後・マネジメント系の最後）。問題冊子の「問1から問35までは…」で年度ごとに確かめた値
+      const bounds = IT_PASSPORT_FIELD_BOUNDS[m[1]];
+      if (!bounds) return null;
+      const [s1, s2] = bounds;
+      const field = no <= s1 ? 'strategy' : no <= s2 ? 'management' : 'technology';
+      return { year: yearOfCode(m[1]), article: q?.article || `it-passport/primary-${m[1]}-${field}`, no: `問${no}`, question: /公開問題/, answer: /解答例/ };
+    },
+  },
   surveyor: {
     quizExam: 'surveyor',
     source: { kind: 'mdx', dir: 'surveyor', article: /^gozen-r\d{2}$/, headingId: (h, slug) => {
@@ -162,8 +186,10 @@ export function parseMdxQuestions(text, { dir, slug, headingId }) {
     const heading = block.split('\n', 1)[0].normalize('NFKC').trim();
     const id = headingId(heading, slug);
     if (!id) continue;
-    const m = /\*\*正[答解][：:]\s*\(?([1-5])/.exec(block.normalize('NFKC'));
-    out.push({ id, correct: m ? Number(m[1]) : null, article: `${dir}/${slug}` });
+    const m = /\*\*正[答解][：:]\s*\(?([1-5]|[アイウエオ](?![ァ-ヶー]))/.exec(block.normalize('NFKC'));
+    // 選択肢をア〜エで書く試験（ITパスポート）は記号を番号に写す（ア=1。answer-marks の parseAnswerLine と同じ対応）
+    const correct = m ? (/[1-5]/.test(m[1]) ? Number(m[1]) : 'アイウエオ'.indexOf(m[1]) + 1) : null;
+    out.push({ id, correct, article: `${dir}/${slug}` });
   }
   return out;
 }

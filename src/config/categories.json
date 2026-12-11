@@ -684,5 +684,45 @@
         }
       ]
     }
+  },
+  {
+    "slug": "it-passport",
+    "qualification": "it-passport",
+    "label": "ITパスポート",
+    "seoTitle": "ITパスポート 過去問一覧｜令和元〜8年度の公開問題 計800問の解答と解説",
+    "subtitle": "公開問題の解説と分野別の対策",
+    "description": "ITパスポート試験（IPA）の対策。令和元年度秋期〜令和8年度の公開問題 8 回分をストラテジ系・マネジメント系・テクノロジ系に分け、IPA の解答例と照合した正答と選択肢ごとの解説つきで収録。試験の仕組み（CBT・IRT の評価点と分野別の合格基準）と分野別の学習計画を、基本情報技術者・応用情報技術者の合格者が整理したノート。",
+    "variant": "pe",
+    "area": "exam",
+    "groups": [
+      "guide",
+      "primary"
+    ],
+    "order": 39,
+    "layout": {
+      "view": "concrete",
+      "sort": "concrete",
+      "ogpExamKey": "common",
+      "groupLabels": {
+        "guide": "受験ガイド",
+        "primary": "公開問題（過去問）"
+      },
+      "groupDescriptions": {
+        "guide": "試験の仕組み・分野別の出題・学習計画",
+        "primary": "令和元〜8年度の公開問題 8 回分を分野別に。IPA の解答例と照合した正答と選択肢ごとの解説"
+      },
+      "jumps": [
+        {
+          "href": "#sec-guide",
+          "label": "受験ガイド",
+          "goal": "試験を知る"
+        },
+        {
+          "href": "#sec-primary",
+          "label": "公開問題",
+          "goal": "過去問を解く"
+        }
+      ]
+    }
   }
 ]

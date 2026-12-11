@@ -4119,6 +4119,45 @@
       ]
     },
     {
+      "id": "ipa-itpassport-public-questions",
+      "title": "ITパスポート試験 公開問題と解答例（独立行政法人情報処理推進機構）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/questions.html"
+      },
+      "appliesTo": [
+        "content/site/it-passport/primary-*/article.mdx"
+      ]
+    },
+    {
+      "id": "ipa-itpassport-exam-content",
+      "title": "ITパスポート試験 試験内容・出題範囲（独立行政法人情報処理推進機構）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www3.jitec.ipa.go.jp/JitesCbt/html/about/range.html"
+      }
+    },
+    {
+      "id": "ipa-itpassport-statistics",
+      "title": "ITパスポート試験 統計情報（独立行政法人情報処理推進機構）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/statistics.html"
+      }
+    },
+    {
+      "id": "ipa-itpassport-syllabus-6-5",
+      "title": "ITパスポート試験 シラバス Ver.6.5（独立行政法人情報処理推進機構・2026年1月8日掲載）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/shiken/syllabus/omgdg50000005kn1-att/syllabus_ip_ver6_5.pdf"
+      }
+    },
+    {
       "id": "gsi-level-survey",
       "title": "水準点の測量（国土地理院）",
       "class": "government-publication",

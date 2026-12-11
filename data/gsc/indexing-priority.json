@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T02:57:59.312Z",
-  "batchFile": "data/gsc/url-inspection/2026-12-04T02-46-31.json",
-  "gscPageFile": "data/gsc/reports/2026-12-04.json#page",
+  "generatedAt": "2026-12-10T16:24:31.175Z",
+  "batchFile": "data/gsc/url-inspection/2026-12-10T16-16-03.json",
+  "gscPageFile": "data/gsc/reports/2026-12-11.json#page",
   "gscPageWindow": {
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-30"
+    "startDate": "2026-11-10",
+    "endDate": "2026-12-07"
   },
   "counts": {
-    "inspected": 2198,
-    "indexed": 1701,
-    "candidates": 497,
-    "withDemand": 11,
-    "cooledDown": 0
+    "inspected": 2293,
+    "indexed": 1981,
+    "candidates": 301,
+    "withDemand": 5,
+    "cooledDown": 11
   },
   "priorityQualifications": [
     "civil-construction-1",
@@ -23,130 +23,88 @@
   "minIndexedForOwnMean": 3,
   "types": [
     {
-      "type": "exam/concrete-chief-engineer/primary",
-      "qualification": "concrete-chief-engineer",
+      "type": "exam/concrete-diagnostician/textbook",
+      "qualification": "concrete-diagnostician",
       "priorityQualification": false,
-      "inspected": 8,
-      "indexed": 7,
+      "inspected": 6,
+      "indexed": 5,
       "unindexed": 1,
-      "unindexedRate": 0.125,
+      "unindexedRate": 0.167,
       "basis": "own",
-      "meanSource": "exam/concrete-chief-engineer/primary",
-      "meanSourceIndexed": 7,
-      "meanImpressions": 279.67,
-      "expectedValue": 34.96
-    },
-    {
-      "type": "exam/surveyor/guide",
-      "qualification": "surveyor",
-      "priorityQualification": false,
-      "inspected": 9,
-      "indexed": 7,
-      "unindexed": 2,
-      "unindexedRate": 0.222,
-      "basis": "own",
-      "meanSource": "exam/surveyor/guide",
-      "meanSourceIndexed": 7,
-      "meanImpressions": 79.5,
-      "expectedValue": 17.67
-    },
-    {
-      "type": "standards/std-hub",
-      "qualification": null,
-      "priorityQualification": false,
-      "inspected": 14,
-      "indexed": 11,
-      "unindexed": 3,
-      "unindexedRate": 0.214,
-      "basis": "own",
-      "meanSource": "standards/std-hub",
-      "meanSourceIndexed": 11,
-      "meanImpressions": 44.5,
-      "expectedValue": 9.54
-    },
-    {
-      "type": "exam/pe-construction/guide",
-      "qualification": "pe-construction",
-      "priorityQualification": true,
-      "inspected": 23,
-      "indexed": 21,
-      "unindexed": 2,
-      "unindexedRate": 0.087,
-      "basis": "own",
-      "meanSource": "exam/pe-construction/guide",
-      "meanSourceIndexed": 21,
-      "meanImpressions": 48.15,
-      "expectedValue": 4.19
-    },
-    {
-      "type": "exam/pe-first-stage/primary",
-      "qualification": "pe-first-stage",
-      "priorityQualification": false,
-      "inspected": 80,
-      "indexed": 78,
-      "unindexed": 2,
-      "unindexedRate": 0.025,
-      "basis": "own",
-      "meanSource": "exam/pe-first-stage/primary",
-      "meanSourceIndexed": 78,
-      "meanImpressions": 105.48,
-      "expectedValue": 2.64
+      "meanSource": "exam/concrete-diagnostician/textbook",
+      "meanSourceIndexed": 5,
+      "meanImpressions": 53.75,
+      "expectedValue": 8.96
     },
     {
       "type": "exam/civil-construction-1/textbook",
       "qualification": "civil-construction-1",
       "priorityQualification": true,
       "inspected": 73,
-      "indexed": 72,
-      "unindexed": 1,
-      "unindexedRate": 0.014,
+      "indexed": 71,
+      "unindexed": 2,
+      "unindexedRate": 0.027,
       "basis": "own",
       "meanSource": "exam/civil-construction-1/textbook",
-      "meanSourceIndexed": 72,
-      "meanImpressions": 106.01,
-      "expectedValue": 1.45
+      "meanSourceIndexed": 71,
+      "meanImpressions": 91.46,
+      "expectedValue": 2.51
     },
     {
-      "type": "practice",
-      "qualification": null,
-      "priorityQualification": false,
-      "inspected": 190,
-      "indexed": 186,
-      "unindexed": 4,
-      "unindexedRate": 0.021,
+      "type": "exam/pe-comprehensive-management/guide",
+      "qualification": "pe-comprehensive-management",
+      "priorityQualification": true,
+      "inspected": 27,
+      "indexed": 26,
+      "unindexed": 1,
+      "unindexedRate": 0.037,
       "basis": "own",
-      "meanSource": "practice",
-      "meanSourceIndexed": 186,
-      "meanImpressions": 68.39,
-      "expectedValue": 1.44
+      "meanSource": "exam/pe-comprehensive-management/guide",
+      "meanSourceIndexed": 26,
+      "meanImpressions": 66.4,
+      "expectedValue": 2.46
     },
     {
-      "type": "exam/civil-construction-2/primary",
+      "type": "exam/civil-construction-2/guide",
       "qualification": "civil-construction-2",
       "priorityQualification": false,
-      "inspected": 18,
-      "indexed": 17,
+      "inspected": 33,
+      "indexed": 32,
       "unindexed": 1,
-      "unindexedRate": 0.056,
+      "unindexedRate": 0.03,
       "basis": "own",
-      "meanSource": "exam/civil-construction-2/primary",
-      "meanSourceIndexed": 17,
-      "meanImpressions": 19.06,
-      "expectedValue": 1.06
+      "meanSource": "exam/civil-construction-2/guide",
+      "meanSourceIndexed": 32,
+      "meanImpressions": 45.58,
+      "expectedValue": 1.38
     },
     {
       "type": "exam/pe-comprehensive-management/past-exams",
       "qualification": "pe-comprehensive-management",
       "priorityQualification": true,
       "inspected": 36,
-      "indexed": 33,
-      "unindexed": 3,
-      "unindexedRate": 0.083,
+      "indexed": 34,
+      "unindexed": 2,
+      "unindexedRate": 0.056,
       "basis": "own",
       "meanSource": "exam/pe-comprehensive-management/past-exams",
-      "meanSourceIndexed": 33,
-      "meanImpressions": 8.09,
-      "expectedValue": 0.67
+      "meanSourceIndexed": 34,
+      "meanImpressions": 9.03,
+      "expectedValue": 0.5
+    },
+    {
+      "type": "practice",
+      "qualification": null,
+      "priorityQualification": false,
+      "inspected": 191,
+      "indexed": 190,
+      "unindexed": 1,
+      "unindexedRate": 0.005,
+      "basis": "own",
+      "meanSource": "practice",
+      "meanSourceIndexed": 190,
+      "meanImpressions": 84.29,
+      "expectedValue": 0.44
     },
     {
       "type": "exam/civil-construction-1/primary",
@@ -159,565 +117,142 @@
       "basis": "own",
       "meanSource": "exam/civil-construction-1/primary",
       "meanSourceIndexed": 35,
-      "meanImpressions": 9.53,
-      "expectedValue": 0.26
+      "meanImpressions": 11.82,
+      "expectedValue": 0.33
     },
     {
-      "type": "exam/pe-comprehensive-management/keywords",
-      "qualification": "pe-comprehensive-management",
-      "priorityQualification": true,
-      "inspected": 663,
-      "indexed": 649,
-      "unindexed": 14,
-      "unindexedRate": 0.021,
-      "basis": "own",
-      "meanSource": "exam/pe-comprehensive-management/keywords",
-      "meanSourceIndexed": 649,
-      "meanImpressions": 8.14,
-      "expectedValue": 0.17
-    },
-    {
-      "type": "exam/pe-construction/past-exams",
-      "qualification": "pe-construction",
-      "priorityQualification": true,
-      "inspected": 180,
-      "indexed": 179,
+      "type": "exam/pe-first-stage/primary",
+      "qualification": "pe-first-stage",
+      "priorityQualification": false,
+      "inspected": 170,
+      "indexed": 169,
       "unindexed": 1,
       "unindexedRate": 0.006,
       "basis": "own",
-      "meanSource": "exam/pe-construction/past-exams",
-      "meanSourceIndexed": 179,
-      "meanImpressions": 9.6,
-      "expectedValue": 0.05
+      "meanSource": "exam/pe-first-stage/primary",
+      "meanSourceIndexed": 169,
+      "meanImpressions": 45.59,
+      "expectedValue": 0.27
     },
     {
       "type": "standards/chapters",
       "qualification": null,
       "priorityQualification": false,
       "inspected": 481,
-      "indexed": 19,
-      "unindexed": 462,
-      "unindexedRate": 0.96,
+      "indexed": 182,
+      "unindexed": 299,
+      "unindexedRate": 0.622,
       "basis": "own",
       "meanSource": "standards/chapters",
-      "meanSourceIndexed": 19,
-      "meanImpressions": 0,
-      "expectedValue": 0
+      "meanSourceIndexed": 182,
+      "meanImpressions": 0.28,
+      "expectedValue": 0.17
+    },
+    {
+      "type": "exam/pe-comprehensive-management/keywords",
+      "qualification": "pe-comprehensive-management",
+      "priorityQualification": true,
+      "inspected": 663,
+      "indexed": 661,
+      "unindexed": 2,
+      "unindexedRate": 0.003,
+      "basis": "own",
+      "meanSource": "exam/pe-comprehensive-management/keywords",
+      "meanSourceIndexed": 661,
+      "meanImpressions": 8.13,
+      "expectedValue": 0.02
     }
   ],
   "items": [
     {
-      "path": "/exam/concrete-chief-engineer/primary/durability",
+      "path": "/practice/urban-park-management",
       "status": "crawled-not-indexed",
       "reason": "クロール済み - インデックス未登録",
-      "impressions": 24,
-      "clicks": 2,
-      "type": "exam/concrete-chief-engineer/primary",
-      "expectedValue": 34.96
+      "impressions": 35,
+      "clicks": 1,
+      "type": "practice",
+      "expectedValue": 0.44
     },
     {
-      "path": "/standards/shikoku/manual",
+      "path": "/exam/concrete-diagnostician/textbook/assessment",
       "status": "crawled-not-indexed",
       "reason": "クロール済み - インデックス未登録",
-      "impressions": 16,
-      "clicks": 2,
-      "type": "standards/std-hub",
-      "expectedValue": 9.54
+      "impressions": 22,
+      "clicks": 1,
+      "type": "exam/concrete-diagnostician/textbook",
+      "expectedValue": 8.96
     },
     {
-      "path": "/exam/civil-construction-1/primary/r07-a",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 10,
-      "clicks": 6,
-      "type": "exam/civil-construction-1/primary",
-      "expectedValue": 0.26
-    },
-    {
-      "path": "/exam/pe-first-stage/primary/r01-aptitude",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 10,
-      "clicks": 3,
-      "type": "exam/pe-first-stage/primary",
-      "expectedValue": 2.64
-    },
-    {
-      "path": "/exam/pe-construction/guide/pe-secondary-essay-guide",
+      "path": "/exam/civil-construction-1/textbook/leveling",
       "status": "crawled-not-indexed",
       "reason": "クロール済み - インデックス未登録",
       "impressions": 7,
-      "clicks": 1,
-      "type": "exam/pe-construction/guide",
-      "expectedValue": 4.19
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/past-exams/r02-primary",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 3,
-      "clicks": 3,
-      "type": "exam/pe-comprehensive-management/past-exams",
-      "expectedValue": 0.67
-    },
-    {
-      "path": "/exam/civil-construction-2/primary/h21",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 3,
-      "clicks": 1,
-      "type": "exam/civil-construction-2/primary",
-      "expectedValue": 1.06
-    },
-    {
-      "path": "/exam/civil-construction-1/textbook/construction-byproduct-recycle",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 3,
       "clicks": 0,
       "type": "exam/civil-construction-1/textbook",
-      "expectedValue": 1.45
+      "expectedValue": 2.51
     },
     {
-      "path": "/practice/material-selection-receiving",
+      "path": "/exam/pe-first-stage/primary/h28-water-supply",
       "status": "crawled-not-indexed",
       "reason": "クロール済み - インデックス未登録",
-      "impressions": 2,
-      "clicks": 1,
-      "type": "practice",
-      "expectedValue": 1.44
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/demand-forecasting",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 2,
-      "clicks": 1,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/past-exams/h21-secondary",
-      "status": "duplicate",
-      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
-      "impressions": 1,
-      "clicks": 1,
-      "type": "exam/pe-comprehensive-management/past-exams",
-      "expectedValue": 0.67
-    },
-    {
-      "path": "/exam/surveyor/guide/assistant-bunya",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/surveyor/guide",
-      "expectedValue": 17.67
-    },
-    {
-      "path": "/exam/surveyor/guide/gozen-bunya",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/surveyor/guide",
-      "expectedValue": 17.67
-    },
-    {
-      "path": "/standards/kinki/hikkei",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/std-hub",
-      "expectedValue": 9.54
-    },
-    {
-      "path": "/standards/mlit/common",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/std-hub",
-      "expectedValue": 9.54
-    },
-    {
-      "path": "/exam/pe-construction/guide/goukaku-pattern-koumuin",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-construction/guide",
-      "expectedValue": 4.19
-    },
-    {
-      "path": "/exam/pe-first-stage/primary/h24-water-supply",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
+      "impressions": 6,
+      "clicks": 3,
       "type": "exam/pe-first-stage/primary",
-      "expectedValue": 2.64
+      "expectedValue": 0.27
     },
     {
-      "path": "/practice/bridge-periodic-inspection",
+      "path": "/exam/pe-comprehensive-management/keywords/mass-communication",
       "status": "crawled-not-indexed",
       "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "practice",
-      "expectedValue": 1.44
-    },
-    {
-      "path": "/practice/quality-record-site-bcp",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "practice",
-      "expectedValue": 1.44
-    },
-    {
-      "path": "/practice/reference-values",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "practice",
-      "expectedValue": 1.44
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/past-exams/h27-primary",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/past-exams",
-      "expectedValue": 0.67
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/clearance-level",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
+      "impressions": 5,
+      "clicks": 1,
       "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
+      "expectedValue": 0.02
     },
     {
-      "path": "/exam/pe-comprehensive-management/keywords/csv",
+      "path": "/exam/civil-construction-1/textbook/construction-business",
       "status": "crawled-not-indexed",
       "reason": "クロール済み - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
+      "type": "exam/civil-construction-1/textbook",
+      "expectedValue": 2.51
     },
     {
-      "path": "/exam/pe-comprehensive-management/keywords/de-jure-standard",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
+      "path": "/exam/pe-comprehensive-management/guide/public-engineer-after-60",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
       "impressions": 0,
       "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
+      "type": "exam/pe-comprehensive-management/guide",
+      "expectedValue": 2.46
     },
     {
-      "path": "/exam/pe-comprehensive-management/keywords/e-waste",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/global-hr-development",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/human-development-index",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/labor-relations-adjustment-act",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/lifecycle-assessment",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/pollution-control-manager",
-      "status": "duplicate",
-      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/recruitment-management",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/reliability-block-diagram",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/surcharge",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-comprehensive-management/keywords/wellbeing-org",
-      "status": "crawled-not-indexed",
-      "reason": "クロール済み - インデックス未登録",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "exam/pe-comprehensive-management/keywords",
-      "expectedValue": 0.17
-    },
-    {
-      "path": "/exam/pe-construction/past-exams/r07-geotechnical-iii-2",
+      "path": "/exam/civil-construction-2/guide/after-pass",
       "status": "discovered",
       "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
-      "type": "exam/pe-construction/past-exams",
-      "expectedValue": 0.05
+      "type": "exam/civil-construction-2/guide",
+      "expectedValue": 1.38
     },
     {
-      "path": "/standards/chubu/special/1-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "path": "/exam/pe-comprehensive-management/past-exams/h24-primary",
+      "status": "crawled-not-indexed",
+      "reason": "クロール済み - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "type": "exam/pe-comprehensive-management/past-exams",
+      "expectedValue": 0.5
     },
     {
-      "path": "/standards/chubu/special/1-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "path": "/exam/civil-construction-1/primary/h27-b",
+      "status": "crawled-not-indexed",
+      "reason": "クロール済み - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/1-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-11",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-13",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-14",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-15",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-16",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-4",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-5",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-7",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/10-8",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/2-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/3-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/3-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/6-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/6-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "type": "exam/civil-construction-1/primary",
+      "expectedValue": 0.33
     },
     {
       "path": "/standards/chubu/special/6-3",
@@ -726,16 +261,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/6-4",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/6-5",
@@ -744,16 +279,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/6-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/6-7",
@@ -762,124 +288,70 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/6-8",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/6-9",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/7-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/7-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/7-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/7-4",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/7-5",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/8-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/8-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chubu/special/8-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/9-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/9-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chubu/special/9-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/1-1",
@@ -888,16 +360,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/1-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/1-3",
@@ -906,61 +378,52 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/10-14",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/10-15",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/10-16",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chugoku/common/10-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/10-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/10-4",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/10-6",
@@ -969,43 +432,43 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-10",
@@ -1014,16 +477,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-11",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-12",
@@ -1032,7 +495,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-13",
@@ -1041,25 +504,25 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-14",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-15",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-16",
@@ -1068,16 +531,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-17",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-18",
@@ -1086,16 +549,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/chugoku/common/3-2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-3",
@@ -1104,7 +558,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-4",
@@ -1113,34 +567,34 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-5",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-7",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-8",
@@ -1149,34 +603,34 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/3-2-9",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/6-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/6-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/6-8",
@@ -1185,7 +639,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/7-1",
@@ -1194,52 +648,43 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/chugoku/common/8-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/appendix/1-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/10-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/11-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/12-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/13-1",
@@ -1248,34 +693,34 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/14-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/14-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/15-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/2-1",
@@ -1284,61 +729,25 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/3-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/4-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/appendix/5-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/appendix/6-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/appendix/7-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/appendix/8-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/appendix/9-1",
@@ -1347,25 +756,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/1-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/local/1-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/1-3",
@@ -1374,52 +774,43 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/10-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/10-11",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/10-14",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/local/10-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/10-4",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/10-5",
@@ -1428,16 +819,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/local/10-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/10-7",
@@ -1446,52 +828,34 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/local/10-8",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/3-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokkaido/local/6-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/6-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/6-8",
@@ -1500,25 +864,25 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/9-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokkaido/local/9-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2",
@@ -1527,16 +891,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-10",
@@ -1545,52 +909,52 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-11",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-12",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-13",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-14",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-15",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-16",
@@ -1599,16 +963,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-17",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-18",
@@ -1617,16 +981,16 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-3",
@@ -1635,7 +999,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-4",
@@ -1644,7 +1008,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-5",
@@ -1653,43 +1017,43 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-7",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-8",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/common/3-2-9",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/hikkei/1-1",
@@ -1698,106 +1062,34 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/hikkei/2-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokuriku/hikkei/2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokuriku/hikkei/3-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokuriku/hikkei/3-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokuriku/hikkei/4-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/hokuriku/hikkei/5-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/hokuriku/hikkei/5-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/1-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/1-10",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/1-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/1-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/1-4",
@@ -1806,43 +1098,25 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/1-5",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/1-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/1-7",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/1-8",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/1-9",
@@ -1851,7 +1125,7 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/2-1",
@@ -1860,151 +1134,835 @@
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/2-2",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/2-3",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kanto/manual/2-4",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/2-5",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kanto/manual/2-6",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kinki/hikkei/1-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
-    },
-    {
-      "path": "/standards/kinki/hikkei/10-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
-      "impressions": 0,
-      "clicks": 0,
-      "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kinki/hikkei/12-1",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kinki/hikkei/12-10",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kinki/hikkei/12-11",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kinki/hikkei/12-12",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
       "path": "/standards/kinki/hikkei/12-13",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
-      "path": "/standards/kinki/hikkei/12-14",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "path": "/standards/kinki/hikkei/12-18",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
-      "path": "/standards/kinki/hikkei/12-15",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "path": "/standards/kinki/hikkei/12-19",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
-      "path": "/standards/kinki/hikkei/12-16",
-      "status": "unknown",
-      "reason": "URL が Google に認識されていません",
+      "path": "/standards/kinki/hikkei/12-2",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
     },
     {
-      "path": "/standards/kinki/hikkei/12-17",
+      "path": "/standards/kinki/hikkei/12-3",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/12-6",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/12-7",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/12-9",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/13-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/15-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/16-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/22-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/23-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/24-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/26-2",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/26-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/27-2",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/28-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/3-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/30-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/30-2",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/30-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/32-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/33-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/34-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/34-4",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/36-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/38-2",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/38-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/4-2",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/4-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/4-5",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/4-6",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/4-8",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/5-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/5-2",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/6-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/8-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/8-2",
       "status": "unknown",
       "reason": "URL が Google に認識されていません",
       "impressions": 0,
       "clicks": 0,
       "type": "standards/chapters",
-      "expectedValue": 0
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kinki/hikkei/8-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-12",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-2",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-4",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-5",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-6",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-7",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-8",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/1-9",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/2-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/2-5",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/3-1",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-10",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-11",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-12",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-2",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-3",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-5",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/4-8",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/5-1",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/5-2",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/5-3",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/5-4",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/5-5",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/hikkei-common-10/5-6",
+      "status": "duplicate",
+      "reason": "重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/1-1",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/2-1",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/2-3",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/2-5",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/2-6",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/2-8",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/3-2",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/3-4",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/3-5",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/3-6",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/3-8",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/4-1",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/4-3",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/5-2",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/5-3",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/5-4",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/5-5",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/kyushu/management-manual/5-6",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/mlit/common/1-1",
+      "status": "unknown",
+      "reason": "URL が Google に認識されていません",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/mlit/common/1-3",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/mlit/common/10-10",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
+    },
+    {
+      "path": "/standards/mlit/common/10-11",
+      "status": "discovered",
+      "reason": "検出 - インデックス未登録",
+      "impressions": 0,
+      "clicks": 0,
+      "type": "standards/chapters",
+      "expectedValue": 0.17
     }
   ],
   "itemsTruncated": true

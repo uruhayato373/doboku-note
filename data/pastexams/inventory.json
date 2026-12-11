@@ -27720,6 +27720,178 @@
           "source": "https://koumuin-right.co.jp/column/chijousenmonkouritsu/"
         }
       ]
+    },
+    "it-passport": {
+      "dir": "content/sources/past-exams/ITパスポート",
+      "official": {
+        "page": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/questions.html",
+        "windowYears": null,
+        "publishLagDays": null,
+        "policy": "IPA が実際に出題した問題から 100 問を公開問題として年度ごとに掲載し、解答例も掲載する（掲載は毎年4月頃の予定と受験要領に記載）。2026-12-11 時点で平成21年度春期〜令和8年度の 29 回分が掲載中で、古い年度を消す方針は書かれていない。過去問題の使用は許諾・使用料が不要で出典の明記が条件（IPA の FAQ）。令和6〜8年度だけを取得した（令和5年度以前は未取得）。"
+      },
+      "otherSources": [],
+      "years": [
+        {
+          "year": 2026,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R08/R08_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2026r08_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R08/R08_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2026r08_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R07/R07_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2025r07_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R07/R07_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2025r07_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R06/R06_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2024r06_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R06/R06_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2024r06_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R05/R05_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2023r05_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R05/R05_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2023r05_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R04/R04_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2022r04_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R04/R04_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2022r04_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R03/R03_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2021r03_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R03/R03_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2021r03_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2020,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R02/R02_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2020r02o_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R02/R02_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2020r02o_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "year": 2019,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "公開問題",
+              "file": "R01/R01_公開問題.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2019r01a_ip_qs.pdf",
+              "acquiredAt": "2026-12-11"
+            },
+            {
+              "kind": "answer",
+              "section": "解答例",
+              "file": "R01/R01_解答例.pdf",
+              "sourceUrl": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/pdf/questions/2019r01a_ip_ans.pdf",
+              "acquiredAt": "2026-12-11"
+            }
+          ]
+        }
+      ]
     }
   }
 }

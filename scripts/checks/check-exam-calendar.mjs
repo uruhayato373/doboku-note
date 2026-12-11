@@ -142,6 +142,10 @@ const expected = {
     written: "2026-07-20",
     source: "https://www.engineer.or.jp/c_topics/011/011422.html",
   },
+  // ITパスポートは CBT で随時実施され、全国共通の日付が無い（periods に期間の文言だけを置く）。出典 URL だけを照合する
+  "it-passport": {
+    source: "https://www3.jitec.ipa.go.jp/JitesCbt/index.html",
+  },
   "pe-fisheries": {
     applicationOpen: "2026-04-01",
     applicationDeadlineWeb: "2026-04-14",

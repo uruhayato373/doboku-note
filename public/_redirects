@@ -552,6 +552,34 @@
 # route /docs/concrete-engineer-textbook-mix-design /exam/concrete-engineer/textbook/mix-design
 # route /docs/concrete-engineer-textbook-production-qc /exam/concrete-engineer/textbook/production-qc
 # route /docs/concrete-engineer-textbook-properties-testing /exam/concrete-engineer/textbook/properties-testing
+# route /docs/it-passport-guide-bunya /exam/it-passport/guide/bunya
+# route /docs/it-passport-guide-koumuin /exam/it-passport/guide/koumuin
+# route /docs/it-passport-guide-overview /exam/it-passport/guide/overview
+# route /docs/it-passport-guide-study-plan /exam/it-passport/guide/study-plan
+# route /docs/it-passport-primary-r01-management /exam/it-passport/primary/r01-management
+# route /docs/it-passport-primary-r01-strategy /exam/it-passport/primary/r01-strategy
+# route /docs/it-passport-primary-r01-technology /exam/it-passport/primary/r01-technology
+# route /docs/it-passport-primary-r02-management /exam/it-passport/primary/r02-management
+# route /docs/it-passport-primary-r02-strategy /exam/it-passport/primary/r02-strategy
+# route /docs/it-passport-primary-r02-technology /exam/it-passport/primary/r02-technology
+# route /docs/it-passport-primary-r03-management /exam/it-passport/primary/r03-management
+# route /docs/it-passport-primary-r03-strategy /exam/it-passport/primary/r03-strategy
+# route /docs/it-passport-primary-r03-technology /exam/it-passport/primary/r03-technology
+# route /docs/it-passport-primary-r04-management /exam/it-passport/primary/r04-management
+# route /docs/it-passport-primary-r04-strategy /exam/it-passport/primary/r04-strategy
+# route /docs/it-passport-primary-r04-technology /exam/it-passport/primary/r04-technology
+# route /docs/it-passport-primary-r05-management /exam/it-passport/primary/r05-management
+# route /docs/it-passport-primary-r05-strategy /exam/it-passport/primary/r05-strategy
+# route /docs/it-passport-primary-r05-technology /exam/it-passport/primary/r05-technology
+# route /docs/it-passport-primary-r06-management /exam/it-passport/primary/r06-management
+# route /docs/it-passport-primary-r06-strategy /exam/it-passport/primary/r06-strategy
+# route /docs/it-passport-primary-r06-technology /exam/it-passport/primary/r06-technology
+# route /docs/it-passport-primary-r07-management /exam/it-passport/primary/r07-management
+# route /docs/it-passport-primary-r07-strategy /exam/it-passport/primary/r07-strategy
+# route /docs/it-passport-primary-r07-technology /exam/it-passport/primary/r07-technology
+# route /docs/it-passport-primary-r08-management /exam/it-passport/primary/r08-management
+# route /docs/it-passport-primary-r08-strategy /exam/it-passport/primary/r08-strategy
+# route /docs/it-passport-primary-r08-technology /exam/it-passport/primary/r08-technology
 # route /docs/pavement-guide-difficulty /exam/pavement/guide/difficulty
 # route /docs/pavement-guide-keiken-kijutsu /exam/pavement/guide/keiken-kijutsu
 # route /docs/pavement-guide-ouyou-kotaekata /exam/pavement/guide/ouyou-kotaekata
@@ -1855,6 +1883,7 @@
 /category/pipe-work /exam/pipe-work 301
 /category/pavement /exam/pavement 301
 /category/surveyor /exam/surveyor 301
+/category/it-passport /exam/it-passport 301
 /category/building-construction /exam/building-construction 301
 /category/civil-practice /practice 301
 /category/laws /laws 301
@@ -2473,7 +2502,9 @@
 /docs/concrete-engineer-guide-* /exam/concrete-engineer/guide/:splat 301
 /docs/pe-water-supply-guide-* /exam/pe-water-supply/guide/:splat 301
 /docs/pe-first-stage-guide-* /exam/pe-first-stage/guide/:splat 301
+/docs/it-passport-primary-* /exam/it-passport/primary/:splat 301
 /docs/pe-fisheries-guide-* /exam/pe-fisheries/guide/:splat 301
+/docs/it-passport-guide-* /exam/it-passport/guide/:splat 301
 /docs/surveyor-primary-* /exam/surveyor/primary/:splat 301
 /docs/pe-construction-* /exam/pe-construction/past-exams/:splat 301
 /docs/pipe-work-guide-* /exam/pipe-work/guide/:splat 301
