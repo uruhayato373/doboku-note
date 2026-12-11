@@ -95798,6 +95798,30 @@
       "width": 1200,
       "height": 630,
       "srcHash": "134dace0e8575ed4"
+    },
+    "content/note/ITパスポート/過去問PDF/img/cover.png": {
+      "bucket": "private",
+      "r2Key": "note/covers/ITパスポート/過去問PDF/img/cover.png",
+      "sha256": "f2ecf66fd79e9a5e19e0996a5fa0a489e5c44bf1b843c5220af92598b4bef849",
+      "bytes": 454468,
+      "visibility": "private",
+      "regenerable": false,
+      "group": "note-cover-png",
+      "verifiedAt": "2026-12-11T13:02:17.885Z",
+      "width": 1280,
+      "height": 670
+    },
+    "content/note/ITパスポート/magazines/ITパスポート-直前暗記ノート/img/cover.png": {
+      "bucket": "private",
+      "r2Key": "note/covers/ITパスポート/magazines/ITパスポート-直前暗記ノート/img/cover.png",
+      "sha256": "925d23176a990bb001a26846e6485eae1f8dddac5013f5df85c3d1dd2d7b71ac",
+      "bytes": 485159,
+      "visibility": "private",
+      "regenerable": false,
+      "group": "note-cover-png",
+      "verifiedAt": "2026-12-11T13:02:18.275Z",
+      "width": 1280,
+      "height": 670
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
