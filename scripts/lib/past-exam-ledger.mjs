@@ -225,9 +225,9 @@ export function parseMdxQuestions(text, { dir, slug, headingId }) {
     const heading = block.split('\n', 1)[0].normalize('NFKC').trim();
     const id = headingId(heading, slug);
     if (!id) continue;
-    const m = /\*\*正[答解][：:]\s*\(?([1-5]|[アイウエオ](?![ァ-ヶー]))/.exec(block.normalize('NFKC'));
-    // 選択肢をア〜エで書く試験（ITパスポート）は記号を番号に写す（ア=1。answer-marks の parseAnswerLine と同じ対応）
-    const correct = m ? (/[1-5]/.test(m[1]) ? Number(m[1]) : 'アイウエオ'.indexOf(m[1]) + 1) : null;
+    const m = /\*\*正[答解][：:]\s*\(?([1-5]|[アイウエオカキクケコ](?![ァ-ヶー]))/.exec(block.normalize('NFKC'));
+    // 選択肢をア〜エで書く試験（ITパスポート）は記号を番号に写す（ア=1。answer-marks の parseAnswerLine と同じ対応）。基本情報の科目B は選択肢がコまである
+    const correct = m ? (/[1-5]/.test(m[1]) ? Number(m[1]) : 'アイウエオカキクケコ'.indexOf(m[1]) + 1) : null;
     out.push({ id, correct, article: `${dir}/${slug}` });
   }
   return out;
