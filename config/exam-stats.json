@@ -894,6 +894,74 @@
         "pending": ["R8 第2次試験の統計（2027-01-13 合格発表後）"],
         "notPublished": []
       }
+    },
+    "it-passport": {
+      "label": "ITパスポート試験",
+      "issuer": "独立行政法人情報処理推進機構（IPA）",
+      "source": "https://www3.jitec.ipa.go.jp/JitesCbt/html/openinfo/statistics.html",
+      "latest": {
+        "year": "R7",
+        "fiscalYear": 2025,
+        "applicants": 307266,
+        "examinees": 271352,
+        "passers": 132012,
+        "passRate": 48.6
+      },
+      "history": [
+        {
+          "year": "R6",
+          "fiscalYear": 2024,
+          "applicants": 309068,
+          "examinees": 273905,
+          "passers": 134617,
+          "passRate": 49.1
+        }
+      ],
+      "note": "年度（4月度〜翌3月度）の累計。令和8年度は 4〜10月度の累計で応募 153,055・受験 135,565・合格 66,475（49.0%）。CBT で毎月実施のため月度ごとの統計もある。2026-12-11 に IPA の統計資料（令和8年10月分）の推移表で照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [
+          "令和8年度の通年の統計（2027年3月度の結果の公表後）"
+        ],
+        "notPublished": []
+      }
+    },
+    "applied-information-engineer": {
+      "label": "応用情報技術者試験",
+      "issuer": "独立行政法人情報処理推進機構（IPA）",
+      "source": "https://www.ipa.go.jp/news/2025/shiken_20251225.html",
+      "latest": {
+        "year": "R7",
+        "fiscalYear": 2025,
+        "stages": {
+          "spring": {
+            "label": "春期",
+            "examinees": 38663,
+            "passers": 8527,
+            "passRate": 22.1
+          },
+          "autumn": {
+            "label": "秋期",
+            "examinees": 44005,
+            "passers": 10792,
+            "passRate": 24.5
+          }
+        }
+      },
+      "history": [],
+      "note": "IPA の令和7年度春期（2025-07-03）・秋期（2025-12-25）の合格発表の値。応募者数は未照合のため載せていない。2026-12-11 にエージェントが照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "令和7年度の応募者数",
+          "令和8年度（CBT 前期・後期）の統計"
+        ],
+        "notPublished": []
+      }
     }
   },
   "peSecondaryDivisions": {

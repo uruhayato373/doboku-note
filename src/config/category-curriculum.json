@@ -929,5 +929,16 @@
         "guide-study-plan"
       ]
     }
+  },
+  "it-passport": {
+    "examGuide": {
+      "title": "受験ガイド",
+      "description": "試験の仕組み・分野別の出題・学習計画",
+      "slugs": [
+        "guide-overview",
+        "guide-bunya",
+        "guide-study-plan"
+      ]
+    }
   }
 }

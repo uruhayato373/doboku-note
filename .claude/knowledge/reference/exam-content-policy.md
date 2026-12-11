@@ -159,6 +159,13 @@ doboku-note は複数の資格試験を扱うが、試験ごとに「**何を / 
 9. **OGP 画像を生成**（公開前必須）: `npm run ogp -- --all`（未生成分のみ生成）→ 新規 `ogp.png` を pathspec commit。**新カテゴリは OGP が 0 枚から始まる**ため、これを忘れると `og:image` が R2 で 404 になり、**note / X / Facebook 等の外部リンクカードが生成されない**（2026-06-12 pe-construction で全114本が該当）。`published:false` のドラフトは仕様上スキップされる＝公開化（`published:true`）のタイミングで再実行する。`ogp.png` は `r2-sync.yml` の path フィルタ（`**/ogp.png`）経由で main push 時に R2 同期される。詳細 → [measurement-incidents.md](./measurement-incidents.md)「2026-06-12 OGP 404」
 10. `src/components/docs/ArticleFooter.tsx` の資格別分岐を確認する（カテゴリページのビュー・並べ替え・見出しは 0 の `layout` に移した・DN-0793）。
 
+### 新資格メモ: ITパスポート（`it-passport`、2026-12-11 展開中・受験ガイドと公開問題）
+
+- groups = guide（試験概要・分野別の出題傾向・学習計画）と primary（IPA の公開問題。1 年度を分野で 3 本に分け `primary-rNN-{strategy,management,technology}`）。variant=pe（アイコン用。general はヘッダで資格扱いされない）/ テーマ色 `--exam-it-passport`（ブロンズ）。OGP は専用色を置くまで `common`。
+- 公開問題は IPA が年 1 回（4 月頃）掲載する 100 問。使用は許諾不要・出典（年度・試験区分・問番号）を明記。問題 PDF は画像だけなので Vision の OCR からページ画像と見比べて転記し、正答は解答例 PDF と全問照合する。分野の境界は年度で違う（R08 は 問1〜34/35〜54/55〜100、R07・R06 は 問1〜35/36〜55/56〜100。`past-exam-ledger.mjs` の locate が持つ）。選択肢はア〜エ（`answer-marks.mjs` が記号を番号へ写す）。
+- CBT で通年実施のため `exam-calendar.json` は日付なし（`periods.exam` だけ）。統計は IPA の統計情報で年度ごとに照合。シラバスは Ver.6.5、2027 年度に新制度（シラバス案 Ver.0.1）があり、出題範囲の言い切りは版を添える。
+- 運営者は基本情報技術者・応用情報技術者に合格（`src/config/author.ts`）。ITパスポートの受験体験は書かない。note 商品はまだ無いので `check-magazine-cta-reachability` の PAGE_GATE_EXCLUDED に理由付きで置いている。
+
 ### 新資格メモ: 技術士 水産部門（`pe-fisheries`、2026-11-10 展開中へ昇格・ガイドのみ）
 
 - groups = guide のみ（受験ガイド 4 本: 試験概要・必須科目I・選択科目・学習計画。上下水道と同じ構成・DN-1099）。variant=pe / テーマ色は総監・第一次と同じ濃紺（`--exam-pe`・OGP は `pe-comprehensive`）。専用色は note-cover-tokens.json に置くと記事 dir が無いので `check-note-cover-tokens` の dead-entry で落ちる。答案の note 原稿（DN-1098）ができたら専用色を足す。note 商品はまだ無いので 4 本は `magazine-cta-baseline.json` の zeroPage に理由付きで載せ、`exam-brand.ts` の ExamKey は商品を出すときに足す。

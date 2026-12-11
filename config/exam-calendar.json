@@ -1815,6 +1815,51 @@
         "pending": ["令和9年度（2027年）の日程（令和8年度の案内のみ公表）"],
         "notPublished": []
       }
+    },
+    "it-passport": {
+      "label": "ITパスポート試験",
+      "year": 2026,
+      "source": "https://www3.jitec.ipa.go.jp/JitesCbt/index.html",
+      "events": {},
+      "periods": {
+        "exam": {
+          "label": "CBT 試験（全国の試験会場）",
+          "window": "年間を通じて随時実施（受験者が試験会場と日時を選んで申し込む）"
+        }
+      },
+      "note": "CBT（Computer Based Testing）方式で年間を通じて随時実施され、全国共通の試験日はない。合格発表は受験月ごとに翌月中旬（令和8年10月度は 2026-11-20 発表）。2027年度から新しい試験制度（シラバス案 Ver.0.1・2026-08-31 掲載）へ移る予定。2026-12-11 に IPA の iパス トップページと試験内容のページで照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [
+          "2027年度からの新試験制度の開始時期と内容（シラバス案の段階）"
+        ],
+        "notPublished": []
+      }
+    },
+    "applied-information-engineer": {
+      "label": "応用情報技術者試験",
+      "year": 2026,
+      "source": "https://www.ipa.go.jp/shiken/kubun/ap.html",
+      "events": {},
+      "periods": {
+        "exam": {
+          "label": "CBT 試験（前期・後期）",
+          "window": "2026年度は CBT 方式で前期・後期の年2回"
+        }
+      },
+      "note": "現行の応用情報技術者試験は2026年度で終わり、2027年度から新しい試験制度（応用情報と高度試験を再編する案・IPA 2026-03-31 公表）へ移る予定。候補のため日付は載せていない。2026-12-11 に IPA の区分ページで照合（エージェント）。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "2026年度後期の実施日程",
+          "2027年度からの新試験制度の内容（案の段階）"
+        ],
+        "notPublished": []
+      }
     }
   }
 }
