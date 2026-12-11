@@ -92,6 +92,7 @@
     { "id": "road-bridge-inspector", "label": "道路橋点検士", "family": "survey-inspection", "portfolio": "candidate" },
     { "id": "steel-structure-diagnostician", "label": "土木鋼構造診断士", "family": "survey-inspection", "portfolio": "candidate" },
     { "id": "sme-management-consultant", "label": "中小企業診断士", "family": "business-legal", "portfolio": "candidate" },
-    { "id": "it-passport", "label": "ITパスポート", "family": "information-technology", "portfolio": "active" }
+    { "id": "it-passport", "label": "ITパスポート", "family": "information-technology", "portfolio": "active" },
+    { "id": "applied-information-engineer", "label": "応用情報技術者", "family": "information-technology", "portfolio": "candidate", "decision": { "summary": "公務員×資格の入口記事で需要を測る。科目Bは短い記述で論文は無く、過去問は無料の定番サイトが強い。現行の試験は2026年度で終わり2027年度から新制度へ移る予定なので、過去問の横展開はしない", "ref": "docs/strategy/05_多資格展開戦略.md" } }
   ]
 }

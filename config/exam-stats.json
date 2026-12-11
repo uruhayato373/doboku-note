@@ -927,6 +927,41 @@
         ],
         "notPublished": []
       }
+    },
+    "applied-information-engineer": {
+      "label": "応用情報技術者試験",
+      "issuer": "独立行政法人情報処理推進機構（IPA）",
+      "source": "https://www.ipa.go.jp/news/2025/shiken_20251225.html",
+      "latest": {
+        "year": "R7",
+        "fiscalYear": 2025,
+        "stages": {
+          "spring": {
+            "label": "春期",
+            "examinees": 38663,
+            "passers": 8527,
+            "passRate": 22.1
+          },
+          "autumn": {
+            "label": "秋期",
+            "examinees": 44005,
+            "passers": 10792,
+            "passRate": 24.5
+          }
+        }
+      },
+      "history": [],
+      "note": "IPA の令和7年度春期（2025-07-03）・秋期（2025-12-25）の合格発表の値。応募者数は未照合のため載せていない。2026-12-11 にエージェントが照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "令和7年度の応募者数",
+          "令和8年度（CBT 前期・後期）の統計"
+        ],
+        "notPublished": []
+      }
     }
   },
   "peSecondaryDivisions": {

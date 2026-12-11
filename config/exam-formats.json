@@ -1337,6 +1337,34 @@
         "pending": [],
         "notPublished": []
       }
+    },
+    "applied-information-engineer": {
+      "stages": [
+        {
+          "key": "written",
+          "label": "科目A・科目B（1 日）",
+          "types": [
+            "mcq",
+            "written"
+          ],
+          "detail": "科目A は四肢択一式 80 問・150 分。科目B は記述式で 11 問から 5 問を選んで解答・150 分。論文は無い"
+        }
+      ],
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "過去問題・解答例の公開範囲（IPA の過去問題ページで未照合）"
+        ],
+        "notPublished": []
+      },
+      "pastExams": {
+        "questions": "unknown",
+        "answers": "unknown",
+        "note": "IPA の過去問題ページの公開範囲は未照合",
+        "source": "https://www.ipa.go.jp/shiken/kubun/ap.html"
+      }
     }
   }
 }
