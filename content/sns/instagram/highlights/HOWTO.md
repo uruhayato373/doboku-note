@@ -81,6 +81,6 @@ URL は全14枚で別の utm_content（資格ID-番号、はじめには intro-�
 
 ## 再生成
 
-リポジトリで `npm run instagram:highlights` を実行する。既存の utm-builder と svg-to-png を使用し、外部サービスには接続しない。コピーはスクリプト、資格名・優先資格・リンクは各正本から取得する。旧 build-stories / build-highlight-materials の廃止済み過去問パックは生成しない。
+リポジトリで `node scripts/instagram/build-qualification-highlights.mjs` を実行する。既存の utm-builder と svg-to-png を使用し、外部サービスには接続しない。コピーはスクリプト、資格名・優先資格・リンクは各正本から取得する。旧 build-stories / build-highlight-materials の廃止済み過去問パックは生成しない。
 
-ストーリーは 1080×1920、カバーは 1080×1080。日本語フォント Hiragino Sans または Noto Sans CJK JP / Noto Sans JP のある端末で実行する。再生成後は全 PNG を開いて文字と円形カバーの収まりを確認する。今回の確認結果は .tmp/ig-strategy/03-summary.md。
+POP 版の絵は Codex が生成した正方形の pop/<フォルダ>/hero.png（Git 外・生成記録は同じフォルダの pop-image.json）。5 つ揃わないと止まる。カバーはこの絵をそのまま 1080×1080 に縮小する。ストーリーは 1080×1920。日本語フォント Hiragino Sans または Noto Sans CJK JP / Noto Sans JP のある端末で実行する。再生成後は全 PNG を開いて文字と円形カバーの収まりを確認する。今回の確認結果は .tmp/ig-strategy/03-summary.md。

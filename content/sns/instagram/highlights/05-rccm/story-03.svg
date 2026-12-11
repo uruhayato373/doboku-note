@@ -1,16 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img"><title>RCCM｜学ぶ順番をもくじで探す</title><g font-family="Hiragino Sans, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-weight="700"><rect width="1080" height="1920" fill="#FFFFFF"/>
-<rect width="1080" height="32" fill="#1858B5"/>
-<rect x="80" y="210" width="8" height="64" rx="4" fill="#1858B5"/>
-<text x="112" y="258" font-size="44" fill="#0E3F87" text-anchor="start">RCCM</text>
-<text x="1000" y="258" font-size="32" fill="#0E3F87" text-anchor="end">3 / 3</text>
-<text x="80" y="392" font-size="38" fill="#1858B5" text-anchor="start">教材のもくじ</text>
-<text x="80" y="550" font-size="86" fill="#14191F" text-anchor="start">学ぶ順番を</text>
-<text x="80" y="668" font-size="86" fill="#14191F" text-anchor="start">もくじで探す</text>
-<path d="M80 754H208" stroke="#1858B5" stroke-width="8"/>
-<text x="80" y="870" font-size="42" fill="#3F4754" text-anchor="start">無料記事と教材の場所を一覧に。</text>
-<text x="80" y="942" font-size="42" fill="#3F4754" text-anchor="start">もくじ自体は無料で読めます。</text>
-<text x="540" y="1125" font-size="38" fill="#0E3F87" text-anchor="middle">下のリンクから読めます</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img"><title>RCCM｜学ぶ順番をもくじで探す</title><g font-family="Hiragino Sans, Noto Sans CJK JP, Noto Sans JP, sans-serif" font-weight="900"><rect width="1080" height="1920" fill="#FFFFFF"/>
+<rect width="1080" height="1180" fill="#9C3D1E"/>
+<text x="60" y="92" font-size="40" fill="#FFFFFF" text-anchor="start">doboku-note</text>
+<text x="1020" y="92" font-size="36" fill="#FFFFFF" text-anchor="end">3 / 3</text>
+<rect x="380" y="128" width="320" height="64" rx="32" fill="#FFE600" stroke="#111111" stroke-width="6"/>
+<text x="540" y="173" font-size="38" fill="#111111" text-anchor="middle">教材のもくじ</text>
+<rect x="152" y="222" width="616" height="616" fill="#111111"/>
+<image href="../pop/05-rccm/hero.png" x="160" y="230" width="600" height="600"/>
+<g transform="rotate(-5 900 640)">
+<path d="M800 560 H1040 a20 20 0 0 1 20 20 V700 a20 20 0 0 1 -20 20 H800 a20 20 0 0 1 -20 -20 V665 L700 660 L780 615 V580 a20 20 0 0 1 20 -20 Z" fill="#FFFFFF" stroke="#111111" stroke-width="6"/>
+<text x="920" y="628" font-size="44" fill="#E53935" text-anchor="middle">もくじは</text>
+<text x="920" y="684" font-size="44" fill="#E53935" text-anchor="middle">無料！</text>
+</g>
+<rect x="60" y="868" width="960" height="220" rx="18" fill="#FFE600" stroke="#111111" stroke-width="8"/>
+<text x="540" y="958" font-size="84" fill="#111111" text-anchor="middle">学ぶ順番を</text>
+<text x="540" y="1056" font-size="84" fill="#111111" text-anchor="middle">もくじで探す</text>
+<text x="540" y="1148" font-size="40" fill="#FFFFFF" text-anchor="middle">▼ 下のリンクから読めます</text>
 <!-- リンクスタンプ安全域: x=160..920, y=1200..1540。画像には何も描かない。 -->
-<rect x="0" y="1650" width="1080" height="270" fill="#EDF3FB"/>
-<text x="80" y="1730" font-size="30" fill="#0E3F87" text-anchor="start">@dobokunotecom</text>
-<text x="1000" y="1730" font-size="30" fill="#0E3F87" text-anchor="end">資格の入口</text></g></svg>
+<text x="540" y="1630" font-size="46" fill="#111111" text-anchor="middle">無料記事と教材の場所を一覧に。</text>
+<text x="540" y="1700" font-size="46" fill="#111111" text-anchor="middle">もくじ自体は無料で読めます。</text>
+<rect x="0" y="1790" width="1080" height="130" fill="#742D15"/>
+<text x="60" y="1868" font-size="36" fill="#FFFFFF" text-anchor="start">@dobokunotecom</text>
+<text x="1020" y="1868" font-size="36" fill="#FFE600" text-anchor="end">資格の入口</text></g></svg>
