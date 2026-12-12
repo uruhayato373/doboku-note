@@ -96,6 +96,25 @@
       "planSlot": "ig-c1-start-2027"
     },
     {
+      "id": "civil-construction-1/c1-kw-entry-w03-work-and-role/instagram.reel",
+      "work": "c1-kw-entry-w03-work-and-role",
+      "account": "instagram:main",
+      "format": "reel",
+      "legacyKey": "civil-1/keyword-packs/entry-w03-work-and-role",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w03-work-and-role/reels/caption.txt",
+      "status": "scheduled",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2026-12-31T20:30:00+09:00",
+      "approval": {
+        "by": "user",
+        "contentSha256": null,
+        "grandfathered": true
+      },
+      "platform": {
+        "privacy": "scheduled"
+      }
+    },
+    {
       "id": "civil-construction-1/c1-kw-entry-w04-study-time/instagram.carousel",
       "work": "c1-kw-entry-w04-study-time",
       "account": "instagram:main",
@@ -112,6 +131,25 @@
       "planSlot": "ig-c1-start-2027"
     },
     {
+      "id": "civil-construction-1/c1-kw-entry-w04-study-time/instagram.reel",
+      "work": "c1-kw-entry-w04-study-time",
+      "account": "instagram:main",
+      "format": "reel",
+      "legacyKey": "civil-1/keyword-packs/entry-w04-study-time",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w04-study-time/reels/caption.txt",
+      "status": "scheduled",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2027-01-07T20:30:00+09:00",
+      "approval": {
+        "by": "user",
+        "contentSha256": null,
+        "grandfathered": true
+      },
+      "platform": {
+        "privacy": "scheduled"
+      }
+    },
+    {
       "id": "civil-construction-1/c1-kw-entry-w05-purpose-beyond-allowance/instagram.carousel",
       "work": "c1-kw-entry-w05-purpose-beyond-allowance",
       "account": "instagram:main",
@@ -122,12 +160,32 @@
       "planSlot": "ig-c1-start-2027"
     },
     {
+      "id": "civil-construction-1/c1-kw-entry-w05-purpose-beyond-allowance/instagram.reel",
+      "work": "c1-kw-entry-w05-purpose-beyond-allowance",
+      "account": "instagram:main",
+      "format": "reel",
+      "legacyKey": "civil-1/keyword-packs/entry-w05-purpose-beyond-allowance",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w05-purpose-beyond-allowance/reels/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c1-start-2027"
+    },
+    {
       "id": "civil-construction-1/c1-kw-entry-w06-first-question/instagram.carousel",
       "work": "c1-kw-entry-w06-first-question",
       "account": "instagram:main",
       "format": "carousel",
       "legacyKey": "civil-1/keyword-packs/entry-w06-first-question",
       "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c1-start-2027"
+    },
+    {
+      "id": "civil-construction-1/c1-kw-entry-w06-first-question/instagram.reel",
+      "work": "c1-kw-entry-w06-first-question",
+      "account": "instagram:main",
+      "format": "reel",
+      "legacyKey": "civil-1/keyword-packs/entry-w06-first-question",
+      "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/reels/caption.txt",
       "status": "draft",
       "planSlot": "ig-c1-start-2027"
     }

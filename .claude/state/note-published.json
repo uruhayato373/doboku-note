@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-12T02:22:46.586Z",
+  "updatedAt": "2026-12-12T03:52:10.094Z",
   "items": [
     {
       "slug": "1級・2級土木/1級土木/1級経験記述R6新形式と設問書き分け",
@@ -8677,6 +8677,24 @@
       "title": "コンクリート診断士｜四肢択一演習98問 PDF（8回分・全選択肢解説つき）"
     },
     {
+      "slug": "応用情報技術者/magazines/応用情報技術者-午後解答ノート",
+      "path": "content/note/応用情報技術者/magazines/応用情報技術者-午後解答ノート/article.md",
+      "exam": "応用情報技術者",
+      "magazine": "応用情報技術者-午後解答ノート",
+      "noteUrl": "https://note.com/dobokunote/n/n315972c21a92",
+      "noteId": "n315972c21a92",
+      "status": "published",
+      "publishedAt": "2026-12-12",
+      "pricing": "paid",
+      "price": 980,
+      "contentType": "product",
+      "series": "応用情報技術者-午後解答ノート",
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "ap-gogo-note",
+      "title": "応用情報技術者｜午後 解答の組み立て方ノート（分野別の型と字数の決め方・11分野の自作例題つき）"
+    },
+    {
       "slug": "応用情報技術者/過去問PDF",
       "path": "content/note/応用情報技術者/過去問PDF/article.md",
       "exam": "応用情報技術者",
@@ -8726,6 +8744,24 @@
       "magazines": [],
       "utmCampaign": "pipe-work-2027",
       "title": "管工事施工管理技士 第二次検定「施工記述」機器別 模範解答バンク（1級・2級／令和6年度からの新形式）"
+    },
+    {
+      "slug": "基本情報技術者/magazines/基本情報技術者-科目B解き方ノート",
+      "path": "content/note/基本情報技術者/magazines/基本情報技術者-科目B解き方ノート/article.md",
+      "exam": "基本情報技術者",
+      "magazine": "基本情報技術者-科目B解き方ノート",
+      "noteUrl": "https://note.com/dobokunote/n/ne396a3e258e2",
+      "noteId": "ne396a3e258e2",
+      "status": "published",
+      "publishedAt": "2026-12-12",
+      "pricing": "paid",
+      "price": 980,
+      "contentType": "product",
+      "series": "基本情報技術者-科目B解き方ノート",
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "fe-kamoku-b-note",
+      "title": "基本情報技術者｜科目B 解き方ノート（トレースの型とセキュリティの読み方・自作例題36問）"
     },
     {
       "slug": "基本情報技術者/過去問PDF",
@@ -21147,6 +21183,23 @@
       "title": "土木・建設の資格活用キャリアマップ｜取得後の仕事・待遇・転職をどう考えるか"
     },
     {
+      "slug": "行政書士/過去問PDF",
+      "path": "content/note/行政書士/過去問PDF/article.md",
+      "exam": "行政書士",
+      "noteUrl": "https://note.com/dobokunote/n/n6e4e3e942a37",
+      "noteId": "n6e4e3e942a37",
+      "status": "published",
+      "publishedAt": "2026-12-12",
+      "pricing": "paid",
+      "price": 1480,
+      "contentType": "product",
+      "series": null,
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "gyosei-pdf",
+      "title": "行政書士｜過去問PDF（令和3〜7年度 公表問題277問・全選択肢解説・記述式の解答例つき）"
+    },
+    {
       "slug": "測量士/magazines/測量士午後-分野別/00-序章",
       "path": "content/note/測量士/magazines/測量士午後-分野別/00-序章/article.md",
       "exam": "測量士",
@@ -22064,6 +22117,20 @@
   ],
   "magazines": [
     {
+      "id": "ap-chokuzen-pack",
+      "key": "m8b417a62f97f",
+      "title": "応用情報技術者｜直前パック（午前 過去問PDF 全480問＋午後 解答ノート）",
+      "price": "¥1,980（午前 過去問PDF＋午後 解答ノート・単品合計¥2,460、約20%OFF）",
+      "published": true
+    },
+    {
+      "id": "ap-gogo-note",
+      "key": null,
+      "title": "応用情報技術者｜午後 解答の組み立て方ノート（分野別の型と字数の決め方・11分野の自作例題つき）",
+      "price": "¥980",
+      "published": true
+    },
+    {
       "id": "ap-pdf",
       "key": null,
       "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）",
@@ -22911,9 +22978,30 @@
       "published": true
     },
     {
+      "id": "fe-chokuzen-pack",
+      "key": "mce200b58f3d6",
+      "title": "基本情報技術者｜直前パック（過去問PDF 全584問＋科目B 解き方ノート）",
+      "price": "¥1,980（過去問PDF＋科目B ノート・単品合計¥2,460、約20%OFF）",
+      "published": true
+    },
+    {
+      "id": "fe-kamoku-b-note",
+      "key": null,
+      "title": "基本情報技術者｜科目B 解き方ノート（トレースの型とセキュリティの読み方・自作例題36問）",
+      "price": "¥980",
+      "published": true
+    },
+    {
       "id": "fe-pdf",
       "key": null,
       "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）",
+      "price": "¥1,480",
+      "published": true
+    },
+    {
+      "id": "gyosei-pdf",
+      "key": null,
+      "title": "行政書士｜過去問PDF（令和3〜7年度 公表問題277問・全選択肢解説・記述式の解答例つき）",
       "price": "¥1,480",
       "published": true
     },

@@ -1136,12 +1136,28 @@ function resolvePlacementRaw(
     };
   }
 
-  // 基本情報・応用情報（2026-12-12 に過去問PDF を公開）: 過去問とガイドの全ページで過去問PDF を top に出す。
+  // 基本情報・応用情報（2026-12-12 に過去問PDF とノートを公開）: 全ページで直前パック（公開前は過去問PDF）を top に出し、
+  //   本文中間は、科目B・午後のページにノート、ほかのページに過去問PDF を出す（本文中間に出るのは inline の先頭 1 つ）。
   if (slug.startsWith('fundamental-information-engineer-')) {
-    return { top: slot('fe-pdf', slug, 'top'), inline: [] };
+    const kamokuB = slug.includes('kamoku-b');
+    return {
+      top: slot(getMagazine('fe-chokuzen-pack') ? 'fe-chokuzen-pack' : 'fe-pdf', slug, 'top'),
+      inline: [slot(kamokuB ? 'fe-kamoku-b-note' : 'fe-pdf', slug, 'inline-1')],
+    };
   }
   if (slug.startsWith('applied-information-engineer-')) {
-    return { top: slot('ap-pdf', slug, 'top'), inline: [] };
+    // 午後（secondary）のページは本文中間の枠が無いので、午後ノートは記事末に出す
+    const gogo = slug.includes('secondary-') || slug.includes('gogo');
+    return {
+      top: slot(getMagazine('ap-chokuzen-pack') ? 'ap-chokuzen-pack' : 'ap-pdf', slug, 'top'),
+      ...(gogo ? { end: slot('ap-gogo-note', slug, 'end') } : {}),
+      inline: [slot(gogo ? 'ap-gogo-note' : 'ap-pdf', slug, 'inline-1')],
+    };
+  }
+
+  // 行政書士（2026-12-12 に過去問PDF を公開）: 過去問とガイドの全ページで過去問PDF を top に出す。
+  if (slug.startsWith('administrative-scrivener-')) {
+    return { top: slot('gyosei-pdf', slug, 'top'), inline: [] };
   }
 
   // 舗装（2026-10-28 に商品を公開・DN-0899）: 経験記述ガイドは 1級の模範答案集と 2級の模範答案、

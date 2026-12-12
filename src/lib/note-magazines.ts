@@ -2972,6 +2972,33 @@ const MAGAZINES_RAW = {
   },
   // </generated:products it-passport>
   // <generated:products fundamental-information-engineer> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-12 note でマガジン作成（¥1,980）。過去問PDF と科目B ノートの 2 本を収録・カバー設定済み
+  'fe-chokuzen-pack': {
+    id: 'fe-chokuzen-pack',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/mce200b58f3d6',
+    qualification: 'fundamental-information-engineer',
+    title: '基本情報技術者｜直前パック（過去問PDF 全584問＋科目B 解き方ノート）',
+    description: '基本情報技術者を直前期に2点で仕上げるパック。公開問題と午前3年分 全584問の過去問PDF（全選択肢解説）と、トレースの型と自作例題36問の科目B 解き方ノート。単品合計¥2,460が¥1,980。',
+    shortTitle: '基本情報 直前パック',
+    shortDescription: '過去問PDF 全584問＋科目B ノートの2点セット、単品合計¥2,460が¥1,980。',
+    price: '¥1,980（過去問PDF＋科目B ノート・単品合計¥2,460、約20%OFF）',
+    badge: 'note 限定 直前パック',
+    noteTitle: '基本情報技術者｜直前パック',
+  },
+  // 2026-12-12 note 公開（¥980）。note-fact-checker で照合・指摘 6 件を修正
+  'fe-kamoku-b-note': {
+    id: 'fe-kamoku-b-note',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/ne396a3e258e2',
+    qualification: 'fundamental-information-engineer',
+    title: '基本情報技術者｜科目B 解き方ノート（トレースの型とセキュリティの読み方・自作例題36問）',
+    description: '基本情報技術者試験の科目Bで手が止まる人のためのノート。擬似言語を値で追うトレースの型16と、自作の例題36問（解答・トレース表つき）、セキュリティ問題の読み方。公開問題 令和5〜8年度の問番号との対応つき。第1章は無料。',
+    shortTitle: '基本情報 科目B 解き方ノート',
+    shortDescription: '擬似言語を値で追う型16と自作例題36問。第1章は無料。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
   // 2026-12-12 note 公開（¥1,480）・PDF 4 本を添付（ライブ添付 4）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/基本情報技術者/過去問PDF/spec*.json）
   'fe-pdf': {
     id: 'fe-pdf',
@@ -2987,6 +3014,33 @@ const MAGAZINES_RAW = {
   },
   // </generated:products fundamental-information-engineer>
   // <generated:products applied-information-engineer> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-12 note でマガジン作成（¥1,980）。午前 過去問PDF と午後ノートの 2 本を収録・カバー設定済み
+  'ap-chokuzen-pack': {
+    id: 'ap-chokuzen-pack',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m8b417a62f97f',
+    qualification: 'applied-information-engineer',
+    title: '応用情報技術者｜直前パック（午前 過去問PDF 全480問＋午後 解答ノート）',
+    description: '応用情報技術者を直前期に2点で仕上げるパック。午前 令和5〜7年度 全480問の過去問PDF（全選択肢解説）と、午後の記述の型と字数の決め方を11分野の自作例題で整理した解答ノート。単品合計¥2,460が¥1,980。',
+    shortTitle: '応用情報 直前パック',
+    shortDescription: '午前 過去問PDF 全480問＋午後 解答ノートの2点セット、単品合計¥2,460が¥1,980。',
+    price: '¥1,980（午前 過去問PDF＋午後 解答ノート・単品合計¥2,460、約20%OFF）',
+    badge: 'note 限定 直前パック',
+    noteTitle: '応用情報技術者｜直前パック',
+  },
+  // 2026-12-12 note 公開（¥980）。note-fact-checker で照合（矛盾 0）・表を箇条書きに変換
+  'ap-gogo-note': {
+    id: 'ap-gogo-note',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n315972c21a92',
+    qualification: 'applied-information-engineer',
+    title: '応用情報技術者｜午後 解答の組み立て方ノート（分野別の型と字数の決め方・11分野の自作例題つき）',
+    description: '応用情報技術者試験の午後（科目B）の記述で、何をどの長さで書けばよいか分からない人のためのノート。設問文から答えの形を決める手順、字数への収め方、11分野の型と自作例題（解答例と組み立て方つき）。令和5〜7年度の66問との対応つき。',
+    shortTitle: '応用情報 午後 解答ノート',
+    shortDescription: '設問から答えの形と字数を決める型と、11分野の自作例題。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
   // 2026-12-12 note 公開（¥1,480）・PDF 3 本を添付（ライブ添付 3）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/応用情報技術者/過去問PDF/spec-r0*.json）
   'ap-pdf': {
     id: 'ap-pdf',
@@ -3001,6 +3055,21 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 PDF教材',
   },
   // </generated:products applied-information-engineer>
+  // <generated:products administrative-scrivener> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-12 note 公開（¥1,480）・PDF 3 本を添付（ライブ添付 3）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/行政書士/過去問PDF/spec*.json）。過去問の掲載はセンターの許諾済み（出典表示不要・有料可）
+  'gyosei-pdf': {
+    id: 'gyosei-pdf',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n6e4e3e942a37',
+    qualification: 'administrative-scrivener',
+    title: '行政書士｜過去問PDF（令和3〜7年度 公表問題277問・全選択肢解説・記述式の解答例つき）',
+    description: '行政書士試験の令和3〜7年度の公表問題277問を収録。法令等の択一式・多肢選択式・記述式・基礎知識の全肢に正誤の理由と根拠条文を付けたA4印刷用PDF。3分冊。',
+    shortTitle: '行政書士 過去問PDF',
+    shortDescription: '令和3〜7年度の公表問題277問を全肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products administrative-scrivener>
 
   // <generated:products pavement-1> config/products.json から生成（npm run product -- gen）。手で直さない
   // 2026-10-28 公開（マガジン mc26a56a3a7c5・¥2,480）。序章 na287266cf068 と 3 本を収録（DN-0899）。

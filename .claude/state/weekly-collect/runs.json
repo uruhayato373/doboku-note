@@ -2304,6 +2304,60 @@
         "closeFailed": [],
         "held": []
       }
+    },
+    {
+      "phase": "post",
+      "only": null,
+      "host": "DAISUKEnoMac-mini.local",
+      "startedAt": "2026-12-12T02:22:54.865Z",
+      "finishedAt": "2026-12-12T03:50:16.362Z",
+      "stages": [
+        {
+          "id": "note-live",
+          "title": "note の添付のライブ照合",
+          "status": "warn",
+          "reason": "✗ 未添付 21 件（本文で約束 21 件）。復旧は PDF のある checkout で node scripts/note/note-attach-batch.mjs --commit（1 日 100 件まで）",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 714
+        },
+        {
+          "id": "note-sync",
+          "title": "note の記事の同期（本文・カバー・タグ）",
+          "status": "failed",
+          "reason": "[note-sync] ✗ content/note/技術士建設部門/担い手確保と生産性向上の論点/article.md: 結果なし（連続失敗で中断された可能性）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "note-sync-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 4028
+        },
+        {
+          "id": "note-sync-check",
+          "title": "note の反映の照合（公開 API）",
+          "status": "warn",
+          "reason": "[check-note-sync] ✗ 未反映 記事 608（止まっている 16）・マガジン 1。土曜の Mac の収集（weekly-collect の note-sync 段）が反映し、止まっている分は管理画面 /content/note-sync",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 491
+        }
+      ],
+      "commit": {},
+      "leftover": [],
+      "browsers": {
+        "closed": [],
+        "closeFailed": [],
+        "held": []
+      }
     }
   ]
 }

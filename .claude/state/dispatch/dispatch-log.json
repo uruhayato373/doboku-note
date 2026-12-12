@@ -12358,6 +12358,23 @@
       "commit": "d4de1369937f",
       "verification": "npm run check-pe-question-pages（84 件を実検査・不一致 0・重複 0）。本番 200・index を抜き取り確認（2026-12-10）",
       "note": "重複カード。設問ページ 16 本は 2026-11-10 に DN-1074（PR #1493・9f6332eef）で公開済み。残り 6 科目は DN-1075"
+    },
+    {
+      "id": "DN-1429",
+      "at": "2026-12-12",
+      "task": "verify-instagram-planner の月送りが「Right」ボタンを見つけられず翌月を照合できない",
+      "tier": "high",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "Meta の画面の文言の変更は手元のテストでは先回りできない。送れないときに止まる既存の検査で今回も検知できた"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "aadcd56d7a33",
+      "verification": "実機で node scripts/checks/verify-instagram-planner.mjs --expect 2027-01-07T20:30 が 1 月へ送って pass:true（monthReached:true）",
+      "note": "verify-instagram-planner の月送りボタンの文字が「Right/Left」から「右/左」(+ゼロ幅スペース)に変わったため、両方を受ける正規表現にした"
     }
   ]
 }
