@@ -2,7 +2,10 @@
 notePricing: paid
 noteContentType: product
 utmCampaign: ap-pdf
-noteStatus: draft
+notePublishedAt: "2026-12-12"
+noteId: "nb93b6431213e"
+noteUrl: "https://note.com/dobokunote/n/nb93b6431213e"
+noteStatus: published
 price: 1480
 paidBoundary: "PDF のダウンロードと使い方"
 title: "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）"

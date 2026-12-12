@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-11T13:55:26.580Z",
+  "updatedAt": "2026-12-12T02:19:24.474Z",
   "items": [
     {
       "slug": "1級・2級土木/1級土木/1級経験記述R6新形式と設問書き分け",
@@ -8677,6 +8677,23 @@
       "title": "コンクリート診断士｜四肢択一演習98問 PDF（8回分・全選択肢解説つき）"
     },
     {
+      "slug": "応用情報技術者/過去問PDF",
+      "path": "content/note/応用情報技術者/過去問PDF/article.md",
+      "exam": "応用情報技術者",
+      "noteUrl": "https://note.com/dobokunote/n/nb93b6431213e",
+      "noteId": "nb93b6431213e",
+      "status": "published",
+      "publishedAt": "2026-12-12",
+      "pricing": "paid",
+      "price": 1480,
+      "contentType": "product",
+      "series": null,
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "ap-pdf",
+      "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）"
+    },
+    {
       "slug": "管工事/R8予想-1級第二次",
       "path": "content/note/管工事/R8予想-1級第二次/article.md",
       "exam": "管工事",
@@ -8709,6 +8726,23 @@
       "magazines": [],
       "utmCampaign": "pipe-work-2027",
       "title": "管工事施工管理技士 第二次検定「施工記述」機器別 模範解答バンク（1級・2級／令和6年度からの新形式）"
+    },
+    {
+      "slug": "基本情報技術者/過去問PDF",
+      "path": "content/note/基本情報技術者/過去問PDF/article.md",
+      "exam": "基本情報技術者",
+      "noteUrl": "https://note.com/dobokunote/n/n5ab93bdbc2c5",
+      "noteId": "n5ab93bdbc2c5",
+      "status": "published",
+      "publishedAt": "2026-12-12",
+      "pricing": "paid",
+      "price": 1480,
+      "contentType": "product",
+      "series": null,
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "fe-pdf",
+      "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）"
     },
     {
       "slug": "技術士一次/magazines/技術士一次-直前暗記ノート",
@@ -21452,40 +21486,6 @@
   ],
   "unpublished": [
     {
-      "slug": "応用情報技術者/過去問PDF",
-      "path": "content/note/応用情報技術者/過去問PDF/article.md",
-      "exam": "応用情報技術者",
-      "noteUrl": null,
-      "noteId": null,
-      "status": "draft",
-      "publishedAt": null,
-      "pricing": "paid",
-      "price": 1480,
-      "contentType": "product",
-      "series": null,
-      "noteMagazine": null,
-      "magazines": [],
-      "utmCampaign": "ap-pdf",
-      "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）"
-    },
-    {
-      "slug": "基本情報技術者/過去問PDF",
-      "path": "content/note/基本情報技術者/過去問PDF/article.md",
-      "exam": "基本情報技術者",
-      "noteUrl": null,
-      "noteId": null,
-      "status": "draft",
-      "publishedAt": null,
-      "pricing": "paid",
-      "price": 1480,
-      "contentType": "product",
-      "series": null,
-      "noteMagazine": null,
-      "magazines": [],
-      "utmCampaign": "fe-pdf",
-      "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）"
-    },
-    {
       "slug": "技術士水産部門/magazines/BK-01_水産土木/R01",
       "path": "content/note/技術士水産部門/magazines/BK-01_水産土木/R01/article-II1.md",
       "exam": "技術士水産部門",
@@ -22068,7 +22068,7 @@
       "key": null,
       "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）",
       "price": "¥1,480",
-      "published": false
+      "published": true
     },
     {
       "id": "assistant-surveyor-anki-note",
@@ -22915,7 +22915,7 @@
       "key": null,
       "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）",
       "price": "¥1,480",
-      "published": false
+      "published": true
     },
     {
       "id": "it-passport-anki-note",

@@ -1136,6 +1136,14 @@ function resolvePlacementRaw(
     };
   }
 
+  // 基本情報・応用情報（2026-12-12 に過去問PDF を公開）: 過去問とガイドの全ページで過去問PDF を top に出す。
+  if (slug.startsWith('fundamental-information-engineer-')) {
+    return { top: slot('fe-pdf', slug, 'top'), inline: [] };
+  }
+  if (slug.startsWith('applied-information-engineer-')) {
+    return { top: slot('ap-pdf', slug, 'top'), inline: [] };
+  }
+
   // 舗装（2026-10-28 に商品を公開・DN-0899）: 経験記述ガイドは 1級の模範答案集と 2級の模範答案、
   //   選択問題ガイドは頻出論点、全体像・学習計画は 1級の模範答案集を主力に頻出論点を添える。
   if (slug.startsWith('pavement-guide-')) {

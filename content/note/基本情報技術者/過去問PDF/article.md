@@ -2,7 +2,10 @@
 notePricing: paid
 noteContentType: product
 utmCampaign: fe-pdf
-noteStatus: draft
+notePublishedAt: "2026-12-12"
+noteId: "n5ab93bdbc2c5"
+noteUrl: "https://note.com/dobokunote/n/n5ab93bdbc2c5"
+noteStatus: published
 price: 1480
 paidBoundary: "PDF のダウンロードと使い方"
 title: "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）"

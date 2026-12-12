@@ -95,12 +95,18 @@
       "reason": "note に ITパスポートのもくじが無い"
     },
     "fundamental-information-engineer": {
+      "lead": "product",
+      "product": "fe-pdf",
+      "reason": "note に基本情報技術者のもくじが無い（2026-12-12 に過去問PDF を公開）"
+    },
+    "administrative-scrivener": {
       "lead": "none",
-      "reason": "note の商品が未公開（2026-12-11 に過去問PDF の原稿まで作成。公開したら lead を product にする）"
+      "reason": "note の商品がまだ無い（2026-12-12 に過去問から展開・有料教材への過去問の利用は許諾の条件を確認してから）"
     },
     "applied-information-engineer": {
-      "lead": "none",
-      "reason": "note の商品が未公開（2026-12-11 に過去問PDF の原稿まで作成。公開したら lead を product にする）"
+      "lead": "product",
+      "product": "ap-pdf",
+      "reason": "note に応用情報技術者のもくじが無い（2026-12-12 に過去問PDF を公開）"
     },
     "building-construction": {
       "lead": "none",
