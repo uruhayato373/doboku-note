@@ -1,57 +1,43 @@
 {
-  "checkedAt": "2026-12-09T13:23:52.240Z",
+  "checkedAt": "2026-12-12T04:13:44.588Z",
   "account": "dobokunotecom",
-  "expected": "2026-12-24T20:30",
+  "expected": "2027-01-07T20:30",
   "expectedText": null,
+  "targetMonth": "2027-01",
+  "monthReached": true,
   "verificationScope": "calendar-time-slot",
   "postIdentityVerified": false,
   "calendarReady": true,
-  "visibleMonth": "2026-12",
+  "visibleMonth": "2027-01",
   "monthFound": true,
   "timeFound": true,
   "dateTimeFound": true,
   "textFound": true,
   "pass": true,
   "daySlots": {
-    "10日": [
-      "6:00",
-      "20:00"
-    ],
-    "15日": [
+    "5日": [
       "20:30"
     ],
-    "17日": [
-      "20:30"
-    ],
-    "22日": [
-      "20:30"
-    ],
-    "24日": [
+    "7日": [
       "20:30"
     ]
   },
   "dateSlots": {
-    "2026-12-10": [
-      "6:00",
-      "20:00"
-    ],
-    "2026-12-15": [
+    "2026-12-29": [
       "20:30"
     ],
-    "2026-12-17": [
+    "2026-12-31": [
       "20:30"
     ],
-    "2026-12-22": [
+    "2027-01-05": [
       "20:30"
     ],
-    "2026-12-24": [
+    "2027-01-07": [
       "20:30"
     ]
   },
   "timeChips": [
-    "20:00",
-    "20:30",
-    "6:00"
+    "20:30"
   ],
   "screenshot": ".local/playwright-ig-bs-debug/planner-latest.png"
 }

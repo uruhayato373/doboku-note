@@ -32,5 +32,14 @@
       }
     ],
     "updated_at": "2026-12-09T23:16:20.873+09:00"
+  },
+  "reel": {
+    "channel": "business-suite",
+    "status": "scheduled",
+    "scheduled_at": "2027-01-07T20:30:00.000+09:00",
+    "posted_at": null,
+    "video": "reels/video.mp4",
+    "source": ".",
+    "updated_at": "2026-12-12T13:05:38.075+09:00"
   }
 }
