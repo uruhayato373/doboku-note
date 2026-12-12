@@ -1129,11 +1129,19 @@ function resolvePlacementRaw(
   if (slug.startsWith('it-passport-')) {
     return {
       top: slot(getMagazine('it-passport-chokuzen-pack') ? 'it-passport-chokuzen-pack' : 'it-passport-pdf', slug, 'top'),
-      inline: [
-        ...(getMagazine('it-passport-chokuzen-pack') ? [slot('it-passport-pdf', slug, 'inline-1')] : []),
-        slot('it-passport-anki-note', slug, 'inline-2'),
-      ],
+      // 本文中間に出るのは inline の先頭 1 つ。パック公開後は、テクノロジ系の過去問に過去問PDF、ほかは暗記ノートを出し分ける
+      inline: getMagazine('it-passport-chokuzen-pack') && slug.endsWith('-technology')
+        ? [slot('it-passport-pdf', slug, 'inline-1'), slot('it-passport-anki-note', slug, 'inline-2')]
+        : [slot('it-passport-anki-note', slug, 'inline-1')],
     };
+  }
+
+  // 基本情報・応用情報（2026-12-12 に過去問PDF を公開）: 過去問とガイドの全ページで過去問PDF を top に出す。
+  if (slug.startsWith('fundamental-information-engineer-')) {
+    return { top: slot('fe-pdf', slug, 'top'), inline: [] };
+  }
+  if (slug.startsWith('applied-information-engineer-')) {
+    return { top: slot('ap-pdf', slug, 'top'), inline: [] };
   }
 
   // 舗装（2026-10-28 に商品を公開・DN-0899）: 経験記述ガイドは 1級の模範答案集と 2級の模範答案、
