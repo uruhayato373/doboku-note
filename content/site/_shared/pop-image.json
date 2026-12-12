@@ -2846,6 +2846,221 @@
           "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
         }
       }
+    },
+    "fundamental-information-engineer-pack": {
+      "qualification": "fundamental-information-engineer",
+      "material": "pack",
+      "source": [
+        "fe-chokuzen-pack"
+      ],
+      "evidence": [
+        "config/products.json#fe-chokuzen-pack"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "基本情報技術者",
+          "title": "直前パック",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/it-passport/_shared/img/cta-pdf-body-v1.webp",
+            "sha256": "88712d4f171f3bd35e370e5accd1c63e4aa8b15842ead37395f3f9ebbecdf635"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #2f6f8f steel blue qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「基本情報技術者」, large bold headline 「直前パック」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "fe-pack-body.png",
+          "sha256": "88da3808eadb6cb7e85993449e633b56e432bac0a15c43476ed1bc3170799238"
+        },
+        "output": {
+          "path": "content/site/fundamental-information-engineer/_shared/img/cta-pack-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/fundamental-information-engineer/_shared/img/cta-pack-body-v1.webp?v=b1627218cacb",
+          "sha256": "b1627218cacb4493acdb9c77d886573b608a8b28c4c6c1cc1254e27bc98c0bc6",
+          "bytes": 112852,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-12",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "applied-information-engineer-pack": {
+      "qualification": "applied-information-engineer",
+      "material": "pack",
+      "source": [
+        "ap-chokuzen-pack"
+      ],
+      "evidence": [
+        "config/products.json#ap-chokuzen-pack"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "応用情報技術者",
+          "title": "直前パック",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/it-passport/_shared/img/cta-pdf-body-v1.webp",
+            "sha256": "88712d4f171f3bd35e370e5accd1c63e4aa8b15842ead37395f3f9ebbecdf635"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #5b4b9a indigo qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「応用情報技術者」, large bold headline 「直前パック」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "ap-pack-body.png",
+          "sha256": "1ec2e5e1018e4806992eda0d1d16b5755200208816d8da14f3fe0b4acb445517"
+        },
+        "output": {
+          "path": "content/site/applied-information-engineer/_shared/img/cta-pack-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/applied-information-engineer/_shared/img/cta-pack-body-v1.webp?v=8447eba8035f",
+          "sha256": "8447eba8035f94ee0b3f73d8167010dfd9443132f10de0ac1fa8d860fcefcc2a",
+          "bytes": 108578,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-12",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "fundamental-information-engineer-notes": {
+      "qualification": "fundamental-information-engineer",
+      "material": "notes",
+      "source": [
+        "fe-kamoku-b-note"
+      ],
+      "evidence": [
+        "config/products.json#fe-kamoku-b-note"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "基本情報技術者",
+          "title": "科目B 解き方",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/it-passport/_shared/img/cta-pdf-body-v1.webp",
+            "sha256": "88712d4f171f3bd35e370e5accd1c63e4aa8b15842ead37395f3f9ebbecdf635"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #2f6f8f steel blue qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「基本情報技術者」, large bold headline 「科目B 解き方」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "fe-notes-body.png",
+          "sha256": "88327a83f8538b63c0c0555cb4f8882668796c470d8ab8306128d7104888463e"
+        },
+        "output": {
+          "path": "content/site/fundamental-information-engineer/_shared/img/cta-notes-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/fundamental-information-engineer/_shared/img/cta-notes-body-v1.webp?v=938fd6da515d",
+          "sha256": "938fd6da515df06dfd8c98ed954ab8086910e97b548c4e5a1607a69e04f76a4c",
+          "bytes": 113086,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-12",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "applied-information-engineer-notes": {
+      "qualification": "applied-information-engineer",
+      "material": "notes",
+      "source": [
+        "ap-gogo-note"
+      ],
+      "evidence": [
+        "config/products.json#ap-gogo-note"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "応用情報技術者",
+          "title": "午後 解答ノート",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/it-passport/_shared/img/cta-pdf-body-v1.webp",
+            "sha256": "88712d4f171f3bd35e370e5accd1c63e4aa8b15842ead37395f3f9ebbecdf635"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #5b4b9a indigo qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「応用情報技術者」, large bold headline 「午後 解答ノート」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "ap-notes-body.png",
+          "sha256": "e2c5ef1737be28ff58556ace69fd63b39e7b321bd92f374c80f1812fb80caf54"
+        },
+        "output": {
+          "path": "content/site/applied-information-engineer/_shared/img/cta-notes-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/applied-information-engineer/_shared/img/cta-notes-body-v1.webp?v=9ba64f69c486",
+          "sha256": "9ba64f69c486ad80a714dbe2faafcf8b6ee02cbfe9ee7d3658ef1df345e7f6ed",
+          "bytes": 107420,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-12",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "administrative-scrivener-pdf": {
+      "qualification": "administrative-scrivener",
+      "material": "pdf",
+      "source": [
+        "gyosei-pdf"
+      ],
+      "evidence": [
+        "config/products.json#gyosei-pdf"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "行政書士",
+          "title": "過去問PDF",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/it-passport/_shared/img/cta-pdf-body-v1.webp",
+            "sha256": "88712d4f171f3bd35e370e5accd1c63e4aa8b15842ead37395f3f9ebbecdf635"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #8a5a2b warm brown qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「行政書士」, large bold headline 「過去問PDF」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "gy-pdf-body.png",
+          "sha256": "9606328b428fa1f70f1ee02de2b52a512989477907128d80684576225adc2628"
+        },
+        "output": {
+          "path": "content/site/administrative-scrivener/_shared/img/cta-pdf-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/administrative-scrivener/_shared/img/cta-pdf-body-v1.webp?v=8e5353959618",
+          "sha256": "8e535395961846a29cb377a7a946706f2f23c2dac33f433bf98b27802f67335b",
+          "bytes": 102882,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-12",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
     }
   },
   "tiles": {
@@ -3496,6 +3711,39 @@
         "url": "https://storage.doboku-note.com/posts/applied-information-engineer/_shared/img/cta-tile-v1.webp?v=c51a10edcd8d",
         "sha256": "c51a10edcd8ded787e0dd09bb2f3e69322edeb3179cf7fab6dbf59b7fe9f0143",
         "bytes": 123602,
+        "quality": 85
+      },
+      "review": {
+        "date": "2026-12-12",
+        "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+      }
+    },
+    "administrative-scrivener": {
+      "format": {
+        "width": 1374,
+        "height": 1145
+      },
+      "copy": {
+        "qualification": "行政書士",
+        "title": "学習教材",
+        "button": "教材の内容を見る"
+      },
+      "references": [
+        {
+          "path": "content/site/it-passport/_shared/img/cta-tile-v1.webp",
+          "sha256": "4eb030b6dcf26c6853442d8b3733dcece98e8c7b0b8f5890529df8cd89a42cfc"
+        }
+      ],
+      "prompt": "Generate ONE complete finished raster website CTA banner, exactly 6:5 landscape landscape, 1200×1000 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #8a5a2b warm brown qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「行政書士」, large bold headline 「学習教材」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 300px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+      "original": {
+        "filename": "gy-tile.png",
+        "sha256": "39f2b21da56041751099bd33a11ee547e80d494ee5bc973d576a3c42a2983457"
+      },
+      "output": {
+        "path": "content/site/administrative-scrivener/_shared/img/cta-tile-v1.webp",
+        "url": "https://storage.doboku-note.com/posts/administrative-scrivener/_shared/img/cta-tile-v1.webp?v=9e3ef94b7b66",
+        "sha256": "9e3ef94b7b66afc58b9499820093509ca89348dec6e97118451daca501a50940",
+        "bytes": 117476,
         "quality": 85
       },
       "review": {
