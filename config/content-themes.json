@@ -75,6 +75,16 @@
         "why": "ITパスポートの note（過去問PDF・直前暗記ノート・直前パック）"
       },
       {
+        "theme": "fundamental-information-engineer",
+        "pathPrefix": "基本情報技術者/",
+        "why": "基本情報技術者の note（過去問PDF）"
+      },
+      {
+        "theme": "applied-information-engineer",
+        "pathPrefix": "応用情報技術者/",
+        "why": "応用情報技術者の note（午前の過去問PDF）"
+      },
+      {
         "theme": "pavement-2",
         "pathPrefix": "舗装/舗装2級-"
       },

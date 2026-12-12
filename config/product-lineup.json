@@ -169,6 +169,18 @@
         "cells": [
           "it-passport:written"
         ]
+      },
+      {
+        "match": "^fe-",
+        "cells": [
+          "fundamental-information-engineer:written"
+        ]
+      },
+      {
+        "match": "^ap-",
+        "cells": [
+          "applied-information-engineer:written"
+        ]
       }
     ],
     "coconala": [

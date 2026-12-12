@@ -204,10 +204,13 @@ async function preprocess(body, images, imageSrc) {
 const inlineMd = (s) => xesc(s)
   .replace(/!?\[([^\]\n]+)\]\((?:[^()\s]|\([^()\s]*\))+\)/g, '$1')
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/`([^`\n]+)`/g, '<code>$1</code>')
 function mdToXhtml(text) {
   const lines = text.split('\n')
   const html = []
   let para = [], ul = [], ol = [], table = []
+  // フェンス付きコード（擬似言語のプログラム）。字下げと空行をそのまま残す
+  let code = null
   const flushP = () => { if (para.length) { html.push(`<p>${para.map(inlineMd).join('<br/>')}</p>`); para = [] } }
   const flushUl = () => { if (ul.length) { html.push(`<ul>${ul.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ul>`); ul = [] } }
   const flushOl = () => { if (ol.length) { html.push(`<ol class="opts">${ol.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ol>`); ol = [] } }
@@ -223,6 +226,12 @@ function mdToXhtml(text) {
   const flush = () => { flushP(); flushUl(); flushOl(); flushTable() }
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i].replace(/\s+$/, '')
+    if (/^```/.test(line)) {
+      if (code === null) { flush(); code = [] }
+      else { html.push(`<pre class="code">${xesc(code.join('\n'))}</pre>`); code = null }
+      continue
+    }
+    if (code !== null) { code.push(line); continue }
     if (!line.trim()) {
       const next = lines.slice(i + 1).map((l) => l.replace(/\s+$/, '')).find((l) => l.trim())
       flushP(); flushTable()
@@ -289,6 +298,8 @@ table.tbl td { border:1px solid #bbb; padding:1mm 2mm; }
 .sheet-table .marks { white-space:nowrap; letter-spacing:.7mm; }
 blockquote { margin:1.5mm 0; padding:1mm 3mm; border-left:3px solid #9db8cc; color:#444; }
 hr { border:none; border-top:1px solid #ddd; margin:3mm 0; }
+pre.code { margin:2mm 0; padding:2mm 3mm; background:#f6f6f4; border:1px solid #ddd; font-family:Menlo, Consolas, monospace; font-size:8.6pt; line-height:1.5; white-space:pre-wrap; break-inside:avoid; }
+code { font-family:Menlo, Consolas, monospace; font-size:.92em; }
 `
 
 function answerGrid(title, count, note) {

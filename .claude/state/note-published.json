@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-11T12:13:32.073Z",
+  "updatedAt": "2026-12-11T13:55:26.580Z",
   "items": [
     {
       "slug": "1級・2級土木/1級土木/1級経験記述R6新形式と設問書き分け",
@@ -21452,6 +21452,40 @@
   ],
   "unpublished": [
     {
+      "slug": "応用情報技術者/過去問PDF",
+      "path": "content/note/応用情報技術者/過去問PDF/article.md",
+      "exam": "応用情報技術者",
+      "noteUrl": null,
+      "noteId": null,
+      "status": "draft",
+      "publishedAt": null,
+      "pricing": "paid",
+      "price": 1480,
+      "contentType": "product",
+      "series": null,
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "ap-pdf",
+      "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）"
+    },
+    {
+      "slug": "基本情報技術者/過去問PDF",
+      "path": "content/note/基本情報技術者/過去問PDF/article.md",
+      "exam": "基本情報技術者",
+      "noteUrl": null,
+      "noteId": null,
+      "status": "draft",
+      "publishedAt": null,
+      "pricing": "paid",
+      "price": 1480,
+      "contentType": "product",
+      "series": null,
+      "noteMagazine": null,
+      "magazines": [],
+      "utmCampaign": "fe-pdf",
+      "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）"
+    },
+    {
       "slug": "技術士水産部門/magazines/BK-01_水産土木/R01",
       "path": "content/note/技術士水産部門/magazines/BK-01_水産土木/R01/article-II1.md",
       "exam": "技術士水産部門",
@@ -22029,6 +22063,13 @@
     }
   ],
   "magazines": [
+    {
+      "id": "ap-pdf",
+      "key": null,
+      "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）",
+      "price": "¥1,480",
+      "published": false
+    },
     {
       "id": "assistant-surveyor-anki-note",
       "key": null,
@@ -22868,6 +22909,13 @@
       "title": "総監記述式 模範論文｜自治体 上水道担当 R3-R7 + R8予想セット",
       "price": "¥3,980（11記事セット・単品合計¥16,280、約76%OFF）",
       "published": true
+    },
+    {
+      "id": "fe-pdf",
+      "key": null,
+      "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）",
+      "price": "¥1,480",
+      "published": false
     },
     {
       "id": "it-passport-anki-note",
