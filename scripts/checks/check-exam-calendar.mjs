@@ -146,6 +146,15 @@ const expected = {
   "it-passport": {
     source: "https://www3.jitec.ipa.go.jp/JitesCbt/index.html",
   },
+  // 行政書士（2026-12-12 展開）。試験案内（ウェブ版）の日付と照合する
+  "administrative-scrivener": {
+    applicationOpen: "2026-07-21",
+    applicationDeadline: "2026-08-17",
+    applicationDeadlineWeb: "2026-08-24",
+    written: "2026-11-08",
+    finalResult: "2027-01-27",
+    source: "https://gyosei-shiken.or.jp/doc/guide/guide.html",
+  },
   // 基本情報・応用情報は CBT で、全国共通の日付を本文に載せない（出典 URL だけを照合する）
   "fundamental-information-engineer": {
     source: "https://www.ipa.go.jp/shiken/kubun/fe.html",

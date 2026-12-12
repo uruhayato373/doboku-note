@@ -30,6 +30,7 @@ const EXAM_THEME: Record<string, ExamTheme> = {
   "it-passport": { bar: "bg-(--exam-it-passport)", hoverBorder: "hover:border-(--exam-it-passport)" },
   "fundamental-information-engineer": { bar: "bg-(--exam-fundamental-information-engineer)", hoverBorder: "hover:border-(--exam-fundamental-information-engineer)" },
   "applied-information-engineer": { bar: "bg-(--exam-applied-information-engineer)", hoverBorder: "hover:border-(--exam-applied-information-engineer)" },
+  "administrative-scrivener": { bar: "bg-(--exam-administrative-scrivener)", hoverBorder: "hover:border-(--exam-administrative-scrivener)" },
 };
 const FALLBACK_THEME: ExamTheme = { bar: "bg-(--accent)", hoverBorder: "hover:border-(--accent)" };
 

@@ -32,7 +32,8 @@ export type ExamKey =
   | 'pipe-work'
   | 'it-passport'
   | 'fundamental-information-engineer'
-  | 'applied-information-engineer';
+  | 'applied-information-engineer'
+  | 'administrative-scrivener';
 
 /**
  * 商品の資格（config/products.json の qualification＝registry の資格 id か group id）→ 資格キー。
@@ -59,6 +60,7 @@ export const QUALIFICATION_TO_EXAM_KEY: Readonly<Record<string, ExamKey>> = {
   'it-passport': 'it-passport',
   'fundamental-information-engineer': 'fundamental-information-engineer',
   'applied-information-engineer': 'applied-information-engineer',
+  'administrative-scrivener': 'administrative-scrivener',
   // まとまり（registry の groups）で指す商品も同じブランドへ（画像のパレットと揃える・DN-1012）
   surveying: 'surveyor',
   pavement: 'pavement',
@@ -178,6 +180,11 @@ export const EXAM_BRAND: Record<ExamKey, ExamBrand> = {
   'applied-information-engineer': {
     label: qualificationShortLabel('applied-information-engineer'),
     themeVar: '--exam-applied-information-engineer',
+  },
+  // 行政書士（2026-12-12 展開）。背景イラスト未整備のためテーマ色のベタ塗り。
+  'administrative-scrivener': {
+    label: qualificationShortLabel('administrative-scrivener'),
+    themeVar: '--exam-administrative-scrivener',
   },
   'pe-water-supply': {
     label: qualificationShortLabel('pe-water-supply'),

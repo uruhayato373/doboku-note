@@ -947,6 +947,7 @@
     --exam-it-passport: #9a6b1e;     /* ITパスポート＝ブロンズ（note 商品が無いので note-cover-tokens.json exams.common.base を共有） */
     --exam-fundamental-information-engineer: #2f6f8f; /* 基本情報技術者＝スチールブルー */
     --exam-applied-information-engineer: #5b4b9a;     /* 応用情報技術者＝インディゴ */
+    --exam-administrative-scrivener: #8a5a2b;     /* 行政書士＝ブラウン（法令の書籍色） */
 
     /* CTA バナー画像上の文字色。背景イラスト（cta-bg/*.webp）は常に明色でテーマ非追従のため、
        文字はダーク固定にして可読性を担保する（.dark で上書きしない＝両テーマで同値）。 */
@@ -1074,6 +1075,7 @@
     --exam-it-passport: #c99a4e;
     --exam-fundamental-information-engineer: #6fb3d1;
     --exam-applied-information-engineer: #9d8fdc;
+    --exam-administrative-scrivener: #d1a477;
 
     /* Editorial palette — Soft Editorial dark (2026-07)。
        paper を bg より 1 段明るくしカードに浮遊感を与える。ink 系は寒色寄せで accent と色温度統一。 */

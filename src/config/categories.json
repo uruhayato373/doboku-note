@@ -812,5 +812,37 @@
         }
       ]
     }
+  },
+  {
+    "slug": "administrative-scrivener",
+    "qualification": "administrative-scrivener",
+    "label": "行政書士",
+    "seoTitle": "行政書士試験 過去問一覧｜令和3〜7年度の300問の解答と解説",
+    "subtitle": "過去問の解説と記述式の組み立て方",
+    "description": "行政書士試験（行政書士試験研究センター）の対策。令和3〜7年度の法令等・多肢選択式・記述式・基礎知識を、センター公表の正解と照合した正答と肢ごとの解説つきで収録。記述式は公表の正解例から、問われている要素と根拠条文を整理。",
+    "variant": "pe",
+    "area": "exam",
+    "groups": [
+      "primary"
+    ],
+    "order": 42,
+    "layout": {
+      "view": "concrete",
+      "sort": "concrete",
+      "ogpExamKey": "common",
+      "groupLabels": {
+        "primary": "過去問（令和3〜7年度）"
+      },
+      "groupDescriptions": {
+        "primary": "年度ごとに法令等の択一式・多肢選択式と記述式・基礎知識の 3 本。センター公表の正解と照合した正答と解説"
+      },
+      "jumps": [
+        {
+          "href": "#sec-primary",
+          "label": "過去問",
+          "goal": "過去問を解く"
+        }
+      ]
+    }
   }
 ]

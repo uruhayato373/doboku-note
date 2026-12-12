@@ -183,6 +183,22 @@ export const LEDGER_EXAMS = {
     source: { kind: 'mdx', dir: 'applied-information-engineer', article: /^primary-r\d{2}[ha]-(?:technology|management|strategy)$/, headingId: ipaHeadingId },
     locate: (id, q) => ipaGozenLocate('applied-information-engineer', id, q),
   },
+  // 行政書士（2026-12-12 展開・センターの許諾は運営者が取得済み）。年度ごとに 法令等 択一（問題1〜40）・多肢選択式と記述式（41〜46）・
+  // 基礎知識（47〜60）の 3 記事。ID は rNN-NN（問題番号 2 桁）
+  'administrative-scrivener': {
+    quizExam: 'administrative-scrivener',
+    source: { kind: 'mdx', dir: 'administrative-scrivener', article: /^primary-r\d{2}-(?:houreitou|tashi-kijutsu|kiso)$/, headingId: (h, slug) => {
+      const m = /^問題(\d+)$/.exec(h);
+      return m ? `${slug.split('-')[1]}-${m[1].padStart(2, '0')}` : null;
+    } },
+    locate(id, q) {
+      const m = /^(r\d{2})-(\d{2})$/.exec(id);
+      if (!m) return null;
+      const no = Number(m[2]);
+      const part = no <= 40 ? 'houreitou' : no <= 46 ? 'tashi-kijutsu' : 'kiso';
+      return { year: yearOfCode(m[1]), article: q?.article || `administrative-scrivener/primary-${m[1]}-${part}`, no: `問題${no}`, question: /^試験問題$/, answer: /^試験問題の正解$/ };
+    },
+  },
   surveyor: {
     quizExam: 'surveyor',
     source: { kind: 'mdx', dir: 'surveyor', article: /^gozen-r\d{2}$/, headingId: (h, slug) => {
