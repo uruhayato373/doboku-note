@@ -11992,8 +11992,8 @@
       "persona": null,
       "catalog": {
         "id": "it-passport-chokuzen-pack",
-        "published": false,
-        "noteUrl": "",
+        "published": true,
+        "noteUrl": "https://note.com/dobokunote/m/me11ac91f0e58",
         "title": "ITパスポート｜直前パック（過去問PDF 全800問＋直前暗記ノート）",
         "description": "ITパスポートを直前期に2点で仕上げるパック。令和元〜8年度 全800問の過去問PDF（全選択肢解説）と、一問一答150問の直前暗記ノート。単品合計¥2,460が¥1,980。",
         "shortTitle": "ITパスポート 直前パック",
@@ -12008,7 +12008,7 @@
         "it-passport-pdf"
       ],
       "memo": [
-        "2026-12-11 作成（未公開）。"
+        "2026-12-12 note でマガジン作成（¥1,980・me11ac91f0e58）。過去問PDF と直前暗記ノートの 2 本を収録・カバー設定済み。表紙は scripts/build/generate-magazine-covers.mjs（Drive vault の note-magazine-cover-png）"
       ]
     },
     {

@@ -1129,10 +1129,10 @@ function resolvePlacementRaw(
   if (slug.startsWith('it-passport-')) {
     return {
       top: slot(getMagazine('it-passport-chokuzen-pack') ? 'it-passport-chokuzen-pack' : 'it-passport-pdf', slug, 'top'),
-      inline: [
-        ...(getMagazine('it-passport-chokuzen-pack') ? [slot('it-passport-pdf', slug, 'inline-1')] : []),
-        slot('it-passport-anki-note', slug, 'inline-2'),
-      ],
+      // 本文中間に出るのは inline の先頭 1 つ。パック公開後は、テクノロジ系の過去問に過去問PDF、ほかは暗記ノートを出し分ける
+      inline: getMagazine('it-passport-chokuzen-pack') && slug.endsWith('-technology')
+        ? [slot('it-passport-pdf', slug, 'inline-1'), slot('it-passport-anki-note', slug, 'inline-2')]
+        : [slot('it-passport-anki-note', slug, 'inline-1')],
     };
   }
 
