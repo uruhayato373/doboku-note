@@ -133,10 +133,9 @@ const zeroPageBaseline: Record<string, string> = baselineJson.zeroPage ?? {};
 // 許可リストへ足し忘れると CTA ゼロのまま公開される（2026-10-02: 2級 重要ポイント 5 本・1級 2 本）。
 // マガジン単位の検査（各商品が 1 面以上）では、他ページで面を持つ商品ばかりなので素通りする。
 // 測量士・舗装（2026-10-28 に商品を公開）と建築施工管理（商品なしは baseline）は 2026-10-29（DN-0890）に足した。管工事は 2026-11-04（DN-0452）に足した。水産部門（商品なしは baseline）は 2026-11-10（DN-1099）に足した。
-const PAGE_GATE_CATEGORIES = new Set(['it-passport', 'fundamental-information-engineer', 'applied-information-engineer', 'pe-water-supply', 'pe-fisheries', 'civil-construction-1', 'civil-construction-2', 'pe-first-stage', 'pe-construction', 'pe-comprehensive-management', 'concrete-engineer', 'concrete-chief-engineer', 'concrete-diagnostician', 'rccm', 'surveyor', 'pavement', 'pipe-work', 'building-construction']);
+const PAGE_GATE_CATEGORIES = new Set(['it-passport', 'fundamental-information-engineer', 'applied-information-engineer', 'administrative-scrivener', 'pe-water-supply', 'pe-fisheries', 'civil-construction-1', 'civil-construction-2', 'pe-first-stage', 'pe-construction', 'pe-comprehensive-management', 'concrete-engineer', 'concrete-chief-engineer', 'concrete-diagnostician', 'rccm', 'surveyor', 'pavement', 'pipe-work', 'building-construction']);
 // ページ単位の検査から外すカテゴリと理由。記事のあるカテゴリは検査対象かここのどちらかに入れる（入れ忘れは検査不成立で止める）。
 const PAGE_GATE_EXCLUDED: Record<string, string> = {
-  'administrative-scrivener': 'このカテゴリは教材（note 商品）をまだ作っていない（2026-12-12 に過去問から展開）。商品を出したら PAGE_GATE_CATEGORIES へ移す', // qualification-ssot: allow 検査から外す理由の一覧で、資格名の対応表ではない
   'civil-practice': '土木施工の実務記事。本文と記事末に有料教材を出さず、テーマのページで資格の記事と教材に出会う設計（content-taxonomy.md §6-3）',
   laws: '法令の解説。どの資格の読者も読むので 1 つの教材へ送らず、実務記事と同じくテーマのページから教材へつなぐ（DN-0890 で決めた）',
 };

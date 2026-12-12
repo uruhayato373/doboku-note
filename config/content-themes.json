@@ -77,12 +77,17 @@
       {
         "theme": "fundamental-information-engineer",
         "pathPrefix": "基本情報技術者/",
-        "why": "基本情報技術者の note（過去問PDF）"
+        "why": "基本情報技術者の note（過去問PDF・科目B 解き方ノート・直前パック）"
       },
       {
         "theme": "applied-information-engineer",
         "pathPrefix": "応用情報技術者/",
-        "why": "応用情報技術者の note（午前の過去問PDF）"
+        "why": "応用情報技術者の note（午前の過去問PDF・午後 解答ノート・直前パック）"
+      },
+      {
+        "theme": "administrative-scrivener",
+        "pathPrefix": "行政書士/",
+        "why": "行政書士の note（過去問PDF）"
       },
       {
         "theme": "pavement-2",

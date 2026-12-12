@@ -524,6 +524,22 @@
         "benefit": "令和元〜8年度の全選択肢解説"
       },
       {
+        "id": "fe-chokuzen-pack",
+        "magazineDir": "content/note/基本情報技術者/magazines/基本情報技術者-直前パック",
+        "qualifier": "基本情報技術者",
+        "magazineName": "直前パック",
+        "proof": "過去問584問＋科目Bの型",
+        "benefit": "公開問題と午前の全選択肢解説"
+      },
+      {
+        "id": "ap-chokuzen-pack",
+        "magazineDir": "content/note/応用情報技術者/magazines/応用情報技術者-直前パック",
+        "qualifier": "応用情報技術者",
+        "magazineName": "直前パック",
+        "proof": "午前480問＋午後の型",
+        "benefit": "午前の全選択肢解説と午後11分野"
+      },
+      {
         "id": "surveyor-gozen-gogo-pack",
         "magazineDir": "content/note/測量士/magazines/測量士-午前午後-合格パック",
         "qualifier": "測量士 午前＋午後",

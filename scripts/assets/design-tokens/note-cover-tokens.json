@@ -178,6 +178,17 @@
       "soft": "#8274BC",
       "accent": "#9A6B1E"
     },
+    "administrative-scrivener": {
+      "comment": "行政書士。サイトの --exam-administrative-scrivener（#8a5a2b）と同じブラウン。",
+      "dir": "行政書士",
+      "qualification": "administrative-scrivener",
+      "authority": "行政書士",
+      "hue": "brown",
+      "base": "#8A5A2B",
+      "deep": "#64401C",
+      "soft": "#B07D4A",
+      "accent": "#16365C"
+    },
     "pavement": {
       "dir": "舗装",
       "qualification": "pavement",
