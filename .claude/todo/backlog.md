@@ -65,10 +65,6 @@
 
 ## 🔴 高 — 重要度が高い
 
-### [DN-1429] verify-instagram-planner の月送りが「Right」ボタンを見つけられず翌月を照合できない
-タグ: [領域:SNS] [時期:2026-12] [種類:不具合] [起票:2026-12-12] [期日:2026-12-15]
-
-2026-12-12、npm run instagram-reels:verify-planner -- --expect 2027-01-07T20:30 が 4 回とも locator.click Timeout（filter hasText /^Right/u）で exit 1。プランナーの次月ボタンは「今日」の右の「>」アイコンで、文字「Right」を持たなくなった（12/10 の実測から UI が変わった）。「今日」ボタンの中心から ±52px をクリックする一時版（.tmp/verify-planner-arrow.mjs）では 1 月へ送れて 5日・7日 20:30 を pass で照合できた。直し方: 次月/前月ボタンを aria-label か「今日」ボタンとの位置関係で引き、送れなければ従来どおり exit 2。12/16・12/23 の自動予約タスク（ig-entry-w05/w06）も 1 月を照合するので、それまでに直す。
 
 
 
