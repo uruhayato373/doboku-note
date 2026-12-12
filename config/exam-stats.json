@@ -895,6 +895,39 @@
         "notPublished": []
       }
     },
+    "administrative-scrivener": {
+      "label": "行政書士試験",
+      "issuer": "一般財団法人 行政書士試験研究センター（総務大臣指定試験機関）",
+      "source": "https://gyosei-shiken.or.jp/pdf/trans.pdf",
+      "latest": {
+        "year": "R7",
+        "fiscalYear": 2025,
+        "applicants": 63845,
+        "examinees": 50163,
+        "passers": 7292,
+        "passRate": 14.54
+      },
+      "history": [
+        {
+          "year": "R6",
+          "fiscalYear": 2024,
+          "applicants": 59832,
+          "examinees": 47785,
+          "passers": 6165,
+          "passRate": 12.9
+        }
+      ],
+      "note": "センターの「最近10年間における行政書士試験結果の推移」の値。令和8年度（2026-11-08 実施）の結果は 2027-01-27 発表。2026-12-11 にエージェントが照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "令和8年度の結果（2027-01-27 発表）"
+        ],
+        "notPublished": []
+      }
+    },
     "it-passport": {
       "label": "ITパスポート試験",
       "issuer": "独立行政法人情報処理推進機構（IPA）",
@@ -928,36 +961,89 @@
         "notPublished": []
       }
     },
+    "fundamental-information-engineer": {
+      "label": "基本情報技術者試験",
+      "issuer": "独立行政法人情報処理推進機構（IPA）",
+      "source": "https://www.ipa.go.jp/shiken/reports/toukei_fe.html",
+      "latest": {
+        "year": "R7",
+        "fiscalYear": 2025,
+        "applicants": 172217,
+        "examinees": 147186,
+        "passers": 56370,
+        "passRate": 38.3
+      },
+      "history": [
+        {
+          "year": "R6",
+          "fiscalYear": 2024,
+          "applicants": 157259,
+          "examinees": 133732,
+          "passers": 54501,
+          "passRate": 40.8
+        }
+      ],
+      "note": "年度（4月〜翌3月）の累計。令和8年度は 4〜10月の累計で応募 93,035・受験 79,158・合格 31,390（39.7%）。IPA の統計資料（令和8年3月分・令和8年10月分）の推移表で 2026-12-11 に照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [
+          "令和8年度の通年の統計"
+        ],
+        "notPublished": []
+      }
+    },
     "applied-information-engineer": {
       "label": "応用情報技術者試験",
       "issuer": "独立行政法人情報処理推進機構（IPA）",
-      "source": "https://www.ipa.go.jp/news/2025/shiken_20251225.html",
+      "source": "https://www.ipa.go.jp/shiken/reports/toukei.html",
       "latest": {
         "year": "R7",
         "fiscalYear": 2025,
         "stages": {
           "spring": {
             "label": "春期",
+            "applicants": 58206,
             "examinees": 38663,
             "passers": 8527,
             "passRate": 22.1
           },
           "autumn": {
             "label": "秋期",
+            "applicants": 66835,
             "examinees": 44005,
             "passers": 10792,
             "passRate": 24.5
           }
         }
       },
-      "history": [],
-      "note": "IPA の令和7年度春期（2025-07-03）・秋期（2025-12-25）の合格発表の値。応募者数は未照合のため載せていない。2026-12-11 にエージェントが照合。",
+      "history": [
+        {
+          "year": "R6",
+          "fiscalYear": 2024,
+          "stages": {
+            "spring": {
+              "applicants": 55569,
+              "examinees": 36730,
+              "passers": 8677,
+              "passRate": 23.6
+            },
+            "autumn": {
+              "applicants": 65667,
+              "examinees": 44243,
+              "passers": 12613,
+              "passRate": 28.5
+            }
+          }
+        }
+      ],
+      "note": "IPA の統計資料（令和7年度の推移表）の春期・秋期の値。年度計は応募 125,041・受験 82,668・合格 19,319（23.4%）。2026-12-11 に推移表（xlsx）で照合。",
       "verification": {
         "checkedAt": "2026-12-11",
-        "checkedBy": "agent",
+        "checkedBy": "self",
         "unresolved": [],
         "pending": [
-          "令和7年度の応募者数",
           "令和8年度（CBT 前期・後期）の統計"
         ],
         "notPublished": []

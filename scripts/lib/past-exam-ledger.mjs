@@ -36,6 +36,25 @@ const IT_PASSPORT_FIELD_BOUNDS = {
   r01: [35, 55], r02: [35, 55], r03: [35, 55], r04: [35, 54], r05: [35, 55], r06: [35, 55], r07: [35, 55], r08: [34, 54],
 };
 
+// IPA の午前（基本情報・応用情報）は全回共通で、テクノロジ系 問1〜50・マネジメント系 問51〜60・ストラテジ系 問61〜80
+const ipaGozenField = (no) => (no <= 50 ? 'technology' : no <= 60 ? 'management' : 'strategy');
+/** 記事 slug（primary-<回>-<分野> / primary-rNN-kamoku-a）と見出し「問N」から問題 ID を作る */
+function ipaHeadingId(h, slug) {
+  const m = /^問(\d+)$/.exec(h);
+  if (!m) return null;
+  const k = /^primary-(r\d{2})-kamoku-([ab])$/.exec(slug);
+  const round = k ? `${k[1]}-${k[2]}` : slug.split('-')[1];
+  return `${round}-${m[1].padStart(3, '0')}`;
+}
+/** 午前の問題 ID（<回>-NNN。回は h29h・r01a など、末尾 h=春期・a=秋期）→ 記事と原典 */
+function ipaGozenLocate(dir, id, q) {
+  const m = /^([hr]\d{2})([ha])-(\d{3})$/.exec(id);
+  if (!m) return null;
+  const no = Number(m[3]);
+  const season = m[2] === 'h' ? '春期' : '秋期';
+  return { year: yearOfCode(m[1]), article: q?.article || `${dir}/primary-${m[1]}${m[2]}-${ipaGozenField(no)}`, no: `問${no}`, question: new RegExp(`${season} 午前 問題`), answer: new RegExp(`${season} 午前 解答例`) };
+}
+
 export const LEDGER_EXAMS = {
   'civil-construction-1': {
     quizExam: 'civil-1',
@@ -144,6 +163,26 @@ export const LEDGER_EXAMS = {
       return { year: yearOfCode(m[1]), article: q?.article || `it-passport/primary-${m[1]}-${field}`, no: `問${no}`, question: /公開問題/, answer: /解答例/ };
     },
   },
+  // 基本情報技術者: 午前（平成29〜令和元年度の 6 回・回の ID は h29h / r01a など）は 80 問を分野別の 3 記事に、
+  // CBT 化後の公開問題（令和5年度〜）は科目A・科目B を 1 記事ずつ。ID は 午前 = <回>-NNN、公開問題 = rNN-a-NNN / rNN-b-NNN
+  'fundamental-information-engineer': {
+    quizExam: 'fundamental-information-engineer',
+    source: { kind: 'mdx', dir: 'fundamental-information-engineer', article: /^primary-(?:[hr]\d{2}[ha]-(?:technology|management|strategy)|r\d{2}-kamoku-[ab])$/, headingId: ipaHeadingId },
+    locate(id, q) {
+      const am = ipaGozenLocate('fundamental-information-engineer', id, q);
+      if (am) return am;
+      const m = /^(r\d{2})-([ab])-(\d{3})$/.exec(id);
+      if (!m) return null;
+      const subject = `科目${m[2].toUpperCase()}`;
+      return { year: yearOfCode(m[1]), article: q?.article || `fundamental-information-engineer/primary-${m[1]}-kamoku-${m[2]}`, no: `問${Number(m[3])}`, question: new RegExp(`${subject} 公開問題`), answer: new RegExp(`${subject} 解答例`) };
+    },
+  },
+  // 応用情報技術者の午前（令和5〜7年度の 6 回）。午後は記述で正答の番号を持たないので台帳に載せない
+  'applied-information-engineer': {
+    quizExam: 'applied-information-engineer',
+    source: { kind: 'mdx', dir: 'applied-information-engineer', article: /^primary-r\d{2}[ha]-(?:technology|management|strategy)$/, headingId: ipaHeadingId },
+    locate: (id, q) => ipaGozenLocate('applied-information-engineer', id, q),
+  },
   surveyor: {
     quizExam: 'surveyor',
     source: { kind: 'mdx', dir: 'surveyor', article: /^gozen-r\d{2}$/, headingId: (h, slug) => {
@@ -186,9 +225,9 @@ export function parseMdxQuestions(text, { dir, slug, headingId }) {
     const heading = block.split('\n', 1)[0].normalize('NFKC').trim();
     const id = headingId(heading, slug);
     if (!id) continue;
-    const m = /\*\*正[答解][：:]\s*\(?([1-5]|[アイウエオ](?![ァ-ヶー]))/.exec(block.normalize('NFKC'));
-    // 選択肢をア〜エで書く試験（ITパスポート）は記号を番号に写す（ア=1。answer-marks の parseAnswerLine と同じ対応）
-    const correct = m ? (/[1-5]/.test(m[1]) ? Number(m[1]) : 'アイウエオ'.indexOf(m[1]) + 1) : null;
+    const m = /\*\*正[答解][：:]\s*\(?([1-5]|[アイウエオカキクケコ](?![ァ-ヶー]))/.exec(block.normalize('NFKC'));
+    // 選択肢をア〜エで書く試験（ITパスポート）は記号を番号に写す（ア=1。answer-marks の parseAnswerLine と同じ対応）。基本情報の科目B は選択肢がコまである
+    const correct = m ? (/[1-5]/.test(m[1]) ? Number(m[1]) : 'アイウエオカキクケコ'.indexOf(m[1]) + 1) : null;
     out.push({ id, correct, article: `${dir}/${slug}` });
   }
   return out;

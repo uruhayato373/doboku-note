@@ -786,7 +786,7 @@ const LedgerRow = z
     answer: z
       .object({
         status: z.enum(['unchecked', 'official', 'no-official']).describe('公式正答の確認（未確認・公式で確認済み・公式の正答が無い）'),
-        official: z.array(z.number().int().min(1).max(5)).min(1).nullable().describe('公式正答の番号（全員正解などは複数）'),
+        official: z.array(z.number().int().min(1).max(10)).min(1).nullable().describe('公式正答の番号（全員正解などは複数。基本情報の科目B は選択肢が 10 個まで）'),
         ...ledgerCheck,
       })
       .strict()

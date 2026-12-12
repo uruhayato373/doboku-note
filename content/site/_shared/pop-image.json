@@ -2631,6 +2631,92 @@
           "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
         }
       }
+    },
+    "it-passport-pdf": {
+      "qualification": "it-passport",
+      "material": "pdf",
+      "source": [
+        "it-passport-pdf"
+      ],
+      "evidence": [
+        "config/products.json#it-passport-pdf"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "ITパスポート",
+          "title": "過去問PDF",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/surveyor/_shared/img/cta-assistant-pdf-body-v1.webp",
+            "sha256": "8a991b7c5fa04d1c719a86300ecf148deb7083a44afa73c5239883f9caaec299"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #9a6b1e dark bronze qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「ITパスポート」, large bold headline 「過去問PDF」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "exec-95cb5064-992e-4cf5-a489-57e3d577b40e.png",
+          "sha256": "edb436b868509cc50b0e54c4d3cb93f90a60dec273c5a6b470cf2f4443df3433"
+        },
+        "output": {
+          "path": "content/site/it-passport/_shared/img/cta-pdf-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/it-passport/_shared/img/cta-pdf-body-v1.webp?v=88712d4f171f",
+          "sha256": "88712d4f171f3bd35e370e5accd1c63e4aa8b15842ead37395f3f9ebbecdf635",
+          "bytes": 102472,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-11",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
+    },
+    "it-passport-notes": {
+      "qualification": "it-passport",
+      "material": "notes",
+      "source": [
+        "it-passport-anki-note"
+      ],
+      "evidence": [
+        "config/products.json#it-passport-anki-note"
+      ],
+      "body": {
+        "format": {
+          "width": 1774,
+          "height": 887
+        },
+        "copy": {
+          "qualification": "ITパスポート",
+          "title": "要点整理",
+          "button": "教材の内容を見る"
+        },
+        "references": [
+          {
+            "path": "content/site/surveyor/_shared/img/cta-assistant-pdf-body-v1.webp",
+            "sha256": "8a991b7c5fa04d1c719a86300ecf148deb7083a44afa73c5239883f9caaec299"
+          }
+        ],
+        "prompt": "Generate ONE complete finished raster website CTA banner, exactly 2:1 landscape, 1600×800 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #9a6b1e dark bronze qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「ITパスポート」, large bold headline 「要点整理」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 360px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+        "original": {
+          "filename": "exec-ff037afb-3930-4463-83be-74b3fa599335.png",
+          "sha256": "5b86e770010cdc53d300c652d6af66f2cbbf14a5c88258c10e958e41fc604d47"
+        },
+        "output": {
+          "path": "content/site/it-passport/_shared/img/cta-notes-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/it-passport/_shared/img/cta-notes-body-v1.webp?v=29c528709c7b",
+          "sha256": "29c528709c7b61d076011a6f4d1a88f76f54c768725b09058667e624b2d26638",
+          "bytes": 101480,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-11",
+          "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        }
+      }
     }
   },
   "tiles": {
@@ -3186,6 +3272,39 @@
       },
       "review": {
         "date": "2026-12-02",
+        "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+      }
+    },
+    "it-passport": {
+      "format": {
+        "width": 1374,
+        "height": 1145
+      },
+      "copy": {
+        "qualification": "ITパスポート",
+        "title": "学習教材",
+        "button": "教材の内容を見る"
+      },
+      "references": [
+        {
+          "path": "content/site/surveyor/_shared/img/cta-assistant-tile-v1.webp",
+          "sha256": "edba11751f44e24ccf3349235049961e47c29d1595d69938bb85dd3572f550a7"
+        }
+      ],
+      "prompt": "Generate ONE complete finished raster website CTA banner, exactly 6:5 landscape, 1200×1000 or equivalent. The reference is an approved banner of the same series: preserve the SAME mature Japanese male teacher identity (face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest) and the same disciplined composition with flat color panels and no scenery. Replace ALL reference wording. Use solid #9a6b1e dark bronze qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「ITパスポート」, large bold headline 「学習教材」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, on one line, preserving exact spelling. Headline and qualification hierarchy large and legible at 300px width. SAME teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual product name and price appear as a separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction.",
+      "original": {
+        "filename": "exec-951626ec-6002-44b7-9f7e-bfa0b490e697.png",
+        "sha256": "1f821f9499690d84af81b2ba26cb05611941db97bdad246251ddcf5513fa327b"
+      },
+      "output": {
+        "path": "content/site/it-passport/_shared/img/cta-tile-v1.webp",
+        "url": "https://storage.doboku-note.com/posts/it-passport/_shared/img/cta-tile-v1.webp?v=4eb030b6dcf2",
+        "sha256": "4eb030b6dcf26c6853442d8b3733dcece98e8c7b0b8f5890529df8cd89a42cfc",
+        "bytes": 118798,
+        "quality": 85
+      },
+      "review": {
+        "date": "2026-12-11",
         "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
       }
     }

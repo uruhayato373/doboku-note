@@ -146,6 +146,16 @@
       "soft": "#3F7FAD",
       "accent": "#9C3D1E"
     },
+    "it-passport": {
+      "comment": "ITパスポート。サイトの --exam-it-passport（#9a6b1e）と同じブロンズ（common と同色を明示で列挙）。authority は運営者の資格に ITパスポートが無いので持たせない。",
+      "dir": "ITパスポート",
+      "qualification": "it-passport",
+      "hue": "bronze",
+      "base": "#9A6B1E",
+      "deep": "#744F12",
+      "soft": "#BC8A36",
+      "accent": "#16365C"
+    },
     "pavement": {
       "dir": "舗装",
       "qualification": "pavement",

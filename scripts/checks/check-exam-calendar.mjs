@@ -146,6 +146,13 @@ const expected = {
   "it-passport": {
     source: "https://www3.jitec.ipa.go.jp/JitesCbt/index.html",
   },
+  // 基本情報・応用情報は CBT で、全国共通の日付を本文に載せない（出典 URL だけを照合する）
+  "fundamental-information-engineer": {
+    source: "https://www.ipa.go.jp/shiken/kubun/fe.html",
+  },
+  "applied-information-engineer": {
+    source: "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+  },
   "pe-fisheries": {
     applicationOpen: "2026-04-01",
     applicationDeadlineWeb: "2026-04-14",

@@ -1816,6 +1816,48 @@
         "notPublished": []
       }
     },
+    "administrative-scrivener": {
+      "label": "行政書士試験",
+      "year": 2026,
+      "source": "https://gyosei-shiken.or.jp/doc/guide/guide.html",
+      "events": {
+        "applicationOpen": {
+          "label": "受験申込受付 開始",
+          "date": "2026-07-21",
+          "kind": "application"
+        },
+        "applicationDeadline": {
+          "label": "受験申込受付 締切（郵送・消印有効）",
+          "date": "2026-08-17",
+          "kind": "application"
+        },
+        "applicationDeadlineWeb": {
+          "label": "受験申込受付 締切（インターネット）",
+          "date": "2026-08-24",
+          "kind": "application"
+        },
+        "written": {
+          "label": "試験日",
+          "date": "2026-11-08",
+          "kind": "exam"
+        },
+        "finalResult": {
+          "label": "合格発表",
+          "date": "2027-01-27",
+          "kind": "result"
+        }
+      },
+      "note": "令和8年度。試験は午後1時〜午後4時。合格証の発送は 2027-02-12 の予定。令和9年度の試験日は未公表。2026-12-11 にエージェントが行政書士試験研究センターの試験案内で照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "令和9年度の試験日（例年 7 月に公示）"
+        ],
+        "notPublished": []
+      }
+    },
     "it-passport": {
       "label": "ITパスポート試験",
       "year": 2026,
@@ -1838,24 +1880,45 @@
         "notPublished": []
       }
     },
+    "fundamental-information-engineer": {
+      "label": "基本情報技術者試験",
+      "year": 2026,
+      "source": "https://www.ipa.go.jp/shiken/kubun/fe.html",
+      "events": {},
+      "periods": {
+        "exam": {
+          "label": "CBT 試験（全国の試験会場）",
+          "window": "年間を通じて随時実施（受験者が試験会場と日時を選んで申し込む）"
+        }
+      },
+      "note": "CBT 方式で通年実施。システム更新のため 2026-12-28 から休止し、2027 年 1 月下旬に再開の予定（IPA 2026 年度 CBT の休止案内）。2027 年度からの新しい試験制度でも基本情報技術者試験は続く（IPA 2026-03-31 公表）。2026-12-11 に IPA の区分ページ・CBT の休止案内・新試験制度の公表で照合。",
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [
+          "2027 年度（新制度）の実施方法と開始日"
+        ],
+        "notPublished": []
+      }
+    },
     "applied-information-engineer": {
       "label": "応用情報技術者試験",
       "year": 2026,
-      "source": "https://www.ipa.go.jp/shiken/kubun/ap.html",
+      "source": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
       "events": {},
       "periods": {
         "exam": {
           "label": "CBT 試験（前期・後期）",
-          "window": "2026年度は CBT 方式で前期・後期の年2回"
+          "window": "2026年度 前期は科目A 2026-10-28〜11-10・科目B 11-24〜12-06、後期は科目A 2027-02-06〜02-19・科目B 03-03〜03-15"
         }
       },
-      "note": "現行の応用情報技術者試験は2026年度で終わり、2027年度から新しい試験制度（応用情報と高度試験を再編する案・IPA 2026-03-31 公表）へ移る予定。候補のため日付は載せていない。2026-12-11 に IPA の区分ページで照合（エージェント）。",
+      "note": "2026年度から CBT 方式（科目A・科目B）。現行の応用情報技術者試験は2026年度で終わり、2027年度から応用情報と高度試験を再編した新しい試験へ移る予定（IPA 2026-03-31 公表）。2026年度の試験問題は非公開。合格発表は前期が 2027 年 2 月頃、後期が 2027 年 6 月頃。2026-12-11 に IPA の実施期間のページで照合。",
       "verification": {
         "checkedAt": "2026-12-11",
-        "checkedBy": "agent",
+        "checkedBy": "self",
         "unresolved": [],
         "pending": [
-          "2026年度後期の実施日程",
           "2027年度からの新試験制度の内容（案の段階）"
         ],
         "notPublished": []

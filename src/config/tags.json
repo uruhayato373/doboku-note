@@ -902,5 +902,90 @@
     "name": "テクノロジ系",
     "slug": "it-passport-technology",
     "class": "qualification"
+  },
+  {
+    "name": "基本情報技術者",
+    "slug": "fundamental-information-engineer",
+    "class": "qualification"
+  },
+  {
+    "name": "応用情報技術者",
+    "slug": "applied-information-engineer",
+    "class": "qualification"
+  },
+  {
+    "name": "科目A",
+    "slug": "ipa-kamoku-a",
+    "class": "qualification"
+  },
+  {
+    "name": "科目B",
+    "slug": "ipa-kamoku-b",
+    "class": "qualification"
+  },
+  {
+    "name": "応用情報 午後",
+    "slug": "applied-information-gogo",
+    "class": "qualification"
+  },
+  {
+    "name": "午後",
+    "slug": "ipa-gogo",
+    "class": "qualification"
+  },
+  {
+    "name": "情報セキュリティ",
+    "slug": "ap-security",
+    "class": "qualification"
+  },
+  {
+    "name": "経営戦略",
+    "slug": "ap-business-strategy",
+    "class": "qualification"
+  },
+  {
+    "name": "プログラミング",
+    "slug": "ap-programming",
+    "class": "qualification"
+  },
+  {
+    "name": "システムアーキテクチャ",
+    "slug": "ap-system-architecture",
+    "class": "qualification"
+  },
+  {
+    "name": "ネットワーク",
+    "slug": "ap-network",
+    "class": "qualification"
+  },
+  {
+    "name": "データベース",
+    "slug": "ap-database",
+    "class": "qualification"
+  },
+  {
+    "name": "組込みシステム開発",
+    "slug": "ap-embedded",
+    "class": "qualification"
+  },
+  {
+    "name": "情報システム開発",
+    "slug": "ap-system-development",
+    "class": "qualification"
+  },
+  {
+    "name": "プロジェクトマネジメント",
+    "slug": "ap-project-management",
+    "class": "qualification"
+  },
+  {
+    "name": "サービスマネジメント",
+    "slug": "ap-service-management",
+    "class": "qualification"
+  },
+  {
+    "name": "システム監査",
+    "slug": "ap-system-audit",
+    "class": "qualification"
   }
 ]

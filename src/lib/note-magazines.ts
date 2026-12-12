@@ -2929,6 +2929,49 @@ const MAGAZINES_RAW = {
   },
   // </generated:products assistant-surveyor>
 
+  // <generated:products it-passport> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-11 台帳のみ登録（未公開）。原稿は別担当が執筆中。
+  'it-passport-anki-note': {
+    id: 'it-passport-anki-note',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nce22e57bfc19',
+    qualification: 'it-passport',
+    title: 'ITパスポート｜直前暗記ノート（一問一答150問・令和元〜8年度の頻出論点と計算の型）',
+    description: 'ITパスポートの令和元〜8年度で繰り返し出た論点を、分野別の一問一答150問に整理した暗記ノート。計算の型つき。最初の分野は無料。',
+    shortTitle: 'ITパスポート 直前暗記ノート',
+    shortDescription: '繰り返し出た論点を一問一答150問に。最初の分野は無料。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
+  // 2026-12-11 作成（未公開）。
+  'it-passport-chokuzen-pack': {
+    id: 'it-passport-chokuzen-pack',
+    published: false,
+    noteUrl: '',
+    qualification: 'it-passport',
+    title: 'ITパスポート｜直前パック（過去問PDF 全800問＋直前暗記ノート）',
+    description: 'ITパスポートを直前期に2点で仕上げるパック。令和元〜8年度 全800問の過去問PDF（全選択肢解説）と、一問一答150問の直前暗記ノート。単品合計¥2,460が¥1,980。',
+    shortTitle: 'ITパスポート 直前パック',
+    shortDescription: '過去問PDF 全800問＋暗記150問の2点セット、単品合計¥2,460が¥1,980。',
+    price: '¥1,980（過去問PDF＋暗記ノート・単品合計¥2,460、約20%OFF）',
+    badge: 'note 限定 直前パック',
+    noteTitle: 'ITパスポート｜直前パック',
+  },
+  // 2026-12-11 原稿作成（未公開）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/ITパスポート/過去問PDF/spec.json）。
+  'it-passport-pdf': {
+    id: 'it-passport-pdf',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n806e0bea55fd',
+    qualification: 'it-passport',
+    title: 'ITパスポート｜過去問PDF（令和元〜8年度 全800問・全選択肢解説）',
+    description: 'ITパスポート試験の令和元〜8年度 全800問を収録。全選択肢の正誤の理由と計算問題の途中式を解説したA4印刷用PDF。年度別の3分冊。',
+    shortTitle: 'ITパスポート 過去問PDF',
+    shortDescription: '令和元〜8年度 全800問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products it-passport>
+
   // <generated:products pavement-1> config/products.json から生成（npm run product -- gen）。手で直さない
   // 2026-10-28 公開（マガジン mc26a56a3a7c5・¥2,480）。序章 na287266cf068 と 3 本を収録（DN-0899）。
   'pavement-1-keiken-magazine': {

@@ -1124,6 +1124,18 @@ function resolvePlacementRaw(
     };
   }
 
+  // ITパスポート（2026-12-11 に商品を公開）: 過去問とガイドの全ページで、直前パック（公開前は過去問PDF）を top、
+  //   直前暗記ノートを本文中間に出す。
+  if (slug.startsWith('it-passport-')) {
+    return {
+      top: slot(getMagazine('it-passport-chokuzen-pack') ? 'it-passport-chokuzen-pack' : 'it-passport-pdf', slug, 'top'),
+      inline: [
+        ...(getMagazine('it-passport-chokuzen-pack') ? [slot('it-passport-pdf', slug, 'inline-1')] : []),
+        slot('it-passport-anki-note', slug, 'inline-2'),
+      ],
+    };
+  }
+
   // 舗装（2026-10-28 に商品を公開・DN-0899）: 経験記述ガイドは 1級の模範答案集と 2級の模範答案、
   //   選択問題ガイドは頻出論点、全体像・学習計画は 1級の模範答案集を主力に頻出論点を添える。
   if (slug.startsWith('pavement-guide-')) {

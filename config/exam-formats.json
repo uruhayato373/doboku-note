@@ -1313,6 +1313,34 @@
         "notPublished": []
       }
     },
+    "administrative-scrivener": {
+      "stages": [
+        {
+          "key": "written",
+          "label": "筆記試験（法令等・基礎知識）",
+          "types": [
+            "mcq",
+            "written"
+          ],
+          "detail": "3 時間。法令等 46 問（5 肢択一式 40 問・多肢選択式 3 問・40 字程度の記述式 3 問）と基礎知識 14 問（5 肢択一式）。合格は、法令等が満点の 50% 以上、基礎知識が 40% 以上、全体が 60% 以上をすべて満たすこと（令和7年度の配点は 300 点満点で 122 点・24 点・180 点）"
+        }
+      ],
+      "pastExams": {
+        "questions": "public",
+        "answers": "public",
+        "note": "センターが令和2〜7年度の問題（PDF）と正解を掲載している（著作権の都合で省かれた問題がある）。試験問題の著作権はセンターに帰属し、書籍・ホームページ等への掲載にはセンターの許諾が必要。許諾が出るまでサイトにも教材にも試験問題を載せない",
+        "source": "https://gyosei-shiken.or.jp/doc/about/copyright.html"
+      },
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "agent",
+        "unresolved": [],
+        "pending": [
+          "過去問題の掲載の許諾（運営者が申請）"
+        ],
+        "notPublished": []
+      }
+    },
     "it-passport": {
       "stages": [
         {
@@ -1338,32 +1366,55 @@
         "notPublished": []
       }
     },
+    "fundamental-information-engineer": {
+      "stages": [
+        {
+          "key": "written",
+          "label": "CBT 試験（科目A・科目B）",
+          "types": [
+            "mcq"
+          ],
+          "detail": "科目A は四肢択一 60 問・90 分。科目B は多肢選択式 20 問・100 分（アルゴリズムとプログラミング・情報セキュリティ）。IRT による評価点で、科目A・科目B とも 1,000 点満点の 600 点以上で合格"
+        }
+      ],
+      "pastExams": {
+        "questions": "partial",
+        "answers": "partial",
+        "note": "CBT 化後は年 1 回、科目A・科目B の一部が「公開問題」として公開される（令和5〜8年度）。令和元年度秋期までは午前・午後の全問と解答例が公開されている。令和2〜4年度は非公開。IPA が公表した過去問題は、問題集やテキストへの使用に許諾・使用料が不要（出典として年度・期・試験区分・時間区分・問番号を明記。著作権は放棄していない。IPA の FAQ「試験の過去問題の使用方法」）",
+        "source": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/index.html"
+      },
+      "verification": {
+        "checkedAt": "2026-12-11",
+        "checkedBy": "self",
+        "unresolved": [],
+        "pending": [],
+        "notPublished": []
+      }
+    },
     "applied-information-engineer": {
       "stages": [
         {
           "key": "written",
-          "label": "科目A・科目B（1 日）",
+          "label": "科目A・科目B（2026年度・CBT）",
           "types": [
             "mcq",
             "written"
           ],
-          "detail": "科目A は四肢択一式 80 問・150 分。科目B は記述式で 11 問から 5 問を選んで解答・150 分。論文は無い"
+          "detail": "科目A は四肢択一式 80 問・150 分。科目B は記述式で 11 問から 5 問を選んで解答・150 分。各 100 点満点の 60 点以上で合格（科目A が基準点に届かないと科目B は採点されない）。令和7年度までは午前・午後の名称で同じ構成。論文は無い"
         }
       ],
       "verification": {
         "checkedAt": "2026-12-11",
-        "checkedBy": "agent",
+        "checkedBy": "self",
         "unresolved": [],
-        "pending": [
-          "過去問題・解答例の公開範囲（IPA の過去問題ページで未照合）"
-        ],
+        "pending": [],
         "notPublished": []
       },
       "pastExams": {
-        "questions": "unknown",
-        "answers": "unknown",
-        "note": "IPA の過去問題ページの公開範囲は未照合",
-        "source": "https://www.ipa.go.jp/shiken/kubun/ap.html"
+        "questions": "partial",
+        "answers": "partial",
+        "note": "令和7年度秋期までは午前・午後の問題、解答例、午後の採点講評が公開されている。2026年度（CBT）の問題は非公開で、第三者への開示が禁じられている。IPA が公表した過去問題は、問題集やテキストへの使用に許諾・使用料が不要（出典として年度・期・試験区分・時間区分・問番号を明記。著作権は放棄していない。IPA の FAQ「試験の過去問題の使用方法」）",
+        "source": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html"
       }
     }
   }
