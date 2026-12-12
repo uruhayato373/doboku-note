@@ -678,7 +678,7 @@ export const CoconalaResolvedInquiries = z
   .meta({ title: 'ココナラの決着した問い合わせ' });
 
 /** 購入者ごとの伴走記録（data/coconala/buyers.json）。購入者の ID（ココナラの表示名）・目標・評価・定期の枠・約束・次の提案。実名・メール・答案本文は書かない */
-const CoconalaBuyerQuota = z.object({ limit: count('その期間の上限'), used: count('使った数（正式な納品として返した本数・回答した問い数）') }).strict();
+const CoconalaBuyerQuota = z.object({ limit: count('その期間の上限'), used: count('使った数（添削結果を返した本数（月額は正式な納品を最後まで使わず通常メッセージで返すため、それも数える）・回答した問い数）') }).strict();
 const CoconalaBuyer = z
   .object({
     buyer: z.string().min(1).describe('ココナラの購入者の表示名（ID）'),

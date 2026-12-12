@@ -190,6 +190,9 @@ const RATING_SOON_DAYS = 5;
 let ratingChecked = 0;
 for (const l of logOrders) {
   if (l.status !== 'closed' && l.status !== 'delivered') continue;
+  // 月額（定期購入）は1か月の途中の返却を通常メッセージで送り、正式な納品は月末まで使わない（承諾でトークルームが止まるため）。
+  // delivered は「添削を返した」だけで評価の窓はまだ開いていないので、closed になってから見る
+  if (l.status === 'delivered' && l.serviceId?.endsWith('-monthly')) continue;
   ratingChecked++;
   const due = l.rating?.dueAt ? Date.parse(l.rating.dueAt) : null;
   if (!l.rating) {
