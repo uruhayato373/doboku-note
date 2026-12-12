@@ -249,6 +249,21 @@
 /docs/pe-construction-urban-planning-ronbun-keyword /exam/pe-construction/keywords/urban-planning-ronbun-keyword 301
 
 # Table of /docs slugs covered by the dynamic prefix rules below. Comments only (not Cloudflare rules); read by sitemap/RSS/URL checks
+# route /docs/administrative-scrivener-primary-r03-houreitou /exam/administrative-scrivener/primary/r03-houreitou
+# route /docs/administrative-scrivener-primary-r03-kiso /exam/administrative-scrivener/primary/r03-kiso
+# route /docs/administrative-scrivener-primary-r03-tashi-kijutsu /exam/administrative-scrivener/primary/r03-tashi-kijutsu
+# route /docs/administrative-scrivener-primary-r04-houreitou /exam/administrative-scrivener/primary/r04-houreitou
+# route /docs/administrative-scrivener-primary-r04-kiso /exam/administrative-scrivener/primary/r04-kiso
+# route /docs/administrative-scrivener-primary-r04-tashi-kijutsu /exam/administrative-scrivener/primary/r04-tashi-kijutsu
+# route /docs/administrative-scrivener-primary-r05-houreitou /exam/administrative-scrivener/primary/r05-houreitou
+# route /docs/administrative-scrivener-primary-r05-kiso /exam/administrative-scrivener/primary/r05-kiso
+# route /docs/administrative-scrivener-primary-r05-tashi-kijutsu /exam/administrative-scrivener/primary/r05-tashi-kijutsu
+# route /docs/administrative-scrivener-primary-r06-houreitou /exam/administrative-scrivener/primary/r06-houreitou
+# route /docs/administrative-scrivener-primary-r06-kiso /exam/administrative-scrivener/primary/r06-kiso
+# route /docs/administrative-scrivener-primary-r06-tashi-kijutsu /exam/administrative-scrivener/primary/r06-tashi-kijutsu
+# route /docs/administrative-scrivener-primary-r07-houreitou /exam/administrative-scrivener/primary/r07-houreitou
+# route /docs/administrative-scrivener-primary-r07-kiso /exam/administrative-scrivener/primary/r07-kiso
+# route /docs/administrative-scrivener-primary-r07-tashi-kijutsu /exam/administrative-scrivener/primary/r07-tashi-kijutsu
 # route /docs/applied-information-engineer-primary-r05a-management /exam/applied-information-engineer/primary/r05a-management
 # route /docs/applied-information-engineer-primary-r05a-strategy /exam/applied-information-engineer/primary/r05a-strategy
 # route /docs/applied-information-engineer-primary-r05a-technology /exam/applied-information-engineer/primary/r05a-technology
@@ -2003,6 +2018,7 @@
 /category/it-passport /exam/it-passport 301
 /category/fundamental-information-engineer /exam/fundamental-information-engineer 301
 /category/applied-information-engineer /exam/applied-information-engineer 301
+/category/administrative-scrivener /exam/administrative-scrivener 301
 /category/building-construction /exam/building-construction 301
 /category/civil-practice /practice 301
 /category/laws /laws 301
@@ -2605,6 +2621,7 @@
 /docs/applied-information-engineer-secondary-* /exam/applied-information-engineer/secondary/:splat 301
 /docs/fundamental-information-engineer-guide-* /exam/fundamental-information-engineer/guide/:splat 301
 /docs/applied-information-engineer-primary-* /exam/applied-information-engineer/primary/:splat 301
+/docs/administrative-scrivener-primary-* /exam/administrative-scrivener/primary/:splat 301
 /docs/concrete-chief-engineer-textbook-* /exam/concrete-chief-engineer/textbook/:splat 301
 /docs/concrete-chief-engineer-primary-* /exam/concrete-chief-engineer/primary/:splat 301
 /docs/concrete-diagnostician-textbook-* /exam/concrete-diagnostician/textbook/:splat 301

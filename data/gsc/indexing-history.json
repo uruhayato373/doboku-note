@@ -3192,6 +3192,44 @@
         "/standards/chubu/special/6-1",
         "/standards/chubu/special/6-2"
       ]
+    },
+    {
+      "runId": "2026-12-11T22-40-07Z",
+      "collectedAt": "2026-12-11T22:40:07.266Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 10,
+      "accepted": 10,
+      "alreadyIndexed": 0,
+      "unreadable": 0,
+      "slugs": [
+        "/practice/urban-park-management",
+        "/exam/concrete-diagnostician/textbook/assessment",
+        "/exam/civil-construction-1/textbook/leveling",
+        "/exam/pe-first-stage/primary/h28-water-supply",
+        "/exam/pe-comprehensive-management/keywords/mass-communication",
+        "/exam/civil-construction-1/textbook/construction-business",
+        "/exam/pe-comprehensive-management/guide/public-engineer-after-60",
+        "/exam/civil-construction-2/guide/after-pass",
+        "/exam/pe-comprehensive-management/past-exams/h24-primary",
+        "/exam/civil-construction-1/primary/h27-b"
+      ],
+      "acceptedSlugs": [
+        "/practice/urban-park-management",
+        "/exam/concrete-diagnostician/textbook/assessment",
+        "/exam/civil-construction-1/textbook/leveling",
+        "/exam/pe-first-stage/primary/h28-water-supply",
+        "/exam/pe-comprehensive-management/keywords/mass-communication",
+        "/exam/civil-construction-1/textbook/construction-business",
+        "/exam/pe-comprehensive-management/guide/public-engineer-after-60",
+        "/exam/civil-construction-2/guide/after-pass",
+        "/exam/pe-comprehensive-management/past-exams/h24-primary",
+        "/exam/civil-construction-1/primary/h27-b"
+      ]
     }
   ]
 }

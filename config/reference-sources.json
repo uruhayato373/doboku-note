@@ -4184,6 +4184,18 @@
       ]
     },
     {
+      "id": "gyosei-shiken-past-questions",
+      "title": "行政書士試験 試験問題・試験問題の正解（一般財団法人行政書士試験研究センター）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://gyosei-shiken.or.jp/doc/exam/index.html"
+      },
+      "appliesTo": [
+        "content/site/administrative-scrivener/primary-*/article.mdx"
+      ]
+    },
+    {
       "id": "ipa-ap-past-questions",
       "title": "応用情報技術者試験 過去問題（午前・午後）・解答例・採点講評（独立行政法人情報処理推進機構）",
       "class": "exam-official",

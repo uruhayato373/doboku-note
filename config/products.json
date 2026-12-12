@@ -7725,6 +7725,31 @@
       ]
     },
     {
+      "id": "ap-pdf",
+      "channel": "note",
+      "qualification": "applied-information-engineer",
+      "stage": "written",
+      "series": "other",
+      "tier": "single",
+      "persona": null,
+      "catalog": {
+        "id": "ap-pdf",
+        "published": true,
+        "noteUrl": "https://note.com/dobokunote/n/nb93b6431213e",
+        "title": "応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）",
+        "description": "応用情報技術者試験の午前 令和5〜7年度 6回・全480問を収録。全選択肢の正誤の理由と計算問題の途中式を解説したA4印刷用PDF。年度別の3分冊。",
+        "shortTitle": "応用情報 午前 過去問PDF",
+        "shortDescription": "令和5〜7年度の午前 全480問を全選択肢解説つきのA4印刷用PDFに。",
+        "price": "¥1,480",
+        "badge": "note 限定 PDF教材"
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-12 note 公開（¥1,480）・PDF 3 本を添付（ライブ添付 3）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/応用情報技術者/過去問PDF/spec-r0*.json）"
+      ]
+    },
+    {
       "id": "assistant-surveyor-anki-note",
       "channel": "note",
       "qualification": "assistant-surveyor",
@@ -11908,6 +11933,31 @@
       ]
     },
     {
+      "id": "fe-pdf",
+      "channel": "note",
+      "qualification": "fundamental-information-engineer",
+      "stage": "written",
+      "series": "other",
+      "tier": "single",
+      "persona": null,
+      "catalog": {
+        "id": "fe-pdf",
+        "published": true,
+        "noteUrl": "https://note.com/dobokunote/n/n5ab93bdbc2c5",
+        "title": "基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）",
+        "description": "基本情報技術者試験の公開問題 令和5〜8年度（科目A・科目B）104問と午前 6回・480問を収録。全選択肢の正誤の理由と科目Bのトレースを解説したA4印刷用PDF。4分冊。",
+        "shortTitle": "基本情報 過去問PDF",
+        "shortDescription": "公開問題104問＋午前480問を全選択肢解説つきのA4印刷用PDFに。",
+        "price": "¥1,480",
+        "badge": "note 限定 PDF教材"
+      },
+      "members": [],
+      "includes": [],
+      "memo": [
+        "2026-12-12 note 公開（¥1,480）・PDF 4 本を添付（ライブ添付 4）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/基本情報技術者/過去問PDF/spec*.json）"
+      ]
+    },
+    {
       "id": "it-passport-anki-note",
       "channel": "note",
       "qualification": "it-passport",
@@ -11942,8 +11992,8 @@
       "persona": null,
       "catalog": {
         "id": "it-passport-chokuzen-pack",
-        "published": false,
-        "noteUrl": "",
+        "published": true,
+        "noteUrl": "https://note.com/dobokunote/m/me11ac91f0e58",
         "title": "ITパスポート｜直前パック（過去問PDF 全800問＋直前暗記ノート）",
         "description": "ITパスポートを直前期に2点で仕上げるパック。令和元〜8年度 全800問の過去問PDF（全選択肢解説）と、一問一答150問の直前暗記ノート。単品合計¥2,460が¥1,980。",
         "shortTitle": "ITパスポート 直前パック",
@@ -11958,7 +12008,7 @@
         "it-passport-pdf"
       ],
       "memo": [
-        "2026-12-11 作成（未公開）。"
+        "2026-12-12 note でマガジン作成（¥1,980・me11ac91f0e58）。過去問PDF と直前暗記ノートの 2 本を収録・カバー設定済み。表紙は scripts/build/generate-magazine-covers.mjs（Drive vault の note-magazine-cover-png）"
       ]
     },
     {
@@ -14847,6 +14897,8 @@
     "content/note/コンクリート診断士/magazines/コンクリート診断士-記述式-模範答案集/問題B-塩害/article.md": 1480,
     "content/note/コンクリート診断士/magazines/コンクリート診断士-記述式-模範答案集/問題B-疲労複合/article.md": 1480,
     "content/note/コンクリート診断士/magazines/コンクリート診断士-記述式-模範答案集/解法ガイド/article.md": 1480,
+    "content/note/基本情報技術者/過去問PDF/article.md": 1480,
+    "content/note/応用情報技術者/過去問PDF/article.md": 1480,
     "content/note/技術士一次/magazines/技術士一次-直前暗記ノート/article.md": 980,
     "content/note/技術士一次/一次択一-過去問PDF/article.md": 1480,
     "content/note/技術士上下水道部門/magazines/BK-01_上水道及び工業用水道/R01/article-II1.md": 1480,

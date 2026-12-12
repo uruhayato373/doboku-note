@@ -2943,11 +2943,11 @@ const MAGAZINES_RAW = {
     price: '¥980',
     badge: 'note 限定 教材',
   },
-  // 2026-12-11 作成（未公開）。
+  // 2026-12-12 note でマガジン作成（¥1,980・me11ac91f0e58）。過去問PDF と直前暗記ノートの 2 本を収録・カバー設定済み。表紙は scripts/build/generate-magazine-covers.mjs（Drive vault の note-magazine-cover-png）
   'it-passport-chokuzen-pack': {
     id: 'it-passport-chokuzen-pack',
-    published: false,
-    noteUrl: '',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/me11ac91f0e58',
     qualification: 'it-passport',
     title: 'ITパスポート｜直前パック（過去問PDF 全800問＋直前暗記ノート）',
     description: 'ITパスポートを直前期に2点で仕上げるパック。令和元〜8年度 全800問の過去問PDF（全選択肢解説）と、一問一答150問の直前暗記ノート。単品合計¥2,460が¥1,980。',
@@ -2971,6 +2971,36 @@ const MAGAZINES_RAW = {
     badge: 'note 限定 PDF教材',
   },
   // </generated:products it-passport>
+  // <generated:products fundamental-information-engineer> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-12 note 公開（¥1,480）・PDF 4 本を添付（ライブ添付 4）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/基本情報技術者/過去問PDF/spec*.json）
+  'fe-pdf': {
+    id: 'fe-pdf',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n5ab93bdbc2c5',
+    qualification: 'fundamental-information-engineer',
+    title: '基本情報技術者｜過去問PDF（公開問題 令和5〜8年度＋午前 3年分 全584問・全選択肢解説）',
+    description: '基本情報技術者試験の公開問題 令和5〜8年度（科目A・科目B）104問と午前 6回・480問を収録。全選択肢の正誤の理由と科目Bのトレースを解説したA4印刷用PDF。4分冊。',
+    shortTitle: '基本情報 過去問PDF',
+    shortDescription: '公開問題104問＋午前480問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products fundamental-information-engineer>
+  // <generated:products applied-information-engineer> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-12 note 公開（¥1,480）・PDF 3 本を添付（ライブ添付 3）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/応用情報技術者/過去問PDF/spec-r0*.json）
+  'ap-pdf': {
+    id: 'ap-pdf',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nb93b6431213e',
+    qualification: 'applied-information-engineer',
+    title: '応用情報技術者｜午前 過去問PDF（令和5〜7年度 全480問・全選択肢解説）',
+    description: '応用情報技術者試験の午前 令和5〜7年度 6回・全480問を収録。全選択肢の正誤の理由と計算問題の途中式を解説したA4印刷用PDF。年度別の3分冊。',
+    shortTitle: '応用情報 午前 過去問PDF',
+    shortDescription: '令和5〜7年度の午前 全480問を全選択肢解説つきのA4印刷用PDFに。',
+    price: '¥1,480',
+    badge: 'note 限定 PDF教材',
+  },
+  // </generated:products applied-information-engineer>
 
   // <generated:products pavement-1> config/products.json から生成（npm run product -- gen）。手で直さない
   // 2026-10-28 公開（マガジン mc26a56a3a7c5・¥2,480）。序章 na287266cf068 と 3 本を収録（DN-0899）。

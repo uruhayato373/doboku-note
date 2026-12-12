@@ -28382,6 +28382,118 @@
           ]
         }
       ]
+    },
+    "administrative-scrivener": {
+      "dir": "content/sources/past-exams/行政書士",
+      "official": {
+        "page": "https://gyosei-shiken.or.jp/doc/exam/index.html",
+        "windowYears": 6,
+        "publishLagDays": null,
+        "policy": "センターが直近の令和2〜7年度の試験問題（PDF）と正解（HTML）を掲載する。文章理解（問題58〜60）など著作権の都合で省かれた問題がある。試験問題の著作権はセンターに帰属し、掲載には許諾が必要（運営者が許諾を取得済み・2026-12-12 回答）。正解の HTML は取得日に PDF に印刷して保存した。令和3〜7年度の 5 回分を取得（令和2年度は未取得）。"
+      },
+      "otherSources": [],
+      "years": [
+        {
+          "year": 2021,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "試験問題",
+              "file": "R03/R03_試験問題.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/pdf/r3_mondai.pdf",
+              "acquiredAt": "2026-12-12"
+            },
+            {
+              "kind": "answer",
+              "section": "試験問題の正解",
+              "file": "R03/R03_試験問題の正解.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/doc/exam/r3ans.html",
+              "acquiredAt": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "試験問題",
+              "file": "R04/R04_試験問題.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/pdf/r4_mondai.pdf",
+              "acquiredAt": "2026-12-12"
+            },
+            {
+              "kind": "answer",
+              "section": "試験問題の正解",
+              "file": "R04/R04_試験問題の正解.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/doc/exam/r4ans.html",
+              "acquiredAt": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "試験問題",
+              "file": "R05/R05_試験問題.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/pdf/r5_mondai.pdf",
+              "acquiredAt": "2026-12-12"
+            },
+            {
+              "kind": "answer",
+              "section": "試験問題の正解",
+              "file": "R05/R05_試験問題の正解.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/doc/exam/r5ans.html",
+              "acquiredAt": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "year": 2024,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "試験問題",
+              "file": "R06/R06_試験問題.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/pdf/r6_mondai.pdf",
+              "acquiredAt": "2026-12-12"
+            },
+            {
+              "kind": "answer",
+              "section": "試験問題の正解",
+              "file": "R06/R06_試験問題の正解.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/doc/exam/r6ans.html",
+              "acquiredAt": "2026-12-12"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "試験問題",
+              "file": "R07/R07_試験問題.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/pdf/r7_mondai.pdf",
+              "acquiredAt": "2026-12-12"
+            },
+            {
+              "kind": "answer",
+              "section": "試験問題の正解",
+              "file": "R07/R07_試験問題の正解.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/doc/exam/r7ans.html",
+              "acquiredAt": "2026-12-12"
+            }
+          ]
+        }
+      ]
     }
   }
 }

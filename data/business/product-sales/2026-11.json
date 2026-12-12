@@ -7,7 +7,7 @@
       "status": "measured",
       "provisional": false,
       "amountBasis": "price",
-      "fetchedAt": "2026-12-05T00:39:49.308Z",
+      "fetchedAt": "2026-12-12T01:14:59.297Z",
       "dashboardCount": 62,
       "recordedCount": 62
     },
@@ -15,11 +15,13 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "royalty",
-      "fetchedAt": "2026-12-04T04:39:52.333Z",
+      "fetchedAt": "2026-12-12T01:12:30.792Z",
       "note": "件数は KDP レポートに無い（推計ロイヤリティの円だけ）。行の無い doboku-note の本は計測済み・0 円",
       "unresolvedBookIds": [
         "c-05-r07",
-        "c-04-r07"
+        "c-04-r07",
+        "s-02-r0608",
+        "s-01-r0608"
       ]
     },
     "coconala": {
@@ -40,7 +42,7 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-12-05T00:37:58.862Z",
+      "fetchedAt": "2026-12-12T01:06:29.131Z",
       "note": "画面で観測した案件だけを収録。行のない案件は未計測。承認は後日の取得で変わり得る"
     }
   },

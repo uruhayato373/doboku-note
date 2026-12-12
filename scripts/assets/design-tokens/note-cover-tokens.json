@@ -156,6 +156,28 @@
       "soft": "#BC8A36",
       "accent": "#16365C"
     },
+    "fundamental-information-engineer": {
+      "comment": "基本情報技術者。サイトの --exam-fundamental-information-engineer（#2f6f8f）と同じスチールブルー。",
+      "dir": "基本情報技術者",
+      "qualification": "fundamental-information-engineer",
+      "authority": "応用情報技術者",
+      "hue": "steel",
+      "base": "#2F6F8F",
+      "deep": "#1F4F68",
+      "soft": "#5C97B5",
+      "accent": "#9C3D1E"
+    },
+    "applied-information-engineer": {
+      "comment": "応用情報技術者。サイトの --exam-applied-information-engineer（#5b4b9a）と同じインディゴ。",
+      "dir": "応用情報技術者",
+      "qualification": "applied-information-engineer",
+      "authority": "応用情報技術者",
+      "hue": "indigo",
+      "base": "#5B4B9A",
+      "deep": "#41357A",
+      "soft": "#8274BC",
+      "accent": "#9A6B1E"
+    },
     "pavement": {
       "dir": "舗装",
       "qualification": "pavement",
