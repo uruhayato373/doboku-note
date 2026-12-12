@@ -1,15 +1,173 @@
 {
-  "generated_at": "2026-12-10T09:36:29.210Z",
-  "scanned": 1292,
-  "skipped_photo": 190,
+  "generated_at": "2026-12-12T05:36:42.299Z",
+  "scanned": 1448,
+  "skipped_photo": 204,
   "framed": 2,
   "errors": 0,
   "counts": {
-    "HIGH": 195,
+    "HIGH": 213,
     "MEDIUM": 0,
-    "LOW": 406
+    "LOW": 427
   },
   "violations": [
+    {
+      "path": "content/site/applied-information-engineer/primary-r05a-technology/img/q04-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.047,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 5%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r05a-technology/img/q23-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.034,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 123%≥50%・縁幅 3%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r05a-technology/img/q30-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r05h-technology/img/q17-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r05h-technology/img/q47-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.029,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 3%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06a-technology/img/q21-fig.webp",
+      "rule": "EDGE_TIGHT",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁で先細り接触＝端点タイトトリム（密度比 25%<50%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06a-technology/img/q25-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.258,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 98%≥50%・縁幅 26%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06a-technology/img/q29-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.168,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 83%≥50%・縁幅 17%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06a-technology/img/q29-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06a-technology/img/q29-fig2.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.156,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 95%≥50%・縁幅 16%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-management/img/q51-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.111,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 102%≥50%・縁幅 11%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q05-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.39,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 252%≥50%・縁幅 39%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q06-fig.webp",
+      "rule": "EDGE_TIGHT",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁で先細り接触＝端点タイトトリム（密度比 25%<50%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q08-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.235,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 851%≥50%・縁幅 23%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q08-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.013,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q21-fig.webp",
+      "rule": "EDGE_TIGHT",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁で先細り接触＝端点タイトトリム（密度比 17%<50%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q21-fig2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r06h-technology/img/q22-fig.webp",
+      "rule": "EDGE_LINE",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "right縁の直線が内容スパンの85%＝罫線/軸/枠の bbox 一致（内容は完全）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r07a-management/img/q54-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r07h-strategy/img/q69-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.06,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 284%≥50%・縁幅 6%）"
+    },
+    {
+      "path": "content/site/applied-information-engineer/primary-r07h-technology/img/q13-fig2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 2px < 4px"
+    },
     {
       "path": "content/site/civil-construction-1/guide-concrete-key-points/img/photo-precast-culvert-joint.webp",
       "rule": "EDGE_CUT",
@@ -1282,6 +1440,139 @@
       "severity": "LOW",
       "side": "right",
       "detail": "right縁の直線が内容スパンの89%＝罫線/軸/枠の bbox 一致（内容は完全）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29a-technology/img/q04-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29h-strategy/img/q74-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.017,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29h-technology/img/q05-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.018,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 150%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29h-technology/img/q05-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.004,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 65%≥50%・縁幅 0%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29h-technology/img/q14-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.014,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29h-technology/img/q26-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h29h-technology/img/q32-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.018,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h30h-management/img/q51-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-h31h-technology/img/q05-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.032,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 116%≥50%・縁幅 3%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r01a-technology/img/q09-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r01a-technology/img/q09-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r01a-technology/img/q29-fig.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ19px・全インクの0.7%・白ギャップ28px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r05-kamoku-a/img/q13-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r06-kamoku-a/img/q03-fig.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.035,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 69%≥50%・縁幅 3%）"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r06-kamoku-a/img/q19-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r08-kamoku-a/img/q06-fig2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/fundamental-information-engineer/primary-r08-kamoku-a/img/q06-fig2.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ23px・全インクの0.9%・白ギャップ37px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/it-passport/primary-r06-technology/img/q60-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
     },
     {
       "path": "content/site/note/_magazines/img/tankan-magazine-cover.webp",
