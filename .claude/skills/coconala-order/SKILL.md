@@ -52,6 +52,7 @@ domain: product
 3b. **返信文の検証**（土木 S1/S2/S3）: トークルームに貼る文面を `返信文.txt` にまとめ、`civil-keiken-tensaku-qa`（機械ゲート `check-tensaku-reply` を含む。S3 の骨子は `check-kosshi-sheet` も）で PASS するまで直す。送信するのは PASS した文面だけ。
 4. **orders.json 追記**: `date` / `serviceId` / **`talkroomId`（必須）** / `priceYen`（カタログから）/ `grade`（C系は null 可）/ `status:'received'` / `replyDueAt`（snapshot から転記）/ `deliveredAt:null` / `artifacts:[]`。
 5. **突合**: `npm run check-coconala-orders` を実行し exit 0 を確認（記録漏れ・金額ズレ・返信期限を機械が見る）。
+5b. **伴走台帳の更新（全タイプ共通・送受信のたびに）**: `data/coconala/buyers.json` の該当購入者（リピーター・定期。無ければ新規に1件）を更新する。`log` に送受信を1行・納品したら `assessments` に判定・`subscription.quota.used` は**正式な納品として返したときだけ**+1（書き直しの再確認は数えない）・約束したら `promises` に `open` で足し果たしたら `done`＋`doneAt`・`nextProposal` を見直す。実名・メール・答案本文は書かない。`check-coconala-orders` が期限切れの約束と未登録の有効なトークルームを出す（[運用 SSOT §3-3](../../knowledge/reference/coconala-operations.md)）。
 6. **引き継ぎ提示**: 下記チェックリストを表示して終了。**返信期限（無連絡で自動キャンセル）を必ず明示する**。
 
 ## 運営者チェックリスト（表示される）

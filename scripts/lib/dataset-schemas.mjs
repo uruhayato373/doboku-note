@@ -677,6 +677,78 @@ export const CoconalaResolvedInquiries = z
   .strict()
   .meta({ title: 'ココナラの決着した問い合わせ' });
 
+/** 購入者ごとの伴走記録（data/coconala/buyers.json）。購入者の ID（ココナラの表示名）・目標・評価・定期の枠・約束・次の提案。実名・メール・答案本文は書かない */
+const CoconalaBuyerQuota = z.object({ limit: count('その期間の上限'), used: count('使った数（正式な納品として返した本数・回答した問い数）') }).strict();
+const CoconalaBuyer = z
+  .object({
+    buyer: z.string().min(1).describe('ココナラの購入者の表示名（ID）'),
+    talkrooms: z.array(z.string().regex(/^\d+$/)).min(1).describe('トークルーム ID（取引の古い順）'),
+    dmIds: z.array(z.string().regex(/^\d+$/)).optional().describe('購入前後の DM の ID'),
+    goal: z.string().min(1).describe('受験予定年度と部門など、本人の目標'),
+    profile: z.array(z.string().min(1)).describe('受験歴・選択科目・業務の分野（本人が述べた事実だけ）'),
+    assessments: z
+      .array(z.object({ date: jstDate('判定を返した日'), talkroomId: z.string().regex(/^\d+$/), subject: z.string().min(1), result: z.string().min(1) }).strict())
+      .describe('何を判定し結果がどうだったか'),
+    subscription: z
+      .object({
+        serviceId: z.string().min(1).describe('定期の商品 id（src/lib/coconala-services.ts）'),
+        talkroomId: z.string().regex(/^\d+$/),
+        periodStart: jstDate('トークルームの開始日'),
+        periodEnd: jstDate('トークルームのクローズ日').nullable().describe('未確認なら null'),
+        periodNote: z.string().optional(),
+        quota: z
+          .object({ tensaku: CoconalaBuyerQuota.nullable(), takuitsuQuestions: CoconalaBuyerQuota.nullable() })
+          .strict()
+          .describe('枠が無い項目は null'),
+      })
+      .strict()
+      .nullable()
+      .describe('いま有効な定期。無ければ null'),
+    promises: z
+      .array(
+        z
+          .object({
+            date: jstDate('約束した日'),
+            text: z.string().min(1),
+            dueBy: z.union([jstDate('期限'), isoTime('期限')]).optional().describe('日付だけなら当日の終わりまで'),
+            standing: z.boolean().optional().describe('期限のない継続の約束'),
+            status: z.enum(['open', 'done']),
+            doneAt: jstDate('果たした日').optional(),
+          })
+          .strict()
+          .superRefine((p, ctx) => {
+            if (p.status === 'done' && !p.doneAt) flag(ctx, ['doneAt'], 'status が done なのに doneAt が無い');
+            if (p.status === 'open' && p.doneAt) flag(ctx, ['doneAt'], 'status が open なのに doneAt がある');
+          }),
+      ),
+    nextProposal: z.string().describe('次に何を提案するかと理由。無ければ空文字'),
+    log: z.array(z.object({ date: jstDate('日付'), text: z.string().min(1) }).strict()).describe('送受信の1行記録（時刻は text に書く）'),
+  })
+  .strict()
+  .superRefine((b, ctx) => {
+    if (b.subscription && !b.talkrooms.includes(b.subscription.talkroomId)) flag(ctx, ['subscription', 'talkroomId'], 'subscription.talkroomId が talkrooms に無い');
+    const q = b.subscription?.quota;
+    for (const k of ['tensaku', 'takuitsuQuestions']) {
+      if (q?.[k] && q[k].used > q[k].limit) flag(ctx, ['subscription', 'quota', k, 'used'], `used ${q[k].used} が limit ${q[k].limit} を超えている`);
+    }
+  });
+export const CoconalaBuyers = z
+  .object({
+    schemaVersion: z.literal(1),
+    updatedAt: isoTime('最終更新'),
+    _comment: z.string(),
+    buyers: z.array(CoconalaBuyer).superRefine(uniqueBy('buyer', 'buyer')),
+  })
+  .strict()
+  .superRefine((f, ctx) => {
+    const seen = new Map();
+    f.buyers.forEach((b, i) => b.talkrooms.forEach((t) => {
+      if (seen.has(t)) flag(ctx, ['buyers', i, 'talkrooms'], `talkroom ${t} が ${seen.get(t)} と重複`);
+      seen.set(t, b.buyer);
+    }));
+  })
+  .meta({ title: 'ココナラの購入者ごとの伴走記録' });
+
 /** 引用リポスト済みの記録（data/x/reposted.json）。重複リポストを防ぐ */
 export const XReplyLog = z
   .object({
