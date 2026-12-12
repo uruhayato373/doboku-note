@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-11-21T00:55:32.802Z",
+    "generated_at": "2026-12-10T09:36:11.243Z",
     "path": "content/site/**/img/*.svg",
     "file": null,
     "note": "exam crop dirs (h*-primary, primary-h*) are audited for HIGH only — design/canvas patterns are left to figure-crop-auditor"
   },
   "summary": {
-    "scanned_files": 1635,
-    "matched_files": 1635,
+    "scanned_files": 1641,
+    "matched_files": 1641,
     "parse_errors": 0,
     "exam_crops_high_only": 24,
     "files_with_issues": 121,
-    "total_findings": 256,
+    "total_findings": 254,
     "by_severity": {
       "HIGH": 0,
-      "MEDIUM": 123,
-      "LOW": 133
+      "MEDIUM": 124,
+      "LOW": 130
     },
     "by_pattern": {
       "P11-concept-title": 37,
-      "P4-tiny-font": 133,
+      "P4-tiny-font": 130,
       "P5-wide-viewbox": 44,
-      "P2-text-overlap": 9,
-      "P9-text-rect-overflow": 21,
+      "P2-text-overlap": 8,
+      "P9-text-rect-overflow": 23,
       "P3-missing-role": 2,
       "P3-missing-aria": 2,
       "P9-text-shape-overlap": 4,
@@ -775,33 +775,6 @@
       "detail": "最上部中央の大見出し「逐次開発 vs コンカレントエンジニアリ」は概念名タイトルの疑い（figure-canvas-policy §2.4：図内タイトル禁止。SNS ヘッダーと二重化）。除去し凡例・サマリー等の実体で余白を埋めよ"
     },
     {
-      "file": "content/site/pe-comprehensive-management/climate-change-adaptation-act/img/figure-heavy-rainfall-trend.svg",
-      "pattern": "P4-tiny-font",
-      "severity": "LOW",
-      "text": "1時間降水量50mm以上の年間発生回数の経年変化",
-      "detail": "font-size 10px < 11px（モバイル視認性下限）"
-    },
-    {
-      "file": "content/site/pe-comprehensive-management/climate-change-adaptation-act/img/figure-heavy-rainfall-trend.svg",
-      "pattern": "P4-tiny-font",
-      "severity": "LOW",
-      "text": "（1976〜2021年、気象庁）",
-      "detail": "font-size 10px < 11px（モバイル視認性下限）"
-    },
-    {
-      "file": "content/site/pe-comprehensive-management/climate-change-adaptation-act/img/figure-heavy-rainfall-trend.svg",
-      "pattern": "P4-tiny-font",
-      "severity": "LOW",
-      "text": "棒グラフ＝各年の発生件数／直線＝5 年移動平均",
-      "detail": "font-size 9px < 11px（モバイル視認性下限）"
-    },
-    {
-      "file": "content/site/pe-comprehensive-management/climate-change-adaptation-act/img/figure-heavy-rainfall-trend.svg",
-      "pattern": "P2-text-overlap",
-      "severity": "MEDIUM",
-      "detail": "「600」と「500」の bbox が重複"
-    },
-    {
       "file": "content/site/pe-comprehensive-management/citizen-participation/img/figure-arnstein-ladder.svg",
       "pattern": "P4-tiny-font",
       "severity": "LOW",
@@ -1391,6 +1364,18 @@
       "pattern": "P5-wide-viewbox",
       "severity": "MEDIUM",
       "detail": "viewBox 幅 460px > 400px（モバイル視認性）"
+    },
+    {
+      "file": "content/site/civil-practice/site-visit-basics/img/figure-site-notice-board.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「入札契約適正化法 第15条」が rect(x=236,w=130) 右端 x=366 を超過（bbox 右端 x=378）"
+    },
+    {
+      "file": "content/site/civil-practice/site-visit-basics/img/figure-site-notice-board.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「徴収法施行規則 第77条」が rect(x=236,w=130) 右端 x=366 を超過（bbox 右端 x=371）"
     },
     {
       "file": "content/site/civil-practice/public-works-bidding-methods/img/figure-evaluation-value-plane.svg",

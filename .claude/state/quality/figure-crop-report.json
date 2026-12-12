@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-21T00:56:27.507Z",
-  "scanned": 1013,
-  "skipped_photo": 185,
-  "framed": 0,
+  "generated_at": "2026-12-10T09:36:29.210Z",
+  "scanned": 1292,
+  "skipped_photo": 190,
+  "framed": 2,
   "errors": 0,
   "counts": {
-    "HIGH": 171,
+    "HIGH": 195,
     "MEDIUM": 0,
-    "LOW": 320
+    "LOW": 406
   },
   "violations": [
     {
@@ -1676,6 +1676,21 @@
       "detail": "白マージン 1px < 4px"
     },
     {
+      "path": "content/site/pe-first-stage/h23-information-engineering/img/q6.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の分離島（高さ18px・全インクの1.2%・白ギャップ50px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h23-sanitary-engineering/img/q8.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.002,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 114%≥50%・縁幅 0%）"
+    },
+    {
       "path": "content/site/pe-first-stage/h23-water-supply/img/q12-source.webp",
       "rule": "THIN_MARGIN",
       "severity": "LOW",
@@ -1767,6 +1782,91 @@
       "detail": "白マージン 2px < 4px"
     },
     {
+      "path": "content/site/pe-first-stage/h24-information-engineering/img/q24.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.036,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 75%≥50%・縁幅 4%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-information-engineering/img/q33.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-information-engineering/img/q33.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q12.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q14.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q14.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q17.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q17.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q25.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q29.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q29.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h24-management-engineering/img/q29.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
       "path": "content/site/pe-first-stage/h24-water-supply/img/q13-source.webp",
       "rule": "THIN_MARGIN",
       "severity": "LOW",
@@ -1793,6 +1893,55 @@
       "severity": "LOW",
       "side": "top",
       "detail": "top縁の分離島（高さ20px・全インクの0.6%・白ギャップ31px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h25-information-engineering/img/q34.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h25-information-engineering/img/q34.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の分離島（高さ18px・全インクの0.6%・白ギャップ23px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h25-information-engineering/img/q5.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h26-information-engineering/img/q2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h26-management-engineering/img/q18.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ15px・全インクの2.8%・白ギャップ23px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h26-management-engineering/img/q21.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ21px・全インクの2.6%・白ギャップ27px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h26-sanitary-engineering/img/q23.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
     },
     {
       "path": "content/site/pe-first-stage/h26-water-supply/img/q2-source.webp",
@@ -1844,11 +1993,98 @@
       "detail": "top縁の分離島（高さ38px・全インクの0.7%・白ギャップ63px）＝小見出し/軸/写り込みのいずれか（要目視）"
     },
     {
+      "path": "content/site/pe-first-stage/h27-information-engineering/img/q11.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.01,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 129%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h27-information-engineering/img/q2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h27-information-engineering/img/q26.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h27-information-engineering/img/q26.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h27-information-engineering/img/q29.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.037,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 82%≥50%・縁幅 4%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h27-management-engineering/img/q12.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h27-sanitary-engineering/img/q17.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.026,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 79%≥50%・縁幅 3%）"
+    },
+    {
       "path": "content/site/pe-first-stage/h28-basic/img/q25-fig.webp",
       "rule": "THIN_MARGIN",
       "severity": "LOW",
       "side": "top",
       "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h28-information-engineering/img/q26.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h28-information-engineering/img/q26.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ20px・全インクの1.0%・白ギャップ32px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h28-sanitary-engineering/img/q15.webp",
+      "rule": "EDGE_TIGHT",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁で先細り接触＝端点タイトトリム（密度比 35%<50%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h28-sanitary-engineering/img/q15.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の分離島（高さ18px・全インクの1.3%・白ギャップ34px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h28-sanitary-engineering/img/q6.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 1px < 4px"
     },
     {
       "path": "content/site/pe-first-stage/h29-basic/img/q-I1-3.webp",
@@ -1895,6 +2131,35 @@
       "severity": "LOW",
       "side": "top",
       "detail": "top縁の分離島（高さ38px・全インクの0.6%・白ギャップ63px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h29-management-engineering/img/q14.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.017,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 77%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h29-management-engineering/img/q16.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h29-management-engineering/img/q16.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h29-management-engineering/img/q16.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
     },
     {
       "path": "content/site/pe-first-stage/h29-water-supply/img/q13-source.webp",
@@ -2015,12 +2280,99 @@
       "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 59%≥50%・縁幅 1%）"
     },
     {
+      "path": "content/site/pe-first-stage/h30-information-engineering/img/q16.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h30-information-engineering/img/q27.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/h30-management-engineering/img/q34.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ20px・全インクの1.6%・白ギャップ24px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h30-sanitary-engineering/img/q4.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ19px・全インクの1.8%・白ギャップ31px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/h30-sanitary-engineering/img/q4.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の分離島（高さ15px・全インクの1.2%・白ギャップ30px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
       "path": "content/site/pe-first-stage/r01-construction/img/q06-fig.webp",
       "rule": "EDGE_CUT",
       "severity": "HIGH",
       "side": "bottom",
       "edgeFrac": 0.018,
       "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 67%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-information-engineering/img/q27.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-management-engineering/img/q13.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ17px・全インクの3.2%・白ギャップ32px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-management-engineering/img/q19.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.032,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 102%≥50%・縁幅 3%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-management-engineering/img/q19.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-management-engineering/img/q28.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-retry-information-engineering/img/q15.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.023,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 109%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-retry-sanitary-engineering/img/q6.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.01,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 1%）"
     },
     {
       "path": "content/site/pe-first-stage/r01-retry-water-supply/img/q13-source.webp",
@@ -2049,6 +2401,35 @@
       "severity": "LOW",
       "side": "right",
       "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-sanitary-engineering/img/q1.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.039,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 136%≥50%・縁幅 4%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-sanitary-engineering/img/q23.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-sanitary-engineering/img/q23.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r01-sanitary-engineering/img/q23.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
     },
     {
       "path": "content/site/pe-first-stage/r02-construction/img/q17-fig.webp",
@@ -2059,11 +2440,119 @@
       "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 86%≥50%・縁幅 1%）"
     },
     {
+      "path": "content/site/pe-first-stage/r02-information-engineering/img/q22b.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r02-information-engineering/img/q30.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r02-information-engineering/img/q30.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r02-information-engineering/img/q7.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.022,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 163%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r02-management-engineering/img/q18.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の分離島（高さ19px・全インクの1.0%・白ギャップ30px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r03-information-engineering/img/q2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r03-information-engineering/img/q2.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.015,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 119%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r03-information-engineering/img/q21.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r03-information-engineering/img/q21.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r03-information-engineering/img/q21.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r03-information-engineering/img/q4.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
       "path": "content/site/pe-first-stage/r04-basic/img/q36-fig.webp",
       "rule": "STRAY_LABEL",
       "severity": "LOW",
       "side": "bottom",
       "detail": "bottom縁の分離島（高さ31px・全インクの3.6%・白ギャップ69px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r04-information-engineering/img/q4.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.012,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r04-information-engineering/img/q4.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の分離島（高さ21px・全インクの2.2%・白ギャップ32px）＝小見出し/軸/写り込みのいずれか（要目視）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r04-management-engineering/img/q10.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r04-management-engineering/img/q16.webp",
+      "rule": "STRAY_LABEL",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁の分離島（高さ18px・全インクの1.3%・白ギャップ44px）＝小見出し/軸/写り込みのいずれか（要目視）"
     },
     {
       "path": "content/site/pe-first-stage/r04-water-supply/img/q8-source.webp",
@@ -2080,6 +2569,21 @@
       "detail": "白マージン 3px < 4px"
     },
     {
+      "path": "content/site/pe-first-stage/r05-information-engineering/img/q12.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.005,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r05-information-engineering/img/q25-options.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
       "path": "content/site/pe-first-stage/r06-basic/img/q5-3-fig.webp",
       "rule": "STRAY_LABEL",
       "severity": "LOW",
@@ -2087,11 +2591,90 @@
       "detail": "bottom縁の分離島（高さ45px・全インクの3.9%・白ギャップ103px）＝小見出し/軸/写り込みのいずれか（要目視）"
     },
     {
+      "path": "content/site/pe-first-stage/r06-information-engineering/img/q15.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r06-information-engineering/img/q15.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r06-information-engineering/img/q16.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
       "path": "content/site/pe-first-stage/r07-fisheries/img/q3.webp",
       "rule": "THIN_MARGIN",
       "severity": "LOW",
       "side": "top",
       "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r07-information-engineering/img/q31.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r07-management-engineering/img/q29.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r07-management-engineering/img/q29.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r08-basic/img/q18-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r08-basic/img/q18-fig.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r08-information-engineering/img/q1.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.008,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 160%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/pe-first-stage/r08-information-engineering/img/q23.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/pe-first-stage/r08-management-engineering/img/q21.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.016,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 550%≥50%・縁幅 2%）"
     },
     {
       "path": "content/site/rccm/_shared/img/cta-notes-body-v1.webp",
@@ -3371,6 +3954,217 @@
       "severity": "LOW",
       "side": "top",
       "detail": "top縁の直線が内容スパンの100%＝罫線/軸/枠の bbox 一致（内容は完全）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s117.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s117.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s82.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s82.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s83.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s83.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s99.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/s99.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-1-2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-1-2.webp",
+      "rule": "EDGE_LINE",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "bottom縁の直線が内容スパンの100%＝罫線/軸/枠の bbox 一致（内容は完全）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-1-2.webp",
+      "rule": "EDGE_LINE",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "left縁の直線が内容スパンの100%＝罫線/軸/枠の bbox 一致（内容は完全）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-1-2.webp",
+      "rule": "EDGE_LINE",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "right縁の直線が内容スパンの100%＝罫線/軸/枠の bbox 一致（内容は完全）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-1.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.002,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 57%≥50%・縁幅 0%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-1.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 2px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-1.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "left",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-2.webp",
+      "rule": "EDGE_TIGHT",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "top縁で先細り接触＝端点タイトトリム（密度比 25%<50%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-2.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.004,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 0%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-2.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z1-2-3.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.007,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 1%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z10-6-2.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "left",
+      "edgeFrac": 0.004,
+      "detail": "left縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 0%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-1.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.02,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 2%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-3.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-3.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "bottom",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-3.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "right",
+      "detail": "白マージン 3px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-5.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "top",
+      "edgeFrac": 0.142,
+      "detail": "top縁でストローク中割りの疑い（縁2行/内側4行の密度比 316%≥50%・縁幅 14%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-6.webp",
+      "rule": "THIN_MARGIN",
+      "severity": "LOW",
+      "side": "top",
+      "detail": "白マージン 1px < 4px"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-6.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "bottom",
+      "edgeFrac": 0.004,
+      "detail": "bottom縁でストローク中割りの疑い（縁2行/内側4行の密度比 100%≥50%・縁幅 0%）"
+    },
+    {
+      "path": "content/site/standards-articles/mlit/common/img/z3-2-6.webp",
+      "rule": "EDGE_CUT",
+      "severity": "HIGH",
+      "side": "right",
+      "edgeFrac": 0.013,
+      "detail": "right縁でストローク中割りの疑い（縁2行/内側4行の密度比 50%≥50%・縁幅 1%）"
     },
     {
       "path": "content/site/standards-articles/shikoku/common/img/fig-p0228-1.webp",
