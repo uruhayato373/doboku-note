@@ -948,3 +948,33 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
   - 行き先（GA4）: 9,302 セッション・1.30 PV/セッション。サイト内リンク 385（4.1%）・note 52（0.6%）・アフィリエイト 12。AdSense は 11-27〜12-03 で 12,004 PV・¥1,714（このページ 1 本）。技士の note 教材（択一まるごとパック）の販売は試験前後に各 1 件
 - **判断**: 型は検索の山を取るのに効いた（2 本とも 3〜4 位・CTR 23〜33%・1 本で 7,600〜11,400 クリック）。一方、来訪者は答え合わせが目的で、note のクリック率は 0.4〜0.6% と低く、試験後の教材の販売にはつながっていない。山の収益は AdSense が中心（技士のページ 1 週で ¥1,714）。一次の AdSense は連携日（11-23）より前の山なのでページ別には読めない
 - **次**: 試験後の導線は「結果別の次の一手」（DN-1356・12-05 反映）の効果を 4 週で読む。主任技士の検索が技士のページに来ている点は、主任技士の試験後の受け皿（DN-0872）で受けるかを型の文書で判断する
+
+### 2026-12-12（週次・自動レビュー）
+
+- **観測**: GSC page 11-10〜12-07（1000 行打ち切り）・page×query 11-05〜12-02・GA4 11-08〜12-05・ダイジェスト W48。P1/2/6/7 表示上限外・P3 5 件（全て一次・季節）・P4 4 件・P5 289 クエリ。W48 はクリック基線比 +295% の解答速報の山の週で、平常の基準にしない
+- **上位候補と推奨**
+  - P5 `/exam/pe-comprehensive-management/keywords/matrix-organization`: 「マトリックス組織」系 6 表記 計約 340 表示・0 クリック・40〜64 位 → 表記ゆれの反映を現物確認し既存ページを強化（新規ページは作らない）
+  - P4 `/practice/formwork-removal-timing`: GA4 710 セッション・エンゲージ率 83%・CTA クリック率 0%（平均 0.37%）→ CTA の配置と文言を現物確認。実験化するなら 1 URL で propose
+  - P5 総監キーワード 11〜41 位圏の束（safety-patrol・sl-theory・fool-proof・root-cause-analysis・risk-map-matrix ほか）→ キーワードサイクルへ 1 件に束ねて渡す
+  - 他 10 件 → improvements/2026-12-12.md
+- **トリアージ待ち**
+  - OPP-00f0fed9d2（formwork-removal-timing の CTA 0%）→ backlog 起票候補
+  - OPP-9575c98127・e80a37bab9・c1ace0a9ff・d8f57882aa・b75cf088df（一次の P3）→ 保留（季節の山明け。年明け 2 週で戻るか再確認）
+  - OPP-187e7118b4・b5a3b5239c・c1422219d2・4d2e56e0e5・f2651eb949・64aee3d27f・ba3632c4e5・fed9ec38bd（EXP-011/016/049/050/051/056/063/066 期限超過）→ verdict / close。OPP-b1b17e5289（EXP-053）→ 負け案コード削除
+  - P5 の候補は OPP なし → backlog 起票の要否を growth-triage で判断
+- **注記**: 自動生成・人間の上書き歓迎。P1/2/6/7 の上限外（SEO 51・収益 108 件）と P8（AdSense）は未確認（`npm run growth-triage -- list`）。r08-answers 3 本の減衰は季節要因として候補から除外
+
+### 2026-12-12（coverage・自動レビュー）
+
+- **観測**（batch 2026-12-10・history を正）: inspected 2,293 / sitemap 2,293・indexed 1,981・ratio 86.4%（前回 12-04 の 77.4% から +9.0pt）・discovered-not-indexed 147（前回 1）・crawled-not-indexed 9（前回 29）・hygiene（404+redirect）0・other 156（前回 467）。results は 2,293 件（前回 2,198・+95）で partial なし
+- **discovered 1→147 の中身**: 146 件は前回「URL が Google に認識されていません」だった既存 URL が「検出 - 未登録」へ 1 段階進んだもの（悪化ではない）。146/147 が standards（mlit 37・chugoku 21・kyushu 18・hokkaido 17・chubu 16 ほか）。新規 +95 件のうち discovered は 1 件（`/exam/civil-construction-2/guide/after-pass`）、93 件は登録済み。全件 page_fetch_state は未クロールの正常値
+- **other 467→156 の中身**: 未認識 71（前回 449・大半 standards）・Google が別の正規ページを選択 85（前回 18）
+- **原因バケット**
+  - 権威性: 軽度に該当。discovered 6.4%（20% 以下）だが standards の未クロール群が残る
+  - 技術: 問題なし。SUCCESSFUL 以外 218 件はすべて未クロール 71＋discovered 147、robots・5xx の失敗なし
+  - hygiene: 404・redirect は 0。canonical 不一致が 85 件に増加（前回 18）。代表 `/exam/pe-comprehensive-management/past-exams/h21-secondary`・`/standards/hokkaido/local/10-4`・`/standards/kinki/hikkei/12-1`
+- **推奨アクション**
+  - discovered 147 件は静観（検出-未登録多＋fetch 正常＝権威性。内部施策では動かない）。standards の追加は量を抑え、次回に登録へ進むかを追う
+  - canonical 不一致 85 件は `google_canonical` を抽出し、統合の意図どおりか確認。意図外なら backlog に起票
+- **異常フラグ**: なし（ratio 86.4% ≥ 60%・前回比 +9.0pt・discovered 6.4% ≤ 20%・hygiene 0・inspected = sitemap・results 減少なし）
+- **注記**: 自動生成（gsc-index-auditor の診断）・最終決定は人間。前回 batch は作業ツリーに無く git（866d45b69）から取り出して比較
