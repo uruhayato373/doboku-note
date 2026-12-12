@@ -2,7 +2,7 @@
 /**
  * Meta Business Suite の月間プランナーを短時間で読み、予約時刻と任意テキストを照合する。
  * 使い方: npm run instagram-reels:verify-planner -- --expect 2027-01-05T20:30 [--text 冒頭の文] [--month 2027-01]
- * 表示する月は --month、無ければ --expect の月。今月以外なら「Right/Left」ボタンで送ってから読む（DN-1422）。
+ * 表示する月は --month、無ければ --expect の月。今月以外なら月送りボタン（「右/左」または「Right/Left」）で送ってから読む（DN-1422・DN-1429）。
  * 罠: 月の送りに失敗したまま読むと別の月を照合してしまうため、目的の月に着かなければ検査不成立（exit 2）。
  */
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -50,14 +50,14 @@ try {
   await page.locator('[role="button"], button').filter({ hasText: /^月$/u }).first().click({ force: true }).catch(() => {});
   await page.waitForTimeout(4000);
   await waitCalendar(page);
-  // 目的の月まで送る（ボタンの文字は「Right」「Left」＋ゼロ幅スペース。2026-12-10 実測）
+  // 目的の月まで送る（ボタンの文字は「Right」「Left」＋ゼロ幅スペース＝2026-12-10 実測、2026-12-12 からは「右」「左」＋ゼロ幅スペース。両方を受ける）
   let monthReached = true;
   if (targetMonth) {
     for (let guard = 0; guard < 24; guard++) {
       const steps = monthSteps(visibleMonthOf(await page.locator('body').innerText()), targetMonth);
       if (steps === 0) break;
       if (steps === null || guard === 23) { monthReached = false; break; }
-      await page.locator('[role="button"], button').filter({ hasText: steps > 0 ? /^Right/u : /^Left/u }).first().click({ force: true });
+      await page.locator('[role="button"], button').filter({ hasText: steps > 0 ? /^(?:Right|右)/u : /^(?:Left|左)/u }).first().click({ force: true });
       await page.waitForTimeout(2500);
       await waitCalendar(page);
     }
