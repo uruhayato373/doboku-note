@@ -12443,6 +12443,57 @@
       "commit": "a9c75611a3b6",
       "verification": "npm run scout-youtube-competitors -- --handle UCuSGRLcIrq20nw9gyisjlRg",
       "note": "Mac mini に yt-dlp が無かったため brew install yt-dlp（2026.12.06）。scout-youtube-competitors --handle UCuSGRLcIrq20nw9gyisjlRg で 100 本・中央値 21500 を取得（失敗 0）"
+    },
+    {
+      "id": "DN-1426",
+      "at": "2026-12-13",
+      "task": "解答・解説の中の裸の波括弧が式として実行される（表示崩れ・ビルド失敗）を全記事で走査し、検査に足す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/mdx-details-braces.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "075b37a50783",
+      "verification": "node --test tests/mdx-details-braces.test.mjs",
+      "note": "#1933: 全 1925 記事（details あり 383）を走査し該当 0 件。lint-mdx-mobile に 0-5（HIGH）を足した"
+    },
+    {
+      "id": "DN-1339",
+      "at": "2026-12-13",
+      "task": "Kindle の鮮度判定が EPUB の日付を git から取り、R2 移行後は全冊 stale になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/admin-kindle-catalog.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "075b37a50783",
+      "verification": "node --test tests/admin-kindle-catalog.test.mjs",
+      "note": "#1934: EPUB の日付を git でなく catalog の uploaded.epub.at と R2 台帳の sha256 で決める。stale 65→0。入稿後に作り直した巻は unknown"
+    },
+    {
+      "id": "DN-1347",
+      "at": "2026-12-13",
+      "task": "note 同期が配布 PDF の無いもくじ記事で止まる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-sync-plan.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "075b37a50783",
+      "verification": "node --test tests/note-sync-plan.test.mjs",
+      "note": "#1935: 本文の印刷用PDFへの言及だけで取り寄せを要求していた。実体がある記事だけ pdfPending にした"
     }
   ]
 }
