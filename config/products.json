@@ -3023,7 +3023,7 @@
         "buildSpec": "content/kindle/books/c-04-r07/spec.json",
         "epub": "kindle-dist/c-04-r07.epub",
         "cover": "kindle-dist/c-04-r07.jpg",
-        "version": "1.0",
+        "version": "1.1",
         "plans": [
           {
             "action": "publish",
@@ -3059,6 +3059,11 @@
             "version": "1.0",
             "date": "2026-12-13",
             "change": "KDP 本棚突合で LIVE 確認・ASIN=B0H6G7V1KW（--sync-status 2026-12-13）"
+          },
+          {
+            "version": "1.1",
+            "date": "2026-12-14",
+            "change": "原稿を差し替えて再出版（目次に出題傾向・学習ガイドを出す・必須科目I の設問番号を引き継ぐ・DN-1334）"
           }
         ],
         "supersededBy": [
@@ -3248,7 +3253,7 @@
         "buildSpec": "content/kindle/books/c-05-r07/spec.json",
         "epub": "kindle-dist/c-05-r07.epub",
         "cover": "kindle-dist/c-05-r07.jpg",
-        "version": "1.0",
+        "version": "1.1",
         "plans": [
           {
             "action": "publish",
@@ -3284,6 +3289,11 @@
             "version": "1.0",
             "date": "2026-12-13",
             "change": "KDP 本棚突合で LIVE 確認・ASIN=B0HRS3HF3J（--sync-status 2026-12-13）"
+          },
+          {
+            "version": "1.1",
+            "date": "2026-12-14",
+            "change": "原稿を差し替えて再出版（目次に出題傾向・学習ガイドを出す・必須科目I の設問番号を引き継ぐ・DN-1334）"
           }
         ],
         "supersededBy": [
@@ -4237,7 +4247,7 @@
         "buildSpec": "content/kindle/books/c-I/spec.json",
         "epub": "kindle-dist/c-I.epub",
         "cover": "kindle-dist/c-I.jpg",
-        "version": "1.1",
+        "version": "1.2",
         "versionHistory": [
           {
             "version": "1.0",
@@ -4248,6 +4258,11 @@
             "version": "1.1",
             "date": "2026-11-10",
             "change": "令和8年度版に改版（R08 の 1 本（I-1・I-2）を足し、R03〜R08 全6本）。前付けの出題傾向を 6 年分で数え直し、副題・説明文・検索語を年度版にし、表紙を年度入りの POP 表紙へ差し替え。章に残っていた「PDF付き」の約束文を除き、巻末にレビューのお願いを追加"
+          },
+          {
+            "version": "1.2",
+            "date": "2026-12-14",
+            "change": "原稿を差し替えて再出版（目次に出題傾向・学習ガイドを出す・必須科目I の設問番号を引き継ぐ・DN-1334）"
           }
         ],
         "draftAsin": "A4JJHSD8B2DQN",
