@@ -12426,6 +12426,23 @@
       "commit": "b87e1c732ca0",
       "verification": "node --test tests/sales-normalize.test.mjs",
       "note": "#1888（483892343）で直っていた。scripts/lib/sales-normalize.mjs の emptyDetailVerdict が明細 0 行・表示総額 ¥0 を empty-month として正常終了、総額が読めない・0 以外は ABORT のまま。tests/sales-normalize.test.mjs 25 pass。月初の実地確認は 2027-01 の最初の土曜の収集"
+    },
+    {
+      "id": "DN-1032",
+      "at": "2026-12-13",
+      "task": "手元の yt-dlp を更新し、自社の動画の再生数の欠けを直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "手元のツールの版の問題で、全滅なら保存しない形は scout 側に既にある"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "a9c75611a3b6",
+      "verification": "npm run scout-youtube-competitors -- --handle UCuSGRLcIrq20nw9gyisjlRg",
+      "note": "Mac mini に yt-dlp が無かったため brew install yt-dlp（2026.12.06）。scout-youtube-competitors --handle UCuSGRLcIrq20nw9gyisjlRg で 100 本・中央値 21500 を取得（失敗 0）"
     }
   ]
 }
