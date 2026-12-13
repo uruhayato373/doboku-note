@@ -70,6 +70,13 @@ export function mdToXhtml(text) {
  * 前付けは 1 ページにまとめて載せるので、先頭の h1（はじめに）はページ自身の目次項目になり、
  * 残りはここで ページ内リンク（href#fm-N）として nav.xhtml・toc.ncx に出す。h1 が 1 つだけなら何も足さない。
  */
+// 目次の見出し文字列。タグを外し切ってから、残った < > を除く（入れ子・崩れたタグで <script 等が残らないように）
+function plainLabel(inner) {
+  let s = inner
+  for (let prev = null; prev !== s;) { prev = s; s = s.replace(/<[^>]*>/g, '') }
+  return s.replace(/[<>]/g, '').trim()
+}
+
 export function frontTocEntries(html, href) {
   const entries = []
   let n = 0
@@ -77,7 +84,7 @@ export function frontTocEntries(html, href) {
     n++
     if (n === 1) return m
     const id = `fm-${n}`
-    entries.push({ href: `${href}#${id}`, label: inner.replace(/<[^>]+>/g, '').trim() })
+    entries.push({ href: `${href}#${id}`, label: plainLabel(inner) })
     return `<h1${attrs} id="${id}">${inner}</h1>`
   })
   return { html: out, entries }
