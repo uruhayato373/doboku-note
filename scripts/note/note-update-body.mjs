@@ -87,9 +87,10 @@ import { renderNoteCharacterCover } from '../lib/note-character-cover.mjs';
 import { designVersions, readLedger, recordCover, sameImage, writeLedger } from '../lib/note-cover-live.mjs';
 import { cardifyBareUrls, repairUrlHeadings, listUrlHeadingsInEditor } from '../lib/note-cardify.mjs';
 import { extractBodyImages, insertImagesAtPlaceholders, insertImagesAfterAnchors, countEditorImages, settleAbortReason } from '../lib/note-images.mjs';
-import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
+import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, fetchNoteData, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
 import { publishLive, resolveMemberTrial } from '../lib/note-live-publish.mjs';
 import { attachFileInEditor, listAttachedFiles, resolveLocalFiles } from '../lib/note-attach.mjs';
+import { clearAttachmentLoss, expectedPdfs, isDraftOnlyLoss, publicAttachmentCount } from '../lib/note-attachments.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
@@ -513,6 +514,7 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
     return true;
   }
 
+  let toReattach = [];
   if (doBody) {
   // 3-pre. 添付ファイル保護ゲート（2026-07-28 新設）
   // 全文置換（Ctrl+A → Delete）は本文内の PDF 添付カードごと消す。SoT の markdown には添付が
@@ -522,27 +524,32 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   // --reattach-pdf: 消える添付を同じセッションで貼り直す前提で全文置換を許可する。
   // ローカルに実ファイルが揃っていることを**置換前に**確認し、1つでも欠けたら本文を触らない
   // （消してから「戻せません」では購入者が PDF を受け取れないまま復旧不能になる）。
-  let toReattach = [];
   // ★最重要ゲート（2026-07-31 の事故を機械で止める）★
   // ソースに PDF があるのに live の本文に添付が 1 つも無い＝**添付が既に失われている**疑い。
   // このまま全文置換すると「添付なし」を正として上書きし、失われた状態を確定させてしまう。
   // 実際に起きた連鎖: note の 1 日 100 件アップロード上限に達して添付復元が失敗 →「保存しない」で
   // 中断したがエディタ側は添付削除済み → 失敗理由を確かめず再実行 → 添付なしで保存され、
   // 購入者が受け取るはずの PDF 3 本が live から消えた。
-  if (REATTACH_PDF) {
+  if (REATTACH_PDF && attachedPdfs.length === 0) {
     const dir0 = dirname(abs);
-    const pool0 = [];
-    for (const d of [dir0, join(dir0, 'pdf')]) {
-      if (!existsSync(d)) continue;
-      for (const f of readdirSync(d)) if (/\.pdf$/i.test(f)) pool0.push(f);
-    }
-    if (pool0.length && attachedPdfs.length === 0) {
-      console.error(`[FAIL] --reattach-pdf: ソースに PDF ${pool0.length} 件があるのに live 本文の添付が 0 件 → 更新しない: ${noteId}`);
-      console.error('  添付が既に失われている疑い。このまま更新すると「添付なし」を正として上書きしてしまう。');
-      console.error('  1) 実査:   npm run check-note-attachments:live');
-      for (const f of pool0) console.error(`  2) 復旧:   node scripts/note/note-attach-file.mjs --note ${noteId} --file "${join(dir0, f)}" --commit`);
-      console.error('  3) 復旧後にこのコマンドを再実行する（note のアップロードは 1 日 100 件が上限。翌日に回す判断も要る）');
-      return false;
+    const hasPdf = [dir0, join(dir0, 'pdf')].some((d) => existsSync(d) && readdirSync(d).some((f) => /\.pdf$/i.test(f)));
+    if (hasPdf) {
+      // この記事のものだけを数える。dir には同じ年度の別設問の PDF も並ぶ。
+      const expected = expectedPdfs(abs, { root: ROOT });
+      const { data } = await fetchNoteData(noteId);
+      const publishedCount = publicAttachmentCount(data, noteId);
+      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join });
+      if (!files.missing.length && isDraftOnlyLoss({ editorCount: 0, expectedCount: expected.length, publishedCount })) {
+        toReattach = files.resolved;
+        console.log(`[3-pre] --reattach-pdf: 下書きだけ添付が無い（公開版は ${publishedCount} 件）→ 置換後に貼り直す（${toReattach.map((r) => r.base).join(' / ')}）`);
+      } else {
+        console.error(`[FAIL] --reattach-pdf: ソースに PDF があるのに live 本文の添付が 0 件 → 更新しない: ${noteId}（期待 ${expected.length} 件 / 公開版 ${publishedCount ?? '読めない'} 件）`);
+        console.error('  添付が既に失われている疑い。このまま更新すると「添付なし」を正として上書きしてしまう。');
+        console.error(`  1) 実査:   npm run check-note-attachments:live -- --only ${noteId}`);
+        for (const f of expected) console.error(`  2) 復旧:   node scripts/note/note-attach-file.mjs --note ${noteId} --file "${f}" --commit`);
+        console.error('  3) 復旧後にこのコマンドを再実行する（note のアップロードは 1 日 100 件が上限。翌日に回す判断も要る）');
+        return false;
+      }
     }
   }
   if (attachedPdfs.length && REATTACH_PDF) {
@@ -827,6 +834,7 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
     else if (!preFetched) console.log('[5g] WARN: 更新前の公開本文を取得できず、確認に使う文・リンクを選べなかった → 手動確認');
     else console.log('[5g] 公開範囲に新しい文も新しいリンク先も無い更新（見える本文は変わらない）→ 確かめる材料が無い');
   }
+  if (toReattach.length) clearAttachmentLoss({ root: ROOT, noteId });
   console.log(`[OK] ${noteId} ライブ反映完了`);
   return true;
 }
