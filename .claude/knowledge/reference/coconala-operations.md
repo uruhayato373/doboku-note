@@ -388,6 +388,23 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 定型の一文で終わらせず、その取引で実際に起きたことを1つ以上入れる。同一顧客の複数取引では
 文面を書き分ける（同じ文が並ぶと機械的に見える）。
 
+### 3-3. 購入者ごとの伴走記録（`data/coconala/buyers.json`・2026-12-12 新設）
+
+リピーター・定期（月額）の購入者ごとに、目標・判定の履歴・月の枠の使用・未完了の約束・次の提案を1件にまとめる台帳。orders.json は取引1件ずつの記録で、**購入者単位の文脈（何を約束したか・次に何を提案するか）が memo に散る**ため分けた。型は `CoconalaBuyers`（`scripts/lib/dataset-schemas.mjs`）。
+
+| 欄 | 内容 |
+|---|---|
+| `buyer` / `talkrooms` / `dmIds` | ココナラの表示名・トークルーム ID（古い順）・DM の ID |
+| `goal` / `profile` | 受験予定年度と部門・本人が述べた事実だけ（実名・メール・答案本文は書かない） |
+| `assessments` | 日付・talkroom・何を判定したか・結果（例: 枚ごとの判定 B/C/B/C/B） |
+| `subscription` | いま有効な定期（商品・開始日・終了日＝トークルームのクローズ日・枠 `quota`）。終了日が未確認なら `null`（検査が警告） |
+| `promises` | こちらがした約束 `{date, text, dueBy?, standing?, status: open\|done, doneAt?}` |
+| `nextProposal` / `log` | 次の提案と理由／送受信の1行記録 |
+
+**数え方**: `quota.used` は**添削結果を返した本数（月額は正式な納品を最後まで使わず通常メッセージで返すため、それも数える）（質問は回答した問い数）**。受領・着手中は数えず、返却前は `used:0`＋未完了の約束で表す。**書き直しの再確認は数えない**。期限: `dueBy` が日付だけならその日の終わり（JST）まで。`standing:true` は期限のない継続の約束（果たすまで「未完了」に出る・期限切れにはならない）。
+
+**検査**（`check-coconala-orders`・判定は `scripts/lib/coconala-buyers.mjs`）: 有効な定期の残り枠と未完了の約束を表示／**期限切れの約束は不整合（exit 1）**／有効なトークルームが台帳に無ければ警告（新しいリピーターの追加漏れ）／定期の終了日未確認・orders.json に無い talkroom も警告。台帳が無いときは「未検査」と出す。
+
 ## 4. KPI 週次運用（`/coconala-status`）
 
 1. ココナラの分析画面を**read-only で自動取得**する（`npm run coconala-analytics -- --append-kpi` → `npm run check-coconala-analytics`）。手動貼付も引き続き可

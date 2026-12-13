@@ -13,6 +13,7 @@
 - [記事構成規約](feedback_content_structure.md) — 図・太字・3000字・価格直書き禁止
 - [画面は見せながら直す](feedback_ui_change_live_preview.md) — 内部ブラウザで前後を並べる・見終わるまで develop に戻らない
 - [デプロイ規律](feedback_deploy_discipline.md) — 性質別ブランチ・PR は Auto-fix を聞かずに有効化・直pushも audit:ci
+- [マージ前の CI 判定](feedback_merge_gate_explicit_check.md) — 表示と && でつながない・失敗 0 を条件で確かめる
 - [総監論文の規約](feedback_essay_char_limit.md) — 600字・散文・ペルソナは経験座限定
 - [キーワードサイクル](feedback_exam_keyword_cycle_completeness.md) — 全RelatedKeywords処理
 - [過去問PDF突合](feedback_exam_pdf_cross_reference.md) — 全問を原典と視覚照合
@@ -56,6 +57,7 @@
 - [報告前の実体確認](feedback_verify_your_excuses.md) — 理由検証・commit後HEAD・grepで隠さない・ロックはpid
 - [Workflow運用の罠](feedback_workflow_orchestration_gotchas.md) — 並行2本・git禁止明記・一時パス共有
 - [決定済み・保留の確認](feedback_existing_decision_before_strategy_answer.md) — 方針の問いは台帳と判断記録・SNSは保留指示
+- [提案の前に対応済みを確かめる](feedback_proposal_check_done_work_first.md) — git log・実験台帳・記事の実在。GSC の窓は後の修正を映さない
 - [X返信の作法](feedback_x_reply_peer_tone.md) — 横に並ぶ言い方・趣味垢も送る・同時送信と表示遅れの罠
 - [X投稿の安全](feedback_x_suspension_guardrail.md) — 凍結回避・タグ個数・予約の偽成功はキュー実体で検証
 - [内部ブラウザの確認窓](reference_inapp_browser_confirm_dialog.md) — confirm は出ず自動キャンセル・対象を限って差し替え
@@ -137,3 +139,6 @@
 - [note コメント上限](reference_note_comment_rate_limit.md) — 1時間約10件・購入者限定欄・11/9の相手17人
 - [納品物の数字は数え直す](feedback_deliverable_numbers_recount.md) — 字数は容量でなく文字で・毎年の言い切りは年度ごとに照合
 - [R2 上書きで他ブランチが落ちる](feedback_r2_overwrite_breaks_other_branches.md) — 同じキーを上げ直したら台帳を develop へ即反映
+- [iPhoneミラーリングでIG](reference_iphone_mirroring_instagram.md) — 文字入力は全画面操作・音楽自動付与とFB共有の罠・iCloud経由で画像
+- [details 内の波括弧](reference_mdx_details_bare_braces.md) — 裸で書くと式として実行・バッククォートで囲む
+- [note 添付の日次上限](reference_note_attach_daily_limit.md) — 90 回が目安・全セッション合算・台帳で数える

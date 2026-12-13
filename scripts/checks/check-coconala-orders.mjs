@@ -15,6 +15,9 @@
  *   3. 未返信 かつ 返信期限が REPLY_WARN_HOURS 以内 or 経過 → 要対応（自動キャンセル防止）
  *   4. status:'received' のまま STALE_DAYS 超 → 納品滞留の警告
  *   5. orders.json にあって snapshot に無い → 警告（talkroomId 誤り or 取引が消えた）
+ *   6. 伴走台帳 data/coconala/buyers.json（購入者ごとの目標・判定・定期の枠・約束・次の提案）:
+ *      有効な定期の残り枠／未完了の約束を surface、期限切れの約束は不整合（exit 1）、
+ *      有効なトークルームが台帳に無ければ警告（新しいリピーターの追加漏れ）。判定は scripts/lib/coconala-buyers.mjs
  *
  * 「検査ゼロを PASS と呼ばない」:
  *   - snapshot が無い / status:'partial' / 台帳 coconala.orders-snapshot の freshness.failDays より古い → **検査不成立で exit 2**。
@@ -33,6 +36,7 @@ import { readFileSync, existsSync, writeSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { assessSnapshot, reconcileOrders, classifyReplyDeadlines, classifyInquiries, inquiryClockMs } from '../lib/coconala-guards.mjs';
+import { openPromises, remainingQuota, activeTalkrooms, unregisteredRooms, subscriptionMismatches, talkroomsMissingFromLog, validateBuyers } from '../lib/coconala-buyers.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
@@ -46,6 +50,7 @@ export async function run({ argv = process.argv.slice(2) } = {}) {
 const TAG = '[check-coconala-orders]';
 const SNAPSHOT_PATH = join(ROOT, datasetPath('coconala.orders-snapshot'));
 const ORDERS_PATH = join(ROOT, datasetPath('coconala.orders'));
+const BUYERS_PATH = join(ROOT, datasetPath('coconala.buyers'));
 // 人が「決着した」と判断した DM の allowlist（機械判定で落ちない分だけをここに書く）
 const RESOLVED_PATH = join(ROOT, datasetPath('coconala.resolved-inquiries'));
 
@@ -65,6 +70,7 @@ if (staged) {
   const relevant = changed.split('\n').some((p) =>
     p.includes(datasetPath('coconala.orders')) ||
     p.includes(datasetPath('coconala.orders-snapshot')) ||
+    p.includes(datasetPath('coconala.buyers')) ||
     p.includes('scripts/checks/check-coconala-orders.mjs')
   );
   if (!relevant) __exit(0);
@@ -184,6 +190,9 @@ const RATING_SOON_DAYS = 5;
 let ratingChecked = 0;
 for (const l of logOrders) {
   if (l.status !== 'closed' && l.status !== 'delivered') continue;
+  // 月額（定期購入）は1か月の途中の返却を通常メッセージで送り、正式な納品は月末まで使わない（承諾でトークルームが止まるため）。
+  // delivered は「添削を返した」だけで評価の窓はまだ開いていないので、closed になってから見る
+  if (l.status === 'delivered' && l.serviceId?.endsWith('-monthly')) continue;
   ratingChecked++;
   const due = l.rating?.dueAt ? Date.parse(l.rating.dueAt) : null;
   if (!l.rating) {
@@ -203,6 +212,50 @@ for (const l of logOrders) {
   }
 }
 
+// 6. 伴走台帳（購入者ごとの約束・定期の枠）。ファイルが無い/壊れているときは検査していないと明示する
+const buyersFile = readJsonOrParseError(BUYERS_PATH);
+const buyerInfos = [];
+const buyerStats = { buyers: null, activeSubs: 0, openPromises: 0, overdue: 0, activeRooms: 0, unregistered: 0 };
+if (!buyersFile) {
+  warnings.push(`${datasetPath('coconala.buyers')} がありません — 購入者ごとの約束・定期の枠を検査していません`);
+} else if (buyersFile.__parseError || !Array.isArray(buyersFile.buyers)) {
+  violations.push(`${datasetPath('coconala.buyers')} が読めません（${buyersFile.__parseError ?? 'buyers が配列ではない'}）`);
+} else {
+  const buyers = buyersFile.buyers;
+  buyerStats.buyers = buyers.length;
+  violations.push(...validateBuyers(buyers));
+  for (const q of remainingQuota(buyers, now)) {
+    buyerStats.activeSubs++;
+    const items = q.items.map((i) => `${i.label} 残り ${i.remaining}/${i.limit}（使用 ${i.used}）`).join(' / ') || '枠の記録なし';
+    buyerInfos.push(`定期 ${q.buyer}（${q.serviceId}・${q.periodStart}〜${q.periodEnd ?? '終了日未確認'}）: ${items}`);
+    if (!q.periodEnd) warnings.push(`伴走台帳 ${q.buyer}: 定期の終了日（トークルームのクローズ日）が未確認です`);
+  }
+  for (const p of openPromises(buyers, now)) {
+    buyerStats.openPromises++;
+    const due = p.promise.standing ? '継続' : (p.promise.dueBy ? `期限 ${p.promise.dueBy}` : '期限なし');
+    const line = `約束 ${p.buyer}（${p.promise.date}・${due}）: ${p.promise.text}`;
+    if (p.overdue) {
+      buyerStats.overdue++;
+      violations.push(`伴走台帳の約束が期限切れ: ${line} — 果たしたなら status:'done'・doneAt、遅れるなら dueBy を直して購入者へ連絡`);
+    } else {
+      buyerInfos.push(line);
+    }
+  }
+  const active = activeTalkrooms(snapOrders, logOrders);
+  buyerStats.activeRooms = active.length;
+  const missing = unregisteredRooms(active, buyers);
+  buyerStats.unregistered = missing.length;
+  for (const r of missing) {
+    warnings.push(`伴走台帳に未登録の有効なトークルーム: room ${r.talkroomId}（${r.serviceId ?? '商品不明'}）— リピーター・定期の購入者なら ${datasetPath('coconala.buyers')} に追加`);
+  }
+  for (const m of subscriptionMismatches(active, buyers)) {
+    warnings.push(`伴走台帳 ${m.buyer}: 有効な定期 room ${m.talkroomId}（${m.serviceId}）が subscription に反映されていません`);
+  }
+  for (const m of talkroomsMissingFromLog(buyers, logOrders)) {
+    warnings.push(`伴走台帳 ${m.buyer}: room ${m.talkroomId} が orders.json にありません（誤記か受注の記録漏れ）`);
+  }
+}
+
 // --- 出力（実検査数を必ず出す） ---
 const inqScanned = snap.scan?.tabs?.some((t) => t.key === 'inquiries' && t.ok);
 if (asJson) {
@@ -212,7 +265,9 @@ if (asJson) {
     scanned: { snapshotOrders: snapOrders.length, logOrders: logOrders.length,
                inquiries: inqScanned ? inquiries.length : null, ratings: ratingChecked,
                // 落とした分を必ず出す（黙って消すと「検査ゼロを PASS と呼ぶ」ことになる）
-               inquiriesOneWay: inq.infos.length, inquiriesResolved: inq.excluded.length },
+               inquiriesOneWay: inq.infos.length, inquiriesResolved: inq.excluded.length,
+               buyers: buyerStats.buyers, activeSubscriptions: buyerStats.activeSubs, openPromises: buyerStats.openPromises, activeRooms: buyerStats.activeRooms },
+    buyerNotes: buyerInfos,
     snapshotAgeDays: Number(ageDays.toFixed(1)),
     tabsOk: snap.scan?.tabsOk ?? null, tabsTotal: snap.scan?.tabsTotal ?? null,
     actionCount: actions.length, warningCount: warnings.length,
@@ -225,6 +280,9 @@ console.log(
   `問い合わせ(DM) ${inqScanned ? `${inquiries.length} 件（返信不可 ${inq.infos.length} / 決着済み除外 ${inq.excluded.length}）` : '未取得'} / 評価 ${ratingChecked} 件` +
   `（snapshot ${ageDays.toFixed(1)} 日前・タブ ${snap.scan?.tabsOk}/${snap.scan?.tabsTotal} 取得）`
 );
+console.log(
+  `${TAG} 実検査 伴走台帳 ${buyerStats.buyers === null ? '未検査' : `購入者 ${buyerStats.buyers} 人 / 有効な定期 ${buyerStats.activeSubs} 件 / 未完了の約束 ${buyerStats.openPromises} 件（期限切れ ${buyerStats.overdue}）/ 有効なトークルーム ${buyerStats.activeRooms} 件（台帳に未登録 ${buyerStats.unregistered}）`}`
+);
 if (!inqScanned) {
   warnings.push('DM 一覧を取得できていません（購入前の問い合わせを見落とす可能性）— npm run coconala-orders を再実行');
 }
@@ -233,6 +291,11 @@ if (actions.length) {
   console.log('');
   console.log(`${TAG} ▼ 要対応 ${actions.length} 件`);
   for (const a of actions) console.log(`  - ${a}`);
+}
+if (buyerInfos.length) {
+  console.log('');
+  console.log(`${TAG} ・伴走台帳（定期の残り枠・未完了の約束）${buyerInfos.length} 件`);
+  for (const i of buyerInfos) console.log(`  - ${i}`);
 }
 if (infos.length) {
   console.log('');

@@ -38,3 +38,8 @@ YouTube の毎日の予約で `( cd <worktree> && git fetch && s=$(git status �
 Bash ツールのシェルは zsh。`IDS="a b c"; cmd $IDS` は 1 つの引数 "a b c" として渡る（bash と違う）。Kindle 58 冊の作り直しが「0 冊」で終わり、cherry-pick も 3 件をまとめた 1 引数で失敗した。
 
 **How to apply:** 複数の値は配列 `IDS=(a b c); cmd "${IDS[@]}"` で渡すか、1 行ずつ書く。`for x in $VAR` も分かれない。
+
+## 枝の切り替えは ; でつながない・共有の作業ツリーで reset --hard しない（2026-12-13）
+
+`git switch develop && git pull; git commit …; git switch fix` を 1 行で流し、switch が「未コミットの変更が上書きされる」で失敗したのに `;` で commit が走り、修正 PR の枝に台帳の commit が載った（push 前に気づいた）。さらにその commit を外すため `git reset --hard` し、別セッションの未コミット（MEMORY.md の 1 行・品質レポート 2 本）を消した（索引の行はセッション開始時の写しから、レポートは同じ検査で作り直した）。
+**How to apply:** 枝を切り替える行は `&&` だけでつなぎ、切り替えの後に `git branch --show-current` を確かめてから commit する。自分の commit を外すのは `git reset --soft`／`git reset <commit> -- <path>` に限り、`--hard` は `git status` に自分以外の変更が無いときだけ。関連 [[feedback_session_start_git_sync]]

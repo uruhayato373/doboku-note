@@ -4,6 +4,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { listAttachedFiles, saveAttachmentDraft } from '../scripts/lib/note-attach.mjs';
+import { isDraftOnlyLoss } from '../scripts/lib/note-attachments.mjs';
 
 function draftPage(buttonNames, persistedFiles) {
   const clicks = [], navigations = [];
@@ -205,4 +206,14 @@ test('対象の振り分け: 約束あり・PDF 実体なし・allowlist 外だ�
   ]);
   assert.deepEqual(r.promisedNoPdf.map((x) => x.noteId), ['a']);
   assert.deepEqual(r.need.map((x) => x.noteId), ['b']);
+});
+
+test('下書きだけの添付欠落: 公開版の本数が期待と一致するときだけ貼り直す', () => {
+  const lost = { editorCount: 0, expectedCount: 1, publishedCount: 1 };
+  assert.equal(isDraftOnlyLoss(lost), true);
+  assert.equal(isDraftOnlyLoss({ ...lost, publishedCount: 0 }), false); // 公開版も失っている
+  assert.equal(isDraftOnlyLoss({ ...lost, publishedCount: null }), false); // 読めない
+  assert.equal(isDraftOnlyLoss({ ...lost, publishedCount: 2 }), false); // 原稿と食い違う
+  assert.equal(isDraftOnlyLoss({ ...lost, editorCount: 1 }), false);
+  assert.equal(isDraftOnlyLoss({ ...lost, expectedCount: 0, publishedCount: 0 }), false);
 });

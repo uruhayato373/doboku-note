@@ -12375,6 +12375,23 @@
       "commit": "aadcd56d7a33",
       "verification": "実機で node scripts/checks/verify-instagram-planner.mjs --expect 2027-01-07T20:30 が 1 月へ送って pass:true（monthReached:true）",
       "note": "verify-instagram-planner の月送りボタンの文字が「Right/Left」から「右/左」(+ゼロ幅スペース)に変わったため、両方を受ける正規表現にした"
+    },
+    {
+      "id": "DN-1430",
+      "at": "2026-12-13",
+      "task": "note の下書きだけ添付が消えた 13 本を復旧する",
+      "tier": "high",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-attachments.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "7668faff508c",
+      "verification": "note-update-body 実機 13/13 成功・CI 全件成功",
+      "note": "13 本を反映（公開 API で全件が公開中・添付 1 件・下書きなし、再添付待ち 0 件）。PR #1931 を develop へマージ。添付ファイルの中身は未確認"
     }
   ]
 }

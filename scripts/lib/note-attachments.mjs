@@ -15,6 +15,7 @@
  */
 import { readdirSync, readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
+import { datasetPath } from './datasets.mjs';
 import { PDF_PROMISE_RE } from './note-frontmatter.mjs';
 
 /** 型別 article-II1.md 等を落とさない（`join()` の `\` 区切りに引っかからないようファイル名で判定する）。 */
@@ -168,6 +169,29 @@ export function publicAttachmentCount(data, noteId) {
   if (!data || data.key !== noteId || data.status !== 'published' || data.is_limited !== false) return null;
   if (!Number.isInteger(data.remained_file_num) || data.remained_file_num < 0 || typeof data.body !== 'string') return null;
   return data.remained_file_num + (data.body.match(/api\/v2\/attachments\/download/g) || []).length;
+}
+
+/** 添付を貼り直して公開まで終えた記事の負債を消す。 */
+export function clearAttachmentLoss({ root, noteId }) {
+  const lossPath = join(root, datasetPath('state.note-attachment-loss'));
+  try {
+    if (!existsSync(lossPath)) return;
+    const j = JSON.parse(readFileSync(lossPath, 'utf8'));
+    const rest = (j.pending || []).filter((x) => x.noteId !== noteId);
+    if (rest.length === (j.pending || []).length) return;
+    writeFileSync(lossPath, JSON.stringify({ ...j, pending: rest }, null, 2) + '\n');
+  } catch (e) {
+    console.error('[loss] 負債の解消に失敗:', e.message);
+  }
+}
+
+/**
+ * エディタに添付が 1 つも無いが、公開版には期待どおりの本数がある＝**下書きだけ**が添付を失っている。
+ * 全文置換の後で貼り直しに失敗すると、note が自動保存した添付なしの下書きが残る（2026-12-06・10 の 13 本）。
+ * このときは期待の PDF を貼り直せば戻る。公開版の本数を読めない・合わないときは false（人が確かめる）。
+ */
+export function isDraftOnlyLoss({ editorCount, expectedCount, publishedCount }) {
+  return editorCount === 0 && expectedCount > 0 && publishedCount === expectedCount;
 }
 
 /**

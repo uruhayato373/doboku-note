@@ -3018,7 +3018,7 @@
         "seriesVolume": 5,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "in_review",
+        "status": "live",
         "builder": "scripts/build/build-essay-kindle.mjs",
         "buildSpec": "content/kindle/books/c-04-r07/spec.json",
         "epub": "kindle-dist/c-04-r07.epub",
@@ -3054,11 +3054,17 @@
             "version": "1.0",
             "date": "2026-11-29",
             "change": "KDP出版申請（審査中）・draft A1G1I5RVR4OPCM"
+          },
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP 本棚突合で LIVE 確認・ASIN=B0H6G7V1KW（--sync-status 2026-12-13）"
           }
         ],
         "supersededBy": [
           "c-04-r0608"
-        ]
+        ],
+        "asin": "B0H6G7V1KW"
       },
       "members": [],
       "includes": [],
@@ -3237,7 +3243,7 @@
         "seriesVolume": 5,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "in_review",
+        "status": "live",
         "builder": "scripts/build/build-essay-kindle.mjs",
         "buildSpec": "content/kindle/books/c-05-r07/spec.json",
         "epub": "kindle-dist/c-05-r07.epub",
@@ -3273,11 +3279,17 @@
             "version": "1.0",
             "date": "2026-11-29",
             "change": "KDP出版申請（審査中）・draft A2H9J1JPBTONGW"
+          },
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP 本棚突合で LIVE 確認・ASIN=B0HRS3HF3J（--sync-status 2026-12-13）"
           }
         ],
         "supersededBy": [
           "c-05-r0608"
-        ]
+        ],
+        "asin": "B0HRS3HF3J"
       },
       "members": [],
       "includes": [],
@@ -7516,7 +7528,7 @@
         "seriesVolume": 1,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "ready",
+        "status": "in_review",
         "builder": "scripts/build/build-pe1-kindle.mjs",
         "buildSpec": "content/kindle/books/s-01-r0405/spec.json",
         "epub": "kindle-dist/s-01-r0405.epub",
@@ -7527,6 +7539,26 @@
             "action": "publish",
             "date": "2026-12-14",
             "price": 1650
+          }
+        ],
+        "draftAsin": "AQ95E0E4LE9YL",
+        "uploaded": {
+          "epub": {
+            "sha256": "f969f49ade78f331f545b994c050469e7e6eecd92acfb3bf6d21fd993f80ffc6",
+            "at": "2026-12-13T17:49:06+09:00",
+            "via": "new-draft"
+          },
+          "cover": {
+            "sha256": "0256f78143bd7f5316b22d8956b4d6e2ac31ce77f47cf60ab03181a6aa036315",
+            "at": "2026-12-13T17:49:06+09:00",
+            "via": "new-draft"
+          }
+        },
+        "versionHistory": [
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP出版申請（審査中）・draft AQ95E0E4LE9YL。運営者がオンラインプレビューアで確認・承認（2026-12-13）"
           }
         ]
       },
@@ -7553,7 +7585,7 @@
         "seriesVolume": 2,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "in_review",
+        "status": "live",
         "builder": "scripts/build/build-pe1-kindle.mjs",
         "buildSpec": "content/kindle/books/s-01-r0608/spec.json",
         "epub": "kindle-dist/s-01-r0608.epub",
@@ -7584,8 +7616,14 @@
             "version": "1.0",
             "date": "2026-12-07",
             "change": "KDP出版申請（審査中）・draft A2DVY9EB9J7TH1"
+          },
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP 本棚突合で LIVE 確認・ASIN=B0HTKG7V5L（--sync-status 2026-12-13）"
           }
-        ]
+        ],
+        "asin": "B0HTKG7V5L"
       },
       "members": [],
       "includes": [],
@@ -7610,7 +7648,7 @@
         "seriesVolume": 3,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "ready",
+        "status": "in_review",
         "builder": "scripts/build/build-pe1-kindle.mjs",
         "buildSpec": "content/kindle/books/s-02-r0405/spec.json",
         "epub": "kindle-dist/s-02-r0405.epub",
@@ -7621,6 +7659,26 @@
             "action": "publish",
             "date": "2026-12-14",
             "price": 1650
+          }
+        ],
+        "draftAsin": "A2MN5KLPOJ13QY",
+        "uploaded": {
+          "epub": {
+            "sha256": "0f5e1566055d760202dd9f98e63659ff7668081d7d2ab0f1b1ae5b13ae8469bb",
+            "at": "2026-12-13T17:52:07+09:00",
+            "via": "new-draft"
+          },
+          "cover": {
+            "sha256": "8a32d5c2e1ca028738d757d6578ca2ed80f200b3058dcccb58c339f1c335b2a3",
+            "at": "2026-12-13T17:52:07+09:00",
+            "via": "new-draft"
+          }
+        },
+        "versionHistory": [
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP出版申請（審査中）・draft A2MN5KLPOJ13QY。運営者がオンラインプレビューアで確認・承認（2026-12-13）"
           }
         ]
       },
@@ -7647,7 +7705,7 @@
         "seriesVolume": 4,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "in_review",
+        "status": "live",
         "builder": "scripts/build/build-pe1-kindle.mjs",
         "buildSpec": "content/kindle/books/s-02-r0608/spec.json",
         "epub": "kindle-dist/s-02-r0608.epub",
@@ -7678,8 +7736,14 @@
             "version": "1.0",
             "date": "2026-12-07",
             "change": "KDP出版申請（審査中）・draft A2WC9DQTNMWHZU"
+          },
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP 本棚突合で LIVE 確認・ASIN=B0HV1KYNGN（--sync-status 2026-12-13）"
           }
-        ]
+        ],
+        "asin": "B0HV1KYNGN"
       },
       "members": [],
       "includes": [],

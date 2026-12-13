@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:39:09.624Z",
+  "fetchedAt": "2026-12-12T06:46:06.561Z",
   "zone": "doboku-note.com",
   "config": {
     "settings": {
@@ -93,7 +93,10 @@
     "botManagement": {
       "fight_mode": false,
       "enable_js": true,
-      "using_latest_model": true
+      "using_latest_model": true,
+      "is_robots_txt_managed": true,
+      "ai_bots_protection": "disabled",
+      "crawler_protection": "disabled"
     },
     "plan": {
       "id": "0feeeeeeeeeeeeeeeeeeeeeeeeeeeeee",

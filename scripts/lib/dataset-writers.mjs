@@ -118,6 +118,7 @@ export const WRITERS = {
   },
   'coconala.analytics': ['script:coconala-analytics', 'automation:weekly-review'],
   'coconala.resolved-inquiries': ['human'],
+  'coconala.buyers': { writer: ['skill:coconala-order', 'human'], note: '受注・返信・納品のたびの log・assessments・quota・promises・nextProposal は /coconala-order、定期の終了日など画面で確かめた事実の補記は運営者' },
   'pastexams.inventory': ['script:past-exam-fetch'],
   'analysis.monetization-coverage': ['script:report-monetization-coverage', 'automation:fetch-metrics'],
   'analysis.monetization-report': ['script:report-monetization-coverage', 'automation:fetch-metrics'],
