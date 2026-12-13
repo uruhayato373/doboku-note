@@ -97658,6 +97658,19 @@
       "verifiedAt": "2026-12-13T00:21:56.332Z",
       "width": 1280,
       "height": 670
+    },
+    "content/site/pe-comprehensive-management/koutou-shiken/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/pe-comprehensive-management/koutou-shiken/ogp.png",
+      "sha256": "daad31a874f7fc2978d494eba0fcbb1c8cc5abeb948576bade19022809e3a81c",
+      "bytes": 593775,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-13T01:21:59.243Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "2f9bae94720f3faa"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
