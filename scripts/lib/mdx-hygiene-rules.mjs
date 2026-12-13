@@ -8,9 +8,11 @@
 //   0-4 MDX コメント内の TODO/FIXME/TBD 残存（MEDIUM）
 //   2-4 見出しアンカー ID の重複（MEDIUM）
 //   7-3 装飾絵文字（MEDIUM。❌✅⭕★↔ 等の過去問/強調記号は対象外。7-1/7-2 は既存の太字ルール）
+//   0-5 <details> の中の裸の波括弧（HIGH。preprocessMDX が式として素通りさせ、表示欠け/ビルド失敗。DN-1426）
 //   10-6 alt が空 or 一般語（MEDIUM。80字超は既存 10-3 が担当で重複しない）
 
 import { generateHeadingId } from '#lib/heading-id.mjs';
+import { findDetailsBareBraces } from './mdx-details-braces.mjs';
 
 // content-authoring「絵文字禁止」の装飾絵文字 denylist。
 // ⭕★↔ 等は過去問正誤・強調・関係記号として実コーパスで正規利用されるため含めない。
@@ -99,11 +101,24 @@ export function lintImageAltQuality(lines, findings) {
   }
 }
 
-/** 5 ルールをまとめて適用（lint-mdx-mobile の lintFile から1回呼ぶ用）。 */
+// 0-5 の検査実績（「0 件 PASS」と「1 件も検査していない」を区別するため main が出力する）
+export const detailsBraceStats = { files: 0, filesWithDetails: 0, hits: 0 };
+
+export function lintDetailsBareBraces(lines, findings) {
+  detailsBraceStats.files++;
+  if (lines.some((l) => l.includes('<details'))) detailsBraceStats.filesWithDetails++;
+  for (const h of findDetailsBareBraces(lines)) {
+    detailsBraceStats.hits++;
+    findings.push({ severity: 'HIGH', rule: '0-5', line: h.line, endLine: h.line, message: `<details> の中に裸の波括弧「${h.braces}」。式として実行され表示が欠ける/ビルドが落ちる。バッククォートで囲む（例: \`{2, 4, 1, 3}\`）` });
+  }
+}
+
+/** 6 ルールをまとめて適用（lint-mdx-mobile の lintFile から1回呼ぶ用）。 */
 export function lintMdxHygiene(lines, findings) {
   lintMojibake(lines, findings);
   lintTodoMarkers(lines, findings);
   lintDecorativeEmoji(lines, findings);
   lintHeadingAnchorDuplicates(lines, findings);
   lintImageAltQuality(lines, findings);
+  lintDetailsBareBraces(lines, findings);
 }
