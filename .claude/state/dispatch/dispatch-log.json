@@ -12409,6 +12409,23 @@
       "commit": "47875a03b0bf",
       "verification": "npm run check-kindle-format",
       "note": "2026-12-13 の KDP 入稿の前に EPUB が作り直され、上げた版（sha256 0f5e1566…、catalog の uploaded と一致）で check-kindle-format 5/5 PASS。出版した s-02-r0405 に未変換の数式は残っていない"
+    },
+    {
+      "id": "DN-1355",
+      "at": "2026-12-13",
+      "task": "note の売上の取得が、まだ販売の無い月で ABORT し、毎月の頭に土曜の収集が失敗になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/sales-normalize.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "b87e1c732ca0",
+      "verification": "node --test tests/sales-normalize.test.mjs",
+      "note": "#1888（483892343）で直っていた。scripts/lib/sales-normalize.mjs の emptyDetailVerdict が明細 0 行・表示総額 ¥0 を empty-month として正常終了、総額が読めない・0 以外は ABORT のまま。tests/sales-normalize.test.mjs 25 pass。月初の実地確認は 2027-01 の最初の土曜の収集"
     }
   ]
 }
