@@ -11,6 +11,7 @@
 //     meta:  { title, author, publisher, description, rights, language='ja', uuid?, date? }
 //     pages: [{ id, href, label, content, properties?, inToc? }]  // content=完全な XHTML 文字列
 //            properties は opf manifest の properties 属性（例 'mathml'）
+//            tocExtra: [{ href, label }] ページ内の見出し（href は 'p-front.xhtml#fm-2' の形）を、そのページの次に目次へ足す
 //            inToc: false で nav/ncx（目次）から除外（spine には載る＝本文順に読める）。
 //            1問=1ファイル分割で問題/解答ページを目次に並べないために使う
 //     resources: [{ id, href, mediaType, data }]          // data=Buffer|string（画像等）
@@ -150,7 +151,7 @@ export function writeEpub({ meta, css, pages, resources = [] }, { outDir, fileNa
   for (const r of resources) W(`OEBPS/${r.href}`, r.data)
 
   // nav.xhtml（EPUB3）— inToc: false のページは目次に載せない（spine には残る）
-  const tocPages = pages.filter((p) => p.inToc !== false)
+  const tocPages = pages.filter((p) => p.inToc !== false).flatMap((p) => [p, ...(p.tocExtra ?? [])])
   const navList = tocPages.map((p) => `<li><a href="${p.href}">${xesc(p.label)}</a></li>`).join('\n')
   W('OEBPS/nav.xhtml', xhtmlDoc('目次',
     `<nav epub:type="toc" xmlns:epub="http://www.idpf.org/2007/ops" id="toc"><h1>目次</h1><ol>${navList}</ol></nav>`))
