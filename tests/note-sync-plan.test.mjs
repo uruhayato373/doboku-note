@@ -99,3 +99,15 @@ test('Drive に預けた配布 PDF がある記事 dir を拾う（原稿が PDF
     assert.deepEqual([...dirs].sort(), ['content/note/a/工事21', 'content/note/b/R06']);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
+
+test('DN-1347: 本文が PDF に触れるだけで実体も台帳も無い記事（もくじ）は取り寄せを要求しない', async () => {
+  const { isPdfPending } = await import('../scripts/lib/note-sync-plan.mjs');
+  assert.equal(isPdfPending({ localPdfs: [], driveHas: false }), false);
+  assert.equal(isPdfPending({ localPdfs: ['a/x.pdf'], driveHas: false }), true);
+  assert.equal(isPdfPending({ localPdfs: [], driveHas: true }), true, 'Drive に配布 PDF がある記事は取り寄せる');
+  const pending = isPdfPending({ localPdfs: [], driveHas: false });
+  const r = classifySync({ ...base, bodyReason: 'drift', pdfPending: pending, pdfLocal: false });
+  assert.equal(r.status, 'ready');
+  assert.equal(r.needsPdfPull, false);
+  assert.equal(classifySync({ ...base, bodyReason: 'drift', pdfPending: isPdfPending({ driveHas: true }), pdfLocal: false }).needsPdfPull, true);
+});
