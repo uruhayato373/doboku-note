@@ -106,12 +106,13 @@ export default function LinksPage() {
     <PageShell variant="default">
       <div className={`${WIDE_CONTAINER} py-7 sm:py-10`}>
         <PageHeader title="資格別の教材・学習サポート" className="mb-4 sm:mb-6" />
-        <nav aria-label="資格の目次" className="mb-6 flex flex-wrap gap-2 border-b border-(--rule-soft) pb-4 dark:border-(--rule-soft)">
+        {/* スマホは 1 行の横スクロール（資格が 18 に増え、折り返すと 1 画面目が目次で埋まり最初の資格カードに届かなかった・2026-12-12 夜間 E2E）。sm 以上は折り返す */}
+        <nav aria-label="資格の目次" className="-mx-4 mb-6 flex gap-2 overflow-x-auto border-b border-(--rule-soft) px-4 pb-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 dark:border-(--rule-soft)">
           {catalog.map((exam) => {
             const count = exam.materials.length + exam.support.length;
             return (
               <a key={exam.id} href={`#exam-${exam.id}`} title={exam.label}
-                className="focus-ring inline-flex min-h-10 items-center gap-1.5 rounded-card-inline border border-(--rule-soft) bg-(--paper) px-3 text-sm text-(--ink) transition-colors hover:bg-(--accent-fill) hover:text-(--accent) dark:border-(--rule-soft)">
+                className="focus-ring inline-flex min-h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-card-inline border border-(--rule-soft) bg-(--paper) px-3 text-sm text-(--ink) transition-colors hover:bg-(--accent-fill) hover:text-(--accent) dark:border-(--rule-soft)">
                 {exam.shortLabel}{count > 0 && <span className="text-xs text-(--ink-muted)">{count}</span>}
               </a>
             );
