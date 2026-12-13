@@ -40,6 +40,19 @@ export function kindleSpecIds() {
 }
 
 /**
+ * KDP 月次台帳（data/kdp/royalties.json の months[].books[]）の 1 行が、集計の対象（doboku-note の本）か。
+ * 対象＝bookId が付いている行。bookId が null の行は、取得時に catalog の ASIN へ結びつかなかった行で、
+ * 同じ KDP 口座に載る他サイトの本（stats47 など）。doboku-note の売上ではないので、合計にも資格別にも
+ * unknown にも入れない（2026-12 以前は channel-economics だけが unknown.kindle に入れて手取りを水増ししていた。DN-1369）。
+ * bookId が付いているのに catalog に無い本は、対象だが資格が決まらない行として各呼び手が扱う
+ * （business-direction は catalog 内だけを合算、product-sales は unresolved で partial、channel-economics は unknown）。
+ * @param {{ bookId?: string | null } | null | undefined} book
+ */
+export function isKdpTargetBook(book) {
+  return Boolean(book?.bookId)
+}
+
+/**
  * 書籍の状態の語彙。draft=作っている途中（EPUB・表紙・販売文・QA がそろっていない）、ready=出品できる状態（KDP には未提出）、
  * in_review=KDP の審査中、live=販売中、unpublished=販売停止、rejected=KDP に差し戻された
  */

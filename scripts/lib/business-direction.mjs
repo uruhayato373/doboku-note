@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, existsSync, mkdirSync, unlinkSync, openSync,
 import { join } from 'node:path';
 import { createHash, randomUUID } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
-import { kdpLiveBookIdsAsOf, loadKindleCatalogIfPresent } from './kindle-catalog.mjs';
+import { isKdpTargetBook, kdpLiveBookIdsAsOf, loadKindleCatalogIfPresent } from './kindle-catalog.mjs';
 import { resolveMovedPath } from './repository-paths.mjs';
 import { jstDayOf as jst } from './jst-date.mjs';
 import { readJson } from './json-io.mjs';
@@ -287,12 +287,12 @@ export function kdpMonthFacts({ entry, catalogBooks = [], qualificationOf = () =
   // 合算は catalog の全冊（後で非公開にした本も、対象月に売れていれば数える）。母数（完全性）は対象月末までの LIVE のみ。
   const known = new Set(catalogBooks.map(book => book.id));
   const books = Array.isArray(entry.books) ? entry.books : [];
-  const found = new Set(books.map(book => book.bookId).filter(Boolean));
+  const found = new Set(books.filter(isKdpTargetBook).map(book => book.bookId));
   const matched = expectedBookIds.filter(id => found.has(id)).length;
   const coverage = entry.estimated === false && expectedBookIds.length > 0 && matched === expectedBookIds.length ? 'complete' : 'partial';
   const note = `${entry.estimated ? '推計値' : '確定値'}。doboku-note書籍 ${matched}/${expectedBookIds.length} 冊（対象月末までにLIVE）をcatalogへ紐付け（共有KDP口座の他サイト書籍は除外）。販売額・入金額ではない。`;
   const sum = list => list.reduce((total, book) => total + (Number(book.royalty) || 0), 0);
-  const facts = [sourceFact('kdpRoyalty', sum(books.filter(book => known.has(book.bookId))), period, path, 'all', coverage, `${note} 共有口座全体の合計は使わず、書籍別行を合算。`)];
+  const facts = [sourceFact('kdpRoyalty', sum(books.filter(book => isKdpTargetBook(book) && known.has(book.bookId))), period, path, 'all', coverage, `${note} 共有口座全体の合計は使わず、書籍別行を合算。`)];
   for (const qualification of qualifications) {
     const selected = books.filter(book => qualificationOf(book.bookId) === qualification);
     facts.push(sourceFact('kdpRoyalty', sum(selected), period, path, qualification, coverage, `${note} 書籍IDの資格帰属で集計。`));

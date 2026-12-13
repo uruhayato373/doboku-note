@@ -8,6 +8,7 @@
 import { readDataset, readDatasetIf } from './dataset-io.mjs';
 import { loadLineupConfig } from './product-lineup.mjs';
 import { salesAttribution } from './sales-attribution.mjs';
+import { isKdpTargetBook } from './kindle-catalog.mjs';
 import { todayJst } from './jst-date.mjs';
 import { loadMonthReceipts } from './net-receipts-ledger.mjs';
 
@@ -96,7 +97,7 @@ export function buildChannelView(root, { today = todayJst() } = {}) {
   const add = (q, ch, yen) => { (byQualification[q] ??= { note: 0, kindle: 0, coconala: 0 })[ch] += yen; };
   for (const [q, yen] of Object.entries(attribution.yenByQualification)) add(q, 'note', round(yen * keep.note));
   for (const v of Object.values(kdp)) {
-    for (const b of v.books ?? []) add(kindleByCatalogId.get(String(b.bookId).toLowerCase())?.qualification ?? 'unknown', 'kindle', b.royalty ?? 0);
+    for (const b of (v.books ?? []).filter(isKdpTargetBook)) add(kindleByCatalogId.get(String(b.bookId).toLowerCase())?.qualification ?? 'unknown', 'kindle', b.royalty ?? 0);
   }
   for (const o of cocoOrders) {
     if (!isDoneOrder(o)) continue;

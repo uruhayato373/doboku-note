@@ -9,6 +9,7 @@
  */
 
 import { datasetPath } from './datasets.mjs';
+import { isKdpTargetBook } from './kindle-catalog.mjs';
 import { todayJst } from './jst-date.mjs';
 
 /**
@@ -84,7 +85,7 @@ export function kdpMonthsDue(royalties, day) {
 /** data/kdp/royalties.json の 1 か月分から、catalog 対象書籍（bookId あり）のロイヤリティ合計と確定か否かを返す。 */
 export function kdpCatalogRoyalty(monthEntry) {
   if (!monthEntry) return null;
-  const royalty = (monthEntry.books ?? []).filter((b) => b.bookId).reduce((sum, b) => sum + (Number(b.royalty) || 0), 0);
+  const royalty = (monthEntry.books ?? []).filter(isKdpTargetBook).reduce((sum, b) => sum + (Number(b.royalty) || 0), 0);
   return { royalty, estimated: Boolean(monthEntry.estimated) };
 }
 
