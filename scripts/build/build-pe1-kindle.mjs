@@ -31,6 +31,7 @@ import { headingBandCss, kindleQualification } from '../lib/kindle-heading-band.
 import { SECTION_BREAK_CSS, markSectionBreaks } from '../lib/kindle-section-break.mjs'
 import { fitFigures, KINDLE_FIGURE_WIDTH_PATH } from '../lib/kindle-figure.mjs'
 import { cleanupMdx, collapseRules } from '../lib/kindle-cleanup.mjs'
+import { frontTocEntries } from '../lib/kindle-md.mjs'
 import { splitTex } from '../lib/kindle-math-split.mjs'
 import { ANSWER_CSS, styleAnswers } from '../lib/kindle-answer-style.mjs'
 
@@ -428,9 +429,10 @@ async function main() {
     if (existsSync(fmPath)) {
       const { body } = splitFrontmatter(readFileSync(fmPath, 'utf8'))
       const pre = await preprocess(body, null, images, imageSrc)
+      const front = frontTocEntries(markSectionBreaks(restoreTokens(mdToXhtml(pre.text), pre.tokens), 'front'), 'p-front.xhtml')
       pages.push({
-        id: 'p-front', href: 'p-front.xhtml', label: 'はじめに・出題傾向と学習ガイド',
-        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(restoreTokens(mdToXhtml(pre.text), pre.tokens), 'front')}</div>`),
+        id: 'p-front', href: 'p-front.xhtml', label: 'はじめに・出題傾向と学習ガイド', tocExtra: front.entries,
+        content: xhtmlDoc('はじめに', `<div class="front">${front.html}</div>`),
       })
     } else {
       console.warn(`WARN: 書き下ろし前付けが未作成: ${spec.frontMatter}（出版前に kindle-book-composer で作成すること）`)
