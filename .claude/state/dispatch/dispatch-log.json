@@ -12392,6 +12392,23 @@
       "commit": "7668faff508c",
       "verification": "note-update-body 実機 13/13 成功・CI 全件成功",
       "note": "13 本を反映（公開 API で全件が公開中・添付 1 件・下書きなし、再添付待ち 0 件）。PR #1931 を develop へマージ。添付ファイルの中身は未確認"
+    },
+    {
+      "id": "DN-1423",
+      "at": "2026-12-13",
+      "task": "Kindle s-02-r0405 の EPUB に変換されていない数式が残り、手元の quality:audit:ci が落ちる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-kindle-format"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "47875a03b0bf",
+      "verification": "npm run check-kindle-format",
+      "note": "2026-12-13 の KDP 入稿の前に EPUB が作り直され、上げた版（sha256 0f5e1566…、catalog の uploaded と一致）で check-kindle-format 5/5 PASS。出版した s-02-r0405 に未変換の数式は残っていない"
     }
   ]
 }
