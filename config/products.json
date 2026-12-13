@@ -7528,7 +7528,7 @@
         "seriesVolume": 1,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "ready",
+        "status": "in_review",
         "builder": "scripts/build/build-pe1-kindle.mjs",
         "buildSpec": "content/kindle/books/s-01-r0405/spec.json",
         "epub": "kindle-dist/s-01-r0405.epub",
@@ -7553,7 +7553,14 @@
             "at": "2026-12-13T17:49:06+09:00",
             "via": "new-draft"
           }
-        }
+        },
+        "versionHistory": [
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP出版申請（審査中）・draft AQ95E0E4LE9YL。運営者がオンラインプレビューアで確認・承認（2026-12-13）"
+          }
+        ]
       },
       "members": [],
       "includes": [],
@@ -7641,7 +7648,7 @@
         "seriesVolume": 3,
         "priceJpy": 1650,
         "royalty": 0.7,
-        "status": "ready",
+        "status": "in_review",
         "builder": "scripts/build/build-pe1-kindle.mjs",
         "buildSpec": "content/kindle/books/s-02-r0405/spec.json",
         "epub": "kindle-dist/s-02-r0405.epub",
@@ -7666,7 +7673,14 @@
             "at": "2026-12-13T17:52:07+09:00",
             "via": "new-draft"
           }
-        }
+        },
+        "versionHistory": [
+          {
+            "version": "1.0",
+            "date": "2026-12-13",
+            "change": "KDP出版申請（審査中）・draft A2MN5KLPOJ13QY。運営者がオンラインプレビューアで確認・承認（2026-12-13）"
+          }
+        ]
       },
       "members": [],
       "includes": [],
