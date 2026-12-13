@@ -4,6 +4,7 @@ import {
   artifactRelPaths,
   buildPathDateMap,
   estimateFreshness,
+  epubShaMapFromManifest,
   hasBuildRecipe,
   joinRoyalties,
   specInputPaths,
@@ -82,53 +83,100 @@ test('buildPathDateMap: 空文字列/未定義は空 Map を返す', () => {
   assert.equal(buildPathDateMap(undefined).size, 0)
 })
 
-test('estimateFreshness: 入力がEPUBより新しければ stale と判定する', () => {
-  const books = [{ id: 'e-01', epub: 'kindle-dist/e-01.epub', buildSpec: 'content/kindle/books/e-01/spec.json', builder: 'scripts/build/build-pe1-kindle.mjs' }]
-  const pathDateMap = new Map([
-    ['scripts/kindle-dist/e-01.epub', '2026-08-17T00:00:00+09:00'],
-    ['content/site/a/article.mdx', '2026-08-26T00:00:00+09:00'], // 08-17 より新しい = stale の原因
-    ['content/kindle/books/e-01/spec.json', '2026-08-01T00:00:00+09:00'],
-    ['scripts/build/build-pe1-kindle.mjs', '2026-08-01T00:00:00+09:00'],
-  ])
-  const readSpec = () => ({ sources: ['content/site/a/article.mdx'] })
-  const { staleIds, unknownIds, perBook } = estimateFreshness(books, pathDateMap, readSpec)
-  assert.deepEqual(staleIds, ['e-01'])
-  assert.deepEqual(unknownIds, [])
-  assert.equal(perBook['e-01'].freshness, 'stale')
+const SHA = 'sha-current'
+const bookWith = (id, uploadedAt, extra = {}) => ({
+  id,
+  epub: `kindle-dist/${id}.epub`,
+  buildSpec: `content/kindle/books/${id}/spec.json`,
+  builder: 'scripts/build/build-pe1-kindle.mjs',
+  ...(uploadedAt ? { uploaded: { epub: { sha256: SHA, at: uploadedAt } } } : {}),
+  ...extra,
+})
+const shaMap = (...ids) => new Map(ids.map((id) => [`scripts/kindle-dist/${id}.epub`, SHA]))
+const OTHER = (id) => new Map([[`scripts/kindle-dist/${id}.epub`, 'other']])
+const readSpec = () => ({ sources: ['content/site/a/article.mdx'] })
+const dates = (articleDate) => new Map([
+  // EPUB の git 日付は 2026-10-12 で止まっている（R2 移行後）。判定に使ってはいけない
+  ['scripts/kindle-dist/e-01.epub', '2026-10-12T00:00:00+09:00'],
+  ['content/site/a/article.mdx', articleDate],
+  ['content/kindle/books/e-01/spec.json', '2026-08-01T00:00:00+09:00'],
+  ['scripts/build/build-pe1-kindle.mjs', '2026-08-01T00:00:00+09:00'],
+])
+
+test('estimateFreshness: 原稿の変更より後に作った(上げた)EPUB は fresh（git 上の EPUB 日付に引きずられない）', () => {
+  const r = estimateFreshness([bookWith('e-01', '2026-11-20T10:00:00+09:00')], dates('2026-11-10T00:00:00+09:00'), readSpec, shaMap('e-01'))
+  assert.deepEqual(r.staleIds, [])
+  assert.deepEqual(r.unknownIds, [])
+  assert.equal(r.perBook['e-01'].freshness, 'fresh')
+  assert.equal(r.perBook['e-01'].epubDate, '2026-11-20T10:00:00+09:00')
 })
 
-test('estimateFreshness: EPUB が git log に無い(map 不在)冊は unknown（stale=0 を健全と言わない）', () => {
-  const books = [{ id: 'z-99', epub: 'kindle-dist/z-99.epub', buildSpec: 'content/kindle/books/z-99/spec.json' }]
-  const pathDateMap = new Map() // 空 = git log 取得できなかった/対象外パスのケースを模す
-  const readSpec = () => ({ sources: ['content/site/z/article.mdx'] })
-  const { staleIds, unknownIds, perBook } = estimateFreshness(books, pathDateMap, readSpec)
-  assert.deepEqual(staleIds, [])
-  assert.deepEqual(unknownIds, ['z-99'])
-  assert.equal(perBook['z-99'].freshness, 'unknown')
+test('estimateFreshness: sha256 が不一致でも、原稿が上げた日より古ければ fresh（EPUB は少なくともそれ以降）', () => {
+  const r = estimateFreshness([bookWith('e-01', '2026-11-20T10:00:00+09:00')], dates('2026-11-10T00:00:00+09:00'), readSpec, OTHER('e-01'))
+  assert.equal(r.perBook['e-01'].freshness, 'fresh')
+})
+
+test('estimateFreshness: 今の EPUB が上げた物のままで、その後に原稿を変えた冊は stale', () => {
+  const r = estimateFreshness([bookWith('e-01', '2026-11-10T10:00:00+09:00')], dates('2026-11-29T00:00:00+09:00'), readSpec, shaMap('e-01'))
+  assert.deepEqual(r.staleIds, ['e-01'])
+  assert.equal(r.perBook['e-01'].freshness, 'stale')
+})
+
+test('estimateFreshness: 上げたあとに作り直した可能性(sha256 不一致・台帳に無い)で原稿が新しければ unknown（偽の stale にしない）', () => {
+  const book = bookWith('e-01', '2026-11-10T10:00:00+09:00')
+  const rebuilt = estimateFreshness([book], dates('2026-11-29T00:00:00+09:00'), readSpec, OTHER('e-01'))
+  assert.deepEqual(rebuilt.unknownIds, ['e-01'])
+  assert.deepEqual(rebuilt.staleIds, [])
+  const noLedger = estimateFreshness([book], dates('2026-11-29T00:00:00+09:00'), readSpec)
+  assert.deepEqual(noLedger.unknownIds, ['e-01'])
+})
+
+test('estimateFreshness: 時差の違う日付も時刻で比べる（文字列比較しない）', () => {
+  // 2026-11-20T00:30+09:00 = 11-19T15:30Z。原稿 11-19T20:00Z の方が新しい
+  const r = estimateFreshness([bookWith('e-01', '2026-11-20T00:30:00+09:00')], dates('2026-11-19T20:00:00Z'), readSpec, shaMap('e-01'))
+  assert.equal(r.perBook['e-01'].freshness, 'stale')
+})
+
+test('estimateFreshness: 作った記録が無い冊は unknown（git 上の EPUB 日付があっても stale にしない）', () => {
+  const r = estimateFreshness([bookWith('e-01', null)], dates('2026-11-29T00:00:00+09:00'), readSpec, shaMap('e-01'))
+  assert.deepEqual(r.staleIds, [])
+  assert.deepEqual(r.unknownIds, ['e-01'])
+})
+
+test('estimateFreshness: 原稿の日付が分からない冊は unknown', () => {
+  const r = estimateFreshness([bookWith('z-99', '2026-11-20T10:00:00+09:00')], new Map(), readSpec, shaMap('z-99'))
+  assert.deepEqual(r.unknownIds, ['z-99'])
 })
 
 test('estimateFreshness: A系(buildSpec無し)は exam-questions.json と builder を入力とみなす', () => {
-  const books = [{ id: 'a-00', epub: 'kindle-dist/a-00.epub', buildSpec: undefined, builder: 'scripts/build/build-takuitsu-reconstruct.mjs' }]
+  const books = [{ id: 'a-00', epub: 'kindle-dist/a-00.epub', builder: 'scripts/build/build-takuitsu-reconstruct.mjs', uploaded: { epub: { sha256: SHA, at: '2026-08-01T00:00:00+09:00' } } }]
   const pathDateMap = new Map([
-    ['scripts/kindle-dist/a-00.epub', '2026-08-01T00:00:00+09:00'],
     ['src/config/civil-1-exam-questions.json', '2026-08-15T00:00:00+09:00'],
     ['scripts/build/build-takuitsu-reconstruct.mjs', '2026-08-01T00:00:00+09:00'],
   ])
-  const { staleIds, perBook } = estimateFreshness(books, pathDateMap, () => null)
+  const { staleIds, perBook } = estimateFreshness(books, pathDateMap, () => null, shaMap('a-00'))
   assert.deepEqual(staleIds, ['a-00'])
   assert.equal(perBook['a-00'].latestInputDate, '2026-08-15T00:00:00+09:00')
 })
 
 test('estimateFreshness: essay builder は共有レンダラ kindle-md.mjs も入力に含める', () => {
-  const books = [{ id: 'c-01', epub: 'kindle-dist/c-01.epub', buildSpec: 'content/kindle/books/c-01/spec.json', builder: 'scripts/build/build-essay-kindle.mjs' }]
+  const books = [bookWith('c-01', '2026-08-20T00:00:00+09:00', { builder: 'scripts/build/build-essay-kindle.mjs' })]
   const pathDateMap = new Map([
-    ['scripts/kindle-dist/c-01.epub', '2026-08-20T00:00:00+09:00'],
     ['scripts/lib/kindle-md.mjs', '2026-08-25T00:00:00+09:00'], // renderer 更新のみが stale の原因
     ['content/kindle/books/c-01/spec.json', '2026-08-01T00:00:00+09:00'],
     ['scripts/build/build-essay-kindle.mjs', '2026-08-01T00:00:00+09:00'],
   ])
-  const { staleIds } = estimateFreshness(books, pathDateMap, () => ({ sources: [] }))
+  const { staleIds } = estimateFreshness(books, pathDateMap, () => ({ sources: [] }), shaMap('c-01'))
   assert.deepEqual(staleIds, ['c-01'])
+})
+
+test('epubShaMapFromManifest: kindle-dist の .epub の行だけ拾う', () => {
+  const m = epubShaMapFromManifest({
+    'scripts/kindle-dist/a-01.epub': { sha256: 'x' },
+    'scripts/kindle-dist/a-01.jpg': { sha256: 'y' },
+    'content/note/a.epub': { sha256: 'z' },
+  })
+  assert.deepEqual([...m], [['scripts/kindle-dist/a-01.epub', 'x']])
 })
 
 test('joinRoyalties: 最新月を選び bookId で catalog と join し estimated/caveat を素通しする', () => {

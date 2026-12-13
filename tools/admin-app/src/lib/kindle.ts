@@ -9,6 +9,7 @@ import {
   inspectKindleInventory,
   buildPathDateMap,
   estimateFreshness,
+  epubShaMapFromManifest,
   joinRoyalties,
   coverMediaUrl,
   artifactRelPaths,
@@ -22,6 +23,7 @@ import {
   kindleSpecPath,
 } from '../../../../scripts/lib/kindle-catalog.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
+import { datasetPath } from '../../../../scripts/lib/datasets.mjs';
 
 /**
  * kindle.ts — `/product/status?ch=kindle`（read-only）の表示モデル。
@@ -227,6 +229,15 @@ function planView(p: Record<string, unknown>): KindlePlanView {
 
 const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []);
 
+function loadEpubShaMap(): Map<string, string> {
+  try {
+    const m = JSON.parse(readFileSync(repoPath(...datasetPath('state.r2-manifest').split('/')), 'utf8'));
+    return epubShaMapFromManifest(m.entries);
+  } catch {
+    return new Map();
+  }
+}
+
 function loadRoyaltiesJson(): unknown | null {
   if (!existsSync(ROYALTIES_PATH)) return null;
   try {
@@ -246,7 +257,7 @@ export async function loadKindleView(): Promise<KindleView> {
   const freshnessOk = gitLog !== 'pending' && gitLog.ok && pathDateMap.size > 0;
   const freshnessState = gitLog === 'pending' ? 'pending' : freshnessOk ? 'ok' : 'failed';
   const freshness = freshnessOk
-    ? estimateFreshness(books, pathDateMap, readSpecFile)
+    ? estimateFreshness(books, pathDateMap, readSpecFile, loadEpubShaMap())
     : { staleIds: [] as string[], unknownIds: books.map((b: { id: string }) => b.id), perBook: {} as Record<string, { freshness: string }> };
 
   const royaltiesJson = loadRoyaltiesJson();
