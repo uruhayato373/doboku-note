@@ -1,6 +1,773 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-12T22:06:14.046Z",
+      "finishedAt": "2026-12-13T00:21:57.412Z",
+      "plan": {
+        "synced": 487,
+        "ready": 593,
+        "blocked": 16,
+        "blockers": {
+          "meta": 1,
+          "trial-guard": 1,
+          "boundary": 1,
+          "aborted": 13
+        }
+      },
+      "articles": {
+        "selected": 120,
+        "attempted": 120,
+        "updated": [
+          {
+            "path": "content/note/基本情報技術者/過去問PDF/article.md",
+            "parts": [
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/応用情報技術者/過去問PDF/article.md",
+            "parts": [
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/行政書士/過去問PDF/article.md",
+            "parts": [
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-6/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/口頭試験対策-全部門共通/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/建設部門-口頭試験対策/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/インフラ老朽化と維持管理の論点/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/カーボンニュートラルとGXの論点/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/国土形成と地域づくりの論点/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/建設部門二次の難易度と合格率/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/必須科目I解答例の使い方/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/担い手確保と生産性向上・DXの論点キーワード/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/担い手確保と生産性向上の論点/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/持続可能な地域づくりの論点キーワード/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/河川海岸の論文キーワード/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/筆記合格発表後にやること-無料/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/答案構成のテンプレート/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/道路の論文キーワード/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/選択科目II-1・II-2・IIIの書き分け/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/都市計画の論文キーワード/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/防災・国土強靱化の論点/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-ゼネコン/R08-yosou-6/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-トンネルコンサル/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-トンネルコンサル/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-トンネルコンサル/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-トンネルコンサル/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-トンネルコンサル/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道コンサル/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道コンサル/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道コンサル/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道コンサル/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道コンサル/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道施工/R03/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道施工/R04/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道施工/R05/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道施工/R06/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-上下水道施工/R07/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-土質基礎コンサル/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-土質基礎コンサル/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-土質基礎コンサル/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-土質基礎コンサル/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-土質基礎コンサル/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-河川コンサル/R08-yosou-6/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-維持更新施工/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-維持更新施工/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-維持更新施工/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-維持更新施工/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-維持更新施工/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体上水道担当/R08-yosou-6/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体下水道担当/R08-yosou-6/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体公園緑地担当/R08-yosou-6/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R05/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R06/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R07/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R08-yosou-1/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R08-yosou-2/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R08-yosou-3/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R08-yosou-4/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/magazines/総監模範論文-自治体契約調達担当/R08-yosou-5/article.md",
+            "parts": [
+              "body"
+            ]
+          }
+        ],
+        "failed": [
+          {
+            "path": "content/note/技術士総監/magazines/総監テキスト精読ガイド/5管理-情報管理/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          }
+        ],
+        "deferred": []
+      },
+      "magazines": {
+        "attempted": 3,
+        "updated": [
+          {
+            "key": "magazine:it-passport-chokuzen-pack"
+          },
+          {
+            "key": "magazine:fe-chokuzen-pack"
+          },
+          {
+            "key": "magazine:ap-chokuzen-pack"
+          }
+        ],
+        "failed": []
+      },
+      "problems": []
+    },
+    {
       "startedAt": "2026-12-12T02:34:56.764Z",
       "finishedAt": "2026-12-12T03:41:53.546Z",
       "plan": {
@@ -4261,37 +5028,6 @@
       "problems": [
         "Drive から配布 PDF を読めない（再起動しても 3 件続けて失敗）。原因は同じ回の drive 段（scripts/checks/check-drive-readable.mjs）の結果を見る。PDF の要る記事は翌週へ回した（[note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う））"
       ]
-    },
-    {
-      "startedAt": "2026-12-01T01:29:47.350Z",
-      "finishedAt": "2026-12-01T01:30:56.127Z",
-      "plan": {
-        "synced": 0,
-        "ready": 1,
-        "blocked": 0,
-        "blockers": {},
-        "only": "content/note/技術士上下水道部門/magazines/BK-01_上水道及び工業用水道/R01/article-II1.md"
-      },
-      "articles": {
-        "selected": 1,
-        "attempted": 1,
-        "updated": [
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-01_上水道及び工業用水道/R01/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          }
-        ],
-        "failed": [],
-        "deferred": []
-      },
-      "magazines": {
-        "attempted": 0,
-        "updated": [],
-        "failed": []
-      },
-      "problems": []
     }
   ]
 }
