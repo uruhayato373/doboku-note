@@ -40,6 +40,19 @@ export function kindleSpecIds() {
 }
 
 /**
+ * KDP 月次台帳（data/kdp/royalties.json の months[].books[]）の 1 行が、集計の対象（doboku-note の本）か。
+ * 対象＝bookId が付いている行。bookId が null の行は、取得時に catalog の ASIN へ結びつかなかった行で、
+ * 同じ KDP 口座に載る他サイトの本（stats47 など）。doboku-note の売上ではないので、合計にも資格別にも
+ * unknown にも入れない（2026-12 以前は channel-economics だけが unknown.kindle に入れて手取りを水増ししていた。DN-1369）。
+ * bookId が付いているのに catalog に無い本は、対象だが資格が決まらない行として各呼び手が扱う
+ * （business-direction は catalog 内だけを合算、product-sales は unresolved で partial、channel-economics は unknown）。
+ * @param {{ bookId?: string | null } | null | undefined} book
+ */
+export function isKdpTargetBook(book) {
+  return Boolean(book?.bookId)
+}
+
+/**
  * 書籍の状態の語彙。draft=作っている途中（EPUB・表紙・販売文・QA がそろっていない）、ready=出品できる状態（KDP には未提出）、
  * in_review=KDP の審査中、live=販売中、unpublished=販売停止、rejected=KDP に差し戻された
  */
@@ -277,22 +290,47 @@ export function buildPathDateMap(gitLogText) {
 }
 
 /**
- * 純粋: 鮮度推定。各冊について epubDate = map.get(epub の repo相対パス)、
- * inputDates = max(spec の sources ∪ buildSpec 自身 ∪ front-matter ∪ builder パス)。
- * epubDate が map に無い、または input が 1 つも map に無い冊は 'unknown'（緑にしない）。
+ * 純粋: 作った EPUB の日付の下限。git log は使わない（EPUB は git の追跡から外れて private R2 へ移ったので、
+ * git 上の日付は最後に追跡されていた 2026-10-12 で止まり、全冊が偽の stale になる: DN-1339）。
+ *
+ * 採用した源 = 商品の正本の `book.uploaded.epub`（{ sha256, at }。KDP へ上げた EPUB の記録）。
+ * 上げた時点でその EPUB は存在したので、今の EPUB は少なくとも `at` 以降に作られている（日付の下限）。
+ * `exact` は「R2 台帳 `.claude/state/assets/manifest.json` の kindle-dist の行の sha256 が記録と同じ」
+ * = 今の EPUB がまさに上げた物（日付が下限でなく確定）。実測では上げたあとに作り直した冊が多く、一致は少ない。
+ * 台帳の `verifiedAt` は同期の実行時刻で変更日ではなく使わない。git 履歴から sha256 の変更日を掘る案は
+ * 管理画面の読み込みが重くなるので採らない。記録が無い冊（未提出）は null（= 日付を言えない）。
+ */
+export function builtEpubDate(book, currentEpubSha) {
+  const up = book?.uploaded?.epub
+  const epubPath = artifactRelPaths(book).epub
+  if (!up?.at || !epubPath) return null
+  const current = currentEpubSha?.get(epubPath)
+  return { at: up.at, exact: Boolean(current && up.sha256 && current === up.sha256) }
+}
+
+const ts = (iso) => Date.parse(iso)
+
+/**
+ * 純粋: 鮮度推定。各冊について epubDate = builtEpubDate（上記）、
+ * inputDates = max(spec の sources ∪ buildSpec 自身 ∪ front-matter ∪ builder パス。git log の最新 commit 日)。
+ *  - 入力が epubDate 以前 → fresh（EPUB は少なくともその後に作られている）
+ *  - 入力が epubDate より新しい → EPUB が上げた物と同じ(exact)なら stale。作り直した可能性があれば日付が言えないので unknown
+ *  - 作った記録が無い・input が 1 つも map に無い → unknown（偽の stale にも緑にもしない）
+ * 日付は時差つきの文字列なので Date.parse で比べる。
  *
  * @param {Array} books catalog.books
- * @param {Map<string,string>} pathDateMap buildPathDateMap の結果
+ * @param {Map<string,string>} pathDateMap buildPathDateMap の結果（原稿・spec・builder の日付に使う）
  * @param {(specRelPath: string) => object|null} readSpec spec ファイルを読む関数（呼び手が注入・fs アクセスを分離）
+ * @param {Map<string,string>} currentEpubSha repo 相対の EPUB パス → 今の sha256（R2 台帳の kindle-dist の行）
  */
-export function estimateFreshness(books, pathDateMap, readSpec) {
+export function estimateFreshness(books, pathDateMap, readSpec, currentEpubSha = new Map()) {
   const perBook = {}
   const staleIds = []
   const unknownIds = []
   for (const book of books) {
     const rel = artifactRelPaths(book)
-    const epubPath = rel.epub
-    const epubDate = epubPath ? pathDateMap.get(epubPath) : undefined
+    const built = builtEpubDate(book, currentEpubSha)
+    const epubDate = built?.at
 
     let inputPaths = []
     if (rel.buildSpec) {
@@ -305,15 +343,20 @@ export function estimateFreshness(books, pathDateMap, readSpec) {
     if (book.builder === 'scripts/build/build-essay-kindle.mjs') inputPaths.push(SHARED_RENDERER)
 
     const inputDates = inputPaths.map((p) => pathDateMap.get(p)).filter(Boolean)
-    const latestInputDate = inputDates.length ? inputDates.reduce((a, b) => (a > b ? a : b)) : undefined
+    const latestInputDate = inputDates.length ? inputDates.reduce((a, b) => (ts(a) > ts(b) ? a : b)) : undefined
 
     let freshness
     if (!epubDate || !latestInputDate) {
       freshness = 'unknown'
       unknownIds.push(book.id)
-    } else if (latestInputDate > epubDate) {
-      freshness = 'stale'
-      staleIds.push(book.id)
+    } else if (ts(latestInputDate) > ts(epubDate)) {
+      if (built.exact) {
+        freshness = 'stale'
+        staleIds.push(book.id)
+      } else {
+        freshness = 'unknown'
+        unknownIds.push(book.id)
+      }
     } else {
       freshness = 'fresh'
     }
@@ -414,4 +457,13 @@ export function coverMediaUrl(book) {
   if (!existsSync(abs)) return null
   if (rel.cover.startsWith('scripts/kindle-dist/')) return `/media/kindle/${basename(rel.cover)}`
   return null
+}
+
+/** R2 台帳（manifest.json の entries）→ Map<repo 相対の EPUB パス, sha256>。kindle-dist の .epub の行だけ。 */
+export function epubShaMapFromManifest(entries) {
+  const map = new Map()
+  for (const [path, row] of Object.entries(entries ?? {})) {
+    if (path.startsWith('scripts/kindle-dist/') && path.endsWith('.epub') && row?.sha256) map.set(path, row.sha256)
+  }
+  return map
 }

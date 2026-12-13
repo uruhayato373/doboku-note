@@ -26,7 +26,7 @@
 import { readFileSync, existsSync, mkdirSync } from 'node:fs'
 import { resolve, basename } from 'node:path'
 import { writeEpub, xhtmlDoc, xesc } from '../lib/epub-writer.mjs'
-import { mdToXhtml } from '../lib/kindle-md.mjs'
+import { mdToXhtml, frontTocEntries } from '../lib/kindle-md.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { parseCliArgs } from '../lib/cli-args.mjs'
 import { reviewRequestPage } from '../lib/kindle-review-request.mjs'
@@ -203,9 +203,10 @@ function main() {
     const fmPath = resolve(REPO, spec.frontMatter)
     if (existsSync(fmPath)) {
       const { body } = splitFrontmatter(readFileSync(fmPath, 'utf8'))
+      const front = frontTocEntries(markSectionBreaks(collapseRules(mdToXhtml(stripLinks(cleanupNote(stripNoteSections(body, dropRes))))), 'front'), 'p-front.xhtml')
       pages.push({
-        id: 'p-front', href: 'p-front.xhtml', label: 'はじめに',
-        content: xhtmlDoc('はじめに', `<div class="front">${markSectionBreaks(collapseRules(mdToXhtml(stripLinks(cleanupNote(stripNoteSections(body, dropRes))))), 'front')}</div>`),
+        id: 'p-front', href: 'p-front.xhtml', label: 'はじめに', tocExtra: front.entries,
+        content: xhtmlDoc('はじめに', `<div class="front">${front.html}</div>`),
       })
     } else {
       console.warn(`WARN: 書き下ろし前付けが未作成: ${spec.frontMatter}`)

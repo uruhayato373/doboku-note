@@ -19,6 +19,7 @@
  * アトリビューションはしない（クリックした人が買ったかは分からない。広告費も使っていない）。
  */
 import { validateMoshimoReport } from './moshimo-report.mjs';
+import { isKdpTargetBook } from './kindle-catalog.mjs';
 import { canonicalizeProductId } from './sales-normalize.mjs';
 
 export const COVERAGE_STATUSES = ['measured', 'partial', 'account-only', 'unmeasured'];
@@ -108,7 +109,7 @@ function kindleSection(month, royalties, index) {
   const excluded = { rows: 0, royaltyYen: 0, reason: '書籍 ID が付かない行（stats47 など同じ KDP 口座のほかの本。doboku-note の ASIN に当たらない）' };
   const unresolved = [];
   for (const b of meta.books ?? []) {
-    if (!b.bookId) {
+    if (!isKdpTargetBook(b)) {
       excluded.rows += 1;
       excluded.royaltyYen += Number(b.royalty) || 0;
       continue;

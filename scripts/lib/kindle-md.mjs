@@ -20,10 +20,11 @@ export function mdToXhtml(text) {
   let para = []
   let ul = []
   let ol = []
+  let olStart = 1 // 現在の <ol> の最初の項目の番号（原稿の番号をそのまま引き継ぐ）
   let table = []
   const flushP = () => { if (para.length) { html.push(`<p>${para.map(inlineMd).join('<br/>')}</p>`); para = [] } }
   const flushUl = () => { if (ul.length) { html.push(`<ul>${ul.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ul>`); ul = [] } }
-  const flushOl = () => { if (ol.length) { html.push(`<ol class="opts">${ol.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ol>`); ol = [] } }
+  const flushOl = () => { if (ol.length) { html.push(`<ol class="opts"${olStart !== 1 ? ` start="${olStart}"` : ''}>${ol.map((t) => `<li>${inlineMd(t)}</li>`).join('')}</ol>`); ol = [] } }
   const flushTable = () => {
     if (!table.length) return
     const rows = table
@@ -57,9 +58,34 @@ export function mdToXhtml(text) {
     else if (/^\|.*\|$/.test(line)) { flushP(); flushUl(); flushOl(); table.push(line) }
     else if (/^> /.test(line)) { flush(); html.push(`<blockquote>${inlineMd(line.slice(2))}</blockquote>`) }
     else if (/^- /.test(line)) { flushP(); flushOl(); flushTable(); ul.push(line.slice(2)) }
-    else if (/^\d+\.\s/.test(line)) { flushP(); flushUl(); flushTable(); ol.push(line.replace(/^\d+\.\s/, '')) }
+    else if (/^\d+\.\s/.test(line)) { flushP(); flushUl(); flushTable(); if (!ol.length) olStart = Number(line.match(/^\d+/)[0]); ol.push(line.replace(/^\d+\.\s/, '')) }
     else { flushUl(); flushOl(); flushTable(); para.push(line) }
   }
   flush()
   return html.join('\n')
+}
+
+/**
+ * 前付けの 2 つ目以降の h1（出題傾向・学習ガイドなど）に id を振り、目次へ足す項目を返す（純粋）。
+ * 前付けは 1 ページにまとめて載せるので、先頭の h1（はじめに）はページ自身の目次項目になり、
+ * 残りはここで ページ内リンク（href#fm-N）として nav.xhtml・toc.ncx に出す。h1 が 1 つだけなら何も足さない。
+ */
+// 目次の見出し文字列。タグを外し切ってから、残った < > を除く（入れ子・崩れたタグで <script 等が残らないように）
+function plainLabel(inner) {
+  let s = inner
+  for (let prev = null; prev !== s;) { prev = s; s = s.replace(/<[^>]*>/g, '') }
+  return s.replace(/[<>]/g, '').trim()
+}
+
+export function frontTocEntries(html, href) {
+  const entries = []
+  let n = 0
+  const out = html.replace(/<h1(\s[^>]*)?>([\s\S]*?)<\/h1>/g, (m, attrs = '', inner) => {
+    n++
+    if (n === 1) return m
+    const id = `fm-${n}`
+    entries.push({ href: `${href}#${id}`, label: plainLabel(inner) })
+    return `<h1${attrs} id="${id}">${inner}</h1>`
+  })
+  return { html: out, entries }
 }

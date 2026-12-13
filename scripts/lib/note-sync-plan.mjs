@@ -50,6 +50,16 @@ export function drivePdfDirs(root) {
   return dirs;
 }
 
+/**
+ * 本文を上げ直すとき配布 PDF の実体（手元 or Drive vault）を要する記事か。純関数。
+ * 本文が「印刷用PDF」等に触れているだけ（もくじが別商品の PDF を紹介する等）では要らない。
+ * 添付が期待されるのは実体が手元か台帳にあるときだけ（check-note-attachments の expectedPdfs と同じ考え方）。
+ * 約束だけで取り寄せを要求すると、台帳に 0 件の記事が drive-vault-sync の「0 件」で止まる（DN-1347）。
+ */
+export function isPdfPending({ localPdfs = [], driveHas = false }) {
+  return localPdfs.length > 0 || Boolean(driveHas);
+}
+
 function republishReport(root) {
   const out = execFileSync(process.execPath, ['scripts/checks/check-note-republish.mjs', '--json'], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   return JSON.parse(out);
@@ -126,7 +136,7 @@ export async function buildSyncPlan(root = process.cwd()) {
     const c = classifySync({
       bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
-      pdfPending: a.pdfPromise || a.localPdfs.length > 0 || drivePdf.has(dirname(path)), pdfLocal: a.localPdfs.length > 0,
+      pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }), pdfLocal: a.localPdfs.length > 0,
       memberTrial: a.data.memberTrial || null, boundaryMissing: a.notePricing === 'paid' && !hasBoundaryHeading(a.body, a.paidBoundary),
     });
     items.push({

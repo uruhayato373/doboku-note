@@ -12392,6 +12392,159 @@
       "commit": "7668faff508c",
       "verification": "note-update-body 実機 13/13 成功・CI 全件成功",
       "note": "13 本を反映（公開 API で全件が公開中・添付 1 件・下書きなし、再添付待ち 0 件）。PR #1931 を develop へマージ。添付ファイルの中身は未確認"
+    },
+    {
+      "id": "DN-1423",
+      "at": "2026-12-13",
+      "task": "Kindle s-02-r0405 の EPUB に変換されていない数式が残り、手元の quality:audit:ci が落ちる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-kindle-format"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "47875a03b0bf",
+      "verification": "npm run check-kindle-format",
+      "note": "2026-12-13 の KDP 入稿の前に EPUB が作り直され、上げた版（sha256 0f5e1566…、catalog の uploaded と一致）で check-kindle-format 5/5 PASS。出版した s-02-r0405 に未変換の数式は残っていない"
+    },
+    {
+      "id": "DN-1355",
+      "at": "2026-12-13",
+      "task": "note の売上の取得が、まだ販売の無い月で ABORT し、毎月の頭に土曜の収集が失敗になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/sales-normalize.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "b87e1c732ca0",
+      "verification": "node --test tests/sales-normalize.test.mjs",
+      "note": "#1888（483892343）で直っていた。scripts/lib/sales-normalize.mjs の emptyDetailVerdict が明細 0 行・表示総額 ¥0 を empty-month として正常終了、総額が読めない・0 以外は ABORT のまま。tests/sales-normalize.test.mjs 25 pass。月初の実地確認は 2027-01 の最初の土曜の収集"
+    },
+    {
+      "id": "DN-1032",
+      "at": "2026-12-13",
+      "task": "手元の yt-dlp を更新し、自社の動画の再生数の欠けを直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "手元のツールの版の問題で、全滅なら保存しない形は scout 側に既にある"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "a9c75611a3b6",
+      "verification": "npm run scout-youtube-competitors -- --handle UCuSGRLcIrq20nw9gyisjlRg",
+      "note": "Mac mini に yt-dlp が無かったため brew install yt-dlp（2026.12.06）。scout-youtube-competitors --handle UCuSGRLcIrq20nw9gyisjlRg で 100 本・中央値 21500 を取得（失敗 0）"
+    },
+    {
+      "id": "DN-1426",
+      "at": "2026-12-13",
+      "task": "解答・解説の中の裸の波括弧が式として実行される（表示崩れ・ビルド失敗）を全記事で走査し、検査に足す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/mdx-details-braces.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "075b37a50783",
+      "verification": "node --test tests/mdx-details-braces.test.mjs",
+      "note": "#1933: 全 1925 記事（details あり 383）を走査し該当 0 件。lint-mdx-mobile に 0-5（HIGH）を足した"
+    },
+    {
+      "id": "DN-1339",
+      "at": "2026-12-13",
+      "task": "Kindle の鮮度判定が EPUB の日付を git から取り、R2 移行後は全冊 stale になる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/admin-kindle-catalog.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "075b37a50783",
+      "verification": "node --test tests/admin-kindle-catalog.test.mjs",
+      "note": "#1934: EPUB の日付を git でなく catalog の uploaded.epub.at と R2 台帳の sha256 で決める。stale 65→0。入稿後に作り直した巻は unknown"
+    },
+    {
+      "id": "DN-1347",
+      "at": "2026-12-13",
+      "task": "note 同期が配布 PDF の無いもくじ記事で止まる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-sync-plan.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "075b37a50783",
+      "verification": "node --test tests/note-sync-plan.test.mjs",
+      "note": "#1935: 本文の印刷用PDFへの言及だけで取り寄せを要求していた。実体がある記事だけ pdfPending にした"
+    },
+    {
+      "id": "DN-1334",
+      "at": "2026-12-13",
+      "task": "Kindle のビルダー: 前付けの出題傾向・学習ガイドを目次に出す・必須科目I の設問の番号の振り直しを直す",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/kindle-front-toc.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "345646bc17ea",
+      "verification": "node --test tests/kindle-front-toc.test.mjs",
+      "note": "#1936: 前付けの 2 つ目以降の h1 を nav・toc.ncx に足し、番号付きリストの開始番号を ol start で引き継ぐ。c-01・c-I・d-01・c-04-r07 を作り直して確認（check-kindle-format 4/4）。出版済みの巻への反映は原稿の差し替えが要る"
+    },
+    {
+      "id": "DN-1369",
+      "at": "2026-12-13",
+      "task": "売上の資格の分類と KDP の対象判定を 1 か所に寄せる",
+      "tier": "low",
+      "kind": "改善",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/sales-classification-parity.test.mjs"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "345646bc17ea",
+      "verification": "node --test tests/sales-classification-parity.test.mjs",
+      "note": "#1937: KDP の対象判定を isKdpTargetBook に 1 つ寄せ（bookId なしは他サイトの本として除外）、market-inputs を loadLineupConfig 経由に。2026-11 の資格別合計が両レポートで一致"
+    },
+    {
+      "id": "DN-1311",
+      "at": "2026-12-13",
+      "task": "note の採点基準のように読める言い切りを、有料記事とマガジンで直す",
+      "tier": "mid",
+      "kind": "改善",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-overclaim"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "345646bc17ea",
+      "verification": "npm run check-note-overclaim",
+      "note": "#1938: 言い切りの基準線を 7 記事 11 件→お詫びと訂正の引用 4 件だけに。自己点検の節の前置きを 246 記事 913 節に追加（既存 836 節）・生成テンプレ 3 か所。残っていた断定 13 か所を書き換え。note への反映は週次の note-sync-routine（1 回 50 本に下げた）"
     }
   ]
 }

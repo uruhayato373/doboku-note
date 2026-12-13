@@ -75,6 +75,7 @@
  *  15-2 LOW    散文の1文が長すぎる（句点区切りで140字超、目安60〜80字、§24）
  *  15-3 MEDIUM 1段落が長すぎる（300字超、目安200字、§24。全資格共通。note は〜120字で別系統）
  *   0-3 HIGH   U+FFFD 文字化けを検出（mdx-hygiene-rules.mjs）
+ *   0-5 HIGH   <details> の中の裸の波括弧（preprocessMDX が式として素通りさせ、表示欠け/ビルド失敗。DN-1426）
  *   0-4 MEDIUM MDX コメント（波括弧スラッシュ形式）内に TODO/FIXME/TBD の未処理マーカー（本文の「仮置き」等は対象外）
  *   2-4 MEDIUM 見出しアンカー ID の重複（ページ内リンク衝突。generateHeadingId 基準）
  *   7-3 MEDIUM 装飾絵文字（💡🔑📌⚠️等。❌✅⭕★↔ 等の過去問/強調記号は対象外。7-1/7-2 は太字ルール）
@@ -87,7 +88,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSy
 import { join, resolve, dirname, relative, sep } from 'node:path';
 import { execSync } from 'node:child_process';
 import { datasetPath } from '../lib/datasets.mjs';
-import { lintMdxHygiene } from '#lib/mdx-hygiene-rules.mjs';
+import { lintMdxHygiene, detailsBraceStats } from '#lib/mdx-hygiene-rules.mjs';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
 import { blankOfficialQuestionLines, hasOfficialQuestionMark, officialQuestionLines } from '../lib/official-question-text.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
@@ -2242,6 +2243,9 @@ function main() {
       }
     }
   }
+
+  // 0-5 の検査実績（0 件 PASS と未検査を区別する）
+  console.log(`0-5 details 内の裸の波括弧: 検査 ${detailsBraceStats.files} 記事（うち details あり ${detailsBraceStats.filesWithDetails}）/ 該当 ${detailsBraceStats.hits} 件`);
 
   // ── レガシーモード（従来挙動を厳密維持: HIGH で exit 1）──
   if (!ratchetMode) {

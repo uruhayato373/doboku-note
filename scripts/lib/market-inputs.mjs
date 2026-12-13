@@ -5,6 +5,7 @@
  * qualification-market.mjs の純粋関数が担う。取得物（snapshot・ココナラ調査）は無くてもよい（未取得として扱う）。
  * ---------------------------------------------------------------------------
  */
+import { loadLineupConfig } from './product-lineup.mjs';
 import { readDataset, readDatasetIf, readLatest } from './dataset-io.mjs';
 
 export const COMPETITOR_CHANNELS = ['note', 'x', 'ig', 'coconala', 'youtube'];
@@ -58,7 +59,7 @@ export function loadMarketInputs(root) {
     formats: config('exam-formats'),
     examStats: config('exam-stats'),
     calendar: config('exam-calendar'),
-    lineupConfig: config('product-lineup'),
+    lineupConfig: loadLineupConfig(root),
     scanConfig: config('market-scan'),
     buyWindowWeeks: config('annual-roadmap').buyWindowWeeks,
     sales: salesLog?.sales ?? [],
