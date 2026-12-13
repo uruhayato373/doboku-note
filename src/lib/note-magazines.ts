@@ -2069,6 +2069,7 @@ const MAGAZINES_RAW = {
     shortDescription: '問題II・IV-1 の語句・数値・公式を一問一答159問に。登録規程の分野は無料。',
     price: '¥980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   // RCCM まるごとパック（2026-09-16 新設・note key me2b526bf77f4）。問題I・II・III・IV-1を対象とし、IV-2は含まない。
   // 論文と共通知識を束ねた商品。問題III マガジン 7 記事（序章含む）＋問題I テンプレ＋択一予想50問＝9 記事
@@ -2100,6 +2101,7 @@ const MAGAZINES_RAW = {
     shortDescription: '土質及び基礎の架空業務2例と置換ガイド。地盤条件と自分の判断を対応させて書く練習。',
     price: '¥1,980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   'rccm-mondai1-river-coast': {
     id: 'rccm-mondai1-river-coast',
@@ -2112,6 +2114,7 @@ const MAGAZINES_RAW = {
     shortDescription: '河道整備・砂防施設補修の架空2例。課題、管理判断、結果を自分の業務へ置き換える。',
     price: '¥1,980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   'rccm-mondai1-road': {
     id: 'rccm-mondai1-road',
@@ -2124,6 +2127,7 @@ const MAGAZINES_RAW = {
     shortDescription: '道路の架空業務2例と置換ガイド。技術判断、業務管理、結果を一貫して書く練習。',
     price: '¥1,980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   'rccm-mondai1-sewer': {
     id: 'rccm-mondai1-sewer',
@@ -2136,6 +2140,7 @@ const MAGAZINES_RAW = {
     shortDescription: '下水道の架空業務2例と置換ガイド。自分が担当した事実・責任・判断で業務経験を組み立てる。',
     price: '¥1,980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   'rccm-mondai1-steel-concrete': {
     id: 'rccm-mondai1-steel-concrete',
@@ -2148,6 +2153,7 @@ const MAGAZINES_RAW = {
     shortDescription: '鋼橋疲労・RC塩害補修の架空2例。調査、評価、対策、管理判断を一貫して書く。',
     price: '¥1,980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   // 2026-09-16 公開（n10b786536829・¥1,980・境界=テンプレート）。
   'rccm-mondai1-template': {
@@ -2173,6 +2179,7 @@ const MAGAZINES_RAW = {
     shortDescription: '上水道の架空業務2例と置換ガイド。自分が担当した事実・責任・判断で業務経験を組み立てる。',
     price: '¥1,980',
     badge: 'note 限定 教材',
+    shelvedAt: '2026-12-13',
   },
   // ---- RCCM（建設コンサルタンツ協会・2026-09-15 新設）----
   // 原稿配置: content/note/RCCM/magazines/。id 接頭辞 rccm-（exam-brand.ts examKeyOf → 'rccm'）。
