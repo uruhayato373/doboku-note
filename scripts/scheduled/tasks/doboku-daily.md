@@ -15,7 +15,7 @@ doboku-note（$HOME/doboku-note）の毎日の定例を、下の3段の順に1�
 Codex が round.json と pending-skips.json を書き、x-reply-sheet まで通す。ファイルが無い（PR 未マージ）・codex が失敗したときは、元の手順書どおり x-reply-drafter エージェントで下書きを作る。その後は手順書の手順 6（資格の事実と元投稿の食い違いの見直し）〜8（承認リスト）に従う。送信はしない。
 
 段3 YouTube 在庫の予約（通常2・ショート2）:
-`scripts/scheduled/tasks/doboku-youtube-daily-release.md` を読み、その通りに進める。作業用コピー $HOME/doboku-note/.claude/worktrees/yt-release が無ければ作らずに止め、その旨を報告する。
+`scripts/scheduled/tasks/doboku-youtube-daily-release.md` を読み、その通りに進める。作業用コピー $HOME/doboku-note/.claude/worktrees/yt-release が無ければ、手順書の「0. 作業用コピー」で作り直してから進める（作り直したことを報告に書く）。
 
 最後の報告（見出しごとに短く）:
 1. ログイン: latest.md の結果。すべて有効なら1行。切れているものはサービス名・理由・入り直しのコマンド（stats47 の分も同じファイルにある）
