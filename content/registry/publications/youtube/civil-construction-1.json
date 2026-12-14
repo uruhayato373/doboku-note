@@ -691,7 +691,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-joukyou-2",
       "relatedTo": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -716,7 +716,38 @@
         "contentSha256": "71e62a58b682f83617da4baffb7ee3875781f13e41f6aa15585bab8a526d761b"
       },
       "times": {
-        "rendered": "2026-12-14T22:08:59.104Z"
+        "rendered": "2026-12-14T22:08:59.104Z",
+        "uploaded": "2026-12-14T22:10:50.210Z"
+      },
+      "delivery": {
+        "inputSha256": "7cd0aa3cb0fb8ebbaaab5a03096cecada885d18547d3cc33118738befdd2d98d",
+        "marker": "dn-single-2faa955dae0567bb3b2bf036d4710248389c1c36",
+        "uploadRequestedAt": "2026-12-14T22:10:00.491Z",
+        "videoId": "5PvcX0zNetg",
+        "processedAt": "2026-12-14T22:10:48.987Z",
+        "thumbnailRequestedAt": "2026-12-14T22:10:50.263Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/5PvcX0zNetg/default.jpg?sqp=CLjSgdkG&rs=AOn4CLBJF_R919EA8OoSPu4cUBbB1uM6nA",
+          "https://i9.ytimg.com/vi/5PvcX0zNetg/mqdefault.jpg?sqp=CLjSgdkG&rs=AOn4CLDgCCcIEK-jiGN43FlfnmCjB3FoEQ",
+          "https://i9.ytimg.com/vi/5PvcX0zNetg/hqdefault.jpg?sqp=CLjSgdkG&rs=AOn4CLAkq1zh3LKgtujIWREYUEtQpGB5OQ",
+          "https://i9.ytimg.com/vi/5PvcX0zNetg/sddefault.jpg?sqp=CLjSgdkG&rs=AOn4CLCiiDawZnuKj0JlIt7LTkWX39xvcA",
+          "https://i9.ytimg.com/vi/5PvcX0zNetg/maxresdefault.jpg?sqp=CLjSgdkG&rs=AOn4CLCk9n3dJzM4fzc-JM0YgnXRUYl7Og",
+          "https://i9.ytimg.com/vi/5PvcX0zNetg/sardefault.jpg?sqp=CLjSgdkG&rs=AOn4CLAXEkqGTT4tYTZaXfjJSfMjVeUiHg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-14T22:10:53.752Z"
+      },
+      "platform": {
+        "id": "5PvcX0zNetg",
+        "url": "https://www.youtube.com/watch?v=5PvcX0zNetg",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-joukyou-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-14T22:10:53.752Z"
       }
     },
     {
