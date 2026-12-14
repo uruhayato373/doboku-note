@@ -532,10 +532,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-joukyou-1",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1/video",
+        "cover": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1/subtitles"
+      },
+      "publishAt": "2026-12-17T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-14T22:05:49.483Z",
+          "digest": "040a36f80250e9d6699cd86bbb3356fda8647ecaa3fe08afcbd525895c25cade"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-14T22:05:49.483Z",
+        "contentSha256": "b1deeaec7cbe194894989546a85b4406ff6b5501a4f3702401c11152fb6856d9"
+      },
+      "times": {
+        "rendered": "2026-12-14T22:05:49.595Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2",
