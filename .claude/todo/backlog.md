@@ -429,6 +429,7 @@ ITパスポート過去問PDF（note `n806e0bea55fd`）に 2026-12-12、3 分冊
 - 完了条件: 次の毎日の予約で queue の expired が空になる。
 - 決定（2026-12-08・運営者）: 日時を付け直して予約に戻す。経路は PR #1895 の `registry retime-short`（`youtube-daily run` が expired を先に付け直す）。
 - 残り（2026-12-14）: 12/9 の定例で 2 本は付け直された（f163b870a・9684cc27c）が、予約の作業コピー `.claude/worktrees/yt-release` がロックされておらず毎朝のディスク整理に 12/7・12/11 に消され、12/10 以降の定例は段 3 で止まっていた。12/14 に作り直してロックし、手順書（doboku-youtube-daily-release.md の「0. 作業用コピー」）を「無ければ作ってロック」に直した。12/15 6:54 の定例の後に、queue の expired が空で 2 本が scheduled になったかを見る。
+- 残り（2026-12-15）: 定例で 2 本の retime-short は通り expired は空になったが、続く schedule-short が 2 本とも「実行開始後に投稿入力が変わっている」（scripts/lib/youtube-revision-publisher.mjs の singlePublishPlan）で失敗し、queue の toSchedule に残っている。付け直した日時が投稿時の入力の digest と合わないためとみられる（未確認）。このままでは毎日同じ失敗になるので、retime-short か予約の段の修正が要る。
 
 ### [DN-1353] 案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）
 タグ: [領域:管理] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-01]
