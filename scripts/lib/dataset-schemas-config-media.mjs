@@ -1467,7 +1467,6 @@ export const ConfigVideoAutoPublish = z.object({
   minQaAvg: z.number(),
   maxBlocks: z.number().int(),
   minLeadHours: z.number(),
-  maxUploadsPerDay: z.number().int().positive().describe('YouTube Data API の日次割当の範囲（1 本 1,600 ユニット・10,000/日）'),
   slot: z.object({ timesJst: z.array(z.string().regex(/^\d{2}:\d{2}$/)).min(1).describe('通常動画の公開の時刻（JST・早い順）'), maxPerDay: z.number().int().positive() }).strict()
     .refine((x) => x.maxPerDay <= x.timesJst.length, '1 日の本数が時刻の数を超える'),
   shorts: z.object({

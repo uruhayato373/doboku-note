@@ -56,7 +56,7 @@ import { todayJst } from '../lib/jst-date.mjs';
 import { applyReadingDict } from '../lib/sns-common/reading-dict.mjs';
 import { stagedRenderWorks } from '../lib/youtube-single-r2.mjs';
 import { assertCleanTree, dispatchAndWatch, pullRebaseResolvingManifest } from '../lib/publish-sync.mjs';
-import { audioProblems, evaluateGate, nextSlot, planProblems, readPolicy, readingRiskTokens, sceneSimilarity, speechSimilarity, supersededRetirement, tokenMisreads, uploadsLeft } from '../lib/video-publish-gate.mjs';
+import { audioProblems, evaluateGate, nextSlot, planProblems, readPolicy, readingRiskTokens, sceneSimilarity, speechSimilarity, supersededRetirement, tokenMisreads } from '../lib/video-publish-gate.mjs';
 import { slotProblems, weekLimit } from '../lib/youtube-longform-audit.mjs';
 import { loadPlanAudit, loadScriptQueue } from '../lib/youtube-longform-plan.mjs';
 import { loadSiteRoutes, siteArticleUrl } from '../lib/site-links.mjs';
@@ -515,12 +515,10 @@ const lastJson = (text) => JSON.parse(text.slice(text.lastIndexOf('\n{') + 1));
 /** 承認済みを転送し、台帳を develop へ出してから予約のワークフローを流す */
 function publish() {
   const jobs = [];
-  // 転送や commit の前に、未コミットで止まる条件を見る。割当は pull 後の台帳で数える（DN-1103・DN-1072）
+  // 転送や commit の前に、未コミットで止まる条件を見る（DN-1103・DN-1072）
   assertCleanTree(ROOT);
   pullRebaseResolvingManifest(ROOT);
   const packs = requirePacks();
-  const left = uploadsLeft(loadRegistry(ROOT).publications, readPolicy(ROOT));
-  if (packs.length > left) throw new Error(`今日の投稿の残りは ${left} 本。${packs.length} 本は割当を超える（超過は結果不明になり再送できない）`);
   for (const pack of packs) {
     const [exam, work] = pack.split('/');
     const reg = loadRegistry(ROOT);

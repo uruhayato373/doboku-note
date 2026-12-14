@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 import { generateWithCodexAsync } from '../scripts/lib/codex-image.mjs';
 import { reviewIsCurrent } from '../scripts/lib/media-review.mjs';
-import { acceptedApproval, audioProblems, evaluateGate, nextSlot, speechSimilarity, uploadsLeft } from '../scripts/lib/video-publish-gate.mjs';
+import { acceptedApproval, audioProblems, evaluateGate, nextSlot, speechSimilarity } from '../scripts/lib/video-publish-gate.mjs';
 import {
   MAX_ATTEMPTS, MAX_NO_OUTPUT, adoptPlan, auditQueue, buildBodyPrompt, buildCoverPrompt, buildPlan, generatePlan, hydrateAdopted, inspectImage,
   ledgerVerdicts, nextStage, packDirOf, planPath, preflightProblems, qaInputDigest, qaState, readPlan, recordAudit, retryItems, summarize, unapprovedRow,
@@ -398,14 +398,6 @@ test('1 日 2 本の枠は時刻を順に埋め、ほかの種類と同じ時刻
   assert.equal(nextSlot([], slot, now, { allTaken: ['2026-11-12T22:30:00Z', '2026-11-13T08:30:00Z'], dayTotal: 2 }), '2026-11-14T03:15:00Z');
   // 日時の notBefore はその時刻より後（ショートは親の公開の後）
   assert.equal(nextSlot([], { timesJst: ['07:30', '17:30'], maxPerDay: 2 }, now, { notBefore: '2026-11-13T12:15:00+09:00' }), '2026-11-13T08:30:00Z');
-});
-
-test('投稿の残りは太平洋時間の 0 時からの本数で決まる', () => {
-  const now = Date.parse('2026-11-05T20:00:00Z');
-  const pub = (uploaded) => ({ channel: 'youtube', times: { uploaded } });
-  // 11 月は太平洋標準時なので 08:00Z が境目。01:00Z は前の日の割当
-  assert.equal(uploadsLeft([pub('2026-11-05T01:00:00Z'), pub('2026-11-05T08:00:00Z'), pub('2026-11-05T09:00:00Z')], { maxUploadsPerDay: 4 }, now), 2);
-  assert.equal(uploadsLeft([], { maxUploadsPerDay: 4 }, now), 4);
 });
 
 test('在庫の関門は公開日時を見ず、他の項目は同じように止める', () => {
