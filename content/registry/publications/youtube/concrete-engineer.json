@@ -127,10 +127,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-wc-1",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-wc-1",
       "relatedTo": "concrete-engineer/ce-haigou-kakunin-jun/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1/video",
+        "cover": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1/cover",
+        "contact-sheet": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1/contact-sheet",
+        "subtitles": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1/subtitles"
+      },
+      "publishAt": "2026-12-19T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-14T22:14:32.009Z",
+          "digest": "5f531907128da01999dbffe5ffa43fe7d9eb6d6f635cef636c1eae76958dc5b0"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-14T22:14:32.009Z",
+        "contentSha256": "373f5aeef111acc18d39f379e59a0a6005af607186ab578d43c8b32afddf4093"
+      },
+      "times": {
+        "rendered": "2026-12-14T22:14:32.115Z"
+      }
     }
   ]
 }
