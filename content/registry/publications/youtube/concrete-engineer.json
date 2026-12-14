@@ -87,10 +87,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-pitfalls-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-pitfalls-2",
       "relatedTo": "concrete-engineer/ce-haigou-kakunin-jun/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-pitfalls-2/video",
+        "cover": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-pitfalls-2/cover",
+        "contact-sheet": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-pitfalls-2/contact-sheet",
+        "subtitles": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-pitfalls-2/subtitles"
+      },
+      "publishAt": "2026-12-19T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-14T22:12:40.934Z",
+          "digest": "8267ba2b2b03a94db0789a1e5aaec510e907321fb545d84f599e9212c634c386"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-14T22:12:40.934Z",
+        "contentSha256": "3e3c94824ddf91f1a44f63149b4e473a30a79fb4af491f70a8f5178360ea7ec5"
+      },
+      "times": {
+        "rendered": "2026-12-14T22:12:41.042Z"
+      }
     },
     {
       "id": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1",
