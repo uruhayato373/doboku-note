@@ -12558,6 +12558,19 @@
       "commit": "6169a2c0efe3",
       "verification": "content/note/管工事/noteコンテンツ計画.md §2b",
       "note": "設問1 8項目で的中2・部分1・外れ5、設問2・3は外れ。販売3件（試験後0）・表示51/クリック2。来季へ渡すことを noteコンテンツ計画.md §2b に記録"
+    },
+    {
+      "id": "DN-1001",
+      "at": "2026-12-14",
+      "task": "新しい通常動画からショートを派生させる試行（通常動画 3 本 × ショート 2 本）",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "a9534bcec68e",
+      "verification": "node -e JSON.parse",
+      "note": "2026-12-14 運営者判定: ショートは広げず上限36のまま新規作成しない（30本3,343回再生→通常動画へ2回）。判断は config/channel-annual-plan.json shortsRule.trial.note と config/youtube-formats.json pack-shorts.note に記録（data/business/records はレビュー形式のみで個別判断を受けない）。残りの 3b は DN-1433"
     }
   ]
 }
