@@ -1871,10 +1871,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tachiba-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-tachiba-2",
       "relatedTo": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2/video",
+        "cover": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2/cover",
+        "contact-sheet": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2/contact-sheet",
+        "subtitles": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2/subtitles"
+      },
+      "publishAt": "2026-12-16T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-14T22:04:10.022Z",
+          "digest": "7f78be78957d6f2bfde35caab00c0fc3df7108f688cb248893b3b4eeea5b55c8"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-14T22:04:10.022Z",
+        "contentSha256": "ba3b717b83e2b55254e28590f33e9d4e90e3580884ba2fd102df8f56af1341f1"
+      },
+      "times": {
+        "rendered": "2026-12-14T22:04:10.157Z"
+      }
     }
   ]
 }
