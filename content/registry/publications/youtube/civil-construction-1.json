@@ -1670,7 +1670,7 @@
       "work": "owner-eye-kantokuin",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-eye-kantokuin/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-eye-kantokuin/youtube.longform/scene-001",
@@ -1702,7 +1702,9 @@
       },
       "copy": "content/sns/video-packs/civil-construction-1/owner-eye-kantokuin/youtube.json#longform",
       "times": {
-        "rendered": "2026-12-14T21:58:46.292Z"
+        "rendered": "2026-12-14T21:58:46.292Z",
+        "uploaded": "2026-12-14T22:03:30.900Z",
+        "scheduled": "2026-12-14T22:03:43.517Z"
       },
       "publishAt": "2026-12-16T11:30:00Z",
       "review": {
@@ -1717,6 +1719,39 @@
         "by": "policy",
         "at": "2026-12-14T21:56:17.002Z",
         "contentSha256": "4e627682d4fde3e15d40260c2ba85ee2d703f7fceec14c8b0e7f16d1e0490284"
+      },
+      "delivery": {
+        "inputSha256": "76f597e81eab6542a0c334f76cbd5b828f69dc61902b676507c16238c322bef7",
+        "marker": "dn-single-8b355d0a9a6a364ca38f90bb4842c45e99fdd02d",
+        "uploadRequestedAt": "2026-12-14T22:02:40.964Z",
+        "videoId": "lfNpNtLwuhM",
+        "processedAt": "2026-12-14T22:03:30.275Z",
+        "thumbnailRequestedAt": "2026-12-14T22:03:31.025Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/lfNpNtLwuhM/default.jpg?sqp=CODNgdkG&rs=AOn4CLAihLCFQ12tug6bJjqUURwySCCWHg",
+          "https://i9.ytimg.com/vi/lfNpNtLwuhM/mqdefault.jpg?sqp=CODNgdkG&rs=AOn4CLBbzliCssVUJwIi_mxnKvWBKcQh9A",
+          "https://i9.ytimg.com/vi/lfNpNtLwuhM/hqdefault.jpg?sqp=CODNgdkG&rs=AOn4CLAXx6pSzccU_LQLatQ95TbiGHRiJg",
+          "https://i9.ytimg.com/vi/lfNpNtLwuhM/sddefault.jpg?sqp=CODNgdkG&rs=AOn4CLDkZDZ_mw-EU5vdPOmXM0zsT8Hk1A",
+          "https://i9.ytimg.com/vi/lfNpNtLwuhM/maxresdefault.jpg?sqp=CODNgdkG&rs=AOn4CLDunzYqq3szXjnx5Mccx5aE12dx6Q",
+          "https://i9.ytimg.com/vi/lfNpNtLwuhM/fhddefault.jpg?sqp=CODNgdkG&rs=AOn4CLAszpbM64_pZUPz4YhxEXzlHN1NtQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-14T22:03:34.769Z",
+        "scheduleRequestedAt": "2026-12-14T22:03:39.808Z",
+        "scheduleAt": "2026-12-16T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-14T22:03:43.517Z"
+      },
+      "platform": {
+        "id": "lfNpNtLwuhM",
+        "url": "https://www.youtube.com/watch?v=lfNpNtLwuhM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-eye-kantokuin/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-14T22:03:34.769Z"
       }
     },
     {
