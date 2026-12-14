@@ -572,10 +572,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tetsuzuki-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-tetsuzuki-2",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2/video",
+        "cover": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2/subtitles"
+      },
+      "publishAt": "2026-12-17T22:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-14T22:07:23.425Z",
+          "digest": "85cf096135326ec903fd8c05df3c2b11f7ac7c1bea2987ccdd69d7c76d3f0c96"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-14T22:07:23.425Z",
+        "contentSha256": "2e0587d9f2fe78e35c717a4ca0dc7745d38c0ea476be35e0b7313dd46c0e9055"
+      },
+      "times": {
+        "rendered": "2026-12-14T22:07:23.527Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
