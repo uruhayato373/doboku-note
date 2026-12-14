@@ -691,10 +691,33 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-2",
-      "status": "draft",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-joukyou-2",
       "relatedTo": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
-      "idException": "imported-before-cutover"
+      "idException": "imported-before-cutover",
+      "media": {
+        "video": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-joukyou-2/video",
+        "cover": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-joukyou-2/cover",
+        "contact-sheet": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-joukyou-2/contact-sheet",
+        "subtitles": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-joukyou-2/subtitles"
+      },
+      "publishAt": "2026-12-18T08:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-14T22:08:58.994Z",
+          "digest": "abb52f85486ee88054a1aacc93f6f00f802eb285d02e510e97baeefe69ef0f87"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-14T22:08:58.994Z",
+        "contentSha256": "71e62a58b682f83617da4baffb7ee3875781f13e41f6aa15585bab8a526d761b"
+      },
+      "times": {
+        "rendered": "2026-12-14T22:08:59.104Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-ryuui-1",
