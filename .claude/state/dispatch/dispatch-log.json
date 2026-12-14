@@ -12545,6 +12545,19 @@
       "commit": "345646bc17ea",
       "verification": "npm run check-note-overclaim",
       "note": "#1938: 言い切りの基準線を 7 記事 11 件→お詫びと訂正の引用 4 件だけに。自己点検の節の前置きを 246 記事 913 節に追加（既存 836 節）・生成テンプレ 3 か所。残っていた断定 13 か所を書き換え。note への反映は週次の note-sync-routine（1 回 50 本に下げた）"
+    },
+    {
+      "id": "DN-1294",
+      "at": "2026-12-14",
+      "task": "1級管工事 第二次の予想の当たり外れと売上・クリックを試験後 14 日以内に記録し、来季の商品設計へ渡す",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "6169a2c0efe3",
+      "verification": "content/note/管工事/noteコンテンツ計画.md §2b",
+      "note": "設問1 8項目で的中2・部分1・外れ5、設問2・3は外れ。販売3件（試験後0）・表示51/クリック2。来季へ渡すことを noteコンテンツ計画.md §2b に記録"
     }
   ]
 }
