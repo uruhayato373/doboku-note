@@ -12588,6 +12588,19 @@
       "commit": "ed43991b49d8",
       "verification": "curl note v3 notes body",
       "note": "公開 API（v3 notes）で R03 nb1ddc4eb7622・R04 n8d72cf82ca72・R05 n7c4de5d27342 の本文を確認。誤った一文 0 件・修正文あり（2026-12-14）"
+    },
+    {
+      "id": "DN-1433",
+      "at": "2026-12-14",
+      "task": "YouTube の 1 日の投稿本数の上限（maxUploadsPerDay）を外す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "8130943d2d35",
+      "verification": "npm run test",
+      "note": "PR #1942 を develop へマージ（bdcde3d32）。grep maxUploadsPerDay config scripts=0・npm run test 4796件失敗0・PR CI 9 pass"
     }
   ]
 }

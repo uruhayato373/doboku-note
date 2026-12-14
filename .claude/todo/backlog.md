@@ -1770,14 +1770,6 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
-### [DN-1433] YouTube の 1 日の投稿本数の上限（maxUploadsPerDay）を外す
-タグ: [領域:SNS] [時期:2026-12] [種類:改善] [起票:2026-12-14]
-
-**起点**: DN-1001 の残り。2026-11-11 に運営者が、1 日の投稿の本数の上限（`config/video-auto-publish.json` の `maxUploadsPerDay`・4）を外すと決めた。GCP の実測ではアップロードは別枠の 100 本/日。
-
-**やること**: 設定・型（`scripts/lib/dataset-schemas-config-media.mjs`）・`scripts/lib/video-publish-gate.mjs` の `uploadsLeft`・`video-factory publish` の検査・そのテスト・`video-factory.md` の記述・DN-1101 の「1 日 4 本まで」から上限を外す。`scripts/lib/youtube-daily-release.mjs` の割当の説明も直す。コードなので feature ブランチと PR（base = develop）。
-
-**完了条件**: `grep -rn maxUploadsPerDay config scripts` が 0 件で、`npm run test` が通る。
 
 
 ### [DN-1425] ITパスポートの平成の公開問題（平成21年度春期〜平成31年度春期の 22 回・2,200 問）を載せるか決める
