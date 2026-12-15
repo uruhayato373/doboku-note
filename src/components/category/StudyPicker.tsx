@@ -4,16 +4,18 @@ import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import { useState, useEffect } from 'react';
 import { applicationOpen, chooseStudyOffers, type Offer } from '@/lib/study-selection';
 import { NOTE_LINK_REL } from '@/lib/external-link-rel';
+import Link from 'next/link';
 
 export function ApplicationNotice({ start, end, date, source }: { start: number; end: number; date: string; source: string }) {
   // 静的配信でも締切を過ぎた案内は残さない。開きっぱなしの画面にも対応。
-  const [active, setActive] = useState(false);
+  const [state, setState] = useState<'open' | 'closed' | null>(null);
   useEffect(() => {
     let timer: number;
     const update = () => {
       window.clearTimeout(timer);
       const now = Date.now();
-      setActive(applicationOpen(now, start, end));
+      if (!Number.isFinite(start) || !Number.isFinite(end) || start > end) { setState(null); return; }
+      setState(applicationOpen(now, start, end) ? 'open' : now >= start ? 'closed' : null);
       const delay = (now < start ? start : end + 1000) - now;
       if (delay > 0) timer = window.setTimeout(update, Math.min(delay, 86_400_000));
     };
@@ -24,7 +26,13 @@ export function ApplicationNotice({ start, end, date, source }: { start: number;
       document.removeEventListener('visibilitychange', update);
     };
   }, [start, end]);
-  if (!active) return null;
+  if (!state) return null;
+  if (state === 'closed') return (
+    <p className="mt-4 border-l-2 border-(--accent) pl-3 text-sm leading-7 text-(--ink-body)">
+      <strong>受験申込の受付は終了しました</strong>。次の試験に向けて、測量士補・測量士（午前・午後）の学習を始めましょう。{' '}
+      <Link className="focus-ring font-bold text-(--accent) underline" href="/exam/surveyor/guide/start-study">学習の始め方を見る</Link>
+    </p>
+  );
   return <p className="mt-4 border-l-2 border-(--accent) pl-3 text-sm leading-7 text-(--ink-body)">
     <strong>願書は{date}まで</strong>。郵送は簡易書留で当日消印有効。電子申請は当日23時59分までに納付も済ませてください。{' '}
     <a className="focus-ring font-bold text-(--accent) underline" href={source}>国土地理院の受験案内</a>
