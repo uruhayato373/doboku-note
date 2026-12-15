@@ -31,6 +31,8 @@ domain: plan
 2. 今週の優先タスクを 🔴/🟡/🟢 で決定し、Codex 候補を `[Codex候補]` で明示する
 3. `.claude/todo/weekly.md` を直接書き換える（確認なし）
 
+[週間計画と日次監視](../../knowledge/reference/todo-lifecycle.md) を参照し、`npm run check-weekly-execution`（翌週分は `-- --next`）で計画の週と漏れを照合する。期限超過と効果確認待ちは書き換えだけで解消せず、実行契約に沿って処理する。
+
 ## 呼ぶタイミング
 
 - 月曜の作業開始前（週の始め）

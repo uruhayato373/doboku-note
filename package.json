@@ -306,6 +306,8 @@
     "check-ogp-title-fit": "node scripts/checks/check-ogp-title-fit.mjs",
     "check-information-architecture": "node scripts/checks/check-information-architecture.mjs",
     "check-content-layout": "node scripts/checks/audit-content-layout.mjs",
+    "note-shelf": "node scripts/ops/note-shelf.mjs",
+    "check-weekly-execution": "node scripts/checks/check-weekly-execution.mjs",
     "check-backlog-schema": "node scripts/checks/check-backlog-schema.mjs",
     "check-codex-compat": "node scripts/ops/sync-codex-compat.mjs --check",
     "sync-codex-compat": "node scripts/ops/sync-codex-compat.mjs --write",

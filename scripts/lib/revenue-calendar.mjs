@@ -40,7 +40,7 @@ export function phasesFor(target, examDate) {
  * @param {string} todayKey 'YYYY-MM-DD'（JST）
  * @param {object} registry qualification-registry.json（資格の名前は registry から引く）
  * @returns {{events: object[], pending: {ref: string, label: string, reason: string}[], errors: {path: string, message: string}[]}}
- *   試験日が今日より前 = 次の試験日が未発表（pending）。起点の資格・イベントが無い設定は errors（黙って捨てない）
+ *   試験日が過去でも休止と判定の予定は当日まで残し、次年度の起点は pending にする。起点の資格・イベントが無い設定は errors（黙って捨てない）
  */
 export function mapRevenueCalendar(config, examCalendar, relPath, todayKey, registry) {
   const events = [];
@@ -55,10 +55,10 @@ export function mapRevenueCalendar(config, examCalendar, relPath, todayKey, regi
       continue;
     }
     if (ev.date < todayKey) {
-      pending.push({ ref, label, reason: `登録済みの試験日 ${ev.date} は過去。次回の試験日は公式未発表（exam-calendar へ公式発表後に登録）` });
-      continue;
+      pending.push({ ref, label, reason: `登録済みの試験日 ${ev.date} は過去。次回の日付は台帳未登録（公式発表を照合）` });
     }
     for (const p of phasesFor(t, ev.date)) {
+      if (ev.date < todayKey && p.date < todayKey) continue;
       events.push({
         id: `revenue-calendar:${ref}:${p.phase}`,
         date: p.date,
