@@ -27,6 +27,53 @@ test('mergeDispatchLog: 取り込む側が祖先の記録を消している／en
   assert.equal(mergeDispatchLog(b, b, { ...b, _doc: 'y' }).merged._doc, 'y');
 });
 
+const op = (extra = {}) => ({ id: 'DN-9', at: '2026-10-12', task: 'DN-9', outcome: 'done', ...extra });
+const sortedJson = (r) => r.merged.entries.map((x) => JSON.stringify(x, Object.keys(x).sort())).sort();
+const log = (...entries) => ({ _doc: 'd', entries });
+
+test('mergeDispatchLog: id・at・task が同じでも内容が違う操作（同日同カードの再開と完了）は両方残す', () => {
+  const base = log(op({ outcome: 'start' }));
+  const ours = log(op({ outcome: 'start' }), op({ outcome: 'reopen' }));
+  const theirs = log(op({ outcome: 'start' }), op({ outcome: 'complete' }));
+  const r = mergeDispatchLog(base, ours, theirs);
+  assert.deepEqual(r.merged.entries.map((x) => x.outcome), ['start', 'reopen', 'complete']);
+});
+
+test('mergeDispatchLog: note・session・effectDue のどれか 1 つだけ違う記録も別の記録として残す', () => {
+  const base = log();
+  const r1 = mergeDispatchLog(base, log(op({ note: 'a' })), log(op({ note: 'b' })));
+  assert.equal(r1.merged.entries.length, 2);
+  const r2 = mergeDispatchLog(base, log(op({ effectDue: '2026-11-01' })), log(op({ effectDue: '2026-11-08' })));
+  assert.equal(r2.merged.entries.length, 2);
+  const r3 = mergeDispatchLog(base, log(op({ session: 's1' })), log(op({ session: 's2' })));
+  assert.equal(r3.merged.entries.length, 2);
+});
+
+test('mergeDispatchLog: 完全一致とキー順だけ違う複製は 1 件', () => {
+  const a = op({ changes: { x: 1, y: 2 }, prevention: { p: 1, q: 2 } });
+  const b = { prevention: { q: 2, p: 1 }, changes: { y: 2, x: 1 }, outcome: 'done', task: 'DN-9', at: '2026-10-12', id: 'DN-9' };
+  assert.equal(mergeDispatchLog(log(), log(a), log(a)).merged.entries.length, 1);
+  assert.equal(mergeDispatchLog(log(), log(a), log(b)).merged.entries.length, 1);
+});
+
+test('mergeDispatchLog: 祖先の記録を書き換えた場合（こちらだけ・取り込む側だけ・両側で別・両側で同じ）', () => {
+  const x = op({ note: 'x' });
+  const y = op({ note: 'y' });
+  const z = op({ note: 'z' });
+  const base = log(x);
+  assert.deepEqual(mergeDispatchLog(base, log(y), log(x)).merged.entries, [y]);
+  assert.ok(mergeDispatchLog(base, log(x), log(y)).conflict);
+  assert.ok(mergeDispatchLog(base, log(y), log(z)).conflict);
+  assert.deepEqual(mergeDispatchLog(base, log(y), log(y)).merged.entries, [y]);
+});
+
+test('mergeDispatchLog: 統合の向きを逆にしても記録の集合は同じ', () => {
+  const base = log(op({ outcome: 'start' }));
+  const a = log(op({ outcome: 'start' }), op({ outcome: 'reopen' }), op({ note: 'n1' }));
+  const b = log(op({ outcome: 'start' }), op({ outcome: 'complete' }), op({ note: 'n1' }));
+  assert.deepEqual(sortedJson(mergeDispatchLog(base, a, b)), sortedJson(mergeDispatchLog(base, b, a)));
+});
+
 function git(repo, ...args) {
   return spawnSync('git', ['-C', repo, '-c', 'user.name=t', '-c', 'user.email=t@t', ...args], { encoding: 'utf8' });
 }
@@ -65,6 +112,31 @@ test('driver 登録あり: 末尾に別々の記録を足した 2 本を合わ�
     const text = readFileSync(join(repo, LOG), 'utf8');
     assert.deepEqual(JSON.parse(text).entries.map((x) => x.id), ['DN-1', 'DN-3', 'DN-2']);
     assert.equal(text, formatJson(JSON.parse(text)));
+  } finally {
+    rmSync(repo, { recursive: true, force: true });
+  }
+});
+
+test('driver 登録あり・実の git merge: 祖先＋両側の同日同カードの別操作と effectDue がすべて残り、複製が増えない', () => {
+  const repo = setup({ register: true });
+  try {
+    const w = (ops) => writeFileSync(join(repo, LOG), formatJson(log(...ops)));
+    const s = op({ outcome: 'start' });
+    git(repo, 'checkout', '-q', 'develop');
+    w([s]);
+    git(repo, 'commit', '-qam', 'seed');
+    git(repo, 'checkout', '-qb', 'c');
+    w([s, op({ outcome: 'reopen' }), op({ outcome: 'obs', effectDue: '2026-11-01' })]);
+    git(repo, 'commit', '-qam', 'c');
+    git(repo, 'checkout', '-q', 'develop');
+    git(repo, 'checkout', '-qb', 'd');
+    w([s, op({ outcome: 'complete' }), op({ outcome: 'obs', effectDue: '2026-11-08' })]);
+    git(repo, 'commit', '-qam', 'd');
+    const m = git(repo, 'merge', '--no-edit', 'c');
+    assert.equal(m.status, 0, m.stdout + m.stderr);
+    const got = JSON.parse(readFileSync(join(repo, LOG), 'utf8')).entries;
+    assert.equal(got.length, 5);
+    assert.deepEqual(got.map((x) => x.effectDue ?? x.outcome).sort(), ['2026-11-01', '2026-11-08', 'complete', 'reopen', 'start']);
   } finally {
     rmSync(repo, { recursive: true, force: true });
   }
