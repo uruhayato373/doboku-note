@@ -123,7 +123,7 @@ function restartDrive() {
   spawnSync('sleep', ['60']);
 }
 
-const pullPdf = (item) => node(['scripts/storage/drive-vault-sync.mjs', '--pull', '--path', `${dirname(item.path)}/`, '--commit'], null, PULL_TIMEOUT_MS);
+const pullPdf = (item) => node(['scripts/storage/drive-vault-sync.mjs', '--pull', '--path', item.pdfPullPath || `${dirname(item.path)}/`, '--commit'], null, PULL_TIMEOUT_MS);
 const pullWhy = (out) => out.split('\n').filter((l) => /FAIL|vault に無い|コピー失敗|台帳と違う|マウント|打ち切り|ETIMEDOUT/.test(l)).slice(0, 2).join(' / ').trim().slice(0, 300);
 
 /** 1 つの記事一覧を note-update-body に渡し、かかった時間と出力を返す */

@@ -39,7 +39,11 @@ test('公開ページを数えられないときも失敗にする（0 件と区
   assert.match(gate.reason, /数えられない/);
 });
 
-test('添付が 1 件以上あれば通す・PDF の無い記事は数えずに通す', async () => {
+test('2冊必要な記事は1件では通さない', () => {
+  assert.equal(pdfAttachmentGate({pdfCount:2, liveCount:1}).exitCode, 9);
+  assert.equal(pdfAttachmentGate({pdfCount:2, liveCount:2}).ok, true);
+});
+test('添付が必要数あれば通す・PDF の無い記事は数えずに通す', async () => {
   assert.equal(pdfAttachmentGate({ pdfCount: 1, liveCount: await countLiveAttachments(livePage(1), 'u') }).ok, true);
   assert.deepEqual(pdfAttachmentGate({ pdfCount: 0, liveCount: null }), { ok: true, exitCode: 0, reason: 'PDF なし' });
 });

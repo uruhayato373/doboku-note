@@ -90,6 +90,7 @@ import { extractBodyImages, insertImagesAtPlaceholders, insertImagesAfterAnchors
 import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, fetchNoteData, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
 import { publishLive, resolveMemberTrial } from '../lib/note-live-publish.mjs';
 import { attachFileInEditor, listAttachedFiles, resolveLocalFiles } from '../lib/note-attach.mjs';
+import { deliveryCopy, deliveryProblem } from '../lib/note-delivery-copy.mjs';
 import { clearAttachmentLoss, expectedPdfs, isDraftOnlyLoss, publicAttachmentCount } from '../lib/note-attachments.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -530,6 +531,13 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   // 実際に起きた連鎖: note の 1 日 100 件アップロード上限に達して添付復元が失敗 →「保存しない」で
   // 中断したがエディタ側は添付削除済み → 失敗理由を確かめず再実行 → 添付なしで保存され、
   // 購入者が受け取るはずの PDF 3 本が live から消えた。
+  const copy = REATTACH_PDF ? deliveryCopy(abs, ROOT) : null;
+  const problem = deliveryProblem(copy);
+  if (problem) {
+    abortReason = 'pdf-missing';
+    console.error('[FAIL] --reattach-pdf: 本文を変更しません ' + problem);
+    return false;
+  }
   if (REATTACH_PDF && attachedPdfs.length === 0) {
     const dir0 = dirname(abs);
     const hasPdf = [dir0, join(dir0, 'pdf')].some((d) => existsSync(d) && readdirSync(d).some((f) => /\.pdf$/i.test(f)));
@@ -538,7 +546,7 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
       const expected = expectedPdfs(abs, { root: ROOT });
       const { data } = await fetchNoteData(noteId);
       const publishedCount = publicAttachmentCount(data, noteId);
-      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join });
+      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join, copy });
       if (!files.missing.length && isDraftOnlyLoss({ editorCount: 0, expectedCount: expected.length, publishedCount })) {
         toReattach = files.resolved;
         console.log(`[3-pre] --reattach-pdf: 下書きだけ添付が無い（公開版は ${publishedCount} 件）→ 置換後に貼り直す（${toReattach.map((r) => r.base).join(' / ')}）`);
@@ -554,14 +562,14 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   }
   if (attachedPdfs.length && REATTACH_PDF) {
     const dir = dirname(abs);
-    const { resolved, missing, poolSize } = resolveLocalFiles(attachedPdfs, dir, { existsSync, readdirSync, join });
+    const { resolved, missing, poolSize } = resolveLocalFiles(attachedPdfs, dir, { existsSync, readdirSync, join, copy });
     if (missing.length) {
       // **エディタを一切触っていない段階で止まる**（[3a] emptied / [3b] pasted の前）。
       // 汎用の中断理由にすると次回 --force-retry ゲートに掛かり、PDF を用意しても
       // 自動では再開できなくなる（2026-08-25 に実際に詰まった）。img-settle と同じく
       // 「保存前に止まる中断」として区別する。
       abortReason = 'pdf-missing';
-      console.error(`[FAIL] --reattach-pdf: live の添付 ${attachedPdfs.length} 件のうち ${missing.length} 件がローカルに無い → 本文を触らず中断: ${noteId}`);
+      console.error(`[FAIL] --reattach-pdf: live の添付 ${attachedPdfs.length} 件のうち ${missing.length} 件がローカルに無いか一意に決まらない → 本文を触らず中断: ${noteId}`);
       for (const m of missing) console.error(`         見つからない: ${m}（探索: ${dir} と ${dir}/pdf・候補${poolSize}件）`);
       console.error('  復旧: Drive vault から取り寄せる（node scripts/storage/drive-vault-sync.mjs --pull --path <記事dir>/pdf/ --commit）か、spec から再生成する');
       console.error(`         node scripts/note/magazine-to-pdf.mjs --spec <マガジンのフォルダ>/magazine-pdf.json`);

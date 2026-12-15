@@ -10,8 +10,9 @@
 //   中断                       … .claude/state/note-update-aborted.json
 // note 上に今カバーが付いているか（画像が消えた等）は公開 API が要るので、CI の check-note-sync が見る。
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, join, relative, sep } from 'node:path';
+import { deliveryCopy, deliveryProblem, matchesDelivery } from './note-delivery-copy.mjs';
 import { parseNoteArticle } from './note-frontmatter.mjs';
 import { extractBodyImages } from './note-images.mjs';
 import { loadNoteCoverInventory } from './note-cover-inventory.mjs';
@@ -29,6 +30,7 @@ export const BLOCKERS = {
   aborted: { label: '前回の更新が途中で止まった', action: 'note の公開ページを確認し、問題なければ note-update-body --sync --article <path> --force-retry --commit' },
   'trial-guard': { label: '会員特典マガジン内の無料記事（公開範囲の指定が要る）', action: '誰でも読めるなら frontmatter に memberTrial: bottom、全文を会員限定にするなら memberTrial: lock を書く' },
   'image-missing': { label: '本文の画像ファイルが手元に無い', action: '画像を記事の img/ に戻す（意図して外すなら本文から画像行を消す）' },
+  'pdf-version': { label: '指定された配布PDFを確認できない', action: '生成設定とDrive台帳のSHA-256を照合し、pdf/ に指定版を復元する。記事直下の旧版は使わない' },
   boundary: { label: '有料境界の基準にする見出しが本文に無い', action: 'frontmatter の paidBoundary に境界の直後に来る H2 の先頭（正規表現）を書く' },
   meta: { label: '価格・有料/無料・有料境界の設定が変わった（note 側で直接変えられた場合を含む）', action: '原稿の価格を正として node scripts/note/note-article-price-sweep.mjs で note へ反映してから同期する' },
 };
@@ -37,16 +39,32 @@ function readAborted(root) {
   try { return JSON.parse(readFileSync(join(root, ABORT_LEDGER), 'utf8')).aborted || []; } catch { return []; }
 }
 
+function driveEntries(root) {
+  try { return JSON.parse(readFileSync(join(root, DRIVE_MANIFEST), 'utf8')).entries || {}; }
+  catch { return {}; }
+}
+
+// 旧版しか手元にない場合も、照合済みの配布版だけを取り寄せる。
+// 同名の未確認ファイルや台帳との不一致があれば本文同期を止める。
+export function deliveryForSync(copy, root, entries) {
+  const path = relative(root, copy.path).split(sep).join('/');
+  const entry = entries[path];
+  if (entry?.group !== 'note-delivery-pdf' || entry.sha256 !== copy.sha256 ||
+      (existsSync(copy.previous) && !matchesDelivery(copy.previous, copy.previousSha256))) {
+    return { pdfVersionProblem: true };
+  }
+  if (!existsSync(copy.path)) return { pdfLocal: false, pdfPending: true, pdfPullPath: path };
+  return { pdfLocal: true, pdfVersionProblem: Boolean(deliveryProblem(copy)) };
+}
+
 /** Drive vault に預けてある配布 PDF がある記事 dir（記事 dir 直下か pdf/ 配下）。 */
-export function drivePdfDirs(root) {
+export function drivePdfDirs(root, entries = driveEntries(root)) {
   const dirs = new Set();
-  try {
-    for (const k of Object.keys(JSON.parse(readFileSync(join(root, DRIVE_MANIFEST), 'utf8')).entries || {})) {
-      if (!/\.pdf$/i.test(k)) continue;
-      const d = dirname(k);
-      dirs.add(d.endsWith('/pdf') ? dirname(d) : d);
-    }
-  } catch { /* 台帳が無ければ原稿と手元だけで判断する */ }
+  for (const k of Object.keys(entries)) {
+    if (!/\.pdf$/i.test(k)) continue;
+    const d = dirname(k);
+    dirs.add(d.endsWith('/pdf') ? dirname(d) : d);
+  }
   return dirs;
 }
 
@@ -68,7 +86,7 @@ function republishReport(root) {
 /**
  * 記事 1 本の状態。純関数（テストから直接呼ぶ）。
  * @param {{ bodyReason: string|null, assetDrift: boolean, tagDrift: boolean, titleDrift?: boolean, metaDrift: boolean, coverReason: string|null,
- *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean,
+ *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean, pdfVersionProblem?: boolean,
  *           memberTrial?: string|null, boundaryMissing?: boolean }} s
  * @returns {{ parts: string[], reasons: object, status: 'synced'|'ready'|'blocked', blocker: string|null, needsPdfPull: boolean }}
  */
@@ -92,6 +110,7 @@ export function classifySync(s) {
   if (reasons.body && s.boundaryMissing) return { parts, reasons, status: 'blocked', blocker: 'boundary', needsPdfPull: false };
   if (reasons.body && s.imageMissing.length) return { parts, reasons, status: 'blocked', blocker: 'image-missing', needsPdfPull: false };
   // PDF を配る記事の本文更新は、live の添付を貼り直すために PDF の実体が手元に要る。Mac の週次は Drive から取り寄せる。
+  if (reasons.body && s.pdfVersionProblem) return { parts, reasons, status: 'blocked', blocker: 'pdf-version', needsPdfPull: false };
   const needsPdfPull = Boolean(reasons.body && s.pdfPending && !s.pdfLocal);
   return { parts, reasons, status: 'ready', blocker: null, needsPdfPull };
 }
@@ -116,7 +135,8 @@ export async function buildSyncPlan(root = process.cwd()) {
   const ledger = readLedger();
   const design = designVersions(root);
   const aborted = new Map(readAborted(root).map((a) => [a.noteId, a]));
-  const drivePdf = drivePdfDirs(root);
+  const entries = driveEntries(root);
+  const drivePdf = drivePdfDirs(root, entries);
 
   const items = [];
   for (const t of targets) {
@@ -133,16 +153,22 @@ export async function buildSyncPlan(root = process.cwd()) {
     const imageMissing = bodyReason || asset.has(path)
       ? extractBodyImages(a.body, dirname(join(root, path))).missing.filter((m) => m.includes('ファイル無し'))
       : [];
+    const copy = bodyReason || asset.has(path) ? deliveryCopy(path, root) : null;
+    const pdf = copy ? deliveryForSync(copy, root, entries) : {
+      pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }),
+      pdfLocal: a.localPdfs.length > 0,
+    };
     const c = classifySync({
       bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
-      pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }), pdfLocal: a.localPdfs.length > 0,
+      ...pdf,
       memberTrial: a.data.memberTrial || null, boundaryMissing: a.notePricing === 'paid' && !hasBoundaryHeading(a.body, a.paidBoundary),
     });
     items.push({
       path, noteId: t.noteId, title: a.data.title || (a.body.match(/^#\s+(.+)$/m) || [])[1] || path,
       exam: path.split('/')[2] || '', pricing: a.notePricing || (a.isPaid ? 'paid' : 'free'), images: a.imageCount,
-      ...c, abort: aborted.get(t.noteId) || null, imageMissing,
+      ...c, ...(c.needsPdfPull && pdf.pdfPullPath ? { pdfPullPath: pdf.pdfPullPath } : {}),
+      abort: aborted.get(t.noteId) || null, imageMissing,
     });
   }
   return { items, counts: countPlan(items), design };
