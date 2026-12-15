@@ -82,7 +82,7 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - コンテンツ編集: 1 記事の修正が完了したら**即 commit**。一時ファイルは `.tmp/` 配下に出す
 
 ### 4. ゴール駆動で実行する
-- タスク着手前に「何が通れば完了か」を定義する。通常は担当 AI が調査→実装→検証まで完結する（[共同開発](.claude/knowledge/reference/codex-division-of-labor.md)）。DN-ID は [claim](.claude/knowledge/reference/todo-lifecycle.md) で二重着手を防ぐ
+- タスク着手前に「何が通れば完了か」を定義する。親が調査・検証・統合を担う（[共同開発](.claude/knowledge/reference/codex-division-of-labor.md)）。DN-ID は [claim](.claude/knowledge/reference/todo-lifecycle.md) で二重着手を防ぐ
 - **UI/SSR 変更**: `curl` で `<main>` + 主要キーワード（土木/技術士）を確認（Lighthouse は SSR 破壊を捉えない）
 - **deploy**: `npm run deploy:main` で昇格する。失敗で止まるので、exit 0 のときだけ「完了」と報告する。exit 1 は失敗、exit 2 は検査不成立（手でつながない）
 - **コンテンツ編集完了条件**: MDX 追加・変更後は `npm run refresh-indexes` を実行してからコミット
@@ -94,8 +94,8 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - **同時起動は原則 3 体まで**・Workflow の並行は 2 本まで。超える規模は分割して順に回す
 - **worktree は複数セッションが並行するときだけ**（§10）。単一セッションでは作らない
 - ルーティング・リトライ・ステータスコード処理など、コードで決定できるものはサブエージェントに委ねない
-- **委任基準**: 「大きく・独立・並列化できる」作業のみ。数回のツールコールで終わる作業・自分のインライン作業の検証だけのための起動はしない（商品品質の `*-writer`↔`*-qa` 分離パイプラインは別物・維持）
-- **モデル／reasoning／fork 範囲は実行時の能力**。プロバイダ固有のルーティング SSOT をリポジトリへ作らない。委任には必要最小限の直近コンテキストまたは `fork_turns: none`
+- **コード変更・レビュー時は自動で [code-handoff](.claude/skills/code-handoff/SKILL.md) を適用**。Codex は独立した実装を Claude Code に委任。小修正は親で完結。その他の委任は大きく独立した作業に限る（商品品質の writer・QA 分離は維持）
+- **モデル／reasoning／fork 範囲は実行時の能力**。設定の複製を避け、委任には最小の抜粋または `fork_turns: none`
 
 ### 6. トークン予算を守る
 - 長時間作業の区切りに `/compact` を提案。セッション引き継ぎは `docs/handoffs/YYYY-MM-DD-{context}.md`（抽出→削除の運用は todo-plans ルール）

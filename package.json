@@ -310,6 +310,7 @@
     "check-weekly-execution": "node scripts/checks/check-weekly-execution.mjs",
     "check-backlog-schema": "node scripts/checks/check-backlog-schema.mjs",
     "check-codex-compat": "node scripts/ops/sync-codex-compat.mjs --check",
+    "code-handoff": "node scripts/ops/code-handoff.mjs",
     "sync-codex-compat": "node scripts/ops/sync-codex-compat.mjs --write",
     "setup-memory-link": "node scripts/ops/setup-memory-link.mjs",
     "check-project-task-refs": "node scripts/checks/check-project-task-refs.mjs",

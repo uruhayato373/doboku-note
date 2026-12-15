@@ -18,7 +18,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 ## カテゴリ別クイックリファレンス
 
 <!-- generated:skills:start（npm run build-capability-index が書く。手で直さない） -->
-スキル 99 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
+スキル 100 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
 
 ### コンテンツ制作（authoring）
 
@@ -105,6 +105,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 |---|---|---|
 | `/asset-route` | ops | Git 外アセットの置き場を「誰が使うか」で決める（サイト配信→public R2・CI→private R2・人/手元→Drive vault）。Use when user asks to [アセットの置き場, R2 か Drive か, 退避先を決める, asset-route]. |
 | `/code-audit` | ops | コードの重複・責務の混在（月次・変更分）と、アトミックデザイン・DDD・依存性逆転の理想形との差（四半期）を、機械検査→Codex→Sonnet の裏取りで監査する。Use when user asks to [コード監査, 設計監査, 冗長なコードを探す, 依存の向きを確認, /code-audit]. |
+| `/code-handoff` | ops | 土木ノートの実装・修正・コードレビューで分業の要否を決め、必要な作業をClaude Codeに渡す。Use when user asks to [実装して, バグ修正, コードレビュー, 分業, /code-handoff]. |
 | `/create-skill` | ops | 新しいスキルの作成ガイドを提供する。Use when user asks to [スキルを作りたい, 新しいスキル, /create-skill]. |
 | `/deploy` | ops | develop→mainブランチ経由でCloudflare Pagesにデプロイする。Use when user asks to [デプロイ, 本番反映, /deploy]. |
 | `/diff-r2` | ops | ローカル `content/site/` と Cloudflare R2 バケット `doboku-note`（prefix `posts/`）の 差分を双方向でレポートする。Use when user asks to [r2の差分, r2とローカルの比較, diff r2, r2 同期確認]. |
@@ -248,6 +249,8 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 3. `.claude/knowledge/reference/gsc-management.md` の観測・判断ログへ判断を追記（真実源）。performance 側は `/weekly-improve` と直交
 
 ### コードを変更してデプロイしたい
+
+実装・コードレビューの分担と推論量の選択は `/code-handoff`。
 
 1. `npm run dev` — 開発サーバー起動（ポート 3020）
 2. `/review` — 変更のレビュー
