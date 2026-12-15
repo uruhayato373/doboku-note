@@ -76,4 +76,3 @@ export default function StudyRoutes({ category }: { category: string }) {
     <StudyPicker scope={category} offers={studyOffers(category)} goals={survey ? surveyGoals : pavementGoals} />
   </section>;
 }
-

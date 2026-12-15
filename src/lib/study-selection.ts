@@ -27,4 +27,3 @@ export function chooseStudyOffers(offers: Offer[], wanted: string[], bought: str
 export function applicationOpen(now: number, start: number, end: number) {
   return now >= start && now < end + 1000; // examDayEndUtcMs は最終日の 23:59:59.000 JST
 }
-

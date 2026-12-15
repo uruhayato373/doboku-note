@@ -44,4 +44,3 @@ test('書面と電子の共通受付日の開始から締切日の最後の1ミ�
     assert.equal(applicationOpen(now,start,end),expected);
   }
 });
-

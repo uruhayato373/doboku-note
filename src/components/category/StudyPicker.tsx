@@ -70,4 +70,3 @@ export default function StudyPicker({ scope, offers, goals }: { scope: string; o
     </div>
   </details>;
 }
-
