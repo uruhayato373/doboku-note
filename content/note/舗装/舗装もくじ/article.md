@@ -1,6 +1,5 @@
 ---
 title: "【舗装施工管理技術者もくじ】1級・2級の一般試験と応用試験｜経験記述と選択問題の選び方"
-publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index
