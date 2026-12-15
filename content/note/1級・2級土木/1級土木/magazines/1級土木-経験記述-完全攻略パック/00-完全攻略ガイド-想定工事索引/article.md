@@ -1,5 +1,6 @@
 ---
 notePricing: free
+memberTrial: bottom
 noteSeries: 1級土木-経験記述-完全攻略パック
 noteContentType: product
 noteMagazine: 1級土木-経験記述-完全攻略パック
@@ -262,7 +263,7 @@ NATM・覆工・支保工・都市部開削。
 
 https://note.com/dobokunote/m/m8290970a7f05
 
-工事を選ぶ前に記述の型を押さえたい方は、[施工経験記述 出題傾向と書き方](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-pack-index&utm_content=experience-writing-guide)を無料で公開しています。
+工事を選ぶ前に記述の型を押さえたい方は、[施工経験記述 出題傾向と書き方](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-pack-index&utm_content=experience-writing-guide&utm_term=n9cf7e60661fa)を無料で公開しています。
 
 ---
 

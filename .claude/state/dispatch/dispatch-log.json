@@ -1,5 +1,5 @@
 {
-  "_doc": "backlog カード完了・処分の実行証跡。書き手＝todo-complete CLI（正）／/backlog-sweep 手順6の手動追記（id 必須）。読み手＝/weekly-review Phase 2。日付キーは at（date ではない）。2026-08-18 以前の11件は id 無しの legacy（check-dispatch-log が grandfather）。",
+  "_doc": "backlog カード完了・処分の実行証跡。書き手＝npm run backlog。読み手＝/weekly-review Phase 2。日付キーは at（date ではない）。2026-08-18 以前の11件は id 無しの legacy（check-dispatch-log が grandfather）。",
   "_schema": {
     "id": "DN-####（必須。台帳外の作業はカードを起票してから記録する）",
     "at": "YYYY-MM-DD (JST)",
@@ -7,7 +7,7 @@
     "tier": "high|mid|low|hold|null",
     "kind": "カードの [種類:]（省略可）",
     "executor": "string|null",
-    "outcome": "done|swept|blocked|fail",
+    "outcome": "done|swept|blocked|fail|dropped|merged|reopened|updated|released|resumed|observed|reviewed",
     "plan": ".claude/plans/ の unit パス|null",
     "commit": "完了時 HEAD sha 先頭12桁|null",
     "verification": "実行した検証コマンドと結果|null",
@@ -12601,6 +12601,508 @@
       "commit": "8130943d2d35",
       "verification": "npm run test",
       "note": "PR #1942 を develop へマージ（bdcde3d32）。grep maxUploadsPerDay config scripts=0・npm run test 4796件失敗0・PR CI 9 pass"
+    },
+    {
+      "id": "DN-1297",
+      "at": "2026-12-15",
+      "task": "売り場から外した建設部門の合格パック 9 本を、R8 本試験の収録後に売り場へ戻すか決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "audit-note-funnel、check-magazine-cta、12/15本番11パック・販売先照合",
+      "note": "11/30運営者判断 f7f15e350。全科目で単品からパックまでを選べるよう9件を戻し、本番11件照合。"
+    },
+    {
+      "id": "DN-1268",
+      "at": "2026-12-15",
+      "task": "土曜の収集の note-live 段で note-attach-file.mjs が exit 1 になる（上下水道 必須科目 I R09 予想の PDF 添付・2 回続けて warn）",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-attachments"
+      },
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "12/05 note-live rc=0、12/12 ndf50c0266cbe は1/1。12/15 check-note-attachments",
+      "note": "上下水道63記事の添付後の週次通過を確認。12/12の建設部門21件はDN-1440へ切り分け。"
+    },
+    {
+      "id": "DN-1427",
+      "at": "2026-12-15",
+      "task": "ITパスポート過去問PDF の添付 3 本を、ログインした公開ページで確かめる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-attachments"
+      },
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "12/15 check-note-attachments --live --only で著者画面22件全件充足、n806e0bea55fd は例外なしで必要3本以上",
+      "note": "ITパスポート過去問PDFの分冊リンクを実査。版の同一性は検査外。"
+    },
+    {
+      "id": "DN-0265",
+      "at": "2026-12-15",
+      "task": "主任技士の旧単発添削の閲覧・注文を集計し、現行商品との区別を決定ログに残す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "48c90b5b4とanalytics.jsonで休止を照合。kpi.jsonで導線復旧後だけの3窓を確認。",
+      "note": "ココナラ展開キット.md §2に実績と欠測を記録。10/22〜11/20は閲覧161、お気に入り1、注文0。以降は欠測。"
+    },
+    {
+      "id": "DN-1440",
+      "at": "2026-12-15",
+      "task": "建設部門の配布PDFの版を照合し、同名ファイルが2件の添付として扱われる原因を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "dn-delivery-1215",
+      "outcome": "blocked",
+      "note": "道路9件・必須12件の原稿と生成設定は各1部。直近の再添付履歴は21件ともpdf配下。各版のSHA-256と公開記録の合成ハッシュを照合し、新規環境でも週次相当でも期待1件を確認。公開ファイル自体の版は未確認。",
+      "verification": null,
+      "commit": "f48d4cb7905e",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月19日の週次収集後、著者側の添付件数と配布版を照合する"
+      }
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-15",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "codex",
+      "session": "dn-delivery-1215",
+      "outcome": "observed",
+      "note": "12/15 18時台に公開情報を再確認。通常検査の11件（商品10件とプロフィール）のうち10件は台帳と一致。4484121と通常検査の対象外の4425046は旧返却期限が残る。前者は受付中、後者は受付休止を維持。",
+      "verification": null,
+      "commit": "f48d4cb7905e"
+    },
+    {
+      "id": "DN-1440",
+      "at": "2026-12-15",
+      "task": "建設部門の配布PDFの版を照合し、同名ファイルが2件の添付として扱われる原因を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "dn-delivery-1215",
+      "outcome": "observed",
+      "note": "道路9件・必須12件は原稿と生成設定で各1部。直近の再添付記録が指す pdf/ と直下の旧版を各 magazine-pdf.json の deliveryCopy にSHA-256で記録。新規と週次相当で全21件が必要数1、再公開判定も一致。12/18までに週次作業ツリーにある配布候補の保全状況を確認する。公開ファイルの版は未確認のため置換しない。",
+      "verification": null,
+      "commit": "f48d4cb7905e"
+    },
+    {
+      "id": "DN-1440",
+      "at": "2026-12-15",
+      "task": "建設部門の配布PDFの版を照合し、同名ファイルが2件の添付として扱われる原因を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "dn-delivery-1215",
+      "outcome": "observed",
+      "note": "12/15に配布候補21件（15,668,700バイト）を既存のDrive保管先の各記事のpdf/へ追加。旧版も維持。クラウド側の全42件でSHA-256と非共有を確認し、追加版21件は空のパスへ復元して元と一致。新規環境での復元対象も各1部。週次の実測とnote上の版は12/19に再確認する。",
+      "verification": null,
+      "commit": "bf705610f5ed"
+    },
+    {
+      "id": "DN-1440",
+      "at": "2026-12-15",
+      "task": "建設部門の配布PDFの版を照合し、同名ファイルが2件の添付として扱われる原因を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "dn-delivery-1215",
+      "outcome": "updated",
+      "note": "12/18期限だった検査の修正、保管と復元を12/15に完了。未完の実測は12/19の定期収集で行う。",
+      "verification": null,
+      "commit": "bf705610f5ed",
+      "changes": {
+        "期日": "2026-12-19"
+      }
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-delivery-1215",
+      "outcome": "observed",
+      "note": "12/15、同期保留6件を公開情報と照合。2級土木一次 n4963f45bd6f8 は台帳の旧価格だけ修正（2c934f1eb）。n824a4ea20acf・n9cf7e60661fa・n801ee5046624 は無料で末尾の目次案内まで読めることを確認し、試し読みを維持する memberTrial を指定。前2件の送客URLに各noteIdを追加して遷移先200と識別値の維持を確認（032bc590a）。4件は同期可能、未公開の変更は残る。保留2件のうち n783dce3314e0 は11/14の有料境界エラー後、11/30に指定済み。原稿の該当見出しは1件で公開の無料部分には出ない。次の著者確認で境界・添付を照合し、成功まで中断記録を残す。n9f48dd4d895a の画像と時間切れは DN-1432 を参照。",
+      "verification": null,
+      "commit": "d43c3869be4f"
+    },
+    {
+      "id": "DN-1432",
+      "at": "2026-12-15",
+      "task": "note の総監精読ガイド「情報管理」の本文更新が画像消失と時間切れで通らない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-14",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "observed",
+      "note": "12/15にログを再生し10件を成功1・時間切れ1・次の処理へ8と判定。9枚の確定待ち上限810秒が記事の上限720秒を超えていた。各画像の確定と順番を検査し、消えた時点で画像名を記録して停止する。通信を遮断したテスト画面で9枚とキャプションが一致し、画像消失時には後続を未変更で停止。過去のログからは当時の消失ファイルを断定できない。",
+      "verification": null,
+      "commit": "2300053ef462"
+    },
+    {
+      "id": "DN-1432",
+      "at": "2026-12-15",
+      "task": "note の総監精読ガイド「情報管理」の本文更新が画像消失と時間切れで通らない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-14",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "blocked",
+      "note": "時間切れの当人を自動再送せず、公開確認まで保留する。",
+      "verification": null,
+      "commit": "2300053ef462",
+      "changes": {
+        "待ち": "承認",
+        "再開": "既存の編集状態を確認し、承認された単発再試行で9枚・有料境界・添付を検証する"
+      }
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "observed",
+      "note": "12/15、n783dce3314e0 の中断記録が修正済みの有料境界でも単発の再試行を妨げていた。通常同期は引き続き停止し、単発の明示指定で見出しが1件ならほかの停止条件も再検査する。1,096記事の計画を比較し、該当1件のみ再試行可能。公開成功を確かめるまで中断記録を維持。",
+      "verification": null,
+      "commit": "2300053ef462"
+    },
+    {
+      "id": "DN-1432",
+      "at": "2026-12-15",
+      "task": "note の総監精読ガイド「情報管理」の本文更新が画像消失と時間切れで通らない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-14",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "resumed",
+      "note": "利用者が単発再試行と公開を承認。公開前の原稿・無料部分・価格と添付なしを照合済み。",
+      "verification": null,
+      "commit": "75f58c61f8f3",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1432",
+      "at": "2026-12-15",
+      "task": "note の総監精読ガイド「情報管理」の本文更新が画像消失と時間切れで通らない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-14",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "done",
+      "note": "",
+      "verification": "12/15、n9f48dd4d895a は保存前に図9枚を順次確定、残トークン0。有料境界を情報分析の直前に確認し更新通知なしで公開。公開APIで価格・題名・無料範囲・添付なし・カバーを照合し、同期検査の保留・反映待ちの両方から解消。有料部分の公開後の図は公開APIで数えられず、過去の欠落ファイルは特定不能。旧ログは更新1・失敗1・後続8に分離。",
+      "commit": "75f58c61f8f3",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-image-sequence.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "observed",
+      "note": "12/15 19時台に建設の施工計画 n783dce3314e0 と総監の情報管理 n9f48dd4d895a を単発更新。前者はDriveから添付履歴に一致するPDFを復元。保存前に両方の有料境界を照合。保存後の題名・価格・添付数（1・0）と無料範囲、カバーを確認し、2件とも同期済み。1,096記事の同期計画で保留0。主任技士の44記事は無料部分の診断4484121への案内44、旧単発4425046への案内0。月額4544880は40原稿で有料部分にあり、購入者画面は未照合。",
+      "verification": null,
+      "commit": "75f58c61f8f3"
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-15",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "codex",
+      "session": "dn-sync-1215",
+      "outcome": "observed",
+      "note": "12/15 19時台、販売中の診断4484121は承認済みの必須4項目を補い旧案内を削除。編集の読み戻しと公開検査11件すべて一致。価格・受付を維持。休止中4425046は変更せず再開前に旧案内を外す。残りはXと資格もくじnd59f471c9214の埋め込み3枚（m49ac37c76bef・m348b2a4b8362・mfdf781d7222b）で、公開部分に旧日程の残存を確認。",
+      "verification": null,
+      "commit": "75f58c61f8f3"
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-priority-1215",
+      "outcome": "observed",
+      "note": "12月15日、受験者が購入した教材の改訂を先に届けるため、直近90日の単品販売額と全収録記事で均等配分したマガジン販売額の合計順に変更。541件のうち単品販売のある17件（34,780円）が先頭50枠に入る。従来は同じ枠に0件。12月19日は当日の販売記録で再計算し、週次結果と保留理由を照合する。",
+      "verification": null,
+      "commit": "fcc5b532de2f"
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-priority-1215",
+      "outcome": "released",
+      "note": "同期順の変更と試算を記録。未反映の解消は週次同期後に再確認する。",
+      "verification": null,
+      "commit": "fcc5b532de2f"
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-prioreview-1215",
+      "outcome": "observed",
+      "note": "Claude Codeのレビュー後、改題時の売上帰属と按分の同額判定を修正。商品IDを優先し、未登録の単品とPVは現題・直近反映題のうち一意に特定できる場合だけ採用。同じ記事に複数のPV行があれば除外。12月15日の541件で改題6件のPVを復元。単品販売額と先頭50件の顔ぶれは変わらず。",
+      "verification": "node --test tests/note-sync*.test.mjs tests/note-republish*.test.mjs（56件成功）",
+      "commit": "223d40fe58d2"
+    },
+    {
+      "id": "DN-1443",
+      "at": "2026-12-15",
+      "task": "測量士トップの午前過去問へのジャンプと各年度からの戻り先を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "開発版で午前と士補の10ページと280問のID・一覧への戻りを確認。共通13資格の回帰検査合格",
+      "verification": null,
+      "commit": "3e6710ca113c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番反映後に資格トップと令和4〜8年各ページを再照合"
+      }
+    },
+    {
+      "id": "DN-1442",
+      "at": "2026-12-15",
+      "task": "測量士補の午前表記と前年の願書締切をサイト・noteで訂正する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "国土地理院の案内に合わせて6ガイドとnote2原稿を修正。資格保有を否定していた記述を削除",
+      "verification": null,
+      "commit": "3e6710ca113c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "サイト反映とnoteの公開文更新後に案内と検索用の説明を再照合"
+      }
+    },
+    {
+      "id": "DN-1446",
+      "at": "2026-12-15",
+      "task": "測量の願書受付終了に合わせ、案内を3つの演習入口へ切り替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "JSTの受付日判定と3経路を実装。開始前と締切翌日の境界試験に合格",
+      "verification": null,
+      "commit": "3e6710ca113c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1月14日の締切と翌日に公開画面で申請表示と3経路を確認"
+      }
+    },
+    {
+      "id": "DN-1444",
+      "at": "2026-12-15",
+      "task": "口頭試験期の単品案内を優先し、教材一覧に直接出ない有料記事の扱いを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "921本のうち要確認7本は3部門の企画にもくじ限定と記録。掲載漏れ4本を原稿に追加",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "承認",
+        "再開": "note更新承認後に3部門のもくじと公開記事の往復を再確認"
+      }
+    },
+    {
+      "id": "DN-1445",
+      "at": "2026-12-15",
+      "task": "土木・コンクリートの結果別案内から診断士の講習と次の学習へ結ぶ",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "土木両級とコンクリート両試験の結果別案内を実装。内部移動は遷移元とリンク先で判別",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番で4記事の無料移動を確認し、2027年2月2日に講習終了後の案内へ更新"
+      }
+    },
+    {
+      "id": "DN-1152",
+      "at": "2026-12-15",
+      "task": "舗装の級別もくじと測量・舗装の専用カードを仕上げる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "舗装もくじ新稿と2級旧字数の注記を用意し、両資格の選択と無料演習を実装。公開URLは未発行",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "承認",
+        "再開": "専用写真確認とnote公開の承認後、発行URLで総合案内・各商品・導線設定を接続"
+      }
+    },
+    {
+      "id": "DN-1237",
+      "at": "2026-12-15",
+      "task": "測量士・士補の分野別ガイドから無料演習と教材見本へ結ぶ",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-17",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "午前3組、士補の手計算2題、午後4分野の比較と解法見本を実装。内部移動と購入先の識別を分離",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番で3区分の次問、商品別クリックを確認し、完了時に28日後の再計測を登録"
+      }
+    },
+    {
+      "id": "DN-0458",
+      "at": "2026-12-15",
+      "task": "舗装施工管理技術者の一般試験（択一）過去問（1級・2級・令和4〜8年）をサイトに載せる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-30",
+      "executor": "codex",
+      "session": "annual-study-1215",
+      "outcome": "updated",
+      "note": "利用者の希望で年度別解説を12月から前倒し制作",
+      "verification": null,
+      "commit": "3e2cab4977a1",
+      "changes": {
+        "時期": "2026-12..2027-04"
+      }
+    },
+    {
+      "id": "DN-0458",
+      "at": "2026-12-15",
+      "task": "舗装施工管理技術者の一般試験（択一）過去問（1級・2級・令和4〜8年）をサイトに載せる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-30",
+      "executor": "codex",
+      "session": "annual-study-1215",
+      "outcome": "blocked",
+      "note": "両級5年の年度別導線と独自解答54問を整備、全問完了と本番確認は未達",
+      "verification": null,
+      "commit": "10cae05a3da5",
+      "changes": {
+        "待ち": "観測",
+        "再開": "未解説446問は根拠を確認した分から追加し、本番反映後に両級5年の表示と全問のQAを確認"
+      }
+    },
+    {
+      "id": "DN-1448",
+      "at": "2026-12-15",
+      "task": "ココナラの出品の更新が必須の選択欄の未選択で弾かれたとき、成功と出さず欄の名前を出す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "公開中の出品の値を変えるため運営者の承認を待つ",
+      "verification": null,
+      "commit": "3ff6e364199d",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が建設部門の添削の対応可能時間帯を承認し、PR 1957 をマージしたとき"
+      }
+    },
+    {
+      "id": "DN-0458",
+      "at": "2026-12-15",
+      "task": "舗装施工管理技術者の一般試験（択一）過去問（1級・2級・令和4〜8年）をサイトに載せる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-30",
+      "executor": "codex",
+      "session": "study-finish-1215",
+      "outcome": "blocked",
+      "note": "全問に論点と根拠を追加、判定保留を採点から除外",
+      "verification": null,
+      "commit": "0612ddc982f2",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番の両級5年の導線を照合し、1級の保留3問は追加根拠が得られたときに再検討"
+      }
     }
   ]
 }

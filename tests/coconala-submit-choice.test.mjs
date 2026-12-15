@@ -73,3 +73,51 @@ test('画像の差し替え判定: 1 枚でも先頭が差し替え前と同じ�
   assert.equal(judgeImageReplace({ beforeFirst: 'old', after: [] }).ok, false);
   assert.equal(judgeImageReplace({ beforeFirst: null, after: ['new'] }).ok, true);
 });
+
+test('更新ボタンを押してもVueの必須チェック欄にエラーが残れば成功ではない', async () => {
+  const { requiredSelectionErrors } = await import('../scripts/lib/coconala-form.mjs');
+  const lines = ['受講形式 必須', '受講形式の選択は必須です', ' 用途の選択は必須です ', '用途の選択は必須です', '平日夜', 'サービスの説明'];
+  assert.deepEqual(requiredSelectionErrors(lines), ['受講形式の選択は必須です', '用途の選択は必須です']);
+  assert.deepEqual(requiredSelectionErrors(['用途 必須', '社会人向け', '初級']), []);
+});
+
+import { readEmptyRequiredGroups } from '../scripts/lib/coconala-form.mjs';
+
+// 実機の作り: fieldset > legend（見出し＋必須）、選択肢は input（checked）か role=checkbox（aria-checked）
+const input = (checked) => ({ checked, getAttribute: () => null });
+const aria = (on) => ({ getAttribute: (n) => (n === 'aria-checked' ? String(on) : null) });
+const group = (head, boxes) => ({ querySelector: () => ({ textContent: head }), querySelectorAll: () => boxes });
+const pageOf = (groups) => ({
+  evaluate: async (fn) => {
+    const saved = globalThis.document;
+    globalThis.document = { querySelectorAll: (sel) => (sel === 'fieldset' ? groups : []) };
+    try { return fn(); } finally { globalThis.document = saved; }
+  },
+});
+
+test('必須の選択欄のうち未選択の欄の名前だけを返す（DN-1448）', async () => {
+  const r = await readEmptyRequiredGroups(pageOf([
+    group('受講形式 必須', [input(false), input(false)]),
+    group('用途 必須', [input(false), input(true)]),
+    group('対応可能時間帯\n必須', [aria(false), aria(true)]),
+    group('事前すり合わせ', [input(false)]),
+  ]));
+  assert.deepEqual(r, { checked: ['受講形式', '用途', '対応可能時間帯'], empty: ['受講形式'] });
+});
+
+test('必須の選択欄が読めない画面は checked が空になる（空欄なしと区別できる）', async () => {
+  assert.deepEqual(await readEmptyRequiredGroups(pageOf([])), { checked: [], empty: [] });
+});
+
+test('更新するを押しても必須の選択エラーが残れば submitForm は ok:false（DN-1448 の再現）', async () => {
+  const page = {
+    getByRole: (_role, { name }) => ({ count: async () => (name === '更新する' ? 1 : 0), first: () => ({ click: async () => {} }) }),
+    evaluate: async () => [],
+    waitForLoadState: async () => {},
+    locator: () => ({ allInnerTexts: async () => ['受講形式 必須\n単発レッスン\n受講形式の選択は必須です'] }),
+    url: () => 'https://coconala.com/mypage/services/1',
+  };
+  const r = await submitForm(page, { commit: true, tag: '[test]' });
+  assert.equal(r.ok, false);
+  assert.deepEqual(r.errors, ['受講形式の選択は必須です']);
+});

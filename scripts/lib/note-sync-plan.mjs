@@ -10,8 +10,10 @@
 //   中断                       … .claude/state/note-update-aborted.json
 // note 上に今カバーが付いているか（画像が消えた等）は公開 API が要るので、CI の check-note-sync が見る。
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, join, relative, sep } from 'node:path';
+import { deliveryCopy, deliveryProblem, matchesDelivery } from './note-delivery-copy.mjs';
+import { syncPriorities } from './note-sync-priority.mjs';
 import { parseNoteArticle } from './note-frontmatter.mjs';
 import { extractBodyImages } from './note-images.mjs';
 import { loadNoteCoverInventory } from './note-cover-inventory.mjs';
@@ -26,9 +28,11 @@ export const SAFE_ABORTS = new Set(['img-settle', 'img-lost', 'pdf-missing', 'co
 
 /** 止まっている理由の語彙。label＝管理画面の表示、action＝直し方（人が読む 1 行）。 */
 export const BLOCKERS = {
+  approval: { label: '原稿の公開承認待ち', action: '承認された原稿だけ publicationHold を削除し、同期の対象と変更点を再確認する' },
   aborted: { label: '前回の更新が途中で止まった', action: 'note の公開ページを確認し、問題なければ note-update-body --sync --article <path> --force-retry --commit' },
   'trial-guard': { label: '会員特典マガジン内の無料記事（公開範囲の指定が要る）', action: '誰でも読めるなら frontmatter に memberTrial: bottom、全文を会員限定にするなら memberTrial: lock を書く' },
   'image-missing': { label: '本文の画像ファイルが手元に無い', action: '画像を記事の img/ に戻す（意図して外すなら本文から画像行を消す）' },
+  'pdf-version': { label: '指定された配布PDFを確認できない', action: '生成設定とDrive台帳のSHA-256を照合し、pdf/ に指定版を復元する。記事直下の旧版は使わない' },
   boundary: { label: '有料境界の基準にする見出しが本文に無い', action: 'frontmatter の paidBoundary に境界の直後に来る H2 の先頭（正規表現）を書く' },
   meta: { label: '価格・有料/無料・有料境界の設定が変わった（note 側で直接変えられた場合を含む）', action: '原稿の価格を正として node scripts/note/note-article-price-sweep.mjs で note へ反映してから同期する' },
 };
@@ -37,16 +41,32 @@ function readAborted(root) {
   try { return JSON.parse(readFileSync(join(root, ABORT_LEDGER), 'utf8')).aborted || []; } catch { return []; }
 }
 
+function driveEntries(root) {
+  try { return JSON.parse(readFileSync(join(root, DRIVE_MANIFEST), 'utf8')).entries || {}; }
+  catch { return {}; }
+}
+
+// 旧版しか手元にない場合も、照合済みの配布版だけを取り寄せる。
+// 同名の未確認ファイルや台帳との不一致があれば本文同期を止める。
+export function deliveryForSync(copy, root, entries) {
+  const path = relative(root, copy.path).split(sep).join('/');
+  const entry = entries[path];
+  if (entry?.group !== 'note-delivery-pdf' || entry.sha256 !== copy.sha256 ||
+      (existsSync(copy.previous) && !matchesDelivery(copy.previous, copy.previousSha256))) {
+    return { pdfVersionProblem: true };
+  }
+  if (!existsSync(copy.path)) return { pdfLocal: false, pdfPending: true, pdfPullPath: path };
+  return { pdfLocal: true, pdfVersionProblem: Boolean(deliveryProblem(copy)) };
+}
+
 /** Drive vault に預けてある配布 PDF がある記事 dir（記事 dir 直下か pdf/ 配下）。 */
-export function drivePdfDirs(root) {
+export function drivePdfDirs(root, entries = driveEntries(root)) {
   const dirs = new Set();
-  try {
-    for (const k of Object.keys(JSON.parse(readFileSync(join(root, DRIVE_MANIFEST), 'utf8')).entries || {})) {
-      if (!/\.pdf$/i.test(k)) continue;
-      const d = dirname(k);
-      dirs.add(d.endsWith('/pdf') ? dirname(d) : d);
-    }
-  } catch { /* 台帳が無ければ原稿と手元だけで判断する */ }
+  for (const k of Object.keys(entries)) {
+    if (!/\.pdf$/i.test(k)) continue;
+    const d = dirname(k);
+    dirs.add(d.endsWith('/pdf') ? dirname(d) : d);
+  }
   return dirs;
 }
 
@@ -68,7 +88,7 @@ function republishReport(root) {
 /**
  * 記事 1 本の状態。純関数（テストから直接呼ぶ）。
  * @param {{ bodyReason: string|null, assetDrift: boolean, tagDrift: boolean, titleDrift?: boolean, metaDrift: boolean, coverReason: string|null,
- *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean,
+ *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean, pdfVersionProblem?: boolean, retryBoundary?: boolean,
  *           memberTrial?: string|null, boundaryMissing?: boolean }} s
  * @returns {{ parts: string[], reasons: object, status: 'synced'|'ready'|'blocked', blocker: string|null, needsPdfPull: boolean }}
  */
@@ -81,26 +101,35 @@ export function classifySync(s) {
   // 題名は原稿の title を note へ上げ直す（本文を触らずタイトル欄だけ差し替えて「更新する」）
   if (s.titleDrift) reasons.title = 'drift';
   const parts = Object.keys(reasons);
+  if (s.publicationHold) return { parts, reasons, status: 'blocked', blocker: 'approval', needsPdfPull: false };
   if (s.metaDrift) return { parts, reasons, status: 'blocked', blocker: 'meta', needsPdfPull: false };
   if (!parts.length) return { parts, reasons, status: 'synced', blocker: null, needsPdfPull: false };
   // 会員特典の公開範囲は frontmatter の memberTrial を書けば解消する（中断台帳は次の成功で消える）
   const trialResolved = s.abort?.reason === 'trial-guard' && s.memberTrial;
-  if (s.abort && !SAFE_ABORTS.has(s.abort.reason) && !trialResolved) {
+  const retryBoundary = s.abort?.reason === 'boundary' && s.retryBoundary;
+  if (s.abort && !SAFE_ABORTS.has(s.abort.reason) && !trialResolved && !retryBoundary) {
     const blocker = s.abort.reason === 'trial-guard' ? 'trial-guard' : s.abort.reason === 'boundary' ? 'boundary' : 'aborted';
     return { parts, reasons, status: 'blocked', blocker, needsPdfPull: false };
   }
   if (reasons.body && s.boundaryMissing) return { parts, reasons, status: 'blocked', blocker: 'boundary', needsPdfPull: false };
   if (reasons.body && s.imageMissing.length) return { parts, reasons, status: 'blocked', blocker: 'image-missing', needsPdfPull: false };
   // PDF を配る記事の本文更新は、live の添付を貼り直すために PDF の実体が手元に要る。Mac の週次は Drive から取り寄せる。
+  if (reasons.body && s.pdfVersionProblem) return { parts, reasons, status: 'blocked', blocker: 'pdf-version', needsPdfPull: false };
   const needsPdfPull = Boolean(reasons.body && s.pdfPending && !s.pdfLocal);
   return { parts, reasons, status: 'ready', blocker: null, needsPdfPull };
+}
+
+export function uniquePaidBoundary(body, paidBoundary) {
+  if (!paidBoundary?.trim()) return false;
+  const heading = new RegExp('^##\\s+(' + paidBoundary + ')');
+  return String(body).split('\n').filter(line => heading.test(line.trim())).length === 1;
 }
 
 /**
  * 公開済み全記事の同期計画。
  * @returns {Promise<{ items: object[], counts: object, design: object }>}
  */
-export async function buildSyncPlan(root = process.cwd()) {
+export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } = {}) {
   const rep = republishReport(root);
   const bodySet = new Map();
   for (const f of rep.driftFiles || []) bodySet.set(f, 'drift');
@@ -116,7 +145,8 @@ export async function buildSyncPlan(root = process.cwd()) {
   const ledger = readLedger();
   const design = designVersions(root);
   const aborted = new Map(readAborted(root).map((a) => [a.noteId, a]));
-  const drivePdf = drivePdfDirs(root);
+  const entries = driveEntries(root);
+  const drivePdf = drivePdfDirs(root, entries);
 
   const items = [];
   for (const t of targets) {
@@ -133,16 +163,24 @@ export async function buildSyncPlan(root = process.cwd()) {
     const imageMissing = bodyReason || asset.has(path)
       ? extractBodyImages(a.body, dirname(join(root, path))).missing.filter((m) => m.includes('ファイル無し'))
       : [];
+    const copy = bodyReason || asset.has(path) ? deliveryCopy(path, root) : null;
+    const pdf = copy ? deliveryForSync(copy, root, entries) : {
+      pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }),
+      pdfLocal: a.localPdfs.length > 0,
+    };
     const c = classifySync({
+      publicationHold: String(a.data.publicationHold) === 'true',
       bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
-      pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }), pdfLocal: a.localPdfs.length > 0,
+      ...pdf,
+      retryBoundary: path === retryBoundaryPath && a.notePricing === 'paid' && uniquePaidBoundary(a.body, a.paidBoundary),
       memberTrial: a.data.memberTrial || null, boundaryMissing: a.notePricing === 'paid' && !hasBoundaryHeading(a.body, a.paidBoundary),
     });
     items.push({
       path, noteId: t.noteId, title: a.data.title || (a.body.match(/^#\s+(.+)$/m) || [])[1] || path,
       exam: path.split('/')[2] || '', pricing: a.notePricing || (a.isPaid ? 'paid' : 'free'), images: a.imageCount,
-      ...c, abort: aborted.get(t.noteId) || null, imageMissing,
+      ...c, ...(c.needsPdfPull && pdf.pdfPullPath ? { pdfPullPath: pdf.pdfPullPath } : {}),
+      abort: aborted.get(t.noteId) || null, imageMissing,
     });
   }
   return { items, counts: countPlan(items), design };
@@ -189,9 +227,15 @@ export function withLiveCovers(plan, liveArticles) {
   return changed;
 }
 
-/** 週次が 1 回に流す順番: 本文を伴わないもの（速い）→ 画像なしの本文 → 画像ありの本文。 */
-export function orderForRun(items) {
+/** 全原稿で売上を照合した後、反映待ちに限って並べる。同点・資料なしなら軽い更新を優先。 */
+export function orderForRun(items, signals, only = null) {
+  const priorities = syncPriorities(items, signals);
   const weight = (i) => (!i.parts.includes('body') ? 0 : i.images ? 2 : 1);
-  return items.filter((i) => i.status === 'ready').sort((a, b) => weight(a) - weight(b) || a.path.localeCompare(b.path));
+  return items.filter(i => i.status === 'ready' && (!only || i.path.startsWith(only)))
+    .map(i => ({ ...i, priority: priorities.get(i) }))
+    .sort((a, b) => b.priority.score - a.priority.score ||
+      (b.priority.directYen ?? 0) - (a.priority.directYen ?? 0) ||
+      (b.priority.pageViews ?? 0) - (a.priority.pageViews ?? 0) ||
+      weight(a) - weight(b) || a.path.localeCompare(b.path))
+    .map((i, index) => ({ ...i, rank: index + 1 }));
 }
-

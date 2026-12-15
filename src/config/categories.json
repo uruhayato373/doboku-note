@@ -453,7 +453,7 @@
     "qualification": "surveying",
     "label": "測量士・測量士補",
     "seoTitle": "測量士・測量士補 過去問一覧｜令和4〜8年度・午前択一と測量士補 計280問の解答と解説",
-    "subtitle": "午前 択一・午後 記述式 対策",
+    "subtitle": "測量士は午前の択一と午後の記述、測量士補は午後の択一",
     "description": "測量士・測量士補試験（国土地理院）の対策。午後記述式の必須No.1と選択No.2〜5（基準点・水準／写真・レーザ／地図編集・GIS／応用測量）の出題傾向と解き方の型、測量士補の択一の勉強法を、測量士の有資格者が令和4〜8年度の公式問題から整理したノート。",
     "variant": "civil",
     "area": "exam",
@@ -504,7 +504,8 @@
     "variant": "civil",
     "area": "exam",
     "groups": [
-      "guide"
+      "guide",
+      "past-exam"
     ],
     "order": 28,
     "layout": {
@@ -512,16 +513,23 @@
       "sort": "concrete",
       "ogpExamKey": "pavement",
       "groupLabels": {
-        "guide": "受験ガイド"
+        "guide": "受験ガイド",
+        "pastExam": "一般試験の年度別解説"
       },
       "groupDescriptions": {
-        "guide": "試験の概要・応用試験の経験記述・選択問題の頻出論点・学習計画"
+        "guide": "試験の概要・応用試験の経験記述・選択問題の頻出論点・学習計画",
+        "pastExam": "1級・2級の公式問題と照らして、各問の判断の根拠を確認できます。解説は当サイト独自のものです。"
       },
       "jumps": [
         {
           "href": "#sec-guide",
           "label": "受験ガイド",
           "goal": "試験を知る"
+        },
+        {
+          "href": "#sec-pastExam",
+          "label": "一般試験",
+          "goal": "年度別に過去問を解く"
         }
       ]
     }

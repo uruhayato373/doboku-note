@@ -90,7 +90,7 @@
       "peakFromWeeks": 6,
       "peakToWeeks": 0,
       "judgmentDaysAfter": 14,
-      "note": "2026-11-17 追加。3〜5 月の谷に買われる。商品は公開済みで、足りないのは集客なので制作の開始は記事・動画の仕込みを指す。販売の実績がまだ無いので、買い場 8 週（annual-roadmap の既定）に合わせた初期値。最初の試験期の売上を見て直す。"
+      "note": "測量士午前の演習と午後の分野選択の案内に使う。週数は仮置き。初回の需要期に資格別の閲覧・販売と受取を見て補正する。"
     },
     {
       "qualification": "assistant-surveyor",
@@ -100,7 +100,7 @@
       "peakFromWeeks": 6,
       "peakToWeeks": 0,
       "judgmentDaysAfter": 14,
-      "note": "2026-12-02 追加（測量士と同日の試験）。3〜5 月の谷に買われる。商品は公開済みで、足りないのは集客なので制作の開始は記事・動画の仕込みを指す。販売の実績がまだ無いので、買い場 8 週（annual-roadmap の既定）に合わせた初期値。最初の試験期の売上を見て直す。"
+      "note": "測量士補の手計算・過去問演習の案内に使う。週数は仮置き。初回の需要期に資格別の閲覧・販売と受取を見て補正する。"
     },
     {
       "qualification": "pavement-1",
@@ -110,7 +110,7 @@
       "peakFromWeeks": 4,
       "peakToWeeks": 0,
       "judgmentDaysAfter": 14,
-      "note": "2026-11-17 追加。技術士の筆記の山と重なるので維持が中心。販売の実績がまだ無いので、買い場 8 週（annual-roadmap の既定）に合わせた初期値。最初の試験期の売上を見て直す。"
+      "note": "1級舗装の一般・応用と経験記述の案内に使う。週数は仮置き。初回の需要期に資格別の閲覧・販売と受取を見て補正する。"
     },
     {
       "qualification": "building-construction-1",
@@ -141,6 +141,76 @@
       "peakToWeeks": 1,
       "judgmentDaysAfter": 14,
       "note": "2026-11-17 追加。受験申込書（業務内容の詳細）の商品（DN-0345・DN-0911）。2〜4 月の谷に買われる見込みで、全部門共通。販売の実績がまだ無いので、買い場 8 週（annual-roadmap の既定）に合わせた初期値。最初の試験期の売上を見て直す。"
+    },
+    {
+      "qualification": "pavement-2",
+      "examEvent": "exam",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。"
+    },
+    {
+      "qualification": "concrete-diagnostician",
+      "examEvent": "exam",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。"
+    },
+    {
+      "qualification": "pe-first-stage",
+      "examEvent": "exam",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。"
+    },
+    {
+      "qualification": "civil-construction-1",
+      "examEvent": "first",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。"
+    },
+    {
+      "qualification": "civil-construction-2",
+      "examEvent": "firstEarly",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。"
+    },
+    {
+      "qualification": "civil-construction-2",
+      "examEvent": "firstLate",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。"
+    },
+    {
+      "qualification": "rccm",
+      "examEvent": "cbtStart",
+      "productionStartWeeks": 12,
+      "ctaSwitchWeeks": 8,
+      "peakFromWeeks": 4,
+      "peakToWeeks": 0,
+      "judgmentDaysAfter": 14,
+      "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。CBT開始後の判定は中間確認とし、終了後に全期間を比較する。"
     }
   ]
 }

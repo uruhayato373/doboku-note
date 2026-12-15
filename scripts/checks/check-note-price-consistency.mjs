@@ -40,6 +40,7 @@
 import { readFileSync, statSync, existsSync, writeSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { previewHashes, previewIssue } from '../lib/note-preview-guard.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as ROOT, NOTE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
@@ -82,6 +83,8 @@ if (!existsSync(absBase)) {
 // 記事を収集して (シリーズ, マガジン) ごとに価格を集計する。
 const byMagazine = new Map(); // magazine -> Map(price -> [relPath])
 const magazineSeries = new Map(); // magazine -> series
+const previewErrors = [];
+const previewsToCheck = new Map(previewHashes);
 const missingTitle = [];
 const missingPrice = [];
 const missingBoundary = [];
@@ -89,6 +92,15 @@ const h1Mismatch = [];
 let publishedCount = 0;
 for (const file of listFiles(absBase, { match: (_p, name) => /^article(-[^/]+)?\.md$/.test(name) })) {
   const src = readFileSync(file, 'utf-8');
+  const path = relative(ROOT, file).replace(/\\/g, '/').normalize('NFC');
+  const digest = previewsToCheck.get(path);
+  if (digest || src.includes('previewOnly')) {
+    previewsToCheck.delete(path);
+    // 部分ステージでも実際にコミットされる内容を検査する。
+    const target = staged ? execFileSync('git', ['show', ':' + path], { cwd: ROOT, encoding: 'utf8' }) : src;
+    const issue = previewIssue(target, digest);
+    if (issue) previewErrors.push(path + ' ' + issue);
+  }
   const fmText = (src.match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || '';
   const published = /^(noteUrl|noteId):[ \t]*["']?[^\s"']+/m.test(fmText);
   const paid = /^notePricing:[ \t]*paid\b/m.test(fmText);
@@ -125,6 +137,8 @@ for (const file of listFiles(absBase, { match: (_p, name) => /^article(-[^/]+)?\
 }
 
 const violations = [];
+for (const path of previewsToCheck.keys()) previewErrors.push(path + ' 登録済みの無料見本がありません');
+if (previewErrors.length) violations.push({ level: 'L0', scope: '無料見本の保護', detail: previewErrors.length + ' 本', majority: null, samples: previewErrors.slice(0, 12) });
 
 // --- L0: 正本の欠落 ---
 if (missingTitle.length) violations.push({ level: 'L0', scope: '公開済みなのに title が無い', detail: `${missingTitle.length} 本`, majority: null, samples: missingTitle.slice(0, 12) });

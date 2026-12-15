@@ -32,6 +32,7 @@
  */
 import { readFileSync, existsSync, writeSync } from 'node:fs';
 import { join } from 'node:path';
+import { attachmentNeedsReview } from '../lib/note-attachments.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { datasetPath, freshnessDays } from '../lib/datasets.mjs';
 
@@ -61,7 +62,7 @@ if (!existsSync(STATE)) {
     out.actions.push('npm run check-note-attachments:live');
   }
   // B. 未解消の欠落。**約束していて未添付**（購入者が受け取れない）と、
-  //    **本文が触れていない未添付**（会員特典など方針判断）は重大度が違うので分けて出す。
+  //    **本文が触れていない添付の期待数未満**（会員特典など方針判断）は重大度が違うので分けて出す。
   //    混ぜると緊急分が埋没し、実際 2026-08-03 の「不足192件」は4日放置された。
   const promised = s.missingPromised || (s.missing || []).filter((m) => m.promises);
   const silent = s.missingSilent || (s.missing || []).filter((m) => m.promises === false);
@@ -69,8 +70,9 @@ if (!existsSync(STATE)) {
   out.scanned.missingSilent = silent.length;
   if (promised.length) {
     out.due = true;
-    out.reasons.push(`**購入者が受け取れない記事が ${promised.length} 本**（本文でPDFを約束しているのにライブに添付が無い・緊急）`);
-    for (const m of promised.slice(0, 10)) out.actions.push(`添付: ${m.noteId} ${m.title ?? ''}`);
+    const review = promised.filter(attachmentNeedsReview);
+    out.reasons.push(`約束したPDFが期待数未満の記録 ${promised.length} 本（うち要照合 ${review.length} 本）。公開済みの添付と版を優先確認`);
+    for (const m of promised.slice(0, 10)) out.actions.push(`${attachmentNeedsReview(m) ? '要照合・追加保留' : '添付候補'}: ${m.noteId} ${m.title ?? ''}`);
     if (promised.length > 10) out.actions.push(`…ほか ${promised.length - 10} 本`);
   }
   if (silent.length) {

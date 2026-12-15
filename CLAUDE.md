@@ -82,7 +82,7 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - コンテンツ編集: 1 記事の修正が完了したら**即 commit**。一時ファイルは `.tmp/` 配下に出す
 
 ### 4. ゴール駆動で実行する
-- タスク着手前に「何が通れば完了か」を定義する。通常は担当 AI が調査→実装→検証まで完結する（[共同開発](.claude/knowledge/reference/codex-division-of-labor.md)）。DN-ID は [claim](.claude/knowledge/reference/todo-lifecycle.md) で二重着手を防ぐ
+- タスク着手前に「何が通れば完了か」を定義する。親が調査・検証・統合を担う（[共同開発](.claude/knowledge/reference/codex-division-of-labor.md)）。DN-ID は [claim](.claude/knowledge/reference/todo-lifecycle.md) で二重着手を防ぐ
 - **UI/SSR 変更**: `curl` で `<main>` + 主要キーワード（土木/技術士）を確認（Lighthouse は SSR 破壊を捉えない）
 - **deploy**: `npm run deploy:main` で昇格する。失敗で止まるので、exit 0 のときだけ「完了」と報告する。exit 1 は失敗、exit 2 は検査不成立（手でつながない）
 - **コンテンツ編集完了条件**: MDX 追加・変更後は `npm run refresh-indexes` を実行してからコミット
@@ -94,11 +94,11 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - **同時起動は原則 3 体まで**・Workflow の並行は 2 本まで。超える規模は分割して順に回す
 - **worktree は複数セッションが並行するときだけ**（§10）。単一セッションでは作らない
 - ルーティング・リトライ・ステータスコード処理など、コードで決定できるものはサブエージェントに委ねない
-- **委任基準**: 「大きく・独立・並列化できる」作業のみ。数回のツールコールで終わる作業・自分のインライン作業の検証だけのための起動はしない（商品品質の `*-writer`↔`*-qa` 分離パイプラインは別物・維持）
-- **モデル／reasoning／fork 範囲は実行時の能力**。プロバイダ固有のルーティング SSOT をリポジトリへ作らない。委任には必要最小限の直近コンテキストまたは `fork_turns: none`
+- **コード変更・レビュー時は自動で [code-handoff](.claude/skills/code-handoff/SKILL.md) を適用**。Codex は独立した実装を Claude Code に委任。小修正は親で完結。その他の委任は大きく独立した作業に限る（商品品質の writer・QA 分離は維持）
+- **モデル／reasoning／fork 範囲は実行時の能力**。設定の複製を避け、委任には最小の抜粋または `fork_turns: none`
 
 ### 6. トークン予算を守る
-- 長時間作業の区切りに `/compact` を提案。セッション引き継ぎは `docs/handoffs/YYYY-MM-DD-{context}.md`（抽出→削除の運用は todo-plans ルール）
+- 親は毎回の最終回答前に [session-handoff](.claude/skills/session-handoff/SKILL.md) で判断・結果・再開条件を端末内に追記し、続きでは関連記録を読む。長時間作業では /compact 前にも保存。共有用 docs/handoffs は todo-plans の抽出・削除規約に従う
 - **応答は簡潔に**: 前置き・但し書きは最小限。着手前に一文で宣言 → 作業中の報告は重要な発見・方針転換のときだけ → 完了時は結論から
 - **書き出すドキュメント**は必要な長さに収める。埋めるための章・同内容の反復・定型の前置きで水増ししない
 
@@ -132,7 +132,7 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - docs/ の `.md` は Obsidian callout 運用（docs-markdown-style.md）。`docs/**` を開くと docs ルールが載る
 
 ### 12. 失敗や不確実性を隠さない
-- 未検証の部分やスキップした処理がある場合は「完了」と言わずに明示する。見つけた不具合をその場で直さないなら同じセッションで `npm run todo:add` で起票し、報告はカード番号で書く
+- 未検証の部分やスキップした処理がある場合は「完了」と言わずに明示する。見つけた不具合をその場で直さないなら同じセッションで `npm run backlog -- file` で起票し、報告はカード番号で書く
 - **deploy 後 500** は Cloudflare API token 期限切れを仮説 1 番に確認（GitHub Secrets で再発行）
 - 計測データに異常がある場合は measurement-incidents.md を先に確認してから結論を出す
 - **自分の失敗の後処理**: 自分の誤り（誤読・誤操作・偽の完了報告）に気づいたら (1) 同一セッション内で自分で修正する（ユーザーへ差し戻さない）(2) 原因を正典へ記録する（外部検証・CLI の罠→measurement-incidents.md／作業規律→memory の feedback）(3) **実行するコマンドと合格条件が特定できるときだけ**機械ゲート化する（§9。回帰テスト付き。特定できないものは記録まで）

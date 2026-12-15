@@ -502,6 +502,31 @@ export function isPublishDone(action, url) {
   return action !== '公開する' || /\/services\/new_open\//.test(url);
 }
 
+// Vue の必須欄エラーには従来のエラー用 class が付かない。入力本文は読まず、
+// 画面に表示された必須欄の選択エラーだけを拾う。
+export function requiredSelectionErrors(lines) {
+  return [...new Set(lines.map(s => s.trim()).filter(s =>
+    /^(受講形式|用途|対応可能時間帯|レベル)の選択は必須です[。！!]?$/.test(s)))];
+}
+
+/**
+ * 見出しに「必須」が付くのに 1 つも選ばれていない選択欄の名前を返す（画面は変えない・DN-1448）。
+ * ココナラは公開後に必須の選択欄を足すことがあり、未選択のままだと別の欄の更新まで弾かれる。
+ * checked=見つけた必須の選択欄の名前。0 件なら画面の作りが変わった疑いがあるので、空欄なしと読まない。
+ * @returns {Promise<{checked:string[], empty:string[]}>}
+ */
+export function readEmptyRequiredGroups(page) {
+  return page.evaluate(() => {
+    const groups = [...document.querySelectorAll('fieldset')].flatMap((set) => {
+      const head = (set.querySelector('legend')?.textContent || '').replace(/\s+/g, ' ').trim();
+      const boxes = [...set.querySelectorAll('input[type="checkbox"], input[type="radio"], [role="checkbox"], [role="radio"]')];
+      if (!/必須/.test(head) || !boxes.length) return [];
+      return [{ name: head.replace(/必須/g, '').trim(), on: boxes.some((b) => b.checked === true || b.getAttribute('aria-checked') === 'true') }];
+    });
+    return { checked: groups.map((g) => g.name), empty: groups.filter((g) => !g.on).map((g) => g.name) };
+  });
+}
+
 export async function submitForm(page, { commit = false, dryRun = false, tag = '[form]' } = {}) {
   const available = await listSubmitButtons(page);
   const choice = chooseSubmitAction({ commit, dryRun, available });
@@ -525,6 +550,8 @@ export async function submitForm(page, { commit = false, dryRun = false, tag = '
     return nodes.map((n) => (n.textContent || '').replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 6);
   });
   // Vue フォームの検証は上の class に当たらず、失敗しても公開画面へ進まない。公開の成功は遷移先で判定する（2026-11-04）。
+  const fields = await page.locator('fieldset').allInnerTexts();
+  err.push(...requiredSelectionErrors(fields.flatMap(text => text.split('\n'))));
   const published = isPublishDone(name, page.url());
   const errors = published ? err : [...err, '公開の完了画面へ進んでいない（必須欄・画像を確認）'];
   return { ok: errors.length === 0, action: name, url: page.url(), errors };

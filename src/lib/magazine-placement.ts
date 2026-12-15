@@ -1167,6 +1167,17 @@ function resolvePlacementRaw(
     return { top: slot('gyosei-pdf', slug, 'top'), inline: [] };
   }
 
+  // 舗装の年度別一般試験（1級・2級の r04〜r08）: 解説は無料で読めるので、同じ級の応用試験の選択問題教材を top に1つだけ置く。
+  const pavementGeneralExam = /^pavement-grade-([12])-r0[4-8]$/.exec(slug);
+  if (pavementGeneralExam) {
+    const magazineId = pavementGeneralExam[1] === '1' ? 'pavement-1-sentaku-hinshutsu' : 'pavement-2-sentaku-hinshutsu';
+    return {
+      scopeNotice: '一般試験の解説はこのページで無料で読めます。以下は同じ級の応用試験で選択問題を練習する方の教材です。',
+      top: slot(magazineId, slug, 'top'),
+      inline: [],
+    };
+  }
+
   // 舗装（2026-10-28 に商品を公開・DN-0899）: 経験記述ガイドは 1級の模範答案集と 2級の模範答案、
   //   選択問題ガイドは頻出論点、全体像・学習計画は 1級の模範答案集を主力に頻出論点を添える。
   if (slug.startsWith('pavement-guide-')) {

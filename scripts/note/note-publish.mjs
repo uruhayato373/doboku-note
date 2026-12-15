@@ -39,7 +39,7 @@
  * 真実源: .claude/knowledge/reference/note-api-verification.md / publish-note/SKILL.md（手順の元）
  * ---------------------------------------------------------------------------
  */
-import { readFileSync, existsSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { join, dirname, basename, resolve, relative, sep } from 'node:path';
 import { recordPublishedHash, recordPublishedTagHash, recordPublishedMetaHash, recordPublishedAssetHash, recordPublishedTitleHash } from '../lib/note-republish-hash.mjs';
@@ -55,6 +55,7 @@ import { launchNoteContext } from '../lib/note-browser.mjs';
 import { stripHtmlComments } from '../lib/strip-markup.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { expectedPdfs } from '../lib/note-attachments.mjs';
 import { listAttachedFiles, countLiveAttachments } from '../lib/note-attach.mjs';
 import { resolvePaidBoundary, pdfAttachmentGate } from '../lib/note-paid-boundary.mjs';
 
@@ -81,6 +82,14 @@ if (!existsSync(articleAbs)) { console.error('article not found: ' + articleAbs)
 const raw = readFileSync(articleAbs, 'utf8');
 const fm = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
 const fmField = (k) => (fm.match(new RegExp('^' + k + ':\\s*(?:"(.*?)"|\'(.*?)\'|(.+?))\\s*$', 'm')) || []).slice(1).find(Boolean) || '';
+if (fmField('previewOnly') === 'true') {
+  console.error('無料見本からは公開できません。非公開保管の原稿を確認してください。');
+  process.exit(1);
+}
+if (fmField('publicationHold') === 'true') {
+  console.error('公開承認待ちの原稿です。承認後に publicationHold を削除してください。');
+  process.exit(1);
+}
 const notePricing = fmField('notePricing');
 const price = parseInt(fmField('price') || '0', 10);
 let body = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n*/, '');
@@ -720,18 +729,18 @@ try {
   //   note の PDF 添付はプラットフォーム機能で markdown に現れない＝「公開した」と
   //   「PDF を配れる状態にした」が別工程。公開だけして添付を忘れても SoT からは分からず、
   //   購入者が代金を払って PDF を受け取れない状態で売れ続ける（1級一次PDF ¥1,980 で発生）。
-  //   記事 dir に PDF があるなら、公開ページの添付を作者として数え、0 件（数えられない）なら非ゼロで終わらせる。
+  //   記事 dir に PDF があるなら、公開ページの添付を作者として数え、不足・計測不能なら非ゼロで終わらせる。
   //   [13] の API 実体検証は添付を見ない（有料エリアの添付は未ログインの API に出ない）。
   if (COMMIT && publishedUrl) {
-    const pdfDirs = [dir, join(dir, 'pdf')].filter((d) => existsSync(d));
-    const pdfs = pdfDirs.flatMap((d) => readdirSync(d).filter((f) => /\.pdf$/i.test(f)).map((f) => join(d, f)));
+    const pdfs = expectedPdfs(articleAbs, { root: ROOT });
     const pubId = (publishedUrl.match(/n[0-9a-f]{12}/) || [])[0] || '';
     const liveCount = pdfs.length && pubId && !sched ? await countLiveAttachments(page, `${NOTE_BASE}/n/${pubId}`) : null;
     const gate = pdfAttachmentGate({ pdfCount: pdfs.length, liveCount });
-    if (pdfs.length) console.log(`[14] PDF 添付の実測: 記事 dir の PDF=${pdfs.length} 公開ページの添付=${liveCount ?? '数えられず'}${sched ? '（予約投稿のため未公開）' : ''}`);
+    if (pdfs.length) console.log(`[14] PDF 添付の実測: 必要な PDF=${pdfs.length} 公開ページの添付=${liveCount ?? '数えられず'}${sched ? '（予約投稿のため未公開）' : ''}`);
     if (!gate.ok) {
       console.error(`\n[14] ★未完成: ${gate.reason}＝この記事は添付まで終えて初めて商品になる★`);
-      for (const p of pdfs) console.error(`  node scripts/note/note-attach-file.mjs --note ${pubId || '<noteId>'} --file "${relative(ROOT, p).replace(/\\/g, '/')}" --commit`);
+      if (liveCount !== 0) console.error('  既存の添付を照合するまで追加しないこと。');
+      else for (const p of pdfs) console.error(`  node scripts/note/note-attach-file.mjs --note ${pubId || '<noteId>'} --file "${relative(ROOT, p).replace(/\\/g, '/')}" --commit`);
       console.error('  添付後の確認: node scripts/checks/check-note-attachments.mjs --live --only ' + (pubId || '<noteId>'));
       process.exitCode = gate.exitCode;
     }

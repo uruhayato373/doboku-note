@@ -90,6 +90,7 @@ import { extractBodyImages, insertImagesAtPlaceholders, insertImagesAfterAnchors
 import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, fetchNoteData, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
 import { publishLive, resolveMemberTrial } from '../lib/note-live-publish.mjs';
 import { attachFileInEditor, listAttachedFiles, resolveLocalFiles } from '../lib/note-attach.mjs';
+import { deliveryCopy, deliveryProblem } from '../lib/note-delivery-copy.mjs';
 import { clearAttachmentLoss, expectedPdfs, isDraftOnlyLoss, publicAttachmentCount } from '../lib/note-attachments.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -270,7 +271,7 @@ function parseArticle(articlePath) {
   if (trial.error) throw new Error(trial.error);
   const suffix = (abs.match(/article(-[^/\\]+)\.md$/) || [])[1] || '';
   const tagsFile = [suffix && join(dirname(abs), `hashtags${suffix}.txt`), join(dirname(abs), 'hashtags.txt')].filter(Boolean).find(existsSync) || null;
-  return { abs, rel: relative(ROOT, abs).split('\\').join('/'), noteId, title, bodyH1, body: tokenBody, images, isPaid, isMembership, boundary, expectedImgs, minFreeChars, memberTrial, trial, tagsFile };
+  return { abs, publicationHold: fmField('publicationHold') === 'true', rel: relative(ROOT, abs).split('\\').join('/'), noteId, title, bodyH1, body: tokenBody, images, isPaid, isMembership, boundary, expectedImgs, minFreeChars, memberTrial, trial, tagsFile };
 }
 
 /**
@@ -530,6 +531,13 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   // 実際に起きた連鎖: note の 1 日 100 件アップロード上限に達して添付復元が失敗 →「保存しない」で
   // 中断したがエディタ側は添付削除済み → 失敗理由を確かめず再実行 → 添付なしで保存され、
   // 購入者が受け取るはずの PDF 3 本が live から消えた。
+  const copy = REATTACH_PDF ? deliveryCopy(abs, ROOT) : null;
+  const problem = deliveryProblem(copy);
+  if (problem) {
+    abortReason = 'pdf-missing';
+    console.error('[FAIL] --reattach-pdf: 本文を変更しません ' + problem);
+    return false;
+  }
   if (REATTACH_PDF && attachedPdfs.length === 0) {
     const dir0 = dirname(abs);
     const hasPdf = [dir0, join(dir0, 'pdf')].some((d) => existsSync(d) && readdirSync(d).some((f) => /\.pdf$/i.test(f)));
@@ -538,7 +546,7 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
       const expected = expectedPdfs(abs, { root: ROOT });
       const { data } = await fetchNoteData(noteId);
       const publishedCount = publicAttachmentCount(data, noteId);
-      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join });
+      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join, copy });
       if (!files.missing.length && isDraftOnlyLoss({ editorCount: 0, expectedCount: expected.length, publishedCount })) {
         toReattach = files.resolved;
         console.log(`[3-pre] --reattach-pdf: 下書きだけ添付が無い（公開版は ${publishedCount} 件）→ 置換後に貼り直す（${toReattach.map((r) => r.base).join(' / ')}）`);
@@ -554,14 +562,14 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   }
   if (attachedPdfs.length && REATTACH_PDF) {
     const dir = dirname(abs);
-    const { resolved, missing, poolSize } = resolveLocalFiles(attachedPdfs, dir, { existsSync, readdirSync, join });
+    const { resolved, missing, poolSize } = resolveLocalFiles(attachedPdfs, dir, { existsSync, readdirSync, join, copy });
     if (missing.length) {
       // **エディタを一切触っていない段階で止まる**（[3a] emptied / [3b] pasted の前）。
       // 汎用の中断理由にすると次回 --force-retry ゲートに掛かり、PDF を用意しても
       // 自動では再開できなくなる（2026-08-25 に実際に詰まった）。img-settle と同じく
       // 「保存前に止まる中断」として区別する。
       abortReason = 'pdf-missing';
-      console.error(`[FAIL] --reattach-pdf: live の添付 ${attachedPdfs.length} 件のうち ${missing.length} 件がローカルに無い → 本文を触らず中断: ${noteId}`);
+      console.error(`[FAIL] --reattach-pdf: live の添付 ${attachedPdfs.length} 件のうち ${missing.length} 件がローカルに無いか一意に決まらない → 本文を触らず中断: ${noteId}`);
       for (const m of missing) console.error(`         見つからない: ${m}（探索: ${dir} と ${dir}/pdf・候補${poolSize}件）`);
       console.error('  復旧: Drive vault から取り寄せる（node scripts/storage/drive-vault-sync.mjs --pull --path <記事dir>/pdf/ --commit）か、spec から再生成する');
       console.error(`         node scripts/note/magazine-to-pdf.mjs --spec <マガジンのフォルダ>/magazine-pdf.json`);
@@ -640,6 +648,13 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   // 4.4 本文画像アップロード（トークン段落 → 実画像）。leftover 残存/失敗は保存せず中断。
   if (images.length) {
     const r = await insertImagesAtPlaceholders(page, images, { tag: '[4.4]' });
+    if (r.interrupted) {
+      abortReason = r.interrupted;
+      const message = abortReason === 'img-lost' ? '挿入した画像がエディタに無い' : '画像が CDN 確定せず';
+      console.error('[4.4] ABORT: ' + message + ' → 後続の置換と保存を中止');
+      await page.screenshot({ path: join(ROOT, '.tmp/nu-' + abortReason + '-' + noteId + '.png') }).catch(() => {});
+      return false;
+    }
     if (r.leftover.length) { console.error(`[4.4] ABORT: 画像トークン残存（${r.leftover.join(' ')}）→ 保存しない`); await page.screenshot({ path: join(ROOT, `.tmp/nu-imgleft-${noteId}.png`) }); return false; }
     if (r.failed.length && !IMG_LENIENT) { console.error(`[4.4] ABORT: 画像挿入に失敗（${r.failed.length}件）→ 保存しない（--img-lenient で続行可）`); await page.screenshot({ path: join(ROOT, `.tmp/nu-imgfail-${noteId}.png`) }); return false; }
     if (!r.settled && !IMG_LENIENT) {
@@ -843,7 +858,10 @@ const articles = loadArticles();
 console.log(`=== note-update-body: ${articles.length} 件 / mode=${COMMIT ? 'COMMIT(ライブ反映)' : 'DRY-RUN(反映しない)'}${SYNC ? ' / 記事単位の同期' : ''} ===`);
 
 // --sync: 記事ごとの反映計画（未反映の部品と、止まっている理由）。--parts: 部品を明示。どちらも無ければ本文だけ。
-const planByPath = SYNC ? new Map((await buildSyncPlan(ROOT)).items.map((i) => [i.path, i])) : null;
+// 本文の有料境界で止まった記事は、著者確認後に明示した単発だけ再判定する。
+const retryBoundaryPath = FORCE_RETRY && ARTICLE_ARG && !LIST_ARG
+  ? relative(ROOT, resolve(ROOT, ARTICLE_ARG)).split('\\').join('/') : undefined;
+const planByPath = SYNC ? new Map((await buildSyncPlan(ROOT, { retryBoundaryPath })).items.map((i) => [i.path, i])) : null;
 const needCover = SYNC || (PARTS_ARG || '').includes('cover');
 const coverTargets = needCover ? new Map((await loadNoteCoverInventory(ROOT)).targets.filter((t) => t.kind === 'article').map((t) => [t.source, t])) : null;
 const design = needCover ? designVersions(ROOT) : null;
@@ -879,6 +897,11 @@ try {
     try {
       abortReason = null; // 前の記事の理由を持ち越さない
       const parsed = parseArticle(artPath);
+      if (parsed.publicationHold) {
+        console.log('[skip] 公開承認待ち', parsed.rel);
+        skipped++;
+        continue;
+      }
       const want = partsFor(parsed.rel);
       if (want.skip) { console.log(`\n[skip] ${parsed.noteId} ${want.skip}: ${parsed.rel}`); skipped++; continue; }
       const sync = { design };
@@ -929,7 +952,8 @@ try {
         break;
       }
       if (result) {
-        clearAbort(parsed.noteId);
+        // 下書きで貼り付けに成功しても、前回の中断を解消した証明にはならない。
+        if (COMMIT) clearAbort(parsed.noteId);
         ok++;
         // フル本文を live 反映できた → 本文・本文画像/PDF（上げ直し・貼り直し済み）のハッシュを in-sync 化（--commit 時のみ）。
         // カバーとタグは updateArticle が API で確かめてから記録する。

@@ -27,8 +27,9 @@
  */
 import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
+import { deliveryCopy, deliveryProblem } from '../lib/note-delivery-copy.mjs';
 import { recordPublishedAssetHash } from '../lib/note-republish-hash.mjs';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listAttachedFiles, countEmbeds, saveAttachmentDraft, countLiveAttachments } from '../lib/note-attach.mjs';
@@ -64,6 +65,11 @@ if (!existsSync(fileAbs)) {
 // 有料境界の見出し regex（H2 innerText 先頭一致）。note-publish と同じ規則:
 // --boundary-regex > 原稿 frontmatter の paidBoundary > 既定「試験問題|予想問題」（DN-1357）。
 const article = findArticleForNote(fileAbs, NOTE);
+const copy = article && deliveryCopy(article.path, ROOT);
+if (copy && basename(fileAbs).normalize('NFC') === copy.name.normalize('NFC')) {
+  const problem = deliveryProblem(copy, fileAbs);
+  if (problem) { console.error('[prep] 添付を中止 ' + problem); process.exit(1); }
+}
 const BOUNDARY = resolvePaidBoundary({ cli: getArg('--boundary-regex') || '', paidBoundary: article ? frontmatterValue(article.raw, 'paidBoundary') : '' });
 console.log(`[prep] 原稿=${article ? article.path : '逆引きできず'} 境界=${BOUNDARY}`);
 console.log(`[prep] note=${NOTE} file=${fileAbs} mode=${COMMIT ? 'COMMIT' : DRAFT_ONLY ? 'DRAFT_ONLY' : 'PROBE'}`);

@@ -1,3 +1,4 @@
+import StudyRoutes from './StudyRoutes';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Breadcrumb from '@/components/ui/Breadcrumb/Breadcrumb';
@@ -185,6 +186,7 @@ export default async function CategoryPage({
               <p className="text-[15px] leading-[1.8] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
             </div>
             <CategoryJumpNav category={slug} />
+            <StudyRoutes category={slug} />
             {hubCtaMobile && (
               // 幅はココナラ・転職バナーとそろえる（src/lib/cta-stack.ts）。360px の中央寄せはタブレット幅で下のココナラ（全幅）とずれた
               <div data-cta-stack className={`zenn-desktop:hidden mt-6 ${CTA_STACK_CLASS}`}>

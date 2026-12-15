@@ -159,7 +159,10 @@ export function singlePublishPlan(root, pubId, now = Date.now()) {
   if (!input.title || input.title.length > 100 || !input.description || input.description.length > 5000 ||
       !input.description.includes(disclosure.authorityNotice) ||
       ![`utm_source=${utm.source}`, `utm_medium=${utm.medium}`, `utm_campaign=${pub.work}`].every(x => input.description.includes(x))) throw new Error('投稿文面・UTM・制作開示が不正');
-  const digest = sha(canonicalJson({ pubId, input, facts, channel, disclosure }));
+  // 投稿後に公開日時だけを付け直したショート（registry retime-short）は、投稿したときの日時で照合する。
+  // marker は投稿済みの動画のタグに入っていて変えられない。日時のほかが変わっていれば下の照合で止まる（DN-1354）
+  const digestInput = pub.delivery && pub.uploadedPublishAt ? { ...input, publishAt: pub.uploadedPublishAt } : input;
+  const digest = sha(canonicalJson({ pubId, input: digestInput, facts, channel, disclosure }));
   const marker = `dn-single-${sha(`${pub.id}:${digest}`).slice(0, 40)}`;
   const snippet = { title: input.title, description: input.description, tags: [...(input.tags ?? []), marker], categoryId: input.categoryId ?? '27', defaultLanguage: 'ja', defaultAudioLanguage: 'ja' };
   if (snippet.tags.some(t => typeof t !== 'string') || snippet.tags.join(',').length > 500) throw new Error('タグが不正または上限超過');

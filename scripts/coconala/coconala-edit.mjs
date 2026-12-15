@@ -25,7 +25,7 @@ import { join } from 'node:path';
 import {
   ROOT, launchContext, waitForLogin, assertAccount, sleep, readCatalog, readListings, writeBackCatalog, resolveImagePath,
 } from '../lib/coconala-session.mjs';
-import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageSlots, readImageKeys, judgeImageReplace, listSubmitButtons, readServiceForm, diffServiceFields } from '../lib/coconala-form.mjs';
+import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageSlots, readImageKeys, judgeImageReplace, listSubmitButtons, readServiceForm, diffServiceFields, readEmptyRequiredGroups } from '../lib/coconala-form.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -124,6 +124,10 @@ try {
   if (!IMAGE_ONLY) {
     const { log, warnings } = await fillServiceForm(page, fields, { tag: '[edit]' });
     log.forEach((l) => console.log('   ', l));
+    const required = await readEmptyRequiredGroups(page);
+    console.log(`[edit] 必須の選択欄: ${required.checked.length} 欄を確認（${required.checked.join('・')}）・未選択 ${required.empty.length} 欄`);
+    if (required.checked.length === 0) warnings.push('必須の選択欄を 1 つも読めない（画面の作りが変わった疑い）');
+    for (const name of required.empty) warnings.push(`必須の選択欄「${name}」が未選択（このままでは保存が弾かれる。値は listings の checkboxGroups に書く）`);
     if (warnings.length) { console.log('[edit] ⚠ warnings:'); warnings.forEach((w) => console.log('    -', w)); }
     if (COMMIT && warnings.length) {
       console.error('[edit] 入力警告があるため更新を中止');

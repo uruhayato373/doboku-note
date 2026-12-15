@@ -5,8 +5,7 @@
 
 ## 原則
 - UI（admin /todo）は SSOT を持たない。表示は backlog.md・todo-claims.json・.claude/plans・dispatch-log からの導出のみ
-- 状態は新台帳へ複製せず導出する。優先順 IN_PROGRESS > THIS_WEEK > THIS_MONTH > PLANNED > BACKLOG
-  （BLOCKED は release 理由の SSOT が無いため未実装。理由の置き場を定義したら追加する）
+- 状態は新台帳へ複製せず導出する。優先順 IN_PROGRESS > BLOCKED > THIS_WEEK > THIS_MONTH > PLANNED > BACKLOG
 - 外部公開・課金・削除・deploy は TODO UI から実行しない。UI のアクションは副作用のないコピーに限定
 
 ## plan が必要な条件（どれか1つ）
@@ -15,26 +14,51 @@ frontmatter は taskId / type: implementation-plan / createdAt / deleteOnComplet
 命名は DN-####-slug（dir型=00-master.md 持ち、無ければ 00-*.md で代用／file型=単一.md）。発見の唯一の実装は scripts/lib/plan-units.mjs。
 
 ## 起票（作業中に見つけたもの）
-- その場で直さない不具合・改善・未確認は、同じセッションで `npm run todo:add -- … --commit` で起票し、報告にカード番号を書く（CLAUDE.md §12）。採番・差し込み・検査・origin/develop への push を 1 コマンドで行い、作業ツリーとブランチに触れない（2026-10-07: 共有 checkout で commit したカードが別セッションのブランチへ載った）
+- その場で直さない不具合・改善・未確認は、同じセッションで `npm run backlog -- file … --commit` で起票し、報告にカード番号を書く（CLAUDE.md §12）。採番・差し込み・検査・origin/develop への push を 1 コマンドで行い、作業ツリーとブランチに触れない（2026-10-07: 共有 checkout で commit したカードが別セッションのブランチへ載った）
 - 最後の報告に未確認・未対応・別途などがあるのに DN-#### が無いと、Stop フック `check-capture` が 1 セッションに 1 回だけ止めて起票を促す。要らないときは「起票不要: 理由」を書く
 
-## claim（実装開始）
-- 実装前に必ず `npm run todo:claim -- DN-#### --owner <name>`。二重 claim は拒否される
-- 選定器（pickTasks）は wip を必ず除外する
-- blocked になったら `todo:release` で解除し、dispatch-log へ id・理由・再開条件を残す
+## 週間計画と日次監視
+
+Claude・Codexともに最新の develop を確認し、`npm run backlog -- status` と `npm run check-weekly-execution` から始める。週次の選定前に翌週を調べるには `npm run check-weekly-execution -- --next`。この時点では翌週分が未記載なら終了コード1になる。
+
+- 期間は週間計画の先頭見出しのISO週。通常は今週、土日は翌週版も許容する。未完了の期限と週末の残りは次の計画にも引き継ぐ。期日のある単発案件は実行タスク・手動キュー・承認待ち・期限確認の表の第1列にID、次の列に出口を書く。条件待ちは実行枠に入れない。
+- 定常運用には検査に出た `revenue-calendar:` から始まる識別子を第1列に一つずつ置く。実施結果は事業記録へ。公開・価格変更・出品再開の許可とは別に扱う。
+- develop の日次監視で、週のずれ・記載漏れ・期日超過・未判定の効果があれば終了コード1、入力不備は2。計画に書くことは完了を意味しない。期日超過は担当と再開条件を確認し、完了の証拠か変更理由を台帳へ残す。効果判定には review を使う。検査のためだけに期日を動かさない。
+
+## 共通コマンド
+
+- 入口は `npm run backlog -- <操作>`。最初に `status` で今日の判断と期日を確認する。全明細は `status --json`、重複確認は `search 語句`、終了後の根拠も含む照会は `show DN-####`。
+- 下表の操作は `<操作> DN-#### --owner 担当名 --session セッション識別子` に引数を足す。既定は変更案の表示。確認後に `--commit` で手元に書く。Gitへの記録は別途行う。新規の `file` だけは従来の起票と同じく `--commit` で origin/develop へ直接積む。
+- 進行中は同じ Git の作業ツリーを合わせて3件まで。担当とセッションが一致しない操作を拒否する。別のクローン同士では予約が共有されないため、着手前に最新の台帳を取り込む。承認・ログイン・観測・外部作業を待つ案件には、具体的な再開条件を必ず付ける。
+
+| 操作 | 追加引数と用途 |
+|---|---|
+| claim | 着手する。判断待ち・条件待ち・開始月が先の案件は着手できない |
+| release | `--reason 理由` で中断。同じ担当の孤立した記録だけを外すときは `--orphan` を足す |
+| wait | `--wait 観測 --resume "集計がそろったとき" --reason 理由` で担当を外して保留 |
+| resume | `--reason 確認根拠` で条件待ちを外す。判断待ちの優先度変更は別途行う |
+| update | `--reason 理由` と `--tier 中`、`--when YYYY-MM`、`--due YYYY-MM-DD` のうち変更するもの。期日の解除は `--due none` |
+| observe | `--reason 観測結果` を本文と履歴に記録 |
+| merge | `--into DN-#### --reason 統合理由 --note 引き継ぐ残件 --confirm-conditions` で別の未着手カードへ移す |
+| drop | 運営者が見送りを決めたときに `--reason 理由 --resume 再検討条件 --confirm-conditions`。統合と見送りの理由は10文字以上 |
+| reopen | 終了済みのIDから別のIDを発行する。`--reason 再発根拠 --title 件名 --tier 中 --domain 管理 --kind 不具合 --body 本文`。最新の develop を取り込み、採番の重複を確認する |
+| done / sweep | 実装は done、既に解決した案件の整理は sweep。両方とも担当登録と下記の完了確認が必要。実装後に評価する案件には `--effect-due YYYY-MM-DD` を加える |
+| review | 判定日以降に `--reason 結論 --verify 計測根拠` を記録する |
+
+直近28日の実装率の分母はその間に起票した未完了と終了済みの合計。分子はそのうち実装まで終えた件数。過去の終了履歴に起票日の欠落がある場合は集計不可とする。効果判定待ちは期間をまたいで表示する。Slackは通知、GitHubは差分と検査結果の確認に使い、作業の状態はこの台帳に集約する。
 
 ## complete（完了）
-- `npm run todo:complete -- DN-#### --confirm-conditions --commit [--verify "..."] [--prevention …]`。dry-run が既定
-- complete の `--commit` は手元の backlog・claims・dispatch-log を書き換えるだけで、git の commit はしない（todo:add の `--commit` と違う）。共有 checkout では claims・dispatch-log に他セッションの未コミット分が混ざるので、HEAD の版に自分のカードの分だけを反映して `git commit -- <パス>` する（2026-10-10・混ぜて commit すると他セッションの claim を勝手に確定させる）
+- `npm run backlog -- done DN-#### --owner 担当名 --session セッション識別子 --confirm-conditions --commit --verify "検証結果" [--prevention …]`。dry-run が既定
+- done の `--commit` は手元の backlog・claims・dispatch-log を書き換えるだけで、git の commit はしない（file の `--commit` と違う）。共有 checkout では claims・dispatch-log に他セッションの未コミット分が混ざるので、HEAD の版に自分のカードの分だけを反映して `git commit -- <パス>` する（2026-10-10・混ぜて commit すると他セッションの claim を勝手に確定させる）
 - `[種類:不具合]` は `--prevention` が必須: `gate:<npm script かパス>`（検査で止める）／`memory:<.claude/memory の名前>`（作業規律）／`doc:<パス>`（正典へ書く）／`none:<理由>`。dispatch-log に kind と prevention を残し、`check-dispatch-log` が欠けを止め、週次レビューが `report-defect-learning` で数える
 - 削除前の検査 `doc-refs`: `docs/` の live 文書（週次スナップショット除く）がその ID を参照していたら止める。閉じると `check-project-task-refs` の dangling-id で CI が赤くなるため、参照を完了扱いへ書き換えてから閉じる
 - 一括で閉じるもの: backlog カード削除・monthly/weekly 行削除・claims 解除・dispatch-log 追記（id/at/task/tier/kind/executor/outcome/plan/commit/verification/prevention）・事後検査（schema+task-plan-links+dispatch-log）
-- plan unit は自動削除しない。受入条件を確認して手で削除し、`check-backlog-schema`・`check-task-plan-links`・`check-dispatch-log`をすべて通して完了とする。planを残した`todo:complete`は事後検査のorphan-planでexit 1になるため、plan削除を`&&`で後続に置かず、別の操作で行う。
+- plan は自動削除しない。受入条件を確認して終了時に整理する。事後検査で孤立した plan が見つかると台帳を復元する。
 - **どれか1つでも失敗したらカードと plan を保持し、完了扱いにしない**
 
 ## dispatch-log
 - 日付キーは `at`（date は禁止・check-dispatch-log が FAIL にする）。id は DN-#### 必須（2026-08-18 以前の11件のみ legacy 許容）
-- outcome は done|swept|blocked|fail|dropped。dropped は運営者がやらないと決めたカードを消した記録で、`node scripts/ops/backlog-edit.mjs --delete DN-#### --drop "理由" --commit` が書く（理由のないまま 3 枚以上消すと check-backlog-schema の removed-cards が止める）
+- outcome の語彙は dispatch-log の _schema に従う。統合先と再発元には ID を残す。旧記録の分類は推定しない。
 - kind=不具合 で outcome=done のエントリは prevention（gate|memory|doc|none と ref）必須（check-dispatch-log が FAIL にする）
 - 台帳外の作業を記録したくなったら、先にカードを起票してから記録する
 

@@ -13,6 +13,8 @@
 //   routine     振り分け先が「定常」（weekly.md の定常運用＝反復作業で、backlog に置かない。todo-standards §1-2）
 //   carried     項目の本文が、削除後も残る週次ファイル（＝最新レビュー＋計画）に同じ文面で残っている
 
+import { CLOSED_OUTCOMES } from './backlog-lib.mjs';
+
 // 前送り（未完了・保留・手動フォロー）を示すマーカー。ヒット＝「backlog へ抽出すべき作業」の疑い。
 // 過検出（＝抽出を促す方向）に倒す設計。誤ブロックは SKIP_HANDOFF_EXTRACT=1 で回避可能。
 export const FORWARD_MARKERS = [
@@ -186,10 +188,10 @@ export function idsFromCards(cards) {
   return new Set(cards.map((c) => c.id).filter(Boolean));
 }
 
-/** dispatch-log.json から閉じた（done / swept / dropped）ID を返す。dropped は運営者がやらないと決めたもので、居場所はその記録 */
+/** dispatch-log.json から閉じた（done / swept / dropped / merged）ID を返す。dropped は運営者がやらないと決めたもので、居場所はその記録 */
 export function completedIdsFromDispatchLog(json) {
   const entries = Array.isArray(json?.entries) ? json.entries : [];
-  return new Set(entries.filter((e) => e && ['done', 'swept', 'dropped'].includes(e.outcome)).map((e) => e.id).filter(Boolean));
+  return new Set(entries.filter((e) => e && CLOSED_OUTCOMES.has(e.outcome)).map((e) => e.id).filter(Boolean));
 }
 
 /** experiments.json から実験 ID を返す。 */

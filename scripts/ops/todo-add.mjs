@@ -53,8 +53,8 @@ export function filingWarnings({ kind, tierEmoji }) {
 }
 
 /** カードの Markdown（行の配列）を組み立てる。値の検査は validateNewCard が行う。 */
-export function buildCard({ id, title, kind, domain, category, when, due, verify, today, body }) {
-  const tags = [category && `[${category}]`, `[領域:${domain}]`, when && `[時期:${when}]`, `[種類:${kind}]`, verify && `[検証:${verify}]`, `[起票:${today}]`, due && `[期日:${due}]`].filter(Boolean);
+export function buildCard({ id, title, kind, domain, category, when, due, wait, resume, verify, today, body }) {
+  const tags = [category && `[${category}]`, `[領域:${domain}]`, when && `[時期:${when}]`, `[種類:${kind}]`, verify && `[検証:${verify}]`, `[起票:${today}]`, due && `[期日:${due}]`, wait && `[待ち:${wait}]`, resume && `[再開:${resume}]`].filter(Boolean);
   return [`### [${id}] ${title}`, `タグ: ${tags.join(' ')}`, '', ...String(body).replace(/\r\n/g, '\n').trim().split('\n')];
 }
 
@@ -90,7 +90,7 @@ export function validateNewCard(before, after, id, tierEmoji, opts) {
  * backlog の中身（current）へカードを 1 枚差し込んだ文書と ID を返す（採番・組み立て・check-backlog-schema と同じ検査）。
  * 検査に落ちたら投げる（transform の中で投げるので push しない）。
  */
-export function addCard(current, { title, tier, kind, domain, category, when, due, verify, body }, { root = ROOT, today = todayJst() } = {}) {
+export function addCard(current, { title, tier, kind, domain, category, when, due, wait, resume, verify, body }, { root = ROOT, today = todayJst() } = {}) {
   const tierEmoji = resolveTier(tier);
   if (!tierEmoji) throw new Error(`重要度が不正: ${tier}`);
   const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
@@ -102,7 +102,7 @@ export function addCard(current, { title, tier, kind, domain, category, when, du
   };
   const r = nextId(current, backlogGitLog({ cwd: root, text: current }));
   if (r.degraded) throw new Error('git の履歴を読めず採番できない（削除済みの番号と衝突しうるので止める）');
-  const cardLines = buildCard({ id: r.next, title: title.trim(), kind, domain, category, when, due, verify, today, body });
+  const cardLines = buildCard({ id: r.next, title: title.trim(), kind, domain, category, when, due, wait, resume, verify, today, body });
   const text = insertCard(current, tierEmoji, cardLines);
   const problems = validateNewCard(current, text, r.next, tierEmoji, opts);
   const cardText = cardLines.join('\n');
@@ -146,7 +146,7 @@ function main() {
   const when = a.when ?? (['🔴', '🟡'].includes(tierEmoji) ? (a.due ? a.due.slice(0, 7) : today.slice(0, 7)) : undefined);
 
   const assemble = (current) => {
-    const { id, text, cardLines } = addCard(current, { title: a.title, tier: a.tier, kind: a.kind, domain: a.domain, category: a.category, when, due: a.due, verify: a.verify, body }, { today });
+    const { id, text, cardLines } = addCard(current, { title: a.title, tier: a.tier, kind: a.kind, domain: a.domain, category: a.category, when, due: a.due, wait: a.wait, resume: a.resume, verify: a.verify, body }, { today });
     const message = [`todo: ${id} を起票する（${a.title.trim()}）`, ...(a.trailers.length ? ['', ...a.trailers] : [])].join('\n') + '\n';
     return { text, message, result: { id, cardLines } };
   };

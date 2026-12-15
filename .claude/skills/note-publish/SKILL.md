@@ -2,19 +2,18 @@
 name: note-publish
 category: social
 description: >
-  note.com の有料記事を Playwright で下書き作成→境界検証→公開する Windows 決定的パブリッシャ。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開".
+  note.com の新規公開と公開済み記事の部分更新を案内する。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開".
 disable-model-invocation: true
 user-invocable: true
 argument-hint: "--article <article.md path> [--commit] [--schedule YYYY-MM-DDTHH:MM]"
 domain: product
 ---
 
-`scripts/note/note-publish.mjs` を駆動し、note 有料記事を**下書き作成→公開**する。`publish-note`（browser-use=Mac・AIエージェント）の **Windows 決定的 Playwright 版**で、`note-magazine-add` と同じ「システム Chrome（`channel:'chrome'`）＋永続プロファイル（`<auth root>/profiles/playwright-note-profile`）＋proxy＋`ignoreHTTPSErrors`」で会社PCの社内プロキシ（TLS傍受）を越える。
+## 新規公開と既存記事の更新
 
-## いつ使うか / どちらを使うか
-
-- **このスキル（Windows可・決定的）**: BK マガジン等の有料記事を Windows から公開する。
-- `publish-note`（browser-use=Mac）: LLM バックエンドが必要で会社PCプロキシでは不可。Mac 専用。
+- 新規の有料記事は `scripts/note/note-publish.mjs` で下書きと境界を検証してから公開する。
+- 公開中の記事の文言修正は noteId と元原稿を照合し、`npm run note-patch-body -- --patches <file>` で保存せずに確認する。依頼範囲だけに `--commit` を付ける。別の下書きや前提不一致は上書きせずに保留する。
+- 終了コードが0でも結果のスキップ・失敗・failedAfterSave を確認する。公開文、リンク先、画像、有料境界、添付を変更前と照合して記事別に記録する。添付が一部ある場合や同名PDFが複数ある場合は、版と必要数を確かめるまで追加しない。
 - **publishing は意図的にユーザー起動限定**（`disable-model-invocation: true`）。エージェントが勝手に公開しない。決定的フローのためサブエージェント化もしない（原則5）。
 
 ## 実行する場所（2026-10-24〜）

@@ -72,6 +72,12 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
           <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span className="flex-1">無料で学ぶ</span><Arrow />
         </Link>
+        {(exam.id === 'pavement' || exam.id === 'surveyor') && (
+          <Link href={exam.siteHref + '#study-path'} data-cta="nav" data-cta-label={'choose-' + exam.id} data-cta-placement="links-hub"
+            className={`${ROW_CLASS} text-sm font-bold text-(--accent)`}>
+            <span className="flex-1">購入済みの教材を除いて選ぶ</span><Arrow />
+          </Link>
+        )}
         {exam.featured && <ProductRow product={exam.featured} image={imageFor(exam.featured.id)} />}
         {exam.noteIndex && (
           <a href={exam.noteIndex.href} target="_blank" rel={externalLinkRel(exam.noteIndex.href)}

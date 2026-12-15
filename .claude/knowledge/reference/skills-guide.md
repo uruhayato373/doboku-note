@@ -18,7 +18,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 ## カテゴリ別クイックリファレンス
 
 <!-- generated:skills:start（npm run build-capability-index が書く。手で直さない） -->
-スキル 99 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
+スキル 101 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
 
 ### コンテンツ制作（authoring）
 
@@ -89,7 +89,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/note-magazine-add` | product | 既存の note 記事を有料マガジンへ収録するブラウザ CLI（差分は API から自動算出・既定 dry-run・実追加は --commit）。Use when user says "マガジンに記事を追加", "完全パックに収録", "マガジン収録". |
 | `/note-magazine-cover` | product | note 有料マガジンの見出し画像を _cover.png から設定するブラウザ CLI（既定 probe・保存は --commit）。Use when user says "noteマガジンのカバーを設定", "マガジン画像が未登録", "/note-magazine-cover". |
 | `/note-magazine-create` | product | note 有料マガジンを note掲載文.txt 駆動で新規作成する（編集は note-edit-magazine）。Use when user says [noteマガジン作成, note有料マガジンを作る, /note-magazine-create]. |
-| `/note-publish` | product | note.com の有料記事を Playwright で下書き作成→境界検証→公開する Windows 決定的パブリッシャ。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開". |
+| `/note-publish` | product | note.com の新規公開と公開済み記事の部分更新を案内する。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開". |
 | `/pe-note-plan` | product | 技術士総監 記述式の note 有料記事・magazine の編集ロードマップ（次に出す記事・順序・価格・バンドル）を提案する企画スキル。Use when user asks to [note 有料記事の企画, note の次の一手, magazine の企画, /pe-note-plan]. |
 | `/publish-ig-bs` | sns | Meta Business Suite を Playwright で操作し、Instagram カルーセル/リールを1パックずつ予約・即時投稿する（IG の唯一の経路・初回は --dry-run）。Use when user says "IG予約投稿", "リール予約". |
 | `/publish-note` | product | browser-use CLI で note エディタを操作し、総監模範論文（有料）または建設部門の無料ファネル記事（--free）を下書き・予約・公開する。Use when user says "note投稿", "note公開", "note下書き作成". |
@@ -105,6 +105,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 |---|---|---|
 | `/asset-route` | ops | Git 外アセットの置き場を「誰が使うか」で決める（サイト配信→public R2・CI→private R2・人/手元→Drive vault）。Use when user asks to [アセットの置き場, R2 か Drive か, 退避先を決める, asset-route]. |
 | `/code-audit` | ops | コードの重複・責務の混在（月次・変更分）と、アトミックデザイン・DDD・依存性逆転の理想形との差（四半期）を、機械検査→Codex→Sonnet の裏取りで監査する。Use when user asks to [コード監査, 設計監査, 冗長なコードを探す, 依存の向きを確認, /code-audit]. |
+| `/code-handoff` | ops | 土木ノートの実装・修正・コードレビューで分業の要否を決め、必要な作業をClaude Codeに渡す。Use when user asks to [実装して, バグ修正, コードレビュー, 分業, /code-handoff]. |
 | `/create-skill` | ops | 新しいスキルの作成ガイドを提供する。Use when user asks to [スキルを作りたい, 新しいスキル, /create-skill]. |
 | `/deploy` | ops | develop→mainブランチ経由でCloudflare Pagesにデプロイする。Use when user asks to [デプロイ, 本番反映, /deploy]. |
 | `/diff-r2` | ops | ローカル `content/site/` と Cloudflare R2 バケット `doboku-note`（prefix `posts/`）の 差分を双方向でレポートする。Use when user asks to [r2の差分, r2とローカルの比較, diff r2, r2 同期確認]. |
@@ -113,6 +114,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/monitor` | ops | Monitor toolでバックグラウンド監視を起動する（dev/mojibake/ci/build/r2/frontmatter/health/mdx-validation）。 Use when user asks to [監視, モニター, monitor, /monitor]. |
 | `/playwright-auth` | ops | Windows・MacのPlaywright認証profileを診断・初回ログイン・状態確認・安全移行する |
 | `/review` | ops | 対象ファイルの種類を判定し、適切なレビュースキルを実行して結果を集約する統一入口。Use when user asks to [レビュー, /review, レビューして, 確認して, チェックして]. |
+| `/session-handoff` | ops | 土木ノートの作業・判断・検証と残件を端末内でセッション別に記録し、次の担当が再開する。Use when user asks to [引き継ぎ, 前回の続き, セッション記録, /session-handoff]. |
 | `/simplify` | ops | 変更中のコード（git diff）の再利用漏れ・過剰設計・無関係な編集・非効率を列挙し、承認の上で最小差分で直す。Use when user asks to [シンプル化, リファクタ, 冗長を削って, /simplify]. |
 | `/sync-r2-images` | ops | R2上の画像をローカルに同期する。Use when user asks to [画像が見えない, R2画像を同期, /sync-r2-images]. |
 
@@ -248,6 +250,8 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 3. `.claude/knowledge/reference/gsc-management.md` の観測・判断ログへ判断を追記（真実源）。performance 側は `/weekly-improve` と直交
 
 ### コードを変更してデプロイしたい
+
+実装・コードレビューの分担と推論量の選択は `/code-handoff`。
 
 1. `npm run dev` — 開発サーバー起動（ポート 3020）
 2. `/review` — 変更のレビュー

@@ -216,19 +216,51 @@ export async function settleUploads(page, target, timeoutMs, tag = '[img]') {
   return { ok: false, confirmed: c.settled, blob: c.blob, missing: c.missing };
 }
 
+// プレースホルダーを上から順に置換する時だけ使う。後続のカードや引用の
+// figure にキャプションを書いたり、blob の差替え中に次の段落を消したりしない。
+const editorSources = page => page.evaluate(() =>
+  Array.from(document.querySelectorAll('[contenteditable=true] img'), img => img.getAttribute('src')));
+
+export async function waitForImageSequence(read, previous, {
+  timeoutMs = Math.max(SETTLE_MIN_MS, SETTLE_PER_IMG_MS), now = Date.now, pause = sleep,
+} = {}) {
+  const target = previous.length + 1;
+  const start = now();
+  let last, missingSince, result;
+  do {
+    const sources = await read();
+    const mismatch = previous.findIndex((src, i) => src !== sources[i]);
+    const lostIndex = mismatch >= 0 ? mismatch : sources.length < target ? previous.length : -1;
+    const current = sources[previous.length];
+    const valid = lostIndex < 0 && sources.length === target && /^https?:\/\//.test(current);
+    result = { ...classifyEditorImages(sources, target), ok: false, lostIndex };
+    if (valid && last === current) return { ...result, ok: true, sources };
+    last = valid ? current : undefined;
+    // ProseMirror 再描画で一時的に img が消える場合に猶予を置く。
+    if (lostIndex >= 0) {
+      result.missing = Math.max(1, result.missing);
+      missingSince ??= now();
+      if (now() - missingSince >= 6000) break;
+    } else missingSince = undefined;
+    await pause(750);
+  } while (now() - start < timeoutMs);
+  return result;
+}
+
 /** 直近挿入 figure のキャプションへ alt を best-effort 入力（失敗は無害）。 */
-async function captionLast(page, alt) {
+async function captionLast(page, alt, imageIndex = null) {
   try {
-    const capBox = await page.evaluate(() => {
-      const figs = document.querySelectorAll('[contenteditable=true] figure');
-      const fig = figs[figs.length - 1];
+    const capBox = await page.evaluate(index => {
+      const fig = index === null
+        ? Array.from(document.querySelectorAll('[contenteditable=true] figure')).at(-1)
+        : document.querySelectorAll('[contenteditable=true] img')[index]?.closest('figure');
       if (!fig) return null;
       const cap = fig.querySelector('figcaption, [contenteditable][data-placeholder], textarea, input');
       if (!cap) return null;
       cap.scrollIntoView({ block: 'center' });
       const rr = cap.getBoundingClientRect();
       return { x: rr.left + rr.width / 2, y: rr.top + rr.height / 2 };
-    });
+    }, imageIndex);
     if (capBox) {
       await page.mouse.click(capBox.x, capBox.y); await sleep(300);
       await page.keyboard.type(alt, { delay: 8 }); await sleep(300);
@@ -239,13 +271,15 @@ async function captionLast(page, alt) {
 
 /**
  * paste 済み本文の各トークン段落を、実画像アップロードに置き換える。
- * 逐次処理（最大 images.length 枚）。1 枚失敗しても続行し failed に記録する。
- * @returns {Promise<{inserted:number, failed:Array<{token:string,reason:string}>, leftover:string[], settled:boolean, settle:{target:number, confirmed:number, blob:number, missing:number}}>}
+ * 取得・選択失敗は failed に記録。アップロード後に画像が消えたり未確定なら後続の置換も中止する。
+ * @returns {Promise<{inserted:number, failed:Array<{token:string,reason:string}>, leftover:string[], settled:boolean, interrupted?:string, settle:{target:number, confirmed:number, blob:number, missing:number}}>}
  */
 export async function insertImagesAtPlaceholders(page, images, { tag = '[img]', captionize = true, uploadMs = 40000 } = {}) {
   let inserted = 0;
   const failed = [];
-  const startImgs = await countEditorImages(page);
+  let sources = await editorSources(page);
+  const startImgs = sources.length;
+  const names = [];
   const tokenPresent = (tk) => page.evaluate((t) => ((document.querySelector('[contenteditable=true]')?.innerText || '').includes(t)), tk);
   const selectToken = (tk) => page.evaluate((t) => {
     const ed = document.querySelector('[contenteditable=true]');
@@ -278,18 +312,33 @@ export async function insertImagesAtPlaceholders(page, images, { tag = '[img]', 
     const up = await uploadAtCaret(page, abs, { uploadMs });
     if (!up.ok) { failed.push({ token, reason: up.reason }); continue; }
 
-    // (e) キャプション（best-effort）
-    if (captionize && alt) await captionLast(page, alt);
+    // (e) 1枚ずつ確定させる。枚数の増加だけでは前の画像との入れ替わりを見逃す。
+    names.push(basename(abs));
     inserted++;
+    const checked = await waitForImageSequence(() => editorSources(page), sources);
+    if (!checked.ok) {
+      const index = checked.lostIndex < 0 ? inserted - 1 : checked.lostIndex - startImgs;
+      const reason = checked.missing ? 'img-lost' : 'img-settle';
+      console.error(tag + ' ' + reason + ' 対象=' + (names[index] || '既存の画像') + ' 操作中=' + token + ' ' + basename(abs));
+      return { inserted, failed, leftover: await listLeftoverTokens(page), settled: false, interrupted: reason,
+        settle: { target: startImgs + inserted, confirmed: checked.settled, blob: checked.blob, missing: checked.missing } };
+    }
+    sources = checked.sources;
+    if (captionize && alt) await captionLast(page, alt, sources.length - 1);
+    console.log(tag + ' 確定 ' + token + ' ' + basename(abs));
   }
 
-  // (f) settle: 挿入した全画像が CDN 確定（src が blob: でない）になるまで待つ。
-  //     保存前に確定していないと live に載らず img 欠落になる（枚数比例の待ち・最低90s）。
-  //     全確定で早期 return するため、遅い記事のみ長く待つ（速い記事のコストは不変）。
+  // 最後のキャプション入力後にも同じ画像が同じ順で残っていることを確認する。
   const target = startImgs + inserted;
-  const settled = await settleUploads(page, target, Math.max(SETTLE_MIN_MS, inserted * SETTLE_PER_IMG_MS), tag);
-
   const leftover = await listLeftoverTokens(page);
+  const finalSources = await editorSources(page);
+  const lost = sources.findIndex((src, i) => src !== finalSources[i]);
+  const counts = classifyEditorImages(finalSources, target);
+  const settled = { ...counts, confirmed: counts.settled, ok: lost < 0 && counts.settled === target && !counts.blob };
+  if (lost >= 0) {
+    settled.missing = Math.max(1, settled.missing);
+    console.error(tag + ' 最終確認で画像が変化 ' + (names[lost - startImgs] || '既存の画像'));
+  }
   console.log(`${tag} 画像挿入: inserted=${inserted}/${images.length} failed=${failed.length} leftover=${leftover.length} 確定=${settled.confirmed}/${target}${settled.ok ? '' : ` blob=${settled.blob} 消失=${settled.missing}`}`);
   if (failed.length) console.log(`${tag} 失敗: ${failed.map((f) => f.reason).join(' / ')}`);
   // settled(boolean) は従来どおり。内訳は settle に足す（中断理由は settleAbortReason(r.settle)）。

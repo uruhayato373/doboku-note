@@ -16,6 +16,7 @@
 import { readdirSync, readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { datasetPath } from './datasets.mjs';
+import { deliveryCopy, matchesDelivery } from './note-delivery-copy.mjs';
 import { PDF_PROMISE_RE } from './note-frontmatter.mjs';
 
 /** 型別 article-II1.md 等を落とさない（`join()` の `\` 区切りに引っかからないようファイル名で判定する）。 */
@@ -37,8 +38,8 @@ function manifestPdfsByDir(root) {
       if (e.group !== 'note-delivery-pdf' || !e.sha256 || typeof e.bytes !== 'number') continue;
       const abs = join(root, logical);
       const d = dirname(abs);
-      if (!byDir.has(d)) byDir.set(d, []);
-      byDir.get(d).push(abs);
+      if (!byDir.has(d)) byDir.set(d, new Map());
+      byDir.get(d).set(abs, e.sha256);
     }
   }
   manifestCache.set(root, byDir);
@@ -48,7 +49,7 @@ function manifestPdfsByDir(root) {
 /** dir 直下の PDF を「ディスク実体 ∪ 退避台帳」で列挙する。 */
 export function pdfsIn(dir, root) {
   const disk = existsSync(dir) ? readdirSync(dir).filter((f) => /\.pdf$/i.test(f)).map((f) => join(dir, f)) : [];
-  return [...new Set([...disk, ...(manifestPdfsByDir(root).get(dir) || [])])];
+  return [...new Set([...disk, ...(manifestPdfsByDir(root).get(dir)?.keys() || [])])];
 }
 
 /** 記事ファイルに対して「添付されているべき PDF」を実体から決める（frontmatter に依存しない）。 */
@@ -66,6 +67,14 @@ export function expectedPdfs(file, { root }) {
   if (!type) {
     const siblingTyped = readdirSync(dir).some((f) => /^article-.+\.md$/.test(f));
     if (siblingTyped) return nested;
+  }
+  // 直下と pdf/ の同名だけではまとめない。旧版の一致を確認した1部だけを置き換える。
+  const copy = deliveryCopy(file, root);
+  if (copy) {
+    const old = manifestPdfsByDir(root).get(dir)?.get(copy.previous);
+    const knownOld = (!old || old === copy.previousSha256) &&
+      (!existsSync(copy.previous) || matchesDelivery(copy.previous, copy.previousSha256));
+    return [...new Set([...here.filter(p => !knownOld || p !== copy.previous), ...nested, copy.path])];
   }
   return [...here, ...nested];
 }
@@ -214,4 +223,17 @@ export function recordAttachmentLoss({ root, noteId, reason, dropped = [] }) {
   } catch (e) {
     return { ok: false, path: lossPath, error: e.message };
   }
+}
+
+// 件数から欠けた分冊や正しい版を特定できない記事は自動復旧しない。
+export function attachmentNeedsReview({ live, want, pdfs }) {
+  if (live !== 0 || !Array.isArray(pdfs) || !pdfs.length || want !== pdfs.length) return true;
+  const names = new Set();
+  for (const path of pdfs) {
+    if (typeof path !== 'string') return true;
+    const name = path.replaceAll('\\', '/').split('/').pop().normalize('NFC').toLowerCase();
+    if (!name.endsWith('.pdf') || names.has(name)) return true;
+    names.add(name);
+  }
+  return false;
 }

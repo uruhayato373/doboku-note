@@ -46,6 +46,11 @@
         "hooks": [
           {
             "type": "command",
+            "command": "node scripts/hooks/session-handoff.mjs hook",
+            "timeout": 5
+          },
+          {
+            "type": "command",
             "command": "node scripts/hooks/agent-hook.mjs check-stray-files"
           },
           {
@@ -84,6 +89,11 @@
     "UserPromptSubmit": [
       {
         "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/hooks/session-handoff.mjs hook",
+            "timeout": 5
+          },
           {
             "type": "command",
             "command": "node scripts/hooks/agent-hook.mjs record-usage",

@@ -30,7 +30,7 @@
  * exit: 0 = 正常終了（対象なし・日次上限待ちは件数を別記）/ 1 = どこかで失敗・要ログイン
  * ---------------------------------------------------------------------------
  *
- * npm run note-sync-routine — note の記事単位の同期。土曜の収集の後段（`weekly-collect` の note-sync 段）が収集用 worktree（`.claude/worktrees/weekly-collect`）で回す。`scripts/note/note-sync-routine.mjs` が、反映計画の順に最大 200 記事（土曜の段は `--max 50 --deadline-min 270`）を `note-update-body --sync` で 1 記事 1 回更新し（配布 PDF は Drive から取り寄せる）、マガジンのカバーも登録して、台帳・実行記録（`data/note/sync-log.json`）・R2・Drive を更新して develop へ push する。日次添付上限 90・締め切り（`--deadline-min`。実測の 1 記事あたりの時間から終わる分だけ更新する）・Drive が読めない（取り寄せが 3 件続けて失敗し、再起動しても続く。PDF の要る記事だけ）分は deferred として次回へ保留する。画像の挿入・エディタの読み込みの一時的な失敗は単発で 1 回だけやり直す。SIGTERM を受けたら次の記事を始めずに記録して終わる（2026-10-24 は 180 分で打ち切られて記録も残らなかった）。前提は note にログイン済みのプロファイル。計画だけ見るなら `npm run note-sync-routine -- --dry-run`（どの checkout でも可）。本番はブランチに乗った HEAD では拒否するので、運営者が端末で取り直すときは収集用 worktree で `node scripts/ops/weekly-collect.mjs --only note-sync`。試験直前に 1 資格だけ先に流すなら収集用 worktree で `node scripts/note/note-sync-routine.mjs --only 'content/note/1級・2級土木/1級土木/'`（同じ手順・マガジンのカバーは触らない）。マガジンのカバーだけなら `--magazines-only`（記事は読まない）。マガジンは記事の連続失敗では止めず、止めるのはログイン切れだけ（account ゲートの exit 2 は同じ誌を 1 回だけやり直し、2 回続けて 2 のときだけ止める。DN-0568）。手で `note-update-body --list` を流さない（PDF 取り寄せ・台帳 push・二重起動の防止を通らない）。罠: 見た目を変えたら `note-cover-tokens.json` の `designVersion` を上げないとカバーは再登録されない。上げると全件が数週に分けて登録し直される。
+ * npm run note-sync-routine — note の記事単位の同期。土曜の収集の後段（`weekly-collect` の note-sync 段）が収集用 worktree（`.claude/worktrees/weekly-collect`）で回す。`scripts/note/note-sync-routine.mjs` が、直近90日の単品販売額とマガジンの均等配分額の合計が高い順に最大 200 記事（土曜の段は `--max 50 --deadline-min 270`）を `note-update-body --sync` で 1 記事 1 回更新し（配布 PDF は Drive から取り寄せる）、マガジンのカバーも登録して、台帳・実行記録（`data/note/sync-log.json`）・R2・Drive を更新して develop へ push する。日次添付上限 90・締め切り（`--deadline-min`。実測の 1 記事あたりの時間から終わる分だけ更新する）・Drive が読めない（取り寄せが 3 件続けて失敗し、再起動しても続く。PDF の要る記事だけ）分は deferred として次回へ保留する。画像の挿入・エディタの読み込みの一時的な失敗は単発で 1 回だけやり直す。SIGTERM を受けたら次の記事を始めずに記録して終わる（2026-10-24 は 180 分で打ち切られて記録も残らなかった）。前提は note にログイン済みのプロファイル。計画だけ見るなら `npm run note-sync-routine -- --dry-run`（どの checkout でも可）。本番はブランチに乗った HEAD では拒否するので、運営者が端末で取り直すときは収集用 worktree で `node scripts/ops/weekly-collect.mjs --only note-sync`。試験直前に 1 資格だけ先に流すなら収集用 worktree で `node scripts/note/note-sync-routine.mjs --only 'content/note/1級・2級土木/1級土木/'`（同じ手順・マガジンのカバーは触らない）。マガジンのカバーだけなら `--magazines-only`（記事は読まない）。マガジンは記事の連続失敗では止めず、止めるのはログイン切れだけ（account ゲートの exit 2 は同じ誌を 1 回だけやり直し、2 回続けて 2 のときだけ止める。DN-0568）。手で `note-update-body --list` を流さない（PDF 取り寄せ・台帳 push・二重起動の防止を通らない）。罠: 見た目を変えたら `note-cover-tokens.json` の `designVersion` を上げないとカバーは再登録されない。上げると全件が数週に分けて登録し直される。
  */
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -43,6 +43,7 @@ import {
   designVersions, fetchLiveArticles, fetchLiveMagazines, planCoverWork, readLedger, recordCover, sameImage, writeLedger,
 } from '../lib/note-cover-live.mjs';
 import { buildSyncPlan, countPlan, orderForRun, withLiveCovers } from '../lib/note-sync-plan.mjs';
+import { readSyncSignals } from '../lib/note-sync-priority.mjs';
 import { classifyNoteSyncRun } from '../lib/note-sync-results.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { NOTE_CREATOR } from '../lib/site-identity.mjs';
@@ -123,7 +124,7 @@ function restartDrive() {
   spawnSync('sleep', ['60']);
 }
 
-const pullPdf = (item) => node(['scripts/storage/drive-vault-sync.mjs', '--pull', '--path', `${dirname(item.path)}/`, '--commit'], null, PULL_TIMEOUT_MS);
+const pullPdf = (item) => node(['scripts/storage/drive-vault-sync.mjs', '--pull', '--path', item.pdfPullPath || `${dirname(item.path)}/`, '--commit'], null, PULL_TIMEOUT_MS);
 const pullWhy = (out) => out.split('\n').filter((l) => /FAIL|vault に無い|コピー失敗|台帳と違う|マウント|打ち切り|ETIMEDOUT/.test(l)).slice(0, 2).join(' / ').trim().slice(0, 300);
 
 /** 1 つの記事一覧を note-update-body に渡し、かかった時間と出力を返す */
@@ -136,7 +137,8 @@ function runUpdate(chunk) {
   return { ...run, ms: Date.now() - t0 };
 }
 
-async function syncArticles(items) {
+async function syncArticles(planned) {
+  const items = planned.slice();
   const updated = []; const failed = []; const deferred = []; let attempted = 0;
   const defer = (list, reason) => deferred.push(...list.map((item) => ({ path: item.path, parts: item.parts, reason })));
   // 1 記事あたりの見込みは、この実行で更新を試みた記事数と note-update-body にかかった時間から出す
@@ -185,13 +187,21 @@ async function syncArticles(items) {
     }
     if (!chunk.length) continue;
     const run = runUpdate(chunk);
-    spentMs += run.ms; tried += chunk.length;
+    spentMs += run.ms;
     if (run.status === 2) { // account gate（dobokunote 未ログイン）
       problems.push('note にログインできていない（account gate で停止）');
       notify('note のログインが切れています。同期を止めました');
       return { updated, failed, deferred, attempted, stopped: true, loggedOut: true };
     }
     const results = classifyNoteSyncRun(chunk, run.out);
+    tried += chunk.length - results.remaining.length;
+    if (results.remaining.length) {
+      // 中断した本人を含めず、締切・Drive・ログインの検査を次の塊でも通す。
+      const finished = slice.filter(item => !results.remaining.includes(item));
+      items.splice(i - slice.length, slice.length, ...finished, ...results.remaining);
+      i -= results.remaining.length;
+      console.log(TAG + ' 時間切れ後の未着手 ' + results.remaining.length + ' 件を次の処理に戻した');
+    }
     updated.push(...results.updated); deferred.push(...results.deferred);
     attempted += results.attempted;
     // 画像の挿入・エディタの読み込みの一時的な失敗は、単発で 1 回だけ流し直す（note-update-body の案内どおり）
@@ -300,11 +310,11 @@ const design = designVersions(ROOT);
 // --only のときは対象の記事だけを note から読む（全件の読み込みは週次の全件同期だけでよい）。
 // 全件だと約 900 件 × 250ms 待ち＋会社 PC のプロキシで 10 分超かかり、40 本の反映が始まらなかった（2026-10-07）。
 // 集計（counts）と実行記録の plan も対象の範囲だけになる（記録には only を残す）。
-if (ONLY) plan.items = plan.items.filter((i) => i.path.startsWith(ONLY));
+const scope = ONLY ? plan.items.filter(i => i.path.startsWith(ONLY)) : plan.items;
 const liveArticles = MAGAZINES_ONLY ? {} : await fetchLiveArticles(ONLY ? targets.filter((t) => t.key.startsWith(ONLY)) : targets);
 withLiveCovers(plan, liveArticles);
-const counts = countPlan(plan.items);
-const articles = orderForRun(plan.items).slice(0, MAX);
+const counts = countPlan(scope);
+const articles = MAGAZINES_ONLY ? [] : orderForRun(plan.items, readSyncSignals(ROOT), ONLY).slice(0, MAX);
 const ledger = readLedger();
 // --only はマガジンのカバーを触らないので、マガジンの一覧も読まない
 const liveMagazines = ONLY ? {} : await fetchLiveMagazines(ROOT, targets, ledger);
@@ -313,7 +323,7 @@ console.log(`${TAG} 記事${ONLY ? `（${ONLY} の範囲）` : ''}: 反映済み
 console.log(`${TAG} 部品: ${JSON.stringify(counts.parts)} / PDF 取り寄せ ${counts.pdfPull} / マガジン 要登録 ${magPlan.pending.length}・保留 ${magPlan.hold.length}`);
 
 if (DRY) {
-  for (const x of articles.slice(0, 30)) console.log(`  - ${x.path}（${x.parts.join('・')}${x.needsPdfPull ? '・PDF 取り寄せ' : ''}）`);
+  for (const x of articles.slice(0, 30)) console.log(`  #${x.rank} ${x.path}（単品 ${x.priority.directYen ?? "—"}・マガジン按分 ${x.priority.magazineShareYen ?? "—"}・前月PV ${x.priority.pageViews ?? "—"}・${x.parts.join('・')}${x.needsPdfPull ? '・PDF 取り寄せ' : ''}）`);
   process.exit(0);
 }
 
