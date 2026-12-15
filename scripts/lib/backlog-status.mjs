@@ -1,3 +1,4 @@
+import { recentSales } from './backlog-sales.mjs';
 /** 週次・管理画面・CLI 共通の集計。過去の終了理由は推測しない。 */
 import { CLOSED_OUTCOMES, parseBacklog, pickTasks, WIP_LIMIT } from './backlog-lib.mjs';
 import { buildGate } from './backlog-gate.mjs';
@@ -9,7 +10,7 @@ export function backlogStatus(text, entries, today) {
   const cards = parseBacklog(text);
   if (!cards.length || cards.some(c => !c.id) || !Array.isArray(entries)) throw new Error('台帳を取得できません');
   const { weekly } = buildGate(text, today);
-  const picked = pickTasks(cards, { month: today.slice(0, 7), limit: cards.length });
+  const picked = pickTasks(cards, { today, sold: recentSales(today), month: today.slice(0, 7), limit: cards.length });
   const queue = cards.filter(c => c.tier !== 'hold' && !c.wip && !c.wait && !picked.later.includes(c));
   const recent = entries.filter(e => age(e.at, today) >= 0 && age(e.at, today) < 28);
   const outcomes = (key) => recent.filter(e => e.outcome === key);
@@ -29,6 +30,7 @@ export function backlogStatus(text, entries, today) {
   const tracked = started.length + open.length;
   return {
     today, total: cards.length, limit: WIP_LIMIT, wip: cards.filter(c => c.wip).map(brief),
+    recommendations: picked.run.slice(0, 5).map(c => ({ ...brief(c), priority: c.priority })),
     ready: queue.length, aged: aged.sort(compare).map(brief), waiting: picked.waiting.sort(compare).map(brief),
     hold: picked.holdTotal, later: picked.laterTotal, decisions: decisions.map(brief),
     due: cards.filter(c => dueIds.has(c.id)).sort(compare).map(brief),

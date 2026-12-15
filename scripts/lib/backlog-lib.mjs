@@ -1,3 +1,4 @@
+import { priorityFor } from './backlog-priority.mjs';
 /**
  * backlog-lib.mjs
  * ---------------------------------------------------------------------------
@@ -75,7 +76,7 @@ export const CANONICAL_CATEGORIES = [
  */
 export const KINDS = ['不具合', '改善', '意思決定', '制作', '定期'];
 
-/** 選定で最優先にする種類。「今も損失が出ている」ものを tier より先に出す。 */
+/** 現に損失がある不具合を加点。高優先の不具合は最優先。 */
 export const DEFECT_KIND = '不具合';
 
 /** タグ行の kv キー → カード側のフィールド名（[実行:] は 2026-08-26 廃止＝unknownKeys 行き） */
@@ -292,7 +293,7 @@ export function findOrphanHeadings(text) {
 /**
  * 選定。コードで決定しモデルに委ねない（CLAUDE.md §5）。
  * @param {Array} cards parseBacklog の出力
- * @param {{limit?:number, classifyLimit?:number, month?:string}} opts
+ * @param {{limit?:number, classifyLimit?:number, month?:string, today?:string, sold?:Set<string>}} opts
  */
 export function pickTasks(cards, opts = {}) {
   const limit = opts.limit ?? 2;
@@ -300,11 +301,15 @@ export function pickTasks(cards, opts = {}) {
 
   const byTier = (a, b) => (TIER_ORDER[a.tier] ?? 9) - (TIER_ORDER[b.tier] ?? 9) || a.line - b.line;
 
-  // 実行候補の順序: 不具合が第1キー、tier は第2キー。
-  // tier がもはや不具合の緊急度を表していない（26 件中 5 件が 🟢＝時期未定に沈む）ため、
-  // 壊れているものを先に出す。種類未付与は不具合として扱わない（移行中に順序を壊さないため）。
-  const byKindThenTier = (a, b) =>
-    (a.kind === DEFECT_KIND ? 0 : 1) - (b.kind === DEFECT_KIND ? 0 : 1) || byTier(a, b);
+  const byPriority = (a, b) =>
+    a.priority.lane - b.priority.lane ||
+    (a.priority.lane === 1 ? a.due.localeCompare(b.due) : 0) ||
+    b.priority.score - a.priority.score ||
+    Number(b.kind === DEFECT_KIND) - Number(a.kind === DEFECT_KIND) ||
+    (TIER_ORDER[a.tier] ?? 9) - (TIER_ORDER[b.tier] ?? 9) ||
+    (a.due ?? '9999').localeCompare(b.due ?? '9999') ||
+    (a.filed ?? '9999').localeCompare(b.filed ?? '9999') ||
+    (a.id ?? '').localeCompare(b.id ?? '') || a.line - b.line;
 
   // wip（[進行中]）は hold と同じ扱い＝自動選定バケットから外し、専用カウンタで数える
   // （DN-0093 批判的レビュー課題3: 選定器が wip を除外せず、複数セッション・Codex との
@@ -318,7 +323,7 @@ export function pickTasks(cards, opts = {}) {
   // 実行候補: hold・wip・開始月が先のもの以外の全カード（判断待ち／作業中は自動選定しない）。
   // 旧 [実行:] 軸（誰が完了まで持てるか）は 2026-08-26 に廃止。単独で回せるかの判断は
   // 選定側のモデルが本文を読んで行う（タグに凍結すると陳腐化するため）。
-  const runnable = cards.filter(isAuto).sort(byKindThenTier);
+  const runnable = cards.filter(isAuto).map(c => ({ ...c, priority: priorityFor(c, opts) })).sort(byPriority);
 
   const holdTotal = cards.filter((c) => c.tier === 'hold' && !c.wait).length;
   const wip = cards.filter((c) => c.tier !== 'hold' && c.wip).sort(byTier);
@@ -338,7 +343,7 @@ export function pickTasks(cards, opts = {}) {
 
   return {
     total: cards.length,
-    order: 'kind-then-tier',
+    order: 'critical-due-value-per-effort',
     run: wipTotal >= WIP_LIMIT ? [] : runnable.slice(0, limit),
     waiting, waitingTotal: waiting.length, wipLimit: WIP_LIMIT,
     runnableTotal: runnable.length,

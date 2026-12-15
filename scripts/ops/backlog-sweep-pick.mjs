@@ -11,9 +11,7 @@
  *   node scripts/ops/backlog-sweep-pick.mjs --classify 0    # 分類待ちを出さない
  *
  * 選定規則:
- *   - **`[種類:不具合]` が第1キー、tier 🔴 → 🟡 → 🟢 が第2キー**（2026-08-18〜）。
- *     tier がもはや不具合の緊急度を表していない（不具合 26 件中 5 件が 🟢＝時期未定に沈む）
- *     ため、壊れているものを先に出す。種類未付与は不具合として扱わない
+ *   - 緊急不具合 → 期限7日以内 → 収益寄与と工数の比。根拠は priority に出す。
  *   - **🟣 判断待ちは自動選定しない**（ユーザー判断が要る）
  *   - `[進行中]` は自動選定しない（別セッション・Codex との競合防止）
  *   - 開始月が来月以降のカードも候補から外す。**単独で回せるか（ユーザーの手・対話が要るか）は選定側の
@@ -26,6 +24,8 @@
  */
 import { readFileSync, existsSync, writeSync } from 'node:fs';
 import { join } from 'node:path';
+import { recentSales } from '../lib/backlog-sales.mjs';
+import { describePriority } from '../lib/backlog-priority.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { parseBacklog, findOrphanHeadings, pickTasks } from '../lib/backlog-lib.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -58,7 +58,8 @@ if (!cards.length) {
   process.exit(2);
 }
 
-const r = pickTasks(cards, { limit, classifyLimit, month: todayJst().slice(0, 7) });
+const today = todayJst();
+const r = pickTasks(cards, { limit, classifyLimit, today, sold: recentSales(today), month: today.slice(0, 7) });
 
 // 5 バケットが総数を分割していないなら、どこかのカードが数え漏れ／二重計上されている。
 // 「実行可能 N 件」を信じて回す運用なので、合計が合わない状態を緑にしない（§9）。
@@ -86,7 +87,7 @@ const payload = {
   kindCount: r.kindCount,
   kindMissingTotal: r.kindMissingTotal,
   needsTagTotal: r.needsTagTotal,
-  run: r.run.map((c) => ({ id: c.id, when: c.when, due: c.due, line: c.line, tier: c.tier, kind: c.kind, title: c.title, category: c.category, verify: c.verify, codex: c.codex })),
+  run: r.run.map((c) => ({ id: c.id, priority: c.priority, when: c.when, due: c.due, line: c.line, tier: c.tier, kind: c.kind, title: c.title, category: c.category, verify: c.verify, codex: c.codex })),
   classify: r.classify.map((c) => ({ id: c.id, when: c.when, due: c.due, line: c.line, tier: c.tier, kind: c.kind, title: c.title, category: c.category, missing: c.missing })),
   defects: r.defects.map((c) => ({ id: c.id, when: c.when, due: c.due, line: c.line, tier: c.tier, title: c.title })),
   sunkDefects: r.sunkDefects.map((c) => ({ id: c.id, when: c.when, due: c.due, line: c.line, tier: c.tier, title: c.title })),
@@ -117,8 +118,8 @@ if (r.sunkDefects.length) {
 }
 
 if (r.run.length) {
-  console.log(`\n▼ 実行候補 ${r.run.length} 件（順序: 不具合 → tier）`);
-  for (const c of r.run) console.log(`  ${c.id} L${c.line} [${c.tier}]${c.kind ? `[${c.kind}]` : ''} ${c.title}${c.verify ? `  → 検証: ${c.verify}` : ''}`);
+  console.log(`\n▼ 実行候補 ${r.run.length} 件（緊急不具合 → 期限7日以内 → 収益寄与と工数の比）`);
+  for (const c of r.run) console.log(`  ${c.id} L${c.line} [${c.tier}]${c.kind ? `[${c.kind}]` : ''} ${c.title}　${describePriority(c.priority)}${c.verify ? `  → 検証: ${c.verify}` : ''}`);
 } else if (r.runnableTotal === 0 && (r.holdTotal > 0 || r.wipTotal > 0 || r.laterTotal > 0 || r.waitingTotal > 0)) {
   console.log(`\n▼ 実行候補なし — ただし backlog は空ではない（判断待ち ${r.holdTotal} / 進行中 ${r.wipTotal} / 開始前 ${r.laterTotal} / 条件待ち ${r.waitingTotal}）。`);
 }
