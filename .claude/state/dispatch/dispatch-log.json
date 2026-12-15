@@ -13292,6 +13292,60 @@
       "note": "本番 ecef71008 で無料演習、級別計画、測量8商品と舗装5商品の選択・既購入除外を確認。既刊の更新と新しいもくじの公開は保留。",
       "verification": null,
       "commit": "92d3af7f0866"
+    },
+    {
+      "id": "DN-1459",
+      "at": "2026-12-16",
+      "task": "同じ日付と課題名の別操作が履歴の統合時に消える不具合を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "内容全体で同一性を判定する修正と回帰テスト。過去のマージ1065件の再生で欠落0",
+      "verification": null,
+      "commit": "65feb2e5924a",
+      "changes": {
+        "待ち": "承認",
+        "再開": "PR 1960 をマージしたとき"
+      }
+    },
+    {
+      "id": "DN-1452",
+      "at": "2026-12-16",
+      "task": "教材の見本生成と購入者向け本文の再編集をテストする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "見本の生成と混入検査、往復テスト10件、復旧手順を作成",
+      "verification": null,
+      "commit": "65feb2e5924a",
+      "changes": {
+        "待ち": "承認",
+        "再開": "PR 1961 をマージしたとき"
+      }
+    },
+    {
+      "id": "DN-1460",
+      "at": "2026-12-16",
+      "task": "測量教材の無料見本と収録範囲を照合し、案内の可否を決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "推奨は4本とも単品。運営者の承認待ち",
+      "verification": null,
+      "commit": "65feb2e5924a",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が新作4本の価格と収録範囲を承認したとき"
+      }
     }
   ]
 }
