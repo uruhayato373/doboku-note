@@ -97813,6 +97813,19 @@
       "width": 1200,
       "height": 630,
       "srcHash": "d5b8371084d207a9"
+    },
+    "content/site/surveyor/guide-start-study/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/surveyor/guide-start-study/ogp.png",
+      "sha256": "f83d165af2d95da99b0b371f4ccdd6293af38cef94c2a5ee1b263b22d4b6783b",
+      "bytes": 58249,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-15T13:40:43.934Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "cf1ef69d2e00be36"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
