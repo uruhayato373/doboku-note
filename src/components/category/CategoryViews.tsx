@@ -103,7 +103,7 @@ export function CivilConstructionView({ category, groups, sectionBreaks = [] }: 
 export function ConcreteView({ groups, sectionBreaks = [] }: { groups: DocGroup[]; sectionBreaks?: ReactNode[] }) {
   const guideGroup = groups.find(g => g.key === 'guide');
   const textbookGroup = groups.find(g => g.key === 'textbook');
-  const primaryGroup = groups.find(g => g.key === 'primary');
+  const examGroups = groups.filter(g => (['pastExam', 'primary', 'secondary'].includes(g.key)) && g.docs.length);
   // 共用 View なので category は実データ（各記事の category は同一）から取る
   const category = groups.flatMap(g => g.docs)[0]?.category ?? '';
   const thumbnails = true;
@@ -121,11 +121,11 @@ export function ConcreteView({ groups, sectionBreaks = [] }: { groups: DocGroup[
           <CurriculumList blocks={chapters} numbered thumbnails={thumbnails} />
         </CurriculumSection>
       )}
-      {primaryGroup && primaryGroup.docs.length > 0 && (
-        <CurriculumSection id="primary" title={primaryGroup.title} description={primaryGroup.description} count={primaryGroup.docs.length}>
-          <CurriculumList blocks={[{ docs: primaryGroup.docs }]} numbered thumbnails={thumbnails} />
+      {examGroups.map(group => (
+        <CurriculumSection key={group.key} id={group.key} title={group.title} description={group.description} count={group.docs.length}>
+          <CurriculumList blocks={[{ docs: group.docs }]} numbered thumbnails={thumbnails} />
         </CurriculumSection>
-      )}
+      ))}
       {sectionBreaks[1]}
     </>
   );

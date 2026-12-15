@@ -1,0 +1,78 @@
+import Link from 'next/link';
+import catalog from '../../../config/products.json';
+import calendar from '../../../config/exam-calendar.json';
+import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magazines';
+import { examDayEndUtcMs, examDayStartUtcMs } from '@/lib/exam-dates';
+import { partsOf, type Offer } from '@/lib/study-selection';
+import StudyPicker, { ApplicationNotice, type StudyGoal } from './StudyPicker';
+import PavementPractice from './PavementPractice';
+
+const rows = new Map(catalog.products.map(p => [p.id, p]));
+const surveyGoals: StudyGoal[] = [
+  { label: '士補｜紙で過去問を解く', parts: ['assistant-surveyor-pdf'], help: '測量士補の択一式を年度ごとに印刷できます。' },
+  { label: '士補｜一問一答で復習', parts: ['assistant-surveyor-anki-note'], help: '通勤中など、短い時間で用語を確認したい方向けです。' },
+  { label: '士補｜過去問と一問一答', parts: ['assistant-surveyor-pdf', 'assistant-surveyor-anki-note'], help: '士補用の2教材のうち、足りない分を表示します。' },
+  { label: '士午前｜過去問を印刷', parts: ['surveyor-gozen-pdf'], help: '測量士午前の択一式を紙で解くためのPDFです。' },
+  { label: '士午後｜記述を分野別に', parts: ['surveyor-gogo-bunya-magazine'], help: '必須と選択分野の解き方を比べます。1分野だけなら収録記事の単品も確認してください。' },
+  { label: '士午後｜計算の途中式', parts: ['surveyor-keisan-20'], help: '計算の手順だけを20の型で復習できます。' },
+  { label: '士午後｜記述と計算', parts: ['surveyor-gogo-bunya-magazine', 'surveyor-keisan-20'], help: '午後の2教材が対象です。午前のPDFは含みません。' },
+  { label: '士｜午前と午後の両方', parts: ['surveyor-gozen-pdf','surveyor-gogo-bunya-magazine','surveyor-keisan-20'], help: '測量士の午前と午後から、未購入の範囲だけを表示します。' },
+];
+const pavementGoals = (['pavement-1', 'pavement-2'] as const).flatMap((key, index) => {
+  const grade = (index + 1) + '級｜';
+  const essay = key === 'pavement-1' ? 'pavement-1-keiken-magazine' : 'pavement-2-keiken';
+  const choice = key + '-sentaku-hinshutsu';
+  return [
+    { label: grade + '問1の経験記述', parts: [essay], help: '自分の工事の課題と対策を、答案例と比べて整理できます。' },
+    { label: grade + '問2〜5の選択問題', parts: [choice], help: index ? '空欄の前後から用語を選ぶ練習に使えます。' : '計算や短文記述の根拠を確認できます。' },
+    { label: grade + '経験記述と選択問題', parts: [essay, choice], help: '応用試験が対象です。一般試験は無料の計算練習を使ってください。' },
+  ];
+});
+
+function studyOffers(category: 'surveyor' | 'pavement'): Offer[] {
+  const scopes = category === 'surveyor' ? ['surveyor','assistant-surveyor'] : ['pavement-1','pavement-2'];
+  return catalog.products.flatMap(p => {
+    if (p.channel !== 'note' || !scopes.includes(p.qualification)) return [];
+    const item = getMagazine(p.id as MagazineId);
+    if (!item || item.retiredAt) return [];
+    return [{ id: p.id, title: item.shortTitle ?? item.title, parts: partsOf(rows, p.id),
+      href: buildMagazineUrl(item, category + '-selector-' + p.id) }];
+  });
+}
+
+const links: Record<"surveyor" | "pavement", readonly (readonly [string, string, string, string, string])[]> = {
+  surveyor: [
+    ['測量士補', '電卓なしで最確値を出す', '/exam/surveyor/primary/r07#no3', '角度で解き直す', '/exam/surveyor/primary/r04#no3'],
+    ['測量士 午前', '水準測量で標高を求める', '/exam/surveyor/past-exams/gozen-r08#no13', '分野から選ぶ', '/exam/surveyor/guide/gozen-bunya'],
+    ['測量士 午後', '必須と選択4分野を比べる', '/exam/surveyor/guide/gogo-bunya', '途中式の書き方', '/exam/surveyor/guide/gogo-kotaekata'],
+  ],
+  pavement: [
+    ['問1 経験記述', '自分の工事の課題と対策を書く', '/exam/pavement/guide/keiken-kijutsu', '答案の組み立て', '/exam/pavement/guide/ouyou-kotaekata'],
+    ['問2〜5 選択', '設計・材料・施工・補修を比べる', '/exam/pavement/guide/sentaku-hinshutsu', '学習の順番', '/exam/pavement/guide/study-plan'],
+  ],
+} as const;
+
+export default function StudyRoutes({ category }: { category: string }) {
+  if (category !== 'surveyor' && category !== 'pavement') return null;
+  const survey = category === 'surveyor';
+  const exam = calendar.exams.surveyor;
+  const [year, month, day] = exam.events.applicationDeadline.date.split('-');
+  return <section id="study-path" aria-labelledby="path-title" className="mt-5 scroll-mt-24">
+    {survey && <ApplicationNotice start={examDayStartUtcMs('surveyor','applicationOpen')} end={examDayEndUtcMs('surveyor','applicationDeadline')}
+      date={year + '年' + Number(month) + '月' + Number(day) + '日'} source={exam.source} />}
+    <h2 className="mt-5 text-lg font-bold text-(--ink)" id="path-title">{survey ? '受ける区分から一問試す' : '一般と応用、どこから始める？'}</h2>
+    {!survey && <>
+      <p className="mt-2 text-sm leading-6 text-(--ink-body)">一般試験の免除は合格年度と申請の有無で変わります。
+        <Link className="focus-ring text-(--accent) underline" href="/exam/pavement/guide/overview">受験区分を確認</Link>し、応用のみ受ける方は問1から始めましょう。</p>
+      <PavementPractice />
+    </>}
+    <ul className="mt-2 divide-y divide-(--rule-soft)" data-cta="nav" data-cta-label={category + '-study-route'}>
+      {links[category].map(([label, text, href, next, other]) => <li key={label} className="py-2 text-sm sm:flex sm:items-center sm:gap-4">
+        <strong className="block text-(--ink) sm:w-28">{label}</strong>
+        <Link data-cta-label={href} href={href} className="focus-ring flex min-h-11 flex-1 items-center font-bold text-(--accent) hover:underline">{text} →</Link>
+        <Link data-cta-label={other} href={other} className="focus-ring inline-flex min-h-11 items-center text-(--ink-body) underline">{next}</Link>
+      </li>)}
+    </ul>
+    <StudyPicker scope={category} offers={studyOffers(category)} goals={survey ? surveyGoals : pavementGoals} />
+  </section>;
+}

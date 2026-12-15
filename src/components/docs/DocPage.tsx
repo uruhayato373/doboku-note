@@ -1,6 +1,6 @@
 
 import { notFound } from 'next/navigation';
-import { getDoc, getAllDocsMeta, getDocsMetaByCategory, type DocMeta } from '@/lib/docs';
+import { getDoc, getAllDocsMeta, getDocsMetaByCategory } from '@/lib/docs';
 import PageShell from '@/components/layout/PageShell';
 import QuestionJumpNav from '@/components/docs/QuestionJumpNav';
 import { questionJumpLinks } from '@/lib/question-jump-links';
@@ -275,6 +275,16 @@ export async function renderDocPage(slugStr: string) {
   const baseComponents = {
     ArticleInlineBanner: ({ slot }: { slot: string }) => <ArticleBanner placement={careerPlacements[slot]} kind="inline" />,
     ...components,
+    // 学習記事内の移動は、既存の internal_nav_click と遷移元の pagePath で比較する。
+    a: (p: React.ComponentProps<'a'>) => {
+      const href = p.href ?? '';
+      const tracked = /^\/exam\/surveyor\/(?:primary\/r|past-exams\/gozen-r)\d{2}#no\d+$/.test(href)
+        || href === '/exam/concrete-diagnostician/guide/juken-tejun'
+        || /^\/exam\/civil-construction-[12]\/guide\/study-plan$/.test(href);
+      return tracked
+        ? <a data-cta="nav" data-cta-label={href} data-cta-placement="guide-step" {...p} />
+        : <a {...p} />;
+    },
     table: (p: React.ComponentProps<'table'>) => (
       <div className="table-scroll">
         <table {...p} />

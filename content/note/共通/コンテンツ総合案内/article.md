@@ -1,5 +1,6 @@
 ---
 title: "【もくじ】doboku-note 総合案内 — 土木・建設の資格対策、どこから始める？"
+publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index
@@ -88,12 +89,21 @@ https://note.com/dobokunote/n/n1fcaf65dc75b
 
 ## 測量士・測量士補
 
-測量士補は午前の択一式、測量士は午前の択一式に午後の記述式が加わる国家資格です。令和4〜8年の過去問を全選択肢の理由つきで回すPDFと、午後の計算を型で覚える教材を用意しています。
+測量士補は午後の択一式、測量士は午前の択一式と午後の記述式です。測量士補と測量士午前は別の問題です。令和4〜8年の過去問を全選択肢の理由つきで回すPDFと、午後の計算を型で覚える教材を用意しています。
 
 - 測量士補：過去問PDF（全140問）・直前暗記ノート（一問一答100問）・直前パック
 - 測量士：午前の過去問PDF・午後の計算の型20と分野別マガジン・午前＋午後の合格パック
 
 [測量士・測量士補もくじ](https://note.com/dobokunote/n/na5dac4363f1a)から、受ける資格と目的に合う教材を選べます。
+
+---
+
+## 舗装施工管理技術者（1級・2級）
+
+一般試験も受ける方は[無料の舗装試験ガイド](https://doboku-note.com/exam/pavement?utm_source=note&utm_medium=referral&utm_campaign=100-content-index&utm_term=n296a88f64ac2)で受験区分を確認してください。以下は応用試験の教材です。
+
+- 1級は[問1の経験記述](https://note.com/dobokunote/m/mc26a56a3a7c5)と[選択問題](https://note.com/dobokunote/n/n0eafbe26a8d6)。両方を収録した[応用試験パック](https://note.com/dobokunote/m/md78091afefc9)は、単品をお持ちの方は内容が重なります。
+- 2級は[問1の課題と対策](https://note.com/dobokunote/n/n058f02626a5b)と[選択問題の穴埋め](https://note.com/dobokunote/n/nb4120fbd76da)から、苦手な方を選べます。
 
 ---
 

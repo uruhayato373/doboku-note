@@ -1,5 +1,6 @@
 ---
 title: "【上下水道部門もくじ】技術士 二次 上下水道部門の模範解答、どれを買う？必須Iと選択科目の全案内"
+publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index
@@ -41,9 +42,10 @@ cover:
 
 ## 筆記の次は口頭試験・再受験の準備へ
 
-筆記に合格したあとの口頭試験の準備と、不合格だった場合の再受験の準備です。
+口頭を控えた方は、提出した業務経歴票を開き、「自分が比較した案」「選んだ理由」「結果」を一つずつ話してみてください。提出済みの内容を説明する練習なら、次回申込用の例文集を買い足す必要はありません。
 
 - [上下水道部門 口頭試験対策](https://note.com/dobokunote/n/nb6b847a9979c)
+- [業務経歴票「業務内容の詳細」720字 模範例集](https://note.com/dobokunote/n/n9c4694bf79c9)は、次回の申込書を作るときに上水道・下水道の例を比べたい方へ。書き方の基本は下の無料記事から確認できます。
 - [上下水道部門 再受験対策](https://note.com/dobokunote/n/n7b3eda757e45)
 - [口頭試験で水道・下水道職（発注者）が業務をどう語るか（無料）](https://note.com/dobokunote/n/n3013d48a2864)
 - [口頭試験対策 全部門共通](https://note.com/dobokunote/n/n1fcaf65dc75b)
@@ -97,7 +99,6 @@ https://note.com/dobokunote/m/m7c61c9447a4c
 **答案の書き方**
 
 - [業務経歴票の書き方](https://note.com/dobokunote/n/n6cd69bf307ba)
-- [業務経歴票「業務内容の詳細」720字 模範例集](https://note.com/dobokunote/n/n9c4694bf79c9)
 - [選択科目II-1・II-2・IIIの書き分け](https://note.com/dobokunote/n/nd82256afb5c3)
 - [答案構成のテンプレート](https://note.com/dobokunote/n/n3bcfe409aae9)
 

@@ -12906,6 +12906,132 @@
       "note": "Claude Codeのレビュー後、改題時の売上帰属と按分の同額判定を修正。商品IDを優先し、未登録の単品とPVは現題・直近反映題のうち一意に特定できる場合だけ採用。同じ記事に複数のPV行があれば除外。12月15日の541件で改題6件のPVを復元。単品販売額と先頭50件の顔ぶれは変わらず。",
       "verification": "node --test tests/note-sync*.test.mjs tests/note-republish*.test.mjs（56件成功）",
       "commit": "223d40fe58d2"
+    },
+    {
+      "id": "DN-1443",
+      "at": "2026-12-15",
+      "task": "測量士トップの午前過去問へのジャンプと各年度からの戻り先を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "開発版で午前と士補の10ページと280問のID・一覧への戻りを確認。共通13資格の回帰検査合格",
+      "verification": null,
+      "commit": "3e6710ca113c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番反映後に資格トップと令和4〜8年各ページを再照合"
+      }
+    },
+    {
+      "id": "DN-1442",
+      "at": "2026-12-15",
+      "task": "測量士補の午前表記と前年の願書締切をサイト・noteで訂正する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "国土地理院の案内に合わせて6ガイドとnote2原稿を修正。資格保有を否定していた記述を削除",
+      "verification": null,
+      "commit": "3e6710ca113c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "サイト反映とnoteの公開文更新後に案内と検索用の説明を再照合"
+      }
+    },
+    {
+      "id": "DN-1446",
+      "at": "2026-12-15",
+      "task": "測量の願書受付終了に合わせ、案内を3つの演習入口へ切り替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "JSTの受付日判定と3経路を実装。開始前と締切翌日の境界試験に合格",
+      "verification": null,
+      "commit": "3e6710ca113c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1月14日の締切と翌日に公開画面で申請表示と3経路を確認"
+      }
+    },
+    {
+      "id": "DN-1444",
+      "at": "2026-12-15",
+      "task": "口頭試験期の単品案内を優先し、教材一覧に直接出ない有料記事の扱いを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "921本のうち要確認7本は3部門の企画にもくじ限定と記録。掲載漏れ4本を原稿に追加",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "承認",
+        "再開": "note更新承認後に3部門のもくじと公開記事の往復を再確認"
+      }
+    },
+    {
+      "id": "DN-1445",
+      "at": "2026-12-15",
+      "task": "土木・コンクリートの結果別案内から診断士の講習と次の学習へ結ぶ",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "土木両級とコンクリート両試験の結果別案内を実装。内部移動は遷移元とリンク先で判別",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番で4記事の無料移動を確認し、2027年2月2日に講習終了後の案内へ更新"
+      }
+    },
+    {
+      "id": "DN-1152",
+      "at": "2026-12-15",
+      "task": "舗装の級別もくじと測量・舗装の専用カードを仕上げる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "舗装もくじ新稿と2級旧字数の注記を用意し、両資格の選択と無料演習を実装。公開URLは未発行",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "承認",
+        "再開": "専用写真確認とnote公開の承認後、発行URLで総合案内・各商品・導線設定を接続"
+      }
+    },
+    {
+      "id": "DN-1237",
+      "at": "2026-12-15",
+      "task": "測量士・士補の分野別ガイドから無料演習と教材見本へ結ぶ",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-17",
+      "executor": "codex",
+      "session": "survey-pavement-1215",
+      "outcome": "blocked",
+      "note": "午前3組、士補の手計算2題、午後4分野の比較と解法見本を実装。内部移動と購入先の識別を分離",
+      "verification": null,
+      "commit": "2b687b5155dc",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番で3区分の次問、商品別クリックを確認し、完了時に28日後の再計測を登録"
+      }
     }
   ]
 }

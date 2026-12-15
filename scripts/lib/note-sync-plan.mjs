@@ -28,6 +28,7 @@ export const SAFE_ABORTS = new Set(['img-settle', 'img-lost', 'pdf-missing', 'co
 
 /** 止まっている理由の語彙。label＝管理画面の表示、action＝直し方（人が読む 1 行）。 */
 export const BLOCKERS = {
+  approval: { label: '原稿の公開承認待ち', action: '承認された原稿だけ publicationHold を削除し、同期の対象と変更点を再確認する' },
   aborted: { label: '前回の更新が途中で止まった', action: 'note の公開ページを確認し、問題なければ note-update-body --sync --article <path> --force-retry --commit' },
   'trial-guard': { label: '会員特典マガジン内の無料記事（公開範囲の指定が要る）', action: '誰でも読めるなら frontmatter に memberTrial: bottom、全文を会員限定にするなら memberTrial: lock を書く' },
   'image-missing': { label: '本文の画像ファイルが手元に無い', action: '画像を記事の img/ に戻す（意図して外すなら本文から画像行を消す）' },
@@ -100,6 +101,7 @@ export function classifySync(s) {
   // 題名は原稿の title を note へ上げ直す（本文を触らずタイトル欄だけ差し替えて「更新する」）
   if (s.titleDrift) reasons.title = 'drift';
   const parts = Object.keys(reasons);
+  if (s.publicationHold) return { parts, reasons, status: 'blocked', blocker: 'approval', needsPdfPull: false };
   if (s.metaDrift) return { parts, reasons, status: 'blocked', blocker: 'meta', needsPdfPull: false };
   if (!parts.length) return { parts, reasons, status: 'synced', blocker: null, needsPdfPull: false };
   // 会員特典の公開範囲は frontmatter の memberTrial を書けば解消する（中断台帳は次の成功で消える）
@@ -167,6 +169,7 @@ export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } 
       pdfLocal: a.localPdfs.length > 0,
     };
     const c = classifySync({
+      publicationHold: String(a.data.publicationHold) === 'true',
       bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
       ...pdf,
