@@ -271,7 +271,7 @@ function parseArticle(articlePath) {
   if (trial.error) throw new Error(trial.error);
   const suffix = (abs.match(/article(-[^/\\]+)\.md$/) || [])[1] || '';
   const tagsFile = [suffix && join(dirname(abs), `hashtags${suffix}.txt`), join(dirname(abs), 'hashtags.txt')].filter(Boolean).find(existsSync) || null;
-  return { abs, rel: relative(ROOT, abs).split('\\').join('/'), noteId, title, bodyH1, body: tokenBody, images, isPaid, isMembership, boundary, expectedImgs, minFreeChars, memberTrial, trial, tagsFile };
+  return { abs, publicationHold: fmField('publicationHold') === 'true', rel: relative(ROOT, abs).split('\\').join('/'), noteId, title, bodyH1, body: tokenBody, images, isPaid, isMembership, boundary, expectedImgs, minFreeChars, memberTrial, trial, tagsFile };
 }
 
 /**
@@ -897,6 +897,11 @@ try {
     try {
       abortReason = null; // 前の記事の理由を持ち越さない
       const parsed = parseArticle(artPath);
+      if (parsed.publicationHold) {
+        console.log('[skip] 公開承認待ち', parsed.rel);
+        skipped++;
+        continue;
+      }
       const want = partsFor(parsed.rel);
       if (want.skip) { console.log(`\n[skip] ${parsed.noteId} ${want.skip}: ${parsed.rel}`); skipped++; continue; }
       const sync = { design };

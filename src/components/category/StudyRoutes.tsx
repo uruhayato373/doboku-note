@@ -29,7 +29,7 @@ const pavementGoals = (['pavement-1', 'pavement-2'] as const).flatMap((key, inde
   ];
 });
 
-export function studyOffers(category: 'surveyor' | 'pavement'): Offer[] {
+function studyOffers(category: 'surveyor' | 'pavement'): Offer[] {
   const scopes = category === 'surveyor' ? ['surveyor','assistant-surveyor'] : ['pavement-1','pavement-2'];
   return catalog.products.flatMap(p => {
     if (p.channel !== 'note' || !scopes.includes(p.qualification)) return [];

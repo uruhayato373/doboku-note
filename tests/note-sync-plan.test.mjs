@@ -237,3 +237,13 @@ test('中断再判定は明示された有料境界のH2がちょうど1つの�
   assert.equal(uniquePaidBoundary(body, '予想問題'), false);
   assert.equal(uniquePaidBoundary(body + '\n## 試験問題その2', '試験問題'), false);
 });
+
+test('承認待ちの記事は題名・本文・カバーに差分があっても週次の実行順に入らない', () => {
+  const changes = { ...base, titleDrift: true, bodyReason: 'drift', coverReason: 'input' };
+  const held = classifySync({ ...changes, publicationHold: true });
+  assert.equal(held.blocker, 'approval');
+  assert.equal(held.status, 'blocked');
+  assert.equal(held.needsPdfPull, false);
+  assert.deepEqual(orderForRun([{ path: 'held', ...held }]), []);
+  assert.equal(classifySync(changes).status, 'ready');
+});

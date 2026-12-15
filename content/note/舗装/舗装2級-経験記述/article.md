@@ -1,5 +1,6 @@
 ---
 title: "2級舗装 応用試験 問1（経験記述）の模範答案｜解答欄に収める課題と対策の書き方・答案例3本"
+publicationHold: true
 notePricing: paid
 noteContentType: product
 price: 980

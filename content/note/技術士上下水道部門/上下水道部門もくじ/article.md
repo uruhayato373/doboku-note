@@ -1,5 +1,6 @@
 ---
 title: "【上下水道部門もくじ】技術士 二次 上下水道部門の模範解答、どれを買う？必須Iと選択科目の全案内"
+publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index

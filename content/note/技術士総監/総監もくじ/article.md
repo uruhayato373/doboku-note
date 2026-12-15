@@ -1,5 +1,6 @@
 ---
 title: "【総監もくじ】技術士 総合技術監理部門の教材、どれから？状況別に「まず1冊」がわかる全案内"
+publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index
