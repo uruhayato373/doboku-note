@@ -390,15 +390,9 @@
 
 **完了条件**　保存値を読み戻し、必須欄の事前検査と他の販売条件が変わっていないことを確認する。
 
+**統合**　DN-1448　必須欄の事前検査はPR #1957で統合済み。設定の確認だけを承認待ちに分ける。承認後は対象欄だけを反映し、事前検査と保存後の再照合を行う。
 
-### [DN-1448] ココナラの出品の更新が必須の選択欄の未選択で弾かれたとき、成功と出さず欄の名前を出す
-タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-15] [待ち:承認] [再開:運営者が建設部門の添削の対応可能時間帯を承認し、PR 1957 をマージしたとき]
 
-**残り**: 公開中 10 件の編集画面を読み、未選択の必須欄は `coconala-pe-construction-tensaku`（services/4502256）の「対応可能時間帯」だけ。このままだと文面や価格の更新が弾かれる。ほかの出品は「平日夜・土曜日」。未選択を送信前に知らせる修正は PR 1957（`readEmptyRequiredGroups`・`tests/coconala-submit-choice.test.mjs`）。
-
-**やること**: 運営者が値を承認したら、`config/coconala-listings.json` の `checkboxGroups` に書き、`node scripts/coconala/coconala-edit.mjs --service coconala-pe-construction-tensaku --fields checkboxGroups --commit` で画面へ入れる。
-
-**完了条件**: 公開中の 10 件の dry-run で必須の選択欄の警告が 0 件。
 
 
 ### [DN-1444] 口頭試験期の単品案内を優先し、教材一覧に直接出ない有料記事の扱いを決める
