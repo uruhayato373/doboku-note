@@ -1,6 +1,5 @@
 ---
 title: "【もくじ】doboku-note 総合案内 — 土木・建設の資格対策、どこから始める？"
-publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index

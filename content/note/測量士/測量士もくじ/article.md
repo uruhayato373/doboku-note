@@ -1,6 +1,5 @@
 ---
 title: "【測量士・測量士補もくじ】過去問PDF・暗記ノート・午後記述式の教材と無料ガイドの全案内"
-publicationHold: true
 notePricing: free
 noteSeries: 総合案内
 noteContentType: index
