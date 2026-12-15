@@ -760,6 +760,30 @@
       "warningsByCode": {
         "jsonld_recommended_missing": 427
       }
+    },
+    {
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-13T20:50:53.106Z",
+      "sitemapUrls": 2459,
+      "checked": 2459,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-14T21:56:00.698Z",
+      "sitemapUrls": 2459,
+      "checked": 2459,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
     }
   ]
 }

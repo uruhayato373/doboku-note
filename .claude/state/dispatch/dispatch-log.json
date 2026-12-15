@@ -12545,6 +12545,62 @@
       "commit": "345646bc17ea",
       "verification": "npm run check-note-overclaim",
       "note": "#1938: 言い切りの基準線を 7 記事 11 件→お詫びと訂正の引用 4 件だけに。自己点検の節の前置きを 246 記事 913 節に追加（既存 836 節）・生成テンプレ 3 か所。残っていた断定 13 か所を書き換え。note への反映は週次の note-sync-routine（1 回 50 本に下げた）"
+    },
+    {
+      "id": "DN-1294",
+      "at": "2026-12-14",
+      "task": "1級管工事 第二次の予想の当たり外れと売上・クリックを試験後 14 日以内に記録し、来季の商品設計へ渡す",
+      "tier": "mid",
+      "kind": "制作",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "6169a2c0efe3",
+      "verification": "content/note/管工事/noteコンテンツ計画.md §2b",
+      "note": "設問1 8項目で的中2・部分1・外れ5、設問2・3は外れ。販売3件（試験後0）・表示51/クリック2。来季へ渡すことを noteコンテンツ計画.md §2b に記録"
+    },
+    {
+      "id": "DN-1001",
+      "at": "2026-12-14",
+      "task": "新しい通常動画からショートを派生させる試行（通常動画 3 本 × ショート 2 本）",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "a9534bcec68e",
+      "verification": "node -e JSON.parse",
+      "note": "2026-12-14 運営者判定: ショートは広げず上限36のまま新規作成しない（30本3,343回再生→通常動画へ2回）。判断は config/channel-annual-plan.json shortsRule.trial.note と config/youtube-formats.json pack-shorts.note に記録（data/business/records はレビュー形式のみで個別判断を受けない）。残りの 3b は DN-1433"
+    },
+    {
+      "id": "DN-1348",
+      "at": "2026-12-14",
+      "task": "note の必須科目I（R03〜R05）の模範解答の冒頭に、意味の通らない一文がある",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "none",
+        "ref": "原稿の一文の誤記で、機械で決まる検査が立たない（字数表記のずれは DN-1336 で直した）"
+      },
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "ed43991b49d8",
+      "verification": "curl note v3 notes body",
+      "note": "公開 API（v3 notes）で R03 nb1ddc4eb7622・R04 n8d72cf82ca72・R05 n7c4de5d27342 の本文を確認。誤った一文 0 件・修正文あり（2026-12-14）"
+    },
+    {
+      "id": "DN-1433",
+      "at": "2026-12-14",
+      "task": "YouTube の 1 日の投稿本数の上限（maxUploadsPerDay）を外す",
+      "tier": "low",
+      "kind": "改善",
+      "executor": "claude-code",
+      "outcome": "done",
+      "plan": null,
+      "commit": "8130943d2d35",
+      "verification": "npm run test",
+      "note": "PR #1942 を develop へマージ（bdcde3d32）。grep maxUploadsPerDay config scripts=0・npm run test 4796件失敗0・PR CI 9 pass"
     }
   ]
 }

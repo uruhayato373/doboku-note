@@ -3,6 +3,8 @@ doboku-note（$HOME/doboku-note）の YouTube 在庫を、運営者の決定（2
 
 作業場所は専用の worktree $HOME/doboku-note/.claude/worktrees/yt-release（develop の detached。.env.local はメインの作業ツリーへのリンク）。メインのチェックアウトでは作業しない（他のセッションが使う）。コマンドはすべて `( cd $HOME/doboku-note/.claude/worktrees/yt-release && … )` のサブシェルで打つ。git add -A・stash・reset --hard はしない。
 
+0. 作業用コピー: 無ければ作ってロックする（ロックの無い worktree は毎朝のディスク整理 disk-hygiene が消す。2026-12-07 と 12-11 に消え、12/10 以降の予約が止まった・DN-1354）。
+   `R=$HOME/doboku-note; W=$R/.claude/worktrees/yt-release; git -C $R fetch -q origin && { git -C $R worktree list --porcelain | grep -qx "worktree $W" || { git -C $R worktree prune && git -C $R worktree add -q --detach $W origin/develop && git -C $R worktree lock --reason "doboku-daily youtube release" $W; }; } && ( cd $W && { [ -e node_modules ] || ln -s $R/node_modules node_modules; } && { [ -e .env.local ] || ln -s $R/.env.local .env.local; } )`
 1. 同期: `git fetch -q origin && git status --porcelain --untracked-files=no` が空なら `git checkout -q --detach origin/develop`。空でなければ中身を報告して止める。
 2. 関連動画（1 回目）: `npm run -s youtube-daily -- queue` の needRelated を下の「関連動画の設定」で処理する。
 3. 実行: `npm run -s youtube-daily -- run`（10 分を超えるので Bash は run_in_background で回し、終わりを待つ）。関連動画を記録したショートの予約 → 準備済みのショート → 通常動画の予約 → 残りの割当でショートの非公開の投稿まで進む。

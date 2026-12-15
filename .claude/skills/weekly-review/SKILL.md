@@ -54,6 +54,7 @@ domain: strategy
 - **関門**: `npm run backlog-gate -- --weekly` の対象を片付け、結果を「## バックログの関門」に書く。管理画面の手順チェックリストがこの節で実施を確かめる。
 - **申し送りの振り分け**: 「来週への申し送り」の各項目末尾に `→ 振り分け: DN-#### ／ 定常 ／ #Issue ／ EXP-###` を書く（先に backlog へ起票してから ID を書く）。`check-handoff-extraction` が pre-commit で止める。
 - **点検と Issue**: `npm run review-checks -- --cadence weekly --run YYYY-Www --write` の結果、失敗・検査不成立の点検と開いている Issue・Dependabot の全件に行き先を書く。
+- **Muse の週次提案**（2026-12-14 運営者決定）: Muse（Meta の AI エージェント。AdSense ほかに読み取り専用で接続）が毎週月曜に、収益 10 倍へ向けた打ち手を label `muse-weekly` の Issue で起票する。Issue は受け口で、正典は backlog のカード。`gh issue list --label muse-weekly --state open` の各打ち手を、同じ原因・同じ領域のカードがあれば追記、無ければ `DN-####` で起票する（本文の起点は「週次レビュー（開始日〜終了日）」、`#<Issue>`・次・完了条件を書く）。Muse の数字は証拠にせず、収集の記録と照らして食い違いを本文に書く。最後に `gh issue comment <番号> --body "→ 振り分け: DN-#### ／ 見送り（理由）"` を付けて閉じる。
 - **イシューマップ**: `npm run check-issue-map -- --due` の「更新の番の判定」（カードが閉じた・時期を過ぎた）を全件処分する。実測があれば `config/issue-map.json` の該当サブイシューの `state` と `evidence` を直し、終えた判定の行は消すか次の判定に書き換える。実測が無ければ `state` を変えず、判定の行を残して「## イシューマップ」に `- overall A1・A2: 未確認の理由 → 振り分け: DN-#### ／ 定常` と書く（見出しは `--due` の出力のまま）。節は 0 件の週も置く（「更新の番 0 件」）。日付や値はマップへ写さない（カードの `[時期:]`・指標が正本）。節の欠け・行き先の無い判定は `check-weekly-review` が未完にする。
 - **計測トリアージ**: `npm run growth-triage -- list` の未処分を 0 件にしてから終える（月曜の `check-growth-triage` が検査）。
 - **X のブックマーク**: 土曜の収集が台帳 `data/x/bookmarks.json` に足した未判定の行を `/x-bookmarks` で判定し、件数と `adopt` の DN-ID を「## SNS 流入と投稿実績」に 1 行で書く（未判定 0 件なら書かない）。

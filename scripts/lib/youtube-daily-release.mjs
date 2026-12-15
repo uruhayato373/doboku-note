@@ -1,12 +1,12 @@
 /**
- * youtube-daily-release.mjs — 在庫の通常動画とショートを毎日の割当の範囲で予約へ進める順番を決める（2026-11-12・運営者の決定）。
+ * youtube-daily-release.mjs — 在庫の通常動画とショートを毎日予約へ進める順番を決める（2026-11-12・運営者の決定）。
  * 判定だけを持ち、書き込みは scripts/youtube/youtube-daily-release.mjs が既存の CLI（video-factory・registry・shorts-factory）で行う。
  *
  * 決まり:
  * - 通常動画は 1 日 slot.maxPerDay 本まで上げる。ショートの在庫がある作品を先に出し、残りは年間計画の目標日の順
  * - ショートは親の通常動画が予約・公開に進んだものから。公開は親の公開から notBeforeHours 後以降のショートの枠
  *   （関連動画は親が公開されてから Studio で設定するので、毎晩の実行で設定してから予約できる間を空ける）
- * - 投稿（アップロード）は太平洋時間の 1 日の割当（maxUploadsPerDay）の範囲。通常動画を先に取り、残りをショートに回す
+ * - 投稿（アップロード）の本数に 1 日の上限は置かない（2026-11-11・運営者の決定。アップロードは別枠の 100 本/日で、実際の本数はそれより十分少ない）
  */
 import { parsePubId } from './content-registry.mjs';
 import { liveParents, SHORT_AFTER_PARENT_HOURS } from './shorts-release.mjs';
@@ -24,9 +24,9 @@ export { SHORT_AFTER_PARENT_HOURS };
 
 /**
  * 今日の作業の一覧を作る。
- * @param {{ publications: object[], stocked: { pack: string, key: string }[], plan: object, uploadsLeft: number, longformPerDay: number, now?: number }} input
+ * @param {{ publications: object[], stocked: { pack: string, key: string }[], plan: object, longformPerDay: number, now?: number }} input
  */
-export function releaseQueue({ publications, stocked, plan, uploadsLeft, longformPerDay, now = Date.now(), today = null, hold = [] }) {
+export function releaseQueue({ publications, stocked, plan, longformPerDay, now = Date.now(), today = null, hold = [] }) {
   // 保留（config.video-auto-publish の hold）の作品は、通常動画もショートも付け直しも出さない
   const held = new Set(hold.map((h) => h.pack));
   const frontLoadActive = Boolean(plan.cycle?.frontLoad && today && today <= plan.cycle.frontLoad.to);
@@ -58,11 +58,10 @@ export function releaseQueue({ publications, stocked, plan, uploadsLeft, longfor
     shortCandidates.push({ pack: s.pack, key: s.key, pub: `${s.pack}/youtube.short.${s.key}`, status: row?.status ?? null, publishAt: row?.publishAt ?? null, parent: parents[0].id, notBefore: new Date(Date.parse(parentAt) + SHORT_AFTER_PARENT_HOURS * 3_600_000).toISOString() });
   }
   shortCandidates.sort((a, b) => a.notBefore.localeCompare(b.notBefore) || a.pub.localeCompare(b.pub));
-  // 準備（公開日時と方針の承認）まで済んだショートは日時が決まっているので、通常動画より先に割当を取る（後回しにすると日時を過ぎる）
+  // 準備（公開日時と方針の承認）まで済んだショートは日時が決まっているので先に出す（後回しにすると日時を過ぎる）
   const prepared = shortCandidates.filter((s) => ['approved', 'rendered'].includes(s.status));
-  const longforms = longformStock.slice(0, Math.max(0, Math.min(longformPerDay, uploadsLeft - prepared.length)));
-  const rest = Math.max(0, uploadsLeft - longforms.length - prepared.length);
-  const shorts = [...prepared, ...shortCandidates.filter((s) => !prepared.includes(s)).slice(0, rest)].slice(0, Math.max(0, uploadsLeft - longforms.length));
+  const longforms = longformStock.slice(0, Math.max(0, longformPerDay));
+  const shorts = [...prepared, ...shortCandidates.filter((s) => !prepared.includes(s))];
 
   // 投稿済みのショートで、親が公開されていて関連動画が未記録のもの（ブラウザで Studio に設定する）
   const parentPublic = (p) => {
@@ -80,5 +79,5 @@ export function releaseQueue({ publications, stocked, plan, uploadsLeft, longfor
   // 前倒しより前に承認して、まだ投稿していない通常動画。承認を外して空き枠から日時を付け直す（承認は予約の前に関門でもう一度書く）
   const toReplace = frontLoadActive ? yt.filter((p) => p.format === 'longform' && !p.revisionOf && p.status === 'approved' && !p.delivery && !p.platform?.id && !held.has(`${p.exam}/${p.work}`)).map((p) => `${p.exam}/${p.work}`) : [];
 
-  return { uploadsLeft, held: [...held], toReplace, longforms, shorts, needRelated, toSchedule, expired, remaining: { longforms: longformStock.length, shorts: shortCandidates.length } };
+  return { held: [...held], toReplace, longforms, shorts, needRelated, toSchedule, expired, remaining: { longforms: longformStock.length, shorts: shortCandidates.length } };
 }

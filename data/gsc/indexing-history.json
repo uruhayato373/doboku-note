@@ -3230,6 +3230,48 @@
         "/exam/pe-comprehensive-management/past-exams/h24-primary",
         "/exam/civil-construction-1/primary/h27-b"
       ]
+    },
+    {
+      "runId": "2026-12-13T22-40-06Z",
+      "collectedAt": "2026-12-13T22:40:06.450Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 14,
+      "accepted": 10,
+      "alreadyIndexed": 4,
+      "unreadable": 0,
+      "slugs": [
+        "/standards/chubu/special/6-3",
+        "/standards/chubu/special/6-4",
+        "/standards/chubu/special/6-5",
+        "/standards/chubu/special/6-7",
+        "/standards/chubu/special/6-9",
+        "/standards/chubu/special/7-5",
+        "/standards/chubu/special/8-1",
+        "/standards/chubu/special/8-2",
+        "/standards/chubu/special/9-1",
+        "/standards/chubu/special/9-2",
+        "/standards/chubu/special/9-3",
+        "/standards/chugoku/common/1-1",
+        "/standards/chugoku/common/1-2",
+        "/standards/chugoku/common/1-3"
+      ],
+      "acceptedSlugs": [
+        "/standards/chubu/special/6-7",
+        "/standards/chubu/special/6-9",
+        "/standards/chubu/special/7-5",
+        "/standards/chubu/special/8-1",
+        "/standards/chubu/special/8-2",
+        "/standards/chubu/special/9-1",
+        "/standards/chubu/special/9-3",
+        "/standards/chugoku/common/1-1",
+        "/standards/chugoku/common/1-2",
+        "/standards/chugoku/common/1-3"
+      ]
     }
   ]
 }

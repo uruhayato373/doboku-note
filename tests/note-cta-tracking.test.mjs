@@ -30,7 +30,8 @@ test('単品の精読ガイド5枚も分類画像を使い、個別のURL・商�
     assert.match(row.html, /cta-reading-body-v1\.webp/);
     assert.ok(row.html.includes(row.url.split('?')[0]));
     assert.ok(row.html.includes(row.title));
-    assert.ok(!row.html.includes(row.price));
+    assert.equal(row.price, undefined);
+    assert.doesNotMatch(row.html, /[¥￥]/);
     assert.match(row.html, /data-cta="note"/);
     assert.match(row.html, /data-cta-placement="article-body"/);
   }
@@ -129,4 +130,38 @@ test('1級書き方ガイドの終盤CTAは一意ラベルの小型カード1件
   assert.match(cards[0], /utmContent="secondary-experience-guide-combo"/);
   assert.match(cards[0], /variant="inline"/);
   assert.match(cards[0], /placement="article-end"/);
+});
+
+test('教材の案内に金額・割引率・価格指定を入れない。年数と収録数は許す', async () => {
+  const { hasProductPrice, noteLinkHasPrice } = await import('../scripts/lib/site-product-copy.mjs');
+  for (const text of ['¥4,980', '￥９，８００', '1,980 円', '約２８％ＯＦＦ', '2割引', '単品合計']) {
+    assert.ok(hasProductPrice(text), text);
+  }
+  assert.ok(noteLinkHasPrice('<NoteLink price={amount} />'));
+  assert.ok(!noteLinkHasPrice('<NoteLink title="令和3〜8年度 全39記事" />'));
+});
+
+test('建設部門11パックの画像説明と解説末尾リンクに金額を出さず、販売先と計測を保つ', async () => {
+  const { hasProductPrice } = await import('../scripts/lib/site-product-copy.mjs');
+  const { images, html } = JSON.parse(execFileSync(process.execPath, [join(ROOT, 'node_modules/tsx/dist/cli.mjs'), '-e', `
+    import React from 'react';
+    import {renderToStaticMarkup} from 'react-dom/server';
+    import {noteCtaImage} from './src/lib/note-cta-images.ts';
+    import AnswerUpsell from './src/components/ui/AnswerUpsell/AnswerUpsell.tsx';
+    import data from './config/products.json';
+    globalThis.React=React;
+    const images=data.products.filter(p=>p.channel==='note' && p.includes?.includes('pe-construction-required-magazine'))
+      .map(p=>noteCtaImage(p.id));
+    const html=renderToStaticMarkup(React.createElement(AnswerUpsell,{slug:'pe-first-stage-r05-construction'}));
+    process.stdout.write(JSON.stringify({images,html}));
+  `], {cwd:ROOT,encoding:'utf8'}));
+  assert.equal(images.length, 11);
+  for (const image of images) {
+    assert.ok(image?.alt.includes('必須'));
+    assert.ok(!hasProductPrice(image.alt));
+    assert.ok(!hasProductPrice(JSON.stringify(image.caption)));
+  }
+  assert.match(html, /href="https:\/\/note\.com\//);
+  assert.match(html, /data-cta-placement="answer"/);
+  assert.ok(!hasProductPrice(html));
 });

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * youtube-daily-release.mjs — 在庫の通常動画とショートを、毎日の割当の範囲で予約へ進める（2026-11-12・運営者の決定）。
+ * youtube-daily-release.mjs — 在庫の通常動画とショートを、毎日予約へ進める（2026-11-12・運営者の決定）。
  * 順番の判定は scripts/lib/youtube-daily-release.mjs。書き込みは既存の CLI（video-factory・registry・shorts-factory）だけで行う。
  * 手順と罠: .claude/knowledge/reference/video-factory.md「毎日の予約」
  *
@@ -20,7 +20,7 @@ import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { shortsStatus } from '../lib/shorts-factory.mjs';
 import { dispatchAndWatch } from '../lib/publish-sync.mjs';
-import { readPolicy, uploadsLeft } from '../lib/video-publish-gate.mjs';
+import { readPolicy } from '../lib/video-publish-gate.mjs';
 import { nextShortPublishAt } from '../lib/shorts-release.mjs';
 import { releaseQueue, shortRestoreArgs } from '../lib/youtube-daily-release.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
@@ -37,7 +37,7 @@ function queue({ longformPerDay } = {}) {
   const stocked = shortsStatus(ROOT).filter((s) => s.stage === 'stocked');
   return releaseQueue({
     publications: reg.publications, stocked, plan: readDataset(ROOT, 'config.channel-annual-plan'),
-    uploadsLeft: uploadsLeft(reg.publications, policy), today: todayJst(), hold: policy.hold, longformPerDay: longformPerDay ?? (policy.uploadPriority === 'longform' ? Infinity : policy.slot.maxPerDay),
+    today: todayJst(), hold: policy.hold, longformPerDay: longformPerDay ?? (policy.uploadPriority === 'longform' ? Infinity : policy.slot.maxPerDay),
   });
 }
 

@@ -43,17 +43,13 @@ export default function OffsiteCta({
                 {it.affiliate && <AffiliatePrBadge />}
               </span>
               <span className="text-sm leading-6 text-ink-body">{it.catch}</span>
-              {/* 価格の説明が長いと shrink-0 の価格にスマホで商品名が 1 文字幅まで潰され、価格が横にはみ出していた
-                  （2026-09-27 目視）。折り返しを許し、価格は収まらなければ次の行へ回す。
-                  ラベルと価格は accent-fill 地で ink-muted だとコントラスト不足（a11y e2e）なので ink-body。 */}
-              <span className="mt-2 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
+              <span className="mt-2 block">
                 <span className="min-w-0 text-[14px] font-bold text-(--accent) group-hover:underline">
                   {it.shortTitle}
                   <span aria-hidden className="ml-0.5 transition-transform group-hover:translate-x-0.5">
                     ›
                   </span>
                 </span>
-                <span className="text-xs text-(--ink-body)">{it.price}</span>
               </span>
             </a>
           </li>

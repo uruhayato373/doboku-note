@@ -15,12 +15,10 @@ interface NoteLinkProps {
   readonly description?: string;
   /** サイト側で制作・管理する画像。`/images/note-links/*.webp` のみ許可する。 */
   readonly imageSrc: string;
-  /** 有料単品の画像分類。制作物台帳のfamilyを指定し、商品名・価格はこのカードのpropsを使う。 */
+  /** 有料単品の画像分類。制作物台帳のfamilyを指定し、商品名はこのカードのpropsを使う。 */
   readonly imageFamily?: string;
   /** 無料の関連記事か、有料商品か。商品は note_cta_click として収益計測する。 */
   readonly kind?: "article" | "product";
-  /** 有料商品に表示する価格。note側と同期して更新する。 */
-  readonly price?: string;
   /**
    * GA4 クリック計測ラベル（任意）。省略時は URL の note 記事 ID を使う。
    * 有料マガジン CTA（note_cta_click）とは別イベント note_article_click で計測する。
@@ -46,7 +44,7 @@ function trackLabelFromUrl(url: string): string {
  *
  * doboku-note から note.com 記事へリンクするときの唯一の正規コンポーネント。
  * note.com のカバー画像や OGP には依存せず、サイト側の `/images/note-links/`
- * 画像を必須にする。有料単品はimageFamilyの完成画像を優先し、タイトル・価格を併記する。
+ * 画像を必須にする。有料単品はimageFamilyの完成画像を優先し、タイトルを併記する。
  *
  * 使い分けの真実源: `.claude/knowledge/reference/content-authoring.md`
  * 「リンク系コンポーネントの使い分け」
@@ -58,7 +56,6 @@ export default function NoteLink({
   imageSrc,
   imageFamily,
   kind = "article",
-  price,
   trackLabel,
   placement = "article-body",
   variant = "square",
@@ -66,7 +63,7 @@ export default function NoteLink({
   const isProduct = kind === "product";
   const image = isProduct && imageFamily ? noteCtaFamilyImage(imageFamily) : undefined;
   if (image) return <NoteImageCta href={url}
-    image={{ ...image, alt: `${title}。教材の内容を見る（note）`, caption: { title, description: description ?? '', price } }}
+    image={{ ...image, alt: `${title}。教材の内容を見る（note）`, caption: { title, description: description ?? '' } }}
     trackLabel={trackLabel ?? trackLabelFromUrl(url)} placement={placement} compact className={`my-6 ${CTA_STACK_WIDTH}`} />;
 
   const cover = variant === "cover";
@@ -117,7 +114,6 @@ export default function NoteLink({
           )}
           {isProduct && (
             <div className="mt-3 flex items-center justify-between gap-3">
-              {price && <span className="text-sm font-black text-ink-strong">{price}</span>}
               <span className="ml-auto text-sm font-bold text-brand-deep dark:text-brand">
                 noteで詳しく見る&nbsp;›
               </span>

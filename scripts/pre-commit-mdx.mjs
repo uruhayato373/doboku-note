@@ -8,6 +8,7 @@
  *   node scripts/pre-commit-mdx.mjs
  */
 
+import { noteLinkHasPrice } from './lib/site-product-copy.mjs';
 import { execSync } from "child_process";
 import { readFileSync, existsSync } from "fs";
 import matter from "gray-matter";
@@ -100,7 +101,7 @@ function checkImageDimensions(file, content) {
  * - imageSrc は /images/note-links/*.webp 必須
  * - ファイル実在・WebP 実体を確認
  * - 旧 coverImage と <NoteLink> 外の自社 note 記事 URL を禁止
- * - kind="product" は price 必須
+ * - 価格・割引率は販売先で表示する
  */
 function checkNoteLinkImage(file, content) {
   const issues = [];
@@ -112,8 +113,8 @@ function checkNoteLinkImage(file, content) {
     if (/\bcoverImage=/.test(block)) {
       issues.push({ file, error: "NoteLink coverImage is abolished; use imageSrc" });
     }
-    if (/\bkind=["']product["']/.test(block) && !/\bprice=["'][^"']+["']/.test(block)) {
-      issues.push({ file, error: 'NoteLink kind="product" requires price' });
+    if (noteLinkHasPrice(block)) {
+      issues.push({ file, error: 'NoteLink に価格・割引率は記載しない' });
     }
     const src = block.match(/\bimageSrc=["']([^"']+)["']/)?.[1];
     if (!src) {

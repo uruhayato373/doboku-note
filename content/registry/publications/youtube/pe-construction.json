@@ -907,7 +907,7 @@
         "contact-sheet": "pe-construction/pe-fugoukaku-toan/youtube.short.point-ippanron-1/contact-sheet",
         "subtitles": "pe-construction/pe-fugoukaku-toan/youtube.short.point-ippanron-1/subtitles"
       },
-      "publishAt": "2026-12-10T08:30:00Z",
+      "publishAt": "2026-12-16T08:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -918,8 +918,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-08T21:53:18.375Z",
-        "contentSha256": "c4438f747da4c2b7a58f8b6db1f81616389db80d2e43fe60de1e237684bc5563"
+        "at": "2026-12-14T21:56:07.702Z",
+        "contentSha256": "3899265548465a60e4c1882e7fa95bb54e2e2dbaa77b21e925d0dc0a7f3669ae"
       },
       "times": {
         "rendered": "2026-11-21T13:02:47.927Z",
@@ -957,7 +957,7 @@
         "status": "set",
         "setAt": "2026-11-22T13:01:34.370Z"
       },
-      "reason": "公開日時を付け直した（元 2026-11-23T08:30:00Z・関連動画を設定できないまま過ぎた）"
+      "reason": "公開日時を付け直した（元 2026-12-10T08:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "pe-construction/pe-fugoukaku-toan/youtube.short.point-tejun-2",
@@ -2498,7 +2498,8 @@
       "copy": "content/sns/video-packs/pe-construction/pe-river-coast-shutsudai-yomikata/youtube.json#longform",
       "times": {
         "rendered": "2026-11-21T12:56:21.673Z"
-      }
+      },
+      "publishAt": "2026-12-18T03:15:00Z"
     },
     {
       "id": "pe-construction/pe-road-shutsudai-yomikata/youtube.longform",
