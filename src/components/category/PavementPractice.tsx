@@ -1,4 +1,9 @@
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
+import Link from 'next/link';
+
+const GRADES = [1, 2] as const;
+const REIWA_YEARS = [8, 7, 6, 5, 4] as const; // 新年度は先頭に追加するだけ
+const pastExamHref = (grade: number, year: number) => `/exam/pavement/past-exams/grade-${grade}-r${String(year).padStart(2, '0')}`;
 
 // 数値・条件は演習用の自作例。施工の規格値や協会の出題文を転用しない。
 const practice = [
@@ -20,6 +25,21 @@ const practice = [
 
 export default function PavementPractice() {
   return <div className="mt-3 text-sm leading-6 text-(--ink-body)">
+    <nav aria-label="一般試験の年度別解説" className="mb-4">
+      <h3 className="font-bold">一般試験の年度別解説</h3>
+      <p>協会の問題を開き、下の年度から解き方と根拠を確認できます。各年度の一部を取り上げた独自解説です。</p>
+      {GRADES.map((grade) => <ul key={grade} className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1">
+        <li className="font-bold">{grade}級</li>
+        {REIWA_YEARS.map((year) => {
+          const href = pastExamHref(grade, year);
+          return <li key={year}>
+            <Link href={href} className="focus-ring inline-flex min-h-11 min-w-11 items-center justify-center px-3 text-(--accent) underline"
+              aria-label={`${grade}級 令和${year}年度の抜粋解説`}
+              data-cta="nav" data-cta-label={href} data-cta-placement="pavement-year">令和{year}年度</Link>
+          </li>;
+        })}
+      </ul>)}
+    </nav>
     <p>一般試験の計算練習用に作った例題です。解説は当サイト独自のものです。実際の出題は
       <a href="https://www.dohkenkyo.or.jp/shikakushiken/pavement/shikakusyutoku/kakomondai/" className="focus-ring text-(--accent) underline">日本道路建設業協会の過去の試験問題</a>で確認できます。</p>
     {practice.map((set, index) => <Disclosure id={'pavement-practice-' + (index + 1)} key={index}
