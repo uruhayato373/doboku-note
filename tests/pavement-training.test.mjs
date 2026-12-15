@@ -56,3 +56,17 @@ test('欠落した問題が後の問題の情報を拾わない', () => {
   const r = run(block(4, { answer: '' }) + '\n' + block(5, { answer: '（3）', title: '後の題' }));
   assert.deepEqual(r.map((q) => [q.no, q.answer]), [[5, 3]]);
 });
+
+test('保留番号は解答の消し忘れや後続の同番号があっても採点しない', () => {
+  const held = block(4).replace('<details>', '<details>\n**判定保留**');
+  assert.deepEqual(run(held + '\n' + block(4)), []);
+  assert.deepEqual(run(block(4, { basis: false }) + '\n' + block(4)), []);
+  assert.deepEqual(run(block(4).replace('</details>', '**独自解答　（3）**\n</details>')), []);
+});
+
+test('原本の代わりに後続の参考リンクやクエリの年度を拾わない', () => {
+  const ref = 'https://www.dohkenkyo.or.jp/Portals/0/2026_H1_i.pdf#page=2';
+  for (const wrong of ['2025_H1_i.pdf', '2026_H2_i.pdf', '12026_H1_i.pdf', '2025_H1_i.pdf?x=2026_H1_i.pdf']) {
+    assert.deepEqual(run(block(4).replace('2026_H1_i.pdf', wrong).replace('https://example.org/doc', ref)), []);
+  }
+});

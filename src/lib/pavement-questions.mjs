@@ -18,18 +18,21 @@ export function parsePavementQuestions(raw, grade, year, href) {
     if (!match) continue;
     const no = Number(match[1]);
     if (seen.has(no) || no < 1 || no > (grade === 1 ? 60 : 40)) continue;
-    const original = block.match(/\[問(\d+)を原本で解く[^]*?\]\((https:\/\/www\.dohkenkyo\.or\.jp\/[^)\s]+?\.pdf#page=[1-9]\d*)\)/);
+    // 保留・不備がある設問を、後続の同番号の解答で上書きしない。
+    seen.add(no);
+    const original = block.match(/^\[問(\d+)を原本で解く[^\]\n]*\]\((https:\/\/www\.dohkenkyo\.or\.jp\/[^?#)\s]*\.pdf#page=[1-9]\d*)\)/m);
     const pdf = original?.[2];
     const details = block.match(/<details>([\s\S]+?)<\/details>/)?.[1];
-    if (!pdf || Number(original?.[1]) !== no || !pdf.includes(String(2018+year)+'_H'+grade+'_i.pdf#page=') || !details) continue;
-    const answer = Number(details.match(/\*\*独自解答\s*（([1-4])）\*\*/)?.[1]);
-    if (!answer || !/^根拠\s+.*\]\(https:\/\/[^)\s]+\)/m.test(details)) continue;
+    if (!pdf || Number(original?.[1]) !== no || !details || details.includes('判定保留')) continue;
+    if (pdf.split('#')[0].split('/').at(-1) !== (2018 + year) + '_H' + grade + '_i.pdf') continue;
+    const answers = [...details.matchAll(/\*\*独自解答\s*（([1-4])）\*\*/g)];
+    if (answers.length !== 1 || !/^根拠\s+.*\]\(https:\/\/[^)\s]+\)/m.test(details)) continue;
+    const answer = Number(answers[0][1]);
     const query = block.match(/\]\(\/exam\/pavement\?([^)#]+)#pavement-drill\)/)?.[1];
     if (!query) continue;
     const params = new globalThis.URLSearchParams(query);
     const topic = params.get('topic');
     if (params.get('grade') !== String(grade) || !topic || !topics.has(topic)) continue;
-    seen.add(no);
     questions.push({ grade, year, no, title: match[2].trim(), topic, answer, pdf, href: href + '#' + generateHeadingId(heading) });
   }
   return questions;
