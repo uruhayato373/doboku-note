@@ -80,6 +80,7 @@ function meanWithoutMax(values) {
  * @param {Array<{collectedAt:string,acceptedSlugs?:string[]}>} args.requestRuns  gsc-indexing/history.json の runs
  * @param {string[]} [args.priorityQualifications]  重点資格の id（config/business-direction.json の qualifications[].id）
  * @param {Map<string,number>} [args.internalInbound]  パス → 内部リンク数（分かるときだけ）
+ * @param {Function} [args.standardsRedirect] 基準書の旧章から転送先とステータスを返す
  * @param {Date} [args.now]
  * @param {number} [args.cooldownDays=14]
  * @param {number} [args.minIndexed=MIN_INDEXED_FOR_OWN_MEAN]
@@ -88,6 +89,7 @@ export function buildIndexingPriority({
   batchResults,
   gscPageRows,
   legacyRoutes,
+  standardsRedirect = null,
   requestRuns = [],
   priorityQualifications = [],
   internalInbound = null,
@@ -96,9 +98,19 @@ export function buildIndexingPriority({
   minIndexed = MIN_INDEXED_FOR_OWN_MEAN,
 }) {
   const canon = (p) => (isLegacyPath(p) ? legacyRoutes.get(p) ?? p : p);
+  // 旧章での表示は新しい章の需要として扱う。検査結果や申請履歴のURLは変えない。
+  // 旧URLをGoogleが選んでいる間は、旧URLの表示だけを根拠に再申請の順位を上げない。
+  const inspected = new Map((batchResults ?? []).map(r => [canon(toPath(r.url)), classifyInspection(r.index)]));
+  const demandPath = (p) => {
+    if (!standardsRedirect || !p.startsWith("/standards/") || inspected.has(p)) return p;
+    const hit = standardsRedirect(p);
+    if (hit?.status !== 301 || !hit.to.startsWith("/standards/")) return p;
+    const target = toPath(hit.to);
+    return inspected.has(target) && inspected.get(target) !== "duplicate" ? target : p;
+  };
   const demand = new Map();
   for (const r of foldFragmentRows(gscPageRows ?? [])) {
-    const p = canon(toPath(r.keys?.[0]));
+    const p = demandPath(canon(toPath(r.keys?.[0])));
     const d = demand.get(p) ?? { impressions: 0, clicks: 0 };
     d.impressions += Number(r.impressions) || 0;
     d.clicks += Number(r.clicks) || 0;

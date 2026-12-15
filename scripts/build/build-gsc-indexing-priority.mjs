@@ -22,6 +22,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { latestReportRef, readJsonOrReport } from "../lib/metric-reports.mjs";
+import { parseRedirects } from "../checks/check-standards-legacy-urls.mjs";
 import { parseLegacyRedirects } from "../lib/legacy-routes.mjs";
 import { buildIndexingPriority, MIN_INDEXED_FOR_OWN_MEAN } from "../lib/gsc-indexing-priority.mjs";
 import { readDataset, readDatasetIf, readLatest } from "../lib/dataset-io.mjs";
@@ -52,11 +53,13 @@ if ((gscPage.rows ?? []).length === 0) {
   console.error(`[gsc-indexing-priority] ✗ gsc-page ${gscPageFile} は 0 行。型ごとの期待値を算定できない（全部 0 になりパス昇順に戻る）`);
   process.exit(1);
 }
-const legacyRoutes = existsSync(REDIRECTS) ? parseLegacyRedirects(readFileSync(REDIRECTS, "utf8")) : new Map();
+const redirectsText = existsSync(REDIRECTS) ? readFileSync(REDIRECTS, "utf8") : "";
+const legacyRoutes = parseLegacyRedirects(redirectsText);
+const standardsRedirect = parseRedirects(redirectsText);
 const requestRuns = readDatasetIf(REPO_ROOT, "gsc.indexing-history")?.runs ?? [];
 const priorityQualifications = readDataset(REPO_ROOT, "config.business-direction").qualifications.map((q) => q.id);
 
-const { counts, items, types } = buildIndexingPriority({ batchResults: batch.results, gscPageRows: gscPage.rows, legacyRoutes, requestRuns, priorityQualifications });
+const { counts, items, types } = buildIndexingPriority({ batchResults: batch.results, gscPageRows: gscPage.rows, legacyRoutes, standardsRedirect, requestRuns, priorityQualifications });
 
 const out = {
   schemaVersion: 1,
