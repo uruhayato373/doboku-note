@@ -1400,11 +1400,11 @@ DN-1214 の本番反映後は、本文中の最大 3 枠・右欄上端の build
 
 **起点**: 2026-10-26 に入れた試験日つきの文言が試験後も残ると「間に合う」が嘘になる。note 側（記事・マガジン説明・自己紹介）と台帳の直しは済み。残りはログインが要る 2 か所。
 
-1. ココナラ: 運営者が `npm run auth:login -- --service coconala` で入り直したあと、`node scripts/coconala/coconala-edit.mjs --service coconala-cce-essay-tensaku --fields body --commit` と同じく `coconala-cce-essay-shindan` で【本試験（11/29）前の返却について】の節を外す（台帳 `config/coconala-listings.json` は外し済み）。外したら `npm run check-coconala-live`
+1. ココナラ　12/15に公開ページの本文で2件とも旧案内を確認した。受付中の診断（4484121）を先に、休止中の旧単発（4425046）は休止を維持して確認する。運営者のログイン後、台帳に合わせて「本試験（11/29）前の返却について」の節を外す。旧単発を編集できない場合は再開せず、再開前の要修正として記録する。
 2. X: 運営者が `npm run auth:login -- --service x` で @doboku373 に入り直したあと `npm run x-profile-sync -- --commit`（自己紹介の最終行は台帳で差し替え済み）。固定ポスト（10/26 のスレッド・ココナラ添削 11/25 受付分まで を含む）を外すか差し替える（運営者）
 3. 資格もくじに埋め込んだマガジンのカード 3 枚が note のカードの保存で旧説明（2026年11月29日実施）のまま。次の同期でカードの取り直しで消えるかを確かめる
 
-**完了条件**: 1〜3 が済み、`npm run check-coconala-live` と `npm run x-profile-sync`（dry-run で一致）が通る。
+**完了条件**　1〜3を照合し、診断は `npm run check-coconala-live` の該当行、Xは `npm run x-profile-sync`（dry-run）で一致。通常検査が対象外とする旧単発は https://coconala.com/services/4425046 の本文と受付停止を個別に確認する。旧案内が残る場合は未解決として残す。
 
 ### [DN-0872] 主任技士 令和8年度の小論文の出題を、試験後にガイド・出題履歴・当日ページへ追記する
 タグ: [コンテンツ品質] [領域:教材] [時期:2027-01] [種類:制作] [起票:2026-10-26]
