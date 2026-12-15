@@ -87,7 +87,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-pitfalls-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-pitfalls-2",
       "relatedTo": "concrete-engineer/ce-haigou-kakunin-jun/youtube.longform",
       "idException": "imported-before-cutover",
@@ -112,13 +112,38 @@
         "contentSha256": "3e3c94824ddf91f1a44f63149b4e473a30a79fb4af491f70a8f5178360ea7ec5"
       },
       "times": {
-        "rendered": "2026-12-14T22:12:41.042Z"
+        "rendered": "2026-12-14T22:12:41.042Z",
+        "uploaded": "2026-12-15T22:14:43.092Z"
       },
       "delivery": {
         "inputSha256": "2fdaab8d9f237e612a8281b2a1a0ea2170a1e7463bbcb21f260c45d4bef9e477",
         "marker": "dn-single-0743d956bd64cb8935ffb70b55227cd07b73f3ad",
         "uploadRequestedAt": "2026-12-14T22:13:43.955Z",
-        "videoId": "s9t64nE0EK0"
+        "videoId": "s9t64nE0EK0",
+        "processedAt": "2026-12-15T22:14:42.534Z",
+        "thumbnailRequestedAt": "2026-12-15T22:14:43.120Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/s9t64nE0EK0/default.jpg?sqp=CLj1htkG&rs=AOn4CLC2roYtFR3TKKsC4vadX6K8JXUZzQ",
+          "https://i9.ytimg.com/vi/s9t64nE0EK0/mqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLCPAsEklpB3YCDVq3w_HJRE3Kqt8Q",
+          "https://i9.ytimg.com/vi/s9t64nE0EK0/hqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLAW0ya6F0MEkK9tv4ZUx6dwzatFdA",
+          "https://i9.ytimg.com/vi/s9t64nE0EK0/sddefault.jpg?sqp=CLj1htkG&rs=AOn4CLDrSOFtDEdgoDmKubmRM3wzsK0ofg",
+          "https://i9.ytimg.com/vi/s9t64nE0EK0/maxresdefault.jpg?sqp=CLj1htkG&rs=AOn4CLAXi1qtr2_KlCRONJZZlYfPQMiRPw",
+          "https://i9.ytimg.com/vi/s9t64nE0EK0/sardefault.jpg?sqp=CLj1htkG&rs=AOn4CLDohGFlsNlMKVyrNfDbyx1vS-xFng"
+        ],
+        "thumbnailAcceptedAt": "2026-12-15T22:14:46.726Z"
+      },
+      "platform": {
+        "id": "s9t64nE0EK0",
+        "url": "https://www.youtube.com/watch?v=s9t64nE0EK0",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-pitfalls-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-15T22:14:46.726Z"
       }
     },
     {
