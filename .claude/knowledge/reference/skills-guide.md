@@ -18,7 +18,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 ## カテゴリ別クイックリファレンス
 
 <!-- generated:skills:start（npm run build-capability-index が書く。手で直さない） -->
-スキル 100 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
+スキル 101 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
 
 ### コンテンツ制作（authoring）
 
@@ -114,6 +114,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/monitor` | ops | Monitor toolでバックグラウンド監視を起動する（dev/mojibake/ci/build/r2/frontmatter/health/mdx-validation）。 Use when user asks to [監視, モニター, monitor, /monitor]. |
 | `/playwright-auth` | ops | Windows・MacのPlaywright認証profileを診断・初回ログイン・状態確認・安全移行する |
 | `/review` | ops | 対象ファイルの種類を判定し、適切なレビュースキルを実行して結果を集約する統一入口。Use when user asks to [レビュー, /review, レビューして, 確認して, チェックして]. |
+| `/session-handoff` | ops | 土木ノートの作業・判断・検証と残件を端末内でセッション別に記録し、次の担当が再開する。Use when user asks to [引き継ぎ, 前回の続き, セッション記録, /session-handoff]. |
 | `/simplify` | ops | 変更中のコード（git diff）の再利用漏れ・過剰設計・無関係な編集・非効率を列挙し、承認の上で最小差分で直す。Use when user asks to [シンプル化, リファクタ, 冗長を削って, /simplify]. |
 | `/sync-r2-images` | ops | R2上の画像をローカルに同期する。Use when user asks to [画像が見えない, R2画像を同期, /sync-r2-images]. |
 
