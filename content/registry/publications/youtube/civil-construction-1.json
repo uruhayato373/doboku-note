@@ -781,7 +781,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryuui-1",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-ryuui-1",
       "relatedTo": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -806,13 +806,38 @@
         "contentSha256": "3feaf22d7242a1cf92202af3425897b6f52f80cf1097c9a1c44b58db3206ef9c"
       },
       "times": {
-        "rendered": "2026-12-14T22:11:06.356Z"
+        "rendered": "2026-12-14T22:11:06.356Z",
+        "uploaded": "2026-12-15T22:13:07.573Z"
       },
       "delivery": {
         "inputSha256": "f9a172d54d79729e03ea66430076d7d8c559a5f0f131681e5be70b8fa78f78f7",
         "marker": "dn-single-2c9e71320d9aadaebea013711ddeea5ed05c5111",
         "uploadRequestedAt": "2026-12-14T22:12:09.574Z",
-        "videoId": "Da6dvYHZF8w"
+        "videoId": "Da6dvYHZF8w",
+        "processedAt": "2026-12-15T22:13:06.922Z",
+        "thumbnailRequestedAt": "2026-12-15T22:13:07.644Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/Da6dvYHZF8w/default.jpg?sqp=CLj1htkG&rs=AOn4CLDdo-DZpK5KfR3Hmi_aTud_3Kkyig",
+          "https://i9.ytimg.com/vi/Da6dvYHZF8w/mqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLCBje3nA6K8D0dN__DmYNp8Nra_4w",
+          "https://i9.ytimg.com/vi/Da6dvYHZF8w/hqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLCv6wLOnvGMwLtmQ7a9BdhzPDPCMA",
+          "https://i9.ytimg.com/vi/Da6dvYHZF8w/sddefault.jpg?sqp=CLj1htkG&rs=AOn4CLCKHFVagiUpoOl5G8S94YB_dulVKw",
+          "https://i9.ytimg.com/vi/Da6dvYHZF8w/maxresdefault.jpg?sqp=CLj1htkG&rs=AOn4CLDdwGxneWx67DrIsckLc7L1h1P4Tw",
+          "https://i9.ytimg.com/vi/Da6dvYHZF8w/sardefault.jpg?sqp=CLj1htkG&rs=AOn4CLAZapHmter0IjzaSWRiEoqqRMLrQA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-15T22:13:11.590Z"
+      },
+      "platform": {
+        "id": "Da6dvYHZF8w",
+        "url": "https://www.youtube.com/watch?v=Da6dvYHZF8w",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-ryuui-1"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-15T22:13:11.590Z"
       }
     },
     {
