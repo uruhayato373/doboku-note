@@ -22,6 +22,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
+import { attachmentNeedsReview } from '../lib/note-attachments.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 
@@ -68,7 +69,15 @@ function boundaryOf(pdfRel, noteId) {
 
 // 1件 = 1アップロード。売れ筋（土木・総監模範論文）を先に、建設部門を後ろに。
 const jobs = [];
-for (const m of missing) for (const pdf of m.pdfs) jobs.push({ noteId: m.noteId, title: m.title, pdf, boundary: boundaryOf(pdf, m.noteId) });
+const held = [];
+for (const m of missing) {
+  if (attachmentNeedsReview(m)) {
+    held.push(m.noteId);
+    continue;
+  }
+  for (const pdf of m.pdfs) jobs.push({ noteId: m.noteId, title: m.title, pdf, boundary: boundaryOf(pdf, m.noteId) });
+}
+if (held.length) console.error('要照合 ' + held.length + ' 記事を自動添付から除外（既存添付・同名PDF・期待数を確認）: ' + held.join(', '));
 const rank = (j) => (/建設部門/.test(j.title) ? 1 : 0);
 jobs.sort((a, b) => rank(a) - rank(b));
 
@@ -90,8 +99,8 @@ console.log(`今回の対象: ${batch.length} 件（--limit ${LIMIT}・note の1
 
 if (!COMMIT) {
   for (const [i, j] of batch.entries()) console.log(`  ${String(i + 1).padStart(3)}. ${j.noteId}  ${j.title.slice(0, 44)}`);
-  console.log(`\n--commit で実添付。残 ${todo.length - batch.length} 件は翌日以降。`);
-  process.exit(0);
+  if (batch.length) console.log(`\n--commit で実添付。残 ${todo.length - batch.length} 件は翌日以降。`);
+  process.exit(held.length ? 1 : 0);
 }
 
 let ok = 0; let fail = 0; let consecutiveUploadFail = 0;
@@ -140,4 +149,4 @@ for (const [i, j] of batch.entries()) {
 console.log(`\n[note-attach-batch] 成功 ${ok} / 失敗 ${fail} / 残 ${todo.length - ok}`);
 console.log(`done-log: .claude/state/note-attach-done.json（commit すること）`);
 console.log(`確認: node scripts/checks/check-note-attachments.mjs --live`);
-process.exit(fail && ok === 0 ? 1 : 0);
+process.exit(fail || held.length ? 1 : 0);

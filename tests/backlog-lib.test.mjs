@@ -324,3 +324,16 @@ test('parseWhen / whenCovers: 単月と範囲、逆順と不正は null', async 
   assert.equal(whenCovers('2026-10..2026-12', '2026-11'), true);
   assert.equal(whenCovers('2026-10..2026-12', '2027-01'), false);
 });
+
+test('開始月が先なら選定・分類から外す。判断待ちや進行中を二重計上しない', () => {
+  const future = { tier: 'high', when: '2027-01..2027-03' };
+  const current = { tier: 'low', when: '2026-12' };
+  const cards = [future, current, {...future, tier:'hold'}, {...future, wip:true}];
+  const r = pickTasks(cards, {month:'2026-12'});
+  assert.deepEqual(r.run, [current]);
+  assert.equal(r.needsTagTotal, 1);
+  assert.deepEqual(r.later, [future]);
+  assert.equal(r.laterTotal, 1);
+  assert.equal(r.partitionOk, true);
+  assert.equal(pickTasks(cards, {month:'2027-01'}).runnableTotal, 2);
+});

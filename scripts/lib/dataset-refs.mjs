@@ -152,3 +152,12 @@ export const refContext = (read) => ({
   ...Object.fromEntries(Object.entries(REF_MASTERS).map(([key, id]) => [key, read(id)])),
   backlog: readFileSync(join(TODO_ROOT, 'backlog.md'), 'utf8'),
 });
+
+// 全員の担当解除後は参照元が空になる。参照先の誤記・欠損や空でない不正な行は許容しない。
+export function emptyClaimList(dataset, files) {
+  const ref = dataset.refs?.[0];
+  const claims = files[0]?.data?.claims;
+  return dataset.id === 'state.todo-claims' && dataset.refs?.length === 1 &&
+    ref.at === 'claims[].id' && ref.to === 'backlog-card' &&
+    files.length === 1 && Array.isArray(claims) && claims.length === 0;
+}

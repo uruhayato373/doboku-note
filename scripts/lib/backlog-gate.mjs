@@ -18,6 +18,7 @@ export function buildGate(backlogText, today) {
   const cards = parseBacklog(backlogText).filter((c) => c.id);
   const month = today.slice(0, 7);
   const view = (c) => ({ id: c.id, title: c.title, tier: c.tier, when: c.when, due: c.due, filed: c.filed, ageDays: c.filed ? daysBetween(c.filed, today) : null });
+  const withinWeek = (days) => days >= 0 && days < NEW_DAYS;
   const byAgeDesc = (a, b) => (b.ageDays ?? 0) - (a.ageDays ?? 0);
   // 判断待ちのうち [時期:] が来月以降のものは「判断の材料がそろう時期」が決まっている＝今は諮らない
   const holds = cards.filter((c) => c.tier === 'hold');
@@ -32,7 +33,9 @@ export function buildGate(backlogText, today) {
       decisions,
       decisionsLater,
       overdue: cards.filter((c) => c.due && c.due < today).map(view),
-      filedThisWeek: cards.filter((c) => c.filed && daysBetween(c.filed, today) <= NEW_DAYS).map(view),
+      dueSoon: cards.filter((c) => c.due && withinWeek(daysBetween(today, c.due))).map(view)
+        .sort((a, b) => a.due.localeCompare(b.due)),
+      filedThisWeek: cards.filter((c) => c.filed && withinWeek(daysBetween(c.filed, today))).map(view),
     },
     monthly: {
       lowWithoutWhen: cards.filter((c) => c.tier === 'low' && !c.when).map(view).sort(byAgeDesc),

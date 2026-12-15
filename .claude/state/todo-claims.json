@@ -5,42 +5,5 @@
     "startedAt": "ISO8601",
     "branch": "string"
   },
-  "claims": [
-    {
-      "id": "DN-0819",
-      "owner": "claude",
-      "startedAt": "2026-10-24T04:35:23.563Z",
-      "branch": null
-    },
-    {
-      "id": "DN-0262",
-      "owner": "kdp-operator",
-      "startedAt": "2026-11-01T07:20:31.869Z",
-      "branch": null
-    },
-    {
-      "id": "DN-0952",
-      "owner": "claude-code",
-      "startedAt": "2026-11-03T06:56:19.110Z",
-      "branch": null
-    },
-    {
-      "id": "DN-0706",
-      "owner": "pe1-cta-image",
-      "startedAt": "2026-11-03T22:49:10.979Z",
-      "branch": null
-    },
-    {
-      "id": "DN-0956",
-      "owner": "pe-retake-draft",
-      "startedAt": "2026-11-03T22:47:58.311Z",
-      "branch": null
-    },
-    {
-      "id": "DN-1268",
-      "owner": "claude-2B",
-      "startedAt": "2026-11-23T08:11:49.573Z",
-      "branch": "fix/weekly-collect-2b"
-    }
-  ]
+  "claims": []
 }

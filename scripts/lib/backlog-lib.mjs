@@ -285,7 +285,7 @@ export function findOrphanHeadings(text) {
 /**
  * 選定。コードで決定しモデルに委ねない（CLAUDE.md §5）。
  * @param {Array} cards parseBacklog の出力
- * @param {{limit?:number, classifyLimit?:number}} opts
+ * @param {{limit?:number, classifyLimit?:number, month?:string}} opts
  */
 export function pickTasks(cards, opts = {}) {
   const limit = opts.limit ?? 2;
@@ -302,9 +302,12 @@ export function pickTasks(cards, opts = {}) {
   // wip（[進行中]）は hold と同じ扱い＝自動選定バケットから外し、専用カウンタで数える
   // （DN-0093 批判的レビュー課題3: 選定器が wip を除外せず、複数セッション・Codex との
   //  同時実行防止が機能していなかった。note・移行・一括編集での競合事故を防ぐ）。
-  const isAuto = (c) => c.tier !== 'hold' && !c.wip;
+  const available = (c) => c.tier !== 'hold' && !c.wip;
+  const later = cards.filter((c) => available(c) && opts.month && parseWhen(c.when)?.start > opts.month);
+  const deferred = new Set(later);
+  const isAuto = (c) => available(c) && !deferred.has(c);
 
-  // 実行候補: hold・wip 以外の全カード（判断待ち／作業中は自動選定しない）。
+  // 実行候補: hold・wip・開始月が先のもの以外の全カード（判断待ち／作業中は自動選定しない）。
   // 旧 [実行:] 軸（誰が完了まで持てるか）は 2026-08-26 に廃止。単独で回せるかの判断は
   // 選定側のモデルが本文を読んで行う（タグに凍結すると陳腐化するため）。
   const runnable = cards.filter(isAuto).sort(byKindThenTier);
@@ -312,8 +315,8 @@ export function pickTasks(cards, opts = {}) {
   const holdTotal = cards.filter((c) => c.tier === 'hold').length;
   const wip = cards.filter((c) => c.tier !== 'hold' && c.wip).sort(byTier);
   const wipTotal = wip.length;
-  // 3 バケットは総数の真の分割であること。破れたら分類漏れ＝検査不成立として呼び出し側が落とす。
-  const partitionOk = runnable.length + holdTotal + wipTotal === cards.length;
+  // 4 バケットは総数の真の分割であること。破れたら分類漏れ＝検査不成立として呼び出し側が落とす。
+  const partitionOk = runnable.length + holdTotal + wipTotal + later.length === cards.length;
 
   // 分類キュー: kind が欠けているもの（partition ではなく作業キュー）
   const needsTag = cards
@@ -339,6 +342,8 @@ export function pickTasks(cards, opts = {}) {
     holdTotal,
     wip,
     wipTotal,
+    later,
+    laterTotal: later.length,
     partitionOk,
   };
 }

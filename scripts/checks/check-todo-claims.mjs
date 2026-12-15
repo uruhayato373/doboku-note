@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * todo の claim の残骸を期限で検出する（外部通信なし・DN-1128）。
+ * todo の claim の残骸と [進行中] との不一致を検出する（外部通信なし・DN-1128）。
  *
  * npm run check-todo-claims — .claude/state/todo-claims.json の claim のうち、startedAt から 7 日（CLAIM_MAX_DAYS）を過ぎたものを列挙して exit 1。
  * 並行セッションは claim を見て着手を避けるので、持ち主のいない claim はカードを塞ぐ。
@@ -10,25 +10,28 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CLAIMS_PATH, CLAIM_MAX_DAYS, readClaimsStore, staleClaims } from '../lib/todo-lifecycle.mjs';
+import { CLAIMS_PATH, CLAIM_MAX_DAYS, parseClaimsStore, claimMismatches, staleClaims } from '../lib/todo-lifecycle.mjs';
+import { parseBacklog } from '../lib/backlog-lib.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 
 const file = join(REPO_ROOT, CLAIMS_PATH);
-if (!existsSync(file)) {
-  console.log(`check-todo-claims: ${CLAIMS_PATH} が無い（claim 0 件）`);
-  process.exit(0);
-}
-const raw = readFileSync(file, 'utf8');
+let store;
+let cards;
 try {
-  JSON.parse(raw);
+  store = parseClaimsStore(existsSync(file) ? readFileSync(file, 'utf8') : null);
+  cards = parseBacklog(readFileSync(join(REPO_ROOT, '.claude/todo/backlog.md'), 'utf8'));
+  if (!cards.length) throw new Error('カード 0 件');
 } catch (e) {
-  console.error(`check-todo-claims: ${CLAIMS_PATH} が JSON として読めない（検査不成立）: ${e.message}`);
+  console.error('check-todo-claims: 検査不成立: ' + e.message);
   process.exit(2);
 }
-const store = readClaimsStore(raw);
+const issues = claimMismatches(cards, store);
+console.log('check-todo-claims: カード ' + cards.length + ' 件 / 担当の不整合 ' + issues.length + ' 件');
+for (const issue of issues) console.error('  ' + issue);
 const stale = staleClaims(store);
 console.log(`check-todo-claims: claim ${store.claims.length} 件を検査 / ${CLAIM_MAX_DAYS} 日超の残骸 ${stale.length} 件`);
 for (const s of stale) {
-  console.log(`  [残骸] ${s.id}（owner=${s.owner}）${s.ageDays === null ? 'startedAt が読めない' : `${s.ageDays} 日前に着手`} → node scripts/ops/todo-release.mjs ${s.id}`);
+  const hint = cards.some((c) => c.id === s.id && c.wip) ? '' : ' --orphan --reason "確認した理由"';
+  console.log(`  [残骸] ${s.id}（owner=${s.owner}）${s.ageDays === null ? 'startedAt が読めない' : `${s.ageDays} 日前に着手`} → node scripts/ops/todo-release.mjs ${s.id}${hint}`);
 }
-process.exit(stale.length ? 1 : 0);
+process.exit(stale.length || issues.length ? 1 : 0);

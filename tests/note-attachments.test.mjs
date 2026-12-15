@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { listAttachedFiles, saveAttachmentDraft } from '../scripts/lib/note-attach.mjs';
-import { isDraftOnlyLoss } from '../scripts/lib/note-attachments.mjs';
+import { attachmentNeedsReview, isDraftOnlyLoss } from '../scripts/lib/note-attachments.mjs';
 
 function draftPage(buttonNames, persistedFiles) {
   const clicks = [], navigations = [];
@@ -216,4 +216,13 @@ test('下書きだけの添付欠落: 公開版の本数が期待と一致する
   assert.equal(isDraftOnlyLoss({ ...lost, publishedCount: 2 }), false); // 原稿と食い違う
   assert.equal(isDraftOnlyLoss({ ...lost, editorCount: 1 }), false);
   assert.equal(isDraftOnlyLoss({ ...lost, expectedCount: 0, publishedCount: 0 }), false);
+});
+
+test('一部添付・期待値不一致・異なる場所の同名PDFは一括復旧の対象にしない', () => {
+  const item = {live:0, want:2, pdfs:['a/前編.pdf', 'a/pdf/後編.pdf']};
+  assert.equal(attachmentNeedsReview(item), false);
+  for (const change of [{live:1}, {live:null}, {want:1}, {pdfs:[]}, {pdfs:['a/版.pdf', 'a\\pdf\\版.PDF']},
+    {pdfs:['a/ガ.pdf', 'カ\u3099.pdf']}, {pdfs:['a.pdf', null]}]) {
+    assert.equal(attachmentNeedsReview({...item, ...change}), true);
+  }
 });

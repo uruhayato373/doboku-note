@@ -44,7 +44,7 @@ domain: strategy
 | Phase 2 | 達成率・成果・課題・学び・backlog 消化サマリ・「点検と Issue」（全件に行き先） | [analysis-triage.md](references/analysis-triage.md) |
 | Phase 2.5 | 計測ダイジェストの `OPP-…` を 1 件残らず処分して起票（`growth-triage`） | 同上 |
 | Phase 3 | 下の節一覧で `docs/reviews/weekly/YYYY-Www-review.md` に保存 | [output-and-handoff.md](references/output-and-handoff.md) |
-| Phase 3.5 | バックログの関門（🟣 判断待ち・期日切れ・直近 7 日の起票・7 日超の Issue） | 同上 |
+| Phase 3.5 | バックログの関門（🟣 判断待ち・期日切れ・今日から7日間の期日・直近 7 日の起票・7 日超の Issue） | 同上 |
 | Phase 4 | 申し送りの各項目末尾に振り分け先 → `/plan-weekly` で翌週計画 | 同上 |
 
 運用ルールと関連スクリプトの一覧 → [operations.md](references/operations.md)。

@@ -11,7 +11,7 @@ import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DATASETS, datasetDir } from '../scripts/lib/datasets.mjs';
-import { REF_TARGETS, checkRefs, refContext, refDeclarationError, refResolvers, valuesAt } from '../scripts/lib/dataset-refs.mjs';
+import { REF_TARGETS, emptyClaimList, checkRefs, refContext, refDeclarationError, refResolvers, valuesAt } from '../scripts/lib/dataset-refs.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
 test('valuesAt: 「*」「名前[]」「[]」で入れ子の値を集め、空の参照は数えない（B）', () => {
@@ -69,7 +69,7 @@ test('台帳: refs の宣言は形が正しく、宣言したデータセット�
       ? readdirSync(join(REPO_ROOT, datasetDir(x.id))).filter((f) => f.endsWith('.json')).map((f) => ({ file: `${datasetDir(x.id)}/${f}`, data: JSON.parse(readFileSync(join(REPO_ROOT, datasetDir(x.id), f), 'utf8')) }))
       : [{ file: x.path, data: readDataset(REPO_ROOT, x.id) }];
     const r = checkRefs(x, files, resolvers);
-    assert.ok(r.checked > 0, `${x.id}: 参照を 1 件も拾えない（場所の書き間違い）`);
+    assert.ok(r.checked > 0 || emptyClaimList(x, files), `${x.id}: 参照を 1 件も拾えない（場所の書き間違い）`);
     assert.deepEqual(r.broken.filter((b) => b.severity === 'error'), [], `${x.id}: 参照切れ`);
     assert.deepEqual(r.mismatched.filter((m) => m.severity === 'error'), [], `${x.id}: 写しの不一致`);
   }
@@ -97,4 +97,14 @@ test('refDeclarationError: 宣言の書き間違いを止める（未知の欄�
   assert.match(refDeclarationError({ at: 'a', to: 'product', severity: 'info' }), /severity/);
   assert.match(refDeclarationError({ at: 'a', to: 'article', copies: { x: 'y' } }), /copies を使えない/);
   assert.deepEqual(REF_TARGETS, ['qualification', 'product', 'article', 'experiment', 'affiliate-program', 'metric', 'backlog-card']);
+});
+
+test('担当解除で空になった配列だけを許容し、参照欄や実体の欠損は止める', () => {
+  const x = DATASETS.find((d) => d.id === 'state.todo-claims');
+  const files = [{data:{claims:[]}}];
+  assert.equal(emptyClaimList(x, files), true);
+  for (const data of [{}, {claims:null}, {claims:[{}]}, {claims:''}])
+    assert.equal(emptyClaimList(x, [{data}]), false);
+  assert.equal(emptyClaimList({...x, id:'other'}, files), false);
+  assert.equal(emptyClaimList({...x, refs:[{...x.refs[0], at:'claim[].id'}]}, files), false);
 });

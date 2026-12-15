@@ -2,7 +2,7 @@
 name: note-publish
 category: social
 description: >
-  note.com の有料記事を Playwright で下書き作成→境界検証→公開する Windows 決定的パブリッシャ。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開".
+  note.com の新規公開と公開済み記事の部分更新を案内する。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開".
 disable-model-invocation: true
 user-invocable: true
 argument-hint: "--article <article.md path> [--commit] [--schedule YYYY-MM-DDTHH:MM]"

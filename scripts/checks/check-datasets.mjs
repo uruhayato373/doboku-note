@@ -30,7 +30,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { AREAS, DATASETS, KINDS, areaOf, datasetFiles, datasetsFor, freshnessProblems, listAreaFiles, matchFiles, pathMatchesId, patternOf, resolveDataset } from '../lib/datasets.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
-import { REF_MASTERS, checkRefs, refContext, refDeclarationError, refResolvers } from '../lib/dataset-refs.mjs';
+import { REF_MASTERS, emptyClaimList, checkRefs, refContext, refDeclarationError, refResolvers } from '../lib/dataset-refs.mjs';
 import { WRITERS, writerBaselineProblems, writerProblems } from '../lib/dataset-writers.mjs';
 import { schemaOf, validateFiles } from '../lib/dataset-validate.mjs';
 import { loadDomains } from '../lib/domains.mjs';
@@ -227,7 +227,7 @@ for (const x of refDatasets) {
   refFiles += files.length;
   const r = checkRefs(x, files, resolvers);
   refsChecked += r.checked;
-  if (r.checked === 0) errors.push(`${x.id}: refs（${x.refs.map((ref) => ref.at).join('・')}）の場所に値が 1 件も無い。場所の書き方を確かめる`);
+  if (r.checked === 0 && !emptyClaimList(x, files)) errors.push(`${x.id}: refs（${x.refs.map((ref) => ref.at).join('・')}）の場所に値が 1 件も無い。場所の書き方を確かめる`);
   for (const b of r.broken) {
     refsBroken++;
     (b.severity === 'warn' ? warnings : errors).push(`${b.file}: ${b.where} の「${b.value}」は ${b.to} に実在しない（参照切れ）`);

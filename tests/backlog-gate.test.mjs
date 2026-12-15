@@ -40,3 +40,12 @@ test('月次は時期の無い 🟢・90 日超・今月の 🔴🟡 件数を�
   assert.deepEqual(g.monthly.stale.map((c) => c.id), ['DN-0003']);
   assert.equal(g.monthly.thisMonth, 2);
 });
+
+test('週次の7日は当日を含む。年越し・未来の起票・7日目の外側を区別する', () => {
+  const dates = ['2027-01-05', '2026-12-23', '2026-12-30', '2027-01-06', '2026-12-24'];
+  const text = ['## 🔴 高', ...dates.map((d,i) => '### [DN-000' + i + '] task\nタグ: [起票:' + d + '] [期日:' + d + ']')].join('\n');
+  const { weekly } = buildGate(text, '2026-12-30');
+  assert.deepEqual(weekly.dueSoon.map(c => c.due), ['2026-12-30', '2027-01-05']);
+  assert.deepEqual(weekly.filedThisWeek.map(c => c.filed).sort(), ['2026-12-24', '2026-12-30']);
+  assert.equal(weekly.overdue.length, 2);
+});

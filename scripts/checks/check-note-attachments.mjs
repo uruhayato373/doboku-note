@@ -34,7 +34,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { PDF_PROMISE_RE } from '../lib/note-frontmatter.mjs';
-import { expectedPdfs, frontmatterValue, articleNoteId, classifyAttachmentTargets, needsConfirm, walkArticles, publicAttachmentCount } from '../lib/note-attachments.mjs';
+import { attachmentNeedsReview, expectedPdfs, frontmatterValue, articleNoteId, classifyAttachmentTargets, needsConfirm, walkArticles, publicAttachmentCount } from '../lib/note-attachments.mjs';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
 import { fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
@@ -255,7 +255,7 @@ const shortPromised = short.filter((s) => s.promises);
 const shortSilent = short.filter((s) => !s.promises);
 console.log(`\n実検査 ${inspected} 件（対象 ${need.length}・取得失敗 ${fetchFail.length}）: 充足 ${ok} / 不足 ${short.length}`);
 console.log(`  暫定不足 ${provisional.length} → 再実測で解消 ${recovered.length} / 確定不足 ${short.length}（解消分は全件走査の取り逃し＝偽陰性）`);
-console.log(`  内訳: **本文で約束していて未添付 ${shortPromised.length} 件（購入者が受け取れない・緊急）** / 本文で触れず未添付 ${shortSilent.length} 件（方針判断）`);
+console.log(`  内訳: **本文で約束した添付が期待数未満 ${shortPromised.length} 件（優先確認）** / 本文で触れず期待数未満 ${shortSilent.length} 件（方針判断）`);
 
 // 復旧は note の 1日100アップロード上限で複数日に分かれる。別日・別PCから再開できるよう
 // 欠落リストを state に残す（.tmp は git 管理外で、過去の添付 done-log はこれで失われている）。
@@ -280,13 +280,17 @@ if (!ONLY) {
   console.log(`\n欠落リスト: ${datasetPath('state.note-attachments-missing')}（${short.length} 件）`);
 }
 if (short.length) {
-  console.error('\n✗ ライブに PDF が添付されていない（購入者が受け取れない）:');
+  console.error('\n✗ 公開ページの添付が期待数に届いていない:');
   for (const s of short) {
     console.error(`  ${s.noteId}  live=${s.live}/期待${s.want}  ${s.title}`);
+    if (attachmentNeedsReview({ live: s.live, want: s.want, pdfs: s.expected })) {
+      console.error('      要照合。既存添付、配布台帳と各PDFの版を確認するまで追加しない');
+      continue;
+    }
     for (const p of s.expected) console.error(`      node scripts/note/note-attach-file.mjs --note ${s.noteId} --file "${p}" --commit`);
   }
   // 最後の行は土曜の収集の段の理由（commandFailureReason は末尾 1 行を拾う）。修復コマンドの 1 行が「添付が exit 1」と読まれた（DN-1268）ので、件数の要約で終える
-  console.error(`\n✗ 未添付 ${short.length} 件（本文で約束 ${short.filter((s) => s.promises).length} 件）。復旧は PDF のある checkout で node scripts/note/note-attach-batch.mjs --commit（1 日 100 件まで）`);
+  console.error(`\n✗ 添付が期待数未満 ${short.length} 件（本文で約束 ${short.filter((s) => s.promises).length} 件）。PDFのある作業ツリーで node scripts/note/note-attach-batch.mjs を実行し要照合の記事を確認`);
 }
 if (fetchFailDominant(fetchFail.length, need.length)) { console.error('\n✗ 取得失敗が支配的＝検査不成立'); __exit(1); }
 __exit(short.length || promisedNoPdf.length ? 1 : 0);
