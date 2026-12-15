@@ -58,3 +58,12 @@ test('phasesFor: ココナラの添削の出品があれば、CTA の切り替�
   assert.match(pause.detail, /check-coconala-wiring/);
   assert.equal(phasesFor({ ...t, coconalaServices: undefined }, '2027-10-03').length, 5);
 });
+
+test('試験翌日の休止と後日の判定はそれぞれ当日まで残す。次回日程は推測しない', () => {
+  const t = { ...target, coconalaServices: ['service'] };
+  const at = day => mapRevenueCalendar({ targets: [t] }, cal('2027-05-16'), 'c.json', day);
+  assert.deepEqual(at('2027-05-17').events.map(e => e.date).sort(), ['2027-05-17', '2027-06-15']);
+  assert.equal(at('2027-05-17').pending.length, 1);
+  assert.deepEqual(at('2027-06-15').events.map(e => e.date), ['2027-06-15']);
+  assert.equal(at('2027-06-16').events.length, 0);
+});
