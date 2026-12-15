@@ -24,6 +24,8 @@ import { readDataset } from '../lib/dataset-io.mjs';
 import { unclassifiedProducts } from '../lib/product-lineup.mjs';
 import { syncIntroStandard, syncCovers, syncListings, personaPacks } from '../lib/product-note-derive.mjs';
 
+import { hasProductPrice } from '../lib/site-product-copy.mjs';
+
 const { products, errors } = loadProducts();
 const violations = [...errors];
 if (products.length === 0) {
@@ -37,6 +39,11 @@ const noteOnly = [];
 for (const p of products) {
   if (byId.has(p.id)) violations.push(`${p.id}: id が重複`);
   byId.set(p.id, p);
+  if (p.channel === 'note') {
+    for (const field of ['title', 'shortTitle', 'description', 'shortDescription', 'badge', 'ctaCatch', 'ctaButton']) {
+      if (hasProductPrice(p.catalog?.[field])) violations.push(`${p.id}: catalog.${field} に価格・割引率は記載しない`);
+    }
+  }
 }
 for (const p of products) {
   for (const inc of p.includes) if (!byId.has(inc)) violations.push(`${p.id}: includes の ${inc} が正本に無い`);

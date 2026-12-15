@@ -23,7 +23,6 @@ export interface OffsiteCtaItem {
   readonly channel: OffsiteChannel;
   readonly href: string;
   readonly shortTitle: string;
-  readonly price: string;
   /** 文脈連動の1行コピー（なぜこの記事の読者に効くか） */
   readonly catch: string;
   /** GA4 の data-cta-label */
@@ -208,7 +207,6 @@ export function resolveOffsiteCta(slug: string, now: number = Date.now()): Offsi
         channel: 'coconala',
         href: coconalaAffiliateHref(svc.serviceUrl),
         shortTitle: svc.shortTitle,
-        price: svc.price,
         catch: resolveCatch(rule.coconalaCatchById?.[id] ?? rule.coconalaCatch ?? '', now),
         trackLabel: `offsite-${id}`,
         affiliate: true,

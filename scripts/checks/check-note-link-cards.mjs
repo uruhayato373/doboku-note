@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 // 記事 MDX の <NoteLink>（自作 note へのリンクカード）が規約どおりかを検査する。
-// imageSrc は /images/note-links/*.webp で実在し拡張子と実体が WebP で一致すること、廃止済み coverImage の不使用、kind="product" の price 必須。exit 1 = 違反あり。
+// imageSrc は /images/note-links/*.webp で実在し拡張子と実体が WebP で一致すること、廃止済み coverImage の不使用、価格・割引率の記載禁止。exit 1 = 違反あり。
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join, relative } from "node:path";
 import { REPO_ROOT as ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
+
+import { noteLinkHasPrice } from '../lib/site-product-copy.mjs';
 
 const POSTS_DIR = SITE_CONTENT_ROOT;
 const OWN_NOTE_ARTICLE = /https?:\/\/(?:www\.)?note\.com\/dobokunote\/n\/[A-Za-z0-9]+[^\s)"'>]*/g;
@@ -50,7 +52,6 @@ for (const file of listArticles(POSTS_DIR)) {
     const imageSrc = attr(block, "imageSrc");
     const legacyCover = attr(block, "coverImage");
     const kind = attr(block, "kind") ?? "article";
-    const price = attr(block, "price");
 
     if (legacyCover) {
       errors.push(`${rel}:${line} coverImage は廃止済み。imageSrc を使う`);
@@ -68,10 +69,8 @@ for (const file of listArticles(POSTS_DIR)) {
       }
     }
 
-    if (kind === "product") {
-      productCount++;
-      if (!price) errors.push(`${rel}:${line} kind=\"product\" には price が必要`);
-    }
+    if (kind === "product") productCount++;
+    if (noteLinkHasPrice(block)) errors.push(`${rel}:${line} NoteLink に価格・割引率は記載しない`);
   }
 
   // NoteLink ブロックを空白化し、自社note記事の生リンクだけを検出する。

@@ -276,3 +276,25 @@ test('総監の資格トップ（hub-cta）とココナラ: 口頭試験の時�
   assert.deepEqual(got.map((g) => g.hub), [0, 1, 1, 0]);
   if (waterResult === tankanResult) assert.deepEqual(got.map((g) => g.water), [0, 1, 1, 0]);
 });
+
+test('技士の速報は試験翌日から冒頭を空け、復習教材を末尾で案内する', async (t) => {
+  const { resolvePlacement } = await loadPlacement();
+  const exam = calendar.exams['concrete-engineer'].events.exam.date;
+  const slug = 'concrete-engineer-guide-r08-answers';
+  assert.equal(topIdAt(resolvePlacement, slug, 'guide', jst(exam, '23:59:59')), 'ce-chokuzen-pack');
+  t.mock.method(Date, 'now', () => jst(shiftDays(exam, 1), '00:00:00'));
+  const placement = resolvePlacement(slug, 'guide');
+  assert.equal(placement.top, undefined);
+  assert.equal(placement.end?.magazineId, 'ce-anki-note');
+});
+
+test('建設部門の出題テーマは本文の科目別教材を使い、総監の精読ガイドを重ねない', async () => {
+  const { resolvePlacement } = await loadPlacement();
+  for (const subject of ['road', 'required', 'river-coast']) {
+    const placement = resolvePlacement('pe-construction-' + subject + '-exam-themes', 'keyword');
+    assert.equal(placement.top, undefined);
+    assert.deepEqual(placement.inline, []);
+    assert.equal(placement.end, undefined);
+  }
+  assert.equal(resolvePlacement('pe-comprehensive-management-keyword-2026', 'keyword').inline[0]?.magazineId, 'tankan-reading-guide');
+});

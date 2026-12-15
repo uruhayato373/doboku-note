@@ -9,7 +9,7 @@ interface ImageVariant {
   output: { url: string };
 }
 
-/** 単品note記事はMDXの題名・価格を保ち、明示した教材分類の画像を共用する。 */
+/** 単品note記事はMDXの題名を保ち、明示した教材分類の画像を共用する。 */
 export function noteCtaFamilyImage(family: string) {
   const entry = (sharedImages.families as Record<string, { qualification: string; body: ImageVariant }>)[family];
   if (!entry?.body) return undefined;
@@ -49,11 +49,10 @@ export function noteCtaImage(id: string, format: 'body' | 'tile' = 'body', surfa
     src: variant.output.url,
     width: variant.format.width,
     height: variant.format.height,
-    alt: `${product.title}。${product.shortDescription || product.description}。教材の内容を見る（note）`,
+    alt: `${product.title}。${product.shortDescription || product.description} 教材の内容を見る（note）`,
     caption: {
       title: product.title,
       description: product.shortDescription || product.description,
-      price: product.price,
     },
   };
 }
