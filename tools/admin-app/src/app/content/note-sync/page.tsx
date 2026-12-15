@@ -71,15 +71,22 @@ function blockedRows(items: SyncItem[], blockers: Plan['blockers']): DataTableRo
 }
 
 const READY_COLUMNS: DataTableColumn[] = [
+  { key: 'rank', label: '同期順', num: true },
   { key: 'title', label: '記事', wrap: true },
   { key: 'exam', label: '資格' },
+  { key: 'direct', label: '単品（円）', num: true },
+  { key: 'share', label: '誌面按分（円）', num: true },
+  { key: 'views', label: '前月PV', num: true },
   { key: 'parts', label: '未反映' },
 ];
 
 function readyRows(items: SyncItem[]): DataTableRow[] {
   return items.map((i) => ({
     id: i.path,
-    values: { title: i.title, exam: i.exam ?? null, parts: partsText(i) },
+    values: {
+      rank: i.rank ?? null, title: i.title, exam: i.exam ?? null, parts: partsText(i),
+      direct: i.priority?.directYen ?? null, share: i.priority?.magazineShareYen ?? null, views: i.priority?.pageViews ?? null,
+    },
     cells: { title: <Title item={i} />, exam: <span className="text-xs">{i.exam}</span>, parts: <Parts item={i} /> },
   }));
 }
@@ -141,6 +148,10 @@ export default async function NoteSyncPage({ searchParams }: { searchParams: Pro
 
           {tab === 'ready' && (
             <>
+              <p className="text-sm text-muted-foreground">
+                直近90日の単品販売額と、マガジン販売額を全収録記事で均等に割った推定額の合計順です。
+                同額なら単品販売額、前月の閲覧数、作業の軽さを優先します。該当する記録がない欄は「—」です。
+              </p>
               <DataTable columns={READY_COLUMNS} rows={readyRows(ready)} filter="記事・資格で絞り込む" />
             </>
           )}

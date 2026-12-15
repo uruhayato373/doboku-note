@@ -7,6 +7,45 @@ import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { classifySync, hasBoundaryHeading, orderForRun, SAFE_ABORTS } from '../scripts/lib/note-sync-plan.mjs';
 
+const article = (noteId, extra = {}) => ({ noteId, path: noteId, title: noteId, status: 'ready', parts: ['body'], ...extra });
+const today = '2026-12-15';
+const sale = (title, price, date = today) => ({ type: 'article', title, price, date });
+const bundle = (productId, price) => ({ type: 'magazine', productId, price, date: today });
+
+test('直近90日の単品販売額で上限を切る前に並べる。保留・反映済み・会員売上・期間外は除外', () => {
+  const items = [article('a', { parts: ['cover'] }), article('b', { images: 5 }), article('c', { status: 'blocked' }), article('d', { status: 'synced' })];
+  const sales = [sale('a', 500), sale('b', 300, '2026-09-17'), sale('b', 300), sale('c', 900), sale('d', 800),
+    sale('a', 900, '2026-09-16'), sale('a', 900, '2026-12-16'), { ...sale('a', 900), type: 'membership' }];
+  const ordered = orderForRun(items, { today, sales });
+  assert.deepEqual(ordered.map(i => [i.rank, i.noteId, i.priority.directYen]), [[1, 'b', 600], [2, 'a', 500]]);
+  assert.equal(ordered.slice(0, 1)[0].noteId, 'b');
+  assert.equal(items[1].priority, undefined);
+});
+
+test('同じ誌面の重複を除き、全収録記事で按分。別の誌面と単品は加算し、絞り込みで配分を変えない', () => {
+  const items = [article('a'), article('b'), article('c', { status: 'synced' }), article('d', { status: 'blocked' })];
+  const magazines = [
+    { sotId: 'pe-construction-required-magazine', notes: ['a', 'a', 'b', 'c', 'd', 'e'].map(key => ({ key })) },
+    { sotId: 'other', notes: [{ key: 'a' }] },
+  ];
+  const sales = [bundle('bk-i-required-essay-magazine', 1000), bundle('other', 100), sale('a', 50), bundle('unknown', 3000)];
+  const all = orderForRun(items, { today, sales, magazines });
+  assert.deepEqual(all.map(i => i.priority.score), [350, 200]);
+  const scoped = orderForRun(items, { today, sales, magazines }, 'b');
+  assert.deepEqual(scoped.map(i => [i.rank, i.noteId, i.priority.magazineShareYen]), [[1, 'b', 200]]);
+});
+
+test('題名の重複は範囲外でも除外する。PV の販売欄を足さず、同額なら単品、PV、作業量、パスの順', () => {
+  const items = ['b', 'a', 'c', 'd', 'e'].map(id => article(id));
+  items.push(article('outside', { status: 'synced', title: 'a' }));
+  const views = ['a', 'b', 'c'].map((title, i) => ({ title, pageViews: 100 - i, salesYen: 9000 }));
+  const magazines = [{ sotId: 'm', notes: [{ key: 'b' }] }];
+  const signals = { today, views, magazines, sales: [sale('a', 5000), sale('d', 100), sale('c', 100), bundle('m', 100)] };
+  const ordered = orderForRun(items, signals);
+  assert.deepEqual(ordered.map(i => i.noteId), ['c', 'd', 'b', 'a', 'e']);
+  assert.deepEqual(orderForRun(items, signals, 'a')[0].priority, { directYen: null, magazineShareYen: null, score: 0, pageViews: null });
+});
+
 const base = { bodyReason: null, assetDrift: false, tagDrift: false, metaDrift: false, coverReason: null, abort: null, imageMissing: [], pdfPending: false, pdfLocal: false };
 
 test('何も変わっていなければ反映済み', () => {
@@ -71,7 +110,7 @@ test('有料境界の見出しは paidBoundary（無ければ 試験問題|予�
   assert.equal(hasBoundaryHeading('## 模範論文\n本文', '模範論文'), true);
 });
 
-test('週次は本文なし → 画像なしの本文 → 画像ありの本文の順に流し、反映待ちだけを選ぶ', () => {
+test('売上・PV がないときは本文なし → 画像なしの本文 → 画像ありの本文の順に流し、反映待ちだけを選ぶ', () => {
   const items = [
     { path: 'c', status: 'ready', parts: ['body'], images: 2 },
     { path: 'a', status: 'ready', parts: ['cover'], images: 5 },
