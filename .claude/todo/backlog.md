@@ -295,18 +295,13 @@
 ## 🟡 中 — 重要度が中くらい
 
 ### [DN-1448] ココナラの出品の更新が必須の選択欄の未選択で弾かれたとき、成功と出さず欄の名前を出す
-タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-15]
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-15] [待ち:承認] [再開:運営者が建設部門の添削の対応可能時間帯を承認し、PR 1957 をマージしたとき]
 
-**起点**: 2026-12-15、休止中の主任技士の添削（services/4425046）の本文を `coconala-edit.mjs --fields body --commit` で直したとき、ココナラの必須の選択欄（受講形式・用途・対応可能時間帯・レベル）が未選択で保存が弾かれたのに、送信の段は `更新する: {"ok":true,"errors":[]}` と出た。保存後の読み直しが食い違いを見つけて exit 2 になったので偽の完了にはならなかったが、理由が出ない。`scripts/lib/coconala-form.mjs` の `submitForm` は「公開する」だけ遷移先を見て、「更新する」は画面の「〜の選択は必須です」を拾わない。
+**残り**: 公開中 10 件の編集画面を読み、未選択の必須欄は `coconala-pe-construction-tensaku`（services/4502256）の「対応可能時間帯」だけ。このままだと文面や価格の更新が弾かれる。ほかの出品は「平日夜・土曜日」。未選択を送信前に知らせる修正は PR 1957（`readEmptyRequiredGroups`・`tests/coconala-submit-choice.test.mjs`）。
 
-公開中の出品のうち 8 件（shindan・pe-construction-tensaku・pe-sokan-tensaku・pe-water-tensaku・月額 4 件）は、台帳 `config/coconala-listings.json` の `checkboxGroups` に 4 項目がそろっていない。実物の画面で選択済みかは未確認で、未選択なら次の文面や価格の更新で同じように弾かれる。
+**やること**: 運営者が値を承認したら、`config/coconala-listings.json` の `checkboxGroups` に書き、`node scripts/coconala/coconala-edit.mjs --service coconala-pe-construction-tensaku --fields checkboxGroups --commit` で画面へ入れる。
 
-**やること**
-1. `submitForm` が「必須です」の文言を拾い、`ok:false` と欄の名前を出す（回帰テストつき）
-2. `--commit` なしの dry-run で、必須の選択欄が空なら警告する
-3. 8 件の編集画面の選択状態を読み、空の欄は運営者が値を承認してから台帳と画面に入れる
-
-**完了条件**: 必須欄が空の画面を使ったテストで `submitForm` が `ok:false` になり、公開中の 10 件の dry-run で必須欄の警告が 0 件。
+**完了条件**: 公開中の 10 件の dry-run で必須の選択欄の警告が 0 件。
 
 
 ### [DN-1444] 口頭試験期の単品案内を優先し、教材一覧に直接出ない有料記事の扱いを決める
