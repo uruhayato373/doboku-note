@@ -27,7 +27,6 @@ export type ResolvedHubCta = {
   title1: string;
   title2: string;
   sub: string;
-  price?: string | undefined;
   cta: string;
   url: string;
   trackLabel: string;
@@ -70,8 +69,6 @@ export function resolveHubCta(
       title1: season.title ?? mag.shortTitle ?? mag.title,
       title2: '',
       sub: season.sub,
-      // price は「¥3,480（6テーマ…）」等の説明入りがあるので先頭の金額だけをピル表示に使う
-      price: mag.price?.match(/[¥￥][\d,]+/)?.[0] ?? mag.price,
       cta: '詳しく見る',
       url: buildMagazineUrl(mag, utm),
       trackLabel: utm,

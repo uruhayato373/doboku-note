@@ -446,6 +446,9 @@ function resolvePlacementRaw(
     };
   }
 
+  // 出題テーマ分析には本文に科目別の教材がある。総監の用語向けの案内を重ねない。
+  if (slug.startsWith('pe-construction-') && slug.endsWith('-exam-themes')) return EMPTY;
+
   // 1.7. 技術士 建設部門 2次: 必須科目I・道路 過去問 + 論文ガイド → 該当 BK 模範解答集（公開時に発火）
   //      筆記合格発表から 1 月末までは、年度別の過去問（必須I・選択科目）の冒頭に口頭試験の教材を出す（DN-0902）。
   //      論文の書き方ガイドは来年の受験者向けなので出さない。
@@ -1010,7 +1013,11 @@ function resolvePlacementRaw(
     return { top: slot(cceAfterExam ? 'cce-essay-reiwa-pack' : 'cce-takuitsu-chokuzen-pack', slug, 'top'), inline: [] };
   }
   if (slug === 'concrete-engineer-guide-r08-answers') {
-    return { top: slot(isAfterExamDay('concrete-engineer', 'exam') ? 'ce-anki-note' : 'ce-chokuzen-pack', slug, 'top'), inline: [] };
+    // 試験後は正答の確認と結果別の案内を先に読み、復習教材は本文の後で選べるようにする。
+    if (isAfterExamDay('concrete-engineer', 'exam')) {
+      return { end: slot('ce-anki-note', slug, 'review'), inline: [] };
+    }
+    return { top: slot('ce-chokuzen-pack', slug, 'top'), inline: [] };
   }
 
   if (/^concrete-diagnostician-guide-(study-method|trends|juken-tejun)$/.test(slug)) {

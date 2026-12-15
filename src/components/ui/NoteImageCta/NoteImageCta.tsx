@@ -5,7 +5,7 @@ interface NoteImageCtaProps {
   href: string;
   image: {
     src: string; width: number; height: number; alt: string;
-    caption?: { title: string; description: string; price: string | undefined };
+    caption?: { title: string; description: string };
   };
   trackLabel: string;
   placement: string;

@@ -734,10 +734,10 @@ function PremiumInterestCard({
           全{quizQuestionCount("civil-1")}問の無料演習はそのまま。苦手分野の分析、復習スケジュール、端末間同期を追加する買い切り機能を検討しています。
         </p>
         <div className="mt-4 rounded-card-content bg-(--bg) p-4 text-sm leading-6 text-(--ink-body)">
-          価格仮説は<strong className="text-(--ink)">資格ごと買い切り ¥980〜¥1,480</strong>。現在は需要検証中で、決済も連絡先入力もありません。
+          資格ごとの買い切りを検討しています。利用希望を匿名で記録するだけで、決済や連絡先の入力はありません。
         </div>
         <Button onClick={() => markInterest("premium_intent")} aria-pressed={mainSelected} size="md" block className="mt-4">
-          {mainSelected ? "購入意向を記録しました" : "この内容なら使いたい（匿名で記録）"}
+          {mainSelected ? "利用希望を記録しました" : "この内容なら使いたい（匿名で記録）"}
         </Button>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {interestButton("email_interest", "メールで学習レポート", "復習状況と先行案内。今はアドレスを取得しません")}

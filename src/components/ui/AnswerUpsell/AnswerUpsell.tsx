@@ -6,7 +6,7 @@ import Arrow from '@/components/ui/Arrow/Arrow';
 /**
  * AnswerUpsell — 解説を絞った過去問ページ（src/config/answer-gate.json）で、開いた「解答・解説」の末尾に置く 1 行の導線。
  * rehype-answer-reveal.ts が ExamPoint の位置に <answerupsell> を置き、DocPage の components がこれに解決する。
- * サイトに無いもの（ほかの選択肢の理由と要点）を言う。価格は商品の設定から引き、直書きしない。
+ * サイトに無いもの（ほかの選択肢の理由と要点）を言う。価格は販売先で確認する。
  */
 export default function AnswerUpsell({ slug }: { readonly slug: string }) {
   const product = getMagazine(ANSWER_GATE_PRODUCT_ID);
@@ -26,7 +26,7 @@ export default function AnswerUpsell({ slug }: { readonly slug: string }) {
         ほかの選択肢がなぜ誤りか・適切かと、この問題の引っかけ（要点）は過去問 PDF 合本に収録
       </span>
       <span className="mt-1 flex items-center gap-1 text-[13px] text-brand-deep dark:text-brand group-hover:underline">
-        {product.shortTitle ?? product.title}{product.price ? `（${product.price}）` : ''}を note で見る
+        {product.shortTitle ?? product.title}を note で見る
         <Arrow />
       </span>
     </a>
