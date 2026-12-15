@@ -45,3 +45,17 @@ test('別の Chrome が稼働中で起動を見送った回も、全記事を失
   assert.equal(result.deferred.length, 4);
   assert.match(result.deferred[0].reason, /^browser-busy: .*ログイン切れではない/);
 });
+
+test('時間切れの当人は再試行せず、後続の未着手だけを次のプロセスへ戻す', () => {
+  const log = '[article] na1\n[OK] saved\n[article] nb2\n[TIMEOUT] nb2 が 12 分で終わらない\n[done] ok=1 fail=1 skip=0 deferred=0 / 4';
+  const result = classifyNoteSyncRun(items, log);
+  assert.equal(result.attempted, 2);
+  assert.equal(result.updated.length, 1);
+  assert.deepEqual(result.failed.map(x => x.path), ['article/nb2']);
+  assert.match(result.failed[0].reason, /TIMEOUT/);
+  assert.deepEqual(result.remaining, items.slice(2));
+  // 出力の末尾が欠けたり、その後にも別の記事が始まっていたりする場合は自動で再開しない。
+  assert.deepEqual(classifyNoteSyncRun(items, log.split('[done]')[0]).remaining, []);
+  assert.deepEqual(classifyNoteSyncRun(items, log + '\n[article] nc3').remaining, []);
+  assert.deepEqual(classifyNoteSyncRun(items, log.replace('TIMEOUT] nb2', 'TIMEOUT] na1')).remaining, []);
+});

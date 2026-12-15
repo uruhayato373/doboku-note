@@ -5,6 +5,11 @@ export function parseNoteSyncRun(text) {
   for (const line of text.split('\n')) {
     const m = line.match(/^\[(article|skip)\] (n[0-9a-f]+)/);
     if (m) { cur = m[2]; result[cur] = m[1] === 'skip' ? `skip: ${line.slice(0, 160)}` : null; continue; }
+    const timeout = line.match(/^\[TIMEOUT\] (n[0-9a-f]+)\s/);
+    if (timeout && timeout[1] === cur && result[cur] !== 'ok') {
+      result[cur] = line.slice(0, 160);
+      continue;
+    }
     const deferred = line.match(/^\[DEFER\] (n[0-9a-f]+) attachment-daily-limit/);
     if (deferred) { result[deferred[1]] = 'attachment-daily-limit'; continue; }
     if (!cur || result[cur]?.startsWith?.('skip')) continue;
@@ -29,16 +34,25 @@ export function launchBlockedReason(text) {
 export function classifyNoteSyncRun(items, text) {
   const results = parseNoteSyncRun(text);
   const launchBlocked = launchBlockedReason(text);
-  const updated = [], failed = [], deferred = [];
+  const updated = [], failed = [], deferred = [], remaining = [];
+  // 子プロセスがエディタを閉じて [done] を出した場合だけ、未着手の末尾を別プロセスに回す。
+  // 出力欠落・別の記事の開始・中断した本人は再送の根拠にしない。
+  const timeoutIndex = items.findIndex(item => results[item.noteId]?.startsWith('[TIMEOUT]'));
+  const done = text.match(/^\[done\] ok=(\d+) fail=(\d+) skip=(\d+) deferred=(\d+) \/ (\d+)\s*$/m);
+  const resume = timeoutIndex >= 0 && !launchBlocked && done && done.index > text.lastIndexOf('[TIMEOUT]') &&
+    Number(done[5]) === items.length && done.slice(1, 5).reduce((sum, n) => sum + Number(n), 0) === timeoutIndex + 1 &&
+    items.slice(0, timeoutIndex + 1).every(x => results[x.noteId]) &&
+    items.slice(timeoutIndex + 1).every(x => !Object.hasOwn(results, x.noteId));
   const limitIndex = items.findIndex((item) => results[item.noteId] === 'attachment-daily-limit');
   for (const [index, item] of items.entries()) {
     const result = results[item.noteId];
     const entry = { path: item.path, parts: item.parts };
-    if (result === 'ok') updated.push(entry);
+    if (resume && limitIndex < 0 && index > timeoutIndex) remaining.push(item);
+    else if (result === 'ok') updated.push(entry);
     else if (limitIndex >= 0 && index >= limitIndex && (!result || result === 'attachment-daily-limit')) {
       deferred.push({ ...entry, reason: 'attachment-daily-limit' });
     } else if (launchBlocked && !result) deferred.push({ ...entry, reason: launchBlocked }); // 起動していないので失敗に数えず次回へ
     else failed.push({ ...entry, reason: result || '結果なし（連続失敗で中断された可能性）' });
   }
-  return { updated, failed, deferred, attempted: Object.keys(results).length, dailyLimit: limitIndex >= 0, launchBlocked };
+  return { updated, failed, deferred, remaining, attempted: Object.keys(results).length, dailyLimit: limitIndex >= 0, launchBlocked };
 }

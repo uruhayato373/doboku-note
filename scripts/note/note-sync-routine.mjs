@@ -136,7 +136,8 @@ function runUpdate(chunk) {
   return { ...run, ms: Date.now() - t0 };
 }
 
-async function syncArticles(items) {
+async function syncArticles(planned) {
+  const items = planned.slice();
   const updated = []; const failed = []; const deferred = []; let attempted = 0;
   const defer = (list, reason) => deferred.push(...list.map((item) => ({ path: item.path, parts: item.parts, reason })));
   // 1 記事あたりの見込みは、この実行で更新を試みた記事数と note-update-body にかかった時間から出す
@@ -185,13 +186,21 @@ async function syncArticles(items) {
     }
     if (!chunk.length) continue;
     const run = runUpdate(chunk);
-    spentMs += run.ms; tried += chunk.length;
+    spentMs += run.ms;
     if (run.status === 2) { // account gate（dobokunote 未ログイン）
       problems.push('note にログインできていない（account gate で停止）');
       notify('note のログインが切れています。同期を止めました');
       return { updated, failed, deferred, attempted, stopped: true, loggedOut: true };
     }
     const results = classifyNoteSyncRun(chunk, run.out);
+    tried += chunk.length - results.remaining.length;
+    if (results.remaining.length) {
+      // 中断した本人を含めず、締切・Drive・ログインの検査を次の塊でも通す。
+      const finished = slice.filter(item => !results.remaining.includes(item));
+      items.splice(i - slice.length, slice.length, ...finished, ...results.remaining);
+      i -= results.remaining.length;
+      console.log(TAG + ' 時間切れ後の未着手 ' + results.remaining.length + ' 件を次の処理に戻した');
+    }
     updated.push(...results.updated); deferred.push(...results.deferred);
     attempted += results.attempted;
     // 画像の挿入・エディタの読み込みの一時的な失敗は、単発で 1 回だけ流し直す（note-update-body の案内どおり）

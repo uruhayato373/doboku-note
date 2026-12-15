@@ -648,6 +648,13 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   // 4.4 本文画像アップロード（トークン段落 → 実画像）。leftover 残存/失敗は保存せず中断。
   if (images.length) {
     const r = await insertImagesAtPlaceholders(page, images, { tag: '[4.4]' });
+    if (r.interrupted) {
+      abortReason = r.interrupted;
+      const message = abortReason === 'img-lost' ? '挿入した画像がエディタに無い' : '画像が CDN 確定せず';
+      console.error('[4.4] ABORT: ' + message + ' → 後続の置換と保存を中止');
+      await page.screenshot({ path: join(ROOT, '.tmp/nu-' + abortReason + '-' + noteId + '.png') }).catch(() => {});
+      return false;
+    }
     if (r.leftover.length) { console.error(`[4.4] ABORT: 画像トークン残存（${r.leftover.join(' ')}）→ 保存しない`); await page.screenshot({ path: join(ROOT, `.tmp/nu-imgleft-${noteId}.png`) }); return false; }
     if (r.failed.length && !IMG_LENIENT) { console.error(`[4.4] ABORT: 画像挿入に失敗（${r.failed.length}件）→ 保存しない（--img-lenient で続行可）`); await page.screenshot({ path: join(ROOT, `.tmp/nu-imgfail-${noteId}.png`) }); return false; }
     if (!r.settled && !IMG_LENIENT) {
@@ -851,7 +858,10 @@ const articles = loadArticles();
 console.log(`=== note-update-body: ${articles.length} 件 / mode=${COMMIT ? 'COMMIT(ライブ反映)' : 'DRY-RUN(反映しない)'}${SYNC ? ' / 記事単位の同期' : ''} ===`);
 
 // --sync: 記事ごとの反映計画（未反映の部品と、止まっている理由）。--parts: 部品を明示。どちらも無ければ本文だけ。
-const planByPath = SYNC ? new Map((await buildSyncPlan(ROOT)).items.map((i) => [i.path, i])) : null;
+// 本文の有料境界で止まった記事は、著者確認後に明示した単発だけ再判定する。
+const retryBoundaryPath = FORCE_RETRY && ARTICLE_ARG && !LIST_ARG
+  ? relative(ROOT, resolve(ROOT, ARTICLE_ARG)).split('\\').join('/') : undefined;
+const planByPath = SYNC ? new Map((await buildSyncPlan(ROOT, { retryBoundaryPath })).items.map((i) => [i.path, i])) : null;
 const needCover = SYNC || (PARTS_ARG || '').includes('cover');
 const coverTargets = needCover ? new Map((await loadNoteCoverInventory(ROOT)).targets.filter((t) => t.kind === 'article').map((t) => [t.source, t])) : null;
 const design = needCover ? designVersions(ROOT) : null;

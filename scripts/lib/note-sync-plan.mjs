@@ -86,7 +86,7 @@ function republishReport(root) {
 /**
  * 記事 1 本の状態。純関数（テストから直接呼ぶ）。
  * @param {{ bodyReason: string|null, assetDrift: boolean, tagDrift: boolean, titleDrift?: boolean, metaDrift: boolean, coverReason: string|null,
- *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean, pdfVersionProblem?: boolean,
+ *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean, pdfVersionProblem?: boolean, retryBoundary?: boolean,
  *           memberTrial?: string|null, boundaryMissing?: boolean }} s
  * @returns {{ parts: string[], reasons: object, status: 'synced'|'ready'|'blocked', blocker: string|null, needsPdfPull: boolean }}
  */
@@ -103,7 +103,8 @@ export function classifySync(s) {
   if (!parts.length) return { parts, reasons, status: 'synced', blocker: null, needsPdfPull: false };
   // 会員特典の公開範囲は frontmatter の memberTrial を書けば解消する（中断台帳は次の成功で消える）
   const trialResolved = s.abort?.reason === 'trial-guard' && s.memberTrial;
-  if (s.abort && !SAFE_ABORTS.has(s.abort.reason) && !trialResolved) {
+  const retryBoundary = s.abort?.reason === 'boundary' && s.retryBoundary;
+  if (s.abort && !SAFE_ABORTS.has(s.abort.reason) && !trialResolved && !retryBoundary) {
     const blocker = s.abort.reason === 'trial-guard' ? 'trial-guard' : s.abort.reason === 'boundary' ? 'boundary' : 'aborted';
     return { parts, reasons, status: 'blocked', blocker, needsPdfPull: false };
   }
@@ -115,11 +116,17 @@ export function classifySync(s) {
   return { parts, reasons, status: 'ready', blocker: null, needsPdfPull };
 }
 
+export function uniquePaidBoundary(body, paidBoundary) {
+  if (!paidBoundary?.trim()) return false;
+  const heading = new RegExp('^##\\s+(' + paidBoundary + ')');
+  return String(body).split('\n').filter(line => heading.test(line.trim())).length === 1;
+}
+
 /**
  * 公開済み全記事の同期計画。
  * @returns {Promise<{ items: object[], counts: object, design: object }>}
  */
-export async function buildSyncPlan(root = process.cwd()) {
+export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } = {}) {
   const rep = republishReport(root);
   const bodySet = new Map();
   for (const f of rep.driftFiles || []) bodySet.set(f, 'drift');
@@ -162,6 +169,7 @@ export async function buildSyncPlan(root = process.cwd()) {
       bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
       ...pdf,
+      retryBoundary: path === retryBoundaryPath && a.notePricing === 'paid' && uniquePaidBoundary(a.body, a.paidBoundary),
       memberTrial: a.data.memberTrial || null, boundaryMissing: a.notePricing === 'paid' && !hasBoundaryHeading(a.body, a.paidBoundary),
     });
     items.push({
