@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
+import { deliveryCopy } from './note-delivery-copy.mjs';
 import { todayJst } from './jst-date.mjs';
 import { loadSiteRoutes, rewriteLegacySiteLinks } from './site-links.mjs';
 import { figureSvgFor, NOTE_FIGURE_RENDER_VERSION } from './note-figure-png.mjs';
@@ -230,15 +231,21 @@ export function assetHash(articlePath) {
       add(`body/${rel}`, abs);
     }
   } catch { /* 読めなければ後段だけで判定 */ }
+  // 台帳には各版を含めた合成ハッシュがある。作業ツリーに生成版が無い場合だけ
+  // 照合した SHA を補う。本文の再同期には別途、実ファイルの照合を要求する。
+  const copy = deliveryCopy(key);
   // 2. PDF（記事 dir 直下と dir/pdf）
   for (const sub of ['', 'pdf']) {
     const d = sub ? `${dir}/${sub}` : dir;
     // dir ごと退避されていることがあるので existsSync では弾かない（namesIn が台帳から拾う）
     let disk = []; try { disk = readdirSync(d); } catch { /* dir ごと退避されている場合がある */ }
     const names = namesIn(d, disk);
+    if (sub && copy && !names.includes(copy.name)) { names.push(copy.name); names.sort(); }
     for (const n of names) {
       if (!PDF_RE.test(n)) continue;
-      add(`${sub}/${n}`, `${d}/${n}`);
+      if (sub && copy?.name === n && !existsSync(copy.path) && !OFFLOADED.has(norm(d + '/' + n))) {
+        parts.push('pdf/' + n + ':' + copy.sha256.slice(0, 16));
+      } else add(`${sub}/${n}`, `${d}/${n}`);
     }
   }
   return parts.length ? createHash('sha256').update(parts.join('|'), 'utf8').digest('hex').slice(0, 16) : 'none';

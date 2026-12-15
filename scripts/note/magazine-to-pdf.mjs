@@ -50,6 +50,7 @@ import matter from 'gray-matter'
 import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
+import { matchesDelivery } from '../lib/note-delivery-copy.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { extract } from '../lib/magazine-extract.mjs'
 import { markPdfBreaks } from '../lib/pdf-answer-break.mjs'
@@ -255,9 +256,24 @@ async function main() {
     if (!existsSync(pdfTmp)) throw new Error(`PDF 生成に失敗: ${art.src}`)
 
     const finalPath = join(outDir, `${art.out}.pdf`)
+    const articleDir = join(srcDir, dirname(art.src))
+    if (art.deliveryCopy && [articleDir, join(articleDir, 'pdf')].includes(outDir)) {
+      throw new Error('出力先を配布版の保管場所から分けてください ' + finalPath)
+    }
     renameSync(pdfTmp, finalPath)
     if (toDesktop) copyFileSync(finalPath, join(desktopDir, `${art.out}.pdf`))
-    if (inPlace) copyFileSync(finalPath, join(srcDir, dirname(art.src), `${art.out}.pdf`))
+    if (inPlace) {
+      // 版を固定した記事は再生成だけでは配布版を更新しない。
+      const dest = join(articleDir, art.deliveryCopy ? 'pdf' : '', art.out + '.pdf')
+      if (art.deliveryCopy && !matchesDelivery(finalPath, art.deliveryCopy.sha256)) {
+        console.error('  要照合  配布版を上書きせず出力先に保留 ' + finalPath)
+        process.exitCode = 1
+        continue
+      } else {
+        mkdirSync(dirname(dest), { recursive: true })
+        copyFileSync(finalPath, dest)
+      }
+    }
     made.push(`${art.out}.pdf`)
     console.log(`  OK  ${art.out}.pdf`)
   }

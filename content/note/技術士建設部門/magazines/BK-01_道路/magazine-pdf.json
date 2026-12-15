@@ -223,7 +223,11 @@
           "from": "^## フル模範解答",
           "to": "^## 答案の自己点検ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "cd5fc697c7094cc51c022e008730e8a1ea5099f00d3c0dcd9f3332a27f4a34fc",
+        "previousSha256": "c158c82171a8c111f5598444471cf459560d51590e0d14b30614b050ff171826"
+      }
     },
     {
       "src": "R08-yosou/II-2-1_道路空間再配分/article.md",
@@ -237,7 +241,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "1f0f0a40a48aaaf840a309d918ef47e56158144d6d957ddfe62d7bcd5cf93b9a",
+        "previousSha256": "982285b171f5ea29a74d796081179e73579ad8ccb45a0a0c143c0ee61a08a395"
+      }
     },
     {
       "src": "R08-yosou/II-2-2_インフラDX維持管理/article.md",
@@ -251,7 +259,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "383d4feca5c8a335f128e94b9215f516093d30916cb7e043e983daa995bca030",
+        "previousSha256": "4e64727ffd41152856964727940d79f5d88b17830d57fc7c27ec746a8cb382dd"
+      }
     },
     {
       "src": "R08-yosou/II-2-3_道路啓開災害復旧/article.md",
@@ -265,7 +277,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "2cb3ca66baf70645b5d821fe07b729edca89a1b9b0e0796d9c18f0626109c6ad",
+        "previousSha256": "93b4c70b900998f7cc2eb2f19b41ec151945587ea75159d0006951ed9d584f58"
+      }
     },
     {
       "src": "R08-yosou/II-2-4_床版取替施工/article.md",
@@ -279,7 +295,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "89fc3968c59e57420d6ee1414ebc7b65c80752329a11dcb3eb8607da3c29898f",
+        "previousSha256": "80a4ba6349cf83a66756ccdc0b60f0b145597a00e286c7ffe157f20a8328415a"
+      }
     },
     {
       "src": "R08-yosou/III-1_脱炭素/article.md",
@@ -293,7 +313,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "5e07049f254e0d1d52d8a25d1147e1191100438e7ca66209e61806611835c3e1",
+        "previousSha256": "a29ca4fb5b18b2f2b6008265ddf9972a4c8737a27d3298221f9409650f49ecab"
+      }
     },
     {
       "src": "R08-yosou/III-2_4車線化/article.md",
@@ -307,7 +331,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "b6f1fb133c5777279a0d69893d4cacf0992b610cac86fd7fe764df6e8088db03",
+        "previousSha256": "04ea783138b931de9a37921a42a389aa8aeca7f4f54a2678a3e118fc8aba2005"
+      }
     },
     {
       "src": "R08-yosou/III-3_事前防災/article.md",
@@ -321,7 +349,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "aaed9df6c3fe363bea3aeb9c665cbd238d142333d53e1f8dcf3da94f00afc69c",
+        "previousSha256": "cc876bbed21a49a3c608b4e4604cb392813f808d5fcddd57595749b4520e459a"
+      }
     },
     {
       "src": "R08-yosou/III-4_xROAD/article.md",
@@ -335,7 +367,11 @@
           "from": "^## フル模範解答",
           "to": "^## 採点ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "dd692d47c447dbfce9fea6f6b4792ba621106dc1d966510a5a7bae8a6972c603",
+        "previousSha256": "7b9c4f8114d94820b1bcf597e8cc59fd01bfd73116b98519dbabfed0b62ab818"
+      }
     },
     {
       "src": "R08/article-II1.md",

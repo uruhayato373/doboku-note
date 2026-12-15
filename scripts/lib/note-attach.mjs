@@ -15,6 +15,7 @@
  * ここでは JS の Range で contenteditable 末尾へ確実に移動する。
  */
 
+import { deliveryProblem } from './note-delivery-copy.mjs';
 import { sleep } from './sleep.mjs';
 
 
@@ -171,7 +172,7 @@ export async function attachFileInEditor(page, fileAbs, { anchor = null, timeout
  * 添付ファイル名 → ローカル実ファイルの解決。記事 dir 直下と dir/pdf/ を探す。
  * 復元できない添付が1つでもあれば呼び出し側は**全文置換をしない**（消して戻せない状態を作らない）。
  */
-export function resolveLocalFiles(names, articleDir, { existsSync, readdirSync, join }) {
+export function resolveLocalFiles(names, articleDir, { existsSync, readdirSync, join, copy = null }) {
   const pool = [];
   for (const d of [articleDir, join(articleDir, 'pdf')]) {
     if (!existsSync(d)) continue;
@@ -179,10 +180,18 @@ export function resolveLocalFiles(names, articleDir, { existsSync, readdirSync, 
   }
   const resolved = [];
   const missing = [];
+  const stem = s => s.replace(/\.pdf$/i, '').normalize('NFC');
+  const seen = new Set();
   for (const n of names) {
     const base = n.split(/[\\/]/).pop();
-    const hit = pool.find((p) => p.base === base) || pool.find((p) => p.base.replace(/\.pdf$/i, '') === base.replace(/\.pdf$/i, ''));
-    hit ? resolved.push(hit) : missing.push(base);
+    if (seen.has(stem(base))) { missing.push(base); continue; }
+    seen.add(stem(base));
+    const matches = pool.filter(p => stem(p.base) === stem(base));
+    if (copy && stem(base) === stem(copy.name)) {
+      if (deliveryProblem(copy)) missing.push(base);
+      else resolved.push({ base: copy.name, abs: copy.path });
+    } else if (matches.length === 1) resolved.push(matches[0]);
+    else missing.push(base);
   }
   return { resolved, missing, poolSize: pool.length };
 }

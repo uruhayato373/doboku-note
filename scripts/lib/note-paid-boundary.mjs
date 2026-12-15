@@ -71,14 +71,14 @@ export function boundaryVerdict(seq, boundary) {
 
 /**
  * 公開後の添付ゲート（pure）。記事 dir に PDF がある記事は、作者として数えた公開ページの添付が
- * 1 件以上で初めて商品になる。0 件・数えられないときは失敗（exit 9）。
+ * 必要数に届かない、または数えられないときは失敗（exit 9）。
  * @param {{pdfCount:number, liveCount:number|null}} p liveCount=null は数えられなかった
  */
 export function pdfAttachmentGate({ pdfCount, liveCount }) {
   if (!pdfCount) return { ok: true, exitCode: 0, reason: 'PDF なし' };
-  if (liveCount === null || liveCount === undefined || Number.isNaN(liveCount)) {
+  if (!Number.isInteger(liveCount) || liveCount < 0) {
     return { ok: false, exitCode: 9, reason: '公開ページの添付を数えられない' };
   }
-  if (liveCount < 1) return { ok: false, exitCode: 9, reason: `記事 dir に PDF が ${pdfCount} 件あるのに公開ページの添付が 0 件` };
+  if (liveCount < pdfCount) return { ok: false, exitCode: 9, reason: `必要な PDF は ${pdfCount} 件、公開ページの添付は ${liveCount} 件` };
   return { ok: true, exitCode: 0, reason: `公開ページの添付 ${liveCount} 件` };
 }

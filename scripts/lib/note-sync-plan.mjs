@@ -12,6 +12,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { deliveryCopy, deliveryProblem } from './note-delivery-copy.mjs';
 import { parseNoteArticle } from './note-frontmatter.mjs';
 import { extractBodyImages } from './note-images.mjs';
 import { loadNoteCoverInventory } from './note-cover-inventory.mjs';
@@ -68,7 +69,7 @@ function republishReport(root) {
 /**
  * 記事 1 本の状態。純関数（テストから直接呼ぶ）。
  * @param {{ bodyReason: string|null, assetDrift: boolean, tagDrift: boolean, titleDrift?: boolean, metaDrift: boolean, coverReason: string|null,
- *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean,
+ *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean, pdfVersionProblem?: boolean,
  *           memberTrial?: string|null, boundaryMissing?: boolean }} s
  * @returns {{ parts: string[], reasons: object, status: 'synced'|'ready'|'blocked', blocker: string|null, needsPdfPull: boolean }}
  */
@@ -92,6 +93,7 @@ export function classifySync(s) {
   if (reasons.body && s.boundaryMissing) return { parts, reasons, status: 'blocked', blocker: 'boundary', needsPdfPull: false };
   if (reasons.body && s.imageMissing.length) return { parts, reasons, status: 'blocked', blocker: 'image-missing', needsPdfPull: false };
   // PDF を配る記事の本文更新は、live の添付を貼り直すために PDF の実体が手元に要る。Mac の週次は Drive から取り寄せる。
+  if (reasons.body && s.pdfVersionProblem) return { parts, reasons, status: 'blocked', blocker: 'pdf-version', needsPdfPull: false };
   const needsPdfPull = Boolean(reasons.body && s.pdfPending && !s.pdfLocal);
   return { parts, reasons, status: 'ready', blocker: null, needsPdfPull };
 }
@@ -136,6 +138,7 @@ export async function buildSyncPlan(root = process.cwd()) {
     const c = classifySync({
       bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
+      pdfVersionProblem: Boolean((bodyReason || asset.has(path)) && deliveryProblem(deliveryCopy(path, root))),
       pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }), pdfLocal: a.localPdfs.length > 0,
       memberTrial: a.data.memberTrial || null, boundaryMissing: a.notePricing === 'paid' && !hasBoundaryHeading(a.body, a.paidBoundary),
     });
