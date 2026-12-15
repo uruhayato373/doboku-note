@@ -7,8 +7,7 @@ import { join } from 'node:path';
 import { deliveryCopy, deliveryProblem } from '../scripts/lib/note-delivery-copy.mjs';
 import { expectedPdfs } from '../scripts/lib/note-attachments.mjs';
 import { resolveLocalFiles } from '../scripts/lib/note-attach.mjs';
-import { classifySync } from '../scripts/lib/note-sync-plan.mjs';
-import { assetHash } from '../scripts/lib/note-republish-hash.mjs';
+import { classifySync, deliveryForSync, BLOCKERS } from '../scripts/lib/note-sync-plan.mjs';
 import { datasetPath } from '../scripts/lib/datasets.mjs';
 
 const hash = data => createHash('sha256').update(data).digest('hex');
@@ -24,6 +23,7 @@ function fixture(t, reviewed = true) {
   const deliveryCopy = reviewed ? {sha256:hash('current'),previousSha256:hash('old')} : undefined;
   writeFileSync(join(mag,'magazine-pdf.json'), JSON.stringify({srcDir, articles:[{src:'2026/article.md',out:'教材',deliveryCopy}]}));
   writeFileSync(join(root,'.claude/state/assets/drive-manifest.json'), JSON.stringify({entries:{
+    [srcDir+'/2026/pdf/教材.pdf']:{group:'note-delivery-pdf',sha256:hash('current'),bytes:7},
     [srcDir+'/2026/教材.pdf']:{group:'note-delivery-pdf',sha256:hash('old'),bytes:3},
   }}));
   return {root,dir,file,old,current};
@@ -70,20 +70,35 @@ test('配布版がなければ本文同期を止める。カバーだけなら�
   assert.equal(classifySync({...state,coverReason:'input'}).status,'ready');
 });
 
-test('実ファイルがない新規作業ツリーでも、記録した版のハッシュは同じ。バイトが変われば検出', t => {
-  const {root,file,current} = fixture(t);
-  const initial = assetHashFor(root,file);
+test('旧版だけある場合も指定の1部だけを復元し、台帳や手元の版が違えば同期しない', t => {
+  const {root,file,old,current} = fixture(t);
+  const copy = deliveryCopy(file,root);
+  const entries = JSON.parse(readFileSync(join(root,'.claude/state/assets/drive-manifest.json'))).entries;
+  writeFileSync(old,'old');
+  const pull = deliveryForSync(copy,root,entries);
+  assert.equal(pull.pdfPullPath,'content/note/test/2026/pdf/教材.pdf');
+  assert.ok(classifySync({...pull,bodyReason:'drift',imageMissing:[]}).needsPdfPull);
+  assert.ok(deliveryForSync(copy,root,{}).pdfVersionProblem);
+  assert.ok(BLOCKERS['pdf-version'].action);
   writeFileSync(current,'current');
-  assert.equal(assetHashFor(root,file),initial);
+  assert.equal(deliveryForSync(copy,root,entries).pdfVersionProblem,false);
   writeFileSync(current,'changed');
-  assert.notEqual(assetHashFor(root,file),initial);
+  assert.ok(deliveryForSync(copy,root,entries).pdfVersionProblem);
 });
 
-function assetHashFor(root,file) {
+test('新規環境ではDrive台帳で再公開判定し、復元後に実体の変更も検出する', async t => {
+  const {root,file,current} = fixture(t);
   const prev=process.cwd();
-  try { process.chdir(root); return assetHash(file.slice(root.length+1)); }
-  finally { process.chdir(prev); }
-}
+  try {
+    process.chdir(root);
+    const {assetHash} = await import('../scripts/lib/note-republish-hash.mjs?delivery-test');
+    const key=file.slice(root.length+1), initial=assetHash(key);
+    writeFileSync(current,'current');
+    assert.equal(assetHash(key),initial);
+    writeFileSync(current,'changed');
+    assert.notEqual(assetHash(key),initial);
+  } finally { process.chdir(prev); }
+});
 
 test('建設部門の版指定は配布台帳と原稿の両方に一致し、指定の無い別冊を消さない', () => {
   const read = p => JSON.parse(readFileSync(p,'utf8'));
@@ -96,6 +111,7 @@ test('建設部門の版指定は配布台帳と原稿の両方に一致し、�
       const copy=deliveryCopy(file);
       assert.match(readFileSync(file,'utf8'),/印刷用PDF/);
       assert.equal(manifest[[spec.srcDir,a.src.slice(0,-'article.md'.length)+copy.name].join('/')].sha256,copy.previousSha256);
+      assert.equal(manifest[[spec.srcDir,a.src.slice(0,-'article.md'.length)+'pdf/'+copy.name].join('/')].sha256,copy.sha256);
       assert.deepEqual(expectedPdfs(file,{root:process.cwd()}),[copy.path]);
       count++;
     }
