@@ -509,6 +509,24 @@ export function requiredSelectionErrors(lines) {
     /^(受講形式|用途|対応可能時間帯|レベル)の選択は必須です[。！!]?$/.test(s)))];
 }
 
+/**
+ * 見出しに「必須」が付くのに 1 つも選ばれていない選択欄の名前を返す（画面は変えない・DN-1448）。
+ * ココナラは公開後に必須の選択欄を足すことがあり、未選択のままだと別の欄の更新まで弾かれる。
+ * checked=見つけた必須の選択欄の名前。0 件なら画面の作りが変わった疑いがあるので、空欄なしと読まない。
+ * @returns {Promise<{checked:string[], empty:string[]}>}
+ */
+export function readEmptyRequiredGroups(page) {
+  return page.evaluate(() => {
+    const groups = [...document.querySelectorAll('fieldset')].flatMap((set) => {
+      const head = (set.querySelector('legend')?.textContent || '').replace(/\s+/g, ' ').trim();
+      const boxes = [...set.querySelectorAll('input[type="checkbox"], input[type="radio"], [role="checkbox"], [role="radio"]')];
+      if (!/必須/.test(head) || !boxes.length) return [];
+      return [{ name: head.replace(/必須/g, '').trim(), on: boxes.some((b) => b.checked === true || b.getAttribute('aria-checked') === 'true') }];
+    });
+    return { checked: groups.map((g) => g.name), empty: groups.filter((g) => !g.on).map((g) => g.name) };
+  });
+}
+
 export async function submitForm(page, { commit = false, dryRun = false, tag = '[form]' } = {}) {
   const available = await listSubmitButtons(page);
   const choice = chooseSubmitAction({ commit, dryRun, available });
