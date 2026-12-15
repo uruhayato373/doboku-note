@@ -1,11 +1,6 @@
 {
   "aborted": [
     {
-      "noteId": "nfe8bc37ce88e",
-      "reason": "attachment-daily-limit",
-      "at": "2026-11-10T05:29:29"
-    },
-    {
       "noteId": "n783dce3314e0",
       "reason": "boundary",
       "at": "2026-11-14T09:16:52"
@@ -24,6 +19,41 @@
       "noteId": "n9f48dd4d895a",
       "reason": "article-timeout",
       "at": "2026-12-14T22:17:00"
+    },
+    {
+      "noteId": "n8e92e4673a99",
+      "reason": "img-lost",
+      "at": "2026-12-14T23:22:27"
+    },
+    {
+      "noteId": "n60efbccd728b",
+      "reason": "img-lost",
+      "at": "2026-12-14T23:41:53"
+    },
+    {
+      "noteId": "n34c1c35423f1",
+      "reason": "img-lost",
+      "at": "2026-12-15T00:04:30"
+    },
+    {
+      "noteId": "nd4c5c13ee445",
+      "reason": "img-lost",
+      "at": "2026-12-15T00:08:11"
+    },
+    {
+      "noteId": "nfea4a39cf108",
+      "reason": "img-lost",
+      "at": "2026-12-15T00:11:52"
+    },
+    {
+      "noteId": "n824a4ea20acf",
+      "reason": "trial-guard",
+      "at": "2026-12-15T00:12:49"
+    },
+    {
+      "noteId": "n9cf7e60661fa",
+      "reason": "trial-guard",
+      "at": "2026-12-15T00:40:42"
     }
   ],
   "_note": "2026-08-18: 旧形式（理由が汎用文字列）の 13 件のうち 11 件を public API でライブ実査し、published・本文 5,517〜112,841 字・画像ありで破損なしを確認したため解除した。残る 2 件は is_limited=true で未ログイン API では本文が返らず計測不能なので、--force-retry のゲートを維持する（計測不能を「無事」と読み替えない）。 2026-09-30: 手動反映の中断で止まった 6 件（ブラウザ終了・同時起動による editor 未ロード。いずれも保存前）を public API で実査し、published・無料本文 3,913〜6,595 字・is_limited=false で破損なしを確認したため解除した。"
