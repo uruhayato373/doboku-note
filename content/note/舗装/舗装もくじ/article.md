@@ -65,7 +65,7 @@ https://note.com/dobokunote/m/md78091afefc9
 ## 2級｜短い欄の経験記述と選択3問
 
 - [問1の模範答案3本](https://note.com/dobokunote/n/n058f02626a5b)で、課題と対策を短い欄に書く順序を確認できます。課題78字・対策218字は令和4・5年度の練習条件です。令和7・8年度は解答欄に収める指示でした。
-[問2〜5の穴埋め対策](https://note.com/dobokunote/n/nb4120fbd76da)では、空欄の前後からどの用語が合うか判断します。経験記述が書けて選択だけ苦手なら、こちらだけで練習できます。
+- [問2〜5の穴埋め対策](https://note.com/dobokunote/n/nb4120fbd76da)では、空欄の前後からどの用語が合うか判断します。経験記述が書けて選択だけ苦手なら、こちらだけで練習できます。
 
 [無料の選択問題ガイド](https://doboku-note.com/exam/pavement/guide/sentaku-hinshutsu?utm_source=note&utm_medium=referral&utm_campaign=pavement-index)で得意分野を比べてみてください。
 
