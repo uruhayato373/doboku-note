@@ -532,7 +532,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-1",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-joukyou-1",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
       "idException": "imported-before-cutover",
@@ -557,13 +557,38 @@
         "contentSha256": "b1deeaec7cbe194894989546a85b4406ff6b5501a4f3702401c11152fb6856d9"
       },
       "times": {
-        "rendered": "2026-12-14T22:05:49.595Z"
+        "rendered": "2026-12-14T22:05:49.595Z",
+        "uploaded": "2026-12-15T22:09:33.378Z"
       },
       "delivery": {
         "inputSha256": "3d0838af80e68a06e02a3ec22747951c7542640f1a20878fe38b1273a127c539",
         "marker": "dn-single-9810bdeeeb1e293dc05c1e97ffe968bc5900e84d",
         "uploadRequestedAt": "2026-12-14T22:06:50.843Z",
-        "videoId": "9em-AxfCmeY"
+        "videoId": "9em-AxfCmeY",
+        "processedAt": "2026-12-15T22:09:32.251Z",
+        "thumbnailRequestedAt": "2026-12-15T22:09:33.410Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/9em-AxfCmeY/default.jpg?sqp=CIzzhtkG&rs=AOn4CLB7n4BaSGJU1f_Ix_Yme20ldB3RuQ",
+          "https://i9.ytimg.com/vi/9em-AxfCmeY/mqdefault.jpg?sqp=CIzzhtkG&rs=AOn4CLAWV7HsKbx_U9POq0OdnFVT1ahsHA",
+          "https://i9.ytimg.com/vi/9em-AxfCmeY/hqdefault.jpg?sqp=CIzzhtkG&rs=AOn4CLBIuwGT953AllNjtee23JKdjgtohw",
+          "https://i9.ytimg.com/vi/9em-AxfCmeY/sddefault.jpg?sqp=CIzzhtkG&rs=AOn4CLB0ECITo_zqxxsEhCJS58mUE0pyUQ",
+          "https://i9.ytimg.com/vi/9em-AxfCmeY/maxresdefault.jpg?sqp=CIzzhtkG&rs=AOn4CLBsYpjkg6PB_eKmAt6VBQh1zSCXag",
+          "https://i9.ytimg.com/vi/9em-AxfCmeY/sardefault.jpg?sqp=CIzzhtkG&rs=AOn4CLAQ3D2fF4jP0Z13xTlMC0C6w4vSig"
+        ],
+        "thumbnailAcceptedAt": "2026-12-15T22:09:36.743Z"
+      },
+      "platform": {
+        "id": "9em-AxfCmeY",
+        "url": "https://www.youtube.com/watch?v=9em-AxfCmeY",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-joukyou-1"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-15T22:09:36.743Z"
       }
     },
     {
