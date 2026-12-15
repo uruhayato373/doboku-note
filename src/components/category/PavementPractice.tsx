@@ -2,9 +2,9 @@ import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import Link from 'next/link';
 import { examYearLabel } from '@/lib/exam-year.mjs';
 
-const GRADES = [1, 2] as const;
-const REIWA_YEARS = [8, 7, 6, 5, 4] as const; // 新年度は先頭に追加するだけ
-const pastExamHref = (grade: number, year: number) => `/exam/pavement/past-exams/grade-${grade}-r${String(year).padStart(2, '0')}`;
+export const GRADES = [1, 2] as const;
+export const REIWA_YEARS = [8, 7, 6, 5, 4] as const; // 新年度は先頭に追加するだけ
+export const pastExamHref = (grade: number, year: number) => `/exam/pavement/past-exams/grade-${grade}-r${String(year).padStart(2, '0')}`;
 
 // 数値・条件は演習用の自作例。施工の規格値や協会の出題文を転用しない。
 const practice = [
@@ -28,7 +28,7 @@ export default function PavementPractice() {
   return <div className="mt-3 text-sm leading-6 text-(--ink-body)">
     <nav aria-label="一般試験の年度別解説" className="mb-4">
       <h3 className="font-bold">一般試験の年度別解説</h3>
-      <p>協会の問題を開き、下の年度から解き方と根拠を確認できます。各年度の一部を取り上げた独自解説です。</p>
+      <p>協会の問題を開き、下の年度から解き方と根拠を確認できます。分野別の採点は、根拠と解答を確認できた問題に限ります。</p>
       {GRADES.map((grade) => <ul key={grade} className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1">
         <li className="font-bold">{grade}級</li>
         {REIWA_YEARS.map((year) => {
@@ -36,7 +36,7 @@ export default function PavementPractice() {
           const label = examYearLabel(`r${year}`);
           return <li key={year}>
             <Link href={href} className="focus-ring inline-flex min-h-11 min-w-11 items-center justify-center px-3 text-(--accent) underline"
-              aria-label={`${grade}級 ${label}の抜粋解説`}
+              aria-label={`${grade}級 ${label}の解説`}
               data-cta="nav" data-cta-label={href} data-cta-placement="pavement-year">{label}</Link>
           </li>;
         })}

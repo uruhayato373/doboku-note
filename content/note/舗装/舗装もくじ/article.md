@@ -32,6 +32,10 @@ cover:
 
 たとえば面積200 m²、仕上がり厚さ5 cmなら、厚さを0.05 mに直して、体積は200 × 0.05 = 10 m³です。質量を問われたら、さらに問題に与えられた密度を掛けます。ここで使った数字は練習用の自作例です。
 
+解いた後は、[年度別・分野別の無料演習](https://doboku-note.com/exam/pavement?utm_source=note&utm_medium=referral&utm_campaign=pavement-index#pavement-drill)で間違えた問題だけを解き直せます。解答は当サイト独自のものです。記録は同じブラウザで使えます。
+
+[級別の8週間の学習計画](https://doboku-note.com/exam/pavement/guide/study-plan?utm_source=note&utm_medium=referral&utm_campaign=pavement-index)では、一般と応用を並行して進める日の配分を紹介しています。
+
 [一般・応用の無料ガイド](https://doboku-note.com/exam/pavement?utm_source=note&utm_medium=referral&utm_campaign=pavement-index)で勉強の順番を確認できます。下の有料教材はすべて応用試験用です。
 
 ## 問1で使う工事を決める
@@ -48,14 +52,20 @@ cover:
 
 ## 1級｜経験記述と選択2問
 
-- [問1の模範答案集](https://note.com/dobokunote/m/mc26a56a3a7c5)は、工程、出来形・品質、安全の観点から、自分の工事をどう書き分けるかを考えたい方へ。
-- [問2〜5の頻出論点](https://note.com/dobokunote/n/n0eafbe26a8d6)は、設計の計算や測定機器、補修工法の理由を説明する練習をしたい方へ。
-- [1級応用試験の合格パック](https://note.com/dobokunote/m/md78091afefc9)には上の両方を収録しています。片方をお持ちなら不足する方だけ、両方をお持ちなら追加購入は不要です。
+問1の模範答案集は、工程、出来形・品質、安全の観点から、自分の工事をどう書き分けるかを考えたい方へ。
+
+https://note.com/dobokunote/m/mc26a56a3a7c5
+
+[問2〜5の頻出論点](https://note.com/dobokunote/n/n0eafbe26a8d6)は、設計の計算や測定機器、補修工法の理由を説明する練習をしたい方へ。
+
+1級応用試験の合格パックには上の両方を収録しています。片方をお持ちなら不足する方だけ、両方をお持ちなら追加購入は不要です。
+
+https://note.com/dobokunote/m/md78091afefc9
 
 ## 2級｜短い欄の経験記述と選択3問
 
 - [問1の模範答案3本](https://note.com/dobokunote/n/n058f02626a5b)で、課題と対策を短い欄に書く順序を確認できます。課題78字・対策218字は令和4・5年度の練習条件です。令和7・8年度は解答欄に収める指示でした。
-- [問2〜5の穴埋め対策](https://note.com/dobokunote/n/nb4120fbd76da)では、空欄の前後からどの用語が合うか判断します。経験記述が書けて選択だけ苦手なら、こちらだけで練習できます。
+[問2〜5の穴埋め対策](https://note.com/dobokunote/n/nb4120fbd76da)では、空欄の前後からどの用語が合うか判断します。経験記述が書けて選択だけ苦手なら、こちらだけで練習できます。
 
 [無料の選択問題ガイド](https://doboku-note.com/exam/pavement/guide/sentaku-hinshutsu?utm_source=note&utm_medium=referral&utm_campaign=pavement-index)で得意分野を比べてみてください。
 

@@ -6,7 +6,19 @@ import { examDayEndUtcMs, examDayStartUtcMs } from '@/lib/exam-dates';
 import { partsOf, type Offer } from '@/lib/study-selection';
 import StudyPicker, { ApplicationNotice, type StudyGoal } from './StudyPicker';
 import SurveyPractice from './SurveyPractice';
-import PavementPractice from './PavementPractice';
+import PavementPractice, { GRADES, REIWA_YEARS, pastExamHref } from './PavementPractice';
+import PavementTrainer from './PavementTrainer';
+import { readLocalPost } from '@/lib/local-post-reader';
+import { parsePavementQuestions } from '@/lib/pavement-questions.mjs';
+
+function AnnualTraining() {
+  const questions = GRADES.flatMap(grade => REIWA_YEARS.flatMap(year => {
+    const href = pastExamHref(grade, year);
+    const source = readLocalPost('pavement/' + href.split('/').pop() + '/article.mdx');
+    return source ? parsePavementQuestions(source, grade, year, href) : [];
+  }));
+  return questions.length ? <PavementTrainer questions={questions} /> : null;
+}
 
 const rows = new Map(catalog.products.map(p => [p.id, p]));
 const surveyGoals: StudyGoal[] = [
@@ -62,11 +74,16 @@ export default function StudyRoutes({ category }: { category: string }) {
     {survey && <ApplicationNotice start={examDayStartUtcMs('surveyor','applicationOpen')} end={examDayEndUtcMs('surveyor','applicationDeadline')}
       date={year + '年' + Number(month) + '月' + Number(day) + '日'} source={exam.source} />}
     <h2 className="mt-5 text-lg font-bold text-(--ink)" id="path-title">{survey ? '受ける区分から一問試す' : '一般と応用、どこから始める？'}</h2>
+    <Link className="focus-ring inline-flex min-h-11 items-center font-bold text-(--accent) underline"
+      href={survey ? '/exam/surveyor/guide/start-study' : '/exam/pavement/guide/study-plan'}>
+      {survey ? '30日・60日・90日の学習計画を選ぶ' : '1級・2級別に学習の順番を決める'}
+    </Link>
     {survey && <SurveyPractice />}
     {!survey && <>
       <p className="mt-2 text-sm leading-6 text-(--ink-body)">一般試験の免除は合格年度と申請の有無で変わります。
         <Link className="focus-ring text-(--accent) underline" href="/exam/pavement/guide/overview">受験区分を確認</Link>し、応用のみ受ける方は問1から始めましょう。</p>
       <PavementPractice />
+      <AnnualTraining />
     </>}
     <ul className="mt-2 divide-y divide-(--rule-soft)" data-cta="nav" data-cta-label={category + '-study-route'}>
       {links[category].map(([label, text, href, next, other]) => <li key={label} className="py-2 text-sm sm:flex sm:items-center sm:gap-4">

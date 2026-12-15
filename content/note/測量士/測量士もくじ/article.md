@@ -32,6 +32,8 @@ cover:
 
 [国土地理院の受験案内](https://www.gsi.go.jp/LAW/R9shiken_00001.html) ／ [電子申請の注意点](https://www.gsi.go.jp/LAW/SHIKEN/shiken_online.html)
 
+願書を出したら、[残り30日・60日・90日から選ぶ学習計画](https://doboku-note.com/exam/surveyor/guide/start-study?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)で、今日解く問題と次に復習する日を決めてください。
+
 このもくじでは、無料で全体像をつかむ記事と、過去問・暗記・午後の計算を仕上げる教材を、受ける資格と目的から選べるようにまとめました。
 
 **この記事でわかること**

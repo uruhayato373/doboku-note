@@ -1,3 +1,4 @@
+import { parsePavementQuestions } from '../src/lib/pavement-questions.mjs';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { execFileSync } from 'node:child_process';
@@ -46,11 +47,13 @@ test('各記事に免責・一覧への戻り先があり、協会PDFが対応�
   }
 });
 
-test('問題見出しは5件以上で番号が重複せず、各問題に開閉解説と公式httpsリンクがある', () => {
-  for (const { slug } of pages) {
+test('両級5年分の全500問が連番で番号が重複せず、各問題に開閉解説と公式httpsリンクがある', () => {
+  for (const { grade, year, slug } of pages) {
     const text = readFileSync(articlePath(slug), 'utf8');
     const headings = [...text.matchAll(/^## 問題 No\.(\d+) \S.*$/gm)];
-    assert.ok(headings.length >= 5, slug + ' headings');
+    assert.equal(headings.length, grade === 1 ? 60 : 40, slug);
+    const questions = parsePavementQuestions(text, grade, year, hrefOf(grade, year));
+    const held = [];
     const numbers = headings.map((m) => m[1]);
     assert.equal(new Set(numbers).size, numbers.length, slug + ' duplicate');
     headings.forEach((m, i) => {
@@ -58,10 +61,20 @@ test('問題見出しは5件以上で番号が重複せず、各問題に開閉�
       const section = text.slice(m.index, end);
       const details = section.match(/<details[\s\S]*?<\/details>/);
       const label = slug + ' No.' + m[1];
+      assert.equal(Number(m[1]), i + 1, label);
+      assert.ok(section.includes('[問' + m[1] + 'を原本で解く'), label);
+      assert.ok(section.includes('/exam/pavement?grade=' + grade + '&topic='), label);
+      assert.match(section, /^根拠\s+.*\]\(https:\/\/[^)\s]+\)/m, label);
+      if (section.includes('判定保留')) {
+        assert.ok(!section.includes('独自解答'), label);
+        held.push(i + 1);
+      }
       assert.ok(details, label + ' details');
       assert.ok(details[0].includes('<summary>解答・解説</summary>'), label + ' summary');
       assert.match(details[0], /\]\(https:\/\/[^)\s]+\)/, label + ' link');
     });
+    assert.deepEqual(questions.map((q) => q.no), numbers.map(Number).filter((n) => !held.includes(n)), slug);
+    assert.equal(new Set(questions.map((q) => q.href)).size, questions.length);
   }
 });
 
