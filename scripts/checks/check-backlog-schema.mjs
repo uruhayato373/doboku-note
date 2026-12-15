@@ -36,6 +36,7 @@
  *
  * npm run check-backlog-schema — backlog タグ行の語彙・[検証:]の実在・ID(DN-####)必須/重複・完了 prose の混入（pre-commit --staged ＋ quality:audit）
  */
+import { invalidEstimate } from '../lib/backlog-priority.mjs';
 import { readFileSync, existsSync, readdirSync, writeSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -96,6 +97,7 @@ export function validateCards(cards, orphans, opts) {
     } else if (seenIds.has(c.id)) {
       v.push({ rule: 'id-duplicate', at: at(c), msg: `ID「${c.id}」が L${seenIds.get(c.id)} と重複` });
     }
+    if (invalidEstimate(c.body)) v.push({ rule: 'priority-estimate', at: at(c), msg: '本文先頭の優先見積は「優先見積: 収益1〜5 工数1/2/4 判断理由」の形式にする' });
     if (c.id) seenIds.set(c.id, c.line);
     for (const u of c.unknownKeys ?? []) {
       // [実行:] は 2026-08-26 に軸ごと廃止（単独で回せるかは選定側モデルが本文で判断）。

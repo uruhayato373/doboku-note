@@ -8,6 +8,8 @@ domain: plan
 
 ## 事業レビューからの選定
 
+`npm run backlog -- status` の直近の期日と上位候補を確認し、`npm run backlog-sweep-pick -- --json --limit 20` で収益への寄与と工数の理由を読み、月間の対象と照合する。順位を変更する場合は理由も週間計画に残す。
+
 `docs/strategy/01_プロダクト戦略.md`、`config/business-direction.json`、`data/business/records/` の最新週次/月次判断を先に読む。重点資格・学習上の不足・販売と運営負担に沿って選ぶ。月初は `/monthly-review` の判断で、今月やるカードの `[時期:]` を付ける・直す（monthly.md は成果目標だけ・タスク表は書かない）。施策の状態は実験台帳、単発の実装はbacklogを参照し、毎週の取得・レビューを新規backlogへ量産しない。
 
 `todo-planner` エージェントを起動して今週の計画を立て、`.claude/todo/weekly.md` を更新する。
@@ -38,4 +40,3 @@ domain: plan
 - 月曜の作業開始前（週の始め）
 - 月次ゴールが変わったとき
 - 前週の計画が大幅に未達で見直したいとき
-

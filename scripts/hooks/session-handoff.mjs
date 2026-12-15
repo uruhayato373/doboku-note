@@ -51,6 +51,21 @@ function run() {
   const cmd = action === 'session' ? 'save' : action;
   if (action === 'session' && !/^[a-zA-Z0-9_-]{8,128}$/.test(arg || '')) throw Error();
   const key = action === 'session' ? hash(arg).slice(0, 24) : arg;
+  if (cmd === 'missing') {
+    const dir = storage();
+    for (const name of readdirSync(dir).sort()) {
+      const file = name.replace(/\.pending$/, '');
+      if (!pattern.test(file)) continue;
+      const path = join(dir, file);
+      if (name !== file) {
+        if (checkFile(path + '.pending')) console.log('未保存（作業中を含む）', path);
+      } else if (checkFile(path) && !checkFile(path + '.pending')) {
+        const heading = readFileSync(path, 'utf8').split('\n').filter(s => s.startsWith('## ')).at(-1);
+        if (heading?.endsWith(' · 要補完')) console.log(heading, path);
+      }
+    }
+    return;
+  }
   if (cmd === 'recent') {
     const dir = storage();
     const items = readdirSync(dir).filter(f => pattern.test(f)).map(f => join(dir, f)).filter(checkFile);
@@ -81,6 +96,11 @@ function run() {
       hookEventName: event,
       additionalContext: '土木ノートの親は最終回答前に session-handoff の手順で要約を保存。今回の引数は save ' + token,
     } }));
+  } else if (waiting && !data.stop_hook_active && lstatSync(pending).size === 0) {
+    // 印は保存または補完記録まで残す。既存ファイルに追記する回でも取りこぼさない。
+    writeFileSync(pending, 'reminded', { flag: 'r+' });
+    console.log(JSON.stringify({ decision: 'block',
+      reason: '引き継ぎ未保存。親は session-handoff の6項目を保存して終了してください。引数は save ' + token + '。外部操作や元の作業を繰り返さない。記録不要の指定を優先する。' }));
   } else if (waiting || !checkFile(path)) {
     const ids = String(data.last_assistant_message ?? '').match(/\bDN-\d{4}\b|\bPR\s*#\d{1,7}\b/gu) ?? [];
     append(path, { title: '要補完', decision: '要約未登録', work: '未確認', checks: '未確認', next: '担当者が記録と現状を照合して補記', refs: [...new Set(ids)].slice(0, 12).join('、') || 'なし' });

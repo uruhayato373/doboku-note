@@ -15,6 +15,7 @@ import { listPlanUnits } from '../lib/plan-units.mjs';
 import { liveDocsReferencing, readProjectDocs } from '../checks/check-project-task-refs.mjs';
 import { CLAIMS_PATH, parsePrevention } from '../lib/todo-lifecycle.mjs';
 import { parseBacklog } from '../lib/backlog-lib.mjs';
+import { describePriority } from '../lib/backlog-priority.mjs';
 import { backlogStatus } from '../lib/backlog-status.mjs';
 import { transact } from '../lib/backlog-transaction.mjs';
 
@@ -30,6 +31,8 @@ for (const key of ['commit','confirm-conditions','orphan','json']) options[key] 
 function status(s) {
   console.log(s.today + '　全' + s.total + '件　着手可 ' + s.ready + '　進行中 ' + s.wip.length + '/' + s.limit +
     '　条件待ち ' + s.waiting.length + '　判断待ち ' + s.hold + '　翌月以降 ' + s.later);
+  console.log('■ 着手候補 上位' + s.recommendations.length + '件（再開条件と承認範囲を確認）');
+  for (const c of s.recommendations) console.log(c.id, c.title, describePriority(c.priority));
   for (const [label, cards] of Object.entries({ 今日判断すること: s.decisions, 期限超過と今週: s.due,
     進行中: s.wip, 高優先の不具合: s.critical, 条件待ち: s.waiting, 効果判定: s.effects.pending })) {
     console.log('■ ' + label + ' ' + cards.length + '件');

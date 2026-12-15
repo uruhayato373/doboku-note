@@ -165,10 +165,10 @@ test('hold（🟣 判断待ち）は自動選定しない', () => {
   assert.equal(r.holdTotal, 1);
 });
 
-test('🟢 の不具合が 🔴 の改善より先に選ばれる（不具合が第1キー）', () => {
+test('🟢 の不具合が 🔴 の改善より先に選ばれる（評価が同じなら不具合を優先）', () => {
   const r = pickTasks(parseBacklog(sample), { limit: 1 });
   assert.equal(r.run[0].title, '低-不具合');
-  assert.equal(r.order, 'kind-then-tier');
+  assert.equal(r.order, 'critical-due-value-per-effort');
 });
 
 test('種類未付与は不具合として扱わない（🔴改善 と同格＝tier 順）', () => {
@@ -181,7 +181,7 @@ test('種類未付与は不具合として扱わない（🔴改善 と同格＝
   );
 });
 
-test('不具合を除けば tier 順（高→中）を保つ', () => {
+test('評価が同じ改善同士は tier 順（高→中）を保つ', () => {
   const r = pickTasks(parseBacklog(sample), { limit: 9 });
   const nonDefect = r.run.filter((c) => c.kind !== '不具合').map((c) => c.tier);
   assert.deepEqual(nonDefect, ['high', 'high', 'mid']);
@@ -330,7 +330,7 @@ test('開始月が先なら選定・分類から外す。判断待ちや進行�
   const current = { tier: 'low', when: '2026-12' };
   const cards = [future, current, {...future, tier:'hold'}, {...future, wip:true}];
   const r = pickTasks(cards, {month:'2026-12'});
-  assert.deepEqual(r.run, [current]);
+  assert.deepEqual(r.run.map(({ priority, ...card }) => card), [current]);
   assert.equal(r.needsTagTotal, 1);
   assert.deepEqual(r.later, [future]);
   assert.equal(r.laterTotal, 1);
