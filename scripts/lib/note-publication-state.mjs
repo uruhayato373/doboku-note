@@ -56,6 +56,8 @@ export function notePublicationState(data) {
 export function notePublishGaps(article, { hasHashtags, coverTarget }) {
   const { data, body, isPaid } = article;
   const gaps = [];
+  const preview = String(data.previewOnly) === 'true';
+  if (preview) gaps.push('無料見本のみ。公開・同期は行わず、非公開保管の全文を確認する');
   if (!data.title && !/^#\s+\S/m.test(body)) gaps.push('タイトルが無い（title か本文の H1）');
   if (!coverTarget || !data.cover || typeof data.cover !== 'object') gaps.push('表紙の指定（frontmatter の cover）が無い');
   if (!hasHashtags) gaps.push('hashtags.txt が無い');
@@ -66,7 +68,7 @@ export function notePublishGaps(article, { hasHashtags, coverTarget }) {
   if (isPaid) {
     if (!(Number(data.price) > 0)) gaps.push('有料なのに price が無い');
     const boundary = new RegExp(`^##\\s+(${data.paidBoundary || DEFAULT_PAID_BOUNDARY})`, 'm');
-    if (!boundary.test(body)) gaps.push(`有料境界の見出し（## ${data.paidBoundary || DEFAULT_PAID_BOUNDARY}）が本文に無い`);
+    if (!preview && !boundary.test(body)) gaps.push(`有料境界の見出し（## ${data.paidBoundary || DEFAULT_PAID_BOUNDARY}）が本文に無い`);
   }
   return gaps;
 }

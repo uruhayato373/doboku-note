@@ -5,6 +5,7 @@ import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magaz
 import { examDayEndUtcMs, examDayStartUtcMs } from '@/lib/exam-dates';
 import { partsOf, type Offer } from '@/lib/study-selection';
 import StudyPicker, { ApplicationNotice, type StudyGoal } from './StudyPicker';
+import SurveyPractice from './SurveyPractice';
 import PavementPractice from './PavementPractice';
 
 const rows = new Map(catalog.products.map(p => [p.id, p]));
@@ -61,6 +62,7 @@ export default function StudyRoutes({ category }: { category: string }) {
     {survey && <ApplicationNotice start={examDayStartUtcMs('surveyor','applicationOpen')} end={examDayEndUtcMs('surveyor','applicationDeadline')}
       date={year + '年' + Number(month) + '月' + Number(day) + '日'} source={exam.source} />}
     <h2 className="mt-5 text-lg font-bold text-(--ink)" id="path-title">{survey ? '受ける区分から一問試す' : '一般と応用、どこから始める？'}</h2>
+    {survey && <SurveyPractice />}
     {!survey && <>
       <p className="mt-2 text-sm leading-6 text-(--ink-body)">一般試験の免除は合格年度と申請の有無で変わります。
         <Link className="focus-ring text-(--accent) underline" href="/exam/pavement/guide/overview">受験区分を確認</Link>し、応用のみ受ける方は問1から始めましょう。</p>

@@ -82,6 +82,10 @@ if (!existsSync(articleAbs)) { console.error('article not found: ' + articleAbs)
 const raw = readFileSync(articleAbs, 'utf8');
 const fm = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
 const fmField = (k) => (fm.match(new RegExp('^' + k + ':\\s*(?:"(.*?)"|\'(.*?)\'|(.+?))\\s*$', 'm')) || []).slice(1).find(Boolean) || '';
+if (fmField('previewOnly') === 'true') {
+  console.error('無料見本からは公開できません。非公開保管の原稿を確認してください。');
+  process.exit(1);
+}
 if (fmField('publicationHold') === 'true') {
   console.error('公開承認待ちの原稿です。承認後に publicationHold を削除してください。');
   process.exit(1);

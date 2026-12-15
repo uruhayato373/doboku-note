@@ -719,6 +719,16 @@
 # route /docs/pavement-guide-overview /exam/pavement/guide/overview
 # route /docs/pavement-guide-sentaku-hinshutsu /exam/pavement/guide/sentaku-hinshutsu
 # route /docs/pavement-guide-study-plan /exam/pavement/guide/study-plan
+# route /docs/pavement-grade-1-r04 /exam/pavement/past-exams/grade-1-r04
+# route /docs/pavement-grade-1-r05 /exam/pavement/past-exams/grade-1-r05
+# route /docs/pavement-grade-1-r06 /exam/pavement/past-exams/grade-1-r06
+# route /docs/pavement-grade-1-r07 /exam/pavement/past-exams/grade-1-r07
+# route /docs/pavement-grade-1-r08 /exam/pavement/past-exams/grade-1-r08
+# route /docs/pavement-grade-2-r04 /exam/pavement/past-exams/grade-2-r04
+# route /docs/pavement-grade-2-r05 /exam/pavement/past-exams/grade-2-r05
+# route /docs/pavement-grade-2-r06 /exam/pavement/past-exams/grade-2-r06
+# route /docs/pavement-grade-2-r07 /exam/pavement/past-exams/grade-2-r07
+# route /docs/pavement-grade-2-r08 /exam/pavement/past-exams/grade-2-r08
 # route /docs/pe-comprehensive-management-360-degree-evaluation /exam/pe-comprehensive-management/keywords/360-degree-evaluation
 # route /docs/pe-comprehensive-management-access-control /exam/pe-comprehensive-management/keywords/access-control
 # route /docs/pe-comprehensive-management-access-log-analysis /exam/pe-comprehensive-management/keywords/access-log-analysis
@@ -2654,6 +2664,7 @@
 /docs/pe-first-stage-* /exam/pe-first-stage/primary/:splat 301
 /docs/surveyor-guide-* /exam/surveyor/guide/:splat 301
 /docs/rccm-guide-* /exam/rccm/guide/:splat 301
+/docs/pavement-* /exam/pavement/past-exams/:splat 301
 /docs/surveyor-* /exam/surveyor/past-exams/:splat 301
 /docs/laws-* /laws/:splat 301
 # END GENERATED PUBLIC ROUTES

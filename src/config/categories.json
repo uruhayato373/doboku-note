@@ -504,7 +504,8 @@
     "variant": "civil",
     "area": "exam",
     "groups": [
-      "guide"
+      "guide",
+      "past-exam"
     ],
     "order": 28,
     "layout": {
@@ -512,16 +513,23 @@
       "sort": "concrete",
       "ogpExamKey": "pavement",
       "groupLabels": {
-        "guide": "受験ガイド"
+        "guide": "受験ガイド",
+        "pastExam": "一般試験の年度別解説"
       },
       "groupDescriptions": {
-        "guide": "試験の概要・応用試験の経験記述・選択問題の頻出論点・学習計画"
+        "guide": "試験の概要・応用試験の経験記述・選択問題の頻出論点・学習計画",
+        "pastExam": "1級・2級の公式問題と照らして、各問の判断の根拠を確認できます。解説は当サイト独自のものです。"
       },
       "jumps": [
         {
           "href": "#sec-guide",
           "label": "受験ガイド",
           "goal": "試験を知る"
+        },
+        {
+          "href": "#sec-pastExam",
+          "label": "一般試験",
+          "goal": "年度別に過去問を解く"
         }
       ]
     }
