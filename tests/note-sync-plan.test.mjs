@@ -111,3 +111,23 @@ test('DN-1347: 本文が PDF に触れるだけで実体も台帳も無い記事
   assert.equal(r.needsPdfPull, false);
   assert.equal(classifySync({ ...base, bodyReason: 'drift', pdfPending: isPdfPending({ driveHas: true }), pdfLocal: false }).needsPdfPull, true);
 });
+
+test('有料境界の中断は単発で明示した再試行だけ許す。ほかの停止条件は有効', () => {
+  const s = { bodyReason: 'drift', imageMissing: [], abort: { reason: 'boundary' } };
+  assert.equal(classifySync(s).blocker, 'boundary');
+  const retry = { ...s, retryBoundary: true };
+  assert.equal(classifySync(retry).status, 'ready');
+  assert.equal(classifySync({ ...retry, boundaryMissing: true }).blocker, 'boundary');
+  assert.equal(classifySync({ ...retry, pdfVersionProblem: true }).blocker, 'pdf-version');
+  assert.equal(classifySync({ ...retry, imageMissing: ['missing'] }).blocker, 'image-missing');
+  assert.equal(classifySync({ ...retry, abort: { reason: 'article-timeout' } }).blocker, 'aborted');
+});
+
+test('中断再判定は明示された有料境界のH2がちょうど1つのときだけ', async () => {
+  const { uniquePaidBoundary } = await import('../scripts/lib/note-sync-plan.mjs');
+  const body = '## 試験問題（令和3年度）\n### 試験問題の要点';
+  assert.ok(uniquePaidBoundary(body, '試験問題'));
+  assert.equal(uniquePaidBoundary(body), false);
+  assert.equal(uniquePaidBoundary(body, '予想問題'), false);
+  assert.equal(uniquePaidBoundary(body + '\n## 試験問題その2', '試験問題'), false);
+});

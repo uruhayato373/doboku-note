@@ -73,3 +73,10 @@ test('画像の差し替え判定: 1 枚でも先頭が差し替え前と同じ�
   assert.equal(judgeImageReplace({ beforeFirst: 'old', after: [] }).ok, false);
   assert.equal(judgeImageReplace({ beforeFirst: null, after: ['new'] }).ok, true);
 });
+
+test('更新ボタンを押してもVueの必須チェック欄にエラーが残れば成功ではない', async () => {
+  const { requiredSelectionErrors } = await import('../scripts/lib/coconala-form.mjs');
+  const lines = ['受講形式 必須', '受講形式の選択は必須です', ' 用途の選択は必須です ', '用途の選択は必須です', '平日夜', 'サービスの説明'];
+  assert.deepEqual(requiredSelectionErrors(lines), ['受講形式の選択は必須です', '用途の選択は必須です']);
+  assert.deepEqual(requiredSelectionErrors(['用途 必須', '社会人向け', '初級']), []);
+});
