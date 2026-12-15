@@ -2,7 +2,7 @@
 /** 日次の実行漏れ検査。期日は backlog、繰り返す節目は収益カレンダーから引く。書き込みはしない。 */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { isCliEntry } from '../lib/cli-run.mjs';
 import { TODO_ROOT, REPO_ROOT } from '../lib/repository-paths.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
@@ -76,7 +76,7 @@ function main() {
   if (report.issues.length) process.exitCode = 1;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (isCliEntry(import.meta.url)) {
   try { main(); } catch (error) {
     console.error('週間計画の検査不成立', error.message);
     process.exitCode = 2;

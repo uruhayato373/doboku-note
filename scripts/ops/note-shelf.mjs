@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /** 公開索引と収録実測から、掲載対象の単品・収録先が見つからない有料記事を抽出する。 */
-import { pathToFileURL } from 'node:url';
+import { isCliEntry } from '../lib/cli-run.mjs';
 import { noteMagazines, magazineKeyOf } from '../lib/note-catalog.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
@@ -35,7 +35,7 @@ export function noteShelf(catalog, items, magazines) {
   return { total: items.length, paid: paid.length, inspected: inspected.size, direct, via, missing };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (isCliEntry(import.meta.url)) {
   const index = readDataset(REPO_ROOT, 'state.note-published');
   const snapshot = readDataset(REPO_ROOT, 'note.magazines');
   const r = noteShelf(noteMagazines(REPO_ROOT), index.items, snapshot.magazines);
