@@ -73,6 +73,24 @@ test('POP表紙または図解本文の指定を外した通常動画は投稿�
   assert.throws(() => singlePublishPlan(root, PUB, NOW), /POP表紙/);
 });
 
+test('投稿後に公開日時だけを付け直した行は投稿したときの日時で照合し、ほかの変更は止める（DN-1354）', t => {
+  const { root } = fixture(t);
+  const uploaded = singlePublishPlan(root, PUB, NOW), next = '2026-11-05T20:00:00+09:00';
+  const copy = readJson(root, `${DEF}/youtube.json`);
+  copy.longform.publishAt = next; writeJson(root, `${DEF}/youtube.json`, copy);
+  const pub = Object.fromEntries(Object.entries(loadRegistry(root).publications.find(p => p.id === PUB)).filter(([k]) => !['file', 'exam', 'channel'].includes(k)));
+  const retimed = { ...pub, status: 'uploaded_private', publishAt: next, platform: { id: 'existing001', privacy: 'private' },
+    delivery: { inputSha256: uploaded.digest, marker: uploaded.marker, uploadRequestedAt: '2026-10-25T00:00:00.000Z', videoId: 'existing001' } };
+  upsertPublications(root, 'youtube', EXAM, [retimed]);
+  assert.throws(() => singlePublishPlan(root, PUB, NOW), /投稿入力が変わっている/);
+  upsertPublications(root, 'youtube', EXAM, [{ ...retimed, uploadedPublishAt: SLOT }]);
+  const plan = singlePublishPlan(root, PUB, NOW);
+  assert.equal(plan.digest, uploaded.digest);
+  assert.equal(plan.marker, uploaded.marker);
+  copy.longform.title = '投稿後に変えた題名'; writeJson(root, `${DEF}/youtube.json`, copy);
+  assert.throws(() => singlePublishPlan(root, PUB, NOW), /投稿入力が変わっている/);
+});
+
 test('アップロード応答を失ってもR2 intentから同じ動画を二重投入しない', async t => {
   const { root, channel } = fixture(t), journalState = { value: null };
   const journal = { async load() { return journalState.value; }, async save(record) { journalState.value = structuredClone(record); } };
