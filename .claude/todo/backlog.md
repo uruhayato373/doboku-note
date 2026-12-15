@@ -816,13 +816,13 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 タグ: [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-11-18] [期日:2026-12-16]
 
 **起点**: 2026-11-18 の DN-1242（PR #1653〜#1657）でエージェントを 84→75 体に再編した（役割に直す・照合、答案と図の共通化、分析役 3 体の新設、運用役の分割、機械の段へ 5 体）。新設の役は試し呼びをせず、本番の週次・月次で初めて動かしている。
-**基準**: 2026-10-21〜11-18 の 4 週間で専任エージェント 568 回・general-purpose 184〜189 回（`~/.claude/usage-log/`）。判断表は `docs/reviews/2026-11-18-agent-usage-candidates.md`。
+**旧集計（比較前に同期間で再集計する）**　2026-10-21〜11-18 に専任エージェント 568 回・general-purpose 184〜189 回（`~/.claude/usage-log/`）。判断表は `docs/reviews/2026-11-18-agent-usage-candidates.md`。
 **やること**:
-1. 2026-11-18〜12-16 の起動回数を、エージェントごと（旧名は新名へ合算）と general-purpose について前の 4 週間と比べる
+1. 12/16に、JSTの11/18〜12/15の起動回数を、エージェントごと（旧名は新名へ合算）と general-purpose について前の 4 週間と比べる
 2. 新設の 3 体（note-traffic-analyst・coconala-traffic-analyst・product-portfolio-planner）と共通化した essay-writer／essay-qa・figure-crop-worker／figure-crop-auditor の返り値を、実際に動いた回の記録で見て、入力・返り値の形を直す。動いていない役は起動条件が合っているかを確かめる
 3. Workflow の機械の段から起動したエージェントが hook に記録されるかを確かめる（cli-runner が 0 回だった）
-4. 比較は `npm run report-agent-usage -- --since 2026-11-18 --until 2026-12-16`（前の 4 週間は `--since 2026-10-21 --until 2026-11-18`）。2026-11-23 から型なしの委任の割合と、呼び出しで明示した model・effort も記録している（`.claude/settings.json` の `CLAUDE_CODE_SUBAGENT_MODEL=sonnet` の効き目を見る）。effort の既定を役割ごとに変えるか（`scripts/lib/domain-roles.mjs` の ROLE_DEFAULTS）はこの内訳を見て決める
-5. 比較が済んだら、呼び出しを記録する hook（`scripts/hooks/agent-hook.mjs` の record-usage・`scripts/lib/agent-hooks.mjs`）を外す（DN-0798 から移した）。model の内訳を続けて見るなら残す
+4. 比較は `npm run report-agent-usage -- --since 2026-11-18 --until 2026-12-15`（前の 4 週間は `--since 2026-10-21 --until 2026-11-17`）。2026-11-23 から型なしの委任の割合と、呼び出しで明示した model・effort も記録している（`.claude/settings.json` の `CLAUDE_CODE_SUBAGENT_MODEL=sonnet` の効き目を見る）。effort の既定を役割ごとに変えるか（`scripts/lib/domain-roles.mjs` の ROLE_DEFAULTS）はこの内訳を見て決める
+5. 両端を含む28日ずつで比較する。12/15にMac miniで確認できたのは12/2〜14のうちJSTで12日分（12/7は記録なし）。旧端末分の集計がそろわなければ欠測を明記し、減少や未使用と断定しない。general-purpose の明示と型の省略を区別する。比較が成立してから記録用の hook（agent-hook.mjs の record-usage）を外す。モデル内訳の観測を継続する場合は理由を残す。
 **完了条件**: 比較の表（エージェントごとの前後の回数・general-purpose の増減）がカードの完了記録か docs/reviews にあり、直した役の commit がある。記録の hook を外すか継続するかの判断と理由を比較表に残す。
 
 

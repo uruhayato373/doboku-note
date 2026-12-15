@@ -16,3 +16,14 @@ test('期間で絞り、型なしの割合と model の明示を数える（11-2
   assert.equal(summarizeAgentUsage(recs, { since: '2026-11-23' }).total, 2);
   assert.equal(summarizeAgentUsage(recs, { until: '2026-11-21' }).total, 1);
 });
+
+test('日本時間の日付の両端を含める。観測した日数と指定期間、汎用役の明示と省略を区別する', () => {
+  const rows = ['11-17T14:59:59', '11-17T15:00:00', '11-17T15:00:01', '12-15T14:59:59', '12-15T15:00:00']
+    .map(t => ({at:'2026-' + t + 'Z', kind:'agent', name:'general-purpose', typed:true}));
+  const r = summarizeAgentUsage(rows, {since:'2026-11-18', until:'2026-12-15'});
+  assert.deepEqual(r.coverage, {first:'2026-11-18', last:'2026-12-15', activeDays:2, requestedDays:28});
+  assert.equal(r.total, 3);
+  assert.equal(r.untyped, 0);
+  assert.equal(summarizeAgentUsage(rows, {until:'2026-11-17'}).total, 1);
+  assert.equal(summarizeAgentUsage(rows, {since:'2026-12-16'}).total, 1);
+});
