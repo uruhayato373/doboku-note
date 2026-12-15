@@ -102,7 +102,7 @@ test('資格トップ: 1級土木は AdSense＋新着の1組（人気順は上�
       const docs = all.filter(d => d.category === slug && d.published !== false && !d.tags?.includes('模範論文') && !d.hideFromCategory);
       const popular = getPopularDocs(docs, 5);
       const groups = categorySidebarContinuation(docs, popular);
-      return { slug, docs: docs.length, shown: popular.map(p => getPublicDocPath(p.doc.slug)),
+      return { slug, docs: docs.length, shortCount: categorySidebarContinuation(docs.slice(0, 15), []).length, shown: popular.map(p => getPublicDocPath(p.doc.slug)),
         groups: groups.map(g => ({ slot: g.slot, adsense: Boolean(g.adsense), label: g.card?.label, hrefs: g.card?.links.map(l => l.href) ?? [], banner: 'banner' in g, thumbs: g.card?.links.every(l => l.doc) })) };
     });
     process.stdout.write(JSON.stringify(rows));`);
@@ -110,7 +110,9 @@ test('資格トップ: 1級土木は AdSense＋新着の1組（人気順は上�
   // 人気順は上の束の人気記事（順位つきのサムネイル）だけが持つ（2026-11-22）。下の続きは新着の 1 組で、カードの上に AdSense
   assert.deepEqual(by['civil-construction-1'].groups.map(g => [g.label, g.adsense]), [['rail-latest', true]]);
   assert.deepEqual(by['concrete-engineer'].groups.map(g => g.adsense), [true], '1 組だけでもカードの上に AdSense');
-  assert.equal(by['pavement'].groups.length, 0);
+  // 年度別過去問の追加で舗装も16記事以上。記事数の少ない場合は同じ記事群を15件に絞って確かめる。
+  assert.deepEqual(by['pavement'].groups.map(g => [g.label, g.adsense]), [['rail-latest', true]]);
+  assert.equal(by['pavement'].shortCount, 0);
   for (const row of rows.filter(r => r.groups.length)) {
     const hrefs = row.groups.flatMap(g => g.hrefs);
     assert.equal(new Set(hrefs).size, hrefs.length);

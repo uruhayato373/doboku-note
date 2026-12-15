@@ -1,5 +1,6 @@
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import Link from 'next/link';
+import { examYearLabel } from '@/lib/exam-year.mjs';
 
 const GRADES = [1, 2] as const;
 const REIWA_YEARS = [8, 7, 6, 5, 4] as const; // 新年度は先頭に追加するだけ
@@ -32,10 +33,11 @@ export default function PavementPractice() {
         <li className="font-bold">{grade}級</li>
         {REIWA_YEARS.map((year) => {
           const href = pastExamHref(grade, year);
+          const label = examYearLabel(`r${year}`);
           return <li key={year}>
             <Link href={href} className="focus-ring inline-flex min-h-11 min-w-11 items-center justify-center px-3 text-(--accent) underline"
-              aria-label={`${grade}級 令和${year}年度の抜粋解説`}
-              data-cta="nav" data-cta-label={href} data-cta-placement="pavement-year">令和{year}年度</Link>
+              aria-label={`${grade}級 ${label}の抜粋解説`}
+              data-cta="nav" data-cta-label={href} data-cta-placement="pavement-year">{label}</Link>
           </li>;
         })}
       </ul>)}
