@@ -255,8 +255,12 @@ export function fmTitle(raw) {
   const t = m?.[1].match(/^title:[ \t]*(?:"(.*?)"|'(.*?)'|(.+?))[ \t]*\r?$/m);
   return t ? (t[1] ?? t[2] ?? t[3] ?? '') : '';
 }
+/** 題名の文字列そのものの短縮ハッシュ */
+export function titleTextHash(title) {
+  return hash16(String(title));
+}
 export function titleHash(raw) {
-  return createHash('sha256').update(fmTitle(raw), 'utf8').digest('hex').slice(0, 16);
+  return titleTextHash(fmTitle(raw));
 }
 export function recordPublishedTitleHash(filePath) {
   try {

@@ -6,11 +6,78 @@ import { strict as assert } from 'node:assert';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { classifySync, hasBoundaryHeading, orderForRun, SAFE_ABORTS } from '../scripts/lib/note-sync-plan.mjs';
+import { syncPriorities } from '../scripts/lib/note-sync-priority.mjs';
+import { titleTextHash } from '../scripts/lib/note-republish-hash.mjs';
 
 const article = (noteId, extra = {}) => ({ noteId, path: noteId, title: noteId, status: 'ready', parts: ['body'], ...extra });
 const today = '2026-12-15';
 const sale = (title, price, date = today) => ({ type: 'article', title, price, date });
 const bundle = (productId, price) => ({ type: 'magazine', productId, price, date: today });
+
+const product = (id, catalog) => ({ id, channel: 'note', catalog });
+
+test('商品 ID の対応先があれば、古い題名より catalog の記事へ単品売上を付ける', () => {
+  const a = article('nabc123', { title: '新題名' });
+  const b = article('ndef456', { title: '旧題名' });
+  const products = [product('p-a', { noteUrl: 'https://note.com/user/n/nabc123' })];
+  const p = syncPriorities([a, b], { today, products, sales: [{ ...sale('旧題名', 500), productId: 'article:p-a' }] });
+  assert.equal(p.get(a).directYen, 500);
+  assert.equal(p.get(b).directYen, null);
+});
+
+test('対応先が曖昧・範囲外のときは題名で代用せず売上を付けない', () => {
+  const b = article('ndef456', { title: '旧題名' });
+  const ambiguous = product('p-x', { noteUrl: 'https://note.com/user/n/nabc123', landingUrl: 'https://note.com/user/n/ndef456' });
+  const missing = product('p-y', { noteUrl: 'https://note.com/user/n/nfff999' });
+  for (const [id, prod] of [['p-x', ambiguous], ['p-y', missing]]) {
+    const p = syncPriorities([b], { today, products: [prod], sales: [{ ...sale('旧題名', 500), productId: 'article:' + id }] });
+    assert.equal(p.get(b).directYen, null);
+  }
+});
+
+test('改題した記事は前回反映時の題名ハッシュで単品売上と PV を引き継ぐ', () => {
+  const a = article('a', { path: 'p1', title: '新題名' });
+  const titleHashes = { p1: titleTextHash('旧題名') };
+  const p = syncPriorities([a], { today, titleHashes, sales: [sale('旧題名', 300)], views: [{ title: '旧題名', pageViews: 7 }] });
+  assert.equal(p.get(a).directYen, 300);
+  assert.equal(p.get(a).pageViews, 7);
+});
+
+test('現在の題名と前回の題名が別記事で重なるときは誤って付けない', () => {
+  const a = article('a', { path: 'pa', title: '同名' });
+  const b = article('b', { path: 'pb', title: '別名', status: 'synced' });
+  const p = syncPriorities([a, b], { today, titleHashes: { pb: titleTextHash('同名') }, sales: [sale('同名', 400)] });
+  assert.equal(p.get(a).directYen, null);
+  assert.equal(p.get(b).directYen, null);
+});
+
+test('新旧の題名が月次 PV に両方あるときは、行の順にかかわらず該当記事を集計から外す', () => {
+  const articles = [article('a1', { title: '現在タイトル' }), article('a2', { title: '別記事' })];
+  const rows = [
+    { title: '現在タイトル', pageViews: 100 },
+    { title: '旧タイトル', pageViews: 50 },
+    { title: '別記事', pageViews: 7 },
+  ];
+  for (const views of [rows, [...rows].reverse()]) {
+    const result = syncPriorities(articles, { today, views, titleHashes: { a1: titleTextHash('旧タイトル') } });
+    assert.equal(result.get(articles[0]).pageViews, null);
+    assert.equal(result.get(articles[1]).pageViews, 7);
+  }
+});
+
+test('小数 4 桁で同点の記事は単品売上の多い方を先にする', () => {
+  const a = article('a');
+  const b = article('b');
+  const magazines = [
+    { sotId: 'm1', notes: [{ key: 'a' }, { key: 'x1' }, { key: 'x2' }] },
+    { sotId: 'm2', notes: [{ key: 'b' }, { key: 'y1' }, { key: 'y2' }] },
+  ];
+  const signals = { today, magazines, sales: [sale('a', 100), bundle('m1', 5846), bundle('m2', 6146)] };
+  const p = syncPriorities([b, a], signals);
+  assert.equal(p.get(a).score, 2048.6667);
+  assert.equal(p.get(b).score, 2048.6667);
+  assert.deepEqual(orderForRun([b, a], signals).map(i => i.noteId), ['a', 'b']);
+});
 
 test('直近90日の単品販売額で上限を切る前に並べる。保留・反映済み・会員売上・期間外は除外', () => {
   const items = [article('a', { parts: ['cover'] }), article('b', { images: 5 }), article('c', { status: 'blocked' }), article('d', { status: 'synced' })];
