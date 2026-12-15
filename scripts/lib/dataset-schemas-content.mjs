@@ -299,6 +299,7 @@ const Publication = z
     copy: z.string().optional().describe('文面の場所（file#key）'),
     status: z.enum(STATUS),
     publishAt: offsetTime('公開の予定').optional(),
+    uploadedPublishAt: offsetTime('投稿したときの文面の公開日時。投稿後に日時を付け直した行だけが持ち、実行記録（delivery.inputSha256）との照合に使う').optional(),
     approval: Approval.optional(),
     review: z
       .object({ visual: z.object({ status: z.enum(['pending', 'approved']), by: z.enum(['user', 'policy']).optional(), at: utcTime('確認した時刻').optional(), digest: sha256.optional() }).strict() })

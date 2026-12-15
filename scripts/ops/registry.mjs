@@ -369,11 +369,13 @@ async function retimeShort() {
   const copy = readJsonIf(ROOT, copyFile);
   const item = copyKey?.startsWith('shorts/') ? copy?.shorts?.find((s) => s.key === copyKey.slice('shorts/'.length)) : null;
   if (!item) throw new Error(`${pub.id}: 文面（${pub.copy}）が読めない`);
+  // 実行記録のハッシュは投稿したときの文面（日時を含む）で作ってある。最初の日時を残し、2 回目以降の付け直しでは変えない
+  const uploadedPublishAt = pub.uploadedPublishAt ?? item.publishAt;
   item.publishAt = plan.publishAt;
   writeJson(ROOT, copyFile, copy);
   // 予約の実行記録は publishAt と対なので一緒に消す。投稿と表紙の記録は残す
   const delivery = Object.fromEntries(Object.entries(pub.delivery ?? {}).filter(([key]) => !SCHEDULE_DELIVERY_KEYS.includes(key)));
-  writePublication(pub, { publishAt: plan.publishAt, approval: plan.approval, ...(pub.delivery ? { delivery } : {}), reason: `公開日時を付け直した（元 ${plan.previousPublishAt}・関連動画を設定できないまま過ぎた）` });
+  writePublication(pub, { publishAt: plan.publishAt, approval: plan.approval, ...(pub.delivery ? { delivery, uploadedPublishAt } : {}), reason: `公開日時を付け直した（元 ${plan.previousPublishAt}・関連動画を設定できないまま過ぎた）` });
   console.log(`公開日時を付け直した: ${pub.id}（${plan.previousPublishAt} → ${plan.publishAt}・uploaded_private のまま・方針の承認を書き直した）。次: Studio で関連動画を設定 → record-related → youtube-daily run`);
 }
 
