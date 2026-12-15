@@ -12892,6 +12892,20 @@
       "note": "同期順の変更と試算を記録。未反映の解消は週次同期後に再確認する。",
       "verification": null,
       "commit": "fcc5b532de2f"
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-15",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "codex",
+      "session": "dn-prioreview-1215",
+      "outcome": "observed",
+      "note": "Claude Codeのレビュー後、改題時の売上帰属と按分の同額判定を修正。商品IDを優先し、未登録の単品とPVは現題・直近反映題のうち一意に特定できる場合だけ採用。同じ記事に複数のPV行があれば除外。12月15日の541件で改題6件のPVを復元。単品販売額と先頭50件の顔ぶれは変わらず。",
+      "verification": "node --test tests/note-sync*.test.mjs tests/note-republish*.test.mjs（56件成功）",
+      "commit": "223d40fe58d2"
     }
   ]
 }
