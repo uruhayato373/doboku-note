@@ -502,6 +502,13 @@ export function isPublishDone(action, url) {
   return action !== '公開する' || /\/services\/new_open\//.test(url);
 }
 
+// Vue の必須欄エラーには従来のエラー用 class が付かない。入力本文は読まず、
+// 画面に表示された必須欄の選択エラーだけを拾う。
+export function requiredSelectionErrors(lines) {
+  return [...new Set(lines.map(s => s.trim()).filter(s =>
+    /^(受講形式|用途|対応可能時間帯|レベル)の選択は必須です[。！!]?$/.test(s)))];
+}
+
 export async function submitForm(page, { commit = false, dryRun = false, tag = '[form]' } = {}) {
   const available = await listSubmitButtons(page);
   const choice = chooseSubmitAction({ commit, dryRun, available });
@@ -525,6 +532,8 @@ export async function submitForm(page, { commit = false, dryRun = false, tag = '
     return nodes.map((n) => (n.textContent || '').replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 6);
   });
   // Vue フォームの検証は上の class に当たらず、失敗しても公開画面へ進まない。公開の成功は遷移先で判定する（2026-11-04）。
+  const fields = await page.locator('fieldset').allInnerTexts();
+  err.push(...requiredSelectionErrors(fields.flatMap(text => text.split('\n'))));
   const published = isPublishDone(name, page.url());
   const errors = published ? err : [...err, '公開の完了画面へ進んでいない（必須欄・画像を確認）'];
   return { ok: errors.length === 0, action: name, url: page.url(), errors };

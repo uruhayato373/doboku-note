@@ -947,7 +947,8 @@ try {
         break;
       }
       if (result) {
-        clearAbort(parsed.noteId);
+        // 下書きで貼り付けに成功しても、前回の中断を解消した証明にはならない。
+        if (COMMIT) clearAbort(parsed.noteId);
         ok++;
         // フル本文を live 反映できた → 本文・本文画像/PDF（上げ直し・貼り直し済み）のハッシュを in-sync 化（--commit 時のみ）。
         // カバーとタグは updateArticle が API で確かめてから記録する。
