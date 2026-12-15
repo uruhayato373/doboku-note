@@ -13346,6 +13346,78 @@
         "待ち": "承認",
         "再開": "運営者が新作4本の価格と収録範囲を承認したとき"
       }
+    },
+    {
+      "id": "DN-1459",
+      "at": "2026-12-16",
+      "task": "同じ日付と課題名の別操作が履歴の統合時に消える不具合を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "PR 1960 をマージした",
+      "verification": null,
+      "commit": "71d35193a626",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1452",
+      "at": "2026-12-16",
+      "task": "教材の見本生成と購入者向け本文の再編集をテストする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "PR 1961 をマージした",
+      "verification": null,
+      "commit": "71d35193a626",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1459",
+      "at": "2026-12-16",
+      "task": "同じ日付と課題名の別操作が履歴の統合時に消える不具合を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "記録を内容全体で見分けるように直した",
+      "verification": "PR 1960 を CI 成功後にマージ。develop で tests/merge-dispatch-log.test.mjs が合格し、履歴978件の欠落0",
+      "commit": "71d35193a626",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/merge-dispatch-log.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1452",
+      "at": "2026-12-16",
+      "task": "教材の見本生成と購入者向け本文の再編集をテストする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "架空の教材で見本の生成・混入検査・復旧を確かめるテストを足した",
+      "verification": "PR 1961 を CI 成功後にマージ。develop で tests/note-preview-roundtrip.test.mjs の10件が合格",
+      "commit": "71d35193a626",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
