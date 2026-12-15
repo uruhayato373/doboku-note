@@ -13155,6 +13155,143 @@
       "commit": "1971e8c6ef46",
       "into": "DN-1449",
       "transfer": "承認後は対象欄だけを反映し、事前検査と保存後の再照合を行う。"
+    },
+    {
+      "id": "DN-1443",
+      "at": "2026-12-15",
+      "task": "測量士トップの午前過去問へのジャンプと各年度からの戻り先を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "resumed",
+      "note": "main ecef71008 の本番で測量士午前・士補の両一覧と各5年の往復を確認",
+      "verification": null,
+      "commit": "92d3af7f0866",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1443",
+      "at": "2026-12-15",
+      "task": "測量士トップの午前過去問へのジャンプと各年度からの戻り先を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "done",
+      "note": "",
+      "verification": "本番 ecef71008 で測量士午前と士補の両一覧のIDが各1件、令和4〜8年の10ページへ往復し設問の移動先も確認。公開前に午前の移動先欠落を再現し、資格トップ回帰検査合格。",
+      "commit": "92d3af7f0866",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/category-exam-paths.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1237",
+      "at": "2026-12-15",
+      "task": "測量士・士補の分野別ガイドから無料演習と教材見本へ結ぶ",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-17",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "resumed",
+      "note": "本番のスマホ幅で士補・士午前・士午後の学習先と既刊別の計測処理を実証",
+      "verification": null,
+      "commit": "92d3af7f0866",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1237",
+      "at": "2026-12-15",
+      "task": "測量士・士補の分野別ガイドから無料演習と教材見本へ結ぶ",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-17",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "done",
+      "note": "",
+      "verification": "本番 ecef71008 で測量3区分の6リンク、士補と午前の設問移動、午後の解法例と既刊案内を確認。送信を止めたブラウザで内部移動と測量8商品別のイベントを確認。実績は28日後に確認。",
+      "commit": "92d3af7f0866",
+      "delivery": "implemented",
+      "effectDue": "2027-01-12",
+      "plan": null
+    },
+    {
+      "id": "DN-1442",
+      "at": "2026-12-15",
+      "task": "測量士補の午前表記と前年の願書締切をサイト・noteで訂正する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "blocked",
+      "note": "サイト ecef71008 の資格トップ・概要・難易度・計画で試験区分と案内を確認。noteは公開保留",
+      "verification": null,
+      "commit": "92d3af7f0866",
+      "changes": {
+        "待ち": "承認",
+        "再開": "note総合案内と測量もくじの反映承認後、公開文と国土地理院の期限を照合"
+      }
+    },
+    {
+      "id": "DN-1446",
+      "at": "2026-12-15",
+      "task": "測量の願書受付終了に合わせ、案内を3つの演習入口へ切り替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "observed",
+      "note": "本番 ecef71008 で願書表示と3区分から6経路を確認。検証用ブラウザの時計で1月14日23時59分59秒の受付表示と翌日0時0分1秒の学習案内を確認。実日付で再確認する。",
+      "verification": null,
+      "commit": "92d3af7f0866"
+    },
+    {
+      "id": "DN-0458",
+      "at": "2026-12-15",
+      "task": "舗装施工管理技術者の一般試験（択一）過去問（1級・2級・令和4〜8年）をサイトに載せる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-30",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "blocked",
+      "note": "本番 ecef71008 の10年度ページで原本と根拠500件、採点対象497件、両級の6分野・復習・履歴消去を確認",
+      "verification": null,
+      "commit": "92d3af7f0866",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1級の令和5年問31・令和8年問47と52の根拠が追加されたときに再判定し、過去問の内容監査を確認"
+      }
+    },
+    {
+      "id": "DN-1152",
+      "at": "2026-12-15",
+      "task": "舗装の級別もくじと測量・舗装の専用カードを仕上げる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "codex",
+      "session": "live-1958",
+      "outcome": "observed",
+      "note": "本番 ecef71008 で無料演習、級別計画、測量8商品と舗装5商品の選択・既購入除外を確認。既刊の更新と新しいもくじの公開は保留。",
+      "verification": null,
+      "commit": "92d3af7f0866"
     }
   ]
 }
