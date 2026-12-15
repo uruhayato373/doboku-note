@@ -215,7 +215,7 @@ test('3 バケット（実行候補/判断待ち/進行中）は総数の真の�
   assert.equal(r.holdTotal, 3);
   assert.equal(r.runnableTotal, 1);
   assert.equal(r.wipTotal, 0);
-  assert.equal(r.runnableTotal + r.holdTotal + r.wipTotal, r.total);
+  assert.equal(r.runnableTotal + r.holdTotal + r.wipTotal + r.laterTotal + r.waitingTotal, r.total);
   assert.equal(r.partitionOk, true);
 });
 
@@ -234,7 +234,7 @@ test('[進行中] は自動選定しない（wip 優先で除外）', () => {
   assert.ok(!r.run.some((c) => c.wip));
   assert.ok(!r.wip.some((c) => c.title === '高-A'));
   assert.equal(r.runnableTotal, 1);
-  assert.equal(r.runnableTotal + r.holdTotal + r.wipTotal, r.total);
+  assert.equal(r.runnableTotal + r.holdTotal + r.wipTotal + r.laterTotal + r.waitingTotal, r.total);
   assert.equal(r.partitionOk, true);
 });
 
@@ -242,7 +242,7 @@ test('実 backlog でも 3 バケットが総数を分割する', () => {
   const text = readFileSync(join(ROOT, '.claude/todo/backlog.md'), 'utf8');
   const r = pickTasks(parseBacklog(text), { limit: 2, classifyLimit: 2 });
   assert.equal(
-    r.runnableTotal + r.holdTotal + r.wipTotal,
+    r.runnableTotal + r.holdTotal + r.wipTotal + r.laterTotal + r.waitingTotal,
     r.total,
     `内訳が総数と合わない: ${r.runnableTotal}+${r.holdTotal}+${r.wipTotal} ≠ ${r.total}`,
   );

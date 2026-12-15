@@ -21,7 +21,7 @@ export function buildGate(backlogText, today) {
   const withinWeek = (days) => days >= 0 && days < NEW_DAYS;
   const byAgeDesc = (a, b) => (b.ageDays ?? 0) - (a.ageDays ?? 0);
   // 判断待ちのうち [時期:] が来月以降のものは「判断の材料がそろう時期」が決まっている＝今は諮らない
-  const holds = cards.filter((c) => c.tier === 'hold');
+  const holds = cards.filter((c) => c.wait === '承認' || (c.tier === 'hold' && !c.wait));
   const later = (c) => { const w = parseWhen(c.when); return Boolean(w && w.start > month); };
   const decisions = holds.filter((c) => !later(c)).map(view).sort(byAgeDesc);
   const decisionsLater = holds.filter(later).map(view).sort((a, b) => String(a.when).localeCompare(String(b.when)));

@@ -16,14 +16,14 @@
  *     （批判的レビュー「どこか1つでも失敗したらカードとplanを保持し、完了扱いにしない」を守る）
  */
 import { readFileSync } from 'node:fs';
-import { parseBacklog } from './backlog-lib.mjs';
+import { parseBacklog, parseWhen, WIP_LIMIT } from './backlog-lib.mjs';
 import { findCard, detectEol } from '../ops/backlog-edit.mjs';
 
 export const CLAIMS_PATH = '.claude/state/todo-claims.json';
 
 /** claims.json の空スキーマ。 */
 export function emptyClaimsStore() {
-  return { _schema: { id: 'DN-####', owner: 'claude-code|codex|user', startedAt: 'ISO8601', branch: 'string' }, claims: [] };
+  return { _schema: { id: 'DN-####', owner: 'claude-code|codex|user', session: 'string', startedAt: 'ISO8601', branch: 'string' }, claims: [] };
 }
 
 /** 保存時と検査時は壊れた台帳を「担当なし」に変換しない。 */
@@ -113,11 +113,26 @@ export function claimTask(text, claimsRaw, id, owner, opts = {}) {
   if (store.claims.some((c) => c.id === id)) {
     return { ok: false, error: `${id} は既に claims.json に記録済み（二重claim拒否・owner=${store.claims.find((c) => c.id === id).owner}）` };
   }
+  if (!owner?.trim()) return { ok: false, error: '担当が必要' };
+  const cards = parseBacklog(text);
+  const card = cards.find((c) => c.id === id);
+  if (card?.wait || card?.tier === 'hold' || (opts.month && parseWhen(card?.when)?.start > opts.month)) {
+    return { ok: false, error: id + ' は開始前、判断待ちまたは条件待ちです' };
+  }
+  if (cards.filter((c) => c.wip).length >= WIP_LIMIT || store.claims.length >= WIP_LIMIT) {
+    return { ok: false, error: '進行中の上限は ' + WIP_LIMIT + ' 件です' };
+  }
   const added = addWipToken(text, id);
   if (!added.ok) return added;
   const startedAt = opts.now || new Date().toISOString();
-  store.claims.push({ id, owner, startedAt, branch: opts.branch || null });
+  store.claims.push({ id, owner, session: opts.session ?? null, startedAt, branch: opts.branch || null });
   return { ok: true, text: added.text, claimsStore: store };
+}
+
+export function ownsClaim(store, id, { owner, session }) {
+  const claims = store.claims.filter((c) => c.id === id);
+  return claims.length === 1 && !!owner && claims[0].owner === owner &&
+    (!claims[0].session || claims[0].session === session);
 }
 
 /**
@@ -126,6 +141,7 @@ export function claimTask(text, claimsRaw, id, owner, opts = {}) {
  */
 export function releaseTask(text, claimsRaw, id, opts = {}) {
   const store = parseClaimsStore(claimsRaw);
+  if (!ownsClaim(store, id, opts)) return { ok: false, error: id + " の担当またはセッションが一致しません" };
   // 完了済みのカードや、タグだけ外したカードの担当を明示的に解放する。
   if (opts.orphan) {
     if (!opts.reason?.trim()) return { ok: false, error: '--orphan には --reason が必要' };
@@ -165,7 +181,7 @@ export function staleClaims(store, now = new Date(), maxDays = CLAIM_MAX_DAYS) {
  * 人間判断が要る項目は `requiresConfirmation: true` で明示する。
  * @returns {{ok:boolean, id:string, checks:Array<{label:string,pass:boolean|null,detail:string}>}}
  */
-export function checkCompleteReadiness(text, claimsRaw, id, { prevention = null } = {}) {
+export function checkCompleteReadiness(text, claimsRaw, id, { prevention = null, owner, session } = {}) {
   const found = findCard(text, id);
   const checks = [];
   if (found.error) {
@@ -176,8 +192,8 @@ export function checkCompleteReadiness(text, claimsRaw, id, { prevention = null 
   const claim = store.claims.find((c) => c.id === id);
   checks.push({
     label: 'claimed',
-    pass: Boolean(claim),
-    detail: claim ? `owner=${claim.owner} startedAt=${claim.startedAt}` : `${id} はclaimされていない（todo:claim未実行）`,
+    pass: ownsClaim(store, id, { owner, session }),
+    detail: claim ? `担当を照合 owner=${claim.owner} startedAt=${claim.startedAt}` : `${id} はclaimされていない（todo:claim未実行）`,
   });
   checks.push({
     label: 'wip-flag',

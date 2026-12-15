@@ -60,12 +60,12 @@ if (!cards.length) {
 
 const r = pickTasks(cards, { limit, classifyLimit, month: todayJst().slice(0, 7) });
 
-// 4 バケットが総数を分割していないなら、どこかのカードが数え漏れ／二重計上されている。
+// 5 バケットが総数を分割していないなら、どこかのカードが数え漏れ／二重計上されている。
 // 「実行可能 N 件」を信じて回す運用なので、合計が合わない状態を緑にしない（§9）。
 if (!r.partitionOk) {
   console.error(
     `✗ 検査不成立: バケットが総数を分割していない` +
-      `（実行可能 ${r.runnableTotal} + 判断待ち ${r.holdTotal} + 進行中 ${r.wipTotal} + 開始前 ${r.laterTotal} ≠ ${cards.length}）`,
+      `（実行可能 ${r.runnableTotal} + 判断待ち ${r.holdTotal} + 進行中 ${r.wipTotal} + 開始前 ${r.laterTotal} + 待ち ${r.waitingTotal} ≠ ${cards.length}）`,
   );
   process.exit(2);
 }
@@ -76,6 +76,9 @@ const payload = {
   runnableTotal: r.runnableTotal,
   holdTotal: r.holdTotal,
   wipTotal: r.wipTotal,
+  wipLimit: r.wipLimit,
+  waitingTotal: r.waitingTotal,
+  waiting: r.waiting.map(({ id, wait, resume, due, title }) => ({ id, wait, resume, due, title })),
   laterTotal: r.laterTotal,
   later: r.later.map(({ id, when, due, title }) => ({ id, when, due, title })),
   wip: r.wip.map((c) => ({ id: c.id, when: c.when, due: c.due, line: c.line, tier: c.tier, kind: c.kind, title: c.title })),
@@ -97,8 +100,9 @@ if (JSON_OUT) {
 
 const t = payload.scanned.tier;
 console.log(`[backlog-sweep-pick] カード ${cards.length} 件を走査（🔴${t.high ?? 0} 🟡${t.mid ?? 0} 🟢${t.low ?? 0} 🟣${t.hold ?? 0}）`);
-console.log(`  実行候補 ${r.runnableTotal} / 判断待ち ${r.holdTotal} / 進行中(除外) ${r.wipTotal} / 開始前 ${r.laterTotal}`);
-console.log(`  内訳の恒等式: ${r.runnableTotal} + ${r.holdTotal} + ${r.wipTotal} + ${r.laterTotal} = ${cards.length} ✓`);
+console.log(`  実行候補 ${r.runnableTotal} / 判断待ち ${r.holdTotal} / 進行中(除外) ${r.wipTotal} / 開始前 ${r.laterTotal} / 条件待ち ${r.waitingTotal}`);
+console.log(`  内訳の恒等式: ${r.runnableTotal} + ${r.holdTotal} + ${r.wipTotal} + ${r.laterTotal} + ${r.waitingTotal} = ${cards.length} ✓`);
+if (r.wipTotal >= r.wipLimit) console.log('進行中の上限に達したため新規着手を停止');
 if (r.wipTotal) {
   console.log(`  進行中（自動選定から除外・要確認）:`);
   for (const c of r.wip) console.log(`    - ${c.id} L${c.line} [${c.tier}] ${c.title}`);
@@ -115,8 +119,8 @@ if (r.sunkDefects.length) {
 if (r.run.length) {
   console.log(`\n▼ 実行候補 ${r.run.length} 件（順序: 不具合 → tier）`);
   for (const c of r.run) console.log(`  ${c.id} L${c.line} [${c.tier}]${c.kind ? `[${c.kind}]` : ''} ${c.title}${c.verify ? `  → 検証: ${c.verify}` : ''}`);
-} else if (r.runnableTotal === 0 && (r.holdTotal > 0 || r.wipTotal > 0 || r.laterTotal > 0)) {
-  console.log(`\n▼ 実行候補なし — ただし backlog は空ではない（判断待ち ${r.holdTotal} / 進行中 ${r.wipTotal} / 開始前 ${r.laterTotal}）。`);
+} else if (r.runnableTotal === 0 && (r.holdTotal > 0 || r.wipTotal > 0 || r.laterTotal > 0 || r.waitingTotal > 0)) {
+  console.log(`\n▼ 実行候補なし — ただし backlog は空ではない（判断待ち ${r.holdTotal} / 進行中 ${r.wipTotal} / 開始前 ${r.laterTotal} / 条件待ち ${r.waitingTotal}）。`);
 }
 
 if (r.classify.length) {

@@ -39,9 +39,11 @@
 import { readFileSync, existsSync, readdirSync, writeSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { completedIdsFromDispatchLog } from '../lib/handoff-extraction.mjs';
 import { loadDomains } from '../lib/domains.mjs';
 import {
   parseBacklog,
+  WAIT_KINDS,
   findOrphanHeadings,
   KINDS,
   CANONICAL_CATEGORIES,
@@ -98,12 +100,18 @@ export function validateCards(cards, orphans, opts) {
     for (const u of c.unknownKeys ?? []) {
       // [実行:] は 2026-08-26 に軸ごと廃止（単独で回せるかは選定側モデルが本文で判断）。
       // TAG_KEYS から外れたので unknownKeys に落ち、ここで再導入を止める。
-      v.push({ rule: 'unknown-key', at: at(c), msg: `未知の token キー [${u.raw}]（語彙: ${Object.keys({ 種類: 1, 検証: 1, 起票: 1, 期日: 1, 領域: 1, 時期: 1 }).join('/')}${u.key === '実行' ? '。[実行:] 軸は 2026-08-26 廃止' : ''}）` });
+      v.push({ rule: 'unknown-key', at: at(c), msg: `未知の token キー [${u.raw}]（語彙: ${Object.keys({ 種類: 1, 検証: 1, 起票: 1, 期日: 1, 領域: 1, 時期: 1, 待ち: 1, 再開: 1 }).join('/')}${u.key === '実行' ? '。[実行:] 軸は 2026-08-26 廃止' : ''}）` });
     }
     // [領域:] は全カード必須（2026-09-26〜。サイドバー・スケジュールと同じ領域で束ねる）。
     if (domainLabels) {
       if (!c.domain) v.push({ rule: 'domain-missing', at: at(c), msg: `「${c.title.slice(0, 40)}」に [領域:] が無い（${[...domainLabels].join(' / ')}）` });
       else if (!domainLabels.has(c.domain)) v.push({ rule: 'domain', at: at(c), msg: `[領域:${c.domain}] は語彙外（正本: ${datasetPath('config.domains')}）` });
+    }
+    if (c.wait || c.resume) {
+      const waitTokens = c.tokens.filter((s) => /^(待ち|再開)[:：]/.test(s));
+      if (!WAIT_KINDS.includes(c.wait) || !c.resume || c.wip || waitTokens.length !== 2) {
+        v.push({ rule: 'wait', at: at(c), msg: '待ちは承認・ログイン・観測・外部作業の1つと再開条件を対で指定する。進行中との併用不可' });
+      }
     }
     if (c.when && !parseWhen(c.when)) {
       v.push({ rule: 'when', at: at(c), msg: `[時期:${c.when}] は YYYY-MM か YYYY-MM..YYYY-MM（開始 ≦ 終了）で書く` });
@@ -248,7 +256,7 @@ export function validateRemovedCards(headIds, stagedIds, completedIds, max = MAX
   if (removed.length <= max) return [];
   return [{
     rule: 'removed-cards', at: BACKLOG_REL,
-    msg: `完了の記録（dispatch-log）の無いカードが ${removed.length} 枚消えている（上限 ${max}）: ${removed.slice(0, 8).join(', ')}${removed.length > 8 ? ' ほか' : ''}。書き換えの範囲を確かめる（閉じるのは todo:complete、やらないと決めて消すのは backlog-edit --delete --drop "理由"）`,
+    msg: `完了の記録（dispatch-log）の無いカードが ${removed.length} 枚消えている（上限 ${max}）: ${removed.slice(0, 8).join(', ')}${removed.length > 8 ? ' ほか' : ''}。書き換えの範囲を確かめる（終了は npm run backlog -- done / sweep / merge / drop）`,
   }];
 }
 
@@ -350,7 +358,7 @@ function main(argv = process.argv.slice(2)) {
     violations.push(...validateStagedLines(addedLines, addedTodoFiles, cards, knownTitles));
     if (headRaw) {
       const logPath = join(ROOT, datasetPath('state.dispatch-log'));
-      const completed = new Set((existsSync(logPath) ? JSON.parse(readFileSync(logPath, 'utf8')).entries ?? [] : []).map((e) => e.id));
+      const completed = completedIdsFromDispatchLog(existsSync(logPath) ? JSON.parse(readFileSync(logPath, 'utf8')) : null);
       violations.push(...validateRemovedCards(parseBacklog(headRaw).map((c) => c.id), cards.map((c) => c.id), completed));
     }
   }

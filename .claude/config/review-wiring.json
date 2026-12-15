@@ -218,8 +218,8 @@
           "role": "判断"
         },
         {
-          "command": "node:backlog-edit",
-          "label": "判断で「やらない」になったカードの削除",
+          "command": "backlog",
+          "label": "判断・条件待ち・効果判定と直近28日の実績の確認",
           "stage": "計画・運用",
           "role": "点検"
         },

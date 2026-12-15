@@ -87,6 +87,7 @@
     "character-icons": "node scripts/build/generate-character-icons.mjs",
     "check-a8-report-due": "node scripts/checks/check-a8-report-due.mjs",
     "check-affiliate-mats": "node scripts/checks/check-affiliate-mats.mjs",
+    "backlog": "node scripts/ops/backlog.mjs",
     "backlog-gate": "node scripts/ops/backlog-gate.mjs",
     "backlog-sweep-pick": "node scripts/ops/backlog-sweep-pick.mjs",
     "check-affiliate-prose": "node scripts/checks/check-affiliate-prose.mjs",

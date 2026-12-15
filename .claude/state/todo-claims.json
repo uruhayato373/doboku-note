@@ -2,6 +2,7 @@
   "_schema": {
     "id": "DN-####",
     "owner": "claude-code|codex|user",
+    "session": "string",
     "startedAt": "ISO8601",
     "branch": "string"
   },

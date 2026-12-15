@@ -102,7 +102,7 @@ verdicts:
 - [DELETE | confidence:high] L879 「lint 9-16（Callout 密度超過）22記事のバーンダウン」
   引用: 「22 記事のバーンダウン」
   親シグナル: lint-mdx-mobile --all を実走 → 9-16 は 0 件（他ルールは 931 件出るので本物のゼロ）
-  後追い: 抽出不要（残作業なし）・セクションごと削除・親が todo:complete で根拠を記録
+  後追い: 抽出不要（残作業なし）・セクションごと削除・親が backlog の sweep で根拠を記録
 
 - [MERGE | confidence:med] L51 「会員フロー 週次配信」 ← L466 「会員特典マガジンの配信」
   同一性の根拠: 双方の本文が同じ noteId 4 件（n66570efb6d23 ほか）を共有。機械シグナル S8
@@ -143,7 +143,7 @@ coverage:
 
 ## 担当外
 
-- **タグの書き換え・行の削除・カードの統合・セクション削除・tier 移動・RESEED/SPLIT の実行**（`backlog-edit.mjs --delete` → `--next-id` → 新カード挿入） — 親（`/backlog-sweep --audit`）。
+- **タグの書き換え・行の削除・カードの統合・セクション削除・tier 移動・RESEED/SPLIT の実行**（`npm run backlog -- file` で移管先を用意し merge または sweep を使う） — 親（`/backlog-sweep --audit`）。
 - **カードの選定と実行** — `scripts/ops/backlog-sweep-pick.mjs`（機械）＋ `/backlog-sweep`（親）。
 - **weekly / monthly への配分** — `todo-planner`（守備範囲が直交）。
 - **実体の検証（`[検証:cmd]` の実走・git・公開状態）** — 親が事前に実施。

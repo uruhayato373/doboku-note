@@ -31,7 +31,7 @@ for (const issue of issues) console.error('  ' + issue);
 const stale = staleClaims(store);
 console.log(`check-todo-claims: claim ${store.claims.length} 件を検査 / ${CLAIM_MAX_DAYS} 日超の残骸 ${stale.length} 件`);
 for (const s of stale) {
-  const hint = cards.some((c) => c.id === s.id && c.wip) ? '' : ' --orphan --reason "確認した理由"';
-  console.log(`  [残骸] ${s.id}（owner=${s.owner}）${s.ageDays === null ? 'startedAt が読めない' : `${s.ageDays} 日前に着手`} → node scripts/ops/todo-release.mjs ${s.id}${hint}`);
+  const hint = cards.some((c) => c.id === s.id && c.wip) ? '' : ' --orphan';
+  console.log(`  [残骸] ${s.id}（owner=${s.owner}）${s.ageDays === null ? 'startedAt が読めない' : `${s.ageDays} 日前に着手`} → npm run backlog -- release ${s.id} --owner ${s.owner} --session <担当セッション>${hint} --reason "確認した理由" --commit`);
 }
 process.exit(stale.length || issues.length ? 1 : 0);

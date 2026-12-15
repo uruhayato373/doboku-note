@@ -1,5 +1,5 @@
 {
-  "_doc": "backlog カード完了・処分の実行証跡。書き手＝todo-complete CLI（正）／/backlog-sweep 手順6の手動追記（id 必須）。読み手＝/weekly-review Phase 2。日付キーは at（date ではない）。2026-08-18 以前の11件は id 無しの legacy（check-dispatch-log が grandfather）。",
+  "_doc": "backlog カード完了・処分の実行証跡。書き手＝npm run backlog。読み手＝/weekly-review Phase 2。日付キーは at（date ではない）。2026-08-18 以前の11件は id 無しの legacy（check-dispatch-log が grandfather）。",
   "_schema": {
     "id": "DN-####（必須。台帳外の作業はカードを起票してから記録する）",
     "at": "YYYY-MM-DD (JST)",
@@ -7,7 +7,7 @@
     "tier": "high|mid|low|hold|null",
     "kind": "カードの [種類:]（省略可）",
     "executor": "string|null",
-    "outcome": "done|swept|blocked|fail",
+    "outcome": "done|swept|blocked|fail|dropped|merged|reopened|updated|released|resumed|observed|reviewed",
     "plan": ".claude/plans/ の unit パス|null",
     "commit": "完了時 HEAD sha 先頭12桁|null",
     "verification": "実行した検証コマンドと結果|null",

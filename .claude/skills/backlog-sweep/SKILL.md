@@ -67,8 +67,8 @@ npm run check-backlog-due   # 期限なら理由を表示・でなければ無�
 2. **親が実体を検証する**: 対象カードの `[検証:cmd]` を実走し、`git log --oneline -30` と関連 SSOT の現物値を集める（エージェントには推測でコマンドを叩かせない）
 3. 開始時の全IDを優先度ごとに最大35件に分け、`backlog-curator` を同時3体まで起動する。残りは次の組へ回す。返却IDの和集合が開始時の全IDに一致し、重複・漏れがないことを確認する。部分監査なら未確認を明記し全件監査を記録しない。
 4. 返ってきた verdict（KEEP / RETAG / TRIM / MERGE / DELETE / RESEED / SPLIT）を**親が裁定して適用**する。エージェントは backlog.md を編集しない
-   - **RESEED**（残作業の性質が変わった＝緊急枠組みの消滅・実行者の変化・スコープ縮小）: `node scripts/ops/backlog-edit.mjs --delete <旧ID> --commit` で旧カードを削除 → `node scripts/ops/backlog-edit.mjs --next-id` で採番 → 新タイトル・新 tier・新本文でカードを挿入 → `check-backlog-schema` を再走。旧 ID は欠番のまま（再利用しない＝S10 と整合）。他カードから旧 ID への相互参照があれば新 ID へ張り替える
-   - **SPLIT**（1 カード内に独立した残作業が複数）: 各残作業を `--next-id` で新規カードへ分割し、元カードは削除
+   - **RESEED** は新しい範囲を file で起票し、取り込み後に merge で残件を移す。参照元も直す。
+   - **SPLIT** は残件を file で分け、移管先を記録して元の案件を sweep で整理する。
    - **RESEED は残作業を明文化できる場合のみ適用する**（できなければ KEEP に留める。「たぶん要らない」で消さない）
 5. 適用後に `check-backlog-schema`、`check-todo-claims`、`check-task-plan-links`、`check-dispatch-log` と `check-backlog-health` を回し、未解消の理由を記す。
 6. **実施を記録する**: `node scripts/checks/check-backlog-health.mjs --record-audit`
@@ -86,7 +86,7 @@ npm run check-backlog-due   # 期限なら理由を表示・でなければ無�
 node scripts/ops/backlog-sweep-pick.mjs --json
 ```
 
-`run[]` は実行候補、`classify[]` は種類の未分類。判断待ち、進行中、開始月が来月以降の `later[]` は選定から外す。期日と着手条件、承認の範囲を本文で確認し、条件が満たされなければ次の候補へ進む。
+`run[]` は実行候補、`classify[]` は種類の未分類。判断待ち、進行中、条件待ちの `waiting[]`、開始月が来月以降の `later[]` は選定から外す。期日と着手条件、承認の範囲を本文で確認し、条件が満たされなければ次の候補へ進む。
 
 **`run[]` の順序は「`[種類:不具合]` が第1キー・tier が第2キー」**（2026-08-18〜）。tier がもはや不具合の緊急度を表しておらず、不具合が 🟢（時期未定）に沈んでいたため、壊れているものを先に出す。`sunkDefects[]` に 🟢/🟣 の不具合が入るので、選定時に目に入る。
 
@@ -104,7 +104,7 @@ CLAUDE.md §8「提案・推奨の前に現物を確認する（憶測で gap �
 
 **note の実査は都度プローブを書かず `node scripts/note/note-probe.mjs <noteId|記事パス>` を使う**
 （read-only）。note の記事単位の反映計画（未反映の部品・止まっている理由）は `node scripts/note/note-sync-plan.mjs`（管理画面 `/content/note-sync`）。
-実行前に `npm run todo:claim -- DN-#### --owner <担当>`。他の担当者がいれば重ねて着手しない。作業を中断する場合は理由と再開条件を残し `todo:release` で解除する。
+実行前に `npm run backlog -- status` と `npm run backlog -- claim DN-#### --owner <担当> --session <識別子> --commit` を使う。同じ担当とセッションで処理を続ける。上限3件。他の担当者がいれば着手しない。条件が欠けた場合は wait で理由と再開条件を付ける。解除は resume。操作ごとの引数は [実行契約](../../knowledge/reference/todo-lifecycle.md) を参照。
 
 #### バルク編集の前に 3 件サンプル確認（2026-08-18 新設）
 
@@ -151,19 +151,17 @@ CLAUDE.md §8「提案・推奨の前に現物を確認する（憶測で gap �
 | `[種類:制作]` | 新しい成果物（記事・図・書籍・投稿・商品）が増える |
 | `[種類:改善]` | 上のどれでもない（動いているものをより良くする） |
 
-**新規カードを起票するとき**は `npm run todo:add`（採番・タグ・検査・origin/develop への push まで）を使う。手で書くなら見出しは `### [DN-####] タイトル`（ID は必須・欠番は再利用しない）で、
-`[種類:]` `[起票:]` も同時に付ける（`check-backlog-schema --staged` が欠落を止める）。ユーザーの手・
-対話・別環境が要るタスクはタグでなく**本文に書く**（例: 「KDP 画面での提出はユーザー」）。
+**新規カードを起票するとき**は `npm run backlog -- file`（採番・タグ・検査・origin/develop への push まで）を使う。待ち条件がある案件には `--wait` と `--resume` を指定し、実際に必要な操作は本文に書く。
 余力があれば `[検証:cmd]` も併せて付ける。
 
 ### 6. 記録
 
-- 完了条件と残件の移管を確認し、`npm run todo:complete -- DN-#### --owner <担当> --verify "検証結果" --confirm-conditions --commit` で閉じる。不具合は `--prevention` も指定する。履歴・週次・担当・カードの差分を確認してコミットする。
+- 完了条件と残件の移管を確認し、`npm run backlog -- done DN-#### --owner <担当> --session <識別子> --verify "検証結果" --confirm-conditions --commit` で閉じる。不具合は `--prevention` も指定する。履歴・週次・担当・カードの差分を確認してコミットする。
 - **部分完了なら完了 prose を足さず TRIM**（残作業だけへ本文を削る）。**タイトルが残作業と乖離したら RESEED**
-  （`backlog-edit.mjs --delete` → `--next-id` で新カードへ）。通常サイクルで触ったカードもその場で
+  （file と merge で新カードへ）。通常サイクルで触ったカードもその場で
   再スコープしてよい（確認不要・DELETE/RESEED は外部実体で裏取りできた場合のみ。基準は
   `.claude/knowledge/reference/todo-standards.md`「カード品質基準と再スコープ」）
-- 完了記録はコマンドが残すので二重に書かない。統合・再起票で直接削除する場合は先に担当と参照元を確認する。担当だけが残った場合は作業終了を確認して `npm run todo:release -- DN-#### --orphan --reason "確認した根拠"` を使う。
+- 完了記録は二重に書かない。整理だけなら sweep、統合は merge、見送りは drop、再発は reopen を使う。担当だけが残った場合は作業終了を確認して `npm run backlog -- release DN-#### --owner <担当> --session <識別子> --orphan --reason "確認した根拠" --commit` を使う。
 
 ### 7. 出口ゲート（再発防止の3問）
 
