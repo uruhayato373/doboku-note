@@ -25,8 +25,8 @@ export default function HubCtaBanner({
   // 商品専用のタイルが無く資格共通のタイルになる商品（建設部門の口頭試験対策など）は、もくじのタイルと見分けが付かないので商品名と中身を下に添える
   const genericProductTile = Boolean(cta.productId && image && image.src === qualificationTile?.src);
   if (image) return <NoteImageCta href={cta.url}
-    image={cta.productId ? (genericProductTile ? { ...image, caption: { title: cta.title1, description: cta.sub, price: cta.price } } : image) : { ...image, caption: {
-      title: `${cta.qual} 教材一覧`, description: `${cta.title1}・${cta.title2}。${cta.sub}`, price: undefined,
+    image={cta.productId ? (genericProductTile ? { ...image, caption: { title: cta.title1, description: cta.sub } } : image) : { ...image, caption: {
+      title: `${cta.qual} 教材一覧`, description: `${cta.title1}・${cta.title2}。${cta.sub}`,
     } }}
     // 横長（wide）は画像の右が空かないよう、中身の説明と「教材の内容を見る」を添える
     showDescription={genericProductTile || wide} actionLabel={wide ? '教材の内容を見る（note） →' : undefined}
@@ -58,7 +58,7 @@ export default function HubCtaBanner({
           {cta.title2 && <span className="text-[18px] font-black leading-tight" style={HALO}>{cta.title2}</span>}
           <span className="mt-0.5 text-[11px] font-bold text-(--on-image-ink-soft)" style={HALO}>{cta.sub}</span>
           <span className="mt-2 inline-flex items-center gap-1 rounded-full bg-(--on-image-pill-bg) px-3 py-1 text-[13px] font-black text-white shadow-card-content">
-            {cta.price ?? cta.cta}
+            {cta.cta}
             <span aria-hidden>›</span>
           </span>
         </div>

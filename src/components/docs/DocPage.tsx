@@ -352,7 +352,6 @@ export async function renderDocPage(slugStr: string) {
                   magazineId={topSlot.magazineId}
                   url={buildMagazineUrl(topMagazine, topSlot.utmContent)}
                   title={topMagazine.shortTitle ?? topMagazine.title}
-                  price={topMagazine.price}
                   badge={topMagazine.badge}
                   trackLabel={topSlot.utmContent}
                   compact

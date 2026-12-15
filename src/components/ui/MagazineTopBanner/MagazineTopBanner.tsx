@@ -11,8 +11,6 @@ interface MagazineTopBannerProps {
   readonly url: string;
   /** マガジンの短縮タイトル（shortTitle） */
   readonly title: string;
-  /** 価格文字列（例: "¥2,480"）。マガジンにより未設定のことがある。 */
-  readonly price?: string | undefined;
   /** 種別バッジ（例: "note 限定" / "メンバーシップ"） */
   readonly badge: string;
   /** GA4 クリック計測ラベル（通常は utm_content）。AnalyticsProvider のデリゲートが拾う。 */
@@ -34,7 +32,6 @@ export default function MagazineTopBanner({
   scopeNotice,
   url,
   title,
-  price,
   badge,
   trackLabel,
   compact = false,
@@ -49,10 +46,6 @@ export default function MagazineTopBanner({
     trackLabel={`${magazineId}:${trackLabel ?? "unknown"}`} placement={"article-top"} compact={compact} showDescription={showDescription}
     actionLabel={compact || showDescription ? '教材の内容を見る（note） →' : undefined} className={`mb-8 ${CTA_STACK_WIDTH}`} />;
   const brand = brandOf(magazineId);
-  // コンパクト型なので価格は先頭の金額だけを出す。catalog の price は「¥2,480（模試3回＋暗記ノート＋
-  // 出題分析・単品合計¥3,140、約21%OFF）」のように長いことがあり、縮まない価格欄が行幅を占有して
-  // タイトル幅が 0 になり 1 文字ずつ縦に並んでいた（2026-10-02 本番で確認）。内訳は遷移先と末尾カードが持つ。
-  const headlinePrice = price?.match(/^¥[\d,]+/)?.[0] ?? price;
 
   return (
     <a
@@ -90,11 +83,6 @@ export default function MagazineTopBanner({
           </div>
         </div>
         <div className="flex shrink-0 items-center gap-2">
-          {headlinePrice && (
-            <span className="hidden whitespace-nowrap text-[13px] font-bold text-ink-strong sm:block">
-              {headlinePrice}
-            </span>
-          )}
           <span className="text-lg text-brand-deep dark:text-brand" aria-hidden="true">
             &rarr;
           </span>

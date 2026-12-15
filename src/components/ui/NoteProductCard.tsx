@@ -32,7 +32,6 @@ export default function NoteProductCard({ product, category, placement, scopeNot
     <p className="text-sm text-(--ink-muted)">note 有料教材</p>
     <h2 className="mt-2 text-lg font-bold text-(--ink)">{product.shortTitle || product.title}</h2>
     <p className="mt-2 text-sm leading-relaxed text-(--ink-body)">{product.shortDescription || product.description}</p>
-    <p className="mt-2 text-sm font-bold text-(--ink)">{product.price}</p>
     <a href={url} target="_blank" rel={NOTE_LINK_REL} {...tracking}
       className="focus-ring mt-3 flex min-h-11 items-center justify-center border border-(--accent) bg-(--accent-fill) p-2 text-sm font-bold text-(--accent) hover:underline">教材の内容を見る（note） →</a>
     </div>

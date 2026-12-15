@@ -16,10 +16,9 @@ note 記事リンクはかつて 3 パターン（生 markdown / `<LinkCard>` / 
 | `imageSrc` | ✓ | サイト制作画像（`/images/note-links/*.webp`） |
 | `imageFamily` | | 有料単品の完成画像family。`imageSrc`は必須フォールバック |
 | `kind` | | `article`（既定）または `product` |
-| `price` | | `kind="product"` のとき必須 |
 | `variant` | | `square`（既定・左に正方形の画像）または `cover`（note の表紙を上に横幅いっぱいで出す縦長のカード） |
 
-note.com のカバー画像や OGP を読みに行かない（`variant="cover"` も、表紙の写しをサイトに置いて使う）。`kind="product"` と登録済み `imageFamily` を指定すると、R2の完成画像を `NoteImageCta compact` で表示する。商品名は既存propsで併記し、価格・説明文は表示せず、URL・計測属性も既存propsを使う。無料記事とfamily未指定の従来カードでは、画像内にタイトル・価格を焼き込まずHTMLで表示する。
+note.com のカバー画像や OGP を読みに行かない（`variant="cover"` も、表紙の写しをサイトに置いて使う）。`kind="product"` と登録済み `imageFamily` を指定すると、R2の完成画像を `NoteImageCta compact` で表示する。商品名は既存propsで併記し、価格・説明文は表示せず、URL・計測属性も既存propsを使う。無料記事とfamily未指定の従来カードでは、価格は表示せず、タイトルはHTMLで表示する。
 
 ## 使用例
 
