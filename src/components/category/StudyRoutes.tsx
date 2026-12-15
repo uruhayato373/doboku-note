@@ -69,8 +69,8 @@ export default function StudyRoutes({ category }: { category: string }) {
     <ul className="mt-2 divide-y divide-(--rule-soft)" data-cta="nav" data-cta-label={category + '-study-route'}>
       {links[category].map(([label, text, href, next, other]) => <li key={label} className="py-2 text-sm sm:flex sm:items-center sm:gap-4">
         <strong className="block text-(--ink) sm:w-28">{label}</strong>
-        <Link href={href} className="focus-ring flex min-h-11 flex-1 items-center font-bold text-(--accent) hover:underline">{text} →</Link>
-        <Link href={other} className="focus-ring inline-flex min-h-11 items-center text-(--ink-body) underline">{next}</Link>
+        <Link data-cta-label={href} href={href} className="focus-ring flex min-h-11 flex-1 items-center font-bold text-(--accent) hover:underline">{text} →</Link>
+        <Link data-cta-label={other} href={other} className="focus-ring inline-flex min-h-11 items-center text-(--ink-body) underline">{next}</Link>
       </li>)}
     </ul>
     <StudyPicker scope={category} offers={studyOffers(category)} goals={survey ? surveyGoals : pavementGoals} />
