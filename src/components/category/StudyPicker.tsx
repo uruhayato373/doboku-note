@@ -1,5 +1,6 @@
 'use client';
 
+import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import { useState, useEffect } from 'react';
 import { applicationOpen, chooseStudyOffers, type Offer } from '@/lib/study-selection';
 import { NOTE_LINK_REL } from '@/lib/external-link-rel';
@@ -37,8 +38,9 @@ export default function StudyPicker({ scope, offers, goals }: { scope: string; o
   const [bought, setBought] = useState<string[]>([]);
   const goal = goals.find(g => g.label === choice);
   const { selected, unavailable } = chooseStudyOffers(offers, goal?.parts ?? [], bought);
-  return <details className="mt-4 border-y border-(--rule-soft) py-2 dark:border-(--rule-soft)">
-    <summary className="focus-ring cursor-pointer py-2 text-sm font-bold text-(--ink)">持っている教材を除いて選ぶ</summary>
+  return <Disclosure summary="持っている教材を除いて選ぶ" variant="plain"
+    className="mt-4 border-y border-(--rule-soft) py-2 dark:border-(--rule-soft)"
+    summaryClassName="py-2 text-sm font-bold text-(--ink)">
     <div className="pb-3 text-sm leading-6 text-(--ink-body)">
       <label className="block">練習したいこと
         <select className="focus-ring my-2 block min-h-11 w-full rounded-card-inline border border-(--rule-soft) bg-(--paper) px-2 text-(--ink) dark:border-(--rule-soft)"
@@ -68,5 +70,5 @@ export default function StudyPicker({ scope, offers, goals }: { scope: string; o
         </div>}
       </div>
     </div>
-  </details>;
+  </Disclosure>;
 }

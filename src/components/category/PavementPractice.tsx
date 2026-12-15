@@ -1,3 +1,5 @@
+import Disclosure from '@/components/ui/Disclosure/Disclosure';
+
 // 数値・条件は演習用の自作例。施工の規格値や協会の出題文を転用しない。
 const practice = [
   [
@@ -20,17 +22,17 @@ export default function PavementPractice() {
   return <div className="mt-3 text-sm leading-6 text-(--ink-body)">
     <p>一般試験の計算練習用に作った例題です。解説は当サイト独自のものです。実際の出題は
       <a href="https://www.dohkenkyo.or.jp/shikakushiken/pavement/shikakusyutoku/kakomondai/" className="focus-ring text-(--accent) underline">日本道路建設業協会の過去の試験問題</a>で確認できます。</p>
-    {practice.map((set, index) => <details id={'pavement-practice-' + (index + 1)} key={index} className="mt-2">
-      <summary className="focus-ring cursor-pointer py-2 font-bold text-(--accent)">{index + 1}級の計算を5問解く</summary>
+    {practice.map((set, index) => <Disclosure id={'pavement-practice-' + (index + 1)} key={index}
+      variant="plain" className="mt-2" summaryClassName="py-2 font-bold text-(--accent)"
+      summary={(index + 1) + '級の計算を5問解く'}>
       <ol className="list-decimal space-y-4 pl-5">
         {set.map(([topic, question, answer]) => <li key={topic}>
           <strong>{topic}</strong><p>{question}</p>
-          <details data-cta="nav" data-cta-label={'pavement-practice-' + (index + 1)}>
-            <summary className="focus-ring cursor-pointer py-2 text-(--accent)">答えと計算手順</summary>
+          <Disclosure variant="plain" summary="答えと計算手順" summaryClassName="py-2 text-(--accent)">
             <p className="bg-(--accent-fill) p-3">{answer}</p>
-          </details>
+          </Disclosure>
         </li>)}
       </ol>
-    </details>)}
+    </Disclosure>)}
   </div>;
 }
