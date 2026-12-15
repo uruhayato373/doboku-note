@@ -2,12 +2,17 @@ import { createHash } from 'node:crypto';
 import matter from 'gray-matter';
 
 const HEX64 = /^[0-9a-f]{64}$/;
-const PUBLISHED_KEYS = ['noteId', 'noteKey', 'noteUrl', 'publicId', 'publicUrl', 'publishedUrl', 'url'];
+export const PUBLISHED_KEYS = ['noteId', 'noteKey', 'noteUrl', 'publicId', 'publicUrl', 'publishedUrl', 'url'];
 const MSG_STRUCT = '無料見本の管理対象ファイルの構成が想定と異なります。有料本文は非公開保管のため、公開前に確認してください。';
 const MSG_BODY = '無料見本の本文が登録内容と一致しません。有料本文は非公開保管のため、見本部分のみを確認してください。';
 const MSG_UNREG = '無料見本として未登録の previewOnly 原稿です。有料本文は非公開保管のため、登録してから扱ってください。';
 
 const has = (v) => v !== undefined && v !== null && v !== '' && v !== false;
+
+// 登録する本文ハッシュ（frontmatter を除いた本文を LF にそろえた sha256）。previewIssue と見本の生成が同じ計算を使う。
+export function previewBodyHash(content) {
+  return createHash('sha256').update(String(content).replace(/\r\n?/g, '\n'), 'utf8').digest('hex');
+}
 
 export function previewIssue(src, expectedHash) {
   const registered = expectedHash !== undefined;
@@ -27,9 +32,7 @@ export function previewIssue(src, expectedHash) {
     return MSG_STRUCT;
   }
   if (d.noteStatus === 'published' || PUBLISHED_KEYS.some((k) => has(d[k]))) return MSG_STRUCT;
-  const body = fm.content.replace(/\r\n?/g, '\n');
-  const actual = createHash('sha256').update(body, 'utf8').digest('hex');
-  return actual === expectedHash ? null : MSG_BODY;
+  return previewBodyHash(fm.content) === expectedHash ? null : MSG_BODY;
 }
 
 // 変更の際は無料部分だけをレビューし、LF にそろえた本文を再照合する。自動更新は行わない。
