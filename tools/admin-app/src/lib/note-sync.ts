@@ -19,6 +19,8 @@ export interface SyncItem {
   images: number;
   parts: SyncPart[];
   reasons: Partial<Record<SyncPart, string>>;
+  rank?: number;
+  priority?: { directYen: number | null; magazineShareYen: number | null; pageViews: number | null; score: number };
   status: 'ready' | 'blocked';
   blocker: string | null;
   needsPdfPull: boolean;

@@ -13,6 +13,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 import { deliveryCopy, deliveryProblem, matchesDelivery } from './note-delivery-copy.mjs';
+import { syncPriorities } from './note-sync-priority.mjs';
 import { parseNoteArticle } from './note-frontmatter.mjs';
 import { extractBodyImages } from './note-images.mjs';
 import { loadNoteCoverInventory } from './note-cover-inventory.mjs';
@@ -223,9 +224,15 @@ export function withLiveCovers(plan, liveArticles) {
   return changed;
 }
 
-/** 週次が 1 回に流す順番: 本文を伴わないもの（速い）→ 画像なしの本文 → 画像ありの本文。 */
-export function orderForRun(items) {
+/** 全原稿で売上を照合した後、反映待ちに限って並べる。同点・資料なしなら軽い更新を優先。 */
+export function orderForRun(items, signals, only = null) {
+  const priorities = syncPriorities(items, signals);
   const weight = (i) => (!i.parts.includes('body') ? 0 : i.images ? 2 : 1);
-  return items.filter((i) => i.status === 'ready').sort((a, b) => weight(a) - weight(b) || a.path.localeCompare(b.path));
+  return items.filter(i => i.status === 'ready' && (!only || i.path.startsWith(only)))
+    .map(i => ({ ...i, priority: priorities.get(i) }))
+    .sort((a, b) => b.priority.score - a.priority.score ||
+      (b.priority.directYen ?? 0) - (a.priority.directYen ?? 0) ||
+      (b.priority.pageViews ?? 0) - (a.priority.pageViews ?? 0) ||
+      weight(a) - weight(b) || a.path.localeCompare(b.path))
+    .map((i, index) => ({ ...i, rank: index + 1 }));
 }
-
