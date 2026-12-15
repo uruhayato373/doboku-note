@@ -4,7 +4,7 @@ title: 共同開発の実装と引き継ぎ
 
 # 共同開発の実装と引き継ぎ
 
-役割の正典は [codex-division-of-labor.md](./codex-division-of-labor.md)。通常は担当 AI が調査から検証・記録まで完結する。別 AI 向け指示書を作るためだけの工程は挟まない。
+役割の正典は [codex-division-of-labor.md](./codex-division-of-labor.md)。親がコードの差分や指摘だけを受け取る分業では担当を交代しない。別 AI 向け指示書を作るためだけの工程は挟まない。
 
 ## plan と引き継ぎが必要なとき
 

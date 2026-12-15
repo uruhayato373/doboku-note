@@ -34,9 +34,10 @@ domain: ops
 | `content/site/**/keyword-*/article.mdx` `content/site/**/keyword-2026/article.mdx` | `/review-mobile` → `/check-mdx --rules syntax,links` | 外部リンクが多いページ |
 | `content/site/pe-comprehensive-management/**/article.mdx`（キーワードページ）| `/review-mobile` → `/check-mdx --rules syntax` → **`/verify-exam-coverage`** | 総監キーワードページ。過去問論点カバー率の検証込み |
 | `content/site/**/*.mdx`（上記以外の MDX） | `/review-mobile` → `/check-mdx --rules syntax` | 通常のキーワード/ガイドページ |
-| `src/components/ui/**/*.tsx` `src/styles/globals.css` | `/code-review` → `/design-review --visual` | UI コンポーネント変更は視覚回帰（light/dark × desktop/mobile）まで実施 |
-| `src/app/**/*.tsx` `src/components/**/*.tsx`（ui 以外） | `/code-review` → `/design-review` | UI コンポーネントは両面チェック |
-| `src/**/*.ts` `src/**/*.tsx`（UI以外） | `/code-review` | ロジック・ユーティリティは品質のみ |
+| `scripts/**/*.mjs` `tests/**/*.mjs` `tools/**/*.ts` `tools/**/*.tsx` | `/code-handoff` | コードレビュー。関連差分はまとめて扱う |
+| `src/components/ui/**/*.tsx` `src/styles/globals.css` | `/code-handoff` → `/design-review --visual` | UI コンポーネント変更は視覚回帰（light/dark × desktop/mobile）まで実施 |
+| `src/app/**/*.tsx` `src/components/**/*.tsx`（ui 以外） | `/code-handoff` → `/design-review` | UI コンポーネントは両面チェック |
+| `src/**/*.ts` `src/**/*.tsx`（UI以外） | `/code-handoff` | ロジック・ユーティリティは品質のみ |
 | `src/**/*.css` `src/**/*.scss` `src/styles/globals.css` | `/design-review` | デザインシステム準拠 |
 | `docs/{strategy,operations,products}/*.md` | `/critical-review` | 設計書・戦略ドキュメント |
 | `content/note/**/*.md` | `/critical-review` | note 記事 |
@@ -52,7 +53,7 @@ domain: ops
   2. /check-mdx --rules syntax   ── MDX 構文チェック
   3. /check-mdx --rules links    ── 外部リンク切れ検出
   4. /check-mdx --rules all      ── 全 rule で MDX 監査
-  5. /code-review                ── Next.js コード品質
+  5. /code-handoff                ── コード品質・独立レビュー
   6. /design-review              ── デザインシステム準拠
   7. /critical-review            ── 設計書・計画書の批判的レビュー
   8. キャンセル
@@ -63,7 +64,7 @@ domain: ops
 ### Step 1: 対象ファイルの特定
 
 - 引数省略時: `git diff --name-only HEAD` で変更ファイルを取得
-- ディレクトリ指定: 配下の全対象ファイル（`.mdx`, `.tsx`, `.ts`, `.css`, `.md`）を再帰的に列挙
+- ディレクトリ指定: 配下の全対象ファイル（`.mdx`, `.tsx`, `.ts`, `.mjs`, `.css`, `.md`）を再帰的に列挙
 - ファイル指定: そのまま採用
 - 存在しないパスが含まれる場合: エラー報告してスキップ
 
@@ -77,7 +78,7 @@ content/site/pe-comprehensive-management/risk/article.mdx
   → [review-mobile, check-mdx]
 
 src/app/docs/[...slug]/page.tsx
-  → [code-review, design-review]
+  → [code-handoff, design-review]
 
 docs/editorial/01_記述式コンテンツ戦略.md
   → [critical-review]
@@ -85,11 +86,11 @@ docs/editorial/01_記述式コンテンツ戦略.md
 
 ### Step 3: 下位スキルの順次実行
 
-ファイル別・スキル別に **順次実行**（並列化はしない。Phase 2 で検討）。
+`code-handoff` はレビューとして関連コードをまとめて1回だけ扱い、親と委任先で同じ論点を重ねて調べない。他はファイル別・スキル別に **順次実行**（並列化はしない。Phase 2 で検討）。
 
 重要な順序ルール:
 - **MDX は必ず `review-mobile` → `check-mdx` の順**（review-mobile で修正提案があった場合、check-mdx が構文崩れを検出できるため）
-- **src/ は `code-review` → `design-review` の順**（コード品質を先に通し、次にデザイン準拠）
+- **src/ は `code-handoff` → `design-review` の順**（コード品質を先に通し、次にデザイン準拠）
 - 各スキルはそれぞれ自前の重大度体系（HIGH/MEDIUM/LOW, Critical/Warning/Info 等）で結果を返すので、`/review` はそれらを統一せず、スキル名ラベルと一緒に転記する
 
 ### Step 4: 結果の集約出力
@@ -109,7 +110,7 @@ docs/editorial/01_記述式コンテンツ戦略.md
   [check-mdx] OK
 
 <ファイルパス2>
-  [code-review] Critical 0 / Warning 1 / Info 2
+  [code-handoff] Critical 0 / Warning 1 / Info 2
     [Warning] L112: useEffect の依存配列に eslint-disable
   [design-review] High 0 / Medium 1 / Low 0
     [Medium] L45: トークン外の色指定（#3b82f6）
@@ -155,7 +156,7 @@ OK: 1 (/check-mdx on file1)
 ## アンチパターン
 
 - **全ファイルに全スキルを実行しない** ── ディスパッチ表に従い、そのファイル種別に該当するスキルだけ呼ぶ
-- **MDX に `code-review` を流さない** ── `code-review` は TypeScript/TSX 専用。MDX に対しては `review-mobile` と `check-mdx` を使う
+- **MDX に `code-handoff` を流さない** ── `code-handoff` は コード専用。MDX に対しては `review-mobile` と `check-mdx` を使う
 - **src/ に `review-mobile` を流さない** ── `review-mobile` は MDX 専用
 - **並列実行で結果を失わない** ── 現時点では順次実行を厳守。並列化は Phase 2 で設計する
 - **重大度体系を統一しようとしない** ── 各スキルの体系（HIGH/Critical/ERROR 等）はそのまま転記する。変換すると情報が欠落する
