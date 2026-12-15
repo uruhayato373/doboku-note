@@ -98,7 +98,7 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - **モデル／reasoning／fork 範囲は実行時の能力**。設定の複製を避け、委任には最小の抜粋または `fork_turns: none`
 
 ### 6. トークン予算を守る
-- 長時間作業の区切りに `/compact` を提案。セッション引き継ぎは `docs/handoffs/YYYY-MM-DD-{context}.md`（抽出→削除の運用は todo-plans ルール）
+- 親は毎回の最終回答前に [session-handoff](.claude/skills/session-handoff/SKILL.md) で判断・結果・再開条件を端末内に追記し、続きでは関連記録を読む。長時間作業では /compact 前にも保存。共有用 docs/handoffs は todo-plans の抽出・削除規約に従う
 - **応答は簡潔に**: 前置き・但し書きは最小限。着手前に一文で宣言 → 作業中の報告は重要な発見・方針転換のときだけ → 完了時は結論から
 - **書き出すドキュメント**は必要な長さに収める。埋めるための章・同内容の反復・定型の前置きで水増ししない
 
