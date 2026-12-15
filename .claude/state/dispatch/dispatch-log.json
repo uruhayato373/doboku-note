@@ -1,5 +1,5 @@
 {
-  "_doc": "backlog カード完了・処分の実行証跡。書き手＝todo-complete CLI（正）／/backlog-sweep 手順6の手動追記（id 必須）。読み手＝/weekly-review Phase 2。日付キーは at（date ではない）。2026-08-18 以前の11件は id 無しの legacy（check-dispatch-log が grandfather）。",
+  "_doc": "backlog カード完了・処分の実行証跡。書き手＝npm run backlog。読み手＝/weekly-review Phase 2。日付キーは at（date ではない）。2026-08-18 以前の11件は id 無しの legacy（check-dispatch-log が grandfather）。",
   "_schema": {
     "id": "DN-####（必須。台帳外の作業はカードを起票してから記録する）",
     "at": "YYYY-MM-DD (JST)",
@@ -7,7 +7,7 @@
     "tier": "high|mid|low|hold|null",
     "kind": "カードの [種類:]（省略可）",
     "executor": "string|null",
-    "outcome": "done|swept|blocked|fail",
+    "outcome": "done|swept|blocked|fail|dropped|merged|reopened|updated|released|resumed|observed|reviewed",
     "plan": ".claude/plans/ の unit パス|null",
     "commit": "完了時 HEAD sha 先頭12桁|null",
     "verification": "実行した検証コマンドと結果|null",
@@ -12601,6 +12601,66 @@
       "commit": "8130943d2d35",
       "verification": "npm run test",
       "note": "PR #1942 を develop へマージ（bdcde3d32）。grep maxUploadsPerDay config scripts=0・npm run test 4796件失敗0・PR CI 9 pass"
+    },
+    {
+      "id": "DN-1297",
+      "at": "2026-12-15",
+      "task": "売り場から外した建設部門の合格パック 9 本を、R8 本試験の収録後に売り場へ戻すか決める",
+      "tier": "hold",
+      "kind": "意思決定",
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "audit-note-funnel、check-magazine-cta、12/15本番11パック・販売先照合",
+      "note": "11/30運営者判断 f7f15e350。全科目で単品からパックまでを選べるよう9件を戻し、本番11件照合。"
+    },
+    {
+      "id": "DN-1268",
+      "at": "2026-12-15",
+      "task": "土曜の収集の note-live 段で note-attach-file.mjs が exit 1 になる（上下水道 必須科目 I R09 予想の PDF 添付・2 回続けて warn）",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-attachments"
+      },
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "12/05 note-live rc=0、12/12 ndf50c0266cbe は1/1。12/15 check-note-attachments",
+      "note": "上下水道63記事の添付後の週次通過を確認。12/12の建設部門21件はDN-1440へ切り分け。"
+    },
+    {
+      "id": "DN-1427",
+      "at": "2026-12-15",
+      "task": "ITパスポート過去問PDF の添付 3 本を、ログインした公開ページで確かめる",
+      "tier": "mid",
+      "kind": "不具合",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-attachments"
+      },
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "12/15 check-note-attachments --live --only で著者画面22件全件充足、n806e0bea55fd は例外なしで必要3本以上",
+      "note": "ITパスポート過去問PDFの分冊リンクを実査。版の同一性は検査外。"
+    },
+    {
+      "id": "DN-0265",
+      "at": "2026-12-15",
+      "task": "主任技士の旧単発添削の閲覧・注文を集計し、現行商品との区別を決定ログに残す",
+      "tier": "mid",
+      "kind": "改善",
+      "executor": "codex",
+      "outcome": "done",
+      "plan": null,
+      "commit": "d8b82aabae67",
+      "verification": "48c90b5b4とanalytics.jsonで休止を照合。kpi.jsonで導線復旧後だけの3窓を確認。",
+      "note": "ココナラ展開キット.md §2に実績と欠測を記録。10/22〜11/20は閲覧161、お気に入り1、注文0。以降は欠測。"
     }
   ]
 }

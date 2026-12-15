@@ -9,6 +9,7 @@ import { projectRefsByBacklogId } from '@/lib/project';
 import CopyButton from '@/components/CopyButton';
 import {
   todoBoard,
+  readBacklogStatus,
   backlogIndex,
   visibleTodoCards,
   KIND_ORDER,
@@ -118,6 +119,7 @@ function TaskLink({ card, docRefs }: { card: TodoCard; docRefs?: { slug: string;
     <DetailSheet trigger={card.title} title={card.title} description={card.id ?? undefined}>
       <DetailList
         items={[
+          { label: '再開条件', value: card.wait ? card.wait + '待ち／' + card.resume : null },
           { label: '実行中', value: card.wip && card.claim ? <ClaimInfo claim={card.claim} /> : null },
           { label: 'Codex', value: card.codex ? 'バルク処理向き' : null },
           { label: '実装計画', value: card.planPath ? <Link href={planHref(card.planPath)}>開く</Link> : null },
@@ -144,9 +146,9 @@ function DueBadge({ due }: { due: string | null }) {
 
 /**
  * 実行状態（deriveStatus の出力）の表示。UI は導出結果を出すだけで、状態を新台帳に持たない。
- * BLOCKED は release 理由の SSOT が無いため未実装（todo-lifecycle.md 参照）。
  */
 const STATUS_LABEL: Record<TodoStatus, string> = {
+  BLOCKED: '条件待ち',
   IN_PROGRESS: '進行中',
   THIS_WEEK: '今週',
   THIS_MONTH: '今月',
@@ -154,6 +156,7 @@ const STATUS_LABEL: Record<TodoStatus, string> = {
   BACKLOG: '未着手',
 };
 const STATUS_TONE: Record<TodoStatus, Tone> = {
+  BLOCKED: 'neutral',
   IN_PROGRESS: 'warn',
   THIS_WEEK: 'good',
   THIS_MONTH: 'good',
@@ -205,10 +208,11 @@ function buildPrompt(card: TodoCard): string {
     `タスク: ${card.title}`,
     `実装契約: ${card.planPath ?? 'plan無し（単純タスク）'}`,
     `ブランチ: ${card.claim?.branch ?? 'develop'}`,
-    '実行者: claude-code',
-    `着手前: npm run todo:claim -- ${cardId} --owner claude-code`,
+    '実行者とセッション名を設定し、進行中や条件待ちの案件は着手せず状況を確認する。',
+    card.wait ? '再開条件 ' + card.resume : '',
+    `着手前: npm run backlog -- claim ${cardId} --owner <担当> --session <セッション名> --commit`,
     `検証: ${card.verify ?? 'カード本文の完了条件に従う'}`,
-    `完了: npm run todo:complete -- ${cardId} --confirm-conditions --commit${card.kind === '不具合' ? ' --prevention gate:…|memory:…|doc:…|none:理由' : ''}`,
+    `完了: npm run backlog -- done ${cardId} --owner <担当> --session <セッション名> --verify <検証結果> --confirm-conditions --commit${card.kind === '不具合' ? ' --prevention gate:…|memory:…|doc:…|none:理由' : ''}`,
     '停止条件: 外部公開・課金・削除・deploy・破壊的操作はユーザー承認を得るまで実行しない',
   ].join('\n');
 }
@@ -348,6 +352,54 @@ function PlanTable({
   return <DataTable columns={columns} rows={rows} pageSize={100} filter={rows.length > 30 ? '区分・項目で絞り込む' : undefined} />;
 }
 
+type QueueRow = { id: string; title: string; due?: string | null; wait?: string | null; resume?: string | null };
+
+function TodayPanel() {
+  const s = readBacklogStatus();
+  if (!s) return <PanelCard title="今日判断すること"><p>台帳または履歴を読み込めません。集計を停止しました。</p></PanelCard>;
+  const f = s.flow;
+  const rows = (items: QueueRow[]) => (
+    <ul className="space-y-1">
+      {items.map(c => (
+        <li key={c.id}>
+          <Link className="underline underline-offset-2" href={href({}, { f: 'backlog', id: c.id }) + '#' + c.id}>
+            {c.due ? c.due + '　' : ''}{c.id}　{c.title}
+          </Link>
+          {c.wait ? <span className="text-muted-foreground">（{c.wait}待ち／{c.resume}）</span> : null}
+        </li>
+      ))}
+    </ul>
+  );
+  const groups: [string, QueueRow[]][] = [
+    ['期限超過 ' + s.overdue + '件と今後7日間', s.due], ['優先度の高い不具合', s.critical],
+    ['進行中 ' + s.wip.length + '/' + s.limit, s.wip], ['条件待ち', s.waiting], ['着手可能で起票から30日超', s.aged],
+  ];
+  return (
+    <PanelCard title="今日判断すること" className="mb-3">
+      <div className="space-y-3 text-sm">
+        {s.decisions.length ? rows(s.decisions) : <p>今日判断できる案件はありません。</p>}
+        <div className="grid gap-2 md:grid-cols-2">
+          {groups.map(([name, items]) => (
+            <details key={name}>
+              <summary className="cursor-pointer font-medium">{name}（{items.length}件）</summary>
+              {rows(items)}
+            </details>
+          ))}
+          <details>
+            <summary className="cursor-pointer font-medium">効果判定待ち（{s.effects.pending.length}件）</summary>
+            {s.effects.pending.map((c: QueueRow) => <p key={c.id}>{c.due}　{c.id}　{c.title}</p>)}
+          </details>
+        </div>
+        <p className="text-xs leading-relaxed text-muted-foreground">
+          {s.today} 時点で着手可 {s.ready}件。直近28日間の実装記録 {f.implemented}件、整理 {f.cleanup}件、統合 {f.merged}件、
+          見送り {f.dropped}件、再発 {f.reopened}件、旧完了（分類なし） {f.unclassified}件。
+          期間内起票の実装率は{f.completionRate == null ? '集計不可（起票日の不足または対象なし）' : f.completionRate + '%'}。
+        </p>
+      </div>
+    </PanelCard>
+  );
+}
+
 export default async function TodoPage({ searchParams }: { searchParams: Promise<Query> }) {
   const query = await searchParams;
   // 年間は /plan/roadmap（[時期:] で描く）が唯一の画面。annual.md のタブは持たない
@@ -435,6 +487,7 @@ export default async function TodoPage({ searchParams }: { searchParams: Promise
       ) : null}
       {layer === 'monthly' ? <MonthlyReviewPlan /> : null}
 
+      {isBacklog ? <TodayPanel /> : null}
       {isBacklog ? <FacetShell main={main} rail={rail} /> : main}
     </>
   );

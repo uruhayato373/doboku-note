@@ -215,3 +215,16 @@ export function recordAttachmentLoss({ root, noteId, reason, dropped = [] }) {
     return { ok: false, path: lossPath, error: e.message };
   }
 }
+
+// 件数から欠けた分冊や正しい版を特定できない記事は自動復旧しない。
+export function attachmentNeedsReview({ live, want, pdfs }) {
+  if (live !== 0 || !Array.isArray(pdfs) || !pdfs.length || want !== pdfs.length) return true;
+  const names = new Set();
+  for (const path of pdfs) {
+    if (typeof path !== 'string') return true;
+    const name = path.replaceAll('\\', '/').split('/').pop().normalize('NFC').toLowerCase();
+    if (!name.endsWith('.pdf') || names.has(name)) return true;
+    names.add(name);
+  }
+  return false;
+}

@@ -9,6 +9,8 @@ import {
   KINDS,
   whenCovers,
 } from '../../../../scripts/lib/backlog-lib.mjs';
+import { backlogStatus } from '../../../../scripts/lib/backlog-status.mjs';
+import { datasetPath } from '../../../../scripts/lib/datasets.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 import { listPlanUnits } from '../../../../scripts/lib/plan-units.mjs';
 
@@ -28,6 +30,16 @@ import { listPlanUnits } from '../../../../scripts/lib/plan-units.mjs';
  * 同一性を保証する機械が無いまま 2 実装を維持しない（tests/backlog-parity.test.mjs が固定）。
  */
 
+export function readBacklogStatus() {
+  try {
+    const text = readFileSync(repoPath(TODO_DIR, 'backlog.md'), 'utf8');
+    const log = JSON.parse(readFileSync(repoPath(datasetPath('state.dispatch-log')), 'utf8'));
+    return backlogStatus(text, log.entries, todayJst());
+  } catch {
+    return null;
+  }
+}
+
 export type Tier = 'high' | 'mid' | 'low' | 'hold';
 
 /** todo-claims.json の1件（scripts/lib/todo-lifecycle.mjs emptyClaimsStore() のスキーマに準拠）。 */
@@ -40,13 +52,13 @@ export interface TodoClaim {
 /**
  * カードの実行状態（導出のみ・新台帳を持たない）。優先順は IN_PROGRESS > THIS_WEEK >
  * THIS_MONTH > PLANNED > BACKLOG（todo-lifecycle.md「原則」参照）。
- * BLOCKED は release 理由の SSOT が無いため未実装。
  */
-export type TodoStatus = 'IN_PROGRESS' | 'THIS_WEEK' | 'THIS_MONTH' | 'PLANNED' | 'BACKLOG';
+export type TodoStatus = 'BLOCKED' | 'IN_PROGRESS' | 'THIS_WEEK' | 'THIS_MONTH' | 'PLANNED' | 'BACKLOG';
 
 /** 状態導出の純関数。UI・CLI・Agent が同じルールを再実装しないための唯一の実装。 */
-export function deriveStatus(opts: { wip: boolean; inWeekly: boolean; inMonthly: boolean; hasPlan: boolean }): TodoStatus {
+export function deriveStatus(opts: { wait?: string | null; wip: boolean; inWeekly: boolean; inMonthly: boolean; hasPlan: boolean }): TodoStatus {
   if (opts.wip) return 'IN_PROGRESS';
+  if (opts.wait) return 'BLOCKED';
   if (opts.inWeekly) return 'THIS_WEEK';
   if (opts.inMonthly) return 'THIS_MONTH';
   if (opts.hasPlan) return 'PLANNED';
@@ -105,6 +117,8 @@ export interface TodoCard {
   kind: string | null;
   due: string | null;
   wip: boolean;
+  wait?: string | null;
+  resume?: string | null;
   title: string;
   codex: boolean;
   body: string;
@@ -158,6 +172,8 @@ function parseBacklog(lines: string[], f: FileSpec, todoDir: string): TodoCard[]
     codex: boolean;
     due: string | null;
     wip: boolean;
+    wait?: string | null;
+    resume?: string | null;
     body: string;
     verify: string | null;
     when: string | null;
@@ -175,6 +191,8 @@ function parseBacklog(lines: string[], f: FileSpec, todoDir: string): TodoCard[]
     kind: c.kind,
     due: c.due,
     wip: c.wip,
+    wait: c.wait,
+    resume: c.resume,
     title: c.title,
     codex: c.codex,
     body: c.body,
@@ -528,6 +546,7 @@ export function todoBoard(): TodoBoard {
       planPath,
       lifecycleStatus: deriveStatus({
         wip: it.wip,
+        wait: it.wait,
         inWeekly: it.id ? weeklyIds.has(it.id) : false,
         inMonthly: whenCovers(it.when, month),
         hasPlan: Boolean(planPath),

@@ -13,20 +13,15 @@
  * Usage:
  *   node scripts/ops/backlog-edit.mjs --show DN-0100              # カード本文を表示
  *   node scripts/ops/backlog-edit.mjs --delete DN-0129            # dry-run（削除される範囲を表示）
- *   node scripts/ops/backlog-edit.mjs --delete DN-0129 --commit   # 実削除 → check-backlog-schema を自動実行
- *   node scripts/ops/backlog-edit.mjs --delete DN-0129 --drop "理由" --commit
- *       # 運営者の判断でやらないと決めたカードを消し、dispatch-log に outcome: dropped と理由を残す。
- *       # 理由のないまま 1 回の commit で 3 枚以上消すと check-backlog-schema の removed-cards が止める（記録なしの一括削除の防止）。
- *       # 終えた作業は --drop ではなく todo:complete で閉じる（dropped は「やらない」の記録で、完了ではない）
+ *   実際の終了は npm run backlog -- done / sweep / merge / drop を使う。
  *   node scripts/ops/backlog-edit.mjs --next-id                   # 次に使える DN-#### を1件出力（全ブランチの履歴基準・採番前に git fetch）
  * exit: 0 成功 / 1 ID が見つからない・重複・書き込み失敗 / 2 引数不正
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join, relative } from 'node:path';
 import { parseBacklog } from '../lib/backlog-lib.mjs';
 import { REPO_ROOT, TODO_ROOT } from '../lib/repository-paths.mjs';
-import { datasetPath } from '../lib/datasets.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 
 const NAME = 'backlog-edit';
@@ -204,27 +199,6 @@ if (isMain) {
     console.log(`  dispatch-log に dropped を記録する: ${dropped.note}`);
   }
 
-  if (!COMMIT) {
-    console.log('\n--commit を付けると実削除する。');
-    process.exit(0);
-  }
-
-  if (dropped) {
-    // 先に記録を書く（カードだけ消えて記録が無い状態を作らない）
-    const logPath = datasetPath('state.dispatch-log');
-    const log = JSON.parse(readFileSync(logPath, 'utf8'));
-    if (!Array.isArray(log.entries)) { console.error(`FAIL: ${logPath} に entries が無い`); process.exit(1); }
-    log.entries.push(dropped);
-    writeFileSync(logPath, JSON.stringify(log, null, 2) + '\n', 'utf8');
-    console.log(`  → dispatch-log に ${card.id} を dropped で記録した`);
-  }
-  writeFileSync(BACKLOG, result.text, 'utf8');
-  console.log(`  → ${removed} 行削除して書き戻した`);
-
-  try {
-    execFileSync('node', ['scripts/checks/check-backlog-schema.mjs'], { cwd: REPO_ROOT, stdio: 'inherit' });
-  } catch {
-    console.error(`\n[${NAME}] check-backlog-schema が失敗した。上の削除で構造を壊していないか確認すること。`);
-    process.exit(1);
-  }
+  console.log('実際の終了は npm run backlog -- done / drop / merge / sweep を使用してください');
+  if (COMMIT) process.exitCode = 1;
 }

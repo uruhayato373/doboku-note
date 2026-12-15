@@ -116,7 +116,8 @@ backlog が持つのは**単発で完了がある未着手タスク**だけ = �
 | `[時期:YYYY-MM]` / `[時期:YYYY-MM..YYYY-MM]` | 🔴・🟡 は必須（`[期日:]` があれば期日の月を含める）。🟢・🟣 は任意 | やる月。いつやるかの唯一の正本（見出しは重要度）。年間ロードマップ（管理画面 計画 ＞ 年間ロードマップ）と「今月のカード」はこの値だけで決まる（重点の別台帳を持たない）。形式は `check-backlog-schema`、過ぎたまま残るカードは `check-backlog-health` S15（`npm run roll-backlog-when` で翌月へ回す）。doboku-note だけの拡張 |
 | `[領域:X]` | doboku-note は必須 | 事業の領域（戦略 / 計画 / 商品 / アフィリエイト / サイト / SNS / 教材 / 管理）。語彙の正本は `config/domains.json`。サイドバー・スケジュールと同じ領域で束ねる。doboku-note だけの拡張（stats47 共通スキーマには無い） |
 | `[Codex候補]` | flag | バルク処理向き |
-| `[進行中]` | flag | 作業中 (人または別 run)。**自動処理はこのカードに触らない**（付け外しは doboku-note では `todo:claim`/`todo:release`。契約→[todo-lifecycle.md](todo-lifecycle.md)） |
+| `[待ち:]` と `[再開:]` | 対で指定 | 承認・ログイン・観測・外部作業のいずれかと再開条件。自動選定と進行中から外す（doboku-note） |
+| `[進行中]` | flag | 作業中 (人または別 run)。**自動処理はこのカードに触らない**（付け外しは doboku-note では `npm run backlog -- claim` と `release`。契約→[todo-lifecycle.md](todo-lifecycle.md)） |
 
 - 未知のタグキー・語彙外の値は検査が error にする (パースは寛容・リントは厳格)。廃止済み
   `[実行:]` も unknown-key として error になる (再導入ラチェット)。
@@ -148,8 +149,7 @@ backlog が持つのは**単発で完了がある未着手タスク**だけ = �
   残作業をそのまま言い表す新タイトル・新 tier で**新しい ID として再起票する**（RESEED）。
   旧 ID は欠番のまま再利用しない（ID 再利用禁止と同じ規律・§2）。適用は完了・達成の確認と
   同様に外部実体（コミット・ライブ状態・ファイル実在）で裏取りできた場合のみ行う
-  (doboku-note の具体手順: `backlog-edit.mjs --delete` → `--next-id` → agent `backlog-curator`
-  の RESEED verdict → skill `/backlog-sweep --audit`)。
+  （doboku-note は新規分を file で起票し、旧カードの残件を merge で移す）。
 - (stats47) 改善施策は `effect/pending` の期限まで improvements.md に保持し、判定後は詳細ログへ
   結果を残して行削除する。指標候補は一次統計・都道府県粒度・非重複を確認できたものだけ残す。
 
@@ -190,5 +190,5 @@ vault の `scripts/todo/setup-todo-links.mjs` で張る。SSOT は常に各リ�
 - doboku-note 側: `scripts/lib/backlog-lib.mjs` / `tools/admin-app/src/lib/todo.ts` /
   agent `todo-planner`・`backlog-curator` / skill `/backlog-sweep`
 - doboku-note のライフサイクル契約 (task→plan→claim→verify→complete): [todo-lifecycle.md](todo-lifecycle.md)。
-  CLI は `scripts/todo-{add,claim,release,complete}.mjs` (`npm run todo:add`等。不具合の完了は `--prevention` 必須)、検査は
+  CLI は `npm run backlog -- <操作>`（操作は実行契約を参照。不具合の完了は `--prevention` 必須)、検査は
   `npm run check-task-plan-links` / `npm run check-dispatch-log`

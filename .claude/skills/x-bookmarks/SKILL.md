@@ -50,7 +50,7 @@ domain: sns
    判定は「doboku-note のどのページ・商品・作業がこれで良くなるか」を 1 つ言えるかで決める。言えなければ `reference`。
    方針で保留中のこと（SNS の再開など）は台帳 `config/channel-strategy.json`・判断記録を見て、採用にしない。
 
-4. `adopt` は `npm run todo:add` で DN カードを起票し、行に `destination: { "ledger": "backlog", "id": "DN-####" }` を書く。カードの本文にも相手の本文を写さない（Drive の `driveFolder` を書く）。
+4. `adopt` は `npm run backlog -- file` で DN カードを起票し、行に `destination: { "ledger": "backlog", "id": "DN-####" }` を書く。カードの本文にも相手の本文を写さない（Drive の `driveFolder` を書く）。
 
 5. 確かめてからコミットする。
 

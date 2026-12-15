@@ -79,7 +79,10 @@ export const KINDS = ['不具合', '改善', '意思決定', '制作', '定期']
 export const DEFECT_KIND = '不具合';
 
 /** タグ行の kv キー → カード側のフィールド名（[実行:] は 2026-08-26 廃止＝unknownKeys 行き） */
-const TAG_KEYS = { 種類: 'kind', 検証: 'verify', 起票: 'filed', 期日: 'due', 領域: 'domain', 時期: 'when' };
+export const WIP_LIMIT = 3;
+export const CLOSED_OUTCOMES = new Set(['done', 'dropped', 'swept', 'merged']);
+export const WAIT_KINDS = ['承認', 'ログイン', '観測', '外部作業'];
+const TAG_KEYS = { 種類: 'kind', 検証: 'verify', 起票: 'filed', 期日: 'due', 領域: 'domain', 時期: 'when', 待ち: 'wait', 再開: 'resume' };
 
 /**
  * [時期:] の値 → { start, end }（'YYYY-MM'）。'2026-11' か '2026-10..2026-12'。形式が違えば null。
@@ -161,6 +164,8 @@ export function parseTagLine(raw) {
     due: null,
     domain: null,
     when: null,
+    wait: null,
+    resume: null,
     unknownKeys: [],
     unknownCategories: [],
   };
@@ -189,7 +194,7 @@ export function parseTagLine(raw) {
  * @param {string} text backlog.md の中身
  * @returns {Array<{id:string|null,line:number,tier:string,title:string,category:string,kind:string|null,
  *                  codex:boolean,wip:boolean,verify:string|null,filed:string|null,due:string|null,domain:string|null,when:string|null,
- *                  hasTagLine:boolean,tokens:string[],extraCategories:string[],
+ *                  wait:string|null,resume:string|null,hasTagLine:boolean,tokens:string[],extraCategories:string[],
  *                  unknownKeys:Array<{key:string,value:string,raw:string}>,
  *                  unknownCategories:string[],body:string}>}
  */
@@ -236,6 +241,8 @@ export function parseBacklog(text) {
           due: null,
           domain: null,
           when: null,
+          wait: null,
+          resume: null,
           hasTagLine: false,
           tokens: [],
           extraCategories: [],
@@ -285,7 +292,7 @@ export function findOrphanHeadings(text) {
 /**
  * 選定。コードで決定しモデルに委ねない（CLAUDE.md §5）。
  * @param {Array} cards parseBacklog の出力
- * @param {{limit?:number, classifyLimit?:number}} opts
+ * @param {{limit?:number, classifyLimit?:number, month?:string}} opts
  */
 export function pickTasks(cards, opts = {}) {
   const limit = opts.limit ?? 2;
@@ -302,18 +309,22 @@ export function pickTasks(cards, opts = {}) {
   // wip（[進行中]）は hold と同じ扱い＝自動選定バケットから外し、専用カウンタで数える
   // （DN-0093 批判的レビュー課題3: 選定器が wip を除外せず、複数セッション・Codex との
   //  同時実行防止が機能していなかった。note・移行・一括編集での競合事故を防ぐ）。
-  const isAuto = (c) => c.tier !== 'hold' && !c.wip;
+  const available = (c) => c.tier !== 'hold' && !c.wip;
+  const waiting = cards.filter((c) => !c.wip && c.wait);
+  const later = cards.filter((c) => available(c) && !c.wait && opts.month && parseWhen(c.when)?.start > opts.month);
+  const deferred = new Set([...later, ...waiting]);
+  const isAuto = (c) => available(c) && !deferred.has(c);
 
-  // 実行候補: hold・wip 以外の全カード（判断待ち／作業中は自動選定しない）。
+  // 実行候補: hold・wip・開始月が先のもの以外の全カード（判断待ち／作業中は自動選定しない）。
   // 旧 [実行:] 軸（誰が完了まで持てるか）は 2026-08-26 に廃止。単独で回せるかの判断は
   // 選定側のモデルが本文を読んで行う（タグに凍結すると陳腐化するため）。
   const runnable = cards.filter(isAuto).sort(byKindThenTier);
 
-  const holdTotal = cards.filter((c) => c.tier === 'hold').length;
+  const holdTotal = cards.filter((c) => c.tier === 'hold' && !c.wait).length;
   const wip = cards.filter((c) => c.tier !== 'hold' && c.wip).sort(byTier);
   const wipTotal = wip.length;
-  // 3 バケットは総数の真の分割であること。破れたら分類漏れ＝検査不成立として呼び出し側が落とす。
-  const partitionOk = runnable.length + holdTotal + wipTotal === cards.length;
+  // 5 バケットは総数の真の分割であること。破れたら分類漏れ＝検査不成立として呼び出し側が落とす。
+  const partitionOk = runnable.length + holdTotal + wipTotal + later.length + waiting.length === cards.length;
 
   // 分類キュー: kind が欠けているもの（partition ではなく作業キュー）
   const needsTag = cards
@@ -328,7 +339,8 @@ export function pickTasks(cards, opts = {}) {
   return {
     total: cards.length,
     order: 'kind-then-tier',
-    run: runnable.slice(0, limit),
+    run: wipTotal >= WIP_LIMIT ? [] : runnable.slice(0, limit),
+    waiting, waitingTotal: waiting.length, wipLimit: WIP_LIMIT,
     runnableTotal: runnable.length,
     classify: needsTag.slice(0, classifyLimit),
     needsTagTotal: needsTag.length,
@@ -339,6 +351,8 @@ export function pickTasks(cards, opts = {}) {
     holdTotal,
     wip,
     wipTotal,
+    later,
+    laterTotal: later.length,
     partitionOk,
   };
 }

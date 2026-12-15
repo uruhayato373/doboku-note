@@ -5,17 +5,17 @@
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { parseBacklog, parseWhen, TODO_DIR } from './backlog-lib.mjs';
+import { parseBacklog, parseWhen, TODO_DIR, CLOSED_OUTCOMES } from './backlog-lib.mjs';
 import { readDataset, readDatasetIf, readLatest } from './dataset-io.mjs';
 import { extractWeeklyHandoffItems, parseRouting } from './handoff-extraction.mjs';
 
 /** 週次・月次のレポートの節の名前（review-wiring.json の procedure の sections と同じ） */
 export const ISSUE_MAP_SECTION = 'イシューマップ';
 
-/** DN → { id, title, when, due, wip, status: 'open'|'closed', closedAt }。閉じたカードは dispatch-log の outcome=done の行から作る */
+/** DN → { id, title, when, due, wip, status: 'open'|'closed', closedAt }。閉じたカードは dispatch-log の 終了記録から作る */
 export function buildDnIndex(backlogText, dispatchEntries) {
   const index = new Map();
-  for (const e of dispatchEntries ?? []) if (e.id && e.outcome === 'done') index.set(e.id, { id: e.id, title: e.task, when: null, due: null, wip: false, status: 'closed', closedAt: e.at ?? null });
+  for (const e of dispatchEntries ?? []) if (e.id && CLOSED_OUTCOMES.has(e.outcome)) index.set(e.id, { id: e.id, title: e.task, when: null, due: null, wip: false, status: 'closed', closedAt: e.at ?? null });
   for (const c of parseBacklog(backlogText)) if (c.id) index.set(c.id, { id: c.id, title: c.title, when: c.when, due: c.due, wip: c.wip, status: 'open', closedAt: null });
   return index;
 }
@@ -24,11 +24,8 @@ export function loadDnIndex(root) {
   return buildDnIndex(readFileSync(join(root, TODO_DIR, 'backlog.md'), 'utf8'), readDatasetIf(root, 'state.dispatch-log')?.entries);
 }
 
-/** カードを閉じた outcome（完了・取りやめ・棚卸しで消した）。blocked は backlog に残るので入らない */
-const CLOSED_OUTCOMES = new Set(['done', 'dropped', 'swept']);
-
 /**
- * 閉じたカードの索引: DN → { id, title, outcome, closedAt }。dispatch-log で done / dropped / swept になり、backlog にカードが無い DN だけ。
+ * 閉じたカードの索引: DN → { id, title, outcome, closedAt }。dispatch-log で done / dropped / swept / merged になり、backlog にカードが無い DN だけ。
  * buildDnIndex（参照の実在の検査用・done だけ）と分けてある: こちらは「指したままの台帳」を更新の番に出すためで、CI の合否には使わない。
  * 同じ DN の行が複数あれば、閉じた日が最も新しい行を採る。
  */

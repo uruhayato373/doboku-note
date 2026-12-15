@@ -11,7 +11,7 @@ import {
   checkCompleteReadiness,
   parsePrevention,
   removeTaskFromPlanText,
-  readClaimsStore,
+  readClaimsStore, parseClaimsStore, claimMismatches,
   emptyClaimsStore,
 } from '../scripts/lib/todo-lifecycle.mjs';
 import { listPlanUnits } from '../scripts/lib/plan-units.mjs';
@@ -93,7 +93,7 @@ test('claimTask: claims.jsonに既に記録があれば二重claim拒否（backl
 
 test('releaseTask: claim解除でbacklogとclaims.json両方が戻る', () => {
   const claimed = claimTask(sampleBacklog(), null, 'DN-0001', 'claude-code');
-  const released = releaseTask(claimed.text, JSON.stringify(claimed.claimsStore), 'DN-0001', { reason: 'blocked' });
+  const released = releaseTask(claimed.text, JSON.stringify(claimed.claimsStore), 'DN-0001', { owner: 'claude-code', reason: 'blocked' });
   assert.equal(released.ok, true);
   assert.doesNotMatch(released.text, /\[進行中\]/);
   assert.equal(released.claimsStore.claims.length, 0);
@@ -104,7 +104,7 @@ test('releaseTask: claim解除でbacklogとclaims.json両方が戻る', () => {
 
 test('checkCompleteReadiness: claim済みならhard failなしでok=true', () => {
   const claimed = claimTask(sampleBacklog(), null, 'DN-0001', 'claude-code');
-  const r = checkCompleteReadiness(claimed.text, JSON.stringify(claimed.claimsStore), 'DN-0001');
+  const r = checkCompleteReadiness(claimed.text, JSON.stringify(claimed.claimsStore), 'DN-0001', {owner:'claude-code'});
   assert.equal(r.ok, true);
   const claimedCheck = r.checks.find((c) => c.label === 'claimed');
   assert.equal(claimedCheck.pass, true);
@@ -207,13 +207,14 @@ test('parsePrevention: gate は実在する npm script かパス、doc は実在
 test('checkCompleteReadiness: 不具合は再発防止が無ければ hard fail、あれば通る。不具合以外は問わない', () => {
   const claimed = claimTask(sampleBacklog(), null, 'DN-0002', 'claude-code');
   const claims = JSON.stringify(claimed.claimsStore);
-  const without = checkCompleteReadiness(claimed.text, claims, 'DN-0002');
+  const without = checkCompleteReadiness(claimed.text, claims, 'DN-0002', {owner:'claude-code'});
   assert.equal(without.ok, false);
   assert.equal(without.checks.find((c) => c.label === 'prevention').pass, false);
-  const withIt = checkCompleteReadiness(claimed.text, claims, 'DN-0002', { prevention: { ok: true, type: 'memory', ref: 'feedback_x' } });
+  const withIt = checkCompleteReadiness(claimed.text, claims, 'DN-0002', { owner: 'claude-code', prevention: { ok: true, type: 'memory', ref: 'feedback_x' } });
   assert.equal(withIt.ok, true);
   const improve = claimTask(sampleBacklog(), null, 'DN-0001', 'claude-code');
-  const r = checkCompleteReadiness(improve.text, JSON.stringify(improve.claimsStore), 'DN-0001');
+  const r = checkCompleteReadiness(improve.text, JSON.stringify(improve.claimsStore), 'DN-0001', {owner:'claude-code'});
+  assert.equal(r.ok, true);
   assert.equal(r.checks.some((c) => c.label === 'prevention'), false);
 });
 
@@ -248,4 +249,28 @@ test('removeTaskFromPlanText: DN が 1 つの行は消し、複数含む行は I
     '2. **別目標** — DN-0100 を通す',
     '| DN-0999 | 無関係 | 当方 |',
   ]);
+});
+
+test('担当と進行中は双方向に照合し、台帳の破損時は上書きしない', () => {
+  const id = 'DN-0001';
+  const cards = [{id, wip:true}];
+  assert.deepEqual(claimMismatches(cards, {claims:[{id}]}), []);
+  assert.equal(claimMismatches(cards, {claims:[{id:'DN-0002'},{id:'DN-0002'}]}).length, 4);
+  for (const raw of ['{', '{}', '{"claims":[null]}']) {
+    assert.throws(() => parseClaimsStore(raw));
+    assert.throws(() => claimTask(sampleBacklog(), raw, id, 'codex'));
+    assert.throws(() => releaseTask(sampleBacklog(), raw, id));
+  }
+});
+test('孤立担当だけを理由つきで解除できる', () => {
+  const id = 'DN-0001', text = sampleBacklog();
+  const c = claimTask(text, null, id, 'codex');
+  const raw = JSON.stringify(c.claimsStore);
+  const opts = {owner:'codex', orphan:true, reason:'作業終了を確認'};
+  assert.equal(releaseTask(text, raw, id, {orphan:true}).ok, false);
+  assert.equal(releaseTask(c.text, raw, id, opts).ok, false);
+  assert.equal(releaseTask('', raw, id, opts).ok, false);
+  const r = releaseTask(text, raw, id, opts);
+  assert.equal(r.text, text);
+  assert.deepEqual(r.claimsStore.claims, []);
 });
