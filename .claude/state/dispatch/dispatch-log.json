@@ -13418,6 +13418,44 @@
       "commit": "71d35193a626",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1442",
+      "at": "2026-12-16",
+      "task": "測量士補の午前表記と前年の願書締切をサイト・noteで訂正する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "2026-12-16 に運営者が測量士もくじと総合案内の更新を承認し、反映した",
+      "verification": null,
+      "commit": "66e3c09dc662",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1442",
+      "at": "2026-12-16",
+      "task": "測量士補の午前表記と前年の願書締切をサイト・noteで訂正する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "サイトとnoteの表記を訂正し公開文で確認。残るもくじ3本の承認は別カードへ分けた",
+      "verification": "2記事を note に反映し公開APIの本文で、士補は午後・士午前は別問題、受付 2026-12-14〜2027-01-14、試験 2027-05-16、保有資格の表記を照合。リンクは全件 200。サイト側は 2026-12-15 に確認済み",
+      "commit": "66e3c09dc662",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "memory",
+        "ref": "feedback_factcheck_guide_facts"
+      },
+      "plan": null
     }
   ]
 }
