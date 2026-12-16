@@ -1,8 +1,29 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { readReportRef, writeReport } from "../scripts/lib/metric-reports.mjs";
 import { fetchGscPages } from "../scripts/lib/gsc-pagination.mjs";
 import { assessGscPerformanceSnapshot } from "../scripts/lib/gsc-data-integrity.mjs";
 import { fetchSearchAnalytics } from "../scripts/fetch-gsc-data/fetch-gsc-data.mjs";
+
+test("GSC の日別ファイルだけを字下げなしで保存し、同日の別区分と検索語の空白を保つ", (t) => {
+  const root = mkdtempSync(join(tmpdir(), "gsc-report-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const options = { stamp: "2026-12-15T22-00-00" };
+  const query = { meta: { dataState: "final" }, rows: [{ keys: ["舗装  温度管理"], clicks: 2 }] };
+  const page = { rows: [{ keys: ["/example"], clicks: 1 }] };
+  const first = writeReport(root, "gsc.query", query, options);
+  const second = writeReport(root, "gsc.page", page, options);
+  assert.equal(first.file, second.file);
+  assert.deepEqual(readReportRef(root, first.ref), query);
+  assert.deepEqual(readReportRef(root, second.ref), page);
+  const gsc = readFileSync(join(root, first.file), "utf8");
+  assert.equal(gsc, JSON.stringify(JSON.parse(gsc)) + "\n");
+  const ga4 = readFileSync(join(root, writeReport(root, "ga4.page", page, options).file), "utf8");
+  assert.equal(ga4, JSON.stringify(JSON.parse(ga4), null, 2) + "\n");
+});
 
 test('GSC の全体と明細は同じ国・期間で取得し、要求と応答の集計方式を保存する', async () => {
   const requests = [];
