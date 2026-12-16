@@ -13456,6 +13456,22 @@
         "ref": "feedback_factcheck_guide_facts"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1462",
+      "at": "2026-12-17",
+      "task": "総監・建設部門・上下水道部門のもくじの改訂を、承認を得て note に反映する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "運営者の承認を得て3本とも note に反映。見送りなし",
+      "verification": "note 公開 API で3本の追加文・有料表示5件・リンク145件（NG 0）を確認",
+      "commit": "8f35266437f9",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
