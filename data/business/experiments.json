@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:00:00.000Z",
+  "updated_at": "2026-12-16T00:39:26.856Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -11175,6 +11175,27 @@
           "complete": false,
           "deltaPct": -66.9,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:25.321Z",
+          "specHash": "31cfe26bb7fa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 13.9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 4.6,
+            "volume": 97
+          },
+          "complete": true,
+          "deltaPct": -66.9,
+          "verdictHint": "insufficient-data"
         }
       ]
     },
@@ -11393,6 +11414,27 @@
           "complete": false,
           "deltaPct": -42.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:25.782Z",
+          "specHash": "468d433eddfa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 14.4,
+            "volume": 16
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 9.1,
+            "volume": 20
+          },
+          "complete": true,
+          "deltaPct": -36.8,
+          "verdictHint": "improved"
         }
       ]
     },
@@ -11583,6 +11625,27 @@
           "complete": false,
           "deltaPct": 0,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:26.318Z",
+          "specHash": "eb944b78c4da",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 6.9,
+            "volume": 15
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 6,
+            "volume": 12
+          },
+          "complete": true,
+          "deltaPct": -13,
+          "verdictHint": "improved"
         }
       ]
     },
@@ -12045,7 +12108,30 @@
         "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
       },
       "started_at": "2026-12-02",
-      "next_check_date": "2027-01-05"
+      "next_check_date": "2027-01-05",
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:26.856Z",
+          "specHash": "7f2141a296eb",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 15.2,
+            "volume": 72
+          },
+          "post": {
+            "startDate": "2026-12-05",
+            "endDate": "2026-12-12",
+            "value": 23.8,
+            "volume": 12
+          },
+          "complete": false,
+          "deltaPct": 56.6,
+          "verdictHint": "in-progress"
+        }
+      ]
     },
     {
       "id": "EXP-071",

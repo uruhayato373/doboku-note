@@ -1,10 +1,10 @@
 ## 収益カバレッジ ダッシュボード
 
-- GA4入力 2046 URL / 記事・資格トップ・ホームへの照合 1472 URL / その集計対象外 574 URL（ツール・検索・教材一覧等を含む）
+- GA4入力 2037 URL / 記事・資格トップ・ホームへの照合 1384 URL / その集計対象外 653 URL（ツール・検索・教材一覧等を含む）
 
-> 流入: `2026-11-08〜2026-12-05`（2026-12-06.json#page） / クリック: `2026-11-08〜2026-12-05`
+> 流入: `2026-11-18〜2026-12-15`（2026-12-16.json#page） / クリック: `2026-11-18〜2026-12-15`
 
-- 流入のあるページ: **1470**　/　高流入(≥15users)で**収益導線ゼロ**: **0**　/　**note 導線ゼロ**（アフィリのみ）: **0**
+- 流入のあるページ: **1381**　/　高流入(≥15users)で**収益導線ゼロ**: **0**　/　**note 導線ゼロ**（アフィリのみ）: **0**
 
 ### 要対応ギャップ（高流入 × 無導線）
 
@@ -14,88 +14,85 @@
 
 | # | ページ | users | note CTA | アフィリ | noteCTR | affCTR |
 |--:|---|--:|---|---|--:|--:|
-| 1 | `pe-first-stage-guide-r08-answers` | 7886 | pe-construction-required-magazine+pe1-takuitsu-pdf | BuildJob | 0.7% | 0.2% |
-| 2 | `concrete-engineer-guide-r08-answers` | 6348 | ce-anki-note+category-concrete-engineer-hub-mokuji | BuildJob | 0.8% | 0.2% |
-| 3 | `concrete-chief-engineer-guide-r08-answers` | 1757 | cce-essay-reiwa-pack+category-concrete-chief-engineer-hub-mokuji | BuildJob | 0.7% | 0.1% |
-| 4 | `civil-practice-formwork-removal-timing` | 570 | — | BuildJob | 0.0% | 0.2% |
-| 5 | `/exam/concrete-chief-engineer` | 527 | category-concrete-chief-engineer-hub-mokuji | BuildJob | 9.7% | 0.6% |
-| 6 | `civil-construction-2-secondary-r08` | 300 | civil-2-niji-marugoto-pack+civil-2-r8-bunseki+civil-2-experience-essay+category-civil-construction-2-hub-mokuji | KensetsuJobs | 2.7% | 0.3% |
-| 7 | `pe-first-stage-r07-basic` | 299 | pe1-takuitsu-pdf | BuildJob | 2.0% | 0.7% |
-| 8 | `pe-first-stage-guide-overview` | 291 | pe1-takuitsu-pdf | BuildJob | 1.0% | 0.0% |
-| 9 | `/exam/pe-first-stage` | 287 | — | BuildJob | 3.1% | 0.7% |
-| 10 | `civil-practice-reading-civil-drawings` | 268 | — | BuildJob | 0.0% | 0.0% |
-| 11 | `/` | 265 | home-links-hub | — | 6.8% | 0.4% |
-| 12 | `pe-first-stage-r07-construction` | 259 | pe1-takuitsu-pdf | BuildJob | 2.7% | 0.4% |
-| 13 | `concrete-chief-engineer-guide-essay` | 249 | cce-essay-mokuji+cce-essay-reiwa-pack+cce-reiwa-namacon-pack+cce-reiwa-precast-pack+cce-reiwa-civil-contractor-pack+cce-reiwa-maintenance-pack+cce-reiwa-owner-pack+cce-reiwa-building-contractor-pack+cce-reiwa-design-consultant-pack+cce-reiwa-testing-pack+cce-goukaku-namacon-pack+cce-goukaku-precast-pack+cce-goukaku-civil-contractor-pack+cce-goukaku-maintenance-pack+cce-goukaku-owner-pack+cce-goukaku-building-contractor-pack+cce-goukaku-design-consultant-pack+cce-goukaku-testing-pack+cce-marugoto-pack+category-concrete-chief-engineer-hub-mokuji | BuildJob | 26.9% | 0.0% |
-| 14 | `pe-first-stage-guide-basic-subject` | 233 | pe1-anki-note+pe1-takuitsu-pdf | BuildJob | 1.3% | 0.0% |
-| 15 | `pe-first-stage-r06-basic` | 179 | pe1-takuitsu-pdf | BuildJob | 0.6% | 0.6% |
-| 16 | `pe-first-stage-guide-construction-subject` | 173 | pe1-anki-note+pe1-takuitsu-pdf | BuildJob | 4.0% | 0.0% |
-| 17 | `pe-first-stage-r06-construction` | 168 | pe1-takuitsu-pdf | BuildJob | 1.2% | 0.0% |
-| 18 | `civil-practice-asphalt-pavement-control` | 163 | — | BuildJob | 0.0% | 0.0% |
-| 19 | `pe-comprehensive-management-keyword-2026` | 159 | tankan-reading-guide+essay-complete-pack+category-pe-comprehensive-management-hub-after-result | DXConsulting | 6.3% | 0.6% |
-| 20 | `civil-construction-2-guide-r08-secondary-answers` | 147 | civil-2-experience-essay+category-civil-construction-2-hub-mokuji | KensetsuJobs | 1.4% | 0.7% |
-| 21 | `civil-practice-subbase-subgrade-control` | 147 | — | BuildJob | 0.0% | 0.0% |
-| 22 | `/exam/pe-comprehensive-management` | 144 | category-pe-comprehensive-management-hub-after-result | DXConsulting | 11.1% | 0.0% |
-| 23 | `pe-first-stage-r05-basic` | 140 | pe1-takuitsu-pdf | BuildJob | 0.0% | 0.7% |
-| 24 | `/exam/civil-construction-1` | 138 | category-civil-construction-1-hub-mokuji | BuildJob | 0.7% | 0.0% |
-| 25 | `civil-practice-board-of-audit-inspection` | 127 | — | BuildJob | 0.0% | 0.0% |
+| 1 | `pe-first-stage-guide-r08-answers` | 7874 | pe-construction-required-magazine+pe1-takuitsu-pdf | BuildJob | 0.7% | 0.2% |
+| 2 | `concrete-engineer-guide-r08-answers` | 6551 | category-concrete-engineer-hub-mokuji | BuildJob | 0.8% | 0.2% |
+| 3 | `concrete-chief-engineer-guide-r08-answers` | 1923 | cce-essay-reiwa-pack+cce-essay-mokuji+category-concrete-chief-engineer-hub-mokuji | BuildJob | 0.6% | 0.1% |
+| 4 | `civil-practice-formwork-removal-timing` | 599 | — | BuildJob | 0.0% | 0.2% |
+| 5 | `/exam/concrete-chief-engineer` | 413 | category-concrete-chief-engineer-hub-mokuji | BuildJob | 9.0% | 0.7% |
+| 6 | `civil-construction-2-secondary-r08` | 277 | civil-2-niji-marugoto-pack+civil-2-r8-bunseki+civil-2-experience-essay+category-civil-construction-2-hub-mokuji | KensetsuJobs | 2.9% | 0.4% |
+| 7 | `civil-practice-reading-civil-drawings` | 260 | — | BuildJob | 0.0% | 0.0% |
+| 8 | `pe-first-stage-guide-overview` | 222 | pe1-takuitsu-pdf | BuildJob | 1.4% | 0.0% |
+| 9 | `pe-first-stage-r07-basic` | 213 | pe1-takuitsu-pdf | BuildJob | 0.9% | 0.9% |
+| 10 | `/exam/pe-first-stage` | 209 | — | BuildJob | 3.3% | 1.0% |
+| 11 | `concrete-chief-engineer-guide-essay` | 195 | cce-essay-mokuji+cce-essay-reiwa-pack+cce-reiwa-namacon-pack+cce-reiwa-precast-pack+cce-reiwa-civil-contractor-pack+cce-reiwa-maintenance-pack+cce-reiwa-owner-pack+cce-reiwa-building-contractor-pack+cce-reiwa-design-consultant-pack+cce-reiwa-testing-pack+cce-goukaku-namacon-pack+cce-goukaku-precast-pack+cce-goukaku-civil-contractor-pack+cce-goukaku-maintenance-pack+cce-goukaku-owner-pack+cce-goukaku-building-contractor-pack+cce-goukaku-design-consultant-pack+cce-goukaku-testing-pack+cce-marugoto-pack+category-concrete-chief-engineer-hub-mokuji | BuildJob | 24.1% | 0.0% |
+| 12 | `/` | 184 | home-links-hub | — | 7.6% | 0.0% |
+| 13 | `civil-practice-asphalt-pavement-control` | 170 | — | BuildJob | 0.0% | 0.0% |
+| 14 | `pe-first-stage-r07-construction` | 165 | pe1-takuitsu-pdf | BuildJob | 1.8% | 0.0% |
+| 15 | `civil-practice-board-of-audit-inspection` | 141 | — | BuildJob | 0.0% | 0.0% |
+| 16 | `pe-comprehensive-management-keyword-2026` | 136 | tankan-reading-guide+essay-complete-pack+category-pe-comprehensive-management-hub-after-result | DXConsulting | 0.7% | 0.7% |
+| 17 | `pe-first-stage-guide-basic-subject` | 136 | pe1-anki-note+pe1-takuitsu-pdf | BuildJob | 0.7% | 0.0% |
+| 18 | `pe-first-stage-r06-basic` | 127 | pe1-takuitsu-pdf | BuildJob | 0.0% | 0.0% |
+| 19 | `pe-first-stage-guide-construction-subject` | 121 | pe1-anki-note+pe1-takuitsu-pdf | BuildJob | 4.1% | 0.0% |
+| 20 | `/exam/pe-comprehensive-management` | 113 | category-pe-comprehensive-management-hub-after-result | DXConsulting | 17.7% | 0.0% |
+| 21 | `pe-first-stage-r06-construction` | 107 | pe1-takuitsu-pdf | BuildJob | 0.9% | 0.0% |
+| 22 | `civil-practice-seismic-design-levels` | 105 | — | BuildJob | 0.0% | 0.0% |
+| 23 | `civil-construction-1-secondary-r08` | 103 | civil-1-niji-marugoto-pack+civil-1-chokuzen-pack+category-civil-construction-1-hub-mokuji | BuildJob | 1.0% | 0.0% |
+| 24 | `civil-practice-trench-excavation-safety` | 102 | — | BuildJob | 0.0% | 0.0% |
+| 25 | `concrete-engineer-guide-overview` | 100 | ce-marugoto-pack+category-concrete-engineer-hub-mokuji | BuildJob | 0.0% | 0.0% |
 
 > note CTA: 配置済み live マガジン id（`(/links)`=教材ハブ送り）。アフィリ: 転職creativeの導出（SoT=DocPage.tsx）。CTR は users 比、`n.d.`=クリック未取得。
 
 ### 配置別 CTA CTR
 
-> 期間: `2026-11-08〜2026-12-05`（2026-12-06.json#cta-clicks-by-placement）。impression/click は note・アフィリ両 CTA の合算。
+> 期間: `2026-11-18〜2026-12-15`（2026-12-16.json#cta-clicks-by-placement）。impression/click は note・アフィリ両 CTA の合算。
 
 | placement | impressions | clicks | CTR% |
 |---|--:|--:|--:|
-| article-top | 47263 | 213 | 0.45% |
-| article-banner | 39731 | 32 | 0.08% |
-| article-banner-2 | 28681 | 4 | 0.01% |
-| article-rail | 20081 | 7 | 0.03% |
-| article-rail-2 | 17879 | 2 | 0.01% |
-| article-sidebar | 12629 | 13 | 0.1% |
-| article-end | 12522 | 87 | 0.69% |
-| article-banner-end | 11826 | 4 | 0.03% |
-| article-body | 9146 | 180 | 1.97% |
-| article-banner-3 | 7938 | 4 | 0.05% |
-| article-footer | 6788 | 12 | 0.18% |
-| article-mid | 6155 | 11 | 0.18% |
-| article-rail-3 | 5090 | 2 | 0.04% |
-| category-sidebar | 3633 | 5 | 0.14% |
-| article-rail-4 | 3112 | 0 | 0% |
-| category-mobile | 2447 | 27 | 1.1% |
-| tools-kakomon-quiz-pe-first-stage | 1111 | 13 | 1.17% |
-| standards-rail | 1069 | 0 | 0% |
-| standards-inline | 849 | 0 | 0% |
-| standards-rail-2 | 843 | 0 | 0% |
-| standards-rail-fill | 812 | 0 | 0% |
-| links-hub | 761 | 23 | 3.02% |
-| standards-list-rail | 731 | 0 | 0% |
-| tool-end | 638 | 4 | 0.63% |
-| standards-list-end | 637 | 0 | 0% |
-| standards-inline-2 | 487 | 0 | 0% |
-| article-inline | 482 | 1 | 0.21% |
-| home-note-now | 339 | 5 | 1.47% |
-| standards-inline-3 | 303 | 0 | 0% |
-| standards-end | 258 | 0 | 0% |
-| article-rail-fill | 254 | 0 | 0% |
-| standards-rail-3 | 252 | 0 | 0% |
-| category-rail-fill | 237 | 0 | 0% |
-| standards-list-rail-2 | 233 | 0 | 0% |
-| search-rail | 127 | 0 | 0% |
-| home-section | 62 | 1 | 1.61% |
-| answer | 52 | 1 | 1.92% |
-| home-hero | 41 | 2 | 4.88% |
-| topic-page | 32 | 0 | 0% |
-| topic-rail | 28 | 0 | 0% |
-| tools-keiken-charcount | 14 | 0 | 0% |
-| tools-kakomon-quiz | 12 | 0 | 0% |
+| article-top | 43557 | 163 | 0.37% |
+| article-banner | 37049 | 30 | 0.08% |
+| article-banner-2 | 26632 | 3 | 0.01% |
+| article-rail | 23465 | 8 | 0.03% |
+| article-rail-2 | 20498 | 2 | 0.01% |
+| article-banner-end | 12493 | 4 | 0.03% |
+| article-end | 12079 | 75 | 0.62% |
+| article-sidebar | 10993 | 13 | 0.12% |
+| article-body | 8590 | 153 | 1.78% |
+| article-footer | 7347 | 13 | 0.18% |
+| article-banner-3 | 6336 | 1 | 0.02% |
+| article-rail-3 | 3479 | 2 | 0.06% |
+| category-sidebar | 2618 | 4 | 0.15% |
+| article-rail-4 | 2215 | 0 | 0% |
+| category-mobile | 1773 | 28 | 1.58% |
+| standards-rail | 1507 | 0 | 0% |
+| standards-rail-2 | 1215 | 0 | 0% |
+| standards-list-rail | 875 | 0 | 0% |
+| standards-inline | 739 | 0 | 0% |
+| standards-list-end | 612 | 0 | 0% |
+| article-mid | 601 | 0 | 0% |
+| links-hub | 584 | 19 | 3.25% |
+| tools-kakomon-quiz-pe-first-stage | 542 | 8 | 1.48% |
+| standards-rail-fill | 497 | 0 | 0% |
+| home-note-now | 492 | 6 | 1.22% |
+| standards-inline-2 | 425 | 0 | 0% |
+| tool-end | 377 | 2 | 0.53% |
+| standards-end | 291 | 0 | 0% |
+| standards-list-rail-2 | 277 | 0 | 0% |
+| standards-inline-3 | 260 | 0 | 0% |
+| search-rail | 207 | 0 | 0% |
+| standards-rail-3 | 152 | 0 | 0% |
+| answer | 90 | 1 | 1.11% |
+| topic-rail | 59 | 0 | 0% |
+| home-section | 38 | 0 | 0% |
+| topic-page | 33 | 0 | 0% |
+| tools-kakomon-quiz | 24 | 1 | 4.17% |
+| home-hero | 11 | 0 | 0% |
 | topic-end | 11 | 0 | 0% |
-| tool-inline | 8 | 0 | 0% |
-| standards-list-sidebar | 2 | 0 | 0% |
-| standards-list-sidebar-2 | 1 | 0 | 0% |
-| standards-list-sidebar-3 | 1 | 0 | 0% |
-| quiz_result | 0 | 4 | — |
+| tools-keiken-charcount | 8 | 0 | 0% |
+| tool-inline | 4 | 0 | 0% |
+| article-inline | 2 | 0 | 0% |
+| article-rail-fill | 2 | 0 | 0% |
+| category-rail-fill | 1 | 0 | 0% |
+| quiz_result | 0 | 3 | — |
 
 ### note CTA label × 同期間の商品売上（ID付きのみ）
 > 期間: 2026-11-01〜2026-11-30。売上は全流入経路の商品合計で、CTA別購入の帰属ではない。同じ商品の複数ラベルに同じ合計を表示するため、行の売上を合算しない。
