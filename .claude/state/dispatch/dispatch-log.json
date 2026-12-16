@@ -13472,6 +13472,40 @@
       "commit": "8f35266437f9",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1152",
+      "at": "2026-12-17",
+      "task": "舗装の級別もくじと測量・舗装の専用カードを仕上げる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "専用写真はトップの資格カードが写真なしになり不要。舗装の共通タイルを運営者が見て採用した",
+      "verification": null,
+      "commit": "a9106a963ed7",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1152",
+      "at": "2026-12-17",
+      "task": "舗装の級別もくじと測量・舗装の専用カードを仕上げる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "PR 1969 で舗装の資格共通タイルを追加し本番反映。専用写真は不要になった",
+      "verification": "本番の舗装トップ・経験記述ガイド・令和8年度1級の過去問・/links の4ページで共通タイルと舗装もくじへのリンクを確認、check-home-exam-coverage exit 0",
+      "commit": "a9106a963ed7",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
