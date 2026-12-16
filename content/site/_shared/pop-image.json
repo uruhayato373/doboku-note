@@ -3434,6 +3434,43 @@
         "result": "原寸と幅360pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
       }
     },
+    "pavement": {
+      "format": {
+        "width": 1374,
+        "height": 1145
+      },
+      "copy": {
+        "qualification": "舗装",
+        "title": "学習教材",
+        "button": "教材の内容を見る"
+      },
+      "references": [
+        {
+          "path": "content/site/pavement/_shared/img/cta-1-tile-tile-v1.webp",
+          "sha256": "28e21ed905b139977bcb0779d7069e1b6d7854a1735f9fc9ab9b68e04ff0e08e"
+        },
+        {
+          "path": "content/site/pavement/_shared/img/cta-2-tile-tile-v1.webp",
+          "sha256": "4a7845dd90d14c10a31edb96b5b2f8c4647f2a46cfaebca1f33c25b9a15af557"
+        }
+      ],
+      "prompt": "Generate ONE complete finished raster website CTA banner, exactly 6:5 landscape, 1200×1000 or equivalent. The two attached images are the approved sibling tiles of the same family (Reference 1 and Reference 2). Keep their composition, teacher identity and drawing style: same mature Japanese male teacher, face, hair, black glasses, light beard, plain white helmet with no logo, white shirt and dark tie, navy work clothes, yellow safety vest with reflective bands. Solid #4a4a52 dark qualification color on the left about 65%, white on the right about 35%, divided by one slanted yellow accent line; flat color, no scenery, no textures. Exact text ONLY, three strings: qualification label 「舗装」 (two characters, very large, extra-bold, yellow), headline 「学習教材」 (large, extra-bold, white) directly below it, and a dark evergreen #065F46 flat rounded button with white bold 「教材の内容を見る」 and one white right arrow. Do NOT write 1級 or 2級 or any number: this tile covers both grades. Make 「舗装」 at least as wide and tall as 「学習教材」 so the left panel has no large empty area. Teacher on the right holding plain study sheets with abstract gray lines, pointing at them with a red pen, natural hands with five fingers. At least 5% safe margins, no overlapping or cut letters or face. No price, count, year, brand, URL, logo or extra text. Return the raster as-is, not a mockup. Do not stretch or crop.",
+      "original": {
+        "filename": "pavement-tile.png",
+        "sha256": "1d5f31e1528c1396d72c1ae143f41e1f145b60977d201b20cad70efde5033900"
+      },
+      "output": {
+        "path": "content/site/pavement/_shared/img/cta-tile-tile-v1.webp",
+        "url": "https://storage.doboku-note.com/posts/pavement/_shared/img/cta-tile-tile-v1.webp?v=6f05e2fdf02a",
+        "sha256": "6f05e2fdf02a204da8e6d32f19cc63b58f31895f366df1d48e72159a37d1550b",
+        "bytes": 115370,
+        "quality": 85
+      },
+      "review": {
+        "date": "2026-12-17",
+        "result": "原寸と幅360pxで、コピー一致・字形・判読・文字切れなし・先生の同一性を確認。運営者が完成画像を見て採用"
+      }
+    },
     "pavement-1": {
       "format": {
         "width": 1374,
