@@ -127,12 +127,14 @@ const violations = [...rec.violations];
 const warnings = [...rec.warnings];
 
 // 3. 返信期限（48時間の自動キャンセル）— 判定は coconala-guards（unreplied では判定しない）
-for (const d of classifyReplyDeadlines(snapOrders, now, { warnHours: REPLY_WARN_HOURS })) {
+for (const d of classifyReplyDeadlines(snapOrders, now, { warnHours: REPLY_WARN_HOURS, fetchedAtMs: Date.parse(snap.fetchedAt) })) {
   const s2 = d.order;
   if (d.level === 'unknown') {
     warnings.push(`room ${s2.talkroomId}: 未返信だが返信期限を取得できていません（トークルームを直接確認）`);
   } else if (d.level === 'expired') {
     violations.push(`room ${s2.talkroomId}: 返信期限を経過しています（${s2.replyDueAt}）— 自動キャンセルの可能性。${s2.talkroomUrl}`);
+  } else if (d.level === 'stale') {
+    warnings.push(`room ${s2.talkroomId}: 取得（${snap.fetchedAt}）のあとに返信期限（${s2.replyDueAt}）が過ぎた。返信済みかは次の取得まで分からない（トークルームを直接確認）。${s2.talkroomUrl}`);
   } else if (d.level === 'buyer-confirm') {
     // 出品者の作業は無い（無回答なら自動で「承諾」）。要対応に混ぜると不在中に偽の緊急が立つ。
     infos.push(

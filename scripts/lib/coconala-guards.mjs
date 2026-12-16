@@ -172,21 +172,26 @@ export function reconcileOrders(snapOrders, logOrders) {
  *     無回答なら自動的に「承諾」＝出品者の作業は無い（＝要対応ではない）
  *   同じ枠・同じ文字列なので、区別しないと**不在中に偽の要対応が立つ**。
  *   未知の statusLabel は出品者側の期限として扱う（surface する方が安全）。
- * @returns {{level:'expired'|'urgent'|'notice'|'buyer-confirm'|'unknown', hoursLeft:number|null, order}[]}
+ *
+ * 期限が過ぎていても、snapshot の取得（fetchedAtMs）が期限より前なら `expired` と言わず `stale` にする。
+ * 取得のあとに返信したかどうかを snapshot は知らない（2026-12-17: 返信の 37 分前の取得を見て
+ * 期限切れと判定し、伴走台帳のコミットを止めた・DN-1465）。
+ * @returns {{level:'expired'|'stale'|'urgent'|'notice'|'buyer-confirm'|'unknown', hoursLeft:number|null, order}[]}
  */
 export const BUYER_CONFIRM_STATUS = '納品確認待ち';
 
-export function classifyReplyDeadlines(snapOrders, nowMs, { warnHours = 24 } = {}) {
+export function classifyReplyDeadlines(snapOrders, nowMs, { warnHours = 24, fetchedAtMs = NaN } = {}) {
   const out = [];
   for (const s of Array.isArray(snapOrders) ? snapOrders : []) {
     if (!s.unreplied && !s.replyDueAt) continue;
     if (!s.replyDueAt) { out.push({ level: 'unknown', hoursLeft: null, order: s }); continue; }
-    const left = (Date.parse(s.replyDueAt) - nowMs) / 3_600_000;
+    const dueMs = Date.parse(s.replyDueAt);
+    const left = (dueMs - nowMs) / 3_600_000;
     if (s.statusLabel === BUYER_CONFIRM_STATUS) {
       out.push({ level: 'buyer-confirm', hoursLeft: left, order: s });
       continue;
     }
-    const level = left < 0 ? 'expired' : left <= warnHours ? 'urgent' : 'notice';
+    const level = left < 0 ? (fetchedAtMs < dueMs ? 'stale' : 'expired') : left <= warnHours ? 'urgent' : 'notice';
     out.push({ level, hoursLeft: left, order: s });
   }
   return out;
