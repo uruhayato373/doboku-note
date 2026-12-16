@@ -597,7 +597,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tetsuzuki-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-tetsuzuki-2",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
       "idException": "imported-before-cutover",
@@ -622,13 +622,38 @@
         "contentSha256": "2e0587d9f2fe78e35c717a4ca0dc7745d38c0ea476be35e0b7313dd46c0e9055"
       },
       "times": {
-        "rendered": "2026-12-14T22:07:23.527Z"
+        "rendered": "2026-12-14T22:07:23.527Z",
+        "uploaded": "2026-12-16T22:12:12.694Z"
       },
       "delivery": {
         "inputSha256": "01fd5d87d10f725609a728efbdf4623a64ca96e7d1e07d0ba3e30f27aa1042f9",
         "marker": "dn-single-0585043ad30b12487057dc513bf3ecb3d703dd55",
         "uploadRequestedAt": "2026-12-14T22:08:31.107Z",
-        "videoId": "jPokTA4Y0uE"
+        "videoId": "jPokTA4Y0uE",
+        "processedAt": "2026-12-15T22:10:50.938Z",
+        "thumbnailRequestedAt": "2026-12-15T22:10:51.778Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/default.jpg?sqp=CLj1htkG&rs=AOn4CLBHxKLjJFO2dg7NGwBSiDt71obRtw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/mqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLDa_phlG58orcgr2J26GafaaGaRYw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/hqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLCrjfo2CsGzdvBHPahzAwknsr9Ocw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/sddefault.jpg?sqp=CLj1htkG&rs=AOn4CLBHm-6SOrKcf4XoqeykW8QfDAa2iw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/maxresdefault.jpg?sqp=CLj1htkG&rs=AOn4CLBTge-Ymx8WIEEyQy8Wo79l2JnwPA",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/sardefault.jpg?sqp=CLj1htkG&rs=AOn4CLC4e8esVsDMPprQ2jmqmKcKCJT8LA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-15T22:10:54.723Z"
+      },
+      "platform": {
+        "id": "jPokTA4Y0uE",
+        "url": "https://www.youtube.com/watch?v=jPokTA4Y0uE",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-tetsuzuki-2"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-15T22:10:54.723Z"
       }
     },
     {
