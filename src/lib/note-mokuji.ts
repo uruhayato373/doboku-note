@@ -32,6 +32,8 @@ const FUNNEL_KEY_BY_EXAM: Partial<Record<ExamKey, string>> = {
   'pe-water-supply': 'pe-water-supply',
   // 測量士・測量士補は L2 が 1 本（測量士もくじ）。未公開の間は noteUrl が空で null を返す
   surveyor: 'surveyor',
+  // 舗装施工管理技術者は 1級・2級で L2 が 1 本（舗装もくじ）
+  pavement: 'pavement',
 };
 
 /** 資格の L2 もくじ（無ければ null）。pe-first-stage は未整備。 */

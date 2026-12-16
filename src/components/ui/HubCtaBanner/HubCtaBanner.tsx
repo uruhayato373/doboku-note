@@ -42,7 +42,7 @@ export default function HubCtaBanner({
       className={`card-surface-content focus-ring group block w-full ${wide ? CTA_STACK_WIDTH : 'max-w-[360px]'} overflow-hidden p-2 transition-shadow hover:shadow-card-hover`}
     >
       {/* 白カード枠（bg-paper + p-2）で囲む＝転職アフィリ SidebarAdBanner とカード意匠を統一。画像は内側に inset。 */}
-      <div className={`relative ${wide ? 'aspect-5/2' : 'aspect-6/5'} w-full overflow-hidden rounded-[6px]`}>
+      <div className={`relative ${wide ? 'aspect-6/5 sm:aspect-5/2' : 'aspect-6/5'} w-full overflow-hidden rounded-[6px]`}>
         <Image src={cta.bg} alt="" fill sizes="360px" className="object-cover" />
         {/* 文字列は左寄せなので、箱を 60% まで広げても実際の描画は 52% 程度に収まり
             背景イラスト（右にモチーフ）には被らない。狭い面での折り返し余裕を稼ぐための幅。 */}
