@@ -62,11 +62,14 @@ test('未記録の次のターンは識別番号だけで要補完。Stop再送�
   const { run } = fixture(t);
   const path = run('save', input);
   run('hook', prompt);
+  assert.equal(JSON.parse(run('hook', stop)).decision, 'block');
   assert.match(run('hook', stop), /要補完/);
+  assert.ok(run('missing').includes(path));
   assert.equal(run('hook', stop), '');
   run('save', { ...input, decision: '補記した' });
   const md = readFileSync(path, 'utf8');
   assert.equal(md.match(/要補完/g).length, 1);
+  assert.equal(run('missing'), '');
   assert.match(md, /DN-0001、PR #123[\s\S]+補記した/);
   assert.doesNotMatch(md, /PRIVATE/);
 });
@@ -97,4 +100,17 @@ test('Git配下やシンボリックリンク先には出さない', t => {
   rmSync(join(survey, '.git'), { recursive: true });
   symlinkSync(home, join(survey, '引き継ぎ'), 'junction');
   run('save', input, {}, 1);
+});
+
+test('促した後の保存で追記は1回。継続済みStopと入力イベント欠落では止めない', t => {
+  const { run } = fixture(t);
+  run('hook', prompt);
+  assert.match(run('missing'), /未保存/);
+  assert.equal(JSON.parse(run('hook', stop)).decision, 'block');
+  const path = run('save', input);
+  assert.equal(run('hook', { ...stop, stop_hook_active: true }), '');
+  assert.doesNotMatch(readFileSync(path, 'utf8'), /要補完/);
+  run('hook', prompt);
+  assert.match(run('hook', { ...stop, stop_hook_active: true }), /要補完/);
+  assert.match(run('hook', { ...stop, session_id: 'no-prompt' }), /要補完/);
 });

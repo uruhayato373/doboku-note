@@ -1,0 +1,387 @@
+{
+  "week_id": "2026-W49",
+  "year": 2026,
+  "week": 49,
+  "generated_at": "2026-12-16T00:38:57.291Z",
+  "ranges": {
+    "ga4": {
+      "this": {
+        "start": "2026-11-30",
+        "end": "2026-12-06"
+      },
+      "prev": {
+        "start": "2026-11-23",
+        "end": "2026-11-29"
+      }
+    },
+    "gsc": {
+      "this": {
+        "start": "2026-11-30",
+        "end": "2026-12-06"
+      },
+      "prev": {
+        "start": "2026-11-23",
+        "end": "2026-11-29"
+      }
+    }
+  },
+  "ga4": {
+    "channels": [
+      {
+        "channel": "Organic Search",
+        "thisUsers": 6947,
+        "prevUsers": 11469,
+        "userDelta": -4522,
+        "userDeltaPct": -39.42802336733804,
+        "thisSessions": 9038,
+        "prevSessions": 16472,
+        "thisEngagementRate": 0.7676477096702811
+      },
+      {
+        "channel": "Direct",
+        "thisUsers": 887,
+        "prevUsers": 382,
+        "userDelta": 505,
+        "userDeltaPct": 132.19895287958116,
+        "thisSessions": 971,
+        "prevSessions": 528,
+        "thisEngagementRate": 0.22760041194644695
+      },
+      {
+        "channel": "Referral",
+        "thisUsers": 83,
+        "prevUsers": 104,
+        "userDelta": -21,
+        "userDeltaPct": -20.192307692307693,
+        "thisSessions": 188,
+        "prevSessions": 173,
+        "thisEngagementRate": 0.8297872340425532
+      },
+      {
+        "channel": "AI Assistant",
+        "thisUsers": 45,
+        "prevUsers": 71,
+        "userDelta": -26,
+        "userDeltaPct": -36.61971830985916,
+        "thisSessions": 63,
+        "prevSessions": 87,
+        "thisEngagementRate": 0.7142857142857143
+      },
+      {
+        "channel": "Organic Video",
+        "thisUsers": 28,
+        "prevUsers": 21,
+        "userDelta": 7,
+        "userDeltaPct": 33.33333333333333,
+        "thisSessions": 28,
+        "prevSessions": 21,
+        "thisEngagementRate": 0.21428571428571427
+      },
+      {
+        "channel": "Unassigned",
+        "thisUsers": 27,
+        "prevUsers": 41,
+        "userDelta": -14,
+        "userDeltaPct": -34.146341463414636,
+        "thisSessions": 51,
+        "prevSessions": 56,
+        "thisEngagementRate": 0.6078431372549019
+      },
+      {
+        "channel": "Organic Social",
+        "thisUsers": 3,
+        "prevUsers": 17,
+        "userDelta": -14,
+        "userDeltaPct": -82.35294117647058,
+        "thisSessions": 4,
+        "prevSessions": 20,
+        "thisEngagementRate": 0.75
+      },
+      {
+        "channel": "Email",
+        "thisUsers": 0,
+        "prevUsers": 12,
+        "userDelta": -12,
+        "userDeltaPct": -100,
+        "thisSessions": 0,
+        "prevSessions": 12,
+        "thisEngagementRate": 0
+      }
+    ],
+    "total": {
+      "thisUsers": 8020,
+      "prevUsers": 12117,
+      "thisSessions": 10343,
+      "prevSessions": 17369,
+      "userDelta": -4097,
+      "userDeltaPct": -33.81199966988528
+    },
+    "organic": {
+      "channel": "Organic Search",
+      "thisUsers": 6947,
+      "prevUsers": 11469,
+      "userDelta": -4522,
+      "userDeltaPct": -39.42802336733804,
+      "thisSessions": 9038,
+      "prevSessions": 16472,
+      "thisEngagementRate": 0.7676477096702811
+    }
+  },
+  "ga4_jp": {
+    "channels": [
+      {
+        "channel": "Organic Search",
+        "thisUsers": 6939,
+        "prevUsers": 11439,
+        "userDelta": -4500,
+        "userDeltaPct": -39.33910306845004,
+        "thisSessions": 9024,
+        "prevSessions": 16444,
+        "thisEngagementRate": 0.76739804964539
+      },
+      {
+        "channel": "Direct",
+        "thisUsers": 777,
+        "prevUsers": 272,
+        "userDelta": 505,
+        "userDeltaPct": 185.66176470588235,
+        "thisSessions": 856,
+        "prevSessions": 417,
+        "thisEngagementRate": 0.2324766355140187
+      },
+      {
+        "channel": "Referral",
+        "thisUsers": 82,
+        "prevUsers": 103,
+        "userDelta": -21,
+        "userDeltaPct": -20.388349514563107,
+        "thisSessions": 187,
+        "prevSessions": 172,
+        "thisEngagementRate": 0.8342245989304813
+      },
+      {
+        "channel": "AI Assistant",
+        "thisUsers": 44,
+        "prevUsers": 70,
+        "userDelta": -26,
+        "userDeltaPct": -37.142857142857146,
+        "thisSessions": 62,
+        "prevSessions": 86,
+        "thisEngagementRate": 0.7096774193548387
+      },
+      {
+        "channel": "Organic Video",
+        "thisUsers": 28,
+        "prevUsers": 21,
+        "userDelta": 7,
+        "userDeltaPct": 33.33333333333333,
+        "thisSessions": 28,
+        "prevSessions": 21,
+        "thisEngagementRate": 0.21428571428571427
+      },
+      {
+        "channel": "Unassigned",
+        "thisUsers": 26,
+        "prevUsers": 40,
+        "userDelta": -14,
+        "userDeltaPct": -35,
+        "thisSessions": 50,
+        "prevSessions": 55,
+        "thisEngagementRate": 0.62
+      },
+      {
+        "channel": "Organic Social",
+        "thisUsers": 3,
+        "prevUsers": 17,
+        "userDelta": -14,
+        "userDeltaPct": -82.35294117647058,
+        "thisSessions": 4,
+        "prevSessions": 20,
+        "thisEngagementRate": 0.75
+      },
+      {
+        "channel": "Email",
+        "thisUsers": 0,
+        "prevUsers": 4,
+        "userDelta": -4,
+        "userDeltaPct": -100,
+        "thisSessions": 0,
+        "prevSessions": 4,
+        "thisEngagementRate": 0
+      }
+    ],
+    "total": {
+      "thisUsers": 7899,
+      "prevUsers": 11966,
+      "thisSessions": 10211,
+      "prevSessions": 17219,
+      "userDelta": -4067,
+      "userDeltaPct": -33.98796590339295
+    },
+    "organic": {
+      "channel": "Organic Search",
+      "thisUsers": 6939,
+      "prevUsers": 11439,
+      "userDelta": -4500,
+      "userDeltaPct": -39.33910306845004,
+      "thisSessions": 9024,
+      "prevSessions": 16444,
+      "thisEngagementRate": 0.76739804964539
+    }
+  },
+  "sns": {
+    "sources": [
+      {
+        "source": "note",
+        "thisUsers": 39,
+        "prevUsers": 41,
+        "userDelta": -2,
+        "userDeltaPct": -4.878048780487805,
+        "thisSessions": 104,
+        "prevSessions": 86
+      },
+      {
+        "source": "youtube",
+        "thisUsers": 28,
+        "prevUsers": 20,
+        "userDelta": 8,
+        "userDeltaPct": 40,
+        "thisSessions": 28,
+        "prevSessions": 20
+      },
+      {
+        "source": "x",
+        "thisUsers": 1,
+        "prevUsers": 10,
+        "userDelta": -9,
+        "userDeltaPct": -90,
+        "thisSessions": 1,
+        "prevSessions": 12
+      }
+    ],
+    "total": {
+      "thisUsers": 68,
+      "prevUsers": 71,
+      "thisSessions": 133,
+      "userDelta": -3,
+      "userDeltaPct": -4.225352112676056
+    },
+    "snsSources": [
+      "x",
+      "instagram",
+      "youtube",
+      "note"
+    ]
+  },
+  "psi": {
+    "url": "https://doboku-note.com/",
+    "strategy": "mobile",
+    "scores": {
+      "performance": 91,
+      "accessibility": 96,
+      "best_practices": 96,
+      "seo": 100
+    },
+    "lab_data": {
+      "LCP_ms": 2401.108643044263,
+      "TBT_ms": 191.5,
+      "CLS": 0,
+      "FCP_ms": 1051.0388010872366,
+      "TTI_ms": 8583.735722951213
+    }
+  },
+  "gsc": {
+    "total": {
+      "thisClicks": 1903,
+      "prevClicks": 12332,
+      "clickDelta": -10429,
+      "clickDeltaPct": -84.56860201102822,
+      "thisImpressions": 33324,
+      "prevImpressions": 79691,
+      "impressionDelta": -46367,
+      "thisCtr": 0.05710598967710959,
+      "prevCtr": 0.15474771304162327,
+      "thisPosition": 9.470861841315568,
+      "prevPosition": 6.0039151221593405
+    },
+    "topQueries": [
+      {
+        "query": "コンクリート技士 解答速報",
+        "clicks": 202,
+        "impressions": 892,
+        "ctr": 0.226457399103139,
+        "position": 4.502242152466367
+      },
+      {
+        "query": "コンクリート主任技士 解答速報",
+        "clicks": 84,
+        "impressions": 362,
+        "ctr": 0.23204419889502761,
+        "position": 4.610497237569061
+      },
+      {
+        "query": "コンクリート 技士 解答 速報 2026",
+        "clicks": 74,
+        "impressions": 444,
+        "ctr": 0.16666666666666666,
+        "position": 4.509009009009009
+      },
+      {
+        "query": "コンクリート主任技士 過去問",
+        "clicks": 39,
+        "impressions": 91,
+        "ctr": 0.42857142857142855,
+        "position": 1.934065934065934
+      },
+      {
+        "query": "コンクリート主任技士 2026 解答速報",
+        "clicks": 33,
+        "impressions": 98,
+        "ctr": 0.336734693877551,
+        "position": 5.23469387755102
+      },
+      {
+        "query": "コンクリート技士 解答",
+        "clicks": 29,
+        "impressions": 102,
+        "ctr": 0.28431372549019607,
+        "position": 4.117647058823529
+      },
+      {
+        "query": "コンクリート技士 速報",
+        "clicks": 29,
+        "impressions": 125,
+        "ctr": 0.232,
+        "position": 4.808
+      },
+      {
+        "query": "コンクリート主任技士解答速報 2026",
+        "clicks": 21,
+        "impressions": 66,
+        "ctr": 0.3181818181818182,
+        "position": 5.363636363636363
+      },
+      {
+        "query": "コンクリート 技士 2026 解答",
+        "clicks": 18,
+        "impressions": 140,
+        "ctr": 0.12857142857142856,
+        "position": 5.2
+      },
+      {
+        "query": "コンクリート技士解答速報",
+        "clicks": 17,
+        "impressions": 43,
+        "ctr": 0.3953488372093023,
+        "position": 4.232558139534884
+      }
+    ]
+  },
+  "notes": [
+    "窓は確定した月〜日（今週 2026-11-30 〜 2026-12-06）。GA4 と GSC は同じ窓（事業レビュー・成長パックと同じ）",
+    "NSM = Organic Search の activeUsers (definition.md 準拠)",
+    "ga4_jp は country=Japan フィルタ版（bot 流入の影響を受けにくい母数）。incident 2026-04-26 を参照",
+    "sns は sessionSource を SNS source 集合(utm-templates.json)+Japan に絞った source 別 WoW",
+    "PSI は site root 1 URL をモバイル計測（trafficが増えたら field_data も出現）"
+  ]
+}

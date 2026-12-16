@@ -71,7 +71,8 @@ export function writeReport(root, id, data, { stamp = nowStamp() } = {}) {
   const section = k.section + (data?.meta?.windowKind === 'month' && id === 'ga4.cta-clicks-by-label' ? MONTH_SUFFIX : '');
   day.reports[section] = { stamp: stamp.replace(/Z$/, ''), ...data };
   day.reports = Object.fromEntries(Object.entries(day.reports).sort(([a], [b]) => a.localeCompare(b)));
-  writeJson(root, file, day); // 書式（字下げ 2・LF・末尾改行）と「同じ中身なら書かない」は json-io。dataset-write（型の検査・zod）は npm ci をしないワークフローが読むこのファイルから使えない
+  // GSC は全検索語とページの明細で Git の 4 MiB 上限を超えるため、行数を絞らず字下げを省く。
+  writeJson(root, file, day, { compact: k.source === 'gsc' });
   return { file, ref: `${file}#${section}` };
 }
 

@@ -338,6 +338,35 @@
         "marker": "cta:surveyor-mokuji",
         "text": "<!-- cta:surveyor-mokuji -->\n測量士・測量士補のほかの記事・教材は「測量士もくじ」から一覧できます。\n\nhttps://note.com/dobokunote/n/na5dac4363f1a"
       }
+    },
+    "pavement": {
+      "qualification": "pavement",
+      "articleGlob": "content/note/舗装",
+      "excludeDirs": [
+        "舗装もくじ"
+      ],
+      "topCtaExcludeDirs": [
+        "舗装1級-選択問題-頻出論点",
+        "舗装2級-経験記述",
+        "舗装2級-選択問題-頻出論点"
+      ],
+      "magazineExamMatch": [
+        "^pavement-"
+      ],
+      "L2": {
+        "noteId": "n55543aa120f3",
+        "title": "舗装もくじ",
+        "articleDir": "content/note/舗装/舗装もくじ",
+        "noteUrl": "https://note.com/dobokunote/n/n55543aa120f3"
+      },
+      "topCta": {
+        "marker": "cta:pack-top",
+        "text": "<!-- cta:pack-top -->\n> 舗装1級の応用試験をまとめて対策するなら、[1級 応用試験パック](https://note.com/dobokunote/m/md78091afefc9)が1冊目。2級と単品は[舗装もくじ](https://note.com/dobokunote/n/n55543aa120f3)から選べます。"
+      },
+      "bottomCta": {
+        "marker": "cta:pavement-mokuji",
+        "text": "<!-- cta:pavement-mokuji -->\n舗装施工管理技術者のほかの記事・教材は「舗装もくじ」から一覧できます。\n\nhttps://note.com/dobokunote/n/n55543aa120f3"
+      }
     }
   }
 }

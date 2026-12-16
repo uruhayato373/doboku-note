@@ -88,6 +88,11 @@ cover:
 
 ---
 
+<!-- cta:pavement-mokuji -->
+舗装施工管理技術者のほかの記事・教材は「舗装もくじ」から一覧できます。
+
+https://note.com/dobokunote/n/n55543aa120f3
+
 ## 頻出論点の解き方
 
 ### 問2 設計

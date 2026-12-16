@@ -165,6 +165,12 @@ published: true | false   # 単発記事。マガジン記事は noteUrl の有�
 - 公開前チェックリストは `.claude/knowledge/reference/note-publish-enhancement.md` を参照
 - 模範論文（総監記述式）のレビュー手順は `.claude/knowledge/reference/note-essay-review-checklist.md` を参照
 - note 公開状態の SoT 突合は `.claude/knowledge/reference/note-api-verification.md`（`npm run verify-note-magazines`）
+- 無料見本（`previewOnly: true`・`publicationHold: true`・本文 sha256 を `scripts/lib/note-preview-guard.mjs` の `previewHashes` に登録）の作り直しと取り違えの復旧（DN-1452）。通しの再現は `tests/note-preview-roundtrip.test.mjs`、部品は `scripts/lib/note-preview-build.mjs`
+  - 作り直し: 非公開保管の全文から `buildPreview` で作る（境界見出し H2 の手前だけを残し、公開 ID・URL・noteStatus を落とす）。見本から全文へは戻せず、見本を入力にすると投げる
+  - 無料側を直したら見本を作り直し、無料部分だけをレビューして `previewHashes` を更新する（自動更新しない）。有料側だけの修正では見本は変わらない
+  - 見本の場所に全文、全文の場所に見本を置いた取り違えは、`previewIssue` が構造・ハッシュ不一致で止める。復旧は正しい全文を元の場所へ戻し、全文から見本を作り直して再登録する
+  - 公開側への有料本文・境界見出し・付録（HTML・ZIP・PDF を内容の sha256 で）の混入は `scanPreviewLeaks` で件数だけ見る。検査行数が 0 なら成立していない
+  - 適用範囲は previewOnly の原稿（新作 4 本）だけ。公開済みの既刊は対象外。既知の穴: `boundaryVerdict` はラインより前に出た付録を判定しない
 
 ## 関連ツール（パス前提）
 

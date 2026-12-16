@@ -775,9 +775,21 @@
     },
     {
       "date": "2026-12-15",
-      "generatedAt": "2026-12-15T12:41:28.121Z",
-      "sitemapUrls": 2469,
-      "checked": 2469,
+      "generatedAt": "2026-12-15T13:42:51.889Z",
+      "sitemapUrls": 2470,
+      "checked": 2470,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-15T16:19:23.993Z",
+      "sitemapUrls": 2470,
+      "checked": 2470,
       "errors": 0,
       "warnings": 427,
       "errorsByCode": {},
