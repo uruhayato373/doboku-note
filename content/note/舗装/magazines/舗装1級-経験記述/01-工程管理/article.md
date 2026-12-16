@@ -8,7 +8,6 @@ notePublishedAt: "2026-10-28"
 noteId: "n170c751e2c65"
 noteUrl: "https://note.com/dobokunote/n/n170c751e2c65"
 noteStatus: published
-publicationHold: true
 utmCampaign: pavement-2027
 price: 980
 paidBoundary: "模範答案"
