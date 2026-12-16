@@ -8,6 +8,7 @@ notePublishedAt: "2026-10-28"
 noteId: "n924bdcaacc6a"
 noteUrl: "https://note.com/dobokunote/n/n924bdcaacc6a"
 noteStatus: published
+publicationHold: true
 utmCampaign: pavement-2027
 price: 980
 paidBoundary: "模範答案"
@@ -67,6 +68,13 @@ https://note.com/dobokunote/m/mc26a56a3a7c5
 1. 自分の工事で守るべき規格値は何で、その根拠は何か
 2. 規格値を外しかねなかった現場条件は何か
 3. 測定方法と測定値（合否）をどこまで書けるか
+
+---
+
+<!-- cta:pavement-mokuji -->
+舗装施工管理技術者のほかの記事・教材は「舗装もくじ」から一覧できます。
+
+https://note.com/dobokunote/n/n55543aa120f3
 
 ## 模範答案
 

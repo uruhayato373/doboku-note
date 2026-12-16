@@ -8,6 +8,7 @@ notePublishedAt: "2026-10-28"
 noteId: "n0ed2713e3986"
 noteUrl: "https://note.com/dobokunote/n/n0ed2713e3986"
 noteStatus: published
+publicationHold: true
 utmCampaign: pavement-2027
 price: 980
 paidBoundary: "模範答案"
@@ -67,6 +68,13 @@ https://note.com/dobokunote/m/mc26a56a3a7c5
 1. 自分の工事で最も危険だった作業は何か
 2. 被害を受けうる相手（第三者・作業員）を分けて書けるか
 3. 設備・人・手順のどれで手を打ったか
+
+---
+
+<!-- cta:pavement-mokuji -->
+舗装施工管理技術者のほかの記事・教材は「舗装もくじ」から一覧できます。
+
+https://note.com/dobokunote/n/n55543aa120f3
 
 ## 模範答案
 

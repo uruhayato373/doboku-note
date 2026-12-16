@@ -8,6 +8,7 @@ notePublishedAt: "2026-10-28"
 noteId: "n170c751e2c65"
 noteUrl: "https://note.com/dobokunote/n/n170c751e2c65"
 noteStatus: published
+publicationHold: true
 utmCampaign: pavement-2027
 price: 980
 paidBoundary: "模範答案"
@@ -67,6 +68,13 @@ https://note.com/dobokunote/m/mc26a56a3a7c5
 1. 自分の工事で動かせなかった期限は何か（規制時間・供用日・工期）
 2. その期限に対する最大の遅れの原因は何か
 3. 班構成・運搬・判断基準のどれで手を打ったか
+
+---
+
+<!-- cta:pavement-mokuji -->
+舗装施工管理技術者のほかの記事・教材は「舗装もくじ」から一覧できます。
+
+https://note.com/dobokunote/n/n55543aa120f3
 
 ## 模範答案
 

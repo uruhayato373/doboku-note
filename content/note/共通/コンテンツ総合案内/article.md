@@ -104,6 +104,8 @@ https://note.com/dobokunote/n/n1fcaf65dc75b
 - 1級は[問1の経験記述](https://note.com/dobokunote/m/mc26a56a3a7c5)と[選択問題](https://note.com/dobokunote/n/n0eafbe26a8d6)。両方を収録した[応用試験パック](https://note.com/dobokunote/m/md78091afefc9)は、単品をお持ちの方は内容が重なります。
 - 2級は[問1の課題と対策](https://note.com/dobokunote/n/n058f02626a5b)と[選択問題の穴埋め](https://note.com/dobokunote/n/nb4120fbd76da)から、苦手な方を選べます。
 
+[舗装施工管理技術者もくじ](https://note.com/dobokunote/n/n55543aa120f3)から、受ける級と手持ちの教材に合う記事・教材を選べます。
+
 ---
 
 ## 技術士 第一次試験
