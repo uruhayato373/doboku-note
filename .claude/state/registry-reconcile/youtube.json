@@ -1,10 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T17:02:56.179Z",
+  "checkedAt": "2026-12-16T10:18:43.899Z",
   "channel": "youtube",
-  "targets": 130,
-  "checked": 130,
-  "observed": 130,
-  "advanced": [],
+  "targets": 135,
+  "checked": 135,
+  "observed": 135,
+  "advanced": [
+    "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform"
+  ],
   "findings": []
 }
