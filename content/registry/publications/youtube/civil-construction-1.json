@@ -1887,7 +1887,7 @@
       "work": "owner-eye-kantokuin",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "civil-construction-1/owner-eye-kantokuin/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-eye-kantokuin/youtube.longform/scene-001",
@@ -1960,11 +1960,12 @@
       "platform": {
         "id": "lfNpNtLwuhM",
         "url": "https://www.youtube.com/watch?v=lfNpNtLwuhM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/owner-eye-kantokuin/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-17T03:33:00.055Z"
+        },
+        "publishedAt": "2026-12-16T11:30:05.000Z"
       },
       "thumbnail": {
         "status": "set",
