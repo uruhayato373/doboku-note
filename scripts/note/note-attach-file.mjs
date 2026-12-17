@@ -33,7 +33,7 @@ import { basename, join } from 'node:path';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listAttachedFiles, countEmbeds, saveAttachmentDraft, countLiveAttachments } from '../lib/note-attach.mjs';
-import { boundaryVerdict, findArticleForNote, frontmatterValue, resolvePaidBoundary } from '../lib/note-paid-boundary.mjs';
+import { boundaryVerdict, findArticleForNote, freeAttachmentNames, frontmatterValue, readBoundarySeq, resolvePaidBoundary } from '../lib/note-paid-boundary.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
 
@@ -226,9 +226,9 @@ try {
     await sleep(2500);
   }
   // 検証（クリック後 or 既存どちらも最終確認）: 線が試験問題の直前にあるか
-  const seq = await page.evaluate(() => Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'))
-    .map((el) => ({ tag: el.tagName, text: el.innerText || '' })));
-  const v = boundaryVerdict(seq, BOUNDARY);
+  const seq = await page.evaluate(readBoundarySeq);
+  const v = boundaryVerdict(seq, BOUNDARY, { freeAttachments: article ? freeAttachmentNames(article.raw) : [] });
+  if (!v.files) console.warn('[5b] 添付のカードが有料エリア画面の並びに見つからない → 添付が有料側にあるかは未確認（.tmp/attach-boundary.png を見る）');
   console.log('[5b] boundary verify:', JSON.stringify(v));
   boundaryOk = v.boundaryBeforeExam;
   await page.screenshot({ path: join(ROOT, '.tmp/attach-boundary.png') }).catch(() => {});

@@ -51,11 +51,31 @@ export function boundaryHeadingRe(boundary) {
 }
 
 /**
+ * 有料エリア画面の並びを読む（page.evaluate に渡すので、外の変数を使わない）。添付のカードは tag:'FILE' と
+ * ファイル名で返す。リンクカードの URL（…/xxx.pdf）は添付ではない。
+ * @returns {{tag:string,text:string}[]}
+ */
+export function readBoundarySeq() {
+  const CARD = 'figure,[embedded-service],[data-name],a[href*="attachments/download"]';
+  const textOf = (el) => el.innerText ?? el.textContent ?? '';
+  return Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button],' + CARD)).flatMap((el) => {
+    if (!el.matches(CARD)) return [{ tag: el.tagName, text: textOf(el) }];
+    if (el.parentElement?.closest(CARD)) return []; // 入れ子のカードは外側だけ数える
+    return textOf(el).split('\n').filter((t) => !/https?:\/\//i.test(t))
+      .flatMap((t) => t.match(/\S.*?\.pdf(?![a-z0-9])/i)?.[0] ?? []).map((text) => ({ tag: 'FILE', text: text.normalize('NFC') }));
+  });
+}
+
+/** 有料記事で無料のまま配る添付のファイル名（frontmatter `freeAttachments`・読点かカンマ区切り）。 */
+export const freeAttachmentNames = (raw) => frontmatterValue(raw, 'freeAttachments').split(/[,、]/).map((s) => s.trim().normalize('NFC')).filter(Boolean);
+
+/**
  * 有料エリア画面の並び（h1/h2/h3/p/button の tag と text）から、ライン「このラインより先を有料にする」が
  * 境界見出しの直前にあるかを判定する（pure）。間に本文が 1 つでもあれば NG。
+ * ラインより前に添付があれば、無料で配ると原稿に書いたもの（freeAttachments）を除いて NG（有料の付録の無料漏れ・DN-1461）。
  * @param {{tag:string,text:string}[]} seq
  */
-export function boundaryVerdict(seq, boundary) {
+export function boundaryVerdict(seq, boundary, { freeAttachments = [] } = {}) {
   const bre = boundaryHeadingRe(boundary);
   const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.text || ''));
   const hIdx = seq.findIndex((el) => el.tag === 'H2' && bre.test((el.text || '').trim()));
@@ -66,7 +86,10 @@ export function boundaryVerdict(seq, boundary) {
       if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++;
     }
   }
-  return { lineIdx, hIdx, between, boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 };
+  const leakedFiles = seq.slice(0, Math.max(0, lineIdx))
+    .filter((el) => el.tag === 'FILE' && !freeAttachments.includes(el.text)).map((el) => el.text);
+  return { lineIdx, hIdx, between, files: seq.filter((el) => el.tag === 'FILE').length, leakedFiles,
+    boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 && leakedFiles.length === 0 };
 }
 
 /**
