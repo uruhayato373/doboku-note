@@ -2051,9 +2051,9 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **起点**: 週次レビュー（2026-12-07〜2026-12-13）。Muse の週次提案（Issue 1940）の出口クリック計測（exit_click）。
 
-**調べた結果**: 提案の大半は既存の計測で取れている。関連書籍・転職は affiliate_cta_click と product_click、note は note_cta_click、資格トップ・過去問・関連記事のカードは internal_nav_click が、ページ別・置き場所別（cta_placement）に届き、週次で取得している（2026-11-18〜12-15 の技士の解答速報ページで internal_nav_click 417・note_cta_click 54・affiliate_cta_click 13）。exit_click を作ると同じクリックを二重に数えるので作らない。カスタムディメンションの追加も不要（event_label と cta_placement を使う）。
+**調べた結果**: 提案の大半は既存の計測で取れている。関連書籍・転職は affiliate_cta_click と product_click、note は note_cta_click、資格トップ・過去問・関連記事のカードは internal_nav_click が、ページ別・置き場所別（cta_placement）に届き、週次で取得している（2026-11-18〜12-15 の技士の解答速報ページで internal_nav_click 417・note_cta_click 54・affiliate_cta_click 13。DN-1472 の修正前の数え方なので目安）。exit_click を作ると同じクリックを二重に数えるので作らない。カスタムディメンションの追加も不要（event_label と cta_placement を使う）。
 
-**不足していた分**: 記事本文の文字リンクと、ラベルの無い「あわせて読みたい」カードのサイト内クリックだけが取れていなかった。解答速報から演習ページへのリンク、実務記事どうしのリンクがこれに当たる。既存のクリック計測に body_link_click を足す。internal_nav_click に混ぜないのは、EXP-068 など計測中の実験の前後比較を崩さないため。
+**不足していた分**: 記事本文の文字リンクと、ラベルの無い「あわせて読みたい」カードのサイト内クリックだけが取れていなかった。解答速報から演習ページへのリンク、実務記事どうしのリンクがこれに当たる。技士の解答速報ページではサイト内へのリンク 14 本のうち 10 本が漏れていた。PR 1977 で、既存のクリック計測に body_link_click を足した。internal_nav_click に混ぜないのは、EXP-068 など計測中の実験の前後比較を崩さないため。
 
 **次**: 本番に出た翌日から 7 日分の GA4 で、body_link_click が解答速報 3 ページと実務ページに届いているかを、週次の取得（cta-clicks・cta-clicks-by-label）で見る。ページ別の出口クリック率は、各クリックの件数を同じ窓のページ別セッションで割って出す。
 
