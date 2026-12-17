@@ -14590,6 +14590,110 @@
         "待ち": "承認",
         "再開": "運営者がCloudflareのSecurity EventsでPerplexityの403の規則を確かめ、許可するかと管理用robots.txtを切るかを決めたとき（確認 2026-12-26）"
       }
+    },
+    {
+      "id": "DN-1053",
+      "at": "2026-12-17",
+      "task": "基準書 kinki/hikkei の 2 章が画面の目視判定で不合格（19-2・36-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "19-2は撮り直して合格を記録。36-1は表-2の数量が行とずれて不合格。原本p723どおり1品目1行に直した。図のある章が撮影で止まる不具合も修正",
+      "verification": null,
+      "commit": "3660e0d24d7c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "36-1 の表-2 の修正が本番へ反映されたとき。npm run standards-visual-review -- prepare --keys kinki/hikkei/36-1 --base https://doboku-note.com で撮り直す（確認 2026-12-24）"
+      }
+    },
+    {
+      "id": "DN-1457",
+      "at": "2026-12-17",
+      "task": "不具合の完了を判定できる検査と実機確認を切り分ける",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "未完の不具合29件の完了条件を照合。検証タグのうち、未完なのに検査が緑だった3枚（DN-1053・DN-1054・DN-0110）からタグを外し、赤のままの2枚は残した。画面・公開ページ・次回の取得で確かめる条件は本文の完了条件に残し、全体検査の緑では閉じない。DN-1053は専用の目視判定で1章合格・1章不合格と判定でき、不合格の表を直した。",
+      "commit": "3660e0d24d7c",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1453",
+      "at": "2026-12-17",
+      "task": "バックログ上位の対象商品と残工数を照合して優先順位を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "販売台帳3か月・235行・別名231を照合し、複数の商品を指す別名1件は加点から除外されることを確認。月替わり(1/1)は欠けた月を飛ばし、3か月とも無い3/31は加点0件になる。着手候補の個別見積は、監査後の71件で17件から52件へ増やし、仮置きは19件。backlog-sweep-pickの上位20件、backlog statusの上位5件、backlog dailyの通常候補は同じ順。dailyだけ効果判定と期限を先に出す。管理画面はstatusと同じ関数を使う。週間計画は期日と運営者作業の表で、順位表ではない。",
+      "commit": "3660e0d24d7c",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1400",
+      "at": "2026-12-17",
+      "task": "Mac mini の12/12までの収集結果と、無効化した旧設定の扱いを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-06",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "動作確認は済み。予定タスクdoboku-dailyは毎日動き、週次は12/6と12/12に動いた。ただし12/12の収集は一部失敗（DN-0819）、GSC登録は12/15から3日失敗（DN-1467で修正）。旧資格情報の無効化が原因の停止は見つかっていない。残りは削除の判断だけ",
+      "verification": null,
+      "commit": "3660e0d24d7c",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者がGoogle Cloudの古いシークレット・サービスアカウント鍵・GSCの登録を削除するか残すかを決めたとき（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1461",
+      "at": "2026-12-17",
+      "task": "有料の付録が有料ラインより前にある状態を、公開の前に止める",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "有料ラインより前の添付で公開を止める判定とテストはできた。実機の確認は DN-1357 で行う",
+      "verification": null,
+      "commit": "3660e0d24d7c",
+      "changes": {
+        "待ち": "承認",
+        "再開": "PR のマージを運営者が承認したとき（確認 2026-12-19）"
+      }
+    },
+    {
+      "id": "DN-1467",
+      "at": "2026-12-17",
+      "task": "note の同期中に GSC 登録ジョブが作業用コピーを巻き戻し、台帳の記録が消えるのを直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "待機と巻き戻し防止の修正と隔離テストはできた。launchd は本体の checkout から起動するので、マージ後に本体の更新が要る",
+      "verification": null,
+      "commit": "3660e0d24d7c",
+      "changes": {
+        "待ち": "承認",
+        "再開": "PR のマージを運営者が承認し、本体の checkout を更新したとき（確認 2026-12-19）"
+      }
     }
   ]
 }

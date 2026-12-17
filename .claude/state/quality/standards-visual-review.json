@@ -56,6 +56,14 @@
       "chapters": 2,
       "pass": 2,
       "fail": 0
+    },
+    {
+      "runId": "20261217T054537Z",
+      "at": "2026-12-17T05:46:31.958Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 1,
+      "fail": 0
     }
   ],
   "chapters": {
@@ -744,41 +752,30 @@
       "ticket": null
     },
     "kinki/hikkei/19-2": {
-      "outputSha256": "0c4dc929f5f8a6254fc1d2db06fff1273f3edd3271164ea5f24b7244cf29240d",
-      "verdict": "fail",
-      "reviewedAt": "2026-11-09T03:09:16.221Z",
-      "runId": "20261109T030512Z",
+      "outputSha256": "360b7d109c532e19f3287456240fb3470acd0691bcbc695fb92f82a8dac24f41",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-17T05:46:31.957Z",
+      "runId": "20261217T054537Z",
       "urls": [
-        "https://doboku-note.com/standards/kinki/hikkei/chapters/19-2"
+        "https://doboku-note.com/standards/kinki/hikkei/19-2"
       ],
       "findings": [
         {
-          "severity": "major",
+          "severity": "minor",
           "type": "figure",
-          "detail": "原本の標準図（A-3・A-4（p502-503相当）、B-1・B-2（p503）、C-1・C-2（p504）、E・F-1（p506）の配置図。保安施設の番号・距離・矢印・工事施工箇所）が画面に一切無く、表は『型名・条件・昼夜』の見出し1行だけが残っている（table-01〜06 すべて。原本画像と照合済み。06 は p506 の E型・F-1型）。注（1）〜（4）の図の注記も同様に欠けている。",
-          "shot": "table-01.png",
-          "sourcePage": 502
+          "detail": "切り出した標準図は原本の枠の上辺と左辺が欠けた形で出ている（D-2 は原本 p505 と内容一致）。図の中身は欠けておらず読める。図 01・03・05・06・08・12・13・15・17 も同様に枠の上辺が無いだけで、原本照合できたもの（p505・p508・p509）と内容は一致する。",
+          "shot": "figure-10.png",
+          "sourcePage": 505
         },
         {
-          "severity": "major",
-          "type": "markup",
-          "detail": "markup-01.png に表記法の文字『| G型 標準図 | 長期間の路側工事 | 夜間工事 ||---|---|---|』が段落として出ている（機械検査の markup 2件：区切り行と表の1行）。G型の表が表にならず記法の文字のまま読者に見える。",
-          "shot": "markup-01.png"
+          "severity": "minor",
+          "type": "figure",
+          "detail": "原本未照合（sourcePages が null）。画面だけで見ると A-1 型の図として自然に読める。figure-03・05・06・12・13 も原本未照合だが、画面上は図が入っており読める。",
+          "shot": "figure-01.png"
         }
       ],
-      "deterministic": [
-        {
-          "type": "markup",
-          "detail": "表記法: …必要に応じ交通誘導員を置くこと。 10 | G型 標準図 | 長期間の路側工事 | 夜間工事 ||---|---|---…",
-          "url": "/standards/kinki/hikkei/chapters/19-2"
-        },
-        {
-          "type": "markup",
-          "detail": "表記法（区切り行）: … | 長期間の路側工事 | 夜間工事 ||---|---|---| ↔ 左右にスクロールして表を読む 注（1）①及び…",
-          "url": "/standards/kinki/hikkei/chapters/19-2"
-        }
-      ],
-      "ticket": "DN-1053"
+      "deterministic": [],
+      "ticket": null
     },
     "kinki/hikkei/36-1": {
       "outputSha256": "1ad21cab3864c2f9c27e045036c00943a5fdc01b07b13e1595af28eed3eb661f",
