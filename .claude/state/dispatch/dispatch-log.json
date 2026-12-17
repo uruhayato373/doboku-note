@@ -14790,6 +14790,157 @@
         "ref": "tests/note-preview-roundtrip.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1053",
+      "at": "2026-12-17",
+      "task": "基準書 kinki/hikkei の 2 章が画面の目視判定で不合格（19-2・36-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "表-2の修正が本番へ反映された",
+      "verification": null,
+      "commit": "2cc222d248a4",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1053",
+      "at": "2026-12-17",
+      "task": "基準書 kinki/hikkei の 2 章が画面の目視判定で不合格（19-2・36-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "本番の36-1を撮り直し、別担当の目視判定で6表30行が原本と一致（重大な指摘0）。19-2は先に合格済みで、2章とも台帳にpassで記録した",
+      "commit": "2cc222d248a4",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/standards-visual-review.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1239",
+      "at": "2026-12-17",
+      "task": "総監 口述の立場の改訂版の公開（12/10）後に、ショート point-tachiba-1・point-tejun-2 の関連先を改訂版へ付け替える",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-11-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "改訂版は12/10に公開済み。2本のrelatedToを改訂版の行へ付け替え、check-video-contentは96件すべて合格",
+      "commit": "85bb1ffcda13",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "scripts/checks/check-video-content.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1451",
+      "at": "2026-12-17",
+      "task": "次回リリースの変更範囲と更新要否を確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "12/17に2cc222d24を本番へ反映。build・検査・本番の表示確認は合格し、反映直後の差は管理用の3ファイルだけ。次回もdeploy:mainの検査で反映可否を決める",
+      "commit": "85bb1ffcda13",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "doc",
+        "ref": ".claude/skills/deploy/SKILL.md"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-0912",
+      "at": "2026-12-17",
+      "task": "テーマ・悩みのハブ経由の教材の購入を何で測るかを決める（note の UTM 別販売の確認）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-28",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "noteの売上記録に流入元の欄が無いことを確認。ハブ経由の成果は教材の枠のクリックまでで測ると決め、EXP-044〜046の指標とも一致",
+      "commit": "85bb1ffcda13",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "doc",
+        "ref": "docs/strategy/13_分類の軸と回遊の配線2026-10.md"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-0532",
+      "at": "2026-12-17",
+      "task": "10/26 反映の 4 ページと 1 級の本文カード 2 本、主任技士の資格トップ・essay 先頭カードの効果を GSC・GA4 で比べて記録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-05",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "7行をGSCとGA4で前後比較。6行は判定保留、小論文ガイドの先頭カードは無料のもくじを残すと記録",
+      "commit": "85bb1ffcda13",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "doc",
+        "ref": "docs/reviews/2026-12-17-october-page-changes.md"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1458",
+      "at": "2026-12-17",
+      "task": "横断ビューの上位候補を日報で試すか決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "dropped",
+      "note": "毎日の定例（段5）が候補の選定と実行まで行うため、横断ビューの上位候補を日報で試す必要がなくなった（2026-12-17 運営者の判断）",
+      "verification": null,
+      "commit": "85bb1ffcda13",
+      "reopenWhen": "毎日の定例が止まったか、候補の通知だけを別に受け取りたくなったとき"
+    },
+    {
+      "id": "DN-1472",
+      "at": "2026-12-17",
+      "task": "サイト内を移動したあとのカードのクリックと表示が、GA4 で別のページに付く",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "修正は PR で提出。効果は本番の 7 日分の記録でしか確かめられない",
+      "verification": null,
+      "commit": "88c66b8d4818",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番反映の 8 日後に、pagePath と pageLocation の食い違いを数え直す"
+      }
     }
   ]
 }
