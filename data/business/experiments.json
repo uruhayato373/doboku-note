@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T00:39:26.856Z",
+  "updated_at": "2026-12-17T12:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -11052,6 +11052,11 @@
           "date": "2026-11-08T00:00:00.000Z",
           "action": "baseline",
           "summary": "週次レビュー W45: businessContext の変更前の GSC の値を baseline に記録（4 本目は事後に取り直す）。"
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "note",
+          "summary": "供用開始の題名・説明・書き出しを 2026-12-17 にもう一度直した（EXP-077・Issue 1939）。12/30 の判定では、このページの事後の値を次の本番反映より前に終わる集計（data/gsc/reports/2026-12-16.json の 11/16〜12/13: クリック 38・表示 2,202・1.7%・4.9 位）で固定し、反映後の値を混ぜない。"
         }
       ]
     },
@@ -12030,7 +12035,7 @@
       "title": "技術士一次 建設専門 R01〜R05 の過去問ページの解説を正答の理由だけにし、合本 PDF への導線を置く",
       "hypothesis": "過去問ページの流入は「試験名＋年度＋過去問／解説」の検索と繰り返しの利用で、解説の本文で来ていない（GSC 851 クリック中、論点語は 5）。建設専門の全選択肢の理由と要点は無料でどこにも無い。正答の理由だけを無料に残し、ほかの選択肢の理由と要点を合本 PDF に寄せれば、閲覧を大きく落とさずに合本・直前パックの売上か建設専門の Kindle の既読が増える",
       "target_metric": "対象（R01〜R05 建設専門）と比べる相手（R06・R07 建設専門）の GA4 セッションの比・合本（pe1-takuitsu-pdf）と直前パック（pe1-chokuzen-pack）の note 売上・Kindle d-03 の売上と既読・導線のクリック（note_cta_click の label pe1-takuitsu-pdf:<slug>-answer・placement answer）",
-      "target_delta": "本番反映から 28 日で、続ける＝セッションの比が基準 0.822 から 2 割以上落ちず（0.658 以上）、かつ合本・直前パックの売上か d-03 の売上・既読が基準より増える。戻す＝比が 3 割以上落ち（0.575 未満）、売上も増えない（src/config/answer-gate.json から slug を外すだけで戻る）。それ以外は期間を延ばして再計測",
+      "target_delta": "本番反映から 28 日で、続ける＝セッションの比が基準 0.822 から 2 割以上落ちず（0.658 以上）、かつ合本・直前パックの売上か d-03 の売上・既読が基準より増える。戻す＝比が 3 割以上落ち（0.575 未満）、売上も増えない（src/config/answer-gate.json から slug を外すだけで戻る）。それ以外は期間を延ばして再計測。【2026-12-17】URL で数え直した基準は 0.990。同じ割合で、続ける＝0.792 以上、戻す＝0.693 未満と読む（baseline.remeasuredByUrl）",
       "status": "running",
       "created_at": "2026-11-26",
       "started_at": "2026-11-26",
@@ -12066,7 +12071,31 @@
         "sessionRatio": 0.822,
         "noteSales": "合本 単品 0 件・直前パック 6 件（10/22〜11/18）",
         "kindleD03": "11 月の既読 ¥39・購入は 8 月だけ",
-        "note": "基準期間は試験（11/22）の直前で、反映後は試験直後の閑散期になる。絶対数ではなく対象と比べる相手の比で読む。AdSense のページ別は 11/23 に GA4 とつないだばかりで基準が無い。欠測は 0 と扱わない。R01 再試験は合本に無いので対象から外した（PR #1763）"
+        "note": "基準期間は試験（11/22）の直前で、反映後は試験直後の閑散期になる。絶対数ではなく対象と比べる相手の比で読む。AdSense のページ別は 11/23 に GA4 とつないだばかりで基準が無い。欠測は 0 と扱わない。R01 再試験は合本に無いので対象から外した（PR #1763）",
+        "remeasuredByUrl": {
+          "measured_at": "2026-12-17",
+          "period": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-19"
+          },
+          "sessionsTarget": 1101,
+          "sessionsTargetByYear": {
+            "r01": 96,
+            "r02": 144,
+            "r03": 288,
+            "r04": 251,
+            "r05": 322
+          },
+          "sessionsControl": 1112,
+          "sessionsControlByYear": {
+            "r06": 426,
+            "r07": 686
+          },
+          "sessionRatio": 0.99,
+          "continueAtOrAbove": 0.792,
+          "revertBelow": 0.693,
+          "note": "GA4 の pagePath が入口のページのまま記録されていたため、同じ期間を URL（pageLocation）で数え直した（DN-1472・DN-1473）。旧い数え方では元の基準値を再現できた"
+        }
       },
       "pending_user_actions": [],
       "history": [
@@ -12087,6 +12116,11 @@
             "at": "2026-11-26",
             "run": "https://github.com/uruhayato373/doboku-note/actions/runs/45800784056"
           }
+        },
+        {
+          "at": "2026-12-17T10:34:06.690Z",
+          "event": "baseline-remeasured",
+          "summary": "基準のセッションの比を 0.822 から 0.990 へ取り直した。続ける・戻すの割合（2 割・3 割）は変えず、境目は 0.792 と 0.693 になる。売上の基準は変わらない"
         }
       ]
     },
@@ -12128,7 +12162,24 @@
           "impressions": 1491,
           "clicks": 50
         },
-        "note": "基準期間は試験（11/22）の前で、反映後は年末の閑散期に入る。絶対数より、セッションあたりの比で読む。関連ツールの基準はサイト全体の値（実務記事だけの内訳は無い）"
+        "note": "基準期間は試験（11/22）の前で、反映後は年末の閑散期に入る。絶対数より、セッションあたりの比で読む。関連ツールの基準はサイト全体の値（実務記事だけの内訳は無い）",
+        "remeasuredByUrl": {
+          "measured_at": "2026-12-17",
+          "period": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-19"
+          },
+          "sessions": 4352,
+          "pagesPerSession": 1.016,
+          "bridgeImpressions": 1129,
+          "bridgeClicks": 8,
+          "bridgeImpressionsPerSession": 0.259,
+          "internalNavClicks": 128,
+          "internalNavClicksPer100Sessions": 2.94,
+          "affiliateImpressions": 6339,
+          "affiliateClicks": 1,
+          "note": "GA4 の pagePath が入口のページのまま記録されていたため、同じ期間を URL（pageLocation）で数え直した（DN-1472・DN-1473）。旧い数え方では元の基準値を再現できた"
+        }
       },
       "pending_user_actions": [],
       "history": [
@@ -12149,6 +12200,11 @@
             "at": "2026-11-26",
             "run": "https://github.com/uruhayato373/doboku-note/actions/runs/45827882669"
           }
+        },
+        {
+          "at": "2026-12-17T10:34:06.690Z",
+          "event": "baseline-remeasured",
+          "summary": "基準を取り直した。橋渡しの表示はセッションあたり 0.254 → 0.259、回遊のクリックは 100 セッションあたり 3.35 → 2.94。目標値（0.4・4）と続けない基準は変えない"
         }
       ]
     },
@@ -12335,7 +12391,14 @@
         "2026-12-04 21:08 JST に本番反映（main 54879fb99・deploy run 47331447177）。本番の過去問ページで本文のバナー 0・転職記事は残ることを確認。running にし、判定は反映から 28 日の 2027-01-01"
       ],
       "updated_at": "2026-12-04T20:26:43.365Z",
-      "started_at": "2026-12-04"
+      "started_at": "2026-12-04",
+      "history": [
+        {
+          "at": "2026-12-17T10:34:06.690Z",
+          "event": "baseline-note",
+          "summary": "過去問系の閲覧と収益はページ別の GA4 で読む。2026-12-17 以前に CI が保存した page-adsense は pagePath の数え方なので、反映前の基準は DN-1473 のあとに同じ期間を取り直した値を使う。基準値そのものはまだ取り直していない"
+        }
+      ]
     },
     {
       "id": "EXP-072",
@@ -12434,6 +12497,11 @@
           "date": "2026-12-08T02:00:00.000Z",
           "action": "start",
           "summary": "DN-1114 の処置として記録。3 本は 2026-12-08 の本番 337a6dfbe、RCCM は同日の 589e2ddf6 で反映。"
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "note",
+          "summary": "construction-inspection-types は題名と説明を変えず、書き出しだけを既済部分検査の定義から始める形に直した（2026-12-17・Issue 1939）。1/12 の判定では、このページの事後窓の途中から書き出しの変更が重なることを併せて読む。"
         }
       ]
     },
@@ -12554,6 +12622,49 @@
           "date": "2026-12-10T10:00:00.000Z",
           "action": "start",
           "summary": "GSC の資格トップの比較から記録。PR #1916（develop 向け）。本番反映は次の deploy で、判定日はその 28 日後＋遅れ 7 日を見込んで 2027-01-21。"
+        }
+      ]
+    },
+    {
+      "id": "EXP-077",
+      "title": "供用開始・型枠の脱型強度の 2 本で、題名と書き出しを答えから始め、クリック率を上げる",
+      "hypothesis": "5〜6 位に居ながらクリックが少ないのは、題名と書き出しが検索語（供用開始とは・脱型強度）の答えを先に見せていないため",
+      "target_metric": "2 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
+      "target_delta": "2 ページ合計のクリックが 1.5 倍。どちらかの順位が 3 位以上下がったら、そのページの題名を戻す",
+      "status": "proposed",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17T12:00:00.000Z",
+      "actions": [
+        "service-commencement: seoTitle を「供用開始とは？意味と手続き｜…」に、説明と書き出しを定義から始める形に変更",
+        "formwork-removal-timing: seoTitle を「コンクリートの脱型強度は3.5・5.0・14.0N/mm²｜…」に、説明と書き出しを 3 つの値から始める形に変更",
+        "資格ページなどから内部リンクを追加（供用開始 2 本・型枠 2 本）。広告の配置は変えない"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-17",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-16.json の 2026-11-16〜12-13（ページ別）: service-commencement クリック 38・表示 2,202・CTR 1.7%・4.9 位 / formwork-removal-timing 39・1,380・2.8%・5.9 位。合計 クリック 77・表示 3,582。検索語別（11/15〜12/12）: 「供用開始とは」3・545・4.4 位、「供用開始」1・326・4.6 位、「コンクリート標準 示方書 型枠脱型強度」1・45・4.1 位、「脱型強度」0・35・3.3 位"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/practice/service-commencement",
+            "/practice/formwork-removal-timing"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 1500
+      },
+      "history": [
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "propose",
+          "summary": "Issue 1939（Muse の週次提案）から記録。本番反映の日に started_at と next_check_date を入れて running にする。年末年始は検索が減るので、2 週間後の比較は途中経過とし、クリック率と順位を主に読む。"
         }
       ]
     }

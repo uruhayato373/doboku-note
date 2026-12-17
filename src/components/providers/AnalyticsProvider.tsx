@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
+import { BODY_LINK_CLICK_EVENT, bodyLinkOf } from "@/lib/body-link.mjs";
 import { noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
 import {
   PRODUCT_CLICK_EVENT,
@@ -85,7 +86,12 @@ export default function AnalyticsProvider() {
       if (!anchor) return;
       const el = start?.closest?.("[data-cta]") as HTMLElement | null;
       const kind = el?.dataset.cta;
-      if (!el || !kind) return;
+      if (!el || !kind) {
+        // どの面にも属さない記事本文のサイト内リンク（DN-1476）。internal_nav_click に混ぜると回遊の実験の前後比較が崩れるので分ける。
+        const link = bodyLinkOf(anchor, window.location);
+        if (link) gtag.event({ action: BODY_LINK_CLICK_EVENT, category: "body-link", label: link.path, params: { cta_placement: link.placement } });
+        return;
+      }
       const action = ACTION[kind];
       const category = CATEGORY[kind];
       if (!action || !category) return;
