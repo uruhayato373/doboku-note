@@ -35,7 +35,7 @@ import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
 import { datasetPath } from "../lib/datasets.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 import { loadLocalEnv } from "../lib/local-env.mjs";
-import { SPAM_REFERRAL_SOURCES } from "../lib/ga4-client.mjs";
+import { SPAM_REFERRAL_SOURCES, runPageReport } from "../lib/ga4-client.mjs";
 
 loadLocalEnv();
 
@@ -255,9 +255,10 @@ async function fetchGa4(client, propertyId, opts) {
     request.dimensionFilter = { andGroup: { expressions: andFilters } };
   }
 
-  const [response] = await client.runReport(request);
+  // ページ別は全件を URL で数えてから上位を切る（runPageReport）
+  const response = dimensionName === 'pagePath' ? await runPageReport(client, request) : (await client.runReport(request))[0];
 
-  const rows = (response.rows || []).map((row) => {
+  const rows = (response.rows || []).slice(0, opts.limit).map((row) => {
     const out = {
       [opts.dimension]: row.dimensionValues?.[0]?.value || "",
     };

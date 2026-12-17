@@ -35,7 +35,8 @@ export function specErrors(spec) {
   return e;
 }
 
-export const specHash = (spec) => createHash('sha256').update(JSON.stringify(spec)).digest('hex').slice(0, 12);
+/** ページ別のイベントは 2026-12 に URL で数える形へ変えた（DN-1473）。数え方もハッシュに入れ、基準値ごと測り直させる。 */
+export const specHash = (spec) => createHash('sha256').update(JSON.stringify(spec.metric?.startsWith('ga4.event:') ? { ...spec, pageBy: 'url' } : spec)).digest('hex').slice(0, 12);
 
 /**
  * 前後の窓。post は anchor + lagDays から postDays 日。GSC 確定前（今日−4 日より後）は測らないので

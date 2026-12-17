@@ -14943,6 +14943,26 @@
       }
     },
     {
+      "id": "DN-1473",
+      "at": "2026-12-17",
+      "task": "ページ別の GA4 集計を URL（pageLocation）で数え直し、計測の修正日をまたぐ比較をそろえる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "旧い数え方で記録済みの基準値を再現したうえで URL の値に取り直した。EXP-067・068 は基準を更新、EXP-071 は未取り直しと記録。直近4週と11月の事業記録も取り直した",
+      "commit": "6ac2644ac138",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/ga4-page-report.test.mjs"
+      },
+      "plan": null
+    },
+    {
       "id": "DN-1464",
       "at": "2026-12-17",
       "task": "Instagram と Facebook ページの再リンク後、W1〜W4 の予約を照合し W5 を予約する",
