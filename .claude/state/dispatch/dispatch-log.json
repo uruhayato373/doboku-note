@@ -14694,6 +14694,26 @@
         "待ち": "承認",
         "再開": "PR のマージを運営者が承認し、本体の checkout を更新したとき（確認 2026-12-19）"
       }
+    },
+    {
+      "id": "DN-1262",
+      "at": "2026-12-17",
+      "task": "note の売上の取り込みで、公開中の記事が商品 ID を持たない（article:unknown-…）まま記録される",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-21",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "12/7の修正（コミット483892343）で、公開中の記事の題名から商品を引けない売上は記録せず止まる。関連テスト86件が合格。修正後の最初の土曜の収集（12/12）で、商品を特定できない記録は417行中0件。",
+      "commit": "4d8e923f96a5",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/sales-normalize.test.mjs"
+      },
+      "plan": null
     }
   ]
 }

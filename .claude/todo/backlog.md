@@ -1074,18 +1074,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **進み（2026-11-24）**: 今は入れないと判断した。x-own-metrics が使う twitter CLI の認証先が投稿用の @doboku373 になっている件（DN-1034・X ポリシー §11.7 と違う）が先で、`npm run auth:status` の X も blocked。このまま土曜の収集に自動で入れると、投稿用のアカウントで毎週読みに行くことになる。DN-1034 で運営者の個人アカウントへ認証し直した後に、scripts/lib/weekly-collect-plan.mjs へ段を足し、tests/weekly-collect-plan.test.mjs の『SNS の段は無い』の検査を直す（後段の X の段として x-own-metrics → registry -- reconcile-x --commit）。
 
-### [DN-1262] note の売上の取り込みで、公開中の記事が商品 ID を持たない（article:unknown-…）まま記録される
-タグ: [領域:管理] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-21]
-
-優先見積: 収益3 工数2 売上が商品に結びつかず手直しが3回続いた。原因は取り込みの1経路
-
-**起点**: 2026-11-21 の土曜の収集で、11/15 に売れたコンクリート主任技士の小論文 2 件（ゼネコン土木施工の生産性向上・DX と環境負荷低減）が article:unknown-20261115-0/1 のまま data/note/sales.json に入り、sales-attribution の実データのテストが CI で落ちた（PR #1695 の CI が赤）。記事の utmCampaign（cce-reiwa-civil-contractor-productivity・-environment）から手で直した（77247505c）。同じ手直しは 11/14 にも 2 件（93290b877・11/5 と 11/13 の売上）あり、今回で 3 回目。
-
-**やること**: note の売上を取り込む処理（note-sales の段・record-sales）が、題名から記事の productId を引けない理由を確かめる（note-published.json に該当の記事と utmCampaign はある）。引けない売上は unknown で書かず、その段を理由つきで止めるか、題名と utmCampaign の対応で引けるようにする。
-
-**完了条件**: 公開中の記事の売上が unknown で記録されないことをテストで確かめる。次の土曜の収集で sales.json に article:unknown- が増えない。
-
-**進み（2026-11-24）**: 原因を確かめた。売上の取り込み（scripts/note/note-sales-fetch.mjs → scripts/lib/sales-normalize.mjs の resolveSaleEntry）は、既存の記録の題名・手当表（SINGLE_ARTICLE_TITLE_RULES）・想定工事バンク・マガジンのカタログの順に引き、公開中の記事の台帳（.claude/state/note-published.json）は見ていない。題名は note-published.json と完全に一致する（11/15 の 2 件とも）。ただし題名から productId を決める規則が無い: 『article:<utmCampaign>』は売上の記録と 9 件一致・29 件不一致（civil-1-keiken-pack-24 と utm civil1-keiken-pack-koji24 など）で、使えば初めて売れた記事に誤った id を付ける。決めること（運営者か次の担当）: (1) 記事の frontmatter に売上の productId（例 salesProductId）を持たせて取り込みがそれを引く、(2) 初めて売れた記事は unknown のまま入れず、記事のパスを添えて段を止める、のどちらにするか。(1) なら公開の手順（note-unpublished の点検）に欄の必須を足す。
 
 
 ### [DN-1246] エージェント再編の 4 週間後に起動回数を前後で比べ、新設の役の形を直す
