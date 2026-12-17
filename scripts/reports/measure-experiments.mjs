@@ -30,7 +30,7 @@ import { writeDataset } from '../lib/dataset-write.mjs';
 import { latestReport } from '../lib/metric-reports.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { recordAffiliateExperimentMeasurements } from '../lib/affiliate-experiment-report.mjs';
-import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll } from '../lib/ga4-client.mjs';
+import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll, runPageReport } from '../lib/ga4-client.mjs';
 import { getAuth, fetchSearchAnalytics } from '../fetch-gsc-data/fetch-gsc-data.mjs';
 
 loadLocalEnv();
@@ -51,7 +51,7 @@ async function ga4Value(ga4, spec, windows) {
       filters.push({ filter: { fieldName: 'sessionDefaultChannelGroup', stringFilter: { matchType: 'EXACT', value: 'Organic Search' } } });
     }
   }
-  const report = await runReportAll(ga4.client, {
+  const report = await (event ? runPageReport : runReportAll)(ga4.client, {
     property: ga4.property,
     dateRanges: ranges.map(({ startDate, endDate, name }) => ({ startDate, endDate, name })),
     dimensions: [{ name: event ? 'pagePath' : 'landingPage' }],

@@ -12,6 +12,7 @@ import { REPO_ROOT as root } from '../lib/repository-paths.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { campaignClickTotals } from '../lib/metric-status.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
+import { pageFilter } from '../lib/ga4-client.mjs';
 
 /** sessionCampaignName 別の note_cta_click の行の上限。これに届いたら打ち切りの疑いで値を載せない */
 const CAMPAIGN_ROW_LIMIT = 10000;
@@ -45,11 +46,11 @@ async function run() {
   for (const { period } of due) {
     for (const qualification of ['all', ...c.qualifications.map(q => q.id)]) {
       const expressions = [field('country', 'Japan'), field('sessionDefaultChannelGroup', 'Organic Search')];
-      if (qualification !== 'all') expressions.push(field('pagePath', `/exam/${qualification}/`, 'BEGINS_WITH'));
+      if (qualification !== 'all') expressions.push(pageFilter(`/exam/${qualification}/`, { prefix: true }));
       const [users] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'activeUsers' }], dimensionFilter: { andGroup: { expressions } } });
       const values = { organicUsers: Number(users.rows?.[0]?.metricValues?.[0]?.value ?? 0) };
       const eventExpressions = [field('country', 'Japan'), { filter: { fieldName: 'eventName', inListFilter: { values: ['note_cta_click', 'quiz_start', 'quiz_complete'] } } }];
-      if (qualification !== 'all') eventExpressions.push(qualification === 'civil-construction-1' ? { orGroup: { expressions: [field('pagePath', `/exam/${qualification}/`, 'BEGINS_WITH'), field('pagePath', '/tools/kakomon-quiz')] } } : field('pagePath', `/exam/${qualification}/`, 'BEGINS_WITH'));
+      if (qualification !== 'all') eventExpressions.push(qualification === 'civil-construction-1' ? { orGroup: { expressions: [pageFilter(`/exam/${qualification}/`, { prefix: true }), pageFilter('/tools/kakomon-quiz')] } } : pageFilter(`/exam/${qualification}/`, { prefix: true }));
       const [events] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], dimensions: [{ name: 'eventName' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { andGroup: { expressions: eventExpressions } } });
       values.noteCtaClicks = Number(events.rows?.find(r => r.dimensionValues?.[0]?.value === 'note_cta_click')?.metricValues?.[0]?.value ?? 0);
       if (['all','civil-construction-1'].includes(qualification)) for (const [event, metric] of [['quiz_start','quizStarts'],['quiz_complete','quizCompletions']]) values[metric] = Number(events.rows?.find(r => r.dimensionValues?.[0]?.value === event)?.metricValues?.[0]?.value ?? 0);
@@ -76,7 +77,7 @@ async function run() {
       }
       // AdSense の推定収益（GA4 にリンクした日以降の期間だけ）。収益は日本以外の閲覧からも入るので国で絞らない
       if (period.startDate >= ADSENSE_LINKED_FROM) {
-        const [ads] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'totalAdRevenue' }, { name: 'publisherAdImpressions' }], ...(qualification === 'all' ? {} : { dimensionFilter: field('pagePath', `/exam/${qualification}/`, 'BEGINS_WITH') }) });
+        const [ads] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'totalAdRevenue' }, { name: 'publisherAdImpressions' }], ...(qualification === 'all' ? {} : { dimensionFilter: pageFilter(`/exam/${qualification}/`, { prefix: true }) }) });
         const adImpressions = Number(ads.rows?.[0]?.metricValues?.[1]?.value ?? 0);
         // 広告の表示が 0 回なら、リンクが外れたか権限が消えた疑い。0 円を記録せず欠測にする（欠測を 0 に変換しない）
         // GA4 は円でも小数（例 2787.238415）を返す。記録は整数の円しか受けないので四捨五入する（小数のままだと記録全体が拒否され、その週の計測がすべて失われる）
@@ -84,7 +85,7 @@ async function run() {
         else console.log(`[business-metrics] ${qualification} ${period.startDate}〜${period.endDate}: 広告の表示 0 回。AdSense 収益は欠測として載せない（GA4 とのリンクを確かめる）`);
       }
       const limited = campaignLimited || users.metadata?.subjectToThresholding || events.metadata?.subjectToThresholding || social.some((r) => r.metadata?.subjectToThresholding) || users.metadata?.samplingMetadatas?.length || events.metadata?.samplingMetadatas?.length || social.some((r) => r.metadata?.samplingMetadatas?.length);
-      pending.push({ kind: 'measurement', qualification, period, channel: 'GA4', subject: 'aggregate', coverage: limited ? 'partial' : 'complete', source: 'GA4 Data API properties/419382901・日本。自然検索人数は期間全体。資格別は正規URL配下、演習は1級土木ツールを含む。X・動画の教材クリックは全体のみ（sessionCampaignName 別の note_cta_click を campaignNames の集合で合計・該当の行が無ければ値を載せない）。AdSense 推定収益は国で絞らず、GA4 とのリンク（2026-11-23）以降に始まり広告の表示が 1 回以上ある期間だけ載せる。', values });
+      pending.push({ kind: 'measurement', qualification, period, channel: 'GA4', subject: 'aggregate', coverage: limited ? 'partial' : 'complete', source: 'GA4 Data API properties/419382901・日本。自然検索人数は期間全体。資格別は正規URL配下（2026-12-17 から URL＝pageLocation で数える）、演習は1級土木ツールを含む。X・動画の教材クリックは全体のみ（sessionCampaignName 別の note_cta_click を campaignNames の集合で合計・該当の行が無ければ値を載せない）。AdSense 推定収益は国で絞らず、GA4 とのリンク（2026-11-23）以降に始まり広告の表示が 1 回以上ある期間だけ載せる。', values });
       const filters = [{ dimension: 'country', operator: 'equals', expression: 'jpn' }];
       if (qualification !== 'all') filters.push({ dimension: 'page', operator: 'includingRegex', expression: `^${escapeRegExp(SITE_ORIGIN)}/exam/${qualification}/` });
       const aggregationType = qualification === 'all' ? 'byProperty' : 'auto';

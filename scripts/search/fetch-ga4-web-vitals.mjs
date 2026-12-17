@@ -20,7 +20,7 @@ import { writeFileSync, mkdirSync, existsSync } from "fs";
 import { dirname } from "path";
 import { loadLocalEnv } from "../lib/local-env.mjs";
 import { getDaysRange } from "../lib/ga4-snapshot.mjs";
-import { ga4FromEnv, japanFilter, runReportAll, isLimited } from "../lib/ga4-client.mjs";
+import { ga4FromEnv, japanFilter, runPageReport, isLimited } from "../lib/ga4-client.mjs";
 import { summarize } from "../lib/web-vitals-rum.mjs";
 import { datasetPath } from "../lib/datasets.mjs";
 import { todayJst } from "../lib/jst-date.mjs";
@@ -55,7 +55,7 @@ async function fetchRows(opts) {
       andGroup: { expressions: [{ filter: { fieldName: "eventName", stringFilter: { value: "web_vitals" } } }, japanFilter()] },
     },
   };
-  const report = await runReportAll(client, request);
+  const report = await runPageReport(client, request);
   const rows = report.rows.map((r) => ({
     path: r.dimensionValues[0].value,
     device: r.dimensionValues[1].value,
