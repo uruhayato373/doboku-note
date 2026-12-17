@@ -14961,6 +14961,44 @@
         "ref": "tests/ga4-page-report.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1464",
+      "at": "2026-12-17",
+      "task": "Instagram と Facebook ページの再リンク後、W1〜W4 の予約を照合し W5 を予約する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "ba12fc7ffc38e0a962a18731",
+      "outcome": "resumed",
+      "note": "2026-12-17 運営者が再リンクし、Business Suite で dobokunotecom を選べることを試し運転で確認",
+      "verification": null,
+      "commit": "fd12fae28b38",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1464",
+      "at": "2026-12-17",
+      "task": "Instagram と Facebook ページの再リンク後、W1〜W4 の予約を照合し W5 を予約する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "ba12fc7ffc38e0a962a18731",
+      "outcome": "done",
+      "note": "",
+      "verification": "W1カルーセルは12/15 20:30に公開済み。W1リール〜W4の7本とW5の2本（1/12・1/14 20:30）は verify-planner がすべて pass:true、台帳も scheduled で一致",
+      "commit": "fd12fae28b38",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "Meta側のリンク切れで自作コードの不具合ではない。予約スクリプトは投稿先を選べないと予約前に止まる"
+      },
+      "plan": null
     }
   ]
 }
