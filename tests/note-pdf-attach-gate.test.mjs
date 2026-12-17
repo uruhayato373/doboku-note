@@ -112,6 +112,6 @@ test('note-attach-file は境界を原稿の paidBoundary から引き、既定�
   const src = readFileSync(join(REPO_ROOT, 'scripts/note/note-attach-file.mjs'), 'utf8');
   assert.match(src, /findArticleForNote\(fileAbs, NOTE\)/);
   assert.match(src, /resolvePaidBoundary\(\{ cli: getArg\('--boundary-regex'\) \|\| '', paidBoundary:/);
-  assert.match(src, /boundaryVerdict\(seq, BOUNDARY\)/);
+  assert.match(src, /boundaryVerdict\(seq, BOUNDARY, \{ freeAttachments:/);
   assert.doesNotMatch(src, /getArg\('--boundary-regex'\) \|\| '試験問題/);
 });

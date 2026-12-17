@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import matter from 'gray-matter';
 import { buildPreview, scanPreviewLeaks } from '../scripts/lib/note-preview-build.mjs';
 import { previewIssue } from '../scripts/lib/note-preview-guard.mjs';
-import { boundaryVerdict, pdfAttachmentGate } from '../scripts/lib/note-paid-boundary.mjs';
+import { boundaryVerdict, freeAttachmentNames, pdfAttachmentGate, readBoundarySeq } from '../scripts/lib/note-paid-boundary.mjs';
 import { notePublishGaps } from '../scripts/lib/note-publication-state.mjs';
 import { classifySync } from '../scripts/lib/note-sync-plan.mjs';
 import { parseNoteArticle } from '../scripts/lib/note-frontmatter.mjs';
@@ -95,10 +95,38 @@ test('購入境界: ラインが境界見出しの直前なら合格、本文や
   assert.equal(boundaryVerdict([free, head], BOUNDARY).boundaryBeforeExam, false);
 });
 
-test('既知の穴: boundaryVerdict はラインより前に出た付録（有料側の要素）を判定しない', () => {
-  const seq = [{ tag: 'P', text: '付録の配布シート（有料側のはず）' }, { tag: 'P', text: 'このラインより先を有料にする' }, { tag: 'H2', text: BOUNDARY }];
-  // 付録がラインの前にあっても合格を返す。直すなら boundaryVerdict 側（別カード）。この行が落ちたら穴が塞がったので期待を反転する
-  assert.equal(boundaryVerdict(seq, BOUNDARY).boundaryBeforeExam, true);
+test('有料の付録がラインより前にあれば止め、有料側にあるものと無料で配ると書いたものは通す（DN-1461）', () => {
+  const file = { tag: 'FILE', text: '配布シート.pdf' };
+  const free = { tag: 'P', text: '無料の本文' };
+  const line = { tag: 'BUTTON', text: 'このラインより先を有料にする' };
+  const head = { tag: 'H2', text: BOUNDARY };
+  const leaked = boundaryVerdict([file, free, line, head], BOUNDARY);
+  assert.equal(leaked.boundaryBeforeExam, false);
+  assert.deepEqual(leaked.leakedFiles, ['配布シート.pdf']);
+  assert.equal(boundaryVerdict([free, line, head, file], BOUNDARY).boundaryBeforeExam, true);
+  const raw = '---\nfreeAttachments: "見本.pdf、配布シート.pdf"\n---\n';
+  assert.equal(boundaryVerdict([file, free, line, head], BOUNDARY, { freeAttachments: freeAttachmentNames(raw) }).boundaryBeforeExam, true);
+  assert.equal(boundaryVerdict([{ tag: 'FILE', text: '別の付録.pdf' }, line, head], BOUNDARY, { freeAttachments: freeAttachmentNames(raw) }).boundaryBeforeExam, false);
+});
+
+test('有料エリア画面の読み取り: 添付のカードを 1 件ずつ拾い、PDF へのリンクカードと入れ子は数えない（DN-1461）', () => {
+  const el = (tagName, innerText, parent = null) => {
+    const card = ['FIGURE', 'A'].includes(tagName);
+    const node = { tagName, innerText, parentElement: parent, matches: () => card, closest: () => (card ? node : parent?.closest() ?? null) };
+    return node;
+  };
+  const figure = el('FIGURE', '配布シート.pdf 1.2MB');
+  const all = [el('H1', '題'), figure, el('A', '配布シート.pdf 1.2MB', figure), el('FIGURE', '出典 https://example.go.jp/a.pdf'),
+    el('BUTTON', 'このラインより先を有料にする'), el('H2', BOUNDARY)];
+  const saved = globalThis.document;
+  globalThis.document = { querySelectorAll: () => all };
+  try {
+    const seq = readBoundarySeq();
+    assert.deepEqual(seq.map((el) => el.tag), ['H1', 'FILE', 'BUTTON', 'H2']);
+    assert.deepEqual(boundaryVerdict(seq, BOUNDARY).leakedFiles, ['配布シート.pdf']);
+  } finally {
+    globalThis.document = saved;
+  }
 });
 
 test('添付: 必要数不足・数えられないは不合格', () => {

@@ -11,6 +11,16 @@ function replace(path, text) {
   renameSync(temp, path);
 }
 
+/** 別の worktree で担当中の { root, id, owner, session }。予約の写しでなく、各 worktree の台帳の実体と合うものだけ返す。 */
+export function otherOwners(root, common) {
+  const registry = join(common, 'dn-backlog-owners.json');
+  return (existsSync(registry) ? JSON.parse(read(registry)) : []).filter(r => {
+    const path = join(r.root, CLAIMS_PATH);
+    return r.root !== root && existsSync(path) && parseClaimsStore(read(path)).claims.some(c =>
+      c.id === r.id && c.owner === r.owner && c.session === r.session);
+  });
+}
+
 // 同じ Git を共有する worktree 間で未コミットの担当も予約する。
 // 放棄した worktree の予約は、台帳の実体と突き合わせて次の更新で外す。
 export function transact({ root, common, paths, validate }, op, id, args) {
@@ -21,11 +31,7 @@ export function transact({ root, common, paths, validate }, op, id, args) {
     const before = Object.fromEntries(Object.entries(paths).map(([k, path]) => [k, read(path)]));
     const claims = parseClaimsStore(before.claims);
     const dispatch = JSON.parse(before.dispatch);
-    const others = (existsSync(registry) ? JSON.parse(read(registry)) : []).filter(r => {
-      const path = join(r.root, CLAIMS_PATH);
-      return r.root !== root && existsSync(path) && parseClaimsStore(read(path)).claims.some(c =>
-        c.id === r.id && c.owner === r.owner && c.session === r.session);
-    });
+    const others = otherOwners(root, common);
     if (others.some(r => r.id === id || r.id === args.into)) throw new Error('別の worktree で担当中です');
     const activeCount = new Set([...others, ...claims.claims].map(c => c.id)).size;
     const state = { ...before, claims, dispatch };
