@@ -14554,6 +14554,42 @@
         "待ち": "観測",
         "再開": "受注2〜3件の実測工数がそろったとき（確認 2027-01-29）"
       }
+    },
+    {
+      "id": "DN-1470",
+      "at": "2026-12-17",
+      "task": "AdSense の自動広告が全ページのヘッダーの中に入り、本文を約300px押し下げる（CLS 0.21）",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "原因は特定済み。管理画面の設定は広告収益に関わり、運営者のアカウントでしか変えられない",
+      "verification": null,
+      "commit": "ef11ad77ca62",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者がAdSenseの自動広告でヘッダーを除外エリアに設定したとき（確認 2026-12-19）"
+      }
+    },
+    {
+      "id": "DN-1471",
+      "at": "2026-12-17",
+      "task": "Cloudflare の設定の監視が、増えた3項目（ボット対策）を知らせたまま処理されていない",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "3項目はCloudflareが返す項目の追加で、値は管理用robots.txtがtrue、AIと巡回の保護はdisabled。変更された証拠はない。別にPerplexityBotとPerplexity-Userが403で、2026-10-11の許可の決定と食い違う。記録はrobots-ai-crawler-decision.md",
+      "verification": null,
+      "commit": "ef11ad77ca62",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者がCloudflareのSecurity EventsでPerplexityの403の規則を確かめ、許可するかと管理用robots.txtを切るかを決めたとき（確認 2026-12-26）"
+      }
     }
   ]
 }
