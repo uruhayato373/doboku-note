@@ -13506,6 +13506,26 @@
       "commit": "a9106a963ed7",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1466",
+      "at": "2026-12-17",
+      "task": "リンク集の測量士・測量士補だけ、もくじの画像が出ないのを直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "画像を slug で引くように直し、もくじを持つ資格の画像の有無を見るテストを追加。本番の /links で確認",
+      "verification": "node --test tests/learning-catalog.test.mjs",
+      "commit": "521adcbc5487",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/learning-catalog.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
