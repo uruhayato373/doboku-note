@@ -14714,6 +14714,82 @@
         "ref": "tests/sales-normalize.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1467",
+      "at": "2026-12-17",
+      "task": "note の同期中に GSC 登録ジョブが作業用コピーを巻き戻し、台帳の記録が消えるのを直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "PR 1971をマージし、本体のcheckoutも更新した",
+      "verification": null,
+      "commit": "9f196c7d7b82",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1467",
+      "at": "2026-12-17",
+      "task": "note の同期中に GSC 登録ジョブが作業用コピーを巻き戻し、台帳の記録が消えるのを直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "同期中に起動しても未コミットの台帳が残ることを隔離した回帰テストで確認。PR 1971をマージし、launchdが使う本体のcheckoutも更新した",
+      "commit": "9f196c7d7b82",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/gsc-indexing-daily.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1461",
+      "at": "2026-12-17",
+      "task": "有料の付録が有料ラインより前にある状態を、公開の前に止める",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "PR 1971をマージした",
+      "verification": null,
+      "commit": "9f196c7d7b82",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1461",
+      "at": "2026-12-17",
+      "task": "有料の付録が有料ラインより前にある状態を、公開の前に止める",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "ラインより前の有料の付録で止まり、無料配布と書いた添付は通ることをテストで確認。実際のnote画面での確認はDN-1357へ引き継いだ",
+      "commit": "9f196c7d7b82",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-preview-roundtrip.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
