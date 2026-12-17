@@ -64,6 +64,14 @@
       "chapters": 1,
       "pass": 1,
       "fail": 0
+    },
+    {
+      "runId": "20261217T080539Z",
+      "at": "2026-12-17T08:06:27.757Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 1,
+      "fail": 0
     }
   ],
   "chapters": {
@@ -778,31 +786,24 @@
       "ticket": null
     },
     "kinki/hikkei/36-1": {
-      "outputSha256": "1ad21cab3864c2f9c27e045036c00943a5fdc01b07b13e1595af28eed3eb661f",
-      "verdict": "fail",
-      "reviewedAt": "2026-11-09T06:05:53.556Z",
-      "runId": "20261109T060218Z",
+      "outputSha256": "1768aca12e4b85298553eb58ad7381fbea9b40e73a6becc8df4dd158857a164a",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-17T08:06:27.757Z",
+      "runId": "20261217T080539Z",
       "urls": [
-        "http://localhost:3025/standards/kinki/hikkei/chapters/36-1"
+        "https://doboku-note.com/standards/kinki/hikkei/36-1"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "table",
-          "detail": "表-2 の試料内容と数量の行がずれている。原本ではストレートAs=4kg入り(3缶)、①プレミックス=4kg入り(3缶)、②プラントミックス=2kg、再生用添加剤=1ℓ、冷骨材=150kg。画面は左列に「供試体作製用」を含む 8 行、右列は 5 値を上から詰めており、①プレミックスの横に 1ℓ、②プラントミックスの横に 150kg、再生用添加剤・冷骨材の横が空になる。供試体作製用は原本では縦書きの行見出し。",
-          "shot": "table-02.png",
-          "sourcePage": 723
-        },
-        {
           "severity": "minor",
-          "type": "table",
-          "detail": "表-5 は横に広く、章ページ（page-03）では右端の舗設時・持込み数量の列が切れて横スクロールになる。値は原本と一致。",
-          "shot": "table-05.png",
-          "sourcePage": 724
+          "type": "other",
+          "detail": "原本の様式は交通区分の右に該当欄(〇印記入の空欄)の罫があるが、画面では「該当欄に〇印」の文言で表現。内容は読み取れる。",
+          "shot": "table-06.png",
+          "sourcePage": 725
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1056"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/1-1": {
       "outputSha256": "851ef521e5bd18ec526963a177d923ddcc2bcab98259c5bd67a197ecb505102f",

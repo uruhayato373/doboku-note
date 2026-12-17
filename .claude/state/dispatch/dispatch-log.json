@@ -14790,6 +14790,44 @@
         "ref": "tests/note-preview-roundtrip.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1053",
+      "at": "2026-12-17",
+      "task": "基準書 kinki/hikkei の 2 章が画面の目視判定で不合格（19-2・36-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "表-2の修正が本番へ反映された",
+      "verification": null,
+      "commit": "2cc222d248a4",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1053",
+      "at": "2026-12-17",
+      "task": "基準書 kinki/hikkei の 2 章が画面の目視判定で不合格（19-2・36-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "本番の36-1を撮り直し、別担当の目視判定で6表30行が原本と一致（重大な指摘0）。19-2は先に合格済みで、2章とも台帳にpassで記録した",
+      "commit": "2cc222d248a4",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/standards-visual-review.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
