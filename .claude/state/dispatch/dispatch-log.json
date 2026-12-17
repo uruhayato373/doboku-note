@@ -13526,6 +13526,145 @@
         "ref": "tests/learning-catalog.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-17",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "12/15の期日は守れず。再開条件の12/19の同期は、もくじが同期対象に入っておらず成立しないため直した",
+      "verification": null,
+      "commit": "b2bcf35af851",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者がXの固定ポストを外し、もくじ1本のカード取り直しを了承したとき（確認 2026-12-20）"
+      }
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-17",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "updated",
+      "note": "元の期日2026-12-15を超過。残りは運営者の操作と了承だけで、次回確認日に置き換える",
+      "verification": null,
+      "commit": "b2bcf35af851",
+      "changes": {
+        "期日": "2026-12-20"
+      }
+    },
+    {
+      "id": "DN-1246",
+      "at": "2026-12-17",
+      "task": "エージェント再編の 4 週間後に起動回数を前後で比べ、新設の役の形を直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "再編前の記録がこの端末に無く、再編後も12日分だけで比較不成立。表はdocs/reviews/2026-12-17-agent-usage-comparison.md",
+      "verification": null,
+      "commit": "b2bcf35af851",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2027-01-13に12/16〜1/12の28日分の記録を数える"
+      }
+    },
+    {
+      "id": "DN-1246",
+      "at": "2026-12-17",
+      "task": "エージェント再編の 4 週間後に起動回数を前後で比べ、新設の役の形を直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "updated",
+      "note": "元の期日2026-12-16に集計した結果、28日の記録がそろわず。記録用hookは継続",
+      "verification": null,
+      "commit": "b2bcf35af851",
+      "changes": {
+        "期日": "2027-01-13",
+        "時期": "2027-01"
+      }
+    },
+    {
+      "id": "DN-0947",
+      "at": "2026-12-17",
+      "task": "EXP-052の6週間の表示・クリック・販売を商品ごとに照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-03",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "再開条件の12/16を過ぎ、6週分の集計を取得した",
+      "verification": null,
+      "commit": "b2bcf35af851",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1434",
+      "at": "2026-12-17",
+      "task": "EXP-053の画像と文章を比較し、旧価格が表示された期間を分ける",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "再開条件の12/16を過ぎ、6週分の集計を取得した",
+      "verification": null,
+      "commit": "b2bcf35af851",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-0947",
+      "at": "2026-12-17",
+      "task": "EXP-052の6週間の表示・クリック・販売を商品ごとに照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-03",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "表示8486・クリック48・note販売は11月3件。12/13〜15の販売は未取得。11/12は後から値が入り欠測ではなかった。閉じるかの判断はEXP-052の要対応に残す",
+      "verification": "GA4を2026-11-03〜12-15と週別で再取得（打ち切りなし）し、販売台帳と照合してEXP-052のmeasurementsに記録",
+      "commit": "b2bcf35af851",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1434",
+      "at": "2026-12-17",
+      "task": "EXP-053の画像と文章を比較し、旧価格が表示された期間を分ける",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "文字が画像の1.47倍、11パックを除き1.45倍。採用基準1.5倍に届かず判定は保留。既定の決定はEXP-053の要対応に残す",
+      "verification": "修正前・切替日・修正後と11パックの有無で比較しEXP-053に記録。本番の建設部門239ページで案内1677件を検査し価格の再掲0件（2026-12-17）",
+      "commit": "b2bcf35af851",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
