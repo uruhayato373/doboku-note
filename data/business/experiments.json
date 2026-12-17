@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T10:34:06.690Z",
+  "updated_at": "2026-12-17T12:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -11052,6 +11052,11 @@
           "date": "2026-11-08T00:00:00.000Z",
           "action": "baseline",
           "summary": "週次レビュー W45: businessContext の変更前の GSC の値を baseline に記録（4 本目は事後に取り直す）。"
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "note",
+          "summary": "供用開始の題名・説明・書き出しを 2026-12-17 にもう一度直した（EXP-077・Issue 1939）。12/30 の判定では、このページの事後の値を次の本番反映より前に終わる集計（data/gsc/reports/2026-12-16.json の 11/16〜12/13: クリック 38・表示 2,202・1.7%・4.9 位）で固定し、反映後の値を混ぜない。"
         }
       ]
     },
@@ -12492,6 +12497,11 @@
           "date": "2026-12-08T02:00:00.000Z",
           "action": "start",
           "summary": "DN-1114 の処置として記録。3 本は 2026-12-08 の本番 337a6dfbe、RCCM は同日の 589e2ddf6 で反映。"
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "note",
+          "summary": "construction-inspection-types は題名と説明を変えず、書き出しだけを既済部分検査の定義から始める形に直した（2026-12-17・Issue 1939）。1/12 の判定では、このページの事後窓の途中から書き出しの変更が重なることを併せて読む。"
         }
       ]
     },
@@ -12612,6 +12622,49 @@
           "date": "2026-12-10T10:00:00.000Z",
           "action": "start",
           "summary": "GSC の資格トップの比較から記録。PR #1916（develop 向け）。本番反映は次の deploy で、判定日はその 28 日後＋遅れ 7 日を見込んで 2027-01-21。"
+        }
+      ]
+    },
+    {
+      "id": "EXP-077",
+      "title": "供用開始・型枠の脱型強度の 2 本で、題名と書き出しを答えから始め、クリック率を上げる",
+      "hypothesis": "5〜6 位に居ながらクリックが少ないのは、題名と書き出しが検索語（供用開始とは・脱型強度）の答えを先に見せていないため",
+      "target_metric": "2 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
+      "target_delta": "2 ページ合計のクリックが 1.5 倍。どちらかの順位が 3 位以上下がったら、そのページの題名を戻す",
+      "status": "proposed",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17T12:00:00.000Z",
+      "actions": [
+        "service-commencement: seoTitle を「供用開始とは？意味と手続き｜…」に、説明と書き出しを定義から始める形に変更",
+        "formwork-removal-timing: seoTitle を「コンクリートの脱型強度は3.5・5.0・14.0N/mm²｜…」に、説明と書き出しを 3 つの値から始める形に変更",
+        "資格ページなどから内部リンクを追加（供用開始 2 本・型枠 2 本）。広告の配置は変えない"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-17",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-16.json の 2026-11-16〜12-13（ページ別）: service-commencement クリック 38・表示 2,202・CTR 1.7%・4.9 位 / formwork-removal-timing 39・1,380・2.8%・5.9 位。合計 クリック 77・表示 3,582。検索語別（11/15〜12/12）: 「供用開始とは」3・545・4.4 位、「供用開始」1・326・4.6 位、「コンクリート標準 示方書 型枠脱型強度」1・45・4.1 位、「脱型強度」0・35・3.3 位"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/practice/service-commencement",
+            "/practice/formwork-removal-timing"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 1500
+      },
+      "history": [
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "propose",
+          "summary": "Issue 1939（Muse の週次提案）から記録。本番反映の日に started_at と next_check_date を入れて running にする。年末年始は検索が減るので、2 週間後の比較は途中経過とし、クリック率と順位を主に読む。"
         }
       ]
     }
