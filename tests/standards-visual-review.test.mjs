@@ -8,6 +8,7 @@ import {
   pickEvenly,
   selectTargets,
   summarizeStatus,
+  SHOT_TARGETS,
   STALE_DAYS,
 } from '../scripts/standards/standards-visual-review.mjs';
 import { inspectInPage } from '../scripts/lib/rendered-page-inspect.mjs';
@@ -154,4 +155,10 @@ test('inspectInPage: 段落につながった表の区切り行（DN-0916 の形
   } finally {
     delete globalThis.document;
   }
+});
+
+test('SHOT_TARGETS: 拡大表示の dialog の中の同じ図を撮る対象に入れない（非表示なので時間切れで章ごと落ちる）', () => {
+  const figures = SHOT_TARGETS.split(', ').filter((selector) => selector.includes('img'));
+  assert.equal(figures.length, 1);
+  assert.ok(figures.every((selector) => selector.endsWith(':not(dialog img)')));
 });

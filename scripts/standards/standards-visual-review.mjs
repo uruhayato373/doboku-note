@@ -282,6 +282,9 @@ function outIsStale(base) {
   return null;
 }
 
+/** 撮る表と図。拡大表示の dialog の中の同じ画像は非表示で、撮ろうとすると時間切れで章ごと落ちる（2026-12-17・図のある章が撮れなかった）。 */
+export const SHOT_TARGETS = '[data-standards-chapter] table, [data-standards-chapter] img[src*="/standards-articles/"]:not(dialog img)';
+
 const SHOT_STYLE =
   // 横スクロールの表は全体を写すために折り返しなしの幅まで広げる。見出し＋3 列以下に組み直した表（data-standard-table の中）は
   // 読者の画面では折り返して本文幅に収まるので広げない（広げると 1 行に伸びて 7,217px に写り、崩れていない表を不合格にした。2026-11-15・DN-1216）
@@ -344,7 +347,7 @@ async function shootChapter({ desktop, mobile, base, chapter, dir, maxShots, max
         return images.filter((img) => !(img.complete && img.naturalWidth > 0)).map((img) => img.currentSrc || img.getAttribute('src'));
       });
       for (const src of unloaded) deterministicIssues.push({ type: 'image', detail: `読み込めない画像 ${src}`, url });
-      const locator = d.locator('[data-standards-chapter] table, [data-standards-chapter] img[src*="/standards-articles/"]');
+      const locator = d.locator(SHOT_TARGETS);
       const count = await locator.count();
       for (let i = 0; i < count; i += 1) {
         const kind = await locator.nth(i).evaluate((el) => (el.tagName === 'TABLE' ? 'table' : 'figure'));
