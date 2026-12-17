@@ -14273,6 +14273,287 @@
         "待ち": "ログイン",
         "再開": "運営者がKDP・A8・もしも・afbにauth:loginで入り直したとき（確認 2026-12-20）"
       }
+    },
+    {
+      "id": "DN-0420",
+      "at": "2026-12-17",
+      "task": "12/01 以降の GSC 書き出しで「検出・未クロール」と /standards-data/ の後の値を読み、11/04 の未クロール対策の効果を判定する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "判定はgsc-management.mdの2026-12-17。sitemap内の未クロールは減少で確定、施策ごとの寄与は不明、/standards-data/は減らず",
+      "verification": "11/01と12/01の理由別書き出しを同じURL集合で突き合わせ、199件中174件が抜けたことを確認（残り25・新規4）。/standards-data/は446→460件",
+      "commit": "d1a0f23152f9",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1354",
+      "at": "2026-12-17",
+      "task": "公開日時を過ぎた YouTube ショート 2 本の日時を付け直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "12/17 6:57に2本の日時を付け直し、queueのtoScheduleに入った。翌朝の予約で確定する。expiredに残る1本は別のショートで、翌朝の実行が付け直す",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2026-12-18の毎日の予約のあと、2本に公開予約が付いたかを確かめる"
+      }
+    },
+    {
+      "id": "DN-0706",
+      "at": "2026-12-17",
+      "task": "技術士一次の直前期の教材画像について11/4〜11/22のクリック率を比較する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-12",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "次の試験期も画像を採用。ページ別の内訳は未取得。記録はEXP-052",
+      "verification": "GA4の週別集計3本（11/3〜11/22）を配置別に合計。記事冒頭5,863表示・27クリック=0.46%、以前の0.11〜0.24%と比較",
+      "commit": "d1a0f23152f9",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1171",
+      "at": "2026-12-17",
+      "task": "基準書の回遊と転職の画像バナー（PR 1574）の効果を本番反映の 28 日後に読み、枠を残すか決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-13",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "分母規律により判定不能。残る5枠は据え置き。A8・もしもはログイン切れで未取得。裁定はaffiliate-operations.mdの2026-12-17",
+      "verification": "GA4 11/18〜12/15のページ別集計で基準書の転職枠6,844表示・0クリック、基準書以外134,845・52を確認",
+      "commit": "d1a0f23152f9",
+      "delivery": "implemented",
+      "effectDue": "2027-02-15",
+      "plan": null
+    },
+    {
+      "id": "DN-0895",
+      "at": "2026-12-17",
+      "task": "2級二次の試験後: 9/28〜10/25 の導線の note の PV を記録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "出題予想は9/28週が公開前で欠測、以降10・110・109PV（公開日10/10と10/12の2記事の合計）。残り2週間は公開前・6・20・10。予想模試は25・11・9・18。土木もくじは9・9・10・16。予想の表示の伸びは試験直前と重なり、販売への因果は言えない。Xの固定投稿はDN-0875が引き継ぐ",
+      "verification": "data/note/traffic-period の4週（9/28〜10/25）を題名と公開日で照合",
+      "commit": "d1a0f23152f9",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-17",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "本棚で各巻の参加状態と契約終了日を読む必要があるが、12/17の点検でKDPのログインが切れている",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "ログイン",
+        "再開": "運営者がKDPにauth:loginで入り直したとき（確認 2026-12-20）"
+      }
+    },
+    {
+      "id": "DN-1357",
+      "at": "2026-12-17",
+      "task": "paidBoundary指定記事でPDF添付時に有料境界を維持できることを確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-02",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "承認",
+        "再開": "次の承認済みのPDF添付時に有料境界を検査する（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-17",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月19日・26日の土曜収集ログを確認する（確認 2026-12-19）"
+      }
+    },
+    {
+      "id": "DN-1456",
+      "at": "2026-12-17",
+      "task": "分業によるトークン使用量と手戻りを同種の作業で比較する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "観測",
+        "再開": "単独と分業で同種の作業と検証結果がそろったとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1455",
+      "at": "2026-12-17",
+      "task": "セッション引き継ぎの保存と未保存通知を実機で確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が補助フックを使う範囲を決めたとき（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1454",
+      "at": "2026-12-17",
+      "task": "収益と工数による着手順を導入後4週間の実績で見直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "観測",
+        "再開": "導入から4週間分の着手と完了の記録がそろったとき（確認 2027-01-14）"
+      }
+    },
+    {
+      "id": "DN-1449",
+      "at": "2026-12-17",
+      "task": "添削サービスの対応可能時間帯を承認後に確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "承認",
+        "再開": "対象サービスの提供時間が運営者から指定されたとき（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1337",
+      "at": "2026-12-17",
+      "task": "Kindleの正誤記号をKDPオンラインプレビューアで確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者によるオンラインプレビュー結果が届いたとき（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1460",
+      "at": "2026-12-17",
+      "task": "測量教材の無料見本と収録範囲を照合し、案内の可否を決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が新作4本の価格と収録範囲を承認したとき（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-0572",
+      "at": "2026-12-17",
+      "task": "note からココナラへの冒頭導線（DN-0268）を、出品をそろえた後の 30 日で再判定する",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-10-07",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "観測",
+        "再開": "出品がそろってから30日分の閲覧・注文を確認できるとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1413",
+      "at": "2026-12-17",
+      "task": "ココナラ C12 プレミアムの週枠（weeklyCapacity 1）を、受注が 2〜3 件出たら見直す",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "確認日が無く自動で見直されないため、日付を付けた",
+      "verification": null,
+      "commit": "d1a0f23152f9",
+      "changes": {
+        "待ち": "観測",
+        "再開": "受注2〜3件の実測工数がそろったとき（確認 2027-01-29）"
+      }
     }
   ]
 }
