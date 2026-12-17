@@ -125,7 +125,7 @@ export function buildLearningCatalog(): LearningQualification[] {
     }
   }
 
-  const cards = qualifications.map(({ scope: _scope, qualification, ...exam }) => {
+  const cards = qualifications.map(({ scope: _scope, qualification: _qualification, ...exam }) => {
     // 先頭の教材は台帳（config/site-cta-surfaces.json・DN-1223）: 試験の前後の季節の商品、単品・パックへ案内する資格はその商品。
     // もくじへ寄せる資格の季節外は先頭を決めず、もくじ（全教材の目次）を先に見せる。
     const lead = categoryLeadMagazineId(exam.id);
@@ -136,7 +136,8 @@ export function buildLearningCatalog(): LearningQualification[] {
     const preview = [first, book, ...notes, ...exam.materials].filter((product): product is LearningProduct => !!product);
     const featured = lead ? exam.materials.find((product) => product.id === lead) ?? null : null;
     // 主力の行の画像: 主力教材は商品の完成画像（無ければ資格の画像）、もくじは資格の画像。どちらも無ければ先頭の note 教材
-    const tile = noteCtaQualificationTile(qualification);
+    // 資格の画像は資格トップ（hub-cta）と同じく slug で引く。測量士はまとまりの id（surveying）だと見つからない
+    const tile = noteCtaQualificationTile(exam.id);
     const leadTarget = featured ?? (exam.noteIndex ? null : notes[0] ?? null);
     const image = leadTarget ? noteCtaImage(leadTarget.id, 'tile', 'lead') ?? tile : exam.noteIndex ? tile : undefined;
     const leadImage = image ? { target: leadTarget?.id ?? 'mokuji', src: image.src, width: image.width, height: image.height, alt: image.alt } : null;

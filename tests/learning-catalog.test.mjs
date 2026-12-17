@@ -113,6 +113,16 @@ test('既存のnote目次へ誘導し、目次未整備の資格は主要教材�
   assert.ok(catalog.find((exam) => exam.id === 'pe-first-stage').materials.length);
 });
 
+test('もくじを持つ資格は、主力の行に資格か商品の画像が付く', () => {
+  const withIndex = catalog.filter((exam) => exam.noteIndex);
+  assert.ok(withIndex.length >= 10, `もくじを持つ資格 ${withIndex.length} 件`);
+  for (const exam of withIndex) {
+    assert.ok(exam.leadImage, `${exam.id} の画像が無い（content/site/_shared/pop-image.json の tiles）`);
+    assert.equal(exam.leadImage.target, exam.featured?.id ?? 'mokuji', `${exam.id} の画像を付ける行`);
+  }
+  assert.match(catalog.find((exam) => exam.id === 'surveyor').leadImage.src, /\/posts\/surveyor\//);
+});
+
 test('価格・割引説明・運営メモを表示用のデータに含めない', () => {
   const allowed = ['id', 'channel', 'title', 'href', 'deadline'];
   for (const product of byId.values()) assert.deepEqual(Object.keys(product).sort(), [...allowed].sort());
