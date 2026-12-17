@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { ADSENSE_CLIENT, ADSENSE_LAYOUT_KEYS, ADSENSE_SLOTS, ADSENSE_UNIT_NAMES, isAdSensePreviewHost, type AdSenseSlot } from '@/config/adsense';
+import { ADSENSE_CLIENT, ADSENSE_LAYOUT_KEYS, ADSENSE_SLOTS, ADSENSE_UNIT_NAMES, type AdSenseSlot } from '@/config/adsense';
+import { isPreviewHost } from '@/lib/preview-host.mjs';
 
 /**
  * AdSense の手動の枠。上に「広告」の文字は付けない（ほかの導線と同じく、表記は広告の中の AdChoices に任せる）。高さを先に取ってレイアウトのずれ（CLS）を防ぎ、配信が無い枠（data-ad-status="unfilled"）は globals.css が畳む。
@@ -61,7 +62,7 @@ function AdUnit({ slot, className, as, tall }: { slot: AdSenseSlot; className: s
     pushed.current = true;
     // 手元の目印は描画後に切り替える（SSR の HTML は本番と同じに保つ）
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    if (isAdSensePreviewHost(location.hostname)) { setPreview(true); return; }
+    if (isPreviewHost(location.hostname)) { setPreview(true); return; }
     if (!ref.current || ref.current.offsetWidth === 0) return;
     try {
       const w = window as unknown as { adsbygoogle?: unknown[] };

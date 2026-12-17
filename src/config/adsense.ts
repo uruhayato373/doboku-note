@@ -34,8 +34,3 @@ export const ADSENSE_UNIT_NAMES: Record<AdSenseSlot, string> = {
   inFeedThumb: 'doboku-infeed-thumb',
   inFeedText: 'doboku-infeed-text',
 };
-
-/** 広告を要求しない手元・プレビューの配信（npm run dev・npm run serve・pages.dev）。ここでは枠の位置を目印で見せる */
-export function isAdSensePreviewHost(hostname: string): boolean {
-  return hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '[::1]' || hostname.endsWith('.localhost') || hostname.endsWith('.pages.dev');
-}
