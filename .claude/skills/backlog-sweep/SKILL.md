@@ -86,6 +86,8 @@ npm run check-backlog-due   # 期限なら理由を表示・でなければ無�
 node scripts/ops/backlog-sweep-pick.mjs --json
 ```
 
+期限・確認日が来た待ち・効果判定も含めて今日の件を選ぶときは `npm run backlog -- daily` を使う（毎日の定例と同じ選定）。
+
 `run[]` は実行候補、`classify[]` は種類の未分類。判断待ち、進行中、条件待ちの `waiting[]`、開始月が来月以降の `later[]` は選定から外す。期日と着手条件、承認の範囲を本文で確認し、条件が満たされなければ次の候補へ進む。
 
 `run[].priority` の理由を読む。緊急不具合、直近の期日、収益への寄与と工数の比の順で選ぶ。[見積と同点の規則](../../knowledge/reference/todo-standards.md)に従い、1件の処理後に再取得する。
