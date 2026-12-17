@@ -12631,9 +12631,9 @@
       "hypothesis": "5〜6 位に居ながらクリックが少ないのは、題名と書き出しが検索語（供用開始とは・脱型強度）の答えを先に見せていないため",
       "target_metric": "2 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
       "target_delta": "2 ページ合計のクリックが 1.5 倍。どちらかの順位が 3 位以上下がったら、そのページの題名を戻す",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-12-17",
-      "updated_at": "2026-12-17T12:00:00.000Z",
+      "updated_at": "2026-12-17T22:25:26.629Z",
       "actions": [
         "service-commencement: seoTitle を「供用開始とは？意味と手続き｜…」に、説明と書き出しを定義から始める形に変更",
         "formwork-removal-timing: seoTitle を「コンクリートの脱型強度は3.5・5.0・14.0N/mm²｜…」に、説明と書き出しを 3 つの値から始める形に変更",
@@ -12658,15 +12658,23 @@
         "lagDays": 7,
         "direction": "increase",
         "minEffect": 0.5,
-        "minVolume": 1500
+        "minVolume": 1500,
+        "anchor": "2026-12-18"
       },
       "history": [
         {
           "date": "2026-12-17T12:00:00.000Z",
           "action": "propose",
           "summary": "Issue 1939（Muse の週次提案）から記録。本番反映の日に started_at と next_check_date を入れて running にする。年末年始は検索が減るので、2 週間後の比較は途中経過とし、クリック率と順位を主に読む。"
+        },
+        {
+          "date": "2026-12-17T22:25:26.629Z",
+          "action": "start",
+          "summary": "本番デプロイ 867f6e845（run 50170973296・2026-12-17T22:24:44Z）で反映。2 週間後（2027-01-08）は DN-1475 で途中経過を見る。年末年始の検索減を見込み、クリック率と順位を主に読む。"
         }
-      ]
+      ],
+      "started_at": "2026-12-18",
+      "next_check_date": "2027-01-25"
     }
   ]
 }
