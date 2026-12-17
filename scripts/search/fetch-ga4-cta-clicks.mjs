@@ -70,6 +70,8 @@ const EVENT_NAMES = [
   "internal_nav_click",
   // 回遊カードの表示（2026-11-13・DN-1040）。--by-placement で写真（thumb-photo）と OGP（thumb-ogp）に分かれ、internal_nav_click と割ってクリック率を出す。
   "internal_nav_impression",
+  // 記事本文の文字リンクと、ラベルの無いカードのサイト内クリック（DN-1476）。--by-label で移動先、--by-placement で body-text / body-card。
+  "body_link_click",
   // キャリア hub / 診断ツールで読者が悩みを選んだイベント（2026-08-21 新設）。
   // これが無いと hub→柱 の遷移が測れず Phase 06 の評価が成立しない。
   "career_need_select",
