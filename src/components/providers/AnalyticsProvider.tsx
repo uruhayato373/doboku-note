@@ -1,7 +1,7 @@
 "use client";
 
-import { usePathname, useSearchParams } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect } from "react";
 import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
 import { noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
@@ -33,25 +33,12 @@ function experimentContext(el: HTMLElement): { variant: string; program: string 
 
 /**
  * Analytics tracker — standalone component (does NOT wrap children).
- * Must be inside a <Suspense> boundary because useSearchParams() triggers
- * BAILOUT_TO_CLIENT_SIDE_RENDERING for all wrapped children.
  */
 export default function AnalyticsProvider() {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
-  const isInitialPageView = useRef(true);
 
-  useEffect(() => {
-    // GoogleAnalytics の gtag('config') が初回 page_view を送るため、ここでは
-    // App Router のクライアント遷移だけを送る。初回まで送ると二重計上になる。
-    if (isInitialPageView.current) {
-      isInitialPageView.current = false;
-      return;
-    }
-    const query = searchParams.toString();
-    const url = query ? `${pathname}?${query}` : pathname;
-    gtag.pageview(url);
-  }, [pathname, searchParams]);
+  // ページの移動（App Router のクライアント遷移）の page_view は GA4 の拡張計測が URL の変化から送る。
+  // ここから送ると二重に数える（DN-1472 で実測）。
 
   // 収益 CTA（note 有料マガジン / アフィリエイト）・note 無料記事への送客・サイト内回遊ナビの
   // クリックを 1 つのデリゲートリスナーで計測する。各コンポーネントを client 化せず、

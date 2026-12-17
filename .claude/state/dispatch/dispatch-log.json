@@ -14923,6 +14923,24 @@
       "verification": null,
       "commit": "85bb1ffcda13",
       "reopenWhen": "毎日の定例が止まったか、候補の通知だけを別に受け取りたくなったとき"
+    },
+    {
+      "id": "DN-1472",
+      "at": "2026-12-17",
+      "task": "サイト内を移動したあとのカードのクリックと表示が、GA4 で別のページに付く",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "修正は PR で提出。効果は本番の 7 日分の記録でしか確かめられない",
+      "verification": null,
+      "commit": "88c66b8d4818",
+      "changes": {
+        "待ち": "観測",
+        "再開": "本番反映の 8 日後に、pagePath と pageLocation の食い違いを数え直す"
+      }
     }
   ]
 }
