@@ -24,6 +24,8 @@ export default function GoogleAnalytics() {
   // gtag('config') を hostname で条件分岐して除外する（config を送らなければ GA は活性化しない）。
   // 本番カスタムドメイン(doboku-note.com)・未知ホストは通す fail-open。SPA 遷移・クリックイベント側の
   // pages.dev 除外は src/lib/gtag.ts のガードで担保する。
+  // config に page_path を渡さない（DN-1472）。渡すと最初のページの値が訪問の最後まで残り、移動後の page_view と
+  // クリックが GA4 の pagePath で入口のページに付く。渡さなければ pagePath は送信時の URL から決まる。
   return (
     <>
       <Script
@@ -39,9 +41,7 @@ export default function GoogleAnalytics() {
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             if (!location.hostname.endsWith('.pages.dev')) {
-              gtag('config', '${gaId}', {
-                page_path: window.location.pathname,
-              });
+              gtag('config', '${gaId}');
             }
           `,
         }}
