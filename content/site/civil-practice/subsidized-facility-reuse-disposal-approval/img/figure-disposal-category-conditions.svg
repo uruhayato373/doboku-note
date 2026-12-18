@@ -1,0 +1,70 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="目的外使用、貸付け、譲渡、交換の四つの処分の区分ごとに、収益や対価があるときとないときで、国庫納付、年間実績の報告、管理協定等の締結の条件がどう変わるかを並べた自作の対応図">
+  <!-- authored 2026-12-18 doboku-note 自作。都市局の承認基準の別表第2から要点だけを自分の言葉でまとめた対応図。細部は局により違う -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect class="sf" x="20" y="12" width="76" height="40" rx="6"/>
+  <text class="b" x="58" y="36" text-anchor="middle">処分の区分</text>
+  <rect class="brand" x="102" y="12" width="136" height="40" rx="6"/>
+  <text class="b" x="170" y="29" text-anchor="middle">収益・対価が</text>
+  <text class="b" x="170" y="44" text-anchor="middle">ある</text>
+  <rect class="brand" x="244" y="12" width="136" height="40" rx="6"/>
+  <text class="b" x="312" y="29" text-anchor="middle">収益・対価が</text>
+  <text class="b" x="312" y="44" text-anchor="middle">ない</text>
+  <rect class="sf" x="20" y="62" width="76" height="72" rx="6"/>
+  <text class="b" x="58" y="94" text-anchor="middle">目的外使用</text>
+  <text class="l" x="58" y="110" text-anchor="middle">所有者は同じ</text>
+  <rect class="dng" x="102" y="62" width="136" height="72" rx="6"/>
+  <text x="170" y="82" text-anchor="middle">国庫納付</text>
+  <text x="170" y="99" text-anchor="middle">収益の年間実績を報告</text>
+  <text x="170" y="116" text-anchor="middle">管理協定等を結ぶ</text>
+  <rect class="warn" x="244" y="62" width="136" height="72" rx="6"/>
+  <text x="312" y="92" text-anchor="middle">管理協定等を</text>
+  <text x="312" y="109" text-anchor="middle">結ぶ</text>
+  <rect class="sf" x="20" y="144" width="76" height="72" rx="6"/>
+  <text class="b" x="58" y="176" text-anchor="middle">貸付け</text>
+  <text class="l" x="58" y="192" text-anchor="middle">使う人が変わる</text>
+  <rect class="dng" x="102" y="144" width="136" height="72" rx="6"/>
+  <text x="170" y="164" text-anchor="middle">国庫納付</text>
+  <text x="170" y="181" text-anchor="middle">収益の年間実績を報告</text>
+  <text x="170" y="198" text-anchor="middle">管理協定等を結ぶ</text>
+  <rect class="warn" x="244" y="144" width="136" height="72" rx="6"/>
+  <text x="312" y="174" text-anchor="middle">管理協定等を</text>
+  <text x="312" y="191" text-anchor="middle">結ぶ</text>
+  <rect class="sf" x="20" y="226" width="76" height="72" rx="6"/>
+  <text class="b" x="58" y="258" text-anchor="middle">譲渡</text>
+  <text class="l" x="58" y="274" text-anchor="middle">所有者が変わる</text>
+  <rect class="dng" x="102" y="226" width="136" height="72" rx="6"/>
+  <text x="170" y="246" text-anchor="middle">国庫納付</text>
+  <text class="l" x="170" y="263" text-anchor="middle">補助条件を引き継ぐ</text>
+  <text class="l" x="170" y="280" text-anchor="middle">場合は不要</text>
+  <rect class="dng" x="244" y="226" width="136" height="72" rx="6"/>
+  <text x="312" y="246" text-anchor="middle">国庫納付</text>
+  <text class="l" x="312" y="263" text-anchor="middle">例外は包括承認など</text>
+  <text class="l" x="312" y="280" text-anchor="middle">基準の本文で確かめる</text>
+  <rect class="sf" x="20" y="308" width="76" height="72" rx="6"/>
+  <text class="b" x="58" y="340" text-anchor="middle">交換</text>
+  <text class="l" x="58" y="356" text-anchor="middle">他の財産と替える</text>
+  <rect class="dng" x="102" y="308" width="136" height="72" rx="6"/>
+  <text x="170" y="328" text-anchor="middle">差益が出たら</text>
+  <text x="170" y="345" text-anchor="middle">国庫納付</text>
+  <text class="l" x="170" y="364" text-anchor="middle">得た財産も法第22条</text>
+  <rect class="warn" x="244" y="308" width="136" height="72" rx="6"/>
+  <text x="312" y="328" text-anchor="middle">得た財産も</text>
+  <text x="312" y="345" text-anchor="middle">法第22条に準じる</text>
+  <rect class="dng" x="20" y="402" width="14" height="14" rx="3"/>
+  <text x="42" y="414">国庫納付が条件になる</text>
+  <rect class="warn" x="20" y="424" width="14" height="14" rx="3"/>
+  <text x="42" y="436">国庫納付はなく、協定や準用が条件</text>
+  <text class="l" x="20" y="462">取壊し・廃棄・担保に供する処分は、別表で別に定める</text>
+  <text class="l" x="20" y="484">自作の要点。都市局の別表第2から。局により細部が違う</text>
+</svg>

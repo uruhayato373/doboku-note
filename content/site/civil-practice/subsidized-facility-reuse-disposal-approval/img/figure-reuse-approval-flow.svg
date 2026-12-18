@@ -1,0 +1,77 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="別の用途で使う相談を受けてから、補助対象財産か、処分制限期間の内か、補助の目的に反するか、有償か収益があるか、包括承認の要件を満たすかを順に確かめ、承認不要、包括承認の報告、個別承認に分かれる流れの自作の図">
+  <!-- authored 2026-12-18 doboku-note 自作。財産処分の承認の要否を確かめる順番の例。団体の手順や国の様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ar { stroke: #555; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+  </defs>
+  <rect class="brand" x="20" y="10" width="220" height="34" rx="6"/>
+  <text class="b" x="130" y="32" text-anchor="middle">別の用途で使いたいと相談を受ける</text>
+  <path class="ar" d="M130 44 V58" marker-end="url(#ak)"/>
+  <rect class="warn" x="20" y="60" width="220" height="38" rx="6"/>
+  <text class="b" x="130" y="76" text-anchor="middle">1 補助対象財産か</text>
+  <text class="l" x="130" y="91" text-anchor="middle">交付決定通知と財産台帳で確かめる</text>
+  <path class="ar" d="M240 79 H266" marker-end="url(#ak)"/>
+  <text class="l" x="252" y="73" text-anchor="middle">いいえ</text>
+  <rect class="sf" x="268" y="60" width="112" height="38" rx="6"/>
+  <text x="324" y="76" text-anchor="middle">この図の対象外</text>
+  <text class="l" x="324" y="91" text-anchor="middle">国の承認の外</text>
+  <path class="ar" d="M130 98 V114" marker-end="url(#ak)"/>
+  <text class="l" x="138" y="110">はい</text>
+  <rect class="warn" x="20" y="116" width="220" height="38" rx="6"/>
+  <text class="b" x="130" y="132" text-anchor="middle">2 処分制限期間の内か</text>
+  <text class="l" x="130" y="147" text-anchor="middle">期間は別表と交付決定で確かめる</text>
+  <path class="ar" d="M240 135 H266" marker-end="url(#ak)"/>
+  <text class="l" x="252" y="129" text-anchor="middle">経過</text>
+  <rect class="pos" x="268" y="116" width="112" height="38" rx="6"/>
+  <text class="b" x="324" y="132" text-anchor="middle">承認は不要</text>
+  <text class="l" x="324" y="147" text-anchor="middle">期間の経過後</text>
+  <path class="ar" d="M130 154 V170" marker-end="url(#ak)"/>
+  <text class="l" x="138" y="166">内</text>
+  <rect class="warn" x="20" y="172" width="220" height="38" rx="6"/>
+  <text class="b" x="130" y="188" text-anchor="middle">3 補助の目的に反するか</text>
+  <text class="l" x="130" y="203" text-anchor="middle">使用・貸付け・譲渡・交換など</text>
+  <path class="ar" d="M240 191 H266" marker-end="url(#ak)"/>
+  <text class="l" x="252" y="185" text-anchor="middle">反しない</text>
+  <rect class="pos" x="268" y="172" width="112" height="38" rx="6"/>
+  <text class="b" x="324" y="188" text-anchor="middle">承認は不要</text>
+  <text class="l" x="324" y="203" text-anchor="middle">目的の範囲内</text>
+  <path class="ar" d="M130 210 V226" marker-end="url(#ak)"/>
+  <text class="l" x="138" y="222">反する</text>
+  <rect class="warn" x="20" y="228" width="220" height="38" rx="6"/>
+  <text class="b" x="130" y="244" text-anchor="middle">4 有償か、収益が出るか</text>
+  <text class="l" x="130" y="259" text-anchor="middle">有償貸付け・使用料など</text>
+  <path class="ar" d="M240 247 H266" marker-end="url(#ak)"/>
+  <text class="l" x="252" y="241" text-anchor="middle">はい</text>
+  <rect class="dng" x="268" y="228" width="112" height="38" rx="6"/>
+  <text class="b" x="324" y="244" text-anchor="middle">個別承認</text>
+  <text class="l" x="324" y="259" text-anchor="middle">承認申請書を出す</text>
+  <path class="ar" d="M130 266 V282" marker-end="url(#ak)"/>
+  <text class="l" x="138" y="278">いいえ</text>
+  <rect class="warn" x="20" y="284" width="220" height="38" rx="6"/>
+  <text class="b" x="130" y="300" text-anchor="middle">5 包括承認の要件を満たすか</text>
+  <text class="l" x="130" y="315" text-anchor="middle">経過年数と目的は局の基準で</text>
+  <path class="ar" d="M240 303 H266" marker-end="url(#ak)"/>
+  <text class="l" x="252" y="297" text-anchor="middle">いいえ</text>
+  <rect class="dng" x="268" y="284" width="112" height="38" rx="6"/>
+  <text class="b" x="324" y="300" text-anchor="middle">個別承認</text>
+  <text class="l" x="324" y="315" text-anchor="middle">承認申請書を出す</text>
+  <path class="ar" d="M130 322 V342" marker-end="url(#ak)"/>
+  <text class="l" x="138" y="336">はい</text>
+  <rect class="warn" x="20" y="344" width="220" height="44" rx="6"/>
+  <text class="b" x="130" y="362" text-anchor="middle">包括承認</text>
+  <text class="l" x="130" y="379" text-anchor="middle">財産処分報告書の提出で足りる</text>
+  <rect class="brand" x="20" y="404" width="360" height="52" rx="6"/>
+  <text x="200" y="425" text-anchor="middle">どの道でも、国庫納付や管理協定等の条件が</text>
+  <text x="200" y="443" text-anchor="middle">付くかを、局の基準の別表で確かめる</text>
+  <text class="l" x="20" y="484">自作の判断の順番の例。団体の手順や国の様式ではない</text>
+</svg>
