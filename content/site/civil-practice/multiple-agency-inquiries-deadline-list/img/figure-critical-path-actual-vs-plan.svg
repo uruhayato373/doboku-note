@@ -1,0 +1,63 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="5つの作業の計画と実績の工程。占用物件の移設などの回答待ちで、最長の経路が10日延び、完成は第60日となって工期末の第55日を5日超える">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5;stroke-dasharray:4 3}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.t{stroke:#d7d7d7;stroke-width:1;fill:none}
+.m{stroke:#222;stroke-width:2;fill:none}
+.q{stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24.0" y="24" text-anchor="start">計画と実績の工程（自作の例・架空）</text>
+<line class="l" x1="24" y1="56" x2="366" y2="56"/>
+<line class="l" x1="24.0" y1="52" x2="24.0" y2="60"/>
+<text class="s" x="24.0" y="46" text-anchor="start">第1日</text>
+<line class="l" x1="73.5" y1="52" x2="73.5" y2="60"/>
+<text class="s" x="73.5" y="46" text-anchor="middle">10</text>
+<line class="l" x1="128.5" y1="52" x2="128.5" y2="60"/>
+<text class="s" x="128.5" y="46" text-anchor="middle">20</text>
+<line class="l" x1="183.5" y1="52" x2="183.5" y2="60"/>
+<text class="s" x="183.5" y="46" text-anchor="middle">30</text>
+<line class="l" x1="238.5" y1="52" x2="238.5" y2="60"/>
+<text class="s" x="238.5" y="46" text-anchor="middle">40</text>
+<line class="l" x1="293.5" y1="52" x2="293.5" y2="60"/>
+<text class="s" x="293.5" y="46" text-anchor="middle">50</text>
+<line class="l" x1="348.5" y1="52" x2="348.5" y2="60"/>
+<text class="s" x="348.5" y="46" text-anchor="middle">60</text>
+<text class="s" x="24.0" y="80" text-anchor="start">A 準備　計画 1〜10　実績 1〜10</text>
+<rect class="k" x="24.0" y="86" width="55.0" height="8" rx="2"/>
+<rect fill="#f8d7da" stroke="#b22234" stroke-width="3" x="24.0" y="98" width="55.0" height="8" rx="2"/>
+<text class="s" x="24.0" y="126" text-anchor="start">B 管路布設　計画 11〜30　実績 21〜40</text>
+<rect class="k" x="79.0" y="132" width="110.0" height="8" rx="2"/>
+<rect fill="#f8d7da" stroke="#b22234" stroke-width="3" x="134.0" y="144" width="110.0" height="8" rx="2"/>
+<line class="m" x1="134.0" y1="130" x2="134.0" y2="156"/>
+<text class="s" x="24.0" y="172" text-anchor="start">C 仮締切　計画 11〜40　実績 18〜47</text>
+<rect class="k" x="79.0" y="178" width="165.0" height="8" rx="2"/>
+<rect class="w" x="117.5" y="190" width="165.0" height="8" rx="2"/>
+<line class="m" x1="117.5" y1="176" x2="117.5" y2="202"/>
+<text class="s" x="24.0" y="218" text-anchor="start">D 舗装　計画 31〜42　実績 41〜52</text>
+<rect class="k" x="189.0" y="224" width="66.0" height="8" rx="2"/>
+<rect fill="#f8d7da" stroke="#b22234" stroke-width="3" x="244.0" y="236" width="66.0" height="8" rx="2"/>
+<line class="m" x1="233.0" y1="222" x2="233.0" y2="248"/>
+<text class="s" x="24.0" y="264" text-anchor="start">E 仕上げ　計画 43〜50　実績 53〜60</text>
+<rect class="k" x="255.0" y="270" width="44.0" height="8" rx="2"/>
+<rect fill="#f8d7da" stroke="#b22234" stroke-width="3" x="310.0" y="282" width="44.0" height="8" rx="2"/>
+<line class="q" x1="326.5" y1="62" x2="326.5" y2="304"/>
+<text class="s" x="323.5" y="318" text-anchor="end">工期末 第55日</text>
+<text class="s" x="366.0" y="332" text-anchor="end">完成 第60日</text>
+<rect class="d" x="24" y="346" width="342" height="52" rx="6"/>
+<text class="b" x="40.0" y="366" text-anchor="start">最長の経路 A→B→D→E は 10 日延びる</text>
+<text x="40.0" y="386" text-anchor="start">完成 第60日、工期末を 5 日超える</text>
+<text class="s" x="24.0" y="418" text-anchor="start">回答待ちの遅れを単独で見ると 10日・5日・8日だが、</text>
+<text class="s" x="24.0" y="432" text-anchor="start">重なると最長の経路の 10 日になる</text>
+<rect class="k" x="24" y="448" width="18" height="8" rx="2"/><text class="s" x="48.0" y="456" text-anchor="start">計画</text>
+<rect class="w" x="96" y="448" width="18" height="8" rx="2"/><text class="s" x="120.0" y="456" text-anchor="start">実績</text>
+<rect fill="#f8d7da" stroke="#b22234" stroke-width="3" x="168" y="448" width="18" height="8" rx="2"/><text class="s" x="192.0" y="456" text-anchor="start">最長の経路の実績</text>
+<line class="m" x1="33" y1="469" x2="33" y2="483"/><text class="s" x="48.0" y="480" text-anchor="start">回答（B は移設完了）の翌日</text>
+<line class="q" x1="228" y1="476" x2="246" y2="476"/><text class="s" x="252.0" y="480" text-anchor="start">工期末</text>
+</svg>
