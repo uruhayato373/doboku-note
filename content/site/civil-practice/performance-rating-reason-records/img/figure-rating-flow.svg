@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="完成検査から評定、通知、説明請求、書面回答、再説明までの流れと、各段階で手元に要る記録。採点時に残す記録と説明時に示す記録を分けて示す">
-  <!-- 実線の青は採点時に残す記録、破線の黄は説明時に示す記録。流れは通知実施要領 第4・第6による -->
+  <!-- 実線の青は採点時に残す記録、破線の黄は説明時に示す記録。流れは通知実施要領 第4・第6・第7・第9による -->
   <defs>
     <style>
       text { font-family: Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif; fill: #1a3a5c; font-size: 13px; }
@@ -40,8 +40,8 @@
   <text x="38" y="325" class="s">評価対象項目と記録の対応表</text>
   <path d="M200 338V350" class="arrow" />
   <rect x="24" y="352" width="352" height="52" rx="8" class="show" />
-  <text x="38" y="374" class="h">◆ 再説明</text>
-  <text x="38" y="393" class="s">回答の通知日・審査の記録</text>
+  <text x="38" y="374" class="h">◆ 再説明請求（書面）</text>
+  <text x="38" y="393" class="s">回答を受けた日・請求の書面</text>
   <rect x="24" y="428" width="352" height="60" rx="8" class="row" />
   <text x="38" y="450" class="s">● 実線の青：採点・通知の時点で残す記録</text>
   <text x="38" y="470" class="s">◆ 破線の黄：説明を求められたときに示す記録</text>
