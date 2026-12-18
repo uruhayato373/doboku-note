@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "status": "queued",
+  "status": "posted",
   "account": "@dobokunotecom",
   "format": "story",
   "plannedAt": "2026-12-18T20:30:00+09:00",
@@ -27,5 +27,10 @@
     "ストーリーズの通しの試し。リンクスタンプ（W6 の投稿 URL）を付けられるかを確かめる。付けられなければ画像だけで投稿してよいか運営者に聞く",
     "plannedAt は目安。投稿日時は運営者が決める"
   ],
-  "posted": null
+  "posted": {
+    "at": "2026-12-18T16:16:00+09:00",
+    "permalink": "https://www.instagram.com/stories/dobokunotecom/4054702408290228420",
+    "via": "muse",
+    "note": "ストーリーズの通しの試し。本人が「今すぐ投稿して」と指示し、承認カードも本人が押した。リンクスタンプ「投稿を見る」付きで、iPhone のアプリでも表示を確かめた。表示は 2026-12-19 16:16 まで。ハイライトへの追加はまだで、本人がアプリで行う予定"
+  }
 }
