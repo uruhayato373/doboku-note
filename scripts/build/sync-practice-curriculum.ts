@@ -1,4 +1,6 @@
 #!/usr/bin/env tsx
+// 土木公務員の実務テキストで公開した記事を実務カテゴリに補う。先に記事索引を更新する。
+// 既存の分類は移動・削除しない。追加時は category-curriculum.json の差分も記事と一緒に確認する。
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { DocMeta } from '../../src/lib/docs';
