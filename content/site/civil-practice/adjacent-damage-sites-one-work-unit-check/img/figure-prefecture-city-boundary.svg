@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="河川の平面図。県管理の区間と市管理の区間が 50 m 離れて並び、それぞれ別の工事として数えられている。数値は自作の例">
+<!-- 自作の例。県側150万円、市側40万円、離隔50m -->
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#222;font-size:12px}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style>
+<marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<text class="b" x="14" y="28" text-anchor="start">河川の平面図（上流から下流へ）</text>
+<rect x="100" y="44" width="60" height="350" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1"/>
+<text x="130" y="110" text-anchor="middle">川</text>
+<rect x="352" y="60" width="12" height="190" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<rect x="352" y="250" width="12" height="144" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text class="b" x="346" y="159" text-anchor="end">県管理</text>
+<text class="b" x="346" y="349" text-anchor="end">市管理</text>
+<line class="g" x1="76" y1="250" x2="350" y2="250"/>
+<text x="14" y="246" text-anchor="start">管理の境界</text>
+<rect x="156" y="170" width="8" height="54" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<rect x="156" y="314" width="8" height="45" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text class="b" x="176" y="201" text-anchor="start">県側の被災</text>
+<text x="176" y="217" text-anchor="start">150万円</text>
+<text class="b" x="176" y="339" text-anchor="start">市側の被災</text>
+<text x="176" y="355" text-anchor="start">40万円</text>
+<line class="d" x1="250" y1="269" x2="250" y2="226" marker-end="url(#ah)"/>
+<line class="d" x1="250" y1="269" x2="250" y2="312" marker-end="url(#ah)"/>
+<line class="g" x1="164" y1="224" x2="256" y2="224"/>
+<line class="g" x1="164" y1="314" x2="256" y2="314"/>
+<text class="b" x="262" y="266" text-anchor="start">離隔 50 m</text>
+<text x="262" y="282" text-anchor="start">でも別々に数える</text>
+<text x="14" y="412" text-anchor="start">県側 150万円 ≧ 都道府県の限度額 120万円</text>
+<text x="14" y="430" text-anchor="start">市側 40万円 ＜ 市町村の限度額 60万円</text>
+<text x="14" y="448" text-anchor="start">合算した 190万円では判定しない</text>
+<text x="14" y="486" text-anchor="start">数値・形は自作の例（実在の河川ではない）</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="市道の平面図。被災箇所 A・B・C が並び、A と B の間は 80 m、B と C の間は 120 m と寸法線で示されている。数値は自作の例">
+<!-- 自作の例。離隔は被災箇所の端から端まで（島根県の統一事項の例による） -->
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#222;font-size:12px}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style>
+<marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<text class="b" x="14" y="28" text-anchor="start">市道の平面図（上から下へ）</text>
+<rect x="163" y="44" width="14" height="388" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1"/>
+<rect x="163" y="60" width="14" height="26" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<rect x="163" y="190" width="14" height="39" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<rect x="163" y="385" width="14" height="33" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text class="b" x="152" y="77" text-anchor="end">A 20 m・25万円</text>
+<text class="b" x="152" y="214" text-anchor="end">B 30 m・45万円</text>
+<text class="b" x="152" y="405" text-anchor="end">C 25 m・30万円</text>
+<line class="g" x1="177" y1="86" x2="210" y2="86"/>
+<line class="g" x1="177" y1="190" x2="210" y2="190"/>
+<line class="g" x1="177" y1="229" x2="210" y2="229"/>
+<line class="g" x1="177" y1="385" x2="210" y2="385"/>
+<line class="d" x1="205" y1="138" x2="205" y2="88" marker-end="url(#ah)"/>
+<line class="d" x1="205" y1="138" x2="205" y2="188" marker-end="url(#ah)"/>
+<text class="b" x="218" y="134" text-anchor="start">離隔 80 m</text>
+<text x="218" y="150" text-anchor="start">100 m 以内なので</text>
+<text x="218" y="166" text-anchor="start">一箇所とみなす</text>
+<line class="d" x1="205" y1="307" x2="205" y2="231" marker-end="url(#ah)"/>
+<line class="d" x1="205" y1="307" x2="205" y2="383" marker-end="url(#ah)"/>
+<text class="b" x="218" y="303" text-anchor="start">離隔 120 m</text>
+<text x="218" y="319" text-anchor="start">100 m を超えるので</text>
+<text x="218" y="335" text-anchor="start">別の工事</text>
+<text x="14" y="458" text-anchor="start">離隔は被災箇所の端から端まで（島根県の統一事項の例）</text>
+<text x="14" y="474" text-anchor="start">A+B は 70万円、C は 30万円（自作の例・縮尺なし）</text>
+<text x="14" y="490" text-anchor="start">国の定義ではなく、団体の資料の例による測り方</text>
+</svg>
