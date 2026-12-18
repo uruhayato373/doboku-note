@@ -1,0 +1,74 @@
+<!-- authored 2026-12-18 doboku-note 自作。同じ追加工事の日付を、順番どおりの例Aと、前後と欠けのある例Bで並べる。日付は自作の例で、実在の工事の記録ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="追加工事の指示書から支払までの8つの日付を2つの例で並べた時系列表。例Bは着手が指示書より前で、協議の記録が無く、変更契約の欄が空のまま支払が来ている。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .ok { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .no { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .sw { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; stroke-dasharray: 7 2 1 2; }
+      .lb { fill: #ffffff; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <text class="t12 b c" x="170" y="30">例A 順番どおり</text>
+  <text class="t12 b c" x="313" y="30">例B 前後と欠け</text>
+  <rect class="lb" x="10" y="40" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="62">指示書</text>
+  <rect class="ok" x="100" y="40" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="62">8月1日</text>
+  <rect class="sw" x="246" y="40" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="56">8月5日</text>
+  <text class="m c" x="318" y="70">日付が前後</text>
+  <rect class="lb" x="10" y="82" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="104">着手</text>
+  <rect class="ok" x="100" y="82" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="104">8月5日</text>
+  <rect class="sw" x="246" y="82" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="98">8月2日</text>
+  <text class="m c" x="318" y="112">日付が前後</text>
+  <rect class="lb" x="10" y="124" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="146">協議の記録</text>
+  <rect class="ok" x="100" y="124" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="146">8月20日</text>
+  <rect class="no" x="246" y="124" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="146">書面なし</text>
+  <rect class="lb" x="10" y="166" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="188">変更契約</text>
+  <rect class="ok" x="100" y="166" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="188">9月10日</text>
+  <rect class="no" x="246" y="166" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="188">欄が空</text>
+  <rect class="lb" x="10" y="208" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="230">完成通知</text>
+  <rect class="ok" x="100" y="208" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="230">11月28日</text>
+  <rect class="ok" x="246" y="208" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="230">11月28日</text>
+  <rect class="lb" x="10" y="250" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="272">検査合格</text>
+  <rect class="ok" x="100" y="250" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="272">12月9日</text>
+  <rect class="ok" x="246" y="250" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="272">12月9日</text>
+  <rect class="lb" x="10" y="292" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="314">請求</text>
+  <rect class="ok" x="100" y="292" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="314">12月12日</text>
+  <rect class="ok" x="246" y="292" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="314">12月12日</text>
+  <rect class="lb" x="10" y="334" width="84" height="36" rx="6"/>
+  <text class="t12 b c" x="52" y="356">支払</text>
+  <rect class="ok" x="100" y="334" width="140" height="36" rx="6"/>
+  <text class="t12 c" x="170" y="356">12月26日</text>
+  <rect class="ok" x="246" y="334" width="144" height="36" rx="6"/>
+  <text class="t12 c" x="318" y="350">12月26日</text>
+  <text class="m c" x="318" y="364">3件の随意契約書で</text>
+  <rect class="lb" x="10" y="380" width="380" height="104" rx="8"/>
+  <rect class="ok" x="22" y="388" width="30" height="16" rx="3"/><text x="62" y="400">書面がある</text>
+  <rect class="no" x="22" y="412" width="30" height="16" rx="3"/><text x="62" y="424">書面が無い・欠けている</text>
+  <rect class="sw" x="22" y="436" width="30" height="16" rx="3"/><text x="62" y="448">日付が前後している</text>
+  <text class="m" x="22" y="470">日付は自作の例。上から日付が増え、空欄が無いかを読む</text>
+</svg>
