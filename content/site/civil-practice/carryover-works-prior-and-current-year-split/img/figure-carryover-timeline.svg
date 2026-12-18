@@ -22,11 +22,11 @@ text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragin
 <text x="100" y="108" text-anchor="end" class="h">3月25日</text>
 <circle cx="112" cy="104" r="6" class="ctr"/>
 <text x="126" y="108">部分払の確認を請求</text>
-<line x1="14" y1="132" x2="386" y2="132" class="bnd"/>
-<text x="16" y="126" class="s">3月31日</text>
-<text x="16" y="146" class="s">4月1日</text>
-<circle cx="112" cy="132" r="6" class="law"/>
-<text x="126" y="136" class="h">年度の境目（第208条）</text>
+<line x1="14" y1="123" x2="386" y2="123" class="bnd"/>
+<text x="376" y="115" class="s" text-anchor="end">3月31日</text>
+<text x="376" y="140" class="s" text-anchor="end">4月1日</text>
+<circle cx="112" cy="138" r="6" class="law"/>
+<text x="126" y="142" class="h">年度の境目（第208条）</text>
 <text x="100" y="172" text-anchor="end" class="h">4月5日</text>
 <circle cx="112" cy="168" r="6" class="ctr"/>
 <text x="126" y="172">確認の検査（請求から14日以内）</text>
