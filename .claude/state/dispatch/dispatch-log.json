@@ -15069,6 +15069,24 @@
         "待ち": "観測",
         "再開": "確認 2026-12-19。朝の予約のあと、tenken-2 と ippanron-1 が scheduled になったか"
       }
+    },
+    {
+      "id": "DN-1063",
+      "at": "2026-12-18",
+      "task": "YouTube の維持率曲線を取り、場面ごとの離脱を台本の Writer と QA に渡す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-10",
+      "executor": "claude",
+      "session": "daily-2026-12-18",
+      "outcome": "resumed",
+      "note": "12/18 の YouTube 取得が終わった",
+      "verification": null,
+      "commit": "7c9e793312ec",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
     }
   ]
 }
