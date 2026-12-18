@@ -15135,6 +15135,26 @@
       "commit": "7cc440248a91",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1479",
+      "at": "2026-12-18",
+      "task": "noteの同期計画で添付の配置差と実際の更新を区別する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 1981 をマージ（検査10件・失敗0）。架空データのテストで、同じ版は取り寄せの前後で一致・改訂を検出・版不明は保留を確認。PDFの無い環境の計画は反映待ち234から4、保留230",
+      "commit": "bdfdddd869b2",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-asset-verdict.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
