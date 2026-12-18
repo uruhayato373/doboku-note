@@ -1,0 +1,42 @@
+<!-- authored 2026-12-18 doboku-note 自作。地盤条件の変更から設計図書の変更までの6段階を並べ、公開資料で判断できる段と指針の本文が要る段を色分けする -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="地盤条件の変更から設計図書の変更までの6段階。地盤の事実の確認、改良の幅と外幅の比較、土被り厚を外幅で割る、鉛直土圧の再計算、部材の応力計算、発注者による設計図書の変更の順で、指針の本文が要る段を別の色で示す。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="12" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="24" y="34">1 地盤の事実を押さえる</text>
+  <text class="m" x="24" y="53">試験結果と設計図書の違いを資料で確かめる</text>
+  <path class="dim" d="M200,67V82" marker-end="url(#a)"/>
+  <rect class="warn" x="10" y="84" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="24" y="106">2 改良の幅を外幅と比べる</text>
+  <text class="m" x="24" y="125">外幅程度とみる範囲は指針の本文で確かめる</text>
+  <path class="dim" d="M200,139V154" marker-end="url(#a)"/>
+  <rect class="brand" x="10" y="156" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="24" y="178">3 土被り厚を外幅で割る</text>
+  <text class="m" x="24" y="197">1以上なら割増しの確認へ（報告が引く考え方）</text>
+  <path class="dim" d="M200,211V226" marker-end="url(#a)"/>
+  <rect class="warn" x="10" y="228" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="24" y="250">4 鉛直土圧を計算し直す</text>
+  <text class="m" x="24" y="269">割増しの係数と細目は指針の本文で確かめる</text>
+  <path class="dim" d="M200,283V298" marker-end="url(#a)"/>
+  <rect class="warn" x="10" y="300" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="24" y="322">5 部材の応力を計算し直す</text>
+  <text class="m" x="24" y="341">主筋の引張応力度と斜引張鉄筋の断面積</text>
+  <path class="dim" d="M200,355V370" marker-end="url(#a)"/>
+  <rect class="brand" x="10" y="372" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="24" y="394">6 発注者が設計図書を変更する</text>
+  <text class="m" x="24" y="413">目的物が変わる変更は発注者（約款第18条第4項）</text>
+  <rect class="brand" x="10" y="444" width="18" height="14" rx="3"/>
+  <text class="t12" x="36" y="456">公開資料で判断できる段</text>
+  <rect class="warn" x="10" y="468" width="18" height="14" rx="3"/>
+  <text class="t12" x="36" y="480">指針の本文が要る段</text>
+</svg>
