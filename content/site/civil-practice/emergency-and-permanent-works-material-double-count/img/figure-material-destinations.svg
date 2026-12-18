@@ -9,11 +9,11 @@
       .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
       .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
       .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
-      .ok { fill: #d4edda; stroke: #2e7d32; stroke-width: 1.5; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
       .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
       .dim { stroke: #222; stroke-width: 1.5; fill: none; }
     </style>
-    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#222"/></marker>
   </defs>
   <rect class="brand" x="10" y="12" width="380" height="52" rx="8"/>
   <text class="t12 b" x="200" y="34" text-anchor="middle">応急で設置した鋼矢板（仮締切 50 m）</text>
@@ -23,16 +23,16 @@
   <path class="dim" d="M30,250H50" marker-end="url(#a)"/>
   <path class="dim" d="M30,370H50" marker-end="url(#a)"/>
   <rect class="warn" x="50" y="84" width="130" height="92" rx="8"/>
-  <text class="t12 b" x="115" y="124" text-anchor="middle">A 応急で設置</text>
+  <text class="t12 b" x="115" y="124" text-anchor="middle">1 応急で設置</text>
   <text class="m" x="115" y="144" text-anchor="middle">応急工事の費用</text>
   <path class="dim" d="M180,130H212" marker-end="url(#a)"/>
   <rect class="road" x="214" y="84" width="176" height="92" rx="8"/>
   <text class="t12 b" x="302" y="108" text-anchor="middle">応急工事費</text>
   <text class="m" x="302" y="128" text-anchor="middle">内仮工事費として内書</text>
-  <text class="m" x="302" y="146" text-anchor="middle">算式は C×B/A か D</text>
-  <text class="m" x="302" y="164" text-anchor="middle">同意単価で更正</text>
+  <text class="m" x="302" y="146" text-anchor="middle">C×B/A と D の小さい方で</text>
+  <text class="m" x="302" y="164" text-anchor="middle">D は単価を更正した額</text>
   <rect class="warn" x="50" y="204" width="130" height="92" rx="8"/>
-  <text class="t12 b" x="115" y="244" text-anchor="middle">B 本復旧で</text>
+  <text class="t12 b" x="115" y="244" text-anchor="middle">2 本復旧で</text>
   <text class="t12 b" x="115" y="262" text-anchor="middle">使い回す</text>
   <path class="dim" d="M180,250H212" marker-end="url(#a)"/>
   <rect class="road" x="214" y="204" width="176" height="92" rx="8"/>
@@ -41,15 +41,15 @@
   <text class="m" x="302" y="266" text-anchor="middle">合計と、新材料費の</text>
   <text class="m" x="302" y="284" text-anchor="middle">低い額を入れる</text>
   <rect class="warn" x="50" y="324" width="130" height="92" rx="8"/>
-  <text class="t12 b" x="115" y="364" text-anchor="middle">C 本復旧で</text>
+  <text class="t12 b" x="115" y="364" text-anchor="middle">3 本復旧で</text>
   <text class="t12 b" x="115" y="382" text-anchor="middle">新たに打つ</text>
   <path class="dim" d="M180,370H212" marker-end="url(#a)"/>
   <rect class="road" x="214" y="324" width="176" height="92" rx="8"/>
   <text class="t12 b" x="302" y="348" text-anchor="middle">本工事の材料費</text>
   <text class="m" x="302" y="368" text-anchor="middle">新材料の購入費</text>
-  <text class="m" x="302" y="386" text-anchor="middle">B と同じ区間なら</text>
+  <text class="m" x="302" y="386" text-anchor="middle">2 と同じ区間なら</text>
   <text class="m" x="302" y="404" text-anchor="middle">二重の疑い</text>
   <rect class="bad" x="10" y="432" width="380" height="30" rx="6"/>
-  <text class="t12 b" x="200" y="452" text-anchor="middle">同じ区間の同じ矢板を B と C の両方に入れない</text>
+  <text class="t12 b" x="200" y="452" text-anchor="middle">同じ区間の同じ矢板を 2 と 3 の両方に入れない</text>
   <text class="m" x="200" y="482" text-anchor="middle">自作の例。欄の名前と様式は団体の規程で確かめる</text>
 </svg>
