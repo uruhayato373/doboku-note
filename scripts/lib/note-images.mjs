@@ -247,6 +247,30 @@ export async function waitForImageSequence(read, previous, {
   return result;
 }
 
+const sameSources = (a, b) => a.length === b.length && a.every((src, i) => src === b[i]);
+
+/**
+ * トークン段落を消す。消すたびに確定済みの画像の並びを確かめ、変わっていたら取り消す。
+ * 直前の図のキャプションを Esc で抜けた直後は、エディタの選択がまだその図に残っていることがあり、
+ * DOM の選択を移してすぐ Delete を押すと図のほうが消える（2026-12-16〜18・DN-1313。
+ * 消えるのは毎回、直前にキャプションを入れた図だった）。選択のあと待ってから押す。
+ * @returns {Promise<{ok:true}|{ok:false, reason:string, lost?:boolean}>}
+ */
+export async function deleteTokenParagraph({ select, pressDelete, tokenPresent, readSources, undo, pause = sleep }, expected) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (!(await select())) return { ok: false, reason: 'token段落を特定できず' };
+    await pause(300);
+    await pressDelete(); await pause(400);
+    if (!sameSources(await readSources(), expected)) {
+      await undo(); await pause(600);
+      if (!sameSources(await readSources(), expected)) return { ok: false, reason: 'token削除で画像が消え、取り消せず', lost: true };
+      continue;
+    }
+    if (!(await tokenPresent())) return { ok: true };
+  }
+  return { ok: false, reason: 'token削除に失敗（selection race）' };
+}
+
 /** 直近挿入 figure のキャプションへ alt を best-effort 入力（失敗は無害）。 */
 async function captionLast(page, alt, imageIndex = null) {
   try {
@@ -297,16 +321,22 @@ export async function insertImagesAtPlaceholders(page, images, { tag = '[img]', 
   }, tk);
 
   for (const { token, abs, alt } of images) {
-    // (a) トークン段落を選択→Delete。ProseMirror 再描画で selection が失われ Delete 空振りする
-    //     ことがあるため、トークンが消えるまで最大3回 再選択+Delete（消えないと leftover ABORT になる）。
-    if (!(await selectToken(token))) { failed.push({ token, reason: 'token段落を特定できず' }); continue; }
-    let deleted = false;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      await page.keyboard.press('Delete'); await sleep(400);
-      if (!(await tokenPresent(token))) { deleted = true; break; }
-      await selectToken(token); await sleep(200);
+    // (a) トークン段落を選択→Delete。selection が失われて空振りしたら最大3回 再選択+Delete
+    //     （消えないと leftover ABORT）。確定済みの図を消したら取り消して選び直す。
+    const del = await deleteTokenParagraph({
+      select: () => selectToken(token),
+      pressDelete: () => page.keyboard.press('Delete'),
+      tokenPresent: () => tokenPresent(token),
+      readSources: () => editorSources(page),
+      undo: () => page.keyboard.press('ControlOrMeta+z'),
+    }, sources);
+    if (del.lost) {
+      console.error(tag + ' img-lost token削除で確定済みの図が消え、取り消せず 操作中=' + token + ' ' + basename(abs));
+      const checked = classifyEditorImages(await editorSources(page), sources.length);
+      return { inserted, failed, leftover: await listLeftoverTokens(page), settled: false, interrupted: 'img-lost',
+        settle: { target: sources.length, confirmed: checked.settled, blob: checked.blob, missing: Math.max(1, checked.missing) } };
     }
-    if (!deleted) { failed.push({ token, reason: 'token削除に失敗（selection race）' }); continue; }
+    if (!del.ok) { failed.push({ token, reason: del.reason }); continue; }
 
     // (b-d) caret にアップロード
     const up = await uploadAtCaret(page, abs, { uploadMs });
