@@ -1,0 +1,73 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="契約から検査までの日付を一本の軸に並べ、監督員の通知、交代、検査職員の任命、検査の前後を示す図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .ax { stroke: #8a8a8a; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+  <path class="ax" d="M84 30 V390"/>
+  <rect class="brand" x="96" y="18" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="30" r="5"/>
+  <text class="b" x="24" y="34" text-anchor="start">4/1</text>
+  <text x="104" y="34" text-anchor="start">契約</text>
+  <rect class="brand" x="96" y="58" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="70" r="5"/>
+  <text class="b" x="24" y="74" text-anchor="start">4/5</text>
+  <text x="104" y="74" text-anchor="start">監督員の指定（起案）</text>
+  <text class="l" x="96" y="55" text-anchor="start">+4日</text>
+  <rect class="brand" x="96" y="98" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="110" r="5"/>
+  <text class="b" x="24" y="114" text-anchor="start">4/10</text>
+  <text x="104" y="114" text-anchor="start">着手</text>
+  <text class="l" x="96" y="95" text-anchor="start">+5日</text>
+  <rect class="dng" x="96" y="138" width="270" height="24" rx="6"/>
+  <circle class="dng" cx="84" cy="150" r="5"/>
+  <text class="b" x="24" y="154" text-anchor="start">4/12</text>
+  <text x="104" y="154" text-anchor="start">承諾の書面を出す</text>
+  <text class="l" x="358" y="154" text-anchor="end">通知より前</text>
+  <text class="l" x="96" y="135" text-anchor="start">+2日</text>
+  <rect class="brand" x="96" y="178" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="190" r="5"/>
+  <text class="b" x="24" y="194" text-anchor="start">4/20</text>
+  <text x="104" y="194" text-anchor="start">受注者へ監督員を通知</text>
+  <text class="l" x="96" y="175" text-anchor="start">+8日</text>
+  <rect class="brand" x="96" y="218" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="230" r="5"/>
+  <text class="b" x="24" y="234" text-anchor="start">7/1</text>
+  <text x="104" y="234" text-anchor="start">監督員が交代</text>
+  <text class="l" x="96" y="215" text-anchor="start">+72日</text>
+  <rect class="warn" x="96" y="258" width="270" height="24" rx="6"/>
+  <circle class="warn" cx="84" cy="270" r="5"/>
+  <text class="b" x="24" y="274" text-anchor="start">8/5</text>
+  <text x="104" y="274" text-anchor="start">変更を通知</text>
+  <text class="l" x="358" y="274" text-anchor="end">空白35日</text>
+  <text class="l" x="96" y="255" text-anchor="start">+35日</text>
+  <rect class="brand" x="96" y="298" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="310" r="5"/>
+  <text class="b" x="24" y="314" text-anchor="start">11/20</text>
+  <text x="104" y="314" text-anchor="start">完成の通知</text>
+  <text class="l" x="96" y="295" text-anchor="start">+107日</text>
+  <rect class="brand" x="96" y="338" width="270" height="24" rx="6"/>
+  <circle class="brand" cx="84" cy="350" r="5"/>
+  <text class="b" x="24" y="354" text-anchor="start">11/27</text>
+  <text x="104" y="354" text-anchor="start">検査</text>
+  <text class="l" x="96" y="335" text-anchor="start">+7日</text>
+  <rect class="dng" x="96" y="378" width="270" height="24" rx="6"/>
+  <circle class="dng" cx="84" cy="390" r="5"/>
+  <text class="b" x="24" y="394" text-anchor="start">11/28</text>
+  <text x="104" y="394" text-anchor="start">検査職員の任命（起案）</text>
+  <text class="l" x="358" y="394" text-anchor="end">検査より後</text>
+  <text class="l" x="96" y="375" text-anchor="start">+1日</text>
+  <rect class="brand" x="24" y="428" width="14" height="14" rx="3"/>
+  <text x="46" y="439" text-anchor="start">順に並んだ日付</text>
+  <rect class="warn" x="170" y="428" width="14" height="14" rx="3"/>
+  <text x="192" y="439" text-anchor="start">通知までの空白</text>
+  <rect class="dng" x="24" y="452" width="14" height="14" rx="3"/>
+  <text x="46" y="463" text-anchor="start">前後を確かめる日付</text>
+  <text class="l" x="24" y="488" text-anchor="start">自作の例。日付は架空で、+の日数は前の行からの日数</text>
+</svg>
