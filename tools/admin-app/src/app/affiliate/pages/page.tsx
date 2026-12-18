@@ -1,60 +1,95 @@
+import { SITE_ORIGIN } from '../../../../../../scripts/lib/site-identity.mjs';
 import Link from 'next/link';
-import { DataTable, FilterBar, FilterChip, PanelCard, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, FilterBar, FilterChip, PanelCard, type DataTableColumn } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { Stack } from '@/components/layout';
 import { num } from '@/lib/format';
 import { getCategoryLabel, getAllCategories } from '../../../../../../src/lib/categories';
-import { getAffiliatePages } from '@/lib/affiliate-pages';
+import { getPerformance } from '@/lib/affiliate-performance';
+import { selectPages } from '@/lib/select-affiliate-pages';
+import LayoutReport from './layout-report';
 
 export const dynamic = 'force-dynamic';
 
-export default async function AffiliatePagesPage({ searchParams }: { searchParams: Promise<{ filter?: string; agency?: string; kind?: string; category?: string; page?: string }> }) {
+type Params = Record<string, string | string[] | undefined>;
+const sorts = { impressions: '表示', sessions: 'セッション', clicks: 'クリック', ctr: 'CTR', conversions: 'A8発生' };
+const filters = { '': 'すべて', 'no-click': '表示あり・クリックなし', clicked: 'クリックあり',
+  converted: 'A8発生あり', career: 'キャリア', 'impression-zero': '訪問あり・表示なし', unobserved: '観測行なし' };
+const rate = (r: number | null) => r == null ? '—' : (r * 100).toFixed(3) + '%';
+
+export default async function AffiliatePagesPage({ searchParams }: { searchParams: Promise<Params> }) {
   const params = await searchParams;
-  const data = await getAffiliatePages();
-  const filter = ['inline-zero', 'impression-zero'].includes(params.filter ?? '') ? params.filter! : '';
-  const agency = params.agency ?? '';
-  const kind = params.kind ?? '';
-  const category = params.category ?? '';
-  const categorySet = new Set(data.pages.filter(p => !kind || p.pageKind === kind).map(p => p.category));
-  const categoryOptions = getAllCategories().filter(c => categorySet.has(c.slug));
-  const filtered = data.pages.filter((p) => (!kind || p.pageKind === kind) && (!category || p.category === category) && (!agency || p.agency === agency) && (filter !== 'inline-zero' || p.insertAt.length === 0) && (filter !== 'impression-zero' || p.impressions === 0));
-  const pageCount = Math.max(1, Math.ceil(filtered.length / 100));
-  const page = Math.min(pageCount, Math.max(1, Math.floor(Number(params.page) || 1)));
+  const param = (k: string) => typeof params[k] === 'string' ? params[k] : '';
+  if (param('view') === 'layout' || param('kind') || param('agency') || param('filter') === 'inline-zero') {
+    return <LayoutReport searchParams={Promise.resolve({kind:param('kind'), category:param('category'), filter:param('filter'), agency:param('agency'), page:param('page')})} />;
+  }
+  const data = getPerformance(param('stamp'));
+  const filter = Object.hasOwn(filters, param('filter')) ? param('filter') : '';
+  const sort = Object.hasOwn(sorts, param('sort')) ? param('sort') : 'impressions';
+  const opts = { filter, sort, category: param('category'), q: param('q').trim() };
+  const list = selectPages(data.pages, opts);
+  const size = 50;
+  const last = Math.max(1, Math.ceil(list.length / size));
+  const page = Math.min(last, Math.max(1, Math.floor(Number(param('page')) || 1)));
   const href = (changes: Record<string, string>) => {
-    const query = new URLSearchParams({ filter, agency, kind, category, ...changes, page: changes.page ?? '' });
-    for (const [k, v] of [...query]) if (!v) query.delete(k);
-    return `/affiliate/pages?${query}`;
+    const search = new URLSearchParams({ ...opts, stamp: param('stamp'), ...changes });
+    for (const [k,v] of [...search]) if (!v) search.delete(k);
+    return '/affiliate/pages?' + search;
   };
-  const columns: DataTableColumn[] = [
-    { key: 'title', label: 'ページ', wrap: true },
-    { key: 'chars', label: '本文字数', num: true },
-    { key: 'tables', label: '表', num: true },
-    { key: 'inline', label: '本文中の枠', wrap: true },
-    { key: 'placements', label: '画像面・案件・素材・ピクセル', wrap: true },
-    { key: 'impressions', label: '可視表示', num: true },
-    { key: 'links', label: '確認', wrap: true },
-  ].map((c) => ({ ...c, sortable: false }));
-  const rows: DataTableRow[] = filtered.slice((page - 1) * 100, page * 100).map((p) => ({
+  const sum = (key: 'impressions'|'clicks'|'conversions') => list.reduce((n, p) => n + (p[key] ?? 0), 0);
+  const shown = sum('impressions'), clicked = sum('clicks');
+  const showCount = (n: number) => data.complete || n > 0 ? num(n) : '—';
+  const observed = list.some(p => p.impressions != null || p.clicks != null);
+  const columns: DataTableColumn[] = ['記事・広告の内訳','訪問','可視表示','クリック','CTR','A8 発生','確定','確定報酬'].map((label,i) =>
+    ({ key: ['title','sessions','impressions','clicks','ctr','conversions','approved','yen'][i], label, num: i > 0, wrap: i === 0, sortable: false }));
+  const rows = list.slice((page-1)*size, page*size).map(p => ({
     id: p.path,
-    values: { title: p.title, chars: p.chars, tables: p.tables, inline: `${p.insertAt.length} 枠`, impressions: p.impressions },
+    values: { title:p.title, sessions:p.sessions, impressions:p.impressions, clicks:p.clicks, ctr:rate(p.ctr), conversions:p.conversions,
+      approved:p.sale?.approved ?? null, yen:p.sale?.yen == null ? null : num(p.sale.yen)+'円' },
     cells: {
-      title: <><span className="line-clamp-2" title={p.title}>{p.title}</span><div className="text-xs text-muted-foreground">{p.group}{p.career ? ' / career' : ''}</div><div className="text-xs text-muted-foreground break-all">{p.path}</div></>,
-      inline: <>{p.insertAt.length} 枠{p.inlineReason && <div className="text-xs">{p.inlineReason}</div>}{p.insertAt.map((s) => <div key={s.slot} className="text-xs">{s.afterLabel}</div>)}</>,
-      placements: <>{p.slotDetails.map(r => <div key={r.slot} className="text-xs">{r.slot}: {r.program}<br />{r.creative}<br />ピクセル: {r.pixel || '—'} / 表示: {p.slotImpressions === null ? '未取得' : num(p.slotImpressions[r.slot] ?? 0)}</div>)}</>,
-      links: <Stack gap="sm"><a href={`http://localhost:3020${p.path}`} target="_blank" rel="noreferrer" className="underline">開く</a>{!p.crops.length && <span className="text-xs text-muted-foreground">未撮影・見た目は未検証</span>}{p.crops.map((c) => <a key={c.href} href={c.href} target="_blank" rel="noreferrer" className="text-xs underline">{c.label}</a>)}</Stack>,
-    },
+      title: <div className="space-y-1">
+        <a className="underline" href={SITE_ORIGIN+p.path} target="_blank" rel="noreferrer">{p.title}</a>
+        {p.title !== p.path && <div className="break-all text-xs text-muted-foreground">{p.path}</div>}
+        {p.slots.length > 0 && <details><summary className="cursor-pointer text-xs">配置・案件別の実績（{p.slots.length}）</summary>
+          {p.slots.map(([key,c]) => <div key={key} className="text-xs">{key}　{showCount(c.impressions)} 表示 ／ {showCount(c.clicks)} クリック</div>)}</details>}
+        {p.sale && <div className="text-xs">取消 {p.sale.cancelled} 件 ／ 未確定等 {p.sale.count-p.sale.cancelled-p.sale.approved} 件</div>}
+      </div>
+    }
   }));
   return <Stack gap="lg">
-    <PageHead title="ページ別の広告" sub={data.loaded ? `GA4 ${data.reportDate} 取得（${data.period}）${data.truncated ? '・取得上限による省略あり' : ''}` : 'GA4 可視表示の記録なし'} />
-    <PanelCard title={`記事・基準書 ${num(data.pages.length)} ページ`}>
-      <p className="text-sm">本文中 0 枠: {num(data.distribution[0])} ／ 1 枠: {num(data.distribution[1])} ／ 2 枠: {num(data.distribution[2])} ／ 3 枠: {num(data.distribution[3])}</p>
+    <PageHead title="ページ別の広告" sub={data.period ? 'GA4　'+data.period.startDate+' 〜 '+data.period.endDate+'　全ASPの広告表示・クリックと、A8転職案件の成果' : 'GA4 未取得'} />
+    <FilterBar><FilterChip active href="/affiliate/pages">記事別実績</FilterChip><FilterChip active={false} href="/affiliate/pages?view=layout">配置・素材の確認</FilterChip></FilterBar>
+    <PanelCard title="記事を絞り込む">
+      <Stack gap="sm">
+        <form action="/affiliate/pages" className="flex flex-wrap items-center gap-2 text-sm">
+          <input type="hidden" name="filter" value={filter} />
+          <select name="stamp" aria-label="集計期間" defaultValue={param('stamp')}><option value="">最新の期間</option>
+            {data.periods.map(r => <option key={r.stamp} value={r.stamp}>{r.start} 〜 {r.end}（{r.collected} 取得）</option>)}</select>
+          <select name="category" aria-label="カテゴリ" defaultValue={opts.category}><option value="">全カテゴリ</option>
+            {getAllCategories().map(c => <option key={c.slug} value={c.slug}>{getCategoryLabel(c.slug)}</option>)}</select>
+          <input className="rounded-md border bg-background px-2 py-1 dark:border-input" name="q" aria-label="記事名・URL" placeholder="記事名・URL" defaultValue={opts.q} />
+          <select name="sort" aria-label="並び順" defaultValue={sort}>{Object.entries(sorts).map(([k,v]) => <option key={k} value={k}>{v}の多い順</option>)}</select>
+          <button type="submit" className="rounded-md bg-primary px-3 py-1 text-primary-foreground">表示する</button>
+          <Link href="/affiliate/pages" className="underline">解除</Link>
+        </form>
+        <FilterBar>{Object.entries(filters).map(([key,label]) => <FilterChip key={key} active={filter===key} href={href({filter:key})}>{label}</FilterChip>)}</FilterBar>
+        <p>{num(list.length)} ページ　｜　{observed ? showCount(shown)+' 表示　'+showCount(clicked)+' クリック　CTR '+rate(data.complete && shown ? clicked/shown : null) : '広告の観測行なし'}　｜　A8 帰属確認 {sum('conversions') || '—'} 件</p>
+        {data.stamp && data.stamp.slice(0,10) < '2026-12-18' && <p>旧計測のため、サイト内移動後のイベントが最初のページに含まれることがあります。</p>}
+        {!data.complete && <p>GA4 が未取得または不完全です。欠測を含むためCTRは表示しません。</p>}
+      </Stack>
     </PanelCard>
-    <FilterBar>{[['', '全種類'], ['doc', '記事'], ['standards', '基準書']].map(([value,label]) => <FilterChip key={value} active={kind === value} href={href({ kind: value, category: '', agency: '' })}>{label}</FilterChip>)}</FilterBar>
-    <FilterBar><FilterChip active={!category} href={href({ category: '' })}>全カテゴリ</FilterChip>{categoryOptions.map(({ slug: c }) => <FilterChip key={c} active={category === c} href={href({ category: c })}>{getCategoryLabel(c)}</FilterChip>)}</FilterBar>
-    <FilterBar>{[['', 'すべて'], ['inline-zero', '本文中 0 枠'], ['impression-zero', '可視表示 0']].map(([value, label]) => <FilterChip key={value} active={filter === value} href={href({ filter: value })}>{label}</FilterChip>)}</FilterBar>
-    <FilterBar><FilterChip active={!agency} href={href({ agency: '' })}>全機関</FilterChip>{[...new Map(data.pages.filter(p => p.agency).map((p) => [p.agency, p.agencyName]))].map(([id, name]) => <FilterChip key={id} active={agency === id} href={href({ agency: id })}>{name}</FilterChip>)}</FilterBar>
-    <p className="text-sm text-muted-foreground">{num(filtered.length)} 件・本文字数の多い順（{page} / {pageCount} ページ）</p>
-    <DataTable columns={columns} rows={rows} pageSize={100} />
-    <nav aria-label="ページ送り" className="flex gap-4">{page > 1 && <Link href={href({ page: String(page - 1) })} className="underline">前へ</Link>}{page < pageCount && <Link href={href({ page: String(page + 1) })} className="underline">次へ</Link>}</nav>
+    <PanelCard title="成果の取得状況">
+      <p className="text-sm">A8　{data.a8.available && data.a8.collected ? data.a8.collected+' 取得' : '未取得'}{data.a8.partial && '（一部のみ）'}
+        {(data.a8.provisional || data.a8.partial || data.a8.failed) && ' ／ 成果は暫定'}
+        {data.a8.failed && ' ／ '+data.a8.last+' の週次取得に失敗。再認証後も次回取得まで反映されません。'}</p>
+      <p className="text-xs text-muted-foreground">訪問は同じ期間のセッション数です。A8の成果は期間内にクリックされた自サイトの転職案件のみ。発生は取消を含み、確定報酬は最新の明細によります。送客元不明 {data.unknown.count || (data.a8.available && !data.a8.provisional && !data.a8.partial && !data.a8.failed ? 0 : '—')} 件は記事に配分しません。— は該当する記録なし・未取得。過去の配置も集計します。</p>
+      <details className="text-sm"><summary className="cursor-pointer">もしも　{data.promos.length ? data.promoPeriod.from+' 〜 '+data.promoPeriod.to+'（'+data.promoDate+' 取得）' : '未取得'}　案件別のみ</summary>
+        <p>最新月のサイト別集計です。記事ごとの数字には含みません。</p>
+        {data.promos.map(p => <p key={p.programId}>{p.programName}　{num(p.clicks)} クリック ／ 発生 {p.conversions} ／ 確定 {p.approved} ／ {num(p.revenueYen)}円</p>)}
+      </details>
+    </PanelCard>
+    {list.length ? <DataTable columns={columns} rows={rows} pageSize={size}/> :
+      <p>条件に合う記録がありません。期間や絞り込みを変えてください。</p>}
+    <nav aria-label="ページ送り" className="flex gap-4">{page>1 && <Link href={href({page:String(page-1)})}>前へ</Link>}{page} / {last}{page<last && <Link href={href({page:String(page+1)})}>次へ</Link>}</nav>
   </Stack>;
 }

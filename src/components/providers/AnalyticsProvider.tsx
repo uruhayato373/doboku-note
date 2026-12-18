@@ -20,6 +20,14 @@ const PRODUCT_LINK_SELECTOR = ["note.com/", "coconala.com/", "amazon.co.jp/", "p
   .map((host) => `a[href*="${host}"]`)
   .join(", ");
 
+// 記事とASPの対応は、その時点の実リンクで記録する。現在の配置から過去分を推測しない。
+function affiliateParams(root: HTMLElement) {
+  const link = root instanceof HTMLAnchorElement ? root : root.querySelector<HTMLAnchorElement>("a[href]");
+  const ref = link && productReferralOf(link.href);
+  if (!ref || (ref.destination !== "a8" && ref.destination !== "moshimo")) return {};
+  return { product_destination: ref.destination, product_id: ref.productId };
+}
+
 /** EXP-053: 本文中の note 案内の案（image / text）。案の枠（data-note-body-arm）の中の note CTA だけ。見えている案が割り当て */
 const noteBodyArmOf = (el: Element) => el.closest<HTMLElement>("[data-note-body-arm]")?.dataset.noteBodyArm;
 
@@ -103,6 +111,7 @@ export default function AnalyticsProvider() {
         label: anchor.dataset.ctaLabel || el.dataset.ctaLabel || anchor.getAttribute("href") || "(unknown)",
         params: {
           // 回遊カードは、写真サムネイルか OGP の縮小かをカード（<a data-thumb>）が持つ（DN-1040）。面の placement が無ければそれを使う
+          ...(kind === "affiliate" ? affiliateParams(anchor) : {}),
           cta_placement: el.dataset.ctaPlacement || (kind === "nav" && anchor.dataset.thumb ? `thumb-${anchor.dataset.thumb}` : kind === "nav" ? "text" : "(unknown)"),
         },
       });
@@ -196,6 +205,7 @@ export default function AnalyticsProvider() {
             category: event.category,
             label: el.dataset.ctaLabel || "(unknown)",
             params: {
+              ...(kind === "affiliate" ? affiliateParams(el) : {}),
               cta_placement: el.dataset.ctaPlacement || "(unknown)",
             },
           });

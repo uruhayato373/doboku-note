@@ -240,12 +240,14 @@ const Ga4Sections = z.strictObject({
             page: z.string(),
             label: z.string().describe('event_label（広告のラベル。案件は catalog の ctaLabels で引く）'),
             placement: z.string().describe('cta_placement（面）'),
+            destination: z.string().optional(),
+            productId: z.string().optional(),
             date: jstDate('クリックの日（表示は窓の合計なので null）').nullable(),
             eventName: z.enum(['affiliate_cta_click', 'affiliate_cta_impression']),
             eventCount: count('イベント件数'),
           }),
         )
-        .superRefine(uniqueBy((r) => [r.page, r.label, r.placement, r.date ?? '', r.eventName].join('\u0000'), 'page×label×placement×date×eventName')),
+        .superRefine(uniqueBy((r) => [r.page, r.label, r.placement, r.date ?? '', r.eventName, r.destination ?? '', r.productId ?? ''].join('\u0000'), 'page×label×placement×date×eventName×destination×productId')),
     })
     .superRefine((r, ctx) => {
       r.rows.forEach((row, i) => {
