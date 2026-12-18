@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="検査で手直しを指示されてから完成とみなされるまでの流れ。国の資料で決まる段階と団体の規程で決まる段階を分けて示す">
+  <!-- 実線の枠は国の資料で確かめた段階、破線の枠は団体の規程で決まる段階 -->
+  <defs>
+    <style>
+      text { font-family: Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif; fill: #1a3a5c; font-size: 13px; text-anchor: middle; }
+      .h { font-size: 14px; font-weight: bold; }
+      .s { font-size: 11px; fill: #555; }
+      .nat { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .org { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; stroke-dasharray: 5 3; }
+      .done { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .arrow { fill: none; stroke: #2e6da4; stroke-width: 2; marker-end: url(#a); }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4" /></marker>
+  </defs>
+  <rect width="400" height="500" fill="#ffffff" />
+  <rect x="40" y="12" width="320" height="52" rx="8" class="nat" />
+  <text x="200" y="34" class="h">検査で不合格・手直しの指示</text>
+  <text x="200" y="53" class="s">共通仕様書 1-1-1-24 第5項（期限つき）</text>
+  <path d="M200 66V82" class="arrow" />
+  <rect x="40" y="84" width="320" height="52" rx="8" class="org" />
+  <text x="200" y="106" class="h">指示書の様式・期限の日数</text>
+  <text x="200" y="125" class="s">団体の規程で確かめる</text>
+  <path d="M200 138V154" class="arrow" />
+  <rect x="40" y="156" width="320" height="52" rx="8" class="nat" />
+  <text x="200" y="178" class="h">受注者が修補し、完了を報告</text>
+  <text x="200" y="197" class="s">約款第32条第6項（直ちに修補）</text>
+  <path d="M200 210V226" class="arrow" />
+  <rect x="40" y="228" width="320" height="52" rx="8" class="nat" />
+  <text x="200" y="250" class="h">監督職員が修補箇所を確認</text>
+  <text x="200" y="269" class="s">手引き 本文頁186（国の運用例）</text>
+  <path d="M200 282V298" class="arrow" />
+  <rect x="40" y="300" width="320" height="52" rx="8" class="nat" />
+  <text x="200" y="322" class="h">検査職員へ報告</text>
+  <text x="200" y="341" class="s">手引き 本文頁186（国の運用例）</text>
+  <path d="M200 354V370" class="arrow" />
+  <rect x="40" y="372" width="320" height="52" rx="8" class="org" />
+  <text x="200" y="394" class="h">再検査か、報告での確認か</text>
+  <text x="200" y="413" class="s">修補部分だけか・省略できるかは団体の規程</text>
+  <path d="M200 426V440" class="arrow" />
+  <rect x="40" y="442" width="320" height="50" rx="8" class="done" />
+  <text x="200" y="464" class="h">修補の完了を工事の完成とみなす</text>
+  <text x="200" y="482" class="s">約款第32条第6項</text>
+</svg>
