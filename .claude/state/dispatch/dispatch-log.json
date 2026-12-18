@@ -15229,6 +15229,21 @@
       "commit": "8304786fde9f",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1478",
+      "at": "2026-12-18",
+      "task": "ショート動画は storyboard に場面が無く、維持率の場面ごとの離脱が出ない",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "dropped",
+      "note": "ショートは60秒未満で場面が1〜3個しかなく、場面ごとの離脱を出しても直す単位にならない。維持率は動画全体の値で読む。通常動画の場面別の離脱は既に出ている",
+      "verification": null,
+      "commit": "3d44822db5cc",
+      "reopenWhen": "ショートの平均視聴率が通常動画より低い状態が2か月続き、原因を場面で切り分けたくなったとき"
     }
   ]
 }
