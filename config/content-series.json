@@ -3797,17 +3797,23 @@
                 "content/site/civil-practice/budget-and-funding-sources/article.mdx"
               ],
               "wave": 3,
-              "note": "第2章 A-05 に関連。教材案「事業費の積上げ表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第2章 A-05 に関連。教材案「事業費の積上げ表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/budget-request-works-vs-consignment/article.mdx"
+              ]
             },
             {
               "id": "P026",
-              "title": "国費と一般財源の合計が事業費とずれる原因を追う",
+              "title": "事業費と財源内訳の差を、地方債・特定財源・補助対象外に分けて追う",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/budget-and-funding-sources/article.mdx"
               ],
               "wave": 3,
-              "note": "第2章 A-05 に関連。教材案「財源内訳の照合表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第2章 A-05 に関連。教材案「財源内訳の照合表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「国費と一般財源の合計が事業費とずれる原因を追う」）。",
+              "paths": [
+                "content/site/civil-practice/project-cost-vs-funding-breakdown-gap/article.mdx"
+              ]
             },
             {
               "id": "P027",
@@ -3817,7 +3823,10 @@
                 "content/site/civil-practice/budget-and-funding-sources/article.mdx"
               ],
               "wave": 3,
-              "note": "第2章 A-05 に関連。教材案「年度別の支払図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第2章 A-05 に関連。教材案「年度別の支払図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/multi-year-works-payment-year-allocation/article.mdx"
+              ]
             },
             {
               "id": "P028",
@@ -3827,7 +3836,10 @@
                 "content/site/civil-practice/budget-and-funding-sources/article.mdx"
               ],
               "wave": 3,
-              "note": "第2章 A-05 に関連。教材案「年度の区分表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第2章 A-05 に関連。教材案「年度の区分表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+              ]
             },
             {
               "id": "P029",
@@ -3837,37 +3849,49 @@
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-31 に関連。教材案「手続日の比較図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-31 に関連。教材案「手続日の比較図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/contract-date-before-grant-decision-check/article.mdx"
+              ]
             },
             {
               "id": "P030",
-              "title": "補助区間と単独区間にまたがる工事の共通費を説明する",
+              "title": "補助事業と単独事業を合わせた工事の共通仮設費率の出し方を説明する",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-31 に関連。教材案「区間と費用の分担図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-31 に関連。教材案「区間と費用の分担図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「補助区間と単独区間にまたがる工事の共通費を説明する」）。",
+              "paths": [
+                "content/site/civil-practice/subsidy-and-own-works-common-temporary-rate/article.mdx"
+              ]
             },
             {
               "id": "P031",
-              "title": "実績報告の工事費を支払台帳までさかのぼる",
+              "title": "実績報告の工事費を、契約と支出の記録までさかのぼって確かめる",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-31 に関連。教材案「金額の突合表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-31 に関連。教材案「金額の突合表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「実績報告の工事費を支払台帳までさかのぼる」）。",
+              "paths": [
+                "content/site/civil-practice/completion-report-cost-to-payment-records/article.mdx"
+              ]
             },
             {
               "id": "P032",
-              "title": "補助金で整備した施設の転用相談で確認する交付条件",
+              "title": "補助金で整備した施設を別の用途で使う相談を受けたとき、国の財産処分の承認が要るかを確かめる",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-31 に関連。教材案「用途変更の判断図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第6章 A-31 に関連。教材案「用途変更の判断図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。 2026-12-18 運営者の決定で題を直した（旧題「補助金で整備した施設の転用相談で確認する交付条件」）。",
+              "paths": [
+                "content/site/civil-practice/subsidized-facility-reuse-disposal-approval/article.mdx"
+              ]
             },
             {
               "id": "P033",
@@ -3877,7 +3901,10 @@
                 "content/site/civil-practice/land-acquisition-compensation/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-23 に関連。教材案「用地境界の色分け」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-23 に関連。教材案「用地境界の色分け」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/acquired-vs-leased-land-area-split/article.mdx"
+              ]
             },
             {
               "id": "P034",
@@ -3887,27 +3914,36 @@
                 "content/site/civil-practice/land-acquisition-compensation/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-23 に関連。教材案「買収前後の動線図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-23 に関連。教材案「買収前後の動線図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/residual-land-access-after-works/article.mdx"
+              ]
             },
             {
               "id": "P035",
-              "title": "借地の原状回復を引渡し時の写真と突き合わせる",
+              "title": "借地を返す前に、借りた時の写真と現況を突き合わせる",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/land-acquisition-compensation/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-23 に関連。教材案「返地時の対照記録」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-23 に関連。教材案「返地時の対照記録」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。 2026-12-18 運営者の決定で題を直した（旧題「借地の原状回復を引渡し時の写真と突き合わせる」）。",
+              "paths": [
+                "content/site/civil-practice/leased-land-restoration-photo-matching/article.mdx"
+              ]
             },
             {
               "id": "P036",
-              "title": "試掘調査の範囲変更が発注時期にどう響くか",
+              "title": "試掘の結果で本発掘の範囲が変わったときの、工区と発注時期の組み直し",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/buried-cultural-property-survey/article.mdx"
               ],
               "wave": 3,
-              "note": "第6章 A-24 に関連。教材案「発掘調査と工事の工程表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-24 に関連。教材案「発掘調査と工事の工程表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「試掘調査の範囲変更が発注時期にどう響くか」）。",
+              "paths": [
+                "content/site/civil-practice/trial-excavation-scope-change-order-timing/article.mdx"
+              ]
             }
           ]
         },
