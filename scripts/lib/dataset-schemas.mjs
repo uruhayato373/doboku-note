@@ -247,6 +247,29 @@ const CoconalaOrderRow = z
       .describe('納品した成果物'),
     tensakuMinutes: count('最終赤入れの所要時間（分）').nullable().optional(),
     memo: z.string().optional(),
+    verdict: z
+      .object({
+        overall: z.enum(['A', 'B', 'C']).describe('全体の判定（こちらで決めた 3 段階。試験の採点とは別）'),
+        axes: z.record(z.string().min(1), z.enum(['A', 'B', 'C'])).optional().describe('観点別の判定（観点名 → A/B/C。観点は運用テンプレの表のとおり）'),
+      })
+      .strict()
+      .optional()
+      .describe('添削・診断の判定の記録（grade は級なので別の欄）。納品のたびに書く'),
+    needs: z
+      .array(
+        z
+          .object({
+            askedOn: jstDate('納品文で聞いた日'),
+            answeredOn: jstDate('答えが届いた日').nullable().describe('答えなしは null'),
+            interest: z.enum(['yes', 'maybe', 'no']).nullable().optional().describe('使ってみたいか'),
+            perMonth: count('希望する月あたりの本数').nullable().optional(),
+            acceptablePriceYen: yen('続けやすいと答えた料金（円）').nullable().optional(),
+            note: z.string().optional().describe('補足の要旨。購入者の文面は写さず、個人を特定しない言い方に直して短く'),
+          })
+          .strict(),
+      )
+      .optional()
+      .describe('納品文で聞いたニーズの質問と回答（任意）'),
     quote: z
       .object({ amountYen: yen('見積り額'), basis: z.string(), proposedAt: isoTime('提案日時'), purchasedAt: isoTime('購入日時') })
       .strict()
