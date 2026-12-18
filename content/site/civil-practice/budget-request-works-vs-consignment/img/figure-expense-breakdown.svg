@@ -11,6 +11,7 @@
       .l { stroke: #8a8a8a; stroke-width: 1.5; fill: none; }
     </style>
   </defs>
+  <text x="20" y="30">自作の例（架空の市道拡幅）</text>
   <text class="t" x="92" y="52">費用</text>
   <text class="t" x="198" y="52">契約の種類</text>
   <text class="t" x="280" y="52">節の区分</text>
@@ -56,8 +57,8 @@
   <rect class="b-w" x="280" y="390" width="86" height="60"/>
   <text class="k" x="323" y="416" text-anchor="middle">団体の</text>
   <text class="k" x="323" y="434" text-anchor="middle">予算科目表</text>
-  <rect class="b-b" x="20" y="466" width="14" height="14"/>
-  <text x="40" y="477">別記の説明欄で確かめられる節</text>
-  <rect class="b-w" x="20" y="484" width="14" height="14"/>
-  <text x="40" y="495">団体の予算科目表で確かめる点</text>
+  <rect class="b-b" x="20" y="458" width="14" height="14"/>
+  <text x="40" y="469">別記の説明欄で確かめられる節</text>
+  <rect class="b-w" x="20" y="476" width="14" height="14"/>
+  <text x="40" y="487">団体の予算科目表で確かめる点</text>
 </svg>
