@@ -11050,6 +11050,33 @@
       "egov": {
         "lawId": "403M50004000020"
       }
+    },
+    {
+      "id": "board-of-audit-report-s25-issued-material-leftover",
+      "title": "昭和25年度決算検査報告 不当事項（官給資材の残材の処置・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s25/1950-s25-0040-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s26-issued-material-recovery",
+      "title": "昭和26年度決算検査報告 不当事項（官給材料の残材の回収・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s26/1951-s26-0050-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s38-supplied-concrete-acceptance",
+      "title": "昭和38年度決算検査報告 不当事項（支給した生コンクリートの検収数量・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s38/1963-s38-0187-0.htm"
+      }
     }
   ]
 }
