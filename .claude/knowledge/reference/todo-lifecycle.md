@@ -6,7 +6,8 @@
 ## 原則
 - UI（admin /todo）は SSOT を持たない。表示は backlog.md・todo-claims.json・.claude/plans・dispatch-log からの導出のみ
 - 状態は新台帳へ複製せず導出する。優先順 IN_PROGRESS > BLOCKED > THIS_WEEK > THIS_MONTH > PLANNED > BACKLOG
-- 外部公開・課金・削除・deploy は TODO UI から実行しない。UI のアクションは副作用のないコピーに限定
+- 外部公開・課金・削除・deploy は TODO UI から実行しない。UI のアクションは、作業依頼の文のコピー（副作用なし）と、手元の台帳への限定した状態の変更（担当の登録と解除・保留・再開・優先度/期日/時期・観測）だけ。保存はこの Mac から開き、保存を有効にして起動したときに限り、CLI と同じ `transact` を通す。完了・統合・見送り・起票と git の commit・push は UI から行わない（条件と検査 → [tools/admin-app/README.md](../../../tools/admin-app/README.md)「バックログの状態を画面から変える」）
+- 承認待ち・条件待ちを解くには、その案件自身の根拠が要る。再開条件に書いた別の案件が終わったことだけでは解かない（管理画面は「前提が終了した待ち」として候補に出すだけで、状態は変えない）
 
 ## plan が必要な条件（どれか1つ）
 複数フェーズ／外部書込み／破壊的操作／収益影響／複数の受入ゲート。単純な1ファイル修正は plan 不要。
