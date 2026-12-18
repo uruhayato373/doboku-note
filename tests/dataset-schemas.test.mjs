@@ -535,6 +535,10 @@ test('business.experiments: 自動計測（source: auto）の行は型を持ち�
   const E = SCHEMAS.Experiments;
   assertOk(E, ledger([exp({ measurements: [auto()] })]));
   assertOk(E, ledger([exp({ measurements: [auto({ pre: { startDate: '2026-08-19', endDate: '2026-09-15', value: null, volume: 0 } })] })]));
+  // Bing の集計（sumBingPages）は窓に weeks を足して返す。型が止めて書き込み全体が失敗した（DN-1477）
+  const w = { startDate: '2026-08-19', endDate: '2026-09-15', value: 0.02, volume: 500, weeks: 3 };
+  assertOk(E, ledger([exp({ measurements: [auto({ metric: 'bing.ctr', pre: w, post: { ...w, weeks: 0, value: null } })] })]), 'bing.ctr の weeks');
+  assertFails(E, ledger([exp({ measurements: [auto({ pre: { ...w, weeks: 1.5 } })] })]), /measurements\.0\.pre\.weeks/);
   assertOk(E, ledger([exp({ measurements: [{ measured_at: '2026-09-14T09:04:58+09:00', source: 'data/x/history.json', anything: { goes: 1 } }] })]), '手で書いた計測');
   assertFails(E, ledger([exp({ measurements: [auto({ complete: 'yes' })] })]), /^experiments\.0\.measurements\.0\.complete/);
   assertFails(E, ledger([exp({ measurements: [auto({ measuredAt: '2026-10-02T09:22:10+09:00' })] })]), /measurements\.0\.measuredAt/);

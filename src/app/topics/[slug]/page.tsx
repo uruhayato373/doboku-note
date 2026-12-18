@@ -118,7 +118,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
       {topic.intro && topic.intro.length > 0 && (
         <TopicSection id="topic-intro" label="このテーマの要点">
           <h2 className="mb-4 font-serif text-2xl font-bold text-(--ink)">{topic.introHeading ?? `${topic.label}で押さえること`}</h2>
-          <div className="max-w-[780px] space-y-4 text-[15px] leading-[1.9] text-(--ink-body)">
+          <div className="max-w-[780px] space-y-4 text-px-15 leading-[1.9] text-(--ink-body)">
             {topic.intro.map((paragraph) => <p key={paragraph.slice(0, 24)}>{paragraph}</p>)}
           </div>
         </TopicSection>
@@ -134,11 +134,11 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
                 <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-(--accent) text-sm font-bold text-white">{i + 1}</span>
                 <div className="min-w-0">
                   <h3 className="font-serif text-lg font-bold text-(--ink)">{step.label}</h3>
-                  <p className="mt-1 text-[15px] leading-[1.8] text-(--ink-body)">{step.summary}</p>
+                  <p className="mt-1 text-px-15 leading-[1.8] text-(--ink-body)">{step.summary}</p>
                   {step.docs.length > 0 && (
                     <ul className="mt-2 space-y-1">
                       {step.docs.map((doc) => (
-                        <li key={doc.slug} className="text-[14px]"><Link href={getPublicDocPath(doc.slug)} className="focus-ring text-(--accent) hover:underline">{doc.title}</Link></li>
+                        <li key={doc.slug} className="text-px-14"><Link href={getPublicDocPath(doc.slug)} className="focus-ring text-(--accent) hover:underline">{doc.title}</Link></li>
                       ))}
                     </ul>
                   )}
@@ -156,7 +156,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             {topic.examDiffs.map((diff) => (
               <div key={diff.exam} className="border-l-2 border-(--rule-soft) pl-4 dark:border-(--rule-soft)">
                 <dt className="font-serif text-base font-bold text-(--ink)">{diff.exam}</dt>
-                <dd className="mt-1 text-[15px] leading-[1.8] text-(--ink-body)">{diff.text}</dd>
+                <dd className="mt-1 text-px-15 leading-[1.8] text-(--ink-body)">{diff.text}</dd>
               </div>
             ))}
           </dl>

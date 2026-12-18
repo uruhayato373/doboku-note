@@ -44,6 +44,7 @@ target: coconala-order
 ## 担当外
 
 - 添削下書きの生成そのもの → `civil-keiken-tensaku-drafter`（`/keiken-tensaku` 経由）
+- 総監・建設部門・主任技士の添削下書き → `tensaku-drafter`（採点は `tensaku-qa`）
 - 最終赤入れ・トークルーム返信送信・評価の送信 → 運営者
 - 出品・修正・価格/状態・休止/再開・出品文面 → `coconala-listing-operator`
 - 閲覧・お気に入り・撤退ライン → `coconala-traffic-analyst`

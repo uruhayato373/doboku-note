@@ -32,7 +32,8 @@
  * ---------------------------------------------------------------------------
  */
 import { spawn, spawnSync } from 'node:child_process';
-import { hostname } from 'node:os';
+import { existsSync } from 'node:fs';
+import { homedir, hostname } from 'node:os';
 
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { dirname, join } from 'node:path';
@@ -322,7 +323,7 @@ async function main() {
   // 収集スクリプト（weekly-review.sh）が、いま回す範囲を決めるのに読む（all | post | none の 1 語だけを出す）
   if (args.resumePlan) { console.log(resumePlan({ today: todayJst(), now: Date.now(), runs: readRuns().runs })); return; }
   const kdp = kdpMonthsDue();
-  const stages = buildStages({ kdpMonths: kdp.months, competitorScans: competitorScans(), noteAuditLastAt: noteAuditLastAt(), noteTrafficMonthFetchedAt: noteTrafficMonthFetchedAt() });
+  const stages = buildStages({ kdpMonths: kdp.months, competitorScans: competitorScans(), noteAuditLastAt: noteAuditLastAt(), noteTrafficMonthFetchedAt: noteTrafficMonthFetchedAt(), xCliAvailable: existsSync(join(homedir(), '.local/bin/twitter')) });
   if (args.plan) {
     const view = stages.map((s) => ({ id: s.id, phase: s.phase, title: s.title, skip: s.skip ?? null, commands: s.commands.map((c) => c.argv.join(' ')), verify: (s.verify ?? []).map((id) => ({ id, command: verifyCommand(id).argv.join(' ') + (s.verifyIfNewRun?.[id] ? '（この回に run が増えたときだけ）' : '') })) }));
     if (args.json) console.log(JSON.stringify({ stages: view, kdpProblem: kdp.problem ?? null }, null, 2));

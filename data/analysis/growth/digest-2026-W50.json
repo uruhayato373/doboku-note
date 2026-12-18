@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "week": "2026-W50",
+  "period": {
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-13"
+  },
+  "baseline": {
+    "startDate": "2026-11-09",
+    "endDate": "2026-12-06",
+    "days": 28
+  },
+  "generatedAt": "2026-12-18T00:04:10.632Z",
+  "pack": "data/analysis/growth/pack-2026-W50.json",
+  "inputs": [
+    {
+      "name": "growth-pack",
+      "file": "data/analysis/growth/pack-2026-W50.json",
+      "coverage": "complete",
+      "note": null
+    },
+    {
+      "name": "monetization-coverage",
+      "file": "data/analysis/monetization/coverage-2026-12-18T00-03-46.json",
+      "coverage": "complete",
+      "note": null
+    },
+    {
+      "name": "bing-webmaster",
+      "file": "data/bing/snapshots/2026-12-18.json",
+      "coverage": "complete",
+      "note": null
+    }
+  ],
+  "kpis": {
+    "ga4": {
+      "google": {
+        "sessions": 1053,
+        "baseWeeklySessions": 5830.5,
+        "deltaPct": -81.9,
+        "engagementRatePct": 73,
+        "keyEvents": 43,
+        "baseWeeklyKeyEvents": 175.8
+      },
+      "yahoo": {
+        "sessions": 341,
+        "baseWeeklySessions": 1373,
+        "deltaPct": -75.2,
+        "engagementRatePct": 74.5,
+        "keyEvents": 23,
+        "baseWeeklyKeyEvents": 38
+      },
+      "bing": {
+        "sessions": 2102,
+        "baseWeeklySessions": 3311.5,
+        "deltaPct": -36.5,
+        "engagementRatePct": 80.2,
+        "keyEvents": 49,
+        "baseWeeklyKeyEvents": 91
+      },
+      "direct": {
+        "sessions": 358,
+        "baseWeeklySessions": 943.5,
+        "deltaPct": -62.1,
+        "engagementRatePct": 69.6,
+        "keyEvents": 15,
+        "baseWeeklyKeyEvents": 32
+      },
+      "referral": {
+        "sessions": 131,
+        "baseWeeklySessions": 167.5,
+        "deltaPct": -21.8,
+        "engagementRatePct": 74,
+        "keyEvents": 15,
+        "baseWeeklyKeyEvents": 25.8
+      },
+      "ai-assistant": {
+        "sessions": 302,
+        "baseWeeklySessions": 293.3,
+        "deltaPct": 3,
+        "engagementRatePct": 77.8,
+        "keyEvents": 4,
+        "baseWeeklyKeyEvents": 8.3
+      },
+      "organic-social": {
+        "sessions": 12,
+        "baseWeeklySessions": 15,
+        "deltaPct": -20,
+        "engagementRatePct": 50,
+        "keyEvents": 6,
+        "baseWeeklyKeyEvents": 2.8
+      },
+      "organic-video": {
+        "sessions": 27,
+        "baseWeeklySessions": 27.8,
+        "deltaPct": -2.7,
+        "engagementRatePct": 37,
+        "keyEvents": 0,
+        "baseWeeklyKeyEvents": 2
+      },
+      "organic-other": {
+        "sessions": 8,
+        "baseWeeklySessions": 10.8,
+        "deltaPct": -25.6,
+        "engagementRatePct": 50,
+        "keyEvents": 0,
+        "baseWeeklyKeyEvents": 0
+      },
+      "email": {
+        "sessions": 0,
+        "baseWeeklySessions": 1.5,
+        "deltaPct": -100,
+        "engagementRatePct": null,
+        "keyEvents": 0,
+        "baseWeeklyKeyEvents": 0
+      }
+    },
+    "gsc": {
+      "basis": "property-total",
+      "clicks": 732,
+      "baseWeeklyClicks": 6131.5,
+      "deltaPct": -88.1,
+      "impressions": 17898,
+      "baseWeeklyImpressions": 43516,
+      "ctrPct": 4.09,
+      "pageRows": {
+        "scope": "all-countries",
+        "count": 1660,
+        "clicks": 744,
+        "impressions": 20394,
+        "byPageTotalClicks": 744,
+        "byPageTotalImpressions": 23757
+      }
+    },
+    "cta": {
+      "note_cta_click": {
+        "week": 52,
+        "baseWeekly": 119,
+        "deltaPct": -56.3
+      },
+      "affiliate_cta_click": {
+        "week": 1,
+        "baseWeekly": 8.8,
+        "deltaPct": -88.6
+      },
+      "coconala_cta_click": {
+        "week": 3,
+        "baseWeekly": 5,
+        "deltaPct": -40
+      },
+      "quiz_cta_click": {
+        "week": 0,
+        "baseWeekly": 1,
+        "deltaPct": -100
+      },
+      "note_cta_impression": {
+        "week": 9566,
+        "baseWeekly": 23917,
+        "deltaPct": -60
+      },
+      "affiliate_cta_impression": {
+        "week": 10184,
+        "baseWeekly": 37368,
+        "deltaPct": -72.7
+      },
+      "coconala_cta_impression": {
+        "week": 328,
+        "baseWeekly": 836.8,
+        "deltaPct": -60.8
+      },
+      "quiz_start": {
+        "week": 15,
+        "baseWeekly": 179.8,
+        "deltaPct": -91.7
+      },
+      "quiz_complete": {
+        "week": 5,
+        "baseWeekly": 23.3,
+        "deltaPct": -78.5
+      },
+      "standards_data_download": {
+        "week": 0,
+        "baseWeekly": 2.5,
+        "deltaPct": -100
+      }
+    }
+  },
+  "bingReconciliation": {
+    "ga4Sessions": 2102,
+    "wmtClicks": 2095,
+    "days": 7,
+    "ratio": 1,
+    "note": null
+  },
+  "topMovers": {
+    "gainers": [
+      {
+        "page": "/exam/pe-first-stage/primary/r08-basic",
+        "week": 8,
+        "baseWeekly": 0,
+        "delta": 8
+      },
+      {
+        "page": "/practice/reading-civil-drawings",
+        "week": 11,
+        "baseWeekly": 3.3,
+        "delta": 7.7
+      },
+      {
+        "page": "/laws/coast-act",
+        "week": 8,
+        "baseWeekly": 0.8,
+        "delta": 7.2
+      },
+      {
+        "page": "/exam/pe-construction/past-exams/r08-required-i-1",
+        "week": 8,
+        "baseWeekly": 1,
+        "delta": 7
+      },
+      {
+        "page": "/exam/surveyor/past-exams/gozen-r08",
+        "week": 11,
+        "baseWeekly": 4.8,
+        "delta": 6.2
+      }
+    ],
+    "losers": [
+      {
+        "page": "/exam/pe-first-stage/guide/r08-answers",
+        "week": 34,
+        "baseWeekly": 2388.5,
+        "delta": -2354.5
+      },
+      {
+        "page": "/exam/concrete-engineer/guide/r08-answers",
+        "week": 149,
+        "baseWeekly": 1575.8,
+        "delta": -1426.8
+      },
+      {
+        "page": "/exam/concrete-chief-engineer/guide/r08-answers",
+        "week": 76,
+        "baseWeekly": 206.3,
+        "delta": -130.3
+      },
+      {
+        "page": "(not set)",
+        "week": 91,
+        "baseWeekly": 205,
+        "delta": -114
+      },
+      {
+        "page": "/exam/concrete-chief-engineer",
+        "week": 43,
+        "baseWeekly": 117.5,
+        "delta": -74.5
+      }
+    ]
+  },
+  "candidates": 344,
+  "suppressed": 18,
+  "notSurfaced": {
+    "seo": 57,
+    "revenue": 198
+  },
+  "surfaced": [
+    {
+      "id": "OPP-17121a81f1",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-061",
+        "reasons": "PENDING+VERDICT_DUE"
+      },
+      "title": "EXP-061（資格名: /exam/rccm/guide/study-plan の11〜30位の検索語を10位以内へ）: 自動計測の事後窓が完了（gsc.position 14.4→9.1・目安 improved）。裁定して close する / 要人手 1 件: EXP-061 を閉じるか決める。提案は「達成」で閉じる",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "npm run search-improvement -- close --id EXP-061 --result <success|partial|no-effect|negative> --learning \"…\" --commit"
+    },
+    {
+      "id": "OPP-5445e958c7",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-066",
+        "reasons": "NO_BASELINE+PENDING"
+      },
+      "title": "EXP-066（本文の手動の AdSense の枠を自動広告のページ内広告に置き換え、右の欄を追従ブロック 1 枠にして、ページあたりの AdSense 収益が落ちないかを比べる）: running だが baseline が無い＝前後比較ができない / 要人手 2 件: AdSense の自動広告でヘッダーを除外エリアに設定する（DN-1470） / EXP-066 をどう続けるか決める。提案は「収益の前後比較は判定不能」で閉じ、ヘッダーを除外した日から新しい基準で、読み進め（1 セッションのページ数・滞在）と表示 1,000 回あたりの収益を見る",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "/nsm-experiment measure EXP-066"
+    },
+    {
+      "id": "OPP-833f606062",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-060",
+        "reasons": "PENDING+VERDICT_DUE"
+      },
+      "title": "EXP-060（資格名: /exam/civil-construction-1/guide/future の11〜30位の検索語を10位以内へ）: 自動計測の事後窓が完了（gsc.position 13.9→4.6・目安 insufficient-data）。裁定して close する / 要人手 1 件: EXP-060 を閉じるか決める。提案は「一部達成」（前の期間の表示が 9 回で、事前の最低数 10 回に 1 回足りない）",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "npm run search-improvement -- close --id EXP-060 --result <success|partial|no-effect|negative> --learning \"…\" --commit"
+    },
+    {
+      "id": "OPP-8d9c970239",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-045",
+        "reasons": "PENDING"
+      },
+      "title": "EXP-045（悩みのハブ「施工管理から発注者側へ移りたい人の地図」を作り、キャリア記事と教材をつなぐ）: 要人手 1 件: キャリア記事 45 本を移る先 × 要る資格で並べたハブの候補を運営者に出し、決まったら noindex で作る（DN-1200 で制作）。転職アフィリの枠は EXP-043 と重ねない",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2027-03-31"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "/nsm-experiment measure EXP-045"
+    },
+    {
+      "id": "OPP-9b613c362d",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-052",
+        "reasons": "PENDING"
+      },
+      "title": "EXP-052（技術士一次の直前パック（pe1-chokuzen-pack）で、案内の表示 → 販売先へのクリック → 販売を同じ商品 ID で 6 週記録する）: 要人手 1 件: EXP-052 を閉じるか決める。提案は「計測は使える」で閉じる（6週とも表示・クリック・戻りが取れ、試験後に表示が 0 へ切り替わることも確認した。12/13〜15 の販売だけ次の取得待ち）",
+      "metrics": {
+        "status": "measuring",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "/nsm-experiment close EXP-052"
+    },
+    {
+      "id": "OPP-a0188df1ae",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-016",
+        "reasons": "PENDING+VERDICT_DUE"
+      },
+      "title": "EXP-016（コンクリート主任技士 小論文の立場別単品40本を ¥980→¥1,480 にし（セット価格は据え置き）、単品とセットの販売額が増えるかを見る）: 自動計測の事後窓が完了（sales.revenue 0→66120・目安 target-met）。裁定して close する / 要人手 1 件: EXP-016 を閉じるか決める。提案は「達成」で閉じ、単品の価格を据え置く",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "/nsm-experiment close EXP-016"
+    },
+    {
+      "id": "OPP-d30381dfc0",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-062",
+        "reasons": "PENDING+VERDICT_DUE"
+      },
+      "title": "EXP-062（土木公務員: /exam/pe-comprehensive-management/guide/public-engineer-qualification-map の11〜30位の検索語を10位以内へ）: 自動計測の事後窓が完了（gsc.position 6.9→6・目安 improved）。裁定して close する / 要人手 1 件: EXP-062 を閉じるか決める。提案は「一部達成」（前の期間がすでに 6.9 位で、11〜30 位を上げる仮説の検証になっていない）",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "npm run search-improvement -- close --id EXP-062 --result <success|partial|no-effect|negative> --learning \"…\" --commit"
+    },
+    {
+      "id": "OPP-eb8904d60b",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-011",
+        "reasons": "PENDING+VERDICT_DUE"
+      },
+      "title": "EXP-011（直前パック・全部パックの追加で直前期の note 売上を伸ばす（1級・2級土木 10/4・10/25、RCCM 〜10/31、主任技士・技士・技術士一次 11/22〜29））: 自動計測の事後窓が完了（sales.revenue 0→32860・目安 target-missed）。裁定して close する / 要人手 1 件: EXP-011 を閉じるか決める。提案は「一部達成」で閉じる（目標額には届かず、直前パックと全部パックの品揃えは来季も残す）",
+      "metrics": {
+        "status": "running",
+        "nextCheckDate": "2026-12-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "/nsm-experiment close EXP-011"
+    },
+    {
+      "id": "OPP-fa9f83bd83",
+      "category": "experiment",
+      "type": "experiment-due",
+      "key": {
+        "experiment": "EXP-046",
+        "reasons": "DECIDE_DUE"
+      },
+      "title": "EXP-046（立場のテーマ「建設コンサルタントの技術者」を育成中（noindex）で作り、記事末の回遊と教材の枠を測る）: proposed のまま 15日（start か abandon の判断待ち）",
+      "metrics": {
+        "status": "proposed",
+        "nextCheckDate": "2027-02-28"
+      },
+      "expectedWeeklyGain": null,
+      "suggest": [
+        "verdict",
+        "defer"
+      ],
+      "review": "/nsm-experiment measure EXP-046"
+    },
+    {
+      "id": "OPP-1fbdb51c67",
+      "category": "seo",
+      "type": "seo-decay",
+      "key": {
+        "page": "/exam/pe-first-stage/guide/r08-answers",
+        "query": null
+      },
+      "title": "/exam/pe-first-stage/guide/r08-answers の検索クリックが 3 週連続で減少（7746 → 3566 → 71 → 25）",
+      "metrics": {
+        "weeklyClicks": [
+          7746,
+          3566,
+          71,
+          25
+        ],
+        "weeks": [
+          "2026-W47",
+          "2026-W48",
+          "2026-W49",
+          "2026-W50"
+        ]
+      },
+      "expectedWeeklyGain": {
+        "value": 7721,
+        "unit": "searchClicks"
+      },
+      "qualification": null,
+      "contentPath": "content/site/pe-first-stage/guide-r08-answers/article.mdx",
+      "suggest": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-f6e3934d57",
+      "category": "seo",
+      "type": "seo-traffic-drop",
+      "key": {
+        "page": "/exam/concrete-engineer/guide/r08-answers",
+        "query": null
+      },
+      "title": "/exam/concrete-engineer/guide/r08-answers の検索クリックが週 141（基線の週平均 1986・-92.9%）",
+      "metrics": {
+        "weekClicks": 141,
+        "baseWeeklyClicks": 1986,
+        "deltaPct": -92.9
+      },
+      "expectedWeeklyGain": {
+        "value": 1845,
+        "unit": "searchClicks"
+      },
+      "qualification": null,
+      "contentPath": "content/site/concrete-engineer/guide-r08-answers/article.mdx",
+      "suggest": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-850db789af",
+      "category": "seo",
+      "type": "seo-traffic-drop",
+      "key": {
+        "page": "/exam/concrete-chief-engineer/guide/r08-answers",
+        "query": null
+      },
+      "title": "/exam/concrete-chief-engineer/guide/r08-answers の検索クリックが週 75（基線の週平均 332.8・-77.5%）",
+      "metrics": {
+        "weekClicks": 75,
+        "baseWeeklyClicks": 332.8,
+        "deltaPct": -77.5
+      },
+      "expectedWeeklyGain": {
+        "value": 257.8,
+        "unit": "searchClicks"
+      },
+      "qualification": null,
+      "contentPath": "content/site/concrete-chief-engineer/guide-r08-answers/article.mdx",
+      "suggest": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-f4837710b0",
+      "category": "seo",
+      "type": "seo-traffic-drop",
+      "key": {
+        "page": "/exam/concrete-chief-engineer",
+        "query": null
+      },
+      "title": "/exam/concrete-chief-engineer の検索クリックが週 27（基線の週平均 110・-75.5%）",
+      "metrics": {
+        "weekClicks": 27,
+        "baseWeeklyClicks": 110,
+        "deltaPct": -75.5
+      },
+      "expectedWeeklyGain": {
+        "value": 83,
+        "unit": "searchClicks"
+      },
+      "qualification": null,
+      "contentPath": null,
+      "suggest": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-7bd7199455",
+      "category": "seo",
+      "type": "seo-decay",
+      "key": {
+        "page": "/exam/pe-first-stage/primary/r06-basic",
+        "query": null
+      },
+      "title": "/exam/pe-first-stage/primary/r06-basic の検索クリックが 3 週連続で減少（45 → 4 → 2 → 1）",
+      "metrics": {
+        "weeklyClicks": [
+          45,
+          4,
+          2,
+          1
+        ],
+        "weeks": [
+          "2026-W47",
+          "2026-W48",
+          "2026-W49",
+          "2026-W50"
+        ]
+      },
+      "expectedWeeklyGain": {
+        "value": 44,
+        "unit": "searchClicks"
+      },
+      "qualification": null,
+      "contentPath": "content/site/pe-first-stage/r06-basic/article.mdx",
+      "suggest": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-1cf635f123",
+      "category": "revenue",
+      "type": "revenue-placement-ctr",
+      "key": {
+        "placement": "article-banner-2"
+      },
+      "title": "配置 article-banner-2 は表示 24978（28 日）で CTR 0.01%（配置の中央値 0.08%）",
+      "metrics": {
+        "impressions28d": 24978,
+        "clicks28d": 3,
+        "ctrPct": 0.01,
+        "medianCtrPct": 0.08
+      },
+      "expectedWeeklyGain": {
+        "value": 4.4,
+        "unit": "ctaClicks"
+      },
+      "suggest": [
+        "experiment",
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-bf44200ed1",
+      "category": "revenue",
+      "type": "revenue-placement-ctr",
+      "key": {
+        "placement": "article-rail-2"
+      },
+      "title": "配置 article-rail-2 は表示 19670（28 日）で CTR 0%（配置の中央値 0.08%）",
+      "metrics": {
+        "impressions28d": 19670,
+        "clicks28d": 0,
+        "ctrPct": 0,
+        "medianCtrPct": 0.08
+      },
+      "expectedWeeklyGain": {
+        "value": 4.1,
+        "unit": "ctaClicks"
+      },
+      "suggest": [
+        "experiment",
+        "backlog"
+      ]
+    },
+    {
+      "id": "OPP-24bfcb3676",
+      "category": "revenue",
+      "type": "revenue-page-cta-rate",
+      "key": {
+        "page": "/exam/pe-first-stage/primary/r06-basic"
+      },
+      "title": "/exam/pe-first-stage/primary/r06-basic の CTA クリック率 0%（サイト平均 0.22%）",
+      "metrics": {
+        "ctaImpressions35d": 1859,
+        "ctaClicks35d": 0,
+        "ctrPct": 0,
+        "siteCtrPct": 0.22
+      },
+      "expectedWeeklyGain": {
+        "value": 0.8,
+        "unit": "ctaClicks"
+      },
+      "suggest": [
+        "backlog",
+        "experiment"
+      ]
+    }
+  ]
+}

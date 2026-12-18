@@ -17,7 +17,7 @@ type Row = {
 const rows = (comparisonJson as unknown as { rows: Row[]; baseline: string }).rows;
 const [baseAgency = 'mlit', baseDocument = 'common'] = (comparisonJson as unknown as { baseline: string }).baseline.split('/');
 const linkClass = 'text-(--accent) underline underline-offset-4';
-const boxClass = 'mt-4 mb-8 rounded-card-sm border border-(--rule-soft) px-4 py-3 text-[14px] leading-[1.8] text-(--ink-body) dark:border-(--rule-soft)';
+const boxClass = 'mt-4 mb-8 rounded-card-sm border border-(--rule-soft) px-4 py-3 text-px-14 leading-[1.8] text-(--ink-body) dark:border-(--rule-soft)';
 
 export default function StandardRegionalRelation({ document }: { document: StandardDocument }) {
   if (document.role !== 'common') return null;

@@ -81,7 +81,7 @@ function generateDefinedTermSchema(meta: DocMeta, baseUrl: string) {
       "@type": "DefinedTermSet",
       name: keywordSetName(category),
       url: category === "pe-comprehensive-management"
-        ? `${baseUrl}${getPublicDocPath('pe-comprehensive-management-keyword-2026')}`
+        ? `${baseUrl}${getPublicDocPath('pe-comprehensive-management-keyword-2027')}`
         : `${baseUrl}${getCategoryHubPath(category || 'uncategorized')}`,
     },
     inLanguage: "ja-JP",

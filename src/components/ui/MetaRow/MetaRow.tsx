@@ -34,7 +34,7 @@ export default function MetaRow({
 
   if (variant === "byline") {
     return (
-      <div className="mt-3 mb-8 pb-4 border-b border-(--rule-soft) flex items-center gap-3 flex-wrap font-mono text-[11px] text-(--ink-muted) tabular-nums">
+      <div className="mt-3 mb-8 pb-4 border-b border-(--rule-soft) flex items-center gap-3 flex-wrap font-mono text-px-11 text-(--ink-muted) tabular-nums">
         {dateLabel && <span>{datePrefix} {dateLabel}</span>}
       </div>
     );
@@ -55,7 +55,7 @@ export default function MetaRow({
           ))}
         </div>
       )}
-      <div className="ml-auto flex items-center gap-3 font-mono text-[11px] text-(--ink-muted) tabular-nums">
+      <div className="ml-auto flex items-center gap-3 font-mono text-px-11 text-(--ink-muted) tabular-nums">
         {dateLabel && <span>{datePrefix} {dateLabel}</span>}
       </div>
     </div>

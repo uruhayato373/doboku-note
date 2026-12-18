@@ -51,3 +51,10 @@ test('重複した bookId が台帳に入ると kdp-report-freshness は FAIL �
   const ok = assessKdpReport({ months: { '2026-09': month(mergeKdpBookRows([book('e-01', 100), book('e-01', 0), book(null, 0)])) } }, now, ['e-01']);
   assert.equal(ok.status, 'OK');
 });
+
+test('parseKdpMarketplaces: 2026-11・12 の実画面（KENP 列が「N ページ」・合計が N/A）の通貨行を読む（DN-1391）', () => {
+  const text = '\t日本\tJPY\t29,746.00\t0.00\t0.00\t16,413 ページ\tN/A\t\n\tアメリカ合衆国\tUSD\t0.00\t0.00\t0.00\t0 ページ\tN/A\t\n\tイギリス\tGBP\t0.00\t0.00\t0.00\t0 ページ\tN/A\t';
+  const r = parseKdpMarketplaces(text);
+  assert.equal(r.scanned, 3);
+  assert.deepEqual(r.rows, [{ marketplace: '日本', currency: 'JPY', ebook: 29746, paperback: 0, hardcover: 0, kenpPages: 16413 }]);
+});

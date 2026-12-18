@@ -72,7 +72,7 @@ export default function rehypeExamReferences() {
           properties: {
             href: ref.url,
             target: '_blank',
-            rel: 'noopener noreferrer',
+            rel: ['noopener', 'noreferrer'],
             className: ['exam-ref'],
             'data-issuer': ref.issuer,
           },

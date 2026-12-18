@@ -1,6 +1,648 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-17T22:06:32.296Z",
+      "finishedAt": "2026-12-17T23:58:50.699Z",
+      "plan": {
+        "synced": 996,
+        "ready": 101,
+        "blocked": 0,
+        "blockers": {}
+      },
+      "articles": {
+        "selected": 101,
+        "attempted": 98,
+        "updated": [
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事110-小橋梁伸縮装置取替/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事111-落石防護柵設置/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事113-河川湾曲部根固め/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事114-洪水被災河川管理用通路復旧/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事115-切土法面植生基材吹付/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事116-道路法面小段排水更新/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事121-農業用水路ライニング補修/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事122-小規模ため池洪水吐改修/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事123-林道路面・横断排水補修/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事126-用排水路更新PCフリューム/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事127-農地暗渠排水/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事128-橋梁支承取替/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事129-橋面防水橋面舗装更新/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事13-高含水比粘性土盛土/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事130-高欄地覆補修剥落防止/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事131-漁港物揚場補修/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事132-小規模防波堤嵩上げ/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事133-海岸堤防補修/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事134-漁港用地舗装排水/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事17-RCボックスカルバート/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事18-逆T式擁壁/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事22-暑中コンクリート/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事23-寒中コンクリート/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事25-根固めブロック/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事27-場所打ち杭オールケーシング/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事28-場所打ち杭アースドリル/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事29-PHC杭打込み/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事35-橋台直接基礎/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事37-アスファルト舗装新設/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事38-アスファルト舗装打換え/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事39-コンクリート舗装版/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事42-排水性舗装/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事44-路上路盤再生/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事47-交差点改良/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事48-歩道整備バリアフリー/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事53-樋門樋管/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事55-河道掘削しゅんせつ/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事56-床止め落差工/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事57-海岸護岸消波工/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事62-砂防堰堤/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事79-床版取替更新/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-想定工事バンク/工事80-橋梁耐震補強/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-施工経験記述-過去問模範答案集/R03/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-施工経験記述-過去問模範答案集/R04/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/公務員が総監を取るメリット/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/白書R7完全対応集/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/一般部門との違い/article.md",
+            "parts": [
+              "body",
+              "cover",
+              "title"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/R8二次-自己採点と合格発表まで-2級-無料/article.md",
+            "parts": [
+              "body",
+              "cover"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/2級と1級どちらから受けるか/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/土木もくじ/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/トレードオフ思考/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/R8予想問題/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/R8二次の出題予想/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/R8二次-自己採点と合格発表まで-1級-無料/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/民間建設技術者の総監メリット/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/経験記述-AI設計-無料/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/1級土木/1級経験記述で落ちる答案/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/工事概要の書き方/article.md",
+            "parts": [
+              "body",
+              "cover",
+              "title"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/1級土木/1級経験記述テーマ選び5管理/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/2級土木 二次検定の全体像/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/2級土木 受験資格と実務経験/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/2級土木 独学合格の学習設計/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/magazines/2級土木-テキスト精読ガイド/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/施工経験記述で落ちる答案/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/経験記述を残り3週間で仕上げる/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/09_施工計画-施工手順と段取り/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/一次択一-過去問PDF/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/05_工程管理/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/1級土木/1級経験記述R6新形式と設問書き分け/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/第一次検定の独学突破/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/経験記述を自分の現場に置換/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/06_安全管理-労働災害の防止/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/11_直前総点検-2テーマ組合せとヤマ/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/02_コンクリート工/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/経験記述-落ちる答案診断-無料/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/経験記述R6新形式/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/2級土木/経験記述テーマ選び/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/01_安全管理-公衆災害の防止/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/02_品質管理-コンクリート品質の確保/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/03_工程管理-工程遅延の回復/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/04_施工計画-仮設構造物の計画/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/05_環境対策-騒音振動と建設副産物/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/07_品質管理-土工の締固め/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/08_工程管理-工程管理手法/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/予想問題マガジン/10_環境対策-水質と近隣対応/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/01_土工/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/03_品質管理/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/04_安全管理/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/06_施工計画/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/07_建設副産物と環境保全/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/08_河川・砂防/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/09_道路・舗装/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/学科記述予想/10_コンクリート構造物/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/メンバーシップ/添削事例アーカイブ/事例01_工事概要の具体性/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/経験記述-予想問題で書く練習-無料/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/1級・2級土木/経験記述-独学添削の限界-無料/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士総監/発注者視点の記述式の組み立て/article.md",
+            "parts": [
+              "body"
+            ]
+          }
+        ],
+        "failed": [
+          {
+            "path": "content/note/技術士総監/magazines/総監テキスト精読ガイド/5管理-人的資源管理/article.md",
+            "parts": [
+              "body",
+              "cover",
+              "title"
+            ],
+            "reason": "単発でやり直しても失敗: [4.4] ABORT: 挿入した画像がエディタに無い → 後続の置換と保存を中止"
+          },
+          {
+            "path": "content/note/1級・2級土木/1級土木/magazines/1級土木-経験記述-完全攻略パック/00-完全攻略ガイド-想定工事索引/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          },
+          {
+            "path": "content/note/1級・2級土木/1級土木/magazines/1級土木-二次まるごとパック/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          },
+          {
+            "path": "content/note/RCCM/magazines/RCCM問題III-2026模範論文集/00-序章/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          }
+        ],
+        "deferred": []
+      },
+      "magazines": {
+        "attempted": 0,
+        "updated": [],
+        "failed": []
+      },
+      "problems": []
+    },
+    {
       "startedAt": "2026-12-16T22:05:07.306Z",
       "finishedAt": "2026-12-17T00:16:41.913Z",
       "plan": {
@@ -7851,189 +8493,6 @@
         "failed": []
       },
       "problems": []
-    },
-    {
-      "startedAt": "2026-12-01T03:38:00.592Z",
-      "finishedAt": "2026-12-01T03:57:43.024Z",
-      "plan": {
-        "synced": 54,
-        "ready": 22,
-        "blocked": 0,
-        "blockers": {},
-        "only": "content/note/技術士上下水道部門/"
-      },
-      "articles": {
-        "selected": 22,
-        "attempted": 0,
-        "updated": [],
-        "failed": [
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R06/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "配布 PDF を取り寄せられない: [note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う）"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R06/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "配布 PDF を取り寄せられない: [note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う）"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R06/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "配布 PDF を取り寄せられない: [note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う）"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R07/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "配布 PDF を取り寄せられない: [note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う）"
-          }
-        ],
-        "deferred": [
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R07/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R07/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R08/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R08/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R08/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R09-yosou/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R09-yosou/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-02_下水道/R09-yosou/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R01/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R02/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R03/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R04/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R05/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R06/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R07/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R08/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/BK-I_必須科目I/R09-yosou-1/article.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "drive-unavailable"
-          },
-          {
-            "path": "content/note/技術士上下水道部門/magazines/上下水道部門-口頭試験対策/article.md",
-            "parts": [
-              "body",
-              "cover"
-            ],
-            "reason": "drive-unavailable"
-          }
-        ]
-      },
-      "magazines": {
-        "attempted": 0,
-        "updated": [],
-        "failed": []
-      },
-      "problems": [
-        "Drive から配布 PDF を読めない（再起動しても 3 件続けて失敗）。原因は同じ回の drive 段（scripts/checks/check-drive-readable.mjs）の結果を見る。PDF の要る記事は翌週へ回した（[note-sync] 180 秒で打ち切り（Drive の読み取りの停滞を疑う））"
-      ]
     }
   ]
 }

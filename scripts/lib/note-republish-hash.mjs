@@ -1,11 +1,13 @@
 // note 再公開ドリフト検出の共有ロジック（副作用なし・CLI から分離）。
 // check-note-republish.mjs（surfacer）と note-publish.mjs / note-update-body.mjs（公開時記録）が共用。
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
-import { dirname } from 'node:path';
+import { dirname, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { todayJst } from './jst-date.mjs';
 import { loadSiteRoutes, rewriteLegacySiteLinks } from './site-links.mjs';
+import { expectedPdfName } from './note-delivery-copy.mjs';
 import { figureSvgFor, NOTE_FIGURE_RENDER_VERSION } from './note-figure-png.mjs';
+import { resolveAuthorBannerOrigin } from './note-images.mjs';
 
 export const STATE = '.claude/state/note-republish-hashes.json';
 
@@ -183,19 +185,6 @@ const OFFLOADED = (() => {
 
 const norm = (p) => String(p).replaceAll('\\', '/').replace(/^\.\//, '');
 
-/** dir 直下のファイル名を「ディスク ∪ 退避台帳」で列挙する。 */
-function namesIn(dir, diskNames) {
-  const d = norm(dir).replace(/\/$/, '') + '/';
-  const out = new Set(diskNames);
-  for (const key of OFFLOADED.keys()) {
-    if (!key.startsWith(d)) continue;
-    const rest = key.slice(d.length);
-    if (rest.includes('/')) continue;
-    out.add(rest);
-  }
-  return [...out].sort();
-}
-
 /** 本文から参照されている画像の相対パス（![](...) と <img src="...">・外部 URL は除く）。 */
 export function referencedImages(raw) {
   const body = String(raw).replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '');
@@ -205,43 +194,97 @@ export function referencedImages(raw) {
   return [...out].filter((u) => !/^https?:\/\//.test(u));
 }
 
-/** 記事パス → live へ持ち込むファイル実体の内容ハッシュ（対象が無ければ 'none'）。 */
-export function assetHash(articlePath) {
+/**
+ * 記事パス → live へ持ち込むファイル実体の部品（label → 内容ハッシュ 16 桁）。
+ * 実体は「手元のファイル」を先に、無ければ退避台帳の sha256 を使う（どちらも同じバイト列の値）。
+ *   ledgerOnly … 手元に無く台帳の値だけで決めた部品（台帳が古いと、公開した版と食い違いうる）
+ *   unplaced   … magazine-pdf.json が pdf/ に作ると定めた配布 PDF なのに、手元にも台帳にも無いもの（版を照合できない）
+ * root は台帳・ファイルを引く基準（既定は cwd）。offloaded はテスト用に差し替える。
+ */
+export function assetParts(articlePath, { root = '', offloaded = OFFLOADED } = {}) {
   const key = String(articlePath).replaceAll('\\', '/');
   const dir = dirname(key);
-  const parts = [];
-  const add = (label, abs) => {
-    try { parts.push(`${label}:${createHash('sha256').update(readFileSync(abs)).digest('hex').slice(0, 16)}`); return; }
+  const at = (rel) => (root ? `${root}/${rel}` : rel);
+  const parts = {}, ledgerOnly = [], unplaced = [];
+  const add = (label, rel) => {
+    try { parts[label] = createHash('sha256').update(readFileSync(at(rel))).digest('hex').slice(0, 16); return; }
     catch { /* ローカルに無い。退避済みかを見る */ }
-    const sha = OFFLOADED.get(norm(abs));
-    if (sha) { parts.push(`${label}:${sha.slice(0, 16)}`); return; }
-    parts.push(`${label}:MISSING`); // 参照しているのに手元にも台帳にも無い＝それ自体ドリフト
+    const sha = offloaded.get(norm(rel));
+    if (sha) { parts[label] = sha.slice(0, 16); ledgerOnly.push(label); return; }
+    parts[label] = 'MISSING'; // 参照しているのに手元にも台帳にも無い＝それ自体ドリフト
   };
   // 1. 本文が参照している画像。同名の SVG がある図は SVG が正本で、上げる PNG は投稿のたびに作る
   //    （note-figure-png.mjs）ので、SVG の中身と変換の版でハッシュする（PNG は Git に無い）
   try {
-    for (const rel of referencedImages(readFileSync(key, 'utf8')).sort()) {
-      const abs = rel.startsWith('/') ? `.${rel}` : `${dir}/${rel}`;
-      const svg = figureSvgFor(abs);
+    for (const rel of referencedImages(readFileSync(at(key), 'utf8')).sort()) {
+      const target = rel.startsWith('/') ? `.${rel}` : `${dir}/${rel}`;
+      const svg = figureSvgFor(at(target));
       if (svg) {
-        parts.push(`body/${rel}:svg${NOTE_FIGURE_RENDER_VERSION}:${createHash('sha256').update(readFileSync(svg)).digest('hex').slice(0, 16)}`);
+        parts[`body/${rel}`] = `svg${NOTE_FIGURE_RENDER_VERSION}:${createHash('sha256').update(readFileSync(svg)).digest('hex').slice(0, 16)}`;
         continue;
       }
-      add(`body/${rel}`, abs);
+      // 著者バナーは記事の img/ に実体が無く、更新側（note-images.mjs）が原本から引く。照合も同じ解決で引く
+      // （引かないと MISSING になり、原本を差し替えても改訂と判定されない・DN-1485）
+      if (!existsSync(at(target))) {
+        const origin = resolveAuthorBannerOrigin(resolve(at(target)));
+        if (origin) { parts[`body/${rel}`] = createHash('sha256').update(readFileSync(origin)).digest('hex').slice(0, 16); continue; }
+      }
+      add(`body/${rel}`, target);
     }
   } catch { /* 読めなければ後段だけで判定 */ }
   // 2. PDF（記事 dir 直下と dir/pdf）
   for (const sub of ['', 'pdf']) {
     const d = sub ? `${dir}/${sub}` : dir;
     // dir ごと退避されていることがあるので existsSync では弾かない（namesIn が台帳から拾う）
-    let disk = []; try { disk = readdirSync(d); } catch { /* dir ごと退避されている場合がある */ }
-    const names = namesIn(d, disk);
-    for (const n of names) {
-      if (!PDF_RE.test(n)) continue;
-      add(`${sub}/${n}`, `${d}/${n}`);
-    }
+    let disk = []; try { disk = readdirSync(at(d)); } catch { /* dir ごと退避されている場合がある */ }
+    const dd = norm(d).replace(/\/$/, '') + '/';
+    const names = new Set(disk);
+    for (const k of offloaded.keys()) if (k.startsWith(dd) && !k.slice(dd.length).includes('/')) names.add(k.slice(dd.length));
+    for (const n of [...names].sort()) if (PDF_RE.test(n)) add(`${sub}/${n}`, `${d}/${n}`);
   }
-  return parts.length ? createHash('sha256').update(parts.join('|'), 'utf8').digest('hex').slice(0, 16) : 'none';
+  const expected = expectedPdfName(key, root || undefined);
+  if (expected && !(`pdf/${expected}` in parts)) unplaced.push(`pdf/${expected}`);
+  return { parts, ledgerOnly, unplaced, hash: joinAssetParts(parts) };
+}
+
+// 順序は従来の assetHash と同じ（本文画像→直下 PDF→pdf/ PDF の挿入順）ので、記録済みハッシュと互換
+function joinAssetParts(parts) {
+  const list = Object.entries(parts).map(([label, h]) => `${label}:${h}`);
+  return list.length ? createHash('sha256').update(list.join('|'), 'utf8').digest('hex').slice(0, 16) : 'none';
+}
+
+/** 記事パス → live へ持ち込むファイル実体の内容ハッシュ（対象が無ければ 'none'）。 */
+export function assetHash(articlePath, opts) {
+  return assetParts(articlePath, opts).hash;
+}
+
+/**
+ * 公開時に記録したアセット（記録ハッシュ rec・部品 recParts）と今の手元・台帳を比べる。
+ *   same       … 一致（PDF を取り寄せる前でも後でも、同じ版なら同じ）
+ *   drift      … 実際に変わった（手元か台帳で確認できる部品の内容が記録と違う・部品が増減した）
+ *   unverified … 照合できない（記録の部品が手元にも台帳にも無い／部品を記録していない記録でハッシュが違い、
+ *                手元に無い PDF が絡む）。反映済みにも反映待ちにもしない
+ */
+export function assetVerdict(rec, recParts, cur) {
+  if (rec === cur.hash) return { state: 'same', labels: [] };
+  const weak = [...cur.unplaced, ...cur.ledgerOnly];
+  if (!recParts) return weak.length ? { state: 'unverified', labels: weak } : { state: 'drift', labels: [] };
+  const changed = [], unverified = [];
+  // 記録が MISSING の部品は、公開時の照合が実体を引けなかっただけ（著者バナーの原本を引く前の記録・DN-1485）。
+  // いま実体が見えても「変わった」とは数えず、次の公開で実ハッシュに置き換わるのを待つ（一斉に改訂にしない）。
+  let adopted = 0;
+  for (const [l, h] of Object.entries(cur.parts)) {
+    if (recParts[l] === h) continue;
+    if (recParts[l] === 'MISSING') { adopted++; continue; }
+    changed.push(l);
+  }
+  for (const l of Object.keys(recParts)) {
+    if (l in cur.parts) continue;
+    (cur.unplaced.includes(l) ? unverified : changed).push(l);
+  }
+  if (changed.length) return { state: 'drift', labels: changed };
+  if (unverified.length) return { state: 'unverified', labels: unverified };
+  return adopted ? { state: 'same', labels: [] } : { state: 'drift', labels: [] };
 }
 
 // ---- 題名（titleHashes: {articlePath→hash}） ----
@@ -290,7 +333,9 @@ export function recordPublishedAssetHash(filePath) {
   try {
     const key = String(filePath).replaceAll('\\', '/');
     const st = loadState();
-    (st.assetHashes ||= {})[key] = assetHash(key);
+    const cur = assetParts(key);
+    (st.assetHashes ||= {})[key] = cur.hash;
+    (st.assetParts ||= {})[key] = cur.parts;
     st.updatedAt = todayJst();
     saveState(st);
     return true;

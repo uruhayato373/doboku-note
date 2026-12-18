@@ -22,6 +22,7 @@ import StandardChapterPager from '@/components/standards/StandardChapterPager';
 import QualificationBridge from '@/components/ui/QualificationBridge/QualificationBridge';
 import { StandardsEndBanner, StandardsInlineBanner } from '@/components/standards/StandardsAffiliateBanners';
 import { planInlineSlots, withInlineSlots } from '@/lib/standards-inline-slots.mjs';
+import { standardChapterMetaTitle } from '@/lib/standards-labels.mjs';
 import { linkStandardClauses } from '@/lib/standards-clause-resolver';
 import StandardClauseLink from '@/components/standards/StandardClauseLink';
 import StandardArticleNotes from '@/components/standards/StandardArticleNotes';
@@ -72,11 +73,12 @@ export async function chapterPageMetadata({ params }: { params: Promise<Params> 
   const resolved = getStandardChapter(agency, document, chapter);
   if (!resolved) return { title: '章が見つかりません', robots: { index: false, follow: false } };
   const { document: entry, chapter: target } = resolved;
+  const metaTitle = standardChapterMetaTitle(target);
   const sectionNames = target.sections.slice(0, 3).map((section) => section.title).join('・');
   const base = buildPageMetadata({
-    title: `${target.title}｜${entry.title}`,
+    title: `${metaTitle}｜${entry.title}`,
     description:
-      `${entry.agencyName}「${entry.title}」${target.title}の全文。` +
+      `${entry.agencyName}「${entry.title}」${metaTitle}の全文。` +
       // 節・条の無い章（通達・別表など）で「0節・0条」と出さない
       (target.sections.length > 0
         ? `${target.sections.length}節${target.stats.articles ? `・${target.stats.articles}条` : ''}を編・章・節の構造で読めます` +

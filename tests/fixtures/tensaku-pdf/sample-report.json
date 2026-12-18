@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "title": "小論文 診断結果（見本）",
+  "qualification": "架空資格 見本",
+  "task": "架空の課題: 見本の施設の維持管理について、課題と対策を述べよ",
+  "verdict": { "label": "B 判定", "summary": "骨子は通っているが、対策の根拠が薄い。見本の要約。" },
+  "findings": [
+    { "no": 1, "heading": "課題の絞り込みが広い", "lineFrom": 3, "lineTo": 6, "quote": "見本の引用 その一。", "reason": "見本の理由 その一。課題を一つに絞ると読み手に伝わりやすい。" },
+    { "no": 2, "heading": "対策に根拠が欲しい", "lineFrom": 12, "lineTo": 14, "quote": "見本の引用 その二。", "reason": "見本の理由 その二。" },
+    { "no": 3, "heading": "結びが言い切れていない", "lineFrom": 36, "lineTo": 38, "quote": "見本の引用 その三。", "reason": "見本の理由 その三。" }
+  ],
+  "viewpoints": [
+    { "viewpoint": "課題の把握", "rating": "B", "comment": "見本のコメント。" },
+    { "viewpoint": "対策の妥当性", "rating": "C", "comment": "見本のコメント。" },
+    { "viewpoint": "文章の構成", "rating": "A", "comment": "見本のコメント。" }
+  ],
+  "nextSteps": ["見本の次の一歩 その一。", "見本の次の一歩 その二。"],
+  "direction": "見本の書き方の方向。課題 → 対策 → 結びの順に、一文を短くする。",
+  "extraSections": [
+    { "heading": "見本の追加の節", "paragraphs": ["見本の段落 その一。", "見本の段落 その二。"] }
+  ],
+  "answer": {
+    "lineCount": 38,
+    "questions": [
+      { "label": "設問1", "lineFrom": 1, "lineTo": 18 },
+      { "label": "設問2", "lineFrom": 19, "lineTo": 38 }
+    ],
+    "marks": [
+      { "no": 1, "lineFrom": 3, "lineTo": 6 },
+      { "no": 2, "lineFrom": 12, "lineTo": 14 },
+      { "no": 3, "lineFrom": 36, "lineTo": 38 }
+    ]
+  }
+}

@@ -196,12 +196,12 @@ export default function JukenShikakuClient({ related }: { related?: React.ReactN
                         {c.missing ? "（該当する経験のチェックが要ります）" : `（あと${Math.max(0, c.years - yearsNum)}年）`}
                       </span>
                     )}
-                    {c.note && <span className="block text-[12px] text-(--ink-muted) mt-0.5">{c.note}</span>}
+                    {c.note && <span className="block text-px-12 text-(--ink-muted) mt-0.5">{c.note}</span>}
                   </span>
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-[12px] text-(--ink-muted)">
+            <p className="mt-3 text-px-12 text-(--ink-muted)">
               ※「特定実務経験を含む」短縮や「監理技術者補佐」要件は、該当する実務・証明が必要です。自身がどの条件に当てはまるかは公式手引で確認してください。
             </p>
           </div>

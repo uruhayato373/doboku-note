@@ -57,14 +57,14 @@ export default function ArticleHeader({
 
       <h1
         id={generateHeadingId(title)}
-        className="font-sans font-bold text-[26px] sm:text-[28px] text-(--ink) leading-[1.4] text-balance [word-break:auto-phrase] m-0"
+        className="font-sans font-bold text-px-26 sm:text-px-28 text-(--ink) leading-[1.4] text-balance [word-break:auto-phrase] m-0"
         style={{ letterSpacing: '0.02em', fontFeatureSettings: '"palt" 1' }}
       >
         {title}
       </h1>
 
       {description && (
-        <p className="mt-3 text-[15px] leading-[1.85] text-(--ink-body)">
+        <p className="mt-3 text-px-15 leading-[1.85] text-(--ink-body)">
           {description}
         </p>
       )}

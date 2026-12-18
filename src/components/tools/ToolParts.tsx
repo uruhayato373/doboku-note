@@ -9,7 +9,7 @@ import { EYEBROW } from '@/components/ui/Eyebrow/Eyebrow';
  */
 
 /** 入力欄・select・textarea の見た目。<input className={TOOL_INPUT}> のように使う */
-export const TOOL_INPUT = 'focus-ring w-full rounded-card-content border border-(--rule-soft) bg-(--bg) px-3 py-2 text-[15px] text-(--ink) focus:border-(--accent)';
+export const TOOL_INPUT = 'focus-ring w-full rounded-card-content border border-(--rule-soft) bg-(--bg) px-3 py-2 text-px-15 text-(--ink) focus:border-(--accent)';
 
 /** 小見出しのラベル（入力欄の上・結果の上） */
 export const TOOL_LABEL = EYEBROW.label;
@@ -43,10 +43,10 @@ export function ToolField({ id, label, note, children, className = '' }: {
 }
 
 const VALUE_SIZE = {
-  sm: 'text-[22px]',
-  md: 'text-[24px]',
-  lg: 'text-[24px] sm:text-[28px] leading-tight',
-  xl: 'text-[28px]',
+  sm: 'text-px-22',
+  md: 'text-px-24',
+  lg: 'text-px-24 sm:text-px-28 leading-tight',
+  xl: 'text-px-28',
 } as const;
 
 /** 結果の大きな数字（ラベル＋値）。tone で色（判定の色など）を差し替える */

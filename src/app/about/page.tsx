@@ -59,7 +59,7 @@ export default function AboutPage() {
             </>
           }
         />
-        <p className="mt-5 italic text-[15px] text-(--accent) max-w-[60ch]">
+        <p className="mt-5 italic text-px-15 text-(--accent) max-w-[60ch]">
           <strong className="not-italic font-bold text-(--ink)">橋を架ける。</strong>受験者と合格のあいだに、実務と試験のあいだに、現役と次世代のあいだに。
         </p>
       </SectionBlock>
@@ -262,7 +262,7 @@ export default function AboutPage() {
         <h2 className="font-serif text-2xl sm:text-3xl font-black text-(--ink) mb-3">
           教材と記事の方針
         </h2>
-        <ul className="list-disc space-y-2 pl-6 text-[15px] text-(--ink-body)">
+        <ul className="list-disc space-y-2 pl-6 text-px-15 text-(--ink-body)">
           <li>法令・基準・試験制度・統計は、e-Gov 法令検索・国土交通省・試験実施機関などの一次情報で確かめ、出典を示します。</li>
           <li>過去問は試験実施機関が公表した問題を出典とし、解説・学習ポイントは運営者が独自に書いています。</li>
           <li>市販の書籍は論点の整理に参考にしますが、本文・図表を転載しません。図解はサイト用に作り直しています。</li>
@@ -274,7 +274,7 @@ export default function AboutPage() {
         <h2 className="font-serif text-2xl sm:text-3xl font-black text-(--ink) mb-3">
           学習を始める
         </h2>
-        <p className="text-[15px] text-(--ink-body) mb-6">
+        <p className="text-px-15 text-(--ink-body) mb-6">
           まずは各試験のカテゴリ目次から、必要な分野にアクセスしてください。
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -287,7 +287,7 @@ export default function AboutPage() {
       {/* Contact Section */}
       <SectionBlock width="wide" space="md" divider="top">
         <h2 className="font-serif text-2xl sm:text-3xl font-black text-(--ink) mb-3">お問い合わせ</h2>
-        <p className="text-[15px] text-(--ink-body) mb-6">
+        <p className="text-px-15 text-(--ink-body) mb-6">
           ご質問やご意見がございましたらお気軽にお問い合わせください。
         </p>
         <div className="flex flex-wrap gap-3">

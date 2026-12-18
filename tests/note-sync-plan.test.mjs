@@ -5,6 +5,7 @@
 import { strict as assert } from 'node:assert';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
+import { URL } from 'node:url';
 import { classifySync, hasBoundaryHeading, orderForRun, SAFE_ABORTS } from '../scripts/lib/note-sync-plan.mjs';
 import { syncPriorities } from '../scripts/lib/note-sync-priority.mjs';
 import { titleTextHash } from '../scripts/lib/note-republish-hash.mjs';
@@ -246,4 +247,23 @@ test('承認待ちの記事は題名・本文・カバーに差分があって�
   assert.equal(held.needsPdfPull, false);
   assert.deepEqual(orderForRun([{ path: 'held', ...held }]), []);
   assert.equal(classifySync(changes).status, 'ready');
+});
+
+// DN-1486: 1 記事の上限時間を超えたら article-timeout を記録して時間切れを返す
+import { runWithArticleTimeout } from '../scripts/lib/note-sync-plan.mjs';
+
+test('上限時間を超えると article-timeout を記録して timedOut を返す', async () => {
+  const calls = [];
+  const r = await runWithArticleTimeout(() => new Promise(() => {}), '123', 20, (id, reason) => calls.push([id, reason]));
+  assert.deepEqual(r, { timedOut: true });
+  assert.deepEqual(calls, [['123', 'article-timeout']]);
+});
+
+test('時間内に終われば結果をそのまま返し、中断を記録せず、タイマーを残さない', async () => {
+  const calls = [];
+  const r = await runWithArticleTimeout(async () => 'ok', '123', 60000, (...a) => calls.push(a));
+  assert.deepEqual(r, { timedOut: false, result: 'ok' });
+  assert.equal(calls.length, 0);
+  const f = await runWithArticleTimeout(async () => false, '123', 60000, (...a) => calls.push(a));
+  assert.deepEqual(f, { timedOut: false, result: false });
 });

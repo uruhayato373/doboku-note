@@ -15,7 +15,7 @@ function LawName({ law }: { law: LawLink }) {
     return (
       <>
         <Link href={law.href} className="font-medium text-(--accent) hover:underline">{law.title}</Link>
-        <a href={law.egovUrl} target="_blank" rel="noopener noreferrer" className="ml-2 text-[12px] text-(--ink-muted) hover:underline">e-Gov ↗</a>
+        <a href={law.egovUrl} target="_blank" rel="noopener noreferrer" className="ml-2 text-px-12 text-(--ink-muted) hover:underline">e-Gov ↗</a>
       </>
     );
   }
@@ -31,16 +31,16 @@ export function TopicLaws({ laws, topicLabel }: { laws: readonly TopicLaw[]; top
       <ul className="space-y-5">
         {laws.map((law) => (
           <li key={law.lawId}>
-            <p className="text-[15px]">
+            <p className="text-px-15">
               <LawName law={law} />
-              <span className="ml-2 text-[12px] text-(--ink-muted)">このテーマの記事 {law.count}件</span>
+              <span className="ml-2 text-px-12 text-(--ink-muted)">このテーマの記事 {law.count}件</span>
             </p>
             {law.picks.length > 0 && (
               <ul className="mt-1.5 space-y-1 pl-4">
                 {law.picks.map((doc) => (
-                  <li key={doc.slug} className="text-[14px]">
+                  <li key={doc.slug} className="text-px-14">
                     <Link href={doc.href} className="text-(--ink-body) hover:text-(--accent) hover:underline">{doc.title}</Link>
-                    <span className="ml-2 text-[12px] text-(--ink-muted)">{doc.categoryLabel}</span>
+                    <span className="ml-2 text-px-12 text-(--ink-muted)">{doc.categoryLabel}</span>
                   </li>
                 ))}
               </ul>
@@ -61,12 +61,12 @@ export function LawDirectory({ rows }: { rows: readonly LawDirectoryRow[] }) {
       <ul className="divide-y divide-(--rule-soft) border-y border-(--rule-soft) dark:divide-(--rule-soft) dark:border-(--rule-soft)">
         {rows.map((row) => (
           <li key={row.lawId} className="py-3">
-            <p className="text-[15px]">
+            <p className="text-px-15">
               <LawName law={row} />
-              <span className="ml-2 text-[12px] text-(--ink-muted)">記事 {row.count}件</span>
+              <span className="ml-2 text-px-12 text-(--ink-muted)">記事 {row.count}件</span>
             </p>
             {row.topics.length > 0 && (
-              <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-[13px]">
+              <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-px-13">
                 {row.topics.map((t) => (
                   <Link key={t.slug} href={topicPath(t.slug)} className="text-(--ink-body) hover:text-(--accent) hover:underline">
                     {t.label}<span className="ml-1 text-(--ink-muted)">（{t.count}）</span>

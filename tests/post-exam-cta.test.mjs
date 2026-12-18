@@ -297,4 +297,5 @@ test('建設部門の出題テーマは本文の科目別教材を使い、総�
     assert.equal(placement.end, undefined);
   }
   assert.equal(resolvePlacement('pe-comprehensive-management-keyword-2026', 'keyword').inline[0]?.magazineId, 'tankan-reading-guide');
+  assert.equal(resolvePlacement('pe-comprehensive-management-keyword-2027', 'keyword').inline[0]?.magazineId, 'tankan-reading-guide');
 });

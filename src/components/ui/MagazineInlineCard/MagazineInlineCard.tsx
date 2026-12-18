@@ -67,10 +67,10 @@ export default function MagazineInlineCard({
           <MagazineBadge>{badge}</MagazineBadge>
         </div>
         <div className="flex min-w-0 flex-1 flex-col justify-center p-3 sm:p-4">
-          <div className="text-[14px] sm:text-[15px] font-bold text-ink-strong leading-tight group-hover:text-brand-deep dark:group-hover:text-brand transition-colors line-clamp-2">
+          <div className="text-px-14 sm:text-px-15 font-bold text-ink-strong leading-tight group-hover:text-brand-deep dark:group-hover:text-brand transition-colors line-clamp-2">
             {title}
           </div>
-          <p className="mt-1 text-[12px] sm:text-[13px] leading-snug text-ink-body line-clamp-2 sm:line-clamp-3">
+          <p className="mt-1 text-px-12 sm:text-px-13 leading-snug text-ink-body line-clamp-2 sm:line-clamp-3">
             {description}
           </p>
         </div>

@@ -58,10 +58,10 @@ export default function ArticleThumbRow({ href, title, caption, image, ctaLabel,
             {rank != null && <RankMarker rank={rank} />}
             <div className="flex min-w-0 flex-col gap-1">
               {eyebrow && <p className="text-xs text-(--ink-muted)">{eyebrow}</p>}
-              <Heading className="font-serif text-[15px] font-bold leading-snug text-(--ink) transition-colors group-hover:text-(--accent) sm:text-lg sm:leading-7">
+              <Heading className="font-serif text-px-15 font-bold leading-snug text-(--ink) transition-colors group-hover:text-(--accent) sm:text-lg sm:leading-7">
                 {title}
               </Heading>
-              {caption && <p className="line-clamp-2 text-[13px] text-(--ink-muted) sm:text-sm">{caption}</p>}
+              {caption && <p className="line-clamp-2 text-px-13 text-(--ink-muted) sm:text-sm">{caption}</p>}
               {meta}
             </div>
           </div>

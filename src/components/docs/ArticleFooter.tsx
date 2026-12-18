@@ -304,7 +304,7 @@ export default function ArticleFooter({
           <Disclosure
             radius="section"
             className="mt-8 zenn-desktop:hidden"
-            summaryClassName="text-[14px] font-bold text-(--ink)"
+            summaryClassName="text-px-14 font-bold text-(--ink)"
             summary={category === 'civil-practice' ? '関連する実務記事を開く' : 'この資格の記事一覧を開く'}
           >
             <div className="px-3 pb-3">

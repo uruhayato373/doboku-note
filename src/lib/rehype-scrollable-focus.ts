@@ -9,7 +9,7 @@ import type { Root, Element } from 'hast';
 export default function rehypeScrollableFocus() {
   return (tree: Root) => {
     visit(tree, 'element', (node: Element) => {
-      const className = node.properties?.className;
+      const className: unknown = node.properties?.className;
       const classes = Array.isArray(className) ? className.map(String) : typeof className === 'string' ? className.split(/\s+/) : [];
       const scrollable = node.tagName === 'pre' || classes.includes('katex-display');
       if (!scrollable) return;

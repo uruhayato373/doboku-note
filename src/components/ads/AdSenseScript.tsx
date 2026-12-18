@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
-import { ADSENSE_CLIENT, isAdSensePreviewHost } from '@/config/adsense';
+import { ADSENSE_CLIENT } from '@/config/adsense';
+import { isPreviewHost } from '@/lib/preview-host.mjs';
 
 /**
  * adsbygoogle.js を本番だけ、描画が落ち着いてから 1 回読み込む（手動の枠と自動広告の両方がこれを使う）。
@@ -10,7 +11,7 @@ import { ADSENSE_CLIENT, isAdSensePreviewHost } from '@/config/adsense';
  */
 export default function AdSenseScript() {
   useEffect(() => {
-    if (process.env.NODE_ENV !== 'production' || isAdSensePreviewHost(location.hostname)) return;
+    if (process.env.NODE_ENV !== 'production' || isPreviewHost(location.hostname)) return;
     if (document.querySelector('script[data-adsense-loader]')) return;
     const load = () => {
       const s = document.createElement('script');

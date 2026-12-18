@@ -35,16 +35,16 @@ function PolicyItems({ policies }: { policies: readonly Row[] }) {
     <ul className="space-y-5">
       {policies.map((p) => (
         <li key={p.id}>
-          <p className="text-[15px]">
+          <p className="text-px-15">
             <Pill variant="outline" className="mr-2 text-(--ink-muted)">{KIND_LABEL[p.kind]}</Pill>
             <a href={p.url} target="_blank" rel="noopener noreferrer" className="font-medium text-(--accent) hover:underline">{p.title}</a>
           </p>
-          <p className="mt-1 text-[12px] text-(--ink-muted)">
+          <p className="mt-1 text-px-12 text-(--ink-muted)">
             {p.owner}・{p.decidedAt}{p.period ? `・${p.period}` : ''}
           </p>
-          <p className="mt-1.5 text-[14px] leading-[1.8] text-(--ink-body)">{p.summary}</p>
+          <p className="mt-1.5 text-px-14 leading-[1.8] text-(--ink-body)">{p.summary}</p>
           {(p.laws.length > 0 || (p.basisLawTitles?.length ?? 0) > 0) && (
-            <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-[12px]">
+            <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-px-12">
               <span className="text-(--ink-muted)">根拠</span>
               {p.laws.map((law) => law.internal
                 ? <Link key={law.href} href={law.href} className="text-(--accent) hover:underline">{law.title}</Link>

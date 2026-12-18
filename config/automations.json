@@ -529,11 +529,33 @@
       ],
       "scheduleJst": "毎月 1 日 09:00",
       "login": [],
-      "purpose": "自社チャンネルの動画ごとの再生数と尺を yt-dlp の一覧から取り、data/youtube/own-videos へ書き戻す（手元の yt-dlp が古いと再生数が欠けるので CI へ移した・DN-0596・DN-1032）。probe_competitors は競合の一覧が取れるかを確かめるだけで書かない",
+      "purpose": "自社チャンネルの動画ごとの再生数と尺を yt-dlp の一覧から取り、data/youtube/own-videos へ書き戻す（手元の yt-dlp が古いと再生数が欠けるので CI へ移した・DN-0596・DN-1032）。競合の四半期は youtube-competitors",
       "readers": [
         "quality-audit:own-videos-freshness",
         "issue:youtube-own-metrics",
         "skill:monthly-review"
+      ]
+    },
+    {
+      "id": "youtube-competitors",
+      "runner": "github-actions",
+      "source": ".github/workflows/youtube-competitors.yml",
+      "title": "競合 YouTube の再生数・尺の四半期取得",
+      "group": "metrics",
+      "triggers": [
+        "schedule",
+        "workflow_dispatch"
+      ],
+      "schedule": [
+        "0 1 1 1,4,7,10 *"
+      ],
+      "scheduleJst": "1・4・7・10 月の 1 日 10:00",
+      "login": [],
+      "purpose": "競合チャンネルの再生数・尺・題名の型を yt-dlp の一覧から取り、data/youtube/competitors へ書き戻す（DN-0596）。probe はランナーから一覧が取れるかだけを別 job で確かめ、書かない",
+      "readers": [
+        "quality-audit:competitor-scan-due",
+        "issue:youtube-competitors",
+        "skill:competitor-review"
       ]
     }
   ]

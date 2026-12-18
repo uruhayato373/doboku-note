@@ -81,7 +81,7 @@ import { recordPublishedHash, recordPublishedMetaHash, recordPublishedAssetHash,
 import { replaceCoverInEditor } from '../lib/note-editor-cover.mjs';
 import { applyTagsOnSettings, readNoteAsAuthor } from '../lib/note-tag-editor.mjs';
 import { planTagSync, verifyTagSync } from '../lib/note-tag-plan.mjs';
-import { buildSyncPlan, SAFE_ABORTS } from '../lib/note-sync-plan.mjs';
+import { buildSyncPlan, runWithArticleTimeout, SAFE_ABORTS } from '../lib/note-sync-plan.mjs';
 import { loadNoteCoverInventory } from '../lib/note-cover-inventory.mjs';
 import { renderNoteCharacterCover } from '../lib/note-character-cover.mjs';
 import { designVersions, readLedger, recordCover, sameImage, writeLedger } from '../lib/note-cover-live.mjs';
@@ -941,12 +941,9 @@ try {
       // 1 記事の上限時間。エディタの操作が応答せず無言で止まると、バッチ全体が止まったまま誰も気づかない
       // （2026-11-27 に 4フェーズ学習法で 15 分以上止まった・DN-1313）。上限を超えたら中断として記録し、
       // ページの状態が分からないので残りの記事は流さない。
-      let timer;
-      const timedOut = new Promise((r) => { timer = setTimeout(() => r('timeout'), ARTICLE_TIMEOUT_MS); });
-      const result = await Promise.race([updateArticle(page, parsed, probe, want.parts, sync), timedOut]);
-      clearTimeout(timer);
-      if (result === 'timeout') {
-        recordAbort(parsed.noteId, 'article-timeout');
+      const run = await runWithArticleTimeout(() => updateArticle(page, parsed, probe, want.parts, sync), parsed.noteId, ARTICLE_TIMEOUT_MS, recordAbort);
+      const result = run.result;
+      if (run.timedOut) {
         console.error(`[TIMEOUT] ${parsed.noteId} が ${ARTICLE_TIMEOUT_MS / 60000} 分で終わらない → 中断として記録し、残りを流さない（エディタの状態を確かめてから --force-retry）`);
         fail++;
         break;

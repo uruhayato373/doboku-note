@@ -56,7 +56,7 @@ function AgencyNav({ currentAgency }: { currentAgency: string }) {
             key={agency.agencyId}
             href={standardsAgencyPath(agency.agencyId)}
             title={agency.agencyName}
-            meta={<span className="font-mono text-[11px] tabular-nums">{agency.documentCount}</span>}
+            meta={<span className="font-mono text-px-11 tabular-nums">{agency.documentCount}</span>}
             current={agency.agencyId === currentAgency}
           />
         ))}
@@ -71,7 +71,7 @@ function documentRow(document: StandardDocument, current: boolean) {
       key={document.documentId}
       href={standardDocumentPath(document)}
       title={document.title}
-      description={<span className="font-mono text-[11px]">{document.role === 'common' ? '共通仕様書' : '工事必携・関連資料'} · {document.pages.toLocaleString('ja-JP')}頁</span>}
+      description={<span className="font-mono text-px-11">{document.role === 'common' ? '共通仕様書' : '工事必携・関連資料'} · {document.pages.toLocaleString('ja-JP')}頁</span>}
       current={current}
     />
   );
@@ -93,7 +93,7 @@ function DocumentNav({ currentDocument }: { currentDocument: StandardDocument })
         <Disclosure
           variant="plain"
           className="border-t border-(--rule-soft)"
-          summaryClassName="px-1 py-2 text-[12px] font-bold text-(--accent)"
+          summaryClassName="px-1 py-2 text-px-12 font-bold text-(--accent)"
           summary={`ほか${remaining.length}文書を表示`}
         >
           <LinkRowList className="border-t border-(--rule-soft)">
@@ -317,8 +317,8 @@ export default function StandardsNavigation({
         data-standards-mobile-nav
         summary={
           <>
-            <span className="block text-[15px] font-bold tracking-[0.02em] text-(--ink)">資料内を移動</span>
-            <span className="mt-0.5 block truncate text-[11px] text-(--ink-muted)">{contextLabel}</span>
+            <span className="block text-px-15 font-bold tracking-[0.02em] text-(--ink)">資料内を移動</span>
+            <span className="mt-0.5 block truncate text-px-11 text-(--ink-muted)">{contextLabel}</span>
           </>
         }
       >

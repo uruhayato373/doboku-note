@@ -1,0 +1,171 @@
+name: YouTube competitors (quarterly)
+
+# 競合 YouTube チャンネルの再生数・尺（台帳 youtube.competitors）を四半期（1・4・7・10 月の 1 日）に取り、前回比が取り忘れで切れないようにする（DN-0596）。
+# 実装: scripts/youtube/scout-youtube-competitors.mjs（yt-dlp のチャンネル一覧を読むだけ。動画の再生用 API と映像は使わない）。
+# exit: 0 取得成功（1 チャンネルの失敗は error 行として残して続ける）/ 1 取得 0 件・全件失敗・再生数が 1 本も読めない（検査不成立・記録は書かない）。Issue channel: youtube-competitors
+# 期限の検査: scripts/checks/check-competitor-scan-due.mjs の youtube（quality-audit の competitor-scan-due・土曜の週次が読む）。
+#
+# probe: ランナーから競合の一覧が取れるかの確認（別 job・記録しない・push しない）。結果は job の出力と Step Summary に残す。
+#   ランナーの IP で一覧まで止まるなら手動（npm run scout-youtube-competitors）に戻し、理由を measurement-incidents.md に書く。
+#
+# 前提: Secrets は不要（公開の一覧だけ読む）。自社の月次は youtube-own-metrics.yml。
+
+on:
+  schedule:
+    - cron: "0 1 1 1,4,7,10 *" # 四半期の初日 JST 10:00（UTC 01:00）。自社の月次（UTC 00:00）と時刻をずらす
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "1 チャンネル・10 本の一覧がランナーから取れるかだけ確かめる（記録しない・push しない）"
+        type: boolean
+        default: false
+
+# develop への自動書込み系ワークフロー間の push 衝突を防ぐ共通グループ（DN-0109）。
+concurrency:
+  group: develop-git-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write # automation-failure Issue の起票・自動クローズ（限定例外）
+
+env:
+  YTDLP_VERSION: "2026.10.26" # youtube-own-metrics.yml と同じ版（2026.06.09 は一覧の再生数を読めない・DN-1032）
+
+jobs:
+  probe:
+    if: ${{ inputs.probe }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      exit_code: ${{ steps.probe.outputs.exit_code }}
+      listed: ${{ steps.probe.outputs.listed }}
+    steps:
+      - name: Checkout develop
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps --ignore-scripts
+
+      - name: Install yt-dlp
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ytdlp"
+          "$RUNNER_TEMP/ytdlp/bin/pip" install --quiet "yt-dlp==$YTDLP_VERSION"
+          echo "YTDLP_BIN=$RUNNER_TEMP/ytdlp/bin/yt-dlp" >> "$GITHUB_ENV"
+
+      # 失敗しても job は赤にしない。結果（exit_code・取れた行数）を出力と Summary に残す
+      - name: Probe one competitor listing (no record)
+        id: probe
+        run: |
+          set +e
+          handle=$(node --input-type=module -e 'import { readDataset } from "./scripts/lib/dataset-io.mjs"; const c = readDataset(process.cwd(), "config.competitors").youtube.competitors; console.log(c[0].handle)')
+          node scripts/youtube/scout-youtube-competitors.mjs --handle "$handle" --limit 10 2>&1 | tee "$RUNNER_TEMP/yt-probe.log"
+          rc=${PIPESTATUS[0]}
+          listed=$(grep -c '本・中央値' "$RUNNER_TEMP/yt-probe.log")
+          echo "exit_code=$rc" >> "$GITHUB_OUTPUT"
+          echo "listed=$listed" >> "$GITHUB_OUTPUT"
+          {
+            echo "### probe: 競合の一覧がランナーから取れるか"
+            echo "- exit_code: $rc"
+            echo "- 一覧が取れたチャンネル数: $listed（0 なら取れていない）"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  fetch:
+    if: ${{ !inputs.probe }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout develop
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: develop
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps --ignore-scripts
+
+      - name: Install yt-dlp
+        run: |
+          python3 -m venv "$RUNNER_TEMP/ytdlp"
+          "$RUNNER_TEMP/ytdlp/bin/pip" install --quiet "yt-dlp==$YTDLP_VERSION"
+          echo "YTDLP_BIN=$RUNNER_TEMP/ytdlp/bin/yt-dlp" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/ytdlp/bin/yt-dlp" --version
+
+      - name: Fetch competitor channels
+        id: fetch
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          # bash -e のままだと非 0 で step が終わり exit_code が出力されない
+          set +e
+          node scripts/youtube/scout-youtube-competitors.mjs 2>&1 | tee "$RUNNER_TEMP/yt-comp.log"
+          echo "exit_code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      # 取得が失敗した run では書いたファイルが無い。ci-data は無いパスを飛ばすので「取得失敗」が「publish 失敗」に見えない
+      - name: Publish to develop (data/youtube/competitors/)
+        if: ${{ steps.fetch.outputs.exit_code == '0' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node scripts/ops/ci-data.mjs add --datasets youtube.competitors
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+            exit 0
+          fi
+          git commit -m "chore(metrics): youtube competitors quarterly $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git pull --rebase origin develop
+          git push origin develop
+
+      - name: Build failure body
+        if: ${{ steps.fetch.outputs.exit_code != '0' }}
+        run: |
+          {
+            echo "scout-youtube-competitors.mjs が失敗しました（rc=${{ steps.fetch.outputs.exit_code }}）。"
+            echo ""
+            echo "rc=1 は取得 0 件・全チャンネル失敗・再生数が 1 本も読めない（検査不成立）のいずれかで、記録は書いていません。ランナーの IP での遮断なら手元の npm run scout-youtube-competitors に戻し、理由を measurement-incidents.md に書いてください。"
+            echo ""
+            echo '```'
+            tail -n 40 "$RUNNER_TEMP/yt-comp.log" 2>/dev/null || true
+            echo '```'
+          } > "$RUNNER_TEMP/yt-comp-body.md"
+
+      - name: Report - fetch failure (automation-failure Issue)
+        if: ${{ steps.fetch.outputs.exit_code != '0' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          node scripts/reports/report-automation-failure.mjs \
+            --channel youtube-competitors \
+            --title "競合 YouTube の四半期取得に失敗（rc=${{ steps.fetch.outputs.exit_code }}）" \
+            --body-file "$RUNNER_TEMP/yt-comp-body.md"
+
+      - name: Resolve - close youtube-competitors Issue on recovery
+        if: ${{ steps.fetch.outputs.exit_code == '0' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          node scripts/reports/report-automation-failure.mjs --resolve --channel youtube-competitors \
+            --body "復旧 run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Fail on fetch error
+        if: ${{ steps.fetch.outputs.exit_code != '0' }}
+        run: |
+          echo "::error::scout-youtube-competitors.mjs が失敗しました（rc=${{ steps.fetch.outputs.exit_code }}）。automation-failure Issue（channel: youtube-competitors）を参照。"
+          exit 1
