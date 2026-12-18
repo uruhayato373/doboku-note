@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の工事で口頭のやりとり5件を日付順に並べ、語と書面の日付と施工の日付を比べて、書面が先、書面なし、書面が後に色分けした整理表の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の工事）　日付は架空</text>
+<text class="b" x="24" y="40" text-anchor="start">口頭のやりとりを日付順に並べた整理表</text>
+<rect class="g" x="24" y="54" width="342" height="64" rx="6"/>
+<text class="b" x="34" y="72" text-anchor="start">5/11(月) 監督員→受注者</text>
+<text class="b" x="356" y="72" text-anchor="end">書面不要</text>
+<text class="s" x="34" y="90" text-anchor="start">確認の時刻を午後に変える（電話）</text>
+<text class="s" x="34" y="108" text-anchor="start">語: 連絡　書面: 不要　施工: なし</text>
+<rect class="j" x="24" y="126" width="342" height="64" rx="6"/>
+<text class="b" x="34" y="144" text-anchor="start">5/13(水) 受注者→監督員</text>
+<text class="b" x="356" y="144" text-anchor="end">書面が先</text>
+<text class="s" x="34" y="162" text-anchor="start">水抜き孔の位置を相談した</text>
+<text class="s" x="34" y="180" text-anchor="start">語: 協議　書面: 5/15(金)　施工: 5/18(月)</text>
+<rect class="r" x="24" y="198" width="342" height="64" rx="6"/>
+<text class="b" x="34" y="216" text-anchor="start">5/19(火) 監督員→受注者</text>
+<text class="b" x="356" y="216" text-anchor="end">書面なし</text>
+<text class="s" x="34" y="234" text-anchor="start">仮置き場を西側へ移すと告げた</text>
+<text class="s" x="34" y="252" text-anchor="start">語: 指示　書面: なし　施工: 5/20(水)</text>
+<rect class="w" x="24" y="270" width="342" height="64" rx="6"/>
+<text class="b" x="34" y="288" text-anchor="start">5/22(金)夕 監督員→受注者</text>
+<text class="b" x="356" y="288" text-anchor="end">書面が後</text>
+<text class="s" x="34" y="306" text-anchor="start">大雨前に土のうを積み増す（緊急）</text>
+<text class="s" x="34" y="324" text-anchor="start">語: 指示　書面: 5/26(火)　施工: 5/22夜</text>
+<rect class="j" x="24" y="342" width="342" height="64" rx="6"/>
+<text class="b" x="34" y="360" text-anchor="start">5/27(水) 受注者→監督員</text>
+<text class="b" x="356" y="360" text-anchor="end">書面が先</text>
+<text class="s" x="34" y="378" text-anchor="start">型枠の組立て順の変更を申し出た</text>
+<text class="s" x="34" y="396" text-anchor="start">語: 協議　書面: 5/28(木)　施工: 5/29(金)</text>
+<rect class="j" x="24" y="420" width="14" height="14" rx="2"/>
+<text class="s" x="46" y="431" text-anchor="start">書面が施工より先</text>
+<rect class="w" x="200" y="420" width="14" height="14" rx="2"/>
+<text class="s" x="222" y="431" text-anchor="start">書面が施工より後</text>
+<rect class="r" x="24" y="442" width="14" height="14" rx="2"/>
+<text class="s" x="46" y="453" text-anchor="start">書面なし（施工済み）</text>
+<rect class="g" x="200" y="442" width="14" height="14" rx="2"/>
+<text class="s" x="222" y="453" text-anchor="start">連絡（書面は不要）</text>
+<text class="s" x="24" y="476" text-anchor="start">様式は自作の例で、国や団体の様式ではない</text>
+<text class="s" x="24" y="492" text-anchor="start">書面が後の行は、団体の規程で追認の扱いを確かめる</text>
+</svg>
