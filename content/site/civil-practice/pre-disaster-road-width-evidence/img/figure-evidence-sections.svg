@@ -17,8 +17,10 @@
       .ark { stroke: #555; stroke-width: 2; fill: none; }
       .ard { stroke: #555; stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
   </style>
-  <marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
-  <marker id="ask" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+  <marker id="as" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4"/></marker>
+  <marker id="as-s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto"><polygon points="8,0 0,3 8,6" fill="#2e6da4"/></marker>
+  <marker id="ask" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  <marker id="ask-s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto"><polygon points="8,0 0,3 8,6" fill="#555"/></marker>
   </defs>
   <text class="t12 b" x="200" y="16" text-anchor="middle">自作の例（架空の市道の断面・単位 m）</text>
   <line class="bd" x1="40" y1="40" x2="40" y2="128"/>
@@ -34,25 +36,25 @@
   <rect class="wh" x="10" y="156" width="380" height="76" rx="6"/>
   <text class="t12 b" x="20" y="172" text-anchor="start">台帳の車道幅員</text>
   <text class="m" x="200" y="188" text-anchor="middle">6.0 m（車道だけ）</text>
-  <line class="ar" x1="131" y1="196" x2="269" y2="196" marker-start="url(#as)" marker-end="url(#as)"/>
+  <line class="ar" x1="131" y1="196" x2="269" y2="196" marker-start="url(#as-s)" marker-end="url(#as)"/>
   <text x="20" y="214" text-anchor="start">言える: 記載箇所の車道の幅</text>
   <text class="m" x="20" y="227" text-anchor="start">言えない: 路肩・歩道・側溝の幅</text>
   <rect class="wh" x="10" y="236" width="380" height="76" rx="6"/>
   <text class="t12 b" x="20" y="252" text-anchor="start">台帳の区域境界線の間隔</text>
   <text class="m" x="200" y="268" text-anchor="middle">14 m（図上 14 mm × 1,000）</text>
-  <line class="ar" x1="40" y1="276" x2="360" y2="276" marker-start="url(#as)" marker-end="url(#as)"/>
+  <line class="ar" x1="40" y1="276" x2="360" y2="276" marker-start="url(#as-s)" marker-end="url(#as)"/>
   <text x="20" y="294" text-anchor="start">言える: 管理する区域の広さの目安</text>
   <text class="m" x="20" y="307" text-anchor="start">言えない: 車道以外の内訳、土地の境界</text>
   <rect class="wh" x="10" y="316" width="380" height="76" rx="6"/>
   <text class="t12 b" x="20" y="332" text-anchor="start">空中写真</text>
   <text class="m" x="200" y="348" text-anchor="middle">舗装面の見かけの幅</text>
-  <line class="ard" x1="120" y1="356" x2="280" y2="356" marker-start="url(#ask)" marker-end="url(#ask)"/>
+  <line class="ard" x1="120" y1="356" x2="280" y2="356" marker-start="url(#ask-s)" marker-end="url(#ask)"/>
   <text x="20" y="374" text-anchor="start">言える: 当時の道の形と位置</text>
   <text class="m" x="20" y="387" text-anchor="start">言えない: 幅の値（読める精度は未確認）</text>
   <rect class="wh" x="10" y="396" width="380" height="76" rx="6"/>
   <text class="t12 b" x="20" y="412" text-anchor="start">現地実測（被災していない前後の区間）</text>
   <text class="m" x="200" y="428" text-anchor="middle">実測した車道の幅</text>
-  <line class="ar" x1="131" y1="436" x2="269" y2="436" marker-start="url(#as)" marker-end="url(#as)"/>
+  <line class="ar" x1="131" y1="436" x2="269" y2="436" marker-start="url(#as-s)" marker-end="url(#as)"/>
   <text x="20" y="454" text-anchor="start">言える: 前後の区間の現在の幅</text>
   <text class="m" x="20" y="467" text-anchor="start">言えない: 被災箇所の被災前の幅</text>
 </svg>

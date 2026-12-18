@@ -17,13 +17,15 @@
       .ark { stroke: #555; stroke-width: 2; fill: none; }
       .ard { stroke: #555; stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
   </style>
-  <marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
-  <marker id="ask" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+  <marker id="as" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4"/></marker>
+  <marker id="as-s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto"><polygon points="8,0 0,3 8,6" fill="#2e6da4"/></marker>
+  <marker id="ask" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  <marker id="ask-s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto"><polygon points="8,0 0,3 8,6" fill="#555"/></marker>
   </defs>
   <text class="t12 b" x="200" y="16" text-anchor="middle">自作の例（架空の市道の台帳図面の模式）</text>
   <line class="bd" x1="50" y1="60" x2="370" y2="60"/>
   <line class="bd" x1="50" y1="170" x2="370" y2="170"/>
-  <line class="ar" x1="30" y1="62" x2="30" y2="168" marker-start="url(#as)" marker-end="url(#as)"/>
+  <line class="ar" x1="30" y1="60" x2="30" y2="170" marker-start="url(#as-s)" marker-end="url(#as)"/>
   <text x="38" y="110" text-anchor="start">図上</text>
   <text class="b" x="38" y="124" text-anchor="start">14 mm</text>
   <path class="brand" d="M90 94 L240 94 L240 92 L350 92 L350 139 L240 139 L240 137 L90 137 Z"/>
@@ -34,7 +36,7 @@
   <rect class="dng" x="185" y="92" width="50" height="46" rx="3" fill-opacity="0.6"/>
   <text class="b" x="210" y="158" text-anchor="middle">被災箇所</text>
   <text class="m" x="110" y="50" text-anchor="start">区域境界線</text>
-  <line class="ark" x1="140" y1="188" x2="300" y2="188" marker-start="url(#ask)" marker-end="url(#ask)"/>
+  <line class="ark" x1="140" y1="188" x2="300" y2="188" marker-start="url(#ask-s)" marker-end="url(#ask)"/>
   <text class="m" x="220" y="204" text-anchor="middle">記載の無い間（実寸 120 m）</text>
   <rect class="brand" x="10" y="240" width="380" height="70" rx="6"/>
   <text class="t12 b" x="20" y="260" text-anchor="start">区域の幅</text>
