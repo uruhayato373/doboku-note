@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="公表資料に載ることが多い項目と、載らないことが多い項目を左右に分けた図。繰り返された理由は右側（自作の図解）">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect class="pos" x="24" y="16" width="168" height="34" rx="6"/>
+<text class="s b" text-anchor="middle" x="108" y="37">公表資料に載ることが多い</text>
+<rect class="warn" x="198" y="16" width="168" height="34" rx="6"/>
+<text class="s b" text-anchor="middle" x="282" y="37">載らないことが多い</text>
+<rect class="wh" x="24" y="62" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="85">指摘の内容と型</text>
+<text class="s m" text-anchor="start" x="32" y="103">手続・積算・安全管理など</text>
+<rect class="wh" x="24" y="126" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="149">対象の所属</text>
+<text class="s m" text-anchor="start" x="32" y="167">局や課の単位は団体による</text>
+<rect class="wh" x="24" y="190" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="213">措置の内容</text>
+<text class="s m" text-anchor="start" x="32" y="231">個別か仕組みの見直しか</text>
+<rect class="wh" x="24" y="254" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="277">件数と対象の数</text>
+<text class="s m" text-anchor="start" x="32" y="295">載せ方は団体で違う</text>
+<rect class="wh" x="198" y="62" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="85">繰り返された理由（原因）</text>
+<text class="s m" text-anchor="start" x="206" y="103">条文は記載を求めていない</text>
+<rect class="wh" x="198" y="126" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="149">所属内の分析</text>
+<text class="s m" text-anchor="start" x="206" y="167">報告に載らないことが多い</text>
+<rect class="wh" x="198" y="190" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="213">措置の運用の実態</text>
+<text class="s m" text-anchor="start" x="206" y="231">文面だけでは分からない</text>
+<rect class="wh" x="198" y="254" width="168" height="56" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="277">監査対象の抽出の基準</text>
+<text class="s m" text-anchor="start" x="206" y="295">書かれているかは団体による</text>
+<path class="ln" d="M282,318V338" marker-end="url(#ak)"/>
+<rect class="sf" x="24" y="344" width="342" height="128" rx="8"/>
+<text class="s b" text-anchor="start" x="34" y="366">読み方</text>
+<text class="s" text-anchor="start" x="34" y="386">左の項目は、年度別に並べて型の継続を読む材料。</text>
+<text class="s" text-anchor="start" x="34" y="403">右の項目は、公表資料だけでは読めないことが多い。</text>
+<text class="s" text-anchor="start" x="34" y="420">原因は推測で埋めず、内部の資料と規程で確かめる。</text>
+<text class="s m" text-anchor="start" x="34" y="454">自作の図解。実在の様式の転載ではない</text>
+</svg>
