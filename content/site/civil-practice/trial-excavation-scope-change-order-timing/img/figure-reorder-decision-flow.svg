@@ -63,7 +63,8 @@
   <text class="t" x="311" y="364" text-anchor="middle">補助</text>
   <text x="311" y="382" text-anchor="middle">適正化法 第7条</text>
 
-  <path class="a" d="M191,396V410" marker-end="url(#ah)"/>
+  <path class="a" d="M71,396V404H311V396"/>
+  <path class="a" d="M191,404V410" marker-end="url(#ah)"/>
   <rect class="bp" x="16" y="412" width="350" height="44" rx="8"/>
   <text class="n" x="191" y="431" text-anchor="middle">調整の経過と決めた順番を文書に残す</text>
   <text x="191" y="447" text-anchor="middle">協定書・協議記録・引渡しの日</text>
