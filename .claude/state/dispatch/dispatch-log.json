@@ -15087,6 +15087,20 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1479",
+      "at": "2026-12-18",
+      "task": "noteの同期計画で添付の配置差と実際の更新を区別する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "observed",
+      "note": "原因は配布PDFが手元に無い環境で台帳の旧版からハッシュを作ること。一致・改訂・照合不能に分ける修正をPR 1981に出した。PDFの無い環境の計画は反映待ち234から4、保留230。担当の上限に達しているため担当の登録はしていない。マージ後にPDFを取り寄せ済みの環境で check-note-republish --record-asset-parts を1回流す",
+      "verification": null,
+      "commit": "52cbec05d3eb"
     }
   ]
 }
