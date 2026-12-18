@@ -9,7 +9,8 @@
  * - stopped(unverified-legacy): 期日を過ぎた予約で公開中の一覧に見つからないもの・複数の投稿に一致して決められないもの・記録の無い
  *   ハイライトとストーリー（照合や人が証拠を付けたら published へ進める）
  * - draft: 素材があり、予約も公開もしていないもの
- * 照合の記録（.claude/state/ig-reconcile/snapshot.json）は verify-ig-status が手元のログインで作る。live.list（公開中の投稿の一覧）が要る。
+ * 照合の記録（.claude/state/ig-reconcile/snapshot.json）は旧 verify-ig-status（2026-12-18 削除）が作った最後の記録のまま使う。live.list（公開中の投稿の一覧）が要る。
+ * 以後の公開は Muse の投稿を registry -- record-instagram-posted で記録する。
  *
  * ID は規則に合う形を機械で付ける（元の相対パスは legacyKey）:
  *   video-packs/{exam}/{packId}            → 作品 packId・instagram.carousel
@@ -107,7 +108,7 @@ const firstFile = (root, dir, names) => names.map((n) => `${dir}/${n}`).find((p)
  * @param {{ snapshot: object, videoPackIds: Set<string>, rules: object, regWorks?: object[] }} ctx
  */
 export function instagramRows(root, { snapshot, videoPackIds, rules, regWorks = [] }) {
-  if (!snapshot?.live?.list) throw new Error('照合の記録に公開中の投稿の一覧（live.list）が無い。先に node scripts/checks/verify-ig-status.mjs を手元で流す');
+  if (!snapshot?.live?.list) throw new Error('照合の記録に公開中の投稿の一覧（live.list）が無い。ブラウザで取り直す verify-ig-status は 2026-12-18 に削除したので、照合の記録（state.ig-reconcile の snapshot）を Git の履歴から戻す');
   const at = snapshot.at;
   const snapRef = `${datasetPath('state.ig-reconcile', { name: 'snapshot' })}@${at}`;
   const now = Date.parse(at);

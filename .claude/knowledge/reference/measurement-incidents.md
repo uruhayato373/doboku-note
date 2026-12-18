@@ -1050,7 +1050,7 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 
 - 本ファイルに恒久ルールとして記録（真実源）。
 - `weekly-review` / `weekly-plan` / `weekly-improve` / `nsm-experiment` の各 SKILL.md の「前提条件 / 条件未達→スキップ」「オフラインフォールバック」記述を、**「コミット済みスナップショットが既定の取得元。ライブ fetch は creds+到達性がある環境のみ任意」** に統一し、本ファイルへポインタを張った。
-- Meta API（旧 IG Graph 投稿経路）も同根で会社 PC 不可だった。IG 投稿は 2026-06-17 に Business Suite（`.claude/skills/publish-ig-bs/SKILL.md`・ローカル GUI）へ一本化し、Graph API/Actions cron 経路は全廃。
+- Meta API（旧 IG Graph 投稿経路）も同根で会社 PC 不可だった。IG 投稿は 2026-06-17 に Business Suite（ローカル GUI のブラウザ操作）へ一本化し、Graph API/Actions cron 経路は全廃。その Business Suite 経路も 2026-12-18 に削除し、投稿は Muse（`content/sns/instagram/muse-queue/README.md`）へ移した。
 
 > [!note] 例外レーン: A8.net は「ローカル実行が正規手順」
 > このルールは **公開 API がある計測（GA4/GSC/PSI）** の話。A8.net は公開 API が無く、
@@ -1069,7 +1069,7 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 - `.github/workflows/fetch-metrics.yml` - 週次 GA4/GSC 取得・commit（計測の本体）
 - `.github/workflows/psi-audit.yml` - 日次 PSI 取得・commit
 - `data/metrics/{ga4,gsc,psi}/` - 計測スナップショット（エージェントの既定取得元）
-- `.claude/skills/publish-ig-bs/SKILL.md` - IG 投稿の現行経路（Business Suite・ローカル GUI）。旧 Graph API/Mac/Actions 経路は 2026-06-17 全廃
+- `content/sns/instagram/muse-queue/README.md` - IG 投稿の現行経路（Muse が運営者の承認後に投稿。Business Suite のブラウザ経路は 2026-12-18 に削除）
 
 ## 2026-05-16〜29: R2 アップロード Unauthorized の握り潰しによる本番画像 404（約2週間サイレント）
 

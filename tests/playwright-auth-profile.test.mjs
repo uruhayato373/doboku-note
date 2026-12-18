@@ -277,7 +277,7 @@ test('Phase 02 runtimeはrepo相対profileを持たず共通resolverを参照す
   }
 });
 
-test('Phase 03の6サービスはprofile/state制約を同じauth rootで区別する', () => {
+test('Phase 03のサービスはprofile/state制約を同じauth rootで区別する', () => {
   const dir = makeTmpDir('doboku-auth-phase03-');
   try {
     const options = {
@@ -288,11 +288,10 @@ test('Phase 03の6サービスはprofile/state制約を同じauth rootで区別�
       isCI: false, // ローカル機を模す（GitHub Actions 上で npm test が走っても CI 自動検出で拒否されない）
       env: {},
     };
-    for (const service of ['x', 'instagram', 'google', 'a8', 'moshimo', 'afb']) {
-      assert.equal(resolveProfileDir(service, options), join(dir, 'profiles', `playwright-${service === 'instagram' ? 'ig-bs' : service}-profile`));
+    for (const service of ['x', 'google', 'a8', 'moshimo', 'afb']) {
+      assert.equal(resolveProfileDir(service, options), join(dir, 'profiles', `playwright-${service}-profile`));
     }
     assert.equal(resolveStatePath('x', options), join(dir, 'states', 'playwright-x-state.json'));
-    assert.equal(resolveStatePath('instagram', options), join(dir, 'states', 'playwright-ig-bs-state.json'));
     assert.equal(resolveStatePath('google', options), join(dir, 'states', 'playwright-google-state.json'));
     assert.equal(resolveStatePath('a8', options), join(dir, 'states', 'playwright-a8-state.json'));
     assert.equal(resolveStatePath('moshimo', options), join(dir, 'states', 'playwright-moshimo-state.json'));
@@ -309,11 +308,9 @@ test('Phase 03の6サービスはprofile/state制約を同じauth rootで区別�
 test('Phase 03 runtimeは共通resolverを使い、account configはlogical service IDだけを持つ', () => {
   const files = [
     'scripts/lib/google-console-browser.mjs',
-    'scripts/checks/verify-ig-status.mjs',
     'scripts/lib/x-scheduled-queue.mjs',
     'scripts/scout-asp/a8-browser.ts',
     'scripts/scout-asp/login.mjs',
-    'scripts/publish-ig-bs/publish-ig-bs.ts',
     'scripts/publish-x/publish-x.ts',
     'scripts/x-repost/x-repost-discover.ts',
     'scripts/x-repost/x-repost-exec.ts',
@@ -333,7 +330,6 @@ test('Phase 03 runtimeは共通resolverを使い、account configはlogical serv
 
   for (const [file, expected] of [
     ['config/x-account.json', 'x'],
-    ['config/ig-account.json', 'instagram'],
   ]) {
     const account = JSON.parse(readFileSync(join(REPO_ROOT, file), 'utf8'));
     assert.equal(account.authService, expected);

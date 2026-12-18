@@ -1,7 +1,7 @@
 ---
 name: ig-figure-pack
 category: social
-description: サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。過去問クイズはig-post-createを使う。
+description: サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。投稿は /ig-muse-queue で Muse のキューに置く。
 allowed-tools: Bash, Read, Write, Edit
 domain: sns
 ---

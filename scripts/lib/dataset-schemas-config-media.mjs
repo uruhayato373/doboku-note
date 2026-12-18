@@ -690,8 +690,6 @@ export const ConfigIgAccount = z
     handle: z.string().regex(/^[A-Za-z0-9._]{1,30}$/, '@ 抜きの Instagram のハンドル').describe('運用アカウントのハンドル（@ なし）'),
     fbPageName: z.string().min(1).describe('Meta Business Suite のページ名'),
     profileUrl: z.url(),
-    plannerUrl: z.url().describe('Meta Business Suite のコンテンツカレンダー'),
-    authService: z.literal('instagram').describe('Playwright の認証プロファイルの名前'),
     graph: z
       .object({
         apiVersion: z.string().regex(/^v\d+\.\d+$/, 'v23.0 の形'),
@@ -724,7 +722,6 @@ export const ConfigIgAccount = z
     limits: lengthLimits,
     references: accountRefs,
     _note: doc(),
-    businessSuite: z.object({ assetId: z.string().regex(/^\d+$/, '数字だけ').describe('プランナーの URL に付く asset_id（公開 id・秘密ではない）。ログイン済み判定に使う'), _note: doc().optional() }).strict(),
   })
   .strict()
   .superRefine(checkProfileLengths)

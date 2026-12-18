@@ -1,14 +1,14 @@
 ---
 name: ig-figure-pack
 category: social
-description: サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。過去問クイズはig-post-createを使う。
+description: サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。投稿は /ig-muse-queue で Muse のキューに置く。
 allowed-tools: Bash, Read, Write, Edit
 domain: sns
 ---
 
 # サイト図をInstagramへ展開する
 
-図で答える受験者の疑問を1つ決め、既存サイトSVGを4枚カルーセルへ展開する。追加図の枚数を目的にしない。制作後の公開は `/publish-ig-bs`、公開状態の照合は `verify-ig-status` に接続する。
+図で答える受験者の疑問を1つ決め、既存サイトSVGを4枚カルーセルへ展開する。追加図の枚数を目的にしない。制作後は `/ig-muse-queue` で Muse のキューに置き、投稿は Muse が運営者の承認後に行う（このリポは投稿しない）。
 
 ## 正典と対象資格
 
@@ -76,7 +76,7 @@ node scripts/checks/check-ig-cta.mjs
 
 表紙・CTA・白背景は機械ゲート、図の意味と可読性は目視で確認する。サイト専用SVG監査をIGのnavy帯へ適用して、正規の濃色帯を違反扱いしない。
 
-公開日は台帳（`content/registry/publications/instagram/`。`status.json` / `posted.json` は P7 で消す旧い写し）と実機を真実源にし、制作日を公開日として記録しない。7日後の反応確認は既存の資格別business reviewで扱い、欠測を0や効果なしに変換しない。公開済み投稿の図の更新は、元投稿の編集可否とURL・履歴への影響を確認して既存公開フローで行う。
+公開日は台帳（`content/registry/publications/instagram/`。投稿後に `registry -- record-instagram-posted` で記録する）を真実源にし、制作日を公開日として記録しない。7日後の反応確認は既存の資格別business reviewで扱い、欠測を0や効果なしに変換しない。公開済み投稿の図の更新は、元投稿の編集可否とURL・履歴への影響を運営者が確かめてから行う（Muse に頼むか、運営者がアプリで直す）。
 
 ## 単一図の派生画像
 
