@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="延長60mの護岸の平面で、点検記録のある25m区間の被災前の侵食と、60m全体の今回の崩壊が重なる範囲と、記録の無い35m区間を示した自作の図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 自作の例。架空の値。実在の護岸の図ではない -->
+<text x="24" y="24" font-size="11" fill="#555" text-anchor="start">護岸の平面（自作の例・架空の値・模式）</text>
+<g stroke-width="1.5">
+<rect x="40" y="72" width="133" height="32" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="40" y="140" width="320" height="32" fill="#f8d7da" stroke="#b22234"/>
+<rect x="173" y="208" width="187" height="32" fill="#f5f5f5" stroke="#d7d7d7" stroke-dasharray="6 4"/>
+</g>
+<text x="24" y="62" font-size="11" text-anchor="start">被災前から変状（点検記録あり）</text>
+<text x="106" y="92" text-anchor="middle">25 m</text>
+<text x="24" y="130" font-size="11" text-anchor="start">今回の出水で崩れた区間</text>
+<text x="200" y="161" text-anchor="middle">60 m</text>
+<text x="24" y="198" font-size="11" text-anchor="start">点検記録なし</text>
+<text x="266" y="229" text-anchor="middle">35 m</text>
+<g stroke="#555" stroke-width="1.5">
+<line x1="40" y1="258" x2="360" y2="258"/>
+<line x1="40" y1="252" x2="40" y2="264"/>
+<line x1="173" y1="252" x2="173" y2="264"/>
+<line x1="360" y1="252" x2="360" y2="264"/>
+</g>
+<text x="40" y="282" font-size="11" text-anchor="middle">0 m</text>
+<text x="173" y="282" font-size="11" text-anchor="middle">25 m</text>
+<text x="366" y="282" font-size="11" text-anchor="end">60 m</text>
+<g stroke-width="1.5">
+<rect x="24" y="296" width="342" height="52" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="356" width="342" height="52" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+</g>
+<text x="36" y="316" text-anchor="start">0〜25 m：重なる区間</text>
+<text x="36" y="334" font-size="11" fill="#555" text-anchor="start">被災前の量と今回の増加量を分けて示す</text>
+<text x="36" y="376" text-anchor="start">25〜60 m：記録の無い区間</text>
+<text x="36" y="394" font-size="11" fill="#555" text-anchor="start">資料なしと書き、痕跡と被災後の写真で示す</text>
+<text x="24" y="440" font-size="11" fill="#555" text-anchor="start">記録が無いことは、変状が無かったことを意味しない。</text>
+<text x="24" y="458" font-size="11" fill="#555" text-anchor="start">測点の位置は模式で、実測の図ではない。</text>
+</svg>
