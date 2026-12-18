@@ -29,16 +29,16 @@
     <rect x="120" y="180" width="75" height="60"/><rect x="195" y="180" width="75" height="60"/>
     <rect x="120" y="240" width="75" height="60"/><rect x="195" y="240" width="75" height="60"/>
   </g>
-  <text class="b c" x="195" y="94">根固ブロック</text>
-  <text class="m c" x="195" y="110">1列の幅 1.5m</text>
+  <text class="b c" x="157" y="94">根固ブロック</text>
+  <text class="m c" x="157" y="110">1列 1.5m</text>
   <path class="dim" d="M81,320H119" marker-start="url(#s)" marker-end="url(#a)"/>
   <text class="b" x="30" y="334">間隙 0.6m</text>
   <text class="m" x="290" y="146">上流</text>
   <path class="dim" d="M300,200V160" marker-end="url(#a)"/>
-  <text class="m" x="290" y="224">下流</text>
+  <text class="m" x="290" y="286">下流</text>
   <path class="dim" d="M300,230V270" marker-end="url(#a)"/>
-  <rect class="dng" x="290" y="60" width="14" height="8"/>
-  <text class="m" x="366" y="68" text-anchor="end">間詰工が要る範囲</text>
+  <rect class="dng" x="276" y="40" width="14" height="8"/>
+  <text class="m" x="296" y="48">間詰工が要る範囲</text>
   <rect class="brand" x="10" y="352" width="380" height="64" rx="8"/>
   <text class="t12 b c" x="200" y="376">割付図で読む値</text>
   <text class="t12 c" x="200" y="398">護岸前面から最初のブロックまでの最大寸法</text>
