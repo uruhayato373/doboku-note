@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="水替えが指定か任意か、条件明示があったかで分かれる設計変更の判断の流れ図">
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#1a3a5c;font-size:12px}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#d7d7d7;stroke-width:1;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect x="24" y="12" width="342" height="48" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="31" text-anchor="start">受注者　日誌で気づく</text>
+<text x="34" y="46" text-anchor="start">排水量や台数が設計の想定より多い</text>
+<line class="d" x1="195" y1="60" x2="195" y2="76" marker-end="url(#ah)"/>
+<rect x="24" y="78" width="342" height="48" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="97" text-anchor="start">設計図書で確かめる</text>
+<text x="34" y="112" text-anchor="start">水替えは指定仮設か、任意仮設か</text>
+<line class="d" x1="110" y1="126" x2="110" y2="142" marker-end="url(#ah)"/>
+<line class="d" x1="280" y1="126" x2="280" y2="142" marker-end="url(#ah)"/>
+<rect x="24" y="144" width="166" height="92" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="163" text-anchor="start">指定仮設</text>
+<text x="34" y="178" text-anchor="start">図面と特記仕様書の</text>
+<text x="34" y="193" text-anchor="start">ポンプ・台数が設計図書</text>
+<text x="34" y="208" text-anchor="start">の内容。不一致は第1号</text>
+<rect x="200" y="144" width="166" height="92" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="210" y="163" text-anchor="start">任意仮設</text>
+<text x="210" y="178" text-anchor="start">方法は受注者の責任</text>
+<text x="210" y="193" text-anchor="start">（第1条第3項）。方法</text>
+<text x="210" y="208" text-anchor="start">だけ変えたなら原則対象外</text>
+<line class="d" x1="110" y1="236" x2="110" y2="252" marker-end="url(#ah)"/>
+<line class="d" x1="280" y1="236" x2="280" y2="252" marker-end="url(#ah)"/>
+<rect x="24" y="254" width="342" height="50" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="273" text-anchor="start">どちらでも　想定と現地条件の差か</text>
+<text x="34" y="288" text-anchor="start">条件明示（水替えの内容・運転条件）と日誌を比べる</text>
+<line class="d" x1="195" y1="304" x2="195" y2="320" marker-end="url(#ah)"/>
+<rect x="24" y="322" width="342" height="48" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="341" text-anchor="start">受注者　直ちに書面で通知、確認を請求</text>
+<text x="34" y="356" text-anchor="start">第18条第1項第4号の候補（第1条第5項）</text>
+<line class="d" x1="195" y1="370" x2="195" y2="386" marker-end="url(#ah)"/>
+<rect x="24" y="388" width="342" height="48" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="34" y="407" text-anchor="start">監督員　立会い調査、協議</text>
+<text x="34" y="422" text-anchor="start">第18条第2〜5項、第24条、第25条</text>
+<text class="b" x="24" y="458" text-anchor="start">自作の例。約款は令和7年12月2日改正版</text>
+<text x="24" y="476" text-anchor="start">青は受注者、灰色は監督員（任意仮設は受注者の責任）</text>
+<text x="24" y="492" text-anchor="start">国の直轄の運用。自団体の要領と特記仕様書で確かめる</text>
+</svg>
