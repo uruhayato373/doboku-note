@@ -4167,7 +4167,22 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「被災延長の測り方」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「被災箇所の延長を斜距離と水平距離で取り違えないために」）。"
+              "note": "第10章 A-37 に関連。教材案「被災延長の測り方」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「被災箇所の延長を斜距離と水平距離で取り違えないために」）。",
+              "paths": [
+                "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "縦断勾配のある道路で、地表に沿った長さ30.0 mに対して水平の長さが29.9 mになる様子を示した自作の模式図",
+                  "figKey": "civil-practice/disaster-damage-length-field-to-quantity-consistency/img/figure-surface-vs-horizontal-length"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "二つの断面の法長を平均し、断面間の距離を掛けて法面積を求める自作の図",
+                  "figKey": "civil-practice/disaster-damage-length-field-to-quantity-consistency/img/figure-average-slope-area"
+                }
+              ]
             },
             {
               "id": "P040",
@@ -4177,7 +4192,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「被災区間と間隔の図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「近接する被災箇所を申請単位に分ける前の確認」）。"
+              "note": "第10章 A-37 に関連。教材案「被災区間と間隔の図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「近接する被災箇所を申請単位に分ける前の確認」）。",
+              "paths": [
+                "content/site/civil-practice/adjacent-damage-sites-one-work-unit-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "申請前の確認手順。施設、施行団体、災害、離隔、費用の順の分岐図。いいえなら、別々に数える、合算しない、災害別に区分、別の工事、適用除外となる。自作の例",
+                  "figKey": "civil-practice/adjacent-damage-sites-one-work-unit-check/img/figure-check-order-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "市道の平面図。被災箇所 A・B・C が並び、A と B の間は 80 m、B と C の間は 120 m と寸法線で示されている。数値は自作の例",
+                  "figKey": "civil-practice/adjacent-damage-sites-one-work-unit-check/img/figure-plan-separation-distance"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "河川の平面図。県管理の区間と市管理の区間が 50 m 離れて並び、それぞれ別の工事として数えられている。数値は自作の例",
+                  "figKey": "civil-practice/adjacent-damage-sites-one-work-unit-check/img/figure-prefecture-city-boundary"
+                }
+              ]
             },
             {
               "id": "P041",
@@ -4277,7 +4312,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「写真番号と図面索引」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。 2026-12-18 運営者の決定で題を直した（旧題「査定設計書から現地の測点をすぐ引くには」）。"
+              "note": "第10章 A-37 に関連。教材案「写真番号と図面索引」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。 2026-12-18 運営者の決定で題を直した（旧題「査定設計書から現地の測点をすぐ引くには」）。",
+              "paths": [
+                "content/site/civil-practice/assessment-design-to-field-station-lookup/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "A 箇所と B 箇所の測点が連続する河川の例と、箇所ごとに No.0 から始まる道路の例を並べた平面の概念図",
+                  "figKey": "civil-practice/assessment-design-to-field-station-lookup/img/figure-station-continuity"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "No.0 から被災終点までの被災延長 40.0 m と、起点側へ 5.0 m 延びた復旧延長 45.0 m の位置関係",
+                  "figKey": "civil-practice/assessment-design-to-field-station-lookup/img/figure-damage-restore-extent"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "平面図上の撮影位置と向きの印を、写真番号と現地の標識杭につなぐ図",
+                  "figKey": "civil-practice/assessment-design-to-field-station-lookup/img/figure-photo-stake-lookup"
+                }
+              ]
             },
             {
               "id": "P045",
@@ -4347,7 +4402,27 @@
                 "content/site/civil-practice/weather-information-reading/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-47 に関連。教材案「観測所と流域の地図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「離れた雨量観測所の値を説明に使う前の流域確認」）。"
+              "note": "第10章 A-47 に関連。教材案「観測所と流域の地図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「離れた雨量観測所の値を説明に使う前の流域確認」）。",
+              "paths": [
+                "content/site/civil-practice/distant-rain-gauge-abnormal-weather-evidence-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "被災箇所を含む流域内の観測所C、流域の外の観測所A、尾根を越えた隣の谷の観測所Bと各距離を示した自作の平面図",
+                  "figKey": "civil-practice/distant-rain-gauge-abnormal-weather-evidence-check/img/figure-basin-and-gauge-map"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "36時間一定の強さで降った雨の累加雨量の折れ線と、どの24時間の窓でも60 mmにとどまる時間雨量の棒を示した自作の図",
+                  "figKey": "civil-practice/distant-rain-gauge-abnormal-weather-evidence-check/img/figure-cumulative-vs-24h-window"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "雨量を説明に使う前の確認手順。河川か河川以外か、観測所、面の情報、時間の取り方、記録の順に並べた自作の図",
+                  "figKey": "civil-practice/distant-rain-gauge-abnormal-weather-evidence-check/img/figure-evidence-check-flow"
+                }
+              ]
             },
             {
               "id": "P048",
@@ -4357,7 +4432,22 @@
                 "content/site/civil-practice/regional-disaster-plan-flood-fighting/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-38 に関連。教材案「時刻と対応の一覧」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「水防活動の記録を翌朝の引継ぎ用に整理する」）。"
+              "note": "第10章 A-38 に関連。教材案「時刻と対応の一覧」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「水防活動の記録を翌朝の引継ぎ用に整理する」）。",
+              "paths": [
+                "content/site/civil-practice/flood-fighting-record-and-prefecture-report/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "水防の記録・報告・通報・引継ぎ一覧を、根拠の強さで色分けして並べた図",
+                  "figKey": "civil-practice/flood-fighting-record-and-prefecture-report/img/figure-record-report-sorting"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "時刻順に出来事と処置、使った資材、次の班への依頼を書き込む引継ぎ一覧の例",
+                  "figKey": "civil-practice/flood-fighting-record-and-prefecture-report/img/figure-handover-list-example"
+                }
+              ]
             }
           ]
         },
