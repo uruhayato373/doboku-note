@@ -2,6 +2,7 @@
 <defs><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker></defs>
 <text text-anchor="middle" x="200" y="24" fill="#555">曲線部の平面図（自作の例・離れ d は大きく描いた略図）</text>
 <text text-anchor="middle" x="200" y="42" fill="#555">R＝40 m、d＝3.0 m、中心角 90°（架空の数値）</text>
+<g transform="translate(0,-88)">
 <g stroke-width="1" stroke="#555" fill="none">
 <line x1="180" y1="380" x2="352" y2="380" stroke-dasharray="3 3"/>
 <line x1="180" y1="380" x2="180" y2="204" stroke-dasharray="3 3"/>
@@ -19,9 +20,12 @@
 <text text-anchor="middle" x="292" y="398">R−d</text>
 <text text-anchor="middle" x="320" y="412">R</text>
 <text text-anchor="middle" x="348" y="398">R+d</text>
-<rect x="24" y="424" width="342" height="70" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
-<text text-anchor="start" x="34" y="441">弧の長さ ＝ 半径 × 中心角（ラジアン）、90° ＝ π/2</text>
-<text text-anchor="start" x="34" y="457">外側 43 × π/2 ＝ 67.5 m　（R+d ＝ 43 m）</text>
-<text text-anchor="start" x="34" y="473">中心 40 × π/2 ＝ 62.8 m</text>
-<text text-anchor="start" x="34" y="489">内側 37 × π/2 ＝ 58.1 m　（R−d ＝ 37 m）</text>
+</g>
+<rect x="24" y="352" width="342" height="112" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text text-anchor="start" x="34" y="369">弧の長さ ＝ 半径 × 中心角（ラジアン）、90° ＝ π/2</text>
+<text text-anchor="start" x="34" y="385">外側 43 × π/2 ＝ 67.5 m　（R+d ＝ 43 m）</text>
+<text text-anchor="start" x="34" y="401">中心 40 × π/2 ＝ 62.8 m</text>
+<text text-anchor="start" x="34" y="417">内側 37 × π/2 ＝ 58.1 m　（R−d ＝ 37 m）</text>
+<text text-anchor="start" x="34" y="441" font-weight="700">外側は中心線より 4.7 m 長く、内側は 4.7 m 短い</text>
+<text text-anchor="start" x="34" y="457">中心線の延長を両側に使うと、片側で約 7.5% ずれる</text>
 </svg>
