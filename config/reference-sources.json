@@ -9913,6 +9913,48 @@
         "kind": "external",
         "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0372-0.htm"
       }
+    },
+    {
+      "id": "public-accounts-act",
+      "title": "会計法",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "会計法": "public-accounts-act"
+      },
+      "egov": {
+        "lawId": "322AC0000000035"
+      }
+    },
+    {
+      "id": "underdeveloped-regions-share-act",
+      "title": "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律": "underdeveloped-regions-share-act"
+      },
+      "egov": {
+        "lawId": "336AC0000000112"
+      }
+    },
+    {
+      "id": "underdeveloped-regions-share-act-order",
+      "title": "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令": "underdeveloped-regions-share-act-order"
+      },
+      "egov": {
+        "lawId": "336CO0000000258"
+      }
     }
   ]
 }
