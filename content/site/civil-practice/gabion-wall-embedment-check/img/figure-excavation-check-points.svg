@@ -29,13 +29,13 @@
   <circle cx="140" cy="60" r="11" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
   <text class="t12 b c" x="140" y="64">2</text>
   <path d="M140,72V158" stroke="#555" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
-  <circle cx="300" cy="60" r="11" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
-  <text class="t12 b c" x="300" y="64">3</text>
-  <path d="M300,72V158" stroke="#555" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+  <circle cx="270" cy="60" r="11" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+  <text class="t12 b c" x="270" y="64">3</text>
+  <path d="M270,72V158" stroke="#555" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
   <path d="M255,160V172H285V160" fill="none" stroke="#b22234" stroke-width="1.5" stroke-dasharray="4 3"/>
   <circle cx="60" cy="184" r="11" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
   <text class="t12 b c" x="60" y="188">4</text>
-  <text class="m" x="14" y="224">断面は模式図。数値は自作の例</text>
+  <text class="m" x="14" y="224">断面は模式図</text>
   <rect class="pos" x="10" y="248" width="380" height="54" rx="8"/>
   <text class="t12 b" x="22" y="270">1 底の高さ</text>
   <text class="t12" x="22" y="289">計画地盤面から設計の深さまで掘れているか</text>

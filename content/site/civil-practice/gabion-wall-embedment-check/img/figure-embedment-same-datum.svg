@@ -1,5 +1,5 @@
-<!-- authored 2026-12-18 doboku-note 自作。設計断面と、前面が洗掘された現況断面を同じ計画地盤面で並べ、根入れの不足量を読む。数値は自作の例（実在の工事の図ではない） -->
-<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="かご枠擁壁の断面を2つ並べた図。左は設計断面で、計画地盤面から最下段の下端までの根入れが0.5m、かご枠は6段。右は前面の地盤が計画地盤面より0.3m下がった現況断面で、根入れは0.2mに減り、設計に対して0.3m足りない。">
+<!-- authored 2026-12-18 doboku-note 自作。設計断面と、前面が洗掘された現況断面を設計は計画地盤面、現況は現況の地盤面から根入れを測り、不足量を読む。数値は自作の例（実在の工事の図ではない） -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="かご枠擁壁の断面を2つ並べた図。左は設計断面で、計画地盤面から最下段の下端までの根入れが0.5m、かご枠は6段。右は前面の地盤が計画地盤面より0.3m下がった現況断面で、底面は設計どおりとして、現況の地盤面から底面までの根入れは0.2mに減り、設計に対して0.3m足りない。">
   <defs>
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
@@ -24,32 +24,36 @@
   <rect class="wh" x="205" y="30" width="185" height="310" rx="8"/>
   <text class="t12 b c" x="102" y="52">設計断面</text>
   <text class="t12 b c" x="297" y="52">洗掘された現況</text>
-  <rect x="14" y="260" width="176" height="76" fill="#f5f5f5"/>
-  <path d="M211,278H305V290H355V260H386V336H211Z" fill="#f5f5f5"/>
+  <rect x="14" y="190" width="176" height="146" fill="#f5f5f5"/>
+  <path d="M211,235H305V265H355V190H386V336H211Z" fill="#f5f5f5"/>
   <g class="brand">
-    <rect x="110" y="110" width="50" height="30"/><rect x="110" y="140" width="50" height="30"/><rect x="110" y="170" width="50" height="30"/><rect x="110" y="200" width="50" height="30"/><rect x="110" y="230" width="50" height="30"/>
-    <rect x="305" y="110" width="50" height="30"/><rect x="305" y="140" width="50" height="30"/><rect x="305" y="170" width="50" height="30"/><rect x="305" y="200" width="50" height="30"/><rect x="305" y="230" width="50" height="30"/>
+    <rect x="110" y="100" width="50" height="18"/><rect x="110" y="118" width="50" height="18"/><rect x="110" y="136" width="50" height="18"/><rect x="110" y="154" width="50" height="18"/><rect x="110" y="172" width="50" height="18"/>
+    <rect x="305" y="100" width="50" height="18"/><rect x="305" y="118" width="50" height="18"/><rect x="305" y="136" width="50" height="18"/><rect x="305" y="154" width="50" height="18"/><rect x="305" y="172" width="50" height="18"/>
   </g>
-  <rect class="warn" x="110" y="260" width="50" height="30"/>
-  <rect class="warn" x="305" y="260" width="50" height="30"/>
-  <path class="bot" d="M14,290H190M211,290H386"/>
-  <path class="ref" d="M14,260H386"/>
-  <text class="m" x="14" y="254">計画地盤面</text>
-  <text class="e" x="104" y="190">かご枠6段</text>
-  <path class="dim" d="M100,261V289" marker-start="url(#s)" marker-end="url(#a)"/>
-  <text class="e b" x="94" y="279">根入れ0.5m</text>
-  <path class="dim" d="M297,261V277" marker-start="url(#s)" marker-end="url(#a)"/>
-  <text class="e b" x="291" y="273">0.3m下がる</text>
-  <path class="dim" d="M297,279V289" marker-start="url(#s)" marker-end="url(#a)"/>
-  <text class="e b" x="291" y="291">根入れ0.2m</text>
-  <text class="m" x="14" y="308">底面＝最下段の下端</text>
-  <text class="m" x="211" y="308">底面は設計どおりと仮定</text>
-  <text class="m" x="14" y="326">基準は計画地盤面</text>
-  <text class="m" x="211" y="326">基準は同じ計画地盤面</text>
-  <rect class="brand" x="10" y="352" width="380" height="64" rx="8"/>
-  <text class="t12 c" x="200" y="376">根入れ ＝ 計画地盤面から底面までの深さ</text>
-  <text class="t12 c" x="200" y="398">設計 0.5m ／ 現況 0.5 − 0.3 ＝ 0.2m</text>
-  <rect class="dng" x="10" y="428" width="380" height="64" rx="8"/>
-  <text class="t12 c" x="200" y="452">不足量 ＝ 0.5 − 0.2 ＝ 0.3m</text>
-  <text class="t12 c" x="200" y="474">同じ基準面で引かないと不足量は読めない</text>
+  <rect class="warn" x="110" y="190" width="50" height="75"/>
+  <rect class="warn" x="305" y="190" width="50" height="75"/>
+  <path class="bot" d="M14,265H190M211,265H386"/>
+  <path class="ref" d="M14,190H386"/>
+  <text class="m" x="14" y="182">計画地盤面</text>
+  <text class="m" x="211" y="182">計画地盤面</text>
+  <text class="m" x="211" y="207">現況の地盤面</text>
+  <text class="e" x="104" y="145">かご枠6段</text>
+  <path class="dim" d="M100,191V264" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="e b" x="92" y="232">根入れ0.5m</text>
+  <path class="dim" d="M296,191V234" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="e b" x="288" y="226">0.3m下がる</text>
+  <path class="dim" d="M296,236V264" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="e b" x="288" y="254">根入れ0.2m</text>
+  <text class="m" x="14" y="290">底面＝最下段の下端</text>
+  <text class="m" x="211" y="290">底面は設計どおりと仮定</text>
+  <text class="m" x="14" y="310">基準は計画地盤面</text>
+  <text class="m" x="211" y="310">基準は現況の地盤面</text>
+  <text class="m" x="211" y="328">（計画より0.3m低い）</text>
+  <rect class="brand" x="10" y="350" width="380" height="76" rx="8"/>
+  <text class="t12 c" x="200" y="373">根入れ ＝ 地盤面から底面までの深さ</text>
+  <text class="t12 c" x="200" y="393">設計 0.5m（計画地盤面から）</text>
+  <text class="t12 c" x="200" y="413">現況 0.5 − 0.3 ＝ 0.2m（現況の地盤面から）</text>
+  <rect class="dng" x="10" y="434" width="380" height="58" rx="8"/>
+  <text class="t12 c" x="200" y="458">不足量 ＝ 0.5 − 0.2 ＝ 0.3m</text>
+  <text class="t12 c" x="200" y="478">設計と現況を同じ底面で比べる</text>
 </svg>
