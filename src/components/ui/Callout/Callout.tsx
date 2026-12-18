@@ -46,7 +46,7 @@ const LEGACY_ALIASES = {
   error: "danger",
 } as const satisfies Record<string, CalloutKind>;
 
-export type LegacyCalloutKind = keyof typeof LEGACY_ALIASES;
+type LegacyCalloutKind = keyof typeof LEGACY_ALIASES;
 
 interface CalloutProps {
   /** 未知の文字列は許容しない閉じた union。MDX 側の型 typo は content lint（scripts/checks/check-callout-types.mjs）が検出する。 */
@@ -83,7 +83,7 @@ const CALLOUT_CONFIG: Record<CalloutKind, ToneConfig> = {
  * （scripts/checks/check-callout-types.mjs）が担う。ここでのフォールバックはキャッシュ済み
  * MDX やレガシー呼び出し向けの実行時安全網。
  */
-export function resolveCalloutKind(type: unknown): CalloutKind {
+function resolveCalloutKind(type: unknown): CalloutKind {
   const t = String(type ?? "note");
   if (t in LEGACY_ALIASES) return LEGACY_ALIASES[t as LegacyCalloutKind];
   if (t in CALLOUT_CONFIG) return t as CalloutKind;

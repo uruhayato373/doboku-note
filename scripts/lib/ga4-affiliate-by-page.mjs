@@ -27,6 +27,8 @@ export function buildAffiliateByPageRequests({ propertyId, startDate, endDate, j
       { name: "customEvent:event_label" },
       { name: "customEvent:cta_placement" },
       ...(withDate ? [{ name: "date" }] : []),
+      { name: "customEvent:product_destination" },
+      { name: "customEvent:product_id" },
     ],
     metrics: [{ name: "eventCount" }],
     dimensionFilter: andFilter([eventIs(event), japanOnly ? japanFilter() : null]),
@@ -44,12 +46,16 @@ const isoDate = (v) => (/^\d{8}$/.test(v) ? `${v.slice(0, 4)}-${v.slice(4, 6)}-$
  */
 export function parseAffiliateByPageRows(clickRows, impressionRows) {
   const dim = (row, i) => row.dimensionValues?.[i]?.value ?? "";
+  // 旧イベントの未設定値は受け取ったまま区別し、同じ表示名の異なるASPを混ぜない。
+  const product = (row, i) => dim(row, i) || dim(row, i+1)
+    ? { destination: dim(row, i), productId: dim(row, i+1) } : {};
   const n = (row) => parseInt(row.metricValues?.[0]?.value ?? "0", 10) || 0;
   return [
     ...clickRows.map((row) => ({
       page: dim(row, 0),
       label: dim(row, 1),
       placement: dim(row, 2),
+      ...product(row, 4),
       date: isoDate(dim(row, 3)),
       eventName: CLICK_EVENT,
       eventCount: n(row),
@@ -58,6 +64,7 @@ export function parseAffiliateByPageRows(clickRows, impressionRows) {
       page: dim(row, 0),
       label: dim(row, 1),
       placement: dim(row, 2),
+      ...product(row, 3),
       date: null,
       eventName: IMPRESSION_EVENT,
       eventCount: n(row),

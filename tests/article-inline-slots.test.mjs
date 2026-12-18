@@ -79,3 +79,12 @@ test('本文の AdSense は手動で置かない（自動広告のページ内�
     assert.equal(names.filter(n => n === 'ArticleInlineBanner').length, plan.insertAt.length);
   }
 });
+
+test('転職広告は説明文と直後の番号リスト・箇条書き・比較表を分断しない', () => {
+  for (const example of ['1. ', '- ', '|例|\n|---|\n|']) {
+    const body = text(950) + '\n\n' + example + text(800) + '\n\n' + text(800);
+    const { insertAt } = planArticleInlineSlots(body);
+    assert.ok(insertAt.length > 0);
+    assert.ok(insertAt.every(s => s.line > 2));
+  }
+});

@@ -45,6 +45,8 @@ export function planArticleInlineSlots(markdown, { midPositions = [], reservedSt
   for (let i = 1; i < blocks.length; i++) {
     const prev = blocks[i - 1], next = blocks[i];
     if (prev.type === 'heading' || next.name === 'SourceRef') continue;
+    // 導入文と、その答えになる記入例・比較表をひと続きで読めるようにする。
+    if (prev.type === 'paragraph' && (next.type === 'list' || next.type === 'table')) continue;
     if (questionSeries && !isQuestionHeading(next)) continue;
     // 候補行は前ブロックの終了後〜次の開始まで。JSX/details/数式/コード/表/リスト内部には到達しない。
     for (let line = prev.position.end.line; line <= starts[i]; line++) {
