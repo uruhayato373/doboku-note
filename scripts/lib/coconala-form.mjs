@@ -557,6 +557,7 @@ export async function submitForm(page, { commit = false, dryRun = false, tag = '
   return { ok: errors.length === 0, action: name, url: page.url(), errors };
 }
 
+
 /**
  * 保存後に編集画面を開き直して読んだ値（readServiceForm）と、入れたはずの値（fields）の食い違い（純関数）。
  * なぜ要るか: 2026-11-28、経験記述 合格診断の FAQ の回答が、送信は「成功」と出るのに保存されていなかった
