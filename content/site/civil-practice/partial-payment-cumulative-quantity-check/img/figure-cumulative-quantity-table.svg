@@ -1,0 +1,60 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="部分払の回ごとに、累計・前回まで・今回の数量を並べた表。第2回の資料は今回欄が累計と同じ260で、累計から前回までを引くと110になる。">
+  <!-- authored 2026-12-18 doboku-note 自作。数値は自作の例（擁壁コンクリート、設計数量400 m3）。国や団体が定めた様式ではない -->
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .n { font-size: 14px; font-weight: bold; fill: #1a3a5c; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .hot { fill: none; stroke: #b22234; stroke-width: 2.5; }
+  </style>
+  </defs>
+  <text class="m" x="12" y="20">累計数量表の例（自作）</text>
+  <text class="m" x="12" y="36">擁壁コンクリート、設計数量 400 m3、単位は m3</text>
+  <rect class="sf" x="12" y="46" width="376" height="30" rx="4"/>
+  <text class="t12 b" x="72" y="66" text-anchor="middle">請求の回</text>
+  <text class="t12 b" x="172" y="66" text-anchor="middle">累計</text>
+  <text class="t12 b" x="252" y="66" text-anchor="middle">前回まで</text>
+  <text class="t12 b" x="340" y="66" text-anchor="middle">今回</text>
+
+  <rect class="brand" x="12" y="84" width="376" height="52" rx="4"/>
+  <text class="t12 b" x="72" y="106" text-anchor="middle">第1回</text>
+  <text class="m" x="72" y="124" text-anchor="middle">資料どおり</text>
+  <text class="n" x="172" y="116" text-anchor="middle">150</text>
+  <text class="n" x="252" y="116" text-anchor="middle">0</text>
+  <text class="n" x="340" y="116" text-anchor="middle">150</text>
+
+  <rect class="dng" x="12" y="144" width="376" height="52" rx="4"/>
+  <text class="t12 b" x="72" y="166" text-anchor="middle">第2回</text>
+  <text class="m" x="72" y="184" text-anchor="middle">資料の記載</text>
+  <text class="n" x="172" y="176" text-anchor="middle">260</text>
+  <text class="n" x="252" y="176" text-anchor="middle">150</text>
+  <text class="n" x="340" y="176" text-anchor="middle">260</text>
+  <rect class="hot" x="296" y="148" width="88" height="44" rx="4"/>
+
+  <rect class="pos" x="12" y="204" width="376" height="52" rx="4"/>
+  <text class="t12 b" x="72" y="226" text-anchor="middle">第2回</text>
+  <text class="m" x="72" y="244" text-anchor="middle">累計から引いた値</text>
+  <text class="n" x="172" y="236" text-anchor="middle">260</text>
+  <text class="n" x="252" y="236" text-anchor="middle">150</text>
+  <text class="n" x="340" y="236" text-anchor="middle">110</text>
+
+  <rect class="warn" x="12" y="272" width="376" height="62" rx="8"/>
+  <text class="t12 b" x="200" y="296" text-anchor="middle">今回 = 累計 − 前回まで</text>
+  <text class="t12" x="200" y="318" text-anchor="middle">260 − 150 = 110（資料は 260 と記載）</text>
+
+  <rect class="dng" x="12" y="350" width="376" height="80" rx="8"/>
+  <text class="t12" x="200" y="374" text-anchor="middle">資料の記載どおりに積み上げると</text>
+  <text class="t12 b" x="200" y="396" text-anchor="middle">前回まで 150 + 今回 260 = 410</text>
+  <text class="t12" x="200" y="418" text-anchor="middle">設計数量 400 を超える</text>
+
+  <rect class="sf" x="12" y="446" width="376" height="42" rx="8"/>
+  <text class="t12" x="200" y="464" text-anchor="middle">今回欄が累計と同じ値の行は</text>
+  <text class="t12 b" x="200" y="480" text-anchor="middle">前回までの分が重なっている疑い</text>
+</svg>
