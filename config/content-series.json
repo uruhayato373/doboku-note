@@ -3063,11 +3063,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "比較断面: 左に設計断面（地盤面、最下段かご枠の下端、根入れ深さ、段数）、右に洗掘や掘り不足で露出した断面を並べ、同じ基準面（計画地盤面）から根入れの不足量を読ませる"
+                  "subject": "設計の根入れ0.5mと、前面の地盤が計画地盤面より0.3m下がった現況で、現況の地盤面から底面までの深さ0.2mを並べた、かご枠擁壁の断面",
+                  "figKey": "civil-practice/gabion-wall-embedment-check/img/figure-embedment-same-datum"
                 },
                 {
                   "kind": "figure",
-                  "subject": "床掘り後の確認位置: 床掘り底から測る点と、埋め戻し前に写真に残す位置を示す断面"
+                  "subject": "床掘り後の断面で、計画地盤面から床掘り底までの深さ、仕上がり面、掘り過ぎ、写真の位置を番号で示した模式図",
+                  "figKey": "civil-practice/gabion-wall-embedment-check/img/figure-excavation-check-points"
                 }
               ],
               "sources": [
@@ -3095,15 +3097,18 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "判定表: 縦に工種（土工・付帯構造物・法面・擁壁・基礎・舗装・舗装修繕・地盤改良・河川浚渫・橋脚橋台など）、横に出来形の計測手法（空中写真測量・地上型レーザー・UAV搭載レーザー・地上移動体レーザー・TS等・RTK-GNSS・施工履歴・地上"
+                  "subject": "工種ごとに、補正係数を乗じる対象になる出来形の計測手法を示した表。工種により対象は4種から1種まで違う",
+                  "figKey": "civil-practice/ict-correction-eligibility-check/img/figure-correction-eligibility-matrix"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判定の流れ: 「面管理か」→「対象手法か」→「その工種の積算要領に載る手法か」→「この箇所で3次元出来形管理を行うか」→「他工種で補正済みか」→「見積りと補正係数の額の比較」の順に進む流れ図。"
+                  "subject": "補正の可否を六つの問いで決める流れ図。一つでもいいえなら乗じず、すべてはいなら補正額と見積額の低いほうを計上する",
+                  "figKey": "civil-practice/ict-correction-eligibility-check/img/figure-correction-decision-flow"
                 },
                 {
                   "kind": "figure",
-                  "subject": "点在する工事の模式: 約1km以上離れた箇所 A・B に、3次元出来形管理を行う箇所と従来型の箇所を描き、補正を乗じる範囲を色分けする。"
+                  "subject": "離れた二つの施工箇所のうち、補正を乗じるのは3次元出来形管理を行う箇所だけであることを示す模式図",
+                  "figKey": "civil-practice/ict-correction-eligibility-check/img/figure-scattered-sites"
                 }
               ],
               "sources": [
@@ -3136,11 +3141,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "表と棒グラフ: 日報の施工量を、区分表の4区分に振り分けた日数を読ませる"
+                  "subject": "10日分の合材量を4つの区分に振り分けると、想定した区分は3日、隣の区分が4日である",
+                  "figKey": "civil-practice/road-repair-unit-price-records/img/figure-daily-volume-classes"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判断の流れ: 日報を拾う → 区分に当てる → 想定区分の割合を出す → 適用範囲の外の日を除く → 協議か見積りか、を並べる"
+                  "subject": "日報から協議の判断までの5段階。拾う、範囲外の日を除く、区分に当てる、割合を出す、協議か見積りかを決める",
+                  "figKey": "civil-practice/road-repair-unit-price-records/img/figure-daily-records-to-decision"
                 }
               ],
               "sources": [
@@ -3167,15 +3174,18 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "換算表: 土の3状態（地山1.00、ほぐし1.20、締固め後0.90）と、費目ごとにどの状態で数えるかを対応させて読ませる"
+                  "subject": "地山を1.00として、締固め後0.90、ほぐし1.20を並べ、ほぐした1立方メートルは地山で約0.83立方メートルに当たることを示す図",
+                  "figKey": "civil-practice/large-sandbag-soil-volume-state/img/figure-volume-by-state"
                 },
                 {
                   "kind": "figure",
-                  "subject": "体積の模式: 地山1.00の土をほぐすと1.20になり、1袋を満たすほぐし1立方メートルは地山で約0.83になることを、同じ土の高さの比で読ませる"
+                  "subject": "大型土のうの数量は袋、仮置きはほぐし、運搬と残土処分は地山、購入土は単価の条件の状態で数える対応表",
+                  "figKey": "civil-practice/large-sandbag-soil-volume-state/img/figure-state-by-cost-item"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判断の流れ: 袋数を数える → 中詰めを1袋ほぐし1立方メートルで置く → 費目ごとの状態を確かめる → 換算して計上する、を並べる"
+                  "subject": "袋数を数える、中詰めを1袋ほぐし1立方メートルで置く、費目ごとの状態を確かめる、換算して計上する、の4段階",
+                  "figKey": "civil-practice/large-sandbag-soil-volume-state/img/figure-conversion-flow"
                 }
               ],
               "sources": [
@@ -3202,11 +3212,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "差分表: 項目、当初の概算数量、実績の数量、差、差の割合を並べ、差の大きい項目に印を付けて読ませる"
+                  "subject": "仮設作業道の切盛土量と大型土のうの袋数を、概算数量と実績の棒で並べた差分表",
+                  "figKey": "civil-practice/approximate-quantity-temporary-work-settlement/img/figure-quantity-diff-table"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判断の流れ: 数量の差が出る → 指定か任意かを設計図書で見る → 想定違いかを確かめる → 通知と確認（約款第18条）か指示（第19条）か → 協議して変更時の価格で定める"
+                  "subject": "概算数量の差から変更協議までの5段階。差を並べ、指定か任意かを見て、想定違いを確かめ、通知か指示を選び、変更時の価格で協議する",
+                  "figKey": "civil-practice/approximate-quantity-temporary-work-settlement/img/figure-quantity-diff-to-change"
                 }
               ],
               "sources": [
@@ -3234,11 +3246,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "比較表と散布: 5社の見積単価を並べ、異常値の候補と採用値を読ませる"
+                  "subject": "5社の見積単価の棒グラフ。4社は12,800〜13,900円にそろい、1社が21,000円で外す候補",
+                  "figKey": "civil-practice/quotation-based-price-record/img/figure-five-quotes-compared"
                 },
                 {
                   "kind": "figure",
-                  "subject": "記録様式の見本: 見積比較と採否の記録の項目（使った理由、依頼条件、社数と日付、比較結果、外した値と理由、採用値と方法、保存する資料）を1枚に並べる"
+                  "subject": "見積りの採否の記録に入れる7項目。使った理由、依頼条件、社数と日付、比較結果、外した値と理由、採用値と方法、保存する資料",
+                  "figKey": "civil-practice/quotation-based-price-record/img/figure-record-form-sample"
                 }
               ],
               "sources": [
@@ -3266,15 +3280,18 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "護岸横断図: 基礎天端高、根固ブロックの敷設高、最深河床高の評価高、洗掘後の斜面を読ませ、必要敷設幅 B = Ln + ΔZ / sin30° を図上で足させる"
+                  "subject": "護岸前面の根固ブロックの横断図。高低差1.9mのとき必要5.3mに対し、3列4.5mでは0.8m不足する",
+                  "figKey": "civil-practice/foot-protection-block-check/img/figure-width-cross-section"
                 },
                 {
                   "kind": "figure",
-                  "subject": "根固めブロックの割付平面図: 護岸前面からブロックの敷設開始位置までの隙間を、ブロックの列と上下流方向に読ませる"
+                  "subject": "根固ブロックの割付平面図。護岸前面と最初のブロックの間に0.6mの間隙があり、間詰工が要る範囲として示す",
+                  "figKey": "civil-practice/foot-protection-block-check/img/figure-gap-plan"
                 },
                 {
                   "kind": "figure",
-                  "subject": "確認の流れ: 横断図で幅を数える → 計算書で重量を数える → 平面図で隙間を数える → 足りなければ設計者へ戻す、の4段階"
+                  "subject": "根固工の確認の流れ。横断図で幅、計算書で重量、割付図で隙間を数え、足りなければ設計者へ戻す四段階",
+                  "figKey": "civil-practice/foot-protection-block-check/img/figure-check-order"
                 }
               ],
               "sources": [
@@ -3305,11 +3322,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "地盤改良前後の断面: 当初の断面（改良なし、土被り厚と外幅、鉛直土圧の矢印）と、変更後の断面（基礎に改良、改良の幅と深さ）を左右に並べ、再計算が要る項目に印を付けて読ませる"
+                  "subject": "ボックスカルバートの断面を改良なしの当初と改良を足した変更後で並べ、土被り厚を外幅で割ると1以上になり再計算が要る項目を示す図",
+                  "figKey": "civil-practice/box-culvert-ground-change-recheck/img/figure-culvert-before-after-improvement"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判断の流れ: 地盤の事実の確認 → 改良の幅を外幅と比べる → 土被り厚÷外幅 → 土圧の再計算 → 部材の応力計算 → 発注者が設計図書を変更、の6段を並べる"
+                  "subject": "地盤条件の変更から設計図書の変更までの6段階。指針の本文が要る段と、公開資料で判断できる段を色で分けた流れ図",
+                  "figKey": "civil-practice/box-culvert-ground-change-recheck/img/figure-culvert-recheck-flow"
                 }
               ],
               "sources": [
@@ -3333,11 +3352,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "平面図: 斜面の浮石・転石の位置、各浮石の落下想定範囲（45度の広がり）、防護柵の位置と延長、道路を重ね、柵に覆われない範囲を読ませる"
+                  "subject": "6個の浮石の落下想定範囲を45度で道路に重ねると、柵の外に出る浮石が3個あり、道路28mが防護されない平面図",
+                  "figKey": "civil-practice/rockfall-fence-loose-rock-coverage/img/figure-rockfall-plan-coverage"
                 },
                 {
                   "kind": "figure",
-                  "subject": "断面図: 跳躍高を斜面から直角に測る場合と鉛直に測る場合、背面の平場の幅による衝突位置の変化を並べて読ませる"
+                  "subject": "同じ跳躍高2.0mでも鉛直に測ると斜面から見て低く、平場が狭いほど落石の衝突位置が高くなる断面の模式図",
+                  "figKey": "civil-practice/rockfall-fence-loose-rock-coverage/img/figure-rockfall-fence-height-section"
                 }
               ],
               "sources": [
@@ -3365,15 +3386,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "断面図: 側壁護岸の断面に、背面土の主働土圧（水平）、自重（鉛直）、底面の地盤反力、合力の作用位置を描き、「安定計算が入力にしている力」と「入力にしていない力」を色で分けて読ませる"
+                  "subject": "側壁護岸の断面で、背面の主働土圧、上段の擁壁などの載荷重、自重、地盤反力、合力の作用位置を番号で示した模式図",
+                  "figKey": "civil-practice/side-wall-revetment-earth-pressure/img/figure-side-wall-forces"
                 },
                 {
                   "kind": "figure",
-                  "subject": "比較表と矢印: 埋戻し土を変えたときの三つの定数（単位体積重量・粘着力・せん断抵抗角）の増減と、主働土圧が大きくなる向きを矢印で示す"
-                },
-                {
-                  "kind": "figure",
-                  "subject": "判断の流れ: 土質試験の結果を受ける → 全定数を入力と比べる → 安定計算を回し直す → 滑動・転倒・支持力で読む → 承諾か差し戻しか"
+                  "subject": "埋戻し土の三つの定数が主働土圧に効く向きを示す図。単位体積重量と粘着力は大きくなる向き、せん断抵抗角は小さくなる向き",
+                  "figKey": "civil-practice/side-wall-revetment-earth-pressure/img/figure-soil-constants-direction"
                 }
               ],
               "sources": [
@@ -3399,11 +3418,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "時系列表: 同じ工事の 2 通りの日付（順番どおりの例と、前後・欠けのある例）を、指示・協議・変更契約・着手・完成・検査・請求・支払の行に並べて読ませる"
+                  "subject": "追加工事の指示書から支払までの8つの日付を2つの例で並べた時系列表。例Bは着手が指示書より前で、協議の記録が無く、変更契約の欄が空のまま支払が来ている。",
+                  "figKey": "civil-practice/change-work-consultation-contract-payment/img/figure-change-work-date-timeline"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判断の流れ: 指示は施工より前か → 変更契約は支払より前か → 追加の中身は変更でよいか（別発注でないか）→ 検査の合格は請求より前か → 支払の年度は履行の日で合うか、を順に確かめる"
+                  "subject": "日付の前後を5段階で確かめる流れ。指示と着手、変更契約と支払、追加の中身、検査と請求、支払の年度の順に見る。",
+                  "figKey": "civil-practice/change-work-consultation-contract-payment/img/figure-change-work-date-check-flow"
                 }
               ],
               "sources": [
@@ -3432,11 +3453,13 @@
               "visuals": [
                 {
                   "kind": "figure",
-                  "subject": "区分表: 一つの砂防事業の契約を、事業の種別・実施箇所の水系・災害復旧かどうかの3つの列で区分し、引上げの対象になる契約を判読させる"
+                  "subject": "引上げの特例を受けられるかを確かめる4つの問い。適用団体か、政令の対象事業か、水系の流域内か、災害復旧でないか、の順に進む流れ図",
+                  "figKey": "civil-practice/sabo-national-share-increase-check/img/figure-share-increase-four-questions"
                 },
                 {
                   "kind": "figure",
-                  "subject": "判断の流れ: 適用団体か → 政令の対象事業か → 水系の流域内か → 災害復旧でないか → 差額を別に申請、を並べる"
+                  "subject": "8本の契約を、実施箇所が河川の水系の流域か否かで分けた区分表。6本、計45,000千円が引上げの対象で、2本、計15,000千円が対象外",
+                  "figKey": "civil-practice/sabo-national-share-increase-check/img/figure-share-increase-contract-split"
                 }
               ],
               "sources": [
