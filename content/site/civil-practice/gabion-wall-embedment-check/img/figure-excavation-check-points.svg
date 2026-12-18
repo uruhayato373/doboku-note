@@ -1,0 +1,51 @@
+<!-- authored 2026-12-18 doboku-note 自作。床掘り後、埋戻し前に測る位置と写真に残す位置の模式断面。数値は自作の例 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="床掘り後の断面の図。計画地盤面から床掘り底までの深さを測る点、床掘り底の仕上がり、設計の断面を超えた掘り過ぎ、埋戻し前の写真の位置を、番号つきで示す。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .e { text-anchor: end; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ref { stroke: #3a7d44; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="8,0 0,3.5 8,7" fill="#222"/></marker>
+  </defs>
+  <path d="M10,110H90L120,160H290L320,110H390V232H10Z" fill="#f5f5f5" stroke="#555" stroke-width="1.5" stroke-linejoin="round"/>
+  <path class="ref" d="M10,110H390"/>
+  <text class="m" x="14" y="102">計画地盤面</text>
+  <path class="dim" d="M200,111V159" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b" x="208" y="140">設計の深さ</text>
+  <circle cx="200" cy="184" r="11" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+  <text class="t12 b c" x="200" y="188">1</text>
+  <circle cx="140" cy="60" r="11" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+  <text class="t12 b c" x="140" y="64">2</text>
+  <path d="M140,72V158" stroke="#555" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+  <circle cx="300" cy="60" r="11" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+  <text class="t12 b c" x="300" y="64">3</text>
+  <path d="M300,72V158" stroke="#555" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+  <path d="M255,160V172H285V160" fill="none" stroke="#b22234" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="60" cy="184" r="11" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+  <text class="t12 b c" x="60" y="188">4</text>
+  <text class="m" x="14" y="224">断面は模式図。数値は自作の例</text>
+  <rect class="pos" x="10" y="248" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="22" y="270">1 底の高さ</text>
+  <text class="t12" x="22" y="289">計画地盤面から設計の深さまで掘れているか</text>
+  <rect class="warn" x="10" y="310" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="22" y="332">2 仕上がり面</text>
+  <text class="t12" x="22" y="351">地山を乱していないか、不陸がないか</text>
+  <rect class="dng" x="10" y="372" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="22" y="394">3 掘り過ぎ</text>
+  <text class="t12" x="22" y="413">設計の断面を超えたら、先に協議する</text>
+  <rect class="brand" x="10" y="434" width="380" height="54" rx="8"/>
+  <text class="t12 b" x="22" y="456">4 写真</text>
+  <text class="t12" x="22" y="475">巻尺や標尺を当てた全景と近景を、埋戻し前に残す</text>
+</svg>
