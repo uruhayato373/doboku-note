@@ -1,0 +1,63 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="食い違いの原因を絞る判断の流れ。2つの書面の日付を並べ、間に変更の指示や承諾の書面があるか、設計図書と契約は変更済みか、提出した版は差し替え済みかを順に確かめ、説明がつく場合と追加の確認が要る場合に分ける。">
+  <!-- authored 2026-12-18 doboku-note 自作。判断の順序はこの記事の整理（国や団体が定めた様式ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .ln { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect x="14" y="20" width="180" height="62" rx="6" class="brand"/>
+  <rect x="14" y="120" width="180" height="62" rx="6" class="brand"/>
+  <rect x="14" y="220" width="180" height="62" rx="6" class="brand"/>
+  <rect x="14" y="320" width="180" height="62" rx="6" class="brand"/>
+  <g class="b">
+    <text x="24" y="42">2つの書面の</text>
+    <text x="24" y="60">作成日と提出日を並べる</text>
+    <text x="24" y="142">その間に変更の指示・</text>
+    <text x="24" y="160">承諾の書面があるか</text>
+    <text x="24" y="242">設計図書と契約は</text>
+    <text x="24" y="260">変更済みか</text>
+    <text x="24" y="342">提出した版は変更後に</text>
+    <text x="24" y="360">差し替え済みか</text>
+  </g>
+  <path class="ln" d="M104,82V118" marker-end="url(#a)"/>
+  <path class="ln" d="M104,182V218" marker-end="url(#a)"/>
+  <path class="ln" d="M104,282V318" marker-end="url(#a)"/>
+  <path class="ln" d="M104,382V418" marker-end="url(#a)"/>
+  <text x="112" y="104">日付を確かめる</text>
+  <text x="112" y="204">ある</text>
+  <text x="112" y="304">済み</text>
+  <text x="112" y="404">済み</text>
+  <path class="ln" d="M194,151H214" marker-end="url(#a)"/>
+  <path class="ln" d="M194,251H214" marker-end="url(#a)"/>
+  <path class="ln" d="M194,351H214" marker-end="url(#a)"/>
+  <text x="196" y="143">ない</text>
+  <text x="196" y="243">ない</text>
+  <text x="196" y="343">未</text>
+  <rect x="216" y="116" width="150" height="70" rx="6" class="warn"/>
+  <rect x="216" y="216" width="150" height="70" rx="6" class="warn"/>
+  <rect x="216" y="316" width="150" height="70" rx="6" class="pos"/>
+  <g class="b">
+    <text x="224" y="136">追加の確認が要る</text>
+    <text x="224" y="236">追加の確認が要る</text>
+    <text x="224" y="336">説明がつく</text>
+  </g>
+  <text x="224" y="154">口頭指示の書面確認</text>
+  <text x="224" y="172">受注者への聞き取り</text>
+  <text x="224" y="254">契約変更の手続きを</text>
+  <text x="224" y="272">担当課へ確かめる</text>
+  <text x="224" y="354">差し替えを求め</text>
+  <text x="224" y="372">受理を記録する</text>
+  <rect x="14" y="420" width="352" height="46" rx="6" class="warn"/>
+  <text x="24" y="440" class="b">追加の確認が要る</text>
+  <text x="24" y="457">別の版との取り違えや転記を照合する</text>
+  <rect x="14" y="478" width="12" height="12" rx="3" class="pos"/>
+  <text x="32" y="488">説明がつく</text>
+  <rect x="140" y="478" width="12" height="12" rx="3" class="warn"/>
+  <text x="158" y="488">追加の確認が要る</text>
+</svg>
