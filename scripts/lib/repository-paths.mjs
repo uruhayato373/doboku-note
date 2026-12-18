@@ -251,7 +251,7 @@ export const RESTRUCTURED_PATHS = [
   [/^scripts\/((?:fetch-|record-)[^/]*\.mjs)$/, "scripts/fetch/$1"],
   // 2026-11-20 に残りの CLI（台帳・運用・手元の環境・一括修正、チャネルの保守）を分けた。直下にはフックと merge driver の入口だけが残る
   [/^scripts\/((?:stage-youtube-covers|stage-youtube-renders-r2|stage-youtube-shorts-r2|prune-video-renders|apply-video-brand|update-youtube-authority-metadata)\.mjs)$/, "scripts/youtube/$1"],
-  [/^scripts\/((?:stage-ig-media-r2|prune-instagram-video-pack-reels)\.mjs)$/, "scripts/instagram/$1"],
+  [/^scripts\/((?:prune-instagram-video-pack-reels)\.mjs)$/, "scripts/instagram/$1"],
   [/^scripts\/((?:add-note-cover|add-note-utm|backfill-note-article-meta|backfill-note-hashtags)\.mjs)$/, "scripts/note/$1"],
   [/^scripts\/((?:apply-gsc-records)\.mjs)$/, "scripts/search/$1"],
   [/^scripts\/((?:sync-kindle-dist)\.mjs)$/, "scripts/kindle/$1"],

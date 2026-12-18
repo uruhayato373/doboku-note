@@ -38,7 +38,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | 商品 | `coconala-traffic-analyst` `note-traffic-analyst` | — | `civil-keiken-tensaku-drafter` `coconala-order-drafter` `essay-writer` `kindle-book-composer` `magazine-pdf-builder` `note-buyer-responder` `note-link-injector` `pe-secondary-exam-writer` `tensaku-drafter` | — | `civil-keiken-tensaku-qa` `essay-qa` `kindle-book-qa` `note-page-visual-auditor` `pe-secondary-exam-qa` `tensaku-qa` | `note-fact-checker` `pe-secondary-exam-factcheck` | `coconala-listing-operator` `kdp-operator` `note-catalog-operator` | `note-funnel-auditor` | — |
 | アフィリエイト | — | — | — | — | — | — | `affiliate-operator` | — | — |
 | サイト | `metrics-analyzer` `search-intent-auditor` | `seo-fix-planner` | `civil-secondary-exam-writer` `figure-crop-worker` `guide-writer` `page-design-builder` `standards-table-writer` | `civil-textbook-rewriter` `guide-rewriter` `keyword-rewriter` `past-exam-rewriter` | `ai-image-fidelity-auditor` `article-proofreader` `exam-keyword-mapping-auditor` `figure-crop-auditor` `guide-qa` `keyword-qa` `past-exam-qa` `site-page-visual-auditor` `standards-page-visual-auditor` `svg-figure-auditor` | `guide-fact-checker` `standards-table-qa` `textbook-qa` | — | `gsc-index-auditor` | — |
-| SNS | — | — | `ig-carousel-writer` `video-script-writer` `x-post-writer` `x-reply-drafter` `x-repost-curator` `yt-shorts-title-writer` | — | `ig-carousel-qa` `video-content-qa` `video-review` `x-post-qa` `yt-shorts-publisher-qa` | — | — | — | — |
+| SNS | — | — | `video-script-writer` `x-post-writer` `x-reply-drafter` `x-repost-curator` `yt-shorts-title-writer` | — | `video-content-qa` `video-review` `x-post-qa` `yt-shorts-publisher-qa` | — | — | — | — |
 | 教材 | — | — | — | — | — | `content-qa` | — | — | — |
 | 管理 | — | — | — | — | — | `code-audit-verifier` | — | `doc-curator` `doc-sync-auditor` | `cli-runner` |
 
@@ -79,7 +79,6 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | X の投稿（x-post） | — | — | `x-post-writer` | — | `x-post-qa` | — | — | — | — |
 | X の返信（x-reply） | — | — | `x-reply-drafter` | — | — | — | — | — | — |
 | X の引用リポスト（x-repost） | — | — | `x-repost-curator` | — | — | — | — | — | — |
-| Instagram のカルーセル（ig-carousel） | — | — | `ig-carousel-writer` | — | `ig-carousel-qa` | — | — | — | — |
 | 動画パック（video） | — | — | `video-script-writer` | — | `video-content-qa` `video-review` | — | — | — | — |
 | YouTube ショート（yt-short） | — | — | `yt-shorts-title-writer` | — | `yt-shorts-publisher-qa` | — | — | — | — |
 | 販売チャネルの競合（note・ココナラ・Kindle）（competitor-sales） | `sales-competitor-analyst` | — | — | — | — | — | — | — | — |
@@ -122,7 +121,6 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | `/figure-recrop` | `figure-crop-auditor` `figure-crop-worker` |
 | `/google-search-growth` | `gsc-index-auditor` `metrics-analyzer` `search-intent-auditor` `seo-fix-planner` |
 | `/gsc-review` | `gsc-index-auditor` `metrics-analyzer` |
-| `/ig-carousel-restyle` | `ig-carousel-qa` `ig-carousel-writer` |
 | `/improve-article` | `article-proofreader` `content-qa` `guide-qa` `keyword-qa` `keyword-rewriter` `textbook-qa` |
 | `/kdp-publish` | `kdp-operator` `kindle-book-composer` |
 | `/keiken-charcount` | `essay-qa` `essay-writer` |
@@ -160,7 +158,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 ## エージェント一覧
 
 <!-- generated:agents:start（npm run build-capability-index が書く。手で直さない） -->
-エージェント 71 体（`.claude/agents/*.md` の frontmatter から生成。「呼び出すスキル」はスキルの本文に名前が出るもの）。
+エージェント 69 体（`.claude/agents/*.md` の frontmatter から生成。「呼び出すスキル」はスキルの本文に名前が出るもの）。
 
 | エージェント | 役割 | 対象 | 種別 | model | 領域 | 説明 | 呼び出すスキル |
 |---|---|---|---|---|---|---|---|
@@ -191,8 +189,6 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | `guide-qa` | 採点 | guide | 監査のみ | inherit | site | ガイド記事を導入・散文・ボリューム・導線・モバイル視認性の5軸で評価する Evaluator（audit-only）。 | `/improve-article` `/keyword-page` `/pdf-to-mdx` |
 | `guide-rewriter` | 直す | guide | 編集可 | sonnet | site | ガイド記事を guide-qa と fact-checker の指摘に沿って修正する Generator。新規記事・新事実の創作は担当外。 | `/keyword-page` |
 | `guide-writer` | 制作 | guide | 編集可 | sonnet | site | 資格横断（1級・2級土木・土木実務・RCCM など）の新規ガイド記事を執筆する Generator。構成の真実源は article-structure-guide.md。リライトと採点は担当外。 | — |
-| `ig-carousel-qa` | 採点 | ig-carousel | 監査のみ | sonnet | sns | Instagram カルーセル slide-data.json v2 と PNG を6軸で評価する Evaluator。 | `/ig-carousel-restyle` |
-| `ig-carousel-writer` | 制作 | ig-carousel | 編集可 | sonnet | sns | Instagram カルーセルの slide-data.json v2 を1キーワードずつ執筆する Generator。 | `/ig-carousel-restyle` |
 | `kdp-operator` | 運用 | kdp | 編集可 | sonnet | product | ビルド済み EPUB と表紙を KDP へ入稿し、出版・本棚照合・ASIN 記録を運用する。販売文の作成は kindle-book-composer。Use when [KDP 提出, KDP 公開状態同期]. | `/kdp-publish` `/kindle-build` |
 | `keyword-qa` | 採点 | keyword | 監査のみ | sonnet | site | キーワードページを資格別プロファイルの 5 軸ルーブリックで採点する Evaluator。資格を引数で渡す（現在は総監 cem）。修正はしない。機械で決まる検査（構文・リンク死活）は親が先に通す。 | `/distill-proofread-learnings` `/improve-article` `/keyword-page` `/notebooklm-research` `/pdf-to-mdx` `/pe-essay-review` `/quality-cycle` `/verify-exam-coverage` |
 | `keyword-rewriter` | 直す | keyword | 編集可 | sonnet | site | 総監キーワードページのバルクリライトを担当する Generator。 | `/improve-article` `/quality-cycle` `/weekly-improve` |

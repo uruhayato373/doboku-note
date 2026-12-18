@@ -18,7 +18,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 ## カテゴリ別クイックリファレンス
 
 <!-- generated:skills:start（npm run build-capability-index が書く。手で直さない） -->
-スキル 101 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
+スキル 99 本（`.claude/skills/*/SKILL.md` の frontmatter から生成）。
 
 ### コンテンツ制作（authoring）
 
@@ -80,9 +80,8 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 |---|---|---|
 | `/audit-note-funnel` | product | note 導線の3層（L1 サイトマップ / L2 もくじ / L3 記事内 CTA）のドリフトをソース・ライブ両面で監査し、配線コマンドで修復する。Use when user says "note導線の見直し", "もくじ整備", "CTA配線", "ファネル監査". |
 | `/create-pop-image` | product | 承認済みのキャラクターPOP意匠で、ココナラ商品画像・note表紙・SNSサムネイルを制作する（Kindle の表紙は担当外＝npm run kindle-pop-cover）。Use when user asks to [POP画像, キャッチーなサムネイル, 画像を展開, /create-pop-image]. |
-| `/ig-carousel-restyle` | sns | 退役した Instagram 旧過去問パックの一括再生成手順。現行の新規投稿には使わない。 |
-| `/ig-figure-pack` | sns | サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。過去問クイズはig-post-createを使う。 |
-| `/ig-post-create` | sns | 退役したInstagram旧A/B過去問パックの生成仕様。現行の新規投稿には使わず、content/sns/instagram/README.md の個別登録を使う。 |
+| `/ig-figure-pack` | sns | サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。投稿は /ig-muse-queue で Muse のキューに置く。 |
+| `/ig-muse-queue` | sns | Instagram の投稿をMuseのキューに置くまでを行う（構成・キャプション・post.json、Codexへの画像・動画の依頼、Driveへの配置、投稿済みの記録）。Use when user asks to [Instagram に投稿, IG 投稿の準備, ストーリーズを作って, Muse のキュー, 投稿済みにして, /ig-muse-queue]. |
 | `/note-attach-pdf` | product | note 記事の本文末尾（有料記事は有料エリア内）に印刷用 PDF を添付するブラウザ CLI（既定 dry/probe・更新は --commit）。Use when user says "note記事にPDFを添付", "マガジンのPDFが未添付", "/note-attach-pdf". |
 | `/note-edit-magazine` | product | note 有料マガジンの設定と収録記事の単品価格を、note掲載文.txt（単一SoT）の値へ反映するブラウザ CLI（初回は --dry-run・保存後に API 検証）。Use when user says "note マガジン編集", "note 価格変更", "マガジン設定更新". |
 | `/note-hashtags` | product | note 公開用ドラフトからハッシュタグ（上限30個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags]. |
@@ -91,7 +90,6 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/note-magazine-create` | product | note 有料マガジンを note掲載文.txt 駆動で新規作成する（編集は note-edit-magazine）。Use when user says [noteマガジン作成, note有料マガジンを作る, /note-magazine-create]. |
 | `/note-publish` | product | note.com の新規公開と公開済み記事の部分更新を案内する。Use when user says "note記事公開", "note有料記事を投稿", "note自動公開". |
 | `/pe-note-plan` | product | 技術士総監 記述式の note 有料記事・magazine の編集ロードマップ（次に出す記事・順序・価格・バンドル）を提案する企画スキル。Use when user asks to [note 有料記事の企画, note の次の一手, magazine の企画, /pe-note-plan]. |
-| `/publish-ig-bs` | sns | Meta Business Suite を Playwright で操作し、Instagram カルーセル/リールを1パックずつ予約・即時投稿する（IG の唯一の経路・初回は --dry-run）。Use when user says "IG予約投稿", "リール予約". |
 | `/publish-note` | product | browser-use CLI で note エディタを操作し、総監模範論文（有料）または建設部門の無料ファネル記事（--free）を下書き・予約・公開する。Use when user says "note投稿", "note公開", "note下書き作成". |
 | `/publish-x` | sns | Playwright で content/sns/x/draft の tweets.md を1件ずつ X に投稿する（即時/予約・初回は --dry-run）。Use when user says "X投稿", "X予約投稿", "ツイート投稿". |
 | `/social-post` | sns | 既存 MDX（過去問・キーワード）から note / X 向け投稿テキストを生成する。Use when user asks to [note 記事, note ドラフト, X 投稿, ツイート生成, /social-post]. |
@@ -185,11 +183,10 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 1. `/quality-cycle --profile cem --mode auto-loop` — 全件スコアリング → 低スコア自動リライト → 再評価（閉ループ）
 2. `/audit-exam-mapping` — 紐づけ精度の一括 semantic 監査
 
-### SNS 投稿を量産したい（v7: IG 一次 → YT 派生）
+### SNS 投稿を量産したい
 
-1. `/ig-post-create --exam {pack-id}` — Instagram カルーセル/Reels PNG（一次制作）
-2. `/publish-ig-bs post {pack|reels-pp/q<N>} [--reel] --schedule …` — IG カルーセル/リールを Business Suite で**予約投稿**（即時は `--now`。Graph API 経路は 2026-06-17 全廃）
-3. `npm run shorts-factory` — 動画パックから YouTube Shorts を作る（手順は video-factory.md「ショートの工程」）
+1. `/ig-muse-queue` — Instagram の投稿を Muse のキューに置く（構成・キャプション・post.json、Codex への画像・動画の依頼、Drive への配置）。投稿は Muse が運営者の承認後に行う
+2. `npm run shorts-factory` — 動画パックから YouTube Shorts を作る（手順は video-factory.md「ショートの工程」）
    - 共有合成ライブラリの通常動画は、各静止画を音声の実尺へ揃えてから連結する。時刻同期の実機検査は `RUN_FFMPEG_INTEGRATION=1 node --test tests/longform-timing.integration.test.mjs`（ffmpeg＋libassが必要）。
 
 **IG ハイライト整備**（戦略 v7.1、`node` スクリプト）:
@@ -202,7 +199,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 - 週次レビュー: `/weekly-review` の **Agent F**（SNS 流入・投稿実績）＋ `metrics-analyzer` の **Pattern 6 SNS-Source-Shift**（急落/新規成長 source を surface）
 - X UTM ゲート: `npm run check-x-utm`（pre-commit・X 送客リンクに `utm_source=x`/`utm_medium=social` 必須）
 - YT 公開照合: 2026-10-25 に SNS の保留に合わせて CI の毎日の照合（`registry-reconcile.yml`）を外した。いまは手元の `npm run check-video-publication` だけ
-- IG 公開照合: 運営者が `verify-ig-status`（`/ig-reconcile` スキルは 2026-10-25 に外した）
+- IG 公開の記録: Muse が投稿したら `post.json` を posted にし、`npm run registry -- record-instagram-posted --folder <slug>` で台帳を published に進める（ブラウザでの照合 `verify-ig-status` は 2026-12-18 に削除）
 
 ### PDF を MDX に変換したい
 

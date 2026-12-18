@@ -364,7 +364,7 @@ content/note/**/*.pdf
 # 台帳 drive-manifest.json）に置く（投稿済み・未投稿とも）。
 # 追跡していたのは 1,990 件 234.4 MiB。SoT は slide-data.json と同名 .svg（どちらも Git に残す）。
 # reels/ 配下の wav/mp4 は sns-archived-media（Drive vault・sns-archive-policy）で既に ignore 済み。
-# publish-ig-bs は投稿前に自動で取り寄せ、取れなければ Instagram へ触れずに止まる。
+# 投稿は Muse（content/sns/instagram/muse-queue/README.md）。完成品は別の group ig-muse-queue（制作物/IGキュー）に置く。
 # 2026-08-21・DN-0111 Phase 4-E。2026-09-05 に private R2 から Drive vault へ移設。
 content/sns/instagram/**/*.png
 # X teacher cards are reproducible from tweets.md + cards.json + Drive character originals.

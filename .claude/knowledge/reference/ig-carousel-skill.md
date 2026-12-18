@@ -8,7 +8,7 @@
 - **B. 過去問パック（年度括り）**: 公式試験問題 H21-R7。**総監（cem）専用**
 - **C. 論点パック（1級/2級土木）**: 頻出問題を**論点（科目×論点）で括り**、複数年度から4問採録。競合 @miyabi_labo 分析（2026-07）を受けて年度括りから移行。cover は「科目＋論点＋頻出度★＋第1問Q＋出題年度」
 
-スキル詳細: [`.claude/skills/ig-post-create/SKILL.md`](../../skills/ig-post-create/SKILL.md)
+スキル詳細: `ig-post-create` スキル（2026-12-18 削除）
 
 最終更新: 2026-07-16（シリーズ C 新設: 1級/2級土木を論点括りへ移行・年度括り exam-packs は総監のみに）
 
@@ -377,9 +377,9 @@ slide-data.json
 - `docs/marketing/01_SNS集客戦略.md` — IG 戦略 v6
 - `content/sns/instagram/profile.md` — IG プロフィール SoT
 - `content/sns/instagram/README.md` — IG 運用基本
-- `.claude/skills/ig-post-create/SKILL.md` — カルーセル PNG 生成
-- `.claude/skills/ig-carousel-restyle/SKILL.md` — 一括再生成
-- `.claude/skills/publish-ig-bs/SKILL.md` — Business Suite 予約投稿エンジン
+- `ig-post-create` スキル（2026-12-18 削除）— カルーセル PNG 生成
+- `ig-carousel-restyle` スキル（2026-12-18 削除）— 一括再生成
+- `publish-ig-bs` スキル（2026-12-18 削除）— Business Suite 予約投稿エンジン
 - 公開状態の照合: `verify-ig-status` でライブ↔SoT 突合（公開の状態の正本は台帳・照合は `verify-ig-status --registry`）。照合の手順書・`/ig-reconcile` スキル・`ig-publish-auditor` は SNS の保留に合わせて 2026-10-25 に外した（git の履歴にある）
 - `scripts/checks/lint-exam-pack-structure.mjs` — 構造違反 lint
 - `.claude/knowledge/design-system/instagram-carousel.md` — デザイン仕様

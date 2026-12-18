@@ -36,13 +36,13 @@ IGではクイズ量産、講義、添削、給与公開、現場密着、個別
 
 リールは同じPOP表紙・本文から1080×1920、28秒前後、無音で作り、毎週カルーセルと組で出す（2026-12-09決定）。同描画器の `--reel` と各パックのstoryboardを使い、冒頭の問い・要点・無料ガイドの案内を残す。
 
-## 3. 制作から予約まで
+## 3. 制作から投稿まで
 
 1. サイト原稿を読み、制度・要件・日程は公開時点の試験実施機関・国土交通省資料で照合する。未公表日程は推測しない。
 2. 原稿・出典・SVG・PNG・captionを新規パックにまとめ、375px相当の可読性、画像順、誘導先を確認する。
 3. 既存の `civil-1/keyword-packs/` 配下の新規フォルダを使い、`npm run registry -- import-instagram --folder <相対パス> --slot ig-c1-start-2027` でdry-run後に個別登録する。旧投稿の状態ファイルをコピーしない。
-4. 年間枠の6組化を反映したうえで、台帳のQA・現版の承認・予約日時をそろえる。ローカルのInstagram認証が必要で、切れていれば運営者が `npm run auth:login -- --service instagram` を行う。
-5. 予約の唯一の経路は [publish-ig-bs](../../.claude/skills/publish-ig-bs/SKILL.md)。`npx tsx scripts/publish-ig-bs/publish-ig-bs.ts post <相対パス> --schedule <未来のJST日時> --dry-run` を初回に実行する。IG単独・日時・画像順を見てからdry-runを外す。プランナーの実予約と台帳を照合するまで予約完了としない。
+4. 年間枠の6組化を反映したうえで、構成・キャプション（Claude Code）と画像・動画（Codex）を作り、[Muse 投稿キュー](../../content/sns/instagram/muse-queue/README.md) に置く（手順は `/ig-muse-queue`）。
+5. 投稿は Muse（Meta の AI エージェント）が下書きを見せ、運営者の承認後に行う。投稿後は `post.json` を posted にし、`npm run registry -- record-instagram-posted` で台帳を published に進める。ブラウザで Business Suite を操作する旧経路（`publish-ig-bs`）は 2026-12-18 に削除した（Issue #1984）。
 
 制作物の確認と公開・予約の承認は分ける。部分解除専用の設定はなく、対象外の保留は運用で守る。
 
@@ -65,7 +65,7 @@ websiteUrlは既存の `/links?utm_source=instagram&utm_medium=social&utm_campai
 
 ## 5. 投稿別の計測
 
-キャプションのURLはクリック導線にせず、プロフィールかストーリーへ案内する。[Meta公式](https://www.facebook.com/business/learn/lessons/make-ig-posts)にリンクスタンプの案内はあるが当アカウントでは未実測。`publish-ig-bs` はスタンプ未対応、`build-stories.mjs` も旧クイズ素材生成のみ。投稿日に再紹介ストーリー1件をアプリで手動公開する案とし、フィード本数に含めず工数は計上する。
+キャプションのURLはクリック導線にせず、プロフィールかストーリーへ案内する。2026-12-18 に Muse 経由のストーリーズ（リンクスタンプ「投稿を見る」付き）で、カルーセルへ誘導できることを確かめた（Issue #1984）。投稿日に再紹介ストーリー1件を Muse で出す案とし、フィード本数に含めず工数は計上する。ハイライトへの追加は運営者がアプリで行う。
 
 `scripts/lib/utm-builder.mjs` は `--content` 上書き対応。各記事にsource=`instagram`、medium=`social`、campaign=`ig-entry-w01`〜`w06`、content=`story-w01`〜`w06`を付ける。既定のstoryに投稿番号を足す案。GA4取得器はcampaign・campaignContent対応。
 

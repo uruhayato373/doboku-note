@@ -2,7 +2,31 @@
 
 Muse（Meta の AI エージェント）が読んで Instagram へ投稿するための素材置き場。このリポは素材を作って置くだけで、投稿はしない。投稿は Muse が運営者の承認を得てから行う（Issue #1984・2026-12-18 決定）。
 
-> 移行中: 既存の経路（Business Suite のブラウザ操作 `publish-ig-bs`）で予約済みの投稿が 2027-01-14 まで残っている。Muse で 1 件目が投稿できたことを確かめてから、既存の経路を止める（別のステップ）。予約済み・公開済みの作品はこのキューに入れない（二重投稿になる）。
+> ブラウザで Instagram・Facebook・Business Suite を操作する旧経路（`publish-ig-bs` など）は 2026-12-18 に削除した（Issue #1984）。Business Suite に予約済みの W1〜W5（2026-12-22〜2027-01-14）は Meta 側の予約のまま公開される。台帳で予約済み・公開済みの作品はこのキューに入れない（二重投稿になる）。
+
+## 流れ（1 枚）
+
+```text
+[Claude Code] 対象を決める（年間の枠・台帳）→ 構成とキャプション → caption.txt・post.json（下書き）
+      ↓ 素材の条件を渡す
+[Codex]       画像・動画を作る → ローカルの muse-queue/<slug>/ に書き出す
+      ↓
+[Claude Code] 目視と寸法の検査 → drive-vault-sync で Drive の 制作物/IGキュー/<slug>/ へ（クラウドの md5 まで照合）
+              → post.json に Drive のファイル ID を書き status: queued → commit・push
+      ↓
+[Muse]        予定タスクが GitHub のキューを見る → Drive の素材を読む → 二重投稿の確認 → 下書きをチャットに出す
+      ↓
+[運営者]      チャットで「投稿して」→ Muse が投稿し URL を返す（ハイライトへの追加は運営者がアプリで）
+      ↓
+[Claude Code] post.json を status: posted にし URL と日時を書く → registry -- record-instagram-posted で台帳を published に → commit・push
+```
+
+| 役 | 担当 |
+|---|---|
+| 構成・キャプション・`post.json`・投稿済みの記録 | Claude Code（スキル [ig-muse-queue](../../../../.claude/skills/ig-muse-queue/SKILL.md)） |
+| 画像・動画（完成品を Drive の `制作物/IGキュー/<slug>/` へ） | Codex |
+| 承認の確認と投稿 | Muse |
+| 承認・ハイライトへの追加 | 運営者（ハイライトのタイトルの変更だけは Muse でもできる） |
 
 ## 置き場（文字は GitHub、画像・動画はドライブ）
 
@@ -70,11 +94,26 @@ Muse（Meta の AI エージェント）が読んで Instagram へ投稿する�
 
 ## リポ側で素材を置く手順
 
-1. 元の素材フォルダ（例 `content/sns/instagram/civil-1/keyword-packs/<作品>/carousel/`）の完成画像を、ローカルの `content/sns/instagram/muse-queue/<YYYY-MM-DD>-<slug>/` へ写す（Git には入らない）。カルーセルは JPEG（品質 92・`sips -s format jpeg -s formatOptions 92`）にそろえる。
+手順はスキル [ig-muse-queue](../../../../.claude/skills/ig-muse-queue/SKILL.md) にまとめた。要点:
+
+1. Codex が完成画像をローカルの `content/sns/instagram/muse-queue/<YYYY-MM-DD>-<slug>/` へ書き出す（Git には入らない）。カルーセルは JPEG（品質 92）にそろえる。
 2. ドライブへ置く: `node scripts/storage/drive-vault-sync.mjs --group ig-muse-queue --commit`（Drive Desktop のマウントへコピーし、読み直して sha256 を照合し、台帳へ載せる）。
-3. クラウドへ上がったのを確かめ、ファイル ID を取る: `node scripts/storage/drive-vault-sync.mjs --group ig-muse-queue --verify --deep --cloud --commit`（rclone で Drive の md5 を照合し、台帳に `driveFileId` を書く）。
-4. `caption.txt` を写し、台帳の `driveFileId`・寸法から `post.json` を書く。画像の寸法とキャプションの字数を確かめる。
-5. `post.json`・`caption.txt`・台帳 `drive-manifest.json` を commit して push する。Muse が読むのは GitHub 上のファイル（取り込むブランチは運用開始時に決める）。
+3. クラウドへ上がったのを確かめ、ファイル ID を取る: `node scripts/storage/drive-vault-sync.mjs --group ig-muse-queue --verify --deep --cloud --commit`。
+4. 台帳 `.claude/state/assets/drive-manifest.json` の `driveFileId`・寸法から `post.json` を書き、`caption.txt` と一緒に commit・push する。
+5. 投稿後: `post.json` を `status: "posted"` にし、`npm run registry -- record-instagram-posted --folder <slug> --commit` で台帳を published に進める（`registryId` が null の投稿は台帳に書かない）。
+
+## Muse の予定タスク（文面案・週 1 回）
+
+```text
+毎週月曜 9:00（JST）に、GitHub の uruhayato373/doboku-note の content/sns/instagram/muse-queue/ を読んでください。
+1. 各フォルダの post.json のうち、status が "queued" のものを plannedAt の早い順に最大 3 件選ぶ。"posted" と、_ で始まるフォルダは見ない。
+2. 選んだ投稿ごとに、post.json の media（Google ドライブの driveFileId。読めなければ folder と name）から画像・動画を読み、caption.txt を読む。
+3. Instagram の @dobokunotecom の最近の投稿を読み、caption.txt の 1 行目で始まる投稿が既にあれば、その投稿は出さずに「投稿済みの可能性」と知らせる。
+4. 残りを 1 件ずつ、画像（全枚・順番どおり）・キャプション全文・投稿予定日時・checkBeforeApproval・（ストーリーズなら）linkSticker と highlight をチャットに出し、承認を待つ。
+5. 「投稿して」と言われたものだけを投稿し、投稿の URL と投稿日時を返す。直しを言われたら投稿しない。
+6. いいね・フォロー・フォロー解除・コメントはしない。素材やリポのファイルは書き換えない。
+キューに queued が無ければ「今週の投稿待ちはありません」とだけ知らせる。
+```
 
 ## 今後の案（未実装）
 

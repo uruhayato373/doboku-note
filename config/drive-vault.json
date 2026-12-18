@@ -213,10 +213,8 @@
       "keyFrom": "stripPrefix:content/sns/instagram/",
       "regenerable": true,
       "generator": "slide-data.json / reels/script.json と採用素材から再レンダー（ig-post-create / instagram-carousels:render / render-instagram-video-pack-reels）",
-      "requiredBy": [
-        ".claude/skills/publish-ig-bs"
-      ],
-      "reason": "IG カルーセルとReels表紙のレンダー PNG。投稿は人が手元の Playwright で行い、サイトもCIも読まない。muse-queue/ は Muse に渡す完成品なので ig-muse-queue へ分ける（Issue #1984）。"
+      "requiredBy": [],
+      "reason": "IG カルーセルとReels表紙のレンダー PNG（生成途中も含む）。サイトもCIも読まない。投稿できる完成品は ig-muse-queue へ写して Muse が投稿する。muse-queue/ は Muse に渡す完成品なので ig-muse-queue へ分ける（Issue #1984）。"
     },
     {
       "id": "x-rendered-image",

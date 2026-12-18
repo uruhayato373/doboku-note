@@ -69,7 +69,8 @@ Google Drive 側が `config/drive-vault.json`（台帳 `.claude/state/assets/dri
 | `reference-book-source-pdf` / `reference-book-page-image` | human | Drive `原資料PDF/書籍/{referenceId}__{短い書名}/{source,pages,crops}/` | Git は `content/sources/books/**/book-manifest.json` だけを追跡し、原本・画像は非公開 |
 | `source-transcript` | human | 原資料ディレクトリ内の `ocr/**/*.md` | README を除く文字起こし。参考文献台帳から置き場を解決し、frontmatter の `source` / `sourcePdfs` で原本へ接続 |
 | `note-delivery-pdf` | human | Drive `制作物/note配布PDF/` | 添付は人が `note-attach-file` で実行 |
-| `ig-rendered-image` | human | Drive `制作物/IGレンダー/` | 投稿は人が `publish-ig-bs` で実行。投稿済みを public R2 に置いていたのは旧目標の名残 |
+| `ig-rendered-image` | human | Drive `制作物/IGレンダー/` | 生成途中も含むレンダー。投稿済みを public R2 に置いていたのは旧目標の名残 |
+| `ig-muse-queue` | human | Drive `制作物/IGキュー/` | Muse が読んで投稿する完成品だけ（`content/sns/instagram/muse-queue/README.md`）。文字（`post.json`・`caption.txt`）は Git |
 | `x-rendered-image` | human | Drive `制作物/Xレンダー/` | サイト図から生成した番号付き `*-diagrams` 下書きの `img/tweet-NN-名前.png`。`images.json` の元図・元記事ハッシュを確認し `node scripts/build/render-x-figure-drafts.mjs --draft <番号付き下書き名>` で再生成 |
 | `video-render-artifact` | human | Drive `制作物/動画レンダー/` | render-longform を回す CI は存在しない |
 | `youtube-approved-cover` | human | Drive `制作物/動画レンダー/採用カバー/` | 2026-09-09 の日付フォルダの採用表紙。2026-10-09 に `content-media`（ID ごとの置き場）へ移した（DN-0607）。新しく置かない |

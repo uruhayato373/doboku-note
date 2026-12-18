@@ -194,8 +194,25 @@
       "format": "carousel",
       "legacyKey": "civil-1/keyword-packs/entry-w06-first-question",
       "copy": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/carousel/caption.txt",
-      "status": "draft",
-      "planSlot": "ig-c1-start-2027"
+      "status": "published",
+      "planSlot": "ig-c1-start-2027",
+      "publishAt": "2026-12-18T15:28:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-18T06:28:00.000Z",
+        "contentSha256": null
+      },
+      "platform": {
+        "id": "DhFHDoRDk6r",
+        "url": "https://www.instagram.com/p/DhFHDoRDk6r/",
+        "privacy": "public",
+        "kind": "shortcode",
+        "publishedAt": "2026-12-18T06:28:00.000Z",
+        "evidence": {
+          "kind": "muse-queue",
+          "ref": "content/sns/instagram/muse-queue/2027-01-19-c1-entry-w06-first-question/post.json#posted（muse・承認は運営者が Muse のチャットで出した）"
+        }
+      }
     },
     {
       "id": "civil-construction-1/c1-kw-entry-w06-first-question/instagram.reel",
