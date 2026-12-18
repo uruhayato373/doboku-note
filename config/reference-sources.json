@@ -10829,6 +10829,227 @@
       "egov": {
         "lawId": "413CO0000000034"
       }
+    },
+    {
+      "id": "board-of-audit-report-s54-subsidy-design-quantity",
+      "title": "昭和54年度決算検査報告 不当事項（公共事業関係補助事業の設計数量の過大・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s54/1979-s54-0117-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s53-subsidy-design-quantity",
+      "title": "昭和53年度決算検査報告 不当事項（公共事業関係補助事業の設計数量の過大・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s53/1978-s53-0139-0.htm"
+      }
+    },
+    {
+      "id": "qsr-civil-design-manual-common-2019",
+      "title": "土木工事設計要領 第Ⅰ編 共通編（令和元年7月・九州地方整備局）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.qsr.mlit.go.jp/content/900006085.pdf"
+      }
+    },
+    {
+      "id": "okayama-pref-estimation-standard-reference-2025",
+      "title": "土木工事標準積算基準書 参考資料編（岡山県・令和7年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.okayama.jp/uploaded/attachment/399356.pdf"
+      }
+    },
+    {
+      "id": "hiroshima-city-estimation-standard-reference-2024",
+      "title": "土木工事標準積算基準書 参考資料編（広島市・令和6年8月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/012/450/246743.pdf"
+      }
+    },
+    {
+      "id": "osaka-city-waterworks-estimation-temporary-works",
+      "title": "積算基準 第7章 仮設工（大阪市水道局・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.osaka.lg.jp/suido/cmsfiles/contents/0000677/677940/R805-2-7.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s56-maff-scaffold-cost",
+      "title": "昭和56年度決算検査報告 農林水産省 不当事項（頭首工の仮設足場費・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s56/1981-s56-0063-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r02-mod-suspension-cost",
+      "title": "令和2年度決算検査報告 防衛省 処置済事項（工事の一時中止に伴う増加費用等の積算・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0347-1.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r04-soil-destination-design",
+      "title": "令和4年度決算検査報告 不当事項（建設発生土の搬出先の決定に係る設計・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0363-0.htm"
+      }
+    },
+    {
+      "id": "nilim-package-unit-price-table-2025",
+      "title": "令和7年度 施工パッケージ型積算方式標準単価表（国土技術政策総合研究所）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nilim.go.jp/lab/pbg/theme/theme2/sekop/20250319_sekoptanka0704.pdf"
+      }
+    },
+    {
+      "id": "fukushima-pref-estimation-standard-2025",
+      "title": "土木工事標準積算基準書（福島県・令和7年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/747873.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r01-mod-surplus-soil-cost",
+      "title": "令和元年度決算検査報告 不当事項（残土の処理に係る工事費の積算・防衛省所管・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0375-0.htm"
+      }
+    },
+    {
+      "id": "mlit-construction-soil-utilization-cases-2024",
+      "title": "建設発生土の利活用事例集（令和6年4月・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/sogoseisaku/region/recycle/d11pdf/recyclehou/sankou/kensetuhasseidojirei.pdf"
+      }
+    },
+    {
+      "id": "hkd-earthwork-estimation-example",
+      "title": "土工の積算例（北海道開発局）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.hkd.mlit.go.jp/ky/jg/gijyutu/u23dsn0000000e8k-att/u23dsn0000000ec0.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h02-purchased-soil-vs-surplus-soil",
+      "title": "平成2年度決算検査報告 不当事項（購入土に代えて発生土を流用する設計・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h02/1990-h02-0299-9.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r03-soil-inter-project-use",
+      "title": "令和3年度決算検査報告 処置済事項（建設発生土の工事間利用・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0337-0.htm"
+      }
+    },
+    {
+      "id": "soumu-construction-soil-survey-followup-2024",
+      "title": "建設残土対策に関する実態調査の勧告に対する改善措置状況（2回目のフォローアップ）の概要（令和6年5月10日・総務省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000945704.pdf"
+      }
+    },
+    {
+      "id": "hiroshima-pref-estimation-standard-2014",
+      "title": "土木工事標準積算基準書（広島県・平成26年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://chotatsu.pref.hiroshima.lg.jp/estimate/file/re20150406011.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r06-advance-payment-offset",
+      "title": "令和6年度決算検査報告 不当事項(169)（出来高金額と前払金・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0237-1.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r02-advance-payment-next-year",
+      "title": "令和2年度決算検査報告 不当事項(90)（翌年度分の前払金と交付対象事業費・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0188-0.htm"
+      }
+    },
+    {
+      "id": "mlit-overall-slide-manual-2013",
+      "title": "工事請負契約書第25条第1項〜第4項（全体スライド条項）運用マニュアル（暫定版・平成25年9月・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001572728.pdf"
+      }
+    },
+    {
+      "id": "urayasu-city-overall-slide-operation-standard-2021",
+      "title": "全体スライド条項の運用基準（浦安市・令和3年4月施行・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/061/2021_zentai_slide.pdf"
+      }
+    },
+    {
+      "id": "thr-forms-collection-2008-reference",
+      "title": "様式集（東北地方整備局掲載の平成20年度参考版・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.thr.mlit.go.jp/bumon/b00097/k00910/kyoutuu/H20sankou/02sankou.pdf"
+      }
+    },
+    {
+      "id": "construction-byproduct-recycled-resource-use-ordinance",
+      "title": "建設業に属する事業を行う者の指定副産物に係る再生資源の利用の促進に関する判断の基準となるべき事項を定める省令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "建設業に属する事業を行う者の指定副産物に係る再生資源の利用の促進に関する判断の基準となるべき事項を定める省令": "construction-byproduct-recycled-resource-use-ordinance"
+      },
+      "egov": {
+        "lawId": "403M50004000020"
+      }
     }
   ]
 }
