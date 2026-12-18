@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="被災箇所を含む流域内の観測所C、流域の外の観測所A、尾根を越えた隣の谷の観測所Bと各距離を示した自作の平面図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 自作の例。位置と距離は架空。実在の地図ではない -->
+<defs>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect x="24" y="36" width="342" height="346" fill="#fff" stroke="#d7d7d7" stroke-width="1.5"/>
+<path d="M110,330 L100,260 L135,190 L180,150 L230,160 L255,230 L250,300 L228,360 L170,372 Z" fill="#f5f5f5" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M185,152 L180,200 L170,270 L200,300 L215,330 L224,360" fill="none" stroke="#2e6da4" stroke-width="2"/>
+<line x1="170" y1="270" x2="290" y2="110" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="170" y1="270" x2="95" y2="170" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="170" y1="270" x2="215" y2="330" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="284" y="104" width="12" height="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="302" y="112" text-anchor="start">観測所 A</text>
+<text x="302" y="127" text-anchor="start">8 km</text>
+<rect x="89" y="164" width="12" height="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="30" y="196" text-anchor="start">観測所 B</text>
+<text x="30" y="211" text-anchor="start">5 km</text>
+<text x="30" y="226" text-anchor="start">隣の谷</text>
+<rect x="209" y="324" width="12" height="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="200" y="322" text-anchor="end">観測所 C</text>
+<text x="200" y="337" text-anchor="end">3 km</text>
+<circle cx="170" cy="270" r="7" fill="#f8d7da" stroke="#b22234" stroke-width="2"/>
+<text x="158" y="288" text-anchor="end" font-weight="bold">被災箇所</text>
+<line x1="340" y1="84" x2="340" y2="58" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="340" y="52" text-anchor="middle" font-size="11" fill="#555">北</text>
+<line x1="24" y1="404" x2="54" y2="404" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="62" y="408" text-anchor="start" font-size="11" fill="#555">流域界（尾根）</text>
+<circle cx="214" cy="404" r="6" fill="#f8d7da" stroke="#b22234" stroke-width="2"/>
+<text x="226" y="408" text-anchor="start" font-size="11" fill="#555">被災箇所</text>
+<rect x="24" y="424" width="12" height="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="62" y="434" text-anchor="start" font-size="11" fill="#555">雨量観測所</text>
+<line x1="208" y1="430" x2="258" y2="430" stroke="#222" stroke-width="2"/>
+<text x="266" y="434" text-anchor="start" font-size="11" fill="#555">2 km（縮尺）</text>
+<text x="24" y="462" text-anchor="start" font-size="11" fill="#555">距離は被災箇所からの直線距離。</text>
+<text x="24" y="478" text-anchor="start" font-size="11" fill="#555">位置・距離は自作の例（架空）。A・B・Cは仮の名。</text>
+</svg>
