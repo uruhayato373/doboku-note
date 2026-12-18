@@ -2417,5 +2417,72 @@
       "civil-construction-1-guide-public-servant",
       "civil-construction-1-public-servant-merit"
     ]
+  },
+  {
+    "slug": "consultant-engineers",
+    "label": "建設コンサルタントの技術者",
+    "facet": "audience",
+    "status": "incubating",
+    "seoTitle": "建設コンサルタントの技術者の資格｜RCCM・技術士・総合技術監理部門で管理技術者へ進む道",
+    "description": "建設コンサルタントで調査・計画・設計に携わる技術者が、RCCM・技術士（建設部門）・総合技術監理部門のどれをどの順で取るかを、受験の条件と試験対策の記事から横断して読める地図です。",
+    "demandEvidence": "EXP-046（2026-11-15 開始）: 建設部門の選択科目マガジンと総監のコンサルのペルソナの論文マガジンが売れている（config/demand-map.json の consultant-engineer）。読み手がコンサルかどうかは購入者の記録に無く、仮説として育成中で測る。",
+    "introHeading": "建設コンサルタントの技術者は、この順番で資格を選ぶ",
+    "intro": [
+      "建設コンサルタントの業務では、設計業務などの管理技術者・照査技術者に求められる資格が発注の要件になることがあります。まず RCCM がどんな資格かを押さえ、技術士（建設部門）との違いから、自分がどちらを先に取るかを決めます。",
+      "RCCM は建設コンサルタント等の業務の実務経験で受験資格を数え、技術士は計画・設計・評価などの業務で数えます。要件の細かい点は年度ごとに変わるので、受験の手引や発注者の公告で個別に確かめてください。"
+    ],
+    "roadmap": [
+      {
+        "label": "資格の全体像をつかむ",
+        "summary": "RCCM の制度と日程を押さえ、技術士（建設部門）との違いと併願の順番を読みます。",
+        "docs": [
+          "rccm-guide-overview",
+          "rccm-guide-difference-pe"
+        ]
+      },
+      {
+        "label": "受験の条件と取る意味を確かめる",
+        "summary": "実務経験の数え方と申込の書類を確かめ、取ったあとに仕事がどう変わるかを実務の側から読みます。",
+        "docs": [
+          "rccm-guide-eligibility-application",
+          "rccm-guide-career-value"
+        ]
+      },
+      {
+        "label": "問題IIIの管理技術力に備える",
+        "summary": "2026 年度に公開されたテーマを、建設コンサルタント業務の課題として読み解きます。",
+        "docs": [
+          "rccm-guide-mondai3-themes-2026"
+        ]
+      },
+      {
+        "label": "総合技術監理部門の論文を読む",
+        "summary": "中堅建設コンサルタントの河川・砂防部門の立場で書いた、総合技術監理部門の記述式の模範論文です。",
+        "docs": [
+          "pe-comprehensive-management-pattern-essay-river-consultant"
+        ]
+      }
+    ],
+    "tags": [
+      "建設コンサル"
+    ],
+    "standardKeywords": [
+      "電子納品",
+      "設計業務"
+    ],
+    "featured": [
+      "rccm-guide-overview",
+      "rccm-guide-career-value",
+      "pe-comprehensive-management-pattern-essay-river-consultant"
+    ],
+    "products": [
+      "essay-river-consultant-magazine",
+      "essay-road-consultant-magazine",
+      "essay-steel-concrete-consultant-magazine",
+      "essay-geotechnical-consultant-magazine",
+      "essay-tunnel-consultant-magazine",
+      "essay-urban-consultant-magazine",
+      "essay-water-consultant-magazine"
+    ]
   }
 ]
