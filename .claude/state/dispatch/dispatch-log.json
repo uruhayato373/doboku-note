@@ -15508,6 +15508,42 @@
         "待ち": "承認",
         "再開": "運営者が、図解の本番反映と訂正の投稿を承認したとき"
       }
+    },
+    {
+      "id": "DN-1352",
+      "at": "2026-12-18",
+      "task": "建設部門の資格トップに「受かるまでの地図」（一次→必須・選択→業務内容の詳細→口頭）を置く",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "地図の実装は PR 1985 で develop に入った。手元の画面（パソコン幅と375px）で表示と横スクロール0を確かめた。完了条件の本番公開は承認が要る",
+      "verification": null,
+      "commit": "0c61c7792d00",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が本番反映を承認し、/exam/pe-construction に地図が出たとき（そのあと demand-map の pass-exam のハブを live にして path を入れ、完了にする）"
+      }
+    },
+    {
+      "id": "DN-1202",
+      "at": "2026-12-18",
+      "task": "立場のテーマ「建設コンサルタントの技術者」を育成中で作る（EXP-046）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "テーマの追加（育成中・noindex）は PR 1985 で develop に入った。手元の画面で noindex と記事一覧を確かめた。完了条件の本番確認は承認が要る",
+      "verification": null,
+      "commit": "0c61c7792d00",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が本番反映を承認し、/topics/consultant-engineers が出たとき（そのあと demand-map の consultant-engineer を live にし、EXP-046 に公開日と56日後の確認日を入れる）"
+      }
     }
   ]
 }
