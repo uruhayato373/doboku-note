@@ -1,0 +1,122 @@
+<!-- authored 2026-12-18 doboku-note 自作の模式図。国土交通省の令和8年度ICT活用工事の積算要領・実施要領の記載を整理したもので、特定の資料の図の複製ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="工種ごとに、補正係数を乗じる対象になる出来形の計測手法を示した表。土工・付帯構造物・法面・擁壁・基礎は4種、橋脚・橋台は3種、舗装は2種、河川浚渫は音響測深だけが対象。">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.dng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+<marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+<g id="o"><rect class="pos" width="29" height="27" rx="3"/><text class="b c" x="14.5" y="18">○</text></g><g id="n"><rect class="sf" width="29" height="27" rx="3"/><text class="m c" x="14.5" y="18">×</text></g></defs>
+<text class="b" x="12" y="24">補正の対象になる手法（令和8年度）</text>
+<text class="s m" x="12" y="46">工種</text>
+<text class="b c" x="112.5" y="46">空</text>
+<text class="b c" x="141.5" y="46">地</text>
+<text class="b c" x="170.5" y="46">U</text>
+<text class="b c" x="199.5" y="46">移</text>
+<text class="b c" x="228.5" y="46">T</text>
+<text class="b c" x="257.5" y="46">R</text>
+<text class="b c" x="286.5" y="46">履</text>
+<text class="b c" x="315.5" y="46">写</text>
+<text class="b c" x="344.5" y="46">音</text>
+<text x="12" y="71">土工</text>
+<use href="#o" x="98" y="52"/>
+<use href="#o" x="127" y="52"/>
+<use href="#o" x="156" y="52"/>
+<use href="#o" x="185" y="52"/>
+<use href="#n" x="214" y="52"/>
+<use href="#n" x="243" y="52"/>
+<use href="#n" x="272" y="52"/>
+<use href="#n" x="301" y="52"/>
+<use href="#n" x="330" y="52"/>
+<text x="12" y="101">付帯構造物</text>
+<use href="#o" x="98" y="82"/>
+<use href="#o" x="127" y="82"/>
+<use href="#o" x="156" y="82"/>
+<use href="#o" x="185" y="82"/>
+<use href="#n" x="214" y="82"/>
+<use href="#n" x="243" y="82"/>
+<use href="#n" x="272" y="82"/>
+<use href="#n" x="301" y="82"/>
+<use href="#n" x="330" y="82"/>
+<text x="12" y="131">法面工</text>
+<use href="#o" x="98" y="112"/>
+<use href="#o" x="127" y="112"/>
+<use href="#o" x="156" y="112"/>
+<use href="#o" x="185" y="112"/>
+<use href="#n" x="214" y="112"/>
+<use href="#n" x="243" y="112"/>
+<use href="#n" x="272" y="112"/>
+<use href="#n" x="301" y="112"/>
+<use href="#n" x="330" y="112"/>
+<text x="12" y="161">擁壁工</text>
+<use href="#o" x="98" y="142"/>
+<use href="#o" x="127" y="142"/>
+<use href="#o" x="156" y="142"/>
+<use href="#o" x="185" y="142"/>
+<use href="#n" x="214" y="142"/>
+<use href="#n" x="243" y="142"/>
+<use href="#n" x="272" y="142"/>
+<use href="#n" x="301" y="142"/>
+<use href="#n" x="330" y="142"/>
+<text x="12" y="191">基礎工</text>
+<use href="#o" x="98" y="172"/>
+<use href="#o" x="127" y="172"/>
+<use href="#o" x="156" y="172"/>
+<use href="#o" x="185" y="172"/>
+<use href="#n" x="214" y="172"/>
+<use href="#n" x="243" y="172"/>
+<use href="#n" x="272" y="172"/>
+<use href="#n" x="301" y="172"/>
+<use href="#n" x="330" y="172"/>
+<text x="12" y="221">橋脚・橋台</text>
+<use href="#o" x="98" y="202"/>
+<use href="#o" x="127" y="202"/>
+<use href="#o" x="156" y="202"/>
+<use href="#n" x="185" y="202"/>
+<use href="#n" x="214" y="202"/>
+<use href="#n" x="243" y="202"/>
+<use href="#n" x="272" y="202"/>
+<use href="#n" x="301" y="202"/>
+<use href="#n" x="330" y="202"/>
+<text x="12" y="251">舗装工</text>
+<use href="#n" x="98" y="232"/>
+<use href="#o" x="127" y="232"/>
+<use href="#n" x="156" y="232"/>
+<use href="#o" x="185" y="232"/>
+<use href="#n" x="214" y="232"/>
+<use href="#n" x="243" y="232"/>
+<use href="#n" x="272" y="232"/>
+<use href="#n" x="301" y="232"/>
+<use href="#n" x="330" y="232"/>
+<text x="12" y="281">河川浚渫</text>
+<use href="#n" x="98" y="262"/>
+<use href="#n" x="127" y="262"/>
+<use href="#n" x="156" y="262"/>
+<use href="#n" x="185" y="262"/>
+<use href="#n" x="214" y="262"/>
+<use href="#n" x="243" y="262"/>
+<use href="#n" x="272" y="262"/>
+<use href="#n" x="301" y="262"/>
+<use href="#o" x="330" y="262"/>
+<rect class="wh" x="12" y="310" width="354" height="128" rx="6"/>
+<text class="s" x="22" y="330">空 空中写真測量</text>
+<text class="s" x="192" y="330">地 地上型レーザー</text>
+<text class="s" x="22" y="348">U UAV搭載レーザー</text>
+<text class="s" x="192" y="348">移 地上移動体レーザー</text>
+<text class="s" x="22" y="366">T TS等（光波・ノンプリズム）</text>
+<text class="s" x="192" y="366">R RTK-GNSS</text>
+<text class="s" x="22" y="384">履 施工履歴データ</text>
+<text class="s" x="192" y="384">写 地上写真測量</text>
+<text class="s" x="22" y="402">音 音響測深</text>
+<rect class="warn" x="12" y="448" width="354" height="44" rx="6"/>
+<text class="s b" x="22" y="467">○対象　×対象外（費用は共通仮設費・現場管理費に含む）</text>
+<text class="s" x="22" y="483">対象の数と顔ぶれは工種で違う。年度の要領で引き直す</text>
+</svg>
