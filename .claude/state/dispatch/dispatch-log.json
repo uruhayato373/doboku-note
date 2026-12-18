@@ -16174,6 +16174,40 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1444",
+      "at": "2026-12-18",
+      "task": "口頭試験期の単品案内を優先し、教材一覧に直接出ない有料記事の扱いを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "note-sales-1218",
+      "outcome": "resumed",
+      "note": "運営者がレビューに沿う案内修正と公開・反映確認を依頼",
+      "verification": null,
+      "commit": "c1168174da3e",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1444",
+      "at": "2026-12-18",
+      "task": "口頭試験期の単品案内を優先し、教材一覧に直接出ない有料記事の扱いを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "codex",
+      "session": "note-sales-1218",
+      "outcome": "done",
+      "note": "",
+      "verification": "noteの既存8件を更新して未ログイン390pxと公開APIで案内・購入欄を確認。建設の有料部22,459字、PDF1件を維持。2級土木の無料解説の計測用IDと遷移先も検証。note-shelfの単品7件と主力2件は3部門のもくじと往復。掲載方針を更新。効果の集計はDN-1491。",
+      "commit": "0370bd85409c",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
