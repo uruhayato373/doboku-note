@@ -15193,6 +15193,42 @@
         "ref": "tests/note-image-sequence.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-0859",
+      "at": "2026-12-18",
+      "task": "総監 トレードオフ思考の note に、タスクリスト記法の修正を反映する（dry-run の「画像 1 枚が消える」原因を先に調べる）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-18 に公開 API で総監 トレードオフ思考（n1b325d339f59・無料）の本文を確認。タスクリスト記法「[ ]」0件、置き換え後の「□」18件。同期の計画でも反映済み",
+      "commit": "8304786fde9f",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "note-lint"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-0746",
+      "at": "2026-12-18",
+      "task": "技術士 建設部門の II-2 模範解答集の note 反映と、上下水道部門の業務経歴票の公開（2027 年 3 月まで）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-18 の同期の計画で公開1097記事が反映済み・反映待ち0。上下水道のもくじ（n1f06f66b158e）と口頭試験の記事（n3013d48a2864）の公開本文に業務経歴票の記事へのリンクが各2件あることを公開 API で確認。有料部分の追記は公開 API では読めない。全部門共通の口頭試験 PDF の「想定24問」表記は別カードで判断",
+      "commit": "8304786fde9f",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
