@@ -4767,7 +4767,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「横断図と土量計算表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。 2026-12-19 運営者の決定で題を直した（旧題「平均断面法の計算で断面が急変する場所を見分ける」）。"
+              "note": "第6章 A-60 に関連。教材案「横断図と土量計算表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。 2026-12-19 運営者の決定で題を直した（旧題「平均断面法の計算で断面が急変する場所を見分ける」）。",
+              "paths": [
+                "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "20m の区間に設計図書の途中の断面が加わると、土量が 480.0m3 から 260.0m3 に分かれて計算される様子",
+                  "figKey": "civil-practice/average-end-area-earthwork-sheet-check/img/figure-section-layout"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "各区間の平均断面積と土量を行ごとに足し上げ、別の式の結果と照らす検算表",
+                  "figKey": "civil-practice/average-end-area-earthwork-sheet-check/img/figure-check-table"
+                }
+              ]
             },
             {
               "id": "P062",
@@ -4777,7 +4792,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「内外径の平面図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-60 に関連。教材案「内外径の平面図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/curved-side-ditch-centerline-vs-construction-length/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "道路中心線と外側・内側の側溝の弧を同じ中心角で並べ、半径に比例して弧が長くなることを示す平面図",
+                  "figKey": "civil-practice/curved-side-ditch-centerline-vs-construction-length/img/figure-curve-plan-three-arcs"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "中心線 62.8 m、外側 67.5 m、内側 58.1 m の棒グラフと、両側の合計が中心線の 2 倍に等しいことを示す図",
+                  "figKey": "civil-practice/curved-side-ditch-centerline-vs-construction-length/img/figure-length-bars"
+                }
+              ]
             },
             {
               "id": "P063",
@@ -4787,7 +4817,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「控除範囲図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「舗装面積でマンホールや取付道路の重なりを確認する」）。"
+              "note": "第6章 A-60 に関連。教材案「控除範囲図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「舗装面積でマンホールや取付道路の重なりを確認する」）。",
+              "paths": [
+                "content/site/civil-practice/pavement-area-overlap-and-non-deduction-line/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "本線に取付道路が丁字に接し、中心から測ると本線の半幅3.00 m分だけ取付が重なる平面図（自作の例）",
+                  "figKey": "civil-practice/pavement-area-overlap-and-non-deduction-line/img/figure-tee-overlap-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "蓋径0.60 mの穴、1.0 m2の線、1.2 m角の桝を同じ縮尺で並べ、面積の大小を比べた図（自作の例）",
+                  "figKey": "civil-practice/pavement-area-overlap-and-non-deduction-line/img/figure-hole-vs-1m2-line"
+                }
+              ]
             },
             {
               "id": "P064",
@@ -4797,7 +4842,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「箱抜きの立体図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「コンクリート数量の開口部控除を数量算出要領と照合する」）。"
+              "note": "第6章 A-60 に関連。教材案「箱抜きの立体図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「コンクリート数量の開口部控除を数量算出要領と照合する」）。",
+              "paths": [
+                "content/site/civil-practice/concrete-quantity-non-deduction-list-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "控除しないものの一覧を、寸法の線がある項目、大きさの線がない項目、一覧に無い項目の3つに分けた表",
+                  "figKey": "civil-practice/concrete-quantity-non-deduction-list-check/img/figure-list-three-groups"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "頂版に開口のある函渠の断面と、壁を貫く水抜孔のある擁壁の断面。開口は0.192立方メートル、水抜孔4本は0.0088立方メートル",
+                  "figKey": "civil-practice/concrete-quantity-non-deduction-list-check/img/figure-opening-sections"
+                }
+              ]
             },
             {
               "id": "P065",
@@ -4807,7 +4867,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「配筋図と集計表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定: 要領違反ではなく、鉄筋表の長さの定義の読み違いによる二重計上として書く。"
+              "note": "第6章 A-60 に関連。教材案「配筋図と集計表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定: 要領違反ではなく、鉄筋表の長さの定義の読み違いによる二重計上として書く。",
+              "paths": [
+                "content/site/civil-practice/rebar-schedule-lap-splice-double-count/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "加工長 11.50 m の鉄筋 2 本が 0.64 m 重なり、躯体の連続長が 22.36 m になる図",
+                  "figKey": "civil-practice/rebar-schedule-lap-splice-double-count/img/figure-lap-length"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "2 通りの検算で 618 kg に合い、継手を足すと 642 kg になる",
+                  "figKey": "civil-practice/rebar-schedule-lap-splice-double-count/img/figure-check-flow"
+                }
+              ]
             },
             {
               "id": "P066",
@@ -4817,7 +4892,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「供用期間の帯図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「仮設材の供用日数と工程表の不一致を見つける」）。 2026-12-19 運営者の決定: 国の積算基準書の本文が開けないため、供用日数の式は県・市の公開版を団体の例として使い、国の式と同じかは未確認と明記する。"
+              "note": "第6章 A-60 に関連。教材案「供用期間の帯図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「仮設材の供用日数と工程表の不一致を見つける」）。 2026-12-19 運営者の決定: 国の積算基準書の本文が開けないため、供用日数の式は県・市の公開版を団体の例として使い、国の式と同じかは未確認と明記する。",
+              "paths": [
+                "content/site/civil-practice/temporary-material-service-days-vs-schedule/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "同じ暦日の軸に、工程表の暦日の帯と積算の供用日数72日の帯を並べ、差が1日の当初と26日の変更後を示した図",
+                  "figKey": "civil-practice/temporary-material-service-days-vs-schedule/img/figure-service-days-bands"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "日数の差から協議までの5段階。日数を同じ尺度に直し、差の大きさを見て、指定か任意かを確かめ、原因を分け、協議の資料を揃える",
+                  "figKey": "civil-practice/temporary-material-service-days-vs-schedule/img/figure-service-days-flow"
+                }
+              ]
             },
             {
               "id": "P067",
@@ -4827,7 +4917,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「運搬経路比較図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定: 積算基準は団体の例。検査報告は近い型として使う。"
+              "note": "第6章 A-60 に関連。教材案「運搬経路比較図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定: 積算基準は団体の例。検査報告は近い型として使う。",
+              "paths": [
+                "content/site/civil-practice/surplus-soil-destination-change-haul-distance/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "現場から搬出先 A と B への直線と通行可能な経路を並べ、人口集中地区と重量制限の橋を示した経路の比較図",
+                  "figKey": "civil-practice/surplus-soil-destination-change-haul-distance/img/figure-route-comparison"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "運搬距離の軸に、人口集中地区の有無別の区分の上限を並べ、搬出先ごとの該当区分を示した図",
+                  "figKey": "civil-practice/surplus-soil-destination-change-haul-distance/img/figure-class-fit"
+                }
+              ]
             },
             {
               "id": "P068",
@@ -4837,7 +4942,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「土砂の移動図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「建設発生土を別工事に流用したときの費用分担」）。"
+              "note": "第6章 A-60 に関連。教材案「土砂の移動図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「建設発生土を別工事に流用したときの費用分担」）。",
+              "paths": [
+                "content/site/civil-practice/soil-inter-project-use-cost-double-count-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "掘削・積込み・運搬・仮置き・敷均しを、搬出工事と受入工事のどちらの積算書が持つかで示し、運搬270万円の入れ方4通りの合計を比べた図",
+                  "figKey": "civil-practice/soil-inter-project-use-cost-double-count-check/img/figure-soil-flow-ledger-owner"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "搬出工事と受入工事の積算書の項目を並べ、運搬が両方に入る二重の例と、流用後も処分費・購入土が残る例を色分けした図",
+                  "figKey": "civil-practice/soil-inter-project-use-cost-double-count-check/img/figure-two-ledger-matching"
+                }
+              ]
             },
             {
               "id": "P069",
@@ -4847,7 +4967,27 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-60 に関連。教材案「補正項目照合表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定: 検査報告は近い型。国の基準書の本文は未確認と明記する。"
+              "note": "第6章 A-60 に関連。教材案「補正項目照合表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定: 検査報告は近い型。国の基準書の本文は未確認と明記する。",
+              "paths": [
+                "content/site/civil-practice/site-condition-correction-overlap-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "補正ごとに、付く層と重ね方を並べた表",
+                  "figKey": "civil-practice/site-condition-correction-overlap-check/img/figure-correction-layers"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "複数の地域補正が該当しても、優先順の高い一つだけを使うことを示す流れ図",
+                  "figKey": "civil-practice/site-condition-correction-overlap-check/img/figure-region-priority"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "積算書の補正欄を、層と重ね方の定めで振り分ける流れ図",
+                  "figKey": "civil-practice/site-condition-correction-overlap-check/img/figure-correction-check-flow"
+                }
+              ]
             },
             {
               "id": "P070",
@@ -4857,7 +4997,22 @@
                 "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-59 に関連。教材案「支払台帳例」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「前払金の支払履歴と部分払の控除額を検算する」）。"
+              "note": "第6章 A-59 に関連。教材案「支払台帳例」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「前払金の支払履歴と部分払の控除額を検算する」）。",
+              "paths": [
+                "content/site/civil-practice/advance-payment-history-partial-payment-ceiling/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "部分払2回の上限を約款の式と按分の2通りで計算した検算表。1回目3,000万円、2回目1,500万円で一致する。",
+                  "figKey": "civil-practice/advance-payment-history-partial-payment-ceiling/img/figure-two-way-check-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "前払金・中間前払金・部分払・完成払の時間軸で、前払金だけ引く読み（4,000万円）と中間前払金も足す読み（2,400万円）を比べた図。",
+                  "figKey": "civil-practice/advance-payment-history-partial-payment-ceiling/img/figure-payment-history-timeline"
+                }
+              ]
             },
             {
               "id": "P071",
@@ -4867,7 +5022,27 @@
                 "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-59 に関連。教材案「時点別の工事量表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。 2026-12-19 運営者の決定: 「基準日」は国直轄の運用マニュアルの定めとして書き、団体の運用基準で確かめるとする。"
+              "note": "第6章 A-59 に関連。教材案「時点別の工事量表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。 2026-12-19 運営者の決定: 「基準日」は国直轄の運用マニュアルの定めとして書き、団体の運用基準で確かめるとする。",
+              "paths": [
+                "content/site/civil-practice/slide-claim-base-date-progress-and-remaining-work/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "契約日から12月たった後の請求日を基準日とし、基準日までの出来形部分と残工事に分け、残工期2か月以上と工期末までを並べた時間軸の図",
+                  "figKey": "civil-practice/slide-claim-base-date-progress-and-remaining-work/img/figure-base-date-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "数量総括表の工種ごとに、契約額、基準日までの出来形、残工事を分けて書く確認表の例",
+                  "figKey": "civil-practice/slide-claim-base-date-progress-and-remaining-work/img/figure-progress-check-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "請負代金額を出来形部分と残工事に分け、残工事の差額500万円から1.5%分132万円を引いてスライド額368万円を出す図",
+                  "figKey": "civil-practice/slide-claim-base-date-progress-and-remaining-work/img/figure-amount-split"
+                }
+              ]
             },
             {
               "id": "P072",
@@ -4877,7 +5052,22 @@
                 "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
               ],
               "wave": 6,
-              "note": "第6章 A-59 に関連。教材案「材料受払簿」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「支給品の受払残高と完成時の返納数量を照合する」）。"
+              "note": "第6章 A-59 に関連。教材案「材料受払簿」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-19 運営者の決定で題を直した（旧題「支給品の受払残高と完成時の返納数量を照合する」）。",
+              "paths": [
+                "content/site/civil-practice/supplied-material-ledger-vs-settlement-quantity/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "支給品の引渡し、受払簿、使用、精算書、返還の順に、各段で見る約款と共通仕様書の条を並べた流れ図",
+                  "figKey": "civil-practice/supplied-material-ledger-vs-settlement-quantity/img/figure-supply-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "5回の受払で残高が40本から2本になる受払簿と、支給75・使用73・残2・返還2の精算書を並べて照合する図",
+                  "figKey": "civil-practice/supplied-material-ledger-vs-settlement-quantity/img/figure-ledger-settlement-match"
+                }
+              ]
             }
           ]
         },
