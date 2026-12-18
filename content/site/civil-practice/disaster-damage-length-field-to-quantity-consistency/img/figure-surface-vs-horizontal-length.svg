@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="縦断勾配のある道路で、地表に沿った長さ30.0 mに対して水平の長さが29.9 mになる様子を示した自作の模式図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
 <!-- 自作の例。架空の値。勾配は誇張した模式図で、実在の道路の図ではない -->
 <text x="24" y="24" font-size="11" fill="#555" text-anchor="start">縦断面（自作の例・架空の値・勾配は誇張した模式）</text>
-<polygon points="50,260 350,170 350,260" fill="#f5f5f5" stroke="none"/>
-<line x1="50" y1="260" x2="350" y2="170" stroke="#b22234" stroke-width="3"/>
-<line x1="50" y1="260" x2="350" y2="260" stroke="#2e6da4" stroke-width="3"/>
-<line x1="350" y1="170" x2="350" y2="260" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="50" y="186" fill="#b22234" text-anchor="start">地表に沿った長さ 30.0 m</text>
-<text x="332" y="236" font-size="11" fill="#555" text-anchor="end">高低差 約3.0 m</text>
-<text x="50" y="282" font-size="11" text-anchor="middle">起点</text>
-<text x="350" y="282" font-size="11" text-anchor="middle">終点</text>
-<text x="200" y="304" fill="#2e6da4" text-anchor="middle">水平の長さ 29.9 m</text>
-<rect x="24" y="326" width="342" height="76" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
-<text x="36" y="348" text-anchor="start">縦断勾配 10 %（一定）の例</text>
-<text x="36" y="368" text-anchor="start">30.0 ÷ √(1＋0.1²) ≒ 29.9 m</text>
-<text x="36" y="388" font-size="11" fill="#555" text-anchor="start">差は約 0.15 m（約 0.5 %）</text>
-<rect x="24" y="412" width="342" height="56" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
-<text x="36" y="434" text-anchor="start">縦断勾配 25 % の例</text>
-<text x="36" y="454" text-anchor="start">水平 98.0 m は、地表沿い 101.0 m</text>
-<text x="24" y="490" font-size="11" fill="#555" text-anchor="start">どちらを延長欄に書くかは、団体の要領で確かめる</text>
+<polygon points="50,190 350,100 350,190" fill="#f5f5f5" stroke="none"/>
+<line x1="50" y1="190" x2="350" y2="100" stroke="#b22234" stroke-width="3"/>
+<line x1="50" y1="190" x2="350" y2="190" stroke="#2e6da4" stroke-width="3"/>
+<line x1="350" y1="100" x2="350" y2="190" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="50" y="116" fill="#b22234" text-anchor="start">地表に沿った長さ 30.0 m</text>
+<text x="332" y="166" font-size="11" fill="#555" text-anchor="end">高低差 約3.0 m</text>
+<text x="50" y="212" font-size="11" text-anchor="middle">起点</text>
+<text x="350" y="212" font-size="11" text-anchor="middle">終点</text>
+<text x="200" y="234" fill="#2e6da4" text-anchor="middle">水平の長さ 29.9 m</text>
+<rect x="24" y="278" width="342" height="76" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="36" y="300" text-anchor="start">縦断勾配 10 %（一定）の例</text>
+<text x="36" y="320" text-anchor="start">30.0 ÷ √(1＋0.1²) ≒ 29.9 m</text>
+<text x="36" y="340" font-size="11" fill="#555" text-anchor="start">差は約 0.15 m（約 0.5 %）</text>
+<rect x="24" y="374" width="342" height="56" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="36" y="396" text-anchor="start">縦断勾配 25 % の例</text>
+<text x="36" y="416" text-anchor="start">水平 98.0 m は、地表沿い 101.0 m</text>
+<text x="24" y="466" font-size="11" fill="#555" text-anchor="start">どちらを延長欄に書くかは、団体の要領で確かめる</text>
 </svg>
