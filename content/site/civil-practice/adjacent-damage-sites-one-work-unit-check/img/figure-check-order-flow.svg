@@ -1,4 +1,4 @@
-<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="申請前の確認手順。施設、施行団体、災害、離隔、費用の順の分岐図。各段にはいと答えれば次へ進み、いいえなら別々に数える、合算しない、災害別に区分、別の工事、適用除外となる。自作の例">
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="申請前の確認手順。施設、施行団体、災害、離隔、費用の順の分岐図。いいえなら、別々に数える、合算しない、災害別に区分、別の工事、適用除外となる。自作の例">
 <!-- 自作の例。国の様式ではない -->
 <defs>
 <style>
@@ -6,7 +6,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 .b{font-weight:bold;fill:#1a3a5c;font-size:12px}
 .d{stroke:#555;stroke-width:1.5;fill:none}
 </style>
-<marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
 </defs>
 <text x="322" y="22" text-anchor="middle">いいえのとき</text>
 <rect x="14" y="30" width="246" height="54" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
