@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="A 箇所と B 箇所の測点が連続する河川の例と、箇所ごとに No.0 から始まる道路の例を並べた平面の概念図">
+  <!-- authored 2026-12-18 doboku-note 自作。測点が連続する例と箇所ごとに独立する例の比較（長さと測点は架空） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .gap { stroke: #8a8a8a; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
+      .sep { stroke: #d7d7d7; stroke-width: 1; fill: none; }
+      .tick { stroke: #222; stroke-width: 1; fill: none; }
+      .pt { fill: #b22234; stroke: #b22234; stroke-width: 1; }
+    </style>
+  </defs>
+  <text class="t12 b" x="20" y="30" text-anchor="start">河川の例: 測点が箇所をまたいで連続</text>
+  <rect class="brand" x="50" y="50" width="50" height="40" rx="3"/>
+  <text class="t12 b" x="62" y="74" text-anchor="start">A</text>
+  <path class="gap" d="M100,70H225"/>
+  <text class="m" x="162" y="62" text-anchor="middle">不施工 50 m</text>
+  <rect class="warn" x="225" y="50" width="75" height="40" rx="3"/>
+  <text class="t12 b" x="237" y="74" text-anchor="start">B</text>
+  <path class="tick" d="M50,90V98M100,90V98M225,90V98M300,90V98"/>
+  <text x="50" y="112" text-anchor="middle">No.0</text>
+  <text x="100" y="112" text-anchor="middle">No.0+20</text>
+  <text x="225" y="112" text-anchor="middle">No.0+70</text>
+  <text x="300" y="112" text-anchor="middle">No.0+100</text>
+  <text class="m" x="20" y="140" text-anchor="start">No.0 は全体で 1 か所だけ</text>
+  <path class="sep" d="M20,162H380"/>
+  <text class="t12 b" x="20" y="190" text-anchor="start">道路の例: 箇所ごとに独立した測点</text>
+  <rect class="brand" x="50" y="210" width="50" height="36" rx="3"/>
+  <text class="t12 b" x="62" y="233" text-anchor="start">A</text>
+  <circle class="pt" cx="87.5" cy="228" r="4"/>
+  <text class="m" x="115" y="232" text-anchor="start">A 箇所 L=20.0 m</text>
+  <path class="tick" d="M50,246V254M100,246V254"/>
+  <text x="50" y="268" text-anchor="middle">No.0</text>
+  <text x="100" y="268" text-anchor="middle">No.0+20</text>
+  <rect class="warn" x="50" y="300" width="75" height="36" rx="3"/>
+  <text class="t12 b" x="62" y="323" text-anchor="start">B</text>
+  <circle class="pt" cx="87.5" cy="318" r="4"/>
+  <text class="m" x="140" y="322" text-anchor="start">B 箇所 L=30.0 m</text>
+  <path class="tick" d="M50,336V344M125,336V344"/>
+  <text x="50" y="358" text-anchor="middle">No.0</text>
+  <text x="125" y="358" text-anchor="middle">No.0+30</text>
+  <circle class="pt" cx="26" cy="396" r="4"/>
+  <text x="40" y="400" text-anchor="start">赤丸は どちらも No.0+15</text>
+  <path class="gap" d="M20,422H34"/>
+  <text x="40" y="426" text-anchor="start">不施工区間（工事をしない間）</text>
+  <text class="b" x="20" y="454" text-anchor="start">測点だけでは位置が決まらない図面がある</text>
+  <text class="m" x="20" y="482" text-anchor="start">自作の例・長さと測点は架空・縮尺なし</text>
+</svg>
