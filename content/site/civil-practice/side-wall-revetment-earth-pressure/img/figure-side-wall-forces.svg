@@ -1,0 +1,55 @@
+<!-- authored 2026-12-18 doboku-note 自作。側壁護岸の断面に、安定計算が入力にする五つの力と位置を番号で示す。数値なしの模式図（実在の工事の図ではない） -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="側壁護岸の断面の模式図。背面の埋戻し土が水平に押す主働土圧、上段の擁壁などの載荷重、壁の自重、底面の地盤反力、合力の作用位置が底面中央より前面側にずれる様子を番号で示す。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .fd { stroke: #b22234; stroke-width: 2; fill: none; }
+      .fw { stroke: #d4a017; stroke-width: 2; fill: none; }
+      .fb { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .gd { stroke: #3a7d44; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
+      .ctr { stroke: #555; stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="12" width="380" height="368" rx="8"/>
+  <path class="sf" d="M210,150H386V300H210Z"/>
+  <rect class="sf" x="14" y="300" width="372" height="30"/>
+  <rect class="brand" x="110" y="150" width="100" height="150"/>
+  <rect class="warn" x="255" y="100" width="80" height="50"/>
+  <text class="b" x="267" y="130">上段の擁壁</text>
+  <text class="m" x="24" y="225">前面側</text>
+  <text class="m" x="262" y="192">背面（埋戻し土）</text>
+  <path class="fw" d="M295,38V97" marker-end="url(#a)"/>
+  <circle class="warn" cx="322" cy="62" r="10"/><text class="b c" x="322" y="66">2</text>
+  <path class="fd" d="M227,185H211" marker-end="url(#a)"/>
+  <path class="fd" d="M247,225H211" marker-end="url(#a)"/>
+  <path class="fd" d="M267,265H211" marker-end="url(#a)"/>
+  <path class="fd" d="M210,150L285,300H210" stroke-dasharray="4 3"/>
+  <circle class="dng" cx="300" cy="262" r="10"/><text class="b c" x="300" y="266">1</text>
+  <path class="fb" d="M150,168V238" marker-end="url(#a)"/>
+  <circle class="brand" cx="182" cy="205" r="10"/><text class="b c" x="182" y="209">3</text>
+  <path class="fb" d="M125,326V303" marker-end="url(#a)"/>
+  <path class="fb" d="M160,326V303" marker-end="url(#a)"/>
+  <path class="fb" d="M195,326V303" marker-end="url(#a)"/>
+  <circle class="brand" cx="238" cy="316" r="10"/><text class="b c" x="238" y="320">4</text>
+  <path class="ctr" d="M160,300V362"/>
+  <path class="gd" d="M146,301L132,341"/>
+  <circle class="pos" cx="146" cy="300" r="4"/>
+  <circle class="pos" cx="126" cy="350" r="10"/><text class="b c" x="126" y="354">5</text>
+  <text class="m" x="170" y="360">底面中央</text>
+  <rect class="dng" x="10" y="392" width="380" height="98" rx="8"/>
+  <text class="b" x="24" y="412">1 主働土圧　背面の土が水平に押す力</text>
+  <text class="b" x="24" y="429">2 載荷重　上段の擁壁や土砂の重さ</text>
+  <text class="b" x="24" y="446">3 自重　壁そのものの重さ</text>
+  <text class="b" x="24" y="463">4 地盤反力　底面を下から支える力</text>
+  <text class="b" x="24" y="480">5 合力の作用位置　底面中央のどちら側か</text>
+</svg>
