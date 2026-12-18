@@ -31,6 +31,24 @@ export function deliveryCopy(article, root = process.cwd()) {
   return null;
 }
 
+/**
+ * magazine-pdf.json が「この記事の配布 PDF は pdf/<out>.pdf」と定めている名前（無ければ null）。
+ * 台帳・手元のどちらに実体が無くても、仕様だけで「あるはずの添付」が分かる（再公開の判定が照合不能を見分ける材料）。
+ */
+export function expectedPdfName(article, root = process.cwd()) {
+  const file = resolve(root, article);
+  const base = resolve(root, 'content/note');
+  if (!file.startsWith(base + sep)) return null;
+  for (let dir = dirname(file); dir !== base; dir = dirname(dir)) {
+    const path = join(dir, 'magazine-pdf.json');
+    if (!existsSync(path)) continue;
+    if (!specs.has(path)) specs.set(path, JSON.parse(readFileSync(path, 'utf8')));
+    const rows = (specs.get(path).articles ?? []).filter(a => a.src === relative(dir, file).split(sep).join('/'));
+    return rows.length === 1 && rows[0].out && !/[/\\]/.test(rows[0].out) ? rows[0].out + '.pdf' : null;
+  }
+  return null;
+}
+
 export function matchesDelivery(file, expected) {
   return existsSync(file) && createHash('sha256').update(readFileSync(file)).digest('hex') === expected;
 }
