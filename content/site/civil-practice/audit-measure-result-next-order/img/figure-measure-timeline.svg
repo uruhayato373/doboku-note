@@ -17,11 +17,11 @@ text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans
 <rect class="brand" x="52" y="12" width="96" height="28" rx="6"/><text class="b s c" text-anchor="middle" x="100" y="30">検査院</text>
 <rect class="pos" x="156" y="12" width="104" height="28" rx="6"/><text class="b s c" text-anchor="middle" x="208" y="30">国の措置</text>
 <rect class="warn" x="268" y="12" width="98" height="28" rx="6"/><text class="b s c" text-anchor="middle" x="317" y="30">自団体の発注</text>
-<path class="ln" d="M30,52V478" marker-end="url(#ak)"/>
+<path class="ln" d="M44,52V414" marker-end="url(#ak)"/>
 <text class="s m" x="4" y="66">年月</text>
 <text class="s b" x="4" y="104">R6.10</text>
 <rect class="brand" x="52" y="70" width="96" height="66" rx="6"/>
-<text class="s" x="58" y="88">処置要求</text><text class="s" x="58" y="103">10月8日付</text><text class="s m" x="58" y="120">国土交通大臣宛て</text>
+<text class="s" x="58" y="85">処置要求</text><text class="s" x="58" y="99">10月8日付</text><text class="s m" x="58" y="113">国土交通大臣</text><text class="s m" x="58" y="127">宛て</text>
 <rect class="pos" x="156" y="70" width="104" height="66" rx="6"/>
 <text class="s" x="162" y="88">一覧表を作成</text><text class="s" x="162" y="103">チェックリスト</text><text class="s" x="162" y="118">を作成</text>
 <text class="s b" x="4" y="204">R7.3</text>
