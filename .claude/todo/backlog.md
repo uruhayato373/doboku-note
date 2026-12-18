@@ -68,6 +68,14 @@
 
 ## 🔴 高 — 重要度が高い
 
+### [DN-1477] measure-experiments が Bing の weeks を書こうとして型の検査で落ち、実験の自動計測が記録されない
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-18]
+
+起点: 2026-12-18 の fetch-metrics（run 50188440009・通知 #1978）。scripts/lib/experiment-measure.mjs の Bing の集計が value・volume に weeks を足して返し、experiments の型（Experiments）が measurements.pre / post の weeks を認めず、書き込み全体が失敗する（experiments.72.measurements.0）。
+やること: 型に weeks を足すか、書く前に落とすかを決めて直し、回帰テストを足す。
+完了条件: measure-experiments が exit 0 で記録を書き、次の fetch-metrics で通知 #1978 が解消する。
+
+
 
 
 ### [DN-1472] サイト内を移動したあとのカードのクリックと表示が、GA4 で別のページに付く
