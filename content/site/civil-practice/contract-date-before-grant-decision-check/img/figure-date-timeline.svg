@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="交付申請、決裁、契約締結、交付決定、着手、実績報告の日付を一本の軸に並べ、契約締結が交付決定より前にある例を示した時系列図">
+<!-- 日付は自作の例。国側の手続は青、自団体の手続は緑、前後を確かめる行は赤 -->
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5}
+</style>
+<marker id="ar" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#555"/></marker></defs>
+<line class="l" x1="64" y1="20" x2="64" y2="372" marker-end="url(#ar)"/>
+<text class="s b" x="14" y="38" text-anchor="start">3/15</text><circle cx="64" cy="43" r="4" fill="#3a7d44"/>
+<rect class="j" x="90" y="20" width="276" height="46" rx="6"/>
+<text class="b" x="102" y="39" text-anchor="start">交付申請（自団体）</text><text class="s" x="102" y="57" text-anchor="start">申請書を国へ出した日</text>
+<text class="s b" x="14" y="98" text-anchor="start">4/2</text><circle cx="64" cy="103" r="4" fill="#3a7d44"/>
+<rect class="j" x="90" y="80" width="276" height="46" rx="6"/>
+<text class="b" x="102" y="99" text-anchor="start">決裁（自団体）</text><text class="s" x="102" y="117" text-anchor="start">契約の起案が決裁された日</text>
+<text class="s b" x="14" y="158" text-anchor="start">4/3</text><circle cx="64" cy="163" r="4" fill="#b22234"/>
+<rect class="d" x="90" y="140" width="276" height="46" rx="6"/>
+<text class="b" x="102" y="159" text-anchor="start">契約締結（自団体）</text><text class="s" x="102" y="177" text-anchor="start">契約書に書かれた締結日</text>
+<text class="s b" x="14" y="218" text-anchor="start">4/10</text><circle cx="64" cy="223" r="4" fill="#2e6da4"/>
+<rect class="k" x="90" y="200" width="276" height="46" rx="6"/>
+<text class="b" x="102" y="219" text-anchor="start">交付決定（国側）</text><text class="s" x="102" y="237" text-anchor="start">交付決定通知の日付</text>
+<text class="s b" x="14" y="278" text-anchor="start">4/20</text><circle cx="64" cy="283" r="4" fill="#3a7d44"/>
+<rect class="j" x="90" y="260" width="276" height="46" rx="6"/>
+<text class="b" x="102" y="279" text-anchor="start">着手（自団体）</text><text class="s" x="102" y="297" text-anchor="start">工事や業務を始めた日</text>
+<text class="s b" x="14" y="338" text-anchor="start">完了後</text><circle cx="64" cy="343" r="4" fill="#3a7d44"/>
+<rect class="j" x="90" y="320" width="276" height="46" rx="6"/>
+<text class="b" x="102" y="339" text-anchor="start">実績報告（自団体）</text><text class="s" x="102" y="357" text-anchor="start">契約書の写しを添えて出す</text>
+<rect class="d" x="30" y="388" width="330" height="52" rx="6"/>
+<text class="b" x="44" y="409" text-anchor="start">契約 4/3 は交付決定 4/10 の 7 日前</text>
+<text class="s" x="44" y="428" text-anchor="start">契約が着手に当たるか、承認があるかを確かめる</text>
+<rect class="k" x="30" y="454" width="18" height="14" rx="3"/><text class="s" x="56" y="466" text-anchor="start">国側の手続</text>
+<rect class="j" x="150" y="454" width="18" height="14" rx="3"/><text class="s" x="176" y="466" text-anchor="start">自団体の手続</text>
+<rect class="d" x="280" y="454" width="18" height="14" rx="3"/><text class="s" x="306" y="466" text-anchor="start">前後を確認</text>
+<text class="s" x="30" y="490" text-anchor="start">日付はこの記事の自作の例</text>
+</svg>
