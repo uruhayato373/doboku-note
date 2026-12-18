@@ -4462,7 +4462,22 @@
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-31 に関連。教材案「主体と対象の対照表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。"
+              "note": "第6章 A-31 に関連。教材案「主体と対象の対照表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/municipal-audit-vs-board-of-audit-report/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "三つの制度を、根拠法、主体、対象、結果の宛先で比べた図",
+                  "figKey": "civil-practice/municipal-audit-vs-board-of-audit-report/img/figure-three-systems"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "文書の発行者と根拠の条から、どの制度の文書かを見分ける手順の図",
+                  "figKey": "civil-practice/municipal-audit-vs-board-of-audit-report/img/figure-document-reading-flow"
+                }
+              ]
             },
             {
               "id": "P050",
@@ -4472,7 +4487,22 @@
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-31 に関連。教材案「公表日の年表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。"
+              "note": "第6章 A-31 に関連。教材案「公表日の年表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/audit-result-measures-follow-up-search/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "監査の結果の公表から措置の通知を経て措置の公表に至る日付の年表。日付は設問用の例",
+                  "figKey": "civil-practice/audit-result-measures-follow-up-search/img/figure-measure-publication-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "結果の公表文書と措置の公表文書に載る項目を左右に並べた図。措置側の項目は型の例で自作",
+                  "figKey": "civil-practice/audit-result-measures-follow-up-search/img/figure-document-types"
+                }
+              ]
             },
             {
               "id": "P051",
@@ -4482,7 +4512,22 @@
                 "content/site/civil-practice/public-works-bidding-methods/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-26 に関連。教材案「工区と発注単位の図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で親講義を入札方式の記事に付け替えた。住民監査請求の棄却例は一般化せず「ある団体の例」とする。"
+              "note": "第6章 A-26 に関連。教材案「工区と発注単位の図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で親講義を入札方式の記事に付け替えた。住民監査請求の棄却例は一般化せず「ある団体の例」とする。",
+              "paths": [
+                "content/site/civil-practice/split-ordering-reason-in-approval-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "同じ路線を工区A〜Cの3契約に分けた各予定価格は規則の額の線の下だが、3件を合わせると線を超えることと、分けた軸を読む三つの問い",
+                  "figKey": "civil-practice/split-ordering-reason-in-approval-record/img/figure-split-contract-amounts"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "起案書の欄ごとに、分けた理由を読み取る点を矢印で結んだ図。様式は自作の例で、団体の様式ではない",
+                  "figKey": "civil-practice/split-ordering-reason-in-approval-record/img/figure-approval-record-lookup"
+                }
+              ]
             },
             {
               "id": "P052",
@@ -4492,7 +4537,22 @@
                 "content/site/civil-practice/public-works-delivery-methods/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-26 に関連。教材案「決裁根拠の整理表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「随意契約の理由と見積依頼先の選び方を記録で照合する」）。"
+              "note": "第6章 A-26 に関連。教材案「決裁根拠の整理表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「随意契約の理由と見積依頼先の選び方を記録で照合する」）。",
+              "paths": [
+                "content/site/civil-practice/negotiated-contract-reason-and-quote-selection-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "随意契約の決裁で確かめる欄と、その根拠の条文・団体の規程の対応表。欄の名前は自作の例で、団体の様式ではない",
+                  "figKey": "civil-practice/negotiated-contract-reason-and-quote-selection-record/img/figure-record-fields-and-grounds"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "契約ごとの予定価格が400万円を超えるかで、相手方の選定理由の公表と決裁の記録の照らし合わせへ進む流れ。自作の例",
+                  "figKey": "civil-practice/negotiated-contract-reason-and-quote-selection-record/img/figure-price-to-publication-flow"
+                }
+              ]
             },
             {
               "id": "P053",
@@ -4502,7 +4562,22 @@
                 "content/site/civil-practice/public-works-delivery-methods/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-26 に関連。教材案「質疑と図書の対応表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「入札質問の回答が契約図書に反映されたか」）。 2026-12-18 運営者の決定: 監査の公表例なしで法令と国の資料だけで組む。"
+              "note": "第6章 A-26 に関連。教材案「質疑と図書の対応表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「入札質問の回答が契約図書に反映されたか」）。 2026-12-18 運営者の決定: 監査の公表例なしで法令と国の資料だけで組む。",
+              "paths": [
+                "content/site/civil-practice/bid-question-answers-vs-drawings-mismatch-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "質問回答の項目ごとに、回答書・図面・数量総括表・特記仕様書の記載を並べ、一致と不一致を判読する対応表の自作の例",
+                  "figKey": "civil-practice/bid-question-answers-vs-drawings-mismatch-check/img/figure-question-document-matrix"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "食い違いを見つけてから、受注者の通知と確認請求、監督員の調査、発注者の結果の通知、設計図書の訂正、工期や代金額の変更に進む流れの自作図",
+                  "figKey": "civil-practice/bid-question-answers-vs-drawings-mismatch-check/img/figure-mismatch-confirmation-flow"
+                }
+              ]
             },
             {
               "id": "P054",
@@ -4512,7 +4587,22 @@
                 "content/site/civil-practice/public-works-delivery-methods/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-26 に関連。教材案「単価決定の時系列」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定: 監査の公表例は1件で「ある市の公表例では」と書く。"
+              "note": "第6章 A-26 に関連。教材案「単価決定の時系列」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定: 監査の公表例は1件で「ある市の公表例では」と書く。",
+              "paths": [
+                "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "積算の決裁日から契約日までを月の軸に並べ、資材単価の月号と入札月が4か月離れる例を示す自作の図",
+                  "figKey": "civil-practice/unit-price-applicable-month-timeline/img/figure-unit-price-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "労務単価の切替日に対し、契約が前の場合、後の場合、入札手続中に切替日が来る場合の対応を示す自作の図",
+                  "figKey": "civil-practice/unit-price-applicable-month-timeline/img/figure-labor-price-switch-types"
+                }
+              ]
             },
             {
               "id": "P055",
@@ -4522,7 +4612,22 @@
                 "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-52 に関連。教材案「契約関係図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+              "note": "第6章 A-52 に関連。教材案「契約関係図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/site-organization-ledger-vs-subcontract-dates/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "発注者から二次下請までの契約の線と、各契約の締結日・工期が台帳のどの欄と添付書類に出るかを示した契約関係図。自作の例",
+                  "figKey": "civil-practice/site-organization-ledger-vs-subcontract-dates/img/figure-contract-chain-date-fields"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "契約日・着手日・台帳受付日の並びを、前後が説明できる場合と、契約前に着手した場合、台帳が更新されていない場合で比べた時系列図。自作の例",
+                  "figKey": "civil-practice/site-organization-ledger-vs-subcontract-dates/img/figure-date-order-patterns"
+                }
+              ]
             },
             {
               "id": "P056",
@@ -4532,7 +4637,22 @@
                 "content/site/civil-practice/construction-supervisor-duties/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-68 に関連。教材案「職務分担の記録例」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「監督職員と検査職員の指定記録を発令日で確認する」）。"
+              "note": "第6章 A-68 に関連。教材案「職務分担の記録例」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「監督職員と検査職員の指定記録を発令日で確認する」）。",
+              "paths": [
+                "content/site/civil-practice/supervisor-notice-and-inspector-appointment-dates/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "契約から検査までの日付を一本の軸に並べ、監督員の通知、交代、検査職員の任命、検査の前後を示す図",
+                  "figKey": "civil-practice/supervisor-notice-and-inspector-appointment-dates/img/figure-date-line"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "契約ごとに監督職員と検査職員の氏名を並べ、同じ名前が両方に入る行に印を付けて、団体の規程を確かめる三つの点につなぐ対照表の図",
+                  "figKey": "civil-practice/supervisor-notice-and-inspector-appointment-dates/img/figure-role-matrix"
+                }
+              ]
             },
             {
               "id": "P057",
@@ -4542,7 +4662,22 @@
                 "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-59 に関連。教材案「支払経過表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「工事代金の請求受付日と検査日の前後関係を確認する」）。"
+              "note": "第6章 A-59 に関連。教材案「支払経過表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「工事代金の請求受付日と検査日の前後関係を確認する」）。",
+              "paths": [
+                "content/site/civil-practice/completion-inspection-claim-payment-date-order/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "完成の通知から検査、請求書の受付、支払の期限までの日付を時間軸に並べ、検査の14日と支払の40日の幅を示す自作の図",
+                  "figKey": "civil-practice/completion-inspection-claim-payment-date-order/img/figure-inspection-to-payment-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "完成の通知から支払の期限までの六つの日付と日数、前後の判定を記入した支払経過表の例を示す自作の図",
+                  "figKey": "civil-practice/completion-inspection-claim-payment-date-order/img/figure-payment-progress-sheet"
+                }
+              ]
             },
             {
               "id": "P058",
@@ -4552,7 +4687,22 @@
                 "content/site/civil-practice/work-style-reform-documents/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-63 に関連。教材案「保存区分の仕分表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「保存期限の違う工事書類を年度末に振り分ける」）。 2026-12-18 運営者の決定: 監査の公表例なしで法令と国の資料だけで組む。"
+              "note": "第6章 A-63 に関連。教材案「保存区分の仕分表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「保存期限の違う工事書類を年度末に振り分ける」）。 2026-12-18 運営者の決定: 監査の公表例なしで法令と国の資料だけで組む。",
+              "paths": [
+                "content/site/civil-practice/works-document-retention-period-sorting/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "書類の種類ごとに、団体の規程・建設業法施行規則・交付要綱の保存年限と起算日、満了日を並べた仕分表の例",
+                  "figKey": "civil-practice/works-document-retention-period-sorting/img/figure-retention-sorting-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "工事書類の保存で、検査調書の作成から引渡し、年度末、団体の起算日を経て、各保存期間が満了するまでの日付の並び",
+                  "figKey": "civil-practice/works-document-retention-period-sorting/img/figure-retention-timeline"
+                }
+              ]
             },
             {
               "id": "P059",
@@ -4562,7 +4712,22 @@
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-31 に関連。教材案「年度別の指摘比較表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「同じ自治体で類似の指摘が繰り返された理由を調べる」）。"
+              "note": "第6章 A-31 に関連。教材案「年度別の指摘比較表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「同じ自治体で類似の指摘が繰り返された理由を調べる」）。",
+              "paths": [
+                "content/site/civil-practice/repeated-audit-findings-year-by-year-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "架空の市の3年度分の工事監査の指摘を型ごとに並べ、件数と措置の種類を示した比較表（自作の例）",
+                  "figKey": "civil-practice/repeated-audit-findings-year-by-year-check/img/figure-year-comparison-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "公表資料に載ることが多い項目と、載らないことが多い項目を左右に分けた図。繰り返された理由は右側（自作の図解）",
+                  "figKey": "civil-practice/repeated-audit-findings-year-by-year-check/img/figure-readable-and-unreadable"
+                }
+              ]
             },
             {
               "id": "P060",
@@ -4572,7 +4737,22 @@
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 5,
-              "note": "第6章 A-31 に関連。教材案「講評と確認手順の対応図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。 2026-12-18 運営者の決定で題を直した（旧題「工事監査の講評から次年度の検査項目を絞る」）。 2026-12-18 運営者の決定: 内部統制は「ある団体では使える根拠」にとどめ、仕組みが無い市町村にも当てはまる手順として書く。"
+              "note": "第6章 A-31 に関連。教材案「講評と確認手順の対応図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。 2026-12-18 運営者の決定で題を直した（旧題「工事監査の講評から次年度の検査項目を絞る」）。 2026-12-18 運営者の決定: 内部統制は「ある団体では使える根拠」にとどめ、仕組みが無い市町村にも当てはまる手順として書く。",
+              "paths": [
+                "content/site/civil-practice/works-audit-results-to-self-check-items/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "工事検査と自己点検が別の制度であることを示す流れ。検査の項目は団体の検査要領で決まり、自己点検の項目は監査の結果から選ぶ。",
+                  "figKey": "civil-practice/works-audit-results-to-self-check-items/img/figure-inspection-vs-self-check"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "監査の結果の語と、工事の確認手順の各段階の対応。指摘を積算・契約・施工・書類のどこで起きたかに分け、点検項目に直す自作の例。",
+                  "figKey": "civil-practice/works-audit-results-to-self-check-items/img/figure-term-to-step-map"
+                }
+              ]
             }
           ]
         },
