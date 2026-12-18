@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="日報から協議の判断までの5段階。日報を拾い、区分に当て、想定区分の割合を出し、適用範囲の外の日を除き、協議か見積りかを決める。基準の区分表で判断する段階と、追加の資料が要る段階を色で分ける">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.a{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.n{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.p{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.c{text-anchor:middle}
+</style>
+<marker id="ar" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#555"/></marker></defs>
+<rect class="w" x="30" y="20" width="330" height="62" rx="6"/>
+<text class="b" x="46" y="46">1　日報を拾う</text><text class="s" x="46" y="68">施工日ごとの合材量（t）を表に写す</text>
+<line x1="195" y1="82" x2="195" y2="104" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect class="n" x="30" y="106" width="330" height="62" rx="6"/>
+<text class="b" x="46" y="132">2　区分に当てる</text><text class="s" x="46" y="154">4つの区分に日ごとに振り分ける</text>
+<line x1="195" y1="168" x2="195" y2="190" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect class="n" x="30" y="192" width="330" height="62" rx="6"/>
+<text class="b" x="46" y="218">3　想定区分の割合を出す</text><text class="s" x="46" y="240">想定区分の日数 ÷ 施工日の総数</text>
+<line x1="195" y1="254" x2="195" y2="276" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect class="n" x="30" y="278" width="330" height="62" rx="6"/>
+<text class="b" x="46" y="304">4　適用範囲の外の日を除く</text><text class="s" x="46" y="326">加熱合材の日施工量が20t以上の日</text>
+<line x1="195" y1="340" x2="195" y2="362" stroke="#555" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect class="w" x="30" y="364" width="330" height="62" rx="6"/>
+<text class="b" x="46" y="390">5　協議か見積りかを決める</text><text class="s" x="46" y="412">前提が違えば協議、表にない日は見積り</text>
+<rect class="n" x="30" y="452" width="18" height="14" rx="3"/><text class="s" x="56" y="464">基準の区分表で判断する段階</text>
+<rect class="w" x="30" y="474" width="18" height="14" rx="3"/><text class="s" x="56" y="486">追加の資料が要る段階（日報・指示書・見積り）</text>
+</svg>

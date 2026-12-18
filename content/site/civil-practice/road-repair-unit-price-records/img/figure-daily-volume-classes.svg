@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="10日分の日報の合材量を4つの区分に振り分けた図。1t未満が2日、1t以上2t未満が3日、2t以上5t未満が4日、5t以上20t未満が1日で、契約時に想定した1t以上2t未満に入る日は3日、30％">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.a{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.n{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.p{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.c{text-anchor:middle}
+</style>
+<marker id="ar" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#555"/></marker></defs>
+<text class="s" x="140" y="22">日数（10日分）</text>
+<text x="20" y="49">1t未満</text>
+<rect class="a" x="140" y="32" width="88" height="28" rx="3"/><text class="b" x="236" y="51">2日</text>
+<text x="20" y="97">1t以上2t未満</text>
+<text class="s" x="20" y="114" style="fill:#b22234">契約時の想定区分</text>
+<rect class="w" x="140" y="80" width="132" height="28" rx="3"/><text class="b" x="280" y="99">3日</text>
+<text x="20" y="145">2t以上5t未満</text>
+<rect class="n" x="140" y="128" width="176" height="28" rx="3"/><text class="b" x="324" y="147">4日</text>
+<text x="20" y="193">5t以上20t未満</text>
+<rect class="p" x="140" y="176" width="44" height="28" rx="3"/><text class="b" x="192" y="195">1日</text>
+<text class="s" x="20" y="238">日報の合材量（t）を区分の色に塗り分ける</text>
+<rect class="a" x="20" y="248" width="64" height="30" rx="3"/><text class="c" x="52" y="268">0.8</text>
+<rect class="w" x="92" y="248" width="64" height="30" rx="3"/><text class="c" x="124" y="268">1.4</text>
+<rect class="w" x="164" y="248" width="64" height="30" rx="3"/><text class="c" x="196" y="268">1.7</text>
+<rect class="n" x="236" y="248" width="64" height="30" rx="3"/><text class="c" x="268" y="268">3.2</text>
+<rect class="n" x="308" y="248" width="64" height="30" rx="3"/><text class="c" x="340" y="268">2.6</text>
+<rect class="n" x="20" y="288" width="64" height="30" rx="3"/><text class="c" x="52" y="308">4.1</text>
+<rect class="a" x="92" y="288" width="64" height="30" rx="3"/><text class="c" x="124" y="308">0.9</text>
+<rect class="w" x="164" y="288" width="64" height="30" rx="3"/><text class="c" x="196" y="308">1.5</text>
+<rect class="n" x="236" y="288" width="64" height="30" rx="3"/><text class="c" x="268" y="308">3.8</text>
+<rect class="p" x="308" y="288" width="64" height="30" rx="3"/><text class="c" x="340" y="308">5.6</text>
+<rect class="d" x="20" y="340" width="360" height="86" rx="6"/>
+<text class="b" x="36" y="366">想定区分に入る日　3日 ÷ 10日 ＝ 30％</text>
+<text x="36" y="390">隣の 2t以上5t未満　4日（40％）</text>
+<text x="36" y="412">5t以上20t未満　1日（10％）</text>
+<text class="s" x="20" y="452">境目は「以上」「未満」で読む。ちょうど 2.0t の日は</text>
+<text class="s" x="20" y="470">2t以上5t未満に入る。数値は自作の例。</text>
+</svg>
