@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="岩が現れてから数量と変更協議までの流れ図。通知、立会い調査、境界の確認と段階確認、結果の通知と設計図書の変更、数量協議の順に記録を添えた自作の例">
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#1a3a5c;font-size:12px}
+.r{fill:#b22234}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect x="24" y="16" width="342" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="36" y="36" text-anchor="start">受注者　岩を見つけたら直ちに通知</text>
+<text x="36" y="54" text-anchor="start">約款第18条第1項。確認を請求する</text>
+<text x="36" y="69" text-anchor="start">残す記録: 通知の日付と測点</text>
+<line class="d" x1="195" y1="78" x2="195" y2="98" marker-end="url(#ah)"/>
+<rect x="24" y="100" width="342" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="36" y="120" text-anchor="start">監督員　受注者の立会いで調査</text>
+<text x="36" y="138" text-anchor="start">約款第18条第2項</text>
+<text x="36" y="153" text-anchor="start">残す記録: 写真・探査・作業状況（例）</text>
+<line class="d" x1="195" y1="162" x2="195" y2="182" marker-end="url(#ah)"/>
+<rect x="24" y="184" width="342" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="36" y="204" text-anchor="start">境界の確認と段階確認</text>
+<text x="36" y="222" text-anchor="start">共通仕様書 1-2-3-1 第2項、表3-1-1</text>
+<text x="36" y="237" text-anchor="start">残す記録: 確認を受けた書面と資料</text>
+<line class="d" x1="195" y1="246" x2="195" y2="266" marker-end="url(#ah)"/>
+<rect x="24" y="268" width="342" height="62" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="36" y="288" text-anchor="start">発注者　結果の通知と設計図書の変更</text>
+<text x="36" y="306" text-anchor="start">約款第18条第3項・第4項</text>
+<text x="36" y="321" text-anchor="start">残す記録: 通知と変更の指示</text>
+<line class="d" x1="195" y1="330" x2="195" y2="350" marker-end="url(#ah)"/>
+<rect x="24" y="352" width="342" height="62" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="36" y="372" text-anchor="start">区分ごとの数量と変更の協議</text>
+<text x="36" y="390" text-anchor="start">数量算出要領、約款第24条・第25条</text>
+<text x="36" y="405" text-anchor="start">残す記録: 区分別の数量計算書</text>
+<text class="b" x="24" y="444" text-anchor="start">自作の例。順序は読み方の一例</text>
+<text x="24" y="464" text-anchor="start">様式・日数・書面の扱いは、契約と</text>
+<text x="24" y="480" text-anchor="start">自団体の規程と特記仕様書で確かめる</text>
+</svg>
