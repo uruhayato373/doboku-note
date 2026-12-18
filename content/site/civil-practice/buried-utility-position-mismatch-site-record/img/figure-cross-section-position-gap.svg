@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="道路の横断面で、設計図の水道管の位置と試掘で確認した位置を重ね、水平と鉛直のずれと床掘り底との離れを寸法で示した図。数値は自作の例">
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#222;font-size:12px}
+.r{fill:#b22234}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect x="24" y="110" width="342" height="180" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1"/>
+<line x1="24" y1="110" x2="366" y2="110" stroke="#222" stroke-width="2"/>
+<text x="366" y="102" text-anchor="end">地盤高 T.P.+12.40 m（GL）</text>
+<line class="g" x1="60" y1="84" x2="60" y2="290"/>
+<text x="60" y="76" text-anchor="middle">道路中心線</text>
+<text x="366" y="130" text-anchor="end">官民境界側</text>
+<line class="g" x1="24" y1="270" x2="366" y2="270"/>
+<text x="24" y="286" text-anchor="start">計画の床掘り底 GL−2.00 m</text>
+<circle cx="156" cy="240" r="10" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="116" cy="208" r="10" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="250" y="244" text-anchor="start">設計図の管</text>
+<text x="250" y="258" text-anchor="start">管頂 GL−1.50 m</text>
+<text class="r" x="250" y="196" text-anchor="start">試掘で見えた管</text>
+<text class="r" x="250" y="210" text-anchor="start">管頂 GL−1.10 m</text>
+<line class="g" x1="116" y1="174" x2="116" y2="196"/>
+<line class="g" x1="156" y1="174" x2="156" y2="228"/>
+<line class="d" x1="136" y1="176" x2="118" y2="176" marker-end="url(#ah)"/>
+<line class="d" x1="136" y1="176" x2="154" y2="176" marker-end="url(#ah)"/>
+<text class="b" x="130" y="168" text-anchor="middle">②</text>
+<line class="g" x1="126" y1="198" x2="182" y2="198"/>
+<line class="g" x1="166" y1="230" x2="182" y2="230"/>
+<line class="d" x1="176" y1="214" x2="176" y2="200" marker-end="url(#ah)"/>
+<line class="d" x1="176" y1="214" x2="176" y2="228" marker-end="url(#ah)"/>
+<text class="b" x="188" y="218" text-anchor="start">①</text>
+<line class="g" x1="92" y1="218" x2="116" y2="218"/>
+<line class="d" x1="94" y1="244" x2="94" y2="220" marker-end="url(#ah)"/>
+<line class="d" x1="94" y1="244" x2="94" y2="268" marker-end="url(#ah)"/>
+<text class="b" x="100" y="248" text-anchor="start">③</text>
+<text class="b" x="24" y="326" text-anchor="start">自作の例（架空の数値）。1 m は約 80 px</text>
+<text x="24" y="348" text-anchor="start">① 管頂の標高 12.40−1.50＝10.90 と</text>
+<text x="24" y="364" text-anchor="start">　 12.40−1.10＝11.30 の差は 0.40 m</text>
+<text x="24" y="386" text-anchor="start">② 水平のずれ 1.2−0.7＝0.5 m</text>
+<text x="24" y="408" text-anchor="start">③ 床掘り底と管底の離れ</text>
+<text x="24" y="424" text-anchor="start">　 2.00−(1.10＋0.25)＝0.65 m</text>
+<text x="24" y="456" text-anchor="start">防護の要否と必要な離れは、管理者との協議と</text>
+<text x="24" y="472" text-anchor="start">自団体の基準で決まる。この図からは決まらない</text>
+</svg>
