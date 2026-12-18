@@ -35,7 +35,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 |---|---|---|---|---|---|---|---|---|---|
 | 戦略 | `content-competitor-analyst` `sales-competitor-analyst` | `product-portfolio-planner` | — | — | — | — | — | — | — |
 | 計画 | — | `todo-planner` | — | — | — | — | — | `backlog-curator` | — |
-| 商品 | `coconala-traffic-analyst` `note-traffic-analyst` | — | `civil-keiken-tensaku-drafter` `coconala-order-drafter` `essay-writer` `kindle-book-composer` `magazine-pdf-builder` `note-buyer-responder` `note-link-injector` `pe-secondary-exam-writer` | — | `civil-keiken-tensaku-qa` `essay-qa` `kindle-book-qa` `note-page-visual-auditor` `pe-secondary-exam-qa` | `note-fact-checker` `pe-secondary-exam-factcheck` | `coconala-listing-operator` `kdp-operator` `note-catalog-operator` | `note-funnel-auditor` | — |
+| 商品 | `coconala-traffic-analyst` `note-traffic-analyst` | — | `civil-keiken-tensaku-drafter` `coconala-order-drafter` `essay-writer` `kindle-book-composer` `magazine-pdf-builder` `note-buyer-responder` `note-link-injector` `pe-secondary-exam-writer` `tensaku-drafter` | — | `civil-keiken-tensaku-qa` `essay-qa` `kindle-book-qa` `note-page-visual-auditor` `pe-secondary-exam-qa` `tensaku-qa` | `note-fact-checker` `pe-secondary-exam-factcheck` | `coconala-listing-operator` `kdp-operator` `note-catalog-operator` | `note-funnel-auditor` | — |
 | アフィリエイト | — | — | — | — | — | — | `affiliate-operator` | — | — |
 | サイト | `metrics-analyzer` `search-intent-auditor` | `seo-fix-planner` | `civil-secondary-exam-writer` `figure-crop-worker` `guide-writer` `page-design-builder` `standards-table-writer` | `civil-textbook-rewriter` `guide-rewriter` `keyword-rewriter` `past-exam-rewriter` | `ai-image-fidelity-auditor` `article-proofreader` `exam-keyword-mapping-auditor` `figure-crop-auditor` `guide-qa` `keyword-qa` `past-exam-qa` `site-page-visual-auditor` `standards-page-visual-auditor` `svg-figure-auditor` | `guide-fact-checker` `standards-table-qa` `textbook-qa` | — | `gsc-index-auditor` | — |
 | SNS | — | — | `ig-carousel-writer` `video-script-writer` `x-post-writer` `x-reply-drafter` `x-repost-curator` `yt-shorts-title-writer` | — | `ig-carousel-qa` `video-content-qa` `video-review` `x-post-qa` `yt-shorts-publisher-qa` | — | — | — | — |
@@ -62,7 +62,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | SEO の修正計画（seo） | — | `seo-fix-planner` | — | — | — | — | — | — | — |
 | インデックス登録（index-coverage） | — | — | — | — | — | — | — | `gsc-index-auditor` | — |
 | 答案・模範論文（note 教材）（essay） | — | — | `essay-writer` `pe-secondary-exam-writer` | — | `essay-qa` `pe-secondary-exam-qa` | `pe-secondary-exam-factcheck` | — | — | — |
-| 添削・診断の返信（tensaku） | — | — | `civil-keiken-tensaku-drafter` | — | `civil-keiken-tensaku-qa` | — | — | — | — |
+| 添削・診断の返信（tensaku） | — | — | `civil-keiken-tensaku-drafter` `tensaku-drafter` | — | `civil-keiken-tensaku-qa` `tensaku-qa` | — | — | — | — |
 | note の下書き（note-draft） | — | — | `note-link-injector` | — | — | `note-fact-checker` | — | — | — |
 | note の公開ページ（note-page） | — | — | — | — | `note-page-visual-auditor` | — | — | — | — |
 | note の導線（note-funnel） | — | — | — | — | — | — | — | `note-funnel-auditor` | — |
@@ -107,7 +107,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | `/check-mdx` | `svg-figure-auditor` |
 | `/civil-figure-rework` | `article-proofreader` `figure-crop-auditor` `figure-crop-worker` `textbook-qa` |
 | `/civil-keiken-magazine` | `civil-secondary-exam-writer` `essay-qa` `essay-writer` |
-| `/coconala-order` | `civil-keiken-tensaku-drafter` `civil-keiken-tensaku-qa` `coconala-order-drafter` |
+| `/coconala-order` | `civil-keiken-tensaku-drafter` `civil-keiken-tensaku-qa` `coconala-order-drafter` `tensaku-drafter` `tensaku-qa` |
 | `/coconala-publish` | `coconala-listing-operator` |
 | `/coconala-status` | `coconala-listing-operator` `coconala-order-drafter` `coconala-traffic-analyst` |
 | `/code-audit` | `code-audit-verifier` |
@@ -160,7 +160,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 ## エージェント一覧
 
 <!-- generated:agents:start（npm run build-capability-index が書く。手で直さない） -->
-エージェント 69 体（`.claude/agents/*.md` の frontmatter から生成。「呼び出すスキル」はスキルの本文に名前が出るもの）。
+エージェント 71 体（`.claude/agents/*.md` の frontmatter から生成。「呼び出すスキル」はスキルの本文に名前が出るもの）。
 
 | エージェント | 役割 | 対象 | 種別 | model | 領域 | 説明 | 呼び出すスキル |
 |---|---|---|---|---|---|---|---|
@@ -222,6 +222,8 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 | `standards-table-qa` | 照合 | standards-table | 監査のみ | sonnet | site | 組み直した共通仕様書の表を原本ページ画像と1セルずつ照合し、承認・差し戻しを決める Evaluator。表は直さない。 | `/standards-table-rebuild` |
 | `standards-table-writer` | 制作 | standards-table | 編集可 | sonnet | site | 共通仕様書の版面の表を、原本ページ画像と照合して表の JSON に組み直す Generator。照合・承認は standards-table-qa。 | `/standards-table-rebuild` |
 | `svg-figure-auditor` | 採点 | svg-figure | 監査のみ | sonnet | site | site・note の SVG 図版を概念・本文整合・可読性・キャンバスで監査する Evaluator。修正は rewriter / fitter。 | `/check-mdx` `/note-prepublish-review` |
+| `tensaku-drafter` | 制作 | tensaku | 編集可 | sonnet | product | 総監・建設部門・主任技士の添削・診断の下書きをプロファイルに従って作る Generator。送信は担当外。Use when 添削の下書きを作る（資格を引数で渡す）。 | `/coconala-order` |
+| `tensaku-qa` | 採点 | tensaku | 監査のみ | sonnet | product | 総監・建設部門・主任技士の添削・診断の下書きを機械ゲートと5軸で採点する Evaluator。修正はしない。Use when 添削の下書きを採点する。 | `/coconala-order` |
 | `textbook-qa` | 照合 | textbook | 監査のみ | sonnet | site | 土木 textbook を教科書 PDF 原典と照合する Verifier（網羅率・図・視覚）。修正はしない。校正は article-proofreader。 | `/civil-figure-rework` `/improve-article` `/pdf-to-mdx` |
 | `todo-planner` | 企画・計画 | weekly-plan | 編集可 | sonnet | plan | backlog・計画・git 実績から週次計画を更新し、月初に月間タスクを選ぶ Generator。Use when [/plan-weekly, 週次計画]. | `/a8-report` `/plan-weekly` `/weekly-review` |
 | `video-content-qa` | 採点 | video | 監査のみ | sonnet | sns | 動画パックを6軸と BLOCK ゲートで採点する Evaluator（audit-only）。 | `/create-pop-image` `/video-content` |

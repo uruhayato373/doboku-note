@@ -993,6 +993,16 @@
       "reason": "essay-qa（4 資格をプロファイルで切り替える共通の採点役）と pe-secondary-exam-qa（建設部門・6 軸と予想モード）。建設部門は採点軸が違うため別のまま。essay-writer と同じく本番で一度動いてから統合を判断する（DN-1242・DN-0798）"
     },
     {
+      "role": "writer",
+      "target": "tensaku",
+      "reason": "tensaku-drafter（総監・建設部門・主任技士をプロファイルで切り替える添削・診断の下書き）と civil-keiken-tensaku-drafter（土木の施工経験記述。返信文・骨子・解答欄の字数ゲートを持つ）。土木は専用ゲートと実運用があるため統合せず、tensaku の civil-keiken プロファイルは既存を指す（DN-1329）"
+    },
+    {
+      "role": "qa",
+      "target": "tensaku",
+      "reason": "tensaku-qa（総監・建設部門・主任技士の下書きを check-tensaku-draft と 5 軸で採点）と civil-keiken-tensaku-qa（土木の返信文を check-tensaku-reply と 5 軸で採点）。採点軸と機械ゲートが違うため別のまま（DN-1329）"
+    },
+    {
       "role": "qa",
       "target": "video",
       "reason": "video-content-qa はレンダリング前のパック、video-review はレンダリング後・承認前の完成動画"
