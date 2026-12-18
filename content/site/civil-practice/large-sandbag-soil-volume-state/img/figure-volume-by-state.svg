@@ -1,0 +1,35 @@
+<!-- authored 2026-12-18 doboku-note 自作。同じ土の体積が3状態で変わる比と、1袋のほぐし1m3が地山で約0.83m3になることを高さで読む。標準値の例で、実在の工事の図ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ土の体積を並べた図。締固め後0.90、地山1.00、ほぐし1.20。ほぐした1m3は地山では約0.83m3に当たる。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ln { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <path class="ln" d="M20,320H380"/>
+  <rect class="pos" x="40" y="140" width="90" height="180"/>
+  <rect class="brand" x="155" y="120" width="90" height="200"/>
+  <rect class="warn" x="270" y="80" width="90" height="240"/>
+  <text class="t12 b c" x="85" y="132">0.90</text><text class="t12 b c" x="200" y="112">1.00</text><text class="t12 b c" x="315" y="72">1.20</text>
+  <text class="t12 c" x="85" y="342">締固め後</text><text class="t12 c" x="200" y="342">地山</text><text class="t12 c" x="315" y="342">ほぐし</text>
+  <text class="m c" x="85" y="360">C = 0.90</text><text class="m c" x="200" y="360">基準の 1.00</text><text class="m c" x="315" y="360">L = 1.20</text>
+  <text class="m c" x="200" y="388">砂質土の標準値の例（粘性土の L は別）</text>
+  <rect class="warn" x="10" y="404" width="185" height="86" rx="8"/>
+  <text class="t12 b c" x="102" y="428">1袋に詰める量</text>
+  <text class="t12 c" x="102" y="450">ほぐし 1.00 m³</text>
+  <text class="c" x="102" y="470">これが標準の中詰め</text>
+  <rect class="pos" x="205" y="404" width="185" height="86" rx="8"/>
+  <text class="t12 b c" x="297" y="428">地山で数えると</text>
+  <text class="t12 c" x="297" y="450">1.00 ÷ 1.20 ≒ 0.83 m³</text>
+  <text class="c" x="297" y="470">運搬・残土処分はこの量</text>
+</svg>
