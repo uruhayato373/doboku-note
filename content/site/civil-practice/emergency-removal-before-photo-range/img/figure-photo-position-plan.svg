@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="崩土のある市道の平面図。起点と終点にポール、5 か所の撮影位置と向きが矢印で書かれ、写真番号と結ばれている">
+  <!-- authored 2026-12-18 doboku-note 自作。崩土のある市道の平面図に、起点・終点・ポールと撮影位置・向きを書き込む例（実在の図面ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .pole { fill: #1a3a5c; stroke: #1a3a5c; stroke-width: 1; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="road" x="150" y="70" width="100" height="300"/>
+  <polygon class="bad" points="200,172 250,172 250,290 200,290"/>
+  <text class="t12" x="225" y="236" text-anchor="middle">崩土</text>
+  <circle class="pole" cx="175" cy="150" r="5"/>
+  <circle class="pole" cx="175" cy="203" r="5"/>
+  <circle class="pole" cx="175" cy="257" r="5"/>
+  <circle class="pole" cx="175" cy="310" r="5"/>
+  <text class="t12 b" x="262" y="154" text-anchor="start">起点</text>
+  <text class="t12 b" x="262" y="314" text-anchor="start">終点</text>
+  <circle class="brand" cx="40" cy="150" r="10"/>
+  <text class="t12 b" x="40" y="154" text-anchor="middle">2</text>
+  <path class="dim" d="M54,150H162" marker-end="url(#a)"/>
+  <circle class="brand" cx="40" cy="230" r="10"/>
+  <text class="t12 b" x="40" y="234" text-anchor="middle">3</text>
+  <path class="dim" d="M54,230H190" marker-end="url(#a)"/>
+  <circle class="brand" cx="40" cy="310" r="10"/>
+  <text class="t12 b" x="40" y="314" text-anchor="middle">4</text>
+  <path class="dim" d="M54,310H162" marker-end="url(#a)"/>
+  <circle class="brand" cx="200" cy="22" r="10"/>
+  <text class="t12 b" x="200" y="26" text-anchor="middle">5</text>
+  <path class="dim" d="M200,35V64" marker-end="url(#a)"/>
+  <circle class="brand" cx="200" cy="472" r="10"/>
+  <text class="t12 b" x="200" y="476" text-anchor="middle">1</text>
+  <path class="dim" d="M200,460V382" marker-end="url(#a)"/>
+  <path class="dim" d="M340,60V22" marker-end="url(#a)"/>
+  <text class="t12" x="340" y="78" text-anchor="middle">北</text>
+  <text class="m" x="262" y="350" text-anchor="start">1 全景（手前）</text>
+  <text class="m" x="262" y="366" text-anchor="start">2 起点</text>
+  <text class="m" x="262" y="382" text-anchor="start">3 崩土</text>
+  <text class="m" x="262" y="398" text-anchor="start">4 終点</text>
+  <text class="m" x="262" y="414" text-anchor="start">5 全景（奥）</text>
+  <circle class="pole" cx="26" cy="400" r="5"/>
+  <text class="m" x="40" y="404" text-anchor="start">ポール 4 本</text>
+  <text class="m" x="20" y="430" text-anchor="start">矢印は撮る向き</text>
+  <text class="m" x="20" y="452" text-anchor="start">自作の例・縮尺なし</text>
+</svg>

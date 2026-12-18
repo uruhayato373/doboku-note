@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="道路の横断図。全幅員 5.0 m のうち、路肩側 2.5 m が崩れ、交通できる幅員が 2.5 m と示されている">
+  <!-- authored 2026-12-18 doboku-note 自作。道路の横断面で全幅員・欠け口幅・残存幅員を寸法線で区別する例（実在の道路ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .pole { fill: #1a3a5c; stroke: #1a3a5c; stroke-width: 1; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <path class="dim" d="M50,196V140"/>
+  <path class="dim" d="M350,196V140"/>
+  <path class="dim" d="M50,150H350"/>
+  <text class="t12 b" x="200" y="136" text-anchor="middle">全幅員 5.0 m（路肩から路肩）</text>
+  <rect class="road" x="50" y="200" width="150" height="50"/>
+  <text class="t12" x="125" y="230" text-anchor="middle">交通できる</text>
+  <rect x="200" y="200" width="150" height="50" fill="none" stroke="#b22234" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text class="m" x="275" y="230" text-anchor="middle">欠けた部分</text>
+  <polygon class="bad" points="210,252 345,252 345,280 210,280"/>
+  <text class="t12" x="277" y="271" text-anchor="middle">崩土</text>
+  <path class="dim" d="M50,300H350"/>
+  <path class="dim" d="M50,290V310"/>
+  <path class="dim" d="M200,290V310"/>
+  <path class="dim" d="M350,290V310"/>
+  <text class="t12 b" x="125" y="328" text-anchor="middle">残存幅員 2.5 m</text>
+  <text class="t12 b" x="275" y="328" text-anchor="middle">欠け口幅 2.5 m</text>
+  <rect class="warn" x="20" y="365" width="360" height="110" rx="8"/>
+  <text class="t12 b" x="34" y="388" text-anchor="start">この例の読み方</text>
+  <text class="m" x="34" y="410" text-anchor="start">要綱は、その他の道路の交通できる幅を</text>
+  <text class="m" x="34" y="427" text-anchor="start">3 m 以上と定める。この例の 2.5 m は足りない</text>
+  <text class="m" x="34" y="444" text-anchor="start">欠け口と残存の端にポールを立てて撮る</text>
+  <text class="m" x="34" y="461" text-anchor="start">数値は自作の例（実在の道路ではない）</text>
+</svg>
