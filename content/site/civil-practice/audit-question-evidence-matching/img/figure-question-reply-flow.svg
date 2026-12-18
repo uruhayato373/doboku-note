@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="質問を受け取り、番号を振り、書類を結び、見つからない行は空欄で残し、突合したうえで、当日答える行と持ち帰る行に分け、持ち帰りは後日提出する流れの図。担当と確認者を色で分けた自作の図">
+  <!-- authored 2026-12-18 doboku-note 自作。質問ごとに答えと証拠書類を結ぶ一覧と流れの例。様式は自作の例で、国や団体が定めた様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .ar { stroke: #555; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+  </defs>
+  <rect class="brand" x="30" y="12" width="340" height="40" rx="6"/>
+  <text class="b" x="200" y="37" text-anchor="middle" style="font-size:13px">質問の一覧を受け取る</text>
+  <path class="ar" d="M200 52 V66" marker-end="url(#ak)"/>
+  <rect class="brand" x="30" y="68" width="340" height="40" rx="6"/>
+  <text class="b" x="200" y="93" text-anchor="middle" style="font-size:13px">原文のまま写し、番号を振る</text>
+  <path class="ar" d="M200 108 V122" marker-end="url(#ak)"/>
+  <rect class="brand" x="30" y="124" width="340" height="40" rx="6"/>
+  <text class="b" x="200" y="149" text-anchor="middle" style="font-size:13px">書類を探し、番号の横に結ぶ</text>
+  <path class="ar" d="M200 164 V178" marker-end="url(#ak)"/>
+  <rect class="brand" x="30" y="180" width="340" height="40" rx="6"/>
+  <text class="b" x="200" y="205" text-anchor="middle" style="font-size:13px">見つからない行は空欄で残す</text>
+  <path class="ar" d="M200 220 V234" marker-end="url(#ak)"/>
+  <rect class="pos" x="30" y="236" width="340" height="40" rx="6"/>
+  <text class="b" x="200" y="261" text-anchor="middle" style="font-size:13px">実績報告・交付決定の書類と照らす</text>
+  <path class="ar" d="M200 276 V290 H110 V306" marker-end="url(#ak)"/>
+  <path class="ar" d="M200 290 H290 V306" marker-end="url(#ak)"/>
+  <rect class="brand" x="30" y="310" width="160" height="50" rx="6"/>
+  <text class="b" x="110" y="331" text-anchor="middle">当日に答える</text>
+  <text class="l" x="110" y="348" text-anchor="middle">状態を回答済みにする</text>
+  <rect class="brand" x="210" y="310" width="160" height="50" rx="6"/>
+  <text class="b" x="290" y="331" text-anchor="middle">持ち帰る</text>
+  <text class="l" x="290" y="348" text-anchor="middle">状態を持ち帰りにする</text>
+  <path class="ar" d="M290 360 V380" marker-end="url(#ak)"/>
+  <rect class="brand" x="210" y="384" width="160" height="40" rx="6"/>
+  <text class="b" x="290" y="409" text-anchor="middle">後日、書類を提出する</text>
+  <rect class="brand" x="20" y="448" width="14" height="14" rx="3"/>
+  <text x="42" y="459">担当者の作業</text>
+  <rect class="pos" x="150" y="448" width="14" height="14" rx="3"/>
+  <text x="172" y="459">確認者の作業</text>
+  <text class="l" x="20" y="488">自作の流れの例。団体の手順ではない</text>
+</svg>

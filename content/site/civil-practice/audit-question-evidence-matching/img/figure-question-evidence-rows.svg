@@ -1,0 +1,62 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="質問番号、質問の要旨、答え、証拠書類、保管場所、状態の六つを一行に結ぶ一覧の例。用意済み、持ち帰り、未了の三つの行を並べた自作の図">
+  <!-- authored 2026-12-18 doboku-note 自作。質問ごとに答えと証拠書類を結ぶ一覧と流れの例。様式は自作の例で、国や団体が定めた様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .ar { stroke: #555; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+  </defs>
+  <rect class="pos" x="20" y="12" width="360" height="116" rx="6"/>
+  <text class="l" x="32" y="33">質問番号</text>
+  <text class="b" x="104" y="33">Q1</text>
+  <text class="l" x="32" y="50">質問の要旨</text>
+  <text x="104" y="50">擁壁の出来形の根拠は何か</text>
+  <text class="l" x="32" y="67">答え</text>
+  <text x="104" y="67">出来形の測定値は規格値内</text>
+  <text class="l" x="32" y="84">証拠書類</text>
+  <text x="104" y="84">出来形管理図表（第2綴り）</text>
+  <text class="l" x="32" y="101">保管場所</text>
+  <text x="104" y="101">工事ファイル 3 番</text>
+  <text class="l" x="32" y="118">状態</text>
+  <text class="b" x="104" y="118">用意済み</text>
+  <rect class="warn" x="20" y="140" width="360" height="116" rx="6"/>
+  <text class="l" x="32" y="161">質問番号</text>
+  <text class="b" x="104" y="161">Q2</text>
+  <text class="l" x="32" y="178">質問の要旨</text>
+  <text x="104" y="178">変更契約の経緯は</text>
+  <text class="l" x="32" y="195">答え</text>
+  <text x="104" y="195">経緯は当日説明し、書類は後日</text>
+  <text class="l" x="32" y="212">証拠書類</text>
+  <text x="104" y="212">変更契約書・協議簿</text>
+  <text class="l" x="32" y="229">保管場所</text>
+  <text x="104" y="229">契約担当課の保管庫</text>
+  <text class="l" x="32" y="246">状態</text>
+  <text class="b" x="104" y="246">持ち帰り</text>
+  <rect class="dng" x="20" y="268" width="360" height="116" rx="6"/>
+  <text class="l" x="32" y="289">質問番号</text>
+  <text class="b" x="104" y="289">Q3</text>
+  <text class="l" x="32" y="306">質問の要旨</text>
+  <text x="104" y="306">立会の記録はあるか</text>
+  <text class="l" x="32" y="323">答え</text>
+  <text x="104" y="323">（空欄。推測で書かない）</text>
+  <text class="l" x="32" y="340">証拠書類</text>
+  <text x="104" y="340">（空欄）</text>
+  <text class="l" x="32" y="357">保管場所</text>
+  <text x="104" y="357">（探している途中）</text>
+  <text class="l" x="32" y="374">状態</text>
+  <text class="b" x="104" y="374">未了</text>
+  <rect class="pos" x="20" y="404" width="14" height="14" rx="3"/>
+  <text x="42" y="415">用意済み: 答えに書類を結べた</text>
+  <rect class="warn" x="20" y="428" width="14" height="14" rx="3"/>
+  <text x="42" y="439">持ち帰り: 後日の提出で結ぶ</text>
+  <rect class="dng" x="20" y="452" width="14" height="14" rx="3"/>
+  <text x="42" y="463">未了: 書類が見つからない</text>
+  <text class="l" x="20" y="488">自作の例。実在の工事・様式ではない</text>
+</svg>
