@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="水防の記録・報告・通報・引継ぎ一覧を、根拠の強さで色分けして並べた図。決壊の通報は水防法第25条、水防記録は手引き14.1の推奨、引継ぎ一覧は自作の例、水防報告は水防法第47条に基づく。">
+  <!-- authored 2026-12-18 doboku-note 自作。論点は、水防の記録・報告・通報・引継ぎ一覧が、法の条文・国の手引き・自作のどれに基づくかの仕分け。実例の帳票や写真は含まない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .law { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .rec { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .own { fill: #f5f5f5; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .sf { fill: #ffffff; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect class="law" x="10" y="14" width="380" height="72" rx="6"/>
+  <text class="b" x="22" y="36" text-anchor="start">決壊の通報（活動中）</text>
+  <text x="22" y="56" text-anchor="start">水防法第25条</text>
+  <text class="m" x="22" y="74" text-anchor="start">直ちに関係都道府県知事その他の関係者へ</text>
+  <rect class="rec" x="10" y="108" width="380" height="72" rx="6"/>
+  <text class="b" x="22" y="130" text-anchor="start">水防記録（出動後に保管）</text>
+  <text x="22" y="150" text-anchor="start">手引き14.1　17項目【推奨】</text>
+  <text class="m" x="22" y="168" text-anchor="start">水防管理者が作成し、団体で保管する</text>
+  <path d="M200,180V204" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <text class="m" x="212" y="196" text-anchor="start">抜粋して作る</text>
+  <rect class="own" x="10" y="206" width="380" height="72" rx="6"/>
+  <text class="b" x="22" y="228" text-anchor="start">引継ぎ一覧（翌朝）</text>
+  <text x="22" y="248" text-anchor="start">自作の例　国の様式ではない</text>
+  <text class="m" x="22" y="266" text-anchor="start">時刻順に並べて次の班へ渡す</text>
+  <rect class="law" x="10" y="300" width="380" height="72" rx="6"/>
+  <text class="b" x="22" y="322" text-anchor="start">水防報告（活動の終結後）</text>
+  <text x="22" y="342" text-anchor="start">水防法第47条・手引き14.2【必須】</text>
+  <text class="m" x="22" y="360" text-anchor="start">様式と期限は自団体の水防計画で確かめる</text>
+  <rect class="sf" x="10" y="394" width="380" height="96" rx="6"/>
+  <rect class="law" x="24" y="408" width="22" height="14" rx="3"/>
+  <text x="56" y="419" text-anchor="start">法に基づく：水防法の条文が定める</text>
+  <rect class="rec" x="24" y="432" width="22" height="14" rx="3"/>
+  <text x="56" y="443" text-anchor="start">手引きの推奨：国の手引きの【推奨】</text>
+  <rect class="own" x="24" y="456" width="22" height="14" rx="3"/>
+  <text x="56" y="467" text-anchor="start">自作：この記事の例（国の様式ではない）</text>
+</svg>
