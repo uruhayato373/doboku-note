@@ -16120,6 +16120,24 @@
         "ref": "tests/pe-construction-roadmap.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1201",
+      "at": "2026-12-18",
+      "task": "悩みのハブ「技術士を取って給料を上げたい人の地図」を、資格トップと食い合わない形で作る",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "2026-12-18 に本番に出た（main 1c70a6264）。同日、運営者が資格トップとは別のテーマのままでよいと決めた（demand-map に記録）。EXP-080 は開始済み",
+      "verification": null,
+      "commit": "5c26677fca88",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2027-03-01 に EXP-080 の公開後56日の回遊と、資格トップの表示・クリックが落ちていないかを測ったとき"
+      }
     }
   ]
 }
