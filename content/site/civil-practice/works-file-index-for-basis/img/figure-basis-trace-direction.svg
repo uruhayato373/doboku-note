@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計数量から出来形数量、管理資料、写真へ順にたどる関係図。索引の行から出発して、出来形の資料、出来形数量、変更後の設計図書、当初の設計図書へ、矢印の向きに根拠を引く。">
+<!-- authored 2026-12-18 doboku-note 自作。共通仕様書 1-1-1-2・3-1-1-5・3-1-1-7、約款 第19条の関係を再構成。国が定めた図ではない -->
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#1a3a5c}
+.e{text-anchor:end}
+.bx{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.wr{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.ps{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ar{stroke:#2e6da4;stroke-width:2;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+</defs>
+<text class="s" x="20" y="22">矢印は、数字から根拠の資料を引く向き</text>
+<rect class="bx" x="20" y="36" width="360" height="62" rx="6"/>
+<text class="b" x="34" y="58">設計図書（当初）</text>
+<text class="s e" x="366" y="58">根拠の出発点</text>
+<text class="s" x="34" y="78">契約図面・数量総括表・特記仕様書</text>
+<line class="ar" x1="200" y1="150" x2="200" y2="102" marker-end="url(#ah)"/>
+<rect class="wr" x="20" y="150" width="360" height="62" rx="6"/>
+<text class="b" x="34" y="172">変更後の設計図書</text>
+<text class="s e" x="366" y="172">変更があるときだけ</text>
+<text class="s" x="34" y="192">変更の通知・協議の打合せ簿・変更後の総括表</text>
+<line class="ar" x1="200" y1="264" x2="200" y2="216" marker-end="url(#ah)"/>
+<rect class="ps" x="20" y="264" width="360" height="62" rx="6"/>
+<text class="b" x="34" y="286">出来形数量</text>
+<text class="s e" x="366" y="286">設計数量とは別の行</text>
+<text class="s" x="34" y="306">出来形測量から算出した数量</text>
+<line class="ar" x1="200" y1="378" x2="200" y2="330" marker-end="url(#ah)"/>
+<rect class="ps" x="20" y="378" width="360" height="62" rx="6"/>
+<text class="b" x="34" y="400">出来形の裏づけ</text>
+<text class="s e" x="366" y="400">受注者が作る記録</text>
+<text class="s" x="34" y="420">出来形管理資料・写真・段階確認の書面</text>
+<text class="s" x="20" y="468">索引の行は、完成図書の工事管理台帳と同じ名前で</text>
+<text class="s" x="20" y="486">結び、下の裏づけの資料から引き始める</text>
+</svg>
