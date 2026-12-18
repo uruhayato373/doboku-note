@@ -16208,6 +16208,42 @@
       "commit": "0370bd85409c",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1494",
+      "at": "2026-12-18",
+      "task": "A8の再認証後にサイト別の転職成果と収集の復旧を確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "codex",
+      "session": "career-metrics-1218",
+      "outcome": "blocked",
+      "note": "対象サイトの再認証と照合は成功。前月・当月の収集結果を次の週次で確認する",
+      "verification": null,
+      "commit": "4ac96b000c9b",
+      "changes": {
+        "待ち": "観測",
+        "再開": "再認証後、週次のA8取得と検算が終わったとき（確認 2026-12-19）"
+      }
+    },
+    {
+      "id": "DN-1495",
+      "at": "2026-12-18",
+      "task": "転職広告の実リンク別計測を本番のGA4とASPで照合し、未帰属を減らす",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "codex",
+      "session": "career-metrics-1218",
+      "outcome": "blocked",
+      "note": "反映前の旧イベントにASP名を付けず、反映後の実データを待つ",
+      "verification": null,
+      "commit": "4ac96b000c9b",
+      "changes": {
+        "待ち": "観測",
+        "再開": "広告計測変更の本番反映後にGA4の取得が2回揃ったとき（確認 2026-12-28）"
+      }
     }
   ]
 }
