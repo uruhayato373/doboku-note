@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="処置要求から要領の改正、地方公共団体への助言、自団体の発注までを時系列で並べた年表。検査院、国の措置、自団体の発注の三列で読む。">
+<!-- authored 2026-12-18 doboku-note 自作の年表。日付は会計検査院の令和5年度・令和6年度決算検査報告の記載を整理したもの。自団体の発注の列は例 -->
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}.c{text-anchor:middle}.e{text-anchor:end}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.dng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+</defs>
+<rect class="brand" x="52" y="12" width="96" height="28" rx="6"/><text class="b s c" text-anchor="middle" x="100" y="30">検査院</text>
+<rect class="pos" x="156" y="12" width="104" height="28" rx="6"/><text class="b s c" text-anchor="middle" x="208" y="30">国の措置</text>
+<rect class="warn" x="268" y="12" width="98" height="28" rx="6"/><text class="b s c" text-anchor="middle" x="317" y="30">自団体の発注</text>
+<path class="ln" d="M30,52V478" marker-end="url(#ak)"/>
+<text class="s m" x="4" y="66">年月</text>
+<text class="s b" x="4" y="104">R6.10</text>
+<rect class="brand" x="52" y="70" width="96" height="66" rx="6"/>
+<text class="s" x="58" y="88">処置要求</text><text class="s" x="58" y="103">10月8日付</text><text class="s m" x="58" y="120">国土交通大臣宛て</text>
+<rect class="pos" x="156" y="70" width="104" height="66" rx="6"/>
+<text class="s" x="162" y="88">一覧表を作成</text><text class="s" x="162" y="103">チェックリスト</text><text class="s" x="162" y="118">を作成</text>
+<text class="s b" x="4" y="204">R7.3</text>
+<rect class="pos" x="156" y="160" width="104" height="82" rx="6"/>
+<text class="s" x="162" y="178">要領を改正</text><text class="s" x="162" y="193">一覧表・チェ</text><text class="s" x="162" y="208">ックリストを</text><text class="s" x="162" y="223">更新</text>
+<text class="s b" x="4" y="290">R7.5</text>
+<rect class="pos" x="156" y="258" width="104" height="66" rx="6"/>
+<text class="s" x="162" y="276">地方公共団体</text><text class="s" x="162" y="291">へ助言（この</text><text class="s" x="162" y="306">月までに）</text>
+<text class="s b" x="4" y="372">以後</text>
+<rect class="warn" x="268" y="340" width="98" height="66" rx="6"/>
+<text class="s" x="274" y="358">公告日</text><text class="s" x="274" y="373">契約日</text><text class="s m" x="274" y="394">例：R7.6公告</text>
+<rect class="brand" x="52" y="340" width="96" height="66" rx="6"/>
+<text class="s" x="58" y="358">結果の報告</text><text class="s" x="58" y="373">（令和6年度</text><text class="s" x="58" y="388">決算検査報告）</text>
+<rect class="sf" x="12" y="420" width="354" height="68" rx="8"/>
+<text class="b s" x="22" y="438">読み方</text>
+<text class="s" x="22" y="455">国の措置の日付と、自団体の発注日を並べる。</text>
+<text class="s" x="22" y="470">どの版の要領で積算したかは、設計書で確かめる。</text>
+<text class="s m" x="22" y="483">自団体の列は設問用の例で、実在の発注ではない</text>
+</svg>

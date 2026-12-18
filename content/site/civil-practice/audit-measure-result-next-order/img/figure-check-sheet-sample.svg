@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="措置の種類ごとに、確認した資料と日付を記入する確認表の例。自作の様式で、国や団体の定めた様式ではない。">
+<!-- authored 2026-12-18 doboku-note 自作の確認表の例。国や団体の定めた様式ではない -->
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}.c{text-anchor:middle}.e{text-anchor:end}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.dng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+</defs>
+<rect class="warn" x="12" y="12" width="354" height="40" rx="8"/>
+<text class="b s" x="22" y="30">自作の例　国や団体の定めた様式ではない</text>
+<text class="s m" x="22" y="45">項目と保存年限は、団体の規程で決める</text>
+<rect class="sf" x="12" y="66" width="354" height="26" rx="6"/>
+<text class="b s" x="20" y="83">措置</text><text class="b s" x="104" y="83">確認する資料</text><text class="b s" x="236" y="83">確認日</text><text class="b s" x="300" y="83">結果</text>
+<rect class="wh" x="12" y="100" width="354" height="92" rx="6"/>
+<text class="b s" x="20" y="120">要領への反映</text>
+<text class="s" x="104" y="120">設計書の積算要領</text><text class="s" x="104" y="135">の名称・版・節</text>
+<text class="s m" x="236" y="120">年 月 日</text>
+<rect class="pos" x="298" y="106" width="60" height="22" rx="4"/><text class="s c" text-anchor="middle" x="328" y="121">確認済</text>
+<text class="s m" x="20" y="170">適用の基準日は要領で確かめる</text>
+<rect class="wh" x="12" y="200" width="354" height="92" rx="6"/>
+<text class="b s" x="20" y="220">チェックリスト</text>
+<text class="s" x="104" y="220">公開先と版</text>
+<text class="s m" x="236" y="220">年 月 日</text>
+<rect class="warn" x="298" y="206" width="60" height="22" rx="4"/><text class="s c" text-anchor="middle" x="328" y="221">未確認</text>
+<text class="s m" x="20" y="270">公開先が不明なら未確認と書く</text>
+<rect class="wh" x="12" y="300" width="354" height="92" rx="6"/>
+<text class="b s" x="20" y="320">周知・助言</text>
+<text class="s" x="104" y="320">自団体が受けた</text><text class="s" x="104" y="335">事務連絡の記録</text>
+<text class="s m" x="236" y="320">年 月 日</text>
+<rect class="dng" x="298" y="306" width="60" height="22" rx="4"/><text class="s c" text-anchor="middle" x="328" y="321">届かず</text>
+<text class="s m" x="20" y="370">受信の記録が無ければ、そう書く</text>
+<rect class="sf" x="12" y="406" width="354" height="82" rx="8"/>
+<text class="b s" x="22" y="425">結果の欄は三つに分ける</text>
+<text class="s" x="22" y="442">確認済　資料を開いて日付と版を確かめた</text>
+<text class="s" x="22" y="457">未確認　確かめる資料が見つからない</text>
+<text class="s" x="22" y="472">届かず　団体の記録に受信が無い</text>
+</svg>

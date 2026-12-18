@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="改正前後の積算要領で、類似手法の項が消え、点在する工事の節が加わったことを示す対照図。">
+<!-- authored 2026-12-18 doboku-note 自作の対照図。国土交通省のICT活用工事 土工積算要領の二つの版を開いて項目名だけを整理したもの。条文は写していない -->
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}.c{text-anchor:middle}.e{text-anchor:end}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.dng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+</defs>
+<rect class="sf" x="12" y="12" width="172" height="52" rx="6"/>
+<text class="b s" x="20" y="30">令和6年3月31日まで</text><text class="b s" x="20" y="46">適用と掲載の版</text><text class="s m" x="20" y="59">土工積算要領</text>
+<rect class="brand" x="194" y="12" width="172" height="52" rx="6"/>
+<text class="b s" x="202" y="30">令和8年3月31日まで</text><text class="b s" x="202" y="46">適用と掲載の版</text><text class="s m" x="202" y="59">土工積算要領</text>
+<text class="s b" x="12" y="88">4(1) 補正の対象の手法</text>
+<rect class="wh" x="12" y="96" width="172" height="40" rx="6"/><text class="s" x="20" y="114">対象の手法は</text><text class="s" x="20" y="129">1)〜4)の4種</text>
+<rect class="wh" x="194" y="96" width="172" height="40" rx="6"/><text class="s" x="202" y="114">対象の手法は</text><text class="s" x="202" y="129">1)〜4)の4種</text>
+<rect class="dng" x="12" y="214" width="172" height="62" rx="6"/>
+<text class="s" x="20" y="236">「類似するその他の</text><text class="s" x="20" y="251">3次元計測技術」</text><text class="b s" x="20" y="268">の項がある</text>
+<rect class="sf" x="194" y="214" width="172" height="62" rx="6" stroke-dasharray="4 3"/>
+<text class="s m" x="202" y="236">この項は見当たらない</text><text class="b s" x="202" y="260">削除</text>
+<rect class="sf" x="12" y="290" width="172" height="62" rx="6" stroke-dasharray="4 3"/>
+<text class="s m" x="20" y="312">点在する工事の節は</text><text class="s m" x="20" y="327">見当たらない</text>
+<rect class="pos" x="194" y="290" width="172" height="62" rx="6"/>
+<text class="s" x="202" y="312">5「施工箇所が点在</text><text class="s" x="202" y="327">する工事の積算」</text><text class="b s" x="202" y="344">追加</text>
+<text class="s b" x="12" y="378">凡例</text>
+<rect class="pos" x="12" y="388" width="14" height="14" rx="3"/><text class="s" x="32" y="400">追加</text>
+<rect class="dng" x="82" y="388" width="14" height="14" rx="3"/><text class="s" x="102" y="400">削除された項（左は旧版の姿）</text>
+<rect class="wh" x="12" y="410" width="14" height="14" rx="3"/><text class="s" x="32" y="422">同じ</text>
+<rect class="warn" x="12" y="436" width="354" height="52" rx="8"/>
+<text class="s" x="22" y="454">間の版（令和7年3月31日まで適用と掲載）は、</text>
+<text class="s" x="22" y="469">この図では開いていない。令和7年3月の改正が</text>
+<text class="s" x="22" y="482">どの版に入ったかは、一覧のページで確かめる</text>
+</svg>
