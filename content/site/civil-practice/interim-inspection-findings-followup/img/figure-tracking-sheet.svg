@@ -11,7 +11,7 @@
       .sep { stroke: #d7d7d7; stroke-width: 1; fill: none; }
     </style>
   </defs>
-  <rect class="warn" x="20" y="12" width="360" height="140" rx="6"/>
+  <rect class="warn" x="20" y="12" width="360" height="145" rx="6"/>
   <circle cx="38" cy="32" r="7" fill="#d4a017"/>
   <text class="b" x="54" y="37">所見 1　任意</text>
   <path class="sep" d="M30,46H370"/>
@@ -20,7 +20,7 @@
   <text class="l" x="34" y="106">対応</text><text x="92" y="106">養生を見直し日報に記録</text>
   <text class="l" x="34" y="126">確認日</text><text x="92" y="126">3月12日（例）</text>
   <text class="l" x="34" y="146">再確認</text><text x="92" y="146">対象外</text>
-  <rect class="dng" x="20" y="160" width="360" height="140" rx="6"/>
+  <rect class="dng" x="20" y="160" width="360" height="145" rx="6"/>
   <polygon points="38,174 46,184 38,194 30,184" fill="#b22234"/>
   <text class="b" x="54" y="189">所見 2　義務かどうかを確認</text>
   <path class="sep" d="M30,198H370"/>
@@ -29,7 +29,7 @@
   <text class="l" x="34" y="258">対応</text><text x="92" y="258">監督員の書面で区分を確認</text>
   <text class="l" x="34" y="278">確認日</text><text x="92" y="278">3月15日（例）</text>
   <text class="l" x="34" y="298">再確認</text><text x="92" y="298">対象（出来形を再確認）</text>
-  <rect class="dng" x="20" y="308" width="360" height="140" rx="6"/>
+  <rect class="dng" x="20" y="308" width="360" height="145" rx="6"/>
   <polygon points="38,322 46,332 38,342 30,332" fill="#b22234"/>
   <text class="b" x="54" y="337">所見 3　義務</text>
   <path class="sep" d="M30,346H370"/>
