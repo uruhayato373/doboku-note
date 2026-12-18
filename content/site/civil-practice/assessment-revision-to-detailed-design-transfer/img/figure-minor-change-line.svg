@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="決定工事費に対する増減額の上限を示すグラフ。決定工事費1,000万円までは300万円以内、約3,300万円までは決定工事費の3割、それを超えると1,000万円が上限になる。800万円の箇所の例を点で示す。要綱の本文を自作で図にした例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#222;font-size:12px}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:4 3;fill:none}
+.p{stroke:#2e6da4;stroke-width:3;fill:none}
+</style></defs>
+<text x="14" y="50" text-anchor="start">増減額の上限（万円）</text>
+<line class="g" x1="70" y1="100" x2="360" y2="100"/>
+<line class="g" x1="70" y1="310" x2="360" y2="310"/>
+<line class="a" x1="70" y1="70" x2="70" y2="400"/>
+<line class="a" x1="70" y1="400" x2="366" y2="400"/>
+<text x="64" y="104" text-anchor="end">1,000</text>
+<text x="64" y="314" text-anchor="end">300</text>
+<text x="64" y="404" text-anchor="end">0</text>
+<polyline class="p" points="70,310 142,310 312,100 360,100"/>
+<text class="b" x="116" y="298" text-anchor="middle">300万円以内</text>
+<text class="b" x="200" y="262" text-anchor="start">決定工事費の3割</text>
+<text class="b" x="366" y="88" text-anchor="end">1,000万円が上限</text>
+<line class="g" x1="128" y1="310" x2="128" y2="400"/>
+<circle cx="128" cy="310" r="5" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="70" y="418" text-anchor="middle">0</text>
+<text x="142" y="418" text-anchor="middle">1,000</text>
+<text x="312" y="418" text-anchor="middle">約3,300</text>
+<text x="128" y="438" text-anchor="middle">例：決定額 800万円</text>
+<text x="215" y="460" text-anchor="middle">決定工事費（万円）</text>
+<text x="14" y="484" text-anchor="start">昭和 31 年の要綱の本文を、自作で図にした例</text>
+</svg>

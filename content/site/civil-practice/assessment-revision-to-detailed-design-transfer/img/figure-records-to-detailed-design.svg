@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="査定の朱書き・付箋・決定設計書が、実施設計書の事業費の総額、数量・工種・条件、単価・歩掛・図面に対応づけられる流れ図。自作の図で、様式は国の定めではない">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.n{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5}
+</style>
+<marker id="ar" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#555"/></marker></defs>
+<text class="b" x="14" y="24" text-anchor="start">査定で残る記録</text>
+<text class="b" x="216" y="24" text-anchor="start">実施設計書で写す先</text>
+<rect class="d" x="14" y="40" width="170" height="90" rx="6"/>
+<text class="b" x="24" y="64" text-anchor="start">朱書き</text>
+<text class="s" x="24" y="86" text-anchor="start">設計書の表紙に</text>
+<text class="s" x="24" y="104" text-anchor="start">決定額が書かれる</text>
+<line class="l" x1="184" y1="85" x2="212" y2="85" marker-end="url(#ar)"/>
+<rect class="d" x="216" y="40" width="170" height="90" rx="6"/>
+<text class="b" x="226" y="64" text-anchor="start">事業費の総額</text>
+<text class="s" x="226" y="86" text-anchor="start">実施設計額と決定額を</text>
+<text class="s" x="226" y="104" text-anchor="start">並べて確かめる</text>
+<rect class="w" x="14" y="150" width="170" height="90" rx="6"/>
+<text class="b" x="24" y="174" text-anchor="start">付箋</text>
+<text class="s" x="24" y="196" text-anchor="start">カットや条件の指示</text>
+<text class="s" x="24" y="214" text-anchor="start">本体とは別に残る</text>
+<line class="l" x1="184" y1="195" x2="212" y2="195" marker-end="url(#ar)"/>
+<rect class="w" x="216" y="150" width="170" height="90" rx="6"/>
+<text class="b" x="226" y="174" text-anchor="start">数量・工種・条件</text>
+<text class="s" x="226" y="196" text-anchor="start">指示を設計の各項目へ</text>
+<text class="s" x="226" y="214" text-anchor="start">1 行ずつ写す</text>
+<rect class="n" x="14" y="260" width="170" height="90" rx="6"/>
+<text class="b" x="24" y="284" text-anchor="start">決定設計書</text>
+<text class="s" x="24" y="306" text-anchor="start">決定の基礎となった</text>
+<text class="s" x="24" y="324" text-anchor="start">設計そのもの</text>
+<line class="l" x1="184" y1="305" x2="212" y2="305" marker-end="url(#ar)"/>
+<rect class="n" x="216" y="260" width="170" height="90" rx="6"/>
+<text class="b" x="226" y="284" text-anchor="start">単価・歩掛・図面</text>
+<text class="s" x="226" y="306" text-anchor="start">査定と同じ考え方で</text>
+<text class="s" x="226" y="324" text-anchor="start">揃える（団体の例）</text>
+<line class="l" x1="301" y1="350" x2="301" y2="378" marker-end="url(#ar)"/>
+<rect class="g" x="14" y="380" width="372" height="64" rx="6"/>
+<text class="b" x="24" y="404" text-anchor="start">修正対照表で突き合わせる</text>
+<text class="s" x="24" y="426" text-anchor="start">3 つの記録と実施設計を 1 行ずつ対にする</text>
+<text class="s" x="14" y="472" text-anchor="start">自作の図です。様式は国の定めではありません</text>
+</svg>
