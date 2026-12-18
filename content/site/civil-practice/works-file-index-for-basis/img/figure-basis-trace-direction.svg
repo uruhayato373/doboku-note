@@ -1,4 +1,4 @@
-<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計数量から出来形数量、管理資料、写真へ順にたどる関係図。索引の行から出発して、出来形の資料、出来形数量、変更後の設計図書、当初の設計図書へ、矢印の向きに根拠を引く。">
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="出来形の裏づけから出来形数量、変更後の設計図書、当初の設計図書へ、数字から根拠へ上る向きにたどる関係図。自作の図。">
 <!-- authored 2026-12-18 doboku-note 自作。共通仕様書 1-1-1-2・3-1-1-5・3-1-1-7、約款 第19条の関係を再構成。国が定めた図ではない -->
 <defs><style>
 text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
@@ -34,5 +34,5 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <text class="s e" x="366" y="400">受注者が作る記録</text>
 <text class="s" x="34" y="420">出来形管理資料・写真・段階確認の書面</text>
 <text class="s" x="20" y="468">索引の行は、完成図書の工事管理台帳と同じ名前で</text>
-<text class="s" x="20" y="486">結び、下の裏づけの資料から引き始める</text>
+<text class="s" x="20" y="486">結び、下の裏づけの資料から引き始める。自作の図</text>
 </svg>
