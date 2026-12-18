@@ -31,6 +31,7 @@ if (argv.includes('--json')) {
   const c = plan.counts;
   console.log(`[note-sync-plan] 公開記事 ${plan.items.length}: 反映済み ${c.synced} / 反映待ち ${c.ready} / 止まっている ${c.blocked}`);
   console.log(`  反映待ちの部品: 本文 ${c.parts.body}・カバー ${c.parts.cover}・タグ ${c.parts.tags}（配布 PDF の取り寄せが要る ${c.pdfPull}）`);
+  console.log(`  添付: 実際に改訂 ${c.assetRevised} / 照合できない（保留・一括再公開の対象にしない） ${c.assetUnverified}`);
   for (const [k, n] of Object.entries(c.blockers)) {
     console.log(`  止まっている: ${BLOCKERS[k].label} ${n} 件 → ${BLOCKERS[k].action}`);
     for (const i of plan.items.filter((x) => x.blocker === k)) console.log(`    ${i.noteId}  ${i.path}${i.abort ? `（${i.abort.at}: ${i.abort.reason}）` : ''}`);

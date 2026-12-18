@@ -18,6 +18,8 @@
 //   node scripts/checks/check-note-republish.mjs --baseline [--since <ref>]
 //       中央state に現ハッシュを記録して in-sync 化。--since 指定時は <ref>..HEAD で変更された記事は
 //       「live=旧本文」なので ref時点の旧ハッシュを記録し drift として残す（正直な初期化）。
+//   node scripts/checks/check-note-republish.mjs --record-asset-parts
+//       記録と手元が一致した記事のアセット部品（label→ハッシュ）を assetParts に書き足す。配布 PDF を取り寄せた環境で一度回す。
 //   node scripts/checks/check-note-republish.mjs --record-canon
 //       等価判定用の canon（記録時の版の canonBodyHash）を台帳 canonHashes に書き足す。同期済みは現本文から、
 //       drift は git 履歴で復元した記録時の版から作る。本文・タグの drift 状態は変えない。浅い clone の CI は
@@ -33,7 +35,7 @@
 import { readFileSync, existsSync, writeSync } from 'node:fs';
 import { relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { bodyHash, canonBodyHash, canonEntry, classifyBodyDrift, tagsHashFile, tagsHashRaw, metaHash, assetHash, titleHash, fmTitle, loadState, saveState, STATE } from '../lib/note-republish-hash.mjs';
+import { bodyHash, canonBodyHash, canonEntry, classifyBodyDrift, tagsHashFile, tagsHashRaw, metaHash, assetParts, assetVerdict, titleHash, fmTitle, loadState, saveState, STATE } from '../lib/note-republish-hash.mjs';
 import { findRecordedVersions } from '../lib/note-republish-history.mjs';
 import { loadSiteRoutes } from '../lib/site-links.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
@@ -49,6 +51,8 @@ const BASELINE = args.includes('--baseline');
 // 足すときは全体 baseline ではなくこちらを使う。
 const BASELINE_META_ASSET = args.includes('--baseline-meta-asset');
 const RECORD_CANON = args.includes('--record-canon');
+// 記録と手元が一致した記事の部品（label→ハッシュ）を台帳 assetParts に書き足す。以後は PDF の置き場に依らず改訂と照合不能を分けられる
+const RECORD_ASSET_PARTS = args.includes('--record-asset-parts');
 const SINCE = (() => { const i = args.indexOf('--since'); return i >= 0 ? args[i + 1] : null; })();
 
 // state キーはリポジトリからの相対パス（/ 区切り）。Windows の \ を / に正規化する
@@ -85,7 +89,9 @@ const synced = [], drift = [], unknown = [];
 const driftCand = [];
 // live 影響メタ（価格/有料境界/カバー定義）とアセット（PDF・カバー画像）は本文 hash に入らない。
 // 本文を1文字も変えずに価格や PDF を差し替えると「要再公開」が立たず、購入者が古い実体を受け取り続ける。
-const metaDrift = [], metaUnknown = [], assetDrift = [], assetUnknown = [];
+const metaDrift = [], metaUnknown = [], assetDrift = [], assetUnknown = [], assetUnverified = [];
+const assetUnverifiedLabels = {};
+let assetPartsRecorded = 0;
 // 題名（frontmatter の title）。週次の同期が自動で note へ反映する別トラック（2026-10-01）
 const titleDrift = [], titleUnknown = [];
 let baselined = 0;
@@ -98,7 +104,7 @@ for (const f of files) {
   if (BASELINE_META_ASSET) {
     // 本文・タグには触れず meta/asset のみ現状で初期化（以後の変更は全て検知される）
     (st.metaHashes ||= {})[f] = metaHash(raw);
-    (st.assetHashes ||= {})[f] = assetHash(f);
+    { const cur = assetParts(f); (st.assetHashes ||= {})[f] = cur.hash; (st.assetParts ||= {})[f] = cur.parts; }
     if (fmTitle(raw)) (st.titleHashes ||= {})[f] = titleHash(raw);
     baselined++;
     continue;
@@ -117,7 +123,7 @@ for (const f of files) {
     st.hashes[f] = cur;
     setCanon(f, canonEntry(raw, routes));
     (st.metaHashes ||= {})[f] = metaHash(raw);
-    (st.assetHashes ||= {})[f] = assetHash(f);
+    { const cur = assetParts(f); (st.assetHashes ||= {})[f] = cur.hash; (st.assetParts ||= {})[f] = cur.parts; }
     if (fmTitle(raw)) (st.titleHashes ||= {})[f] = titleHash(raw);
     baselined++; synced.push(f);
     continue;
@@ -142,10 +148,15 @@ for (const f of files) {
     if (tRec === undefined) titleUnknown.push(f); else if (tRec !== titleHash(raw)) titleDrift.push(f);
   }
 
-  const aCur = assetHash(f);
+  const aCur = assetParts(f);
   const aRec = (st.assetHashes || {})[f];
-  if (aRec === undefined) { if (aCur !== 'none') assetUnknown.push(f); }
-  else if (aRec !== aCur) assetDrift.push(f);
+  if (aRec === undefined) { if (aCur.hash !== 'none') assetUnknown.push(f); }
+  else {
+    const v = assetVerdict(aRec, (st.assetParts || {})[f], aCur);
+    if (v.state === 'drift') assetDrift.push(f);
+    else if (v.state === 'unverified') { assetUnverified.push(f); assetUnverifiedLabels[f] = v.labels; }
+    else if (RECORD_ASSET_PARTS && !(st.assetParts || {})[f]) { (st.assetParts ||= {})[f] = aCur.parts; assetPartsRecorded++; }
+  }
 }
 
 // ---- 本文 drift の等価判定（記録時の版との差分が旧 /docs → 新 URL の張り替えだけか） ----
@@ -216,6 +227,10 @@ for (const hp of hashtagFiles) {
 }
 
 if (BASELINE || BASELINE_META_ASSET) { st.updatedAt = todayJst(); saveState(st); }
+else if (RECORD_ASSET_PARTS) {
+  saveState(st);
+  if (!JSON_OUT) console.log(`[check-note-republish] アセットの部品を記録 ${assetPartsRecorded} 件（記録と手元が一致した記事だけ）`);
+}
 else if (RECORD_CANON) {
   // canon は同期状態を変えないので updatedAt は触らない（台帳を並行で書く ops-write との衝突を減らす）
   saveState(st);
@@ -242,6 +257,8 @@ if (JSON_OUT) {
     metaDrift: metaDrift.length, metaUnknown: metaUnknown.length, metaDriftFiles: metaDrift, metaUnknownFiles: metaUnknown,
     titleDrift: titleDrift.length, titleUnknown: titleUnknown.length, titleDriftFiles: titleDrift, titleUnknownFiles: titleUnknown,
     assetDrift: assetDrift.length, assetUnknown: assetUnknown.length, assetDriftFiles: assetDrift, assetUnknownFiles: assetUnknown,
+    // 添付の版を手元・台帳で照合できないもの（drift にも synced にも入れない）。値は照合できない添付の論理パス
+    assetUnverified: assetUnverified.length, assetUnverifiedFiles: assetUnverified, assetUnverifiedLabels,
   }, null, 2) + '\n');
   process.exit(0);
 }
@@ -253,7 +270,7 @@ if (BASELINE) {
 console.log(`[check-note-republish] 公開記事=${synced.length + drift.length + equivalent.length + unknown.length}  synced=${synced.length}  要再公開(本文drift)=${drift.length}  301等価(張り替えだけ)=${equivalent.length}  未初期化=${unknown.length}`);
 if (unjudged.length) console.log(`[check-note-republish]   うち等価を判定できず要再公開に残した=${unjudged.length}（${unjudgedReason}）`);
 console.log(`[check-note-republish] タグ: 公開=${tagSynced.length + tagDrift.length + tagUnknown.length}  synced=${tagSynced.length}  要再公開(タグdrift)=${tagDrift.length}  未初期化=${tagUnknown.length}`);
-console.log(`[check-note-republish] 題名: drift=${titleDrift.length}  未初期化=${titleUnknown.length}／メタ(価格/境界): drift=${metaDrift.length}  未初期化=${metaUnknown.length}／アセット(本文画像/PDF/カバー): drift=${assetDrift.length}  未初期化=${assetUnknown.length}`);
+console.log(`[check-note-republish] 題名: drift=${titleDrift.length}  未初期化=${titleUnknown.length}／メタ(価格/境界): drift=${metaDrift.length}  未初期化=${metaUnknown.length}／アセット(本文画像/PDF/カバー): drift=${assetDrift.length}  照合不能=${assetUnverified.length}  未初期化=${assetUnknown.length}`);
 if (drift.length) {
   console.log('\n■ 要再公開（本文が公開時から変更）:');
   for (const f of drift) console.log('  ' + f.replace(/^content\/note\//, '').replace(/\/article\.md$/, ''));
@@ -280,6 +297,7 @@ if (assetDrift.length) {
   for (const f of assetDrift) console.log('  ' + f.replace(/^content\/note\//, '').replace(/\/article\.md$/, ''));
   console.log('  → 本文画像: note-update-body --commit（毎回アップロードし直す）、PDF: note-attach-file --commit（差し替えは note 側の旧カード削除が要る）（記事単位の同期は note-update-body --sync --article <path> --commit・週次は Mac の note-sync-routine）');
 }
+if (assetUnverified.length) console.log(`\n□ 添付の版を照合できない ${assetUnverified.length}件（配布 PDF が手元にも Drive 台帳にも無い・または部品を記録していない記録。配置の差であって改訂ではないので反映待ちにしない。PDF を取り寄せたうえで --record-asset-parts で部品を記録すると以後は区別できる）`);
 if (unknown.length) console.log(`\n□ 本文未初期化 ${unknown.length}件（baseline で初期化するか要再公開判断）`);
 if (metaUnknown.length) console.log(`□ メタ未初期化 ${metaUnknown.length}件（baseline で初期化）`);
 if (titleUnknown.length) console.log(`□ 題名未初期化 ${titleUnknown.length}件（note-reconcile-title-price --commit が note と照合して記録する）`);
