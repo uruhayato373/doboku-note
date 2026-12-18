@@ -1,5 +1,5 @@
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="事業費から事務費と補助の対象外の経費を除いた基礎額に国費率を掛けて国費を求める流れ図。事業費10,000万円から事務費500万円と対象外1,000万円を除き、基礎額8,500万円に仮の国費率2分の1を掛けて国費4,250万円。対象外の範囲は交付申請等要領で確かめる。数値は自作の例。">
-  <!-- authored 2026-12-18 doboku-note 自作。数値と国費率は架空の仮定。論点は社会資本整備総合交付金交付要綱 第7・附属第Ⅲ編。 -->
+  <!-- 自作の例の数値と国費率の仮定。論点は社会資本整備総合交付金交付要綱 第7・附属第Ⅲ編 -->
   <defs>
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
@@ -11,7 +11,7 @@
       .b-d { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
       .a { stroke: #2e6da4; stroke-width: 2; fill: none; }
     </style>
-    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4"/></marker>
   </defs>
   <text x="40" y="30">単位は万円。数値と国費率は自作の仮定</text>
   <rect class="b-b" x="40" y="42" width="320" height="46" rx="0"/>
@@ -37,10 +37,12 @@
   <rect class="b-p" x="40" y="382" width="320" height="46" rx="0"/>
   <text class="t" x="200" y="402" text-anchor="middle">国費 4,250</text>
   <text x="200" y="419" text-anchor="middle">事業費×率の 5,000 とは 750 ずれる</text>
-  <rect class="b-b" x="40" y="450" width="14" height="14" rx="0"/>
-  <text x="62" y="462">対象</text>
-  <rect class="b-d" x="116" y="450" width="14" height="14" rx="0"/>
-  <text x="138" y="462">対象外</text>
-  <rect class="b-w" x="200" y="450" width="14" height="14" rx="0"/>
-  <text x="222" y="462">未確認（要領で確かめる）</text>
+  <rect class="b-b" x="30" y="446" width="14" height="14" rx="0"/>
+  <text x="50" y="458">事業費・国費率</text>
+  <rect class="b-p" x="150" y="446" width="14" height="14" rx="0"/>
+  <text x="170" y="458">計算の結果</text>
+  <rect class="b-d" x="250" y="446" width="14" height="14" rx="0"/>
+  <text x="270" y="458">除く経費</text>
+  <rect class="b-w" x="30" y="468" width="14" height="14" rx="0"/>
+  <text x="50" y="480">未確認（要領で確かめる）</text>
 </svg>
