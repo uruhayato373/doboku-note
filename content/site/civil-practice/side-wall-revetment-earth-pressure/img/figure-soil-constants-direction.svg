@@ -19,19 +19,19 @@
   <text x="24" y="60">土が重いほど、押す力が増える</text>
   <text class="m" x="24" y="82">例　18 → 20 kN/m3（増える）</text>
   <path class="dim" d="M322,74V36" marker-end="url(#a)"/>
-  <text class="b c" x="322" y="98">大きくなる向き</text>
+  <text class="b c" x="322" y="98">土圧が大きくなる</text>
   <rect class="dng" x="10" y="122" width="380" height="100" rx="8"/>
   <text class="t12 b" x="24" y="148">粘着力 c</text>
   <text x="24" y="170">見込む設計では、減ると押す力が増える</text>
   <text class="m" x="24" y="192">例　10 → 2 kN/m2（減る）</text>
   <path class="dim" d="M322,184V146" marker-end="url(#a)"/>
-  <text class="b c" x="322" y="208">大きくなる向き</text>
+  <text class="b c" x="322" y="208">土圧が大きくなる</text>
   <rect class="pos" x="10" y="232" width="380" height="100" rx="8"/>
   <text class="t12 b" x="24" y="258">せん断抵抗角 φ</text>
   <text x="24" y="280">大きいほど、土は自立しやすく押す力が減る</text>
   <text class="m" x="24" y="302">例　25 → 33 度（増える）</text>
   <path class="dim" d="M322,256V294" marker-end="url(#a)"/>
-  <text class="b c" x="322" y="320">小さくなる向き</text>
+  <text class="b c" x="322" y="320">土圧が小さくなる</text>
   <rect class="warn" x="10" y="342" width="380" height="148" rx="8"/>
   <text class="t12 b" x="24" y="368">合計は、計算し直すまで分からない</text>
   <text x="24" y="392">γ と c は、押す力を増やす向きに動く</text>

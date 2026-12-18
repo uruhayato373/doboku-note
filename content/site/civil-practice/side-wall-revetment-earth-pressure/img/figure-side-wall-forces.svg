@@ -4,6 +4,7 @@
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
       .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
       .m { fill: #555; }
       .c { text-anchor: middle; }
       .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
@@ -14,6 +15,7 @@
       .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
       .fd { stroke: #b22234; stroke-width: 2; fill: none; }
       .fw { stroke: #d4a017; stroke-width: 2; fill: none; }
+      .fwd { stroke: #d4a017; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
       .fb { stroke: #2e6da4; stroke-width: 2; fill: none; }
       .gd { stroke: #3a7d44; stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
       .ctr { stroke: #555; stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
@@ -30,6 +32,11 @@
   <text class="m" x="262" y="192">背面（埋戻し土）</text>
   <path class="fw" d="M295,38V97" marker-end="url(#a)"/>
   <circle class="warn" cx="322" cy="62" r="10"/><text class="b c" x="322" y="66">2</text>
+  <path class="fwd" d="M210,150H236V300H210"/>
+  <circle class="warn" cx="252" cy="166" r="9"/><text class="b c" x="252" y="170">2</text>
+  <path class="fw" d="M236,205H212" marker-end="url(#a)"/>
+  <path class="fw" d="M236,245H212" marker-end="url(#a)"/>
+  <path class="fw" d="M236,285H212" marker-end="url(#a)"/>
   <path class="fd" d="M227,185H211" marker-end="url(#a)"/>
   <path class="fd" d="M247,225H211" marker-end="url(#a)"/>
   <path class="fd" d="M267,265H211" marker-end="url(#a)"/>
@@ -37,19 +44,19 @@
   <circle class="dng" cx="300" cy="262" r="10"/><text class="b c" x="300" y="266">1</text>
   <path class="fb" d="M150,168V238" marker-end="url(#a)"/>
   <circle class="brand" cx="182" cy="205" r="10"/><text class="b c" x="182" y="209">3</text>
-  <path class="fb" d="M125,326V303" marker-end="url(#a)"/>
-  <path class="fb" d="M160,326V303" marker-end="url(#a)"/>
-  <path class="fb" d="M195,326V303" marker-end="url(#a)"/>
+  <path class="fb" d="M125,348V303" marker-end="url(#a)"/>
+  <path class="fb" d="M160,336V303" marker-end="url(#a)"/>
+  <path class="fb" d="M195,324V303" marker-end="url(#a)"/>
   <circle class="brand" cx="238" cy="316" r="10"/><text class="b c" x="238" y="320">4</text>
-  <path class="ctr" d="M160,300V362"/>
-  <path class="gd" d="M146,301L132,341"/>
+  <path class="ctr" d="M160,342V362"/>
+  <path class="gd" d="M143,297L133,285"/>
   <circle class="pos" cx="146" cy="300" r="4"/>
-  <circle class="pos" cx="126" cy="350" r="10"/><text class="b c" x="126" y="354">5</text>
-  <text class="m" x="170" y="360">底面中央</text>
+  <circle class="pos" cx="126" cy="276" r="10"/><text class="b c" x="126" y="280">5</text>
+  <text class="m" x="170" y="364">底面中央</text>
   <rect class="dng" x="10" y="392" width="380" height="98" rx="8"/>
-  <text class="b" x="24" y="412">1 主働土圧　背面の土が水平に押す力</text>
-  <text class="b" x="24" y="429">2 載荷重　上段の擁壁や土砂の重さ</text>
-  <text class="b" x="24" y="446">3 自重　壁そのものの重さ</text>
-  <text class="b" x="24" y="463">4 地盤反力　底面を下から支える力</text>
-  <text class="b" x="24" y="480">5 合力の作用位置　底面中央のどちら側か</text>
+  <text class="b t12" x="24" y="414">1 主働土圧　背面の土が水平に押す力</text>
+  <text class="b t12" x="24" y="431">2 載荷重　上段の擁壁や土砂の重さ</text>
+  <text class="b t12" x="24" y="448">3 自重　壁そのものの重さ</text>
+  <text class="b t12" x="24" y="465">4 地盤反力　底面を下から支える力</text>
+  <text class="b t12" x="24" y="482">5 合力の作用位置　底面中央のどちら側か</text>
 </svg>
