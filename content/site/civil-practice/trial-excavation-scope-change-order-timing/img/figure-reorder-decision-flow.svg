@@ -1,0 +1,71 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="範囲変更の連絡を受けてから、発注の組み直しを決めるまでの手順の流れ図。教育委員会に範囲・期間・経費の提示を求め、調査区と工区の境界を合わせる。調査未了の範囲を除いて区切れるなら調査済みの工区から先に発注し、除けないなら提示を受けるまで発注を延ばす。そのうえで契約・予算・補助の手当てを確かめ、経過を文書に残す。">
+  <!-- authored 2026-12-18 doboku-note 自作。論点は文化庁次長通知（平成10年9月29日）、発注関係事務の運用に関する指針、公共工事標準請負契約約款、地方自治法第213条、補助金適正化法第7条。団体の規程で定める部分は図に値を入れない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .n { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+      .t { font-size: 11px; font-weight: bold; fill: #1a3a5c; }
+      .bb { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .bp { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .bw { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .bs { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .a { stroke: #2e6da4; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <rect class="bb" x="16" y="10" width="230" height="44" rx="8"/>
+  <text class="n" x="131" y="29" text-anchor="middle">範囲変更の連絡</text>
+  <text x="131" y="45" text-anchor="middle">試掘・確認調査の結果</text>
+  <rect class="bw" x="256" y="22" width="110" height="20" rx="10"/>
+  <text class="t" x="311" y="36" text-anchor="middle">通知 3（2）③</text>
+  <path class="a" d="M131,54V68" marker-end="url(#ah)"/>
+
+  <rect class="bb" x="16" y="70" width="230" height="44" rx="8"/>
+  <text class="n" x="131" y="89" text-anchor="middle">範囲・期間・経費の提示</text>
+  <text x="131" y="105" text-anchor="middle">出るまで発注を確定しない</text>
+  <rect class="bw" x="256" y="82" width="110" height="20" rx="10"/>
+  <text class="t" x="311" y="96" text-anchor="middle">通知 3（2）④</text>
+  <path class="a" d="M131,114V128" marker-end="url(#ah)"/>
+
+  <rect class="bb" x="16" y="130" width="230" height="44" rx="8"/>
+  <text class="n" x="131" y="149" text-anchor="middle">調査区と工区の境界を合わせる</text>
+  <text x="131" y="165" text-anchor="middle">調査未了の範囲を除けるか</text>
+  <rect class="bw" x="256" y="142" width="110" height="20" rx="10"/>
+  <text class="t" x="311" y="156" text-anchor="middle">運用指針 Ⅱ</text>
+  <path class="a" d="M131,174V184H101V198" marker-end="url(#ah)"/>
+  <path class="a" d="M131,184H281V198" marker-end="url(#ah)"/>
+
+  <rect class="bp" x="16" y="200" width="170" height="52" rx="8"/>
+  <text class="n" x="101" y="221" text-anchor="middle">除ける</text>
+  <text x="101" y="239" text-anchor="middle">調査済みの工区を先に発注</text>
+  <rect class="bs" x="196" y="200" width="170" height="52" rx="8"/>
+  <text class="n" x="281" y="221" text-anchor="middle">除けない</text>
+  <text x="281" y="239" text-anchor="middle">提示を受けるまで延ばす</text>
+  <path class="a" d="M101,252V262H131V276" marker-end="url(#ah)"/>
+  <path class="a" d="M281,252V262H131" />
+
+  <rect class="bb" x="16" y="278" width="350" height="44" rx="8"/>
+  <text class="n" x="191" y="297" text-anchor="middle">契約・予算・補助の手当てを確かめる</text>
+  <text x="191" y="313" text-anchor="middle">団体の契約書・規程が先に当たる</text>
+  <path class="a" d="M191,322V332"/>
+  <path class="a" d="M66,332H316"/>
+  <path class="a" d="M66,332V342" marker-end="url(#ah)"/>
+  <path class="a" d="M191,332V342" marker-end="url(#ah)"/>
+  <path class="a" d="M316,332V342" marker-end="url(#ah)"/>
+
+  <rect class="bw" x="16" y="344" width="110" height="52" rx="8"/>
+  <text class="t" x="71" y="364" text-anchor="middle">契約</text>
+  <text x="71" y="382" text-anchor="middle">約款 第16・20条</text>
+  <rect class="bw" x="136" y="344" width="110" height="52" rx="8"/>
+  <text class="t" x="191" y="364" text-anchor="middle">予算</text>
+  <text x="191" y="382" text-anchor="middle">自治法 第213条</text>
+  <rect class="bw" x="256" y="344" width="110" height="52" rx="8"/>
+  <text class="t" x="311" y="364" text-anchor="middle">補助</text>
+  <text x="311" y="382" text-anchor="middle">適正化法 第7条</text>
+
+  <path class="a" d="M191,396V410" marker-end="url(#ah)"/>
+  <rect class="bp" x="16" y="412" width="350" height="44" rx="8"/>
+  <text class="n" x="191" y="431" text-anchor="middle">調整の経過と決めた順番を文書に残す</text>
+  <text x="191" y="447" text-anchor="middle">協定書・協議記録・引渡しの日</text>
+  <text x="14" y="482" text-anchor="start">最後の組み直しは団体の判断。値は団体の規程で確かめる</text>
+</svg>

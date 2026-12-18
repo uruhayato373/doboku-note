@@ -1,0 +1,82 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="3工区の工程を3つの発注方法で比べた図。調査が終わらないC工区を除いて先に発注すると、A工区とB工区の着工が早まる。一括発注して後から中止で受けると、受注者に待機の期間ができる。月数は自作の例。">
+  <!-- authored 2026-12-18 doboku-note 自作。月数は読み比べのための架空の例で、実在の工事や国の標準期間ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .h { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+      .b { font-size: 11px; fill: #1a3a5c; }
+      .r { font-size: 12px; font-weight: bold; fill: #222; }
+      .sv { fill: #fff3cd; stroke: #d4a017; stroke-width: 1; }
+      .cn { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1; }
+      .wt { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1; stroke-dasharray: 3 2; }
+      .g { stroke: #d7d7d7; stroke-width: 1; }
+    </style>
+  </defs>
+  <line class="g" x1="52" y1="30" x2="52" y2="356"/>
+  <line class="g" x1="130" y1="30" x2="130" y2="356"/>
+  <line class="g" x1="208" y1="30" x2="208" y2="356"/>
+  <line class="g" x1="286" y1="30" x2="286" y2="356"/>
+  <line class="g" x1="364" y1="30" x2="364" y2="356"/>
+
+  <text class="h" x="10" y="24" text-anchor="start">① 調査が終わってから全体を発注</text>
+  <text x="366" y="24" text-anchor="end">終了 12か月目</text>
+  <text class="r" x="14" y="47" text-anchor="start">A</text>
+  <text class="r" x="14" y="71" text-anchor="start">B</text>
+  <text class="r" x="14" y="95" text-anchor="start">C</text>
+  <rect class="cn" x="208" y="34" width="52" height="18" rx="3"/>
+  <text class="b" x="234" y="47" text-anchor="middle">工事</text>
+  <rect class="cn" x="260" y="58" width="52" height="18" rx="3"/>
+  <text class="b" x="286" y="71" text-anchor="middle">工事</text>
+  <rect class="sv" x="52" y="82" width="156" height="18" rx="3"/>
+  <text class="b" x="130" y="95" text-anchor="middle">調査</text>
+  <rect class="cn" x="312" y="82" width="52" height="18" rx="3"/>
+  <text class="b" x="338" y="95" text-anchor="middle">工事</text>
+
+  <text class="h" x="10" y="138" text-anchor="start">② 調査未了のCを除いてA・Bを先に発注</text>
+  <text x="366" y="138" text-anchor="end">終了 8か月目</text>
+  <text class="r" x="14" y="161" text-anchor="start">A</text>
+  <text class="r" x="14" y="185" text-anchor="start">B</text>
+  <text class="r" x="14" y="209" text-anchor="start">C</text>
+  <rect class="cn" x="52" y="148" width="52" height="18" rx="3"/>
+  <text class="b" x="78" y="161" text-anchor="middle">工事</text>
+  <rect class="cn" x="104" y="172" width="52" height="18" rx="3"/>
+  <text class="b" x="130" y="185" text-anchor="middle">工事</text>
+  <rect class="sv" x="52" y="196" width="156" height="18" rx="3"/>
+  <text class="b" x="130" y="209" text-anchor="middle">調査</text>
+  <rect class="cn" x="208" y="196" width="52" height="18" rx="3"/>
+  <text class="b" x="234" y="209" text-anchor="middle">工事</text>
+
+  <text class="h" x="10" y="252" text-anchor="start">③ 一括発注し、調査の延びを中止で受ける</text>
+  <text x="366" y="252" text-anchor="end">終了 8か月目</text>
+  <text class="r" x="14" y="275" text-anchor="start">A</text>
+  <text class="r" x="14" y="299" text-anchor="start">B</text>
+  <text class="r" x="14" y="323" text-anchor="start">C</text>
+  <text x="14" y="347" text-anchor="start">待機</text>
+  <rect class="cn" x="52" y="262" width="52" height="18" rx="3"/>
+  <text class="b" x="78" y="275" text-anchor="middle">工事</text>
+  <rect class="cn" x="104" y="286" width="52" height="18" rx="3"/>
+  <text class="b" x="130" y="299" text-anchor="middle">工事</text>
+  <rect class="sv" x="52" y="310" width="156" height="18" rx="3"/>
+  <text class="b" x="130" y="323" text-anchor="middle">調査</text>
+  <rect class="cn" x="208" y="310" width="52" height="18" rx="3"/>
+  <text class="b" x="234" y="323" text-anchor="middle">工事</text>
+  <rect class="wt" x="156" y="334" width="52" height="18" rx="3"/>
+  <text class="b" x="182" y="347" text-anchor="middle">中止</text>
+
+  <text x="65" y="374" text-anchor="middle">1</text>
+  <text x="143" y="374" text-anchor="middle">4</text>
+  <text x="221" y="374" text-anchor="middle">7</text>
+  <text x="299" y="374" text-anchor="middle">10</text>
+  <text x="14" y="392" text-anchor="start">横軸は発注からの月数（自作の例）</text>
+
+  <rect class="sv" x="14" y="404" width="18" height="12" rx="2"/>
+  <text x="38" y="414" text-anchor="start">調査</text>
+  <rect class="cn" x="88" y="404" width="18" height="12" rx="2"/>
+  <text x="112" y="414" text-anchor="start">工事</text>
+  <rect class="wt" x="162" y="404" width="18" height="12" rx="2"/>
+  <text x="186" y="414" text-anchor="start">受注者の待機（中止）</text>
+
+  <text x="14" y="440" text-anchor="start">工事はA・B・Cの順に各2か月、Cの調査は6か月と仮定</text>
+  <text x="14" y="458" text-anchor="start">③は5か月目の着工を予定していたが調査が延びた</text>
+  <text x="14" y="476" text-anchor="start">国の標準期間ではなく、読み比べのための数値</text>
+</svg>
