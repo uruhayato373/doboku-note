@@ -29,6 +29,8 @@ export function inFrontLoad(cycle, day) {
 
 /** 月曜で表す週の公開上限。山場は月曜の月で判定する */
 export function weekLimit(cycle, monday) {
+  const exception = cycle.weekExceptions?.find((e) => e.week === monday);
+  if (exception) return exception.max;
   if (inFrontLoad(cycle, monday) || inFrontLoad(cycle, dayAfter(monday, 6))) return cycle.frontLoad.weeklyMax;
   return cycle.peaks.some((p) => inWindow(monday.slice(0, 7), p.window)) ? cycle.peakWeeklyMax : cycle.weeklyMax;
 }
