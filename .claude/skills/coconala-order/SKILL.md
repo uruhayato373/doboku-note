@@ -101,7 +101,7 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 - ドラフト（S1 診断下書き / S2 添削下書き / S3 骨子シート→添削下書き、C系は PDF 送付文）＋納品文面が生成され、orders.json に1件 append されている。
 - `check-coconala-wiring` が exit 0。
 - `check-coconala-orders` に「評価未送信」が出ていない（クローズ済みの取引すべてに `rating` がある）。
-- 「送信した」と報告しない（送信は運営者）。
+- 「送信した」と報告しない（送信は運営者）。運営者の「送って」でエージェントが送るときは、トークルームは `coconala-send`、DM は内部ブラウザで送る。DM は送る前と後に本文の一致数を数え、`after === before + 1` を確かめる（`find` で判定せず、0 件と確かめるまで再送しない。手順とスニペット → [coconala-operations.md「内部ブラウザで DM・トークルームに送るとき」](../../knowledge/reference/coconala-operations.md)）。
 
 ## 参照
 
