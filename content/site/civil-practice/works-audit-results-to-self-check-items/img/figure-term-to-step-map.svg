@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="監査の結果の語と、工事の確認手順の各段階の対応。指摘を積算・契約・施工・書類のどこで起きたかに分け、点検項目に直す自作の例。">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect class="brand" x="24" y="12" width="342" height="52" rx="6"/>
+<text class="b" text-anchor="middle" x="195" y="32">公表文に並ぶ語（団体の様式で意味が違う）</text>
+<text class="s" text-anchor="middle" x="195" y="52">指摘事項・指導事項・意見・所見</text>
+<path class="ln" d="M195,66V88" marker-end="url(#ak)"/>
+<text class="s m" text-anchor="middle" x="195" y="104">中身を一件ずつ読み、手順のどこで起きたかで分ける</text>
+<rect class="warn" x="24" y="116" width="84" height="56" rx="6"/>
+<text class="b" text-anchor="middle" x="66" y="148">積算</text>
+<path class="ln" d="M110,144H134" marker-end="url(#ak)"/>
+<rect class="pos" x="136" y="116" width="230" height="56" rx="6"/>
+<text class="s" x="144" y="136">指摘の例：積算の適用月</text>
+<text class="s" x="144" y="154">点検：単価の月を設計書で照合</text>
+<rect class="warn" x="24" y="188" width="84" height="56" rx="6"/>
+<text class="b" text-anchor="middle" x="66" y="220">契約</text>
+<path class="ln" d="M110,216H134" marker-end="url(#ak)"/>
+<rect class="pos" x="136" y="188" width="230" height="56" rx="6"/>
+<text class="s" x="144" y="208">指摘の例：契約書の添付漏れ</text>
+<text class="s" x="144" y="226">点検：添付書類を一覧と照合</text>
+<rect class="warn" x="24" y="260" width="84" height="56" rx="6"/>
+<text class="b" text-anchor="middle" x="66" y="292">施工</text>
+<path class="ln" d="M110,288H134" marker-end="url(#ak)"/>
+<rect class="pos" x="136" y="260" width="230" height="56" rx="6"/>
+<text class="s" x="144" y="280">指摘の例：施工状況の写真の不足</text>
+<text class="s" x="144" y="298">点検：撮影箇所と枚数を台帳で照合</text>
+<rect class="warn" x="24" y="332" width="84" height="56" rx="6"/>
+<text class="b" text-anchor="middle" x="66" y="364">書類</text>
+<path class="ln" d="M110,360H134" marker-end="url(#ak)"/>
+<rect class="pos" x="136" y="332" width="230" height="56" rx="6"/>
+<text class="s" x="144" y="352">指摘の例：提出書類の不足</text>
+<text class="s" x="144" y="370">点検：提出書類を一覧表で照合</text>
+<rect class="sf" x="24" y="404" width="342" height="84" rx="8"/>
+<text class="b s" x="34" y="424">読み方（自作の例。公表文の転載ではない）</text>
+<text class="s" x="34" y="442">語の定義は、団体の用語説明の欄で確かめる。</text>
+<text class="s" x="34" y="458">指摘が無かった手順も、確認は省かない。</text>
+<text class="s m" x="34" y="476">点検項目の言い方は、自課の様式に合わせて直す。</text>
+</svg>
