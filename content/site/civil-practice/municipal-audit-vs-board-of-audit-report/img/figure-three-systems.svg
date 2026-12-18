@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="三つの制度を、根拠法、主体、対象、結果の宛先で比べた図">
+<defs><style>
+    text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+    .b { font-weight: bold; fill: #1a3a5c; }
+    .m { fill: #555; }
+    .t12 { font-size: 12px; }
+    .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+    .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+    .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+    .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+  </style><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4"/></marker></defs>
+<text class="b t12" x="24" y="26" text-anchor="start">三つの制度の対照（自作の整理）</text>
+<text class="m" x="24" y="44" text-anchor="start">結果の宛先と公表は、制度ごとに違う</text>
+<rect class="brand" x="24" y="58" width="342" height="130" rx="6"/>
+<text class="b t12" x="36" y="80" text-anchor="start">監査委員の監査（地方自治法）</text>
+<text class="m" x="36" y="104" text-anchor="start">根拠法</text>
+<text class="t12" x="96" y="104" text-anchor="start">地方自治法第199条</text>
+<text class="m" x="36" y="126" text-anchor="start">主体</text>
+<text class="t12" x="96" y="126" text-anchor="start">その自治体の監査委員</text>
+<text class="m" x="36" y="148" text-anchor="start">対象</text>
+<text class="t12" x="96" y="148" text-anchor="start">財務の事務と事業の管理</text>
+<text class="m" x="36" y="170" text-anchor="start">結果</text>
+<text class="t12" x="96" y="170" text-anchor="start">議会と長へ提出し公表</text>
+<rect class="warn" x="24" y="200" width="342" height="130" rx="6"/>
+<text class="b t12" x="36" y="222" text-anchor="start">会計検査院の検査（会計検査院法）</text>
+<text class="m" x="36" y="246" text-anchor="start">根拠法</text>
+<text class="t12" x="96" y="246" text-anchor="start">会計検査院法第20条・第23条</text>
+<text class="m" x="36" y="268" text-anchor="start">主体</text>
+<text class="t12" x="96" y="268" text-anchor="start">会計検査院（国の機関）</text>
+<text class="m" x="36" y="290" text-anchor="start">対象</text>
+<text class="t12" x="96" y="290" text-anchor="start">国の会計、国の補助金の会計</text>
+<text class="m" x="36" y="312" text-anchor="start">結果</text>
+<text class="t12" x="96" y="312" text-anchor="start">検査報告として国会へ</text>
+<rect class="sf" x="24" y="342" width="342" height="130" rx="6"/>
+<text class="b t12" x="36" y="364" text-anchor="start">契約担当の工事検査</text>
+<text class="m" x="36" y="388" text-anchor="start">根拠法</text>
+<text class="t12" x="96" y="388" text-anchor="start">地方自治法第234条の2</text>
+<text class="m" x="36" y="410" text-anchor="start">主体</text>
+<text class="t12" x="96" y="410" text-anchor="start">契約担当の職員、検査員</text>
+<text class="m" x="36" y="432" text-anchor="start">対象</text>
+<text class="t12" x="96" y="432" text-anchor="start">契約の履行と給付の完了</text>
+<text class="m" x="36" y="454" text-anchor="start">結果</text>
+<text class="t12" x="96" y="454" text-anchor="start">団体の規程で確かめる</text>
+<text class="m" x="195" y="490" text-anchor="middle">団体ごとに違う値は、自団体の規程で確かめる</text>
+</svg>
