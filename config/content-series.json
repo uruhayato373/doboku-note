@@ -3490,6 +3490,18 @@
               "note": "第6章 A-31 に関連。教材案「照会回答一覧」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「実地検査の事前照会を受けたら、質問と証拠書類を一対一で結ぶ」）。",
               "paths": [
                 "content/site/civil-practice/audit-question-evidence-matching/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "質問番号、要旨、答え、証拠書類、保管場所、状態を一行に結んだ一覧の例。用意済み、持ち帰り、未了の三つの行",
+                  "figKey": "civil-practice/audit-question-evidence-matching/img/figure-question-evidence-rows"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "質問を受けてから、番号付け、書類の結びつけ、空欄の扱い、突合を経て、当日に答える行と持ち帰る行に分ける流れ",
+                  "figKey": "civil-practice/audit-question-evidence-matching/img/figure-question-reply-flow"
+                }
               ]
             },
             {
@@ -3503,6 +3515,18 @@
               "note": "第6章 A-31 に関連。教材案「書類の参照図」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「算出根拠を1分で引ける工事ファイルの索引を作る」）。",
               "paths": [
                 "content/site/civil-practice/works-file-index-for-basis/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "設計数量から出来形数量、管理資料、写真へ順にたどる関係図",
+                  "figKey": "civil-practice/works-file-index-for-basis/img/figure-basis-trace-direction"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "数量の根拠を資料名と置き場所に結ぶ索引の見本",
+                  "figKey": "civil-practice/works-file-index-for-basis/img/figure-index-sample-rows"
+                }
               ]
             },
             {
@@ -3516,6 +3540,18 @@
               "note": "第6章 A-31 に関連。教材案「工事経過の年表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「検査当日の説明順を工事の経緯から組み立てる」）。",
               "paths": [
                 "content/site/civil-practice/works-history-timeline-records/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "架空の河川護岸工事の経過を、契約から実績報告まで日付順に並べた年表。各行に裏付けの書類名が付き、最終変更契約の行は日付が空欄で赤く示される",
+                  "figKey": "civil-practice/works-history-timeline-records/img/figure-works-timeline-rows"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "完成検査で見られる三つの対象と、年表のどの行が裏付けるかの対応図。実線は国の要領に定めがある対応、破線は団体の規程で確かめる対応",
+                  "figKey": "civil-practice/works-history-timeline-records/img/figure-inspection-targets-to-rows"
+                }
               ]
             },
             {
@@ -3529,6 +3565,18 @@
               "note": "第6章 A-31 に関連。教材案「版管理表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「提出済みの資料と現場に残る最新版が違ったらどう調べるか」）。",
               "paths": [
                 "content/site/civil-practice/submitted-vs-latest-document-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "書面の版が分かれた時点を日付順に示した対応図。契約、提出、協議、書面による指示、現場の最新版、発見の順に並ぶ",
+                  "figKey": "civil-practice/submitted-vs-latest-document-check/img/figure-version-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "食い違いの原因を絞る判断の流れ。日付、指示の書面、契約変更、版の差し替えの順に確かめる",
+                  "figKey": "civil-practice/submitted-vs-latest-document-check/img/figure-reconcile-flow"
+                }
               ]
             },
             {
@@ -3542,6 +3590,18 @@
               "note": "第6章 A-31 に関連。教材案「回答管理票」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
               "paths": [
                 "content/site/civil-practice/audit-carried-question-log/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "持ち帰った質問ごとに状態と回答日を記録する管理票の例",
+                  "figKey": "civil-practice/audit-carried-question-log/img/figure-answer-log-sample"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "持ち帰った質問が完了するまでの状態の流れ",
+                  "figKey": "civil-practice/audit-carried-question-log/img/figure-answer-status-flow"
+                }
               ]
             },
             {
@@ -3555,6 +3615,18 @@
               "note": "第6章 A-28 に関連。教材案「範囲着色図」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。 2026-12-18 運営者の決定で題を直した（旧題「完成検査の前に、検査範囲と未施工箇所を平面図で示す」）。",
               "paths": [
                 "content/site/civil-practice/inspection-scope-plan-coloring/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "同じ延長 300 m の側溝で、完成検査は全区間、既済部分検査は出来形部分、指定部分の検査は指定した範囲だけを塗る違い",
+                  "figKey": "civil-practice/inspection-scope-plan-coloring/img/figure-scope-by-inspection-type"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "延長を測点で区切り、今回の検査範囲と未施工の区間を塗り分けた平面図の例",
+                  "figKey": "civil-practice/inspection-scope-plan-coloring/img/figure-scope-plan-coloring"
+                }
               ]
             },
             {
@@ -3568,6 +3640,18 @@
               "note": "第6章 A-28 に関連。教材案「累計数量表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「既済部分の検査で二重計上を見つける」）。",
               "paths": [
                 "content/site/civil-practice/partial-payment-cumulative-quantity-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "部分払の回ごとに累計・前回まで・今回の数量を並べた表。第2回の資料は今回欄が累計と同じ260で、引くと110になる",
+                  "figKey": "civil-practice/partial-payment-cumulative-quantity-check/img/figure-cumulative-quantity-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "設計数量400を前回既済・今回既済・未施工に分けた帯。資料の記載どおりに足すと410になり設計数量の端を超える",
+                  "figKey": "civil-practice/partial-payment-cumulative-quantity-check/img/figure-design-quantity-band"
+                }
               ]
             },
             {
@@ -3581,6 +3665,18 @@
               "note": "第6章 A-28 に関連。教材案「指摘事項の追跡票」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「中間検査の所見を完成検査へ引き継ぐ」）。",
               "paths": [
                 "content/site/civil-practice/interim-inspection-findings-followup/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "中間技術検査の通知を義務・任意・再確認の候補に分けて追い、完成検査の前に追跡票を閉じる流れ",
+                  "figKey": "civil-practice/interim-inspection-findings-followup/img/figure-findings-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "中間検査の所見を一件ずつ追う追跡票の記入例。区分、内容、対応、確認日、再確認の要否を三件で示す",
+                  "figKey": "civil-practice/interim-inspection-findings-followup/img/figure-tracking-sheet"
+                }
               ]
             },
             {
@@ -3594,6 +3690,18 @@
               "note": "第6章 A-28 に関連。教材案「引渡し区分図」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「部分引渡しの境界を図面と財産台帳で照合する」）。",
               "paths": [
                 "content/site/civil-practice/partial-handover-ledger-matching/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "道路の平面図で、設計図書の指定がNo.12まで、添付図の着色がNo.13までとずれる例を、測点をそろえた3本の帯で示した図",
+                  "figKey": "civil-practice/partial-handover-ledger-matching/img/figure-boundary-three-records"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "約款の指定・検査と引渡し・部分使用と、道路法の供用開始の公示・団体の台帳登録を、照らす書類と記録に対応させた表",
+                  "figKey": "civil-practice/partial-handover-ledger-matching/img/figure-handover-ledger-map"
+                }
               ]
             },
             {
@@ -3607,6 +3715,18 @@
               "note": "第6章 A-28 に関連。教材案「補修前後の写真対照表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
               "paths": [
                 "content/site/civil-practice/inspection-rework-completion-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "検査で手直しを指示されてから完成とみなされるまでの流れ。国の資料で決まる段階と団体の規程で決まる段階を分けて示す",
+                  "figKey": "civil-practice/inspection-rework-completion-check/img/figure-rework-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "手直しの指示1件について、位置、指示内容、補修前後の写真と実測値、規格値、確認者と確認日を1枚にまとめた記録カードの記入例",
+                  "figKey": "civil-practice/inspection-rework-completion-check/img/figure-rework-record-card"
+                }
               ]
             },
             {
@@ -3620,6 +3740,18 @@
               "note": "第6章 A-51 に関連。教材案「評価根拠の対応表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「工事成績の評定理由を現場記録から説明する」）。",
               "paths": [
                 "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "完成検査から評定、通知、説明請求、書面回答、再説明までの流れと、各段階で手元に要る記録。採点時に残す記録と説明時に示す記録を分けて示す",
+                  "figKey": "civil-practice/performance-rating-reason-records/img/figure-rating-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "運用表の評価対象項目ごとに、該当か否か、根拠にした記録、記録の日付を並べた対応表の記入例。対象外の項目を除いた該当率でb評価と判断する",
+                  "figKey": "civil-practice/performance-rating-reason-records/img/figure-rating-reason-table"
+                }
               ]
             },
             {
@@ -3633,6 +3765,23 @@
               "note": "第6章 A-31 に関連。教材案「再発防止の確認表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。 2026-12-18 運営者の決定で題を直した（旧題「過年度の指摘に対する改善策が次の発注に反映されたか」）。",
               "paths": [
                 "content/site/civil-practice/audit-measure-result-next-order/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "改正前後の積算要領を左右に置き、類似手法の項が消え、点在する工事の節が加わったことを示す対照図",
+                  "figKey": "civil-practice/audit-measure-result-next-order/img/figure-guideline-versions"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "処置要求から要領の改正、地方公共団体への助言、自団体の発注までを時系列で並べた年表。自団体の列は例",
+                  "figKey": "civil-practice/audit-measure-result-next-order/img/figure-measure-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "措置の種類ごとに、確認した資料と日付を記入する確認表の例。自作の様式で、国や団体の定めた様式ではない",
+                  "figKey": "civil-practice/audit-measure-result-next-order/img/figure-check-sheet-sample"
+                }
               ]
             }
           ]
