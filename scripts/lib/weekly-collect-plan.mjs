@@ -4,7 +4,7 @@
  * ログインが要る取得と書き込みは、土曜の週次レビュー（scripts/scheduled/weekly-review.sh）の前後でこの表の順に 1 本ずつ回す。
  * Claude Code の中（CLAUDECODE=1）では資格情報が読めないので、収集は必ず `claude -p` の外の bash から呼ぶ。
  * 前（pre）はレビューが読む記録、後（post）は時間がかかる照合と note への書き込み。
- * X・Instagram の投稿と反応の段は SNS 保留中なので置かない（再開時に足す）。X のブックマークの読み取り（x-bookmarks）だけは置く（2026-12-10・運営者の依頼）。
+ * Instagram の投稿と反応の段は SNS 保留中なので置かない（再開時に足す）。X は、ブックマークの読み取り（x-bookmarks・2026-12-10）と、自分の投稿の取得→予約行の照合（x-own-metrics → x-reconcile・DN-1265）だけ置く。
  *
  * 段の項目:
  *   id・title・phase（pre|post）・timeoutMin・browser（起動前にブラウザの空きを待つ）・selfCommits（自分で commit・push する）
@@ -19,7 +19,7 @@
  *     failPattern = 出力にこれが出たら終了コードに関わらず失敗（指摘ありと検査不成立が同じ exit 1 の検査）
  * ---------------------------------------------------------------------------
  */
-import { datasetPath } from './datasets.mjs';
+import { datasetDir, datasetPath } from './datasets.mjs';
 import { jstMonth, todayJst } from './jst-date.mjs';
 import { NOTE_PUBLIC_VIEW_LOCAL_DIR } from './note-public-view.mjs';
 import { reviewWeekOfDay, reviewWindowOfWeek } from './review-week.mjs';
@@ -115,9 +115,10 @@ export const NOTE_SALES_PREV_MONTH_UNTIL_DAY = 14;
  * 段の表。today は JST の 'YYYY-MM-DD'、kdpMonths は `kdp-report --list-due` の結果、competitorScans は
  * note・ココナラの競合の最新の取得日（どちらも実行時に取る）。
  *   noteAuditLastAt は note-audit の段を最後に回した日時、noteTrafficMonthFetchedAt は先月の note のアクセスの記録の取得日時。
- * @param {{ today?: string, kdpMonths?: string[], competitorScans?: { note?: string | null, coconala?: string | null }, noteAuditLastAt?: string | null, noteTrafficMonthFetchedAt?: string | null }} [input]
+ *   xCliAvailable は x-own-metrics が使う twitter CLI（~/.local/bin/twitter）が入っているか。無い Mac では X の 2 段を skip する（DN-1034: Mac mini には入れない）。
+ * @param {{ today?: string, kdpMonths?: string[], competitorScans?: { note?: string | null, coconala?: string | null }, noteAuditLastAt?: string | null, noteTrafficMonthFetchedAt?: string | null, xCliAvailable?: boolean }} [input]
  */
-export function buildStages({ today = todayJst(), kdpMonths = [], competitorScans = {}, noteAuditLastAt = null, noteTrafficMonthFetchedAt = null } = {}) {
+export function buildStages({ today = todayJst(), kdpMonths = [], competitorScans = {}, noteAuditLastAt = null, noteTrafficMonthFetchedAt = null, xCliAvailable = true } = {}) {
   const cur = jstMonth(new Date(`${today}T12:00:00+09:00`).getTime());
   const prev = previousMonth(cur);
   const day = Number(today.slice(8, 10));
@@ -245,6 +246,20 @@ export function buildStages({ today = todayJst(), kdpMonths = [], competitorScan
       // ブックマークの新しい分だけを読み、原本を Drive vault へ、未判定の行を台帳 x.bookmarks へ足す。判定は週次レビューの /x-bookmarks
       id: 'x-bookmarks', phase: 'pre', title: 'X のブックマーク（新しい分）', timeoutMin: 30, browser: true,
       commands: [{ argv: ['scripts/x/x-bookmarks-collect.mjs'] }],
+    },
+    {
+      // 順序: 取得（x-own-metrics が data/x/own-posts を更新）→ 照合（x-reconcile がその一覧で予約の日時を過ぎた行を published に結ぶ）。
+      // 取得が失敗した週も照合は回す（古い一覧で結べる行だけ結ぶ）。件数は各コマンドの出力が収集の記録に残る
+      id: 'x-own-metrics', phase: 'pre', title: 'X の自分の投稿の取得（いいね・リポスト・本文）', timeoutMin: 15, browser: false,
+      skip: xCliAvailable ? null : 'twitter CLI（~/.local/bin/twitter）がこの Mac に無い（DN-1034）',
+      commands: [{ argv: ['npm', 'run', '-s', 'x-own-metrics'] }],
+    },
+    {
+      id: 'x-reconcile', phase: 'pre', title: 'X の予約の行を投稿済みへ結ぶ（照合）', timeoutMin: 10, browser: false,
+      skip: xCliAvailable ? null : '自分の投稿の一覧が更新されない（x-own-metrics を skip している）',
+      // X の公開の台帳は data/ の外にあるので addPaths に足す
+      addPaths: [datasetDir('registry.x')],
+      commands: [{ argv: ['npm', 'run', '-s', 'registry', '--', 'reconcile-x', '--commit'] }],
     },
     {
       id: 'competitors', phase: 'pre', title: '競合の公開データ（四半期）', timeoutMin: 40, browser: true,

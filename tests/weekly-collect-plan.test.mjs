@@ -243,3 +243,25 @@ test('取得の 1 回分を見る検算（verifyIfNewRun）は段の verify に�
     assert.ok(datasetDir(key), `${s.id}: ${key} が台帳に無い`);
   }
 });
+
+test('X の自分の投稿の取得→予約行の照合の 2 段が pre に並ぶ（DN-1265）', () => {
+  const ids = buildStages({ today: '2026-10-24' }).map((s) => s.id);
+  assert.ok(ids.indexOf('x-own-metrics') >= 0 && ids.indexOf('x-own-metrics') < ids.indexOf('x-reconcile'), '取得が照合より先');
+  const stages = buildStages({ today: '2026-10-24' });
+  assert.equal(stages.find((s) => s.id === 'x-own-metrics').phase, 'pre');
+  assert.deepEqual(argvOf(stages, 'x-own-metrics'), ['npm run -s x-own-metrics']);
+  assert.deepEqual(argvOf(stages, 'x-reconcile'), ['npm run -s registry -- reconcile-x --commit']);
+  // 台帳は data/ の外なので commit の対象に足す
+  assert.deepEqual(stages.find((s) => s.id === 'x-reconcile').addPaths, ['content/registry/publications/x']);
+  assert.equal(stages.find((s) => s.id === 'x-own-metrics').skip, null);
+});
+
+test('X の 2 段: 取得の失敗は段の失敗・照合は取得と独立に回す・twitter CLI が無い Mac では 2 段とも skip', () => {
+  const stages = buildStages({ today: '2026-10-24' });
+  assert.equal(stageStatus(stages.find((s) => s.id === 'x-own-metrics'), [1]), 'failed');
+  assert.equal(stageStatus(stages.find((s) => s.id === 'x-reconcile'), [0]), 'ok');
+  assert.equal(stageStatus(stages.find((s) => s.id === 'x-reconcile'), [1]), 'failed');
+  const noCli = buildStages({ today: '2026-10-24', xCliAvailable: false });
+  assert.match(noCli.find((s) => s.id === 'x-own-metrics').skip, /twitter CLI/);
+  assert.ok(noCli.find((s) => s.id === 'x-reconcile').skip);
+});

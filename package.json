@@ -397,6 +397,8 @@
     "check-outbound-links": "node scripts/checks/check-outbound-links.mjs",
     "check-x-utm": "node scripts/checks/check-x-utm.mjs",
     "coconala-analytics": "node scripts/coconala/coconala-analytics.mjs",
+    "coconala-answer-images": "node scripts/coconala/answer-images.mjs",
+    "coconala-tensaku-pdf": "node scripts/coconala/build-tensaku-pdf.mjs",
     "coconala-revenue": "node scripts/coconala/coconala-revenue.mjs",
     "coconala-seller-profile": "node scripts/coconala/coconala-seller-profile.mjs",
     "coconala-blog-delete-draft": "node scripts/coconala/coconala-blog-delete-draft.mjs",
