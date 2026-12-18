@@ -81,3 +81,36 @@ test('照合不能は同期計画で保留（blocked）になり、反映待ち�
   const c = countPlan(items);
   assert.deepEqual([c.synced, c.ready, c.blocked, c.assetRevised, c.assetUnverified], [1, 1, 1, 1, 1]);
 });
+
+// DN-1485: 記事の img/ に実体が無い著者バナーは、原本（content/note/共通/著者オーソリティ/img）で照合する
+function bannerFixture(t, origin) {
+  const root = mkdtempSync(join(tmpdir(), 'asset-banner-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const dir = join(root, 'content/note/架空/mag/2026');
+  mkdirSync(dir, { recursive: true });
+  mkdirSync(join(root, 'content/note/共通/著者オーソリティ/img'), { recursive: true });
+  writeFileSync(join(dir, 'article.md'), '---\ntitle: x\n---\n![](img/figure-author-authority-pop.png)\n');
+  if (origin !== undefined) writeFileSync(join(root, 'content/note/共通/著者オーソリティ/img/figure-author-authority-pop.png'), origin);
+  return root;
+}
+const bannerParts = (root) => assetParts(ART, { root, offloaded: new Map() });
+
+test('著者バナーは原本の内容で照合する（同じなら一致・変えると改訂）', (t) => {
+  const a = bannerParts(bannerFixture(t, 'b1'));
+  assert.equal(a.parts['body/img/figure-author-authority-pop.png'], sha('b1').slice(0, 16));
+  assert.equal(assetVerdict(a.hash, a.parts, bannerParts(bannerFixture(t, 'b1'))).state, 'same');
+  const v = assetVerdict(a.hash, a.parts, bannerParts(bannerFixture(t, 'b2')));
+  assert.equal(v.state, 'drift');
+  assert.deepEqual(v.labels, ['body/img/figure-author-authority-pop.png']);
+});
+
+test('著者バナーの原本が無ければ従来どおり MISSING', (t) => {
+  assert.equal(bannerParts(bannerFixture(t)).parts['body/img/figure-author-authority-pop.png'], 'MISSING');
+});
+
+test('記録が MISSING の部品は、実体が見えるようになっても改訂と数えない（DN-1485 の移行）', () => {
+  const cur = { hash: 'new', parts: { 'body/img/figure-author-authority-pop.png': 'aaaa', 'pdf/x.pdf': 'bbbb' }, ledgerOnly: [], unplaced: [] };
+  const rec = { 'body/img/figure-author-authority-pop.png': 'MISSING', 'pdf/x.pdf': 'bbbb' };
+  assert.equal(assetVerdict('old', rec, cur).state, 'same');
+  assert.deepEqual(assetVerdict('old', { ...rec, 'pdf/x.pdf': 'cccc' }, cur), { state: 'drift', labels: ['pdf/x.pdf'] });
+});

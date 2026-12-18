@@ -11,7 +11,7 @@ export function parseKdpMarketplaces(text) {
     const [, marketplace, currency, eb, pb, hc, kenp, total] = cells;
     if (!marketplace || !/^[A-Z]{3}$/.test(currency || '')) continue;
     const amounts = [eb, pb, hc].map(number);
-    const pages = String(kenp).match(/^([\d,]+)\s*既読\s*KENP$/);
+    const pages = String(kenp).match(/^([\d,]+)\s*(?:既読\s*KENP|ページ)$/);
     const kenpRoyalty = pages ? null : number(kenp);
     if (amounts.some((n) => n === null) || (!pages && kenpRoyalty === null)) continue;
     scanned++;

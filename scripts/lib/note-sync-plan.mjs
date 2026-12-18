@@ -19,6 +19,26 @@ import { extractBodyImages } from './note-images.mjs';
 import { loadNoteCoverInventory } from './note-cover-inventory.mjs';
 import { coverInputHash, designVersions, readLedger, sameImage } from './note-cover-live.mjs';
 
+/**
+ * 1 記事の更新に上限時間を課す。エディタの操作が応答せず無言で止まると、バッチ全体が止まったまま
+ * 誰も気づかない（2026-11-27・DN-1313）。超えたら中断として記録し、{ timedOut: true } を返す。
+ * 時間内に終われば結果をそのまま返し、タイマーは必ず片づける。
+ */
+export async function runWithArticleTimeout(work, noteId, timeoutMs, recordAbort) {
+  let timer;
+  const timedOut = new Promise((r) => { timer = setTimeout(() => r('timeout'), timeoutMs); });
+  try {
+    const result = await Promise.race([work(), timedOut]);
+    if (result === 'timeout') {
+      recordAbort(noteId, 'article-timeout');
+      return { timedOut: true };
+    }
+    return { timedOut: false, result };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 const ABORT_LEDGER = '.claude/state/note-update-aborted.json';
 const DRIVE_MANIFEST = '.claude/state/assets/drive-manifest.json';
 // 保存前に止まる中断（エディタの本文を汚さない）＝自動で再試行してよい。note-update-body もこの集合を使う。
