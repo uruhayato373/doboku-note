@@ -24,7 +24,10 @@ export function PracticeGuide({ position }: { position: PracticePosition }) {
     <nav id="practice-chapters" aria-label="業務から章を選ぶ"
       className="mb-7 scroll-mt-4 border-y border-(--rule-soft) dark:border-(--rule-soft) py-4">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <a href="#シリーズの地図" className="font-bold text-(--accent) hover:underline">全記事の目次を見る ↓</a>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 font-bold text-(--accent)">
+          <a href="#シリーズの地図" className="hover:underline">全記事の目次 ↓</a>
+          <a href="#配属先から入口を選ぶ" className="hover:underline">配属別の読み方 ↓</a>
+        </div>
         <span className="text-sm text-(--ink-muted)">全{book.chapters.length}章 · {book.lessons.length}記事</span>
       </div>
       <ol className="mt-3 grid gap-x-4 sm:grid-cols-2">
