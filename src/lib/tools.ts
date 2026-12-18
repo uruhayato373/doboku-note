@@ -26,6 +26,12 @@ export const TOOLS = [
     tag: "整理",
   },
   {
+    href: "/tools/keishin-gijutsusha-score",
+    title: "経審 技術職員数値の計算ツール",
+    desc: "1級・2級などの人数から、経審の技術職員数値と評点Z1を計算。2級の社員が1級を取ったときの増え方も表示。",
+    tag: "計算",
+  },
+  {
     href: "/tools/keiken-charcount",
     title: "施工経験記述 文字数チェッカー",
     desc: "第2次検定 問題1（施工経験記述）の答案が、本番の解答欄の字数に収まるかを判定（1級・2級）。",
@@ -98,6 +104,10 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'civil-practice-concrete-mix-acceptance': ['water-content'],
   'civil-practice-cost-and-design-change': ['cost-structure'],
   'civil-practice-cost-estimation-practice': ['cost-structure'],
+  // 2026-12-18: 経審の章と、技術職員を数える資格の記事から、技術職員数値の計算ツールへ（DN-1121）
+  'civil-practice-keishin-bidder-qualification': ['keishin-gijutsusha-score'],
+  'civil-practice-eigyosho-gijutsusha-shikaku': ['keishin-gijutsusha-score'],
+  'civil-construction-1-guide-market-value': ['keishin-gijutsusha-score'],
   'civil-construction-1-textbook-concrete-mix-design': ['water-content'],
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
   'concrete-engineer-textbook-mix-design': ['water-content'],
