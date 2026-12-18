@@ -15017,6 +15017,58 @@
         "待ち": "観測",
         "再開": "修正の統合後に手元でビルドし直して E2E を回し、その 2 日後に GA4 の localhost の閲覧を数える"
       }
+    },
+    {
+      "id": "DN-1401",
+      "at": "2026-12-18",
+      "task": "アクセス向上 3 点（Bing・索引・AI 検索）の実データ確認と本番反映後の作業",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-06",
+      "executor": "claude",
+      "session": "daily-2026-12-18",
+      "outcome": "resumed",
+      "note": "12/18 の fetch-metrics の記録が揃った",
+      "verification": null,
+      "commit": "4b78cc897e35",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1401",
+      "at": "2026-12-18",
+      "task": "アクセス向上 3 点（Bing・索引・AI 検索）の実データ確認と本番反映後の作業",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-06",
+      "executor": "claude",
+      "session": "daily-2026-12-18",
+      "outcome": "done",
+      "note": "",
+      "verification": "data/bing/snapshots/2026-12-18.json で crawl・crawlIssues・feeds が ok、sitemap は listed。事業記録に aiAssistantUsers、bot 監査の行に sessions と ai。openai は organic-other と確定。Cloudflare の基準線を更新（ai_bots_protection disabled）",
+      "commit": "4b78cc897e35",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1354",
+      "at": "2026-12-18",
+      "task": "公開日時を過ぎた YouTube ショート 2 本の日時を付け直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "daily-2026-12-18",
+      "outcome": "blocked",
+      "note": "12/18 の予約は2本とも処理待ちの時間切れで失敗（run 50167129206・50168361865）。古い非公開投稿で API の処理詳細が返らない可能性は未確認",
+      "verification": null,
+      "commit": "4b78cc897e35",
+      "changes": {
+        "待ち": "観測",
+        "再開": "確認 2026-12-19。朝の予約のあと、tenken-2 と ippanron-1 が scheduled になったか"
+      }
     }
   ]
 }

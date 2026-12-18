@@ -30,6 +30,7 @@ title: 計測・検証事故の記録
 - **未確認の点**: `openai` がどの区分に入っているか（Organic Search の「その他」か Referral か）は、手元に GA4 の鍵が無く問い合わせていない。保存済みの成長パックは区分で畳んだ後なので、過去分からは切り分けられない。
 - **対処**: 区分に頼らず、参照元の名前（`config/growth-cycle.json` の `aiSources`）で `ai-assistant` に寄せる（`scripts/lib/growth-pack.mjs` の `sourceGroup`）。どの区分に入っていても同じ結果になる。bot 監査は AI の参照元を人数の下限に満たなくても残し、セッション数も書く。事業記録には `aiAssistantUsers` を足した。
 - **読み方**: この変更の前後で `ai-assistant` の行は連続しない（変更後に増えた分は集計の直しで、流入の増加ではない）。区分の確定は、変更後の最初の成長パックで `organic-other` と `referral` のどちらが減ったかで読む。新しい AI の参照元が bot 監査に出たら `aiSources` に足す。
+- **確定（2026-12-18）**: `openai` は `organic-other` に入っていた。変更前の W48 と変更後の W49 の成長パックで、長い窓（base）の `organic-other` が 591→45 セッションに減り、`referral` は 508→588 で減っていない。
 
 ## 2026-12-05 — 見出しへのリンク（`#` の URL）の表示を足して、CTR が実際の数分の一に見えた
 
