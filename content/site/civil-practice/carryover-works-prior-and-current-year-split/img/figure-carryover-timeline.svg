@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="3月31日と5月31日を節目に、繰越しの手続の期限を並べた時系列。3月31日は年度の境目、5月31日は出納閉鎖と繰越計算書の期限。部分払と完成払の期限は約款の日数で数える。日付は自作の例">
+<!-- 自作の時系列。日付は設問の例。法令の日付と約款の日数を色で分ける -->
+<defs>
+<style>
+text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+.h { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+.s { font-size: 11px; fill: #555; }
+.ax { stroke: #8a8a8a; stroke-width: 2; }
+.bnd { stroke: #b22234; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+.law { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+.ctr { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+.ex { fill: #fff; stroke: #555; stroke-width: 1.5; }
+</style>
+</defs>
+<line x1="112" y1="24" x2="112" y2="420" class="ax"/>
+<text x="100" y="32" text-anchor="end" class="h">前年度12月</text>
+<circle cx="112" cy="28" r="6" class="ex"/>
+<text x="126" y="32">契約（工期は翌年度6月30日）</text>
+<text x="100" y="70" text-anchor="end" class="h">1月</text>
+<circle cx="112" cy="66" r="6" class="ex"/>
+<text x="126" y="70">前払金32,000千円を支払</text>
+<text x="100" y="108" text-anchor="end" class="h">3月25日</text>
+<circle cx="112" cy="104" r="6" class="ctr"/>
+<text x="126" y="108">部分払の確認を請求</text>
+<line x1="14" y1="132" x2="386" y2="132" class="bnd"/>
+<text x="16" y="126" class="s">3月31日</text>
+<text x="16" y="146" class="s">4月1日</text>
+<circle cx="112" cy="132" r="6" class="law"/>
+<text x="126" y="136" class="h">年度の境目（第208条）</text>
+<text x="100" y="172" text-anchor="end" class="h">4月5日</text>
+<circle cx="112" cy="168" r="6" class="ctr"/>
+<text x="126" y="172">確認の検査（請求から14日以内）</text>
+<text x="100" y="210" text-anchor="end" class="h">4月19日</text>
+<circle cx="112" cy="206" r="6" class="ctr"/>
+<text x="126" y="210">部分払の支払は遅くともこの日</text>
+<text x="126" y="226" class="s">同日に請求した場合。年度所属は別に確認</text>
+<text x="100" y="262" text-anchor="end" class="h">5月31日</text>
+<circle cx="112" cy="258" r="6" class="law"/>
+<text x="126" y="262">出納の閉鎖（第235条の5）</text>
+<text x="126" y="278">繰越計算書の調製の期限（施行令第146条）</text>
+<text x="100" y="314" text-anchor="end" class="h">6月30日</text>
+<circle cx="112" cy="310" r="6" class="ex"/>
+<text x="126" y="314">完了予定期日（繰越後）</text>
+<text x="126" y="330" class="s">完成を通知し、検査を受ける</text>
+<text x="100" y="364" text-anchor="end" class="h">7月14日</text>
+<circle cx="112" cy="360" r="6" class="ctr"/>
+<text x="126" y="364">完成検査の期限（通知から14日）</text>
+<text x="100" y="402" text-anchor="end" class="h">8月23日</text>
+<circle cx="112" cy="398" r="6" class="ctr"/>
+<text x="126" y="402">完成払は遅くともこの日</text>
+<text x="126" y="418" class="s">検査の日に請求し40日以内</text>
+<rect x="40" y="440" width="14" height="14" class="law"/>
+<text x="60" y="452" class="s">法令の日付</text>
+<rect x="150" y="440" width="14" height="14" class="ctr"/>
+<text x="170" y="452" class="s">約款の日数</text>
+<circle cx="254" cy="447" r="6" class="ex"/>
+<text x="268" y="452" class="s">設問の設定</text>
+<text x="40" y="478" class="s">日付は自作の例。団体の契約書で日数を確かめる</text>
+</svg>
