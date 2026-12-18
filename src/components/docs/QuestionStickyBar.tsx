@@ -77,11 +77,11 @@ export default function QuestionStickyBar({ items, links }: { items: readonly Qu
           onClick={() => setOpen((v) => !v)}
           className="focus-ring flex min-h-11 w-full items-center justify-between gap-3 px-4 text-left"
         >
-          <span className="text-[14px] text-(--ink)">
+          <span className="text-px-14 text-(--ink)">
             問 <span className="font-mono font-bold tabular-nums">{current?.label}</span>
-            <span className="ml-2 text-[12px] text-(--ink-muted)">{currentIndex + 1} / {items.length}</span>
+            <span className="ml-2 text-px-12 text-(--ink-muted)">{currentIndex + 1} / {items.length}</span>
           </span>
-          <span className="text-[13px] font-bold text-(--accent)">
+          <span className="text-px-13 font-bold text-(--accent)">
             番号を選ぶ <span aria-hidden="true">{open ? '▴' : '▾'}</span>
           </span>
         </button>

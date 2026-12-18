@@ -65,7 +65,7 @@ export default function ContactPage() {
 
         {/* お問い合わせの種類 */}
         <MetaCard serifTitle title="お問い合わせの例" className="mb-6">
-          <ul className="space-y-2 text-[15px] text-(--ink-body)">
+          <ul className="space-y-2 text-px-15 text-(--ink-body)">
             <li className="flex items-start gap-2">
               <span className="text-(--accent) mt-1 shrink-0">●</span>
               <span>コンテンツの誤り・古い情報のご指摘</span>

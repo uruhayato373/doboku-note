@@ -21,7 +21,7 @@ export default function ZoomableFigure({ src, alt, children }: { src: string; al
         {/* 半透明・薄い文字だとコントラスト 3.86 で Lighthouse の a11y を割る（2026-11-26〜 夜間が赤・DN-1318） */}
         <span
           aria-hidden="true"
-          className="absolute right-1.5 bottom-1.5 rounded-card-inline bg-(--paper) px-1.5 py-0.5 text-[11px] text-(--ink-body)"
+          className="absolute right-1.5 bottom-1.5 rounded-card-inline bg-(--paper) px-1.5 py-0.5 text-px-11 text-(--ink-body)"
         >
           拡大
         </span>
@@ -36,7 +36,7 @@ export default function ZoomableFigure({ src, alt, children }: { src: string; al
           <button
             type="button"
             onClick={() => dialog.current?.close()}
-            className="focus-ring min-h-11 rounded-card-inline border border-(--rule-soft) px-3 text-[13px] text-(--ink) dark:border-(--rule-soft)"
+            className="focus-ring min-h-11 rounded-card-inline border border-(--rule-soft) px-3 text-px-13 text-(--ink) dark:border-(--rule-soft)"
           >
             閉じる
           </button>

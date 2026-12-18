@@ -40,7 +40,7 @@ function ExamChipLink({
     <Link
       href={href}
       className={`focus-ring inline-flex items-center rounded-card-inline border border-(--rule-soft) bg-(--accent-fill) py-2 font-medium text-(--accent) transition-colors hover:border-(--accent) ${
-        dense ? 'px-2.5 font-mono text-[13px] tabular-nums' : 'px-3 text-sm'
+        dense ? 'px-2.5 font-mono text-px-13 tabular-nums' : 'px-3 text-sm'
       }`}
     >
       {children}

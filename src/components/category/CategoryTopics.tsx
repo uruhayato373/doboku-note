@@ -28,8 +28,8 @@ export default function CategoryTopics({ docs }: { docs: DocMeta[] }) {
   if (items.length === 0) return null;
   return (
     <section className="mt-12 border-t border-(--rule-soft) pt-8 dark:border-(--rule-soft)" aria-labelledby="category-topics-heading">
-      <h2 id="category-topics-heading" className="font-serif text-[20px] font-bold text-(--ink)">テーマから探す</h2>
-      <p className="mt-2 text-[14px] leading-[1.8] text-(--ink-muted)">
+      <h2 id="category-topics-heading" className="font-serif text-px-20 font-bold text-(--ink)">テーマから探す</h2>
+      <p className="mt-2 text-px-14 leading-[1.8] text-(--ink-muted)">
         同じテーマを、ほかの資格の試験対策・現場の実務・公的基準と合わせて読めます。
       </p>
       <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2" data-cta="nav" data-cta-label="category-topics">

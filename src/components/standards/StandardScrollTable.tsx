@@ -19,7 +19,7 @@ export default function StandardScrollTable(props: ComponentProps<'table'>) {
       {/* 案内の行は最初から置いて高さを確保し、はみ出すときだけ見せる（表示後に差し込むと表から下が押し下がり CLS になる） */}
       <p
         id={hintId}
-        className={`standard-scroll-table-hint mb-1 text-[12px] text-(--ink-muted) ${overflow ? '' : 'invisible'}`}
+        className={`standard-scroll-table-hint mb-1 text-px-12 text-(--ink-muted) ${overflow ? '' : 'invisible'}`}
         aria-hidden={overflow ? undefined : true}
       >
         <span aria-hidden="true">↔</span> 左右にスクロールして表を読む

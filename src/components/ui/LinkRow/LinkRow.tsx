@@ -51,7 +51,7 @@ export default function LinkRow({ href, title, eyebrow, description, marker, met
     <div className="min-w-0 flex-1">
       {eyebrow && <Eyebrow variant="plain">{eyebrow}</Eyebrow>}
       <Title className={`line-clamp-2 block ${color}${serif ? ' font-serif' : ''}`}>{title}</Title>
-      {description && <span className="mt-0.5 line-clamp-2 block text-[13px] text-(--ink-muted)">{description}</span>}
+      {description && <span className="mt-0.5 line-clamp-2 block text-px-13 text-(--ink-muted)">{description}</span>}
     </div>
     {meta && <span className="shrink-0 text-xs text-(--ink-muted)">{meta}</span>}
     {arrow && !current && <Arrow className="text-(--accent)" />}

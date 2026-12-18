@@ -20,7 +20,7 @@ interface PageHeaderProps {
   /** h1 上のアクセント eyebrow（小ラベル） */
   label?: ReactNode;
   title: ReactNode;
-  /** 'default' = text-[26px] sm:text-[32px] / 'lg' = text-[30px] sm:text-[38px] */
+  /** 'default' = text-px-26 sm:text-px-32 / 'lg' = text-px-30 sm:text-px-38 */
   titleSize?: 'default' | 'lg';
   /** h1 下のリード文 */
   lead?: ReactNode;
@@ -33,8 +33,8 @@ interface PageHeaderProps {
 }
 
 const TITLE_SIZES = {
-  default: 'text-[26px] sm:text-[32px]',
-  lg: 'text-[30px] sm:text-[38px]',
+  default: 'text-px-26 sm:text-px-32',
+  lg: 'text-px-30 sm:text-px-38',
 };
 
 function HeaderStack({
@@ -49,7 +49,7 @@ function HeaderStack({
     <>
       {breadcrumb && breadcrumb.length > 0 && <Breadcrumb items={breadcrumb} />}
       {label && (
-        <div className="inline-flex items-center font-mono text-[11px] uppercase tracking-wider text-(--accent) px-2.5 py-1 bg-(--accent-fill) rounded-full mb-4">
+        <div className="inline-flex items-center font-mono text-px-11 uppercase tracking-wider text-(--accent) px-2.5 py-1 bg-(--accent-fill) rounded-full mb-4">
           {label}
         </div>
       )}
@@ -60,11 +60,11 @@ function HeaderStack({
         {title}
       </h1>
       {lead && (
-        <p className="mt-3 text-[15px] sm:text-[16px] text-(--ink-body) leading-[1.9] max-w-[62ch]">
+        <p className="mt-3 text-px-15 sm:text-px-16 text-(--ink-body) leading-[1.9] max-w-[62ch]">
           {lead}
         </p>
       )}
-      {meta && <div className="mt-3 font-mono text-[11px] text-(--ink-muted)">{meta}</div>}
+      {meta && <div className="mt-3 font-mono text-px-11 text-(--ink-muted)">{meta}</div>}
     </>
   );
 }

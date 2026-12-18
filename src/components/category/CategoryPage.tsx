@@ -180,10 +180,10 @@ export default async function CategoryPage({
                   { label: cat.label },
                 ]}
               />
-              <h1 className="font-serif font-bold tracking-tight text-(--ink) text-[24px] sm:text-[28px] leading-[1.3] mb-2">
+              <h1 className="font-serif font-bold tracking-tight text-(--ink) text-px-24 sm:text-px-28 leading-[1.3] mb-2">
                 {cat.label}
               </h1>
-              <p className="text-[15px] leading-[1.8] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
+              <p className="text-px-15 leading-[1.8] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
             </div>
             <CategoryJumpNav category={slug} />
             <StudyRoutes category={slug} />
@@ -206,7 +206,7 @@ export default async function CategoryPage({
                 </Link>
               </p>
             )}
-            <div className="pt-8 text-[17px] leading-[1.9]">
+            <div className="pt-8 text-px-17 leading-[1.9]">
           {docs.length === 0 ? (
             <div className="text-center py-12">
               <p className="text-(--ink-muted) text-lg">

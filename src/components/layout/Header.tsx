@@ -220,10 +220,10 @@ export default function Header() {
                 href="/"
                 className="focus-ring flex items-baseline gap-2 sm:gap-3 rounded-card-inline hover:opacity-80 transition-opacity"
               >
-                <span className="font-serif text-[26px] sm:text-[32px] font-black tracking-tight leading-none text-(--ink)">
+                <span className="font-serif text-px-26 sm:text-px-32 font-black tracking-tight leading-none text-(--ink)">
                   doboku
                 </span>
-                <span className="font-mono text-[10px] sm:text-xs text-(--ink-muted) tracking-widest uppercase">
+                <span className="font-mono text-px-10 sm:text-xs text-(--ink-muted) tracking-widest uppercase">
                   — note
                 </span>
               </Link>
@@ -257,7 +257,7 @@ export default function Header() {
                 className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
               >
                 <Search className="w-5 h-5" />
-                <span className="text-[11px] font-medium">検索</span>
+                <span className="text-px-11 font-medium">検索</span>
               </Link>
 
               {/* 資格一覧ドロップダウン */}
@@ -269,7 +269,7 @@ export default function Header() {
                   className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
                 >
                   <GraduationCap className="w-5 h-5" />
-                  <span className="flex items-center gap-0.5 text-[11px] font-medium">
+                  <span className="flex items-center gap-0.5 text-px-11 font-medium">
                     資格一覧
                     <ChevronDown className={`w-3 h-3 transition-transform duration-200 ${isCategoryOpen ? 'rotate-180' : ''}`} />
                   </span>
@@ -305,7 +305,7 @@ export default function Header() {
                 className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
               >
                 <Tags className="w-5 h-5" />
-                <span className="text-[11px] font-medium">テーマ</span>
+                <span className="text-px-11 font-medium">テーマ</span>
               </Link>
 
               <Link
@@ -313,7 +313,7 @@ export default function Header() {
                 className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
               >
                 <BookOpen className="w-5 h-5" />
-                <span className="text-[11px] font-medium">{getAreaLabel('standards')}</span>
+                <span className="text-px-11 font-medium">{getAreaLabel('standards')}</span>
               </Link>
 
               <Link
@@ -321,7 +321,7 @@ export default function Header() {
                 className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
               >
                 <Layers className="w-5 h-5" />
-                <span className="text-[11px] font-medium">教材</span>
+                <span className="text-px-11 font-medium">教材</span>
               </Link>
 
               <Link
@@ -329,7 +329,7 @@ export default function Header() {
                 className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
               >
                 <HardHat className="w-5 h-5" />
-                <span className="text-[11px] font-medium">計算・演習</span>
+                <span className="text-px-11 font-medium">計算・演習</span>
               </Link>
 
               <Link
@@ -337,7 +337,7 @@ export default function Header() {
                 className="focus-ring flex flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors"
               >
                 <User className="w-5 h-5" />
-                <span className="text-[11px] font-medium">About</span>
+                <span className="text-px-11 font-medium">About</span>
               </Link>
               <div className="ml-2 pl-2 border-l border-(--rule-soft)">
                 <ThemeToggle />

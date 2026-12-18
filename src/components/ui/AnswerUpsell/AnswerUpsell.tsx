@@ -22,10 +22,10 @@ export default function AnswerUpsell({ slug }: { readonly slug: string }) {
       data-cta-placement="answer"
       className="card-surface-content focus-ring not-prose group mt-3 block px-4 py-3 no-underline hover:border-brand dark:hover:border-brand transition-colors"
     >
-      <span className="block text-[14px] font-bold leading-snug text-ink-strong">
+      <span className="block text-px-14 font-bold leading-snug text-ink-strong">
         ほかの選択肢がなぜ誤りか・適切かと、この問題の引っかけ（要点）は過去問 PDF 合本に収録
       </span>
-      <span className="mt-1 flex items-center gap-1 text-[13px] text-brand-deep dark:text-brand group-hover:underline">
+      <span className="mt-1 flex items-center gap-1 text-px-13 text-brand-deep dark:text-brand group-hover:underline">
         {product.shortTitle ?? product.title}を note で見る
         <Arrow />
       </span>

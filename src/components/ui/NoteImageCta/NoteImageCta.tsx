@@ -35,7 +35,7 @@ export default function NoteImageCta({ href, image, trackLabel, placement, compa
     {(compact || showDescription) && image.caption && <span className="block min-w-0 bg-(--paper) px-4 py-3 text-(--ink)">
       <span className="block text-sm font-bold leading-relaxed">{image.caption.title}</span>
       {showDescription && <span className="mt-2 block text-sm leading-relaxed text-(--ink-body)">{image.caption.description}</span>}
-      {actionLabel && <span className="mt-2 block text-[13px] font-bold text-(--accent)">{actionLabel}</span>}
+      {actionLabel && <span className="mt-2 block text-px-13 font-bold text-(--accent)">{actionLabel}</span>}
     </span>}
   </a></>;
 }

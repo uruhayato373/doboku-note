@@ -132,14 +132,14 @@ function StandardEntryChapters({ agencyId, heading = '共通仕様書を章か�
   return (
     <MetaCard padding="compact" ariaLabel={heading} trackNav="standards-entry-chapter" className="dark:border-(--rule-soft)" title={heading}>
       {entry.document.agencyId !== agencyId && (
-        <p className="mt-1 text-[12px] text-(--ink-muted)">{entry.document.agencyName}版（本文が共通の地域をまとめた版）</p>
+        <p className="mt-1 text-px-12 text-(--ink-muted)">{entry.document.agencyName}版（本文が共通の地域をまとめた版）</p>
       )}
       <LinkRowList className="mt-1">
         {entry.chapters.map((chapter) => (
           <LinkRow
             key={chapter.chapterId}
             href={standardChapterPath(entry.document, chapter)}
-            marker={<span className="shrink-0 font-mono text-[11px] text-(--ink-muted)">{chapter.chapterId}</span>}
+            marker={<span className="shrink-0 font-mono text-px-11 text-(--ink-muted)">{chapter.chapterId}</span>}
             title={`${chapter.bookTitle}・${chapter.chapterTitle}`}
           />
         ))}
