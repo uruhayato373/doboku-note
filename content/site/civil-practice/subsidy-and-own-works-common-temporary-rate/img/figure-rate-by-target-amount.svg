@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="共通仮設費率は対象額が大きいほど下がる曲線で、契約全体の点より補助分だけの点が高い位置にある図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{stroke:#d7d7d7;stroke-width:1}
+.a{stroke:#555;stroke-width:1.5}
+.c{fill:none;stroke:#2e6da4;stroke-width:2}
+.q{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:3 3}
+</style></defs>
+<text class="s" x="60" y="46" text-anchor="start">共通仮設費率（%）</text>
+<line class="g" x1="60" y1="330" x2="352" y2="330"/><text class="s" x="54" y="334" text-anchor="end">4</text>
+<line class="g" x1="60" y1="240" x2="352" y2="240"/><text class="s" x="54" y="244" text-anchor="end">7</text>
+<line class="g" x1="60" y1="150" x2="352" y2="150"/><text class="s" x="54" y="154" text-anchor="end">10</text>
+<line class="g" x1="60" y1="60" x2="352" y2="60"/><text class="s" x="54" y="64" text-anchor="end">13</text>
+<line class="a" x1="60" y1="330" x2="352" y2="330"/><line class="a" x1="60" y1="60" x2="60" y2="330"/>
+<text class="s" x="89" y="352" text-anchor="middle">1,000万</text>
+<text class="s" x="219" y="352" text-anchor="middle">1億</text>
+<text class="s" x="350" y="352" text-anchor="middle">10億</text>
+<polyline class="c" points="60,74 76,94 89,109 112,134 128,151 151,173 180,198 201,215 230,236 259,256 282,270 321,292 350,307"/>
+<line class="q" x1="201" y1="215" x2="201" y2="330"/><line class="q" x1="230" y1="236" x2="230" y2="330"/>
+<circle cx="201" cy="215" r="5" fill="#b22234"/><circle cx="230" cy="236" r="5" fill="#3a7d44"/>
+<text class="b" x="191" y="209" text-anchor="end">7.84%</text><text class="b" x="240" y="254" text-anchor="start">7.12%</text>
+<text class="s" x="206" y="372" text-anchor="middle">対象額（円・対数目盛）</text>
+<circle cx="39" cy="402" r="5" fill="#b22234"/><text class="s" x="52" y="406" text-anchor="start">補助分だけで出した率（対象額 7,200 万円）</text>
+<circle cx="39" cy="424" r="5" fill="#3a7d44"/><text class="s" x="52" y="428" text-anchor="start">契約全体の率（対象額 1.2 億円）</text>
+<text class="s" x="30" y="458" text-anchor="start">国直轄の河川工事の式 Kr＝238.6×P^−0.1888 を</text>
+<text class="s" x="30" y="476" text-anchor="start">仮置きした自作の例。団体の率表は別に確かめる</text>
+</svg>
