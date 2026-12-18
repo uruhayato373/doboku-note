@@ -4112,7 +4112,22 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「台帳と被災横断図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第10章 A-37 に関連。教材案「台帳と被災横断図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/pre-disaster-road-width-evidence/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "台帳の車道幅員と区域境界線の間隔は一致しない。台帳・空中写真・実測が、同じ断面のどこを言えるかを並べた図",
+                  "figKey": "civil-practice/pre-disaster-road-width-evidence/img/figure-evidence-sections"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "縮尺千分の一の台帳図面で、図上 14 mm の区域の間隔に 1,000 を掛けると実寸 14 m。車道 6.0 m との差 8 m は車道以外の合計",
+                  "figKey": "civil-practice/pre-disaster-road-width-evidence/img/figure-scale-reading"
+                }
+              ]
             },
             {
               "id": "P038",
@@ -4122,7 +4137,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「撮影方向の平面図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第10章 A-37 に関連。教材案「撮影方向の平面図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "道路の横断図。全幅員 5.0 m のうち、路肩側 2.5 m が崩れ、交通できる幅員が 2.5 m と示されている",
+                  "figKey": "civil-practice/emergency-removal-before-photo-range/img/figure-cross-section-widths"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "崩土のある市道の平面図。起点と終点にポール、5 か所の撮影位置と向きが矢印で書かれ、写真番号と結ばれている",
+                  "figKey": "civil-practice/emergency-removal-before-photo-range/img/figure-photo-position-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "撤去前の撮影チェック表の様式案。全景と前後、起点と終点、延長、横断、崩土、撮影位置と向きの6項目に、確かめる欄がある",
+                  "figKey": "civil-practice/emergency-removal-before-photo-range/img/figure-before-removal-checklist"
+                }
+              ]
             },
             {
               "id": "P039",
@@ -4152,7 +4187,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「時点別の比較図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第10章 A-37 に関連。教材案「時点別の比較図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "設置・点検・補修・被災の時点ごとに、護岸の資料が揃っているかを、資料あり・なし・未確認で並べた自作の一覧の例",
+                  "figKey": "civil-practice/pre-existing-damage-vs-disaster-extent/img/figure-material-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "同じ横断位置で、設置時・点検時・被災後の河床線を重ね、被災前からの低下量と今回の出水での低下量を別々に示した自作の断面図",
+                  "figKey": "civil-practice/pre-existing-damage-vs-disaster-extent/img/figure-three-time-cross-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "延長60mの護岸の平面で、点検記録のある25m区間の被災前の侵食と、60m全体の今回の崩壊が重なる範囲と、記録の無い35m区間を示した自作の図",
+                  "figKey": "civil-practice/pre-existing-damage-vs-disaster-extent/img/figure-plan-sections"
+                }
+              ]
             },
             {
               "id": "P042",
@@ -4162,7 +4217,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「復旧案の断面比較」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第10章 A-37 に関連。教材案「復旧案の断面比較」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "同じ形で直せるか、同じ位置で法長や根入れを変えれば直せるか、位置を変えるかの順に分かれる判断図（自作）",
+                  "figKey": "civil-practice/original-form-restoration-difficulty-reasons/img/figure-classification-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "河床が下がって根入れが浅くなった護岸の原形断面と、法長を増して根継ぎした断面の比較（自作の例）",
+                  "figKey": "civil-practice/original-form-restoration-difficulty-reasons/img/figure-bed-lowering-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "旧道路が地すべりで埋没し、復旧の線形を山側にずらした平面図（自作の例）",
+                  "figKey": "civil-practice/original-form-restoration-difficulty-reasons/img/figure-landslide-road-plan"
+                }
+              ]
             },
             {
               "id": "P043",
@@ -4172,7 +4247,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「資材の転用表」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第10章 A-37 に関連。教材案「資材の転用表」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/emergency-and-permanent-works-material-double-count/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "応急工事で設置した鋼矢板が、応急工事費、本復旧での使い回し、本復旧での新設の三つに分かれ、費用の入る欄が異なる流れ図。自作の例",
+                  "figKey": "civil-practice/emergency-and-permanent-works-material-double-count/img/figure-material-destinations"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "応急と本復旧の品目を並べて二重を見つける表の様式案。同じ区間の鋼矢板は二重の疑い、転用は費用の比較、別区間の土のうは別の物。自作の例",
+                  "figKey": "civil-practice/emergency-and-permanent-works-material-double-count/img/figure-double-count-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "護岸の平面図。応急の仮締切 50 m と、本復旧の設計の仮締切が、同じ起点・終点で 2 本並ぶ。自作の例で縮尺なし",
+                  "figKey": "civil-practice/emergency-and-permanent-works-material-double-count/img/figure-cofferdam-overlap-plan"
+                }
+              ]
             },
             {
               "id": "P044",
@@ -4192,7 +4287,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「修正対照表」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第10章 A-37 に関連。教材案「修正対照表」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "査定の朱書き・付箋・決定設計書が、実施設計書の事業費の総額、数量・工種・条件、単価・歩掛・図面に対応し、3組とも修正対照表に集まる流れ図",
+                  "figKey": "civil-practice/assessment-revision-to-detailed-design-transfer/img/figure-records-to-detailed-design"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "決定工事費の3割と300万円・1,000万円の上限で増減額の許容範囲が決まるグラフ。800万円の箇所は300万円以内",
+                  "figKey": "civil-practice/assessment-revision-to-detailed-design-transfer/img/figure-minor-change-line"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "査定の決定内容と実施設計の内容を並べ、差と対応を書き込む対照表の例。延長、工事費、根固工、法長、起点側の5行。数値は架空",
+                  "figKey": "civil-practice/assessment-revision-to-detailed-design-transfer/img/figure-revision-comparison-table"
+                }
+              ]
             },
             {
               "id": "P046",
@@ -4202,7 +4317,27 @@
                 "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
               ],
               "wave": 4,
-              "note": "第10章 A-37 に関連。教材案「変更理由の整理票」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第10章 A-37 に関連。教材案「変更理由の整理票」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/restoration-method-change-consultation-cost-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "工法変更が軽微な変更に当たるかを、内容と金額の2段で判定し、当たらなければ協議・同意に進む流れ図",
+                  "figKey": "civil-practice/restoration-method-change-consultation-cost-record/img/figure-method-change-judgment-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "被災から成功認定まで、工法変更に至る各時点と残す記録を並べた時系列図（日付は例）",
+                  "figKey": "civil-practice/restoration-method-change-consultation-cost-record/img/figure-timeline-records"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "査定決定から精算までの金額（架空の例）と、各段階で残す書類を並べた対応表",
+                  "figKey": "civil-practice/restoration-method-change-consultation-cost-record/img/figure-cost-record-correspondence"
+                }
+              ]
             },
             {
               "id": "P047",
