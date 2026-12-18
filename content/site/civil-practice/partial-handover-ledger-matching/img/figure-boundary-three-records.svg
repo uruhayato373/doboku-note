@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="道路の平面図で、設計図書の指定部分と引渡し書類の添付図の着色が、No.12とNo.13の間でずれる例を、測点をそろえた3本の帯で示した図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.u{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="36" y="22">縮尺 1:1,000（自作の例）</text>
+<text class="s" x="366" y="22" text-anchor="end">北は上</text>
+<rect class="j" x="36" y="44" width="280.6" height="36"/>
+<rect class="u" x="316.6" y="44" width="23.4" height="36"/>
+<path d="M36 62H340" stroke="#555" stroke-width="1" stroke-dasharray="6 4" fill="none"/>
+<path d="M36 38V86M176.3 38V86M316.6 38V86M340 38V86" stroke="#555" stroke-width="1" fill="none"/>
+<text class="s" x="36" y="100" text-anchor="middle">No.0</text>
+<text class="s" x="176.3" y="100" text-anchor="middle">No.6</text>
+<text class="s b" x="316.6" y="34" text-anchor="middle">No.12</text>
+<text class="s" x="340" y="100" text-anchor="middle">No.13</text>
+<text class="s" x="170" y="66" text-anchor="middle">道路（指定部分）</text>
+<path d="M316.6 40V268" stroke="#b22234" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+<text class="b" x="36" y="132">① 設計図書の指定部分</text>
+<rect class="j" x="36" y="140" width="280.6" height="18"/>
+<text class="b" x="36" y="184">② 引渡し書類の添付図の着色</text>
+<rect class="j" x="36" y="192" width="280.6" height="18"/>
+<rect class="d" x="316.6" y="192" width="23.4" height="18"/>
+<text class="b" x="36" y="236">③ 台帳・供用の公示に写す範囲</text>
+<rect x="36" y="244" width="280.6" height="18" fill="#fff" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="s" x="176" y="257" text-anchor="middle">①の線に合わせて写す</text>
+<text class="s" x="316.6" y="284" text-anchor="middle">No.12 の線</text>
+<rect class="k" x="30" y="304" width="340" height="108" rx="6"/>
+<text class="b" x="44" y="328">ずれを見つけたときの順番</text>
+<text x="44" y="352">1 設計図書の指定を読む（約款第39条）</text>
+<text x="44" y="374">2 設計変更・協議の記録の有無を確かめる</text>
+<text x="44" y="396">3 無ければ、添付図と台帳案を指定に合わせる</text>
+<rect class="j" x="30" y="432" width="18" height="14" rx="3"/><text class="s" x="56" y="444">指定部分</text>
+<rect class="u" x="130" y="432" width="18" height="14" rx="3"/><text class="s" x="156" y="444">未引渡し</text>
+<rect class="d" x="230" y="432" width="18" height="14" rx="3"/><text class="s" x="256" y="444">添付図だけが含む区間</text>
+<text class="s" x="30" y="476">測点・延長・着色は、この記事の設問用に作った例</text>
+</svg>
