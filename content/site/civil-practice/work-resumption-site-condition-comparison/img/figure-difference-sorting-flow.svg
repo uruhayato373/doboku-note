@@ -1,0 +1,63 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="現場の状態の差を第18条・第20条・第28条・第30条のどれで読むかの判断の流れ">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .rl { stroke: #b22234; stroke-width: 2; fill: none; stroke-dasharray: 4 3; }
+  </style>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <text class="b" x="24" y="20">差の振り分け（自作の例・判断の流れの整理）</text>
+  <rect class="brand" x="24" y="30" width="342" height="30" rx="4"/>
+  <text class="t12 b" x="195" y="50" text-anchor="middle">差が見つかる（中止時の記録と並べる）</text>
+  <path class="ar" d="M195 60 L195 76" marker-end="url(#ah)"/>
+  <rect class="brand" x="24" y="76" width="210" height="40" rx="4"/>
+  <text class="t12" x="129" y="93" text-anchor="middle">設計図書の施工条件と</text>
+  <text class="t12" x="129" y="109" text-anchor="middle">現場が一致しない事実か</text>
+  <path class="ar" d="M234 96 L252 96" marker-end="url(#ah)"/>
+  <rect class="pos" x="252" y="76" width="114" height="40" rx="4"/>
+  <text class="b" x="309" y="93" text-anchor="middle">はい → 第18条</text>
+  <text class="m" x="309" y="108" text-anchor="middle">通知と確認</text>
+  <path class="ar" d="M195 116 L195 132" marker-end="url(#ah)"/>
+  <text class="m" x="205" y="128">いいえ</text>
+  <rect class="brand" x="24" y="132" width="210" height="40" rx="4"/>
+  <text class="t12" x="129" y="149" text-anchor="middle">天災等か（発注者も受注者も</text>
+  <text class="t12" x="129" y="165" text-anchor="middle">責めに帰せない）</text>
+  <path class="ar" d="M234 152 L252 152" marker-end="url(#ah)"/>
+  <rect class="warn" x="252" y="132" width="114" height="40" rx="4"/>
+  <text class="b" x="309" y="149" text-anchor="middle">いいえ → 第28条</text>
+  <text class="m" x="309" y="164" text-anchor="middle">盗難は団体で確認</text>
+  <path class="ar" d="M195 172 L195 188" marker-end="url(#ah)"/>
+  <text class="m" x="205" y="184">はい</text>
+  <rect class="brand" x="24" y="188" width="210" height="40" rx="4"/>
+  <text class="t12" x="129" y="205" text-anchor="middle">設計図書の基準を超えたか</text>
+  <text class="m" x="129" y="221" text-anchor="middle">（降雨は雨量の例）</text>
+  <path class="ar" d="M234 208 L252 208" marker-end="url(#ah)"/>
+  <rect class="warn" x="252" y="188" width="114" height="40" rx="4"/>
+  <text class="m" x="309" y="205" text-anchor="middle">超えない・注意義務</text>
+  <text class="b" x="309" y="220" text-anchor="middle">を怠った → 第28条</text>
+  <path class="ar" d="M195 228 L195 244" marker-end="url(#ah)"/>
+  <text class="m" x="205" y="240">超える</text>
+  <rect class="pos" x="24" y="244" width="342" height="64" rx="4"/>
+  <text class="t12 b" x="195" y="264" text-anchor="middle">第30条（不可抗力による損害）</text>
+  <text class="m" x="195" y="282" text-anchor="middle">直ちに通知 → 発注者が調査して確認</text>
+  <text class="m" x="195" y="298" text-anchor="middle">確認できる損害の合計のうち、1%を超える額</text>
+  <rect class="warn" x="24" y="324" width="342" height="56" rx="4"/>
+  <text class="t12 b" x="195" y="344" text-anchor="middle">別の筋: 中止に伴う増加費用・損害</text>
+  <text class="m" x="195" y="362" text-anchor="middle">第20条第3項（団体の契約書と規程で確かめる）</text>
+  <rect class="brand" x="24" y="400" width="14" height="14" rx="4"/>
+  <text class="m" x="44" y="411">条文の要件で判断する箇所</text>
+  <rect class="warn" x="24" y="422" width="14" height="14" rx="4"/>
+  <text class="m" x="44" y="433">団体の規程・契約書で確かめる箇所</text>
+  <text class="m" x="24" y="462">現行の約款（令和7年12月2日改正）の条番号。</text>
+  <text class="m" x="24" y="478">平成28年のガイドラインは不可抗力を</text>
+  <text class="m" x="24" y="494">「第29条」と書く（当時の番号）</text>
+</svg>
