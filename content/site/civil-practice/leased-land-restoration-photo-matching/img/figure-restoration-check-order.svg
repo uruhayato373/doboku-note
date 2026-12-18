@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="原状回復の範囲を、借りた人、契約書の条項、民法第621条、設計図書の存置、補償の別枠の順に確かめる流れ図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="13" fill="#1a3a5c">
+<!-- 自作の例。確認の順番を示す -->
+<defs><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#555"/></marker></defs>
+<rect x="24" y="20" width="342" height="58" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="38" y="45" text-anchor="start">1 借りた人と返す相手は誰か</text>
+<text x="38" y="64" font-size="11" fill="#555" text-anchor="start">市か受注者か。借地契約書で確かめる</text>
+<line x1="195" y1="78" x2="195" y2="97" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="98" width="342" height="58" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="38" y="123" text-anchor="start">2 借地契約書の原状回復の条項</text>
+<text x="38" y="142" font-size="11" fill="#555" text-anchor="start">様式は団体ごとに違う。規程で確かめる</text>
+<line x1="195" y1="156" x2="195" y2="175" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="176" width="342" height="58" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="38" y="201" text-anchor="start">3 民法第621条</text>
+<text x="38" y="220" font-size="11" fill="#555" text-anchor="start">借りた後に生じた損傷か。通常の損耗は除く</text>
+<line x1="195" y1="234" x2="195" y2="253" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="254" width="342" height="58" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="38" y="279" text-anchor="start">4 設計図書の存置の定め</text>
+<text x="38" y="298" font-size="11" fill="#555" text-anchor="start">存置なら、地権者の承諾と記録を確かめる</text>
+<line x1="195" y1="312" x2="195" y2="331" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="332" width="342" height="58" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="38" y="357" text-anchor="start">5 補償は別枠か</text>
+<text x="38" y="376" font-size="11" fill="#555" text-anchor="start">戻せない使い方は要綱第23条の2を参照</text>
+<text x="24" y="424" font-size="11" fill="#555" text-anchor="start">上から順に確かめ、決まらない点は</text>
+<text x="24" y="444" font-size="11" fill="#555" text-anchor="start">決めずに団体の規程と契約で確かめる。</text>
+<text x="24" y="464" font-size="11" fill="#555" text-anchor="start">写真は、2 と 3 の判断の根拠になる。</text>
+</svg>
