@@ -1,12 +1,13 @@
 // note 再公開ドリフト検出の共有ロジック（副作用なし・CLI から分離）。
 // check-note-republish.mjs（surfacer）と note-publish.mjs / note-update-body.mjs（公開時記録）が共用。
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
-import { dirname } from 'node:path';
+import { dirname, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { todayJst } from './jst-date.mjs';
 import { loadSiteRoutes, rewriteLegacySiteLinks } from './site-links.mjs';
 import { expectedPdfName } from './note-delivery-copy.mjs';
 import { figureSvgFor, NOTE_FIGURE_RENDER_VERSION } from './note-figure-png.mjs';
+import { resolveAuthorBannerOrigin } from './note-images.mjs';
 
 export const STATE = '.claude/state/note-republish-hashes.json';
 
@@ -222,6 +223,12 @@ export function assetParts(articlePath, { root = '', offloaded = OFFLOADED } = {
         parts[`body/${rel}`] = `svg${NOTE_FIGURE_RENDER_VERSION}:${createHash('sha256').update(readFileSync(svg)).digest('hex').slice(0, 16)}`;
         continue;
       }
+      // 著者バナーは記事の img/ に実体が無く、更新側（note-images.mjs）が原本から引く。照合も同じ解決で引く
+      // （引かないと MISSING になり、原本を差し替えても改訂と判定されない・DN-1485）
+      if (!existsSync(at(target))) {
+        const origin = resolveAuthorBannerOrigin(resolve(at(target)));
+        if (origin) { parts[`body/${rel}`] = createHash('sha256').update(readFileSync(origin)).digest('hex').slice(0, 16); continue; }
+      }
       add(`body/${rel}`, target);
     }
   } catch { /* 読めなければ後段だけで判定 */ }
@@ -263,13 +270,21 @@ export function assetVerdict(rec, recParts, cur) {
   const weak = [...cur.unplaced, ...cur.ledgerOnly];
   if (!recParts) return weak.length ? { state: 'unverified', labels: weak } : { state: 'drift', labels: [] };
   const changed = [], unverified = [];
-  for (const [l, h] of Object.entries(cur.parts)) if (recParts[l] !== h) changed.push(l);
+  // 記録が MISSING の部品は、公開時の照合が実体を引けなかっただけ（著者バナーの原本を引く前の記録・DN-1485）。
+  // いま実体が見えても「変わった」とは数えず、次の公開で実ハッシュに置き換わるのを待つ（一斉に改訂にしない）。
+  let adopted = 0;
+  for (const [l, h] of Object.entries(cur.parts)) {
+    if (recParts[l] === h) continue;
+    if (recParts[l] === 'MISSING') { adopted++; continue; }
+    changed.push(l);
+  }
   for (const l of Object.keys(recParts)) {
     if (l in cur.parts) continue;
     (cur.unplaced.includes(l) ? unverified : changed).push(l);
   }
   if (changed.length) return { state: 'drift', labels: changed };
-  return unverified.length ? { state: 'unverified', labels: unverified } : { state: 'drift', labels: [] };
+  if (unverified.length) return { state: 'unverified', labels: unverified };
+  return adopted ? { state: 'same', labels: [] } : { state: 'drift', labels: [] };
 }
 
 // ---- 題名（titleHashes: {articlePath→hash}） ----

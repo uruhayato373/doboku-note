@@ -162,3 +162,31 @@ test('SHOT_TARGETS: 拡大表示の dialog の中の同じ図を撮る対象に�
   assert.equal(figures.length, 1);
   assert.ok(figures.every((selector) => selector.endsWith(':not(dialog img)')));
 });
+
+test('assignSourcePages: 組み直した表は key で、組み直していない表は順番で原本ページに結ぶ', async () => {
+  const { assignSourcePages, parseTableOverrideKey, standardTableKeyFromId } = await import('../scripts/lib/standards-visual-source-map.mjs');
+  const k1 = 'aaaaaaaaaaaaaaaa';
+  const k2 = 'bbbbbbbbbbbbbbbb';
+  const md = [
+    `{/* table-override: ${k1} */}`, '', '| a |', '| --- |', '', '<SourceRef pages="10" kind="table" />', '',
+    `{/* table-override: ${k2} */}`, '', '| b |', '| --- |', '', '<SourceRef pages="11-12" kind="table" />',
+  ].join('\n');
+  const mdElements = parseMdElements(md);
+  assert.deepEqual(mdElements.map((e) => e.key), [k1, k2]);
+  assert.equal(parseTableOverrideKey(`{/* table-override: ${k1} absorbed-into x */}`), null);
+  assert.equal(standardTableKeyFromId(`standard-table-${k2}-2`), k2);
+  // 元の表 2 つが画面で 5 つの表になる（数は合わない）
+  const dom = [k1, k1, k1, k2, k2].map((k) => ({ kind: 'table', tableKey: k }));
+  assert.deepEqual(assignSourcePages(mdElements, dom), [[10], [10], [10], [11, 12], [11, 12]]);
+});
+
+test('assignSourcePages: 組み直していない章は従来どおり順番（数が足りなければ全部 null）', async () => {
+  const { assignSourcePages } = await import('../scripts/lib/standards-visual-source-map.mjs');
+  const md = [{ kind: 'table', pages: [1] }, { kind: 'figure', pages: [2] }];
+  assert.deepEqual(assignSourcePages(md, [{ kind: 'table' }, { kind: 'figure' }]), [[1], [2]]);
+  assert.deepEqual(assignSourcePages(md, [{ kind: 'figure' }, { kind: 'figure' }]), [null, [2]]);
+  assert.deepEqual(assignSourcePages(md, [{ kind: 'table' }, { kind: 'table' }, { kind: 'figure' }]), [null, null, null]);
+  // key で結べた表を除いた残りを順番で結ぶ（組み直した表と図が混在）
+  const mixed = [{ kind: 'table', pages: [5], key: 'cccccccccccccccc' }, { kind: 'figure', pages: [6] }];
+  assert.deepEqual(assignSourcePages(mixed, [{ kind: 'table', tableKey: 'cccccccccccccccc' }, { kind: 'table', tableKey: 'cccccccccccccccc' }, { kind: 'figure' }]), [[5], [5], [6]]);
+});

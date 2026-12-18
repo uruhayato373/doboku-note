@@ -458,6 +458,7 @@ const measureWindow = z
     endDate: jstDate('終了日'),
     value: z.number().nullable().describe('窓の値（欠測は null）'),
     volume: z.number().min(0).describe('判定に足る母数（順位なら表示回数）'),
+    weeks: z.number().int().min(0).optional().describe('行のあった週の数（bing.ctr だけ。Bing は行の無い週を返さないので 0 と欠測を分けるのに使う）'),
   })
   .strict();
 
