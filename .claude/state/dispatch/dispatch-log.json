@@ -15244,6 +15244,22 @@
       "verification": null,
       "commit": "3d44822db5cc",
       "reopenWhen": "ショートの平均視聴率が通常動画より低い状態が2か月続き、原因を場面で切り分けたくなったとき"
+    },
+    {
+      "id": "DN-0360",
+      "at": "2026-12-18",
+      "task": "note の記事単位の同期で、未反映（本文・カバー・タグ）と止まっている記事を 0 にする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-18 に npm run check-note-sync が「公開中の記事・マガジンはすべて原稿どおりに反映済み」で exit 0。記事1097・反映待ち0・保留0、マガジン137・要登録0。中断していた4記事は同日に1本ずつ反映し公開 API で確認",
+      "commit": "fcd62e574a0f",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
