@@ -15290,6 +15290,98 @@
       "commit": "56f9c2ff6822",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1477",
+      "at": "2026-12-18",
+      "task": "measure-experiments が Bing の weeks を書こうとして型の検査で落ち、実験の自動計測が記録されない",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 1983 をマージ（検査が全部終わり失敗0）。関連テスト317件通過。npm run measure-experiments の dry-run は対象11件・失敗0で、Bing を含む EXP-072 が計測できた。実際の書き込みは次の fetch-metrics で通る",
+      "commit": "806f8557fbea",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/dataset-schemas.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1485",
+      "at": "2026-12-18",
+      "task": "note の添付の照合が、共通の著者バナー画像を「無い」と数える",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 1983 をマージ（検査が全部終わり失敗0）。関連テスト317件通過。実データ1097記事で添付の判定は全件一致、MISSING の部品は0件。原本を変えると改訂になるテストあり",
+      "commit": "806f8557fbea",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-asset-verdict.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1486",
+      "at": "2026-12-18",
+      "task": "note の更新が上限時間を超えたとき exit 1 で止まることの回帰テストが無い",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 1983 をマージ（検査が全部終わり失敗0）。関連テスト317件通過。上限時間を超えた処理が article-timeout で中断を記録し失敗を返すテストを足した",
+      "commit": "806f8557fbea",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1391",
+      "at": "2026-12-18",
+      "task": "KDP レポートの通貨行が読めず marketplaces が null で記録される（11/30 以降）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-04",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "通貨行の読み取りは PR 1983 で直した。保存済みの生テキストでは17行を読めた。再取得は KDP のログインが要る",
+      "verification": null,
+      "commit": "806f8557fbea",
+      "changes": {
+        "待ち": "観測",
+        "再開": "運営者が KDP にログインした端末で kdp-report を再実行し、royalties.json の 2026-11・12 の marketplaces に日本/JPY の行が入ったとき（確認 2026-12-27）"
+      }
+    },
+    {
+      "id": "DN-1217",
+      "at": "2026-12-18",
+      "task": "画面判定（standards-visual-review）が、表を組み直した文書で原本のページ画像を作業票に付けられない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "組み直した表を key で原本のページに結ぶ修正は PR 1983 で入った。prepare の実行と30章の判定のやり直しが残る",
+      "verification": null,
+      "commit": "806f8557fbea",
+      "changes": {
+        "待ち": "観測",
+        "再開": "build 済みの out と Drive のページ画像がある環境で standards-visual-review の prepare を流し、施工管理基準30章の表の撮影に原本のページが付いたとき（確認 2026-12-27）"
+      }
     }
   ]
 }
