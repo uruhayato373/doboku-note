@@ -15087,6 +15087,24 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1313",
+      "at": "2026-12-18",
+      "task": "note-update-body が2記事で止まる（cardify のハング・画像の消失）。言い切りの修正が未反映",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "画像の消失はPR 1979で修正しdevelopへ統合済み。実地の結果待ち",
+      "verification": null,
+      "commit": "786a96e69afb",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月19日朝の定例で人的資源管理（nb010cafe207b）が反映できたか確かめる。cardify の待ちの上限は未対応（確認 2026-12-19）"
+      }
     }
   ]
 }
