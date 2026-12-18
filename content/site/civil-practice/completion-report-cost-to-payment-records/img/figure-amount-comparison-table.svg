@@ -35,14 +35,17 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <rect class="d" x="30" y="264" width="336" height="52" rx="6"/>
 <text class="b" x="42" y="286" text-anchor="start">差 800 = 報告額 8,000 － 支払済額 7,200</text>
 <text class="s" x="42" y="305" text-anchor="start">契約額と報告額は同額。差は支払の側にある</text>
-<text class="s b" x="30" y="340" text-anchor="start">差の原因の候補と、確かめる書類</text>
-<rect class="h" x="30" y="350" width="336" height="44" rx="6"/>
-<text class="b" x="42" y="369" text-anchor="start">未払が残る</text>
-<text class="s" x="42" y="385" text-anchor="start">請求書・検査合格の日・支払期限の定め</text>
-<rect class="h" x="30" y="400" width="336" height="44" rx="6"/>
-<text class="b" x="42" y="419" text-anchor="start">減額や値引き</text>
-<text class="s" x="42" y="435" text-anchor="start">変更契約書・支出の記録・受注者への確認</text>
-<rect class="h" x="30" y="450" width="336" height="44" rx="6"/>
-<text class="b" x="42" y="469" text-anchor="start">出来高が足りない</text>
-<text class="s" x="42" y="485" text-anchor="start">出来高の資料・検査調書</text>
+<text class="s b" x="30" y="338" text-anchor="start">差の原因の候補と、確かめる書類</text>
+<rect class="h" x="30" y="346" width="336" height="40" rx="6"/>
+<text class="b" x="42" y="364" text-anchor="start">未払が残る</text>
+<text class="s" x="42" y="379" text-anchor="start">請求書・検査合格の日・支払期限の定め</text>
+<rect class="h" x="30" y="390" width="336" height="40" rx="6"/>
+<text class="b" x="42" y="408" text-anchor="start">減額や値引き</text>
+<text class="s" x="42" y="423" text-anchor="start">変更契約書・支出の記録・受注者への確認</text>
+<rect class="h" x="30" y="434" width="336" height="40" rx="6"/>
+<text class="b" x="42" y="452" text-anchor="start">出来高が足りない</text>
+<text class="s" x="42" y="467" text-anchor="start">出来高の資料・検査調書</text>
+<rect class="k" x="30" y="482" width="10" height="10" rx="2"/><text class="s" x="44" y="491" text-anchor="start">報告額</text>
+<rect class="j" x="92" y="482" width="10" height="10" rx="2"/><text class="s" x="106" y="491" text-anchor="start">自団体の記録</text>
+<text class="s" x="190" y="491" text-anchor="start">金額と様式はこの記事の自作の例</text>
 </svg>
