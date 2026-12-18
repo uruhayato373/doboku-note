@@ -303,6 +303,7 @@ DM 一覧 = `/message?fromMyPage=true`、行 = `a.c-messageItemWrap[href="/mypag
 購入通知 → npm run coconala-orders（実体を取得＝何が売れたかを推測しない・§2.2b）
   → 初回挨拶＋シート送付（定型文・キット §4c → §4/§4b）
   → 受領 → npm run coconala-talkroom -- <talkroomId>（メッセージ＋添付原寸＋docx本文を .tmp/coconala/talkrooms/{id}/ へ）
+    → 手書き答案（スキャン PDF）は npm run coconala-answer-images -- <pdf> --id <talkroomId>（行の位置・本文の 3 分割・書き起こしの雛形・本文の枠を .tmp/coconala/talkrooms/{id}/answer/ へ）。添削・診断の結果 PDF は JSON から npm run coconala-tensaku-pdf -- <report.json> --id <talkroomId> --lines-json <lines-N.json>
     → 取引後の DM（追加の質問・添削）は npm run coconala-dm -- <dmId>（全メッセージを展開して messages.json と添付を .tmp/coconala/dm/{id}/ へ）
   → scratchpad/.tmp に .md 保存（★リポジトリに置かない・C系は不要）
   → /coconala-order <serviceId> <path>
