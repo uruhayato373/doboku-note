@@ -15101,6 +15101,40 @@
       "note": "原因は配布PDFが手元に無い環境で台帳の旧版からハッシュを作ること。一致・改訂・照合不能に分ける修正をPR 1981に出した。PDFの無い環境の計画は反映待ち234から4、保留230。担当の上限に達しているため担当の登録はしていない。マージ後にPDFを取り寄せ済みの環境で check-note-republish --record-asset-parts を1回流す",
       "verification": null,
       "commit": "52cbec05d3eb"
+    },
+    {
+      "id": "DN-1313",
+      "at": "2026-12-18",
+      "task": "note-update-body が2記事で止まる（cardify のハング・画像の消失）。言い切りの修正が未反映",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "画像の消失はPR 1979で修正しdevelopへ統合済み。実地の結果待ち",
+      "verification": null,
+      "commit": "786a96e69afb",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月19日朝の定例で人的資源管理（nb010cafe207b）が反映できたか確かめる。cardify の待ちの上限は未対応（確認 2026-12-19）"
+      }
+    },
+    {
+      "id": "DN-1482",
+      "at": "2026-12-18",
+      "task": "管理画面のタスク画面で、全案件の着手順・履歴・効果判定を追い、状態を画面から変えられるようにする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 1980 をマージ（検査10件・失敗0）。関連テスト290件通過、実画面をパソコン幅と375px幅で確認、保存の受け口は中継・別サイト・合言葉なしの6種を403で拒否",
+      "commit": "7cc440248a91",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }

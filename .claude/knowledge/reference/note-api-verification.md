@@ -205,6 +205,7 @@ node scripts/note/note-update-body.mjs --list   <list.txt>   --commit    # 複�
 
 **機械ゲート（2層）**:
 - **添付の位置（2026-12-17・DN-1461）**: `note-publish` と `note-attach-file` は、有料ラインより前に PDF の添付があると公開を止める（`boundaryVerdict` の `leakedFiles`）。有料記事で無料のまま配る PDF は frontmatter の `freeAttachments: "見本.pdf"` にファイル名を書く。有料エリア画面で添付のカードを読めるかは実機で未確認（DN-1357）
+- **保存できたのに検査で落ちた記事は 1 本ずつ読む**: 添付・有料境界・画像・公開側の表示を確かめる前に、まとめて再試行しない（再試行が添付の重複や図の欠落を重ねるため。DN-1313・DN-0360）。
 - **事前（ソース・network不要）**: `npm run check-note-boundary`（paid published の paidBoundary 解決可能性＝境界H2実在を検査）。pre-commit `--staged` ＋ quality-audit `ci` ＋ quality:audit:ci 全量。新規paid記事の境界欠落＝RULE_GAP を止める。
 - **事後（ライブ・note API）**: `npm run check-note-structure`（公開API無料本文とソース境界を突合し FULL_LOCK/PAYWALL_LEAK/BOUNDARY_SHIFT/IMG_MISSING/PRICE_MISMATCH を検出）。`--ci` で未許可 CRITICAL>0 なら exit 1。既知の境界定義ズレ（BK/総監の偽陽性）は `.claude/config/note-structure-allow.json` の allowlist で WAIVED（backlog解消時に空にする）。
   **取得は curl 経路・偽 PASS は封じ済み（2026-07-28 修正）**: 以前は Node の `fetch` を使っていたためプロキシで全件遮断され、**675/675 が `FETCH_ERR` でも exit 0 を返す＝検査ゼロの偽 PASS** だった。`curl --ssl-no-revoke`（プロキシ env を自動利用）へ置換し、**取得失敗率が 20% を超えたら `--ci` の有無にかかわらず exit 1**（「検査不成立」）にした。出力は必ず「実検査 N本（対象M・取得失敗K）」を示す。レート制限対策として逐次＋250ms スロットル＋失敗時バックオフ（最大4回）を入れてある（対策なしに215本を短時間で2周して148本が取得失敗した実測がある）。

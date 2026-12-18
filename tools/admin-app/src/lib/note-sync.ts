@@ -39,6 +39,7 @@ export interface SyncRun {
   articles: { attempted: number; updated: { path: string; parts: SyncPart[] }[]; failed: { path: string; reason: string }[] };
   magazines: { attempted: number; updated: { key: string }[]; failed: { key: string; reason: string }[] };
   problems: string[];
+  plan?: { synced: number; ready: number; blocked: number };
 }
 
 export function noteSyncPlan(): SyncPlan {
@@ -86,4 +87,29 @@ export function noteSyncRuns(): SyncRun[] {
   } catch {
     return [];
   }
+}
+
+/** 人の判断が要る止まり（boundary・trial-guard・meta は blocker、img-lost は中断の理由）。aborted の自動再試行待ちは含めない */
+const APPROVAL_BLOCKERS = new Set(['boundary', 'trial-guard', 'meta']);
+export const needsApproval = (i: Pick<SyncItem, 'status' | 'blocker' | 'abort'>): boolean =>
+  i.status === 'blocked' && (APPROVAL_BLOCKERS.has(i.blocker ?? '') || i.abort?.reason === 'img-lost');
+
+/** 計画の状態を数える。添付は「live の添付の確認結果」が保存されていないので、PDF 取り寄せが要る件数だけを出す */
+export function summarizePlan(items: Pick<SyncItem, 'status' | 'blocker' | 'abort' | 'needsPdfPull'>[]) {
+  return {
+    ready: items.filter((i) => i.status === 'ready').length,
+    blocked: items.filter((i) => i.status === 'blocked').length,
+    approval: items.filter(needsApproval).length,
+    pdfPull: items.filter((i) => i.needsPdfPull).length,
+  };
+}
+
+/** 最終実行の件数。記録（sync-log）に書かれた配列から数える。記録が無い（runs が空）ときは null */
+export function summarizeRun(run: SyncRun | null | undefined) {
+  if (!run?.articles) return null;
+  const a = run.articles as SyncRun['articles'] & { selected?: number; deferred?: unknown[] };
+  const updated = a.updated.length, failed = a.failed.length, deferred = Array.isArray(a.deferred) ? a.deferred.length : null;
+  // 選んだ件数が記録されていれば、成功・失敗・保留のどれにも入らない分が「未着手」
+  const unprocessed = typeof a.selected === 'number' ? Math.max(0, a.selected - updated - failed - (deferred ?? 0)) : null;
+  return { startedAt: run.startedAt, finishedAt: run.finishedAt, selected: a.selected ?? null, updated, failed, deferred, unprocessed };
 }

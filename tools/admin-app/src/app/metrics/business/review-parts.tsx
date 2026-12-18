@@ -14,6 +14,8 @@ import { readWeeklyDraft, reviewChecks, weeklyLaunchd } from '../../../../../../
 import { documentLink } from '../../../../../../scripts/lib/page-documents.mjs';
 import { readDatasetIf } from '../../../../../../scripts/lib/dataset-io.mjs';
 import { judgeLedger } from '../../../../../../scripts/lib/experiment-due.mjs';
+import { parseBacklog } from '../../../../../../scripts/lib/backlog-lib.mjs';
+import { dnsByExperiment, experimentDns } from '@/lib/dn-refs';
 import { jstDateTime } from '@/lib/format';
 import { GAP_LABEL } from '@/lib/kpi-tree';
 import { StatusBadge, type Tone, DataTable, DetailSheet, DetailText, PanelCard, StatCard, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
@@ -227,7 +229,7 @@ function Count({ label, value, href }: { label: string; value: React.ReactNode; 
 }
 
 /** 期限の来た実験（npm run check-experiment-due と同じ判定＝scripts/lib/experiment-due.mjs） */
-export type DueExperiment = { id: string; title: string; kinds: string[]; nextCheckDate: string | null; todo: string };
+export type DueExperiment = { id: string; title: string; kinds: string[]; nextCheckDate: string | null; todo: string; dns: string[] };
 const DUE_KIND: Record<string, { label: string; tone: Tone }> = {
   MEASURE_DUE: { label: '再計測', tone: 'warn' },
   VERDICT_DUE: { label: '裁定', tone: 'warn' },
@@ -241,6 +243,7 @@ const DUE_COLUMNS: DataTableColumn[] = [
   { key: 'kinds', label: '種別' },
   { key: 'next', label: '次の確認日' },
   { key: 'todo', label: 'やること', wrap: true, sortable: false },
+  { key: 'dns', label: '関係する案件', sortable: false },
 ];
 
 /** 期限の来た実験の一覧。台帳を読めなければ「未取得」、0 件なら「なし」 */
@@ -249,12 +252,13 @@ export function DueExperiments({ due }: { due: DueExperiment[] | null }) {
   if (due.length === 0) return <p className="m-0 text-sm text-muted-foreground">なし</p>;
   const rows: DataTableRow[] = due.map((e) => ({
     id: e.id,
-    values: { title: `${e.id} ${e.title}`, kinds: e.kinds.map((k) => DUE_KIND[k]?.label ?? k).join('・'), next: e.nextCheckDate, todo: e.todo },
+    values: { title: `${e.id} ${e.title}`, kinds: e.kinds.map((k) => DUE_KIND[k]?.label ?? k).join('・'), next: e.nextCheckDate, todo: e.todo, dns: e.dns.join(' ') },
     cells: {
       title: <span><span className="font-mono text-xs text-muted-foreground">{e.id}</span> {e.title}</span>,
       kinds: <span className="flex flex-wrap gap-1">{e.kinds.map((k) => <StatusBadge key={k} tone={DUE_KIND[k]?.tone ?? 'neutral'}>{DUE_KIND[k]?.label ?? k}</StatusBadge>)}</span>,
       next: e.nextCheckDate ?? '—',
       todo: <span className="line-clamp-2 text-xs" title={e.todo}>{e.todo}</span>,
+      dns: e.dns.length ? <span className="flex flex-wrap gap-1">{e.dns.map((d) => <Link key={d} href={`/todo?id=${d}`} className="font-mono text-xs hover:underline">{d}</Link>)}</span> : null,
     },
   }));
   return <DataTable columns={DUE_COLUMNS} rows={rows} pageSize={20} />;
@@ -385,7 +389,13 @@ export function loadReview(cadenceId: 'weekly' | 'monthly', runKey?: string): Re
       const ledger = readDatasetIf(root, 'business.experiments') as { experiments?: unknown[] } | null;
       if (!Array.isArray(ledger?.experiments)) return null;
       const { due } = judgeLedger(ledger.experiments) as { due: { id: string; title: string; review: string; nextCheckDate: string | null; reasons: { kind: string; detail: string }[] }[] };
+      const all = ledger.experiments as { id: string }[];
+      // バックログを読めなくても実験側の DN は出す（読めない側だけ欠ける）
+      const byExp = (() => {
+        try { return dnsByExperiment(parseBacklog(readFileSync(join(root, '.claude/todo/backlog.md'), 'utf8'))); } catch { return new Map<string, string[]>(); }
+      })();
       return due.map((d) => ({
+        dns: experimentDns(all.find((x) => x.id === d.id) ?? { id: d.id }, byExp),
         id: d.id,
         title: d.title,
         kinds: d.reasons.map((r) => r.kind),
