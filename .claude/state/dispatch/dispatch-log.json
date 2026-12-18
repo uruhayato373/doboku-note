@@ -15868,6 +15868,44 @@
         "ref": ".claude/rules/code.md"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1207",
+      "at": "2026-12-18",
+      "task": "文字サイズの任意値（text-[Npx] 約 400 件）をトークンに置き換え、増やさない検査を足す",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "src の text-[Npx] 287件（85ファイル・21種の値）を同じ px の text-px-N へ1対1で置き換え、残り0件。変更前後の開発サーバーで11ページの全要素の文字サイズ・行の高さ・色・太さを比べ、10ページ一致（トップは生成物の索引の差だけ）。PR 1994 の CI 失敗0。カードの約411件は古い数字で実測は287件",
+      "commit": "735ae58207d5",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/text-size-token.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1201",
+      "at": "2026-12-18",
+      "task": "悩みのハブ「技術士を取って給料を上げたい人の地図」を、資格トップと食い合わない形で作る",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "立場のテーマ「技術士で給料を上げたい人」を育成中（noindex）で足し、公開中の6記事を結んだ（PR 1993・develop に入った）。資格トップとの役割分担は運営者の判断がまだ無い。キャリアのタグを持つ5本には記事末のテーマのカードが出ない仕様で、記事末からの送客は1本に限られる",
+      "verification": null,
+      "commit": "735ae58207d5",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が、資格トップと分けて立場のテーマを別に作ってよいかを決め、本番反映を承認したとき（反映した日に実験 EXP-080 を start にし、demand-map を live にする）"
+      }
     }
   ]
 }
