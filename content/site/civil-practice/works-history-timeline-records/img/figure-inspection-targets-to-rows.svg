@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="完成検査で見られる三つの対象と、年表のどの行がそれを裏付けるかの対応図。実線は国の要領に定めがある対応、破線は団体の規程で確かめる対応。">
+<!-- authored 2026-12-18 doboku-note 自作。対応の線は、国の資料の記述から組んだ読み方の例 -->
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:11px;fill:#555}
+.d{font-size:12px;font-weight:bold;fill:#1a3a5c}
+.e{font-size:12px;font-weight:bold;fill:#1a3a5c}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.dg{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#2e6da4;stroke-width:2;fill:none}
+.ld{stroke:#555;stroke-width:2;fill:none;stroke-dasharray:5 4}
+.ax{stroke:#d7d7d7;stroke-width:2}
+</style>
+<text class="d" x="12" y="28">完成検査で見られる三つ</text>
+<text class="d" x="256" y="28">年表の行</text>
+<rect class="sf" x="12" y="135" width="132" height="70" rx="6"/>
+<text class="e" x="22" y="166">工事管理状況の</text><text class="e" x="22" y="184">書類・記録・写真</text>
+<rect class="sf" x="12" y="265" width="132" height="70" rx="6"/>
+<text class="e" x="22" y="304">出来形</text>
+<rect class="sf" x="12" y="375" width="132" height="70" rx="6"/>
+<text class="e" x="22" y="406">週休二日の</text><text class="e" x="22" y="424">履行状況</text>
+<rect class="br" x="256" y="65" width="132" height="70" rx="6"/>
+<text class="e" x="266" y="96">契約・工程表</text><text class="e" x="266" y="114">の行</text>
+<rect class="br" x="256" y="180" width="132" height="70" rx="6"/>
+<text class="e" x="266" y="211">指示・協議・</text><text class="e" x="266" y="229">変更の行</text>
+<rect class="br" x="256" y="325" width="132" height="70" rx="6"/>
+<text class="e" x="266" y="356">施工の記録</text><text class="e" x="266" y="374">（写真・履行報告）</text>
+<line class="ln" x1="144" y1="170" x2="256" y2="100"/>
+<line class="ln" x1="144" y1="170" x2="256" y2="215"/>
+<line class="ln" x1="144" y1="170" x2="256" y2="360"/>
+<line class="ld" x1="144" y1="300" x2="256" y2="360"/>
+<line class="ld" x1="144" y1="410" x2="256" y2="360"/>
+<line class="ln" x1="12" y1="470" x2="46" y2="470"/><text x="54" y="474">国の要領に定めがある対応</text>
+<line class="ld" x1="12" y1="490" x2="46" y2="490"/><text x="54" y="494">団体の規程で確かめる対応</text>
+</svg>
