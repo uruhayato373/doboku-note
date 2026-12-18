@@ -146,7 +146,7 @@
       "hubs": [
         {
           "title": "技術士を取って給料を上げたい人の地図：手当・就ける役・受け方の順番",
-          "status": "decided",
+          "status": "live",
           "positions": [
             "consultant-engineer",
             "general-contractor"
@@ -289,7 +289,8 @@
     {
       "id": "consultant-engineer",
       "label": "建設コンサル会社の技術者",
-      "status": "candidate",
+      "status": "live",
+      "topic": "consultant-engineers",
       "pains": [
         "pass-exam",
         "raise-pay"
