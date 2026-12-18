@@ -2009,6 +2009,13 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1489] Dependabot の PR を develop へ向け直す workflow が 12/14 に起動で失敗し、PR 1941 が main 向きのまま残っている
+タグ: [領域:管理] [種類:不具合] [起票:2026-12-18]
+
+要約: 向け直しの起動失敗の原因を確かめ、main 向きの PR を残さない
+**起点**: 2026-12-18 の依存の点検（DN-1480）。dependabot-retarget.yml の 2026-12-14 の run が startup_failure（12/1・12/2 は成功）。この回の PR 1941 は base が main のまま開いている。PR 1941 が上げる依存は PR 1990 の lock の再解決で develop 側は解消済み。 / **やること**: (1) startup_failure の原因を run の画面で確かめる（定義の構文か、一時的な失敗か）。再発するなら直す (2) PR 1941 は、運営者の了承を得て閉じる。 / **完了条件**: 次の Dependabot の PR が develop 向きに直り、main 向きの開いた PR が 0 件。
+
+
 
 
 
