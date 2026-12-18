@@ -13,6 +13,8 @@
  *   npm run registry -- import-instagram --folder <相対フォルダ> [--slot <年間の枠>] [--commit] # 新しく投稿する IG 作品を個別に登録し、年間の枠へ結ぶ。照合 snapshot が要る
  *   npm run registry -- prepare-instagram-pinned --pub <公開ID> --publish-at <ISO+09:00> [--commit]
  *   npm run registry -- mark-instagram-rendered --pub <公開ID> [--commit]
+ *   npm run registry -- record-instagram-posted --folder <muse-queue のフォルダ名> [--commit]   # Muse が投稿した post.json（status posted）を台帳の published へ進める
+ *   npm run registry -- record-instagram-posted --pub <公開ID> --permalink <URL> --publish-at <ISO+09:00> [--commit]   # キューを通らない公開（Business Suite の旧予約など）を運営者が確かめた URL で記録する
  *   npm run registry -- import-x --folder <下書きフォルダ> [--exam <資格>] [--slot <年間の枠>] [--commit]  # X の 1 フォルダの、台帳に無い投稿の行だけを draft で足す
  *   npm run registry -- approve-x-plan --plan <月次計画> [--expect <digest>]  # X の月次計画の投稿をまとめて承認（--expect は運営者だけ・なしは一覧と digest）
  *   npm run registry -- reconcile-x [--commit]            # 予約の日時を過ぎた X の行を自分の投稿の一覧（data/x/own-posts）と照合して published に
@@ -60,7 +62,7 @@ import { datasetPath } from '../lib/datasets.mjs';
 import { acceptedApproval, readPolicy } from '../lib/video-publish-gate.mjs';
 import { approvalState } from '../lib/media-review.mjs';
 import { canTransition, requiresApproval } from '../lib/content-registry.mjs';
-import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { REPO_ROOT as ROOT, SNS_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 
 const { values: args, positionals } = parseArgs({
   allowPositionals: true,
@@ -70,7 +72,7 @@ const { values: args, positionals } = parseArgs({
     pub: { type: 'string' }, plan: { type: 'string' }, media: { type: 'string' }, stage: { type: 'string' }, expect: { type: 'string' }, reason: { type: 'string' },
     variant: { type: 'string' }, 'related-to': { type: 'string' }, 'publish-at': { type: 'string' },
     phase: { type: 'string' }, copy: { type: 'string' }, 'refresh-draft': { type: 'boolean' },
-    avg: { type: 'string' }, blocks: { type: 'string' }, cover: { type: 'string' }, 'stage-r2': { type: 'boolean' },
+    avg: { type: 'string' }, blocks: { type: 'string' }, cover: { type: 'string' }, 'stage-r2': { type: 'boolean' }, permalink: { type: 'string' },
   },
 });
 const [command, target] = positionals;
@@ -533,6 +535,59 @@ async function prepareInstagramPinned() {
 }
 
 /** 運営者の最終承認後、同じ素材があることを確かめて予約可能な rendered に進める。 */
+/**
+ * Muse キュー（content/sns/instagram/muse-queue/<フォルダ>/post.json）で投稿済みにした行を、台帳の published へ進める（Issue #1984）。
+ * 証拠は post.json の posted（日時と permalink）。承認は運営者が Muse のチャットで出したもの。既定 dry-run、--commit で書く。
+ * 罠: registryId が null の投稿（ストーリーズの試しなど）は台帳の行が無いので書かない。permalink から投稿 ID（shortcode）が取れなければ止める。
+ */
+async function recordInstagramPosted() {
+  let post;
+  let evidenceRef;
+  if (args.folder) {
+    const name = args.folder.replace(/^content\/sns\/instagram\/muse-queue\//, '').replace(/\/$/, '');
+    const rel = relative(ROOT, join(SNS_CONTENT_ROOT, 'instagram', 'muse-queue', name, 'post.json')).split('\\').join('/');
+    post = readJsonIf(ROOT, rel);
+    if (!post) throw new Error(`post.json が無い: ${rel}`);
+    if (post.status !== 'posted' || !post.posted?.permalink || !post.posted?.at) throw new Error(`投稿済み（status: posted と posted.at・posted.permalink）ではない: ${rel}`);
+    if (!post.registryId) { console.log(`台帳の行が無い投稿（registryId: null）なので書かない: ${rel}`); return; }
+    evidenceRef = `${rel}#posted（${post.posted.via ?? 'muse'}・承認は運営者が Muse のチャットで出した）`;
+  } else if (args.pub && args.permalink && args['publish-at']) {
+    post = { registryId: args.pub, posted: { permalink: args.permalink, at: args['publish-at'] } };
+    evidenceRef = `operator-reported:${args.permalink}`;
+  } else {
+    throw new Error('record-instagram-posted は --folder <muse-queue のフォルダ名> か、--pub <公開ID> --permalink <URL> --publish-at <ISO+09:00> が要る');
+  }
+  const shortcode = post.posted.permalink.match(/instagram\.com\/(?:p|reel)\/([^/?#]+)/)?.[1];
+  if (!shortcode) throw new Error(`permalink から投稿 ID が取れない: ${post.posted.permalink}`);
+  const cfg = loadRegistryConfig(ROOT);
+  const reg = loadRegistry(ROOT);
+  const cur = reg.publications.find((x) => x.id === post.registryId);
+  if (!cur || cur.channel !== 'instagram') throw new Error(`台帳に Instagram の公開の行が無い: ${post.registryId}`);
+  if (cur.status === 'published' && cur.platform?.id === shortcode) { console.log(`記録済み: ${cur.id}（${shortcode}）`); return; }
+  if (!canTransition(cfg, cur.status, 'published', 'instagram')) throw new Error(`${cur.status} から published へ進めない: ${cur.id}`);
+  const postedAt = new Date(post.posted.at);
+  if (Number.isNaN(postedAt.getTime())) throw new Error(`posted.at が日時でない: ${post.posted.at}`);
+  const { file: _f, exam, channel: _c, ...base } = cur;
+  const row = {
+    ...base,
+    status: 'published',
+    publishAt: post.posted.at,
+    approval: acceptedApproval(cur) ? cur.approval : { by: 'user', at: postedAt.toISOString(), contentSha256: null },
+    platform: {
+      id: shortcode,
+      url: `https://www.instagram.com/p/${shortcode}/`,
+      privacy: 'public',
+      kind: 'shortcode',
+      publishedAt: postedAt.toISOString(),
+      evidence: { kind: args.folder ? 'muse-queue' : 'operator-reported', ref: evidenceRef },
+    },
+  };
+  console.log(`${cur.id}: ${cur.status} → published（${row.platform.url}・${post.posted.at}）`);
+  if (!args.commit) { console.log('dry-run（台帳へは書いていない）。書くときは --commit'); return; }
+  upsertPublications(ROOT, 'instagram', exam, [row]);
+  console.log('書いた');
+}
+
 async function markInstagramRendered() {
   if (!args.pub) throw new Error('mark-instagram-rendered は --pub が要る');
   const reg = loadRegistry(ROOT);
@@ -709,9 +764,9 @@ async function replaceYoutubeCover() {
   console.log(JSON.stringify(await applyCoverReplace(ROOT, plan, google.youtube({ version: 'v3', auth, retry: false })), null, 2));
 }
 
-const commands = { 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
+const commands = { 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'record-instagram-posted': recordInstagramPosted, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
 if (!commands[command]) {
-  console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|import-x|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|retime-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
+  console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|record-instagram-posted|import-x|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|retime-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
   process.exit(2);
 }
 await commands[command]();

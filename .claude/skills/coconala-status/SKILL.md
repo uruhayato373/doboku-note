@@ -9,7 +9,7 @@ domain: product
 
 ## 用途
 
-ココナラ・チャネルの**週次の健康診断**。`verify-ig-status` と同じ思想＝**検知と報告のみ（read-only）**で、是正（カタログ flip・出品変更）は `coconala-listing-operator`（`/coconala-publish`）や運営者の判断に委ねる。
+ココナラ・チャネルの**週次の健康診断**。旧 IG 照合（`verify-ig-status`・2026-12-18 削除）と同じ思想＝**検知と報告のみ（read-only）**で、是正（カタログ flip・出品変更）は `coconala-listing-operator`（`/coconala-publish`）や運営者の判断に委ねる。
 
 ```
 /coconala-status            # カタログ↔state の整合だけ確認（数値なし）

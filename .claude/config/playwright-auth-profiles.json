@@ -175,40 +175,6 @@
         "policyNote": "ボット確認の対象になるため自動ログインしない。切れたら人が npm run auth:login で入り直す（凍結の危険）"
       }
     },
-    "instagram": {
-      "profileDirName": "playwright-ig-bs-profile",
-      "stateFileName": "playwright-ig-bs-state.json",
-      "loginUrl": "https://business.facebook.com/latest/home",
-      "checkUrl": "https://business.facebook.com/latest/content_calendar",
-      "accountConfigPath": "config/ig-account.json",
-      "sessionMode": "profile",
-      "interactiveLoginRequired": true,
-      "notes": "Facebook Business Suite 経由。ig-account.json は logical authService のみを持ち、物理パスはこの registry と共通 resolver が決める。Meta の利用制限で Graph API が使えないため、照合（verify-ig-status）と予約投稿（publish-ig-bs）は Playwright で行う。2026-09-21 に CI で使った直後に Meta がセッションを全面失効させたため、運営者の Mac だけで使う。",
-      "collectors": [
-        "scripts/checks/verify-ig-status.mjs"
-      ],
-      "writers": [
-        "scripts/publish-ig-bs/publish-ig-bs.ts"
-      ],
-      "session": {
-        "domains": [
-          "instagram.com"
-        ],
-        "loginMarkers": [
-          "sessionid"
-        ]
-      },
-      "credential": {
-        "label": "Instagram",
-        "storeItem": "doboku-note-auth-instagram",
-        "autoLogin": false,
-        "machines": [
-          "windows",
-          "mac"
-        ],
-        "policyNote": "Meta がセッションを全面失効させた実績（2026-09-21）があるため自動ログインしない。切れたら人が npm run auth:login で入り直す（利用制限の危険）"
-      }
-    },
     "google": {
       "profileDirName": "playwright-google-profile",
       "stateFileName": "playwright-google-state.json",

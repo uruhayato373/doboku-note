@@ -128,7 +128,7 @@ test('ConfigXAccount: 実データが通り、ハンドル・字数・投稿時�
   assertFails(S, broken(v, (d) => { delete d.limits.bio; }), /limits\.bio/);
 });
 
-test('ConfigIgAccount: 実データが通り、固定投稿・字数・asset_id の誤りが落ちる', () => {
+test('ConfigIgAccount: 実データが通り、固定投稿・字数の誤りが落ちる', () => {
   const S = SCHEMAS.ConfigIgAccount;
   assertOk(S, 'config.ig-account');
   const v = commonFailures(S, 'config.ig-account');
@@ -136,7 +136,6 @@ test('ConfigIgAccount: 実データが通り、固定投稿・字数・asset_id 
   assertFails(S, broken(v, (d) => { d.graph.businessAccountId = ''; }), /graph\.businessAccountId/);
   assertFails(S, broken(v, (d) => { d.profile.pinnedPosts[1].order = 1; }), /pinnedPosts.*重複/);
   assertFails(S, broken(v, (d) => { d.profile.bio = 'あ'.repeat(151); }), /profile\.bio.*150/);
-  assertFails(S, broken(v, (d) => { d.businessSuite.assetId = 'abc'; }), /businessSuite\.assetId/);
   assertFails(S, broken(v, (d) => { delete d.profile.highlights; }), /profile\.highlights/);
 });
 

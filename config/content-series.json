@@ -3039,6 +3039,2760 @@
           ]
         }
       ]
+    },
+    {
+      "id": "municipal-practice-cases",
+      "title": "土木公務員の実務演習",
+      "audience": "自治体で工事の発注・監督・検査や施設管理を担当する職員",
+      "area": "practice",
+      "policy": "docs/strategy/12_シリーズ方針.md",
+      "gate": "P001〜003で教材形式を試し、P012までの重複・根拠・図版・確認工数を評価してから第2組以降の採否を決める。第19・20組は差し替え専用。各案の資料は調査候補。骨子の確認と公開の判断を分ける。",
+      "sections": [
+        {
+          "title": "第01組　指摘事例の先行12本",
+          "items": [
+            {
+              "id": "P001",
+              "title": "かご枠の底面はどこか。埋め戻す前に根入れを確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第8章 A-66 に関連。教材案「設計と露出箇所の比較断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0325-1.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0326-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "比較断面: 左に設計断面（地盤面、最下段かご枠の下端、根入れ深さ、段数）、右に洗掘や掘り不足で露出した断面を並べ、同じ基準面（計画地盤面）から根入れの不足量を読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "床掘り後の確認位置: 床掘り底から測る点と、埋め戻し前に写真に残す位置を示す断面"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-h28-0326",
+                "board-of-audit-report-r06-0325-1",
+                "mlit-civil-works-common-specification-2026",
+                "mlit-construction-control-standard-2026",
+                "mlit-disaster-restoration-basic-policy-2018",
+                "mlit-river-sabo-technical-standard",
+                "mlit-wire-cage-revetment-standard-2009"
+              ]
+            },
+            {
+              "id": "P002",
+              "title": "ICT補正の可否を工種・計測手法・施工箇所で確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/ict-construction-owner-role/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第6章 A-69 に関連。教材案「出来形管理と補正の判定表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0376-0.htm 、 https://report.jbaudit.go.jp/org/r06/2024-r06-0347-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "判定表: 縦に工種（土工・付帯構造物・法面・擁壁・基礎・舗装・舗装修繕・地盤改良・河川浚渫・橋脚橋台など）、横に出来形の計測手法（空中写真測量・地上型レーザー・UAV搭載レーザー・地上移動体レーザー・TS等・RTK-GNSS・施工履歴・地上"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判定の流れ: 「面管理か」→「対象手法か」→「その工種の積算要領に載る手法か」→「この箇所で3次元出来形管理を行うか」→「他工種で補正済みか」→「見積りと補正係数の額の比較」の順に進む流れ図。"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "点在する工事の模式: 約1km以上離れた箇所 A・B に、3次元出来形管理を行う箇所と従来型の箇所を描き、補正を乗じる範囲を色分けする。"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r05-0376",
+                "board-of-audit-report-r06-0347",
+                "mlit-ict-ancillary-structure-estimation-2026",
+                "mlit-ict-earthwork-estimation-2026",
+                "mlit-ict-earthwork-implementation-2026",
+                "mlit-ict-ground-improvement-estimation-2026",
+                "mlit-ict-guidelines-index",
+                "mlit-ict-pavement-estimation-2026",
+                "mlit-ict-pavement-repair-estimation-2026",
+                "mlit-ict-pier-abutment-estimation-2026",
+                "mlit-ict-retaining-wall-estimation-2026",
+                "mlit-ict-river-dredging-estimation-2026"
+              ]
+            },
+            {
+              "id": "P003",
+              "title": "道路補修の単価を見直すとき、日報のどの数字を見るか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第6章 A-60 に関連。教材案「日ごとの施工量と単価区分」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0291-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "表と棒グラフ: 日報の施工量を、区分表の4区分に振り分けた日数を読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 日報を拾う → 区分に当てる → 想定区分の割合を出す → 適用範囲の外の日を除く → 協議か見積りか、を並べる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r06-0291",
+                "mlit-civil-works-common-specification-2026",
+                "mlit-cost-estimation-operation-2026",
+                "mlit-quantity-calculation-guideline-2026",
+                "mlit-standard-productivity-revision-2015",
+                "mlit-unit-price-agreement-guideline"
+              ]
+            },
+            {
+              "id": "P004",
+              "title": "大型土のうの土量は、ほぐした状態か地山か",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第6章 A-60 に関連。教材案「土量の状態と換算表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0317-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0430-1.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "換算表: 土の3状態（地山1.00、ほぐし1.20、締固め後0.90）と、費目ごとにどの状態で数えるかを対応させて読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "体積の模式: 地山1.00の土をほぐすと1.20になり、1袋を満たすほぐし1立方メートルは地山で約0.83になることを、同じ土の高さの比で読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 袋数を数える → 中詰めを1袋ほぐし1立方メートルで置く → 費目ごとの状態を確かめる → 換算して計上する、を並べる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r05-0317",
+                "maff-land-improvement-quantity-guideline-2026",
+                "mlit-construction-package-estimation-2016",
+                "mlit-cost-estimation-operation-2026",
+                "mlit-quantity-calculation-guideline-2026",
+                "mlit-standard-productivity-large-sandbag-2017"
+              ]
+            },
+            {
+              "id": "P005",
+              "title": "概算数量で発注した仮設工を精算する手順",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第6章 A-29 に関連。教材案「設計数量と実績の差分表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0276-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0290-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "差分表: 項目、当初の概算数量、実績の数量、差、差の割合を並べ、差の大きい項目に印を付けて読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 数量の差が出る → 指定か任意かを設計図書で見る → 想定違いかを確かめる → 通知と確認（約款第18条）か指示（第19条）か → 協議して変更時の価格で定める"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r04-temporary-work",
+                "ktr-design-change-guideline-2025",
+                "mlit-civil-works-common-specification-2026",
+                "mlit-cost-estimation-operation-2026",
+                "mlit-ordering-operation-guideline-2025",
+                "rinya-design-change-guideline-construction",
+                "standard-contract-terms"
+              ]
+            },
+            {
+              "id": "P006",
+              "title": "見積りで予定価格を決めた根拠をどう残すか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第6章 A-60 に関連。教材案「見積比較と採否の記録例」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0387-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "比較表と散布: 5社の見積単価を並べ、異常値の候補と採用値を読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "記録様式の見本: 見積比較と採否の記録の項目（使った理由、依頼条件、社数と日付、比較結果、外した値と理由、採用値と方法、保存する資料）を1枚に並べる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r06-0387",
+                "budget-settlement-accounting-order",
+                "local-autonomy-act",
+                "local-autonomy-act-order",
+                "mlit-cost-estimation-operation-2026",
+                "mlit-eizen-quotation-method-manual",
+                "mod-quotation-method-trial-2025"
+              ]
+            },
+            {
+              "id": "P007",
+              "title": "根固工の重量・幅・隙間はどの図で確認するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/revetment-type-embedment/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第4章 A-65 に関連。教材案「護岸横断とブロック割付図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0344-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0349-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0302-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0293-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0439-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0435-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0425-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "護岸横断図: 基礎天端高、根固ブロックの敷設高、最深河床高の評価高、洗掘後の斜面を読ませ、必要敷設幅 B = Ln + ΔZ / sin30° を図上で足させる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "根固めブロックの割付平面図: 護岸前面からブロックの敷設開始位置までの隙間を、ブロックの列と上下流方向に読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "確認の流れ: 横断図で幅を数える → 計算書で重量を数える → 平面図で隙間を数える → 足りなければ設計者へ戻す、の4段階"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-h28-0425",
+                "board-of-audit-report-h29-0435",
+                "board-of-audit-report-h30-0439",
+                "board-of-audit-report-r02-0293",
+                "board-of-audit-report-r03-0302",
+                "board-of-audit-report-r04-riverbed-work",
+                "board-of-audit-report-r05-0344",
+                "mlit-beautiful-river-disaster-recovery-policy",
+                "mlit-civil-works-common-specification-2026",
+                "mlit-river-sabo-technical-standard"
+              ]
+            },
+            {
+              "id": "P008",
+              "title": "ボックスカルバートで地盤条件が変わったら何を再検討するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第9章 A-55 に関連。教材案「地盤改良前後の断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0310-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0435-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "地盤改良前後の断面: 当初の断面（改良なし、土被り厚と外幅、鉛直土圧の矢印）と、変更後の断面（基礎に改良、改良の幅と深さ）を左右に並べ、再計算が要る項目に印を付けて読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 地盤の事実の確認 → 改良の幅を外幅と比べる → 土被り厚÷外幅 → 土圧の再計算 → 部材の応力計算 → 発注者が設計図書を変更、の6段を並べる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r06-0310",
+                "mlit-civil-works-common-specification-2026",
+                "standard-contract-terms"
+              ]
+            },
+            {
+              "id": "P009",
+              "title": "落石防護柵の計画に、洗い出した浮石がすべて入っているか確かめる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sabo-landslide-steep-slope-facilities/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第10章 A-64 に関連。教材案「落石の経路を重ねた平面図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0330-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0304-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0318-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0438-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "平面図: 斜面の浮石・転石の位置、各浮石の落下想定範囲（45度の広がり）、防護柵の位置と延長、道路を重ね、柵に覆われない範囲を読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "断面図: 跳躍高を斜面から直角に測る場合と鉛直に測る場合、背面の平場の幅による衝突位置の変化を並べて読ませる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-h30-0438",
+                "board-of-audit-report-r01-0318",
+                "board-of-audit-report-r02-0304",
+                "board-of-audit-report-r06-0330",
+                "mlit-civil-works-common-specification-2026",
+                "mlit-road-earthwork-inspection-guideline-2023"
+              ]
+            },
+            {
+              "id": "P010",
+              "title": "側壁護岸に背面土の力をどう見込んだか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/revetment-type-embedment/article.mdx",
+                "content/site/civil-practice/sabo-landslide-steep-slope-facilities/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第4章 A-65 に関連。教材案「土圧の向きを示す断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0315-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0366-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "断面図: 側壁護岸の断面に、背面土の主働土圧（水平）、自重（鉛直）、底面の地盤反力、合力の作用位置を描き、「安定計算が入力にしている力」と「入力にしていない力」を色で分けて読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "比較表と矢印: 埋戻し土を変えたときの三つの定数（単位体積重量・粘着力・せん断抵抗角）の増減と、主働土圧が大きくなる向きを矢印で示す"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 土質試験の結果を受ける → 全定数を入力と比べる → 安定計算を回し直す → 滑動・転倒・支持力で読む → 承諾か差し戻しか"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r05-0366",
+                "board-of-audit-report-r06-0315",
+                "mlit-civil-works-common-specification-2026",
+                "mlit-river-sabo-technical-standard",
+                "nilim-debris-flow-design-guideline-2025"
+              ]
+            },
+            {
+              "id": "P011",
+              "title": "変更工事の協議・契約・支払の順番を確かめる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第6章 A-53 に関連。教材案「着手から支払までの時系列」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0439-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0628-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "時系列表: 同じ工事の 2 通りの日付（順番どおりの例と、前後・欠けのある例）を、指示・協議・変更契約・着手・完成・検査・請求・支払の行に並べて読ませる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 指示は施工より前か → 変更契約は支払より前か → 追加の中身は変更でよいか（別発注でないか）→ 検査の合格は請求より前か → 支払の年度は履行の日で合うか、を順に確かめる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-h30-0628",
+                "board-of-audit-report-r05-0439",
+                "budget-settlement-accounting-order",
+                "ktr-design-change-guideline-2025",
+                "local-autonomy-act",
+                "local-autonomy-act-order",
+                "mlit-civil-works-common-specification-2026",
+                "standard-contract-terms"
+              ]
+            },
+            {
+              "id": "P012",
+              "title": "砂防工事で国費率の引上げの対象かをどう確かめるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+              ],
+              "wave": 1,
+              "note": "第2章 A-05 に関連。教材案「対象経費の区分表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0373-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0372-0.htm",
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "区分表: 一つの砂防事業の契約を、事業の種別・実施箇所の水系・災害復旧かどうかの3つの列で区分し、引上げの対象になる契約を判読させる"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "判断の流れ: 適用団体か → 政令の対象事業か → 水系の流域内か → 災害復旧でないか → 差額を別に申請、を並べる"
+                }
+              ],
+              "sources": [
+                "board-of-audit-report-r04-0372",
+                "board-of-audit-report-r05-0373",
+                "mlit-shakaishihon-grant-application-guideline",
+                "mlit-social-infra-grant-guideline",
+                "sabo-act",
+                "subsidy-execution-act"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "第02組　検査準備と証拠書類",
+          "items": [
+            {
+              "id": "P013",
+              "title": "実地検査の事前照会を受けたら、質問と証拠書類を一対一で結ぶ",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-31 に関連。教材案「照会回答一覧」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P014",
+              "title": "算出根拠を1分で引ける工事ファイルの索引を作る",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-31 に関連。教材案「書類の参照図」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P015",
+              "title": "検査当日の説明順を工事の経緯から組み立てる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-31 に関連。教材案「工事経過の年表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P016",
+              "title": "提出済みの資料と現場に残る最新版が違ったらどう調べるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-31 に関連。教材案「版管理表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P017",
+              "title": "検査で確認を持ち帰った質問の回答履歴を残す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-31 に関連。教材案「回答管理票」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P018",
+              "title": "完成検査の前に、検査範囲と未施工箇所を平面図で示す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-inspection-types/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-28 に関連。教材案「範囲着色図」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P019",
+              "title": "既済部分の検査で二重計上を見つける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-inspection-types/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-28 に関連。教材案「累計数量表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P020",
+              "title": "中間検査の所見を完成検査へ引き継ぐ",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-inspection-types/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-28 に関連。教材案「指摘事項の追跡票」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P021",
+              "title": "部分引渡しの境界を図面と財産台帳で照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-inspection-types/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-28 に関連。教材案「引渡し区分図」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P022",
+              "title": "検査の手直し後、何をもって確認済みとするか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-inspection-types/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-28 に関連。教材案「補修前後の写真対照表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P023",
+              "title": "工事成績の評定理由を現場記録から説明する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-performance-rating/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-51 に関連。教材案「評価根拠の対応表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P024",
+              "title": "過年度の指摘に対する改善策が次の発注に反映されたか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 2,
+              "note": "第6章 A-31 に関連。教材案「再発防止の確認表」。調査候補は会計検査院の検査の流れ・各発注機関の検査要領・補助事業の実績報告要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第03組　予算・補助・用地",
+          "items": [
+            {
+              "id": "P025",
+              "title": "工事費と委託料を分けて予算要求の内訳を作る",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第2章 A-05 に関連。教材案「事業費の積上げ表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P026",
+              "title": "国費と一般財源の合計が事業費とずれる原因を追う",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第2章 A-05 に関連。教材案「財源内訳の照合表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P027",
+              "title": "複数年にまたがる工事の支払予定と年度配分を合わせる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第2章 A-05 に関連。教材案「年度別の支払図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P028",
+              "title": "繰越事業で前年度の支出と今年度の執行を切り分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第2章 A-05 に関連。教材案「年度の区分表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P029",
+              "title": "交付決定前の契約を調べるときの決裁と日付の読み方",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-31 に関連。教材案「手続日の比較図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P030",
+              "title": "補助区間と単独区間にまたがる工事の共通費を説明する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-31 に関連。教材案「区間と費用の分担図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P031",
+              "title": "実績報告の工事費を支払台帳までさかのぼる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-31 に関連。教材案「金額の突合表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P032",
+              "title": "補助金で整備した施設の転用相談で確認する交付条件",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-31 に関連。教材案「用途変更の判断図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P033",
+              "title": "用地買収面積と工事に必要な借地面積を分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/land-acquisition-compensation/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-23 に関連。教材案「用地境界の色分け」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P034",
+              "title": "残地に出入りする経路が工事後も残るか図面で読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/land-acquisition-compensation/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-23 に関連。教材案「買収前後の動線図」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P035",
+              "title": "借地の原状回復を引渡し時の写真と突き合わせる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/land-acquisition-compensation/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-23 に関連。教材案「返地時の対照記録」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P036",
+              "title": "試掘調査の範囲変更が発注時期にどう響くか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/buried-cultural-property-survey/article.mdx"
+              ],
+              "wave": 3,
+              "note": "第6章 A-24 に関連。教材案「発掘調査と工事の工程表」。調査候補は地方自治法・交付要綱・補助金適正化法・自治体財務規則・公共用地取得の補償基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第04組　災害復旧と査定",
+          "items": [
+            {
+              "id": "P037",
+              "title": "発災前の道路幅員が分からないときの復元資料",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「台帳と被災横断図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P038",
+              "title": "応急復旧で撤去する前に撮る起終点と被災範囲",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「撮影方向の平面図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P039",
+              "title": "被災箇所の延長を斜距離と水平距離で取り違えないために",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「被災延長の測り方」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P040",
+              "title": "近接する被災箇所を申請単位に分ける前の確認",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「被災区間と間隔の図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P041",
+              "title": "被災前からの変状と災害で広がった範囲をどう示すか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「時点別の比較図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P042",
+              "title": "原形復旧が難しい理由を地形と構造で示す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「復旧案の断面比較」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P043",
+              "title": "応急工事と本復旧で同じ仮設材を重複計上していないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「資材の転用表」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P044",
+              "title": "査定設計書から現地の測点をすぐ引くには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「写真番号と図面索引」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P045",
+              "title": "査定時の修正を実施設計に移すときの転記漏れを防ぐ",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「修正対照表」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P046",
+              "title": "復旧工法を変更したときの協議経過と事業費のつなぎ方",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-37 に関連。教材案「変更理由の整理票」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P047",
+              "title": "離れた雨量観測所の値を説明に使う前の流域確認",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/weather-information-reading/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-47 に関連。教材案「観測所と流域の地図」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P048",
+              "title": "水防活動の記録を翌朝の引継ぎ用に整理する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/regional-disaster-plan-flood-fighting/article.mdx"
+              ],
+              "wave": 4,
+              "note": "第10章 A-38 に関連。教材案「時刻と対応の一覧」。調査候補は公共土木施設災害復旧事業の査定要領・国交省防災課の公開手引き・自治体の災害記録要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第05組　自治体の工事監査",
+          "items": [
+            {
+              "id": "P049",
+              "title": "自治体監査委員の工事監査と会計検査院の報告を読み分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-31 に関連。教材案「主体と対象の対照表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。"
+            },
+            {
+              "id": "P050",
+              "title": "自治体の監査結果から措置状況の続報を探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-31 に関連。教材案「公表日の年表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。"
+            },
+            {
+              "id": "P051",
+              "title": "分割発注の理由を決裁文書から説明する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/public-works-delivery-methods/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-26 に関連。教材案「工区と発注単位の図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P052",
+              "title": "随意契約の理由と見積依頼先の選び方を記録で照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/public-works-delivery-methods/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-26 に関連。教材案「決裁根拠の整理表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P053",
+              "title": "入札質問の回答が契約図書に反映されたか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/public-works-delivery-methods/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-26 に関連。教材案「質疑と図書の対応表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P054",
+              "title": "予定価格の算定に使った単価の適用月を追う",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/public-works-delivery-methods/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-26 に関連。教材案「単価決定の時系列」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P055",
+              "title": "提出された施工体制台帳と下請契約の日付を突き合わせる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-52 に関連。教材案「契約関係図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P056",
+              "title": "監督職員と検査職員の指定記録を発令日で確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-supervisor-duties/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-68 に関連。教材案「職務分担の記録例」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P057",
+              "title": "工事代金の請求受付日と検査日の前後関係を確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-59 に関連。教材案「支払経過表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P058",
+              "title": "保存期限の違う工事書類を年度末に振り分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/work-style-reform-documents/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-63 に関連。教材案「保存区分の仕分表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P059",
+              "title": "同じ自治体で類似の指摘が繰り返された理由を調べる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-31 に関連。教材案「年度別の指摘比較表」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は25分。"
+            },
+            {
+              "id": "P060",
+              "title": "工事監査の講評から次年度の検査項目を絞る",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 5,
+              "note": "第6章 A-31 に関連。教材案「講評と確認手順の対応図」。調査候補は自治体監査委員の工事監査結果と措置状況・当該団体の財務規則。自治体名・公表年度・指摘と措置の対を確認。初回確認の目安は60分。"
+            }
+          ]
+        },
+        {
+          "title": "第06組　数量・積算・支払",
+          "items": [
+            {
+              "id": "P061",
+              "title": "平均断面法の計算で断面が急変する場所を見分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「横断図と土量計算表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P062",
+              "title": "曲線部の側溝で中心線と施工延長が違う理由",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「内外径の平面図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P063",
+              "title": "舗装面積でマンホールや取付道路の重なりを確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「控除範囲図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P064",
+              "title": "コンクリート数量の開口部控除を数量算出要領と照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「箱抜きの立体図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P065",
+              "title": "鉄筋加工図から継手分の重複を見つける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「配筋図と集計表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P066",
+              "title": "仮設材の供用日数と工程表の不一致を見つける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「供用期間の帯図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P067",
+              "title": "残土の搬出先変更で運搬距離を取り直す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「運搬経路比較図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P068",
+              "title": "建設発生土を別工事に流用したときの費用分担",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「土砂の移動図」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P069",
+              "title": "現場条件の補正が積算書で重なっていないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-60 に関連。教材案「補正項目照合表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P070",
+              "title": "前払金の支払履歴と部分払の控除額を検算する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-59 に関連。教材案「支払台帳例」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P071",
+              "title": "スライド請求で基準日の出来高と残工事を分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-59 に関連。教材案「時点別の工事量表」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P072",
+              "title": "支給品の受払残高と完成時の返納数量を照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/contract-advance-partial-payment-slide/article.mdx"
+              ],
+              "wave": 6,
+              "note": "第6章 A-59 に関連。教材案「材料受払簿」。調査候補は土木工事数量算出要領・発注者の積算基準・契約約款・支払要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第07組　設計変更と協議",
+          "items": [
+            {
+              "id": "P073",
+              "title": "口頭で依頼した内容を時系列で確認し直す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-53 に関連。教材案「打合せ簿の記載例」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P074",
+              "title": "受注者からの提案と発注者の指示が混在した協議を整理する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-53 に関連。教材案「発言と決定の分解表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P075",
+              "title": "地下埋設物の位置が違ったときに残す現況寸法",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「試掘断面と設計図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P076",
+              "title": "掘削で岩盤が現れた区間の土質区分をどう裏付けるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「地層境界の縦断図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P077",
+              "title": "湧水量が想定を超えたとき排水実績を記録する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「ポンプ稼働日誌」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P078",
+              "title": "支給材料の到着遅れがどの工程に影響したか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「工程の比較図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P079",
+              "title": "仮設道路の変更で指定仮設と任意仮設の記述を探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「特記仕様書の確認表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P080",
+              "title": "一時中止の対象が現場の一部に限られるときの記録",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-53 に関連。教材案「中止範囲図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P081",
+              "title": "工事再開前の現場状態を中止時と比較する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-53 に関連。教材案「保全状況の対照表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P082",
+              "title": "工期延長の根拠を降雨記録と工程表から確かめる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「影響日数の計算表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P083",
+              "title": "関係機関の回答待ちが複数あるときの期限管理",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-53 に関連。教材案「照会と回答の一覧」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P084",
+              "title": "最終変更の設計書と承認済み協議の拾い漏れを探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-and-design-change/article.mdx"
+              ],
+              "wave": 7,
+              "note": "第6章 A-29 に関連。教材案「変更項目の突合表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第08組　施工体制と安全協議",
+          "items": [
+            {
+              "id": "P085",
+              "title": "施工体系図に載っていない事業者が現場にいたら",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-52 に関連。教材案「役割と作業内容の照合表」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P086",
+              "title": "工期の途中で配置技術者が交代するときの確認資料",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-52 に関連。教材案「新旧技術者の引継ぎ表」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P087",
+              "title": "下請の追加契約を施工体系図と発注記録からたどる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-52 に関連。教材案「契約の枝分かれ図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P088",
+              "title": "再下請負通知の工事範囲が他社と重なっていないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-52 に関連。教材案「施工範囲の比較図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P089",
+              "title": "通学路の工事で時間帯ごとの歩行者動線を確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-30 に関連。教材案「登下校時の動線図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P090",
+              "title": "片側交互通行で交差点が規制内に入る場合の協議資料",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-30 に関連。教材案「交通規制の平面図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P091",
+              "title": "近接工事でクレーンの作業範囲が重なる場合の調整",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-30 に関連。教材案「作業半径の重ね図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P092",
+              "title": "架空線の位置を現地立会記録と施工計画図で照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-30 に関連。教材案「高さ関係の模式図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P093",
+              "title": "道路掘削の試掘結果を重機作業の範囲図に反映する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-30 に関連。教材案「試掘位置の重ね図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P094",
+              "title": "施工計画書の変更履歴で確認する施工順序の入替え",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-supervisor-duties/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-68 に関連。教材案「工程の前後比較」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P095",
+              "title": "休日作業の連絡が近隣対応と監督記録に届いているか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-supervisor-duties/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-68 に関連。教材案「連絡先と時系列」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P096",
+              "title": "工事事故の第一報とその後判明した事実を分けて記録する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+              ],
+              "wave": 8,
+              "note": "第6章 A-30 に関連。教材案「時刻別の更新票」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            }
+          ]
+        },
+        {
+          "title": "第09組　現場立会と品質",
+          "items": [
+            {
+              "id": "P097",
+              "title": "軟弱地盤の置換え底面を埋め戻す前に記録する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-70 に関連。教材案「掘削底面の測点配置図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P098",
+              "title": "盛土の層厚と転圧回数の記録を同じ施工区画で追う",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-70 に関連。教材案「層別施工の断面」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P099",
+              "title": "現場密度試験の採取位置が一か所に偏っていないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-70 に関連。教材案「試験位置の平面図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P100",
+              "title": "含水状態が変わった日の締固め記録を再確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-70 に関連。教材案「試験と降雨の時系列」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P101",
+              "title": "側溝の接続部で底高が逆転していないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-66 に関連。教材案「流下方向と高さの縦断」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P102",
+              "title": "集水桝の開口位置と流入管の取り合いを確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-66 に関連。教材案「桝の展開図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P103",
+              "title": "水抜き孔の裏側を覆う前に確認したい透水層の範囲",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-66 に関連。教材案「裏込め断面」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P104",
+              "title": "スペーサーの配置が変わる隅角部のかぶりを読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-71 に関連。教材案「隅角部の配筋詳細」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P105",
+              "title": "打継ぎ面の処理履歴を次の打設前に確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-71 に関連。教材案「施工日の履歴図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P106",
+              "title": "供試体番号から打設部位と運搬車をたどる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-71 に関連。教材案「試験成績書の対応表」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P107",
+              "title": "杭の支持層確認で柱状図と掘削記録の標高を合わせる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/pile-installation-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-72 に関連。教材案「深度比較図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P108",
+              "title": "杭頭処理後の鉄筋定着長をどの面から測るか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/pile-installation-checkpoints/article.mdx"
+              ],
+              "wave": 9,
+              "note": "第8章 A-72 に関連。教材案「杭頭の寸法図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            }
+          ]
+        },
+        {
+          "title": "第10組　河川・水路と占用",
+          "items": [
+            {
+              "id": "P109",
+              "title": "河川区域と道路区域が重なる場所で先に探す管理協定",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-act-framework/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-13 に関連。教材案「管理境界の色分け図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P110",
+              "title": "河川敷で一日だけ催しを開く相談をどう仕分けるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-area-permits/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-14 に関連。教材案「一時使用の配置図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P111",
+              "title": "河川敷の占用物件を出水前に撤去する計画の見方",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-area-permits/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-14 に関連。教材案「搬出経路と所要時間」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P112",
+              "title": "橋を架け替える計画で河積を阻害する位置を探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-crossing-structure-review/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-15 に関連。教材案「新旧橋脚の重ね図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P113",
+              "title": "排水樋管の改築図で堤防との取り合いを確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-crossing-structure-review/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-15 に関連。教材案「堤体横断図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P114",
+              "title": "工事用仮締切の設置期間と出水期を照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-crossing-structure-review/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-15 に関連。教材案「河道内作業の工程図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P115",
+              "title": "樋門操作の時刻と上下流の水位記録を突き合わせる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-16 に関連。教材案「水位と操作の時系列」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P116",
+              "title": "河川巡視で見つけた護岸の吸い出し跡を前回と比較する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第4章 A-16 に関連。教材案「変状記録の写真配置」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P117",
+              "title": "堤防の横断測量で局所的な天端の低下を探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/levee-cross-section-construction/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第8章 A-74 に関連。教材案「縦断高の比較グラフ」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P118",
+              "title": "青線の水路が現況で見当たらないときの資料の順番",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/satomichi-suiro-management/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第5章 A-19 に関連。教材案「旧図と水路の重ね図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P119",
+              "title": "里道の付替えで新旧の通行機能を比較する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/satomichi-suiro-management/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第5章 A-19 に関連。教材案「代替ルート図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P120",
+              "title": "水路敷の用途廃止で下流側の利用状況を聞き取る",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/satomichi-suiro-management/article.mdx"
+              ],
+              "wave": 10,
+              "note": "第5章 A-19 に関連。教材案「排水系統の聞取図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第11組　工事写真と出来形",
+          "items": [
+            {
+              "id": "P121",
+              "title": "測点が読めない写真を位置図と撮影順から検証する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「撮影位置図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P122",
+              "title": "全景と近景を同じ部材の記録として結び付ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「引きと寄りの模式図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P123",
+              "title": "斜めに写った標尺の数値をそのまま採用できるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「視線と標尺の角度図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P124",
+              "title": "埋設管の土かぶりを路面復旧後も説明できる記録",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「管頂と路面の断面図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P125",
+              "title": "丁張り撤去後に出来形の高さを復元するための資料",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「仮ベンチマーク関係図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P126",
+              "title": "測点を振り直したとき古い工事写真をどう引き当てるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「新旧測点対照表」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P127",
+              "title": "測定頻度の端数区間を施工延長から数える",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「区間分割の演習図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P128",
+              "title": "規格値付近の数値で丸める前の測定値を確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「丸め方の比較表」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P129",
+              "title": "設計変更前の値が出来形管理図表に残っていないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「変更前後の管理図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P130",
+              "title": "出来形のばらつきが一方向に偏ったときの調べ方",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-61 に関連。教材案「測定値の推移図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P131",
+              "title": "3次元出来形の欠測範囲が合否表示に隠れていないか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/ict-construction-owner-role/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-69 に関連。教材案「点群の欠測図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P132",
+              "title": "電子納品の写真フォルダから欠番と重複を探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/work-style-reform-documents/article.mdx"
+              ],
+              "wave": 11,
+              "note": "第6章 A-63 に関連。教材案「写真一覧の照合例」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            }
+          ]
+        },
+        {
+          "title": "第12組　道路管理の窓口",
+          "items": [
+            {
+              "id": "P133",
+              "title": "供用開始区間と工事完了区間がずれているときの確認順",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/service-commencement/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-07 に関連。教材案「告示区間の比較図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P134",
+              "title": "旧道の引継ぎで管理の切替日をどの資料から拾うか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/service-commencement/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-07 に関連。教材案「引継ぎ年表」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P135",
+              "title": "道路台帳と公図で幅員が食い違う相談を受けたら",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-boundary-and-road-ledger/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-10 に関連。教材案「重ね図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P136",
+              "title": "境界標が亡失したとき過去の立会記録から探す手掛かり",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-boundary-and-road-ledger/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-10 に関連。教材案「復元資料の位置図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P137",
+              "title": "工事用足場が歩道に張り出す期間の占用範囲を読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-08 に関連。教材案「有効幅員の断面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P138",
+              "title": "道路上空に張り出す看板の申請図で寸法を読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-08 に関連。教材案「立面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P139",
+              "title": "埋設管の更新で既存占用物との離隔を確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-08 に関連。教材案「地下埋設物の重ね図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P140",
+              "title": "占用期間の更新時に現況と許可条件を再照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-08 に関連。教材案「許可履歴の比較表」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P141",
+              "title": "店舗の車両出入口で切下げ幅と歩道勾配を読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-work-approval-vs-road-use-permit/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-09 に関連。教材案「横断と軌跡の図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P142",
+              "title": "私費で側溝に蓋を掛けたいという相談の聞き取り事項",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-work-approval-vs-road-use-permit/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-09 に関連。教材案「位置図への記入例」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P143",
+              "title": "路面の穴ぼこ通報から応急措置後の再確認まで",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-inspection-longevity-plan/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第3章 A-11 に関連。教材案「道路パトロール記録例」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P144",
+              "title": "ガードレールの端末と進入路が近接したときの現地確認",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/pavement-roadside-installation-checkpoints/article.mdx"
+              ],
+              "wave": 12,
+              "note": "第8章 A-73 に関連。教材案「端末位置の平面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            }
+          ]
+        },
+        {
+          "title": "第13組　設計委託と成果検査",
+          "items": [
+            {
+              "id": "P145",
+              "title": "新旧の測量成果で標高の基準をそろえる手順",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-54 に関連。教材案「基準点の対照表」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P146",
+              "title": "座標系を取り違えた測量成果を重ね図から見つける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-54 に関連。教材案「既知点との照合図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P147",
+              "title": "横断測量の不足箇所を構造物の変化点から探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-54 に関連。教材案「測線配置の平面図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P148",
+              "title": "地質調査の孔口標高と設計断面の食い違いを読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-54 に関連。教材案「ボーリングの投影図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P149",
+              "title": "地下水位の観測日と降雨記録を合わせて読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-54 に関連。教材案「水位の経時変化図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P150",
+              "title": "前年度の概略設計を詳細設計に引き継ぐ条件表を作る",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-55 に関連。教材案「未確定条件の一覧」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P151",
+              "title": "比較設計で各案の工事費に何が含まれるかそろえる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-55 に関連。教材案「比較条件の対照表」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P152",
+              "title": "構造計算書と配筋図で鉄筋径の変更漏れを探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-55 に関連。教材案「図面番号と計算箇所の対応」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P153",
+              "title": "照査報告の指摘が最終成果に反映されたか追跡する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-55 に関連。教材案「照査履歴の一覧」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P154",
+              "title": "成果品のCADと閲覧用PDFで寸法が一致するか確かめる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-55 に関連。教材案「差分の重ね図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P155",
+              "title": "工事前後の家屋調査で同じひび割れを照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-damage-survey/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-67 に関連。教材案「撮影位置と方向の記録」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P156",
+              "title": "工事振動の測定時刻と作業日報を照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/construction-damage-survey/article.mdx"
+              ],
+              "wave": 13,
+              "note": "第9章 A-67 に関連。教材案「測定値と施工の時系列」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第14組　まちづくりと公共施設",
+          "items": [
+            {
+              "id": "P157",
+              "title": "開発道路の引継ぎで排水施設の管理者を確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/development-permit-public-facilities/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-33 に関連。教材案「管理区分の色分け図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P158",
+              "title": "開発区域の外にある放流先まで流末をたどる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/development-permit-public-facilities/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-33 に関連。教材案「排水経路の系統図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P159",
+              "title": "帰属予定の公園面積を求積図と現況で比較する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/development-permit-public-facilities/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-33 に関連。教材案「求積と境界の平面図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P160",
+              "title": "完了検査後に施設台帳へ引き継ぐ図面を選ぶ",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/development-permit-public-facilities/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-33 に関連。教材案「引継ぎ資料の対応表」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P161",
+              "title": "区画整理で仮の道路と供用する道路が切り替わるとき",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/land-readjustment-project/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-34 に関連。教材案「段階別の交通動線」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P162",
+              "title": "歩道の横断勾配が車両乗入れ部でどう変わるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/barrier-free-roads-stations/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-43 に関連。教材案「連続横断の比較図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P163",
+              "title": "誘導用ブロックとマンホールの干渉を平面図で探す",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/barrier-free-roads-stations/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-43 に関連。教材案「歩行経路の拡大図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P164",
+              "title": "都市公園の遊具点検で応急対応後の記録を追う",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/urban-park-management/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-35 に関連。教材案「点検と再確認の一覧」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            },
+            {
+              "id": "P165",
+              "title": "街路樹の根上がりと地下埋設物の位置を重ねる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/urban-greening/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-44 に関連。教材案「歩道の模式断面」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P166",
+              "title": "雨水貯留施設の放流口と越流経路を図面でたどる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-36 に関連。教材案「水位別の流れ図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P167",
+              "title": "分流区域の誤接続調査で管路図をどう読むか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-36 に関連。教材案「汚水と雨水の色分け図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P168",
+              "title": "道路改良に伴う配水管の切替で影響を受ける範囲",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/waterworks-business/article.mdx"
+              ],
+              "wave": 14,
+              "note": "第7章 A-45 に関連。教材案「仕切弁と給水区域の図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第15組　積算・補助・施設管理",
+          "items": [
+            {
+              "id": "P169",
+              "title": "トンネルの濁水処理設備を選ぶときの流量の考え方",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第9章 A-55 に関連。教材案「清水と濁水の系統図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r02/2020-r02-0394-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0458-0.htm"
+            },
+            {
+              "id": "P170",
+              "title": "農道橋の点検を計画に落とすには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第3章 A-56 に関連。教材案「点検年度と橋ごとの履歴」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0361-0.htm"
+            },
+            {
+              "id": "P171",
+              "title": "交通監視員や安全巡視員の積算と実配置を照合する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-60 に関連。教材案「勤務割と実績の対照表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0473-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0428-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0573-0.htm"
+            },
+            {
+              "id": "P172",
+              "title": "道路清掃員の必要時間をどう見積もるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-60 に関連。教材案「清掃区間と作業時間」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0372-1.htm"
+            },
+            {
+              "id": "P173",
+              "title": "PC桁の運搬費に含める作業を確認する",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-60 に関連。教材案「運搬経路と積算内訳」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0052-1.htm"
+            },
+            {
+              "id": "P174",
+              "title": "護岸や橋の維持管理工事で積算条件を見直すには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-60 に関連。教材案「数量と費目の照合表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0287-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0417-1.htm"
+            },
+            {
+              "id": "P175",
+              "title": "下水道の更生材料を施工条件から選ぶには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第7章 A-36 に関連。教材案「施工条件と材料単価の比較」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0338-0.htm"
+            },
+            {
+              "id": "P176",
+              "title": "支障物件の移設補償で既設管の価値をどう扱うか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/land-acquisition-compensation/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-23 に関連。教材案「管路の使用年数と補償の内訳」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0331-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0341-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0343-0.htm"
+            },
+            {
+              "id": "P177",
+              "title": "点検・橋りょう工事の補助対象経費を切り分ける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第2章 A-05 に関連。教材案「交付決定と実績報告の対照表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0281-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0433-0.htm"
+            },
+            {
+              "id": "P178",
+              "title": "道路用地の費用算定はどの資料で追えるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/land-acquisition-compensation/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-23 に関連。教材案「用地図と調書の対応」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0317-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0454-0.htm"
+            },
+            {
+              "id": "P179",
+              "title": "河川の附帯工事が終わった後の管理者と費用負担",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-crossing-structure-review/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第4章 A-15 に関連。教材案「引継ぎの役割分担図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0531-0.htm"
+            },
+            {
+              "id": "P180",
+              "title": "検査で指摘された数量の訂正を補助金の精算まで追う",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+              ],
+              "wave": 15,
+              "note": "第6章 A-31 に関連。教材案「数量・契約額・補助対象額の連動表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+            }
+          ]
+        },
+        {
+          "title": "第16組　斜面・河川の設計照査",
+          "items": [
+            {
+              "id": "P181",
+              "title": "擁壁の安定計算で、現地断面のどこを読み違えるのか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第9章 A-55 に関連。教材案「斜面断面と荷重の矢印」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0298-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0353-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0353-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0311-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0295-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0313-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0354-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0444-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0297-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0439-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0420-0.htm"
+            },
+            {
+              "id": "P182",
+              "title": "落石防護網を設計する前に、発生源の位置をどう読むか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sabo-landslide-steep-slope-facilities/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第10章 A-64 に関連。教材案「斜面と防護網の位置図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0313-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0282-0.htm"
+            },
+            {
+              "id": "P183",
+              "title": "道路区域の外にある危険箇所をどう把握するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sediment-disaster-erosion-control/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第10章 A-39 に関連。教材案「区域境界と斜面の位置図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0418-0.htm"
+            },
+            {
+              "id": "P184",
+              "title": "防護柵の荷重と背後の擁壁を一緒に照査する場面",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/road-fixtures-precast/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第3章 A-12 に関連。教材案「支柱と擁壁の取り合い断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0309-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0064-0.htm"
+            },
+            {
+              "id": "P185",
+              "title": "法面保護工の設計を現況と照合するには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第8章 A-70 に関連。教材案「切土の横断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h29/2017-h29-0299-0.htm"
+            },
+            {
+              "id": "P186",
+              "title": "押え盛土と軽量盛土をどの条件で使い分けるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第8章 A-70 に関連。教材案「地形と盛土範囲の比較図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0323-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0447-0.htm"
+            },
+            {
+              "id": "P187",
+              "title": "護床工の設計と施工範囲を照合するには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/revetment-type-embedment/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第4章 A-65 に関連。教材案「上下流の縦断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0238-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0286-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0191-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0231-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0360-1.htm"
+            },
+            {
+              "id": "P188",
+              "title": "護岸の始終点と他の構造物の接続をどう確認するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/revetment-type-embedment/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第4章 A-65 に関連。教材案「護岸平面と端部断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0356-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0442-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0300-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0442-0.htm"
+            },
+            {
+              "id": "P189",
+              "title": "洪水吐の設計で確認する水の通り道",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第4章 A-16 に関連。教材案「流下方向と断面の対照図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0240-0.htm"
+            },
+            {
+              "id": "P190",
+              "title": "水路工で設計と現場の違いを見つける",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第8章 A-66 に関連。教材案「水路の横断図と出来形記録」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0242-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0323-0.htm"
+            },
+            {
+              "id": "P191",
+              "title": "鋼矢板の比較設計で抜けやすい選択肢",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/cost-estimation-practice/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第6章 A-60 に関連。教材案「鋼矢板断面と比較表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h30/2018-h30-0482-0.htm"
+            },
+            {
+              "id": "P192",
+              "title": "堤防の連続性を橋の位置で確認するには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/flood-control-facilities/article.mdx"
+              ],
+              "wave": 16,
+              "note": "第4章 A-17 に関連。教材案「河川縦断と未整備箇所」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0666-0.htm"
+            }
+          ]
+        },
+        {
+          "title": "第17組　水道・道路・施設点検",
+          "items": [
+            {
+              "id": "P193",
+              "title": "歩道橋や桟橋の床を支える部材をどう確かめるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/coast-port-administrators/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第4章 A-18 に関連。教材案「床と支持部材の分解図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h30/2018-h30-0490-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0362-0.htm"
+            },
+            {
+              "id": "P194",
+              "title": "河川構造物と建屋・設備を一体で耐震点検するには",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第4章 A-16 に関連。教材案「設備の配置と支持点」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0341-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0478-0.htm"
+            },
+            {
+              "id": "P195",
+              "title": "河川機械設備の更新順位をどう説明するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第4章 A-16 に関連。教材案「故障影響と更新順の表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r02/2020-r02-0319-0.htm"
+            },
+            {
+              "id": "P196",
+              "title": "取水量や河川観測の記録を実測値と突き合わせる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第4章 A-16 に関連。教材案「実測と欠測の時系列」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0219-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0485-0.htm"
+            },
+            {
+              "id": "P197",
+              "title": "港湾施設の補修・再利用を決める前の現地確認",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/coast-port-administrators/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第4章 A-18 に関連。教材案「係留施設の構成図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h30/2018-h30-0450-1.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0440-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0512-0.htm"
+            },
+            {
+              "id": "P198",
+              "title": "給水管と汚水管の間隔をどこで確認するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/waterworks-business/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第7章 A-45 に関連。教材案「交差部の拡大図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0445-0.htm"
+            },
+            {
+              "id": "P199",
+              "title": "下水道管路の腐食しやすい箇所をどう台帳に載せるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第7章 A-36 に関連。教材案「管路図と点検位置」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0383-0.htm"
+            },
+            {
+              "id": "P200",
+              "title": "老朽管の更新で既設管の処置をどう決めるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第7章 A-36 に関連。教材案「新旧の埋設管を重ねた図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0458-0.htm"
+            },
+            {
+              "id": "P201",
+              "title": "雨水排水管の設計条件は現地断面と合うか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第7章 A-36 に関連。教材案「管頂と路面の高さ関係」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0444-0.htm"
+            },
+            {
+              "id": "P202",
+              "title": "掘削した道路を復旧するときの舗装厚の確認",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/pavement-roadside-installation-checkpoints/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第8章 A-73 に関連。教材案「掘削前後の舗装構成」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0513-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0419-0.htm"
+            },
+            {
+              "id": "P203",
+              "title": "公園の弾性舗装は施工中に何を記録するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/urban-park-management/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第7章 A-35 に関連。教材案「施工段階別の写真例」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0461-0.htm"
+            },
+            {
+              "id": "P204",
+              "title": "シールド工事の出来形管理値はどこに明示するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/as-built-management/article.mdx"
+              ],
+              "wave": 17,
+              "note": "第6章 A-61 に関連。教材案「設計図書と管理表の対応」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0297-0.htm"
+            }
+          ]
+        },
+        {
+          "title": "第18組　橋の耐震と補強",
+          "items": [
+            {
+              "id": "P205",
+              "title": "橋脚の補強後にフーチングまで確認する理由",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-56 に関連。教材案「力の伝わり方と照査範囲」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0359-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0429-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0432-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0436-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0498-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0529-0.htm"
+            },
+            {
+              "id": "P206",
+              "title": "橋の横変位を拘束する部材はどこに必要か",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-56 に関連。教材案「橋桁の移動方向を示す平面図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0303-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0302-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0434-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0437-0.htm"
+            },
+            {
+              "id": "P207",
+              "title": "支承と橋座、寸法線の始点と終点を確かめる",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-56 に関連。教材案「支承部拡大図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0307-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0359-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0311-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0423-0.htm"
+            },
+            {
+              "id": "P208",
+              "title": "落橋防止システムを構成する部材を追う",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-56 に関連。教材案「桁端の詳細図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h29/2017-h29-0304-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0532-0.htm"
+            },
+            {
+              "id": "P209",
+              "title": "水管橋を添架する前に、受ける側の橋の耐震性をどう確かめるか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/waterworks-business/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第7章 A-45 に関連。教材案「管路と橋の接続図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0350-0.htm 、 https://report.jbaudit.go.jp/org/r06/2024-r06-0334-0.htm"
+            },
+            {
+              "id": "P210",
+              "title": "河川改修で橋台の設計条件をどう見直すか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/river-crossing-structure-review/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第4章 A-15 に関連。教材案「河道と橋台の横断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0364-0.htm"
+            },
+            {
+              "id": "P211",
+              "title": "緊急輸送道路の耐震補強でどの橋を優先するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-56 に関連。教材案「路線と補強済み区間の地図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0382-0.htm 、 https://report.jbaudit.go.jp/org/r06/2024-r06-0348-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0471-0.htm"
+            },
+            {
+              "id": "P212",
+              "title": "床版の補強材料と必要性能をどう照合するか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-56 に関連。教材案「補強材の配置図と比較表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0364-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0445-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0503-0.htm"
+            },
+            {
+              "id": "P213",
+              "title": "舗装補修で床版防水の仕様を見落とさないために",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/pavement-structure-repair/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第3章 A-57 に関連。教材案「橋面舗装の層構成図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0393-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0569-0.htm"
+            },
+            {
+              "id": "P214",
+              "title": "プレキャスト床版の接合部でかぶりをどこから測るか",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第8章 A-71 に関連。教材案「継手部の拡大断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0469-0.htm"
+            },
+            {
+              "id": "P215",
+              "title": "橋脚の補強要否を判定した委託成果の検算手順",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/design-consultant-supervision/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第9章 A-55 に関連。教材案「入力条件と計算結果の照合表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0525-0.htm"
+            },
+            {
+              "id": "P216",
+              "title": "杭とフーチングの接合で縁端距離を読む",
+              "plan": "new",
+              "links": [
+                "content/site/civil-practice/pile-installation-checkpoints/article.mdx"
+              ],
+              "wave": 18,
+              "note": "第8章 A-72 に関連。教材案「杭配置図と端部寸法」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0629-0.htm"
+            }
+          ]
+        },
+        {
+          "title": "第19組　差し替え候補・施設保全",
+          "items": [
+            {
+              "id": "P217",
+              "title": "橋の点検写真で前回と同じ部材を見つける",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-56 に関連。教材案「部材番号と撮影方向の図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P218",
+              "title": "橋面の漏水跡を桁端から排水経路までたどる",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-56 に関連。教材案「橋面排水の模式図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P219",
+              "title": "支承交換の前に仮受け位置を一般図で読む",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-56 に関連。教材案「支点の配置図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P220",
+              "title": "伸縮装置の段差を測った位置と測定時期を記録する",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-56 に関連。教材案「測定位置の写真例」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P221",
+              "title": "ひび割れ調査の集計単位が補修工区と違うとき",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/pavement-structure-repair/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-57 に関連。教材案「調査区間の重ね図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P222",
+              "title": "わだち掘れの測定断面と走行位置を照合する",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/pavement-structure-repair/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-57 に関連。教材案「舗装横断の測線図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P223",
+              "title": "切削オーバーレイ後に沿道出入口の高さが合うか",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/pavement-structure-repair/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-57 に関連。教材案「沿道の断面図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P224",
+              "title": "トンネル覆工の変状を展開図で追う",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/road-inspection-longevity-plan/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-11 に関連。教材案「展開図と写真位置の対応」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P225",
+              "title": "道路照明の点検漏れを灯具番号と台帳で探す",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/road-inspection-longevity-plan/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-11 に関連。教材案「灯具位置図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P226",
+              "title": "標識の移設で交差点手前の見通しがどう変わるか",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/road-fixtures-precast/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第3章 A-12 に関連。教材案「標識の視認方向図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P227",
+              "title": "港湾施設の管理範囲と点検範囲のずれを探す",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/coast-port-administrators/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第4章 A-18 に関連。教材案「岸壁と背後地の平面図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P228",
+              "title": "海岸保全施設の陸閘の操作記録と点検履歴を照合する",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/coast-port-administrators/article.mdx"
+              ],
+              "wave": 19,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第4章 A-18 に関連。教材案「扉体の状態遷移図」。調査候補は道路橋・トンネル等の定期点検要領・施設別の維持管理計画・補修設計資料。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        },
+        {
+          "title": "第20組　差し替え候補・事業管理",
+          "items": [
+            {
+              "id": "P229",
+              "title": "道路改良の要望が同じ区間に集中したときの整理",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/project-request-to-budget/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-21 に関連。教材案「要望地点図」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P230",
+              "title": "事業評価で現況交通量と将来推計の基準年をそろえる",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/public-works-planning-evaluation/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-20 に関連。教材案「交通量の時点比較」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P231",
+              "title": "道路整備の代替案で用地費と維持費を同じ期間で比較する",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/public-works-planning-evaluation/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-20 に関連。教材案「費用比較表」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P232",
+              "title": "住民説明会で通行止めの迂回路を地図に落とす",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/public-meeting-consensus/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-22 に関連。教材案「迂回経路図」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P233",
+              "title": "議会説明で当初契約からの増額理由を工種別に示す",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第11章 A-40 に関連。教材案「増減額の内訳図」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P234",
+              "title": "住民要望への回答で確定区間と未定区間を描き分ける",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第11章 A-40 に関連。教材案「着工見通し図」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P235",
+              "title": "説明会の発言から次回までの宿題を担当別に分ける",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/public-meeting-consensus/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-22 に関連。教材案「回答の追跡票」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P236",
+              "title": "濁水対策で河川の上流と下流の観測点を選ぶ",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/public-works-environmental-care/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-25 に関連。教材案「採水地点の位置図」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P237",
+              "title": "工事騒音の説明資料で作業時間帯と測定位置をそろえる",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/public-works-environmental-care/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-25 に関連。教材案「作業時間と測定地点の図」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P238",
+              "title": "河川整備で残したい瀬と淵を工事図面に示す",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/nature-oriented-river-works/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第4章 A-46 に関連。教材案「平面図と水際の断面」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+            },
+            {
+              "id": "P239",
+              "title": "維持管理を委託する契約で性能の測定方法を比較する",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/ppp-pfi-selection/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第6章 A-27 に関連。教材案「要求水準と記録の対応」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            },
+            {
+              "id": "P240",
+              "title": "異動時の引継ぎで年度をまたぐ占用や契約の期限を拾う",
+              "plan": "excluded",
+              "links": [
+                "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+              ],
+              "wave": 20,
+              "reason": "差し替え予備。欠員が出て採用するまで制作対象外。第1章 A-01 に関連。教材案「年度別の期限一覧」。調査候補は事業評価手引き・自治体の住民説明資料・環境配慮要領・公共施設管理計画。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

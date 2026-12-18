@@ -44,7 +44,7 @@ cover:
 
 ---
 
-本記事は「2級土木 二次検定まるごとパック」の収録記事です。経験記述・学科記述・直前対策まで、二次の教材を一括でそろえる買い切りパックです。
+このページは無料で読める教材案内です。末尾の「ここから先は0字」は、この案内ページの残りの文字数です。購入すると「2級土木 二次検定まるごとパック」に収録された経験記述・学科記述・直前対策の教材を読めます。下のリンクから収録記事を開き、すでにお持ちの教材と重ならないかご確認ください。
 
 https://note.com/dobokunote/m/m2d9a069b6f87
 
@@ -115,7 +115,7 @@ https://coconala.com/services/4418735
 
 経験記述の答案は改変前提のテンプレートで、そのまま書き写すためのものではありません。予想模試も出題を保証せず、数値・基準は受験年度の最新条件に合わせてください。本パックは合格を保証するものではありません。
 
-購入前に出題傾向だけ確認したい方は、[施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-niji-marugoto&utm_content=experience-writing-guide)を無料で公開しています。
+購入前に出題傾向を確かめたい方は、無料の[施工経験記述 出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-niji-marugoto&utm_content=experience-writing-guide&utm_term=n89b3048e5d24)をご覧ください。
 
 ---
 

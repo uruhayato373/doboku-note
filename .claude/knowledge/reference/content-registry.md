@@ -66,7 +66,7 @@ config/content-registry.json          チャネル×形式・アカウント・I
 | `rendered` | 描画スクリプト | 役割の素材がそろっている |
 | `uploaded_private` | 投稿スクリプト | `platform.id` |
 | `scheduled` | 投稿スクリプト | **`publishAt`**・`platform.id` |
-| `published` | **CI の照合**（観測の証拠）か、即時投稿のライブ確認、今の台帳からの取り込み（`import`・証拠つき） | **`platform.id`**・`platform.publishedAt`・**`platform.evidence`** |
+| `published` | **CI の照合**（観測の証拠）か、即時投稿のライブ確認、今の台帳からの取り込み（`import`・証拠つき）、Instagram は投稿の URL の記録（`record-instagram-posted`） | **`platform.id`**・`platform.publishedAt`・**`platform.evidence`** |
 | `failed` | 投稿スクリプト | `error` |
 | `refresh_due` | 運営者・エージェント | `reason` |
 | `stopped` | 運営者だけ | **`stopReason`**（`user-decision`・`superseded`・`gone`・`unverified-legacy`） |
@@ -112,7 +112,7 @@ config/content-registry.json          チャネル×形式・アカウント・I
 - Instagram の新規固定カルーセルは `import-instagram --folder profile-pinned/<key> --commit` で対象1件を台帳へ入れ、`media -- plate`（POP表紙）と `media -- adopt-render`（SVGから描いた図解）で両スライドを素材IDへ結ぶ。Drive同期とAI画像監査の後、`prepare-instagram-pinned --pub <ID> --publish-at <ISO+09:00> --commit` が画像・文面・日時を照合して `qa_passed` にする。運営者本人のハッシュ付き `approve --stage final` を経て `mark-instagram-rendered --pub <ID> --commit` で予約可能にする。`publish-ig-bs` は台帳行・予定日時・現版の承認が揃わなければBusiness Suiteへ進まない。実投稿後のプロフィール固定は実表示を読み戻してから記録する。
 - `import-instagram` は `--folder` を必須とし、投稿する新規作品だけを個別に追加する。`--slot` で年間の枠（`config/channel-annual-plan.json`）へ結ぶ（公開行の `planSlot`）。一括取り込みは旧パックの再登録につながるため使わない。既存行の変更は該当する台帳の書き手で行い、旧キャンペーン計画から投稿を再開しない。
 - 実体の削除を確認して `registry -- stop --reason gone` を記録すると、公開状態を `stopped(gone)`、外部側の公開範囲を `platform.privacy=gone` にする。削除済みの Instagram 行はアクティブ台帳から撤去できる。予約中の行は削除ガードを維持する。
-- `verify-ig-status` と `fetch-ig-insights --reconcile` は台帳で `stopped(gone)` のパックを照合対象から外す。新しい投稿は新規公開行と素材で準備する。
+- `fetch-ig-insights --reconcile` は台帳で `stopped(gone)` のパックを照合対象から外す（ブラウザで照合する `verify-ig-status` は 2026-12-18 に削除）。Muse が投稿した行は `registry -- record-instagram-posted --folder <muse-queue のフォルダ>`、キューを通らない公開は `--pub <公開ID> --permalink <URL> --publish-at <ISO+09:00>` で published へ進める（証拠は `platform.evidence` の `muse-queue`・`operator-reported`）。新しい投稿は新規公開行と素材で準備する。
 - 変換は `scripts/lib/registry-video-state.mjs` だけが持つ。派生物の欄と台帳の欄は欠けなく往復し（全パックで往復するテストつき）、知らない欄は投げる。書き手が新しい欄を足すときは、型（`dataset-schemas-content.mjs`）と変換の両方に足す。
 - 旧形式の書き手（`publish-video-pack.cjs`・`prepare-youtube-longforms.mts`）は `loadVideoState`（台帳だけから作る・ファイルは読まない）で読み、`saveVideoState` で台帳の行へ書く。初回通常動画の個別投稿は `registry -- publish-youtube` が公開IDの行を排他して保存する。読むだけのスクリプトと管理画面は `loadVideoState` を通す。
 - 派生物の無い公開（Shorts を作る前の動画パック）は行を作らない。Shorts の行は `youtube.json` の `shorts` に鍵を決めたときにできる。台帳にだけある素の下書き（`status: draft` だけの行）は写しに出さない。

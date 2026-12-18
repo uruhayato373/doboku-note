@@ -270,6 +270,7 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
       propertyId,
       rowCount: clicks.rowCount + impressions.rowCount,
       truncated: clicks.truncated || impressions.truncated,
+      limited: isLimited(clicks.metadata) || isLimited(impressions.metadata),
     },
     rows,
   };
