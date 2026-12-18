@@ -207,7 +207,7 @@
       "status": "active",
       "audience": "human",
       "match": {
-        "pathRegex": "^content/sns/instagram/(?:(?!.*/reels/).+|.+/reels/cover)\\.(png|jpe?g)$"
+        "pathRegex": "^content/sns/instagram/(?!muse-queue/)(?:(?!.*/reels/).+|.+/reels/cover)\\.(png|jpe?g)$"
       },
       "vaultDir": "制作物/IGレンダー",
       "keyFrom": "stripPrefix:content/sns/instagram/",
@@ -216,7 +216,7 @@
       "requiredBy": [
         ".claude/skills/publish-ig-bs"
       ],
-      "reason": "IG カルーセルとReels表紙のレンダー PNG。投稿は人が手元の Playwright で行い、サイトもCIも読まない。"
+      "reason": "IG カルーセルとReels表紙のレンダー PNG。投稿は人が手元の Playwright で行い、サイトもCIも読まない。muse-queue/ は Muse に渡す完成品なので ig-muse-queue へ分ける（Issue #1984）。"
     },
     {
       "id": "x-rendered-image",
@@ -429,7 +429,7 @@
       "status": "active",
       "audience": "human",
       "match": {
-        "pathRegex": "^content/sns/(instagram|youtube)/.+\\.(wav|mp4|m4a)$"
+        "pathRegex": "^content/sns/(?!instagram/muse-queue/)(instagram|youtube)/.+\\.(wav|mp4|m4a)$"
       },
       "vaultDir": "制作物/SNS音声動画",
       "keyFrom": "stripPrefix:content/sns/",
@@ -437,6 +437,20 @@
       "generator": "reels/script.txt・script.json から VOICEVOX 再合成＋ffmpeg（旧リール生成は 2026-11 に削除。現行は shorts-factory と instagram-reels:render）",
       "requiredBy": [],
       "reason": "IG リールの wav/mp4 と YouTube Shorts の mp4。読むのは人（手元の JIT 投稿）だけで、サイトは配信せず CI も読まない（旧 post-youtube-scheduled.yml（廃止済み）の Shorts 台帳は 2026-08-18 に手動投入へ切替済み・pending 0・参照キー sns/youtube-shorts/ は R2 に 0 件）。2026-09-05（DN-0170）に旧 upload-sns-r2 系統（public R2 sns/）から統合。"
+    },
+    {
+      "id": "ig-muse-queue",
+      "status": "active",
+      "audience": "human",
+      "match": {
+        "pathRegex": "^content/sns/instagram/muse-queue/.+\\.(png|jpe?g|mp4|mov)$"
+      },
+      "vaultDir": "制作物/IGキュー",
+      "keyFrom": "stripPrefix:content/sns/instagram/muse-queue/",
+      "regenerable": false,
+      "generator": null,
+      "requiredBy": [],
+      "reason": "Muse（Meta の AI エージェント）が Drive コネクターで読んで Instagram へ投稿する完成品の画像・動画。投稿ごとのフォルダに完成品だけを置き、生成途中のレンダーは ig-rendered-image・sns-archived-media に残す。文字（caption.txt・post.json）は Git の content/sns/instagram/muse-queue/。Issue #1984。"
     },
     {
       "id": "source-transcript",

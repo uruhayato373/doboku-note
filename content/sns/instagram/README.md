@@ -14,3 +14,7 @@
 4. 投稿後はBusiness Suiteの実体と台帳の状態を照合する。削除した投稿は台帳の停止記録を確認してからアクティブ台帳から外す。
 
 固定投稿の画像・リンクは `npm run check-instagram-profile-funnel` で検査する。旧パックのフォルダや旧キャンペーン計画から投稿を再開しない。
+
+## Muse 経由の投稿（移行中・2026-12-18〜）
+
+投稿を Muse（Meta の AI エージェント）の Instagram コネクターへ寄せる（Issue #1984）。投稿の指定とキャプションは [muse-queue/](muse-queue/README.md)、画像・動画は Google ドライブの `doboku-note/制作物/IGキュー/` に置き、Muse が下書きを見せて運営者の承認後に投稿する。Muse で 1 件目が投稿できたことを確かめてから、上の Business Suite の経路を止める。それまでは両方が残るので、Business Suite で予約済みの作品をキューに入れない。
