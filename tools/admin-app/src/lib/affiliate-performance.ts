@@ -23,6 +23,7 @@ const emptySale = (): Sale => ({ count: 0, approved: 0, cancelled: 0, yen: 0 });
 export function performanceByPath(rows: Hit[] | undefined, period: Period | undefined,
   orders: Order[] | undefined, target: string, career: Set<string>) {
   const byPath = new Map<string, Map<string, Counts>>();
+  const a8Clicks = new Map<string, number>();
   const sales = new Map<string, Sale>();
   const unknown = emptySale();
   const complete = !!period && !period.truncated && !period.limited && !!rows?.length;
@@ -33,8 +34,10 @@ export function performanceByPath(rows: Hit[] | undefined, period: Period | unde
     const asp = row.destination === 'a8' || row.destination === 'moshimo' ? row.destination : 'ASP未記録';
     const key = [row.placement, row.label, asp, row.productId === '(not set)' ? '' : row.productId].filter(Boolean).join(' / ');
     const pair = slots.get(key) ?? { impressions: 0, clicks: 0 };
-    if (row.eventName === 'affiliate_cta_click') pair.clicks += row.eventCount;
-    else pair.impressions += row.eventCount;
+    if (row.eventName === 'affiliate_cta_click') {
+      pair.clicks += row.eventCount;
+      if (asp === 'a8') a8Clicks.set(path, (a8Clicks.get(path) ?? 0) + row.eventCount);
+    } else pair.impressions += row.eventCount;
     slots.set(key, pair);
     byPath.set(path, slots);
   }
@@ -60,7 +63,7 @@ export function performanceByPath(rows: Hit[] | undefined, period: Period | unde
     const observed = (n: number) => n || (complete && (slots.length || visited) ? 0 : null);
     const impressions = observed(total('impressions'));
     const clicks = observed(total('clicks'));
-    return { slots, impressions, clicks, ctr: complete && impressions && clicks != null ? clicks / impressions : null,
+    return { slots, impressions, clicks, a8Clicks: a8Clicks.get(path) ?? null, ctr: complete && impressions && clicks != null ? clicks / impressions : null,
       conversions: sale?.count ?? null, sale };
   }
   return { byPath, sales, unknown, forPage, complete };
@@ -98,7 +101,7 @@ export function getPerformance(stamp?: string) {
   const pages = [...paths].map(path => {
     const doc = docs.get(path);
     const sessions = visits.get(path) ?? null;
-    return { path, title: doc?.title ?? path, category: doc?.category ?? '', career: !!doc && isCareerDoc(doc),
+    return { path, article: !!doc, modified: doc?.dateModified ?? doc?.publishedAt, title: doc?.title ?? path, category: doc?.category ?? '', career: !!doc && isCareerDoc(doc),
       sessions, ...stats.forPage(path, sessions != null && sessions > 0) };
   });
   const collected = run?.collectedAt ? jst(run.collectedAt) : null;

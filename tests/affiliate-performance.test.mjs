@@ -18,6 +18,8 @@ test('記事別広告は同じ案件でもASPを分け、旧ラベルの行も�
     const data = aggregate(rows,period);
     const pending = performanceByPath(rows,period,[{...order,page:'/土木',status:'未確定'}],'main',new Set(['job']));
     if (pending.forPage('/%E5%9C%9F%E6%9C%A8').sale.yen !== null) throw Error('未確定を0円と表示');
+    const withA8 = aggregate([...rows, {...event, eventName:'affiliate_cta_click', eventCount:3, destination:'a8'}],period);
+    if (withA8.forPage('/exam/a').a8Clicks !== 3) throw Error('A8以外のクリックが混ざった');
     if (data.forPage('/exam/c', true).impressions !== 0) throw Error('訪問あり・表示なし');
     if (aggregate(rows,{...period,limited:true}).forPage('/exam/c',true).impressions !== null) throw Error('欠測');
     const all = ['b','c','a'].map(s => ({...data.forPage('/exam/'+s),sessions:1,title:'JOB '+s,path:'/exam/'+s,category:'one',career:s!=='b'}));
@@ -29,6 +31,7 @@ test('記事別広告は同じ案件でもASPを分け、旧ラベルの行も�
   `;
   const d = JSON.parse(execFileSync(process.execPath,['--conditions=react-server','--import','tsx','--input-type=module','-e',script],{encoding:'utf8'}));
   const [b,c,a] = d.all;
+  assert.equal(a.a8Clicks, null);
   assert.deepEqual([a.impressions,a.clicks,a.ctr,a.slots.length],[10,2,0.2,3]);
   assert.deepEqual(a.sale,{count:3,approved:1,cancelled:1,yen:100});
   assert.equal(d.unknown.count,1);
