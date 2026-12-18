@@ -15155,6 +15155,44 @@
         "ref": "tests/note-asset-verdict.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1313",
+      "at": "2026-12-18",
+      "task": "note-update-body が2記事で止まる（cardify のハング・画像の消失）。言い切りの修正が未反映",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "resumed",
+      "note": "2026-12-18 に人的資源管理を反映できたので観測を終える",
+      "verification": null,
+      "commit": "e4ec85c80c17",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1313",
+      "at": "2026-12-18",
+      "task": "note-update-body が2記事で止まる（cardify のハング・画像の消失）。言い切りの修正が未反映",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-27",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-18 に人的資源管理（nb010cafe207b）を反映し、図8枚の挿入・題名・カバーを確認。起点の2記事は公開 API の本文で「鉄則」0件。1記事の上限時間で中断として記録する処理は入っている。上限時間で exit 1 になることの回帰テストは無く、別カードに起票",
+      "commit": "e4ec85c80c17",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-image-sequence.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
