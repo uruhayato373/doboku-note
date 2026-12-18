@@ -80,15 +80,15 @@ export default function MagazineHeroCta({
 
       <div className="relative flex flex-col items-center px-5 pb-5 pt-6 text-center sm:px-8 sm:pb-6 sm:pt-7">
         <span
-          className="rounded-[4px] px-5 py-0.5 text-[11px] font-black tracking-widest sm:text-[13px]"
+          className="rounded-[4px] px-5 py-0.5 text-px-11 font-black tracking-widest sm:text-px-13"
           style={{ background: "var(--hero-cta-band)", color: "var(--hero-cta-band-ink)" }}
         >
           {magazine.badge}
         </span>
-        <span className="mt-3 text-balance text-[18px] font-black leading-snug text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.35)] sm:text-[22px]">
+        <span className="mt-3 text-balance text-px-18 font-black leading-snug text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.35)] sm:text-px-22">
           {catchCopy}
         </span>
-        <span className="mt-2.5 rounded-[3px] bg-white/95 px-4 py-1 text-[12px] font-bold text-(--hero-cta-sub-ink) sm:text-[13px]">
+        <span className="mt-2.5 rounded-[3px] bg-white/95 px-4 py-1 text-px-12 font-bold text-(--hero-cta-sub-ink) sm:text-px-13">
           {sub}
         </span>
         <Image
@@ -98,8 +98,8 @@ export default function MagazineHeroCta({
           height={108}
           className="mt-4 h-[88px] w-[88px] rounded-full border-[3px] border-white shadow-card-hover sm:h-[108px] sm:w-[108px]"
         />
-        <span className="hero-cta-button mt-4 flex w-full items-center justify-center gap-2 rounded-card-inline py-3 text-[14px] font-black text-white transition-colors sm:text-[16px]">
-          <span className="rounded-[4px] bg-white px-1.5 py-0.5 text-[11px] font-black text-(--hero-cta-button)">
+        <span className="hero-cta-button mt-4 flex w-full items-center justify-center gap-2 rounded-card-inline py-3 text-px-14 font-black text-white transition-colors sm:text-px-16">
+          <span className="rounded-[4px] bg-white px-1.5 py-0.5 text-px-11 font-black text-(--hero-cta-button)">
             note
           </span>
           {button}

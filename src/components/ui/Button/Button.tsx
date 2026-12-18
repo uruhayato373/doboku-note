@@ -15,7 +15,7 @@ const VARIANT = {
 
 const SIZE = {
   sm: 'min-h-11 px-3.5 py-2 text-sm',
-  md: 'min-h-11 px-5 py-2.5 text-[15px]',
+  md: 'min-h-11 px-5 py-2.5 text-px-15',
 } as const;
 
 type Variant = keyof typeof VARIANT;

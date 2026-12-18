@@ -88,7 +88,7 @@ export default function StandardsDataPage() {
             ['本文割当漏れ', '0行'],
           ].map(([label, value]) => (
             <MetaCard key={label} padding="compact">
-              <div className="text-[11px] font-bold tracking-[0.08em] text-(--ink-muted)">{label}</div>
+              <div className="text-px-11 font-bold tracking-[0.08em] text-(--ink-muted)">{label}</div>
               <div className="mt-2 text-2xl font-bold text-(--ink)">{value}</div>
             </MetaCard>
           ))}
@@ -113,7 +113,7 @@ export default function StandardsDataPage() {
       <SectionBlock divider="top" ariaLabel="提供形式">
         <div className="mb-6">
           <h2 className="text-2xl font-bold text-(--ink)">同じ原典を3つの形で提供</h2>
-          <p className="mt-2 max-w-[70ch] text-[14px] leading-[1.8] text-(--ink-body)">
+          <p className="mt-2 max-w-[70ch] text-px-14 leading-[1.8] text-(--ink-body)">
             MarkdownとJSON-LDは二者択一ではありません。Markdownを検証済み本文、JSON-LDを意味・階層・出典の表現、HTMLを読者向け表示として役割分担しています。
           </p>
         </div>
@@ -122,12 +122,12 @@ export default function StandardsDataPage() {
             <MetaCard key={title} padding="default">
               <Icon aria-hidden="true" className="h-6 w-6 text-(--accent)" />
               <h3 className="mt-4 text-lg font-bold text-(--ink)">{title}</h3>
-              <p className="mt-2 text-[14px] leading-[1.8] text-(--ink-body)">{text}</p>
+              <p className="mt-2 text-px-14 leading-[1.8] text-(--ink-body)">{text}</p>
             </MetaCard>
           ))}
         </div>
         <MetaCard serifTitle title="サンプル" padding="compact" className="mt-5">
-          <div className="flex flex-wrap gap-x-6 gap-y-2 text-[14px]">
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-px-14">
             <ButtonLink href="/standards-data/kinki/common/chapters/1-1.md" download variant="text" data={{ 'data-cta': 'standards-data', 'data-cta-label': 'sample-chapter-markdown', 'data-cta-placement': 'standards-data-sample' }}>
               第1編 第1章 Markdown
             </ButtonLink>
@@ -145,7 +145,7 @@ export default function StandardsDataPage() {
               <ShieldCheck aria-hidden="true" className="h-7 w-7 text-(--accent)" />
               <h2 className="text-2xl font-bold text-(--ink)">原本へ戻れるデータ</h2>
             </div>
-            <ul className="mt-5 list-disc space-y-3 pl-5 text-[14px] leading-[1.8] text-(--ink-body)">
+            <ul className="mt-5 list-disc space-y-3 pl-5 text-px-14 leading-[1.8] text-(--ink-body)">
               <li>原本PDFのURL、文書全体と章ごとのSHA-256を記録</li>
               <li>PDF全ページと本文行の割当を検査し、判読不能箇所を推測で補完しない</li>
               <li>加工主体をdoboku-note、原資料の発行者を各機関として明確に分離</li>
@@ -153,7 +153,7 @@ export default function StandardsDataPage() {
             </ul>
           </div>
           <MetaCard serifTitle title="現在の地域比較" padding="default">
-            <p className="text-[14px] leading-[1.8] text-(--ink-body)">
+            <p className="text-px-14 leading-[1.8] text-(--ink-body)">
               近畿版を比較基準として、{comparison.summary.structuredDocuments}文書を行単位で比較しています。
               完全一致は{comparison.summary.identicalDocuments}文書、地域差分は
               {comparison.summary.differentDocuments}文書・{comparison.summary.changedChapters}章・
@@ -169,14 +169,14 @@ export default function StandardsDataPage() {
 
       <SectionBlock divider="top" width="860" ariaLabel="データ加工の相談">
         <MetaCard serifTitle title="公的資料の構造化・更新について">
-          <p className="text-[15px] leading-[1.85] text-(--ink-body)">
+          <p className="text-px-15 leading-[1.85] text-(--ink-body)">
             PDF資料のHTML・Markdown・JSON-LD化、年度改定差分、原本照合、検索・AI利用向けデータ整備について相談を受け付けています。行政機関、建設コンサルタント、システム事業者での利用を想定しています。
           </p>
           <ButtonLink href="/contact" size="md" className="mt-5">
             データ加工について問い合わせる
           </ButtonLink>
         </MetaCard>
-        <p className="mt-5 text-[12px] leading-[1.8] text-(--ink-muted)">
+        <p className="mt-5 text-px-12 leading-[1.8] text-(--ink-muted)">
           本データは各発行機関の公式サービスではありません。出典資料をdoboku-noteが加工した二次利用物です。公共データ利用規約（第1.0版）に基づき、出典と加工内容を表示しています。
         </p>
         <StandardsEndBanner pageKind="standards-list" />

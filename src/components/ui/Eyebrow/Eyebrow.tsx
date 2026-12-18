@@ -7,9 +7,9 @@ import type { ReactNode } from 'react';
  * plain: 11px・太字（和文の小見出し）
  */
 export const EYEBROW = {
-  label: 'block text-[11px] font-bold uppercase tracking-wider text-(--ink-muted)',
-  mono: 'font-mono text-[10px] uppercase tracking-widest text-(--ink-muted)',
-  plain: 'block text-[11px] font-bold text-(--ink-muted)',
+  label: 'block text-px-11 font-bold uppercase tracking-wider text-(--ink-muted)',
+  mono: 'font-mono text-px-10 uppercase tracking-widest text-(--ink-muted)',
+  plain: 'block text-px-11 font-bold text-(--ink-muted)',
 } as const;
 
 /** 色の型（既定は muted。本文の色・accent・brand は強調したい所だけ） */

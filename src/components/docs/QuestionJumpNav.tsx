@@ -29,7 +29,7 @@ export default function QuestionJumpNav({ headings, older, newer, quiz }: { head
     >
       <Disclosure
         variant="plain"
-        summaryClassName="text-[13px] font-bold text-(--ink)"
+        summaryClassName="text-px-13 font-bold text-(--ink)"
         summary={<><span aria-hidden="true" className="mr-1.5 font-mono text-(--accent)">#</span>{isGrouped(items) ? '群・問題番号を選ぶ' : '問題番号を選ぶ'} <span className="font-normal text-(--ink-muted)">（全{items.length}問）</span></>}
       >
         <div className="mt-2">

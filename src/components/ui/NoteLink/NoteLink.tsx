@@ -99,16 +99,16 @@ export default function NoteLink({
         )}
         <div className="min-w-0 flex-1 p-3 sm:p-4">
           <div className="flex items-start justify-between gap-2 mb-1.5">
-            <span className="text-[11px] text-ink-muted font-medium">
+            <span className="text-px-11 text-ink-muted font-medium">
               {cover ? kindLabel : isProduct ? "doboku-note 連動教材" : "note（dobokunote）"}
             </span>
             <ExternalLink className="w-3.5 h-3.5 text-(--ink-muted) group-hover:text-brand dark:group-hover:text-brand transition-colors shrink-0" />
           </div>
-          <div className="text-[14px] sm:text-[15px] font-bold text-ink-strong leading-tight group-hover:text-brand-deep dark:group-hover:text-brand transition-colors line-clamp-2">
+          <div className="text-px-14 sm:text-px-15 font-bold text-ink-strong leading-tight group-hover:text-brand-deep dark:group-hover:text-brand transition-colors line-clamp-2">
             {title}
           </div>
           {description && (
-            <p className="mt-1.5 text-[12px] sm:text-[13px] leading-snug text-ink-body line-clamp-2 sm:line-clamp-3">
+            <p className="mt-1.5 text-px-12 sm:text-px-13 leading-snug text-ink-body line-clamp-2 sm:line-clamp-3">
               {description}
             </p>
           )}

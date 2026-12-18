@@ -27,17 +27,17 @@ export default function StandardsArticleHeader({
     <header className="border-b border-(--rule-soft) pb-6 dark:border-(--rule-soft)">
       <Breadcrumb items={breadcrumb} className="mb-4" />
 
-      <div className="mb-1 text-[11px] font-bold tracking-[0.06em] text-(--accent)">
+      <div className="mb-1 text-px-11 font-bold tracking-[0.06em] text-(--accent)">
         {label}
       </div>
       <h1
-        className="m-0 text-balance font-sans text-[26px] font-bold leading-[1.4] tracking-[0.02em] text-(--ink) [word-break:auto-phrase] sm:text-[28px]"
+        className="m-0 text-balance font-sans text-px-26 font-bold leading-[1.4] tracking-[0.02em] text-(--ink) [word-break:auto-phrase] sm:text-px-28"
         style={{ fontFeatureSettings: '"palt" 1' }}
       >
         {title}
       </h1>
       {meta && (
-        <div className="mt-2 text-balance text-[13px] leading-6 text-(--ink-muted)">
+        <div className="mt-2 text-balance text-px-13 leading-6 text-(--ink-muted)">
           {typeof meta === 'string' ? meta : (
             <div className="flex flex-wrap gap-x-3">
               {meta.map(item => <span key={item} className="whitespace-nowrap">{item}</span>)}

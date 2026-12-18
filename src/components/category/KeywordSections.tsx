@@ -46,8 +46,8 @@ function KeywordChip({ doc }: { doc: DocMeta }) {
 function BlockHeading({ label, count }: { label: string; count: number }) {
   return (
     <div className="mb-1 flex items-center gap-3">
-      <span className="shrink-0 text-[13px] font-bold text-(--ink-body)">{label}</span>
-      <span className="shrink-0 font-mono text-[11px] tabular-nums text-(--ink-muted)">{count}</span>
+      <span className="shrink-0 text-px-13 font-bold text-(--ink-body)">{label}</span>
+      <span className="shrink-0 font-mono text-px-11 tabular-nums text-(--ink-muted)">{count}</span>
       <span aria-hidden="true" className="h-px flex-1 bg-(--rule-soft)" />
     </div>
   );
@@ -62,7 +62,7 @@ function LeadRow({ doc }: { doc: DocMeta }) {
       data-cta-label="keyword-lead"
       className="focus-ring group mb-4 flex items-center gap-3 border border-(--rule-soft) border-l-[3px] border-l-(--accent) bg-(--paper) px-3 py-2.5 transition-colors hover:border-(--accent) hover:bg-(--accent-fill)"
     >
-      <span className="text-[15px] font-medium text-(--ink) group-hover:text-(--accent)">
+      <span className="text-px-15 font-medium text-(--ink) group-hover:text-(--accent)">
         {doc.shortTitle || doc.title}
       </span>
       <span aria-hidden className="ml-auto text-(--accent) transition-transform group-hover:translate-x-0.5">
@@ -97,11 +97,11 @@ export function KeywordSection({
       {required && (
         <div className="mb-10">
           <BlockHeading label={required.label} count={requiredCount} />
-          {required.note && <p className="mb-3 text-[13px] text-(--ink-muted)">{required.note}</p>}
+          {required.note && <p className="mb-3 text-px-13 text-(--ink-muted)">{required.note}</p>}
           {required.theme && <LeadRow doc={required.theme} />}
           {required.groups.map((group) => (
             <div key={group.label} className="mb-4 last:mb-0">
-              <p className="mb-2 text-[13px] text-(--ink-muted)">
+              <p className="mb-2 text-px-13 text-(--ink-muted)">
                 {group.label}（{group.docs.length} テーマ）
               </p>
               <div className="flex flex-wrap gap-2">
@@ -117,7 +117,7 @@ export function KeywordSection({
       {selective && (
         <div>
           <BlockHeading label={selective.label} count={selectiveCount} />
-          {selective.note && <p className="mb-3 text-[13px] text-(--ink-muted)">{selective.note}</p>}
+          {selective.note && <p className="mb-3 text-px-13 text-(--ink-muted)">{selective.note}</p>}
           <ExamMatrix
             columns={selective.columns.map((c) => c.header)}
             rows={matrixRows}

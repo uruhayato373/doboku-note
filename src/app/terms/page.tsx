@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
 };
 
-const bodyClass = 'text-[15px] text-(--ink-body) leading-relaxed';
+const bodyClass = 'text-px-15 text-(--ink-body) leading-relaxed';
 
 export default function TermsPage() {
   return (

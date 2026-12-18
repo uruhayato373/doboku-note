@@ -42,8 +42,8 @@ export function CurriculumSection({
   return (
     <section id={`sec-${id}`} className="scroll-mt-24">
       <div className="mb-6">
-        <h2 className="font-serif text-[22px] sm:text-[26px] font-black text-(--ink)">{title}</h2>
-        {description && <p className="text-[14px] text-(--ink-muted) mt-1">{description}</p>}
+        <h2 className="font-serif text-px-22 sm:text-px-26 font-black text-(--ink)">{title}</h2>
+        {description && <p className="text-px-14 text-(--ink-muted) mt-1">{description}</p>}
       </div>
       {children}
     </section>
@@ -85,7 +85,7 @@ function ChapterRows({ block, numbered, thumbnails, previewFirst = false, adKey 
         <CurriculumRow
           key={doc.slug}
           doc={doc}
-          marker={<span className="font-mono text-[10px] font-bold text-(--accent)">要点</span>}
+          marker={<span className="font-mono text-px-10 font-bold text-(--accent)">要点</span>}
         />
       ))}
       {(budget ? withFeedAds(block.docs, { key: adKey!, budget }) : block.docs.map((item, index) => ({ kind: 'item' as const, item, index }))).map(e => {
@@ -100,7 +100,7 @@ function ChapterRows({ block, numbered, thumbnails, previewFirst = false, adKey 
           doc={doc}
           marker={
             numbered ? (
-              <span className="font-mono text-[11px] tabular-nums text-(--ink-muted)">
+              <span className="font-mono text-px-11 tabular-nums text-(--ink-muted)">
                 {String(i + 1).padStart(2, '0')}
               </span>
             ) : (
@@ -152,7 +152,7 @@ export function CurriculumList({
                  13px 太字＋区切り罫線で「ここから別の分冊」を示す（旧: mono 11px muted で
                  章より弱く階層が逆転していた）。2 冊目以降は上に余白を足す。 */
               <div className={`mb-3 flex items-center gap-3${bi > 0 ? ' mt-6' : ''}`}>
-                <span className="shrink-0 text-[13px] font-bold text-(--ink-body)">{block.volume}</span>
+                <span className="shrink-0 text-px-13 font-bold text-(--ink-body)">{block.volume}</span>
                 <span aria-hidden="true" className="h-px flex-1 bg-(--rule-soft)" />
               </div>
             )}
@@ -163,14 +163,14 @@ export function CurriculumList({
                 summary={
                   <span className="flex min-w-0 items-center gap-3">
                     {block.chapterNo && (
-                      <span className="shrink-0 font-mono text-[11px] font-bold tracking-wider text-(--accent)">
+                      <span className="shrink-0 font-mono text-px-11 font-bold tracking-wider text-(--accent)">
                         {block.chapterNo}
                       </span>
                     )}
                     <span className="min-w-0 truncate font-serif text-lg font-bold text-(--ink)">{block.label}</span>
                   </span>
                 }
-                meta={<span className="font-mono text-[11px] tabular-nums text-(--ink-muted)">{count}記事</span>}
+                meta={<span className="font-mono text-px-11 tabular-nums text-(--ink-muted)">{count}記事</span>}
               >
                 <div className="border-t border-(--rule-soft) px-4">
                   <ChapterRows block={block} numbered={numbered} thumbnails={thumbnails} />
@@ -233,7 +233,7 @@ export function CareerSection({
         <Disclosure
           className="mt-4"
           summary={<span className="block truncate font-serif text-lg font-bold text-(--ink)">その他のキャリア記事</span>}
-          meta={<span className="font-mono text-[11px] tabular-nums text-(--ink-muted)">{overflow.length}記事</span>}
+          meta={<span className="font-mono text-px-11 tabular-nums text-(--ink-muted)">{overflow.length}記事</span>}
         >
           <div className="border-t border-(--rule-soft) px-4">
             <CurriculumList blocks={[{ docs: overflow }]} />

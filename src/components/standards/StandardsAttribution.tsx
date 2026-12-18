@@ -24,7 +24,7 @@ export default function StandardsAttribution({ document, item, pages }: { docume
     : undefined;
   const canonicalHref = canonical ? (canonicalChapter ? standardChapterPath(canonical, canonicalChapter) : standardDocumentPath(canonical)) : '';
   return (
-    <aside data-standards-attribution className="mt-8 border-t border-(--rule-soft) pt-3 text-[13px] leading-[1.8] text-(--ink-body)">
+    <aside data-standards-attribution className="mt-8 border-t border-(--rule-soft) pt-3 text-px-13 leading-[1.8] text-(--ink-body)">
       <p>
         出典：{document ? `${document.agencyName}` : '国土交通省ほか各発行機関'}
         {document && (
@@ -44,7 +44,7 @@ export default function StandardsAttribution({ document, item, pages }: { docume
         )}
         {' '}二次利用物。正確性は原本で確認
       </p>
-      <Disclosure variant="plain" summary="出典・利用上の注意" summaryClassName="px-0 py-1 text-[13px] font-bold text-(--ink-muted)">
+      <Disclosure variant="plain" summary="出典・利用上の注意" summaryClassName="px-0 py-1 text-px-13 font-bold text-(--ink-muted)">
         <div className="space-y-2 pb-2">
           {document && (
             <p>

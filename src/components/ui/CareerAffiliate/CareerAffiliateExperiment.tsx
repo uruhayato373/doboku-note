@@ -92,8 +92,8 @@ function SmallCard({ card, program, trackLabel, placement, textHref, assigned }:
             <AffiliatePrBadge className="shrink-0" />
             <span className="min-w-0">{card.category}・{card.service}</span>
           </div>
-          {title && <div className="mt-1.5 text-balance text-[17px] font-bold leading-snug text-ink-strong">{title}</div>}
-          <p className="mt-1 text-[13px] leading-6 text-ink-body">{card.brief ?? card.description}</p>
+          {title && <div className="mt-1.5 text-balance text-px-17 font-bold leading-snug text-ink-strong">{title}</div>}
+          <p className="mt-1 text-px-13 leading-6 text-ink-body">{card.brief ?? card.description}</p>
           {card.proof && <div className="mt-0.5 text-xs leading-5 text-ink-muted">{card.proof}</div>}
         </div>
         <span className="flex shrink-0 items-center justify-between gap-2 rounded-card-content bg-(--color-affiliate-panel) px-4 py-2.5 text-sm font-bold leading-6 text-(--color-affiliate-on-panel) @xl:max-w-60">
