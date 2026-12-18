@@ -9,10 +9,10 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 .d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
 </style></defs>
 <text class="s" x="20" y="22">同じ条件で取った5社の見積単価（円／個）</text>
-<text x="20" y="57">A社</text><rect class="p" x="60" y="40" width="152" height="26" rx="3"/><text class="b" x="68" y="58">12,800</text><text class="s" x="220" y="58">採用</text>
-<text x="20" y="101">B社</text><rect class="p" x="60" y="84" width="157" height="26" rx="3"/><text class="b" x="68" y="102">13,200</text><text class="s" x="225" y="102">採用</text>
-<text x="20" y="145">C社</text><rect class="p" x="60" y="128" width="161" height="26" rx="3"/><text class="b" x="68" y="146">13,500</text><text class="s" x="229" y="146">採用</text>
-<text x="20" y="189">D社</text><rect class="p" x="60" y="172" width="166" height="26" rx="3"/><text class="b" x="68" y="190">13,900</text><text class="s" x="234" y="190">採用</text>
+<text x="20" y="57">A社</text><rect class="p" x="60" y="40" width="152" height="26" rx="3"/><text class="b" x="68" y="58">12,800</text><text class="s" x="240" y="58">採用</text>
+<text x="20" y="101">B社</text><rect class="p" x="60" y="84" width="157" height="26" rx="3"/><text class="b" x="68" y="102">13,200</text><text class="s" x="240" y="102">採用</text>
+<text x="20" y="145">C社</text><rect class="p" x="60" y="128" width="161" height="26" rx="3"/><text class="b" x="68" y="146">13,500</text><text class="s" x="240" y="146">採用</text>
+<text x="20" y="189">D社</text><rect class="p" x="60" y="172" width="166" height="26" rx="3"/><text class="b" x="68" y="190">13,900</text><text class="s" x="240" y="190">採用</text>
 <text x="20" y="233">E社</text><rect class="d" x="60" y="216" width="250" height="26" rx="3"/><text class="b" x="68" y="234">21,000</text><text class="s" x="318" y="234">外す候補</text>
 <line x1="219" y1="34" x2="219" y2="252" stroke="#555" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text class="b" x="219" y="270" text-anchor="middle">4社の平均　13,350円</text>
