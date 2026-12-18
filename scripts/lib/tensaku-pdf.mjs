@@ -150,6 +150,13 @@ export function findOrphanHeadings(pageTexts, headings) {
   return out;
 }
 
+/** 見出しの中身からタグを除いた文字。PDF の行との比較にだけ使う（HTML へは戻さない）。タグの入れ子が残らないよう、変わらなくなるまで除く */
+function plainText(inner) {
+  let t = inner;
+  for (let prev = null; prev !== t;) { prev = t; t = t.replace(/<[^>]*>/g, ''); }
+  return t.replace(/[<>]/g, '').replace(/&amp;/g, '&');
+}
+
 /** 出力後の検査をまとめる。表示用の文を返す（空なら合格） */
 export function inspectOutput({ report, html, pageTexts, maxPages }) {
   const errors = [];
@@ -159,7 +166,7 @@ export function inspectOutput({ report, html, pageTexts, maxPages }) {
   if (pageTexts) {
     if (pageTexts.length === 0) errors.push('ページ数が 0');
     if (maxPages && pageTexts.length > maxPages) errors.push(`ページ数 ${pageTexts.length} が上限 ${maxPages} を超える`);
-    const headings = [...html.matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&'));
+    const headings = [...html.matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/g)].map((m) => plainText(m[1]));
     for (const o of findOrphanHeadings(pageTexts, headings)) errors.push(`ページ ${o.page} の最後の行が見出しだけ: 「${o.heading}」`);
     const joined = pageTexts.join('\n');
     if (FUNNEL.test(joined)) errors.push('PDF の本文に note・URL がある');
