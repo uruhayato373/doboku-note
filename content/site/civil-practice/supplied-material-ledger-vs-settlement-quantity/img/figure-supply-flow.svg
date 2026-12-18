@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="支給品の引渡し、受払簿、使用、精算書、返還の順に、各段で見る約款と共通仕様書の条を並べた流れ図">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .ar { fill: #2e6da4; }
+  </style>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">支給品の流れと、各段で見る条（自作の整理）</text>
+  <text class="m" x="24" y="36" text-anchor="start">団体の契約書・仕様書の条番号で読み替える</text>
+
+  <rect class="brand" x="24" y="48" width="342" height="64" rx="6"/>
+  <text class="t12 b" x="34" y="68" text-anchor="start">1 引渡し</text>
+  <text x="34" y="86" text-anchor="start">品名・数量は設計図書。立会いで検査し受領書</text>
+  <text class="m" x="34" y="102" text-anchor="start">約款 第15条 第1〜4項</text>
+  <polygon class="ar" points="195,114 205,114 200,124"/>
+
+  <rect class="brand" x="24" y="126" width="342" height="64" rx="6"/>
+  <text class="t12 b" x="34" y="146" text-anchor="start">2 受払簿</text>
+  <text x="34" y="164" text-anchor="start">受入・使用・残を記録し、常に残高を明らかにする</text>
+  <text class="m" x="34" y="180" text-anchor="start">共通仕様書 1-1-1-20 第2項</text>
+  <polygon class="ar" points="195,192 205,192 200,202"/>
+
+  <rect class="brand" x="24" y="204" width="342" height="64" rx="6"/>
+  <text class="t12 b" x="34" y="224" text-anchor="start">3 使用</text>
+  <text x="34" y="242" text-anchor="start">他の工事へは流用しない。所有権は発注者</text>
+  <text class="m" x="34" y="258" text-anchor="start">共通仕様書 1-1-1-20 第8項・第9項</text>
+  <polygon class="ar" points="195,270 205,270 200,280"/>
+
+  <rect class="warn" x="24" y="282" width="342" height="64" rx="6"/>
+  <text class="t12 b" x="34" y="302" text-anchor="start">4 精算書</text>
+  <text x="34" y="320" text-anchor="start">支給・使用・残の三数量で照合する</text>
+  <text class="m" x="34" y="336" text-anchor="start">共通仕様書 1-1-1-20 第3項（様式は団体で確かめる）</text>
+  <polygon class="ar" points="195,348 205,348 200,358"/>
+
+  <rect class="pos" x="24" y="360" width="342" height="64" rx="6"/>
+  <text class="t12 b" x="34" y="380" text-anchor="start">5 返還</text>
+  <text x="34" y="398" text-anchor="start">不用の分を、監督職員の指示で発注者へ返す</text>
+  <text class="m" x="34" y="414" text-anchor="start">約款 第15条 第9項、共通仕様書 1-1-1-20 第6項</text>
+
+  <text class="m" x="24" y="448" text-anchor="start">約款は令和7年12月2日改正、共通仕様書は令和8年3月の版</text>
+  <text class="m" x="24" y="466" text-anchor="start">滅失・き損は第15条第10項（代品・原状回復・賠償）</text>
+  <text class="m" x="24" y="484" text-anchor="start">ロス・端材の線は国の資料に無く、団体で確かめる</text>
+</svg>
