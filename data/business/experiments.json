@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T12:00:00.000Z",
+  "updated_at": "2026-12-18T00:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -12675,6 +12675,48 @@
       ],
       "started_at": "2026-12-18",
       "next_check_date": "2027-01-25"
+    },
+    {
+      "id": "EXP-080",
+      "title": "悩みのハブ「技術士で給料を上げたい人」を育成中（noindex）で作り、資格トップと重ならずに記事末の回遊を測る",
+      "hypothesis": "技術士の年収・手当の語は検索の需要が小さい（GSC 2026-11-17〜12-14 で表示 1 の 2 語）。需要を先に仮定せず、建設部門・総監・1級土木・RCCM に散らばる給料と役の記事 6 本を 1 つのテーマ（/topics/pe-pay-raise）に束ね、noindex のまま記事末の「この記事のテーマ」から回遊が起きるかを測る。資格トップ（/exam/pe-construction）は受かるまでの地図で、このハブは取る意味と取る順番に絞って読み手と検索の意図を分ける",
+      "target_metric": "テーマのページの internal_nav_click（topic-hub:hub・topic-page）。公開後 56 日。noindex なので GSC の表示は測らず、資格トップの GSC 表示・クリックが公開前の 28 日より落ちないことをガードにする",
+      "target_delta": "記事末からテーマへの送客クリックが 56 日で 10 以上。資格トップ /exam/pe-construction の表示・クリックを下げない",
+      "status": "proposed",
+      "created_at": "2026-12-18",
+      "next_check_date": "2027-03-01",
+      "baseline": {
+        "measured_at": "2026-12-18",
+        "source": "data/gsc/reports/2026-12-18.json#query（2026-11-17〜12-14）",
+        "queries": "「技術士 建設部門 年収」表示 1・平均 11 位、「技術士 水産部門 年収」表示 1。クリックは 0",
+        "audienceTopics": 3
+      },
+      "actions": [
+        "1. 給料と役の記事 6 本に topics: pe-pay-raise を付け、育成中（noindex）のテーマを本番へ出す",
+        "2. 公開した日と次回日を history に記録して running にする",
+        "3. 56 日で記事末からの送客と資格トップの表示・クリックを前後で読む",
+        "4. 昇格基準（検索需要の根拠・三方向のうち 2 方向）を満たすまで status は上げない"
+      ],
+      "history": [
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "recorded",
+          "note": "DN-1201: 悩み raise-pay のハブを、資格トップの節にせず立場のテーマ（育成中・noindex）として作る判断で起票。公開日は本番反映の後に start で記録する"
+        }
+      ],
+      "demand": {
+        "qualification": "pe-construction",
+        "painId": "raise-pay",
+        "harm": [
+          "M"
+        ],
+        "readerNeed": "技術士を取ると給料や役が変わるのか、自分の会社で効くのか、何をどの順で取るかを知りたい",
+        "demandEvidence": "技術士の年収・手当の語は表示が小さい（上の baseline）。記事の側は技術士の処遇を扱う 6 本が散らばっている",
+        "stopCondition": "公開から 56 日で記事末からの送客が 10 未満なら、テーマにせず記事末の関連記事だけに戻す。資格トップの表示・クリックが公開前の 28 日より 2 割以上落ちたら構成を戻す",
+        "nextVerification": "公開後に topic-hub:hub の送客を取り、テーマの記事の入口（featured）が適切かを見る",
+        "card": "DN-1201"
+      },
+      "updated_at": "2026-12-18T00:00:00.000Z"
     }
   ]
 }

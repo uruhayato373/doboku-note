@@ -2484,5 +2484,56 @@
       "essay-urban-consultant-magazine",
       "essay-water-consultant-magazine"
     ]
+  },
+  {
+    "slug": "pe-pay-raise",
+    "label": "技術士で給料を上げたい人",
+    "facet": "audience",
+    "status": "incubating",
+    "seoTitle": "技術士を取ると給料はどうなるか｜資格手当・就ける役・取る順番を建設コンサルと施工会社の立場で確かめる",
+    "description": "技術士（建設部門・総合技術監理部門）を取って給料や役割を変えたい建設コンサルタント・施工会社の技術者が、資格手当の効き方、管理技術者などの就ける役、1級土木・RCCM・技術士を取る順番を、記事から順に確かめられる地図です。",
+    "demandEvidence": "demand-map の raise-pay: GSC 2026-09-22〜10-19 で年収の語は 6 語・表示 28・クリック 0。直近の GSC 2026-11-17〜12-14（data/gsc/reports/2026-12-18.json の query）で「技術士」を含む年収・手当の語は「技術士 建設部門 年収」（表示 1・平均 11 位）と「技術士 水産部門 年収」（表示 1）の 2 語だけで、検索需要は小さい。需要は未確認の仮説として、育成中（noindex）で記事末からの回遊を測る。",
+    "introHeading": "技術士を取って給料を上げたいときは、この順番で確かめる",
+    "intro": [
+      "技術士を取っても、給料が自動で上がるわけではありません。効き方は、資格手当・担える役の広がり・転職での評価の三つに分かれ、額と効き方は会社と役割で変わります。まず、この三つがどう違うかを押さえます。",
+      "次に、自分の会社が技術士を生かせる仕事を持っているかを確かめます。管理技術者などの要件になる仕事があるか、経営事項審査で評価されるかで、同じ資格の効きが変わります。そのうえで、1級土木・RCCM・技術士のどれをどの順で取るかを決めます。受験の準備そのものは、資格のページで進めてください。"
+    ],
+    "roadmap": [
+      {
+        "label": "給料への効き方を知る",
+        "summary": "資格手当・担える役の広がり・転職での評価の三つの経路と、手当に一律の相場がない理由を読みます。",
+        "docs": [
+          "pe-construction-guide-career",
+          "civil-construction-1-guide-allowance"
+        ]
+      },
+      {
+        "label": "資格を生かせる会社かを確かめる",
+        "summary": "技術士が効くのは、管理技術者の要件や経営事項審査の評価につながる会社です。モデルケースと総監の価値から、自分の会社の立場を確かめます。",
+        "docs": [
+          "civil-construction-1-guide-career-cases",
+          "pe-comprehensive-management-private-engineer-comprehensive-merit"
+        ]
+      },
+      {
+        "label": "取る順番を決める",
+        "summary": "2級・1級・技術士の資格ラダーと、RCCMと技術士のどちらを先に取るかを読み、いまの実務に足りない権限から順番を決めます。",
+        "docs": [
+          "civil-construction-1-guide-career-path",
+          "rccm-guide-career-value"
+        ]
+      }
+    ],
+    "tags": [
+      "技術士で給料を上げる"
+    ],
+    "standardKeywords": [
+      "管理技術者"
+    ],
+    "featured": [
+      "pe-construction-guide-career",
+      "civil-construction-1-guide-career-cases",
+      "civil-construction-1-guide-career-path"
+    ]
   }
 ]
