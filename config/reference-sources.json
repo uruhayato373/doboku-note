@@ -2544,7 +2544,8 @@
       "title": "公共工事標準請負契約約款",
       "class": "external-primary",
       "origin": {
-        "kind": "none"
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001499463.pdf"
       },
       "aliases": {
         "公共工事標準請負契約約款": "standard-contract-terms"
@@ -4514,7 +4515,8 @@
         "会計検査院法第25条": "board-of-audit-act#第25条",
         "会計検査院法第26条": "board-of-audit-act#第26条",
         "会計検査院法第29条": "board-of-audit-act#第29条",
-        "会計検査院法第34条": "board-of-audit-act#第34条"
+        "会計検査院法第34条": "board-of-audit-act#第34条",
+        "会計検査院法第36条": "board-of-audit-act#第36条"
       },
       "egov": {
         "lawId": "322AC0000000073"
@@ -9954,6 +9956,119 @@
       },
       "egov": {
         "lawId": "336CO0000000258"
+      }
+    },
+    {
+      "id": "soumu-local-public-accounting-manual-2019",
+      "title": "統一的な基準による地方公会計マニュアル（令和元年8月改訂・総務省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000641075.pdf"
+      }
+    },
+    {
+      "id": "mof-audit-inquiry-reply-notice-1969",
+      "title": "会計検査の受検報告及び質問又は照会に対する回答の取扱いについて（昭和44年4月21日蔵理第1713号・財務省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mof.go.jp/about_mof/act/kokuji_tsuutatsu/tsuutatsu/TU-19690421-1713-14.html"
+      }
+    },
+    {
+      "id": "mlit-technical-inspection-standard-2006",
+      "title": "地方整備局土木工事技術検査基準（案）（平成18年3月31日国官技第283号・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/sekisan/sekou/pdf/180331-2.pdf"
+      }
+    },
+    {
+      "id": "mlit-technical-inspection-guideline-2006",
+      "title": "地方整備局工事技術検査要領（平成18年3月31日国官技第282号・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/sekisan/sekou/pdf/180331-1.pdf"
+      }
+    },
+    {
+      "id": "mlit-partial-completion-inspection-standard-2023",
+      "title": "既済部分検査技術基準（案）（令和5年4月1日以降の入札書提出期限日の工事に適用・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001596266.pdf"
+      }
+    },
+    {
+      "id": "mlit-ict-works-guideline-until-2026-03",
+      "title": "ICT活用工事 実施要領・積算要領（令和8年3月31日まで適用・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001991757.pdf"
+      }
+    },
+    {
+      "id": "mlit-ict-works-guideline-until-2024-03",
+      "title": "ICT活用工事 実施要領・積算要領（令和6年3月31日まで適用・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001736010.pdf"
+      }
+    },
+    {
+      "id": "kitakyushu-interim-technical-inspection-guideline-2025",
+      "title": "北九州市請負工事 中間技術検査実施要領（令和7年10月1日改正・北九州市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kitakyushu.lg.jp/files/000736529.pdf"
+      }
+    },
+    {
+      "id": "hachinohe-works-inspection-guideline",
+      "title": "八戸市工事検査実施要綱（八戸市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.hachinohe.aomori.jp/material/files/group/20/61617115.pdf"
+      }
+    },
+    {
+      "id": "chiba-works-inspection-guideline-2024",
+      "title": "千葉市請負工事検査要綱（令和6年4月1日施行の改正を含む版・千葉市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.chiba.jp/kensetsu/doboku/gijutsukanri/documents/kensayokor60401.pdf"
+      }
+    },
+    {
+      "id": "mlit-photo-management-standard-2026",
+      "title": "写真管理基準（案）令和8年3月（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001990189.pdf"
+      }
+    },
+    {
+      "id": "mlit-subsidy-grant-rules",
+      "title": "国土交通省所管補助金等交付規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "国土交通省所管補助金等交付規則": "mlit-subsidy-grant-rules"
+      },
+      "egov": {
+        "lawId": "412M50004002009"
       }
     }
   ]
