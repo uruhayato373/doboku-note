@@ -13,7 +13,7 @@ text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans
 .ln{stroke:#555;stroke-width:2;fill:none}
 </style>
 <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
-<marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+<marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="0" refY="4" orient="auto"><polygon points="9,0 0,4 9,8" fill="#555"/></marker>
 </defs>
 <text class="b" x="12" y="24">点在する工事は箇所ごとに見る</text>
 <rect class="pos" x="12" y="40" width="354" height="118" rx="8"/>
