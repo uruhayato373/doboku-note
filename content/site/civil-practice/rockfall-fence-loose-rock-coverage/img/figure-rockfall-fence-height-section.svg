@@ -34,7 +34,8 @@
   <text class="e" x="132" y="62">斜面に直角</text>
   <text class="e b" x="132" y="76">2.0m</text>
   <text x="208" y="62">鉛直 2.0m</text>
-  <text class="m" x="208" y="76">斜面から見ると約1.4m</text>
+  <text class="m" x="244" y="112">斜面から見ると</text>
+  <text class="m" x="244" y="126">約1.4m</text>
   <text class="m" x="130" y="215">勾配45度の例</text>
   <!-- 下段：平場の幅 -->
   <rect class="wh" x="10" y="258" width="185" height="150" rx="8"/>
@@ -56,7 +57,7 @@
   <text class="c b" x="276" y="397">平場が狭い</text>
   <text class="c m" x="300" y="272">衝突位置は高め</text>
   <rect class="brand" x="10" y="420" width="380" height="70" rx="8"/>
-  <text class="t12 c" x="200" y="444">同じ2.0mでも、測る向きで柵の高さが変わる</text>
+  <text class="t12 c" x="200" y="442">同じ2.0mでも、測る向きで柵の高さが変わる</text>
   <text class="t12 c" x="200" y="464">平場が狭いほど、必要な柵高は上がる</text>
-  <text class="m c" x="200" y="482">断面は模式図。寸法は自作の例</text>
+  <text class="m c" x="200" y="484">断面は模式図。寸法は自作の例</text>
 </svg>
