@@ -14,8 +14,8 @@ const VARIANT = {
 } as const;
 
 const SIZE = {
-  xs: 'text-[10px]',
-  sm: 'text-[11px]',
+  xs: 'text-px-10',
+  sm: 'text-px-11',
   md: 'text-xs',
 } as const;
 

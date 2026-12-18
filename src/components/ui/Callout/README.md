@@ -35,7 +35,7 @@ doboku-note の記事本文中に表示される、色 + アイコン + 任意�
 
 - 左アクセントバー: `border-l-[3px]` + トーン色（`--ct-{tone}-bd`）
 - 円形アイコン: 22px、左上絶対配置、トーン色背景 + 白アイコン
-- タイトル: `text-[15px] font-bold` + トーン色（`--ct-{tone}-fg`）
+- タイトル: `text-px-15 font-bold` + トーン色（`--ct-{tone}-fg`）
 - 本文: `text-[1em] leading-relaxed text-[var(--ink-body)]`（周囲の prose と同じ文字サイズを継承。タイトル無しの場合はアイコン分のインデント `pl-9` を付与）
 - パネル背景・アクセント色は Tailwind の `bg-{tone}-*` ではなく CSS 変数 `--ct-{tone}-{bg|bd|fg}`（`globals.css` に定義・light/dark で自動切替）を inline style で適用
 - 角丸: `rounded-card-inline`（デザイントークン）

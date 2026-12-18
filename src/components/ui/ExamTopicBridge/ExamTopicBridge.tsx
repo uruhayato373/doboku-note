@@ -16,10 +16,10 @@ function Emphasis({ text }: { text: string }) {
 export default function ExamTopicBridge({ question }: { question: ExamTopicQuestion }) {
   return (
     <MetaCard ariaLabel="この論点が出る1級土木の過去問" trackNav="exam-topic" title="この論点が出る1級土木の過去問" lead={question.label}>
-      <div className="text-[15px] leading-7 text-(--ink-body) whitespace-pre-line">
+      <div className="text-px-15 leading-7 text-(--ink-body) whitespace-pre-line">
         <Emphasis text={question.body} />
       </div>
-      <ol className="mt-3 space-y-1.5 text-[15px] leading-7 text-(--ink-body)">
+      <ol className="mt-3 space-y-1.5 text-px-15 leading-7 text-(--ink-body)">
         {question.options.map((o) => (
           <li key={o.num} className="flex gap-2">
             <span className="shrink-0 font-semibold">({o.num})</span>
@@ -28,7 +28,7 @@ export default function ExamTopicBridge({ question }: { question: ExamTopicQuest
         ))}
       </ol>
       <Disclosure className="mt-4" summary="解答・解説" summaryClassName="font-bold text-(--ink)">
-        <p className="px-4 pb-4 text-[15px] leading-7 text-(--ink-body)">
+        <p className="px-4 pb-4 text-px-15 leading-7 text-(--ink-body)">
           正解は ({question.correct})。{question.explanation}
         </p>
       </Disclosure>

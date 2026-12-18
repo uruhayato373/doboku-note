@@ -38,12 +38,12 @@ export default function PeConstructionRoadmap() {
         {steps.map((step, index) => (
           <li key={step.id}>
             <div className="flex items-baseline gap-3">
-              <span className="font-mono text-[13px] font-bold tabular-nums text-(--accent)" aria-hidden>
+              <span className="font-mono text-px-13 font-bold tabular-nums text-(--accent)" aria-hidden>
                 {String(index + 1).padStart(2, '0')}
               </span>
-              <h3 className="font-serif text-[18px] font-black text-(--ink)">{step.label}</h3>
+              <h3 className="font-serif text-px-18 font-black text-(--ink)">{step.label}</h3>
             </div>
-            <p className="mt-1 text-[14px] leading-7 text-(--ink-body)">{step.summary}</p>
+            <p className="mt-1 text-px-14 leading-7 text-(--ink-body)">{step.summary}</p>
             <LinkRowList className="mt-2 border-t border-(--rule-soft)">
               {step.docs.map((doc) => (
                 <LinkRow

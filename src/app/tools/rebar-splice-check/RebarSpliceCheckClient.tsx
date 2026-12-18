@@ -147,7 +147,7 @@ export default function RebarSpliceCheckClient({ related }: { related?: React.Re
           <span className="text-sm text-(--ink-body)">
             隣り合う継手間の必要距離（継手の長さ + {STAGGER_MULTIPLIER}d）
           </span>
-          <span className="font-serif font-black text-[24px] text-(--ink) tabular-nums">
+          <span className="font-serif font-black text-px-24 text-(--ink) tabular-nums">
             {staggerDistance !== null ? `${staggerDistance.toFixed(0)} mm` : "—"}
           </span>
         </div>

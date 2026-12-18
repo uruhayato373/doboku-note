@@ -38,7 +38,7 @@ const FLOWS: Record<string, string> = {
   'keiken-charcount': '答案を入力 → 解答欄との字数比較', 'concrete-time-check': '外気温・時刻 → 時間の限度',
   'concrete-pump-plan': '打込み量・ルート → 台数・圧送距離', 'sling-tension': '荷重・角度 → 張力',
   'trench-legal-check': '深さ・地山 → 確認すべき基準', 'concrete-maturity': '気温・日数 → 積算温度',
-  'rebar-splice-check': '径・寸法 → 継手の適合確認', 'cost-structure': '費用の内訳 → 構成比',
+  'rebar-splice-check': '径・寸法 → 継手の適合確認', 'cost-structure': '費用の内訳 → 構成比', 'keishin-gijutsusha-score': '資格の区分ごとの人数 → 技術職員数値・評点',
   'water-content': '水セメント比・セメント量 → 水量',
 };
 

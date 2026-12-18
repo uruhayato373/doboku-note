@@ -51,7 +51,7 @@ type PolicyCardProps = {
 function PolicyCard({ icon, title, children }: PolicyCardProps) {
   return (
     <MetaCard interactive serifTitle icon={icon} title={title}>
-      <div className="text-[15px] text-(--ink-body) leading-relaxed">{children}</div>
+      <div className="text-px-15 text-(--ink-body) leading-relaxed">{children}</div>
     </MetaCard>
   );
 }

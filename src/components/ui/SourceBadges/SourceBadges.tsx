@@ -22,7 +22,7 @@ interface SourceBadgesProps {
 }
 
 const BASE_CLASS =
-  "font-mono text-[11px] px-2.5 py-0.5 rounded-full whitespace-nowrap text-brand-deep dark:text-brand bg-brand-fill dark:bg-brand-fill/30";
+  "font-mono text-px-11 px-2.5 py-0.5 rounded-full whitespace-nowrap text-brand-deep dark:text-brand bg-brand-fill dark:bg-brand-fill/30";
 
 const LINK_EXTRA_CLASS =
   "hover:bg-brand-fill/70 dark:hover:bg-brand-fill/50 transition-colors underline decoration-dotted underline-offset-2";

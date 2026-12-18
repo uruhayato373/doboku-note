@@ -148,8 +148,8 @@ export default function TableOfContents({ headings, variant = 'sidebar', compact
           className="zenn-desktop:hidden"
           data-cta="nav"
           data-cta-label="article-toc"
-          summary={<span className="font-serif text-[16px] font-bold text-(--ink)">このページの内容</span>}
-          meta={<span className="font-mono text-[11px] tabular-nums text-(--ink-muted)">{groups.filter(group => group.heading.level === 2).length}項目</span>}
+          summary={<span className="font-serif text-px-16 font-bold text-(--ink)">このページの内容</span>}
+          meta={<span className="font-mono text-px-11 tabular-nums text-(--ink-muted)">{groups.filter(group => group.heading.level === 2).length}項目</span>}
         >
           <nav
             aria-label="このページの目次"

@@ -9493,7 +9493,7 @@
       "hypothesis": "立場のテーマは「自治体の土木職」だけ。建設部門の選択科目マガジンの買い手はコンサルの技術者が多いと推測される。コンサルの技術者向けの記事（技術士・RCCM・総監のコンサルのペルソナ）を 1 つのテーマに束ねれば、記事末からの回遊と教材のクリックが増える",
       "target_metric": "テーマのページの internal_nav_click（topic-page）と教材の枠の note CTA クリック、記事末の「この記事のテーマ」からの送客（topic-hub:hub）。公開後 56 日",
       "target_delta": "記事末からテーマへの送客クリックが 56 日で 20 以上、教材の枠のクリックが 5 以上",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-10-28",
       "next_check_date": "2027-02-28",
       "baseline": {
@@ -9527,6 +9527,11 @@
           "at": "2026-12-01T22:02:17.000Z",
           "event": "decision",
           "summary": "2026-12-02 の月次の裁定（運営者）: 保留。立場「建設コンサルタントの技術者」は demand-map で candidate のままで作ると決まっておらず、running のまま未着手で延長が続くため proposed に戻す。読み手が重なる「建設部門に受かるまでの地図」（DN-1352）の結果を見てから作るかを決める。保留のあいだの作業（立場のタグ・テーマのページ）は pending_user_actions から外し、作ると決めたら戻す"
+        },
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "start",
+          "note": "立場のテーマ consultant-engineers（育成中・noindex）が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始"
         }
       ],
       "demand": {
@@ -9542,8 +9547,8 @@
         "nextVerification": "コンサル向けの記事に付ける立場のタグ（例 `建設コンサルタント`）と、ゼネコン・若手を先にするかを運営者が決める",
         "card": "DN-0915"
       },
-      "started_at": "2026-11-15",
-      "updated_at": "2026-12-01T22:02:17.000Z"
+      "started_at": "2026-12-18T00:00:00.000Z",
+      "updated_at": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "EXP-047",
@@ -12682,9 +12687,9 @@
       "hypothesis": "表示があり 8〜9 位の基準書のページ（北海道開発局・東北・近畿・北陸・九州の機関ページ、東北 参考資料 18-1）は、題名と説明が検索語に合っていない。北海道は共通仕様書ではなく道路・河川工事仕様書なのに題名が「土木工事共通仕様書」、東北・北海道は必携が無いのに「工事必携」と出る。章名が編名と重なる章は同じ語が 2 回出る。検索語は「◯◯地整 共通仕様書」の略称でも引かれる。これらを生成側で直せば、クリックが増える",
       "target_metric": "対象 6 ページの GSC のクリック数（本番反映の前 28 日・後 28 日）。表示・順位は補助",
       "target_delta": "6 ページ合計のクリックが 1.5 倍（変更前 28 日は 9）。順位が 3 位以上下がるページがあれば、そのページの生成を戻す。年末年始は検索が減るので 1/12 は途中経過とする",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-12-18",
-      "next_check_date": null,
+      "next_check_date": "2027-01-22",
       "updated_at": "2026-12-18T00:00:00.000Z",
       "actions": [
         "src/lib/standards-labels.mjs に standardsAgencyCommonTitle・standardsAgencyAbbreviation・standardChapterMetaTitle・extractStandardEdition を追加し、機関ページ（src/app/standards/[agency]/page.tsx）と章ページ（StandardChapterPage.tsx）の metadata が使う",
@@ -12721,8 +12726,14 @@
           "date": "2026-12-18T00:00:00.000Z",
           "action": "propose",
           "summary": "DN-1382 から記録。生成コードの変更は develop 未反映。本番に反映した日に start する（started_at・next_check_date・measure.anchor を入れる）。"
+        },
+        {
+          "date": "2026-12-18T00:00:00.000Z",
+          "action": "start",
+          "summary": "基準書の機関ページと章ページの題名の修正が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始。後 28 日＋遅れ 7 日で再計測"
         }
-      ]
+      ],
+      "started_at": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "EXP-079",
@@ -12730,9 +12741,9 @@
       "hypothesis": "定義を聞く検索語は上位でもクリックが取れない（EXP-057 の読み）。題名と冒頭に、過去問でどう問われたか（実在する年度・問題番号）と、似た語との違いを出せば、定義だけでは済まない検索で選ばれる",
       "target_metric": "対象 4 ページの GSC のクリック数（主・本番反映の前 28 日・後 28 日）。クリック率と順位は補助",
       "target_delta": "4 ページ合計のクリックが、変更前 28 日（0）より増える。変更前が 0 なので比は取れず、絶対数（5 以上）で見る。順位が 3 位以上下がるページがあれば題名を戻す",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-12-18",
-      "next_check_date": null,
+      "next_check_date": "2027-01-22",
       "updated_at": "2026-12-18T00:00:00.000Z",
       "actions": [
         "cost-driver: seoTitle・description を過去問（H30 Ⅰ-1-2・H24 Ⅱ-1-2）の問われ方に、冒頭に 2 問の出題と 3 種類・資源/活動ドライバーの軸の違いを追記",
@@ -12769,8 +12780,62 @@
           "date": "2026-12-18T00:00:00.000Z",
           "action": "propose",
           "summary": "DN-1160 から記録。MDX は develop 未反映。本番に反映した日に start する。"
+        },
+        {
+          "date": "2026-12-18T00:00:00.000Z",
+          "action": "start",
+          "summary": "総監キーワード 4 ページの題名と導入の修正が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始。後 28 日＋遅れ 7 日で再計測"
         }
-      ]
+      ],
+      "started_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "EXP-080",
+      "title": "悩みのハブ「技術士で給料を上げたい人」を育成中（noindex）で作り、資格トップと重ならずに記事末の回遊を測る",
+      "hypothesis": "技術士の年収・手当の語は検索の需要が小さい（GSC 2026-11-17〜12-14 で表示 1 の 2 語）。需要を先に仮定せず、建設部門・総監・1級土木・RCCM に散らばる給料と役の記事 6 本を 1 つのテーマ（/topics/pe-pay-raise）に束ね、noindex のまま記事末の「この記事のテーマ」から回遊が起きるかを測る。資格トップ（/exam/pe-construction）は受かるまでの地図で、このハブは取る意味と取る順番に絞って読み手と検索の意図を分ける",
+      "target_metric": "テーマのページの internal_nav_click（topic-hub:hub・topic-page）。公開後 56 日。noindex なので GSC の表示は測らず、資格トップの GSC 表示・クリックが公開前の 28 日より落ちないことをガードにする",
+      "target_delta": "記事末からテーマへの送客クリックが 56 日で 10 以上。資格トップ /exam/pe-construction の表示・クリックを下げない",
+      "status": "running",
+      "created_at": "2026-12-18",
+      "next_check_date": "2027-03-01",
+      "baseline": {
+        "measured_at": "2026-12-18",
+        "source": "data/gsc/reports/2026-12-18.json#query（2026-11-17〜12-14）",
+        "queries": "「技術士 建設部門 年収」表示 1・平均 11 位、「技術士 水産部門 年収」表示 1。クリックは 0",
+        "audienceTopics": 3
+      },
+      "actions": [
+        "1. 給料と役の記事 6 本に topics: pe-pay-raise を付け、育成中（noindex）のテーマを本番へ出す",
+        "2. 公開した日と次回日を history に記録して running にする",
+        "3. 56 日で記事末からの送客と資格トップの表示・クリックを前後で読む",
+        "4. 昇格基準（検索需要の根拠・三方向のうち 2 方向）を満たすまで status は上げない"
+      ],
+      "history": [
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "recorded",
+          "note": "DN-1201: 悩み raise-pay のハブを、資格トップの節にせず立場のテーマ（育成中・noindex）として作る判断で起票。公開日は本番反映の後に start で記録する"
+        },
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "start",
+          "note": "立場のテーマ pe-pay-raise（育成中・noindex）が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始"
+        }
+      ],
+      "demand": {
+        "qualification": "pe-construction",
+        "painId": "raise-pay",
+        "harm": [
+          "M"
+        ],
+        "readerNeed": "技術士を取ると給料や役が変わるのか、自分の会社で効くのか、何をどの順で取るかを知りたい",
+        "demandEvidence": "技術士の年収・手当の語は表示が小さい（上の baseline）。記事の側は技術士の処遇を扱う 6 本が散らばっている",
+        "stopCondition": "公開から 56 日で記事末からの送客が 10 未満なら、テーマにせず記事末の関連記事だけに戻す。資格トップの表示・クリックが公開前の 28 日より 2 割以上落ちたら構成を戻す",
+        "nextVerification": "公開後に topic-hub:hub の送客を取り、テーマの記事の入口（featured）が適切かを見る",
+        "card": "DN-1201"
+      },
+      "updated_at": "2026-12-18T00:00:00.000Z",
+      "started_at": "2026-12-18T00:00:00.000Z"
     }
   ]
 }

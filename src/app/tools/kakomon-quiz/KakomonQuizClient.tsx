@@ -302,18 +302,18 @@ function MenuScreen({
   const totalPct = tally.answered > 0 ? Math.round((tally.correct / tally.answered) * 100) : null;
   return (
     <ToolLayout>
-      <p className="text-[14px] sm:text-[15px] leading-[1.9] text-(--ink-body) mb-6">
+      <p className="text-px-14 sm:text-px-15 leading-[1.9] text-(--ink-body) mb-6">
         {config.intro}
       </p>
 
       {totalPct !== null && (
         <div className="card-surface-content p-4 mb-6 flex items-center justify-between">
-          <div className="text-[13px] text-(--ink-body)">
+          <div className="text-px-13 text-(--ink-body)">
             これまでの累計 <strong className="text-(--ink)">{tally.answered}</strong> 問・正答率{" "}
             <strong className="text-(--ink)">{totalPct}%</strong>
           </div>
           {wrongCount > 0 && (
-            <span className="text-[12px] text-(--ink-muted)">要復習 {wrongCount} 問</span>
+            <span className="text-px-12 text-(--ink-muted)">要復習 {wrongCount} 問</span>
           )}
         </div>
       )}
@@ -391,8 +391,8 @@ function MenuScreen({
                 onClick={() => onStart({ kind: "subject", subject: subject.subject })}
                 className="focus-ring card-surface-content p-3 text-left shadow-none transition-colors hover:border-(--accent) disabled:opacity-60"
               >
-                <div className="font-bold text-(--ink) text-[14px]">{subject.subjectLabel}</div>
-                <div className="text-[12px] text-(--ink-muted) mt-0.5">{subject.count}問</div>
+                <div className="font-bold text-(--ink) text-px-14">{subject.subjectLabel}</div>
+                <div className="text-px-12 text-(--ink-muted) mt-0.5">{subject.count}問</div>
               </button>
             ))}
           </div>
@@ -415,8 +415,8 @@ function MenuScreen({
               onClick={() => onStart({ kind: "year", year: y.year })}
               className="focus-ring card-surface-content p-3 text-left shadow-none transition-colors hover:border-(--accent) disabled:opacity-60"
             >
-              <div className="font-bold text-(--ink) text-[14px]">{y.yearLabel}</div>
-              <div className="text-[12px] text-(--ink-muted) mt-0.5">
+              <div className="font-bold text-(--ink) text-px-14">{y.yearLabel}</div>
+              <div className="text-px-12 text-(--ink-muted) mt-0.5">
                 {data ? data.questions.filter((q) => q.year === y.year && inScope(q)).length : y.count}問
               </div>
             </button>
@@ -424,7 +424,7 @@ function MenuScreen({
         </div>
       )}
 
-      <p className="mt-6 text-[12px] text-(--ink-muted)">
+      <p className="mt-6 text-px-12 text-(--ink-muted)">
         {config.sourceNote}
       </p>
     </ToolLayout>
@@ -517,8 +517,8 @@ function QuizRunner({
             結果 — {title}
           </div>
           <div className="font-serif font-black text-(--ink) mt-2">
-            <span className="text-[48px]">{score}</span>
-            <span className="text-[20px] text-(--ink-muted)"> / {scoredAnswered} 問正解</span>
+            <span className="text-px-48">{score}</span>
+            <span className="text-px-20 text-(--ink-muted)"> / {scoredAnswered} 問正解</span>
           </div>
           <div className="mt-2 text-(--ink-body)">正答率 {pct}%</div>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
@@ -536,7 +536,7 @@ function QuizRunner({
 
   return (
     <ToolLayout>
-      <div className="flex items-center justify-between text-[12px] text-(--ink-muted) mb-3">
+      <div className="flex items-center justify-between text-px-12 text-(--ink-muted) mb-3">
         <button type="button" onClick={onExit} className="focus-ring font-bold hover:text-(--accent)">
           ← モード選択
         </button>
@@ -577,7 +577,7 @@ function QuizRunner({
                 style={bg}
                 className={`focus-ring flex items-start gap-2.5 rounded-card-content border ${borderClass} p-3 text-left text-sm leading-6 text-(--ink-body) transition-colors ${!answered ? "hover:border-(--accent)" : ""}`}
               >
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-current text-[12px] font-bold text-(--ink-muted)">
+                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-current text-px-12 font-bold text-(--ink-muted)">
                   {o.num}
                 </span>
                 <QuizRichText html={o.html} text={o.text} className="flex-1" />
@@ -613,7 +613,7 @@ function QuizRunner({
             {!(q.statementsHtml && q.explanations.every((e) => !e.text && !e.html)) && (
             <ul className="flex flex-col gap-1.5">
               {q.explanations.map((e) => (
-                <li key={e.num} className="flex items-start gap-2 text-[13px] leading-6 text-(--ink-body)">
+                <li key={e.num} className="flex items-start gap-2 text-px-13 leading-6 text-(--ink-body)">
                   <span className="shrink-0 font-bold" style={{ color: !isScorable ? "var(--ink-muted)" : (e.statementCorrect ?? e.correct ?? e.isAnswer) ? OK : NG }}>
                     {!isScorable ? "—" : (e.statementCorrect ?? e.correct ?? e.isAnswer) ? "○" : "×"} {e.num}
                   </span>
@@ -656,7 +656,7 @@ function QuizRichText({
   strong?: boolean;
 }) {
   // 中身（段落・表・画像・空欄の枠・数式）の見た目は src/styles/quiz-content.css（iOS アプリと共有）。ここは文字の大きさと色だけ
-  const styles = `quiz-rich-text min-w-0 text-[13px] leading-6 text-(--ink-body) ${strong ? "text-[15px] sm:text-[16px] leading-[1.9] font-bold text-(--ink)" : ""} ${className}`;
+  const styles = `quiz-rich-text min-w-0 text-px-13 leading-6 text-(--ink-body) ${strong ? "text-px-15 sm:text-px-16 leading-[1.9] font-bold text-(--ink)" : ""} ${className}`;
   if (!html) return <span className={styles}>{text}</span>;
   // HTML は scripts/build/build-quiz-data.mjs が追跡下のMDXだけからビルドした信頼済みデータ。
   return <div className={styles} dangerouslySetInnerHTML={{ __html: html }} />;

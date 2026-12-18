@@ -132,7 +132,7 @@ export default function ConcretePumpPlanClient({ related }: { related?: React.Re
           </ToolResultValue>
           <div className="mt-3 pt-3 border-t border-(--rule-soft) flex items-baseline justify-between">
             <span className="text-sm text-(--ink-body)">必要台数</span>
-            <span className="font-serif font-black text-[28px] text-(--ink) tabular-nums">
+            <span className="font-serif font-black text-px-28 text-(--ink) tabular-nums">
               {pumpCount ?? "—"}
               {pumpCount && <span className="text-base font-bold ml-1">台</span>}
             </span>
@@ -178,7 +178,7 @@ export default function ConcretePumpPlanClient({ related }: { related?: React.Re
           <span className="text-sm text-(--ink-body)">
             必要台数（N = 目標速度 × 往復時間 ÷ 積載量）
           </span>
-          <span className="font-serif font-black text-[28px] text-(--ink) tabular-nums">
+          <span className="font-serif font-black text-px-28 text-(--ink) tabular-nums">
             {truckCount ?? "—"}
             {truckCount && <span className="text-base font-bold ml-1">台</span>}
           </span>
@@ -285,7 +285,7 @@ export default function ConcretePumpPlanClient({ related }: { related?: React.Re
           style={{ background: "var(--bg)" }}
         >
           <span className="text-sm text-(--ink-body)">水平換算距離の合計</span>
-          <span className="font-serif font-black text-[24px] text-(--ink) tabular-nums">
+          <span className="font-serif font-black text-px-24 text-(--ink) tabular-nums">
             {totalEq.toFixed(1)} m
           </span>
         </div>
