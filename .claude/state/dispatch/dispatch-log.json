@@ -15544,6 +15544,94 @@
         "待ち": "承認",
         "再開": "運営者が本番反映を承認し、/topics/consultant-engineers が出たとき（そのあと demand-map の consultant-engineer を live にし、EXP-046 に公開日と56日後の確認日を入れる）"
       }
+    },
+    {
+      "id": "DN-1420",
+      "at": "2026-12-18",
+      "task": "競合の文書に手書きされた数字を取得データへの参照に置き換える",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-09",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 1986 をマージ（検査の失敗0）。販売チャネルの競合分析と SNS 調査で、取得データにある種類の数字を約40箇所参照へ置き換え、日付つきの調査10本に当時の値の注記を足した。check-doc-refs 3066件・check-relative-links 1281件で壊れ0。取得データに無い数字（本人公表・市場の集計・公的な数字・自社の数字）は残した",
+      "commit": "19fba6823fb5",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1331",
+      "at": "2026-12-18",
+      "task": "手書きの答案（スキャン PDF）から、行の位置・本文の切り出し・書き起こしの雛形を作るスクリプトを作る",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "スクリプトとテスト（架空の画像で行1と行38の位置を固定）は PR 1986 で入った。完了条件の実物2件での確認は、顧客の原稿を読まない決まりのため行っていない",
+      "verification": null,
+      "commit": "19fba6823fb5",
+      "changes": {
+        "待ち": "観測",
+        "再開": "次に手書きの答案の受注があり、運営者が coconala-answer-images を実物で流して行の位置を確かめたとき（確認 2027-01-31）"
+      }
+    },
+    {
+      "id": "DN-1330",
+      "at": "2026-12-18",
+      "task": "添削・診断の結果の PDF を JSON から作るスクリプト（答案への印・氏名欄の除外・改ページの検査）を作る",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "スクリプトと出力後の検査（見出しの取り残し・指摘と印の数）は PR 1986 で入った。実物での見た目の確認は、顧客の原稿を読まない決まりのため行っていない",
+      "verification": null,
+      "commit": "19fba6823fb5",
+      "changes": {
+        "待ち": "観測",
+        "再開": "次の添削・診断の納品で、運営者が coconala-tensaku-pdf を実物で流して見た目を確かめたとき（確認 2027-01-31）"
+      }
+    },
+    {
+      "id": "DN-1265",
+      "at": "2026-12-18",
+      "task": "X の自分の投稿の取得（x-own-metrics）と reconcile-x を土曜の収集に入れる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-21",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "収集の前段への2段の追加は PR 1986 で入った。この端末には X の CLI が無く、2段とも skip になる。CLI を入れるかは運営者の判断",
+      "verification": null,
+      "commit": "19fba6823fb5",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "土曜の収集を回す端末に X の CLI（twitter）が入り、x-own-metrics と x-reconcile が skip でなく実行されたとき"
+      }
+    },
+    {
+      "id": "DN-0931",
+      "at": "2026-12-18",
+      "task": "次年度の公式日程と収益カレンダーの起点を照合し週次の引継ぎを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-01",
+      "executor": "claude",
+      "session": "42305bed",
+      "outcome": "blocked",
+      "note": "令和9年度の1級・2級建築二次と2級管工事二次を PR 1986 で登録した。土木と技術士は発表済みだが、登録すると試験後の表示が試験前へ戻るため見送り、日付は pending に残した",
+      "verification": null,
+      "commit": "19fba6823fb5",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2026-12-21 以降に1級管工事を登録できる。未発表の機関（技術士第一次・コンクリート主任技士・舗装・RCCM）は 2027-01 下旬に公式ページを再確認する（確認 2027-01-25）"
+      }
     }
   ]
 }
