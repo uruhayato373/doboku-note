@@ -7,7 +7,7 @@
  * config/demand-map.json の research）で機械判定する surfacer。
  * note / coconala は土曜の Mac の収集（weekly-collect の competitors 段・四半期の最初の土曜）が自動取得し、本 surfacer は
  * その失敗・停止の backstop（DN-0852。旧 competitor-scan.yml）。X はログイン済み個人セッションが
- * 必要なため、weekly-review-guard / weekly-review から手動期限を通知する。YouTube も手動（npm run scout-youtube-competitors）。
+ * 必要なため、weekly-review-guard / weekly-review から手動期限を通知する。YouTube は四半期の初日の youtube-competitors.yml（DN-0596）。
  *
  * 判定: 各チャネルの時系列（台帳 <取得元>.competitors・market は analysis.qualification-market）の最新の日付から経過日数
  *       >= しきい値（既定90日）で DUE。履歴が無ければ DUE(初回)。
@@ -36,8 +36,8 @@ const PLATFORMS = {
   x: { dataset: 'x.competitors', review: '/competitor-review --platform x' },
   // SNS 保留中（2026-10-17〜）は Instagram の取得を回していないので期限で鳴らさない。再開時に取得の置き場を決めて paused を外す（DN-0817）
   ig: { dataset: 'instagram.competitors', paused: 'SNS 保留中（2026-10-17〜）', review: 'npm run scout-ig-competitors → /competitor-review --platform ig で意味分析' },
-  // YouTube は一覧（yt-dlp）を手元で取る。分析の文章は docs/marketing/06c（画面・尺・型）
-  youtube: { dataset: 'youtube.competitors', review: 'npm run scout-youtube-competitors → docs/marketing/06c の再取得手順で前回と比べる' },
+  // YouTube は一覧（yt-dlp）を四半期の初日に GitHub Actions（youtube-competitors.yml）が取る。分析の文章は docs/marketing/06c（画面・尺・型）
+  youtube: { dataset: 'youtube.competitors', automation: 'ci', review: 'youtube-competitors.yml の最新の run と automation-failure Issue（channel: youtube-competitors）を確認（手で取り直すなら npm run scout-youtube-competitors）。取得済みなら docs/marketing/06c の再取得手順で前回と比べる' },
   // 講座の企業は取得スクリプトが無く、公式ページの目視で入れる。期限は台帳の freshness.warnDays
   courses: { dataset: 'courses.competitors', review: '/competitor-review の講座の企業の手順で公式ページを見て観測を足す' },
   // 資格ごとの混み具合（YouTube・note・ココナラの検索）。展開の判断（npm run qualification-market）が読む
