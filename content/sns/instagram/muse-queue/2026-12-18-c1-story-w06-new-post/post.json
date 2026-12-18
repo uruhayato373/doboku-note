@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "status": "queued",
+  "account": "@dobokunotecom",
+  "format": "story",
+  "plannedAt": "2026-12-18T20:30:00+09:00",
+  "media": {
+    "drive": "uruhayato373@gmail.com のマイドライブ",
+    "folder": "doboku-note/制作物/IGキュー/2026-12-18-c1-story-w06-new-post",
+    "files": [
+      { "name": "story.jpg", "role": "image", "driveFileId": "1scf81lMA5D46Hb2466C32SNFiqjevQFG", "width": 1080, "height": 1920 }
+    ]
+  },
+  "caption": null,
+  "linkSticker": {
+    "url": "https://www.instagram.com/p/DhFHDoRDk6r/",
+    "text": "投稿を見る"
+  },
+  "highlight": {
+    "candidates": ["1級土木"],
+    "note": "既存のハイライト名（config/ig-account.json の profile.highlights）。入れるかは運営者が承認時に決める"
+  },
+  "title": "1級土木 W6 カルーセルへの誘導ストーリーズ",
+  "registryId": null,
+  "source": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/pop/cover/cover-pop-20261209.png（W6 の採用済み表紙を縮小して配置）",
+  "checkBeforeApproval": [
+    "ストーリーズの通しの試し。リンクスタンプ（W6 の投稿 URL）を付けられるかを確かめる。付けられなければ画像だけで投稿してよいか運営者に聞く",
+    "plannedAt は目安。投稿日時は運営者が決める"
+  ],
+  "posted": null
+}

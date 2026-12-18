@@ -40,10 +40,12 @@ Muse（Meta の AI エージェント）が読んで Instagram へ投稿する�
 ```
 
 - `status`: `queued`（投稿待ち）／`posted`（投稿済み）。`posted` なら投稿しない
-- `format`: `single`（画像 1 枚）／`carousel`（2〜20 枚）／`reel`
+- `format`: `single`（画像 1 枚）／`carousel`（2〜20 枚）／`reel`／`story`（ストーリーズ 1 枚。1080×1920 の 9:16、文字は上下 250px を避ける）
 - `plannedAt`: 投稿予定日時（ISO 8601・+09:00）。目安で、運営者が承認時に変えてよい
 - `media.files`: 並び順がそのまま投稿の順。`driveFileId` で読めないときは `folder` と `name` で探す。リールは動画 1 本とカバー画像 1 枚を置き、`role` に `video`・`cover` を書く
-- `caption`: 投稿するキャプションのファイル。中身はそのまま投稿する（プレーンテキスト・Markdown として解釈しない）
+- `caption`: 投稿するキャプションのファイル。中身はそのまま投稿する（プレーンテキスト・Markdown として解釈しない）。ストーリーズは `null`
+- `linkSticker`（ストーリーズだけ・任意）: リンクスタンプの `url` と `text`
+- `highlight`（ストーリーズだけ・任意）: 入れるハイライトの候補（`config/ig-account.json` の `profile.highlights` の名前）。入れるかは承認時に運営者が決める
 - `title`・`registryId`・`source`: 人とリポ側の照合用（コンテンツ台帳の ID と元の素材フォルダ）
 - `checkBeforeApproval`: 承認の前に運営者へ必ず見せる注意点
 - `posted`: 投稿後に `{ "at": "<ISO 8601>", "permalink": "https://www.instagram.com/p/…/", "via": "muse" }` を書く
