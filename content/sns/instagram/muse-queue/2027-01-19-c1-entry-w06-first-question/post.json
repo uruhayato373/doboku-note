@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "status": "queued",
+  "status": "posted",
   "account": "@dobokunotecom",
   "format": "carousel",
   "plannedAt": "2027-01-19T20:30:00+09:00",
@@ -24,5 +24,10 @@
     "表紙（00-cover.jpg）は新しく作った絵で、運営者の個別承認がまだ。チャットで表紙を必ず見せる",
     "Muse 経由の 1 件目の試し投稿。投稿日時は運営者が決めてよい（plannedAt は週 1 本の並びから置いた目安）"
   ],
-  "posted": null
+  "posted": {
+    "at": "2026-12-18T15:28:00+09:00",
+    "permalink": "https://www.instagram.com/p/DhFHDoRDk6r/",
+    "via": "muse",
+    "note": "Muse 経由の 1 件目の試し投稿。本人が下書きを見て「今すぐ試しに投稿して」と指示し、承認カードも本人が押した。投稿時刻は「15:28 頃」の報告による"
+  }
 }
