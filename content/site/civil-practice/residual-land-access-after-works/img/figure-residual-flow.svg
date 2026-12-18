@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="残地かどうかから、通路等・盛土切土・取得請求までの分岐" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<defs><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker></defs>
+<g stroke-width="1.5">
+<rect x="24" y="30" width="210" height="46" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="108" width="210" height="46" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="186" width="210" height="46" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="264" width="210" height="46" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="342" width="210" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+<rect x="284" y="30" width="82" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+<rect x="284" y="108" width="82" height="46" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="284" y="186" width="82" height="46" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="284" y="264" width="82" height="46" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="24" y="408" width="342" height="76" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+<line x1="129" y1="76" x2="129" y2="106" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="129" y1="154" x2="129" y2="184" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="129" y1="232" x2="129" y2="262" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="129" y1="310" x2="129" y2="340" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="236" y1="53" x2="282" y2="53" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="236" y1="131" x2="282" y2="131" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="236" y1="209" x2="282" y2="209" stroke="#2e6da4" marker-end="url(#a)"/>
+<line x1="236" y1="287" x2="282" y2="287" stroke="#2e6da4" marker-end="url(#a)"/>
+</g>
+<g font-size="11" text-anchor="middle">
+<text text-anchor="middle" x="129" y="57" font-size="12">同じ所有者の一団の土地の一部か</text>
+<text text-anchor="middle" x="129" y="135" font-size="12">工事後に出入口と接道を保てるか</text>
+<text text-anchor="middle" x="129" y="213" font-size="12">通路・階段で従前の用法を保てるか</text>
+<text text-anchor="middle" x="129" y="291" font-size="12">建物があり通路等で保てないか</text>
+<text text-anchor="middle" x="129" y="361">盛土・切土の補償は</text>
+<text text-anchor="middle" x="129" y="378">対象にならない（別記４ 第3条）</text>
+<text text-anchor="middle" x="325" y="50">残地として</text>
+<text text-anchor="middle" x="325" y="66">扱わない</text>
+<text text-anchor="middle" x="325" y="128">出入りは保てる</text>
+<text text-anchor="middle" x="325" y="144">追加工事は不要</text>
+<text text-anchor="middle" x="325" y="206">通路・階段の</text>
+<text text-anchor="middle" x="325" y="222">費用を補償</text>
+<text text-anchor="middle" x="325" y="284">盛土・切土を</text>
+<text text-anchor="middle" x="325" y="300">標準の高さで</text>
+<text text-anchor="middle" x="195" y="429" font-size="12">どの段でも</text>
+<text text-anchor="middle" x="195" y="447">残地を従前の目的に使うことが著しく困難で</text>
+<text text-anchor="middle" x="195" y="464">生活再建に支障があるなら、取得の請求を考える</text>
+</g>
+<g font-size="11" text-anchor="start">
+<text x="135" y="98">はい</text>
+<text x="135" y="176">いいえ</text>
+<text x="135" y="254">いいえ</text>
+<text x="135" y="332">いいえ</text>
+</g>
+<g font-size="11" text-anchor="middle">
+<text text-anchor="middle" x="259" y="46">いいえ</text>
+<text text-anchor="middle" x="259" y="124">はい</text>
+<text text-anchor="middle" x="259" y="202">はい</text>
+<text text-anchor="middle" x="259" y="280">はい</text>
+</g>
+</svg>
