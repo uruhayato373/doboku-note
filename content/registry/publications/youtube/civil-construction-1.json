@@ -822,7 +822,7 @@
         "contact-sheet": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-ryuui-1/contact-sheet",
         "subtitles": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-ryuui-1/subtitles"
       },
-      "publishAt": "2026-12-18T22:30:00Z",
+      "publishAt": "2026-12-23T08:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -833,8 +833,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:11:06.244Z",
-        "contentSha256": "3feaf22d7242a1cf92202af3425897b6f52f80cf1097c9a1c44b58db3206ef9c"
+        "at": "2026-12-18T23:39:16.481Z",
+        "contentSha256": "943f560a78b32ff43c611b2d7ff576126cdb4a6d17338bb998d3b988e7b00c41"
       },
       "times": {
         "rendered": "2026-12-14T22:11:06.356Z",
@@ -869,7 +869,9 @@
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:13:11.590Z"
-      }
+      },
+      "uploadedPublishAt": "2026-12-18T22:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-18T22:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
