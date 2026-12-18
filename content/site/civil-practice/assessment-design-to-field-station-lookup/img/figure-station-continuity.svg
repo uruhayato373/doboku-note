@@ -1,5 +1,4 @@
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="A 箇所と B 箇所の測点が連続する河川の例と、箇所ごとに No.0 から始まる道路の例を並べた平面の概念図">
-  <!-- authored 2026-12-18 doboku-note 自作。測点が連続する例と箇所ごとに独立する例の比較（長さと測点は架空） -->
   <defs>
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
@@ -27,7 +26,7 @@
   <text x="225" y="112" text-anchor="middle">No.0+70</text>
   <text x="300" y="112" text-anchor="middle">No.0+100</text>
   <text class="m" x="20" y="140" text-anchor="start">No.0 は全体で 1 か所だけ</text>
-  <path class="sep" d="M20,162H380"/>
+  <path class="sep" d="M20,162H366"/>
   <text class="t12 b" x="20" y="190" text-anchor="start">道路の例: 箇所ごとに独立した測点</text>
   <rect class="brand" x="50" y="210" width="50" height="36" rx="3"/>
   <text class="t12 b" x="62" y="233" text-anchor="start">A</text>

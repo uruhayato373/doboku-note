@@ -1,5 +1,4 @@
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="平面図上の撮影位置と向きの印を、写真番号と現地の標識杭につなぐ図">
-  <!-- authored 2026-12-18 doboku-note 自作。平面図の撮影位置から写真、現地の杭へ戻す流れ（記載内容は架空） -->
   <defs>
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
@@ -44,12 +43,15 @@
   <path class="dim" d="M200,314V344" marker-end="url(#a)"/>
   <text x="212" y="334" text-anchor="start">現地で見比べる</text>
   <text class="t12 b" x="20" y="370" text-anchor="start">3 現地の標識杭と設計書</text>
-  <rect class="warn" x="30" y="384" width="160" height="62" rx="3"/>
-  <text class="b" x="110" y="406" text-anchor="middle">設計書</text>
-  <text x="110" y="424" text-anchor="middle">箇所名 A・起点 No.0</text>
-  <rect class="warn" x="210" y="384" width="160" height="62" rx="3"/>
-  <text class="b" x="290" y="406" text-anchor="middle">現地の杭</text>
-  <text x="290" y="424" text-anchor="middle">A 箇所・起点の記載</text>
+  <rect class="warn" x="30" y="384" width="150" height="62" rx="3"/>
+  <text class="b" x="105" y="406" text-anchor="middle">設計書</text>
+  <text x="105" y="424" text-anchor="middle">箇所名 A・起点 No.0</text>
+  <rect class="warn" x="220" y="384" width="150" height="62" rx="3"/>
+  <text class="b" x="295" y="406" text-anchor="middle">現地の杭</text>
+  <text x="295" y="424" text-anchor="middle">A 箇所・起点の記載</text>
+  <path class="dim" d="M200,417H184" marker-end="url(#a)"/>
+  <path class="dim" d="M200,417H216" marker-end="url(#a)"/>
+  <text class="b" x="200" y="408" text-anchor="middle">照合</text>
   <text class="b" x="200" y="470" text-anchor="middle">合わなければ、現地で直さず確認を求める</text>
   <text class="m" x="20" y="490" text-anchor="start">自作の例・記載は架空・縮尺なし</text>
 </svg>
