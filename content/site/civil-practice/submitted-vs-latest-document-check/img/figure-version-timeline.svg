@@ -43,16 +43,19 @@
   </g>
   <text x="100" y="75">契約時の図面と仕様書</text>
   <text x="100" y="141">受理した版が提出した版になる</text>
-  <text x="100" y="207">この日から版が分かれうる</text>
+  <text x="100" y="207">協議の記録が始まる</text>
   <text x="100" y="273">変更の内容を通知した記録</text>
   <text x="100" y="339">変更後の内容で作られている</text>
   <text x="100" y="405">6/3 の版と 11/20 の版を並べる</text>
-  <rect x="14" y="438" width="14" height="14" rx="3" class="brand"/>
-  <rect x="14" y="462" width="14" height="14" rx="3" class="warn"/>
-  <rect x="200" y="438" width="14" height="14" rx="3" class="pos"/>
-  <rect x="200" y="462" width="14" height="14" rx="3" class="dng"/>
-  <text x="36" y="449">設計図書</text>
-  <text x="36" y="473">提出した版</text>
-  <text x="222" y="449">変更の協議と指示の記録</text>
-  <text x="222" y="473">現場の最新版</text>
+  <rect x="14" y="428" width="14" height="14" rx="3" class="brand"/>
+  <rect x="14" y="450" width="14" height="14" rx="3" class="warn"/>
+  <rect x="14" y="472" width="14" height="14" rx="3" class="sf"/>
+  <rect x="200" y="428" width="14" height="14" rx="3" class="pos"/>
+  <rect x="200" y="450" width="14" height="14" rx="3" class="dng"/>
+  <text x="36" y="439">設計図書</text>
+  <text x="36" y="461">提出した版</text>
+  <text x="36" y="483">食い違いの発見</text>
+  <text x="222" y="439">変更の協議と指示の記録</text>
+  <text x="222" y="461">現場の最新版</text>
+  <text x="14" y="498">日付は自作の例。実在の工事ではない</text>
 </svg>
