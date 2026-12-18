@@ -26,7 +26,8 @@ export default async function AffiliatePagesPage({ searchParams }: { searchParam
   const data = getPerformance(param('stamp'));
   const filter = Object.hasOwn(filters, param('filter')) ? param('filter') : '';
   const sort = Object.hasOwn(sorts, param('sort')) ? param('sort') : 'impressions';
-  const opts = { filter, sort, category: param('category'), q: param('q').trim() };
+  const query = param('q').trim();
+  const opts = { filter, sort, category: param('category'), q: query.startsWith(SITE_ORIGIN + '/') ? query.slice(SITE_ORIGIN.length).split(/[?#]/)[0] : query };
   const list = selectPages(data.pages, opts);
   const size = 50;
   const last = Math.max(1, Math.ceil(list.length / size));
@@ -40,6 +41,7 @@ export default async function AffiliatePagesPage({ searchParams }: { searchParam
   const shown = sum('impressions'), clicked = sum('clicks');
   const showCount = (n: number) => data.complete || n > 0 ? num(n) : '—';
   const observed = list.some(p => p.impressions != null || p.clicks != null);
+  const percent = data.complete && shown ? clicked / shown : null;
   const columns: DataTableColumn[] = ['記事・広告の内訳','訪問','可視表示','クリック','CTR','A8 発生','確定','確定報酬'].map((label,i) =>
     ({ key: ['title','sessions','impressions','clicks','ctr','conversions','approved','yen'][i], label, num: i > 0, wrap: i === 0, sortable: false }));
   const rows = list.slice((page-1)*size, page*size).map(p => ({
@@ -61,19 +63,24 @@ export default async function AffiliatePagesPage({ searchParams }: { searchParam
     <FilterBar><FilterChip active href="/affiliate/pages">記事別実績</FilterChip><FilterChip active={false} href="/affiliate/pages?view=layout">配置・素材の確認</FilterChip></FilterBar>
     <PanelCard title="記事を絞り込む">
       <Stack gap="sm">
-        <form action="/affiliate/pages" className="flex flex-wrap items-center gap-2 text-sm">
+        <form key={href({})} action="/affiliate/pages" className="flex flex-wrap items-center gap-2 text-sm">
           <input type="hidden" name="filter" value={filter} />
-          <select name="stamp" aria-label="集計期間" defaultValue={param('stamp')}><option value="">最新の期間</option>
+          <select className="min-w-0 max-w-full rounded-md border bg-background px-2 py-1 dark:border-input" name="stamp" aria-label="集計期間" defaultValue={param('stamp')}><option value="">最新の期間</option>
             {data.periods.map(r => <option key={r.stamp} value={r.stamp}>{r.start} 〜 {r.end}（{r.collected} 取得）</option>)}</select>
-          <select name="category" aria-label="カテゴリ" defaultValue={opts.category}><option value="">全カテゴリ</option>
+          <select className="min-w-0 max-w-full rounded-md border bg-background px-2 py-1 dark:border-input" name="category" aria-label="カテゴリ" defaultValue={opts.category}><option value="">全カテゴリ</option>
             {getAllCategories().map(c => <option key={c.slug} value={c.slug}>{getCategoryLabel(c.slug)}</option>)}</select>
-          <input className="rounded-md border bg-background px-2 py-1 dark:border-input" name="q" aria-label="記事名・URL" placeholder="記事名・URL" defaultValue={opts.q} />
-          <select name="sort" aria-label="並び順" defaultValue={sort}>{Object.entries(sorts).map(([k,v]) => <option key={k} value={k}>{v}の多い順</option>)}</select>
+          <input className="min-w-0 max-w-full rounded-md border bg-background px-2 py-1 dark:border-input" name="q" aria-label="記事名・URL" placeholder="記事名・URL" defaultValue={opts.q} />
+          <select className="min-w-0 max-w-full rounded-md border bg-background px-2 py-1 dark:border-input" name="sort" aria-label="並び順" defaultValue={sort}>{Object.entries(sorts).map(([k,v]) => <option key={k} value={k}>{v}の多い順</option>)}</select>
           <button type="submit" className="rounded-md bg-primary px-3 py-1 text-primary-foreground">表示する</button>
           <Link href="/affiliate/pages" className="underline">解除</Link>
         </form>
         <FilterBar>{Object.entries(filters).map(([key,label]) => <FilterChip key={key} active={filter===key} href={href({filter:key})}>{label}</FilterChip>)}</FilterBar>
-        <p>{num(list.length)} ページ　｜　{observed ? showCount(shown)+' 表示　'+showCount(clicked)+' クリック　CTR '+rate(data.complete && shown ? clicked/shown : null) : '広告の観測行なし'}　｜　A8 帰属確認 {sum('conversions') || '—'} 件</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-1 text-sm tabular-nums">
+          <span>{num(list.length)} ページ</span>
+          {observed ? <><span>{showCount(shown)} 表示</span><span>{showCount(clicked)} クリック</span>
+            <span>CTR {rate(percent)}</span></> : <span>広告の観測行なし</span>}
+          <span>A8 帰属確認 {sum('conversions') || '—'} 件</span>
+        </div>
         {data.stamp && data.stamp.slice(0,10) < '2026-12-18' && <p>旧計測のため、サイト内移動後のイベントが最初のページに含まれることがあります。</p>}
         {!data.complete && <p>GA4 が未取得または不完全です。欠測を含むためCTRは表示しません。</p>}
       </Stack>
