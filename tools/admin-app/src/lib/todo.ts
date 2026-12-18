@@ -9,13 +9,11 @@ import {
   KINDS,
   whenCovers,
 } from '../../../../scripts/lib/backlog-lib.mjs';
-import { backlogStatus } from '../../../../scripts/lib/backlog-status.mjs';
-import { datasetPath } from '../../../../scripts/lib/datasets.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 import { listPlanUnits } from '../../../../scripts/lib/plan-units.mjs';
 
 /**
- * todo.ts — .claude/todo/*.md の read-only 統合ビュー。
+ * todo.ts — .claude/todo/*.md の read-only 統合ビュー（バックログの着手順・履歴・状態の変更は todo-snapshot.ts）。
  *
  * backlog.md のパース契約は **scripts/lib/backlog-lib.mjs が唯一の実装**。
  * ここは結果に {file, fileLabel, path, abs} を被せるアダプタに徹する。
@@ -29,16 +27,6 @@ import { listPlanUnits } from '../../../../scripts/lib/plan-units.mjs';
  * タグ行の先頭に置くとカテゴリバッジが「種類:不具合」と表示される状態だった。
  * 同一性を保証する機械が無いまま 2 実装を維持しない（tests/backlog-parity.test.mjs が固定）。
  */
-
-export function readBacklogStatus() {
-  try {
-    const text = readFileSync(repoPath(TODO_DIR, 'backlog.md'), 'utf8');
-    const log = JSON.parse(readFileSync(repoPath(datasetPath('state.dispatch-log')), 'utf8'));
-    return backlogStatus(text, log.entries, todayJst());
-  } catch {
-    return null;
-  }
-}
 
 export type Tier = 'high' | 'mid' | 'low' | 'hold';
 

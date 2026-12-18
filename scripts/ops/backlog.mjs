@@ -11,7 +11,6 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { readDataset } from '../lib/dataset-io.mjs';
-import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as root, TODO_ROOT } from '../lib/repository-paths.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { listPlanUnits } from '../lib/plan-units.mjs';
@@ -21,10 +20,9 @@ import { parseBacklog } from '../lib/backlog-lib.mjs';
 import { describePriority } from '../lib/backlog-priority.mjs';
 import { backlogStatus } from '../lib/backlog-status.mjs';
 import { dailyPlan } from '../lib/backlog-daily.mjs';
-import { otherOwners, transact } from '../lib/backlog-transaction.mjs';
+import { ledgerPaths, otherOwners, transact, validateLedger } from '../lib/backlog-transaction.mjs';
 
-const paths = { text: join(TODO_ROOT, 'backlog.md'), weekly: join(TODO_ROOT, 'weekly.md'),
-  monthly: join(TODO_ROOT, 'monthly.md'), claims: join(root, CLAIMS_PATH), dispatch: join(root, datasetPath('state.dispatch-log')) };
+const paths = ledgerPaths(root);
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 const read = path => readFileSync(path, 'utf8');
 const print = data => console.log(JSON.stringify(data, null, 2));
@@ -69,11 +67,7 @@ function daily(p) {
   if (p.handled.length) console.log('今日すでに記録したため選ばない ' + p.handled.join(' '));
 }
 
-function validate() {
-  for (const check of ['backlog-schema','todo-claims','task-plan-links','dispatch-log']) {
-    execFileSync(process.execPath, ['scripts/checks/check-' + check + '.mjs'], { cwd: root, stdio: 'inherit' });
-  }
-}
+const validate = () => validateLedger(root);
 
 function main([op = 'status', ...args]) {
   if (op === 'file') {
