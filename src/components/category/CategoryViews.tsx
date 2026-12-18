@@ -10,6 +10,7 @@ import { DocSection } from '@/components/category/CategorySections';
 import { resolveCurriculum, resolveKeywordSection, resolveTextbookChapters } from '@/lib/category-curriculum';
 import { CurriculumSection, CurriculumList, CareerSection, ExamGuideSection } from '@/components/category/CurriculumSections';
 import { KeywordSection } from '@/components/category/KeywordSections';
+import PeConstructionRoadmap from '@/components/category/PeConstructionRoadmap';
 import { quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
 
 /** 分野別の節（受験ガイドの fields）。各資格の view が共用する */
@@ -291,6 +292,7 @@ export function PeConstructionView({ groups, sectionBreaks = [] }: { groups: Doc
 
   return (
     <>
+      <PeConstructionRoadmap />
       <ExamGuideSection curriculum={curriculum} />
       <FieldsSection curriculum={curriculum} />
       {sectionBreaks[0]}

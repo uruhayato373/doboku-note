@@ -1,0 +1,48 @@
+{
+  "$comment": "資格トップ /exam/pe-construction の「受かるまでの地図」（DN-1352）。段の順は 一次 → 必須・選択 → 業務内容の詳細 → 口頭。docs は記事の slug（`<資格>-<ディレクトリ名>`）で、題名と URL は記事から引く。links は記事でないページ（href は site 内の絶対パス）。価格は書かない（商品は /links の資格別の節が持つ）。tests/pe-construction-roadmap.test.mjs が実在を止める。",
+  "title": "受かるまでの地図",
+  "description": "一次試験から口頭試験まで、いまの段階で読むページを順に並べました。自分の段階から読み始められます。",
+  "steps": [
+    {
+      "id": "first-stage",
+      "label": "一次試験を通る",
+      "summary": "二次試験へ進む前に、基礎・適性・専門（建設部門）の一次試験があります。過去問は年度別に全選択肢の解説つきです。",
+      "links": [
+        { "href": "/exam/pe-first-stage", "label": "技術士第一次試験 過去問の一覧" },
+        { "href": "/tools/kakomon-quiz/pe-first-stage", "label": "一次試験の過去問を無料で解く" }
+      ],
+      "docs": ["pe-first-stage-guide-after-pass"]
+    },
+    {
+      "id": "written",
+      "label": "必須科目Iと選択科目の筆記",
+      "summary": "全体像（難易度・勉強時間）をつかみ、必須科目Iの答案の型、選択科目の書き分けの順に固めます。",
+      "docs": [
+        "pe-construction-nanido-goukakuritsu",
+        "pe-construction-pe-secondary-essay-guide",
+        "pe-construction-guide-required-essay",
+        "pe-construction-required-exam-themes",
+        "pe-construction-hissu-kamoku-kaitourei",
+        "pe-construction-sentaku-kamoku-kakiwake"
+      ],
+      "links": [
+        { "href": "/links#exam-pe-construction", "label": "必須I・選択科目の模範解答集（note）を見る" }
+      ]
+    },
+    {
+      "id": "experience",
+      "label": "業務内容の詳細（720字）を整える",
+      "summary": "受験申込書の「業務内容の詳細」は、筆記の答案にも口頭の質問にもつながります。自分の業務の事実から書き起こします。",
+      "docs": ["pe-construction-gyoumu-keireki-hyou"]
+    },
+    {
+      "id": "oral",
+      "label": "口頭試験に備える",
+      "summary": "筆記に合格したあと、試問事項と準備の順を確かめ、業務内容の詳細を口頭で説明する練習に進みます。",
+      "docs": ["pe-construction-koutou-shiken"],
+      "links": [
+        { "href": "/links#exam-pe-construction", "label": "口頭試験対策（note）を見る" }
+      ]
+    }
+  ]
+}
