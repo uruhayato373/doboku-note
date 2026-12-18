@@ -29,7 +29,7 @@ export default function LatestArticles({ articles }: LatestArticlesProps) {
       <div className="flex items-end justify-between mb-6 sm:mb-8 gap-4">
         <div>
           <h2 className="font-serif text-2xl sm:text-3xl font-black text-(--ink)">最新の記事</h2>
-          <p className="text-[14px] text-(--ink-muted) mt-1.5">現場と参考書から抽出した論点を、定期的に更新</p>
+          <p className="text-px-14 text-(--ink-muted) mt-1.5">現場と参考書から抽出した論点を、定期的に更新</p>
         </div>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
@@ -46,13 +46,13 @@ export default function LatestArticles({ articles }: LatestArticlesProps) {
               image={a.image}
               eyebrow={(a.categoryLabel || date) && <span className="flex flex-wrap items-center gap-2">
                 {a.categoryLabel && <Pill size="xs" className="font-mono uppercase tracking-widest">{a.categoryLabel}</Pill>}
-                {date && <span className="font-mono text-[10px] tabular-nums">{date}</span>}
+                {date && <span className="font-mono text-px-10 tabular-nums">{date}</span>}
               </span>}
               meta={<>
                 {a.tags && a.tags.length > 0 && (
                   <span className="mt-2 flex flex-wrap gap-3">
                     {a.tags.slice(0, 4).map((t) => (
-                      <span key={t} className="flex items-center gap-1 font-mono text-[10px] text-(--ink-muted)"><Hash className="h-2.5 w-2.5" />{t}</span>
+                      <span key={t} className="flex items-center gap-1 font-mono text-px-10 text-(--ink-muted)"><Hash className="h-2.5 w-2.5" />{t}</span>
                     ))}
                   </span>
                 )}

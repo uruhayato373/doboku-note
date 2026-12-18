@@ -30,10 +30,10 @@ const BASIC_GROUPS: Readonly<Record<number, string>> = {
 };
 
 const CHIP =
-  'focus-ring inline-flex h-11 min-w-11 items-center justify-center rounded-card-inline border border-(--rule-soft) px-2 font-mono text-[13px] tabular-nums text-(--ink-body) transition-colors hover:border-(--accent) hover:bg-(--accent-fill) hover:text-(--accent) dark:border-(--rule-soft)';
+  'focus-ring inline-flex h-11 min-w-11 items-center justify-center rounded-card-inline border border-(--rule-soft) px-2 font-mono text-px-13 tabular-nums text-(--ink-body) transition-colors hover:border-(--accent) hover:bg-(--accent-fill) hover:text-(--accent) dark:border-(--rule-soft)';
 const CHIP_CURRENT = 'border-(--accent) bg-(--accent-fill) text-(--accent) dark:border-(--accent)';
 const NEXT_LINK =
-  'focus-ring inline-flex min-h-11 items-center rounded-card-inline border border-(--rule-soft) px-3 text-[13px] text-brand transition-colors hover:border-brand dark:border-(--rule-soft)';
+  'focus-ring inline-flex min-h-11 items-center rounded-card-inline border border-(--rule-soft) px-3 text-px-13 text-brand transition-colors hover:border-brand dark:border-(--rule-soft)';
 
 export function isGrouped(items: readonly QuestionChipItem[]): boolean {
   return items.length > 0 && items.every((it) => it.group !== undefined);
@@ -64,7 +64,7 @@ export function QuestionChipList({ items, currentId, onPick }: {
     <div className="space-y-1.5">
       {groups.map((g) => (
         <ol key={g} className="flex flex-wrap items-center gap-1.5">
-          <li className="w-full text-[12px] text-(--ink-muted) sm:w-44 sm:shrink-0">
+          <li className="w-full text-px-12 text-(--ink-muted) sm:w-44 sm:shrink-0">
             {g}群{BASIC_GROUPS[g] ? ` ${BASIC_GROUPS[g]}` : ''}
           </li>
           {items.filter((it) => it.group === g).map(chip)}

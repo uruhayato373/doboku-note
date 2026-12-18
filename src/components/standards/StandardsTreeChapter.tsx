@@ -78,7 +78,7 @@ export default function StandardsTreeChapter({
           ))}
         </ol>
       ) : (
-        <p id={listId} className="py-1 pl-10 text-[12px] text-(--ink-muted)" role="status">
+        <p id={listId} className="py-1 pl-10 text-px-12 text-(--ink-muted)" role="status">
           {state === 'failed' ? '節の一覧を読み込めませんでした。章名から章ページを開いてください。' : '読み込み中…'}
         </p>
       )}

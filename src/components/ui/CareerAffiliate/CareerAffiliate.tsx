@@ -167,10 +167,10 @@ export default function CareerAffiliate({
         )}
 
         <div className="flex min-w-0 flex-1 flex-col justify-center pr-10 sm:pr-12">
-          <div className="text-[11px] font-bold tracking-wider text-brand-deep dark:text-brand uppercase">
+          <div className="text-px-11 font-bold tracking-wider text-brand-deep dark:text-brand uppercase">
             {effCategory}
           </div>
-          <div className="mt-0.5 text-[15px] font-bold text-ink-strong group-hover:underline">
+          <div className="mt-0.5 text-px-15 font-bold text-ink-strong group-hover:underline">
             {effService}
           </div>
           {effDescription && (

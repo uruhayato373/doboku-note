@@ -42,7 +42,7 @@ export default function NavLinkCard({
         <div className={eyebrowClass('label', 'brand')}>
           {eyebrow}
         </div>
-        <div className="mt-0.5 font-bold text-ink-strong group-hover:underline text-[15px]">
+        <div className="mt-0.5 font-bold text-ink-strong group-hover:underline text-px-15">
           {title}
         </div>
         {description && <div className="mt-1 text-sm leading-6 text-ink-body">{description}</div>}

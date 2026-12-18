@@ -64,9 +64,9 @@ function Choice<T extends string>({
   const hintId = useId();
   return (
     <fieldset className="mt-6">
-      <legend className="text-[15px] font-bold text-(--ink)">{legend}</legend>
+      <legend className="text-px-15 font-bold text-(--ink)">{legend}</legend>
       {hint && (
-        <p id={hintId} className="mt-1 text-[13px] text-(--ink-muted)">
+        <p id={hintId} className="mt-1 text-px-13 text-(--ink-muted)">
           {hint}
         </p>
       )}
@@ -90,7 +90,7 @@ function Choice<T extends string>({
               />
               <label
                 htmlFor={id}
-                className={`focus-ring-within inline-block cursor-pointer rounded-card-content border px-3 py-2 text-[14px] transition-colors peer-focus-visible:outline-solid peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--accent) ${
+                className={`focus-ring-within inline-block cursor-pointer rounded-card-content border px-3 py-2 text-px-14 transition-colors peer-focus-visible:outline-solid peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--accent) ${
                   checked
                     ? "border-brand bg-(--accent-fill) font-medium text-(--ink)"
                     : "border-(--rule-soft) text-(--ink-body) hover:border-brand dark:border-(--rule-soft)"
@@ -182,7 +182,7 @@ export default function CareerCheckClient({ builtAt }: { builtAt: number }) {
         <h2 id="career-check-form" className="text-lg font-bold text-(--ink)">
           いまの状況を選ぶ
         </h2>
-        <p className="mt-1 text-[13px] text-(--ink-muted)">
+        <p className="mt-1 text-px-13 text-(--ink-muted)">
           すべて選択式です。氏名・会社名・連絡先・年収の入力欄はありません。利用状況の計測では、選択した資格・経験年数・悩みの分類と操作状況を送信します。
         </p>
 
@@ -236,20 +236,20 @@ export default function CareerCheckClient({ builtAt }: { builtAt: number }) {
             <h2 id="career-check-result" className="text-xl font-bold text-(--ink)">
               {result.headline}
             </h2>
-            <p className="mt-2 text-[13px] text-(--ink-muted)">
+            <p className="mt-2 text-px-13 text-(--ink-muted)">
               このツールは転職の可否・想定年収・採用の可能性を判定しません。求人紹介や採用可能性を保証するものでもありません。
             </p>
 
-            <h3 className="mt-6 text-[16px] font-bold text-(--ink)">まず整理すべき論点</h3>
+            <h3 className="mt-6 text-px-16 font-bold text-(--ink)">まず整理すべき論点</h3>
             <ul className="mt-2 space-y-2">
               {result.points.map((p) => (
-                <li key={p} className="text-[15px] leading-relaxed text-(--ink-body)">
+                <li key={p} className="text-px-15 leading-relaxed text-(--ink-body)">
                   {p}
                 </li>
               ))}
             </ul>
 
-            <h3 className="mt-6 text-[16px] font-bold text-(--ink)">次に読むページ</h3>
+            <h3 className="mt-6 text-px-16 font-bold text-(--ink)">次に読むページ</h3>
             <ul className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2">
               {result.reads.map((r) =>
                 r.external ? (
@@ -275,10 +275,10 @@ export default function CareerCheckClient({ builtAt }: { builtAt: number }) {
 
             {result.questions.length > 0 && (
               <>
-                <h3 className="mt-6 text-[16px] font-bold text-(--ink)">面談・求人票で確認する</h3>
+                <h3 className="mt-6 text-px-16 font-bold text-(--ink)">面談・求人票で確認する</h3>
                 <ul className="mt-2 space-y-2">
                   {result.questions.map((q) => (
-                    <li key={q} className="text-[15px] leading-relaxed text-(--ink-body)">
+                    <li key={q} className="text-px-15 leading-relaxed text-(--ink-body)">
                       {q}
                     </li>
                   ))}
@@ -288,10 +288,10 @@ export default function CareerCheckClient({ builtAt }: { builtAt: number }) {
 
             {result.inventory.length > 0 && (
               <>
-                <h3 className="mt-6 text-[16px] font-bold text-(--ink)">工事経歴の棚卸し</h3>
+                <h3 className="mt-6 text-px-16 font-bold text-(--ink)">工事経歴の棚卸し</h3>
                 <ul className="mt-2 space-y-2">
                   {result.inventory.map((i) => (
-                    <li key={i} className="text-[15px] leading-relaxed text-(--ink-body)">
+                    <li key={i} className="text-px-15 leading-relaxed text-(--ink-body)">
                       {i}
                     </li>
                   ))}
@@ -310,7 +310,7 @@ export default function CareerCheckClient({ builtAt }: { builtAt: number }) {
                       label: result.need ?? "urgent",
                       params: { cta_placement: "career-tool" },
                     })}
-                    className="focus-ring rounded-card-content border border-(--rule-soft) px-4 py-2 text-[14px] text-(--ink-body) transition-colors hover:border-brand dark:border-(--rule-soft)"
+                    className="focus-ring rounded-card-content border border-(--rule-soft) px-4 py-2 text-px-14 text-(--ink-body) transition-colors hover:border-brand dark:border-(--rule-soft)"
                   >
                     記入用メモを保存（テキスト）
                   </a>

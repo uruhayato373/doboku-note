@@ -58,7 +58,7 @@ function Qualifications({ columns = 1 }: { columns?: 1 | 2 }) {
         {AUTHOR.qualifications.map((q) => (
           <li
             key={q}
-            className="flex items-start gap-1.5 text-[14px] leading-snug text-(--ink-body)"
+            className="flex items-start gap-1.5 text-px-14 leading-snug text-(--ink-body)"
           >
             <span aria-hidden className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-(--accent)" />
             <span>{q}</span>
@@ -76,7 +76,7 @@ function NoteCta() {
       target="_blank"
       rel={NOTE_LINK_REL}
       data-cta-placement="author-profile"
-      className="flex items-center justify-center gap-2 rounded-full bg-(--accent) px-3.5 py-2 text-[14px] font-bold text-(--paper) transition-opacity hover:opacity-90"
+      className="flex items-center justify-center gap-2 rounded-full bg-(--accent) px-3.5 py-2 text-px-14 font-bold text-(--paper) transition-opacity hover:opacity-90"
     >
       {AUTHOR.noteCta.label}
     </a>
@@ -86,7 +86,7 @@ function NoteCta() {
 function SocialLinks({ center = false }: { center?: boolean }) {
   return (
     <div
-      className={`flex items-center gap-4 text-[13px] text-(--ink-muted) ${center ? "justify-center" : ""}`}
+      className={`flex items-center gap-4 text-px-13 text-(--ink-muted) ${center ? "justify-center" : ""}`}
     >
       <a
         href={AUTHOR.twitterUrl}
@@ -116,7 +116,7 @@ export default function AuthorProfile({
       >
         <span aria-hidden className="block h-[3px] w-full bg-(--accent) opacity-70" />
         <div className="p-6 sm:p-8">
-          <div className="mb-5 font-mono text-[10px] tracking-[0.2em] text-(--ink-muted)">
+          <div className="mb-5 font-mono text-px-10 tracking-[0.2em] text-(--ink-muted)">
             運営者
           </div>
           <div className="flex flex-col items-start gap-6 sm:flex-row">
@@ -165,7 +165,7 @@ export default function AuthorProfile({
 
   return (
     <MetaCard as="aside" padding="compact" ariaLabel="運営者プロフィール">
-        <div className="mb-3 font-mono text-[10px] tracking-[0.2em] text-(--ink-muted)">
+        <div className="mb-3 font-mono text-px-10 tracking-[0.2em] text-(--ink-muted)">
           運営者
         </div>
         <div className="flex flex-col items-center text-center">
@@ -178,7 +178,7 @@ export default function AuthorProfile({
           >
             {AUTHOR.name}
           </Link>
-          <p className="mt-2 text-[14px] leading-[1.8] text-(--ink-body)">
+          <p className="mt-2 text-px-14 leading-[1.8] text-(--ink-body)">
             {taglineRole}
             {taglineRest && (
               <>

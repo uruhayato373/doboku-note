@@ -18,14 +18,14 @@ export default function Hero() {
       />
       <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-white via-white/70 to-transparent sm:via-white/10" />
       <div className={`relative z-10 ${WIDE_CONTAINER} pt-10 sm:pt-[75px]`}>
-        <h1 className="hero-ink font-serif text-[32px] font-black leading-tight tracking-tight sm:text-[56px]">doboku-note</h1>
-        <p className="hero-ink-soft mt-3 text-[12px] sm:text-[17px]">土木・建設資格の学習ノート</p>
+        <h1 className="hero-ink font-serif text-px-32 font-black leading-tight tracking-tight sm:text-px-56">doboku-note</h1>
+        <p className="hero-ink-soft mt-3 text-px-12 sm:text-px-17">土木・建設資格の学習ノート</p>
         <div className="mt-6 flex max-w-[215px] flex-wrap gap-2 sm:max-w-none sm:gap-3" data-cta="nav" data-cta-label="home-hero">
-          <a href="#exams" className="hero-ink focus-ring inline-flex min-h-11 items-center gap-2 rounded-card-content bg-warn px-4 py-3 text-[12px] font-bold shadow-card-content transition-[filter] hover:brightness-105 sm:px-5 sm:text-[14px]">
+          <a href="#exams" className="hero-ink focus-ring inline-flex min-h-11 items-center gap-2 rounded-card-content bg-warn px-4 py-3 text-px-12 font-bold shadow-card-content transition-[filter] hover:brightness-105 sm:px-5 sm:text-px-14">
             資格を選んで学ぶ
             <Arrow />
           </a>
-          <Link href="/search" className="hero-ink focus-ring inline-flex min-h-11 items-center gap-2 rounded-card-content border border-brand/30 bg-white px-4 py-3 text-[12px] font-bold transition-[filter] hover:brightness-95 dark:border-brand/30 sm:px-5 sm:text-[14px]">
+          <Link href="/search" className="hero-ink focus-ring inline-flex min-h-11 items-center gap-2 rounded-card-content border border-brand/30 bg-white px-4 py-3 text-px-12 font-bold transition-[filter] hover:brightness-95 dark:border-brand/30 sm:px-5 sm:text-px-14">
             <Search className="h-4 w-4" aria-hidden="true" />
             用語・過去問を検索
           </Link>

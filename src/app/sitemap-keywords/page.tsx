@@ -143,7 +143,7 @@ export default async function SitemapKeywordsPage() {
       />
 
       <SectionBlock width="wide" space="md">
-        <div className="text-[17px] leading-[1.9]">
+        <div className="text-px-17 leading-[1.9]">
           <PeSectionTree keywordDocs={keywordDocs} />
         </div>
       </SectionBlock>

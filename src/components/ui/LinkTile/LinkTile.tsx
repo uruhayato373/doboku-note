@@ -35,7 +35,7 @@ type LinkTileProps = {
 };
 
 const SIZE = {
-  md: { pad: 'px-4 py-3', title: 'text-[15px] font-medium' },
+  md: { pad: 'px-4 py-3', title: 'text-px-15 font-medium' },
   lg: { pad: 'p-5', title: 'text-lg font-bold' },
 } as const;
 
@@ -53,7 +53,7 @@ export default function LinkTile({
         {icon && <span aria-hidden className="shrink-0 text-(--accent)">{icon}</span>}
         <Title className={`block ${s.title} text-(--ink)${serif ? ' font-serif' : ''}`}>{title}</Title>
       </div>
-      {description && <span className="mt-0.5 line-clamp-2 block text-[13px] text-(--ink-muted)">{description}</span>}
+      {description && <span className="mt-0.5 line-clamp-2 block text-px-13 text-(--ink-muted)">{description}</span>}
       {meta && <span className="mt-2 block text-xs text-(--ink-muted)">{meta}</span>}
       {children}
     </>

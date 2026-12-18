@@ -43,7 +43,7 @@ export function ExamCard({ e }: { e: ExamData }) {
       className={`focus-ring group relative flex min-h-[88px] items-center overflow-hidden rounded-card-section border border-(--rule-soft) bg-(--paper) py-3 pl-4 pr-7 transition-[border-color,box-shadow] hover:shadow-card-hover dark:border-(--rule-soft) sm:min-h-[76px] sm:pl-5 ${t.hoverBorder}`}
     >
       <span aria-hidden="true" className={`absolute inset-y-0 left-0 w-[3px] ${t.bar}`} />
-      <h3 className="text-[14px] font-bold leading-relaxed text-(--ink) sm:text-[16px]">{e.label}</h3>
+      <h3 className="text-px-14 font-bold leading-relaxed text-(--ink) sm:text-px-16">{e.label}</h3>
       <span aria-hidden="true" className="absolute right-3 text-xl text-(--accent)">›</span>
     </Link>
   );

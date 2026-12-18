@@ -11,7 +11,7 @@ export interface Crumb {
  */
 export default function Breadcrumb({ items, className = 'mb-3' }: { readonly items: readonly Crumb[]; readonly className?: string }) {
   return (
-    <nav aria-label="breadcrumb" className={`flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[11px] uppercase tracking-widest text-(--ink-muted) ${className}`}>
+    <nav aria-label="breadcrumb" className={`flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-px-11 uppercase tracking-widest text-(--ink-muted) ${className}`}>
       {items.map((c, i) => (
         <span key={`${c.label}-${i}`} className="flex min-w-0 items-center gap-2">
           {i > 0 && <span aria-hidden="true" className="opacity-60">›</span>}
