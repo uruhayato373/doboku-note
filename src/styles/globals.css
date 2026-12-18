@@ -15,6 +15,30 @@
   --text-2xl--line-height: 2rem;
   --text-3xl--line-height: 2.25rem;
   --text-4xl--line-height: 2.5rem;
+
+  /* UI の文字サイズ段階（DN-1207）。旧 text-[Npx] と同じ値の 1 対 1。font-size だけを出す（--line-height を対にしない）ので
+     行の高さは変わらない。近い値へ寄せない・新しい値が要るときだけここへ足す（src/lib/cn.ts の UI_TEXT_PX も同じ値を持つ）。 */
+  --text-px-10: 10px;
+  --text-px-11: 11px;
+  --text-px-12: 12px;
+  --text-px-13: 13px;
+  --text-px-14: 14px;
+  --text-px-15: 15px;
+  --text-px-16: 16px;
+  --text-px-17: 17px;
+  --text-px-18: 18px;
+  --text-px-20: 20px;
+  --text-px-21: 21px;
+  --text-px-22: 22px;
+  --text-px-24: 24px;
+  --text-px-26: 26px;
+  --text-px-28: 28px;
+  --text-px-30: 30px;
+  --text-px-32: 32px;
+  --text-px-38: 38px;
+  --text-px-40: 40px;
+  --text-px-48: 48px;
+  --text-px-56: 56px;
 }
 
 /* 既定の border 色をエディトリアル token に向ける。
@@ -353,7 +377,7 @@
     list-style: none;
   }
   & ul[data-year-links] > li {
-    @apply relative m-0 inline-flex min-h-11 items-center gap-1 rounded-card-inline border px-3 text-[13px];
+    @apply relative m-0 inline-flex min-h-11 items-center gap-1 rounded-card-inline border px-3 text-px-13;
     border-color: var(--rule-soft);
     color: var(--ink-muted);
     transition: border-color 0.15s, background-color 0.15s;

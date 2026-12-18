@@ -118,7 +118,7 @@ export default function Callout({ type = "note", title, children }: CalloutProps
       </div>
 
       {title && (
-        <div className="mb-1.5 pl-9 text-[15px] font-bold" style={titleStyle}>
+        <div className="mb-1.5 pl-9 text-px-15 font-bold" style={titleStyle}>
           {title}
         </div>
       )}

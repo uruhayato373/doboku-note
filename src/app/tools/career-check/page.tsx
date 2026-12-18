@@ -61,7 +61,7 @@ export default function CareerCheckPage() {
       */}
       <noscript>
         <div className="mx-auto mt-8 w-full max-w-[760px] px-4 sm:px-0">
-          <p className="text-[15px] text-(--ink-body)">
+          <p className="text-px-15 text-(--ink-body)">
             このツールは JavaScript が有効な環境で動きます。無効の場合は、次のページから同じ内容を確認できます。
           </p>
           <ul className="mt-3 space-y-2">

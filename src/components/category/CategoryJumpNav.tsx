@@ -18,7 +18,7 @@ export default function CategoryJumpNav({ category }: { category: string }) {
       className="border-b border-(--rule-soft) py-4"
     >
       <div className="mb-3">
-        <div className="text-[17px] font-bold tracking-[0.02em] text-(--ink)">
+        <div className="text-px-17 font-bold tracking-[0.02em] text-(--ink)">
           学習を始める
         </div>
       </div>

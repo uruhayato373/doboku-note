@@ -73,12 +73,12 @@ export default function MagazineTopBanner({
       <div className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3">
         <div className="min-w-0 flex-1">
           <div className="mb-1 flex flex-wrap items-center gap-1.5">
-            <span className="rounded-card-inline bg-brand dark:bg-brand-fill px-1.5 py-0.5 text-[10px] font-medium text-white">
+            <span className="rounded-card-inline bg-brand dark:bg-brand-fill px-1.5 py-0.5 text-px-10 font-medium text-white">
               {badge}
             </span>
-            <span className="text-[10px] font-bold tracking-wide text-ink-muted">{brand.label}</span>
+            <span className="text-px-10 font-bold tracking-wide text-ink-muted">{brand.label}</span>
           </div>
-          <div className="text-[14px] font-bold leading-snug text-ink-strong group-hover:text-brand-deep dark:group-hover:text-brand transition-colors sm:text-[16px]">
+          <div className="text-px-14 font-bold leading-snug text-ink-strong group-hover:text-brand-deep dark:group-hover:text-brand transition-colors sm:text-px-16">
             {title}
           </div>
         </div>

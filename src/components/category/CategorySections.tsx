@@ -39,7 +39,7 @@ export function DocCard({ doc }: { doc: DocMeta }) {
       description={excerpt}
       headingLevel="h3"
       meta={
-        <span className="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest">
+        <span className="flex items-center justify-between font-mono text-px-10 uppercase tracking-widest">
           <span>Read <Arrow /></span>
           {date && <span className="tabular-nums normal-case tracking-normal">{date}</span>}
         </span>
@@ -237,8 +237,8 @@ export function DocSection({ group, layout, secondaryDocs }: { group: DocGroup; 
   return (
     <section id={`sec-${group.key}`} className="scroll-mt-24">
       <div className="mb-6">
-        <h2 className="font-serif text-[22px] sm:text-[26px] font-black text-(--ink)">{group.title}</h2>
-        <p className="text-[14px] text-(--ink-muted) mt-1">{group.description}</p>
+        <h2 className="font-serif text-px-22 sm:text-px-26 font-black text-(--ink)">{group.title}</h2>
+        <p className="text-px-14 text-(--ink-muted) mt-1">{group.description}</p>
       </div>
       {layout === 'exam-table' ? (
         <PrimaryExamTable docs={group.docs} secondaryDocs={secondaryDocs} />

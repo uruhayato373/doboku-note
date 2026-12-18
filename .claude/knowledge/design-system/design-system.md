@@ -138,7 +138,11 @@
 | `--font-size-small` | `0.875rem`（14px） | TOC/キャプション |
 | `--font-size-xsmall` | `0.6875rem`（11px） | index 番号・thead ラベル |
 
-**UI の文字サイズの段階（2026-11-15 決定）**: `src/` の `text-[Npx]` の任意値（約 400 件）は、見た目を変えない段階のトークンに置き換え、置き換え後は任意値を増やさない検査を置く。置き換えるまでのあいだも新しく書く分は任意値を使わない。
+**UI の文字サイズの段階（2026-11-15 決定・DN-1207 で実装）**: UI の文字サイズは任意値 `text-[Npx]` を使わず、`globals.css` の `@theme` にある段階のトークン `text-px-N`（`--text-px-N: Npx`。N = 10・11・12・13・14・15・16・17・18・20・21・22・24・26・28・30・32・38・40・48・56）を使う。接頭辞つき（`md:text-px-13`）も同じ。
+
+- トークンは **font-size だけ**を出す（`--text-px-N--line-height` を対にしない）。行の高さは `leading-*` で別に決める。`text-xs`・`text-sm` などの標準は行の高さを伴うので、旧任意値の置き換えには使わない。
+- 新しい値が要るときは `globals.css` の `--text-px-N` と `src/lib/cn.ts` の `UI_TEXT_PX` に同じ値を足す（`cn()` の tailwind-merge が `text-px-N` を font-size と知らないと、同じ要素の文字色を落とす）。近い値へ寄せない。
+- `src/` の `text-[Npx]` は 0 件が基準。`tests/text-size-token.test.mjs` が増えたら落とし、トークン定義と `cn.ts` の食い違いも止める。`text-[0.8rem]`・`text-[clamp(…)]` など px 以外の形は対象外。
 
 ---
 

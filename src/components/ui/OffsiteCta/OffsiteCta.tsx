@@ -37,14 +37,14 @@ export default function OffsiteCta({
               className="group flex h-full flex-col rounded-card-content border border-(--rule-soft) bg-(--accent-fill) px-4 py-3.5 transition-colors hover:border-(--accent)"
             >
               <span className="mb-1.5 flex items-center gap-1.5">
-                <span className="inline-flex w-fit items-center rounded-full border border-(--rule-soft) px-2 py-0.5 text-[11px] font-semibold text-(--ink-body)">
+                <span className="inline-flex w-fit items-center rounded-full border border-(--rule-soft) px-2 py-0.5 text-px-11 font-semibold text-(--ink-body)">
                   {CHANNEL_LABEL[it.channel]}
                 </span>
                 {it.affiliate && <AffiliatePrBadge />}
               </span>
               <span className="text-sm leading-6 text-ink-body">{it.catch}</span>
               <span className="mt-2 block">
-                <span className="min-w-0 text-[14px] font-bold text-(--accent) group-hover:underline">
+                <span className="min-w-0 text-px-14 font-bold text-(--accent) group-hover:underline">
                   {it.shortTitle}
                   <span aria-hidden className="ml-0.5 transition-transform group-hover:translate-x-0.5">
                     ›

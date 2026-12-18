@@ -26,7 +26,7 @@ export default function CareerNeedPicker() {
             data={{ 'data-cta': 'career-need', 'data-cta-label': e.need, 'data-cta-placement': 'career-hub' }}
           >
             {/* 行き先の名前 */}
-            <span className="mt-2 block text-[13px] font-medium text-brand">{e.label}</span>
+            <span className="mt-2 block text-px-13 font-medium text-brand">{e.label}</span>
           </LinkTile>
         </li>
       ))}
