@@ -97,7 +97,7 @@
         "contact-sheet": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-pitfalls-2/contact-sheet",
         "subtitles": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-pitfalls-2/subtitles"
       },
-      "publishAt": "2026-12-19T08:30:00Z",
+      "publishAt": "2026-12-23T22:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -108,8 +108,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:12:40.934Z",
-        "contentSha256": "3e3c94824ddf91f1a44f63149b4e473a30a79fb4af491f70a8f5178360ea7ec5"
+        "at": "2026-12-19T21:54:16.801Z",
+        "contentSha256": "431daef28f1d119a1ade5065bb757dc64f8a67a9491f312f4d25f9dca383eeaa"
       },
       "times": {
         "rendered": "2026-12-14T22:12:41.042Z",
@@ -146,7 +146,9 @@
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:14:46.726Z"
-      }
+      },
+      "uploadedPublishAt": "2026-12-19T08:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-19T08:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1",
