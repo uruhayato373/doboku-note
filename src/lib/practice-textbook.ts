@@ -2,7 +2,7 @@ import catalog from '../../config/content-series.json';
 import type { DocMeta } from '@/lib/docs';
 
 type Outline = {
-  entry: { hubItem?: string };
+  entry?: { hubItem?: string };
   sections: readonly {
     title: string;
     items: readonly { id: string; paths?: readonly string[] }[];
@@ -30,7 +30,7 @@ export function municipalTextbook(docs: readonly DocMeta[], series: Outline | un
         if (!doc) continue;
         available.delete(doc.slug);
         const lesson = { slug: doc.slug, title: doc.shortTitle ?? doc.title, subtitle: doc.subtitle };
-        if (item.id === series.entry.hubItem && path === item.paths?.[0]) hub = lesson;
+        if (item.id === series.entry?.hubItem && path === item.paths?.[0]) hub = lesson;
         items.push(lesson);
       }
     }
