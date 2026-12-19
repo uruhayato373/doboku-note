@@ -70,3 +70,42 @@ test('gate でも、対象外のページ・正答が番号で取れない問題
   const four = run({ type: 'root', children: [answer('正答：2', [li(1), li(2), li(3), li(4)])] }, { gate: true });
   assert.equal(four.children[0].children.find((c) => c.tagName === 'ol').children.length, 4);
 });
+
+test('過去問の設問と選択肢だけ広告インテントを除外し、解答の開閉・絞り込みは保つ', () => {
+  const choices = el('ol', [li(1), li(2)]);
+  choices.properties.className = ['choices'];
+  const tree = { type: 'root', children: [
+    el('p', [text('導入')]), el('h2', [text('問題 No.54')]), el('p', [text('問題文')]),
+    choices, jsx('ArticleInlineBanner', []), answer('正答：2'), el('p', [text('補足')]),
+    el('h2', [text('復習先')]), el('ul', [li(1)]),
+  ] };
+  const out = run(tree, { questions: true, gate: true }).children;
+  assert.deepEqual(out[2].properties.className, ['google-anno-skip']);
+  assert.deepEqual(out[3].properties.className, ['choices', 'google-anno-skip']);
+  for (const i of [0, 1, 4, 6, 7, 8]) assert.deepEqual(out[i], tree.children[i]);
+  assert.deepEqual(out[5], run({ type: 'root', children: [tree.children[5]] }, { gate: true }).children[0]);
+  assert.deepEqual(run(tree).children[2], tree.children[2]);
+});
+
+test('分野別の小見出し、表、JSX の選択肢を扱い、既存のクラスを残す', () => {
+  const box = jsx('div', [el('p', [text('選択肢')])]);
+  box.attributes.push({ type: 'mdxJsxAttribute', name: 'className', value: 'grid' });
+  const out = run({ type: 'root', children: [
+    el('h2', [text('材料')]), el('p', [text('導入')]), el('h3', [text('平成24年度 問題1')]),
+    el('table', []), box, answer('正答：3'), el('h2', [text('Ⅲ-12')]), el('ul', [li(1)]),
+  ] }, { questions: true }).children;
+  assert.equal(out[1].properties.className, undefined);
+  assert.equal(out[4].attributes[0].value, 'grid google-anno-skip');
+  for (const i of [3, 7]) assert.deepEqual(out[i].properties.className, ['google-anno-skip']);
+});
+
+test('記述式の出典・解説・解答例を除外対象にせず、次の設問で再開する', () => {
+  const p = (value) => el('p', [text(value)]);
+  const h = (value) => el('h2', [text(value)]);
+  const nodes = run({ type: 'root', children: [
+    h('II-1-2 問題文'), p('出典は日本技術士会。'), p('述べよ。'), h('論点の解説'), p('解説'),
+    h('設問1'), p('答えよ。'), p('IPA の解答例：例'), p('解説'), el('h3', [text('(2) 空欄 a')]), p('選べ。'),
+    h('必須科目'), p('次の問題について解答せよ。'), h('事業の概要'), p('記述せよ。'), h('模範解答について'), p('解説'),
+  ] }, { questions: true }).children;
+  assert.deepEqual(nodes.flatMap((n, i) => n.properties.className ? [i] : []), [2, 6, 10, 12, 14]);
+});
