@@ -60,7 +60,8 @@
 - [提案の前に対応済みを確かめる](feedback_proposal_check_done_work_first.md) — git log・実験台帳・記事の実在。GSC の窓は後の修正を映さない
 - [X返信の作法](feedback_x_reply_peer_tone.md) — 横に並ぶ言い方・趣味垢も送る・同時送信と表示遅れの罠
 - [X投稿の安全](feedback_x_suspension_guardrail.md) — 凍結回避・タグ個数・予約の偽成功はキュー実体で検証
-- [内部ブラウザの確認窓](reference_inapp_browser_confirm_dialog.md) — confirm は出ず自動キャンセル・対象を限って差し替え
+- [IG一括解除でロック](feedback_ig_bulk_unfollow_lock.md) — ブラウザ自動で10件解除しただけでロック・手作業を案内
+- [内部ブラウザの確認窓](reference_inapp_browser_confirm_dialog.md) — confirm は出ず自動キャンセル・送信判定は innerText で数えて二重送信しない
 - [ログインは auth:login だけ](feedback_login_only_via_auth_login.md) — 他のブラウザは収集に効かない・失敗印・KDP は端末を記憶
 - [knip裏取りとworktree npm](feedback_knip_grep_scope_and_worktree_npm.md) — repo全体grep・symlink実体化
 - [売り場から外す線引き](feedback_shelving_unsold_products.md) — 試験日で判定・唯一のCTAは残す・無料は数値
@@ -142,3 +143,4 @@
 - [iPhoneミラーリングでIG](reference_iphone_mirroring_instagram.md) — 文字入力は全画面操作・音楽自動付与とFB共有の罠・iCloud経由で画像
 - [details 内の波括弧](reference_mdx_details_bare_braces.md) — 裸で書くと式として実行・バッククォートで囲む
 - [note 添付の日次上限](reference_note_attach_daily_limit.md) — 90 回が目安・全セッション合算・台帳で数える
+- [ログインの要る読み取りはしない](feedback_no_adhoc_login_reads.md) — 一時スクリプトは拒否をすり抜ける・公開 API と台帳で調べる
