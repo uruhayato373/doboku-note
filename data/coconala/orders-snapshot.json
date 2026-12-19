@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-12T04:45:52.955Z",
+  "fetchedAt": "2026-12-19T00:24:42.740Z",
   "status": "ok",
   "source": "coconala.com /mypage/received_orders/*（Playwright・read-only）",
   "privacyNote": "購入者名・購入者ID・トークルーム本文・DM 本文は保存しない。保存するのは talkroomId / dmId / サービス / 金額 / 日付 / ステータス / 未返信 / 返信期限のみ。DM は subject（引用されたサービス名）だけを採る。送信者名と本文プレビューはブラウザ内で判定にのみ使い、結果のブール値（fromStaff / oneWay / violationRemoved）だけを残す。",
@@ -51,19 +51,19 @@
         "label": "未返信",
         "url": "https://coconala.com/mypage/received_orders/open?message_status=2",
         "ok": true,
-        "rows": 1
+        "rows": 0
       },
       {
         "key": "inquiries",
         "label": "問い合わせ(DM)",
         "url": "https://coconala.com/message?fromMyPage=true",
         "ok": true,
-        "rows": 7
+        "rows": 8
       }
     ],
     "tabsOk": 7,
     "tabsTotal": 7,
-    "deadlineFailed": 1
+    "deadlineFailed": 2
   },
   "orders": [
     {
@@ -77,9 +77,9 @@
       "soldOn": "2026-12-11",
       "deliveryDueSet": false,
       "statusLabel": "取引中",
-      "lastMessageAt": "12/11 21:50",
-      "unreplied": true,
-      "replyDueAt": "2026-12-13T22:00+09:00"
+      "lastMessageAt": "12/17 07:06",
+      "unreplied": false,
+      "replyDueAt": null
     },
     {
       "talkroomId": "18714610",
@@ -92,7 +92,7 @@
       "soldOn": "2026-12-08",
       "deliveryDueSet": true,
       "statusLabel": "取引中",
-      "lastMessageAt": "12/09 11:03",
+      "lastMessageAt": "12/17 07:07",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -233,6 +233,17 @@
     }
   ],
   "inquiries": [
+    {
+      "dmId": "10479294",
+      "dateText": "8分前",
+      "subject": "",
+      "unread": false,
+      "fromStaff": false,
+      "oneWay": false,
+      "violationRemoved": false,
+      "dmUrl": "https://coconala.com/mypage/direct_message/10479294",
+      "serviceId": null
+    },
     {
       "dmId": "10409404",
       "dateText": "12月4日",
