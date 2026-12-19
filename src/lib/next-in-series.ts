@@ -1,3 +1,4 @@
+import { practicePosition } from '@/lib/practice-textbook';
 import { getCategoryCurriculum } from '@/config/category-curriculum';
 import type { DocMeta } from '@/lib/docs';
 import { isCareerDoc } from '@/lib/doc-classifier';
@@ -132,6 +133,9 @@ export function resolveArticleSeriesNav(
   categoryArticles: readonly DocMeta[],
   ownGroup?: SeriesGroupOf,
 ): SeriesNav | null {
+  // 自治体シリーズ内では章をまたいでも目次順を保つ。
+  const position = practicePosition(category, currentSlug, categoryArticles);
+  if (position) return position.nav;
   const available = new Map(categoryArticles.map((m) => [m.slug, m.shortTitle ?? m.title] as const));
   const years = findYearSiblings(currentSlug, categoryArticles.map((m) => m.slug));
   return resolveSeriesNav(category, currentSlug, available)

@@ -1,3 +1,4 @@
+import { parseRedirects } from '../scripts/checks/check-standards-legacy-urls.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildIndexingPriority, classifyInspection, evaluateIndexingDue, pageType, toPath } from '../scripts/lib/gsc-indexing-priority.mjs';
@@ -234,4 +235,32 @@ test('候補 0 件でも型は空・items は空で返る（全部登録済み�
   assert.deepEqual(r.counts, { inspected: 2, indexed: 2, candidates: 0, withDemand: 0, cooledDown: 0 });
   assert.deepEqual(r.items, []);
   assert.deepEqual(r.types, []);
+});
+
+test('検査対象の基準書への301だけに旧章の需要を引き継ぎ、見出しの表示を重ねない', () => {
+  const standardsRedirect = parseRedirects([
+    '/standards/x/chapters/:chapter /standards/x/:chapter 301',
+    '/standards/temp /standards/x/cold 302',
+    '/standards/dup /standards/x/dup 301',
+    '/standards/ext https://other.example/standards/x/cold 301',
+    '/standards/off /exam/a/guide/cold 301',
+    '/standards/unknown /standards/x/absent 301',
+    '/standards/x/cold /exam/a/guide/cold 301',
+  ].join('\n'));
+  const gscPageRows = [
+    ['x/chapters/cold', 15], ['x/chapters/cold#detail', 12], ['x/cold', 3],
+    ['temp', 55], ['ext', 55], ['off', 55], ['unknown', 55], ['none', 55], ['dup', 110],
+  ].map(([slug, impressions]) => ({ keys: [S + '/standards/' + slug], impressions, clicks: 1 }));
+  const duplicate = { ...batch[2], url: S + '/standards/x/dup' };
+  const args = { batchResults: [...batch, duplicate], gscPageRows, legacyRoutes: legacy, now };
+  const { items } = buildIndexingPriority({ ...args, standardsRedirect });
+  assert.equal(items[0].path, '/standards/x/cold');
+  assert.equal(items[0].impressions, 18);
+  assert.equal(items[0].clicks, 3);
+  assert.equal(items.find(i => i.path === '/standards/x/dup').impressions, 0);
+  assert.equal(items.find(i => i.path === '/exam/a/guide/cold').impressions, 0);
+  const without = buildIndexingPriority(args);
+  assert.equal(without.items.find(i => i.path === '/standards/x/cold').impressions, 3);
+  const recent = [{ collectedAt: now.toISOString(), acceptedSlugs: ['/standards/x/cold'] }];
+  assert.ok(!buildIndexingPriority({ ...args, standardsRedirect, requestRuns: recent }).items.some(i => i.path === '/standards/x/cold'));
 });

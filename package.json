@@ -545,7 +545,7 @@
     "cmd": "node scripts/ops/cmd-help.mjs",
     "check-external-write-orphans": "node scripts/checks/check-external-write-orphans.mjs",
     "build-exam-question-data": "node scripts/sns/parse-civil-1-questions.mjs && node scripts/sns/parse-civil-2-questions.mjs && node scripts/content/parse-exam-questions.mjs",
-    "refresh-indexes": "npm run build-backlinks && npm run build-indexes && npm run build-civil-exam-textbook-index && npm run build-public-redirects && npm run build-keyword-relations && npm run build-pillar-exam-questions && npm run build-popular-pages && npm run build-frequent-topics && npm run build-standards-data && npm run build-note-catalog && npm run build-exam-question-data && npm run build-quiz-data && npm run build-llms-txt",
+    "refresh-indexes": "npm run build-backlinks && npm run build-indexes && tsx scripts/build/sync-practice-curriculum.ts && npm run build-civil-exam-textbook-index && npm run build-public-redirects && npm run build-keyword-relations && npm run build-pillar-exam-questions && npm run build-popular-pages && npm run build-frequent-topics && npm run build-standards-data && npm run build-note-catalog && npm run build-exam-question-data && npm run build-quiz-data && npm run build-llms-txt",
     "render-figure-sns": "node scripts/sns/render-figure-sns.mjs",
     "report-buildjob-affiliate": "node scripts/reports/report-buildjob-affiliate.mjs",
     "report-agent-usage": "node scripts/reports/report-agent-usage.mjs",
