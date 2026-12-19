@@ -198,12 +198,12 @@ const ty    = TOKENS.typography;
 const geo   = TOKENS.geometry;
 ```
 
-### Generator エージェント（[ig-carousel-writer](../../agents/ig-carousel-writer.md)）
+### Generator エージェント（`ig-carousel-writer`（2026-12-18 削除））
 
 - slide-data.json 作成時、色を **本文に書かない**（quiz-slides.mjs が tokens から塗る）
 - 管理タグは `meta.management: 'economic' | 'human' | 'info' | 'safety' | 'social'` で持つが、これは cover-title 表示用ラベル決定だけに使う（色決定には使わない）
 
-### Evaluator エージェント（[ig-carousel-qa](../../agents/ig-carousel-qa.md)）
+### Evaluator エージェント（`ig-carousel-qa`（2026-12-18 削除））
 
 第 6 軸「デザイン統一性」で以下を確認:
 1. cover 背景が `#FFFFFF`、cover-big-q `#EDF3FB`、cover-title 文字が ink-strong
@@ -235,5 +235,5 @@ const geo   = TOKENS.geometry;
 - [`instagram-carousel-tokens.json`](../../../scripts/assets/design-tokens/instagram-carousel-tokens.json) — 真実源 JSON
 - [`.claude/knowledge/reference/ig-carousel-skill.md`](../reference/ig-carousel-skill.md) — 運用方針・2 シリーズ全体像
 - [`.claude/knowledge/reference/ig-carousel-policy.md`](../reference/ig-carousel-policy.md) — slide-data.json v2 スキーマ・ルーブリック
-- [`.claude/skills/ig-post-create/SKILL.md`](../../skills/ig-post-create/SKILL.md) — 単発生成
-- [`.claude/skills/ig-carousel-restyle/SKILL.md`](../../skills/ig-carousel-restyle/SKILL.md) — 統一再生成
+- `ig-post-create` スキル（2026-12-18 削除）— 単発生成
+- `ig-carousel-restyle` スキル（2026-12-18 削除）— 統一再生成

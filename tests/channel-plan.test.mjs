@@ -50,6 +50,11 @@ test('枠の超過・販売の超過・週の上限超えを止める', () => {
   // 山場の週は上限が上がる
   assert.deepEqual(audit(['2027-02-01', '2027-02-02', '2027-02-03'].map((date) => post({ date }))).errors, []);
 });
+test('運営者が認めた週だけ上限を上げ、ほかの週は平常の上限のまま', () => {
+  const c = channel({ weekExceptions: [{ week: '2027-01-11', max: 3, why: '試し', decidedAt: '2027-01-10' }] });
+  assert.deepEqual(audit(['2027-01-11', '2027-01-12', '2027-01-13'].map((date) => post({ date })), c).errors, []);
+  assert.ok(audit(['2027-01-18', '2027-01-19', '2027-01-20'].map((date) => post({ date })), c).errors.some((e) => e.includes('週の上限の超過')));
+});
 test('枠の参照切れを止め、保留と未採用の型は判断待ちに出す', () => {
   const bad = channel({ slots: [slot({ parents: ['none'], anchors: ['none'], formats: ['none'] })] });
   const errors = auditChannel(bad, [], context, same).errors.join('\n');

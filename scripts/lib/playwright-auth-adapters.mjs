@@ -59,20 +59,6 @@ export function loadAuthAdapter(serviceId, options) {
     return { ...adapter, expectedMarkers: [`@${account.handle}`] };
   }
 
-  if (serviceId === 'instagram') {
-    const account = readDataset(repoRoot, 'config.ig-account');
-    // Business Suite のプランナーは本文にハンドル/ページ名を出さない（アカウント表示は img/aria）。
-    // ログイン済みならプランナー URL に asset_id=<Doboku-note ページ ID> が付いてリダイレクトされるので、
-    // それを account assert にする（2026-09-21 実測: 旧 marker では常に unknown だった）。
-    const assetId = account.businessSuite?.assetId;
-    return {
-      ...adapter,
-      checkUrl: account.plannerUrl,
-      expectedMarkers: assetId ? [`asset_id=${assetId}`] : [account.handle, account.fbPageName].filter(Boolean),
-      loggedOutMarkers: ['ログイン', 'Log in'],
-      missingAssertReason: assetId ? null : 'ig-account.json businessSuite.assetId が未設定',
-    };
-  }
   if (serviceId === 'google') {
     const config = readDataset(repoRoot, 'config.google-console-automation');
     const property = GSC_PROPERTY.replace(/^sc-domain:/, '');

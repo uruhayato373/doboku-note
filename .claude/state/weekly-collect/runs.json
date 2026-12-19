@@ -2358,6 +2358,41 @@
         "closeFailed": [],
         "held": []
       }
+    },
+    {
+      "phase": "only",
+      "only": "coconala",
+      "host": "DAISUKEnoMac-mini.local",
+      "startedAt": "2026-12-19T00:23:57.812Z",
+      "finishedAt": "2026-12-19T00:24:55.193Z",
+      "stages": [
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "【ログイン切れ】- 売上履歴: exit 1（ログインが切れていれば npm run auth:login -- --service coconala）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 57,
+          "causes": [
+            "login"
+          ]
+        }
+      ],
+      "commit": {},
+      "leftover": [],
+      "browsers": {
+        "closed": [],
+        "closeFailed": [],
+        "held": []
+      }
     }
   ]
 }

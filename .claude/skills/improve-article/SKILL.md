@@ -199,7 +199,7 @@ NLM MED 残存: 1 件（alt 属性 88字 → 要短縮）
   - Callout title 属性を追加
 次のアクション:
   - コミット（未実行）: `content(pe): {slug} 品質向上`
-  - SNS 展開（任意・CEM keyword のみ）: `/ig-post-create --slug {slug}` で Instagram carousel を作成可能
+  - SNS 展開（任意）: サイトの図を Instagram に出すなら `/ig-figure-pack` で作り、`/ig-muse-queue` で Muse のキューに置く
   - PR 作成（任意）
 ```
 
