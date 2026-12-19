@@ -532,7 +532,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-joukyou-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-joukyou-1",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
       "idException": "imported-before-cutover",
@@ -558,7 +558,8 @@
       },
       "times": {
         "rendered": "2026-12-14T22:05:49.595Z",
-        "uploaded": "2026-12-15T22:09:33.378Z"
+        "uploaded": "2026-12-15T22:09:33.378Z",
+        "scheduled": "2026-12-19T21:58:01.025Z"
       },
       "delivery": {
         "inputSha256": "3d0838af80e68a06e02a3ec22747951c7542640f1a20878fe38b1273a127c539",
@@ -575,7 +576,10 @@
           "https://i9.ytimg.com/vi/9em-AxfCmeY/maxresdefault.jpg?sqp=CIzzhtkG&rs=AOn4CLBsYpjkg6PB_eKmAt6VBQh1zSCXag",
           "https://i9.ytimg.com/vi/9em-AxfCmeY/sardefault.jpg?sqp=CIzzhtkG&rs=AOn4CLAQ3D2fF4jP0Z13xTlMC0C6w4vSig"
         ],
-        "thumbnailAcceptedAt": "2026-12-15T22:09:36.743Z"
+        "thumbnailAcceptedAt": "2026-12-15T22:09:36.743Z",
+        "scheduleRequestedAt": "2026-12-19T21:57:57.600Z",
+        "scheduleAt": "2026-12-21T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-19T21:58:01.025Z"
       },
       "platform": {
         "id": "9em-AxfCmeY",
