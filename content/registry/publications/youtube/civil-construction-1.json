@@ -605,7 +605,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tetsuzuki-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-tetsuzuki-2",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
       "idException": "imported-before-cutover",
@@ -631,7 +631,8 @@
       },
       "times": {
         "rendered": "2026-12-14T22:07:23.527Z",
-        "uploaded": "2026-12-16T22:12:12.694Z"
+        "uploaded": "2026-12-16T22:12:12.694Z",
+        "scheduled": "2026-12-19T21:59:15.540Z"
       },
       "delivery": {
         "inputSha256": "01fd5d87d10f725609a728efbdf4623a64ca96e7d1e07d0ba3e30f27aa1042f9",
@@ -648,7 +649,10 @@
           "https://i9.ytimg.com/vi/jPokTA4Y0uE/maxresdefault.jpg?sqp=CLj1htkG&rs=AOn4CLBTge-Ymx8WIEEyQy8Wo79l2JnwPA",
           "https://i9.ytimg.com/vi/jPokTA4Y0uE/sardefault.jpg?sqp=CLj1htkG&rs=AOn4CLC4e8esVsDMPprQ2jmqmKcKCJT8LA"
         ],
-        "thumbnailAcceptedAt": "2026-12-15T22:10:54.723Z"
+        "thumbnailAcceptedAt": "2026-12-15T22:10:54.723Z",
+        "scheduleRequestedAt": "2026-12-19T21:59:11.715Z",
+        "scheduleAt": "2026-12-22T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-19T21:59:15.540Z"
       },
       "platform": {
         "id": "jPokTA4Y0uE",
