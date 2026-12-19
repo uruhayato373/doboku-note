@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="中間検査の所見を一件ずつ追う追跡票の記入例。区分、内容、対応、確認日、完成検査で再確認するかを三件の所見について書き分ける">
+  <!-- authored 2026-12-18 doboku-note 自作。様式・日付・文言は例で、国の様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .b { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+      .l { font-size: 11px; font-weight: bold; fill: #555; }
+      .m { font-size: 11px; fill: #555; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sep { stroke: #d7d7d7; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+  <rect class="warn" x="20" y="12" width="360" height="145" rx="6"/>
+  <circle cx="38" cy="32" r="7" fill="#d4a017"/>
+  <text class="b" x="54" y="37">所見 1　任意</text>
+  <path class="sep" d="M30,46H370"/>
+  <text class="l" x="34" y="66">区分</text><text x="92" y="66">改善事項</text>
+  <text class="l" x="34" y="86">内容</text><text x="92" y="86">養生方法の工夫が望ましい</text>
+  <text class="l" x="34" y="106">対応</text><text x="92" y="106">養生を見直し日報に記録</text>
+  <text class="l" x="34" y="126">確認日</text><text x="92" y="126">3月12日（例）</text>
+  <text class="l" x="34" y="146">再確認</text><text x="92" y="146">対象外</text>
+  <rect class="dng" x="20" y="160" width="360" height="145" rx="6"/>
+  <polygon points="38,174 46,184 38,194 30,184" fill="#b22234"/>
+  <text class="b" x="54" y="189">所見 2　義務かどうかを確認</text>
+  <path class="sep" d="M30,198H370"/>
+  <text class="l" x="34" y="218">区分</text><text x="92" y="218">現地の指示事項</text>
+  <text class="l" x="34" y="238">内容</text><text x="92" y="238">出来形を満たせない恐れ</text>
+  <text class="l" x="34" y="258">対応</text><text x="92" y="258">監督員の書面で区分を確認</text>
+  <text class="l" x="34" y="278">確認日</text><text x="92" y="278">3月15日（例）</text>
+  <text class="l" x="34" y="298">再確認</text><text x="92" y="298">対象（出来形を再確認）</text>
+  <rect class="dng" x="20" y="308" width="360" height="145" rx="6"/>
+  <polygon points="38,322 46,332 38,342 30,332" fill="#b22234"/>
+  <text class="b" x="54" y="337">所見 3　義務</text>
+  <path class="sep" d="M30,346H370"/>
+  <text class="l" x="34" y="366">区分</text><text x="92" y="366">改造請求（監督員の書面）</text>
+  <text class="l" x="34" y="386">内容</text><text x="92" y="386">出来形不足の部分の改造</text>
+  <text class="l" x="34" y="406">対応</text><text x="92" y="406">やり直し施工し結果を報告</text>
+  <text class="l" x="34" y="426">確認日</text><text x="92" y="426">3月28日（例）</text>
+  <text class="l" x="34" y="446">再確認</text><text x="92" y="446">対象（やり直した部分）</text>
+  <text class="m" x="200" y="478" text-anchor="middle">様式・日付・文言は自作の例。国の様式ではない</text>
+</svg>

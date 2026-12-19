@@ -847,6 +847,132 @@
             "explaining-to-residents-and-council",
             "municipal-engineer-qualifications"
           ]
+        },
+        {
+          "id": "municipal-practice-g01",
+          "label": "自治体の土木担当の実務演習（指摘事例）",
+          "slugs": [
+            "gabion-wall-embedment-check",
+            "ict-correction-eligibility-check",
+            "road-repair-unit-price-records",
+            "large-sandbag-soil-volume-state",
+            "approximate-quantity-temporary-work-settlement",
+            "quotation-based-price-record",
+            "foot-protection-block-check",
+            "box-culvert-ground-change-recheck",
+            "rockfall-fence-loose-rock-coverage",
+            "side-wall-revetment-earth-pressure",
+            "change-work-consultation-contract-payment",
+            "sabo-national-share-increase-check"
+          ]
+        },
+        {
+          "id": "municipal-practice-g02",
+          "label": "自治体の土木担当の実務演習（検査準備と証拠書類）",
+          "slugs": [
+            "audit-question-evidence-matching",
+            "works-file-index-for-basis",
+            "works-history-timeline-records",
+            "submitted-vs-latest-document-check",
+            "audit-carried-question-log",
+            "inspection-scope-plan-coloring",
+            "partial-payment-cumulative-quantity-check",
+            "interim-inspection-findings-followup",
+            "partial-handover-ledger-matching",
+            "inspection-rework-completion-check",
+            "performance-rating-reason-records",
+            "audit-measure-result-next-order"
+          ]
+        },
+        {
+          "id": "municipal-practice-g03",
+          "label": "自治体の土木担当の実務演習（予算・補助・用地）",
+          "slugs": [
+            "budget-request-works-vs-consignment",
+            "project-cost-vs-funding-breakdown-gap",
+            "multi-year-works-payment-year-allocation",
+            "carryover-works-prior-and-current-year-split",
+            "contract-date-before-grant-decision-check",
+            "subsidy-and-own-works-common-temporary-rate",
+            "completion-report-cost-to-payment-records",
+            "subsidized-facility-reuse-disposal-approval",
+            "acquired-vs-leased-land-area-split",
+            "residual-land-access-after-works",
+            "leased-land-restoration-photo-matching",
+            "trial-excavation-scope-change-order-timing"
+          ]
+        },
+        {
+          "id": "municipal-practice-g04",
+          "label": "自治体の土木担当の実務演習（災害復旧と査定）",
+          "slugs": [
+            "pre-disaster-road-width-evidence",
+            "emergency-removal-before-photo-range",
+            "disaster-damage-length-field-to-quantity-consistency",
+            "adjacent-damage-sites-one-work-unit-check",
+            "pre-existing-damage-vs-disaster-extent",
+            "original-form-restoration-difficulty-reasons",
+            "emergency-and-permanent-works-material-double-count",
+            "assessment-design-to-field-station-lookup",
+            "assessment-revision-to-detailed-design-transfer",
+            "restoration-method-change-consultation-cost-record",
+            "distant-rain-gauge-abnormal-weather-evidence-check",
+            "flood-fighting-record-and-prefecture-report"
+          ]
+        },
+        {
+          "id": "municipal-practice-g05",
+          "label": "自治体の土木担当の実務演習（自治体の工事監査）",
+          "slugs": [
+            "municipal-audit-vs-board-of-audit-report",
+            "audit-result-measures-follow-up-search",
+            "split-ordering-reason-in-approval-record",
+            "negotiated-contract-reason-and-quote-selection-record",
+            "bid-question-answers-vs-drawings-mismatch-check",
+            "unit-price-applicable-month-timeline",
+            "site-organization-ledger-vs-subcontract-dates",
+            "supervisor-notice-and-inspector-appointment-dates",
+            "completion-inspection-claim-payment-date-order",
+            "works-document-retention-period-sorting",
+            "repeated-audit-findings-year-by-year-check",
+            "works-audit-results-to-self-check-items"
+          ]
+        },
+        {
+          "id": "municipal-practice-g06",
+          "label": "自治体の土木担当の実務演習（数量・積算・支払）",
+          "slugs": [
+            "average-end-area-earthwork-sheet-check",
+            "curved-side-ditch-centerline-vs-construction-length",
+            "pavement-area-overlap-and-non-deduction-line",
+            "concrete-quantity-non-deduction-list-check",
+            "rebar-schedule-lap-splice-double-count",
+            "temporary-material-service-days-vs-schedule",
+            "surplus-soil-destination-change-haul-distance",
+            "soil-inter-project-use-cost-double-count-check",
+            "site-condition-correction-overlap-check",
+            "advance-payment-history-partial-payment-ceiling",
+            "slide-claim-base-date-progress-and-remaining-work",
+            "supplied-material-ledger-vs-settlement-quantity"
+          ]
+        },
+        {
+          "id": "municipal-practice-g07",
+          "label": "自治体の土木担当の実務演習（設計変更と協議）",
+          "slugs": [
+            "verbal-request-timeline-written-confirmation",
+            "consultation-record-proposal-vs-instruction-breakdown",
+            "buried-utility-position-mismatch-site-record",
+            "rock-encountered-soil-classification-evidence",
+            "spring-water-excess-pump-drainage-log",
+            "supplied-material-delay-schedule-impact",
+            "temporary-road-designated-vs-optional-document-check",
+            "partial-work-suspension-scope-record",
+            "work-resumption-site-condition-comparison",
+            "rainfall-record-schedule-extension-days-check",
+            "multiple-agency-inquiries-deadline-list",
+            "final-change-design-vs-consultation-reconciliation"
+          ]
         }
       ]
     }

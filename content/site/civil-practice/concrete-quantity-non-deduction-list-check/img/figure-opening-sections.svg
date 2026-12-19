@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="頂版に開口のある函渠の断面と、壁を貫く水抜孔のある擁壁の断面。開口は0.192立方メートル、水抜孔4本は0.0088立方メートル">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+</style></defs>
+<text class="s" x="30" y="24" text-anchor="start">自作の例（架空の数値）　単位 m・m3　孔と開口は強調して描く</text>
+<text class="s" x="30" y="46" text-anchor="start">函渠の断面（延長 8.00 m）</text>
+<rect class="k" x="40" y="56" width="182" height="182" rx="2"/>
+<rect x="61" y="77" width="140" height="140" fill="#ffffff" stroke="#2e6da4" stroke-width="1.5"/>
+<rect class="w" x="103" y="56" width="56" height="21"/>
+<line x1="159" y1="66" x2="226" y2="66" stroke="#d4a017" stroke-width="1.5"/>
+<text x="131" y="144" text-anchor="middle">内空</text>
+<text x="131" y="160" text-anchor="middle">2.00×2.00</text>
+<text x="232" y="62" text-anchor="start">点検用の開口</text>
+<text x="232" y="78" text-anchor="start">0.80×0.80 貫通</text>
+<text x="232" y="120" text-anchor="start">外形 2.60×2.60</text>
+<text x="232" y="136" text-anchor="start">壁・版 厚 0.30</text>
+<rect class="j" x="24" y="252" width="342" height="86" rx="6"/>
+<text class="b" x="36" y="272" text-anchor="start">函渠の体積</text>
+<text x="36" y="290" text-anchor="start">断面 2.76 m2 × 8.00 ＝ 22.08 → 22.1 m3</text>
+<text x="36" y="308" text-anchor="start">開口 0.80×0.80×0.30 ＝ 0.192 m3</text>
+<text x="36" y="326" text-anchor="start">差し引くと 21.888 → 21.9 m3</text>
+<text class="s" x="30" y="362" text-anchor="start">重力式擁壁の断面（延長 10.00 m）</text>
+<rect class="k" x="40" y="446" width="80" height="20"/>
+<polygon class="k" points="68,446 92,446 88,366 72,366"/>
+<rect class="w" x="69" y="408" width="22" height="5"/>
+<line x1="91" y1="410" x2="134" y2="410" stroke="#d4a017" stroke-width="1.5"/>
+<text x="140" y="384" text-anchor="start">壁 上0.40・下0.60・高2.00</text>
+<text x="140" y="400" text-anchor="start">底版 2.00×0.50</text>
+<text x="140" y="416" text-anchor="start">水抜孔 内径0.075・孔長0.50 を4本</text>
+<text x="140" y="432" text-anchor="start">4本で 0.0088 m3</text>
+<text x="140" y="448" text-anchor="start">控除しても 20.0 m3</text>
+<text class="s" x="140" y="464" text-anchor="start">（20.0 m3 は小数1位止め）</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="事業費から事務費と補助の対象外の経費を除いた基礎額に国費率を掛けて国費を求める流れ図。事業費10,000万円から事務費500万円と対象外1,000万円を除き、基礎額8,500万円に仮の国費率2分の1を掛けて国費4,250万円。対象外の範囲は交付申請等要領で確かめる。数値は自作の例。">
+  <!-- 自作の例の数値と国費率の仮定。論点は社会資本整備総合交付金交付要綱 第7・附属第Ⅲ編 -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .t { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+      .k { font-size: 12px; fill: #222; }
+      .b-b { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .b-p { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .b-w { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .b-d { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .a { stroke: #2e6da4; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4"/></marker>
+  </defs>
+  <text x="40" y="30">単位は万円。数値と国費率は自作の仮定</text>
+  <rect class="b-b" x="40" y="42" width="320" height="46" rx="0"/>
+  <text class="t" x="200" y="62" text-anchor="middle">事業費（総額）10,000</text>
+  <text x="200" y="79" text-anchor="middle">事務費と、補助の対象外の経費を含む</text>
+  <path class="a" d="M200,90V108" marker-end="url(#ah)"/>
+  <rect class="b-d" x="40" y="110" width="320" height="46" rx="0"/>
+  <text class="t" x="200" y="130" text-anchor="middle">事務費を除く －500</text>
+  <text x="200" y="147" text-anchor="middle">要綱は、事業費から事務費を除くと定める</text>
+  <path class="a" d="M200,158V176" marker-end="url(#ah)"/>
+  <rect class="b-w" x="40" y="178" width="320" height="46" rx="0"/>
+  <text class="t" x="200" y="198" text-anchor="middle">補助の対象外の経費を除く －1,000</text>
+  <text x="200" y="215" text-anchor="middle">対象の範囲は交付申請等要領で確かめる</text>
+  <path class="a" d="M200,226V244" marker-end="url(#ah)"/>
+  <rect class="b-p" x="40" y="246" width="320" height="46" rx="0"/>
+  <text class="t" x="200" y="266" text-anchor="middle">国費算定の基礎額 8,500</text>
+  <text x="200" y="283" text-anchor="middle">10,000 － 500 － 1,000</text>
+  <path class="a" d="M200,294V312" marker-end="url(#ah)"/>
+  <rect class="b-b" x="40" y="314" width="320" height="46" rx="0"/>
+  <text class="t" x="200" y="334" text-anchor="middle">× 国費率（仮に 1/2）</text>
+  <text x="200" y="351" text-anchor="middle">率は事業ごと・地域ごとに決まる</text>
+  <path class="a" d="M200,362V380" marker-end="url(#ah)"/>
+  <rect class="b-p" x="40" y="382" width="320" height="46" rx="0"/>
+  <text class="t" x="200" y="402" text-anchor="middle">国費 4,250</text>
+  <text x="200" y="419" text-anchor="middle">事業費×率の 5,000 とは 750 ずれる</text>
+  <rect class="b-b" x="30" y="446" width="14" height="14" rx="0"/>
+  <text x="50" y="458">事業費・国費率</text>
+  <rect class="b-p" x="150" y="446" width="14" height="14" rx="0"/>
+  <text x="170" y="458">計算の結果</text>
+  <rect class="b-d" x="250" y="446" width="14" height="14" rx="0"/>
+  <text x="270" y="458">除く経費</text>
+  <rect class="b-w" x="30" y="468" width="14" height="14" rx="0"/>
+  <text x="50" y="480">未確認（要領で確かめる）</text>
+</svg>

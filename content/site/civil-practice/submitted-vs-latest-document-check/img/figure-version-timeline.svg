@@ -1,0 +1,61 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="書面の版が分かれた時点を日付順に示した対応図。4月12日の契約、6月3日に提出した施工計画書、8月28日の変更の協議、9月10日の書面による指示、11月20日の現場の最新の工程表、12月10日の食い違いの発見を縦に並べる。">
+  <!-- authored 2026-12-18 doboku-note 自作。日付と書面の種類はこの記事のための自作の例（実在の工事ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .d { font-size: 12px; fill: #222; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <path d="M70,40V400" stroke="#d7d7d7" stroke-width="3" fill="none"/>
+  <g text-anchor="end" class="d">
+    <text x="56" y="63" text-anchor="end">4/12</text>
+    <text x="56" y="129" text-anchor="end">6/3</text>
+    <text x="56" y="195" text-anchor="end">8/28</text>
+    <text x="56" y="261" text-anchor="end">9/10</text>
+    <text x="56" y="327" text-anchor="end">11/20</text>
+    <text x="56" y="393" text-anchor="end">12/10</text>
+  </g>
+  <circle cx="70" cy="59" r="6" class="brand"/>
+  <circle cx="70" cy="125" r="6" class="warn"/>
+  <circle cx="70" cy="191" r="6" class="pos"/>
+  <circle cx="70" cy="257" r="6" class="pos"/>
+  <circle cx="70" cy="323" r="6" class="dng"/>
+  <circle cx="70" cy="389" r="6" class="sf"/>
+  <rect x="90" y="36" width="276" height="50" rx="6" class="brand"/>
+  <rect x="90" y="102" width="276" height="50" rx="6" class="warn"/>
+  <rect x="90" y="168" width="276" height="50" rx="6" class="pos"/>
+  <rect x="90" y="234" width="276" height="50" rx="6" class="pos"/>
+  <rect x="90" y="300" width="276" height="50" rx="6" class="dng"/>
+  <rect x="90" y="366" width="276" height="50" rx="6" class="sf"/>
+  <g class="b">
+    <text x="100" y="57">当初の設計図書</text>
+    <text x="100" y="123">施工計画書と工程表を提出</text>
+    <text x="100" y="189">受注者が打合せ簿で協議</text>
+    <text x="100" y="255">発注者が書面で指示</text>
+    <text x="100" y="321">現場の最新の工程表</text>
+    <text x="100" y="387">食い違いに気づく</text>
+  </g>
+  <text x="100" y="75">契約時の図面と仕様書</text>
+  <text x="100" y="141">受理した版が提出した版になる</text>
+  <text x="100" y="207">協議の記録が始まる</text>
+  <text x="100" y="273">変更の内容を通知した記録</text>
+  <text x="100" y="339">変更後の内容で作られている</text>
+  <text x="100" y="405">6/3 の版と 11/20 の版を並べる</text>
+  <rect x="14" y="428" width="14" height="14" rx="3" class="brand"/>
+  <rect x="14" y="450" width="14" height="14" rx="3" class="warn"/>
+  <rect x="14" y="472" width="14" height="14" rx="3" class="sf"/>
+  <rect x="200" y="428" width="14" height="14" rx="3" class="pos"/>
+  <rect x="200" y="450" width="14" height="14" rx="3" class="dng"/>
+  <text x="36" y="439">設計図書</text>
+  <text x="36" y="461">提出した版</text>
+  <text x="36" y="483">食い違いの発見</text>
+  <text x="222" y="439">変更の協議と指示の記録</text>
+  <text x="222" y="461">現場の最新版</text>
+  <text x="14" y="498">日付は自作の例。実在の工事ではない</text>
+</svg>

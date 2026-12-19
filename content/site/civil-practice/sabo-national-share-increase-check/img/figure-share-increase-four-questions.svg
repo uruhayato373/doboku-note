@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="引上げの特例を受けられるかを確かめる4つの問い。適用団体か、政令の対象事業か、水系の流域内か、災害復旧でないか。すべて満たせば差額を翌年度に別に申請する。">
+  <!-- authored 2026-12-18 doboku-note 自作。数値は自作の例 -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .s { font-size: 11px; }
+      .m { fill: #555; }
+      .e { text-anchor: end; }
+      .c { text-anchor: middle; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .ln { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="10" width="380" height="62" rx="8"/>
+  <text class="b" x="22" y="34">1 適用団体か</text>
+  <text class="s" x="22" y="56">法第2条第1項。財政力指数が基準に満たない県</text>
+  <path class="ln" d="M200,73V95" marker-end="url(#a)"/>
+  <text class="s m" x="210" y="89">はい</text>
+  <text class="s m e" x="366" y="89">いいえ: 引上げなし</text>
+  <rect class="brand" x="10" y="96" width="380" height="62" rx="8"/>
+  <text class="b" x="22" y="120">2 政令の対象事業か</text>
+  <text class="s" x="22" y="142">政令第1条第1号ハ。砂防工事は対象に含まれる</text>
+  <path class="ln" d="M200,159V181" marker-end="url(#a)"/>
+  <text class="s m" x="210" y="175">はい</text>
+  <text class="s m e" x="366" y="175">いいえ: 引上げなし</text>
+  <rect class="warn" x="10" y="182" width="380" height="62" rx="8"/>
+  <text class="b" x="22" y="206">3 水系の流域内か</text>
+  <text class="s" x="22" y="228">補助事業は流域内のものだけ。流域図で確かめる</text>
+  <path class="ln" d="M200,245V267" marker-end="url(#a)"/>
+  <text class="s m" x="210" y="261">はい</text>
+  <text class="s m e" x="366" y="261">いいえ: 引上げなし</text>
+  <rect class="brand" x="10" y="268" width="380" height="62" rx="8"/>
+  <text class="b" x="22" y="292">4 災害復旧でないか</text>
+  <text class="s" x="22" y="314">法第2条第2項。災害復旧に係る事業は除く</text>
+  <path class="ln" d="M200,331V353" marker-end="url(#a)"/>
+  <text class="s m" x="210" y="347">はい</text>
+  <text class="s m e" x="366" y="347">いいえ: 引上げなし</text>
+  <rect class="pos" x="10" y="354" width="380" height="50" rx="8"/>
+  <text class="b" x="22" y="376">差額を、通常の交付の翌年度に別に申請</text>
+  <text class="s" x="22" y="394">国費率差額交付申請書に計算書を添える</text>
+  <rect class="brand" x="10" y="424" width="16" height="16" rx="3"/>
+  <text class="s" x="34" y="437">法令の条で判断する箇所</text>
+  <rect class="warn" x="10" y="450" width="16" height="16" rx="3"/>
+  <text class="s" x="34" y="463">河川流域図などの追加資料が要る箇所</text>
+</svg>

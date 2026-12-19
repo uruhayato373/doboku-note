@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="査定決定から精算までの金額（架空の例）と、各段階で残す書類を並べた対応表" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 図2 金額と書類の対応表（自作の例） -->
+<defs><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker></defs>
+<text x="195" y="20" text-anchor="middle" font-size="11" fill="#555">架空の例・単位は万円・様式は自作</text>
+<rect x="24" y="30" width="342" height="30" rx="3" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="30" y="50" text-anchor="start" font-size="11" font-weight="bold">段階</text>
+<text x="214" y="50" text-anchor="end" font-size="11" font-weight="bold">金額</text>
+<text x="232" y="50" text-anchor="start" font-size="11" font-weight="bold">残す書類</text>
+<rect x="24" y="60" width="342" height="62" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="30" y="96" text-anchor="start" font-size="11">査定の決定</text>
+<text x="214" y="96" text-anchor="end" font-size="12" font-weight="bold">2,500</text>
+<text x="232" y="86" text-anchor="start" font-size="11">決定設計書の写</text>
+<text x="232" y="104" text-anchor="start" font-size="11">査定時の資料</text>
+<rect x="24" y="122" width="342" height="62" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="30" y="158" text-anchor="start" font-size="11">協議前の見込み</text>
+<text x="214" y="158" text-anchor="end" font-size="12" font-weight="bold">3,100</text>
+<text x="232" y="148" text-anchor="start" font-size="11">変更理由書</text>
+<text x="232" y="166" text-anchor="start" font-size="11">変更対照表・写真</text>
+<rect x="24" y="184" width="342" height="62" rx="3" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="30" y="210" text-anchor="start" font-size="11">同意後の</text>
+<text x="30" y="228" text-anchor="start" font-size="11">変更設計額</text>
+<text x="214" y="220" text-anchor="end" font-size="12" font-weight="bold">3,100</text>
+<text x="232" y="210" text-anchor="start" font-size="11">同意の通知</text>
+<text x="232" y="228" text-anchor="start" font-size="11">同意を受けた設計書</text>
+<rect x="24" y="246" width="342" height="62" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="30" y="282" text-anchor="start" font-size="11">実施設計額</text>
+<text x="214" y="282" text-anchor="end" font-size="12" font-weight="bold">3,080</text>
+<text x="232" y="272" text-anchor="start" font-size="11">実施設計書</text>
+<text x="232" y="290" text-anchor="start" font-size="11">請負契約書</text>
+<rect x="24" y="308" width="342" height="62" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="30" y="344" text-anchor="start" font-size="11">精算額</text>
+<text x="214" y="344" text-anchor="end" font-size="12" font-weight="bold">3,050</text>
+<text x="232" y="334" text-anchor="start" font-size="11">成功表</text>
+<text x="232" y="352" text-anchor="start" font-size="11">決算書・出来形</text>
+<rect x="24" y="384" width="342" height="86" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="195" y="404" text-anchor="middle" font-size="12" font-weight="bold">読み方</text>
+<text x="195" y="424" text-anchor="middle" font-size="11">基準は決定工事費。同意後は変更設計額</text>
+<text x="195" y="442" text-anchor="middle" font-size="11">同意を得た設計の程度を超えて施行した</text>
+<text x="195" y="458" text-anchor="middle" font-size="11">部分は国庫負担の対象外（要綱第21第一号）</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="請負代金額を出来形部分と残工事に分け、残工事の差額500万円から1.5%分132万円を引いてスライド額368万円を出す図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.d{stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の数値）　単位は万円（税抜）</text>
+<text class="b" x="24" y="44" text-anchor="start">請負代金額 20,000</text>
+<text class="s" x="214" y="44" text-anchor="start">基準日で二つに分ける</text>
+<line class="d" x1="208" y1="50" x2="208" y2="98"/>
+<rect class="j" x="40" y="54" width="168" height="40" rx="4"/>
+<rect class="w" x="208" y="54" width="132" height="40" rx="4"/>
+<text x="124" y="72" text-anchor="middle">出来形部分</text>
+<text class="b" x="124" y="88" text-anchor="middle">11,200</text>
+<text x="274" y="72" text-anchor="middle">残工事 P1</text>
+<text class="b" x="274" y="88" text-anchor="middle">8,800</text>
+<text class="s" x="40" y="118" text-anchor="start">同じ残工事を基準日の単価で積み直す</text>
+<rect class="k" x="208" y="124" width="140" height="30" rx="4"/>
+<text x="278" y="144" text-anchor="middle">変動後 P2　9,300</text>
+<text class="b" x="24" y="190" text-anchor="start">差額を拡大して見る（目盛りが違う）</text>
+<rect class="k" x="40" y="200" width="250" height="30" rx="4"/>
+<text x="165" y="220" text-anchor="middle">差額 P2−P1 ＝ 500</text>
+<rect class="r" x="40" y="242" width="66" height="30" rx="4"/>
+<rect class="j" x="106" y="242" width="184" height="30" rx="4"/>
+<text x="73" y="262" text-anchor="middle">132</text>
+<text class="b" x="198" y="262" text-anchor="middle">スライド額 368</text>
+<text class="s" x="40" y="292" text-anchor="start">左は受注者の負担：P1 8,800の1.5%＝132</text>
+<rect class="g" x="24" y="312" width="342" height="70" rx="6"/>
+<text class="b" x="36" y="332" text-anchor="start">増額のとき</text>
+<text x="36" y="352" text-anchor="start">S ＝ P2 − P1 − P1×15/1000</text>
+<text x="36" y="372" text-anchor="start">＝ 9,300 − 8,800 − 132 ＝ 368</text>
+<rect class="g" x="24" y="394" width="342" height="86" rx="6"/>
+<text class="b" x="36" y="414" text-anchor="start">変更後の総額で見る検算</text>
+<text x="36" y="434" text-anchor="start">11,200 ＋ 9,300 ＝ 20,500</text>
+<text x="36" y="452" text-anchor="start">20,500 − 20,000 ＝ 500</text>
+<text x="36" y="470" text-anchor="start">500 − 132 ＝ 368（上と一致）</text>
+</svg>

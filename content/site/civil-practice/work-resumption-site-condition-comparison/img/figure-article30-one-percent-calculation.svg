@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="請負代金額1億2,000万円の架空の工事で、確認できる損害170万円から1%の120万円を引いた50万円を発注者が負担する計算と、基準に届かないケースBの扱い">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .rl { stroke: #b22234; stroke-width: 2; fill: none; stroke-dasharray: 4 3; }
+  </style>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <text class="b" x="24" y="22">第30条の算定（自作の例・架空の数値）</text>
+  <text class="m" x="24" y="38">請負代金額 12,000万円・ケースAの損害（万円）</text>
+  <text class="t12 b" x="24" y="76">確認できる損害の合計 170万円</text>
+  <rect class="brand" x="24" y="86" width="144.0" height="40" rx="4"/>
+  <text x="96.0" y="110" text-anchor="middle">土留め80</text>
+  <rect class="pos" x="168.0" y="86" width="108.0" height="40" rx="4"/>
+  <text x="204.0" y="110" text-anchor="middle">矢板60</text>
+  <rect class="warn" x="276.0" y="86" width="54.0" height="40" rx="4"/>
+  <text x="303.0" y="110" text-anchor="middle">片付30</text>
+  <path class="rl" d="M240.0 78 L240.0 140"/>
+  <text class="b" x="240.0" y="154" text-anchor="middle">1% = 120万円</text>
+  <text class="t12 b" x="24" y="196">負担の分かれ方</text>
+  <rect class="sf" x="24" y="206" width="216.0" height="36" rx="4"/>
+  <text x="132.0" y="229" text-anchor="middle">受注者 120万円</text>
+  <rect class="pos" x="240.0" y="206" width="90.0" height="36" rx="4"/>
+  <text x="285.0" y="229" text-anchor="middle">発注者 50</text>
+  <text class="t12" x="24" y="282">式: 170 − 120 = 50（万円）</text>
+  <text class="m" x="24" y="300">別法: 170/12,000 = 1.4167% → 超過0.4167%</text>
+  <text class="m" x="24" y="316">    0.4167% × 12,000万円 = 50万円</text>
+  <rect class="dng" x="24" y="344" width="342" height="90" rx="4"/>
+  <text class="m" x="195" y="366" text-anchor="middle">ケースB（24時間62mm・1時間14mm・72時間118mm）</text>
+  <text class="t12" x="195" y="384" text-anchor="middle">どの基準にも届かないので第30条に乗らない</text>
+  <text class="t12" x="195" y="402" text-anchor="middle">第28条で読む（受注者の負担。</text>
+  <text class="t12" x="195" y="420" text-anchor="middle">発注者の責めに帰す事由があれば発注者）</text>
+  <text class="m" x="24" y="470">架空の数値。雨量の基準は共通仕様書（令和8年3月）1-1-1-43</text>
+</svg>

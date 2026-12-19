@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="同じ横断位置で、設置時・点検時・被災後の河床線を重ね、被災前からの低下量と今回の出水での低下量を別々に示した自作の断面図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 自作の例。架空の値。実在の護岸の図ではない -->
+<text x="24" y="24" font-size="11" fill="#555" text-anchor="start">横断位置 No.3（自作の例・架空の値・模式）</text>
+<polygon points="40,60 90,60 150,150 40,150" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="64" y="112" font-size="11" fill="#555" text-anchor="middle">護岸</text>
+<g stroke-width="2">
+<line x1="150" y1="150" x2="290" y2="150" stroke="#2e6da4"/>
+<line x1="150" y1="180" x2="290" y2="180" stroke="#d4a017" stroke-dasharray="6 4"/>
+<line x1="150" y1="225" x2="290" y2="225" stroke="#b22234"/>
+</g>
+<text x="160" y="143" font-size="11" text-anchor="start">設置時 +10.20 m</text>
+<text x="160" y="173" font-size="11" text-anchor="start">点検時 +9.90 m</text>
+<text x="160" y="218" font-size="11" text-anchor="start">被災後 +9.45 m</text>
+<g stroke="#555" stroke-width="1.5">
+<line x1="300" y1="150" x2="300" y2="180"/>
+<line x1="300" y1="180" x2="300" y2="225"/>
+<line x1="292" y1="150" x2="308" y2="150"/>
+<line x1="292" y1="180" x2="308" y2="180"/>
+<line x1="292" y1="225" x2="308" y2="225"/>
+<line x1="150" y1="150" x2="150" y2="225" stroke-dasharray="3 3" stroke-width="1.5"/>
+</g>
+<text x="314" y="162" font-size="11" text-anchor="start">差 0.30 m</text>
+<text x="314" y="204" font-size="11" text-anchor="start">差 0.45 m</text>
+<g stroke-width="1.5">
+<rect x="24" y="262" width="342" height="46" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="24" y="316" width="342" height="46" rx="6" fill="#f8d7da" stroke="#b22234"/>
+<rect x="24" y="370" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+</g>
+<text x="36" y="282" text-anchor="start">設置時から点検時：0.30 m（被災前）</text>
+<text x="36" y="298" font-size="11" fill="#555" text-anchor="start">10.20 − 9.90。補修の履行は別の資料で示す</text>
+<text x="36" y="336" text-anchor="start">点検時から被災後：0.45 m（今回の出水）</text>
+<text x="36" y="352" font-size="11" fill="#555" text-anchor="start">9.90 − 9.45。被災後の実測で示す</text>
+<text x="36" y="390" text-anchor="start">合計：0.75 m</text>
+<text x="36" y="406" font-size="11" fill="#555" text-anchor="start">0.30 + 0.45。三つの線を同じ断面に載せる</text>
+<text x="24" y="448" font-size="11" fill="#555" text-anchor="start">高さの差は、同じ横断位置どうしで比べる。</text>
+<text x="24" y="466" font-size="11" fill="#555" text-anchor="start">0.30 mが甚だしい怠りかは、この図では決まらない。</text>
+</svg>

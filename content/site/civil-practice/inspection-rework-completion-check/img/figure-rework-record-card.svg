@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="手直しの指示1件について、位置、指示内容、補修前後の写真と実測値、規格値、確認者と確認日を1枚にまとめた記録カードの記入例">
+  <!-- 自作の記入例。国や団体が定めた様式ではない。数値は例 -->
+  <defs>
+    <style>
+      text { font-family: Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif; fill: #1a3a5c; font-size: 13px; }
+      .h { font-size: 14px; font-weight: bold; text-anchor: middle; }
+      .k { font-size: 12px; font-weight: bold; }
+      .s { font-size: 11px; fill: #555; }
+      .row { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1; }
+      .bef { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .aft { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .head { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect width="400" height="500" fill="#ffffff" />
+  <rect x="24" y="12" width="352" height="40" rx="8" class="head" />
+  <text x="200" y="37" class="h" text-anchor="middle">手直し記録カード（自作の記入例）</text>
+  <rect x="24" y="62" width="352" height="34" class="row" />
+  <text x="34" y="84" class="k">指示番号</text>
+  <text x="120" y="84">No.2（全3か所のうち）</text>
+  <rect x="24" y="96" width="352" height="34" class="row" />
+  <text x="34" y="118" class="k">位置</text>
+  <text x="120" y="118">擁壁 左から2つ目の水抜き孔</text>
+  <rect x="24" y="130" width="352" height="46" class="row" />
+  <text x="34" y="150" class="k">指示内容</text>
+  <text x="120" y="150">設計位置から高さ 80 mm ずれ</text>
+  <text x="120" y="167" class="s">設計高さに合わせて孔を開け直す</text>
+  <rect x="24" y="190" width="170" height="130" rx="8" class="bef" />
+  <text x="109" y="212" class="h" text-anchor="middle">補修前</text>
+  <text x="34" y="236">写真 B-02</text>
+  <text x="34" y="256">実測 高さ 280 mm</text>
+  <text x="34" y="276">設計 高さ 200 mm</text>
+  <text x="34" y="300" class="s">同じ位置・同じ向きで撮る</text>
+  <rect x="206" y="190" width="170" height="130" rx="8" class="aft" />
+  <text x="291" y="212" class="h" text-anchor="middle">補修後</text>
+  <text x="216" y="236">写真 A-02</text>
+  <text x="216" y="256">実測 高さ 203 mm</text>
+  <text x="216" y="276">差 +3 mm</text>
+  <text x="216" y="300" class="s">補修前と同じ位置で撮る</text>
+  <rect x="24" y="334" width="352" height="34" class="row" />
+  <text x="34" y="356" class="k">規格値</text>
+  <text x="120" y="356">±30 mm（例。団体の基準で）</text>
+  <rect x="24" y="368" width="352" height="34" class="row" />
+  <text x="34" y="390" class="k">監督職員</text>
+  <text x="120" y="390">確認者 ○○ ／ 確認日 ○月○日</text>
+  <rect x="24" y="402" width="352" height="34" class="row" />
+  <text x="34" y="424" class="k">検査職員</text>
+  <text x="120" y="424">確認者 ○○ ／ 確認日 ○月○日</text>
+  <text x="200" y="462" class="h" text-anchor="middle">1件を1行で追えば、抜けが見える</text>
+  <text x="200" y="482" class="s" text-anchor="middle">様式は自作の例。実在の工事の数値ではない</text>
+</svg>

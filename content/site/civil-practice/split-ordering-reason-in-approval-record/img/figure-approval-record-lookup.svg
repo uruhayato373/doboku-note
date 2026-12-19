@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="起案書の欄ごとに、分けた理由を読み取る点を矢印で結んだ図。様式は自作の例で、団体の様式ではない">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .l { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .r { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .own { fill: #f5f5f5; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <text class="b" x="24" y="20" text-anchor="start">起案書の欄（自作の例）</text>
+  <text class="b" x="206" y="20" text-anchor="start">読み取る点</text>
+  <rect class="l" x="24" y="34" width="130" height="62" rx="6"/>
+  <text class="b" x="34" y="60" text-anchor="start">目的・場所</text>
+  <text class="m" x="34" y="80" text-anchor="start">起案書の欄</text>
+  <path d="M154,65H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="34" width="160" height="62" rx="6"/>
+  <text x="216" y="60" text-anchor="start">同じ場所か、</text>
+  <text x="216" y="78" text-anchor="start">別の場所か</text>
+  <rect class="l" x="24" y="120" width="130" height="62" rx="6"/>
+  <text class="b" x="34" y="146" text-anchor="start">工期</text>
+  <text class="m" x="34" y="166" text-anchor="start">起案書の欄</text>
+  <path d="M154,151H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="120" width="160" height="62" rx="6"/>
+  <text x="216" y="146" text-anchor="start">続けて施工か、</text>
+  <text x="216" y="164" text-anchor="start">時期が別か</text>
+  <rect class="l" x="24" y="206" width="130" height="62" rx="6"/>
+  <text class="b" x="34" y="232" text-anchor="start">予定価格</text>
+  <text class="m" x="34" y="252" text-anchor="start">起案書の欄</text>
+  <path d="M154,237H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="206" width="160" height="62" rx="6"/>
+  <text x="216" y="232" text-anchor="start">契約ごとの額を</text>
+  <text x="216" y="250" text-anchor="start">規則の額と比べる</text>
+  <rect class="l" x="24" y="292" width="130" height="62" rx="6"/>
+  <text class="b" x="34" y="318" text-anchor="start">契約方法の理由</text>
+  <text class="m" x="34" y="338" text-anchor="start">起案書の欄</text>
+  <path d="M154,323H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="292" width="160" height="62" rx="6"/>
+  <text x="216" y="318" text-anchor="start">額に収めること</text>
+  <text x="216" y="336" text-anchor="start">だけが理由でないか</text>
+  <rect class="own" x="24" y="378" width="130" height="62" rx="6"/>
+  <text class="b" x="34" y="404" text-anchor="start">設計図書・協議</text>
+  <text class="m" x="34" y="424" text-anchor="start">添付の書類</text>
+  <path d="M154,409H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="378" width="160" height="62" rx="6"/>
+  <text x="216" y="404" text-anchor="start">工区ごとの条件の</text>
+  <text x="216" y="422" text-anchor="start">裏づけがあるか</text>
+  <text class="m" x="24" y="466" text-anchor="start">この記事の自作の例。団体の様式ではない</text>
+  <text class="m" x="24" y="484" text-anchor="start">欄の名前と順は、自分の団体の様式で確かめる</text>
+</svg>

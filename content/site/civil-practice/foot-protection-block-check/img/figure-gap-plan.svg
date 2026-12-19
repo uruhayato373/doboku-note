@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="根固ブロックの割付平面図。護岸前面と最初のブロックの間に0.6mの間隙があり、間詰工が必要な範囲として示している。">
+<!-- authored 2026-12-18 doboku-note 自作。根固ブロックの割付平面図で、護岸前面から最初のブロックまでの間隙を読む。数値は自作の例（実在の工事の図ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .e { text-anchor: end; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="8,0 0,3.5 8,7" fill="#222"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="24" width="380" height="316" rx="8"/>
+  <rect class="sf" x="30" y="60" width="50" height="250"/>
+  <text class="b c" x="55" y="190">護岸</text>
+  <text class="m c" x="55" y="206">前面</text>
+  <rect class="dng" x="80" y="60" width="40" height="250"/>
+  <g class="brand">
+    <rect x="120" y="60" width="75" height="60"/><rect x="195" y="60" width="75" height="60"/>
+    <rect x="120" y="120" width="75" height="60"/><rect x="195" y="120" width="75" height="60"/>
+    <rect x="120" y="180" width="75" height="60"/><rect x="195" y="180" width="75" height="60"/>
+    <rect x="120" y="240" width="75" height="60"/><rect x="195" y="240" width="75" height="60"/>
+  </g>
+  <text class="b c" x="157" y="94">根固ブロック</text>
+  <text class="m c" x="157" y="110">1列 1.5m</text>
+  <path class="dim" d="M81,320H119" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b" x="30" y="334">間隙 0.6m</text>
+  <text class="m" x="290" y="146">上流</text>
+  <path class="dim" d="M300,200V160" marker-end="url(#a)"/>
+  <text class="m" x="290" y="286">下流</text>
+  <path class="dim" d="M300,230V270" marker-end="url(#a)"/>
+  <rect class="dng" x="276" y="40" width="14" height="8"/>
+  <text class="m" x="296" y="48">間詰工が要る範囲</text>
+  <rect class="brand" x="10" y="352" width="380" height="64" rx="8"/>
+  <text class="t12 b c" x="200" y="376">割付図で読む値</text>
+  <text class="t12 c" x="200" y="398">護岸前面から最初のブロックまでの最大寸法</text>
+  <rect class="warn" x="10" y="428" width="380" height="64" rx="8"/>
+  <text class="t12 b c" x="200" y="452">寸法が出たら、図書の間詰工を探す</text>
+  <text class="t12 c" x="200" y="474">無い・材料が現地土砂のときは設計者へ戻す</text>
+</svg>

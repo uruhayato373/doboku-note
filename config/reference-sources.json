@@ -2544,7 +2544,8 @@
       "title": "公共工事標準請負契約約款",
       "class": "external-primary",
       "origin": {
-        "kind": "none"
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001499463.pdf"
       },
       "aliases": {
         "公共工事標準請負契約約款": "standard-contract-terms"
@@ -4514,7 +4515,8 @@
         "会計検査院法第25条": "board-of-audit-act#第25条",
         "会計検査院法第26条": "board-of-audit-act#第26条",
         "会計検査院法第29条": "board-of-audit-act#第29条",
-        "会計検査院法第34条": "board-of-audit-act#第34条"
+        "会計検査院法第34条": "board-of-audit-act#第34条",
+        "会計検査院法第36条": "board-of-audit-act#第36条"
       },
       "egov": {
         "lawId": "322AC0000000073"
@@ -9912,6 +9914,1249 @@
       "origin": {
         "kind": "external",
         "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0372-0.htm"
+      }
+    },
+    {
+      "id": "public-accounts-act",
+      "title": "会計法",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "会計法": "public-accounts-act"
+      },
+      "egov": {
+        "lawId": "322AC0000000035"
+      }
+    },
+    {
+      "id": "underdeveloped-regions-share-act",
+      "title": "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律": "underdeveloped-regions-share-act"
+      },
+      "egov": {
+        "lawId": "336AC0000000112"
+      }
+    },
+    {
+      "id": "underdeveloped-regions-share-act-order",
+      "title": "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令": "underdeveloped-regions-share-act-order"
+      },
+      "egov": {
+        "lawId": "336CO0000000258"
+      }
+    },
+    {
+      "id": "soumu-local-public-accounting-manual-2019",
+      "title": "統一的な基準による地方公会計マニュアル（令和元年8月改訂・総務省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000641075.pdf"
+      }
+    },
+    {
+      "id": "mof-audit-inquiry-reply-notice-1969",
+      "title": "会計検査の受検報告及び質問又は照会に対する回答の取扱いについて（昭和44年4月21日蔵理第1713号・財務省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mof.go.jp/about_mof/act/kokuji_tsuutatsu/tsuutatsu/TU-19690421-1713-14.html"
+      }
+    },
+    {
+      "id": "mlit-technical-inspection-standard-2006",
+      "title": "地方整備局土木工事技術検査基準（案）（平成18年3月31日国官技第283号・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/sekisan/sekou/pdf/180331-2.pdf"
+      }
+    },
+    {
+      "id": "mlit-technical-inspection-guideline-2006",
+      "title": "地方整備局工事技術検査要領（平成18年3月31日国官技第282号・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/sekisan/sekou/pdf/180331-1.pdf"
+      }
+    },
+    {
+      "id": "mlit-partial-completion-inspection-standard-2023",
+      "title": "既済部分検査技術基準（案）（令和5年4月1日以降の入札書提出期限日の工事に適用・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001596266.pdf"
+      }
+    },
+    {
+      "id": "mlit-ict-works-guideline-until-2026-03",
+      "title": "ICT活用工事 実施要領・積算要領（令和8年3月31日まで適用・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001991757.pdf"
+      }
+    },
+    {
+      "id": "mlit-ict-works-guideline-until-2024-03",
+      "title": "ICT活用工事 実施要領・積算要領（令和6年3月31日まで適用・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001736010.pdf"
+      }
+    },
+    {
+      "id": "kitakyushu-interim-technical-inspection-guideline-2025",
+      "title": "北九州市請負工事 中間技術検査実施要領（令和7年10月1日改正・北九州市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kitakyushu.lg.jp/files/000736529.pdf"
+      }
+    },
+    {
+      "id": "hachinohe-works-inspection-guideline",
+      "title": "八戸市工事検査実施要綱（八戸市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.hachinohe.aomori.jp/material/files/group/20/61617115.pdf"
+      }
+    },
+    {
+      "id": "chiba-works-inspection-guideline-2024",
+      "title": "千葉市請負工事検査要綱（令和6年4月1日施行の改正を含む版・千葉市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.chiba.jp/kensetsu/doboku/gijutsukanri/documents/kensayokor60401.pdf"
+      }
+    },
+    {
+      "id": "mlit-photo-management-standard-2026",
+      "title": "写真管理基準（案）令和8年3月（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001990189.pdf"
+      }
+    },
+    {
+      "id": "mlit-subsidy-grant-rules",
+      "title": "国土交通省所管補助金等交付規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "国土交通省所管補助金等交付規則": "mlit-subsidy-grant-rules"
+      },
+      "egov": {
+        "lawId": "412M50004002009"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h21-0576",
+      "title": "平成21年度決算検査報告 国庫補助対象事業費の算定が適切でなかったもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h21/2009-h21-0576-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r06-0033",
+      "title": "令和6年度決算検査報告 地域就職氷河期世代支援加速化交付金により実施した事業の交付対象事業費に対象とならない費用を含めていたもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0033-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h29-0445",
+      "title": "平成29年度決算検査報告 サービス付き高齢者向け住宅整備事業において、交付決定前に事業に着手していて補助の対象とならないもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0445-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h28-0429",
+      "title": "平成28年度決算検査報告 支払っていない工事費を補助対象事業費に含めて実績報告書を提出するなどしていて、補助対象事業費の算定が適切でなかったもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0429-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r05-0375",
+      "title": "令和5年度決算検査報告 都市公園用地について承認を受けずに財産処分を行い、使用料に係る国庫納付を行っていなかったもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0375-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r04-0374",
+      "title": "令和4年度決算検査報告 都市計画道路用地について承認を受けずに財産処分を行い、使用料に係る国庫納付を行っていなかったもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0374-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h24-0732",
+      "title": "平成24年度決算検査報告 鉄道施設の建設工事等に係る借地料の積算に当たり、近傍において取得した土地の取引価格を用いる際に地価の変動を適切に反映させたり、公租公課相当額を重複して計上しない…（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h24/2012-h24-0732-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h24-0503-1",
+      "title": "平成24年度決算検査報告 補助事業で取得した施設の一部を補助の目的外に使用していたもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h24/2012-h24-0503-1.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h24-0489-1",
+      "title": "平成24年度決算検査報告 建物の移転に係る補償費の算定が適切でなかったもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h24/2012-h24-0489-1.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h24-0371",
+      "title": "平成24年度決算検査報告 国庫補助金の交付決定前に事業を実施するなどしていて補助の対象とならないもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h24/2012-h24-0371-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h21-0640",
+      "title": "平成21年度決算検査報告 補助事業で取得した下水道用地について、必要性の見直しが適時適切に行われ、その活用が図られるよう意見を表示し、並びに今後の取得が適時適切に行われるよう、また、財産…（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h21/2009-h21-0640-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h21-0558",
+      "title": "平成21年度決算検査報告 地下駅火災対策施設整備事業が年度内に完了していて繰越事由がないのに、明許繰越の事由に当たるとして予算の残額を繰り越し使用していて、会計法令に違背しているもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h21/2009-h21-0558-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h20-0481",
+      "title": "平成20年度決算検査報告 河川工事に伴い鉄道事業者に委託する鉄道工事において、支払を適切に行うため、出来高を的確に把握することができるよう是正改善の処置を求めたもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h20/2008-h20-0481-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h20-0452",
+      "title": "平成20年度決算検査報告 出来高検査を適切に行わなかったため、補助金を過大に受給しているもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h20/2008-h20-0452-0.htm"
+      }
+    },
+    {
+      "id": "local-autonomy-act-rules",
+      "title": "地方自治法施行規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "地方自治法施行規則": "local-autonomy-act-rules"
+      },
+      "egov": {
+        "lawId": "322M40000008029"
+      }
+    },
+    {
+      "id": "subsidy-execution-act-order",
+      "title": "補助金等に係る予算の執行の適正化に関する法律施行令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "補助金等に係る予算の執行の適正化に関する法律施行令": "subsidy-execution-act-order"
+      },
+      "egov": {
+        "lawId": "330CO0000000255"
+      }
+    },
+    {
+      "id": "public-finance-act",
+      "title": "財政法",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "財政法": "public-finance-act"
+      },
+      "egov": {
+        "lawId": "322AC0000000034"
+      }
+    },
+    {
+      "id": "mlit-residual-land-works-compensation-guideline",
+      "title": "残地工事費補償実施要領（公共用地の取得に伴う損失補償基準細則 別記4、国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001206722.pdf"
+      }
+    },
+    {
+      "id": "mlit-shakaishihon-grant-settlement-property-guideline",
+      "title": "社会資本整備総合交付金事業の実績報告書、残存物件等の取扱い、額の確定及び財産処分承認基準等要領（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/page/content/001736661.pdf"
+      }
+    },
+    {
+      "id": "mlit-city-bureau-property-disposal-standard",
+      "title": "都市局所管補助事業等に係る財産処分承認基準について（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/about/content/001898001.pdf"
+      }
+    },
+    {
+      "id": "mlit-road-bureau-property-disposal-standard",
+      "title": "道路局所管補助事業等に係る財産処分承認基準について（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/000040230.pdf"
+      }
+    },
+    {
+      "id": "mlit-property-disposal-standards-page",
+      "title": "国土交通省所管補助事業等に係る財産処分承認基準について（局別の一覧、国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/about/kanbo05_hy_000009.html"
+      }
+    },
+    {
+      "id": "mlit-shakaishihon-grant-application-guideline-2026",
+      "title": "社会資本整備総合交付金交付申請等要領（国土交通省、令和8年4月7日最終改正）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/page/content/001996130.pdf"
+      }
+    },
+    {
+      "id": "mlit-disaster-restoration-admin-guideline",
+      "title": "公共土木施設災害復旧事業費国庫負担法事務取扱要綱（昭和31年12月10日 発河第114号・建設事務次官通達）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/064/78000421/78000421.html"
+      }
+    },
+    {
+      "id": "nagano-pref-disaster-restoration-manual-2018",
+      "title": "土木技術管理 第12編 災害復旧事業（平成30年・長野県建設部）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.nagano.lg.jp/gijukan/infra/kensetsu/gijutsu/documents/12-1.pdf"
+      }
+    },
+    {
+      "id": "mlit-disaster-restoration-lecture-2024-basics",
+      "title": "令和6年度出前講座 わかりやすい災害復旧事業（国土交通省 水管理・国土保全局 防災課）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/river/content/001850383.pdf"
+      }
+    },
+    {
+      "id": "mlit-disaster-restoration-lecture-2024-improvement",
+      "title": "令和6年度出前講座 改良復旧事業について（国土交通省 水管理・国土保全局 防災課）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/river/content/001850387.pdf"
+      }
+    },
+    {
+      "id": "mlit-disaster-restoration-digital-guide-2025",
+      "title": "災害復旧事業におけるデジタル技術活用の手引き（令和7年3月・国土交通省 水管理・国土保全局）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/river/content/001879343.pdf"
+      }
+    },
+    {
+      "id": "shimane-pref-disaster-assessment-rules-2024",
+      "title": "災害査定における島根県統一事項（公共土木施設）令和6年5月（島根県土木部）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shimane.lg.jp/infra/kouji/kouji_info/sekisan/saigai/saigai.data/0605_saigaisatei_touitujikou.pdf"
+      }
+    },
+    {
+      "id": "shimane-pref-disaster-assessment-rules-2025",
+      "title": "災害査定における島根県統一事項（公共土木施設）令和7年4月（島根県土木部）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shimane.lg.jp/infra/kouji/kouji_info/sekisan/saigai/saigai.data/0704_saigaisatei_touitujikou.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s26-0289",
+      "title": "昭和26年度決算検査報告 災害復旧工事に対する国庫負担金の経理当を得ないもの（会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s26/1951-s26-0289-0.htm"
+      }
+    },
+    {
+      "id": "mlit-disaster-adoption-principles-2015",
+      "title": "災害採択の基本原則について（国土交通省防災課・2015年5月の講習会資料・全国防災協会の掲載）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.zenkokubousai.or.jp/download/09saigaisaitaku.pdf"
+      }
+    },
+    {
+      "id": "gsi-aerial-photo-viewing-service",
+      "title": "国土画像情報の閲覧サービスについて（国土地理院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/johofukyu/kani_ortho_1.html"
+      }
+    },
+    {
+      "id": "mlit-water-supply-disaster-assessment-cases-2024",
+      "title": "水道施設の災害査定事例集（令和6年災害・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/river/content/001865360.pdf"
+      }
+    },
+    {
+      "id": "mlit-disaster-design-change-consultation-operation",
+      "title": "災害復旧事業における設計変更協議の簡素化の運用について（国土交通省防災課）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/hourei_tsutatsu/bousai/saigai/hukkyuu/unyou.pdf"
+      }
+    },
+    {
+      "id": "mlit-disaster-restoration-completion-approval-notice",
+      "title": "公共土木施設災害復旧事業成功認定の取扱いについて（昭和49年12月24日 河防発第159号）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/064/78000428/78000428.html"
+      }
+    },
+    {
+      "id": "mlit-large-disaster-assessment-policy-explanation-2024",
+      "title": "「大規模災害時における公共土木施設災害復旧事業査定方針」解説（令和6年5月改定・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/river/content/001866127.pdf"
+      }
+    },
+    {
+      "id": "mlit-kawabou-reference-rainfall",
+      "title": "川の防災情報 用語の解説「雨量」（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://city.river.go.jp/kawabou/reference/index08.html"
+      }
+    },
+    {
+      "id": "mlit-kawabou-reference-radar-rainfall",
+      "title": "川の防災情報 用語の解説「レーダ雨量」（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://city.river.go.jp/kawabou/reference/index09.html"
+      }
+    },
+    {
+      "id": "mlit-flood-fighting-plan-guide-municipal-2026",
+      "title": "水防計画作成の手引き（水防管理団体版）令和8年5月（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/pdf/suibou_26_03.pdf"
+      }
+    },
+    {
+      "id": "mlit-timeline-guideline-2016",
+      "title": "タイムライン（防災行動計画）策定・活用指針（初版）平成28年8月（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/bousai/timeline/pdf/timeline_shishin.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-types-example-itabashi",
+      "title": "監査の種類と根拠（板橋区監査委員の公開ページ・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.itabashi.tokyo.jp/kusei/kansa/shurui/1010296.html"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-kyoto-798",
+      "title": "工事監査の結果の公表（京都市監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kyoto.lg.jp/kansa/cmsfiles/contents/0000118/118614/798.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-naha-2026",
+      "title": "工事監査の結果の公表（那覇市監査委員・2026年2月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/004/655/20260202_koujikansa.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-akita",
+      "title": "工事監査の公開ページ（秋田市監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.akita.lg.jp/shisei/kansa/1009724/1010026/1008249.html"
+      }
+    },
+    {
+      "id": "soumu-audit-standard-draft-guide",
+      "title": "監査基準（案）の解説及び実施要領（総務省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000612917.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-measures-example-kitakyushu",
+      "title": "監査結果に基づく措置の公表（北九州市監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kitakyushu.lg.jp/files/001237995.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-measures-example-kawasaki-r7",
+      "title": "工事監査の結果に基づく措置の公表（川崎市監査委員・令和7年・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/920/cmsfiles/contents/0000045/45490/r7-1koujisoti.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-measures-example-kyoto-831",
+      "title": "監査結果に基づく措置の公表（京都市監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kyoto.lg.jp/kansa/cmsfiles/contents/0000118/118614/831.pdf"
+      }
+    },
+    {
+      "id": "prefectural-audit-measures-example-shizuoka-2025",
+      "title": "監査結果に基づく措置の公表（静岡県監査委員・2025年2月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/064/905/kansasochi250212.pdf"
+      }
+    },
+    {
+      "id": "bidding-fairness-guideline-2024-soumu",
+      "title": "公共工事の入札及び契約の適正化を図るための措置に関する指針（令和6年12月13日閣議決定・総務省掲載）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000982315.pdf"
+      }
+    },
+    {
+      "id": "soumu-notice-r8-217-sme-contract-policy",
+      "title": "中小企業者に関する国等の契約の基本方針への対応について（総行行第217号・令和8年4月21日・総務省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/001072751.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-example-yamaguchi-94340",
+      "title": "監査結果の公表（山口市監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.yamaguchi.lg.jp/uploaded/attachment/94340.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-example-shizuoka-city-r7-admin",
+      "title": "行政監査の結果の要点（静岡市監査委員・令和7年・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.shizuoka.lg.jp/documents/53594/r7point_gyouseikansa.pdf"
+      }
+    },
+    {
+      "id": "bidding-fairness-guideline-2024-mlit",
+      "title": "公共工事の入札及び契約の適正化を図るための措置に関する指針（令和6年12月13日閣議決定・国土交通省掲載）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/report/press/content/001851693.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-example-kyoto-r0803-129",
+      "title": "監査結果の公表（京都市公報・令和8年3月31日・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www2.city.kyoto.lg.jp/somu/bunsyo/kouhou/r0803/0331/0331_129.pdf"
+      }
+    },
+    {
+      "id": "mlit-labor-unit-price-special-measure-notice-shimane-copy",
+      "title": "公共工事設計労務単価等の特例措置の通知（国不入企第30号・島根県掲載の写し）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shimane.lg.jp/admin/bid/seido/seido_doboku/25tokureisochi.data/tuchi_gyoumuitakutouroumutanka_tokureisochi.pdf"
+      }
+    },
+    {
+      "id": "saitama-pref-design-unit-price-handling-2023",
+      "title": "土木工事の積算に用いる設計単価等の取扱いについて（埼玉県・令和5年9月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.saitama.lg.jp/documents/32348/r0509_sekkeitankanotoriatukai.pdf"
+      }
+    },
+    {
+      "id": "niigata-pref-unit-price-from-price-survey",
+      "title": "物価資料による設計単価の決定方法（新潟県・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/78661.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-naha-2022",
+      "title": "工事監査の結果の公表（那覇市監査委員・2022年2月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/004/655/20220201koji.pdf"
+      }
+    },
+    {
+      "id": "mlit-site-organization-ledger-checklist",
+      "title": "施工体制台帳等のチェックリスト（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001067897.pdf"
+      }
+    },
+    {
+      "id": "mlit-site-organization-ledger-notice-2022",
+      "title": "施工体制台帳の作成等について（通知）令和4年12月28日（国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001581333.pdf"
+      }
+    },
+    {
+      "id": "kagoshima-pref-site-organization-notice-2021",
+      "title": "施工体制台帳に関する県の土木部の通知（鹿児島県・2021年3月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "http://www.pref.kagoshima.jp/ah01/infra/tochi-kensetu/kensetu/documents/11054_20210310105743-1.pdf"
+      }
+    },
+    {
+      "id": "mlit-regional-bureau-supervision-inspection-procedure",
+      "title": "地方整備局請負工事監督検査事務処理要領（令和3年3月31日最終改正・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/page/content/001619005.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-toba-r07",
+      "title": "工事監査の結果の公表（鳥羽市監査委員・令和7年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.toba.mie.jp/material/files/group/75/R07kouzi.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-measures-example-toyota-r0805",
+      "title": "監査結果に基づく措置状況の通知（豊田市・令和8年5月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/004/770/r080511/02.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h24-courts-accounting",
+      "title": "裁判所における会計経理等に関する会計検査の結果について（会計検査院・平成25年9月）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h24/YOUSEI1/2012-h24-Y1022-0.htm"
+      }
+    },
+    {
+      "id": "tokyo-metro-document-management-rule",
+      "title": "東京都文書管理規則（団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00000187.html"
+      }
+    },
+    {
+      "id": "municipal-audit-example-yokohama-2018",
+      "title": "監査結果の公表（横浜市監査委員・2018年10月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/kansa/kekka/kekka-zai.files/0001_20181009.pdf"
+      }
+    },
+    {
+      "id": "prefectural-audit-example-gifu-444602",
+      "title": "監査結果の公表（岐阜県監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/444602.pdf"
+      }
+    },
+    {
+      "id": "municipal-audit-example-yokohama-2023",
+      "title": "監査結果の公表（横浜市監査委員・2023年3月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.yokohama.lg.jp/city-info/gyosei-kansa/kansa/kekka/kekka-tei.files/20230313_01.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-kobe-h22",
+      "title": "工事監査の結果の公表（神戸市監査委員・平成22年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kobe.lg.jp/documents/44971/2010-1-kouji22-2.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-kobe-h23",
+      "title": "工事監査の結果の公表（神戸市監査委員・平成23年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kobe.lg.jp/documents/44975/40-2012-0319-kouji23-2.pdf"
+      }
+    },
+    {
+      "id": "soumu-notice-h31-110-audit-standard-copy",
+      "title": "監査基準（案）等の通知（総行行第110号・平成31年3月29日・全国市議会議長会掲載の写し）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gichokai.gr.jp/attach/b11/h31_kansatuuti.pdf"
+      }
+    },
+    {
+      "id": "soumu-internal-control-guideline-2024",
+      "title": "地方公共団体における内部統制制度の導入・実施ガイドライン（令和6年3月改定・総務省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000944071.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-miyazaki",
+      "title": "工事監査の結果の公表（宮崎市監査委員・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.miyazaki.miyazaki.jp/fs/7/8/6/1/3/3/_/786133.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-shizuoka-city-r6",
+      "title": "工事監査の結果の公表（静岡市監査委員・令和6年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.shizuoka.lg.jp/documents/53594/r6koujikansakekka.pdf"
+      }
+    },
+    {
+      "id": "municipal-works-audit-example-koka-r3",
+      "title": "工事監査の結果の公表（甲賀市監査委員・令和3年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.koka.lg.jp/secure/28293/R3kouji.pdf"
+      }
+    },
+    {
+      "id": "payment-delay-prevention-act",
+      "title": "政府契約の支払遅延防止等に関する法律",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "政府契約の支払遅延防止等に関する法律": "payment-delay-prevention-act"
+      },
+      "egov": {
+        "lawId": "324AC1000000256"
+      }
+    },
+    {
+      "id": "public-records-management-act",
+      "title": "公文書等の管理に関する法律",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "公文書等の管理に関する法律": "public-records-management-act"
+      },
+      "egov": {
+        "lawId": "421AC0000000066"
+      }
+    },
+    {
+      "id": "public-works-bidding-fairness-act-order",
+      "title": "公共工事の入札及び契約の適正化の促進に関する法律施行令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "公共工事の入札及び契約の適正化の促進に関する法律施行令": "public-works-bidding-fairness-act-order"
+      },
+      "egov": {
+        "lawId": "413CO0000000034"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s54-subsidy-design-quantity",
+      "title": "昭和54年度決算検査報告 不当事項（公共事業関係補助事業の設計数量の過大・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s54/1979-s54-0117-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s53-subsidy-design-quantity",
+      "title": "昭和53年度決算検査報告 不当事項（公共事業関係補助事業の設計数量の過大・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s53/1978-s53-0139-0.htm"
+      }
+    },
+    {
+      "id": "qsr-civil-design-manual-common-2019",
+      "title": "土木工事設計要領 第Ⅰ編 共通編（令和元年7月・九州地方整備局）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.qsr.mlit.go.jp/content/900006085.pdf"
+      }
+    },
+    {
+      "id": "okayama-pref-estimation-standard-reference-2025",
+      "title": "土木工事標準積算基準書 参考資料編（岡山県・令和7年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.okayama.jp/uploaded/attachment/399356.pdf"
+      }
+    },
+    {
+      "id": "hiroshima-city-estimation-standard-reference-2024",
+      "title": "土木工事標準積算基準書 参考資料編（広島市・令和6年8月・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/012/450/246743.pdf"
+      }
+    },
+    {
+      "id": "osaka-city-waterworks-estimation-temporary-works",
+      "title": "積算基準 第7章 仮設工（大阪市水道局・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.osaka.lg.jp/suido/cmsfiles/contents/0000677/677940/R805-2-7.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s56-maff-scaffold-cost",
+      "title": "昭和56年度決算検査報告 農林水産省 不当事項（頭首工の仮設足場費・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s56/1981-s56-0063-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r02-mod-suspension-cost",
+      "title": "令和2年度決算検査報告 防衛省 処置済事項（工事の一時中止に伴う増加費用等の積算・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0347-1.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r04-soil-destination-design",
+      "title": "令和4年度決算検査報告 不当事項（建設発生土の搬出先の決定に係る設計・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0363-0.htm"
+      }
+    },
+    {
+      "id": "nilim-package-unit-price-table-2025",
+      "title": "令和7年度 施工パッケージ型積算方式標準単価表（国土技術政策総合研究所）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nilim.go.jp/lab/pbg/theme/theme2/sekop/20250319_sekoptanka0704.pdf"
+      }
+    },
+    {
+      "id": "fukushima-pref-estimation-standard-2025",
+      "title": "土木工事標準積算基準書（福島県・令和7年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/747873.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r01-mod-surplus-soil-cost",
+      "title": "令和元年度決算検査報告 不当事項（残土の処理に係る工事費の積算・防衛省所管・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0375-0.htm"
+      }
+    },
+    {
+      "id": "mlit-construction-soil-utilization-cases-2024",
+      "title": "建設発生土の利活用事例集（令和6年4月・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/sogoseisaku/region/recycle/d11pdf/recyclehou/sankou/kensetuhasseidojirei.pdf"
+      }
+    },
+    {
+      "id": "hkd-earthwork-estimation-example",
+      "title": "土工の積算例（北海道開発局）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.hkd.mlit.go.jp/ky/jg/gijyutu/u23dsn0000000e8k-att/u23dsn0000000ec0.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-h02-purchased-soil-vs-surplus-soil",
+      "title": "平成2年度決算検査報告 不当事項（購入土に代えて発生土を流用する設計・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h02/1990-h02-0299-9.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r03-soil-inter-project-use",
+      "title": "令和3年度決算検査報告 処置済事項（建設発生土の工事間利用・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0337-0.htm"
+      }
+    },
+    {
+      "id": "soumu-construction-soil-survey-followup-2024",
+      "title": "建設残土対策に関する実態調査の勧告に対する改善措置状況（2回目のフォローアップ）の概要（令和6年5月10日・総務省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/000945704.pdf"
+      }
+    },
+    {
+      "id": "hiroshima-pref-estimation-standard-2014",
+      "title": "土木工事標準積算基準書（広島県・平成26年度・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://chotatsu.pref.hiroshima.lg.jp/estimate/file/re20150406011.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r06-advance-payment-offset",
+      "title": "令和6年度決算検査報告 不当事項(169)（出来高金額と前払金・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0237-1.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r02-advance-payment-next-year",
+      "title": "令和2年度決算検査報告 不当事項(90)（翌年度分の前払金と交付対象事業費・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0188-0.htm"
+      }
+    },
+    {
+      "id": "mlit-overall-slide-manual-2013",
+      "title": "工事請負契約書第25条第1項〜第4項（全体スライド条項）運用マニュアル（暫定版・平成25年9月・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001572728.pdf"
+      }
+    },
+    {
+      "id": "urayasu-city-overall-slide-operation-standard-2021",
+      "title": "全体スライド条項の運用基準（浦安市・令和3年4月施行・団体の例）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/005/061/2021_zentai_slide.pdf"
+      }
+    },
+    {
+      "id": "thr-forms-collection-2008-reference",
+      "title": "様式集（東北地方整備局掲載の平成20年度参考版・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.thr.mlit.go.jp/bumon/b00097/k00910/kyoutuu/H20sankou/02sankou.pdf"
+      }
+    },
+    {
+      "id": "construction-byproduct-recycled-resource-use-ordinance",
+      "title": "建設業に属する事業を行う者の指定副産物に係る再生資源の利用の促進に関する判断の基準となるべき事項を定める省令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "aliases": {
+        "建設業に属する事業を行う者の指定副産物に係る再生資源の利用の促進に関する判断の基準となるべき事項を定める省令": "construction-byproduct-recycled-resource-use-ordinance"
+      },
+      "egov": {
+        "lawId": "403M50004000020"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s25-issued-material-leftover",
+      "title": "昭和25年度決算検査報告 不当事項（官給資材の残材の処置・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s25/1950-s25-0040-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s26-issued-material-recovery",
+      "title": "昭和26年度決算検査報告 不当事項（官給材料の残材の回収・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s26/1951-s26-0050-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s38-supplied-concrete-acceptance",
+      "title": "昭和38年度決算検査報告 不当事項（支給した生コンクリートの検収数量・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s38/1963-s38-0187-0.htm"
+      }
+    },
+    {
+      "id": "mlit-public-disaster-prevention-outline-civil-comparison-2019",
+      "title": "建設工事公衆災害防止対策要綱（土木工事編）新旧対比表（令和元年9月・国土交通省）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001304737.pdf"
+      }
+    },
+    {
+      "id": "ktr-condition-disclosure-guide-2019",
+      "title": "土木工事条件明示の手引き（案）（令和元年9月・関東地方整備局）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000697186.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r07-sluice-dewatering",
+      "title": "令和7年度決算検査報告 不当事項（樋門補修工事に係る水替工の設計及び施工・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jbaudit.go.jp/report/new/all/pdf/fy07_04_13_19.pdf"
+      }
+    },
+    {
+      "id": "mlit-direct-works-construction-period-guideline-2026",
+      "title": "直轄土木工事における適正な工期設定指針（令和8年3月・国土交通省大臣官房技術調査課）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001986330.pdf"
+      }
+    },
+    {
+      "id": "chuken-construction-period-standard-2024",
+      "title": "工期に関する基準（令和2年7月20日決定・令和6年3月27日最終改定・中央建設業審議会）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001735066.pdf"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s28-hard-rock-quantity-no-reduction",
+      "title": "昭和28年度決算検査報告 不当事項（建設省・直轄工事費の積算。硬岩と土石の掘さく量・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s28/1953-s28-0303-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s28-soft-hard-rock-estimate",
+      "title": "昭和28年度決算検査報告 不当事項（農林省・直轄工事費の積算。軟岩と硬岩の掘さく量・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s28/1953-s28-0163-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-s51-rock-excavation-rate",
+      "title": "昭和51年度決算検査報告 不当事項（建設省・補助事業。岩石掘削の歩掛・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/s51/1976-s51-0157-0.htm"
+      }
+    },
+    {
+      "id": "board-of-audit-report-r03-suspension-small-machine-cost",
+      "title": "令和3年度決算検査報告 不当事項（工事の一時中止に伴う増加費用の小型機械等の損料等・会計検査院）",
+      "class": "government-publication",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0424-0.htm"
       }
     }
   ]

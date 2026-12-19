@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="随意契約の決裁で確かめる欄と、その根拠の条文・団体の規程の対応表。欄の名前は自作の例で、団体の様式ではない">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .l { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .r { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .own { fill: #f5f5f5; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <text class="b" x="24" y="20" text-anchor="start">決裁の記録の欄（自作の例）</text>
+  <text class="b" x="206" y="20" text-anchor="start">確かめる根拠</text>
+  <rect class="l" x="24" y="40" width="130" height="52" rx="6"/>
+  <text class="b" x="34" y="71" text-anchor="start">契約方法</text>
+  <path d="M154,66H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="40" width="160" height="52" rx="6"/>
+  <text x="216" y="62" text-anchor="start">地方自治法</text>
+  <text x="216" y="80" text-anchor="start">第234条第2項</text>
+  <rect class="l" x="24" y="104" width="130" height="52" rx="6"/>
+  <text class="b" x="34" y="135" text-anchor="start">該当する号</text>
+  <path d="M154,130H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="104" width="160" height="52" rx="6"/>
+  <text x="216" y="126" text-anchor="start">施行令第167条の</text>
+  <text x="216" y="144" text-anchor="start">2第1項の各号</text>
+  <rect class="own" x="24" y="168" width="130" height="52" rx="6"/>
+  <text class="b" x="34" y="199" text-anchor="start">第1号の額</text>
+  <path d="M154,194H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="own" x="206" y="168" width="160" height="52" rx="6"/>
+  <text x="216" y="190" text-anchor="start">規則で定める額</text>
+  <text x="216" y="208" text-anchor="start">（団体の規程）</text>
+  <rect class="l" x="24" y="232" width="130" height="52" rx="6"/>
+  <text class="b" x="34" y="263" text-anchor="start">号の事実の記載</text>
+  <path d="M154,258H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="232" width="160" height="52" rx="6"/>
+  <text x="216" y="254" text-anchor="start">号の要件に合う</text>
+  <text x="216" y="272" text-anchor="start">事実を追えるか</text>
+  <rect class="own" x="24" y="296" width="130" height="52" rx="6"/>
+  <text class="b" x="34" y="318" text-anchor="start">見積依頼先と</text>
+  <text class="b" x="34" y="336" text-anchor="start">選定の経過</text>
+  <path d="M154,322H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="own" x="206" y="296" width="160" height="52" rx="6"/>
+  <text x="216" y="318" text-anchor="start">法令に定めなし</text>
+  <text x="216" y="336" text-anchor="start">（団体の規程）</text>
+  <rect class="l" x="24" y="360" width="130" height="52" rx="6"/>
+  <text class="b" x="34" y="391" text-anchor="start">公表の要否</text>
+  <path d="M154,386H202" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="206" y="360" width="160" height="52" rx="6"/>
+  <text x="216" y="382" text-anchor="start">適正化法施行令</text>
+  <text x="216" y="400" text-anchor="start">第7条第2項第10号</text>
+  <text class="m" x="24" y="444" text-anchor="start">実線の欄は条文で決まり、破線の欄は団体の規程で確かめる</text>
+  <text class="m" x="24" y="462" text-anchor="start">この記事の自作の例。団体の様式ではない</text>
+  <text class="m" x="24" y="480" text-anchor="start">公表の対象は予定価格が400万円を超える工事</text>
+</svg>

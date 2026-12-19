@@ -1,0 +1,38 @@
+<!-- authored 2026-12-18 doboku-note 自作。大型土のうの費目ごとに、土量をどの状態で数えるかを対応させる。数値は基準の標準値で、実在の工事の図ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="大型土のうの数量は袋、仮置き場はほぐした状態、運搬と残土処分は地山、購入土は単価の条件の状態で数える対応表。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ln { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="14" width="14" height="14" rx="3"/><text x="30" y="26">袋で数える</text>
+  <rect class="warn" x="112" y="14" width="14" height="14" rx="3"/><text x="132" y="26">ほぐしで数える</text>
+  <rect class="pos" x="250" y="14" width="14" height="14" rx="3"/><text x="270" y="26">地山で数える</text>
+  <text class="m" x="10" y="52">費目</text><text class="m" x="196" y="52">数える状態</text>
+  <rect class="sf" x="10" y="60" width="170" height="52" rx="6"/><text class="t12 b" x="20" y="90">大型土のうの数量</text>
+  <rect class="brand" x="190" y="60" width="200" height="52" rx="6"/><text class="t12 c" x="290" y="82">袋</text><text class="c" x="290" y="100">1袋はほぐし1m³が標準</text>
+  <rect class="sf" x="10" y="122" width="170" height="52" rx="6"/><text class="t12 b" x="20" y="152">仮置き場の広さ</text>
+  <rect class="warn" x="190" y="122" width="200" height="52" rx="6"/><text class="t12 c" x="290" y="144">ほぐし</text><text class="c" x="290" y="162">120袋なら120m³分</text>
+  <rect class="sf" x="10" y="184" width="170" height="52" rx="6"/><text class="t12 b" x="20" y="214">運搬の土量</text>
+  <rect class="pos" x="190" y="184" width="200" height="52" rx="6"/><text class="t12 c" x="290" y="206">地山</text><text class="c" x="290" y="224">ほぐし ÷ 1.20 に直す</text>
+  <rect class="sf" x="10" y="246" width="170" height="52" rx="6"/><text class="t12 b" x="20" y="276">撤去の残土処分</text>
+  <rect class="pos" x="190" y="246" width="200" height="52" rx="6"/><text class="t12 c" x="290" y="268">地山</text><text class="c" x="290" y="286">運搬と同じく直す</text>
+  <rect class="sf" x="10" y="308" width="170" height="52" rx="6"/><text class="t12 b" x="20" y="338">購入土</text>
+  <rect class="sf" x="190" y="308" width="200" height="52" rx="6"/><text class="t12 c" x="290" y="330">単価の条件の状態</text><text class="c" x="290" y="348">ほぐし条件か地山条件か</text>
+  <rect class="sf" x="10" y="370" width="170" height="52" rx="6"/><text class="t12 b" x="20" y="400">小型の土のう</text>
+  <rect class="pos" x="190" y="370" width="200" height="52" rx="6"/><text class="t12 c" x="290" y="392">地山</text><text class="c" x="290" y="410">大型とは逆の扱い</text>
+  <rect class="dng" x="10" y="436" width="380" height="54" rx="8"/>
+  <text class="t12 c" x="200" y="459">ほぐしのまま運搬や残土処分に入れると</text>
+  <text class="t12 c" x="200" y="479">地山で数えた量より約 1.2 倍に過大になる</text>
+</svg>

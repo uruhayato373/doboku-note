@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="前払金・中間前払金・部分払・完成払の時間軸で、前払金だけ引く読み（4,000万円）と中間前払金も足す読み（2,400万円）を比べた図。">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .sf { fill: #ffffff; stroke: #555; stroke-width: 1.5; }
+      .dash { fill: #ffffff; stroke: #555; stroke-width: 1.5; stroke-dasharray: 5 3; }
+      .ln { stroke: #2e6da4; stroke-width: 2; }
+      .dot { fill: #2e6da4; stroke: #ffffff; stroke-width: 1.5; }
+  </style>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">支払履歴の時間軸（自作の例・架空の数値）</text>
+  <text class="m" x="24" y="36" text-anchor="start">請負代金額 10,000 万円、部分払は十分の九</text>
+  <line class="ln" x1="40" y1="60" x2="40" y2="440"/>
+
+  <circle class="dot" cx="40" cy="79" r="6"/>
+  <rect class="brand" x="62" y="48" width="304" height="62" rx="6"/>
+  <text class="t12 b" x="72" y="68" text-anchor="start">前払金（第35条第1項）</text>
+  <text x="72" y="86" text-anchor="start">10,000×4/10＝4,000 万円</text>
+  <text class="m" x="72" y="102" text-anchor="start">請求から14日以内に支払う</text>
+
+  <circle class="dot" cx="40" cy="155" r="6"/>
+  <rect class="brand" x="62" y="124" width="304" height="62" rx="6"/>
+  <text class="t12 b" x="72" y="144" text-anchor="start">中間前払金（第35条第4項）</text>
+  <text x="72" y="162" text-anchor="start">10,000×2/10＝2,000 万円</text>
+  <text class="m" x="72" y="178" text-anchor="start">請求から14日以内に支払う</text>
+
+  <circle class="dot" cx="40" cy="260" r="6"/>
+  <rect class="warn" x="62" y="200" width="304" height="186" rx="6"/>
+  <text class="t12 b" x="72" y="220" text-anchor="start">部分払 1回目（第38条）</text>
+  <text class="m" x="72" y="236" text-anchor="start">確認済みの請負代金相当額 8,000 万円</text>
+  <rect class="dash" x="72" y="246" width="284" height="52" rx="4"/>
+  <text class="b" x="82" y="264" text-anchor="start">読み1　前払金だけを引く</text>
+  <text x="82" y="284" text-anchor="start">8,000×(0.9−0.4)＝4,000 万円</text>
+  <rect class="sf" x="72" y="306" width="284" height="52" rx="4"/>
+  <text class="b" x="82" y="324" text-anchor="start">読み2　中間前払金も足して引く</text>
+  <text x="82" y="344" text-anchor="start">8,000×(0.9−0.6)＝2,400 万円</text>
+  <text class="m" x="72" y="376" text-anchor="start">按分：7,200−6,000×0.8＝2,400（読み2）</text>
+
+  <circle class="dot" cx="40" cy="437" r="6"/>
+  <rect class="brand" x="62" y="398" width="304" height="78" rx="6"/>
+  <text class="t12 b" x="72" y="416" text-anchor="start">完成払（第33条）</text>
+  <text x="72" y="432" text-anchor="start">読み2：10,000−(4,000+2,000+2,400)＝1,600</text>
+  <text x="72" y="448" text-anchor="start">読み1：既払が 10,000 で、残りは 0 万円</text>
+  <text class="m" x="72" y="464" text-anchor="start">出来高の8割で、請負代金額に届いてしまう</text>
+
+  <text class="m" x="24" y="492" text-anchor="start">破線の枠と実線の枠は、式の読み方の違い</text>
+</svg>

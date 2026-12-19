@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="結果の公表文書と措置の公表文書に載る項目を左右に並べた図。措置側の項目は型の例で自作">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect class="brand" x="24" y="16" width="168" height="34" rx="6"/>
+<text class="s b" text-anchor="middle" x="108" y="37">結果の公表文書</text>
+<rect class="pos" x="198" y="16" width="168" height="34" rx="6"/>
+<text class="s b" text-anchor="middle" x="282" y="37">措置の公表文書</text>
+<rect class="wh" x="24" y="62" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="84">監査の対象と期間</text>
+<text class="s m" text-anchor="start" x="32" y="100">何を見たか</text>
+<rect class="wh" x="198" y="62" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="84">元の公表の日付・番号</text>
+<text class="s m" text-anchor="start" x="206" y="100">載る団体と載らない団体</text>
+<rect class="wh" x="24" y="122" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="144">指摘・意見・勧告</text>
+<text class="s m" text-anchor="start" x="32" y="160">何が求められたか</text>
+<rect class="wh" x="198" y="122" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="144">措置の内容</text>
+<text class="s m" text-anchor="start" x="206" y="160">指摘ごとの文章</text>
+<rect class="wh" x="24" y="182" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="204">結果の公表日</text>
+<text class="s m" text-anchor="start" x="32" y="220">報告の日付の列がある例も</text>
+<rect class="wh" x="198" y="182" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="204">措置の通知日・公表日</text>
+<text class="s m" text-anchor="start" x="206" y="220">二つの日付が別の型も</text>
+<rect class="wh" x="24" y="242" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="32" y="264">措置の記述</text>
+<text class="s m" text-anchor="start" x="32" y="280">この文書には載らない</text>
+<rect class="wh" x="198" y="242" width="168" height="52" rx="6"/>
+<text class="s" text-anchor="start" x="206" y="264">措置状況の区分名</text>
+<text class="s m" text-anchor="start" x="206" y="280">様式は団体ごとに違う</text>
+<text class="s b" text-anchor="middle" x="200" y="322">別の日の別の文書</text>
+<path class="ln" d="M108,334H282" marker-end="url(#ak)"/>
+<rect class="sf" x="24" y="352" width="342" height="128" rx="8"/>
+<text class="s b" text-anchor="start" x="34" y="374">読み方</text>
+<text class="s" text-anchor="start" x="34" y="395">元の指摘の頁には、措置が載っていないことがある。</text>
+<text class="s" text-anchor="start" x="34" y="412">続報は措置の公表文書の側で探す。</text>
+<text class="s" text-anchor="start" x="34" y="429">右の項目は型の例で、載る項目は団体で違う。</text>
+<text class="s m" text-anchor="start" x="34" y="460">自作の例で、実在の様式の転載ではない</text>
+</svg>

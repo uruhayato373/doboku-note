@@ -1,0 +1,70 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="ポンプ稼働日誌の例。日ごとの稼働時間と排水量を示した架空の表">
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#1a3a5c;font-size:12px}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+.g{stroke:#d7d7d7;stroke-width:1;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect x="24" y="16" width="342" height="28" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="32" y="34" text-anchor="start">日付</text>
+<text class="b" x="98" y="34" text-anchor="start">降雨</text>
+<text class="b" x="188" y="34" text-anchor="end">稼働 h</text>
+<text class="b" x="284" y="34" text-anchor="end">吐出量 m3/h</text>
+<text class="b" x="358" y="34" text-anchor="end">排水量 m3</text>
+<rect x="24" y="44" width="342" height="26" fill="#ffffff" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="61" text-anchor="start">12/1</text>
+<text x="98" y="61" text-anchor="start"></text>
+<text x="188" y="61" text-anchor="end">0.0</text>
+<text x="284" y="61" text-anchor="end">36</text>
+<text x="358" y="61" text-anchor="end">0</text>
+<rect x="24" y="70" width="342" height="26" fill="#ffffff" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="87" text-anchor="start">12/2</text>
+<text x="98" y="87" text-anchor="start"></text>
+<text x="188" y="87" text-anchor="end">4.0</text>
+<text x="284" y="87" text-anchor="end">36</text>
+<text x="358" y="87" text-anchor="end">144</text>
+<rect x="24" y="96" width="342" height="26" fill="#fff3cd" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="113" text-anchor="start">12/3</text>
+<text x="98" y="113" text-anchor="start">雨</text>
+<text x="188" y="113" text-anchor="end">6.5</text>
+<text x="284" y="113" text-anchor="end">36</text>
+<text x="358" y="113" text-anchor="end">234</text>
+<rect x="24" y="122" width="342" height="26" fill="#fff3cd" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="139" text-anchor="start">12/4</text>
+<text x="98" y="139" text-anchor="start">雨</text>
+<text x="188" y="139" text-anchor="end">10.0</text>
+<text x="284" y="139" text-anchor="end">36</text>
+<text x="358" y="139" text-anchor="end">360</text>
+<rect x="24" y="148" width="342" height="26" fill="#ffffff" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="165" text-anchor="start">12/5</text>
+<text x="98" y="165" text-anchor="start"></text>
+<text x="188" y="165" text-anchor="end">9.5</text>
+<text x="284" y="165" text-anchor="end">36</text>
+<text x="358" y="165" text-anchor="end">342</text>
+<rect x="24" y="174" width="342" height="26" fill="#ffffff" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="191" text-anchor="start">12/6</text>
+<text x="98" y="191" text-anchor="start"></text>
+<text x="188" y="191" text-anchor="end">3.0</text>
+<text x="284" y="191" text-anchor="end">36</text>
+<text x="358" y="191" text-anchor="end">108</text>
+<rect x="24" y="200" width="342" height="26" fill="#ffffff" stroke="#d7d7d7" stroke-width="1"/>
+<text x="32" y="217" text-anchor="start">12/7</text>
+<text x="98" y="217" text-anchor="start"></text>
+<text x="188" y="217" text-anchor="end">0.0</text>
+<text x="284" y="217" text-anchor="end">36</text>
+<text x="358" y="217" text-anchor="end">0</text>
+<rect x="24" y="226" width="342" height="26" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="32" y="243" text-anchor="start">合計</text>
+<text class="b" x="188" y="243" text-anchor="end">33.0</text>
+<text class="b" x="358" y="243" text-anchor="end">1,188</text>
+<text class="b" x="24" y="286" text-anchor="start">自作の例（架空）。国や団体の様式ではない</text>
+<text x="24" y="306" text-anchor="start">水中ポンプ 1 台、公称 0.60 m3/分＝36 m3/h</text>
+<text x="24" y="322" text-anchor="start">排水量＝36 m3/h × 稼働時間</text>
+<text x="24" y="344" text-anchor="start">稼働の記録がある日は 5 日（暦日 7 日−停止 2 日）</text>
+<text x="24" y="366" text-anchor="start">雨の日は、排水量に雨水の流入が混ざりうる。</text>
+<text x="24" y="382" text-anchor="start">この表から湧水の分だけは取り出せない</text>
+<text x="24" y="404" text-anchor="start">記録者: 現場代理人（架空）</text>
+</svg>

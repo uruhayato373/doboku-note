@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="事業費の総額を工事請負費、用地購入費、補償金、測量設計、事務費の帯に分け、交付金の対象と起債の対象を並べた図。交付金は事務費を事業費から除き、ほかは対象の範囲を要領で確かめる。起債は建設事業費と土地購入費に当たる部分が条文に明記され、補償金や測量設計は運用通知で確かめる。">
+  <!-- 自作の例。帯の高さは費用の大きさを表さない模式図。 -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .t { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .k { font-size: 11px; fill: #222; }
+      .b-b { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .b-p { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .b-w { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .b-d { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <text x="20" y="22">自作の例の模式図。帯の高さは費用の大きさを表さない</text>
+  <text class="t" x="65" y="42" text-anchor="middle">事業費の総額</text>
+  <text class="t" x="190" y="42" text-anchor="middle">交付金の対象</text>
+  <text class="t" x="312" y="42" text-anchor="middle">起債の対象</text>
+  <rect class="b-b" x="20" y="56" width="90" height="140"/>
+  <text class="k" x="65" y="130" text-anchor="middle">工事請負費</text>
+  <rect class="b-b" x="20" y="196" width="90" height="70"/>
+  <text class="k" x="65" y="235" text-anchor="middle">用地購入費</text>
+  <rect class="b-b" x="20" y="266" width="90" height="70"/>
+  <text class="k" x="65" y="305" text-anchor="middle">補償金</text>
+  <rect class="b-b" x="20" y="336" width="90" height="60"/>
+  <text class="k" x="65" y="370" text-anchor="middle">測量・設計</text>
+  <rect class="b-b" x="20" y="396" width="90" height="50"/>
+  <text class="k" x="65" y="425" text-anchor="middle">事務費</text>
+  <rect class="b-w" x="130" y="56" width="120" height="340"/>
+  <text class="k" x="190" y="222" text-anchor="middle">対象の範囲は</text>
+  <text class="k" x="190" y="240" text-anchor="middle">事業ごとに要領で確認</text>
+  <rect class="b-d" x="130" y="396" width="120" height="50"/>
+  <text class="k" x="190" y="425" text-anchor="middle">事業費から除く</text>
+  <rect class="b-p" x="262" y="56" width="108" height="140"/>
+  <text class="k" x="316" y="122" text-anchor="middle">建設事業費に</text>
+  <text class="k" x="316" y="140" text-anchor="middle">当たる</text>
+  <rect class="b-p" x="262" y="196" width="108" height="70"/>
+  <text class="k" x="316" y="228" text-anchor="middle">土地購入費に</text>
+  <text class="k" x="316" y="246" text-anchor="middle">当たる</text>
+  <rect class="b-w" x="262" y="266" width="108" height="180"/>
+  <text class="k" x="316" y="350" text-anchor="middle">補償金・測量設計・</text>
+  <text class="k" x="316" y="368" text-anchor="middle">事務費は運用通知</text>
+  <text class="k" x="316" y="386" text-anchor="middle">で確認</text>
+  <rect class="b-p" x="20" y="458" width="14" height="14"/>
+  <text x="40" y="469">条文の語に当たる</text>
+  <rect class="b-d" x="150" y="458" width="14" height="14"/>
+  <text x="170" y="469">対象外と明記</text>
+  <rect class="b-w" x="20" y="476" width="14" height="14"/>
+  <text x="40" y="487">未確認（要領・通知で確かめる）</text>
+</svg>

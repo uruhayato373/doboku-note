@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="撤去前の撮影チェック表の様式案。全景と前後、起点と終点、延長、横断、崩土、撮影位置と向きの6項目に、確かめる欄がある">
+  <!-- authored 2026-12-18 doboku-note 自作。撤去前に撮る項目を確かめるチェック表の様式案（国や団体の定めた様式ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .pole { fill: #1a3a5c; stroke: #1a3a5c; stroke-width: 1; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="12" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="34" text-anchor="start">1 全景と前後</text>
+  <text class="m" x="24" y="54" text-anchor="start">位置が分かる引きの写真を、前後から撮る</text>
+  <rect x="352" y="29" width="22" height="22" rx="3" fill="#fff" stroke="#2e6da4" stroke-width="1.5"/>
+  <rect class="brand" x="10" y="78" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="100" text-anchor="start">2 起点と終点</text>
+  <text class="m" x="24" y="120" text-anchor="start">動かない物を基準に、ポールで示す</text>
+  <rect x="352" y="95" width="22" height="22" rx="3" fill="#fff" stroke="#2e6da4" stroke-width="1.5"/>
+  <rect class="brand" x="10" y="144" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="166" text-anchor="start">3 延長</text>
+  <text class="m" x="24" y="186" text-anchor="start">長い所は間隔を決め、継ぎ写真にする</text>
+  <rect x="352" y="161" width="22" height="22" rx="3" fill="#fff" stroke="#2e6da4" stroke-width="1.5"/>
+  <rect class="brand" x="10" y="210" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="232" text-anchor="start">4 横断</text>
+  <text class="m" x="24" y="252" text-anchor="start">欠け口幅と残存幅員を、ポールで示す</text>
+  <rect x="352" y="227" width="22" height="22" rx="3" fill="#fff" stroke="#2e6da4" stroke-width="1.5"/>
+  <rect class="brand" x="10" y="276" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="298" text-anchor="start">5 崩土</text>
+  <text class="m" x="24" y="318" text-anchor="start">取りのぞく前の姿を、必ず撮る</text>
+  <rect x="352" y="293" width="22" height="22" rx="3" fill="#fff" stroke="#2e6da4" stroke-width="1.5"/>
+  <rect class="brand" x="10" y="342" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="364" text-anchor="start">6 位置と向き</text>
+  <text class="m" x="24" y="384" text-anchor="start">平面図に、撮影位置と向きを書く</text>
+  <rect x="352" y="359" width="22" height="22" rx="3" fill="#fff" stroke="#2e6da4" stroke-width="1.5"/>
+  <text class="m" x="200" y="440" text-anchor="middle">自作の様式案。団体の要領の様式があればそちらを使う</text>
+  <text class="m" x="200" y="460" text-anchor="middle">撮れたら右の欄に印を付けてから撤去に入る</text>
+</svg>

@@ -199,7 +199,7 @@ export const DATASETS = [
 
   // ===== data/: 取得元ごとの記録 =====
   // note
-  d('note.sales', 'data/note/sales.json', 'ledger', 'product', 'note の販売履歴（1 取引 1 行・購入者は記録しない）', { schema: 'NoteSalesLog', freshness: { warnDays: 10, failDays: 21 } }),
+  d('note.sales', 'data/note/sales.json', 'ledger', 'product', 'note の販売履歴（1 取引 1 行・購入者は ID だけ）', { schema: 'NoteSalesLog', freshness: { warnDays: 10, failDays: 21 } }),
   d('note.magazines', 'data/note/magazines.json', 'state', 'product', 'note のマガジンと収録記事の公開状態（週次の取得）', { schema: 'NoteMagazines', freshness: { failDays: 9 } }),
   d('note.status', 'data/note/status.json', 'state', 'product', 'note 記事の公開状態の要約（週次の取得）', { freshness: { failDays: 9 }, schema: 'NoteStatusSnapshot' }),
   d('note.sync-log', 'data/note/sync-log.json', 'ledger', 'product', '原稿から note への反映の記録', { schema: 'NoteSyncLog', freshness: { warnDays: 8, failDays: 15 } }),
@@ -210,7 +210,7 @@ export const DATASETS = [
   // KDP
   d('kdp.royalties', 'data/kdp/royalties.json', 'ledger', 'product', 'KDP の月ごとのロイヤリティ（当月と確定前の前月は推計。週次で取り直す）', { schema: 'KdpRoyalties' }),
   // ココナラ
-  d('coconala.orders', 'data/coconala/orders.json', 'ledger', 'product', 'ココナラの受注の記録', { schema: 'CoconalaOrders' }),
+  d('coconala.orders', 'data/coconala/orders.json', 'ledger', 'product', 'ココナラの受注の記録（購入者はユーザー ID だけ）', { schema: 'CoconalaOrders' }),
   d('coconala.buyers', 'data/coconala/buyers.json', 'ledger', 'product', 'ココナラの購入者ごとの伴走記録（目標・判定・定期の枠・約束・次の提案。受注のたびに更新）', { schema: 'CoconalaBuyers' }),
   d('coconala.seller-profile', 'data/coconala/seller-profile.json', 'ledger', 'product', 'ココナラの公開プロフィールの評価の数の推移（土曜のココナラの段・チャネル設計の KPI）', { schema: 'CoconalaSellerProfile' }),
   d('coconala.revenue', 'data/coconala/revenue.json', 'ledger', 'product', 'ココナラの売上履歴（手数料控除後・クローズ日で計上。週次で取り直す）', { schema: 'CoconalaRevenue', freshness: { warnDays: 10, failDays: 21 } }),

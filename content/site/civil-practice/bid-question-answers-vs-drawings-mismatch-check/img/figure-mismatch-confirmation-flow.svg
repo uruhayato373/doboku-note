@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="食い違いを見つけてから、受注者の通知と確認請求、監督員の調査、発注者の結果の通知、設計図書の訂正、工期や代金額の変更に進む流れの自作図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .ar { stroke: #555; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect class="brand" x="24" y="14" width="342" height="52" rx="6"/>
+  <text class="b" x="195" y="34" text-anchor="middle">受注者（第1項）</text>
+  <text x="195" y="53" text-anchor="middle">食い違いを見つけ、直ちに通知し確認を請求</text>
+  <line class="ar" x1="195" y1="66" x2="195" y2="88" marker-end="url(#ak)"/>
+  <rect class="warn" x="24" y="90" width="342" height="52" rx="6"/>
+  <text class="b" x="195" y="110" text-anchor="middle">監督員（第2項）</text>
+  <text x="195" y="129" text-anchor="middle">受注者の立会いの上、直ちに調査する</text>
+  <line class="ar" x1="195" y1="142" x2="195" y2="164" marker-end="url(#ak)"/>
+  <rect class="pos" x="24" y="166" width="342" height="52" rx="6"/>
+  <text class="b" x="195" y="186" text-anchor="middle">発注者（第3項）</text>
+  <text x="195" y="205" text-anchor="middle">調査の結果と必要な指示を受注者に通知</text>
+  <line class="ar" x1="195" y1="218" x2="195" y2="240" marker-end="url(#ak)"/>
+  <rect class="pos" x="24" y="242" width="342" height="52" rx="6"/>
+  <text class="b" x="195" y="262" text-anchor="middle">発注者（第4項第1号）</text>
+  <text x="195" y="281" text-anchor="middle">必要があれば設計図書を訂正する</text>
+  <line class="ar" x1="195" y1="294" x2="195" y2="316" marker-end="url(#ak)"/>
+  <rect class="pos" x="24" y="318" width="342" height="52" rx="6"/>
+  <text class="b" x="195" y="338" text-anchor="middle">発注者（第5項）</text>
+  <text x="195" y="357" text-anchor="middle">必要があれば工期・代金額を変更する</text>
+  <rect class="brand" x="24" y="394" width="14" height="14" rx="3"/>
+  <text x="46" y="406" text-anchor="start">受注者の動き</text>
+  <rect class="warn" x="24" y="414" width="14" height="14" rx="3"/>
+  <text x="46" y="426" text-anchor="start">監督員の動き</text>
+  <rect class="pos" x="24" y="434" width="14" height="14" rx="3"/>
+  <text x="46" y="446" text-anchor="start">発注者の動き</text>
+  <text class="l" x="200" y="474" text-anchor="middle">自作の例。監督員が自ら見つけた場合も調査から始まる</text>
+</svg>

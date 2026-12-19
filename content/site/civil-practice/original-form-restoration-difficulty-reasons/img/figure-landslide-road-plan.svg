@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="旧道路が地すべりで埋没し、復旧の線形を山側にずらした平面図（自作の例）">
+  <!-- authored 2026-12-18 doboku-note 自作の例。数値は架空。事務取扱要綱（昭和31年）第三 一イ・二ロの、位置を変えて施行する工事の考え方を平面で示す -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .t { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .s { font-size: 11px; fill: #555; }
+      .k { font-size: 11px; fill: #222; }
+    </style>
+  </defs>
+  <text class="t" x="20" y="28" text-anchor="start">山側</text>
+  <text class="s" x="366" y="28" text-anchor="end">自作の例（単位 m）</text>
+  <rect x="14" y="324" width="372" height="12" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <polygon points="140,250 260,250 285,330 255,420 160,420 120,330" fill="#f8d7da" stroke="#b22234" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text class="k" x="200" y="366" text-anchor="middle">旧位置は埋没</text>
+  <text class="k" x="200" y="384" text-anchor="middle">埋没の厚さ 約 3</text>
+  <path d="M40,330C80,330 90,200 200,200S320,330 360,330" stroke="#2e6da4" stroke-width="12" fill="none"/>
+  <text class="k" x="200" y="180" text-anchor="middle">新位置（山側へ移設）</text>
+  <text class="t" x="200" y="436" text-anchor="middle">谷側</text>
+  <rect x="20" y="446" width="24" height="12" fill="#f8d7da" stroke="#b22234" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text class="s" x="52" y="456" text-anchor="start">地すべり範囲</text>
+  <rect x="20" y="464" width="24" height="12" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text class="s" x="52" y="474" text-anchor="start">旧位置の道路</text>
+  <rect x="20" y="482" width="24" height="8" fill="#2e6da4"/>
+  <text class="s" x="52" y="490" text-anchor="start">復旧する新位置</text>
+  <path d="M250,478H350" stroke="#555" stroke-width="2" fill="none"/>
+  <text class="s" x="300" y="494" text-anchor="middle">50 m</text>
+</svg>

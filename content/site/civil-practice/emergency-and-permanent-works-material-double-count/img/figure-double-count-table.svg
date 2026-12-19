@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="応急と本復旧の品目を並べて二重を見つける表の様式案。同じ区間の鋼矢板は二重の疑い、転用は費用の比較、別区間の土のうは別の物。自作の例">
+  <!-- authored 2026-12-18 doboku-note 自作。応急と本復旧の品目を並べて二重を見つける表の様式案（国や団体の定めた様式ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="12" width="380" height="32" rx="6"/>
+  <text class="t12 b" x="54" y="33" text-anchor="middle">品目</text>
+  <text class="t12 b" x="165" y="33" text-anchor="middle">応急で使った</text>
+  <text class="t12 b" x="310" y="33" text-anchor="middle">本復旧で積んだ</text>
+  <rect class="road" x="10" y="54" width="380" height="100" rx="6"/>
+  <text class="t12 b" x="54" y="86" text-anchor="middle">例 1</text>
+  <text class="m" x="54" y="104" text-anchor="middle">鋼矢板</text>
+  <text class="m" x="165" y="86" text-anchor="middle">50 m を設置</text>
+  <text class="m" x="165" y="104" text-anchor="middle">応急費に内書</text>
+  <text class="m" x="310" y="86" text-anchor="middle">同じ区間に 50 m</text>
+  <text class="m" x="310" y="104" text-anchor="middle">新設として積む</text>
+  <rect class="bad" x="20" y="116" width="360" height="30" rx="4"/>
+  <text class="t12 b" x="200" y="136" text-anchor="middle">二重の疑い。使い回せないか確かめる</text>
+  <rect class="road" x="10" y="164" width="380" height="100" rx="6"/>
+  <text class="t12 b" x="54" y="196" text-anchor="middle">例 2</text>
+  <text class="m" x="54" y="214" text-anchor="middle">鋼矢板</text>
+  <text class="m" x="165" y="196" text-anchor="middle">50 m を設置</text>
+  <text class="m" x="165" y="214" text-anchor="middle">応急費に内書</text>
+  <text class="m" x="310" y="196" text-anchor="middle">使い回す</text>
+  <text class="m" x="310" y="214" text-anchor="middle">除却・運搬を積む</text>
+  <rect class="warn" x="20" y="226" width="360" height="30" rx="4"/>
+  <text class="t12 b" x="200" y="246" text-anchor="middle">転用。新材料の費用と比べる</text>
+  <rect class="road" x="10" y="274" width="380" height="100" rx="6"/>
+  <text class="t12 b" x="54" y="306" text-anchor="middle">例 3</text>
+  <text class="m" x="54" y="324" text-anchor="middle">大型土のう</text>
+  <text class="m" x="165" y="306" text-anchor="middle">80 袋を設置</text>
+  <text class="m" x="165" y="324" text-anchor="middle">応急費に内書</text>
+  <text class="m" x="310" y="306" text-anchor="middle">別の区間に</text>
+  <text class="m" x="310" y="324" text-anchor="middle">新規で 60 袋</text>
+  <rect class="ok" x="20" y="336" width="360" height="30" rx="4"/>
+  <text class="t12 b" x="200" y="356" text-anchor="middle">別の物。区間と数量の根拠を残す</text>
+  <text class="m" x="200" y="402" text-anchor="middle">見る順は、同じ品目、同じ区間、同じ数量</text>
+  <text class="m" x="200" y="428" text-anchor="middle">三つがそろったら、二度数えていないかを疑う</text>
+  <text class="m" x="200" y="466" text-anchor="middle">自作の例。数量は架空で、様式は団体で読み替える</text>
+</svg>

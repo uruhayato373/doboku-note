@@ -1,0 +1,64 @@
+<!-- authored 2026-12-18 doboku-note 自作。地盤改良を足す前後のボックスカルバート断面を並べ、再計算が要る項目と前提のまま使える項目を色分けする。数値は自作の例（実在の工事の図ではない） -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="ボックスカルバートの断面を2つ並べた図。左は地盤改良なしの当初。右は基礎に外幅と同じ5.0mの幅で深さ2.0mの改良を足した変更後。土被り厚5.2mを外幅5.0mで割ると1.04で1以上になり、鉛直土圧と部材の再計算が要る。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .aw { stroke: #d4a017; stroke-width: 1.5; fill: none; }
+      .ab { stroke: #2e6da4; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="8,0 0,3.5 8,7" fill="#222"/></marker>
+    <marker id="w" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#d4a017"/></marker>
+    <marker id="u" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="14" width="185" height="270" rx="8"/>
+  <rect class="wh" x="205" y="14" width="185" height="270" rx="8"/>
+  <text class="t12 b c" x="102" y="34">当初（改良なし）</text>
+  <text class="t12 b c" x="297" y="34">変更後（改良を追加）</text>
+  <rect class="sf" x="14" y="56" width="177" height="224"/>
+  <rect class="sf" x="209" y="56" width="177" height="224"/>
+  <rect class="brand" x="72" y="130" width="60" height="40"/>
+  <rect class="warn" x="250" y="130" width="60" height="40"/>
+  <rect class="warn" x="250" y="170" width="60" height="24"/>
+  <text class="m c" x="102" y="154">カルバート</text>
+  <text class="m c" x="280" y="154">カルバート</text>
+  <text class="m c" x="280" y="186">改良 深さ2.0m</text>
+  <path class="ab" d="M84,64V126" marker-end="url(#u)"/><path class="ab" d="M102,64V126" marker-end="url(#u)"/><path class="ab" d="M120,64V126" marker-end="url(#u)"/>
+  <path class="aw" d="M262,64V126" marker-end="url(#w)"/><path class="aw" d="M280,64V126" marker-end="url(#w)"/><path class="aw" d="M298,64V126" marker-end="url(#w)"/>
+  <text class="m" x="18" y="78">土圧</text>
+  <text class="m" x="213" y="78">土圧</text>
+  <path class="dim" d="M144,57V129" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b" x="148" y="96">土被り</text>
+  <text class="b" x="148" y="110">5.2m</text>
+  <path class="dim" d="M322,57V129" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b" x="326" y="96">土被り</text>
+  <text class="b" x="326" y="110">5.2m</text>
+  <path class="dim" d="M73,218H131" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b c" x="102" y="236">外幅5.0m</text>
+  <path class="dim" d="M251,218H309" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b c" x="280" y="236">外幅5.0m</text>
+  <text class="m c" x="280" y="254">改良の幅5.0m</text>
+  <text class="m c" x="102" y="262">鉛直土圧は割増しなし</text>
+  <rect class="warn" x="10" y="298" width="380" height="64" rx="8"/>
+  <text class="t12 c" x="200" y="322">土被り厚 ÷ 外幅 ＝ 5.2 ÷ 5.0 ＝ 1.04</text>
+  <text class="t12 c" x="200" y="344">1以上なので、鉛直土圧の割増しを確かめる</text>
+  <rect class="brand" x="10" y="376" width="380" height="40" rx="8"/>
+  <text class="c" x="200" y="400">土被り厚と外幅は、変更しても同じ値</text>
+  <rect class="warn" x="10" y="428" width="18" height="14" rx="3"/>
+  <text class="t12" x="36" y="440">変更で値が動く項目</text>
+  <text class="m" x="36" y="458">鉛直土圧、部材の応力、改良</text>
+  <rect class="brand" x="206" y="428" width="18" height="14" rx="3"/>
+  <text class="t12" x="232" y="440">前提のまま使える項目</text>
+  <text class="m" x="232" y="458">外幅、土被り厚</text>
+  <text class="m" x="10" y="486">数値は自作の例（実在の工事の図ではない）</text>
+</svg>

@@ -1,0 +1,35 @@
+<!-- authored 2026-12-18 doboku-note 自作の模式図。国土交通省の令和8年度ICT活用工事の積算要領・実施要領の記載を整理したもので、特定の資料の図の複製ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="離れた二つの施工箇所のうち、補正を乗じるのは3次元出来形管理を行う箇所Aだけで、従来型の出来形管理の箇所Bには乗じないことを示す模式図。">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.dng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+<marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="0" refY="4" orient="auto"><polygon points="9,0 0,4 9,8" fill="#555"/></marker>
+</defs>
+<text class="b" x="12" y="24">点在する工事は箇所ごとに見る</text>
+<rect class="pos" x="12" y="40" width="354" height="118" rx="8"/>
+<text class="b" x="24" y="64">箇所A　土工（ICT）</text>
+<text class="s" x="24" y="84">空中写真測量による面管理</text>
+<path class="ln" d="M24,128H354"/><text class="b" x="24" y="148">補正を乗じる</text>
+<path class="ln" d="M189,160V250" marker-start="url(#as)" marker-end="url(#ak)"/>
+<rect class="wh" x="205" y="190" width="161" height="32" rx="6"/>
+<text class="s" x="213" y="204">約1km以上離れる</text><text class="s m" x="213" y="217">報告が示した目安</text>
+<rect class="dng" x="12" y="252" width="354" height="118" rx="8"/>
+<text class="b" x="24" y="276">箇所B　従来型の出来形管理</text>
+<text class="s" x="24" y="296">3次元出来形管理は行わない</text>
+<path class="ln" d="M24,340H354"/><text class="b" x="24" y="360">補正を乗じない</text>
+<rect class="warn" x="12" y="386" width="354" height="102" rx="8"/>
+<text class="b" x="24" y="410">工事全体に一律で乗じない</text>
+<text class="s" x="24" y="432">共通仮設費率と現場管理費率は、</text>
+<text class="s" x="24" y="448">箇所ごとに要否を見て算出する</text>
+<text class="s m" x="24" y="470">基準書本体の距離の定めは手元の年度で確かめる</text>
+</svg>

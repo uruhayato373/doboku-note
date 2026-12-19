@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-12",
   "currency": "JPY",
   "source": "note クリエイターダッシュボード「販売履歴」（2026-07 以降は Playwright で read-only 取得し、月次総額をダッシュボード表示と突合）",
-  "privacyNote": "購入者名・ハンドルはプライバシー保護のため記録しない（売上分析には date / product / price で十分）。",
+  "privacyNote": "購入者は ID（note.com/<ID> の英数字・ゲストは guest）だけ記録する。ニックネームは本名のことがあるので残さない（2026-12-19 運営者の判断）。",
   "howToUpdate": "note ダッシュボード → 販売履歴 を開き、未記録の月の取引を sales[] に追記。productId は src/lib/note-magazines.ts の id に合わせる（単品記事は article:<slug>）。type は magazine | article。追記後 npm run sales-summary で検算。",
   "sales": [
     {
@@ -11,2919 +11,3753 @@
       "productId": "civil-1-niji-marugoto-pack",
       "title": "1級土木 二次検定まるごとパック",
       "type": "magazine",
-      "price": 11800
+      "price": 11800,
+      "buyerId": "shingo_tst",
+      "receipt": "510d18fdbc9bc0abbb19cab1ac0135a1"
     },
     {
       "date": "2026-08-26",
       "productId": "article:civil-2-pastexam-essay-r06",
       "title": "2級土木 施工経験記述｜令和6年度 過去問 模範答案（品質管理＋工程管理）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "guest",
+      "receipt": "b3d7dbe3b2e5860b6761be2d359e18e5"
     },
     {
       "date": "2026-08-24",
       "productId": "article:civil-1-keiken-pack-102",
       "title": "1級土木 施工経験記述｜橋梁支承取替 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "grand_sloth1929",
+      "receipt": "0f3e5e271ab2f90a4a611e95afadb099"
     },
     {
       "date": "2026-08-24",
       "productId": "article:civil-1-keiken-pack-108",
       "title": "1級土木 施工経験記述｜橋梁床版下面炭素繊維補強 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "grand_sloth1929",
+      "receipt": "93df6ac704bc8cd82a84100a35a577b9"
     },
     {
       "date": "2026-08-22",
       "productId": "civil-2-koji-bank",
       "title": "2級土木 施工経験記述｜想定工事バンク 5管理フル",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "large_drake5286",
+      "receipt": "6e502968adf1dd6c142601aaa1732f0f"
     },
     {
       "date": "2026-08-22",
       "productId": "article:civil-1-keiken-pack-24",
       "title": "1級土木 施工経験記述｜PC橋上部工（場所打ち・固定支保工）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "guest",
+      "receipt": "6101e7f6b30fe09e768bf3cd8e25f28f"
     },
     {
       "date": "2026-08-22",
       "productId": "article:civil-1-keiken-pack-76",
       "title": "1級土木 施工経験記述｜橋脚躯体（張出し）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "guest",
+      "receipt": "f8c09333f949fccb23a417c7c0317027"
     },
     {
       "date": "2026-08-20",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "fast_walrus3230",
+      "receipt": "d455fc88c94660b0b1ec75e9a989c834"
     },
     {
       "date": "2026-08-20",
       "productId": "article:civil-1-keiken-pack-51",
       "title": "1級土木 施工経験記述｜河川護岸 ブロック張（5管理 完成答案）",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "ushi52",
+      "receipt": "e060b3de6f6df5dbea973a1e7f1adced"
     },
     {
       "date": "2026-08-18",
       "productId": "article:civil-1-keiken-pack-72",
       "title": "1級土木 施工経験記述｜既設管更生工事 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "leal_ruff7540",
+      "receipt": "fa6a70242d26905d4cc40f0960fa38f9"
     },
     {
       "date": "2026-08-17",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "holy_quail7450",
+      "receipt": "c80da1a388470edeaf178e9795fea556"
     },
     {
       "date": "2026-08-16",
       "productId": "article:civil-2-pastexam-essay-r06",
       "title": "2級土木 施工経験記述｜令和6年度 過去問 模範答案（品質管理＋工程管理）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "guest",
+      "receipt": "0bc7af8fc85c0b1b5e456bdf493cbe0d"
     },
     {
       "date": "2026-08-15",
       "productId": "article:civil-1-keiken-pack-tunnel",
       "title": "1級土木 施工経験記述｜トンネル工 完成答案（品質管理・安全管理・環境対策）",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "sayori527",
+      "receipt": "3e9273ff83a93747314bcb16350a837f"
     },
     {
       "date": "2026-08-11",
       "productId": "bk-railway-secondary-magazine",
       "title": "建設部門2次｜鉄道 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "yamato544",
+      "receipt": "91daeb9be6d2f1e32239d40d7e155b01"
     },
     {
       "date": "2026-08-11",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "apt_ferret5881",
+      "receipt": "b6a96872d339bb8c71882a12fd744a5e"
     },
     {
       "date": "2026-08-07",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "fond_viola1670",
+      "receipt": "400fb6d5bcef347373f830534fda0293"
     },
     {
       "date": "2026-08-05",
       "productId": "membership:civil-lab-annual",
       "title": "通年プラン｜過去問＆月例予想",
       "type": "membership",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "fresh_mint3773",
+      "receipt": "8221f49966bac07aee64ae286701f0d9"
     },
     {
       "date": "2026-08-03",
       "productId": "civil-1-keiken-complete-pack",
       "title": "1級土木 施工経験記述｜完全攻略パック",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "deft_tulip4966",
+      "receipt": "c12ce37e2b7e9533670260a4a3bcc23f"
     },
     {
       "date": "2026-08-03",
       "productId": "article:civil-1-pastexam-essay-r07",
       "title": "1級土木 施工経験記述｜令和7年度 過去問 模範答案（品質管理＋環境対策）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "guest",
+      "receipt": "90b53a24547dacbc07997bb88d777495"
     },
     {
       "date": "2026-08-03",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "dear_daphne7097",
+      "receipt": "76c3594f704b8e80d431f9a26ae51958"
     },
     {
       "date": "2026-08-01",
       "productId": "article:tradeoff-social-environment",
       "title": "社会環境管理 × 他4管理｜トレードオフ構造と総監的解決策",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tm0311",
+      "receipt": "f79195a49c19490f2512d2cebbee4f90"
     },
     {
       "date": "2026-08-01",
       "productId": "article:tradeoff-safety",
       "title": "安全管理 × 他4管理｜トレードオフ構造と総監的解決策",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tm0311",
+      "receipt": "58363804703ca83ede7e9b925e05fe78"
     },
     {
       "date": "2026-08-01",
       "productId": "article:tradeoff-information-management",
       "title": "情報管理 × 他4管理｜トレードオフ構造と総監的解決策",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tm0311",
+      "receipt": "b009de90be5e16be463ea30f1ea4de8d"
     },
     {
       "date": "2026-08-01",
       "productId": "article:tradeoff-human-resource",
       "title": "人的資源管理 × 他4管理｜トレードオフ構造と総監的解決策",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tm0311",
+      "receipt": "868ce3ef2df069a9883063e2c2d18803"
     },
     {
       "date": "2026-08-01",
       "productId": "article:tradeoff-economic",
       "title": "経済性管理 × 他4管理｜トレードオフ構造と総監的解決策",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tm0311",
+      "receipt": "6705e029a8114672fa2a176c52a0fa84"
     },
     {
       "date": "2026-08-01",
       "productId": "article:tankan-oral-exam",
       "title": "総監口頭試験20分で落ちない「業務経歴」の語り方｜5管理で再構成する実演例と想定質問対策",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "tm0311",
+      "receipt": "8e2d660c0db9a9178319990c5a801a37"
     },
     {
       "date": "2026-05-31",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "kheh_721",
+      "receipt": "9e784720695133450a75591b2300552b"
     },
     {
       "date": "2026-05-30",
       "productId": "article:r8-disaster-recovery-compound",
       "title": "令和8年度 総監記述式 R8予想問題｜災害復旧 × 複合災害対応",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "long_fish4003",
+      "receipt": "94315f26069df23cc9ab5f0c6dbee7d6"
     },
     {
       "date": "2026-05-30",
       "productId": "article:r8-economic-security-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "long_fish4003",
+      "receipt": "3791b07b9603aac4fb96f8f476a44496"
     },
     {
       "date": "2026-05-30",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "pure_moose7140",
+      "receipt": "eafe2596a12f4673564ad1073752d556"
     },
     {
       "date": "2026-05-28",
       "productId": "essay-road-municipality-magazine",
       "title": "技術士 総監｜記述式 模範論文（自治体 道路担当）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "yumebig",
+      "receipt": "172e86175236ad79ae4c9b6f07d7719c"
     },
     {
       "date": "2026-05-28",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "yumebig",
+      "receipt": "0390f750b5643bc2e95a7c5ca86359de"
     },
     {
       "date": "2026-05-28",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "yumebig",
+      "receipt": "42f3780815c899fb3a3fdf32d4b8c335"
     },
     {
       "date": "2026-05-27",
       "productId": "essay-river-consultant-magazine",
       "title": "技術士 総監｜記述式 模範論文（建設コンサル 河川・砂防）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "rapid_cobra7310",
+      "receipt": "12731065b1165eefe94695f3ac757e23"
     },
     {
       "date": "2026-05-27",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "rapid_cobra7310",
+      "receipt": "b45024367d772104b7e84e78957fd6ed"
     },
     {
       "date": "2026-05-26",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "nice_marten943",
+      "receipt": "5cabe24772abe10d1ffeb9df826c7c31"
     },
     {
       "date": "2026-05-24",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "cozy_carp5688",
+      "receipt": "8e7132be62a4f8b06918ce52f021a3ae"
     },
     {
       "date": "2026-05-22",
       "productId": "essay-general-contractor-magazine",
       "title": "技術士 総監｜記述式 模範論文（ゼネコン）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "cozy_violet7159",
+      "receipt": "8ed98dd2c93a2cb0d21e234a2fadf885"
     },
     {
       "date": "2026-05-21",
       "productId": "essay-road-municipality-magazine",
       "title": "技術士 総監｜記述式 模範論文（自治体 道路担当）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "grand_kalmia1666",
+      "receipt": "1ad973a3f0671525c3bab2b602b8cda9"
     },
     {
       "date": "2026-05-16",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "kheh_721",
+      "receipt": "bb42c3c0555b741a5c6ba978fd6c9b71"
     },
     {
       "date": "2026-05-15",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "nice_marten943",
+      "receipt": "323aed952d010d9c129c8c9f29e862a0"
     },
     {
       "date": "2026-05-11",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "cute_ibis1579",
+      "receipt": "0f8ec1e936521d6eefc36670fcc1d794"
     },
     {
       "date": "2026-06-30",
       "productId": "bk-railway-secondary-magazine",
       "title": "建設部門2次｜鉄道 選択科目 模範解答集",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "huge_salvia5465",
+      "receipt": "3aaa891fa689b46caa75661e1b7c96f2"
     },
     {
       "date": "2026-06-29",
       "productId": "article:bk-01-road-r8-yosou-iii-3",
       "title": "技術士 建設部門｜道路 R8予想 選択科目III 予想③ 道路ネットワークの事前防災・強靱化（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "d7d416b39b9fb3fa4da15ac9932b5f1a"
     },
     {
       "date": "2026-06-29",
       "productId": "bk-environment-secondary-magazine",
       "title": "建設部門2次｜建設環境 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "uedadayo9",
+      "receipt": "ab4feed175bd5a884d9e61387155797b"
     },
     {
       "date": "2026-06-29",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "tomi_19920714",
+      "receipt": "a2f488566a8d3427048e77f4e3f669d1"
     },
     {
       "date": "2026-06-29",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "gifted_toad7933",
+      "receipt": "5226593353bda8b58301e50f37d2a9d4"
     },
     {
       "date": "2026-06-29",
       "productId": "essay-core-pack",
       "title": "技術士 総監｜記述式 コアパック",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "mabo_863me",
+      "receipt": "0b1fcf0a8dda24022977e23a1ba073dd"
     },
     {
       "date": "2026-06-28",
       "productId": "essay-river-municipality-magazine",
       "title": "技術士 総監｜記述式 模範論文（自治体 河川担当）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "crisp_falcon2844",
+      "receipt": "c9197f8e573882eb23d8a8029372f743"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-river-coast-r8-yosou-ii2",
       "title": "技術士 建設部門｜河川砂防 R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "bansheenorn",
+      "receipt": "405569508a4f308e0bfc56c455d957e1"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-river-coast-r8-yosou-ii1",
       "title": "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "alert_briony7077",
+      "receipt": "396cd8384346e36d4bb0d7798bf3f58d"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-river-coast-r8-yosou-iii",
       "title": "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "bansheenorn",
+      "receipt": "3c9a300e79427893795b9e49b4a46261"
     },
     {
       "date": "2026-06-28",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "grand_donkey6076",
+      "receipt": "c0339e5ae93c98c12f3127128b26a543"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-river-coast-r8-yosou-ii2",
       "title": "技術士 建設部門｜河川砂防 R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "regal_quokka4181",
+      "receipt": "3ce06592368bf8dbf4624e54a1fa4bcf"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-river-coast-r8-yosou-ii1",
       "title": "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "regal_quokka4181",
+      "receipt": "1ff4bfe407e568b92f3605ca9d3eaf35"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-river-coast-r8-yosou-iii",
       "title": "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "regal_quokka4181",
+      "receipt": "4f7ef46d7fac653b00617d739c40977b"
     },
     {
       "date": "2026-06-28",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "lofty_sedum7360",
+      "receipt": "a49e4baa2b354bd6c59ab3b994fa4c84"
     },
     {
       "date": "2026-06-28",
       "productId": "bk-river-coast-secondary-magazine",
       "title": "建設部門2次｜河川砂防 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "crisp_drake427",
+      "receipt": "9a497f27b2f12fed6d736aa3c9b657b7"
     },
     {
       "date": "2026-06-28",
       "productId": "bk-urban-planning-secondary-magazine",
       "title": "建設部門2次｜都市計画 模範解答集（R3-R7＋R8予想）",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "yama9381",
+      "receipt": "729303a8fa625f7a9568dd84e5fac1fc"
     },
     {
       "date": "2026-06-28",
       "productId": "bk-urban-planning-secondary-magazine",
       "title": "建設部門2次｜都市計画 模範解答集（R3-R7＋R8予想）",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "machitsuku14",
+      "receipt": "30a7a63e573b548caa016102e0cba335"
     },
     {
       "date": "2026-06-28",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "machitsuku14",
+      "receipt": "2f8cd3667ae400396bf7e2aa3d5f6762"
     },
     {
       "date": "2026-06-27",
       "productId": "article:bk-steel-concrete-r8-yosou-iii",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "lofty_auk4525",
+      "receipt": "d2db5f3ff7eafd24d99c315d38ff1806"
     },
     {
       "date": "2026-06-27",
       "productId": "bk-urban-planning-secondary-magazine",
       "title": "建設部門2次｜都市計画 模範解答集（R3-R7＋R8予想）",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "sayaka_i",
+      "receipt": "a474785fdae79f11a851f989d79e2b6a"
     },
     {
       "date": "2026-06-27",
       "productId": "essay-river-consultant-magazine",
       "title": "技術士 総監｜記述式 模範論文（建設コンサル 河川・砂防）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "fond_walrus2310",
+      "receipt": "11d7c88c8a301c17172ad117b93ef081"
     },
     {
       "date": "2026-06-27",
       "productId": "bk-road-secondary-magazine",
       "title": "建設部門2次｜道路 選択科目 模範解答集（R03-R07）",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "ripe_clam8135",
+      "receipt": "5b5232f42f2c9ef025d7d11e53964f9e"
     },
     {
       "date": "2026-06-26",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "novel_garlic6459",
+      "receipt": "6c02e20e5dc2759a0848cbc37e67901e"
     },
     {
       "date": "2026-06-25",
       "productId": "article:bk-i-r8-yosou-01-ninai",
       "title": "技術士 建設部門｜必須科目I R8予想① 担い手確保 × 建設DX・生産性革命（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "e0da3ebebfbdd073e82b5869a2ab451c"
     },
     {
       "date": "2026-06-25",
       "productId": "article:bk-01-road-r8-yosou-iii-3",
       "title": "技術士 建設部門｜道路 R8予想 選択科目III 予想③ 道路ネットワークの事前防災・強靱化（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "9078cb8e936b70e4c00869db645ef120"
     },
     {
       "date": "2026-06-24",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "wise_gerbil4938",
+      "receipt": "9c52bccd25bac8e81d0e07ea80cc7680"
     },
     {
       "date": "2026-06-24",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "kj_98",
+      "receipt": "b14e5e68f5acf5a6f41003efebddac11"
     },
     {
       "date": "2026-06-24",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "建設部門2次｜鋼コン 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "pure_lilac5058",
+      "receipt": "10a010c971fb9b94167b9d47ff1d2536"
     },
     {
       "date": "2026-06-24",
       "productId": "article:bk-tunnel-r8-yosou-iii",
       "title": "技術士 建設部門｜トンネル R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "82ff75d0e76e01e7284b7257be3dc6f7"
     },
     {
       "date": "2026-06-24",
       "productId": "article:bk-tunnel-r8-yosou-ii2",
       "title": "技術士 建設部門｜トンネル R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "47ae97618bcee6c669ef640f875a74a4"
     },
     {
       "date": "2026-06-24",
       "productId": "article:bk-tunnel-r8-yosou-ii1",
       "title": "技術士 建設部門｜トンネル R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "61567b2d1fec639757bdf1555600d24f"
     },
     {
       "date": "2026-06-23",
       "productId": "essay-core-pack",
       "title": "技術士 総監｜記述式 コアパック",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "jumboyuusaku",
+      "receipt": "2642f2ff292ed3f7c3c658d9e334ca16"
     },
     {
       "date": "2026-06-23",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "onion_love",
+      "receipt": "f595fa0d06b78e385dc3a2ee200c9cc3"
     },
     {
       "date": "2026-06-23",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "nocrew",
+      "receipt": "5def9ee47afda1bca5dc039c6442c91c"
     },
     {
       "date": "2026-06-22",
       "productId": "article:bk-steel-concrete-r8-yosou-ii2",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "bold_jaguar4200",
+      "receipt": "ae8b8d75c9fe82713a7f32f3e233411b"
     },
     {
       "date": "2026-06-22",
       "productId": "article:bk-steel-concrete-r8-yosou-ii1",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "sane_rail76",
+      "receipt": "4538c992db1e9b0a19ea75da9cd1abaa"
     },
     {
       "date": "2026-06-22",
       "productId": "article:bk-steel-concrete-r8-yosou-ii2",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "sane_rail76",
+      "receipt": "14ae16f1bd9a5a1600a7be3e96ae8220"
     },
     {
       "date": "2026-06-22",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "joyous_phlox2538",
+      "receipt": "fc394aaf2f4811e5015261430543c485"
     },
     {
       "date": "2026-06-22",
       "productId": "article:bk-tunnel-r06-ii2",
       "title": "技術士 建設部門｜トンネル R06 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "joyous_phlox2538",
+      "receipt": "9fcefc4c7e6bd7c33ed68567e99863c5"
     },
     {
       "date": "2026-06-22",
       "productId": "tradeoff-5kanri",
       "title": "技術士 総監｜記述式 5管理クロス・トレードオフ全網羅",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "yumebig",
+      "receipt": "81faa2893486fe6c781106c2b8d5d17a"
     },
     {
       "date": "2026-06-22",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "nocrew",
+      "receipt": "4ac4e3fd01e98fecbe7269a04811bf20"
     },
     {
       "date": "2026-06-22",
       "productId": "essay-road-consultant-magazine",
       "title": "総監 模範論文｜道路橋梁コンサル R3-R7+R8予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "rapid_cobra7310",
+      "receipt": "9cfc68306c6f8a1002205eb131783d42"
     },
     {
       "date": "2026-06-21",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "tm0311",
+      "receipt": "cd214126658730632d7d14af31fe1f81"
     },
     {
       "date": "2026-06-21",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "rosy_hosta7686",
+      "receipt": "67cc9165c90edd23c91d80b63170a12e"
     },
     {
       "date": "2026-06-21",
       "productId": "article:bk-i-r8-yosou-03-asset",
       "title": "技術士 建設部門｜必須科目I R8予想③ インフラ老朽化のアセットマネジメント深化（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "lofty_auk4525",
+      "receipt": "35bcbbb4a0b76db29c2cf3c055521e13"
     },
     {
       "date": "2026-06-21",
       "productId": "article:r8-ai-society-info-governance",
       "title": "令和8年度 総監記述式 R8予想問題｜AI社会 × 情報ガバナンス",
       "type": "article",
-      "price": 700
+      "price": 700,
+      "buyerId": "guest",
+      "receipt": "e31c09abd9132bb3fe8b579498bd9dfb"
     },
     {
       "date": "2026-06-21",
       "productId": "article:r8-economic-security-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化",
       "type": "article",
-      "price": 700
+      "price": 700,
+      "buyerId": "guest",
+      "receipt": "7face3979318dfe919885704c08e7e71"
     },
     {
       "date": "2026-06-21",
       "productId": "article:r8-aging-infra-preventive",
       "title": "令和8年度 総監記述式 R8予想問題｜老朽化インフラ × 予防保全",
       "type": "article",
-      "price": 700
+      "price": 700,
+      "buyerId": "guest",
+      "receipt": "93d68aa2b478f39efe61a3ecb973eec2"
     },
     {
       "date": "2026-06-20",
       "productId": "article:bk-steel-concrete-r8-yosou-ii1",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "bold_jaguar4200",
+      "receipt": "9691fd8d88c797493a7091eafb0aa977"
     },
     {
       "date": "2026-06-20",
       "productId": "article:bk-i-r07-required",
       "title": "技術士 建設部門｜必須科目 I R07 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "bold_jaguar4200",
+      "receipt": "c5f6b632478dbddd23c5881bd98d9157"
     },
     {
       "date": "2026-06-20",
       "productId": "article:r8-ai-society-info-governance",
       "title": "令和8年度 総監記述式 R8予想問題｜AI社会 × 情報ガバナンス",
       "type": "article",
-      "price": 700
+      "price": 700,
+      "buyerId": "iyoda0326",
+      "receipt": "a4e5014575ee0fcccb0bf553cca6bb86"
     },
     {
       "date": "2026-06-20",
       "productId": "article:bk-urban-planning-r8-yosou-ii2",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-2 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "a75b72123c65634aa5170e3fcc012527"
     },
     {
       "date": "2026-06-20",
       "productId": "bk-road-secondary-magazine",
       "title": "建設部門2次｜道路 選択科目 模範解答集（R03-R07）",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "cheeky_dove2504",
+      "receipt": "4e5c01b2fc5321e17602c51e2665367e"
     },
     {
       "date": "2026-06-20",
       "productId": "bk-port-airport-secondary-magazine",
       "title": "建設部門2次｜港湾空港 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "sato_quail2192",
+      "receipt": "32c180e130057b1e216f5e14326d6ab1"
     },
     {
       "date": "2026-06-19",
       "productId": "article:bk-port-airport-r8-yosou-ii2",
       "title": "技術士 建設部門｜港湾及び空港 R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "sato_quail2192",
+      "receipt": "676eb43645dc185d872ed2847e9b88e6"
     },
     {
       "date": "2026-06-19",
       "productId": "bk-geotechnical-secondary-magazine",
       "title": "建設部門2次｜土質基礎 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "calm_ferret276",
+      "receipt": "a2e07e0c176ca3f635d5f5b0eceee6c4"
     },
     {
       "date": "2026-06-18",
       "productId": "article:bk-environment-r8-yosou-iii",
       "title": "技術士 建設部門｜建設環境 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "e0823b46014334df0d77f88ba0094ddb"
     },
     {
       "date": "2026-06-18",
       "productId": "bk-geotechnical-secondary-magazine",
       "title": "建設部門2次｜土質基礎 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "witty_yarrow8540",
+      "receipt": "e9fd9475bd7039290983818d393dc4bd"
     },
     {
       "date": "2026-06-18",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "jirohiro1010",
+      "receipt": "3eeff6af7477b109f447c6e3ca62feb7"
     },
     {
       "date": "2026-06-17",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "guest",
+      "receipt": "82258cd7401eefe5064e9dccce8cb89e"
     },
     {
       "date": "2026-06-17",
       "productId": "article:bk-04-dositu-r07-ii2",
       "title": "技術士 建設部門｜土質及び基礎 R07 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "human_sable3882",
+      "receipt": "f60520e7702aa7802ee825bedd285fd0"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "quick_fennel4050",
+      "receipt": "9864857e70edb30d6ad60ef193b40aae"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-i-r8-yosou-06-infra-dx",
       "title": "技術士 建設部門｜必須科目I R8予想⑥ インフラDX・データ活用による生産性向上と質の確保（模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "guest",
+      "receipt": "5e1e33e9921e01523642b6b6fb5cd2d2"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-01-road-r8-yosou-ii2-3",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-2 予想③ 道路啓開・災害復旧の施工計画（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "camp8",
+      "receipt": "763944787040002de61c9fd2466b1da1"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "camp8",
+      "receipt": "00ebf228be3cd5d3b895ed39dc1c190b"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-01-road-r8-yosou-ii2-2",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-2 予想② インフラDXを活用した道路維持管理計画（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "camp8",
+      "receipt": "8281e316c6b72331d8620cbe904734e2"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-01-road-r8-yosou-iii-3",
       "title": "技術士 建設部門｜道路 R8予想 選択科目III 予想③ 道路ネットワークの事前防災・強靱化（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "camp8",
+      "receipt": "b849a407fb92314d1b6948c8b10fecc0"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-01-road-r8-yosou-iii-1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目III 予想① 道路の脱炭素化（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "camp8",
+      "receipt": "e9921192fc2658b4284c5860e85343cb"
     },
     {
       "date": "2026-06-15",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "deft_fennel790",
+      "receipt": "e5c1616a0ed2fabeaef90fdf3a5493e5"
     },
     {
       "date": "2026-06-15",
       "productId": "article:bk-i-r8-yosou-04-cn-gx",
       "title": "技術士 建設部門｜必須科目I R8予想④ カーボンニュートラル・GX（建設分野の脱炭素）（模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "ninece300",
+      "receipt": "b302b9b7d25d67aa8b6bccf1487bc4bb"
     },
     {
       "date": "2026-06-14",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "rosy_worm5185",
+      "receipt": "51742b86ff659173086ab204bea3cf2d"
     },
     {
       "date": "2026-06-14",
       "productId": "article:tankan-calc-6patterns",
       "title": "総監択一式 頻出計算問題 6パターン完全攻略｜毎年3〜5問を確実な得点源にする解法集",
       "type": "article",
-      "price": 300
+      "price": 300,
+      "buyerId": "loyal_aster2551",
+      "receipt": "b72b519d9f6ce93d11b1b45bbbd14402"
     },
     {
       "date": "2026-06-14",
       "productId": "article:setsumon3-ai-society-5.0",
       "title": "Society 5.0・AIガバナンス｜設問(3)国家施策バンク",
       "type": "article",
-      "price": 300
+      "price": 300,
+      "buyerId": "nice_marten943",
+      "receipt": "145f702d88c525396a8a57654b584b5c"
     },
     {
       "date": "2026-06-14",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "bluemyjoy1004",
+      "receipt": "f7aee6aa84e08681c982d4e0c8e2d8b9"
     },
     {
       "date": "2026-06-14",
       "productId": "article:civil-2-pastexam-essay-r04",
       "title": "2級土木 施工経験記述｜令和4年度 過去問 模範答案（品質管理／工程管理 選択）",
       "type": "article",
-      "price": 600
+      "price": 600,
+      "buyerId": "cozy_phlox4101",
+      "receipt": "ccc7dc650b4130ea69f08a76cb005c67"
     },
     {
       "date": "2026-06-14",
       "productId": "article:civil-2-essay-quality-complete",
       "title": "2級土木 施工経験記述｜品質管理 完成答案集（河川築堤・函渠 ほか）",
       "type": "article",
-      "price": 600
+      "price": 600,
+      "buyerId": "cozy_phlox4101",
+      "receipt": "eb9caa8f192b915f42ef7027d4da330b"
     },
     {
       "date": "2026-06-14",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "quick_puma8900",
+      "receipt": "cf4035f75e084abca4e7010c2b77a1f9"
     },
     {
       "date": "2026-06-14",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "koba1111",
+      "receipt": "569960c788b3d2f3617c7f026d385c4a"
     },
     {
       "date": "2026-06-14",
       "productId": "article:bk-01-road-r8-yosou-ii2-1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-2-1 新モビリティ対応の道路空間再配分計画（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "noted_harte1646",
+      "receipt": "508778ffa1216115649ecba2ef2da872"
     },
     {
       "date": "2026-06-13",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "jazzy_yak6003",
+      "receipt": "0388277b04f3dd83b6811d407898fd11"
     },
     {
       "date": "2026-06-13",
       "productId": "article:civil-2-pastexam-essay-r07",
       "title": "2級土木 施工経験記述｜令和7年度 過去問 模範答案（安全管理＋工程管理）3工事",
       "type": "article",
-      "price": 600
+      "price": 600,
+      "buyerId": "cozy_phlox4101",
+      "receipt": "71f3c5b1d29aec0ab42998e8e9ee9214"
     },
     {
       "date": "2026-06-13",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "rapid_moose9708",
+      "receipt": "40f8c0ab2b388316e83493f58acd8f7e"
     },
     {
       "date": "2026-06-13",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "rapid_moose9708",
+      "receipt": "0d0a6f7e40e14c0e1bc1157fe1c86205"
     },
     {
       "date": "2026-06-13",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "takeda_y4615",
+      "receipt": "5c2e656d3e951ecff7daab4b7d104200"
     },
     {
       "date": "2026-06-12",
       "productId": "article:bk-01-road-r8-yosou-ii2-2",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-2 予想② インフラDXを活用した道路維持管理計画（予想問題＋フル模範解答）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "noted_harte1646",
+      "receipt": "2230019f98fb9f03496e0b9e6339284c"
     },
     {
       "date": "2026-06-12",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "noted_harte1646",
+      "receipt": "913dd24c9717df2ffac152d7b65c6691"
     },
     {
       "date": "2026-06-12",
       "productId": "article:r8-economic-security-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化",
       "type": "article",
-      "price": 700
+      "price": 700,
+      "buyerId": "noted_quoll7458",
+      "receipt": "ce824bfcdc5b66a4dd304079de546184"
     },
     {
       "date": "2026-06-11",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "note_fujinami",
+      "receipt": "c81ac25b64326f0bb4b3ae0e481df638"
     },
     {
       "date": "2026-06-11",
       "productId": "article:civil-2-pastexam-essay-r06",
       "title": "2級土木 施工経験記述｜令和6年度 過去問 模範答案（品質管理＋工程管理）",
       "type": "article",
-      "price": 600
+      "price": 600,
+      "buyerId": "good_willet661",
+      "receipt": "0ab659efd3d95336d4490150a76af381"
     },
     {
       "date": "2026-06-11",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "genial_gibbon127",
+      "receipt": "02d145af4a1883996425aaac5e0a9e4f"
     },
     {
       "date": "2026-06-11",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "shun01_const",
+      "receipt": "782eae4d48308386e2b4a7b8e8d2cb30"
     },
     {
       "date": "2026-06-08",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "gifted_toad7933",
+      "receipt": "113f7f686f58354ecaf87dfb8ffc89bd"
     },
     {
       "date": "2026-06-08",
       "productId": "article:tradeoff-information-management",
       "title": "情報管理 × 他4管理｜トレードオフ構造と総監的解決策",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "momimo",
+      "receipt": "323b0adca634b95672edf2cc71672620"
     },
     {
       "date": "2026-06-07",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "real_kiwi1081",
+      "receipt": "7190b8fc2f45b0e5c4397874025e5f61"
     },
     {
       "date": "2026-06-06",
       "productId": "article:tankan-calc-6patterns",
       "title": "総監択一式 頻出計算問題 6パターン完全攻略｜毎年3〜5問を確実な得点源にする解法集",
       "type": "article",
-      "price": 300
+      "price": 300,
+      "buyerId": "gifted_toad7933",
+      "receipt": "fb4878044e531cb6dbb5a381cc0c2bce"
     },
     {
       "date": "2026-06-04",
       "productId": "article:r8-ai-society-info-governance",
       "title": "令和8年度 総監記述式 R8予想問題｜AI社会 × 情報ガバナンス",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "gentle_hornet661",
+      "receipt": "a63312bffc16918bdc0a304f24ba16e6"
     },
     {
       "date": "2026-06-03",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "loyal_aster2551",
+      "receipt": "65fe88af8fb185f3529e3f7da96cb0d5"
     },
     {
       "date": "2026-06-02",
       "productId": "article:tankan-calc-6patterns",
       "title": "総監択一式 頻出計算問題 6パターン完全攻略｜毎年3〜5問を確実な得点源にする解法集",
       "type": "article",
-      "price": 300
+      "price": 300,
+      "buyerId": "gazoo_racing1210",
+      "receipt": "135c633b19a0d6451a90a93990595090"
     },
     {
       "date": "2026-06-02",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "grand_kalmia1666",
+      "receipt": "e7fa43e23ef9c1963007d0ef4694bf5b"
     },
     {
       "date": "2026-06-01",
       "productId": "article:setsumon3-economic-security",
       "title": "経済安全保障・サプライチェーン強靱化｜設問(3)国家施策バンク",
       "type": "article",
-      "price": 300
+      "price": 300,
+      "buyerId": "nice_marten943",
+      "receipt": "f132a2fcdf6218326e496ef3a5221e73"
     },
     {
       "date": "2026-06-01",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "yumebig",
+      "receipt": "7742ddddb294a1e6d772d46ac5d80b3d"
     },
     {
       "date": "2026-06-01",
       "productId": "tradeoff-5kanri",
       "title": "技術士 総監｜記述式 5管理クロス・トレードオフ全網羅",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "nice_marten943",
+      "receipt": "af787481512ff50dc5ab884168a7f248"
     },
     {
       "date": "2026-07-31",
       "productId": "article:civil-1-keiken-pack-72",
       "title": "1級土木 施工経験記述｜既設管更生工事 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "tango_training_a",
+      "receipt": "1104b1ad0cb5b714f7c4c8922e7c7096"
     },
     {
       "date": "2026-07-31",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "arc7666",
+      "receipt": "e5b7bbe17dac801a14e02d4eba4472ba"
     },
     {
       "date": "2026-07-30",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "ample_guppy3397",
+      "receipt": "f774939864044ba6c49542e4ef93b730"
     },
     {
       "date": "2026-07-30",
       "productId": "article:civil-1-keiken-pack-15",
       "title": "1級土木 施工経験記述｜橋脚フーチング マスコンクリート（5管理 完成答案）",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "guest",
+      "receipt": "00372690c595952d79cad91a35837170"
     },
     {
       "date": "2026-07-29",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "dear_daphne7097",
+      "receipt": "72efe575b73e7f0d64615cd9af916415"
     },
     {
       "date": "2026-07-29",
       "productId": "article:setsumon3-regional-revitalization",
       "title": "地方創生・東京一極集中｜設問(3)国家施策バンク",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "rapid_cobra7310",
+      "receipt": "0d6cac74751c1bdcfca970ff266636b0"
     },
     {
       "date": "2026-07-29",
       "productId": "article:tankan-retake-analysis",
       "title": "【総監再受験者向け】不合格要因を特定する3パターン分析｜B判定とC判定で根本的に異なる再受験戦略",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "rapid_cobra7310",
+      "receipt": "584588ac0b92c16ffd70ada6972aa113"
     },
     {
       "date": "2026-07-28",
       "productId": "article:civil-1-combo-essay-quality-environment",
       "title": "1級土木 施工経験記述｜品質管理×環境対策（重力式ダム本体・橋面床版舗装・漁港被覆ブロック ほか）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "noble_guppy2239",
+      "receipt": "b1817e316f5cdb79fc14d97d5ae8af5c"
     },
     {
       "date": "2026-07-28",
       "productId": "essay-core-pack",
       "title": "技術士 総監｜記述式 コアパック",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "calm_cobra6129",
+      "receipt": "9cb97c57422e510013e4795cfafe0547"
     },
     {
       "date": "2026-07-28",
       "productId": "article:tankan-retake-analysis",
       "title": "【総監再受験者向け】不合格要因を特定する3パターン分析｜B判定とC判定で根本的に異なる再受験戦略",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "calm_cobra6129",
+      "receipt": "bc662fa225001061ae34a415c3f46229"
     },
     {
       "date": "2026-07-26",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "happy_turtle8759",
+      "receipt": "c60152459bef4f05f964f3eebf8308d9"
     },
     {
       "date": "2026-07-25",
       "productId": "article:tankan-oral-exam",
       "title": "総監口頭試験20分で落ちない「業務経歴」の語り方｜5管理で再構成する実演例と想定質問対策",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "nice_marten943",
+      "receipt": "de39037321c27118f02f4e07c9b2538e"
     },
     {
       "date": "2026-07-24",
       "productId": "civil-1-experience-essay",
       "title": "1級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "fair_macaw4911",
+      "receipt": "f053e36a0d5060d198c3f50f90c92f63"
     },
     {
       "date": "2026-07-22",
       "productId": "article:civil-2-koji-bank-51",
       "title": "2級土木 施工経験記述｜河川護岸ブロック張 5管理フルカバー完成答案",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "shunn1027",
+      "receipt": "509606ee69e385191d1d3a4a94d1a8ec"
     },
     {
       "date": "2026-07-21",
       "productId": "civil-2-experience-essay",
       "title": "2級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "just_shrew3856",
+      "receipt": "a6ad56ea6a88c745d7e13b2df55b103d"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-urban-planning-r8-yosou-iii",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目III 予想問題＋模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "harukaji0316",
+      "receipt": "69cb4fb5043ecd26dd8dd670606ce176"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-environment-r8-yosou-iii",
       "title": "技術士 建設部門｜建設環境 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "human_knot5307",
+      "receipt": "1e51f9f74426e21469cb9a7aac7e92d9"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-urban-planning-r8-yosou-ii1",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "moko_mono",
+      "receipt": "04ea72ea6382ae1f754a90e8e945d88b"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-tunnel-r07-ii1",
       "title": "技術士 建設部門｜トンネル R07 選択科目II-1 模範解答（全4設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "good_emu1489",
+      "receipt": "9c6bf0340797c8157b90d9b2bbad4ef0"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-railway-r8-yosou-iii",
       "title": "技術士 建設部門｜鉄道 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "noble_dill3739",
+      "receipt": "ff90f411875c66742e14de39b0b6e84c"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tomo1947",
+      "receipt": "21a8f4e96b6188f571fcc9c6f4b5e30c"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-railway-r8-yosou-ii2",
       "title": "技術士 建設部門｜鉄道 R8予想 選択科目II-2 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "noble_dill3739",
+      "receipt": "b4c52450e68434d964db082b56c98804"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-tunnel-r8-yosou-iii",
       "title": "技術士 建設部門｜トンネル R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "good_emu1489",
+      "receipt": "a53b9016ce1f7a6e72e56a5d7b721d42"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-railway-r8-yosou-ii1",
       "title": "技術士 建設部門｜鉄道 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "noble_dill3739",
+      "receipt": "f5c9cfdde545ee77c7f78c51ec1b4ad1"
     },
     {
       "date": "2026-07-19",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "so_ri_tcg",
+      "receipt": "b13ec6e0a591e2eed5f2a268a85ac486"
     },
     {
       "date": "2026-07-19",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "suwaco55",
+      "receipt": "03b5864183673395b18d7f1897596142"
     },
     {
       "date": "2026-07-19",
       "productId": "bk-road-secondary-magazine",
       "title": "建設部門2次｜道路 選択科目 模範解答集（R03-R07）",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "suwaco55",
+      "receipt": "bd5dae4502f3cc1abbec6fba0a53ee4a"
     },
     {
       "date": "2026-07-19",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "perpetual_burn",
+      "receipt": "3331ae44472ee9cabfd041efd314b3e7"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-urban-planning-r8-yosou-iii",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目III 予想問題＋模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "alert_falcon2143",
+      "receipt": "14885638f30dc5d6063782650fdd3330"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-urban-planning-r8-yosou-ii1",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "alert_falcon2143",
+      "receipt": "40c34310756321b7949c6943e51a1507"
     },
     {
       "date": "2026-07-19",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "建設部門2次｜鋼コン 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "happy_turtle8759",
+      "receipt": "ea719eea7dfd3ec64f18fef5cc7f02bc"
     },
     {
       "date": "2026-07-19",
       "productId": "article:bk-i-r8-yosou-06-infra-dx",
       "title": "技術士 建設部門｜必須科目I R8予想⑥ インフラDX・データ活用による生産性向上と質の確保（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "62b9a597f360a8de5a42c2f6d6c659d8"
     },
     {
       "date": "2026-07-18",
       "productId": "article:essay-port-municipality-r08-1",
       "title": "令和8年度 総監記述式 模範論文｜自治体 港湾担当版（気候変動適応・グリーン港湾／R8予想①）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "happy_impala445",
+      "receipt": "c9039655e39b2b1d0fcbe87968774efe"
     },
     {
       "date": "2026-07-18",
       "productId": "article:essay-port-municipality-r08-6",
       "title": "令和8年度 総監記述式 模範論文｜自治体 港湾担当版（経済安保・供給網強靱化／R8予想⑥）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "happy_impala445",
+      "receipt": "a31d7933beb45e66a59af30f56db8e76"
     },
     {
       "date": "2026-07-18",
       "productId": "article:essay-port-municipality-r08-5",
       "title": "令和8年度 総監記述式 模範論文｜自治体 港湾担当版（生成AI・情報ガバナンス／R8予想⑤）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "happy_impala445",
+      "receipt": "2039692d1b21463554b6a902d912b82b"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-geotechnical-r8-yosou-ii2",
       "title": "技術士 建設部門｜土質及び基礎 R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "shiny_sedum6057",
+      "receipt": "18dd1204d8f6463ef5b36b02b74dfc57"
     },
     {
       "date": "2026-07-18",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "keen_oriole7224",
+      "receipt": "8e10d6072211e687b6c87befb47e38f8"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-urban-planning-r8-yosou-ii1",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "natty_frog4474",
+      "receipt": "83e88376f69f2189d73b4d9dfd923208"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-port-airport-r8-yosou-iii",
       "title": "技術士 建設部門｜港湾及び空港 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "b05e9ebcfd2d7472d7bba689c7d3833d"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-port-airport-r8-yosou-ii2",
       "title": "技術士 建設部門｜港湾及び空港 R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "d2aed0bc67ff3c9ef213d106cd2e7b71"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-port-airport-r8-yosou-ii1",
       "title": "技術士 建設部門｜港湾及び空港 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "5ebee59c77a802ddbe4608814f3bc2a0"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-environment-r8-yosou-ii1",
       "title": "技術士 建設部門｜建設環境 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "fair_lemur4023",
+      "receipt": "50ebe09d763be59d7c008c710fec5011"
     },
     {
       "date": "2026-07-18",
       "productId": "bk-railway-secondary-magazine",
       "title": "建設部門2次｜鉄道 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "fit_sedum3919",
+      "receipt": "ff3a28813f4acf2ff850fc9c6c1c7c7d"
     },
     {
       "date": "2026-07-18",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "good_snipe4514",
+      "receipt": "ef17ed91bf68e5c094e06a1b7c5c67cb"
     },
     {
       "date": "2026-07-18",
       "productId": "bk-geotechnical-secondary-magazine",
       "title": "建設部門2次｜土質基礎 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "vava25",
+      "receipt": "6cd0059d8f9de9fc81b0bce7f08c83ec"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-river-coast-r8-yosou-ii1",
       "title": "技術士 建設部門｜河川・砂防及び海岸・海洋 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "fit_bobcat1095",
+      "receipt": "91783015edd0c8c2a01214e1e280e6df"
     },
     {
       "date": "2026-07-18",
       "productId": "article:bk-tunnel-r8-yosou-ii2",
       "title": "技術士 建設部門｜トンネル R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "bf37976164d24a432950251b9f9e1c5c"
     },
     {
       "date": "2026-07-17",
       "productId": "article:tankan-calc-6patterns",
       "title": "総監択一式 頻出計算問題 6パターン完全攻略｜毎年3〜5問を確実な得点源にする解法集",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "lush_human4026",
+      "receipt": "30a267a287c1157ce758e43646edaa8e"
     },
     {
       "date": "2026-07-17",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "cool_viper8518",
+      "receipt": "b8671b28842fe5f42c1c128828c298d1"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-i-r03-required",
       "title": "技術士 建設部門｜必須科目 I R03 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "a7c90701e67d5f3fc9ae20f59f3f0b8f"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r05-ii1",
       "title": "技術士 建設部門｜建設環境 R05 選択科目II-1 模範解答（全4設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "ba4758248593aa00117c378e0f0ec408"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r05-ii2",
       "title": "技術士 建設部門｜建設環境 R05 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "c81e162374280e612e54526ac6811c15"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r05-iii",
       "title": "技術士 建設部門｜建設環境 R05 選択科目III 模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "1e94ba7c94b1bfd4846731519f4089f5"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r06-ii1",
       "title": "技術士 建設部門｜建設環境 R06 選択科目II-1 模範解答（全4設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "504cf0bd5d3e47517b7c3c522f92a09d"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r06-ii2",
       "title": "技術士 建設部門｜建設環境 R06 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "aca26f24abb52ce22f10e189e4b5d696"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r06-iii",
       "title": "技術士 建設部門｜建設環境 R06 選択科目III 模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "cf932e08bf6487f2582e8f026b4c1890"
     },
     {
       "date": "2026-07-17",
       "productId": "article:bk-environment-r07-ii1",
       "title": "技術士 建設部門｜建設環境 R07 選択科目II-1 模範解答（全4設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "ca983cc52234e8d1117cab739301ae92"
     },
     {
       "date": "2026-07-16",
       "productId": "essay-core-pack",
       "title": "技術士 総監｜記述式 コアパック",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "alert_hippo9527",
+      "receipt": "d79db04b0d8732d7394ee85951d02d29"
     },
     {
       "date": "2026-07-16",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "建設部門2次｜鋼コン 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "t_t0905tk",
+      "receipt": "4274d46d00f33bff8b34e552528c718a"
     },
     {
       "date": "2026-07-16",
       "productId": "article:r8-ai-society-info-governance",
       "title": "令和8年度 総監記述式 R8予想問題｜AI社会 × 情報ガバナンス",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "cozy_plover3726",
+      "receipt": "cc9da22c746aee55b7ad5baeceb7a094"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-environment-r07-ii2",
       "title": "技術士 建設部門｜建設環境 R07 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "c1fb3575ddcceca1da9438e7d57726d6"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-environment-r07-iii",
       "title": "技術士 建設部門｜建設環境 R07 選択科目III 模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "a362ab22f870d78ecf3bf7e169cc5bc5"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r05-required",
       "title": "技術士 建設部門｜必須科目 I R05 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "45fe6b20bc659ed34aeaad9c9571cbaf"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r04-required",
       "title": "技術士 建設部門｜必須科目I R04 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "1d0fa75c0225d884c3c2e54844e92924"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r06-required",
       "title": "技術士 建設部門｜必須科目I R06 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "5a2318d08c44efecf996351e749418a4"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r07-required",
       "title": "技術士 建設部門｜必須科目 I R07 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "99f84269b1e4cfd632cdd75cde041a73"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r8-yosou-06-infra-dx",
       "title": "技術士 建設部門｜必須科目I R8予想⑥ インフラDX・データ活用による生産性向上と質の確保（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "950be027ee7e23483f83c78906e9b359"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r8-yosou-05",
       "title": "技術士 建設部門｜必須科目I R8予想⑤ 持続可能な国土・地域づくり（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "c6312d859f3150f9b8340b85d4d0ff61"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r8-yosou-04-cn-gx",
       "title": "技術士 建設部門｜必須科目I R8予想④ カーボンニュートラル・GX（建設分野の脱炭素）（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "a38cea394cfce7d798c1b54d6cee3194"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r8-yosou-03-asset",
       "title": "技術士 建設部門｜必須科目I R8予想③ インフラ老朽化のアセットマネジメント深化（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "63397102b0843a60732f694baf15d220"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r8-yosou-02",
       "title": "技術士 建設部門｜必須科目I R8予想② 気候変動適応・国土強靱化・防災（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "4f3f6e339f27c6a3f79ceebefd4eeeae"
     },
     {
       "date": "2026-07-16",
       "productId": "article:bk-i-r8-yosou-01-ninai",
       "title": "技術士 建設部門｜必須科目I R8予想① 担い手確保 × 建設DX・生産性革命（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "5f85fa941fdf67be6d2ef5dff38cb6e3"
     },
     {
       "date": "2026-07-16",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "cool_rue2668",
+      "receipt": "064ce65c4344959bf0d0be5cbe17374a"
     },
     {
       "date": "2026-07-16",
       "productId": "article:r8-resource-circulation-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜資源循環 × サプライチェーン強靭化",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "cozy_plover3726",
+      "receipt": "0936679cbd61687cfeb398bc19c4463c"
     },
     {
       "date": "2026-07-16",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "dreamy_cedum8501",
+      "receipt": "4797c9e163771ea1e326694621e68551"
     },
     {
       "date": "2026-07-16",
       "productId": "article:r8-resource-circulation-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜資源循環 × サプライチェーン強靭化",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "022ee7b0ff0bb5ee9d491135c8354d7c"
     },
     {
       "date": "2026-07-16",
       "productId": "article:essay-sewage-municipality-r07",
       "title": "令和7年度 総監記述式 模範論文｜下水道担当版（少子高齢化）",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "guest",
+      "receipt": "6e0d5919888d31810c5b244f50cf5b72"
     },
     {
       "date": "2026-07-15",
       "productId": "essay-road-municipality-magazine",
       "title": "技術士 総監｜記述式 模範論文（自治体 道路担当）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "tomo_camper",
+      "receipt": "d13c7d81739a4915b5d3a88c2be6b9d3"
     },
     {
       "date": "2026-07-15",
       "productId": "bk-port-airport-secondary-magazine",
       "title": "建設部門2次｜港湾空港 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "cool_rue2668",
+      "receipt": "442d69a7bf884c296b0ebe4a6e52ad86"
     },
     {
       "date": "2026-07-15",
       "productId": "article:bk-urban-planning-r8-yosou-iii",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目III 予想問題＋模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tasty_azalea447",
+      "receipt": "dc77b08cbdb08be3e0374a82d6c2d5d0"
     },
     {
       "date": "2026-07-15",
       "productId": "article:bk-urban-planning-r8-yosou-ii2",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-2 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tasty_azalea447",
+      "receipt": "29f595087974a6bb4010b846e184de6a"
     },
     {
       "date": "2026-07-15",
       "productId": "article:bk-urban-planning-r8-yosou-ii1",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tasty_azalea447",
+      "receipt": "006a23dd0096d1762607d0c849461da8"
     },
     {
       "date": "2026-07-15",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "tasty_azalea447",
+      "receipt": "69cae0b34845e0a071e23afaf533d565"
     },
     {
       "date": "2026-07-15",
       "productId": "article:bk-i-r8-yosou-05",
       "title": "技術士 建設部門｜必須科目I R8予想⑤ 持続可能な国土・地域づくり（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "camp8",
+      "receipt": "2f3e734feb1a22731a73bfbef57298f5"
     },
     {
       "date": "2026-07-15",
       "productId": "article:bk-i-r8-yosou-06-infra-dx",
       "title": "技術士 建設部門｜必須科目I R8予想⑥ インフラDX・データ活用による生産性向上と質の確保（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "camp8",
+      "receipt": "273ad483eb2d4e55dc715a5ba2330bc9"
     },
     {
       "date": "2026-07-15",
       "productId": "bk-urban-planning-secondary-magazine",
       "title": "建設部門2次｜都市計画 模範解答集（R3-R7＋R8予想）",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "famous_iris3064",
+      "receipt": "d2b9ed3e3747fa1ca0706430e14c5fce"
     },
     {
       "date": "2026-07-14",
       "productId": "article:civil-2-koji-bank-68",
       "title": "2級土木 施工経験記述｜上水道配水管布設開削 5管理フルカバー完成答案",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "guest",
+      "receipt": "4e3e90cd895f7f0d99943edc6c1374e6"
     },
     {
       "date": "2026-07-14",
       "productId": "civil-1-niji-marugoto-pack",
       "title": "1級土木 二次検定まるごとパック",
       "type": "magazine",
-      "price": 11800
+      "price": 11800,
+      "buyerId": "large_drake7175",
+      "receipt": "2d34758ffb2d02d14049eda3c04e666e"
     },
     {
       "date": "2026-07-14",
       "productId": "article:bk-environment-r8-yosou-ii1",
       "title": "技術士 建設部門｜建設環境 R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "634bb5c33881cd4b14caea96b888c1f4"
     },
     {
       "date": "2026-07-14",
       "productId": "article:bk-environment-r8-yosou-ii2",
       "title": "技術士 建設部門｜建設環境 R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "7cf3ca4bc43f9dd032c7f2eab6d04782"
     },
     {
       "date": "2026-07-14",
       "productId": "article:bk-environment-r8-yosou-iii",
       "title": "技術士 建設部門｜建設環境 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "quick_briony3352",
+      "receipt": "01eceea5a07f27711d6dd4a41e7bd3c4"
     },
     {
       "date": "2026-07-14",
       "productId": "essay-general-contractor-magazine",
       "title": "技術士 総監｜記述式 模範論文（ゼネコン）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "shun01_const",
+      "receipt": "d8f57d353b9111e447dd27c901d9b4bb"
     },
     {
       "date": "2026-07-14",
       "productId": "bk-railway-secondary-magazine",
       "title": "建設部門2次｜鉄道 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "major_elk419",
+      "receipt": "63c3ba7d45603201a8d4f05b6559503b"
     },
     {
       "date": "2026-07-14",
       "productId": "bk-railway-secondary-magazine",
       "title": "建設部門2次｜鉄道 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "firm_donkey828",
+      "receipt": "09284ec613d6e0ef5eb3048c48d480e8"
     },
     {
       "date": "2026-07-13",
       "productId": "article:tankan-takuitsu-reiwa-pdf",
       "title": "技術士 総合技術監理部門｜択一 過去問PDF 令和（令和元〜7年度 全280問・全選択肢解説）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "cozy_violet7159",
+      "receipt": "b75db8b713702b0cbb08a99d0896d3e8"
     },
     {
       "date": "2026-07-13",
       "productId": "essay-road-consultant-magazine",
       "title": "総監 模範論文｜道路橋梁コンサル R3-R7+R8予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "yumebig",
+      "receipt": "380f9e6b5798f2e3b79c13f2ef76c51c"
     },
     {
       "date": "2026-07-13",
       "productId": "article:bk-steel-concrete-r8-yosou-iii",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "juicy_puma794",
+      "receipt": "289d68e479e4b5594617009b59698fc1"
     },
     {
       "date": "2026-07-12",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "dear_macaw6554",
+      "receipt": "43d376a0b044c73cef3b243c8081d872"
     },
     {
       "date": "2026-07-12",
       "productId": "article:bk-steel-concrete-r8-yosou-iii",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "fair_honest5893",
+      "receipt": "f8c60a20d41e8d7c0709255ee8e004dc"
     },
     {
       "date": "2026-07-12",
       "productId": "article:r8-climate-adaptation-green-infra",
       "title": "令和8年度 総監記述式 R8予想問題｜気候変動適応 × グリーンインフラ",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "c4274094c05851144fc8073f04259924"
     },
     {
       "date": "2026-07-12",
       "productId": "article:r8-economic-security-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "1eea3ce08964f6ce090f5040b079cffc"
     },
     {
       "date": "2026-07-12",
       "productId": "article:r8-aging-infra-preventive",
       "title": "令和8年度 総監記述式 R8予想問題｜老朽化インフラ × 予防保全",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "5afcd850123ee986483a57dc870fd06f"
     },
     {
       "date": "2026-07-12",
       "productId": "article:r8-resource-circulation-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜資源循環 × サプライチェーン強靭化",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "727c01b8ae06e5149a80ec70ed5b923e"
     },
     {
       "date": "2026-07-12",
       "productId": "bk-power-civil-secondary-magazine",
       "title": "建設部門2次｜電力土木 選択科目 模範解答集",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "kou4624",
+      "receipt": "dd92d0af188d1e51c48f5188241b4cbf"
     },
     {
       "date": "2026-07-12",
       "productId": "bk-railway-secondary-magazine",
       "title": "建設部門2次｜鉄道 選択科目 模範解答集",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "notesutani",
+      "receipt": "9b5a16cd6c681b959eb9ba1163b1b50b"
     },
     {
       "date": "2026-07-12",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "quirky_falcon866",
+      "receipt": "0a6bbafcd6237254ed954109ac71496d"
     },
     {
       "date": "2026-07-12",
       "productId": "bk-urban-planning-secondary-magazine",
       "title": "建設部門2次｜都市計画 模範解答集（R3-R7＋R8予想）",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "ffiant",
+      "receipt": "672d51c4435e48321b2a654d46844137"
     },
     {
       "date": "2026-07-12",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "建設部門2次｜鋼コン 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "quirky_falcon866",
+      "receipt": "97461b79d37d1a2e35f4032fbde5ca88"
     },
     {
       "date": "2026-07-12",
       "productId": "article:r8-economic-security-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "tk_19721203",
+      "receipt": "5dd6324e5895fba3ff026f1ceb184435"
     },
     {
       "date": "2026-07-11",
       "productId": "article:bk-i-r8-yosou-01-ninai",
       "title": "技術士 建設部門｜必須科目I R8予想① 担い手確保 × 建設DX・生産性革命（模範解答）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "lofty_auk4525",
+      "receipt": "719dfa9277ea6e7b229f54df24a2da6f"
     },
     {
       "date": "2026-07-11",
       "productId": "article:bk-04-dositu-r8-yosou-iii",
       "title": "技術士 建設部門｜土質及び基礎 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "note_pure",
+      "receipt": "dcc20bafa6d5ffd18491088c9f230fa5"
     },
     {
       "date": "2026-07-11",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "yama9381",
+      "receipt": "87de12849d47b7802c3c9eb7252d66d3"
     },
     {
       "date": "2026-07-10",
       "productId": "essay-general-contractor-magazine",
       "title": "技術士 総監｜記述式 模範論文（ゼネコン）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "novel_clover3673",
+      "receipt": "5f0b17d3a6908bab4fb0537cd347daeb"
     },
     {
       "date": "2026-07-10",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "kotaroikeda12",
+      "receipt": "7602aa766b336079428494dcefe7483c"
     },
     {
       "date": "2026-07-09",
       "productId": "bk-construction-planning-secondary-magazine",
       "title": "建設部門2次｜施工計画 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "notenoma",
+      "receipt": "bd40a9e5d1945f65c73529d5f9745df1"
     },
     {
       "date": "2026-07-09",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "major_elk419",
+      "receipt": "37dc4184d8dda43ee962666dd2deb911"
     },
     {
       "date": "2026-07-08",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "lucid_squid9943",
+      "receipt": "c8bbfc869290dad6401a2fad86e87f2a"
     },
     {
       "date": "2026-07-08",
       "productId": "essay-core-pack",
       "title": "技術士 総監｜記述式 コアパック",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "chamimoto",
+      "receipt": "8e9f2f71143f69436c2a5a1c5436d679"
     },
     {
       "date": "2026-07-08",
       "productId": "bk-environment-secondary-magazine",
       "title": "建設部門2次｜建設環境 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "gekimayu",
+      "receipt": "c22bfe4a164159701451e3937965ef44"
     },
     {
       "date": "2026-07-08",
       "productId": "bk-geotechnical-secondary-magazine",
       "title": "建設部門2次｜土質基礎 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "witty_sage1622",
+      "receipt": "89b5e648706080f4da3236a7b087a080"
     },
     {
       "date": "2026-07-07",
       "productId": "article:bk-01-road-r8-yosou-ii1",
       "title": "技術士 建設部門｜道路 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "good_snipe4514",
+      "receipt": "763a909d5dd6043a93b0e83b25f44eb5"
     },
     {
       "date": "2026-07-07",
       "productId": "article:bk-environment-r07-ii2",
       "title": "技術士 建設部門｜建設環境 R07 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "a89fb7208f91c4753246d9fdd4d0a530"
     },
     {
       "date": "2026-07-07",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "brisk_bear2140",
+      "receipt": "287e34c19906c0e8981b29baba03f697"
     },
     {
       "date": "2026-07-07",
       "productId": "bk-tunnel-secondary-magazine",
       "title": "建設部門2次｜トンネル 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "brisk_bear2140",
+      "receipt": "dd628b68471c09e4835555612594bf7f"
     },
     {
       "date": "2026-07-07",
       "productId": "article:bk-steel-concrete-r8-yosou-ii1",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-1 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "vivid_pony9341",
+      "receipt": "f6d6a7912ec8714df6ef1e15f41b46dc"
     },
     {
       "date": "2026-07-07",
       "productId": "article:bk-steel-concrete-r8-yosou-ii2",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "vivid_pony9341",
+      "receipt": "1d0a1e12f57c04ac75162c460474066b"
     },
     {
       "date": "2026-07-07",
       "productId": "article:bk-steel-concrete-r8-yosou-iii",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "vivid_pony9341",
+      "receipt": "7c823487c34f26d778ea2e379264e969"
     },
     {
       "date": "2026-07-07",
       "productId": "article:bk-port-airport-r8-yosou-iii",
       "title": "技術士 建設部門｜港湾及び空港 R8予想 選択科目III 予想問題＋模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "genial_otter7860",
+      "receipt": "77f30f3480e0d008619b76f6e3fb9b0e"
     },
     {
       "date": "2026-07-06",
       "productId": "article:bk-urban-planning-r8-yosou-ii1",
       "title": "技術士 建設部門｜都市及び地方計画 R8予想 選択科目II-1 模範解答（全4予想設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "hana_yamaguchi",
+      "receipt": "af8a67fc23a117a77c2bd0d2d26c409b"
     },
     {
       "date": "2026-07-06",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "maiko724",
+      "receipt": "dd27ce33cf7d8ee8af90140471e15614"
     },
     {
       "date": "2026-07-06",
       "productId": "bk-road-pack",
       "title": "建設部門2次｜道路まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "real_condor1065",
+      "receipt": "13653fd01afd0232532703cdd8a9b8cf"
     },
     {
       "date": "2026-07-06",
       "productId": "bk-road-secondary-magazine",
       "title": "建設部門2次｜道路 選択科目 模範解答集（R03-R07）",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "light_ixia2090",
+      "receipt": "a9e227db8047dc5718f7dc31bb12ae03"
     },
     {
       "date": "2026-07-06",
       "productId": "bk-geotechnical-secondary-magazine",
       "title": "建設部門2次｜土質基礎 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "moral_yucca8790",
+      "receipt": "b7d3596faa85879b592e6038ae6cfa97"
     },
     {
       "date": "2026-07-05",
       "productId": "essay-river-consultant-magazine",
       "title": "技術士 総監｜記述式 模範論文（建設コンサル 河川・砂防）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "legit_crane4675",
+      "receipt": "e52a2d0b0e00cf461c9310d74c834d75"
     },
     {
       "date": "2026-07-05",
       "productId": "article:bk-steel-concrete-r07-ii2",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R07 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "dear_chimp8480",
+      "receipt": "e90616fe8c4936d20f272a60e6df77c9"
     },
     {
       "date": "2026-07-04",
       "productId": "bk-environment-secondary-magazine",
       "title": "建設部門2次｜建設環境 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "yasukoto_4971",
+      "receipt": "a529dfc71a58219f489358e16c744ccf"
     },
     {
       "date": "2026-07-04",
       "productId": "article:bk-steel-concrete-r8-yosou-ii2",
       "title": "技術士 建設部門｜鋼構造及びコンクリート R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "lofty_auk4525",
+      "receipt": "6f549abbef8f20675d8020e5cb3b229d"
     },
     {
       "date": "2026-07-03",
       "productId": "article:r8-economic-security-supply-chain",
       "title": "令和8年度 総監記述式 R8予想問題｜経済安全保障 × サプライチェーン強靱化",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "mute_hippo2539",
+      "receipt": "64744c0a11417497fcea56dc73124cdc"
     },
     {
       "date": "2026-07-03",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "建設部門2次｜鋼コン 選択科目 模範解答集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "human_peony7240",
+      "receipt": "b27b334e6425e97647d4240bee7204b3"
     },
     {
       "date": "2026-07-03",
       "productId": "essay-water-municipality-magazine",
       "title": "総監 模範論文｜自治体上水道担当 R3-R7+R8予想",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "modern_swift9827",
+      "receipt": "d39d283f9c1386a521da8564f77c8679"
     },
     {
       "date": "2026-07-03",
       "productId": "tradeoff-5kanri",
       "title": "技術士 総監｜記述式 5管理クロス・トレードオフ全網羅",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "jazzy_yak6003",
+      "receipt": "fd808f10b561e2f1391440cf2ff69db7"
     },
     {
       "date": "2026-07-03",
       "productId": "r8-essay-forecast",
       "title": "技術士 総監｜記述式 R8予想問題集 2026最終予想",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "236_656",
+      "receipt": "1c17b2d595e2c1fd8fbdccc48ee10734"
     },
     {
       "date": "2026-07-01",
       "productId": "bk-road-secondary-magazine",
       "title": "建設部門2次｜道路 選択科目 模範解答集（R03-R07）",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "clever_macaw939",
+      "receipt": "dce9f580a598c6ad3bd6c5fc33a7315b"
     },
     {
       "date": "2026-07-01",
       "productId": "pe-construction-required-magazine",
       "title": "技術士 建設部門 2次｜必須科目I 模範解答集",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "pure_lilac5058",
+      "receipt": "dd8a7adacfa3a483bdb057d81547a3c1"
     },
     {
       "date": "2026-07-01",
       "productId": "article:r8-ai-society-info-governance",
       "title": "令和8年度 総監記述式 R8予想問題｜AI社会 × 情報ガバナンス",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "mute_hippo2539",
+      "receipt": "d8509164774c7bf0ce0e0feeeef2be9a"
     },
     {
       "date": "2026-09-29",
       "productId": "membership:civil-lab-annual",
       "title": "通年プラン｜過去問＆月例予想",
       "type": "membership",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "good_willet661",
+      "receipt": "ce91c0db860a07c02f933393d42b7880"
     },
     {
       "date": "2026-09-29",
       "productId": "article:civil-1-keiken-pack-105",
       "title": "1級土木 施工経験記述｜鋼道路橋塗替塗装 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "tender_crane6059",
+      "receipt": "4ff83f1b5d11b1ee0b8de7c64f2ec7d8"
     },
     {
       "date": "2026-09-28",
       "productId": "article:pe1-anki-note",
       "title": "技術士 第一次試験｜直前暗記ノート（一問一答156問・基礎科目・適性科目・専門科目 建設部門）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "happy_turtle8759",
+      "receipt": "5164df2549e45158a19b3b1b186b01c8"
     },
     {
       "date": "2026-09-28",
       "productId": "civil-1-keiken-complete-pack",
       "title": "1級土木 施工経験記述｜完全攻略パック",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "vivid_minnow1231",
+      "receipt": "6b7d12ceada46a1a5b55cee34fd56637"
     },
     {
       "date": "2026-09-27",
       "productId": "article:civil-1-keiken-pack-68",
       "title": "1級土木 施工経験記述｜上水道配水管布設（開削）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "prime_quokka9142",
+      "receipt": "b2e546cc9611b93fe90a9785a7a3d825"
     },
     {
       "date": "2026-09-27",
       "productId": "article:civil-2-koji-bank-63",
       "title": "2級土木 施工経験記述｜下水道管渠開削 5管理フルカバー完成答案",
       "type": "article",
-      "price": 1680
+      "price": 1680,
+      "buyerId": "ample_panda5259",
+      "receipt": "1caf5f9c22208026bcea284ec6005351"
     },
     {
       "date": "2026-09-27",
       "productId": "civil-1-keiken-complete-pack",
       "title": "1級土木 施工経験記述｜完全攻略パック",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "fit_garlic5824",
+      "receipt": "5999fc89c0efccf111d499820ffe2e18"
     },
     {
       "date": "2026-09-26",
       "productId": "article:civil-1-keiken-pack-105",
       "title": "1級土木 施工経験記述｜鋼道路橋塗替塗装 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "moral_frog2060",
+      "receipt": "74e3723b6353011a4287d51a5ef980da"
     },
     {
       "date": "2026-09-26",
       "productId": "civil-1-experience-essay",
       "title": "1級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "rich_poppy7797",
+      "receipt": "cdac8a601590cd4e941bc6c373b7c401"
     },
     {
       "date": "2026-09-25",
       "productId": "civil-1-niji-marugoto-pack",
       "title": "1級土木 二次検定まるごとパック",
       "type": "magazine",
-      "price": 11800
+      "price": 11800,
+      "buyerId": "regal_viper8918",
+      "receipt": "8b2e150968745ac2f304915585e912c4"
     },
     {
       "date": "2026-09-24",
       "productId": "article:civil-2-koji-bank-107",
       "title": "2級土木 施工経験記述｜道路ブロック積擁壁更新工事 5管理フルカバー",
       "type": "article",
-      "price": 1680
+      "price": 1680,
+      "buyerId": "hata_3",
+      "receipt": "499ef19f7076b456f83d47797e56dea8"
     },
     {
       "date": "2026-09-23",
       "productId": "article:civil-1-keiken-pack-33",
       "title": "1級土木 施工経験記述｜深礎杭（人力掘削・山岳急斜面）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "tender_viola1484",
+      "receipt": "d6834874b2ad5f42d3e93084906700af"
     },
     {
       "date": "2026-09-23",
       "productId": "article:civil-1-essay-schedule-complete",
       "title": "1級土木 施工経験記述｜工程管理 完成答案集（大規模造成・山岳トンネル・連続立体交差 ほか）",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "fit_garlic5824",
+      "receipt": "fe38277c43097499e041b2b65dd4a636"
     },
     {
       "date": "2026-09-22",
       "productId": "article:civil-1-keiken-pack-68",
       "title": "1級土木 施工経験記述｜上水道配水管布設（開削）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "guest",
+      "receipt": "a0ffcc0a445ee557fcdbb5c7851ed71e"
     },
     {
       "date": "2026-09-19",
       "productId": "article:civil-1-anki-note",
       "title": "1級土木 二次学科記述｜直前暗記ノート（穴埋め頻出語句 一問一答）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "regal_bison3166",
+      "receipt": "ce9da838dc94c0824e500c16ee72777f"
     },
     {
       "date": "2026-09-19",
       "productId": "civil-1-gakka-kijutsu",
       "title": "1級土木 二次学科記述｜テーマ別 出る順",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "regal_bison3166",
+      "receipt": "a777ad3768dd5df80fea70f407c93a1a"
     },
     {
       "date": "2026-09-18",
       "productId": "membership:civil-lab-annual",
       "title": "通年プラン｜過去問＆月例予想",
       "type": "membership",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "regal_bison3166",
+      "receipt": "e02e31621242a5f9a11d5b2372cb49a4"
     },
     {
       "date": "2026-09-18",
       "productId": "article:civil-1-keiken-pack-03",
       "title": "1級土木 施工経験記述｜宅地造成 大規模切盛土（5管理 完成答案）",
       "type": "article",
-      "price": 1280
+      "price": 1280,
+      "buyerId": "guest",
+      "receipt": "a4f2435855bda1a8302df51b6d46f576"
     },
     {
       "date": "2026-09-18",
       "productId": "article:civil-1-keiken-pack-68",
       "title": "1級土木 施工経験記述｜上水道配水管布設（開削）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "eisuke327",
+      "receipt": "60bd47cbe3f40074a29a7e089cf973a1"
     },
     {
       "date": "2026-09-17",
       "productId": "article:civil-1-keiken-pack-73",
       "title": "1級土木 施工経験記述｜水道管 不断水工事 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "eager_whale6335",
+      "receipt": "a91eeddfd84d8b8bd951c87821060beb"
     },
     {
       "date": "2026-09-17",
       "productId": "civil-2-chokuzen-pack",
       "title": "2級土木 二次｜直前総仕上げパック",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "morikawa0619",
+      "receipt": "7bda1eda6b529b32c620bc09a2be89fc"
     },
     {
       "date": "2026-09-17",
       "productId": "article:civil-1-keiken-pack-87",
       "title": "1級土木 施工経験記述｜山岳トンネル（NATM・発破掘削）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "nice_drake9543",
+      "receipt": "e037308399c01013ac5c00a377f34426"
     },
     {
       "date": "2026-09-12",
       "productId": "civil-2-pastexam-essay",
       "title": "2級土木 施工経験記述｜過去問 模範答案集（R03-R07）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "happy_canna4828",
+      "receipt": "36c3f58a7209a4373cda3978a05e2070"
     },
     {
       "date": "2026-09-07",
       "productId": "article:civil-1-keiken-pack-55",
       "title": "1級土木 施工経験記述｜河道掘削・しゅんせつ（出水期・水中作業）5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "cute_hawk5222",
+      "receipt": "fb82011cccc2a8fd72b0f28f66beacc8"
     },
     {
       "date": "2026-09-07",
       "productId": "article:civil-1-keiken-pack-105",
       "title": "1級土木 施工経験記述｜鋼道路橋塗替塗装 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "shiny_duck415",
+      "receipt": "d5349313033a5b5393d185358b88da09"
     },
     {
       "date": "2026-09-06",
       "productId": "article:civil-2-koji-bank-08",
       "title": "2級土木 施工経験記述｜補強土壁（テールアルメ）5管理フルカバー完成答案",
       "type": "article",
-      "price": 1680
+      "price": 1680,
+      "buyerId": "guest",
+      "receipt": "dd5eb749869c10ef0a0d7f1b2d7787ff"
     },
     {
       "date": "2026-09-06",
       "productId": "article:tankan-takuitsu-reiwa-pdf",
       "title": "技術士 総合技術監理部門｜択一 過去問PDF 令和（令和元〜7年度 全280問・全選択肢解説）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "8600734",
+      "receipt": "fe8f4842a33cc2546f527d132c898ddd"
     },
     {
       "date": "2026-09-05",
       "productId": "article:cce-persona-namacon-durability",
       "title": "コンクリート主任技士 小論文 模範答案｜生コン工場｜耐久性",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "guest",
+      "receipt": "1fe5954d0b1c89a9bc9af2797f77c685"
     },
     {
       "date": "2026-09-05",
       "productId": "membership:civil-lab-annual",
       "title": "通年プラン｜過去問＆月例予想",
       "type": "membership",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "fresh_mint3773",
+      "receipt": "5299e94b928c1c466218ecf03f2a7bbd"
     },
     {
       "date": "2026-09-04",
       "productId": "article:civil-1-keiken-pack-105",
       "title": "1級土木 施工経験記述｜鋼道路橋塗替塗装 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "guest",
+      "receipt": "20e94acd8a43ca05cbcf79c01a69599e"
     },
     {
       "date": "2026-09-04",
       "productId": "civil-2-koji-bank",
       "title": "2級土木 施工経験記述｜想定工事バンク 5管理フル",
       "type": "magazine",
-      "price": 5480
+      "price": 5480,
+      "buyerId": "holy_racoon7093",
+      "receipt": "3ec179c044f57c4f178a67dbc8b31fb4"
     },
     {
       "date": "2026-09-04",
       "productId": "article:cce-persona-namacon-environment",
       "title": "コンクリート主任技士 小論文 模範答案｜生コン工場｜環境配慮",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "guest",
+      "receipt": "6b97520f5d37cded181d624cdef62c80"
     },
     {
       "date": "2026-09-03",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック｜全20ペルソナ・全217記事",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "hip_gibbon3719",
+      "receipt": "c22b25e66979cc9858a430da0d40ed7e"
     },
     {
       "date": "2026-09-03",
       "productId": "civil-1-keiken-complete-pack",
       "title": "1級土木 施工経験記述｜完全攻略パック",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "moka_0503",
+      "receipt": "33316efa50d4038d02c0afcf49a12b2b"
     },
     {
       "date": "2026-09-01",
       "productId": "article:cce-mix-calculation-practice",
       "title": "コンクリート主任技士｜配合計算 実戦演習12問（途中式・全選択肢解説）",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "yumu_1006",
+      "receipt": "326544b44a6a9073b10733faf216cc06"
     },
     {
       "date": "2026-10-30",
       "productId": "cce-marugoto-pack",
       "title": "コンクリート主任技士 まるごとパック",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "leal_rue602",
+      "receipt": "4dd7597ba38f9f5d394b6c26ad082935"
     },
     {
       "date": "2026-10-27",
       "productId": "pe1-chokuzen-pack",
       "title": "技術士 第一次試験｜直前パック",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "long_zebra7537",
+      "receipt": "be03850bfbcd7ea82e7c3d5ab8ab821a"
     },
     {
       "date": "2026-10-25",
       "productId": "cce-goukaku-design-consultant-pack",
       "title": "主任技士 合格パック｜設計コンサルタントの択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "umekiti_",
+      "receipt": "27ebba9403177e786464ecce43b72b53"
     },
     {
       "date": "2026-10-24",
       "productId": "civil-2-keiken-water-drainage-pack",
       "title": "2級土木 施工経験記述｜上下水道・管工事 8工事",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "light_clam9702",
+      "receipt": "cdb629c2747f7ad03c4e10a55b028d6e"
     },
     {
       "date": "2026-10-24",
       "productId": "civil-2-experience-essay",
       "title": "2級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "light_clam9702",
+      "receipt": "4521d664e8925f63c45b0e140a35fbdb"
     },
     {
       "date": "2026-10-24",
       "productId": "pe1-chokuzen-pack",
       "title": "技術士 第一次試験｜直前パック",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "keen_flea2440",
+      "receipt": "5d5f5ade4f7b2cab3ed5254ead5da690"
     },
     {
       "date": "2026-10-22",
       "productId": "pe1-chokuzen-pack",
       "title": "技術士 第一次試験｜直前パック",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "easy_stoat2827",
+      "receipt": "5cd7f63f4a8689d82f23f3d2506ac7a5"
     },
     {
       "date": "2026-10-21",
       "productId": "article:civil-2-koji-bank-65",
       "title": "2級土木 施工経験記述｜小口径推進工法 5管理フルカバー完成答案",
       "type": "article",
-      "price": 1680
+      "price": 1680,
+      "buyerId": "guest",
+      "receipt": "65f4ba0c84dd4365d553526cfacb88d4"
     },
     {
       "date": "2026-10-21",
       "productId": "civil-2-chokuzen-pack",
       "title": "2級土木 二次｜直前総仕上げパック",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "yanju_",
+      "receipt": "23fc14d9433eb76d41ea0073dc0f6b61"
     },
     {
       "date": "2026-10-16",
       "productId": "cce-goukaku-namacon-pack",
       "title": "主任技士 合格パック｜生コン工場の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "clear_toad8877",
+      "receipt": "69f06f0eaeb423fdbde15d5296fc04ce"
     },
     {
       "date": "2026-10-12",
       "productId": "article:pe-construction-oral-guide",
       "title": "技術士 建設部門｜口頭試験対策 — 令和8年度 改訂コンピテンシー対応の想定問答バンクと合格発表後の準備ロードマップ",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "hip_gibbon3719",
+      "receipt": "e21a0db7fabc5fefd1635cff5d5ad91c"
     },
     {
       "date": "2026-10-10",
       "productId": "civil-2-niji-marugoto-pack",
       "title": "2級土木 二次検定まるごとパック",
       "type": "magazine",
-      "price": 8800
+      "price": 8800,
+      "buyerId": "tomochin3150",
+      "receipt": "67e26768a23b68e5e996240653fba37c"
     },
     {
       "date": "2026-10-08",
       "productId": "bk-geotechnical-pack",
       "title": "技術士 建設部門｜土質基礎まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "cheeky_flea7898",
+      "receipt": "70a0fe16b8279d69a9363c82aa4d983d"
     },
     {
       "date": "2026-10-07",
       "productId": "civil-2-experience-essay",
       "title": "2級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "frtknt_8895",
+      "receipt": "4c669049ed20dbacc3e693342a38d0d5"
     },
     {
       "date": "2026-10-07",
       "productId": "article:civil-2-anki-note",
       "title": "2級土木 二次学科記述｜直前暗記ノート（穴埋め頻出語句 一問一答）",
       "type": "article",
-      "price": 580
+      "price": 580,
+      "buyerId": "large_drake7175",
+      "receipt": "b6a5f82cd5aa366aaf7692fc339e30b4"
     },
     {
       "date": "2026-10-04",
       "productId": "bk-port-airport-secondary-magazine",
       "title": "技術士 建設部門｜港湾空港 選択科目 模範解答集 R3-R8",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "hearty_crocus745",
+      "receipt": "ecacf80a2318bb620436dae4250134d0"
     },
     {
       "date": "2026-10-04",
       "productId": "civil-1-chokuzen-pack",
       "title": "1級土木 二次｜直前総仕上げパック",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "moral_racoon7872",
+      "receipt": "fa4d76c60fe4d211a50f9e393f2e0045"
     },
     {
       "date": "2026-10-03",
       "productId": "civil-2-keiken-park-private-pack",
       "title": "2級土木 施工経験記述｜公園・公共施設・民間外構 6工事",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "kadotaku_3313",
+      "receipt": "41c284833de501ba8c3ec500e6cd7e44"
     },
     {
       "date": "2026-10-02",
       "productId": "civil-2-experience-essay",
       "title": "2級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "skkhk0328",
+      "receipt": "6d1f4d2ad90de3337221d782895ec3b2"
     },
     {
       "date": "2026-10-02",
       "productId": "civil-2-chokuzen-pack",
       "title": "2級土木 二次｜直前総仕上げパック",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "ripe_pansy9021",
+      "receipt": "ca240602841765fac9ba1c656335dbcc"
     },
     {
       "date": "2026-10-02",
       "productId": "article:civil-1-keiken-pack-72",
       "title": "1級土木 施工経験記述｜既設管更生工事 5管理 完成答案",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "yutomo6166",
+      "receipt": "a9c818b612a34021eedbe499a1743af0"
     },
     {
       "date": "2026-10-01",
       "productId": "civil-2-experience-essay",
       "title": "2級土木 施工経験記述｜工種×テーマ別 完成答案集",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "masaki_0043",
+      "receipt": "808153d1961413a6fb07bd1713fe692a"
     },
     {
       "date": "2026-11-29",
       "productId": "article:bk-04-dositu-r08-ii2",
       "title": "技術士 建設部門｜土質及び基礎 R08 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "21de50c6713eadcfb717060fe3eb15cb"
     },
     {
       "date": "2026-11-29",
       "productId": "article:pipe-work-1-r8-yosou",
       "title": "1級管工事施工管理技士 第二次検定 令和8年度 出題予想と模範解答（問題4 空調・問題5 衛生）",
       "type": "article",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "chic_dill7847",
+      "receipt": "8a88c146e31951fa07da71b3e2090ed3"
     },
     {
       "date": "2026-11-29",
       "productId": "article:bk-04-dositu-r08-ii1",
       "title": "技術士 建設部門｜土質及び基礎 R08 選択科目II-1 模範解答（全4設問）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "2567b08b7be1ee6ceceeeb793de7e96c"
     },
     {
       "date": "2026-11-29",
       "productId": "cce-goukaku-civil-contractor-pack",
       "title": "主任技士 合格パック｜ゼネコン土木施工の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "sesame_mackerel",
+      "receipt": "313ab2e818f020f6c086f99958111682"
     },
     {
       "date": "2026-11-29",
       "productId": "article:bk-04-dositu-r08-iii",
       "title": "技術士 建設部門｜土質及び基礎 R08 選択科目III 模範解答（III-1・III-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "shota_noda",
+      "receipt": "df2bbf742afb91a9bd08e0cc08fad043"
     },
     {
       "date": "2026-11-28",
       "productId": "cce-reiwa-building-contractor-pack",
       "title": "主任技士 小論文｜ゼネコン建築施工 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "nagare3773",
+      "receipt": "38dbaa44799e7ed83209455ef77f20bf"
     },
     {
       "date": "2026-11-28",
       "productId": "ce-marugoto-pack",
       "title": "コンクリート技士 択一｜まるごとパック",
       "type": "magazine",
-      "price": 2380
+      "price": 2380,
+      "buyerId": "wise_tulip4575",
+      "receipt": "a791d4e7a40abeb3c9466d2c85a17571"
     },
     {
       "date": "2026-11-26",
       "productId": "article:tankan-retake-analysis",
       "title": "【総監再受験者向け】不合格要因を特定する3パターン分析｜B判定とC判定で根本的に異なる再受験戦略",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "sexy_runner1195",
+      "receipt": "bbba06173393bdccb0d53e8358424e3a"
     },
     {
       "date": "2026-11-26",
       "productId": "cce-goukaku-civil-contractor-pack",
       "title": "主任技士 合格パック｜ゼネコン土木施工の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "imadariki",
+      "receipt": "4552f66df5844d774e1cdae30f0bdb0d"
     },
     {
       "date": "2026-11-26",
       "productId": "cce-reiwa-civil-contractor-pack",
       "title": "主任技士 小論文｜ゼネコン土木施工 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "kappa_ind",
+      "receipt": "17884cd4c5e439e3eb32b6b9f54c9c16"
     },
     {
       "date": "2026-11-25",
       "productId": "pe-water-supply-pack",
       "title": "上下水道部門2次｜上水道まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "manjuumanmaru",
+      "receipt": "6b12601d3b382725934caeece3d64fae"
     },
     {
       "date": "2026-11-25",
       "productId": "article:tankan-oral-complete",
       "title": "総監口頭試験 完全準備システム｜筆記合格発表から本番までのロードマップと4領域・計25問の想定問答バンク",
       "type": "article",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "shun01_const",
+      "receipt": "6974b052351dfd3cc521ffa38b6778d3"
     },
     {
       "date": "2026-11-25",
       "productId": "cce-goukaku-precast-pack",
       "title": "主任技士 合格パック｜プレキャスト工場の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "gay_hippo263",
+      "receipt": "05772ca23b43a1fb015a067b75fd797c"
     },
     {
       "date": "2026-11-24",
       "productId": "bk-construction-planning-pack",
       "title": "技術士 建設部門｜施工計画まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "dragon_kingdom",
+      "receipt": "b186ba3203ce53465acfe2eac32be9c5"
     },
     {
       "date": "2026-11-24",
       "productId": "essay-road-paving-contractor-magazine",
       "title": "技術士 総監｜道路舗装施工の記述式5年分",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "dragon_kingdom",
+      "receipt": "b682e0d1b250dab99afcc905412c1d5d"
     },
     {
       "date": "2026-11-24",
       "productId": "pe-water-sewerage-pack",
       "title": "上下水道部門2次｜下水道まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "vast_marten773",
+      "receipt": "19d00747a3b9ffd6684ac02f3cd126a0"
     },
     {
       "date": "2026-11-24",
       "productId": "cce-reiwa-maintenance-pack",
       "title": "主任技士 小論文｜維持管理・補修 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "hiuni_0001",
+      "receipt": "4cbae78871e838649aac25757a847c7b"
     },
     {
       "date": "2026-11-23",
       "productId": "article:cce-reiwa-civil-contractor-durability",
       "title": "コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜耐久性の向上・維持管理｜令和形式",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "calm_daphne103",
+      "receipt": "e5d415802d60554e26c7d06a5386cde5"
     },
     {
       "date": "2026-11-23",
       "productId": "article:cce-reiwa-maintenance-climate-quality",
       "title": "コンクリート主任技士 小論文 模範答案｜維持管理・補修｜気候変動と品質確保｜令和形式",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "calm_daphne103",
+      "receipt": "a16a0d0b54e734096c9fdb02de15b856"
     },
     {
       "date": "2026-11-22",
       "productId": "essay-river-consultant-magazine",
       "title": "技術士 総監｜記述式 模範論文（建設コンサル 河川・砂防）",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "famous_eel211",
+      "receipt": "017a93337e866ce6b3aa2fc753935204"
     },
     {
       "date": "2026-11-22",
       "productId": "bk-geotechnical-pack",
       "title": "技術士 建設部門｜土質基礎まるごと合格パック",
       "type": "magazine",
-      "price": 4980
+      "price": 4980,
+      "buyerId": "serene_yak7587",
+      "receipt": "5eca6a37f04006f9509f6bd4713273da"
     },
     {
       "date": "2026-11-22",
       "productId": "bk-construction-planning-secondary-magazine",
       "title": "技術士 建設部門｜施工計画 選択科目 模範解答集 R3-R8",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "rcraumen",
+      "receipt": "eea47d9f778cbf939cf62603d4230277"
     },
     {
       "date": "2026-11-22",
       "productId": "essay-road-paving-contractor-magazine",
       "title": "技術士 総監｜道路舗装施工の記述式5年分",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "chacha_1976",
+      "receipt": "dd49931c347a899f8b738547208ceaec"
     },
     {
       "date": "2026-11-22",
       "productId": "cce-reiwa-precast-pack",
       "title": "主任技士 小論文｜プレキャスト工場 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "dandy_sorrel4165",
+      "receipt": "fcd47b6e17a52c3d8b4ba4ab09aaebcb"
     },
     {
       "date": "2026-11-22",
       "productId": "tankan-reading-guide",
       "title": "技術士 総監｜5管理 テキスト精読ガイド",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "chacha_1976",
+      "receipt": "7f4ccb4e45e5bde257decff4e8cfca47"
     },
     {
       "date": "2026-11-22",
       "productId": "tradeoff-5kanri",
       "title": "技術士 総監｜記述式 5管理クロス・トレードオフ全網羅",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "009110",
+      "receipt": "1a0e5361f130918870e16142d84c322b"
     },
     {
       "date": "2026-11-21",
       "productId": "essay-complete-pack",
       "title": "技術士 総監 記述式 完全パック｜21ペルソナ222記事",
       "type": "magazine",
-      "price": 9800
+      "price": 9800,
+      "buyerId": "chacha_1976",
+      "receipt": "8a70adfec3e1240b24b847c1cca950b7"
     },
     {
       "date": "2026-11-21",
       "productId": "article:tankan-oral-complete",
       "title": "総監口頭試験 完全準備システム｜筆記合格発表から本番までのロードマップと4領域・計25問の想定問答バンク",
       "type": "article",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "happy_impala445",
+      "receipt": "8e83f8f560b334182c17b9533c265768"
     },
     {
       "date": "2026-11-21",
       "productId": "article:tankan-oral-exam",
       "title": "総監口頭試験20分で落ちない「業務経歴」の語り方｜5管理で再構成する実演例と想定質問対策",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "hip_duck4911",
+      "receipt": "adb28794ba435efda8eb55f273b3a797"
     },
     {
       "date": "2026-11-21",
       "productId": "cce-reiwa-civil-contractor-pack",
       "title": "主任技士 小論文｜ゼネコン土木施工 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "firm_whale8030",
+      "receipt": "8e6bada86dc5571961b4553a6cabd633"
     },
     {
       "date": "2026-11-18",
       "productId": "article:tankan-takuitsu-heisei-pdf",
       "title": "技術士 総合技術監理部門｜択一 過去問PDF 平成（平成21〜30年度 全400問・全選択肢解説）",
       "type": "article",
-      "price": 980
+      "price": 980,
+      "buyerId": "heavyindustry",
+      "receipt": "b91579b856b73a83bde4fb1c91227eea"
     },
     {
       "date": "2026-11-18",
       "productId": "pe1-chokuzen-pack",
       "title": "技術士 第一次試験｜直前パック",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "merry_allium8138",
+      "receipt": "4cc9e5d436bf26354483d38142c9fcf1"
     },
     {
       "date": "2026-11-17",
       "productId": "cce-reiwa-civil-contractor-pack",
       "title": "主任技士 小論文｜ゼネコン土木施工 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "novel_newt9580",
+      "receipt": "d1544118284922e3a4dd1cb33aaa7414"
     },
     {
       "date": "2026-11-17",
       "productId": "article:pe-construction-oral-guide",
       "title": "技術士 建設部門｜口頭試験対策 — 令和8年度 改訂コンピテンシー対応の想定問答バンクと合格発表後の準備ロードマップ",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "guest",
+      "receipt": "64a6c385621e1e32386f503bf53d08b1"
     },
     {
       "date": "2026-11-16",
       "productId": "surveyor-gogo-pack",
       "title": "測量士 午後記述式｜まるごと合格パック",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "witty_laelia8938",
+      "receipt": "3d13818a349106e8d840d55ee541f3d9"
     },
     {
       "date": "2026-11-16",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "技術士 建設部門｜鋼コン 選択科目 模範解答集 R3-R8",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "wise_liger8107",
+      "receipt": "158c5802fa8a6839c9070f9cc2029755"
     },
     {
       "date": "2026-11-15",
       "productId": "ce-marugoto-pack",
       "title": "コンクリート技士 択一｜まるごとパック",
       "type": "magazine",
-      "price": 2380
+      "price": 2380,
+      "buyerId": "holy_dog3118",
+      "receipt": "e8f7469fe9fcd0a20e2f72f99e7bd680"
     },
     {
       "date": "2026-11-15",
       "productId": "cce-goukaku-civil-contractor-pack",
       "title": "主任技士 合格パック｜ゼネコン土木施工の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "genial_laelia535",
+      "receipt": "1e4b242e9174a0ab095adac349a3c931"
     },
     {
       "date": "2026-11-15",
       "productId": "pe1-chokuzen-pack",
       "title": "技術士 第一次試験｜直前パック",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "dreamy_allium933",
+      "receipt": "d6d90f049243307dc1b9b6eb8acf5b4a"
     },
     {
       "date": "2026-11-15",
       "productId": "article:cce-reiwa-civil-contractor-workforce",
       "title": "コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜担い手不足と品質確保｜令和形式",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "calm_daphne103",
+      "receipt": "65cef2dc59c6b25a805db0d0a08716ba"
     },
     {
       "date": "2026-11-15",
       "productId": "article:cce-reiwa-civil-contractor-productivity",
       "title": "コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜生産性向上・DX｜令和形式",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "calm_daphne103",
+      "receipt": "39e344660503492616632d33d06faedc"
     },
     {
       "date": "2026-11-15",
       "productId": "article:cce-reiwa-civil-contractor-environment",
       "title": "コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜環境負荷低減｜令和形式",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "calm_daphne103",
+      "receipt": "57135304f1ec3ef6478092c2fc3ce390"
     },
     {
       "date": "2026-11-14",
       "productId": "cce-reiwa-civil-contractor-pack",
       "title": "主任技士 小論文｜ゼネコン土木施工 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "honest_ram4331",
+      "receipt": "3bd840a8caee0e41f621d8d1f13957d2"
     },
     {
       "date": "2026-11-13",
       "productId": "cce-reiwa-testing-pack",
       "title": "主任技士 小論文｜試験・検査機関 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "honest_ram4331",
+      "receipt": "eb5863c09edded1acb759f4260b8a90a"
     },
     {
       "date": "2026-11-13",
       "productId": "article:bk-construction-planning-r08-ii2",
       "title": "技術士 建設部門｜施工計画、施工設備及び積算 R08 選択科目II-2 模範解答（II-2-1・II-2-2）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "ready_acacia5859",
+      "receipt": "188b619e6a18bf328a7df027131f10c7"
     },
     {
       "date": "2026-11-13",
       "productId": "article:ce-r8-mc-40",
       "title": "コンクリート技士｜令和8年度 四肢択一 予想40問（6分野・全選択肢解説）",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "yuya730",
+      "receipt": "a4c17fe2829e25b1bf480091905694a7"
     },
     {
       "date": "2026-11-12",
       "productId": "article:pe-construction-oral-guide",
       "title": "技術士 建設部門｜口頭試験対策 — 令和8年度 改訂コンピテンシー対応の想定問答バンクと合格発表後の準備ロードマップ",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "loyal_myrtle7198",
+      "receipt": "5ccd6813fe774f8eb163392304a266e2"
     },
     {
       "date": "2026-11-12",
       "productId": "cce-reiwa-design-consultant-pack",
       "title": "主任技士 小論文｜設計コンサルタント 令和形式5テーマ",
       "type": "magazine",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "rosy_ibis6514",
+      "receipt": "94635a8b3e7b75b789a119dff5b9a632"
     },
     {
       "date": "2026-11-12",
       "productId": "cce-goukaku-namacon-pack",
       "title": "主任技士 合格パック｜生コン工場の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "yumu_1006",
+      "receipt": "d2719a6c704a8957d469a2352e21fb37"
     },
     {
       "date": "2026-11-12",
       "productId": "pe1-chokuzen-pack",
       "title": "技術士 第一次試験｜直前パック",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "limber_fowl2539",
+      "receipt": "265a7cc9333e00a1baf17eaed5005858"
     },
     {
       "date": "2026-11-10",
       "productId": "essay-maintenance-contractor-magazine",
       "title": "技術士 総監｜維持更新施工の記述式5年分",
       "type": "magazine",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "uchi1965_u",
+      "receipt": "a426fffd42393c6996e17e33971b57c7"
     },
     {
       "date": "2026-11-08",
       "productId": "article:tankan-oral-exam",
       "title": "総監口頭試験20分で落ちない「業務経歴」の語り方｜5管理で再構成する実演例と想定質問対策",
       "type": "article",
-      "price": 500
+      "price": 500,
+      "buyerId": "happy_impala445",
+      "receipt": "03694ee9d062e34eea71f7080996d15c"
     },
     {
       "date": "2026-11-08",
       "productId": "bk-steel-concrete-secondary-magazine",
       "title": "技術士 建設部門｜鋼コン 選択科目 模範解答集 R3-R8",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "glad_knot5880",
+      "receipt": "d2e8ba1269581fe33acf05559c54c11d"
     },
     {
       "date": "2026-11-08",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門｜必須科目I 模範解答集 R3-R8",
       "type": "magazine",
-      "price": 3480
+      "price": 3480,
+      "buyerId": "glad_knot5880",
+      "receipt": "d56e3809551661ed76da8e8a36023efb"
     },
     {
       "date": "2026-11-08",
       "productId": "article:bk-tunnel-r8-yosou-ii2",
       "title": "技術士 建設部門｜トンネル R8予想 選択科目II-2 模範解答",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "guest",
+      "receipt": "5d37c60e2b9550db8b3662662c3c83cd"
     },
     {
       "date": "2026-11-07",
       "productId": "article:pe-construction-oral-guide",
       "title": "技術士 建設部門｜口頭試験対策 — 令和8年度 改訂コンピテンシー対応の想定問答バンクと合格発表後の準備ロードマップ",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "lucid_squid9943",
+      "receipt": "133a4e7633a29c3531eb9feaa7a43485"
     },
     {
       "date": "2026-11-07",
       "productId": "article:ce-anki-note",
       "title": "コンクリート技士｜四肢択一 直前暗記ノート（一問一答139問・6分野の数値と定義）",
       "type": "article",
-      "price": 780
+      "price": 780,
+      "buyerId": "agile_moose956",
+      "receipt": "61ce42ee3a3d6d9c3620c6a22342db4a"
     },
     {
       "date": "2026-11-06",
       "productId": "cce-goukaku-building-contractor-pack",
       "title": "主任技士 合格パック｜ゼネコン建築施工の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "eager_daisy6681",
+      "receipt": "65e0c531005c4864b19205f9149324dc"
     },
     {
       "date": "2026-11-06",
       "productId": "cce-goukaku-namacon-pack",
       "title": "主任技士 合格パック｜生コン工場の択一＋小論文",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "tsumaki123",
+      "receipt": "7986860f327adaa6f7d00634d18e88c9"
     },
     {
       "date": "2026-11-05",
       "productId": "article:cce-reiwa-civil-contractor-workforce",
       "title": "コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜担い手不足と品質確保｜令和形式",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "clever_sheep2019",
+      "receipt": "72941ee4c941a722b12df7e0097b739c"
     },
     {
       "date": "2026-11-05",
       "productId": "article:cce-mix-calculation-practice",
       "title": "コンクリート主任技士｜配合計算 実戦演習12問（途中式・全選択肢解説）",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "guest",
+      "receipt": "94c3cfb6a7f61495a4808c6e5f564b85"
     },
     {
       "date": "2026-11-04",
       "productId": "article:pe-construction-oral-guide",
       "title": "技術士 建設部門｜口頭試験対策 — 令和8年度 改訂コンピテンシー対応の想定問答バンクと合格発表後の準備ロードマップ",
       "type": "article",
-      "price": 1980
+      "price": 1980,
+      "buyerId": "holy_quail7450",
+      "receipt": "2fbc543ec4c1a8fc64bba48ff59650df"
     },
     {
       "date": "2026-12-06",
       "productId": "essay-road-municipality-magazine",
       "title": "技術士 総監｜記述式 模範論文（自治体 道路担当）",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "009110",
+      "receipt": "71e4bbe28c06bd41a4c590c249c2d24c"
     },
     {
       "date": "2026-12-05",
       "productId": "article:pipe-work-1-r8-yosou",
       "title": "1級管工事施工管理技士 第二次検定 令和8年度 出題予想と模範解答（問題4 空調・問題5 衛生）",
       "type": "article",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "guest",
+      "receipt": "6d5809a9cfbc7b147f1f00147764d47c"
     },
     {
       "date": "2026-12-04",
       "productId": "article:pe-water-gyomu-keireki-720",
       "title": "技術士 上下水道部門｜業務経歴票「業務内容の詳細」720字 模範例集 — 上水道・下水道 8例の型と、自分の業務への置き換え方",
       "type": "article",
-      "price": 1480
+      "price": 1480,
+      "buyerId": "guest",
+      "receipt": "369bdd5dbc51df123303c6e95f0fcd2d"
     },
     {
       "date": "2026-12-04",
       "productId": "article:pipe-work-1-r8-yosou",
       "title": "1級管工事施工管理技士 第二次検定 令和8年度 出題予想と模範解答（問題4 空調・問題5 衛生）",
       "type": "article",
-      "price": 2480
+      "price": 2480,
+      "buyerId": "guest",
+      "receipt": "082a1e5ed32ec9f49d19652e5b68ea73"
     },
     {
       "date": "2026-12-04",
       "productId": "essay-complete-pack",
       "title": "技術士 総監 記述式 完全パック｜21ペルソナ222記事",
       "type": "magazine",
-      "price": 12800
+      "price": 12800,
+      "buyerId": "shiotadaigo",
+      "receipt": "ebcb97602d74ebebb7ec88630718a3d5"
     },
     {
       "date": "2026-12-04",
       "productId": "bk-i-required-essay-magazine",
       "title": "技術士 建設部門｜必須科目I 模範解答集 R3-R8",
       "type": "magazine",
-      "price": 5980
+      "price": 5980,
+      "buyerId": "rcraumen",
+      "receipt": "08a1a8a69a53f766d235da2da2299467"
     },
     {
       "date": "2026-12-03",
       "productId": "cd-structure-case-bank",
       "title": "診断士 記述式｜構造物別8ケース",
       "type": "magazine",
-      "price": 3980
+      "price": 3980,
+      "buyerId": "clear_toad8877",
+      "receipt": "105ff47da29ab1163cea7c50fae679ff"
     },
     {
       "date": "2026-12-03",
       "productId": "cd-essay-magazine",
       "title": "コンクリート診断士 記述式｜模範答案集",
       "type": "magazine",
-      "price": 2980
+      "price": 2980,
+      "buyerId": "clear_toad8877",
+      "receipt": "572efa789ed26ba634bcf9cfe3f945d8"
     }
   ],
   "months": {

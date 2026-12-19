@@ -1,0 +1,69 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="打合せ簿6行と変更設計書6項目を線で結び、漏れ1、二重1、根拠なし2を色で分けた突合表。承諾の1行は設計書に無くてよい行として示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#3a7d44;stroke-width:1.5;fill:none}
+.d{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の工事）　単価・数量は演習用</text>
+<text class="b" x="24" y="46" text-anchor="start">打合せ簿</text>
+<text class="b" x="216" y="46" text-anchor="start">変更設計書</text>
+<line class="l" x1="176" y1="77" x2="216" y2="77"/>
+<line class="l" x1="176" y1="121" x2="216" y2="121"/>
+<line class="d" x1="176" y1="253" x2="216" y2="253"/>
+<line class="l" x1="176" y1="297" x2="216" y2="297"/>
+<line class="n" x1="176" y1="297" x2="216" y2="341"/>
+<rect class="j" x="24" y="58" width="152" height="38" rx="5"/>
+<text x="32" y="74" text-anchor="start">No.1　6/10　指示</text>
+<text class="s" x="32" y="89" text-anchor="start">側溝 +40 m　対応あり</text>
+<rect class="j" x="24" y="102" width="152" height="38" rx="5"/>
+<text x="32" y="118" text-anchor="start">No.2　7/02　指示</text>
+<text class="s" x="32" y="133" text-anchor="start">擁壁 +12 m3　対応あり</text>
+<rect class="g" x="24" y="146" width="152" height="38" rx="5"/>
+<text x="32" y="162" text-anchor="start">No.3　7/20　承諾</text>
+<text class="s" x="32" y="177" text-anchor="start">仮設寸法　無くてよい</text>
+<rect class="w" x="24" y="190" width="152" height="38" rx="5"/>
+<text x="32" y="206" text-anchor="start">No.4　8/05　指示</text>
+<text class="s" x="32" y="221" text-anchor="start">管撤去 −15 m　漏れ</text>
+<rect class="r" x="24" y="234" width="152" height="38" rx="5"/>
+<text x="32" y="250" text-anchor="start">No.5　8/25　協議</text>
+<text class="s" x="32" y="265" text-anchor="start">舗装 +300 m2 回答なし</text>
+<rect class="j" x="24" y="278" width="152" height="38" rx="5"/>
+<text x="32" y="294" text-anchor="start">No.6　9/12　指示</text>
+<text class="s" x="32" y="309" text-anchor="start">残土 +50 m3　対応あり</text>
+<rect class="j" x="216" y="58" width="150" height="38" rx="5"/>
+<text x="224" y="74" text-anchor="start">① 側溝 +40 m</text>
+<text class="s" x="224" y="89" text-anchor="start">480,000円</text>
+<rect class="j" x="216" y="102" width="150" height="38" rx="5"/>
+<text x="224" y="118" text-anchor="start">② 擁壁 +12 m3</text>
+<text class="s" x="224" y="133" text-anchor="start">300,000円</text>
+<rect class="r" x="216" y="234" width="150" height="38" rx="5"/>
+<text x="224" y="250" text-anchor="start">⑤ 舗装 +300 m2</text>
+<text class="s" x="224" y="265" text-anchor="start">1,500,000円　根拠なし</text>
+<rect class="j" x="216" y="278" width="150" height="38" rx="5"/>
+<text x="224" y="294" text-anchor="start">③ 残土 +50 m3</text>
+<text class="s" x="224" y="309" text-anchor="start">200,000円</text>
+<rect class="k" x="216" y="322" width="150" height="38" rx="5"/>
+<text x="224" y="338" text-anchor="start">④ 残土 +50 m3</text>
+<text class="s" x="224" y="353" text-anchor="start">200,000円　二重</text>
+<rect class="r" x="216" y="366" width="150" height="38" rx="5"/>
+<text x="224" y="382" text-anchor="start">⑥ 側溝蓋 +12 枚</text>
+<text class="s" x="224" y="397" text-anchor="start">96,000円　根拠なし</text>
+<rect class="j" x="24" y="412" width="12" height="12"/>
+<text class="s" x="44" y="422" text-anchor="start">対応あり（1 行と 1 項目が結ばれる）</text>
+<rect class="k" x="24" y="428" width="12" height="12"/>
+<text class="s" x="44" y="438" text-anchor="start">二重（同じ指示が 2 項目に入っている）</text>
+<rect class="w" x="24" y="444" width="12" height="12"/>
+<text class="s" x="44" y="454" text-anchor="start">漏れ（指示なのに設計書に無い）</text>
+<rect class="r" x="24" y="460" width="12" height="12"/>
+<text class="s" x="44" y="470" text-anchor="start">根拠なし（回答の無い協議、打合せ簿に無い）</text>
+<rect class="g" x="24" y="476" width="12" height="12"/>
+<text class="s" x="44" y="486" text-anchor="start">設計書に無くてよい（承諾）</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="補正ごとに、付く層と重ね方を並べた表">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.h{fill:#555}
+</style></defs>
+<text class="s" x="30" y="24" text-anchor="start">自作の例　補正ごとの層と重ね方（令和8年度の国の運用）</text>
+<rect class="k" x="24" y="36" width="342" height="64" rx="5"/>
+<text class="b" x="32" y="54" text-anchor="start">地域補正（市街地・大都市など）</text>
+<text class="s" x="32" y="73" text-anchor="start">付く層：共通仮設費率・現場管理費率</text>
+<text class="s" x="32" y="91" text-anchor="start">重ね方：優先順で一つだけ採る</text>
+<rect class="w" x="24" y="108" width="342" height="64" rx="5"/>
+<text class="b" x="32" y="126" text-anchor="start">施工時期・工期の加算（冬期・緊急）</text>
+<text class="s" x="32" y="145" text-anchor="start">付く層：現場管理費率</text>
+<text class="s" x="32" y="163" text-anchor="start">重ね方：合わせて最高2％</text>
+<rect class="j" x="24" y="180" width="342" height="64" rx="5"/>
+<text class="b" x="32" y="198" text-anchor="start">時間の制約の補正</text>
+<text class="s" x="32" y="217" text-anchor="start">付く層：労務単価</text>
+<text class="s" x="32" y="235" text-anchor="start">重ね方：毎日4〜7.5時間のときだけ（1.06か1.14）</text>
+<rect class="j" x="24" y="252" width="342" height="64" rx="5"/>
+<text class="b" x="32" y="270" text-anchor="start">夜間の割増し</text>
+<text class="s" x="32" y="289" text-anchor="start">付く層：労務単価</text>
+<text class="s" x="32" y="307" text-anchor="start">重ね方：制約の補正と式の順に掛け、一度だけ</text>
+<rect class="g" x="24" y="324" width="342" height="64" rx="5"/>
+<text class="b" x="32" y="342" text-anchor="start">運搬のDID区間</text>
+<text class="s" x="32" y="361" text-anchor="start">付く層：直接工事費（運搬の条件区分）</text>
+<text class="s" x="32" y="379" text-anchor="start">重ね方：市街地補正との同時適用は未確認</text>
+<rect class="g" x="24" y="396" width="342" height="64" rx="5"/>
+<text class="b" x="32" y="414" text-anchor="start">ICT補正</text>
+<text class="s" x="32" y="433" text-anchor="start">付く層：共通仮設費率・現場管理費率</text>
+<text class="s" x="32" y="451" text-anchor="start">重ね方：他工種で乗じていれば適用しない</text>
+<text class="s" x="30" y="474" text-anchor="start">青＝一つに決める　黄＝上限</text>
+<text class="s" x="30" y="490" text-anchor="start">緑＝式の順に一度　灰＝重ねない・未確認</text>
+</svg>

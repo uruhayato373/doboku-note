@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="遅れの日数と作業の余裕を並べ、遅れが余裕を超えた分だけ完成が遅れることを設問1〜3で比べた図">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1; }
+      .nb { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1; }
+      .wt { fill: #fff3cd; stroke: #d4a017; stroke-width: 1; }
+      .fl { fill: none; stroke: #3a7d44; stroke-width: 1; stroke-dasharray: 3 2; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1; }
+      .ar { fill: #2e6da4; }
+  </style>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">遅れと余裕の比べ方（自作の例・架空の数値）</text>
+  <text class="m" x="24" y="36" text-anchor="start">1 日の幅は同じ。遅れが余裕を超えた分が完成の遅れ</text>
+  <rect class="sf" x="24" y="42" width="342" height="100" rx="6"/>
+  <text class="b" x="34" y="56" text-anchor="start">設問1 管（C）の遅れ</text>
+  <text x="34" y="77" text-anchor="start">余裕</text>
+  <text x="116" y="77" text-anchor="start">0 日</text>
+  <text x="34" y="95" text-anchor="start">遅れ</text>
+  <rect class="wt" x="110" y="86" width="88" height="10"/>
+  <text x="204" y="95" text-anchor="start">11 日</text>
+  <text class="b" x="34" y="122" text-anchor="start">完成の遅れ 11 日 → 73 日目、超過 8 日</text>
+  <rect class="sf" x="24" y="154" width="342" height="100" rx="6"/>
+  <text class="b" x="34" y="168" text-anchor="start">設問2 桝（D）の遅れ</text>
+  <text x="34" y="189" text-anchor="start">余裕</text>
+  <rect class="fl" x="110" y="180" width="136" height="10"/>
+  <text x="252" y="189" text-anchor="start">17 日</text>
+  <text x="34" y="207" text-anchor="start">遅れ</text>
+  <rect class="wt" x="110" y="198" width="88" height="10"/>
+  <text x="204" y="207" text-anchor="start">11 日</text>
+  <text class="b" x="34" y="234" text-anchor="start">完成の遅れ 0 日 → 62 日目、余裕は残り 6 日</text>
+  <rect class="sf" x="24" y="266" width="342" height="100" rx="6"/>
+  <text class="b" x="34" y="280" text-anchor="start">設問3 桝（D）の遅れ</text>
+  <text x="34" y="301" text-anchor="start">余裕</text>
+  <rect class="fl" x="110" y="292" width="136" height="10"/>
+  <text x="252" y="301" text-anchor="start">17 日</text>
+  <text x="34" y="319" text-anchor="start">遅れ</text>
+  <rect class="wt" x="110" y="310" width="160" height="10"/>
+  <text x="276" y="319" text-anchor="start">20 日</text>
+  <text class="b" x="34" y="346" text-anchor="start">完成の遅れ 3 日 → 65 日目、超過 0 日</text>
+  <text class="m" x="24" y="404" text-anchor="start">計画の完成は 62 日目、工期末は 65 日目で、差は 3 日</text>
+  <text class="m" x="24" y="424" text-anchor="start">完成の遅れ ＝ 遅れ − 余裕（負なら 0）</text>
+  <text class="m" x="24" y="444" text-anchor="start">工期末を超える日数 ＝ 完成日 − 65（負なら 0）</text>
+  <text class="m" x="24" y="464" text-anchor="start">余裕は一般の工程管理の考え方で、約款の語ではない</text>
+</svg>

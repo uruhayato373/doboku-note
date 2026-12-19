@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="条件変更の通知、立会い調査、結果の通知、設計図書の変更、協議の順を示した流れ図。各段に、その段で残す記録を添えた自作の例">
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#1a3a5c;font-size:12px}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect x="24" y="16" width="342" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="36" y="36" text-anchor="start">受注者　直ちに通知し、確認を請求</text>
+<text x="36" y="54" text-anchor="start">第18条第1項。位置の差を数値で示す</text>
+<text x="36" y="69" text-anchor="start">残す記録: 通知書と試掘の記録表</text>
+<line class="d" x1="195" y1="78" x2="195" y2="98" marker-end="url(#ah)"/>
+<rect x="24" y="100" width="342" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="36" y="120" text-anchor="start">監督員　受注者の立会いで直ちに調査</text>
+<text x="36" y="138" text-anchor="start">第2項。その場で寸法を確かめる</text>
+<text x="36" y="153" text-anchor="start">残す記録: 立会者と確認日</text>
+<line class="d" x1="195" y1="162" x2="195" y2="182" marker-end="url(#ah)"/>
+<rect x="24" y="184" width="342" height="62" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="36" y="204" text-anchor="start">調査結果のとりまとめと通知</text>
+<text x="36" y="222" text-anchor="start">第3項。日数は契約で定める</text>
+<text x="36" y="237" text-anchor="start">残す記録: 通知と指示を保管</text>
+<line class="d" x1="195" y1="246" x2="195" y2="266" marker-end="url(#ah)"/>
+<rect x="24" y="268" width="342" height="62" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="36" y="288" text-anchor="start">発注者　設計図書の訂正・変更</text>
+<text x="36" y="306" text-anchor="start">第4項。工事目的物の変更の有無で分かれる</text>
+<text x="36" y="321" text-anchor="start">残す記録: 変更の指示</text>
+<line class="d" x1="195" y1="330" x2="195" y2="350" marker-end="url(#ah)"/>
+<rect x="24" y="352" width="342" height="62" rx="6" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5"/>
+<text class="b" x="36" y="372" text-anchor="start">工期・請負代金額の変更と費用の負担</text>
+<text x="36" y="390" text-anchor="start">第5項、第24条・第25条の協議</text>
+<text x="36" y="405" text-anchor="start">残す記録: 協議の記録</text>
+<text x="24" y="430" text-anchor="start">青は現場で確かめる段、灰は書面で進める段</text>
+<text class="b" x="24" y="450" text-anchor="start">自作の例。約款は令和7年12月2日改正版</text>
+<text x="24" y="468" text-anchor="start">日数と書面の様式は、契約と自団体の規程で</text>
+<text x="24" y="484" text-anchor="start">確かめる</text>
+</svg>

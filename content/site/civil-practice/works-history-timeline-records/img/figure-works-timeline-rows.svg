@@ -1,0 +1,78 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の河川護岸工事の経過を、契約から実績報告まで日付順に並べた年表。各行に裏付けの書類名が付き、最終変更契約の日付が空欄の行が赤で示される。">
+<!-- authored 2026-12-18 doboku-note 自作の年表の例。国や団体が定めた様式ではない -->
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:11px;fill:#555}
+.d{font-size:12px;font-weight:bold;fill:#1a3a5c}
+.e{font-size:12px;font-weight:bold;fill:#1a3a5c}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.dg{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#2e6da4;stroke-width:2;fill:none}
+.ld{stroke:#555;stroke-width:2;fill:none;stroke-dasharray:5 4}
+.ax{stroke:#d7d7d7;stroke-width:2}
+</style>
+<line class="ax" x1="74" y1="26" x2="74" y2="440"/>
+<rect class="br" x="88" y="10" width="300" height="28" rx="4"/>
+<circle cx="74" cy="24" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="28">4/1</text>
+<text class="e" x="96" y="22">契約｜契約締結（工期は翌1/31）</text>
+<text x="96" y="34">契約書・内訳書</text>
+<rect class="br" x="88" y="46" width="300" height="28" rx="4"/>
+<circle cx="74" cy="60" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="64">4/15</text>
+<text class="e" x="96" y="58">契約｜工程表の提出</text>
+<text x="96" y="70">工程表（約款第3条）</text>
+<rect class="br" x="88" y="82" width="300" height="28" rx="4"/>
+<circle cx="74" cy="96" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="100">6/10</text>
+<text class="e" x="96" y="94">指示協議｜地質の違いを通知</text>
+<text x="96" y="106">通知書（約款第18条第1項）</text>
+<rect class="br" x="88" y="118" width="300" height="28" rx="4"/>
+<circle cx="74" cy="132" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="136">6/12</text>
+<text class="e" x="96" y="130">指示協議｜立会いで調査</text>
+<text x="96" y="142">調査の記録（同第2項）</text>
+<rect class="br" x="88" y="154" width="300" height="28" rx="4"/>
+<circle cx="74" cy="168" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="172">6/25</text>
+<text class="e" x="96" y="166">指示協議｜調査結果の通知</text>
+<text x="96" y="178">通知書（同第3項）</text>
+<rect class="br" x="88" y="190" width="300" height="28" rx="4"/>
+<circle cx="74" cy="204" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="208">7/3</text>
+<text class="e" x="96" y="202">指示協議｜設計図書の変更</text>
+<text x="96" y="214">変更の通知（同第19条）</text>
+<rect class="br" x="88" y="226" width="300" height="28" rx="4"/>
+<circle cx="74" cy="240" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="244">7/8</text>
+<text class="e" x="96" y="238">施工記録｜変更後の施工に着手</text>
+<text x="96" y="250">工事写真・履行報告書</text>
+<rect class="br" x="88" y="262" width="300" height="28" rx="4"/>
+<circle cx="74" cy="276" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="280">8/20</text>
+<text class="e" x="96" y="274">契約｜工期と代金の変更契約</text>
+<text x="96" y="286">変更契約書（同第24・25条）</text>
+<rect class="br" x="88" y="298" width="300" height="28" rx="4"/>
+<circle cx="74" cy="312" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="316">10/31</text>
+<text class="e" x="96" y="310">検査支払｜部分払の確認と検査</text>
+<text x="96" y="322">請求書・検査の記録（同第38条）</text>
+<rect class="dg" x="88" y="334" width="300" height="28" rx="4"/>
+<circle cx="74" cy="348" r="5" fill="#b22234"/>
+<text class="d" x="12" y="352">空欄</text>
+<text class="e" x="96" y="346">契約｜最終変更契約</text>
+<text x="96" y="358">日付が年表に入っていない</text>
+<rect class="br" x="88" y="370" width="300" height="28" rx="4"/>
+<circle cx="74" cy="384" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="388">翌1/20</text>
+<text class="e" x="96" y="382">検査支払｜完成通知書の提出</text>
+<text x="96" y="394">完成通知書（同第32条）</text>
+<rect class="br" x="88" y="406" width="300" height="28" rx="4"/>
+<circle cx="74" cy="420" r="5" fill="#2e6da4"/>
+<text class="d" x="12" y="424">完了後</text>
+<text class="e" x="96" y="418">補助事業｜実績報告書の提出</text>
+<text x="96" y="430">実績報告書（適正化法第14条）</text>
+<rect class="br" x="12" y="456" width="22" height="14" rx="3"/><text x="42" y="467">書面で残る行</text>
+<rect class="dg" x="150" y="456" width="22" height="14" rx="3"/><text x="180" y="467">記録の欠けが疑われる行</text>
+<text x="12" y="490">日付と金額・工期は、この記事のための自作の例</text>
+</svg>

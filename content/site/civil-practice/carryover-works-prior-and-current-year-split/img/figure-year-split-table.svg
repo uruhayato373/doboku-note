@@ -1,0 +1,74 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="契約額80,000千円の工事を、前年度の支払32,000千円と繰越額48,000千円に分けた区分表。前払金は前年度、完成払は繰越額。部分払の年度所属は団体の運用で確かめる。数値は自作の例">
+<!-- 自作の区分表。数値は自作の例（単位：千円）。国や団体が定めた様式ではない -->
+<defs>
+<style>
+text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+.h { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+.s { font-size: 11px; fill: #555; }
+.sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+.brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+.pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+.dash { fill: #fff; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+</style>
+</defs>
+<text x="40" y="26" class="s">契約額 80,000 千円の舗装改修工事（自作の例）</text>
+<rect x="40" y="36" width="128" height="44" class="pos"/>
+<rect x="168" y="36" width="192" height="44" class="brand"/>
+<text x="104" y="63" text-anchor="middle" class="h">32,000</text>
+<text x="264" y="63" text-anchor="middle" class="h">48,000</text>
+<text x="40" y="98" class="s">棒の長さは金額の比（4割と6割）</text>
+
+<rect x="40" y="114" width="92" height="40" class="sf"/>
+<rect x="132" y="114" width="114" height="40" class="sf"/>
+<rect x="246" y="114" width="114" height="40" class="sf"/>
+<text x="86" y="139" text-anchor="middle" class="h">支払</text>
+<text x="189" y="139" text-anchor="middle" class="h">前年度に支出</text>
+<text x="303" y="139" text-anchor="middle" class="h">繰越額</text>
+
+<rect x="40" y="154" width="92" height="62" class="sf"/>
+<rect x="132" y="154" width="114" height="62" class="pos"/>
+<rect x="246" y="154" width="114" height="62" class="sf"/>
+<text x="86" y="180" text-anchor="middle">前払金</text>
+<text x="86" y="200" text-anchor="middle" class="s">契約額の4割</text>
+<text x="189" y="180" text-anchor="middle" class="h">32,000</text>
+<text x="189" y="200" text-anchor="middle" class="s">1月に支払済</text>
+<text x="303" y="190" text-anchor="middle" class="s">なし</text>
+
+<rect x="40" y="216" width="92" height="62" class="sf"/>
+<rect x="132" y="216" width="114" height="62" class="dash"/>
+<rect x="246" y="216" width="114" height="62" class="dash"/>
+<text x="86" y="242" text-anchor="middle">部分払</text>
+<text x="86" y="262" text-anchor="middle" class="s">設問2の例</text>
+<text x="189" y="242" text-anchor="middle" class="s">団体の運用で</text>
+<text x="189" y="260" text-anchor="middle" class="s">確かめる</text>
+<text x="303" y="242" text-anchor="middle" class="s">団体の運用で</text>
+<text x="303" y="260" text-anchor="middle" class="s">確かめる</text>
+
+<rect x="40" y="278" width="92" height="62" class="sf"/>
+<rect x="132" y="278" width="114" height="62" class="sf"/>
+<rect x="246" y="278" width="114" height="62" class="brand"/>
+<text x="86" y="304" text-anchor="middle">完成払</text>
+<text x="86" y="324" text-anchor="middle" class="s">残りの6割</text>
+<text x="189" y="314" text-anchor="middle" class="s">なし</text>
+<text x="303" y="304" text-anchor="middle" class="h">48,000</text>
+<text x="303" y="324" text-anchor="middle" class="s">検査の後に支払</text>
+
+<rect x="40" y="340" width="92" height="44" class="sf"/>
+<rect x="132" y="340" width="114" height="44" class="sf"/>
+<rect x="246" y="340" width="114" height="44" class="sf"/>
+<text x="86" y="367" text-anchor="middle" class="h">合計</text>
+<text x="189" y="367" text-anchor="middle" class="h">32,000</text>
+<text x="303" y="367" text-anchor="middle" class="h">48,000</text>
+
+<rect x="40" y="400" width="320" height="44" class="dash"/>
+<text x="52" y="419" class="s">繰越額を設定額と必要額のどちらで立てるか、</text>
+<text x="52" y="435" class="s">前払金の年度所属は、団体の財務規則で確かめる</text>
+
+<rect x="40" y="458" width="14" height="14" class="pos"/>
+<text x="60" y="470" class="s">前年度に支出</text>
+<rect x="150" y="458" width="14" height="14" class="brand"/>
+<text x="170" y="470" class="s">繰越額</text>
+<rect x="228" y="458" width="14" height="14" class="dash"/>
+<text x="248" y="470" class="s">団体の運用で確かめる</text>
+<text x="40" y="490" class="s">単位は千円。区分表の様式は自作の例</text>
+</svg>

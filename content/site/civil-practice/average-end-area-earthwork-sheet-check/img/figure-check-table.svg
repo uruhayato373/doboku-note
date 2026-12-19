@@ -1,0 +1,60 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="各区間の平均断面積と土量を行ごとに足し上げ、別の式の結果と照らす検算表">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="30" y="26" text-anchor="start">自作の例（架空の数値）　20m 間隔の5断面</text>
+<rect class="k" x="24" y="40" width="342" height="30" rx="4"/>
+<text class="b" x="32" y="52" text-anchor="start">区間</text>
+<text class="b" x="76" y="52" text-anchor="start">断面積m2</text>
+<text class="b" x="222" y="52" text-anchor="end">平均m2</text>
+<text class="b" x="282" y="52" text-anchor="end">距離m</text>
+<text class="b" x="358" y="52" text-anchor="end">土量m3</text>
+<text class="s" x="76" y="66" text-anchor="start">両端（小数1位止め）</text>
+<text class="s" x="222" y="66" text-anchor="end">2位止め</text>
+<text class="s" x="282" y="66" text-anchor="end">1位止め</text>
+<text class="s" x="358" y="66" text-anchor="end">1位止め</text>
+<rect class="g" x="24" y="76" width="342" height="26" rx="4"/>
+<text x="32" y="94" text-anchor="start">0→1</text>
+<text x="76" y="94" text-anchor="start">10.0／12.0</text>
+<text x="222" y="94" text-anchor="end">11.00</text>
+<text x="282" y="94" text-anchor="end">20.0</text>
+<text x="358" y="94" text-anchor="end">220.0</text>
+<rect class="g" x="24" y="106" width="342" height="26" rx="4"/>
+<text x="32" y="124" text-anchor="start">1→2</text>
+<text x="76" y="124" text-anchor="start">12.0／15.0</text>
+<text x="222" y="124" text-anchor="end">13.50</text>
+<text x="282" y="124" text-anchor="end">20.0</text>
+<text x="358" y="124" text-anchor="end">270.0</text>
+<rect class="g" x="24" y="136" width="342" height="26" rx="4"/>
+<text x="32" y="154" text-anchor="start">2→3</text>
+<text x="76" y="154" text-anchor="start">15.0／30.0</text>
+<text x="222" y="154" text-anchor="end">22.50</text>
+<text x="282" y="154" text-anchor="end">20.0</text>
+<text x="358" y="154" text-anchor="end">450.0</text>
+<rect class="g" x="24" y="166" width="342" height="26" rx="4"/>
+<text x="32" y="184" text-anchor="start">3→4</text>
+<text x="76" y="184" text-anchor="start">30.0／32.0</text>
+<text x="222" y="184" text-anchor="end">31.00</text>
+<text x="282" y="184" text-anchor="end">20.0</text>
+<text x="358" y="184" text-anchor="end">620.0</text>
+<rect class="w" x="24" y="200" width="342" height="30" rx="4"/>
+<text class="b" x="32" y="220" text-anchor="start">合計</text>
+<text class="b" x="358" y="220" text-anchor="end">1,560.0</text>
+<rect class="j" x="24" y="250" width="342" height="86" rx="6"/>
+<text class="b" x="36" y="272" text-anchor="start">別の式で求め直す</text>
+<text x="36" y="294" text-anchor="start">20.0×((10.0＋32.0)/2＋12.0＋15.0＋30.0)</text>
+<text x="36" y="314" text-anchor="start">＝20.0×78.0 ＝ 1,560.0 m3</text>
+<text class="s" x="36" y="330" text-anchor="start">二つの合計が一致すれば、足し算と転記は合っている</text>
+<rect class="k" x="24" y="356" width="342" height="120" rx="6"/>
+<text class="b" x="36" y="378" text-anchor="start">位止めは掛け算のたびに止める</text>
+<text class="s" x="36" y="400" text-anchor="start">1　断面積は小数1位止め（2位を四捨五入）</text>
+<text class="s" x="36" y="420" text-anchor="start">2　平均断面積は小数2位止め（3位を四捨五入）</text>
+<text class="s" x="36" y="440" text-anchor="start">3　距離は小数1位止め</text>
+<text class="s" x="36" y="460" text-anchor="start">4　土量は小数1位止め（2位を四捨五入）</text>
+</svg>

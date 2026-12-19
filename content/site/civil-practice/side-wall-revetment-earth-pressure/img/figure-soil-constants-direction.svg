@@ -1,0 +1,41 @@
+<!-- authored 2026-12-18 doboku-note 自作。埋戻し土の三つの定数が主働土圧に効く向きを並べる。数値は自作の例（実在の工事の値ではない） -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="埋戻し土の三つの定数と主働土圧の関係。単位体積重量が大きいと土圧は大きくなる向き、粘着力が小さいと大きくなる向き、せん断抵抗角が大きいと小さくなる向き。合計は安定計算を回し直すまで分からない。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="dng" x="10" y="12" width="380" height="100" rx="8"/>
+  <text class="t12 b" x="24" y="38">単位体積重量 γ</text>
+  <text x="24" y="60">土が重いほど、押す力が増える</text>
+  <text class="m" x="24" y="82">例　18 → 20 kN/m3（増える）</text>
+  <path class="dim" d="M322,74V36" marker-end="url(#a)"/>
+  <text class="b c" x="322" y="98">土圧が大きくなる</text>
+  <rect class="dng" x="10" y="122" width="380" height="100" rx="8"/>
+  <text class="t12 b" x="24" y="148">粘着力 c</text>
+  <text x="24" y="170">見込む設計では、減ると押す力が増える</text>
+  <text class="m" x="24" y="192">例　10 → 2 kN/m2（減る）</text>
+  <path class="dim" d="M322,184V146" marker-end="url(#a)"/>
+  <text class="b c" x="322" y="208">土圧が大きくなる</text>
+  <rect class="pos" x="10" y="232" width="380" height="100" rx="8"/>
+  <text class="t12 b" x="24" y="258">せん断抵抗角 φ</text>
+  <text x="24" y="280">大きいほど、土は自立しやすく押す力が減る</text>
+  <text class="m" x="24" y="302">例　25 → 33 度（増える）</text>
+  <path class="dim" d="M322,256V294" marker-end="url(#a)"/>
+  <text class="b c" x="322" y="320">土圧が小さくなる</text>
+  <rect class="warn" x="10" y="342" width="380" height="148" rx="8"/>
+  <text class="t12 b" x="24" y="368">合計は、計算し直すまで分からない</text>
+  <text x="24" y="392">γ と c は、押す力を増やす向きに動く</text>
+  <text x="24" y="412">φ だけが、押す力を減らす向きに動く</text>
+  <text x="24" y="436">一つが良くなっても、土圧が小さくなるとは</text>
+  <text x="24" y="454">限らない。新しい定数で安定計算を回し直す</text>
+</svg>

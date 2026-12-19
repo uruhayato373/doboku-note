@@ -27,7 +27,7 @@ export { uniqueBy, sumEquals, isMonday, versioned };
 /** 販売価格の上限（円）。実データの最大は 11,800。桁違いの記録ミスを止める上限で、これを超える商品を売るときはここを上げる */
 const NOTE_PRICE_MAX = 50_000;
 
-/** note の販売履歴（data/note/sales.json）。購入者は記録しない */
+/** note の販売履歴（data/note/sales.json）。購入者は ID（note.com/<ID>）だけ記録し、ニックネームは残さない */
 export const NoteSalesLog = z
   .object({
     version: z.literal(1),
@@ -45,6 +45,8 @@ export const NoteSalesLog = z
             title: z.string(),
             type: z.enum(['magazine', 'article', 'membership']).describe('マガジン・単品記事・メンバーシップ。productId の接頭辞（無し・article:・membership:）と一致する'),
             price: z.number().int().min(1).max(NOTE_PRICE_MAX).describe('販売価格（円）'),
+            buyerId: z.string().regex(/^[A-Za-z0-9_-]+$/).optional().describe("購入者の ID（note.com/<ID> の英数字）。ゲストの購入は 'guest'。取れなかった行は欠けたまま（推測で埋めない）"),
+            receipt: z.string().regex(/^[0-9a-f]{32}$/).optional().describe('note の領収番号（取引の一意キー。購入者 ID を付け直すときの突き合わせに使う）'),
           })
           .strict(),
       )
@@ -236,6 +238,7 @@ const CoconalaOrderRow = z
     date: jstDate('販売日'),
     serviceId: z.string().min(1).describe('src/lib/coconala-services.ts の id'),
     talkroomId: z.string().regex(/^\d+$/).describe('トークルーム ID（取引の一意キー）'),
+    buyerId: z.string().regex(/^\d+$/).optional().describe('購入者のココナラのユーザー ID（coconala.com/users/<ID> の数字）。表示名は書かない'),
     priceYen: yen('販売額（手数料差引前）'),
     tipYen: yen('おひねり（取引の合計額に含まれる。販売額とは別に書く）').optional(),
     grade: z.union([z.literal(1), z.literal(2)]).nullable().describe('級。級の無い商品は null'),
@@ -305,7 +308,7 @@ const CoconalaOrderRow = z
     if (r?.comment != null && r.commentChars !== [...r.comment].length) flag(ctx, ['rating', 'commentChars'], `commentChars ${r.commentChars} がコメントの字数 ${[...r.comment].length} と合わない`);
   });
 
-/** ココナラの受注（data/coconala/orders.json）。購入者名・原稿・トークルーム本文は記録しない。版の欄は今も version（移すときに schemaVersion へ） */
+/** ココナラの受注（data/coconala/orders.json）。購入者はユーザー ID だけ記録し、名前・原稿・トークルーム本文は記録しない。版の欄は今も version（移すときに schemaVersion へ） */
 export const CoconalaOrders = versioned('version', {
   2: z.object({
     updatedAt: isoTime('最終更新'),
@@ -707,6 +710,8 @@ const CoconalaBuyer = z
   .object({
     buyer: z.string().min(1).describe('ココナラの購入者の表示名（ID）'),
     talkrooms: z.array(z.string().regex(/^\d+$/)).min(1).describe('トークルーム ID（取引の古い順）'),
+    coconalaUserId: z.string().regex(/^\d+$/).optional().describe('ココナラのユーザー ID（orders.json の buyerId と同じ値）'),
+    noteBuyerId: z.string().regex(/^[A-Za-z0-9_-]+$/).optional().describe('同じ人の note の ID（note.sales の buyerId）。本人の申告か運営者の確認で同一と決めたときだけ書く（名前が似ているだけでは書かない）'),
     dmIds: z.array(z.string().regex(/^\d+$/)).optional().describe('購入前後の DM の ID'),
     goal: z.string().min(1).describe('受験予定年度と部門など、本人の目標'),
     profile: z.array(z.string().min(1)).describe('受験歴・選択科目・業務の分野（本人が述べた事実だけ）'),
@@ -1292,7 +1297,7 @@ export const NoteMagazines = z
 
 const scanStep = z.looseObject({ key: z.string(), label: z.string(), url: z.string(), ok: z.boolean() });
 
-/** ココナラの取引一覧の最新（data/coconala/orders-snapshot.json）。取得は scripts/coconala/coconala-orders.mjs。購入者名・本文は保存しない */
+/** ココナラの取引一覧の最新（data/coconala/orders-snapshot.json）。取得は scripts/coconala/coconala-orders.mjs。購入者はユーザー ID だけ保存し、名前・本文は保存しない */
 export const CoconalaOrdersSnapshot = z
   .object({
     version: z.literal(1),
@@ -1314,6 +1319,7 @@ export const CoconalaOrdersSnapshot = z
           .object({
             talkroomId: z.string().regex(/^\d+$/),
             talkroomUrl: z.string().url(),
+            buyerId: z.string().regex(/^\d+$/).nullable().optional().describe('購入者のユーザー ID（行の /users/<ID> のリンク）。読めなければ null'),
             tab: z.string().describe('見つけたタブ（required・requests・open・closed・canceled）'),
             tabLabel: z.string(),
             serviceId: z.string().nullable().describe('カタログの id。見積り受注などで引けないものは null'),

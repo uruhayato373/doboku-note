@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="設置・点検・補修・被災の時点ごとに、護岸の資料が揃っているかを、資料あり・なし・未確認で並べた自作の一覧の例" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 自作の例。架空の護岸の資料の有無。様式は自作で、国や団体の定めではない -->
+<text x="24" y="24" font-size="11" fill="#555" text-anchor="start">資料の時系列（自作の例・架空）</text>
+<rect x="24" y="40" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="36" y="59" text-anchor="start">設置時</text>
+<text x="36" y="77" font-size="11" fill="#555" text-anchor="start">竣工図・設置時の横断図</text>
+<rect x="284" y="50" width="72" height="26" rx="13" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="320" y="67" font-size="11" text-anchor="middle">資料あり</text>
+<rect x="24" y="94" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="36" y="113" text-anchor="start">前年の点検（25 m区間）</text>
+<text x="36" y="131" font-size="11" fill="#555" text-anchor="start">点検記録・河床高の数値</text>
+<rect x="284" y="104" width="72" height="26" rx="13" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="320" y="121" font-size="11" text-anchor="middle">資料あり</text>
+<rect x="24" y="148" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="36" y="167" text-anchor="start">前年の点検（残り35 m）</text>
+<text x="36" y="185" font-size="11" fill="#555" text-anchor="start">点検記録・過去の写真</text>
+<rect x="284" y="158" width="72" height="26" rx="13" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="320" y="175" font-size="11" text-anchor="middle">資料なし</text>
+<rect x="24" y="202" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="36" y="221" text-anchor="start">補修の履歴</text>
+<text x="36" y="239" font-size="11" fill="#555" text-anchor="start">補修した日と範囲</text>
+<rect x="284" y="212" width="72" height="26" rx="13" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="320" y="229" font-size="11" text-anchor="middle">未確認</text>
+<rect x="24" y="256" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="36" y="275" text-anchor="start">補修の計画</text>
+<text x="36" y="293" font-size="11" fill="#555" text-anchor="start">点検後の計画の有無</text>
+<rect x="284" y="266" width="72" height="26" rx="13" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="320" y="283" font-size="11" text-anchor="middle">未確認</text>
+<rect x="24" y="310" width="342" height="46" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="36" y="329" text-anchor="start">今回の被災後</text>
+<text x="36" y="347" font-size="11" fill="#555" text-anchor="start">写真・平面横断縦断の実測</text>
+<rect x="284" y="320" width="72" height="26" rx="13" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="320" y="337" font-size="11" text-anchor="middle">資料あり</text>
+<text x="24" y="392" font-size="11" fill="#555" text-anchor="start">なし：探したが無い。</text>
+<text x="24" y="410" font-size="11" fill="#555" text-anchor="start">未確認：まだ探していない、または確かめていない。</text>
+<text x="24" y="428" font-size="11" fill="#555" text-anchor="start">空欄にせず、三つの言葉のどれかで書く。</text>
+<text x="24" y="446" font-size="11" fill="#555" text-anchor="start">必要な資料の種類は、団体の規程と査定官に確かめる。</text>
+<text x="24" y="464" font-size="11" fill="#555" text-anchor="start">この表は、探し終えた後の例。探す前は、すべて未確認。</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="被災から成功認定まで、工法変更に至る各時点と残す記録を並べた時系列図（日付は例）" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 図3 経過の時系列（自作の例） -->
+<defs><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker></defs>
+<line x1="40" y1="46" x2="40" y2="424" stroke="#2e6da4" stroke-width="1.5"/>
+<rect x="8" y="24" width="384" height="48" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<circle cx="40" cy="48" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="52" text-anchor="middle" font-size="11" font-weight="bold">1</text>
+<text x="62" y="45" text-anchor="start" font-size="12" font-weight="bold">被災</text>
+<text x="62" y="62" text-anchor="start" font-size="11" fill="#555">例 7月5日</text>
+<text x="170" y="45" text-anchor="start" font-size="11">被災前後の写真</text>
+<text x="170" y="62" text-anchor="start" font-size="11">応急工事の記録</text>
+<circle cx="40" cy="102" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="106" text-anchor="middle" font-size="11" font-weight="bold">2</text>
+<text x="62" y="99" text-anchor="start" font-size="12" font-weight="bold">査定</text>
+<text x="62" y="116" text-anchor="start" font-size="11" fill="#555">例 9月12日</text>
+<text x="170" y="99" text-anchor="start" font-size="11">決定設計書の写</text>
+<text x="170" y="116" text-anchor="start" font-size="11">決定工事費の額</text>
+<rect x="8" y="132" width="384" height="48" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<circle cx="40" cy="156" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="160" text-anchor="middle" font-size="11" font-weight="bold">3</text>
+<text x="62" y="153" text-anchor="start" font-size="12" font-weight="bold">変動の確認</text>
+<text x="62" y="170" text-anchor="start" font-size="11" fill="#555">例 11月20日</text>
+<text x="170" y="153" text-anchor="start" font-size="11">河床の測量成果</text>
+<text x="170" y="170" text-anchor="start" font-size="11">出水後の写真</text>
+<circle cx="40" cy="210" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="214" text-anchor="middle" font-size="11" font-weight="bold">4</text>
+<text x="62" y="207" text-anchor="start" font-size="12" font-weight="bold">工法の比較</text>
+<text x="62" y="224" text-anchor="start" font-size="11" fill="#555">例 12月3日</text>
+<text x="170" y="207" text-anchor="start" font-size="11">案ごとの費用の比較表</text>
+<text x="170" y="224" text-anchor="start" font-size="11">選んだ理由の記録</text>
+<rect x="8" y="240" width="384" height="48" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<circle cx="40" cy="264" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="268" text-anchor="middle" font-size="11" font-weight="bold">5</text>
+<text x="62" y="261" text-anchor="start" font-size="12" font-weight="bold">協議の申出</text>
+<text x="62" y="278" text-anchor="start" font-size="11" fill="#555">例 12月10日</text>
+<text x="170" y="261" text-anchor="start" font-size="11">変更理由書・対照表</text>
+<text x="170" y="278" text-anchor="start" font-size="11">知事経由の送付記録</text>
+<circle cx="40" cy="318" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="322" text-anchor="middle" font-size="11" font-weight="bold">6</text>
+<text x="62" y="315" text-anchor="start" font-size="12" font-weight="bold">同意</text>
+<text x="62" y="332" text-anchor="start" font-size="11" fill="#555">例 1月15日</text>
+<text x="170" y="315" text-anchor="start" font-size="11">同意の通知</text>
+<text x="170" y="332" text-anchor="start" font-size="11">条件の有無の確認</text>
+<rect x="8" y="348" width="384" height="48" rx="3" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<circle cx="40" cy="372" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="376" text-anchor="middle" font-size="11" font-weight="bold">7</text>
+<text x="62" y="369" text-anchor="start" font-size="12" font-weight="bold">着手</text>
+<text x="62" y="386" text-anchor="start" font-size="11" fill="#555">例 2月1日</text>
+<text x="170" y="369" text-anchor="start" font-size="11">変更設計での着手前写真</text>
+<text x="170" y="386" text-anchor="start" font-size="11">変更契約は別手続</text>
+<circle cx="40" cy="426" r="12" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="40" y="430" text-anchor="middle" font-size="11" font-weight="bold">8</text>
+<text x="62" y="423" text-anchor="start" font-size="12" font-weight="bold">成功認定</text>
+<text x="62" y="440" text-anchor="start" font-size="11" fill="#555">例 翌年度</text>
+<text x="170" y="423" text-anchor="start" font-size="11">成功表の変更理由欄</text>
+<text x="170" y="440" text-anchor="start" font-size="11">決算書・出来形</text>
+<text x="195" y="486" text-anchor="middle" font-size="11" fill="#555">日付と記録の名称は自作の例</text>
+</svg>
