@@ -1,4 +1,6 @@
 
+import { PracticeGuide, PracticeContents } from '@/components/docs/PracticeTextbook';
+import { practicePosition } from '@/lib/practice-textbook';
 import { notFound } from 'next/navigation';
 import { getDoc, getAllDocsMeta, getDocsMetaByCategory } from '@/lib/docs';
 import PageShell from '@/components/layout/PageShell';
@@ -216,6 +218,7 @@ export async function renderDocPage(slugStr: string) {
   const categoryArticles = category
     ? (await getDocsMetaByCategory(category)).filter(d => !d.tags?.includes('模範論文') && !d.hideFromCategory)
     : [];
+  const practice = practicePosition(category, slugStr, categoryArticles);
   const relatedArticles = getAllDocsMeta().filter(
     (d) => d.published !== false && !d.tags?.includes('模範論文') && !d.hideFromCategory,
   );
@@ -347,6 +350,7 @@ export async function renderDocPage(slugStr: string) {
                 publishedAt={doc.meta.publishedAt || doc.meta.created}
                 updatedAt={docModifiedAt(doc.meta)}
               />
+              {practice && <PracticeGuide position={practice} />}
               {showTableOfContents && (
                 <div className="mb-6">
                   <TableOfContents headings={headings} variant="mobile" />
@@ -379,6 +383,7 @@ export async function renderDocPage(slugStr: string) {
                   answerGate={isAnswerGated(slugStr)}
                 />
               </div>
+              {practice && <PracticeContents position={practice} />}
               {endNoteSlot && <MagazineHeroCta id={endNoteSlot.magazineId}
                 utmContent={`${endNoteSlot.utmContent}-end`} placement="article-end"
                 scopeNotice={magazinePlacement.scopeNotice} />}
