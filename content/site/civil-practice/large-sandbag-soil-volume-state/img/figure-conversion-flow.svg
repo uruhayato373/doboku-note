@@ -1,0 +1,34 @@
+<!-- authored 2026-12-18 doboku-note 自作。袋数から費目ごとの土量を出すまでの4段階。数値は自作の例で、実在の工事の図ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="袋数から各費目の土量を出すまでの4段階。袋数を数える、中詰めを1袋ほぐし1m3で置く、費目ごとの状態を確かめる、換算して計上する。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ln { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="14" width="14" height="14" rx="3"/><text x="30" y="26">基準で決まる箇所</text>
+  <rect class="warn" x="200" y="14" width="14" height="14" rx="3"/><text x="220" y="26">現場・自治体で確かめる箇所</text>
+  <rect class="brand" x="10" y="44" width="380" height="64" rx="8"/>
+  <text class="t12 b" x="24" y="68">1  袋数を数える</text><text x="24" y="90">図面から数える。単位は袋で、土量ではない</text>
+  <rect class="brand" x="10" y="136" width="380" height="64" rx="8"/>
+  <text class="t12 b" x="24" y="160">2  中詰めは1袋ほぐし 1 m³ で置く</text><text x="24" y="182">袋数 × 1 m³ ＝ ほぐした土量</text>
+  <rect class="warn" x="10" y="228" width="380" height="64" rx="8"/>
+  <text class="t12 b" x="24" y="252">3  費目ごとの状態を確かめる</text><text x="24" y="274">購入土の単価の条件、実測の L の有無を見る</text>
+  <rect class="brand" x="10" y="320" width="380" height="64" rx="8"/>
+  <text class="t12 b" x="24" y="344">4  状態をそろえて計上する</text><text x="24" y="366">地山 ＝ ほぐし ÷ L（L の標準は 1.20）</text>
+  <path class="ln" d="M200,109V133" marker-end="url(#a)"/><path class="ln" d="M200,201V225" marker-end="url(#a)"/><path class="ln" d="M200,293V317" marker-end="url(#a)"/>
+  <rect class="sf" x="10" y="404" width="380" height="86" rx="8"/>
+  <text class="t12 b" x="24" y="428">例（自作）120袋、砂質土、L = 1.20</text>
+  <text x="24" y="450">運搬・残土処分は 120 ÷ 1.20 ＝ 100 m³（地山）</text>
+  <text x="24" y="472">仮置き場は、ほぐしの 120 m³ 分で見る</text>
+</svg>

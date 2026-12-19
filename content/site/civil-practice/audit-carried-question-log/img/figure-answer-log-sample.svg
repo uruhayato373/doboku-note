@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="持ち帰った質問ごとに状態と回答日を記録する管理票の例。調査中、回答済み、修正の3行を、管理番号・受けた日・質問の要旨・状態・回答日・根拠書類の6項目で示す。">
+  <!-- authored 2026-12-18 doboku-note 自作。管理票の様式は自作の例で、国や団体が定めた様式ではない -->
+  <defs>
+  <style>
+    text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+    .b { font-weight: bold; fill: #1a3a5c; }
+    .m { fill: #555; }
+    .t12 { font-size: 12px; }
+    .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+    .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+    .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+    .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+    .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+  </style>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <text class="b t12" x="12" y="24">回答管理票の例（自作・架空の質問）</text>
+  <text class="m" x="12" y="42">1 質問が1行。状態は調査中・回答済み・修正の3種</text>
+  <rect class="warn" x="12" y="56" width="376" height="132" rx="8"/>
+  <text class="m" x="24" y="78">管理番号</text>
+  <text class="t12 " x="100" y="78">A-01</text>
+  <text class="m" x="24" y="97">受けた日</text>
+  <text class="t12 " x="100" y="97">12月3日（持ち帰り）</text>
+  <text class="m" x="24" y="116">質問の要旨</text>
+  <text class="t12 " x="100" y="116">変更契約の増額理由の記録</text>
+  <text class="m" x="24" y="135">状態</text>
+  <text class="t12 b" x="100" y="135">調査中</text>
+  <text class="m" x="24" y="154">回答日</text>
+  <text class="t12 " x="100" y="154">（未）</text>
+  <text class="m" x="24" y="173">根拠書類</text>
+  <text class="t12 " x="100" y="173">協議記録（所在: 工事ファイル3）</text>
+  <rect class="pos" x="12" y="200" width="376" height="132" rx="8"/>
+  <text class="m" x="24" y="222">管理番号</text>
+  <text class="t12 " x="100" y="222">A-02</text>
+  <text class="m" x="24" y="241">受けた日</text>
+  <text class="t12 " x="100" y="241">12月3日（持ち帰り）</text>
+  <text class="m" x="24" y="260">質問の要旨</text>
+  <text class="t12 " x="100" y="260">完成図面の数量の根拠</text>
+  <text class="m" x="24" y="279">状態</text>
+  <text class="t12 b" x="100" y="279">回答済み</text>
+  <text class="m" x="24" y="298">回答日</text>
+  <text class="t12 " x="100" y="298">12月9日</text>
+  <text class="m" x="24" y="317">根拠書類</text>
+  <text class="t12 " x="100" y="317">出来形管理表 第3版</text>
+  <rect class="dng" x="12" y="344" width="376" height="132" rx="8"/>
+  <text class="m" x="24" y="366">管理番号</text>
+  <text class="t12 " x="100" y="366">A-03-2</text>
+  <text class="m" x="24" y="385">受けた日</text>
+  <text class="t12 " x="100" y="385">12月3日（持ち帰り）</text>
+  <text class="m" x="24" y="404">質問の要旨</text>
+  <text class="t12 " x="100" y="404">実績報告の数量との一致</text>
+  <text class="m" x="24" y="423">状態</text>
+  <text class="t12 b" x="100" y="423">修正（A-03 を直した行）</text>
+  <text class="m" x="24" y="442">回答日</text>
+  <text class="t12 " x="100" y="442">12月12日</text>
+  <text class="m" x="24" y="461">根拠書類</text>
+  <text class="t12 " x="100" y="461">実績報告書 第1版</text>
+</svg>

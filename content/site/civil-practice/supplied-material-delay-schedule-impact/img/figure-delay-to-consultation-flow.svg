@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="支給材料の引渡しの遅れから工期変更協議に進むまでの手順と、各段で見る約款と共通仕様書の条を並べた流れ図">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1; }
+      .nb { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1; }
+      .wt { fill: #fff3cd; stroke: #d4a017; stroke-width: 1; }
+      .fl { fill: none; stroke: #3a7d44; stroke-width: 1; stroke-dasharray: 3 2; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1; }
+      .ar { fill: #2e6da4; }
+  </style>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">遅れを見つけてから協議まで（自作の整理）</text>
+  <text class="m" x="24" y="36" text-anchor="start">団体の契約書・仕様書の条番号で読み替える</text>
+  <rect class="brand" x="24" y="46" width="342" height="62" rx="6"/>
+  <text class="t12 b" x="34" y="64" text-anchor="start">1 引渡日を確かめる</text>
+  <text x="34" y="82" text-anchor="start">設計図書の引渡時期と、受領書の日付を並べる</text>
+  <text class="m" x="34" y="98" text-anchor="start">約款 第15条 第1項・第3項</text>
+  <polygon class="ar" points="195,110 205,110 200,118"/>
+  <rect class="brand" x="24" y="120" width="342" height="62" rx="6"/>
+  <text class="t12 b" x="34" y="138" text-anchor="start">2 事前協議</text>
+  <text x="34" y="156" text-anchor="start">工期変更協議の対象か、監督職員と確かめる</text>
+  <text class="m" x="34" y="172" text-anchor="start">共通仕様書 1-1-1-19 第1項</text>
+  <polygon class="ar" points="195,184 205,184 200,192"/>
+  <rect class="brand" x="24" y="194" width="342" height="62" rx="6"/>
+  <text class="t12 b" x="34" y="212" text-anchor="start">3 請求の書面と資料</text>
+  <text x="34" y="230" text-anchor="start">理由を書いた書面と、変更工程表・日数の根拠</text>
+  <text class="m" x="34" y="246" text-anchor="start">約款 第22条第1項 ／ 仕様書 1-1-1-19 第4項</text>
+  <polygon class="ar" points="195,258 205,258 200,266"/>
+  <rect class="brand" x="24" y="268" width="342" height="62" rx="6"/>
+  <text class="t12 b" x="34" y="286" text-anchor="start">4 協議</text>
+  <text x="34" y="304" text-anchor="start">協議して定める。整わなければ発注者が定める</text>
+  <text class="m" x="34" y="320" text-anchor="start">約款 第24条 第1項（日数は契約書の空欄）</text>
+  <polygon class="ar" points="195,332 205,332 200,340"/>
+  <rect class="brand" x="24" y="342" width="342" height="62" rx="6"/>
+  <text class="t12 b" x="34" y="360" text-anchor="start">5 費用は別に見る</text>
+  <text x="34" y="378" text-anchor="start">待機や再手配の費用の有無は、記録で確かめる</text>
+  <text class="m" x="34" y="394" text-anchor="start">約款 第15条 第7項・第22条 第2項</text>
+  <text class="m" x="24" y="428" text-anchor="start">遅れを第15条第6項の変更とみるか、第22条の請求で</text>
+  <text class="m" x="24" y="444" text-anchor="start">進めるかは、2 の事前協議で確かめる</text>
+  <text class="m" x="24" y="464" text-anchor="start">施工できない状態なら、一時中止の指示を見る（第20条）</text>
+  <text class="m" x="24" y="484" text-anchor="start">約款は令和7年12月2日改正、共通仕様書は令和8年3月</text>
+</svg>

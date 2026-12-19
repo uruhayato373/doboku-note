@@ -1,0 +1,54 @@
+<!-- authored 2026-12-18 doboku-note 自作の模式図。国土交通省の令和8年度ICT活用工事の積算要領・実施要領の記載を整理したもので、特定の資料の図の複製ではない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="補正の可否を六つの問いで決める流れ図。面管理か、対象手法か、その工種の要領に載るか、この箇所で3次元出来形管理を行うか、他工種で補正済みでないかを確かめ、最後に補正係数の額と見積りの額の低いほうを計上する。">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.dng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.wh{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+<marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+</defs>
+<rect class="brand" x="12" y="14" width="236" height="46" rx="6"/>
+<text class="b" x="22" y="34">1 面管理で計測するか</text><text class="s m" x="22" y="51">1m間隔以下（1点/㎡以上）</text>
+<path class="ln" d="M248,37H280" marker-end="url(#ak)"/>
+<rect class="dng" x="284" y="21" width="82" height="32" rx="6"/>
+<text class="s c" x="325" y="33">いいえ</text><text class="s c" x="325" y="46">乗じない</text>
+<path class="ln" d="M130,60V79" marker-end="url(#ak)"/>
+<rect class="brand" x="12" y="80" width="236" height="46" rx="6"/>
+<text class="b" x="22" y="100">2 面管理の対象手法か</text><text class="s m" x="22" y="117">TS等・RTK・履歴・地写は対象外</text>
+<path class="ln" d="M248,103H280" marker-end="url(#ak)"/>
+<rect class="dng" x="284" y="87" width="82" height="32" rx="6"/>
+<text class="s c" x="325" y="99">いいえ</text><text class="s c" x="325" y="112">乗じない</text>
+<path class="ln" d="M130,126V145" marker-end="url(#ak)"/>
+<rect class="brand" x="12" y="146" width="236" height="46" rx="6"/>
+<text class="b" x="22" y="166">3 その工種の要領に載るか</text><text class="s m" x="22" y="183">工種ごとに対象の手法が違う</text>
+<path class="ln" d="M248,169H280" marker-end="url(#ak)"/>
+<rect class="dng" x="284" y="153" width="82" height="32" rx="6"/>
+<text class="s c" x="325" y="165">いいえ</text><text class="s c" x="325" y="178">乗じない</text>
+<path class="ln" d="M130,192V211" marker-end="url(#ak)"/>
+<rect class="brand" x="12" y="212" width="236" height="46" rx="6"/>
+<text class="b" x="22" y="232">4 この箇所で管理するか</text><text class="s m" x="22" y="249">点在する工事は箇所ごとに見る</text>
+<path class="ln" d="M248,235H280" marker-end="url(#ak)"/>
+<rect class="dng" x="284" y="219" width="82" height="32" rx="6"/>
+<text class="s c" x="325" y="231">いいえ</text><text class="s c" x="325" y="244">箇所は外す</text>
+<path class="ln" d="M130,258V277" marker-end="url(#ak)"/>
+<rect class="brand" x="12" y="278" width="236" height="46" rx="6"/>
+<text class="b" x="22" y="298">5 他工種で乗じていないか</text><text class="s m" x="22" y="315">重ねて乗じない</text>
+<path class="ln" d="M248,301H280" marker-end="url(#ak)"/>
+<rect class="dng" x="284" y="285" width="82" height="32" rx="6"/>
+<text class="s c" x="325" y="297">いいえ</text><text class="s c" x="325" y="310">乗じない</text>
+<path class="ln" d="M130,324V343" marker-end="url(#ak)"/>
+<rect class="pos" x="12" y="344" width="236" height="46" rx="6"/>
+<text class="b" x="22" y="364">6 補正額と見積額を比べる</text><text class="s m" x="22" y="381">低いほうを計上する</text>
+<rect class="warn" x="12" y="412" width="354" height="76" rx="6"/>
+<text class="s b" x="22" y="432">どの問いも「はい」になって初めて補正する</text>
+<text class="s" x="22" y="450">一つでも「いいえ」なら、費用は</text>
+<text class="s" x="22" y="466">共通仮設費・現場管理費に含まれる</text>
+</svg>

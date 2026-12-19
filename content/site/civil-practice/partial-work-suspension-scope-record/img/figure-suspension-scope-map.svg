@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="路線を工区1〜3に分け、工区2の擁壁工だけを中止とし、通知文の範囲と添付図の範囲が両端10mずつ違うことを示した範囲図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.q{stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="30" y="24" text-anchor="start">路線の範囲図（自作の例・架空の工事）</text>
+<text class="s" x="30" y="42" text-anchor="start">測点は 20m ごと</text>
+<text class="s" x="30" y="58" text-anchor="start">No.0</text>
+<text class="s" x="159.2" y="58" text-anchor="middle">No.10</text>
+<text class="s" x="236.8" y="58" text-anchor="middle">No.16</text>
+<text class="s" x="366" y="58" text-anchor="end">No.26</text>
+<line class="l" x1="30" y1="64" x2="366" y2="64"/>
+<line class="l" x1="30.0" y1="60" x2="30.0" y2="68"/>
+<line class="l" x1="159.2" y1="60" x2="159.2" y2="68"/>
+<line class="l" x1="236.8" y1="60" x2="236.8" y2="68"/>
+<line class="l" x1="366.0" y1="60" x2="366.0" y2="68"/>
+<rect class="k" x="30.0" y="72" width="129.2" height="22"/>
+<text class="b" x="94.6" y="88" text-anchor="middle">工区1</text>
+<rect class="k" x="159.2" y="72" width="77.6" height="22"/>
+<text class="b" x="198.0" y="88" text-anchor="middle">工区2</text>
+<rect class="k" x="236.8" y="72" width="129.2" height="22"/>
+<text class="b" x="301.4" y="88" text-anchor="middle">工区3</text>
+<text class="s" x="30" y="116" text-anchor="start">工区1・3 の全工種（続けた範囲）</text>
+<rect class="j" x="30.0" y="122" width="129.2" height="18"/>
+<rect class="j" x="236.8" y="122" width="129.2" height="18"/>
+<text class="s" x="30" y="162" text-anchor="start">工区2 の擁壁工（中止した範囲）</text>
+<rect class="d" x="159.2" y="168" width="77.6" height="18"/>
+<text class="b" x="198.0" y="181" text-anchor="middle">中止</text>
+<text class="s" x="30" y="208" text-anchor="start">工区2 の舗装工（未着手・対象に含めない）</text>
+<rect class="w" x="159.2" y="214" width="77.6" height="18"/>
+<text class="s" x="30" y="254" text-anchor="start">通知文の本文 No.9+10〜No.16+10（140m）</text>
+<text class="s" x="30" y="274" text-anchor="start">添付図の範囲 No.10〜No.16（120m）</text>
+<text class="s" x="146" y="297" text-anchor="end">通知文 140m</text><text class="s" x="146" y="315" text-anchor="end">添付図 120m</text>
+<path class="l" d="M152.8 288 V298 M152.8 293 H243.2 M243.2 288 V298"/>
+<path class="l" d="M159.2 306 V316 M159.2 311 H236.8 M236.8 306 V316"/>
+<line class="q" x1="152.8" y1="293" x2="152.8" y2="311"/><line class="q" x1="243.2" y1="293" x2="243.2" y2="311"/>
+<text class="b" x="30" y="346" text-anchor="start">差は 20m（両端が 10m ずつ違う）</text>
+<text class="s" x="30" y="368" text-anchor="start">どちらが正しいかは、文と図の突き合わせでは決まらない</text>
+<text class="s" x="30" y="386" text-anchor="start">発注者に確認し、書面で直す</text>
+<rect class="d" x="30" y="412" width="18" height="14" rx="3"/><text class="s" x="56" y="424" text-anchor="start">中止した範囲</text>
+<rect class="j" x="30" y="436" width="18" height="14" rx="3"/><text class="s" x="56" y="448" text-anchor="start">続けた範囲</text>
+<rect class="w" x="30" y="460" width="18" height="14" rx="3"/><text class="s" x="56" y="472" text-anchor="start">中止の対象外（未着手）</text>
+</svg>

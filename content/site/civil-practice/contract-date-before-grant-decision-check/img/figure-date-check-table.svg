@@ -1,0 +1,34 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="決裁文書、契約書の原本、交付決定通知、実績報告に添えた写しの日付を行に並べ、基準との前後と確認者を書く照合表の例">
+<!-- 照合表の様式はこの記事の自作の例。国や団体が定めた様式ではない -->
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.h{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.r{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+</style></defs>
+<rect class="h" x="20" y="20" width="346" height="32" rx="6"/>
+<text class="b" x="30" y="40" text-anchor="start">書類</text><text class="b" x="152" y="40" text-anchor="start">日付</text><text class="b" x="208" y="40" text-anchor="start">基準との前後</text><text class="b" x="310" y="40" text-anchor="start">確認者</text>
+<rect class="r" x="20" y="62" width="346" height="52" rx="6"/>
+<text class="b" x="30" y="83" text-anchor="start">決裁文書</text><text class="s" x="30" y="102" text-anchor="start">決裁日</text>
+<text x="152" y="88" text-anchor="start">4/2</text><text x="208" y="88" text-anchor="start">契約より前</text><text x="310" y="88" text-anchor="start">契約担当</text>
+<rect class="j" x="20" y="124" width="346" height="52" rx="6"/>
+<text class="b" x="30" y="145" text-anchor="start">契約書の原本</text><text class="s" x="30" y="164" text-anchor="start">締結日（基準）</text>
+<text x="152" y="150" text-anchor="start">4/3</text><text x="208" y="150" text-anchor="start">基準にする</text><text x="310" y="150" text-anchor="start">契約担当</text>
+<rect class="h" x="20" y="186" width="346" height="52" rx="6"/>
+<text class="b" x="30" y="207" text-anchor="start">交付決定通知</text><text class="s" x="30" y="226" text-anchor="start">通知の日付</text>
+<text x="152" y="212" text-anchor="start">4/10</text><text x="208" y="212" text-anchor="start">契約より後</text><text x="310" y="212" text-anchor="start">補助担当</text>
+<rect class="r" x="20" y="248" width="346" height="52" rx="6"/>
+<text class="b" x="30" y="269" text-anchor="start">実績報告の写し</text><text class="s" x="30" y="288" text-anchor="start">一致する例</text>
+<text x="152" y="274" text-anchor="start">4/3</text><text x="208" y="274" text-anchor="start">原本と一致</text><text x="310" y="274" text-anchor="start">補助担当</text>
+<rect class="d" x="20" y="310" width="346" height="52" rx="6"/>
+<text class="b" x="30" y="331" text-anchor="start">実績報告の写し</text><text class="s" x="30" y="350" text-anchor="start">食い違う例</text>
+<text x="152" y="336" text-anchor="start">4/13</text><text x="208" y="336" text-anchor="start">原本と不一致</text><text x="310" y="336" text-anchor="start">補助担当</text>
+<text class="s" x="20" y="392" text-anchor="start">基準は契約書の原本の締結日。ほかの書類をそれと比べる</text>
+<text class="s" x="20" y="412" text-anchor="start">不一致の行は、理由を聞き取るまで直さない</text>
+<text class="s" x="20" y="432" text-anchor="start">確認者の欄に、確かめた人と日を残す</text>
+<rect class="d" x="20" y="454" width="18" height="14" rx="3"/><text class="s" x="46" y="466" text-anchor="start">不一致で聞き取りが要る行</text>
+<text class="s" x="20" y="490" text-anchor="start">様式と日付はこの記事の自作の例</text>
+</svg>

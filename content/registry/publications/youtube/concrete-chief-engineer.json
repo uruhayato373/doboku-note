@@ -1881,7 +1881,7 @@
         "contact-sheet": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2/contact-sheet",
         "subtitles": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2/subtitles"
       },
-      "publishAt": "2026-12-16T22:30:00Z",
+      "publishAt": "2026-12-21T22:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -1892,8 +1892,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:04:10.022Z",
-        "contentSha256": "ba3b717b83e2b55254e28590f33e9d4e90e3580884ba2fd102df8f56af1341f1"
+        "at": "2026-12-17T21:55:58.809Z",
+        "contentSha256": "729f5e866104e800c743572bf5df98e9ca411b29b85c666a68a029175ddeb750"
       },
       "times": {
         "rendered": "2026-12-14T22:04:10.157Z",
@@ -1923,12 +1923,16 @@
         "evidence": {
           "kind": "publisher-live-check",
           "ref": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-tachiba-2"
-        }
+        },
+        "relatedVideoId": "khd3tYUoqsA",
+        "desiredRelatedVideoId": "khd3tYUoqsA"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:08:22.012Z"
-      }
+      },
+      "uploadedPublishAt": "2026-12-16T22:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-16T22:30:00Z・関連動画を設定できないまま過ぎた）"
     }
   ]
 }

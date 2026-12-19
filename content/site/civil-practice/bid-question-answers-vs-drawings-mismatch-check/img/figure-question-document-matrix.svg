@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="質問回答の項目ごとに、回答書・図面・数量総括表・特記仕様書の記載を並べ、一致と不一致を判読する対応表の自作の例">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect class="dng" x="24" y="14" width="342" height="104" rx="6"/>
+  <text class="b" x="36" y="33" text-anchor="start">Q1 仮設道路の幅員</text>
+  <text class="b" x="354" y="33" text-anchor="end">不一致</text>
+  <text class="l" x="36" y="53" text-anchor="start">回答書</text>
+  <text x="130" y="53" text-anchor="start">幅員 4.0 m</text>
+  <text class="l" x="36" y="70" text-anchor="start">図面</text>
+  <text x="130" y="70" text-anchor="start">幅員 3.0 m</text>
+  <text class="l" x="36" y="87" text-anchor="start">数量総括表</text>
+  <text x="130" y="87" text-anchor="start">該当なし</text>
+  <text class="l" x="36" y="104" text-anchor="start">特記仕様書</text>
+  <text x="130" y="104" text-anchor="start">記載なし</text>
+  <rect class="dng" x="24" y="128" width="342" height="104" rx="6"/>
+  <text class="b" x="36" y="147" text-anchor="start">Q2 残土の搬出先</text>
+  <text class="b" x="354" y="147" text-anchor="end">不一致</text>
+  <text class="l" x="36" y="167" text-anchor="start">回答書</text>
+  <text x="130" y="167" text-anchor="start">10 km 圏内</text>
+  <text class="l" x="36" y="184" text-anchor="start">図面</text>
+  <text x="130" y="184" text-anchor="start">該当なし</text>
+  <text class="l" x="36" y="201" text-anchor="start">数量総括表</text>
+  <text x="130" y="201" text-anchor="start">運搬距離 15 km</text>
+  <text class="l" x="36" y="218" text-anchor="start">特記仕様書</text>
+  <text x="130" y="218" text-anchor="start">記載なし</text>
+  <rect class="pos" x="24" y="242" width="342" height="104" rx="6"/>
+  <text class="b" x="36" y="261" text-anchor="start">Q3 夜間工事の可否</text>
+  <text class="b" x="354" y="261" text-anchor="end">一致</text>
+  <text class="l" x="36" y="281" text-anchor="start">回答書</text>
+  <text x="130" y="281" text-anchor="start">夜間工事は不可</text>
+  <text class="l" x="36" y="298" text-anchor="start">図面</text>
+  <text x="130" y="298" text-anchor="start">該当なし</text>
+  <text class="l" x="36" y="315" text-anchor="start">数量総括表</text>
+  <text x="130" y="315" text-anchor="start">該当なし</text>
+  <text class="l" x="36" y="332" text-anchor="start">特記仕様書</text>
+  <text x="130" y="332" text-anchor="start">夜間工事は不可</text>
+  <rect class="pos" x="24" y="366" width="14" height="14" rx="3"/>
+  <text x="46" y="378" text-anchor="start">一致: 比べた書類の記載が同じ</text>
+  <rect class="dng" x="24" y="388" width="14" height="14" rx="3"/>
+  <text x="46" y="400" text-anchor="start">不一致: 記載が食い違う</text>
+  <rect class="sf" x="24" y="410" width="14" height="14" rx="3"/>
+  <text x="46" y="422" text-anchor="start">該当なし・記載なし: 比べる記載がない</text>
+  <text class="l" x="200" y="456" text-anchor="middle">自作の例（架空の工事。様式は定められたものではない）</text>
+  <text class="l" x="200" y="474" text-anchor="middle">カードは質問ごと、行は書類ごと</text>
+</svg>

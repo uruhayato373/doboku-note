@@ -28,7 +28,7 @@ import { join } from 'node:path';
 import { loadLocalEnv } from '../lib/local-env.mjs';
 import { addDays, GSC_FINAL_LAG_DAYS, jst } from '../lib/business-direction.mjs';
 import { packPeriods, foldLanding, foldEvents, foldGsc, foldGscTotal } from '../lib/growth-pack.mjs';
-import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll, isLimited } from '../lib/ga4-client.mjs';
+import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll, runPageReport, isLimited } from '../lib/ga4-client.mjs';
 import { getAuth, fetchSearchAnalytics } from '../fetch-gsc-data/fetch-gsc-data.mjs';
 import { datasetDir, datasetPath } from '../lib/datasets.mjs';
 
@@ -86,7 +86,7 @@ async function main() {
   });
 
   await run('ga4Events', async () => {
-    const report = await runReportAll(ga4.client, {
+    const report = await runPageReport(ga4.client, {
       property: ga4.property,
       dateRanges,
       dimensions: [{ name: 'pagePath' }, { name: 'eventName' }],

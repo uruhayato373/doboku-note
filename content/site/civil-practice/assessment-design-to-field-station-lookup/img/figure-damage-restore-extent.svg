@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="No.0 から被災終点までの被災延長 40.0 m と、起点側へ 5.0 m 延びた復旧延長 45.0 m の位置関係">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .guide { stroke: #8a8a8a; stroke-width: 1; stroke-dasharray: 4 3; fill: none; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .stake { fill: #1a3a5c; stroke: #1a3a5c; stroke-width: 1; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#222"/></marker>
+  </defs>
+  <text x="80" y="40" text-anchor="middle">No.0</text>
+  <text x="320" y="40" text-anchor="middle">No.0+40.0</text>
+  <path class="guide" d="M50,60V205M80,60V205M320,60V205"/>
+  <rect class="stake" x="76" y="50" width="8" height="8"/>
+  <rect class="bad" x="80" y="90" width="240" height="40" rx="3"/>
+  <text class="t12 b" x="200" y="115" text-anchor="middle">被災延長</text>
+  <rect class="ok" x="50" y="150" width="270" height="40" rx="3"/>
+  <text class="t12 b" x="185" y="175" text-anchor="middle">復旧延長</text>
+  <text x="50" y="222" text-anchor="middle">復旧起点</text>
+  <text x="50" y="238" text-anchor="middle">マイナス測点</text>
+  <path class="dim" d="M65,262H50" marker-end="url(#a)"/>
+  <path class="dim" d="M65,262H80" marker-end="url(#a)"/>
+  <text x="65" y="282" text-anchor="middle">5.0 m</text>
+  <path class="dim" d="M200,262H80" marker-end="url(#a)"/>
+  <path class="dim" d="M200,262H320" marker-end="url(#a)"/>
+  <text x="200" y="282" text-anchor="middle">被災 40.0 m</text>
+  <path class="dim" d="M185,308H50" marker-end="url(#a)"/>
+  <path class="dim" d="M185,308H320" marker-end="url(#a)"/>
+  <text x="185" y="328" text-anchor="middle">復旧 40.0 + 5.0 = 45.0 m</text>
+  <path class="dim" d="M60,380H340" marker-end="url(#a)"/>
+  <text x="200" y="372" text-anchor="middle">測点が増える向き</text>
+  <text class="b" x="20" y="420" text-anchor="start">現地の No.0 の杭から、起点側へ 5.0 m が復旧起点</text>
+  <text class="m" x="20" y="448" text-anchor="start">起点が上流か下流かは、設計書の平面図で確かめる</text>
+  <text class="m" x="20" y="482" text-anchor="start">自作の例・長さは架空・縮尺なし</text>
+</svg>

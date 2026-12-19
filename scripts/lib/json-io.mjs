@@ -46,11 +46,12 @@ export function formatJsonlRow(row) {
 
 /**
  * JSON を書く（親ディレクトリは作る）。ファイルの中身が同じなら書かない（mtime と git の差分を動かさない）。
+ * compact は字下げを省き、末尾の LF は残す。
  * @returns {{ changed: boolean }}
  */
-export function writeJson(root, file, value) {
+export function writeJson(root, file, value, { compact = false } = {}) {
   const abs = join(root, file);
-  const text = formatJson(value);
+  const text = compact ? formatJsonlRow(value) : formatJson(value);
   if (existsSync(abs) && readFileSync(abs, 'utf8') === text) return { changed: false };
   mkdirSync(dirname(abs), { recursive: true });
   writeFileSync(abs, text);

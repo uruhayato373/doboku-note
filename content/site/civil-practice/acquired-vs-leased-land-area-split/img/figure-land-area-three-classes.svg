@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="道路拡幅の平面を、取得、発注者の借地、受注者の借地の3色で塗り分け、面積を併記した図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" text-anchor="middle" font-size="12" fill="#1a3a5c">
+<!-- 自作の例。単位は平方メートル。実在の工事の図ではない -->
+<text x="200" y="24" font-size="11" fill="#555" text-anchor="middle">架空の市の道路拡幅工事（自作の例・単位 m²）</text>
+<g stroke-width="1.5">
+<rect x="24" y="40" width="342" height="36" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+<rect x="24" y="76" width="342" height="46" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="136" width="210" height="84" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="242" y="136" width="124" height="84" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="24" y="232" width="210" height="60" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="242" y="232" width="124" height="60" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+</g>
+<text text-anchor="middle" x="195" y="63" fill="#555">既存の道路</text>
+<text text-anchor="middle" x="195" y="95">取得（買収）</text>
+<text text-anchor="middle" x="195" y="112">拡幅部 1,200 m²</text>
+<text text-anchor="middle" x="129" y="160">資材置場・仮置き</text>
+<text text-anchor="middle" x="129" y="180">600 m²（18か月）</text>
+<text text-anchor="middle" x="129" y="200" font-size="11">市が借りて提供</text>
+<text text-anchor="middle" x="304" y="160">仮設迂回路</text>
+<text text-anchor="middle" x="304" y="180">400 m²（8か月）</text>
+<text text-anchor="middle" x="304" y="200" font-size="11">市が借りて提供</text>
+<text text-anchor="middle" x="129" y="256">現場事務所・型枠作業場</text>
+<text text-anchor="middle" x="129" y="276">300 m²（受注者が手配）</text>
+<text text-anchor="middle" x="304" y="258" font-size="11">事務所用地の扱いは</text>
+<text text-anchor="middle" x="304" y="276" font-size="11">設計図書で確認</text>
+<g stroke-width="1.5">
+<rect x="24" y="314" width="14" height="14" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="24" y="342" width="14" height="14" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="24" y="370" width="14" height="14" fill="#d0e8d0" stroke="#3a7d44"/>
+<line x1="24" y1="396" x2="366" y2="396" stroke="#d7d7d7"/>
+</g>
+<g text-anchor="start">
+<text x="46" y="326">取得</text>
+<text x="46" y="354">発注者の借地（使用）</text>
+<text x="46" y="382">受注者の借地</text>
+<text x="24" y="418" font-weight="bold">合計</text>
+<text x="24" y="448" font-size="11" fill="#555">取得は要綱の土地等の取得、発注者の借地は</text>
+<text x="24" y="466" font-size="11" fill="#555">約款第16条の工事用地等、受注者の借地は</text>
+<text x="24" y="484" font-size="11" fill="#555">共通仕様書 1-1-1-10 第2項に当たる</text>
+</g>
+<g text-anchor="end">
+<text text-anchor="end" x="366" y="326">1,200 m²</text>
+<text text-anchor="end" x="366" y="354">1,000 m²</text>
+<text text-anchor="end" x="366" y="382">300 m²</text>
+<text text-anchor="end" x="366" y="418" font-weight="bold">2,500 m²</text>
+</g>
+</svg>

@@ -22,10 +22,10 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
     <div className="mt-8 space-y-8">
       {topics.length > 0 && (
         <MetaCard ariaLabel="この法令が関わるテーマ" title="この法令が関わるテーマ" lead="この法令を本文で引く記事が多い分野・立場のテーマです（かっこ内は記事の本数）。">
-          <p className="flex flex-wrap gap-x-4 gap-y-2 text-[15px]" data-cta="nav" data-cta-label="law-page:topics">
+          <p className="flex flex-wrap gap-x-4 gap-y-2 text-px-15" data-cta="nav" data-cta-label="law-page:topics">
             {topics.map((t) => (
               <Link key={t.slug} href={topicPath(t.slug)} className="text-(--accent) hover:underline">
-                {t.label}<span className="ml-1 text-[12px] text-(--ink-muted)">（{t.count}）</span>
+                {t.label}<span className="ml-1 text-px-12 text-(--ink-muted)">（{t.count}）</span>
               </Link>
             ))}
           </p>
@@ -38,11 +38,11 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
       )}
       {articles.length > 0 && (
         <MetaCard ariaLabel="よく引かれる条" title="よく引かれる条" lead="このサイトの記事が本文で引いている条と、その記事の本数です（e-Gov 法令検索の条へ）。">
-          <ul className="flex flex-wrap gap-x-4 gap-y-2 text-[14px]">
+          <ul className="flex flex-wrap gap-x-4 gap-y-2 text-px-14">
             {articles.map((a) => (
               <li key={`${a.lawId}-${a.article}`}>
                 <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">{a.label}</a>
-                <span className="ml-1 text-[12px] text-(--ink-muted)">（{a.count}）</span>
+                <span className="ml-1 text-px-12 text-(--ink-muted)">（{a.count}）</span>
               </li>
             ))}
           </ul>
@@ -52,7 +52,7 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
         <MetaCard ariaLabel="この法令を扱う記事" trackNav="law-page:articles" title="この法令を扱う記事" lead="本文でこの法令（と政令・省令）を引いている記事です。">
           {(['practice', 'exam'] as const).map((area) => docsByArea[area].length > 0 && (
             <div key={area} className="mb-4 last:mb-0">
-              <h3 className="mb-2 text-[15px] font-bold text-(--ink)">{area === 'practice' ? '土木施工の実務' : '資格試験'}（{docsByArea[area].length}件）</h3>
+              <h3 className="mb-2 text-px-15 font-bold text-(--ink)">{area === 'practice' ? '土木施工の実務' : '資格試験'}（{docsByArea[area].length}件）</h3>
               <ul className="space-y-1.5">
                 {docsByArea[area].map((doc) => (
                   <li key={doc.slug}>
@@ -68,7 +68,7 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
       )}
       {enforced.length > 0 && (
         <MetaCard ariaLabel="最新の改正の施行日" title="最新の改正の施行日" lead="e-Gov 法令 API から取り直した時点の値です。条文は e-Gov 法令検索で最新のものを確かめてください。">
-          <ul className="space-y-1.5 text-[14px]">
+          <ul className="space-y-1.5 text-px-14">
             {enforced.map((e) => (
               <li key={e.lawId}>
                 <a href={e.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">{e.title}</a>

@@ -1,0 +1,85 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="5回の受払で残高が40本から2本になる受払簿と、支給75・使用73・残2・返還2の精算書を並べて照合する図">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #ffffff; stroke: #d7d7d7; stroke-width: 1; }
+      .ar { fill: #2e6da4; }
+  </style>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">設問1の受払簿と精算書（自作の例・架空の数値、単位 本）</text>
+  <text class="m" x="24" y="36" text-anchor="start">管は 1 本 4.00 m、設計延長 292.00 m</text>
+
+  <rect class="brand" x="24" y="46" width="342" height="26" rx="4"/>
+  <text class="b" x="32" y="63" text-anchor="start">日付</text>
+  <text class="b" x="82" y="63" text-anchor="start">摘要</text>
+  <text class="b" x="238" y="63" text-anchor="end">受入</text>
+  <text class="b" x="294" y="63" text-anchor="end">使用</text>
+  <text class="b" x="352" y="63" text-anchor="end">残</text>
+
+  <rect class="wh" x="24" y="72" width="342" height="120"/>
+  <line x1="24" y1="96" x2="366" y2="96" stroke="#d7d7d7" stroke-width="1"/>
+  <line x1="24" y1="120" x2="366" y2="120" stroke="#d7d7d7" stroke-width="1"/>
+  <line x1="24" y1="144" x2="366" y2="144" stroke="#d7d7d7" stroke-width="1"/>
+  <line x1="24" y1="168" x2="366" y2="168" stroke="#d7d7d7" stroke-width="1"/>
+  <text x="32" y="89" text-anchor="start">4/10</text>
+  <text x="82" y="89" text-anchor="start">引渡し</text>
+  <text x="238" y="89" text-anchor="end">40</text>
+  <text class="b" x="352" y="89" text-anchor="end">40</text>
+  <text x="32" y="113" text-anchor="start">5/20</text>
+  <text x="82" y="113" text-anchor="start">使用</text>
+  <text x="294" y="113" text-anchor="end">28</text>
+  <text class="b" x="352" y="113" text-anchor="end">12</text>
+  <text x="32" y="137" text-anchor="start">6/3</text>
+  <text x="82" y="137" text-anchor="start">追加の引渡し</text>
+  <text x="238" y="137" text-anchor="end">35</text>
+  <text class="b" x="352" y="137" text-anchor="end">47</text>
+  <text x="32" y="161" text-anchor="start">6/28</text>
+  <text x="82" y="161" text-anchor="start">使用</text>
+  <text x="294" y="161" text-anchor="end">40</text>
+  <text class="b" x="352" y="161" text-anchor="end">7</text>
+  <text x="32" y="185" text-anchor="start">7/15</text>
+  <text x="82" y="185" text-anchor="start">使用</text>
+  <text x="294" y="185" text-anchor="end">5</text>
+  <text class="b" x="352" y="185" text-anchor="end">2</text>
+
+  <rect class="sf" x="24" y="192" width="342" height="26" rx="4"/>
+  <text class="b" x="82" y="209" text-anchor="start">計</text>
+  <text class="b" x="238" y="209" text-anchor="end">75</text>
+  <text class="b" x="294" y="209" text-anchor="end">73</text>
+  <text class="b" x="352" y="209" text-anchor="end">2</text>
+
+  <polygon class="ar" points="195,224 205,224 200,234"/>
+  <text class="m" x="212" y="232" text-anchor="start">同じ数量を精算書へ</text>
+
+  <rect class="warn" x="24" y="240" width="342" height="86" rx="6"/>
+  <text class="t12 b" x="34" y="260" text-anchor="start">精算書（支給－使用＝残、様式は参考）</text>
+  <rect class="wh" x="34" y="270" width="76" height="46"/>
+  <rect class="wh" x="110" y="270" width="76" height="46"/>
+  <rect class="wh" x="186" y="270" width="76" height="46"/>
+  <rect class="wh" x="262" y="270" width="94" height="46"/>
+  <text class="m" x="72" y="286" text-anchor="middle">支給数量</text>
+  <text class="m" x="148" y="286" text-anchor="middle">使用数量</text>
+  <text class="m" x="224" y="286" text-anchor="middle">残数量</text>
+  <text class="m" x="309" y="286" text-anchor="middle">返還する数量</text>
+  <text class="t12 b" x="72" y="306" text-anchor="middle">75</text>
+  <text class="t12 b" x="148" y="306" text-anchor="middle">73</text>
+  <text class="t12 b" x="224" y="306" text-anchor="middle">2</text>
+  <text class="t12 b" x="309" y="306" text-anchor="middle">2</text>
+
+  <rect class="pos" x="24" y="340" width="342" height="86" rx="6"/>
+  <text class="t12 b" x="34" y="360" text-anchor="start">もう一つの道で検算する</text>
+  <text x="34" y="378" text-anchor="start">設計から：292.00÷4.00＝73 本（使用の設計数量）</text>
+  <text x="34" y="394" text-anchor="start">支給 75－73＝2 本　受払簿の残 2 本と一致</text>
+  <text x="34" y="412" text-anchor="start">現物の検数も 2 本なら、返還は 2 本</text>
+
+  <text class="m" x="24" y="448" text-anchor="start">残 2 本が設計図書の予備か余りかは</text>
+  <text class="m" x="24" y="464" text-anchor="start">特記仕様書で確かめる</text>
+  <text class="m" x="24" y="486" text-anchor="start">様式は国の参考版の列（支給・使用・残）に合わせた自作</text>
+</svg>

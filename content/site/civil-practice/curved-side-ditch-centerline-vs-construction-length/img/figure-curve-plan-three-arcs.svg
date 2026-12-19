@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="道路中心線と外側・内側の側溝の弧を同じ中心角で並べ、半径に比例して弧が長くなることを示す平面図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="11" fill="#1a3a5c">
+<defs><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker></defs>
+<text text-anchor="middle" x="200" y="24" fill="#555">曲線部の平面図（自作の例・離れ d は大きく描いた略図）</text>
+<text text-anchor="middle" x="200" y="42" fill="#555">R＝40 m、d＝3.0 m、中心角 90°（架空の数値）</text>
+<g transform="translate(0,-88)">
+<g stroke-width="1" stroke="#555" fill="none">
+<line x1="180" y1="380" x2="352" y2="380" stroke-dasharray="3 3"/>
+<line x1="180" y1="380" x2="180" y2="204" stroke-dasharray="3 3"/>
+</g>
+<path d="M 292 380 A 112 112 0 0 0 180 268" fill="none" stroke="#3a7d44" stroke-width="7"/>
+<path d="M 348 380 A 168 168 0 0 0 180 212" fill="none" stroke="#3a7d44" stroke-width="7"/>
+<path d="M 320 380 A 140 140 0 0 0 180 240" fill="none" stroke="#2e6da4" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M 208 380 A 28 28 0 0 0 180 352" fill="none" stroke="#b22234" stroke-width="1.5"/>
+<circle cx="180" cy="380" r="3" fill="#1a3a5c"/>
+<text text-anchor="middle" x="166" y="396">O</text>
+<text text-anchor="start" x="196" y="345" fill="#b22234">θ＝90°</text>
+<text text-anchor="end" x="170" y="216">外側の側溝 R+d 67.5 m</text>
+<text text-anchor="end" x="170" y="244">道路中心線 R 62.8 m</text>
+<text text-anchor="end" x="170" y="272">内側の側溝 R−d 58.1 m</text>
+<text text-anchor="middle" x="292" y="398">R−d</text>
+<text text-anchor="middle" x="320" y="412">R</text>
+<text text-anchor="middle" x="348" y="398">R+d</text>
+</g>
+<rect x="24" y="352" width="342" height="112" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text text-anchor="start" x="34" y="369">弧の長さ ＝ 半径 × 中心角（ラジアン）、90° ＝ π/2</text>
+<text text-anchor="start" x="34" y="385">外側 43 × π/2 ＝ 67.5 m　（R+d ＝ 43 m）</text>
+<text text-anchor="start" x="34" y="401">中心 40 × π/2 ＝ 62.8 m</text>
+<text text-anchor="start" x="34" y="417">内側 37 × π/2 ＝ 58.1 m　（R−d ＝ 37 m）</text>
+<text text-anchor="start" x="34" y="441" font-weight="700">外側は中心線より 4.7 m 長く、内側は 4.7 m 短い</text>
+<text text-anchor="start" x="34" y="457">中心線の延長を両側に使うと、片側で約 7.5% ずれる</text>
+</svg>

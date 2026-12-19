@@ -76,6 +76,10 @@ const channelPlan = z.object({
   weeklyMax: z.number().int().positive().describe('平常の週の上限（月曜始まり・JST）'),
   peakWeeklyMax: z.number().int().positive().describe('山場の週の上限'),
   peaks: z.array(z.object({ window: planWindow, why: z.string().min(1) }).strict()),
+  weekExceptions: z.array(z.object({
+    week: jstDate('週の月曜'), max: z.number().int().positive().describe('この週だけの上限'),
+    why: z.string().min(1), decidedAt: jstDate('運営者が決めた日'),
+  }).strict()).optional().describe('運営者が個別に認めた週だけの上限（試しの投稿など）。平常・山場の上限より優先する'),
   planRule: z.string().min(1).describe('年間で決める範囲と、1 本ずつの管理の置き場'),
   metrics: z.object({
     primary: z.array(z.string().min(1)).length(2).describe('成功指標の id（config.business-direction）。定義と計測の状態はそちらから引き、ここに書かない'),

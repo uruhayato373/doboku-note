@@ -1,0 +1,65 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ形で直せるか、同じ位置で法長や根入れを変えれば直せるか、位置を変えるかの順に分かれる判断図（自作）">
+  <!-- authored 2026-12-18 doboku-note 自作。公共土木施設災害復旧事業費国庫負担法第2条第2項・第3項と、事務取扱要綱（昭和31年）第二・第三の整理による。国の様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .t { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .s { font-size: 11px; fill: #555; }
+      .b { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .p { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .w { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .g { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <rect class="g" x="14" y="10" width="230" height="36" rx="8"/>
+  <text class="s" x="129" y="32" text-anchor="middle">被災した施設を、事実で整理する</text>
+  <path d="M129,46V70" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+
+  <rect class="b" x="14" y="70" width="230" height="80" rx="8"/>
+  <text class="t" x="129" y="90" text-anchor="middle">分かれ目 1</text>
+  <text class="s" x="129" y="110" text-anchor="middle">被災前と同じ位置・形状・</text>
+  <text class="s" x="129" y="126" text-anchor="middle">寸法・材質で直せるか</text>
+  <path d="M244,110H268" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text class="s" x="256" y="104" text-anchor="middle">はい</text>
+  <rect class="p" x="268" y="70" width="118" height="80" rx="8"/>
+  <text class="t" x="327" y="94" text-anchor="middle">原形復旧</text>
+  <text class="s" x="327" y="114" text-anchor="middle">法第2条第2項</text>
+  <text class="s" x="327" y="130" text-anchor="middle">要綱 第二</text>
+
+  <path d="M129,150V190" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text class="s" x="138" y="174" text-anchor="start">いいえ</text>
+
+  <rect class="b" x="14" y="190" width="230" height="88" rx="8"/>
+  <text class="t" x="129" y="210" text-anchor="middle">分かれ目 2</text>
+  <text class="s" x="129" y="228" text-anchor="middle">同じ位置のまま、法長・</text>
+  <text class="s" x="129" y="244" text-anchor="middle">延長・根継ぎ・基礎工法</text>
+  <text class="s" x="129" y="260" text-anchor="middle">を変えれば直せるか</text>
+  <path d="M244,234H268" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text class="s" x="256" y="228" text-anchor="middle">はい</text>
+  <rect class="p" x="268" y="190" width="118" height="88" rx="8"/>
+  <text class="t" x="327" y="212" text-anchor="middle">効用の復旧</text>
+  <text class="s" x="327" y="232" text-anchor="middle">法第2条第2項</text>
+  <text class="s" x="327" y="248" text-anchor="middle">かっこ書き</text>
+  <text class="s" x="327" y="264" text-anchor="middle">要綱 第二の2</text>
+
+  <path d="M129,278V318" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text class="s" x="138" y="302" text-anchor="start">いいえ</text>
+
+  <rect class="w" x="14" y="318" width="230" height="88" rx="8"/>
+  <text class="t" x="129" y="338" text-anchor="middle">分かれ目 3</text>
+  <text class="s" x="129" y="356" text-anchor="middle">位置・法線を変えるか、</text>
+  <text class="s" x="129" y="372" text-anchor="middle">代わる施設にするかで、</text>
+  <text class="s" x="129" y="388" text-anchor="middle">困難か不適当かを見る</text>
+  <path d="M244,362H268" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <rect class="w" x="268" y="318" width="118" height="88" rx="8"/>
+  <text class="t" x="327" y="340" text-anchor="middle">第3項の事業</text>
+  <text class="s" x="327" y="360" text-anchor="middle">法第2条第3項</text>
+  <text class="s" x="327" y="376" text-anchor="middle">要綱 第三</text>
+  <text class="s" x="327" y="392" text-anchor="middle">一・二の列挙</text>
+
+  <rect class="g" x="14" y="424" width="372" height="68" rx="8"/>
+  <text class="s" x="24" y="444" text-anchor="start">自作の判断図で、国の様式ではありません。</text>
+  <text class="s" x="24" y="460" text-anchor="start">当てはめは、要綱第二・第三の列挙に照らして行い、</text>
+  <text class="s" x="24" y="476" text-anchor="start">自団体の要領で確かめる。</text>
+</svg>

@@ -1,10 +1,10 @@
 import { PageHead } from '@/components/ui';
-import { Stack } from '@/components/layout';
+import { Grid, Stack } from '@/components/layout';
 import { TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { noteSyncPlan, noteSyncRuns, type SyncItem, type SyncPart } from '@/lib/note-sync';
+import { noteSyncPlan, noteSyncRuns, summarizePlan, summarizeRun, type SyncItem, type SyncPart } from '@/lib/note-sync';
 import { NOTE_BASE } from '../../../../../../scripts/lib/site-identity.mjs';
 import { jstDateTime } from '@/lib/format';
-import { DataTable, DetailList, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, DetailList, PanelCard, StatCard, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
 
 export const dynamic = 'force-dynamic';
 
@@ -117,6 +117,40 @@ function runRows(runs: ReturnType<typeof noteSyncRuns>): DataTableRow[] {
   });
 }
 
+const NONE = '記録なし';
+
+/** 計画（今この画面を開いた時点の計算）と、最終実行（sync-log の最終行）を分けて出す。記録が無い値は「記録なし」 */
+function StatusPanels({ plan, runs }: { plan: Plan; runs: ReturnType<typeof noteSyncRuns> }) {
+  const p = summarizePlan(plan.items);
+  const last = summarizeRun(runs.at(-1));
+  const cell = (v: number | null | undefined) => (v == null ? NONE : String(v));
+  return (
+    <Grid min="lg">
+      <PanelCard title="計画" description={`作成: ${jstDateTime(new Date().toISOString(), { short: true })}（表示時に計算）`}>
+        <Grid min="sm">
+          <StatCard label="反映済み" value={cell(plan.counts.synced)} />
+          <StatCard label="反映待ち" value={cell(p.ready)} />
+          <StatCard label="止まっている" value={cell(p.blocked)} />
+          <StatCard label="承認待ち（判断が要る）" value={cell(p.approval)} />
+          <StatCard label="添付の再確認（PDF 取り寄せ要）" value={cell(p.pdfPull)} />
+        </Grid>
+      </PanelCard>
+      <PanelCard title="最終実行" description={last ? `終了: ${jstDateTime(last.finishedAt, { short: true })}` : NONE}>
+        {last ? (
+          <Grid min="sm">
+            <StatCard label="実際に成功" value={cell(last.updated)} />
+            <StatCard label="失敗" value={cell(last.failed)} />
+            <StatCard label="保留（上限・締切）" value={cell(last.deferred)} />
+            <StatCard label="未着手" value={cell(last.unprocessed)} />
+          </Grid>
+        ) : (
+          <p className="m-0 text-sm text-muted-foreground">{NONE}（sync-log に実行がない）</p>
+        )}
+      </PanelCard>
+    </Grid>
+  );
+}
+
 export default async function NoteSyncPage({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
   const { tab: tabParam } = await searchParams;
   const plan = noteSyncPlan();
@@ -135,6 +169,7 @@ export default async function NoteSyncPage({ searchParams }: { searchParams: Pro
         </p>
       ) : (
         <>
+          <StatusPanels plan={plan} runs={runs} />
           <TabsList aria-label="反映の状態">
             {TABS.map((t) => (
               <TabsTrigger key={t.id} href={`/content/note-sync?tab=${t.id}`} active={t.id === tab}>

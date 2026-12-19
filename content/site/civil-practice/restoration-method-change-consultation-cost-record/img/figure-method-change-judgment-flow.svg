@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="工法変更が軽微な変更に当たるかを、内容と金額の2段で判定し、当たらなければ協議・同意に進む流れ図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="12" fill="#1a3a5c">
+<!-- 図1 工法変更の判定の流れ（自作） -->
+<defs><marker id="a" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#2e6da4"/></marker></defs>
+<rect x="24" y="16" width="190" height="36" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="119" y="39" text-anchor="middle" font-size="12">工法を変える見込みが出た</text>
+<line x1="119" y1="52" x2="119" y2="78" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="24" y="78" width="190" height="84" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="119" y="98" text-anchor="middle" font-size="12" font-weight="bold">1段目　内容を見る</text>
+<text x="119" y="118" text-anchor="middle" font-size="11">要綱第20第1項第一号の列挙に</text>
+<text x="119" y="134" text-anchor="middle" font-size="11">当たるか（工法に変更のない</text>
+<text x="119" y="150" text-anchor="middle" font-size="11">延長・法長・断面など）</text>
+<text x="250" y="112" text-anchor="middle" font-size="11">当たらない</text>
+<line x1="214" y1="120" x2="286" y2="120" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="286" y="88" width="80" height="64" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="326" y="116" text-anchor="middle" font-size="11">協議・同意が</text>
+<text x="326" y="134" text-anchor="middle" font-size="11">必要</text>
+<line x1="119" y1="162" x2="119" y2="188" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="129" y="181" text-anchor="start" font-size="11">当たる</text>
+<rect x="24" y="188" width="190" height="100" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="119" y="208" text-anchor="middle" font-size="12" font-weight="bold">2段目　金額を見る</text>
+<text x="119" y="228" text-anchor="middle" font-size="11">各箇所の増減が決定工事費の</text>
+<text x="119" y="244" text-anchor="middle" font-size="11">3割以内かつ1,000万円以下</text>
+<text x="119" y="260" text-anchor="middle" font-size="11">3割が300万円以下なら</text>
+<text x="119" y="276" text-anchor="middle" font-size="11">300万円以内</text>
+<text x="250" y="230" text-anchor="middle" font-size="11">超える</text>
+<line x1="214" y1="238" x2="286" y2="238" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="286" y="208" width="80" height="60" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="326" y="232" text-anchor="middle" font-size="11">協議・同意が</text>
+<text x="326" y="250" text-anchor="middle" font-size="11">必要</text>
+<line x1="119" y1="288" x2="119" y2="314" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="129" y="307" text-anchor="start" font-size="11">上限内</text>
+<rect x="24" y="314" width="190" height="56" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="119" y="336" text-anchor="middle" font-size="12" font-weight="bold">軽微な変更として扱う</text>
+<text x="119" y="356" text-anchor="middle" font-size="11">経過と金額は記録に残す</text>
+<rect x="24" y="384" width="342" height="72" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="195" y="404" text-anchor="middle" font-size="12" font-weight="bold">協議・同意に進む場合</text>
+<text x="195" y="424" text-anchor="middle" font-size="11">あらかじめ設計書を添え、知事経由で申し出る</text>
+<text x="195" y="442" text-anchor="middle" font-size="11">変更理由書・決定設計書の写・変更対照表・写真</text>
+<text x="195" y="482" text-anchor="middle" font-size="11" fill="#555">自作の図。数値は昭和31年の要綱本文による</text>
+</svg>

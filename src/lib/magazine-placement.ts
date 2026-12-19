@@ -602,13 +602,14 @@ function resolvePlacementRaw(
     };
   }
 
-  // 6. keyword / keyword-2026
-  //    - hub (keyword-2026): 精読ガイドをサイドバーにコンテキスト一致 CTA として表示
+  // 6. keyword / keyword-2026 / keyword-2027
+  //    - hub (keyword-2026 / keyword-2027): 精読ガイドをサイドバーにコンテキスト一致 CTA として表示
   //    - 個別キーワード辞書ページ: 単一マガジン直送をやめ、サイドバーは空にして
   //      page.tsx 側で note 有料教材まとめ /links へ誘導するバナーを出す（2026-05-29 改修）。
   //      inline (モバイル) は従来どおり精読ガイドを維持。
-  if (docGroup === 'keyword' || slug === 'pe-comprehensive-management-keyword-2026') {
-    const isHub = slug === 'pe-comprehensive-management-keyword-2026';
+  const isKeywordHub = slug === 'pe-comprehensive-management-keyword-2026' || slug === 'pe-comprehensive-management-keyword-2027';
+  if (docGroup === 'keyword' || isKeywordHub) {
+    const isHub = isKeywordHub;
     if (isHub) {
       // 受験期最大の入口（GA4 トップ）。**試験後は精読ガイドを先頭**に置く（2026-08-25・DN-0100）。
       //

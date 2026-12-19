@@ -57,7 +57,7 @@ import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { sleep } from '../lib/sleep.mjs';
 import { expectedPdfs } from '../lib/note-attachments.mjs';
 import { listAttachedFiles, countLiveAttachments } from '../lib/note-attach.mjs';
-import { resolvePaidBoundary, pdfAttachmentGate } from '../lib/note-paid-boundary.mjs';
+import { boundaryVerdict, freeAttachmentNames, pdfAttachmentGate, readBoundarySeq, resolvePaidBoundary } from '../lib/note-paid-boundary.mjs';
 
 
 const argv = process.argv.slice(2);
@@ -562,14 +562,7 @@ try {
         // だと "not stable / detached" で 30s タイムアウトする。DOM native .click() で回避する。
         await page.evaluate(() => { const el = document.querySelector('[data-np-target="1"]'); if (el) { el.scrollIntoView({ block: 'center' }); el.click(); } });
         await sleep(2500);
-        const v = await page.evaluate((boundaryStr) => {
-          const re = new RegExp('^(' + boundaryStr + ')');
-          const seq = Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'));
-          const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.innerText || ''));
-          const hIdx = seq.findIndex((el) => el.tagName === 'H2' && re.test((el.innerText || '').trim()));
-          let between = 0; if (lineIdx >= 0 && hIdx > lineIdx) for (let i = lineIdx + 1; i < hIdx; i++) { const tx = (seq[i].innerText || '').trim(); if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++; }
-          return { lineIdx, hIdx, between, boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 };
-        }, BOUNDARY);
+        const v = boundaryVerdict(await page.evaluate(readBoundarySeq), BOUNDARY, { freeAttachments: freeAttachmentNames(raw) });
         console.log('[11] boundary verify:', JSON.stringify(v));
         boundaryOk = v.boundaryBeforeExam;
       }

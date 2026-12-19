@@ -49,6 +49,10 @@
       "kind": "page",
       "question": "どのエージェントがあるか。"
     },
+    "/api/backlog": {
+      "kind": "route",
+      "question": "バックログの状態の変更を、条件を満たした要求だけ手元の台帳へ保存できるか。"
+    },
     "/api/character-frame/[pose]": {
       "kind": "route",
       "question": "指定したポーズの画像を生成できるか。"
@@ -319,11 +323,11 @@
     },
     "/todo": {
       "kind": "page",
-      "question": "月間・週間・バックログのカードは何か。"
+      "question": "月間・週間・バックログのカードは何か。全件をどの順で進め、終わった案件はどうなったか。"
     },
     "/affiliate/pages": {
       "kind": "page",
-      "question": "記事・基準書の各ページに広告が何枠あり、可視表示されているか。"
+      "question": "記事別の広告表示・クリック・CTRと送客元が分かる成果はどうか。どの配置を改善するか。"
     }
   }
 }

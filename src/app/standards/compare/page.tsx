@@ -80,14 +80,14 @@ export default function StandardsComparePage() {
             ['地域差分', `${comparison.summary.differentDocuments}文書`],
           ].map(([label, value]) => (
             <MetaCard key={label} padding="compact">
-              <div className="text-[11px] font-bold tracking-[0.08em] text-(--ink-muted)">{label}</div>
+              <div className="text-px-11 font-bold tracking-[0.08em] text-(--ink-muted)">{label}</div>
               <div className="mt-2 text-2xl font-bold text-(--ink)">{value}</div>
             </MetaCard>
           ))}
         </div>
 
         <div className="mt-8 overflow-x-auto border border-(--rule-soft) bg-(--paper)">
-          <table className="w-full min-w-[780px] border-collapse text-left text-[13px]">
+          <table className="w-full min-w-[780px] border-collapse text-left text-px-13">
             <thead className="bg-(--bg) text-(--ink)">
               <tr>
                 <th scope="col" className="border-b border-(--rule) px-4 py-3">発行機関・版</th>
@@ -107,7 +107,7 @@ export default function StandardsComparePage() {
                     >
                       {row.agencyName}
                     </Link>
-                    <div className="mt-1 text-[11px] text-(--ink-muted)">
+                    <div className="mt-1 text-px-11 text-(--ink-muted)">
                       {inferStandardEdition(row.title)}
                     </div>
                   </td>
@@ -116,7 +116,7 @@ export default function StandardsComparePage() {
                       {statusLabel[row.status]}
                     </span>
                     {row.duplicateOf && (
-                      <div className="mt-1 text-[11px] text-(--ink-muted)">{row.duplicateOf} と原本SHA一致</div>
+                      <div className="mt-1 text-px-11 text-(--ink-muted)">{row.duplicateOf} と原本SHA一致</div>
                     )}
                   </td>
                   <td className="px-4 py-3 text-right tabular-nums text-(--ink-body)">
@@ -131,7 +131,7 @@ export default function StandardsComparePage() {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-[12px] leading-[1.7] text-(--ink-muted)">
+        <p className="mt-3 text-px-12 leading-[1.7] text-(--ink-muted)">
           「本文一致」は、生成器コメント、原本ページ参照タグ、空白差を除外した章本文が一致することを示します。PDFファイル自体のハッシュ一致とは別の判定です。
         </p>
       </SectionBlock>
@@ -141,7 +141,7 @@ export default function StandardsComparePage() {
           <GitCompare aria-hidden="true" className="mt-0.5 h-7 w-7 shrink-0 text-(--accent)" />
           <div>
             <h2 className="text-2xl font-bold text-(--ink)">地域固有の差分</h2>
-            <p className="mt-2 max-w-[72ch] text-[14px] leading-[1.8] text-(--ink-body)">
+            <p className="mt-2 max-w-[72ch] text-px-14 leading-[1.8] text-(--ink-body)">
               近畿版から追加・削除・変更された行を、章と直前の条項ごとに表示します。番号だけがずれた場合も、その影響範囲を確認できます。
             </p>
           </div>
@@ -154,18 +154,18 @@ export default function StandardsComparePage() {
               radius="none"
               summary={
                 <>
-                  <span className="block text-[12px] font-bold text-(--accent)">{change.agencyName}</span>
+                  <span className="block text-px-12 font-bold text-(--accent)">{change.agencyName}</span>
                   <span className="mt-1 block font-bold text-(--ink)">{change.chapterTitle}</span>
                 </>
               }
               meta={
-                <span className="block text-right text-[11px] tabular-nums text-(--ink-muted)">
+                <span className="block text-right text-px-11 tabular-nums text-(--ink-muted)">
                   {change.hunks.length}箇所<br />−{change.removedLines} / ＋{change.addedLines}
                 </span>
               }
             >
               <div className="border-t border-(--rule-soft) px-5 py-5">
-                <div className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-[13px]">
+                <div className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-px-13">
                   <Link
                     href={standardsChapterPath('mlit', 'common', change.chapterId)}
                     className="focus-ring inline-flex min-h-11 items-center text-(--accent) hover:underline"
@@ -182,19 +182,19 @@ export default function StandardsComparePage() {
                 <div className="space-y-5">
                   {change.hunks.map((hunk, index) => (
                     <section key={`${change.chapterId}-${index}`} aria-label={`差分${index + 1}`}>
-                      <h3 className="text-[13px] font-bold text-(--ink)">
+                      <h3 className="text-px-13 font-bold text-(--ink)">
                         {index + 1}. {hunk.context ?? '章内の記述'}
                       </h3>
                       <div className="mt-2 grid gap-3 lg:grid-cols-2">
                         <div className="min-w-0 border-l-4 border-(--color-danger) bg-(--color-danger-fill) p-3">
                           <Eyebrow variant="plain" as="div" className="mb-2">近畿版</Eyebrow>
-                          <pre className="whitespace-pre-wrap wrap-break-word font-sans text-[12px] leading-[1.7] text-(--ink-body)">
+                          <pre className="whitespace-pre-wrap wrap-break-word font-sans text-px-12 leading-[1.7] text-(--ink-body)">
                             {hunk.before.length > 0 ? hunk.before.join('\n') : '（該当記述なし）'}
                           </pre>
                         </div>
                         <div className="min-w-0 border-l-4 border-(--accent) bg-(--accent-fill) p-3">
                           <Eyebrow variant="plain" as="div" className="mb-2">{change.agencyName}版</Eyebrow>
-                          <pre className="whitespace-pre-wrap wrap-break-word font-sans text-[12px] leading-[1.7] text-(--ink-body)">
+                          <pre className="whitespace-pre-wrap wrap-break-word font-sans text-px-12 leading-[1.7] text-(--ink-body)">
                             {hunk.after.length > 0 ? hunk.after.join('\n') : '（該当記述なし）'}
                           </pre>
                         </div>
@@ -212,7 +212,7 @@ export default function StandardsComparePage() {
         <MetaCard serifTitle title="比較方法と利用上の注意">
           <div className="flex items-start gap-3">
             <ShieldCheck aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-(--accent)" />
-            <div className="space-y-2 text-[13px] leading-[1.8] text-(--ink-body)">
+            <div className="space-y-2 text-px-13 leading-[1.8] text-(--ink-body)">
               <p>{comparison.method}。</p>
               <p>差分は調査の入口です。契約・施工・検査の判断では、各発行機関が公開する最新版原本と適用条件を必ず確認してください。</p>
               <p>現在の収録は各文書1版です。次回改定時から同じ比較方式で年度差分を保存・公開します。</p>

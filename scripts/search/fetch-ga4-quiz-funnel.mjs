@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { reportIdOf, writeReport } from '../lib/metric-reports.mjs';
 import { loadLocalEnv } from '../lib/local-env.mjs';
 import { resolveWindow } from '../lib/ga4-snapshot.mjs';
+import { pageFilter } from '../lib/ga4-client.mjs';
 import { QUIZ_FUNNEL_EVENT_NAMES } from '../lib/quiz-premium-funnel.mjs';
 
 loadLocalEnv();
@@ -37,7 +38,7 @@ const eventFilter = {
   andGroup: {
     expressions: [
       { filter: { fieldName: 'eventName', inListFilter: { values: QUIZ_FUNNEL_EVENT_NAMES } } },
-      { filter: { fieldName: 'pagePath', stringFilter: { matchType: 'EXACT', value: PAGE_PATH } } },
+      pageFilter(PAGE_PATH),
       { filter: { fieldName: 'country', stringFilter: { matchType: 'EXACT', value: 'Japan' } } },
     ],
   },

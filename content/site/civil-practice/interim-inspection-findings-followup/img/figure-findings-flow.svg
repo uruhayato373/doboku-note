@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="中間技術検査の通知を、義務、任意、再確認の候補の三つに分けて追い、完成検査の前に追跡票を閉じる流れの図">
+  <!-- authored 2026-12-18 doboku-note 自作。論点は通知の三区分と根拠。国の様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .b { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+      .t { font-size: 12px; fill: #222; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <rect class="brand" x="20" y="12" width="360" height="46" rx="6"/>
+  <text class="b" x="200" y="32" text-anchor="middle">中間技術検査（実地）</text>
+  <text x="200" y="49" text-anchor="middle">施工状況・出来形・品質・出来ばえを評価</text>
+  <path class="ar" d="M200,58V74" marker-end="url(#ah)"/>
+  <rect class="brand" x="20" y="76" width="360" height="46" rx="6"/>
+  <text class="b" x="200" y="96" text-anchor="middle">結果の通知を受ける</text>
+  <text x="200" y="113" text-anchor="middle">検査結果・改善事項・現地の指示事項</text>
+  <path class="ar" d="M200,122V138" marker-end="url(#ah)"/>
+  <rect class="dng" x="20" y="140" width="360" height="76" rx="6"/>
+  <polygon points="40,150 49,160 40,170 31,160" fill="#b22234"/>
+  <text class="b" x="60" y="164">義務　監督員の改造請求・指示に従う</text>
+  <text class="t" x="60" y="184">根拠は国の約款 第17条第1項</text>
+  <text class="t" x="60" y="202">団体の契約書の条で確かめる</text>
+  <rect class="warn" x="20" y="224" width="360" height="76" rx="6"/>
+  <circle cx="40" cy="248" r="8" fill="#d4a017"/>
+  <text class="b" x="60" y="252">任意　改善事項の履行</text>
+  <text class="t" x="60" y="272">国の技術検査では履行は任意</text>
+  <text class="t" x="60" y="290">受取りの拒否には直結しない</text>
+  <rect class="brand" x="20" y="308" width="360" height="76" rx="6"/>
+  <polygon points="40,326 48,342 32,342" fill="#2e6da4"/>
+  <text class="b" x="60" y="336">再確認の候補　中間後に変わった部分</text>
+  <text class="t" x="60" y="356">基準 第4条第5項ただし書</text>
+  <text class="t" x="60" y="374">現場状況が変われば再確認が要る</text>
+  <path class="ar" d="M200,384V400" marker-end="url(#ah)"/>
+  <rect class="pos" x="20" y="402" width="360" height="58" rx="6"/>
+  <text class="b" x="200" y="425" text-anchor="middle">完成検査の前に追跡票を閉じる</text>
+  <text x="200" y="445" text-anchor="middle">完成通知から14日以内に検査（約款第32条第2項）</text>
+  <text x="200" y="486" text-anchor="middle">追跡票と三区分の呼び方は、この記事の自作の整理</text>
+</svg>

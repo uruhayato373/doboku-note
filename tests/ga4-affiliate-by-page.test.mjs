@@ -19,8 +19,8 @@ const dims = (req) => req.dimensions.map((d) => d.name);
 
 test("クリックは日付まで、表示は窓の合計で取り、どちらもアフィリエイトのイベントだけに絞る", () => {
   const { clicks, impressions } = buildAffiliateByPageRequests({ propertyId: "properties/1", startDate: "2026-09-01", endDate: "2026-10-07", japanOnly: true });
-  assert.deepEqual(dims(clicks), ["pagePath", "customEvent:event_label", "customEvent:cta_placement", "date"]);
-  assert.deepEqual(dims(impressions), ["pagePath", "customEvent:event_label", "customEvent:cta_placement"]);
+  assert.deepEqual(dims(clicks), ["pagePath", "customEvent:event_label", "customEvent:cta_placement", "date", "customEvent:product_destination", "customEvent:product_id"]);
+  assert.deepEqual(dims(impressions), ["pagePath", "customEvent:event_label", "customEvent:cta_placement", "customEvent:product_destination", "customEvent:product_id"]);
   const eventOf = (req) => req.dimensionFilter.andGroup.expressions[0].filter.stringFilter.value;
   assert.equal(eventOf(clicks), "affiliate_cta_click");
   assert.equal(eventOf(impressions), "affiliate_cta_impression");
@@ -59,4 +59,14 @@ test("型: クリックの日付は必須で窓の中、表示は日付なし、
   assert.ok(!Ga4Reports.safeParse(day([{ ...imp, date: "2026-09-28" }])).success, "日付のある表示は通さない");
   assert.ok(!Ga4Reports.safeParse(day([{ ...click, date: "2026-10-20" }])).success, "窓の外の日付は通さない");
   assert.ok(!Ga4Reports.safeParse(day([click, click])).success, "同じ行の重複は通さない");
+});
+
+test("同じ広告表示名のASPと識別子を実リンク別に保ち、表示とクリックの日付をずらさない", () => {
+  const row = (...fields) => ({ dimensionValues: fields.map(value => ({ value })), metricValues: [{ value: "1" }] });
+  const [click, impression] = parseAffiliateByPageRows(
+    [row("/page", "career", "rail", "20261217", "a8", "A+B")],
+    [row("/page", "career", "rail", "moshimo", "42")],
+  );
+  assert.deepEqual([click.destination, click.productId, click.date], ["a8", "A+B", "2026-12-17"]);
+  assert.deepEqual([impression.destination, impression.productId, impression.date], ["moshimo", "42", null]);
 });

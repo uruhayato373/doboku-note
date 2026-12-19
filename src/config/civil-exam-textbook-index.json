@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:26:15.282Z",
+  "generated_at": "2026-12-18T03:57:34.934Z",
   "questionToTextbooks": {
     "primary-h18-a": {
       "問題-1": [
@@ -4764,12 +4764,17 @@
         {
           "slug": "guide-quality-management",
           "title": "品質管理の重要ポイント",
-          "score": 1.75
+          "score": 1.9
         },
         {
           "slug": "guide-earthwork-key-points",
           "title": "土工の重要ポイント",
           "score": 1.3
+        },
+        {
+          "slug": "guide-four-management",
+          "title": "施工管理4大管理まとめ",
+          "score": 0.6
         },
         {
           "slug": "textbook-asphalt-concrete-pavement",
@@ -4779,11 +4784,6 @@
         {
           "slug": "textbook-pavement-repair-quality",
           "title": "舗装の補修と品質管理",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-quality-overview",
-          "title": "品質管理の概説・方法",
           "score": 0.6
         }
       ],
@@ -25518,6 +25518,12 @@
         "score": 1.9
       },
       {
+        "examSlug": "primary-h25-b",
+        "examTitle": "平成25年度 第1次検定 問題B",
+        "section": "問題-28",
+        "score": 1.9
+      },
+      {
         "examSlug": "primary-h26-b",
         "examTitle": "平成26年度 第1次検定 問題B",
         "section": "問題-26",
@@ -25534,12 +25540,6 @@
         "examTitle": "令和5年度 第2次検定",
         "section": "問題-1",
         "score": 1.9
-      },
-      {
-        "examSlug": "primary-h25-b",
-        "examTitle": "平成25年度 第1次検定 問題B",
-        "section": "問題-28",
-        "score": 1.75
       },
       {
         "examSlug": "primary-h26-b",
@@ -26926,12 +26926,6 @@
       {
         "examSlug": "primary-h25-b",
         "examTitle": "平成25年度 第1次検定 問題B",
-        "section": "問題-28",
-        "score": 0.6
-      },
-      {
-        "examSlug": "primary-h25-b",
-        "examTitle": "平成25年度 第1次検定 問題B",
         "section": "問題-29",
         "score": 0.6
       },
@@ -26957,6 +26951,12 @@
         "examSlug": "primary-h29-b",
         "examTitle": "平成29年度 第1次検定 問題B",
         "section": "問題-28",
+        "score": 0.6
+      },
+      {
+        "examSlug": "primary-r01-b",
+        "examTitle": "令和元年度 第1次検定 問題B",
+        "section": "問題-25",
         "score": 0.6
       }
     ],

@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="平面図上の撮影位置と向きの印を、写真番号と現地の標識杭につなぐ図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .stake { fill: #1a3a5c; stroke: #1a3a5c; stroke-width: 1; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#222"/></marker>
+  </defs>
+  <text class="t12 b" x="20" y="28" text-anchor="start">1 平面図の撮影位置と向き</text>
+  <rect class="road" x="50" y="50" width="300" height="50" rx="3"/>
+  <rect class="stake" x="96" y="71" width="8" height="8"/>
+  <rect class="stake" x="296" y="71" width="8" height="8"/>
+  <text x="100" y="66" text-anchor="middle">起点杭</text>
+  <text x="300" y="66" text-anchor="middle">終点杭</text>
+  <circle class="brand" cx="100" cy="148" r="10"/>
+  <text class="t12 b" x="100" y="152" text-anchor="middle">1</text>
+  <path class="dim" d="M100,136V108" marker-end="url(#a)"/>
+  <circle class="brand" cx="200" cy="148" r="10"/>
+  <text class="t12 b" x="200" y="152" text-anchor="middle">2</text>
+  <path class="dim" d="M200,136V108" marker-end="url(#a)"/>
+  <circle class="brand" cx="300" cy="148" r="10"/>
+  <text class="t12 b" x="300" y="152" text-anchor="middle">3</text>
+  <path class="dim" d="M300,136V108" marker-end="url(#a)"/>
+  <path class="dim" d="M200,176V206" marker-end="url(#a)"/>
+  <text x="212" y="196" text-anchor="start">番号でつなぐ</text>
+  <text class="t12 b" x="20" y="232" text-anchor="start">2 写真の番号と説明</text>
+  <rect class="brand" x="45" y="246" width="96" height="56" rx="3"/>
+  <text class="b" x="93" y="268" text-anchor="middle">写真 1</text>
+  <text x="93" y="288" text-anchor="middle">起点を正面から</text>
+  <rect class="brand" x="152" y="246" width="96" height="56" rx="3"/>
+  <text class="b" x="200" y="268" text-anchor="middle">写真 2</text>
+  <text x="200" y="288" text-anchor="middle">被災の全景</text>
+  <rect class="brand" x="259" y="246" width="96" height="56" rx="3"/>
+  <text class="b" x="307" y="268" text-anchor="middle">写真 3</text>
+  <text x="307" y="288" text-anchor="middle">終点を正面から</text>
+  <path class="dim" d="M200,314V344" marker-end="url(#a)"/>
+  <text x="212" y="334" text-anchor="start">現地で見比べる</text>
+  <text class="t12 b" x="20" y="370" text-anchor="start">3 現地の標識杭と設計書</text>
+  <rect class="warn" x="30" y="384" width="150" height="62" rx="3"/>
+  <text class="b" x="105" y="406" text-anchor="middle">設計書</text>
+  <text x="105" y="424" text-anchor="middle">箇所名 A・起点 No.0</text>
+  <rect class="warn" x="220" y="384" width="150" height="62" rx="3"/>
+  <text class="b" x="295" y="406" text-anchor="middle">現地の杭</text>
+  <text x="295" y="424" text-anchor="middle">A 箇所・起点の記載</text>
+  <path class="dim" d="M200,417H184" marker-end="url(#a)"/>
+  <path class="dim" d="M200,417H216" marker-end="url(#a)"/>
+  <text class="b" x="200" y="408" text-anchor="middle">照合</text>
+  <text class="b" x="200" y="470" text-anchor="middle">合わなければ、現地で直さず確認を求める</text>
+  <text class="m" x="20" y="490" text-anchor="start">自作の例・記載は架空・縮尺なし</text>
+</svg>

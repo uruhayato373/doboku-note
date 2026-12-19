@@ -542,7 +542,7 @@
         "contact-sheet": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1/contact-sheet",
         "subtitles": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1/subtitles"
       },
-      "publishAt": "2026-12-17T08:30:00Z",
+      "publishAt": "2026-12-21T08:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -553,8 +553,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:05:49.483Z",
-        "contentSha256": "b1deeaec7cbe194894989546a85b4406ff6b5501a4f3702401c11152fb6856d9"
+        "at": "2026-12-17T21:55:50.598Z",
+        "contentSha256": "a374a6a0dafe90cff36aabc7b6d80099dff4e548301fa5d849a52904483abd56"
       },
       "times": {
         "rendered": "2026-12-14T22:05:49.595Z",
@@ -584,12 +584,16 @@
         "evidence": {
           "kind": "publisher-live-check",
           "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-joukyou-1"
-        }
+        },
+        "relatedVideoId": "kCPpfns-PfA",
+        "desiredRelatedVideoId": "kCPpfns-PfA"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:09:36.743Z"
-      }
+      },
+      "uploadedPublishAt": "2026-12-17T08:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-17T08:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2",
@@ -597,7 +601,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tetsuzuki-2",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-tetsuzuki-2",
       "relatedTo": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.longform",
       "idException": "imported-before-cutover",
@@ -607,7 +611,7 @@
         "contact-sheet": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2/contact-sheet",
         "subtitles": "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-tetsuzuki-2/subtitles"
       },
-      "publishAt": "2026-12-17T22:30:00Z",
+      "publishAt": "2026-12-22T08:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -618,18 +622,47 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:07:23.425Z",
-        "contentSha256": "2e0587d9f2fe78e35c717a4ca0dc7745d38c0ea476be35e0b7313dd46c0e9055"
+        "at": "2026-12-18T21:54:22.272Z",
+        "contentSha256": "a3dffa3a2e8ea34f009ffb5900317c2d5654463903117c790bf1e6cef84a85ba"
       },
       "times": {
-        "rendered": "2026-12-14T22:07:23.527Z"
+        "rendered": "2026-12-14T22:07:23.527Z",
+        "uploaded": "2026-12-16T22:12:12.694Z"
       },
       "delivery": {
         "inputSha256": "01fd5d87d10f725609a728efbdf4623a64ca96e7d1e07d0ba3e30f27aa1042f9",
         "marker": "dn-single-0585043ad30b12487057dc513bf3ecb3d703dd55",
         "uploadRequestedAt": "2026-12-14T22:08:31.107Z",
-        "videoId": "jPokTA4Y0uE"
-      }
+        "videoId": "jPokTA4Y0uE",
+        "processedAt": "2026-12-15T22:10:50.938Z",
+        "thumbnailRequestedAt": "2026-12-15T22:10:51.778Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/default.jpg?sqp=CLj1htkG&rs=AOn4CLBHxKLjJFO2dg7NGwBSiDt71obRtw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/mqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLDa_phlG58orcgr2J26GafaaGaRYw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/hqdefault.jpg?sqp=CLj1htkG&rs=AOn4CLCrjfo2CsGzdvBHPahzAwknsr9Ocw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/sddefault.jpg?sqp=CLj1htkG&rs=AOn4CLBHm-6SOrKcf4XoqeykW8QfDAa2iw",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/maxresdefault.jpg?sqp=CLj1htkG&rs=AOn4CLBTge-Ymx8WIEEyQy8Wo79l2JnwPA",
+          "https://i9.ytimg.com/vi/jPokTA4Y0uE/sardefault.jpg?sqp=CLj1htkG&rs=AOn4CLC4e8esVsDMPprQ2jmqmKcKCJT8LA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-15T22:10:54.723Z"
+      },
+      "platform": {
+        "id": "jPokTA4Y0uE",
+        "url": "https://www.youtube.com/watch?v=jPokTA4Y0uE",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hacchusha-yomu/youtube.json#shorts/point-tetsuzuki-2"
+        },
+        "relatedVideoId": "kCPpfns-PfA",
+        "desiredRelatedVideoId": "kCPpfns-PfA"
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-15T22:10:54.723Z"
+      },
+      "uploadedPublishAt": "2026-12-17T22:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-17T22:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
@@ -726,7 +759,7 @@
         "contact-sheet": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-joukyou-2/contact-sheet",
         "subtitles": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-joukyou-2/subtitles"
       },
-      "publishAt": "2026-12-18T08:30:00Z",
+      "publishAt": "2026-12-22T22:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -737,8 +770,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:08:58.994Z",
-        "contentSha256": "71e62a58b682f83617da4baffb7ee3875781f13e41f6aa15585bab8a526d761b"
+        "at": "2026-12-18T21:54:27.577Z",
+        "contentSha256": "a2f14a6f2f3fc1488d11353d28d9a0a1f2878a7e89317843425b751ba52b39c6"
       },
       "times": {
         "rendered": "2026-12-14T22:08:59.104Z",
@@ -768,12 +801,16 @@
         "evidence": {
           "kind": "publisher-live-check",
           "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-joukyou-2"
-        }
+        },
+        "relatedVideoId": "JRTCqMLXA8Y",
+        "desiredRelatedVideoId": "JRTCqMLXA8Y"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-14T22:10:53.752Z"
-      }
+      },
+      "uploadedPublishAt": "2026-12-18T08:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-18T08:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-ryuui-1",
@@ -791,7 +828,7 @@
         "contact-sheet": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-ryuui-1/contact-sheet",
         "subtitles": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.short.point-ryuui-1/subtitles"
       },
-      "publishAt": "2026-12-18T22:30:00Z",
+      "publishAt": "2026-12-23T08:30:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -802,8 +839,8 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-14T22:11:06.244Z",
-        "contentSha256": "3feaf22d7242a1cf92202af3425897b6f52f80cf1097c9a1c44b58db3206ef9c"
+        "at": "2026-12-18T23:39:16.481Z",
+        "contentSha256": "943f560a78b32ff43c611b2d7ff576126cdb4a6d17338bb998d3b988e7b00c41"
       },
       "times": {
         "rendered": "2026-12-14T22:11:06.356Z",
@@ -833,12 +870,16 @@
         "evidence": {
           "kind": "publisher-live-check",
           "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-ryuui-1"
-        }
+        },
+        "relatedVideoId": "JRTCqMLXA8Y",
+        "desiredRelatedVideoId": "JRTCqMLXA8Y"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:13:11.590Z"
-      }
+      },
+      "uploadedPublishAt": "2026-12-18T22:30:00Z",
+      "reason": "公開日時を付け直した（元 2026-12-18T22:30:00Z・関連動画を設定できないまま過ぎた）"
     },
     {
       "id": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",
@@ -1404,7 +1445,7 @@
       "work": "c1-keiken-shudai-rireki",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-keiken-shudai-rireki/youtube.longform/scene-001",
@@ -1509,11 +1550,12 @@
       "platform": {
         "id": "tnmwg2A7aM8",
         "url": "https://www.youtube.com/watch?v=tnmwg2A7aM8",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-shudai-rireki/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-16T10:18:43.899Z"
+        },
+        "publishedAt": "2026-12-16T03:15:26.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -1861,7 +1903,7 @@
       "work": "owner-eye-kantokuin",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "civil-construction-1/owner-eye-kantokuin/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-eye-kantokuin/youtube.longform/scene-001",
@@ -1934,11 +1976,12 @@
       "platform": {
         "id": "lfNpNtLwuhM",
         "url": "https://www.youtube.com/watch?v=lfNpNtLwuhM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/owner-eye-kantokuin/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-17T03:33:00.055Z"
+        },
+        "publishedAt": "2026-12-16T11:30:05.000Z"
       },
       "thumbnail": {
         "status": "set",

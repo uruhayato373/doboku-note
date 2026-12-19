@@ -176,7 +176,7 @@ function getUrlMeta(urlPath, slug) {
     if (/pe-comprehensive-management-r\d+-(primary|secondary)/.test(slug)) {
       return { priority: '0.7', changefreq: 'yearly' };
     }
-    if (slug.includes('keyword-2026')) {
+    if (slug.includes('keyword-2026') || slug.includes('keyword-2027')) {
       return { priority: '0.7', changefreq: 'yearly' };
     }
   }

@@ -25,14 +25,14 @@ export default function NoteNowSection() {
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3 sm:mb-8">
         <div>
           <h2 id="home-note-now" className="font-serif text-2xl font-black text-(--ink) sm:text-3xl">いまの教材</h2>
-          <p className="mt-2 text-[14px] leading-relaxed text-(--ink-body)">試験の時期に合わせて、いま読むべき note の教材を資格ごとに案内しています。</p>
+          <p className="mt-2 text-px-14 leading-relaxed text-(--ink-body)">試験の時期に合わせて、いま読むべき note の教材を資格ごとに案内しています。</p>
         </div>
         <Link
           href="/links"
           data-cta="note"
           data-cta-label="home-note-all"
           data-cta-placement="home-note-now"
-          className="focus-ring inline-flex min-h-11 items-center gap-1 rounded-card-inline text-[14px] font-bold text-(--accent) hover:underline"
+          className="focus-ring inline-flex min-h-11 items-center gap-1 rounded-card-inline text-px-14 font-bold text-(--accent) hover:underline"
         >
           すべての教材を見る <Arrow />
         </Link>

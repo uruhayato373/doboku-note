@@ -83,7 +83,7 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `coconala-rccm-mondai1-pdf` | R3 RCCM 問題I テンプレ＋受験部門の記入例2本（¥4,500）。`--product R3`（テンプレ1冊＋6部門）。購入時メッセージで部門を確認してから送る |
 | `coconala-cce-essay-pdf` / `coconala-cce-takuitsu-pdf` | K1 コンクリート主任技士 小論文 PDF5冊（¥3,000）／K2 択一直前パック PDF3冊（¥3,500）。`--product K1`/`K2`。需要未検証の試験出品（本試験 11/29 後に販売実績で継続判断＝backlog DN-0265）。**2026-09-30 に `status:'paused'`・`pauseReason:'retired'`**（販売0のまま、主任技士は「添削＋完全パック」の2件に絞った） |
 | `coconala-cce-full-pdf` | **retired（2026-10-05 ユーザー決定で主任技士の PDF から撤退・ライブの休止とアーカイブは DN-0540）**。K3 コンクリート主任技士 **完全パック** PDF9冊（令和形式の小論文6冊＝note の `00-出題傾向分析`＋テーマ別5冊〔1冊に8立場・原稿は `content/sources/cce-persona-essays/令和形式テーマ別-8立場/`〕、択一直前パック3冊・¥8,000）。¥8,000 は note 旧価格（reiwa ¥3,980＋直前 ¥2,980）の ×1.1 で決めた。2026-10-03 に note をテーマ別から 1立場1本の40本へ組み替え、同じ中身の note 商品が無くなったため価格ルールの対象外（`notePriceExempt`）。旧形式の小論文5冊は入れない。`--product K3`。2026-09-30 出品（services/4426935）。同日 K1/K2 を `coconala-pause` で受付休止済み。出題履歴の SSOT は `config/cce-essay-history.json`、運用は `/cce-essay-cycle` |
-| `coconala-cce-essay-tensaku` | コンクリート主任技士 小論文**添削**（1課題・48時間・書き直し1回込み・¥5,000・週2枠）。2026-09-29 出品。骨子からの相談は別出品にせず有料オプション（+¥3,000・20枠節約）。競合は2件のみ（¥5,000 販売0／¥3,000 ★1.0・09-29 実測）。FAQ・オプションは公開後に一回限りのスクリプトで反映済み。**添削の下書き・QA エージェントは土木の経験記述専用**で主任技士の小論文には未対応（受注時は手作業）。受注時の手順は `content/note/コンクリート主任技士/小論文-添削テンプレ.md`（5観点の判定表・NG→OK・書き直し1回） |
+| `coconala-cce-essay-tensaku` | コンクリート主任技士 小論文**添削**（1課題・48時間・書き直し1回込み・¥5,000・週2枠）。2026-09-29 出品。骨子からの相談は別出品にせず有料オプション（+¥3,000・20枠節約）。競合は2件のみ（¥5,000 販売0／¥3,000 ★1.0・09-29 実測）。FAQ・オプションは公開後に一回限りのスクリプトで反映済み。添削の下書き・採点は `tensaku-drafter` / `tensaku-qa`（資格 `cce`）。受注時の手順は `content/note/コンクリート主任技士/小論文-添削テンプレ.md`（5観点の判定表・NG→OK・書き直し1回） |
 | `coconala-cce-essay-shindan` | コンクリート主任技士 小論文**診断**（1本・48時間・A/B/C 判定と減点箇所の指摘まで・書き換え例文なし・週3名）。2026-11-03 出品（DN-0941・評価の数を増やす入口）。添削へ進むときは購入済み額を調整した見積もり。購入直後の文・納品文・評価のお願い → `content/coconala/products/coconala-cce-essay-shindan/運用テンプレ.md` |
 | （特典）A1/A2 | 1級・2級 二次の直前暗記ノート。単独出品せず、1級の模試・フルパック・プレミアムに A1、2級の模試・フルパックに A2 を同梱（出品本文に明記・2026-09-23〜）。模試は同日に note の直前総仕上げパックより高い価格へ改定したうえで同梱した |
 | `coconala-pe-oral-pdf` | O1 技術士 口頭試験 想定問答 PDF（総監版／建設部門版から購入者の部門に合う1冊・¥3,500）。`--product O1`。購入時メッセージで部門を確認してから送る |
@@ -145,10 +145,13 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `deliveredAt` | 納品した日時（ISO）。未納品は null |
 | `artifacts` | 納品した成果物 `[{ file, sha256, builtAt }]`。**どの版を送ったかを特定するため** |
 | `tensakuMinutes` | 最終赤入れの所要時間（工数の実測・定員判断の根拠）。C系 PDF は null |
+| `verdict` | 任意。添削・診断の判定 `{ overall: A/B/C, axes?: { 観点名: A/B/C } }`。納品のたびに書く。`grade`（級）とは別の欄。観点名は各運用テンプレの判定の典型例の表のとおり |
+| `needs` | 任意。納品文で聞いたニーズの質問と回答 `[{ askedOn, answeredOn（答えなしは null）, interest: yes/maybe/no, perMonth, acceptablePriceYen, note }]`。購入者の文面は写さず、`note` は個人が分からない要旨だけ。月次レビューが `npm run coconala-needs -- --month YYYY-MM` で件数と中央値だけを読む（質問が 0 件の月は「聞いていない」で、需要なしとは読まない） |
 | `rating` | 出品者→購入者の評価を送ったら記録 `{ providerRatedAt, stars{overall,demand,communication,schedule}, commentChars, comment, dueAt, verified }`。公開・取消不可なので**送った文面そのもの**を残す |
 | `memo` | 任意。**個人情報・原稿本文は書かない** |
 
-> **記録しないもの**: 購入者名・購入者 ID・提出原稿・トークルーム本文（privacyNote）。事例化は匿名化して
+> **購入者はユーザー ID だけ記録する**（`buyerId`・coconala.com/users/<ID> の数字・2026-12-19 運営者の判断）。`coconala-orders` が一覧の行のリンクから取る。
+> **記録しないもの**: 購入者名（orders.json には書かない）・提出原稿・トークルーム本文（privacyNote）。事例化は匿名化して
 > `content/note/1級・2級土木/メンバーシップ/添削事例アーカイブ/` へ（1対多の資産化）。
 
 > [!note] 見積り（カスタム提案）受注の記録（2026-08-06 初発生）
@@ -169,6 +172,15 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 > C8 の初受注では、**販売の翌朝に納品 PDF を作り直した**（記入欄の行数と答案例の字数を是正）。
 > 何を送ったかを残さないと「顧客が持っているのは旧版か新版か」が永久に分からなくなる。
 > C系 PDF は送付時に `file` と `sha256` を記録する。
+
+### 判定の典型例を見直す（合否の報告を受けたとき）
+
+A/B/C は試験の採点ではなく、こちらで決めた 3 段階の目安。各運用テンプレに観点ごとの典型例の表があり、判定の言葉の約束（納品文に毎回 1 文）・結果の報告のお願い（納品文の 1 文）・`verdict` への記録も同じ場所に書く。
+
+1. 購入者から合否の報告が来たら、該当の取引の `verdict` を見る（無ければ見直しの材料にしない。過去の判定を後から埋めるときは運営者が自分の記録から行う）
+2. 判定と結果の食い違いを観点別に見る。見るのは「どの観点の A/B/C の線が、本番の結果と合わなかったか」だけで、1 件では直さない（2〜3 件がそろうまで `memo` に件数だけ残す）
+3. 直すのは運用テンプレの典型例の表だけ。実在の答案・購入者の文は写さず、一般的な書き方の水準で書き換える。専門の基準値を新しく断定しない
+4. 2027-03 以降に、月次レビューで報告件数と食い違いの有無を読む。報告が 0 件の月は「見直す材料が無い」で、判定が正しいとは読まない
 
 ### 2.2b 受注の実体: `data/coconala/orders-snapshot.json`（read-only 収集）
 
@@ -213,6 +225,25 @@ DM 一覧 = `/message?fromMyPage=true`、行 = `a.c-messageItemWrap[href="/mypag
 > 2026-08-17 まで既読 DM を無条件で「要対応」に積んでいたため、**4/4 件が偽陽性**だった
 > （運営通知1・規約違反削除2・受注完了済み1）。W33 レビューと W34 計画の両方がこれに引っかかり、
 > 実在しない「未対応3件」を計画に載せていた。X の陳腐化下書きと同じ「退役しない surfacer はノイズになる」構図。
+
+### 内部ブラウザで DM・トークルームに送るとき（二重送信の防止）
+
+運営者がチャットで「送って」と言い、内部ブラウザ（運営者のログイン）で送るときは、次の順を守る。トークルームの送信は `coconala-send` を使い、内部ブラウザで送るのはそのスクリプトが対応していない DM だけにする。
+
+1. **送る前に数える**: 再読み込みしてから、下のスニペットで送る文の末尾の一致数 `before` と日時の行を記録する。`before` が 1 以上なら送らない（すでに届いている）。
+2. 入力欄に入れる。「メッセージを送信する」が `disabled` なら、入力欄の末尾で `space` → `BackSpace` を押して有効にする。押すのは 1 回だけ。
+3. **送った後に数える**: 再読み込みして同じスニペットを流し、`after === before + 1` なら送信完了。`after === before` のときだけ未送信なので、もう一度 1 から始める。
+4. `find`・`read_page`（アクセシビリティツリー）で送れたかを判定しない。再読み込み後も自分の新しいメッセージが出ないことがある。
+
+```js
+// javascript_tool で実行。TAIL は送る文の末尾 10〜20 字
+const TAIL = 'お気軽にどうぞ。';
+const s = document.body.innerText;
+({ count: s.split(TAIL).length - 1, stamps: s.match(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/gm) || [] })
+```
+
+> [!warning] 判定を誤って同じ返信を 2 通送った（2026-12-19）
+> 購入前の質問への DM 返信で、`form_input` で入れて押した 1 回目は届いていた。しかし再読み込み後の `find` に出なかったため「未送信」と判断し、同じ文をもう一度送った。ココナラの DM は取り消せない。それ以来、送れたかは innerText の一致数だけで判定する。
 
 > [!warning] 受注一覧だけ見ていると DM を落とす（2026-08-05）
 > C8 の購入者から **DM で別商品（C1）の購入前質問**が届いたが、受注一覧しか見ていなかったため
@@ -303,6 +334,7 @@ DM 一覧 = `/message?fromMyPage=true`、行 = `a.c-messageItemWrap[href="/mypag
 購入通知 → npm run coconala-orders（実体を取得＝何が売れたかを推測しない・§2.2b）
   → 初回挨拶＋シート送付（定型文・キット §4c → §4/§4b）
   → 受領 → npm run coconala-talkroom -- <talkroomId>（メッセージ＋添付原寸＋docx本文を .tmp/coconala/talkrooms/{id}/ へ）
+    → 手書き答案（スキャン PDF）は npm run coconala-answer-images -- <pdf> --id <talkroomId>（行の位置・本文の 3 分割・書き起こしの雛形・本文の枠を .tmp/coconala/talkrooms/{id}/answer/ へ）。添削・診断の結果 PDF は JSON から npm run coconala-tensaku-pdf -- <report.json> --id <talkroomId> --lines-json <lines-N.json>
     → 取引後の DM（追加の質問・添削）は npm run coconala-dm -- <dmId>（全メッセージを展開して messages.json と添付を .tmp/coconala/dm/{id}/ へ）
   → scratchpad/.tmp に .md 保存（★リポジトリに置かない・C系は不要）
   → /coconala-order <serviceId> <path>
@@ -312,7 +344,7 @@ DM 一覧 = `/message?fromMyPage=true`、行 = `a.c-messageItemWrap[href="/mypag
       │   S2 添削  → /keiken-tensaku            → 添削下書き.md（NG→OK 2点）
       │   S3 指導  → 宣誓検査→/keiken-tensaku --mode kosshi → 骨子シート.md（check-kosshi-sheet）→ 送付（途中経過）
       │              → 本人の答案を受領→/keiken-tensaku（添削）→ 添削下書き.md → 正式納品
-      │   K 主任技士 小論文添削 → エージェント不使用・[小論文-添削テンプレ.md](../../../content/note/コンクリート主任技士/小論文-添削テンプレ.md) で判定表＋NG→OK を手作業 → 返信文.txt
+      │   K 主任技士 小論文添削・診断／総監・建設部門の添削 → `tensaku-drafter`（資格 cce・cem・pe-construction）→ `tensaku-qa`（`check-tensaku-draft`）・[小論文-添削テンプレ.md](../../../content/note/コンクリート主任技士/小論文-添削テンプレ.md) の判定の典型例 → 返信文.txt
       │   C系 PDF → ヒアリング不要・キット §4c「C系 PDF 送付」文＋該当PDF特定
       ├ 納品文面ドラフト生成（S1/S2/S3 は 返信文.txt にまとめる）
       ├ 返信文を civil-keiken-tensaku-qa（機械ゲート check-tensaku-reply を含む・S3 の骨子は check-kosshi-sheet も）で PASS まで検証（S1/S2/S3・FAIL のまま運営者へ渡さない）
@@ -395,6 +427,7 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 | 欄 | 内容 |
 |---|---|
 | `buyer` / `talkrooms` / `dmIds` | ココナラの表示名・トークルーム ID（古い順）・DM の ID |
+| `coconalaUserId` / `noteBuyerId` | ココナラのユーザー ID（orders.json の `buyerId`）／同じ人の note の ID（`data/note/sales.json` の `buyerId`）。note の ID は本人の申告か運営者の確認で同一と決めたときだけ書く |
 | `goal` / `profile` | 受験予定年度と部門・本人が述べた事実だけ（実名・メール・答案本文は書かない） |
 | `assessments` | 日付・talkroom・何を判定したか・結果（例: 枚ごとの判定 B/C/B/C/B） |
 | `subscription` | いま有効な定期（商品・開始日・終了日＝トークルームのクローズ日・枠 `quota`）。終了日が未確認なら `null`（検査が警告） |
@@ -435,7 +468,7 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 2. **外部誘導禁止（ココナラ規約）** — ココナラ向け文面に note・doboku-note.com の URL を書かない。導線は逆向き（サイト/note → ココナラ）のみ。**出品文面・トークルーム・納品PDF だけでなく「ブログ」にも及ぶ**（ブログ投稿エディタが「外部サービスのリンクを記載する行為」を禁止と明示・§9.1）＝ブログを自サイト集客に使う設計は成立しない
 3. **出品・修正は自動化・返信送信は運営者** — 出品・内容修正・価格反映は `/coconala-publish`（account assert＋draft-first＋`--commit` gate）で行う。一方**トークルームの返信送信・購入者対応は運営者（人間）**。「（購入者へ）送信した」と報告しない。バリデーションエラー時は「公開した」と言わない
 4. **価格の直書き禁止** — 真実源はカタログ。文面に価格を出すならカタログから転記し、改定はカタログ→キットの順で同一 commit
-5. **個人情報の非コミット** — 提出原稿・購入者名をリポジトリに置かない
+5. **個人情報の非コミット** — 提出原稿・購入者の実名をリポジトリに置かない（購入者はユーザー ID で記録する。表示名は buyers.json だけ）
 6. **AI 下書き注記の残存禁止** — 添削下書きの注記が残った文面を納品しない
 7. **合格保証表現の禁止** — 改善効果の表現まで
 
@@ -468,6 +501,7 @@ snapshot（§2.2b＝ココナラ側の実体）と orders.json（こちらの記
 | 1 | snapshot の取引が orders.json に存在 | **売れたのに記録が無い**（人手の追記もれ） |
 | 2 | serviceId / priceYen / 販売日 が一致 | 商品の取り違え・価格改定の取り残し |
 | 3 | 未返信かつ返信期限が 24h 以内 or 経過 | **48時間無連絡で自動キャンセル**を落とす |
+| 3' | 期限は過ぎたが、snapshot の取得が期限より前 | 不整合にせず警告（`level:'stale'`）。取得のあとに返信したかを snapshot は知らない。トークルームを直接見る |
 | 3a | `statusLabel:'納品確認待ち'` の期限は**要対応に混ぜない**（`level:'buyer-confirm'`・別枠で surface） | 正式な納品の後、同じ「返信期限」が**買い手の承諾期限**に変わる。混同すると**対応不要の取引が緊急として立つ** |
 | 3b | 購入前の問い合わせ（DM）を要対応に surface | 受注一覧だけ見て**購入前の質問を落とす**（＝売上機会の逸失） |
 | 4 | `status:'received'` のまま 5 日超 | 納品の滞留 |

@@ -41,3 +41,33 @@ export function groupAgencyDocuments(documents) {
   }
   return [...groups.values()];
 }
+
+// ── 基準書の題名・説明（検索語に合わせた生成。DN-1382）──
+
+/** 文書名から「令和N年◯月/度(改定/版)」の版表記を抜き出す。複数あれば「年度」を含むものを先に、なければ最後。 */
+export function extractStandardEdition(title) {
+  const matches = [...title.matchAll(/令和\d+年(?:度)?(?:\d+月)?(?:[改定版]+)?/g)].map((m) => m[0]);
+  return matches.find((m) => m.includes('度')) ?? matches.at(-1) ?? null;
+}
+
+/** 整備局の略称（東北地方整備局 → 東北地整）。検索語は略称でも引かれる。略称の無い機関は null。 */
+export function standardsAgencyAbbreviation(agencyName) {
+  return /地方整備局$/.test(agencyName) ? agencyName.replace(/地方整備局$/, '地整') : null;
+}
+
+/** 機関ページの題名。共通仕様書の名は文書の実名（北海道開発局は「道路・河川工事仕様書」）、「工事必携」は必携の文書がある機関だけに付ける。 */
+export function standardsAgencyCommonTitle(agencyName, commonDocTitle, documents) {
+  const edition = extractStandardEdition(commonDocTitle);
+  const body = commonDocTitle.replace(/令和\d+年(?:度)?(?:\d+月)?(?:[改定版]+)?/g, '');
+  const docName = /共通仕様書/.test(body) ? '土木工事共通仕様書' : (body.match(/[^\s（()）]*仕様書/)?.[0] ?? '土木工事共通仕様書');
+  const hasHikkei = documents.some((d) => /必携/.test(d.title));
+  return `${agencyName} ${docName}${edition ? `（${edition}）` : ''}${hasHikkei ? '・工事必携' : ''}`;
+}
+
+/**
+ * 章ページの題名に使う章名。章名が編名と同じ（通達・別表だけの 1 章の編）と、
+ * 「請負契約書 請負契約書」「指針 5． 指針」のように同じ語が 2 回出るので、1 回にする。
+ */
+export function standardChapterMetaTitle(chapter) {
+  return chapter.chapterTitle && chapter.chapterTitle === chapter.bookTitle ? chapter.bookTitle : chapter.title;
+}

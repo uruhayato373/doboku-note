@@ -35,6 +35,7 @@ import { datasetPath } from '../lib/datasets.mjs';
 import { formatJson, readJson, readJsonIf } from '../lib/json-io.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { standardsRenderTargets } from '../lib/standards-render-targets.mjs';
+import { assignSourcePages, parseTableOverrideKey, standardTableKeyFromId } from '../lib/standards-visual-source-map.mjs';
 import { inspectInPage } from '../lib/rendered-page-inspect.mjs';
 import { reviewTier, summarizeCoverage, validateVerdicts } from '../lib/visual-review-ledger.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
@@ -73,14 +74,17 @@ export function parsePages(raw) {
 export function parseMdElements(md) {
   const elements = [];
   let inTable = false;
+  let pendingKey = null;
   for (const line of md.split('\n')) {
     const t = line.trim();
     if (t.startsWith('|')) {
-      if (!inTable) elements.push({ kind: 'table', pages: null });
+      if (!inTable) elements.push({ kind: 'table', pages: null, ...(pendingKey ? { key: pendingKey } : {}) });
       inTable = true;
+      pendingKey = null;
       continue;
     }
     inTable = false;
+    pendingKey = parseTableOverrideKey(t) ?? pendingKey;
     if (t.startsWith('<ArticleImage')) {
       elements.push({ kind: 'figure', pages: null });
       continue;
@@ -282,6 +286,9 @@ function outIsStale(base) {
   return null;
 }
 
+/** 撮る表と図。拡大表示の dialog の中の同じ画像は非表示で、撮ろうとすると時間切れで章ごと落ちる（2026-12-17・図のある章が撮れなかった）。 */
+export const SHOT_TARGETS = '[data-standards-chapter] table, [data-standards-chapter] img[src*="/standards-articles/"]:not(dialog img)';
+
 const SHOT_STYLE =
   // 横スクロールの表は全体を写すために折り返しなしの幅まで広げる。見出し＋3 列以下に組み直した表（data-standard-table の中）は
   // 読者の画面では折り返して本文幅に収まるので広げない（広げると 1 行に伸びて 7,217px に写り、崩れていない表を不合格にした。2026-11-15・DN-1216）
@@ -344,20 +351,22 @@ async function shootChapter({ desktop, mobile, base, chapter, dir, maxShots, max
         return images.filter((img) => !(img.complete && img.naturalWidth > 0)).map((img) => img.currentSrc || img.getAttribute('src'));
       });
       for (const src of unloaded) deterministicIssues.push({ type: 'image', detail: `読み込めない画像 ${src}`, url });
-      const locator = d.locator('[data-standards-chapter] table, [data-standards-chapter] img[src*="/standards-articles/"]');
+      const locator = d.locator(SHOT_TARGETS);
       const count = await locator.count();
       for (let i = 0; i < count; i += 1) {
-        const kind = await locator.nth(i).evaluate((el) => (el.tagName === 'TABLE' ? 'table' : 'figure'));
-        elements.push({ url, kind, page: d, index: i, locator: locator.nth(i) });
+        const { kind, sectionId } = await locator.nth(i).evaluate((el) => ({
+          kind: el.tagName === 'TABLE' ? 'table' : 'figure',
+          sectionId: el.closest('[data-standard-table]')?.getAttribute('data-standard-table') ?? null,
+        }));
+        elements.push({ url, kind, tableKey: standardTableKeyFromId(sectionId), page: d, index: i, locator: locator.nth(i) });
       }
       // 撮影は同じページを開いている間に済ませる
       const own = elements.filter((e) => e.page === d);
       const ownStart = elements.length - own.length;
-      const mdElements = chapter.mdElements;
-      const sameShape = mdElements.length >= elements.length;
+      const assigned = assignSourcePages(chapter.mdElements, elements);
       for (const [j, e] of own.entries()) {
         e.globalIndex = ownStart + j;
-        e.mdPages = sameShape && mdElements[e.globalIndex]?.kind === e.kind ? mdElements[e.globalIndex].pages : null;
+        e.mdPages = assigned[e.globalIndex];
       }
       const picked = new Set(pickEvenly(chapter.totalElementsHint ?? count, maxShots));
       for (const e of own) {
@@ -405,7 +414,7 @@ async function shootChapter({ desktop, mobile, base, chapter, dir, maxShots, max
   const inMd = counts(chapter.mdElements);
   const notes = [];
   if (rendered.table !== inMd.table || rendered.figure !== inMd.figure) {
-    notes.push(`画面の表 ${rendered.table}・図 ${rendered.figure} と Markdown の表 ${inMd.table}・図 ${inMd.figure} の数が違う（原本ページとの対応は付けていない。表が段落に化けていないか本文の撮影で確かめる）`);
+    notes.push(`画面の表 ${rendered.table}・図 ${rendered.figure} と Markdown の表 ${inMd.table}・図 ${inMd.figure} の数が違う（組み直した表は key で、それ以外は順番で対応を付ける。数が合わず結べなかった分は原本ページ無し。表が段落に化けていないか本文の撮影で確かめる）`);
   }
   if (elements.length > shots.length) notes.push(`表と図 ${elements.length} 件のうち ${shots.length} 件を等間隔に撮影`);
   return { deterministicIssues, shots, overview, rendered, notes };

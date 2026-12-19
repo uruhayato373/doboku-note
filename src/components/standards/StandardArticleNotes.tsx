@@ -13,7 +13,7 @@ export default function StandardArticleNotes({ number }: { number: string }) {
   const regional = notes.filter((note) => note.kind === 'regional' || note.kind === 'amended');
   const variant = notes.find((note) => note.kind === 'variant');
   return (
-    <aside data-standards-article-notes={number} className="not-prose my-3 rounded-card-sm border border-(--rule-soft) px-3 py-2 text-[13px] leading-[1.8] text-(--ink-body) dark:border-(--rule-soft)">
+    <aside data-standards-article-notes={number} className="not-prose my-3 rounded-card-sm border border-(--rule-soft) px-3 py-2 text-px-13 leading-[1.8] text-(--ink-body) dark:border-(--rule-soft)">
       {regional.length > 0 && (
         <p>
           <span className="font-bold text-(--ink)">地方整備局の版との違い：</span>

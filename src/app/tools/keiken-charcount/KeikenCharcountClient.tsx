@@ -204,8 +204,8 @@ export default function KeikenCharcountClient({ limits, related }: { limits: Kei
               実文字数
             </div>
             <div className="font-serif font-black text-(--ink) leading-none mt-1">
-              <span className="text-[40px] sm:text-[48px]">{chars}</span>
-              <span className="text-[18px] text-(--ink-muted)"> / {max} 字</span>
+              <span className="text-px-40 sm:text-px-48">{chars}</span>
+              <span className="text-px-18 text-(--ink-muted)"> / {max} 字</span>
             </div>
           </div>
           <ToolStatus toneClass="" style={{ background: meta.pillBg, color: meta.pillText }}>

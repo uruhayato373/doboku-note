@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ路線を工区A〜Cの3契約に分けた各予定価格は規則の額の線の下だが、3件を合わせると線を超えることと、分けた軸を読む三つの問い">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .ng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .q { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <text class="b" x="24" y="20" text-anchor="start">同じ路線の舗装補修（自作の例）</text>
+  <text class="m" x="24" y="38" text-anchor="start">単位は万円。契約ごとの予定価格を並べる</text>
+  <text x="24" y="69" text-anchor="start">工区A</text>
+  <rect class="ok" x="110" y="52" width="77" height="24" rx="3"/>
+  <text x="118" y="68" text-anchor="start">128万円</text>
+  <text x="24" y="101" text-anchor="start">工区B</text>
+  <rect class="ok" x="110" y="84" width="77" height="24" rx="3"/>
+  <text x="118" y="100" text-anchor="start">128万円</text>
+  <text x="24" y="133" text-anchor="start">工区C</text>
+  <rect class="ok" x="110" y="116" width="77" height="24" rx="3"/>
+  <text x="118" y="132" text-anchor="start">128万円</text>
+  <text x="24" y="173" text-anchor="start">3件の合計</text>
+  <rect class="ng" x="110" y="156" width="230" height="24" rx="3"/>
+  <text x="118" y="172" text-anchor="start">384万円</text>
+  <path d="M200,46V186" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+  <text class="m" x="208" y="69" text-anchor="start">規則の額</text>
+  <text class="m" x="208" y="85" text-anchor="start">150万円（自作の例）</text>
+  <text class="m" x="24" y="206" text-anchor="start">額は契約ごとの予定価格で決まる。分け方で方法が変わりうる</text>
+  <rect class="q" x="24" y="224" width="342" height="64" rx="6"/>
+  <text class="b" x="36" y="246" text-anchor="start">問い1　工区で分けたか</text>
+  <text x="36" y="266" text-anchor="start">場所・施工者・協議が工区ごとに別か</text>
+  <rect class="q" x="24" y="302" width="342" height="64" rx="6"/>
+  <text class="b" x="36" y="324" text-anchor="start">問い2　時期で分けたか</text>
+  <text x="36" y="344" text-anchor="start">予算・用地・協議の進み方が別か</text>
+  <rect class="q" x="24" y="380" width="342" height="64" rx="6"/>
+  <text class="b" x="36" y="402" text-anchor="start">問い3　工種で分けたか</text>
+  <text x="36" y="422" text-anchor="start">責任と費用が分かれて明確になるか</text>
+  <rect class="sf" x="24" y="458" width="342" height="32" rx="6"/>
+  <text class="m" x="36" y="478" text-anchor="start">どの軸も、理由欄の記載で説明できるかを見る</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="打合せの 6 つの発言を発議者、区分、結論、設計変更の可否に分けた表">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.d{fill:#f5f5f5;stroke:#555;stroke-width:1.5;stroke-dasharray:5 3}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.h{fill:#555}
+</style></defs>
+<text class="s" x="30" y="24" text-anchor="start">自作の例（架空の記録）　発言は演習の設問 1 と同じ</text>
+<rect class="k" x="24" y="36" width="342" height="58" rx="4"/>
+<text class="b" x="32" y="54" text-anchor="start">① 指定の無い仮締切を土のうに替える</text>
+<text class="s" x="32" y="71" text-anchor="start">発議 受注者｜区分 提案</text>
+<text class="s" x="32" y="87" text-anchor="start">結論 施工計画書で受ける｜変更 原則対象外</text>
+<rect class="w" x="24" y="100" width="342" height="58" rx="4"/>
+<text class="b" x="32" y="118" text-anchor="start">② 指定された仮設工の工法を替える</text>
+<text class="s" x="32" y="135" text-anchor="start">発議 受注者｜区分 提案</text>
+<text class="s" x="32" y="151" text-anchor="start">結論 指示か承諾｜変更 団体の要領で確かめる</text>
+<rect class="k" x="24" y="164" width="342" height="58" rx="4"/>
+<text class="b" x="32" y="182" text-anchor="start">③ 照査を超える横断測量図を依頼する</text>
+<text class="s" x="32" y="199" text-anchor="start">発議 発注者｜区分 依頼</text>
+<text class="s" x="32" y="215" text-anchor="start">結論 第19条の指示｜変更 当たりうる</text>
+<rect class="k" x="24" y="228" width="342" height="58" rx="4"/>
+<text class="b" x="32" y="246" text-anchor="start">④ 水路底の高さが現地と合わないと知らせる</text>
+<text class="s" x="32" y="263" text-anchor="start">発議 受注者｜区分 通知（第18条第1項）</text>
+<text class="s" x="32" y="279" text-anchor="start">結論 調査の結果を通知｜変更 結果で決まる</text>
+<rect class="k" x="24" y="292" width="342" height="58" rx="4"/>
+<text class="b" x="32" y="310" text-anchor="start">⑤ 仮設に新技術を使いたいと申し出る（任意）</text>
+<text class="s" x="32" y="327" text-anchor="start">発議 受注者｜区分 提案（申出）</text>
+<text class="s" x="32" y="343" text-anchor="start">結論 施工計画書で受ける｜変更 原則対象外</text>
+<rect class="d" x="24" y="356" width="342" height="58" rx="4"/>
+<text class="b" x="32" y="374" text-anchor="start">⑥ 搬入日を水曜から木曜に変えると知らせる</text>
+<text class="s" x="32" y="391" text-anchor="start">発議 受注者｜区分 連絡</text>
+<text class="s" x="32" y="407" text-anchor="start">結論 連絡のみ｜変更 当たらない</text>
+<rect class="k" x="24" y="424" width="20" height="14" rx="2"/>
+<text class="s" x="52" y="436" text-anchor="start">実線の枠　書面が要る（青は国の資料で確かめた読み）</text>
+<rect class="d" x="24" y="446" width="20" height="14" rx="2"/>
+<text class="s" x="52" y="458" text-anchor="start">破線の枠　書面が要らない連絡</text>
+<rect class="w" x="24" y="468" width="20" height="14" rx="2"/>
+<text class="s" x="52" y="480" text-anchor="start">黄　団体の要領で確かめる行</text>
+</svg>

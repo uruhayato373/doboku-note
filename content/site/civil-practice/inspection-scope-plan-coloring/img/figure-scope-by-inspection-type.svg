@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ延長 300 m の側溝で、完成検査は全区間、既済部分検査は出来形部分だけ、指定部分の検査は設計図書で指定した範囲だけを塗る違いを並べた図">
+  <!-- authored 2026-12-18 doboku-note 自作。検査の種類ごとに塗る範囲の違いの例。数値は架空 -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 2; }
+      .un { fill: #f5f5f5; stroke: #555; stroke-width: 2; stroke-dasharray: 6 4; }
+      .sp { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 2; }
+      .wn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <text class="b" x="30" y="26" text-anchor="start">完成検査</text>
+  <rect class="pos" x="30" y="36" width="300" height="30"/>
+  <text class="l" x="30" y="84" text-anchor="start">0</text>
+  <text class="l" x="330" y="84" text-anchor="end">300 m</text>
+  <text x="30" y="106" text-anchor="start">全区間を、完成として塗る</text>
+  <text class="b" x="30" y="148" text-anchor="start">既済部分検査</text>
+  <rect class="pos" x="30" y="158" width="200" height="30"/>
+  <rect class="un" x="230" y="158" width="100" height="30"/>
+  <text class="l" x="30" y="206" text-anchor="start">0</text>
+  <text class="l" x="230" y="206" text-anchor="middle">200</text>
+  <text class="l" x="330" y="206" text-anchor="end">300 m</text>
+  <text x="30" y="228" text-anchor="start">出来形部分だけ塗り、残りは対象外</text>
+  <text class="b" x="30" y="270" text-anchor="start">指定部分の検査</text>
+  <rect class="sp" x="30" y="280" width="100" height="30"/>
+  <rect class="un" x="130" y="280" width="200" height="30"/>
+  <text class="l" x="30" y="328" text-anchor="start">0</text>
+  <text class="l" x="130" y="328" text-anchor="middle">100</text>
+  <text class="l" x="330" y="328" text-anchor="end">300 m</text>
+  <text x="30" y="350" text-anchor="start">設計図書で指定した範囲だけ塗る</text>
+  <rect class="wn" x="20" y="380" width="360" height="76" rx="6"/>
+  <text x="32" y="404" text-anchor="start">どの種類でも、図の端に検査の種類と</text>
+  <text x="32" y="424" text-anchor="start">日付、設計図書の版を書く</text>
+  <text class="l" x="32" y="445" text-anchor="start">未施工は、対象外と書いて塗り分ける</text>
+  <text class="l" x="20" y="484" text-anchor="start">自作の例。数値は架空で、国の様式ではない</text>
+</svg>

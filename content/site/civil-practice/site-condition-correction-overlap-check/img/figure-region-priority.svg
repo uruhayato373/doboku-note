@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="複数の地域補正が該当しても、優先順の高い一つだけを使うことを示す流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.h{fill:#555}
+</style></defs>
+<text class="s" x="30" y="24" text-anchor="start">自作の例（架空の数値）　率は演習用の仮の値</text>
+<rect class="j" x="24" y="40" width="106" height="62" rx="4"/>
+<text class="b" x="77" y="60" text-anchor="middle">大都市（2）</text>
+<text class="s" x="77" y="78" text-anchor="middle">係数 1.5</text>
+<text class="s" x="77" y="94" text-anchor="middle">優先 2</text>
+<line class="l" x1="77" y1="102" x2="77" y2="118"/>
+<rect class="g" x="142" y="40" width="106" height="62" rx="4"/>
+<text class="b" x="195" y="60" text-anchor="middle">市街地等</text>
+<text class="s" x="195" y="78" text-anchor="middle">係数 1.4</text>
+<text class="s" x="195" y="94" text-anchor="middle">優先 3</text>
+<line class="l" x1="195" y1="102" x2="195" y2="118"/>
+<rect class="g" x="260" y="40" width="106" height="62" rx="4"/>
+<text class="b" x="313" y="60" text-anchor="middle">一般交通影響有り</text>
+<text class="s" x="313" y="78" text-anchor="middle">係数 1.4</text>
+<text class="s" x="313" y="94" text-anchor="middle">優先 3</text>
+<line class="l" x1="313" y1="102" x2="313" y2="118"/>
+<line class="l" x1="77" y1="118" x2="313" y2="118"/>
+<line class="l" x1="195" y1="118" x2="195" y2="137"/>
+<polygon class="h" points="191,136 199,136 195,142"/>
+<rect class="k" x="24" y="142" width="342" height="40" rx="4"/>
+<text class="b" x="195" y="160" text-anchor="middle">適用優先順の高い一つだけを決める</text>
+<text class="s" x="195" y="175" text-anchor="middle">（国の運用の地域補正の適用の表）</text>
+<line class="l" x1="195" y1="182" x2="195" y2="201"/>
+<polygon class="h" points="191,200 199,200 195,206"/>
+<rect class="j" x="24" y="206" width="342" height="52" rx="4"/>
+<text class="b" x="195" y="226" text-anchor="middle">共通仮設費は 1.5、現場管理費は 1.2</text>
+<text class="s" x="195" y="245" text-anchor="middle">現場管理費は共通仮設費の区分に揃える</text>
+<rect class="j" x="24" y="284" width="165" height="92" rx="4"/>
+<text class="b" x="32" y="304" text-anchor="start">A案　一つだけ</text>
+<text class="s" x="32" y="324" text-anchor="start">共通仮設費率 6.00％</text>
+<text class="s" x="32" y="344" text-anchor="start">現場管理費率 12.00％</text>
+<text class="s" x="32" y="364" text-anchor="start">間接工事費 1,872万円</text>
+<rect class="w" x="201" y="284" width="165" height="92" rx="4"/>
+<text class="b" x="209" y="304" text-anchor="start">B案　重ねて乗じる</text>
+<text class="s" x="209" y="324" text-anchor="start">共通仮設費率 8.40％</text>
+<text class="s" x="209" y="344" text-anchor="start">現場管理費率 14.40％</text>
+<text class="s" x="209" y="364" text-anchor="start">間接工事費 2,400.96万円</text>
+<rect class="g" x="24" y="396" width="342" height="64" rx="4"/>
+<text class="b" x="195" y="418" text-anchor="middle">B案はA案より 528.96万円 多い</text>
+<text class="s" x="195" y="438" text-anchor="middle">共通仮設費の誤りが現場管理費の対象額に</text>
+<text class="s" x="195" y="452" text-anchor="middle">も入り、二段に効く（直接工事費1億円）</text>
+</svg>

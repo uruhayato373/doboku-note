@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="20m の区間に設計図書の途中の断面が加わると、土量が 480.0m3 から 260.0m3 に分かれて計算される様子">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="30" y="26" text-anchor="start">自作の例（架空の数値）　縦軸は断面積 m2</text>
+<polygon class="w" points="60,214 270,205 340,70"/>
+<line x1="60" y1="250" x2="340" y2="250" stroke="#8a8a8a" stroke-width="1.5"/>
+<line x1="60" y1="214" x2="60" y2="250" stroke="#d7d7d7" stroke-width="1.5"/>
+<line x1="270" y1="205" x2="270" y2="250" stroke="#d7d7d7" stroke-width="1.5"/>
+<line x1="340" y1="70" x2="340" y2="250" stroke="#d7d7d7" stroke-width="1.5"/>
+<line x1="60" y1="214" x2="340" y2="70" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="60,214 270,205 340,70" fill="none" stroke="#2e6da4" stroke-width="2.5"/>
+<circle cx="60" cy="214" r="4" fill="#2e6da4"/>
+<circle cx="270" cy="205" r="4" fill="#2e6da4"/>
+<circle cx="340" cy="70" r="4" fill="#2e6da4"/>
+<text x="60" y="204" text-anchor="middle">8.0</text>
+<text x="270" y="194" text-anchor="middle">10.0</text>
+<text x="340" y="60" text-anchor="middle">40.0</text>
+<text class="s" x="60" y="268" text-anchor="middle">0m</text>
+<text class="s" x="270" y="268" text-anchor="middle">15m</text>
+<text class="s" x="340" y="268" text-anchor="middle">20m</text>
+<text class="s" x="150" y="150" text-anchor="middle">黄色の差が土量の差</text>
+<line x1="30" y1="296" x2="62" y2="296" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text class="s" x="70" y="300" text-anchor="start">両端の2断面だけを結ぶ</text>
+<line x1="206" y1="296" x2="238" y2="296" stroke="#2e6da4" stroke-width="2.5"/>
+<text class="s" x="246" y="300" text-anchor="start">設計図書の3断面</text>
+<rect class="g" x="30" y="318" width="336" height="44" rx="6"/>
+<text class="b" x="44" y="338" text-anchor="start">2断面だけ　480.0 m3</text>
+<text class="s" x="44" y="354" text-anchor="start">(8.0＋40.0)/2×20 ＝ 480.0</text>
+<rect class="k" x="30" y="372" width="336" height="60" rx="6"/>
+<text class="b" x="44" y="392" text-anchor="start">15m地点を使う　260.0 m3</text>
+<text class="s" x="44" y="408" text-anchor="start">(8.0＋10.0)/2×15 ＝ 135.0</text>
+<text class="s" x="44" y="424" text-anchor="start">(10.0＋40.0)/2×5 ＝ 125.0</text>
+<rect class="w" x="30" y="444" width="336" height="36" rx="6"/>
+<text class="b" x="44" y="467" text-anchor="start">差　480.0 － 260.0 ＝ 220.0 m3</text>
+</svg>

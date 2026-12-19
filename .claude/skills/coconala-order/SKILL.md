@@ -45,6 +45,9 @@ domain: product
    - **特典の同梱**: 1級の模試・フルパック・プレミアムには `coconala-A1-1級二次-直前暗記ノート.pdf`、2級の模試・フルパックには `coconala-A2-2級二次-直前暗記ノート.pdf` を必ず添える（出品本文で約束している）。
    - **部門を選ぶ商品**: `coconala-rccm-mondai1-pdf`（R3＝テンプレ＋受験部門の記入例）と `coconala-pe-oral-pdf`（O1＝総監版／建設部門版）は、購入時メッセージの部門を確認してから該当の1冊を送る。部門が書かれていなければ確認メッセージの文案を出して停止する。
 
+**土木以外の添削・診断（`coconala-cce-essay-tensaku` / `-shindan`・`coconala-pe-sokan-tensaku`・`coconala-pe-construction-tensaku`）**
+3. 土木の `/keiken-tensaku` は使わない。答案を文字起こしして `.tmp/coconala/talkrooms/{id}/` に置き、`tensaku-drafter`（資格 `cce`・`cem`・`pe-construction`。診断は `--mode shindan`）で下書き → `tensaku-qa` が機械の検査（`npm run check-tensaku-draft -- <下書き> --transcript <書き起こし> --profile <資格>`）を含めて PASS するまで直す。納品文の型と判定の典型例は各商品の運用テンプレ（`content/coconala/products/*/運用テンプレ.md`・主任技士の添削は `content/note/コンクリート主任技士/小論文-添削テンプレ.md`）。判定は `orders.json` の `verdict` に書く。
+
 **技術士 口頭試験 想定質問作成（`coconala-pe-oral-qa`）**
 3. 土木の `/keiken-tensaku` は使わない。`content/coconala/products/coconala-pe-oral-qa/運用テンプレ.md` §2 のヒアリングシートを送り、提出物（業務内容の詳細・業務経歴・部門）の欠落を検査。欠けていれば追加質問を出して停止 → 同 §3 の型で想定質問20問と回答の骨子を作る（各骨子に提出物の根拠を付け、根拠の無い骨子は確認事項へ回す＝創作しない）。
 
@@ -98,10 +101,10 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 - ドラフト（S1 診断下書き / S2 添削下書き / S3 骨子シート→添削下書き、C系は PDF 送付文）＋納品文面が生成され、orders.json に1件 append されている。
 - `check-coconala-wiring` が exit 0。
 - `check-coconala-orders` に「評価未送信」が出ていない（クローズ済みの取引すべてに `rating` がある）。
-- 「送信した」と報告しない（送信は運営者）。
+- 「送信した」と報告しない（送信は運営者）。運営者の「送って」でエージェントが送るときは、トークルームは `coconala-send`、DM は内部ブラウザで送る。DM は送る前と後に本文の一致数を数え、`after === before + 1` を確かめる（`find` で判定せず、0 件と確かめるまで再送しない。手順とスニペット → [coconala-operations.md「内部ブラウザで DM・トークルームに送るとき」](../../knowledge/reference/coconala-operations.md)）。
 
 ## 参照
 
-- エージェント: `.claude/agents/coconala-order-drafter.md` / `.claude/agents/civil-keiken-tensaku-drafter.md`
+- エージェント: `.claude/agents/coconala-order-drafter.md` / `.claude/agents/civil-keiken-tensaku-drafter.md`（土木）/ `.claude/agents/tensaku-drafter.md`・`tensaku-qa.md`（総監・建設部門・主任技士）
 - 運用 SSOT: `.claude/knowledge/reference/coconala-operations.md` / 戦略・文面: `content/note/1級・2級土木/ココナラ展開キット.md`
 - KPI 記録は `/coconala-status`

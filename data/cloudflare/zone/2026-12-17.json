@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2026-12-17T01:28:15.820Z",
+  "zone": {
+    "name": "doboku-note.com",
+    "plan": "Free Website"
+  },
+  "window": {
+    "since": "2026-12-10",
+    "until": "2026-12-16"
+  },
+  "daily": [
+    {
+      "date": "2026-12-10",
+      "requests": 247587,
+      "pageViews": 59900,
+      "uniques": 8566,
+      "bytes": 4165176479,
+      "cachedRequests": 73144,
+      "threats": 65,
+      "status": {
+        "2xx": 199249,
+        "3xx": 44169,
+        "4xx": 3764,
+        "5xx": 405
+      },
+      "jp": {
+        "requests": 164115,
+        "bytes": 1815521518
+      },
+      "other": {
+        "requests": 83472,
+        "bytes": 2349654961
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 66300
+        },
+        {
+          "country": "SG",
+          "requests": 3542
+        },
+        {
+          "country": "BE",
+          "requests": 3417
+        },
+        {
+          "country": "CN",
+          "requests": 1616
+        },
+        {
+          "country": "HK",
+          "requests": 1559
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "requests": 209463,
+      "pageViews": 52896,
+      "uniques": 7780,
+      "bytes": 3770082984,
+      "cachedRequests": 63464,
+      "threats": 31,
+      "status": {
+        "2xx": 172758,
+        "3xx": 35367,
+        "4xx": 1045,
+        "5xx": 293
+      },
+      "jp": {
+        "requests": 129758,
+        "bytes": 1441403995
+      },
+      "other": {
+        "requests": 79705,
+        "bytes": 2328678989
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 69777
+        },
+        {
+          "country": "SG",
+          "requests": 2012
+        },
+        {
+          "country": "CN",
+          "requests": 1408
+        },
+        {
+          "country": "BR",
+          "requests": 952
+        },
+        {
+          "country": "MX",
+          "requests": 700
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "requests": 151542,
+      "pageViews": 50387,
+      "uniques": 8799,
+      "bytes": 5890286997,
+      "cachedRequests": 30367,
+      "threats": 37,
+      "status": {
+        "2xx": 133392,
+        "3xx": 15792,
+        "4xx": 2185,
+        "5xx": 173
+      },
+      "jp": {
+        "requests": 47571,
+        "bytes": 578294668
+      },
+      "other": {
+        "requests": 103971,
+        "bytes": 5311992329
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 91051
+        },
+        {
+          "country": "SG",
+          "requests": 2197
+        },
+        {
+          "country": "CN",
+          "requests": 2085
+        },
+        {
+          "country": "MX",
+          "requests": 1239
+        },
+        {
+          "country": "NL",
+          "requests": 1161
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "requests": 157353,
+      "pageViews": 47425,
+      "uniques": 7248,
+      "bytes": 4046968653,
+      "cachedRequests": 32188,
+      "threats": 91,
+      "status": {
+        "2xx": 133057,
+        "3xx": 20586,
+        "4xx": 3523,
+        "5xx": 187
+      },
+      "jp": {
+        "requests": 65541,
+        "bytes": 712617039
+      },
+      "other": {
+        "requests": 91812,
+        "bytes": 3334351614
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 80591
+        },
+        {
+          "country": "BE",
+          "requests": 2293
+        },
+        {
+          "country": "SG",
+          "requests": 2044
+        },
+        {
+          "country": "CN",
+          "requests": 1646
+        },
+        {
+          "country": "HK",
+          "requests": 955
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "requests": 250452,
+      "pageViews": 63865,
+      "uniques": 9290,
+      "bytes": 4215850548,
+      "cachedRequests": 72830,
+      "threats": 130,
+      "status": {
+        "2xx": 206221,
+        "3xx": 42905,
+        "4xx": 1010,
+        "5xx": 316
+      },
+      "jp": {
+        "requests": 162262,
+        "bytes": 1733046786
+      },
+      "other": {
+        "requests": 88190,
+        "bytes": 2482803762
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 76912
+        },
+        {
+          "country": "SG",
+          "requests": 3075
+        },
+        {
+          "country": "CN",
+          "requests": 1169
+        },
+        {
+          "country": "NL",
+          "requests": 733
+        },
+        {
+          "country": "HK",
+          "requests": 706
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "requests": 251819,
+      "pageViews": 68221,
+      "uniques": 7681,
+      "bytes": 5514095643,
+      "cachedRequests": 73921,
+      "threats": 191,
+      "status": {
+        "2xx": 208278,
+        "3xx": 40840,
+        "4xx": 2379,
+        "5xx": 322
+      },
+      "jp": {
+        "requests": 146491,
+        "bytes": 1636901484
+      },
+      "other": {
+        "requests": 105328,
+        "bytes": 3877194159
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 93046
+        },
+        {
+          "country": "SG",
+          "requests": 2300
+        },
+        {
+          "country": "NL",
+          "requests": 1601
+        },
+        {
+          "country": "HK",
+          "requests": 966
+        },
+        {
+          "country": "CN",
+          "requests": 957
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "requests": 262383,
+      "pageViews": 67349,
+      "uniques": 10495,
+      "bytes": 5350976045,
+      "cachedRequests": 76725,
+      "threats": 150,
+      "status": {
+        "2xx": 214414,
+        "3xx": 44671,
+        "4xx": 2861,
+        "5xx": 437
+      },
+      "jp": {
+        "requests": 158150,
+        "bytes": 1718345078
+      },
+      "other": {
+        "requests": 104233,
+        "bytes": 3632630967
+      },
+      "topOther": [
+        {
+          "country": "US",
+          "requests": 91667
+        },
+        {
+          "country": "SG",
+          "requests": 3458
+        },
+        {
+          "country": "BE",
+          "requests": 1458
+        },
+        {
+          "country": "BR",
+          "requests": 970
+        },
+        {
+          "country": "CN",
+          "requests": 938
+        }
+      ]
+    }
+  ],
+  "topPaths": {
+    "unavailable": "unknown field \"requests\""
+  },
+  "botSignals": {
+    "firewallEvents": {
+      "unavailable": "zone 'c352dca063518281714acdae0daee88e' does not have access to the path. Refer to this page for more details about acce"
+    },
+    "botScoreBuckets": {
+      "unavailable": "plan"
+    }
+  },
+  "accountUsage": {
+    "window": {
+      "since": "2026-11-17",
+      "until": "2026-12-16"
+    },
+    "pricingAsOf": "2026-10",
+    "buckets": {
+      "stats47-cache": {
+        "objects": 0,
+        "gb": 0,
+        "classA": 0,
+        "classB": 0,
+        "free": 0,
+        "unknown": 0,
+        "topOperations": {}
+      },
+      "doboku-note": {
+        "objects": 18052,
+        "gb": 2.08,
+        "classA": 4099,
+        "classB": 485305,
+        "free": 0,
+        "unknown": 0,
+        "topOperations": {
+          "GetObject": 337855,
+          "HeadObject": 147450,
+          "PutObject": 3598,
+          "ListObjects": 501
+        }
+      },
+      "stats47-private": {
+        "objects": 38942,
+        "gb": 7.99,
+        "classA": 4789,
+        "classB": 46540,
+        "free": 292,
+        "unknown": 0,
+        "topOperations": {
+          "GetObject": 46514,
+          "PutObject": 4497,
+          "ListObjects": 292,
+          "DeleteObject": 292,
+          "HeadObject": 26
+        }
+      },
+      "stats47": {
+        "objects": 142688,
+        "gb": 58.61,
+        "classA": 358201,
+        "classB": 24029105,
+        "free": 9289,
+        "unknown": 209,
+        "topOperations": {
+          "GetObject": 23055506,
+          "HeadObject": 973321,
+          "PutObject": 345852,
+          "ListObjects": 12349,
+          "DeleteObject": 9289
+        }
+      },
+      "doboku-note-archive": {
+        "objects": 4934,
+        "gb": 9.56,
+        "classA": 6089,
+        "classB": 333179,
+        "free": 2,
+        "unknown": 0,
+        "topOperations": {
+          "GetObject": 327888,
+          "PutObject": 6089,
+          "HeadObject": 5291,
+          "DeleteObject": 2
+        }
+      },
+      "(none)": {
+        "objects": 0,
+        "gb": 0,
+        "classA": 2,
+        "classB": 0,
+        "free": 0,
+        "unknown": 0,
+        "topOperations": {
+          "ListBuckets": 2
+        }
+      }
+    },
+    "workers": {
+      "stats47": {
+        "requests": 2900970,
+        "cpuMs": 800022402
+      },
+      "__unknown__": {
+        "requests": 2700,
+        "cpuMs": 1799
+      }
+    },
+    "totals": {
+      "r2Gb": 78.24,
+      "r2ClassA": 373180,
+      "r2ClassB": 24894129,
+      "workersRequests": 2903670,
+      "workersCpuMs": 800024201
+    },
+    "estimateUsd": {
+      "r2Storage": 1.02,
+      "r2ClassA": 0,
+      "r2ClassB": 5.36,
+      "workersBase": 5,
+      "workersRequests": 0,
+      "workersCpu": 15.4,
+      "total": 26.79
+    }
+  },
+  "fieldsUnavailable": [],
+  "counts": {
+    "daysReturned": 7,
+    "countriesSeen": 9
+  },
+  "anomaly": {
+    "flagged": false,
+    "reason": null,
+    "yesterdayJp": 158150,
+    "median6Jp": 138124.5,
+    "otherOverJp": false
+  }
+}

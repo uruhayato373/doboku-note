@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="財源ごとに当初額、交付決定額、確定額、差を並べ、残差の原因を書く照合表の自作の例。国費3,000、県の補助・負担金1,000、地方債3,500、特定財源500、一般財源2,000で事業費10,000万円。確定では事業費9,200万円となり、各財源が減る。残差が0でない行には原因を書く。">
+  <!-- 自作の例。様式も数値も架空で、国や団体が定めた様式ではない -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .t { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .k { font-size: 12px; fill: #222; }
+      .h { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1; }
+      .c { fill: #fff; stroke: #d7d7d7; stroke-width: 1; }
+      .r { fill: #f8d7da; stroke: #b22234; stroke-width: 1; }
+      .s { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1; }
+      .n { fill: #fff; stroke: #8a8a8a; stroke-width: 1.5; stroke-dasharray: 4 3; }
+    </style>
+  </defs>
+  <text x="30" y="30">単位は万円。様式・数値とも自作の例</text>
+  <!-- 列境界: 30 / 144 / 200 / 258 / 312 / 366 -->
+  <rect class="h" x="30" y="42" width="114" height="32"/><rect class="h" x="144" y="42" width="56" height="32"/><rect class="h" x="200" y="42" width="58" height="32"/><rect class="h" x="258" y="42" width="54" height="32"/><rect class="h" x="312" y="42" width="54" height="32"/>
+  <text class="t" x="40" y="62">財源</text>
+  <text class="t" x="194" y="62" text-anchor="end">当初</text>
+  <text class="t" x="252" y="62" text-anchor="end">交付決定</text>
+  <text class="t" x="306" y="62" text-anchor="end">確定</text>
+  <text class="t" x="358" y="62" text-anchor="end">差</text>
+  <!-- 行1 国費 -->
+  <rect class="c" x="30" y="74" width="114" height="30"/><rect class="c" x="144" y="74" width="56" height="30"/><rect class="c" x="200" y="74" width="58" height="30"/><rect class="c" x="258" y="74" width="54" height="30"/><rect class="c" x="312" y="74" width="54" height="30"/>
+  <text class="k" x="40" y="93">国費</text><text class="k" x="194" y="93" text-anchor="end">3,000</text><text class="k" x="252" y="93" text-anchor="end">3,000</text><text class="k" x="306" y="93" text-anchor="end">2,760</text><text class="k" x="358" y="93" text-anchor="end">－240</text>
+  <!-- 行2 県 -->
+  <rect class="c" x="30" y="104" width="114" height="30"/><rect class="c" x="144" y="104" width="56" height="30"/><rect class="c" x="200" y="104" width="58" height="30"/><rect class="c" x="258" y="104" width="54" height="30"/><rect class="c" x="312" y="104" width="54" height="30"/>
+  <text class="k" x="40" y="123">県の補助・負担金</text><text class="k" x="194" y="123" text-anchor="end">1,000</text><text class="k" x="252" y="123" text-anchor="end">1,000</text><text class="k" x="306" y="123" text-anchor="end">920</text><text class="k" x="358" y="123" text-anchor="end">－80</text>
+  <!-- 行3 地方債 -->
+  <rect class="c" x="30" y="134" width="114" height="30"/><rect class="c" x="144" y="134" width="56" height="30"/><rect class="c" x="200" y="134" width="58" height="30"/><rect class="c" x="258" y="134" width="54" height="30"/><rect class="c" x="312" y="134" width="54" height="30"/>
+  <text class="k" x="40" y="153">地方債</text><text class="k" x="194" y="153" text-anchor="end">3,500</text><text class="k" x="252" y="153" text-anchor="end">3,500</text><text class="k" x="306" y="153" text-anchor="end">3,200</text><text class="k" x="358" y="153" text-anchor="end">－300</text>
+  <!-- 行4 特定財源 -->
+  <rect class="c" x="30" y="164" width="114" height="30"/><rect class="c" x="144" y="164" width="56" height="30"/><rect class="c" x="200" y="164" width="58" height="30"/><rect class="c" x="258" y="164" width="54" height="30"/><rect class="c" x="312" y="164" width="54" height="30"/>
+  <text class="k" x="40" y="183">その他特定財源</text><text class="k" x="194" y="183" text-anchor="end">500</text><text class="k" x="252" y="183" text-anchor="end">500</text><text class="k" x="306" y="183" text-anchor="end">450</text><text class="k" x="358" y="183" text-anchor="end">－50</text>
+  <!-- 行5 一般財源 -->
+  <rect class="c" x="30" y="194" width="114" height="30"/><rect class="c" x="144" y="194" width="56" height="30"/><rect class="c" x="200" y="194" width="58" height="30"/><rect class="c" x="258" y="194" width="54" height="30"/><rect class="c" x="312" y="194" width="54" height="30"/>
+  <text class="k" x="40" y="213">一般財源</text><text class="k" x="194" y="213" text-anchor="end">2,000</text><text class="k" x="252" y="213" text-anchor="end">2,000</text><text class="k" x="306" y="213" text-anchor="end">1,870</text><text class="k" x="358" y="213" text-anchor="end">－130</text>
+  <!-- 行6 財源の合計 -->
+  <rect class="s" x="30" y="224" width="114" height="30"/><rect class="s" x="144" y="224" width="56" height="30"/><rect class="s" x="200" y="224" width="58" height="30"/><rect class="s" x="258" y="224" width="54" height="30"/><rect class="s" x="312" y="224" width="54" height="30"/>
+  <text class="t" x="40" y="243">財源の合計</text><text class="t" x="194" y="243" text-anchor="end">10,000</text><text class="t" x="252" y="243" text-anchor="end">10,000</text><text class="t" x="306" y="243" text-anchor="end">9,200</text><text class="t" x="358" y="243" text-anchor="end">－800</text>
+  <!-- 行7 事業費 -->
+  <rect class="s" x="30" y="254" width="114" height="30"/><rect class="s" x="144" y="254" width="56" height="30"/><rect class="s" x="200" y="254" width="58" height="30"/><rect class="s" x="258" y="254" width="54" height="30"/><rect class="s" x="312" y="254" width="54" height="30"/>
+  <text class="t" x="40" y="273">事業費</text><text class="t" x="194" y="273" text-anchor="end">10,000</text><text class="t" x="252" y="273" text-anchor="end">10,000</text><text class="t" x="306" y="273" text-anchor="end">9,200</text><text class="t" x="358" y="273" text-anchor="end">－800</text>
+  <!-- 行8 残差 -->
+  <rect class="r" x="30" y="284" width="114" height="30"/><rect class="r" x="144" y="284" width="56" height="30"/><rect class="r" x="200" y="284" width="58" height="30"/><rect class="r" x="258" y="284" width="54" height="30"/><rect class="r" x="312" y="284" width="54" height="30"/>
+  <text class="t" x="40" y="303">残差</text><text class="t" x="194" y="303" text-anchor="end">0</text><text class="t" x="252" y="303" text-anchor="end">0</text><text class="t" x="306" y="303" text-anchor="end">0</text><text class="t" x="358" y="303" text-anchor="end">0</text>
+  <!-- 原因欄 -->
+  <rect class="n" x="30" y="332" width="336" height="118"/>
+  <text class="t" x="42" y="352">残差が 0 でない列の原因欄（書き方の例）</text>
+  <text x="42" y="372">・地方債の充当額が未入力だった</text>
+  <text x="42" y="390">・県の負担金の通知額が未反映だった</text>
+  <text x="42" y="408">・事務費や対象外の経費を国費に含めていた</text>
+  <text x="42" y="426">・確定で事業費が変わり、財源を直していない</text>
+  <text x="42" y="444">原因が書けない残差は、財源の行を足さない</text>
+  <text x="30" y="474">行を足して事業費と一致するかを、列ごとに見る</text>
+</svg>

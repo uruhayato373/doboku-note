@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="数量総括表の工種ごとに、契約額、基準日までの出来形、残工事を分けて書く確認表の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の数値・様式は国が定めたものではない）</text>
+<text class="s" x="24" y="40" text-anchor="start">基準日 令和7年10月15日　単位は万円（税抜）</text>
+<rect class="k" x="24" y="50" width="342" height="30" rx="4"/>
+<text class="b" x="32" y="70" text-anchor="start">工種</text>
+<text class="b" x="196" y="70" text-anchor="end">契約額</text>
+<text class="b" x="276" y="70" text-anchor="end">出来形</text>
+<text class="b" x="358" y="70" text-anchor="end">残工事</text>
+<rect class="g" x="24" y="86" width="342" height="28" rx="4"/>
+<text x="32" y="105" text-anchor="start">土工</text>
+<text x="196" y="105" text-anchor="end">4,000</text>
+<text x="276" y="105" text-anchor="end">2,400</text>
+<text x="358" y="105" text-anchor="end">1,600</text>
+<rect class="g" x="24" y="118" width="342" height="28" rx="4"/>
+<text x="32" y="137" text-anchor="start">コンクリート工</text>
+<text x="196" y="137" text-anchor="end">6,400</text>
+<text x="276" y="137" text-anchor="end">3,200</text>
+<text x="358" y="137" text-anchor="end">3,200</text>
+<rect class="g" x="24" y="150" width="342" height="28" rx="4"/>
+<text x="32" y="169" text-anchor="start">鉄筋・型枠</text>
+<text x="196" y="169" text-anchor="end">4,800</text>
+<text x="276" y="169" text-anchor="end">2,400</text>
+<text x="358" y="169" text-anchor="end">2,400</text>
+<rect class="g" x="24" y="182" width="342" height="28" rx="4"/>
+<text x="32" y="201" text-anchor="start">舗装</text>
+<text x="196" y="201" text-anchor="end">4,800</text>
+<text x="276" y="201" text-anchor="end">3,200</text>
+<text x="358" y="201" text-anchor="end">1,600</text>
+<rect class="w" x="24" y="218" width="342" height="30" rx="4"/>
+<text class="b" x="32" y="238" text-anchor="start">合計</text>
+<text class="b" x="196" y="238" text-anchor="end">20,000</text>
+<text class="b" x="276" y="238" text-anchor="end">11,200</text>
+<text class="b" x="358" y="238" text-anchor="end">8,800</text>
+<text class="s" x="24" y="268" text-anchor="start">契約額 ＝ 出来形 ＋ 残工事 になっているかを、行ごとに見る</text>
+<rect class="j" x="24" y="286" width="342" height="104" rx="6"/>
+<text class="b" x="36" y="306" text-anchor="start">出来形に数える材料・機械の例（マニュアルの定め）</text>
+<text class="s" x="36" y="326" text-anchor="start">認定した現場搬入材料</text>
+<text class="s" x="36" y="344" text-anchor="start">ミルシート等で在庫確保が証明できる工場製作品</text>
+<text class="s" x="36" y="362" text-anchor="start">基準日以前に配置済みの据付型機械・仮設材</text>
+<text class="s" x="36" y="380" text-anchor="start">（基準日以降の賃料等はスライドの対象）</text>
+<rect class="w" x="24" y="404" width="342" height="76" rx="6"/>
+<text class="b" x="36" y="424" text-anchor="start">受注者の責めによる遅れの分</text>
+<text class="s" x="36" y="444" text-anchor="start">増額スライドは出来形に含める</text>
+<text class="s" x="36" y="460" text-anchor="start">減額スライドは含めない（マニュアル5.（5））</text>
+<text class="s" x="36" y="474" text-anchor="start">認定には工程表・指示・協議の記録が要る</text>
+</svg>

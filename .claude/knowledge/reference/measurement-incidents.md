@@ -8,12 +8,29 @@ title: 計測・検証事故の記録
 
 個別事例は時系列の逆順（新しい順）で追記する。各事例は「現象 / 根本原因 / 気づきの遅延理由（or 検出経緯）/ 適用した対策 / 教訓」を明記する。
 
+## 2026-12-17 — 手元の E2E の閲覧が GA4 に入り、直接流入が多い日に 900 人以上増えていた（DN-1474）
+
+- **現象**: ホストが localhost の閲覧が GA4 に入っていた。2026-08-30 以降で延べ約 3,600 人・3,900 閲覧。8/30・9/8・9/26・11/6・11/16・11/17・12/4 に固まり、多い日は 11/6 の 997 人、12/4 は全体 1,291 人のうち 569 人。ほぼ全員が新規・直接流入・日本。
+- **根本原因**: 計測を止める条件が pages.dev だけだった。`npm run serve` で配信した本番ビルドを E2E が開くたびに、新しい利用者として送っていた（端末の内訳が E2E の設定のデスクトップ Chrome と iPhone に一致し、12/4 の時刻は手元のビルドの時刻と重なる）。広告は手元を除いていたのに、計測は別の条件を持っていた。
+- **対処**: 手元・プレビューの判定を `src/lib/preview-host.mjs` の 1 か所にまとめ、計測と広告で共用する。`tests/preview-host.test.mjs` が、手元で config を送らないことと、本番のドメインで送ることを確かめる。
+- **読み方**: 過去分は消えない。上の日を含む期間の、サイト全体の利用者・訪問と「直接」の流入は、`hostName` を `doboku-note.com` に絞って読む。ページ別の集計（`runPageReport`）と、検索・SNS・AI 経由の人数には入っていない。演習の開始・完了には 8 件ずつ、回遊のクリックには 65 件入っている。12/17 より前にビルドした `out/` を配信すると、まだ送る。
+- **教訓**: 計測を止める条件は、配信の仕方（手元・プレビュー・本番）を並べて決める。同じ判定を計測と広告で別々に持たない。
+
+## 2026-12-17 — サイト内を移動しても、GA4 の pagePath が最初に開いたページのままだった（DN-1472）
+
+- **現象**: 主任技士の資格トップの CTA の集計に、小論文ガイドや過去問のページにしか無いカードが混ざっていた。2026-11-17〜12-14（日本のみ）で、pagePath と pageLocation のパスが食い違うのは page_view 71,501 回中 11,162 回（15.6%）、`note_cta_click` 503 回中 140 回（27.8%）、`internal_nav_click` 9,348 回中 3,024 回（32.3%）。入口になりやすいページ（トップ・資格トップ）は多めに、`/search` のように移動先になるページは少なめに出ていた。
+- **根本原因**: 最初の `gtag('config', …, { page_path })` の値が訪問の最後まで送られ続け、GA4 は pagePath にこの値を使う。移動のたびに送っていた 2 回目の config は効いておらず、移動後の page_view は GA4 の拡張計測が URL の変化から送っていた（Playwright で送信内容を記録して確認。`dl` は正しく `dp` だけが古い）。
+- **対処**: page_path を渡すのをやめ、効いていない送り直しを消した。移動時に `page_view` を自分で送る案は二重計上になるので採らない。`tests/ga4-page-path.test.mjs` が両方の戻りを止める。
+- **読み方**: 本番へ反映した日より前のページ別の数字（PV・CTA・回遊）は pagePath で読まない。pageLocation は正しいので、そのパスで数え直す。反映日をまたぐ前後比較も pageLocation でそろえる。取得スクリプトは `runPageReport` / `pageFilter`（`scripts/lib/ga4-client.mjs`）で URL から数えるので、取り直せばそろう（DN-1473）。それより前に保存した `data/ga4/reports/` と成長パックは古い数え方のまま残る。実験の基準は EXP-067・068 を取り直した。終了した EXP-012・014・017・018・039 は数え直しても判定が変わらない。landingPage とサイト全体の合計、イベントのラベル別の合計は影響を受けない。
+- **教訓**: 起票時は「ラベルのページ名と pagePath の食い違い 25%」としたが、大半はラベルと URL の書き方の違いだった。食い違いは、書き方のそろった 2 つの値（pagePath と pageLocation）で数える。
+
 ## 2026-12-06 — AI アシスタントの流入を GA4 の区分だけで数え、実態の 3 分の 1 しか見えていなかった疑い
 
 - **何が起きたか**: 週次の成長パックは流入元を GA4 の区分（`sessionDefaultChannelGroup`）で分けており、「AI Assistant」は週 87〜120 セッションだった。一方、bot 監査（`ga4.bot-audit`・2026-11-22〜12-05 の 14 日）では参照元 `openai` が 317 人、`chatgpt.com` が 122 人いる。`openai` は ChatGPT が付ける `utm_source=openai` で、区分が「AI Assistant」に入っていない見立て。
 - **未確認の点**: `openai` がどの区分に入っているか（Organic Search の「その他」か Referral か）は、手元に GA4 の鍵が無く問い合わせていない。保存済みの成長パックは区分で畳んだ後なので、過去分からは切り分けられない。
 - **対処**: 区分に頼らず、参照元の名前（`config/growth-cycle.json` の `aiSources`）で `ai-assistant` に寄せる（`scripts/lib/growth-pack.mjs` の `sourceGroup`）。どの区分に入っていても同じ結果になる。bot 監査は AI の参照元を人数の下限に満たなくても残し、セッション数も書く。事業記録には `aiAssistantUsers` を足した。
 - **読み方**: この変更の前後で `ai-assistant` の行は連続しない（変更後に増えた分は集計の直しで、流入の増加ではない）。区分の確定は、変更後の最初の成長パックで `organic-other` と `referral` のどちらが減ったかで読む。新しい AI の参照元が bot 監査に出たら `aiSources` に足す。
+- **確定（2026-12-18）**: `openai` は `organic-other` に入っていた。変更前の W48 と変更後の W49 の成長パックで、長い窓（base）の `organic-other` が 591→45 セッションに減り、`referral` は 508→588 で減っていない。
 
 ## 2026-12-05 — 見出しへのリンク（`#` の URL）の表示を足して、CTR が実際の数分の一に見えた
 
@@ -44,6 +61,7 @@ title: 計測・検証事故の記録
 - 切り分け: 同じ日の Cloudflare はページビュー 72,774 で普段どおり（data/cloudflare/zone）。uptime-ping の 11/12 12:26 JST の回は SSR の HTML に gtag があることを確かめて成功。11/11〜11/13 の本番反映で GA のタグ・`_headers`・`layout.tsx` は変わっておらず、`NEXT_PUBLIC_GA_ID` は cloudflare-deploy.yml に固定。GA4 の変更履歴は 11/3 以降なし。同じアカウントの別プロパティは 11/12 も計測できている（1,831 人）。
 - 結論: サイト側で直すものは見つからず、GA4 がこのプロパティの 11/12 のデータを受け取れなかった（または処理で落とした）と判断した（推測。時間別の境界は見ていない）。
 - 扱い: 11/12 は GA4 由来の指標（自然検索人数・note CTA・演習）を欠測として読む。0 と読まない。週次・月次の比較で 11/12 を含む窓は、Cloudflare か GSC で量を補って読む。再発したら、時間別（dateHour）で欠けの境界を先に見る（境界がサイトの反映と重なればサイト側、日付の境界ちょうどなら GA4 側）。
+- 2026-12-17 の訂正: 11/12 の値は後から入っていた。日別の再取得で 11/12 は 760 人（11/11 753 人・11/13 672 人）、note CTA の表示・クリックも取れる。「欠測として読む」は 11/15 前後に保存したスナップショットだけに当てはまる。11/12 を含む窓は、保存済みの値を使わず取り直せば普通に比べられる。教訓: GA4 で 1 日分が 0 のときは、欠測と確定する前に数週間後に 1 回取り直す。
 
 ## 2026-11-14 — マージ競合の終了コードを見ずに feature ブランチを push した
 
@@ -1032,7 +1050,7 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 
 - 本ファイルに恒久ルールとして記録（真実源）。
 - `weekly-review` / `weekly-plan` / `weekly-improve` / `nsm-experiment` の各 SKILL.md の「前提条件 / 条件未達→スキップ」「オフラインフォールバック」記述を、**「コミット済みスナップショットが既定の取得元。ライブ fetch は creds+到達性がある環境のみ任意」** に統一し、本ファイルへポインタを張った。
-- Meta API（旧 IG Graph 投稿経路）も同根で会社 PC 不可だった。IG 投稿は 2026-06-17 に Business Suite（`.claude/skills/publish-ig-bs/SKILL.md`・ローカル GUI）へ一本化し、Graph API/Actions cron 経路は全廃。
+- Meta API（旧 IG Graph 投稿経路）も同根で会社 PC 不可だった。IG 投稿は 2026-06-17 に Business Suite（ローカル GUI のブラウザ操作）へ一本化し、Graph API/Actions cron 経路は全廃。その Business Suite 経路も 2026-12-18 に削除し、投稿は Muse（`content/sns/instagram/muse-queue/README.md`）へ移した。
 
 > [!note] 例外レーン: A8.net は「ローカル実行が正規手順」
 > このルールは **公開 API がある計測（GA4/GSC/PSI）** の話。A8.net は公開 API が無く、
@@ -1051,7 +1069,7 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 - `.github/workflows/fetch-metrics.yml` - 週次 GA4/GSC 取得・commit（計測の本体）
 - `.github/workflows/psi-audit.yml` - 日次 PSI 取得・commit
 - `data/metrics/{ga4,gsc,psi}/` - 計測スナップショット（エージェントの既定取得元）
-- `.claude/skills/publish-ig-bs/SKILL.md` - IG 投稿の現行経路（Business Suite・ローカル GUI）。旧 Graph API/Mac/Actions 経路は 2026-06-17 全廃
+- `content/sns/instagram/muse-queue/README.md` - IG 投稿の現行経路（Muse が運営者の承認後に投稿。Business Suite のブラウザ経路は 2026-12-18 に削除）
 
 ## 2026-05-16〜29: R2 アップロード Unauthorized の握り潰しによる本番画像 404（約2週間サイレント）
 

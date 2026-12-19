@@ -164,6 +164,15 @@ test('返信期限を過ぎていれば expired', () => {
   assert.equal(r[0].level, 'expired');
 });
 
+test('期限切れと言うのは、期限を過ぎたあとに取得した snapshot だけ', () => {
+  // 2026-12-17 実測: 返信の 37 分前に取得した snapshot を見て期限切れと判定し、台帳のコミットを止めた（DN-1465）。
+  const order = { talkroomId: '1', unreplied: true, replyDueAt: '2026-08-04T12:00+09:00' };
+  const levelAt = (fetchedAt) => classifyReplyDeadlines([order], NOW, { fetchedAtMs: Date.parse(fetchedAt) })[0]?.level;
+  assert.equal(levelAt('2026-08-03T13:45:00+09:00'), 'stale', '取得が期限の前なら、その後の返信を知らない');
+  assert.equal(levelAt('2026-08-04T12:01:00+09:00'), 'expired', '取得が期限の後で期限が残っていれば期限切れ');
+  assert.equal(levelAt('不正な日時'), 'expired', '取得時刻が読めないときは甘くしない');
+});
+
 test('24時間以内なら urgent・それ以上は notice', () => {
   const r = classifyReplyDeadlines(
     [

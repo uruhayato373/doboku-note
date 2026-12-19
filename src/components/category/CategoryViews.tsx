@@ -10,6 +10,7 @@ import { DocSection } from '@/components/category/CategorySections';
 import { resolveCurriculum, resolveKeywordSection, resolveTextbookChapters } from '@/lib/category-curriculum';
 import { CurriculumSection, CurriculumList, CareerSection, ExamGuideSection } from '@/components/category/CurriculumSections';
 import { KeywordSection } from '@/components/category/KeywordSections';
+import PeConstructionRoadmap from '@/components/category/PeConstructionRoadmap';
 import { quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
 
 /** 分野別の節（受験ガイドの fields）。各資格の view が共用する */
@@ -177,10 +178,10 @@ function PeFirstStageEntry({ placement }: { placement: string }) {
       data-cta-label="pe1-entry"
       data-cta-placement={placement}
     >
-      <h2 id={`pe1-entry-${placement}`} className="font-serif text-[21px] sm:text-[24px] font-black text-(--ink)">
+      <h2 id={`pe1-entry-${placement}`} className="font-serif text-px-21 sm:text-px-24 font-black text-(--ink)">
         技術士第一次試験の過去問
       </h2>
-      <p className="mt-2 text-[14px] leading-7 text-(--ink-body)">
+      <p className="mt-2 text-px-14 leading-7 text-(--ink-body)">
         第二次試験の前段となる第一次試験の基礎・適性・専門科目を、年度別に全選択肢の解説つきで公開しています。
       </p>
       <ul className="mt-3 flex flex-wrap gap-2">
@@ -211,10 +212,10 @@ export function PeFirstStageView({ groups, sectionBreaks = [] }: { groups: DocGr
       <FieldsSection curriculum={curriculum} requireDocs />
       <section className="card-surface-section mb-10 p-5 sm:p-6" aria-labelledby="pe1-free-quiz">
         <div className={eyebrowClass('label', 'accent')}>登録不要・無料</div>
-        <h2 id="pe1-free-quiz" className="mt-1 font-serif text-[21px] sm:text-[24px] font-black text-(--ink)">
+        <h2 id="pe1-free-quiz" className="mt-1 font-serif text-px-21 sm:text-px-24 font-black text-(--ink)">
           {quizYearRange('pe-first-stage')}と令和元年度再試験・全{quizQuestionCount('pe-first-stage')}問をその場で演習
         </h2>
-        <p className="mt-2 text-[14px] leading-7 text-(--ink-body)">
+        <p className="mt-2 text-px-14 leading-7 text-(--ink-body)">
           基礎・適性・専門（建設部門・上下水道部門）を、年度別・科目別・ランダムで即採点。間違えた問題だけの復習にも対応しています。
         </p>
         <ButtonLink href="/tools/kakomon-quiz/pe-first-stage" variant="soft" className="mt-4">
@@ -256,8 +257,8 @@ export function PeComprehensiveView({ groups, sectionBreaks = [] }: { groups: Do
       {keywordCount > 0 && (
         <section id="sec-keyword" className="scroll-mt-24">
           <div className="mb-6">
-            <h2 className="font-serif text-[22px] sm:text-[26px] font-black text-(--ink)">キーワードを探す</h2>
-            <p className="text-[14px] text-(--ink-muted) mt-1">
+            <h2 className="font-serif text-px-22 sm:text-px-26 font-black text-(--ink)">キーワードを探す</h2>
+            <p className="text-px-14 text-(--ink-muted) mt-1">
               5 管理 × 26 セクションで体系化された全 {keywordCount} キーワードの索引
             </p>
           </div>
@@ -291,6 +292,7 @@ export function PeConstructionView({ groups, sectionBreaks = [] }: { groups: Doc
 
   return (
     <>
+      <PeConstructionRoadmap />
       <ExamGuideSection curriculum={curriculum} />
       <FieldsSection curriculum={curriculum} />
       {sectionBreaks[0]}

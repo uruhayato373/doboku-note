@@ -1,0 +1,61 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="契約日・着手日・台帳受付日の並びを、前後が説明できる場合と、契約前に着手した場合、台帳が更新されていない場合で比べた時系列図。自作の例">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .t { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .l { fill: #555; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .ng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .wn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .ax { stroke: #555; stroke-width: 2; fill: none; }
+      .dt { fill: #1a3a5c; stroke: #ffffff; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <rect class="ok" x="24" y="12" width="342" height="128" rx="6"/>
+  <text class="t" x="36" y="32" text-anchor="start">前後が説明できる並び</text>
+  <path class="ax" d="M36 62 H354"/>
+  <circle class="dt" cx="70" cy="62" r="6"/>
+  <text x="70" y="84" text-anchor="middle">元請契約日</text>
+  <text class="l" x="70" y="98" text-anchor="middle">台帳の記載</text>
+  <circle class="dt" cx="152" cy="62" r="6"/>
+  <text x="152" y="84" text-anchor="middle">下請契約日</text>
+  <text class="l" x="152" y="98" text-anchor="middle">台帳の記載</text>
+  <circle class="dt" cx="234" cy="62" r="6"/>
+  <text x="234" y="84" text-anchor="middle">台帳受付日</text>
+  <text class="l" x="234" y="98" text-anchor="middle">受付の記録</text>
+  <circle class="dt" cx="316" cy="62" r="6"/>
+  <text x="316" y="84" text-anchor="middle">下請の着手日</text>
+  <text class="l" x="316" y="98" text-anchor="middle">日報</text>
+  <text x="36" y="128" text-anchor="start">契約の後に受付、その後に着手（要領が着手前提出の例）</text>
+  <rect class="ng" x="24" y="150" width="342" height="128" rx="6"/>
+  <text class="t" x="36" y="170" text-anchor="start">契約より前に着手した並び</text>
+  <path class="ax" d="M36 200 H354"/>
+  <circle class="dt" cx="70" cy="200" r="6"/>
+  <text x="70" y="222" text-anchor="middle">元請契約日</text>
+  <text class="l" x="70" y="236" text-anchor="middle">台帳の記載</text>
+  <circle class="dt" cx="152" cy="200" r="6"/>
+  <text x="152" y="222" text-anchor="middle">下請の着手日</text>
+  <text class="l" x="152" y="236" text-anchor="middle">日報</text>
+  <circle class="dt" cx="234" cy="200" r="6"/>
+  <text x="234" y="222" text-anchor="middle">下請契約日</text>
+  <text class="l" x="234" y="236" text-anchor="middle">台帳の記載</text>
+  <circle class="dt" cx="316" cy="200" r="6"/>
+  <text x="316" y="222" text-anchor="middle">台帳受付日</text>
+  <text class="l" x="316" y="236" text-anchor="middle">受付の記録</text>
+  <text x="36" y="266" text-anchor="start">着手が契約日より前。契約書の署名日と交付日を求める</text>
+  <rect class="wn" x="24" y="288" width="342" height="128" rx="6"/>
+  <text class="t" x="36" y="308" text-anchor="start">台帳が更新されていない並び</text>
+  <path class="ax" d="M36 338 H354"/>
+  <circle class="dt" cx="80" cy="338" r="6"/>
+  <text x="80" y="360" text-anchor="middle">台帳の工期末</text>
+  <text class="l" x="80" y="374" text-anchor="middle">台帳の記載</text>
+  <circle class="dt" cx="190" cy="338" r="6"/>
+  <text x="190" y="360" text-anchor="middle">日報の入場日</text>
+  <text class="l" x="190" y="374" text-anchor="middle">日報</text>
+  <circle cx="300" cy="338" r="6" fill="#ffffff" stroke="#b22234" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="300" y="360" text-anchor="middle">変更の付記</text>
+  <text class="l" x="300" y="374" text-anchor="middle">台帳に無い</text>
+  <text x="36" y="404" text-anchor="start">工期の外に入場。下請との変更契約の有無を尋ねる</text>
+  <text x="24" y="448" text-anchor="start">丸は書類に出てくる日付。並びの例であり、日数の目安ではない</text>
+  <text class="l" x="24" y="472" text-anchor="start">自作の例。受付の時期は団体の要領で確かめる</text>
+</svg>

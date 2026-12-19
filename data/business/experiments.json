@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:00:00.000Z",
+  "updated_at": "2026-12-18T00:00:00.000Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -1501,7 +1501,7 @@
         "2026-09-17: 2級 出題分析 n4e4f4930cf2e ¥580／2級 まるごと m2d9a069b6f87 ¥8,800（78 記事）／2級 直前 md3518107aa97 ¥2,480／RCCM 暗記 n6a82c25cc9de／主任技士 暗記 n25197277c5a9・択一直前 mfdf781d7222b ¥2,980／技術士一次・技士の暗記＋直前パック（同日）",
         "月次レビュー 2026-09: 延長（判定せず）。目標期限 11/30 の途中で新 SKU 3 件 ¥5,940。11 月分の確定後の 12/3 に ¥60,000 以上か ¥20,000 未満かで裁定する"
       ],
-      "next_check_date": "2026-12-03",
+      "next_check_date": "2026-12-28",
       "resume_criteria": null,
       "measurements": [
         {
@@ -1845,6 +1845,11 @@
           "at": "2026-10-10T01:49:25.286Z",
           "event": "measure-defer",
           "note": "週次レビュー W40: 10/3 時点の自動計測は新 SKU 3 件 5,940 円・途中。目標期限 11/30 の確定後 12/3 に裁定（OPP-64e99175ec defer）"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "verdict-proposed",
+          "note": "事後窓 9/17〜11/30 は完了（販売台帳は 11/29 まで）。自動計測の目安は目標未達。新しい商品なので前の期間は 0 で、増分とほかの商品からの乗り換えは分けられない。"
         }
       ],
       "measure": {
@@ -1885,7 +1890,12 @@
         "target": 60000,
         "minVolume": 1,
         "note": "target_delta の「2026-11-30 までに新 SKU 合計 ¥60,000 以上」を自動計測（事後窓 09-17〜11-30）。建設部門は起票時の 7 科目から 2026-09-23 に 11 科目へ拡大し、全 pack が新 SKU（基線 ¥0）のため全て含める。1級・2級土木の 9〜10 月売上 2 倍条件は月次レビューで別に確認する"
-      }
+      },
+      "pending_user_actions": [
+        {
+          "action": "EXP-011 を閉じるか決める。提案は「一部達成」で閉じる（目標額には届かず、直前パックと全部パックの品揃えは来季も残す）"
+        }
+      ]
     },
     {
       "id": "EXP-012",
@@ -2887,8 +2897,12 @@
       "closed_at": null,
       "result": null,
       "learnings": null,
-      "next_check_date": "2026-12-03",
-      "pending_user_actions": [],
+      "next_check_date": "2026-12-28",
+      "pending_user_actions": [
+        {
+          "action": "EXP-016 を閉じるか決める。提案は「達成」で閉じ、単品の価格を据え置く"
+        }
+      ],
       "actions": [
         "2026-10-06: 原稿（40記事の frontmatter・18誌の content/products と note掲載文.txt・note-magazines.ts）の価格を変更。DN-0545",
         "2026-10-06: 値上げは週次・月次レビューの外で運営者の指示により決めた（対象資格 concrete-chief-engineer は重点資格外のため businessContext は all）。reviewRecord は直近の月次レビューを指す。次の週次レビュー（/weekly-review）で追認する",
@@ -3161,6 +3175,11 @@
           "at": "2026-10-17T03:48:38.573Z",
           "event": "content-quality-published",
           "note": "主任技士は40答案監査後の修正24記事を公開反映、無料小論文一覧も更新。8立場と40答案を維持し、5項目の経験整理・教材の選び方を追加。無料一覧の本文リンク60件を原稿と照合し欠落0。サイト小論文ガイドとW/C説明もmain 391e01d3c369cd84081adec333f750649b34c27aで反映。既存PDFがない24記事へ新規特典は加えず、価格維持。立場ごとの需要なしとは判定せず、旧baselineを保った複合施策の観測とする。 詳細: docs/reviews/critical/2026-10-17-civil2-cce-content-quality.md"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "verdict-proposed",
+          "note": "事後窓 10/6〜11/29 は完了し、自動計測の目安は目標達成。前の期間は新構成の販売記録が無く、試験直前の季節とも重なるため、値上げだけの効果とは言えない。"
         }
       ],
       "started_at": "2026-10-06",
@@ -9474,7 +9493,7 @@
       "hypothesis": "立場のテーマは「自治体の土木職」だけ。建設部門の選択科目マガジンの買い手はコンサルの技術者が多いと推測される。コンサルの技術者向けの記事（技術士・RCCM・総監のコンサルのペルソナ）を 1 つのテーマに束ねれば、記事末からの回遊と教材のクリックが増える",
       "target_metric": "テーマのページの internal_nav_click（topic-page）と教材の枠の note CTA クリック、記事末の「この記事のテーマ」からの送客（topic-hub:hub）。公開後 56 日",
       "target_delta": "記事末からテーマへの送客クリックが 56 日で 20 以上、教材の枠のクリックが 5 以上",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-10-28",
       "next_check_date": "2027-02-28",
       "baseline": {
@@ -9508,6 +9527,11 @@
           "at": "2026-12-01T22:02:17.000Z",
           "event": "decision",
           "summary": "2026-12-02 の月次の裁定（運営者）: 保留。立場「建設コンサルタントの技術者」は demand-map で candidate のままで作ると決まっておらず、running のまま未着手で延長が続くため proposed に戻す。読み手が重なる「建設部門に受かるまでの地図」（DN-1352）の結果を見てから作るかを決める。保留のあいだの作業（立場のタグ・テーマのページ）は pending_user_actions から外し、作ると決めたら戻す"
+        },
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "start",
+          "note": "立場のテーマ consultant-engineers（育成中・noindex）が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始"
         }
       ],
       "demand": {
@@ -9523,8 +9547,8 @@
         "nextVerification": "コンサル向けの記事に付ける立場のタグ（例 `建設コンサルタント`）と、ゼネコン・若手を先にするかを運営者が決める",
         "card": "DN-0915"
       },
-      "started_at": "2026-11-15",
-      "updated_at": "2026-12-01T22:02:17.000Z"
+      "started_at": "2026-12-18T00:00:00.000Z",
+      "updated_at": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "EXP-047",
@@ -10533,9 +10557,9 @@
       "hypothesis": "サイトで一番売れている商品（2026-10 に 3 件・¥5,940。10/8 以降で最多）について、よく読まれている 3 ページの案内の表示・クリックと note の販売を販売先の ID（note キー mfa3fcffdd85d）でつなげば、どこで読者が落ちているか（表示されない／押されない／押しても買われない）を数字で切り分けられる。増減の因果は見ない（DN-0947 の計測が本番で使えるかの検証）",
       "target_metric": "週ごとの (1) product_impression と product_click（product_destination=note・product_id=mfa3fcffdd85d、cta_placement 別。ga4 レポート product-referrals）(2) 同じ商品の販売（data/business/product-sales/ の note・pe1-chokuzen-pack。coverage が measured の月だけ 0 件と読む）(3) note の記事『直前3週間の過ごし方』（nd81412e89bf3）からサイトへ戻ったセッション（utm_term=nd81412e89bf3。inbound）",
       "target_delta": "判断の目安ではなく記録の完走を見る。6 週の各週で (1)〜(3) が取れ、(1) のクリックと (2) の販売が同じ商品 ID で並べば計測は使える。クリック率は表示 100 件未満の週は読まない。販売がクリックより多い週は note 内の購入（サイト外）と読み、送客の効果とは言わない。11/22（試験日）の後はサイトの案内が過去問 PDF 合本（pe1-takuitsu-pdf）へ切り替わる設計（src/lib/magazine-placement.ts）なので、試験前と試験後を分けて読み、試験後に表示が 0 になることも計測が正しい確認に使う",
-      "status": "running",
+      "status": "measuring",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-12-16",
+      "next_check_date": "2026-12-28",
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/ga4/reports/2026-10-31.json（cta-clicks-by-label・page、窓 2026-10-03〜10-30）と data/business/product-sales/2026-10.json",
@@ -10612,9 +10636,62 @@
           "at": "2026-11-30T22:55:06.120Z",
           "event": "extend",
           "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-16）。記録の予定は 6 週（2026-12-15 まで）。完走してから読む"
+        },
+        {
+          "at": "2026-12-17T05:24:47.817Z",
+          "event": "measure",
+          "note": "6週を記録（DN-0947）。表示8,486・クリック48（0.57%）・note 販売は11月3件。表示の83%は記事冒頭で、そのクリック率は0.46%。演習ページは1.57%。落ちている所は表示からクリックの間で、とくに記事冒頭。販売との因果は見ていない"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "placement-read",
+          "note": "DN-0706 の記録。画像枠の表示は 11/4 開始で、読んだ期間は 11/3〜11/22（11/3 の 1 日は変更前）。記事冒頭 5,863 表示・27 クリック（0.46%）、カテゴリの右欄 712・2（0.28%）、過去問ツール 508・8（1.57%）、記事の右欄 145・0、リンク集 54・5。比較の基準は以前の一次ページ冒頭の 0.11〜0.24%。次の試験期も画像を使う。試験直前で商品も違う期間との比較なので、画像だけの効果とは言わない。ページ別の内訳（R05 建設の冒頭枠）はこの集計に無く、読めていない。"
         }
       ],
-      "updated_at": "2026-11-30T22:55:06.120Z"
+      "updated_at": "2026-12-17T05:24:47.817Z",
+      "measurements": [
+        {
+          "source": "manual",
+          "measuredAt": "2026-12-17T05:24:47.817Z",
+          "window": {
+            "startDate": "2026-11-03",
+            "endDate": "2026-12-15"
+          },
+          "sourceReport": "fetch-ga4-cta-clicks --by-product（JST・国内のみ・打ち切りなし。2026-12-17 取得）と data/business/product-sales/2026-{11,12}.json",
+          "product": "pe1-chokuzen-pack",
+          "impressions": 8486,
+          "clicks": 48,
+          "ctr": 0.0057,
+          "byPlacement": {
+            "article-top": "32/7022",
+            "category-sidebar": "2/721",
+            "tools-kakomon-quiz-pe-first-stage": "8/508",
+            "article-sidebar": "0/145",
+            "links-hub": "5/57",
+            "category-mobile": "1/33"
+          },
+          "byWeek": {
+            "11/03-11/09": "9/371",
+            "11/10-11/16": "5/677",
+            "11/17-11/22（試験日まで）": "29/6267",
+            "11/23-11/29（試験後）": "5/1169",
+            "11/30-12/06": "0/1",
+            "12/07-12/15": "0/1"
+          },
+          "inboundSessions": 1,
+          "sales": {
+            "2026-11": "3件（確定・月計）",
+            "2026-12": "12/12 までの暫定で 0 件。12/13〜15 は未取得で、0 とは読まない"
+          },
+          "exclusions": "旧価格が表示された建設部門11パックは対象商品に含まれず、影響なし。11/12 は当初 GA4 が 0 だったが、後から値が入り（表示83・クリック1）欠測ではなくなった",
+          "note": "クリックした人が買ったかは分からない（個人単位の購入率に換算しない）。対象3ページだけの内訳は、この集計がページの次元を持たないため出せず、面（cta_placement）で読んだ"
+        }
+      ],
+      "pending_user_actions": [
+        {
+          "action": "EXP-052 を閉じるか決める。提案は「計測は使える」で閉じる（6週とも表示・クリック・戻りが取れ、試験後に表示が 0 へ切り替わることも確認した。12/13〜15 の販売だけ次の取得待ち）"
+        }
+      ]
     },
     {
       "id": "EXP-053",
@@ -10622,9 +10699,9 @@
       "hypothesis": "10/2〜03 に本文中の note 案内を POP 画像へ替えた後、同じ案内の本文カードのクリック率が約 4 分の 1 に下がった（冒頭・資格トップは横ばい）。同じ画像が商品ごとに並び商品名と中身が読めないため、読者が自分に合う教材か判断できず、広告として読み飛ばしている。文字のカードに戻せば表示あたりのクリックが戻る",
       "target_metric": "案ごとの表示あたりのクリック（note_body_experiment_click ÷ note_body_experiment_impression。npm run report-note-body-experiment）。守る指標は note の売上（data/business/product-sales/）で、案ごとの売上は note が流入元を出さないので比べない",
       "target_delta": "各案 1,000 表示以上で、text のクリック率が image の 1.5 倍以上なら本文中の既定を text にする。0.67 倍以下なら image を残す。その間は延長して 6 週（2026-12-15）で判定する。案ごとのクリック合計が 30 に届かないうちは途中経過として読むだけ",
-      "status": "running",
+      "status": "measuring",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-12-16",
+      "next_check_date": "2026-12-28",
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/ga4/reports/2026-10-02.json と 2026-10-31.json の cta-clicks-by-label（note_cta_impression / note_cta_click）",
@@ -10685,12 +10762,65 @@
           "at": "2026-11-30T22:55:06.120Z",
           "event": "extend",
           "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-16）。2026-10-30〜11-26 は image 1.21%（108/8,937）・text 1.82%（145/7,960）で 1.50 倍。基準の 1.5 倍の境目なので、予定の 6 週（12-15）で判定する"
+        },
+        {
+          "at": "2026-12-17T05:24:47.817Z",
+          "event": "measure",
+          "note": "6週を記録（DN-1434）。判定は保留。文字が画像の1.47倍で差はあるが、事前に決めた1.5倍に届かない。旧価格の11パックは表示の0.2%で、除いても1.45倍と結論は変わらない。結果を見た後に期間を延ばして基準を超えるのを待つことはせず、運営者の判断に渡す"
         }
       ],
-      "updated_at": "2026-11-30T22:55:06.120Z",
+      "updated_at": "2026-12-17T05:24:47.817Z",
       "pending_user_actions": [
         {
-          "action": "判定し、本文中の note 案内の既定を決めて負けた側の案のコード（src/lib/note-body-experiment.mjs ほか）を消す。集計は npm run report-note-body-experiment"
+          "action": "本文中の note 案内の既定を決める。6週の比は1.47倍（旧価格の11パックを除いて1.45倍）で、事前の採用基準1.5倍に届かず、規則では自動で決まらない。提案は「記事末尾と本文中間は文字、本文の途中は画像のまま」。決めたら負けた案のコード（src/lib/note-body-experiment.mjs ほか）を消す"
+        }
+      ],
+      "measurements": [
+        {
+          "source": "manual",
+          "measuredAt": "2026-12-17T05:24:47.817Z",
+          "window": {
+            "startDate": "2026-11-03",
+            "endDate": "2026-12-15"
+          },
+          "sourceReport": "fetch-ga4-cta-clicks --by-label（JST・国内のみ・打ち切りなし。2026-12-17 取得）",
+          "all": {
+            "image": "167/15160=1.10%",
+            "text": "220/13613=1.62%",
+            "ratio": 1.47,
+            "ratio95": "1.20〜1.79"
+          },
+          "excluding11Packs": {
+            "image": "166/15133=1.10%",
+            "text": "216/13579=1.59%",
+            "ratio": 1.45,
+            "ratio95": "1.19〜1.77"
+          },
+          "beforeFix": {
+            "window": "11/03〜12/14",
+            "image": "164/15048",
+            "text": "217/13463",
+            "ratio": 1.48,
+            "only11Packs": "image 1/25・text 4/31"
+          },
+          "switchDay": {
+            "window": "12/15（16:16 ごろ本番反映。新旧が混在）",
+            "image": "3/112",
+            "text": "3/150",
+            "only11Packs": "image 0/2・text 0/3"
+          },
+          "afterFix": {
+            "window": "12/16 の1日だけ",
+            "image": "2/119",
+            "text": "13/144",
+            "only11Packs": "image 0/1・text 5/3（クリックが表示を上回る。件数が少なく読まない）"
+          },
+          "byPlacement": {
+            "article-body": "image 127/5586・text 127/5221・1.07倍（0.84〜1.36）",
+            "article-end": "image 38/7904・text 83/7139・2.42倍（1.65〜3.55）",
+            "article-mid": "image 2/1649・text 10/1230・6.70倍（件数が少ない）"
+          },
+          "note": "区間は率の比の95%信頼区間（表示を独立とみなす近似。同じ人の複数回表示があるため実際はもう少し広い）。面ごとの差は事前に決めた判定項目ではなく、後から見た参考"
         }
       ]
     },
@@ -10927,6 +11057,11 @@
           "date": "2026-11-08T00:00:00.000Z",
           "action": "baseline",
           "summary": "週次レビュー W45: businessContext の変更前の GSC の値を baseline に記録（4 本目は事後に取り直す）。"
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "note",
+          "summary": "供用開始の題名・説明・書き出しを 2026-12-17 にもう一度直した（EXP-077・Issue 1939）。12/30 の判定では、このページの事後の値を次の本番反映より前に終わる集計（data/gsc/reports/2026-12-16.json の 11/16〜12/13: クリック 38・表示 2,202・1.7%・4.9 位）で固定し、反映後の値を混ぜない。"
         }
       ]
     },
@@ -11082,6 +11217,11 @@
             "at": "2026-11-09T04:19:38Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/42560683931"
           }
+        },
+        {
+          "date": "2026-12-17",
+          "event": "verdict-proposed",
+          "note": "事後窓 11/12〜12/9 は完了。平均順位 13.9→4.6、表示 9→97 回。順位は 10 位以内に入ったが、前の期間の母数が基準に届かず自動の判定は「データ不足」。対象は 1 語だけ。"
         }
       ],
       "implementation": {
@@ -11090,7 +11230,7 @@
         "change": "title・seoTitle・description を「技術士・建設業はオワコン？」に寄せ、冒頭に H2「技術士はオワコンなのか」で答えと関連ガイドへの内部リンクを足した"
       },
       "started_at": "2026-11-09",
-      "next_check_date": "2026-12-13",
+      "next_check_date": "2026-12-28",
       "measurements": [
         {
           "source": "auto",
@@ -11175,6 +11315,32 @@
           "complete": false,
           "deltaPct": -66.9,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:25.321Z",
+          "specHash": "31cfe26bb7fa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 13.9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 4.6,
+            "volume": 97
+          },
+          "complete": true,
+          "deltaPct": -66.9,
+          "verdictHint": "insufficient-data"
+        }
+      ],
+      "pending_user_actions": [
+        {
+          "action": "EXP-060 を閉じるか決める。提案は「一部達成」（前の期間の表示が 9 回で、事前の最低数 10 回に 1 回足りない）"
         }
       ]
     },
@@ -11300,6 +11466,11 @@
             "at": "2026-11-09T04:19:38Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/42560683931"
           }
+        },
+        {
+          "date": "2026-12-17",
+          "event": "verdict-proposed",
+          "note": "事後窓 11/12〜12/9 は完了。平均順位 14.4→9.1、表示 16→20 回で、事前の基準（10% 以上の改善・各 10 回以上）を満たす。表示が少ないので、検索からの流入が増えたとは言わない。"
         }
       ],
       "implementation": {
@@ -11308,7 +11479,7 @@
         "change": "title・seoTitle・description を「RCCMの予約・試験期間・試験日」に寄せ、冒頭に予約の方法と2026年度の予約・試験期間、2027年度の申込の目安を答える段落を足した"
       },
       "started_at": "2026-11-09",
-      "next_check_date": "2026-12-13",
+      "next_check_date": "2026-12-28",
       "measurements": [
         {
           "source": "auto",
@@ -11393,6 +11564,32 @@
           "complete": false,
           "deltaPct": -42.4,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:25.782Z",
+          "specHash": "468d433eddfa",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 14.4,
+            "volume": 16
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 9.1,
+            "volume": 20
+          },
+          "complete": true,
+          "deltaPct": -36.8,
+          "verdictHint": "improved"
+        }
+      ],
+      "pending_user_actions": [
+        {
+          "action": "EXP-061 を閉じるか決める。提案は「達成」で閉じる"
         }
       ]
     },
@@ -11490,6 +11687,11 @@
             "at": "2026-11-09T04:19:38Z",
             "url": "https://github.com/uruhayato373/doboku-note/actions/runs/42560683931"
           }
+        },
+        {
+          "date": "2026-12-17",
+          "event": "verdict-proposed",
+          "note": "事後窓 11/12〜12/9 は完了。平均順位 6.9→6.0、表示 15→12 回。数値の基準は満たすが、表示が少なく、途中の計測では 7.8 位まで下がっていた。"
         }
       ],
       "implementation": {
@@ -11498,7 +11700,7 @@
         "change": "前回（EXP-029・取得順）と別の角度で、title・description を「土木公務員の資格一覧」に寄せ、冒頭に検討する資格 4 つの一覧の段落を足した"
       },
       "started_at": "2026-11-09",
-      "next_check_date": "2026-12-13",
+      "next_check_date": "2026-12-28",
       "measurements": [
         {
           "source": "auto",
@@ -11583,6 +11785,32 @@
           "complete": false,
           "deltaPct": 0,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:26.318Z",
+          "specHash": "eb944b78c4da",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-10-12",
+            "endDate": "2026-11-08",
+            "value": 6.9,
+            "volume": 15
+          },
+          "post": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 6,
+            "volume": 12
+          },
+          "complete": true,
+          "deltaPct": -13,
+          "verdictHint": "improved"
+        }
+      ],
+      "pending_user_actions": [
+        {
+          "action": "EXP-062 を閉じるか決める。提案は「一部達成」（前の期間がすでに 6.9 位で、11〜30 位を上げる仮説の検証になっていない）"
         }
       ]
     },
@@ -11759,8 +11987,8 @@
       "target_delta": "置き換えの deploy から 28 日で、表示 1,000 回あたりの収益が置き換え前（手動だけ・2026-11-23 から deploy の前日まで）より 10% 以上下がらず、1 セッションあたりのページ数の低下が 5% 以内",
       "status": "running",
       "created_at": "2026-11-23",
-      "next_check_date": "2027-01-06",
-      "updated_at": "2026-12-04T11:00:00.000Z",
+      "next_check_date": "2026-12-28",
+      "updated_at": "2026-12-17T06:30:00.000Z",
       "businessContext": {
         "qualification": "all",
         "readerNeed": "広告で読み進めを邪魔されずに、問題と解説を続けて読みたい",
@@ -11787,11 +12015,24 @@
           "at": "2026-12-01T22:09:59.000Z",
           "event": "start",
           "summary": "2026-12-02 に開始（運営者の指示）。AdSense の「サイトごと」で自動広告オン・ページ内のバナー広告オン・サイドレール広告オフを画面で確認した（変更はしていない。いつ設定されたかは画面から分からないので、確認した日を基準日にした）。前後 28 日で比べ、2027-01-06 に判定する。比べる前の期間は 2026-11-04〜12-01（#1720 の本番反映 11/26 を含む点に注意）"
+        },
+        {
+          "at": "2026-12-17T06:30:00.000Z",
+          "event": "placement-read",
+          "summary": "基準値を置こうとして、前後比較が成り立たないと分かった。PSI の PC の検査値（CLS）は 11/23 07:18 JST の計測まで 0、11/24 12:11 JST から 0.206 で、ずれの正体は header の中に入った自動広告。つまり自動広告は 11/23〜24 に有効になっていて、#1720 の本番反映（11/26）より前。手動だけの期間は、GA4 に収益が入り始めた 11/23 の前後 1 日ほどしか無く、技術士一次の試験直後の大きな流入とも重なる。収益の前後比較は判定不能として扱い、欠けた基準を別の期間で埋めない。副作用は確認できた: 全ページの読み始めが約 300px 押し下げられ、実ユーザーの PC の CLS は 0.03 から 0.16 へ悪化（DN-1470）"
         }
       ],
       "started_at": "2026-12-02",
       "actions": [
         "2026-12-04: EXP-071（本文中の転職バナーの撤去）が事後窓に入る。反映日以降の RPM は自動広告と撤去の合算として読み、撤去の寄与は EXP-071 側で前後を比べる"
+      ],
+      "pending_user_actions": [
+        {
+          "action": "AdSense の自動広告でヘッダーを除外エリアに設定する（DN-1470）"
+        },
+        {
+          "action": "EXP-066 をどう続けるか決める。提案は「収益の前後比較は判定不能」で閉じ、ヘッダーを除外した日から新しい基準で、読み進め（1 セッションのページ数・滞在）と表示 1,000 回あたりの収益を見る"
+        }
       ]
     },
     {
@@ -11799,7 +12040,7 @@
       "title": "技術士一次 建設専門 R01〜R05 の過去問ページの解説を正答の理由だけにし、合本 PDF への導線を置く",
       "hypothesis": "過去問ページの流入は「試験名＋年度＋過去問／解説」の検索と繰り返しの利用で、解説の本文で来ていない（GSC 851 クリック中、論点語は 5）。建設専門の全選択肢の理由と要点は無料でどこにも無い。正答の理由だけを無料に残し、ほかの選択肢の理由と要点を合本 PDF に寄せれば、閲覧を大きく落とさずに合本・直前パックの売上か建設専門の Kindle の既読が増える",
       "target_metric": "対象（R01〜R05 建設専門）と比べる相手（R06・R07 建設専門）の GA4 セッションの比・合本（pe1-takuitsu-pdf）と直前パック（pe1-chokuzen-pack）の note 売上・Kindle d-03 の売上と既読・導線のクリック（note_cta_click の label pe1-takuitsu-pdf:<slug>-answer・placement answer）",
-      "target_delta": "本番反映から 28 日で、続ける＝セッションの比が基準 0.822 から 2 割以上落ちず（0.658 以上）、かつ合本・直前パックの売上か d-03 の売上・既読が基準より増える。戻す＝比が 3 割以上落ち（0.575 未満）、売上も増えない（src/config/answer-gate.json から slug を外すだけで戻る）。それ以外は期間を延ばして再計測",
+      "target_delta": "本番反映から 28 日で、続ける＝セッションの比が基準 0.822 から 2 割以上落ちず（0.658 以上）、かつ合本・直前パックの売上か d-03 の売上・既読が基準より増える。戻す＝比が 3 割以上落ち（0.575 未満）、売上も増えない（src/config/answer-gate.json から slug を外すだけで戻る）。それ以外は期間を延ばして再計測。【2026-12-17】URL で数え直した基準は 0.990。同じ割合で、続ける＝0.792 以上、戻す＝0.693 未満と読む（baseline.remeasuredByUrl）",
       "status": "running",
       "created_at": "2026-11-26",
       "started_at": "2026-11-26",
@@ -11835,7 +12076,31 @@
         "sessionRatio": 0.822,
         "noteSales": "合本 単品 0 件・直前パック 6 件（10/22〜11/18）",
         "kindleD03": "11 月の既読 ¥39・購入は 8 月だけ",
-        "note": "基準期間は試験（11/22）の直前で、反映後は試験直後の閑散期になる。絶対数ではなく対象と比べる相手の比で読む。AdSense のページ別は 11/23 に GA4 とつないだばかりで基準が無い。欠測は 0 と扱わない。R01 再試験は合本に無いので対象から外した（PR #1763）"
+        "note": "基準期間は試験（11/22）の直前で、反映後は試験直後の閑散期になる。絶対数ではなく対象と比べる相手の比で読む。AdSense のページ別は 11/23 に GA4 とつないだばかりで基準が無い。欠測は 0 と扱わない。R01 再試験は合本に無いので対象から外した（PR #1763）",
+        "remeasuredByUrl": {
+          "measured_at": "2026-12-17",
+          "period": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-19"
+          },
+          "sessionsTarget": 1101,
+          "sessionsTargetByYear": {
+            "r01": 96,
+            "r02": 144,
+            "r03": 288,
+            "r04": 251,
+            "r05": 322
+          },
+          "sessionsControl": 1112,
+          "sessionsControlByYear": {
+            "r06": 426,
+            "r07": 686
+          },
+          "sessionRatio": 0.99,
+          "continueAtOrAbove": 0.792,
+          "revertBelow": 0.693,
+          "note": "GA4 の pagePath が入口のページのまま記録されていたため、同じ期間を URL（pageLocation）で数え直した（DN-1472・DN-1473）。旧い数え方では元の基準値を再現できた"
+        }
       },
       "pending_user_actions": [],
       "history": [
@@ -11856,6 +12121,11 @@
             "at": "2026-11-26",
             "run": "https://github.com/uruhayato373/doboku-note/actions/runs/45800784056"
           }
+        },
+        {
+          "at": "2026-12-17T10:34:06.690Z",
+          "event": "baseline-remeasured",
+          "summary": "基準のセッションの比を 0.822 から 0.990 へ取り直した。続ける・戻すの割合（2 割・3 割）は変えず、境目は 0.792 と 0.693 になる。売上の基準は変わらない"
         }
       ]
     },
@@ -11897,7 +12167,24 @@
           "impressions": 1491,
           "clicks": 50
         },
-        "note": "基準期間は試験（11/22）の前で、反映後は年末の閑散期に入る。絶対数より、セッションあたりの比で読む。関連ツールの基準はサイト全体の値（実務記事だけの内訳は無い）"
+        "note": "基準期間は試験（11/22）の前で、反映後は年末の閑散期に入る。絶対数より、セッションあたりの比で読む。関連ツールの基準はサイト全体の値（実務記事だけの内訳は無い）",
+        "remeasuredByUrl": {
+          "measured_at": "2026-12-17",
+          "period": {
+            "startDate": "2026-10-23",
+            "endDate": "2026-11-19"
+          },
+          "sessions": 4352,
+          "pagesPerSession": 1.016,
+          "bridgeImpressions": 1129,
+          "bridgeClicks": 8,
+          "bridgeImpressionsPerSession": 0.259,
+          "internalNavClicks": 128,
+          "internalNavClicksPer100Sessions": 2.94,
+          "affiliateImpressions": 6339,
+          "affiliateClicks": 1,
+          "note": "GA4 の pagePath が入口のページのまま記録されていたため、同じ期間を URL（pageLocation）で数え直した（DN-1472・DN-1473）。旧い数え方では元の基準値を再現できた"
+        }
       },
       "pending_user_actions": [],
       "history": [
@@ -11918,6 +12205,11 @@
             "at": "2026-11-26",
             "run": "https://github.com/uruhayato373/doboku-note/actions/runs/45827882669"
           }
+        },
+        {
+          "at": "2026-12-17T10:34:06.690Z",
+          "event": "baseline-remeasured",
+          "summary": "基準を取り直した。橋渡しの表示はセッションあたり 0.254 → 0.259、回遊のクリックは 100 セッションあたり 3.35 → 2.94。目標値（0.4・4）と続けない基準は変えない"
         }
       ]
     },
@@ -12045,7 +12337,30 @@
         "change": "seoTitle と description を「土木公務員の年収｜給料表の級・号給で読む上がり方と民間との比べ方」に直し、検索結果で年収の記事だと分かるようにした（本文は変えない）"
       },
       "started_at": "2026-12-02",
-      "next_check_date": "2027-01-05"
+      "next_check_date": "2027-01-05",
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-16T00:39:26.856Z",
+          "specHash": "7f2141a296eb",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 15.2,
+            "volume": 72
+          },
+          "post": {
+            "startDate": "2026-12-05",
+            "endDate": "2026-12-12",
+            "value": 23.8,
+            "volume": 12
+          },
+          "complete": false,
+          "deltaPct": 56.6,
+          "verdictHint": "in-progress"
+        }
+      ]
     },
     {
       "id": "EXP-071",
@@ -12081,7 +12396,14 @@
         "2026-12-04 21:08 JST に本番反映（main 54879fb99・deploy run 47331447177）。本番の過去問ページで本文のバナー 0・転職記事は残ることを確認。running にし、判定は反映から 28 日の 2027-01-01"
       ],
       "updated_at": "2026-12-04T20:26:43.365Z",
-      "started_at": "2026-12-04"
+      "started_at": "2026-12-04",
+      "history": [
+        {
+          "at": "2026-12-17T10:34:06.690Z",
+          "event": "baseline-note",
+          "summary": "過去問系の閲覧と収益はページ別の GA4 で読む。2026-12-17 以前に CI が保存した page-adsense は pagePath の数え方なので、反映前の基準は DN-1473 のあとに同じ期間を取り直した値を使う。基準値そのものはまだ取り直していない"
+        }
+      ]
     },
     {
       "id": "EXP-072",
@@ -12180,6 +12502,11 @@
           "date": "2026-12-08T02:00:00.000Z",
           "action": "start",
           "summary": "DN-1114 の処置として記録。3 本は 2026-12-08 の本番 337a6dfbe、RCCM は同日の 589e2ddf6 で反映。"
+        },
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "note",
+          "summary": "construction-inspection-types は題名と説明を変えず、書き出しだけを既済部分検査の定義から始める形に直した（2026-12-17・Issue 1939）。1/12 の判定では、このページの事後窓の途中から書き出しの変更が重なることを併せて読む。"
         }
       ]
     },
@@ -12302,6 +12629,213 @@
           "summary": "GSC の資格トップの比較から記録。PR #1916（develop 向け）。本番反映は次の deploy で、判定日はその 28 日後＋遅れ 7 日を見込んで 2027-01-21。"
         }
       ]
+    },
+    {
+      "id": "EXP-077",
+      "title": "供用開始・型枠の脱型強度の 2 本で、題名と書き出しを答えから始め、クリック率を上げる",
+      "hypothesis": "5〜6 位に居ながらクリックが少ないのは、題名と書き出しが検索語（供用開始とは・脱型強度）の答えを先に見せていないため",
+      "target_metric": "2 ページの GSC のクリック（本番反映の前 28 日・後 28 日）とクリック率・順位",
+      "target_delta": "2 ページ合計のクリックが 1.5 倍。どちらかの順位が 3 位以上下がったら、そのページの題名を戻す",
+      "status": "running",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17T22:25:26.629Z",
+      "actions": [
+        "service-commencement: seoTitle を「供用開始とは？意味と手続き｜…」に、説明と書き出しを定義から始める形に変更",
+        "formwork-removal-timing: seoTitle を「コンクリートの脱型強度は3.5・5.0・14.0N/mm²｜…」に、説明と書き出しを 3 つの値から始める形に変更",
+        "資格ページなどから内部リンクを追加（供用開始 2 本・型枠 2 本）。広告の配置は変えない"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-17",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-16.json の 2026-11-16〜12-13（ページ別）: service-commencement クリック 38・表示 2,202・CTR 1.7%・4.9 位 / formwork-removal-timing 39・1,380・2.8%・5.9 位。合計 クリック 77・表示 3,582。検索語別（11/15〜12/12）: 「供用開始とは」3・545・4.4 位、「供用開始」1・326・4.6 位、「コンクリート標準 示方書 型枠脱型強度」1・45・4.1 位、「脱型強度」0・35・3.3 位"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/practice/service-commencement",
+            "/practice/formwork-removal-timing"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 1500,
+        "anchor": "2026-12-18"
+      },
+      "history": [
+        {
+          "date": "2026-12-17T12:00:00.000Z",
+          "action": "propose",
+          "summary": "Issue 1939（Muse の週次提案）から記録。本番反映の日に started_at と next_check_date を入れて running にする。年末年始は検索が減るので、2 週間後の比較は途中経過とし、クリック率と順位を主に読む。"
+        },
+        {
+          "date": "2026-12-17T22:25:26.629Z",
+          "action": "start",
+          "summary": "本番デプロイ 867f6e845（run 50170973296・2026-12-17T22:24:44Z）で反映。2 週間後（2027-01-08）は DN-1475 で途中経過を見る。年末年始の検索減を見込み、クリック率と順位を主に読む。"
+        }
+      ],
+      "started_at": "2026-12-18",
+      "next_check_date": "2027-01-25"
+    },
+    {
+      "id": "EXP-078",
+      "title": "基準書の機関ページと章ページの題名・説明を検索語に合わせて直し、表示の多い 6 ページのクリック数を上げる",
+      "hypothesis": "表示があり 8〜9 位の基準書のページ（北海道開発局・東北・近畿・北陸・九州の機関ページ、東北 参考資料 18-1）は、題名と説明が検索語に合っていない。北海道は共通仕様書ではなく道路・河川工事仕様書なのに題名が「土木工事共通仕様書」、東北・北海道は必携が無いのに「工事必携」と出る。章名が編名と重なる章は同じ語が 2 回出る。検索語は「◯◯地整 共通仕様書」の略称でも引かれる。これらを生成側で直せば、クリックが増える",
+      "target_metric": "対象 6 ページの GSC のクリック数（本番反映の前 28 日・後 28 日）。表示・順位は補助",
+      "target_delta": "6 ページ合計のクリックが 1.5 倍（変更前 28 日は 9）。順位が 3 位以上下がるページがあれば、そのページの生成を戻す。年末年始は検索が減るので 1/12 は途中経過とする",
+      "status": "running",
+      "created_at": "2026-12-18",
+      "next_check_date": "2027-01-22",
+      "updated_at": "2026-12-18T00:00:00.000Z",
+      "actions": [
+        "src/lib/standards-labels.mjs に standardsAgencyCommonTitle・standardsAgencyAbbreviation・standardChapterMetaTitle・extractStandardEdition を追加し、機関ページ（src/app/standards/[agency]/page.tsx）と章ページ（StandardChapterPage.tsx）の metadata が使う",
+        "page-seo-overrides.json の北陸・九州の説明に略称（北陸地整・九州地整）を追加",
+        "本番に反映した日に started_at・next_check_date・measure.anchor を入れて running にする（DN-1382）"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-18",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-18.json の page（2026-11-17〜12-14・28 日）: /standards/hokkaido クリック 2・表示 279・8.9 位 / /standards/tohoku 4・134・8.1 位 / /standards/kinki 0・50・8.1 位 / /standards/hokuriku 1・111・8.2 位 / /standards/kyushu 0・205・9.2 位 / /standards/tohoku/reference/chapters/18-1 1・70・8.8 位。合計 クリック 8・表示 849。対象の選び方は page×検索語（同期間・基準書 812 行）で表示 30 以上・平均 6〜11 位。検索語の例: 北海道開発局 仕様書 26 表示・8.8 位、東北地整 共通仕様書 11 表示・8.6 位、土木工事安全施工技術指針 令和8年 35 表示・6.4 位"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/standards/hokkaido",
+            "/standards/tohoku",
+            "/standards/kinki",
+            "/standards/hokuriku",
+            "/standards/kyushu",
+            "/standards/tohoku/reference/chapters/18-1"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 100
+      },
+      "history": [
+        {
+          "date": "2026-12-18T00:00:00.000Z",
+          "action": "propose",
+          "summary": "DN-1382 から記録。生成コードの変更は develop 未反映。本番に反映した日に start する（started_at・next_check_date・measure.anchor を入れる）。"
+        },
+        {
+          "date": "2026-12-18T00:00:00.000Z",
+          "action": "start",
+          "summary": "基準書の機関ページと章ページの題名の修正が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始。後 28 日＋遅れ 7 日で再計測"
+        }
+      ],
+      "started_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "EXP-079",
+      "title": "総監キーワード 4 ページの題名と冒頭に「過去問での問われ方・似た語との違い」を出し、クリック数を上げる",
+      "hypothesis": "定義を聞く検索語は上位でもクリックが取れない（EXP-057 の読み）。題名と冒頭に、過去問でどう問われたか（実在する年度・問題番号）と、似た語との違いを出せば、定義だけでは済まない検索で選ばれる",
+      "target_metric": "対象 4 ページの GSC のクリック数（主・本番反映の前 28 日・後 28 日）。クリック率と順位は補助",
+      "target_delta": "4 ページ合計のクリックが、変更前 28 日（0）より増える。変更前が 0 なので比は取れず、絶対数（5 以上）で見る。順位が 3 位以上下がるページがあれば題名を戻す",
+      "status": "running",
+      "created_at": "2026-12-18",
+      "next_check_date": "2027-01-22",
+      "updated_at": "2026-12-18T00:00:00.000Z",
+      "actions": [
+        "cost-driver: seoTitle・description を過去問（H30 Ⅰ-1-2・H24 Ⅱ-1-2）の問われ方に、冒頭に 2 問の出題と 3 種類・資源/活動ドライバーの軸の違いを追記",
+        "unsafe-conditions-behavior: seoTitle・description を R04 Ⅰ-1-26 の問われ方に、冒頭に不安全状態と不安全行動の違いと出題を追記",
+        "attitude-appraisal: seoTitle・description を R07 Ⅰ-1-16 の問われ方に、冒頭に出題を追記",
+        "communication-planning: seoTitle・description を R05 Ⅰ-1-20 の問われ方に、冒頭に出題を追記",
+        "本番に反映した日に started_at・next_check_date・measure.anchor を入れて running にする（DN-1160）"
+      ],
+      "baseline": {
+        "measured_at": "2026-12-18",
+        "source": "gsc",
+        "note": "data/gsc/reports/2026-12-16.json の page×検索語（2026-11-15〜12-12）の合計: cost-driver 表示 318・クリック 0・12.0 位（「コストドライバーとは」152・6.8 位）/ unsafe-conditions-behavior 154・0・10.2 位（「不安全状態 例」23・2.5 位）/ attitude-appraisal 141・0・22.4 位 / communication-planning 191・0・24.5 位。合計 表示 804・クリック 0。対象は EXP-057 の 30 ページと実行中の実験の対象を除いた総監キーワードのうち、クリック 1 以下で表示の多い順から、過去問の紐づけ（.claude/state/exam-keyword-map.json）に実在する出題があり検索意図が合うものを選んだ。matrix-organization（表示 547・48.9 位）は順位が遠いので除いた"
+      },
+      "measure": {
+        "specVersion": 1,
+        "metric": "gsc.clicks",
+        "scope": {
+          "pages": [
+            "/exam/pe-comprehensive-management/keywords/cost-driver",
+            "/exam/pe-comprehensive-management/keywords/unsafe-conditions-behavior",
+            "/exam/pe-comprehensive-management/keywords/attitude-appraisal",
+            "/exam/pe-comprehensive-management/keywords/communication-planning"
+          ]
+        },
+        "preDays": 28,
+        "postDays": 28,
+        "lagDays": 7,
+        "direction": "increase",
+        "minEffect": 0.5,
+        "minVolume": 100
+      },
+      "history": [
+        {
+          "date": "2026-12-18T00:00:00.000Z",
+          "action": "propose",
+          "summary": "DN-1160 から記録。MDX は develop 未反映。本番に反映した日に start する。"
+        },
+        {
+          "date": "2026-12-18T00:00:00.000Z",
+          "action": "start",
+          "summary": "総監キーワード 4 ページの題名と導入の修正が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始。後 28 日＋遅れ 7 日で再計測"
+        }
+      ],
+      "started_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "EXP-080",
+      "title": "悩みのハブ「技術士で給料を上げたい人」を育成中（noindex）で作り、資格トップと重ならずに記事末の回遊を測る",
+      "hypothesis": "技術士の年収・手当の語は検索の需要が小さい（GSC 2026-11-17〜12-14 で表示 1 の 2 語）。需要を先に仮定せず、建設部門・総監・1級土木・RCCM に散らばる給料と役の記事 6 本を 1 つのテーマ（/topics/pe-pay-raise）に束ね、noindex のまま記事末の「この記事のテーマ」から回遊が起きるかを測る。資格トップ（/exam/pe-construction）は受かるまでの地図で、このハブは取る意味と取る順番に絞って読み手と検索の意図を分ける",
+      "target_metric": "テーマのページの internal_nav_click（topic-hub:hub・topic-page）。公開後 56 日。noindex なので GSC の表示は測らず、資格トップの GSC 表示・クリックが公開前の 28 日より落ちないことをガードにする",
+      "target_delta": "記事末からテーマへの送客クリックが 56 日で 10 以上。資格トップ /exam/pe-construction の表示・クリックを下げない",
+      "status": "running",
+      "created_at": "2026-12-18",
+      "next_check_date": "2027-03-01",
+      "baseline": {
+        "measured_at": "2026-12-18",
+        "source": "data/gsc/reports/2026-12-18.json#query（2026-11-17〜12-14）",
+        "queries": "「技術士 建設部門 年収」表示 1・平均 11 位、「技術士 水産部門 年収」表示 1。クリックは 0",
+        "audienceTopics": 3
+      },
+      "actions": [
+        "1. 給料と役の記事 6 本に topics: pe-pay-raise を付け、育成中（noindex）のテーマを本番へ出す",
+        "2. 公開した日と次回日を history に記録して running にする",
+        "3. 56 日で記事末からの送客と資格トップの表示・クリックを前後で読む",
+        "4. 昇格基準（検索需要の根拠・三方向のうち 2 方向）を満たすまで status は上げない"
+      ],
+      "history": [
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "recorded",
+          "note": "DN-1201: 悩み raise-pay のハブを、資格トップの節にせず立場のテーマ（育成中・noindex）として作る判断で起票。公開日は本番反映の後に start で記録する"
+        },
+        {
+          "at": "2026-12-18T00:00:00.000Z",
+          "event": "start",
+          "note": "立場のテーマ pe-pay-raise（育成中・noindex）が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始"
+        }
+      ],
+      "demand": {
+        "qualification": "pe-construction",
+        "painId": "raise-pay",
+        "harm": [
+          "M"
+        ],
+        "readerNeed": "技術士を取ると給料や役が変わるのか、自分の会社で効くのか、何をどの順で取るかを知りたい",
+        "demandEvidence": "技術士の年収・手当の語は表示が小さい（上の baseline）。記事の側は技術士の処遇を扱う 6 本が散らばっている",
+        "stopCondition": "公開から 56 日で記事末からの送客が 10 未満なら、テーマにせず記事末の関連記事だけに戻す。資格トップの表示・クリックが公開前の 28 日より 2 割以上落ちたら構成を戻す",
+        "nextVerification": "公開後に topic-hub:hub の送客を取り、テーマの記事の入口（featured）が適切かを見る",
+        "card": "DN-1201"
+      },
+      "updated_at": "2026-12-18T00:00:00.000Z",
+      "started_at": "2026-12-18T00:00:00.000Z"
     }
   ]
 }

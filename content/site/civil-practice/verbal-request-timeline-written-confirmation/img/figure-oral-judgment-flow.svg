@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="口頭の内容が緊急の指示か、設計図書などに関わるかを順に問い、口頭の指示と後日の書面確認、書面にする、連絡で済む、の3つに分ける流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の図（判定の順番）</text>
+<rect class="g" x="24" y="32" width="342" height="36" rx="6"/>
+<text class="b" x="195" y="55" text-anchor="middle">口頭で伝えられた内容 1 件</text>
+<line class="l" x1="109" y1="68" x2="109" y2="84"/>
+<polygon points="105,84 109,92 113,84" fill="#555"/>
+<rect class="k" x="24" y="92" width="170" height="60" rx="6"/>
+<text x="109" y="118" text-anchor="middle">緊急で、すぐに実施</text>
+<text x="109" y="136" text-anchor="middle">させる指示か</text>
+<line class="l" x1="194" y1="122" x2="218" y2="122"/>
+<polygon points="218,118 226,122 218,126" fill="#555"/>
+<text class="s" x="210" y="114" text-anchor="middle">はい</text>
+<rect class="w" x="226" y="92" width="140" height="60" rx="6"/>
+<text class="b" x="296" y="110" text-anchor="middle">口頭の指示ができる</text>
+<text class="s" x="296" y="127" text-anchor="middle">後日、両者が書面で</text>
+<text class="s" x="296" y="143" text-anchor="middle">確認（日数の定め無し）</text>
+<line class="l" x1="109" y1="152" x2="109" y2="182"/>
+<polygon points="105,182 109,190 113,182" fill="#555"/>
+<text class="s" x="118" y="176" text-anchor="start">いいえ</text>
+<rect class="k" x="24" y="190" width="170" height="76" rx="6"/>
+<text x="109" y="212" text-anchor="middle">第18条に当たる、または</text>
+<text x="109" y="230" text-anchor="middle">設計図書・工期・代金に</text>
+<text x="109" y="248" text-anchor="middle">関わるか</text>
+<line class="l" x1="194" y1="228" x2="218" y2="228"/>
+<polygon points="218,224 226,228 218,232" fill="#555"/>
+<text class="s" x="210" y="220" text-anchor="middle">はい</text>
+<rect class="j" x="226" y="190" width="140" height="76" rx="6"/>
+<text class="b" x="296" y="212" text-anchor="middle">書面にする</text>
+<text class="s" x="296" y="231" text-anchor="middle">指示・協議・承諾・通知</text>
+<text class="s" x="296" y="248" text-anchor="middle">変更は約款第19条の通知</text>
+<line class="l" x1="109" y1="266" x2="109" y2="296"/>
+<polygon points="105,296 109,304 113,296" fill="#555"/>
+<text class="s" x="118" y="290" text-anchor="start">いいえ</text>
+<rect class="g" x="24" y="304" width="342" height="62" rx="6"/>
+<text class="b" x="195" y="326" text-anchor="middle">連絡で済む</text>
+<text class="s" x="195" y="344" text-anchor="middle">口頭・電話・メールでよい</text>
+<text class="s" x="195" y="359" text-anchor="middle">後日の書面での伝達は不要</text>
+<rect class="w" x="24" y="386" width="342" height="94" rx="6"/>
+<text class="b" x="36" y="406" text-anchor="start">根拠と、決まらない所</text>
+<text class="s" x="36" y="424" text-anchor="start">共通仕様書（令和8年3月）1-1-1-2、1-1-1-8</text>
+<text class="s" x="36" y="440" text-anchor="start">約款（令和7年12月2日改正）第9条第4項、第19条</text>
+<text class="s" x="36" y="456" text-anchor="start">「後日」の日数と、連絡と指示の境目の例は</text>
+<text class="s" x="36" y="472" text-anchor="start">団体の規程と特記仕様書で確かめる</text>
+</svg>

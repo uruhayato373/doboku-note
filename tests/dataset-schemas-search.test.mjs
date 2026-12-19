@@ -286,7 +286,14 @@ test('BingSnapshots: 実データの全日が通り、区画・日付・並び�
   assertFails(S, broken(b, (x) => { x.sections.query.rows[0].date = '2026-01-01'; }), /since/);
   assertFails(S, broken(b, (x) => { x.sections.traffic.rows.reverse(); }), /昇順/);
   assertFails(S, broken(b, (x) => { x.sections.query = { ok: false }; }), /error/);
-  assertFails(S, broken(b, (x) => { for (const k of ['query', 'page', 'traffic']) x.sections[k] = { ok: false, error: 'HTTP 500' }; }), /全区画が失敗/);
+  assertFails(S, broken(b, (x) => { for (const k of Object.keys(x.sections)) x.sections[k] = { ok: false, error: 'HTTP 500' }; }), /全区画が失敗/);
+  // 旧3区画だけが失敗し、追加のcrawlが成功した場合は全区画失敗にしない。
+  const crawlOnly = broken(b, (x) => {
+    for (const k of ['query', 'page', 'traffic']) x.sections[k] = { ok: false, error: 'HTTP 500' };
+    x.sections.crawl = { ok: true, rows: [] };
+  });
+  assert.deepEqual(issues(S, crawlOnly), []);
+  assertFails(S, broken(crawlOnly, (x) => { x.sections.crawl = { ok: false, error: 'HTTP 500' }; }), /全区画が失敗/);
   // 一部の区画だけ失敗した取得は書かれる
   assert.deepEqual(issues(S, broken(b, (x) => { x.sections.page = { ok: false, error: 'HTTP 500' }; })), []);
 });

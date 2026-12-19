@@ -201,9 +201,11 @@ if (command === 'scan') {
   let replaced = 0;
   for (const doc of cat.documents) {
     const path = reviewPath(doc);
-    if (!existsSync(path)) continue;
-    const reviews = JSON.parse(readFileSync(path, 'utf8'));
-    for (const part of doc.parts) {
+    if (!doc.parts.length) continue;
+    // 起こし直しの正本が無い文書も、分冊を原本照合で直したあとのハッシュは数え直す（check の案内どおりに直せるようにする）
+    const hasReviews = existsSync(path);
+    const reviews = hasReviews ? JSON.parse(readFileSync(path, 'utf8')) : {};
+    for (const part of hasReviews ? doc.parts : []) {
       const file = join(LIBRARY_ROOT, part.file);
       let markdown = readFileSync(file, 'utf8');
       for (const page of splitLibraryPages(markdown)) {
@@ -226,7 +228,7 @@ if (command === 'scan') {
       visual += splitLibraryPages(buf.toString('utf8')).filter((page) => /extraction: visual-review/.test(page.marker)).length;
     }
     doc.markdownBytes = doc.parts.reduce((sum, part) => sum + part.bytes, 0);
-    doc.visualReviewedPages = visual;
+    if (hasReviews) doc.visualReviewedPages = visual;
   }
   cat.totals.markdownBytes = cat.documents.reduce((sum, doc) => sum + doc.markdownBytes, 0);
   cat.totals.visualReviewedPages = cat.documents.reduce((sum, doc) => sum + doc.visualReviewedPages, 0);

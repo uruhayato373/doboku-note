@@ -19,6 +19,26 @@ import { extractBodyImages } from './note-images.mjs';
 import { loadNoteCoverInventory } from './note-cover-inventory.mjs';
 import { coverInputHash, designVersions, readLedger, sameImage } from './note-cover-live.mjs';
 
+/**
+ * 1 記事の更新に上限時間を課す。エディタの操作が応答せず無言で止まると、バッチ全体が止まったまま
+ * 誰も気づかない（2026-11-27・DN-1313）。超えたら中断として記録し、{ timedOut: true } を返す。
+ * 時間内に終われば結果をそのまま返し、タイマーは必ず片づける。
+ */
+export async function runWithArticleTimeout(work, noteId, timeoutMs, recordAbort) {
+  let timer;
+  const timedOut = new Promise((r) => { timer = setTimeout(() => r('timeout'), timeoutMs); });
+  try {
+    const result = await Promise.race([work(), timedOut]);
+    if (result === 'timeout') {
+      recordAbort(noteId, 'article-timeout');
+      return { timedOut: true };
+    }
+    return { timedOut: false, result };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 const ABORT_LEDGER = '.claude/state/note-update-aborted.json';
 const DRIVE_MANIFEST = '.claude/state/assets/drive-manifest.json';
 // 保存前に止まる中断（エディタの本文を汚さない）＝自動で再試行してよい。note-update-body もこの集合を使う。
@@ -33,6 +53,7 @@ export const BLOCKERS = {
   'trial-guard': { label: '会員特典マガジン内の無料記事（公開範囲の指定が要る）', action: '誰でも読めるなら frontmatter に memberTrial: bottom、全文を会員限定にするなら memberTrial: lock を書く' },
   'image-missing': { label: '本文の画像ファイルが手元に無い', action: '画像を記事の img/ に戻す（意図して外すなら本文から画像行を消す）' },
   'pdf-version': { label: '指定された配布PDFを確認できない', action: '生成設定とDrive台帳のSHA-256を照合し、pdf/ に指定版を復元する。記事直下の旧版は使わない' },
+  'asset-unverified': { label: '添付の版を手元・Drive台帳で照合できない（配置の差で、改訂とは限らない）', action: '配布 PDF を取り寄せた環境で check-note-republish --record-asset-parts を回して部品を記録する。改訂と分かるまで一括再公開の対象にしない' },
   boundary: { label: '有料境界の基準にする見出しが本文に無い', action: 'frontmatter の paidBoundary に境界の直後に来る H2 の先頭（正規表現）を書く' },
   meta: { label: '価格・有料/無料・有料境界の設定が変わった（note 側で直接変えられた場合を含む）', action: '原稿の価格を正として node scripts/note/note-article-price-sweep.mjs で note へ反映してから同期する' },
 };
@@ -87,7 +108,7 @@ function republishReport(root) {
 
 /**
  * 記事 1 本の状態。純関数（テストから直接呼ぶ）。
- * @param {{ bodyReason: string|null, assetDrift: boolean, tagDrift: boolean, titleDrift?: boolean, metaDrift: boolean, coverReason: string|null,
+ * @param {{ bodyReason: string|null, assetDrift: boolean, assetUnverified?: boolean, tagDrift: boolean, titleDrift?: boolean, metaDrift: boolean, coverReason: string|null,
  *           abort: {reason: string}|null, imageMissing: string[], pdfPending: boolean, pdfLocal: boolean, pdfVersionProblem?: boolean, retryBoundary?: boolean,
  *           memberTrial?: string|null, boundaryMissing?: boolean }} s
  * @returns {{ parts: string[], reasons: object, status: 'synced'|'ready'|'blocked', blocker: string|null, needsPdfPull: boolean }}
@@ -103,6 +124,8 @@ export function classifySync(s) {
   const parts = Object.keys(reasons);
   if (s.publicationHold) return { parts, reasons, status: 'blocked', blocker: 'approval', needsPdfPull: false };
   if (s.metaDrift) return { parts, reasons, status: 'blocked', blocker: 'meta', needsPdfPull: false };
+  // 添付の版を照合できない記事は、ほかに反映する部品が無い限り「反映済み」にも「反映待ち」にもせず止める
+  if (!parts.length && s.assetUnverified) return { parts, reasons, status: 'blocked', blocker: 'asset-unverified', needsPdfPull: false };
   if (!parts.length) return { parts, reasons, status: 'synced', blocker: null, needsPdfPull: false };
   // 会員特典の公開範囲は frontmatter の memberTrial を書けば解消する（中断台帳は次の成功で消える）
   const trialResolved = s.abort?.reason === 'trial-guard' && s.memberTrial;
@@ -136,6 +159,7 @@ export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } 
   for (const f of rep.unjudgedDriftFiles || []) bodySet.set(f, 'drift');
   for (const f of rep.unknownFiles || []) bodySet.set(f, 'unrecorded');
   const asset = new Set(rep.assetDriftFiles || []);
+  const assetUnverified = rep.assetUnverifiedLabels || {};
   const meta = new Set(rep.metaDriftFiles || []);
   const titleSet = new Set(rep.titleDriftFiles || []);
   // タグの drift は hashtags*.txt のパスで出る。記事パスへ引き直す（hashtags-II1.txt → article-II1.md）。
@@ -170,7 +194,7 @@ export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } 
     };
     const c = classifySync({
       publicationHold: String(a.data.publicationHold) === 'true',
-      bodyReason, assetDrift: asset.has(path), tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
+      bodyReason, assetDrift: asset.has(path), assetUnverified: path in assetUnverified, tagDrift: tagArticles.has(path), titleDrift: titleSet.has(path), metaDrift: meta.has(path), coverReason,
       abort: aborted.get(t.noteId) || null, imageMissing, // 原稿が PDF に触れていなくても、Drive に預けた配布 PDF があれば note に添付がある（2026-09-29 工事21 で実測）
       ...pdf,
       retryBoundary: path === retryBoundaryPath && a.notePricing === 'paid' && uniquePaidBoundary(a.body, a.paidBoundary),
@@ -181,6 +205,9 @@ export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } 
       exam: path.split('/')[2] || '', pricing: a.notePricing || (a.isPaid ? 'paid' : 'free'), images: a.imageCount,
       ...c, ...(c.needsPdfPull && pdf.pdfPullPath ? { pdfPullPath: pdf.pdfPullPath } : {}),
       abort: aborted.get(t.noteId) || null, imageMissing,
+      // 添付の差: revised＝実際に変わった／unverified＝照合できない（理由は照合できない添付の論理パス）
+      assetState: asset.has(path) ? 'revised' : path in assetUnverified ? 'unverified' : null,
+      ...(path in assetUnverified ? { assetUnverifiedFiles: assetUnverified[path] } : {}),
     });
   }
   return { items, counts: countPlan(items), design };
@@ -188,10 +215,12 @@ export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } 
 
 /** 状態・部品・止まっている理由ごとの件数。 */
 export function countPlan(items) {
-  const counts = { synced: 0, ready: 0, blocked: 0, pdfPull: 0, parts: { body: 0, cover: 0, tags: 0, title: 0 }, blockers: {} };
+  const counts = { synced: 0, ready: 0, blocked: 0, pdfPull: 0, assetRevised: 0, assetUnverified: 0, parts: { body: 0, cover: 0, tags: 0, title: 0 }, blockers: {} };
   for (const i of items) {
     counts[i.status]++;
     if (i.needsPdfPull) counts.pdfPull++;
+    if (i.assetState === 'revised') counts.assetRevised++;
+    if (i.assetState === 'unverified') counts.assetUnverified++;
     if (i.status !== 'synced') for (const p of i.parts) counts.parts[p]++;
     if (i.blocker) counts.blockers[i.blocker] = (counts.blockers[i.blocker] || 0) + 1;
   }

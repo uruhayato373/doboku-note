@@ -1,6 +1,7 @@
 "use client";
 
 import Script from "next/script";
+import { PREVIEW_HOST } from "@/lib/preview-host.mjs";
 
 export default function GoogleAnalytics() {
   // NEXT_PUBLIC_GA_ID: Google Analytics トラッキングID（GA4の測定ID）
@@ -20,10 +21,12 @@ export default function GoogleAnalytics() {
   }
 
   // 本番は SSR で gtag スクリプトを HTML に載せ、確実にロードさせる（初回 page_view を取りこぼさない）。
-  // pages.dev（Cloudflare プレビュー/本番直 URL）からの内部トラフィック混入は、
+  // 手元（localhost・E2E）とプレビュー（pages.dev）からの内部トラフィック混入は、
   // gtag('config') を hostname で条件分岐して除外する（config を送らなければ GA は活性化しない）。
   // 本番カスタムドメイン(doboku-note.com)・未知ホストは通す fail-open。SPA 遷移・クリックイベント側の
-  // pages.dev 除外は src/lib/gtag.ts のガードで担保する。
+  // 除外は src/lib/gtag.ts のガードで担保する。
+  // config に page_path を渡さない（DN-1472）。渡すと最初のページの値が訪問の最後まで残り、移動後の page_view と
+  // クリックが GA4 の pagePath で入口のページに付く。渡さなければ pagePath は送信時の URL から決まる。
   return (
     <>
       <Script
@@ -38,10 +41,8 @@ export default function GoogleAnalytics() {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            if (!location.hostname.endsWith('.pages.dev')) {
-              gtag('config', '${gaId}', {
-                page_path: window.location.pathname,
-              });
+            if (!${PREVIEW_HOST}.test(location.hostname)) {
+              gtag('config', '${gaId}');
             }
           `,
         }}

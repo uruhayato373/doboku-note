@@ -42,7 +42,7 @@ import { join } from "path";
 import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
 import { loadLocalEnv } from "../lib/local-env.mjs";
 import { resolveWindow } from "../lib/ga4-snapshot.mjs";
-import { ga4FromEnv, japanFilter, runReportAll, isLimited } from "../lib/ga4-client.mjs";
+import { ga4FromEnv, japanFilter, runReportAll, runPageReport, isLimited } from "../lib/ga4-client.mjs";
 import {
   buildKeyEventsByPageRequest,
   parseKeyEventsByPageRows,
@@ -70,6 +70,8 @@ const EVENT_NAMES = [
   "internal_nav_click",
   // 回遊カードの表示（2026-11-13・DN-1040）。--by-placement で写真（thumb-photo）と OGP（thumb-ogp）に分かれ、internal_nav_click と割ってクリック率を出す。
   "internal_nav_impression",
+  // 記事本文の文字リンクと、ラベルの無いカードのサイト内クリック（DN-1476）。--by-label で移動先、--by-placement で body-text / body-card。
+  "body_link_click",
   // キャリア hub / 診断ツールで読者が悩みを選んだイベント（2026-08-21 新設）。
   // これが無いと hub→柱 の遷移が測れず Phase 06 の評価が成立しない。
   "career_need_select",
@@ -173,7 +175,7 @@ async function fetchCtaClicks(client, propertyId, opts) {
   };
 
   // 全件ページング（旧 limit: 1000 固定は無言で打ち切っていた）
-  const report = await runReportAll(client, request);
+  const report = await (firstDim === "pagePath" ? runPageReport : runReportAll)(client, request);
   const rows = report.rows.map((row) => ({
     [rowKey]: row.dimensionValues?.[0]?.value || "",
     eventName: row.dimensionValues?.[1]?.value || "",
@@ -207,7 +209,7 @@ async function fetchKeyEventsByPage(client, propertyId, opts) {
     endDate,
     japanOnly: opts.japanOnly,
   });
-  const report = await runReportAll(client, request);
+  const report = await runPageReport(client, request);
   const rows = parseKeyEventsByPageRows(report.rows, report.metricHeaders);
   return {
     meta: {
@@ -230,7 +232,7 @@ async function fetchKeyEventsByPage(client, propertyId, opts) {
 async function mainKeyEvents(client, propertyId, opts, stamp) {
   const data = await fetchKeyEventsByPage(client, propertyId, opts);
   console.log(`\n期間: ${data.meta.startDate} 〜 ${data.meta.endDate}`);
-  console.log(`指標: ${data.meta.metrics.join(", ")}（pagePath 別）`);
+  console.log(`指標: ${data.meta.metrics.join(", ")}（ページ別）`);
   if (data.rows.length === 0) {
     // 取得は成功したのに 1 ページも返らない＝サイト全体 0 セッション。流入がある以上あり得ないので
     // 「計測 0」と扱わず、プロパティ ID・フィルタの異常として検査不成立にする（ファイルは書かない）。
@@ -255,8 +257,8 @@ async function mainKeyEvents(client, propertyId, opts, stamp) {
 async function mainAffiliateByPage(client, propertyId, opts, stamp) {
   const { startDate, endDate, windowKind } = resolveWindow(opts);
   const req = buildAffiliateByPageRequests({ propertyId, startDate, endDate, japanOnly: opts.japanOnly });
-  const clicks = await runReportAll(client, req.clicks);
-  const impressions = await runReportAll(client, req.impressions);
+  const clicks = await runPageReport(client, req.clicks);
+  const impressions = await runPageReport(client, req.impressions);
   const rows = parseAffiliateByPageRows(clicks.rows, impressions.rows);
   const data = {
     meta: {
@@ -268,6 +270,7 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
       propertyId,
       rowCount: clicks.rowCount + impressions.rowCount,
       truncated: clicks.truncated || impressions.truncated,
+      limited: isLimited(clicks.metadata) || isLimited(impressions.metadata),
     },
     rows,
   };
@@ -333,7 +336,7 @@ async function main() {
   const stamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
   if (opts.byExperiment) {
     const { startDate, endDate, windowKind } = resolveWindow(opts);
-    const response = await runReportAll(client, buildAffiliateExperimentRequest({ propertyId, startDate, endDate, japanOnly: opts.japanOnly }));
+    const response = await runPageReport(client, buildAffiliateExperimentRequest({ propertyId, startDate, endDate, japanOnly: opts.japanOnly }));
     const rows = parseAffiliateExperimentRows(response.rows);
     const data = { meta: { startDate, endDate, windowKind, japanOnly: opts.japanOnly, propertyId, rowCount: response.rowCount, truncated: response.truncated, limited: isLimited(response.metadata), status: rows.length ? "available" : "awaiting-data" }, rows, summary: summarizeAffiliateExperiment(rows) };
     const out = writeReport(".", "ga4.affiliate-experiment", data, { stamp });

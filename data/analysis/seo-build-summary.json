@@ -796,6 +796,42 @@
       "warningsByCode": {
         "jsonld_recommended_missing": 427
       }
+    },
+    {
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-16T21:59:19.959Z",
+      "sitemapUrls": 2470,
+      "checked": 2470,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T05:04:04.352Z",
+      "sitemapUrls": 2472,
+      "checked": 2472,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T00:57:10.445Z",
+      "sitemapUrls": 2556,
+      "checked": 2556,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
     }
   ]
 }

@@ -65,7 +65,7 @@ function CardHeader({ title, lead, eyebrow, titleAside, icon, serifTitle = false
       {eyebrow && <Eyebrow variant="plain" tone="accent" className="mb-1.5">{eyebrow}</Eyebrow>}
       <div className="flex items-baseline justify-between gap-3">
         <h2 className={`text-lg font-bold leading-tight text-(--ink)${serifTitle ? ' font-serif' : ''}`}>{title}</h2>
-        {titleAside && <span className="shrink-0 font-mono text-[11px] tabular-nums text-(--ink-muted)">{titleAside}</span>}
+        {titleAside && <span className="shrink-0 font-mono text-px-11 tabular-nums text-(--ink-muted)">{titleAside}</span>}
       </div>
       {lead && <p className="mt-1 text-sm text-(--ink-muted)">{lead}</p>}
     </div>

@@ -2233,7 +2233,7 @@
     ],
     "roadmap": [
       {
-        "label": "自分の仕事と根拠を見渡す",
+        "label": "土木公務員の実務テキストで仕事と根拠を見渡す",
         "summary": "仕事を「管理」と「事業」の二つに分け、国・都道府県・市町村の役割分担を押さえます。条文・通知・要綱の重さの違いも、ここで読み分けられるようにします。",
         "docs": [
           "civil-practice-municipal-civil-engineer-work",
@@ -2416,6 +2416,124 @@
     "featured": [
       "civil-construction-1-guide-public-servant",
       "civil-construction-1-public-servant-merit"
+    ]
+  },
+  {
+    "slug": "consultant-engineers",
+    "label": "建設コンサルタントの技術者",
+    "facet": "audience",
+    "status": "incubating",
+    "seoTitle": "建設コンサルタントの技術者の資格｜RCCM・技術士・総合技術監理部門で管理技術者へ進む道",
+    "description": "建設コンサルタントで調査・計画・設計に携わる技術者が、RCCM・技術士（建設部門）・総合技術監理部門のどれをどの順で取るかを、受験の条件と試験対策の記事から横断して読める地図です。",
+    "demandEvidence": "EXP-046（2026-11-15 開始）: 建設部門の選択科目マガジンと総監のコンサルのペルソナの論文マガジンが売れている（config/demand-map.json の consultant-engineer）。読み手がコンサルかどうかは購入者の記録に無く、仮説として育成中で測る。",
+    "introHeading": "建設コンサルタントの技術者は、この順番で資格を選ぶ",
+    "intro": [
+      "建設コンサルタントの業務では、設計業務などの管理技術者・照査技術者に求められる資格が発注の要件になることがあります。まず RCCM がどんな資格かを押さえ、技術士（建設部門）との違いから、自分がどちらを先に取るかを決めます。",
+      "RCCM は建設コンサルタント等の業務の実務経験で受験資格を数え、技術士は計画・設計・評価などの業務で数えます。要件の細かい点は年度ごとに変わるので、受験の手引や発注者の公告で個別に確かめてください。"
+    ],
+    "roadmap": [
+      {
+        "label": "資格の全体像をつかむ",
+        "summary": "RCCM の制度と日程を押さえ、技術士（建設部門）との違いと併願の順番を読みます。",
+        "docs": [
+          "rccm-guide-overview",
+          "rccm-guide-difference-pe"
+        ]
+      },
+      {
+        "label": "受験の条件と取る意味を確かめる",
+        "summary": "実務経験の数え方と申込の書類を確かめ、取ったあとに仕事がどう変わるかを実務の側から読みます。",
+        "docs": [
+          "rccm-guide-eligibility-application",
+          "rccm-guide-career-value"
+        ]
+      },
+      {
+        "label": "問題IIIの管理技術力に備える",
+        "summary": "2026 年度に公開されたテーマを、建設コンサルタント業務の課題として読み解きます。",
+        "docs": [
+          "rccm-guide-mondai3-themes-2026"
+        ]
+      },
+      {
+        "label": "総合技術監理部門の論文を読む",
+        "summary": "中堅建設コンサルタントの河川・砂防部門の立場で書いた、総合技術監理部門の記述式の模範論文です。",
+        "docs": [
+          "pe-comprehensive-management-pattern-essay-river-consultant"
+        ]
+      }
+    ],
+    "tags": [
+      "建設コンサル"
+    ],
+    "standardKeywords": [
+      "電子納品",
+      "設計業務"
+    ],
+    "featured": [
+      "rccm-guide-overview",
+      "rccm-guide-career-value",
+      "pe-comprehensive-management-pattern-essay-river-consultant"
+    ],
+    "products": [
+      "essay-river-consultant-magazine",
+      "essay-road-consultant-magazine",
+      "essay-steel-concrete-consultant-magazine",
+      "essay-geotechnical-consultant-magazine",
+      "essay-tunnel-consultant-magazine",
+      "essay-urban-consultant-magazine",
+      "essay-water-consultant-magazine"
+    ]
+  },
+  {
+    "slug": "pe-pay-raise",
+    "label": "技術士で給料を上げたい人",
+    "facet": "audience",
+    "status": "incubating",
+    "seoTitle": "技術士を取ると給料はどうなるか｜資格手当・就ける役・取る順番を建設コンサルと施工会社の立場で確かめる",
+    "description": "技術士（建設部門・総合技術監理部門）を取って給料や役割を変えたい建設コンサルタント・施工会社の技術者が、資格手当の効き方、管理技術者などの就ける役、1級土木・RCCM・技術士を取る順番を、記事から順に確かめられる地図です。",
+    "demandEvidence": "demand-map の raise-pay: GSC 2026-09-22〜10-19 で年収の語は 6 語・表示 28・クリック 0。直近の GSC 2026-11-17〜12-14（data/gsc/reports/2026-12-18.json の query）で「技術士」を含む年収・手当の語は「技術士 建設部門 年収」（表示 1・平均 11 位）と「技術士 水産部門 年収」（表示 1）の 2 語だけで、検索需要は小さい。需要は未確認の仮説として、育成中（noindex）で記事末からの回遊を測る。",
+    "introHeading": "技術士を取って給料を上げたいときは、この順番で確かめる",
+    "intro": [
+      "技術士を取っても、給料が自動で上がるわけではありません。効き方は、資格手当・担える役の広がり・転職での評価の三つに分かれ、額と効き方は会社と役割で変わります。まず、この三つがどう違うかを押さえます。",
+      "次に、自分の会社が技術士を生かせる仕事を持っているかを確かめます。管理技術者などの要件になる仕事があるか、経営事項審査で評価されるかで、同じ資格の効きが変わります。そのうえで、1級土木・RCCM・技術士のどれをどの順で取るかを決めます。受験の準備そのものは、資格のページで進めてください。"
+    ],
+    "roadmap": [
+      {
+        "label": "給料への効き方を知る",
+        "summary": "資格手当・担える役の広がり・転職での評価の三つの経路と、手当に一律の相場がない理由を読みます。",
+        "docs": [
+          "pe-construction-guide-career",
+          "civil-construction-1-guide-allowance"
+        ]
+      },
+      {
+        "label": "資格を生かせる会社かを確かめる",
+        "summary": "技術士が効くのは、管理技術者の要件や経営事項審査の評価につながる会社です。モデルケースと総監の価値から、自分の会社の立場を確かめます。",
+        "docs": [
+          "civil-construction-1-guide-career-cases",
+          "pe-comprehensive-management-private-engineer-comprehensive-merit"
+        ]
+      },
+      {
+        "label": "取る順番を決める",
+        "summary": "2級・1級・技術士の資格ラダーと、RCCMと技術士のどちらを先に取るかを読み、いまの実務に足りない権限から順番を決めます。",
+        "docs": [
+          "civil-construction-1-guide-career-path",
+          "rccm-guide-career-value"
+        ]
+      }
+    ],
+    "tags": [
+      "技術士で給料を上げる"
+    ],
+    "standardKeywords": [
+      "管理技術者"
+    ],
+    "featured": [
+      "pe-construction-guide-career",
+      "civil-construction-1-guide-career-cases",
+      "civil-construction-1-guide-career-path"
     ]
   }
 ]

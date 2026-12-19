@@ -98,11 +98,11 @@ function PersonaCardInner({ personaName, caption, isLink }: PersonaCardInnerProp
       </span>
       <div className="min-w-0 flex-1 leading-snug">
         <div
-          className={`text-[14px] font-bold text-ink-strong ${isLink ? "group-hover:underline" : ""}`}
+          className={`text-px-14 font-bold text-ink-strong ${isLink ? "group-hover:underline" : ""}`}
         >
           {personaName}
         </div>
-        <div className="mt-0.5 text-[12px] text-ink-body">{caption}</div>
+        <div className="mt-0.5 text-px-12 text-ink-body">{caption}</div>
       </div>
       {isLink && (
         <ArrowRight

@@ -2,13 +2,15 @@
 /**
  * backlog — タスクの判断・着手・終了・効果確認を同じ台帳で扱う。
  * npm run backlog -- status [--json] / show DN-#### / search 語句
+ * npm run backlog -- daily [--limit 2] [--json]: 今日着手する件を、担当・確認先・次の行動・停止条件つきで出す（読み取りだけ）。
+ *   0 = 選定できた（対象なしを含む）/ 2 = 台帳が読めず選定が成り立たない
  * 変更は既定で試行。--commit は file のみ origin/develop に起票し、他は手元の台帳を更新する。
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { datasetPath } from '../lib/datasets.mjs';
+import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as root, TODO_ROOT } from '../lib/repository-paths.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { listPlanUnits } from '../lib/plan-units.mjs';
@@ -17,15 +19,15 @@ import { CLAIMS_PATH, parsePrevention } from '../lib/todo-lifecycle.mjs';
 import { parseBacklog } from '../lib/backlog-lib.mjs';
 import { describePriority } from '../lib/backlog-priority.mjs';
 import { backlogStatus } from '../lib/backlog-status.mjs';
-import { transact } from '../lib/backlog-transaction.mjs';
+import { dailyPlan } from '../lib/backlog-daily.mjs';
+import { ledgerPaths, otherOwners, transact, validateLedger } from '../lib/backlog-transaction.mjs';
 
-const paths = { text: join(TODO_ROOT, 'backlog.md'), weekly: join(TODO_ROOT, 'weekly.md'),
-  monthly: join(TODO_ROOT, 'monthly.md'), claims: join(root, CLAIMS_PATH), dispatch: join(root, datasetPath('state.dispatch-log')) };
+const paths = ledgerPaths(root);
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim();
 const read = path => readFileSync(path, 'utf8');
 const print = data => console.log(JSON.stringify(data, null, 2));
 const options = Object.fromEntries(['owner','session','reason','note','verify','prevention','effect-due','wait','resume',
-  'into','tier','due','when','title','domain','category','kind','body'].map(k => [k, { type: 'string' }]));
+  'into','limit','tier','due','when','title','domain','category','kind','body'].map(k => [k, { type: 'string' }]));
 for (const key of ['commit','confirm-conditions','orphan','json']) options[key] = { type: 'boolean' };
 
 function status(s) {
@@ -44,11 +46,28 @@ function status(s) {
     '　期間内起票の実装率 ' + (f.completionRate == null ? '集計不可' : f.completionRate + '%'));
 }
 
-function validate() {
-  for (const check of ['backlog-schema','todo-claims','task-plan-links','dispatch-log']) {
-    execFileSync(process.execPath, ['scripts/checks/check-' + check + '.mjs'], { cwd: root, stdio: 'inherit' });
+function daily(p) {
+  const line = r => console.log(`${r.id}　[${r.lane}] ${r.title}${r.due ? '　' + r.due : ''}${r.priority ? '　' + describePriority(r.priority) : ''}`);
+  console.log(p.today + '　走査 カード' + p.scanned.cards + '・実験' + p.scanned.experiments + '　着手できる残り枠 ' + p.capacity +
+    '　対象 ' + Object.entries(p.counts).map(([k, n]) => k + n).join('・'));
+  console.log('■ 今日着手する ' + p.run.length + '件');
+  for (const r of p.run) {
+    line(r);
+    console.log('  担当 ' + r.owner + '　確認先 ' + r.where + '\n  次の行動 ' + r.next + '\n  停止条件 ' + r.stop);
   }
+  console.log('■ 続けて着手できる ' + p.next.length + '件（先頭5件）');
+  p.next.slice(0, 5).forEach(line);
+  console.log('■ 運営者の判断・ログイン待ちで確認日が来たもの ' + p.operator.length + '件');
+  for (const r of p.operator) { line(r); console.log('  ' + (r.lane === '再開確認' ? r.where : r.next)); }
+  for (const [label, rows] of [['直近に確認済みで日付が古いまま', p.stalled], ['確認日のない待ち', p.undated],
+    ['別の作業ツリーで担当中', p.claimed], ['次に確認日が来る待ち', p.nextChecks]]) {
+    console.log('■ ' + label + ' ' + rows.length + '件');
+    for (const r of rows) console.log([r.id, r.check ?? r.due, r.title ?? r.owner + ' ' + r.root].filter(Boolean).join('　'));
+  }
+  if (p.handled.length) console.log('今日すでに記録したため選ばない ' + p.handled.join(' '));
 }
+
+const validate = () => validateLedger(root);
 
 function main([op = 'status', ...args]) {
   if (op === 'file') {
@@ -56,15 +75,24 @@ function main([op = 'status', ...args]) {
     return;
   }
   if (op === '--help') {
-    console.log('status [--json] | show ID | search 語句 | file | claim release wait resume observe update merge drop done sweep reopen review');
+    console.log('status [--json] | daily [--limit 2] [--json] | show ID | search 語句 | file | claim release wait resume observe update merge drop done sweep reopen review');
     console.log('変更は ID --owner 担当 --session 識別子 を付ける。--commit で手元へ反映。file のみ origin/develop に起票。');
     console.log('詳細は .claude/knowledge/reference/todo-lifecycle.md');
     return;
   }
   const { values: a, positionals } = parseArgs({ args, options, allowPositionals: true });
   const [id] = positionals;
-  if (positionals.length !== (op === 'status' ? 0 : 1)) throw new Error('引数を確認してください。backlog --help');
+  if (positionals.length !== (['status','daily'].includes(op) ? 0 : 1)) throw new Error('引数を確認してください。backlog --help');
   const today = todayJst();
+  const common = git('rev-parse','--path-format=absolute','--git-common-dir');
+  if (op === 'daily') {
+    const limit = Number(a.limit ?? 2);
+    if (!Number.isInteger(limit) || limit < 1) throw new Error('--limit は1以上の整数');
+    const { experiments } = readDataset(root, 'business.experiments');
+    const plan = dailyPlan({ text: read(paths.text), entries: JSON.parse(read(paths.dispatch)).entries, experiments, today, limit,
+      claimed: otherOwners(root, common) });
+    return (a.json ? print : daily)(plan);
+  }
   if (['show','search','status'].includes(op)) {
     const text = read(paths.text);
     const { entries } = JSON.parse(read(paths.dispatch));
@@ -87,7 +115,6 @@ function main([op = 'status', ...args]) {
     pathExists: p => existsSync(join(root, p)),
   });
   if (prevention && !prevention.ok) throw new Error(prevention.error);
-  const common = git('rev-parse','--path-format=absolute','--git-common-dir');
   const result = transact({ root, paths, common, validate }, op, id, {
     ...a, prevention, today, plan: plan?.path, confirmed: a['confirm-conditions'], effectDue: a['effect-due'],
     commitSha: git('rev-parse','--short=12','HEAD'), branch: git('branch','--show-current'),
@@ -96,4 +123,4 @@ function main([op = 'status', ...args]) {
 }
 
 try { main(process.argv.slice(2)); }
-catch (error) { console.error(error.message); process.exitCode = 1; }
+catch (error) { console.error(error.message); process.exitCode = process.argv[2] === 'daily' ? 2 : 1; }

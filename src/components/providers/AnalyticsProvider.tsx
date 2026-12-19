@@ -1,9 +1,10 @@
 "use client";
 
-import { usePathname, useSearchParams } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect } from "react";
 import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
+import { BODY_LINK_CLICK_EVENT, bodyLinkOf } from "@/lib/body-link.mjs";
 import { noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
 import {
   PRODUCT_CLICK_EVENT,
@@ -19,6 +20,14 @@ const PRODUCT_LINK_SELECTOR = ["note.com/", "coconala.com/", "amazon.co.jp/", "p
   .map((host) => `a[href*="${host}"]`)
   .join(", ");
 
+// 記事とASPの対応は、その時点の実リンクで記録する。現在の配置から過去分を推測しない。
+function affiliateParams(root: HTMLElement) {
+  const link = root instanceof HTMLAnchorElement ? root : root.querySelector<HTMLAnchorElement>("a[href]");
+  const ref = link && productReferralOf(link.href);
+  if (!ref || (ref.destination !== "a8" && ref.destination !== "moshimo")) return {};
+  return { product_destination: ref.destination, product_id: ref.productId };
+}
+
 /** EXP-053: 本文中の note 案内の案（image / text）。案の枠（data-note-body-arm）の中の note CTA だけ。見えている案が割り当て */
 const noteBodyArmOf = (el: Element) => el.closest<HTMLElement>("[data-note-body-arm]")?.dataset.noteBodyArm;
 
@@ -33,25 +42,12 @@ function experimentContext(el: HTMLElement): { variant: string; program: string 
 
 /**
  * Analytics tracker — standalone component (does NOT wrap children).
- * Must be inside a <Suspense> boundary because useSearchParams() triggers
- * BAILOUT_TO_CLIENT_SIDE_RENDERING for all wrapped children.
  */
 export default function AnalyticsProvider() {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
-  const isInitialPageView = useRef(true);
 
-  useEffect(() => {
-    // GoogleAnalytics の gtag('config') が初回 page_view を送るため、ここでは
-    // App Router のクライアント遷移だけを送る。初回まで送ると二重計上になる。
-    if (isInitialPageView.current) {
-      isInitialPageView.current = false;
-      return;
-    }
-    const query = searchParams.toString();
-    const url = query ? `${pathname}?${query}` : pathname;
-    gtag.pageview(url);
-  }, [pathname, searchParams]);
+  // ページの移動（App Router のクライアント遷移）の page_view は GA4 の拡張計測が URL の変化から送る。
+  // ここから送ると二重に数える（DN-1472 で実測）。
 
   // 収益 CTA（note 有料マガジン / アフィリエイト）・note 無料記事への送客・サイト内回遊ナビの
   // クリックを 1 つのデリゲートリスナーで計測する。各コンポーネントを client 化せず、
@@ -98,7 +94,12 @@ export default function AnalyticsProvider() {
       if (!anchor) return;
       const el = start?.closest?.("[data-cta]") as HTMLElement | null;
       const kind = el?.dataset.cta;
-      if (!el || !kind) return;
+      if (!el || !kind) {
+        // どの面にも属さない記事本文のサイト内リンク（DN-1476）。internal_nav_click に混ぜると回遊の実験の前後比較が崩れるので分ける。
+        const link = bodyLinkOf(anchor, window.location);
+        if (link) gtag.event({ action: BODY_LINK_CLICK_EVENT, category: "body-link", label: link.path, params: { cta_placement: link.placement } });
+        return;
+      }
       const action = ACTION[kind];
       const category = CATEGORY[kind];
       if (!action || !category) return;
@@ -110,6 +111,7 @@ export default function AnalyticsProvider() {
         label: anchor.dataset.ctaLabel || el.dataset.ctaLabel || anchor.getAttribute("href") || "(unknown)",
         params: {
           // 回遊カードは、写真サムネイルか OGP の縮小かをカード（<a data-thumb>）が持つ（DN-1040）。面の placement が無ければそれを使う
+          ...(kind === "affiliate" ? affiliateParams(anchor) : {}),
           cta_placement: el.dataset.ctaPlacement || (kind === "nav" && anchor.dataset.thumb ? `thumb-${anchor.dataset.thumb}` : kind === "nav" ? "text" : "(unknown)"),
         },
       });
@@ -203,6 +205,7 @@ export default function AnalyticsProvider() {
             category: event.category,
             label: el.dataset.ctaLabel || "(unknown)",
             params: {
+              ...(kind === "affiliate" ? affiliateParams(el) : {}),
               cta_placement: el.dataset.ctaPlacement || "(unknown)",
             },
           });

@@ -1,0 +1,64 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="事業費を、測量設計の業務、工事、用地の取得、建物の移転補償、事務費の五つに分けた分解図。各費用に契約の種類と節の区分を添える。工事は請負で節14、用地は売買で節16、補償は節21。測量設計の業務と事務費の節は団体の予算科目表で確かめる。">
+  <!-- 自作の例。架空の市道拡幅事業の費用を、契約の種類と節に分ける。節の名称は地方自治法施行規則 別記（令和8年10月1日施行の版）。 -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #555; }
+      .t { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .k { font-size: 12px; fill: #222; }
+      .b-b { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .b-w { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .b-g { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .l { stroke: #8a8a8a; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+  <text x="20" y="30">自作の例（架空の市道拡幅）</text>
+  <text class="t" x="92" y="52">費用</text>
+  <text class="t" x="198" y="52">契約の種類</text>
+  <text class="t" x="280" y="52">節の区分</text>
+  <rect class="b-g" x="10" y="230" width="60" height="60"/>
+  <text class="t" x="40" y="256" text-anchor="middle">事業費</text>
+  <text class="k" x="40" y="274" text-anchor="middle">一式</text>
+  <path class="l" d="M70,260H80M80,100V420M80,100H92M80,180H92M80,260H92M80,340H92M80,420H92"/>
+  <rect class="b-g" x="92" y="70" width="98" height="60"/>
+  <text class="k" x="141" y="96" text-anchor="middle">測量・設計</text>
+  <text class="k" x="141" y="114" text-anchor="middle">の業務</text>
+  <rect class="b-w" x="198" y="70" width="74" height="60"/>
+  <text class="k" x="235" y="96" text-anchor="middle">請負か</text>
+  <text class="k" x="235" y="114" text-anchor="middle">委任</text>
+  <rect class="b-w" x="280" y="70" width="86" height="60"/>
+  <text class="k" x="323" y="96" text-anchor="middle">団体の</text>
+  <text class="k" x="323" y="114" text-anchor="middle">予算科目表</text>
+  <rect class="b-g" x="92" y="150" width="98" height="60"/>
+  <text class="k" x="141" y="184" text-anchor="middle">工事</text>
+  <rect class="b-b" x="198" y="150" width="74" height="60"/>
+  <text class="k" x="235" y="184" text-anchor="middle">請負</text>
+  <rect class="b-b" x="280" y="150" width="86" height="60"/>
+  <text class="t" x="323" y="176" text-anchor="middle">節14</text>
+  <text class="k" x="323" y="194" text-anchor="middle">工事請負費</text>
+  <rect class="b-g" x="92" y="230" width="98" height="60"/>
+  <text class="k" x="141" y="264" text-anchor="middle">用地の取得</text>
+  <rect class="b-b" x="198" y="230" width="74" height="60"/>
+  <text class="k" x="235" y="264" text-anchor="middle">売買</text>
+  <rect class="b-b" x="280" y="230" width="86" height="60"/>
+  <text class="t" x="323" y="256" text-anchor="middle">節16</text>
+  <text class="k" x="323" y="274" text-anchor="middle">公有財産購入費</text>
+  <rect class="b-g" x="92" y="310" width="98" height="60"/>
+  <text class="k" x="141" y="336" text-anchor="middle">建物の</text>
+  <text class="k" x="141" y="354" text-anchor="middle">移転補償</text>
+  <rect class="b-b" x="198" y="310" width="74" height="60"/>
+  <text class="k" x="235" y="344" text-anchor="middle">補償</text>
+  <rect class="b-b" x="280" y="310" width="86" height="60"/>
+  <text class="t" x="323" y="336" text-anchor="middle">節21</text>
+  <text class="k" x="323" y="354" text-anchor="middle">補償金</text>
+  <rect class="b-g" x="92" y="390" width="98" height="60"/>
+  <text class="k" x="141" y="424" text-anchor="middle">事務費</text>
+  <rect class="b-w" x="198" y="390" width="74" height="60"/>
+  <text class="k" x="235" y="424" text-anchor="middle">契約は様々</text>
+  <rect class="b-w" x="280" y="390" width="86" height="60"/>
+  <text class="k" x="323" y="416" text-anchor="middle">団体の</text>
+  <text class="k" x="323" y="434" text-anchor="middle">予算科目表</text>
+  <rect class="b-b" x="20" y="458" width="14" height="14"/>
+  <text x="40" y="469">別記の説明欄で確かめられる節</text>
+  <rect class="b-w" x="20" y="476" width="14" height="14"/>
+  <text x="40" y="487">団体の予算科目表で確かめる点</text>
+</svg>

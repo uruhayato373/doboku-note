@@ -32,13 +32,13 @@ export default function StandardSectionIndex({
                 <span className="min-w-0 flex-1">
                   <span className="block font-bold text-(--ink)">{section.headingText}</span>
                   {section.articles.length > 0 && (
-                    <span className="mt-1 block font-mono text-[11px] text-(--ink-muted)">{section.articles.length}条</span>
+                    <span className="mt-1 block font-mono text-px-11 text-(--ink-muted)">{section.articles.length}条</span>
                   )}
                 </span>
-                <Arrow className="font-mono text-[11px] text-(--ink-muted)" />
+                <Arrow className="font-mono text-px-11 text-(--ink-muted)" />
               </Link>
               {section.articles.length > 0 && (
-                <ul className="flex flex-wrap gap-x-4 gap-y-1 border-t border-(--rule-soft) px-4 py-3 text-[13px] leading-[1.7]">
+                <ul className="flex flex-wrap gap-x-4 gap-y-1 border-t border-(--rule-soft) px-4 py-3 text-px-13 leading-[1.7]">
                   {section.articles.map((article) => (
                     <li key={article.number}>
                       <Link

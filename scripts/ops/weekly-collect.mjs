@@ -26,13 +26,15 @@
  *   node scripts/ops/weekly-collect.mjs --verify-last [--json]   # 段ごとの最新の結果（取り直しを含む）が合格か・期限内か（週次レビュー）
  *   node scripts/ops/weekly-collect.mjs --verify-last --alive    # 直近の pre と post が期限内に回ったかだけ（日次の ops の死活・DN-0847）
  *   node scripts/ops/weekly-collect.mjs --resume-plan            # いま回す範囲を 1 語で出す（all | post | none。weekly-review.sh が読む）
+ *   pre の結果を push 後、記事別広告の点検を最大1件起票する（--only と --no-push は対象外）。
  *   --no-push  commit まで
  * --only の取り直しで段ごとの最新がすべて合格になったら、Issue（channel weekly-collect）を自動で閉じる。
  * exit: 0 = 合格（全段が ok・warn・skipped、書き戻しに問題なし）/ 1 = どこかの段が失敗・書き戻しの問題・期限切れ / 2 = 使い方の誤り
  * ---------------------------------------------------------------------------
  */
 import { spawn, spawnSync } from 'node:child_process';
-import { hostname } from 'node:os';
+import { existsSync } from 'node:fs';
+import { homedir, hostname } from 'node:os';
 
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { dirname, join } from 'node:path';
@@ -322,7 +324,7 @@ async function main() {
   // 収集スクリプト（weekly-review.sh）が、いま回す範囲を決めるのに読む（all | post | none の 1 語だけを出す）
   if (args.resumePlan) { console.log(resumePlan({ today: todayJst(), now: Date.now(), runs: readRuns().runs })); return; }
   const kdp = kdpMonthsDue();
-  const stages = buildStages({ kdpMonths: kdp.months, competitorScans: competitorScans(), noteAuditLastAt: noteAuditLastAt(), noteTrafficMonthFetchedAt: noteTrafficMonthFetchedAt() });
+  const stages = buildStages({ kdpMonths: kdp.months, competitorScans: competitorScans(), noteAuditLastAt: noteAuditLastAt(), noteTrafficMonthFetchedAt: noteTrafficMonthFetchedAt(), xCliAvailable: existsSync(join(homedir(), '.local/bin/twitter')) });
   if (args.plan) {
     const view = stages.map((s) => ({ id: s.id, phase: s.phase, title: s.title, skip: s.skip ?? null, commands: s.commands.map((c) => c.argv.join(' ')), verify: (s.verify ?? []).map((id) => ({ id, command: verifyCommand(id).argv.join(' ') + (s.verifyIfNewRun?.[id] ? '（この回に run が増えたときだけ）' : '') })) }));
     if (args.json) console.log(JSON.stringify({ stages: view, kdpProblem: kdp.problem ?? null }, null, 2));
@@ -366,6 +368,12 @@ async function main() {
   if (final.problem) { run.commit.problem = [run.commit.problem, final.problem].filter(Boolean).join(' / '); }
 
   console.log(`${TAG} ${run.phase} の結果:`);
+  // A8 の当回の状態が確定し、収集の push が済んでから。部分取得でも表示とクリックは判定できる。
+  if (run.phase === 'pre' && !args.noPush && !run.commit.problem && !run.leftover.length) {
+    const job = spawnSync(process.execPath, ['--import', 'tsx', 'scripts/ops/affiliate-priority.mjs', '--commit'],
+      { cwd: REPO_ROOT, stdio: 'inherit', timeout: 300_000 });
+    if (job.status !== 0) run.commit.problem = '記事別広告の分析・起票に失敗。npm run affiliate:priority で再確認';
+  }
   printRun(run);
   const passed = runPassed(run);
   console.log(passed ? `${TAG} ✓ 合格` : `${TAG} ✗ 不合格`);

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="根固工の確認の流れ。横断図で幅を数え、計算書で重量を数え、割付図で隙間を数え、足りなければ設計者へ戻す四段階。">
+<!-- authored 2026-12-18 doboku-note 自作。根固工を図書から確かめる順序（幅・重量・隙間）と、設計者へ戻す条件 -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="20" y="24" width="360" height="82" rx="8"/>
+  <text class="t12 b c" x="200" y="48">1　横断図で幅を数える</text>
+  <text class="t12 c" x="200" y="68">平坦幅 ＋ 斜面長 と 敷設済みの幅</text>
+  <text class="m c" x="200" y="88">敷設高を変えた箇所は、必ず計算し直す</text>
+  <path class="dim" d="M200,108V128" marker-end="url(#a)"/>
+  <rect class="brand" x="20" y="130" width="360" height="82" rx="8"/>
+  <text class="t12 b c" x="200" y="154">2　計算書で重量を数える</text>
+  <text class="t12 c" x="200" y="174">流速・密度・係数と、選んだブロックの重さ</text>
+  <text class="m c" x="200" y="194">流速は6乗で効く。密度の根拠も見る</text>
+  <path class="dim" d="M200,214V234" marker-end="url(#a)"/>
+  <rect class="brand" x="20" y="236" width="360" height="82" rx="8"/>
+  <text class="t12 b c" x="200" y="260">3　割付図で隙間を数える</text>
+  <text class="t12 c" x="200" y="280">護岸前面から最初のブロックまでの最大寸法</text>
+  <text class="m c" x="200" y="300">隙間があれば、間詰工の材料まで読む</text>
+  <path class="dim" d="M200,320V340" marker-end="url(#a)"/>
+  <rect class="warn" x="20" y="342" width="360" height="98" rx="8"/>
+  <text class="t12 b c" x="200" y="366">4　足りなければ設計者へ戻す</text>
+  <text class="t12 c" x="200" y="386">幅・重量・間詰工のどれかが足りない</text>
+  <text class="t12 c" x="200" y="406">図面どおりに置けない</text>
+  <text class="m c" x="200" y="426">受注者は着工前に、監督職員へ資料を添えて確認する</text>
+  <text class="m c" x="200" y="472">青は図から数える箇所、黄は設計者への確認が要る箇所</text>
+</svg>
