@@ -150,7 +150,8 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `rating` | 出品者→購入者の評価を送ったら記録 `{ providerRatedAt, stars{overall,demand,communication,schedule}, commentChars, comment, dueAt, verified }`。公開・取消不可なので**送った文面そのもの**を残す |
 | `memo` | 任意。**個人情報・原稿本文は書かない** |
 
-> **記録しないもの**: 購入者名・購入者 ID・提出原稿・トークルーム本文（privacyNote）。事例化は匿名化して
+> **購入者はユーザー ID だけ記録する**（`buyerId`・coconala.com/users/<ID> の数字・2026-12-19 運営者の判断）。`coconala-orders` が一覧の行のリンクから取る。
+> **記録しないもの**: 購入者名（orders.json には書かない）・提出原稿・トークルーム本文（privacyNote）。事例化は匿名化して
 > `content/note/1級・2級土木/メンバーシップ/添削事例アーカイブ/` へ（1対多の資産化）。
 
 > [!note] 見積り（カスタム提案）受注の記録（2026-08-06 初発生）
@@ -426,6 +427,7 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 | 欄 | 内容 |
 |---|---|
 | `buyer` / `talkrooms` / `dmIds` | ココナラの表示名・トークルーム ID（古い順）・DM の ID |
+| `coconalaUserId` / `noteBuyerId` | ココナラのユーザー ID（orders.json の `buyerId`）／同じ人の note の ID（`data/note/sales.json` の `buyerId`）。note の ID は本人の申告か運営者の確認で同一と決めたときだけ書く |
 | `goal` / `profile` | 受験予定年度と部門・本人が述べた事実だけ（実名・メール・答案本文は書かない） |
 | `assessments` | 日付・talkroom・何を判定したか・結果（例: 枚ごとの判定 B/C/B/C/B） |
 | `subscription` | いま有効な定期（商品・開始日・終了日＝トークルームのクローズ日・枠 `quota`）。終了日が未確認なら `null`（検査が警告） |
@@ -466,7 +468,7 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 2. **外部誘導禁止（ココナラ規約）** — ココナラ向け文面に note・doboku-note.com の URL を書かない。導線は逆向き（サイト/note → ココナラ）のみ。**出品文面・トークルーム・納品PDF だけでなく「ブログ」にも及ぶ**（ブログ投稿エディタが「外部サービスのリンクを記載する行為」を禁止と明示・§9.1）＝ブログを自サイト集客に使う設計は成立しない
 3. **出品・修正は自動化・返信送信は運営者** — 出品・内容修正・価格反映は `/coconala-publish`（account assert＋draft-first＋`--commit` gate）で行う。一方**トークルームの返信送信・購入者対応は運営者（人間）**。「（購入者へ）送信した」と報告しない。バリデーションエラー時は「公開した」と言わない
 4. **価格の直書き禁止** — 真実源はカタログ。文面に価格を出すならカタログから転記し、改定はカタログ→キットの順で同一 commit
-5. **個人情報の非コミット** — 提出原稿・購入者名をリポジトリに置かない
+5. **個人情報の非コミット** — 提出原稿・購入者の実名をリポジトリに置かない（購入者はユーザー ID で記録する。表示名は buyers.json だけ）
 6. **AI 下書き注記の残存禁止** — 添削下書きの注記が残った文面を納品しない
 7. **合格保証表現の禁止** — 改善効果の表現まで
 
