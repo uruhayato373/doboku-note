@@ -369,10 +369,6 @@
 
 ## 🟡 中 — 重要度が中くらい
 
-### [DN-1500] login-check の Instagram 入り直し案内が auth:login で通らない
-タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-19]
-
-login-check.md は NG instagram に npm run auth:login -- --service instagram を案内するが、instagram は playwright-auth-profiles.json に未登録で AUTH_UNKNOWN_SERVICE になる（2026-12-19 確認）。案内を実態に合わせるか、登録の要否を決める。
 
 
 ### [DN-1499] 「1級と2級 土木施工管理技士はどちらを受けるべきか」の転職広告を点検する（表示あり・クリックなし）

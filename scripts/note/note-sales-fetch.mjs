@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run note-sales-fetch — note 売上履歴を read-only 取得→検算OKでdata/note/sales.jsonの当月を差し替え（--month YYYY-MM --commit・ログイン要・DN-0018）。パスワード再確認は資格情報 `doboku-note-auth-note`（CI は Secrets）で 1 回だけ自動で通す。`--no-auto-reauth` で人が通す。失敗印 `metadata/note.reauth-failed` は確認後に人が消す。前月の売上は note が翌月 2 日に確定するまで集計中で、その間は exit 8（PENDING・書き込みなし）
+// npm run note-sales-fetch — note 売上履歴（購入者の ID を含む）を read-only 取得→検算OKでdata/note/sales.jsonの当月を差し替え（--month YYYY-MM --commit・ログイン要・DN-0018）。パスワード再確認は資格情報 `doboku-note-auth-note`（CI は Secrets）で 1 回だけ自動で通す。`--no-auto-reauth` で人が通す。失敗印 `metadata/note.reauth-failed` は確認後に人が消す。前月の売上は note が翌月 2 日に確定するまで集計中で、その間は exit 8（PENDING・書き込みなし）
 
 import { resolveProfileDir } from '../lib/playwright-auth-profile.mjs';
 /**
@@ -61,6 +61,7 @@ import { jstMonth, todayJst } from '../lib/jst-date.mjs';
 import { writeDataset } from '../lib/dataset-write.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { attachNoteBuyers, fetchNoteBuyersInPage, toNoteBuyerRows } from '../lib/note-buyers.mjs';
 
 const PROFILE = resolveProfileDir('note', { cwd: ROOT, repoRoot: ROOT });
 const SALES_LOG = join(ROOT, datasetPath('note.sales'));
@@ -218,6 +219,12 @@ try {
   // 明細 0 行は、売上管理の総額を読んでから止めるか決める（販売の無い月は正常・DN-1355）
   console.log(`[3] 明細 ${rawRows.length} 件を抽出`);
 
+  // 購入者の ID（note.com/<ID>）は販売履歴ページが読む API から取る（2026-12-19・ID だけ残す・scripts/lib/note-buyers.mjs）。
+  // 読めなくても販売の記録は止めない（buyerId が付かない行は欠測として件数を出す）
+  const buyerApi = await evaluateStable(page, fetchNoteBuyersInPage, `${YEAR}${MONTH}`).catch((e) => ({ ok: false, error: e.message }));
+  const buyerRows = buyerApi.ok ? toNoteBuyerRows(buyerApi) : [];
+  console.log(`[3b] 購入者の API ${buyerApi.ok ? `${buyerRows.length} 件` : `取得失敗（${buyerApi.error ?? 'API が ok を返さない'}）・buyerId は付けない`}`);
+
   // 3. 売上管理（月次総額）
   await page.goto('https://note.com/sitesettings/salesmanage', { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(2000);
@@ -267,6 +274,10 @@ try {
     // 販売履歴の表示は「記事購入・<題名>」「マガジン・<題名>」「メンバーシップ・<プラン>」。ログの title は題名だけ
     entries.push({ date: dateIso, productId: canonicalizeProductId(resolved.productId), title: cleanTitle, type: resolved.type, price });
   }
+
+  const withBuyers = attachNoteBuyers(entries, buyerRows);
+  entries.splice(0, entries.length, ...withBuyers.entries);
+  console.log(`[4b] 購入者の ID: ${withBuyers.matched}/${entries.length} 件に付けた（付かない ${withBuyers.unmatchedEntries} 件・API の余り ${withBuyers.unusedRows} 件）`);
 
   const check = reconcileTotal(entries, dashboardTotal);
   console.log(`[5] 検算: 明細合計 ¥${check.computed.toLocaleString()} / 表示総額 ¥${check.expected.toLocaleString()}（差 ${check.diff}）`);
@@ -323,7 +334,7 @@ try {
   // 5. 差し替え（追記ではない）
   const kept = (log.sales || []).filter((s) => !String(s.date || '').startsWith(MONTH_ARG));
   const removed = (log.sales || []).length - kept.length;
-  log.sales = [...kept, ...entries.map(({ date, productId, title, type, price }) => ({ date, productId, title, type, price }))];
+  log.sales = [...kept, ...entries.map(({ date, productId, title, type, price, buyerId, receipt }) => ({ date, productId, title, type, price, ...(buyerId ? { buyerId } : {}), ...(receipt ? { receipt } : {}) }))];
   log.updatedAt = todayJst(now);
   // 月ごとの取得記録。finalized=true は note の確定日（翌月 2 日）以降に月次表示と検算一致したもの。
   // 事業レビュー・実験計測はこれが true の月だけを確定値として扱う（確定前の値を完了と呼ばない）

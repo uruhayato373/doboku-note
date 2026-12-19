@@ -16331,6 +16331,21 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1500",
+      "at": "2026-12-19",
+      "task": "login-check の Instagram 入り直し案内が auth:login で通らない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-19",
+      "executor": "claude",
+      "session": "daily-2026-12-19",
+      "outcome": "dropped",
+      "note": "最新の develop では instagram は点検対象外（#1998 で台帳から外し Muse 経由へ）。NG は古い checkout の点検が原因で不具合ではない",
+      "verification": null,
+      "commit": "0610079c68e5",
+      "reopenWhen": "Instagram を Web ログインで扱う運用に戻すとき（確認 2027-01-19）"
     }
   ]
 }
