@@ -30,14 +30,16 @@ note 有料記事・マガジンの販売履歴を一元管理する運用手順
   "updatedAt": "2026-06-17",
   "currency": "JPY",
   "source": "note クリエイターダッシュボード「販売履歴」の手動転記",
-  "privacyNote": "購入者名・ハンドルはプライバシー保護のため記録しない",
+  "privacyNote": "購入者は ID（note.com/<ID>）だけ記録する。ニックネームは残さない",
   "sales": [
     {
       "date": "2026-06-17",
       "productId": "essay-complete-pack",
       "title": "総監記述式 完全パック",
       "type": "magazine",
-      "price": 7980
+      "price": 7980,
+      "buyerId": "yumebig",
+      "receipt": "0123456789abcdef0123456789abcdef"
     }
   ]
 }
@@ -293,9 +295,11 @@ KENP既読ページは共有口座全体値でサイト帰属できないため�
 
 ## プライバシーポリシー
 
-- **購入者名・ハンドルは記録しない**
-- 売上分析には `date / productId / price` で十分
-- 個人を特定できる情報は data/note/sales.json に含めない
+- **購入者は ID だけ記録する**（2026-12-19 運営者の判断）。`buyerId` は note.com/<ID> の英数字、ゲストの購入は `guest`。ココナラの相手が note で何を買ったかを台帳から引けなかったため足した
+- **ニックネームは残さない**。本名をニックネームにしている購入者がいて、リポジトリは公開のため。名前が要るときは note の販売履歴で ID から引く
+- `receipt` は note の領収番号（取引の一意キー）。`buyerId` を付け直すときの突き合わせに使う
+- 取得は `note-sales-fetch` が販売履歴ページの API（`/api/v1/stats/purchasers`・メンバーシップは `/api/v3/sales/subscription_history`）から行い、日付・価格・題名で明細に当てる（`scripts/lib/note-buyers.mjs`）。当てられない行は `buyerId` を付けず欠測のまま残す
+- ココナラの購入者と同じ人だと分かったら（本人の申告か運営者の確認）、`data/coconala/buyers.json` の `noteBuyerId` に書く。名前が似ているだけでは書かない
 
 ---
 
