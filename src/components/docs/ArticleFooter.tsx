@@ -31,6 +31,8 @@ import LawStandards from '@/components/laws/LawStandards';
 import NextStepNav from '@/components/ui/NextStepNav/NextStepNav';
 import AuthorCard from '@/components/ui/AuthorCard/AuthorCard';
 import RelatedTools from '@/components/ui/RelatedTools';
+import { getRelatedTools } from '@/lib/tools';
+import AdSlot from '@/components/ads/AdSlot';
 import QualificationBridge from '@/components/ui/QualificationBridge/QualificationBridge';
 import { shouldShowQualificationBridge } from '@/config/qualification-bridge';
 import ExamStepBridge from '@/components/ui/ExamStepBridge/ExamStepBridge';
@@ -104,6 +106,11 @@ export default function ArticleFooter({
   // pixelSrc は DocPage が渡すときだけ付ける（本文に転職広告が無いページで唯一の発火源＝1 ページ 1 ピクセル）。
   // キャリア記事の記事末は内部導線（CareerNextStepNav）に置き換える（2026-08-21・記事末 975 表示 0 クリック）。
   const isCareer = isCareerDoc(meta);
+  const tools = !isCareer && category ? getRelatedTools(category, slugStr) : [];
+  const adAfterTools = category === 'civil-practice' && tools.length > 0;
+  const multiplex = (
+    <div className="mt-10 max-zenn-sp:px-(--article-gutter-sp)"><AdSlot slot="endMultiplex" className={CTA_STACK_CLASS} /></div>
+  );
   const examStep = resolveExamStepBridge(category, docGroup, slugStr);
   const examTopic = category === 'civil-practice' ? resolveExamTopicQuestion(slugStr) : null;
   // 記事末の回遊（content-taxonomy.md §6-3）。法令 → テーマ → 関連記事の順に出し、先に出した記事は後ろから外す
@@ -151,10 +158,11 @@ export default function ArticleFooter({
           <LawStandards doc={meta} />
         </div>
       )}
-      {!isCareer && category && <RelatedTools category={category} slug={slugStr} />}
+      <RelatedTools tools={tools} />
+      {adAfterTools && multiplex}
       {/* 実務記事: 業務経験 → 資格の橋渡し（非受験層の入口・本文には試験文脈を入れない）。どちらも実務記事にだけ出る。
           2026-11-26: 参考資料・根拠法令・転職バナーの下（本文の終わりから約 1,100px）にあり、表示がセッションの 4 分の 1（1,099 / 4,355）
-          だったので、前後の記事・関連ツールのすぐ下へ上げた。 */}
+          だったので、前後の記事・関連ツールに続く位置へ上げた。 */}
       {shouldShowQualificationBridge(category, slugStr) && (
         <div className="mt-8">
           <QualificationBridge placement="practice-footer" audience={meta.tags?.includes('地方公共団体') ? 'municipal' : undefined} />
@@ -351,6 +359,7 @@ export default function ArticleFooter({
 
       {/* 執筆者・最終更新日（全記事共通・E-A-T 強化） */}
       <AuthorCard {...authorDates} />
+      {!adAfterTools && multiplex}
     </>
   );
 }

@@ -55,8 +55,6 @@ import { planArticleCtas } from '@/lib/article-cta-plan';
 import { remarkArticleBanners } from '@/lib/article-inline-slots.mjs';
 import { ArticleBanner, articleImagePlacements, articlePixelCandidates } from '@/components/ui/ArticleAffiliateBanners/ArticleAffiliateBanners';
 import ArticleAffiliatePixels from './ArticleAffiliatePixels';
-import AdSlot from '@/components/ads/AdSlot';
-import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 import { affiliateSlotPreview } from '@/lib/affiliate-slot-preview.mjs';
 import type React from 'react';
 import { getPublicDocPath } from '@/lib/content-routes';
@@ -414,7 +412,6 @@ export async function renderDocPage(slugStr: string) {
               hasCategoryNavCard={hasCategoryNavCard}
               authorDates={authorDates}
             />
-            <div className="mt-10 max-zenn-sp:px-(--article-gutter-sp)"><AdSlot slot="endMultiplex" className={CTA_STACK_CLASS} /></div>
         </TwoColumnShell>
     </PageShell>
   );
