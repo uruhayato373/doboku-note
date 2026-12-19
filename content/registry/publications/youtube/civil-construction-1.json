@@ -830,7 +830,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryuui-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-ryuui-1",
       "relatedTo": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -856,7 +856,8 @@
       },
       "times": {
         "rendered": "2026-12-14T22:11:06.356Z",
-        "uploaded": "2026-12-15T22:13:07.573Z"
+        "uploaded": "2026-12-15T22:13:07.573Z",
+        "scheduled": "2026-12-19T22:02:00.678Z"
       },
       "delivery": {
         "inputSha256": "f9a172d54d79729e03ea66430076d7d8c559a5f0f131681e5be70b8fa78f78f7",
@@ -873,7 +874,10 @@
           "https://i9.ytimg.com/vi/Da6dvYHZF8w/maxresdefault.jpg?sqp=CLj1htkG&rs=AOn4CLDdwGxneWx67DrIsckLc7L1h1P4Tw",
           "https://i9.ytimg.com/vi/Da6dvYHZF8w/sardefault.jpg?sqp=CLj1htkG&rs=AOn4CLAZapHmter0IjzaSWRiEoqqRMLrQA"
         ],
-        "thumbnailAcceptedAt": "2026-12-15T22:13:11.590Z"
+        "thumbnailAcceptedAt": "2026-12-15T22:13:11.590Z",
+        "scheduleRequestedAt": "2026-12-19T22:01:57.205Z",
+        "scheduleAt": "2026-12-23T08:30:00Z",
+        "scheduledVerifiedAt": "2026-12-19T22:02:00.678Z"
       },
       "platform": {
         "id": "Da6dvYHZF8w",
