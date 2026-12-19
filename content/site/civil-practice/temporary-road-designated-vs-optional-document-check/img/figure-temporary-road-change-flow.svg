@@ -12,7 +12,8 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <rect x="24" y="76" width="342" height="44" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
 <text class="b" x="40" y="96" text-anchor="start">確認表で、設計図書5種の記述を読む</text>
 <text x="40" y="112" text-anchor="start">特記・図面・数量総括表・現場説明書・回答書</text>
-<line x1="195" y1="120" x2="195" y2="138" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="89" y1="120" x2="89" y2="138" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="100" y="134" text-anchor="start">読んだ結果で3つに分ける</text>
 <rect x="24" y="140" width="130" height="64" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
 <text class="b" x="34" y="162" text-anchor="start">指定の記述あり</text>
 <text x="34" y="180" text-anchor="start">特記仕様書などに</text>

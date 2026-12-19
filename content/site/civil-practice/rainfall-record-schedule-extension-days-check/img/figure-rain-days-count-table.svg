@@ -73,6 +73,6 @@
   <text x="32" y="394" text-anchor="start">B 3 日 ＋ C 2 日 ＋ D 2 日 ＋ E 2 日 ＝ 9 日</text>
   <text x="32" y="412" text-anchor="start">9 日 － 見込み 6 日 ＝ 3 日（見込みを超えた日数）</text>
   <text class="m" x="32" y="428" text-anchor="start">10 日 － 6 日 ＝ 4 日は誤り（F だけ止まった日を含む）</text>
-  <rect class="dng" x="24" y="486" width="14" height="9"/>  <text x="44" y="494" text-anchor="start">数える</text>
-  <rect class="sf" x="120" y="486" width="14" height="9"/>  <text x="140" y="494" text-anchor="start">数えない</text>
+  <rect class="dng" x="24" y="466" width="14" height="9"/>  <text x="44" y="474" text-anchor="start">数える</text>
+  <rect class="sf" x="120" y="466" width="14" height="9"/>  <text x="140" y="474" text-anchor="start">数えない</text>
 </svg>

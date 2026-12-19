@@ -37,6 +37,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <rect class="w" x="159.2" y="214" width="77.6" height="18"/>
 <text class="s" x="30" y="254" text-anchor="start">通知文の本文 No.9+10〜No.16+10（140m）</text>
 <text class="s" x="30" y="274" text-anchor="start">添付図の範囲 No.10〜No.16（120m）</text>
+<text class="s" x="146" y="297" text-anchor="end">通知文 140m</text><text class="s" x="146" y="315" text-anchor="end">添付図 120m</text>
 <path class="l" d="M152.8 288 V298 M152.8 293 H243.2 M243.2 288 V298"/>
 <path class="l" d="M159.2 306 V316 M159.2 311 H236.8 M236.8 306 V316"/>
 <line class="q" x1="152.8" y1="293" x2="152.8" y2="311"/><line class="q" x1="243.2" y1="293" x2="243.2" y2="311"/>

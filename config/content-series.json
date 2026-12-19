@@ -5082,7 +5082,22 @@
                 "content/site/civil-practice/owner-contractor-consultation/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-53 に関連。教材案「打合せ簿の記載例」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-53 に関連。教材案「打合せ簿の記載例」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "架空の工事で口頭のやりとり5件を日付順に並べ、語と書面の日付と施工の日付を比べて、書面が先、書面なし、書面が後に色分けした整理表の図",
+                  "figKey": "civil-practice/verbal-request-timeline-written-confirmation/img/figure-oral-request-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "口頭の内容が緊急の指示か、設計図書などに関わるかを順に問い、口頭の指示と後日の書面確認、書面にする、連絡で済む、の3つに分ける流れ図",
+                  "figKey": "civil-practice/verbal-request-timeline-written-confirmation/img/figure-oral-judgment-flow"
+                }
+              ]
             },
             {
               "id": "P074",
@@ -5092,7 +5107,22 @@
                 "content/site/civil-practice/owner-contractor-consultation/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-53 に関連。教材案「発言と決定の分解表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-53 に関連。教材案「発言と決定の分解表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "打合せの 6 つの発言を発議者、区分、結論、設計変更の可否に分けた表",
+                  "figKey": "civil-practice/consultation-record-proposal-vs-instruction-breakdown/img/figure-statement-breakdown"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "提案を指定と任意に分け、指定では承諾と指示に分かれる流れ",
+                  "figKey": "civil-practice/consultation-record-proposal-vs-instruction-breakdown/img/figure-proposal-flow"
+                }
+              ]
             },
             {
               "id": "P075",
@@ -5102,7 +5132,27 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「試掘断面と設計図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-29 に関連。教材案「試掘断面と設計図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/buried-utility-position-mismatch-site-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "試掘の記録表の例。欄名と記入例を示した架空の表。位置、深さ、標高、規格、構造、管理者、立会者、確認日の八つの欄がある",
+                  "figKey": "civil-practice/buried-utility-position-mismatch-site-record/img/figure-test-pit-record-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "道路の横断面で、設計図の水道管の位置と試掘で確認した位置を重ね、水平と鉛直のずれと床掘り底との離れを寸法で示した図。数値は自作の例",
+                  "figKey": "civil-practice/buried-utility-position-mismatch-site-record/img/figure-cross-section-position-gap"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "条件変更の通知、立会い調査、結果の通知、設計図書の変更、協議の順を示した流れ図。各段に、その段で残す記録を添えた自作の例",
+                  "figKey": "civil-practice/buried-utility-position-mismatch-site-record/img/figure-article18-record-flow"
+                }
+              ]
             },
             {
               "id": "P076",
@@ -5112,7 +5162,27 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「地層境界の縦断図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-29 に関連。教材案「地層境界の縦断図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/rock-encountered-soil-classification-evidence/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "岩が現れてから数量と変更協議までの流れ図。通知、立会い調査、境界の確認と段階確認、結果の通知と設計図書の変更、数量協議の順に記録を添えた自作の例",
+                  "figKey": "civil-practice/rock-encountered-soil-classification-evidence/img/figure-evidence-procedure-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "設計の岩線より浅い位置に軟岩が現れた区間の縦断図。測点No.10からNo.16まで20m間隔で、全体と軟岩と土砂の断面積を添えた自作の例",
+                  "figKey": "civil-practice/rock-encountered-soil-classification-evidence/img/figure-rock-line-profile"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "確認後の土砂と軟岩の数量を二通りで求める計算表と、設計数量との増減を示した図。測点間の平均断面積に20mを掛ける。自作の例",
+                  "figKey": "civil-practice/rock-encountered-soil-classification-evidence/img/figure-two-way-quantity-check"
+                }
+              ]
             },
             {
               "id": "P077",
@@ -5122,7 +5192,27 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「ポンプ稼働日誌」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-29 に関連。教材案「ポンプ稼働日誌」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/spring-water-excess-pump-drainage-log/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "ポンプ稼働日誌の例。日ごとの稼働時間と排水量を示した架空の表",
+                  "figKey": "civil-practice/spring-water-excess-pump-drainage-log/img/figure-pump-operation-log"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "日ごとの排水量の棒グラフに、設計の想定の線を重ねた図",
+                  "figKey": "civil-practice/spring-water-excess-pump-drainage-log/img/figure-daily-drainage-vs-design"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "水替えが指定か任意か、条件明示があったかで分かれる設計変更の判断の流れ図",
+                  "figKey": "civil-practice/spring-water-excess-pump-drainage-log/img/figure-designated-or-optional-flow"
+                }
+              ]
             },
             {
               "id": "P078",
@@ -5132,7 +5222,27 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「工程の比較図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-29 に関連。教材案「工程の比較図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/supplied-material-delay-schedule-impact/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "支給材料の引渡しの遅れから工期変更協議に進むまでの手順と、各段で見る約款と共通仕様書の条を並べた流れ図",
+                  "figKey": "civil-practice/supplied-material-delay-schedule-impact/img/figure-delay-to-consultation-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "計画と設問1〜3の工程表を上下に並べたバーチャート。管の11日遅れは完成を73日目へ、桝の11日遅れは62日目のまま、20日遅れは65日目へ動かす",
+                  "figKey": "civil-practice/supplied-material-delay-schedule-impact/img/figure-delay-schedule-compare"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "遅れの日数と作業の余裕を並べ、遅れが余裕を超えた分だけ完成が遅れることを設問1〜3で比べた図",
+                  "figKey": "civil-practice/supplied-material-delay-schedule-impact/img/figure-delay-vs-float"
+                }
+              ]
             },
             {
               "id": "P079",
@@ -5142,7 +5252,22 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「特記仕様書の確認表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-29 に関連。教材案「特記仕様書の確認表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "仮設道路の記述を、設計図書の5種類の書類で並べて見る確認表。記述あり、記載なし、食い違いを色で分ける",
+                  "figKey": "civil-practice/temporary-road-designated-vs-optional-document-check/img/figure-document-check-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "仮設道路の変更の相談を、確認表で3通りに読み分け、第19条の変更、現地条件の違いの確認、書類間の確認へつなぐ流れ",
+                  "figKey": "civil-practice/temporary-road-designated-vs-optional-document-check/img/figure-temporary-road-change-flow"
+                }
+              ]
             },
             {
               "id": "P080",
@@ -5152,7 +5277,22 @@
                 "content/site/civil-practice/owner-contractor-consultation/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-53 に関連。教材案「中止範囲図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-53 に関連。教材案「中止範囲図」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/partial-work-suspension-scope-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "路線を工区1〜3に分け、工区2の擁壁工だけを中止とし、通知文の範囲と添付図の範囲が両端10mずつ違うことを示した範囲図",
+                  "figKey": "civil-practice/partial-work-suspension-scope-record/img/figure-suspension-scope-map"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "擁壁工の中止49日が舗装工の着手を7日遅らせ、完成日が工期末を1日超える計画と変更後の工程の比較図",
+                  "figKey": "civil-practice/partial-work-suspension-scope-record/img/figure-suspension-schedule-shift"
+                }
+              ]
             },
             {
               "id": "P081",
@@ -5162,7 +5302,27 @@
                 "content/site/civil-practice/owner-contractor-consultation/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-53 に関連。教材案「保全状況の対照表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-53 に関連。教材案「保全状況の対照表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/work-resumption-site-condition-comparison/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "工事の中止時と再開前の現場の状態を、出来形・仮設物・搬入材料・機械・安全施設の5項目で並べた架空の対照表",
+                  "figKey": "civil-practice/work-resumption-site-condition-comparison/img/figure-resumption-comparison-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "現場の状態の差を第18条・第20条・第28条・第30条のどれで読むかの判断の流れ",
+                  "figKey": "civil-practice/work-resumption-site-condition-comparison/img/figure-difference-sorting-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "請負代金額1億2,000万円の架空の工事で、確認できる損害170万円から1%の120万円を引いた50万円を発注者が負担する計算と、基準に届かないケースBの扱い",
+                  "figKey": "civil-practice/work-resumption-site-condition-comparison/img/figure-article30-one-percent-calculation"
+                }
+              ]
             },
             {
               "id": "P082",
@@ -5172,7 +5332,22 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「影響日数の計算表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-29 に関連。教材案「影響日数の計算表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/rainfall-record-schedule-extension-days-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "10 回の降雨日のうち、最長の経路が止まった 9 日だけを数えて見込みの 6 日と比べる計算表",
+                  "figKey": "civil-practice/rainfall-record-schedule-extension-days-check/img/figure-rain-days-count-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "完成が 69 日目で工期末の 66 日目を 3 日超える実績の工程と、計画の工程、止まった日の位置",
+                  "figKey": "civil-practice/rainfall-record-schedule-extension-days-check/img/figure-planned-vs-actual-schedule"
+                }
+              ]
             },
             {
               "id": "P083",
@@ -5182,7 +5357,22 @@
                 "content/site/civil-practice/owner-contractor-consultation/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-53 に関連。教材案「照会と回答の一覧」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-53 に関連。教材案「照会と回答の一覧」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/multiple-agency-inquiries-deadline-list/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "占用者・河川管理者・警察署・道路管理者への4件の照会について、期限・回答日・必要日を第N日で並べた一覧。回答が期限を過ぎたものは2件、期限どおりは1件、未回答のまま期限を過ぎたものは1件",
+                  "figKey": "civil-practice/multiple-agency-inquiries-deadline-list/img/figure-inquiry-deadline-list"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "5つの作業の計画と実績の工程。占用物件の移設などの回答待ちで、最長の経路が10日延び、完成は第60日となって工期末の第55日を5日超える",
+                  "figKey": "civil-practice/multiple-agency-inquiries-deadline-list/img/figure-critical-path-actual-vs-plan"
+                }
+              ]
             },
             {
               "id": "P084",
@@ -5192,7 +5382,22 @@
                 "content/site/civil-practice/cost-and-design-change/article.mdx"
               ],
               "wave": 7,
-              "note": "第6章 A-29 に関連。教材案「変更項目の突合表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-29 に関連。教材案「変更項目の突合表」。調査候補は公共工事標準請負契約約款・発注者の設計変更ガイドライン・工事一時中止ガイドライン。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "打合せ簿6行と変更設計書6項目を線で結び、漏れ1、二重1、根拠なし2を色で分けた突合表。承諾の1行は設計書に無くてよい行として示す。自作の例",
+                  "figKey": "civil-practice/final-change-design-vs-consultation-reconciliation/img/figure-reconciliation-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "設計書の合計2,776,000円から過不足を直す経路と、打合せ簿から積み上げる経路が、どちらも935,000円になる図。自作の例",
+                  "figKey": "civil-practice/final-change-design-vs-consultation-reconciliation/img/figure-total-two-ways"
+                }
+              ]
             }
           ]
         },
