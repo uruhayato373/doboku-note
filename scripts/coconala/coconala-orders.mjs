@@ -15,8 +15,9 @@
  *   人手転記では取りこぼす。read-only・低頻度・書き込み一切なし。
  *
  * 個人情報を保存しない（coconala-operations.md privacyNote）:
- *   購入者名・購入者 ID・トークルーム本文は**抽出しない**。保存するのは
- *   talkroomId / サービス / 金額 / 販売日 / 納品予定 / ステータス / 未返信フラグ / 返信期限。
+ *   購入者名・トークルーム本文は**抽出しない**。保存するのは
+ *   talkroomId / 購入者のユーザー ID（/users/<ID> の数字・2026-12-19 運営者の判断で追加）/ サービス / 金額 /
+ *   販売日 / 納品予定 / ステータス / 未返信フラグ / 返信期限。
  *
  * 受注（トークルーム）とは別に「購入前の問い合わせ（ダイレクトメッセージ）」も採る:
  *   2026-08-05、C8 の購入者から **DM で別商品(C1)の購入前質問**が届いたが、受注一覧しか
@@ -72,7 +73,7 @@ const TABS = [
   { key: 'canceled', label: 'キャンセル', url: 'https://coconala.com/mypage/received_orders/canceled' },
 ];
 
-/** 一覧の 1 行から、個人情報を含まない項目だけを抽出する。 */
+/** 一覧の 1 行から、名前・本文を含まない項目だけを抽出する（購入者はユーザー ID の数字だけ）。 */
 function extractRows() {
   const norm = (s) => (s || '').replace(/\s+/g, ' ').trim();
   const rows = [];
@@ -86,8 +87,10 @@ function extractRows() {
     const soldText = norm(el.querySelector('.d-providerTalkroomCassetteSchedule_openDate')?.innerText);
     const dueUnset = !!el.querySelector('.d-providerTalkroomCassetteSchedule_unset');
     const schedule = norm(el.querySelector('.d-providerTalkroomCassetteSchedule')?.innerText);
+    const userHref = el.querySelector('a[href*="/users/"]')?.getAttribute('href') || '';
     rows.push({
       talkroomId: id,
+      buyerId: (userHref.match(/\/users\/(\d+)/) || [])[1] ?? null,
       // サービス名＋キャッチが連結された表示名。カタログ title との前方一致で serviceId を引く。
       listingText: norm(titleEl.innerText),
       priceText,
@@ -236,6 +239,7 @@ async function main() {
       byRoom.set(r.talkroomId, {
         talkroomId: r.talkroomId,
         talkroomUrl: `https://coconala.com/talkrooms/${r.talkroomId}`,
+        buyerId: r.buyerId,
         tab: tab.key,
         tabLabel: tab.label,
         serviceId: resolveServiceId(r.listingText),
@@ -320,7 +324,7 @@ async function main() {
         status,
         source: 'coconala.com /mypage/received_orders/*（Playwright・read-only）',
         privacyNote:
-          '購入者名・購入者ID・トークルーム本文・DM 本文は保存しない。保存するのは talkroomId / dmId / サービス / 金額 / 日付 / ステータス / 未返信 / 返信期限のみ。DM は subject（引用されたサービス名）だけを採る。送信者名と本文プレビューはブラウザ内で判定にのみ使い、結果のブール値（fromStaff / oneWay / violationRemoved）だけを残す。',
+          '購入者名・トークルーム本文・DM 本文は保存しない。購入者はユーザー ID（数字）だけ保存する。保存するのは talkroomId / buyerId / dmId / サービス / 金額 / 日付 / ステータス / 未返信 / 返信期限のみ。DM は subject（引用されたサービス名）だけを採る。送信者名と本文プレビューはブラウザ内で判定にのみ使い、結果のブール値（fromStaff / oneWay / violationRemoved）だけを残す。',
         scan: { tabs: scan, tabsOk, tabsTotal: scan.length, deadlineFailed },
         orders,
         inquiries,

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="護岸の平面図。応急の仮締切 50 m と、本復旧の設計の仮締切が、同じ起点・終点で 2 本並ぶ。自作の例で縮尺なし">
+  <!-- authored 2026-12-18 doboku-note 自作。応急の仮締切と本復旧の仮締切が同じ区間に重なる平面図の例（実在の図面ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .bad { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .road { fill: #f5f5f5; stroke: #8a8a8a; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#222"/></marker>
+  </defs>
+  <rect class="road" x="20" y="60" width="110" height="250"/>
+  <text class="m" x="75" y="90" text-anchor="middle">堤内地</text>
+  <path class="dim" d="M130,60V310"/>
+  <text class="m" x="75" y="296" text-anchor="middle">護岸の法線</text>
+  <text class="m" x="260" y="90" text-anchor="middle">河道</text>
+  <path d="M160,140V260" stroke="#b22234" stroke-width="5" fill="none"/>
+  <path d="M190,140V260" stroke="#2e6da4" stroke-width="5" stroke-dasharray="8 5" fill="none"/>
+  <text class="b" x="152" y="288" text-anchor="middle">応急</text>
+  <text class="b" x="196" y="288" text-anchor="middle">本復旧</text>
+  <path class="dim" d="M236,140V260"/>
+  <path class="dim" d="M228,140H244"/>
+  <path class="dim" d="M228,260H244"/>
+  <text class="t12 b" x="252" y="205" text-anchor="start">50 m</text>
+  <text class="m" x="252" y="140" text-anchor="start">起点</text>
+  <text class="m" x="252" y="268" text-anchor="start">終点</text>
+  <path class="dim" d="M340,64V28" marker-end="url(#a)"/>
+  <text class="t12" x="340" y="82" text-anchor="middle">北</text>
+  <rect class="bad" x="20" y="326" width="360" height="52" rx="6"/>
+  <text class="t12 b" x="200" y="348" text-anchor="middle">同じ起点・終点に 2 本の仮締切</text>
+  <text class="m" x="200" y="366" text-anchor="middle">応急の 1 本を本復旧で使えないかを確かめる</text>
+  <text class="m" x="20" y="420" text-anchor="start">実線は応急の仮締切、破線は本復旧の設計に積んだ仮締切</text>
+  <text class="m" x="20" y="442" text-anchor="start">縮尺なし。50 m は例の延長</text>
+  <text class="m" x="20" y="470" text-anchor="start">自作の例。実在の護岸の図面ではない</text>
+</svg>

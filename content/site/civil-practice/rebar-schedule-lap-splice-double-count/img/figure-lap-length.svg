@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="加工長 11.50 m の鉄筋 2 本が 0.64 m 重なり、躯体の連続長が 22.36 m になる図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="30" y="26" text-anchor="start">自作の例（架空の数値）　D16 を 1 通りで継ぐ場合</text>
+<rect class="k" x="30" y="50" width="169.7" height="20" rx="2"/>
+<rect class="k" x="190.3" y="80" width="169.7" height="20" rx="2"/>
+<rect class="w" x="190.3" y="50" width="9.4" height="50"/>
+<text class="s" x="36" y="64" text-anchor="start">1 本目 加工長 11.50 m</text>
+<text class="s" x="354" y="94" text-anchor="end">2 本目 加工長 11.50 m</text>
+<path class="l" d="M195 102 L195 118"/>
+<text x="195" y="134" text-anchor="middle">重なり 0.64 m（継手）</text>
+<path class="l" d="M30 156 L360 156 M30 150 L30 162 M360 150 L360 162"/>
+<text class="b" x="195" y="176" text-anchor="middle">躯体側の連続長 22.36 m</text>
+<text class="s" x="195" y="192" text-anchor="middle">11.50 × 2 − 0.64 = 22.36</text>
+<rect class="j" x="24" y="210" width="342" height="84" rx="6"/>
+<text class="b" x="36" y="232" text-anchor="start">加工長に継手を含む表のとき</text>
+<text x="36" y="252" text-anchor="start">1 本 11.50 m × 1.56 = 17.94 kg</text>
+<text class="s" x="36" y="272" text-anchor="start">継手 0.64 m はすでに 11.50 m の中。足さない</text>
+<rect class="w" x="24" y="306" width="342" height="64" rx="6"/>
+<text class="b" x="36" y="328" text-anchor="start">継手分を別に足すと（二重計上）</text>
+<text class="s" x="36" y="348" text-anchor="start">0.64 m × 1.56 ≒ 1.00 kg／本、24 本で約 24 kg 増える</text>
+<rect class="k" x="24" y="382" width="342" height="102" rx="6"/>
+<text class="b" x="36" y="404" text-anchor="start">長さの照合（D16 全 12 通り）</text>
+<text class="s" x="36" y="424" text-anchor="start">加工長の合計 24 本 × 11.50 = 276.00 m</text>
+<text class="s" x="36" y="442" text-anchor="start">連続長の合計 12 通り × 22.36 = 268.32 m</text>
+<text class="s" x="36" y="460" text-anchor="start">差 7.68 m = 12 通り × 重なり 0.64 m</text>
+<text class="s" x="36" y="476" text-anchor="start">重なりで説明できれば、加工長は継手込み</text>
+</svg>

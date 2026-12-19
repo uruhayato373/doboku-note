@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="申請前の確認手順。施設、施行団体、災害、離隔、費用の順の分岐図。いいえなら、別々に数える、合算しない、災害別に区分、別の工事、適用除外となる。自作の例">
+<!-- 自作の例。国の様式ではない -->
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-weight:bold;fill:#1a3a5c;font-size:12px}
+.d{stroke:#555;stroke-width:1.5;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<text x="322" y="22" text-anchor="middle">いいえのとき</text>
+<rect x="14" y="30" width="246" height="54" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="26" y="52" text-anchor="start">1 施設は同じ一つの施設か</text>
+<text x="26" y="71" text-anchor="start">法第6条第2項「一の施設」</text>
+<rect x="278" y="41" width="88" height="32" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="322" y="61" text-anchor="middle">別々に数える</text>
+<line class="d" x1="260" y1="57" x2="276" y2="57" marker-end="url(#ah)"/>
+<line class="d" x1="137" y1="84" x2="137" y2="108" marker-end="url(#ah)"/>
+<text x="147" y="101" text-anchor="start">はい</text>
+<rect x="14" y="110" width="246" height="54" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="26" y="132" text-anchor="start">2 施行する団体は一つか</text>
+<text x="26" y="151" text-anchor="start">法第6条第2項ただし書</text>
+<rect x="278" y="121" width="88" height="32" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="322" y="141" text-anchor="middle">合算しない</text>
+<line class="d" x1="260" y1="137" x2="276" y2="137" marker-end="url(#ah)"/>
+<line class="d" x1="137" y1="164" x2="137" y2="188" marker-end="url(#ah)"/>
+<text x="147" y="181" text-anchor="start">はい</text>
+<rect x="14" y="190" width="246" height="54" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="26" y="212" text-anchor="start">3 災害は同じか</text>
+<text x="26" y="231" text-anchor="start">国の講習資料（2015年）の例</text>
+<rect x="278" y="201" width="88" height="32" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="322" y="221" text-anchor="middle">災害別に区分</text>
+<line class="d" x1="260" y1="217" x2="276" y2="217" marker-end="url(#ah)"/>
+<line class="d" x1="137" y1="244" x2="137" y2="268" marker-end="url(#ah)"/>
+<text x="147" y="261" text-anchor="start">はい</text>
+<rect x="14" y="270" width="246" height="54" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="26" y="292" text-anchor="start">4 離隔は 100 m 以内か</text>
+<text x="26" y="311" text-anchor="start">法第6条第2項（橋などは例外）</text>
+<rect x="278" y="281" width="88" height="32" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="322" y="301" text-anchor="middle">別の工事</text>
+<line class="d" x1="260" y1="297" x2="276" y2="297" marker-end="url(#ah)"/>
+<line class="d" x1="137" y1="324" x2="137" y2="348" marker-end="url(#ah)"/>
+<text x="147" y="341" text-anchor="start">はい</text>
+<rect x="14" y="350" width="246" height="54" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="26" y="372" text-anchor="start">5 合算した費用は限度額以上か</text>
+<text x="26" y="391" text-anchor="start">法第6条第1項第一号（市町村60万円）</text>
+<rect x="278" y="361" width="88" height="32" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="322" y="381" text-anchor="middle">適用除外</text>
+<line class="d" x1="260" y1="377" x2="276" y2="377" marker-end="url(#ah)"/>
+<line class="d" x1="137" y1="404" x2="137" y2="428" marker-end="url(#ah)"/>
+<text x="147" y="421" text-anchor="start">はい</text>
+<rect x="14" y="430" width="246" height="32" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text class="b" x="137" y="450" text-anchor="middle">一箇所の工事として申請へ</text>
+<text x="14" y="486" text-anchor="start">判断の順・形は自作の例（国の様式ではない）</text>
+</svg>

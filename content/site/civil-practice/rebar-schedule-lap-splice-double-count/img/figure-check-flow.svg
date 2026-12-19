@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="2 通りの検算で 618 kg に合い、継手を足すと 642 kg になる">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.a{fill:#555}
+</style></defs>
+<text class="s" x="30" y="26" text-anchor="start">自作の例（架空の数値）　SD345、単位質量は設計要領の値</text>
+<rect class="g" x="24" y="40" width="342" height="62" rx="6"/>
+<text class="b" x="36" y="60" text-anchor="start">鉄筋表（加工長は継手込みと仮定）</text>
+<text class="s" x="36" y="78" text-anchor="start">D10 60 本×1.80 m　D13 40 本×3.20 m</text>
+<text class="s" x="36" y="94" text-anchor="start">D16 24 本×11.50 m</text>
+<path class="l" d="M107 102 L107 118"/><polygon class="a" points="107,124 102,116 112,116"/>
+<path class="l" d="M283 102 L283 118"/><polygon class="a" points="283,124 278,116 288,116"/>
+<rect class="k" x="24" y="124" width="165" height="108" rx="6"/>
+<text class="b" x="34" y="144" text-anchor="start">方法 1 総延長法</text>
+<text class="s" x="34" y="162" text-anchor="start">径別の総延長×単位質量</text>
+<text class="s" x="34" y="180" text-anchor="start">60.48＋127.36＋430.56</text>
+<text class="b" x="34" y="202" text-anchor="start">＝ 618.40 kg</text>
+<text class="s" x="34" y="220" text-anchor="start">→ 618 kg</text>
+<rect class="k" x="201" y="124" width="165" height="108" rx="6"/>
+<text class="b" x="211" y="144" text-anchor="start">方法 2 本数法</text>
+<text class="s" x="211" y="162" text-anchor="start">1 本当り（2 位止め）×本数</text>
+<text class="s" x="211" y="180" text-anchor="start">60.60＋127.20＋430.56</text>
+<text class="b" x="211" y="202" text-anchor="start">＝ 618.36 kg</text>
+<text class="s" x="211" y="220" text-anchor="start">→ 618 kg</text>
+<path class="l" d="M107 232 L107 252 L195 252 M283 232 L283 252 L195 252 M195 252 L195 262"/><polygon class="a" points="195,268 190,260 200,260"/>
+<rect class="j" x="24" y="268" width="342" height="48" rx="6"/>
+<text class="b" x="195" y="290" text-anchor="middle">どちらも 618 kg（0.62 t）で合う</text>
+<text class="s" x="195" y="306" text-anchor="middle">合えば、集計表の 618 kg は受け入れられる</text>
+<rect class="w" x="24" y="334" width="342" height="150" rx="6"/>
+<text class="b" x="36" y="356" text-anchor="start">集計表が 642 kg だったとき</text>
+<text class="s" x="36" y="376" text-anchor="start">継手 0.64 m を 24 本分さらに足した型</text>
+<text class="s" x="36" y="396" text-anchor="start">0.64 × 24 = 15.36 m　15.36 × 1.56 = 23.96 kg</text>
+<text class="s" x="36" y="416" text-anchor="start">618.40 + 23.96 = 642.36 → 642 kg（0.64 t）</text>
+<text class="b" x="36" y="440" text-anchor="start">差は約 24 kg（0.62 t と 0.64 t）</text>
+<text class="s" x="36" y="460" text-anchor="start">2 通りの検算のどちらとも合わない</text>
+<text class="s" x="36" y="476" text-anchor="start">→ 鉄筋表の長さの定義を確かめる</text>
+</svg>

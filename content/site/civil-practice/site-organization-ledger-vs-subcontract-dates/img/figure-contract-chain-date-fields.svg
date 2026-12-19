@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="発注者から二次下請までの契約の線と、各契約の締結日・工期が台帳のどの欄と添付書類に出るかを示した契約関係図。自作の例">
+  <defs>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .pty { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .led { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .att { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .not { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .ln { stroke: #555; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+  <rect class="pty" x="24" y="16" width="110" height="40" rx="6"/>
+  <text class="b" x="79" y="40" text-anchor="middle">発注者</text>
+  <path class="ln" d="M79 56 V108"/>
+  <rect class="pty" x="24" y="108" width="110" height="40" rx="6"/>
+  <text class="b" x="79" y="132" text-anchor="middle">元請</text>
+  <path class="ln" d="M79 148 V200"/>
+  <rect class="pty" x="24" y="200" width="110" height="40" rx="6"/>
+  <text class="b" x="79" y="224" text-anchor="middle">一次下請</text>
+  <path class="ln" d="M79 240 V292"/>
+  <rect class="pty" x="24" y="292" width="110" height="40" rx="6"/>
+  <text class="b" x="79" y="316" text-anchor="middle">二次下請</text>
+  <rect class="led" x="150" y="62" width="216" height="40" rx="6"/>
+  <text x="160" y="79">元請契約の締結日・工期</text>
+  <text class="l" x="160" y="95">台帳の記載（第2号ロ・イ）</text>
+  <rect class="led" x="150" y="154" width="216" height="40" rx="6"/>
+  <text x="160" y="171">下請契約①の締結日・工期</text>
+  <text class="l" x="160" y="187">台帳の記載（第4号ロ・イ）</text>
+  <rect class="led" x="150" y="246" width="216" height="40" rx="6"/>
+  <text x="160" y="263">下請契約②の締結日・工期</text>
+  <text class="l" x="160" y="279">台帳の記載（第4号ロ・イ）</text>
+  <rect class="att" x="150" y="296" width="216" height="40" rx="6"/>
+  <text x="160" y="313">契約書の写し（署名日・交付日）</text>
+  <text class="l" x="160" y="329">台帳に添付（第2項第1号）</text>
+  <rect class="not" x="150" y="344" width="216" height="40" rx="6"/>
+  <text x="160" y="361">再下請負通知書の日付</text>
+  <text class="l" x="160" y="377">請け負わせる都度（第14条の4第2項）</text>
+  <rect class="led" x="24" y="404" width="14" height="14" rx="3"/>
+  <text class="l" x="46" y="415">台帳の記載事項</text>
+  <rect class="att" x="150" y="404" width="14" height="14" rx="3"/>
+  <text class="l" x="172" y="415">添付する書類</text>
+  <rect class="not" x="270" y="404" width="14" height="14" rx="3"/>
+  <text class="l" x="292" y="415">通知の書類</text>
+  <path class="ln" d="M24 440 H64"/>
+  <text class="l" x="72" y="444">契約の線（上が注文者）</text>
+  <text class="l" x="24" y="478">自作の例。団体の様式ではない</text>
+</svg>

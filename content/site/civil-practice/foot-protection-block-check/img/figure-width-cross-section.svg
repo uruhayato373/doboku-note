@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="護岸前面の根固ブロックの横断図。敷設高から最深河床高の評価高までの高低差が1.9mのとき、平坦幅1.5mと斜面長3.8mの合計5.3mが必要で、3列4.5mでは0.8m足りない。">
+<!-- authored 2026-12-18 doboku-note 自作。護岸横断で、平坦幅と斜面長相当幅を足した必要敷設幅と、敷設済みの幅を比べる。数値は自作の例（実在の工事の図ではない） -->
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .e { text-anchor: end; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ref { stroke: #3a7d44; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+      .ok { stroke: #2e6da4; stroke-width: 8; fill: none; }
+      .ng { stroke: #b22234; stroke-width: 8; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="8,0 0,3.5 8,7" fill="#222"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="24" width="380" height="292" rx="8"/>
+  <path class="sf" d="M100,160H175L339.5,255H388V282H100Z"/>
+  <polygon class="brand" points="40,72 56,72 100,160 40,160"/>
+  <rect class="warn" x="40" y="160" width="60" height="40"/>
+  <rect class="brand" x="100" y="160" width="75" height="16"/>
+  <path class="ok" d="M175,160L304.9,235"/>
+  <path class="ng" d="M304.9,235L339.5,255"/>
+  <path class="ref" d="M14,160H388"/>
+  <path class="ref" d="M339.5,255H388"/>
+  <text class="m" x="14" y="64">のり覆工</text>
+  <text class="b c" x="70" y="184">基礎工</text>
+  <text class="m" x="190" y="152">敷設高＝基礎工天端高</text>
+  <path class="dim" d="M101,134H174" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b c" x="137" y="126">Ln 1.5m（1列）</text>
+  <text class="m" x="190" y="250">洗掘後の斜面 30度</text>
+  <path class="dim" d="M376,161V254" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="b e" x="366" y="212">ΔZ 1.9m</text>
+  <text class="m e" x="366" y="272">最深河床高の評価高</text>
+  <rect class="brand" x="20" y="292" width="14" height="8"/>
+  <text class="m" x="38" y="300">敷設済み 4.5m</text>
+  <rect class="dng" x="150" y="292" width="14" height="8"/>
+  <text class="m" x="168" y="300">不足 0.8m</text>
+  <rect class="brand" x="10" y="328" width="380" height="76" rx="8"/>
+  <text class="t12 b c" x="200" y="352">必要敷設幅 B ＝ Ln ＋ ΔZ ÷ sin30°</text>
+  <text class="t12 c" x="200" y="374">＝ 1.5 ＋ 1.9 ÷ 0.5 ＝ 5.3m</text>
+  <text class="m c" x="200" y="393">当初 ΔZ 1.4m なら 4.3m で、3列（4.5m）で足りた</text>
+  <rect class="dng" x="10" y="416" width="380" height="76" rx="8"/>
+  <text class="t12 b c" x="200" y="440">敷設済み 3列＝4.5m ＜ 必要 5.3m</text>
+  <text class="t12 c" x="200" y="462">不足 0.8m（4列＝6.0m なら足りる）</text>
+  <text class="m c" x="200" y="481">数値は自作の例（実在の工事の図ではない）</text>
+</svg>

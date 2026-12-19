@@ -1,0 +1,20 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="見積りの採否の記録に入れる7項目の見本。使った理由、依頼条件、外した値と理由、採用値と方法、保存する資料は国の資料に根拠がある項目。社数と日付、比較結果の書式は自治体が決める項目。架空の様式">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.n{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+</style></defs>
+<rect class="n" x="20" y="14" width="360" height="48" rx="6"/><text class="b" x="34" y="34">1　使った理由</text><text class="s" x="150" y="34">防衛省通知、検査報告</text><text class="s" x="34" y="52">標準・物価資料で決まらない理由</text>
+<rect class="n" x="20" y="68" width="360" height="48" rx="6"/><text class="b" x="34" y="88">2　依頼条件</text><text class="s" x="150" y="88">国交省運用 材料費</text><text class="s" x="34" y="106">形状寸法・規格・数量・納入場所・有効期限</text>
+<rect class="w" x="20" y="122" width="360" height="48" rx="6"/><text class="b" x="34" y="142">3　社数と日付</text><text class="s" x="150" y="142">書式は自治体が決める</text><text class="s" x="34" y="160">依頼先の社数、依頼日、回収日</text>
+<rect class="w" x="20" y="176" width="360" height="48" rx="6"/><text class="b" x="34" y="196">4　比較結果</text><text class="s" x="150" y="196">書式は自治体が決める</text><text class="s" x="34" y="214">各社の単価を並べ、差と平均を書く</text>
+<rect class="n" x="20" y="230" width="360" height="48" rx="6"/><text class="b" x="34" y="250">5　外した値と理由</text><text class="s" x="150" y="250">防衛省通知</text><text class="s" x="34" y="268">外した社の単価と、聞き取った理由</text>
+<rect class="n" x="20" y="284" width="360" height="48" rx="6"/><text class="b" x="34" y="304">6　採用値と方法</text><text class="s" x="150" y="304">国交省運用 材料費</text><text class="s" x="34" y="322">平均か中央値か、異常値を除いた根拠</text>
+<rect class="n" x="20" y="338" width="360" height="48" rx="6"/><text class="b" x="34" y="358">7　保存する資料</text><text class="s" x="150" y="358">検査報告の改善の処置</text><text class="s" x="34" y="376">見積書、内訳、根拠資料、聞き取りの結果</text>
+<rect class="n" x="20" y="410" width="18" height="14" rx="3"/><text class="s" x="46" y="422">国の資料に根拠がある項目</text>
+<rect class="w" x="20" y="432" width="18" height="14" rx="3"/><text class="s" x="46" y="444">書式を自治体が決める項目</text>
+<text class="s" x="20" y="470">架空の様式の案で、国が定めた様式ではない</text>
+<text class="s" x="20" y="486">項目の数と順序は、手元の要領に合わせて変える</text>
+</svg>

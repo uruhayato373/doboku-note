@@ -1,0 +1,72 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="提案を指定と任意に分け、指定では承諾と指示に分かれる流れ">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.d{fill:#f5f5f5;stroke:#555;stroke-width:1.5;stroke-dasharray:5 3}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.h{fill:#555}
+</style></defs>
+<text class="s" x="30" y="24" text-anchor="start">自作の例（国の資料と団体の要領の分担）</text>
+<rect class="k" x="24" y="40" width="200" height="44" rx="4"/>
+<text class="b" x="124" y="67" text-anchor="middle">発言は受注者の提案か</text>
+<line class="l" x1="124" y1="84" x2="124" y2="103"/>
+<polygon class="h" points="120,102 128,102 124,108"/>
+<text class="s" x="132" y="100" text-anchor="start">はい</text>
+<line class="l" x1="224" y1="62" x2="268" y2="62"/>
+<polygon class="h" points="267,58 267,66 273,62"/>
+<text class="s" x="228" y="56" text-anchor="start">いいえ</text>
+<rect class="k" x="274" y="40" width="92" height="74" rx="4"/>
+<text class="s" x="320" y="58" text-anchor="middle">依頼は第19条</text>
+<text class="s" x="320" y="74" text-anchor="middle">の指示へ。通知</text>
+<text class="s" x="320" y="90" text-anchor="middle">は第18条の</text>
+<text class="s" x="320" y="106" text-anchor="middle">確認請求へ</text>
+<rect class="k" x="24" y="108" width="200" height="44" rx="4"/>
+<text class="b" x="124" y="135" text-anchor="middle">設計図書に指定があるか</text>
+<line class="l" x1="124" y1="152" x2="124" y2="168"/>
+<line class="l" x1="87" y1="168" x2="266" y2="168"/>
+<line class="l" x1="87" y1="168" x2="87" y2="190"/>
+<polygon class="h" points="83,189 91,189 87,195"/>
+<line class="l" x1="266" y1="168" x2="266" y2="190"/>
+<polygon class="h" points="262,189 270,189 266,195"/>
+<text class="s" x="40" y="182" text-anchor="start">指定なし</text>
+<text class="s" x="274" y="182" text-anchor="start">指定あり</text>
+<rect class="k" x="24" y="196" width="126" height="96" rx="4"/>
+<text class="b" x="87" y="216" text-anchor="middle">任意</text>
+<text class="s" x="87" y="234" text-anchor="middle">施工計画書を</text>
+<text class="s" x="87" y="248" text-anchor="middle">修正して提出</text>
+<text class="s" x="87" y="262" text-anchor="middle">変更は原則</text>
+<text class="s" x="87" y="276" text-anchor="middle">対象外</text>
+<rect class="k" x="166" y="196" width="200" height="48" rx="4"/>
+<text class="b" x="266" y="216" text-anchor="middle">指定</text>
+<text class="s" x="266" y="234" text-anchor="middle">発注者が指示か承諾かを決める</text>
+<line class="l" x1="266" y1="244" x2="266" y2="258"/>
+<line class="l" x1="214" y1="258" x2="318" y2="258"/>
+<line class="l" x1="214" y1="258" x2="214" y2="272"/>
+<polygon class="h" points="210,271 218,271 214,277"/>
+<line class="l" x1="318" y1="258" x2="318" y2="272"/>
+<polygon class="h" points="314,271 322,271 318,277"/>
+<rect class="k" x="166" y="278" width="96" height="92" rx="4"/>
+<text class="b" x="214" y="298" text-anchor="middle">指示</text>
+<text class="s" x="214" y="316" text-anchor="middle">設計図書の</text>
+<text class="s" x="214" y="330" text-anchor="middle">変更として</text>
+<text class="s" x="214" y="344" text-anchor="middle">修正する</text>
+<rect class="w" x="270" y="278" width="96" height="92" rx="4"/>
+<text class="b" x="318" y="298" text-anchor="middle">承諾</text>
+<text class="s" x="318" y="316" text-anchor="middle">変更に入るか</text>
+<text class="s" x="318" y="330" text-anchor="middle">は国の資料に</text>
+<text class="s" x="318" y="344" text-anchor="middle">例が無い</text>
+<rect class="w" x="24" y="388" width="342" height="52" rx="4"/>
+<text class="b" x="195" y="408" text-anchor="middle">確かめる先</text>
+<text class="s" x="195" y="427" text-anchor="middle">自団体の要領・特記仕様書・監督員への書面</text>
+<line class="l" x1="318" y1="370" x2="318" y2="383"/>
+<polygon class="h" points="314,382 322,382 318,388"/>
+<rect class="k" x="24" y="452" width="20" height="14" rx="2"/>
+<text class="s" x="52" y="464" text-anchor="start">青　国の資料で確かめられる分岐</text>
+<rect class="w" x="24" y="472" width="20" height="14" rx="2"/>
+<text class="s" x="52" y="484" text-anchor="start">黄　団体の要領で確かめる分岐</text>
+</svg>

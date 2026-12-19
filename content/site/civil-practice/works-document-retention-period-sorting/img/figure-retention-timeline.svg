@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="工事書類の保存で、検査調書の作成から引渡し、年度末、団体の起算日を経て、各保存期間が満了するまでの日付の並び">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.h{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<line x1="110" y1="30" x2="110" y2="380" stroke="#8a8a8a" stroke-width="2"/>
+<circle cx="110" cy="40" r="6" class="k"/>
+<text class="s b" x="96" y="44" text-anchor="end">R8.2.20</text>
+<text class="b" x="126" y="41" text-anchor="start">検査調書を作成</text>
+<text class="s" x="126" y="56" text-anchor="start">作成日は R7 年度に入る</text>
+<circle cx="110" cy="82" r="6" class="j"/>
+<text class="s b" x="96" y="86" text-anchor="end">R8.3.10</text>
+<text class="b" x="126" y="83" text-anchor="start">引渡し</text>
+<text class="s" x="126" y="98" text-anchor="start">受注者の保存の起算（例）</text>
+<circle cx="110" cy="124" r="6" class="h"/>
+<text class="s b" x="96" y="128" text-anchor="end">R8.3.31</text>
+<text class="b" x="126" y="125" text-anchor="start">R7 年度の末</text>
+<text class="s" x="126" y="140" text-anchor="start">ここまでが R7 年度</text>
+<circle cx="110" cy="166" r="6" class="k"/>
+<text class="s b" x="96" y="170" text-anchor="end">R8.4.1</text>
+<text class="b" x="126" y="167" text-anchor="start">団体の起算日</text>
+<text class="s" x="126" y="182" text-anchor="start">作成の翌年度の初め</text>
+<circle cx="110" cy="208" r="6" class="w"/>
+<text class="s b" x="96" y="212" text-anchor="end">R10.3.10</text>
+<text class="b" x="126" y="209" text-anchor="start">契約不適合責任の終わり</text>
+<text class="s" x="126" y="224" text-anchor="start">引渡しから 2 年。契約で定める</text>
+<circle cx="110" cy="250" r="6" class="j"/>
+<text class="s b" x="96" y="254" text-anchor="end">R13.3.10</text>
+<text class="b" x="126" y="251" text-anchor="start">受注者の帳簿 5 年が満了</text>
+<text class="s" x="126" y="266" text-anchor="start">引渡しから 5 年</text>
+<circle cx="110" cy="292" r="6" class="k"/>
+<text class="s b" x="96" y="296" text-anchor="end">R13.3.31</text>
+<text class="b" x="126" y="293" text-anchor="start">団体の施工記録 5 年が満了</text>
+<text class="s" x="126" y="308" text-anchor="start">起算 R8.4.1 から 5 年</text>
+<circle cx="110" cy="334" r="6" class="j"/>
+<text class="s b" x="96" y="338" text-anchor="end">R18.3.10</text>
+<text class="b" x="126" y="335" text-anchor="start">受注者の図書 10 年が満了</text>
+<text class="s" x="126" y="350" text-anchor="start">引渡しから 10 年</text>
+<circle cx="110" cy="376" r="6" class="k"/>
+<text class="s b" x="96" y="380" text-anchor="end">R18.3.31</text>
+<text class="b" x="126" y="377" text-anchor="start">団体の検査調書 10 年が満了</text>
+<text class="s" x="126" y="392" text-anchor="start">起算 R8.4.1 から 10 年</text>
+<text class="s" x="24" y="432" text-anchor="start">間隔は実際の長さと同じではない</text>
+<rect class="k" x="24" y="452" width="10" height="10" rx="2"/><text class="s" x="38" y="461" text-anchor="start">発注者側</text>
+<rect class="j" x="100" y="452" width="10" height="10" rx="2"/><text class="s" x="114" y="461" text-anchor="start">受注者側</text>
+<rect class="w" x="180" y="452" width="10" height="10" rx="2"/><text class="s" x="194" y="461" text-anchor="start">契約の期間</text>
+<text class="s" x="24" y="480" text-anchor="start">自作の例。日付は架空の A 市の例。R は令和</text>
+</svg>

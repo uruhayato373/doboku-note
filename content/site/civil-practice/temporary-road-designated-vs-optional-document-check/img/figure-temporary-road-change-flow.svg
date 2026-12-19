@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="仮設道路の変更の相談を、確認表で3通りに読み分け、第19条の変更、現地条件の違いの確認、書類間の確認へつなぐ流れ">
+<defs>
+<style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#555}
+.b{font-size:12px;font-weight:bold;fill:#222}
+</style>
+<marker id="ah" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#555"/></marker>
+</defs>
+<rect x="24" y="16" width="342" height="40" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="40" y="40" text-anchor="start">仮設道路の位置や幅員を変えたいという相談</text>
+<line x1="195" y1="56" x2="195" y2="74" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="24" y="76" width="342" height="44" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="40" y="96" text-anchor="start">確認表で、設計図書5種の記述を読む</text>
+<text x="40" y="112" text-anchor="start">特記・図面・数量総括表・現場説明書・回答書</text>
+<line x1="89" y1="120" x2="89" y2="138" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="100" y="134" text-anchor="start">読んだ結果で3つに分ける</text>
+<rect x="24" y="140" width="130" height="64" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="162" text-anchor="start">指定の記述あり</text>
+<text x="34" y="180" text-anchor="start">特記仕様書などに</text>
+<text x="34" y="194" text-anchor="start">特別の定めがある</text>
+<line x1="154" y1="172" x2="180" y2="172" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="182" y="140" width="184" height="64" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text class="b" x="192" y="162" text-anchor="start">第19条の変更</text>
+<text x="192" y="180" text-anchor="start">発注者が内容を通知し</text>
+<text x="192" y="194" text-anchor="start">設計図書を変更する</text>
+<rect x="24" y="218" width="130" height="92" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="34" y="240" text-anchor="start">記載なし</text>
+<text x="34" y="258" text-anchor="start">任意と読む。ただし</text>
+<text x="34" y="272" text-anchor="start">図面だけの場合は</text>
+<text x="34" y="286" text-anchor="start">他の書類と団体の</text>
+<text x="34" y="300" text-anchor="start">規程で確かめる</text>
+<line x1="154" y1="264" x2="180" y2="264" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="182" y="218" width="184" height="92" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text class="b" x="192" y="240" text-anchor="start">現地条件の違いを見る</text>
+<text x="192" y="258" text-anchor="start">違いあり: 第18条の</text>
+<text x="192" y="272" text-anchor="start">通知と確認へ進む</text>
+<text x="192" y="290" text-anchor="start">違いなし: 受注者が</text>
+<text x="192" y="304" text-anchor="start">施工計画書を修正する</text>
+<rect x="24" y="324" width="130" height="78" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text class="b" x="34" y="346" text-anchor="start">書類が食い違う</text>
+<text x="34" y="364" text-anchor="start">特記と回答書で</text>
+<text x="34" y="378" text-anchor="start">記述が合わない</text>
+<line x1="154" y1="363" x2="180" y2="363" stroke="#555" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="182" y="324" width="184" height="78" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text class="b" x="192" y="346" text-anchor="start">監督職員に確認</text>
+<text x="192" y="364" text-anchor="start">優先の扱いは団体の</text>
+<text x="192" y="378" text-anchor="start">規程で確かめる。</text>
+<text x="192" y="392" text-anchor="start">確認なしに進めない</text>
+<rect x="24" y="420" width="18" height="14" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="50" y="432" text-anchor="start">書類で確かめる箇所</text>
+<rect x="190" y="420" width="18" height="14" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="216" y="432" text-anchor="start">協議・通知が要る箇所</text>
+<rect x="24" y="444" width="18" height="14" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="50" y="456" text-anchor="start">書類間の食い違い</text>
+<text x="24" y="484" text-anchor="start">自作の例。判断の順序の整理で、国の定めではない</text>
+</svg>

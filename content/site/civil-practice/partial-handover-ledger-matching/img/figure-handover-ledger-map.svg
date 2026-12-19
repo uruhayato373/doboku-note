@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="約款の指定・検査と引渡し・部分使用と、道路法の供用開始の公示・団体の台帳登録を、照らす書類と記録に対応させた表">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.u{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style>
+<marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker></defs>
+<text class="b" x="20" y="30">約款の行為</text>
+<text class="b" x="205" y="30">照らす書類・記録</text>
+<rect class="k" x="20" y="44" width="165" height="52" rx="6"/>
+<text class="b" x="30" y="66">指定</text><text class="s" x="30" y="84">設計図書・約款第39条第1項</text>
+<path d="M186 70H203" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+<rect class="k" x="205" y="44" width="165" height="52" rx="6"/>
+<text class="b" x="215" y="66">図面の測点・範囲</text><text class="s" x="215" y="84">指定の線と同じか</text>
+<rect class="k" x="20" y="110" width="165" height="52" rx="6"/>
+<text class="b" x="30" y="132">検査と引渡し</text><text class="s" x="30" y="150">約款第32条・第39条</text>
+<path d="M186 136H203" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+<rect class="k" x="205" y="110" width="165" height="52" rx="6"/>
+<text class="b" x="215" y="132">引渡しの日付</text><text class="s" x="215" y="150">検査・引渡しの記録</text>
+<rect class="u" x="20" y="176" width="165" height="52" rx="6"/>
+<text class="b" x="30" y="198">部分使用</text><text class="s" x="30" y="216">約款第34条（引渡しでない）</text>
+<path d="M186 202H203" stroke="#2e6da4" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+<rect class="u" x="205" y="176" width="165" height="52" rx="6"/>
+<text class="b" x="215" y="198">承諾の書面</text><text class="s" x="215" y="216">範囲と期間の記録</text>
+<rect class="j" x="20" y="242" width="165" height="52" rx="6"/>
+<text class="b" x="30" y="264">供用開始の公示</text><text class="s" x="30" y="282">道路法第18条第2項</text>
+<path d="M186 268H203" stroke="#3a7d44" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+<rect class="j" x="205" y="242" width="165" height="52" rx="6"/>
+<text class="b" x="215" y="264">道路台帳の調書</text><text class="s" x="215" y="282">区間と年月日（法第28条）</text>
+<rect class="w" x="20" y="308" width="165" height="52" rx="6"/>
+<text class="b" x="30" y="330">財産への登録</text><text class="s" x="30" y="348">団体の規程で確かめる</text>
+<path d="M186 334H203" stroke="#d4a017" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+<rect class="w" x="205" y="308" width="165" height="52" rx="6"/>
+<text class="b" x="215" y="330">公有財産台帳など</text><text class="s" x="215" y="348">様式・時期は団体ごと</text>
+<rect class="u" x="20" y="384" width="350" height="92" rx="6"/>
+<text class="b" x="32" y="408">日付は同じとは限らない</text>
+<text x="32" y="432">引渡し日・使用の承諾日・供用の公示日は、</text>
+<text x="32" y="452">別々の行に、別々の根拠で書く。</text>
+<text class="s" x="32" y="470">対応は、この記事の自作の整理</text>
+</svg>

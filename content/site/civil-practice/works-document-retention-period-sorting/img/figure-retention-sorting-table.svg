@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="書類の種類ごとに、団体の規程・建設業法施行規則・交付要綱の保存年限と起算日、満了日を並べた仕分表の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.h{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s b" x="30" y="22" text-anchor="start">書類の種類／規程と起算日</text>
+<text class="s b" x="360" y="22" text-anchor="end">満了日</text>
+<rect class="k" x="24" y="32" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="51" text-anchor="start">契約書・変更契約書</text>
+<text class="b" x="356" y="51" text-anchor="end">R18.3.31</text>
+<text class="s" x="34" y="68" text-anchor="start">団体の規程 10年／起算 R8.4.1</text>
+<rect class="k" x="24" y="82" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="101" text-anchor="start">検査調書</text>
+<text class="b" x="356" y="101" text-anchor="end">R18.3.31</text>
+<text class="s" x="34" y="118" text-anchor="start">団体の規程 10年／起算 R8.4.1</text>
+<rect class="k" x="24" y="132" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="151" text-anchor="start">工事写真・打合せ簿</text>
+<text class="b" x="356" y="151" text-anchor="end">R13.3.31</text>
+<text class="s" x="34" y="168" text-anchor="start">団体の規程 5年／起算 R8.4.1</text>
+<rect class="k" x="24" y="182" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="201" text-anchor="start">支出の書類（支払 R8.4.20）</text>
+<text class="b" x="356" y="201" text-anchor="end">R14.3.31</text>
+<text class="s" x="34" y="218" text-anchor="start">団体の規程 5年／起算 R9.4.1</text>
+<rect class="j" x="24" y="232" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="251" text-anchor="start">受注者の帳簿</text>
+<text class="b" x="356" y="251" text-anchor="end">R13.3.10</text>
+<text class="s" x="34" y="268" text-anchor="start">施行規則 5年／引渡し R8.3.10</text>
+<rect class="j" x="24" y="282" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="301" text-anchor="start">受注者の完成図・施工体系図</text>
+<text class="b" x="356" y="301" text-anchor="end">R18.3.10</text>
+<text class="s" x="34" y="318" text-anchor="start">施行規則 10年／引渡し R8.3.10</text>
+<rect class="w" x="24" y="332" width="342" height="44" rx="6"/>
+<text class="b" x="34" y="351" text-anchor="start">補助事業の経理帳簿</text>
+<text class="b" x="356" y="351" text-anchor="end">R13.3.31</text>
+<text class="s" x="34" y="368" text-anchor="start">交付要綱の例 5年／終了 R8.3.31</text>
+<rect class="d" x="24" y="386" width="342" height="58" rx="6"/>
+<text class="b" x="34" y="406" text-anchor="start">最も遅い満了は R18.3.31</text>
+<text class="s" x="34" y="424" text-anchor="start">団体の契約書・検査調書。受注者の図書の R18.3.10 より後</text>
+<rect class="k" x="24" y="458" width="10" height="10" rx="2"/><text class="s" x="38" y="467" text-anchor="start">団体の規程</text>
+<rect class="j" x="108" y="458" width="10" height="10" rx="2"/><text class="s" x="122" y="467" text-anchor="start">受注者の法令</text>
+<rect class="w" x="204" y="458" width="10" height="10" rx="2"/><text class="s" x="218" y="467" text-anchor="start">補助要綱</text>
+<text class="s" x="24" y="486" text-anchor="start">自作の例。年限と日付は架空の A 市の例。R は令和</text>
+</svg>

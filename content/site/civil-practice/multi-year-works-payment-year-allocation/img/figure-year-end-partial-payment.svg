@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="年度末に出来高が予定を超えたとき、翌年度の当初に部分払を請求するまでの流れ。年度の境目は3月31日と4月1日。出来形の確認、14日以内の検査、確認後の請求と14日以内の支払の順で、支払の年度は団体の財務規則で確かめる">
+<!-- 自作の流れ図。約款の条番号は公共工事標準請負契約約款（令和7年12月2日改正） -->
+<defs>
+<style>
+text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+.b { font-weight: bold; fill: #1a3a5c; }
+.h { font-size: 13px; font-weight: bold; fill: #1a3a5c; }
+.s { font-size: 11px; fill: #555; }
+.sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+.wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+.brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+.pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+.warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+.dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+.dash { fill: #fff; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.bnd { stroke: #b22234; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+.ark { stroke: #555; stroke-width: 2; fill: none; }
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker>
+</defs>
+<rect x="40" y="16" width="320" height="76" class="warn"/>
+<text x="54" y="38" class="h">年度末（3月31日）</text>
+<text x="54" y="58">出来高が予定を超える</text>
+<text x="54" y="76">年度1：実績7,000＞予定6,000（万円）（自作の例）</text>
+<line x1="200" y1="92" x2="200" y2="140" class="ark" marker-end="url(#ak)"/>
+<line x1="14" y1="114" x2="366" y2="114" class="bnd"/>
+<text x="16" y="108" class="s">3月31日</text><text x="16" y="130" class="s">4月1日</text>
+<rect x="40" y="142" width="320" height="76" class="brand"/>
+<text x="54" y="164" class="h">翌年度の当初（4月1日から）</text>
+<text x="54" y="184">超過した出来高の部分払（第42条第1項）</text>
+<text x="54" y="202">予算を執行できる時期より前は請求不可</text>
+<line x1="200" y1="218" x2="200" y2="242" class="ark" marker-end="url(#ak)"/>
+<rect x="40" y="244" width="320" height="58" class="brand"/>
+<text x="54" y="266" class="h">出来形の確認（第38条第2項・第3項）</text>
+<text x="54" y="286">請求から14日以内に発注者が検査</text>
+<line x1="200" y1="302" x2="200" y2="326" class="ark" marker-end="url(#ak)"/>
+<rect x="40" y="328" width="320" height="58" class="pos"/>
+<text x="54" y="350" class="h">部分払の請求と支払（第38条第5項）</text>
+<text x="54" y="370">確認の後に請求、請求から14日以内に支払</text>
+<rect x="40" y="402" width="320" height="84" class="dash"/>
+<text x="54" y="424" class="h">どの年度の予算から払うか</text>
+<text x="54" y="446">履行のあった日の属する年度（施行令第143条第4号）</text>
+<text x="54" y="464">部分払の各回の置き方は、団体の財務規則で確かめる</text>
+</svg>

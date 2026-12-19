@@ -1,0 +1,82 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="完成が 69 日目で工期末の 66 日目を 3 日超える実績の工程と、計画の工程、止まった日の位置">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1; }
+      .nb { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1; }
+      .wt { fill: #fff3cd; stroke: #d4a017; stroke-width: 1; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1; }
+  </style>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">工程の比較（自作の例・架空の数値）</text>
+  <text class="m" x="24" y="36" text-anchor="start">横軸は稼働日。休止した日を色で重ねた</text>
+  <text class="b" x="24" y="60" text-anchor="start">計画</text>
+  <text class="b" x="292" y="60" text-anchor="end">完成 60 日目</text>
+  <text x="24" y="77" text-anchor="start">A 準備</text>
+  <rect class="nb" x="64.0" y="68" width="21.6" height="11"/>
+  <text x="24" y="94" text-anchor="start">B 掘削</text>
+  <rect class="nb" x="85.6" y="85" width="64.7" height="11"/>
+  <text x="24" y="111" text-anchor="start">C 基礎</text>
+  <rect class="nb" x="150.3" y="102" width="43.1" height="11"/>
+  <text x="24" y="128" text-anchor="start">D 躯体</text>
+  <rect class="nb" x="193.4" y="119" width="86.3" height="11"/>
+  <text x="24" y="145" text-anchor="start">E 埋戻し</text>
+  <rect class="nb" x="279.7" y="136" width="43.1" height="11"/>
+  <text x="24" y="162" text-anchor="start">F 側溝</text>
+  <rect class="nb" x="150.3" y="153" width="51.8" height="11"/>
+  <text class="b" x="24" y="182" text-anchor="start">実績</text>
+  <text class="b" x="292" y="182" text-anchor="end">完成 69 日目</text>
+  <text x="24" y="199" text-anchor="start">A 準備</text>
+  <rect class="nb" x="64.0" y="190" width="21.6" height="11"/>
+  <text x="24" y="216" text-anchor="start">B 掘削</text>
+  <rect class="nb" x="85.6" y="207" width="77.7" height="11"/>
+  <rect class="dng" x="94.2" y="207" width="4.3" height="11"/>
+  <rect class="dng" x="98.5" y="207" width="4.3" height="11"/>
+  <rect class="dng" x="124.4" y="207" width="4.3" height="11"/>
+  <text x="24" y="233" text-anchor="start">C 基礎</text>
+  <rect class="nb" x="163.2" y="224" width="51.8" height="11"/>
+  <rect class="dng" x="167.5" y="224" width="4.3" height="11"/>
+  <rect class="dng" x="171.9" y="224" width="4.3" height="11"/>
+  <text x="24" y="250" text-anchor="start">D 躯体</text>
+  <rect class="nb" x="215.0" y="241" width="94.9" height="11"/>
+  <rect class="dng" x="253.8" y="241" width="4.3" height="11"/>
+  <rect class="dng" x="258.1" y="241" width="4.3" height="11"/>
+  <text x="24" y="267" text-anchor="start">E 埋戻し</text>
+  <rect class="nb" x="309.9" y="258" width="51.8" height="11"/>
+  <rect class="dng" x="318.5" y="258" width="4.3" height="11"/>
+  <rect class="dng" x="331.5" y="258" width="4.3" height="11"/>
+  <text x="24" y="284" text-anchor="start">F 側溝</text>
+  <rect class="nb" x="163.2" y="275" width="64.7" height="11"/>
+  <rect class="wt" x="167.5" y="275" width="4.3" height="11"/>
+  <rect class="wt" x="171.9" y="275" width="4.3" height="11"/>
+  <rect class="wt" x="180.5" y="275" width="4.3" height="11"/>
+  <line x1="322.8" y1="64" x2="322.8" y2="292" stroke="#555" stroke-width="1" stroke-dasharray="1 2"/>
+  <line x1="348.7" y1="64" x2="348.7" y2="292" stroke="#b22234" stroke-width="1"/>
+  <line x1="361.7" y1="64" x2="361.7" y2="292" stroke="#1a3a5c" stroke-width="1"/>
+  <line x1="64" y1="298" x2="366" y2="298" stroke="#8a8a8a" stroke-width="1"/>
+  <line x1="64.0" y1="298" x2="64.0" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="64.0" y="314" text-anchor="middle">1</text>
+  <line x1="102.8" y1="298" x2="102.8" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="102.8" y="314" text-anchor="middle">10</text>
+  <line x1="146.0" y1="298" x2="146.0" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="146.0" y="314" text-anchor="middle">20</text>
+  <line x1="189.1" y1="298" x2="189.1" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="189.1" y="314" text-anchor="middle">30</text>
+  <line x1="232.3" y1="298" x2="232.3" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="232.3" y="314" text-anchor="middle">40</text>
+  <line x1="275.4" y1="298" x2="275.4" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="275.4" y="314" text-anchor="middle">50</text>
+  <line x1="318.5" y1="298" x2="318.5" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="318.5" y="314" text-anchor="middle">60</text>
+  <line x1="361.7" y1="298" x2="361.7" y2="302" stroke="#8a8a8a" stroke-width="1"/>
+  <text class="m" x="361.7" y="314" text-anchor="middle">70</text>
+  <text class="m" x="366" y="328" text-anchor="end">稼働日</text>
+  <text x="24" y="346" text-anchor="start">点線 ＝ 計画の完成（60 日目）</text>
+  <line x1="24" y1="356" x2="38" y2="356" stroke="#b22234" stroke-width="1"/>  <text x="44" y="360" text-anchor="start">契約の工期末（66 日目）</text>
+  <line x1="24" y1="372" x2="38" y2="372" stroke="#1a3a5c" stroke-width="1"/>  <text x="44" y="376" text-anchor="start">実績の完成（69 日目）。3 日超える</text>
+  <rect class="dng" x="24" y="386" width="14" height="9"/>  <text x="44" y="394" text-anchor="start">最長の経路が止まった日</text>
+  <rect class="wt" x="200" y="386" width="14" height="9"/>  <text x="220" y="394" text-anchor="start">余裕のある F が止まった日</text>
+</svg>

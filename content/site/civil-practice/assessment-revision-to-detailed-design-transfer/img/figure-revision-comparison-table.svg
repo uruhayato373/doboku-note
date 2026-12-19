@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="査定の決定内容と実施設計の内容を並べ、差と対応を書き込む対照表の例。延長、工事費、根固工、法長、起点側の5行。数値は架空">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:11px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.h{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.c{fill:#fff;stroke:#d7d7d7;stroke-width:1}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1}
+.p{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1}
+</style></defs>
+<rect class="h" x="10" y="20" width="50" height="30"/><rect class="h" x="60" y="20" width="62" height="30"/><rect class="h" x="122" y="20" width="62" height="30"/><rect class="h" x="184" y="20" width="62" height="30"/><rect class="h" x="246" y="20" width="66" height="30"/><rect class="h" x="312" y="20" width="78" height="30"/>
+<text class="b" x="16" y="39" text-anchor="start">項目</text><text class="b" x="66" y="39" text-anchor="start">査定決定</text><text class="b" x="128" y="39" text-anchor="start">付箋</text><text class="b" x="190" y="39" text-anchor="start">実施設計</text><text class="b" x="252" y="39" text-anchor="start">差</text><text class="b" x="318" y="39" text-anchor="start">対応</text>
+<rect class="c" x="10" y="50" width="50" height="56"/><rect class="c" x="60" y="50" width="62" height="56"/><rect class="c" x="122" y="50" width="62" height="56"/><rect class="c" x="184" y="50" width="62" height="56"/><rect class="d" x="246" y="50" width="66" height="56"/><rect class="d" x="312" y="50" width="78" height="56"/>
+<text x="16" y="82" text-anchor="start">延長</text><text x="66" y="82" text-anchor="start">80m</text><text x="128" y="82" text-anchor="start">20m減</text><text x="190" y="82" text-anchor="start">100m</text><text x="252" y="82" text-anchor="start">+20m</text><text x="318" y="82" text-anchor="start">80mに直す</text>
+<rect class="c" x="10" y="106" width="50" height="56"/><rect class="c" x="60" y="106" width="62" height="56"/><rect class="c" x="122" y="106" width="62" height="56"/><rect class="c" x="184" y="106" width="62" height="56"/><rect class="d" x="246" y="106" width="66" height="56"/><rect class="d" x="312" y="106" width="78" height="56"/>
+<text x="16" y="138" text-anchor="start">工事費</text><text x="66" y="138" text-anchor="start">640万円</text><text x="128" y="138" text-anchor="start">なし</text><text x="190" y="138" text-anchor="start">800万円</text><text x="252" y="138" text-anchor="start">+160万円</text><text x="318" y="138" text-anchor="start">額も直す</text>
+<rect class="c" x="10" y="162" width="50" height="56"/><rect class="c" x="60" y="162" width="62" height="56"/><rect class="c" x="122" y="162" width="62" height="56"/><rect class="c" x="184" y="162" width="62" height="56"/><rect class="w" x="246" y="162" width="66" height="56"/><rect class="w" x="312" y="162" width="78" height="56"/>
+<text x="16" y="194" text-anchor="start">根固工</text><text x="66" y="194" text-anchor="start">なし</text><text x="128" y="194" text-anchor="start">足さない</text><text x="190" y="194" text-anchor="start">あり</text><text x="252" y="194" text-anchor="start">追加</text><text x="318" y="194" text-anchor="start">県へ確認</text>
+<rect class="c" x="10" y="218" width="50" height="56"/><rect class="c" x="60" y="218" width="62" height="56"/><rect class="c" x="122" y="218" width="62" height="56"/><rect class="c" x="184" y="218" width="62" height="56"/><rect class="p" x="246" y="218" width="66" height="56"/><rect class="p" x="312" y="218" width="78" height="56"/>
+<text x="16" y="250" text-anchor="start">法長</text><text x="66" y="250" text-anchor="start">5.0m</text><text x="128" y="250" text-anchor="start">なし</text><text x="190" y="250" text-anchor="start">5.0m</text><text x="252" y="250" text-anchor="start">0</text><text x="318" y="250" text-anchor="start">済</text>
+<rect class="c" x="10" y="274" width="50" height="56"/><rect class="c" x="60" y="274" width="62" height="56"/><rect class="c" x="122" y="274" width="62" height="56"/><rect class="c" x="184" y="274" width="62" height="56"/><rect class="w" x="246" y="274" width="66" height="56"/><rect class="w" x="312" y="274" width="78" height="56"/>
+<text x="16" y="306" text-anchor="start">起点側</text><text x="66" y="306" text-anchor="start">未申請</text><text x="128" y="306" text-anchor="start">確認済</text><text x="190" y="306" text-anchor="start">未調査</text><text x="252" y="306" text-anchor="start">後で協議</text><text x="318" y="306" text-anchor="start">経過を残す</text>
+<text class="b" x="14" y="364" text-anchor="start">読み方</text>
+<text class="s" x="14" y="386" text-anchor="start">差が 0 でない行は、対応の欄を必ず埋める</text>
+<text class="s" x="14" y="406" text-anchor="start">付箋の指示は、実施設計の欄で反映を確かめる</text>
+<text class="s" x="14" y="426" text-anchor="start">査定で未申請の行は、後の協議へ回す</text>
+<text class="s" x="14" y="470" text-anchor="start">自作の様式の例です。数値は架空で、</text>
+<text class="s" x="14" y="488" text-anchor="start">国の定めた様式ではありません</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="契約ごとの予定価格が400万円を超えるかで、相手方の選定理由の公表と決裁の記録の照らし合わせへ進む流れ。自作の例">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-size: 12px; font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .l { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .r { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .own { fill: #f5f5f5; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <text class="m" x="24" y="20" text-anchor="start">単位は万円。契約ごとの予定価格で読む（自作の例）</text>
+  <rect class="l" x="24" y="36" width="342" height="40" rx="6"/>
+  <text class="b" x="195" y="61" text-anchor="middle">契約ごとの予定価格を確かめる</text>
+  <path d="M195,76L195,96" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="r" x="24" y="96" width="342" height="40" rx="6"/>
+  <text class="b" x="195" y="121" text-anchor="middle">予定価格は400万円を超えるか</text>
+  <path d="M104,136L104,176" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <path d="M286,136L286,176" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <text x="112" y="160" text-anchor="start">超えない</text>
+  <text x="294" y="160" text-anchor="start">超える</text>
+  <rect class="own" x="24" y="180" width="160" height="120" rx="6"/>
+  <text x="34" y="202" text-anchor="start">第7条第2項の公表</text>
+  <text x="34" y="220" text-anchor="start">は対象外</text>
+  <text x="34" y="256" text-anchor="start">条例・要綱で範囲を</text>
+  <text x="34" y="274" text-anchor="start">広げていないか</text>
+  <text x="34" y="292" text-anchor="start">（団体の規程で確かめる）</text>
+  <rect class="l" x="206" y="180" width="160" height="120" rx="6"/>
+  <text x="216" y="206" text-anchor="start">随意契約なら</text>
+  <text x="216" y="226" text-anchor="start">相手方を選んだ</text>
+  <text x="216" y="246" text-anchor="start">理由を公表する</text>
+  <text x="216" y="266" text-anchor="start">（第10号）</text>
+  <path d="M104,300L104,336" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <path d="M286,300L286,336" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ak)"/>
+  <rect class="own" x="24" y="340" width="160" height="100" rx="6"/>
+  <text x="34" y="364" text-anchor="start">公表しなくても</text>
+  <text x="34" y="384" text-anchor="start">号・理由・経過は</text>
+  <text x="34" y="404" text-anchor="start">決裁で追えるか</text>
+  <text x="34" y="424" text-anchor="start">（団体の規程）</text>
+  <rect class="l" x="206" y="340" width="160" height="100" rx="6"/>
+  <text x="216" y="364" text-anchor="start">公表した理由を</text>
+  <text x="216" y="384" text-anchor="start">決裁の号・理由・</text>
+  <text x="216" y="404" text-anchor="start">見積依頼先の経過</text>
+  <text x="216" y="424" text-anchor="start">と照らして確かめる</text>
+  <text class="m" x="24" y="466" text-anchor="start">この記事の自作の例。団体の様式ではない</text>
+  <text class="m" x="24" y="484" text-anchor="start">400万円は適正化法施行令の線で、別表第五の額とは別</text>
+</svg>

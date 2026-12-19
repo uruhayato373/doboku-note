@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="現場から搬出先 A と B への直線と通行可能な経路を並べ、人口集中地区と重量制限の橋を示した経路の比較図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.r{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.x{stroke:#8a8a8a;stroke-width:1.5;fill:none;stroke-dasharray:6 4}
+</style></defs>
+<text class="s" x="30" y="26" text-anchor="start">自作の例（架空の数値・縮尺なしの模式図）</text>
+<path class="r" d="M68 100 L292 100"/>
+<text class="s" x="180" y="90" text-anchor="middle">3.0 km・人口集中地区なし</text>
+<path class="x" d="M66 106 L292 286"/>
+<rect class="d" x="145" y="183" width="70" height="24" rx="3"/>
+<text class="s" x="180" y="199" text-anchor="middle">橋 6t 制限</text>
+<text class="s" x="366" y="250" text-anchor="end">直線 4.0 km</text>
+<path class="r" d="M60 108 L60 290 L100 290"/>
+<rect class="w" x="100" y="270" width="130" height="40" rx="3"/>
+<text class="s" x="165" y="286" text-anchor="middle">人口集中地区</text>
+<text class="s" x="165" y="302" text-anchor="middle">1.0 km</text>
+<path class="r" d="M230 290 L292 290"/>
+<text class="s" x="261" y="308" text-anchor="middle">2.0 km</text>
+<text class="s" x="68" y="200" text-anchor="start">2.2 km</text>
+<circle class="k" cx="60" cy="100" r="8"/>
+<text class="b" x="60" y="80" text-anchor="middle">現場</text>
+<circle class="j" cx="300" cy="100" r="8"/>
+<text class="b" x="300" y="80" text-anchor="middle">搬出先 A</text>
+<circle class="j" cx="300" cy="290" r="8"/>
+<text class="b" x="300" y="322" text-anchor="middle">搬出先 B</text>
+<path class="x" d="M30 346 L60 346"/>
+<text class="s" x="68" y="350" text-anchor="start">地図上の直線</text>
+<path class="r" d="M200 346 L230 346"/>
+<text class="s" x="238" y="350" text-anchor="start">通れる経路</text>
+<rect class="w" x="30" y="362" width="30" height="14" rx="2"/>
+<text class="s" x="68" y="374" text-anchor="start">人口集中地区</text>
+<rect class="d" x="200" y="362" width="30" height="14" rx="2"/>
+<text class="s" x="238" y="374" text-anchor="start">通行できない橋</text>
+<rect class="k" x="24" y="388" width="342" height="98" rx="6"/>
+<text class="b" x="36" y="408" text-anchor="start">A: 3.0 km・無し → 3.0km以下</text>
+<text class="b" x="36" y="426" text-anchor="start">B: 2.2 + 1.0 + 2.0 = 5.2 km・有り → 6.0km以下</text>
+<text class="s" x="36" y="446" text-anchor="start">直線 4.0 km は 10t ダンプが橋を渡れず使えない</text>
+<text class="s" x="36" y="464" text-anchor="start">経路の幅員・重量制限・境界図は現地と資料で確かめる</text>
+<text class="s" x="36" y="478" text-anchor="start">（起点・終点の取り方は自団体の基準で確かめる）</text>
+</svg>

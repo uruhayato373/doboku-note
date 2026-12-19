@@ -1,0 +1,41 @@
+<!-- authored 2026-12-18 doboku-note 自作。着手から支払までの日付の前後を5段で確かめる流れ。日付だけで判断できる段と、設計図書・規則で確かめる段を色分けする -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="日付の前後を5段階で確かめる流れ。指示は着手より前か、変更契約は支払より前か、追加の中身は変更でよいか、検査の合格は請求より前か、支払の年度は履行の日と合うかの順で、日付だけで判断できる段と規則で確かめる段を色で分ける。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .lb { fill: #ffffff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .dim { stroke: #222; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="brand" x="10" y="12" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="36">1 指示の日付は、着手の日より前か</text>
+  <text class="m" x="24" y="55">指示書と監督員の記録の日付を並べる</text>
+  <path class="dim" d="M200,69V84" marker-end="url(#a)"/>
+  <rect class="brand" x="10" y="86" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="110">2 変更契約の日付は、支払の日より前か</text>
+  <text class="m" x="24" y="129">契約書の欠けと、別の契約への置換えを見る</text>
+  <path class="dim" d="M200,143V158" marker-end="url(#a)"/>
+  <rect class="warn" x="10" y="160" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="184">3 追加の中身は、変更でよいのか</text>
+  <text class="m" x="24" y="203">別発注にすべき工事でないかを設計図書で確かめる</text>
+  <path class="dim" d="M200,217V232" marker-end="url(#a)"/>
+  <rect class="brand" x="10" y="234" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="258">4 検査の合格は、請求の日より前か</text>
+  <text class="m" x="24" y="277">完成通知から検査、請求、支払の順を見る</text>
+  <path class="dim" d="M200,291V306" marker-end="url(#a)"/>
+  <rect class="warn" x="10" y="308" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="24" y="332">5 支払の年度は、履行の日と合うか</text>
+  <text class="m" x="24" y="351">履行の日の考え方は自治体の規則で確かめる</text>
+  <rect class="lb" x="10" y="384" width="380" height="82" rx="8"/>
+  <rect class="brand" x="22" y="396" width="30" height="16" rx="3"/>
+  <text x="62" y="408">日付だけで判断できる</text>
+  <rect class="warn" x="22" y="420" width="30" height="16" rx="3"/>
+  <text x="62" y="432">設計図書・自治体の規則で確かめる</text>
+  <text class="m" x="22" y="456">1、2、4 は日付の表だけで前後を読める</text>
+</svg>

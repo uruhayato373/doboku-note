@@ -986,3 +986,36 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
 - **/standards-data/ のクロール済み・未登録**: 446 件 → 460 件。減っていない。robots で止めた後は Google が再クロールしないので、記録が古いまま残る型と読む。別に「robots でブロック」が 0 件 → 99 件に増えた。読者向けのページではないので、0 にする作業はしない
 - **判定**: sitemap 内の未クロールは「減った」で確定。どの施策が効いたかは分けられない（sitemap の整理・クロールの停止・リンク・登録リクエストを同時に入れた）。/standards-data/ は効果なし（件数は減らない）と記録する
 - **読み方の注意**: 12/10 の検出・未登録 147 件は、12/03 の基準書の URL 変更で新しくなったページで、この判定の対象とは別
+
+### 2026-12-19（週次・自動レビュー）
+
+- **観測**: GSC page 11-17〜12-14（1000 行打ち切り）・query 同窓 5,324 行・GA4 11-20〜12-17・ダイジェスト W50（12-07〜12-13）。P1 上限内 0・P2/P6 未確認・P3 3 件（うち 2 件は r08-answers の季節）・P4 4 件・P5 4 件＋束 1・P7 2 件・P8 低単価 12 件（暫定）。週クリック 732 は基線比 -88.1% だが、基線が W48 の解答速報の山を含むため平常比ではない
+- **上位候補と推奨**
+  - P3 `/exam/concrete-chief-engineer`: 週クリック 27（基線 110・-75.5%）→ 解答速報の山明けか順位低下かを現物で切り分け。年明け 2 週で戻らなければ再浮上
+  - P5 孤児クエリ「制約理論」「工程管理曲線」「品質証明書」: 表示 57 / 51 / 42・順位 40 / 55 / 36 → 既存記事に論点があるかを確認し、強化先を 1 束で決める（新規ページは作らない）
+  - P4 `/practice/formwork-removal-timing`（継続）: GA4 28 日 705 セッション・エンゲージ率 87%・AdSense 週収益が全体最上位 → 前週の CTA 0% の現物確認が済んだかを照合。実験化するなら 1 URL で propose
+  - 他 9 件 → improvements/2026-12-19.md
+- **トリアージ待ち**
+  - OPP-f4837710b0（concrete-chief-engineer の P3）→ 保留（年明け 2 週で再確認）
+  - OPP-7bd7199455・OPP-24bfcb3676（`pe-first-stage/primary/r06-basic` の減衰と CTA 0%）→ 保留（一次の季節の山明けと同系統）
+  - OPP-1fbdb51c67・f6e3934d57・850db789af（r08-answers 3 本）→ 却下（季節要因・前週裁定どおり）
+  - OPP-eb8904d60b ほか（EXP-011・016・045・046・052・060・061・062・066 の期限超過）→ verdict / close。EXP-066 は baseline が無く前後比較不能
+  - P5（孤児クエリ・matrix-organization・総監キーワード 11〜41 位圏の束）と P4 は OPP なし → 起票の要否を growth-triage で判断。formwork-removal-timing の OPP-00f0fed9d2 は今週のダイジェストに出ていない
+- **注記**: 自動生成・人間の上書き歓迎。P1/2/6/7 の表示上限外（SEO 57・収益 198 件）と P6（全体の page×query なし）は未確認。AdSense は 500/1,447 行の暫定値で前週比なし。「安全パトロール」（表示 108・39 位）は前週の総監キーワード束に safety-patrol があり、受けるページの有無は未照合
+
+### 2026-12-19（coverage・自動レビュー）
+
+- **観測**（batch 2026-12-18・history を正）: inspected 2,471 / sitemap 2,471（前回 2,293・+178）・indexed 2,269・ratio 91.8%（前回 12-10 の 86.4% から +5.4pt）・discovered-not-indexed 92（前回 147）・crawled-not-indexed 28（前回 9）・hygiene（404+redirect）0・other 82（前回 156）。results は 2,471 件で partial なし
+- **crawled 9→28 の中身**: 28 件のうち 22 件が前回「登録済み」からの脱落、新規 URL 4 件、継続 2 件。脱落は civil-construction-1 が 7（`textbook/demolition`・`textbook/concrete-materials`・`guide/earthwork-key-points` ほか）、pe-comprehensive-management 5、pe-construction・pe-first-stage 各 2、ほか各 1
+- **新規 +178 の中身**: 登録 113・未登録 65。applied-information-engineer 63/88、fundamental-information-engineer 29/31、it-passport 12/29、administrative-scrivener 5/16、pavement 3/10。未登録は discovered 37・未認識 24・crawled 4
+- **other 82 の中身**: 未認識 42（前回 71）・Google が別の正規ページを選択 40（前回 85）
+- **原因バケット**
+  - 権威性: 軽度に該当。discovered 3.7%（20% 以下）。未登録 202 件は standards 116（tohoku 21・hokuriku 19・kinki 19 ほか）と公開直後の新資格（IT 系・行政書士・舗装）に偏る
+  - 技術: 問題なし。fetch 失敗・robots ブロック・5xx は 0。SUCCESSFUL 以外の 134 件は未クロール（未認識 42＋discovered 92）に一致
+  - hygiene: 軽度に該当。404・redirect・noindex は 0。canonical 不一致 40 件はすべて自ドメイン内の別 URL で、代表 `/standards/kinki/hikkei/12-12`・`12-13`・`12-19` は `/standards/kinki/hikkei/chapters/12-xx` が正規に選ばれている
+- **推奨アクション**
+  - 全体は静観（ratio 改善・discovered 減少。新資格の未登録は公開直後の立ち上がりで、fetch 正常＝権威性）
+  - canonical 不一致: kinki hikkei の `/hikkei/12-xx` と `/hikkei/chapters/12-xx` が二重に存在するかを現物（sitemap・ルーティング）で確認。意図外なら sitemap の掲載 URL を正規側へ揃える修正を backlog に起票
+  - 登録済みから脱落した 22 件は次回 batch で戻るかを追う。2 回連続で crawled のままなら civil-construction-1 の textbook 群を個別に点検
+- **異常フラグ**: なし（ratio 91.8% ≥ 60%・前回比 +5.4pt・discovered 3.7% ≤ 20%・hygiene 0・inspected = sitemap・results 減少なし）
+- **注記**: 自動生成（gsc-index-auditor の診断）・最終決定は人間。前回 batch は git（3e16c34b0）から取り出して比較。canonical 不一致 40 件のうち kinki の件数と二重 URL の実在は未確認。URL ごとの検査日に 12-16 が混在

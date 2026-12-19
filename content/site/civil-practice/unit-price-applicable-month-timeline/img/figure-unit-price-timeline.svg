@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="積算の決裁日から契約日までを月の軸に並べ、資材単価の月号と入札月が4か月離れる例を示す自作の図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .dng { fill: none; stroke: #b22234; stroke-width: 2; }
+      .ax { stroke: #8a8a8a; stroke-width: 2; }
+      .tk { stroke: #8a8a8a; stroke-width: 1.5; }
+    </style>
+  </defs>
+  <line class="ax" x1="120" y1="30" x2="120" y2="400"/>
+  <line class="tk" x1="114" y1="40" x2="126" y2="40"/>
+  <line class="tk" x1="114" y1="120" x2="126" y2="120"/>
+  <line class="tk" x1="114" y1="200" x2="126" y2="200"/>
+  <line class="tk" x1="114" y1="280" x2="126" y2="280"/>
+  <line class="tk" x1="114" y1="360" x2="126" y2="360"/>
+  <text class="b" x="24" y="44" text-anchor="start">4月</text>
+  <text class="b" x="24" y="124" text-anchor="start">5月</text>
+  <text class="b" x="24" y="204" text-anchor="start">6月</text>
+  <text class="b" x="24" y="284" text-anchor="start">7月</text>
+  <text class="b" x="24" y="364" text-anchor="start">8月</text>
+  <rect class="brand" x="136" y="30" width="170" height="22" rx="4"/>
+  <text x="144" y="45" text-anchor="start">資材単価は4月号を採用</text>
+  <circle cx="120" cy="91" r="5" fill="#2e6da4"/>
+  <text x="136" y="95" text-anchor="start">4/20 積算の決裁</text>
+  <circle cx="120" cy="304" r="5" fill="#d4a017"/>
+  <text x="136" y="308" text-anchor="start">7/10 公告</text>
+  <circle cx="120" cy="371" r="5" fill="#d4a017"/>
+  <text x="136" y="368" text-anchor="start">8/5 入札</text>
+  <circle cx="120" cy="389" r="5" fill="#3a7d44"/>
+  <text x="136" y="393" text-anchor="start">8/12 契約</text>
+  <path class="dng" d="M340 42 H350 V366 H340"/>
+  <text class="b" x="330" y="196" text-anchor="end">月号と入札月は</text>
+  <text class="b" x="330" y="212" text-anchor="end">4か月の差</text>
+  <text class="l" x="330" y="228" text-anchor="end">（指針は入札月の実勢）</text>
+  <text class="l" x="24" y="428" text-anchor="start">労務単価は日付で見る。新単価の適用日が</text>
+  <text class="l" x="24" y="444" text-anchor="start">公告・入札・契約のどこに来るかを同じ軸に足す</text>
+  <text class="l" x="24" y="476" text-anchor="start">架空の市の例（設問1）。自作の図で、様式は自作の例</text>
+</svg>

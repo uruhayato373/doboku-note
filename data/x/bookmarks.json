@@ -1,5 +1,1366 @@
 {
   "schemaVersion": 1,
   "_doc": "X でブックマークした投稿の判定。収集は scripts/x/x-bookmarks-collect.mjs（土曜の収集の段 x-bookmarks）、判定は /x-bookmarks。リポジトリは公開なので相手はハッシュ、本文・画像・リンク先は Drive vault の driveFolder にだけ置く。",
-  "bookmarks": []
+  "bookmarks": [
+    {
+      "id": "2132792799288529073",
+      "authorHash": "9dd95c5a32d9",
+      "postedAt": "2026-12-15T11:00:03.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2132792799288529073",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2132405232126792165",
+      "authorHash": "c8476864cc73",
+      "postedAt": "2026-12-14T09:20:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2132405232126792165",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2131977565967675649",
+      "authorHash": "dfdfe905bce5",
+      "postedAt": "2026-12-13T05:00:36.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2131977565967675649",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2131720739049160825",
+      "authorHash": "46d51b030f18",
+      "postedAt": "2026-12-12T12:00:04.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2131720739049160825",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2131764246828462087",
+      "authorHash": "2d4004cc5837",
+      "postedAt": "2026-12-12T14:52:57.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2131764246828462087",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2131532481740300798",
+      "authorHash": "69732e135527",
+      "postedAt": "2026-12-11T23:32:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2131532481740300798",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2131323932649169088",
+      "authorHash": "c1d2c53114db",
+      "postedAt": "2026-12-11T09:43:18.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2131323932649169088",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2130785812589523205",
+      "authorHash": "d13d23ad7aa2",
+      "postedAt": "2026-12-09T22:05:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2130785812589523205",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2130290346487926911",
+      "authorHash": "352b7b0ce8a1",
+      "postedAt": "2026-12-08T13:16:12.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2130290346487926911",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2130422167095373980",
+      "authorHash": "e2907d983ce8",
+      "postedAt": "2026-12-08T22:00:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2130422167095373980",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2129584284885303637",
+      "authorHash": "b5532422cd70",
+      "postedAt": "2026-12-06T14:30:33.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2129584284885303637",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2129426958610227258",
+      "authorHash": "174abde57574",
+      "postedAt": "2026-12-06T04:05:24.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2129426958610227258",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2129945629564850304",
+      "authorHash": "ad056011c204",
+      "postedAt": "2026-12-07T14:26:25.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2129945629564850304",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2125700941156651151",
+      "authorHash": "892556885ecd",
+      "postedAt": "2026-11-25T21:19:32.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2125700941156651151",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2129138039389921437",
+      "authorHash": "41316758af8a",
+      "postedAt": "2026-12-05T08:57:20.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2129138039389921437",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2129006042898190734",
+      "authorHash": "21fce374208e",
+      "postedAt": "2026-12-05T00:12:50.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2129006042898190734",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2128606624105517400",
+      "authorHash": "3b28235880da",
+      "postedAt": "2026-12-03T21:45:41.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2128606624105517400",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2127778399712403744",
+      "authorHash": "f39438c041c6",
+      "postedAt": "2026-12-01T14:54:37.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2127778399712403744",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2127156630118977882",
+      "authorHash": "14f74d9d3f7e",
+      "postedAt": "2026-11-29T21:43:55.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2127156630118977882",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2126954111212175454",
+      "authorHash": "0d40ac8cb8f5",
+      "postedAt": "2026-11-29T08:19:11.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2126954111212175454",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2127375042078277759",
+      "authorHash": "a91b7347d709",
+      "postedAt": "2026-11-30T12:11:49.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2127375042078277759",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2126984336515989759",
+      "authorHash": "0d40ac8cb8f5",
+      "postedAt": "2026-11-29T10:19:17.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2126984336515989759",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2127089459363520723",
+      "authorHash": "d0defcc05440",
+      "postedAt": "2026-11-29T17:17:01.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2127089459363520723",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2127003362789142646",
+      "authorHash": "278abff480a1",
+      "postedAt": "2026-11-29T11:34:54.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2127003362789142646",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2126833798805586189",
+      "authorHash": "46d51b030f18",
+      "postedAt": "2026-11-29T00:21:06.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2126833798805586189",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2126297936149749944",
+      "authorHash": "2762d4e69e87",
+      "postedAt": "2026-11-27T12:51:47.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2126297936149749944",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2010751592346030461",
+      "authorHash": "f7e0469a5883",
+      "postedAt": "2026-01-12T16:31:52.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2010751592346030461",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2125631949825781873",
+      "authorHash": "9e9bdbfbbfe3",
+      "postedAt": "2026-11-25T16:45:23.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2125631949825781873",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2125220486200361009",
+      "authorHash": "d37c7e4c480e",
+      "postedAt": "2026-11-24T13:30:23.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2125220486200361009",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2125400842278969490",
+      "authorHash": "41316758af8a",
+      "postedAt": "2026-11-25T01:27:03.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2125400842278969490",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2125348753532129481",
+      "authorHash": "66895cc5f599",
+      "postedAt": "2026-11-24T22:00:04.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2125348753532129481",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2124635674628505625",
+      "authorHash": "6531bbb2ebe9",
+      "postedAt": "2026-11-22T22:46:33.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2124635674628505625",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096874003160060412",
+      "authorHash": "38779882f18a",
+      "postedAt": "2026-09-07T08:11:35.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096874003160060412",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2124662384497508648",
+      "authorHash": "10c7b685c2c3",
+      "postedAt": "2026-11-23T00:32:41.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2124662384497508648",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2123049648806150457",
+      "authorHash": "1dccd83879b2",
+      "postedAt": "2026-11-18T13:44:15.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2123049648806150457",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096174491139551677",
+      "authorHash": "e7c5812df0f9",
+      "postedAt": "2026-09-05T09:51:58.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096174491139551677",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2122727131159343557",
+      "authorHash": "31ab63b9c0be",
+      "postedAt": "2026-11-17T16:22:41.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2122727131159343557",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2122859687775478090",
+      "authorHash": "c02206035fdb",
+      "postedAt": "2026-11-18T01:09:25.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2122859687775478090",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2122274226556264777",
+      "authorHash": "d2df901dc613",
+      "postedAt": "2026-11-16T10:23:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2122274226556264777",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2122097177556324519",
+      "authorHash": "c91a6f1204cf",
+      "postedAt": "2026-11-15T22:39:28.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2122097177556324519",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2120123611239330298",
+      "authorHash": "22e04cc6f341",
+      "postedAt": "2026-11-10T11:57:13.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2120123611239330298",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2120066677920747542",
+      "authorHash": "2d4004cc5837",
+      "postedAt": "2026-11-10T08:10:59.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2120066677920747542",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2119793412472000837",
+      "authorHash": "b6400031f3d3",
+      "postedAt": "2026-11-09T14:05:08.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2119793412472000837",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2114615575809032336",
+      "authorHash": "52af76833053",
+      "postedAt": "2026-10-26T07:10:15.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2114615575809032336",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2112648802381201813",
+      "authorHash": "7ffb1529bdc7",
+      "postedAt": "2026-10-20T20:55:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2112648802381201813",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2112491025675829281",
+      "authorHash": "36ceb67073d1",
+      "postedAt": "2026-10-20T10:28:03.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2112491025675829281",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2112369721710653659",
+      "authorHash": "1bab99881864",
+      "postedAt": "2026-10-20T02:26:02.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2112369721710653659",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2109905164723515469",
+      "authorHash": "a74691f45063",
+      "postedAt": "2026-10-13T07:12:46.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2109905164723515469",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2108920507773120948",
+      "authorHash": "2ab4db58223f",
+      "postedAt": "2026-10-10T14:00:05.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2108920507773120948",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2109057159195738263",
+      "authorHash": "daef54530097",
+      "postedAt": "2026-10-10T23:03:05.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2109057159195738263",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2108770549560459441",
+      "authorHash": "fe6015c6a127",
+      "postedAt": "2026-10-10T04:04:12.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2108770549560459441",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2107994775467274333",
+      "authorHash": "a270c1abfd42",
+      "postedAt": "2026-10-08T00:41:33.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2107994775467274333",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2106675236318200251",
+      "authorHash": "47bcabc4f203",
+      "postedAt": "2026-10-04T09:18:11.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2106675236318200251",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2106607176014028883",
+      "authorHash": "d5e5d412bf16",
+      "postedAt": "2026-10-04T04:47:44.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2106607176014028883",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2107118550674723298",
+      "authorHash": "2b69ca7b9c80",
+      "postedAt": "2026-10-05T14:39:45.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2107118550674723298",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2106126330563903522",
+      "authorHash": "60281dad2076",
+      "postedAt": "2026-10-02T20:57:01.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2106126330563903522",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2105764170809626727",
+      "authorHash": "72e4bf2cf667",
+      "postedAt": "2026-10-01T20:57:56.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2105764170809626727",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2101779431358693688",
+      "authorHash": "8c458a3f851f",
+      "postedAt": "2026-09-20T21:04:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2101779431358693688",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2100347745043439922",
+      "authorHash": "930b554f51ed",
+      "postedAt": "2026-09-16T22:14:59.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2100347745043439922",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2100468477203284076",
+      "authorHash": "d617a754db73",
+      "postedAt": "2026-09-17T06:14:44.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2100468477203284076",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2100332931156001055",
+      "authorHash": "01f9ef379eb9",
+      "postedAt": "2026-09-16T21:16:07.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2100332931156001055",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2099639785409401082",
+      "authorHash": "4b6846a2da0f",
+      "postedAt": "2026-09-14T23:21:48.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2099639785409401082",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2099642553075486777",
+      "authorHash": "6531bbb2ebe9",
+      "postedAt": "2026-09-14T23:32:48.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2099642553075486777",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2099505746060972117",
+      "authorHash": "4b6846a2da0f",
+      "postedAt": "2026-09-14T14:29:11.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2099505746060972117",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2099470776990585098",
+      "authorHash": "8636c9585a20",
+      "postedAt": "2026-09-14T12:10:14.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2099470776990585098",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2099330034612011100",
+      "authorHash": "ec4d49d19196",
+      "postedAt": "2026-09-14T02:50:58.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2099330034612011100",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2099004598774267926",
+      "authorHash": "d617a754db73",
+      "postedAt": "2026-09-13T05:17:48.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2099004598774267926",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2098435649716244536",
+      "authorHash": "f1b00f3865bf",
+      "postedAt": "2026-09-11T15:37:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2098435649716244536",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2097640192916263311",
+      "authorHash": "6b5f2636f159",
+      "postedAt": "2026-09-09T10:56:08.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2097640192916263311",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2097980906086567967",
+      "authorHash": "cd8b8d591a2c",
+      "postedAt": "2026-09-10T09:30:01.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2097980906086567967",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2097273877160403156",
+      "authorHash": "0d63f00aed67",
+      "postedAt": "2026-09-08T10:40:32.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2097273877160403156",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2097141462362460191",
+      "authorHash": "1b665bbd1dcb",
+      "postedAt": "2026-09-08T01:54:22.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2097141462362460191",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2097444869677478329",
+      "authorHash": "e2907d983ce8",
+      "postedAt": "2026-09-08T22:00:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2097444869677478329",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096923273040982062",
+      "authorHash": "5f549b86eaa4",
+      "postedAt": "2026-09-07T11:27:21.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096923273040982062",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096746166742556893",
+      "authorHash": "843b48557648",
+      "postedAt": "2026-09-06T23:43:36.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096746166742556893",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096820748094730370",
+      "authorHash": "5965b2f779fb",
+      "postedAt": "2026-09-07T04:39:58.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096820748094730370",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096734083997159476",
+      "authorHash": "52f49d4d1dd0",
+      "postedAt": "2026-09-06T22:55:35.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096734083997159476",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096415474267623681",
+      "authorHash": "503ec95aed43",
+      "postedAt": "2026-09-06T01:49:33.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096415474267623681",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2096028826841313535",
+      "authorHash": "c02206035fdb",
+      "postedAt": "2026-09-05T00:13:09.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2096028826841313535",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2095780215419277740",
+      "authorHash": "459301f77b3b",
+      "postedAt": "2026-09-04T07:45:15.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2095780215419277740",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2095748865102328286",
+      "authorHash": "71351f173e1e",
+      "postedAt": "2026-09-04T05:40:41.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2095748865102328286",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2095459757113098551",
+      "authorHash": "a447ca03d0ba",
+      "postedAt": "2026-09-03T10:31:52.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2095459757113098551",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2085760225785839993",
+      "authorHash": "10f2c9ac209b",
+      "postedAt": "2026-08-07T16:09:24.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2085760225785839993",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2084884464652693876",
+      "authorHash": "69b6d1b87439",
+      "postedAt": "2026-08-05T06:09:26.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2084884464652693876",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2084035942512508942",
+      "authorHash": "e8d6eccc206d",
+      "postedAt": "2026-08-02T21:57:42.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2084035942512508942",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072110742720167987",
+      "authorHash": "e957c72c10d2",
+      "postedAt": "2026-07-01T00:11:13.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072110742720167987",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080093204914004075",
+      "authorHash": "3956cd8fc062",
+      "postedAt": "2026-07-23T00:50:40.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080093204914004075",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081696602893496643",
+      "authorHash": "0654148cf673",
+      "postedAt": "2026-07-27T11:02:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081696602893496643",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081501550678253840",
+      "authorHash": "f87b696af5d7",
+      "postedAt": "2026-07-26T22:06:56.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081501550678253840",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081347023975207215",
+      "authorHash": "760470d29ebc",
+      "postedAt": "2026-07-26T11:52:54.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081347023975207215",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081681345244430712",
+      "authorHash": "517ba4495170",
+      "postedAt": "2026-07-27T10:01:23.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081681345244430712",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081646270754742740",
+      "authorHash": "b1c5dab9a901",
+      "postedAt": "2026-07-27T07:42:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081646270754742740",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081348646050914534",
+      "authorHash": "6411ba3f69f9",
+      "postedAt": "2026-07-26T11:59:21.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081348646050914534",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081658444554326425",
+      "authorHash": "72c6a8cb726d",
+      "postedAt": "2026-07-27T08:30:23.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081658444554326425",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081484148733321355",
+      "authorHash": "69732e135527",
+      "postedAt": "2026-07-26T20:57:47.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081484148733321355",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2049734961297514660",
+      "authorHash": "f0b5b1cfcaed",
+      "postedAt": "2026-04-30T06:17:51.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2049734961297514660",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081176366356275230",
+      "authorHash": "52af76833053",
+      "postedAt": "2026-07-26T00:34:46.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081176366356275230",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080922249310441703",
+      "authorHash": "72861d9d3c3e",
+      "postedAt": "2026-07-25T07:45:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080922249310441703",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080877352184103181",
+      "authorHash": "ed48616a3795",
+      "postedAt": "2026-07-25T04:46:36.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080877352184103181",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2081146838565179686",
+      "authorHash": "d5e5d412bf16",
+      "postedAt": "2026-07-25T22:37:26.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2081146838565179686",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080644874886623713",
+      "authorHash": "5b8d6cf59d37",
+      "postedAt": "2026-07-24T13:22:49.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080644874886623713",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080752387694723528",
+      "authorHash": "1b344e6627fb",
+      "postedAt": "2026-07-24T20:30:02.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080752387694723528",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080457718293565501",
+      "authorHash": "3460fd2fd7ce",
+      "postedAt": "2026-07-24T00:59:07.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080457718293565501",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080622050679693331",
+      "authorHash": "7e5b46e241c7",
+      "postedAt": "2026-07-24T11:52:07.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080622050679693331",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080475573642514570",
+      "authorHash": "2da0be8174e3",
+      "postedAt": "2026-07-24T02:10:04.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080475573642514570",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080215052230222063",
+      "authorHash": "574c1167f223",
+      "postedAt": "2026-07-23T08:54:51.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080215052230222063",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080277539281580352",
+      "authorHash": "36ceb67073d1",
+      "postedAt": "2026-07-23T13:03:09.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080277539281580352",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080237518252061036",
+      "authorHash": "166ce2464cda",
+      "postedAt": "2026-07-23T10:24:07.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080237518252061036",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080231418362499413",
+      "authorHash": "6411ba3f69f9",
+      "postedAt": "2026-07-23T09:59:53.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080231418362499413",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080282925791330524",
+      "authorHash": "436e3fa79dee",
+      "postedAt": "2026-07-23T13:24:33.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080282925791330524",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080108573464637552",
+      "authorHash": "267ae0dec287",
+      "postedAt": "2026-07-23T01:51:45.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080108573464637552",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2079902276752470089",
+      "authorHash": "39c49a7ecc0a",
+      "postedAt": "2026-07-22T12:12:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2079902276752470089",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2079749195033100390",
+      "authorHash": "07535cf9da12",
+      "postedAt": "2026-07-22T02:03:42.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2079749195033100390",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2080084911676178913",
+      "authorHash": "f84a640b50c0",
+      "postedAt": "2026-07-23T00:17:43.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2080084911676178913",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2079780589226569883",
+      "authorHash": "52af76833053",
+      "postedAt": "2026-07-22T04:08:27.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2079780589226569883",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2079379189225140602",
+      "authorHash": "cb5164977afa",
+      "postedAt": "2026-07-21T01:33:26.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2079379189225140602",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2079362925094158522",
+      "authorHash": "b1c5dab9a901",
+      "postedAt": "2026-07-21T00:28:48.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2079362925094158522",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2079157500377715057",
+      "authorHash": "f5e829a66a17",
+      "postedAt": "2026-07-20T10:52:31.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2079157500377715057",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2074092890326815120",
+      "authorHash": "96c1b3745f29",
+      "postedAt": "2026-07-06T11:27:34.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2074092890326815120",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077961314971025434",
+      "authorHash": "cb5164977afa",
+      "postedAt": "2026-07-17T03:39:18.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077961314971025434",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2078970837739405822",
+      "authorHash": "96c1b3745f29",
+      "postedAt": "2026-07-19T22:30:47.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2078970837739405822",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2078970835428409531",
+      "authorHash": "96c1b3745f29",
+      "postedAt": "2026-07-19T22:30:47.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2078970835428409531",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2078766934355787808",
+      "authorHash": "5081f578b2db",
+      "postedAt": "2026-07-19T09:00:33.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2078766934355787808",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2078338353981005911",
+      "authorHash": "96c1b3745f29",
+      "postedAt": "2026-07-18T04:37:31.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2078338353981005911",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2078246247539134678",
+      "authorHash": "96c1b3745f29",
+      "postedAt": "2026-07-17T22:31:32.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2078246247539134678",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077902046754480235",
+      "authorHash": "d5e5d412bf16",
+      "postedAt": "2026-07-16T23:43:48.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077902046754480235",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077840406654627930",
+      "authorHash": "4776c10e2c2d",
+      "postedAt": "2026-07-16T19:38:52.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077840406654627930",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077740358293979454",
+      "authorHash": "b1c5dab9a901",
+      "postedAt": "2026-07-16T13:01:18.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077740358293979454",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077546736046993690",
+      "authorHash": "cd8b8d591a2c",
+      "postedAt": "2026-07-16T00:11:55.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077546736046993690",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077234437516087628",
+      "authorHash": "4d22327a633e",
+      "postedAt": "2026-07-15T03:30:57.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077234437516087628",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077156691020566650",
+      "authorHash": "52f49d4d1dd0",
+      "postedAt": "2026-07-14T22:22:01.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077156691020566650",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2077158941583430004",
+      "authorHash": "36ceb67073d1",
+      "postedAt": "2026-07-14T22:30:58.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2077158941583430004",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076985877524549856",
+      "authorHash": "b554fd7411ae",
+      "postedAt": "2026-07-14T11:03:16.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076985877524549856",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076631303387263229",
+      "authorHash": "e67343b76cc8",
+      "postedAt": "2026-07-13T11:34:19.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076631303387263229",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076782566120759449",
+      "authorHash": "b2f84c5aa610",
+      "postedAt": "2026-07-13T21:35:23.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076782566120759449",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076664658388480127",
+      "authorHash": "b74a20ca3113",
+      "postedAt": "2026-07-13T13:46:51.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076664658388480127",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076630216399884538",
+      "authorHash": "47bcabc4f203",
+      "postedAt": "2026-07-13T11:30:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076630216399884538",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076728278413431240",
+      "authorHash": "2da0be8174e3",
+      "postedAt": "2026-07-13T17:59:39.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076728278413431240",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076303525504811455",
+      "authorHash": "38c05ecbfbdc",
+      "postedAt": "2026-07-12T13:51:50.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076303525504811455",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076561214331891851",
+      "authorHash": "fb1b23f41eaa",
+      "postedAt": "2026-07-13T06:55:48.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076561214331891851",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2075843393247408584",
+      "authorHash": "1b665bbd1dcb",
+      "postedAt": "2026-07-11T07:23:26.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2075843393247408584",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076063377429016819",
+      "authorHash": "f3f052a932d5",
+      "postedAt": "2026-07-11T21:57:35.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076063377429016819",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076076622248370222",
+      "authorHash": "ed6ed1854fcd",
+      "postedAt": "2026-07-11T22:50:13.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076076622248370222",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2076056237654049218",
+      "authorHash": "930b554f51ed",
+      "postedAt": "2026-07-11T21:29:12.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2076056237654049218",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2075898341762949374",
+      "authorHash": "56f6218cc968",
+      "postedAt": "2026-07-11T11:01:47.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2075898341762949374",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2075558156315599053",
+      "authorHash": "78981fe74f26",
+      "postedAt": "2026-07-10T12:30:01.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2075558156315599053",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2075751228726968526",
+      "authorHash": "52af76833053",
+      "postedAt": "2026-07-11T01:17:13.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2075751228726968526",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2075504225615056919",
+      "authorHash": "6411ba3f69f9",
+      "postedAt": "2026-07-10T08:55:43.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2075504225615056919",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2075371852915261575",
+      "authorHash": "930b554f51ed",
+      "postedAt": "2026-07-10T00:09:42.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2075371852915261575",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2074351707623190662",
+      "authorHash": "179fddb80304",
+      "postedAt": "2026-07-07T04:36:01.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2074351707623190662",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2074407838060101711",
+      "authorHash": "a5403980675e",
+      "postedAt": "2026-07-07T08:19:03.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2074407838060101711",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2073268592628662405",
+      "authorHash": "930b554f51ed",
+      "postedAt": "2026-07-04T04:52:06.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2073268592628662405",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2073385291323224292",
+      "authorHash": "4eeeaaf91a57",
+      "postedAt": "2026-07-04T12:35:49.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2073385291323224292",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2073172736617422916",
+      "authorHash": "c5ac52f94f37",
+      "postedAt": "2026-07-03T22:31:12.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2073172736617422916",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072440109727994098",
+      "authorHash": "236d0107db70",
+      "postedAt": "2026-07-01T22:00:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072440109727994098",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072702879597838446",
+      "authorHash": "83ba13cc7107",
+      "postedAt": "2026-07-02T15:24:10.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072702879597838446",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072945968455303613",
+      "authorHash": "c6fe4a5ce862",
+      "postedAt": "2026-07-03T07:30:07.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072945968455303613",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072932451908018331",
+      "authorHash": "1e8711dd198c",
+      "postedAt": "2026-07-03T06:36:24.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072932451908018331",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072665947564056585",
+      "authorHash": "3b38f0d3374c",
+      "postedAt": "2026-07-02T12:57:24.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072665947564056585",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072510928680292622",
+      "authorHash": "92b7190d1269",
+      "postedAt": "2026-07-02T02:41:25.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072510928680292622",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072565457048264841",
+      "authorHash": "7e5b46e241c7",
+      "postedAt": "2026-07-02T06:18:06.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072565457048264841",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072685873854836852",
+      "authorHash": "2a789c938a3f",
+      "postedAt": "2026-07-02T14:16:35.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072685873854836852",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2065815666310238330",
+      "authorHash": "2bbbebe01f64",
+      "postedAt": "2026-06-13T15:16:50.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2065815666310238330",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2071948899506647464",
+      "authorHash": "c5492b2ac335",
+      "postedAt": "2026-06-30T13:28:07.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2071948899506647464",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2068155053886906445",
+      "authorHash": "47bcabc4f203",
+      "postedAt": "2026-06-20T02:12:43.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2068155053886906445",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2071559789096923398",
+      "authorHash": "47bcabc4f203",
+      "postedAt": "2026-06-29T11:41:56.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2071559789096923398",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2072085270397059549",
+      "authorHash": "2f835603c1fc",
+      "postedAt": "2026-06-30T22:30:00.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2072085270397059549",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2069770829580083513",
+      "authorHash": "8c5c54e472d2",
+      "postedAt": "2026-06-24T13:13:14.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2069770829580083513",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2069281811168198760",
+      "authorHash": "2193164c9447",
+      "postedAt": "2026-06-23T04:50:03.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2069281811168198760",
+      "verdict": "untriaged"
+    },
+    {
+      "id": "2069410910435991749",
+      "authorHash": "148e84b83332",
+      "postedAt": "2026-06-23T13:23:03.000Z",
+      "collectedWeek": "2026-W51",
+      "driveFolder": "Xブックマーク/2026-12-19/2069410910435991749",
+      "verdict": "untriaged"
+    }
+  ]
 }

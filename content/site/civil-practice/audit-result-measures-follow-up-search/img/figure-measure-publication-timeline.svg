@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="監査の結果の公表から措置の通知を経て措置の公表に至る日付の年表。日付は設問用の例">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<path class="ln" d="M80,16V318" marker-end="url(#ak)"/>
+<text class="s b" text-anchor="start" x="24" y="48">監査期間</text>
+<text class="s b" text-anchor="start" x="24" y="124">5月10日</text>
+<text class="s b" text-anchor="start" x="24" y="200">通知日</text>
+<text class="s b" text-anchor="start" x="24" y="276">10月20日</text>
+<rect class="brand" x="94" y="16" width="272" height="56" rx="6"/>
+<text class="s b" text-anchor="start" x="102" y="35">監査の実施</text>
+<text class="s" text-anchor="start" x="102" y="51">期間と呼び名は団体ごとに違う</text>
+<text class="s m" text-anchor="start" x="102" y="65">措置の記載はまだ無い</text>
+<rect class="warn" x="94" y="92" width="272" height="56" rx="6"/>
+<text class="s b" text-anchor="start" x="102" y="111">結果の公表（第9項）</text>
+<text class="s" text-anchor="start" x="102" y="127">報告・意見・勧告の内容が出る</text>
+<text class="s m" text-anchor="start" x="102" y="141">措置の続報は別の日・別の文書</text>
+<rect class="pos" x="94" y="168" width="272" height="56" rx="6"/>
+<text class="s b" text-anchor="start" x="102" y="187">措置の通知（第14項・第15項）</text>
+<text class="s" text-anchor="start" x="102" y="203">措置を講じた機関から監査委員へ</text>
+<text class="s m" text-anchor="start" x="102" y="217">日付は措置の公表文で確かめる</text>
+<rect class="pos" x="94" y="244" width="272" height="56" rx="6"/>
+<text class="s b" text-anchor="start" x="102" y="263">措置の公表（第14項・第15項）</text>
+<text class="s" text-anchor="start" x="102" y="279">監査委員が措置の内容を公表する</text>
+<text class="s m" text-anchor="start" x="102" y="293">元の公表日が載る型がある</text>
+<rect class="sf" x="24" y="334" width="342" height="154" rx="8"/>
+<text class="s b" text-anchor="start" x="34" y="355">読み方</text>
+<text class="s" text-anchor="start" x="34" y="376">5月10日から10月20日は5か月10日（例）。</text>
+<text class="s" text-anchor="start" x="34" y="394">措置を講ずる期限は、第199条に書かれていない。</text>
+<text class="s" text-anchor="start" x="34" y="412">結果の日に措置が見つからなくても、</text>
+<text class="s" text-anchor="start" x="34" y="428">それだけでは放置とは言えない。</text>
+<text class="s" text-anchor="start" x="34" y="446">公表の置き場と様式は団体の規程で確かめる。</text>
+<text class="s m" text-anchor="start" x="34" y="476">設問用の自作の例で、実在の団体ではない</text>
+</svg>

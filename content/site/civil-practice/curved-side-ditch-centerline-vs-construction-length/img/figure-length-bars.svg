@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="中心線 62.8 m、外側 67.5 m、内側 58.1 m の棒グラフと、両側の合計が中心線の 2 倍に等しいことを示す図" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="11" fill="#1a3a5c">
+<text text-anchor="middle" x="200" y="24" fill="#555">設問 1 の延長（自作の例・架空の数値・単位 m）</text>
+<line x1="34" y1="300" x2="366" y2="300" stroke="#555" stroke-width="1.5"/>
+<g stroke-width="1.5">
+<rect x="50" y="91" width="70" height="209" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="160" y="74" width="70" height="226" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="270" y="57" width="70" height="243" fill="#d0e8d0" stroke="#3a7d44"/>
+</g>
+<text text-anchor="middle" x="85" y="85">58.1</text>
+<text text-anchor="middle" x="195" y="68">62.8</text>
+<text text-anchor="middle" x="305" y="51">67.5</text>
+<text text-anchor="middle" x="85" y="318">内側（R−d）</text>
+<text text-anchor="middle" x="195" y="318">中心線（R）</text>
+<text text-anchor="middle" x="305" y="318">外側（R+d）</text>
+<text text-anchor="middle" x="85" y="334">中心との差 −4.7</text>
+<text text-anchor="middle" x="305" y="334">中心との差 +4.7</text>
+<text text-anchor="start" x="34" y="372" fill="#555">両側に同じ離れで置いたときの合計（丸め前の値）</text>
+<g stroke-width="1.5">
+<rect x="34" y="384" width="302" height="26" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="34" y="418" width="302" height="26" fill="#e8f0fe" stroke="#2e6da4"/>
+</g>
+<text text-anchor="start" x="42" y="401">外側 + 内側 ＝ 125.7</text>
+<text text-anchor="start" x="42" y="435">中心線 × 2 ＝ 125.7</text>
+<text text-anchor="start" x="34" y="472">片側だけに置くと、中心線より ±4.7 m（約 7.5%）ずれる</text>
+<text text-anchor="start" x="34" y="488" fill="#555">丸めた 67.5 と 58.1 を足すと 125.6 で、0.1 ずれる</text>
+</svg>

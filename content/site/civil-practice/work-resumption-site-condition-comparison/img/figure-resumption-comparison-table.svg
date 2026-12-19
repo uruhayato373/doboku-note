@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="工事の中止時と再開前の現場の状態を、出来形・仮設物・搬入材料・機械・安全施設の5項目で並べた架空の対照表">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .rl { stroke: #b22234; stroke-width: 2; fill: none; stroke-dasharray: 4 3; }
+  </style>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <text class="b" x="24" y="22">再開前の対照表（自作の例・架空の護岸工事）</text>
+  <text class="m" x="24" y="38">中止2か月。中止時の記録と再開前の確認を同じ5項目で並べる</text>
+  <rect class="brand" x="24" y="52" width="342" height="66" rx="4"/>
+  <text class="t12 b" x="34" y="68">出来形</text>
+  <text class="m" x="34" y="86">中止時 護岸の下段まで完了</text>
+  <text x="34" y="102">再開前 のり面に崩れ</text>
+  <text class="m" x="356" y="68" text-anchor="end">差の種類</text>
+  <text class="b" x="356" y="112" text-anchor="end">自然の変状</text>
+  <rect class="brand" x="24" y="124" width="342" height="66" rx="4"/>
+  <text class="t12 b" x="34" y="140">仮設物</text>
+  <text class="m" x="34" y="158">中止時 土留め1式 変形なし</text>
+  <text x="34" y="174">再開前 一部が変形</text>
+  <text class="m" x="356" y="140" text-anchor="end">差の種類</text>
+  <text class="b" x="356" y="184" text-anchor="end">損傷か自然の変状</text>
+  <rect class="brand" x="24" y="196" width="342" height="66" rx="4"/>
+  <text class="t12 b" x="34" y="212">搬入材料</text>
+  <text class="m" x="34" y="230">中止時 鋼矢板 60枚</text>
+  <text x="34" y="246">再開前 鋼矢板 55枚</text>
+  <text class="m" x="356" y="212" text-anchor="end">差の種類</text>
+  <text class="b" x="356" y="256" text-anchor="end">盗難か搬出か未確定</text>
+  <rect class="brand" x="24" y="268" width="342" height="66" rx="4"/>
+  <text class="t12 b" x="34" y="284">機械</text>
+  <text class="m" x="34" y="302">中止時 ポンプ1・バックホウ1</text>
+  <text x="34" y="318">再開前 ポンプが見当たらない</text>
+  <text class="m" x="356" y="284" text-anchor="end">差の種類</text>
+  <text class="b" x="356" y="328" text-anchor="end">盗難か搬出か未確定</text>
+  <rect class="brand" x="24" y="340" width="342" height="66" rx="4"/>
+  <text class="t12 b" x="34" y="356">安全施設</text>
+  <text class="m" x="34" y="374">中止時 仮囲い・バリケード</text>
+  <text x="34" y="390">再開前 仮囲いの一部が倒れ</text>
+  <text class="m" x="356" y="356" text-anchor="end">差の種類</text>
+  <text class="b" x="356" y="400" text-anchor="end">損傷</text>
+  <rect class="brand" x="24" y="418" width="14" height="14" rx="4"/>
+  <text class="m" x="44" y="429">中止時に確認した記録がある（設問1）</text>
+  <rect class="warn" x="24" y="440" width="14" height="14" rx="4"/>
+  <text class="m" x="44" y="451">記録が無い行は、差を確かめる材料が無い（設問3）</text>
+  <text class="m" x="24" y="478">行の色は記録の有無。差の種類は記録と現場で確かめる</text>
+</svg>

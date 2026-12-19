@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="掘削・積込み・運搬・仮置き・敷均しを、搬出工事と受入工事のどちらの積算書が持つかで示し、運搬270万円の入れ方4通りの合計を比べた図">
+<defs><style>
+text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+.b { font-weight: bold; fill: #1a3a5c; }
+.m { fill: #555; }
+.t12 { font-size: 12px; }
+.brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+.pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+.warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+.dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+.sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+.dash { fill: #fff; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+</style></defs>
+<text class="m" x="24" y="22" text-anchor="start">自作の例（架空の数値）　土量3,000 m3　単位 万円</text>
+<text class="b" x="182" y="58" text-anchor="middle">搬出工事の積算書</text>
+<text class="b" x="307" y="58" text-anchor="middle">受入工事の積算書</text>
+<text class="t12 b" x="24" y="94" text-anchor="start">掘削</text>
+<rect class="sf" x="124" y="70" width="116" height="36" rx="4"/>
+<text x="182" y="92" text-anchor="middle">本体工事（対象外）</text>
+<text class="t12 b" x="24" y="136" text-anchor="start">積込み</text>
+<rect class="brand" x="124" y="112" width="116" height="36" rx="4"/>
+<text x="182" y="134" text-anchor="middle">積込み 90</text>
+<text class="t12 b" x="24" y="178" text-anchor="start">運搬</text>
+<rect class="dash" x="124" y="154" width="116" height="36" rx="4"/>
+<text x="182" y="176" text-anchor="middle">運搬 270（A案）</text>
+<rect class="dash" x="248" y="154" width="118" height="36" rx="4"/>
+<text x="307" y="176" text-anchor="middle">運搬 270（B案）</text>
+<text class="t12 b" x="24" y="220" text-anchor="start">仮置き</text>
+<rect class="dash" x="124" y="196" width="116" height="36" rx="4"/>
+<text x="182" y="218" text-anchor="middle">行う場合のみ</text>
+<rect class="dash" x="248" y="196" width="118" height="36" rx="4"/>
+<text x="307" y="218" text-anchor="middle">行う場合のみ</text>
+<text class="t12 b" x="24" y="262" text-anchor="start">敷均し</text>
+<rect class="pos" x="248" y="238" width="118" height="36" rx="4"/>
+<text x="307" y="260" text-anchor="middle">敷均し・締固め 150</text>
+<text class="m" x="24" y="298" text-anchor="start">運搬は A 案か B 案のどちらか一方に、一度だけ入れる</text>
+<text class="b" x="24" y="318" text-anchor="start">運搬 270 の入れ方と二書の合計</text>
+<rect class="pos" x="24" y="326" width="342" height="36" rx="4"/>
+<text class="t12 b" x="34" y="341" text-anchor="start">A 案（搬出側だけ）</text>
+<text class="t12" x="358" y="341" text-anchor="end">360 + 150 = 510</text>
+<text class="m" x="34" y="356" text-anchor="start">一度だけ入る</text>
+<rect class="pos" x="24" y="368" width="342" height="36" rx="4"/>
+<text class="t12 b" x="34" y="383" text-anchor="start">B 案（受入側だけ）</text>
+<text class="t12" x="358" y="383" text-anchor="end">90 + 420 = 510</text>
+<text class="m" x="34" y="398" text-anchor="start">一度だけ入る</text>
+<rect class="dng" x="24" y="410" width="342" height="36" rx="4"/>
+<text class="t12 b" x="34" y="425" text-anchor="start">両方に入れる</text>
+<text class="t12" x="358" y="425" text-anchor="end">360 + 420 = 780</text>
+<text class="m" x="34" y="440" text-anchor="start">270 が二重</text>
+<rect class="warn" x="24" y="452" width="342" height="36" rx="4"/>
+<text class="t12 b" x="34" y="467" text-anchor="start">どちらにも入れない</text>
+<text class="t12" x="358" y="467" text-anchor="end">90 + 150 = 240</text>
+<text class="m" x="34" y="482" text-anchor="start">270 が脱落</text>
+</svg>

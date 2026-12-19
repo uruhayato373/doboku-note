@@ -1,0 +1,60 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="工事検査と自己点検が別の制度であることを示す流れ。検査の項目は団体の検査要領で決まり、自己点検の項目は監査の結果から選ぶ。">
+<defs>
+<style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px}.b{font-weight:bold;fill:#1a3a5c}.m{fill:#555}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.sf{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.ln{stroke:#555;stroke-width:2;fill:none}
+.dv{stroke:#d7d7d7;stroke-width:1;fill:none}
+</style>
+<marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+</defs>
+<rect class="brand" x="24" y="12" width="164" height="40" rx="6"/>
+<text class="b" text-anchor="middle" x="106" y="30">工事検査</text>
+<text class="s" text-anchor="middle" x="106" y="45">契約担当が行う</text>
+<rect class="pos" x="202" y="12" width="164" height="40" rx="6"/>
+<text class="b" text-anchor="middle" x="284" y="30">自己点検</text>
+<text class="s" text-anchor="middle" x="284" y="45">発注課が行う</text>
+<path class="dv" d="M195,64V392"/>
+<path class="ln" d="M106,54V78" marker-end="url(#ak)"/>
+<path class="ln" d="M284,54V78" marker-end="url(#ak)"/>
+<rect class="brand" x="24" y="80" width="164" height="64" rx="6"/>
+<text class="s" x="32" y="100">根拠</text>
+<text class="s" x="32" y="118">契約書・仕様書・</text>
+<text class="s" x="32" y="134">設計書などの書類</text>
+<rect class="pos" x="202" y="80" width="164" height="64" rx="6"/>
+<text class="s" x="210" y="100">根拠</text>
+<text class="s" x="210" y="118">団体の点検の様式</text>
+<text class="s" x="210" y="134">（無い団体もある）</text>
+<path class="ln" d="M106,146V170" marker-end="url(#ak)"/>
+<path class="ln" d="M284,146V170" marker-end="url(#ak)"/>
+<rect class="brand" x="24" y="172" width="164" height="64" rx="6"/>
+<text class="s" x="32" y="192">項目の決まり方</text>
+<text class="s" x="32" y="210">団体の検査要領で</text>
+<text class="s" x="32" y="226">決まる</text>
+<rect class="pos" x="202" y="172" width="164" height="64" rx="6"/>
+<text class="s" x="210" y="192">項目の決まり方</text>
+<text class="s" x="210" y="210">監査の結果と意見</text>
+<text class="s" x="210" y="226">から課で選ぶ</text>
+<path class="ln" d="M106,238V262" marker-end="url(#ak)"/>
+<path class="ln" d="M284,238V262" marker-end="url(#ak)"/>
+<rect class="warn" x="24" y="264" width="164" height="64" rx="6"/>
+<text class="s" x="32" y="284">監査の結果との関係</text>
+<text class="s" x="32" y="302">結果で省いたり</text>
+<text class="s" x="32" y="318">絞ったりしない</text>
+<rect class="warn" x="202" y="264" width="164" height="64" rx="6"/>
+<text class="s" x="210" y="284">選んだ項目の扱い</text>
+<text class="s" x="210" y="302">影響度と起こりや</text>
+<text class="s" x="210" y="318">すさで優先を付ける</text>
+<rect class="sf" x="24" y="344" width="342" height="48" rx="8"/>
+<text class="b s" text-anchor="middle" x="195" y="364">二つは別の制度。混ぜない</text>
+<text class="s m" text-anchor="middle" x="195" y="382">指摘が無い工種も、検査の確認は変わらない</text>
+<rect class="sf" x="24" y="412" width="342" height="76" rx="8"/>
+<text class="b s" x="34" y="432">読み方（自作の図）</text>
+<text class="s" x="34" y="450">様式・要領の中身は団体ごとに違う。</text>
+<text class="s" x="34" y="466">自分の団体の規程で確かめる。</text>
+<text class="s m" x="34" y="481">監査の結果の語も、団体の用語説明に従う。</text>
+</svg>

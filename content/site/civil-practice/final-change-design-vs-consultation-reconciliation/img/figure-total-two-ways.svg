@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計書の合計2,776,000円から過不足を直す経路と、打合せ簿から積み上げる経路が、どちらも935,000円になる図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の工事）　単価・数量は演習用</text>
+<text class="b" x="24" y="44" text-anchor="start">設計書から引く</text>
+<text class="b" x="204" y="44" text-anchor="start">打合せ簿から積む</text>
+<rect class="g" x="24" y="56" width="162" height="32" rx="5"/>
+<text x="32" y="76" text-anchor="start">設計書の合計 2,776,000</text>
+<rect class="k" x="24" y="96" width="162" height="32" rx="5"/>
+<text x="32" y="116" text-anchor="start">④ 二重　−200,000</text>
+<rect class="r" x="24" y="136" width="162" height="32" rx="5"/>
+<text x="32" y="156" text-anchor="start">⑤ 回答なし　−1,500,000</text>
+<rect class="r" x="24" y="176" width="162" height="32" rx="5"/>
+<text x="32" y="196" text-anchor="start">⑥ 根拠なし　−96,000</text>
+<rect class="g" x="24" y="216" width="162" height="32" rx="5"/>
+<text class="b" x="32" y="236" text-anchor="start">小計　980,000</text>
+<rect class="w" x="24" y="256" width="162" height="32" rx="5"/>
+<text x="32" y="276" text-anchor="start">No.4 漏れ　−45,000</text>
+<rect class="j" x="24" y="296" width="162" height="32" rx="5"/>
+<text class="b" x="32" y="316" text-anchor="start">合計　935,000円</text>
+<rect class="g" x="204" y="56" width="162" height="32" rx="5"/>
+<text class="s" x="212" y="76" text-anchor="start">No.3 承諾は金額なし</text>
+<rect class="j" x="204" y="96" width="162" height="32" rx="5"/>
+<text x="212" y="116" text-anchor="start">No.1 側溝　+480,000</text>
+<rect class="j" x="204" y="136" width="162" height="32" rx="5"/>
+<text x="212" y="156" text-anchor="start">No.2 擁壁　+300,000</text>
+<rect class="j" x="204" y="176" width="162" height="32" rx="5"/>
+<text x="212" y="196" text-anchor="start">No.6 残土　+200,000</text>
+<rect class="g" x="204" y="216" width="162" height="32" rx="5"/>
+<text class="b" x="212" y="236" text-anchor="start">小計　980,000</text>
+<rect class="w" x="204" y="256" width="162" height="32" rx="5"/>
+<text x="212" y="276" text-anchor="start">No.4 管撤去　−45,000</text>
+<rect class="j" x="204" y="296" width="162" height="32" rx="5"/>
+<text class="b" x="212" y="316" text-anchor="start">合計　935,000円</text>
+<rect class="j" x="24" y="344" width="342" height="40" rx="6"/>
+<text class="b" x="195" y="369" text-anchor="middle">どちらの経路も 935,000 円で一致</text>
+<rect class="w" x="24" y="400" width="342" height="84" rx="6"/>
+<text class="b" x="36" y="420" text-anchor="start">この図で決まらないこと</text>
+<text class="s" x="36" y="438" text-anchor="start">No.5 の協議が後で認められたか</text>
+<text class="s" x="36" y="454" text-anchor="start">⑥ が口頭の指示によるものか</text>
+<text class="s" x="36" y="470" text-anchor="start">単価の決め方（約款第25条で確かめる）</text>
+</svg>

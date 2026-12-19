@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="持ち帰った質問が完了するまでの状態の流れ。受付、調査中、回答済み、完了・保管の順に進み、誤りが分かったときは修正として調査中へ戻り、前の回答を残す。">
+  <!-- authored 2026-12-18 doboku-note 自作。状態の呼び方は自作の例 -->
+  <defs>
+  <style>
+    text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+    .b { font-weight: bold; fill: #1a3a5c; }
+    .m { fill: #555; }
+    .t12 { font-size: 12px; }
+    .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+    .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+    .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+    .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+    .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+    .ar { stroke: #2e6da4; stroke-width: 2; fill: none; }
+  </style>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  </defs>
+  <text class="b t12" x="12" y="24">持ち帰った質問の状態の流れ（自作）</text>
+  <rect class="sf" x="40" y="44" width="180" height="56" rx="6"/>
+  <text class="b t12" x="130" y="68" text-anchor="middle">受付（持ち帰り）</text>
+  <text class="m" x="130" y="86" text-anchor="middle">担当: 質問を受けた職員</text>
+  <line class="ar" x1="130" y1="100" x2="130" y2="134" marker-end="url(#ah)"/>
+  <rect class="warn" x="40" y="134" width="180" height="56" rx="6"/>
+  <text class="b t12" x="130" y="158" text-anchor="middle">調査中</text>
+  <text class="m" x="130" y="176" text-anchor="middle">担当: 回答を作る職員</text>
+  <line class="ar" x1="130" y1="190" x2="130" y2="224" marker-end="url(#ah)"/>
+  <rect class="brand" x="40" y="224" width="180" height="56" rx="6"/>
+  <text class="b t12" x="130" y="248" text-anchor="middle">回答済み</text>
+  <text class="m" x="130" y="266" text-anchor="middle">確認者: 根拠書類を照合</text>
+  <line class="ar" x1="130" y1="280" x2="130" y2="314" marker-end="url(#ah)"/>
+  <rect class="pos" x="40" y="314" width="180" height="56" rx="6"/>
+  <text class="b t12" x="130" y="338" text-anchor="middle">完了・保管</text>
+  <text class="m" x="130" y="356" text-anchor="middle">次の検査に備えて残す</text>
+  <line class="ar" x1="220" y1="252" x2="260" y2="252" marker-end="url(#ah)"/>
+  <rect class="dng" x="260" y="224" width="106" height="56" rx="6"/>
+  <text class="b t12" x="313" y="248" text-anchor="middle">修正</text>
+  <text class="m" x="313" y="266" text-anchor="middle">前の回答も残す</text>
+  <polyline class="ar" points="313,224 313,162 224,162" marker-end="url(#ah)"/>
+  <text class="m" x="232" y="150">誤りが分かった</text>
+  <rect class="sf" x="12" y="394" width="376" height="86" rx="8"/>
+  <text class="t12 b" x="200" y="418" text-anchor="middle">「調査中」は完了ではない</text>
+  <text class="t12" x="200" y="438" text-anchor="middle">年度末に調査中が残る質問は</text>
+  <text class="t12" x="200" y="456" text-anchor="middle">期限欄で一覧にし、次の回答期の前に確かめる</text>
+</svg>

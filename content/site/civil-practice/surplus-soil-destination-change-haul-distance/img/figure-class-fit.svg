@@ -1,0 +1,90 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="運搬距離の軸に、人口集中地区の有無別の区分の上限を並べ、搬出先ごとの該当区分を示した図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.h{stroke:#fff;stroke-width:4;paint-order:stroke}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.d{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.m{stroke:#555;stroke-width:1.5;fill:none}
+.n{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="30" y="26" text-anchor="start">自作の例（架空の数値）　0〜8 km の部分だけを表示</text>
+<text class="b" x="30" y="64" text-anchor="start">人口集中地区 無し（数字は m3/日）</text>
+<rect class="g" x="30.0" y="72" width="12.4" height="30"/>
+<rect class="g" x="42.4" y="72" width="8.2" height="30"/>
+<rect class="g" x="50.6" y="72" width="20.6" height="30"/>
+<rect class="g" x="71.2" y="72" width="20.6" height="30"/>
+<rect class="g" x="91.9" y="72" width="20.6" height="30"/>
+<rect class="j" x="112.5" y="72" width="41.2" height="30"/>
+<text class="b" x="133.1" y="91" text-anchor="middle">77</text>
+<rect class="d" x="153.8" y="72" width="41.2" height="30"/>
+<text class="b" x="174.4" y="91" text-anchor="middle">67</text>
+<rect class="d" x="195.0" y="72" width="61.9" height="30"/>
+<text class="b" x="225.9" y="91" text-anchor="middle">56</text>
+<rect class="g" x="256.9" y="72" width="41.2" height="30"/>
+<rect class="g" x="298.1" y="72" width="41.2" height="30"/>
+<rect class="g" x="339.4" y="72" width="20.6" height="30"/>
+<text class="b" x="30" y="156" text-anchor="start">人口集中地区 有り（数字は m3/日）</text>
+<rect class="g" x="30.0" y="164" width="12.4" height="30"/>
+<rect class="g" x="42.4" y="164" width="8.2" height="30"/>
+<rect class="g" x="50.6" y="164" width="20.6" height="30"/>
+<rect class="g" x="71.2" y="164" width="20.6" height="30"/>
+<rect class="g" x="91.9" y="164" width="20.6" height="30"/>
+<rect class="g" x="112.5" y="164" width="41.2" height="30"/>
+<rect class="g" x="153.8" y="164" width="20.6" height="30"/>
+<rect class="g" x="174.4" y="164" width="61.9" height="30"/>
+<rect class="j" x="236.2" y="164" width="41.2" height="30"/>
+<text class="b" x="256.9" y="183" text-anchor="middle">48</text>
+<rect class="g" x="277.5" y="164" width="41.2" height="30"/>
+<rect class="g" x="318.8" y="164" width="41.2" height="30"/>
+<path class="m" d="M153.8 72 L153.8 244"/>
+<path class="n" d="M195.0 72 L195.0 244"/>
+<path class="m" d="M244.5 72 L244.5 244"/>
+<text class="s h" x="153.8" y="118" text-anchor="middle">3</text>
+<text class="s h" x="195.0" y="118" text-anchor="middle">4</text>
+<text class="s h" x="256.9" y="118" text-anchor="middle">5.5</text>
+<text class="s h" x="298.1" y="118" text-anchor="middle">6.5</text>
+<text class="s h" x="339.4" y="118" text-anchor="middle">7.5</text>
+<text class="s h" x="153.8" y="210" text-anchor="middle">3</text>
+<text class="s h" x="174.4" y="210" text-anchor="middle">3.5</text>
+<text class="s h" x="236.2" y="210" text-anchor="middle">5</text>
+<text class="s h" x="277.5" y="210" text-anchor="middle">6</text>
+<text class="s h" x="318.8" y="210" text-anchor="middle">7</text>
+<path class="m" d="M30 244 L360 244"/>
+<path class="m" d="M30.0 244 L30.0 250"/>
+<text class="s" x="30.0" y="264" text-anchor="middle">0</text>
+<path class="m" d="M71.2 244 L71.2 250"/>
+<text class="s" x="71.2" y="264" text-anchor="middle">1</text>
+<path class="m" d="M112.5 244 L112.5 250"/>
+<text class="s" x="112.5" y="264" text-anchor="middle">2</text>
+<path class="m" d="M153.8 244 L153.8 250"/>
+<text class="s" x="153.8" y="264" text-anchor="middle">3</text>
+<path class="m" d="M195.0 244 L195.0 250"/>
+<text class="s" x="195.0" y="264" text-anchor="middle">4</text>
+<path class="m" d="M236.2 244 L236.2 250"/>
+<text class="s" x="236.2" y="264" text-anchor="middle">5</text>
+<path class="m" d="M277.5 244 L277.5 250"/>
+<text class="s" x="277.5" y="264" text-anchor="middle">6</text>
+<path class="m" d="M318.8 244 L318.8 250"/>
+<text class="s" x="318.8" y="264" text-anchor="middle">7</text>
+<path class="m" d="M360.0 244 L360.0 250"/>
+<text class="s" x="360.0" y="264" text-anchor="middle">8</text>
+<text class="s" x="366" y="278" text-anchor="end">運搬距離 km</text>
+<text class="s" x="153.8" y="278" text-anchor="middle">A 3.0</text>
+<text class="s" x="195.0" y="292" text-anchor="middle">直線 4.0</text>
+<text class="s" x="244.5" y="278" text-anchor="middle">経路 5.2</text>
+<rect class="j" x="30" y="302" width="30" height="14" rx="2"/>
+<text class="s" x="68" y="314" text-anchor="start">該当した区分</text>
+<rect class="d" x="200" y="302" width="30" height="14" rx="2"/>
+<text class="s" x="238" y="314" text-anchor="start">誤った取り方の区分</text>
+<rect class="j" x="24" y="328" width="342" height="158" rx="6"/>
+<text class="b" x="36" y="348" text-anchor="start">B 経路 5.2 km・有り → 6.0km以下（48）</text>
+<text class="s" x="36" y="364" text-anchor="start">1,200 ÷ 48 = 25.0 日</text>
+<text class="b" x="36" y="388" text-anchor="start">誤 1: 直線 4.0 km・無し → 4.0km以下（67）</text>
+<text class="s" x="36" y="404" text-anchor="start">1,200 ÷ 67 ≒ 17.9 日（−7.1 日・破線は 4.0 km）</text>
+<text class="b" x="36" y="428" text-anchor="start">誤 2: 経路 5.2 km でも無し → 5.5km以下（56）</text>
+<text class="s" x="36" y="444" text-anchor="start">1,200 ÷ 56 ≒ 21.4 日（−3.6 日）</text>
+<text class="s" x="36" y="470" text-anchor="start">A 3.0 km・無し → 3.0km以下（77）で 15.6 日</text>
+</svg>

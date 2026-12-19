@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="完成の通知から支払の期限までの六つの日付と日数、前後の判定を記入した支払経過表の例を示す自作の図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .h { font-size: 11px; font-weight: bold; fill: #1a3a5c; }
+      .hd { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .ok { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .rw { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ng { fill: none; stroke: #b22234; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect class="hd" x="24" y="30" width="342" height="30" rx="3"/>
+  <text class="h" x="32" y="49" text-anchor="start">日付の欄</text>
+  <text class="h" x="181" y="49" text-anchor="middle">記入</text>
+  <text class="h" x="241" y="49" text-anchor="middle">日数</text>
+  <text class="h" x="321" y="49" text-anchor="middle">前後の判定</text>
+  <rect class="rw" x="24" y="64" width="342" height="40" rx="3"/>
+  <text x="32" y="88" text-anchor="start">完成の通知を受けた日</text>
+  <text x="181" y="88" text-anchor="middle">4/1</text>
+  <text class="l" x="241" y="88" text-anchor="middle">起点</text>
+  <text class="l" x="321" y="88" text-anchor="middle">起算日</text>
+  <rect class="rw" x="24" y="108" width="342" height="40" rx="3"/>
+  <text x="32" y="132" text-anchor="start">検査を完了した日</text>
+  <text x="181" y="132" text-anchor="middle">4/10</text>
+  <text class="l" x="241" y="132" text-anchor="middle">通知+9日</text>
+  <rect class="ok" x="280" y="114" width="82" height="28" rx="3"/>
+  <text class="l" x="321" y="132" text-anchor="middle">14日以内</text>
+  <rect class="rw" x="24" y="152" width="342" height="40" rx="3"/>
+  <text x="32" y="176" text-anchor="start">合格を通知した日</text>
+  <text x="181" y="176" text-anchor="middle">4/10</text>
+  <text class="l" x="241" y="176" text-anchor="middle">通知+9日</text>
+  <text class="l" x="321" y="176" text-anchor="middle">検査と同日</text>
+  <rect class="rw" x="24" y="196" width="342" height="40" rx="3"/>
+  <text x="32" y="220" text-anchor="start">引渡しを受けた日</text>
+  <text x="181" y="220" text-anchor="middle">4/12</text>
+  <text class="l" x="241" y="220" text-anchor="middle">通知+11日</text>
+  <rect class="ok" x="280" y="202" width="82" height="28" rx="3"/>
+  <text class="l" x="321" y="220" text-anchor="middle">検査の後</text>
+  <rect class="rw" x="24" y="240" width="342" height="40" rx="3"/>
+  <text x="32" y="264" text-anchor="start">請求書を受け付けた日</text>
+  <text x="181" y="264" text-anchor="middle">4/20</text>
+  <text class="l" x="241" y="264" text-anchor="middle">通知+19日</text>
+  <rect class="ok" x="280" y="246" width="82" height="28" rx="3"/>
+  <text class="l" x="321" y="264" text-anchor="middle">合格の後</text>
+  <rect class="rw" x="24" y="284" width="342" height="40" rx="3"/>
+  <text x="32" y="308" text-anchor="start">支払の期限の日</text>
+  <text x="181" y="308" text-anchor="middle">5/30</text>
+  <text class="l" x="241" y="308" text-anchor="middle">請求+40日</text>
+  <text class="l" x="321" y="308" text-anchor="middle">この日まで</text>
+  <rect class="ng" x="24" y="344" width="342" height="52" rx="3"/>
+  <text class="l" x="32" y="364" text-anchor="start">受付が合格より前なら、判定の欄を赤で囲み、</text>
+  <text class="l" x="32" y="382" text-anchor="start">起算日にした日と理由を余白に書く</text>
+  <text class="l" x="24" y="428" text-anchor="start">日数の欄は、通知または請求を受けた日からの日数</text>
+  <text class="l" x="24" y="460" text-anchor="start">架空の記入例（設問1の日付）。自作の様式で、</text>
+  <text class="l" x="24" y="476" text-anchor="start">団体の様式は規程で確かめる</text>
+</svg>

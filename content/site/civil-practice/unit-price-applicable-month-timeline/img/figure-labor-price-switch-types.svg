@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="労務単価の切替日に対し、契約が前の場合、後の場合、入札手続中に切替日が来る場合の対応を示す自作の図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .s { font-size: 11px; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .ar { stroke: #555; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="ak" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect class="brand" x="24" y="20" width="150" height="100" rx="6"/>
+  <text class="b s" x="32" y="40" text-anchor="start">型A 契約が先</text>
+  <text class="s" x="32" y="62" text-anchor="start">適用日より前に</text>
+  <text class="s" x="32" y="80" text-anchor="start">旧単価で契約済み</text>
+  <path class="ar" d="M174 70 H202" marker-end="url(#ak)"/>
+  <rect class="warn" x="204" y="20" width="162" height="100" rx="6"/>
+  <text class="b s" x="212" y="40" text-anchor="start">既契約工事の扱い</text>
+  <text class="s" x="212" y="62" text-anchor="start">スライド条項の適用</text>
+  <text class="s" x="212" y="80" text-anchor="start">受注者の協議の申出</text>
+  <text class="s" x="212" y="98" text-anchor="start">に適切に対応する</text>
+  <rect class="brand" x="24" y="150" width="150" height="100" rx="6"/>
+  <text class="b s" x="32" y="170" text-anchor="start">型B 契約が後</text>
+  <text class="s" x="32" y="192" text-anchor="start">適用日以降に契約</text>
+  <text class="s" x="32" y="210" text-anchor="start">積算は旧単価のまま</text>
+  <path class="ar" d="M174 200 H202" marker-end="url(#ak)"/>
+  <rect class="warn" x="204" y="150" width="162" height="100" rx="6"/>
+  <text class="b s" x="212" y="170" text-anchor="start">契約額の変更</text>
+  <text class="s" x="212" y="192" text-anchor="start">新労務単価に基づく</text>
+  <text class="s" x="212" y="210" text-anchor="start">請負代金額に変更</text>
+  <text class="s" x="212" y="228" text-anchor="start">する対象の型</text>
+  <rect class="brand" x="24" y="280" width="150" height="100" rx="6"/>
+  <text class="b s" x="32" y="300" text-anchor="start">型C 手続の途中</text>
+  <text class="s" x="32" y="322" text-anchor="start">公告・入札の間に</text>
+  <text class="s" x="32" y="340" text-anchor="start">適用日が来る</text>
+  <path class="ar" d="M174 330 H202" marker-end="url(#ak)"/>
+  <rect class="pos" x="204" y="280" width="162" height="100" rx="6"/>
+  <text class="b s" x="212" y="300" text-anchor="start">新単価の活用</text>
+  <text class="s" x="212" y="322" text-anchor="start">入札手続中の案件も</text>
+  <text class="s" x="212" y="340" text-anchor="start">新労務単価の速やかな</text>
+  <text class="s" x="212" y="358" text-anchor="start">活用に努める</text>
+  <text class="l" x="24" y="414" text-anchor="start">国不入企第30号 記の1・記の2を整理した図</text>
+  <text class="l" x="24" y="432" text-anchor="start">変更の方式・請求の手続は団体の要綱で確かめる</text>
+  <text class="l" x="24" y="476" text-anchor="start">自作の整理。団体の適用日で型を読み分ける</text>
+</svg>

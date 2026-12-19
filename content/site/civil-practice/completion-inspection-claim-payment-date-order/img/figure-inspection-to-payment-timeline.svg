@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="完成の通知から検査、請求書の受付、支払の期限までの日付を時間軸に並べ、検査の14日と支払の40日の幅を示す自作の図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 12px; fill: #222; }
+      .l { font-size: 11px; fill: #555; }
+      .bb { font-weight: bold; fill: #2e6da4; }
+      .bg { font-weight: bold; fill: #3a7d44; }
+      .ax { stroke: #8a8a8a; stroke-width: 2; }
+      .br { fill: none; stroke: #2e6da4; stroke-width: 2; }
+      .bq { fill: none; stroke: #3a7d44; stroke-width: 2; }
+    </style>
+  </defs>
+  <line class="ax" x1="120" y1="34" x2="120" y2="392"/>
+  <path class="br" d="M108 50 H100 V127 H108"/>
+  <path class="bq" d="M108 155 H100 V375 H108"/>
+  <text class="bb" x="92" y="84" text-anchor="end">検査の期限</text>
+  <text class="bb" x="92" y="100" text-anchor="end">14日以内</text>
+  <text class="bg" x="92" y="257" text-anchor="end">支払の期限</text>
+  <text class="bg" x="92" y="273" text-anchor="end">40日以内</text>
+  <circle cx="120" cy="50" r="5" fill="#2e6da4"/>
+  <text x="136" y="54" text-anchor="start">4/1 完成の通知を受けた</text>
+  <circle cx="120" cy="100" r="5" fill="#2e6da4"/>
+  <text x="136" y="104" text-anchor="start">4/10 検査の完了・合格の通知</text>
+  <circle cx="120" cy="127" r="5" fill="#ffffff" stroke="#b22234" stroke-width="2"/>
+  <text x="136" y="131" text-anchor="start">4/15 検査の期限</text>
+  <circle cx="120" cy="155" r="5" fill="#3a7d44"/>
+  <text x="136" y="159" text-anchor="start">4/20 請求書を受け付けた</text>
+  <text class="l" x="136" y="200" text-anchor="start">請求は検査の合格のあとに受ける</text>
+  <text class="l" x="136" y="216" text-anchor="start">引渡しは検査の確認後の申出で別に記録</text>
+  <text class="l" x="136" y="300" text-anchor="start">請求を受けた日の翌日を1日目と数え</text>
+  <text class="l" x="136" y="316" text-anchor="start">40日目が5/30（数え方は契約書で確認）</text>
+  <circle cx="120" cy="375" r="5" fill="#ffffff" stroke="#b22234" stroke-width="2"/>
+  <text x="136" y="379" text-anchor="start">5/30 支払の期限</text>
+  <circle cx="30" cy="415" r="5" fill="#2e6da4"/>
+  <text class="l" x="42" y="419" text-anchor="start">検査側の日付（通知・検査・合格）</text>
+  <circle cx="30" cy="433" r="5" fill="#3a7d44"/>
+  <text class="l" x="42" y="437" text-anchor="start">請求側の日付（受付）</text>
+  <circle cx="30" cy="451" r="5" fill="#ffffff" stroke="#b22234" stroke-width="2"/>
+  <text class="l" x="42" y="455" text-anchor="start">期限の日（14日・40日）</text>
+  <text class="l" x="24" y="484" text-anchor="start">架空の例（設問1）。自作の図で、日付は架空です</text>
+</svg>

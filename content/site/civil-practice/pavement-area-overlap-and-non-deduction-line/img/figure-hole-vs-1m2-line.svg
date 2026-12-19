@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="蓋径0.60 mの穴、1.0 m2の線、1.2 m角の桝を同じ縮尺で並べ、面積の大小を比べた図（自作の例）">
+  <defs>
+  <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .m { fill: #555; }
+      .t12 { font-size: 12px; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .pos { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .dash { fill: #fff; stroke: #555; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .cl { stroke: #555; stroke-width: 1.5; stroke-dasharray: 6 3; fill: none; }
+      .dim { stroke: #2e6da4; stroke-width: 1.5; fill: none; }
+  </style>
+  <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  <marker id="as" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="1" refY="4" orient="auto-start-reverse"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff3cd"/><line x1="0" y1="0" x2="0" y2="6" stroke="#d4a017" stroke-width="2"/></pattern>
+  </defs>
+  <text class="m" x="24" y="22" text-anchor="start">自作の例（架空の数値）</text>
+  <text class="m" x="24" y="38" text-anchor="start">穴・線・桝を同じ縮尺で並べた平面図</text>
+  <circle class="brand" cx="64" cy="130" r="30"/>
+  <rect class="dash" x="118" y="80" width="100" height="100"/>
+  <rect class="warn" x="244" y="70" width="120" height="120"/>
+  <text class="b t12" x="64" y="214" text-anchor="middle">穴 径0.60 m</text>
+  <text class="b t12" x="168" y="214" text-anchor="middle">1.0 m2 の線</text>
+  <text class="b t12" x="304" y="214" text-anchor="middle">桝 1.2 m角</text>
+  <text x="64" y="232" text-anchor="middle">0.283 m2</text>
+  <text x="168" y="232" text-anchor="middle">1.0×1.0 m</text>
+  <text x="304" y="232" text-anchor="middle">1.44 m2</text>
+  <rect class="pos" x="24" y="250" width="342" height="66" rx="6"/>
+  <text class="b t12" x="195" y="270" text-anchor="middle">蓋径0.60 mの穴（3か所）: 各0.283 m2</text>
+  <text x="195" y="288" text-anchor="middle">1.0 m2 未満 → 控除しなくてよい側</text>
+  <text class="m" x="195" y="305" text-anchor="middle">マンホールが建造物かは団体の運用で確かめる</text>
+  <rect class="warn" x="24" y="328" width="342" height="76" rx="6"/>
+  <text class="b t12" x="195" y="348" text-anchor="middle">1.2 m角の桝（1か所）: 1.44 m2</text>
+  <text x="195" y="366" text-anchor="middle">1.0 m2 以上 → 控除しなくてよい一覧に入らない</text>
+  <text class="m" x="195" y="384" text-anchor="middle">引くかどうかは団体の要領で確かめる</text>
+  <rect class="sf" x="24" y="416" width="342" height="60" rx="6"/>
+  <text x="195" y="438" text-anchor="middle">線は1箇所ごとの大きさで見る</text>
+  <text class="m" x="195" y="456" text-anchor="middle">自作の例。数値は架空</text>
+</svg>
