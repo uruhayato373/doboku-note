@@ -57148,12 +57148,12 @@
     "content/site/civil-practice/municipal-civil-engineer-work/ogp.png": {
       "bucket": "public",
       "r2Key": "posts/civil-practice/municipal-civil-engineer-work/ogp.png",
-      "sha256": "8d43a391aa33f9741783c477ca8ab8038c08998ae22d992a19d9432a11d3ba8b",
-      "bytes": 1265997,
+      "sha256": "13f05dffa36fef5365be71f555165fc8095cc17562cf7851eb6728a445654263",
+      "bytes": 1269746,
       "visibility": "public",
       "regenerable": false,
       "group": "site-ogp-png",
-      "verifiedAt": "2026-11-13T08:28:01.545Z",
+      "verifiedAt": "2026-12-19T02:25:41.475Z",
       "width": 1200,
       "height": 630,
       "logicalPath": "content/site/civil-practice/municipal-civil-engineer-work/ogp.png",
@@ -57164,7 +57164,7 @@
         "scripts/check-ogp-coverage.mjs",
         "scripts/check-orphan-ogp.mjs"
       ],
-      "srcHash": "307838e4f01805b2"
+      "srcHash": "78b707386b7d49e2"
     },
     "content/site/civil-practice/polymer-construction-materials/ogp.png": {
       "bucket": "public",
