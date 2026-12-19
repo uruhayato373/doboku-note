@@ -26,7 +26,7 @@ import rehypeKatex from 'rehype-katex';
 import 'katex/dist/katex.min.css';
 import rehypeHeadingIds from '@/lib/rehype-heading-ids';
 import rehypeExamReferences from '@/lib/rehype-exam-references';
-import rehypeAnswerReveal from '@/lib/rehype-answer-reveal';
+import rehypeAnswerReveal, { type AnswerRevealOptions } from '@/lib/rehype-answer-reveal';
 import rehypeYearLinks from '@/lib/rehype-year-links';
 import { isAnswerGated } from '@/lib/answer-gate';
 import AnswerUpsell from '@/components/ui/AnswerUpsell/AnswerUpsell';
@@ -70,14 +70,14 @@ type ArticleInlineSlot = { line: number; slot: string; afterLabel: string };
  * MDX コンパイルオプションを組み立てる。midCtaPositions が空でないときのみ
  * rehypeMidCta を rehypePlugins 末尾に追加し、本文中間に <midslot> を挿入する（1〜3 個）。
  */
-function buildMdxOptions(midCtaPositions?: readonly number[], inline: ArticleInlineSlot[] = [], answerGate = false) {
+function buildMdxOptions(midCtaPositions: readonly number[] | undefined, inline: ArticleInlineSlot[], reveal: AnswerRevealOptions) {
   const rehypePlugins: Pluggable[] = [
     rehypeHeadingIds,
     rehypeKatex,
     rehypeScrollableFocus,
     rehypeExamReferences,
     // 解説を絞るページ（src/config/answer-gate.json）は正答の選択肢の理由だけを残す
-    [rehypeAnswerReveal, { gate: answerGate }] satisfies Pluggable,
+    [rehypeAnswerReveal, reveal] satisfies Pluggable,
     // 年度の過去問一覧（5 項目以上のリンクだけの箇条書き）をチップに見せる目印
     rehypeYearLinks,
     // 本文中の外部リンク。note.com だけ referrer を渡す（判定は external-link-rel.ts に集約）
@@ -105,15 +105,15 @@ function SafeMDXRemote({
   components,
   midCtaPositions,
   inline,
-  answerGate,
+  reveal,
 }: {
   source: string;
   components: React.ComponentProps<typeof MDXProvider>['components'];
   midCtaPositions?: readonly number[] | undefined;
   inline: ArticleInlineSlot[];
-  answerGate: boolean;
+  reveal: AnswerRevealOptions;
 }) {
-  return <SafeMdx source={source} components={components} options={buildMdxOptions(midCtaPositions, inline, answerGate)} />;
+  return <SafeMdx source={source} components={components} options={buildMdxOptions(midCtaPositions, inline, reveal)} />;
 }
 
 /**
@@ -378,7 +378,11 @@ export async function renderDocPage(slugStr: string) {
                   components={componentsWithMid}
                   midCtaPositions={effectiveMidPositions}
                   inline={inline}
-                  answerGate={isAnswerGated(slugStr)}
+                  reveal={{
+                    gate: isAnswerGated(slugStr),
+                    // 年度別のほか、二次の分野別過去問と応用情報の午後の設問も対象。
+                    questions: isQuestionSeries || (docGroup === 'secondary' && /<summary>解答|IPA の解答例：/.test(body)),
+                  }}
                 />
               </div>
               {practice && <PracticeContents position={practice} />}
