@@ -14,7 +14,7 @@ tags:
 published: true
 seoTitle: "根固めブロックの敷設幅｜幅・重量・隙間を図書で数える【土木施工の実務】"
 created: 2026-12-18
-dateModified: 2026-12-18
+dateModified: 2026-12-19
 sources:
   - board-of-audit-report-r05-0344
   - board-of-audit-report-r04-riverbed-work
@@ -64,7 +64,9 @@ sources:
 
 敷設幅の考え方は、洗掘が起きても護岸の前に平らな部分が残る、というものです。技術基準の推奨事項は、必要な敷設幅 B を次のように示しています（式(1-4-10)）。
 
-<MathBlock tex="B = L_n + \frac{\Delta Z}{\sin\theta}" />
+$$
+B = L_n + \frac{\Delta Z}{\sin\theta}
+$$
 
 - Ln: 護岸前面の平坦幅。ブロック1列、もしくは2m程度以上
 - ΔZ: 根固工の敷設高から、最深河床高の評価高までの高低差
@@ -121,7 +123,9 @@ sin30° は 0.5 なので、**斜面長は ΔZ の2倍**になります。ΔZ �
 
 根固工の所要重量は、設計流速、水とブロックの密度、ブロックの配置による係数から計算します（式(1-4-11)）。
 
-<MathBlock tex="W > a \left(\frac{\rho_w}{\rho_b-\rho_w}\right)^{3} \frac{\rho_b}{g^{2}} \left(\frac{V_d}{\beta}\right)^{6}" />
+$$
+W > a \left(\frac{\rho_w}{\rho_b-\rho_w}\right)^{3} \frac{\rho_b}{g^{2}} \left(\frac{V_d}{\beta}\right)^{6}
+$$
 
 注目するのは、流速の項が6乗になっていることです。技術基準も、流速の変化に対して重量の変化が非常に大きいと注記しています。計算書では、まず流速の根拠を見ましょう。
 
