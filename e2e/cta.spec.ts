@@ -63,3 +63,21 @@ for (const path of ['/exam/civil-construction-1', '/practice']) {
     await expect(page.locator('[data-adsense^="inFeed"][data-adsense-preview]').first()).toBeVisible();
   });
 }
+
+// 実務記事だけ、無料ツールが出るときに限り執筆者欄の後ろから同じ1枠を移す。
+for (const { path, afterTools } of [
+  { path: '/practice/formwork-removal-timing', afterTools: true },
+  { path: '/practice/reading-civil-drawings', afterTools: false },
+  { path: '/exam/pe-first-stage/primary/r08-basic', afterTools: false },
+]) {
+  test(`${path} の記事末Multiplexは所定の位置に1枠だけ表示する`, async ({ page }) => {
+    await page.goto(path);
+    const slot = '[data-adsense="endMultiplex"]';
+    const previous = afterTools ? '[data-cta-label="article-tools"]' : 'aside[aria-label="執筆者情報"]';
+    await expect(page.locator(slot)).toHaveCount(1);
+    const ad = page.locator(`${previous} + div > ${slot}`);
+    await expect(ad).toBeVisible();
+    await ad.scrollIntoViewIfNeeded();
+    await expect(ad).toBeInViewport({ ratio: 1 });
+  });
+}

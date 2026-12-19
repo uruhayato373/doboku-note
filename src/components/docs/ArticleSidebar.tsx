@@ -1,7 +1,6 @@
 import { articleSidebarPlan, type ArticleSidebarInput } from '@/lib/article-sidebar-plan';
 import type { RailGroup } from '@/lib/article-sidebar-continuation';
 import RailStack, { type RailItem } from '@/components/ui/RailStack/RailStack';
-import type { RailKind } from '@/lib/rail-kinds.mjs';
 import { ArticleBanner, articleRailSlot, articleImagePlacements } from '@/components/ui/ArticleAffiliateBanners/ArticleAffiliateBanners';
 import type { ResolvedPlacements } from '@/lib/affiliate-placement';
 import { RAIL_AFFILIATE_MAX } from '@/lib/rail-continuation';
@@ -12,6 +11,7 @@ import { categoryNavCards, categoryNavKinds } from '@/components/ui/CategoryNavC
 import PillarNavCard from '@/components/ui/PillarNavCard';
 import { SidebarProduct } from '@/components/ui/SidebarDiscovery';
 import RelatedTools from '@/components/ui/RelatedTools';
+import { getRelatedTools } from '@/lib/tools';
 import RailFollow from '@/components/ui/RailFollow/RailFollow';
 import { followToc } from '@/components/docs/follow-toc';
 import type { TocHeading } from '@/lib/toc';
@@ -42,7 +42,7 @@ export function buildArticleSidebarCards({
       case 'questions': return { kind: 'questions', node: <ExamQuestionNav headings={headings} /> };
       case 'category': return { kind: categoryKinds[card.index!] ?? 'nav', node: navigation[card.index!]! };
       case 'pillar': return { kind: 'nav', node: <PillarNavCard variant="sidebar" currentSection={sectionStr} /> };
-      case 'tools': return { kind: 'nav', node: <RelatedTools category={category!} slug={slugStr} compact /> };
+      case 'tools': return { kind: 'nav', node: <RelatedTools tools={getRelatedTools(category!, slugStr)} compact /> };
     }
   });
 }
