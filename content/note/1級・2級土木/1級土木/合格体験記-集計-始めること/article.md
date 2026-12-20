@@ -17,7 +17,7 @@ cover:
   hiSuffix: "が始められない"
   benefit: "始められない人の手がかり"
   badge: false
-  pop: cover-pop.e9b493e9.png
+  pop: cover-pop.bbb3a6c7.png
 ---
 
 # 【1級土木施工管理技士】いちばんの壁は「始めること」だった｜公務員24人の合格体験記を集計

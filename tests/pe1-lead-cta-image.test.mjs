@@ -19,11 +19,11 @@ test('直前パックの専用画像は surface=lead だけ。本文中の案内
       other: noteCtaImage('pe1-anki-note', 'body', 'lead'), otherPlain: noteCtaImage('pe1-anki-note', 'body'),
     }));
   `], { cwd: ROOT, encoding: 'utf8' }));
-  assert.match(r.leadBody.src, /cta-lead-chokuzen-body-v1\.webp\?v=[a-f0-9]{12}$/);
-  assert.match(r.leadTile.src, /cta-lead-chokuzen-tile-v1\.webp\?v=[a-f0-9]{12}$/);
+  assert.match(r.leadBody.src, /cta-lead-chokuzen-body-v2\.webp\?v=[a-f0-9]{12}$/);
+  assert.match(r.leadTile.src, /cta-lead-chokuzen-tile-v2\.webp\?v=[a-f0-9]{12}$/);
   assert.equal(r.leadBody.width / r.leadBody.height, 2);
   assert.equal(r.leadTile.width / r.leadTile.height, 6 / 5);
-  assert.match(r.body.src, /cta-pack-body-v1\.webp/);
+  assert.match(r.body.src, /cta-pack-body-v2\.webp/);
   assert.doesNotMatch(r.tile.src, /cta-lead-chokuzen/);
   assert.equal(r.other.src, r.otherPlain.src);
   for (const f of ['MagazineHeroCta/MagazineHeroCta.tsx', 'MagazineInlineCard/MagazineInlineCard.tsx']) {

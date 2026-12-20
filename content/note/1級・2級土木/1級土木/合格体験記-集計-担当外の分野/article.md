@@ -17,7 +17,7 @@ cover:
   hiSuffix: "が割り切り"
   benefit: "得意分野から固める順番"
   badge: false
-  pop: cover-pop.4b1fa71c.png
+  pop: cover-pop.3220f1a2.png
 ---
 
 # 【1級土木施工管理技士】担当外の分野はどう勉強したか｜公務員24人の合格体験記を集計

@@ -39,19 +39,20 @@ for (const pose of catalog.poses) {
   }
 }
 console.log(`制作手順 ${docs.length} 件 / 先生素材 ${catalog.poses.length} 点を照合`);
+const cache = new Map();
 let skipped = 0, verified = 0;
 for (const { output, review, prompt } of variants) {
   try {
     const bytes = readFileSync(join(ROOT, output.path));
     if (isLegacyHelmet(output.path, bytes)) { skipped++; continue; }
-    const proof = await checkHelmet(bytes, review?.helmetBox);
+    const proof = await checkHelmet(bytes, review?.helmetBox, { cache });
     if (proof.sha256 !== output.sha256 || !prompt?.includes(proof.text) || !review.result?.includes(proof.text)) {
       throw new Error('実体のSHA・指示・目視記録を確認してください');
     }
     verified++;
   } catch (error) { errors.push(output.path + ': ' + error.message); }
 }
-console.log(`教材案内 ${variants.length} 点 / 既存据え置き ${skipped} 点 / 印字OCR合格 ${verified} 点`);
+console.log(`教材案内 ${variants.length} 点 / 既存据え置き ${skipped} 点 / 印字OCR合格 ${verified} 点（異なる印字画像 ${cache.size} 点）`);
 if (!verified) errors.push('印字を確認できた画像が0件です');
 for (const error of errors) console.error(`FAIL: ${error}`);
 if (errors.length) process.exit(1);

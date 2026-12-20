@@ -17,7 +17,7 @@ cover:
   hiSuffix: "が朝・通勤など"
   benefit: "家族と職場の巻き込み方"
   badge: false
-  pop: cover-pop.80cacfb2.png
+  pop: cover-pop.4ba1f0c5.png
 ---
 
 # 【技術士】勉強の時間はどう作ったか｜公務員80人の合格体験記を集計
