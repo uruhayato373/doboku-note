@@ -6,8 +6,7 @@
   "copy": {
     "qualification": "技術士一次試験｜建設部門",
     "title": "過去問PDF",
-    "benefit": "全560問・A4印刷用",
-    "button": "教材の内容を見る"
+    "benefit": "全560問・A4印刷用"
   },
   "evidence": [
     "src/lib/note-magazines.ts#pe1-takuitsu-pdf"
@@ -18,142 +17,106 @@
         "width": 1774,
         "height": 887
       },
-      "prompt": "Use case: ui-mockup. Create ONE very wide HORIZONTAL website in-article CTA design concept, aspect ratio EXACTLY 2:1 (1600x800 visual layout). Input reference is an approved Japanese product POP image: use only its identical teacher character and broad navy/white/yellow POP style. Replace ALL reference text. This banner will display at 672x336 on a desktop article; it must feel compact and horizontal, not a square poster stretched. Plain navy #16365c left panel occupying 65% and near-white right panel occupying 35%, a narrow yellow accent, no scenic/photo background. The left area has exact Japanese copy, large but orderly: small '技術士一次試験｜建設部門', dominant two-line '過去問PDF' then '全560問', subordinate single line 'A4印刷で、解いて復習', bottom green rounded button '教材の内容を見る'. Absolutely no other text, author claim, price, URL, logo, watermark. Strong white headline with modest yellow emphasis; secondary copy is smaller and calm, not every line oversized. In the right section, same teacher mascot, exact face/hair/glasses/beard, plain white helmet, blue work clothes, friendly half-body pointing to a stack of A4 papers with abstract gray lines only. Do not invent sample Japanese paper text. Reserve 5% margin on every edge. No overlapping headline/character. Flat UI-ish clean product CTA, less decorative than a marketplace thumbnail. No extra frame or screenshot of a browser. Reviewable composition concept; actual site will render Japanese text and CTA in HTML with separate existing mascot asset.",
+      "copy": {
+        "qualification": "技術士一次試験｜建設部門",
+        "title": "過去問PDF",
+        "benefit": "全560問・A4印刷用"
+      },
+      "references": [
+        {
+          "path": "content/sns/_assets/character/_source/material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        {
+          "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+          "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+        }
+      ],
+      "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #16365c、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
       "original": {
-        "filename": "exec-5a404e1c-60e9-4954-9a29-23c18a88b30a.png",
-        "sha256": "eefd88292ea4d17fa88979693d6e278cafbae354be43cf546dbb5e836db46d58"
+        "filename": "material-front.png",
+        "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
       },
       "output": {
-        "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
-        "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-pdf-body.webp?v=d17bf0108e2f",
-        "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc",
-        "bytes": 131940,
-        "quality": 85
+        "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body-v2.webp",
+        "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-pdf-body-v2.webp?v=1a9beed79c67",
+        "sha256": "1a9beed79c67aa2dc2cb39bf53b1e88b0e72a2cc06d0e699f518226a69a9ef5e",
+        "bytes": 119032,
+        "quality": 88
       },
       "review": {
-        "date": "2026-10-02",
-        "result": "原寸と文字部分の拡大で判読・文字の縁のにじみなし・構図不変を確認。375px のサイト表示は本番反映後に確認",
-        "publicationReview": {
-          "date": "2026-10-03",
-          "result": "本番375px・PC、light/darkで読み込み・比率・判読を確認"
-        }
-      },
-      "edits": [
-        {
-          "date": "2026-10-02",
-          "operation": "button-recolor",
-          "reason": "ボタンの白文字と背景のコントラストを 4.5:1 以上にする（DN-0513。旧版は 2.22〜3.59:1）",
-          "method": "ボタン領域（x 65–933, y 664–824）の緑みの強い画素だけを緑の度合いに応じて最大 0.6 倍に暗くした決定的な補正。構図・人物・コピー・比率は不変",
-          "contrast": "ボタン画素の 95% が白文字に対し 4.96:1 以上（中央値 6.65:1）",
-          "previous": {
-            "sha256": "922633f4c13854a3d4f72c9a971dcea51932558fc052e480283cef66ab50221a",
-            "bytes": 139326,
-            "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-pdf-body.webp?v=922633f4c138"
-          }
-        }
-      ]
+        "date": "2026-12-20",
+        "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+        "helmetBox": [
+          1291,
+          159,
+          317,
+          86
+        ]
+      }
     },
     "tile": {
       "format": {
         "width": 1374,
         "height": 1145
       },
-      "prompt": "Edit this exact existing website sidebar banner. Change ONLY the green CTA button at the bottom: use a very dark, flat evergreen background #065F46 behind all white button letters, with no bright green gradient. Keep the exact button wording 「教材の内容を見る」 and white arrow. Preserve ALL OTHER existing text, character identity, helmet, paper, navy/white/yellow composition, pixel layout, proportions and 6:5 aspect ratio. This is a local contrast repair, not a redesign. No new text or objects. Button text must have at least 4.5:1 contrast against its entire background, including near edges of letters. Output the entire complete banner.",
+      "copy": {
+        "qualification": "技術士一次試験｜建設部門",
+        "title": "過去問PDF",
+        "benefit": "全560問・A4印刷用"
+      },
       "references": [
         {
-          "path": "content/site/pe-first-stage/_shared/img/cta-pdf-sidebar.webp",
-          "sha256": "f3451d6e775699de12c65242baa745e330dca53cc3e8ca887e06e18499e3b3c1"
+          "path": "content/sns/_assets/character/_source/material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        {
+          "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+          "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
         }
       ],
+      "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #16365c、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
       "original": {
-        "filename": "exec-874124d2-0f2b-48de-9e5b-5746a8694c0f.png",
-        "sha256": "1e98995b6ca37580e614428a11494c411f5a3b958e94cd77fce9de6929d817f5"
+        "filename": "material-front.png",
+        "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
       },
       "output": {
-        "path": "content/site/pe-first-stage/_shared/img/cta-pdf-sidebar-v2.webp",
-        "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-pdf-sidebar-v2.webp?v=717b16beacf6",
-        "sha256": "717b16beacf6bf6e90f3d8ee619f638e38779b1f36fed9cbead4067b77d4e354",
-        "bytes": 133592,
-        "quality": 80
+        "path": "content/site/pe-first-stage/_shared/img/cta-pdf-sidebar-v3.webp",
+        "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-pdf-sidebar-v3.webp?v=90caa383e858",
+        "sha256": "90caa383e8588ab8562b3ed96fdb7d7d7c5cc4e18f461efbbbf5c7b7d91aae55",
+        "bytes": 144942,
+        "quality": 88
       },
       "review": {
-        "date": "2026-10-03",
-        "result": "原寸・幅300pxのサイト表示で、コピー一致・判読・文字切れなし・先生の同一性・濃緑ボタンの白文字を確認"
-      },
-      "previous": {
-        "format": {
-          "width": 1374,
-          "height": 1145
-        },
-        "prompt": "Use case: ui-mockup. Create one flat, finished-looking WEBSITE CTA DESIGN CONCEPT in LANDSCAPE 6:5 ratio (1200x1000 design canvas), for display at 300x250 in a desktop article sidebar. Use the supplied approved Japanese product POP image ONLY as visual style and character identity reference. Replace ALL original lettering, claims and subject. Exact new text: top small '建設部門'; main large two-line headline '技術士一次' and '過去問PDF'; small single benefit '全560問・A4印刷用'; bottom CTA pill '教材の内容を見る'. No other lettering. Navy #16365c color blocks, white background, white and yellow heavy Japanese typography with restrained outline; maximum clarity at 300px wide. Familiar identical teacher mascot on the right third: same face, black hair, black glasses, slight beard, plain white helmet, blue work clothes; waist-up, friendly pointing at a small stack of printed paper on the lower right. Left two-thirds contain headline. Only simple solid color panels, modest accent diagonal; no scenery, photo background, desk, complicated textures, tiny text, watermark, URL, prices, red sales explosion, or inherited civil construction wording. Avoid making everything loud: title is the only very large text, secondary copy calm, green CTA button at bottom. Keep all faces and text safely inside. This is a reviewable concept to later implement with separate HTML text and existing character assets.",
-        "original": {
-          "filename": "exec-38b4ce21-8953-4cb3-a16b-004abedb1133.png",
-          "sha256": "57b2cef42ea01725704b6151ef0d59b0029121d5f6da4079958c6b975035a80a"
-        },
-        "output": {
-          "path": "content/site/pe-first-stage/_shared/img/cta-pdf-sidebar.webp",
-          "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-pdf-sidebar.webp?v=f3451d6e7756",
-          "sha256": "f3451d6e775699de12c65242baa745e330dca53cc3e8ca887e06e18499e3b3c1",
-          "bytes": 142980,
-          "quality": 80
-        },
-        "review": {
-          "date": "2026-10-02",
-          "result": "原寸・幅360px・サイト配置で判読、文字切れ、人物、縦横比を確認"
-        }
+        "date": "2026-12-20",
+        "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+        "helmetBox": [
+          851,
+          199,
+          412,
+          112
+        ]
       }
     }
   },
   "storage": {
-    "delivery": "public R2 / doboku-note / posts/pe-first-stage/_shared/img/",
-    "conversion": "PNGの寸法・構図を保ってWebPへ変換（品質はvariants.output.quality）。150KiB以下。",
-    "originals": "Codex generated_images/01a0fc35-4744-7150-9e1f-b300eec2b28c/（variants.original.filenameのPNGを保持）",
-    "previousVerification": {
-      "verifiedAt": "2026-10-02T12:57:42.233Z",
-      "verification": "2件ともサイトが参照するバージョン付き公開URLから読み戻し、SHA-256がoutput.sha256と一致"
-    },
-    "verification": "採用画像50件すべてのバージョン付きR2公開URLを読み戻し、SHA-256がoutput.sha256と一致（50対象・50検査・50成功）。",
-    "verifiedAt": "2026-10-03T01:56:23.447Z",
-    "syncWorkflow": "https://github.com/uruhayato373/doboku-note/actions/runs/37089615665"
+    "delivery": "public R2 / posts/",
+    "originals": "material-front は Drive vault の repo-archive。旧版は Git 履歴。",
+    "layout": "資格色の左パネル、黄色の斜線と白地、右側に先生の胸像。",
+    "generator": "Codex ImageGen + Noto Sans JP 900 / WebP",
+    "masterPrompt": "From this approved tile, isolate just this exact illustrated adult Japanese male engineer teacher on a fully transparent background for reuse as a portrait in our coded layout system. No Japanese text, colored panel or background. Same face and frontal pose, warm confident gentle smile, black rectangular glasses and light beard, same semi-realistic crisp ink quality, white helmet with very legible large bold navy lowercase \"doboku-note\" and two parallel navy stripes on either side, identical lettering to the reference. The lettering must read exactly doboku-note with one hyphen, in a straight horizontal baseline for print. Navy work jacket, white shirt, navy tie, yellow reflective safety straps on both shoulders. Symmetric hero portrait from top of helmet to upper chest. Tight closeup bust, entire helmet in frame with slight space on top, face fills most of the image, shoulders extend to side edges at bottom, torso cut flush by the bottom edge. No hands, no arms raised, no badge, no decoration, no shadows outside silhouette, no circle or outline, no other text. Portrait aspect ratio 4:5."
   },
   "publication": {
-    "status": "反映済み",
-    "url": "https://doboku-note.com/exam/pe-first-stage/primary/r07-basic",
-    "relatedUrls": [
-      "https://doboku-note.com/exam/pe-first-stage/primary/r07-basic",
-      "https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide",
-      "https://doboku-note.com/exam/civil-construction-1",
-      "https://doboku-note.com/exam/pe-comprehensive-management/pillar/information-management-pillar"
-    ],
-    "pullRequest": "https://github.com/uruhayato373/doboku-note/pull/851",
-    "deployCommit": "90dddbb19089cdbff721782a099849c636532556",
-    "workflow": "https://github.com/uruhayato373/doboku-note/actions/runs/37089615672",
-    "verifiedAt": "2026-10-03T02:29:13.102Z",
-    "verification": "本番SSR2URLはexit0。公開4ページ×PC/375px×light/darkの16表示で、画像読込・原寸比率・横スクロールなしを確認。本文中央・末尾・サイドバー・単品カードを目視。CI E2E130成功・22skip。",
-    "previous": {
-      "status": "反映済み",
-      "url": "https://doboku-note.com/exam/pe-first-stage/primary/r07-basic",
-      "relatedUrls": [
-        "https://doboku-note.com/tools/kakomon-quiz/pe-first-stage",
-        "https://doboku-note.com/exam/pe-first-stage"
-      ],
-      "pullRequest": "https://github.com/uruhayato373/doboku-note/pull/836",
-      "deployCommit": "110391980a67e2abf4c5fd481364c3272445811d",
-      "workflow": "https://github.com/uruhayato373/doboku-note/actions/runs/37009185096",
-      "verifiedAt": "2026-10-02T12:57:42.233Z",
-      "verification": "本番SSR2URLはexit0。3ページHTTP200・main・技術士・最新版画像URLを確認。PC/375pxの5CTA画像読み込み正常・横スクロールなし。"
-    }
+    "status": "preview"
   },
   "references": [
     {
-      "filename": "exec-5a404e1c-60e9-4954-9a29-23c18a88b30a.png",
-      "sha256": "eefd88292ea4d17fa88979693d6e278cafbae354be43cf546dbb5e836db46d58",
-      "kind": "採用する生成済み完成画像"
+      "path": "content/sns/_assets/character/_source/material-front.png",
+      "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
     },
     {
-      "filename": "exec-38b4ce21-8953-4cb3-a16b-004abedb1133.png",
-      "sha256": "57b2cef42ea01725704b6151ef0d59b0029121d5f6da4079958c6b975035a80a",
-      "kind": "採用する生成済み完成画像"
+      "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+      "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
     }
   ],
   "leads": {
@@ -171,34 +134,39 @@
         "copy": {
           "qualification": "技術士 第一次",
           "title": "直前パック",
-          "subtitle": "過去問PDF＋暗記ノート",
-          "button": "教材の内容を見る"
+          "subtitle": "過去問PDF＋暗記ノート"
         },
-        "prompt": "Use the image generation tool to create ONE finished raster image (do not write code or SVG/HTML to make it). Use case: ui-mockup. A very wide HORIZONTAL website in-article CTA banner, aspect ratio EXACTLY 2:1 (1600x800 visual layout), Japanese text.\n\nAttached reference 1 (cta-pdf-body.png) and reference 2 (cta-pack-body-v1.png) are the approved designs for this series. Keep exactly the same teacher character identity (face, hair, black glasses, light beard, plain white helmet, navy work clothes, yellow-and-white safety vest), the same layout (dark navy #16365c panel on the left ~65% with a yellow diagonal stripe, white background on the right with the teacher, small yellow accent bursts), the same flat style, and the same dark evergreen button (#065F46, white bold text and arrow) at the bottom left. The teacher holds a stack of papers and a red pen (pointing / checking pose).\n\nReplace ALL wording. Exact text ONLY, nothing else:\n- small top label: 「技術士 第一次」 (white, with 「第一次」 in yellow)\n- very large bold headline, white, two lines: 「直前パック」 on the first line; the second line is smaller: 「過去問PDF＋暗記ノート」 (with 「＋」 in yellow)\n- button: 「教材の内容を見る」 with a white arrow\nNo price, no URL, no brand name, no dates, no numbers, no pass guarantee, no results claims, no other words. Text must be large, sharp, correctly spelled Japanese, fully inside the image with margins; nothing clipped. Output to the generated_images folder.",
         "references": [
           {
-            "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
-            "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
           },
           {
-            "path": "content/site/pe-first-stage/_shared/img/cta-pack-body-v1.webp",
-            "sha256": "79ec61e00247869ae5e39c1e613970615ebb261e778c12ac6ad7a3337dccb00f"
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
           }
         ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #16365c、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
         "original": {
-          "filename": "exec-5183bc51-4661-4261-ad33-988607f8fa63.png",
-          "sha256": "f64e0d79d5f992fc74aebbad701a0c58b68d2a0576d331f28b4f39ed537c0eb9"
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
         },
         "output": {
-          "path": "content/site/pe-first-stage/_shared/img/cta-lead-chokuzen-body-v1.webp",
-          "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-lead-chokuzen-body-v1.webp?v=f59e5b3844c5",
-          "sha256": "f59e5b3844c527be3fd9ff9740e963aa2282b05a661dcda9265b99896c7808f0",
-          "bytes": 126986,
-          "quality": 85
+          "path": "content/site/pe-first-stage/_shared/img/cta-lead-chokuzen-body-v2.webp",
+          "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-lead-chokuzen-body-v2.webp?v=4e94baa01659",
+          "sha256": "4e94baa0165976557b016f34d53fdb6b117a327ddf16dc55c9c7d2a3469a0860",
+          "bytes": 114622,
+          "quality": 88
         },
         "review": {
-          "date": "2026-11-04",
-          "result": "原寸で文言（技術士 第一次／直前パック／過去問PDF＋暗記ノート／教材の内容を見る）が指定どおり・誤字と文字切れなし・先生の同一性を確認。幅360px縮小でも主題と補足行が判読できる。価格・日付・数字・合格や結果の表現なし"
+          "date": "2026-12-20",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            1291,
+            159,
+            317,
+            86
+          ]
         }
       },
       "tile": {
@@ -209,50 +177,47 @@
         "copy": {
           "qualification": "技術士 第一次",
           "title": "直前パック",
-          "subtitle": "過去問PDF＋暗記ノート",
-          "button": "教材の内容を見る"
+          "subtitle": "過去問PDF＋暗記ノート"
         },
-        "prompt": "Use the image generation tool to create ONE finished raster image (do not write code or SVG/HTML). Use case: ui-mockup. A website sidebar CTA banner in LANDSCAPE 6:5 ratio (1200x1000 layout), Japanese text.\n\nReference 1 (cta-pdf-sidebar-v2.png) is the approved sidebar banner: keep its composition, panel proportions, flat colors, teacher character identity (face, hair, black glasses, light beard, plain white helmet, navy work clothes, yellow-and-white safety vest) and its dark evergreen #065F46 flat button with white text and arrow. Reference 2 (body-orig.png) is the approved wide banner of the same product; keep its wording, typography style and colors (dark navy panel, white and yellow text).\n\nReplace ALL wording of reference 1. Exact text ONLY, nothing else:\n- small top label: 「技術士 第一次」 (white, 「第一次」 in yellow)\n- very large bold white headline: 「直前パック」\n- smaller white line under it: 「過去問PDF＋暗記ノート」 (the 「＋」 in yellow)\n- button: 「教材の内容を見る」 with white arrow\nNo price, URL, brand name, dates, numbers, pass guarantee or result claims. Text large, sharp, correctly spelled, fully inside with margins, nothing clipped. Keep the teacher holding papers and a red pen. Output to the generated_images folder.",
         "references": [
           {
-            "path": "content/site/pe-first-stage/_shared/img/cta-pdf-sidebar-v2.webp",
-            "sha256": "717b16beacf6bf6e90f3d8ee619f638e38779b1f36fed9cbead4067b77d4e354"
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
           },
           {
-            "path": "content/site/pe-first-stage/_shared/img/cta-lead-chokuzen-body-v1.webp",
-            "sha256": "f59e5b3844c527be3fd9ff9740e963aa2282b05a661dcda9265b99896c7808f0"
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
           }
         ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #16365c、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
         "original": {
-          "filename": "exec-4ae7ee5e-6e70-4ee3-8d4a-9d467f4a228f.png",
-          "sha256": "c8d9377a151e2671322d35f42c69ed30953ca05d0537c9f362f021f1d3acb79c"
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
         },
         "output": {
-          "path": "content/site/pe-first-stage/_shared/img/cta-lead-chokuzen-tile-v1.webp",
-          "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-lead-chokuzen-tile-v1.webp?v=b7ad8abce550",
-          "sha256": "b7ad8abce55076cb89acbac42bd76e45b9e32df3cc4f8e0dd67ffd05b41e55fa",
-          "bytes": 143978,
-          "quality": 85
+          "path": "content/site/pe-first-stage/_shared/img/cta-lead-chokuzen-tile-v2.webp",
+          "url": "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-lead-chokuzen-tile-v2.webp?v=7e56d1633231",
+          "sha256": "7e56d1633231ffd5c487876587652f3973d7bbfa03a7442ca6c69178f3a8d0a7",
+          "bytes": 136482,
+          "quality": 88
         },
         "review": {
-          "date": "2026-11-04",
-          "result": "原寸で文言（技術士 第一次／直前パック／過去問PDF＋暗記ノート／教材の内容を見る）が指定どおり・誤字と文字切れなし・先生の同一性を確認。幅360px縮小でも主題と補足行が判読できる。価格・日付・数字・合格や結果の表現なし"
+          "date": "2026-12-20",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            851,
+            199,
+            412,
+            112
+          ]
         }
       },
       "storage": {
-        "delivery": "public R2 / doboku-note / posts/pe-first-stage/_shared/img/（main push で r2-sync.yml が同期）",
-        "conversion": "PNGの寸法・構図を保ってWebPへ変換（品質85・各150KiB以下）",
-        "originals": "Codex generated_images（各 variant の original.filename のPNG。実寸のまま変換）"
+        "delivery": "public R2 / posts/",
+        "originals": "material-front は Drive vault の repo-archive。旧版は Git 履歴。"
       },
       "publication": {
-        "status": "反映済み",
-        "deployedAt": "2026-11-04",
-        "verifiedAt": "2026-11-09",
-        "urls": [
-          "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-lead-chokuzen-body-v1.webp?v=f59e5b3844c5",
-          "https://storage.doboku-note.com/posts/pe-first-stage/_shared/img/cta-lead-chokuzen-tile-v1.webp?v=b7ad8abce550"
-        ],
-        "note": "R2 の読み戻しは body・tile とも SHA-256 が output と一致。本番 HTML で資格トップ（tile）・概要と解答速報の冒頭（body＋サイドバー tile）に出ることを確認。概要ページを幅375pxで読み込み、冒頭の body が判読できる（tile はサイドバーなのでモバイルでは非表示）"
+        "status": "preview"
       }
     }
   }

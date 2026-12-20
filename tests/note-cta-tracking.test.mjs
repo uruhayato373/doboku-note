@@ -27,7 +27,7 @@ test('単品の精読ガイド5枚も分類画像を使い、個別のURL・商�
   assert.equal(rows.length, 5);
   for (const row of rows) {
     assert.equal(row.imageFamily, 'pe-comprehensive-management-reading');
-    assert.match(row.html, /cta-reading-body-v1\.webp/);
+    assert.match(row.html, /cta-reading-body-v2\.webp/);
     assert.ok(row.html.includes(row.url.split('?')[0]));
     assert.ok(row.html.includes(row.title));
     assert.equal(row.price, undefined);
@@ -91,7 +91,7 @@ test('note CTA は表示インプレッションと配置を計測する', () =>
     assert.match(source, /data-cta-label="pe1-takuitsu-pdf:tracking-test"/);
     assert.ok(source.includes(`data-cta-placement="${['article-mid', 'article-end', 'article-top'][index]}"`));
     assert.match(source, /href="https:\/\/note.com\//);
-    assert.match(source, /cta-pdf-body\.webp/);
+    assert.match(source, /cta-pdf-body-v2\.webp/);
     assert.match(source, /全560問/);
   }
 });
@@ -114,9 +114,9 @@ test('一次PDFは本文2:1・サイドバー6:5の生成画像をR2から表示
   assert.equal(result.body.width / result.body.height, 2);
   assert.equal(result.tile.width / result.tile.height, 6/5);
   assert.match(result.body.src, /^https:\/\/storage\.doboku-note\.com\/posts\//);
-  assert.match(result.tile.src, /cta-pdf-sidebar-v2\.webp\?v=[a-f0-9]+$/);
+  assert.match(result.tile.src, /cta-pdf-sidebar-v3\.webp\?v=[a-f0-9]+$/);
   assert.equal(result.unrelated, null);
-  assert.match(result.html, /cta-pdf-sidebar-v2\.webp/);
+  assert.match(result.html, /cta-pdf-sidebar-v3\.webp/);
   assert.match(result.html, /data-cta-label="pe1-takuitsu-pdf"/);
   assert.match(result.html, /data-cta-placement="article-sidebar"/);
   assert.match(result.html, /全560問/);

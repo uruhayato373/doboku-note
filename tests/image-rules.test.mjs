@@ -79,15 +79,9 @@ test('印字欄の空白・誤字・切れ・座標漏れは拒否。大小文�
   assert.deepEqual(result.box, box);
 });
 
-test('据え置きの例外は同一パス・同一実体だけ。差し替え済みの旧画像への巻き戻しも不可', () => {
+test('移行完了後は旧素材の例外を戻せない', () => {
   const baseline = JSON.parse(readFileSync(join(REPO_ROOT, '.claude/config/helmet-baseline.json'), 'utf8'));
-  const path = Object.keys(baseline.files).find(p => p.startsWith('content/site/'));
-  assert.ok(Object.keys(baseline.files).length <= 91);
-  assert.ok(!baseline.files['content/site/civil-construction-1/_shared/img/cta-tile-tile-v1.webp']);
-  if (path) {
-    const bytes = readFileSync(join(REPO_ROOT, path));
-    assert.ok(isLegacyHelmet(path, bytes));
-    assert.ok(!isLegacyHelmet(path, Buffer.from('changed')));
-    assert.ok(!isLegacyHelmet('other.webp', bytes));
-  }
+  assert.deepEqual(baseline.files, {});
+  const old = 'content/site/civil-construction-1/_shared/img/cta-tile-tile-v1.webp';
+  assert.ok(!isLegacyHelmet(old, readFileSync(join(REPO_ROOT, old))));
 });
