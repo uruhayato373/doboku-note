@@ -61,7 +61,7 @@ async function main() {
   const cfg = loadRegistryConfig(ROOT);
   const reg = loadRegistry(ROOT);
   const youtubePubs = reg.publications.filter((p) => p.channel === 'youtube');
-  const pubs = youtubePubs.filter((p) => p.platform?.id && (p.status !== 'stopped' || p.stopReason === 'unverified-legacy'));
+  const pubs = youtubePubs.filter((p) => p.platform?.id && (p.status !== 'stopped' || p.stopReason === 'unverified-legacy' || p.platform.privacy !== 'gone'));
   log(`台帳の YouTube の公開 ${youtubePubs.length} 件のうち有効な外部 ID のあるもの ${pubs.length} 件を照合する`);
   if (!pubs.length) {
     log('外部 ID のある公開が 0 件（照合する対象が無い。異常なしではない）');
@@ -69,10 +69,10 @@ async function main() {
   }
   const observed = await observe([...new Set(pubs.map((p) => p.platform.id))]);
   const checkedAt = new Date();
-  const { advance, findings, checked } = reconcileYoutube(pubs, observed, {
+  const { advance, gone, findings, checked } = reconcileYoutube(pubs, observed, {
     now: checkedAt, graceDays: cfg.reconcileGraceDays.youtube ?? 1, evidenceRef: `videos.list@${checkedAt.toISOString()}`,
   });
-  log(`照合 ${checked} 件（取れた ${observed.size} 件）/ published へ進める ${advance.length} 件 / 所見 ${findings.length} 件`);
+  log(`照合 ${checked} 件（取れた ${observed.size} 件）/ published へ進める ${advance.length} 件 / gone へ合わせる ${gone.length} 件 / 所見 ${findings.length} 件`);
   for (const a of advance) console.log(`  → published: ${a.id}（${a.platform.id}）`);
   for (const f of findings) console.log(`  [${f.severity}] ${f.code} ${f.id}: ${f.message}`);
 
@@ -86,15 +86,20 @@ async function main() {
       const { stopReason: _s, reason: _r, ...rest } = row;
       byExam.set(cur.exam, [...(byExam.get(cur.exam) ?? []), { ...rest, status: 'published', platform: a.platform }]);
     }
+    for (const g of gone) {
+      const cur = pubs.find((p) => p.id === g.id);
+      const row = Object.fromEntries(Object.entries(cur).filter(([k]) => !['file', 'exam', 'channel'].includes(k)));
+      byExam.set(cur.exam, [...(byExam.get(cur.exam) ?? []), { ...row, platform: g.platform }]);
+    }
     for (const [exam, rows] of byExam) upsertPublications(ROOT, 'youtube', exam, rows);
     const record = {
       schemaVersion: 1, checkedAt: checkedAt.toISOString(), channel: 'youtube',
       targets: pubs.length, checked, observed: observed.size,
-      advanced: advance.map((a) => a.id), findings,
+      advanced: advance.map((a) => a.id), goneMarked: gone.map((g) => g.id), findings,
     };
     mkdirSync(dirname(join(ROOT, OUT)), { recursive: true });
     writeFileSync(join(ROOT, OUT), `${JSON.stringify(record, null, 2)}\n`);
-    log(`記録: ${OUT}${advance.length ? `・台帳 ${advance.length} 行を更新` : ''}`);
+    log(`記録: ${OUT}${advance.length + gone.length ? `・台帳 ${advance.length + gone.length} 行を更新` : ''}`);
   }
   return findings.some((f) => f.severity === 'fail') ? 1 : 0;
 }
