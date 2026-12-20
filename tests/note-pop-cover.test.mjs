@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
@@ -85,8 +86,14 @@ test('描画: cover.pop があれば採用画像を 1280×670 にして返し、
     mkdirSync(join(root, 'a/img'), { recursive: true });
     await sharp({ create: { width: 1724, height: 912, channels: 3, background: '#ff0000' } }).png().toFile(join(root, 'a/img/cover-pop.abcdef01.png'));
     await sharp({ create: { width: 1536, height: 1024, channels: 3, background: '#ff0000' } }).png().toFile(join(root, 'a/img/cover-pop.12345678.png'));
+    const sha256 = createHash('sha256').update(readFileSync(join(root, 'a/img/cover-pop.abcdef01.png'))).digest('hex');
+    const proof = { file: 'img/cover-pop.abcdef01.png', helmet: { text: 'doboku-note', sha256 } };
+    writeFileSync(join(root, 'a/pop-image.json'), JSON.stringify({ covers: { 'article.md': proof } }));
     const out = await renderNoteCharacterCover(root, { ...input({ pop: 'cover-pop.abcdef01.png' }), popPath: 'a/img/cover-pop.abcdef01.png' });
     const meta = await sharp(out.buffer).metadata();
+    proof.helmet.sha256 = 'old';
+    writeFileSync(join(root, 'a/pop-image.json'), JSON.stringify({ covers: { 'article.md': proof } }));
+    await assert.rejects(renderNoteCharacterCover(root, { ...input({ pop: 'cover-pop.abcdef01.png' }), popPath: 'a/img/cover-pop.abcdef01.png' }), /印字検査/);
     assert.deepEqual([meta.width, meta.height, out.pose], [1280, 670, 'pop']);
     await assert.rejects(renderNoteCharacterCover(root, { ...input({ pop: 'cover-pop.12345678.png' }), popPath: 'a/img/cover-pop.12345678.png' }), /縦横比/);
   } finally {

@@ -52,6 +52,13 @@ jobs:
       - name: Install Dependencies
         run: npm ci --legacy-peer-deps
 
+      - name: Install English OCR for teacher helmets
+        run: |
+          if ! tesseract --list-langs 2>/dev/null | grep -qx eng; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng
+          fi
+
       # 依存の既知脆弱性（high 以上）を job summary に出すだけで、red にはしない（DN-0242）。
       # CodeQL と Socket は GitHub 側の既定セットアップで別に走っている。audit fix は自動適用しない
       # （ERESOLVE 環境で依存が勝手に動くため）。

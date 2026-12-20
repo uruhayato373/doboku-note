@@ -7,7 +7,7 @@
  *       frontmatter の cover:（leadIn・headline・hi＋hiSuffix・benefit・任意の badge・scene・pose）から指示を組み、
  *       候補を .tmp/note-pop/<記事>/ に出す。原寸と note の一覧のカード幅（320px）を並べた確認用の画像と、描く文字の一覧を出す。
  *       一致した記事が複数あれば順に作る（同時に 3 本まで・1 回 8 本まで。Codex の枠を一度に使い切らない）。採用はしない。
- *   npm run note-pop-cover -- --adopt <記事のパスの一部> --candidate .tmp/note-pop/<記事>/cand-1.png --review "<確かめたこと>"
+ *   npm run note-pop-cover -- --adopt <記事のパスの一部> --candidate .tmp/note-pop/<記事>/cand-1.png --helmet-box x,y,幅,高さ --review "<確かめたこと>"
  *       候補を記事の img/cover-pop.<sha8>.png に置き、Drive vault（note-article-cover-pop）へ上げて読み直しを確かめてから、
  *       frontmatter の cover.pop にファイル名を書き、制作記録（記事のフォルダの pop-image.json）を残す。
  *       以後、公開（note-publish）・週次の同期・手元の生成（generate-note-covers）はこの画像を表紙に使う。
@@ -20,7 +20,6 @@
  * - 参照画像の既定は承認済みのココナラ POP（config/image-generation.json の prompts.notePop.reference・Drive vault の coconala-asset）。
  */
 import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
-import { createHash } from 'node:crypto'
 import { spawnSync } from 'node:child_process'
 import { basename, dirname, join, relative, resolve } from 'node:path'
 import sharp from 'sharp'
@@ -31,7 +30,8 @@ import { examPalette, loadImageRules } from '../lib/image-rules.mjs'
 import { todayJst } from '../lib/jst-date.mjs'
 import { transformMdxFile } from '../lib/mdx-io.mjs'
 import { loadNoteCoverInventory } from '../lib/note-cover-inventory.mjs'
-import { buildNotePopPrompt, notePopErrors, notePopFileName, notePopRatioOk, notePopTexts, setCoverPop } from '../lib/note-pop-cover.mjs'
+import { checkHelmet } from '../lib/teacher-helmet.mjs'
+import { buildNotePopPrompt, notePopCropBox, notePopErrors, notePopFileName, notePopRatioOk, notePopTexts, setCoverPop } from '../lib/note-pop-cover.mjs'
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs'
 
 const MAX_ARTICLES = 8
@@ -43,11 +43,11 @@ const args = parseCliArgs({
   candidates: { type: 'integer', default: 1 },
   model: { type: 'string' },
   adopt: { type: 'string' },
+  'helmet-box': { type: 'string' },
   candidate: { type: 'string' },
   review: { type: 'string' },
 })
 
-const sha256 = (buf) => createHash('sha256').update(buf).digest('hex')
 const rel = (path) => relative(ROOT, path)
 const workName = (target) => `${basename(dirname(target.source))}${basename(target.source).replace(/^article|\.md$/g, '')}`
 
@@ -136,7 +136,7 @@ async function generate(part) {
 }
 
 async function adopt(part) {
-  if (!args.candidate || !args.review) { console.error('使い方: --adopt <記事のパスの一部> --candidate <png> --review "<確かめたこと>"'); process.exit(2) }
+  if (!args.candidate || !args.helmetBox || !args.review) { console.error('使い方: --adopt <記事のパスの一部> --candidate <png> --helmet-box x,y,幅,高さ --review "<確かめたこと>"'); process.exit(2) }
   const targets = await findTargets(part)
   if (targets.length !== 1) { console.error(`採用は 1 本ずつ（一致 ${targets.length} 本: ${part}）`); process.exit(2) }
   const [target] = targets
@@ -145,12 +145,14 @@ async function adopt(part) {
   const buf = readFileSync(candidate)
   const meta = await sharp(buf).metadata()
   if (!notePopRatioOk(meta.width, meta.height)) { console.error(`ABORT: 縦横比が 1280:670 から外れている（${meta.width}×${meta.height}）。引き伸ばさずに作り直す`); process.exit(1) }
-  const hash = sha256(buf)
+  const box = args.helmetBox?.split(',').map(v => /^\d+$/.test(v.trim()) ? Number(v) : NaN)
+  const helmet = await checkHelmet(buf, box, { crop: notePopCropBox(meta.width, meta.height) })
+  const hash = helmet.sha256
   const articleAbs = join(ROOT, target.source)
   const fileName = notePopFileName(basename(target.source), hash)
   const dest = join(dirname(articleAbs), 'img', fileName)
   mkdirSync(dirname(dest), { recursive: true })
-  copyFileSync(candidate, dest)
+  writeFileSync(dest, buf)
   // 原本は Drive vault にしか残らない（Git 管理外）。保存と読み直しを確かめられないなら原稿は書かない
   const sync = spawnSync(process.execPath, [join(ROOT, 'scripts/storage/drive-vault-sync.mjs'), '--group', VAULT_GROUP, '--commit'], { cwd: ROOT, stdio: 'inherit' })
   if (sync.status !== 0) { console.error(`ABORT: Drive vault（${VAULT_GROUP}）へ保存できない。原稿は書いていない（手元の ${rel(dest)} は残した）`); process.exit(1) }
@@ -164,6 +166,7 @@ async function adopt(part) {
     texts: notePopTexts(target.input),
     prompt: existsSync(promptFile) ? readFileSync(promptFile, 'utf8').trim() : null,
     generated: { tool: 'Codex ImageGen（scripts/lib/codex-image.mjs）', size: [meta.width, meta.height], sha256: hash },
+    helmet,
     review: args.review,
   }
   writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`)
@@ -175,4 +178,4 @@ async function adopt(part) {
 
 if (args.adopt) await adopt(args.adopt)
 else if (args.article) await generate(args.article)
-else { console.error('使い方: --article <記事のパスの一部> [--candidates N] ／ --adopt <記事のパスの一部> --candidate <png> --review "<確かめたこと>"'); process.exit(2) }
+else { console.error('使い方: --article <記事のパスの一部> [--candidates N] ／ --adopt <記事のパスの一部> --candidate <png> --helmet-box x,y,幅,高さ --review "<確かめたこと>"'); process.exit(2) }
