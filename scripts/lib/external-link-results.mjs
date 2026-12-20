@@ -9,7 +9,13 @@ const EXAMPLE_HOST = /(^|\.)example\.(com|net|org|jp|co\.jp)$|\.example$/;
 /** 本文から読者が辿れる外部 URL を行番号つきで取り出す（通信なし）。skipHosts は検査しないホスト */
 export function extractExternalUrlsFromText(content, skipHosts = new Set()) {
   // JSX / HTML のコメントは出典や実装のメモで、読者が辿るリンクではない
-  const lines = content.replace(/\{\/\*[\s\S]*?\*\/\}/g, '').replace(/<!--[\s\S]*?-->/g, '').split('\n');
+  // 1 回の置換では「<!-<!-- x -->-」のような入れ子が <!-- を残すので、変わらなくなるまで繰り返す
+  let rendered = content;
+  for (let prev = null; prev !== rendered;) {
+    prev = rendered;
+    rendered = rendered.replace(/\{\/\*[\s\S]*?\*\/\}/g, '').replace(/<!--[\s\S]*?-->/g, '');
+  }
+  const lines = rendered.split('\n');
   const urls = [];
   lines.forEach((line, i) => {
     for (const match of line.matchAll(URL_PATTERN)) {
