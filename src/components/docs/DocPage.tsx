@@ -256,7 +256,6 @@ export async function renderDocPage(slugStr: string) {
   const topMagazine = topSlot ? getMagazine(topSlot.magazineId) : null;
   // 2級 施工経験記述の工種別パックの段（placement.koshuLadder のページだけ）。例文ページは本文の例へ、案内記事は例文ページへ送る。
   const koshuLadder = magazinePlacement.koshuLadder;
-  const koshuBundle = koshuLadder ? getMagazine(koshuLadder.bundle.magazineId) : null;
   const isKoshuExamplesPage = slugStr.endsWith('-secondary-experience-writing-examples');
   // 転職アフィリエイトをどの面に出すか（案件 × 面 × カテゴリ × キャリア記事 × 期間）は config/affiliate-placements.json の
   // ルールが決める（src/lib/affiliate-placement.ts）。記事の長さで枠を出すか・何枠かはこのページが決める。
@@ -379,8 +378,7 @@ export async function renderDocPage(slugStr: string) {
                   utmPrefix={koshuLadder.bundle.utmContent.replace(/-koshu-bundle$/, '-koshu')}
                   freeHref={isKoshuExamplesPage ? `#${headings.find((h) => h.level === 2)?.id ?? ''}` : '/exam/civil-construction-2/secondary/experience-writing-examples'}
                   freeLabel={isKoshuExamplesPage ? 'このページの例文を読む' : '無料の答案例文を読む'}
-                  bundleHref={koshuBundle ? buildMagazineUrl(koshuBundle, koshuLadder.bundle.utmContent) : undefined}
-                  bundleLabel={koshuBundle ? (koshuBundle.shortTitle ?? koshuBundle.title) : undefined}
+                  listHref={`${isKoshuExamplesPage ? '' : '/exam/civil-construction-2/secondary/experience-writing-examples'}#仕事の種類で選ぶ完成答案パック`}
                 />
               )}
               {/* MDX Content — 先頭の # H1 は server-side で描画済みのため strip。

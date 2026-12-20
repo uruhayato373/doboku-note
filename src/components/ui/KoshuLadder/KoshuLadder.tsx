@@ -1,6 +1,4 @@
-import { NoteCtaLink } from '@/components/ui/NoteImageCta/NoteImageCta';
 import { CTA_STACK_WIDTH } from '@/lib/cta-stack';
-import { NOTE_LINK_REL } from '@/lib/external-link-rel';
 import { resolveKoshuRungs } from '@/lib/civil2-koshu-ladder';
 
 interface KoshuLadderProps {
@@ -9,17 +7,18 @@ interface KoshuLadderProps {
   /** 無料の答案1例への導線。例文ページ自身なら本文の見出し、案内記事なら例文ページ。 */
   readonly freeHref: string;
   readonly freeLabel: string;
-  /** 「全部」の段（二次まるごと・直前パック）の案内先。 */
-  readonly bundleHref?: string | undefined;
-  readonly bundleLabel?: string | undefined;
+  /** 工種ごとの完成答案パックの一覧（例文ページの節）。段の行はここへ送り、note へは一覧のカードから進む。 */
+  readonly listHref: string;
 }
 
 /**
  * KoshuLadder — 2級土木 施工経験記述の工種別パックを「工種 → 悩み → 無料の答案1例 → 教材」の段で見せる（DN-0971）。
  * 自分の工種だけを選ぶ段と、全部まとめて揃える段を分け、どちらから入っても無料の例を先に読める順にする。
  * 配線は magazine-placement.ts の ResolvedPlacement.koshuLadder。パックの価格・公開状態は note-magazines が決める。
+ * 行は note へ直接リンクしない。同じページの商品一覧と重なると note の商品重複・冒頭の密度の上限（cta-density・2026-11-14 運営者決定）を超えるため、
+ * サイト内の一覧の節へ送る。
  */
-export default function KoshuLadder({ utmPrefix, freeHref, freeLabel, bundleHref, bundleLabel }: KoshuLadderProps) {
+export default function KoshuLadder({ utmPrefix, freeHref, freeLabel, listHref }: KoshuLadderProps) {
   const rungs = resolveKoshuRungs(utmPrefix);
   if (rungs.length === 0) return null;
   return (
@@ -31,16 +30,15 @@ export default function KoshuLadder({ utmPrefix, freeHref, freeLabel, bundleHref
           <span className="font-bold text-(--ink)">2. 無料の答案1例で確かめる</span> 
           <a href={freeHref} className="font-bold text-(--accent) underline">{freeLabel}</a>
         </li>
-        <li><span className="font-bold text-(--ink)">3. 足りなければ同じ工種の教材へ</span> 工種ごとの完成答案を note で読めます。</li>
+        <li><span className="font-bold text-(--ink)">3. 足りなければ同じ工種の教材へ</span> 工種ごとの完成答案パックの一覧から note へ進めます。</li>
       </ol>
       <ul className="mt-4 divide-y divide-(--rule-soft) border-t border-(--rule-soft) dark:divide-(--rule) dark:border-(--rule)">
         {rungs.map((rung) => (
           <li key={rung.magazineId}>
-            <NoteCtaLink
-              href={rung.href}
-              trackLabel={rung.trackLabel}
-              placement="koshu-ladder"
-              className="group flex min-h-11 items-center justify-between gap-3 border-0 py-3 shadow-none no-underline! hover:shadow-none"
+            <a
+              href={listHref}
+              data-koshu-rung={rung.magazineId}
+              className="group flex min-h-11 items-center justify-between gap-3 py-3 no-underline"
             >
               <span className="min-w-0">
                 <span className="block text-sm font-bold text-(--ink)">{rung.koshu}</span>
@@ -48,16 +46,10 @@ export default function KoshuLadder({ utmPrefix, freeHref, freeLabel, bundleHref
                 {rung.price && <span className="mt-0.5 block text-px-13 text-(--ink-body)">{rung.price}</span>}
               </span>
               <span aria-hidden="true" className="shrink-0 text-sm font-bold text-(--accent)">→</span>
-            </NoteCtaLink>
+            </a>
           </li>
         ))}
       </ul>
-      {bundleHref && bundleLabel && (
-        <p className="mt-4 border-t border-(--rule-soft) pt-3 text-sm leading-relaxed text-(--ink-body) dark:border-(--rule)">
-          <span className="font-bold text-(--ink)">全部まとめて揃えるなら</span> 
-          <a href={bundleHref} target="_blank" rel={NOTE_LINK_REL} data-cta="note" data-cta-label={`koshu-ladder-bundle:${utmPrefix}`} data-cta-placement="koshu-ladder" className="font-bold text-(--accent) underline">{bundleLabel}</a>
-        </p>
-      )}
     </section>
   );
 }
