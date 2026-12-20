@@ -85,3 +85,16 @@ test('移行完了後は旧素材の例外を戻せない', () => {
   const old = 'content/site/civil-construction-1/_shared/img/cta-tile-tile-v1.webp';
   assert.ok(!isLegacyHelmet(old, readFileSync(join(REPO_ROOT, old))));
 });
+
+test('同じ印字領域の再利用はOCR入力が一致した時だけ。原本の照合は画像ごとに行う', async () => {
+  const image = readFileSync(join(REPO_ROOT, 'content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp'));
+  const box = [848, 185, 411, 110];
+  let calls = 0;
+  const options = { cache: new Map(), ocr: () => { calls++; return 'doboku-note'; } };
+  const first = await checkHelmet(image, box, options);
+  const second = await checkHelmet(Buffer.concat([image, Buffer.from([0])]), box, options);
+  assert.equal(calls, 1);
+  assert.notEqual(first.sha256, second.sha256);
+  await checkHelmet(image, [849, 185, 411, 110], options);
+  assert.equal(calls, 2);
+});
