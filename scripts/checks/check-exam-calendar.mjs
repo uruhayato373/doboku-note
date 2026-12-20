@@ -1,5 +1,8 @@
 #!/usr/bin/env node
 // 試験日程の正本（config.exam-calendar）が公式発表の期待値と一致するか、リポジトリの文書に禁止表現・古い日付が残っていないかを検査する。
+// 下の expected は公式発表の日付を正本とは別に手で持つ「二重入力の照合」で、意図した重複（SSOT の誤編集・一括置換を止める）。
+// 年度更新: 公式ページで確認 → config/exam-calendar.json を直し、同じ値を下の expected へ写す（片方だけでは落ちる）。
+// 違反メッセージは「正本」と「expected」のどちらが誤りかを公式ページで確かめてから直す（DN-1177 で二重持ちを点検し維持と決めた）。
 // exit 1 = 不一致あり。走査対象 0 ファイルは検査不成立として errors に積む（件数は出力に出る）。pre-commit-dispatch が in-process でも呼ぶ。
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { extname, join, relative } from "node:path";
@@ -225,7 +228,7 @@ for (const [examId, contract] of Object.entries(expected)) {
     if (eventId === "source") continue;
     n++;
     if (exam.events?.[eventId]?.date !== date) {
-      errors.push(`${examId}.${eventId}.date は ${date} である必要があります`);
+      errors.push(`${examId}.${eventId}.date は ${date} である必要があります（正本 ${exam.events?.[eventId]?.date ?? '無し'}。公式ページで確かめ、exam-calendar.json と本ファイルの expected の誤っているほうを直す）`);
     }
   }
   inspected.push({ examId, label: exam.label ?? examId, n });
