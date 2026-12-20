@@ -16366,6 +16366,75 @@
         "ref": "tests/coconala-guards.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1460",
+      "at": "2026-12-20",
+      "task": "測量教材の無料見本と収録範囲を照合し、案内の可否を決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "運営者が 2026-12-20 に新作4本の価格（各 ¥980）と収録範囲を承認した",
+      "verification": null,
+      "commit": "7bfa39c181c8",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1460",
+      "at": "2026-12-20",
+      "task": "測量教材の無料見本と収録範囲を照合し、案内の可否を決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-20 に判断した（4本とも承認）",
+      "verification": null,
+      "commit": "7bfa39c181c8",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "高"
+    },
+    {
+      "id": "DN-1460",
+      "at": "2026-12-20",
+      "task": "測量教材の無料見本と収録範囲を照合し、案内の可否を決める",
+      "kind": "意思決定",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "採否: 4本とも採用・単品・既刊のセットに入れない。案内は PR #2035（台帳・ガイド4本・学習の順路）と note のもくじ2本。28日後の判断は DN-1484",
+      "verification": "4本とも note で公開（n80516bd75115・n98948c531458・n7b48c80a2163・ndadd49e378a0）。ログアウト状態の公開 API で ¥980・公開中・無料範囲に添付なし。測量士もくじ・舗装もくじの live に4本のリンク",
+      "commit": "7bfa39c181c8",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1484",
+      "at": "2026-12-20",
+      "task": "新作4本（測量・舗装）を公開から28日後に、続けるかを閲覧・購入・受取で判断する",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "新作4本を 2026-12-20 に公開した。28日後は 2027-01-17（noteキー n80516bd75115・n98948c531458・n7b48c80a2163・ndadd49e378a0）",
+      "verification": null,
+      "commit": "7bfa39c181c8",
+      "changes": {
+        "期日": "2027-01-17"
+      }
     }
   ]
 }
