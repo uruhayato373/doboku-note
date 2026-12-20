@@ -7,7 +7,7 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "price",
-      "fetchedAt": "2026-12-12T01:15:23.446Z",
+      "fetchedAt": "2026-12-20T00:55:26.559Z",
       "dashboardCount": 8,
       "recordedCount": 8
     },
@@ -17,13 +17,7 @@
       "amountBasis": "royalty",
       "fetchedAt": "2026-12-12T01:13:41.031Z",
       "note": "件数は KDP レポートに無い（推計ロイヤリティの円だけ）。行の無い doboku-note の本は計測済み・0 円",
-      "reason": "月末より前の取得（残りの日の販売が入っていない）",
-      "unresolvedBookIds": [
-        "c-05-r07",
-        "c-04-r07",
-        "s-02-r0608",
-        "s-01-r0608"
-      ]
+      "reason": "月末より前の取得（残りの日の販売が入っていない）"
     },
     "coconala": {
       "status": "partial",
@@ -36,9 +30,9 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-12-05T00:35:06.805Z",
+      "fetchedAt": "2026-12-19T00:33:39.300Z",
       "note": "案件別の単月レポート。count は発生件数（キャンセルを含む）、amountYen は確定報酬。発生 0 の案件は行が無い＝計測済み・0 件",
-      "otherPrograms": 1
+      "otherPrograms": 3
     },
     "moshimo": {
       "status": "partial",
@@ -194,6 +188,17 @@
     },
     {
       "destination": "amazon",
+      "productId": "kindle-c-05-r07",
+      "bookId": "c-05-r07",
+      "destinationIds": [
+        "B0HRS3HF3J"
+      ],
+      "count": null,
+      "amountYen": 32,
+      "kenpYen": 32
+    },
+    {
+      "destination": "amazon",
       "productId": "kindle-g-02",
       "bookId": "g-02",
       "destinationIds": [
@@ -297,6 +302,17 @@
       "bookId": "b-heisei",
       "destinationIds": [
         "B0H9KZQZQZ"
+      ],
+      "count": null,
+      "amountYen": 0,
+      "kenpYen": 0
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-04-r07",
+      "bookId": "c-04-r07",
+      "destinationIds": [
+        "B0H6G7V1KW"
       ],
       "count": null,
       "amountYen": 0,
@@ -583,6 +599,28 @@
       "bookId": "j-03",
       "destinationIds": [
         "B0H943XQF6"
+      ],
+      "count": null,
+      "amountYen": 0,
+      "kenpYen": 0
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-s-01-r0608",
+      "bookId": "s-01-r0608",
+      "destinationIds": [
+        "B0HTKG7V5L"
+      ],
+      "count": null,
+      "amountYen": 0,
+      "kenpYen": 0
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-s-02-r0608",
+      "bookId": "s-02-r0608",
+      "destinationIds": [
+        "B0HV1KYNGN"
       ],
       "count": null,
       "amountYen": 0,
