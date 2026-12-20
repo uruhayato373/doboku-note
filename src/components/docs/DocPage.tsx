@@ -385,6 +385,7 @@ export async function renderDocPage(slugStr: string) {
                   }}
                 />
               </div>
+              <span data-note-reading-end aria-hidden="true" className="block h-px -mb-px" />
               {practice && <PracticeContents position={practice} />}
               {endNoteSlot && <MagazineHeroCta id={endNoteSlot.magazineId}
                 utmContent={`${endNoteSlot.utmContent}-end`} placement="article-end"

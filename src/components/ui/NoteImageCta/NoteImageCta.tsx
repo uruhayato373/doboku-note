@@ -16,6 +16,20 @@ interface NoteImageCtaProps {
   className?: string;
 }
 
+type NoteCtaLinkProps = Pick<NoteImageCtaProps, 'href' | 'trackLabel' | 'placement'> & {
+  className: string;
+  children: React.ReactNode;
+};
+
+/** 画像カードと教材カードの枠・外部リンク属性・計測を一か所で管理する。 */
+export function NoteCtaLink({ href, trackLabel, placement, className, children }: NoteCtaLinkProps) {
+  return <a href={href} target="_blank" rel={NOTE_LINK_REL}
+    data-cta="note" data-cta-label={trackLabel} data-cta-placement={placement}
+    className={`focus-ring not-prose rounded-card-content border border-(--rule-soft) dark:border-(--rule) shadow-card-content transition-shadow hover:shadow-card-hover ${className}`}>
+    {children}
+  </a>;
+}
+
 /**
  * 完成画像を表示し、指定された面だけ商品名・収録内容を添える。
  *
@@ -27,9 +41,8 @@ export default function NoteImageCta({ href, image, trackLabel, placement, compa
   const compact = compactProp ?? !/sidebar|docs-sb/.test(placement);
   return <>
     {scopeNotice && <p className="not-prose mb-2 text-sm leading-relaxed text-(--ink-body)">{scopeNotice}</p>}
-    <a href={href} target="_blank" rel={NOTE_LINK_REL}
-    data-cta="note" data-cta-label={trackLabel} data-cta-placement={placement}
-    className={`note-image-cta focus-ring not-prose ${compact ? 'flex items-start bg-(--paper)' : 'block'} overflow-hidden rounded-card-content border border-(--rule-soft) dark:border-(--rule) shadow-card-content transition-shadow hover:shadow-card-hover ${className}`}>
+    <NoteCtaLink href={href} trackLabel={trackLabel} placement={placement}
+      className={`note-image-cta ${compact ? 'flex items-start bg-(--paper)' : 'block'} overflow-hidden ${className}`}>
     <Image src={image.src} alt={showDescription && image.caption ? '' : image.alt} width={image.width} height={image.height}
       unoptimized className={compact ? 'block h-auto w-28 shrink-0 sm:w-44' : 'block h-auto w-full'} />
     {(compact || showDescription) && image.caption && <span className="block min-w-0 bg-(--paper) px-4 py-3 text-(--ink)">
@@ -37,5 +50,5 @@ export default function NoteImageCta({ href, image, trackLabel, placement, compa
       {showDescription && <span className="mt-2 block text-sm leading-relaxed text-(--ink-body)">{image.caption.description}</span>}
       {actionLabel && <span className="mt-2 block text-px-13 font-bold text-(--accent)">{actionLabel}</span>}
     </span>}
-  </a></>;
+  </NoteCtaLink></>;
 }

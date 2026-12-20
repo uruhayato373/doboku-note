@@ -91,8 +91,17 @@ test('note CTA は表示インプレッションと配置を計測する', () =>
     assert.match(source, /data-cta-label="pe1-takuitsu-pdf:tracking-test"/);
     assert.ok(source.includes(`data-cta-placement="${['article-mid', 'article-end', 'article-top'][index]}"`));
     assert.match(source, /href="https:\/\/note.com\//);
-    assert.match(source, /cta-pdf-body-v2\.webp/);
-    assert.match(source, /全560問/);
+    if (index === 0) {
+      assert.match(source, /material-front\.webp/);
+      assert.match(source, /noteで教材の内容を見る/);
+      assert.match(source, /全560問/);
+    } else if (index === 1) {
+      assert.doesNotMatch(source, /data-note-body-arm/);
+      assert.match(source, /復習/);
+    } else {
+      assert.match(source, /cta-pdf-body-v2\.webp/);
+      assert.match(source, /全560問/);
+    }
   }
 });
 

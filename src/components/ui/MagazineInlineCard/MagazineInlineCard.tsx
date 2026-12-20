@@ -1,3 +1,5 @@
+import { getMagazine, type MagazineId } from "@/lib/note-magazines";
+import NoteStudyCard from "@/components/ui/NoteStudyCard/NoteStudyCard";
 import NoteImageCta from "@/components/ui/NoteImageCta/NoteImageCta";
 import { noteCtaImage } from "@/lib/note-cta-images";
 import Image from "next/image";
@@ -41,13 +43,14 @@ export default function MagazineInlineCard({
 }: MagazineInlineCardProps) {
   const image = noteCtaImage(magazineId, 'body');
   const brand = brandOf(magazineId);
+  const ctaLabel = `${magazineId}:${trackLabel ?? "unknown"}`;
   const textCard = (
     <a
       href={url}
       target="_blank"
       rel={NOTE_LINK_REL}
       data-cta="note"
-      data-cta-label={`${magazineId}:${trackLabel ?? "unknown"}`}
+      data-cta-label={ctaLabel}
       data-cta-placement={placement}
       className={`card-surface-content focus-ring not-prose group my-6 block no-underline! ${CTA_STACK_WIDTH} overflow-hidden hover:shadow-card-hover hover:border-brand dark:hover:border-brand transition-shadow`}
     >
@@ -77,11 +80,20 @@ export default function MagazineInlineCard({
       </div>
     </a>
   );
-  if (!image) return textCard;
-  // EXP-053: POP 画像と文字のカードを両方描き、<html data-note-body-variant> で片方だけ見せる（src/lib/note-body-experiment.mjs）
+  const control = textCard;
+  if (!image || placement === "article-end") return control;
+  if (placement !== "article-body" && placement !== "article-mid") {
+    return <NoteImageCta href={url} image={image} compact
+      trackLabel={ctaLabel} placement={placement} className={`my-6 ${CTA_STACK_WIDTH}`} />;
+  }
+  const magazine = getMagazine(magazineId as MagazineId);
+  if (!magazine) return control;
   return <>
-    <div data-note-body-arm="image"><NoteImageCta href={url} image={image}
-      trackLabel={`${magazineId}:${trackLabel ?? "unknown"}`} placement={placement} compact className={`my-6 ${CTA_STACK_WIDTH}`} /></div>
-    <div data-note-body-arm="text">{textCard}</div>
+    <div data-note-body-arm="study">
+      <NoteStudyCard href={url} productId={magazine.id} label={brand.label}
+        title={magazine.ctaCatch ?? magazine.shortTitle ?? title} description={magazine.shortDescription ?? description}
+        trackLabel={ctaLabel} placement={placement} />
+    </div>
+    <div data-note-body-arm="text">{control}</div>
   </>;
 }

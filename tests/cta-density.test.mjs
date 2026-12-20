@@ -8,7 +8,7 @@ import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { inspectHtml, auditDirectory, PAGE_ALLOWLIST, SURFACE_ALLOWLIST } from '../scripts/checks/check-cta-density.mjs';
 
 const note = (id, placement = 'article-body', label = id) => `<a data-cta-label="${label}" href="https://note.com/test/m/${id}?utm_content=${label}" data-cta-placement="${placement}" data-cta="note">教材</a>`;
-const ab = n => `<div data-note-body-arm="image">${n}</div><div data-note-body-arm="text">${n}</div>`;
+const ab = n => `<div data-note-body-arm="study">${n}</div><div data-note-body-arm="text">${n}</div>`;
 const article = (body, top = '', footer = '') => `<main><article>${top}<div class="prose-blog">${body}</div></article>${footer}</main>`;
 const inspect = html => inspectHtml(html, 'exam/civil-construction-1/guide/test');
 const rules = html => inspect(html).violations.map(v => v.rule);
@@ -53,8 +53,8 @@ test('手書きarticle-midを自動と誤分類せず、自動枠のラベルだ
 
 test('対応しない実験案や別の兄弟で隔てた枠を一緒にしない', () => {
   for (const body of [
-    `<div data-note-body-arm="image">${note('a')}</div><div data-note-body-arm="text">${note('b')}</div>`,
-    `<div data-note-body-arm="image">${note('a')}</div><p>区切り</p><div data-note-body-arm="text">${note('a')}</div>`,
+    `<div data-note-body-arm="study">${note('a')}</div><div data-note-body-arm="text">${note('b')}</div>`,
+    `<div data-note-body-arm="study">${note('a')}</div><p>区切り</p><div data-note-body-arm="text">${note('a')}</div>`,
   ]) assert.equal(inspect(article(`<h2>本文</h2>${body}`)).noteCount, 2);
 });
 
