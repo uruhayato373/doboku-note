@@ -4,9 +4,10 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import sharp from 'sharp';
-import { AGENT_CONFIG_ROOT } from './repository-paths.mjs';
+import { readDataset } from './dataset-io.mjs';
+import { AGENT_CONFIG_ROOT, REPO_ROOT } from './repository-paths.mjs';
 
-const mark = 'doboku-note';
+const mark = readDataset(REPO_ROOT, 'config.character-poses').identity.helmetText;
 const legacy = JSON.parse(readFileSync(join(AGENT_CONFIG_ROOT, 'helmet-baseline.json'), 'utf8')).files;
 
 export function isLegacyHelmet(path, bytes) {
@@ -18,7 +19,7 @@ export function helmetRuleErrors(rules, docs) {
   if (!rules.teacher.identity.includes(mark) || !rules.teacher.identity.includes('紺色')) errors.push('先生のヘルメットの印字指定がない');
   if (!rules.prompts.notePop.lines.join('').includes('{teacherIdentity}')) errors.push('note の先生の指示がない');
   for (const [file, text] of Object.entries({ ...docs, identity: rules.teacher.identity, textRule: rules.textRule })) {
-    if (/無地の?(?:白い?)?ヘルメット|ヘルメット(?:は|も|を)無地|(?:plain|blank|unbranded) (?:white )?helmet|(?:、|^)ロゴは入れない/iu.test(text)) {
+    if (/無地の?(?:白い?)?ヘルメット|ヘルメット(?:は|も|を)無地|(?:plain|blank|unbranded) (?:white )?helmet|\bno logo\b|(?:、|^)ロゴは入れない/iu.test(text)) {
       errors.push(file + ': ヘルメット印字と矛盾する指示');
     }
   }

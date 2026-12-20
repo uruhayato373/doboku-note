@@ -9,6 +9,7 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { readDataset } from '../lib/dataset-io.mjs';
 import { checkHelmet, helmetRuleErrors, isLegacyHelmet } from '../lib/teacher-helmet.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { loadImageRules, routeViolations } from '../lib/image-rules.mjs';
@@ -28,8 +29,16 @@ const shared = JSON.parse(readFileSync(join(ROOT, 'content/site/_shared/pop-imag
 const pe = JSON.parse(readFileSync(join(ROOT, 'content/site/pe-first-stage/_shared/pop-image.json'), 'utf8'));
 const variants = [...Object.values(shared.tiles), ...[...Object.values(shared.families), pe.variants, ...Object.values(pe.leads)]
   .flatMap(group => [group.body, group.tile].filter(Boolean))];
-const docs = [rules.policy, '.claude/skills/create-pop-image/SKILL.md', '.claude/knowledge/reference/character-asset-policy.md'];
+const catalog = readDataset(ROOT, 'config.character-poses');
+const instructions = listFiles(join(ROOT, 'content/coconala/products'), { match: (_, name) => name === 'pop-prompt-codex.md' });
+const docs = [rules.policy, catalog.spec, ...instructions.map(path => relative(ROOT, path)), '.claude/skills/create-pop-image/SKILL.md', '.claude/knowledge/reference/character-asset-policy.md'];
 errors.push(...helmetRuleErrors(rules, Object.fromEntries(docs.map(f => [f, readFileSync(join(ROOT, f), 'utf8')]))));
+for (const pose of catalog.poses) {
+  if (pose.quality?.status === 'ready' && /無地ヘルメット|印字なし/.test(pose.quality.note)) {
+    errors.push(pose.slug + ': 印字のない先生素材を新規書き出しに使用できません');
+  }
+}
+console.log(`制作手順 ${docs.length} 件 / 先生素材 ${catalog.poses.length} 点を照合`);
 let skipped = 0, verified = 0;
 for (const { output, review, prompt } of variants) {
   try {

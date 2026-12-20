@@ -60,7 +60,7 @@ test('先生のヘルメットは他のロゴ禁止と切り分けて共通設�
 
 test('手作業の指示が共通設定に反したら止める。背景の指定には干渉しない', () => {
   const rules = loadImageRules();
-  for (const instruction of ['ヘルメットは無地。', '無地の白ヘルメット', 'white plain helmet', 'blank white helmet']) {
+  for (const instruction of ['ヘルメットは無地。', '無地の白ヘルメット', 'white plain helmet', 'blank white helmet', 'No logo, no price.']) {
     assert.equal(helmetRuleErrors(rules, { skill: instruction }).length, 1);
   }
   assert.deepEqual(helmetRuleErrors(rules, { skill: '背景は無地' }), []);
