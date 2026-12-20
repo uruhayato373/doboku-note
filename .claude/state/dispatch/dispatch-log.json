@@ -16696,6 +16696,21 @@
       "verification": null,
       "commit": "cf8efca8ff2c",
       "reopenWhen": "運営者が被リンクの依頼を送ると決めたとき、文書の候補と下書きから始める"
+    },
+    {
+      "id": "DN-1377",
+      "at": "2026-12-20",
+      "task": "依存性逆転の差を詰める: 管理画面と CLI の分離・共有ライブラリから CLI への逆依存",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-02",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者が台帳の棚卸しで見送りを承認。設計監査の理想形との差を詰める作業で、収益への根拠が見えず、作り直しもしない方針",
+      "verification": null,
+      "commit": "311f66746293",
+      "reopenWhen": "管理画面の同期の呼び出しが待ち時間や不具合として実際に出たとき、docs/reviews/2026-12-02-code-design-audit.md の該当観点から起票し直す"
     }
   ]
 }
