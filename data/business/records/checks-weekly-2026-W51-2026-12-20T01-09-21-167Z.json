@@ -1,0 +1,294 @@
+{
+  "cadence": "weekly",
+  "runKey": "2026-W51",
+  "ranAt": "2026-12-20T01:09:21.167Z",
+  "checks": [
+    {
+      "command": "check-workflow-health",
+      "label": "重要 workflow の健全性",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[check-workflow-health] ✗ 1 本が不健全",
+      "seconds": 11
+    },
+    {
+      "command": "node:check-backlog-health",
+      "label": "バックログの健全性",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-backlog-health] カード 184 件を実検査（判定はしない・候補の列挙のみ）",
+      "seconds": 1
+    },
+    {
+      "command": "check-taxonomy-wiring",
+      "label": "分類と回遊の配線",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "- GSC 2026-11-17〜2026-12-14: テーマページ 3 件・クリック 4・表示 56（上位: /topics/municipal-civil-engineers 45、/topics/water-sewerage 9、/topics/social-environment-management 2）",
+      "seconds": 2
+    },
+    {
+      "command": "standards-visual-review:status",
+      "label": "基準書の章ページの画面の目視判定",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[standards-visual-review] 対象 556 章（中身が異なる章） / 判定済み 2（不合格 0・うち起票済み 0） / 中身が変わり判定待ち 30 / 未判定 524 / 最後の実行 2026-12-17",
+      "seconds": 0
+    },
+    {
+      "command": "site-visual-review:status",
+      "label": "サイトの代表ページの全画面幅の点検",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[site-visual-review] 設定 16 ページ × 6 幅 / 判定済み 16（不合格 0・うち起票済み 0） / 未判定 0 / 最後の実行 2026-11-24",
+      "seconds": 0
+    },
+    {
+      "command": "quality:audit:weekly",
+      "label": "土曜の週次の点検（quality-audit の cadence weekly）",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[quality-audit] weekly 区分の失敗: kindle-plans-due, competitor-scan-due, monthly-review-due, search-triage",
+      "seconds": 142
+    }
+  ],
+  "issues": [
+    {
+      "number": 1460,
+      "title": "[auto] ops: 投稿・配信・販売計測に遅れがあります",
+      "createdAt": "2026-11-08T01:48:04Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1475,
+      "title": "[auto] report-checks: quality-audit の report 区分に FAIL があります",
+      "createdAt": "2026-11-09T09:50:58Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1807,
+      "title": "[auto] workflow-health: 重要 workflow が赤いまま/動いていません",
+      "createdAt": "2026-11-30T11:31:54Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1808,
+      "title": "[auto] growth-triage: 計測ダイジェストが週次レビューで処分・反映されていません",
+      "createdAt": "2026-11-30T11:36:42Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1873,
+      "title": "[auto] gsc-auto-review: 土曜の GSC の記録層（週次観測・coverage）が完了しませんでした",
+      "createdAt": "2026-12-05T02:46:43Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1915,
+      "title": "[GSC] doboku-note.com サイトマップ内ページのインデックス未登録要因を確認する",
+      "createdAt": "2026-12-10T04:13:16Z",
+      "labels": []
+    },
+    {
+      "number": 1978,
+      "title": "[auto] fetch-metrics: 計測アラート（1 件）",
+      "createdAt": "2026-12-18T00:04:42Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1984,
+      "title": "Meta 連携（アプリ・トークン・投稿先アカウント）がどこで使われているかを洗い出す",
+      "createdAt": "2026-12-18T03:48:19Z",
+      "labels": []
+    },
+    {
+      "number": 2005,
+      "title": "[muse-weekly] 2026-W51 深掘り分析: 検索・GA4・Instagram・YouTube・UI導線と展開提案",
+      "createdAt": "2026-12-19T02:38:53Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2006,
+      "title": "[muse-weekly] 2026-W51 競合分析・KDP展開調査: 資格系競合とKindle優先順位",
+      "createdAt": "2026-12-19T03:13:52Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2007,
+      "title": "[muse-weekly] 2026-W51 競合実物深掘り: IG・YouTube・noteの型と見せ方の差分",
+      "createdAt": "2026-12-19T03:32:01Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2009,
+      "title": "[muse-weekly] 2026-W51 収益提案01: 転換即効（商品ページ見せ方・総合案内ハブ・価格階段・無料有料境界）",
+      "createdAt": "2026-12-19T04:52:30Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2010,
+      "title": "[muse-weekly] 2026-W51 収益提案02: 本丸の核（技術士建設二次・過去問タグ台帳＋白書観点カード＋法令差分表）",
+      "createdAt": "2026-12-19T04:54:04Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2011,
+      "title": "[muse-weekly] 2026-W51 収益提案03: 季節刈り取り（4シーズン記事群・無料資産・1級一次頻度表）",
+      "createdAt": "2026-12-19T04:55:08Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2012,
+      "title": "[muse-weekly] 2026-W51 収益提案04: リピート導線と商品の空白（RCCM・コンクリート主任・一次二次橋渡し）",
+      "createdAt": "2026-12-19T04:56:23Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2014,
+      "title": "[muse-weekly] 2026-W51 収益提案05: 計測・競合監視・制度変更検知の定型化",
+      "createdAt": "2026-12-19T04:58:41Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2015,
+      "title": "[muse-weekly] 2026-W51 収益提案06: 制作支援（解説テンプレート・台本・カルーセル原稿・Kindle分冊支援）",
+      "createdAt": "2026-12-19T04:58:46Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2016,
+      "title": "[muse-weekly] 2026-W51 収益提案07: 要判断の新規展開（法人ライセンス・企業研修・直接販売・新チャネル）",
+      "createdAt": "2026-12-19T04:58:51Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2017,
+      "title": "[muse-weekly] 2026-W51 ブロガー手法01: 講座比較「切り分け型」記事群",
+      "createdAt": "2026-12-19T05:16:39Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2018,
+      "title": "[muse-weekly] 2026-W51 ブロガー手法02: 転職アフィリ入口KW拡張と計算ツール／診断の接続設計",
+      "createdAt": "2026-12-19T05:16:45Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2019,
+      "title": "[muse-weekly] 2026-W51 ブロガー手法03: リライト・クラスター化とステップ配信の具体設計",
+      "createdAt": "2026-12-19T05:16:52Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2020,
+      "title": "[muse-weekly] 2026-W51 収益最大化S: 模試＋添削の月次単発連載と100円入口＋リスト化",
+      "createdAt": "2026-12-19T09:50:42Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2021,
+      "title": "[muse-weekly] 2026-W51 収益最大化A: IG送客0解消・KDP発見送客・ココナラ階段化・YouTube長尺転換",
+      "createdAt": "2026-12-19T10:03:17Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2022,
+      "title": "[muse-weekly] 2026-W51 収益最大化・要判断: X部分再開（リポスト割引）と法人ライセンス・企業研修",
+      "createdAt": "2026-12-19T10:03:27Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2023,
+      "title": "[muse-weekly] 2026-W51 技術監査: desktop CLS・新規資格インデックス率・構造化データ推奨欠落",
+      "createdAt": "2026-12-19T10:26:36Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2024,
+      "title": "[muse-weekly] 2026-W51 コンテンツ展開: 実務経験証明書チェックシート・総監キーワード差分・選択科目別合格率・19歳一次",
+      "createdAt": "2026-12-19T10:43:29Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2025,
+      "title": "[muse-weekly] 2026-W51 UI/UX監査: 速報状態カード・教材比較表・段階別入口・運営者カード",
+      "createdAt": "2026-12-19T11:43:08Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2026,
+      "title": "[muse-weekly] doboku-note.com ドメイン更新期限 2027-03-19（お名前.com通知）",
+      "createdAt": "2026-12-20T00:33:18Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2027,
+      "title": "[muse-weekly] 制度監視: 令和9年度技術士一次・二次試験日程が文科省公表で確定（2026-12-18）",
+      "createdAt": "2026-12-20T00:33:22Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2028,
+      "title": "[muse-weekly] 公開用原稿3本: 合格発表後の次の一手・選択科目別合格率・監理技術者専任特例（照合済み）",
+      "createdAt": "2026-12-20T00:39:32Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    }
+  ],
+  "alerts": []
+}
