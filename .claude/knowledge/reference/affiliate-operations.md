@@ -1,7 +1,7 @@
-# アフィリエイト運用 SSOT（3 ASP 横断）
+# アフィリエイト運用 SSOT（A8・もしも）
 
 doboku-note のアフィリエイト運用（提携・配置・計測）の真実源。
-A8 / もしも / afb の 3 ASP を横断する。
+A8 / もしも の 2 ASP を横断する。afb は 2026-12-20 に撤退した（運営者判断・DN-1511）。下の afb の節は撤退前の知見として残す。
 
 - **提携カタログ（機械可読）**: `data/affiliate/catalog.json`
 - **ASP 接続設定（機械可読）**: `config/affiliate-asp.json`（A8 の URL・口座・ブラウザの共通部分は `config/a8-report-automation.json` が正本で、`scripts/lib/asp-config.mjs` が読み出し時に合成する。a8 に写しを書くと例外で止まる）
@@ -88,8 +88,8 @@ A8 だけは**管理画面にサイト切替が存在しない**ため、assert 
 
 ### afb
 
-> [!note] 休眠中（2026-10-13〜・DN-0643）
-> doboku-note は afb の広告を置いていないので、afb の取得（`afb-scan`・`fetch-afb-outcomes`）と鮮度の検査（`check-afb-outcomes-freshness`）は quality-audit・workflow から外してある（`.claude/config/gate-parity-baseline.json`）。afb で広告を置くときに戻す。提携状態の照合（`/affiliate-status`）の afb の行は、その間は参考値。
+> [!note] 撤退（2026-12-20・DN-1511）
+> サイトに afb の素材は 1 本も無く（2026-10-13 から取得を止めていた・DN-0643）、運営者の判断で撤退した。取得・鮮度の検査・ログインの設定・接続設定はリポジトリから外した。`data/affiliate/catalog.json` の afb の行と `data/afb/` は撤退前の記録として残す。口座の退会・提携の解除は運営者の作業。以下は再開するときのための知見
 
 - **サイト切替は Chosen.js ウィジェットの実クリックだけが効く**。URL パラメータも、非表示 select に JS で change を出す方法も効かない
 - `locator("#a, .b").first()` は**セレクタ順ではなく DOM 順**で選ぶ。ページには表示件数などの Chosen も居るので **ID 指定を単独で先に試す**
@@ -106,7 +106,7 @@ A8 だけは**管理画面にサイト切替が存在しない**ため、assert 
 > これは「afb に建設案件が無い」ではなく「**検索できた範囲には無かった**」。
 > カタログの `_openQuestions` に未確認として明記し、`status: "unknown"` と `"none"` を語彙として分けている。
 
-**afb 成果（コンバージョン）は提携状態スキャンとは別系統**: 上の Playwright 走査は提携状態（未提携/申請中/提携中）だけを見る。成果（pending/approved/rejected・報酬額）は afb 公式 conversion API（読み取り専用）で取得する — `node scripts/fetch/fetch-afb-outcomes.mjs --commit`（fetch-metrics.yml 週次・`AFB_API_KEY` 必須）。出力は `data/afb/outcomes/（日付別の最新）`（+ 日付付き snapshot・寿命 keep-all）。取得停止の検知は `npm run check-afb-outcomes-freshness`（quality-audit ops 区分・10 日超で FAIL）。
+**afb 成果（コンバージョン）は提携状態スキャンとは別系統だった**: 成果（pending/approved/rejected・報酬額）は afb 公式 conversion API（読み取り専用）で取っていた。取得と鮮度の検査は 2026-12-20 の撤退で外した（DN-1511）。
 
 ---
 
@@ -151,9 +151,8 @@ A8 だけは**管理画面にサイト切替が存在しない**ため、assert 
 
 | したいこと | コマンド / スキル | 備考 |
 |---|---|---|
-| 3 ASP の提携状態を実機と突合 | `/affiliate-status`（`npm run affiliate:status`） | read-only。`--write` でカタログ反映 |
+| 2 ASP の提携状態を実機と突合 | `/affiliate-status`（`npm run affiliate:status`） | read-only。`--write` でカタログ反映 |
 | 提携申請 | `/affiliate-apply`（`npm run affiliate:apply`） | dry-run 既定・`--commit` gate・**規約同意を伴うのでユーザー承認必須** |
-| afb の未提携案件を探す | `npm run afb:scan -- --query 建設,現場` | 検索モード既定。crawl モードは 38 ページで実用的でない |
 | A8 の案件開拓 | `/scout-asp` | A8 専用。こちらとは別系統 |
 | A8 の成果 CSV 取込 | `/a8-report` | [a8-affiliate-pipeline.md](a8-affiliate-pipeline.md) |
 | 配線の整合検査 | `npm run check-affiliate-placements` | 配置ルールが案件（catalog の active・Red Line でない）・mat の有無・面の語彙・カテゴリ・実験と整合し、同じ面に重なるルールが無いか。MDX の手書き `<CareerAffiliate program=…>` のカテゴリがルールに覆われているか。`--upcoming` は 7 日以内の境界と mat の期限切れ（壁時計依存は ops へ・2026-10-11） | pre-commit（pre-commit-ci-gates）・quality-audit ci／`--upcoming` は ops |
@@ -644,7 +643,7 @@ A8 側の `clicks` は参考値）。A8 から取るのは**成果（発生件�
 | `src/config/affiliate-creatives.ts` | 台帳の素材 ID の参照・本文カードの文言・悩み別 CTA。`PROGRAM_ASSETS` を案件 id で引く |
 | `data/affiliate/catalog.json` | **どの案件をどの ASP で運用するか**の真実源 |
 | `data/a8/report-log.json` | **A8 成果**（`/a8-report` の取り込みと土曜の Mac 収集の a8 段が upsert）。doboku 分離は `siteSummary`。**`conversions` は成果別（1 成果 1 行・サイト列で分離・`page` がクリックしたページ）＝成果の出どころの真実源**（2026-10-07〜）。月次の成果（月×案件）は持たず、`programPeriod` の単月の期間から導く（`resultsFromReportLog`・2026-10 に `results.json` を廃止） |
-| `data/afb/outcomes/（日付別の最新）` | **afb 成果**（公式 API・`fetch-afb-outcomes.mjs --commit` が週次で上書き）。サイト分離は行ごとの `assertSiteOrThrow` |
+| `data/afb/outcomes/（日付別の最新）` | **afb 成果**（撤退前の記録。2026-12-20 に取得のスクリプトを外した・DN-1511）。サイト分離は行ごとの `assertSiteOrThrow` |
 | `npm run report-buildjob-affiliate` | BuildJob クリック/EPC 週次レポート |
 | 各 MDX | 実際の埋め込み（本文・文面の真実源） |
 

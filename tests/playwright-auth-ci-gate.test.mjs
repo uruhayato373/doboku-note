@@ -155,8 +155,8 @@ test('実 registry: version 3・ci ブロックと暗号化 state の設定は�
   assert.deepEqual(Object.keys(raw).sort(), ['_comment', 'credentialPolicy', 'services', 'version']);
   const r = checkAuthScriptLists(registry.services, (s) => existsSync(join(REPO_ROOT, s)));
   assert.deepEqual(r.findings, []);
-  // 下限は実数に合わせる。2026-12-18 に instagram を外した（投稿は Muse・#1984）ので 9→8
-  assert.ok(r.servicesChecked >= 8 && r.scriptsChecked >= 50, `実検査が少なすぎる（${r.servicesChecked} service・${r.scriptsChecked} script）`);
+  // 下限は実数に合わせる。2026-12-18 に instagram を外した（投稿は Muse・#1984）ので 9→8、2026-12-20 に afb を外した（撤退・DN-1511）ので 8→7
+  assert.ok(r.servicesChecked >= 7 && r.scriptsChecked >= 50, `実検査が少なすぎる（${r.servicesChecked} service・${r.scriptsChecked} script）`);
   for (const [id, entry] of Object.entries(registry.services)) assert.equal('ci' in entry, false, `${id}: ci ブロックが残っている`);
 });
 

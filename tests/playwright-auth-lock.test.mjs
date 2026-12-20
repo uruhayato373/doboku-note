@@ -64,7 +64,7 @@ test('withAuthLockは処理が例外でもfinallyで自分のlockを解放する
   let path;
   try {
     await assert.rejects(
-      withAuthLock('afb', { command: 'status', authOptions: f.authOptions }, async (lock) => {
+      withAuthLock('moshimo', { command: 'status', authOptions: f.authOptions }, async (lock) => {
         path = lock.lockPath;
         throw new Error('fixture failure');
       }),

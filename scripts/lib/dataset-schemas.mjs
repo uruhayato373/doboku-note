@@ -1446,7 +1446,7 @@ const affiliateCreative = z
     if (c.asp === 'a8' && c.imageSrc && !/[?&]wid=002(&|$)/.test(c.imageSrc)) flag(ctx, ['imageSrc'], 'A8 の素材が doboku-note（wid=002）でない');
   });
 
-/** 3 ASP（A8・もしも・afb）の提携案件（data/affiliate/catalog.json）。ASP の画面と照合して更新する（affiliate-status・affiliate-apply）。読み手が使う欄だけ型を持ち、案件ごとの記録欄は自由 */
+/** ASP（A8・もしも。afb の行は 2026-12-20 の撤退（DN-1511）より前の記録）の提携案件（data/affiliate/catalog.json）。ASP の画面と照合して更新する（affiliate-status・affiliate-apply）。読み手が使う欄だけ型を持ち、案件ごとの記録欄は自由 */
 export const AffiliateCatalog = z
   .looseObject({
     schemaVersion: z.literal(1),

@@ -55,7 +55,7 @@ Usage:
 
 Rules:
   login は headed・人間入力のみ。status はread-only。migrateは既定dry-runでsourceを削除しない。
-  password/Cookie/token/2FAを引数・出力・Gitへ保存しない。afbの別process statusはunsupported。
+  password/Cookie/token/2FAを引数・出力・Gitへ保存しない。
   CI はログインしない（AUTH_CI_NO_LOGIN）。ログインを要る取得は土曜の Mac 収集（weekly-collect）だけ。`;
 
 function valueAfter(argv, flag) {

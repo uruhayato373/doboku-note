@@ -110,47 +110,7 @@ const aspMoshimo = z
   })
   .strict();
 
-const aspAfb = z
-  .object({
-    label: text,
-    api: z
-      .object({
-        partnerId: z.string().regex(/^\d+$/),
-        specUrl: z.url(),
-        specUpdated: jstDate('API 仕様書の更新日'),
-        _note: note,
-      })
-      .strict(),
-    baseUrl: z.url(),
-    homePath: text,
-    reAuthPattern: regexText,
-    siteSeparation: z.literal('chosen-widget'),
-    sites: siteIdMap,
-    siteIdPattern: regexText,
-    siteSelectName: text,
-    chosenContainer: text,
-    chosenOption: text,
-    _siteSwitchNote: note,
-    readyMarker: text,
-    readyPath: text,
-    _readyPathNote: note,
-    _readyNote: note,
-    unpartneredPath: text,
-    partneredPath: text,
-    applyingPath: text,
-    searchPath: text,
-    searchParam: text,
-    searchSubmitSelector: text,
-    _searchNote: note,
-    listItemPattern: regexText,
-    _listNote: note,
-    paginationMode: z.enum(['click', 'url']),
-    _paginationNote: note,
-    browser: browserConfig,
-  })
-  .strict();
-
-/** 3 ASP（A8・もしも・afb）の提携運用の接続設定（config/affiliate-asp.json）。A8 の成果取込は ConfigA8ReportAutomation */
+/** 2 ASP（A8・もしも）の提携運用（afb は 2026-12-20 に撤退・DN-1511）の接続設定（config/affiliate-asp.json）。A8 の成果取込は ConfigA8ReportAutomation */
 export const ConfigAffiliateAsp = z
   .object({
     schemaVersion: z.literal(1),
@@ -158,7 +118,7 @@ export const ConfigAffiliateAsp = z
     _siteAttributionNote: note,
     targetSiteName: text.describe('自社サイトの名前。ASP の画面のサイト名と照合する'),
     forbiddenSiteText: nonEmptyStrings.describe('同じ口座に同居する他サイトの名前。画面に出ていたら例外で止める'),
-    asps: z.object({ a8: aspA8, moshimo: aspMoshimo, afb: aspAfb }).strict(),
+    asps: z.object({ a8: aspA8, moshimo: aspMoshimo }).strict(),
   })
   .strict()
   .meta({ title: 'ASP 提携運用の接続設定' });

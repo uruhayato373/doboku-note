@@ -165,7 +165,7 @@ export const CHECKS = [
   { id: 'unit-tests', npm: 'test', timeout: UNIT_TEST_TIMEOUT_MS, ci: true, serial: true },
   // `npm test` は tests/*.test.mjs しか見ない。scripts/ads/__tests__/ の 3 本（38 テスト）は
   // 別 script になっていて、2026-08-17 まで**どの CI にも登録されておらず誰も走らせていなかった**。
-  { id: 'ads-tests', npm: 'test:ads', timeout: 120_000, ci: true, note: 'A8/もしも/afb のサイト帰属ガードと CSV 正規化の単体テスト' },
+  { id: 'ads-tests', npm: 'test:ads', timeout: 120_000, ci: true, note: 'A8/もしものサイト帰属ガードと CSV 正規化の単体テスト' },
   // 2026-08-17: check-gate-parity で「どこからも呼ばれていない」と判明したため配線（実行して緑を確認）。
   { id: 'local-resources', npm: 'test:resources', timeout: 60_000, ci: true, note: 'ローカル掃除のリンク・使用中・欠測保護とストリーミング復元の破損拒否を検査' },
   { id: 'auth-freshness', npm: 'check-auth-freshness', timeout: 30_000, ci: false, ops: true, cadence: 'collect', note: '土曜 auth 段の検算と週次レビューが認証の欠測・失敗印・鮮度を読む。' },

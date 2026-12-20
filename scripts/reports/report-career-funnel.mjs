@@ -121,19 +121,6 @@ export function classifyNotSet({ windowStart, registeredAt }) {
   return { kind: "pre-registration", preRegistrationDays: days };
 }
 
-/**
- * afb の成果の最新（data/afb/outcomes/・fetch-afb-outcomes.mjs の出力・records は conversionId で重複排除済み）から
- * 状態別件数を数える。ファイルが無い（未取得）と records が空（取得できたが 0 件）を区別するため、
- * 呼び出し側は afb が null かどうかで判定し、これは非 null のときだけ呼ぶ。
- */
-export function summarizeAfb(afb) {
-  const counts = { pending: 0, approved: 0, rejected: 0 };
-  for (const r of afb?.records ?? []) {
-    if (counts[r.status] != null) counts[r.status] += 1;
-  }
-  return counts;
-}
-
 /** A8 レコード配列を合算する。 */
 const DAY_MS = 86400000;
 
@@ -524,7 +511,7 @@ function main() {
     ga4Page: latestSnapshot("ga4.page"),
     gscPageQuery: latestSnapshot("gsc.page-query"),
     a8: existsSync(join(ROOT, datasetPath("a8.report-log"))) ? join(ROOT, datasetPath("a8.report-log")) : null,
-    afb: latestFile(ROOT, "afb.outcomes") ? join(ROOT, latestFile(ROOT, "afb.outcomes")) : null,
+    afb: null, // afb は 2026-12-20 に撤退（DN-1511）。型の互換のため欄は null で残す
   };
   const missing = Object.entries(inputs)
     .filter(([, v]) => !v)
@@ -543,7 +530,6 @@ function main() {
   const ga4ByPage = inputs.ga4ByPage ? readReportJson(inputs.ga4ByPage) : null;
   const gscPageQuery = readReportJson(inputs.gscPageQuery);
   const a8 = { records: inputs.a8 ? resultsFromReportLog(readReportJson(inputs.a8)) : [] }; // 月×案件は report-log の単月の期間から導く
-  const afb = inputs.afb ? readReportJson(inputs.afb) : null;
 
   // GA4 の窓は配置別の窓（管理画面が配置別の表と並べて出す）。ラベル別の窓が違えば WARN（同じ run で取るので普通は一致する）
   const windows = checkWindows(ga4Placement.meta ?? ga4Label.meta, gscPageQuery.meta);
@@ -827,7 +813,7 @@ function main() {
         allTime: sumA8(a8All),
         monthsInWindow: [...new Set(a8InWindow.map((r) => r.month))],
       },
-      afb: afb ? { observedAt: afb.observedAt, period: afb.period, counts: summarizeAfb(afb) } : null,
+      afb: null,
     },
     pillars: pillarSummary,
     ledger,
@@ -869,11 +855,6 @@ function main() {
       `GSC ${gscCareerRows}/${(gscPageQuery.rows ?? []).length} 行が career に一致 / WARN ${warnings.length}`,
   );
   for (const w of warnings) say(`  WARN ${w}`);
-  say(
-    result.funnel.afb
-      ? `  afb: pending ${result.funnel.afb.counts.pending} approved ${result.funnel.afb.counts.approved} rejected ${result.funnel.afb.counts.rejected}`
-      : "  afb: 未取得",
-  );
   if (frozen) say(`  基線を凍結: ${relative(frozen)}`);
   if (jsonOut) process.stdout.write(`${JSON.stringify(result, null, 2)}\n`);
   else say(`  出力: ${datasetPath("analysis.career-funnel")}・${datasetPath("analysis.career-funnel-report")}`);
@@ -970,17 +951,6 @@ function renderMarkdown(r, cfg) {
   );
   L.push(`累計: 発生 ${a.conversions} ／ 確定 ${a.approved} ／ 確定報酬 ¥${a.revenueYen}`, "");
   L.push("_A8 管理画面のクリックは口座共用（stats47 と同居）のため分母に使わない。分母は GA4。_", "");
-
-  L.push("### 6. afb 成果（公式 API）", "");
-  if (r.funnel.afb) {
-    const c = r.funnel.afb.counts;
-    L.push(
-      `取得: ${r.funnel.afb.observedAt}（窓 ${r.funnel.afb.period.start}〜${r.funnel.afb.period.end}）／ pending ${c.pending} ／ approved ${c.approved} ／ rejected ${c.rejected}`,
-      "",
-    );
-  } else {
-    L.push("afb: 未取得（fetch-afb-outcomes.mjs --commit が未実行、または fetch-metrics.yml が止まっている）", "");
-  }
 
   if (r.baselineDrift.length) {
     L.push("## 起票時基線からのずれ（±30% 超）", "");

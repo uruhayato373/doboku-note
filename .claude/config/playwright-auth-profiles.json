@@ -280,38 +280,6 @@
         ],
         "policyNote": "stats47 と同じ口座（A8 と同じ扱い）。state が切れていれば土曜の Mac 収集（auth 段）が資格情報ストアの ID/PW で 1 回だけ入り直す"
       }
-    },
-    "afb": {
-      "profileDirName": "playwright-afb-profile",
-      "stateFileName": "playwright-afb-state.json",
-      "loginUrl": "https://www.afi-b.com/pa/",
-      "checkUrl": "https://www.afi-b.com/pa/promolist/?rel=non",
-      "accountConfigPath": "config/affiliate-asp.json",
-      "sessionMode": "same-process",
-      "interactiveLoginRequired": true,
-      "notes": "sessionPersistsAcrossProcesses: false。保存した storageState を別プロセスで復元できないことがあり、ログインから操作まで同一プロセスで完結させる制約がある。afb 既定は stats47（asp-site-guard が例外で停止）。URL は affiliate-asp.json（baseUrl+homePath / readyPath）に合わせ、判定はテキストでなく #top_site_select の DOM（readyMarker）。doboku-note は afb の広告を置いていない（記事のリンク・配置・広告素材 0）ので取得を止めている（運営者判断・DN-0643）。",
-      "collectors": [
-        "scripts/affiliate/afb-scan.mjs",
-        "scripts/affiliate/affiliate-status.mjs"
-      ],
-      "writers": [],
-      "session": {
-        "domains": [
-          "afi-b.com"
-        ],
-        "unreadable": "state を別プロセスへ持ち出せず、取得のたびに同じ画面の中でログインする（AUTO_LOGIN.afb.inProcessOnly）"
-      },
-      "credential": {
-        "label": "afb",
-        "storeItem": "doboku-note-auth-afb",
-        "sharedStoreItem": "stats47-measurement-afb",
-        "autoLogin": true,
-        "machines": [
-          "windows",
-          "mac"
-        ],
-        "policyNote": "stats47 と同じ口座。ログイン状態を別プロセスへ持ち出せないため、ログイン維持では入らず、取得スクリプト自身が資格情報で 1 回だけログインする（自分の項目が無ければ stats47 の項目）。既定サイトは stats47 なので取得前にサイトを切り替える"
-      }
     }
   },
   "credentialPolicy": {

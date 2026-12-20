@@ -125,7 +125,7 @@ export const DATASETS = [
   d('config.pe-answer-sheets', 'config/pe-answer-sheets.json', 'config', 'product', '技術士 第二次 筆記の答案用紙の字数と区分ごとの枚数', { schema: 'ConfigPeAnswerSheets', refs: [{ at: 'sheets', to: 'qualification', keys: true }] }),
   d('config.cce-essay-history', 'config/cce-essay-history.json', 'config', 'product', 'コンクリート主任技士 小論文の出題履歴とテーマ分類', { schema: 'ConfigCceEssayHistory' }),
   // アフィリエイト
-  d('config.affiliate-asp', 'config/affiliate-asp.json', 'config', 'affiliate', '3 ASP（A8・もしも・afb）の提携運用の接続設定', { schema: 'ConfigAffiliateAsp' }),
+  d('config.affiliate-asp', 'config/affiliate-asp.json', 'config', 'affiliate', '2 ASP（A8・もしも）の提携運用の接続設定', { schema: 'ConfigAffiliateAsp' }),
   d('config.a8-curated', 'config/a8-curated.json', 'config', 'affiliate', 'A8 scout の採点係数・申請上限・blocklist・vertical の対応（a8-scout-core が読む）', { schema: 'ConfigA8Curated' }),
   d('config.a8-report-automation', 'config/a8-report-automation.json', 'config', 'affiliate', 'A8 のレポート CSV 取得の設定', { schema: 'ConfigA8ReportAutomation' }),
   d('config.career-funnel', 'config/career-funnel.json', 'config', 'affiliate', '転職アフィリエイトのファネルの設定', { schema: 'ConfigCareerFunnel' }),
@@ -244,7 +244,6 @@ export const DATASETS = [
   d('a8.ui-raw', 'data/a8/ui/{ts}/{**}', 'raw', 'affiliate', 'A8 の画面から取った CSV と正規化結果（正規化した結果は data/a8/ の台帳へ書く）', { local: true, regen: 'npm run a8-ui:fetch（画面から取り直す）' }),
   d('a8.inventory', 'data/a8/inventory.json', 'state', 'affiliate', 'A8 の画面から取った案件の在庫', { planned: true }),
   d('moshimo.reports', 'data/moshimo/reports/{month}.json', 'ledger', 'affiliate', 'もしものサイト別・案件別月次成果（観測できた行だけ。欠けた案件は未計測）', { schema: 'MoshimoReport' }),
-  d('afb.outcomes', 'data/afb/outcomes/{date}.json', 'series', 'affiliate', 'afb の成果（公式 API・日付別）', { planned: true, retain: { family: 'affiliate', keepAll: true }, freshness: { failDays: 10 } }),
   d('affiliate.layout-shots', 'data/affiliate/layout-shots/{ts}/{**}', 'raw', 'affiliate', '転職広告の配置のスクリーンショットと判定（ページの種類 × 画面幅 × 意匠の案。manifest.json が一覧。管理画面 アフィリエイト ＞ 広告配置が読む）', { local: true, regen: 'npm run affiliate:shots（npm run serve の :3025、または -- --base https://doboku-note.com で撮り直す）' }),
   d('affiliate.catalog', 'data/affiliate/catalog.json', 'master', 'affiliate', '3 ASP の提携案件と広告素材の一覧', { schema: 'AffiliateCatalog' }),
   // GA4
@@ -462,7 +461,6 @@ export const RETIRED_IDS = {
   'x.competitors-latest': 'x.competitors',
   'instagram.competitors-latest': 'instagram.competitors',
   'x.own-posts-latest': 'x.own-posts',
-  'afb.outcomes-latest': 'afb.outcomes',
   'psi.report': 'analysis.psi-report',
   'site.seo-meta': 'analysis.seo-meta',
   'gsc.rank-watch-run': 'gsc.rank-watch',
