@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T00:00:00.000Z",
+  "updated_at": "2026-12-20T05:13:23.467Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -12836,6 +12836,68 @@
       },
       "updated_at": "2026-12-18T00:00:00.000Z",
       "started_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "EXP-081",
+      "title": "記事本文の教材案内で現行の文字版と先生・短い見出し・説明・ボタンをまとめたカードを比較する",
+      "hypothesis": "教材名と内容、遷移先を一目で読める高さに収めると、本文を読み進める人を減らさずに教材へのクリックが増える。",
+      "target_metric": "国内GA4で note_body_experiment_click ÷ note_body_experiment_impression。EXP-081 の記事本文と中間を合算し、スマホ・掲載位置別は補助。記事ごとの初回表示後の本文末到達率（end ÷ view）とnoteへのクリック数を併記。",
+      "target_delta": "開始翌日から42日間で各案1,000表示・30クリック以上、新カードのCTRが文字版の1.2倍以上かつ本文末到達率の低下が3ポイント以内を採用の目安とする。件数不足・差が不明確なら勝敗を保留。表示の重複やリンクの誤りがあれば停止。",
+      "status": "proposed",
+      "created_at": "2026-12-20",
+      "next_check_date": "2026-12-28",
+      "updated_at": "2026-12-20T05:13:23.467Z",
+      "baseline": {
+        "source": "国内GA4 EXP-053 2026-11-03〜12-19。旧比較のうち対象2面だけ。表示数・クリック数。",
+        "text": {
+          "impressions": 6614,
+          "clicks": 156
+        },
+        "image": {
+          "impressions": 7404,
+          "clicks": 134
+        }
+      },
+      "businessContext": {
+        "qualification": "all",
+        "readerNeed": "スマホで記事を読みながら、教材の対象と中身を確かめてnoteへ進みたい。",
+        "verifiedGap": "390px幅で横長画像は112×56pxに縮小。EXP-053の本文では文字版との差が小さく、内容とボタンが読める新案を比較する。",
+        "metricId": "noteRevenue",
+        "reviewRecord": "data/business/records/review-2026-11-01T06-07-23-843Z-6abb9200-372f-4c28-9595-84f9ccde8750.json"
+      },
+      "actions": [
+        "従来の文字版と新デザインを訪問ブラウザごとに半々で固定する。記事末は文字版に固定し比較から外す。",
+        "週次に npm run report-note-body-experiment で経過を確認。判定はGA4で開始翌日からの累計を取得し、週ごとの重複する窓は足さない。",
+        "noteの売上は流入元別に割り振らず全体の参考にする。"
+      ],
+      "measurementPlan": {
+        "kind": "note-body-design",
+        "status": "proposed",
+        "variants": [
+          "text",
+          "study"
+        ],
+        "placements": [
+          "article-body",
+          "article-mid"
+        ],
+        "assignment": "doboku-note:EXP-081:variant",
+        "events": [
+          "note_body_experiment_impression",
+          "note_body_experiment_click",
+          "note_body_experiment_view",
+          "note_body_experiment_end"
+        ],
+        "reportId": "ga4.cta-clicks-by-label",
+        "endDate": "2027-01-31"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T05:13:23.467Z",
+          "event": "propose",
+          "note": "運営者の指定で現行文字版と新デザインを比較。本番配信時にEXP-053から切り替える。"
+        }
+      ]
     }
   ]
 }

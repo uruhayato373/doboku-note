@@ -1,3 +1,4 @@
+import NoteStudyCard from "@/components/ui/NoteStudyCard/NoteStudyCard";
 import NoteImageCta from "@/components/ui/NoteImageCta/NoteImageCta";
 import { noteCtaImage } from "@/lib/note-cta-images";
 import Image from "next/image";
@@ -52,13 +53,15 @@ export default function MagazineHeroCta({
   const button = magazine.ctaButton ?? "note で詳しく見る";
   const pose = magazine.ctaPose ?? "pointing";
 
+  const url = buildMagazineUrl(magazine, utmContent);
+  const ctaLabel = `${id}:${utmContent}`;
   const textCard = (
     <a
-      href={buildMagazineUrl(magazine, utmContent)}
+      href={url}
       target="_blank"
       rel={NOTE_LINK_REL}
       data-cta="note"
-      data-cta-label={`${id}:${utmContent}`}
+      data-cta-label={ctaLabel}
       data-cta-placement={placement}
       className={`focus-ring not-prose group relative my-6 block ${CTA_STACK_WIDTH} overflow-hidden rounded-card-content shadow-card-content transition-shadow hover:shadow-card-hover`}
     >
@@ -108,11 +111,19 @@ export default function MagazineHeroCta({
       </div>
     </a>
   );
-  if (!image) return textCard;
-  // EXP-053: POP 画像と文字のカードを両方描き、<html data-note-body-variant> で片方だけ見せる（src/lib/note-body-experiment.mjs）
+  const control = <>{scopeNotice && <p className="not-prose mb-2 text-sm leading-relaxed text-(--ink-body)">{scopeNotice}</p>}{textCard}</>;
+  if (!image || placement === "article-end") return control;
+  if (placement !== "article-body" && placement !== "article-mid") {
+    return <NoteImageCta href={url} image={image} scopeNotice={scopeNotice}
+      trackLabel={ctaLabel} placement={placement} className={`my-6 ${CTA_STACK_WIDTH}`} />;
+  }
   return <>
-    <div data-note-body-arm="image"><NoteImageCta href={buildMagazineUrl(magazine, utmContent)} image={image} scopeNotice={scopeNotice}
-      trackLabel={`${id}:${utmContent}`} placement={placement} className={`my-6 ${CTA_STACK_WIDTH}`} /></div>
-    <div data-note-body-arm="text">{scopeNotice && <p className="not-prose mb-2 text-sm leading-relaxed text-(--ink-body)">{scopeNotice}</p>}{textCard}</div>
+    <div data-note-body-arm="study">
+      {scopeNotice && <p className="not-prose mb-2 text-sm leading-relaxed text-(--ink-body)">{scopeNotice}</p>}
+      <NoteStudyCard href={url} productId={magazine.id} label={brand.label}
+        title={catchCopy} description={sub}
+        trackLabel={ctaLabel} placement={placement} />
+    </div>
+    <div data-note-body-arm="text">{control}</div>
   </>;
 }

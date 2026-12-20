@@ -36,7 +36,7 @@ export function noteCtaQualificationTile(qualification: string) {
 /**
  * 完成画像のある公開商品だけ、配置に合うR2画像を返す。
  * surface='lead' は記事冒頭・資格トップ・サイドバーの主商品の枠。試験日で切り替わる主商品の専用画像（pop-image.json の leads）があればそれを使う。
- * 本文中の案内（EXP-053 の対象）は surface を渡さず、教材パック共通の画像のまま。
+ * 本文用の画像は surface を渡さず、教材パック共通の画像のまま。
  */
 export function noteCtaImage(id: string, format: 'body' | 'tile' = 'body', surface?: 'lead') {
   const product = getMagazine(id as MagazineId);

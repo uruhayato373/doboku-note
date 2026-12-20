@@ -1,19 +1,9 @@
-/**
- * EXP-053: 本文中の note 案内（MagazineHeroCta・MagazineInlineCard）を、POP 画像（image）と文字のカード（text＝画像を入れる前の
- * 商品名・説明つきのカード）で訪問者ごとに出し分け、表示あたりのクリックを比べる（DN-0949）。
- * 2026-10-02〜03 に本文中のカードを画像へ替えた後、同じラベルの本文カードのクリック率が約 4 分の 1 に下がった（冒頭・資格トップは
- * 横ばい）。季節（二次試験の後）と分けるため前後比較でなく同時の A/B にする。
- *
- * 割り当ては <head> の小さなスクリプト（NOTE_BODY_VARIANT_SCRIPT）が描画前に <html data-note-body-variant> へ書き、
- * CSS（globals.css）が選ばれなかった案を display:none にする。表示されない案は IntersectionObserver が交差しないので、
- * 表示・クリックは見えている案だけに入る。JS が無い・保存できないときは image（今の既定）を見せる。
- * 計測は AnalyticsProvider が note_body_experiment_impression / _click（event_label＝noteBodyExperimentLabel）を
- * 既存の note_cta_* と並行して送る。
- */
-export const NOTE_BODY_EXPERIMENT_ID = 'EXP-053';
-export const NOTE_BODY_VARIANTS = ['image', 'text'];
-export const NOTE_BODY_VARIANT_KEY = 'doboku-note:EXP-053:variant';
-export const NOTE_BODY_EXPERIMENT_EVENTS = ['note_body_experiment_impression', 'note_body_experiment_click'];
+// EXP-081: 本文と中間の新しい教材カードと従来の文字版を訪問者ごとに比較する。
+// 記事末は文字版固定。旧 EXP-053 と割当・集計を共有しない。
+export const NOTE_BODY_EXPERIMENT_ID = 'EXP-081';
+export const NOTE_BODY_VARIANTS = ['study', 'text'];
+export const NOTE_BODY_VARIANT_KEY = `doboku-note:${NOTE_BODY_EXPERIMENT_ID}:variant`;
+export const NOTE_BODY_EXPERIMENT_EVENTS = ['note_body_experiment_impression', 'note_body_experiment_click', 'note_body_experiment_view', 'note_body_experiment_end'];
 
 /** storage が使えない・壊れているときは random で決め、保存に失敗しても戻り値をそのページで使う */
 export function assignNoteBodyVariant(storage, random = Math.random) {
@@ -27,7 +17,7 @@ export function assignNoteBodyVariant(storage, random = Math.random) {
 }
 
 /** <head> に置く描画前のスクリプト。assignNoteBodyVariant と同じ判定（テストで突き合わせる） */
-export const NOTE_BODY_VARIANT_SCRIPT = `(function(){var k='${NOTE_BODY_VARIANT_KEY}',v;try{v=localStorage.getItem(k)}catch(e){}if(v!=='image'&&v!=='text'){v=Math.random()<0.5?'image':'text';try{localStorage.setItem(k,v)}catch(e){}}document.documentElement.setAttribute('data-note-body-variant',v)})()`;
+export const NOTE_BODY_VARIANT_SCRIPT = `(function(){var k='${NOTE_BODY_VARIANT_KEY}',v;try{v=localStorage.getItem(k)}catch(e){}if(v!=='study'&&v!=='text'){v=Math.random()<0.5?'study':'text';try{localStorage.setItem(k,v)}catch(e){}}document.documentElement.setAttribute('data-note-body-variant',v)})()`;
 
 /** event_label。案・置き場所・note の CTA ラベル（<商品ID>:<面>）を並べる。個人情報は含めない */
 export function noteBodyExperimentLabel(variant, placement, ctaLabel) {
@@ -36,6 +26,6 @@ export function noteBodyExperimentLabel(variant, placement, ctaLabel) {
 
 export function parseNoteBodyExperimentLabel(label) {
   const [experiment, variant, placement, ctaLabel, extra] = String(label).split('|');
-  if (experiment !== NOTE_BODY_EXPERIMENT_ID || !NOTE_BODY_VARIANTS.includes(variant) || !placement || !ctaLabel || extra !== undefined) return null;
+  if (experiment !== NOTE_BODY_EXPERIMENT_ID || !NOTE_BODY_VARIANTS.includes(variant) || !['article-body', 'article-mid'].includes(placement) || !ctaLabel || extra !== undefined) return null;
   return { experiment, variant, placement, ctaLabel, productId: ctaLabel.split(':')[0] };
 }
