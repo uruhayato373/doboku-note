@@ -17359,6 +17359,44 @@
       "commit": "ec8f4a99ad97",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1509",
+      "at": "2026-12-20",
+      "task": "サイトマップに載るリダイレクト・noindex の URL を機械照合して外す（GSC 通知 #1915）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 GSC の画面で確認できた",
+      "verification": null,
+      "commit": "8aba46a1730c",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1509",
+      "at": "2026-12-20",
+      "task": "サイトマップに載るリダイレクト・noindex の URL を機械照合して外す（GSC 通知 #1915）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "GSC 側で既に 0 件・該当なしなので、検証の依頼は不要だった",
+      "verification": "2026-12-20 GSC のページのインデックス登録（sitemap.xml で絞り込み）で「noindex タグによって除外」0・「ページにリダイレクトがあります」0、どちらも確認欄が該当なし。サイトマップは 2556 件・12/20 読み込み成功。PR #2038 で今後の混入も止めた",
+      "commit": "8aba46a1730c",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-sitemap-conflicts"
+      },
+      "plan": null
     }
   ]
 }
