@@ -426,6 +426,11 @@ export const CHECKS = [
     note: '読み手＝/google-search-growth（親が読む）。build 済み out/ を直接検査し、weekly-review-guard の report digest でも拾う',
     skip: () => existsSync(join(ROOT, 'out', 'sitemap.xml')) ? null : 'ビルド成果物 out/sitemap.xml が無い（npm run build 後に実行）',
   },
+  {
+    id: 'sitemap-conflicts', npm: 'check-sitemap-conflicts', timeout: 120_000, ci: false,
+    note: 'サイトマップの URL が転送・noindex・ページ無しに当たらないか（通信なし・DN-1509）。generate-sitemap.mjs が同じ判定で外すので、これは生成物の照合。読み手＝週次レビュー（quality:audit:weekly）。build 済み out/ が要る',
+    skip: () => existsSync(join(ROOT, 'out', 'sitemap.xml')) ? null : 'ビルド成果物 out/sitemap.xml が無い（npm run build 後に実行）',
+  },
   // 週次レビューが読む収益カバレッジ集計が「実行できる」ことを毎回確かめる（ci ゲート）。
   // 2026-07-06 に magazine-placement.ts から resolveCategoryMagazines が消えて import
   // エラーになったが検出器が無く、週次レビューは 6 週間ぶん古い集計を貼り続けた
