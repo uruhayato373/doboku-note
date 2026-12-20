@@ -25,9 +25,11 @@ const surveyGoals: StudyGoal[] = [
   { label: '士補｜紙で過去問を解く', parts: ['assistant-surveyor-pdf'], help: '測量士補の択一式を年度ごとに印刷できます。' },
   { label: '士補｜一問一答で復習', parts: ['assistant-surveyor-anki-note'], help: '通勤中など、短い時間で用語を確認したい方向けです。' },
   { label: '士補｜過去問と一問一答', parts: ['assistant-surveyor-pdf', 'assistant-surveyor-anki-note'], help: '士補用の2教材のうち、足りない分を表示します。' },
+  { label: '士補｜計算を手で解き直す', parts: ['assistant-surveyor-tekeisan-48'], help: '符号・桁・単位のミスを、基本24問と復習24問の筆算で直します。' },
   { label: '士午前｜過去問を印刷', parts: ['surveyor-gozen-pdf'], help: '測量士午前の択一式を紙で解くためのPDFです。' },
   { label: '士午後｜記述を分野別に', parts: ['surveyor-gogo-bunya-magazine'], help: '必須と選択分野の解き方を比べます。1分野だけなら収録記事の単品も確認してください。' },
   { label: '士午後｜計算の途中式', parts: ['surveyor-keisan-20'], help: '計算の手順だけを20の型で復習できます。' },
+  { label: '士午後｜No.1の短文を書き直す', parts: ['surveyor-gogo-tanbun-20'], help: '書き出せない短文記述を、基本10題と復習10題で推敲します。' },
   { label: '士午後｜記述と計算', parts: ['surveyor-gogo-bunya-magazine', 'surveyor-keisan-20'], help: '午後の2教材が対象です。午前のPDFは含みません。' },
   { label: '士｜午前と午後の両方', parts: ['surveyor-gozen-pdf','surveyor-gogo-bunya-magazine','surveyor-keisan-20'], help: '測量士の午前と午後から、未購入の範囲だけを表示します。' },
 ];
@@ -35,10 +37,15 @@ const pavementGoals = (['pavement-1', 'pavement-2'] as const).flatMap((key, inde
   const grade = (index + 1) + '級｜';
   const essay = key === 'pavement-1' ? 'pavement-1-keiken-magazine' : 'pavement-2-keiken';
   const choice = key + '-sentaku-hinshutsu';
+  // 2026-12-20: 1級は経験記述の推敲16事例、2級は選択の穴埋め80空欄を演習の単品として足す（DN-1460）
+  const drill = key === 'pavement-1'
+    ? { label: grade + '経験記述を書き直す', parts: ['pavement-1-keiken-suikou-16'], help: '書いた答案の課題・対策・結果を、基本8事例と復習8事例で推敲します。' }
+    : { label: grade + '選択の穴埋めを解き直す', parts: ['pavement-2-sentaku-anaume-80'], help: '語群から選ぶ空欄を、基本8組と復習8組で解き直します。' };
   return [
     { label: grade + '問1の経験記述', parts: [essay], help: '自分の工事の課題と対策を、答案例と比べて整理できます。' },
     { label: grade + '問2〜5の選択問題', parts: [choice], help: index ? '空欄の前後から用語を選ぶ練習に使えます。' : '計算や短文記述の根拠を確認できます。' },
     { label: grade + '経験記述と選択問題', parts: [essay, choice], help: '応用試験が対象です。一般試験は無料の計算練習を使ってください。' },
+    drill,
   ];
 });
 
