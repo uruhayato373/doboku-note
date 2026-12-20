@@ -9,10 +9,12 @@ import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { parseRouteTable } from '../lib/legacy-routes.mjs';
 import { buildRobotsTxt } from '../lib/robots-txt.mjs';
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
+import { findPathConflict, locToPath, parseNoindexHeaderPatterns } from '../lib/sitemap-conflicts.mjs';
 
 const OUT_DIR = 'out';
 const POSTS_DIR = SITE_CONTENT_ROOT;
 const REDIRECTS_FILE = join('public', '_redirects');
+const HEADERS_FILE = join('public', '_headers');
 const CATEGORIES_FILE = join('src', 'config', 'categories.json');
 const STANDARDS_CATALOG_FILE = join('content', 'site', 'standards-library', 'catalog.json');
 const STANDARDS_AS_OF = JSON.parse(readFileSync(STANDARDS_CATALOG_FILE, 'utf8')).asOf;
@@ -265,6 +267,34 @@ for (const u of urls) {
   unique.push(u);
 }
 unique.sort((a, b) => a.loc.localeCompare(b.loc));
+
+// 転送・noindex・ページ無しの URL を最後にまとめて外す（DN-1509）。上の個別の除外は完全一致 source と静的ページの
+// robots meta だけだったので、MDX 記事の noindex・`*` / `:placeholder` の転送・_headers の X-Robots-Tag は素通りだった。
+// 検査（scripts/checks/check-sitemap-conflicts.mjs）と同じ判定（scripts/lib/sitemap-conflicts.mjs）を通す。
+const conflictOptions = {
+  redirectsText: existsSync(REDIRECTS_FILE) ? readFileSync(REDIRECTS_FILE, 'utf8') : '',
+  noindexHeaderPatterns: parseNoindexHeaderPatterns(existsSync(HEADERS_FILE) ? readFileSync(HEADERS_FILE, 'utf8') : ''),
+  readHtml: (path) => {
+    const rel = path === '/' ? 'index' : path.slice(1);
+    for (const file of [join(OUT_DIR, `${rel}.html`), join(OUT_DIR, rel, 'index.html')]) {
+      if (existsSync(file)) return readFileSync(file, 'utf8');
+    }
+    return null;
+  },
+};
+const dropped = [];
+for (let i = unique.length - 1; i >= 0; i--) {
+  const conflict = findPathConflict(locToPath(unique[i].loc, SITE_ORIGIN), conflictOptions);
+  if (!conflict) continue;
+  dropped.push({ loc: unique[i].loc, ...conflict });
+  unique.splice(i, 1);
+}
+if (dropped.length > 0) {
+  const byKind = {};
+  for (const d of dropped) byKind[d.kind] = (byKind[d.kind] ?? 0) + 1;
+  console.log(`[sitemap] 転送・noindex・ページ無しで除外: ${dropped.length} 件 (${Object.entries(byKind).map(([k, n]) => `${k} ${n}`).join(', ')})`);
+  for (const d of dropped.slice(0, 5)) console.log(`   ${d.kind} ${d.loc}（${d.detail}）`);
+}
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

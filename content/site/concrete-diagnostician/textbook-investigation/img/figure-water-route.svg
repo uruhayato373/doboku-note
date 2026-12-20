@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="通路床版の平面と断面の例。排水口付近と立上りの継ぎ目を候補とし、下面の水跡だけでは入口を一つに決められない">
+  <rect width="400" height="500" fill="#fff"/>
+  <g font-family="sans-serif" fill="#222">
+    <text x="20" y="30" font-size="18" font-weight="bold">水の入口と出口はずれることがある</text>
+    <text x="20" y="62" font-size="14" font-weight="bold">上から見た通路床版</text>
+    <rect x="40" y="81" width="320" height="108" fill="#e8f0fe" stroke="#555"/>
+    <rect x="40" y="81" width="28" height="108" fill="#d7d7d7" stroke="#555"/>
+    <path d="M68 81V189" stroke="#b22234" stroke-width="4"/>
+    <circle cx="302" cy="135" r="13" fill="#fff" stroke="#b22234" stroke-width="3"/>
+    <path d="M23 135H377" stroke="#555" stroke-dasharray="6 4"/>
+    <text x="80" y="110" font-size="14">立上りの継ぎ目</text>
+    <text x="277" y="110" font-size="14">排水口</text>
+    <text x="150" y="174" font-size="13" fill="#555">破線の位置で切る</text>
+    <text x="20" y="225" font-size="14" font-weight="bold">同じ向きで見た断面</text>
+    <path d="M40 247H68V285H289V348H40Z M315 285H360V348H315Z" fill="#f5f5f5" stroke="#555"/>
+    <path d="M289 281V357M315 281V357" stroke="#555" stroke-width="3"/>
+    <path d="M68 285V304L182 320L192 348M285 285L276 309L207 327L192 348" stroke="#2e6da4" stroke-dasharray="6 3" stroke-width="2.5" fill="none"/>
+    <g fill="#b22234"><circle cx="68" cy="285" r="5"/><circle cx="285" cy="285" r="5"/></g>
+    <text x="76" y="273" font-size="13" fill="#b22234">候補 A</text><text x="232" y="273" font-size="13" fill="#b22234">候補 B</text>
+    <path d="M192 351Q176 374 192 375Q208 374 192 351" fill="#2e6da4"/>
+    <text x="211" y="372" font-size="14" fill="#2e6da4">下面の水跡</text>
+    <rect x="20" y="402" width="360" height="78" rx="7" fill="#e8f0fe"/>
+    <text x="35" y="432" font-size="15" font-weight="bold">青の破線は、まだ仮説の段階</text>
+    <text x="35" y="460" font-size="14">降雨前後の変化と上面の状態を照合する。</text>
+  </g>
+</svg>

@@ -17289,6 +17289,76 @@
         "時期": "2026-12..2027-01"
       },
       "newTier": "中"
+    },
+    {
+      "id": "DN-1487",
+      "at": "2026-12-20",
+      "task": "全部門共通の口頭試験対策の印刷用 PDF を、本文の32問に合わせて作り直すかを決める",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 運営者の委任で作り直しを採用。原稿の案内と PDF の出力名を32問にそろえた（収録の中身は元から32問）",
+      "verification": null,
+      "commit": "c6146482cae1",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が note の編集画面で旧い添付カード（想定24問）を消したら、magazine-to-pdf で作り直した PDF を添付し、本文を同期して閉じる"
+      }
+    },
+    {
+      "id": "DN-1509",
+      "at": "2026-12-20",
+      "task": "サイトマップに載るリダイレクト・noindex の URL を機械照合して外す（GSC 通知 #1915）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "PR #2038 をマージ（90d271f00）。本番 2556 URL は 3xx 0・noindex 0、CI のビルドでも除外 0 件。残りは GSC での検証の依頼（運営者の画面操作）",
+      "verification": null,
+      "commit": "9f7326557ca0",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が本番への反映後に GSC のサイトマップの通知で「修正を検証」を押したら閉じる"
+      }
+    },
+    {
+      "id": "DN-1177",
+      "at": "2026-12-20",
+      "task": "記事本文に手書きした試験日・合格率を正本と突き合わせる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-13",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で着手",
+      "verification": null,
+      "commit": "ec8f4a99ad97",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1177",
+      "at": "2026-12-20",
+      "task": "記事本文に手書きした試験日・合格率を正本と突き合わせる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-13",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "check-exam-calendar の expected は二重入力の照合として残し、年度更新は exam-calendar.json から expected の順に直すと冒頭に書いた。1級土木 guide-difficulty の令和8年度 49.8% は exam-stats に R8 の行が無く照合対象外",
+      "verification": "PR #2039 を develop へマージ（9f7326557）。check-exam-facts-in-articles で記事 2021 本の試験日 102 件・合格率 32 件を正本と照合し違反 0。quality-audit に ci:true で登録",
+      "commit": "ec8f4a99ad97",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }

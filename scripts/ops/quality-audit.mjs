@@ -343,6 +343,7 @@ export const CHECKS = [
   { id: 'dead-handles', npm: 'check-dead-handles', timeout: 60_000, ci: true, note: '退役ハンドル（404 note旧名・凍結X旧アカ）への参照と、コードが現行の識別子（サイト origin・note クリエイター・GSC プロパティ・R2 ホスト・X/IG ハンドル）を定数として書き写していないか' },
   { id: 'jst-date', npm: 'check-jst-date', timeout: 30_000, ci: true, note: '運用記録の日付がUTC・実行環境のタイムゾーン・+9時間の自前計算で出ていないか（scripts・.claude・tools・src を走査。JST は scripts/lib/jst-date.mjs だけ）' },
   { id: 'exam-calendar', npm: 'check-exam-calendar', timeout: 30_000, ci: true, note: '1級・2級土木の公式試験日SSOTと既知誤記を検査。資格台帳・日程・統計・出題形式（exam-formats）の id と照合記録の整合も見る' },
+  { id: 'exam-facts-in-articles', npm: 'check-exam-facts-in-articles', timeout: 60_000, ci: true, note: '記事本文（content/site/**/article.mdx）に書いた試験日・合格率が正本（exam-calendar・exam-stats）と一致するか。年度と段階が読めて正本に同じ年度がある数字だけを照合し、拾った・照合・違反・照合対象外の件数を出す（照合 0 件は検査不成立）。結果は記事と正本だけで決まる（DN-1177）' },
   { id: 'qualification-ssot', npm: 'check-qualification-ssot', timeout: 60_000, ci: true, note: '資格の名前・並び順が qualification-registry.json だけにあるか。設定の写しと、コードの資格 id→日本語対応表の基準超えを止める（2026-10-02: メニューごとに名前・順がずれた）' },
   { id: 'past-exam-inventory', npm: 'check-past-exam-inventory', timeout: 30_000, ci: true, note: '過去問の年度在庫台帳（台帳 id pastexams.inventory）と Drive 台帳の整合。FAIL は台帳の不整合だけで壁時計に依存しない。WARN（掲載中の未取得・最古年度の消失見込み・Drive 未退避・新年度の掲載見込み）の読み手＝/monthly-review 手順4' },
   { id: 'past-exam-ledger', npm: 'check-past-exam-ledger', timeout: 120_000, ci: true, note: '過去問の問題台帳（台帳 id pastexams.question-ledger・DN-0647）と演習データ・在庫台帳・記事の配線（問題 ID の過不足・原典の実在）と、演習データの正答と公式正答の一致（演習データの無い測量士・測量士補・コンクリート主任技士は記事の MDX の正答。DN-1085）。照合の進み具合（済・未了・原典なし）は件数だけ出して FAIL にしない。読み手＝管理画面 品質（過去問の照合）・iOS の書き出し（build-ios-quiz-bundle が同じ判定で止める）' },
@@ -424,6 +425,11 @@ export const CHECKS = [
   {
     id: 'seo-meta', npm: 'check-seo-meta', timeout: 300_000, ci: false,
     note: '読み手＝/google-search-growth（親が読む）。build 済み out/ を直接検査し、weekly-review-guard の report digest でも拾う',
+    skip: () => existsSync(join(ROOT, 'out', 'sitemap.xml')) ? null : 'ビルド成果物 out/sitemap.xml が無い（npm run build 後に実行）',
+  },
+  {
+    id: 'sitemap-conflicts', npm: 'check-sitemap-conflicts', timeout: 120_000, ci: false,
+    note: 'サイトマップの URL が転送・noindex・ページ無しに当たらないか（通信なし・DN-1509）。generate-sitemap.mjs が同じ判定で外すので、これは生成物の照合。読み手＝週次レビュー（quality:audit:weekly）。build 済み out/ が要る',
     skip: () => existsSync(join(ROOT, 'out', 'sitemap.xml')) ? null : 'ビルド成果物 out/sitemap.xml が無い（npm run build 後に実行）',
   },
   // 週次レビューが読む収益カバレッジ集計が「実行できる」ことを毎回確かめる（ci ゲート）。
