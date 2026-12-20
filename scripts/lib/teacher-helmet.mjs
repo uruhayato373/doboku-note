@@ -27,12 +27,12 @@ export function helmetRuleErrors(rules, docs) {
 }
 
 function recognize(png) {
-  const run = spawnSync('tesseract', ['stdin', 'stdout', '-l', 'eng', '--psm', '7'], { input: png, encoding: 'utf8', timeout: 5000 });
+  const run = spawnSync('tesseract', ['stdin', 'stdout', '-l', 'eng', '--psm', '7'], { input: png, encoding: 'utf8', timeout: 5000, env: { ...process.env, OMP_THREAD_LIMIT: '1' } });
   if (run.error || run.status !== 0) throw new Error('Tesseract (eng) が必要です: ' + (run.error?.message ?? run.stderr));
   return run.stdout.trim();
 }
 
-export async function checkHelmet(bytes, box, { crop, ocr = recognize } = {}) {
+export async function checkHelmet(bytes, box, { crop, ocr = recognize, cache } = {}) {
   if (!Array.isArray(box) || box.length !== 4 || !box.every(Number.isSafeInteger)) throw new Error('helmetBox: 印字の x,y,幅,高さ を指定してください');
   const [left, top, width, height] = box;
   const image = sharp(bytes);
@@ -42,8 +42,11 @@ export async function checkHelmet(bytes, box, { crop, ocr = recognize } = {}) {
     throw new Error('helmetBox: 掲載時に印字が切れるか範囲が不正です');
   }
   const png = await image.extract({ left, top, width, height }).resize({ width: 420 }).png().toBuffer();
-  const text = ocr(png);
+  // 同じ実行中の同一印字だけ再利用する。完成画像の SHA は毎回照合する。
+  const key = cache && createHash('sha256').update(png).digest('hex');
+  const text = cache?.get(key) ?? ocr(png);
   if (text !== mark) throw new Error('ヘルメットの印字が ' + mark + ' と一致しません: ' + JSON.stringify(text));
+  cache?.set(key, text);
   return { text, box, sha256: createHash('sha256').update(bytes).digest('hex') };
 }
 

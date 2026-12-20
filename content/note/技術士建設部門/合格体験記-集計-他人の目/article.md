@@ -17,7 +17,7 @@ cover:
   hiSuffix: "21人"
   benefit: "添削と模擬面接の頼り先"
   badge: false
-  pop: cover-pop.82cebb7a.png
+  pop: cover-pop.39050408.png
 ---
 
 # 【技術士】答案と面接を誰に見てもらったか｜公務員80人の合格体験記を集計

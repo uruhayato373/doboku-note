@@ -17,7 +17,7 @@ cover:
   hiSuffix: "が回数を記載"
   benefit: "落ちた後の立て直し方"
   badge: false
-  pop: cover-pop.d7d0902f.png
+  pop: cover-pop.87207cb7.png
 ---
 
 # 【技術士】受かったのは何回目だったか｜公務員80人の合格体験記を集計
