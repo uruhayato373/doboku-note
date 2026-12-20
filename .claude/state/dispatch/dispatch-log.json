@@ -18098,6 +18098,44 @@
       "note": "2026-12-21 確認: config/products.json の kindle-d-00 は catalog.status unpublished だが notes は販売中のまま。本棚の停止の確認と記録をそろえる",
       "verification": null,
       "commit": "5718cf7f2251"
+    },
+    {
+      "id": "DN-1492",
+      "at": "2026-12-21",
+      "task": "試験当日・終了後に直前教材の案内が残る箇所を調べ、結果別の案内へ自動で切り替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-21 台帳の総片付けで着手",
+      "verification": null,
+      "commit": "772d85d3cc48",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1492",
+      "at": "2026-12-21",
+      "task": "試験当日・終了後に直前教材の案内が残る箇所を調べ、結果別の案内へ自動で切り替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "残り: 次の試験期にクリックと資格別購入を分けて見る設計は、試験期に別カードで",
+      "verification": "2026-12-21 技士ガイド3本の先頭の案内を試験翌日から全部パックへ（PR #2048・境界テスト）、主任技士の概要・傾向ガイドの本文の固定カードを cce-marugoto-pack へ（116cf777b）。同じ型は主任技士・技士・診断士でこの2件だけ",
+      "commit": "772d85d3cc48",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/post-exam-cta.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
