@@ -17451,6 +17451,40 @@
         "待ち": "観測",
         "再開": "2027-01-17 に psi-audit の field（PC の CLS の 75 パーセンタイル 0.1 以下）を確かめる。下がらなければ右の欄の追従と A8 のバナーを調べる"
       }
+    },
+    {
+      "id": "DN-1487",
+      "at": "2026-12-20",
+      "task": "全部門共通の口頭試験対策の印刷用 PDF を、本文の32問に合わせて作り直すかを決める",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の承認で旧添付を消した",
+      "verification": null,
+      "commit": "aef6fba8e59a",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1487",
+      "at": "2026-12-20",
+      "task": "全部門共通の口頭試験対策の印刷用 PDF を、本文の32問に合わせて作り直すかを決める",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "タグは98個のままだが更新は保存された（上限30の422は出なかった）",
+      "verification": "2026-12-20 note の編集画面で旧添付（想定24問.pdf）を消し、案内の行を32問に直して更新。note-attach-file で作り直した 想定32問.pdf（15頁・発注者Q1〜8を含む）を有料エリア末尾に添付（exit 0・境界は想定問答バンクの直前のまま）。公開ページで 32問.pdf あり・24問.pdf なし・案内の行が32問",
+      "commit": "aef6fba8e59a",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
