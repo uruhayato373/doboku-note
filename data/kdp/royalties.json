@@ -2316,77 +2316,88 @@
       }
     },
     "2026-11": {
-      "fetchedAt": "2026-12-12T01:12:30.792Z",
+      "fetchedAt": "2026-12-20T00:59:48.000Z",
       "range": {
         "start": "2026-11-01",
         "end": "2026-11-30"
       },
-      "estimated": true,
+      "estimated": false,
       "total": {
-        "bookCount": 89,
+        "bookCount": 91,
         "ebook": 29746,
         "print": 0,
-        "kenp": 5746,
-        "royalty": 35492
+        "kenp": 5483,
+        "royalty": 35229
       },
       "kenpPagesRead": 16413,
-      "marketplaces": null,
+      "marketplaces": [
+        {
+          "marketplace": "日本",
+          "currency": "JPY",
+          "ebook": 29746,
+          "paperback": 0,
+          "hardcover": 0,
+          "kenpPages": null,
+          "kenpRoyalty": 5484,
+          "royalty": 35230
+        }
+      ],
       "books": [
         {
           "bookId": "c-06",
           "title": "技術士 建設部門 施工計画 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 5245,
           "print": 0,
-          "kenp": 273,
-          "royalty": 5518
+          "kenp": 261,
+          "royalty": 5506
         },
         {
           "bookId": "c-I",
           "title": "技術士 建設部門 必須科目I 二次 模範解答集: 過去問 R03-R08 全6記事",
           "ebook": 5245,
           "print": 0,
-          "kenp": 137,
-          "royalty": 5382
+          "kenp": 131,
+          "royalty": 5376
         },
         {
           "bookId": "c-04",
           "title": "技術士 建設部門 土質及び基礎 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 3147,
           "print": 0,
-          "kenp": 255,
-          "royalty": 3402
+          "kenp": 244,
+          "royalty": 3391
         },
         {
           "bookId": "c-02",
           "title": "技術士 建設部門 河川砂防 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 3147,
           "print": 0,
-          "kenp": 218,
-          "royalty": 3365
+          "kenp": 209,
+          "royalty": 3356
         },
         {
           "bookId": "c-03",
           "title": "技術士 建設部門 都市計画 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 3147,
           "print": 0,
-          "kenp": 159,
-          "royalty": 3306
+          "kenp": 152,
+          "royalty": 3299
         },
         {
           "bookId": "c-05",
           "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 3147,
           "print": 0,
-          "kenp": 130,
-          "royalty": 3277
+          "kenp": 124,
+          "royalty": 3271
         },
         {
           "bookId": "c-01",
           "title": "技術士 建設部門 道路 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 2098,
           "print": 0,
-          "kenp": 309,
-          "royalty": 2407
+          "kenp": 295,
+          "royalty": 2393
         },
         {
           "bookId": "c-11",
@@ -2401,16 +2412,16 @@
           "title": "1級土木施工管理技士 第1次検定 過去問完全解説【平成26〜令和8年度 全年度】: 平成26〜令和8年度 全1263問",
           "ebook": 0,
           "print": 0,
-          "kenp": 1665,
-          "royalty": 1665
+          "kenp": 1590,
+          "royalty": 1590
         },
         {
           "bookId": "d-01",
           "title": "技術士第一次試験 基礎科目 過去問7年分完全解説: 令和元〜7年度 210問",
           "ebook": 0,
           "print": 0,
-          "kenp": 1285,
-          "royalty": 1285
+          "kenp": 1227,
+          "royalty": 1227
         },
         {
           "bookId": "c-09",
@@ -2425,16 +2436,8 @@
           "title": "コンクリート主任技士 体系解説＋過去問解説303問: 平成26〜令和5年度 四肢択一を8分野別に収録",
           "ebook": 794,
           "print": 0,
-          "kenp": 230,
-          "royalty": 1024
-        },
-        {
-          "bookId": "d-02",
-          "title": "技術士第一次試験 適性科目 過去問7年分完全解説: 令和元〜7年度 105問",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 629,
-          "royalty": 629
+          "kenp": 219,
+          "royalty": 1013
         },
         {
           "bookId": "f-11",
@@ -2445,60 +2448,68 @@
           "royalty": 629
         },
         {
+          "bookId": "d-02",
+          "title": "技術士第一次試験 適性科目 過去問7年分完全解説: 令和元〜7年度 105問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 601,
+          "royalty": 601
+        },
+        {
           "bookId": "A-02",
           "title": "1級土木施工管理技士 一次検定 法規 論点別過去問: 平成26〜令和7年度 12年分・126問を10論点に再構成",
           "ebook": 0,
           "print": 0,
-          "kenp": 134,
-          "royalty": 134
+          "kenp": 128,
+          "royalty": 128
         },
         {
           "bookId": "c-10",
           "title": "技術士 建設部門 鉄道 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 0,
           "print": 0,
-          "kenp": 82,
-          "royalty": 82
+          "kenp": 78,
+          "royalty": 78
         },
         {
           "bookId": "d-00",
           "title": "技術士第一次試験 基礎・適性・専門（建設部門）過去問7年分完全解説【合本】: 令和元〜7年度 基礎210問＋適性105問＋専門245問 計560問",
           "ebook": 0,
           "print": 0,
-          "kenp": 59,
-          "royalty": 59
+          "kenp": 57,
+          "royalty": 57
         },
         {
           "bookId": "c-07",
           "title": "技術士 建設部門 建設環境 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 0,
           "print": 0,
-          "kenp": 50,
-          "royalty": 50
+          "kenp": 47,
+          "royalty": 47
         },
         {
           "bookId": "d-03",
           "title": "技術士第一次試験 専門科目（建設部門）過去問7年分完全解説: 令和元〜7年度 245問",
           "ebook": 0,
           "print": 0,
-          "kenp": 39,
-          "royalty": 39
+          "kenp": 37,
+          "royalty": 37
         },
         {
           "bookId": "c-08",
           "title": "技術士 建設部門 港湾及び空港 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 0,
           "print": 0,
-          "kenp": 34,
-          "royalty": 34
+          "kenp": 32,
+          "royalty": 32
         },
         {
           "bookId": "g-01",
           "title": "コンクリート診断士 体系解説＋四肢択一演習98問: 変状・劣化機構・調査・診断・対策・維持管理の6分野＋演習8回",
           "ebook": 0,
           "print": 0,
-          "kenp": 17,
-          "royalty": 17
+          "kenp": 16,
+          "royalty": 16
         },
         {
           "bookId": "f-02",
@@ -2513,16 +2524,16 @@
           "title": "技術士総合技術監理部門 択一過去問 令和元〜令和7年度完全解説【合本】: 令和元〜令和7年度 280問",
           "ebook": 0,
           "print": 0,
-          "kenp": 12,
-          "royalty": 12
+          "kenp": 11,
+          "royalty": 11
         },
         {
           "bookId": "c-05-r07",
           "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答【令和7年度】: 令和7年度 必須科目I・選択科目II-1・II-2・III",
           "ebook": 0,
           "print": 0,
-          "kenp": 7,
-          "royalty": 7
+          "kenp": 6,
+          "royalty": 6
         },
         {
           "bookId": "e-01",
@@ -2549,6 +2560,30 @@
           "royalty": 0
         },
         {
+          "bookId": "s-01-r0608",
+          "title": "測量士補 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 0,
+          "royalty": 0
+        },
+        {
+          "bookId": "s-02-r0608",
+          "title": "測量士 午前 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 0,
+          "royalty": 0
+        },
+        {
+          "bookId": "s-01-r0405",
+          "title": "測量士補 過去問完全解説【令和4〜5年度】: 令和4〜5年度 全56問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 0,
+          "royalty": 0
+        },
+        {
           "bookId": "A-04",
           "title": "1級土木施工管理技士 一次検定 環境管理 論点別過去問: 平成26〜令和7年度 12年分・31問を5論点に再構成",
           "ebook": 0,
@@ -2989,16 +3024,8 @@
           "royalty": 0
         },
         {
-          "bookId": "s-02-r0608",
-          "title": "測量士 午前 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 0,
-          "royalty": 0
-        },
-        {
-          "bookId": "s-01-r0608",
-          "title": "測量士補 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
+          "bookId": "s-02-r0405",
+          "title": "測量士 午前 過去問完全解説【令和4〜5年度】: 令和4〜5年度 全56問",
           "ebook": 0,
           "print": 0,
           "kenp": 0,
@@ -3046,95 +3073,112 @@
         }
       ],
       "scope": {
-        "accountBookCount": 89,
-        "accountRows": 89,
+        "accountBookCount": 91,
+        "accountRows": 91,
         "externalRows": 36,
-        "expectedDobokuBooks": 27,
-        "matchedDobokuBooks": 27,
+        "expectedDobokuBooks": 31,
+        "matchedDobokuBooks": 31,
         "missingDobokuBookIds": [],
-        "dobokuRoyalty": 34782
+        "dobokuRoyalty": 34532
       }
     },
     "2026-12": {
-      "fetchedAt": "2026-12-12T01:13:41.031Z",
+      "fetchedAt": "2026-12-20T00:59:48.000Z",
       "range": {
         "start": "2026-12-01",
-        "end": "2026-12-12"
+        "end": "2026-12-20"
       },
       "estimated": true,
       "total": {
-        "bookCount": 89,
-        "ebook": 9748,
+        "bookCount": 91,
+        "ebook": 15623,
         "print": 0,
-        "kenp": 913,
-        "royalty": 10661
+        "kenp": 1215,
+        "royalty": 16838
       },
-      "kenpPagesRead": 2607,
-      "marketplaces": null,
+      "kenpPagesRead": 3650,
+      "marketplaces": [
+        {
+          "marketplace": "日本",
+          "currency": "JPY",
+          "ebook": 15623,
+          "paperback": 0,
+          "hardcover": 0,
+          "kenpPages": 3650
+        }
+      ],
       "books": [
         {
           "bookId": "c-I",
           "title": "技術士 建設部門 必須科目I 二次 模範解答集: 過去問 R03-R08 全6記事",
+          "ebook": 3147,
+          "print": 0,
+          "kenp": 112,
+          "royalty": 3259
+        },
+        {
+          "bookId": "c-01",
+          "title": "技術士 建設部門 道路 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 2098,
           "print": 0,
-          "kenp": 105,
-          "royalty": 2203
+          "kenp": 147,
+          "royalty": 2245
+        },
+        {
+          "bookId": "c-11",
+          "title": "技術士 建設部門 トンネル 二次 模範解答集: 過去問 R03-R08 全18記事",
+          "ebook": 2098,
+          "print": 0,
+          "kenp": 7,
+          "royalty": 2105
+        },
+        {
+          "bookId": "c-10",
+          "title": "技術士 建設部門 鉄道 二次 模範解答集: 過去問 R03-R08 全18記事",
+          "ebook": 2098,
+          "print": 0,
+          "kenp": 0,
+          "royalty": 2098
+        },
+        {
+          "bookId": "c-04",
+          "title": "技術士 建設部門 土質及び基礎 二次 模範解答集: 過去問 R03-R08 全18記事",
+          "ebook": 2098,
+          "print": 0,
+          "kenp": 0,
+          "royalty": 2098
         },
         {
           "bookId": "e-02",
           "title": "1級土木施工管理技士 第1次検定 過去問完全解説【平成26〜令和8年度 全年度】: 平成26〜令和8年度 全1263問",
           "ebook": 1044,
           "print": 0,
-          "kenp": 126,
-          "royalty": 1170
+          "kenp": 214,
+          "royalty": 1258
         },
         {
           "bookId": "c-02",
           "title": "技術士 建設部門 河川砂防 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 1049,
           "print": 0,
-          "kenp": 117,
-          "royalty": 1166
-        },
-        {
-          "bookId": "c-01",
-          "title": "技術士 建設部門 道路 二次 模範解答集: 過去問 R03-R08 全18記事",
-          "ebook": 1049,
-          "print": 0,
-          "kenp": 75,
-          "royalty": 1124
+          "kenp": 112,
+          "royalty": 1161
         },
         {
           "bookId": "c-06",
           "title": "技術士 建設部門 施工計画 二次 模範解答集: 過去問 R03-R08 全18記事",
           "ebook": 1049,
           "print": 0,
-          "kenp": 64,
-          "royalty": 1113
+          "kenp": 61,
+          "royalty": 1110
         },
         {
-          "bookId": "c-11",
-          "title": "技術士 建設部門 トンネル 二次 模範解答集: 過去問 R03-R08 全18記事",
-          "ebook": 1049,
-          "print": 0,
-          "kenp": 7,
-          "royalty": 1056
-        },
-        {
-          "bookId": "c-04",
-          "title": "技術士 建設部門 土質及び基礎 二次 模範解答集: 過去問 R03-R08 全18記事",
-          "ebook": 1049,
+          "bookId": "g-01",
+          "title": "コンクリート診断士 体系解説＋四肢択一演習98問: 変状・劣化機構・調査・診断・対策・維持管理の6分野＋演習8回",
+          "ebook": 630,
           "print": 0,
           "kenp": 0,
-          "royalty": 1049
-        },
-        {
-          "bookId": "c-10",
-          "title": "技術士 建設部門 鉄道 二次 模範解答集: 過去問 R03-R08 全18記事",
-          "ebook": 1049,
-          "print": 0,
-          "kenp": 0,
-          "royalty": 1049
+          "royalty": 630
         },
         {
           "bookId": "d-03",
@@ -3145,60 +3189,76 @@
           "royalty": 312
         },
         {
-          "bookId": "A-01",
-          "title": "1級土木施工管理技士 一次検定 安全管理 論点別過去問: 平成26〜令和7年度 12年分・127問を9論点に再構成",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 130,
-          "royalty": 130
-        },
-        {
           "bookId": "d-01",
           "title": "技術士第一次試験 基礎科目 過去問7年分完全解説: 令和元〜7年度 210問",
           "ebook": 0,
           "print": 0,
-          "kenp": 129,
-          "royalty": 129
+          "kenp": 127,
+          "royalty": 127
         },
         {
-          "bookId": "c-03",
-          "title": "技術士 建設部門 都市計画 二次 模範解答集: 過去問 R03-R08 全18記事",
+          "bookId": "A-01",
+          "title": "1級土木施工管理技士 一次検定 安全管理 論点別過去問: 平成26〜令和7年度 12年分・127問を9論点に再構成",
           "ebook": 0,
           "print": 0,
-          "kenp": 60,
-          "royalty": 60
-        },
-        {
-          "bookId": "c-05",
-          "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答集: 過去問 R03-R08 全18記事",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 35,
-          "royalty": 35
+          "kenp": 124,
+          "royalty": 124
         },
         {
           "bookId": "c-05-r07",
           "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答【令和7年度】: 令和7年度 必須科目I・選択科目II-1・II-2・III",
           "ebook": 0,
           "print": 0,
-          "kenp": 32,
-          "royalty": 32
+          "kenp": 84,
+          "royalty": 84
+        },
+        {
+          "bookId": "c-03",
+          "title": "技術士 建設部門 都市計画 二次 模範解答集: 過去問 R03-R08 全18記事",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 76,
+          "royalty": 76
+        },
+        {
+          "bookId": "c-05",
+          "title": "技術士 建設部門 鋼構造及びコンクリート 二次 模範解答集: 過去問 R03-R08 全18記事",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 66,
+          "royalty": 66
         },
         {
           "bookId": "g-02",
           "title": "コンクリート主任技士 体系解説＋過去問解説303問: 平成26〜令和5年度 四肢択一を8分野別に収録",
           "ebook": 0,
           "print": 0,
-          "kenp": 19,
-          "royalty": 19
+          "kenp": 30,
+          "royalty": 30
+        },
+        {
+          "bookId": "d-02",
+          "title": "技術士第一次試験 適性科目 過去問7年分完全解説: 令和元〜7年度 105問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 21,
+          "royalty": 21
+        },
+        {
+          "bookId": "s-01-r0608",
+          "title": "測量士補 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 12,
+          "royalty": 12
         },
         {
           "bookId": "b-reiwa",
           "title": "技術士総合技術監理部門 択一過去問 令和元〜令和7年度完全解説【合本】: 令和元〜令和7年度 280問",
           "ebook": 0,
           "print": 0,
-          "kenp": 7,
-          "royalty": 7
+          "kenp": 10,
+          "royalty": 10
         },
         {
           "bookId": "c-08",
@@ -3207,6 +3267,22 @@
           "print": 0,
           "kenp": 7,
           "royalty": 7
+        },
+        {
+          "bookId": "s-02-r0608",
+          "title": "測量士 午前 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 6,
+          "royalty": 6
+        },
+        {
+          "bookId": "s-01-r0405",
+          "title": "測量士補 過去問完全解説【令和4〜5年度】: 令和4〜5年度 全56問",
+          "ebook": 0,
+          "print": 0,
+          "kenp": 5,
+          "royalty": 5
         },
         {
           "bookId": "A-04",
@@ -3331,14 +3407,6 @@
         {
           "bookId": null,
           "title": "エネルギーとインフラの地図 — 電力・再エネ・水道",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 0,
-          "royalty": 0
-        },
-        {
-          "bookId": "g-01",
-          "title": "コンクリート診断士 体系解説＋四肢択一演習98問: 変状・劣化機構・調査・診断・対策・維持管理の6分野＋演習8回",
           "ebook": 0,
           "print": 0,
           "kenp": 0,
@@ -3625,14 +3693,6 @@
           "royalty": 0
         },
         {
-          "bookId": "d-02",
-          "title": "技術士第一次試験 適性科目 過去問7年分完全解説: 令和元〜7年度 105問",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 0,
-          "royalty": 0
-        },
-        {
           "bookId": null,
           "title": "教育と子育ての地図 — 教育費・進学率・子育て指標",
           "ebook": 0,
@@ -3729,16 +3789,8 @@
           "royalty": 0
         },
         {
-          "bookId": "s-02-r0608",
-          "title": "測量士 午前 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
-          "ebook": 0,
-          "print": 0,
-          "kenp": 0,
-          "royalty": 0
-        },
-        {
-          "bookId": "s-01-r0608",
-          "title": "測量士補 過去問完全解説【令和6〜8年度】: 令和6〜8年度 全84問",
+          "bookId": "s-02-r0405",
+          "title": "測量士 午前 過去問完全解説【令和4〜5年度】: 令和4〜5年度 全56問",
           "ebook": 0,
           "print": 0,
           "kenp": 0,
@@ -3786,15 +3838,15 @@
         }
       ],
       "scope": {
-        "accountBookCount": 89,
-        "accountRows": 89,
+        "accountBookCount": 91,
+        "accountRows": 91,
         "externalRows": 36,
-        "expectedDobokuBooks": 27,
-        "matchedDobokuBooks": 27,
+        "expectedDobokuBooks": 31,
+        "matchedDobokuBooks": 31,
         "missingDobokuBookIds": [],
-        "dobokuRoyalty": 10629
+        "dobokuRoyalty": 16839
       }
     }
   },
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-20"
 }
