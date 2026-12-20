@@ -1687,18 +1687,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 **完了条件**: 公開中の出品で `coconala-edit --fields body` の dry-run が本文の欄を見つけ、欄が無いときは失敗で止まる PR が develop に入る。
 
 
-### [DN-0887] 技術士メリットの X 投稿シリーズ 8 本（114-pe-merit-series）の日時を決めて予約する
-タグ: [領域:SNS] [時期:2026-12] [種類:制作] [起票:2026-10-27] [待ち:承認] [再開:運営者が8本の日時を決めてapprove-x-planを実行したとき（確認 2027-01-07）]
-
-**起点**: 2026-10-27、技術士保有者の「受験・取得のメリット」の声を一般化して、X の投稿シリーズの下書き 8 本を作った（`content/sns/x/draft/114-pe-merit-series/tweets.md`・commit ee1efcce2）。切り口分割 6 本（結論・理由・体験・反論・数字・ハウツー）と補足 2 本（共感フック・キャリア）。文字数は 8 本とも 280 以内、URL は結論とハウツーの 2 本だけ（`check-x-length`・`check-sns-urls` 済み）。投稿日時と `status.json` はまだ無い。
-
-**やること**:
-1. 投稿日時を決める（技術士の筆記合格発表・口頭試験の時期と重ねるか。x-post-policy.md §11.2.1 の時間帯スロット・1 日 3 本・60 分以上の間隔）
-2. `x-post-qa` で 5 軸の採点と §11 の凍結回避の確認を通す
-3. `npm run x-schedule-guard -- --queue` を緑にしてから予約する。予約は新しい流れで行う（2026-11-21・下書きの `status.json` は無い）: `npm run registry -- import-x --folder <フォルダ> --commit` → 月次計画（`content/sns/x/campaigns/`）に date・time・slot・frame → 運営者が `npm run registry -- approve-x-plan --plan <月次計画> --expect <digest>` → `publish-x` → `x-sync-status` → 日時を過ぎたら `npm run registry -- reconcile-x --commit`
-4. 投稿後は `npm run x-own-metrics` で反応を見る。建設部門の投稿は過去の中央値が 0 なので、総監・一次のタグとの比較も見る
-
-**完了条件**: 8 本が予約か投稿され、コンテンツ台帳に記録されている。
 
 
 ### [DN-0879] 過去問の解説から、正誤の根拠になる共通仕様書の章へ結ぶ（公式正答なしの年度から）
@@ -1817,20 +1805,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 **追記（週次レビュー（2026-12-14〜2026-12-20））**: Muse #2012・#2019・#2020: 申込締切→学習計画→直前→速報→次の資格の 5〜7 通のステップ配信の原稿。配信の設定の後に着手する。A8 の案件はメールで配信しない。
 
 
-### [DN-0629] コンテンツ台帳の残り: 固定投稿3件とXの状態ファイルの写し、Drive旧日付表紙を整理する
-タグ: [領域:SNS] [時期:2026-12] [種類:改善] [起票:2026-10-10] [待ち:承認] [再開:運営者がInstagramの運用を再開し、経路の差し替えを了承したとき（確認 2027-01-15）]
-
-**起点**: 2026-10-10、コンテンツ台帳 P5〜P7 を締めたときに残ったもの。IG・X の公開状態は `content/registry` が正本。Instagram の旧パックとその状態ファイルは 2026-11-01 に撤去し、現行固定投稿3件の `status.json` だけが写しとして残る。X の旧状態ファイルと、Drive の旧日付フォルダの採用表紙は別途整理する。
-**やること**:
-1. 固定投稿3件とXの `status.json`・`posted.json` を読む残りのコード（`rg "status\.json|posted\.json" scripts tools`）を台帳の入口へ差し替え、写しを削除する。`information-architecture.json` の denyPatterns と RESTRUCTURED_PATHS で復活を止める
-2. Drive の旧日付フォルダは参照 0 を `rg` で確かめ、運営者の了承を得てからマウント上でゴミ箱へ移す
-**完了条件**: `find content/sns -name status.json -o -name posted.json` が 0 件。check-information-architecture・check-content-registry・test が緑。Drive に日付フォルダの採用カバーが残らない。
-
-**進み（2026-11-21・DN-0612 P7）**: X の分は済んだ。下書きの `status.json` は全部消え（PR #1695・#1697）、読み手は台帳の入口（`loadXPosts`）へ切り替わった。残りは Instagram の固定投稿 3 件の `status.json`（`content/sns/instagram/profile-pinned/{pe-first-stage-route,start-guide,concrete-route}/`）と、Drive の旧日付フォルダの採用表紙。
-
-**進み（2026-11-24）**: 残る写しは Instagram の固定投稿 3 件の status.json（content/sns/instagram/profile-pinned/{pe-first-stage-route,start-guide,concrete-route}/）。status.json・posted.json を読むコードは scripts と tools に 20 本以上あり（ig-graph-publish・ig-status・verify-ig-status・fetch-ig-insights・prepare/publish/prune-instagram-video-pack-reels ほか）、Instagram の読み手を台帳の入口へ差し替える作業は一日では済まない。Instagram は SNS の保留中（2026-10-17〜）で投稿の経路が動いていないので、差し替えは再開の判断と合わせて行う。Drive の旧日付フォルダは運営者の了承待ちのまま。
-
-**進み（2026-12-08・運営者の判断）**: Drive の旧日付フォルダ（制作物/動画レンダー/採用カバー/ の 2026-09-09 の表紙 346 枚・ロゴ 1・空フォルダ 2・動画の zip 3）をゴミ箱へ移した（今の置き場に同じ sha の画像は無く、台帳からは legacyPaths でしか指されていなかった。30 日は Drive のゴミ箱から戻せる）。Drive 台帳から 347 行を外した。残りは Instagram の固定投稿 3 件の status.json と読み手の差し替え（SNS の保留の解除と合わせて行う）。
 
 
 ### [DN-0628] iOS 択一アプリ（土木施工管理技士 1級＋2級と、技術士アプリへの総監追加）を App Store で公開する
@@ -1955,14 +1929,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-0418] 被リンク獲得の声かけ（アウトリーチ）を始める
-タグ: [SNS・マーケ] [領域:SNS] [時期:2026-11..2027-01] [種類:改善] [起票:2026-09-27] [待ち:承認] [再開:運営者が依頼文の署名を埋めて送信先を了承したとき（確認 2027-01-07）]
-
-**起点**: 2026-09-27 の点検で、戦略文書 `docs/marketing/03_被リンク獲得アウトリーチ.md` があるのに backlog に対応カードが 0 件だった。GSC 戦略転換（2026-04）で「内部施策打切→独自データ＋被リンク」と決めた柱のうち、被リンク側が止まっている。
-
-**やること**: 候補 10 件と上位 5 件の依頼文の下書きは 2026-09-30 に文書へ追記済み（「1 巡目 候補と下書き」節）。運営者が署名を埋め、各サイトの問い合わせ規約を確かめてから 1 件ずつ送り、送信記録表へ記録する（一斉送信しない・競合性のある先は相互リンク要請に見えない文面を保つ）。得た被リンクは GSC のリンクレポートで追う。
-
-**完了条件**: 1 巡目の送信を終え、反応と獲得リンク数を文書へ記録したら、このカードを削除する（続けるなら次の巡を再起票）。
 
 
 
@@ -2209,13 +2175,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-1378] 依存性逆転の差を詰める: 外部サービス（note API・R2）を差し替える口を作る
-タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-03]
-
-要約: note API と記事取得の R2 を引数で差し替えられるようにし、取得失敗をテストで再現できるようにする。
-起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。成熟度は「外部依存の差し替え可能性」が 1（注入できるのは Instagram だけ）。
-やること: (1) `scripts/lib/note-api.mjs` の取得関数に `requestJson`・`sleep` の任意引数を足し、既定は今の curl の実装にする。偽の応答で状態分類とページ途中の失敗を確かめる。(2) `src/lib/docs.ts` の本文の取得を `readPost(relativePath)` として注入できるようにし、ローカルと R2 に分かれた公開判定を 1 関数にまとめる。
-完了条件: どちらもネットワークなしのテストで、取得失敗・非公開・欠落の扱いを確かめられる。
 
 
 ### [DN-1377] 依存性逆転の差を詰める: 管理画面と CLI の分離・共有ライブラリから CLI への逆依存
@@ -2227,31 +2186,10 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 完了条件: (1) 管理画面の note の 2 画面が子プロセスを起こさない（コードで確認）。(2) `scripts/lib` から `scripts/build` への import が 1 本減り、`npm run check-architecture` が通る。
 
 
-### [DN-1376] DDD の差を詰める: note の価格モデルと GA4 の腐敗防止層
-タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
-
-要約: 表示文に埋まった note の価格を 1 つの変換関数で金額にし、GA4 の応答を入口で検証する。
-起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。
-やること: (1) 価格の解析器 3 つ（`product-registry.mjs:374` の yenOf・`note-single-price.mjs:15` の priceNum・`product-note-derive.mjs:103` の listingPrices）を共通の変換関数に寄せ、受理条件と失敗の返し方をそろえる（工事数の解析は分ける）。(2) `scripts/lib/growth-pack.mjs` の foldLanding・foldEvents の入口で必須列・期間値・数値を検証し、不正は取得失敗（ok:false）として返す。
-完了条件: (1) 既存の価格表記をすべて同じ金額に変換するテスト。(2) 正当な 0 と欠測を区別するテスト。
 
 
-### [DN-1375] DDD の差を詰める: 商品カタログと売上の境界（生成物への逆流・資格の二系統・ココナラ帰属）
-タグ: [領域:管理] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
-
-要約: 売上が生成物を読む逆流と、資格・試験区分の決め方の二系統を解消する。
-起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。
-やること: (1) `scripts/lib/sales-mapping.mjs:8,35` の 3 関数（note-magazines.ts を正規表現で読む）を `scripts/lib/note-catalog.mjs` の読み込みに置き換え、note-sales-fetch・check-sales-mapping の入力を正本にそろえる。(2) 正本の qualification・stage と product-lineup の規則の分類結果を照合する関数を足し、商品の検査に組み込む（`product-lineup.mjs:42,115`・`src/lib/note-product-classification.ts:19`）。(3) ココナラ受注の資格帰属を共通関数 1 つにし、`business-direction.mjs:445-449` と `sales-by-qualification.mjs:53` から呼ぶ。
-完了条件: (1) は note-magazines.ts を読む正規表現が sales-mapping から消える（grep）。(2) は不一致があれば検査が止める。(3) は両集計の資格別合計が一致するテスト。
 
 
-### [DN-1374] アトミックデザインの差を詰める: 表示部品から取得と判定を外し、原子層の organisms を移す
-タグ: [領域:サイト] [時期:2027-01..2027-03] [種類:改善] [起票:2026-12-02]
-
-要約: 原子層・分子層の部品から外部取得と業務判定を外し、ui に混ざった organisms の移動を 1 部品から始める。
-起点: 2026-12-02 の設計監査（/code-audit --lens design。報告書 docs/reviews/2026-12-02-code-design-audit.md）。理想形との差のうち、裏取りで確かめたもの。作り直しはしない。成熟度は「ディレクトリから層が読める」が 1（ui 88 ファイルに organisms が混在し、データを直接読む ui 部品が 9 個）。
-やること: (1) LinkCard（`src/components/ui/LinkCard/LinkCard.tsx:25`）を表示だけの部品と取得のラッパーに分け、表示情報が props で揃えば取得しない。(2) 管理画面の Freshness（`tools/admin-app/src/components/ui.tsx:20-40`）の鮮度判定を lib へ出し、描画は StatusBadge に寄せる。(3) AffiliateSlot を `src/components/ads` へ移し、import を更新する。
-完了条件: 3 つが別々の commit で入り、既存テストと `npm run check-architecture` が通る。次回の設計監査で atomic の項目 2・4 の成熟度を比べる。
 
 
 
@@ -2450,16 +2388,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **完了条件**: 比べた結果を 06 §11 に1段落で残し、`single-topic-zukai` を active か rejected にする。active なら公開済みパックの作り直しの順番を決める。
 
-### [DN-0474] 総監H24の模範論文3本を再レビューし、H21〜H27の21本を有料note向けに整理する
-タグ: [コンテンツ品質] [領域:商品] [時期:2027-01] [種類:改善] [起票:2026-09-30]
-
-**起点**: 2026-09-30 に H21〜H27 の 21 本を作成・3ペルソナレビュー反映まで済ませた（公開状態とレビュー状態の真実源は各記事の frontmatter）。H21〜H23 の 9 本は 2026-10-01 の再レビューで総合 8.0（自己採点・境界値）。H24 の 3 本は反映後の再レビューをしていない。レビュー記録は `.claude/state/pe-essay-review/h2*-essay-*.md`。
-
-**やること**: (1) H24 の 3 本を `/pe-essay-cycle review` で再レビューし、8.0 未満は指摘を反映して再採点する。照合できていない年次数値はレビュー記録から拾って WebSearch で照合する。(2) 12/8の判断に従い有料note向けに整理する。
-
-**完了条件**　H24の3本が再レビューで8.0以上となり、21本を旧年度の有料セットとして台帳に登録する。
-
-**判断（2026-12-08・運営者）**: H21〜H27 の 21 本は note の有料に回す（サイトで無料公開はしない）。H24 の 3 本の再レビュー（8.0 以上）を済ませてから、旧年度のセットとして note の商品の正本（config/products.json）に足し、価格は 03_収益化戦略.md の「note の価格の段」で決める。
 
 
 ### [DN-0472] 技術士として独立する現実のガイドを書く（独立・開業の検索表示が出てから）
@@ -2618,12 +2546,6 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
 
 **追記（週次レビュー（2026-12-14〜2026-12-20））**: Muse #2006・#2021: KDP の優先順（1級土木 二次の経験記述・建設部門の論文の型・コンクリート技士の分野別）と、巻末の導線・入口の本の案。価格は ¥1,650 以下の再編の方針のまま、比較の材料にだけ使う。
 
-### [DN-1247] ココナラブログの新規執筆を再開するか決める
-タグ: [領域:商品] [時期:2027-07] [種類:意思決定] [起票:2026-11-18]
-
-- 起点: 2026-11-18 にココナラブログの新規執筆を止め、`coconala-blog-writer`・`coconala-blog-qa` を退役した（10/16〜11/14 の 30 日で公開 15 本の閲覧は計 181 回・同期間の注文 0 件・ブログ経由の注文は画面に出ず測れない）。公開済み 15 本は残す
-- やること: 1級土木の本試験の前に、`data/coconala/analytics.json` のブログ閲覧と出品の閲覧・注文を見て、新規執筆を再開するかを運営者が決める。再開するなら 2 体を git の履歴から戻す（agents-registry.md の退役表）
-- 完了条件: 判断（再開／停止を続ける／公開済み記事も下げる）と理由を `content/coconala/blog/README.md` に 1 行書いた
 
 
 ### [DN-1062] 2027 年に AI で効率化した技術士論文の添削を出すかを、集客・入口の添削・作業時間の 3 条件で決める
