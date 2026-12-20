@@ -1063,6 +1063,71 @@
         "note": "旧POPでヘルメット正面に印字なし。doboku-note 入りの原本に更新し再審査するまで参照専用。",
         "reviewedAt": "2026-12-20"
       }
+    },
+    {
+      "slug": "material-front",
+      "file": "_source/material-front.png",
+      "label": "教材案内・正面の胸像",
+      "category": "expression",
+      "beats": [
+        "hook",
+        "cta"
+      ],
+      "verified": true,
+      "framing": {
+        "source": {
+          "width": 1122,
+          "height": 1402,
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "reviewedAt": "2026-12-20",
+        "variants": {
+          "full": {
+            "box": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "note": "正面の胸像。ヘルメット全体と上胸部を残す。"
+          },
+          "waist": {
+            "box": null,
+            "note": "胸像のため腰上不可。"
+          },
+          "bust": {
+            "box": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "note": "正面の胸像。ヘルメット全体と上胸部を残す。"
+          }
+        }
+      },
+      "composition": {
+        "uses": [
+          "study",
+          "explanation"
+        ],
+        "facing": "front",
+        "gestureDirection": "none",
+        "placements": [
+          "right",
+          "center"
+        ],
+        "crops": [
+          "bust"
+        ],
+        "note": "資格名と教材名の右側。ヘルメットと顔に文字を重ねない。",
+        "reviewedAt": "2026-12-20"
+      },
+      "quality": {
+        "status": "ready",
+        "note": "透過原本を確認。白ヘルメットに紺色のdoboku-note。",
+        "reviewedAt": "2026-12-20"
+      }
     }
   ],
   "sourceGrids": [
