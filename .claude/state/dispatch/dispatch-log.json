@@ -17397,6 +17397,60 @@
         "ref": "check-sitemap-conflicts"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1470",
+      "at": "2026-12-20",
+      "task": "AdSense の自動広告が全ページのヘッダーの中に入り、本文を約300px押し下げる（CLS 0.21）",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の承認で AdSense を操作した",
+      "verification": null,
+      "commit": "cbd7f67dee17",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1470",
+      "at": "2026-12-20",
+      "task": "AdSense の自動広告が全ページのヘッダーの中に入り、本文を約300px押し下げる（CLS 0.21）",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 設定の確認を済ませ、実ユーザーの値の回復を待つ",
+      "verification": null,
+      "commit": "cbd7f67dee17",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "高"
+    },
+    {
+      "id": "DN-1470",
+      "at": "2026-12-20",
+      "task": "AdSense の自動広告が全ページのヘッダーの中に入り、本文を約300px押し下げる（CLS 0.21）",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 運営者の承認で、自動広告のテスト「下部アンカーあり vs なし（12/19 開始・表示 0）」をオリジナルで終了した。除外エリアはヘッダーの上と下に 3 か所が既に設定済みで、/search と総監の資格ページでもプレビューで除外済みと表示。本番を幅 1350px で開くと header 73px・header 内の広告 0",
+      "verification": null,
+      "commit": "cbd7f67dee17",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2027-01-17 に psi-audit の field（PC の CLS の 75 パーセンタイル 0.1 以下）を確かめる。下がらなければ右の欄の追従と A8 のバナーを調べる"
+      }
     }
   ]
 }
