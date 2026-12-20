@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="初回は12年で管理値に達し、以後18年ごとに補修する仮想例。45年間で12年目と30年目が対象、48年目は期間外">
+  <rect width="400" height="500" fill="#fff"/>
+  <g font-family="sans-serif" fill="#222">
+    <text x="20" y="31" font-size="18" font-weight="bold">補修のたびに経過年数を数え直す</text>
+    <text x="20" y="58" font-size="13" fill="#555">演習条件　初回まで12年、次からは18年</text>
+    <rect x="45" y="88" width="288" height="192" fill="#e8f0fe"/>
+    <rect x="333" y="88" width="45" height="192" fill="#f5f5f5"/>
+    <path d="M45 87V280H379" stroke="#555" fill="none" stroke-width="1.5"/>
+    <text x="50" y="108" font-size="13">劣化指標</text>
+    <path d="M45 145H378" stroke="#b22234" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="154" y="135" fill="#b22234" font-size="14" font-weight="bold">管理値（一定）</text>
+    <path d="M45 263L122 145V263L237 145V263L352 145" fill="none" stroke="#2e6da4" stroke-width="3"/>
+    <path d="M333 88V283" stroke="#555" stroke-dasharray="3 3"/>
+    <g fill="#2e6da4"><circle cx="122" cy="145" r="5"/><circle cx="237" cy="145" r="5"/></g>
+    <circle cx="352" cy="145" r="5" fill="#fff" stroke="#555" stroke-width="2"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="45" y="300">0</text><text x="122" y="300">12</text><text x="237" y="300">30</text>
+      <text x="326" y="300">45</text><text x="360" y="300">48</text>
+      <text x="204" y="325">供用開始からの年数（年）</text>
+    </g>
+    <rect x="20" y="349" width="360" height="65" rx="7" fill="#d0e8d0"/>
+    <text x="36" y="375" font-size="15" font-weight="bold" fill="#1a3a5c">45年目までに補修するのは2回</text>
+    <text x="36" y="398" font-size="14">12年目と30年目。48年目は期間外。</text>
+    <text x="20" y="447" font-size="13" fill="#555">縦の線は補修による指標の回復を表す。</text>
+    <text x="20" y="471" font-size="13" fill="#555">この例では毎回、同じ水準まで回復すると仮定した。</text>
+  </g>
+</svg>
