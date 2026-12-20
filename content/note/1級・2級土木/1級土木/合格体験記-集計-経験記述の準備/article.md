@@ -17,7 +17,7 @@ cover:
   hiSuffix: "7人"
   benefit: "1つの工事を組み替える準備"
   badge: false
-  pop: cover-pop.e2537862.png
+  pop: cover-pop.fff319ce.png
 ---
 
 # 【1級土木施工管理技士】合格の決め手で最多は「経験記述の準備」｜公務員24人の合格体験記を集計
