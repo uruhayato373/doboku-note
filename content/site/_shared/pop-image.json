@@ -3071,34 +3071,42 @@
       },
       "copy": {
         "qualification": "1級土木",
-        "title": "学習教材",
-        "button": "教材の内容を見る"
+        "title": "学習教材"
       },
       "references": [
         {
-          "path": "content/coconala/assets/pop-20260927/thumb-tensaku-set.png",
-          "sha256": "ad9f644b36ac32b383624b1fbcc21f966f7e79516036d00bbe702b200d21c6e6"
+          "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v1.webp",
+          "sha256": "7a9f45246c9d65cd2ea3ab433819346a46929f05526b409f1c5b49bc5bccf1ca"
         },
         {
-          "path": "content/site/pe-first-stage/_shared/img/cta-pdf-body.webp",
-          "sha256": "d17bf0108e2f7c17c570c0d12c91d0595318467a4df52d9e36db28c7472e94cc"
+          "path": "content/sns/_assets/character/icons/pointing-400.png",
+          "sha256": "775c755a60728b601649aa70169e0718d42304980644e3725063a022f0c4fd68"
         }
       ],
-      "prompt": "Generate ONE complete finished raster website CTA banner, exactly 6:5 landscape, 1200×1000 or equivalent. Reference 1 is the approved Japanese teacher identity: preserve face, hair, black glasses, light beard, white plain helmet, navy work clothes and yellow safety vest. Reference 2 supplies the approved disciplined website composition, flat color panels, no scenery. Replace ALL reference wording. Use solid #1e73c8 dark qualification color on left 65%, white on right 35%, small yellow accent; no decorative textures. Exact text ONLY: qualification label 「1級土木」, large bold headline 「学習教材」, bottom dark evergreen #065F46 flat button with white bold 「教材の内容を見る」 and white arrow. The qualification label must be readable and proportionate, wrap a long label into two lines if necessary, preserving exact spelling. Headline and qualification hierarchy large and legible at 300px width. SAME mature Japanese male teacher on right, friendly holding plain study sheets with abstract gray lines, red pen pointing at them; no sample writing. At least 5% safe margins, no overlapping/cut letters or face. Do NOT copy reference content, prices, counts, year, author claims, brand, URL, logos or extra text. This is a shared artwork family; actual individual product name, year/subject coverage and price will appear as separate site caption, never invent them in the image. Return the entire actual raster to display as-is, not a browser/mockup, no HTML reconstruction. Preserve aspect ratio; no stretched or cropped poster.",
+      "prompt": "Improve the first attached website thumbnail. Produce one finished rectangular 6:5 landscape Japanese study guide tile, 1200x1000. Reference 2 is the approved exact teacher and helmet marking. Preserve this specific adult teacher's face, black glasses, friendly smile, subtle beard, navy shirt and tie and yellow-white reflective vest. A much larger close-up portrait bust on the right, facing directly forward, with entire centered helmet and brim in shot. The helmet must show the exact bold navy lowercase wordmark \"doboku-note\" set wide across its white front, with two short navy parallel stripes at either side like reference 2. Large legible lettering. Head including helmet fills ~80% canvas height and almost half canvas width. No hands, papers or pen. Right white backdrop. Keep first reference's crisp royal-blue left field, with single jaunty yellow diagonal dividing line behind shoulder. Remove the green button, arrows and fine print completely. Only two Japanese text lines stacked center-left like example, optically balanced at mid-height, tightly typeset extra heavy Japanese Gothic, big for mobile, with a little breathing space: bright yellow \"1級土木\" above pure white \"学習教材\". Both lines fully inside blue field and equal visual width, huge bold condensed type, nearly touching the left edge with 4% safe margin. Strictly no other lettering except the helmet wordmark doboku-note. No scenery, rounded corners, borders, mockup, frame or margins.",
       "original": {
-        "filename": "exec-ddf94868-6c21-4460-845c-76d66eef021d.png",
-        "sha256": "387da36c30e6b85bafe68be1f1fe8053c50d2abc310fd76751846a65787e9054"
+        "filename": "exec-ca8e44e1-e81f-45a2-b17c-b3be71d90143.png",
+        "sha256": "aa69c0f88d7d3e0ff2d176c0420f4cd4733b2fea8d0eaa7b82ca077a0620c452"
       },
       "output": {
-        "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v1.webp",
-        "url": "https://storage.doboku-note.com/posts/civil-construction-1/_shared/img/cta-tile-tile-v1.webp?v=7a9f45246c9d",
-        "sha256": "7a9f45246c9d65cd2ea3ab433819346a46929f05526b409f1c5b49bc5bccf1ca",
-        "bytes": 120194,
+        "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+        "url": "https://storage.doboku-note.com/posts/civil-construction-1/_shared/img/cta-tile-tile-v2.webp?v=7e3a320c040d",
+        "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d",
+        "bytes": 123892,
         "quality": 85
       },
       "review": {
-        "date": "2026-10-03",
-        "result": "原寸と幅300pxで、コピー一致・判読・文字切れなし・先生の同一性を確認"
+        "date": "2026-12-20",
+        "result": "原寸と幅360pxで「1級土木」「学習教材」と先生の顔、白ヘルメット正面の紺色の doboku-note を照合。画像内のボタンを削除。",
+        "helmetBox": [
+          848,
+          185,
+          411,
+          110
+        ]
+      },
+      "publication": {
+        "status": "preview"
       }
     },
     "civil-construction-2": {

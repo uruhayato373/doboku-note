@@ -40,7 +40,7 @@ npm run note-character-covers -- --filter 工程管理
 2026-12-03 に運営者が note の表紙を Codex に統一すると決めた。新しく公開する記事から Codex で文字まで描いた POP 画像にし、公開済みの記事は売上・閲覧の多い順に差し替える（一度に全件は作り直さない）。作り方は `npm run note-pop-cover`（[CLI](../../../scripts/note/note-pop-cover.mjs)）の 2 段:
 
 1. `npm run note-pop-cover -- --article <記事のパスの一部>` … 原稿の `cover:` の文言（下の「文言」と同じ欄。左下の帯だけ任意の `badge` で変えられる・既定は「<肩書>が解説」・`badge: false` で帯を描かない。場面と姿勢は任意の `scene`・`pose`）から指示を組み、候補と確認用の画像を `.tmp/note-pop/` に出す。価格・合格の保証の語、24 字を超える文字、主見出しの欠けは Codex を呼ぶ前に止まる。1280:670 から 2% を超えて外れた候補は採用できない（Codex は 1724×912 のように少しずれて返すので、2% 以内は描画のときにはみ出した側だけを中央で削る。文字と顔は上下 4%・左右 5% の内側に描かせている）
-2. 描く文字を 1 文字ずつ照合して（人か `ai-image-fidelity-auditor`）、`--adopt <記事> --candidate <png> --review "<確かめたこと>"` で採用する。画像は記事の `img/cover-pop.<sha8>.png`（Git 管理外・Drive vault の `note-article-cover-pop`）に置き、`cover.pop` にファイル名を、制作記録を記事のフォルダの `pop-image.json` に書く
+2. 描く文字を 1 文字ずつ照合して（人か `ai-image-fidelity-auditor`）、`--adopt <記事> --candidate <png> --helmet-box x,y,幅,高さ --review "<確かめたこと>"` で採用する。画像は記事の `img/cover-pop.<sha8>.png`（Git 管理外・Drive vault の `note-article-cover-pop`）に置き、`cover.pop` にファイル名を、制作記録を記事のフォルダの `pop-image.json` に書く
 
 `cover.pop` のある記事は、上の表のどの入口も V5 の組版ではなくこの画像を 1280×670 にして使う（手元に無ければ Drive vault から読む）。`cover.pop` は入力ハッシュに入るので、採用・差し替えのあとの土曜の同期で note のカバーが登録し直される。指示文の部品は `config/image-generation.json` の `formats.note`・`prompts.notePop`（参照画像は承認済みのココナラ POP）。`cover.pop` の無い記事とマガジンは、これまでどおり V5 で描く。
 
