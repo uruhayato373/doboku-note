@@ -1003,8 +1003,9 @@ function resolvePlacementRaw(
   if (/^concrete-engineer-guide-(overview|study-plan)$/.test(slug)) {
     return { top: slot('ce-marugoto-pack', slug, 'top'), inline: [] };
   }
+  //   2026-12-20（DN-1492）: 直前パックは令和8年度の試験日までの教材。翌日からは概要・学習計画と同じ年度に依らない全部パックへ。
   if (/^concrete-engineer-guide-(books|difference-chief|eligibility-2026)$/.test(slug)) {
-    return { top: slot('ce-chokuzen-pack', slug, 'top'), inline: [] };
+    return { top: slot(isAfterExamDay('concrete-engineer', 'exam') ? 'ce-marugoto-pack' : 'ce-chokuzen-pack', slug, 'top'), inline: [] };
   }
   // 解答速報（令和8年度・DN-1111）: 試験前は直前パック、試験の翌日からは年度に依存しない暗記ノート
   //   （自己採点のあと、来年に向けて復習する読者を受ける。技術士一次の解答速報と同じ切り替え）。

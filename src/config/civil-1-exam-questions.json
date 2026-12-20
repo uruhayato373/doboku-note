@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:57:36Z",
+  "generatedAt": "2026-12-20T08:36:01Z",
   "exam": "civil-1",
   "years": [
     {
@@ -42792,7 +42792,7 @@
           "id": "h29-b-27",
           "no": 27,
           "part": "B",
-          "body": "品質管理に使用される下図のようなヒストグラム及びx&#x0305;-R管理図に関する次の記述のうち，適当でないものはどれか。",
+          "body": "品質管理に使用される下図のようなヒストグラム及びx&#x0305;-R管理図に関する次の記述のうち，適当でないものはどれか。\n\n<img src=\"/posts/civil-construction-1/primary-h29-b/img/h29-b-fig-27.svg\" alt=\"ヒストグラム（5本の棒、中央が最も高い）と x̄ 管理図・R 管理図（CL・UCL・LCL）\" width={640} height={770} />",
           "options": [
             {
               "num": 1,
@@ -42835,8 +42835,8 @@
               "correct": false
             }
           ],
-          "igEligible": true,
-          "packEligible": true
+          "igEligible": false,
+          "packEligible": false
         },
         {
           "id": "h29-b-28",

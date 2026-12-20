@@ -288,6 +288,17 @@ test('技士の速報は試験翌日から冒頭を空け、復習教材を末�
   assert.equal(placement.end?.magazineId, 'ce-anki-note');
 });
 
+test('技士の書籍・主任技士との違い・受験資格のガイドは試験日まで直前パック、翌日から全部パック（DN-1492）', async () => {
+  const { resolvePlacement } = await loadPlacement();
+  const exam = calendar.exams['concrete-engineer'].events.exam.date;
+  const slugs = ['concrete-engineer-guide-books', 'concrete-engineer-guide-difference-chief', 'concrete-engineer-guide-eligibility-2026'];
+  for (const slug of slugs) {
+    assert.equal(topIdAt(resolvePlacement, slug, 'guide', jst(exam, '23:59:59')), 'ce-chokuzen-pack', slug);
+    assert.equal(topIdAt(resolvePlacement, slug, 'guide', jst(shiftDays(exam, 1), '00:00:00')), 'ce-marugoto-pack', slug);
+  }
+  assert.equal(slugs.length, 3);
+});
+
 test('建設部門の出題テーマは本文の科目別教材を使い、総監の精読ガイドを重ねない', async () => {
   const { resolvePlacement } = await loadPlacement();
   for (const subject of ['road', 'required', 'river-coast']) {
