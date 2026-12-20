@@ -16361,6 +16361,26 @@
       "verification": null,
       "commit": "f3fe4d26fad2",
       "reopenWhen": "運営者が afb の利用を再開すると決めたとき"
+    },
+    {
+      "id": "DN-1465",
+      "at": "2026-12-20",
+      "task": "ココナラの受注検査が古い取得データで返信期限切れと誤判定し、伴走台帳のコミットを止める",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "69d5d396",
+      "outcome": "done",
+      "note": "558b2005b（PR #1968）で取得時刻を判定に渡し、取得が期限より前なら警告にした。12/17 分の buyers.json は 12a1633fa でコミット済み。運営者の了承でこのセッションが閉じた",
+      "verification": "node --test tests/coconala-guards.test.mjs と npm run check-coconala-orders が合格（2026-12-20）",
+      "commit": "a4af24482b8d",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/coconala-guards.test.mjs"
+      },
+      "plan": null
     }
   ]
 }

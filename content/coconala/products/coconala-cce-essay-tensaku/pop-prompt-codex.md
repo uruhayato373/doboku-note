@@ -9,7 +9,7 @@ doboku-note（/Users/minamidaisuke/doboku-note）で、ココナラ「コンク�
 参照画像（添付して編集ベースにする）: Drive `マイドライブ/doboku-note/制作物/ココナラ/pop-20260927/` の `thumb-cce-essay-pdf.png`（主任技士＝紫・1448×1086）と `thumb-tensaku-set.png`（添削の構図）。過去の生成プロンプトは同フォルダ `generation-manifest.json`（key: cce-essay-pdf / 2kyu-tensaku-3theme）。
 
 ```text
-Edit the reference into a matching thumbnail for a DIFFERENT product in the same Coconala storefront. Same 4:3 dimensions (1448×1086), same large bold tightly-packed POP type style, same friendly original male engineer with plain white helmet, glasses, navy workwear and red pen on the right, same big yellow credential band. No logo, no price. This must look like the same design series.
+Edit the reference into a matching thumbnail for a DIFFERENT product in the same Coconala storefront. Same 4:3 dimensions (1448×1086), same large bold tightly-packed POP type style, same friendly original male engineer with a white helmet marked exactly "doboku-note" in bold navy lowercase on the front, glasses, navy workwear and red pen on the right, same big yellow credential band. Keep this helmet lettering even if the reference differs. No other branding or price. This must look like the same design series.
 Replace ALL original text, verbatim, with these product-specific texts:
 Top band (very large, 2 clear lines): "コンクリート" plus "主任技士".
 Main title left two lines: "小論文" and "添削" (second line in vivid red, huge; adapt font to fit, don't overlap character).

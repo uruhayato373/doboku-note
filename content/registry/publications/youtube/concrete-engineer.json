@@ -160,7 +160,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-wc-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-wc-1",
       "relatedTo": "concrete-engineer/ce-haigou-kakunin-jun/youtube.longform",
       "idException": "imported-before-cutover",
@@ -212,13 +212,14 @@
       "platform": {
         "id": "jxJtQFCTGSM",
         "url": "https://www.youtube.com/watch?v=jxJtQFCTGSM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-wc-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-20T02:22:29.844Z"
         },
         "relatedVideoId": "xASuNnTD_1A",
-        "desiredRelatedVideoId": "xASuNnTD_1A"
+        "desiredRelatedVideoId": "xASuNnTD_1A",
+        "publishedAt": "2026-12-19T22:30:14.000Z"
       },
       "thumbnail": {
         "status": "set",

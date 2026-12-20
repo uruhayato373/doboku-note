@@ -248,6 +248,7 @@ const CodeRatchetBaseline = z
 
 /** .claude/config/ のファイル名 → 型。ここに無い JSON は check-agent-config が止める */
 export const AGENT_CONFIG_SCHEMAS = {
+  'helmet-baseline.json': z.object({ _doc: text, files: z.record(text, z.string().regex(/^[0-9a-f]{64}$/)) }).strict(),
   'admin-ui-debt-baseline.json': AdminUiDebtBaseline,
   'agent-shape-baseline.json': AgentShapeBaseline,
   'backlog-vocab-baseline.json': BacklogVocabBaseline,

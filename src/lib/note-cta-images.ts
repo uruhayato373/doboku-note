@@ -9,12 +9,19 @@ interface ImageVariant {
   output: { url: string };
 }
 
+// dev は /posts/ のローカル配信を使い、R2 公開前の差し替えも実寸で確認する。
+function imageSrc({ output }: ImageVariant) {
+  if (process.env.NODE_ENV !== 'development') return output.url;
+  const url = new URL(output.url);
+  return url.pathname + url.search;
+}
+
 /** 単品note記事はMDXの題名を保ち、明示した教材分類の画像を共用する。 */
 export function noteCtaFamilyImage(family: string) {
   const entry = (sharedImages.families as Record<string, { qualification: string; body: ImageVariant }>)[family];
   if (!entry?.body) return undefined;
   const variant = entry.body;
-  return { src: variant.output.url, width: variant.format.width, height: variant.format.height,
+  return { src: imageSrc(variant), width: variant.format.width, height: variant.format.height,
     alt: `${qualificationShortLabel(entry.qualification)}の学習教材` };
 }
 
@@ -22,7 +29,7 @@ export function noteCtaFamilyImage(family: string) {
 export function noteCtaQualificationTile(qualification: string) {
   const variant = (sharedImages.tiles as Record<string, ImageVariant>)[qualification];
   if (!variant) return undefined;
-  return { src: variant.output.url, width: variant.format.width, height: variant.format.height,
+  return { src: imageSrc(variant), width: variant.format.width, height: variant.format.height,
     alt: `${qualificationShortLabel(qualification)}の学習教材` };
 }
 
@@ -46,7 +53,7 @@ export function noteCtaImage(id: string, format: 'body' | 'tile' = 'body', surfa
     : families[classification.family]?.body;
   if (!variant) return undefined;
   return {
-    src: variant.output.url,
+    src: imageSrc(variant),
     width: variant.format.width,
     height: variant.format.height,
     alt: `${product.title}。${product.shortDescription || product.description} 教材の内容を見る（note）`,
