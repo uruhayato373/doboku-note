@@ -17485,6 +17485,58 @@
       "commit": "aef6fba8e59a",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-20",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の承認で X ともくじを直した",
+      "verification": null,
+      "commit": "54614ac34329",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-20",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の承認で着手",
+      "verification": null,
+      "commit": "54614ac34329",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-0875",
+      "at": "2026-12-20",
+      "task": "コンクリートの試験後に、ココナラと X に残った直前期の文言を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "旧単発の期限の削除は再開のときに、診断 4484121 と同じ必須4項目を入れて行う",
+      "verification": "2026-12-20 X の固定ポスト（10/26 の直前パック）を外し、プロフィールに固定の表示が無いことを確認。資格もくじ nd59f471c9214 を note-update-body --commit で取り直し（API 検証 OK）、公開 API の本文に「11月29日実施」0 件・マガジン3本の埋め込みは残っている。旧単発 4425046 は休止のまま",
+      "commit": "54614ac34329",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
