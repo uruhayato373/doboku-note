@@ -45,6 +45,7 @@ import { guardBrowserLaunch, LaunchGuardError } from '../lib/playwright-launch.m
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { commitAndPush, onBranch, pushToDevelop } from '../lib/routine-commit.mjs';
 import { commitStageRecords } from '../lib/weekly-collect-commit.mjs';
+import { DOC_META_INDEX_BUILDER } from '../lib/doc-meta-index.mjs';
 import { WEEKLY_REVIEW_LOG } from '../lib/review-automation.mjs';
 import { heldNotice, settleStaleBrowsers } from '../lib/stale-browser.mjs';
 import { buildStages, commandFailureReason, judgeRuns, labelFailureReason, previousMonth, resumePlan, runPassed, stageStatus, verifyFailureReason } from '../lib/weekly-collect-plan.mjs';
@@ -339,7 +340,11 @@ async function main() {
   console.log(`${TAG} 段 ${selected.length} 本: ${selected.map((s) => s.id).join(' → ')}`);
 
   const problems = [];
-  const addPaths = [ADD_PATHS, ...new Set(selected.flatMap((s) => s.addPaths ?? []))].join(',');
+  // 記事の索引（git 管理外）は無いときしか作られず、使い回した worktree では古いまま残る。古いと pre-commit の
+  // check-category-curriculum が新しい slug を「存在しない」と判定し、記録の commit が全段で落ちる（12/19・DN-1507）
+  const index = spawnSync(process.execPath, [DOC_META_INDEX_BUILDER, '--ci'], { cwd: REPO_ROOT, encoding: 'utf8', timeout: 300_000 });
+  if (index.status !== 0) problems.push(`記事の索引を作り直せなかった（exit ${index.status}）。記録の commit が検査で落ちることがある`);
+  const addPaths =[ADD_PATHS, ...new Set(selected.flatMap((s) => s.addPaths ?? []))].join(',');
   // 前の回の取り残しは、最初の段の記録に混ぜない
   { const p = commitPending('前の回の残り', addPaths); if (p) problems.push(p); }
   if (selected.some((s) => s.browser && !s.skip)) {
