@@ -16348,6 +16348,21 @@
       "reopenWhen": "Instagram を Web ログインで扱う運用に戻すとき（確認 2027-01-19）"
     },
     {
+      "id": "DN-1403",
+      "at": "2026-12-20",
+      "task": "affiliate:status の afb がサイトを doboku-note に切り替えずに読み、サイト帰属の検査で止まる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "afb から撤退した（DN-1511・2026-12-20 運営者判断）。afb のサイト切り替えの不具合は直す対象が無くなった",
+      "verification": null,
+      "commit": "f3fe4d26fad2",
+      "reopenWhen": "運営者が afb の利用を再開すると決めたとき"
+    },
+    {
       "id": "DN-1465",
       "at": "2026-12-20",
       "task": "ココナラの受注検査が古い取得データで返信期限切れと誤判定し、伴走台帳のコミットを止める",

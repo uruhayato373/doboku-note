@@ -42,5 +42,4 @@ test('設定: A8 は ID の正規表現とページ送り、もしもは詳細�
   assert.ok(new RegExp(a8.listIdPattern).test('s00000024757004'));
   assert.ok(a8.listPaging.pageSize >= 100);
   assert.match(getAsp(root, 'moshimo').detailPath, /\{id\}/);
-  assert.ok(getAsp(root, 'afb').siteSelectName, 'afb はサイト切替のあとフォームを送る');
 });

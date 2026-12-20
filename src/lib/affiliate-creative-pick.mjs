@@ -2,11 +2,11 @@
  * 面のサイズの決まり（config/cta-placements.json の sizes）に合う広告素材を、案件の素材一覧（data/affiliate/catalog.json の creatives）から選ぶ。
  * 依存ゼロ（サイトの部品・テスト・検査が同じ関数を使う）。
  *
- * 選び方: sizes の先頭から順に、そのサイズのバナーを探す。同じサイズが複数あれば ASP は a8 → moshimo → afb の順、
+ * 選び方: sizes の先頭から順に、そのサイズのバナーを探す。同じサイズが複数あれば ASP は a8 → moshimo の順、
  * 同じ ASP なら一覧の先頭（ASP の画面の並び）。avoid（使わない理由）がある素材は選ばない。見つからなければ null。
  */
 
-const ASP_ORDER = ['a8', 'moshimo', 'afb'];
+const ASP_ORDER = ['a8', 'moshimo'];
 
 /**
  * @param {Array<{asp:string, materialId:string, kind:string, width?:number, height?:number, href:string, imageSrc?:string, pixelSrc?:string, avoid?:string}>|undefined} creatives

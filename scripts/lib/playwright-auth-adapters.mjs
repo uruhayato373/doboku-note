@@ -83,22 +83,9 @@ export function loadAuthAdapter(serviceId, options) {
       expectedMarkers: [config.a8.mediaId].filter(Boolean),
     };
   }
-  if (serviceId === 'moshimo' || serviceId === 'afb') {
+  if (serviceId === 'moshimo') {
     const root = readDataset(repoRoot, 'config.affiliate-asp');
     const asp = root.asps?.[serviceId];
-    if (serviceId === 'afb') {
-      // 2026-09-21: export（同一プロセスで login→state 取得）を成立させるため supported に。
-      // 判定は affiliate-asp.json の readyPath/readyMarker（#top_site_select の DOM）。テキスト一致は読み込み途中を通すので使わない。
-      // 別プロセスの status は従来どおり信頼できない（sessionPersistsAcrossProcesses:false）が、export は同一プロセスなので可。
-      const readyPath = asp?.readyPath ?? '/pa/promolist/?rel=non';
-      return {
-        ...adapter,
-        checkUrl: new URL(readyPath, asp?.baseUrl ?? 'https://www.afi-b.com').href,
-        expectedMarkers: ['AFB_READY_MARKER'],
-        expiredPattern: new RegExp(asp?.reAuthPattern ?? 'requiredlogin|/login', 'i'),
-        domMarkerSelector: asp?.readyMarker ?? '#top_site_select',
-      };
-    }
     const siteId = asp.sites?.[root.targetSiteName];
     const url = new URL(asp.homePath, asp.baseUrl);
     if (siteId) url.searchParams.set(asp.siteParam, siteId);
@@ -205,11 +192,6 @@ export async function captureAuthSnapshot(serviceId, page) {
       .first()
       .innerText()
       .catch(() => '');
-  }
-  if (serviceId === 'afb') {
-    // 管理画面固有の DOM（サイト切替ウィジェット）があれば ready。テキストではなく DOM で判定する。
-    const present = await page.locator('#top_site_select').count().catch(() => 0);
-    if (present > 0) base.accountText = 'AFB_READY_MARKER';
   }
   return base;
 }

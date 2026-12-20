@@ -137,7 +137,6 @@ export const WRITERS = {
   'a8.ui-last-run': ['script:a8-ui:fetch', 'automation:weekly-review'],
   'a8.ui-raw': { writer: ['script:a8-ui:fetch', 'script:a8-ui:normalize'], note: 'CSV は a8-ui:fetch、正規化した結果は a8-ui:normalize' },
   'moshimo.reports': ['script:moshimo-report', 'automation:weekly-review'],
-  'afb.outcomes': ['script:fetch-afb-outcomes'],
   'affiliate.layout-shots': ['script:affiliate:shots'],
   'affiliate.catalog': { writer: ['script:affiliate:apply', 'script:affiliate:status'], note: '提携の申請結果は affiliate:apply、提携状態の照合結果は affiliate:status --write' },
   'analysis.career-funnel': ['script:report-career-funnel', 'automation:fetch-metrics'],
