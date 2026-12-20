@@ -6,11 +6,13 @@ import { utmChannel } from '../lib/utm-contract.mjs';
 import { loadVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
+import { acceptedAuthorityNotices } from '../lib/youtube-authority-notice.mjs';
 import { jstDayOf } from '../lib/jst-date.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
 // 概要欄の送客リンクの UTM の期待値は契約（config/utm-templates.json の youtube.shorts）から受け取る
 const SHORTS_UTM = utmChannel('youtube.shorts');
+const AUTHORITY_NOTICES = acceptedAuthorityNotices(ROOT);
 const EXAMS = [
   'civil-construction-1',
   'civil-construction-2',
@@ -120,10 +122,11 @@ for (const exam of EXAMS) {
         `utm_medium=${SHORTS_UTM.medium}`,
         `utm_campaign=${packId}`,
         `utm_content=${SHORTS_UTM.content}`,
-        '技術士（総合技術監理部門）',
       ]) {
         if (!description.includes(token)) errors.push(`${label}: descriptionに ${token} がない`);
       }
+      // 制作表記は新表記（保有資格つき・DN-0110）か、承認済みの動画が持つ旧表記のどちらか
+      if (!AUTHORITY_NOTICES.some((n) => description.includes(n))) errors.push(`${label}: descriptionに制作表記（著者の保有資格）がない`);
       const disclosureCount = description.split('【この動画の制作について】').length - 1;
       if (disclosureCount !== 1) errors.push(`${label}: 制作表記見出し=${disclosureCount}回 (期待値1)`);
       // 描画先（video/render/…/shorts/…）か、差し替え版を中身のハッシュ名で置いた移行先（youtube-migration/<回>/media/<sha256>.<拡張子>。ファイル名が sha と一致すること）
