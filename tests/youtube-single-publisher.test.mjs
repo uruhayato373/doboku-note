@@ -22,7 +22,7 @@ function fixture(t) {
   const root = mkdtempSync(join(tmpdir(), 'youtube-single-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
   mkdirSync(join(root, 'config'), { recursive: true });
-  for (const name of ['content-registry', 'youtube-formats', 'youtube-production-disclosure', 'utm-templates']) {
+  for (const name of ['content-registry', 'youtube-formats', 'youtube-production-disclosure', 'utm-templates', 'qualification-registry', 'author-qualifications']) {
     copyFileSync(join(REPO_ROOT, `config/${name}.json`), join(root, `config/${name}.json`));
   }
   const channel = readJson(root, 'config/youtube-formats.json').channel;

@@ -62,12 +62,12 @@ function loadEnv() {
   return env;
 }
 
-function assertMetadata(item, packId) {
+function assertMetadata(item, packId, notices) {
   if (!item.title || item.title.length > 100) throw new Error(`${item.key}: title が空または100字超`);
   for (const required of [`utm_source=${YOUTUBE_UTM.source}`, `utm_medium=${YOUTUBE_UTM.medium}`, `utm_campaign=${packId}`]) {
     if (!item.description?.includes(required)) throw new Error(`${item.key}: description に ${required} がありません`);
   }
-  if (!item.description?.includes(PRODUCTION_DISCLOSURE.authorityNotice)) {
+  if (!notices.some((n) => item.description?.includes(n))) {
     throw new Error(`${item.key}: description に著者オーソリティ表記がありません`);
   }
   if (!/^[a-f0-9]{64}$/.test(item.sha256 ?? '')) throw new Error(`${item.key}: sha256 が未確定です`);
@@ -357,7 +357,10 @@ async function main() {
     : PHASE === 'metadata'
       ? [publish.longform, ...(publish.shorts ?? [])]
       : publish.shorts;
-  for (const item of selected) assertMetadata(item, PACK_ID);
+  // 制作表記は新表記（保有資格つき・DN-0110）か、承認済みの動画が持つ旧表記のどちらか
+  const { acceptedAuthorityNotices } = await import(require('node:url').pathToFileURL(path.join(ROOT, 'scripts/lib/youtube-authority-notice.mjs')).href);
+  const notices = acceptedAuthorityNotices(ROOT);
+  for (const item of selected) assertMetadata(item, PACK_ID, notices);
   if (PHASE.startsWith('shorts-')) {
     // 標準外の旧テンプレートのショートを投稿へ進めない（pop-image-policy.md・2026-11-06）
     const coversPath = path.join(pack.dir, 'cover-design.json');
