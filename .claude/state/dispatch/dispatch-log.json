@@ -17767,6 +17767,60 @@
         "ref": "check-drive-vault"
       },
       "plan": null
+    },
+    {
+      "id": "DN-0749",
+      "at": "2026-12-20",
+      "task": "GA4 週次レポートのアフィリ意匠実験の案別行を細らせ、上限の例外（data/ga4/reports/）を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 現物は 2026-12-18 が 6.1MB・最大 11-27 が 14.9MB で reports が約 4MB。allowlist を外すには案別行の持ち方の再設計が要り、EXP-048 の判定の後でないと完了条件を満たせない",
+      "verification": null,
+      "commit": "687877ba06fc",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2026-12-26 の EXP-048 の判定の後に、案別行を細らせて data/ga4/reports/ の例外を外す"
+      }
+    },
+    {
+      "id": "DN-1295",
+      "at": "2026-12-20",
+      "task": "X の posted_url 記録の確認と X カード画像の追跡方針を決める",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-11-23",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 posted_url の確認は X の保留解除と実投稿が前提。check-x-card-render は Git 追跡の X カード PNG 50 枚を対象にしていて、追跡しない方針にするかは運営者の判断",
+      "verification": null,
+      "commit": "687877ba06fc",
+      "changes": {
+        "待ち": "承認",
+        "再開": "X の投稿を再開したとき、または運営者が X カード画像の追跡方針を決めたとき"
+      }
+    },
+    {
+      "id": "DN-1153",
+      "at": "2026-12-20",
+      "task": "技術士の売れ筋 note のタグ先頭 4 個を記事固有にする試験を 1 本で行い、題名変更の前後比較を実験として登録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 PR #2048 で建設部門二次の勉強法の hashtags.txt を 98→30 個にし先頭4個を記事固有に、EXP-082（proposed）を登録",
+      "verification": null,
+      "commit": "687877ba06fc",
+      "changes": {
+        "待ち": "承認",
+        "再開": "PR #2048 のマージ後、note-sync-tags --prune で note に反映した日を EXP-082 の開始日にして閉じる"
+      }
     }
   ]
 }
