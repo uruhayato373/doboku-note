@@ -16814,6 +16814,22 @@
         "待ち": "観測",
         "再開": "PR #2037 のマージ後、週次の external-links が 2 週続けて緑なら閉じ、#1475 を閉じる（確認 2027-01-03）"
       }
+    },
+    {
+      "id": "DN-1511",
+      "at": "2026-12-20",
+      "task": "afb から撤退する: 収集・ログイン・取得のスクリプトと設定から afb を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "afb の口座の解約は運営者が afb の画面で行う（外部の契約操作）",
+      "verification": "PR #2031 を develop へマージ（46f11d551）。CI 10 件合格。収集・ログイン・取得のスクリプトと設定から afb を外し、DN-1403 も同じ PR で閉じた",
+      "commit": "625f680ac2cd",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
