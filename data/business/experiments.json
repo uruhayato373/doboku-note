@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:13:23.467Z",
+  "updated_at": "2026-12-20T06:04:21.261Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -10699,9 +10699,9 @@
       "hypothesis": "10/2〜03 に本文中の note 案内を POP 画像へ替えた後、同じ案内の本文カードのクリック率が約 4 分の 1 に下がった（冒頭・資格トップは横ばい）。同じ画像が商品ごとに並び商品名と中身が読めないため、読者が自分に合う教材か判断できず、広告として読み飛ばしている。文字のカードに戻せば表示あたりのクリックが戻る",
       "target_metric": "案ごとの表示あたりのクリック（note_body_experiment_click ÷ note_body_experiment_impression。npm run report-note-body-experiment）。守る指標は note の売上（data/business/product-sales/）で、案ごとの売上は note が流入元を出さないので比べない",
       "target_delta": "各案 1,000 表示以上で、text のクリック率が image の 1.5 倍以上なら本文中の既定を text にする。0.67 倍以下なら image を残す。その間は延長して 6 週（2026-12-15）で判定する。案ごとのクリック合計が 30 に届かないうちは途中経過として読むだけ",
-      "status": "measuring",
+      "status": "done",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-12-28",
+      "next_check_date": null,
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/ga4/reports/2026-10-02.json と 2026-10-31.json の cta-clicks-by-label（note_cta_impression / note_cta_click）",
@@ -10732,7 +10732,7 @@
       ],
       "measurementPlan": {
         "kind": "note-body-design",
-        "status": "running",
+        "status": "done",
         "variants": [
           "image",
           "text"
@@ -10767,14 +10767,15 @@
           "at": "2026-12-17T05:24:47.817Z",
           "event": "measure",
           "note": "6週を記録（DN-1434）。判定は保留。文字が画像の1.47倍で差はあるが、事前に決めた1.5倍に届かない。旧価格の11パックは表示の0.2%で、除いても1.45倍と結論は変わらない。結果を見た後に期間を延ばして基準を超えるのを待つことはせず、運営者の判断に渡す"
-        }
-      ],
-      "updated_at": "2026-12-17T05:24:47.817Z",
-      "pending_user_actions": [
+        },
         {
-          "action": "本文中の note 案内の既定を決める。6週の比は1.47倍（旧価格の11パックを除いて1.45倍）で、事前の採用基準1.5倍に届かず、規則では自動で決まらない。提案は「記事末尾と本文中間は文字、本文の途中は画像のまま」。決めたら負けた案のコード（src/lib/note-body-experiment.mjs ほか）を消す"
+          "at": "2026-12-20T06:04:21.261Z",
+          "event": "close",
+          "note": "EXP-081の本番反映に合わせて終了。記事末は文字版に固定、本文と中間で新カードと現行文字版を比較。"
         }
       ],
+      "updated_at": "2026-12-20T06:04:21.261Z",
+      "pending_user_actions": [],
       "measurements": [
         {
           "source": "manual",
@@ -10821,8 +10822,29 @@
             "article-mid": "image 2/1649・text 10/1230・6.70倍（件数が少ない）"
           },
           "note": "区間は率の比の95%信頼区間（表示を独立とみなす近似。同じ人の複数回表示があるため実際はもう少し広い）。面ごとの差は事前に決めた判定項目ではなく、後から見た参考"
+        },
+        {
+          "source": "manual",
+          "measuredAt": "2026-12-20T06:04:21.261Z",
+          "window": {
+            "startDate": "2026-11-03",
+            "endDate": "2026-12-19"
+          },
+          "sourceReport": "国内GA4、JST、日別合計一致、制限なし",
+          "all": {
+            "image": "172/15480",
+            "text": "240/13994"
+          },
+          "byPlacement": {
+            "article-body": "画像132/5713、文字145/5347",
+            "article-mid": "画像2/1691、文字11/1267",
+            "article-end": "画像38/8055、文字84/7357"
+          }
         }
-      ]
+      ],
+      "closed_at": "2026-12-20",
+      "result": "partial: 事前の12/15までで文字版は1.47倍、12/19までの延長で1.54倍。記事末の2.42倍に対し本文は1.17倍。",
+      "learnings": "記事末を文字版に固定。本文は教材の内容とリンク先を読み取りやすくする別のデザインを比較する。売上は案別に帰属できない。"
     },
     {
       "id": "EXP-054",
@@ -12843,10 +12865,10 @@
       "hypothesis": "教材名と内容、遷移先を一目で読める高さに収めると、本文を読み進める人を減らさずに教材へのクリックが増える。",
       "target_metric": "国内GA4で note_body_experiment_click ÷ note_body_experiment_impression。EXP-081 の記事本文と中間を合算し、スマホ・掲載位置別は補助。記事ごとの初回表示後の本文末到達率（end ÷ view）とnoteへのクリック数を併記。",
       "target_delta": "開始翌日から42日間で各案1,000表示・30クリック以上、新カードのCTRが文字版の1.2倍以上かつ本文末到達率の低下が3ポイント以内を採用の目安とする。件数不足・差が不明確なら勝敗を保留。表示の重複やリンクの誤りがあれば停止。",
-      "status": "proposed",
+      "status": "running",
       "created_at": "2026-12-20",
       "next_check_date": "2026-12-28",
-      "updated_at": "2026-12-20T05:13:23.467Z",
+      "updated_at": "2026-12-20T06:04:21.261Z",
       "baseline": {
         "source": "国内GA4 EXP-053 2026-11-03〜12-19。旧比較のうち対象2面だけ。表示数・クリック数。",
         "text": {
@@ -12872,7 +12894,7 @@
       ],
       "measurementPlan": {
         "kind": "note-body-design",
-        "status": "proposed",
+        "status": "running",
         "variants": [
           "text",
           "study"
@@ -12896,8 +12918,14 @@
           "at": "2026-12-20T05:13:23.467Z",
           "event": "propose",
           "note": "運営者の指定で現行文字版と新デザインを比較。本番配信時にEXP-053から切り替える。"
+        },
+        {
+          "at": "2026-12-20T06:04:21.261Z",
+          "event": "start",
+          "note": "PR #2040、本番 7c10a9e51（run 50588372150）で公開。訪問ブラウザごとにtextとstudyを半々に固定。記事末は対象外。初回12月28日、判定窓は12月21日〜1月31日。"
         }
-      ]
+      ],
+      "started_at": "2026-12-20"
     }
   ]
 }
