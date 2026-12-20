@@ -80,6 +80,10 @@ https://note.com/dobokunote/n/nd2bcabefd5d4
 
 https://note.com/dobokunote/m/m7f5ec036d7af
 
+計算で符号・桁・単位を落とす方には、手計算ドリル48問です。8テーマの基本24問と、数値を変えた復習24問を筆算で解き直します。本試験の形式は過去問PDFで確かめ、手順の見直しにこちらを使います。直前パックには入っていない単品です。
+
+https://note.com/dobokunote/n/n80516bd75115
+
 無料の分野別ガイドも用意しています。
 
 - [測量士補 択一式の出題分野ガイド](https://doboku-note.com/exam/surveyor/guide/assistant-takuitsu?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
@@ -117,6 +121,10 @@ https://note.com/dobokunote/m/m4e09480baf15
 
 https://note.com/dobokunote/m/m4e12a51c1834
 
+必須No.1の短文記述で書き出せない方には、短文演習20題です。下書きを50・60字以内の推敲例へ直す基本10題と復習10題で、設問の要求と答案の要素を一つずつ対応させます。合格パックには入っていない単品です。
+
+https://note.com/dobokunote/n/n98948c531458
+
 無料の午後ガイドもあります。
 
 - [測量士 午後 分野別の出題傾向](https://doboku-note.com/exam/surveyor/guide/gogo-bunya?utm_source=note&utm_medium=referral&utm_campaign=103-surveyor-index&utm_term=na5dac4363f1a)
@@ -134,4 +142,5 @@ https://note.com/dobokunote/m/mc48e18e91c1e
 
 ## 更新履歴
 
+- 2026-12-20: 測量士補の手計算ドリル48問と、測量士 午後No.1の短文演習20題を追加。
 - 2026-12-02: 測量士補の過去問PDF・暗記ノート・直前パック、測量士の午前の過去問PDF・午後の教材・午前＋午後の合格パックを公開。もくじを新設。
