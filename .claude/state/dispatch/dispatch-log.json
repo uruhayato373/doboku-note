@@ -16830,6 +16830,465 @@
       "commit": "625f680ac2cd",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1200",
+      "at": "2026-12-20",
+      "task": "悩みのハブ「施工管理から発注者側へ移りたい人の地図」を作る（EXP-045）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。悩みのハブは見出し案が前提のまま 5 週間動かず、転職記事の回遊は収益の根拠が弱い。EXP-045 は中止として扱う",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "転職記事の回遊が収益の根拠になったとき"
+    },
+    {
+      "id": "DN-0842",
+      "at": "2026-12-20",
+      "task": "ココナラの集約先添削（services/4418735）にサンプル画像・動画とトークルームの見本を載せる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。添削の見本（画像・動画・トークルーム）の制作は工数が大きく、集約先の受注の実績が無い",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "集約先の受注が増え、購入前の不安が離脱の原因と分かったとき"
+    },
+    {
+      "id": "DN-1075",
+      "at": "2026-12-20",
+      "task": "技術士 建設部門の設問ページを残る 6 科目（R07・R08・約 96 本）へ広げるかを決め、広げる",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-10",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。建設部門の残り6科目（約96本）は受験者が少なく、投資に見合う根拠が無い",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "該当科目への検索流入や note の閲覧が計測で確かめられたとき"
+    },
+    {
+      "id": "DN-0333",
+      "at": "2026-12-20",
+      "task": "合格発表に合わせて合格体験者としての発信を行う",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-26",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。合格発表に合わせた発信は時期が過ぎた",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "次の合格発表を年間計画に載せるとき、改めて起票する"
+    },
+    {
+      "id": "DN-1327",
+      "at": "2026-12-20",
+      "task": "コンクリート主任技士 小論文の「本番前の診断2本」を、2027年の試験前だけ季節限定で出すか決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。診断2本の季節限定出品は、購入者1名の事例で価格差の根拠が足りない",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "2027-08 に 2026 年の件数と作業時間を見て出品を決める"
+    },
+    {
+      "id": "DN-1407",
+      "at": "2026-12-20",
+      "task": "2級直前総まとめの改訂版を公開するかを判断し、公開したら 28 日後に単体動画と比べて形式の採否を決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。改訂版の YouTube 公開は外部への公開で、効果の根拠が無いので公開しない。現在の公開行はそのまま",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "運営者が公開を指示したとき、28 日後に単体動画と比べる"
+    },
+    {
+      "id": "DN-1033",
+      "at": "2026-12-20",
+      "task": "1 級一次の有料の模試を作るか決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-11-06",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "dropped",
+      "note": "2026-12-20 運営者の委任（推奨案で任せる）で見送り。1級一次の有料模試は販売の実績が無く、無料版は出る順ノートへ送る設定済みなので作らない",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "reopenWhen": "DN-1405 の動画や無料模試の反応で、有料模試の需要が見えたとき"
+    },
+    {
+      "id": "DN-1505",
+      "at": "2026-12-20",
+      "task": "停止・保留中の領域の Muse 案（X 部分再開・Shorts・法人・直販・Instagram 試行の記録）を進めるか決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し判断済み",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1505",
+      "at": "2026-12-20",
+      "task": "停止・保留中の領域の Muse 案（X 部分再開・Shorts・法人・直販・Instagram 試行の記録）を進めるか決める",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "判断: Muse の5案（X の部分再開・Shorts・法人・直販・Instagram の記録）はすべて進めない。2026-11-04 の X 停止などの決定を維持し、別カードは起こさない",
+      "verification": "2026-12-20 運営者が「推奨案で任せる」と委任し、親が推奨案を採用した",
+      "commit": "52b854dfa7b2",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1488",
+      "at": "2026-12-20",
+      "task": "試験日の台帳で次年度の日程を今年度と並べて持てるようにするか",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し判断済み",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1488",
+      "at": "2026-12-20",
+      "task": "試験日の台帳で次年度の日程を今年度と並べて持てるようにするか",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "判断: 案B。exam-calendar.json の構造は変えず、次年度の日程は verification.pending の文言で持ち、年度の切り替えのときに手で差し替える。次年度の制作が詰まったら案A（次年度分も持てる形）を再検討",
+      "verification": "2026-12-20 運営者が「推奨案で任せる」と委任し、親が推奨案を採用した",
+      "commit": "52b854dfa7b2",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1483",
+      "at": "2026-12-20",
+      "task": "既刊の有料教材の本文を非公開の正本へ移すか、履歴をどう扱うかを決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し判断済み",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1483",
+      "at": "2026-12-20",
+      "task": "既刊の有料教材の本文を非公開の正本へ移すか、履歴をどう扱うかを決める",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "判断: 既刊の有料本文の非公開化・履歴の書き換え・強制 push はしない。新作は非公開の正本で作る方針を続ける。範囲を変えるときは運営者が指定して別カードにする",
+      "verification": "2026-12-20 運営者が「推奨案で任せる」と委任し、親が推奨案を採用した",
+      "commit": "52b854dfa7b2",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1487",
+      "at": "2026-12-20",
+      "task": "全部門共通の口頭試験対策の印刷用 PDF を、本文の32問に合わせて作り直すかを決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1471",
+      "at": "2026-12-20",
+      "task": "Cloudflare の設定の監視が、増えた3項目（ボット対策）を知らせたまま処理されていない",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の委任で推奨案を採用: Cloudflare の3項目の現値を記録で読み、項目の追加か設定の変更かを分ける。robots.txt の書き換えや AI ボットの遮断の変更が要るなら運営者に確かめる",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1471",
+      "at": "2026-12-20",
+      "task": "Cloudflare の設定の監視が、増えた3項目（ボット対策）を知らせたまま処理されていない",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1455",
+      "at": "2026-12-20",
+      "task": "セッション引き継ぎの保存と未保存通知を実機で確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の委任で推奨案を採用: 架空の例で、引き継ぎの保存・未保存の検出・重複の抑止を確かめて記録する。信頼の設定は触らない",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1455",
+      "at": "2026-12-20",
+      "task": "セッション引き継ぎの保存と未保存通知を実機で確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1400",
+      "at": "2026-12-20",
+      "task": "Mac mini の12/12までの収集結果と、無効化した旧設定の扱いを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-06",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の委任で推奨案を採用: Mac mini のログと origin の commit で 12/12 までの収集の結果を確かめ、旧設定は削除せず据え置く旨を記録する",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1400",
+      "at": "2026-12-20",
+      "task": "Mac mini の12/12までの収集結果と、無効化した旧設定の扱いを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-06",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1335",
+      "at": "2026-12-20",
+      "task": "過去問の原典照合が要る不備（1級一次 H30-B No.14 の単一正答・H29-B No.27 の図・技術士建設 土質の問題図）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の委任で推奨案を採用: 原典 PDF を見て3件を直す（H30-B No.14 の選択肢3の解説・H29-B No.27 の図・BK-04 の〔図省略〕の扱い）",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1335",
+      "at": "2026-12-20",
+      "task": "過去問の原典照合が要る不備（1級一次 H30-B No.14 の単一正答・H29-B No.27 の図・技術士建設 土質の問題図）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1153",
+      "at": "2026-12-20",
+      "task": "技術士の売れ筋 note のタグ先頭 4 個を記事固有にする試験を 1 本で行い、題名変更の前後比較を実験として登録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の委任で推奨案を採用: タグの先頭4個を記事固有にする試験を1本で行い、experiments.json に前後比較を登録する。note への反映は運営者の同期に任せる",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1153",
+      "at": "2026-12-20",
+      "task": "技術士の売れ筋 note のタグ先頭 4 個を記事固有にする試験を 1 本で行い、題名変更の前後比較を実験として登録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-0110",
+      "at": "2026-12-20",
+      "task": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-21",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の委任で推奨案を採用: YouTube 概要欄の生成テンプレートを新様式（冒頭に主の案内と保有資格）に更新する。YouTube への反映は運営者の作業",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-0110",
+      "at": "2026-12-20",
+      "task": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-21",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-0971",
+      "at": "2026-12-20",
+      "task": "2級の工種別パックを段で見せ、販売 0 の商品を束ねて見せる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-04",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 運営者の委任で推奨案を採用し、Claude が進める",
+      "verification": null,
+      "commit": "52b854dfa7b2",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
     }
   ]
 }
