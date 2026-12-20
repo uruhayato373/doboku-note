@@ -28,7 +28,7 @@ function affiliateParams(root: HTMLElement) {
   return { product_destination: ref.destination, product_id: ref.productId };
 }
 
-/** EXP-053: 本文中の note 案内の案（image / text）。案の枠（data-note-body-arm）の中の note CTA だけ。見えている案が割り当て */
+/** EXP-081: 本文中の note 案内の案（study / text）。案の枠（data-note-body-arm）の中の note CTA だけ。見えている案が割り当て */
 const noteBodyArmOf = (el: Element) => el.closest<HTMLElement>("[data-note-body-arm]")?.dataset.noteBodyArm;
 
 const placementOf = (el: Element) =>
@@ -189,6 +189,22 @@ export default function AnalyticsProvider() {
     const sent = new WeakSet<Element>();
     const owners = new WeakMap<Element, HTMLElement>();
     let assignmentSent = false;
+    // 本文内の最初の対象カードを見てから本文末に達したか。1記事閲覧につき各1回。
+    let readingObserver: IntersectionObserver | undefined;
+    function observeReading(el: HTMLElement, arm: string) {
+      if (readingObserver) return;
+      const end = el.closest("article")?.querySelector("[data-note-reading-end]");
+      if (!end) return;
+      const label = noteBodyExperimentLabel(arm, el.dataset.ctaPlacement, "reading");
+      const category = "note-body-experiment";
+      gtag.event({ action: "note_body_experiment_view", label, category });
+      readingObserver = new IntersectionObserver((entries, tracker) => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        tracker.disconnect();
+        gtag.event({ action: "note_body_experiment_end", label, category });
+      });
+      readingObserver.observe(end);
+    }
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -210,6 +226,7 @@ export default function AnalyticsProvider() {
             },
           });
           const arm = kind === "note" ? noteBodyArmOf(el) : undefined;
+          if (arm) observeReading(el, arm);
           if (arm) gtag.event({
             action: "note_body_experiment_impression",
             category: "note-body-experiment",
@@ -295,6 +312,7 @@ export default function AnalyticsProvider() {
       mutationObserver.disconnect();
       observer.disconnect();
       navObserver.disconnect();
+      readingObserver?.disconnect();
     };
   }, [pathname]);
 

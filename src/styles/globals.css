@@ -1400,10 +1400,9 @@
   }
 }
 
-/* EXP-053: 本文中の note 案内の A/B（src/lib/note-body-experiment.mjs）。選ばれなかった案を隠す。
-   割り当てのスクリプトが動かない（JS 無効・失敗）ときは画像の案（今の既定）だけを見せる。 */
-html:not([data-note-body-variant="text"]) [data-note-body-arm="text"],
-html[data-note-body-variant="text"] [data-note-body-arm="image"] {
+/* EXP-081: 割り当て前・JS 無効時は文字版を表示する。 */
+html:not([data-note-body-variant="study"]) [data-note-body-arm="study"],
+html[data-note-body-variant="study"] [data-note-body-arm="text"] {
   display: none;
 }
 

@@ -3,7 +3,7 @@
  * ビルド済み HTML の note 密度・商品重複・転職広告の配置とピクセルを検査する。
  * Usage: node scripts/checks/check-cta-density.mjs [--json] [--out <dir>]
  * DN-1198 A の記録は B/C が読む。CI 登録は C。検査 0 件・読み取り失敗も exit 1。
- * DOM だけを見る（RSC は除外）。EXP-053 は隣接する image/text の同じ CTA を1枚にする。
+ * DOM だけを見る（RSC は除外）。EXP-081 は隣接する study/text の同じ CTA を1枚にする。
  * 記事カード内は note 最大3枚、記事下と右側のもくじは各1枚の別枠。
  * 旧ネイティブカードは許可しない。非記事ページは総数30とピクセルの既存ガードのみ。
  */
@@ -48,7 +48,7 @@ const inAnswer = (node) => attr(node, 'data-cta-placement') === 'answer'
 /** ページ全体で同じ商品をまとめない。直隣の対になった実験案だけを畳む。 */
 function visibleNotes(dom) {
   const ignored = new Set();
-  for (const arm of dom.querySelectorAll('[data-note-body-arm="image"]')) {
+  for (const arm of dom.querySelectorAll('[data-note-body-arm="study"]')) {
     const siblings = arm.parentNode.childNodes.filter(n => n.tagName);
     const index = siblings.indexOf(arm);
     const text = siblings[index + 1];
