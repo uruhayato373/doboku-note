@@ -40,6 +40,7 @@ import { resolveOffsiteCta } from '@/lib/offsite-cta';
 import { getMagazine, buildMagazineUrl } from '@/lib/note-magazines';
 import MagazineHeroCta from '@/components/ui/MagazineHeroCta/MagazineHeroCta';
 import MagazineTopBanner from '@/components/ui/MagazineTopBanner';
+import KoshuLadder from '@/components/ui/KoshuLadder';
 import MetaRow from '@/components/ui/MetaRow/MetaRow';
 import ArticleFooter from '@/components/docs/ArticleFooter';
 import TableOfContents from '@/components/docs/TableOfContents';
@@ -253,6 +254,10 @@ export async function renderDocPage(slugStr: string) {
   // 通すため未公開・退役したマガジンは自動非表示。末尾の画像カードと重複してよい。
   const topSlot = magazinePlacement.top;
   const topMagazine = topSlot ? getMagazine(topSlot.magazineId) : null;
+  // 2級 施工経験記述の工種別パックの段（placement.koshuLadder のページだけ）。例文ページは本文の例へ、案内記事は例文ページへ送る。
+  const koshuLadder = magazinePlacement.koshuLadder;
+  const koshuBundle = koshuLadder ? getMagazine(koshuLadder.bundle.magazineId) : null;
+  const isKoshuExamplesPage = slugStr.endsWith('-secondary-experience-writing-examples');
   // 転職アフィリエイトをどの面に出すか（案件 × 面 × カテゴリ × キャリア記事 × 期間）は config/affiliate-placements.json の
   // ルールが決める（src/lib/affiliate-placement.ts）。記事の長さで枠を出すか・何枠かはこのページが決める。
 
@@ -367,6 +372,15 @@ export async function renderDocPage(slugStr: string) {
                   badge={topMagazine.badge}
                   trackLabel={topSlot.utmContent}
                   compact
+                />
+              )}
+              {koshuLadder && (
+                <KoshuLadder
+                  utmPrefix={koshuLadder.bundle.utmContent.replace(/-koshu-bundle$/, '-koshu')}
+                  freeHref={isKoshuExamplesPage ? `#${headings.find((h) => h.level === 2)?.id ?? ''}` : '/exam/civil-construction-2/secondary/experience-writing-examples'}
+                  freeLabel={isKoshuExamplesPage ? 'このページの例文を読む' : '無料の答案例文を読む'}
+                  bundleHref={koshuBundle ? buildMagazineUrl(koshuBundle, koshuLadder.bundle.utmContent) : undefined}
+                  bundleLabel={koshuBundle ? (koshuBundle.shortTitle ?? koshuBundle.title) : undefined}
                 />
               )}
               {/* MDX Content — 先頭の # H1 は server-side で描画済みのため strip。
