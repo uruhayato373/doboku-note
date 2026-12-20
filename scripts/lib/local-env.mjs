@@ -36,7 +36,6 @@ export const ENV_SECRET_GROUPS = {
   psi: { label: 'PageSpeed Insights', vars: ['PSI_API_KEY'] },
   bing: { label: 'Bing Webmaster', vars: ['BING_WEBMASTER_API_KEY'] },
   gemini: { label: 'Gemini', vars: ['GEMINI_API_KEY'] },
-  afb: { label: 'afb 成果 API', vars: ['AFB_API_KEY'] },
   instagram: { label: 'Instagram Graph / Meta', vars: ['IG_GRAPH_ACCESS_TOKEN', 'IG_BUSINESS_ACCOUNT_ID', 'META_APP_ID', 'META_APP_SECRET'] },
   slack: { label: 'Slack 通知', vars: ['SLACK_WEBHOOK_URL'] },
 };

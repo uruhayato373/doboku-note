@@ -47,10 +47,12 @@ export function noteCtaImage(id: string, format: 'body' | 'tile' = 'body', surfa
   const tiles = sharedImages.tiles as Record<string, ImageVariant>;
   const leadVariant = surface === 'lead'
     ? (images.leads as unknown as Record<string, { body: ImageVariant; tile: ImageVariant }>)[id]?.[format] : undefined;
+  // 共通の口頭試験教材は売上を建設部門に計上するが、画像には部門名を出さない。
+  const family = families[id === 'pe-oral-general-guide' ? 'pe-general-oral' : classification.family];
   const variant = leadVariant ? leadVariant
     : id === images.source ? images.variants[format]
-    : format === 'tile' ? families[classification.family]?.tile ?? tiles[classification.qualification]
-    : families[classification.family]?.body;
+    : format === 'tile' ? family?.tile ?? tiles[classification.qualification]
+    : family?.body;
   if (!variant) return undefined;
   return {
     src: imageSrc(variant),

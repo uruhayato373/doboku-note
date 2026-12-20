@@ -1,5 +1,5 @@
 /**
- * asp-browser.mjs — 3 ASP（A8 / もしも / afb）共通のブラウザ操作層
+ * asp-browser.mjs — ASP（A8 / もしも）共通のブラウザ操作層（afb は 2026-12-20 に撤退・DN-1511。afb 向けに書いた分岐は汎用のまま残す）
  * ---------------------------------------------------------------------------
  * 汎用部（persistent context / download 捕捉 / debug dump / 一意セレクタ）は
  * `google-console-browser.mjs` が cfg 駆動の汎用関数として実装済みなので **import して再利用**する

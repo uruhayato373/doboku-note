@@ -34,7 +34,7 @@ function parseArgs() {
   });
   const o = { asp: f.asp, ids: f.id.flatMap((v) => v.split(",").map((s) => s.trim())), commit: f.commit };
   if (!o.asp || o.ids.length === 0) {
-    console.error("usage: --asp <a8|moshimo|afb> --id <id[,id]> [--commit]");
+    console.error("usage: --asp <a8|moshimo> --id <id[,id]> [--commit]");
     process.exit(2);
   }
   return o;
@@ -55,7 +55,6 @@ function findInCatalog(catalog, aspName, id) {
 /** 詳細ページ URL を組み立てる。 */
 function detailUrl(asp, aspName, id) {
   if (aspName === "moshimo") return `/af/shop/promotion/${id}`;
-  if (aspName === "afb") return `/pa/promo_detail/?pid=${id}`;
   throw new Error(`${aspName}: 申請の自動化は未対応（A8 の申請は /scout-asp が担当）`);
 }
 

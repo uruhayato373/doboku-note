@@ -16,7 +16,7 @@
  *     --notify   要対応があれば macOS に通知する（復旧コマンド入り）
  *   --warn-days N（既定 3）
  * 罠: valid は「保存済み cookie が期限内」で、ログインの証明ではない（提供元が先に切ることがある）。確かめるのは auth:status。
- *   ココナラ・afb は cookie で判定できず「確認できない」になる（ココナラは実機で認証 cookie の名前を確かめたら台帳に書く）。
+ *   ココナラは cookie で判定できず「確認できない」になる（ココナラは実機で認証 cookie の名前を確かめたら台帳に書く）。
  * exit: 0 要対応なし / 1 要対応あり（切れている・期限が近い・失敗印） / 2 検査不成立（対象 0 件・全件読めない）
  */
 import { execFileSync, spawnSync } from 'node:child_process';

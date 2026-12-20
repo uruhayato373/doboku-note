@@ -46,9 +46,7 @@ const check = (name, id, breakers) => {
 };
 
 check('ConfigAffiliateAsp', 'config.affiliate-asp', [
-  [(d) => { d.asps.afb.sites['doboku-note'] = 'abc'; }, /asps\.afb\.sites/],
   [(d) => { d.asps.moshimo.siteSeparation = 'cookie'; }, /asps\.moshimo\.siteSeparation/],
-  [(d) => { d.asps.afb.listItemPattern = '(['; }, /asps\.afb\.listItemPattern/],
   [(d) => { d.asps.a8.connectionFrom = 'a8-report-automation'; }, /connectionFrom/],
   [(d) => { d.forbiddenSiteText = []; }, /forbiddenSiteText/],
   [(d) => { delete d.asps.moshimo; }, /asps\.moshimo/],

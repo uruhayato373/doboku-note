@@ -3411,6 +3411,100 @@
           ]
         }
       }
+    },
+    "pe-general-oral": {
+      "qualification": "pe-general",
+      "material": "oral",
+      "source": [
+        "pe-oral-general-guide"
+      ],
+      "evidence": [
+        "src/lib/note-magazines.ts#pe-oral-general-guide"
+      ],
+      "body": {
+        "format": {
+          "width": 1120,
+          "height": 560
+        },
+        "copy": {
+          "qualification": "技術士",
+          "title": "口頭試験対策"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #33356b、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/pe-construction/_shared/img/cta-general-oral-body.webp",
+          "url": "https://storage.doboku-note.com/posts/pe-construction/_shared/img/cta-general-oral-body.webp?v=7e6e96693806",
+          "sha256": "7e6e96693806c9921c757b18e2473afcc5794725cac35a9e16abe38a505b72de",
+          "bytes": 52962,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-20",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            815,
+            100,
+            200,
+            54
+          ]
+        }
+      },
+      "tile": {
+        "format": {
+          "width": 864,
+          "height": 720
+        },
+        "copy": {
+          "qualification": "技術士",
+          "title": "口頭試験対策"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #33356b、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/pe-construction/_shared/img/cta-general-oral-tile.webp",
+          "url": "https://storage.doboku-note.com/posts/pe-construction/_shared/img/cta-general-oral-tile.webp?v=390e7d36f89c",
+          "sha256": "390e7d36f89c9760e24215cf14d436c206c97af2c9fbd12116ad418c42876503",
+          "bytes": 61644,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-20",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            535,
+            125,
+            259,
+            70
+          ]
+        }
+      }
     }
   },
   "tiles": {

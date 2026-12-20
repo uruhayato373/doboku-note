@@ -288,18 +288,17 @@ test('Phase 03のサービスはprofile/state制約を同じauth rootで区別�
       isCI: false, // ローカル機を模す（GitHub Actions 上で npm test が走っても CI 自動検出で拒否されない）
       env: {},
     };
-    for (const service of ['x', 'google', 'a8', 'moshimo', 'afb']) {
+    for (const service of ['x', 'google', 'a8', 'moshimo']) {
       assert.equal(resolveProfileDir(service, options), join(dir, 'profiles', `playwright-${service}-profile`));
     }
     assert.equal(resolveStatePath('x', options), join(dir, 'states', 'playwright-x-state.json'));
     assert.equal(resolveStatePath('google', options), join(dir, 'states', 'playwright-google-state.json'));
     assert.equal(resolveStatePath('a8', options), join(dir, 'states', 'playwright-a8-state.json'));
     assert.equal(resolveStatePath('moshimo', options), join(dir, 'states', 'playwright-moshimo-state.json'));
-    assert.equal(resolveStatePath('afb', options), join(dir, 'states', 'playwright-afb-state.json'));
 
     const registry = loadAuthRegistry({ cwd: REPO_ROOT });
     assert.equal(registry.services.a8.sessionMode, 'profile-plus-state');
-    assert.equal(registry.services.afb.sessionMode, 'same-process');
+    assert.equal(registry.services.afb, undefined, 'afb は 2026-12-20 に撤退（DN-1511）');
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

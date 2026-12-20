@@ -2851,6 +2851,19 @@ const MAGAZINES_RAW = {
     price: '¥3,480（分野別マガジン＋計算の型20・単品合計¥4,460、約22%OFF）',
     badge: 'note 限定 合格パック',
   },
+  // 2026-12-20 公開（n98948c531458・¥980・境界=短文の推敲演習10題）。基本10題＋復習10題。演習用HTML.zip を有料エリアに添付（DN-1460）。
+  'surveyor-gogo-tanbun-20': {
+    id: 'surveyor-gogo-tanbun-20',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n98948c531458',
+    qualification: 'surveyor',
+    title: '測量士 午後No.1対策｜「適切に行う」を具体策に書き直す短文演習20題',
+    description: '測量士の午後No.1の短文記述で、設問の要求と答案の要素を一つずつ対応させて書き直す演習。下書きから50・60字以内の推敲例へ直す基本10題と復習10題。分野別の解き方は分野別マガジン、書き出せない人はこの演習を使う。演習用のファイルつき。',
+    shortTitle: '測量士 午後No.1 短文演習20題',
+    shortDescription: '「適切に行う」を具体策に。下書きから推敲例へ直す基本10題＋復習10題。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
   // 2026-12-02 作成（未公開）。
   'surveyor-gozen-gogo-pack': {
     id: 'surveyor-gozen-gogo-pack',
@@ -2933,6 +2946,19 @@ const MAGAZINES_RAW = {
     shortDescription: '令和4〜8年 全140問を全選択肢解説つきのA4印刷用PDFに。',
     price: '¥1,480',
     badge: 'note 限定 PDF教材',
+  },
+  // 2026-12-20 公開（n80516bd75115・¥980・境界=手計算ドリル24問）。基本24問＋復習24問。演習用HTML.zip を有料エリアに添付（DN-1460）。
+  'assistant-surveyor-tekeisan-48': {
+    id: 'assistant-surveyor-tekeisan-48',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n80516bd75115',
+    qualification: 'assistant-surveyor',
+    title: '測量士補｜電卓なしの手計算ドリル48問　符号・桁・単位のミスを見つける8テーマ',
+    description: '測量士補の計算で落としやすい符号・桁・単位を、8テーマの基本24問と、数値を変えた復習24問で筆算し直す演習。過去問の形式は過去問PDF、計算の手順の見直しはこのドリルで行う。演習用のファイル（基本編・復習編）つき。',
+    shortTitle: '測量士補 手計算ドリル48問',
+    shortDescription: '符号・桁・単位のミスを、基本24問＋復習24問の筆算で直す。',
+    price: '¥980',
+    badge: 'note 限定 教材',
   },
   // </generated:products assistant-surveyor>
 
@@ -3093,6 +3119,19 @@ const MAGAZINES_RAW = {
     price: '¥2,480（3本・単品合計¥2,940）',
     badge: 'note 限定 教材',
   },
+  // 2026-12-20 公開（ndadd49e378a0・¥980・境界=経験記述の推敲8事例）。基本8事例＋復習8事例。演習用HTML.zip を有料エリアに添付（DN-1460）。
+  'pavement-1-keiken-suikou-16': {
+    id: 'pavement-1-keiken-suikou-16',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/ndadd49e378a0',
+    qualification: 'pavement-1',
+    title: '1級舗装 応用試験｜経験記述を書き直す16事例　自分の工事から課題・対策・結果を拾う',
+    description: '1級舗装の問1（経験記述）で、架空の工事の抜粋を手がかりに自分の工事記録へ戻り、課題・対策・結果をつなぎ直す推敲演習。基本8事例と復習8事例。模範答案は経験記述マガジン、書いた答案の判断と記録がつながらないときにこの演習を使う。演習用のファイルつき。',
+    shortTitle: '1級舗装 経験記述の推敲16事例',
+    shortDescription: '自分の工事から課題・対策・結果を拾い直す。基本8事例＋復習8事例。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
   // 2026-11-05 作成（md78091afefc9）。DN-0962
   'pavement-1-pack': {
     id: 'pavement-1-pack',
@@ -3133,6 +3172,19 @@ const MAGAZINES_RAW = {
     description: '2級舗装施工管理技術者 応用試験の問1（経験記述）について、短い字数で課題→対策を書く順序と、工程・品質・安全の模範答案3本、自分の工事への置き換え手順を載せた。',
     shortTitle: '2級舗装 経験記述の模範答案',
     shortDescription: '課題と対策を短く書く練習。工程・品質・安全の答案例3本。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
+  // 2026-12-20 公開（n7b48c80a2163・¥980・境界=選択問題の演習8組）。基本40空欄＋復習40空欄。演習用HTML.zip を有料エリアに添付（DN-1460）。
+  'pavement-2-sentaku-anaume-80': {
+    id: 'pavement-2-sentaku-anaume-80',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n7b48c80a2163',
+    qualification: 'pavement-2',
+    title: '2級舗装 応用試験｜選択問題の穴埋め演習80空欄　設計・材料・施工・調査の4分野',
+    description: '2級舗装の問2〜5（選択問題）の穴埋めを、語群から選んで解く演習。設計・材料・施工・調査と維持修繕の4分野で、基本8組40空欄と復習8組40空欄。論点の解説は選択問題の頻出論点、語群で迷う人はこの演習を使う。経験記述は含まない。演習用のファイルつき。',
+    shortTitle: '2級舗装 選択の穴埋め80空欄',
+    shortDescription: '語群から選んで解く。基本8組＋復習8組の80空欄。経験記述は含まない。',
     price: '¥980',
     badge: 'note 限定 教材',
   },

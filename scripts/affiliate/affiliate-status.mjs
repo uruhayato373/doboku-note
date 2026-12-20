@@ -8,7 +8,6 @@
  * 安全弁:
  *   - **サイト帰属を確定できなければ例外で停止**（asp-site-guard）。3 ASP すべて既定は stats47。
  *   - read-only。申請も設定変更もしない（申請は affiliate-apply.mjs）。
- *   - ログインは人間。afb はセッションを持ち越せないため毎回ログインが要る。
  *   - **取得できなかった ASP を「提携なし」と混同しない**（unknown として区別する）。
  *
  * usage:
@@ -128,7 +127,7 @@ async function checkAsp(name, root, log, catalogIds) {
 async function main() {
   const opts = parseArgs();
   if (opts.help) {
-    console.log("Usage: node scripts/affiliate/affiliate-status.mjs [--asp a8,moshimo,afb] [--write]\n提携状態を照合する。--write はカタログ更新。--help / -h は説明のみ表示。");
+    console.log("Usage: node scripts/affiliate/affiliate-status.mjs [--asp a8,moshimo] [--write]\n提携状態を照合する。--write はカタログ更新。--help / -h は説明のみ表示。");
     return;
   }
   const root = loadAspConfig();

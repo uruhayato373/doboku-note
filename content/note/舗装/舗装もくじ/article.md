@@ -65,10 +65,15 @@ https://note.com/dobokunote/m/mc26a56a3a7c5
 
 https://note.com/dobokunote/m/md78091afefc9
 
+経験記述を一度書いたあと、判断と記録がつながらない方には推敲の16事例です。架空の工事の抜粋を手がかりに自分の工事記録へ戻り、課題・対策・結果をつなぎ直します（基本8事例・復習8事例）。合格パックには入っていない単品です。
+
+https://note.com/dobokunote/n/ndadd49e378a0
+
 ## 2級｜短い欄の経験記述と選択3問
 
 - [問1の模範答案3本](https://note.com/dobokunote/n/n058f02626a5b)で、課題と対策を短い欄に書く順序を確認できます。課題78字・対策218字は令和4・5年度の練習条件です。令和7・8年度は解答欄に収める指示でした。
 - [問2〜5の穴埋め対策](https://note.com/dobokunote/n/nb4120fbd76da)では、空欄の前後からどの用語が合うか判断します。経験記述が書けて選択だけ苦手なら、こちらだけで練習できます。
+- [選択問題の穴埋め演習80空欄](https://note.com/dobokunote/n/n7b48c80a2163)は、語群から選んで解く演習です（基本8組・復習8組）。論点の解説は上の穴埋め対策で読み、語群で迷う方はこちらで解き直します。経験記述は含みません。
 
 [無料の選択問題ガイド](https://doboku-note.com/exam/pavement/guide/sentaku-hinshutsu?utm_source=note&utm_medium=referral&utm_campaign=pavement-index&utm_term=n55543aa120f3)で得意分野を比べてみてください。
 

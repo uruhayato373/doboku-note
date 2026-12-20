@@ -12,7 +12,6 @@ import { DATASETS, freshnessDays, freshnessOf, freshnessProblems } from '../scri
 import { assessSnapshot } from '../scripts/lib/coconala-guards.mjs';
 import { assessCloudflareMetrics } from '../scripts/lib/cloudflare-analytics.mjs';
 import { evaluateSitemapsDue } from '../scripts/lib/gsc-sitemaps.mjs';
-import { assessAfbOutcomesFreshness } from '../scripts/checks/check-afb-outcomes-freshness.mjs';
 import { assessIgInsights } from '../scripts/checks/check-ig-insights-freshness.mjs';
 import { assessSalesLog } from '../scripts/checks/check-sales-freshness.mjs';
 import { snapshotFreshness } from '../scripts/checks/check-magazine-membership.mjs';
@@ -74,16 +73,11 @@ test('ココナラの取引一覧: 既定の上限は台帳の failDays（上限
   assert.equal(assessSnapshot(snap(days), NOW, { staleDays: days + 1 }).ok, true, '上限は渡して変えられる');
 });
 
-test('Cloudflare・afb・Instagram・note マガジン・成長ダイジェスト: 既定の上限は台帳の failDays（超えたら失敗）', () => {
+test('Cloudflare・Instagram・note マガジン・成長ダイジェスト: 既定の上限は台帳の failDays（超えたら失敗）', () => {
   const cfDays = freshnessDays('cloudflare.zone', 'failDays');
   const cf = (daysAgo) => ({ fetchedAt: ago(daysAgo), counts: { daysReturned: 7 } });
   assert.equal(assessCloudflareMetrics(cf(cfDays), NOW).status, 'OK');
   assert.equal(assessCloudflareMetrics(cf(cfDays + 0.5), NOW).status, 'FAIL');
-
-  const afbDays = freshnessDays('afb.outcomes', 'failDays');
-  const afb = (daysAgo) => ({ siteId: 's', observedAt: ago(daysAgo), basis: { occurrence: { rows: 1 }, recognition: { rows: 1 } } });
-  assert.equal(assessAfbOutcomesFreshness({ latest: afb(afbDays) }, NOW).status, 'OK');
-  assert.equal(assessAfbOutcomesFreshness({ latest: afb(afbDays + 1) }, NOW).status, 'FAIL');
 
   const igDays = freshnessDays('instagram.insights', 'failDays');
   const ig = (daysAgo) => ({ fetchedAt: ago(daysAgo), counts: { mediaListed: 3 }, token: { type: 'long', expiresAt: 0, dataAccessExpiresAt: 0 } });
@@ -123,7 +117,6 @@ test('読み手は閾値を台帳から読む（検査・管理画面に写し�
     ['scripts/reports/report-web-vitals.mjs', 'rum.web-vitals'],
     ['scripts/checks/check-ga4-custom-dimensions.mjs', 'ga4.admin-inventory'],
     ['scripts/lib/qualification-market.mjs', 'analysis.qualification-market'],
-    ['scripts/checks/check-afb-outcomes-freshness.mjs', 'afb.outcomes'],
     ['scripts/checks/check-ig-insights-freshness.mjs', 'instagram.insights'],
     ['scripts/checks/check-cloudflare-metrics-freshness.mjs', 'cloudflare.zone'],
     ['scripts/lib/cloudflare-analytics.mjs', 'cloudflare.zone'],

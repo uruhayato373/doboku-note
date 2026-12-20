@@ -18,7 +18,7 @@ import { dirname, join } from 'node:path';
  *   ログインは state が切れているときだけにする（同じ口座へ両方から毎日ログインしない）。キーチェーンも
  *   stats47 の項目を代わりに使ってよい。
  * - sharedCredential: state は共用しないが、口座は stats47 と同じなので、キーチェーンは stats47 の項目を代わりに使ってよい
- *   （afb。state を別プロセスへ持ち出せないため shared にはできない）。
+ *   （いま使うサービスは無い。2026-12-20 に撤退した afb が使っていた）。
  * - どちらでもないサービスは doboku-note 専用の項目だけを使う（別口座の資格情報で入らない）。
  */
 export const AUTO_LOGIN = Object.freeze({
@@ -62,19 +62,6 @@ export const AUTO_LOGIN = Object.freeze({
     password: ':nth-match(input[aria-labelledby], 2)',
     submit: 'button[type=submit]',
     loggedIn: (url) => /^https:\/\/(editor\.)?note\.com\//.test(url) && !/\/login|\/signup/.test(url),
-  },
-  // afb はログイン状態を別プロセスへ持ち出せない（sessionPersistsAcrossProcesses:false）。毎日のログイン維持では
-  // 入らず、取得スクリプト（asp-browser の openAsp）が同じプロセスの中でログインする。セレクタは 2026-10-01 に
-  // requiredlogin 画面の DOM で確認（login_name / password・同じ action のフォームが 2 つあるので :visible で絞る）。
-  afb: {
-    shared: false,
-    sharedCredential: true,
-    inProcessOnly: true,
-    loginUrl: 'https://www.afi-b.com/pa/',
-    user: 'input[name=login_name]:visible',
-    password: 'input[name=password]:visible',
-    submit: 'form[action*="/general/login/partner"] input[type=submit]:visible',
-    loggedIn: (url) => /afi-b\.com\//.test(url) && !/requiredlogin|\/login/.test(url),
   },
   // ログイン画面は不可視の reCAPTCHA（v3・size=invisible）を常に埋め込む。2026-10-01 の headless での送信は
   // ログイン画面へ戻された（拒否の文言は未記録）ため、KDP と同じく画面ありで送る。
