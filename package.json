@@ -384,6 +384,7 @@
     "record-seo-build-summary": "node scripts/fetch/record-seo-build-summary.mjs",
     "check-client-chunk-size": "node scripts/checks/check-client-chunk-size.mjs",
     "check-standards-density": "node scripts/checks/check-standards-density.mjs",
+    "check-sitemap-conflicts": "node scripts/checks/check-sitemap-conflicts.mjs",
     "check-seo-meta": "node scripts/check-seo-meta/check-seo-meta.mjs",
     "check-seo-meta:check": "node scripts/check-seo-meta/seo-meta-threshold-check.mjs",
     "check-ssot-consumers": "node scripts/checks/check-ssot-consumers.mjs",
