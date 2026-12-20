@@ -114,3 +114,11 @@ test('記録が MISSING の部品は、実体が見えるようになっても�
   assert.equal(assetVerdict('old', rec, cur).state, 'same');
   assert.deepEqual(assetVerdict('old', { ...rec, 'pdf/x.pdf': 'cccc' }, cur), { state: 'drift', labels: ['pdf/x.pdf'] });
 });
+
+test('同じマガジンの別の回の pdf/ の PDF が手元に無いだけなら、改訂にせず照合不能にする（DN-1493）', () => {
+  const rec = { '/a.pdf': 'aaaa', 'pdf/a.pdf': 'bbbb', 'pdf/b.pdf': 'cccc' };
+  const cur = { hash: 'new', parts: { '/a.pdf': 'aaaa' }, ledgerOnly: ['/a.pdf'], unplaced: ['pdf/a.pdf'] };
+  assert.deepEqual(assetVerdict('old', rec, cur), { state: 'unverified', labels: ['pdf/a.pdf', 'pdf/b.pdf'] });
+  const changed = { ...cur, parts: { '/a.pdf': 'zzzz' } };
+  assert.equal(assetVerdict('old', rec, changed).state, 'drift', '見える部品が違えば改訂');
+});

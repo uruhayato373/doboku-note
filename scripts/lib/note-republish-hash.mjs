@@ -280,7 +280,9 @@ export function assetVerdict(rec, recParts, cur) {
   }
   for (const l of Object.keys(recParts)) {
     if (l in cur.parts) continue;
-    (cur.unplaced.includes(l) ? unverified : changed).push(l);
+    // pdf/ は Git に無い置き場。同じマガジンの別の回の PDF は記事ごとの期待名に入らず unplaced に出ないので、
+    // 記録にある pdf/ の PDF が手元から無いだけなら取り寄せ前の照合不能に倒す（DN-1493）。中身が違えば上の drift で検出する
+    (cur.unplaced.includes(l) || /^pdf\/.+\.pdf$/i.test(l) ? unverified : changed).push(l);
   }
   if (changed.length) return { state: 'drift', labels: changed };
   if (unverified.length) return { state: 'unverified', labels: unverified };
