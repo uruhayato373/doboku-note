@@ -1,0 +1,142 @@
+{
+  "cadence": "weekly",
+  "runKey": "2026-W51",
+  "ranAt": "2026-12-19T03:48:15.875Z",
+  "checks": [
+    {
+      "command": "check-workflow-health",
+      "label": "重要 workflow の健全性",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[check-workflow-health] ✗ 1 本が不健全",
+      "seconds": 11
+    },
+    {
+      "command": "node:check-backlog-health",
+      "label": "バックログの健全性",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-backlog-health] カード 184 件を実検査（判定はしない・候補の列挙のみ）",
+      "seconds": 1
+    },
+    {
+      "command": "check-taxonomy-wiring",
+      "label": "分類と回遊の配線",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "- GSC 2026-11-17〜2026-12-14: テーマページ 3 件・クリック 4・表示 56（上位: /topics/municipal-civil-engineers 45、/topics/water-sewerage 9、/topics/social-environment-management 2）",
+      "seconds": 2
+    },
+    {
+      "command": "standards-visual-review:status",
+      "label": "基準書の章ページの画面の目視判定",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[standards-visual-review] 対象 556 章（中身が異なる章） / 判定済み 2（不合格 0・うち起票済み 0） / 中身が変わり判定待ち 30 / 未判定 524 / 最後の実行 2026-12-17",
+      "seconds": 0
+    },
+    {
+      "command": "site-visual-review:status",
+      "label": "サイトの代表ページの全画面幅の点検",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[site-visual-review] 設定 16 ページ × 6 幅 / 判定済み 16（不合格 0・うち起票済み 0） / 未判定 0 / 最後の実行 2026-11-24",
+      "seconds": 0
+    },
+    {
+      "command": "quality:audit:weekly",
+      "label": "土曜の週次の点検（quality-audit の cadence weekly）",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[quality-audit] weekly 区分の失敗: kindle-plans-due, competitor-scan-due, monthly-review-due, search-triage",
+      "seconds": 141
+    }
+  ],
+  "issues": [
+    {
+      "number": 1460,
+      "title": "[auto] ops: 投稿・配信・販売計測に遅れがあります",
+      "createdAt": "2026-11-08T01:48:04Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1475,
+      "title": "[auto] report-checks: quality-audit の report 区分に FAIL があります",
+      "createdAt": "2026-11-09T09:50:58Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1807,
+      "title": "[auto] workflow-health: 重要 workflow が赤いまま/動いていません",
+      "createdAt": "2026-11-30T11:31:54Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1808,
+      "title": "[auto] growth-triage: 計測ダイジェストが週次レビューで処分・反映されていません",
+      "createdAt": "2026-11-30T11:36:42Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1873,
+      "title": "[auto] gsc-auto-review: 土曜の GSC の記録層（週次観測・coverage）が完了しませんでした",
+      "createdAt": "2026-12-05T02:46:43Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1915,
+      "title": "[GSC] doboku-note.com サイトマップ内ページのインデックス未登録要因を確認する",
+      "createdAt": "2026-12-10T04:13:16Z",
+      "labels": []
+    },
+    {
+      "number": 1978,
+      "title": "[auto] fetch-metrics: 計測アラート（1 件）",
+      "createdAt": "2026-12-18T00:04:42Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1984,
+      "title": "Meta 連携（アプリ・トークン・投稿先アカウント）がどこで使われているかを洗い出す",
+      "createdAt": "2026-12-18T03:48:19Z",
+      "labels": []
+    },
+    {
+      "number": 2005,
+      "title": "[muse-weekly] 2026-W51 深掘り分析: 検索・GA4・Instagram・YouTube・UI導線と展開提案",
+      "createdAt": "2026-12-19T02:38:53Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2006,
+      "title": "[muse-weekly] 2026-W51 競合分析・KDP展開調査: 資格系競合とKindle優先順位",
+      "createdAt": "2026-12-19T03:13:52Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2007,
+      "title": "[muse-weekly] 2026-W51 競合実物深掘り: IG・YouTube・noteの型と見せ方の差分",
+      "createdAt": "2026-12-19T03:32:01Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    }
+  ],
+  "alerts": []
+}

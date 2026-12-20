@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-20",
   "currency": "JPY",
   "source": "note クリエイターダッシュボード「販売履歴」（2026-07 以降は Playwright で read-only 取得し、月次総額をダッシュボード表示と突合）",
   "privacyNote": "購入者は ID（note.com/<ID> の英数字・ゲストは guest）だけ記録する。ニックネームは本名のことがあるので残さない（2026-12-19 運営者の判断）。",
@@ -3818,7 +3818,7 @@
       "fee": 25071
     },
     "2026-12": {
-      "fetchedAt": "2026-12-12T01:15:23.446Z",
+      "fetchedAt": "2026-12-20T00:55:26.559Z",
       "count": 8,
       "total": 36160,
       "finalized": false

@@ -1,0 +1,33 @@
+{
+  "kind": "review",
+  "qualification": "all",
+  "cadence": "weekly",
+  "period": {
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-13"
+  },
+  "status": "provisional",
+  "snapshot": "data/business/records/snapshot-2026-12-20T01-10-52-802Z-4283b313-bac2-4b0d-93b5-aac54ea60e61.json",
+  "qualificationsReviewed": [
+    "civil-construction-1",
+    "pe-comprehensive-management",
+    "pe-construction",
+    "rccm"
+  ],
+  "findings": "W50 窓（12/7〜12/13）。Google の流入は GA4 1,053 セッション（基線週平均 5,830.5・-81.9%）、GSC クリック 732（-88.1%）。11 月の解答速報の山が引いた反動と読むが、答え合わせ記事 4 本が季節減か順位の低下かは未確認（DN-1510）。Bing 2,102・AI アシスタント 302 は基線並み。資格別の自然検索は 1級土木 238・総監 209・建設部門 156・RCCM 18、note CTA は 69（-20.7%）。note の販売・売上の 0 は部分の取得で、販売なしとは読まない。11 月の受取は ¥172,068（note は確定、KDP は推計）。収集は 12/19 に 6 段の commit が落ち、12/20 に取り直した。note の 3 段は合格。KDP（鮮度検算 FAIL）・ココナラの売上履歴（行の合計と累積が不一致）・もしも（ログイン切れ）は未取得。",
+  "decision": "重点 4 資格と教材の品質優先を維持する。方針は変えない。Muse の週次提案 22 件は既存 16 枚への追記と新規 6 枚（DN-1501〜1506）に振り分け、停止・保留中の領域（X の部分再開・Shorts・法人・直販・Instagram 試行）は DN-1505 で運営者の判断待ちにした。収集の再発防止 DN-1507、外部リンクの 403 DN-1508、サイトマップの照合 DN-1509 を起票した。期限の来た実験 7 件の裁定は見送り・承認待ち。欠測があるため provisional。",
+  "nextAction": "(1) 運営者が実験 7 件を裁定する（案はレビューのトリアージの節）。(2) DN-1502 の原稿 3 本を 1/7 までに公開する。(3) もしも・afb のログインを入れ直してもしもを取り直す。(4) KDP の鮮度検算とココナラの売上履歴の食い違いを確かめる。(5) DN-1507 で次の土曜の収集を全段 rc=0 にする。(6) 11 月の月次レビュー。",
+  "experimentIds": [
+    "EXP-011",
+    "EXP-016",
+    "EXP-052",
+    "EXP-060",
+    "EXP-061",
+    "EXP-062",
+    "EXP-066"
+  ],
+  "nextReviewDate": "2027-01-02",
+  "schemaVersion": 1,
+  "createdAt": "2026-12-20T01:19:44.800Z",
+  "strategyHash": "f575996c6b200eb8b27b8fea08abe408d3971188a36057b17cdea0261414393c"
+}

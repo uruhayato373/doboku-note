@@ -2712,6 +2712,93 @@
         "closeFailed": [],
         "held": []
       }
+    },
+    {
+      "phase": "only",
+      "only": "kdp,note-traffic,note-sales,coconala,product-sales",
+      "host": "DAISUKEnoMac-mini.local",
+      "startedAt": "2026-12-20T00:54:18.677Z",
+      "finishedAt": "2026-12-20T00:58:16.160Z",
+      "stages": [
+        {
+          "id": "kdp",
+          "title": "KDP のロイヤリティ",
+          "status": "failed",
+          "reason": "取る月が無い（kdp-report --list-due が 0 件） / 検算 kdp-report-freshness: [check-kdp-report-freshness] ✗ FAIL: 2026-10 のdoboku-note書籍が 49/30 冊（不足: c-04-r07, c-05-r07, s-01-r0608, s-02-r0608)",
+          "exits": [],
+          "verify": [
+            {
+              "id": "kdp-report-freshness",
+              "exit": 1
+            }
+          ],
+          "durationSec": 0
+        },
+        {
+          "id": "note-traffic",
+          "title": "note のアクセス（月と 2026-12-07〜2026-12-13）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 57
+        },
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 13
+        },
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "【ログイン切れ】- 売上履歴: exit 2（ログインが切れていれば npm run auth:login -- --service coconala）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 137,
+          "causes": [
+            "login"
+          ]
+        },
+        {
+          "id": "product-sales",
+          "title": "商品別の月次販売の台帳（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 0
+        }
+      ],
+      "commit": {},
+      "leftover": [],
+      "browsers": {
+        "closed": [],
+        "closeFailed": [],
+        "held": []
+      }
     }
   ]
 }

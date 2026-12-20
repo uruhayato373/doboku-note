@@ -1871,7 +1871,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tachiba-2",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-tachiba-2",
       "relatedTo": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1897,7 +1897,8 @@
       },
       "times": {
         "rendered": "2026-12-14T22:04:10.157Z",
-        "uploaded": "2026-12-15T22:08:17.397Z"
+        "uploaded": "2026-12-15T22:08:17.397Z",
+        "scheduled": "2026-12-19T22:03:25.147Z"
       },
       "delivery": {
         "inputSha256": "d7a45fc975d07548ee717c22002c3246072da6ac56c4db5abff3accac74e7164",
@@ -1914,7 +1915,10 @@
           "https://i9.ytimg.com/vi/YJL_E3VAgnM/maxresdefault.jpg?sqp=CIzzhtkG&rs=AOn4CLCoYRB_x9CXz0MbLiknWfdPatw5dA",
           "https://i9.ytimg.com/vi/YJL_E3VAgnM/sardefault.jpg?sqp=CIzzhtkG&rs=AOn4CLAMMVpVQqRirCNuikbE8PYFNPzLpw"
         ],
-        "thumbnailAcceptedAt": "2026-12-15T22:08:22.012Z"
+        "thumbnailAcceptedAt": "2026-12-15T22:08:22.012Z",
+        "scheduleRequestedAt": "2026-12-19T22:03:21.392Z",
+        "scheduleAt": "2026-12-21T22:30:00Z",
+        "scheduledVerifiedAt": "2026-12-19T22:03:25.147Z"
       },
       "platform": {
         "id": "YJL_E3VAgnM",

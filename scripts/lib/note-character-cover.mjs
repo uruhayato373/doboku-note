@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { basename, dirname, join } from 'node:path';
+import { assertAdoptedHelmet } from './teacher-helmet.mjs';
 import { createHash } from 'node:crypto';
 import satori from 'satori';
 import sharp from 'sharp';
@@ -288,6 +289,10 @@ async function renderAdoptedPopCover(root, input) {
   const source = vaultBackedImage(root, input.popPath, '採用した POP 見出し画像');
   const meta = await sharp(source).metadata();
   if (!notePopRatioOk(meta.width, meta.height)) throw new Error(`POP 見出し画像の縦横比が 1280:670 から外れている（${meta.width}×${meta.height}）: ${input.popPath}`);
+  assertAdoptedHelmet(input.popPath, source, () => {
+    const record = JSON.parse(readFileSync(join(root, dirname(input.popPath), '..', 'pop-image.json'), 'utf8'));
+    return Object.values(record.covers).find(item => item.file === 'img/' + basename(input.popPath))?.helmet;
+  });
   const buffer = await sharp(source).extract(notePopCropBox(meta.width, meta.height))
     .resize(NOTE_CHARACTER_CANVAS.width, NOTE_CHARACTER_CANVAS.height, { fit: 'fill', kernel: 'lanczos3' }).png().toBuffer();
   return { buffer, copy: coverCopy(input), layout: null, pose: 'pop', poseReason: '採用した POP 見出し画像', characterBox: null,
