@@ -16435,6 +16435,116 @@
       "changes": {
         "期日": "2027-01-17"
       }
+    },
+    {
+      "id": "DN-0944",
+      "at": "2026-12-20",
+      "task": "RCCMもくじの掲載商品を12/19の同期後に公開ページで照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-02",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "12/19 の同期が終わり、公開ページと照合した",
+      "verification": null,
+      "commit": "c8f964c667e3",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1494",
+      "at": "2026-12-20",
+      "task": "A8の再認証後にサイト別の転職成果と収集の復旧を確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "12/19 の土曜の収集で A8 の取得と検算が終わった",
+      "verification": null,
+      "commit": "c8f964c667e3",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1440",
+      "at": "2026-12-20",
+      "task": "建設部門の配布PDFの版を照合し、同名ファイルが2件の添付として扱われる原因を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "12/19 の週次収集で著者側の添付件数がそろった",
+      "verification": null,
+      "commit": "c8f964c667e3",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-0944",
+      "at": "2026-12-20",
+      "task": "RCCMもくじの掲載商品を12/19の同期後に公開ページで照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-02",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "12/13 の判断どおり、もくじの案内は原稿と公開ページで一致。反映待ちなし",
+      "verification": "公開中の RCCM もくじ（nd297cb9b31e0）の商品リンク15本が原稿の本文の15本と一致（原稿の残り1本は frontmatter の自分の URL）。同期計画に RCCMもくじ は無く、check-note-live-headings も不整合なし",
+      "commit": "c8f964c667e3",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1494",
+      "at": "2026-12-20",
+      "task": "A8の再認証後にサイト別の転職成果と収集の復旧を確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "収集は復旧した。ただし 12/20 の auth:status では A8 のログインが再び切れている（stats47 と共用の口座・自動ログインあり）。次の土曜に落ちたら check-weekly-collect が知らせるので、運営者が auth:login で入り直す",
+      "verification": "12/19 の土曜の収集で a8 が ok（CSV 6/6 単位・data/a8/ui-last-run.json status ok・記録 bdcc002f7）。check-weekly-collect でも a8 は ok",
+      "commit": "c8f964c667e3",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-weekly-collect"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1440",
+      "at": "2026-12-20",
+      "task": "建設部門の配布PDFの版を照合し、同名ファイルが2件の添付として扱われる原因を直す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "必要数は21記事とも1部で、2件は旧版と改訂版の重複だった。note 上に公開しているファイルの版は機械で照合できず未確認のまま（置換はしていない）",
+      "verification": "12/19 の note-live で 734 件を検査・取得失敗 0・不足 0（対象の21記事を含め全件が必要数を満たす）。12/15 に新規の作業ツリーでも21件とも必要数1。各 magazine-pdf.json の deliveryCopy に版の SHA-256 を記録済み",
+      "commit": "c8f964c667e3",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "scripts/checks/check-note-attachments.mjs"
+      },
+      "plan": null
     }
   ]
 }
