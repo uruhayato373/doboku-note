@@ -158,3 +158,23 @@ test('主任技士の解説ページは受付中の同資格ココナラへ接�
   assert.deepEqual(result.overview.map(i=>i.trackLabel), ['offsite-coconala-cce-monthly', 'offsite-coconala-cce-essay-shindan']);
   assert.deepEqual(result.trends.map(i=>i.trackLabel), ['offsite-coconala-cce-monthly']);
 });
+
+test('技術士の共通口頭教材は売上の帰属と画像を分け、建設部門専用の表記を出さない', () => {
+  const rows = inspect(`
+    import {noteCtaImage} from './src/lib/note-cta-images.ts';
+    import {classifyNoteProduct} from './src/lib/note-product-classification.ts';
+    const id='pe-oral-general-guide';
+    console.log(JSON.stringify({qualification:classifyNoteProduct(id).qualification,
+      images:['body','tile'].map(format=>[noteCtaImage(id,format).src,noteCtaImage(id,format,'lead').src,noteCtaImage('pe-construction-oral-guide',format).src])}));
+  `);
+  const shared = JSON.parse(readFileSync(join(ROOT, 'content/site/_shared/pop-image.json'), 'utf8'));
+  assert.equal(rows.qualification, 'pe-construction');
+  for (const [index,format] of ['body','tile'].entries()) {
+    const [src,lead,construction] = rows.images[index];
+    const common = shared.families['pe-general-oral'][format];
+    assert.equal(common.copy.qualification, '技術士');
+    assert.equal(src, common.output.url);
+    assert.equal(lead, src);
+    assert.notEqual(construction, src);
+  }
+});
