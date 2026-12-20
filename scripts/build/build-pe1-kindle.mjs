@@ -406,6 +406,7 @@ async function main() {
   const pages = []
 
   // 扉・出典
+  const credit = spec.creditBody || creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer)
   pages.push({
     id: 'p-title', href: 'p-title.xhtml', label: '扉',
     content: xhtmlDoc(spec.title,
@@ -417,7 +418,7 @@ async function main() {
     id: 'p-credit', href: 'p-credit.xhtml', label: '出典・免責',
     content: xhtmlDoc('出典・免責',
       `<div class="front"><h1>出典・免責</h1>
-<p class="credit"><strong>出典</strong><br/>${xesc(creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer))}</p>
+<p class="credit"><strong>出典</strong><br/>${xesc(credit)}</p>
 <p class="credit"><strong>免責</strong><br/>${xesc(DISCLAIMER)}</p>
 <p class="credit"><strong>著者</strong>　${xesc(AUTHOR)}<br/>
 <strong>発行</strong>　${xesc(PUBLISHER)}</p></div>`),
@@ -452,15 +453,16 @@ async function main() {
     const articleDir = resolve(srcPath, '..')
 
     const pre = await preprocess(body, articleDir, images, imageSrc)
-    const qCount = (pre.text.match(/^## /gm) || []).length // 前処理で除いた節（論点の出題傾向など）を数えない
-    qTotal += qCount
+    const qCount = fm.group === 'textbook' ? null : (pre.text.match(/^## /gm) || []).length // 前処理で除いた節（論点の出題傾向など）を数えない
+    const chapterTitle = qCount === null ? label : label + `（${qCount}問）`
+    qTotal += qCount ?? 0
     if (pre.hasMath) mathPages++
 
-    const inner = `<h1>${xesc(label)}（${qCount}問）</h1>\n` + restoreTokens(mdToXhtml(pre.text), pre.tokens)
+    const inner = `<h1>${xesc(chapterTitle)}</h1>\n` + restoreTokens(mdToXhtml(pre.text), pre.tokens)
     pages.push({
       id: `chap-${String(i + 1).padStart(2, '0')}`,
       href: `chap-${String(i + 1).padStart(2, '0')}.xhtml`,
-      label: `${label}（${qCount}問）`,
+      label: chapterTitle,
       content: xhtmlDoc(label, markSectionBreaks(inner, 'questions')),
       properties: pre.hasMath ? 'mathml' : undefined,
     })
@@ -484,7 +486,7 @@ async function main() {
         publisher: PUBLISHER,
         description: spec.description ||
           `${spec.examName || DEFAULT_EXAM}「${spec.subtitle}」の過去問を全問解説した演習書。`,
-        rights: creditBody(spec.examName || DEFAULT_EXAM, spec.creditIssuer),
+        rights: credit,
       },
       css: EPUB_CSS + headingBandCss(kindleQualification(spec.bookId)) + ANSWER_CSS + SECTION_BREAK_CSS,
       pages,
@@ -494,7 +496,7 @@ async function main() {
   )
 
   console.log(`書籍: ${spec.title} ― ${spec.subtitle}（${spec.bookId}）`)
-  console.log(`収録: ${spec.sources.length} 年度分 / ${qTotal} 問 / 画像 ${resources.length} 点 / MathML 章 ${mathPages}`)
+  console.log(`収録: ${spec.sources.length} 章 / ${qTotal} 問 / 画像 ${resources.length} 点 / MathML 章 ${mathPages}`)
   console.log(`出力: ${epubPath}`)
 }
 
