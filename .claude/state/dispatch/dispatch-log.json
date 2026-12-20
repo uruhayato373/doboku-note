@@ -17729,6 +17729,24 @@
         "待ち": "観測",
         "再開": "PR #2047 のマージ後、youtube-single-publish の registry-reconcile の次回実行で不一致 0 と照合件数を確かめたら閉じる"
       }
+    },
+    {
+      "id": "DN-1441",
+      "at": "2026-12-20",
+      "task": "書籍原本4件のDrive台帳と実際の保管先を照合し、復元できる状態に戻す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "resumed",
+      "note": "2026-12-20 運営者の総片付けの指示で4件を vault の正しい置き場へ複製した",
+      "verification": null,
+      "commit": "6a33125b91e1",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
     }
   ]
 }
