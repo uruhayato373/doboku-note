@@ -38,11 +38,25 @@ test('外部 ID の無い行は数えない（検査 0 件を照合済みと呼�
 test('止めた理由が unverified-legacy なら public を観測したとき published へ進め、退役・消失は照合しない', () => {
   const r = reconcileYoutube([
     pub('a', 'stopped', { stopReason: 'unverified-legacy' }),
-    pub('b', 'stopped', { stopReason: 'gone' }),
-    pub('c', 'stopped', { stopReason: 'user-decision' }),
+    { id: 'b', status: 'stopped', stopReason: 'gone', platform: { id: 'v-b', privacy: 'gone' } },
+    { id: 'c', status: 'stopped', stopReason: 'user-decision', platform: { id: 'v-c', privacy: 'gone' } },
     pub('d', 'stopped', { stopReason: 'unverified-legacy' }),
   ], seen([['a', 'public']]), opts);
   assert.equal(r.checked, 2);
   assert.deepEqual(r.advance.map((x) => x.id), ['a']);
+  assert.deepEqual(r.gone, []);
   assert.deepEqual(r.findings, []);
+});
+
+test('止めた行で外部 ID があり privacy が gone でないものは実体を見て、取れなければ gone に合わせる（DN-1003）', () => {
+  const r = reconcileYoutube([
+    pub('a', 'stopped', { stopReason: 'user-decision' }),
+    pub('b', 'stopped', { stopReason: 'superseded' }),
+    pub('c', 'stopped', { stopReason: 'user-decision' }),
+    { id: 'd', status: 'stopped', stopReason: 'gone', platform: { id: 'v-d', privacy: 'gone' } },
+  ], seen([['b', 'private'], ['c', 'public']]), opts);
+  assert.equal(r.checked, 3, 'gone 済みの行は数えない');
+  assert.deepEqual(r.gone.map((g) => [g.id, g.platform.privacy]), [['a', 'gone']]);
+  assert.deepEqual(r.advance, []);
+  assert.deepEqual(r.findings.map((f) => [f.id, f.severity, f.code]), [['c', 'warn', 'stopped-but-public']]);
 });
