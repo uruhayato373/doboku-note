@@ -17747,6 +17747,26 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1441",
+      "at": "2026-12-20",
+      "task": "書籍原本4件のDrive台帳と実際の保管先を照合し、復元できる状態に戻す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "別件: メインの作業ツリーに配布 PDF の未同期が 355 件ある（drive-vault-sync --group note-delivery-pdf --commit で退避できる）",
+      "verification": "2026-12-20 書籍原本4件（技術士論文の書き方・測量士計算の図形と戦略図・測量士補200問）をマイドライブの元の場所から vault の 原資料PDF/書籍/<書籍ID>/source/001.pdf へ複製（元は動かさない）。check-drive-vault の vault-missing が 4→0",
+      "commit": "bbf8ca0ee448",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-drive-vault"
+      },
+      "plan": null
     }
   ]
 }
