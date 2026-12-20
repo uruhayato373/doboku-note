@@ -16763,6 +16763,42 @@
       "commit": "65e52a45c7f2",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1507",
+      "at": "2026-12-20",
+      "task": "土曜の収集の記録の commit が、記事一覧の索引が古いと pre-commit で落ちる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "PR #2037 で、収集の回の入口に記事の索引（git 管理外）の作り直しを入れた",
+      "verification": null,
+      "commit": "0ffb7d9af6de",
+      "changes": {
+        "待ち": "観測",
+        "再開": "PR #2037 がマージされた後の土曜の収集が全段 rc=0 で記録の commit が通ったら閉じ、#1460・#1873 を閉じる（確認 2026-12-27）"
+      }
+    },
+    {
+      "id": "DN-1508",
+      "at": "2026-12-20",
+      "task": "外部リンクの検査が官公庁サイトの 403 で落ち続けるのを、生存確認して許容に入れる",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "PR #2037 で、赤の原因だった切れ 8 件（誤検出 4・本当の切れ 4）を直した。403 は以前から確かめられない扱いで原因ではなかった。手元の再実行で切れ 0",
+      "verification": null,
+      "commit": "0ffb7d9af6de",
+      "changes": {
+        "待ち": "観測",
+        "再開": "PR #2037 のマージ後、週次の external-links が 2 週続けて緑なら閉じ、#1475 を閉じる（確認 2027-01-03）"
+      }
     }
   ]
 }
