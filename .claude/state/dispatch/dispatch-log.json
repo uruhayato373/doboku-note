@@ -16545,6 +16545,22 @@
         "ref": "scripts/checks/check-note-attachments.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-0417",
+      "at": "2026-12-20",
+      "task": "記事サイドバーのnoteもくじの訴求と位置を1/7以降にDN-1431と合わせて判断する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-27",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "merged",
+      "note": "同じ記事の右の欄を 1/7 以降に EXP-066・071 の判定後に組み直す作業で、DN-0417 の本文も DN-1431 と合わせて判断するとしている",
+      "verification": null,
+      "commit": "790f0e0105a6",
+      "into": "DN-1431",
+      "transfer": "DN-0417 から: 記事サイドバーの note もくじ（*-docs-sb）は 0.20%、もくじ型の civil-2・civil-1 は 0.00〜0.03%。文言を時期の訴求に寄せ、位置の判断を記録する。OPP-e15816beb4・OPP-927fd9bd18 もここで扱う"
     }
   ]
 }
