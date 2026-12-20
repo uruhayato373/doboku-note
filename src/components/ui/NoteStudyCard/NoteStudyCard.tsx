@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { NOTE_LINK_REL } from "@/lib/external-link-rel";
+import { NoteCtaLink } from "@/components/ui/NoteImageCta/NoteImageCta";
 import { CTA_STACK_WIDTH } from "@/lib/cta-stack";
 
 interface Props {
@@ -24,15 +24,8 @@ export default function NoteStudyCard({
   const commonOral = productId === "pe-oral-general-guide";
   const headline = title.startsWith(label + " ") ? title.slice(label.length).trim() : title;
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel={NOTE_LINK_REL}
-      data-cta="note"
-      data-cta-label={trackLabel}
-      data-cta-placement={placement}
-      className={`focus-ring not-prose group block my-6 ${CTA_STACK_WIDTH} rounded-card-content border border-(--rule-soft) bg-(--paper) p-4 no-underline! hover:shadow-card-hover shadow-card-content dark:border-(--rule)`}
-    >
+    <NoteCtaLink href={href} trackLabel={trackLabel} placement={placement}
+      className={`group block my-6 ${CTA_STACK_WIDTH} bg-(--paper) p-4 no-underline!`}>
       <span className="flex items-center gap-3">
         <Image
           src="/images/character/material-front.webp"
@@ -57,6 +50,6 @@ export default function NoteStudyCard({
       <span className="hero-cta-button mt-3 flex min-h-11 w-full items-center justify-between gap-2 rounded-card-inline px-4 py-3 text-sm font-bold text-white">
         noteで教材の内容を見る <span aria-hidden="true">→</span>
       </span>
-    </a>
+    </NoteCtaLink>
   );
 }
