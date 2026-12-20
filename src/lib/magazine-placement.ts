@@ -40,6 +40,9 @@ export interface ResolvedPlacement {
   // 末尾の画像カードを top と別にしたいときだけ設定する（未設定＝top を末尾にも出す）。
   // 建設部門の過去問は口頭試験の時期に冒頭を口頭試験の教材へ替えるが、末尾は科目の模範解答集を残す（DN-0902）。
   readonly end?: PlacementSlot;
+  // 2級 施工経験記述の工種別パックを段で見せる面（DN-0971）。設定したページだけ記事冒頭に出す。
+  // 「全部」の段は bundle のマガジン（二次まるごと／直前パック）を案内する。
+  readonly koshuLadder?: { readonly bundle: PlacementSlot };
 }
 
 const EMPTY: ResolvedPlacement = { inline: [] };
@@ -315,6 +318,7 @@ export function resolvePlacement(
     ...(top ? { top } : {}),
     inline: manualCards.length >= 2 ? [] : placement.inline.filter(s => !manualIds.has(s.magazineId)),
     ...(placement.end && !manualIds.has(placement.end.magazineId) ? { end: placement.end } : {}),
+    ...(placement.koshuLadder ? { koshuLadder: placement.koshuLadder } : {}),
   };
 }
 
@@ -696,6 +700,8 @@ function resolvePlacementRaw(
       // 書き方・例文を探す読者には、検索意図に直結する完成答案集を冒頭に置く（2026-10-02・EXP-014）。
       // 旧 top の二次まるごとは冒頭 1 行 CTA でクリック率 0.17%。完成答案集は本文カードで 8.4%・販売 3 件。
       top: slot('civil-2-experience-essay', slug, 'top'),
+      // 工種別パックは段で見せる（工種→悩み→無料の答案1例→教材）。全部の段は、販売0の模試・分析・暗記を束ねた直前パックと二次まるごと（DN-0971）
+      koshuLadder: { bundle: slot(resolveCivil2SecondaryLead(), slug, 'koshu-bundle') },
       inline: [
         slot('civil-2-koji-bank', slug, 'inline-2'), // 中間 CTA は従来どおり想定工事バンク
         slot('civil-2-niji-marugoto-pack', slug, 'inline-3'), // 二次まるごと（2026-09-17）
