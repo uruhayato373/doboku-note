@@ -14,7 +14,7 @@ import path from 'path';
 import { SITE_CONTENT_ROOT } from '../../../lib/repository-paths.mjs';
 import { R2_PUBLIC_HOST, SITE_HOST } from '../../../lib/site-identity.mjs';
 
-import { classifyExternalLink, summarizeExternalLinks } from '../../../lib/external-link-results.mjs';
+import { classifyExternalLink, extractExternalUrlsFromText, summarizeExternalLinks } from '../../../lib/external-link-results.mjs';
 import { parseCliArgs } from '../../../lib/cli-args.mjs';
 import { writeJson } from '../../../lib/json-io.mjs';
 
@@ -44,31 +44,7 @@ function findMdxFiles(dir) {
 }
 
 function extractExternalUrls(filePath) {
-  const content = fs.readFileSync(filePath, 'utf8');
-  // JSX / HTML comments are provenance and implementation notes, not links a reader can follow.
-  // Counting them creates false positives for archived source URLs that are not rendered in HTML.
-  const renderedContent = content
-    .replace(/\{\/\*[\s\S]*?\*\/\}/g, '')
-    .replace(/<!--[\s\S]*?-->/g, '');
-  const lines = renderedContent.split('\n');
-  const urls = [];
-  const urlPattern = /https?:\/\/[^\s)）\]"<>]+/g;
-
-  for (let i = 0; i < lines.length; i++) {
-    let match;
-    while ((match = urlPattern.exec(lines[i])) !== null) {
-      let url = match[0].replace(/[。、）)']+$/, '');
-      try {
-        new URL(url);
-      } catch {
-        continue;
-      }
-      const domain = new URL(url).hostname;
-      if (SKIP_DOMAINS.has(domain)) continue;
-      urls.push({ url, line: i + 1 });
-    }
-  }
-  return urls;
+  return extractExternalUrlsFromText(fs.readFileSync(filePath, 'utf8'), SKIP_DOMAINS);
 }
 
 // Step 2: HTTP HEAD でチェック（フォールバックでGET）
@@ -183,7 +159,8 @@ printSection('リンク切れ（404・410・DNS 不在）— 要修正', groups.
 printSection('確かめられない（inconclusive）— 取得制限・接続失敗等', groups.inconclusive);
 
 if (REPORT_PATH) {
-  writeJson('.', REPORT_PATH, {
+  // 絶対パスを '.' に連結すると作業ツリーの中に private/tmp/... を作る
+  writeJson(path.dirname(path.resolve(REPORT_PATH)), path.basename(REPORT_PATH), {
     checkedAt: new Date().toISOString(),
     summary: { files: files.length, occurrences: allEntries.length, uniqueUrls: uniqueUrls.size, ...summary },
     broken: groups.broken,
