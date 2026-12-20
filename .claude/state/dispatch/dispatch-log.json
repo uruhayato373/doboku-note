@@ -17537,6 +17537,58 @@
       "commit": "54614ac34329",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1506",
+      "at": "2026-12-20",
+      "task": "Muse 週次提案の改善候補 16 件を評価し、採用はカードに、残りは見送りの理由を書く",
+      "kind": "意思決定",
+      "tier": "low",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 台帳の総片付けで着手",
+      "verification": null,
+      "commit": "c4fc4c7e8d8f",
+      "changes": {
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1506",
+      "at": "2026-12-20",
+      "task": "Muse 週次提案の改善候補 16 件を評価し、採用はカードに、残りは見送りの理由を書く",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "見送り: YouTube 401（auth:login の方針）、競合台帳（四半期の competitor-review）、法令改定の対応表・頻度表・実務経験証明書・19歳ロードマップ・人気記事の資格名（実測の根拠なし・既存記事あり）、講座比較（アフィリ範囲は運営者判断）、8〜20位の抽出（EXP-060〜078 で足りる）、段階別入口（EXP-080 の結果待ち）",
+      "verification": "2026-12-20 16候補を処分: 採用2（勉強法ガイド末尾の階段CTA・構造化データの publisher logo を起票）、既存カードで受ける6（DN-1407・1405・1504・1044・1380・0110・1463）、見送り8（理由つき）",
+      "commit": "c4fc4c7e8d8f",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1447",
+      "at": "2026-12-20",
+      "task": "2月の講習締切・2級土木と技術士一次・RCCMの発表案内を点検する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 exam-calendar と記事の日付を公式と照合し食い違いなし。診断士の講習締切 2/1・RCCM 3/1・2級二次 2/3 は公式ページ本文に無く、PDF と前年の扱い",
+      "verification": null,
+      "commit": "c4fc4c7e8d8f",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2027-02-02 に技士・主任技士と診断士の講習案内、RCCM と2級二次の発表日を公式で再照合して閉じる"
+      }
     }
   ]
 }
