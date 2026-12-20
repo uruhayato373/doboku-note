@@ -17589,6 +17589,146 @@
         "待ち": "観測",
         "再開": "2027-02-02 に技士・主任技士と診断士の講習案内、RCCM と2級二次の発表日を公式で再照合して閉じる"
       }
+    },
+    {
+      "id": "DN-1455",
+      "at": "2026-12-20",
+      "task": "セッション引き継ぎの保存と未保存通知を実機で確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "未検証: Claude Code・Codex の画面上の通知表示（スクリプト単位の確認まで）。信頼設定は触っていない",
+      "verification": "2026-12-20 擬似 HOME で session-handoff.mjs の9項目（保存の催促・.pending・Stop の block・要補完の自動記録・同じ内容の重複抑止・保存後の無音・off と子エージェントで保存しない）を確認。tests/session-handoff.test.mjs 7/7",
+      "commit": "c2597a7a5a6f",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1400",
+      "at": "2026-12-20",
+      "task": "Mac mini の12/12までの収集結果と、無効化した旧設定の扱いを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-06",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "done",
+      "note": "旧設定（~/.claude/scheduled-tasks-disabled/）は運営者の委任（推奨案）で削除せず据え置く。Google Cloud の YouTube の古いシークレット・サービスアカウント鍵2本・GSC 登録の削除は運営者の判断で、急がない",
+      "verification": "2026-12-20 gsc-indexing.log 12-20 完了・origin に chore(gsc-local)・chore(weekly-collect) が 12-19/20 も続く。旧設定の無効化の後に止まった収集なし。12-19 の weekly-collect rc=1 は Issue #1873 で別件",
+      "commit": "c2597a7a5a6f",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1471",
+      "at": "2026-12-20",
+      "task": "Cloudflare の設定の監視が、増えた3項目（ボット対策）を知らせたまま処理されていない",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "updated",
+      "note": "2026-12-20 監視の3項目は baseline に入り Issue #1928 は閉じた。残りは Perplexity の 403",
+      "verification": null,
+      "commit": "c2597a7a5a6f",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1471",
+      "at": "2026-12-20",
+      "task": "Cloudflare の設定の監視が、増えた3項目（ボット対策）を知らせたまま処理されていない",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 is_robots_txt_managed=true・ai_bots_protection と crawler_protection=disabled は baseline に入り、diff は fetchedAt のみ・通知 Issue #1928 は CLOSED。残りは PerplexityBot・Perplexity-User が 403 で、2026-10-11 の許可の決定と食い違う",
+      "verification": null,
+      "commit": "c2597a7a5a6f",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が Cloudflare の Security → Events で Perplexity 向けの 403 の規則を確かめ、許可するかと管理の robots.txt を切るかを決めたら閉じる"
+      }
+    },
+    {
+      "id": "DN-1441",
+      "at": "2026-12-20",
+      "task": "書籍原本4件のDrive台帳と実際の保管先を照合し、復元できる状態に戻す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 check-drive-vault の FAIL 4 は書籍原本4件の source/ が空。台帳の sha256・bytes とクラウド側の同じファイル4件が一致（技術士論文の書き方・測量士計算の図形と戦略図・測量士補200問）。Drive は読むだけなのでコピーしていない",
+      "verification": null,
+      "commit": "c2597a7a5a6f",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が4件を vault の 原資料PDF/書籍/<書籍ID>/source/001.pdf へコピーし、check-drive-vault が通ったら閉じる"
+      }
+    },
+    {
+      "id": "DN-1450",
+      "at": "2026-12-20",
+      "task": "SNS素材の再生成と復元の手順を確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 本文に対象素材の指定が無く、再生成と復元の対象が決まらない。check-drive-vault はパス 12955 件で衝突 0（FAIL 4 は DN-1441）",
+      "verification": null,
+      "commit": "c2597a7a5a6f",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が対象素材（IG・動画・X のどれか）を指定したとき"
+      }
+    },
+    {
+      "id": "DN-1493",
+      "at": "2026-12-20",
+      "task": "配布PDFが手元にない作業ツリーで、同期計画が230件を改訂扱いする条件を解消する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 PR #2047 で pdf/ の PDF が手元に無いだけなら照合不能にした（添付改訂 230→2）。残る2件は口頭試験対策の退避台帳の値が古い",
+      "verification": null,
+      "commit": "c2597a7a5a6f",
+      "changes": {
+        "待ち": "承認",
+        "再開": "PR #2047 のマージ後、PDF のある環境で drive-manifest を更新して note-sync-plan の添付改訂 0 を確かめたら閉じる"
+      }
+    },
+    {
+      "id": "DN-1003",
+      "at": "2026-12-20",
+      "task": "YouTube 台帳の停止行の公開状態が実体とずれているのを直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-06",
+      "executor": "claude",
+      "session": "f05dd8d545b1513089291286",
+      "outcome": "blocked",
+      "note": "2026-12-20 PR #2047 で停止行19件も照合し、取れなければ privacy を gone に合わせるようにした（stopReason は残す）",
+      "verification": null,
+      "commit": "c2597a7a5a6f",
+      "changes": {
+        "待ち": "観測",
+        "再開": "PR #2047 のマージ後、youtube-single-publish の registry-reconcile の次回実行で不一致 0 と照合件数を確かめたら閉じる"
+      }
     }
   ]
 }
