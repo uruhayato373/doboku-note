@@ -154,6 +154,7 @@
     "todo:complete": "node scripts/ops/todo-complete.mjs",
     "todo:add": "node scripts/ops/todo-add.mjs",
     "check-exam-calendar": "node scripts/checks/check-exam-calendar.mjs",
+    "check-exam-facts-in-articles": "node scripts/checks/check-exam-facts-in-articles.mjs",
     "check-qualification-ssot": "node scripts/checks/check-qualification-ssot.mjs",
     "sync-qualification-names": "node scripts/ops/sync-qualification-names.mjs",
     "check-past-exam-inventory": "node scripts/checks/check-past-exam-inventory.mjs",
