@@ -24,11 +24,11 @@ export function PopularShowcase({ items }: { items: PopularDoc[] }) {
   return (
     <section data-cta="nav" data-cta-label="popular-showcase">
       <h2 className="font-serif text-px-22 sm:text-px-26 font-black text-(--ink) mb-5">よく読まれている記事</h2>
-      <ol className="flex flex-col">
+      <div className="nav-list"><ol className="nav-grid">
         {items.map((item) => (
           <OgpThumbRow key={item.doc.slug} doc={item.doc} rank={item.rank} eager />
         ))}
-      </ol>
+      </ol></div>
     </section>
   );
 }

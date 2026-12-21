@@ -251,13 +251,13 @@ export function DocSection({ group, layout, secondaryDocs }: { group: DocGroup; 
       ) : layout === 'pe-construction-exam-table' ? (
         <PeConstructionExamTable docs={group.docs} />
       ) : layout === 'ogp-rows' ? (
-        <ul className="flex flex-col" data-cta="nav" data-cta-label="category-rows">
+        <div className="nav-list"><ul className="nav-grid" data-cta="nav" data-cta-label="category-rows">
           {withFeedAds(group.docs, { key: group.key, budget: feedAdBudget() }).map(e => e.kind === 'ad' ? (
             <AdSlot key={e.key} as="li" slot="inFeedThumb" className="border-b border-(--rule-soft) py-4" />
           ) : (
             <OgpThumbRow key={e.item.slug} doc={e.item} />
           ))}
-        </ul>
+        </ul></div>
       ) : (
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {group.docs.map(doc => (
