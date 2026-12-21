@@ -166,6 +166,7 @@ export const DATASETS = [
   d('config.video-brand', 'config/video-brand.json', 'config', 'sns', '動画のブランド（ロゴ・背景）', { schema: 'ConfigVideoBrand' }),
   d('config.video-content', 'config/video-content.json', 'config', 'sns', '動画パックの契約', { schema: 'ConfigVideoContent' }),
   d('config.youtube-delivery', 'config/youtube-delivery.json', 'config', 'sns', 'YouTube 配信の設定', { schema: 'ConfigYoutubeDelivery' }),
+  d('config.author-qualifications', 'config/author-qualifications.json', 'config', 'sns', '著者（運営者）の保有資格。プロフィールと YouTube の制作表記が読む', { schema: 'ConfigAuthorQualifications' }),
   d('config.youtube-production-disclosure', 'config/youtube-production-disclosure.json', 'config', 'sns', 'YouTube の制作の開示（合成メディア）', { schema: 'ConfigYoutubeProductionDisclosure' }),
   d('config.youtube-formats', 'config/youtube-formats.json', 'config', 'sns', 'YouTube の動画の型と採否（商品展開）・自社チャンネル', { schema: 'ConfigYoutubeFormats' }),
   d('config.youtube-shorts-formats', 'config/youtube-shorts-formats.json', 'config', 'sns', 'YouTube ショートの型と、表紙・題名・冒頭のコピーで使ってよい線', { schema: 'ConfigYoutubeShortsFormats' }),

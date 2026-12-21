@@ -12,11 +12,13 @@ import { parseArgs } from 'node:util';
 import { loadRegistry, qualificationShortLabel } from '../lib/qualification-registry.mjs';
 import { setUtmParams } from '../lib/utm-contract.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
+import { authorityNotice } from '../lib/youtube-authority-notice.mjs';
 import { loadVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
-const DISCLOSURE = readDataset(ROOT, 'config.youtube-production-disclosure');
+// 制作表記は保有資格の正本から作る新表記（DN-0110）。承認済みの動画の文面は書き換えない（承認の照合が崩れる）
+const AUTHORITY_NOTICE = authorityNotice(ROOT);
 const STATE = loadVideoState(ROOT);
 const SLOT_TIMES = ['07:30:00', '12:30:00', '20:00:00'];
 
@@ -129,7 +131,7 @@ function makeDescription({ scene, manifest, youtube, profile }) {
   return [
     `${firstSentence(scene.narration)}詳しい解説は、このShortの関連動画から確認できます。`,
     '',
-    DISCLOSURE.authorityNotice,
+    AUTHORITY_NOTICE,
     '',
     '▼ 詳しい解説を見る',
     url,

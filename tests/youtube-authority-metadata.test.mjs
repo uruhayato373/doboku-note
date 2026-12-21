@@ -4,9 +4,12 @@ import { dirname, join } from 'node:path';
 import test from 'node:test';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 import { listFiles } from '../scripts/lib/fs-walk.mjs';
+import { acceptedAuthorityNotices } from '../scripts/lib/youtube-authority-notice.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
 const disclosure = JSON.parse(readFileSync(join(ROOT, 'config/youtube-production-disclosure.json'), 'utf8'));
+// 新表記（保有資格つき・DN-0110）か、承認済みの動画が持つ旧表記のどちらか
+const notices = acceptedAuthorityNotices(ROOT);
 
 test('全YouTubeメタデータが著者主体・AI制作補助の表記を持つ', () => {
   const manifests = listFiles(PACKS_ROOT, { match: (_path, name) => name === 'video-pack.json' });
@@ -18,7 +21,7 @@ test('全YouTubeメタデータが著者主体・AI制作補助の表記を持�
     const data = JSON.parse(readFileSync(path, 'utf8'));
     for (const item of [data.longform, ...(data.shorts ?? [])]) {
       videos += 1;
-      assert.ok(item.description.includes(disclosure.authorityNotice), path);
+      assert.ok(notices.some((n) => item.description.includes(n)), path);
     }
   }
   assert.ok(videos >= files.length, '各パックの通常動画を実検査する');

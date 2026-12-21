@@ -25,6 +25,7 @@ on:
       - "config/keiken-answer-sheet-limits.json"
       - "config/note-funnel.json"
       - "config/site-cta-surfaces.json"
+      - "config/author-qualifications.json"
       - "config/business-direction.json"
       - "config/product-lineup.json"
       - "config/products.json"
