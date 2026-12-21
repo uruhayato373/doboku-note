@@ -4427,7 +4427,7 @@
         "buildSpec": "content/kindle/books/d-01/spec.json",
         "epub": "kindle-dist/d-01.epub",
         "cover": "kindle-dist/d-01.jpg",
-        "version": "1.1",
+        "version": "1.2",
         "notes": "KDP 本棚の突合で LIVE 判明(2026-07-15確認)。提出が著者統一(7/11)前後の境目のため、LIVE 版の内部 EPUB が最新 QA 版と一致するかは未確認。",
         "versionHistory": [
           {
@@ -4444,14 +4444,19 @@
             "version": "1.1",
             "date": "2026-12-09",
             "change": "本文の崩れを直して作り直し（コードの囲みの記号が文字のまま出ていた）。R2 を差し替え・KDP は未再入稿"
+          },
+          {
+            "version": "1.2",
+            "date": "2026-12-21",
+            "change": "develop の版で作り直し（前付けの出題傾向分析・学習ガイドを目次に出す・DN-1334。1.1 の本文の崩れの修正も含む）。R2 を差し替え・KDP の原稿を差し替えて再出版（審査中）"
           }
         ],
         "draftAsin": "ADZQN2E5RIR1",
         "uploaded": {
           "epub": {
-            "sha256": "5a3362f6328b2a844e8601195ee00ed4b45dffd6b3620c381b9eb06d9fe734de",
-            "at": "2026-09-29",
-            "via": "baseline"
+            "sha256": "9a0ea5ed6a699fcfc3279c29ea054bf48b7f84794fb6bc99134f2805ede6be90",
+            "at": "2026-12-21T14:54:35+09:00",
+            "via": "update-manuscript"
           },
           "cover": {
             "sha256": "c2e23119770b92b4337b0818fbaa184f746d1f89734ffdf335b11d8fd0eac121",
@@ -4463,7 +4468,8 @@
           {
             "action": "replace-manuscript",
             "date": "2026-12-14",
-            "note": "1.1 の原稿へ差し替える（ASIN を残す・書名と価格は変えない）。入稿は運営者の承認後"
+            "note": "1.1 の原稿へ差し替える（ASIN を残す・書名と価格は変えない）。入稿は運営者の承認後",
+            "done": "2026-12-21"
           }
         ]
       },
