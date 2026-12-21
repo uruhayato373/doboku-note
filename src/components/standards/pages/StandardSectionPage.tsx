@@ -164,7 +164,7 @@ export default async function StandardSectionPage({ params }: { params: Promise<
         <MetaCard
           as="article"
           padding="none"
-          className="overflow-hidden px-10 py-12 transition-colors duration-300 zenn-desktop:px-11 max-zenn-sp:rounded-none max-zenn-sp:border-x-0 max-zenn-sp:px-(--article-gutter-sp) max-zenn-sp:py-[35px]"
+          className="overflow-hidden px-(--article-pad) py-12 transition-colors duration-300 max-zenn-sp:rounded-none max-zenn-sp:border-x-0 max-zenn-sp:px-(--article-gutter-sp) max-zenn-sp:py-[35px]"
         >
           <StandardsArticleHeader
             breadcrumb={[

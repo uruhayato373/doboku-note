@@ -131,7 +131,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             {roadmap.map((step, i) => (
               <li key={step.label} className="relative flex gap-4 pb-6 last:pb-0">
                 {i < roadmap.length - 1 && <span aria-hidden="true" className="absolute left-[15px] top-9 bottom-0 w-px bg-(--rule-soft)" />}
-                <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-(--accent) text-sm font-bold text-white">{i + 1}</span>
+                <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-(--step-badge-bg) text-sm font-bold text-(--step-badge-ink)">{i + 1}</span>
                 <div className="min-w-0">
                   <h3 className="font-serif text-lg font-bold text-(--ink)">{step.label}</h3>
                   <p className="mt-1 text-px-15 leading-[1.8] text-(--ink-body)">{step.summary}</p>
