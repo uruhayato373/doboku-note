@@ -19,6 +19,7 @@ function check(packs) {
     mkdirSync(join(root, 'config'), { recursive: true });
     write('config/video-auto-publish.json', JSON.stringify({ maxPublishPerDay: DAILY_MAX }));
     write('scripts/lib/utm-contract.mjs', 'export const utmChannel = () => ({});');
+    write('scripts/lib/youtube-authority-notice.mjs', "export const acceptedAuthorityNotices = () => ['【この動画の制作について】'];");
     write('scripts/lib/registry-video-state.mjs', `export const loadVideoState = () => (${JSON.stringify({ packs: Object.fromEntries(packs.map((p) => [p.id, { derivatives: { longform: p.row } }])) })});`);
     for (const exam of ['civil-construction-1', 'civil-construction-2', 'concrete-engineer', 'concrete-chief-engineer', 'pe-comprehensive-management', 'pe-construction']) mkdirSync(join(root, 'content/sns/video-packs', exam), { recursive: true });
     for (const p of packs) {

@@ -16,6 +16,7 @@ import { findDuplicateLongforms } from './video-duplicate-check.mjs';
 import { assertChannel, assertProcessed, getVideo, sameSnippet, writableStatus } from './youtube-migration.mjs';
 import { channelInventory } from './youtube-channel-inventory.mjs';
 import sharp from 'sharp';
+import { acceptedAuthorityNotices } from './youtube-authority-notice.mjs';
 
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const same = (a, b) => canonicalJson(a) === canonicalJson(b);
@@ -94,7 +95,7 @@ export function revisionPublishPlan(root, pubId, now = Date.now()) {
   const disclosure = readDataset(root, 'config.youtube-production-disclosure');
   const utm = readDataset(root, 'config.utm-templates').channels[`youtube.${pub.format === 'short' ? 'shorts' : 'longform'}`];
   if (!input.title || input.title.length > 100 || !input.description || input.description.length > 5000 ||
-      !input.description.includes(disclosure.authorityNotice) || ![`utm_source=${utm.source}`, `utm_medium=${utm.medium}`, `utm_campaign=${pub.work}`].every(x => input.description.includes(x))) throw new Error('投稿文面・UTM・制作開示が不正');
+      !acceptedAuthorityNotices(root).some((n) => input.description.includes(n)) || ![`utm_source=${utm.source}`, `utm_medium=${utm.medium}`, `utm_campaign=${pub.work}`].every(x => input.description.includes(x))) throw new Error('投稿文面・UTM・制作開示が不正');
   const digest = sha(canonicalJson({ input, facts, channel, disclosure }));
   const marker = `dn-revision-${sha(`${pub.id}:${digest}`).slice(0, 40)}`;
   const snippet = { title: input.title, description: input.description, tags: [...(input.tags ?? []), marker], categoryId: '27', defaultLanguage: 'ja', defaultAudioLanguage: 'ja' };
@@ -157,7 +158,7 @@ export function singlePublishPlan(root, pubId, now = Date.now()) {
   const disclosure = readDataset(root, 'config.youtube-production-disclosure');
   const utm = readDataset(root, 'config.utm-templates').channels[isShort ? 'youtube.shorts' : 'youtube.longform'];
   if (!input.title || input.title.length > 100 || !input.description || input.description.length > 5000 ||
-      !input.description.includes(disclosure.authorityNotice) ||
+      !acceptedAuthorityNotices(root).some((n) => input.description.includes(n)) ||
       ![`utm_source=${utm.source}`, `utm_medium=${utm.medium}`, `utm_campaign=${pub.work}`].every(x => input.description.includes(x))) throw new Error('投稿文面・UTM・制作開示が不正');
   // 投稿後に公開日時だけを付け直したショート（registry retime-short）は、投稿したときの日時で照合する。
   // marker は投稿済みの動画のタグに入っていて変えられない。日時のほかが変わっていれば下の照合で止まる（DN-1354）

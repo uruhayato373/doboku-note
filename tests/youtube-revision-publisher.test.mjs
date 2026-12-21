@@ -37,7 +37,7 @@ function fixture(t) {
   const root = mkdtempSync(join(tmpdir(), 'revision-publisher-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
   mkdirSync(join(root, 'config'), { recursive: true });
-  for (const name of ['content-registry', 'youtube-formats', 'youtube-production-disclosure', 'utm-templates']) copyFileSync(join(REPO_ROOT, `config/${name}.json`), join(root, `config/${name}.json`));
+  for (const name of ['content-registry', 'youtube-formats', 'youtube-production-disclosure', 'utm-templates', 'qualification-registry', 'author-qualifications']) copyFileSync(join(REPO_ROOT, `config/${name}.json`), join(root, `config/${name}.json`));
   const channel = readJson(root, 'config/youtube-formats.json').channel;
   const disclosure = readJson(root, 'config/youtube-production-disclosure.json');
   writeJson(root, `${DEF}/video-pack.json`, { exam: EXAM, packId: WORK, outputs: { longform: true, shorts: 0 } });

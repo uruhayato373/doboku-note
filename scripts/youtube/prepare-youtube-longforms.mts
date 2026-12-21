@@ -29,10 +29,12 @@ import { voicevoxCredit } from '../lib/voicevox-credit.mjs';
 import { buildYoutubeFunnelDescription, reviseYoutubeFunnelDescription } from '../lib/youtube-funnel-description.mjs';
 import { loadVideoState, saveVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { authorityNotice } from '../lib/youtube-authority-notice.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
 const CHANNEL = { id: 'UCHRnXPqoc0Hls8nXiK_ZYqA', title: 'doboku-note' } as const;
-const PRODUCTION_DISCLOSURE = readDataset(ROOT, 'config.youtube-production-disclosure');
+// 制作表記は保有資格の正本から作る新表記（DN-0110）。承認済みの動画の文面は書き換えない（承認の照合が崩れる）
+const AUTHORITY_NOTICE = authorityNotice(ROOT);
 const TARGET_EXAMS = [
   'civil-construction-1', 'civil-construction-2',
   'concrete-engineer', 'concrete-chief-engineer', 'pe-first-stage',
@@ -363,7 +365,7 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
     primary: link,
     site: supportingSite(manifest),
     chapters: compilation ? compilationChapters(dir, artifact.rendered) : [],
-    disclosure: PRODUCTION_DISCLOSURE.authorityNotice,
+    disclosure: AUTHORITY_NOTICE,
     credit: `音声：${credit}`,
     hashtags: exam.hashtags,
   });

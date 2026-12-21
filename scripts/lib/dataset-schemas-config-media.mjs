@@ -1004,6 +1004,14 @@ export const ConfigYoutubeDelivery = z
   .strict()
   .meta({ title: 'YouTube 配信の設定' });
 
+export const ConfigAuthorQualifications = z
+  .object({
+    schemaVersion: schemaVersion1,
+    qualifications: z.array(z.string().min(1)).min(1).describe('保有資格の qualification-registry の id（表示の順）'),
+  })
+  .strict()
+  .meta({ title: '著者の保有資格' });
+
 export const ConfigYoutubeProductionDisclosure = z
   .object({
     schemaVersion: schemaVersion1,
