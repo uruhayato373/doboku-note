@@ -1492,7 +1492,9 @@ html[data-program-split="alternate"] [data-program-split-arm="primary"] {
     background: color-mix(in srgb, var(--key) 4%, var(--paper));
     box-shadow: var(--shadow-card-content);
   }
-  .nav-tile:active { background: var(--fade); }
+  /* 押している間は面が資格色 12% になり、補足の文字（--ink-muted＝部門名・説明・日付）が 4.5 を割る（DN-1517: 明 4.18〜4.39・暗 4.16〜4.49）。
+     押下の面は保ち、タイルの中だけ補足の色を本文の色（--ink-body）へ一段濃くする */
+  .nav-tile:active { background: var(--fade); --ink-muted: var(--ink-body); }
 
   .nav-list {
     overflow: hidden;
