@@ -10,6 +10,9 @@ import categoriesData from "@/config/categories.json";
 import { CategoryDef } from "@/lib/categories";
 import LinkTile from '@/components/ui/LinkTile/LinkTile';
 import SectionBlock from '@/components/layout/SectionBlock';
+import SectionHeading from '@/components/home/SectionHeading';
+import { WIDE_CONTAINER } from '@/components/layout/container';
+import { BookOpen, HardHat, Layers, Scale } from 'lucide-react';
 import AffiliateSlot from '@/components/ui/AffiliateSlot/AffiliateSlot';
 import AdSlot from '@/components/ads/AdSlot';
 import { getStandardsCatalog } from '@/lib/standards';
@@ -71,48 +74,28 @@ export default async function HomePage() {
       <ExamCards exams={exams} />
       {/* 重点資格の note の案内（もくじ・試験の前後はその時期の商品）。資格カードの直後に置く（2026-11-22・表示がセッションの 12% だった） */}
       <NoteNowSection />
-      <SectionBlock space="sm" ariaLabel="実務・基準資料・法令・テーマ">
-        {/* 4 つの領域の入口。法令（/laws）だけトップから入口が無かった（2026-11-15・DN-1219） */}
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-cta="nav" data-cta-label="home-areas">
+      <section className={`${WIDE_CONTAINER} py-8 sm:py-10`} aria-labelledby="home-areas">
+        <SectionHeading id="home-areas">実務で調べる</SectionHeading>
+        {/* 4 つの領域の入口（A・共通デザイン）。何を調べられるかを 1 文で。法令（/laws）だけトップから入口が無かった（2026-11-15・DN-1219） */}
+        <div className="grid gap-3 lg:grid-cols-2 lg:gap-x-4" data-cta="nav" data-cta-label="home-areas">
           {[
-            {
-              href: '/practice',
-              label: 'PRACTICE',
-              title: '土木施工の実務',
-              description: '現場で迷いやすい管理値・計画・安全判断を、公的根拠とともに確認',
-            },
-            {
-              href: '/standards',
-              label: 'STANDARDS',
-              title: '共通仕様書・工事必携',
-              description: `全国${standardsTotals.agencies}機関・${standardsTotals.documents}文書・${standardsTotals.pages.toLocaleString('ja-JP')}ページの全文文字起こしライブラリ`,
-            },
-            {
-              href: '/laws',
-              label: 'LAWS',
-              title: '土木の法令の解説',
-              description: `建設業法・労働安全衛生法・道路法などの解説${lawPageCount}本。試験と実務の両方から条文を読む`,
-            },
-            {
-              href: '/topics',
-              label: 'TOPICS',
-              title: 'テーマから横断検索',
-              description: '試験・実務・基準資料を、コンクリートや安全管理などのテーマで接続',
-            },
-          ].map((item) => (
+            { href: '/practice', icon: HardHat, title: '土木施工の実務', description: '現場の管理値と施工手順を確認する' },
+            { href: '/standards', icon: BookOpen, title: '共通仕様書・工事必携', description: `発行機関や工種から原文を探す（${standardsTotals.agencies}機関・${standardsTotals.documents}文書）` },
+            { href: '/laws', icon: Scale, title: '土木の法令の解説', description: `建設業法や労働安全衛生法の要点を読む（${lawPageCount}本）` },
+            { href: '/topics', icon: Layers, title: 'テーマから横断検索', description: '同じテーマの試験・実務・基準を見比べる' },
+          ].map(({ icon: Icon, ...item }) => (
             <LinkTile
               key={item.href}
               href={item.href}
               size="lg"
-              serif
-              eyebrow={item.label}
+              icon={<Icon className="h-[22px] w-[22px]" strokeWidth={1.8} />}
               title={item.title}
               description={item.description}
-              headingLevel="h2"
+              headingLevel="h3"
             />
           ))}
         </div>
-      </SectionBlock>
+      </section>
       <LatestArticles articles={latest} />
       {/* AdSense の Multiplex（記事末と同じユニット）。転職・note の枠と隣り合わせない */}
       <SectionBlock space="sm" ariaLabel="おすすめの記事（広告）">

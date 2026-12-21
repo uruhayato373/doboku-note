@@ -1,4 +1,4 @@
-import { Fragment, type ReactNode } from 'react';
+import { Fragment, cloneElement, isValidElement, type ReactNode } from 'react';
 import Link from 'next/link';
 import { ButtonLink } from '@/components/ui/Button/Button';
 import Arrow from '@/components/ui/Arrow/Arrow';
@@ -30,6 +30,22 @@ import type { RailGroup } from '@/lib/rail-continuation';
 import RailFollow from '@/components/ui/RailFollow/RailFollow';
 import { followToc } from '@/components/docs/follow-toc';
 import type { TocHeading } from '@/lib/toc';
+
+/** 節の終わりの「資料内を移動へ戻る」の行き先。モバイル（開閉の本体）と PC（右の欄）で 1 つずつ・同じ id を 2 か所に置かない */
+export const STANDARDS_NAV_MOBILE_ID = 'standards-nav-mobile';
+export const STANDARDS_NAV_PC_ID = 'standards-nav-pc';
+
+const RETURN_LINK_CLASS = 'focus-ring min-h-6 items-center text-px-13 font-bold text-(--accent) underline underline-offset-2';
+
+/** 節の終わりに置く戻りリンク。幅ごとに見えている側の行き先だけを出す（display:none の側はフォーカスされない） */
+export function StandardsNavReturnLink() {
+  return (
+    <div className="mt-6 text-right first:hidden" data-standards-nav-return>
+      <a href={`#${STANDARDS_NAV_MOBILE_ID}`} className={`${RETURN_LINK_CLASS} inline-flex zenn-desktop:hidden`}>資料内を移動へ戻る</a>
+      <a href={`#${STANDARDS_NAV_PC_ID}`} className={`${RETURN_LINK_CLASS} hidden zenn-desktop:inline-flex`}>資料内を移動へ戻る</a>
+    </div>
+  );
+}
 
 type StandardsNavigationProps = {
   agencyId: string;
@@ -116,10 +132,12 @@ function chapterNumberLabel(chapter: StandardChapter): string {
  * 見た目は globals.css の standards-tree に集約する（行ごとにクラスを並べない）。
  */
 function DocumentTreeNav({
+  id,
   document,
   currentChapter,
   currentSection,
 }: {
+  id?: string | undefined;
   document: StandardDocument;
   currentChapter?: StandardChapter | undefined;
   currentSection?: number | undefined;
@@ -130,6 +148,7 @@ function DocumentTreeNav({
   return (
     <MetaCard
       as="nav"
+      id={id}
       ariaLabel="目次"
       padding="compact"
       trackNav="standards-tree"
@@ -313,7 +332,9 @@ export default function StandardsNavigation({
     return (
       <Disclosure
         radius="none"
-        className="zenn-desktop:hidden"
+        id={STANDARDS_NAV_MOBILE_ID}
+        tabIndex={-1}
+        className="scroll-mt-16 zenn-desktop:hidden"
         data-standards-mobile-nav
         summary={
           <>
@@ -339,14 +360,15 @@ export default function StandardsNavigation({
     {
       kind: 'nav',
       node: !treeMode && (
-        <MetaCard padding="compact" eyebrow="基準類ナビ" title="資料内を移動" lead={<span className="line-clamp-2">{contextLabel}</span>}>
+        <MetaCard id={STANDARDS_NAV_PC_ID} padding="compact" eyebrow="基準類ナビ" title="資料内を移動" lead={<span className="line-clamp-2">{contextLabel}</span>}>
           <ButtonLink href={parentHref} variant="text" className="mt-3">
             <Arrow direction="prev" /> {parentLabel}
           </ButtonLink>
         </MetaCard>
       ),
     },
-    ...navItems,
+    // 木の目次はモバイルの開閉の中にも同じ部品で出るので、戻り先の id は右の欄の 1 か所にだけ付ける（包みの要素は足さない）
+    ...navItems.map((item) => (item.kind === 'tree' && isValidElement<{ id?: string }>(item.node) ? { ...item, node: cloneElement(item.node, { id: STANDARDS_NAV_PC_ID }) } : item)),
     { kind: 'career', node: currentChapter && <StandardsRailBanner slot="standards-rail-2" pageKind="standards" inlineSlots={inlineSlots} /> },
     ...discovery,
   ];

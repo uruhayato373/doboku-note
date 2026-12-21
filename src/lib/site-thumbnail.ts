@@ -7,6 +7,8 @@ interface SiteThumbnail {
   readonly src: string;
   /** 下帯の文字。サイトのフォントで重ねるので、タイトルを直しても画像の作り直しが要らない */
   readonly text: string;
+  /** 狭い枠（外枠 124px）で帯に出す短い名前（台帳の short）。無ければ狭い枠では帯を省く */
+  readonly short?: string | undefined;
   readonly color: string;
 }
 
@@ -15,7 +17,7 @@ interface ThumbnailDoc {
   readonly category?: string;
 }
 
-interface PageThumbnail { readonly text: string; readonly version?: string }
+interface PageThumbnail { readonly text: string; readonly short?: string; readonly version?: string }
 
 const pages: Record<string, Record<string, PageThumbnail> | undefined> = config.pages;
 
@@ -39,16 +41,19 @@ function getSiteThumbnail(doc: ThumbnailDoc): SiteThumbnail | null {
   const page = pages[category]?.[key];
   const color = bandColor(category);
   if (!page?.version || !color) return null;
-  return { src: `${getPostAssetDisplayUrl(`${category}/${key}/${config.imageFile}`)}?v=${page.version}`, text: page.text, color };
+  return { src: `${getPostAssetDisplayUrl(`${category}/${key}/${config.imageFile}`)}?v=${page.version}`, text: page.text, ...(page.short ? { short: page.short } : {}), color };
 }
 
 /** カードに出す画像。写真サムネイルがあればそれ（帯つき）、無ければ OGP の縮小。client へ渡すときはこの形で渡す（台帳を client に読ませない） */
 export interface CardImage {
   readonly src: string;
   readonly band: SiteThumbnail | null;
+  /** 写真が読めなかったときの代わり（記事の OGP）。写真でないカードは src と同じなので持たない */
+  readonly fallback?: string | undefined;
 }
 
 export function getCardImage(doc: ThumbnailDoc): CardImage {
   const band = getSiteThumbnail(doc);
-  return { src: band?.src ?? getOgpDisplayUrl(doc.slug), band };
+  const ogp = getOgpDisplayUrl(doc.slug);
+  return band ? { src: band.src, band, fallback: ogp } : { src: ogp, band: null };
 }

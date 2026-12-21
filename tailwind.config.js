@@ -163,11 +163,13 @@ module.exports = {
         'card-content': 'var(--radius-card-content)',
         'card-section': 'var(--radius-card-section)',
         'card-hero': 'var(--radius-card-hero)',
+        'card-nav': 'var(--radius-card-nav)',
       },
       boxShadow: {
         'card-content': 'var(--shadow-card-content)',
         'card-section': 'var(--shadow-card-section)',
         'card-hover': 'var(--shadow-card-hover)',
+        'card-nav': 'var(--shadow-card-nav)',
         'soft': 'var(--shadow-soft)',
         'lift': 'var(--shadow-lift)',
       },

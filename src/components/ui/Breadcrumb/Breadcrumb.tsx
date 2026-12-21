@@ -11,12 +11,12 @@ export interface Crumb {
  */
 export default function Breadcrumb({ items, className = 'mb-3' }: { readonly items: readonly Crumb[]; readonly className?: string }) {
   return (
-    <nav aria-label="breadcrumb" className={`flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-px-11 uppercase tracking-widest text-(--ink-muted) ${className}`}>
+    <nav aria-label="breadcrumb" className={`flex flex-wrap items-center gap-x-2 gap-y-3 font-mono text-px-11 uppercase tracking-widest text-(--ink-muted) ${className}`}>
       {items.map((c, i) => (
         <span key={`${c.label}-${i}`} className="flex min-w-0 items-center gap-2">
           {i > 0 && <span aria-hidden="true" className="opacity-60">›</span>}
           {c.href
-            ? <Link href={c.href} className="focus-ring transition-colors hover:text-(--accent)">{c.label}</Link>
+            ? <Link href={c.href} className="focus-ring -my-1.5 inline-flex min-h-8 items-center py-1.5 transition-colors hover:text-(--accent)">{c.label}</Link>
             : <span className="truncate">{c.label}</span>}
         </span>
       ))}

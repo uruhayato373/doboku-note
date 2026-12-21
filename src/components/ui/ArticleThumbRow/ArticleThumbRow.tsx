@@ -2,6 +2,8 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import ContentThumbnail from '@/components/ui/ContentThumbnail';
 import RankMarker from '@/components/ui/RankMarker/RankMarker';
+import NavChevron from '@/components/ui/NavChevron/NavChevron';
+import { bandSupplement } from '@/lib/thumbnail-band';
 import type { CardImage } from '@/lib/site-thumbnail';
 
 type Variant = 'card' | 'rail' | 'feed';
@@ -35,24 +37,31 @@ interface ArticleThumbRowProps {
   readonly framed?: boolean;
   /** feed だけ: サムネイルの幅の型（compact: 124/168px・wide: 128/188/204px） */
   readonly thumb?: 'compact' | 'wide';
+  /** feed だけ: 写真の下帯を出すか（既定は出す。トップの新着は題名と重なるので省く・DN-1514）。小型の card・rail は常に省く */
+  readonly band?: boolean;
+  /** feed・framed だけ: 右端に共通のシェブロンを出す（トップの新着） */
+  readonly chevron?: boolean;
   /** 計測の属性（data-cta-label 以外）。そのままリンクへ付ける */
   readonly data?: Readonly<Record<`data-${string}`, string>>;
 }
+
 
 /**
  * 小型サムネイルつきの 1 行リンク（左に OGP 比のサムネイル・右にタイトル）。リンクの data-thumb で写真と OGP の表示・クリックを分けて計測する。
  * サムネイルの縦横比は self-start で保つ（親 flex の align-items:stretch がサムネを文字の列の高さに引き伸ばす・2026-07-15）。
  */
-export default function ArticleThumbRow({ href, title, caption, image, ctaLabel, variant = 'card', rank, eager = false, headingLevel: Heading = 'h3', eyebrow, meta, framed = false, thumb: thumbSize = 'compact', data }: ArticleThumbRowProps) {
+export default function ArticleThumbRow({ href, title, caption, image, ctaLabel, variant = 'card', rank, eager = false, headingLevel: Heading = 'h3', eyebrow, meta, framed = false, thumb: thumbSize = 'compact', band = true, chevron = false, data }: ArticleThumbRowProps) {
   const label = { ...data, ...(image ? { 'data-thumb': image.band ? 'photo' : 'ogp' } : {}), ...(ctaLabel ? { 'data-cta-label': ctaLabel } : {}) };
   if (variant === 'feed') {
     const width = thumbSize === 'wide' ? 'w-[128px] sm:w-[188px] md:w-[204px]' : 'w-[124px] sm:w-[168px]';
+    // sizes は CSS の実幅と同じ境界（sm＝640px・md＝768px ちょうどを含む min-width を大きい順に）
+    const sizes = thumbSize === 'wide' ? '(min-width: 768px) 204px, (min-width: 640px) 188px, 128px' : '(min-width: 640px) 168px, 124px';
     const row = (
         <Link href={href} {...label} className={framed
-          ? 'focus-ring card-surface-section group flex gap-3 p-4 transition-[border-color,box-shadow] hover:border-(--accent) hover:shadow-card-hover sm:gap-4 sm:p-5'
+          ? `focus-ring nav-tile nav-chevron-host group gap-3 p-3 sm:gap-4 sm:p-4 ${chevron ? 'items-center' : 'items-start'}`
           : 'focus-ring group flex gap-3 py-4 sm:gap-4'}>
-          {image && <div className={`relative aspect-1200/630 ${width} shrink-0 self-start overflow-hidden border border-(--rule-soft) bg-(--bg)`}>
-            <ContentThumbnail src={image.src} band={image.band} eager={eager} {...(thumbSize === 'wide' ? { sizes: '(max-width: 640px) 128px, (max-width: 768px) 188px, 204px' } : {})} />
+          {image && <div data-thumb-frame="" className={`relative aspect-1200/630 ${width} shrink-0 self-start overflow-hidden ${framed ? 'rounded-[8px]' : 'border border-(--rule-soft)'} bg-(--bg)`}>
+            <ContentThumbnail src={image.src} fallback={image.fallback} band={band ? image.band : null} eager={eager} sizes={sizes} />
           </div>}
           <div className="flex min-w-0 flex-1 gap-2.5">
             {rank != null && <RankMarker rank={rank} />}
@@ -65,21 +74,25 @@ export default function ArticleThumbRow({ href, title, caption, image, ctaLabel,
               {meta}
             </div>
           </div>
+          {framed && chevron && <NavChevron />}
         </Link>
     );
     return framed ? row : <li className="border-b border-(--rule-soft) last:border-b-0">{row}</li>;
   }
+  // 96px の小型枠は帯を描かない（DN-1514・帯の末尾が切れていた）。帯にしか無い識別の語は題名の隣に補う
   const thumbnail = image && (
-    <span className="block aspect-1200/630 w-24 shrink-0 self-start overflow-hidden rounded-card-inline bg-(--bg)">
-      <ContentThumbnail src={image.src} band={image.band} sizes="96px" />
+    <span data-thumb-frame="" className="block aspect-1200/630 w-24 shrink-0 self-start overflow-hidden rounded-card-inline bg-(--bg)">
+      <ContentThumbnail src={image.src} fallback={image.fallback} band={image.band} frame="small" sizes="96px" />
     </span>
   );
+  const extra = bandSupplement(title, image?.band);
+  const titleText = extra ? <>{title}<span className="ml-1 font-normal text-(--ink-muted)">（{extra}）</span></> : title;
   if (variant === 'rail') {
     return (
       <Link href={href} {...label} className="focus-ring flex min-h-11 items-start gap-3 text-sm text-brand hover:underline">
         {rank != null && <RankMarker rank={rank} />}
         {thumbnail}
-        <span className="line-clamp-2 min-w-0 font-semibold">{title}</span>
+        <span className="line-clamp-2 min-w-0 font-semibold">{titleText}</span>
       </Link>
     );
   }
@@ -91,7 +104,7 @@ export default function ArticleThumbRow({ href, title, caption, image, ctaLabel,
     >
       {thumbnail}
       <span className="min-w-0 flex-1">
-        <span className="line-clamp-2 text-sm font-semibold text-brand group-hover:underline">{title}</span>
+        <span className="line-clamp-2 text-sm font-semibold text-brand group-hover:underline">{titleText}</span>
         {/* line-clamp は display:-webkit-box を使う。block を足すと打ち消され 2 行で切れない（2026-11-26） */}
         {caption && <span className="mt-0.5 line-clamp-2 text-xs text-(--ink-muted)">{caption}</span>}
       </span>

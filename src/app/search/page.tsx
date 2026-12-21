@@ -35,7 +35,7 @@ export default function SearchPage() {
     <PageHeader
       variant="inline"
       titleSize="lg"
-      breadcrumb={[{ label: "Home", href: "/" }, { label: "Search" }]}
+      breadcrumb={[{ label: "ホーム", href: "/" }, { label: "記事検索" }]}
       title="記事検索"
       lead="キーワードを入力して記事・キーワードページを探す"
       className="mb-6"

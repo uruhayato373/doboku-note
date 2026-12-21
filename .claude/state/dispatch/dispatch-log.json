@@ -18185,6 +18185,46 @@
       "changes": {
         "時期": "2026-12..2027-01"
       }
+    },
+    {
+      "id": "DN-1514",
+      "at": "2026-12-21",
+      "task": "関連記事の96pxサムネイルで写真の帯の末尾が切れる表示を直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-21",
+      "executor": "claude-code",
+      "session": "card-ui-1221",
+      "outcome": "done",
+      "note": "",
+      "verification": "site-width-census 全2,770ページ×24幅×明暗: 写真帯の溢れ 172,826→0 フレーム（96px枠・新着は帯なし 778,830 枠）・表示中の帯 100,230 本すべて収まる。nav-thumb-tracking・article-end-thumbnails・thumbnail-band テスト合格",
+      "commit": "495d92f27fb9",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/thumbnail-band.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1515",
+      "at": "2026-12-21",
+      "task": "テーマの手順番号・公的基準の比較ラベル・PDCAの小文字のコントラストを改善する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-21",
+      "executor": "claude-code",
+      "session": "card-ui-1221",
+      "outcome": "done",
+      "note": "",
+      "verification": "JS 有効の実ブラウザで明暗を実測: テーマ詳細の手順番号 2.06→4.5以上（暗色の不合格 14→0）、基準書比較の近畿版 3.89→合格（比較を展開して測定）、PDCA 4文字 2.15〜3.76→4.78〜8.37。site-width-census 375/993/1280×明暗のコントラスト不合格グループ 9→1（残りは画像遮断による白地白文字の既知の偽陽性）",
+      "commit": "495d92f27fb9",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/dn1515-contrast.test.mjs"
+      },
+      "plan": null
     }
   ]
 }

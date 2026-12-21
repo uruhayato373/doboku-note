@@ -47,8 +47,9 @@ export default function LawsPage() {
       {groups.map(({ topic, pages: list }, i) => (
         <SectionBlock key={topic.slug} divider={i === 0 ? 'none' : 'top'} ariaLabel={`${topic.label}の法令`}>
           <h2 className="mb-2 font-serif text-2xl font-bold text-(--ink)">{topic.label}の法令</h2>
-          <p className="mb-4 text-sm">
-            <ButtonLink href={topicPath(topic.slug)} variant="text">{topic.label}のテーマ（記事・計画・審議会）を見る<Arrow /></ButtonLink>
+          <p className="mb-4 flex flex-wrap items-center gap-x-3 text-sm">
+            <ButtonLink href={topicPath(topic.slug)} variant="text">{topic.label}のテーマへ<Arrow /></ButtonLink>
+            <span className="text-(--ink-muted)">記事・計画・審議会をまとめて見られます</span>
           </p>
           <ul className="grid gap-4 md:grid-cols-2" data-cta="nav" data-cta-label="laws-index">
             {list.map((d) => (

@@ -44,7 +44,7 @@ export default function PeConstructionRoadmap() {
               <h3 className="font-serif text-px-18 font-black text-(--ink)">{step.label}</h3>
             </div>
             <p className="mt-1 text-px-14 leading-7 text-(--ink-body)">{step.summary}</p>
-            <LinkRowList className="mt-2 border-t border-(--rule-soft)">
+            <LinkRowList framed className="mt-3">
               {step.docs.map((doc) => (
                 <LinkRow
                   key={doc.slug}
