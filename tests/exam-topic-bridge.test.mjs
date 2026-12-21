@@ -42,3 +42,13 @@ test('解説のタグ（<ExamPoint> など）を外して中の文字だけ残�
     assert.ok(!/[<>]/.test(q.explanation), `${slug}: ${q.explanation.slice(0, 40)}`);
   }
 });
+
+test('記事末の解説に太字の記法（**）が文字のまま出ない（DN-1516）', () => {
+  // 解説は React のテキストとして出す。正誤の印を抜いた跡で閉じの ** が離れた形（**…不適当 **）が画面に出ていた
+  for (const slug of examTopicBridgeSlugs()) {
+    const q = resolveExamTopicQuestion(slug);
+    assert.ok(!q.explanation.includes('*'), `${slug}: ${q.explanation.slice(0, 60)}`);
+  }
+  const asphalt = resolveExamTopicQuestion('civil-practice-asphalt-materials-types');
+  assert.match(asphalt.explanation, /用途の取り違えで不適当$/);
+});

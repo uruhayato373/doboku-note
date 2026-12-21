@@ -55,6 +55,14 @@ function stripTags(text: string): string {
   return out;
 }
 
+/**
+ * 解説の太字の記法（`**…**`）を外す。解説は React のテキストとして出すので、記法がそのまま画面に出ていた。
+ * 正誤の印（✅/❌）を抜いた跡の空白で閉じの ** が離れた形（`**…不適当 **`）もあるので、記号だけを落とす（DN-1516）
+ */
+function stripEmphasis(text: string): string {
+  return text.replace(/\*\*/g, '').replace(/[ \t]+([。、，．])/g, '$1');
+}
+
 let flat: (Question & { year: string })[] | null = null;
 function allQuestions() {
   flat ??= YEARS.flatMap((y) => y.questions.map((q) => ({ ...q, year: y.year })))
@@ -73,7 +81,7 @@ export function resolveExamTopicQuestion(slug: string): ExamTopicQuestion | null
   if (!q) return null;
   const examSlug = `primary-${q.year}-${q.part.toLowerCase()}`;
   const tb = Q2T[examSlug]?.[`問題-${q.no}`]?.[0];
-  const explanation = stripTags(q.optionExplanations?.find((e) => e.num === q.correct)?.text ?? '').trim();
+  const explanation = stripEmphasis(stripTags(q.optionExplanations?.find((e) => e.num === q.correct)?.text ?? '')).trim();
   return {
     label: `${examYearLabel(q.year)} 第1次検定 No.${q.no}`,
     body: q.body,

@@ -157,6 +157,22 @@ test('inspectInPage: 段落につながった表の区切り行（DN-0916 の形
   }
 });
 
+test('inspectInPage: 原文の <<Entity>> と ******.p21 は記法の残りにしない・閉じない太字とタグは拾う（DN-1516）', () => {
+  const run = (text) => {
+    globalThis.document = {
+      documentElement: { clientWidth: 375, scrollWidth: 375 },
+      body: { querySelectorAll: () => [] },
+      querySelectorAll: () => [],
+      querySelector: (sel) => (sel === 'main' ? { cloneNode: () => ({ querySelectorAll: () => [], textContent: `${'本文'.repeat(100)}${text}` }) } : null),
+    };
+    try { return inspectInPage().filter((i) => i.type === 'markup').map((i) => i.detail.split(':')[0]); } finally { delete globalThis.document; }
+  };
+  assert.deepEqual(run('ここで，ステレオタイプ<<Entity>>は，概念的なデータ'), []);
+  assert.deepEqual(run('格納すること******.p21 【図形 SXF データ】図形データ ＋ ******.saf'), []);
+  assert.deepEqual(run('「プライムコート」は**用途の取り違えで不適当 **この年度'), ['太字記法']);
+  assert.deepEqual(run('本文 <Callout type="info">'), ['JSX タグ']);
+});
+
 test('SHOT_TARGETS: 拡大表示の dialog の中の同じ図を撮る対象に入れない（非表示なので時間切れで章ごと落ちる）', () => {
   const figures = SHOT_TARGETS.split(', ').filter((selector) => selector.includes('img'));
   assert.equal(figures.length, 1);
