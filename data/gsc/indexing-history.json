@@ -3676,6 +3676,27 @@
         "/standards/kanto/manual/1-10",
         "/standards/kanto/manual/1-9"
       ]
+    },
+    {
+      "runId": "2026-12-21T22-40-08Z",
+      "collectedAt": "2026-12-21T22:40:08.586Z",
+      "mode": "commit",
+      "status": "no-requests",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 4,
+      "accepted": 0,
+      "alreadyIndexed": 3,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-first-stage/primary/h24-fisheries",
+        "/exam/applied-information-engineer/secondary/r06h-q07",
+        "/exam/applied-information-engineer/primary/r06a-strategy",
+        "/exam/applied-information-engineer/guide/overview"
+      ],
+      "acceptedSlugs": []
     }
   ]
 }
