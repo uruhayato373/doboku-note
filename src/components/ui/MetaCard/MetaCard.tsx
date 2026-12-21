@@ -50,6 +50,8 @@ interface MetaCardProps {
    * デリゲートリスナーが配下リンクのクリックを internal_nav_click として拾う。
    */
   trackNav?: string | undefined;
+  /** ページ内リンクの行き先にするときの id（基準書の節末の「資料内を移動へ戻る」）。id を付けたら tabIndex={-1} でフォーカスを受ける */
+  id?: string | undefined;
   children?: ReactNode;
 }
 
@@ -93,12 +95,14 @@ export default function MetaCard({
   interactive = false,
   className = '',
   trackNav,
+  id,
   children,
 }: MetaCardProps) {
   const finalClassName = ['card-surface-section', interactive ? 'card-interactive hover:shadow-card-hover' : '', PADDINGS[padding], className].filter(Boolean).join(' ');
   const trackAttrs = trackNav ? { 'data-cta': 'nav', 'data-cta-label': trackNav } : {};
+  const targetAttrs = id ? { id, tabIndex: -1 } : {};
   return (
-    <Tag aria-label={ariaLabel} className={finalClassName} {...trackAttrs}>
+    <Tag aria-label={ariaLabel} className={id ? `${finalClassName} scroll-mt-16 outline-none focus-visible:outline-2 focus-visible:outline-(--accent)` : finalClassName} {...trackAttrs} {...targetAttrs}>
       {title && <CardHeader title={title} lead={lead} eyebrow={eyebrow} titleAside={titleAside} icon={icon} serifTitle={serifTitle} compact={padding === 'compact'} />}
       {children}
     </Tag>

@@ -37,6 +37,7 @@
   --text-px-32: 32px;
   --text-px-38: 38px;
   --text-px-40: 40px;
+  --text-px-44: 44px;
   --text-px-48: 48px;
   --text-px-56: 56px;
 }
@@ -510,8 +511,9 @@
      3〜4 列表は min-width:max-content を付けると 700〜950px 溢れて横スクロールを強制されてしまう
      （付けなければ 0px で折り返して収まる）。収まる表は従来どおり折り返させる。 */
   & .table-scroll {
-    @apply mx-4 my-6;
-    width: calc(100% - 2rem);
+    /* 横の余白は本文と同じ（2026-12-21 §4.2・狭い本文で表の左右 16px ずつを本文に返す） */
+    @apply mx-0 my-6;
+    width: 100%;
     overflow-x: auto;
     overscroll-behavior-x: contain; /* 端まで来てもページ全体が横に動かない */
     /* 横にはみ出す表の「続きがある」手がかり: 右端（未読側）にだけ影を出し、
@@ -863,8 +865,9 @@
      3〜4 列表は min-width:max-content を付けると 700〜950px 溢れて横スクロールを強制されてしまう
      （付けなければ 0px で折り返して収まる）。収まる表は従来どおり折り返させる。 */
   .prose-blog & {
-    @apply mx-4 my-6;
-    width: calc(100% - 2rem);
+    /* 横の余白は本文と同じ（2026-12-21 §4.2・狭い本文で表の左右 16px ずつを本文に返す） */
+    @apply mx-0 my-6;
+    width: 100%;
     overflow-x: auto;
     overscroll-behavior-x: contain; /* 端まで来てもページ全体が横に動かない */
     /* 横にはみ出す表の「続きがある」手がかり: 右端（未読側）にだけ影を出し、
@@ -914,11 +917,13 @@
     --radius-card-content: 0;    /* 標準カード・表・details・pre・KaTeX display */
     --radius-card-section: 0;    /* MetaCard 等の大カード */
     --radius-card-hero: 0;       /* トップ hero */
+    --radius-card-nav: 12px;     /* 行き先を選ぶカード（入口のタイル A・区切り線の一覧 B）。2026-12-21 表示監査で直角から変更 */
 
     /* 影 — 2 層ソフトシャドウ（slate 寒色 rgb(15 23 42) で紙面に馴染ませる） */
     --shadow-card-content: 0 1px 2px rgb(15 23 42 / 0.04), 0 2px 8px rgb(15 23 42 / 0.05);
     --shadow-card-section: 0 1px 3px rgb(15 23 42 / 0.04), 0 6px 20px rgb(15 23 42 / 0.06);
     --shadow-card-hover: 0 2px 4px rgb(15 23 42 / 0.06), 0 12px 32px rgb(15 23 42 / 0.10);
+    --shadow-card-nav: 0 1px 2px rgb(15 23 42 / 0.04), 0 2px 6px rgb(15 23 42 / 0.05); /* 入口のタイル A の弱い影 */
 
     /* Editorial shadows (handoff) */
     --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04);
@@ -988,6 +993,13 @@
     --hero-cta-button-hover: #0e6e59;
     --hero-cta-sub-ink: #16314f;             /* 白帯（サブコピー）の文字＝濃紺 */
 
+    /* DN-1515 コントラスト（通常文字 4.5:1 以上）。学習順の番号・比較ページの近畿版ラベル・PDCA の丸 */
+    --step-badge-bg: #2a5f96;
+    --step-badge-ink: #ffffff;
+    --compare-target-bg: #fde8e8;
+    --compare-target-ink: #7f1d1d;
+    --pdca-note-ink: #101722;
+
     /* Editorial palette — Soft Editorial (2026-07). 紺のアイデンティティを保ちつつ
        1 段明るく・寒色寄せ。全て WCAG AA 以上（accent 6.6:1 / body 11.4:1 / muted 4.9:1）。
        SVG 系 --color-*・Callout --ct-*・試験色 --exam-* は凍結（このパレット外）。 */
@@ -1022,6 +1034,13 @@
        ≤576px の記事カード横 gutter。記事カードの max-zenn-sp:px と、設問カード .prose-blog details の
        フルブリード相殺（margin -X ＋ 内側 padding X）が同じ値を参照し、モバイルの単層 gutter を一元管理する。 */
     --article-gutter-sp: 16px;
+
+    /* 記事の外周・列間・記事カードの内側の横余白（2026-12-21 表示監査 §4.2）。577px と 993px（右欄が出る幅）では
+       本文が狭くなるので、外周 16px・列間 24px・内側 20px から始め、本文の幅が戻るにつれて従来の値（40・40・44px）へ徐々に戻す。
+       画面幅の段階で急に変えない（769px のメニュー切替で本文が急に狭くならない）。≤576px は --article-gutter-sp の単層のまま */
+    --shell-gutter: 40px;
+    --shell-gap: 40px;
+    --article-pad: 40px;
 
     /* 写真上のHero専用トークン。背景画像差し替え時の調整点をここに限定する。 */
     --hero-ink: #0f172a;
@@ -1061,6 +1080,7 @@
     --shadow-card-content: 0 1px 2px 0 rgb(0 0 0 / 0.25);
     --shadow-card-section: 0 1px 3px 0 rgb(0 0 0 / 0.30);
     --shadow-card-hover: 0 2px 4px rgb(0 0 0 / 0.30), 0 12px 32px rgb(0 0 0 / 0.40);
+    --shadow-card-nav: 0 1px 2px rgb(0 0 0 / 0.30);
 
     --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.25);
     --shadow-lift: 0 2px 8px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.4);
@@ -1100,6 +1120,13 @@
     --exam-fundamental-information-engineer: #6fb3d1;
     --exam-applied-information-engineer: #9d8fdc;
     --exam-administrative-scrivener: #d1a477;
+
+    /* DN-1515 コントラスト（dark）。値は light と対 */
+    --step-badge-bg: #93b8e0;
+    --step-badge-ink: #181a1f;
+    --compare-target-bg: #7f1d1d;
+    --compare-target-ink: #ffffff;
+    --pdca-note-ink: #101722;
 
     /* Editorial palette — Soft Editorial dark (2026-07)。
        paper を bg より 1 段明るくしカードに浮遊感を与える。ink 系は寒色寄せで accent と色温度統一。 */
@@ -1439,3 +1466,130 @@ html[data-program-split="alternate"] [data-program-split-arm="primary"] {
 }
 /* 右の欄（RailStack）の 1 つ 1 つ。中身を出さなかった部品（出す商品・バナーが無い）は包みごと畳み、間隔を残さない */
 [data-rail-kind]:empty { display: none; }
+
+/* ===== 行き先を選ぶカード（2026-12-21 表示監査・design-system「行き先のカード」） =====
+   A＝入口のタイル（.nav-tile。トップの資格・実務の入口・紹介ページの資格など少数の入口）
+   B＝区切り線の一覧（.nav-list の外枠 1 つ＋.nav-row。資格一覧・記事・年度・章などを読み比べる一覧）
+   --key は資格の色（無ければ accent）。B のホバーでは文字色を変えず（資格名は ink のまま）、資格の色は左の線と淡い面だけに使う。 */
+@layer components {
+  .nav-tile {
+    --key: var(--accent);
+    --fade: color-mix(in srgb, var(--key) 12%, var(--paper));
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--rule-soft);
+    border-radius: var(--radius-card-nav);
+    box-shadow: var(--shadow-card-nav);
+    transition: border-color var(--dur-fast) var(--ease-soft), background-color var(--dur-fast) var(--ease-soft), box-shadow var(--dur-fast) var(--ease-soft);
+  }
+  .nav-tile:hover {
+    border-color: color-mix(in srgb, var(--key) 60%, var(--rule-soft));
+    background: color-mix(in srgb, var(--key) 4%, var(--paper));
+    box-shadow: var(--shadow-card-content);
+  }
+  .nav-tile:active { background: var(--fade); }
+
+  .nav-list {
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--rule-soft);
+    border-radius: var(--radius-card-nav);
+  }
+  /* 列の区切り線は行の内側の線で引き、右端と下端の線は外枠の外へ 1px 押し出して隠す（奇数件・最終行が途中で終わる場合も線が途切れない） */
+  .nav-grid { display: grid; margin: 0 -1px -1px 0; }
+  .nav-grid > li { min-width: 0; box-shadow: inset -1px 0 0 var(--rule-soft), inset 0 -1px 0 var(--rule-soft); }
+  .nav-row {
+    --key: var(--accent);
+    --fade: color-mix(in srgb, var(--key) 9%, var(--paper));
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    min-height: 48px;
+    padding: 10px 14px;
+    color: var(--ink);
+    transition: background-color var(--dur-fast) var(--ease-soft);
+  }
+  .nav-row:hover { background: var(--fade); }
+  .nav-row:active { background: color-mix(in srgb, var(--key) 16%, var(--paper)); }
+  /* 外枠の overflow で切れないよう、フォーカスの線は内側に引く */
+  .nav-list .nav-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; box-shadow: none; }
+  .nav-row-line { flex: none; width: 4px; height: 21px; border-radius: 4px; background: var(--key); }
+  /* 外枠つきの一覧に、写真つきの行（ArticleThumbRow feed）・広告の行・文字の行以外を混ぜたとき。行の左右に外枠からの余白を取り、行自身の下線は外枠の区切り線と重ねない */
+  .nav-list .nav-grid > li > :not(.link-row, .nav-row) { margin-inline: 14px; }
+  .nav-list .nav-grid > li { border-bottom-width: 0; }
+  /* LinkRow を外枠つきの一覧（LinkRowList framed）に置いたときの行。外枠の内側に余白を取り、ホバーは淡い面（文字色は変えない） */
+  .nav-list .link-row { padding-inline: 14px; transition: background-color var(--dur-fast) var(--ease-soft); }
+  .nav-list a.link-row:hover { background: color-mix(in srgb, var(--accent) 7%, var(--paper)); }
+  .nav-list a.link-row:active { background: color-mix(in srgb, var(--accent) 13%, var(--paper)); }
+  .nav-list .link-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; box-shadow: none; }
+
+  .nav-chevron { flex: none; margin-left: auto; color: var(--accent); transition: transform var(--dur-fast) var(--ease-soft); }
+  :is(.nav-tile, .nav-row, .nav-chevron-host):is(:hover, :focus-visible) .nav-chevron-next { transform: translateX(2px); }
+  :is(.nav-tile, .nav-row, .nav-chevron-host):is(:hover, :focus-visible) .nav-chevron-prev { transform: translateX(-2px); }
+
+  @media (min-width: 640px) {
+    .nav-row, .nav-list .link-row { padding-inline: 18px; }
+    .nav-list .nav-grid > li > :not(.link-row, .nav-row) { margin-inline: 18px; }
+  }
+
+  /* トップの資格の入口（A）。679px まではカード上段の左に目印・右に矢印、下段に資格名。680px からは目印・名前・矢印の横並び */
+  .exam-tile {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 28px auto;
+    align-items: center;
+    gap: 5px 4px;
+    min-height: 88px;
+    padding: 9px 12px;
+  }
+  .exam-tile > .exam-mark { grid-column: 1; grid-row: 1; justify-self: start; }
+  .exam-tile > .exam-tile-go { grid-column: 2; grid-row: 1; }
+  .exam-tile > .exam-tile-name { grid-column: 1 / -1; grid-row: 2; align-self: start; }
+  .exam-mark {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 28px;
+    border-radius: 7px;
+    background: var(--fade);
+    /* 目印の文字（級の数字）は資格色を本文色へ寄せて淡い面の上でも読める濃さにする */
+    color: color-mix(in srgb, var(--key) 78%, var(--ink));
+    line-height: 1;
+  }
+  @media (min-width: 680px) {
+    .exam-tile { display: flex; min-height: 76px; padding: 12px 18px; gap: 14px; }
+    .exam-tile > .exam-tile-name { align-self: center; }
+    .exam-mark { width: 42px; height: 42px; border-radius: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nav-tile, .nav-row, .nav-chevron, .nav-list .link-row { transition: none; }
+    :is(.nav-tile, .nav-row, .nav-chevron-host):is(:hover, :focus-visible) .nav-chevron { transform: none; }
+  }
+  @media (forced-colors: active) {
+    .nav-tile, .nav-list { border-color: CanvasText; }
+    .nav-row-line { background: CanvasText; }
+  }
+}
+
+/* 記事の余白の傾斜（上の --shell-gutter・--shell-gap・--article-pad の説明を参照）。993px で右欄 316px が入り本文が狭くなるので、そこから再び傾斜させる */
+@media (min-width: 577px) and (max-width: 992.98px) {
+  :root {
+    --shell-gutter: clamp(16px, calc(5.783vw - 17.37px), 40px);
+    --article-pad: clamp(20px, calc(4.819vw - 7.81px), 40px);
+  }
+}
+@media (min-width: 993px) {
+  :root {
+    --shell-gutter: clamp(16px, calc(8.362vw - 67.04px), 40px);
+    --shell-gap: clamp(24px, calc(5.575vw - 31.36px), 40px);
+    --article-pad: clamp(20px, calc(8.362vw - 63.04px), 44px);
+  }
+}
