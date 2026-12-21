@@ -1,8 +1,7 @@
 import LinkRow, { LinkRowList } from '@/components/ui/LinkRow/LinkRow';
 import RankMarker from '@/components/ui/RankMarker/RankMarker';
-import LinkTile from '@/components/ui/LinkTile/LinkTile';
 // バレル @/components/home を通すと LatestArticles 等まで client バンドルへ入る。実体を直接 import する。
-import { ExamCard } from "@/components/home/ExamCards";
+import { ExamList } from "@/components/home/ExamCards";
 import type { ExamData } from "@/lib/home-exam-cards";
 import { type CategoryDef } from "@/lib/categories";
 import { getCategoryHubPath } from '@/lib/categories';
@@ -29,7 +28,7 @@ interface SearchZeroStateProps {
  * 「試験から探す」(全資格カテゴリ) と「よく読まれている記事」(GA4 上位) の 2 導線を提示して
  * 検索語を思いつかないユーザーを回遊させる。popular はデータ無しなら graceful 非表示。
  *
- * 「試験から探す」はトップページ（ExamCards）と同じ写真背景カードを流用（DN-0079③・2026-08-28）。
+ * 「試験から探す」はトップページと同じ資格の名前・順・行き先を、一覧の B（ExamList）で出す（2026-12-21。トップは A のタイル）。
  * 資格に紐づかないカテゴリ（civil-practice 等）は home-exam-cards.json にエントリが無いため
  * 資格カードには出せず、従来どおりシンプルなテキストカードで別枠に残す。
  */
@@ -39,27 +38,17 @@ export function SearchZeroState({ examCards, otherCategories, popular }: SearchZ
       <section>
         <h2 className="font-serif text-lg font-bold text-(--ink) mb-1">試験から探す</h2>
         <p className="text-sm text-(--ink-muted) mb-4">資格ごとのまとめページへ</p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {examCards.map((e) => (
-            <ExamCard key={e.slug} e={e} />
-          ))}
-        </div>
+        <ExamList exams={examCards} fit="container" />
       </section>
 
       {otherCategories.length > 0 && (
         <section>
           <h2 className="font-serif text-lg font-bold text-(--ink) mb-1">その他のカテゴリ</h2>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <LinkRowList framed className="mt-3">
             {otherCategories.map((cat) => (
-              <LinkTile
-                key={cat.slug}
-                href={getCategoryHubPath(cat.slug)}
-                serif
-                title={cat.label}
-                description={cat.subtitle}
-              />
+              <LinkRow key={cat.slug} href={getCategoryHubPath(cat.slug)} title={cat.label} description={cat.subtitle} tone="ink" />
             ))}
-          </div>
+          </LinkRowList>
         </section>
       )}
 
@@ -68,7 +57,7 @@ export function SearchZeroState({ examCards, otherCategories, popular }: SearchZ
         <section className="zenn-desktop:hidden">
           <h2 className="font-serif text-lg font-bold text-(--ink) mb-1">よく読まれている記事</h2>
           <p className="text-sm text-(--ink-muted) mb-4">アクセスの多い記事から</p>
-          <LinkRowList as="ol" className="card-surface-content overflow-hidden px-4 shadow-none">
+          <LinkRowList as="ol" framed>
             {popular.map((item) => (
               <LinkRow key={item.href} href={item.href} title={item.title} marker={<RankMarker rank={item.rank} />} serif tone="ink" />
             ))}
