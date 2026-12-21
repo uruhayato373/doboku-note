@@ -231,6 +231,13 @@ function escapeBlockStart(text) {
 }
 
 const RE_MD_HEADING = /^#{1,6}[ 　]+(\S.*)$/;
+const RE_MD_BOLD_LINE = /^\*\*([^*]+)\*\*$/;
+/**
+ * XML の 1 行（`<?xml`・`<!DOCTYPE`・`<!ELEMENT`・`<!ATTLIST`・`<!--`（原本の `<!—` も）・`<タグ>`・`</タグ>` で始まる）か、
+ * 版面の折り返しでタグやコメントの途中から始まる行（`ージョン情報>`・`****-->`）。段落としてまとめるのは 2 行以上の連なりだけ（ページの変わり目で 2 行だけ残る形がある）
+ */
+const RE_XML_LINE = /^\s*(?:<(?:\?xml|!DOCTYPE|!ELEMENT|!ATTLIST|!ENTITY|!--|!—|\/?[A-Za-z\u3040-\u30ff\u4e00-\u9fff][^<>]*>)|[^<>\s。、]{1,40}>|[^<>]*-->\s*$)/;
+const XML_SAMPLE_MIN_LINES = 2;
 
 /**
  * 画像から起こしたページ（review-status: visual-transcribed）は、文字起こしが見出しを `### …`、表を GFM
@@ -246,6 +253,13 @@ function renderTranscribedMarkdown(entries, { standardFigureTitles = false } = {
   if (lines.length === 0) return null;
   if (lines.every((line) => RE_MD_HEADING.test(line))) {
     return { blocks: lines.map((line) => `**${escapeInline(line.match(RE_MD_HEADING)[1])}**`), table: false };
+  }
+  // 文字起こしが図の題名を太字（`**図6－5　コバリーの図**`）で書いた行。平文として escape すると ** がそのまま画面に出ていた（DN-1516）
+  // 図の番号を持つ題名なら、他の図の題名と同じくキャプション・原本から切り出した図・SourceRef にする
+  if (lines.every((line) => RE_MD_BOLD_LINE.test(line))) {
+    const inner = lines.map((line) => line.match(RE_MD_BOLD_LINE)[1].trim());
+    if (inner.length === 1 && isFigureCaption(inner[0], { standardTitles: standardFigureTitles })) return { blocks: [], table: false, figureTitle: inner[0] };
+    return { blocks: inner.map((text) => `**${escapeInline(text)}**`), table: false };
   }
   // 見出しと区切りだけの GFM で、図の題名（`| G型　標準図 | 長期間の路側工事 | 夜間工事 |`）は図のキャプションにする（DN-1053）
   if (lines.length === 2 && RE_GFM_ROW.test(lines[0]) && RE_GFM_SEPARATOR.test(lines[1])) {
@@ -404,8 +418,22 @@ function renderChapter(chapter, tableOutcomes = [], tableOverrides = new Map(), 
   });
   const pendingAbsorbed = new Map();
 
+  // XML の出力例（`<?xml …?>`・`<基礎情報>` が 1 行ずつ並ぶ）は段落に割ると山括弧のタグが本文に連なって読めない（DN-1516）。
+  // 全行がタグで始まる段落が続く間はまとめ、原文の行のままコードブロックで出す
+  let xmlLines = [];
+  const flushXml = () => {
+    // 表のコードブロック（```text・検査 14 が版面のまま残った表として数える）と分けて ```xml にする
+    if (xmlLines.length >= XML_SAMPLE_MIN_LINES) push(['```xml', ...xmlLines, '```'].join('\n'));
+    else xmlLines.forEach((line) => push(escapeBlockStart(escapeInline(line))));
+    xmlLines = [];
+  };
   for (const node of chapter.nodes) {
     if (absorbedNodes.has(node)) continue;
+    if (node.type === 'paragraph' && node.role !== 'heading' && node.lines.length && node.lines.every((line) => RE_XML_LINE.test(line.text))) {
+      xmlLines.push(...node.lines.map((line) => line.text.trim()));
+      continue;
+    }
+    if (xmlLines.length) flushXml();
     if (node.role === 'heading') {
       if (node.kind === 'section' || node.kind === 'article') flushAmendments();
       if (node.kind === 'article') openArticle = `article:${node.number}`;
@@ -541,6 +569,7 @@ function renderChapter(chapter, tableOutcomes = [], tableOverrides = new Map(), 
     }
     push(escapeBlockStart(escapeInline(joinWrapped(node.lines))));
   }
+  if (xmlLines.length) flushXml();
   flushAmendments();
   const unplaced = [...rowsByArticle.values()].flat();
   if (unplaced.length) {

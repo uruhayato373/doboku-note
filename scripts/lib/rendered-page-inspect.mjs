@@ -51,9 +51,11 @@ export function inspectInPage() {
   const text = clone.textContent ?? '';
   if (text.replace(/\s/g, '').length < 150) issues.push({ type: 'main', detail: `本文 ${text.replace(/\s/g, '').length} 字` });
   const patterns = [
-    [/<\/?[A-Z][A-Za-z]+[\s/>]/, 'JSX タグ'],
+    // 二重の山括弧（UML のステレオタイプ <<Entity>>）は原文の文字なので除く（DN-1516）
+    [/(?<!<)<\/?[A-Z][A-Za-z]+[\s/>]/, 'JSX タグ'],
     [/\$\$|\\(?:frac|times|mathrm|text|sqrt|left|right)\b/, '数式記法'],
-    [/\*\*[^*\s][^*]{0,40}\*\*/, '太字記法'],
+    // 3 個以上続くアスタリスク（ファイル名の伏せ字 ******.p21）は原文の文字なので除く（DN-1516）
+    [/(?<!\*)\*\*[^*\s][^*]{0,40}\*\*(?!\*)/, '太字記法'],
     [/\]\((?:https?:|\/)/, 'リンク記法'],
     [/^#{2,4} /m, '見出し記法'],
     [/\{\/\*|\*\/\}/, 'MDX コメント'],
