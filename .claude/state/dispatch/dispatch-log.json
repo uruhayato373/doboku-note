@@ -18225,6 +18225,43 @@
         "ref": "tests/dn1515-contrast.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1516",
+      "at": "2026-12-21",
+      "task": "公開ページ 10 件の本文に未変換の記法（太字・数式・JSX 風のタグ）が残る",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-21",
+      "executor": "claude-code",
+      "session": "card-ui-1221",
+      "outcome": "updated",
+      "note": "運営者の依頼で今月着手",
+      "verification": null,
+      "commit": "d91e665128ed",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1516",
+      "at": "2026-12-21",
+      "task": "公開ページ 10 件の本文に未変換の記法（太字・数式・JSX 風のタグ）が残る",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-21",
+      "executor": "claude-code",
+      "session": "card-ui-1221",
+      "outcome": "done",
+      "note": "",
+      "verification": "本番の全 2,556 ページ＋転送 13 件の検出で記法の残りがあった 8 ページ（part-02・04 は 1-3・2-3 へ転送）を修正後の dev で同じ検出にかけ 0 ページ 0 箇所。原因 3 種（解説の印を抜いた跡の太字・基準書の太字の図の題名・XML の出力例の段落割れ）を直し、原文どおりの <<Entity>>・******.p21 は検出から外した",
+      "commit": "d91e665128ed",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/exam-topic-bridge.test.mjs"
+      },
+      "plan": null
     }
   ]
 }

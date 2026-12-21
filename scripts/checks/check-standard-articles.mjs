@@ -865,7 +865,8 @@ function checkTables(def, { manifest, agencyId, documentId, document, overrides,
       || chapter.sourcePages.some((page) => (pagePlain.get(page) ?? '').includes(stripTableSyntax(pieces.join('').replace(/\\([\\`*_[\]<>{}|.#>+-])/g, '$1'))));
     let inCode = false;
     for (let i = 0; i < lines.length; i += 1) {
-      if (/^```/.test(lines[i])) { if (!inCode) verbatimFound += 1; inCode = !inCode; continue; }
+      // 版面のまま残った表は ```text。XML の記載例（```xml・DN-1516）は表ではないので数えない
+      if (/^```/.test(lines[i])) { if (!inCode && /^```text\s*$/.test(lines[i])) verbatimFound += 1; inCode = !inCode; continue; }
       if (inCode) continue;
       // 原本と照合して組み直した表（生成器が `{/* table-override: KEY */}` を前に置く）
       const marker = lines[i].match(/^\{\/\* table-override: ([0-9a-f]{16})(?: absorbed-into ([0-9a-f]{16}))? \*\/\}$/);
