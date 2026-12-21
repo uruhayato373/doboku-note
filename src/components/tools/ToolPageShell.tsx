@@ -20,7 +20,7 @@ export default function ToolPageShell({ title, lead, children, affiliate = true 
       <PageHeader
         variant="band"
         width="760"
-        breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Tools', href: '/tools' }]}
+        breadcrumb={[{ label: 'ホーム', href: '/' }, { label: '無料ツール', href: '/tools' }]}
         label="無料ツール"
         title={title}
         {...(lead ? { lead } : {})}

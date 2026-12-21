@@ -1,8 +1,5 @@
 import ArticleThumbRow from "@/components/ui/ArticleThumbRow/ArticleThumbRow";
-import { Hash } from "lucide-react";
-import Arrow from '@/components/ui/Arrow/Arrow';
-import Pill from '@/components/ui/Pill/Pill';
-import Eyebrow from '@/components/ui/Eyebrow/Eyebrow';
+import SectionHeading from '@/components/home/SectionHeading';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { formatDotDate } from "@/lib/display-date";
 import { WIDE_CONTAINER } from '@/components/layout/container';
@@ -24,15 +21,11 @@ interface LatestArticlesProps {
 
 export default function LatestArticles({ articles }: LatestArticlesProps) {
   if (!articles || articles.length === 0) return null;
+  // 写真・資格名・日付・題名・矢印を優先し、Read と写真上の帯（題名と重なる）は省く（2026-12-21 表示監査・DN-1514）。1 列、1024px 以上で 2 列
   return (
     <section id="latest" className={`scroll-mt-24 ${WIDE_CONTAINER} py-8 sm:py-10`} data-cta="nav" data-cta-label="home-latest">
-      <div className="flex items-end justify-between mb-6 sm:mb-8 gap-4">
-        <div>
-          <h2 className="font-serif text-2xl sm:text-3xl font-black text-(--ink)">最新の記事</h2>
-          <p className="text-px-14 text-(--ink-muted) mt-1.5">現場と参考書から抽出した論点を、定期的に更新</p>
-        </div>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+      <SectionHeading>最新の記事</SectionHeading>
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2 lg:gap-x-4">
         {articles.map((a) => {
           const date = formatDotDate(a.date);
           return (
@@ -40,27 +33,16 @@ export default function LatestArticles({ articles }: LatestArticlesProps) {
               key={a.slug}
               variant="feed"
               framed
+              chevron
+              band={false}
               thumb="wide"
               href={getPublicDocPath(a.slug)}
               title={a.title}
               image={a.image}
-              eyebrow={(a.categoryLabel || date) && <span className="flex flex-wrap items-center gap-2">
-                {a.categoryLabel && <Pill size="xs" className="font-mono uppercase tracking-widest">{a.categoryLabel}</Pill>}
-                {date && <span className="font-mono text-px-10 tabular-nums">{date}</span>}
+              eyebrow={(a.categoryLabel || date) && <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                {a.categoryLabel && <span className="font-bold text-(--accent)">{a.categoryLabel}</span>}
+                {date && <span className="tabular-nums">{date}</span>}
               </span>}
-              meta={<>
-                {a.tags && a.tags.length > 0 && (
-                  <span className="mt-2 flex flex-wrap gap-3">
-                    {a.tags.slice(0, 4).map((t) => (
-                      <span key={t} className="flex items-center gap-1 font-mono text-px-10 text-(--ink-muted)"><Hash className="h-2.5 w-2.5" />{t}</span>
-                    ))}
-                  </span>
-                )}
-                <Eyebrow variant="mono" className="mt-2 inline-flex items-center gap-1.5 transition-colors group-hover:text-(--accent)">
-                  <span>Read</span>
-                  <Arrow />
-                </Eyebrow>
-              </>}
             />
           );
         })}

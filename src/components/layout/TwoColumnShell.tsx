@@ -7,13 +7,13 @@
  *
  * レイアウト値の真実源はこのファイルのみ:
  * - 外枠 cap: max-w-[1280px]
- * - カラム間 gap: gap-10（40px）
+ * - カラム間 gap: gap-10（40px）。flush-mobile（記事）は --shell-gap（993px で 24px → 1280px で 40px）
  * - サイドバー: w-[316px]（300px バナー + 内側 padding 16px を等倍で収める）・zenn-desktop（≥993px）でのみ表示
  * サイドバー幅・gap・外枠 cap を変えるときはここだけを変更する（各ページに複製しない）。
  * ドキュメント: .claude/knowledge/design-system/design-system.md §3
  *
  * gutter（外周余白）は 2 系統:
- * - 'flush-mobile' : docs 記事用。≤576px は外周 0（記事カードをフルブリードさせるため）
+ * - 'flush-mobile' : docs 記事用。≤576px は外周 0（記事カードをフルブリードさせるため）、それより広い幅は --shell-gutter（16px → 40px の傾斜・globals.css）
  * - 'default'      : category / standards 等。サイト共通の px-4 sm:px-6 lg:px-10
  */
 
@@ -22,7 +22,7 @@ import type { ReactNode } from 'react';
 type Gutter = 'flush-mobile' | 'default';
 
 const GUTTERS: Record<Gutter, string> = {
-  'flush-mobile': 'zenn-sp:px-[25px] zenn-tablet:px-10',
+  'flush-mobile': 'zenn-sp:px-(--shell-gutter)',
   default: 'px-4 sm:px-6 lg:px-10',
 };
 
@@ -58,7 +58,7 @@ export default function TwoColumnShell({
 }: TwoColumnShellProps) {
   const Body = as;
   return (
-    <div className={`max-w-[1280px] mx-auto ${GUTTERS[gutter]} flex gap-10 relative`}>
+    <div className={`max-w-[1280px] mx-auto ${GUTTERS[gutter]} flex ${gutter === 'flush-mobile' ? 'gap-(--shell-gap)' : 'gap-10'} relative`}>
       {/* 上端揃えの不変条件: aside の py-10 は main の上 padding（既定 mainClassName='py-10'、
           category は 'pt-8 sm:pt-10'＝≥993px で 40px）と同値であること。ここが唯一の縦位置供給源。
           main/aside の先頭要素に独自 margin-top を持たせない（先頭が下がって上端がズレる）。 */}

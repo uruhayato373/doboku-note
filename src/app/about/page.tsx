@@ -1,5 +1,6 @@
 import { ButtonLink } from "@/components/ui/Button/Button";
-import LinkTile from "@/components/ui/LinkTile/LinkTile";
+import { ExamCard } from "@/components/home/ExamCards";
+import { buildExamCards } from "@/lib/home-exam-cards";
 import {
   BookOpen,
   FileText,
@@ -18,6 +19,8 @@ import AuthorProfile from "@/components/ui/AuthorProfile/AuthorProfile";
 import { DEFAULT_OG_IMAGE, SITE_TITLE } from "@/lib/metadata";
 import { SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { WIDE_CONTAINER } from '@/components/layout/container';
+
+const START_EXAMS = ['civil-construction-1', 'civil-construction-2', 'pe-comprehensive-management'];
 
 export const metadata: Metadata = {
   // title template `%s | doboku-note` で自動付与されるため "doboku-note" を重ねない
@@ -277,10 +280,9 @@ export default function AboutPage() {
         <p className="text-px-15 text-(--ink-body) mb-6">
           まずは各試験のカテゴリ目次から、必要な分野にアクセスしてください。
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <LinkTile href="/exam/civil-construction-1" size="lg" serif title="1級土木施工管理技士 →" />
-          <LinkTile href="/exam/civil-construction-2" size="lg" serif title="2級土木施工管理技士 →" />
-          <LinkTile href="/exam/pe-comprehensive-management" size="lg" serif title="技術士（総合技術監理部門） →" />
+        {/* 少数の資格の入口はトップと同じ A（名前・行き先は buildExamCards と同じ正本から） */}
+        <div className="grid grid-cols-2 gap-2.5 min-[680px]:gap-3.5 lg:grid-cols-3">
+          {buildExamCards().filter((e) => START_EXAMS.includes(e.slug)).map((e) => <ExamCard key={e.slug} e={e} />)}
         </div>
       </SectionBlock>
 

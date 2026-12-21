@@ -4,6 +4,7 @@ import { ArrowUpRight, BookOpen } from 'lucide-react';
 import PageShell from '@/components/layout/PageShell';
 import PageHeader from '@/components/layout/PageHeader';
 import { WIDE_CONTAINER } from '@/components/layout/container';
+import LinksToc from '@/components/links/LinksToc';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import Arrow from '@/components/ui/Arrow/Arrow';
 import { AFFILIATE_LINK_REFERRER_POLICY, AFFILIATE_LINK_REL, AffiliatePrBadge, TrackingPixel } from '@/components/ui/AffiliateParts';
@@ -112,18 +113,8 @@ export default function LinksPage() {
     <PageShell variant="default">
       <div className={`${WIDE_CONTAINER} py-7 sm:py-10`}>
         <PageHeader title="資格別の教材・学習サポート" className="mb-4 sm:mb-6" />
-        {/* スマホは 1 行の横スクロール（資格が 18 に増え、折り返すと 1 画面目が目次で埋まり最初の資格カードに届かなかった・2026-12-12 夜間 E2E）。sm 以上は折り返す */}
-        <nav aria-label="資格の目次" className="-mx-4 mb-6 flex gap-2 overflow-x-auto border-b border-(--rule-soft) px-4 pb-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 dark:border-(--rule-soft)">
-          {catalog.map((exam) => {
-            const count = exam.materials.length + exam.support.length;
-            return (
-              <a key={exam.id} href={`#exam-${exam.id}`} title={exam.label}
-                className="focus-ring inline-flex min-h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-card-inline border border-(--rule-soft) bg-(--paper) px-3 text-sm text-(--ink) transition-colors hover:bg-(--accent-fill) hover:text-(--accent) dark:border-(--rule-soft)">
-                {exam.shortLabel}{count > 0 && <span className="text-xs text-(--ink-muted)">{count}</span>}
-              </a>
-            );
-          })}
-        </nav>
+        {/* スマホは 1 行の横スクロール＋「全資格」で展開（資格が 18 に増え、折り返すと 1 画面目が目次で埋まり最初の資格カードに届かなかった・2026-12-12 夜間 E2E）。sm 以上は折り返す */}
+        <LinksToc items={catalog.map((exam) => ({ id: exam.id, label: exam.label, shortLabel: exam.shortLabel, count: exam.materials.length + exam.support.length }))} />
         {/* 高さの違うカードを列ごとに上へ詰める（grid の行の高さに引っ張られて短いカードの下が空いていた）。並びは列の上から下へ */}
         <div className="gap-5 md:columns-2 xl:columns-3">
           {catalog.map((exam) => <div key={exam.id} className="mb-5 break-inside-avoid"><QualificationCard exam={exam} /></div>)}

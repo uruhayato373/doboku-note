@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import type { ComponentPropsWithoutRef } from 'react';
 import remarkGfm from 'remark-gfm';
 import PageShell from '@/components/layout/PageShell';
 import TwoColumnShell from '@/components/layout/TwoColumnShell';
@@ -14,7 +15,7 @@ import ArticleImage from '@/components/ui/ArticleImage/ArticleImage';
 import StandardScrollTable from '@/components/standards/StandardScrollTable';
 import StandardsAttribution from '@/components/standards/StandardsAttribution';
 import StandardDataLinks from '@/components/standards/StandardDataLinks';
-import StandardsNavigation from '@/components/standards/StandardsNavigation';
+import StandardsNavigation, { StandardsNavReturnLink } from '@/components/standards/StandardsNavigation';
 import { extractHeadings } from '@/lib/toc';
 import StandardTopicLinks from '@/components/standards/StandardTopicLinks';
 import StandardReferenceLinks from '@/components/standards/StandardReferenceLinks';
@@ -131,7 +132,19 @@ export default async function StandardChapterPage({ params }: { params: Promise<
     blockDangerousJS: true as const,
     mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: target.chapterId }), rehypeScrollableFocus, rehypeShortTableCells] },
   };
+  // 節（H2）が 2 つ以上ある長い章だけ、各節の終わりに「資料内を移動へ戻る」を置く（先頭の節の前は CSS で隠す）
+  const longChapter = !target.splitBySection && (markdown.match(/^## /gm) ?? []).length >= 2;
   const components = {
+    ...(longChapter
+      ? {
+          h2: (props: ComponentPropsWithoutRef<'h2'>) => (
+            <>
+              <StandardsNavReturnLink />
+              <h2 {...props} />
+            </>
+          ),
+        }
+      : {}),
     pre: StandardVerbatimTable,
     // 中国版に差し込んだ地方の訂正・追加のうち、原本の図（画像）を出す
     ArticleImage,
@@ -163,7 +176,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
         <MetaCard
           as="article"
           padding="none"
-          className="overflow-hidden px-10 py-12 transition-colors duration-300 zenn-desktop:px-11 max-zenn-sp:rounded-none max-zenn-sp:border-x-0 max-zenn-sp:px-(--article-gutter-sp) max-zenn-sp:py-[35px]"
+          className="overflow-hidden px-(--article-pad) py-12 transition-colors duration-300 max-zenn-sp:rounded-none max-zenn-sp:border-x-0 max-zenn-sp:px-(--article-gutter-sp) max-zenn-sp:py-[35px]"
         >
           <StandardsArticleHeader
             breadcrumb={[
@@ -207,6 +220,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
               data-standards-chapter={target.chapterId}
             >
               <SafeMdx source={withArticleNotes(withInlineSlots(linkStandardClauses(entry, markdown)), entry)} components={components} options={mdxOptions} />
+              {longChapter && <StandardsNavReturnLink />}
             </div>
           )}
 

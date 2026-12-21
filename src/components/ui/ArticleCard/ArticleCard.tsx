@@ -29,10 +29,10 @@ export default function ArticleCard({ href, title, image, description, eyebrow, 
       href={href}
       data-thumb={image.band ? 'photo' : 'ogp'}
       {...data}
-      className={`card-interactive card-surface-content focus-ring not-prose group flex h-full flex-col overflow-hidden hover:border-brand dark:hover:border-brand${align === 'right' ? ' text-right' : ''}`}
+      className={`nav-tile focus-ring not-prose group h-full flex-col items-stretch gap-0 overflow-hidden dark:border-(--rule-soft)${align === 'right' ? ' text-right' : ''}`}
     >
-      <div className="relative aspect-1200/630 w-full overflow-hidden bg-(--bg)">
-        <ContentThumbnail src={image.src} band={image.band} sizes="(max-width: 640px) 100vw, 320px" />
+      <div data-thumb-frame="" className="relative aspect-1200/630 w-full overflow-hidden bg-(--bg)">
+        <ContentThumbnail src={image.src} fallback={image.fallback} band={image.band} frame="card" sizes="(min-width: 640px) 320px, 100vw" />
       </div>
       <div className="flex flex-1 flex-col px-4 py-3">
         {eyebrow && <div className="mb-1 text-xs text-(--ink-muted)">{eyebrow}</div>}

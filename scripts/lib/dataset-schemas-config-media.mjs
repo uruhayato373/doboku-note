@@ -929,7 +929,7 @@ export const ConfigSiteThumbnails = z
       criteria: z.array(z.object({ id: z.string().min(1), text: z.string().min(1) }).strict()).min(1).describe('目の監査の基準（Codex の一次監査と Claude の二次監査が同じ文を使う）'),
     }).strict().describe('二次監査の絞り込みの基準と、目の監査の基準'),
     excluded: z.array(z.object({ qualification: z.string().min(1), reason: z.string().min(1) }).strict()).describe('写真にしない資格（カテゴリの slug）と、決めた日・理由（site-thumbs はこの資格を作らない）'),
-    pages: z.record(z.string().min(1), z.record(z.string().min(1), z.object({ text: z.string().min(1), scene: z.string().min(1), version: z.string().min(1).optional() }).strict())).describe('資格ごと、ページごとの帯の文字と絵の題材'),
+    pages: z.record(z.string().min(1), z.record(z.string().min(1), z.object({ text: z.string().min(1), short: z.string().min(1).optional().describe('狭い枠（外枠 124px）で帯に出す短い名前。正式な名前は text と隣の題名に残す'), scene: z.string().min(1), version: z.string().min(1).optional() }).strict())).describe('資格ごと、ページごとの帯の文字と絵の題材'),
   })
   .strict()
   .describe('サイト内サムネイルの正本');

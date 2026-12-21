@@ -114,7 +114,7 @@ export default function PdcaCycle({ items }: PdcaCycleProps) {
                   y={pos.cy}
                   textAnchor="middle"
                   dominantBaseline="central"
-                  fill="white"
+                  fill="var(--pdca-note-ink)"
                   fontSize="48"
                   fontWeight="700"
                 >
@@ -136,7 +136,7 @@ export default function PdcaCycle({ items }: PdcaCycleProps) {
               className="card-surface-content flex items-start gap-3 p-3"
             >
               <div
-                className="shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold text-sm"
+                className="shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-(--pdca-note-ink) font-bold text-sm"
                 style={{ backgroundColor: color.bg }}
               >
                 {PHASE_LETTERS[i]}

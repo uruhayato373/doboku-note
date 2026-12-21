@@ -187,13 +187,13 @@ export default function StandardsComparePage() {
                       </h3>
                       <div className="mt-2 grid gap-3 lg:grid-cols-2">
                         <div className="min-w-0 border-l-4 border-(--color-danger) bg-(--color-danger-fill) p-3">
-                          <Eyebrow variant="plain" as="div" className="mb-2">近畿版</Eyebrow>
+                          <span className="mb-2 inline-block rounded-sm border border-(--compare-target-ink)/30 bg-(--compare-target-bg) px-2 py-0.5 text-px-11 font-bold text-(--compare-target-ink) dark:border-white/30">基準：近畿版</span>
                           <pre className="whitespace-pre-wrap wrap-break-word font-sans text-px-12 leading-[1.7] text-(--ink-body)">
                             {hunk.before.length > 0 ? hunk.before.join('\n') : '（該当記述なし）'}
                           </pre>
                         </div>
                         <div className="min-w-0 border-l-4 border-(--accent) bg-(--accent-fill) p-3">
-                          <Eyebrow variant="plain" as="div" className="mb-2">{change.agencyName}版</Eyebrow>
+                          <Eyebrow variant="plain" as="div" className="mb-2">比較先：{change.agencyName}版</Eyebrow>
                           <pre className="whitespace-pre-wrap wrap-break-word font-sans text-px-12 leading-[1.7] text-(--ink-body)">
                             {hunk.after.length > 0 ? hunk.after.join('\n') : '（該当記述なし）'}
                           </pre>

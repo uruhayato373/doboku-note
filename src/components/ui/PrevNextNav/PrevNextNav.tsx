@@ -27,13 +27,14 @@ const hrefOf = (item: NavItem) => item.href ?? getPublicDocPath(item.slug ?? '')
 /** 前後の 2 枚（左が前・右が次）。カードの形は ArticleCard（画像あり）と LinkTile（文字だけ）に任せ、ここは並べるだけ（2026-11-17 に手書きのカードを外した） */
 export function PrevNextPair({ prev, next, prevLabel, nextLabel, data }: PairProps) {
   if (!prev && !next) return null;
-  const card = (item: NavItem, label: string, align: 'left' | 'right') => item.image
-    ? <ArticleCard href={hrefOf(item)} title={item.title} image={item.image} eyebrow={label} align={align} {...(data ? { data } : {})} />
-    : <LinkTile href={hrefOf(item)} title={item.title} eyebrow={label} align={align} {...(data ? { data } : {})} />;
+  // 画像つきは見出しの上の行に文字の矢印、文字だけのタイルは共通のシェブロン（前へは左向き）で方向を示す。矢印を二重にしない
+  const card = (item: NavItem, label: string, dir: 'prev' | 'next') => item.image
+    ? <ArticleCard href={hrefOf(item)} title={item.title} image={item.image} eyebrow={dir === 'prev' ? `← ${label}` : `${label} →`} align={dir === 'prev' ? 'left' : 'right'} {...(data ? { data } : {})} />
+    : <LinkTile href={hrefOf(item)} title={item.title} eyebrow={label} direction={dir} align={dir === 'prev' ? 'left' : 'right'} {...(data ? { data } : {})} />;
   return (
     <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-      {prev ? card(prev, `← ${prevLabel}`, 'left') : <div />}
-      {next ? card(next, `${nextLabel} →`, 'right') : <div />}
+      {prev ? card(prev, prevLabel, 'prev') : <div />}
+      {next ? card(next, nextLabel, 'next') : <div />}
     </div>
   );
 }

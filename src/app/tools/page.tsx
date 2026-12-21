@@ -48,7 +48,7 @@ export default function ToolsIndexPage() {
       <PageHeader
         variant="band"
         width="860"
-        breadcrumb={[{ label: "Home", href: "/" }, { label: "Tools" }]}
+        breadcrumb={[{ label: "ホーム", href: "/" }, { label: "無料ツール" }]}
         title="無料ツール"
         lead="受験対策と現場の計算・確認に使える、その場で動く無料ツールをまとめています。すべて登録不要・無料です。"
       />

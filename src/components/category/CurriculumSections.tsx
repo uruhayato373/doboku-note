@@ -69,17 +69,17 @@ function ChapterRows({ block, numbered, thumbnails, previewFirst = false, adKey 
   const budget = adKey ? feedAdBudget() : undefined;
   if (thumbnails) {
     return (
-      <ul data-cta="nav" data-cta-label="curriculum-thumbs">
+      <div className="nav-list"><ul className="nav-grid" data-cta="nav" data-cta-label="curriculum-thumbs">
         {(budget ? withFeedAds([...(block.intro ?? []), ...block.docs], { key: adKey!, budget }) : [...(block.intro ?? []), ...block.docs].map((item, index) => ({ kind: 'item' as const, item, index }))).map(e => e.kind === 'ad' ? (
           <AdSlot key={e.key} as="li" slot="inFeedThumb" className="border-b border-(--rule-soft) py-4" />
         ) : (
           <OgpThumbRow key={e.item.slug} doc={e.item} headingLevel={block.label ? 'h4' : 'h3'} />
         ))}
-      </ul>
+      </ul></div>
     );
   }
   return (
-    <LinkRowList>
+    <LinkRowList framed>
       {/* 章の入口: 要点まとめ（本文の前・「要点」マーカーで区別） */}
       {(block.intro ?? []).map((doc) => (
         <CurriculumRow
