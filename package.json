@@ -17,6 +17,7 @@
     "admin": "node scripts/local/kill-port.mjs 3021 && next dev tools/admin-app -p 3021 -H 127.0.0.1",
     "content-ledger": "node scripts/build/build-content-ledger.mjs",
     "site-layout-census": "node scripts/reports/site-layout-census.mjs",
+    "site-width-census": "node scripts/reports/site-width-census.mjs",
     "affiliate:priority": "node --import tsx scripts/ops/affiliate-priority.mjs",
     "affiliate:shots": "node scripts/affiliate/affiliate-layout-shots.mjs",
     "affiliate:apply": "node scripts/affiliate/affiliate-apply.mjs",
