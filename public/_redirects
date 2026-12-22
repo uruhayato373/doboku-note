@@ -250,8 +250,6 @@
 /docs/pe-construction-tunnel-ronbun-keyword /exam/pe-construction/keywords/tunnel-ronbun-keyword 301
 /docs/pe-construction-urban-planning-exam-themes /exam/pe-construction/keywords/urban-planning-exam-themes 301
 /docs/pe-construction-urban-planning-ronbun-keyword /exam/pe-construction/keywords/urban-planning-ronbun-keyword 301
-/docs/pipe-work-primary-r08-1kyu-a /exam/pipe-work/primary/r08-1kyu-a 301
-/docs/pipe-work-primary-r08-2kyu-zenki /exam/pipe-work/primary/r08-2kyu-zenki 301
 
 # Table of /docs slugs covered by the dynamic prefix rules below. Comments only (not Cloudflare rules); read by sitemap/RSS/URL checks
 # route /docs/administrative-scrivener-primary-r03-houreitou /exam/administrative-scrivener/primary/r03-houreitou
@@ -1769,6 +1767,21 @@
 # route /docs/pipe-work-guide-overview /exam/pipe-work/guide/overview
 # route /docs/pipe-work-guide-sekou-kijutsu /exam/pipe-work/guide/sekou-kijutsu
 # route /docs/pipe-work-guide-study-plan /exam/pipe-work/guide/study-plan
+# route /docs/pipe-work-primary-r05-1kyu-a /exam/pipe-work/primary/r05-1kyu-a
+# route /docs/pipe-work-primary-r05-1kyu-b /exam/pipe-work/primary/r05-1kyu-b
+# route /docs/pipe-work-primary-r05-2kyu-kouki /exam/pipe-work/primary/r05-2kyu-kouki
+# route /docs/pipe-work-primary-r05-2kyu-zenki /exam/pipe-work/primary/r05-2kyu-zenki
+# route /docs/pipe-work-primary-r06-1kyu-a /exam/pipe-work/primary/r06-1kyu-a
+# route /docs/pipe-work-primary-r06-1kyu-b /exam/pipe-work/primary/r06-1kyu-b
+# route /docs/pipe-work-primary-r06-2kyu-kouki /exam/pipe-work/primary/r06-2kyu-kouki
+# route /docs/pipe-work-primary-r06-2kyu-zenki /exam/pipe-work/primary/r06-2kyu-zenki
+# route /docs/pipe-work-primary-r07-1kyu-a /exam/pipe-work/primary/r07-1kyu-a
+# route /docs/pipe-work-primary-r07-1kyu-b /exam/pipe-work/primary/r07-1kyu-b
+# route /docs/pipe-work-primary-r07-2kyu-kouki /exam/pipe-work/primary/r07-2kyu-kouki
+# route /docs/pipe-work-primary-r07-2kyu-zenki /exam/pipe-work/primary/r07-2kyu-zenki
+# route /docs/pipe-work-primary-r08-1kyu-a /exam/pipe-work/primary/r08-1kyu-a
+# route /docs/pipe-work-primary-r08-1kyu-b /exam/pipe-work/primary/r08-1kyu-b
+# route /docs/pipe-work-primary-r08-2kyu-zenki /exam/pipe-work/primary/r08-2kyu-zenki
 # route /docs/rccm-guide-career-value /exam/rccm/guide/career-value
 # route /docs/rccm-guide-difference-pe /exam/rccm/guide/difference-pe
 # route /docs/rccm-guide-eligibility-application /exam/rccm/guide/eligibility-application
@@ -1787,6 +1800,9 @@
 # route /docs/surveyor-guide-overview /exam/surveyor/guide/overview
 # route /docs/surveyor-guide-start-study /exam/surveyor/guide/start-study
 # route /docs/surveyor-guide-study-plan /exam/surveyor/guide/study-plan
+# route /docs/surveyor-gogo-r04 /exam/surveyor/past-exams/gogo-r04
+# route /docs/surveyor-gogo-r05 /exam/surveyor/past-exams/gogo-r05
+# route /docs/surveyor-gogo-r06 /exam/surveyor/past-exams/gogo-r06
 # route /docs/surveyor-gogo-r07 /exam/surveyor/past-exams/gogo-r07
 # route /docs/surveyor-gogo-r08 /exam/surveyor/past-exams/gogo-r08
 # route /docs/surveyor-gozen-r04 /exam/surveyor/past-exams/gozen-r04
@@ -2747,6 +2763,7 @@
 /docs/it-passport-primary-* /exam/it-passport/primary/:splat 301
 /docs/pe-fisheries-guide-* /exam/pe-fisheries/guide/:splat 301
 /docs/it-passport-guide-* /exam/it-passport/guide/:splat 301
+/docs/pipe-work-primary-* /exam/pipe-work/primary/:splat 301
 /docs/surveyor-primary-* /exam/surveyor/primary/:splat 301
 /docs/pe-construction-* /exam/pe-construction/past-exams/:splat 301
 /docs/pipe-work-guide-* /exam/pipe-work/guide/:splat 301
