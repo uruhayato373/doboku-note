@@ -9,7 +9,9 @@ metadata:
 の git 追跡から外し、Google Drive の private vault へ移設した。理由: doboku-note repo は public で、
 書籍の文字起こしをそのまま追跡するのは著作権上のリスクだった。
 
-**現在の Drive 構造（2026-09-05 に日本語化・1 階層へ簡素化）**。マウント先は
+**2026-09-08 に `文字起こし/` は廃止し、各資料の `ocr/`（原資料PDF 配下）へ統合済み。現行構造の正本は asset-storage-policy.md と Drive の README.md。以下は統合前の記録。**
+
+**2026-09-05 時点の Drive 構造（日本語化・1 階層へ簡素化）**。マウント先は
 `~/Library/CloudStorage/GoogleDrive-uruhayato373@gmail.com/マイドライブ/doboku-note/`:
 
 ```

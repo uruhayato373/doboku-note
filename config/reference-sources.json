@@ -4116,7 +4116,32 @@
       },
       "appliesTo": [
         "content/site/surveyor/primary-*/article.mdx",
-        "content/site/surveyor/gozen-*/article.mdx"
+        "content/site/surveyor/gozen-*/article.mdx",
+        "content/site/surveyor/gogo-*/article.mdx"
+      ]
+    },
+    {
+      "id": "cecc-pipe-work-past-exams",
+      "title": "1級・2級管工事施工管理技術検定 試験問題と正答肢（一般財団法人全国建設研修センター）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jctc.jp/exam/kankouji-1/"
+      },
+      "appliesTo": [
+        "content/site/pipe-work/primary-*/article.mdx"
+      ]
+    },
+    {
+      "id": "fcip-building-past-exams",
+      "title": "1級・2級建築施工管理技術検定 試験問題と正答肢（一般財団法人建設業振興基金）",
+      "class": "exam-official",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.fcip-shiken.jp/"
+      },
+      "appliesTo": [
+        "content/site/building-construction/primary-*/article.mdx"
       ]
     },
     {

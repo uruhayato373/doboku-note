@@ -105,6 +105,11 @@ test('測量士の問題見出し（## No.N）も問題の始まり、文体検�
   assert.deepEqual(blankOfficialQuestionLines(lines, true), ['## No.3', '', '<details>', '解説。']);
 });
 
+test('測量士の午後（DN-1522）: ## 必須 No.1 の中の ### 問A・問B は、前の解説のあとでも設問の逐語に戻る', () => {
+  const r = officialTextRanges(['## 必須 No.1', '### 問A 用語', '2か所', '<details>', '2か所', '</details>', '### 問B 計算', '2か所', '<details>', '2か所', '## 選択 No.2 水準測量', '2か所'].join('\n'));
+  assert.deepEqual([3, 5, 8, 10, 12].map((n) => r.has(n)), [true, false, true, false, true]);
+});
+
 test('1級土木 二次の分野別過去問（DN-0553）: 年度の見出し（## と ###）から <details> までが設問の逐語', () => {
   // 2026-10-07: secondary-earthwork-past-problems の図の寸法を直したら、設問文の転記（「締め固めに適した状態」「仕上がり厚さ」
   // 「取付け部」）を prh が止めた。試験の原文は直さず、解説の自前の表記は従来どおり揃える
@@ -148,7 +153,7 @@ const LEGACY_PAGE = new RegExp(
     String.raw`|civil-construction-[12][\\/](?:primary-[a-z0-9-]+|secondary-[rh]\d{2}|secondary-[a-z-]+-past-problems)` +
     String.raw`|pe-comprehensive-management[\\/][hr]\d{2}-primary|surveyor[\\/]primary-r\d{2})[\\/]article\.mdx$`,
 );
-const QUESTION_HEADING_LINE = /^(?:##\s+(?:[ⅠⅡⅢⅣIVX]+[-－]\d|問題\s*(?:No\.\s*)?\d|問\d|No\.\s*\d)|#{2,3}\s+(?:令和|平成)(?:\d+|元)年度)/m;
+const QUESTION_HEADING_LINE = /^(?:##\s+(?:[ⅠⅡⅢⅣIVX]+[-－]\d|問題\s*(?:No\.\s*)?\d|問\d|(?:(?:必須|選択)\s*)?No\.\s*\d)|#{2,3}\s+(?:令和|平成)(?:\d+|元)年度)/m;
 
 test('印を持つページの集合は、置き換え前の正規表現の対象ページを全て含み、余分なページは設問の見出しを持つ（DN-0565）', () => {
   const files = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z', 'content/site'], { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 1 << 26 })

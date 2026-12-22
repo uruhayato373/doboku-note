@@ -93,7 +93,7 @@ const links: Record<"surveyor" | "pavement", readonly (readonly [string, string,
   surveyor: [
     ['測量士補', '電卓なしで最確値を出す', '/exam/surveyor/primary/r07#no3', '角度で解き直す', '/exam/surveyor/primary/r04#no3'],
     ['測量士 午前', '水準測量で標高を求める', '/exam/surveyor/past-exams/gozen-r08#no13', '分野から選ぶ', '/exam/surveyor/guide/gozen-bunya'],
-    ['測量士 午後', '必須と選択4分野を比べる', '/exam/surveyor/guide/gogo-bunya', '途中式の書き方', '/exam/surveyor/guide/gogo-kotaekata'],
+    ['測量士 午後', '必須と選択4分野を比べる', '/exam/surveyor/guide/gogo-bunya', '令和8年の問題を解く', '/exam/surveyor/past-exams/gogo-r08'],
   ],
   pavement: [
     ['問1 経験記述', '自分の工事の課題と対策を書く', '/exam/pavement/guide/keiken-kijutsu', '答案の組み立て', '/exam/pavement/guide/ouyou-kotaekata'],
