@@ -1943,7 +1943,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tachiba-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-tachiba-2",
       "relatedTo": "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.longform",
       "idException": "imported-before-cutover",
@@ -1995,20 +1995,20 @@
       "platform": {
         "id": "YJL_E3VAgnM",
         "url": "https://www.youtube.com/watch?v=YJL_E3VAgnM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.json#shorts/point-tachiba-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-22T04:13:12.162Z"
         },
         "relatedVideoId": "khd3tYUoqsA",
-        "desiredRelatedVideoId": "khd3tYUoqsA"
+        "desiredRelatedVideoId": "khd3tYUoqsA",
+        "publishedAt": "2026-12-21T22:30:06.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:08:22.012Z"
       },
-      "uploadedPublishAt": "2026-12-16T22:30:00Z",
-      "reason": "公開日時を付け直した（元 2026-12-16T22:30:00Z・関連動画を設定できないまま過ぎた）"
+      "uploadedPublishAt": "2026-12-16T22:30:00Z"
     }
   ]
 }
