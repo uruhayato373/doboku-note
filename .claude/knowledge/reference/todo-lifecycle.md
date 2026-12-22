@@ -15,8 +15,11 @@ frontmatter は taskId / type: implementation-plan / createdAt / deleteOnComplet
 命名は DN-####-slug（dir型=00-master.md 持ち、無ければ 00-*.md で代用／file型=単一.md）。発見の唯一の実装は scripts/lib/plan-units.mjs。
 
 ## 起票（作業中に見つけたもの）
-- その場で直さない不具合・改善・未確認は、同じセッションで `npm run backlog -- file … --commit` で起票し、報告にカード番号を書く（CLAUDE.md §12）。採番・差し込み・検査・origin/develop への push を 1 コマンドで行い、作業ツリーとブランチに触れない（2026-10-07: 共有 checkout で commit したカードが別セッションのブランチへ載った）
-- 最後の報告に未確認・未対応・別途などがあるのに DN-#### が無いと、Stop フック `check-capture` が 1 セッションに 1 回だけ止めて起票を促す。要らないときは「起票不要: 理由」を書く
+- 順番は、その場で直す・確かめる → 関連する未完了カードへ `observe` で足す → 残る不具合と期日ものだけを `npm run backlog -- file … --commit` で起票する（CLAUDE.md §12・基準は [todo-standards.md](todo-standards.md) §1-3）。報告にはカード番号を書く
+- 規約の外の起票と、題名が似た未完了カードがある起票は `file` が止める。運営者の指示なら `--exception "理由"`、別の作業なら `--not-duplicate "理由"` を付ける。例外の理由は本文に残り、手書きで足したカードも `check-backlog-schema` が同じ規則で止める
+- 実装が済んで数字を待つだけなら、カードを残さず `done --effect-due YYYY-MM-DD` で閉じる。判定日になると `status` と `daily` に出る
+- `file` は採番・差し込み・検査・origin/develop への push を 1 コマンドで行い、作業ツリーとブランチに触れない（2026-10-07: 共有 checkout で commit したカードが別セッションのブランチへ載った）
+- 最後の報告に未確認・未対応・別途などがあるのに DN-#### が無いと、Stop フック `check-capture` が 1 セッションに 1 回だけ止めて、直す・足す・起票するの順で処置を促す。要らないときは「起票不要: 理由」を書く
 
 ## 週間計画と日次監視
 
@@ -87,5 +90,5 @@ UI はコピーまで（実行はしない）。
 - UI・CLI・Agent は同じ parser（backlog-lib.mjs）と状態導出（todo.ts deriveStatus）・plan 発見（plan-units.mjs）を使い、同じルールを再実装しない
 
 ## 実装の所在
-scripts/todo-{add,claim,release,complete}.mjs／scripts/lib/git-direct-commit.mjs／scripts/reports/report-defect-learning.mjs／scripts/lib/agent-hooks.mjs（check-capture）／scripts/lib/todo-lifecycle.mjs／scripts/lib/plan-units.mjs／
+scripts/todo-{add,claim,release,complete}.mjs／scripts/lib/git-direct-commit.mjs／scripts/reports/report-defect-learning.mjs／scripts/lib/backlog-intake.mjs（起票の入口）／scripts/lib/agent-hooks.mjs（check-capture）／scripts/lib/todo-lifecycle.mjs／scripts/lib/plan-units.mjs／
 scripts/checks/check-task-plan-links.mjs／scripts/checks/check-dispatch-log.mjs／tools/admin-app/src/lib/todo.ts

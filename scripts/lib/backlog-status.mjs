@@ -28,6 +28,9 @@ export function backlogStatus(text, entries, today) {
   const started = closed.filter(e => e.filed && age(e.filed, today) >= 0 && age(e.filed, today) < 28);
   const open = cards.filter(c => age(c.filed, today) >= 0 && age(c.filed, today) < 28);
   const tracked = started.length + open.length;
+  const inWeek = (day) => day && age(day, today) >= 0 && age(day, today) < 7;
+  // 同じ週に起票して閉じたカードも起票に数える（id の重複は閉じ直し）
+  const closed7 = new Map(closed.filter(e => inWeek(e.at)).map(e => [e.id, e]));
   return {
     today, total: cards.length, limit: WIP_LIMIT, wip: cards.filter(c => c.wip).map(brief),
     recommendations: picked.run.slice(0, 5).map(c => ({ ...brief(c), priority: c.priority })),
@@ -35,7 +38,8 @@ export function backlogStatus(text, entries, today) {
     hold: picked.holdTotal, later: picked.laterTotal, decisions: decisions.map(brief),
     due: cards.filter(c => dueIds.has(c.id)).sort(compare).map(brief),
     overdue: weekly.overdue.length, critical: queue.filter(c => c.tier === 'high' && c.kind === '不具合').map(brief),
-    flow: { days: 28, implemented: delivered, unclassified: done.length - delivered,
+    flow: { filed7: cards.filter(c => inWeek(c.filed)).length + [...closed7.values()].filter(e => inWeek(e.filed)).length,
+      closed7: closed7.size, days: 28, implemented: delivered, unclassified: done.length - delivered,
       cleanup: outcomes('swept').length, merged: outcomes('merged').length, dropped: outcomes('dropped').length,
       reopened: outcomes('reopened').length, tracked,
       // 過去の履歴に起票日がなければ分母を復元できない。

@@ -41,6 +41,7 @@ function status(s) {
     for (const c of cards) console.log([c.id, c.due, c.title, c.wait, c.resume].filter(Boolean).join('　'));
   }
   const f = s.flow;
+  console.log('直近7日 起票 ' + f.filed7 + '　終了 ' + f.closed7 + (f.filed7 > f.closed7 ? '　増えている（統合・見送りの候補を探す）' : ''));
   console.log('30日超の着手可 ' + s.aged.length + '　直近28日 実装記録 ' + f.implemented + '　整理 ' + f.cleanup +
     '　統合 ' + f.merged + '　見送り ' + f.dropped + '　再発 ' + f.reopened + '　旧完了（分類なし） ' + f.unclassified +
     '　期間内起票の実装率 ' + (f.completionRate == null ? '集計不可' : f.completionRate + '%'));
