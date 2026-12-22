@@ -21286,38 +21286,6 @@
       "plan": null
     },
     {
-      "id": "DN-1522",
-      "at": "2026-12-22",
-      "task": "測量士 午後（記述式）の令和4〜8年度をサイトに載せる",
-      "kind": "制作",
-      "tier": "high",
-      "filed": "2026-12-22",
-      "executor": "claude",
-      "session": "pastexam-expand",
-      "outcome": "done",
-      "note": "",
-      "verification": "5 年分を公開状態で作成。別の担当が原本のページ画像と全問照合。check-mdx・問題台帳・audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）",
-      "commit": "2207170d2141",
-      "delivery": "implemented",
-      "plan": null
-    },
-    {
-      "id": "DN-1523",
-      "at": "2026-12-22",
-      "task": "管工事・建築の第一次検定（択一）令和4〜8年度をサイトに載せる",
-      "kind": "制作",
-      "tier": "high",
-      "filed": "2026-12-22",
-      "executor": "claude",
-      "session": "pastexam-expand",
-      "outcome": "done",
-      "note": "",
-      "verification": "33 冊 1,643 問を公開状態で作成。公式正答と全問一致し、別の担当が原本のページ画像と照合。管工事 833 問は問題台帳で照合済み。audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）。一次資料で未確認の補足説明は PR 本文に列挙",
-      "commit": "2207170d2141",
-      "delivery": "implemented",
-      "plan": null
-    },
-    {
       "id": "DN-1504",
       "at": "2026-12-22",
       "task": "主要パックとココナラ添削の説明の冒頭を、核・1 単位の価格・無料の範囲で見せ直す",
@@ -21399,6 +21367,23 @@
       "filed": "2026-11-28",
       "executor": "claude",
       "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fd4ea57724e0",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
       "outcome": "resumed",
       "note": "KDP にログインでき、2冊とも再出版した",
       "verification": null,
@@ -21426,6 +21411,83 @@
         "type": "none",
         "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
       },
+      "plan": null
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "updated",
+      "note": "必須科目I の R9 予想 6 本を先行して書くため、着手時期を 2026-12 に早める（運営者の指示 2026-12-22）",
+      "verification": null,
+      "commit": "a762e6800388",
+      "changes": {
+        "時期": "2026-12..2027-04"
+      }
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "observed",
+      "note": "必須科目I の R9 予想 6 本を 2026-12-22 に ¥1,480 で note に公開した（題名・価格・タグ・目次・有料境界・PDF を照合して不一致 0）。必須科目I のマガジン（12→18 記事）とまるごと合格パック 11 本（道路 39→45・ほか 33→39）に収録し、建設部門もくじの紹介文と記事数を直した。価格は変えず、減った記事は 0。残り: マガジンとパックの題名・掲載文に R9 予想を足す（3/31 の予定）、公開処理で目次が入らない不具合（note-publish の 6 本すべてで発生・原因は未特定・6 本は後から足した）の修正、公開中の 6 本の計測用リンクに記事キー（utm_term）を反映する（原稿は直した。本文を貼り直す週次の同期は目次を入れ直すので、先に上の不具合を直す）。残りの原稿は売れ筋 6 科目 18 本（3/15 まで・道路と鋼コンから）と残り 5 科目 15 本（4/30 まで）。別に見つかったこと: 公開中の R8 予想は、答案 12 本のうち 8 本が段落の改行を含めると答案用紙 3 枚（24字×25行×3＝75 行）を超える（78〜88 行の見込み）。直すかは未決定",
+      "verification": null,
+      "commit": "3d7764f6e6f4"
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "released",
+      "note": "必須科目I の R9 予想 6 本の原稿が完成し、公開の承認待ち。残りの科目の執筆は次の担当が始められる",
+      "verification": null,
+      "commit": "3d7764f6e6f4"
+    },
+    {
+      "id": "DN-1522",
+      "at": "2026-12-22",
+      "task": "測量士 午後（記述式）の令和4〜8年度をサイトに載せる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "pastexam-expand",
+      "outcome": "done",
+      "note": "",
+      "verification": "5 年分を公開状態で作成。別の担当が原本のページ画像と全問照合。check-mdx・問題台帳・audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）",
+      "commit": "2207170d2141",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1523",
+      "at": "2026-12-22",
+      "task": "管工事・建築の第一次検定（択一）令和4〜8年度をサイトに載せる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "pastexam-expand",
+      "outcome": "done",
+      "note": "",
+      "verification": "33 冊 1,643 問を公開状態で作成。公式正答と全問一致し、別の担当が原本のページ画像と照合。管工事 833 問は問題台帳で照合済み。audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）。一次資料で未確認の補足説明は PR 本文に列挙",
+      "commit": "2207170d2141",
+      "delivery": "implemented",
       "plan": null
     }
   ]
