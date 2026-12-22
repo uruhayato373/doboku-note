@@ -21199,6 +21199,22 @@
       "commit": "cae5e4dfbf6d",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1353",
+      "at": "2026-12-22",
+      "task": "案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "記憶 135 件を約 93 万→42 万バイトに圧縮（件数は同じ）、参照文書とスキル 24 ファイルの古い状態の写しを削除、状態を答えるコマンド 20 件は npm run cmd -- --state。消した理由の 1 本ごとの一覧は同日のコミット本文。check-memory・check-doc-refs 合格",
+      "commit": "47f3e1afc565",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
