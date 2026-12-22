@@ -55,6 +55,12 @@ function ipaGozenLocate(dir, id, q) {
   return { year: yearOfCode(m[1]), article: q?.article || `${dir}/primary-${m[1]}${m[2]}-${ipaGozenField(no)}`, no: `問${no}`, question: new RegExp(`${season} 午前 問題`), answer: new RegExp(`${season} 午前 解答例`) };
 }
 
+/** 管工事の年度記事（primary-rNN-…）の見出し「問題 No.N」から問題 ID を作る */
+function pipeWorkHeadingId(h, slug) {
+  const m = /^問題 No\.(\d+)$/.exec(h);
+  return m ? `${slug.replace('primary-', '')}-${m[1].padStart(2, '0')}` : null;
+}
+
 export const LEDGER_EXAMS = {
   'civil-construction-1': {
     quizExam: 'civil-1',
@@ -217,6 +223,26 @@ export const LEDGER_EXAMS = {
       // 令和7年は問題集が2分冊（在庫台帳の section に問題番号の範囲を書いてある）。範囲の書かれた冊子だけを当てる
       const no = Number(m[2]);
       return { year: yearOfCode(m[1]), article: q?.article || `surveyor/gozen-${m[1]}`, no: `午前 No.${no}`, question: m[1] === 'r07' ? (no <= 13 ? /午前（No\.1〜13）/ : /午前（No\.14〜28）/) : /^午前$/, answer: /午前/ };
+    },
+  },
+  // 管工事の第一次検定（問題番号は1級が問題A・Bごとに No.1 から、2級は全52問の通し）。建築は問題文を載せないので台帳の対象外
+  'pipe-work-1': {
+    quizExam: 'pipe-work-1',
+    source: { kind: 'mdx', dir: 'pipe-work', article: /^primary-r\d{2}-1kyu-[ab]$/, headingId: pipeWorkHeadingId },
+    locate(id, q) {
+      const m = /^(r\d{2})-1kyu-([ab])-(\d{2})$/.exec(id);
+      if (!m) return null;
+      return { year: yearOfCode(m[1]), article: q?.article || `pipe-work/primary-${m[1]}-1kyu-${m[2]}`, no: `問題${m[2].toUpperCase()} No.${Number(m[3])}`, question: new RegExp(`第一次検定 問題${m[2].toUpperCase()}$`), answer: /第一次検定 正答肢/ };
+    },
+  },
+  'pipe-work-2': {
+    quizExam: 'pipe-work-2',
+    source: { kind: 'mdx', dir: 'pipe-work', article: /^primary-r\d{2}-2kyu-(?:zenki|kouki)$/, headingId: pipeWorkHeadingId },
+    locate(id, q) {
+      const m = /^(r\d{2})-2kyu-(zenki|kouki)-(\d{2})$/.exec(id);
+      if (!m) return null;
+      const term = m[2] === 'zenki' ? '前期' : '後期';
+      return { year: yearOfCode(m[1]), article: q?.article || `pipe-work/primary-${m[1]}-2kyu-${m[2]}`, no: `${term} No.${Number(m[3])}`, question: new RegExp(`第一次検定（${term}）$`), answer: new RegExp(`第一次検定（${term}）\\s*正答肢`) };
     },
   },
   'concrete-chief-engineer': {
