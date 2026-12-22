@@ -21316,6 +21316,117 @@
       "commit": "2207170d2141",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1504",
+      "at": "2026-12-22",
+      "task": "主要パックとココナラ添削の説明の冒頭を、核・1 単位の価格・無料の範囲で見せ直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "説明文は 2026-12-22 に反映済み。販売の比較を待つ",
+      "verification": null,
+      "commit": "f785cefcb91a",
+      "changes": {
+        "待ち": "観測",
+        "再開": "土質基礎パックの反映後28日の販売を直前の28日と比べる（確認 2027-01-20）"
+      }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "Kindle 2冊の差し替えは承認済み。KDP のログインが切れている",
+      "verification": null,
+      "commit": "f785cefcb91a",
+      "changes": {
+        "待ち": "ログイン",
+        "再開": "運営者が KDP に入り直したとき（確認 2027-01-08）"
+      }
+    },
+    {
+      "id": "DN-1528",
+      "at": "2026-12-22",
+      "task": "総監の口頭試験教材と業務経歴票の無料記事2本を、令和8年度の申込み案内の様式に合わせて直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "総監の口頭試験対策-完全版の4箇所と添付PDF、建設・上下水道の業務経歴票の書き方を直して note へ反映。公開 API で新しい文があり古い文が無いこと、価格・公開状態が変わらないことを確認。サイトの同じ文も直した",
+      "commit": "f785cefcb91a",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "毎年の様式の変更に合わせた文の直しで、機械では判定できない"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fd4ea57724e0",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "resumed",
+      "note": "KDP にログインでき、2冊とも再出版した",
+      "verification": null,
+      "commit": "3168e1d1971d",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "14本の解説を直して照合済み。Kindle e-02・c-04 は監査で出版を止める問題なし、今の原稿から作り直した版と本文一致。運営者の承認で 2026-12-22 に2冊とも再出版（審査中・¥1650 のまま）。note の過去問PDF 3点も差し替え",
+      "commit": "3168e1d1971d",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
+      },
+      "plan": null
     }
   ]
 }
