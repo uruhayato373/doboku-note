@@ -1844,14 +1844,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-1513] 記事の構造化データの publisher に logo を足す
-タグ: [領域:サイト] [時期:2027-01] [種類:改善] [起票:2026-12-20]
-
-**起点**: 週次レビュー（2026-12-14〜2026-12-20）。Muse #2023 の提案を DN-1506 で採用。src/components/seo/StructuredData.tsx の publisher は name だけで logo が無い。
-
-**やること**: 実在するロゴ画像（public R2）を publisher.logo（ImageObject）で出す。ビルド後の検査で確かめる。GSC の拡張の警告の内訳は運営者が見る。
-
-**完了条件**: ビルド後の JSON-LD に publisher.logo があり、check-seo-meta が通る。
 
 
 ### [DN-1508] 外部リンクの検査が官公庁サイトの 403 で落ち続けるのを、生存確認して許容に入れる

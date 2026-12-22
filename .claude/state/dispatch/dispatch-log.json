@@ -18752,6 +18752,39 @@
       "commit": "7489d9f55efb",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1513",
+      "at": "2026-12-22",
+      "task": "記事の構造化データの publisher に logo を足す",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "updated",
+      "note": "実装が 12/22 に本番へ出たため前倒しする",
+      "verification": null,
+      "commit": "d6642e20e83d",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1513",
+      "at": "2026-12-22",
+      "task": "記事の構造化データの publisher に logo を足す",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-22 本番（fa2b9a281）の /practice/stacking-heat-machine-safety と /exam/civil-construction-1/primary/h30-b の TechArticle に publisher.logo（ImageObject・/logo.png・1254×1254）を確認、画像は HTTP 200。CI の build 後 SEO 検査は 2556 URL で error 0",
+      "commit": "d6642e20e83d",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
