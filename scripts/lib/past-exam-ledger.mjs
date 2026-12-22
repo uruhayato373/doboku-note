@@ -153,7 +153,9 @@ export const LEDGER_EXAMS = {
     locate(id, q) {
       const m = /^(r\d{2})-(\d{2})$/.exec(id);
       if (!m) return null;
-      return { year: yearOfCode(m[1]), article: q?.article || `surveyor/primary-${m[1]}`, no: `No.${Number(m[2])}`, question: /筆記/, answer: /筆記/ };
+      // 令和7年は問題集が2分冊（在庫台帳の section に問題番号の範囲を書いてある）
+      const no = Number(m[2]);
+      return { year: yearOfCode(m[1]), article: q?.article || `surveyor/primary-${m[1]}`, no: `No.${no}`, question: m[1] === 'r07' ? (no <= 14 ? /筆記（No\.1〜14）/ : /筆記（No\.15〜28）/) : /筆記/, answer: /筆記/ };
     },
   },
   // ITパスポートの公開問題（年度ごとに 100 問を分野別の 3 記事に分けて載せる。分野の境目は年度で違う）。ID は rNN-NNN（問番号 3 桁）
