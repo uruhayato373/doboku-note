@@ -24,7 +24,7 @@
 - [言い切りと制度の事実](feedback_note_overclaim_and_exam_facts.md) — 採点を断定しない・制度は公表ページで照合・指摘時は6手順
 - [事実の一次照合](feedback_factcheck_guide_facts.md) — 制度・白書・URL・科目外・条文は条の範囲だけ
 - [ゲート偽PASSと仕組み化](feedback_gate_zero_coverage_false_pass.md) — 検査0件の緑・手動ゲートは素通り
-- [IGパック記録と照合](feedback_ig_pack_posted_json.md) — posted.json・verify-ig-status・--now偽陰性
+- [IGパック記録と照合](feedback_ig_pack_posted_json.md) — 記録の正本は台帳・--now偽陰性
 - [シェルの失敗で停止](feedback_shell_fail_fast.md) — assert失敗後のGit操作禁止・巨大JSONはparseで確認・zshは変数を空白で分けない
 - [CLI を import しない](feedback_cli_import_executes.md) — 読み込み確認で実行が始まる・ログイン済みブラウザが開く
 - [スクリプト編集安全](feedback_mdx_script_frontmatter_safety.md) — frontmatter分離・Python CR・引用符なしheredoc禁止
@@ -74,44 +74,44 @@
 - [NSM・領域・週次](project_nsm.md) — 月受取額NSM・8領域・週次
 - [モデル前提](project_model_assumptions.md) — Opus5.5前提・サブスクのみ（API不使用）
 - [分類SSOT](project_content_taxonomy.md) — 領域×資格×型×タグ
-- [GSC/SEO方針](project_gsc_pivot_2026_04.md) — CTA最適化・ピラー・クエリ整合・即noindex禁止
+- [GSC/SEO方針](project_gsc_pivot_2026_04.md) — クエリ整合・即noindex禁止・AdSense
 - [集客・誘導への重点移行](project_access_funnel_phase_2026_11.md) — 技術士はnote側・土木は持ち越し・棚の不足はDN台帳
 - [収益診断](project_revenue_diagnosis_2026_06.md) — 受取額・note流入元実測
 - [note収益戦略](project_note_revenue_strategy_2026.md) — 価格ラダー・競合・精読スコープ
-- [売れ筋パック](project_pack_lineup_2026_09.md) — 3軸19SKU・EXP-011
-- [アフィリ運用](project_affiliate_mat_ssot.md) — mat SSOT・3ASP・転職のみ・ピクセル監査
-- [ビルドジョブ](project_buildjob_impressions_campaign.md) — 8/31期限・競合genba
+- [売れ筋パック](project_pack_lineup_2026_09.md) — 3軸の品揃え・EXP-011
+- [アフィリ運用](project_affiliate_mat_ssot.md) — mat SSOT・A8ともしも・転職のみ・ピクセル監査
+- [ビルドジョブ](project_buildjob_impressions_campaign.md) — 配置の正本・数値は載せない・競合genba
 - [アセット置き場](project_asset_audience_routing.md) — site/ci/human・軽量化
-- [共通仕様書](project_standards_chapters.md) — 344章・ページ画像・E2E
-- [図版SVG規約](project_svg_figure_governance.md) — 5層・4:5・矢印向き・再目視
+- [共通仕様書](project_standards_chapters.md) — 章の切り方・ページ画像・E2E
+- [図版SVG規約](project_svg_figure_governance.md) — 正本の地図・4:5・矢印向き・再目視
 - [OGP・カバー](project_ogp_design_ssot.md) — OGP SSOT・G2色
 - [動画パック](project_video_content_pipeline.md) — YouTube基盤DN-0110
-- [SNS v7・IG](project_sns_v7_pivot.md) — BS投稿のみ・論点パック
+- [SNS v7・IG](project_sns_v7_pivot.md) — 旧経路は削除・現行は Muse キュー
 - [チャネル年間計画](project_channel_annual_plan.md) — 枠と型の台帳を一本化・保留の解除は別判断
 - [X運用](project_x_account_reboot_2026_06.md) — 凍結対策・返信は人が承認（1日10件）・状態は台帳
 - [iOSアプリ](project_ios_app_spec_v1_1.md) — 技術士・土木の2本・全年度¥1,480
 - [note書込自動化・同期](project_note_write_automation.md) — Playwright・CTAインフラ・記事単位同期とライブ照合
-- [1級一次の誤り](project_civil1_primary_answer_key_errors.md) — 正答キー転記バグ・図の答え漏れ再抽出
+- [1級一次の誤り](project_civil1_primary_answer_key_errors.md) — 公式正答の照合は解消・極性と本文も疑う・図の直し方
 - [土木guide展開](project_civil1_textbook_to_guide_expansion.md) — 非公開textbook根拠
-- [書籍→ガイド](project_book_to_guide_expansion.md) — 逐語断ち手順・OCR27冊・brief見出しの罠・workflow一括展開
+- [書籍→ガイド](project_book_to_guide_expansion.md) — 逐語断ち手順・brief見出しの罠・workflow一括展開
 - [土木経験記述note](project_civil1_flagship_pack.md) — 旗艦100工事・字数ゲート
-- [二次学科記述](project_civil_niji_gakka_line.md) — 5SKU公開・エディタ罠
-- [ココナラ](project_coconala_full_channel.md) — 20出品・はしご・不在休止・500円刻みと偽成功
-- [Kindle出版](project_kindle_publishing_launch.md) — 42冊・提出ペース
+- [二次学科記述](project_civil_niji_gakka_line.md) — 学科記述の商品・エディタ罠
+- [ココナラ](project_coconala_full_channel.md) — 入口と月額の2段・不在休止・500円刻みと偽成功
+- [Kindle出版](project_kindle_publishing_launch.md) — 正本とKDPの罠・提出ペース
 - [Kindleの再編](project_kindle_price_cap_split.md) — 併売・全巻セレクト・¥1,650以下で年度分冊・合本廃止
-- [コンクリ主任技士](project_concrete_chief_engineer.md) — 過去問257問・令和形式小論文
-- [コンクリ診断士](project_concrete_diagnostician.md) — 18記事・権利確認済
-- [総監マガジン・R8サイクル](project_kettei2026_r8_evergreen.md) — 14ペルソナ7記事・84セル・的中の帰属
+- [コンクリ主任技士](project_concrete_chief_engineer.md) — 立場別の小論文・出題履歴の正本
+- [コンクリ診断士](project_concrete_diagnostician.md) — 正本の地図・権利確認済
+- [総監マガジン・R8サイクル](project_kettei2026_r8_evergreen.md) — 7記事構成・的中の帰属
 - [白書テーマ記事](project_mlit_theme_articles.md) — 合格体験・AI代筆禁止
-- [建設部門(二次)](project_pe_construction_secondary.md) — BK全12公開・入口記事
-- [RCCM展開](project_rccm_launch_2026_09.md) — note5商品・サイト稼働
+- [建設部門(二次)](project_pe_construction_secondary.md) — 分冊の型・入口記事
+- [RCCM展開](project_rccm_launch_2026_09.md) — 過去問は転載しない・writer→qaの型
 
 ## Reference
 - [note実機反映・live修復](reference_note_update_body_gotchas.md) — blockquote脱落・境界・偽陽性・CDN待ち・一括反映
 - [note公開手順](reference_note_publish_price_field.md) — price必須・会員限定・PDF・バンドル
 - [noteタグ上限30](reference_note_hashtag_cap_30.md) — 2026-12-03 から・超えると無言で保存されない・422 は PUT で見る
 - [note照合系](reference_note_status_reconciler.md) — ステータス/再公開ドリフト/タグ
-- [noteカバー](reference_note_cover_v5_rollout.md) — V5差替・live反映の罠
+- [noteカバー](reference_note_cover_v5_rollout.md) — live反映の罠
 - [売れる型SSOT](reference_note_selling_structures.md) — 9型＋6部品・誠実ガード
 - [サイトCTA配線](reference_site_magazine_cta_firing.md) — 発火条件・career CTA確認
 - [worktree罠](reference_shared_worktree_autostash_hazard.md) — autostash・hook・Turbopack・管理外データはコピー
@@ -119,17 +119,17 @@
 - [hookのgit変数](reference_hook_env_leaks_into_tests.md) — pre-commit内のテストがcommit用indexを壊す
 - [Win Bash罠](reference_git_show_ref_path_false_pass.md) — git show偽PASS・gh jq
 - [容量・速度・長時間ジョブ](reference_mac_disk_reclaim.md) — check-disk-hygiene・launchctl submit
-- [CI/workflow罠](reference_ci_quality_gate_fixes.md) — quality:audit赤・actionlint・npm ci・暗号state・CI可否
+- [CI/workflow罠](reference_ci_quality_gate_fixes.md) — quality:audit赤・actionlint・npm ci・CIはログインしない
 - [品質検査基盤](reference_quality_audit_system.md) — audit・census・旧URL参照
 - [図・OGP資産](reference_figure_provenance_system.md) — audit-figures・孤児OGP・巻込み
 - [過去問結線](reference_new_pastexam_backlink_wiring.md) — exam-keyword-map・YEAR_ORDER
-- [ブラウザ測定罠](reference_browser_transition_measure_artifact.md) — transition・Tailwind transform
+- [ブラウザ測定罠](reference_browser_transition_measure_artifact.md) — transition 中の値を測らない
 - [GSC診断](reference_gsc_diagnosis_toolkit.md) — 診断スクリプト・UI罠
 - [KDP罠](reference_kdp_price_change_gotchas.md) — 価格改定・svg-JPEG・差替えでASIN維持
 - [Drive vault](reference_book_sources_drive_vault.md) — 移設構造・マウントの罠・台帳のずれ
 - [スキャンOCR](reference_scanned_pdf_pipeline.md) — 市販書籍は機械OCRのみ・旧視覚OCR罠
 - [保存版の過去問](reference_wayback_past_exam_gotchas.md) — CDX・brotli・数字字形・正答HTML
-- [土木PDF所在](reference_civil_pdfs.md) — docs/textbook配下
+- [土木PDF所在](reference_civil_pdfs.md) — Drive vault から取り戻す
 - [Xの読み取り](reference_x_read_without_account.md) — Yahoo検索が無認証・続きで120h・X検索は表示名にも当たる
 - [競合調査](reference_competitors_civil.md) — 土木・総監・pejp・YT解析
 - [アフィリ/Gmail](reference_affiliate_status_mail_vs_playwright.md) — 二経路確認・Gmail MCP

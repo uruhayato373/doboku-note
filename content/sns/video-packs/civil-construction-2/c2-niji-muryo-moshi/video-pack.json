@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "packId": "c2-niji-muryo-moshi",
+  "exam": "civil-construction-2",
+  "title": "2級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問）",
+  "audience": "2級土木の第二次検定に向けて、書ける知識を確かめたい人",
+  "pain": "2級の二次は何から直せばよいか分からず、用語を見れば分かるのに書くと出てこない",
+  "promise": "穴埋め7問と経験記述1問で書けない分野が分かり、次の勉強を決められる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-r08/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-r07/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-r06/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-r05/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-2-niji-marugoto-pack",
+    "campaign": "c2-niji-muryo-moshi"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "quiz": {
+    "kind": "written",
+    "field": "二次",
+    "articles": [
+      "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "content/site/civil-construction-2/secondary-r07/article.mdx",
+      "content/site/civil-construction-2/secondary-r06/article.mdx",
+      "content/site/civil-construction-2/secondary-r05/article.mdx",
+      "content/site/civil-construction-2/secondary-r04/article.mdx",
+      "content/site/civil-construction-2/secondary-r03/article.mdx",
+      "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx"
+    ]
+  }
+}

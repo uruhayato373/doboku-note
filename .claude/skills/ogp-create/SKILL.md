@@ -52,7 +52,7 @@ mono-tag は **全幅レイアウト**。左右 72px パディング内に、**�
 
 ## 資格別テーマ色（16px 外枠）
 
-外枠 16px を資格区分のテーマ色で描き、サムネ一覧でも分野が色で判別できる。**色の真実源は [`scripts/assets/design-tokens/note-cover-tokens.json`](../../../scripts/assets/design-tokens/note-cover-tokens.json) の `exams[].base`**（note カバーと共通・二重管理しない）。カテゴリ→exam key は `src/config/categories.json` の `layout.ogpExamKey`（`scripts/lib/category-exam-key.mjs`（このスキルの lib）が読む）で解決し、`resolveAccentColor()` が base 色を返す（未マッピングは既定ネイビー `#0f1e3f`）。色の対応表は ogp-prompts.md「テーマ色」を参照。新カテゴリ追加時は **`layout.ogpExamKey` + `note-cover-tokens.json` + ogp-prompts.md** を更新する。
+外枠 16px を資格区分のテーマ色で描き、サムネ一覧でも分野が色で判別できる。**色の真実源は [`scripts/assets/design-tokens/note-cover-tokens.json`](../../../scripts/assets/design-tokens/note-cover-tokens.json) の `exams[].base`**（note カバーと共通・二重管理しない）。カテゴリ→exam key は `src/config/categories.json` の `layout.ogpExamKey`（`scripts/ogp-create/lib/category-exam-key.mjs`（このスキルの lib）が読む）で解決し、`resolveAccentColor()` が base 色を返す（未マッピングは既定ネイビー `#0f1e3f`）。色の対応表は ogp-prompts.md「テーマ色」を参照。新カテゴリ追加時は **`layout.ogpExamKey` + `note-cover-tokens.json` + ogp-prompts.md** を更新する。
 
 ## 資格別 AI 背景（任意・2026-06-18〜）
 
@@ -170,16 +170,9 @@ ogp:
   skip: true   # このページは生成スキップ
 ```
 
-### 過去問ページの per-page 規約（2026-06-29 確定・真実源は ogp-prompts.md）
+### 過去問ページの per-page 規約
 
-同じ「過去問」でも資格の構造で主題が変わる（揃えないのが正解＝情報粒度の違いの反映。体裁は kicker/バッジ/色で共通化済み）。**原則**＝下位区分（科目/分野/科目区分）があればそれを主題（1行）＋文脈をサブ（A3）／無ければ年度＋種別を1段。資格名は常に kicker。**サイズ均一化**＝主題は幅に auto-fit するため、年度の字数だけが違う（平成2X=6字↔令和X=5字）シリーズは主題を固定文字列にし年度をサブへ逃がして揃える（科目/分野が可変なら差は許容）。
-
-- **建設部門 選択科目（`pe-construction/r0X-{科目}`）= A3**: `ogp.title` ＝**科目名のみ・改行なし1行**（`\n` を入れない。長い科目もフォント自動縮小で1行に収まる）、`ogp.subtitle` ＝ `令和X年度 選択科目 過去問`。必須は `ogp.title: 必須科目I` ＋ `令和X年度 過去問`。
-- **技術士第一次（`pe-first-stage`）**: `ogp.title` ＝ 科目区分（`基礎科目`/`適性科目`/`専門科目（建設部門）`）＋ `令和X年度 過去問`。
-- **総監（`pe-comprehensive-management/{hXX,r0X}-{primary,secondary}`）= 1段**: `ogp.title` ＝ `shortTitle`（例 `平成21年度 記述式`）、サブは付けない（`総合技術監理部門 …` は kicker と重複）。
-- **コンクリート主任技士（`concrete-chief-engineer/primary-*`）**: `ogp.title` ＝ 分野名（`shortTitle`）＋ `過去問解説`。
-- **1級・2級土木 一次（`civil-construction-{1,2}/primary-*`）= 主題固定**（サイズ均一化）: 1級 `ogp.title: 第1次検定 問題A`/`問題B`、2級 `第1次検定 前期`/`後期`、サブ＝`{年度} 過去問`。二次（`secondary-*`）の分類は **過去問グループ＝年度試験 `secondary-rXX` のみ**。topic の `-basics`/`-past-problems`/`-experience-writing`/`-examples` は学習ガイド＝`group: guide`（過去問と銘打つのは年度試験に限る）。**二次の年度試験は一次と表現統一**＝`ogp.title: 第2次検定` ＋ サブ `{年度} 過去問`。topic ガイドの主題はトピック名で自動導出可（手動不要）。
-- 全資格の per-page 規約の真実源は [`ogp-prompts.md`](../../knowledge/reference/ogp-prompts.md)「過去問ページの per-page 規約」。
+下位区分（科目・分野・科目区分）があればそれが主題、無ければ年度＋種別。資格名は常に kicker。資格ごとの書き方は [`ogp-prompts.md`](../../knowledge/reference/ogp-prompts.md)「過去問ページの per-page 規約」。
 
 ## テンプレート追加手順（将来テンプレを増やす場合）
 

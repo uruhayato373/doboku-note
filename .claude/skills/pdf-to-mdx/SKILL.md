@@ -28,17 +28,17 @@ PDF または画像ファイルから doboku-note 用 MDX を生成する統合�
 テキスト抽出ができないスキャン書籍（自炊した教材・参考書・Kindle 取込）を、**機械 OCR で内部リファレンス Markdown＋図**に変換する。通常モード（テキスト層 → 公開 MDX）とは抽出方式・出力先・図処理がすべて異なる。
 
 > [!warning] Claude は市販書籍の本文を書き写さない（2026-10-24）
-> ページ画像を Claude（サブエージェントを含む）が読んで本文を書き起こすのは、私的利用でも著作物の複製を Claude が作ることになるのでやらない。文字にするのは機械 OCR（obsidian vault の `ocr_pdf.py`）だけ。Claude がするのは、スクリプトの実行・品質の確認（画像と照らすのは数行まで）・できたテキストを参考資料として読むこと。method に `visual-ocr` を含む文字起こしの新規・変更は検査が止める（`scripts/book-ocr/README.md`「Claude の視覚 OCR を機械で止める」）。
+> ページ画像を Claude（サブエージェントを含む）が読んで本文を書き起こすのは、私的利用でも著作物の複製を Claude が作ることになるのでやらない。文字にするのは機械 OCR（obsidian vault の `ocr_pdf.py`）だけ。Claude がするのは、スクリプトの実行・品質の確認（画像と照らすのは数行まで）・できたテキストを参考資料として読むこと。method に `visual-ocr` を含む文字起こしの新規・変更は検査が止める（`scripts/pdf-to-mdx/book-ocr/README.md`「Claude の視覚 OCR を機械で止める」）。
 
 **OCR テキストの使い方**: 記事・note・ノートには**自分の言葉の要約**を書く。引用が要るときは短くし、出典（書名・ページ）を付ける。ただし `commercial-book` の逐語は公開物に一文も載せない（[reference-sources-policy.md](../../knowledge/reference/reference-sources-policy.md) §1 が優先。`check-reference-sources --deep` が 40 字以上の一致を止める）。OCR テキストを会話やファイルに長く貼らない。
 
 手順の順:
 
 1. **新しい本は先に bundle にする**（`config/reference-sources.json` に登録 → `npm run build-reference-book-pages -- --source-id <id> --commit` で `source/`・`pages/`・`book-manifest.json`）。見開き分割・回転・Kindle 枠の切り落としはこの段で済む。旧 `content/sources/textbook/` の章別の置き場（経路A/B）は新しい本に使わない
-2. **経路C: テキスト層抽出（born-digital）** — 原本に使えるテキスト層があれば OCR を回さない。**OCR に着手する前に必ず判定する**（`scripts/text-layer/classify_text_layer.py`）。`book-manifest.json` の `renderProfile.mode` は**ページ画像の作り方**でテキスト層の有無ではないので、`born-digital` を「OCR不要」の根拠にしない。runbook = `scripts/text-layer/README.md`
-3. **着手前のゲート**: 自炊の手持ち撮影は指が写り込んで本文を隠す。`scripts/occlusion/detect_occlusion.py` で候補を挙げ、本文が隠れている版面は撮り直しに回す。**候補率は「本文が隠れている率」ではない**（肌色の絵・余白を押さえる指・書影も候補に挙がる）。実測の内訳は scripts/occlusion/README.md、スキャン結果は .claude/state/assets/reference-book-occlusion-scan.json
-4. **経路D: 参考文献 bundle の機械 OCR** — `book_ocr_prep.py`（sha256 照合した原寸画像）→ `book_ocr_machine.py`（`ocr_pdf.py` が縦書き＝NDLOCR-Lite／横書き＝Indra OCR／文字層を自動選択。必ず数ページの試し読みから）→ `book_ocr_concat.py`（48 ページ part・ゲート）→ `register.sh --commit`（`record-reference-book-artifacts` で Drive と台帳へ）。runbook = `scripts/book-ocr/README.md`。マーカーは画像 id `<!-- p0001 -->`（印字ノンブルではない）
-5. **図** — 最終図のクロップは機械の切り出し（`crops/`・`npm run record-reference-book-crops`）。図の位置を決める locate と、実クロップ PNG を4軸採点して `adjust_bbox` を返す `figure-crop-auditor`（種類: `scanned`・Evaluator・sonnet）は本文を書き写さないので続けて使う。旧経路B の図ループは `scripts/scanned/README.md`
+2. **経路C: テキスト層抽出（born-digital）** — 原本に使えるテキスト層があれば OCR を回さない。**OCR に着手する前に必ず判定する**（`scripts/pdf-to-mdx/text-layer/classify_text_layer.py`）。`book-manifest.json` の `renderProfile.mode` は**ページ画像の作り方**でテキスト層の有無ではないので、`born-digital` を「OCR不要」の根拠にしない。runbook = `scripts/pdf-to-mdx/text-layer/README.md`
+3. **着手前のゲート**: 自炊の手持ち撮影は指が写り込んで本文を隠す。`scripts/pdf-to-mdx/occlusion/detect_occlusion.py` で候補を挙げ、本文が隠れている版面は撮り直しに回す。**候補率は「本文が隠れている率」ではない**（肌色の絵・余白を押さえる指・書影も候補に挙がる）。実測の内訳は scripts/pdf-to-mdx/occlusion/README.md、スキャン結果は .claude/state/assets/reference-book-occlusion-scan.json
+4. **経路D: 参考文献 bundle の機械 OCR** — `book_ocr_prep.py`（sha256 照合した原寸画像）→ `book_ocr_machine.py`（`ocr_pdf.py` が縦書き＝NDLOCR-Lite／横書き＝Indra OCR／文字層を自動選択。必ず数ページの試し読みから）→ `book_ocr_concat.py`（48 ページ part・ゲート）→ `register.sh --commit`（`record-reference-book-artifacts` で Drive と台帳へ）。runbook = `scripts/pdf-to-mdx/book-ocr/README.md`。マーカーは画像 id `<!-- p0001 -->`（印字ノンブルではない）
+5. **図** — 最終図のクロップは機械の切り出し（`crops/`・`npm run record-reference-book-crops`）。図の位置を決める locate と、実クロップ PNG を4軸採点して `adjust_bbox` を返す `figure-crop-auditor`（種類: `scanned`・Evaluator・sonnet）は本文を書き写さないので続けて使う。旧経路B の図ループは `scripts/pdf-to-mdx/scanned/README.md`
 
 **市販書籍スキャンは内部リファレンス専用＝公開しない**（原本・ページ画像・OCR は Git と公開 R2 に置かない。実体は Drive vault）。文字起こしには `config/reference-sources.json` の ID を示す frontmatter を付け、`source-transcript` group で Drive に同期する。
 

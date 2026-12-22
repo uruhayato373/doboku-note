@@ -84,7 +84,7 @@ npm run psi-audit:check -- --output /tmp/psi-report.md
 | 違反 | 候補（参照） |
 |---|---|
 | LCP 肥大 | JSON の `lcp.kind` で分岐: `img-lazy`＝`npm run check-lcp-image-hints -- --fix` / `img-eager`＝画像の重量・R2 配信・width/height・不要な preload / `text`＝render-blocking CSS/JS・フォント / `unknown`＝Playwright の PerformanceObserver で実測。field が FAST なら Medium 止まり |
-| CLS 発生 | 画像・iframe の width/height 明示、`ArticleImage` の aspect-ratio、フォント切替のシフト（`src/components/mdx/ArticleImage.tsx`） |
+| CLS 発生 | 画像・iframe の width/height 明示、`ArticleImage` の aspect-ratio、フォント切替のシフト（`src/components/ui/ArticleImage/ArticleImage.tsx`） |
 | INP / TBT 悪化 | Mermaid・KaTeX の初期実行量、検索インデックスの読み込み時機、GA スクリプトの async/defer、useEffect の同期処理（`src/components/search/**`・`src/app/layout.tsx`） |
 | TTFB 悪化 | Cloudflare Pages のキャッシュ戦略（`public/_headers`）、静的生成の網羅（`generateStaticParams`） |
 | Accessibility < 90 | 画像 alt、color-contrast（`--color-text-*`）、form ラベル・aria-label |

@@ -1235,6 +1235,149 @@
         "expected": 4241,
         "heard": 4032
       }
+    },
+    "civil-construction-1/c1-tensaku-nagare/youtube.longform": {
+      "videoSha256": "75a48bd7153132f1ae9edc0b2c9c0758bb4c5867bb91c64b587a3571127cc28d",
+      "at": "2026-12-22T09:21:11.780Z",
+      "similarity": 0.968,
+      "sceneSimilarityMin": 0.889,
+      "sceneSimilarityMinScene": 0,
+      "sceneCount": 19,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 2002,
+        "heard": 1914
+      }
+    },
+    "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform": {
+      "videoSha256": "0a847e5ddaf285cb151f0898f490a02f62f87b79a67af242f862e64775e6c87d",
+      "at": "2026-12-22T09:21:30.912Z",
+      "similarity": 0.953,
+      "sceneSimilarityMin": 0.658,
+      "sceneSimilarityMinScene": 34,
+      "sceneCount": 42,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "20問",
+          "expected": "ニジュウモン"
+        },
+        {
+          "scene": 2,
+          "token": "45分",
+          "expected": "ヨンジュウゴフン"
+        },
+        {
+          "scene": 6,
+          "token": "100時",
+          "expected": "ヒャクジ"
+        },
+        {
+          "scene": 7,
+          "token": "10日",
+          "expected": "トオカ"
+        },
+        {
+          "scene": 14,
+          "token": "2メートル",
+          "expected": "ニメエトル"
+        },
+        {
+          "scene": 16,
+          "token": "5メートル",
+          "expected": "ゴメエトル"
+        },
+        {
+          "scene": 23,
+          "token": "12問",
+          "expected": "ジュウニモン"
+        },
+        {
+          "scene": 24,
+          "token": "20日",
+          "expected": "ハツカ"
+        },
+        {
+          "scene": 34,
+          "token": "75デシベル",
+          "expected": "ナナジュウゴデシベル"
+        },
+        {
+          "scene": 41,
+          "token": "20問",
+          "expected": "ニジュウモン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 1783,
+        "heard": 1676
+      }
+    },
+    "civil-construction-1/c1-niji-muryo-moshi/youtube.longform": {
+      "videoSha256": "5920d06a090bb77e631ee4e7318b6dfde77a215e226bc854859bd176f15a41aa",
+      "at": "2026-12-22T09:21:45.037Z",
+      "similarity": 0.94,
+      "sceneSimilarityMin": 0.78,
+      "sceneSimilarityMinScene": 8,
+      "sceneCount": 18,
+      "tokenMisreads": [
+        {
+          "scene": 10,
+          "token": "3.5メートル",
+          "expected": "サンテンゴメエトル"
+        },
+        {
+          "scene": 14,
+          "token": "5年",
+          "expected": "ゴネン"
+        },
+        {
+          "scene": 16,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 1103,
+        "heard": 1043
+      }
+    },
+    "civil-construction-2/c2-niji-muryo-moshi/youtube.longform": {
+      "videoSha256": "d1565a4e1085b7cdd875eda38976776dd2aaaaccba451d14c2a08a60fd24cec4",
+      "at": "2026-12-22T09:21:58.397Z",
+      "similarity": 0.945,
+      "sceneSimilarityMin": 0.804,
+      "sceneSimilarityMinScene": 12,
+      "sceneCount": 18,
+      "tokenMisreads": [
+        {
+          "scene": 8,
+          "token": "4.5パーセント",
+          "expected": "ヨンテンゴパアセント"
+        },
+        {
+          "scene": 14,
+          "token": "4品",
+          "expected": "ヨンピン"
+        },
+        {
+          "scene": 16,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 1164,
+        "heard": 1109
+      }
     }
   }
 }

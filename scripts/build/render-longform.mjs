@@ -13,7 +13,7 @@
  * Usage:
  *   node scripts/build/render-longform.mjs --pack-dir content/sns/video-packs/{exam}/{slug} [--skip-tts] [--speaker <VOICEVOX ID>] [--loudnorm]
  *
- * 前提（mp4 まで作る場合）: VOICEVOX エンジン起動中、ffmpeg が PATH に存在
+ * 前提（mp4 まで作る場合）: VOICEVOX エンジン起動中、ffmpeg が PATH に存在（一問一答のパックは VOICEVOX を自分で起動する）
  *
  * npm run render-longform — 本文POP指定(imageDesign)は全場面の生成記録・採用PNGのSHA/実寸を検査し欠落時停止。動画パックの 16:9 通常動画レンダラー（storyboard→1920×1080 PNG＋ASS 字幕＋VOICEVOX/ffmpeg mp4。出力は .tmp/video-render/・音声環境無しは --skip-tts で PNG/ASS まで。任意の --loudnorm で音量補正。VOICEVOXとffmpegがあればWindows/Macでmp4生成可・生成用Actionsは未設置）
  */
@@ -39,6 +39,8 @@ import { renderYoutubeCover, validateCoverDesign } from '../lib/youtube-cover.mj
 import { readVideoCta } from '../lib/video-cta.mjs';
 import { renderCharacterFrame } from '../lib/character-framing.mjs';
 import { buildEditorialArtwork } from '../lib/video-editorial-art.mjs';
+import { chaptersOf, padWavSilence } from '../lib/quiz-pack.mjs';
+import { ensureVoicevox } from '../lib/voicevox-engine.mjs';
 import { REPO_ROOT as ROOT, FONTS_ROOT } from '../lib/repository-paths.mjs';
 
 const { values: args } = parseArgs({
@@ -75,6 +77,7 @@ const { resolveExam } = await import(
   pathToFileURL(resolve(ROOT, 'scripts/sns/lib/exam-palette.mjs')).href
 );
 const { scenes, theme, packTitle } = planLongformRender(manifest, storyboard, resolveExam);
+const isQuiz = scenes.some((s) => s.visual?.kind === 'quiz');
 const cta = await readVideoCta(ROOT, packDir, 'longform');
 if (cta && args['skip-png']) throw new Error('cta-design があるパックは --skip-png 不可');
 
@@ -124,7 +127,7 @@ const { composeStaticSlidesVideo, ffmpegAvailable, probeDuration } = await impor
 
 if (!args['skip-tts']) {
   if (!ffmpegAvailable()) { console.error('ffmpeg が PATH にありません（PNG/ASS のみ生成するなら --skip-tts）'); process.exit(1); }
-  if (!(await isRunning())) { console.error('VOICEVOX が起動していません（PNG/ASS のみ生成するなら --skip-tts）'); process.exit(1); }
+  if (!isQuiz && !(await isRunning())) { console.error('VOICEVOX が起動していません（PNG/ASS のみ生成するなら --skip-tts）'); process.exit(1); }
 }
 
 // ─── フォント（FONTS_ROOT の共通素材） ─────────────
@@ -151,6 +154,7 @@ async function main() {
   const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {};
   const pngPaths = [];
   const wavPaths = [];
+  const speechOf = (scene) => scene.speech ?? scene.narration;
 
   for (const [i, scene] of scenes.entries()) {
     const pad = String(i).padStart(2, '0');
@@ -192,15 +196,18 @@ async function main() {
     }
 
     if (!args['skip-tts']) {
-      const input = narrationInput(scene.narration, Number(args.speaker));
+      const input = narrationInput(speechOf(scene), Number(args.speaker));
+      // 考える間の秒数が変わった wav は使い回さない
+      const cacheInput = scene.thinkSec ? { inputSha256: `${input.inputSha256}+${scene.thinkSec}s` } : input;
       const reusable = args.resume && existsSync(wavPath)
-        && reusableNarration(cache[scene.sceneId], input, readFileSync(wavPath));
+        && reusableNarration(cache[scene.sceneId], cacheInput, readFileSync(wavPath));
       if (!reusable) {
         process.stdout.write(`  [TTS ${i + 1}/${scenes.length}] ${scene.narration.slice(0, 20)}... `);
-        const wavBuf = await synthesize({ text: input.text, speaker: Number(args.speaker) });
-        writeFileSync(wavPath + '.tmp', Buffer.from(wavBuf));
+        let wavBuf = Buffer.from(await synthesize({ text: input.text, speaker: Number(args.speaker) }));
+        if (scene.thinkSec) wavBuf = padWavSilence(wavBuf, scene.thinkSec);
+        writeFileSync(wavPath + '.tmp', wavBuf);
         renameSync(wavPath + '.tmp', wavPath);
-        cache[scene.sceneId] = { inputSha256: input.inputSha256, sha256: sha256(wavBuf) };
+        cache[scene.sceneId] = { inputSha256: cacheInput.inputSha256, sha256: sha256(wavBuf) };
         writeFileSync(cachePath + '.tmp', JSON.stringify(cache, null, 2) + '\n');
         renameSync(cachePath + '.tmp', cachePath);
         console.log('✓');
@@ -250,7 +257,7 @@ async function main() {
       ...(popImages.has(s.sceneId) ? { generatedImage: popImages.get(s.sceneId) } : {}),
       wav: args['skip-tts'] ? null : basename(wavPaths[i]),
       ...(!args['skip-tts'] ? {
-        narrationInputSha256: narrationInput(s.narration, Number(args.speaker)).inputSha256,
+        narrationInputSha256: narrationInput(s.speech ?? s.narration, Number(args.speaker)).inputSha256,
         wavSha256: sha256(readFileSync(wavPaths[i])),
       } : {}),
       designSec: s.end - s.start,
@@ -258,6 +265,7 @@ async function main() {
     })),
     mp4: mp4Path ? basename(mp4Path) : null,
     totalSec,
+    ...(scenes.some((s) => s.chapter) ? { chapters: chaptersOf(scenes, durations) } : {}),
     ...(mp4Path ? { integrity: {
       schemaVersion: 1, inputSha256, subtitleVersion: SUBTITLE_VERSION,
       subtitlesSha256: sha256(readFileSync(assPath)),
@@ -266,6 +274,9 @@ async function main() {
   };
   if (longformInputHash(packDir) !== inputSha256) throw new Error('生成中に台本・画像指定が変わりました。採用せず再生成してください');
   writeFileSync(join(outDir, 'render-manifest.json'), JSON.stringify(renderManifest, null, 2) + '\n', 'utf8');
+  if (renderManifest.chapters) {
+    writeFileSync(join(outDir, 'chapters.txt'), renderManifest.chapters.map((c) => `${c.at} ${c.title}`).join('\n') + '\n', 'utf8');
+  }
   if (mp4Path) console.log(`  入力・画像・音声・字幕・MP4一致: ${verifyLongformRender(packDir, outDir).scenesChecked}場面`);
 
   console.log(`\n✓ 出力: ${outDir}`);
@@ -274,4 +285,6 @@ async function main() {
   }
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+// 一問一答は VOICEVOX を自分で起動し、起動した分だけ終わりに止める
+const voicevox = isQuiz && !args['skip-tts'] ? await ensureVoicevox() : null;
+main().then(() => voicevox?.kill(), (e) => { voicevox?.kill(); console.error(e); process.exit(1); });

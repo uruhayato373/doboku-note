@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "1級土木 一次",
+        "法規の一問一答",
+        "20問"
+      ],
+      "accentLine": 2,
+      "subtitle": "",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "write",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/work/cover-pop.a76688e7.png",
+        "sha256": "a76688e73ae124f20a646f8d0b83b668bec726a810a70064c65938ed1af8eb89",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "d42b8096fe7cac23ade1c8d6a6281afef116bdce1eed1dd90e339da4e7c8941e"
+      }
+    }
+  }
+}

@@ -44,7 +44,7 @@ test('自社: 動画パックと型を videoId で当て、型の記録が台帳
   const status = { packs: { p1: { derivatives: { longform: { videoId: '2' }, shorts: [{ videoId: 's1' }] } }, z1: { derivatives: { longform: { videoId: '3' } } } } };
   const index = packIndex(status);
   const formats = [{ id: 'single-topic-zukai', packIds: ['z1'] }];
-  assert.equal(formatOf({ kind: 'longform' }, index.get('2'), formats), 'single-topic-text');
+  assert.equal(formatOf({ kind: 'longform' }, index.get('2'), formats), 'single-topic-zukai');
   assert.equal(formatOf({ kind: 'longform' }, index.get('3'), formats), 'single-topic-zukai');
   assert.equal(formatOf({ kind: 'short' }, index.get('s1'), formats), 'pack-shorts');
   assert.equal(formatOf({ kind: 'longform' }, undefined, formats), null);

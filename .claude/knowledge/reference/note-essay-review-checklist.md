@@ -41,7 +41,7 @@ title: note 模範論文レビュー手順書
 | 異業種・民間 | 電力会社土木（民間ダム/発電）・NEXCO（高速道路会社）・鉄道・民間プラント 等 | **不採用**（2026-06-09 電力/NEXCO 除去 commit fc433b7ad） |
 | 受注者系 | ゼネコン・各種コンサル（受注者の座） | **GO（2026-06-10 ユーザー決定＝売る）**。ただし著者の真実経験座（発注者）ではないため、受注者視点を厳守（発注者権限の施策＝仕様書義務化/条例改正/補助金/税制は書かない。受注者は施工・調査設計の高度化/技術開発/社内体制/提言まで）。一人称の実体験は捏造せず一般専門知識・白書ベースで credible に描く |
 
-着手前にこの判定を通し、異業種は作らない。受注者系は売るが受注者視点の制約を厳守（詳細は引き継ぎ `docs/handoffs/2026-06-10-pe-essay-contractor-personas-cloud.md` §1）。
+着手前にこの判定を通し、異業種は作らない。受注者系は売るが受注者視点の制約を厳守。
 
 ### Step 0b: 専門分野ラベルの正確性（技術士選択科目との対応）
 
@@ -206,7 +206,7 @@ grep -nc "^> " article.md
 
 - `img/cover.png`: `node scripts/build/generate-note-covers.mjs "{persona}"` で生成（部分一致で当該マガジン配下を一括生成）
   - **frontmatter `cover.headline` は短い単一テーマに留める**（V5 では主見出しを 96〜48px・最大 3 行・幅 394px へ実測で折り返し、入らなければ生成失敗。`cover.banner` は読まれない）。長い銘（例「資源循環 × サプライチェーン強靭化｜…」）は `npm run check-note-cover-fit` で先に止める。完全テーマは `cover.hiSuffix` とタイトルに既出なので重複させない。生成後は cover.png を必ず目視確認
-- `hashtags.txt`: `/note-hashtags` スキルで生成（記事の論点に沿った 90〜99 個・1行1タグ。本文には入れない＝[[feedback_note_prepublish_verify_not_proxy]] の SoT 規約）
+- `hashtags.txt`: `/note-hashtags` スキルで生成（記事の論点に沿った 30 個まで・1行1タグ。本文には入れない＝[[feedback_note_prepublish_verify_not_proxy]] の SoT 規約）
 
 ```
 ls content/note/技術士総監/magazines/総監模範論文-{persona}/{RXX}/img/cover.png
@@ -327,19 +327,9 @@ note でマガジンを作成する際は、**マガジン名・説明・価格�
 
 ---
 
-## ペルソナ別 公開品質化の進捗（2026-06-10 時点）
+## ペルソナ別の公開状態
 
-ペルソナ別マガジン（`総監模範論文-{persona}`）の公開品質化（本チェックリスト Step 0〜6f を全 PASS）状況：
-
-| 区分 | ペルソナ | 状態 |
-|---|---|---|
-| 自治体（発注者・真正・新標準済） | 河川 / 都市計画 / 下水道 / 上水道 / 港湾 / 砂防 / 公園緑地 / 技術基準 / 契約調達 | ✅ 公開品質化＋note掲載文.txt化済（_meta.yaml 廃止・R08 2記事化・全ゲートGREEN）。**自治体・発注者・真正の全ペルソナが新標準で完成（2026-06-10）**。残る作業は note 実公開→URL反映→published:true 化（アセットマネジメント担当・農業農村整備担当は著者の土木職の経験座外で2026-06-11 廃止削除＝Step 0 表参照） |
-| 自治体（公開済） | 道路 | ✅ R03-R07 公開済（published:true・構造ベンチマーク）。R8予想は現状デモ1本（気候変動適応×グリーンインフラ）のみ＝**2026-06-16 方針転換により `R08-yosou-1`/`-2` の2記事へ拡充が残作業**。旧 `_meta.yaml` の整理も残る |
-| 不採用（削除済） | 建築営繕 | ❌ 著者の真実の経験座（元自治体土木職＝発注者）の対象外（建築職領域）のため削除（2026-06-10、`eb51f1388`）。電力会社土木・NEXCO と同じ基準 |
-| 受注者系（公開品質化 完了） | 都市計画コンサル | ✅ **公開品質化完了（2026-06-11）**。R08二記事化（気候変動適応/資源循環）・全ゲートGREEN（600字超0/答案箇条書き0/blockquote0/文体0/note-lint OK/U+FFFD0/見出し0/meta-lint0）・7記事アセット完備（cover/hashtags/PDF＋PDF訴求）。受注者視点厳守（設問2＝自社の調査設計高度化/提案、設問3＝国家施策はOK）。残=note実投稿→URL反映→published:true（user/Mac側） |
-| 受注者系（公開品質化 完了・repo） | ゼネコン / 河川コンサル / 道路橋梁コンサル | ✅ **repo 公開品質化完了（2026-06-15 検証）**: 全ゲートGREEN（charcount --strict 通過＝600字超0／答案箇条書き0／blockquote0／文体0）。ゼネコン・河川コンサルは per-persona R08 を**決定2026で撤回**しR8予想問題集フラッグシップへ集約＝過去問evergreen 5記事で確定。道路橋梁コンサルは R08二記事化済（7記事）。受注者視点厳守。残=note実投稿（ゼネコン/河川コンサル=既存マガジン再投稿で de-blockquote/掲載文反映・道路橋梁コンサル=新規投稿）→URL反映→published:true（user/Mac側）。実行記録＝`docs/handoffs/2026-06-10-pe-essay-contractor-personas-cloud.md` |
-
-進捗メモリ: `project_essay_persona_water_municipality`（上水道）、`feedback_essay_magazine_meta_yaml_retired`（掲載文/価格規約）、`feedback_essay_char_limit`（採否）。
+公開・価格・配線は `npm run verify-note-magazines`、記事は `npm run verify-note-status` で見る。ペルソナの採否は Step 0 の表。
 
 ## 参照
 

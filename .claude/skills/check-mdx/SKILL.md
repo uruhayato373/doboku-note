@@ -293,8 +293,8 @@ OK: 6 files
 ## pre-commit hook との連動
 
 `scripts/pre-commit-mdx.mjs` は以下を `import` して利用:
-- `scripts/rules/explanations/detect.mjs` → `detectBrokenExplanations`（warning 表示）
-- `scripts/rules/svg/detect.mjs` → `auditSvgFile`（warning 表示）
+- `scripts/check-mdx/rules/explanations/detect.mjs` → `detectBrokenExplanations`（warning 表示）
+- `scripts/check-mdx/rules/svg/detect.mjs` → `auditSvgFile`（warning 表示）
 - `#shared/checks/lint-frontmatter.mjs` → `lintFrontmatter`（HIGH はブロック）
 
 ステージ済み MDX に対して自動走行。

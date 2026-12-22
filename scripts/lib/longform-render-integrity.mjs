@@ -44,7 +44,7 @@ export function verifyLongformRender(packDir, renderDir) {
   for (const [i, scene] of board.scenes.entries()) {
     const row = manifest.scenes[i];
     if (row.sceneId !== scene.sceneId || !(row.actualSec > 0)) throw new Error(`${scene.sceneId}: 完成動画の場面・実尺が不正`);
-    if (row.narrationInputSha256 !== narrationInput(scene.narration, manifest.speaker).inputSha256) throw new Error(`${scene.sceneId}: 音声入力が現行台本と違う`);
+    if (row.narrationInputSha256 !== narrationInput(scene.speech ?? scene.narration, manifest.speaker).inputSha256) throw new Error(`${scene.sceneId}: 音声入力が現行台本と違う`);
     if (sha256(artifact(join(renderDir, 'wav'), row.wav)) !== row.wavSha256) throw new Error(`${scene.sceneId}: 音声のSHA不一致`);
     if (sha256(artifact(join(renderDir, 'img'), row.png)) !== row.pngSha256) throw new Error(`${scene.sceneId}: 場面画像のSHA不一致`);
     durations.push(row.actualSec);

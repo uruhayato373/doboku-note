@@ -21133,6 +21133,157 @@
         "待ち": "観測",
         "再開": "EXP-082 の判定日に、反映後の月間閲覧を反映前 3 か月の平均・ほかの建設部門の無料入口と比べる（確認 2027-04-30）"
       }
+    },
+    {
+      "id": "DN-1406",
+      "at": "2026-12-22",
+      "task": "2027 年の 1 級一次の前に、YouTube の解答速報の形・正答の確かめ方・当日の制作手順を決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "cae5e4dfbf6d",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1408",
+      "at": "2026-12-22",
+      "task": "図解版の試作 koji-gaiyo-sheet-zukai を音声付きで公開し、旧版と 28 日の再生・視聴維持を比べる",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "cae5e4dfbf6d",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1406",
+      "at": "2026-12-22",
+      "task": "2027 年の 1 級一次の前に、YouTube の解答速報の形・正答の確かめ方・当日の制作手順を決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "形・正答の確かめ方・当日の手順・訂正の出し方・続ける判断を docs/marketing/06 §10a に決め、youtube-formats の exam-sokuho を trial に変更。公式の正答の公表は受検の手引 §16 で試験翌日 13 時と確認。check-youtube-plan 違反 0",
+      "commit": "cae5e4dfbf6d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1408",
+      "at": "2026-12-22",
+      "task": "図解版の試作 koji-gaiyo-sheet-zukai を音声付きで公開し、旧版と 28 日の再生・視聴維持を比べる",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "旧版は公開から下ろされ、公開中の通常動画 92 本は全部図解。28 日の実績（合計 2,117 回・中央値 7・平均視聴率 49.2%）を 06 §11 に記録し、single-topic-zukai を active、single-topic-text を rejected に変更。作り直しの対象は無し",
+      "commit": "cae5e4dfbf6d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1353",
+      "at": "2026-12-22",
+      "task": "案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "記憶 135 件を約 93 万→42 万バイトに圧縮（件数は同じ）、参照文書とスキル 24 ファイルの古い状態の写しを削除、状態を答えるコマンド 20 件は npm run cmd -- --state。消した理由の 1 本ごとの一覧は同日のコミット本文。check-memory・check-doc-refs 合格",
+      "commit": "47f3e1afc565",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-0345",
+      "at": "2026-12-22",
+      "task": "技術士の「業務内容の詳細」（受験申込書の 720 字）を全部門共通で書ける商品にする（申込期の 2〜4 月に向けて）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-26",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "原稿は完成（content/note/技術士建設部門/業務内容の詳細-720字の書き方・架空例文7本・各600〜690字・独立照合で必ず直す点を反映済み）。残りは公開の承認、表紙の生成、令和9年度の様式の照合、公開後の台帳登録と告知枠",
+      "verification": null,
+      "commit": "54a14d361701",
+      "changes": {
+        "待ち": "承認",
+        "再開": "note の公開と価格 1,480 円の承認。公開の前に令和9年度の受験申込み案内で様式と字数を照合（確認 2027-02-01）"
+      }
+    },
+    {
+      "id": "DN-1405",
+      "at": "2026-12-22",
+      "task": "無料模試とサービス紹介の動画パックを 3 本作る（同じ形式の無料版→有料版、申し込み方の実演）",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "3本とも制作済みで在庫（内容の採点・画像の監査・画面の確認・音声の照合・関門に合格）。c1-tensaku-nagare・c1-niji-muryo-moshi・c2-niji-muryo-moshi。残りは公開の承認と予約（video-factory schedule）",
+      "verification": null,
+      "commit": "ba272b2d887e",
+      "changes": {
+        "待ち": "承認",
+        "再開": "動画3本の公開の承認。無料模試2本は、案内する有料模試が令和9年度版に変わってから出す（確認 2027-04-01）"
+      }
+    },
+    {
+      "id": "DN-0600",
+      "at": "2026-12-22",
+      "task": "過去問記事から一問一答（読み上げ）を作る生成器と quiz 形式のレンダーを作り、1級一次の 1 分野 20 問を試作する",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-10-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "ba272b2d887e",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-0600",
+      "at": "2026-12-22",
+      "task": "過去問記事から一問一答（読み上げ）を作る生成器と quiz 形式のレンダーを作り、1級一次の 1 分野 20 問を試作する",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-10-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "生成器 build-quiz-pack と quiz 形式の画面、1級一次・法規20問の試作（6分55秒・8章）を作り、内容の採点2.83・BLOCK 0、画面確認 pass、音声照合・関門に合格。quiz-tts は trial。公開は年間計画の枠 c1-ichiji-quiz-houki で承認後に予約",
+      "commit": "19be8f694172",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }

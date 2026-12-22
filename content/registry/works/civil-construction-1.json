@@ -27,6 +27,18 @@
       }
     },
     {
+      "id": "c1-ichiji-quiz-houki",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-22",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "a65f219443c85d1d5fb55a3acea67a807e59a7deeb939636a019057226ea83a5"
+      }
+    },
+    {
       "id": "c1-juken-junjo-2027",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027",
@@ -175,6 +187,30 @@
         "at": "2026-11-23",
         "by": "Claude Code video-content-qa",
         "inputSha256": "10c2275234527dd4d72a4e32e928dd20fdf146c3d2f5723f256c170bab5d6a36"
+      }
+    },
+    {
+      "id": "c1-niji-muryo-moshi",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-22",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "f55800d85e88b5aa683c1b675098bb76b5ca12ff8f10263d0a4115c66086c25a"
+      }
+    },
+    {
+      "id": "c1-tensaku-nagare",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-tensaku-nagare",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-22",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "7ebdb1e0246eebd6d6bb156bf5274d9ecf616ce0bf939a940abed7171295b354"
       }
     },
     {

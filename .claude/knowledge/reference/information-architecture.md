@@ -68,13 +68,7 @@ content/
   sources/      制作の根拠となる入力資料（原典 PDF・OCR 入力・シリーズの章の骨子 sources/series/）
 ```
 
-> [!note] 2026-08-18 時点は移行中
-> 上記は確定した目標構成。実体の移動は段階的に行う。
-> **完了**: 恒久文書のフラット化（旧 `docs/project/{01_戦略,…}`・`docs/design` → `docs/{strategy,editorial,marketing,operations,products,design}`。
-> 旧 `_archive` 層は 3 件を個別に分類して消滅＝**アーカイブ層は持たない**）。
-> **未了**: `content/note`・`content/sns`・`content/sources/textbook`・`content/coconala/blog`・`content/kindle`・`content/site`
-> が現行 SSOT のまま。移動が済むまで**新旧のコピーを同時に持たない**。
-> 進捗は `.claude/todo/backlog.md` が持ち、この文書には書かない。
+アーカイブ層は持たない（旧 `_archive` は 2026-08 に分類して無くした）。同じ文書の新旧の写しを同時に置かない。
 
 ## 逆戻りを止める機械ゲート
 
