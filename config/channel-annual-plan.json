@@ -2807,6 +2807,88 @@
       }
     },
     {
+      "id": "c1-moshi-niji-2027",
+      "exam": "civil-construction-1",
+      "format": "moshi-free",
+      "title": "1級二次 無料模試（試行）",
+      "stance": "civil-second-answer",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "sell",
+      "window": {
+        "from": "2027-08",
+        "to": "2027-08"
+      },
+      "anchors": [
+        "second"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "civil-1-niji-marugoto-pack"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
+      "reason": {
+        "reader": "二次の問題を本番の形で解いて、今どこまで書けるかを確かめたい",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "問題数を絞った無料版を解き、足りない範囲を3回分の模試と学科の教材で埋める",
+        "demand": "ちゃんさとの模擬テストは再生中央値 12,598 で、note の模試 ¥1,980 へつないでいる",
+        "evidence": [
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:79",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:11"
+        ],
+        "next": "28日の再生と、もくじ・教材への移動を通常動画と比べる"
+      }
+    },
+    {
+      "id": "c2-moshi-niji-2027",
+      "exam": "civil-construction-2",
+      "format": "moshi-free",
+      "title": "2級二次 無料模試（試行）",
+      "stance": "civil-second-answer",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "sell",
+      "window": {
+        "from": "2027-10",
+        "to": "2027-10"
+      },
+      "anchors": [
+        "second"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "civil-2-niji-marugoto-pack"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
+      "reason": {
+        "reader": "二次の問題を本番の形で解いて、今どこまで書けるかを確かめたい",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "問題数を絞った無料版を解き、足りない範囲を3回分の模試と学科の教材で埋める",
+        "demand": "ちゃんさとの模擬テストは再生中央値 12,598 で、note の模試 ¥1,980 へつないでいる",
+        "evidence": [
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:79",
+          "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:11"
+        ],
+        "next": "28日の再生と、もくじ・教材への移動を通常動画と比べる"
+      }
+    },
+    {
       "id": "c1-sokuho-2027",
       "exam": "civil-construction-1",
       "format": "exam-sokuho",
@@ -2941,7 +3023,7 @@
       "id": "c1-tensaku-2027",
       "exam": "civil-construction-1",
       "format": "tensaku-demo",
-      "title": "1級二次 添削の見本（試行）",
+      "title": "経験記述 診断と添削の流れ・見本（試行）",
       "stance": "civil-second-answer",
       "materials": {
         "status": "proposed",
@@ -4374,6 +4456,7 @@
     {
       "id": "y27-c1-quiz-1",
       "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform",
       "title": "1級土木 第一次検定｜一問一答",
       "action": "new",
       "slot": "c1-quiz-2027",
@@ -4629,14 +4712,38 @@
     {
       "id": "y27-c1-tensaku-1",
       "exam": "civil-construction-1",
-      "title": "1級土木 経験記述｜架空の答案の添削の見本",
+      "title": "1級・2級土木 経験記述｜診断と添削の流れ・見本・申し込み方",
       "action": "new",
       "slot": "c1-tensaku-2027",
       "start": "2027-07-27",
       "ready": "2027-08-03",
       "target": "2027-08-06",
       "priority": "P1",
-      "note": "競合の立ち位置から起こした企画。台本から作る"
+      "note": "DN-1405。架空の答案の添削の見本を兼ねる"
+    },
+    {
+      "id": "y27-c1-moshi-niji-1",
+      "exam": "civil-construction-1",
+      "title": "1級土木 第二次検定｜無料模試",
+      "action": "new",
+      "slot": "c1-moshi-niji-2027",
+      "start": "2027-08-17",
+      "ready": "2027-08-24",
+      "target": "2027-08-27",
+      "priority": "P1",
+      "note": "DN-1405。案内する模試が令和9年度版に変わってから公開する"
+    },
+    {
+      "id": "y27-c2-moshi-niji-1",
+      "exam": "civil-construction-2",
+      "title": "2級土木 第二次検定｜無料模試",
+      "action": "new",
+      "slot": "c2-moshi-niji-2027",
+      "start": "2027-09-21",
+      "ready": "2027-09-28",
+      "target": "2027-10-01",
+      "priority": "P1",
+      "note": "DN-1405。案内する模試が令和9年度版に変わってから公開する"
     },
     {
       "id": "y27-c2-keiken-1",

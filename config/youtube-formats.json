@@ -13,26 +13,26 @@
     {
       "id": "single-topic-text",
       "label": "単論点の解説（文字カード）",
-      "status": "active",
+      "status": "rejected",
       "role": "理解",
       "lengthMinutes": { "min": 2, "max": 6 },
       "ctaKinds": ["note-magazine", "coconala-service", "site-article", "links-hub"],
-      "producedBy": "動画パック（content/sns/video-packs）を render-longform で描く現行の形",
+      "producedBy": "旧形式（今の render-longform では描かない）",
       "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
-      "decision": "DN-0601",
-      "note": "2026-09〜10 に公開した土木の通常動画の型。2026-10-08 時点で公開70本の再生中央値4回・尺の中央値2.5分。図解版との比較で置き換えるかを決める"
+      "decision": "DN-1408",
+      "note": "2026-09〜10 の通常動画の型。2026-10-08 時点で公開70本の再生中央値4回・尺の中央値2.5分。2026-11 に図解の画面へ全部を置き換え、旧版は公開から下ろした。新しくは作らない（2026-12-22）"
     },
     {
       "id": "single-topic-zukai",
       "label": "単論点の図解（先生の常駐・解答用紙・悪い例と良い例）",
-      "status": "trial",
+      "status": "active",
       "role": "理解",
       "lengthMinutes": { "min": 3, "max": 8 },
       "ctaKinds": ["note-magazine", "coconala-service", "site-article", "links-hub"],
-      "producedBy": "render-longform の visual.character・compare・sheet（video-content-policy §4）",
+      "producedBy": "動画パックを render-longform の imageDesign.layout=diagram-led で描く（video-factory）",
       "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
-      "decision": "DN-0601",
-      "note": "試作1本（未公開・音声なし）。Mac で音声付きにして1本公開し、旧版 koji-gaiyo-7items と28日の再生・視聴維持を比べる（実行は DN-0601）。2026-10-08 の判断: 比べる視聴維持を DN-0597 で取れるようになってから公開する"
+      "decision": "DN-1408",
+      "note": "公開中の通常動画 92 本は全部この画面（2026-12-22）。旧版は公開から下ろしたので、同じ題材での 28 日の比較はできない。2026-11-19〜12-16 の再生中央値は 7 回、平均視聴率は再生数の重みつきで 49.2%。結果は docs/marketing/06 §11"
     },
     {
       "id": "compilation",
@@ -53,7 +53,7 @@
       "role": "発見",
       "lengthMinutes": { "min": 20, "max": 90 },
       "ctaKinds": ["note-magazine", "site-article"],
-      "producedBy": "未実装。過去問データから穴埋めの問題と答えのカードを作り、VOICEVOX で読み上げる",
+      "producedBy": "npm run build-quiz-pack（過去問記事の解説から候補 → 人が quiz.json を編集 → storyboard）→ render-longform の visual.kind=quiz（問題・考える間の秒読み・答えと根拠1行）を VOICEVOX で読み上げる",
       "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "decision": "DN-0600",
       "note": "建設資格データ研究所が同じ型（VOICEVOX）で90分・24,735回。日建学院の「一問一答」10本は再生中央値51,500回。作る仕組みは DN-0600。2026-10-08 の判断: 2027年1〜3月に着手（2級前期・1級一次の前）。2026-11-10 に試行で採用（DN-1004）。日建学院の数字は大手の看板込みなので、自社の見込みは研究所の数字で見る。本数は DN-0600 の 20 問の試作を目視してから決める"
@@ -97,14 +97,14 @@
     {
       "id": "moshi-free",
       "label": "無料模試（問題数を絞り、同じ形式の有料版へつなぐ）",
-      "status": "paused",
+      "status": "trial",
       "role": "送客",
       "lengthMinutes": { "min": 10, "max": 30 },
       "ctaKinds": ["note-magazine", "coconala-service"],
-      "producedBy": "未実装。既存の模試から問題数を絞る。問題・考える間・答えの表示は quiz-tts と共通にする（DN-0600）",
+      "producedBy": "render-longform の kind: 'quiz'。問題は動画用に新しく作り、有料の模試の問題と答案は写さない",
       "evidence": ["docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md"],
-      "decision": "DN-0600",
-      "note": "ちゃんさとの模擬テストは9本で再生中央値12,598。無料の8問から note の有料版3回分へつないでいる。2027 年度版の模試が別途要る。2026-11-10 に保留（DN-1004）: 送り先にする 1級一次の有料模試がまだ無い。商品ができたら採否を決める"
+      "decision": "DN-1405",
+      "note": "ちゃんさとの模擬テストは9本で再生中央値12,598。無料の8問から note の有料版3回分へつないでいる。2026-12-22 に試行へ: 1級・2級の二次で1本ずつ作る（送り先は模試3回分を含む二次検定まるごとパック）。案内する模試が令和9年度版に変わるまで公開しない。1級一次は送り先の有料模試が無いので、台本は商品ができてから"
     },
     {
       "id": "exam-sokuho",
