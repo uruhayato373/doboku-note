@@ -1102,7 +1102,7 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 - ユーザーが Cloudflare で R2 トークン再発行 + GitHub Secrets 更新 → `gh workflow run r2-sync.yml` で再同期（`Uploaded: 2647, Failed: 0`）。本番 200 確認。
 - **再発防止（code）**: `upload-images-to-r2.mjs` を **失敗1件でも `process.exitCode = 1`** に変更 → 次回トークン失効時は CI が赤く落ちる。併せて Windows パス区切り正規化（`toPosix`。未正規化だと R2 キーが `posts/…\…` になり別の 404 を生む）。
 - **二重チェック（CI）**: `.github/workflows/r2-audit.yml` 新設。週次 + 手動で `diff-r2 --images-only --json` を **main 基準**で実行し、未同期 / サイズ不一致 / 認証失敗で赤落ち。
-- 注: 上記 code/CI 変更は 2026-05-29 時点で feature ブランチ上に**未コミット保留**（並行セッションとの衝突回避）。handoff `2026-05-29-r2-content-fallback-removal.md` 参照。
+- 注: exit 1 化は反映済み。`r2-audit.yml` は現存しない（事故当時の記録）。
 
 ### 教訓
 
@@ -1116,7 +1116,6 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 
 - `scripts/storage/upload-images-to-r2.mjs` - 同期スクリプト（exit 1 化 + パス正規化）
 - `.github/workflows/r2-sync.yml` - main push 時の R2 同期
-- `.github/workflows/r2-audit.yml` - 週次 diff-r2 監査（新設）
 - `scripts/diff-r2/diff-r2.mjs` - 差分監査
 - handoff `docs/handoffs/2026-05-29-r2-content-fallback-removal.md`
 
