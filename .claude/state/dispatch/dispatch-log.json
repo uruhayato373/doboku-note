@@ -21427,6 +21427,40 @@
         "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1525",
+      "at": "2026-12-22",
+      "task": "1級・2級土木の旧年度の実地試験を、分野別ページの掲載状況と突き合わせて足りない設問を補う",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-22 に「4件を進めて」と指示したため前倒しする",
+      "verification": null,
+      "commit": "043367503e77",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1527",
+      "at": "2026-12-22",
+      "task": "未着手の測量の書籍2冊を展開し、台帳に無い教材の扱いを決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-22 に「4件を進めて」と指示したため前倒しする",
+      "verification": null,
+      "commit": "043367503e77",
+      "changes": {
+        "時期": "2026-12"
+      }
     }
   ]
 }
