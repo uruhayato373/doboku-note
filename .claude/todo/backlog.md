@@ -926,6 +926,8 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **観測（2026-12-22）**　2026-12-22: 2本はまだ uploaded_private。毎朝の実行が processing-pending で止まる。11/22 に processedAt の記録があり、API の応答に fileDetails が無いため処理待ちと判定し続けている、と推定（未確証）。processedAt があれば予約へ進む修正を PR 2061 に入れた。develop へのマージ後の朝の実行で scheduled になるかを確かめる
 
+**観測（2026-12-22）**　2026-12-22 13:50頃: 運営者の指示で tenken-2 の予約を実行し processing-pending で失敗（run 50973562424）。原因を実測で確定: 処理は succeeded・processed だが fileDetailsAvailability が inProgress のままで、fileDetails は fileSize だけを返し映像・音声の情報が無い。『fileDetails が丸ごと無い』という前回の推定は誤り。この応答を、投稿時に照合済みでバイト数と長さが合う場合だけ通す修正を出した。ippanron-1 は同じ理由で止まる見込みのため実行していない
+
 ### [DN-1353] 案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）
 タグ: [領域:管理] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-01]
 
