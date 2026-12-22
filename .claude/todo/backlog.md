@@ -368,6 +368,12 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1533] YouTube通常動画の予約が「描画の作業場(.tmp/video-render)が無い」で失敗する
+タグ: [領域:SNS] [時期:2026-12] [種類:不具合] [起票:2026-12-23]
+
+2026-12-23 doboku-daily の youtube-daily run で c1-niji-muryo-moshi / c2-niji-muryo-moshi の通常動画が failed。yt-release worktree に .tmp/video-render が無い（worktree 作り直しで消えた可能性）。残り通常動画2本が予約されない。完了条件: run で longform が done になる。
+
+
 ### [DN-1531] CI の validate-mdx が 180 秒の上限に達し、本番公開を止めることがある
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-22]
 
