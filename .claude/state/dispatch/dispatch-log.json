@@ -20727,6 +20727,39 @@
       "commit": "c28310e40362",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1438",
+      "at": "2026-12-22",
+      "task": "教材一覧とnoteの入口で資格・学習段階・購入済みの範囲から教材を選べるようにする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "前倒しで実装",
+      "verification": null,
+      "commit": "e44fef3a87de",
+      "changes": {
+        "時期": "2026-12..2027-03"
+      }
+    },
+    {
+      "id": "DN-1438",
+      "at": "2026-12-22",
+      "task": "教材一覧とnoteの入口で資格・学習段階・購入済みの範囲から教材を選べるようにする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "建設部門の 11 科目を追加し、/links から進める。全科目×5 範囲×購入済みの全組合せの試験で取りこぼし 0。道路と土質は必須を購入済みなら選択科目 27・21 記事だけ、未購入ならパックを重なり 0 で案内。375px 幅で横はみ出し 0・無料見本 2 件が 200。note のもくじ側の表示は DN-1349 へ移した",
+      "commit": "e44fef3a87de",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
