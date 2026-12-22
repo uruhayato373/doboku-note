@@ -302,7 +302,9 @@ async function audioCheck() {
   execFileSync('whisper-cli', ['-m', model, '-l', policy.audio.language, '-nt', '-otxt', ...wavs.flatMap((f) => ['-f', f])], { stdio: 'ignore' });
   const heard = wavs.map((f) => readFileSync(`${f}.txt`, 'utf8')).join('。').replace(/\s+/g, '、');
   const board = JSON.parse(readFileSync(join(ROOT, packDirOf(pack), 'storyboard.json'), 'utf8'));
-  const expected = board.scenes.map((s) => s.narration ?? '').join('。');
+  // 一問一答は画面の文字（〇〇など）と読み上げの表記が違う。描画と同じく speech を優先する
+  const narrations = board.scenes.map((s) => s.speech ?? s.narration ?? '');
+  const expected = narrations.join('。');
   const volume = spawnSync('ffmpeg', ['-hide_banner', '-i', abs, '-af', 'volumedetect', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
   const maxVolumeDb = Number(/max_volume: (-?[\d.]+) dB/.exec(volume)?.[1]);
   // 台本の予定尺は読み上げ前の見積りなので、音声が映像の途中で切れていないかを実体で比べる
@@ -315,7 +317,6 @@ async function audioCheck() {
     const heardReading = await readingOf(heard);
     similarity = Number(speechSimilarity(await toReading(expected), heardReading).toFixed(3));
     // 場面ごとの欠落と、数字・英字・ローマ数字の読み（DN-1071）。期待の読みは合成と同じ読み辞書を通す
-    const narrations = board.scenes.map((s) => s.narration ?? '');
     scene = sceneSimilarity(await Promise.all(narrations.map(toReading)), heardReading);
     misreads = [];
     for (const [sceneIndex, text] of narrations.entries()) {
