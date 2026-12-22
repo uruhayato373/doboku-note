@@ -28,7 +28,11 @@ test('R2 が新しい版に差し替え済みでも、台帳が指す前の版�
   const old = Buffer.from('old!'); const entry = { bucket: 'private', r2Key: 'kindle/dist/g-01.epub', bytes: 4, sha256: createHash('sha256').update(old).digest('hex') };
   const store = { 'kindle/dist/g-01.epub': Buffer.from('new version'), [replacedVersionKey(entry.r2Key, entry.sha256)]: old };
   const path = join(dir, 'asset');
-  const fetchVerified = (key) => downloadVerified(Readable.from([store[key]]), path, entry);
+  // 無いキーは実際の取得と同じく取得の失敗にする（undefined を流すとエラー文が Node の版で変わる）
+  const fetchVerified = async (key) => {
+    if (!store[key]) throw new Error('NoSuchKey');
+    return downloadVerified(Readable.from([store[key]]), path, entry);
+  };
   assert.equal(await fetchEntryVersion(entry, fetchVerified), 'replaced');
   assert.equal(readFileSync(path, 'utf8'), 'old!'); rmSync(path);
   await assert.rejects(fetchEntryVersion({ ...entry, bucket: 'public' }, fetchVerified), /Remote/u);
