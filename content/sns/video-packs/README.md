@@ -4,9 +4,9 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **97**（更新: 2026-12-22）
+パック数: **100**（更新: 2026-12-22）
 
-## 1級土木施工管理技士（21）
+## 1級土木施工管理技士（23）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -23,6 +23,8 @@
 | `c1-keiken-shudai-rireki` | 1級土木 経験記述｜16年分の出題テーマ全履歴と令和9年度の見立て | 経験記述でどの管理項目が出るか読めず、5つ全部を準備するべきか、山を張ってよいか決められない | exam-point | 公開 | 台本/構成 | `civil-1-keiken-complete-pack` |
 | `c1-next-license-after-first` | 1級の次に取る資格 | 1級を取ったあと、技術士・RCCM・コンクリート診断士のどれを次に取るか、基準が分からず決められない | roadmap | 公開 | 台本/構成 | `site-article` |
 | `c1-next-pe-construction` | 1級土木に受かった人が技術士を受ける前に知ること｜同じ「記述」でも別の試験 | 1級の次に技術士（建設部門）を考えているが、経験記述の延長で書けるのか、何が違うのか分からない | roadmap | レビュー | 台本/構成 | `site-article` |
+| `c1-niji-muryo-moshi` | 1級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 二次の準備をしても、本番の形で解ける分野と解けない分野が自分で分からない | exam-point | 未登録 | 台本/構成 | `civil-1-niji-marugoto-pack` |
+| `c1-tensaku-nagare` | 1級・2級土木 経験記述の診断と添削｜返るものと申し込み方 | 下書きは書いたが、頼むと何が返ってくるのか分からず、申し込みをためらっている | diagnosis | 未登録 | 台本/構成 | `coconala-shindan` |
 | `civil-license-ladder-order` | 2級から1級、技術士へ進む順序 | 2級の次に1級を取るか技術士に進むか迷い、三つの資格の役割と受験の起点の違いが分からず、進む順序を決められない | roadmap | 公開 | 台本/構成 | `site-article` |
 | `owner-career-before-moving` | 発注者側へ移る前に知ること | 受注者側から発注者側へ移ると何が変わるのか、移った後の仕事の持ち方と最初に何を確かめるかが分からない | career | 公開 | 台本/構成 | `site-article` |
 | `owner-career-shigoto` | 発注者の仕事の中身 | 発注者側の土木技術者が1年を通じて何をしているかが分からず、受注者側から見た発注者の動きや判断の理由がつかめない | career | 公開 | 台本/構成 | `site-article` |
@@ -32,13 +34,14 @@
 | `owner-eye-sekkei-tosho` | 発注者の目で読む設計図書 | 設計図書のどこを先に読み、発注者が何を前提に書いているかが分からず、着工前の照査や食い違いの確認が後手になる | howto | 公開 | 台本/構成 | `site-article` |
 | `owner-eye-suryo-sekisan` | 数量と積算を発注者の目で見る | 積算や数量の話が総額でしか読めず、どの費目や数量が動いたのか、何を根拠に言えばよいかが分からない | howto | 公開 | 台本/構成 | `site-article` |
 
-## 2級土木施工管理技士（10）
+## 2級土木施工管理技士（11）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `anzen-touan-gutaika-kaitei` | 安全管理の答案を具体化する — 総監・元発注者の解説（改訂版） | 安全対策を並べた答案になり、自分の現場の条件とつながらない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
 | `c2-juken-junjo-2027` | 2級土木｜2027 年度の受検の順序 | 2027 年度に2級土木を受けたいが、第一次検定の前期・後期と第二次検定をどう分けて受け、何をどの順で準備すればよいか分からない | roadmap | レビュー | 台本/構成 | `civil-2-takuitsu-pdf` |
 | `c2-niji-gakka-mihon` | 第二次検定の全体像｜経験記述の出題履歴と学科記述の解き方の見本 | 学科記述は分野が広く、何がどの形式で出るのか、どう書けば部分点が取れるのか分からない | exam-point | 公開 | 台本/構成 | `civil-2-niji-marugoto-pack` |
+| `c2-niji-muryo-moshi` | 2級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 2級の二次は何から直せばよいか分からず、用語を見れば分かるのに書くと出てこない | exam-point | 未登録 | 台本/構成 | `civil-2-niji-marugoto-pack` |
 | `gakka-2kyu-doko` | 2級土木 土工の頻出点 — 最短で押さえる | 土工の範囲が広くどこから覚えれば得点になるか分からない | exam-point | 公開 | 台本/構成 | `civil-2-takuitsu-pdf` |
 | `hinshitsu-touan-gutaika` | 品質管理｜試験をした、だけで終わらせない | 品質管理の答案が「試験をした」で終わり、現場条件に合った管理の内容が伝わらない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
 | `keiken-anzen-kakikata` | 安全管理の書き方｜課題・検討・処置を欄ごとに分ける | 安全管理の答案で、課題に対策まで書いたり、検討と処置が重なったりして、欄の役割が分からない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |

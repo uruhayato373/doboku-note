@@ -35,7 +35,7 @@ export function buildQuizNode(scene, { theme }) {
   if (v.phase !== 'question' && v.phase !== 'answer') throw new Error(`${scene.sceneId}: quiz の phase は question か answer`);
   const answer = v.phase === 'answer';
   const header = box({ position: 'absolute', top: 44, left: MARGIN, width: FULL, justifyContent: 'space-between', alignItems: 'center' }, [
-    box({ fontSize: 36, fontWeight: 700, color: theme.deep }, `${theme.label}　${v.field}の一問一答`),
+    box({ fontSize: 36, fontWeight: 700, color: theme.deep }, `${theme.label}　${v.title ?? `${v.field}の一問一答`}`),
     box({ fontSize: 36, fontWeight: 700, color: theme.base }, 'doboku-note'),
   ]);
   const meta = box({ position: 'absolute', top: 128, left: MARGIN, width: FULL, alignItems: 'center' }, [
@@ -46,7 +46,7 @@ export function buildQuizNode(scene, { theme }) {
   const body = answer
     ? [
       block(232, 190, v.heading, 52, { color: theme.deep }),
-      box({ position: 'absolute', left: MARGIN, top: 448, width: 150, height: 60, background: '#16703A', color: '#ffffff', borderRadius: 10, alignItems: 'center', justifyContent: 'center', fontSize: 40, fontWeight: 700 }, '答え'),
+      box({ position: 'absolute', left: MARGIN, top: 448, width: 150, height: 60, background: '#16703A', color: '#ffffff', borderRadius: 10, alignItems: 'center', justifyContent: 'center', fontSize: 40, fontWeight: 700 }, v.answerLabel ?? '答え'),
       block(520, 230, v.answer, 140, { color: '#16703A' }, { background: '#E8F5EC', border: '4px solid #A9D8B8', borderRadius: 24 }),
       block(775, 120, v.basis, 48, { color: theme.deep }),
     ]

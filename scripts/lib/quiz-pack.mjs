@@ -13,6 +13,9 @@
  */
 export const MAX_VERBATIM_RUN = 20;
 
+/** 二次の記述問題から作る動画（quiz.kind='written'）は、連続 20 字未満にする */
+export const WRITTEN_MAX_VERBATIM_RUN = 19;
+
 /** 考える間の秒数の許容範囲。3秒未満は読み終える前に答えが出て、15秒超は間延びする */
 export const THINK_SEC_RANGE = { min: 3, max: 15, default: 5 };
 
@@ -47,6 +50,12 @@ export function parseQuestions(mdx) {
       points: [...tail.matchAll(/<ExamPoint>([\s\S]*?)<\/ExamPoint>/g)].map((m) => m[1].trim()),
     };
   });
+}
+
+/** 二次の過去問記事 → 問題ごとの問題文（解答・ポイントより前）。丸写しの照合先 */
+export function statementTexts(mdx) {
+  return mdx.replace(/\r\n/g, '\n').split(/^## 問題 /m).slice(1)
+    .map((block) => plain(block.split('<details>')[0].replace(/^\d+/, '').replace(/<[^>]*>|&#x[0-9a-f]+;/gi, '')));
 }
 
 /** 2 つの文字列の、連続して一致する最長の文字数（空白・句読点を除いて比べる） */
@@ -116,7 +125,7 @@ export function extractCandidates(questions, { articlePath, filter = () => true 
 }
 
 /** quiz.json の誤り（人が編集した後にも走らせる）。originals は全記事の問題文と選択肢 */
-export function quizProblems(quiz, originals) {
+export function quizProblems(quiz, originals, maxRun = MAX_VERBATIM_RUN) {
   const problems = [];
   if (!quiz.items?.length) return ['items が空'];
   const { min, max } = THINK_SEC_RANGE;
@@ -124,12 +133,15 @@ export function quizProblems(quiz, originals) {
   const ids = new Set();
   for (const item of quiz.items) {
     for (const key of ['id', 'chapter', 'question', 'answer', 'basis']) if (!item[key]) problems.push(`${item.id}: ${key} が無い`);
-    if (!item.source?.article || !item.source?.no || !item.source?.url) problems.push(`${item.id}: source（article・no・url）が無い`);
+    // 記述問題の模試は、過去問の問番号（no）の代わりにガイドの見出し（section）でもよい
+    const place = item.source?.no || (quiz.kind === 'written' && item.source?.section);
+    if (!item.source?.article || !place || !item.source?.url) problems.push(`${item.id}: source（article・no・url）が無い`);
+    if (item.thinkSec !== undefined && !(Number.isInteger(item.thinkSec) && item.thinkSec >= min && item.thinkSec <= max)) problems.push(`${item.id}: thinkSec は ${min}〜${max} の整数`);
     if (ids.has(item.id)) problems.push(`${item.id}: id が重複`);
     ids.add(item.id);
     for (const key of ['question', 'answer', 'basis']) {
       const run = verbatimRun(item[key] ?? '', originals);
-      if (run > MAX_VERBATIM_RUN) problems.push(`${item.id}: ${key} が過去問の文と ${run} 字連続で一致（上限 ${MAX_VERBATIM_RUN}）`);
+      if (run > maxRun) problems.push(`${item.id}: ${key} が過去問の文と ${run} 字連続で一致（上限 ${maxRun}）`);
     }
   }
   return problems;
@@ -149,23 +161,24 @@ export function quizStoryboard(quiz) {
     visual: { kind: 'cover', heading: quiz.intro.heading, items: [quiz.intro.sub] }, sourceRef }, speechSecOf(quiz.intro.narration));
   let chapter = null;
   quiz.items.forEach((item, i) => {
-    const common = { number: i + 1, total: quiz.items.length, field: quiz.field, chapter: item.chapter };
+    const common = { number: i + 1, total: quiz.items.length, field: quiz.field, chapter: item.chapter, ...(quiz.header && { title: quiz.header }) };
+    const thinkSec = item.thinkSec ?? quiz.thinkSec;
     const n = String(i + 1).padStart(2, '0');
     const askOf = (v) => `第${i + 1}問。${sentence(v.question)}`;
-    const replyOf = (v) => `答えは、${sentence(v.answer)}${sentence(v.basis)}`;
+    const replyOf = (v) => `${item.replyLead ?? '答えは、'}${sentence(v.answer.replaceAll('\n', '。'))}${sentence(v.basis)}`;
     const ask = askOf(item), reply = replyOf(item);
     const said = { ...item, ...item.say };
     push({
       sceneId: `q${n}-ask`, ...(item.chapter !== chapter ? { chapter: item.chapter } : {}),
       ...withReading(ask, askOf(said)),
-      caption: `第${i + 1}問　${item.chapter}`, thinkSec: quiz.thinkSec,
+      caption: `第${i + 1}問　${item.chapter}`, thinkSec,
       visual: { kind: 'quiz', phase: 'question', ...common, heading: item.question }, sourceRef: item.source.article,
-    }, speechSecOf(ask) + quiz.thinkSec);
+    }, speechSecOf(ask) + thinkSec);
     chapter = item.chapter;
     push({
       sceneId: `q${n}-answer`, ...withReading(reply, replyOf(said)),
       caption: `第${i + 1}問の答え`,
-      visual: { kind: 'quiz', phase: 'answer', ...common, heading: item.question, answer: item.answer, basis: item.basis },
+      visual: { kind: 'quiz', phase: 'answer', ...common, heading: item.question, answer: item.answer, basis: item.basis, ...(item.answerLabel && { answerLabel: item.answerLabel }) },
       sourceRef: item.source.article,
     }, speechSecOf(reply));
   });
@@ -192,14 +205,16 @@ export function quizScript(quiz, storyboard, manifest) {
   const sections = storyboard.scenes.map((s) =>
     `## ${timeLabel(s.start)}–${timeLabel(s.end)} ${s.caption}\n\n${s.narration}${s.thinkSec ? `\n\n（考える間 ${s.thinkSec}秒）` : ''}\n`);
   const sources = [...new Set(quiz.items.map((i) => i.source.article))].sort().map((article) => {
-    const nos = quiz.items.filter((i) => i.source.article === article).map((i) => `No.${i.source.no}`).join('・');
+    const used = quiz.items.filter((i) => i.source.article === article);
+    if (quiz.kind === 'written') return `- \`${article}\`：公開済みの記事（${used.map((i) => (i.source.no ? `問題${i.source.no}` : i.source.section)).join('・')}）`;
+    const nos = used.map((i) => `No.${i.source.no}`).join('・');
     return `- \`${article}\`：公開済みの過去問解説（${nos}）`;
   });
   return `# ${manifest.title}
 
 対象：${manifest.audience}。設計尺 ${timeLabel(storyboard.scenes.at(-1).end)}、${storyboard.scenes.length}場面。
 
-このファイルは \`quiz.json\` から \`npm run build-quiz-pack\` が作る生成物。直すときは \`quiz.json\` を編集して作り直す。過去問の問題文と選択肢は写さず、解説の事実から問いを作り直している。数値と条文は記事の作成時点のもので、受ける年度の法令で確かめる。
+このファイルは \`quiz.json\` から \`npm run build-quiz-pack\` が作る生成物。直すときは \`quiz.json\` を編集して作り直す。${quiz.kind === 'written' ? '問いは動画用に作り直したもので、過去問の問題文と有料教材の問題・答案は写さない' : '過去問の問題文と選択肢は写さず、解説の事実から問いを作り直している'}。数値と条文は記事の作成時点のもので、受ける年度の法令で確かめる。
 
 ${sections.join('\n')}
 ## 主CTA

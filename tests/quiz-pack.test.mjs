@@ -5,7 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import {
-  MAX_VERBATIM_RUN, chaptersOf, extractCandidates, padWavSilence, parseQuestions, quizProblems, quizStoryboard,
+  MAX_VERBATIM_RUN, WRITTEN_MAX_VERBATIM_RUN, chaptersOf, statementTexts, extractCandidates, padWavSilence, parseQuestions, quizProblems, quizStoryboard,
 } from '../scripts/lib/quiz-pack.mjs';
 import { buildLongformAss } from '../scripts/lib/longform-render.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -70,6 +70,19 @@ test('考える間は読み上げの後に取り、残り秒数を数え、章�
   assert.equal(events.filter((l) => l.startsWith('Dialogue: 0,')).at(-1).split(',')[2], '0:00:07.00');
   const durations = scenes.map(() => 10);
   assert.deepEqual(chaptersOf(scenes, durations).map((c) => `${c.at} ${c.title}`), ['0:00 はじめに', '0:10 労働基準法', '0:50 建設業法', '1:10 まとめ']);
+});
+
+test('記述の模試は問題文との 20 字一致を止め、問ごとの考える秒数と答えの見出しを使う', () => {
+  const statement = 'あいうえおかきくけこさしすせそたちつてと';
+  const originals = statementTexts(`## 問題 2\n\n${statement}\n\n<details>\n解答\n</details>\n`);
+  const written = { ...QUIZ, kind: 'written', items: [{ ...item('q01', '経験記述'), source: { article: PATH, section: '設問への答え方', url: 'u' }, thinkSec: 15, answerLabel: '観点', answer: '一つ目\n二つ目' }] };
+  assert.deepEqual(quizProblems(written, originals, WRITTEN_MAX_VERBATIM_RUN), []);
+  const copied = { ...written, items: [{ ...written.items[0], question: statement }] };
+  assert.equal(quizProblems(copied, originals, WRITTEN_MAX_VERBATIM_RUN).length, 1);
+  const [, ask, reply] = quizStoryboard(written).scenes;
+  assert.equal(ask.thinkSec, 15);
+  assert.equal(reply.visual.answerLabel, '観点');
+  assert.match(reply.narration, /一つ目。二つ目。/);
 });
 
 test('無音は指定の秒数だけ WAV の末尾に足す', () => {

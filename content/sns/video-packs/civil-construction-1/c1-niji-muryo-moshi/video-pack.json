@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-niji-muryo-moshi",
+  "exam": "civil-construction-1",
+  "title": "1級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問）",
+  "audience": "1級土木の第二次検定に向けて、今の弱点を短時間で確かめたい人",
+  "pain": "二次の準備をしても、本番の形で解ける分野と解けない分野が自分で分からない",
+  "promise": "穴埋め7問と経験記述1問で弱い分野が分かり、次にやることを決められる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-r06/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-r07/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-r05/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-1-niji-marugoto-pack",
+    "campaign": "c1-niji-muryo-moshi"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "quiz": {
+    "kind": "written",
+    "field": "二次",
+    "articles": [
+      "content/site/civil-construction-1/secondary-r08/article.mdx",
+      "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "content/site/civil-construction-1/secondary-r05/article.mdx",
+      "content/site/civil-construction-1/secondary-r04/article.mdx",
+      "content/site/civil-construction-1/secondary-r03/article.mdx",
+      "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
+    ]
+  }
+}

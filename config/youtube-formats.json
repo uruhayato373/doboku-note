@@ -99,7 +99,7 @@
       "label": "無料模試（問題数を絞り、同じ形式の有料版へつなぐ）",
       "status": "trial",
       "role": "送客",
-      "lengthMinutes": { "min": 10, "max": 30 },
+      "lengthMinutes": { "min": 4, "max": 10 },
       "ctaKinds": ["note-magazine", "coconala-service"],
       "producedBy": "render-longform の kind: 'quiz'。問題は動画用に新しく作り、有料の模試の問題と答案は写さない",
       "evidence": ["docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md"],

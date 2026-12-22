@@ -1,0 +1,363 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "chapter": "はじめに",
+      "narration": "元・地方自治体の土木職で、1級土木施工管理技士と、技術士の建設、上下水道、総合技術監理の3部門を持つ私がつくった無料模試です。採点者ではなく、元発注者の立場です。2級二次の穴埋め7問と経験記述1問で、次に勉強する分野が決まります。答えは先に紙に書きましょう。",
+      "caption": "2級土木　二次の無料模試",
+      "visual": {
+        "kind": "cover",
+        "heading": "2級土木　二次の無料模試",
+        "items": [
+          "学科記述7問＋経験記述1問｜次にやる分野を決める"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "start": 0,
+      "end": 21
+    },
+    {
+      "sceneId": "q01-ask",
+      "chapter": "工程管理",
+      "narration": "第1問。ネットワーク式工程表で、開始から完了までの経路のうち、日数が最も長いものを〇〇といいます。",
+      "speech": "第1問。ネットワーク式工程表で、開始から完了までの経路のうち、日数が最も長いものをまるまるといいます。",
+      "caption": "第1問　工程管理",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 1,
+        "total": 8,
+        "field": "二次",
+        "chapter": "工程管理",
+        "title": "第二次検定の無料模試",
+        "heading": "ネットワーク式工程表で、開始から完了までの経路のうち、日数が最も長いものを〇〇といいます。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "start": 21,
+      "end": 38
+    },
+    {
+      "sceneId": "q01-answer",
+      "narration": "答えは、クリティカルパス。この経路の作業が遅れると、工事全体の完成が遅れます。",
+      "caption": "第1問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 1,
+        "total": 8,
+        "field": "二次",
+        "chapter": "工程管理",
+        "title": "第二次検定の無料模試",
+        "heading": "ネットワーク式工程表で、開始から完了までの経路のうち、日数が最も長いものを〇〇といいます。",
+        "answer": "クリティカルパス",
+        "basis": "この経路の作業が遅れると、工事全体の完成が遅れます。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "start": 38,
+      "end": 45
+    },
+    {
+      "sceneId": "q02-ask",
+      "chapter": "土工",
+      "narration": "第2問。建設機械が軟らかい地面を走れるかは、ポータブルコーンペネトロメータで測る〇〇で判断します。",
+      "speech": "第2問。建設機械が軟らかい地面を走れるかは、ポータブルコーンペネトロメータで測るまるまるで判断します。",
+      "caption": "第2問　土工",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 2,
+        "total": 8,
+        "field": "二次",
+        "chapter": "土工",
+        "title": "第二次検定の無料模試",
+        "heading": "建設機械が軟らかい地面を走れるかは、ポータブルコーンペネトロメータで測る〇〇で判断します。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r07/article.mdx",
+      "start": 45,
+      "end": 62
+    },
+    {
+      "sceneId": "q02-answer",
+      "narration": "答えは、コーン指数。トラフィカビリティーとは、機械の走りやすさのことです。",
+      "caption": "第2問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 2,
+        "total": 8,
+        "field": "二次",
+        "chapter": "土工",
+        "title": "第二次検定の無料模試",
+        "heading": "建設機械が軟らかい地面を走れるかは、ポータブルコーンペネトロメータで測る〇〇で判断します。",
+        "answer": "コーン指数",
+        "basis": "トラフィカビリティーとは、機械の走りやすさのことです。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r07/article.mdx",
+      "start": 62,
+      "end": 69
+    },
+    {
+      "sceneId": "q03-ask",
+      "chapter": "コンクリート打込み",
+      "narration": "第3問。先に打った層が固まり始め、後の層と一体にならずにできる継ぎ目を、何といいますか。",
+      "caption": "第3問　コンクリート打込み",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 3,
+        "total": 8,
+        "field": "二次",
+        "chapter": "コンクリート打込み",
+        "title": "第二次検定の無料模試",
+        "heading": "先に打った層が固まり始め、後の層と一体にならずにできる継ぎ目を、何といいますか。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r06/article.mdx",
+      "start": 69,
+      "end": 85
+    },
+    {
+      "sceneId": "q03-answer",
+      "narration": "答えは、コールドジョイント。2層以上で打つときは、打ち重ねの時間を空けすぎないようにします。",
+      "caption": "第3問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 3,
+        "total": 8,
+        "field": "二次",
+        "chapter": "コンクリート打込み",
+        "title": "第二次検定の無料模試",
+        "heading": "先に打った層が固まり始め、後の層と一体にならずにできる継ぎ目を、何といいますか。",
+        "answer": "コールドジョイント",
+        "basis": "2層以上で打つときは、打ち重ねの時間を空けすぎないようにします。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r06/article.mdx",
+      "start": 85,
+      "end": 94
+    },
+    {
+      "sceneId": "q04-ask",
+      "chapter": "コンクリート受入れ",
+      "narration": "第4問。レディーミクストコンクリートのうち、普通コンクリートの空気量の規定値は何パーセントですか。",
+      "caption": "第4問　コンクリート受入れ",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 4,
+        "total": 8,
+        "field": "二次",
+        "chapter": "コンクリート受入れ",
+        "title": "第二次検定の無料模試",
+        "heading": "レディーミクストコンクリートのうち、普通コンクリートの空気量の規定値は何パーセントですか。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r07/article.mdx",
+      "start": 94,
+      "end": 111
+    },
+    {
+      "sceneId": "q04-answer",
+      "narration": "答えは、4.5パーセント。許容差はプラスマイナス1.5パーセントで、荷卸しのときに確かめます。",
+      "caption": "第4問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 4,
+        "total": 8,
+        "field": "二次",
+        "chapter": "コンクリート受入れ",
+        "title": "第二次検定の無料模試",
+        "heading": "レディーミクストコンクリートのうち、普通コンクリートの空気量の規定値は何パーセントですか。",
+        "answer": "4.5パーセント",
+        "basis": "許容差はプラスマイナス1.5パーセントで、荷卸しのときに確かめます。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r07/article.mdx",
+      "start": 111,
+      "end": 120
+    },
+    {
+      "sceneId": "q05-ask",
+      "chapter": "鉄筋",
+      "narration": "第5問。鉄筋のかぶりを正しく保つために、型枠との間に入れるモルタル製などの部材を何といいますか。",
+      "caption": "第5問　鉄筋",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 5,
+        "total": 8,
+        "field": "二次",
+        "chapter": "鉄筋",
+        "title": "第二次検定の無料模試",
+        "heading": "鉄筋のかぶりを正しく保つために、型枠との間に入れるモルタル製などの部材を何といいますか。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r05/article.mdx",
+      "start": 120,
+      "end": 137
+    },
+    {
+      "sceneId": "q05-answer",
+      "narration": "答えは、スペーサ。似た名前のセパレータは、型枠どうしの間隔を保つ部材です。",
+      "caption": "第5問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 5,
+        "total": 8,
+        "field": "二次",
+        "chapter": "鉄筋",
+        "title": "第二次検定の無料模試",
+        "heading": "鉄筋のかぶりを正しく保つために、型枠との間に入れるモルタル製などの部材を何といいますか。",
+        "answer": "スペーサ",
+        "basis": "似た名前のセパレータは、型枠どうしの間隔を保つ部材です。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r05/article.mdx",
+      "start": 137,
+      "end": 144
+    },
+    {
+      "sceneId": "q06-ask",
+      "chapter": "安全管理",
+      "narration": "第6問。地山の掘削の点検は、作業前と大雨の後のほか、震度いくつ以上の地震の後にも行いますか。",
+      "caption": "第6問　安全管理",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 6,
+        "total": 8,
+        "field": "二次",
+        "chapter": "安全管理",
+        "title": "第二次検定の無料模試",
+        "heading": "地山の掘削の点検は、作業前と大雨の後のほか、震度いくつ以上の地震の後にも行いますか。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r05/article.mdx",
+      "start": 144,
+      "end": 161
+    },
+    {
+      "sceneId": "q06-answer",
+      "narration": "答えは、震度4以上。点検者を指名して、浮石や亀裂、湧水の変化を調べます。",
+      "caption": "第6問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 6,
+        "total": 8,
+        "field": "二次",
+        "chapter": "安全管理",
+        "title": "第二次検定の無料模試",
+        "heading": "地山の掘削の点検は、作業前と大雨の後のほか、震度いくつ以上の地震の後にも行いますか。",
+        "answer": "震度4以上",
+        "basis": "点検者を指名して、浮石や亀裂、湧水の変化を調べます。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r05/article.mdx",
+      "start": 161,
+      "end": 168
+    },
+    {
+      "sceneId": "q07-ask",
+      "chapter": "建設副産物",
+      "narration": "第7問。建設リサイクル法の特定建設資材は、コンクリート、木材、アスファルト・コンクリートと何ですか。",
+      "caption": "第7問　建設副産物",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 7,
+        "total": 8,
+        "field": "二次",
+        "chapter": "建設副産物",
+        "title": "第二次検定の無料模試",
+        "heading": "建設リサイクル法の特定建設資材は、コンクリート、木材、アスファルト・コンクリートと何ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "start": 168,
+      "end": 185
+    },
+    {
+      "sceneId": "q07-answer",
+      "narration": "答えは、コンクリート及び鉄から成る建設資材。4品目をまとめて言えるようにしておきます。",
+      "caption": "第7問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 7,
+        "total": 8,
+        "field": "二次",
+        "chapter": "建設副産物",
+        "title": "第二次検定の無料模試",
+        "heading": "建設リサイクル法の特定建設資材は、コンクリート、木材、アスファルト・コンクリートと何ですか。",
+        "answer": "コンクリート及び鉄から成る建設資材",
+        "basis": "4品目をまとめて言えるようにしておきます。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "start": 185,
+      "end": 193
+    },
+    {
+      "sceneId": "q08-ask",
+      "chapter": "経験記述",
+      "narration": "第8問。自分の工事の工程管理を書いたら、出す前に何を確かめますか。遅れの原因と打った手を思い出してください。",
+      "caption": "第8問　経験記述",
+      "thinkSec": 15,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 8,
+        "total": 8,
+        "field": "二次",
+        "chapter": "経験記述",
+        "title": "第二次検定の無料模試",
+        "heading": "自分の工事の工程管理を書いたら、出す前に何を確かめますか。遅れの原因と打った手を思い出してください。"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx",
+      "start": 193,
+      "end": 218
+    },
+    {
+      "sceneId": "q08-answer",
+      "narration": "出す前に確かめる観点は、3つです。① 課題が現場の条件から出ている。② 検討した項目と対応処置が（2）にある。③ 処置が数値や方法まで具体的になっている。2級は1級と区切り方が違います。受ける年度の設問の指示を優先します。",
+      "caption": "第8問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 8,
+        "total": 8,
+        "field": "二次",
+        "chapter": "経験記述",
+        "title": "第二次検定の無料模試",
+        "heading": "自分の工事の工程管理を書いたら、出す前に何を確かめますか。遅れの原因と打った手を思い出してください。",
+        "answer": "① 課題が現場の条件から出ている\n② 検討した項目と対応処置が（2）にある\n③ 処置が数値や方法まで具体的になっている",
+        "basis": "2級は1級と区切り方が違います。受ける年度の設問の指示を優先します。",
+        "answerLabel": "観点"
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx",
+      "start": 218,
+      "end": 237
+    },
+    {
+      "sceneId": "cta",
+      "chapter": "まとめ",
+      "narration": "間違えた問題の分野が、次に開くページです。工程管理と土工は、工程表の図と用語を結びつけて覚えます。コンクリートと鉄筋は、打込み、受入れ、組立ての順に、言葉を書き出します。安全管理と建設副産物は、いつ点検するか、何が対象かを声に出して確かめます。経験記述は、自分の工事で遅れの原因と打った手をメモします。続けて練習したい方には、経験記述と学科記述をそろえ、予想模試も入った2級土木の二次検定まるごとパックを、概要欄で紹介しています。",
+      "caption": "次に勉強する分野を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "次に勉強する分野を決める",
+        "items": [
+          "工程・土工・鉄筋など：用語を書き出す",
+          "安全・副産物：対象と条件を声に出す",
+          "経験記述：原因と対策をメモ",
+          "二次検定まるごとパック（概要欄）"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/secondary-r08/article.mdx",
+      "start": 237,
+      "end": 272
+    }
+  ]
+}

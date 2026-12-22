@@ -7,6 +7,7 @@
  *
  * 候補は .tmp/quiz-pack/{packId}/candidates.json に毎回書く。quiz.json は人が編集する正本で、あるときは上書きしない。
  * 抜き出す記事と分野は video-pack.json の quiz（articles・field・match）。
+ * quiz.kind='written'（二次の記述問題の模試）は候補を抜き出さず、articles の問題文との丸写し検査（19字まで）と生成だけをする。
  *
  * exit: 0 成功 / 1 候補 0 件・quiz.json の違反・生成物の不一致
  *
@@ -16,7 +17,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import {
-  THINK_SEC_RANGE, extractCandidates, originalTexts, parseQuestions, quizProblems, quizScript, quizStoryboard,
+  MAX_VERBATIM_RUN, THINK_SEC_RANGE, WRITTEN_MAX_VERBATIM_RUN, extractCandidates, originalTexts, parseQuestions, quizProblems,
+  quizScript, quizStoryboard, statementTexts,
 } from '../lib/quiz-pack.mjs';
 import { readJson } from '../lib/json-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -30,44 +32,52 @@ if (!args['pack-dir']) {
 const packDir = resolve(ROOT, args['pack-dir']);
 const manifest = readJson(packDir, 'video-pack.json');
 const spec = manifest.quiz;
-if (!spec?.articles?.length || !spec.match) throw new Error('video-pack.json の quiz（field・match・articles）が無い');
+// written（二次の記述問題の模試）は候補を抜き出さない。articles は丸写しの照合先で、quiz.json は最初から人が書く
+const written = spec?.kind === 'written';
+if (!spec?.articles?.length || (!written && !spec.match)) throw new Error('video-pack.json の quiz（field・match・articles）が無い');
 const match = new RegExp(spec.match);
 
 const candidates = [];
 const originals = [];
 let rejected = 0, questionCount = 0;
-for (const articlePath of spec.articles) {
-  const questions = parseQuestions(readFileSync(resolve(ROOT, articlePath), 'utf8'));
-  originals.push(...originalTexts(questions));
-  questionCount += questions.filter((q) => match.test(q.stem)).length;
-  const found = extractCandidates(questions, { articlePath, filter: (q) => match.test(q.stem) });
-  candidates.push(...found.candidates);
-  rejected += found.rejected;
-}
-console.log(`記事 ${spec.articles.length} / 分野の設問 ${questionCount} / 候補 ${candidates.length} / 丸写しで除外 ${rejected}`);
-if (!candidates.length) { console.error('候補 0 件（分野の match か記事の形を確かめる）'); process.exit(1); }
+if (written) {
+  for (const articlePath of spec.articles) originals.push(...statementTexts(readFileSync(resolve(ROOT, articlePath), 'utf8')));
+  console.log(`記事 ${spec.articles.length} / 照合する問題文 ${originals.length}`);
+  if (!originals.length) { console.error('照合する問題文 0 件（articles を確かめる）'); process.exit(1); }
+} else {
+  for (const articlePath of spec.articles) {
+    const questions = parseQuestions(readFileSync(resolve(ROOT, articlePath), 'utf8'));
+    originals.push(...originalTexts(questions));
+    questionCount += questions.filter((q) => match.test(q.stem)).length;
+    const found = extractCandidates(questions, { articlePath, filter: (q) => match.test(q.stem) });
+    candidates.push(...found.candidates);
+    rejected += found.rejected;
+  }
+  console.log(`記事 ${spec.articles.length} / 分野の設問 ${questionCount} / 候補 ${candidates.length} / 丸写しで除外 ${rejected}`);
+  if (!candidates.length) { console.error('候補 0 件（分野の match か記事の形を確かめる）'); process.exit(1); }
 
-const quizPath = join(packDir, 'quiz.json');
-if (!args.check) {
-  const outDir = join(ROOT, '.tmp', 'quiz-pack', manifest.packId);
-  mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, 'candidates.json'), JSON.stringify(candidates, null, 2) + '\n');
-  if (!existsSync(quizPath)) {
-    const draft = {
-      field: spec.field, thinkSec: THINK_SEC_RANGE.default,
-      intro: { heading: `${spec.field}　一問一答`, sub: manifest.title, narration: `${spec.field}の一問一答を始めます。` },
-      items: candidates.slice(0, 20).map((c, i) => ({ id: `q${String(i + 1).padStart(2, '0')}`, chapter: spec.field, ...c })),
-      outro: { heading: 'おつかれさまでした', items: ['解説はサイトの過去問で確認できます'], narration: '解説は、サイトの過去問で確認できます。' },
-    };
-    writeFileSync(quizPath, JSON.stringify(draft, null, 2) + '\n', { flag: 'wx' });
-    console.log(`下書きを書いた: ${quizPath}（人が直してから使う）`);
-  } else {
-    console.log('quiz.json は編集済みの正本なので書き換えない');
+  const quizPath = join(packDir, 'quiz.json');
+  if (!args.check) {
+    const outDir = join(ROOT, '.tmp', 'quiz-pack', manifest.packId);
+    mkdirSync(outDir, { recursive: true });
+    writeFileSync(join(outDir, 'candidates.json'), JSON.stringify(candidates, null, 2) + '\n');
+    if (!existsSync(quizPath)) {
+      const draft = {
+        field: spec.field, thinkSec: THINK_SEC_RANGE.default,
+        intro: { heading: `${spec.field}　一問一答`, sub: manifest.title, narration: `${spec.field}の一問一答を始めます。` },
+        items: candidates.slice(0, 20).map((c, i) => ({ id: `q${String(i + 1).padStart(2, '0')}`, chapter: spec.field, ...c })),
+        outro: { heading: 'おつかれさまでした', items: ['解説はサイトの過去問で確認できます'], narration: '解説は、サイトの過去問で確認できます。' },
+      };
+      writeFileSync(quizPath, JSON.stringify(draft, null, 2) + '\n', { flag: 'wx' });
+      console.log(`下書きを書いた: ${quizPath}（人が直してから使う）`);
+    } else {
+      console.log('quiz.json は編集済みの正本なので書き換えない');
+    }
   }
 }
 
 const quiz = readJson(packDir, 'quiz.json');
-const problems = quizProblems(quiz, originals);
+const problems = quizProblems(quiz, originals, written ? WRITTEN_MAX_VERBATIM_RUN : MAX_VERBATIM_RUN);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 console.log(`quiz.json: ${quiz.items.length}問を検査（丸写し・必須項目）`);
 

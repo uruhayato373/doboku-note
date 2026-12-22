@@ -36,9 +36,9 @@
     {
       "id": "q03",
       "chapter": "労働基準法",
-      "question": "特別な事情がある月でも、残業と休日労働を足した時間は、何時間未満に抑えますか。",
+      "question": "災害の復旧・復興の工事を除くと、残業と休日労働を足した時間は、月に何時間未満ですか。",
       "answer": "100時間未満",
-      "basis": "第36条の上限で、100時間ちょうどは認められません。",
+      "basis": "労働基準法第36条の上限です。100時間ちょうどは認められません。",
       "source": {
         "article": "content/site/civil-construction-1/primary-r08-a/article.mdx",
         "url": "https://doboku-note.com/exam/civil-construction-1/primary/r08-a",
@@ -75,9 +75,9 @@
     {
       "id": "q06",
       "chapter": "労働基準法",
-      "question": "業務上のけがの療養が何年たっても治らないとき、打切補償で以後の補償を終えられますか。",
+      "question": "業務上のけがの打切補償は、療養を始めてから何年たっても治らないとできますか。",
       "answer": "3年",
-      "basis": "療養開始から3年が、打切補償の区切りです。",
+      "basis": "労働基準法第81条です。平均賃金の1200日分を払います。",
       "source": {
         "article": "content/site/civil-construction-1/primary-r05-a/article.mdx",
         "url": "https://doboku-note.com/exam/civil-construction-1/primary/r05-a",
@@ -173,9 +173,9 @@
     {
       "id": "q13",
       "chapter": "建設業法",
-      "question": "監理技術者が現場の専任を外れてよいのは、どんな立場の人を専任で置くときですか。",
+      "question": "監理技術者の専任を外す特例のうち、各現場に専任の人を置く方式では、誰を置きますか。",
       "answer": "監理技術者補佐",
-      "basis": "補佐を現場ごとに専任で置くことが条件です。",
+      "basis": "情報通信技術を使う別の特例もあります。",
       "source": {
         "article": "content/site/civil-construction-1/primary-r08-a/article.mdx",
         "url": "https://doboku-note.com/exam/civil-construction-1/primary/r08-a",
@@ -200,7 +200,7 @@
       "id": "q15",
       "chapter": "道路法・河川法・建築基準法",
       "question": "河川区域の中にある民有地で、土を掘ったり盛ったりするのに許可は要りますか。",
-      "answer": "河川管理者の許可が必要",
+      "answer": "原則、河川管理者の許可が必要",
       "basis": "民有地でも、土地の形を変える行為は許可の対象です。",
       "source": {
         "article": "content/site/civil-construction-1/primary-r04-a/article.mdx",
