@@ -18799,6 +18799,44 @@
       "note": "2026-12-22 13:50頃: 運営者の指示で tenken-2 の予約を実行し processing-pending で失敗（run 50973562424）。原因を実測で確定: 処理は succeeded・processed だが fileDetailsAvailability が inProgress のままで、fileDetails は fileSize だけを返し映像・音声の情報が無い。『fileDetails が丸ごと無い』という前回の推定は誤り。この応答を、投稿時に照合済みでバイト数と長さが合う場合だけ通す修正を出した。ippanron-1 は同じ理由で止まる見込みのため実行していない",
       "verification": null,
       "commit": "5119d62e4f43"
+    },
+    {
+      "id": "DN-1354",
+      "at": "2026-12-22",
+      "task": "公開日時を過ぎた YouTube ショート 2 本の日時を付け直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "resumed",
+      "note": "2本の予約が済んだ",
+      "verification": null,
+      "commit": "c4b47b192824",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1354",
+      "at": "2026-12-22",
+      "task": "公開日時を過ぎた YouTube ショート 2 本の日時を付け直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-22 run 50975805072・50975965836 が scheduled-verified。台帳は2本とも scheduled（公開 12/24 17:30・12/25 07:30 日本時間）。youtube-daily queue の expired と toSchedule は空。原因は映像・音声の情報だけが返らない応答で、PR 2062（041049132）で直した",
+      "commit": "c4b47b192824",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/youtube-migration.test.mjs"
+      },
+      "plan": null
     }
   ]
 }

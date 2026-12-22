@@ -913,20 +913,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-1354] 公開日時を過ぎた YouTube ショート 2 本の日時を付け直す
-タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-01] [待ち:観測] [再開:PR 2061 が develop に入った次の朝の youtube-single-publish のあと、tenken-2 と ippanron-1 が scheduled になったか（確認 2026-12-26）]
-
-優先見積: 収益1 工数1 ショート2本の日時が付け直されたかの確認だけ
-
-- 起点: 2026-12-01 の毎日の予約（youtube-daily run）の expired に、公開日時を過ぎたショートが 2 本残っている: `pe-comprehensive-management/cm-fugokaku-tenken/youtube.short.point-tenken-2`・`pe-construction/pe-fugoukaku-toan/youtube.short.point-ippanron-1`。
-- やること: 2 本の状態（uploaded_private か rendered か）を台帳で確かめ、日時を付け直して予約へ進める（DN-1239 の通常動画と同じく、uploaded_private の日時を付け直す経路が無い場合は運営者の判断：作り直す／止める）。
-- 完了条件: 次の毎日の予約で queue の expired が空になる。
-- 決定（2026-12-08・運営者）: 日時を付け直して予約に戻す。経路は PR #1895 の `registry retime-short`（`youtube-daily run` が expired を先に付け直す）。
-- 残り（2026-12-15）: 付け直した後の予約が「実行開始後に投稿入力が変わっている」で失敗していた原因（実行記録のハッシュが投稿時の公開日時を含む）は PR #1950（5f337b46d）で直した。2 本の行に投稿時の日時 `uploadedPublishAt` を入れ、実物の dry-run は 2 本とも止める理由 0 件。12/16 6:54 の定例の後に、2 本が scheduled になり queue の expired と toSchedule から消えたかを見て閉じる。
-
-**観測（2026-12-22）**　2026-12-22: 2本はまだ uploaded_private。毎朝の実行が processing-pending で止まる。11/22 に processedAt の記録があり、API の応答に fileDetails が無いため処理待ちと判定し続けている、と推定（未確証）。processedAt があれば予約へ進む修正を PR 2061 に入れた。develop へのマージ後の朝の実行で scheduled になるかを確かめる
-
-**観測（2026-12-22）**　2026-12-22 13:50頃: 運営者の指示で tenken-2 の予約を実行し processing-pending で失敗（run 50973562424）。原因を実測で確定: 処理は succeeded・processed だが fileDetailsAvailability が inProgress のままで、fileDetails は fileSize だけを返し映像・音声の情報が無い。『fileDetails が丸ごと無い』という前回の推定は誤り。この応答を、投稿時に照合済みでバイト数と長さが合う場合だけ通す修正を出した。ippanron-1 は同じ理由で止まる見込みのため実行していない
 
 ### [DN-1353] 案内（記憶・スキル・参照文書）を棚卸しし、状態はコマンドで答える形に寄せる（同じ誤りの繰り返しを止める）
 タグ: [領域:管理] [時期:2026-12..2027-01] [種類:改善] [起票:2026-12-01]
