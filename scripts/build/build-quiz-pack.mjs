@@ -20,7 +20,7 @@ import {
   MAX_VERBATIM_RUN, THINK_SEC_RANGE, WRITTEN_MAX_VERBATIM_RUN, extractCandidates, originalTexts, parseQuestions, quizProblems,
   quizScript, quizStoryboard, statementTexts,
 } from '../lib/quiz-pack.mjs';
-import { readJson } from '../lib/json-io.mjs';
+import { readJson, readJsonIf } from '../lib/json-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 
 const { values: args } = parseArgs({ options: { 'pack-dir': { type: 'string' }, check: { type: 'boolean' } } });
@@ -81,7 +81,9 @@ const problems = quizProblems(quiz, originals, written ? WRITTEN_MAX_VERBATIM_RU
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 console.log(`quiz.json: ${quiz.items.length}問を検査（丸写し・必須項目）`);
 
-const storyboard = quizStoryboard(quiz);
+// imageDesign は画像の採用（video-factory の adopt）が書く欄なので、作り直しても引き継ぐ
+const { imageDesign } = readJsonIf(packDir, 'storyboard.json') ?? {};
+const storyboard = { ...quizStoryboard(quiz), ...(imageDesign ? { imageDesign } : {}) };
 const outputs = {
   'storyboard.json': JSON.stringify(storyboard, null, 2) + '\n',
   'script.md': quizScript(quiz, storyboard, manifest),
