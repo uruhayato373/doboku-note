@@ -38,6 +38,7 @@
 - [総監スコープ規律](feedback_no_pe_construction_application.md) — 教材外H2禁止・新規作らない
 - [書籍逐語禁止](feedback_no_verbatim_book_reflection.md) — 出典のみ・オリジナル散文
 - [note公開の完了条件](feedback_note_article_three_set_dod.md) — 3点セット・偽成功照合・PDF は公開後に添付
+- [公開後に要る4つ](feedback_note_publish_followups.md) — 目次・utm_term・パック収録・記録の順
 - [note書式規約](feedback_note_cta_no_price_linkcard.md) — 価格なしカード・短段落
 - [noteマガジン運営](feedback_note_magazine_cover_display.md) — カバー表示・snapshot・配線
 - [Opus/Sonnet分業](feedback_opus_sonnet_split.md) — 親Opus・子Sonnet・Fable条件
