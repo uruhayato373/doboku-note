@@ -20694,6 +20694,39 @@
         "待ち": "承認",
         "再開": "運営者が、土質基礎まるごと合格パックの説明文を案のとおり note に反映してよいと決めたとき（確認 2027-01-10）"
       }
+    },
+    {
+      "id": "DN-1498",
+      "at": "2026-12-22",
+      "task": "資格取得後の待遇比較を登録前に試せるよう既存のキャリア診断を改善する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "前倒しで実装",
+      "verification": null,
+      "commit": "c28310e40362",
+      "changes": {
+        "時期": "2026-12..2027-01"
+      }
+    },
+    {
+      "id": "DN-1498",
+      "at": "2026-12-22",
+      "task": "資格取得後の待遇比較を登録前に試せるよう既存のキャリア診断を改善する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "資格手当・残業代・休日・転勤の範囲を現職と候補先で比べる欄を /tools/career-check に追加。375px 幅で未入力でも結果が出て横はみ出し 0。全 65,536 組合せの試験が通過。結果表示 treatment_compare_result・比較記事への遷移 career_need_select（treatment-compare）・広告 affiliate_cta_click（career-tool）で別に数える。Muse #2018 は次の資格の無料教材を 1 つ置き、売り物は並べないと決めた",
+      "commit": "c28310e40362",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
