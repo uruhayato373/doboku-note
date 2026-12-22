@@ -21477,6 +21477,38 @@
       "commit": "4ae079f6632d",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1525",
+      "at": "2026-12-22",
+      "task": "1級・2級土木の旧年度の実地試験を、分野別ページの掲載状況と突き合わせて足りない設問を補う",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "1級14冊・2級5冊の180問を1問ずつ突き合わせ、掲載済み70・追加49・載せない61の理由を記録。追加分は原本と照合し、法令の答えは現行条文で確認",
+      "commit": "005cd2a809bd",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1527",
+      "at": "2026-12-22",
+      "task": "未着手の測量の書籍2冊を展開し、台帳に無い教材の扱いを決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "測量の2冊を232節で判定し、不足の20項目をガイド3本へ追記。台帳で展開済み。台帳に無い本は1冊ずつ扱いと理由を記録",
+      "commit": "005cd2a809bd",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
