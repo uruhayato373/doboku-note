@@ -6,15 +6,10 @@ import { parseBacklog, pickTasks } from './backlog-lib.mjs';
 import { backlogStatus } from './backlog-status.mjs';
 import { judgeLedger } from './experiment-due.mjs';
 import { recentSales } from './backlog-sales.mjs';
+import { checkDate, needsOperator } from './backlog-lanes.mjs';
 
-const ISO = /\d{4}-\d{2}-\d{2}/;
 const STALL_DAYS = 3;
 const days = (from, to) => Math.round((Date.parse(to) - Date.parse(from)) / 86400000);
-
-/** 待ちカードを見直す日。期日、再開条件の「確認 日付」、再開条件の最初の日付の順に採る。 */
-export function checkDate({ due, resume }) {
-  return due ?? resume?.match(/確認\s*(\d{4}-\d{2}-\d{2})/)?.[1] ?? resume?.match(ISO)?.[0] ?? null;
-}
 
 // 区分ごとの次の行動と停止条件。順番がそのまま着手の順になる。
 const LANES = {
@@ -54,7 +49,7 @@ export function dailyPlan({ text, entries, experiments, today, claimed = [], lim
   const waiting = picked.waiting.map(c => ({ ...c, check: checkDate(c) }));
   for (const card of waiting.filter(c => c.check && c.check <= today && open(c))) {
     const seen = entries.some(e => e.id === card.id && e.outcome === 'observed' && days(e.at, today) < STALL_DAYS && days(e.at, today) >= 0);
-    const human = card.wait === '承認' || card.wait === 'ログイン';
+    const human = needsOperator(card);
     const row = item('再開確認', human ? '運営者' : 'エージェント', card, { due: card.check, where: card.resume });
     (seen ? stalled : human ? operator : ordered).push(row);
   }

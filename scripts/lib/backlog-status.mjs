@@ -2,6 +2,7 @@ import { recentSales } from './backlog-sales.mjs';
 /** 週次・管理画面・CLI 共通の集計。過去の終了理由は推測しない。 */
 import { CLOSED_OUTCOMES, parseBacklog, pickTasks, WIP_LIMIT } from './backlog-lib.mjs';
 import { buildGate } from './backlog-gate.mjs';
+import { scheduleDate, splitLanes } from './backlog-lanes.mjs';
 
 const age = (day, today) => Math.round((Date.parse(today) - Date.parse(day)) / 86400000);
 const brief = ({ id, title, due, wait, resume, tier, filed }) => ({ id, title, due, wait, resume, tier, filed });
@@ -17,7 +18,9 @@ export function backlogStatus(text, entries, today) {
   const done = outcomes('done');
   const delivered = done.filter(e => e.delivery === 'implemented').length;
   const measured = new Set(entries.filter(e => e.outcome === 'reviewed').map(e => e.id));
-  const effects = entries.filter(e => e.outcome === 'done' && e.effectDue && e.effectDue <= today);
+  const allEffects = entries.filter(e => e.outcome === 'done' && e.effectDue);
+  const effects = allEffects.filter(e => e.effectDue <= today);
+  const effectBrief = e => ({ id: e.id, title: e.task, due: e.effectDue });
   const pending = effects.filter(e => !measured.has(e.id));
   const compare = (a, b) => (a.due ?? '9999').localeCompare(b.due ?? '9999') ||
     (a.filed ?? '9999').localeCompare(b.filed ?? '9999');
@@ -31,7 +34,10 @@ export function backlogStatus(text, entries, today) {
   const inWeek = (day) => day && age(day, today) >= 0 && age(day, today) < 7;
   // 同じ週に起票して閉じたカードも起票に数える（id の重複は閉じ直し）
   const closed7 = new Map(closed.filter(e => inWeek(e.at)).map(e => [e.id, e]));
+  const lanes = Object.fromEntries(Object.entries(splitLanes(cards, today))
+    .map(([k, list]) => [k, list.map(c => ({ ...brief(c), date: scheduleDate(c, today) }))]));
   return {
+    lanes,
     today, total: cards.length, limit: WIP_LIMIT, wip: cards.filter(c => c.wip).map(brief),
     recommendations: picked.run.slice(0, 5).map(c => ({ ...brief(c), priority: c.priority })),
     ready: queue.length, aged: aged.sort(compare).map(brief), waiting: picked.waiting.sort(compare).map(brief),
@@ -46,6 +52,7 @@ export function backlogStatus(text, entries, today) {
       completionRate: !tracked || cards.some(c => !c.filed) || closed.some(e => !e.filed) ? null :
         Math.round(100 * started.filter(e => e.delivery === 'implemented').length / tracked) },
     effects: { due: effects.length, reviewed: effects.length - pending.length,
-      pending: pending.map(e => ({ id: e.id, title: e.task, due: e.effectDue })) },
+      pending: pending.map(effectBrief),
+      upcoming: allEffects.filter(e => e.effectDue > today && !measured.has(e.id)).map(effectBrief).sort(compare) },
   };
 }

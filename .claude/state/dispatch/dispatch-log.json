@@ -19844,6 +19844,92 @@
       "commit": "a71eda59955a",
       "into": "DN-1359",
       "transfer": "Mac mini に X の CLI（twitter）を入れ、土曜の収集で x-own-metrics と x-reconcile が skip でなく実行され、x-sync-status の公開未確認が前週分0件になることを確かめる"
+    },
+    {
+      "id": "DN-1303",
+      "at": "2026-12-22",
+      "task": "pre-commit の unit-tests ゲートが大きいマージのときだけ content-theme のテストで落ちる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-25",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "確認日が無く予定に載らないため日付を付ける",
+      "verification": null,
+      "commit": "1d936afaf682",
+      "changes": {
+        "待ち": "観測",
+        "再開": "pre-commit の unit-tests で content-theme のテストが次に落ちたとき。落ちなければ見送りを諮る（確認 2027-01-31）"
+      }
+    },
+    {
+      "id": "DN-1428",
+      "at": "2026-12-22",
+      "task": "行政書士の過去問解説の判例を判決文と照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-12",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "待つのは外部サイトの復旧で、運営者の作業ではない",
+      "verification": null,
+      "commit": "1d936afaf682",
+      "changes": {
+        "待ち": "観測",
+        "再開": "裁判所の裁判例検索（courts.go.jp）が復旧したとき。令和3〜7年度の未照合の肢を判決文と照合する（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1431",
+      "at": "2026-12-22",
+      "task": "記事の右の欄の回遊カードとテーマのハブ枠を外し、note の案内と押される導線に置き換える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-13",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "本文の着手日を確認日として台帳に出す",
+      "verification": null,
+      "commit": "1d936afaf682",
+      "changes": {
+        "待ち": "観測",
+        "再開": "EXP-066（2027-01-06）と EXP-071（2027-01-01）の判定後（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-1496",
+      "at": "2026-12-22",
+      "task": "転職広告を残す場所を端末別に選び、記事末・右欄の低反応枠を見直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "本文の着手条件を確認日として台帳に出す",
+      "verification": null,
+      "commit": "1d936afaf682",
+      "changes": {
+        "待ち": "観測",
+        "再開": "EXP-071 の判定後（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-1428",
+      "at": "2026-12-22",
+      "task": "行政書士の過去問解説の判例を判決文と照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-12",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "observed",
+      "note": "残りの内訳: 令和4年度の未照合12肢、令和3・5年度の判決文での照合（3件だけ済み）、令和6・7年度の全部",
+      "verification": null,
+      "commit": "1d936afaf682"
     }
   ]
 }

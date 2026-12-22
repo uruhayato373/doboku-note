@@ -31,14 +31,16 @@ const options = Object.fromEntries(['owner','session','reason','note','verify','
 for (const key of ['commit','confirm-conditions','orphan','json']) options[key] = { type: 'boolean' };
 
 function status(s) {
-  console.log(s.today + '　全' + s.total + '件　着手可 ' + s.ready + '　進行中 ' + s.wip.length + '/' + s.limit +
-    '　条件待ち ' + s.waiting.length + '　判断待ち ' + s.hold + '　翌月以降 ' + s.later);
+  const { now, operator, scheduled } = s.lanes;
+  console.log(s.today + '　今やる ' + now.length + '（進行中 ' + s.wip.length + '/' + s.limit + '）　運営者待ち ' + operator.length +
+    '　日付待ち ' + scheduled.length + '（日付なし ' + scheduled.filter(c => !c.date).length + '）　未完了の合計 ' + s.total);
   console.log('■ 着手候補 上位' + s.recommendations.length + '件（再開条件と承認範囲を確認）');
   for (const c of s.recommendations) console.log(c.id, c.title, describePriority(c.priority));
   for (const [label, cards] of Object.entries({ 今日判断すること: s.decisions, 期限超過と今週: s.due,
-    進行中: s.wip, 高優先の不具合: s.critical, 条件待ち: s.waiting, 効果判定: s.effects.pending })) {
+    進行中: s.wip, 高優先の不具合: s.critical, 運営者待ち: operator, 日付待ち: scheduled,
+    効果判定: s.effects.pending, これからの効果判定: s.effects.upcoming })) {
     console.log('■ ' + label + ' ' + cards.length + '件');
-    for (const c of cards) console.log([c.id, c.due, c.title, c.wait, c.resume].filter(Boolean).join('　'));
+    for (const c of cards) console.log([c.id, c.date ?? c.due, c.title, c.wait, c.resume].filter(Boolean).join('　'));
   }
   const f = s.flow;
   console.log('直近7日 起票 ' + f.filed7 + '　終了 ' + f.closed7 + (f.filed7 > f.closed7 ? '　増えている（統合・見送りの候補を探す）' : ''));
