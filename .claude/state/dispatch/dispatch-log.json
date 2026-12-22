@@ -18574,6 +18574,168 @@
       "commit": "2021791d3a27",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1436",
+      "at": "2026-12-22",
+      "task": "表示が多く販売記録のないnote教材7件で、見本と単品・セットの選び方を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "observed",
+      "note": "2026-12-22 の点検。表示は GA4 の 2026-12-18 の記録（28日窓）、販売は sales.json（2026-12-06 まで）。7件とも単体の販売は0件。表示の多くは解答速報（技士 15,956/16,219・技術士一次 7,044/8,498・主任技士の直前パック 3,387/3,496）。試験翌日の CTA の切り替えは実装済み。クリックから購入は断定しない。 判定: (1) ce-chokuzen-pack 保留（表示16,219・クリック44。同じ資格は全部入りの ce-marugoto-pack が2件 4,760円。来季は全部入りとの重なりを見て棚に戻すか決める） (2) pe1-takuitsu-pdf 継続（8,498・35。これを含む pe1-chokuzen-pack が6件 11,880円。見本の紙面と解説あり） (3) cce-takuitsu-chokuzen-pack 保留（3,496・12。まるごとパックに含まれる） (4) cce-r8-mc-50 見本改善（727・8。有料の境界が予想問題1の直前で、無料部分に見本の問題が1問も無い） (5) surveyor-gogo-bunya-magazine 継続（392・1。序章が無料。計算の型と組んだ surveyor-gogo-pack が1件 3,480円。出願は 1/14 まで） (6) cce-anki-note 継続（283・1。最初の分野が無料） (7) cce-essay-reiwa-pack 統合の候補（732・13。買われたのは立場別の令和形式とまるごと系）",
+      "verification": null,
+      "commit": "0d3c9187a5e1"
+    },
+    {
+      "id": "DN-1436",
+      "at": "2026-12-22",
+      "task": "表示が多く販売記録のないnote教材7件で、見本と単品・セットの選び方を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "7件の判定は記録した。残りは見本改善1件だけで、試験（11/29）が終わったため次の需要期に行う",
+      "verification": null,
+      "commit": "0d3c9187a5e1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "主任技士の次の需要期の前に、残る1件（cce-r8-mc-50 の来年度版で、無料部分に見本の問題を1問入れる）を行う（確認 2027-07-01）"
+      }
+    },
+    {
+      "id": "DN-1354",
+      "at": "2026-12-22",
+      "task": "公開日時を過ぎた YouTube ショート 2 本の日時を付け直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "observed",
+      "note": "2026-12-22: 2本はまだ uploaded_private。毎朝の実行が processing-pending で止まる。11/22 に processedAt の記録があり、API の応答に fileDetails が無いため処理待ちと判定し続けている、と推定（未確証）。processedAt があれば予約へ進む修正を PR 2061 に入れた。develop へのマージ後の朝の実行で scheduled になるかを確かめる",
+      "verification": null,
+      "commit": "0d3c9187a5e1"
+    },
+    {
+      "id": "DN-1149",
+      "at": "2026-12-22",
+      "task": "舗装両級の次年度要項と建築の出題形式・統計を一次資料で照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "observed",
+      "note": "2026-12-22: 協会のサイトを再確認。舗装両級の最新は令和8年度の手引きのまま、令和9年度は未公表",
+      "verification": null,
+      "commit": "0d3c9187a5e1"
+    },
+    {
+      "id": "DN-0931",
+      "at": "2026-12-22",
+      "task": "次年度の公式日程と収益カレンダーの起点を照合し週次の引継ぎを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-01",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "observed",
+      "note": "2026-12-22: 1級管工事の令和9年度（申込 5/6〜5/20・第一次 9/5・第二次 12/5・発表 10/8 と 令和10年 3/1）を config/exam-calendar.json に登録した（2021791d3）。残りは未発表の機関の再確認",
+      "verification": null,
+      "commit": "0d3c9187a5e1"
+    },
+    {
+      "id": "DN-0749",
+      "at": "2026-12-22",
+      "task": "GA4 週次レポートのアフィリ意匠実験の案別行を細らせ、上限の例外（data/ga4/reports/）を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-15",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "observed",
+      "note": "2026-12-22: 待ち条件だった EXP-048 は 2026-11-15 に打ち切り済みで、12/26 の判定は無い。最新の 2026-12-18 の記録は約6.1MB で上限 4 MiB を超えたまま。今の主因は affiliate-by-page（7,789行）と cta-clicks（8,717行）・cta-clicks-by-label（5,408行）。字下げをやめて詰めても約4.1MB で余裕が無いので、行の持ち方の見直しが要る",
+      "verification": null,
+      "commit": "0d3c9187a5e1"
+    },
+    {
+      "id": "DN-1354",
+      "at": "2026-12-22",
+      "task": "公開日時を過ぎた YouTube ショート 2 本の日時を付け直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "修正のマージと次の実行を待つ",
+      "verification": null,
+      "commit": "0d3c9187a5e1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "PR 2061 が develop に入った次の朝の youtube-single-publish のあと、tenken-2 と ippanron-1 が scheduled になったか（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1149",
+      "at": "2026-12-22",
+      "task": "舗装両級の次年度要項と建築の出題形式・統計を一次資料で照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "令和9年度が未公表",
+      "verification": null,
+      "commit": "0d3c9187a5e1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "協会の令和9年度の手引きの有無を再確認する（確認 2027-01-08）"
+      }
+    },
+    {
+      "id": "DN-0931",
+      "at": "2026-12-22",
+      "task": "次年度の公式日程と収益カレンダーの起点を照合し週次の引継ぎを確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-01",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "blocked",
+      "note": "1級管工事は登録済み。残りは公表待ち",
+      "verification": null,
+      "commit": "0d3c9187a5e1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "未発表の機関の公式ページを再確認する（確認 2027-01-25）"
+      }
+    },
+    {
+      "id": "DN-1312",
+      "at": "2026-12-22",
+      "task": "note とサイトの試験制度の記述（成績通知・合格基準・配点・免除）を一次情報で棚卸しする",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-27",
+      "executor": "claude",
+      "session": "backlog-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-22 残り6項目を一次資料で照合し、一致5・不一致1（はい作業主任者の満18歳以上。2c165e156 で修正）。note 公開1097本は反映待ち0。Kindle e-01・e-02・g-01 は原稿修正（11/28 9:15）の後の 11/28 10:15〜10:21 に差し替え済み。12/18 までの照合は約130件",
+      "commit": "0d3c9187a5e1",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-exam-facts-in-articles"
+      },
+      "plan": null
     }
   ]
 }
