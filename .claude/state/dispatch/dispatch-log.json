@@ -21374,6 +21374,44 @@
       "changes": {
         "時期": "2026-12"
       }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "resumed",
+      "note": "KDP にログインでき、2冊とも再出版した",
+      "verification": null,
+      "commit": "3168e1d1971d",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "14本の解説を直して照合済み。Kindle e-02・c-04 は監査で出版を止める問題なし、今の原稿から作り直した版と本文一致。運営者の承認で 2026-12-22 に2冊とも再出版（審査中・¥1650 のまま）。note の過去問PDF 3点も差し替え",
+      "commit": "3168e1d1971d",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
+      },
+      "plan": null
     }
   ]
 }
