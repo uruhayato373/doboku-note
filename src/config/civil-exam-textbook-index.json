@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:23:42.100Z",
+  "generated_at": "2026-12-22T07:43:15.366Z",
   "questionToTextbooks": {
     "primary-h18-a": {
       "問題-1": [
@@ -9463,12 +9463,12 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.75
+          "score": 1.9
         },
         {
-          "slug": "textbook-concrete-properties",
-          "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 1.75
+          "slug": "guide-concrete-maintenance",
+          "title": "コンクリート構造物の維持管理の要点",
+          "score": 0.75
         },
         {
           "slug": "textbook-concrete-mix-design",
@@ -9476,9 +9476,9 @@
           "score": 0.75
         },
         {
-          "slug": "guide-concrete-maintenance",
-          "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.6
+          "slug": "textbook-concrete-properties",
+          "title": "コンクリートの性質・耐久性・維持管理",
+          "score": 0.75
         },
         {
           "slug": "textbook-concrete-materials",
@@ -9621,7 +9621,7 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.75
+          "score": 1.6
         },
         {
           "slug": "textbook-concrete-properties",
@@ -9637,11 +9637,6 @@
           "slug": "textbook-special-concrete-inspection",
           "title": "寒中・暑中・マスコンクリートと品質管理・検査",
           "score": 0.9
-        },
-        {
-          "slug": "textbook-concrete-materials",
-          "title": "コンクリートの概説と材料",
-          "score": 0.6
         }
       ],
       "問題-20": [
@@ -9749,7 +9744,7 @@
         {
           "slug": "textbook-asphalt-concrete-pavement",
           "title": "アスファルト舗装・コンクリート版の施工",
-          "score": 0.6
+          "score": 0.75
         }
       ],
       "問題-33": [
@@ -10433,26 +10428,26 @@
           "score": 1.3
         },
         {
-          "slug": "textbook-special-concrete-inspection",
-          "title": "寒中・暑中・マスコンクリートと品質管理・検査",
+          "slug": "textbook-asphalt-concrete-pavement",
+          "title": "アスファルト舗装・コンクリート版の施工",
           "score": 0.9
         },
         {
-          "slug": "textbook-asphalt-concrete-pavement",
-          "title": "アスファルト舗装・コンクリート版の施工",
-          "score": 0.75
+          "slug": "textbook-special-concrete-inspection",
+          "title": "寒中・暑中・マスコンクリートと品質管理・検査",
+          "score": 0.9
         }
       ],
       "問題-29": [
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.75
+          "score": 2
         },
         {
           "slug": "textbook-concrete-properties",
           "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 1.2
+          "score": 1.05
         },
         {
           "slug": "textbook-special-concrete-inspection",
@@ -10462,12 +10457,12 @@
         {
           "slug": "textbook-concrete-mix-design",
           "title": "配合設計とレディーミクストコンクリート",
-          "score": 0.75
+          "score": 0.9
         },
         {
           "slug": "guide-concrete-maintenance",
           "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.6
+          "score": 0.75
         }
       ],
       "問題-31": [
@@ -10582,6 +10577,13 @@
       ]
     },
     "primary-r01-a": {
+      "問題-1": [
+        {
+          "slug": "textbook-embankment",
+          "title": "盛土",
+          "score": 2
+        }
+      ],
       "問題-2": [
         {
           "slug": "textbook-embankment",
@@ -10599,11 +10601,6 @@
           "slug": "textbook-embankment",
           "title": "盛土",
           "score": 2
-        },
-        {
-          "slug": "guide-earthwork-key-points",
-          "title": "土工の重要ポイント",
-          "score": 1.75
         }
       ],
       "問題-4": [
@@ -10620,7 +10617,7 @@
         {
           "slug": "textbook-byproduct-guideline",
           "title": "建設副産物適正処理推進要綱 — 発生土と廃棄物の行き先を誰がどう確かめるか",
-          "score": 1.05
+          "score": 0.9
         },
         {
           "slug": "guide-concrete-maintenance",
@@ -10659,7 +10656,7 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.9
+          "score": 1.6
         },
         {
           "slug": "textbook-concrete-mix-design",
@@ -10670,16 +10667,6 @@
           "slug": "textbook-special-concrete-inspection",
           "title": "寒中・暑中・マスコンクリートと品質管理・検査",
           "score": 0.75
-        },
-        {
-          "slug": "guide-concrete-maintenance",
-          "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-concrete-materials",
-          "title": "コンクリートの概説と材料",
-          "score": 0.6
         }
       ],
       "問題-7": [
@@ -10784,7 +10771,7 @@
         {
           "slug": "textbook-concrete-materials",
           "title": "コンクリートの概説と材料",
-          "score": 0.9
+          "score": 0.75
         },
         {
           "slug": "textbook-concrete-mix-design",
@@ -10809,19 +10796,9 @@
           "score": 1.45
         },
         {
-          "slug": "textbook-cast-in-place-pile",
-          "title": "場所打ち杭の工法と施工管理",
-          "score": 1.45
-        },
-        {
           "slug": "textbook-foundation-overview-survey",
           "title": "基礎工の概説・地質調査・直接基礎",
           "score": 0.9
-        },
-        {
-          "slug": "guide-foundation",
-          "title": "基礎工の重要ポイント",
-          "score": 0.6
         },
         {
           "slug": "textbook-concrete-materials",
@@ -10859,21 +10836,21 @@
         {
           "slug": "guide-concrete-maintenance",
           "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.9
+          "score": 0.75
         },
         {
           "slug": "textbook-concrete-properties",
           "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 0.9
-        },
-        {
-          "slug": "textbook-special-concrete-inspection",
-          "title": "寒中・暑中・マスコンクリートと品質管理・検査",
           "score": 0.75
         },
         {
           "slug": "textbook-concrete-materials",
           "title": "コンクリートの概説と材料",
+          "score": 0.6
+        },
+        {
+          "slug": "textbook-concrete-mix-design",
+          "title": "配合設計とレディーミクストコンクリート",
           "score": 0.6
         }
       ],
@@ -11005,13 +10982,6 @@
           "score": 0.9
         }
       ],
-      "問題-29": [
-        {
-          "slug": "textbook-asphalt-concrete-pavement",
-          "title": "アスファルト舗装・コンクリート版の施工",
-          "score": 0.6
-        }
-      ],
       "問題-31": [
         {
           "slug": "textbook-asphalt-concrete-pavement",
@@ -11023,7 +10993,12 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.75
+          "score": 1.9
+        },
+        {
+          "slug": "guide-concrete-maintenance",
+          "title": "コンクリート構造物の維持管理の要点",
+          "score": 0.6
         },
         {
           "slug": "textbook-concrete-materials",
@@ -11033,6 +11008,11 @@
         {
           "slug": "textbook-concrete-mix-design",
           "title": "配合設計とレディーミクストコンクリート",
+          "score": 0.6
+        },
+        {
+          "slug": "textbook-concrete-properties",
+          "title": "コンクリートの性質・耐久性・維持管理",
           "score": 0.6
         }
       ],
@@ -11066,7 +11046,7 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.6
+          "score": 1.45
         },
         {
           "slug": "textbook-concrete-materials",
@@ -11077,16 +11057,6 @@
           "slug": "textbook-tunnel-natm",
           "title": "トンネル（山岳工法）",
           "score": 0.75
-        },
-        {
-          "slug": "guide-concrete-maintenance",
-          "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-concrete-properties",
-          "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 0.6
         }
       ],
       "問題-37": [
@@ -11105,11 +11075,6 @@
       ],
       "問題-39": [
         {
-          "slug": "guide-concrete-key-points",
-          "title": "コンクリートの重要ポイント",
-          "score": 1.45
-        },
-        {
           "slug": "guide-schedule-management",
           "title": "工程管理の重要ポイント",
           "score": 1.45
@@ -11117,11 +11082,6 @@
         {
           "slug": "textbook-coast-port",
           "title": "海岸・港湾",
-          "score": 0.75
-        },
-        {
-          "slug": "guide-four-management",
-          "title": "施工管理4大管理まとめ",
           "score": 0.6
         },
         {
@@ -11164,6 +11124,13 @@
           "score": 0.75
         }
       ],
+      "問題-43": [
+        {
+          "slug": "textbook-railway-underground",
+          "title": "鉄道・地下構造物",
+          "score": 0.6
+        }
+      ],
       "問題-44": [
         {
           "slug": "textbook-railway-underground",
@@ -11179,13 +11146,6 @@
         }
       ],
       "問題-47": [
-        {
-          "slug": "textbook-water-sewer",
-          "title": "上下水道",
-          "score": 0.6
-        }
-      ],
-      "問題-48": [
         {
           "slug": "textbook-water-sewer",
           "title": "上下水道",
@@ -11211,6 +11171,11 @@
           "slug": "textbook-labor-standards",
           "title": "労働基準法",
           "score": 2
+        },
+        {
+          "slug": "guide-machinery",
+          "title": "建設機械の重要ポイント",
+          "score": 1.6
         }
       ],
       "問題-52": [
@@ -11306,7 +11271,7 @@
         {
           "slug": "textbook-noise-vibration-regulation",
           "title": "騒音・振動規制と防止対策",
-          "score": 0.75
+          "score": 0.6
         }
       ],
       "問題-61": [
@@ -11359,11 +11324,6 @@
       ],
       "問題-5": [
         {
-          "slug": "textbook-standard-contract",
-          "title": "公共工事標準請負契約約款",
-          "score": 2
-        },
-        {
           "slug": "guide-construction-plan",
           "title": "施工計画の重要ポイント",
           "score": 1.45
@@ -11379,8 +11339,13 @@
           "score": 0.6
         },
         {
-          "slug": "guide-last-minute-2026",
-          "title": "1級土木施工管理技士 直前対策2026",
+          "slug": "textbook-construction-mgmt-overview",
+          "title": "施工管理の概要",
+          "score": 0.6
+        },
+        {
+          "slug": "textbook-construction-plan-overview",
+          "title": "施工計画の概説・施工計画書",
           "score": 0.6
         }
       ],
@@ -11389,18 +11354,13 @@
           "slug": "textbook-work-scheduling",
           "title": "工程計画",
           "score": 2
-        },
-        {
-          "slug": "guide-machinery",
-          "title": "建設機械の重要ポイント",
-          "score": 1.45
         }
       ],
       "問題-7": [
         {
           "slug": "textbook-construction-business",
           "title": "建設業法",
-          "score": 2
+          "score": 0.6
         }
       ],
       "問題-8": [
@@ -11420,11 +11380,6 @@
           "slug": "guide-machinery",
           "title": "建設機械の重要ポイント",
           "score": 1.45
-        },
-        {
-          "slug": "textbook-earthwork-planning",
-          "title": "土工計画・建設機械の作業能力",
-          "score": 0.6
         },
         {
           "slug": "textbook-machinery-overview",
@@ -11502,17 +11457,17 @@
         {
           "slug": "guide-schedule-management",
           "title": "工程管理の重要ポイント",
-          "score": 1.9
-        },
-        {
-          "slug": "textbook-schedule-charts",
-          "title": "工程図表",
-          "score": 1.05
+          "score": 1.75
         },
         {
           "slug": "textbook-schedule-overview",
           "title": "工程管理の概説",
           "score": 0.75
+        },
+        {
+          "slug": "textbook-schedule-charts",
+          "title": "工程図表",
+          "score": 0.6
         }
       ],
       "問題-14": [
@@ -11714,11 +11669,6 @@
           "score": 1.9
         },
         {
-          "slug": "textbook-concrete-mix-design",
-          "title": "配合設計とレディーミクストコンクリート",
-          "score": 1.05
-        },
-        {
           "slug": "textbook-concrete-properties",
           "title": "コンクリートの性質・耐久性・維持管理",
           "score": 1.05
@@ -11729,9 +11679,14 @@
           "score": 1.05
         },
         {
+          "slug": "textbook-concrete-mix-design",
+          "title": "配合設計とレディーミクストコンクリート",
+          "score": 0.9
+        },
+        {
           "slug": "guide-concrete-maintenance",
           "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.6
+          "score": 0.75
         }
       ],
       "問題-30": [
@@ -11795,43 +11750,11 @@
           "score": 0.6
         }
       ],
-      "問題-33": [
-        {
-          "slug": "guide-concrete-key-points",
-          "title": "コンクリートの重要ポイント",
-          "score": 1.6
-        },
-        {
-          "slug": "textbook-concrete-materials",
-          "title": "コンクリートの概説と材料",
-          "score": 0.75
-        },
-        {
-          "slug": "textbook-concrete-mix-design",
-          "title": "配合設計とレディーミクストコンクリート",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-concrete-properties",
-          "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-special-concrete-inspection",
-          "title": "寒中・暑中・マスコンクリートと品質管理・検査",
-          "score": 0.6
-        }
-      ],
       "問題-34": [
         {
           "slug": "textbook-byproduct-guideline",
           "title": "建設副産物適正処理推進要綱 — 発生土と廃棄物の行き先を誰がどう確かめるか",
           "score": 2
-        },
-        {
-          "slug": "textbook-construction-byproduct-recycle",
-          "title": "建設副産物とリサイクル法・建設リサイクル法",
-          "score": 1.2
         },
         {
           "slug": "textbook-waste-disposal-manifest",
@@ -11841,6 +11764,11 @@
         {
           "slug": "guide-environment-management",
           "title": "環境保全管理の重要ポイント",
+          "score": 1.05
+        },
+        {
+          "slug": "textbook-construction-byproduct-recycle",
+          "title": "建設副産物とリサイクル法・建設リサイクル法",
           "score": 1.05
         }
       ],
@@ -11880,11 +11808,6 @@
           "score": 2
         },
         {
-          "slug": "textbook-soil-investigation-methods",
-          "title": "土質調査",
-          "score": 2
-        },
-        {
           "slug": "guide-machinery",
           "title": "建設機械の重要ポイント",
           "score": 1.45
@@ -11899,7 +11822,7 @@
         {
           "slug": "guide-earthwork-key-points",
           "title": "土工の重要ポイント",
-          "score": 1.6
+          "score": 1.75
         }
       ],
       "問題-3": [
@@ -11948,13 +11871,13 @@
           "score": 1.5
         },
         {
-          "slug": "textbook-road-earthwork-subbase",
-          "title": "道路土工・路床・路盤",
-          "score": 0.75
-        },
-        {
           "slug": "textbook-cut-slope-protection",
           "title": "切土・法面保護",
+          "score": 0.6
+        },
+        {
+          "slug": "textbook-road-earthwork-subbase",
+          "title": "道路土工・路床・路盤",
           "score": 0.6
         }
       ],
@@ -12046,11 +11969,6 @@
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
           "score": 1.45
-        },
-        {
-          "slug": "textbook-concrete-placement",
-          "title": "コンクリートの運搬・打込み・締固め・養生",
-          "score": 0.6
         }
       ],
       "問題-11": [
@@ -12142,7 +12060,7 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.6
+          "score": 1.75
         },
         {
           "slug": "textbook-concrete-properties",
@@ -12158,6 +12076,11 @@
           "slug": "textbook-special-concrete-inspection",
           "title": "寒中・暑中・マスコンクリートと品質管理・検査",
           "score": 0.9
+        },
+        {
+          "slug": "textbook-concrete-materials",
+          "title": "コンクリートの概説と材料",
+          "score": 0.6
         }
       ],
       "問題-20": [
@@ -12186,11 +12109,6 @@
         {
           "slug": "textbook-embankment",
           "title": "盛土",
-          "score": 2
-        },
-        {
-          "slug": "textbook-transport-machinery",
-          "title": "運搬機械",
           "score": 2
         },
         {
@@ -12266,7 +12184,7 @@
         {
           "slug": "guide-earthwork-key-points",
           "title": "土工の重要ポイント",
-          "score": 1.6
+          "score": 1.75
         },
         {
           "slug": "guide-concrete-key-points",
@@ -12276,7 +12194,7 @@
         {
           "slug": "textbook-cut-slope-protection",
           "title": "切土・法面保護",
-          "score": 0.75
+          "score": 0.9
         },
         {
           "slug": "textbook-sabo-landslide",
@@ -12305,7 +12223,7 @@
         {
           "slug": "textbook-road-earthwork-subbase",
           "title": "道路土工・路床・路盤",
-          "score": 1.2
+          "score": 1.05
         }
       ],
       "問題-29": [
@@ -12319,33 +12237,23 @@
         {
           "slug": "textbook-asphalt-concrete-pavement",
           "title": "アスファルト舗装・コンクリート版の施工",
-          "score": 0.9
-        },
-        {
-          "slug": "textbook-grader-compaction",
-          "title": "モータグレーダ・締固め機械",
-          "score": 0.6
+          "score": 0.75
         }
       ],
       "問題-32": [
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.6
+          "score": 1.45
         },
         {
           "slug": "textbook-asphalt-concrete-pavement",
           "title": "アスファルト舗装・コンクリート版の施工",
-          "score": 0.75
+          "score": 0.6
         },
         {
           "slug": "textbook-concrete-mix-design",
           "title": "配合設計とレディーミクストコンクリート",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-concrete-properties",
-          "title": "コンクリートの性質・耐久性・維持管理",
           "score": 0.6
         }
       ],
@@ -12375,17 +12283,17 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.6
+          "score": 1.45
         },
         {
           "slug": "textbook-concrete-properties",
           "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 0.9
+          "score": 0.75
         },
         {
           "slug": "guide-concrete-maintenance",
           "title": "コンクリート構造物の維持管理の要点",
-          "score": 0.75
+          "score": 0.6
         },
         {
           "slug": "textbook-concrete-materials",
@@ -12472,9 +12380,9 @@
           "score": 0.75
         },
         {
-          "slug": "textbook-concrete-properties",
-          "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 0.75
+          "slug": "guide-career",
+          "title": "施工管理の転職 — 悩みから「次に読むページ」を決める入口",
+          "score": 0.6
         }
       ],
       "問題-42": [
@@ -12701,16 +12609,6 @@
           "slug": "textbook-site-investigation",
           "title": "事前調査・基本計画",
           "score": 0.9
-        },
-        {
-          "slug": "guide-four-management",
-          "title": "施工管理4大管理まとめ",
-          "score": 0.75
-        },
-        {
-          "slug": "textbook-byproduct-guideline",
-          "title": "建設副産物適正処理推進要綱 — 発生土と廃棄物の行き先を誰がどう確かめるか",
-          "score": 0.6
         },
         {
           "slug": "textbook-construction-plan-overview",
@@ -12952,6 +12850,11 @@
           "slug": "textbook-crane",
           "title": "クレーン・高所作業車",
           "score": 0.75
+        },
+        {
+          "slug": "textbook-shovel-excavator",
+          "title": "ショベル系掘削機",
+          "score": 0.6
         }
       ],
       "問題-21": [
@@ -13088,21 +12991,21 @@
           "score": 1.3
         },
         {
-          "slug": "textbook-special-concrete-inspection",
-          "title": "寒中・暑中・マスコンクリートと品質管理・検査",
+          "slug": "textbook-asphalt-concrete-pavement",
+          "title": "アスファルト舗装・コンクリート版の施工",
           "score": 0.9
         },
         {
-          "slug": "textbook-asphalt-concrete-pavement",
-          "title": "アスファルト舗装・コンクリート版の施工",
-          "score": 0.75
+          "slug": "textbook-special-concrete-inspection",
+          "title": "寒中・暑中・マスコンクリートと品質管理・検査",
+          "score": 0.9
         }
       ],
       "問題-29": [
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.6
+          "score": 1.45
         },
         {
           "slug": "textbook-special-concrete-inspection",
@@ -13113,11 +13016,6 @@
           "slug": "textbook-concrete-mix-design",
           "title": "配合設計とレディーミクストコンクリート",
           "score": 0.9
-        },
-        {
-          "slug": "textbook-concrete-properties",
-          "title": "コンクリートの性質・耐久性・維持管理",
-          "score": 0.6
         }
       ],
       "問題-30": [
@@ -13180,7 +13078,7 @@
         {
           "slug": "textbook-byproduct-guideline",
           "title": "建設副産物適正処理推進要綱 — 発生土と廃棄物の行き先を誰がどう確かめるか",
-          "score": 1.05
+          "score": 0.9
         },
         {
           "slug": "textbook-construction-byproduct-recycle",
@@ -21320,12 +21218,6 @@
         "score": 2
       },
       {
-        "examSlug": "primary-r02-a",
-        "examTitle": "令和2年度 第1次検定 問題A",
-        "section": "問題-1",
-        "score": 2
-      },
-      {
         "examSlug": "primary-r03-a",
         "examTitle": "令和3年度 第1次検定 問題A",
         "section": "問題-14",
@@ -21588,6 +21480,12 @@
         "score": 2
       },
       {
+        "examSlug": "primary-h30-b",
+        "examTitle": "平成30年度 第1次検定 問題B",
+        "section": "問題-29",
+        "score": 2
+      },
+      {
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-7",
@@ -21603,12 +21501,6 @@
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-11",
-        "score": 2
-      },
-      {
-        "examSlug": "primary-r02-a",
-        "examTitle": "令和2年度 第1次検定 問題A",
-        "section": "問題-7",
         "score": 2
       }
     ],
@@ -21692,12 +21584,6 @@
         "score": 1.05
       },
       {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-29",
-        "score": 1.05
-      },
-      {
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-9",
@@ -21732,15 +21618,15 @@
         "examTitle": "平成22年度 第1次検定 問題B",
         "section": "問題-28",
         "score": 0.9
+      },
+      {
+        "examSlug": "primary-h26-a",
+        "examTitle": "平成26年度 第1次検定 問題A",
+        "section": "問題-6",
+        "score": 0.9
       }
     ],
     "textbook-concrete-properties": [
-      {
-        "examSlug": "primary-h30-a",
-        "examTitle": "平成30年度 第1次検定 問題A",
-        "section": "問題-6",
-        "score": 1.75
-      },
       {
         "examSlug": "primary-h18-a",
         "examTitle": "平成18年度 第1次検定 問題A",
@@ -21774,12 +21660,6 @@
       {
         "examSlug": "primary-h18-b",
         "examTitle": "平成18年度 第1次検定 問題B",
-        "section": "問題-29",
-        "score": 1.2
-      },
-      {
-        "examSlug": "primary-h30-b",
-        "examTitle": "平成30年度 第1次検定 問題B",
         "section": "問題-29",
         "score": 1.2
       },
@@ -21832,6 +21712,12 @@
         "score": 1.05
       },
       {
+        "examSlug": "primary-h30-b",
+        "examTitle": "平成30年度 第1次検定 問題B",
+        "section": "問題-29",
+        "score": 1.05
+      },
+      {
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-7",
@@ -21853,6 +21739,12 @@
         "examSlug": "primary-r07-a",
         "examTitle": "令和7年度 第1次検定 問題A",
         "section": "問題-25",
+        "score": 1.05
+      },
+      {
+        "examSlug": "primary-r07-b",
+        "examTitle": "令和7年度 第1次検定 問題B",
+        "section": "問題-16",
         "score": 1.05
       }
     ],
@@ -22064,12 +21956,6 @@
         "score": 0.9
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-19",
-        "score": 0.9
-      },
-      {
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-19",
@@ -22098,6 +21984,12 @@
         "examTitle": "令和7年度 第1次検定 問題A",
         "section": "問題-47",
         "score": 0.9
+      },
+      {
+        "examSlug": "primary-h18-a",
+        "examTitle": "平成18年度 第1次検定 問題A",
+        "section": "問題-8",
+        "score": 0.75
       }
     ],
     "textbook-concrete-materials": [
@@ -22192,12 +22084,6 @@
         "score": 0.9
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-11",
-        "score": 0.9
-      },
-      {
         "examSlug": "primary-r05-a",
         "examTitle": "令和5年度 第1次検定 問題A",
         "section": "問題-7",
@@ -22219,6 +22105,12 @@
         "examSlug": "primary-h18-a",
         "examTitle": "平成18年度 第1次検定 問題A",
         "section": "問題-18",
+        "score": 0.75
+      },
+      {
+        "examSlug": "primary-h18-a",
+        "examTitle": "平成18年度 第1次検定 問題A",
+        "section": "問題-36",
         "score": 0.75
       }
     ],
@@ -22528,12 +22420,6 @@
         "score": 1.75
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-12",
-        "score": 1.45
-      },
-      {
         "examSlug": "primary-h24-a",
         "examTitle": "平成24年度 第1次検定 問題A",
         "section": "問題-14",
@@ -22700,9 +22586,15 @@
         "score": 1.75
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-3",
+        "examSlug": "primary-r02-a",
+        "examTitle": "令和2年度 第1次検定 問題A",
+        "section": "問題-2",
+        "score": 1.75
+      },
+      {
+        "examSlug": "primary-r02-a",
+        "examTitle": "令和2年度 第1次検定 問題A",
+        "section": "問題-26",
         "score": 1.75
       },
       {
@@ -22768,12 +22660,6 @@
       {
         "examSlug": "primary-h30-a",
         "examTitle": "平成30年度 第1次検定 問題A",
-        "section": "問題-2",
-        "score": 1.6
-      },
-      {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-2",
         "score": 1.6
       }
@@ -23126,21 +23012,21 @@
         "score": 0.9
       },
       {
+        "examSlug": "primary-h30-b",
+        "examTitle": "平成30年度 第1次検定 問題B",
+        "section": "問題-28",
+        "score": 0.9
+      },
+      {
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-31",
         "score": 0.9
       },
       {
-        "examSlug": "primary-r02-a",
-        "examTitle": "令和2年度 第1次検定 問題A",
-        "section": "問題-31",
-        "score": 0.9
-      },
-      {
-        "examSlug": "primary-r04-a",
-        "examTitle": "令和4年度 第1次検定 問題A",
-        "section": "問題-31",
+        "examSlug": "primary-r02-b",
+        "examTitle": "令和2年度 第1次検定 問題B",
+        "section": "問題-28",
         "score": 0.9
       }
     ],
@@ -23170,12 +23056,6 @@
         "score": 1.3
       },
       {
-        "examSlug": "primary-r02-a",
-        "examTitle": "令和2年度 第1次検定 問題A",
-        "section": "問題-28",
-        "score": 1.2
-      },
-      {
         "examSlug": "primary-h22-b",
         "examTitle": "平成22年度 第1次検定 問題B",
         "section": "問題-29",
@@ -23196,6 +23076,12 @@
       {
         "examSlug": "primary-h29-a",
         "examTitle": "平成29年度 第1次検定 問題A",
+        "section": "問題-28",
+        "score": 1.05
+      },
+      {
+        "examSlug": "primary-r02-a",
+        "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-28",
         "score": 1.05
       },
@@ -23444,12 +23330,6 @@
         "score": 0.75
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-39",
-        "score": 0.75
-      },
-      {
         "examSlug": "primary-r04-a",
         "examTitle": "令和4年度 第1次検定 問題A",
         "section": "問題-37",
@@ -23495,6 +23375,12 @@
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-38",
+        "score": 0.6
+      },
+      {
+        "examSlug": "primary-r01-a",
+        "examTitle": "令和元年度 第1次検定 問題A",
+        "section": "問題-39",
         "score": 0.6
       },
       {
@@ -24892,12 +24778,6 @@
         "score": 0.75
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-60",
-        "score": 0.75
-      },
-      {
         "examSlug": "primary-r07-a",
         "examTitle": "令和7年度 第1次検定 問題A",
         "section": "問題-65",
@@ -24924,6 +24804,12 @@
       {
         "examSlug": "primary-h30-a",
         "examTitle": "平成30年度 第1次検定 問題A",
+        "section": "問題-60",
+        "score": 0.6
+      },
+      {
+        "examSlug": "primary-r01-a",
+        "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-60",
         "score": 0.6
       },
@@ -25248,12 +25134,6 @@
         "score": 2
       },
       {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-5",
-        "score": 2
-      },
-      {
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-54",
@@ -25292,6 +25172,12 @@
       {
         "examSlug": "primary-r06-b",
         "examTitle": "令和6年度 第1次検定 問題B",
+        "section": "問題-2",
+        "score": 2
+      },
+      {
+        "examSlug": "primary-r07-b",
+        "examTitle": "令和7年度 第1次検定 問題B",
         "section": "問題-2",
         "score": 2
       }
@@ -25584,6 +25470,12 @@
         "score": 0.6
       },
       {
+        "examSlug": "primary-r01-b",
+        "examTitle": "令和元年度 第1次検定 問題B",
+        "section": "問題-5",
+        "score": 0.6
+      },
+      {
         "examSlug": "primary-r02-b",
         "examTitle": "令和2年度 第1次検定 問題B",
         "section": "問題-5",
@@ -25830,12 +25722,6 @@
         "score": 1.9
       },
       {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-13",
-        "score": 1.9
-      },
-      {
         "examSlug": "primary-r02-b",
         "examTitle": "令和2年度 第1次検定 問題B",
         "section": "問題-11",
@@ -25857,6 +25743,12 @@
         "examSlug": "primary-r08-b",
         "examTitle": "令和8年度 第1次検定 問題B",
         "section": "問題-26",
+        "score": 1.9
+      },
+      {
+        "examSlug": "primary-r08-b",
+        "examTitle": "令和8年度 第1次検定 問題B",
+        "section": "問題-27",
         "score": 1.9
       }
     ],
@@ -26272,6 +26164,12 @@
       {
         "examSlug": "primary-r01-b",
         "examTitle": "令和元年度 第1次検定 問題B",
+        "section": "問題-5",
+        "score": 0.6
+      },
+      {
+        "examSlug": "primary-r01-b",
+        "examTitle": "令和元年度 第1次検定 問題B",
         "section": "問題-25",
         "score": 0.6
       },
@@ -26285,12 +26183,6 @@
         "examSlug": "primary-r03-b",
         "examTitle": "令和3年度 第1次検定 問題B",
         "section": "問題-17",
-        "score": 0.6
-      },
-      {
-        "examSlug": "primary-r03-b",
-        "examTitle": "令和3年度 第1次検定 問題B",
-        "section": "問題-25",
         "score": 0.6
       }
     ],
@@ -26466,12 +26358,6 @@
         "score": 0.6
       },
       {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-9",
-        "score": 0.6
-      },
-      {
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-22",
@@ -26525,12 +26411,6 @@
         "examSlug": "primary-h30-b",
         "examTitle": "平成30年度 第1次検定 問題B",
         "section": "問題-11",
-        "score": 1.05
-      },
-      {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-13",
         "score": 1.05
       },
       {
@@ -26602,6 +26482,12 @@
       {
         "examSlug": "primary-r05-b",
         "examTitle": "令和5年度 第1次検定 問題B",
+        "section": "問題-27",
+        "score": 0.75
+      },
+      {
+        "examSlug": "primary-r08-b",
+        "examTitle": "令和8年度 第1次検定 問題B",
         "section": "問題-27",
         "score": 0.75
       }
@@ -26778,12 +26664,6 @@
         "score": 2
       },
       {
-        "examSlug": "primary-r02-a",
-        "examTitle": "令和2年度 第1次検定 問題A",
-        "section": "問題-21",
-        "score": 2
-      },
-      {
         "examSlug": "primary-r02-b",
         "examTitle": "令和2年度 第1次検定 問題B",
         "section": "問題-19",
@@ -26848,6 +26728,12 @@
         "examTitle": "平成29年度 第1次検定 問題B",
         "section": "問題-8",
         "score": 0.75
+      },
+      {
+        "examSlug": "secondary-r04",
+        "examTitle": "令和4年度 第2次検定",
+        "section": "問題-2",
+        "score": 0.6
       }
     ],
     "textbook-machinery-structure": [
@@ -26995,6 +26881,12 @@
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-40",
+        "score": 0.6
+      },
+      {
+        "examSlug": "primary-r02-b",
+        "examTitle": "令和2年度 第1次検定 問題B",
+        "section": "問題-20",
         "score": 0.6
       },
       {
@@ -27434,18 +27326,6 @@
         "score": 1.05
       },
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-4",
-        "score": 1.05
-      },
-      {
-        "examSlug": "primary-r02-b",
-        "examTitle": "令和2年度 第1次検定 問題B",
-        "section": "問題-34",
-        "score": 1.05
-      },
-      {
         "examSlug": "primary-r04-b",
         "examTitle": "令和4年度 第1次検定 問題B",
         "section": "問題-19",
@@ -27466,6 +27346,18 @@
       {
         "examSlug": "primary-h28-b",
         "examTitle": "平成28年度 第1次検定 問題B",
+        "section": "問題-34",
+        "score": 0.9
+      },
+      {
+        "examSlug": "primary-r01-a",
+        "examTitle": "令和元年度 第1次検定 問題A",
+        "section": "問題-4",
+        "score": 0.9
+      },
+      {
+        "examSlug": "primary-r02-b",
+        "examTitle": "令和2年度 第1次検定 問題B",
         "section": "問題-34",
         "score": 0.9
       },
@@ -27506,9 +27398,9 @@
         "score": 0.6
       },
       {
-        "examSlug": "primary-r02-b",
-        "examTitle": "令和2年度 第1次検定 問題B",
-        "section": "問題-5",
+        "examSlug": "primary-r05-b",
+        "examTitle": "令和5年度 第1次検定 問題B",
+        "section": "問題-22",
         "score": 0.6
       }
     ],
@@ -27520,12 +27412,6 @@
         "score": 1.65
       },
       {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-34",
-        "score": 1.2
-      },
-      {
         "examSlug": "primary-h18-b",
         "examTitle": "平成18年度 第1次検定 問題B",
         "section": "問題-34",
@@ -27534,6 +27420,12 @@
       {
         "examSlug": "primary-h30-b",
         "examTitle": "平成30年度 第1次検定 問題B",
+        "section": "問題-34",
+        "score": 1.05
+      },
+      {
+        "examSlug": "primary-r01-b",
+        "examTitle": "令和元年度 第1次検定 問題B",
         "section": "問題-34",
         "score": 1.05
       },
@@ -27804,6 +27696,12 @@
       {
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
+        "section": "問題-43",
+        "score": 0.6
+      },
+      {
+        "examSlug": "primary-r01-a",
+        "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-44",
         "score": 0.6
       },
@@ -27823,12 +27721,6 @@
         "examSlug": "primary-r06-a",
         "examTitle": "令和6年度 第1次検定 問題A",
         "section": "問題-49",
-        "score": 0.6
-      },
-      {
-        "examSlug": "primary-r08-b",
-        "examTitle": "令和8年度 第1次検定 問題B",
-        "section": "問題-35",
         "score": 0.6
       }
     ],
@@ -27897,12 +27789,6 @@
         "examSlug": "primary-r01-a",
         "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-47",
-        "score": 0.6
-      },
-      {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-48",
         "score": 0.6
       },
       {
@@ -28754,12 +28640,6 @@
         "score": 0.6
       },
       {
-        "examSlug": "primary-r02-a",
-        "examTitle": "令和2年度 第1次検定 問題A",
-        "section": "問題-31",
-        "score": 0.6
-      },
-      {
         "examSlug": "primary-r05-b",
         "examTitle": "令和5年度 第1次検定 問題B",
         "section": "問題-4",
@@ -28856,14 +28736,14 @@
     ],
     "textbook-cut-slope-protection": [
       {
-        "examSlug": "primary-r01-a",
-        "examTitle": "令和元年度 第1次検定 問題A",
-        "section": "問題-26",
-        "score": 0.75
-      },
-      {
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
+        "section": "問題-26",
+        "score": 0.9
+      },
+      {
+        "examSlug": "primary-r01-a",
+        "examTitle": "令和元年度 第1次検定 問題A",
         "section": "問題-26",
         "score": 0.75
       },
@@ -29790,44 +29670,6 @@
         "score": 1.6
       }
     ],
-    "guide-last-minute-2026": [
-      {
-        "examSlug": "primary-r07-b",
-        "examTitle": "令和7年度 第1次検定 問題B",
-        "section": "問題-35",
-        "score": 1.05
-      },
-      {
-        "examSlug": "primary-r08-b",
-        "examTitle": "令和8年度 第1次検定 問題B",
-        "section": "問題-35",
-        "score": 0.9
-      },
-      {
-        "examSlug": "secondary-r06",
-        "examTitle": "令和6年度 2次試験（第二次検定）解答例",
-        "section": "問題-1",
-        "score": 0.9
-      },
-      {
-        "examSlug": "primary-r01-b",
-        "examTitle": "令和元年度 第1次検定 問題B",
-        "section": "問題-5",
-        "score": 0.6
-      },
-      {
-        "examSlug": "secondary-r07",
-        "examTitle": "令和7年度 第2次検定",
-        "section": "問題-1",
-        "score": 0.6
-      },
-      {
-        "examSlug": "secondary-r08",
-        "examTitle": "令和8年度 第2次検定",
-        "section": "問題-1",
-        "score": 0.6
-      }
-    ],
     "textbook-sabo-landslide": [
       {
         "examSlug": "primary-r02-a",
@@ -29932,6 +29774,38 @@
         "score": 0.6
       }
     ],
+    "guide-last-minute-2026": [
+      {
+        "examSlug": "primary-r07-b",
+        "examTitle": "令和7年度 第1次検定 問題B",
+        "section": "問題-35",
+        "score": 1.05
+      },
+      {
+        "examSlug": "primary-r08-b",
+        "examTitle": "令和8年度 第1次検定 問題B",
+        "section": "問題-35",
+        "score": 0.9
+      },
+      {
+        "examSlug": "secondary-r06",
+        "examTitle": "令和6年度 2次試験（第二次検定）解答例",
+        "section": "問題-1",
+        "score": 0.9
+      },
+      {
+        "examSlug": "secondary-r07",
+        "examTitle": "令和7年度 第2次検定",
+        "section": "問題-1",
+        "score": 0.6
+      },
+      {
+        "examSlug": "secondary-r08",
+        "examTitle": "令和8年度 第2次検定",
+        "section": "問題-1",
+        "score": 0.6
+      }
+    ],
     "guide-strategy": [
       {
         "examSlug": "primary-r08-b",
@@ -29982,8 +29856,8 @@
   "meta": {
     "textbookCount": 133,
     "examCount": 53,
-    "questionsWithMatches": 1423,
-    "totalMatches": 3671,
+    "questionsWithMatches": 1422,
+    "totalMatches": 3651,
     "threshold": 0.45
   }
 }

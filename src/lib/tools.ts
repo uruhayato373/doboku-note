@@ -108,6 +108,9 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'civil-practice-keishin-bidder-qualification': ['keishin-gijutsusha-score'],
   'civil-practice-eigyosho-gijutsusha-shikaku': ['keishin-gijutsusha-score'],
   'civil-construction-1-guide-market-value': ['keishin-gijutsusha-score'],
+  // 2026-12-22: 勉強法を読み終えた人を、記事末の教材の案内の前に無料の過去問演習へ（DN-1512）
+  'civil-construction-1-guide-study-plan': ['kakomon-quiz'],
+  'civil-construction-1-guide-study-method': ['kakomon-quiz'],
   'civil-construction-1-textbook-concrete-mix-design': ['water-content'],
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
   'concrete-engineer-textbook-mix-design': ['water-content'],
