@@ -21233,6 +21233,41 @@
         "待ち": "承認",
         "再開": "note の公開と価格 1,480 円の承認。公開の前に令和9年度の受験申込み案内で様式と字数を照合（確認 2027-02-01）"
       }
+    },
+    {
+      "id": "DN-1405",
+      "at": "2026-12-22",
+      "task": "無料模試とサービス紹介の動画パックを 3 本作る（同じ形式の無料版→有料版、申し込み方の実演）",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "3本とも制作済みで在庫（内容の採点・画像の監査・画面の確認・音声の照合・関門に合格）。c1-tensaku-nagare・c1-niji-muryo-moshi・c2-niji-muryo-moshi。残りは公開の承認と予約（video-factory schedule）",
+      "verification": null,
+      "commit": "ba272b2d887e",
+      "changes": {
+        "待ち": "承認",
+        "再開": "動画3本の公開の承認。無料模試2本は、案内する有料模試が令和9年度版に変わってから出す（確認 2027-04-01）"
+      }
+    },
+    {
+      "id": "DN-0600",
+      "at": "2026-12-22",
+      "task": "過去問記事から一問一答（読み上げ）を作る生成器と quiz 形式のレンダーを作り、1級一次の 1 分野 20 問を試作する",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-10-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "ba272b2d887e",
+      "changes": {
+        "時期": "2026-12"
+      }
     }
   ]
 }
