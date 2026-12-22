@@ -28,10 +28,10 @@ test('価格・ロイヤリティの不一致や読めないときは押さな�
   assert.match(publishPreflightIssue({ url: PRICING, price: '' }, { expectPrice: undefined }), /期待する価格が無い/)
 })
 
-test('原稿差し替え・表紙差し替え・--publish-only の出版は、どれも content を経由する共通の手順を通る', () => {
+test('原稿・表紙・内容紹介の差し替えと --publish-only の出版は、どれも content を経由する共通の手順を通る', () => {
   const src = readFileSync(join(REPO_ROOT, 'scripts/kindle/kdp-publish.mjs'), 'utf8')
   const calls = src.match(/await republishFromContent\(/g) || []
-  assert.equal(calls.length, 3, 'cover・update・pub の 3 か所から呼ぶ')
+  assert.equal(calls.length, 4, 'desc・cover・update・pub の 4 か所から呼ぶ')
   const publishOnly = src.slice(src.indexOf('if (MODE_PUBLISH_ONLY) {'), src.indexOf('新規提出フロー'))
   assert.ok(publishOnly.includes('republishFromContent'), '--publish-only が共通の手順を呼ぶ')
   assert.ok(!/\/pricing`/.test(publishOnly), '--publish-only が価格ページへ直行しない')

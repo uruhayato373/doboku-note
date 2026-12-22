@@ -24,6 +24,8 @@
  *                                                             # 下書き保存済みの本を出版。content で「回答が正しいことを確認」を付け直してから価格ページへ
  *   node scripts/kindle/kdp-publish.mjs --id <id> --update-cover [--cover <jpg>] [--commit [--commit-publish]]
  *                                                             # LIVE本の表紙だけを差し替え(既定 scripts/kindle-dist/<id>.jpg・--commit-publish で再出版)
+ *   node scripts/kindle/kdp-publish.mjs --id <id> --update-description [--commit [--commit-publish]]
+ *                                                             # LIVE本の内容紹介だけを kdp-memo の liveDescription(無ければ description)へ差し替え(既定は現在の文との差の表示のみ)
  *   node scripts/kindle/kdp-publish.mjs --list-drafts               # 本棚を .tmp へダンプ(読み取り)。下書き表示を削除候補と保護(catalog の出版停止・ASIN あり)に分けて出す
  *   node scripts/kindle/kdp-publish.mjs --delete-drafts <ASIN,...>   # 下書きのみ削除(1件ずつ・下書きassert)。catalog の出版停止・ASIN ありの本は除外して出力(catalog を読めなければ止める)
  *   node scripts/kindle/kdp-publish.mjs --dump --asin <ASIN> --page <details|content|pricing>  # UI変更時の較正
@@ -44,7 +46,7 @@ import { fileSha256, recordUploaded } from '../lib/kindle-uploaded.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { selectShelfRow } from '../lib/kdp-shelf-match.mjs';
-import { resolveBook, validateBook, getDefaults, hasSpec, partitionDraftDeletion, publishPreflightIssue } from '../lib/kdp-common.mjs';
+import { resolveBook, validateBook, getDefaults, hasSpec, partitionDraftDeletion, publishPreflightIssue, descriptionToHtml, descriptionLines } from '../lib/kdp-common.mjs';
 import { resolveProfileDir } from '../lib/playwright-auth-profile.mjs';
 import { leanContextOptions } from '../lib/playwright-launch.mjs';
 import { jstClock, todayJst } from '../lib/jst-date.mjs';
@@ -77,6 +79,7 @@ const MODE_PUBLISH_ONLY = argv.includes('--publish-only');
 const MODE_SET_PRICE = argv.includes('--set-price');
 const MODE_UPDATE_MANUSCRIPT = argv.includes('--update-manuscript');
 const MODE_UPDATE_COVER = argv.includes('--update-cover');
+const MODE_UPDATE_DESC = argv.includes('--update-description');
 const COMMIT = argv.includes('--commit');
 const BOOKLESS = MODE_SYNC || MODE_SELECT || MODE_SELECT_OFF || MODE_LIST || MODE_DELETE;
 if (!ID && !BOOKLESS) { console.error('--id <book id> required（または --sync-status / --select-status / --select-renewal-off / --list-drafts / --delete-drafts）'); process.exit(1); }
@@ -97,7 +100,7 @@ if (ID && (MODE_SET_PRICE || MODE_UPDATE_COVER) && !hasSpec(ID)) {
   if (errs.length && !(MODE_DUMP || MODE_DIAG_CAT)) { console.error('ABORT: メタデータ検証エラー:\n  - ' + errs.join('\n  - ')); process.exit(1); }
   book.epub = join(homedir(), 'Downloads', `kindle-${ID}.epub`);
   book.cover = join(homedir(), 'Downloads', `kindle-cover-${ID}.jpg`);
-  if (!MODE_DUMP && !MODE_DIAG_CAT && !MODE_PUBLISH_ONLY && !MODE_SET_PRICE && !MODE_UPDATE_COVER) {
+  if (!MODE_DUMP && !MODE_DIAG_CAT && !MODE_PUBLISH_ONLY && !MODE_SET_PRICE && !MODE_UPDATE_COVER && !MODE_UPDATE_DESC) {
     const requiredFiles = MODE_UPDATE_MANUSCRIPT ? [['EPUB', book.epub]] : [['EPUB', book.epub], ['表紙', book.cover]];
     for (const [label, f] of requiredFiles) {
       if (!existsSync(f)) { console.error(`ABORT: ${label} が無い: ${f}\n（先に npm run sync-kindle-dist -- --downloads ${ID} で配置）`); process.exit(1); }
@@ -348,10 +351,10 @@ try {
     }
   }
 
-  // ═══ MODE: --update-manuscript / --update-cover（LIVE本の原稿 or 表紙だけを安全に差し替え）════
-  // 詳細・価格・KDP Select には触れない。タイトル・ASIN・販売状態を本棚と
-  // コンテンツページの両方で照合し、既存 LIVE 本以外は fail-closed で停止する（両モード共通）。
-  if (MODE_UPDATE_MANUSCRIPT || MODE_UPDATE_COVER) {
+  // ═══ MODE: --update-manuscript / --update-cover / --update-description（LIVE本の原稿・表紙・内容紹介の 1 つだけを安全に差し替え）════
+  // 選んだ 1 つのほか（詳細のほかの欄・価格・KDP Select）には触れない。タイトル・ASIN・販売状態を本棚と
+  // コンテンツページの両方で照合し、既存 LIVE 本以外は fail-closed で停止する（3 モード共通）。
+  if (MODE_UPDATE_MANUSCRIPT || MODE_UPDATE_COVER || MODE_UPDATE_DESC) {
     const catalog = readCatalog();
     const catalogBook = catalog?.books?.find((b) => b.id === ID);
     if (!catalogBook?.asin || catalogBook.status !== 'live') {
@@ -423,6 +426,62 @@ try {
     if (body.includes('ASIN:') && !body.includes(catalogBook.asin)) {
       console.error(`ABORT: コンテンツページの ASIN が catalog と不一致（期待 ${catalogBook.asin}）`);
       await ctx.close(); process.exit(2);
+    }
+
+    if (MODE_UPDATE_DESC) {
+      const next = book.liveDescription || book.description;
+      const detailsUrl = contentUrl.replace(/\/content$/, '/details');
+      // 内容紹介と、触らないほかの欄（保存で変わっていないことを確かめる）を読む
+      const readDetails = async () => {
+        if (!(await gotoTitleSetup(page, detailsUrl))) return null;
+        await page.waitForSelector('#data-title', { state: 'attached', timeout: 30000 });
+        await page.waitForFunction(() => Object.values(window.CKEDITOR?.instances || {})[0]?.status === 'ready', null, { timeout: 30000 }).catch(() => {});
+        return page.evaluate(() => {
+          const editors = Object.values(window.CKEDITOR?.instances || {});
+          const others = {};
+          for (const el of document.querySelectorAll('input[id^="data-"]:not([type=hidden]), select[id^="data-"]')) {
+            others[el.id] = ['checkbox', 'radio'].includes(el.type) ? el.checked : el.value;
+          }
+          return { html: editors.length === 1 && editors[0].status === 'ready' ? editors[0].getData() : null, title: document.querySelector('#data-title')?.value || '', others };
+        });
+      };
+      const stop = async (msg, code) => { console.error(`ABORT: ${msg}`); await shot(page, 'desc-fail'); await ctx.close(); process.exit(code); };
+      const before = await readDetails();
+      if (!before) await stop('詳細ページの再認証が完了しなかった', 2);
+      // 販売中の本は書名の欄が編集できず、入力欄でないことがある。書名はコンテンツページで照合済み
+      if (before.title && before.title !== book.title) await stop(`詳細ページのタイトル不一致（${before.title}）`, 2);
+      if (!before.html) await stop('いまの内容紹介を読めない（編集欄が 1 つに決まらないか空）', 3);
+      const now = descriptionLines(before.html);
+      const want = descriptionLines(descriptionToHtml(next));
+      console.log(`[desc] 本棚照合 OK: ${ID} / ${catalogBook.asin} / titleId=${titleId} / 文の元=${book.liveDescription ? 'liveDescription' : 'description'}`);
+      for (const l of now.filter((x) => !want.includes(x))) console.log(`  - ${l}`);
+      for (const l of want.filter((x) => !now.includes(x))) console.log(`  + ${l}`);
+      const same = now.join('\n') === want.join('\n');
+      if (same) console.log('[desc] 内容紹介は既に同じ文（編集欄。販売ページへの反映は別）');
+      if (same || !COMMIT) {
+        if (!same) console.log(`[desc] dry-run 完了（いま ${now.length} 行 → ${want.length} 行。--commit で下書き保存、--commit-publish を足すと再出版まで）`);
+        await shot(page, 'desc-dry-run');
+        // 下書き保存だけ済んだ本は、同じコマンドで再出版へ進める
+        if (!(same && COMMIT && COMMIT_PUBLISH)) { await ctx.close(); process.exit(0); }
+      } else {
+        await page.evaluate((h) => { const e = Object.values(window.CKEDITOR.instances)[0]; e.setData(h); e.updateElement(); e.fire('change'); }, descriptionToHtml(next));
+        await sleep(1500);
+        await page.locator('#save-announce').click({ timeout: 10000 });
+        let saved = false;
+        for (let t = 0; t < 12 && !saved; t++) { await sleep(2500); saved = /正常に保存しました/.test(await page.evaluate(() => document.body.innerText || '').catch(() => '')); }
+        if (!saved) await stop('「正常に保存しました」を確認できない', 4);
+        const after = await readDetails();
+        if (!after?.html || descriptionLines(after.html).join('\n') !== want.join('\n')) await stop('保存後の読み直しで、内容紹介が新しい文と一致しない', 4);
+        const moved = [...new Set([...Object.keys(before.others), ...Object.keys(after.others)])].filter((k) => before.others[k] !== after.others[k]);
+        if (moved.length) await stop(`内容紹介のほかの欄が変わった: ${moved.join(', ')}（下書き保存済み・出版はしない）`, 4);
+        await shot(page, 'desc-verified');
+        console.log(`[desc] 下書き保存・読み直しで一致（${want.length} 行・ほかの ${Object.keys(before.others).length} 欄は変化なし）`);
+      }
+      if (!COMMIT_PUBLISH) { console.log('[done] 販売ページへ出すには --commit --commit-publish で再出版する'); await ctx.close(); process.exit(0); }
+      const pub = await republishFromContent(page, contentUrl, { expectPrice: catalogBook.priceJpy, tag: 'desc' });
+      if (!pub.ok) { console.error(`${pub.code === 4 ? 'FAIL' : 'ABORT'}: ${pub.reason}（内容紹介は下書き保存済み）`); await ctx.close(); process.exit(pub.code); }
+      console.log(`[done] 内容紹介を差し替えて再出版: ${ID} / ${catalogBook.asin}（レビューへ・反映まで最大 72h） URL=${pub.url}`);
+      await ctx.close(); process.exit(0);
     }
 
     if (MODE_UPDATE_COVER) {
@@ -1115,7 +1174,7 @@ try {
   await fillId('data-primary-author-pronunciation', book.authorKana);
   await fillId('data-primary-author-name-romanized', book.authorRomaji);
   try {
-    const descHtml = book.description.split(/\n{2,}/).map((p) => '<p>' + p.replace(/\n/g, '<br>') + '</p>').join('');
+    const descHtml = descriptionToHtml(book.description);
     const ok = await page.evaluate((h) => { try { const k = Object.keys(window.CKEDITOR?.instances || {})[0]; if (k) { window.CKEDITOR.instances[k].setData(h); return true; } } catch {} return false; }, descHtml);
     console.log('[fill] 説明文 CKEditor ' + (ok ? 'OK' : 'WARN(手入力要)'));
   } catch (e) { console.log('[fill] 説明文 WARN: ' + e.message.split('\n')[0]); }
