@@ -45,6 +45,7 @@ import { join, dirname, basename, resolve, relative, sep } from 'node:path';
 import { recordPublishedHash, recordPublishedTagHash, recordPublishedMetaHash, recordPublishedAssetHash, recordPublishedTitleHash } from '../lib/note-republish-hash.mjs';
 import { cardifyBareUrls, repairUrlHeadings, listUrlHeadingsInEditor } from '../lib/note-cardify.mjs';
 import { extractBodyImages, insertImagesAtPlaceholders } from '../lib/note-images.mjs';
+import { insertTocBlock } from '../lib/note-toc.mjs';
 import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues } from '../lib/note-live-check.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
@@ -283,99 +284,10 @@ try {
     } catch (e) { console.log('[6.4] 画像挿入 skip:', e.message.split('\n')[0]); imgFailed = [{ reason: e.message.split('\n')[0] }]; }
   }
 
-  // 6.5 目次ブロック挿入（H2>=3・最初のh2直前）。note ネイティブ目次（button#toc-setting）。
-  //     手順: 最初の h2 に caret→Enter→ArrowUp で直前に空段落を作る→ caret に最も近い「+」メニュー
-  //     （aria-label=メニューを開く）→ 目次ボタン（#toc-setting）クリック。body 先頭に入れると導入段落を
-  //     分断する（見出し→目次→本文リスト）ため h2 直前にする（2026-07-04 是正・editor-operations.md Phase 4.5）。
-  //     検証は screenshot(.tmp/np-toc.png)＋目次<最初のh2 の DOM チェック。
-  //     導入直後（最初のh2直前＝有料ラインより上）に入るため、無料プレビューで収録構成が見える。
-  if (wantToc) {
-    try {
-      // 目次は「最初の h2 の直前」に入れる（導入の後・最初の内容見出しの前）。body 先頭に置くと
-      // 導入段落の途中に割り込み、見出し→目次→本文リストと導入を分断する（2026-07-04 是正）。
-      await page.click('[contenteditable=true]'); await sleep(400);
-      const caretOk = await page.evaluate(() => {
-        const ed = document.querySelector('[contenteditable=true]'); ed.focus();
-        const h = ed.querySelector('h2'); if (!h) return false;
-        h.scrollIntoView({ block: 'center' });
-        const r = document.createRange(); r.selectNodeContents(h); r.collapse(true);
-        const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-        return true;
-      });
-      await sleep(400);
-      await page.keyboard.press('Enter'); await sleep(500);
-      await page.keyboard.press('ArrowUp'); await sleep(1000);
-      let inserted = false;
-      const box = await page.evaluate(() => {
-        const sel = window.getSelection(); const cy = (sel.rangeCount ? sel.getRangeAt(0).getBoundingClientRect().top : 0) || 0;
-        const b = Array.from(document.querySelectorAll('[aria-label="メニューを開く"]'));
-        if (!b.length) return null;
-        b.sort((p, q) => Math.abs(p.getBoundingClientRect().top - cy) - Math.abs(q.getBoundingClientRect().top - cy));
-        const rr = b[0].getBoundingClientRect(); return { x: rr.left + rr.width / 2, y: rr.top + rr.height / 2 };
-      });
-      if (caretOk && box) {
-        await page.mouse.click(box.x, box.y); await sleep(1800);
-        const toc = page.locator('#toc-setting');
-        if (await toc.count()) {
-          await toc.first().scrollIntoViewIfNeeded();
-          await toc.first().click({ timeout: 15000, force: true });
-          await sleep(2000);
-          inserted = true;
-        }
-        else console.log('[6.5] 目次ボタン(#toc-setting) 未検出 → menu 内容を screenshot');
-      } else console.log('[6.5] h2/+メニュー 未検出（TOC skip）');
-      const tocGuess = await page.evaluate(() => {
-        const ed = document.querySelector('[contenteditable=true]'); if (!ed) return false;
-        return !!ed.querySelector('[data-name=index],[data-index],.note-common-styles__textnote-index') ||
-          /目次/.test((ed.innerText || '').split('\n').slice(0, 4).join('\n'));
-      });
-      // 自己検証: 目次ノードが最初の h2 より前にあるか（body 先頭に入って導入を分断する再発の検出）。
-      const verifyToc = () => page.evaluate(() => {
-        const ed = document.querySelector('[contenteditable=true]'); if (!ed) return { ok: null, reason: 'no editor' };
-        const kids = Array.from(ed.querySelectorAll('*'));
-        const isToc = (el) => /table-of-contents/i.test(el.tagName) || el.getAttribute?.('data-name') === 'index' || /(^|\s)toc(\s|$)/i.test(el.className || '');
-        const tocIdx = kids.findIndex(isToc);
-        const h2Idx = kids.findIndex((el) => el.tagName === 'H2');
-        if (tocIdx < 0) return { ok: null, reason: 'toc node 未検出（検証保留・screenshot 参照）' };
-        if (h2Idx < 0) return { ok: null, reason: 'h2 未検出' };
-        return { ok: tocIdx < h2Idx, tocIdx, h2Idx };
-      });
-      let chk = await verifyToc();
-      if (chk.ok === false) {
-        // 誤配置分を除去して最初の h2 直前へ 1 回だけ入れ直す（WARN 埋没による再発の防止）。
-        console.log(`[6.5] ⚠ 目次が最初のh2より後（tocIdx=${chk.tocIdx} h2Idx=${chk.h2Idx}）→ 除去して再挿入`);
-        await page.evaluate(() => {
-          const ed = document.querySelector('[contenteditable=true]'); if (!ed) return;
-          const isToc = (el) => /table-of-contents/i.test(el.tagName) || el.getAttribute?.('data-name') === 'index' || /(^|\s)toc(\s|$)/i.test(el.className || '');
-          ed.querySelectorAll('*').forEach((el) => { if (isToc(el)) el.remove(); });
-        });
-        await sleep(600);
-        const caret2 = await page.evaluate(() => {
-          const ed = document.querySelector('[contenteditable=true]'); ed.focus();
-          const h = ed.querySelector('h2'); if (!h) return false;
-          h.scrollIntoView({ block: 'center' });
-          const r = document.createRange(); r.selectNodeContents(h); r.collapse(true);
-          const s = window.getSelection(); s.removeAllRanges(); s.addRange(r); return true;
-        });
-        if (caret2) {
-          await sleep(300); await page.keyboard.press('Enter'); await sleep(500); await page.keyboard.press('ArrowUp'); await sleep(900);
-          const box2 = await page.evaluate(() => {
-            const sel = window.getSelection(); const cy = (sel.rangeCount ? sel.getRangeAt(0).getBoundingClientRect().top : 0) || 0;
-            const b = Array.from(document.querySelectorAll('[aria-label="メニューを開く"]'));
-            if (!b.length) return null;
-            b.sort((p, q) => Math.abs(p.getBoundingClientRect().top - cy) - Math.abs(q.getBoundingClientRect().top - cy));
-            const rr = b[0].getBoundingClientRect(); return { x: rr.left + rr.width / 2, y: rr.top + rr.height / 2 };
-          });
-          if (box2) { await page.mouse.click(box2.x, box2.y); await sleep(1800); const toc2 = page.locator('#toc-setting'); if (await toc2.count()) { await toc2.first().click({ timeout: 8000 }); await sleep(2000); } }
-          chk = await verifyToc();
-        }
-      }
-      await page.screenshot({ path: join(ROOT, '.tmp/np-toc.png') });
-      if (chk.ok === true) console.log(`[6.5] TOC insert OK（目次 < 最初のh2・attempted=${inserted} guess=${tocGuess}）`);
-      else if (chk.ok === false) console.error(`[6.5] ⚠ 再挿入後も目次が最初のh2より後（tocIdx=${chk.tocIdx} h2Idx=${chk.h2Idx}）→ .tmp/np-toc.png を目視し手動で最初のh2直前へ移動すること`);
-      else console.log(`[6.5] TOC 位置検証 保留: ${chk.reason}（.tmp/np-toc.png で目視）`);
-    } catch (e) { console.log('[6.5] toc skip:', e.message.split('\n')[0]); }
-  }
+  // 6.5 目次ブロック挿入（H2>=3・最初のh2直前＝導入のあと、有料ラインより上。共有実装 lib/note-toc.mjs）。
+  //     入らなければ公開ゲート [12] で下書き退避（2026-12-22 に 6 本を目次なしで公開した）。
+  const tocStatus = wantToc ? await insertTocBlock(page, { tag: '[6.5]', screenshot: join(ROOT, '.tmp/np-toc.png') }) : 'ok';
+  if (tocStatus !== 'ok') process.exitCode = 3;
 
   // 7. 下書き保存（中間保存）
   const draftBtn = page.getByRole('button', { name: '下書き保存' });
@@ -387,7 +299,7 @@ try {
 
   // 8. 公開フロー: 公開に進む
   const next = page.getByRole('button', { name: '公開に進む' });
-  if (!(await next.count())) { console.log('WARN: 公開に進む 未検出 → 下書きで終了'); await page.screenshot({ path: join(ROOT, '.tmp/np-draft.png') }); await ctx.close(); process.exit(0); }
+  if (!(await next.count())) { console.log('WARN: 公開に進む 未検出 → 下書きで終了'); await page.screenshot({ path: join(ROOT, '.tmp/np-draft.png') }); await ctx.close(); process.exit(); }
   await next.first().click(); await sleep(3500);
 
   // 9. 有料 + 価格
@@ -637,6 +549,8 @@ try {
     // 本文画像トークン残存/挿入失敗 → 公開せず下書き退避（トークン露出・図欠落を本番に出さない）
     await saveDraftExit(`★中断: 本文画像が未完（leftover=${imgLeftover.length} failed=${imgFailed.length}）→ 公開しない★`);
     process.exitCode = 3;
+  } else if (COMMIT && tocStatus !== 'ok') {
+    await saveDraftExit(`★中断: 目次を入れられない（${tocStatus}）→ 公開しない（目次なしで出すなら --no-toc）★`);
   } else if (COMMIT && boundaryOk && membershipOk && sched) {
     // --- 予約投稿フロー（--schedule 指定時）---
     // 実機検証済み（2026-08-27）: 日時設定は 10.5 の公開設定パネル内で行う（10.5S ブロック・
