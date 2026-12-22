@@ -160,6 +160,7 @@ export default function StructuredData({ type, docMeta }: StructuredDataProps) {
             publisher: {
               "@type": "Organization",
               name: "doboku-note",
+              logo: { "@type": "ImageObject", url: `${baseUrl}/logo.png`, width: 1254, height: 1254 },
             },
             datePublished: docPublishedAt(docMeta),
             dateModified: docLatestAt(docMeta),
