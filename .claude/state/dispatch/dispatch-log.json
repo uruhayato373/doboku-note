@@ -20398,6 +20398,41 @@
       "commit": "1619b18af06b",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1517",
+      "at": "2026-12-22",
+      "task": "表示監査 2026-12-21 で未確認の 4 項目を確かめる（小型サムネの形式・ヒーロー暗色・状態別の色・実機と200%）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-21",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒し",
+      "verification": null,
+      "commit": "4dd02530048b",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1517",
+      "at": "2026-12-22",
+      "task": "表示監査 2026-12-21 で未確認の 4 項目を確かめる（小型サムネの形式・ヒーロー暗色・状態別の色・実機と200%）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-21",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "実機の確認だけが残る。Xcode が無く手元では代われない",
+      "verification": null,
+      "commit": "4dd02530048b",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "iPhone と Android の実機でトップ・資格一覧・検索・1級土木の資格トップを見て崩れの有無が分かったとき（確認 2027-01-15）"
+      }
     }
   ]
 }
