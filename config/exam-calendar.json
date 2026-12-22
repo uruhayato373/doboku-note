@@ -17,7 +17,7 @@
       "events": {
         "first": {
           "label": "第一次検定",
-          "date": "2026-07-05",
+          "date": "2027-07-04",
           "kind": "exam"
         },
         "second": {
@@ -27,7 +27,7 @@
         },
         "firstResult": {
           "label": "第一次検定 合格発表",
-          "date": "2026-08-13",
+          "date": "2027-08-12",
           "kind": "result"
         },
         "secondResult": {
@@ -37,21 +37,21 @@
         },
         "applicationOpen": {
           "label": "受検申込受付 開始（インターネット）",
-          "date": "2026-03-23",
+          "date": "2027-03-23",
           "kind": "application"
         },
         "applicationDeadline": {
           "label": "受検申込受付 締切（インターネット）",
-          "date": "2026-04-06",
+          "date": "2027-04-06",
           "kind": "application"
         }
       },
       "verification": {
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-22",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [
-          "2026-12-18 に公式ページで令和9年度の日程を確認済み（申込 2027-03-23〜04-06・一次 2027-07-04・二次 2027-10-03・合格発表 一次 2027-08-12／二次 2028-01-07）。events へは、サイトの CTA 切替（二次の翌日で一次向けへ戻す）が試験前の表示へ戻るため未登録"
+          "2026-12-22 に公式ページで令和9年度の日程を確認し、第一次と申込を events へ入れた。第二次（2027-10-03・合格発表 2028-01-07）は、サイトの CTA 切替が events.second の日付を見て試験前の表示へ戻るため、令和8年度の第二次の合格発表（2027-01-08）の後に入れる"
         ],
         "notPublished": []
       }
@@ -63,7 +63,7 @@
       "events": {
         "firstEarly": {
           "label": "第一次検定（前期）",
-          "date": "2026-06-07",
+          "date": "2027-06-06",
           "kind": "exam"
         },
         "firstLate": {
@@ -78,7 +78,7 @@
         },
         "firstEarlyResult": {
           "label": "第一次検定（前期） 合格発表",
-          "date": "2026-07-07",
+          "date": "2027-07-06",
           "kind": "result"
         },
         "firstLateResult": {
@@ -93,12 +93,12 @@
         },
         "firstEarlyApplicationOpen": {
           "label": "第一次検定（前期） 申込受付 開始",
-          "date": "2026-03-04",
+          "date": "2027-03-03",
           "kind": "application"
         },
         "firstEarlyApplicationDeadline": {
           "label": "第一次検定（前期） 申込受付 締切",
-          "date": "2026-03-18",
+          "date": "2027-03-17",
           "kind": "application"
         },
         "firstLateApplicationOpen": {
@@ -113,11 +113,11 @@
         }
       },
       "verification": {
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-22",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [
-          "2026-12-18 に公式ページで令和9年度の日程を確認済み（一次前期 2027-06-06・後期と二次 2027-10-24・合格発表 前期 2027-07-06／後期 2027-12-02／二次 2028-02-02。events へは、サイトの CTA 切替が試験前の表示へ戻るため未登録"
+          "2026-12-22 に公式ページで令和9年度の日程を確認し、第一次（前期）と申込を events へ入れた。後期と第二次（2027-10-24・合格発表 後期 2027-12-02／二次 2028-02-02・申込 2027-07-07〜07-21）は、サイトの CTA 切替が events.second の日付を見て試験前の表示へ戻るため、令和8年度の第二次の合格発表（2027-02-03）の後に入れる"
         ],
         "notPublished": []
       }
@@ -1817,7 +1817,9 @@
         "checkedAt": "2026-11-25",
         "checkedBy": "agent",
         "unresolved": [],
-        "pending": ["令和9年度（2027年）の日程（令和8年度の案内のみ公表）"],
+        "pending": [
+          "令和9年度（2027年）の日程（令和8年度の案内のみ公表）"
+        ],
         "notPublished": []
       }
     },

@@ -20466,6 +20466,23 @@
       "commit": "1353774b1207",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1217",
+      "at": "2026-12-22",
+      "task": "画面判定（standards-visual-review）が、表を組み直した文書で原本のページ画像を作業票に付けられない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "1d82c42a160a",
+      "changes": {
+        "時期": "2026-12"
+      }
     }
   ]
 }
