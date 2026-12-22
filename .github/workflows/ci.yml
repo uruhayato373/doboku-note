@@ -55,8 +55,12 @@ jobs:
       - name: Install English OCR for teacher helmets
         run: |
           if ! tesseract --list-langs 2>/dev/null | grep -qx eng; then
-            sudo apt-get update -qq
-            sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng
+            # apt の配信元の一時的な失敗で 1 回落ちると、次の push まで develop が赤いままになる（2026-12-21 に 14 時間半）
+            for attempt in 1 2 3; do
+              sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng && break
+              [ "$attempt" = 3 ] && exit 1
+              sleep $((attempt * 15))
+            done
           fi
 
       # 依存の既知脆弱性（high 以上）を job summary に出すだけで、red にはしない（DN-0242）。

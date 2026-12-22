@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-tensaku-nagare",
+  "exam": "civil-construction-1",
+  "title": "1級・2級土木 経験記述の診断と添削｜返るものと申し込み方",
+  "audience": "1級・2級土木施工管理技士の第二次検定で、経験記述の下書きを書いた受検者",
+  "pain": "下書きは書いたが、頼むと何が返ってくるのか分からず、申し込みをためらっている",
+  "promise": "診断と月額添削の違い、架空の下書きでの返却の見本、頼む前の確認3つ、申し込み方が分かる",
+  "intent": "diagnosis",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "config/coconala-listings.json"
+    },
+    {
+      "type": "site",
+      "path": "config/products.json"
+    },
+    {
+      "type": "site",
+      "path": "src/config/author.ts"
+    }
+  ],
+  "primaryCta": {
+    "kind": "coconala-service",
+    "targetId": "coconala-shindan",
+    "campaign": "c1-tensaku-nagare"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

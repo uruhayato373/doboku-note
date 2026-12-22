@@ -357,7 +357,9 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
   const credit = voicevoxCredit(artifact.rendered.speaker);
   const exam = examMeta(manifest.exam);
   const link = cta(manifest);
-  const title = `【${exam.label}】${manifest.title}`;
+  // 制作見出しが資格名で始まるときは落とす（【1級土木】1級土木 第一次検定 と重なるため）
+  const heading = manifest.title.startsWith(`${exam.label} `) ? manifest.title.slice(exam.label.length + 1) : manifest.title;
+  const title = `【${exam.label}】${heading}`;
   if (title.length > 100) throw new Error(`${manifest.packId}: YouTube title が100字超`);
   const description = buildYoutubeFunnelDescription({
     intro: `${manifest.audience}向けに、「${manifest.title}」を解説します。`,

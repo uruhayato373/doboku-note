@@ -1003,6 +1003,7 @@
     },
     "tohoku/reference": {
       "_comment": "東北地方整備局 参考資料（874p）。土木工事書類作成マニュアル（案）（第1〜12編・資料編）・様式集と、要綱・要領 3〜34 項を綴じる。編の中扉・白紙・目次は中扉（front）。要綱の項目は総目次の番号を item に持つ（editionCanonical）。 章の始まりは設定の目次（outline）。2026-10-19 に Workflow（Writer→QA）が版面を実測し、親が解析で rejects・review・行の割り当て漏れ 0 を確かめた。項番号は様式・一覧の連番と混ざるので連番を見ない（clauseSequence: sparse）。 要綱の第N も条にしない（検査要領の一覧の図の中の `第１ （目的）` を条と取り違えるため。articleStyle: none）。",
+      "standardFigureTitles": true,
       "bodyStartPage": 5,
       "chapterSource": "outline",
       "printPageNumber": [

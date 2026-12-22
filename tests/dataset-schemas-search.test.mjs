@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import * as SCHEMAS from '../scripts/lib/dataset-schemas.mjs';
 import { listAreaFiles, matchFiles } from '../scripts/lib/datasets.mjs';
+import { readDatasetFile } from '../scripts/lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 
 const files = ['config', 'data'].flatMap((area) => listAreaFiles(ROOT, area, { tracked: true }));
@@ -11,7 +12,7 @@ const { byId: filesById } = matchFiles(files);
 const all = (id) => {
   const fs = filesById.get(id) ?? [];
   assert.ok(fs.length > 0, `${id}: git 管理下のファイルが 0 件（未検査を通さない）`);
-  return fs.map((f) => ({ file: f, value: JSON.parse(readFileSync(join(ROOT, f), 'utf8')) }));
+  return fs.map((f) => ({ file: f, value: readDatasetFile(ROOT, f) }));
 };
 const latest = (id) => all(id)[0].value;
 const issues = (schema, value) => {

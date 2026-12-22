@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildYoutubeFunnelDescription, reviseYoutubeFunnelDescription, siteArticleCtaProblems } from '../scripts/lib/youtube-funnel-description.mjs';
+import { buildYoutubeFunnelDescription, coconalaCtaProblems, reviseYoutubeFunnelDescription, siteArticleCtaProblems } from '../scripts/lib/youtube-funnel-description.mjs';
 
 test('予約済み概要欄の制作開示を保ち、noteを主CTA、無料サイト記事を補助CTAにする', () => {
   const old = [
@@ -32,4 +32,13 @@ test("主CTAがサイト記事の概要欄は、先頭のリンクがその記�
   assert.deepEqual(siteArticleCtaProblems(links, target), []);
   assert.match(siteArticleCtaProblems([], target)[0], /リンクが無い/);
   assert.match(siteArticleCtaProblems(["https://doboku-note.com/links?x=1", target], target)[0], /先頭に無い/);
+});
+
+test('主CTAがココナラの概要欄は、出品中の商品のURLが先頭にあるときだけ通す', () => {
+  const service = { status: 'listed', serviceUrl: 'https://coconala.com/services/1' };
+  assert.deepEqual(coconalaCtaProblems('説明\nhttps://coconala.com/services/1?utm_source=youtube\n本文', service), []);
+  assert.match(coconalaCtaProblems('https://coconala.com/services/2', service)[0], /先頭に無い/);
+  assert.match(coconalaCtaProblems('リンクなし', service)[0], /先頭に無い/);
+  assert.match(coconalaCtaProblems('https://coconala.com/services/1', { ...service, status: 'suspended' })[0], /出品中でない/);
+  assert.match(coconalaCtaProblems('https://coconala.com/services/1', undefined)[0], /出品中でない/);
 });

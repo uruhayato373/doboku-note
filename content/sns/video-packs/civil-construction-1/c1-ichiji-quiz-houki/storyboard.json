@@ -1,0 +1,794 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "chapter": "はじめに",
+      "narration": "1級土木の第一次検定、法規を一問一答で20問確認します。問題のあとに、考える時間が5秒あります。声に出して答えてみてください。",
+      "caption": "1級土木　法規の一問一答",
+      "visual": {
+        "kind": "cover",
+        "heading": "1級土木　法規の一問一答",
+        "items": [
+          "第一次検定｜20問・考える時間は5秒"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "sceneId": "q01-ask",
+      "chapter": "労働基準法",
+      "narration": "第1問。労働時間が6時間を超えて8時間以下の日は、途中の休憩が最低で何分必要ですか。",
+      "caption": "第1問　労働基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 1,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "労働時間が6時間を超えて8時間以下の日は、途中の休憩が最低で何分必要ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 11,
+      "end": 24
+    },
+    {
+      "sceneId": "q01-answer",
+      "narration": "答えは、45分。8時間を超える日は1時間です（労働基準法第34条）。",
+      "caption": "第1問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 1,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "労働時間が6時間を超えて8時間以下の日は、途中の休憩が最低で何分必要ですか。",
+        "answer": "45分",
+        "basis": "8時間を超える日は1時間です（労働基準法第34条）。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 24,
+      "end": 31
+    },
+    {
+      "sceneId": "q02-ask",
+      "narration": "第2問。労使協定を結んで残業させるとき、原則の上限は、1か月と1年で、それぞれ何時間ですか。",
+      "caption": "第2問　労働基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 2,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "労使協定を結んで残業させるとき、原則の上限は、1か月と1年で、それぞれ何時間ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 31,
+      "end": 45
+    },
+    {
+      "sceneId": "q02-answer",
+      "narration": "答えは、1か月45時間、1年360時間。労働基準法第36条が定める原則の枠です。",
+      "caption": "第2問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 2,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "労使協定を結んで残業させるとき、原則の上限は、1か月と1年で、それぞれ何時間ですか。",
+        "answer": "1か月45時間、1年360時間",
+        "basis": "労働基準法第36条が定める原則の枠です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 45,
+      "end": 53
+    },
+    {
+      "sceneId": "q03-ask",
+      "narration": "第3問。災害の復旧・復興の工事を除くと、残業と休日労働を足した時間は、月に何時間未満ですか。",
+      "caption": "第3問　労働基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 3,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "災害の復旧・復興の工事を除くと、残業と休日労働を足した時間は、月に何時間未満ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 53,
+      "end": 67
+    },
+    {
+      "sceneId": "q03-answer",
+      "narration": "答えは、100時間未満。労働基準法第36条の上限です。100時間ちょうどは認められません。",
+      "caption": "第3問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 3,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "災害の復旧・復興の工事を除くと、残業と休日労働を足した時間は、月に何時間未満ですか。",
+        "answer": "100時間未満",
+        "basis": "労働基準法第36条の上限です。100時間ちょうどは認められません。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 67,
+      "end": 75
+    },
+    {
+      "sceneId": "q04-ask",
+      "narration": "第4問。年休が10日以上つく人には、使用者が時季を決めて、年に何日を取らせる義務がありますか。",
+      "caption": "第4問　労働基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 4,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "年休が10日以上つく人には、使用者が時季を決めて、年に何日を取らせる義務がありますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 75,
+      "end": 89
+    },
+    {
+      "sceneId": "q04-answer",
+      "narration": "答えは、5日。労働基準法第39条の、年次有給休暇の取得義務です。",
+      "caption": "第4問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 4,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "年休が10日以上つく人には、使用者が時季を決めて、年に何日を取らせる義務がありますか。",
+        "answer": "5日",
+        "basis": "労働基準法第39条の、年次有給休暇の取得義務です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 89,
+      "end": 95
+    },
+    {
+      "sceneId": "q05-ask",
+      "narration": "第5問。フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
+      "caption": "第5問　労働基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 5,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
+      "start": 95,
+      "end": 109
+    },
+    {
+      "sceneId": "q05-answer",
+      "narration": "答えは、10日。労働基準法第39条の、最初に与える日数です。",
+      "caption": "第5問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 5,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
+        "answer": "10日",
+        "basis": "労働基準法第39条の、最初に与える日数です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
+      "start": 109,
+      "end": 115
+    },
+    {
+      "sceneId": "q06-ask",
+      "narration": "第6問。業務上のけがの打切補償は、療養を始めてから何年たっても治らないとできますか。",
+      "caption": "第6問　労働基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 6,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "業務上のけがの打切補償は、療養を始めてから何年たっても治らないとできますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "start": 115,
+      "end": 128
+    },
+    {
+      "sceneId": "q06-answer",
+      "narration": "答えは、3年。労働基準法第81条です。平均賃金の1200日分を払います。",
+      "caption": "第6問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 6,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働基準法",
+        "heading": "業務上のけがの打切補償は、療養を始めてから何年たっても治らないとできますか。",
+        "answer": "3年",
+        "basis": "労働基準法第81条です。平均賃金の1200日分を払います。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "start": 128,
+      "end": 135
+    },
+    {
+      "sceneId": "q07-ask",
+      "chapter": "労働安全衛生法",
+      "narration": "第7問。地山の掘削で作業主任者が要るのは、掘削面の高さが何メートル以上ですか。",
+      "caption": "第7問　労働安全衛生法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 7,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "地山の掘削で作業主任者が要るのは、掘削面の高さが何メートル以上ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 135,
+      "end": 147
+    },
+    {
+      "sceneId": "q07-answer",
+      "narration": "答えは、2メートル以上。高さ2メートルが、地山掘削の線引きです。",
+      "caption": "第7問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 7,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "地山の掘削で作業主任者が要るのは、掘削面の高さが何メートル以上ですか。",
+        "answer": "2メートル以上",
+        "basis": "高さ2メートルが、地山掘削の線引きです。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 147,
+      "end": 153
+    },
+    {
+      "sceneId": "q08-ask",
+      "narration": "第8問。つり足場と張出し足場を除くと、足場の組立てで作業主任者が要るのは高さ何メートル以上ですか。",
+      "caption": "第8問　労働安全衛生法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 8,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "つり足場と張出し足場を除くと、足場の組立てで作業主任者が要るのは高さ何メートル以上ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 153,
+      "end": 167
+    },
+    {
+      "sceneId": "q08-answer",
+      "narration": "答えは、5メートル以上。張出し足場と、ゴンドラ以外のつり足場は、高さを問わず対象です。",
+      "caption": "第8問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 8,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "つり足場と張出し足場を除くと、足場の組立てで作業主任者が要るのは高さ何メートル以上ですか。",
+        "answer": "5メートル以上",
+        "basis": "張出し足場と、ゴンドラ以外のつり足場は、高さを問わず対象です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 167,
+      "end": 175
+    },
+    {
+      "sceneId": "q09-ask",
+      "narration": "第9問。橋の上部構造の架設は、高さ5メートル以上か、支間が何メートル以上で作業主任者が要りますか。",
+      "speech": "第9問。橋の上部構造の架設は、高さ5メートル以上か、しかんが何メートル以上で作業主任者が要りますか。",
+      "caption": "第9問　労働安全衛生法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 9,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "橋の上部構造の架設は、高さ5メートル以上か、支間が何メートル以上で作業主任者が要りますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 175,
+      "end": 189
+    },
+    {
+      "sceneId": "q09-answer",
+      "narration": "答えは、30メートル以上。高さと支間の、どちらか一方で対象になります。",
+      "speech": "答えは、30メートル以上。高さとしかんの、どちらか一方で対象になります。",
+      "caption": "第9問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 9,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "橋の上部構造の架設は、高さ5メートル以上か、支間が何メートル以上で作業主任者が要りますか。",
+        "answer": "30メートル以上",
+        "basis": "高さと支間の、どちらか一方で対象になります。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 189,
+      "end": 196
+    },
+    {
+      "sceneId": "q10-ask",
+      "narration": "第10問。土止め支保工で、深さに関係なく作業主任者を選ぶのは、何の部材を付け外しする作業ですか。",
+      "speech": "第10問。どどめ支保工で、深さに関係なく作業主任者を選ぶのは、何の部材を付け外しする作業ですか。",
+      "caption": "第10問　労働安全衛生法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 10,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "土止め支保工で、深さに関係なく作業主任者を選ぶのは、何の部材を付け外しする作業ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "start": 196,
+      "end": 210
+    },
+    {
+      "sceneId": "q10-answer",
+      "narration": "答えは、切りばりと腹起こし。取付けと取外しの、両方の作業が対象です。",
+      "caption": "第10問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 10,
+        "total": 20,
+        "field": "法規",
+        "chapter": "労働安全衛生法",
+        "heading": "土止め支保工で、深さに関係なく作業主任者を選ぶのは、何の部材を付け外しする作業ですか。",
+        "answer": "切りばりと腹起こし",
+        "basis": "取付けと取外しの、両方の作業が対象です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "start": 210,
+      "end": 217
+    },
+    {
+      "sceneId": "q11-ask",
+      "chapter": "建設業法",
+      "narration": "第11問。下請代金のうち、元請が現金払いに配慮すべきなのは、何にあたる部分ですか。",
+      "caption": "第11問　建設業法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 11,
+        "total": 20,
+        "field": "法規",
+        "chapter": "建設業法",
+        "heading": "下請代金のうち、元請が現金払いに配慮すべきなのは、何にあたる部分ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 217,
+      "end": 230
+    },
+    {
+      "sceneId": "q11-answer",
+      "narration": "答えは、労務費。働く人の賃金の元になる部分だからです。材料費ではありません。",
+      "caption": "第11問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 11,
+        "total": 20,
+        "field": "法規",
+        "chapter": "建設業法",
+        "heading": "下請代金のうち、元請が現金払いに配慮すべきなのは、何にあたる部分ですか。",
+        "answer": "労務費",
+        "basis": "働く人の賃金の元になる部分だからです。材料費ではありません。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 230,
+      "end": 237
+    },
+    {
+      "sceneId": "q12-ask",
+      "narration": "第12問。下請から工事が完成したと知らせを受けた元請は、何日以内に検査を終えますか。",
+      "caption": "第12問　建設業法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 12,
+        "total": 20,
+        "field": "法規",
+        "chapter": "建設業法",
+        "heading": "下請から工事が完成したと知らせを受けた元請は、何日以内に検査を終えますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "start": 237,
+      "end": 250
+    },
+    {
+      "sceneId": "q12-answer",
+      "narration": "答えは、20日以内。建設業法が定める、元請負人の義務です。",
+      "caption": "第12問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 12,
+        "total": 20,
+        "field": "法規",
+        "chapter": "建設業法",
+        "heading": "下請から工事が完成したと知らせを受けた元請は、何日以内に検査を終えますか。",
+        "answer": "20日以内",
+        "basis": "建設業法が定める、元請負人の義務です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "start": 250,
+      "end": 256
+    },
+    {
+      "sceneId": "q13-ask",
+      "narration": "第13問。監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。",
+      "caption": "第13問　建設業法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 13,
+        "total": 20,
+        "field": "法規",
+        "chapter": "建設業法",
+        "heading": "監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 256,
+      "end": 268
+    },
+    {
+      "sceneId": "q13-answer",
+      "narration": "答えは、監理技術者補佐。情報通信技術を使う別の特例もあります。",
+      "caption": "第13問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 13,
+        "total": 20,
+        "field": "法規",
+        "chapter": "建設業法",
+        "heading": "監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。",
+        "answer": "監理技術者補佐",
+        "basis": "情報通信技術を使う別の特例もあります。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 268,
+      "end": 274
+    },
+    {
+      "sceneId": "q14-ask",
+      "chapter": "道路法・河川法・建築基準法",
+      "narration": "第14問。特殊な車両の通行許可をもらいました。走るときの許可証は、どこに置きますか。",
+      "caption": "第14問　道路法・河川法・建築基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 14,
+        "total": 20,
+        "field": "法規",
+        "chapter": "道路法・河川法・建築基準法",
+        "heading": "特殊な車両の通行許可をもらいました。走るときの許可証は、どこに置きますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 274,
+      "end": 287
+    },
+    {
+      "sceneId": "q14-answer",
+      "narration": "答えは、その車両に備え付ける。事業所に保管しておくだけでは足りません。",
+      "caption": "第14問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 14,
+        "total": 20,
+        "field": "法規",
+        "chapter": "道路法・河川法・建築基準法",
+        "heading": "特殊な車両の通行許可をもらいました。走るときの許可証は、どこに置きますか。",
+        "answer": "その車両に備え付ける",
+        "basis": "事業所に保管しておくだけでは足りません。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 287,
+      "end": 294
+    },
+    {
+      "sceneId": "q15-ask",
+      "narration": "第15問。河川区域の中にある民有地で、土を掘ったり盛ったりするのに許可は要りますか。",
+      "caption": "第15問　道路法・河川法・建築基準法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 15,
+        "total": 20,
+        "field": "法規",
+        "chapter": "道路法・河川法・建築基準法",
+        "heading": "河川区域の中にある民有地で、土を掘ったり盛ったりするのに許可は要りますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx",
+      "start": 294,
+      "end": 307
+    },
+    {
+      "sceneId": "q15-answer",
+      "narration": "答えは、原則、河川管理者の許可が必要。民有地でも、土地の形を変える行為は許可の対象です。",
+      "caption": "第15問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 15,
+        "total": 20,
+        "field": "法規",
+        "chapter": "道路法・河川法・建築基準法",
+        "heading": "河川区域の中にある民有地で、土を掘ったり盛ったりするのに許可は要りますか。",
+        "answer": "原則、河川管理者の許可が必要",
+        "basis": "民有地でも、土地の形を変える行為は許可の対象です。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx",
+      "start": 307,
+      "end": 315
+    },
+    {
+      "sceneId": "q16-ask",
+      "chapter": "騒音規制法・振動規制法",
+      "narration": "第16問。特定建設作業の騒音は、作業場所の敷地の境目で、何デシベルを超えてはいけませんか。",
+      "caption": "第16問　騒音規制法・振動規制法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 16,
+        "total": 20,
+        "field": "法規",
+        "chapter": "騒音規制法・振動規制法",
+        "heading": "特定建設作業の騒音は、作業場所の敷地の境目で、何デシベルを超えてはいけませんか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 315,
+      "end": 328
+    },
+    {
+      "sceneId": "q16-answer",
+      "narration": "答えは、85デシベル。敷地の境界線で測ります。",
+      "caption": "第16問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 16,
+        "total": 20,
+        "field": "法規",
+        "chapter": "騒音規制法・振動規制法",
+        "heading": "特定建設作業の騒音は、作業場所の敷地の境目で、何デシベルを超えてはいけませんか。",
+        "answer": "85デシベル",
+        "basis": "敷地の境界線で測ります。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 328,
+      "end": 333
+    },
+    {
+      "sceneId": "q17-ask",
+      "narration": "第17問。特定建設作業の振動は、敷地の境目で、何デシベルを超えてはいけませんか。",
+      "caption": "第17問　騒音規制法・振動規制法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 17,
+        "total": 20,
+        "field": "法規",
+        "chapter": "騒音規制法・振動規制法",
+        "heading": "特定建設作業の振動は、敷地の境目で、何デシベルを超えてはいけませんか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 333,
+      "end": 346
+    },
+    {
+      "sceneId": "q17-answer",
+      "narration": "答えは、75デシベル。騒音の85デシベルとセットで覚えます。",
+      "caption": "第17問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 17,
+        "total": 20,
+        "field": "法規",
+        "chapter": "騒音規制法・振動規制法",
+        "heading": "特定建設作業の振動は、敷地の境目で、何デシベルを超えてはいけませんか。",
+        "answer": "75デシベル",
+        "basis": "騒音の85デシベルとセットで覚えます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 346,
+      "end": 352
+    },
+    {
+      "sceneId": "q18-ask",
+      "narration": "第18問。指定地域で特定建設作業をするとき、ふつうは開始の何日前までに、誰へ届け出ますか。",
+      "caption": "第18問　騒音規制法・振動規制法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 18,
+        "total": 20,
+        "field": "法規",
+        "chapter": "騒音規制法・振動規制法",
+        "heading": "指定地域で特定建設作業をするとき、ふつうは開始の何日前までに、誰へ届け出ますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
+      "start": 352,
+      "end": 365
+    },
+    {
+      "sceneId": "q18-answer",
+      "narration": "答えは、7日前までに市町村長。災害などの緊急時は、後から速やかに届け出ます。",
+      "caption": "第18問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 18,
+        "total": 20,
+        "field": "法規",
+        "chapter": "騒音規制法・振動規制法",
+        "heading": "指定地域で特定建設作業をするとき、ふつうは開始の何日前までに、誰へ届け出ますか。",
+        "answer": "7日前までに市町村長",
+        "basis": "災害などの緊急時は、後から速やかに届け出ます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
+      "start": 365,
+      "end": 372
+    },
+    {
+      "sceneId": "q19-ask",
+      "chapter": "港則法・火薬類取締法",
+      "narration": "第19問。船が特定港に入るときや出るときは、港長の許可と、港長への届出の、どちらですか。",
+      "caption": "第19問　港則法・火薬類取締法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 19,
+        "total": 20,
+        "field": "法規",
+        "chapter": "港則法・火薬類取締法",
+        "heading": "船が特定港に入るときや出るときは、港長の許可と、港長への届出の、どちらですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 372,
+      "end": 385
+    },
+    {
+      "sceneId": "q19-answer",
+      "narration": "答えは、港長への届出。港則法第4条です。工事や作業は許可なので区別します。",
+      "caption": "第19問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 19,
+        "total": 20,
+        "field": "法規",
+        "chapter": "港則法・火薬類取締法",
+        "heading": "船が特定港に入るときや出るときは、港長の許可と、港長への届出の、どちらですか。",
+        "answer": "港長への届出",
+        "basis": "港則法第4条です。工事や作業は許可なので区別します。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "start": 385,
+      "end": 392
+    },
+    {
+      "sceneId": "q20-ask",
+      "narration": "第20問。火薬類取扱所に置ける火薬の量は、どれだけの期間の消費見込量までですか。",
+      "caption": "第20問　港則法・火薬類取締法",
+      "thinkSec": 5,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 20,
+        "total": 20,
+        "field": "法規",
+        "chapter": "港則法・火薬類取締法",
+        "heading": "火薬類取扱所に置ける火薬の量は、どれだけの期間の消費見込量までですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx",
+      "start": 392,
+      "end": 405
+    },
+    {
+      "sceneId": "q20-answer",
+      "narration": "答えは、1日分。翌日以降に使う分まで、まとめて置くことはできません。",
+      "caption": "第20問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 20,
+        "total": 20,
+        "field": "法規",
+        "chapter": "港則法・火薬類取締法",
+        "heading": "火薬類取扱所に置ける火薬の量は、どれだけの期間の消費見込量までですか。",
+        "answer": "1日分",
+        "basis": "翌日以降に使う分まで、まとめて置くことはできません。"
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx",
+      "start": 405,
+      "end": 412
+    },
+    {
+      "sceneId": "cta",
+      "chapter": "まとめ",
+      "narration": "以上で20問です。迷った問題は、サイトの過去問解説で確かめてください。法令は改正されることがあるので、受ける年の内容も確認してください。分野ごとの学習の優先順位は、概要欄の出る順ノートで案内しています。",
+      "caption": "20問の確認はここまで",
+      "visual": {
+        "kind": "points",
+        "heading": "20問の確認はここまで",
+        "items": [
+          "間違えた問題は過去問の解説で確認",
+          "法令は受ける年の内容を確認",
+          "出る順 合格ノートは概要欄"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "start": 412,
+      "end": 429
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "cover",
+    "coverRevision": "cover-pop-20261222",
+    "layout": "quiz"
+  }
+}

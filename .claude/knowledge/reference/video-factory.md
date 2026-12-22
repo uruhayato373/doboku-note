@@ -83,6 +83,10 @@ node --env-file=<.env.local> scripts/youtube/video-factory.mjs publish --packs <
 node --env-file=<.env.local> scripts/youtube/video-factory.mjs cleanup --packs <a,b>  # audit-funnel で実体を確かめたあと
 ```
 
+一問一答・無料模試（`quiz.json` を持つパック）は、計画が自動で表紙だけになる（本文の画面はデータから描く）。
+
+`finish` のコミットが `youtube-cover-handoff`（Drive のファイル ID が無い）で止まったら、採用した表紙のパスを 1 行ずつ書いた一覧を渡して `node scripts/storage/drive-vault-sync.mjs --group content-media --verify --deep --cloud --commit --paths-file <一覧>` を実行し、コミットし直す（2026-12-22）。
+
 在庫にするときは Workflow へ `stock: true` を渡す。関門を検査してコミットするところで止まり、承認も公開日時も書かない。予約するときに次を実行する。画面確認の判定は公開日時に左右されないので、やり直しは要らない。
 
 ```bash

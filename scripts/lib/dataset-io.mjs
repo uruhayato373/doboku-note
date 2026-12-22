@@ -12,11 +12,12 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { datasetFiles, datasetPath } from './datasets.mjs';
 import { parseJson } from './json-io.mjs';
+import { unpackReports } from './report-columns.mjs';
 
 /** ファイルの中身を読む（file はリポジトリ相対。エラーの場所表示に使う） */
 function parseFile(root, file) {
   const text = readFileSync(join(root, file), 'utf8');
-  if (file.endsWith('.json')) return parseJson(text, file);
+  if (file.endsWith('.json')) return unpackReports(parseJson(text, file));
   if (!file.endsWith('.jsonl')) return text;
   return text.split(/\r?\n/).flatMap((line, i) => {
     if (!line.trim()) return [];

@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {
   reiwaYearOf,
   currentFiscalYearFrom,
+  currentYearForCategory,
+  isHistoricalFact,
   buildStalePattern,
   isStaleMatch,
   isYearEncodedSlug,
@@ -70,4 +72,19 @@ test('extractFrontmatterFields: フィールドが無ければ null', () => {
   assert.equal(fm.seoTitle, null);
   assert.equal(fm.description, null);
   assert.equal(fm.group, null);
+});
+
+test('currentYearForCategory: ほかの資格が次の年度へ進んでも、その資格の年度で判定する（92 件の誤検知の再発防止）', () => {
+  const calendar = { exams: { surveyor: { year: 2027 }, 'pavement-1': { year: 2027 }, 'pavement-2': { year: 2026 }, rccm: { year: 2026 } } };
+  assert.equal(currentYearForCategory(calendar, 'surveyor'), 2027);
+  assert.equal(currentYearForCategory(calendar, 'rccm'), 2026);
+  assert.equal(currentYearForCategory(calendar, 'pavement'), 2026);
+  assert.equal(currentYearForCategory(calendar, 'laws'), null);
+});
+
+test('isHistoricalFact: 日付・統計・改正・範囲の端は数えず、当年度の案内として書いた年度は数える', () => {
+  const fact = (text, year) => isHistoricalFact(text, text.indexOf(year), year.length);
+  for (const [text, year] of [['令和8年12月14日から出願', '令和8年'], ['令和7年度の合格率', '令和7年度'], ['令和6年改正まで', '令和6年'],
+    ['令和元年度〜令和7年度の傾向', '令和7年度'], ['令和6年度から施工記述に変わった', '令和6年度']]) assert.equal(fact(text, year), true, text);
+  for (const [text, year] of [['令和8年度の日程と手数料', '令和8年度'], ['勉強法【2026年度】', '2026年度']]) assert.equal(fact(text, year), false, text);
 });

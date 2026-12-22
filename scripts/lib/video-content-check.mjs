@@ -189,7 +189,7 @@ function walkFiles(dir, out = []) {
  */
 export const PACK_FILE_PATTERNS = [
   /^video-pack\.json$/, /^storyboard\.json$/, /^script\.md$/, /^cover-design\.json$/, /^pop-image\.json$/,
-  /^cta-design\.json$/, /^compilation\.json$/, /^shorts-design\.json$/, /^[a-z-]+-prompt\.txt$/,
+  /^cta-design\.json$/, /^compilation\.json$/, /^quiz\.json$/, /^shorts-design\.json$/, /^[a-z-]+-prompt\.txt$/,
   /^youtube([.-][a-z0-9.-]+)?\.json$/,
 ];
 

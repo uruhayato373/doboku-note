@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
 import * as SCHEMAS from './dataset-schemas.mjs';
+import { unpackReports } from './report-columns.mjs';
 
 /** 台帳の行が指す型（無ければ null。名前が dataset-schemas.mjs に無ければ投げる） */
 export function schemaOf(dataset) {
@@ -28,7 +29,7 @@ export const jsonSchemaOf = (dataset) => {
 /** ファイルの中身（JSON・JSON Lines は行の配列）を読む。JSON Lines の壊れた行は行番号を付けて投げる */
 function readValue(root, file) {
   const text = readFileSync(join(root, file), 'utf8').replace(/^\uFEFF/, '');
-  if (!file.endsWith('.jsonl')) return JSON.parse(text);
+  if (!file.endsWith('.jsonl')) return unpackReports(JSON.parse(text));
   return text.split(/\r?\n/).flatMap((l, i) => {
     if (!l.trim()) return [];
     try {

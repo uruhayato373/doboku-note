@@ -55,6 +55,8 @@ interface CareerCheckRead {
   readonly reason: string;
   /** 外部（公的窓口）か。UI で別扱いにする。 */
   readonly external?: boolean;
+  /** 無料の教材（次の資格の入口）か。計測で転職記事への遷移と分ける。 */
+  readonly study?: boolean;
 }
 
 export interface CareerCheckResult {
@@ -135,6 +137,15 @@ const CHANGE_WANT_NEED: Readonly<Record<ChangeWant, CareerNeed>> = {
   location: "location",
   role: "career-path",
   offsite: "career-path",
+};
+
+/**
+ * 次に取る資格の無料の教材（DN-1498）。資格で広がる役割を見たあとの学習の入口で、売り物は並べない。
+ * 1級と監理技術者・技術士は、次の 1 つがこのツールの選択肢だけでは決められないので出さない。
+ */
+const STUDY_READ: Readonly<Partial<Record<Qualification, CareerCheckRead>>> = {
+  none: { href: "/exam/civil-construction-2", title: `${QUALIFICATION_LABEL["civil-2"]}の勉強を始める`, reason: "受験の流れと過去問を無料で見られます。", study: true },
+  "civil-2": { href: "/exam/civil-construction-1", title: `${QUALIFICATION_LABEL["civil-1"]}の勉強を始める`, reason: "2級との違いと過去問を無料で見られます。", study: true },
 };
 
 const HUB_READ: CareerCheckRead = {
@@ -270,6 +281,8 @@ export function evaluateCareerCheck(input: CareerCheckInput): CareerCheckResult 
   const wantNeed = CHANGE_WANT_NEED[input.changeWant];
   const wantDef = CAREER_NEEDS[wantNeed];
   push({ href: careerArticlePath(wantDef.pillarSlug), title: wantDef.nextStepTitle, reason: wantDef.nextStepReason });
+  const study = STUDY_READ[input.qualification];
+  if (study) push(study);
   push(HUB_READ);
 
   const questions = [

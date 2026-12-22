@@ -1,4 +1,4 @@
-import { readFileSync, realpathSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { resolve, relative, isAbsolute, join } from 'node:path';
 import { createHash } from 'node:crypto';
 
@@ -26,6 +26,9 @@ function inside(root, path) {
   return result;
 }
 
+/** 一問一答のパックか。問題と答えの画面はデータから組むので、画像を作るのは表紙だけ。正本は quiz.json の有無 */
+export const isQuizPack = (packDir) => existsSync(join(packDir, 'quiz.json'));
+
 /** CIではGit上の生成記録を検査。実画像はレンダー時に同じ契約でSHA照合する。 */
 export function readLongformPopImages(root, packDir, storyboard, { local = false } = {}) {
   const contract = storyboard.imageDesign;
@@ -37,7 +40,11 @@ export function readLongformPopImages(root, packDir, storyboard, { local = false
   }
   // 一方だけ消してテンプレートへ戻す事故も止める。
   if (!contract && !pop.activeBodyRevision) return new Map();
-  if (contract?.mode !== 'codex-pop' || contract.scope !== 'all-body' || contract.revision !== pop.activeBodyRevision) {
+  const coverOnly = contract?.scope === 'cover' && isQuizPack(packDir);
+  if (coverOnly && (contract.revision || pop.activeBodyRevision || !contract.coverRevision || contract.layout !== 'quiz')) {
+    throw new Error('一問一答の画像指定は表紙だけ（scope: cover・layout: quiz・coverRevision）です');
+  }
+  if (contract?.mode !== 'codex-pop' || (!coverOnly && contract.scope !== 'all-body') || contract.revision !== pop.activeBodyRevision) {
     throw new Error('storyboard.imageDesign と pop-image.activeBodyRevision が一致しません');
   }
   if (storyboard.format !== 'longform-16x9') throw new Error('本文POP画像は longform-16x9 用です');
@@ -56,6 +63,7 @@ export function readLongformPopImages(root, packDir, storyboard, { local = false
     }
     inside(root, cover.output.path);
   }
+  if (coverOnly) return new Map();
   const revision = pop.revisions?.[contract.revision];
   const diagramLed = contract.layout === 'diagram-led' || revision?.layout?.mode === 'diagram-led';
   if (diagramLed && (contract.layout !== 'diagram-led' || revision?.layout?.mode !== 'diagram-led')) {
@@ -102,11 +110,13 @@ export function readLongformPopImages(root, packDir, storyboard, { local = false
 export function requirePopDiagramStandard(root, packDir) {
   const storyboard = JSON.parse(readFileSync(join(packDir, 'storyboard.json'), 'utf8'));
   const design = storyboard.imageDesign;
-  if (design?.mode !== 'codex-pop' || design.scope !== 'all-body' || design.layout !== 'diagram-led' || !design.coverRevision) {
+  const quiz = isQuizPack(packDir);
+  const [scope, layout] = quiz ? ['cover', 'quiz'] : ['all-body', 'diagram-led'];
+  if (design?.mode !== 'codex-pop' || design.scope !== scope || design.layout !== layout || !design.coverRevision) {
     throw new Error('通常動画はPOP表紙＋全本文の図解主体画像を指定してください');
   }
   const images = readLongformPopImages(root, packDir, storyboard);
-  if (images.size !== storyboard.scenes.length - 1) throw new Error('図解の採用場面数が原稿と一致しません');
+  if (!quiz && images.size !== storyboard.scenes.length - 1) throw new Error('図解の採用場面数が原稿と一致しません');
   const pop = JSON.parse(readFileSync(join(packDir, 'pop-image.json'), 'utf8'));
   const cover = pop.revisions[design.coverRevision];
   if (cover.normalization?.mode !== 'full-frame-v1' || cover.normalization.sourceSha256 !== cover.generation.output?.sha256 ||

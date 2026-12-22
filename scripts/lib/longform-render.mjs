@@ -1,4 +1,5 @@
 import { buildExplanationNode } from './video-explanation.mjs';
+import { COUNTDOWN_POS, buildQuizNode } from './quiz-scene.mjs';
 import { examToPalette, requirePaletteKey } from './qualification-palette.mjs';
 import { subtitleChunks } from './video-subtitles.mjs';
 /**
@@ -13,6 +14,7 @@ import { subtitleChunks } from './video-subtitles.mjs';
  *   - 試験色: scripts/sns/lib/exam-palette.mjs（note-cover-tokens.json の exams）
  *
  * scene の視覚要素（storyboard 追加フィールド・checker には additive）:
+ *   kind 'quiz'（一問一答・quiz-scene.mjs）は scene.thinkSec（考える間の秒数）・speech（読み上げだけの表記）・chapter（章の見出し）も使う
  *   visual: { kind?: 'cover'|'points'|'figure'|'compare'|'sheet', heading: string, items?: string[], src?: string }
  *   visual 省略時は caption を大きく1枚に出すフォールバック。
  *   任意（16:9 のみ）: character {pose, frame?, say?}・reveal（先頭N項目だけ表示）・focus（強調する項目の添字）、
@@ -77,14 +79,21 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text`
     }
     // 語の途中・句読点の前で切らない（DN-0592）。Shorts・Reels と同じ区切り
     const chunks = subtitleChunks(scene.narration ?? '', 28, { legacy: subtitleVersion < 2 });
+    // 考える間（scene.thinkSec・quiz）は音声の末尾の無音。字幕は読み上げの間だけ出し、残り秒数を数える
+    const think = scene.thinkSec ?? 0;
+    const speech = dur - think;
     let chunkStart = t;
     chunks.forEach((text, chunkIndex) => {
       const chunkEnd = chunkIndex === chunks.length - 1
-        ? t + dur
-        : chunkStart + dur * ([...text].length / Math.max(1, [...(scene.narration ?? '')].length));
+        ? t + speech
+        : chunkStart + speech * ([...text].length / Math.max(1, [...(scene.narration ?? '')].length));
       lines.push(`Dialogue: 0,${assTime(chunkStart)},${assTime(chunkEnd)},Default,,0,0,${marginV},,${text}`);
       chunkStart = chunkEnd;
     });
+    for (let left = think; left >= 1; left--) {
+      const from = t + dur - left;
+      lines.push(`Dialogue: 1,${assTime(from)},${assTime(from + 1)},Default,,0,0,0,,{\\an5\\pos(${COUNTDOWN_POS.x},${COUNTDOWN_POS.y})\\fs190\\1c&H553515&\\bord0\\shad0}${left}`);
+    }
     t += dur;
   });
   return lines.join('\n');
@@ -99,6 +108,8 @@ export function buildSceneNode(scene, ctx) {
   const { theme } = ctx;
   const visual = scene.visual ?? { kind: 'points', heading: scene.caption ?? '' };
   const kind = visual.kind ?? 'points';
+
+  if (kind === 'quiz') return buildQuizNode(scene, ctx);
 
   if (kind === 'cover') {
     const headingLength = [...(visual.heading ?? '')].length;

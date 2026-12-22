@@ -1,0 +1,371 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "chapter": "はじめに",
+      "narration": "技術士の建設、上下水道、総合技術監理の3部門と、1級土木施工管理技士を持つ、元・地方自治体の土木職がつくった無料模試です。採点者ではなく、元発注者です。二次の穴埋め7問と経験記述1問で、弱い分野が分かります。考える時間に、紙に書いて答えてください。",
+      "caption": "1級土木　二次の無料模試",
+      "visual": {
+        "kind": "cover",
+        "heading": "1級土木　二次の無料模試",
+        "items": [
+          "学科記述7問＋経験記述1問｜分野ごとの弱点を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "start": 0,
+      "end": 21
+    },
+    {
+      "sceneId": "q01-ask",
+      "chapter": "土工",
+      "narration": "第1問。同じ力で締め固めたとき、土が最も密になる含水比を、〇〇といいます。",
+      "speech": "第1問。同じ力で締め固めたとき、土が最も密になる含水比を、まるまるといいます。",
+      "caption": "第1問　土工",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 1,
+        "total": 8,
+        "field": "二次",
+        "chapter": "土工",
+        "title": "第二次検定の無料模試",
+        "heading": "同じ力で締め固めたとき、土が最も密になる含水比を、〇〇といいます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "start": 21,
+      "end": 36
+    },
+    {
+      "sceneId": "q01-answer",
+      "narration": "答えは、最適含水比。言えなかった人は、締固め曲線の頂点がどこかを図で確かめます。",
+      "caption": "第1問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 1,
+        "total": 8,
+        "field": "二次",
+        "chapter": "土工",
+        "title": "第二次検定の無料模試",
+        "heading": "同じ力で締め固めたとき、土が最も密になる含水比を、〇〇といいます。",
+        "answer": "最適含水比",
+        "basis": "言えなかった人は、締固め曲線の頂点がどこかを図で確かめます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "start": 36,
+      "end": 44
+    },
+    {
+      "sceneId": "q02-ask",
+      "chapter": "軟弱地盤",
+      "narration": "第2問。軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測を〇〇といいます。",
+      "speech": "第2問。軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測をまるまるといいます。",
+      "caption": "第2問　軟弱地盤",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 2,
+        "total": 8,
+        "field": "二次",
+        "chapter": "軟弱地盤",
+        "title": "第二次検定の無料模試",
+        "heading": "軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測を〇〇といいます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 44,
+      "end": 60
+    },
+    {
+      "sceneId": "q02-answer",
+      "narration": "答えは、動態観測。計測した結果を、盛立ての速さや次の段階の施工に返します。",
+      "caption": "第2問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 2,
+        "total": 8,
+        "field": "二次",
+        "chapter": "軟弱地盤",
+        "title": "第二次検定の無料模試",
+        "heading": "軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測を〇〇といいます。",
+        "answer": "動態観測",
+        "basis": "計測した結果を、盛立ての速さや次の段階の施工に返します。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 60,
+      "end": 67
+    },
+    {
+      "sceneId": "q03-ask",
+      "chapter": "コンクリート",
+      "narration": "第3問。暑中コンクリートを打ち込むとき、コンクリートの温度は何℃以下が標準ですか。",
+      "caption": "第3問　コンクリート",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 3,
+        "total": 8,
+        "field": "二次",
+        "chapter": "コンクリート",
+        "title": "第二次検定の無料模試",
+        "heading": "暑中コンクリートを打ち込むとき、コンクリートの温度は何℃以下が標準ですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "start": 67,
+      "end": 83
+    },
+    {
+      "sceneId": "q03-answer",
+      "narration": "答えは、35℃以下。練混ぜから打込み終了まで1.5時間以内という原則も、一緒に覚えます。",
+      "caption": "第3問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 3,
+        "total": 8,
+        "field": "二次",
+        "chapter": "コンクリート",
+        "title": "第二次検定の無料模試",
+        "heading": "暑中コンクリートを打ち込むとき、コンクリートの温度は何℃以下が標準ですか。",
+        "answer": "35℃以下",
+        "basis": "練混ぜから打込み終了まで1.5時間以内という原則も、一緒に覚えます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "start": 83,
+      "end": 91
+    },
+    {
+      "sceneId": "q04-ask",
+      "chapter": "品質管理",
+      "narration": "第4問。鉄筋のガス圧接継手は、外観検査に加えて、内部を〇〇探傷検査で確かめます。",
+      "speech": "第4問。鉄筋のガス圧接継手は、外観検査に加えて、内部をまるまる探傷検査で確かめます。",
+      "caption": "第4問　品質管理",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 4,
+        "total": 8,
+        "field": "二次",
+        "chapter": "品質管理",
+        "title": "第二次検定の無料模試",
+        "heading": "鉄筋のガス圧接継手は、外観検査に加えて、内部を〇〇探傷検査で確かめます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 91,
+      "end": 107
+    },
+    {
+      "sceneId": "q04-answer",
+      "narration": "答えは、超音波。外から見る検査と、中を調べる検査の2つで確認します。",
+      "caption": "第4問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 4,
+        "total": 8,
+        "field": "二次",
+        "chapter": "品質管理",
+        "title": "第二次検定の無料模試",
+        "heading": "鉄筋のガス圧接継手は、外観検査に加えて、内部を〇〇探傷検査で確かめます。",
+        "answer": "超音波",
+        "basis": "外から見る検査と、中を調べる検査の2つで確認します。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 107,
+      "end": 114
+    },
+    {
+      "sceneId": "q05-ask",
+      "chapter": "安全管理",
+      "narration": "第5問。型枠支保工の設置届が必要になるのは、支柱の高さが何メートル以上のときですか。",
+      "caption": "第5問　安全管理",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 5,
+        "total": 8,
+        "field": "二次",
+        "chapter": "安全管理",
+        "title": "第二次検定の無料模試",
+        "heading": "型枠支保工の設置届が必要になるのは、支柱の高さが何メートル以上のときですか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 114,
+      "end": 130
+    },
+    {
+      "sceneId": "q05-answer",
+      "narration": "答えは、3.5メートル以上。足場の届出は高さ10メートル以上で、つり足場と張出し足場は高さを問いません。",
+      "caption": "第5問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 5,
+        "total": 8,
+        "field": "二次",
+        "chapter": "安全管理",
+        "title": "第二次検定の無料模試",
+        "heading": "型枠支保工の設置届が必要になるのは、支柱の高さが何メートル以上のときですか。",
+        "answer": "3.5メートル以上",
+        "basis": "足場の届出は高さ10メートル以上で、つり足場と張出し足場は高さを問いません。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 130,
+      "end": 139
+    },
+    {
+      "sceneId": "q06-ask",
+      "chapter": "施工計画",
+      "narration": "第6問。地下埋設物の近くで掘るときは、図面と照らして位置を確かめ、〇〇で実物を目で確認します。",
+      "speech": "第6問。地下埋設物の近くで掘るときは、図面と照らして位置を確かめ、まるまるで実物を目で確認します。",
+      "caption": "第6問　施工計画",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 6,
+        "total": 8,
+        "field": "二次",
+        "chapter": "施工計画",
+        "title": "第二次検定の無料模試",
+        "heading": "地下埋設物の近くで掘るときは、図面と照らして位置を確かめ、〇〇で実物を目で確認します。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 139,
+      "end": 156
+    },
+    {
+      "sceneId": "q06-answer",
+      "narration": "答えは、試掘。種類、位置、規格、構造を、本掘削の前に確かめます。",
+      "caption": "第6問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 6,
+        "total": 8,
+        "field": "二次",
+        "chapter": "施工計画",
+        "title": "第二次検定の無料模試",
+        "heading": "地下埋設物の近くで掘るときは、図面と照らして位置を確かめ、〇〇で実物を目で確認します。",
+        "answer": "試掘",
+        "basis": "種類、位置、規格、構造を、本掘削の前に確かめます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
+      "start": 156,
+      "end": 162
+    },
+    {
+      "sceneId": "q07-ask",
+      "chapter": "建設副産物",
+      "narration": "第7問。産業廃棄物のマニフェストを交付した事業者は、写しを交付の日から何年間保存しますか。",
+      "caption": "第7問　建設副産物",
+      "thinkSec": 8,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 7,
+        "total": 8,
+        "field": "二次",
+        "chapter": "建設副産物",
+        "title": "第二次検定の無料模試",
+        "heading": "産業廃棄物のマニフェストを交付した事業者は、写しを交付の日から何年間保存しますか。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r05/article.mdx",
+      "start": 162,
+      "end": 178
+    },
+    {
+      "sceneId": "q07-answer",
+      "narration": "答えは、5年間。管理票は、廃棄物の引渡しと同時に交付する点も押さえます。",
+      "caption": "第7問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 7,
+        "total": 8,
+        "field": "二次",
+        "chapter": "建設副産物",
+        "title": "第二次検定の無料模試",
+        "heading": "産業廃棄物のマニフェストを交付した事業者は、写しを交付の日から何年間保存しますか。",
+        "answer": "5年間",
+        "basis": "管理票は、廃棄物の引渡しと同時に交付する点も押さえます。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r05/article.mdx",
+      "start": 178,
+      "end": 185
+    },
+    {
+      "sceneId": "q08-ask",
+      "chapter": "経験記述",
+      "narration": "第8問。自分の工事の品質管理を書いたら、提出前に何を確かめますか。課題と処置を思い浮かべてください。",
+      "caption": "第8問　経験記述",
+      "thinkSec": 15,
+      "visual": {
+        "kind": "quiz",
+        "phase": "question",
+        "number": 8,
+        "total": 8,
+        "field": "二次",
+        "chapter": "経験記述",
+        "title": "第二次検定の無料模試",
+        "heading": "自分の工事の品質管理を書いたら、提出前に何を確かめますか。課題と処置を思い浮かべてください。"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx",
+      "start": 185,
+      "end": 209
+    },
+    {
+      "sceneId": "q08-answer",
+      "narration": "出す前に確かめる観点は、3つです。① 現場状況から評価までがそろっている。② 検討した項目は（1）、処置と評価は（2）にある。③ 中身が品質管理の話から外れていない。令和6年度からの区切り方です。受ける年度の設問の指示を優先します。",
+      "caption": "第8問の答え",
+      "visual": {
+        "kind": "quiz",
+        "phase": "answer",
+        "number": 8,
+        "total": 8,
+        "field": "二次",
+        "chapter": "経験記述",
+        "title": "第二次検定の無料模試",
+        "heading": "自分の工事の品質管理を書いたら、提出前に何を確かめますか。課題と処置を思い浮かべてください。",
+        "answer": "① 現場状況から評価までがそろっている\n② 検討した項目は（1）、処置と評価は（2）にある\n③ 中身が品質管理の話から外れていない",
+        "basis": "令和6年度からの区切り方です。受ける年度の設問の指示を優先します。",
+        "answerLabel": "観点"
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx",
+      "start": 209,
+      "end": 228
+    },
+    {
+      "sceneId": "cta",
+      "chapter": "まとめ",
+      "narration": "答えに詰まった分野から、次の一手を決めます。土工と軟弱地盤は、用語を図と一緒に説明できるようにします。コンクリートと品質管理は、温度の数字と検査の方法を紙に書きます。安全管理と施工計画、建設副産物は、基準の数字と作業の順番を言えるようにします。経験記述は、自分の工事で現場状況と課題を書き出すところから始めます。経験記述と学科記述をまとめて練習したい方には、予想模試も収録した1級土木の二次検定まるごとパックを、概要欄で案内しています。",
+      "caption": "分野ごとの次の一手",
+      "visual": {
+        "kind": "points",
+        "heading": "分野ごとの次の一手",
+        "items": [
+          "土工・コンクリート・品質：用語と数字を書く",
+          "安全・施工計画・副産物：基準と手順を言う",
+          "経験記述：自分の工事で書き出す",
+          "二次検定まるごとパック（概要欄）"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
+      "start": 228,
+      "end": 263
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "cover",
+    "coverRevision": "cover-pop-20261222",
+    "layout": "quiz"
+  }
+}

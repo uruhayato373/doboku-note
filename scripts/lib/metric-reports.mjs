@@ -15,6 +15,7 @@ import { isAbsolute, join } from 'node:path';
 import { datasetFiles, datasetPath } from './datasets.mjs';
 import { jstDayOf } from './jst-date.mjs';
 import { writeJson } from './json-io.mjs';
+import { packReports, unpackReports } from './report-columns.mjs';
 
 /** 種類 id → 取得元とファイル内の枠の名前（枠の名前は移す前のファイル名の前半） */
 export const REPORT_KINDS = Object.fromEntries([
@@ -55,7 +56,7 @@ export function jstDayOfStamp(stamp) {
 
 function readDay(root, abs) {
   if (!existsSync(abs)) return null;
-  return JSON.parse(readFileSync(abs, 'utf8'));
+  return unpackReports(JSON.parse(readFileSync(abs, 'utf8')));
 }
 
 /**
@@ -71,8 +72,9 @@ export function writeReport(root, id, data, { stamp = nowStamp() } = {}) {
   const section = k.section + (data?.meta?.windowKind === 'month' && id === 'ga4.cta-clicks-by-label' ? MONTH_SUFFIX : '');
   day.reports[section] = { stamp: stamp.replace(/Z$/, ''), ...data };
   day.reports = Object.fromEntries(Object.entries(day.reports).sort(([a], [b]) => a.localeCompare(b)));
-  // GSC は全検索語とページの明細で Git の 4 MiB 上限を超えるため、行数を絞らず字下げを省く。
-  writeJson(root, file, day, { compact: k.source === 'gsc' });
+  // 明細が Git の 4 MiB 上限を超えるため、行数を絞らず字下げを省く。
+  // GA4 はさらに列名を 1 回だけ書く形に詰める（読むときに戻す・DN-0749）。
+  writeJson(root, file, k.source === 'ga4' ? packReports(day) : day, { compact: true });
   return { file, ref: `${file}#${section}` };
 }
 
