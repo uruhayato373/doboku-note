@@ -14,6 +14,7 @@
  *   - imagePage は切り出したページ。キャプションがページの末尾で図が次のページにあるときは sourceRef と違う
  *   - bbox は 270dpi のページ画像のピクセル。file の画像は bbox で切った後、幅 1200px を超えるものだけ縮めている
  *
+ *   - rotate（任意）は、横向きに綴じた図を bbox で切った後に右へ回した角度（東北の参考資料 16-1。幅は 1600px まで・DN-1054）
  *   - 表の領域・組み直した表の中に出た図のキャプション（DN-0881）は、sourceRef にその表の SourceRef のページを書く
  *
  * 生成器（build-standard-articles.mjs）はこの台帳を読んでキャプションの位置に <ArticleImage> を差し込み、
@@ -86,7 +87,7 @@ export function renderFigureImage(documentKey, entry) {
 // 保安施設の標準図の題名（`Ａ―３型 標準図 ４車線以上 …`）。原本では題名の下が図で、テキスト層には題名しか無い。
 // テキスト層で崩れて段落の途中に来る（`目地シール作業等（…） 夜間工Ｄ―１型 標準`）ので位置を問わない（DN-1053）。
 // 図を切り出した文書だけが設定 documents.<文書>.standardFigureTitles で有効にする（図の無い文書で検査 20 を落とさないため）
-export const RE_STANDARD_FIGURE_TITLE = /[Ａ-ＺA-Z](?:[―－-][０-９0-9]+)?[\s　]*型[\s　]*標準/;
+export const RE_STANDARD_FIGURE_TITLE = /[Ａ-ＺA-Z][\s　]*(?:[―－-][\s　]*[０-９0-9]+)?[\s　]*型[\s　]*標[\s　]*準/;
 /** 図のキャプションか。図の番号で始まるもの。standardTitles のときは標準図の題名も */
 export const isFigureCaption = (text, { standardTitles = false } = {}) =>
   /^図[\s　]*[-−－]?[\s　]*[0-9０-９]/.test(text) || (standardTitles && RE_STANDARD_FIGURE_TITLE.test(text));
