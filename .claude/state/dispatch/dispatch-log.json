@@ -21461,6 +21461,22 @@
       "changes": {
         "時期": "2026-12"
       }
+    },
+    {
+      "id": "DN-1530",
+      "at": "2026-12-22",
+      "task": "過去問 38 ページの解説で、一次資料で未確認の補足説明を原典と照合するか書き直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "一次資料で確認できた点は残し、根拠の見つからない 18 か所は数値や理由を外して公式正答の範囲へ書き直した。測量士は国土地理院の新旧対照表と照合し直し不要。check-answer-marks・問題台帳を通過",
+      "commit": "4ae079f6632d",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
