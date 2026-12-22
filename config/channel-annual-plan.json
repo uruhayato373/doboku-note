@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "_doc": "docs/marketing/02_チャネル動線設計.md（チャネル横断の役割）・docs/marketing/05_動画コンテンツ運用設計.md（動画）。チャネルの年間の枠と型の正本。slots・entries・cycle・metrics は YouTube、channels は X・Instagram の枠と型を持つ。枠の stance は config.competitor-positions の立ち位置を指す。materials は entries と primaryCta に無い材料だけを持ち、写さない。編集後は check-channel-plan・check-youtube-plan・check-competitor-positions を通す",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-22",
   "cycle": {
     "id": "2026-11_2027-10",
     "window": {
@@ -36,7 +36,13 @@
       }
     ],
     "calendarBasis": "2027 年度の日程は公式発表前で確定しない。window の月は config/exam-calendar.json の 2026 年度の実績を目安にした仮の月で、anchors の行事が公式に出たら改める。試験日はこの設定へ写さない",
-    "frontLoad": {"from": "2026-11-13", "to": "2026-12-15", "weeklyMax": 14, "why": "在庫の通常動画とショートをできるだけ短期間に全部出す（運営者の決定・2026-11-12）。この間は枠の時期を問わず、通常動画を 1 日 2 本まで出す。在庫が尽きる 12 月上旬の後は、元の週 2 本（山場 3 本）に戻す（同日の決定・DN-1145）。時刻と 1 日の本数は config/video-auto-publish.json", "decidedAt": "2026-11-12"}
+    "frontLoad": {
+      "from": "2026-11-13",
+      "to": "2026-12-15",
+      "weeklyMax": 14,
+      "why": "在庫の通常動画とショートをできるだけ短期間に全部出す（運営者の決定・2026-11-12）。この間は枠の時期を問わず、通常動画を 1 日 2 本まで出す。在庫が尽きる 12 月上旬の後は、元の週 2 本（山場 3 本）に戻す（同日の決定・DN-1145）。時刻と 1 日の本数は config/video-auto-publish.json",
+      "decidedAt": "2026-11-12"
+    }
   },
   "metrics": {
     "primary": [
@@ -2798,6 +2804,46 @@
           "docs/marketing/06b_販売動線分析_ちゃんさと_2026-09.md:11"
         ],
         "next": "無料版の視聴維持と模試の販売を見る"
+      }
+    },
+    {
+      "id": "c1-sokuho-2027",
+      "exam": "civil-construction-1",
+      "format": "exam-sokuho",
+      "title": "1級一次 公式の正答が出た日の解説（試行）",
+      "stance": "civil-second-answer",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-07",
+        "to": "2027-07"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "civil-1-niji-marugoto-pack"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
+      "reason": {
+        "reader": "自分の答えが合っていたか、なぜ違ったかを当日のうちに知りたい",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "公式の正答での数え方と、間違えやすい問の理由を無料で示し、二次の準備へつなぐ",
+        "demand": "ひげごろーの1級二次の解答速報は 24,205 回、自社の2級二次の解答ページは試験後 28 日で 5,222 クリック",
+        "evidence": [
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md:47"
+        ],
+        "next": "28 日の再生と平均視聴率を通常動画と比べて、次の年も出すか決める"
       }
     },
     {
