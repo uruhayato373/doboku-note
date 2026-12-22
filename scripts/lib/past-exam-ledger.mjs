@@ -100,11 +100,17 @@ export const LEDGER_EXAMS = {
   },
   'pe-first-stage': {
     quizExam: 'pe-first-stage',
-    source: { kind: 'quiz' },
+    // 環境部門は演習データに入れていないので、記事の MDX を直接読んで足す（source.mdx・DN-1045）。
+    // ID は演習データが作る形（<年度>-environment-ⅲ-<番号>。H23・H24 の専門科目は ⅳ）に揃える。演習へ足しても ID は変わらない
+    source: { kind: 'quiz', mdx: { dir: 'pe-first-stage', article: /^[hr]\d{2}(?:-retry)?-environment$/, headingId: (h, slug) => {
+      // 見出しは NFKC 正規化されて届く（Ⅲ → III）
+      const m = /^(III|IV)-(\d+)$/.exec(h);
+      return m ? `${slug}-${m[1] === 'III' ? 'ⅲ' : 'ⅳ'}-${m[2]}` : null;
+    } } },
     locate(id, q) {
-      const m = /^([hr]\d{2})(-retry)?-(basic|aptitude|construction|water-supply)-(.+)$/.exec(id);
+      const m = /^([hr]\d{2})(-retry)?-(basic|aptitude|construction|water-supply|environment)-(.+)$/.exec(id);
       if (!m) return null;
-      const section = { basic: '基礎科目', aptitude: '適性科目', construction: '09 建設部門', 'water-supply': '10 上下水道部門' }[m[3]];
+      const section = { basic: '基礎科目', aptitude: '適性科目', construction: '09 建設部門', 'water-supply': '10 上下水道部門', environment: '19 環境部門' }[m[3]];
       const retry = Boolean(m[2]);
       const slug = String(q?.articlePath || '').split('/').pop() || `${m[1]}${m[2] || ''}-${m[3]}`;
       return {
@@ -262,15 +268,21 @@ export async function enumerateQuestions(qualification, root = REPO_ROOT) {
     const src = readJson(root, cfg.source.path);
     return (src.years || []).flatMap((y) => (y.questions || []).map((q) => ({ id: q.id, correct: q.correct ?? q.correctNum ?? null })));
   }
-  if (cfg.source.kind === 'mdx') {
-    const files = listSiteMdx({ dir: join(root === REPO_ROOT ? SITE_CONTENT_ROOT : join(root, 'content', 'site'), cfg.source.dir), articleOnly: true })
-      .filter((f) => cfg.source.article.test(basename(dirname(f))))
-      .sort();
-    return files.flatMap((f) => parseMdxQuestions(readFileSync(f, 'utf8'), { dir: cfg.source.dir, slug: basename(dirname(f)), headingId: cfg.source.headingId }));
-  }
+  if (cfg.source.kind === 'mdx') return enumerateMdxQuestions(cfg.source, root);
   const { SOURCES, buildDataset } = await import('../build/build-quiz-data.mjs');
   const source = SOURCES.find((s) => s.exam === cfg.quizExam);
-  return buildDataset(source).questions.map((q) => ({ id: q.id, correct: q.correct ?? null, articlePath: q.articlePath }));
+  const quiz = buildDataset(source).questions.map((q) => ({ id: q.id, correct: q.correct ?? null, articlePath: q.articlePath }));
+  if (!cfg.source.mdx) return quiz;
+  // 演習データに入った記事の分は演習データを正とする（二重に数えない）
+  const inQuiz = new Set(quiz.map((q) => q.id));
+  return [...quiz, ...enumerateMdxQuestions(cfg.source.mdx, root).filter((q) => !inQuiz.has(q.id))];
+}
+
+function enumerateMdxQuestions({ dir, article, headingId }, root) {
+  const files = listSiteMdx({ dir: join(root === REPO_ROOT ? SITE_CONTENT_ROOT : join(root, 'content', 'site'), dir), articleOnly: true })
+    .filter((f) => article.test(basename(dirname(f))))
+    .sort();
+  return files.flatMap((f) => parseMdxQuestions(readFileSync(f, 'utf8'), { dir, slug: basename(dirname(f)), headingId }));
 }
 
 /** 在庫台帳の 1 年度のファイルから、正規表現に当たる問題・正答のファイルを選ぶ（1 つに決まらなければ null） */
