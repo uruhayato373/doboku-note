@@ -144,3 +144,4 @@
 - [details 内の波括弧](reference_mdx_details_bare_braces.md) — 裸で書くと式として実行・バッククォートで囲む
 - [note 添付の日次上限](reference_note_attach_daily_limit.md) — 90 回が目安・全セッション合算・台帳で数える
 - [ログインの要る読み取りはしない](feedback_no_adhoc_login_reads.md) — 一時スクリプトは拒否をすり抜ける・公開 API と台帳で調べる
+- [Xcode 更新で git が止まる](reference_xcode_update_blocks_git.md) — 許諾は運営者・DEVELOPER_DIR で回避
