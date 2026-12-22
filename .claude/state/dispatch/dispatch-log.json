@@ -21268,6 +21268,22 @@
       "changes": {
         "時期": "2026-12"
       }
+    },
+    {
+      "id": "DN-0600",
+      "at": "2026-12-22",
+      "task": "過去問記事から一問一答（読み上げ）を作る生成器と quiz 形式のレンダーを作り、1級一次の 1 分野 20 問を試作する",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-10-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "生成器 build-quiz-pack と quiz 形式の画面、1級一次・法規20問の試作（6分55秒・8章）を作り、内容の採点2.83・BLOCK 0、画面確認 pass、音声照合・関門に合格。quiz-tts は trial。公開は年間計画の枠 c1-ichiji-quiz-houki で承認後に予約",
+      "commit": "19be8f694172",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
