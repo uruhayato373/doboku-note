@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
 import * as SCHEMAS from '../scripts/lib/dataset-schemas.mjs';
 import { DATASETS, listAreaFiles, matchFiles } from '../scripts/lib/datasets.mjs';
+import { readDatasetFile } from '../scripts/lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 
 const { isMonday, sumEquals, uniqueBy, versioned } = SCHEMAS;
@@ -44,10 +44,7 @@ test('note 同期は日次上限の未反映を deferred として残し、旧�
 
 const files = ['config', 'data'].flatMap((area) => listAreaFiles(ROOT, area, { tracked: true }));
 const { byId: filesById } = matchFiles(files);
-const readValue = (file) => {
-  const text = readFileSync(join(ROOT, file), 'utf8').replace(/^﻿/, '');
-  return file.endsWith('.jsonl') ? text.split(/\r?\n/).filter((l) => l.trim()).map((l) => JSON.parse(l)) : JSON.parse(text);
-};
+const readValue = (file) => readDatasetFile(ROOT, file);
 /** データセットの最新ファイルの中身（無ければ null） */
 const latest = (id) => {
   const file = (filesById.get(id) ?? [])[0];
