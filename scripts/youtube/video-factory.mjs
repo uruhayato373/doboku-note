@@ -162,7 +162,7 @@ async function render() {
   const engine = await ensureVoicevox();
   try {
     const run = (cmd, argv) => execFileSync(cmd, argv, { cwd: ROOT, stdio: 'inherit' });
-    run(process.execPath, ['scripts/build/render-longform.mjs', '--pack-dir', join(ROOT, packDirOf(pack)), '--speaker', '13', '--loudnorm', '--resume']);
+    run(process.execPath, ['scripts/build/render-longform.mjs', '--pack-dir', join(ROOT, packDirOf(pack)), '--speaker', '13', '--loudnorm', '--resume', '--refresh-png']); // --resume だけだと、原稿を直しても前の画面が残る
     run('npm', ['run', '-s', 'media', '--', 'verify-render', '--work', pack]);
     if (pub.revisionOf) {
       run('npm', ['run', '-s', 'media', '--', 'promote', '--candidate', '--pub', pub.revisionOf, '--commit']);
