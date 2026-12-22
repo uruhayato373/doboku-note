@@ -16,6 +16,7 @@
  *   node scripts/kindle/kdp-publish.mjs --id <id>                    # 新規提出(下書き保存まで・出版せず)＋チェックリスト
  *   node scripts/kindle/kdp-publish.mjs --id <id> --commit-publish   # 上記＋出版(不可逆)＋出版後検証
  *   node scripts/kindle/kdp-publish.mjs --sync-status                # catalog 各冊を本棚でタイトル検索し {asin,status,提出日} を突合
+ *   node scripts/kindle/kdp-publish.mjs --select-status [--ids <id,...>]  # KDP セレクトの登録・期間・自動更新を冊ごとに読む(読み取りのみ)
  *   node scripts/kindle/kdp-publish.mjs --id <id> --update-manuscript [--commit [--commit-publish]]
  *                                                             # LIVE本の原稿だけを差し替え(--commit-publish で再出版)
  *   node scripts/kindle/kdp-publish.mjs --id <id> --publish-only --commit-publish
@@ -65,6 +66,7 @@ const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] :
 const ID = getArg('--id');
 const COMMIT_PUBLISH = argv.includes('--commit-publish');
 const MODE_SYNC = argv.includes('--sync-status');
+const MODE_SELECT = argv.includes('--select-status');
 const MODE_LIST = argv.includes('--list-drafts');
 const MODE_DELETE = argv.includes('--delete-drafts');
 const MODE_DUMP = argv.includes('--dump');
@@ -74,8 +76,8 @@ const MODE_SET_PRICE = argv.includes('--set-price');
 const MODE_UPDATE_MANUSCRIPT = argv.includes('--update-manuscript');
 const MODE_UPDATE_COVER = argv.includes('--update-cover');
 const COMMIT = argv.includes('--commit');
-const BOOKLESS = MODE_SYNC || MODE_LIST || MODE_DELETE;
-if (!ID && !BOOKLESS) { console.error('--id <book id> required（または --sync-status / --list-drafts / --delete-drafts）'); process.exit(1); }
+const BOOKLESS = MODE_SYNC || MODE_SELECT || MODE_LIST || MODE_DELETE;
+if (!ID && !BOOKLESS) { console.error('--id <book id> required（または --sync-status / --select-status / --list-drafts / --delete-drafts）'); process.exit(1); }
 
 const defaults = getDefaults();
 
@@ -728,6 +730,46 @@ try {
       process.exit(1);
     }
     process.exit(0);
+  }
+
+  // ═══ MODE: --select-status（KDP セレクトの管理画面を冊ごとに開いて読む・保存は押さない）════
+  if (MODE_SELECT) {
+    const only = (getArg('--ids') || '').split(',').map((x) => x.trim()).filter(Boolean);
+    const books = (readCatalog()?.books || []).filter((b) => b.draftAsin && (only.length ? only.includes(b.id) : ['live', 'in_review'].includes(b.status)));
+    if (!books.length) { console.error('ABORT: 対象の本が無い（検査不成立）'); await ctx.close(); process.exit(1); }
+    const items = [];
+    for (const b of books) {
+      await page.goto(`https://kdp.amazon.co.jp/action/bookshelf.kindlepromotions/title-setup/${b.draftAsin}/promotion-manager`, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
+      if (/\/ap\/signin/.test(page.url())) { console.error(`ABORT: KDP が再認証を要求（${b.id}）→ npm run auth:login -- --service kdp`); break; }
+      const body = () => page.evaluate(() => document.body.innerText || '').catch(() => '');
+      let text = '';
+      for (let t = 0; t < 15 && !/登録ステータス|^KDP セレクトに登録$/m.test(text); t++) { await sleep(1000); text = await body(); }
+      const pick = (re) => (text.match(re) || [])[1]?.trim() ?? null;
+      const status = pick(/登録ステータス:\s*([^\n]+)/) ?? (/^KDP セレクトに登録$/m.test(text) ? '未登録' : null); // 未登録の本はステータスの行が無く「登録」ボタンだけが出る
+      // 自動更新の欄は「登録の管理」を開くまで中身が入らない（閉じたままだと常に未チェックに見える・2026-12-22 実測）。
+      // 開いて読むだけで保存は押さない。欄が見えなければ null（＝読めない）にし、オフと混ぜない。
+      let autoRenew = null, cancelUntil = null; // 登録直後（3 日）は自動更新の欄が無く、取り消しの期限だけが出る
+      if (status && /登録中/.test(status)) {
+        // Amazon のボタンは文字の上に透明な input が重なり、文字へのクリックは届かない。同じ .a-button の中の input / button を押す
+        const manage = page.locator('.a-button', { hasText: /^\s*KDP セレクトへの登録の管理\s*$/ }).first();
+        await manage.locator('input, button, a').first().click({ timeout: 5000 }).catch((e) => console.log(`[select] ${b.id} 登録の管理を開けない: ${String(e.message).split('\n')[0]}`));
+        const box = page.locator('#exclusivityRenewalCheckBox');
+        for (let t = 0; t < 8 && autoRenew === null && !cancelUntil; t++) {
+          await sleep(1000);
+          if (await box.isVisible().catch(() => false)) { await sleep(1500); autoRenew = await box.isChecked().catch(() => null); }
+          else if (await page.locator('#exclusivityOptOutCheckBox').isVisible().catch(() => false)) cancelUntil = ((await body()).match(/登録のキャンセルは\s*(\d+月\s*\d+,\s*\d{4}\s*P[DS]T)/) || [])[1] ?? null;
+        }
+        if (only.length === 1) await shot(page, 'select');
+      }
+      const it = { id: b.id, asin: b.asin ?? null, status, start: pick(/期間の開始日:\s*([^\n]+)/), end: pick(/期間の終了日:\s*([^\n]+)/), autoRenew, cancelUntil };
+      items.push(it);
+      console.log(`[select] ${b.id} ${it.status ?? '読めず'} / ${it.start ?? '-'} 〜 ${it.end ?? '-'} / 自動更新 ${it.autoRenew === null ? (it.cancelUntil ? `欄なし（${it.cancelUntil} まで取り消し可）` : it.status === '未登録' ? '-' : '読めず') : it.autoRenew ? 'オン' : 'オフ'}`);
+    }
+    writeFileSync(join(TMP, 'kdp-select-status.json'), JSON.stringify(items, null, 2) + '\n');
+    const bad = items.filter((i) => !i.status || (/登録中/.test(i.status) && i.autoRenew === null && !i.cancelUntil));
+    console.log(`[select] 対象 ${books.length} 冊・読めた ${items.length - bad.length} 冊${bad.length ? `・読めない欄あり ${bad.map((i) => i.id).join(', ')}` : ''} → .tmp/kdp-select-status.json`);
+    await ctx.close();
+    process.exit(items.length === books.length && !bad.length ? 0 : 1);
   }
 
   // ═══ MODE: --list-drafts（本棚を .tmp へ・読み取りのみ）════

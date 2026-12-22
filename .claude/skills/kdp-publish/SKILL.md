@@ -119,6 +119,12 @@ npm run kdp-batch -- --draft-only f-10       # 下書きまで
 確かめる（制限に当たっても**本は作成されない**ので状態は汚れない）。まとめて出さず分割する。
 提出のペースと公開の期限 → [strategy.md](../../../content/kindle/strategy.md) §4。
 
+### KDP セレクトの状態（読み取り）
+```
+node scripts/kindle/kdp-publish.mjs --select-status [--ids c-01,c-02]   # .tmp/kdp-select-status.json
+```
+登録・期間の終了日・自動更新を冊ごとに読む。保存は押さない。上の「提出前の確認」はこれで行う。`autoRenew: null` は読めなかった意味で、オフではない（exit 1）。
+
 ### 状態同期（LIVE 化の記録・重複突合）
 ```
 node scripts/kindle/kdp-publish.mjs --sync-status   # .tmp/kdp-sync-status.json
