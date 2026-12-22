@@ -897,7 +897,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ippanron-1",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-ippanron-1",
       "relatedTo": "pe-construction/pe-fugoukaku-toan/youtube.longform",
       "idException": "imported-before-cutover",
@@ -924,7 +924,8 @@
       },
       "times": {
         "rendered": "2026-11-21T13:02:47.927Z",
-        "uploaded": "2026-11-22T13:01:14.422Z"
+        "uploaded": "2026-11-22T13:01:14.422Z",
+        "scheduled": "2026-12-22T04:54:12.999Z"
       },
       "delivery": {
         "inputSha256": "e5266698c198f046687e47164aa031719e3b0f0d35446e956e9d4199645ab408",
@@ -941,7 +942,10 @@
           "https://i9.ytimg.com/vi/ggOr74pTYpc/maxresdefault.jpg?sqp=CNDOi9gG&rs=AOn4CLCshdNCuqNAs2TmivzpOyqZzidyYw",
           "https://i9.ytimg.com/vi/ggOr74pTYpc/sardefault.jpg?sqp=CNDOi9gG&rs=AOn4CLCUMV_wHCQY9VwrpKnXYEyZmEPM1w"
         ],
-        "thumbnailAcceptedAt": "2026-11-22T13:01:34.370Z"
+        "thumbnailAcceptedAt": "2026-11-22T13:01:34.370Z",
+        "scheduleRequestedAt": "2026-12-22T04:54:09.437Z",
+        "scheduleAt": "2026-12-24T22:30:00Z",
+        "scheduledVerifiedAt": "2026-12-22T04:54:12.999Z"
       },
       "platform": {
         "id": "ggOr74pTYpc",
