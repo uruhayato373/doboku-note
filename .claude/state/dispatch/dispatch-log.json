@@ -20760,6 +20760,39 @@
       "commit": "e44fef3a87de",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-0426",
+      "at": "2026-12-22",
+      "task": "年度切替後、年度表現の陳腐化検査を ci:true へ上げて 0 件まで追う",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-09-17",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "前倒し",
+      "verification": null,
+      "commit": "af4dcf55d67c",
+      "changes": {
+        "時期": "2026-12..2027-03"
+      }
+    },
+    {
+      "id": "DN-0426",
+      "at": "2026-12-22",
+      "task": "年度切替後、年度表現の陳腐化検査を ci:true へ上げて 0 件まで追う",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-09-17",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "当年度を資格ごとに判定し、日付・統計・改正・範囲の端を除いた。92 件のうち本当に古い 3 件（管工事の概要）を令和9年度へ更新して 0 件。対象 1,021 記事。壁時計に依存しなくなったので ci:true のまま常設した",
+      "commit": "af4dcf55d67c",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }

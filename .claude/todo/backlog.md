@@ -1688,12 +1688,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-0426] 年度切替後、年度表現の陳腐化検査を ci:true へ上げて 0 件まで追う
-タグ: [コンテンツ品質] [時期:2027-01..2027-03] [領域:サイト] [種類:改善] [起票:2026-09-17] [期日:2027-01-31]
-
-**済み**: 検査 `check-year-staleness`（`ci:false`・report）は配線済み。対象は `content/site/**` の frontmatter title/seoTitle/description で、当年度は `exam-calendar.json` の最大値。現状 5 件 warn は「令和X年度からY年度まで」型の歴史的レンジ引用の偽陽性。
-
-**残り**: 次の年度切替（2027年1月）の直後に quality-audit.mjs の `year-staleness` エントリを `ci:true` へ上げ、週次レビューで一覧を見ながら 2 週間以内に 0 件（または全件を年度スラッグ除外に追加）へ収束させたら `ci:false` へ戻し、このカードを削除する。
 
 ### [DN-0224] 教材の原典待ち論点を復旧し記事・図解・SNSとの対応を再照合する
 タグ: [コンテンツ品質] [領域:教材] [時期:2027-02] [種類:改善] [起票:2026-09-14] [検証:check-content-expansion:linked]
