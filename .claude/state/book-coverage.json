@@ -2133,6 +2133,82 @@
         }
       ]
     },
+    "surveyor-assistant-200q": {
+      "candidates": {
+        "generatedAt": null,
+        "units": 253,
+        "textUnits": 151,
+        "examUnits": 10,
+        "covered": 7,
+        "partial": 57,
+        "gap": 87
+      },
+      "verdict": {
+        "judged": 151,
+        "covered": 89,
+        "partial": 15,
+        "gap": 12,
+        "outOfScope": 35,
+        "additions": 13
+      },
+      "judgedAt": "2026-12-22",
+      "judgedHead": "043367503e777aa0f483f8a7ed50971f8df07e48",
+      "expansions": [
+        {
+          "article": "surveyor/guide-assistant-takuitsu",
+          "commits": [
+            "b9f2ec016"
+          ]
+        },
+        {
+          "article": "surveyor/guide-assistant-keisan",
+          "commits": [
+            "b9f2ec016"
+          ]
+        },
+        {
+          "article": "surveyor/guide-gogo-bunya",
+          "commits": [
+            "b9f2ec016"
+          ]
+        }
+      ]
+    },
+    "surveyor-calc-strategy": {
+      "candidates": {
+        "generatedAt": null,
+        "units": 357,
+        "textUnits": 81,
+        "examUnits": 0,
+        "covered": 6,
+        "partial": 39,
+        "gap": 36
+      },
+      "verdict": {
+        "judged": 81,
+        "covered": 21,
+        "partial": 5,
+        "gap": 5,
+        "outOfScope": 50,
+        "additions": 7
+      },
+      "judgedAt": "2026-12-22",
+      "judgedHead": "043367503e777aa0f483f8a7ed50971f8df07e48",
+      "expansions": [
+        {
+          "article": "surveyor/guide-assistant-keisan",
+          "commits": [
+            "b9f2ec016"
+          ]
+        },
+        {
+          "article": "surveyor/guide-assistant-takuitsu",
+          "commits": [
+            "b9f2ec016"
+          ]
+        }
+      ]
+    },
     "weather-disaster-basics": {
       "candidates": {
         "generatedAt": null,
