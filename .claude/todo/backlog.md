@@ -1323,21 +1323,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-1063] YouTube の維持率曲線を取り、場面ごとの離脱を台本の Writer と QA に渡す
-タグ: [領域:SNS] [時期:2026-11..2026-12] [種類:改善] [起票:2026-11-10] [進行中]
-
-**起点**: `npm run youtube-analytics`（CI の `fetch-metrics.yml`）は、28 日窓の視聴回数・平均視聴時間・平均視聴率・流入元を `data/youtube/analytics/` へ取っている（2026-11-08 は 25 本すべて計測）。ただ、動画のどこで離れたかの維持率曲線は取っていない。台本を書く `video-script-writer` と採点する `video-content-qa` もこのデータを読んでいない。公開済みの成績が、次の台本に反映されない。
-
-**やること**:
-1. `scripts/lib/youtube-analytics-report.mjs` に、動画ごとの維持率曲線を足す（`dimensions: elapsedVideoTimeRatio`、`metrics: audienceWatchRatio,relativeRetentionPerformance`）。記録の型は `scripts/lib/dataset-schemas-market.mjs` に足し、`check-youtube-analytics` で対象数と取得数を照合する。会社 PC からは API に届かないので、取得は CI で行う
-2. 曲線を storyboard の場面の秒数に重ね、場面ごとの離脱を出す要約を作る（パックごと・型ごと）。視聴回数が基準に届かない動画は「判断できない」と出し、平均や傾向に混ぜない
-3. その要約を `video-script-writer` と `video-content-qa` の入力に結ぶ（同じ型の過去の離脱の多い場面の傾向を、台本の指示として渡す）。エージェントを変えたら同じ commit で registry を更新する
-
-**完了条件**: CI の取得で維持率曲線が記録され、`check-youtube-analytics` が対象数と取得数を出して通る。基準に届いた動画では、場面ごとの離脱の要約が出る。Writer と QA の定義が、その要約を読む手順を持っている。
-
-**済み**: 1〜3 は実装済み（PR #1564。判定は再生 50 回以上の動画だけ）。CI（毎週金曜）で維持率曲線は取れており、Writer と QA の定義に読む手順もある。
-
-**進み（2026-11-24）**: CI（毎週金曜）で維持率曲線は取れている。最新 data/youtube の 2026-11-20 は 59 本中 21 本の曲線（38 本は行なし・失敗 0）、50 再生を超えた 13 本のうち 12 本に曲線がある。Writer と QA の定義に読む手順もある。残り: (1) 手元の check-youtube-analytics が exit 1（対象 68 本・記録 59 本＝11/20 より後に公開した 9 本が未計測）。次の金曜の取得で通るか確かめる（2026-12-08 の手元の実行も exit 1: 現役の公開動画 110 本に対し維持率曲線の対象 102 本）。(2) youtube-retention-summary で場面ごとの離脱が出たのは 3 本だけで、50 回を超えた残り 10 本が要約から外れる理由（ショートの型・storyboard の有無）を確かめる。
 
 ### [DN-1054] 東北の参考資料 16-1 の保安施設の標準図（横向きの 1 ページ 1 図）を原本から切り出して入れる
 タグ: [領域:サイト] [時期:2026-11..2026-12] [種類:不具合] [起票:2026-11-09]

@@ -18736,6 +18736,22 @@
         "ref": "check-exam-facts-in-articles"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1063",
+      "at": "2026-12-22",
+      "task": "YouTube の維持率曲線を取り、場面ごとの離脱を台本の Writer と QA に渡す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-10",
+      "executor": "claude",
+      "session": "daily-2026-12-18",
+      "outcome": "done",
+      "note": "",
+      "verification": "運営者の指示（2026-12-22）で、残っていた担当登録のまま完了にする。check-youtube-analytics exit 0（対象127・記録127・維持率 取得31・行なし96・失敗0・取得後に公開1）。youtube-retention-summary は8本で場面ごとの離脱を出す。出ない119本は Shorts 35・維持率の行なし71・50回未満13。Writer と QA の定義に読む手順あり",
+      "commit": "7489d9f55efb",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
