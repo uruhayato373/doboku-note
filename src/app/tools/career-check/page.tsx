@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { CAREER_HUB_ENTRIES, CAREER_HUB_SLUG } from "@/config/career-pathways";
 import CareerCheckClient from "./CareerCheckClient";
+import TreatmentCompare from "./TreatmentCompare";
 import { getPublicDocPath } from '@/lib/content-routes';
 import { DEFAULT_OG_IMAGE } from '@/lib/metadata';
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
@@ -54,6 +55,7 @@ export default function CareerCheckPage() {
       affiliate={false}
     >
       <CareerCheckClient builtAt={BUILT_AT} />
+      <TreatmentCompare />
 
       {/*
         JavaScript が無効でも、hub と 5 本の柱へ到達できるようにする素のリンク。

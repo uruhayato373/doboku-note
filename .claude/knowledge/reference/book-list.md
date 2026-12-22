@@ -16,23 +16,6 @@ doboku-note のコンテンツから紹介する書籍の手動キュレーシ�
 3. **アソシエイトタグ**: 列には**含めない**（リンク生成時に動的付与する想定）。書誌情報のみ管理
 4. **用途メモ**: 「どのページから紹介するか」「どの章が刺さるか」を必ず記録（紹介文の根拠になる）
 5. **改訂版が出たら**: 旧版は行を残しつつ「絶版/旧版」マーク、新版を別行で追加
-6. **PA-API 移行時**: この表の `ASIN` 列を seed として `scripts/fetch-amazon-books.mjs` で取得 → JSON 化
-
-## 現フェーズ方針（2026-05-19 決定）
-
-**ASIN 蓄積に専念し、リンク生成は後回し**。理由は以下:
-
-- もしも経由「Amazon.co.jp 商品購入」は 2026-05-16 申請。**現在の提携状態は未確定**（2026-07-27 実機調査で doboku-note の提携中一覧に出ず、解除か『かんたんリンク』が別枠かは未確認。書籍アフィリ自体が廃止済みなので実害なし）→ `data/affiliate/catalog.json` の `_openQuestions`
-- Amazon直接アソシエイトは未申請
-- 承認結果が出るまでリンクURL形式（もしも経由 vs Amazon直接）が確定しない
-
-このため当面の作業は:
-
-1. ASIN 列を手入力で埋める（ブラウザでAmazon商品ページを開いて URL の `/dp/XXXXXXXXXX` 部分をコピー）
-2. リンク生成（`<BookCard asin="..." />` コンポーネント実装、もしもURL組み立て）は**もしも承認後に着手**
-3. 環境変数 `.claude/config/affiliate-ids.json`（.gitignore 配下）に ID を保管する設計はその時点で確定させる
-
-ASIN が分かれば後の自動化はすべて可能なので、いまは ASIN 取得が最優先タスク。
 
 ## 列定義
 
@@ -159,12 +142,3 @@ ASIN が分かれば後の自動化はすべて可能なので、いまは ASIN 
 - [content-authoring.md](./content-authoring.md) — MDX 執筆時の参考文献記法
 - [data-storage-decision.md](./data-storage-decision.md) — 書誌データの保存形態（frontmatter + JSON 方針）
 
-## 移行ロードマップ
-
-| Phase | 状態 | 内容 |
-|---|---|---|
-| Phase 0 | **現在** | この .md を手動編集して書籍リストを蓄積 |
-| Phase 1 | 未着手 | アソシエイト本審査通過（180日以内に適格販売3件） |
-| Phase 2 | 未着手 | PA-API キー発行 → `scripts/fetch-amazon-books.mjs` 実装 |
-| Phase 3 | 未着手 | `src/config/amazon-books.json` 自動生成 + `<BookCard asin="..." />` コンポーネント |
-| Phase 4 | 未着手 | textbook/guide ページ末尾に「参考書籍」セクションを段階展開 |

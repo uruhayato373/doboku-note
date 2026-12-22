@@ -5,25 +5,2283 @@
   "verifiedEdition": "令和8年3月",
   "verifiedAt": "2026-12-22",
   "entries": [
-    {"article": "1-2-3-4", "item": 3, "doc": "civil-construction-1-primary-h25-a", "question": 5, "choice": 2, "topic": "補強盛土の基礎底面の仕上げ", "evidence": "不陸の整地を行なう"},
-    {"article": "1-2-4-4", "item": 5, "doc": "civil-construction-2-primary-h25", "question": 19, "choice": 3, "topic": "盛土路床の1層の仕上り厚", "evidence": "一層の仕上り厚を20㎝以下とし"},
-    {"article": "1-3-6-4", "item": 9, "doc": "civil-construction-2-primary-h21", "question": 6, "choice": 2, "topic": "打ち込んだコンクリートの横移動", "evidence": "型枠内で横移動させてはならない"},
-    {"article": "1-3-6-5", "item": 1, "doc": "civil-construction-1-primary-h25-a", "question": 9, "choice": 1, "topic": "棒状バイブレータと型枠バイブレータの使い分け", "evidence": "薄い壁等バイブレータの使用が困難な場所には、型枠バイブレータ"},
-    {"article": "1-3-6-5", "item": 3, "doc": "civil-construction-2-primary-h25", "question": 7, "choice": 3, "topic": "下層コンクリートへのバイブレータの挿入", "evidence": "下層のコンクリート中に10㎝程度挿入し"},
-    {"article": "1-3-6-6", "item": 1, "doc": "civil-construction-1-primary-h25-a", "question": 9, "choice": 3, "topic": "柱とスラブが連続する部位の打込み", "evidence": "沈下がほぼ終了してからスラブまたは梁のコンクリートを打設"},
-    {"article": "1-3-6-9", "item": 2, "doc": "civil-construction-2-primary-h21", "question": 8, "choice": 2, "topic": "打込み後のコンクリートの湿潤養生", "evidence": "十分な湿潤状態に保たなければならない"},
-    {"article": "1-3-7-4", "item": 3, "doc": "civil-construction-2-primary-h25", "question": 8, "choice": 2, "topic": "型枠に接するスペーサの材質", "evidence": "コンクリート製あるいはモルタル製"},
-    {"article": "1-3-10-2", "item": 1, "doc": "civil-construction-2-primary-h25", "question": 6, "choice": 4, "topic": "寒中コンクリートの材料の加熱", "evidence": "セメントはどんな場合でも直接これを熱してはならない"},
-    {"article": "3-2-3-23", "item": 5, "doc": "civil-construction-1-primary-h25-a", "question": 16, "choice": 3, "topic": "高力ボルトの締付け順序", "evidence": "中央のボルトから順次端部ボルトに向かって"},
-    {"article": "3-2-5-1", "item": 5, "doc": "civil-construction-1-primary-h25-a", "question": 22, "choice": 1, "topic": "石張り（積み）工の積み方", "evidence": "設計図書に示されていない場合は谷積"},
-    {"article": "3-2-6-3", "item": 22, "doc": "civil-construction-2-primary-h21", "question": 19, "choice": 3, "topic": "プライムコートに使う乳剤の種類", "evidence": "PK-3の規格に適合"},
-    {"article": "3-2-6-7", "item": 3, "doc": "civil-construction-1-primary-h25-a", "question": 28, "choice": 3, "topic": "安定処理路盤の施工継目", "evidence": "石灰を用いた場合には前日の施工端部を乱して"},
-    {"article": "3-2-6-7", "item": 4, "doc": "civil-construction-2-primary-h21", "question": 21, "choice": 1, "topic": "敷均し時の混合物の温度", "evidence": "混合物の温度は110℃以上"},
-    {"article": "3-2-6-7", "item": 4, "doc": "civil-construction-2-primary-h25", "question": 20, "choice": 4, "topic": "上層と下層の横継目の位置", "evidence": "各層の縦継目の位置を15㎝以上、横継目の位置を1m以上ずらさなければ"},
-    {"article": "3-2-6-9", "item": 4, "doc": "civil-construction-1-primary-h25-a", "question": 30, "choice": 4, "topic": "排水性舗装のタックコート", "evidence": "原則としてゴム入りアスファルト乳剤（PKR-T）"},
-    {"article": "3-2-6-9", "item": 4, "doc": "civil-construction-2-primary-h21", "question": 22, "choice": 3, "topic": "排水性舗装のタックコート", "evidence": "原則としてゴム入りアスファルト乳剤（PKR-T）"},
-    {"article": "3-2-6-12", "item": 12, "doc": "civil-construction-1-primary-h25-a", "question": 32, "choice": 2, "topic": "コンクリート版の後期養生", "evidence": "完全に湿潤状態になるよう散水"},
-    {"article": "9-1-4-9", "item": 6, "doc": "civil-construction-1-primary-h25-a", "question": 33, "choice": 2, "topic": "柱状ブロック工法の隣接ブロックのリフト差", "evidence": "上下流方向で4リフト、ダム軸方向で8リフト以内"}
+    {
+      "article": "1-1-1-2",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r08-kouki",
+      "question": 49,
+      "choice": 2,
+      "topic": "設計図書の範囲",
+      "evidence": "現場説明書及び現場説明に対する質問回答書"
+    },
+    {
+      "article": "1-1-1-2",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 49,
+      "choice": 1,
+      "topic": "設計図書の範囲",
+      "evidence": "現場説明書及び現場説明に対する質問回答書"
+    },
+    {
+      "article": "1-1-1-2",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r05-zenki",
+      "question": 44,
+      "choice": 1,
+      "topic": "設計図書の範囲",
+      "evidence": "現場説明書及び現場説明に対する質問回答書"
+    },
+    {
+      "article": "1-1-1-2",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 44,
+      "choice": 1,
+      "topic": "設計図書の範囲",
+      "evidence": "現場説明書及び現場説明に対する質問回答書"
+    },
+    {
+      "article": "1-1-1-2",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 44,
+      "choice": 3,
+      "topic": "設計図書の範囲",
+      "evidence": "現場説明書及び現場説明に対する質問回答書"
+    },
+    {
+      "article": "1-1-1-2",
+      "item": 6,
+      "doc": "civil-construction-2-primary-h27",
+      "question": 44,
+      "choice": 2,
+      "topic": "設計図書の範囲",
+      "evidence": "現場説明書及び現場説明に対する質問回答書"
+    },
+    {
+      "article": "1-1-1-13",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r01-b",
+      "question": 7,
+      "choice": 3,
+      "topic": "施工体制台帳の写しの提出",
+      "evidence": "その写しを監督職員に提出しなければならない"
+    },
+    {
+      "article": "1-1-1-13",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r02-b",
+      "question": 7,
+      "choice": 2,
+      "topic": "施工体系図の掲示",
+      "evidence": "工事関係者が見やすい場所及び公衆が見やすい場所に掲げる"
+    },
+    {
+      "article": "1-1-1-13",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r01-b",
+      "question": 7,
+      "choice": 2,
+      "topic": "施工体系図の掲示",
+      "evidence": "工事関係者が見やすい場所及び公衆が見やすい場所に掲げる"
+    },
+    {
+      "article": "1-1-1-37",
+      "item": 14,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 56,
+      "choice": 1,
+      "topic": "車両の定義とけん引",
+      "evidence": "このけん引されている車両を含む"
+    },
+    {
+      "article": "1-1-1-37",
+      "item": 14,
+      "doc": "civil-construction-1-primary-h18-a",
+      "question": 55,
+      "choice": 2,
+      "topic": "車両の定義とけん引",
+      "evidence": "このけん引されている車両を含む"
+    },
+    {
+      "article": "1-1-1-46",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r08-b",
+      "question": 2,
+      "choice": 4,
+      "topic": "臨機の措置",
+      "evidence": "臨機の措置をとらなければならない"
+    },
+    {
+      "article": "1-1-1-46",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r03-b",
+      "question": 2,
+      "choice": 3,
+      "topic": "臨機の措置",
+      "evidence": "臨機の措置をとらなければならない"
+    },
+    {
+      "article": "1-1-1-46",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h30-b",
+      "question": 2,
+      "choice": 3,
+      "topic": "臨機の措置",
+      "evidence": "臨機の措置をとらなければならない"
+    },
+    {
+      "article": "1-2-3-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 26,
+      "choice": 1,
+      "topic": "盛土開始時の地盤の表面",
+      "evidence": "掻き起こしてほぐし"
+    },
+    {
+      "article": "1-2-3-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r04-a",
+      "question": 21,
+      "choice": 2,
+      "topic": "盛土開始時の地盤の表面",
+      "evidence": "掻き起こしてほぐし"
+    },
+    {
+      "article": "1-2-3-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 21,
+      "choice": 3,
+      "topic": "盛土開始時の地盤の表面",
+      "evidence": "掻き起こしてほぐし"
+    },
+    {
+      "article": "1-2-3-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 5,
+      "choice": 2,
+      "topic": "補強盛土の基礎底面の仕上げ",
+      "evidence": "不陸の整地を行なう"
+    },
+    {
+      "article": "1-2-4-2",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h30-b",
+      "question": 9,
+      "choice": 3,
+      "topic": "掘削に使う機械の選定",
+      "evidence": "使用機械を設定しなければならない"
+    },
+    {
+      "article": "1-2-4-4",
+      "item": 5,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 24,
+      "choice": 1,
+      "topic": "盛土路床の1層の厚さ",
+      "evidence": "一層の仕上り厚を20㎝以下とし"
+    },
+    {
+      "article": "1-2-4-4",
+      "item": 5,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 19,
+      "choice": 1,
+      "topic": "盛土路床の1層の厚さ",
+      "evidence": "一層の仕上り厚を20㎝以下とし"
+    },
+    {
+      "article": "1-2-4-4",
+      "item": 5,
+      "doc": "civil-construction-2-primary-h27",
+      "question": 19,
+      "choice": 3,
+      "topic": "盛土路床の1層の厚さ",
+      "evidence": "一層の仕上り厚を20㎝以下とし"
+    },
+    {
+      "article": "1-2-4-4",
+      "item": 5,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 19,
+      "choice": 3,
+      "topic": "盛土路床の1層の仕上り厚",
+      "evidence": "一層の仕上り厚を20㎝以下とし"
+    },
+    {
+      "article": "1-2-4-4",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h21-b",
+      "question": 29,
+      "choice": 1,
+      "topic": "盛土路床の1層の厚さ",
+      "evidence": "一層の仕上り厚を20㎝以下とし"
+    },
+    {
+      "article": "1-2-4-4",
+      "item": 5,
+      "doc": "civil-construction-2-primary-h20",
+      "question": 19,
+      "choice": 4,
+      "topic": "盛土路床の1層の厚さ",
+      "evidence": "一層の仕上り厚を20㎝以下とし"
+    },
+    {
+      "article": "1-3-3-3",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 6,
+      "choice": 1,
+      "topic": "単位水量の決め方",
+      "evidence": "単位水量を小さくするように定めなければならない"
+    },
+    {
+      "article": "1-3-3-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 7,
+      "choice": 4,
+      "topic": "単位水量の決め方",
+      "evidence": "単位水量を小さくするように定めなければならない"
+    },
+    {
+      "article": "1-3-3-3",
+      "item": 1,
+      "doc": "civil-construction-2-primary-h18",
+      "question": 6,
+      "choice": 1,
+      "topic": "単位水量の決め方",
+      "evidence": "単位水量を小さくするように定めなければならない"
+    },
+    {
+      "article": "1-3-6-2",
+      "item": 4,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 8,
+      "choice": 1,
+      "topic": "型枠などの吸水する部分の処置",
+      "evidence": "あらかじめ湿らせておかなければならない"
+    },
+    {
+      "article": "1-3-6-2",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h26",
+      "question": 7,
+      "choice": 1,
+      "topic": "型枠などの吸水する部分の処置",
+      "evidence": "あらかじめ湿らせておかなければならない"
+    },
+    {
+      "article": "1-3-6-2",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 7,
+      "choice": 1,
+      "topic": "型枠などの吸水する部分の処置",
+      "evidence": "あらかじめ湿らせておかなければならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 6,
+      "choice": 1,
+      "topic": "練混ぜから打終わりまでの時間",
+      "evidence": "25℃を超える場合で1.5時間、25℃以下の場合で2時間以内"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 9,
+      "choice": 1,
+      "topic": "練混ぜから打終わりまでの時間",
+      "evidence": "25℃を超える場合で1.5時間、25℃以下の場合で2時間以内"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 11,
+      "choice": 1,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 11,
+      "choice": 1,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 13,
+      "choice": 1,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 10,
+      "choice": 3,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 8,
+      "choice": 1,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-1-primary-h29-b",
+      "question": 9,
+      "choice": 2,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-2-primary-h26",
+      "question": 7,
+      "choice": 2,
+      "topic": "型枠内での横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 9,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 6,
+      "choice": 2,
+      "topic": "打ち込んだコンクリートの横移動",
+      "evidence": "型枠内で横移動させてはならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 10,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 13,
+      "choice": 2,
+      "topic": "一区画内の連続した打込み",
+      "evidence": "打設が完了するまで連続して打設しなければならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 10,
+      "doc": "civil-construction-1-primary-h18-a",
+      "question": 9,
+      "choice": 1,
+      "topic": "一区画内の連続した打込み",
+      "evidence": "打設が完了するまで連続して打設しなければならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 12,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 11,
+      "choice": 3,
+      "topic": "吐出口から打込み面までの高さ",
+      "evidence": "自由落下高さは1.5m以下"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 12,
+      "doc": "civil-construction-2-primary-h26",
+      "question": 7,
+      "choice": 4,
+      "topic": "型枠が高いときの打込み",
+      "evidence": "型枠に投入口を設けるか"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 14,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 8,
+      "choice": 4,
+      "topic": "上層と下層の一体化",
+      "evidence": "下層のコンクリートが固まり始める前に行い"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 14,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 8,
+      "choice": 4,
+      "topic": "上層と下層の一体化",
+      "evidence": "下層のコンクリートが固まり始める前に行い"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 15,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 10,
+      "choice": 2,
+      "topic": "ブリーディング水の処置",
+      "evidence": "これを取り除いてからコンクリートを打たなければならない"
+    },
+    {
+      "article": "1-3-6-4",
+      "item": 15,
+      "doc": "civil-construction-1-primary-h24-a",
+      "question": 9,
+      "choice": 2,
+      "topic": "ブリーディング水の処置",
+      "evidence": "これを取り除いてからコンクリートを打たなければならない"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 9,
+      "choice": 1,
+      "topic": "棒状バイブレータと型枠バイブレータの使い分け",
+      "evidence": "薄い壁等バイブレータの使用が困難な場所には、型枠バイブレータ"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 1,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 7,
+      "choice": 4,
+      "topic": "締固めに使うバイブレータ",
+      "evidence": "型枠バイブレータを使用しなければならない"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 11,
+      "choice": 2,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 11,
+      "choice": 3,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 8,
+      "choice": 4,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 6,
+      "choice": 3,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 8,
+      "choice": 3,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 10,
+      "choice": 2,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 7,
+      "choice": 3,
+      "topic": "下層コンクリートへのバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h22-a",
+      "question": 10,
+      "choice": 2,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-5",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 9,
+      "choice": 4,
+      "topic": "打重ね時のバイブレータの挿入",
+      "evidence": "下層のコンクリート中に10㎝程度挿入し"
+    },
+    {
+      "article": "1-3-6-6",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 8,
+      "choice": 2,
+      "topic": "壁・柱とスラブが連続するときの打込み",
+      "evidence": "沈下がほぼ終了してから"
+    },
+    {
+      "article": "1-3-6-6",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 8,
+      "choice": 1,
+      "topic": "壁・柱とスラブが連続するときの打込み",
+      "evidence": "沈下がほぼ終了してから"
+    },
+    {
+      "article": "1-3-6-6",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 9,
+      "choice": 3,
+      "topic": "柱とスラブが連続する部位の打込み",
+      "evidence": "沈下がほぼ終了してからスラブまたは梁のコンクリートを打設"
+    },
+    {
+      "article": "1-3-6-6",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h22-a",
+      "question": 9,
+      "choice": 1,
+      "topic": "壁・柱とスラブが連続するときの打込み",
+      "evidence": "沈下がほぼ終了してから"
+    },
+    {
+      "article": "1-3-6-7",
+      "item": 2,
+      "doc": "civil-construction-2-primary-h20",
+      "question": 7,
+      "choice": 4,
+      "topic": "打継目の位置と向き",
+      "evidence": "せん断力の小さい位置に設け"
+    },
+    {
+      "article": "1-3-6-7",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h18-a",
+      "question": 10,
+      "choice": 3,
+      "topic": "打継目の位置と向き",
+      "evidence": "せん断力の小さい位置に設け"
+    },
+    {
+      "article": "1-3-6-7",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h20",
+      "question": 7,
+      "choice": 3,
+      "topic": "打継ぎ前の表面の処理",
+      "evidence": "レイタンス、緩んだ骨材粒"
+    },
+    {
+      "article": "1-3-6-9",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 13,
+      "choice": 2,
+      "topic": "セメントの種類と湿潤養生期間",
+      "evidence": "混合セメントB種"
+    },
+    {
+      "article": "1-3-6-9",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 6,
+      "choice": 4,
+      "topic": "打込み後の湿潤養生",
+      "evidence": "一定期間は十分な湿潤状態に保たなければならない"
+    },
+    {
+      "article": "1-3-6-9",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 11,
+      "choice": 1,
+      "topic": "セメントの種類と湿潤養生期間",
+      "evidence": "混合セメントB種"
+    },
+    {
+      "article": "1-3-6-9",
+      "item": 2,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 8,
+      "choice": 2,
+      "topic": "打込み後のコンクリートの湿潤養生",
+      "evidence": "十分な湿潤状態に保たなければならない"
+    },
+    {
+      "article": "1-3-7-3",
+      "item": 4,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 13,
+      "choice": 3,
+      "topic": "曲げ加工した鉄筋の扱い",
+      "evidence": "曲げ加工した鉄筋を曲げ戻してはならない"
+    },
+    {
+      "article": "1-3-7-3",
+      "item": 4,
+      "doc": "civil-construction-2-primary-r05-zenki",
+      "question": 8,
+      "choice": 2,
+      "topic": "曲げ加工した鉄筋の扱い",
+      "evidence": "曲げ加工した鉄筋を曲げ戻してはならない"
+    },
+    {
+      "article": "1-3-7-3",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h29-b",
+      "question": 30,
+      "choice": 3,
+      "topic": "曲げ加工した鉄筋の扱い",
+      "evidence": "曲げ加工した鉄筋を曲げ戻してはならない"
+    },
+    {
+      "article": "1-3-7-3",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 8,
+      "choice": 3,
+      "topic": "曲げ加工した鉄筋の扱い",
+      "evidence": "曲げ加工した鉄筋を曲げ戻してはならない"
+    },
+    {
+      "article": "1-3-7-3",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h22-a",
+      "question": 11,
+      "choice": 1,
+      "topic": "曲げ加工した鉄筋の扱い",
+      "evidence": "曲げ加工した鉄筋を曲げ戻してはならない"
+    },
+    {
+      "article": "1-3-7-3",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h18-b",
+      "question": 32,
+      "choice": 4,
+      "topic": "曲げ加工した鉄筋の扱い",
+      "evidence": "曲げ加工した鉄筋を曲げ戻してはならない"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 11,
+      "choice": 1,
+      "topic": "組立て前の鉄筋の清掃",
+      "evidence": "浮きさびや鉄筋の表面についたどろ"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 11,
+      "choice": 1,
+      "topic": "焼なまし鉄線とかぶり",
+      "evidence": "かぶり内に残してはならない"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 13,
+      "choice": 4,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 10,
+      "choice": 4,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 18,
+      "choice": 3,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 11,
+      "choice": 4,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 8,
+      "choice": 2,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 10,
+      "choice": 3,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h18-a",
+      "question": 11,
+      "choice": 4,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 3,
+      "doc": "civil-construction-2-primary-h18",
+      "question": 8,
+      "choice": 1,
+      "topic": "型枠に接するスペーサの材質",
+      "evidence": "コンクリート製あるいはモルタル製"
+    },
+    {
+      "article": "1-3-7-4",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h18-b",
+      "question": 32,
+      "choice": 3,
+      "topic": "打込み前の鉄筋の点検",
+      "evidence": "点検し、清掃してからコンクリートを打たなければならない"
+    },
+    {
+      "article": "1-3-7-5",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 16,
+      "choice": 2,
+      "topic": "重ね継手の緊結",
+      "evidence": "焼なまし鉄線で数ヶ所緊結しなければならない"
+    },
+    {
+      "article": "1-3-7-5",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 11,
+      "choice": 1,
+      "topic": "重ね継手の緊結",
+      "evidence": "焼なまし鉄線で数ヶ所緊結しなければならない"
+    },
+    {
+      "article": "1-3-7-6",
+      "item": 4,
+      "doc": "civil-construction-1-primary-r02-b",
+      "question": 30,
+      "choice": 3,
+      "topic": "ガス圧接の鉄筋端部の切断",
+      "evidence": "鉄筋冷間直角切断機を使用して切断しなければならない"
+    },
+    {
+      "article": "1-3-8-3",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 8,
+      "choice": 3,
+      "topic": "型枠の締付け材の処理",
+      "evidence": "締付け材を残しておいてはならない"
+    },
+    {
+      "article": "1-3-9-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 16,
+      "choice": 1,
+      "topic": "暑中コンクリートとする気温",
+      "evidence": "日平均気温が25℃を超えることが予想されるとき"
+    },
+    {
+      "article": "1-3-9-1",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 12,
+      "choice": 1,
+      "topic": "暑中コンクリートとする気温",
+      "evidence": "日平均気温が25℃を超えることが予想されるとき"
+    },
+    {
+      "article": "1-3-9-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 9,
+      "choice": 3,
+      "topic": "暑中コンクリートとする気温",
+      "evidence": "日平均気温が25℃を超えることが予想されるとき"
+    },
+    {
+      "article": "1-3-9-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 9,
+      "choice": 3,
+      "topic": "暑中コンクリートとする気温",
+      "evidence": "日平均気温が25℃を超えることが予想されるとき"
+    },
+    {
+      "article": "1-3-9-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 16,
+      "choice": 4,
+      "topic": "暑中コンクリートの打終わりまでの時間",
+      "evidence": "1.5時間を超えてはならない"
+    },
+    {
+      "article": "1-3-9-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 14,
+      "choice": 4,
+      "topic": "暑中コンクリートの打終わりまでの時間",
+      "evidence": "1.5時間を超えてはならない"
+    },
+    {
+      "article": "1-3-9-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 14,
+      "choice": 2,
+      "topic": "暑中コンクリートの打終わりまでの時間",
+      "evidence": "1.5時間を超えてはならない"
+    },
+    {
+      "article": "1-3-9-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 9,
+      "choice": 2,
+      "topic": "暑中コンクリートの打終わりまでの時間",
+      "evidence": "1.5時間を超えてはならない"
+    },
+    {
+      "article": "1-3-9-2",
+      "item": 6,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 17,
+      "choice": 3,
+      "topic": "暑中コンクリートのコールドジョイント",
+      "evidence": "コールドジョイントが生じないよう行わなければならない"
+    },
+    {
+      "article": "1-3-10-1",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r08-kouki",
+      "question": 12,
+      "choice": 1,
+      "topic": "寒中コンクリートとする気温",
+      "evidence": "日平均気温が4℃以下になることが予想されるとき"
+    },
+    {
+      "article": "1-3-10-1",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 12,
+      "choice": 3,
+      "topic": "寒中コンクリートとする気温",
+      "evidence": "日平均気温が4℃以下になることが予想されるとき"
+    },
+    {
+      "article": "1-3-10-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 14,
+      "choice": 2,
+      "topic": "寒中コンクリートとする気温",
+      "evidence": "日平均気温が4℃以下になることが予想されるとき"
+    },
+    {
+      "article": "1-3-10-1",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 12,
+      "choice": 1,
+      "topic": "寒中コンクリートとする気温",
+      "evidence": "日平均気温が4℃以下になることが予想されるとき"
+    },
+    {
+      "article": "1-3-10-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 14,
+      "choice": 4,
+      "topic": "寒中コンクリートとする気温",
+      "evidence": "日平均気温が4℃以下になることが予想されるとき"
+    },
+    {
+      "article": "1-3-10-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 9,
+      "choice": 1,
+      "topic": "寒中コンクリートとする気温",
+      "evidence": "日平均気温が4℃以下になることが予想されるとき"
+    },
+    {
+      "article": "1-3-10-2",
+      "item": 1,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 6,
+      "choice": 4,
+      "topic": "寒中コンクリートの材料の加熱",
+      "evidence": "セメントはどんな場合でも直接これを熱してはならない"
+    },
+    {
+      "article": "1-3-10-3",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r04-a",
+      "question": 8,
+      "choice": 3,
+      "topic": "寒中コンクリートの養生温度",
+      "evidence": "養生温度を5℃以上に保たなければならない"
+    },
+    {
+      "article": "1-3-10-3",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 11,
+      "choice": 2,
+      "topic": "寒中コンクリートの養生温度",
+      "evidence": "養生温度を5℃以上に保たなければならない"
+    },
+    {
+      "article": "1-3-11-2",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 12,
+      "choice": 1,
+      "topic": "マスコンクリートのひび割れの要因",
+      "evidence": "セメントの水和熱による温度応力及び温度ひび割れ"
+    },
+    {
+      "article": "1-3-11-2",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 12,
+      "choice": 2,
+      "topic": "マスコンクリートのひび割れの要因",
+      "evidence": "セメントの水和熱による温度応力及び温度ひび割れ"
+    },
+    {
+      "article": "1-3-11-2",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 12,
+      "choice": 4,
+      "topic": "マスコンクリートのひび割れの要因",
+      "evidence": "セメントの水和熱による温度応力及び温度ひび割れ"
+    },
+    {
+      "article": "1-3-11-2",
+      "item": 1,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 6,
+      "choice": 3,
+      "topic": "マスコンクリートのひび割れの要因",
+      "evidence": "セメントの水和熱による温度応力及び温度ひび割れ"
+    },
+    {
+      "article": "1-3-12-2",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 45,
+      "choice": 1,
+      "topic": "水中コンクリートの打込み",
+      "evidence": "その面を水平に保ちながら"
+    },
+    {
+      "article": "1-3-12-2",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 40,
+      "choice": 4,
+      "topic": "水中コンクリートの打込み",
+      "evidence": "その面を水平に保ちながら"
+    },
+    {
+      "article": "1-3-12-2",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 40,
+      "choice": 2,
+      "topic": "水中コンクリートの打込み",
+      "evidence": "その面を水平に保ちながら"
+    },
+    {
+      "article": "1-3-12-2",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 39,
+      "choice": 2,
+      "topic": "水中コンクリートの打込み",
+      "evidence": "その面を水平に保ちながら"
+    },
+    {
+      "article": "2-2-7-1",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 56,
+      "choice": 2,
+      "topic": "練混ぜ時の塩化物イオンの量",
+      "evidence": "0.30㎏／㎥以下とする"
+    },
+    {
+      "article": "2-2-7-1",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 8,
+      "choice": 3,
+      "topic": "練混ぜ時の塩化物イオンの量",
+      "evidence": "0.30㎏／㎥以下とする"
+    },
+    {
+      "article": "3-2-3-13",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h24-a",
+      "question": 17,
+      "choice": 3,
+      "topic": "プレストレッシング時のコンクリートの強度",
+      "evidence": "最大圧縮応力度の1.7倍以上"
+    },
+    {
+      "article": "3-2-3-13",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h24-a",
+      "question": 17,
+      "choice": 2,
+      "topic": "PCグラウトの塩化物イオンの量",
+      "evidence": "普通ポルトランドセメント質量の0.08％以下"
+    },
+    {
+      "article": "3-2-3-17",
+      "item": 8,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 16,
+      "choice": 3,
+      "topic": "根固めブロックの数量確認",
+      "evidence": "製作数量等が確認できるように記号を付けなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 18,
+      "choice": 4,
+      "topic": "摩擦接合の接触面の処置",
+      "evidence": "接触面は黒皮を除去して粗面とする"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 18,
+      "choice": 3,
+      "topic": "摩擦接合の接触面の処置",
+      "evidence": "接触面は黒皮を除去して粗面とする"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 16,
+      "choice": 1,
+      "topic": "摩擦接合の接触面の処置",
+      "evidence": "接触面は黒皮を除去して粗面とする"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 18,
+      "choice": 3,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 18,
+      "choice": 2,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 18,
+      "choice": 4,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 13,
+      "choice": 1,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 13,
+      "choice": 2,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 18,
+      "choice": 2,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 18,
+      "choice": 2,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 18,
+      "choice": 2,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 18,
+      "choice": 4,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 17,
+      "choice": 2,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 17,
+      "choice": 1,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 17,
+      "choice": 2,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 17,
+      "choice": 4,
+      "topic": "トルク法による締付け",
+      "evidence": "締付けボルト軸力が各ボルトに均一に導入されるよう"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-2-primary-h27",
+      "question": 13,
+      "choice": 4,
+      "topic": "トルシア形高力ボルトの本締め",
+      "evidence": "本締付けには専用締付け機を使用しなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 16,
+      "choice": 2,
+      "topic": "ボルト軸力の導入の方法",
+      "evidence": "ボルト軸力の導入をナットをまわして行わなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 4,
+      "doc": "civil-construction-2-primary-r08-zenki",
+      "question": 18,
+      "choice": 2,
+      "topic": "締付けで得るボルト軸力",
+      "evidence": "設計ボルト軸力が得られるように締付けなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h27",
+      "question": 13,
+      "choice": 1,
+      "topic": "締付けで得るボルト軸力",
+      "evidence": "設計ボルト軸力が得られるように締付けなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 18,
+      "choice": 2,
+      "topic": "ボルトを締め付ける順序",
+      "evidence": "連結板の中央のボルトから順次端部ボルトに向かって行い"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 23,
+      "choice": 1,
+      "topic": "ボルトを締め付ける順序",
+      "evidence": "連結板の中央のボルトから順次端部ボルトに向かって行い"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 13,
+      "choice": 2,
+      "topic": "ボルトを締め付ける順序",
+      "evidence": "連結板の中央のボルトから順次端部ボルトに向かって行い"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 18,
+      "choice": 3,
+      "topic": "ボルトを締め付ける順序",
+      "evidence": "連結板の中央のボルトから順次端部ボルトに向かって行い"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 17,
+      "choice": 3,
+      "topic": "ボルトを締め付ける順序",
+      "evidence": "連結板の中央のボルトから順次端部ボルトに向かって行い"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 17,
+      "choice": 3,
+      "topic": "ボルトを締め付ける順序",
+      "evidence": "連結板の中央のボルトから順次端部ボルトに向かって行い"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 16,
+      "choice": 3,
+      "topic": "高力ボルトの締付け順序",
+      "evidence": "中央のボルトから順次端部ボルトに向かって"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 7,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 18,
+      "choice": 4,
+      "topic": "トルシア形高力ボルトの締付け検査",
+      "evidence": "全数につきピンテールの切断の確認"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 7,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 23,
+      "choice": 4,
+      "topic": "トルシア形高力ボルトの締付け検査",
+      "evidence": "全数につきピンテールの切断の確認"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 7,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 18,
+      "choice": 3,
+      "topic": "回転法・耐力点法の締付け検査",
+      "evidence": "回転法及び耐力点法による場合は、全数について"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 7,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 18,
+      "choice": 4,
+      "topic": "トルシア形高力ボルトの締付け検査",
+      "evidence": "全数につきピンテールの切断の確認"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 7,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 18,
+      "choice": 1,
+      "topic": "トルシア形高力ボルトの締付け検査",
+      "evidence": "全数につきピンテールの切断の確認"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 7,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 17,
+      "choice": 1,
+      "topic": "トルシア形高力ボルトの締付け検査",
+      "evidence": "全数につきピンテールの切断の確認"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 8,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 23,
+      "choice": 2,
+      "topic": "溶接と高力ボルトを併用するときの順序",
+      "evidence": "溶接の完了後に高力ボルトを締付けなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 8,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 17,
+      "choice": 4,
+      "topic": "溶接と高力ボルトを併用するときの順序",
+      "evidence": "溶接の完了後に高力ボルトを締付けなければならない"
+    },
+    {
+      "article": "3-2-3-23",
+      "item": 8,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 16,
+      "choice": 4,
+      "topic": "溶接と高力ボルトを併用するときの順序",
+      "evidence": "溶接の完了後に高力ボルトを締付けなければならない"
+    },
+    {
+      "article": "3-2-3-31",
+      "item": 13,
+      "doc": "civil-construction-1-primary-h18-a",
+      "question": 45,
+      "choice": 1,
+      "topic": "塗装の塗り重ねの間隔",
+      "evidence": "塗料ごとに定められた塗装間隔を守って"
+    },
+    {
+      "article": "3-2-4-4",
+      "item": 11,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 14,
+      "choice": 1,
+      "topic": "中掘り杭工法の先端地盤",
+      "evidence": "先端地盤の乱れを最小限に留める"
+    },
+    {
+      "article": "3-2-4-4",
+      "item": 21,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 13,
+      "choice": 2,
+      "topic": "鋼管杭の現場溶接と気温",
+      "evidence": "すべて＋36℃以上に予熱した場合は施工できる"
+    },
+    {
+      "article": "3-2-4-5",
+      "item": 14,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 14,
+      "choice": 1,
+      "topic": "オールケーシング工法のケーシングの挿入",
+      "evidence": "2m以上コンクリート内に挿入しておかなければならない"
+    },
+    {
+      "article": "3-2-4-7",
+      "item": 8,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 14,
+      "choice": 3,
+      "topic": "オープンケーソンの最終沈下直前の掘削",
+      "evidence": "中央部の深掘りは避けなければならない"
+    },
+    {
+      "article": "3-2-5-1",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 22,
+      "choice": 1,
+      "topic": "石張り（積み）工の積み方",
+      "evidence": "設計図書に示されていない場合は谷積"
+    },
+    {
+      "article": "3-2-6-3",
+      "item": 22,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 19,
+      "choice": 3,
+      "topic": "プライムコートに使う乳剤の種類",
+      "evidence": "PK-3の規格に適合"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r05-zenki",
+      "question": 19,
+      "choice": 1,
+      "topic": "粒度調整路盤の1層の厚さ",
+      "evidence": "一層の仕上がり厚が15㎝以下を標準とし"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 2,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 19,
+      "choice": 4,
+      "topic": "粒度調整路盤の1層の厚さ",
+      "evidence": "一層の仕上がり厚が15㎝以下を標準とし"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 33,
+      "choice": 4,
+      "topic": "石灰安定処理路盤の施工継目",
+      "evidence": "石灰を用いた場合には前日の施工端部を乱して"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 28,
+      "choice": 3,
+      "topic": "安定処理路盤の施工継目",
+      "evidence": "石灰を用いた場合には前日の施工端部を乱して"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 28,
+      "choice": 3,
+      "topic": "振動ローラを使うときの1層の厚さ",
+      "evidence": "仕上がり厚の上限を30㎝とすることができる"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 29,
+      "choice": 2,
+      "topic": "舗設中に雨が降り出したとき",
+      "evidence": "雨が降り出した場合、敷均し作業を中止し"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 29,
+      "choice": 2,
+      "topic": "中温化技術を使う混合物の温度",
+      "evidence": "中温化技術により施工性を改善した混合物を使用する場合"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 29,
+      "choice": 3,
+      "topic": "舗設中に雨が降り出したとき",
+      "evidence": "雨が降り出した場合、敷均し作業を中止し"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 29,
+      "choice": 1,
+      "topic": "舗設中に雨が降り出したとき",
+      "evidence": "雨が降り出した場合、敷均し作業を中止し"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 28,
+      "choice": 1,
+      "topic": "舗設中に雨が降り出したとき",
+      "evidence": "雨が降り出した場合、敷均し作業を中止し"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h25",
+      "question": 20,
+      "choice": 4,
+      "topic": "上層と下層の横継目の位置",
+      "evidence": "各層の縦継目の位置を15㎝以上、横継目の位置を1m以上ずらさなければ"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 21,
+      "choice": 1,
+      "topic": "敷均し時の混合物の温度",
+      "evidence": "混合物の温度は110℃以上"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 21,
+      "choice": 4,
+      "topic": "舗設中に雨が降り出したとき",
+      "evidence": "雨が降り出した場合、敷均し作業を中止し"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 25,
+      "choice": 4,
+      "topic": "交通開放時の舗装の表面温度",
+      "evidence": "舗装表面温度が50℃以下になってから"
+    },
+    {
+      "article": "3-2-6-7",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r05-zenki",
+      "question": 20,
+      "choice": 4,
+      "topic": "交通開放時の舗装の表面温度",
+      "evidence": "舗装表面温度が50℃以下になってから"
+    },
+    {
+      "article": "3-2-6-9",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 30,
+      "choice": 4,
+      "topic": "排水性舗装のタックコート",
+      "evidence": "原則としてゴム入りアスファルト乳剤（PKR-T）"
+    },
+    {
+      "article": "3-2-6-9",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h22-a",
+      "question": 30,
+      "choice": 2,
+      "topic": "排水性舗装のタックコート",
+      "evidence": "原則としてゴム入りアスファルト乳剤"
+    },
+    {
+      "article": "3-2-6-9",
+      "item": 4,
+      "doc": "civil-construction-2-primary-h21",
+      "question": 22,
+      "choice": 3,
+      "topic": "排水性舗装のタックコート",
+      "evidence": "原則としてゴム入りアスファルト乳剤（PKR-T）"
+    },
+    {
+      "article": "3-2-6-9",
+      "item": 7,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 36,
+      "choice": 4,
+      "topic": "排水性舗装の継目の施工",
+      "evidence": "継目をよく清掃した後、加温を行い"
+    },
+    {
+      "article": "3-2-6-12",
+      "item": 8,
+      "doc": "civil-construction-2-primary-h26",
+      "question": 22,
+      "choice": 2,
+      "topic": "舗装用コンクリートの運搬時間",
+      "evidence": "ダンプトラックを用いる場合は、1時間以内"
+    },
+    {
+      "article": "3-2-6-12",
+      "item": 12,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 37,
+      "choice": 2,
+      "topic": "コンクリート版の後期養生",
+      "evidence": "完全に湿潤状態になるよう散水しなければならない"
+    },
+    {
+      "article": "3-2-6-12",
+      "item": 12,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 32,
+      "choice": 2,
+      "topic": "コンクリート版の後期養生",
+      "evidence": "完全に湿潤状態になるよう散水"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 27,
+      "choice": 1,
+      "topic": "安定材を散布する前の準備",
+      "evidence": "現地盤の不陸整正や必要に応じて仮排水路"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 27,
+      "choice": 2,
+      "topic": "安定材を散布する前の準備",
+      "evidence": "現地盤の不陸整正や必要に応じて仮排水路"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 27,
+      "choice": 1,
+      "topic": "安定材を散布する前の準備",
+      "evidence": "現地盤の不陸整正や必要に応じて仮排水路"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 3,
+      "doc": "civil-construction-2-primary-r07-zenki",
+      "question": 24,
+      "choice": 3,
+      "topic": "安定材の散布の方法",
+      "evidence": "散布機械または人力によって均等に散布しなければならない"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r02-a",
+      "question": 27,
+      "choice": 2,
+      "topic": "安定材の散布の方法",
+      "evidence": "散布機械または人力によって均等に散布しなければならない"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 27,
+      "choice": 2,
+      "topic": "安定材の混合の確認",
+      "evidence": "混合むらが生じた場合は、再混合を行わなければならない"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 27,
+      "choice": 2,
+      "topic": "安定材の混合の確認",
+      "evidence": "混合むらが生じた場合は、再混合を行わなければならない"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-r04-a",
+      "question": 27,
+      "choice": 3,
+      "topic": "生石灰による安定処理の混合",
+      "evidence": "生石灰の消化を待ってから再び混合"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 27,
+      "choice": 3,
+      "topic": "生石灰による安定処理の混合",
+      "evidence": "生石灰の消化を待ってから再び混合"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 27,
+      "choice": 3,
+      "topic": "生石灰による安定処理の混合",
+      "evidence": "生石灰の消化を待ってから再び混合"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h18-a",
+      "question": 27,
+      "choice": 4,
+      "topic": "生石灰による安定処理の混合",
+      "evidence": "生石灰の消化を待ってから再び混合"
+    },
+    {
+      "article": "3-2-7-2",
+      "item": 7,
+      "doc": "civil-construction-1-primary-h27-a",
+      "question": 27,
+      "choice": 4,
+      "topic": "軟弱な箇所の安定処理の締固め",
+      "evidence": "数日間養生した後に整形し"
+    },
+    {
+      "article": "3-2-7-3",
+      "item": 2,
+      "doc": "civil-construction-1-primary-h21-b",
+      "question": 29,
+      "choice": 4,
+      "topic": "路床の置換え材の1層の厚さ",
+      "evidence": "仕上がり厚で20㎝以下"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 22,
+      "choice": 1,
+      "topic": "材片の組合せ精度",
+      "evidence": "材片の組合わせ精度を"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 22,
+      "choice": 2,
+      "topic": "裏はつりを行う溶接",
+      "evidence": "完全溶込み開先溶接の施工においては、原則として裏はつり"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 22,
+      "choice": 3,
+      "topic": "開先形状が変化する箇所の溶接",
+      "evidence": "開先形状の遷移区間を設けなければならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 22,
+      "choice": 4,
+      "topic": "溶接割れの検査",
+      "evidence": "磁粉探傷試験または浸透探傷試験により検査する"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 22,
+      "choice": 2,
+      "topic": "エンドタブの取付け",
+      "evidence": "部材と同等な開先を有するエンドタブを取付け"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 22,
+      "choice": 3,
+      "topic": "突合せ溶接継手のピット",
+      "evidence": "ビード表面にピットを発生させてはならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r06-a",
+      "question": 22,
+      "choice": 4,
+      "topic": "エンドタブの取付け",
+      "evidence": "部材と同等な開先を有するエンドタブを取付け"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r05-zenki",
+      "question": 13,
+      "choice": 3,
+      "topic": "裏はつりを行う溶接",
+      "evidence": "完全溶込み開先溶接の施工においては、原則として裏はつり"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r05-zenki",
+      "question": 13,
+      "choice": 4,
+      "topic": "エンドタブの除去",
+      "evidence": "溶接終了後ガス切断法によって除去し"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 12,
+      "choice": 2,
+      "topic": "溶接線周辺の乾燥",
+      "evidence": "溶接線周辺を十分乾燥させなければならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 17,
+      "choice": 3,
+      "topic": "エンドタブの除去",
+      "evidence": "溶接終了後ガス切断法によって除去し"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 17,
+      "choice": 4,
+      "topic": "溶接割れの検査",
+      "evidence": "磁粉探傷試験または浸透探傷試験により検査する"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 17,
+      "choice": 2,
+      "topic": "エンドタブの取付け",
+      "evidence": "部材と同等な開先を有するエンドタブを取付け"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 17,
+      "choice": 4,
+      "topic": "開先形状が変化する箇所の溶接",
+      "evidence": "開先形状の遷移区間を設けなければならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h30-a",
+      "question": 17,
+      "choice": 4,
+      "topic": "材片の組合せ精度",
+      "evidence": "材片の組合わせ精度を"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 18,
+      "choice": 2,
+      "topic": "アンダーカットとオーバーラップ",
+      "evidence": "オーバーラップを生じさせてはならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 16,
+      "choice": 1,
+      "topic": "溶接線周辺の乾燥",
+      "evidence": "溶接線周辺を十分乾燥させなければならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 16,
+      "choice": 2,
+      "topic": "エンドタブの取付け",
+      "evidence": "部材と同等な開先を有するエンドタブを取付け"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 16,
+      "choice": 3,
+      "topic": "開先形状が変化する箇所の溶接",
+      "evidence": "開先形状の遷移区間を設けなければならない"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 16,
+      "choice": 4,
+      "topic": "エンドタブの取付け",
+      "evidence": "部材と同等な開先を有するエンドタブを取付け"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 16,
+      "choice": 1,
+      "topic": "溶接割れの検査",
+      "evidence": "磁粉探傷試験または浸透探傷試験により検査する"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 16,
+      "choice": 3,
+      "topic": "外部きずの検査をする人の資格",
+      "evidence": "それぞれの試験の種類に応じた"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 16,
+      "choice": 4,
+      "topic": "冷間曲げ加工の内側半径",
+      "evidence": "内側半径は板厚の15倍以上"
+    },
+    {
+      "article": "3-2-12-3",
+      "item": 1,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 20,
+      "choice": 1,
+      "topic": "溶接割れの検査",
+      "evidence": "磁粉探傷試験または浸透探傷試験により検査する"
+    },
+    {
+      "article": "3-2-12-11",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r07-a",
+      "question": 50,
+      "choice": 4,
+      "topic": "屋内での工場塗装",
+      "evidence": "屋外の気象条件に関係なく塗装してもよい"
+    },
+    {
+      "article": "3-2-14-6",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 25,
+      "choice": 1,
+      "topic": "アンカーの定着層の確認",
+      "evidence": "定着層の位置や層厚を推定する"
+    },
+    {
+      "article": "3-2-14-6",
+      "item": 6,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 25,
+      "choice": 3,
+      "topic": "アンカーの削孔後の洗浄",
+      "evidence": "清水によりスライムを除去し"
+    },
+    {
+      "article": "3-2-14-6",
+      "item": 10,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 25,
+      "choice": 2,
+      "topic": "アンカーの孔内グラウト",
+      "evidence": "最低部から注入するものとし"
+    },
+    {
+      "article": "3-2-14-6",
+      "item": 11,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 25,
+      "choice": 4,
+      "topic": "アンカーの緊張・定着",
+      "evidence": "グラウトが所定の強度に達したのち緊張力を与え"
+    },
+    {
+      "article": "6-7-4-6",
+      "item": 6,
+      "doc": "civil-construction-1-primary-h21-a",
+      "question": 23,
+      "choice": 3,
+      "topic": "根固めブロックの連結ナット",
+      "evidence": "連結ナットが抜けないようにネジ山をつぶさなければならない"
+    },
+    {
+      "article": "7-1-5-6",
+      "item": 12,
+      "doc": "civil-construction-1-primary-h26-a",
+      "question": 38,
+      "choice": 2,
+      "topic": "消波ブロックの空隙",
+      "evidence": "間詰石の挿入をしてはならない"
+    },
+    {
+      "article": "9-1-4-9",
+      "item": 6,
+      "doc": "civil-construction-1-primary-h25-a",
+      "question": 33,
+      "choice": 2,
+      "topic": "柱状ブロック工法の隣接ブロックのリフト差",
+      "evidence": "上下流方向で4リフト、ダム軸方向で8リフト以内"
+    },
+    {
+      "article": "10-6-4-3",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 35,
+      "choice": 2,
+      "topic": "吹付けノズルの向き",
+      "evidence": "吹付けノズルを吹付け面に直角に保ち"
+    },
+    {
+      "article": "10-6-4-3",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 36,
+      "choice": 2,
+      "topic": "吹付けノズルの向き",
+      "evidence": "吹付けノズルを吹付け面に直角に保ち"
+    },
+    {
+      "article": "10-6-4-3",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h28-a",
+      "question": 36,
+      "choice": 4,
+      "topic": "吹付けノズルの向き",
+      "evidence": "吹付けノズルを吹付け面に直角に保ち"
+    },
+    {
+      "article": "10-6-4-3",
+      "item": 4,
+      "doc": "civil-construction-2-primary-r03-zenki",
+      "question": 24,
+      "choice": 3,
+      "topic": "吹付けコンクリートと鋼製支保工",
+      "evidence": "鋼製支保工の背面に空隙が残らないように吹付ける"
+    },
+    {
+      "article": "10-6-4-3",
+      "item": 4,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 35,
+      "choice": 2,
+      "topic": "吹付けコンクリートと鋼製支保工",
+      "evidence": "鋼製支保工の背面に空隙が残らないように吹付ける"
+    },
+    {
+      "article": "10-6-4-4",
+      "item": 1,
+      "doc": "civil-construction-2-primary-h27",
+      "question": 24,
+      "choice": 4,
+      "topic": "ロックボルトの孔の清掃",
+      "evidence": "くり粉が残らないように清掃し"
+    },
+    {
+      "article": "10-6-4-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 36,
+      "choice": 4,
+      "topic": "ロックボルトの定着後の固定",
+      "evidence": "ベアリングプレートが掘削面や吹付けコンクリート面に密着するように"
+    },
+    {
+      "article": "10-6-4-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-r01-a",
+      "question": 35,
+      "choice": 4,
+      "topic": "ロックボルトの定着後の固定",
+      "evidence": "ベアリングプレートが掘削面や吹付けコンクリート面に密着するように"
+    },
+    {
+      "article": "10-6-4-4",
+      "item": 3,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 35,
+      "choice": 3,
+      "topic": "ロックボルトの定着後の固定",
+      "evidence": "ベアリングプレートが掘削面や吹付けコンクリート面に密着するように"
+    },
+    {
+      "article": "10-6-4-5",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r05-a",
+      "question": 35,
+      "choice": 4,
+      "topic": "支保工と地山の一体化",
+      "evidence": "一体化させ、地山を安定させなければならない"
+    },
+    {
+      "article": "10-6-4-5",
+      "item": 2,
+      "doc": "civil-construction-1-primary-r03-a",
+      "question": 36,
+      "choice": 1,
+      "topic": "支保工と地山の一体化",
+      "evidence": "一体化させ、地山を安定させなければならない"
+    },
+    {
+      "article": "10-6-4-5",
+      "item": 2,
+      "doc": "civil-construction-2-primary-h27",
+      "question": 24,
+      "choice": 2,
+      "topic": "支保工と地山の一体化",
+      "evidence": "一体化させ、地山を安定させなければならない"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 5,
+      "doc": "civil-construction-2-primary-r08-kouki",
+      "question": 29,
+      "choice": 1,
+      "topic": "覆工のつま型枠",
+      "evidence": "コンクリートの圧力に耐えられる構造とし"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 5,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 24,
+      "choice": 1,
+      "topic": "覆工のつま型枠",
+      "evidence": "コンクリートの圧力に耐えられる構造とし"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 5,
+      "doc": "civil-construction-1-primary-h29-a",
+      "question": 36,
+      "choice": 1,
+      "topic": "つま型枠と防水シート",
+      "evidence": "防水シートを破損しないように施工しなければならない"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 6,
+      "doc": "civil-construction-1-primary-r08-a",
+      "question": 41,
+      "choice": 4,
+      "topic": "覆工コンクリートの養生",
+      "evidence": "硬化に必要な温度及び湿度条件を保ち"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r08-kouki",
+      "question": 29,
+      "choice": 4,
+      "topic": "覆工コンクリートの養生",
+      "evidence": "硬化に必要な温度及び湿度条件を保ち"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 6,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 24,
+      "choice": 4,
+      "topic": "覆工コンクリートの養生",
+      "evidence": "硬化に必要な温度及び湿度条件を保ち"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 7,
+      "doc": "civil-construction-2-primary-r06-zenki",
+      "question": 29,
+      "choice": 4,
+      "topic": "覆工の型枠を外す時期",
+      "evidence": "必要な強度に達するまで型枠を取りはずしてはならない"
+    },
+    {
+      "article": "10-6-5-3",
+      "item": 7,
+      "doc": "civil-construction-2-primary-r04-zenki",
+      "question": 24,
+      "choice": 3,
+      "topic": "覆工の型枠を外す時期",
+      "evidence": "必要な強度に達するまで型枠を取りはずしてはならない"
+    }
   ],
   "held": []
 }

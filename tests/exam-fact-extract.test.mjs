@@ -116,6 +116,14 @@ test('合格率: 測量士と測量士補を取り違えない（文に無けれ
   assert.equal(rates('令和8年は合格率が44.4%でした。', 'surveyor').checked, 0);
 });
 
+test('試験日: 正本が次の年度へ進んだあとも、明記した前年度の合格発表日と、自治体の採用試験の日は照合しない', () => {
+  const next = { exams: { 'pipe-work-2': { year: 2027, events: { firstEarlyResult: ev('2027-07-06', 'result') } } } };
+  const pipe = (text) => checkExamDates({ text, dir: 'pipe-work', calendar: next });
+  assert.equal(pipe('令和8年度の合格発表は、1級・2級とも令和9年3月3日です。').checked, 0);
+  assert.equal(pipe('令和9年度の合格発表は令和9年7月7日です。').violations.length, 1);
+  assert.equal(dates('甲府市の土木職採用試験は令和7年度に3回（令和8年1月25日など）実施されました。').checked, 0);
+});
+
 test('検査本体: 現在の記事で照合が 0 件でなく、結果が出力に出る', async () => {
   const r = await run({ argv: [], quiet: true });
   assert.match(r.stdout, /試験日: 拾った \d+ 件 \/ 照合 [1-9]\d* 件/);

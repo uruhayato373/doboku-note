@@ -39,6 +39,18 @@
       }
     },
     {
+      "id": "c2-niji-muryo-moshi",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-2/c2-niji-muryo-moshi",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-22",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "88a208136e3324bd236bca2672ce6e3bcfb67deba41e0ff55fe2448afeff1622"
+      }
+    },
+    {
       "id": "character-10-a",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/096-character-2026-10-a",

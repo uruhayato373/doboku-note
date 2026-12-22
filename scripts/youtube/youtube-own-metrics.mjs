@@ -4,7 +4,7 @@
  *
  * チャンネルは config/youtube-formats.json の channel。動画パックとの対応はコンテンツ台帳（content/registry）の
  * videoId で取り、型は youtube-formats の packIds（試作など）→ 動画パック由来の Shorts は pack-shorts → 残りの通常動画は
- * single-topic-text とする。取得の仕組みと限界は scripts/lib/youtube-listing.mjs。
+ * single-topic-zukai とする。取得の仕組みと限界は scripts/lib/youtube-listing.mjs。
  * 出力: data/youtube/own-videos/<JST の日付>.json（台帳 youtube.own-videos）。同じ日にもう一度回すと上書きする。
  *
  * 使い方:
@@ -46,7 +46,7 @@ export function formatOf(video, pack, formats) {
   if (!pack) return null;
   const listed = formats.find((f) => (f.packIds ?? []).includes(pack.packId));
   if (listed) return listed.id;
-  return video.kind === 'short' ? 'pack-shorts' : 'single-topic-text';
+  return video.kind === 'short' ? 'pack-shorts' : 'single-topic-zukai';
 }
 
 /** 一覧と対応表から記録を組み立てる（ネットワークに出ない純関数） */

@@ -31,6 +31,18 @@ export function reviseYoutubeFunnelDescription(description, { primary, site }) {
 }
 
 /**
+ * 主 CTA がココナラの出品（coconala-service）の概要欄の問題を返す。空なら合格。
+ * 出品中の商品で、概要欄の最初のリンクが台帳の serviceUrl であること。
+ * @param {string} description 概要欄の全文
+ * @param {{ status?: string, serviceUrl?: string }|undefined} service config/products.json の catalog
+ */
+export function coconalaCtaProblems(description, service) {
+  if (service?.status !== 'listed' || !service.serviceUrl) return ['主CTAのココナラ商品が出品中でない'];
+  const first = description.split('\n').map((l) => l.trim()).find((l) => /^https?:\/\//.test(l));
+  return first?.split('?')[0] === service.serviceUrl ? [] : [`主CTAのココナラ商品が先頭に無い: ${service.serviceUrl}`];
+}
+
+/**
  * 主 CTA がサイト記事（site-article）の概要欄の問題を返す。空なら合格。
  * 集客の枠は商品でなく関連記事へ送る（DN-1004・2026-11-10）。リンクの先頭が、targetPath の公開 URL であること。
  * @param {string[]} links 概要欄の自社リンク（出現順）

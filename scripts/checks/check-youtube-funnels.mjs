@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 /** Audit every uploaded/published longform against the product and site route catalogs. */
-// npm run check-youtube-funnels — 現行通常動画の公開中note商品・動画別UTM・関連無料サイト記事を全件検査（主CTAが site-article なら概要欄の先頭がその記事の公開 URL か。補助の無料記事は note の主CTAのときだけ）。FAIL で CI を止める。youtube-funnel-audit.yml（SNS 保留中は手動のみ）でも実行
+// npm run check-youtube-funnels — 現行通常動画の公開中note商品・動画別UTM・関連無料サイト記事を全件検査（主CTAが site-article なら概要欄の先頭がその記事の公開 URL か、coconala-service なら先頭が出品中の商品の URL か。補助の無料記事は note の主CTAのときだけ）。FAIL で CI を止める。youtube-funnel-audit.yml（SNS 保留中は手動のみ）でも実行
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadRegistry, resolveCopy } from '../lib/content-registry.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { classifySitePath, loadSiteRoutes, siteArticleUrl, siteUrlForSlug } from '../lib/site-links.mjs';
-import { siteArticleCtaProblems } from '../lib/youtube-funnel-description.mjs';
+import { coconalaCtaProblems, siteArticleCtaProblems } from '../lib/youtube-funnel-description.mjs';
 
 const POLICY_START = Date.parse('2026-10-31T12:00:00+09:00');
 const ACTIVE = new Set(['uploaded_private', 'scheduled', 'published']);
@@ -77,6 +77,9 @@ for (const pub of registry.publications.filter((p) => p.channel === 'youtube' &&
     try { target = siteArticleUrl(manifest.primaryCta.targetPath, routes); }
     catch (error) { issue(pub, error.message); continue; }
     for (const message of siteArticleCtaProblems(links, target)) issue(pub, message);
+  } else if (manifest.primaryCta?.kind === 'coconala-service') {
+    const service = products.find((p) => p.channel === 'coconala' && p.id === manifest.primaryCta.targetId)?.catalog;
+    for (const message of coconalaCtaProblems(description, service)) issue(pub, message);
   } else {
     issue(pub, `未対応の主CTA: ${manifest.primaryCta?.kind ?? 'none'}`);
   }

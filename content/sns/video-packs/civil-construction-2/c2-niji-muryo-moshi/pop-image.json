@@ -1,0 +1,60 @@
+{
+  "revisions": {
+    "cover-pop-20261222": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #2A7050 と濃色 #1C5038、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『2級土木 二次』『無料模試』『8問で弱点確認』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/civil-construction-2/c2-niji-muryo-moshi/work/factory/raw-cover.64d9f88e.png",
+          "sha256": "64d9f88ec7c3c1914433e4995bf90a75f4f3ce6f0b1be0cecf088a8aefe37f7e"
+        },
+        "generatedAt": "2026-12-22T09:19:39.384Z"
+      },
+      "copy": {
+        "exam": "civil-construction-2",
+        "headline": [
+          "2級土木 二次",
+          "無料模試",
+          "8問で弱点確認"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/civil-construction-2/c2-niji-muryo-moshi/work/cover-pop.6a60f1fb.png",
+        "sha256": "6a60f1fbcf783db8a7d2a9f285ba21ba7bbacc2e4b90732be39dc5fa209e5b71",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "64d9f88ec7c3c1914433e4995bf90a75f4f3ce6f0b1be0cecf088a8aefe37f7e"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-22T09:19:39.384Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "見出し3行と「総監が制作」、ヘルメットのdoboku-noteが一致。手と顔の破綻、余計な文字、合格保証の表現なし",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261222"
+}

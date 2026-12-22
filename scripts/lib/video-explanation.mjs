@@ -73,7 +73,7 @@ function groupSize(values, width, height, max, min, { singleLine = false } = {})
   }
   return Math.min(...values.map(v => fit(v, width, height, max, min).size));
 }
-function fitted(value, width, height, max, min, style = {}) {
+export function fitted(value, width, height, max, min, style = {}) {
   const f = fit(value, width, height, max, min);
   const node = text(f.value, { fontSize: f.size, lineHeight: f.lineHeight, whiteSpace: 'pre', fontWeight: 700, ...style });
   node.props['data-fit-width'] = width;

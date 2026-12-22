@@ -854,6 +854,38 @@
       "visualDigest": "5f1ea2bb6bb4baa20431b17fd2ccc6b3e0db6e9805afc5e529c0599c973ac934",
       "finalDigest": "6c6cae2987c2007afcf39971ed254c691c782885b5f9ac676d0ab9c917f3b8eb",
       "contentDigest": "6c6cae2987c2007afcf39971ed254c691c782885b5f9ac676d0ab9c917f3b8eb"
+    },
+    "civil-construction-1/c1-tensaku-nagare/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全19場面・字幕の文字・台本を確認。文字の切れや誤字なし。返却内容は coconala-listings の診断・月額添削と一致。CTAは診断の1リンク。試験日・合格保証の記述なし。音声は未確認。出品ページの実画面と受付状態は未確認（台帳では listed）",
+      "at": "2026-12-22T09:14:44.535Z",
+      "visualDigest": "790bf555dcb4c4a34bba9e99b2e2688df49779efb0c11f67cde68371a9c831ea",
+      "finalDigest": "36d644870b2ae5f2419e15924f41ce5853100fadc532a72c383753f5c68f9db3",
+      "contentDigest": "36d644870b2ae5f2419e15924f41ce5853100fadc532a72c383753f5c68f9db3"
+    },
+    "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform": {
+      "verdict": "pass",
+      "note": "再描画後。全42場面が現 quiz.json と一致（第16問の新しい補足を含む）。問い画面に答えなし、商品リンク・題名・表紙に問題なし。音声とリンク先の実画面は未確認",
+      "at": "2026-12-22T09:20:50.826Z",
+      "visualDigest": "16caff0b470a31ec82312166ea34d5baccd8fe26d4508d7308beda2e9fc634ff",
+      "finalDigest": "393dac53b3d9870a7d5cc54196d62dae6ad0b086aa0e28786935f70204adafd5",
+      "contentDigest": "393dac53b3d9870a7d5cc54196d62dae6ad0b086aa0e28786935f70204adafd5"
+    },
+    "civil-construction-1/c1-niji-muryo-moshi/youtube.longform": {
+      "verdict": "pass",
+      "note": "再描画後。全18場面が現 quiz.json と一致、第5問の補足は高さの例外を反映済み。足場の60日未満除外は省略（高さの条件自体は正しい）。問い画面に答えなし、商品リンク・題名・表紙に問題なし。音声とリンク先の実画面は未確認",
+      "at": "2026-12-22T09:20:50.731Z",
+      "visualDigest": "6f8a42048352a9e7639899582fe329863a2e5ce20abcea67dd1a5bb04002971f",
+      "finalDigest": "3678513352dcab38b5e27c82691dd73b4588148e1ccfca82847841890ce6c19f",
+      "contentDigest": "3678513352dcab38b5e27c82691dd73b4588148e1ccfca82847841890ce6c19f"
+    },
+    "civil-construction-2/c2-niji-muryo-moshi/youtube.longform": {
+      "verdict": "pass",
+      "note": "再描画後。全18場面が現 quiz.json と一致。問い画面に答えなし、商品リンク・題名・表紙に問題なし。読み上げの変更は聞けないため未確認。リンク先の実画面も未確認",
+      "at": "2026-12-22T09:20:50.922Z",
+      "visualDigest": "7fd39e9115c8bb99e2206124c7d6a961bfae33bc5b5b234da0148fc305e16123",
+      "finalDigest": "63dd15494f24bc570eb1663d94c96351157198522d065c3a49dca5501a84b1b0",
+      "contentDigest": "63dd15494f24bc570eb1663d94c96351157198522d065c3a49dca5501a84b1b0"
     }
   }
 }

@@ -11,10 +11,9 @@
 // group（past-exam/primary/secondary）と、ディレクトリ名が特定年度を表す記事
 // （r05-essay-*, primary-r07-a 等＝その年度自体が主題）は除外する。
 //
-// 判定: 当年度は config/exam-calendar.json の exams[*].year の最大値。
-// 「前年度以前」の年度表現（西暦 YYYY年度・令和N年度・令和N年）を warn で列挙する（report・
-// ci:false）。年度切替（毎年1月）の直後は quality-audit.mjs でこのエントリを ci:true へ
-// 一時的に上げ、2週間以内に 0 件になるまで週次レビューで追い、収束したら ci:false へ戻す。
+// 判定: 当年度は config/exam-calendar.json の、その記事の資格の year（級で違えば遅いほう）。
+// それより前の年度表現を列挙し、1 件でもあれば exit 1。日付（令和8年12月）と、合格率・公表問題・改正・範囲の端など
+// その年の事実は数えない。壁時計を見ないので、日程の正本を次の年度へ進めた変更の CI で、古い記事が分かる（DN-0426）。
 //
 // 使い方:
 //   node scripts/checks/check-year-staleness.mjs            # content/site 全体
@@ -24,6 +23,8 @@ import { readFileSync, existsSync } from 'node:fs';
 import { basename, dirname, relative } from 'node:path';
 import {
   currentFiscalYearFrom,
+  currentYearForCategory,
+  isHistoricalFact,
   buildStalePattern,
   isStaleMatch,
   isYearEncodedSlug,
@@ -67,14 +68,17 @@ if (!existsSync(CALENDAR_PATH)) {
 }
 
 const calendar = JSON.parse(readFileSync(CALENDAR_PATH, 'utf8'));
-const currentFiscalYear = currentFiscalYearFrom(calendar);
-const { pattern } = buildStalePattern(currentFiscalYear);
+const { pattern } = buildStalePattern(currentFiscalYearFrom(calendar));
 
 const files = listFiles(SCAN_DIR, { match: (p) => SCAN_EXT.test(p), allowMissing: true, followLinks: true });
 let scanned = 0;
 const findings = [];
 
 for (const file of files) {
+  const category = relative(SCAN_DIR, file).split(/[\\/]/)[0];
+  const currentFiscalYear = currentYearForCategory(calendar, category);
+  if (currentFiscalYear === null) continue; // 試験を持たない置き場（法令・実務）の年は改正などの事実
+
   const dirName = basename(dirname(file));
   if (isYearEncodedSlug(dirName)) continue;
 
@@ -92,13 +96,17 @@ for (const file of files) {
     pattern.lastIndex = 0;
     let m;
     while ((m = pattern.exec(value)) !== null) {
-      if (isStaleMatch(m[0], currentFiscalYear)) {
+      if (isStaleMatch(m[0], currentFiscalYear) && !isHistoricalFact(value, m.index, m[0].length)) {
         findings.push({ file: relative(REPO_ROOT, file).split('\\').join('/'), field, text: m[0] });
       }
     }
   }
 }
 
+if (scanned === 0) {
+  console.error('[check-year-staleness] ✗ 対象の記事が 0 件（検査不成立）');
+  process.exit(1);
+}
 if (findings.length > 0) {
   console.warn(
     `[check-year-staleness] ⚠ 前年度以前の年度表現を ${findings.length} 件検出（対象 ${scanned} 件 / 全 ${files.length} 件中）`,
@@ -109,12 +117,9 @@ if (findings.length > 0) {
   console.warn(
     '  → 当年度（の表現）へ更新するか、その年度自体が主題なら記事ディレクトリ名に年度を含めて除外対象にする。',
   );
-  console.warn('  → 年度切替直後の運用は本スクリプト冒頭コメントと quality-audit.mjs の note を参照。');
-  // report（ci:false）のため、通常運用では warn のみで exit 0。年度切替直後だけ
-  // quality-audit.mjs 側の ci フラグを一時的に true へ上げて赤落ちさせる。
-  process.exit(0);
+  process.exit(1);
 }
 
 console.log(
-  `[check-year-staleness] ✓ 前年度以前の年度表現なし（対象 ${scanned} 件 / 全 ${files.length} 件中・当年度=${currentFiscalYear}）`,
+  `[check-year-staleness] ✓ 前年度以前の年度表現なし（対象 ${scanned} 件 / 全 ${files.length} 件中・当年度は資格ごと）`,
 );

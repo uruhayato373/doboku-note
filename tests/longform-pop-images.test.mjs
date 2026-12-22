@@ -106,3 +106,16 @@ test('図解主体は両側の指定と全面採用記録が必要', async t => 
   f.image.normalization.sourceSha256='a'.repeat(64);f.save();
   assert.throws(()=>readLongformPopImages(f.root,f.dir,f.board),/全面採用/);
 });
+test('一問一答のパックだけは表紙だけの画像指定を通し、本文の画像を求めない', async t => {
+  const f = await fixture(t);
+  const output = { path: 'cover.png', sha256: 'a'.repeat(64) };
+  f.board.imageDesign = { mode: 'codex-pop', scope: 'cover', coverRevision: 'c1', layout: 'quiz' };
+  delete f.pop.activeBodyRevision;
+  Object.assign(f.pop, { activeCoverRevision: 'c1', revisions: { c1: { version: 'pop-poster-v3', generation: { tool: 'image_gen', prompt: '指示' }, output } } }); f.save();
+  writeFileSync(join(f.dir, 'cover-design.json'), JSON.stringify({ covers: { longform: { design: 'pop-poster-v3', approvedImage: output } } }));
+  assert.throws(() => readLongformPopImages(f.root, f.dir, f.board), /一致/, 'quiz.json の無い普通のパックでは本文の画像を省けない');
+  writeFileSync(join(f.dir, 'quiz.json'), '{}');
+  assert.equal(readLongformPopImages(f.root, f.dir, f.board).size, 0);
+  delete f.board.imageDesign.coverRevision;
+  assert.throws(() => readLongformPopImages(f.root, f.dir, f.board), /表紙だけ/);
+});

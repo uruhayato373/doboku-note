@@ -53,7 +53,7 @@ title: .claude/knowledge/reference/ 索引
 | [.claude/knowledge/reference/skills-guide.md](./skills-guide.md) | アクティブスキル カテゴリ別早引き＋用途別ガイド（今やること別スキル推奨組み合わせ） | 使えるスキルを素早く探すとき |
 | [.claude/knowledge/reference/agents-registry.md](./agents-registry.md) | エージェント詳細表＋スキル→エージェント呼出マップ＋Generator/Evaluator 分離原則 | サブエージェント呼出時の担当範囲確認・連携設計時 |
 | [.claude/knowledge/reference/skills-design-guide.md](./skills-design-guide.md) | Skills 設計チェックリスト（frontmatter 必須要件・description 形式・progressive disclosure・`.claude/pdfs/guide.pdf` 準拠） | 新規スキル・エージェント作成時 / 既存 description レビュー時 |
-| [.claude/knowledge/reference/workflows.md](./workflows.md) | 週次運用・PDF→MDX 変換フロー・キーワードページ作成フロー・ブランチ詳細・Phase 別ロードマップ | 週次 PDCA・変換作業・ブランチ運用詳細確認時 |
+| [.claude/knowledge/reference/workflows.md](./workflows.md) | 週次運用・PDF→MDX 変換フロー・キーワードページ作成フロー・ブランチ詳細 | 週次 PDCA・変換作業・ブランチ運用詳細確認時 |
 | [.claude/knowledge/reference/information-architecture.md](./information-architecture.md) | Knowledge-first 配置モデル（knowledge / runtime / capability / agent content / docs content）・判断フロー。GitHub Issue 廃止の真実源 | 新しい情報の置き場に迷うとき・CI/スキル/ドキュメント設計時 |
 | [.claude/knowledge/reference/measurement-incidents.md](./measurement-incidents.md) | 計測データの欠損・誤報・不整合 + 外部検証アクセスの罠（2026-W16 BAILOUT、2026-04-25 Cloudflare Bot 等）+ **計測は CI/CD 供給が正・ローカル creds 不要の恒久ルール（2026-06-05）** + **PSI は field(CrUX)で実害判定・lab は診断／単発 lab 値で CRITICAL を立てない恒久ルール（2026-07-27）** | 計測スキル/エージェント設計時・外部 Validator/ボットを使う作業時・**計測やAPIをローカルで叩こうとするとき（会社 PC はプロキシで外部 API 遮断）**・**PSI/CWV の重大度を判断するとき** |
 | [.claude/knowledge/reference/growth-cycle.md](./growth-cycle.md) | GA4 起点の計測→記録→改善サイクルの SSOT（成長パック＝前の完了週×28日基線の GA4/GSC 全件・Bing・GA4 Admin API／機会ダイジェストの区分・閾値・表示上限・安定 ID／週次レビューでの全件トリアージと月曜 guard）。閾値は `config/growth-cycle.json` | 週次レビューで計測を読む・機会を処分するとき／計測の取得・検出ロジックを変えるとき |

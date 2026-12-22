@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "1級土木 二次",
+        "無料模試",
+        "8問で弱点確認"
+      ],
+      "accentLine": 2,
+      "subtitle": "",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "write",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/work/cover-pop.30bc87a4.png",
+        "sha256": "30bc87a4482bbf8a92090e10197c36bb15440c9a684afc74b07ddc5aa708469e",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "535e2f891ef85ea5d8f4faddc979be641798acfb1d5c2fc26cd76d2174d6fef1"
+      }
+    }
+  }
+}

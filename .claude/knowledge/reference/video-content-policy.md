@@ -138,6 +138,9 @@ Shortsのプラットフォーム上限と、doboku-noteが採用する推奨尺
 | `visual.focus` | 強調する項目（compare は行）の添字。他は薄く表示。sheet は行の `state: 'focus'` を使う | いま話している項目を示す |
 | `kind: 'compare'` | `rows: [{label?, ng, ok?}]`（1〜4行）・`ngLabel`/`okLabel` | 記事の「悪い例／良い例」の表 |
 | `kind: 'sheet'` | `rows: [{label, value?, state?, order?}]`（1〜8行）・`sheetTitle`。`state` は `todo/done/focus/ng/ok` | 解答用紙（工事概要など）の記入イメージ |
+| `kind: 'quiz'` | 問題と答えの画面。手で書かず `quiz.json` から `npm run build-quiz-pack` で作る（問いは scene の `thinkSec` 秒だけ無音で秒読みを出す） | 一問一答・無料模試 |
+
+一問一答のパック（`quiz.json` を持つもの）は、直すのは `quiz.json` だけで、`storyboard.json` と `script.md` は生成物（`build-quiz-pack --check` が一致を見る）。読みを直すときは画面の文字を変えず `speech` に読み上げ用の表記を書く。画像を作るのは表紙だけで、量産工程は本文の画像を求めない。
 
 compare の本文は 36px 未満にしない（収まらなければ例外で止める。下限は sheet の記入欄・ラベル 24px、compare のラベル 26px、吹き出し 30px）。スマホで読めないので、下限近くまで縮むときは文字を縮めず場面を分ける。改行は全場面で、「、」「：」「・」「〜」「／」「→」と全角空白の後ろ、「（」「「」の前を優先し、無ければ語の切れ目で行う（英数字の並び「1,500m3」は分けない）。行頭に句読点と「・」を置かない（2026-10-08 に全場面へ広げた。それまでの character・compare・sheet 以外は文字数での改行で「リ/スク」「1,500m/3」が出ていた）。語の切れ目ではどの文字サイズでも収まらない狭い枠だけ、文字数での改行に戻す（描画できていた画面を止めない）。文字の小さい既存SVGは `figure` で縮小表示せず `flow[]` で組み直す。
 

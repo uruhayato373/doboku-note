@@ -264,7 +264,7 @@ export default function CareerCheckClient({ builtAt }: { builtAt: number }) {
                       description={r.reason}
                       data={{
                         'data-cta': 'career-need',
-                        'data-cta-label': result.need ?? 'urgent',
+                        'data-cta-label': r.study ? 'study' : (result.need ?? 'urgent'),
                         'data-cta-placement': 'career-tool',
                       }}
                     />

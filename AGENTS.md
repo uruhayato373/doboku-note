@@ -110,7 +110,7 @@ npm run check-claude-md-size   # CLAUDE.md ≤150 行・rules の paths: 必須
 - コードベース内に複数の書き方がある場合、平均化せず、どちらを採用するか明示してから書く。同じ判定を複数箇所に実装しない（lib に集約）
 
 ### 8. 書く前に読む
-- **提案・推奨の前に現物を確認する**: 「〜が無い／されていない」と断定する前に実物（`article.md`・frontmatter・既存 CTA・`note-magazines.ts`・公開状態）を Read し **file:line で裏取り**する。売上・計測データは「何が」起きたかは示すが「なぜ」は示さない。裏取りできないなら「未確認」と明示。**状態（計測・ログイン・公開）は答えるコマンドで読む**（`npm run cmd -- <語>` で探す。ログインは `auth:status -- --all`）
+- **提案・推奨の前に現物を確認する**: 「〜が無い／されていない」と断定する前に実物（`article.md`・frontmatter・既存 CTA・`note-magazines.ts`・公開状態）を Read し **file:line で裏取り**する。売上・計測データは「何が」起きたかは示すが「なぜ」は示さない。裏取りできないなら「未確認」と明示。**状態（計測・ログイン・公開）は答えるコマンドで読む**（一覧は `npm run cmd -- --state`。ログインは `auth:status -- --all`）
 - **情報の置き場（6 領域）**: `docs/`＝人が読む恒久判断／`content/`＝制作物と入力／`config/`＝事業の正本・設定／`data/`＝事業の記録／`.claude/`＝エージェント運用／`src/ tools/ scripts/`＝実装。タスクは `.claude/todo/backlog.md`（ID `DN-####`）、**GitHub Issue は使わない**。判断フロー → information-architecture.md
 - **SSOT 参照規律**: doc を移動・改名・統廃合したら参照を同一 commit で全更新（`check-doc-refs` / `check-relative-links` が止める）。スキル・エージェントを変えたら `npm run build-capability-index`（`check-doc-coupling`）。資格名・並び順は `qualification-registry.json` のみ（`check-qualification-ssot`）
 - **ドキュメント同期**: 参照・一覧・案内は機械検査（`check-doc-refs`・`check-doc-coupling`・`check-command-guidance`）が見る。`/doc-sync` は仕様を大きく変えたときに任意

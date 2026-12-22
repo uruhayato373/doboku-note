@@ -4,6 +4,10 @@ import calendar from '../../../config/exam-calendar.json';
 import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magazines';
 import { examDayEndUtcMs, examDayStartUtcMs } from '@/lib/exam-dates';
 import { partsOf, type Offer } from '@/lib/study-selection';
+import PeStudyPicker, { type PeSubjectOffers } from './PeStudyPicker';
+import { articlesOf } from '@/lib/pe-study-offers';
+import { PE_CONSTRUCTION_SUBJECTS } from '@/lib/pe-construction-subjects';
+import { getPublicDocPath } from '@/lib/content-routes';
 import StudyPicker, { ApplicationNotice, type StudyGoal } from './StudyPicker';
 import SurveyPractice from './SurveyPractice';
 import PavementPractice, { GRADES, REIWA_YEARS, pastExamHref } from './PavementPractice';
@@ -60,6 +64,31 @@ function studyOffers(category: 'surveyor' | 'pavement'): Offer[] {
   });
 }
 
+/** 建設部門の科目ごとの教材。年度のセットは公開中の科目だけ。収録は products.json の members / includes から数える */
+function peSubjects(): PeSubjectOffers[] {
+  const offerOf = (id: string): Offer | null => {
+    const item = rows.has(id) ? getMagazine(id as MagazineId) : undefined;
+    if (!item || item.retiredAt) return null;
+    return { id, title: item.shortTitle ?? item.title, parts: articlesOf(rows, id), href: buildMagazineUrl(item, 'pe-construction-selector-' + id) };
+  };
+  const required = offerOf('pe-construction-required-magazine');
+  if (!required) return [];
+  return PE_CONSTRUCTION_SUBJECTS.flatMap(({ key, label }) => {
+    if (key === 'required') return [];
+    const [elective, pack, r08, r07] = ['magazine', 'pack', 'r08-set', 'r07-set'].map((kind) => offerOf(`pe-construction-${key}-${kind}`));
+    if (!elective || !pack) return [];
+    return [{
+      key, label, required: required.parts, elective: elective.parts,
+      offers: [required, elective, r08, r07, pack].filter((o): o is Offer => !!o),
+      sets: { ...(r08 ? { r08: r08.parts } : {}), ...(r07 ? { r07: r07.parts } : {}) },
+      samples: [
+        { label: `令和8年度 ${label}の過去問`, href: getPublicDocPath(`pe-construction-r08-${key}`) },
+        { label: '令和8年度 必須科目Iの過去問', href: getPublicDocPath('pe-construction-r08-required') },
+      ],
+    }];
+  });
+}
+
 const links: Record<"surveyor" | "pavement", readonly (readonly [string, string, string, string, string])[]> = {
   surveyor: [
     ['測量士補', '電卓なしで最確値を出す', '/exam/surveyor/primary/r07#no3', '角度で解き直す', '/exam/surveyor/primary/r04#no3'],
@@ -73,6 +102,9 @@ const links: Record<"surveyor" | "pavement", readonly (readonly [string, string,
 } as const;
 
 export default function StudyRoutes({ category }: { category: string }) {
+  if (category === 'pe-construction') return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
+    <PeStudyPicker subjects={peSubjects()} />
+  </section>;
   if (category !== 'surveyor' && category !== 'pavement') return null;
   const survey = category === 'surveyor';
   const exam = calendar.exams.surveyor;

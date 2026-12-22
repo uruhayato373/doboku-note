@@ -29,7 +29,7 @@ import {
 } from '../lib/asset-storage.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
-import { downloadVerified } from '../lib/verified-download.mjs';
+import { downloadVerified, fetchEntryVersion } from '../lib/verified-download.mjs';
 import { acquireLock, restoreDiskShortfall } from '../lib/local-resources.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 
@@ -133,9 +133,12 @@ async function main() {
       const cachePath = cachePathFor(cfg, e.r2Key);
       const tmp = cachePath + `.${process.pid}.tmp`;
       try {
-        const got = await s3.send(new GetObjectCommand({ Bucket: bucketName, Key: e.r2Key }), { abortSignal: AbortSignal.timeout(120000) });
         mkdirSync(dirname(cachePath), { recursive: true });
-        await downloadVerified(got.Body, tmp, e);
+        const version = await fetchEntryVersion(e, async (Key) => {
+          const got = await s3.send(new GetObjectCommand({ Bucket: bucketName, Key }), { abortSignal: AbortSignal.timeout(120000) });
+          await downloadVerified(got.Body, tmp, e);
+        });
+        if (version === 'replaced') console.log('  ' + logical + ' — R2 は新しい版に差し替え済み。台帳が指す前の版で復元した');
       } catch (err) {
         failures.push({ logical, why: 'R2 取得に失敗: ' + String(err.name || err.message).slice(0, 80) });
         continue;

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-ichiji-quiz-houki",
+  "exam": "civil-construction-1",
+  "title": "1級土木 第一次検定｜法規の一問一答20問（聞き流し）",
+  "audience": "1級土木の第一次検定に向けて、法規の数字と用語を固めたい人",
+  "pain": "法規の条文の数字が似ていて、覚えたつもりでも選択肢で迷う",
+  "promise": "労働基準法・安全衛生法・建設業法などの数字と用語を20問で言えるようになる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-1-ichiji-ronten",
+    "campaign": "c1-ichiji-quiz-houki"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "quiz": {
+    "field": "法規",
+    "match": "労働基準法|労働安全衛生法|建設業法|道路法|河川法|建築基準法|火薬類|騒音規制法|振動規制法|港則法",
+    "articles": [
+      "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "content/site/civil-construction-1/primary-r06-a/article.mdx",
+      "content/site/civil-construction-1/primary-r05-a/article.mdx",
+      "content/site/civil-construction-1/primary-r04-a/article.mdx",
+      "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    ]
+  }
+}
