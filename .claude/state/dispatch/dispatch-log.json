@@ -20483,6 +20483,44 @@
       "changes": {
         "時期": "2026-12"
       }
+    },
+    {
+      "id": "DN-1217",
+      "at": "2026-12-22",
+      "task": "画面判定（standards-visual-review）が、表を組み直した文書で原本のページ画像を作業票に付けられない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "resumed",
+      "note": "判定が30章そろった",
+      "verification": null,
+      "commit": "93088b7c87b5",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1217",
+      "at": "2026-12-22",
+      "task": "画面判定（standards-visual-review）が、表を組み直した文書で原本のページ画像を作業票に付けられない",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "作業票 20261222T074635Z で表の撮影195枚すべてに原本ページが付いた。30章を原本と照合して判定し台帳に記録（合格18・不合格12）。文の欠け・規格値の対応違い・空の表・重複行は生成器を直して解消。図の追加は DN-1521",
+      "commit": "93088b7c87b5",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/standards-grouped-tables.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
