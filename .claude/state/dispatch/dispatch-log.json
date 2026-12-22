@@ -20626,6 +20626,74 @@
         "待ち": "観測",
         "再開": "R2 の前の版を残す直しと apt の再試行が develop に入って 7 日分の ci:stats がたまったとき（確認 2027-01-05）"
       }
+    },
+    {
+      "id": "DN-1439",
+      "at": "2026-12-22",
+      "task": "月次レビューに資格・試験段階ごとの学習行動とチャネル別受取を並べる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "1月を待たずに実装できるため前倒し",
+      "verification": null,
+      "commit": "97a784d32fa1",
+      "changes": {
+        "時期": "2026-12..2027-02"
+      }
+    },
+    {
+      "id": "DN-1439",
+      "at": "2026-12-22",
+      "task": "月次レビューに資格・試験段階ごとの学習行動とチャネル別受取を並べる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "10月・11月で資格別の和と月の受取額（note・KDP・ココナラ）の差が 0 円。11月は商品別台帳の KDP が確定前の値で 259 円ずれていたのを検出し、作り直した。建設部門は 11月に単品 9 件・マガジン 4 件・パック 2 件で、単品を続けて買う人がいる。翌月に試す施策は DN-1504（説明文の冒頭）を建設部門の科目パックで行う 1 件",
+      "commit": "e2a0fe7910b8",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1504",
+      "at": "2026-12-22",
+      "task": "主要パックとココナラ添削の説明の冒頭を、核・1 単位の価格・無料の範囲で見せ直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "案を先に作るため前倒し",
+      "verification": null,
+      "commit": "e2a0fe7910b8",
+      "changes": {
+        "時期": "2026-12..2027-02"
+      }
+    },
+    {
+      "id": "DN-1504",
+      "at": "2026-12-22",
+      "task": "主要パックとココナラ添削の説明の冒頭を、核・1 単位の価格・無料の範囲で見せ直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "案はできた。公開中の説明文の書き換えは承認が要る",
+      "verification": null,
+      "commit": "e2a0fe7910b8",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が、土質基礎まるごと合格パックの説明文を案のとおり note に反映してよいと決めたとき（確認 2027-01-10）"
+      }
     }
   ]
 }
