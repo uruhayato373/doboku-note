@@ -77,6 +77,8 @@ const EVENT_NAMES = [
   "career_need_select",
   // 整理ツールの利用から相談準備までを、広告クリックと分けて確認する。
   "career_tool_result",
+  // 同じページの待遇の比較（DN-1498）。比較記事への遷移は career_need_select の placement=treatment-compare、広告は affiliate_cta_click で分かれる。
+  "treatment_compare_result",
   "career_checklist_copy",
   "career_checklist_download",
   // ココナラへの送客と、共通仕様書データのダウンロード（加工受託の入口）。
