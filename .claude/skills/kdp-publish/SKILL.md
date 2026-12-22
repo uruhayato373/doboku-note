@@ -178,10 +178,11 @@ node scripts/kindle/kdp-publish.mjs --diag-category --asin <既存draft ASIN>
 ```
 → カスケード最深 select の候補（=「場所」チェックボックスの選択肢）を実測。`books[id].kdp.categoryLeaf` に設定。
 
-### 既刊の原稿・表紙の差し替え
+### 既刊の原稿・表紙・内容紹介の差し替え
 ```
 node scripts/kindle/kdp-publish.mjs --id <id> --update-manuscript [--commit [--commit-publish]] # 原稿(EPUB)だけ
 node scripts/kindle/kdp-publish.mjs --id <id> --update-cover [--commit [--commit-publish]]    # 表紙だけ・既定 scripts/kindle-dist/<id>.jpg
+node scripts/kindle/kdp-publish.mjs --id <id> --update-description [--commit [--commit-publish]] # 内容紹介だけ・文は config/kdp-memo.json の liveDescription(無ければ description)
 ```
 
 **販売ページへ出す手順（2026-11-27・DN-1310）**: 差し替えは `--commit` で下書き保存まで、`--commit-publish` を足すと同じ実行で再出版まで進む（原稿・表紙のどちらも同じ）。

@@ -965,6 +965,7 @@ const kdpBook = z
       .describe('既定を上書きする出版申告・カテゴリー'),
     keywords: z.array(text).min(1).max(7).describe('検索キーワード（KDP は 7 つまで）'),
     description: text.describe('商品説明'),
+    liveDescription: text.optional().describe('いま販売中の版の商品説明。原稿を差し替える予定で description が次の版向けのときだけ置き、差し替えたら消す'),
     previewNote: text.describe('プレビューで確かめる点'),
     note: text.optional(),
   })

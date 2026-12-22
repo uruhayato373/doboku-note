@@ -20191,6 +20191,38 @@
       "changes": {
         "時期": "2026-11..2027-01"
       }
+    },
+    {
+      "id": "DN-1314",
+      "at": "2026-12-22",
+      "task": "販売中の Kindle 4 冊の内容紹介を、採点を断定しない文に差し替える（KDP の詳細ページの更新手段を足す）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "observed",
+      "note": "kdp-publish.mjs に --update-description を足し、4 冊の販売中の本でいまの紹介文を読んで差分を出した（読み取りだけ・変更なし）。残っている断定の言い方は h-01 が 2 行、i-01・j-01 が各 3 行、j-03 が 1 行。i-01・j-01 の description は 2027-03 に差し替える次の版の文なので、いまの版の文を liveDescription に分けた（原稿を差し替えたら消す）。保存と再出版の動作は承認後の 1 冊目で確かめる",
+      "verification": null,
+      "commit": "4f43d5177d20"
+    },
+    {
+      "id": "DN-1314",
+      "at": "2026-12-22",
+      "task": "販売中の Kindle 4 冊の内容紹介を、採点を断定しない文に差し替える（KDP の詳細ページの更新手段を足す）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "blocked",
+      "note": "差し替え文と更新手段ができ、残りは再出版の承認",
+      "verification": null,
+      "commit": "4f43d5177d20",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が 4 冊の内容紹介の差し替え文と再出版を承認したとき（確認 2026-12-28）"
+      }
     }
   ]
 }
