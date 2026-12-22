@@ -1349,6 +1349,827 @@
       "durationSec": 744.9
     },
     {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "a76688e73ae124f20a646f8d0b83b668bec726a810a70064c65938ed1af8eb89",
+      "bytes": 702577,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/cover.a76688e7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級土木 一次』『法規の一問一答』『20問』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "4635e5879768fe6ca862909ab99c8bd46513cfd9da595325dce5ab837f7bc6eb",
+        "generatedAt": "2026-12-22T09:18:25.808Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/work/cover-pop.a76688e7.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "a76688e73ae124f20a646f8d0b83b668bec726a810a70064c65938ed1af8eb89",
+      "bytes": 702577,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-001.a76688e7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級土木 一次』『法規の一問一答』『20問』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "4635e5879768fe6ca862909ab99c8bd46513cfd9da595325dce5ab837f7bc6eb",
+        "generatedAt": "2026-12-22T09:18:25.808Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "e8f17f86ae56d138658999e39989a88143d598b1e2e8aaacea479b86cce14631",
+      "bytes": 95190,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-002.e8f17f86.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q01-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "bc7fbd59fbfe10056b6a2303d15bd74ae3aa6da4ef759175143520296cee4bb4",
+      "bytes": 98629,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-003.bc7fbd59.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q01-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "1792ee4f287a30fe3b9836a0f7f3ca083e5ba8dc56638a54e131f0bf4bcfc939",
+      "bytes": 94839,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-004.1792ee4f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q02-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "d37bf6557843a9f4eea45810aa679ab86fedbd1c014fec6ec09c170c0014f63e",
+      "bytes": 112580,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-005.d37bf655.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q02-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "6939da0afb41c259fda4e236e1d028a0514547f219f11dac838d5355e5b523a0",
+      "bytes": 97461,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-006.6939da0a.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q03-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "97bab3fd88ea385ca882fb735bc67e391cb3974f79c108d295574befd0379a96",
+      "bytes": 112664,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-007.97bab3fd.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q03-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "ded2e728dea04a7298bb7eaa794fc923deed2ca049399b6bfc27626ff797f182",
+      "bytes": 97354,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-008.ded2e728.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q04-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "efb08f1bccfa490304be08c65d3479dbd58327c4b630eb985e46d2b0421b94c4",
+      "bytes": 97333,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-009.efb08f1b.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q04-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "3b3f2ea80107bdc8ea4a979c401d20bca1ba7c1cd97fd6b18506bc9198340a8a",
+      "bytes": 95600,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-010.3b3f2ea8.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q05-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "da93bc70f54844c116cf683072e1b774194cb55ca2f697a68ad2c34e8d95b59e",
+      "bytes": 93623,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-011.da93bc70.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q05-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-012",
+      "role": "scene-012",
+      "type": "image/png",
+      "sha256": "aea4547406fabc6e237c898db4ae695069a3af933194754a17aac94a0ccf6a8a",
+      "bytes": 93781,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-012.aea45474.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q06-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-013",
+      "role": "scene-013",
+      "type": "image/png",
+      "sha256": "9b984420e577be17e6e87299b958fd318a1e0994f0b048205ee6e77fc3611be3",
+      "bytes": 96594,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-013.9b984420.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q06-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-014",
+      "role": "scene-014",
+      "type": "image/png",
+      "sha256": "4921f7a6d3b73f85c28ed4840d27edd8f2a9e7108a85bd6ed14a7f50b5464f20",
+      "bytes": 89646,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-014.4921f7a6.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q07-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-015",
+      "role": "scene-015",
+      "type": "image/png",
+      "sha256": "2a1c02631f3a135de0c3da93e0fd984a83f9e4726955d4f34f6f95c82547cb33",
+      "bytes": 95855,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-015.2a1c0263.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q07-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-016",
+      "role": "scene-016",
+      "type": "image/png",
+      "sha256": "0e7d23b13a219252ee9acc26110d1d828e2f1a0f1cdbb141e276f19182372c43",
+      "bytes": 97819,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-016.0e7d23b1.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q08-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-017",
+      "role": "scene-017",
+      "type": "image/png",
+      "sha256": "dcd687e765123a9eaa698f776cd1f8f8765ab279fd3c149a3268a68034dd3deb",
+      "bytes": 107609,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-017.dcd687e7.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q08-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-018",
+      "role": "scene-018",
+      "type": "image/png",
+      "sha256": "c34304d7e2d8c1cf26d2407d9c3640b1a597b54a2ecfee0131e7eeec4b759f7d",
+      "bytes": 88772,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-018.c34304d7.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q09-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-019",
+      "role": "scene-019",
+      "type": "image/png",
+      "sha256": "fcd50af84f99478fd244878107a8d442d85205fe65196de88d4c395c1c1144b0",
+      "bytes": 103525,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-019.fcd50af8.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q09-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-020",
+      "role": "scene-020",
+      "type": "image/png",
+      "sha256": "66a6c6cedb3b53c9fcf5ddca763d1172daf82959af5284ae65a1258ffbb482c3",
+      "bytes": 100803,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-020.66a6c6ce.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q10-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-021",
+      "role": "scene-021",
+      "type": "image/png",
+      "sha256": "d5dba95fb6a646a8d68f52458c3739ac871b540710361c6667d518c5f25b0cca",
+      "bytes": 112265,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-021.d5dba95f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q10-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-022",
+      "role": "scene-022",
+      "type": "image/png",
+      "sha256": "7645e57c088e30e518ea7803002473272ef5b28d9f41f1986bd6119c20bc2c7f",
+      "bytes": 90690,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-022.7645e57c.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q11-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-023",
+      "role": "scene-023",
+      "type": "image/png",
+      "sha256": "cb42006eab870f7dcf75418f12bc56430fc5336e294691b2edbb52a523fba2e3",
+      "bytes": 101301,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-023.cb42006e.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q11-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-024",
+      "role": "scene-024",
+      "type": "image/png",
+      "sha256": "0724d756a0c037d7db8368a0355511d335bb895b010b590c6b2d838cc5d8ff0a",
+      "bytes": 90145,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-024.0724d756.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q12-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-025",
+      "role": "scene-025",
+      "type": "image/png",
+      "sha256": "4eb0a644959bcc15b091f2ca9a5c01089ef03bee1ba1c3accabb06e94b9fced8",
+      "bytes": 95539,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-025.4eb0a644.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q12-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-026",
+      "role": "scene-026",
+      "type": "image/png",
+      "sha256": "4824973fdd0fc634fa1fdc9515eccce6c9e0731dd0083da7e59cc5a32c4b2309",
+      "bytes": 88526,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-026.4824973f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q13-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-027",
+      "role": "scene-027",
+      "type": "image/png",
+      "sha256": "066a03ac1786ff21025703bbad6229fb71b9d6a8e0cd2c629315a3b10548a094",
+      "bytes": 105044,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-027.066a03ac.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q13-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-028",
+      "role": "scene-028",
+      "type": "image/png",
+      "sha256": "c1052f87ad8ffffd3d57e6968072e46eca50fa14aa7736f4c0b2177fa79252ee",
+      "bytes": 91594,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-028.c1052f87.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q14-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-029",
+      "role": "scene-029",
+      "type": "image/png",
+      "sha256": "eadd206634d3c9ad6902fa9e7962800b75678618ca56d4d81a08975187b29d28",
+      "bytes": 108336,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-029.eadd2066.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q14-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-030",
+      "role": "scene-030",
+      "type": "image/png",
+      "sha256": "ef8693a15d42bb4d0ebd4e5aa01527465f3faeaacf6d88e2157e76385644294c",
+      "bytes": 84187,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-030.ef8693a1.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q15-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-031",
+      "role": "scene-031",
+      "type": "image/png",
+      "sha256": "9d484b1e5f046437d82430e8af1f5f83d92b81efe6ae0894f1bcced0d9e2a601",
+      "bytes": 117200,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-031.9d484b1e.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q15-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-032",
+      "role": "scene-032",
+      "type": "image/png",
+      "sha256": "344c2712fb2ee1ff8144ed8b2d791a862f9ffa8694951ba47814445bb7333b1a",
+      "bytes": 99586,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-032.344c2712.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q16-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-033",
+      "role": "scene-033",
+      "type": "image/png",
+      "sha256": "1881fffcffd450beb9100582265b545e609478d20176ebfe132190ad0afcf123",
+      "bytes": 98820,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-033.1881fffc.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q16-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-034",
+      "role": "scene-034",
+      "type": "image/png",
+      "sha256": "e1e07f7f95834268eceb1eeb0ea3238d32cfd09d7e64cc6d78ac7a71ab8b7236",
+      "bytes": 91728,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-034.e1e07f7f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q17-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-035",
+      "role": "scene-035",
+      "type": "image/png",
+      "sha256": "fa9d577f7a13e99f81676be0cee2ee5d0bc2796a4dd2a03e547a76ae5acf4d3f",
+      "bytes": 96397,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-035.fa9d577f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q17-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-036",
+      "role": "scene-036",
+      "type": "image/png",
+      "sha256": "747fe5416027e824a54357e5e3a7e7bfc9f890695903c4ffb7d1efe237f3bd27",
+      "bytes": 98386,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-036.747fe541.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q18-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-037",
+      "role": "scene-037",
+      "type": "image/png",
+      "sha256": "b78f740c5e8b119562011b95f8b9bd3c5f18fe2e2bf4190fe94732505efa75d6",
+      "bytes": 114178,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-037.b78f740c.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q18-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-038",
+      "role": "scene-038",
+      "type": "image/png",
+      "sha256": "7a0241b421231d4d8d06a8d4d2420585b57ca435ffe1e84d402ec3d109c250fe",
+      "bytes": 93886,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-038.7a0241b4.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q19-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-039",
+      "role": "scene-039",
+      "type": "image/png",
+      "sha256": "613e70c083959e1fcc9af3178f3f1df54918164b4dca497590eb7c1ccbc9056d",
+      "bytes": 104858,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-039.613e70c0.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q19-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-040",
+      "role": "scene-040",
+      "type": "image/png",
+      "sha256": "b693b1b62f7a13cc172b610284c2d4226e2988b24a376cc4be007b156b17e7ef",
+      "bytes": 92556,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-040.b693b1b6.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q20-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-041",
+      "role": "scene-041",
+      "type": "image/png",
+      "sha256": "4274ac2d1a4dceae8454d669b15cbc68a0f726e40c763fd21655c313a021c4cc",
+      "bytes": 95303,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-041.4274ac2d.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#q20-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-042",
+      "role": "scene-042",
+      "type": "image/png",
+      "sha256": "a0fc697431ed0bbcbf59eae2ecd72a4cd93384dd665f963a51d0dad4c276830d",
+      "bytes": 107721,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-042.a0fc6974.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json#cta"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "b976f45a7dccf8048b6fa419e3d65139dc892371207bfbea0c42f7ba1bf5281f",
+      "bytes": 20487,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/subtitles.b976f45a.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "0a847e5ddaf285cb151f0898f490a02f62f87b79a67af242f862e64775e6c87d",
+      "bytes": 25646915,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/video.0a847e5d.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki/storyboard.json",
+        "specSha256": "9f3c07ce1c73c615434dba593b56751b3cf5be2fa45b3628c6da0f4abf7ab7e0",
+        "renderInputSha256": "570afd9526c2eb4dbbc5201eae3d479d8f21e301663c65023e0084cba6d4b34f",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 414.9
+    },
+    {
       "id": "civil-construction-1/c1-juken-junjo-2027/youtube.longform/cover",
       "role": "cover",
       "type": "image/png",
@@ -6524,6 +7345,838 @@
         }
       },
       "durationSec": 231.5
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "30bc87a4482bbf8a92090e10197c36bb15440c9a684afc74b07ddc5aa708469e",
+      "bytes": 732040,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/cover.30bc87a4.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級土木 二次』『無料模試』『8問で弱点確認』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "827a06cc8a138d6e47da8e688fec76a8741b3a3a3e5dc7740d3710cfc9de1cf3",
+        "generatedAt": "2026-12-22T09:19:09.393Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/work/cover-pop.30bc87a4.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "30bc87a4482bbf8a92090e10197c36bb15440c9a684afc74b07ddc5aa708469e",
+      "bytes": 732040,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-001.30bc87a4.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級土木 二次』『無料模試』『8問で弱点確認』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "827a06cc8a138d6e47da8e688fec76a8741b3a3a3e5dc7740d3710cfc9de1cf3",
+        "generatedAt": "2026-12-22T09:19:09.393Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "6692d89b111e956c5b9d60a65619843c1bcc9118a6a513f94b909c85ba8573c7",
+      "bytes": 82090,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-002.6692d89b.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q01-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "c5c29177f023f570f91b8b23c3dc2bb138378a2c89cc87741cc21dfb486a6cba",
+      "bytes": 99237,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-003.c5c29177.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q01-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "b32fea11bb715677241e311e21e1e06d13d955516b565ed2bd96d752c5690956",
+      "bytes": 98935,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-004.b32fea11.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q02-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "41282f9f7b76677308b2c07f7e693e6ffb076960e08b247bc0047cc51f48e29d",
+      "bytes": 111715,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-005.41282f9f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q02-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "12e6055451aa5054a4f43e3b1b3539089f063753145d54c95c9c67c113bc33f6",
+      "bytes": 84516,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-006.12e60554.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q03-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "b9fa1638245cf0f784a7d9db6bdbf8b1e919a87a2a49d7cd5125c6d4abd645b6",
+      "bytes": 103148,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-007.b9fa1638.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q03-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "02a7caf5f3d8ed7dea1815c5f93d10d7493b6c2b6523bb6baa3bd155f45b81cf",
+      "bytes": 96454,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-008.02a7caf5.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q04-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "2f2b6eea402fed23253e91c46b180edbb0cf2d5d277a251d01194aa6e5d23e16",
+      "bytes": 101741,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-009.2f2b6eea.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q04-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "bb357678e4ee5dfa46d368b116f61a0a0445abb1fae368a51cd163a5e496a817",
+      "bytes": 90399,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-010.bb357678.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q05-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "3a305a2cbb68c5c73091857e4245f33a05567810d7e38ba6e1c94484967c82b0",
+      "bytes": 104850,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-011.3a305a2c.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q05-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-012",
+      "role": "scene-012",
+      "type": "image/png",
+      "sha256": "11318a27f476404f96718e30049b30d15ace7418aa6091bf4627600bae01292e",
+      "bytes": 101459,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-012.11318a27.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q06-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-013",
+      "role": "scene-013",
+      "type": "image/png",
+      "sha256": "2deee4ef49a8ea57ed1a38162c70f3ce3e7922db021c2febe40cfbf2f5a1fc01",
+      "bytes": 100992,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-013.2deee4ef.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q06-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-014",
+      "role": "scene-014",
+      "type": "image/png",
+      "sha256": "b0525cf9a1687abd1121499900fe1f8198218b24e1e81cff8b3e3382b050afeb",
+      "bytes": 91293,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-014.b0525cf9.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q07-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-015",
+      "role": "scene-015",
+      "type": "image/png",
+      "sha256": "a57805cd0c111a5acf679778bbaba03fa20f51b55d22d897c96cff462a6b5c98",
+      "bytes": 100026,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-015.a57805cd.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q07-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-016",
+      "role": "scene-016",
+      "type": "image/png",
+      "sha256": "c53227f9fb8a974cf31458e154c5f2b93a7d59dbf76afcd9821b957ffbb10339",
+      "bytes": 102808,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-016.c53227f9.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q08-ask"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-017",
+      "role": "scene-017",
+      "type": "image/png",
+      "sha256": "74374040dafcdb1cc7afebc76c2a868a7bdc6095df62a2140a8ba92f566ccdbd",
+      "bytes": 147719,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-017.74374040.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#q08-answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-018",
+      "role": "scene-018",
+      "type": "image/png",
+      "sha256": "d5860889fd67946393333e4029bd3e8a4a8986a82361c8f741c30e13f3cd5f75",
+      "bytes": 109950,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-018.d5860889.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json#cta"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "f99f31ddc93324c0bf449f3cb2c31f966e35ad0f9fc09eb7b75fadebf813c80d",
+      "bytes": 13672,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/subtitles.f99f31dd.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "5920d06a090bb77e631ee4e7318b6dfde77a215e226bc854859bd176f15a41aa",
+      "bytes": 16850196,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-niji-muryo-moshi/youtube.longform/video.5920d06a.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/storyboard.json",
+        "specSha256": "76c28dd6bf1c8274c17eef8bc4ee129776f22297ea879c0b1ce6062cd3617cee",
+        "renderInputSha256": "7dc55dd67b43ccc656a27b3d2208a4cf5e47bbfe12a2c9c25ea498b4e45c7729",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 265.7
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "3303f2aed1e3f53c91c56c4e1f5113172c8800b983cb9f8f5655f41f8055fa16",
+      "bytes": 701471,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/cover.3303f2ae.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級・2級土木』『経験記述の診断』『何が返る？』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "5f238457bc27eb80f75960294d3b983982116c889fdc1449b6de6e44d24a867c",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/c1-tensaku-nagare/work/cover-pop.3303f2ae.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "3303f2aed1e3f53c91c56c4e1f5113172c8800b983cb9f8f5655f41f8055fa16",
+      "bytes": 701471,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-001.3303f2ae.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級・2級土木』『経験記述の診断』『何が返る？』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "5f238457bc27eb80f75960294d3b983982116c889fdc1449b6de6e44d24a867c",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "579fbce38d9a7b152018e0296ee736122f202cf949f740249c9bce31ea7c48f4",
+      "bytes": 1075171,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-002.579fbce3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断で返る3つ』。 図に入れる文字: 『判定（A・B・C）』 『直す順番』 『設問ごとの指摘』。 この場面の説明（文字にしない）: 経験記述の下書きは書いた。でも、人に頼むと何が返ってくるのか分からず、申し込みをためらっていませんか。診断で返るのは、判定、直す順番、設問ごとの指摘です。この動画では、架空の下書きを使った見本と、申し込み方まで分かります。",
+        "promptSha256": "11b3738efdd88040014279715830165253961d0a7b96f9b1daa8afefcfb4e4b0",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "d5d55b696593f6da9839d1f5a57b20b8c3e64dde5438a65eaeffd3c72f5ceb06",
+      "bytes": 1926227,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-003.d5d55b69.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『元発注者の技術士が読む』。 図に入れる文字: 『技術士（建設・上下水道・総監）』 『1級土木施工管理技士』 『元自治体の土木職』。 この場面の説明（文字にしない）: 作っているのは、建設部門、上下水道部門、総合技術監理部門の技術士で、一級土木施工管理技士です。元は自治体の土木職で、公共工事の発注や監督に携わりました。試験の採点者ではなく、元発注者の目で読みます。",
+        "promptSha256": "9f4fd40a709a2b3980c01d88f71372e7c86f0edbd10374dbe2b161cc6e49f165",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "b614779ba9b3df6c057c9704d75f442b93064c75b59a10d198e4b57215bef4c7",
+      "bytes": 1601312,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-004.b614779b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断は指摘まで』。 図に入れる文字: 『A・B・Cの判定』 『直す順番3つ』 『設問ごとの指摘（引用つき）』 『書き換え案・再確認はしない』。 この場面の説明（文字にしない）: サービスは二つあります。まず診断は、経験記述の答案一本、つまり一問を読みます。返すのは、A、B、Cの判定、次に直す順番三つ、引用つきの設問ごとの指摘です。令和六年度からの出題の形に沿っているかも見ます。ご質問への回答は一往復です。書き換え案と、書き直しの確認は行いません。",
+        "promptSha256": "88ab03d41e2783913e8a222908b18de04a260b7df9002e70a2e042ad7bd2ab47",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "277e9cfc292459ab3b988b6eb0b843a35641f05c476bd23b5d00b54168cb68de",
+      "bytes": 2135001,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-005.277e9cfc.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『月額添削は書き直しまで』。 図に入れる文字: 『経験記述・学科記述を月2本まで』 『赤入れと書き換え案』 『判定表とコメント』 『書き直した答案を再確認』。 この場面の説明（文字にしない）: もう一つの月額添削は、定期購入で、経験記述と学科記述の答案を月二本まで見ます。直す箇所には書き換え案を付け、観点ごとの判定表と、工事を監督してきた側のコメントを返します。一本ごとに、書き直した答案ももう一度確認します。",
+        "promptSha256": "ed8fd2e0ca373f01cdfb26de8168ee6d30f8c0e9e6ac4e69e4d01bb12eb67698",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "b0cd400a87d593835e0e30b155bc189ff04f865c0ffb3fb36f78fb6f109dbf7d",
+      "bytes": 1907323,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-006.b0cd400a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例：安全管理の下書き』。 図に入れる文字: 『通学路に面した側溝の入替』 『掘削と車両があり安全に注意が必要』 『安全管理の徹底を検討・誘導員を配置』 『無事故で工事を完了した』。 この場面の説明（文字にしない）: では、見本です。これは、この動画のために作った架空の例で、実在の工事でも、お客様の答案でもありません。区切りは簡略です。「市道の側溝の入れ替えで、現場は通学路に面していた。掘削や車両の出入りがあり、安全に注意が必要だった。安全管理を徹底することを検討し、朝礼で注意を呼びかけ、誘導員を配置した。無事故で工事を完了した」。",
+        "promptSha256": "d65db17f588ba9b0f234d65b12daa46ff1b071a4aa7c170ea68cc537230d575b",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "633d2bab01153cb5d2c04a2d2c6b77ebf6f5f9e3baedc90754bd969fd3e76645",
+      "bytes": 1539212,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-007.633d2bab.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例の判定：B』。 図に入れる文字: 『A このままでも戦える』 『B 要修正（今回）』 『C 書き直し推奨』 『試験の採点とは別の3段階』。 この場面の説明（文字にしない）: この架空の例の判定は、B、要修正とします。通学路、掘削、車両の出入りという材料はあります。一方で、何の事故を、どう考えて防いだのかが読み取れません。こちらで決めた三段階で、試験の採点とは別のものです。",
+        "promptSha256": "0585b5bb003ae7b85b044fdc41afd7b6de260807185747fc2a7d99b84db953f4",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "eaf142757f55bfa4f3502cb8c4ccab7035b2ba4245fc202fe7897755b9264a5b",
+      "bytes": 1118471,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-008.eaf14275.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例：直す順番』。 図に入れる文字: 『1 防ぎたい事故を具体的に』 『2 検討した項目と理由』 『3 いつ・どこで・何をしたか』。 この場面の説明（文字にしない）: 次に、直す順番を三つ返します。一番目は、防ぎたい事故を具体的にして、課題をはっきりさせること。二番目は、何を検討したのかと、その理由を書くこと。三番目は、対応処置を、いつ、どこで、何をしたかで書くことです。",
+        "promptSha256": "09a57ee019d56fcf65cbb0b37f3aebdd13af49eaf7ab6c8f6aaa272367504053",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "71da73d694c2c2de80bd5abf3255b7f4ad1f488cc867c226cdde339ede2065e4",
+      "bytes": 1740696,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-009.71da73d6.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例の指摘：課題』。 図に入れる文字: 『引用「安全に注意が必要」』 『誰が・何で危ないかを書く』。 この場面の説明（文字にしない）: 設問ごとの指摘は、下書きの言葉を引用して返します。現場状況と課題では、「安全に注意が必要」が指摘の対象です。これでは、どの工事にも当てはまります。誰が、何によって危ないのかを書き足します。本人が現場の事実から選びます。",
+        "promptSha256": "f6751560f338624e154945ca08c2d181b66a5f8e010c8cbe82862e56ed88eeef",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "e06adad2f7280167a999d0bb0ffd7b47e6a7a515720110bbdaa8980ff7855e68",
+      "bytes": 1732727,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-010.e06adad2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例の指摘：検討と処置』。 図に入れる文字: 『「徹底を検討」→ 項目と理由』 『「誘導員を配置」→ いつ・どこ・何を』 『「無事故」→ どの課題が解けたか』。 この場面の説明（文字にしない）: 検討では、「徹底することを検討した」だけでは、検討した中身がありません。何を比べ、なぜそれを選んだかを書きます。「誘導員を配置した」には、いつ、どこに置き、何をさせたかを足します。出題が複数の検討事項を求める場合は、項目を分けているかも見ます。 前回の不合格の理由を直す: 文字・破綻: 右の円の「無事故」で、開きかぎ括弧の下（無の左下）に指示にない点状の字の欠片があり、「.無事故」のように読める。ほかの文字は指示と一致する",
+        "promptSha256": "da9197564c900ed00ad61835112b0b8142ccd76e5073ace0f2d88570df709ba3",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "289beb69986480e713ba81e5586e2ec270fae08ecc60702ea79a062ddcdde0e5",
+      "bytes": 1609630,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-011.289beb69.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例：月額添削の書き換え案』。 図に入れる文字: 『下書き「安全に注意が必要」』 『案「通学路に面した現場で工事車両の出入りがあるため、歩行者と車両の接触防止を課題とした」』。 この場面の説明（文字にしない）: 月額添削では、指摘に加えて書き換え案も付けます。同じ架空の例の課題なら、たとえば一文で、こうなります。「通学路に面した現場で工事車両の出入りがあるため、歩行者と車両の接触防止を課題とした」。下書きにない数値や事実は、作り足しません。",
+        "promptSha256": "3af6843a92b04e87119177eea28f30c7bb4a15898c58613b567e63cb41dadeeb",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-012",
+      "role": "scene-012",
+      "type": "image/png",
+      "sha256": "dc6a1612c97a9070c986b188ce10c319ddae55d084f0d37a2295f78916e1530f",
+      "bytes": 1616889,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-012.dc6a1612.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確認1 現場が浮かぶか』。 図に入れる文字: 『場所・時期・制約はあるか』 『どの工事にも使える言葉だけでないか』。 この場面の説明（文字にしない）: 次は、頼まない人にも使える、自分でできる確認三つです。一つ目は、現場状況だけを声に出して読むことです。場所、時期、制約が分かり、現場の様子が浮かぶでしょうか。どの工事にも使える言葉だけなら、事実を足します。",
+        "promptSha256": "c9d84884652c75d0bdde6e5f48dcfaee792ae7e97cdf0849e13a8a412b43ab13",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-013",
+      "role": "scene-013",
+      "type": "image/png",
+      "sha256": "c29dea9a643b547a38dd7fc208cdee23eced5ef9bb2bc1f1cca2365acfa39e30",
+      "bytes": 1246974,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-013.c29dea9a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確認2 線で結べるか』。 図に入れる文字: 『課題』 『検討した項目と理由』 『対応処置と結果』。 この場面の説明（文字にしない）: 二つ目は、課題、検討、対応処置を線で結ぶことです。挙げた課題に、検討した項目が答えているか。検討した項目が、実際の処置になっているか。途中で話題が品質や工程に移っていたら、指定されたテーマに戻します。",
+        "promptSha256": "5ce15af5ddbcaaf2c5ea482b0ad2aaa7bd1e6f056b3a276f38239a8760bcbe56",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-014",
+      "role": "scene-014",
+      "type": "image/png",
+      "sha256": "8b750a0c7b8998ed030cdfa8aad9e6c1541086a4f3c1aa8b9e13e788f73f2fa2",
+      "bytes": 1608218,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-014.8b750a0c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確認3 指示と概要に合うか』。 図に入れる文字: 『指定の管理項目と記述項目』 『工種・工期と本文の一致』 『公式の問題で確かめる』。 この場面の説明（文字にしない）: 三つ目は、問題の指示と工事概要との突き合わせです。指定された管理項目と、書くよう求められた項目がそろっているか。工種や工期が、本文と食い違っていないか。出題の形は、受ける級と年度の公式の問題で確かめてください。",
+        "promptSha256": "a75fc4349b37fc25de5e538143f2644e59806a13e3e43d9099d32ea1b63b678d",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-015",
+      "role": "scene-015",
+      "type": "image/png",
+      "sha256": "e492684910cccadadaa19724cabf935235fd8675ac3a981e0d13a01665aac666",
+      "bytes": 1753422,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-015.e4926849.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『購入前メッセージの文例』。 図に入れる文字: 『2級の第二次検定を受けます』 『安全管理の診断を希望します』 『下書きは一通り書けています』 『YouTubeの動画で知りました』。 この場面の説明（文字にしない）: 申し込む前に送るメッセージの文例です。「二級の第二次検定を受けます。経験記述の診断を希望します。テーマは安全管理で、下書きは一通り書けています。ユーチューブの動画で知りました」。月額添削は、試験日もお知らせください。",
+        "promptSha256": "dd82e0f92b1157874691431c3dfd41d2db8df983139eea377db7a880270afb4e",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-016",
+      "role": "scene-016",
+      "type": "image/png",
+      "sha256": "0b9062b1dacedaaaf3a8f7228eb29461b797913d22400bc88de91d5c248ae7b6",
+      "bytes": 1718477,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-016.0b9062b1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『購入後に送るもの』。 図に入れる文字: 『問題文』 『自分で書いた答案 （手書きの写真かテキスト）』 『箇条書きだけなら購入前に相談』。 この場面の説明（文字にしない）: 診断を購入したら、問題文と、ご自身で書いた答案を送ります。答案は、手書きの写真でも、テキストでも大丈夫です。箇条書きしかない段階なら、購入する前に内容を相談してください。",
+        "promptSha256": "fad9289c0a742b5703d086bf68980a42d0e8c94399f62169f21b448528555d68",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-017",
+      "role": "scene-017",
+      "type": "image/png",
+      "sha256": "74a169975df44acf5832e69dee7d1350ba1f25afa4b642bbd00c9f89527409ae",
+      "bytes": 2008411,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-017.74a16997.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『向かない人』。 図に入れる文字: 『代筆を求める人』 『経験していない工事を書きたい人』 『合格の保証はしません』。 この場面の説明（文字にしない）: このサービスが向かないのは、答案を代わりに書いてほしい方と、経験していない工事を書きたい方です。代筆も、事実の創作もお受けしません。また、診断や添削を受けても、合格は保証できません。",
+        "promptSha256": "ee951b9ae5072a471a1b248f768f874a8b565bbba66d8120df32b108b0964627",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-018",
+      "role": "scene-018",
+      "type": "image/png",
+      "sha256": "965c61c41d5fed4e955a581a10147281de3c4068b9ad6e0cf4f9f66b4c677996",
+      "bytes": 1759617,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-018.965c61c4.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今日のまとめ』。 図に入れる文字: 『診断は指摘まで』 『書き換え案と再確認は月額添削』 『現場・つながり・指示を自分で確認』。 この場面の説明（文字にしない）: まとめます。診断は、判定、直す順番、設問ごとの指摘まで。書き換え案と書き直しの確認は、月額添削です。頼む前には、現場が浮かぶか、話がつながるか、指示に合っているかを確かめましょう。",
+        "promptSha256": "91f82388a4d854cd4a63125b60a362464761d837a718865b462303a2668f2fef",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-019",
+      "role": "scene-019",
+      "type": "image/png",
+      "sha256": "23994dc627ae806173b1ca38aaa89c59ed164253e739ec7c6349a1403e575d58",
+      "bytes": 1640578,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-019.23994dc6.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まずは経験記述の診断』。 図に入れる文字: 『概要欄から出品ページへ』 『最新の条件は出品ページで』。 この場面の説明（文字にしない）: 自分の下書きのどこから直すかを知りたい方は、概要欄の経験記述の診断をご覧ください。最新の条件は、出品ページで確認してください。直しを続けて見てほしい方には、次の選択肢として月額添削があります。",
+        "promptSha256": "3457e61a422baa2fc16c4441d1cd69e85472166b7bd0f5652c67383430ccc290",
+        "generatedAt": "2026-12-22T09:13:12.150Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "fed64fe7ddc452c9cd63ca5d5987e0bceab5c0960a9509e0573af05541c38722",
+      "bytes": 11258,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/subtitles.fed64fe7.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-nagare/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "75a48bd7153132f1ae9edc0b2c9c0758bb4c5867bb91c64b587a3571127cc28d",
+      "bytes": 38714090,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/youtube.longform/video.75a48bd7.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-nagare/storyboard.json",
+        "specSha256": "10986e1834ba600c329852e93f1be217221e460e9665a47446534849aef8ce10",
+        "renderInputSha256": "415751ae3549ec3223279e2dc3804e0430317a55a6f2ccd49e615c8794c35767",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 348.2
     },
     {
       "id": "civil-construction-1/civil-license-ladder-order/youtube.longform/cover",

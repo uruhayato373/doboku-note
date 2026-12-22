@@ -20,7 +20,14 @@
         "variant": "write",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-nagare/work/cover-pop.3303f2ae.png",
+        "sha256": "3303f2aed1e3f53c91c56c4e1f5113172c8800b983cb9f8f5655f41f8055fa16",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "9c4797e6effdc612e1e5d64bfd5a94372245bcb9f5f3dc9ea6960a896f0bc35f"
+      }
     }
   }
 }

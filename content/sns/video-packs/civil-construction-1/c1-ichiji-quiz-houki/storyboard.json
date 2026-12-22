@@ -168,7 +168,7 @@
     },
     {
       "sceneId": "q05-ask",
-      "narration": "第5問。入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
+      "narration": "第5問。フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
       "caption": "第5問　労働基準法",
       "thinkSec": 5,
       "visual": {
@@ -178,11 +178,11 @@
         "total": 20,
         "field": "法規",
         "chapter": "労働基準法",
-        "heading": "入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。"
+        "heading": "フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
       "start": 95,
-      "end": 108
+      "end": 109
     },
     {
       "sceneId": "q05-answer",
@@ -195,13 +195,13 @@
         "total": 20,
         "field": "法規",
         "chapter": "労働基準法",
-        "heading": "入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
+        "heading": "フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
         "answer": "10日",
         "basis": "労働基準法第39条の、最初に与える日数です。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
-      "start": 108,
-      "end": 114
+      "start": 109,
+      "end": 115
     },
     {
       "sceneId": "q06-ask",
@@ -218,8 +218,8 @@
         "heading": "業務上のけがの打切補償は、療養を始めてから何年たっても治らないとできますか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
-      "start": 114,
-      "end": 127
+      "start": 115,
+      "end": 128
     },
     {
       "sceneId": "q06-answer",
@@ -237,8 +237,8 @@
         "basis": "労働基準法第81条です。平均賃金の1200日分を払います。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
-      "start": 127,
-      "end": 134
+      "start": 128,
+      "end": 135
     },
     {
       "sceneId": "q07-ask",
@@ -256,8 +256,8 @@
         "heading": "地山の掘削で作業主任者が要るのは、掘削面の高さが何メートル以上ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 134,
-      "end": 146
+      "start": 135,
+      "end": 147
     },
     {
       "sceneId": "q07-answer",
@@ -275,8 +275,8 @@
         "basis": "高さ2メートルが、地山掘削の線引きです。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 146,
-      "end": 152
+      "start": 147,
+      "end": 153
     },
     {
       "sceneId": "q08-ask",
@@ -293,12 +293,12 @@
         "heading": "つり足場と張出し足場を除くと、足場の組立てで作業主任者が要るのは高さ何メートル以上ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 152,
-      "end": 166
+      "start": 153,
+      "end": 167
     },
     {
       "sceneId": "q08-answer",
-      "narration": "答えは、5メートル以上。つり足場と張出し足場は、高さを問わず対象です。",
+      "narration": "答えは、5メートル以上。張出し足場と、ゴンドラ以外のつり足場は、高さを問わず対象です。",
       "caption": "第8問の答え",
       "visual": {
         "kind": "quiz",
@@ -309,11 +309,11 @@
         "chapter": "労働安全衛生法",
         "heading": "つり足場と張出し足場を除くと、足場の組立てで作業主任者が要るのは高さ何メートル以上ですか。",
         "answer": "5メートル以上",
-        "basis": "つり足場と張出し足場は、高さを問わず対象です。"
+        "basis": "張出し足場と、ゴンドラ以外のつり足場は、高さを問わず対象です。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 166,
-      "end": 173
+      "start": 167,
+      "end": 175
     },
     {
       "sceneId": "q09-ask",
@@ -331,8 +331,8 @@
         "heading": "橋の上部構造の架設は、高さ5メートル以上か、支間が何メートル以上で作業主任者が要りますか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 173,
-      "end": 187
+      "start": 175,
+      "end": 189
     },
     {
       "sceneId": "q09-answer",
@@ -351,8 +351,8 @@
         "basis": "高さと支間の、どちらか一方で対象になります。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 187,
-      "end": 194
+      "start": 189,
+      "end": 196
     },
     {
       "sceneId": "q10-ask",
@@ -370,8 +370,8 @@
         "heading": "土止め支保工で、深さに関係なく作業主任者を選ぶのは、何の部材を付け外しする作業ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
-      "start": 194,
-      "end": 208
+      "start": 196,
+      "end": 210
     },
     {
       "sceneId": "q10-answer",
@@ -389,8 +389,8 @@
         "basis": "取付けと取外しの、両方の作業が対象です。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
-      "start": 208,
-      "end": 215
+      "start": 210,
+      "end": 217
     },
     {
       "sceneId": "q11-ask",
@@ -408,8 +408,8 @@
         "heading": "下請代金のうち、元請が現金払いに配慮すべきなのは、何にあたる部分ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 215,
-      "end": 228
+      "start": 217,
+      "end": 230
     },
     {
       "sceneId": "q11-answer",
@@ -427,8 +427,8 @@
         "basis": "働く人の賃金の元になる部分だからです。材料費ではありません。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 228,
-      "end": 235
+      "start": 230,
+      "end": 237
     },
     {
       "sceneId": "q12-ask",
@@ -445,8 +445,8 @@
         "heading": "下請から工事が完成したと知らせを受けた元請は、何日以内に検査を終えますか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
-      "start": 235,
-      "end": 248
+      "start": 237,
+      "end": 250
     },
     {
       "sceneId": "q12-answer",
@@ -464,12 +464,12 @@
         "basis": "建設業法が定める、元請負人の義務です。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx",
-      "start": 248,
-      "end": 254
+      "start": 250,
+      "end": 256
     },
     {
       "sceneId": "q13-ask",
-      "narration": "第13問。監理技術者の専任を外す特例のうち、各現場に専任の人を置く方式では、誰を置きますか。",
+      "narration": "第13問。監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。",
       "caption": "第13問　建設業法",
       "thinkSec": 5,
       "visual": {
@@ -479,10 +479,10 @@
         "total": 20,
         "field": "法規",
         "chapter": "建設業法",
-        "heading": "監理技術者の専任を外す特例のうち、各現場に専任の人を置く方式では、誰を置きますか。"
+        "heading": "監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 254,
+      "start": 256,
       "end": 268
     },
     {
@@ -496,7 +496,7 @@
         "total": 20,
         "field": "法規",
         "chapter": "建設業法",
-        "heading": "監理技術者の専任を外す特例のうち、各現場に専任の人を置く方式では、誰を置きますか。",
+        "heading": "監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。",
         "answer": "監理技術者補佐",
         "basis": "情報通信技術を使う別の特例もあります。"
       },
@@ -600,7 +600,7 @@
     },
     {
       "sceneId": "q16-answer",
-      "narration": "答えは、85デシベル。振動の75デシベルと入れ替えた出題に注意です。",
+      "narration": "答えは、85デシベル。敷地の境界線で測ります。",
       "caption": "第16問の答え",
       "visual": {
         "kind": "quiz",
@@ -611,11 +611,11 @@
         "chapter": "騒音規制法・振動規制法",
         "heading": "特定建設作業の騒音は、作業場所の敷地の境目で、何デシベルを超えてはいけませんか。",
         "answer": "85デシベル",
-        "basis": "振動の75デシベルと入れ替えた出題に注意です。"
+        "basis": "敷地の境界線で測ります。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
       "start": 328,
-      "end": 335
+      "end": 333
     },
     {
       "sceneId": "q17-ask",
@@ -632,8 +632,8 @@
         "heading": "特定建設作業の振動は、敷地の境目で、何デシベルを超えてはいけませんか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 335,
-      "end": 348
+      "start": 333,
+      "end": 346
     },
     {
       "sceneId": "q17-answer",
@@ -651,8 +651,8 @@
         "basis": "騒音の85デシベルとセットで覚えます。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 348,
-      "end": 354
+      "start": 346,
+      "end": 352
     },
     {
       "sceneId": "q18-ask",
@@ -669,8 +669,8 @@
         "heading": "指定地域で特定建設作業をするとき、ふつうは開始の何日前までに、誰へ届け出ますか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
-      "start": 354,
-      "end": 367
+      "start": 352,
+      "end": 365
     },
     {
       "sceneId": "q18-answer",
@@ -688,8 +688,8 @@
         "basis": "災害などの緊急時は、後から速やかに届け出ます。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
-      "start": 367,
-      "end": 374
+      "start": 365,
+      "end": 372
     },
     {
       "sceneId": "q19-ask",
@@ -707,8 +707,8 @@
         "heading": "船が特定港に入るときや出るときは、港長の許可と、港長への届出の、どちらですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 374,
-      "end": 387
+      "start": 372,
+      "end": 385
     },
     {
       "sceneId": "q19-answer",
@@ -726,8 +726,8 @@
         "basis": "港則法第4条です。工事や作業は許可なので区別します。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
-      "start": 387,
-      "end": 394
+      "start": 385,
+      "end": 392
     },
     {
       "sceneId": "q20-ask",
@@ -744,8 +744,8 @@
         "heading": "火薬類取扱所に置ける火薬の量は、どれだけの期間の消費見込量までですか。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx",
-      "start": 394,
-      "end": 407
+      "start": 392,
+      "end": 405
     },
     {
       "sceneId": "q20-answer",
@@ -763,8 +763,8 @@
         "basis": "翌日以降に使う分まで、まとめて置くことはできません。"
       },
       "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx",
-      "start": 407,
-      "end": 414
+      "start": 405,
+      "end": 412
     },
     {
       "sceneId": "cta",
@@ -781,8 +781,14 @@
         ]
       },
       "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
-      "start": 414,
-      "end": 431
+      "start": 412,
+      "end": 429
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "cover",
+    "coverRevision": "cover-pop-20261222",
+    "layout": "quiz"
+  }
 }

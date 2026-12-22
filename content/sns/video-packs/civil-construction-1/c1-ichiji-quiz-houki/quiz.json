@@ -62,7 +62,7 @@
     {
       "id": "q05",
       "chapter": "労働基準法",
-      "question": "入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
+      "question": "フルタイムで入社して半年、全労働日の8割以上出勤した人に、最初に与える年休は何日ですか。",
       "answer": "10日",
       "basis": "労働基準法第39条の、最初に与える日数です。",
       "source": {
@@ -103,7 +103,7 @@
       "chapter": "労働安全衛生法",
       "question": "つり足場と張出し足場を除くと、足場の組立てで作業主任者が要るのは高さ何メートル以上ですか。",
       "answer": "5メートル以上",
-      "basis": "つり足場と張出し足場は、高さを問わず対象です。",
+      "basis": "張出し足場と、ゴンドラ以外のつり足場は、高さを問わず対象です。",
       "source": {
         "article": "content/site/civil-construction-1/primary-r08-a/article.mdx",
         "url": "https://doboku-note.com/exam/civil-construction-1/primary/r08-a",
@@ -173,7 +173,7 @@
     {
       "id": "q13",
       "chapter": "建設業法",
-      "question": "監理技術者の専任を外す特例のうち、各現場に専任の人を置く方式では、誰を置きますか。",
+      "question": "監理技術者が2つの現場を兼ねるとき、各現場に専任で置くのは誰ですか。",
       "answer": "監理技術者補佐",
       "basis": "情報通信技術を使う別の特例もあります。",
       "source": {
@@ -214,7 +214,7 @@
       "chapter": "騒音規制法・振動規制法",
       "question": "特定建設作業の騒音は、作業場所の敷地の境目で、何デシベルを超えてはいけませんか。",
       "answer": "85デシベル",
-      "basis": "振動の75デシベルと入れ替えた出題に注意です。",
+      "basis": "敷地の境界線で測ります。",
       "source": {
         "article": "content/site/civil-construction-1/primary-r07-a/article.mdx",
         "url": "https://doboku-note.com/exam/civil-construction-1/primary/r07-a",

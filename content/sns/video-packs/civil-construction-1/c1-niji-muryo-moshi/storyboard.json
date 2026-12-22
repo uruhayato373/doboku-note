@@ -61,8 +61,8 @@
     {
       "sceneId": "q02-ask",
       "chapter": "軟弱地盤",
-      "narration": "第2問。軟弱地盤の盛土で、沈下や変形を計器で測り、次の施工に反映させる管理を〇〇といいます。",
-      "speech": "第2問。軟弱地盤の盛土で、沈下や変形を計器で測り、次の施工に反映させる管理をまるまるといいます。",
+      "narration": "第2問。軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測を〇〇といいます。",
+      "speech": "第2問。軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測をまるまるといいます。",
       "caption": "第2問　軟弱地盤",
       "thinkSec": 8,
       "visual": {
@@ -73,15 +73,15 @@
         "field": "二次",
         "chapter": "軟弱地盤",
         "title": "第二次検定の無料模試",
-        "heading": "軟弱地盤の盛土で、沈下や変形を計器で測り、次の施工に反映させる管理を〇〇といいます。"
+        "heading": "軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測を〇〇といいます。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
       "start": 44,
-      "end": 61
+      "end": 60
     },
     {
       "sceneId": "q02-answer",
-      "narration": "答えは、動態観測。沈下板や傾斜計などの計測結果を、盛立ての進め方に返します。",
+      "narration": "答えは、動態観測。計測した結果を、盛立ての速さや次の段階の施工に返します。",
       "caption": "第2問の答え",
       "visual": {
         "kind": "quiz",
@@ -91,13 +91,13 @@
         "field": "二次",
         "chapter": "軟弱地盤",
         "title": "第二次検定の無料模試",
-        "heading": "軟弱地盤の盛土で、沈下や変形を計器で測り、次の施工に反映させる管理を〇〇といいます。",
+        "heading": "軟弱地盤の盛土で、沈下板や傾斜計を使い、沈下や変位を追う観測を〇〇といいます。",
         "answer": "動態観測",
-        "basis": "沈下板や傾斜計などの計測結果を、盛立ての進め方に返します。"
+        "basis": "計測した結果を、盛立ての速さや次の段階の施工に返します。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 61,
-      "end": 68
+      "start": 60,
+      "end": 67
     },
     {
       "sceneId": "q03-ask",
@@ -116,8 +116,8 @@
         "heading": "暑中コンクリートを打ち込むとき、コンクリートの温度は何℃以下が標準ですか。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
-      "start": 68,
-      "end": 84
+      "start": 67,
+      "end": 83
     },
     {
       "sceneId": "q03-answer",
@@ -136,8 +136,8 @@
         "basis": "練混ぜから打込み終了まで1.5時間以内という原則も、一緒に覚えます。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
-      "start": 84,
-      "end": 92
+      "start": 83,
+      "end": 91
     },
     {
       "sceneId": "q04-ask",
@@ -157,8 +157,8 @@
         "heading": "鉄筋のガス圧接継手は、外観検査に加えて、内部を〇〇探傷検査で確かめます。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 92,
-      "end": 108
+      "start": 91,
+      "end": 107
     },
     {
       "sceneId": "q04-answer",
@@ -177,8 +177,8 @@
         "basis": "外から見る検査と、中を調べる検査の2つで確認します。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 108,
-      "end": 115
+      "start": 107,
+      "end": 114
     },
     {
       "sceneId": "q05-ask",
@@ -197,12 +197,12 @@
         "heading": "型枠支保工の設置届が必要になるのは、支柱の高さが何メートル以上のときですか。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 115,
-      "end": 131
+      "start": 114,
+      "end": 130
     },
     {
       "sceneId": "q05-answer",
-      "narration": "答えは、3.5メートル以上。足場の届出基準は高さ10メートル以上で、数字が違います。期間による除外もあります。",
+      "narration": "答えは、3.5メートル以上。足場の届出は高さ10メートル以上で、つり足場と張出し足場は高さを問いません。",
       "caption": "第5問の答え",
       "visual": {
         "kind": "quiz",
@@ -214,11 +214,11 @@
         "title": "第二次検定の無料模試",
         "heading": "型枠支保工の設置届が必要になるのは、支柱の高さが何メートル以上のときですか。",
         "answer": "3.5メートル以上",
-        "basis": "足場の届出基準は高さ10メートル以上で、数字が違います。期間による除外もあります。"
+        "basis": "足場の届出は高さ10メートル以上で、つり足場と張出し足場は高さを問いません。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 131,
-      "end": 141
+      "start": 130,
+      "end": 139
     },
     {
       "sceneId": "q06-ask",
@@ -238,8 +238,8 @@
         "heading": "地下埋設物の近くで掘るときは、図面と照らして位置を確かめ、〇〇で実物を目で確認します。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 141,
-      "end": 158
+      "start": 139,
+      "end": 156
     },
     {
       "sceneId": "q06-answer",
@@ -258,8 +258,8 @@
         "basis": "種類、位置、規格、構造を、本掘削の前に確かめます。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r07/article.mdx",
-      "start": 158,
-      "end": 164
+      "start": 156,
+      "end": 162
     },
     {
       "sceneId": "q07-ask",
@@ -278,8 +278,8 @@
         "heading": "産業廃棄物のマニフェストを交付した事業者は、写しを交付の日から何年間保存しますか。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r05/article.mdx",
-      "start": 164,
-      "end": 180
+      "start": 162,
+      "end": 178
     },
     {
       "sceneId": "q07-answer",
@@ -298,8 +298,8 @@
         "basis": "管理票は、廃棄物の引渡しと同時に交付する点も押さえます。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r05/article.mdx",
-      "start": 180,
-      "end": 187
+      "start": 178,
+      "end": 185
     },
     {
       "sceneId": "q08-ask",
@@ -318,8 +318,8 @@
         "heading": "自分の工事の品質管理を書いたら、提出前に何を確かめますか。課題と処置を思い浮かべてください。"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx",
-      "start": 187,
-      "end": 211
+      "start": 185,
+      "end": 209
     },
     {
       "sceneId": "q08-answer",
@@ -339,8 +339,8 @@
         "answerLabel": "観点"
       },
       "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx",
-      "start": 211,
-      "end": 230
+      "start": 209,
+      "end": 228
     },
     {
       "sceneId": "cta",
@@ -358,8 +358,14 @@
         ]
       },
       "sourceRef": "content/site/civil-construction-1/secondary-r06/article.mdx",
-      "start": 230,
-      "end": 265
+      "start": 228,
+      "end": 263
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "cover",
+    "coverRevision": "cover-pop-20261222",
+    "layout": "quiz"
+  }
 }
