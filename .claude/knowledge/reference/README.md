@@ -14,6 +14,7 @@ title: .claude/knowledge/reference/ 索引
 |---|---|---|
 | [business-review.md](./business-review.md) | 事業計測とレビューの記録の置き場と手順（判断理由の正典はプロダクト戦略・機械設定は `config/business-direction.json`） | 週次・月次レビューで計測・目標・判断を記録するとき |
 | [.claude/knowledge/reference/content-authoring.md](./content-authoring.md) | MDX コンポーネント・過去問構造・モバイル視認性詳細・画像配信・frontmatter テンプレ | MDX を書く・編集するとき |
+| [civil-secondary-legacy-questions.md](./civil-secondary-legacy-questions.md) | 1級・2級土木の旧年度（平成18〜令和2年度）の実地試験の設問ごとの扱い（掲載済み・追加・載せない理由） | 第2次検定の旧年度の設問を足す・問い合わせを受けたとき |
 | [.claude/knowledge/reference/content-expansion.md](./content-expansion.md) | 全教材の論点→記事・図解・SNSの対応表と、未確認・原典待ち・変更後の再確認を管理する手順 | 教材展開・図解整備・週次/月次レビュー時 |
 | [.claude/knowledge/reference/content-taxonomy.md](./content-taxonomy.md) | コンテンツ分類の SSOT（領域×資格×記事型×テーマ×タグの語彙と規則・テーマの軸・状態・所属と記事末の回遊の配線・週次と月次の点検（§6）・タグの正規表記＝日本語名と別名・原本 class → 展開先の加工ルール表と commercial-book の brief 方式・新規記事のチェックリスト）。値は `src/config/{content-taxonomy,categories,tags,topics}.json`、検査は `npm run check-content-taxonomy` | frontmatter（category/group/tags/topics）を決めるとき・新資格/新タグ/新テーマを足すとき・原本から記事を起こすとき |
 | [local-resource-policy.md](./local-resource-policy.md) | ローカルの容量・メモリの運用（重い処理の排他・空き 20GiB とメモリ 3GiB の下限・R2 復元の上限。設定の真実源は `config/local-resources.json`） | build・レンダー・R2 の復元を手元で回すとき・空き容量の下限で止まったとき |

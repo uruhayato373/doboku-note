@@ -21286,6 +21286,38 @@
       "plan": null
     },
     {
+      "id": "DN-1522",
+      "at": "2026-12-22",
+      "task": "測量士 午後（記述式）の令和4〜8年度をサイトに載せる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "pastexam-expand",
+      "outcome": "done",
+      "note": "",
+      "verification": "5 年分を公開状態で作成。別の担当が原本のページ画像と全問照合。check-mdx・問題台帳・audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）",
+      "commit": "2207170d2141",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1523",
+      "at": "2026-12-22",
+      "task": "管工事・建築の第一次検定（択一）令和4〜8年度をサイトに載せる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "pastexam-expand",
+      "outcome": "done",
+      "note": "",
+      "verification": "33 冊 1,643 問を公開状態で作成。公式正答と全問一致し、別の担当が原本のページ画像と照合。管工事 833 問は問題台帳で照合済み。audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）。一次資料で未確認の補足説明は PR 本文に列挙",
+      "commit": "2207170d2141",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
       "id": "DN-1504",
       "at": "2026-12-22",
       "task": "主要パックとココナラ添削の説明の冒頭を、核・1 単位の価格・無料の範囲で見せ直す",
@@ -21367,23 +21399,6 @@
       "filed": "2026-11-28",
       "executor": "claude",
       "session": "backlog-sweep-1222",
-      "outcome": "updated",
-      "note": "運営者の2026-12-22の指示で前倒しして着手",
-      "verification": null,
-      "commit": "fd4ea57724e0",
-      "changes": {
-        "時期": "2026-12"
-      }
-    },
-    {
-      "id": "DN-1338",
-      "at": "2026-12-22",
-      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
-      "kind": "不具合",
-      "tier": "mid",
-      "filed": "2026-11-28",
-      "executor": "claude",
-      "session": "backlog-sweep-1222",
       "outcome": "resumed",
       "note": "KDP にログインでき、2冊とも再出版した",
       "verification": null,
@@ -21411,6 +21426,88 @@
         "type": "none",
         "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
       },
+      "plan": null
+    },
+    {
+      "id": "DN-1525",
+      "at": "2026-12-22",
+      "task": "1級・2級土木の旧年度の実地試験を、分野別ページの掲載状況と突き合わせて足りない設問を補う",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-22 に「4件を進めて」と指示したため前倒しする",
+      "verification": null,
+      "commit": "043367503e77",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1527",
+      "at": "2026-12-22",
+      "task": "未着手の測量の書籍2冊を展開し、台帳に無い教材の扱いを決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-22 に「4件を進めて」と指示したため前倒しする",
+      "verification": null,
+      "commit": "043367503e77",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1530",
+      "at": "2026-12-22",
+      "task": "過去問 38 ページの解説で、一次資料で未確認の補足説明を原典と照合するか書き直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "一次資料で確認できた点は残し、根拠の見つからない 18 か所は数値や理由を外して公式正答の範囲へ書き直した。測量士は国土地理院の新旧対照表と照合し直し不要。check-answer-marks・問題台帳を通過",
+      "commit": "4ae079f6632d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1525",
+      "at": "2026-12-22",
+      "task": "1級・2級土木の旧年度の実地試験を、分野別ページの掲載状況と突き合わせて足りない設問を補う",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "1級14冊・2級5冊の180問を1問ずつ突き合わせ、掲載済み70・追加49・載せない61の理由を記録。追加分は原本と照合し、法令の答えは現行条文で確認",
+      "commit": "005cd2a809bd",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1527",
+      "at": "2026-12-22",
+      "task": "未着手の測量の書籍2冊を展開し、台帳に無い教材の扱いを決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "測量の2冊を232節で判定し、不足の20項目をガイド3本へ追記。台帳で展開済み。台帳に無い本は1冊ずつ扱いと理由を記録",
+      "commit": "005cd2a809bd",
+      "delivery": "implemented",
       "plan": null
     },
     {
@@ -21459,35 +21556,23 @@
       "commit": "3d7764f6e6f4"
     },
     {
-      "id": "DN-1522",
+      "id": "DN-1529",
       "at": "2026-12-22",
-      "task": "測量士 午後（記述式）の令和4〜8年度をサイトに載せる",
-      "kind": "制作",
-      "tier": "high",
+      "task": "測量士午後の有料教材で、令和4年の理由と見出しの2か所を原本と条文にそろえる",
+      "kind": "不具合",
+      "tier": "mid",
       "filed": "2026-12-22",
       "executor": "claude",
-      "session": "pastexam-expand",
+      "session": "backlog-four",
       "outcome": "done",
       "note": "",
-      "verification": "5 年分を公開状態で作成。別の担当が原本のページ画像と全問照合。check-mdx・問題台帳・audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）",
-      "commit": "2207170d2141",
+      "verification": "No.1 の4か所と No.4 の2か所を公開記事へ反映。編集画面の読み直しで全か所反映済み、公開APIで公開中・価格980円を確認",
+      "commit": "237b084e2465",
       "delivery": "implemented",
-      "plan": null
-    },
-    {
-      "id": "DN-1523",
-      "at": "2026-12-22",
-      "task": "管工事・建築の第一次検定（択一）令和4〜8年度をサイトに載せる",
-      "kind": "制作",
-      "tier": "high",
-      "filed": "2026-12-22",
-      "executor": "claude",
-      "session": "pastexam-expand",
-      "outcome": "done",
-      "note": "",
-      "verification": "33 冊 1,643 問を公開状態で作成。公式正答と全問一致し、別の担当が原本のページ画像と照合。管工事 833 問は問題台帳で照合済み。audit:ci・npm test・375px の画面確認を通過（この完了は同じ PR で develop に入る）。一次資料で未確認の補足説明は PR 本文に列挙",
-      "commit": "2207170d2141",
-      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "原稿の記述の誤りで、条文と原本の読み合わせでしか見つからない"
+      },
       "plan": null
     }
   ]
