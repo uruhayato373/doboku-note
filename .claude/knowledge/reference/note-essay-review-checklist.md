@@ -206,7 +206,7 @@ grep -nc "^> " article.md
 
 - `img/cover.png`: `node scripts/build/generate-note-covers.mjs "{persona}"` で生成（部分一致で当該マガジン配下を一括生成）
   - **frontmatter `cover.headline` は短い単一テーマに留める**（V5 では主見出しを 96〜48px・最大 3 行・幅 394px へ実測で折り返し、入らなければ生成失敗。`cover.banner` は読まれない）。長い銘（例「資源循環 × サプライチェーン強靭化｜…」）は `npm run check-note-cover-fit` で先に止める。完全テーマは `cover.hiSuffix` とタイトルに既出なので重複させない。生成後は cover.png を必ず目視確認
-- `hashtags.txt`: `/note-hashtags` スキルで生成（記事の論点に沿った 90〜99 個・1行1タグ。本文には入れない＝[[feedback_note_prepublish_verify_not_proxy]] の SoT 規約）
+- `hashtags.txt`: `/note-hashtags` スキルで生成（記事の論点に沿った 30 個まで・1行1タグ。本文には入れない＝[[feedback_note_prepublish_verify_not_proxy]] の SoT 規約）
 
 ```
 ls content/note/技術士総監/magazines/総監模範論文-{persona}/{RXX}/img/cover.png

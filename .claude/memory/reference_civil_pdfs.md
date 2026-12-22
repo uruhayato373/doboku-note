@@ -1,10 +1,12 @@
 ---
 name: reference_civil_pdfs
-description: "1級・2級土木の過去問・問題集・テキストPDFの保管場所とファイル構成（docs/textbook配下に移動済み）"
+description: "1級・2級土木の過去問・問題集・テキストPDFの保管場所とファイル構成（原典は Drive vault・docs/textbook へ取り戻して使う）"
 metadata:
   type: reference
 ---
-## 保管場所（2026-06-20 更新）
+## 保管場所
+
+**手元の `docs/textbook/` は常設ではない**（`.gitignore` 対象）。無ければ `npm run drive-vault-sync -- --pull --path 'content/sources/textbook/{書名}/' --commit` で取り戻す（`.gitignore` の注記）。以下は取り戻したあとの構成。
 
 **`docs/textbook/{資格}/` 配下に集約済み**。旧 `.claude/pdfs/１級土木施工管理技士/` は撤去（現在 `.claude/pdfs/` は git 管理外で、スキル設計の原典 `guide.pdf` だけを Drive vault の repo-archive から取り戻して使う）。**`.claude/pdfs/` だけ見て「PDF が無い」と早合点しないこと**（2026-06-20、2級図クロップで誤って「ブロック」と判断しかけた）。
 
@@ -16,7 +18,7 @@ metadata:
 - 2級: `docs/textbook/２級土木施工管理技士/過去問/R03〜R07/`
   - `R{NN}_第一次検定_前期.pdf` / `_後期.pdf` / 各 `_正答.pdf` / `R{NN}_第二次検定.pdf`
 
-他資格も `docs/textbook/{資格}/` に同様に格納（技術士第一次/建設部門/総監/コンクリート/行政書士 等）。`.gitignore` で多くが追跡外だがディスク上に実在。
+他資格も `docs/textbook/{資格}/` の構成（技術士第一次/建設部門/総監/コンクリート/行政書士 等）。
 
 ## 用途
 - MDX コンテンツの図抽出元。手順: `pdftoppm -png -r 200 -f P -l P` でページ画像化 → `magick … -crop WxH+X+Y +repage -fuzz 8% -trim +repage` で図を切り出し → `npm run generate-webp`（quality 80・既存はスキップ=sweep無し）→ `<ArticleImage src="/posts/{cat}/{slug}/img/qN-fig.webp" alt="…" width height />` を「下図」参照行の直後に挿入。

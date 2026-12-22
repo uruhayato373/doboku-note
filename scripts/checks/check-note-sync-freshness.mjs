@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // note の記事単位の同期（土曜の Mac の収集 weekly-collect の note-sync 段・DN-0817）が止まっていないかを、同期の記録で見る。
-// 反映待ち・止まっている記事の判定は check-note-sync（CI の note-sync-live.yml）の担当で、ここは「Mac が回っているか」だけ。
+// 反映待ち・止まっている記事の判定は check-note-sync の担当で、ここは「Mac が回っているか」だけ。
 //
 // なぜ: 同期の記録（data/note/sync-log.json）の古さは週次レビューの手順書に「8 日より古ければ launchd が止まっている」と
 // 文で書いてあるだけで、機械の検査が無かった（2026-10-10 の data/ の SSOT 見直し）。10/4 の週次の同期は Google Drive の
