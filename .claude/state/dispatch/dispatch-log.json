@@ -20845,6 +20845,294 @@
         "待ち": "観測",
         "再開": "PR 2067 の本番反映から28日後にクリックを読む（確認 2027-01-22）"
       }
+    },
+    {
+      "id": "DN-1449",
+      "at": "2026-12-22",
+      "task": "添削サービスの対応可能時間帯を承認後に確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "coco-1449",
+      "outcome": "resumed",
+      "note": "運営者の承認（2026-12-22）で、建設部門の添削サービスの対応可能時間帯を平日夜・土曜日に設定",
+      "verification": null,
+      "commit": "80b8a7abeea7",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1449",
+      "at": "2026-12-22",
+      "task": "添削サービスの対応可能時間帯を承認後に確認する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "coco-1449",
+      "outcome": "done",
+      "note": "運営者の承認（2026-12-22）で、建設部門の添削サービスの対応可能時間帯を平日夜・土曜日に設定",
+      "verification": "coconala-edit の読み直しで必須の選択欄の未選択 0・公開ページの前後比較で増えたのは時間帯の表示だけ・価格 3000 円は変化なし",
+      "commit": "80b8a7abeea7",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1421",
+      "at": "2026-12-22",
+      "task": "Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-09",
+      "executor": "claude",
+      "session": "ig-1421",
+      "outcome": "resumed",
+      "note": "再リンク（DN-1464・12/17 完了）と W1 カルーセルの公開（12/15 20:30）は済んでいて、待つ条件が無くなった。残りはカバー5枚・ストーリー14枚の POP 版の制作と、iPhone でのハイライト登録",
+      "verification": null,
+      "commit": "89c25f993c78",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1421",
+      "at": "2026-12-22",
+      "task": "Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-09",
+      "executor": "claude",
+      "session": "ig-1421",
+      "outcome": "observed",
+      "note": "訂正: 直前の再開の理由に POP 版の制作が残ると書いたのは誤り。カバー5枚・ストーリー14枚の POP 版は 12/11 に完成している（PR 1919・19枚を目視済み）。残りは iPhone でのストーリー投稿とハイライト登録だけ（1日1資格・手順は highlights/HOWTO.md）",
+      "verification": null,
+      "commit": "0b717ab854d8"
+    },
+    {
+      "id": "DN-1421",
+      "at": "2026-12-22",
+      "task": "Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-09",
+      "executor": "claude",
+      "session": "ig-1421",
+      "outcome": "blocked",
+      "note": "画像・再リンク・W1 公開がそろい、残りは公開アカウントへの投稿",
+      "verification": null,
+      "commit": "0b717ab854d8",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が登録を自分で行うか、iPhone ミラーリングで任せるかを決めたとき（確認 2026-12-28）"
+      }
+    },
+    {
+      "id": "DN-1421",
+      "at": "2026-12-22",
+      "task": "Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-09",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "運営者の決定（2026-12-22）: 登録は Claude に任せる・あとでやる",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が「ハイライトの登録を始めて」と言ったとき（iPhone ミラーリングを使える時間・出す前に画像とリンクを見せる）（確認 2026-12-28）"
+      }
+    },
+    {
+      "id": "DN-0894",
+      "at": "2026-12-22",
+      "task": "coconala-edit が公開中の出品の今の編集画面で本文の欄を見つけられない（dry-run が偽の ok を返す）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-27",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "observed",
+      "note": "2026-12-22 に公開中の建設部門の添削サービスで dry-run を回し、題名・キャッチコピー・本文・お願い・価格・お届け日数がすべて見つかり、必須欄の未選択 0・exit 0。欄が無いときに止まる修正は PR 1988 で済み。このカードの本体の完了条件は満たした。残りは統合した 2 件だけ: DN-0467 の画像つき dry-run の確認と、DN-0946 の coconala-delete-draft の新フォーム対応",
+      "verification": null,
+      "commit": "a27d7111c4ad"
+    },
+    {
+      "id": "DN-0894",
+      "at": "2026-12-22",
+      "task": "coconala-edit が公開中の出品の今の編集画面で本文の欄を見つけられない（dry-run が偽の ok を返す）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-27",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "ログイン待ちは解消。残りは画像の差し替えの機会にまとめる",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "承認",
+        "再開": "次にココナラの商品画像を差し替えるとき（DN-1142 と同じ機会に画像つき dry-run と下書き削除の新フォーム対応を確かめる）（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-22",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "observed",
+      "note": "2026-12-22 の実測: note・google は認証あり、coconala は同日に出品の更新ができ、KDP も同日に運営者のログインで操作できた。launchd は weekly-review・gsc-indexing・disk-hygiene の 3 本とも登録済み。A8・もしもは切れているが、資格情報が登録済みで土曜の収集が自動で入り直す（12/19 は両方とも取得まで動いた）。残りは X の CLI（12/19 も x-own-metrics・x-reconcile は skip）と、MacBook 側の予定タスク・launchd を止めた確認",
+      "verification": null,
+      "commit": "a27d7111c4ad"
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-22",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "ログインの依頼は不要になり、残りが変わった",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "12/26 の土曜収集で A8・もしもの自動の入り直しを確かめ、運営者が MacBook 側の予定タスクと launchd を止めたと分かったとき（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1153",
+      "at": "2026-12-22",
+      "task": "技術士の売れ筋 note のタグ先頭 4 個を記事固有にする試験を 1 本で行い、題名変更の前後比較を実験として登録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "PR 2048 は 12/20 にマージ済みで、note のログインも有効。残りは反映の承認だけ",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が、建設部門の無料記事「二次試験の勉強法」1 本のタグの変更を note へ反映してよいと承認したとき（反映日を EXP-082 の開始日にする）（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-0958",
+      "at": "2026-12-22",
+      "task": "note の no referrer が月 1 万に増えた原因を数え、note の閲覧の指標を決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-04",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "呼び出しにログインは要らず、閲覧の取得は土曜の収集が行うので日付待ちに直す",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12/25 に自社の記事 2 本へ API 20 回と通常の GET 20 回を呼び、12/26 の土曜収集の記事別の閲覧と比べる（確認 2026-12-25）"
+      }
+    },
+    {
+      "id": "DN-0632",
+      "at": "2026-12-22",
+      "task": "サイトにメールの登録ページを作り、配信サービスを選ぶ（iOS アプリと記事から案内して note・ココナラへつなぐ）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-10-10",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "確認日が無く一覧で埋もれていたので付ける",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が Brevo に、特典の無い汎用の登録フォーム（リストまたは属性・汎用の確認メール・同意のチェック・利用目的）を作り、埋め込み URL を共有したとき。その後 /mail を実装する（入口はフッターと /about、iOS のリンク先も /mail の案）（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1463",
+      "at": "2026-12-22",
+      "task": "総監キーワード集2027年版（文科省 2026-11 公表）にサイトと note を対応させる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "確認日が無く一覧で埋もれていたので付ける",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が次を決めたとき: (1) note の変更点の記事を2027年版で新しく書くか改訂するか (2) 追加語27のうち個別ページを作る語（新規が要る案は約14語: エンゲージメント・フリーランス法・カスタマーハラスメント・AIガバナンス・NDA・データセンター・ワット・ビット連携・パスキー・セキュア・バイ・デザイン・JC-STAR・Safety-II・スイスチーズモデル・地域生物多様性増進法・NbS・再資源化事業等高度化法。取適法と冗長設計は既存ページの改訂） (3) 総監の個別ページ約670本の節リンクと、頻出論点などの集計の解析元を2027年版へ移すか (4) 本番反映（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-0220",
+      "at": "2026-12-22",
+      "task": "図解整備を公開・配信し資格別KPIの初回実測を閉じる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-13",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "blocked",
+      "note": "図解のサイト反映は 12/22 までの本番デプロイで済み、残りは X の投稿だけ",
+      "verification": null,
+      "commit": "a27d7111c4ad",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が、X の側圧の訂正（11/28 07:40 に予約した分）の公開の有無と、図解の投稿の再開を決めたとき（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-0220",
+      "at": "2026-12-22",
+      "task": "図解整備を公開・配信し資格別KPIの初回実測を閉じる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-13",
+      "executor": "claude",
+      "session": "todo-tidy",
+      "outcome": "observed",
+      "note": "develop に入っている図解は 2026-12-22 の本番デプロイ（193341b4e）までに出ている。制作カードの図解が全部 develop に入ったかは未照合。側圧の訂正の投稿の有無も未確認",
+      "verification": null,
+      "commit": "a27d7111c4ad"
+    },
+    {
+      "id": "DN-1153",
+      "at": "2026-12-22",
+      "task": "技術士の売れ筋 note のタグ先頭 4 個を記事固有にする試験を 1 本で行い、題名変更の前後比較を実験として登録する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "claude",
+      "session": "tag-1153",
+      "outcome": "blocked",
+      "note": "タグは 2026-12-22 07:11 の週次同期で反映済み（原稿と 30 個一致）で、EXP-082 を同日開始にした。note は利用数の多い順に並べるため先頭 4 個を選ぶことはできず、読むのは記事固有の 4 語を足した効果だけ",
+      "verification": null,
+      "commit": "dce8b419df1e",
+      "changes": {
+        "待ち": "観測",
+        "再開": "EXP-082 の判定日に、反映後の月間閲覧を反映前 3 か月の平均・ほかの建設部門の無料入口と比べる（確認 2027-04-30）"
+      }
     }
   ]
 }
