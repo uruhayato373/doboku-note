@@ -21133,6 +21133,72 @@
         "待ち": "観測",
         "再開": "EXP-082 の判定日に、反映後の月間閲覧を反映前 3 か月の平均・ほかの建設部門の無料入口と比べる（確認 2027-04-30）"
       }
+    },
+    {
+      "id": "DN-1406",
+      "at": "2026-12-22",
+      "task": "2027 年の 1 級一次の前に、YouTube の解答速報の形・正答の確かめ方・当日の制作手順を決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "cae5e4dfbf6d",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1408",
+      "at": "2026-12-22",
+      "task": "図解版の試作 koji-gaiyo-sheet-zukai を音声付きで公開し、旧版と 28 日の再生・視聴維持を比べる",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "cae5e4dfbf6d",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1406",
+      "at": "2026-12-22",
+      "task": "2027 年の 1 級一次の前に、YouTube の解答速報の形・正答の確かめ方・当日の制作手順を決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "形・正答の確かめ方・当日の手順・訂正の出し方・続ける判断を docs/marketing/06 §10a に決め、youtube-formats の exam-sokuho を trial に変更。公式の正答の公表は受検の手引 §16 で試験翌日 13 時と確認。check-youtube-plan 違反 0",
+      "commit": "cae5e4dfbf6d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1408",
+      "at": "2026-12-22",
+      "task": "図解版の試作 koji-gaiyo-sheet-zukai を音声付きで公開し、旧版と 28 日の再生・視聴維持を比べる",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "旧版は公開から下ろされ、公開中の通常動画 92 本は全部図解。28 日の実績（合計 2,117 回・中央値 7・平均視聴率 49.2%）を 06 §11 に記録し、single-topic-zukai を active、single-topic-text を rejected に変更。作り直しの対象は無し",
+      "commit": "cae5e4dfbf6d",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }

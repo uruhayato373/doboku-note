@@ -1662,27 +1662,7 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **完了条件**: 3パックが `video-pack.json` を持ち、`video-content-policy.md` の QA を通って公開予約されている。
 
-### [DN-1406] 2027 年の 1 級一次の前に、YouTube の解答速報の形・正答の確かめ方・当日の制作手順を決める
-タグ: [領域:SNS] [時期:2027-05] [種類:制作] [起票:2026-12-08]
 
-**起点**: 旧 DN-0604（DN-0600 から 2026-12-08 に分割）。試験当日・直後の解答速報は、競合で再生が集まる型（ひげごろーの1級二次の解答速報ライブ 24,205回・日建学院も実施）。運営者の判断（週次レビュー 2026-10-10）: 2026 年はやらない。2027 年の 1 級一次から、公式の正答公表前は「速報・暫定」と明示し、訂正の出し方を決めた形で始める。`config/youtube-formats.json` の `exam-sokuho` は paused。
-
-**決めること**: 形（ライブか当日夜の録画か）、正答の確かめ方（誤答の公開は信頼を大きく損なう）、訂正の出し方、当日の制作時間（運営者は在職中）。
-
-**完了条件**: 上が決まり、`exam-sokuho` が trial になっている。
-
-### [DN-1408] 図解版の試作 koji-gaiyo-sheet-zukai を音声付きで公開し、旧版と 28 日の再生・視聴維持を比べる
-タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-12-08]
-
-**起点**: 旧 DN-0601（DN-0600 から 2026-12-08 に分割）。図解版の試作パック `content/sns/video-packs/civil-construction-1/koji-gaiyo-sheet-zukai/`（先生の常駐・解答用紙の図・悪い例と良い例、約3分20秒・音声なし）は、10秒ごとの比較で「直前と同じ画面」が旧形式40回中32回→19回中2回（[06c](../../docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md) §3）。再生と視聴維持で効くかはまだ分からない。`config/youtube-formats.json` の `single-topic-zukai`（trial）。YouTube の保留は 2026-11-04 に解除済みで、YouTube Analytics の取得も動いている。
-
-**やること**:
-1. 表紙と締めを採用画像にする（cover-design.json・cta-design.json を足す。sns-image-policy §0.1）
-2. Mac で `node scripts/build/render-longform.mjs --pack-dir content/sns/video-packs/civil-construction-1/koji-gaiyo-sheet-zukai --speaker 13` で音声付きにし、10秒プレビューで目視
-3. video-content-qa（6軸）→ youtube.json（題名・概要欄・UTM `utm_campaign=koji-gaiyo-sheet-zukai`）→ 承認 → 公開
-4. 28日後に旧版 `koji-gaiyo-7items` と、再生・平均視聴率（YouTube Analytics）を比べる
-
-**完了条件**: 比べた結果を 06 §11 に1段落で残し、`single-topic-zukai` を active か rejected にする。active なら公開済みパックの作り直しの順番を決める。
 
 
 
