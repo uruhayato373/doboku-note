@@ -5,6 +5,7 @@
 // 共通定数を両スクリプトで二重定義しないための単一ソース（真実源は config の defaults）。
 // ---------------------------------------------------------------------------
 import { decodeEntities } from './answer-marks.mjs'
+import { stripTags } from './strip-markup.mjs'
 import { readFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { datasetPath } from './datasets.mjs'
@@ -101,7 +102,7 @@ export function resolveBook(id, { requireMemo = true } = {}) {
 export const descriptionToHtml = (text) => text.split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('')
 // 編集欄の HTML → 空でない行の配列。編集欄はタグの間の改行や &nbsp; を足すので、比べるときは両方をこれに通す
 export const descriptionLines = (html) =>
-  decodeEntities(html.replace(/[\n\t]+/g, '').replace(/<br\s*\/?>|<\/(?:p|div|li|h\d)>/gi, '\n').replace(/<[^>]+>/g, ''))
+  decodeEntities(stripTags(html.replace(/[\n\t]+/g, '').replace(/<br\s*\/?>|<\/(?:p|div|li|h\d)>/gi, '\n')))
     .replace(/&nbsp;|\u00a0/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&')
     .split('\n').map((l) => l.trim()).filter(Boolean)
 
