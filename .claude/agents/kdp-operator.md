@@ -59,6 +59,7 @@ target: kdp
 | フラグ | 用途 |
 |---|---|
 | `--select-status [--ids <id,...>]` | KDP セレクトの登録・期間の終了日・自動更新を冊ごとに読む（読み取りのみ・`.tmp/kdp-select-status.json`）。読めない欄は null で、オフとは別 |
+| `--select-renewal-off --ids <id,...> [--commit]` | 販売停止の本だけ、セレクトの自動更新をオフにする（既定は dry-run・運営者の承認後）。販売中の本が混じれば止まる |
 | `--sync-status` | catalog 各冊を本棚でタイトル検索し {asin,status,提出日,asinMatch,**livePriceJpy,catalogPriceJpy,priceMatch,pendingChanges,titleId**} を `.tmp/kdp-sync-status.json` に出力（突合・LIVE検知・重複防止・**価格ドリフト検知（不一致は exit 1）**・**未出版の変更あり一覧**・欠けた `draftAsin` を本棚の内部IDで補完）。**本棚の列挙ではない**——本棚はページネーションで先頭10冊しか DOM に無く、`title-setup/kindle/` の ID は 13〜14 桁の内部IDで ASIN ではないため、列挙方式は live 33 冊の口座で 10 件しか拾えず半分がゴミだった（2026-07-30 に置換）。ASIN 既知の本を1件も再現できなければ **exit 1（検査不成立）**。`found:false` は ID・表示タイトルが一致しなかった意味であり、exit 0 でも新規作成前に本棚の検索結果を目視確認する。**出版直後の「レビュー中」は ASIN 未発番なので、状態語も行の根拠に含める**（含めないとレビュー中の本が消えて found:false になり、重複作成に繋がる。2026-08-03 に f-09 で実測） |
 | `--id <id>` | 新規提出（詳細→カテゴリー→原稿/表紙→処理完了待ち→AI申告→アクセシビリティ→価格→下書き保存）＋チェックリスト |
 | `--id <id> --commit-publish` | 上記＋出版（不可逆）＋出版後検証。**承認後のみ** |

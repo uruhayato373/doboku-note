@@ -125,6 +125,8 @@ node scripts/kindle/kdp-publish.mjs --select-status [--ids c-01,c-02]   # .tmp/k
 ```
 登録・期間の終了日・自動更新を冊ごとに読む。保存は押さない。上の「提出前の確認」はこれで行う。`autoRenew: null` は読めなかった意味で、オフではない（exit 1）。
 
+販売停止の本の自動更新は `--select-renewal-off --ids <id,...> [--commit]` でオフにする（運営者の承認後。販売中の本は拒否し、保存後に開き直して確かめる）。販売を止めても登録と独占の条件は期間の終わりまで残り、自動更新も止まらない（2026-12-22 に停止済みの 21 冊で実測）。販売停止にしたら一緒に行う。
+
 ### 状態同期（LIVE 化の記録・重複突合）
 ```
 node scripts/kindle/kdp-publish.mjs --sync-status   # .tmp/kdp-sync-status.json
