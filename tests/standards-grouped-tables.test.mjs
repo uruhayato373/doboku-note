@@ -16,7 +16,7 @@ import { createHash } from 'node:crypto';
 import { loadTableOverrides, loadDocumentPages, ARTICLES_ROOT, getCatalog, loadOverrides } from '../scripts/lib/standards-structure.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { resolveTablePart } from '../scripts/lib/standards-table.mjs';
-import { classifyGroupedTable, prepareGroupedTable, projectGroupedChapter, groupedCoverageErrors, groupedArtifact } from '../scripts/lib/standards-grouped-tables.mjs';
+import { classifyGroupedTable, prepareGroupedTable, projectGroupedChapter, groupedCoverageErrors, groupedArtifact, figureColumnNotes } from '../scripts/lib/standards-grouped-tables.mjs';
 import { restoreStandardSearchText } from '../scripts/lib/standards-search-text.mjs';
 import { isIndexableHtml } from '../scripts/build/build-search-index.mjs';
 
@@ -355,4 +355,35 @@ test('測定項目の右の欄から規格値まで結合した文は規格値�
   const text = JSON.stringify(p);
   assert.ok(!text.includes('厚さｔ ／ ただし'));
   assert.ok(text.includes('| 厚さｔ〔5〕 | ただし、吹付面に凹凸がある場合の最小吹付厚は'));
+});
+
+test('測定箇所の欄の文は出し、図の記号だけの欄は出さない', () => {
+  const { markdown } = presentation('3-5');
+  assert.match(markdown, /\*\*測定箇所\*\*\n\n工事規模の考え方\n\n中規模とは、1層あたりの施工面積が2,000㎡以上とする。/u);
+  assert.match(markdown, /コアー採取について/u);
+  assert.match(presentation('8-6').markdown, /維持工事においては、平坦性の項目を省略することが出来る。/u);
+  assert.deepEqual(figureColumnNotes('ｗ1 ｈ ｔ ｗ2 ＣＬ'), []);
+  assert.deepEqual(figureColumnNotes('ＣＬ 現舗装 w t 維持工事においては、平坦性の項目を省略することが出来る。'), ['維持工事においては、平坦性の項目を省略することが出来る。']);
+});
+
+test('厚さの条件が規模の欄に入った行は、条件を測定項目へ移し、値を両方の規模へ出す（原本 p.84・85）', () => {
+  const section = presentation('3-4').markdown.split('### 10-1 透水性舗装工')[1].split('\n### ')[0];
+  const [large, small] = section.split('#### 小規模以下');
+  assert.match(large, /\| 厚さ ／ ｔ＜15㎝ \| －10 \| －30 \|/u);
+  assert.match(small, /\| 厚さ ／ ｔ＜15㎝ \| －30 \|/u);
+  assert.match(small, /\| 厚さ ／ ｔ≧15㎝ \| －45 \|/u);
+});
+
+test('図だけの続きの空の表・値の無い行・同じ行の重なりを表に出さない', () => {
+  const pier = presentation('3-7').markdown;
+  assert.doesNotMatch(pier, /（次頁に続く）|\| 〔\d+〕 \|/u);
+  assert.match(pier, /^※は仮組立検査を実施しない工事に適用。$/mu);
+  const base = presentation('3-5').markdown.split('### 12-4 ')[1].split('\n### ')[0];
+  assert.equal((base.match(/\| 厚さあるいは標高較差 \|/gu) ?? []).length, 2); // 規模ごとに 1 行
+});
+
+test('摘要の長い注は見出しへ入れず、条番号だけを付ける', () => {
+  const { markdown } = presentation('3-1');
+  assert.match(markdown, /^### 15 ＰＣホロースラブ製作工 （3-2-3-15）$/mu);
+  assert.match(markdown, /\*\*摘要\*\*\n\n注）新設のコンクリート構造物/u);
 });
