@@ -2,16 +2,16 @@
 notePricing: paid
 noteContentType: product
 noteMagazine: BK-I
-noteStatus: draft
+noteStatus: published
 year: R09-yosou
 subject: required
 exam_type: I
 forecast: true
 theme: 物流と地域交通を支えるネットワークの再構築
-noteUrl: ""
-noteId: ""
+noteUrl: "https://note.com/dobokunote/n/n81eed6bfbebf"
+noteId: "n81eed6bfbebf"
 title: "技術士 建設部門｜必須科目I R9予想⑥ 物流と地域交通を支えるネットワークの再構築（総合物流施策大綱・改正地域交通法）（模範解答）"
-notePublishedAt: ""
+notePublishedAt: "2026-12-22"
 price: 1480
 paidBoundary: "予想問題"
 coverTitle: "技術士 建設部門｜必須科目I R9予想⑥ 物流と地域交通を支えるネットワークの再構築 模範解答"
@@ -28,7 +28,7 @@ cover:
 
 **令和9年度の必須科目I に向けた予想問題と、フル模範解答です。** 令和8年版の国土交通白書と、2026年に決まった計画・法改正から題材を選び、設問を自作しました。的中を保証するものではありません。
 
-答案には、令和8年度の試験から適用された改訂コンピテンシーを織り込んでいます。問題解決ではデータの活用と関係者の合意形成、技術者倫理では社会・経済・環境の三側面と文化的価値の尊重です。改訂内容は[コンピテンシー改訂の解説](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary)を参照してください。
+答案には、令和8年度の試験から適用された改訂コンピテンシーを織り込んでいます。問題解決ではデータの活用と関係者の合意形成、技術者倫理では社会・経済・環境の三側面と文化的価値の尊重です。改訂内容は[コンピテンシー改訂の解説](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary&utm_term=n81eed6bfbebf)を参照してください。
 
 **こんな人のための記事です**
 
