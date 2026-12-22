@@ -49,11 +49,14 @@ async function run() {
       if (qualification !== 'all') expressions.push(pageFilter(`/exam/${qualification}/`, { prefix: true }));
       const [users] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], metrics: [{ name: 'activeUsers' }], dimensionFilter: { andGroup: { expressions } } });
       const values = { organicUsers: Number(users.rows?.[0]?.metricValues?.[0]?.value ?? 0) };
-      const eventExpressions = [field('country', 'Japan'), { filter: { fieldName: 'eventName', inListFilter: { values: ['note_cta_click', 'quiz_start', 'quiz_complete'] } } }];
+      const eventExpressions = [field('country', 'Japan'), { filter: { fieldName: 'eventName', inListFilter: { values: ['note_cta_click', 'quiz_start', 'quiz_complete', 'answer_reveal', 'qualification_bridge_click'] } } }];
       if (qualification !== 'all') eventExpressions.push(qualification === 'civil-construction-1' ? { orGroup: { expressions: [pageFilter(`/exam/${qualification}/`, { prefix: true }), pageFilter('/tools/kakomon-quiz')] } } : pageFilter(`/exam/${qualification}/`, { prefix: true }));
       const [events] = await ga.runReport({ property: `properties/${id}`, dateRanges: [period], dimensions: [{ name: 'eventName' }], metrics: [{ name: 'eventCount' }], dimensionFilter: { andGroup: { expressions: eventExpressions } } });
-      values.noteCtaClicks = Number(events.rows?.find(r => r.dimensionValues?.[0]?.value === 'note_cta_click')?.metricValues?.[0]?.value ?? 0);
-      if (['all','civil-construction-1'].includes(qualification)) for (const [event, metric] of [['quiz_start','quizStarts'],['quiz_complete','quizCompletions']]) values[metric] = Number(events.rows?.find(r => r.dimensionValues?.[0]?.value === event)?.metricValues?.[0]?.value ?? 0);
+      const eventCount = (event) => Number(events.rows?.find(r => r.dimensionValues?.[0]?.value === event)?.metricValues?.[0]?.value ?? 0);
+      values.noteCtaClicks = eventCount('note_cta_click');
+      values.answerReveals = eventCount('answer_reveal');
+      if (qualification === 'all') values.practiceToExamClicks = eventCount('qualification_bridge_click');
+      if (['all','civil-construction-1'].includes(qualification)) for (const [event, metric] of [['quiz_start','quizStarts'],['quiz_complete','quizCompletions']]) values[metric] = eventCount(event);
       // SNS 経由のサイト利用者（リンクの utm_source・DN-0598）。資格別には割らない
       const social = [];
       if (qualification === 'all') for (const [source, metric] of [['youtube', 'youtubeUsers'], ['x', 'xUsers'], ['instagram', 'instagramUsers']]) {

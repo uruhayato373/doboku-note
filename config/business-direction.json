@@ -98,6 +98,27 @@
       "supply": "human"
     },
     {
+      "id": "practiceToExamClicks",
+      "stage": "送客",
+      "label": "実務・仕様書の記事から試験への案内のクリック",
+      "unit": "回",
+      "definition": "記事末の「業務経験 → 資格」カードの qualification_bridge_click。2026-09-25 から送信。資格別には割らない（リンクの行き先は立場別の案内を含む）。",
+      "channel": "GA4",
+      "supply": "ci",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
+      "id": "answerReveals",
+      "stage": "学習",
+      "label": "過去問の解答・解説の表示",
+      "unit": "回",
+      "definition": "過去問ページで「解答・解説」を開いた回数（answer_reveal・同じ問題はページ滞在中 1 回）。2026-10-02 から送信。次の問題へ進んだかは別に送っていないので、資格別の自然検索の人数と並べて、開いた問題数の目安として読む。",
+      "channel": "GA4",
+      "supply": "ci"
+    },
+    {
       "id": "quizStarts",
       "stage": "学習",
       "label": "演習開始",

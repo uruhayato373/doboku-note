@@ -557,6 +557,7 @@
     "report-note-funnel-efficiency": "node scripts/reports/report-note-funnel-efficiency.mjs",
     "report-site-to-sales": "node scripts/reports/report-site-to-sales.mjs",
     "product-sales": "node scripts/reports/product-sales.mjs",
+    "qualification-receipts": "node scripts/reports/qualification-receipts.mjs",
     "report-product-funnel": "node scripts/reports/report-product-funnel.mjs",
     "report-note-body-experiment": "node scripts/reports/report-note-body-experiment.mjs",
     "sales-summary": "node scripts/reports/sales-summary.mjs",
