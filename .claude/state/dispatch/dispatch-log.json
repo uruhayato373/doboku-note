@@ -20303,6 +20303,24 @@
       "commit": "80b8a7abeea7",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1421",
+      "at": "2026-12-22",
+      "task": "Instagram ハイライト5本をPOP版で作り直し、W1公開後に登録する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-09",
+      "executor": "claude",
+      "session": "ig-1421",
+      "outcome": "resumed",
+      "note": "再リンク（DN-1464・12/17 完了）と W1 カルーセルの公開（12/15 20:30）は済んでいて、待つ条件が無くなった。残りはカバー5枚・ストーリー14枚の POP 版の制作と、iPhone でのハイライト登録",
+      "verification": null,
+      "commit": "89c25f993c78",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
     }
   ]
 }
