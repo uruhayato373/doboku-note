@@ -21340,6 +21340,40 @@
         "ref": "毎年の様式の変更に合わせた文の直しで、機械では判定できない"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fd4ea57724e0",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1338",
+      "at": "2026-12-22",
+      "task": "1級土木 第1次検定 平成26〜令和2年度の過去問の解説を原典と照らして全面的に書き直し、Kindle の 1級一次の本を直した解説へ差し替える",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fd4ea57724e0",
+      "changes": {
+        "時期": "2026-12"
+      }
     }
   ]
 }
