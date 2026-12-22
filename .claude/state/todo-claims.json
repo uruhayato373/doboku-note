@@ -6,20 +6,5 @@
     "startedAt": "ISO8601",
     "branch": "string"
   },
-  "claims": [
-    {
-      "id": "DN-1522",
-      "owner": "claude",
-      "session": "pastexam-expand",
-      "startedAt": "2026-12-22T08:42:32.444Z",
-      "branch": "content/pastexam-expand"
-    },
-    {
-      "id": "DN-1523",
-      "owner": "claude",
-      "session": "pastexam-expand",
-      "startedAt": "2026-12-22T08:42:32.679Z",
-      "branch": "content/pastexam-expand"
-    }
-  ]
+  "claims": []
 }
