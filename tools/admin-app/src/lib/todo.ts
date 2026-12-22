@@ -9,6 +9,7 @@ import {
   KINDS,
   whenCovers,
 } from '../../../../scripts/lib/backlog-lib.mjs';
+import { laneOf } from '../../../../scripts/lib/backlog-lanes.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 import { listPlanUnits } from '../../../../scripts/lib/plan-units.mjs';
 
@@ -496,7 +497,8 @@ export function todoBoard(): TodoBoard {
   // パスを分割して書かない（'docs','todo' の分割記法が一括置換から漏れ、移設時に
   // ボードが黙って 0 件になりかけた）。置き場は backlog-lib の TODO_DIR が唯一の宣言。
   const todoDir = repoPath(...(TODO_DIR as string).split('/'));
-  const month = (todayJst() as string).slice(0, 7);
+  const today = todayJst() as string;
+  const month = today.slice(0, 7);
   const items: TodoCard[] = [];
   for (const f of FILES) {
     const p = join(todoDir, f.file);
@@ -569,7 +571,8 @@ export function todoBoard(): TodoBoard {
         id: f.id,
         label: f.label,
         path: `${TODO_DIR}/${f.file}`,
-        count: visibleTodoCards(fileItems, f.id).length,
+        // サイドバーの件数。バックログは待ちを含めず「今やる」だけを数える
+        count: f.id === 'backlog' ? fileItems.filter((c) => laneOf(c, today) === 'now').length : visibleTodoCards(fileItems, f.id).length,
         title: f.id === 'monthly' ? `${Number(month.slice(5))}月のカード` : title,
         summary,
         notes,

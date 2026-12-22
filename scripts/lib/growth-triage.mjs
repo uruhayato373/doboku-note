@@ -9,7 +9,7 @@
 //   reject     … 却下（理由必須。suppressWeeks.reject 週は再表示しない）
 //   defer      … 保留（until まで再表示しない・理由必須）
 // id が null の backlog は「来週への申し送り」など OPP 以外の起票（ID の付かない申し送りを残さないため）。
-import { CANONICAL_CATEGORIES, KINDS, parseWhen } from './backlog-lib.mjs';
+import { CANONICAL_CATEGORIES, DEFECT_KIND, KINDS, parseWhen } from './backlog-lib.mjs';
 import { datasetPath } from './datasets.mjs';
 
 // 11〜30 位の取りこぼしは検索キーワード戦略のサイクル（search-improvement）が受け持つ。ここに検索語の監視の処分は無い（2026-10-13 に SEO Rank Watch を統合して退役）
@@ -44,6 +44,7 @@ export function validateDecisions(decisions, { items, backlogIds, experimentIds,
       if (!Object.hasOwn(TIER_HEADINGS, d.tier)) errors.push(`${at}: tier は high / mid / low / hold`);
       if (!CANONICAL_CATEGORIES.includes(d.category)) errors.push(`${at}: category は ${CANONICAL_CATEGORIES.join(' / ')}`);
       if (!KINDS.includes(d.kind)) errors.push(`${at}: kind は ${KINDS.join(' / ')}`);
+      if (d.kind !== DEFECT_KIND && !text(d.exception, 5)) errors.push(`${at}: 改善の案は起票せず defer（理由「月次で採否」）にする（todo-standards.md §1-3）。例外なら exception に理由を書く`);
       if (!text(d.doing, 10) || !text(d.done, 10)) errors.push(`${at}: doing（やること）と done（完了条件）を 10 字以上で`);
       if (!text(d.domain)) errors.push(`${at}: domain（[領域:]・${datasetPath('config.domains')} のラベル）が必要`);
       else if (domainLabels && !domainLabels.has(d.domain)) errors.push(`${at}: domain「${d.domain}」は語彙外（${[...domainLabels].join(' / ')}）`);
@@ -94,6 +95,7 @@ export function renderCard({ dnId, d, item, digestFile, today }) {
     `**やること**: ${d.doing}`,
     '',
     `**完了条件**: ${d.done}`,
+    ...(d.exception ? ['', `起票の例外: ${d.exception}`] : []),
     '',
   ].join('\n');
 }

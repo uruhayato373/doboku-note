@@ -196,8 +196,8 @@ export function finalAssistantText(jsonl) {
 export function captureReason(markers) {
   return [
     `最後の報告に「${markers.slice(0, 3).join('」「')}」とありますが、カード番号（DN-####）がありません。`,
-    'その場で直さない不具合・改善・未確認は `npm run todo:add -- --title … --tier … --kind … --domain … --body-file … --commit` で起票し、報告にカード番号を書いてください（CLAUDE.md §12）。',
-    '起票が要らないなら「起票不要: 理由」を 1 行書いて終えてください。このセッションで止めるのはこの 1 回だけです。',
+    '順に選んでください: (1) 今このセッションで直す・確かめる (2) 関連するカードへ `npm run backlog -- observe DN-####` で足す (3) 不具合か期日ものだけを `npm run backlog -- file` で起票する（todo-standards.md §1-3）。報告にはカード番号を書きます。',
+    '改善の案や、待てば分かることは起票しません。起票が要らないなら「起票不要: 理由」を 1 行書いて終えてください。このセッションで止めるのはこの 1 回だけです。',
   ].join('\n');
 }
 

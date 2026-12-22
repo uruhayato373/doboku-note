@@ -89,6 +89,8 @@ test('観測・整理・実装と効果判定を別に集計し、旧履歴を�
   const done = act(s,'done',{...verified,effectDue:today});
   assert.equal(status(done).effects.pending.length,1);
   assert.equal(status(done).flow.completionRate,25);
+  assert.equal(status(done).flow.closed7,1);
+  assert.equal(status(done).flow.filed7,0);
   assert.throws(() => act(done,'review',{...verified,today:'2026-12-14'}));
   const reviewed = act(done,'review',verified);
   assert.equal(status(reviewed).effects.reviewed,1);

@@ -13,14 +13,17 @@
  * Usage:
  *   npm run todo:add -- --title "…" --tier 高|中|低|判断待ち --kind 不具合|改善|意思決定|制作 --domain 商品 \
  *     --body-file .tmp/card.md [--category 収益化] [--when 2026-10[..2026-11]] [--due 2026-10-12] [--verify <npm script>]
+ *     [--exception "規約の外でも起票する理由"] [--not-duplicate "似たカードと別にする理由"]
  *     [--summary "一覧に出す 1 行の要約"] [--trailer "Co-Authored-By: …"] [--commit]
  *   --body "…" でも可（起点・やること・完了条件を書く）。--commit が無ければ組み立てたカードを表示するだけ。
+ *   起票できるのは不具合と期日もの（lib/backlog-intake.mjs）。似た題名の未完了カードがあれば止め、observe での追記を促す。
  *   最後の行に起票した ID だけを出す（報告にそのまま書く）。手元の checkout へは git pull で取り込む。
  * exit: 0 成功 / 1 検査違反・push 失敗 / 2 引数不正
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CANONICAL_CATEGORIES, KINDS, TIER, findOrphanHeadings, parseBacklog } from '../lib/backlog-lib.mjs';
+import { intakeProblem, similarCards } from '../lib/backlog-intake.mjs';
 import { backlogGitLog, nextId } from './backlog-edit.mjs';
 import { validateCards } from '../checks/check-backlog-schema.mjs';
 import { auditLinks } from '../checks/check-relative-links.mjs';
@@ -105,6 +108,8 @@ export function addCard(current, { title, tier, kind, domain, category, when, du
   const cardLines = buildCard({ id: r.next, title: title.trim(), kind, domain, category, when, due, wait, resume, verify, today, body });
   const text = insertCard(current, tierEmoji, cardLines);
   const problems = validateNewCard(current, text, r.next, tierEmoji, opts);
+  const intake = intakeProblem({ kind, due, wait, body });
+  if (intake) problems.push(`[intake] ${intake}。運営者の指示など例外なら本文に「起票の例外: 理由」を書く（--exception）`);
   const cardText = cardLines.join('\n');
   for (const reason of findForbidden(cardText)) problems.push(`[exam-calendar] ${reason}（check-exam-calendar が CI で止める書き方）`);
   for (const l of auditLinks(BACKLOG, cardText, (p) => existsSync(join(root, p)))) problems.push(`[relative-links] ${l.link} が無い（${l.resolved}）`);
@@ -125,7 +130,7 @@ function parseArgs(argv) {
 
 function usage(msg) {
   console.error(`[todo-add] ${msg}`);
-  console.error('使い方: npm run todo:add -- --title "…" --tier 高|中|低|判断待ち --kind 不具合|改善|意思決定|制作 --domain <領域> (--body "…" | --body-file <path>) [--category <カテゴリ>] [--when YYYY-MM] [--due YYYY-MM-DD] [--verify <npm script>] [--trailer "…"] [--commit]');
+  console.error('使い方: npm run todo:add -- --title "…" --tier 高|中|低|判断待ち --kind 不具合|改善|意思決定|制作 --domain <領域> (--body "…" | --body-file <path>) [--category <カテゴリ>] [--when YYYY-MM] [--due YYYY-MM-DD] [--verify <npm script>] [--exception "理由"] [--not-duplicate "理由"] [--trailer "…"] [--commit]');
   process.exit(2);
 }
 
@@ -140,12 +145,17 @@ function main() {
   const rawBody = a['body-file'] ? readFileSync(a['body-file'], 'utf8') : a.body;
   if (!rawBody || !rawBody.trim()) usage('--body か --body-file で本文（起点・やること・完了条件）を書く');
   // 管理画面の一覧に出す 1 行の要約（人が読む用）。本文に「要約:」が無ければ先頭へ足す
-  const body = a.summary && !/^要約[:：]/m.test(rawBody) ? `要約: ${a.summary.trim()}\n${rawBody}` : rawBody;
+  const summarized = a.summary && !/^要約[:：]/m.test(rawBody) ? `要約: ${a.summary.trim()}\n${rawBody}` : rawBody;
+  const body = a.exception?.trim() ? `${summarized.trimEnd()}\n\n起票の例外: ${a.exception.trim()}` : summarized;
   const today = todayJst();
   // 🔴・🟡 は [時期:] が必須。指定が無ければ期日の月、それも無ければ今月にする
   const when = a.when ?? (['🔴', '🟡'].includes(tierEmoji) ? (a.due ? a.due.slice(0, 7) : today.slice(0, 7)) : undefined);
 
   const assemble = (current) => {
+    const similar = a['not-duplicate']?.trim() ? [] : similarCards(parseBacklog(current), a.title);
+    if (similar.length) {
+      throw new Error(`似た未完了のカードがある:\n${similar.map((c) => `  - ${c.id} ${c.title}`).join('\n')}\n同じ作業なら npm run backlog -- observe ${similar[0].id} で足す。別の作業なら --not-duplicate "理由" を付ける`);
+    }
     const { id, text, cardLines } = addCard(current, { title: a.title, tier: a.tier, kind: a.kind, domain: a.domain, category: a.category, when, due: a.due, wait: a.wait, resume: a.resume, verify: a.verify, body }, { today });
     const message = [`todo: ${id} を起票する（${a.title.trim()}）`, ...(a.trailers.length ? ['', ...a.trailers] : [])].join('\n') + '\n';
     return { text, message, result: { id, cardLines } };
