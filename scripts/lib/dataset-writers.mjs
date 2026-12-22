@@ -34,6 +34,7 @@ export const WRITERS = {
   'config.business-direction': ['skill:monthly-review'],
   'config.qualification-registry': ['skill:monthly-review'],
   'config.author-qualifications': ['human'],
+  'config.standards-exam-links': ['human'],
   'config.exam-calendar': ['human'],
   'config.exam-formats': ['human'],
   'config.exam-stats': ['human'],

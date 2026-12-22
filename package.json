@@ -171,6 +171,7 @@
     "scan-qualification-market": "node scripts/reports/scan-qualification-market.mjs",
     "roll-backlog-when": "node scripts/ops/roll-backlog-when.mjs",
     "report-search-opportunities": "node scripts/reports/report-search-opportunities.mjs",
+    "report-standards-revision-impact": "node scripts/reports/report-standards-revision-impact.mjs",
     "report-ai-referrals": "node scripts/reports/report-ai-referrals.mjs",
     "report-demand-map": "node scripts/reports/report-demand-map.mjs",
     "report-taxonomy-wiring": "node scripts/reports/report-taxonomy-wiring.mjs",

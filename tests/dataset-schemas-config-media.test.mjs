@@ -237,7 +237,7 @@ test('ConfigReferenceSources: 実データが通り、区分・出どころ・id
 });
 
 test('設定の型はすべて JSON Schema にでき、タイトルを持つ', () => {
-  for (const name of ['ConfigFigureCanvas', 'ConfigFigureSources', 'ConfigImageLimits', 'ConfigPublicViewBreakpoints', 'ConfigStandardsStructure', 'ConfigOgpSettings', 'ConfigXAccount', 'ConfigXRepost', 'ConfigIgAccount', 'ConfigCharacterPoses', 'ConfigVideoBrand', 'ConfigVideoContent', 'ConfigYoutubeDelivery', 'ConfigYoutubeProductionDisclosure', 'ConfigReferenceSources']) {
+  for (const name of ['ConfigFigureCanvas', 'ConfigFigureSources', 'ConfigImageLimits', 'ConfigPublicViewBreakpoints', 'ConfigStandardsExamLinks', 'ConfigStandardsStructure', 'ConfigOgpSettings', 'ConfigXAccount', 'ConfigXRepost', 'ConfigIgAccount', 'ConfigCharacterPoses', 'ConfigVideoBrand', 'ConfigVideoContent', 'ConfigYoutubeDelivery', 'ConfigYoutubeProductionDisclosure', 'ConfigReferenceSources']) {
     const S = SCHEMAS[name];
     assert.ok(S, `${name} が export されていない`);
     assert.doesNotThrow(() => z.toJSONSchema(S), `${name} を JSON Schema にできない`);
