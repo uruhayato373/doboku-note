@@ -149,7 +149,7 @@
       "work": "c1-ichiji-quiz-houki",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/scene-001",
@@ -211,6 +211,9 @@
         "by": "policy",
         "at": "2026-12-22T10:03:11.596Z",
         "contentSha256": "88dfe3bb5e9df856cae30c747d02b87615678336ceead27f6c429ff9b26e1708"
+      },
+      "times": {
+        "rendered": "2026-12-22T10:03:39.732Z"
       }
     },
     {
@@ -1769,7 +1772,7 @@
       "work": "c1-tensaku-nagare",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "civil-construction-1/c1-tensaku-nagare/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-tensaku-nagare/youtube.longform/scene-001",
@@ -1808,6 +1811,9 @@
         "by": "policy",
         "at": "2026-12-22T10:03:11.163Z",
         "contentSha256": "47b57da8ce3ce32401ce18dc91df3f5cce51a7dca874877c1c827db2c8b25ee0"
+      },
+      "times": {
+        "rendered": "2026-12-22T10:03:33.587Z"
       }
     },
     {
