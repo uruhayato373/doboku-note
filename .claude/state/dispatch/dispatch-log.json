@@ -20142,6 +20142,55 @@
         "待ち": "外部作業",
         "再開": "運営者が KDP オンラインプレビューアで正誤記号と再出版した4冊の表示を確認したとき（確認 2026-12-28）"
       }
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-22",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "observed",
+      "note": "12/19 の土曜の回は不合格（連続は 0 回に戻る）。pre で moshimo・kdp・note-traffic・note-sales・coconala・product-sales の 6 段が失敗。原因は記事の索引が古く、記録の commit が check-category-curriculum で落ちたこと。12/20 に収集の前に索引を作り直すよう修正済み（DN-1507・PR 2037）。退避された記録は 12/20 の取り直しで develop に入り、残っていた moshimo の 2 ファイルは 12/22 に退避先から戻した。kdp の検算の失敗は、12 月に公開した 8 冊の公開日が台帳に無く 10 月分の不足に数えられたためで、12/22 に公開日を入れて合格。post は 3 段とも ok。段ごとの確認: Chrome の残りによる見送り 0 件、「Insufficient free disk」0 件、note-sync は打ち切り無し（problems 0・synced 1097・ready 0）、Issue 1217 は 12/5 に閉じている。次は 12/26 と 1/2 の 2 回で判定する",
+      "verification": null,
+      "commit": "280987e3b9b8"
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-22",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "blocked",
+      "note": "12/19 の回が不合格で、連続が 0 回に戻った",
+      "verification": null,
+      "commit": "280987e3b9b8",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月26日・1月2日の土曜収集の結果を読む（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-22",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "updated",
+      "note": "次の判定日が 1/2 になったので時期を延ばす",
+      "verification": null,
+      "commit": "f98b17a5fe38",
+      "changes": {
+        "時期": "2026-11..2027-01"
+      }
     }
   ]
 }

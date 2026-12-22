@@ -131,7 +131,7 @@ node scripts/kindle/kdp-publish.mjs --select-status [--ids c-01,c-02]   # .tmp/k
 ```
 node scripts/kindle/kdp-publish.mjs --sync-status   # .tmp/kdp-sync-status.json
 ```
-→ kdp-operator が catalog と突合し、in_review→live 遷移・新規 ASIN を catalog/08戦略doc/README の3箇所へ。
+→ kdp-operator が catalog と突合し、in_review→live 遷移・新規 ASIN・`publishedDate`（確認した日。無いと過去の月の売上の検算で「不足」に数えられる）を catalog/08戦略doc/README の3箇所へ。
 
 **catalog 駆動のタイトル検索**で各冊を本棚に問う方式（2026-07-30 に列挙方式から置換）。本棚の列挙は
 ページネーションで先頭10冊しか DOM に無く、`title-setup/kindle/` の ID も 13〜14 桁の内部ID（例
