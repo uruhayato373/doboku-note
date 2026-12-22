@@ -21554,6 +21554,26 @@
       "note": "必須科目I の R9 予想 6 本の原稿が完成し、公開の承認待ち。残りの科目の執筆は次の担当が始められる",
       "verification": null,
       "commit": "3d7764f6e6f4"
+    },
+    {
+      "id": "DN-1529",
+      "at": "2026-12-22",
+      "task": "測量士午後の有料教材で、令和4年の理由と見出しの2か所を原本と条文にそろえる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "No.1 の4か所と No.4 の2か所を公開記事へ反映。編集画面の読み直しで全か所反映済み、公開APIで公開中・価格980円を確認",
+      "commit": "237b084e2465",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "原稿の記述の誤りで、条文と原本の読み合わせでしか見つからない"
+      },
+      "plan": null
     }
   ]
 }
