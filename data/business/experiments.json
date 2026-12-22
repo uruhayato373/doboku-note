@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T06:04:21.261Z",
+  "updated_at": "2026-12-22T06:40:57.151Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -1488,14 +1488,14 @@
         "metricId": "noteRevenue",
         "reviewRecord": "data/metrics/business/review-2026-09-14T00-08-35-683Z-fa0ea0d1-ad8b-448f-83b1-afeca29e370a.json"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-09-17T00:00:00.000Z",
       "started_at": "2026-09-17T00:00:00.000Z",
       "paused_at": null,
       "paused_reason": null,
-      "result": null,
-      "learnings": null,
-      "closed_at": null,
+      "result": "partial: 新しい SKU の売上は 13 件 32,860 円（9/17〜11/30・販売台帳は 11/29 まで）で、目標の 60,000 円に届かない。ただし、新設をやめる線の 20,000 円は超えた",
+      "learnings": "直前パックと全部パックは、来季も品揃えに残す。前の期間は商品が無く 0 なので、増分と、ほかの商品からの乗り換えは分けられない。1級・2級土木の 9〜10 月の売上が 8 月の 2 倍という 2 つ目の条件は、この自動計測には入っていない",
+      "closed_at": "2026-12-22",
       "actions": [
         "2026-09-16: 1級 直前総仕上げパック m7a9b3ad964f6 ¥2,980／RCCM まるごと me2b526bf77f4 ¥5,980／1級まるごと・総監完全パックへ追加収録／精読ガイド 3 本無料公開／建設部門 7 科目パック（DN-0241）",
         "2026-09-17: 2級 出題分析 n4e4f4930cf2e ¥580／2級 まるごと m2d9a069b6f87 ¥8,800（78 記事）／2級 直前 md3518107aa97 ¥2,480／RCCM 暗記 n6a82c25cc9de／主任技士 暗記 n25197277c5a9・択一直前 mfdf781d7222b ¥2,980／技術士一次・技士の暗記＋直前パック（同日）",
@@ -1850,6 +1850,11 @@
           "date": "2026-12-17",
           "event": "verdict-proposed",
           "note": "事後窓 9/17〜11/30 は完了（販売台帳は 11/29 まで）。自動計測の目安は目標未達。新しい商品なので前の期間は 0 で、増分とほかの商品からの乗り換えは分けられない。"
+        },
+        {
+          "at": "2026-12-22T06:41:04.131Z",
+          "event": "close",
+          "note": "運営者の指示（2026-12-22「実験5件も提案どおり閉じて」）で、12/17 の判定の提案どおり締めた"
         }
       ],
       "measure": {
@@ -1891,11 +1896,7 @@
         "minVolume": 1,
         "note": "target_delta の「2026-11-30 までに新 SKU 合計 ¥60,000 以上」を自動計測（事後窓 09-17〜11-30）。建設部門は起票時の 7 科目から 2026-09-23 に 11 科目へ拡大し、全 pack が新 SKU（基線 ¥0）のため全て含める。1級・2級土木の 9〜10 月売上 2 倍条件は月次レビューで別に確認する"
       },
-      "pending_user_actions": [
-        {
-          "action": "EXP-011 を閉じるか決める。提案は「一部達成」で閉じる（目標額には届かず、直前パックと全部パックの品揃えは来季も残す）"
-        }
-      ]
+      "pending_user_actions": []
     },
     {
       "id": "EXP-012",
@@ -2892,17 +2893,13 @@
         "note": "anchor は note 反映日 2026-10-06。事後窓は試験日まで（55 日）",
         "anchor": "2026-10-06"
       },
-      "status": "running",
+      "status": "done",
       "created_at": "2026-10-06T01:59:43.321Z",
-      "closed_at": null,
-      "result": null,
-      "learnings": null,
+      "closed_at": "2026-12-22",
+      "result": "success: 新価格の単品の売上は 19 件 66,120 円（10/6〜11/29）で、自動計測の目安は目標達成。価格は据え置く",
+      "learnings": "前の期間は新構成の販売記録が無く、試験直前の季節と 10/17 の内容改訂が重なるので、値上げだけの効果とは言えない。言えるのは、値上げ後の価格でも直前期に売れたことまで",
       "next_check_date": "2026-12-28",
-      "pending_user_actions": [
-        {
-          "action": "EXP-016 を閉じるか決める。提案は「達成」で閉じ、単品の価格を据え置く"
-        }
-      ],
+      "pending_user_actions": [],
       "actions": [
         "2026-10-06: 原稿（40記事の frontmatter・18誌の content/products と note掲載文.txt・note-magazines.ts）の価格を変更。DN-0545",
         "2026-10-06: 値上げは週次・月次レビューの外で運営者の指示により決めた（対象資格 concrete-chief-engineer は重点資格外のため businessContext は all）。reviewRecord は直近の月次レビューを指す。次の週次レビュー（/weekly-review）で追認する",
@@ -3180,6 +3177,11 @@
           "date": "2026-12-17",
           "event": "verdict-proposed",
           "note": "事後窓 10/6〜11/29 は完了し、自動計測の目安は目標達成。前の期間は新構成の販売記録が無く、試験直前の季節とも重なるため、値上げだけの効果とは言えない。"
+        },
+        {
+          "at": "2026-12-22T06:41:04.131Z",
+          "event": "close",
+          "note": "運営者の指示（2026-12-22「実験5件も提案どおり閉じて」）で、12/17 の判定の提案どおり締めた"
         }
       ],
       "started_at": "2026-10-06",
@@ -10557,7 +10559,7 @@
       "hypothesis": "サイトで一番売れている商品（2026-10 に 3 件・¥5,940。10/8 以降で最多）について、よく読まれている 3 ページの案内の表示・クリックと note の販売を販売先の ID（note キー mfa3fcffdd85d）でつなげば、どこで読者が落ちているか（表示されない／押されない／押しても買われない）を数字で切り分けられる。増減の因果は見ない（DN-0947 の計測が本番で使えるかの検証）",
       "target_metric": "週ごとの (1) product_impression と product_click（product_destination=note・product_id=mfa3fcffdd85d、cta_placement 別。ga4 レポート product-referrals）(2) 同じ商品の販売（data/business/product-sales/ の note・pe1-chokuzen-pack。coverage が measured の月だけ 0 件と読む）(3) note の記事『直前3週間の過ごし方』（nd81412e89bf3）からサイトへ戻ったセッション（utm_term=nd81412e89bf3。inbound）",
       "target_delta": "判断の目安ではなく記録の完走を見る。6 週の各週で (1)〜(3) が取れ、(1) のクリックと (2) の販売が同じ商品 ID で並べば計測は使える。クリック率は表示 100 件未満の週は読まない。販売がクリックより多い週は note 内の購入（サイト外）と読み、送客の効果とは言わない。11/22（試験日）の後はサイトの案内が過去問 PDF 合本（pe1-takuitsu-pdf）へ切り替わる設計（src/lib/magazine-placement.ts）なので、試験前と試験後を分けて読み、試験後に表示が 0 になることも計測が正しい確認に使う",
-      "status": "measuring",
+      "status": "done",
       "created_at": "2026-11-03",
       "next_check_date": "2026-12-28",
       "baseline": {
@@ -10598,7 +10600,7 @@
       ],
       "measurementPlan": {
         "kind": "product-referral",
-        "status": "running",
+        "status": "done",
         "durationWeeks": 6,
         "product": {
           "productId": "pe1-chokuzen-pack",
@@ -10646,6 +10648,11 @@
           "date": "2026-12-17",
           "event": "placement-read",
           "note": "DN-0706 の記録。画像枠の表示は 11/4 開始で、読んだ期間は 11/3〜11/22（11/3 の 1 日は変更前）。記事冒頭 5,863 表示・27 クリック（0.46%）、カテゴリの右欄 712・2（0.28%）、過去問ツール 508・8（1.57%）、記事の右欄 145・0、リンク集 54・5。比較の基準は以前の一次ページ冒頭の 0.11〜0.24%。次の試験期も画像を使う。試験直前で商品も違う期間との比較なので、画像だけの効果とは言わない。ページ別の内訳（R05 建設の冒頭枠）はこの集計に無く、読めていない。"
+        },
+        {
+          "at": "2026-12-22T06:41:04.131Z",
+          "event": "close",
+          "note": "運営者の指示（2026-12-22「実験5件も提案どおり閉じて」）で、12/17 の判定の提案どおり締めた"
         }
       ],
       "updated_at": "2026-12-17T05:24:47.817Z",
@@ -10687,11 +10694,10 @@
           "note": "クリックした人が買ったかは分からない（個人単位の購入率に換算しない）。対象3ページだけの内訳は、この集計がページの次元を持たないため出せず、面（cta_placement）で読んだ"
         }
       ],
-      "pending_user_actions": [
-        {
-          "action": "EXP-052 を閉じるか決める。提案は「計測は使える」で閉じる（6週とも表示・クリック・戻りが取れ、試験後に表示が 0 へ切り替わることも確認した。12/13〜15 の販売だけ次の取得待ち）"
-        }
-      ]
+      "pending_user_actions": [],
+      "result": "success: 計測は使える。6 週（11/3〜12/15）とも表示・クリック・戻りが取れ、表示 8,486・クリック 48（0.57%）・note 販売は 11 月 3 件。試験後に表示が 0 へ切り替わることも確認した",
+      "learnings": "落ちているのは表示からクリックの間で、とくに記事冒頭（表示の 83%・クリック率 0.46%）。過去問の演習ページは 1.57% で最も高い。クリックした人が買ったかは分からず、販売との因果は見ていない。12/13〜15 の販売は判定の時点で未取得で、0 とは読まない",
+      "closed_at": "2026-12-22"
     },
     {
       "id": "EXP-053",
@@ -11373,7 +11379,7 @@
       "hypothesis": "/exam/rccm/guide/study-plan は 8 語が11〜30位（最良 10.5 位・表示 15）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 8 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-11-08",
       "searchStrategy": {
         "cluster": "qualification",
@@ -11493,6 +11499,16 @@
           "date": "2026-12-17",
           "event": "verdict-proposed",
           "note": "事後窓 11/12〜12/9 は完了。平均順位 14.4→9.1、表示 16→20 回で、事前の基準（10% 以上の改善・各 10 回以上）を満たす。表示が少ないので、検索からの流入が増えたとは言わない。"
+        },
+        {
+          "at": "2026-12-22T06:40:56.923Z",
+          "event": "closed",
+          "result": "success",
+          "verdictHint": "improved",
+          "measurement": {
+            "pre": 14.4,
+            "post": 9.1
+          }
         }
       ],
       "implementation": {
@@ -11609,11 +11625,10 @@
           "verdictHint": "improved"
         }
       ],
-      "pending_user_actions": [
-        {
-          "action": "EXP-061 を閉じるか決める。提案は「達成」で閉じる"
-        }
-      ]
+      "pending_user_actions": [],
+      "result": "success",
+      "learnings": "平均順位 14.4→9.1 位・表示 16→20 回で、事前の基準（10% 以上の改善・各 10 回以上）を満たした。表示が少ないので、検索からの流入が増えたとは言わない",
+      "closed_at": "2026-12-22T06:40:56.923Z"
     },
     {
       "id": "EXP-062",
@@ -11622,7 +11637,7 @@
       "hypothesis": "/exam/pe-comprehensive-management/guide/public-engineer-qualification-map は 4 語が11〜30位（最良 11 位・表示 14）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 4 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-11-08",
       "searchStrategy": {
         "cluster": "public-servant",
@@ -11714,6 +11729,16 @@
           "date": "2026-12-17",
           "event": "verdict-proposed",
           "note": "事後窓 11/12〜12/9 は完了。平均順位 6.9→6.0、表示 15→12 回。数値の基準は満たすが、表示が少なく、途中の計測では 7.8 位まで下がっていた。"
+        },
+        {
+          "at": "2026-12-22T06:40:57.150Z",
+          "event": "closed",
+          "result": "partial",
+          "verdictHint": "improved",
+          "measurement": {
+            "pre": 6.9,
+            "post": 6
+          }
         }
       ],
       "implementation": {
@@ -11830,11 +11855,10 @@
           "verdictHint": "improved"
         }
       ],
-      "pending_user_actions": [
-        {
-          "action": "EXP-062 を閉じるか決める。提案は「一部達成」（前の期間がすでに 6.9 位で、11〜30 位を上げる仮説の検証になっていない）"
-        }
-      ]
+      "pending_user_actions": [],
+      "result": "partial",
+      "learnings": "平均順位 6.9→6.0 位・表示 15→12 回で数値の基準は満たすが、前の期間がすでに 6.9 位で、11〜30 位を上げる仮説の検証にはなっていない。次は基準の期間の順位が狙いの帯に入るページを選ぶ",
+      "closed_at": "2026-12-22T06:40:57.150Z"
     },
     {
       "id": "EXP-063",
