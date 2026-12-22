@@ -17,6 +17,7 @@ import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 test('部分更新 spec は article と限定 operation を必須にする', () => {
   assert.throws(() => validatePartialSpec({ operations: [] }), /article/);
   assert.throws(() => validatePartialSpec({ article: 'x', operations: [{ type: 'replaceText', old: 'a' }] }), /old\/new/);
+  assert.throws(() => validatePartialSpec({ article: 'x', operations: [{ type: 'replaceText', old: '知事。', new: '知事。今は院長。' }] }), /new が old を含む/);
   assert.doesNotThrow(() => validatePartialSpec({
     article: 'content/note/x/article.md',
     verifyLiveApi: true,

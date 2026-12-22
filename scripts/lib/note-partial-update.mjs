@@ -41,6 +41,8 @@ export function validatePartialSpec(spec) {
     if (op.type === 'replaceText') {
       if (!op.old || typeof op.new !== 'string') throw new Error(`${at}: old/new が必要`);
       if (op.old === op.new) throw new Error(`${at}: old と new が同一`);
+      // 編集後の検証は old が残っていないことを見るので、new が old を含むと必ず止まる。試行の段階で知らせる（DN-1529）
+      if (op.new.includes(op.old)) throw new Error(`${at}: new が old を含む（old を長く取るか、文を変える）`);
     } else if (op.type === 'replaceTopCta') {
       if (!op.oldStart || typeof op.newText !== 'string' || !Array.isArray(op.newUrls)) {
         throw new Error(`${at}: oldStart/newText/newUrls が必要`);
