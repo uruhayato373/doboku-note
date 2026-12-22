@@ -21427,6 +21427,153 @@
         "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1525",
+      "at": "2026-12-22",
+      "task": "1級・2級土木の旧年度の実地試験を、分野別ページの掲載状況と突き合わせて足りない設問を補う",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-22 に「4件を進めて」と指示したため前倒しする",
+      "verification": null,
+      "commit": "043367503e77",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1527",
+      "at": "2026-12-22",
+      "task": "未着手の測量の書籍2冊を展開し、台帳に無い教材の扱いを決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-22 に「4件を進めて」と指示したため前倒しする",
+      "verification": null,
+      "commit": "043367503e77",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1530",
+      "at": "2026-12-22",
+      "task": "過去問 38 ページの解説で、一次資料で未確認の補足説明を原典と照合するか書き直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "一次資料で確認できた点は残し、根拠の見つからない 18 か所は数値や理由を外して公式正答の範囲へ書き直した。測量士は国土地理院の新旧対照表と照合し直し不要。check-answer-marks・問題台帳を通過",
+      "commit": "4ae079f6632d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1525",
+      "at": "2026-12-22",
+      "task": "1級・2級土木の旧年度の実地試験を、分野別ページの掲載状況と突き合わせて足りない設問を補う",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "1級14冊・2級5冊の180問を1問ずつ突き合わせ、掲載済み70・追加49・載せない61の理由を記録。追加分は原本と照合し、法令の答えは現行条文で確認",
+      "commit": "005cd2a809bd",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1527",
+      "at": "2026-12-22",
+      "task": "未着手の測量の書籍2冊を展開し、台帳に無い教材の扱いを決める",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "測量の2冊を232節で判定し、不足の20項目をガイド3本へ追記。台帳で展開済み。台帳に無い本は1冊ずつ扱いと理由を記録",
+      "commit": "005cd2a809bd",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "updated",
+      "note": "必須科目I の R9 予想 6 本を先行して書くため、着手時期を 2026-12 に早める（運営者の指示 2026-12-22）",
+      "verification": null,
+      "commit": "a762e6800388",
+      "changes": {
+        "時期": "2026-12..2027-04"
+      }
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "observed",
+      "note": "必須科目I の R9 予想 6 本を 2026-12-22 に ¥1,480 で note に公開した（題名・価格・タグ・目次・有料境界・PDF を照合して不一致 0）。必須科目I のマガジン（12→18 記事）とまるごと合格パック 11 本（道路 39→45・ほか 33→39）に収録し、建設部門もくじの紹介文と記事数を直した。価格は変えず、減った記事は 0。残り: マガジンとパックの題名・掲載文に R9 予想を足す（3/31 の予定）、公開処理で目次が入らない不具合（note-publish の 6 本すべてで発生・原因は未特定・6 本は後から足した）の修正、公開中の 6 本の計測用リンクに記事キー（utm_term）を反映する（原稿は直した。本文を貼り直す週次の同期は目次を入れ直すので、先に上の不具合を直す）。残りの原稿は売れ筋 6 科目 18 本（3/15 まで・道路と鋼コンから）と残り 5 科目 15 本（4/30 まで）。別に見つかったこと: 公開中の R8 予想は、答案 12 本のうち 8 本が段落の改行を含めると答案用紙 3 枚（24字×25行×3＝75 行）を超える（78〜88 行の見込み）。直すかは未決定",
+      "verification": null,
+      "commit": "3d7764f6e6f4"
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "released",
+      "note": "必須科目I の R9 予想 6 本の原稿が完成し、公開の承認待ち。残りの科目の執筆は次の担当が始められる",
+      "verification": null,
+      "commit": "3d7764f6e6f4"
+    },
+    {
+      "id": "DN-1529",
+      "at": "2026-12-22",
+      "task": "測量士午後の有料教材で、令和4年の理由と見出しの2か所を原本と条文にそろえる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-four",
+      "outcome": "done",
+      "note": "",
+      "verification": "No.1 の4か所と No.4 の2か所を公開記事へ反映。編集画面の読み直しで全か所反映済み、公開APIで公開中・価格980円を確認",
+      "commit": "237b084e2465",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "原稿の記述の誤りで、条文と原本の読み合わせでしか見つからない"
+      },
+      "plan": null
     }
   ]
 }

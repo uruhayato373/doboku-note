@@ -47,14 +47,18 @@ test('原典照合済みの8問で5空欄の記号と解答順が一致する',(
   assert.match(s,/原問題PDF[^\n]+#page=\d+/);
  }
 });
-test('掲載16問に架空のH26問題8やH23・H24問題5を混入させない',()=>{
+// 平成22年度以前は、令和と論点が重なる 4 設問だけを原本画像と照合して足した（DN-1525・公開 PDF の URL は無いので出典の文で確かめる）
+const LEGACY = ['平成22年度 〔問題3〕設問1', '平成21年度 〔問題4〕設問1', '平成20年度 〔問題3〕設問2', '平成18年度 〔問題3〕設問1'];
+test('平成23年度以降の16問と旧年度の4設問に、架空のH26問題8やH23・H24問題5を混入させない',()=>{
  const hs=[...article.matchAll(/^## ((?:令和|平成).+)$/gm)].map(x=>x[1]);
- assert.equal(hs.length,16);
- assert.equal(new Set(hs).size,16);
+ assert.equal(hs.length,20);
+ assert.equal(new Set(hs).size,20);
+ assert.deepEqual(hs.slice(16),LEGACY);
  assert.ok(hs.includes('平成23年度 〔問題3〕'));
  assert.ok(hs.includes('平成24年度 〔問題3〕'));
  assert.ok(!hs.some(h=>/平成26年度.*問題8|平成2[34]年度.*問題5/.test(h)));
- for(const h of hs) assert.match(section(h),/https:\/\/dobokujira\.com\/wp-content\/uploads\/2021\/05\/[a-z0-9]+_1doboku_jitti_doboku\.pdf#page=\d+/);
+ for(const h of LEGACY) assert.ok(section(h).includes(`出典：全国建設研修センター「${h.slice(0, 6)}1級土木施工管理技術検定 実地試験」問題${h.match(/問題(\d)/)[1]}`),h);
+ for(const h of hs.slice(0,16)) assert.match(section(h),/https:\/\/dobokujira\.com\/wp-content\/uploads\/2021\/05\/[a-z0-9]+_1doboku_jitti_doboku\.pdf#page=\d+/);
 });
 test('H27の除外条件とH25の指定個数を答案へ反映する',()=>{
  const h27=section('平成27年度 選択問題〔2〕〔問題8〕');

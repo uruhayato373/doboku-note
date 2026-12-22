@@ -1,6 +1,101 @@
 {
   "runs": [
     {
+      "startedAt": "2026-12-22T22:10:11.286Z",
+      "finishedAt": "2026-12-22T22:20:00.430Z",
+      "plan": {
+        "synced": 1091,
+        "ready": 12,
+        "blocked": 0,
+        "blockers": {}
+      },
+      "articles": {
+        "selected": 12,
+        "attempted": 7,
+        "updated": [
+          {
+            "path": "content/note/技術士総監/口頭試験対策-完全版/article.md",
+            "parts": [
+              "body"
+            ]
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-1/article.md",
+            "parts": [
+              "cover"
+            ]
+          }
+        ],
+        "failed": [
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-2/article.md",
+            "parts": [
+              "cover"
+            ],
+            "reason": "[ERROR] content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-2/article.md locator.count: Target page, context or browser has been closed"
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-3/article.md",
+            "parts": [
+              "cover"
+            ],
+            "reason": "[ERROR] content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-3/article.md page.goto: Target page, context or browser has been closed"
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-4/article.md",
+            "parts": [
+              "cover"
+            ],
+            "reason": "[ERROR] content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-4/article.md page.goto: Target page, context or browser has been closed"
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-5/article.md",
+            "parts": [
+              "cover"
+            ],
+            "reason": "[ERROR] content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-5/article.md page.goto: Target page, context or browser has been closed"
+          },
+          {
+            "path": "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-6/article.md",
+            "parts": [
+              "cover"
+            ],
+            "reason": "[ERROR] content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-6/article.md page.goto: Target page, context or browser has been closed"
+          },
+          {
+            "path": "content/note/測量士/magazines/測量士午後-分野別/01-必須No1-法規・公共測量/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          },
+          {
+            "path": "content/note/測量士/magazines/測量士午後-分野別/04-地図編集・GIS/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          },
+          {
+            "path": "content/note/技術士建設部門/建設部門もくじ/article.md",
+            "parts": [
+              "body"
+            ],
+            "reason": "結果なし（連続失敗で中断された可能性）"
+          }
+        ],
+        "deferred": []
+      },
+      "magazines": {
+        "attempted": 0,
+        "updated": [],
+        "failed": []
+      },
+      "problems": [
+        "記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）"
+      ]
+    },
+    {
       "startedAt": "2026-12-21T22:03:07.532Z",
       "finishedAt": "2026-12-21T22:12:09.898Z",
       "plan": {
@@ -5936,708 +6031,6 @@
         ]
       },
       "problems": []
-    },
-    {
-      "startedAt": "2026-12-10T22:02:58.331Z",
-      "finishedAt": "2026-12-10T23:56:06.751Z",
-      "plan": {
-        "synced": 356,
-        "ready": 722,
-        "blocked": 11,
-        "blockers": {
-          "meta": 1,
-          "trial-guard": 1,
-          "boundary": 1,
-          "aborted": 8
-        }
-      },
-      "articles": {
-        "selected": 120,
-        "attempted": 105,
-        "updated": [
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R03/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R03/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R03/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R04/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R04/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R04/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R05/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R05/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R05/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R06/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R06/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R06/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R07/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R07/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R07/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R03/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R03/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R04/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R04/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R04/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R05/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R05/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R05/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R06/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R06/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R06/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R08-yosou/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R08-yosou/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R08-yosou/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R08/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R08/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-06_施工計画/R08/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R03/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R03/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R03/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R04/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R04/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R04/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R05/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R05/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R05/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R06/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R06/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R06/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R07/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R07/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R07/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R08-yosou/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R08-yosou/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R08-yosou/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R08/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R08/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-07_建設環境/R08/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R03/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R03/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R03/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R04/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R04/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R04/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R05/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R05/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R05/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R06/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R06/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R06/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R07/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R07/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R07/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08-yosou/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08-yosou/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08-yosou/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R03/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R03/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R03/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R04/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R04/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R04/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R05/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R05/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R05/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R06/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R06/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-09_電力土木/R06/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R04/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R05/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R05/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R05/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R06/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R06/article-II2.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R06/article-III.md",
-            "parts": [
-              "body"
-            ]
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R07/article-II1.md",
-            "parts": [
-              "body"
-            ]
-          }
-        ],
-        "failed": [
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R07/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "[4.6] ABORT: 添付の復元に失敗（建設部門-鉄道-R07-II-2-模範解答.pdf: アップロード後にカードが現れない（embeds 3→3 / pdf件数 0 / アップロードの応答 500 {\"data\":{\"error\":\"1日にアップロードできるのは10回までです\"}}））→ 保存しない: n1e9"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R07/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "[4.6] ABORT: 添付の復元に失敗（建設部門-鉄道-R07-III-模範解答.pdf: アップロード後にカードが現れない（embeds 3→3 / pdf件数 0 / アップロードの応答 500 {\"data\":{\"error\":\"1日にアップロードできるのは10回までです\"}}））→ 保存しない: n64ae"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R08-yosou/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "[4.6] ABORT: 添付の復元に失敗（建設部門-鉄道-R08予想-II-1-予想問題と模範解答.pdf: アップロード後にカードが現れない（embeds 4→4 / pdf件数 0 / アップロードの応答 500 {\"data\":{\"error\":\"1日にアップロードできるのは10回までです\"}}））→ 保存しな"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R08-yosou/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "[4.6] ABORT: 添付の復元に失敗（建設部門-鉄道-R08予想-II-2-予想問題と模範解答.pdf: アップロード後にカードが現れない（embeds 4→4 / pdf件数 0 / アップロードの応答 500 {\"data\":{\"error\":\"1日にアップロードできるのは10回までです\"}}））→ 保存しな"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R08-yosou/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "[4.6] ABORT: 添付の復元に失敗（建設部門-鉄道-R08予想-III-予想問題と模範解答.pdf: アップロード後にカードが現れない（embeds 4→4 / pdf件数 0 / アップロードの応答 500 {\"data\":{\"error\":\"1日にアップロードできるのは10回までです\"}}））→ 保存しない"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R08/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "結果なし（連続失敗で中断された可能性）"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R08/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "結果なし（連続失敗で中断された可能性）"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-10_鉄道/R08/article-III.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "結果なし（連続失敗で中断された可能性）"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-11_トンネル/R03/article-II1.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "結果なし（連続失敗で中断された可能性）"
-          },
-          {
-            "path": "content/note/技術士建設部門/magazines/BK-11_トンネル/R03/article-II2.md",
-            "parts": [
-              "body"
-            ],
-            "reason": "結果なし（連続失敗で中断された可能性）"
-          }
-        ],
-        "deferred": []
-      },
-      "magazines": {
-        "attempted": 0,
-        "updated": [],
-        "failed": []
-      },
-      "problems": [
-        "記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）"
-      ]
     }
   ]
 }

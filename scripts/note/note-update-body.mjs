@@ -87,6 +87,7 @@ import { renderNoteCharacterCover } from '../lib/note-character-cover.mjs';
 import { designVersions, readLedger, recordCover, sameImage, writeLedger } from '../lib/note-cover-live.mjs';
 import { cardifyBareUrls, repairUrlHeadings, listUrlHeadingsInEditor } from '../lib/note-cardify.mjs';
 import { extractBodyImages, insertImagesAtPlaceholders, insertImagesAfterAnchors, countEditorImages, settleAbortReason } from '../lib/note-images.mjs';
+import { insertTocBlock } from '../lib/note-toc.mjs';
 import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, fetchNoteData, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
 import { publishLive, resolveMemberTrial } from '../lib/note-live-publish.mjs';
 import { attachFileInEditor, listAttachedFiles, resolveLocalFiles } from '../lib/note-attach.mjs';
@@ -188,9 +189,6 @@ const PARTS_ARG = getArg('--parts'); // body,cover,tags（計画を見ずに明�
 const VALID_PARTS = new Set(['body', 'cover', 'tags', 'title']);
 if (PARTS_ARG && PARTS_ARG.split(',').some((x) => !VALID_PARTS.has(x))) { console.error('--parts は body,cover,tags,title の組み合わせ'); process.exit(1); }
 if (SYNC && (IMAGES_ONLY || PAUSE)) { console.error('--sync は --images-only / --pause と併用できない'); process.exit(1); }
-
-// 目次が「最初のh2より後」に入って直せなかった記事（バッチ末尾サマリで失敗として可視化する）
-const tocProblems = [];
 
 if (!ARTICLE_ARG && !LIST_ARG) { console.error('--article <path> or --list <file> required'); process.exit(1); }
 // --pause はブラウザ close で待機を解除する（1記事=1セッション）。--list はループ内で close されると
@@ -341,88 +339,6 @@ async function cardify(page) {
     }
     return true;
   } catch (e) { console.log('[4] cardify skip:', e.message.split('\n')[0]); return true; }
-}
-
-/**
- * 4.5. 目次ブロック挿入（H2>=3・最初のh2直前）。note ネイティブ目次（button#toc-setting）。
- * note-publish.mjs Phase 6.5 と同一手順。全文置換で目次が消えるため再挿入する（editor-operations.md）。
- * 挿入後に「目次 < 最初のh2」を DOM で自己検証（導入分断の再発防止・WARN のみ）。screenshot(.tmp/nu-toc-*.png) も残す。
- */
-// 目次ノードを最初の h2 の直前に 1 回挿入する（内部）。挿入できたら true。
-async function tocInsertOnce(page) {
-  await page.click('[contenteditable=true]'); await sleep(400);
-  const ok = await page.evaluate(() => {
-    const ed = document.querySelector('[contenteditable=true]'); ed.focus();
-    const h = ed.querySelector('h2'); if (!h) return false;
-    h.scrollIntoView({ block: 'center' });
-    const r = document.createRange(); r.selectNodeContents(h); r.collapse(true);
-    const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-    return true;
-  });
-  if (!ok) { console.log('[4.5] h2 未検出 → TOC skip'); return false; }
-  await sleep(400);
-  await page.keyboard.press('Enter'); await sleep(500);
-  await page.keyboard.press('ArrowUp'); await sleep(1000);
-  // caret に最も近い +メニュー を座標クリック（.first() は最上部を掴み位置ずれする）
-  const box = await page.evaluate(() => {
-    const sel = window.getSelection(); const cy = (sel.rangeCount ? sel.getRangeAt(0).getBoundingClientRect().top : 0) || 0;
-    const b = Array.from(document.querySelectorAll('[aria-label="メニューを開く"]'));
-    if (!b.length) return null;
-    b.sort((p, q) => Math.abs(p.getBoundingClientRect().top - cy) - Math.abs(q.getBoundingClientRect().top - cy));
-    const rr = b[0].getBoundingClientRect(); return { x: rr.left + rr.width / 2, y: rr.top + rr.height / 2 };
-  });
-  if (!box) { console.log('[4.5] +メニュー(メニューを開く) 未検出'); return false; }
-  await page.mouse.click(box.x, box.y); await sleep(1800);
-  const toc = page.locator('#toc-setting');
-  if (!(await toc.count())) { console.log('[4.5] 目次ボタン(#toc-setting) 未検出'); return false; }
-  // 大記事では editor 再描画で Playwright の actionability 待ちが 8s タイムアウトする。
-  // DOM native click で stability 待ちを回避（note-attach/境界処理と同型）。
-  await page.evaluate(() => document.querySelector('#toc-setting')?.click()); await sleep(2000);
-  return true;
-}
-
-// 目次ノードが最初の h2 より前にあるか自己検証。{ ok: true|false|null }（null=検出保留）。
-async function tocVerify(page) {
-  return page.evaluate(() => {
-    const ed = document.querySelector('[contenteditable=true]'); if (!ed) return { ok: null, reason: 'no editor' };
-    const kids = Array.from(ed.querySelectorAll('*'));
-    const isToc = (el) => /table-of-contents/i.test(el.tagName) || el.getAttribute?.('data-name') === 'index' || /(^|\s)toc(\s|$)/i.test(el.className || '');
-    const tocIdx = kids.findIndex(isToc);
-    const h2Idx = kids.findIndex((el) => el.tagName === 'H2');
-    if (tocIdx < 0) return { ok: null, reason: 'toc node 未検出（検証保留・screenshot 参照）' };
-    if (h2Idx < 0) return { ok: null, reason: 'h2 未検出' };
-    return { ok: tocIdx < h2Idx, tocIdx, h2Idx };
-  });
-}
-
-// 目次を「最初の h2 の直前」に挿入する。
-// 旧実装は body 先頭(selectNodeContents(ed) collapse)に入れ、note の ProseMirror では導入段落
-// （例「こんな人のための記事です」）の途中に割り込み、見出し→目次→本文リストと導入を分断する不具合
-// になった（2026-07-04 是正・9記事で発生）。再発防止として挿入後に「目次 < 最初のh2」を自己検証し、
-// 後ろにあれば誤配置分を除去して 1 回だけ再挿入する。再挿入後も直らない場合は 'misplaced' を返し、
-// 呼び出し元がバッチ末尾のサマリで**失敗として可視化**する（WARN ログ埋没による再発の防止）。
-// 戻り値: 'ok' | 'skip'(h2<3等) | 'misplaced' | 'unverified'(検出保留)。
-async function insertTocBlock(page, noteId) {
-  try {
-    if (!(await tocInsertOnce(page))) return 'skip';
-    let chk = await tocVerify(page);
-    if (chk.ok === false) {
-      console.log(`[4.5] ⚠ 目次が最初のh2より後（tocIdx=${chk.tocIdx} h2Idx=${chk.h2Idx}）→ 誤配置分を除去して再挿入`);
-      // 誤配置の目次ノードを除去してから 1 回だけ入れ直す。
-      await page.evaluate(() => {
-        const ed = document.querySelector('[contenteditable=true]'); if (!ed) return;
-        const isToc = (el) => /table-of-contents/i.test(el.tagName) || el.getAttribute?.('data-name') === 'index' || /(^|\s)toc(\s|$)/i.test(el.className || '');
-        ed.querySelectorAll('*').forEach((el) => { if (isToc(el)) el.remove(); });
-      });
-      await sleep(600);
-      await tocInsertOnce(page);
-      chk = await tocVerify(page);
-    }
-    await page.screenshot({ path: join(ROOT, `.tmp/nu-toc-${noteId}.png`) });
-    if (chk.ok === true) { console.log('[4.5] 位置検証 OK（目次 < 最初のh2）'); return 'ok'; }
-    if (chk.ok === false) { console.log(`[4.5] ⚠ 再挿入後も目次が最初のh2より後（tocIdx=${chk.tocIdx} h2Idx=${chk.h2Idx}）→ サマリで失敗計上`); return 'misplaced'; }
-    console.log(`[4.5] 位置検証 保留: ${chk.reason}（.tmp/nu-toc-${noteId}.png で目視）`); return 'unverified';
-  } catch (e) { console.log('[4.5] toc skip:', e.message.split('\n')[0]); return 'skip'; }
 }
 
 // 本文H1とライブ題名の食い違い（frontmatter に title が無い記事）。最終サマリで surface する。
@@ -670,8 +586,12 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   // 4.5 目次ブロック（H2>=3・最初のh2直前・--no-toc で抑止）。全文置換で消えるため再挿入。
   const h2count = (body.match(/^##\s+/gm) || []).length;
   if (!argv.includes('--no-toc') && h2count >= 3) {
-    const tocStatus = await insertTocBlock(page, noteId);
-    if (tocStatus === 'misplaced') tocProblems.push(noteId);
+    const tocStatus = await insertTocBlock(page, { tag: '[4.5]', screenshot: join(ROOT, `.tmp/nu-toc-${noteId}.png`) });
+    if (tocStatus !== 'ok') {
+      abortReason = 'toc-failed';
+      console.error(`[4.5] ABORT: 目次を入れられない（${tocStatus}）→ 保存しない（目次なしで出すなら --no-toc）: ${noteId}`);
+      return false;
+    }
   }
 
   // 4.6 PDF 添付の復元（--reattach-pdf）。全文置換で消えた添付を、保存前に同じセッションで貼り直す。
@@ -999,8 +919,4 @@ if (TITLE_DRIFTS.length) {
   }
   console.log('  → 各 article.md の frontmatter に title: を足して再実行する。');
 }
-if (tocProblems.length) {
-  console.error(`[done] ⚠ 目次位置NG（導入分断の疑い・再挿入しても直らず）: ${tocProblems.length} 件 → ${tocProblems.join(', ')}`);
-  console.error('       各記事の .tmp/nu-toc-<id>.png を目視し、必要なら手動で目次を最初のh2直前へ移動すること。');
-}
-process.exit(fail > 0 || tocProblems.length > 0 ? 1 : deferred > 0 ? 3 : 0);
+process.exit(fail > 0 ? 1 : deferred > 0 ? 3 : 0);
