@@ -38,6 +38,7 @@ import {
   groupFor, r2KeyFor, mimeFor, visibilityFor, bucketForFile, sha256Stream, fileBytes, imageSize,
   loadManifest, loadManifestRaw, writeManifestAtomic, mergeOffloadedEntry, toPosix,
 } from '../lib/asset-storage.mjs';
+import { replacedVersionKey } from '../lib/verified-download.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { loadDriveManifest } from '../lib/drive-vault.mjs';
 
@@ -283,7 +284,7 @@ async function main() {
     process.exit(1);
   }
   const s3 = await makeS3();
-  const { PutObjectCommand, HeadObjectCommand, GetObjectCommand } = await import('@aws-sdk/client-s3');
+  const { PutObjectCommand, HeadObjectCommand, GetObjectCommand, CopyObjectCommand } = await import('@aws-sdk/client-s3');
   const PUBLIC_CACHE_CONTROL = 'public, max-age=86400';
   const { createHash } = await import('node:crypto');
 
@@ -315,6 +316,13 @@ async function main() {
 
     try {
       const { readFileSync } = await import('node:fs');
+      // 台帳がまだ前の版を指すブランチが復元できるよう、上書きする前に前の版を別のキーへ写す（非公開バケットだけ）
+      if (prev && prev.sha256 !== localSha && prev.r2Key === r.key && prev.bucket === r.bucket && r.bucket !== 'public') {
+        await s3.send(new CopyObjectCommand({
+          Bucket: r.bucketName, Key: replacedVersionKey(r.key, prev.sha256),
+          CopySource: `${r.bucketName}/${r.key.split('/').map(encodeURIComponent).join('/')}`,
+        })).catch((e) => { if (e.name !== 'NoSuchKey') throw e; });
+      }
       await s3.send(new PutObjectCommand({
         Bucket: r.bucketName, Key: r.key, Body: readFileSync(r.abs), ContentType: mimeFor(r.path),
         // 公開バケット（CDN 配信）は 1 日キャッシュさせる。Cache-Control が無いと Cloudflare の既定（4 時間）で切れ、

@@ -115,7 +115,7 @@
               "focusMonth": "2026-12",
               "evidence": "主任技士は累計 ¥19,380。建設部門の再受験は無料記事だけ。土木一次は公開が今年の山の後で、0 件は不振ではなく未検証。",
               "next": "再受験と土木一次の教材を出して販売を見る",
-              "dns": ["DN-0956", "DN-0957"],
+              "dns": ["DN-0956"],
               "metrics": [{ "id": "noteSales" }, { "id": "noteCtaClicks" }]
             },
             {
@@ -221,7 +221,7 @@
             "id": "civil-1",
             "qualifications": ["civil-construction-1"],
             "cells": [
-              { "mark": "prep", "head": "準備", "text": "一次の過去問に R8 を足す", "dns": ["DN-0957"] },
+              { "mark": "prep", "head": "準備", "text": "一次の過去問は R8 まで収録済み。2 点セットも販売中" },
               { "mark": "open", "head": "？ 一次", "text": "公開が今年の山の後。0 件は不振ではなく未検証" },
               { "mark": "ok", "head": "○ 二次", "text": "9 月に 131 クリックで 20 件。少ないクリックで売れる" },
               { "mark": "empty", "text": "買い場なし" }
@@ -231,7 +231,7 @@
             "id": "civil-2",
             "qualifications": ["civil-construction-2"],
             "cells": [
-              { "mark": "prep", "head": "準備", "text": "前期一次の過去問", "dns": ["DN-0957"] },
+              { "mark": "prep", "head": "準備", "text": "前期一次の過去問は R8 まで収録済み" },
               { "mark": "open", "head": "？ 前期一次", "text": "公開が山の後で未検証" },
               { "mark": "weak", "head": "△ 二次", "text": "10 月に 417 クリックで 11 件。サイトの送客の 56% がここ" },
               { "mark": "open", "head": "？ 持ち越し", "text": "試験後の読者 6,265 人・note CTR 0.3%", "dns": ["DN-0959"] }

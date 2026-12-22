@@ -355,6 +355,20 @@
       "reviewVerdict": "ok",
       "reviewReason": "H26 No.25 解説ページ（p.551）は原本でも図の上部が欠けていたため、同じ図が全体入りで載る問題解説集2021 p.44 から 300dpi で切り出し直し（1674x279→853x571）。排土前地表・排土・頭部域の輪郭を復元し、キャプションと左右の空白を除いた。alt に排土前地表と排土を足した。親 QA 合格（新旧比較・crop 検査 png/webp とも 0 件）"
     },
+    "civil-construction-1/primary-h26-a/img/h26-a-fig-14": {
+      "category": "civil-construction-1",
+      "slug": "civil-construction-1/primary-h26-a",
+      "year": "h26",
+      "published": true,
+      "referenced": true,
+      "quality": "unknown",
+      "sharpness": null,
+      "textStatus": "unaudited",
+      "source_dir": "content/sources/textbook/１級土木施工管理技士",
+      "figure_origin": "answer-booklet",
+      "rescannable": "needs-source",
+      "needs": "ok"
+    },
     "civil-construction-1/primary-h26-a/img/h26-a-fig-no1-consistency": {
       "category": "civil-construction-1",
       "slug": "civil-construction-1/primary-h26-a",

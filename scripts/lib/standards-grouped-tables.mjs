@@ -18,6 +18,10 @@ const escape = (s) => String(s).replace(/&/gu, '&amp;').replace(/</gu, '&lt;').r
 export const valueItemBreaks = (s) => String(s).replace(/(以下|以上|未満|）|\))[ ](?=\S)/gu, '$1\n');
 const table = (headers, rows) => [headers, headers.map(() => '---'), ...rows.map((row) => row.map((cell, i) => (i > 0 ? valueItemBreaks(cell) : cell)))]
   .map((row) => `| ${row.map(escape).join(' | ')} |`).join('\n');
+/** 規格値の「中規模以上」の欄に、値でなく厚さの条件（「ｔ＜15㎝」）が入る行。値は右の「小規模以下」の欄にあり、両方の規模に共通（原本 p.84・85） */
+const THICKNESS_CONDITION = /^[ｔt]\s*[＜≧]/u;
+/** 摘要の「3-2-3-15 注）…」を、見出しに付ける条番号と本文に分ける */
+const splitCode = (s) => { const m = String(s).match(/^([0-9-]+)\s+(?=[^0-9\s])([\s\S]+)$/u); return m ? [m[1], m[2]] : [s, '']; };
 const unique = (values) => [...new Set(values.filter(Boolean))];
 
 /** 空の継続列も直前の列の意味を継承する。セルの値は空欄のまま保つ。 */
@@ -83,7 +87,7 @@ function headings(row, names, varying, key) {
   let clause = digits(get('条'));
   if (['8e381b9466efaa15', 'a64c9206a7b8f4e5'].includes(key) && clause === '34') clause = '3・4';
   const title = [clause, digits(get('枝番'))].filter(Boolean).join('-');
-  result.push([title, get('工種'), get('摘要') && `（${get('摘要')}）`].filter(Boolean).join(' '));
+  result.push([title, get('工種'), get('摘要') && `（${splitCode(get('摘要'))[0]}）`].filter(Boolean).join(' '));
   return result.filter(Boolean);
 }
 
@@ -110,6 +114,22 @@ export function numberedNoteItems(text) {
   return cuts.map((start, i) => `- ${text.slice(start, cuts[i + 1] ?? text.length).trim()}`).join('\n');
 }
 
+/**
+ * 「測定箇所」の欄から、図の記号を除いた文だけを段落の列で返す（無ければ空配列）。
+ * 図は出さないが（原本 PDF へはページ末から開く）、同じ欄にある規模の定義・適用の条件・記号の定義は規格値を読むのに要る。
+ */
+export function figureColumnNotes(text) {
+  const s = String(text);
+  const scale = s.indexOf('工事規模の考え方');
+  const mark = s.indexOf('※');
+  if (scale >= 0 || mark >= 0) {
+    return s.slice(scale >= 0 ? scale : mark)
+      .replace(/(工事規模の考え方|コアー採取について)\s*/gu, '\n$1\n').replace(/\s*(小規模(?:工事)?とは、|厚さは、個々|維持工事においては、|①|②)/gu, '\n$1')
+      .split('\n').map((line) => line.trim()).filter(Boolean);
+  }
+  return s.split(/[ \n]+/u).filter((token) => /。|、|\S：\S|^[Ⓐ-Ⓩ]\S{3,}|^.は\S{3,}|^中心線の変位$/u.test(token));
+}
+
 function renderPart(part, raw, { varying, key, unit, previous }) {
   const { names, roles, items, values, type } = classifyGroupedTable(part);
   const blocks = [];
@@ -124,10 +144,16 @@ function renderPart(part, raw, { varying, key, unit, previous }) {
     row.forEach((text, c) => {
       const destination = roles[c] === 'figure' || (roles[c] === 'group' && !varying.has(names[c]) && !['条', '枝番', '工種'].includes(names[c])) ? 'source' : 'display';
       coverage.push({ row: r, column: c, text, destination });
+      if (roles[c] === 'code') { coverage.pop(); for (const piece of splitCode(text)) coverage.push({ row: r, column: c, text: piece, destination }); }
+      if (roles[c] === 'figure') for (const note of figureColumnNotes(text)) coverage.push({ row: r, column: c, text: note, destination: 'display' });
     });
   });
   const headerLabels = (indices) => indices.map((c) => unique(part.header.slice(1).map((h) => h[c])).join(' ／ ') || '規格値');
+  const isEmptyRow = (row) => [...items, ...values].every((c) => !row[c]);
+  const noteText = (row) => roles.flatMap((role, c) => role === 'note' && row[c] ? [row[c]] : []);
   for (const group of groups) {
+    // 前の表の続きで図だけの行（鋼製堰堤 p.138）は、見出しと空の表を出さない
+    if (group.rows.every(({ row }) => isEmptyRow(row) && !noteText(row).length)) continue;
     const hs = headings(group.rows[0].row, names, varying, key);
     hs.forEach((h, i) => {
       if (previous[i] === undefined || groupValue(previous[i]) !== groupValue(h)) {
@@ -140,18 +166,22 @@ function renderPart(part, raw, { varying, key, unit, previous }) {
     let labels = headerLabels(values);
     const data = [];
     const notes = [];
-    for (const entry of group.rows) {
+    for (const source of group.rows) {
+      if (isEmptyRow(source.row)) { notes.push(...noteText(source.row)); continue; }
+      const conditional = type === 'dekigata_scale' && THICKNESS_CONDITION.test(source.row[values[0]]);
+      const entry = conditional ? { ...source, row: source.row.with(values[0], source.row[values[1]]) } : source;
       const { row } = entry;
+      if (data.length && JSON.stringify(data.at(-1).source) === JSON.stringify(source.row)) continue;
       // 測定項目の右の欄から規格値まで横に結合したセル（「ただし、吹付面に凹凸がある場合の…」）は規格値の側にだけ出す。
       // 名前にも入れると同じ文が測定項目と規格値の両方に並ぶ（3-8 章 植生工・吹付工・DN-1216）
       const spansIntoValue = (c) => values[0] === c + 1 && raw.rows[entry.r][values[0]]?.same === 'left' && items.filter((i) => row[i]).length > 1;
-      const name = items.filter((c) => raw.rows[entry.r][c]?.same !== 'left' && !spansIntoValue(c)).map((c) => row[c]).filter(Boolean).join(' ／ ');
+      const name = items.filter((c) => raw.rows[entry.r][c]?.same !== 'left' && !spansIntoValue(c)).map((c) => row[c]).concat(conditional ? source.row[values[0]] : []).filter(Boolean).join(' ／ ');
       if (values.length === 2 && ((!name && row[values[0]] === '平均値' && row[values[1]] === '個々の計測値') || (row[values[0]] === 'コンクリート橋' && row[values[1]] === '鋼橋'))) {
         labels = values.map((c) => row[c]);
         continue;
       }
       if (name.startsWith('※') && values.every((c) => !row[c])) { notes.push(name); continue; }
-      data.push({ ...entry, name, valueLabels: [...labels] });
+      data.push({ ...entry, source: source.row, name, valueLabels: [...labels] });
     }
     const noteCols = roles.flatMap((role, c) => role === 'note' && names[c] !== '試験時期・頻度' ? [c] : []);
     const differingNotes = noteCols.filter((c) => new Set(data.map(({ row }) => row[c])).size > 1);
@@ -210,11 +240,10 @@ function renderPart(part, raw, { varying, key, unit, previous }) {
     }
     blocks.push(...unique(notes).map(escape));
     const figures = roles.flatMap((role, c) => role === 'figure' ? group.rows.map(({ row }) => row[c]) : []);
-    for (const text of unique(figures)) {
-      // 図ラベルの後ろの説明文は捨てない。かぶりの定義等は段落にする。
-      const definition = text.match(/※[\s\S]+/u)?.[0];
-      if (definition) blocks.push(escape(definition));
-    }
+    const figureNotes = unique(figures.flatMap(figureColumnNotes));
+    const codeNotes = unique(roles.flatMap((role, c) => role === 'code' ? group.rows.map(({ row }) => splitCode(row[c])[1]) : []));
+    if (codeNotes.length) blocks.push('**摘要**', ...codeNotes.map(escape));
+    if (figureNotes.length) blocks.push('**測定箇所**', ...figureNotes.map(escape));
     // 図ラベルの代わりの原本リンクは表ごとに出さない（同じ PDF への繰り返しになる。2026-11-15 運営者判断）。
     // 原本へはページ末の出典表示（StandardsAttribution）の「原本PDF（p.N〜M）」1 か所から開く。
   }
@@ -247,7 +276,7 @@ export function projectGroupedChapter(markdown, records, { sourceUrl }) {
           result.coverage.push(...rendered.coverage.map((cell) => ({ part: index, ...cell })));
         } else if (part.kind === 'verbatim') blocks.push(key === '39a76733f2e3e2fa'
           ? 'd＝D÷(n－1)' : `測定箇所・計算式の図：原本 p.${pages}`);
-        else if (part.text !== unit) blocks.push(escape(part.text));
+        else if (part.text !== unit && part.text !== '（次頁に続く）') blocks.push(escape(part.text));
       }
     }
     if (!result.ok) previous.length = 0;

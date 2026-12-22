@@ -87,3 +87,31 @@ export function scriptsWithoutHeader({ scripts, readFile }) {
   }
   return { checked, missing };
 }
+
+/**
+ * 「いまどうなっているか」の問い → 答えるコマンド（`npm run cmd -- --state`）。grep や即席の調べで状態を答えて誤る例が続いたので、
+ * 問いから 1 つに決まる入口を置く（DN-1353）。語の検索は「状態」だけで 90 件以上当たり、入口にならない。
+ * login: 実機（ログイン済みのブラウザ）を開くもの。それ以外は記録・公開情報だけで答える。
+ */
+export const STATE_COMMANDS = [
+  { ask: 'ログインしているか・資格情報があるか', run: 'auth:status -- --all' },
+  { ask: '指標は今計測できているか', run: 'metric-status' },
+  { ask: '売上の記録は新しいか（note・ココナラ）', run: 'check-sales-freshness' },
+  { ask: 'KDP の売上の記録は新しいか', run: 'check-kdp-report-freshness' },
+  { ask: '土曜の収集は動いたか', run: 'check-weekly-collect:alive' },
+  { ask: 'note の記事は公開中か', run: 'verify-note-status' },
+  { ask: 'note の公開中の本文は原稿どおりか', run: 'check-note-sync' },
+  { ask: 'note の記事に PDF は付いているか', run: 'check-note-attachments:live' },
+  { ask: 'ココナラの出品は正本どおりか', run: 'check-coconala-live' },
+  { ask: 'ココナラの受注はどうなっているか', run: 'coconala-orders', login: true },
+  { ask: '動画は公開・予約されているか', run: 'verify-video-publication' },
+  { ask: 'Instagram は投稿済みか', run: 'ig-status' },
+  { ask: 'X の予約は入っているか', run: 'x-sync-status' },
+  { ask: 'アフィリエイトは提携中か', run: 'affiliate:status', login: true },
+  { ask: '書籍は画像化・文字起こし済みか', run: 'reference-book-status' },
+  { ask: '資格の日程・統計は照合済みか', run: 'exam-ssot-status' },
+  { ask: '画像・PDF の実体はどこかにあるか', run: 'check-asset-storage' },
+  { ask: 'カードは着手中か・待ちか', run: 'backlog -- status' },
+  { ask: 'CI は続けて落ちていないか', run: 'ci:stats' },
+  { ask: 'ディスクと worktree は片付いているか', run: 'check-disk-hygiene' },
+];

@@ -2,7 +2,8 @@
 // 起動するファイルの取り出し・冒頭コメントの読み方・検索の並びを固定する。
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { headerComment, scriptFile, scriptsWithoutHeader, searchCommands } from '../scripts/lib/cmd-help.mjs';
+import { readFileSync } from 'node:fs';
+import { STATE_COMMANDS, headerComment, scriptFile, scriptsWithoutHeader, searchCommands } from '../scripts/lib/cmd-help.mjs';
 import { compareHeaderBaseline, NO_HEADER_BASELINE } from '../scripts/checks/check-command-guidance.mjs';
 
 test('冒頭コメントの基準: 基準に無いファイルの欠けは止め、冒頭コメントが付いたファイルは基準から消させる', () => {
@@ -80,4 +81,11 @@ test('scriptsWithoutHeader: 起動するファイルのうち冒頭コメント�
   // type-check（ファイルを起動しない）と gone（ファイルが無い）は数えない
   assert.equal(r.checked, 3);
   assert.deepEqual(r.missing, [{ name: 'no-header', file: 'scripts/no-header.mjs' }]);
+});
+
+test('STATE_COMMANDS: 案内するコマンドはすべて package.json にあり、問いも重ならない', () => {
+  const { scripts } = JSON.parse(readFileSync('package.json', 'utf8'));
+  assert.ok(STATE_COMMANDS.length >= 15);
+  for (const s of STATE_COMMANDS) assert.ok(scripts[s.run.split(' ')[0]], s.run);
+  assert.equal(new Set(STATE_COMMANDS.map((s) => s.ask)).size, STATE_COMMANDS.length);
 });
