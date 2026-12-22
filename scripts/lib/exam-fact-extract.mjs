@@ -214,6 +214,13 @@ const DATE =
 
 const EXCLUDE_CTX = /確認|公表|訂正|改正|施行|提携|着工|更新|時点|取得|調査|締結|公告|掲載|公開|予約/;
 
+/** 文の先頭〜日付の間で最後に明記された「令和N年度」「YYYY年度」。無ければ null */
+function explicitFiscalYear(prefix) {
+  const m = [...prefix.matchAll(/令和\s*(\d+|元)\s*年度|(20\d\d)\s*年度/g)].at(-1);
+  return m ? (m[1] ? reiwaToYear(m[1]) : Number(m[2])) : null;
+}
+const fiscalYearOf = (date) => Number(date.slice(0, 4)) - (Number(date.slice(5, 7)) < 4 ? 1 : 0);
+
 function eventStage(id) {
   const m = /^(first|second|written|oral)/.exec(id);
   return m ? m[1] : null;
@@ -270,6 +277,7 @@ export function checkExamDates({ text, dir, calendar }) {
       res.picked++;
       if (year == null) { skip('年が読み取れない'); continue; }
       if (EXCLUDE_CTX.test(win)) { skip('確認日・公表・改正などの日付'); continue; }
+      if (/採用試験/.test(u.text) && !dir.startsWith('civil-service')) { skip('採用試験の日付'); continue; }
       let cands = narrowByAlias(win, cands0);
       if (cands === null || cands.length === 0) { skip('別の資格の日付'); continue; }
       if (cands.length > 1) {
@@ -302,7 +310,9 @@ export function checkExamDates({ text, dir, calendar }) {
           found.push({ id, eid, date: ev.date });
         }
       }
-      const sameYear = found.filter((f) => f.date.startsWith(`${year}-`));
+      // 「令和8年度の合格発表は令和9年3月3日」のように年度を明記した日付は、正本が次の年度へ進んだあとの同じ年の別の日と比べない
+      const fiscal = explicitFiscalYear(before);
+      const sameYear = found.filter((f) => f.date.startsWith(`${year}-`) && (fiscal == null || fiscalYearOf(f.date) === fiscal));
       if (sameYear.length === 0) { skip('正本にない年・段階'); continue; }
       // 段階が読めない試験・合格発表は、同じ年に複数ありうるので一致する日があれば可とする。
       // ただし段階なしで 2 件以上ある exam 種別は曖昧

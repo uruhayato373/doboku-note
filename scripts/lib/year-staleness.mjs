@@ -7,14 +7,32 @@ export function reiwaYearOf(gregorianYear) {
 }
 
 // exam-calendar.json の exams[*].year（当年度・西暦）の最大値を当年度として使う。
-// 複数試験の年度が食い違っている場合は最大値を採用し、古い方は次の年度切替漏れとして
-// 別途 exam-calendar 側の検査（check-exam-calendar）に任せる。
+// 正規表現が拾う範囲の上限に使う。記事ごとの判定は currentYearForCategory（資格ごとの年度）で行う。
 export function currentFiscalYearFrom(examCalendar) {
   const years = Object.values(examCalendar.exams || {})
     .map((e) => e.year)
     .filter((y) => Number.isInteger(y));
   if (years.length === 0) throw new Error('exam-calendar.json に exams[*].year が無い');
   return Math.max(...years);
+}
+
+/**
+ * 記事の置き場（content/site/<資格>）ごとの当年度。資格の日程は別々の時期に次の年度へ進むので、全体の最大値を使うと、
+ * 測量士だけ令和9年度へ進んだ時点で、まだ令和8年度の資格の記事まで古いと数える（2026-12-22 に 92 件の誤検知）。
+ * 級ごとに日程を持つ資格（pavement-1・pavement-2 など）は、遅いほうに合わせる。試験を持たない置き場（法令・実務）は null（対象外）。
+ */
+export function currentYearForCategory(examCalendar, category) {
+  const years = Object.entries(examCalendar.exams || {})
+    .filter(([key, e]) => (key === category || key.replace(/-[12]$/, '') === category) && Number.isInteger(e.year))
+    .map(([, e]) => e.year);
+  return years.length ? Math.min(...years) : null;
+}
+
+// 年度の直後・直前がこの形なら、日付か、その年の事実（統計・公表問題・改正・範囲の端）を述べている。当年度の案内ではない。
+const FACT_AFTER = /^[0-9]+月|^(?:度)?(?:の|に)?(?:合格率|受験者|受検者|公表|過去問|問題|設問|出た|改正|版|再試験)|^(?:の)?[0-9.]+[%％]|^(?:〜|～|から|まで|と|・|[0-9.]+[%％])/u;
+const FACT_BEFORE = /(?:〜|～|から|元年度?と|と|・)$/u;
+export function isHistoricalFact(value, index, length) {
+  return FACT_AFTER.test(value.slice(index + length)) || FACT_BEFORE.test(value.slice(0, index));
 }
 
 // 「前年度以前」の年度表現にマッチする正規表現を組み立てる。
