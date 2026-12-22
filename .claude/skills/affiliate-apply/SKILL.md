@@ -2,9 +2,9 @@
 name: affiliate-apply
 category: ads
 description: >
-  もしも / afb で提携申請を実行する（dry-run 既定・--commit は毎回ユーザーの明示許可）。A8 は /scout-asp の担当。Use when user says "提携申請", "アフィリを申請", "もしもで申請", "affiliate-apply".
+  もしもで提携申請を実行する（dry-run 既定・--commit は毎回ユーザーの明示許可）。A8 は /scout-asp の担当。Use when user says "提携申請", "アフィリを申請", "もしもで申請", "affiliate-apply".
 disable-model-invocation: true
-argument-hint: "--asp <moshimo|afb> --id <id[,id]> [--commit]"
+argument-hint: "--asp moshimo --id <id[,id]> [--commit]"
 domain: affiliate
 ---
 
@@ -18,7 +18,7 @@ domain: affiliate
 
 | 安全弁 | 何を防ぐか |
 |---|---|
-| サイト帰属 assert（例外で停止） | **既定の stats47 側で提携してしまう**。3 ASP 共通の罠 |
+| サイト帰属 assert（例外で停止） | **既定の stats47 側で提携してしまう**。2 ASP 共通の罠 |
 | 申請フォームの site select を read-back | URL に `shop_site_id` を付けるだけでは足りない（もしも） |
 | ラベル exact 一致 ＋「一括」除外 | **「一括提携申請へ」を押して画面上の全案件を一度に申請**する |
 | 候補が複数ヒットしたら中止 | どのボタンを押したか曖昧なまま進む |

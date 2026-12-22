@@ -2,9 +2,9 @@
 name: affiliate-status
 category: ads
 description: >
-  A8 / もしも / afb の提携状態をカタログと最終照合日から読み取り専用で報告する（取得できなかった ASP は「提携なし」でなく unknown）。Use when user says "アフィリ提携状況", "提携状態を確認", "affiliate-status".
+  A8 / もしもの提携状態をカタログと最終照合日から読み取り専用で報告する（取得できなかった ASP は「提携なし」でなく unknown）。Use when user says "アフィリ提携状況", "提携状態を確認", "affiliate-status".
 disable-model-invocation: true
-argument-hint: "[--asp a8|moshimo|afb]"
+argument-hint: "[--asp a8|moshimo]"
 domain: affiliate
 ---
 
@@ -24,7 +24,7 @@ domain: affiliate
 
 ```bash
 npm run affiliate:status                 # 実機と突合して報告のみ
-npm run affiliate:status -- --asp moshimo  # 1 ASP だけ（afb は毎回ログインが要るので分けたいとき）
+npm run affiliate:status -- --asp moshimo  # 1 ASP だけ
 npm run affiliate:status -- --write      # 実機の値でカタログを更新
 ```
 
@@ -32,10 +32,9 @@ npm run affiliate:status -- --write      # 実機の値でカタログを更新
 
 ## 前提（運営者が実機照合するとき）
 
-- 運営者の Mac のログイン済みプロファイルが要る。CI では動かない。切れていたら `npm run auth:login -- --service a8|moshimo|afb`
+- 運営者の Mac のログイン済みプロファイルが要る。CI では動かない。切れていたら `npm run auth:login -- --service a8|moshimo`
 - **ログインは人間**。スクリプトは待つだけで認証情報を扱わない
-- **afb はセッションを別プロセスに持ち越せない**ため毎回ログインが要る。かつ headless 不可・
-  1 ページ 1〜1.5 分かかることがある（`timeoutMs` 90 秒）
+- afb は 2026-12-20 に撤退した（DN-1511）。照合もログインも頼まない
 
 ## 手順（実機照合の結果を受けたとき）
 
@@ -50,7 +49,7 @@ npm run affiliate:status -- --write      # 実機の値でカタログを更新
 
 ```
 取得できなかった ASP（判定不能・「提携なし」ではない）:
-  - afb: サイト帰属 NG: サイト ID 不一致: 期待 984453 / 実際 959426
+  - moshimo: サイト帰属 NG: サイト ID 不一致: 期待 <doboku-note の ID> / 実際 <stats47 の ID>
 ドリフト 1 件:
   - kensetsu-career-plus / moshimo: カタログ "applying" ↔ 実機 "approved"（id=5665）
 ```

@@ -2,9 +2,9 @@
 name: affiliate-status
 category: ads
 description: >
-  A8 / もしも / afb の提携状態をカタログと最終照合日から読み取り専用で報告する（取得できなかった ASP は「提携なし」でなく unknown）。Use when user says "アフィリ提携状況", "提携状態を確認", "affiliate-status".
+  A8 / もしもの提携状態をカタログと最終照合日から読み取り専用で報告する（取得できなかった ASP は「提携なし」でなく unknown）。Use when user says "アフィリ提携状況", "提携状態を確認", "affiliate-status".
 disable-model-invocation: true
-argument-hint: "[--asp a8|moshimo|afb]"
+argument-hint: "[--asp a8|moshimo]"
 domain: affiliate
 ---
 

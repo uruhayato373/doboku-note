@@ -2,9 +2,9 @@
 name: affiliate-apply
 category: ads
 description: >
-  もしも / afb で提携申請を実行する（dry-run 既定・--commit は毎回ユーザーの明示許可）。A8 は /scout-asp の担当。Use when user says "提携申請", "アフィリを申請", "もしもで申請", "affiliate-apply".
+  もしもで提携申請を実行する（dry-run 既定・--commit は毎回ユーザーの明示許可）。A8 は /scout-asp の担当。Use when user says "提携申請", "アフィリを申請", "もしもで申請", "affiliate-apply".
 disable-model-invocation: true
-argument-hint: "--asp <moshimo|afb> --id <id[,id]> [--commit]"
+argument-hint: "--asp moshimo --id <id[,id]> [--commit]"
 domain: affiliate
 ---
 

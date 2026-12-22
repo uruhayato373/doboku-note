@@ -38,10 +38,8 @@ PC ごとに独立保持し、Windows と Mac の間でコピー・Git・OneDriv
 | `google` | `playwright-google-profile` | profile | GSC/GA4 の対象プロパティ | gsc |
 | `a8` | `playwright-a8-profile` | profile-plus-state | メディア ID `a25050375786` | auth・a8 |
 | `moshimo` | `playwright-moshimo-profile` | profile-plus-state | `config/affiliate-asp.json` | auth・moshimo（2026-11-14〜） |
-| `afb` | `playwright-afb-profile` | same-process | ASP site guard | なし（同上） |
 
-A8 は揮発性 Cookie のため `states/playwright-a8-state.json` の再注入を併用する。afb は保存 state を
-別プロセスで再利用できない場合があるため、ログインから操作まで同一プロセスで完結させる。
+A8 は揮発性 Cookie のため `states/playwright-a8-state.json` の再注入を併用する。
 A8 のヘッダーに表示される代表サイト名はサイト切替ではない。口座をメディア ID で assert し、
 doboku-note への帰属はレポート単位で分ける。
 
@@ -205,7 +203,7 @@ Mac を替えたら `npm run auth:setup` で不足を一覧にし、表示され
 
 ## 資格情報の正本（2026-10-01）
 
-ログインが必要な全サービス（note・ココナラ・KDP・X・Instagram・Google・A8・もしも・afb）の ID/PW は、各 PC の OS 資格情報ストア（Mac キーチェーン / Windows 資格情報マネージャー）に `doboku-note-auth-<service>` で登録する。方針の正本は `.claude/config/playwright-auth-profiles.json` の `services.<id>.credential`（`autoLogin`＝切れたら自動で入り直すか・`policyNote`＝理由）と `credentialPolicy`（登録コマンド・定期実行）。X・Instagram・Google は `autoLogin: false`（凍結・2 段階認証）で、資格情報は人がログインするときのために保管する。afb は state を別プロセスへ持ち出せないので、`asp-browser.mjs` の `openAsp` が同じプロセスで資格情報を使って 1 回だけログインする（`AUTO_LOGIN.afb.inProcessOnly`）。A8・もしも・afb は stats47 と同じ口座なので、`doboku-note-auth-<service>` が無ければ stats47 の `stats47-measurement-<service>`（`sharedStoreItem`）で入る（`keychainServiceNames`。2026-10-30 に `openAsp` と afb もこの順に揃えた）。ログイン ID の正本も各 PC の資格情報ストア（このリポジトリは公開なので ID を書かない）。状態は管理画面の 管理 ＞ ログインと資格情報（`/ops/auth`）で見る（開いた PC の登録だけが見える。ID だけを読んで表示し、パスワードは取り出さない＝`credential-store.mjs` の `storedAccounts`）。
+ログインが必要な全サービス（note・ココナラ・KDP・X・Instagram・Google・A8・もしも）の ID/PW は、各 PC の OS 資格情報ストア（Mac キーチェーン / Windows 資格情報マネージャー）に `doboku-note-auth-<service>` で登録する。方針の正本は `.claude/config/playwright-auth-profiles.json` の `services.<id>.credential`（`autoLogin`＝切れたら自動で入り直すか・`policyNote`＝理由）と `credentialPolicy`（登録コマンド・定期実行）。X・Instagram・Google は `autoLogin: false`（凍結・2 段階認証）で、資格情報は人がログインするときのために保管する。A8・もしもは stats47 と同じ口座なので、`doboku-note-auth-<service>` が無ければ stats47 の `stats47-measurement-<service>`（`sharedStoreItem`）で入る（`keychainServiceNames`。2026-10-30 に `openAsp` と afb もこの順に揃えた）。ログイン ID の正本も各 PC の資格情報ストア（このリポジトリは公開なので ID を書かない）。状態は管理画面の 管理 ＞ ログインと資格情報（`/ops/auth`）で見る（開いた PC の登録だけが見える。ID だけを読んで表示し、パスワードは取り出さない＝`credential-store.mjs` の `storedAccounts`）。
 
 > [!note]
 > 2026-10-24（DN-0817）まで、全サービスの ID/PW を GitHub Secrets（`DOBOKU_AUTH_*`）にも保管し、CI が age 暗号化した storageState を private R2 から復元して収集・投稿していた。ココナラは 403、KDP・X・Instagram は端末変更やボット確認で失効し、毎週どこかが壊れたため廃止した。Secrets と private R2 の `auth-state/` は運営者が削除する。
@@ -246,7 +244,7 @@ note は購入者一覧・売上管理を開くと端末ごとにパスワード
 | 収集用のプロファイル（`npm run auth:login` の窓・`~/Library/Application Support/doboku-note/playwright-auth/`） | 土曜の収集と note・KDP・ココナラ・ASP・GSC のスクリプト | `auth:login` で入る |
 | 普段の Chrome | 自動の作業には効かない | - |
 
-キーチェーンの自動の入り直し（`scripts/lib/credential-store.mjs`・`npm run auth:refresh`）が効くのは収集用のプロファイルだけ。登録済みは note・coconala・kdp（2026-12-01）。A8・もしも・afb は stats47 と共用の項目（`stats47-measurement-a8`・`-moshimo`・`-afb`。`keychainServiceNames` が読む）で登録済みで、自動で入り直せる（土曜の収集の auth の段は 2026-11-30 に a8・moshimo を含む 5 件とも自動で入り直せた）。KDP は `doboku-note-auth-kdp` が登録済みだが（指紋の 2 段階認証・機械では通さないと運営者が決定）2 段階認証で止まり、Google（2 段階認証・bot 判定）は自動にしない。この 2 つは、切れたときに `auth:login` で手で入る。X・Instagram は収集用では使わない（X は内蔵ブラウザ）。
+キーチェーンの自動の入り直し（`scripts/lib/credential-store.mjs`・`npm run auth:refresh`）が効くのは収集用のプロファイルだけ。登録済みは note・coconala・kdp（2026-12-01）。A8・もしもは stats47 と共用の項目（`stats47-measurement-a8`・`-moshimo`。`keychainServiceNames` が読む）で登録済みで、自動で入り直せる（土曜の収集の auth の段は 2026-11-30 に a8・moshimo を含む 5 件とも自動で入り直せた）。KDP は `doboku-note-auth-kdp` が登録済みだが（指紋の 2 段階認証・機械では通さないと運営者が決定）2 段階認証で止まり、Google（2 段階認証・bot 判定）は自動にしない。この 2 つは、切れたときに `auth:login` で手で入る。X・Instagram は収集用では使わない（X は内蔵ブラウザ）。
 
 ## セッションが収集の記録を読む（2026-10-24）
 
