@@ -9,14 +9,24 @@
 - 外部公開・課金・削除・deploy は TODO UI から実行しない。UI のアクションは、作業依頼の文のコピー（副作用なし）と、手元の台帳への限定した状態の変更（担当の登録と解除・保留・再開・優先度/期日/時期・観測）だけ。保存はこの Mac から開き、保存を有効にして起動したときに限り、CLI と同じ `transact` を通す。完了・統合・見送り・起票と git の commit・push は UI から行わない（条件と検査 → [tools/admin-app/README.md](../../../tools/admin-app/README.md)「バックログの状態を画面から変える」）
 - 承認待ち・条件待ちを解くには、その案件自身の根拠が要る。再開条件に書いた別の案件が終わったことだけでは解かない（管理画面は「前提が終了した待ち」として候補に出すだけで、状態は変えない）
 
+## 3 区分（今やる・運営者待ち・日付待ち）
+台帳は 1 つのまま、見るときは 3 つに分ける。判定は `scripts/lib/backlog-lanes.mjs` だけが持ち、管理画面 `/todo` のタブと `status` が同じ結果を出す。区分のタグは足さない。
+
+- **今やる**: 進行中、着手できるもの、確認日が来た観測待ち。未完了の枚数として見るのはここ
+- **運営者待ち**: 判断待ち（🟣）と、承認・ログイン・外部作業の待ち。同じ画面で済むものはまとめて頼む
+- **日付待ち**: 確認日が先の観測待ちと、開始月が先のもの。日付が来れば台帳を書き換えなくても上の 2 つへ移る。日付のないものは「日付なし」と出るので、確認日を付けるか見送りを諮る
+
 ## plan が必要な条件（どれか1つ）
 複数フェーズ／外部書込み／破壊的操作／収益影響／複数の受入ゲート。単純な1ファイル修正は plan 不要。
 frontmatter は taskId / type: implementation-plan / createdAt / deleteOnComplete: true の4キーのみ（状態・進捗を書かない）。
 命名は DN-####-slug（dir型=00-master.md 持ち、無ければ 00-*.md で代用／file型=単一.md）。発見の唯一の実装は scripts/lib/plan-units.mjs。
 
 ## 起票（作業中に見つけたもの）
-- その場で直さない不具合・改善・未確認は、同じセッションで `npm run backlog -- file … --commit` で起票し、報告にカード番号を書く（CLAUDE.md §12）。採番・差し込み・検査・origin/develop への push を 1 コマンドで行い、作業ツリーとブランチに触れない（2026-10-07: 共有 checkout で commit したカードが別セッションのブランチへ載った）
-- 最後の報告に未確認・未対応・別途などがあるのに DN-#### が無いと、Stop フック `check-capture` が 1 セッションに 1 回だけ止めて起票を促す。要らないときは「起票不要: 理由」を書く
+- 順番は、その場で直す・確かめる → 関連する未完了カードへ `observe` で足す → 残る不具合と期日ものだけを `npm run backlog -- file … --commit` で起票する（CLAUDE.md §12・基準は [todo-standards.md](todo-standards.md) §1-3）。報告にはカード番号を書く
+- 規約の外の起票と、題名が似た未完了カードがある起票は `file` が止める。運営者の指示なら `--exception "理由"`、別の作業なら `--not-duplicate "理由"` を付ける。例外の理由は本文に残り、手書きで足したカードも `check-backlog-schema` が同じ規則で止める
+- 実装が済んで数字を待つだけなら、カードを残さず `done --effect-due YYYY-MM-DD` で閉じる。判定日になると `status` と `daily` に出る
+- `file` は採番・差し込み・検査・origin/develop への push を 1 コマンドで行い、作業ツリーとブランチに触れない（2026-10-07: 共有 checkout で commit したカードが別セッションのブランチへ載った）
+- 最後の報告に未確認・未対応・別途などがあるのに DN-#### が無いと、Stop フック `check-capture` が 1 セッションに 1 回だけ止めて、直す・足す・起票するの順で処置を促す。要らないときは「起票不要: 理由」を書く
 
 ## 週間計画と日次監視
 
@@ -29,7 +39,7 @@ Claude・Codexともに最新の develop を確認し、`npm run backlog -- stat
 ## 毎日の実行
 
 - 入口は `npm run backlog -- daily`（読み取りだけ・判定は `scripts/lib/backlog-daily.mjs`）。緊急不具合 → 期限7日以内・超過 → 確認日が来た待ち → 期限の来た効果判定 → 通常、の順に並べ、上から2件を担当・確認先・次の行動・停止条件つきで出す。回すのは予定タスク doboku-daily の段5（`scripts/scheduled/tasks/doboku-daily.md`）。手元でも同じコマンドで回せる。
-- 選ばないもの: 承認とログインの待ち、確認日が先の待ち、着手月が先の件、別の作業ツリーで担当中の件、同じ日に記録した件。承認とログインの待ちで確認日が来た件、運営者の判断が要る実験は別の欄に出る。
+- 選ばないもの: 承認・ログイン・外部作業の待ち、確認日が先の待ち、着手月が先の件、別の作業ツリーで担当中の件、同じ日に記録した件。それらの待ちで確認日が来た件、運営者の判断が要る実験は別の欄に出る。
 - 待ちには確認日を必ず付ける（`--resume "条件（確認 YYYY-MM-DD）"`）。日付がないと「確認日のない待ち」に出るだけで、自動では見直されない。確認して満たされていなければ、observe だけで済ませず wait で日付を付け直す（直さない件は3日間枠から外れ、その後また出る）。
 - 終了コード0は選定の成立（対象なしを含む）、2は台帳が読めず選定が成り立たない。検査（`check-weekly-execution`・`ops-audit.yml`）は読み取りだけのまま変えない。
 
@@ -87,5 +97,5 @@ UI はコピーまで（実行はしない）。
 - UI・CLI・Agent は同じ parser（backlog-lib.mjs）と状態導出（todo.ts deriveStatus）・plan 発見（plan-units.mjs）を使い、同じルールを再実装しない
 
 ## 実装の所在
-scripts/todo-{add,claim,release,complete}.mjs／scripts/lib/git-direct-commit.mjs／scripts/reports/report-defect-learning.mjs／scripts/lib/agent-hooks.mjs（check-capture）／scripts/lib/todo-lifecycle.mjs／scripts/lib/plan-units.mjs／
+scripts/todo-{add,claim,release,complete}.mjs／scripts/lib/git-direct-commit.mjs／scripts/reports/report-defect-learning.mjs／scripts/lib/backlog-intake.mjs（起票の入口）／scripts/lib/agent-hooks.mjs（check-capture）／scripts/lib/todo-lifecycle.mjs／scripts/lib/plan-units.mjs／
 scripts/checks/check-task-plan-links.mjs／scripts/checks/check-dispatch-log.mjs／tools/admin-app/src/lib/todo.ts

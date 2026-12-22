@@ -16,6 +16,7 @@
  *      いつやるかの正本は [時期:] だけで、見出しは重要度（2026-09-26〜）
  *   4. カテゴリが CANONICAL_CATEGORIES ∪ baseline の語彙内
  *   5. [検証:cmd] が package.json の scripts に実在する
+ *   5b. 起票の入口: INTAKE_FROM 以降のカードは不具合か期日ものだけ（例外は本文に理由・lib/backlog-intake.mjs）
  *   6. 生 `### ` 行数 == カード数 + orphan 数（パーサ退行・フェンス事故の検知）
  *   7. tools/admin-app/src/lib/todo.ts が backlog-lib を import し、自前のタグ分解を持たない
  *
@@ -37,6 +38,7 @@
  * npm run check-backlog-schema — backlog タグ行の語彙・[検証:]の実在・ID(DN-####)必須/重複・完了 prose の混入（pre-commit --staged ＋ quality:audit）
  */
 import { invalidEstimate } from '../lib/backlog-priority.mjs';
+import { INTAKE_FROM, intakeProblem } from '../lib/backlog-intake.mjs';
 import { readFileSync, existsSync, readdirSync, writeSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -138,6 +140,9 @@ export function validateCards(cards, orphans, opts) {
         v.push({ rule: 'category', at: at(c), msg: `カテゴリ「${cat}」は語彙外（正典: ${CANONICAL_CATEGORIES.join(' / ')}）` });
       }
     }
+    // 起票した後に観測待ちへ移すのは正しい操作なので、待ちは起票のとき（todo-add）だけ見る
+    const intake = c.filed >= INTAKE_FROM && intakeProblem({ ...c, wait: null });
+    if (intake) v.push({ rule: 'intake', at: at(c), msg: `${c.id ?? c.title}: ${intake}` });
     if (c.verify && !npmScripts.has(c.verify)) {
       v.push({ rule: 'verify', at: at(c), msg: `[検証:${c.verify}] は origin/develop の package.json に無い＝sweep が「検証したつもり」になる（script を足す PR を先にマージするか、マージ後にカードへ書く。fetch 済みか（git fetch origin develop）も確かめる）` });
     } else if (c.verify && UNFIT_VERIFY.has(c.verify)) {

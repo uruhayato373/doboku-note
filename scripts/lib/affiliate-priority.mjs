@@ -73,6 +73,7 @@ export function articleCard(p, today, period) {
     tier: 'mid', category: '収益化', domain: 'アフィリエイト', kind: '改善', when: today.slice(0, 7),
     body: [p.estimate, '', marker + ' ' + today + ' ' + p.path,
       '起点は管理画面「ページ別の広告」の' + period.startDate + '〜' + period.endDate + '。' + p.action + '。',
-      '完了条件は掲載の要否と根拠を残すこと。進行中の実験を変えず、変更時は前後28日の表示・クリック率・帰属できる成果を照合する。'].join('\n'),
+      '完了条件は掲載の要否と根拠を残すこと。進行中の実験を変えず、変更時は前後28日の表示・クリック率・帰属できる成果を照合する。',
+      '起票の例外: 転職広告の記事別点検（2026-12-18 運営者指定・todo-standards.md §1-3）'].join('\n'),
   };
 }

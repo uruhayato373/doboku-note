@@ -6,7 +6,8 @@
  */
 import { CLOSED_OUTCOMES, parseBacklog, parseWhen, pickTasks } from './backlog-lib.mjs';
 import { priorityFor } from './backlog-priority.mjs';
-import { checkDate, dailyPlan } from './backlog-daily.mjs';
+import { dailyPlan } from './backlog-daily.mjs';
+import { checkDate, laneOf, scheduleDate } from './backlog-lanes.mjs';
 import { backlogStatus } from './backlog-status.mjs';
 import { recentSales } from './backlog-sales.mjs';
 
@@ -26,14 +27,14 @@ function unrankedReason(card, month) {
 
 /**
  * 全カードの着手順。position は着手できるカードだけに 1 から付く（進行枠が満杯でも順位は出す）。
- * @returns {Array<{id,title,position:number|null,unranked:string|null,priority,check:string|null}>}
+ * @returns {Array<{id,title,lane:'now'|'operator'|'scheduled',date:string|null,position:number|null,unranked:string|null,priority,check:string|null}>}
  */
 export function rankAll(cards, { today, sold }) {
   const month = today.slice(0, 7);
   const run = pickTasks(cards.filter(c => !c.wip), { today, sold, month, limit: cards.length }).run;
   const position = new Map(run.map((c, i) => [c.id, i + 1]));
   return cards.map(card => ({
-    id: card.id, title: card.title,
+    id: card.id, title: card.title, lane: laneOf(card, today), date: scheduleDate(card, today),
     position: position.get(card.id) ?? null,
     unranked: position.has(card.id) ? null : unrankedReason(card, month) ?? '分類できない（台帳の検査を確認）',
     priority: priorityFor(card, { today, sold }),

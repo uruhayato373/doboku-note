@@ -4,7 +4,8 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { checkDate, dailyPlan } from '../scripts/lib/backlog-daily.mjs';
+import { dailyPlan } from '../scripts/lib/backlog-daily.mjs';
+import { checkDate } from '../scripts/lib/backlog-lanes.mjs';
 import { otherOwners } from '../scripts/lib/backlog-transaction.mjs';
 import { CLAIMS_PATH } from '../scripts/lib/todo-lifecycle.mjs';
 
@@ -33,12 +34,12 @@ test('期限は当日から7日先までと超過を含み、8日先は通常に
   assert.deepEqual(['2026-12-30', TODAY, '2027-01-07', '2027-01-08'].map(due), ['期限', '期限', '期限', '通常']);
 });
 
-test('確認日の前と、承認・ログイン待ちは実行枠に入れない', () => {
+test('確認日の前と、承認・ログイン・外部作業の待ちは実行枠に入れない', () => {
   const wait = (n, kind, date) => card(n, ` [時期:2026-12] [待ち:${kind}] [再開:条件（確認 ${date}）]`);
   const p = plan([wait(1, '観測', '2027-01-01'), wait(2, '承認', TODAY), wait(3, 'ログイン', TODAY), wait(4, '外部作業', TODAY),
     card(5, ' [時期:2026-12] [待ち:観測] [再開:いつか]')]);
-  assert.deepEqual(all(p), ['DN-0004']);
-  assert.deepEqual(ids(p.operator), ['DN-0002', 'DN-0003']);
+  assert.deepEqual(all(p), []);
+  assert.deepEqual(ids(p.operator), ['DN-0002', 'DN-0003', 'DN-0004']);
   assert.deepEqual(ids(p.nextChecks), ['DN-0001']);
   assert.deepEqual(ids(p.undated), ['DN-0005']);
 });

@@ -96,7 +96,12 @@ test('照合済みの動画は fileDetails が返らなくなっても進め、�
   assert.equal(processedEarlier(v, ok), true);
   assert.equal(processingState(v).fileDetails, false);
   assert.equal(processedEarlier(v, { media: item.media }), false);
-  assert.equal(processedEarlier({ ...v, fileDetails: {} }, ok), false);
+  const partial = { ...v, processingDetails: { ...v.processingDetails, fileDetailsAvailability: 'inProgress' }, fileDetails: { fileSize: String(item.media.bytes) } };
+  assert.equal(assertProcessed(partial, item), false);
+  assert.equal(processedEarlier(partial, ok), true, 'fileSize だけが返る動画は、投稿時に照合済みなら予約へ進む');
+  assert.equal(processedEarlier(partial, { media: item.media }), false, '照合の記録が無ければ待つ');
+  assert.equal(processedEarlier({ ...partial, fileDetails: { fileSize: '1' } }, ok), false, 'バイト数が違えば通さない');
+  assert.equal(processedEarlier({ ...partial, fileDetails: { ...partial.fileDetails, videoStreams: [{}] } }, ok), false, '映像の情報があれば通常の照合に任せる');
   assert.equal(processedEarlier({ ...v, processingDetails: { processingStatus: 'processing' } }, ok), false);
   assert.equal(processedEarlier({ ...v, contentDetails: { duration: 'PT5M' } }, ok), false);
 });

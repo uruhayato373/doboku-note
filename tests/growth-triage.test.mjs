@@ -10,7 +10,7 @@ const seo = { id: 'OPP-aaaaaaaaaa', category: 'seo', type: 'seo-high-impr-low-ct
 const rev = { id: 'OPP-bbbbbbbbbb', category: 'revenue', type: 'revenue-placement-ctr', title: '配置 sidebar の CTR 0%', key: { placement: 'sidebar' }, expectedWeeklyGain: { value: 7.2, unit: 'ctaClicks' }, suggest: ['experiment', 'backlog'] };
 const exp = { id: 'OPP-cccccccccc', category: 'experiment', type: 'experiment-due', title: 'EXP-007: 期限超過', key: { experiment: 'EXP-007', reasons: 'MEASURE_DUE' }, suggest: ['verdict', 'defer'] };
 const ctx = { items: [seo, rev, exp], backlogIds: new Set(['DN-0185']), experimentIds: new Set(['EXP-007']) };
-const backlogCard = { action: 'backlog', tier: 'mid', category: '収益化', domain: 'サイト', period: '2026-10', kind: '改善', title: 'サイドバー CTA の見直し', doing: 'sidebar の CTA を本文中へ移す案を 1 ページで試す', done: 'sidebar の CTR が中央値の半分以上になる' };
+const backlogCard = { action: 'backlog', tier: 'mid', category: '収益化', domain: 'サイト', period: '2026-10', kind: '改善', exception: '運営者の指示で起票する', title: 'サイドバー CTA の見直し', doing: 'sidebar の CTA を本文中へ移す案を 1 ページで試す', done: 'sidebar の CTR が中央値の半分以上になる' };
 
 test('validateDecisions accepts a complete, well-formed batch', () => {
   const decisions = [
@@ -32,6 +32,13 @@ test('validateDecisions rejects unknown ids, duplicates, vocabulary and missing 
     { id: null, action: 'reject', reason: '申し送りを却下はできない' },
   ], ctx).join('\n');
   for (const re of [/ダイジェストに無い/, /category/, /2 回処分/, /reason/, /result/, /learnings/, /into/, /id の無い判断は backlog/]) assert.match(errs, re);
+});
+
+test('改善の案は例外の理由が無ければ defer へ回す（todo-standards.md §1-3）', () => {
+  const { exception, ...plain } = backlogCard;
+  assert.ok(exception);
+  assert.match(validateDecisions([{ id: null, ...plain }], ctx).join(), /defer/);
+  assert.deepEqual(validateDecisions([{ id: null, ...plain, kind: '不具合' }], ctx), []);
 });
 
 test('検索語の監視（watchword）の処分は無い。検索の取りこぼしは検索キーワード戦略のサイクルが受け持つ', () => {

@@ -16,7 +16,7 @@ title: robots.txt と AI クローラーの運用方針 — ADR
 
 Cloudflare のエッジでは、学習用の GPTBot だけが 403 で、AI 検索のエージェントは 200 で通る（2026-10-11 に User-Agent を変えて実測）。Cloudflare 側の設定は変えていない。
 
-**2026-12-17 の実測（食い違いあり）**: User-Agent を変えた取得で、`OAI-SearchBot`・`ChatGPT-User`・`Claude-SearchBot`・`Claude-User` は 200、許可しているはずの `PerplexityBot`・`Perplexity-User` は 403 になった。学習用の `GPTBot`・`ClaudeBot`・`CCBot` は 403。Cloudflare の `ai_bots_protection` と `crawler_protection` はどちらも disabled なので、止めているのは別の規則とみられる。名乗りだけを変えた取得なので、本物の Perplexity も止まっているかは Cloudflare の画面（Security の Events）で確かめないと分からない。あわせて、配信中の robots.txt の先頭には Cloudflare の管理ブロックが付いている（`is_robots_txt_managed` が true）。`User-agent: *` の Content-Signal が 2 つ並び、管理側には `ai-input` の指定が無い。AI 検索のエージェントは個別の許可が効くので、読み取りの可否は変わらない。対応は DN-1471。
+**2026-12-17 の実測（食い違いあり）**: User-Agent を変えた取得で、`OAI-SearchBot`・`ChatGPT-User`・`Claude-SearchBot`・`Claude-User` は 200、許可しているはずの `PerplexityBot`・`Perplexity-User` は 403 になった。学習用の `GPTBot`・`ClaudeBot`・`CCBot` は 403。Cloudflare の `ai_bots_protection` と `crawler_protection` はどちらも disabled なので、止めているのは別の規則とみられる。名乗りだけを変えた取得なので、本物の Perplexity も止まっているかは Cloudflare の画面（Security の Events）で確かめないと分からない。あわせて、配信中の robots.txt の先頭には Cloudflare の管理ブロックが付いている（`is_robots_txt_managed` が true）。`User-agent: *` の Content-Signal が 2 つ並び、管理側には `ai-input` の指定が無い。AI 検索のエージェントは個別の許可が効くので、読み取りの可否は変わらない。対応は DN-0756。
 
 ## 当初の状況（2026-08-28 実測・2026-10-11 時点では robots.txt はリポジトリ側で生成）
 

@@ -1,30 +1,14 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T02:40:42.147Z",
+  "checkedAt": "2026-12-22T04:13:12.162Z",
   "channel": "youtube",
-  "targets": 155,
-  "checked": 155,
+  "targets": 137,
+  "checked": 137,
   "observed": 137,
-  "advanced": [],
-  "goneMarked": [
-    "concrete-chief-engineer/shunin-chokuzen-senryaku/youtube.longform",
-    "concrete-chief-engineer/shunin-chokuzen-senryaku/youtube.short.point-step1-1",
-    "concrete-chief-engineer/shunin-chokuzen-senryaku/youtube.short.point-step2-2",
-    "concrete-chief-engineer/shunin-hinshutsu-yusen/youtube.longform",
-    "concrete-chief-engineer/shunin-hinshutsu-yusen/youtube.short.point-overview-1",
-    "concrete-chief-engineer/shunin-hinshutsu-yusen/youtube.short.point-step1-2",
-    "concrete-chief-engineer/shunin-ochiru-shouronbun/youtube.longform",
-    "concrete-chief-engineer/shunin-ochiru-shouronbun/youtube.short.point-chusho-2",
-    "concrete-chief-engineer/shunin-ochiru-shouronbun/youtube.short.point-ippan-1",
-    "concrete-chief-engineer/shunin-r8-juuten/youtube.longform",
-    "concrete-chief-engineer/shunin-r8-juuten/youtube.short.point-four-tiers-2",
-    "concrete-chief-engineer/shunin-r8-juuten/youtube.short.point-overview-1",
-    "concrete-chief-engineer/shunin-shiken-zentaizou/youtube.longform",
-    "concrete-chief-engineer/shunin-shiken-zentaizou/youtube.short.point-overview-1",
-    "concrete-chief-engineer/shunin-shiken-zentaizou/youtube.short.point-step1-2",
-    "concrete-chief-engineer/shunin-shouronbun-kousei/youtube.longform",
-    "concrete-chief-engineer/shunin-shouronbun-kousei/youtube.short.point-kanten-1",
-    "concrete-chief-engineer/shunin-shouronbun-kousei/youtube.short.point-kousei-2"
+  "advanced": [
+    "civil-construction-1/c1-keiken-hacchusha-yomu/youtube.short.point-joukyou-1",
+    "concrete-chief-engineer/shunin-theme-tachiba-erabi/youtube.short.point-tachiba-2"
   ],
+  "goneMarked": [],
   "findings": []
 }

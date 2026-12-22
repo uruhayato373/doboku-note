@@ -145,7 +145,7 @@ test('CLI: check-capture は 1 セッション 1 回だけ decision:block を返
     const out = JSON.parse(first.stdout);
     assert.equal(out.decision, 'block');
     assert.match(out.reason, /未確認/);
-    assert.match(out.reason, /todo:add/);
+    assert.match(out.reason, /backlog -- observe/);
     assert.equal(runHook('check-capture', JSON.stringify(input)).stdout, '', '2 回目は止めない');
     const fine = runHook('check-capture', JSON.stringify({ session_id: `${session}-b`, last_assistant_message: '原因は未確認（DN-0567）' }));
     assert.equal(fine.stdout, '');

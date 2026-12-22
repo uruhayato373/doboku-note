@@ -58,11 +58,13 @@ export function processingState(video) {
     fileDetails: Boolean(f), fileSize: f?.fileSize != null, video: Boolean(f?.videoStreams), audio: Boolean(f?.audioStreams) };
 }
 /**
- * 投稿時に実体（バイト数・映像・音声）を照合済みの動画で、あとから fileDetails だけが返らなくなったか。
- * 長さは contentDetails で照合し直す。fileDetails が一部でも返るときは使わず、通常の照合に任せる。
+ * 投稿時に実体（バイト数・映像・音声）を照合済みの動画で、あとから映像・音声の情報だけが返らなくなったか。
+ * 投稿から日が経つと、処理は succeeded のまま fileDetailsAvailability が inProgress に戻り、fileSize だけが返ることがある
+ * （2026-12-22・run 50973562424）。長さと、返っていればバイト数は照合し直す。映像か音声が一方でも返るときは通常の照合に任せる。
  */
 export function processedEarlier(video, { processedAt, media }) {
-  return Boolean(processedAt) && !video?.fileDetails && video?.processingDetails?.processingStatus === 'succeeded' &&
+  const f = video?.fileDetails;
+  return Boolean(processedAt) && !f?.videoStreams && !f?.audioStreams && (f?.fileSize == null || Number(f.fileSize) === media.bytes) && video?.processingDetails?.processingStatus === 'succeeded' &&
     video?.status?.uploadStatus === 'processed' && Math.abs(durationSeconds(video.contentDetails?.duration ?? 'PT0S') - media.duration) <= 1.1;
 }
 export function assertProcessed(video, item) {
