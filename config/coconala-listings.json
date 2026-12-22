@@ -997,7 +997,13 @@
       ],
       "genreFacets": [
         "256"
-      ]
+      ],
+      "checkboxGroups": {
+        "対応可能時間帯": [
+          "平日夜",
+          "土曜日"
+        ]
+      }
     },
     "coconala-pe-sokan-tensaku": {
       "category": {
