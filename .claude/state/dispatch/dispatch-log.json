@@ -21412,6 +21412,51 @@
         "ref": "旧年度の解説を1問ずつ原典と照らす一回限りの作業。以後の質は past-exam-qa が見る"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "updated",
+      "note": "必須科目I の R9 予想 6 本を先行して書くため、着手時期を 2026-12 に早める（運営者の指示 2026-12-22）",
+      "verification": null,
+      "commit": "a762e6800388",
+      "changes": {
+        "時期": "2026-12..2027-04"
+      }
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "observed",
+      "note": "必須科目I の R9 予想 6 本は 2026-12-22 に原稿が完成（採点 6 本ともゲート通過・平均 2.67〜3.00、事実照合の必須修正は反映済み）。noteStatus: draft のまま、公開の承認待ち（期限 2027-01-31）。承認後にすること: カバーと PDF を手元で作り直して公開（generate-note-covers.mjs と magazine-to-pdf.mjs・どちらも git 管理外）、BK-I のマガジンへの収録、掲載文・題名の更新、もくじへの追加。残りの原稿は売れ筋 6 科目 18 本（3/15 まで・道路と鋼コンから）と残り 5 科目 15 本（4/30 まで）。別に見つかったこと: 公開中の R8 予想は、答案 12 本のうち 8 本が段落の改行を含めると答案用紙 3 枚（24字×25行×3＝75 行）を超える（78〜88 行の見込み）。直すかは未決定",
+      "verification": null,
+      "commit": "3d7764f6e6f4"
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-22",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "claude-code",
+      "session": "vigilant-varahamihira-81c5a4",
+      "outcome": "released",
+      "note": "必須科目I の R9 予想 6 本の原稿が完成し、公開の承認待ち。残りの科目の執筆は次の担当が始められる",
+      "verification": null,
+      "commit": "3d7764f6e6f4"
     }
   ]
 }
