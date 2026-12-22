@@ -116,7 +116,6 @@
 /docs/applied-information-engineer-guide-gogo-erabikata /exam/applied-information-engineer/guide/gogo-erabikata 301
 /docs/applied-information-engineer-guide-overview /exam/applied-information-engineer/guide/overview 301
 /docs/applied-information-engineer-guide-study-plan /exam/applied-information-engineer/guide/study-plan 301
-/docs/building-construction-primary-r08-2kyu-zenki /exam/building-construction/primary/r08-2kyu-zenki 301
 /docs/civil-construction-1-keyword-2026 /exam/civil-construction-1/guide/keyword-2026 301
 /docs/civil-construction-1-public-servant-merit /exam/civil-construction-1/guide/public-servant-merit 301
 /docs/civil-construction-2-secondary-grading-and-partial-credit /exam/civil-construction-2/guide/secondary-grading-and-partial-credit 301
@@ -356,6 +355,20 @@
 # route /docs/building-construction-guide-niji-difficulty /exam/building-construction/guide/niji-difficulty
 # route /docs/building-construction-guide-niji-kakomon-keikou /exam/building-construction/guide/niji-kakomon-keikou
 # route /docs/building-construction-guide-niji-kotaekata /exam/building-construction/guide/niji-kotaekata
+# route /docs/building-construction-primary-r04-1kyu /exam/building-construction/primary/r04-1kyu
+# route /docs/building-construction-primary-r04-2kyu-kouki /exam/building-construction/primary/r04-2kyu-kouki
+# route /docs/building-construction-primary-r04-2kyu-zenki /exam/building-construction/primary/r04-2kyu-zenki
+# route /docs/building-construction-primary-r05-1kyu /exam/building-construction/primary/r05-1kyu
+# route /docs/building-construction-primary-r05-2kyu-kouki /exam/building-construction/primary/r05-2kyu-kouki
+# route /docs/building-construction-primary-r05-2kyu-zenki /exam/building-construction/primary/r05-2kyu-zenki
+# route /docs/building-construction-primary-r06-1kyu /exam/building-construction/primary/r06-1kyu
+# route /docs/building-construction-primary-r06-2kyu-kouki /exam/building-construction/primary/r06-2kyu-kouki
+# route /docs/building-construction-primary-r06-2kyu-zenki /exam/building-construction/primary/r06-2kyu-zenki
+# route /docs/building-construction-primary-r07-1kyu /exam/building-construction/primary/r07-1kyu
+# route /docs/building-construction-primary-r07-2kyu-kouki /exam/building-construction/primary/r07-2kyu-kouki
+# route /docs/building-construction-primary-r07-2kyu-zenki /exam/building-construction/primary/r07-2kyu-zenki
+# route /docs/building-construction-primary-r08-1kyu /exam/building-construction/primary/r08-1kyu
+# route /docs/building-construction-primary-r08-2kyu-zenki /exam/building-construction/primary/r08-2kyu-zenki
 # route /docs/civil-construction-1-guide-1-vs-2 /exam/civil-construction-1/guide/1-vs-2
 # route /docs/civil-construction-1-guide-after-pass /exam/civil-construction-1/guide/after-pass
 # route /docs/civil-construction-1-guide-age-career /exam/civil-construction-1/guide/age-career
@@ -2750,6 +2763,7 @@
 /docs/civil-construction-1-secondary-* /exam/civil-construction-1/secondary/:splat 301
 /docs/civil-construction-2-secondary-* /exam/civil-construction-2/secondary/:splat 301
 /docs/concrete-diagnostician-primary-* /exam/concrete-diagnostician/primary/:splat 301
+/docs/building-construction-primary-* /exam/building-construction/primary/:splat 301
 /docs/civil-construction-1-textbook-* /exam/civil-construction-1/textbook/:splat 301
 /docs/concrete-chief-engineer-guide-* /exam/concrete-chief-engineer/guide/:splat 301
 /docs/civil-construction-1-primary-* /exam/civil-construction-1/primary/:splat 301
