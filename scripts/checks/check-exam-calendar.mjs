@@ -88,12 +88,12 @@ const expected = {
     source: "https://www.mlit.go.jp/report/press/content/002050476.pdf",
   },
   "pipe-work-1": {
-    applicationOpen: "2026-05-07",
-    applicationDeadline: "2026-05-21",
-    first: "2026-09-06",
-    firstResult: "2026-10-08",
-    second: "2026-12-06",
-    secondResult: "2027-03-03",
+    applicationOpen: "2027-05-06",
+    applicationDeadline: "2027-05-20",
+    first: "2027-09-05",
+    firstResult: "2027-10-08",
+    second: "2027-12-05",
+    secondResult: "2028-03-01",
     source: "https://www.jctc.jp/exam/kankouji-1/",
   },
   "pipe-work-2": {

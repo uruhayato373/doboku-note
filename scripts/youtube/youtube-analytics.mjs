@@ -13,8 +13,10 @@ const DAY = 86_400_000;
 const REQUIRED = ['YOUTUBE_CLIENT_ID', 'YOUTUBE_CLIENT_SECRET', 'YOUTUBE_REFRESH_TOKEN'];
 
 /** 停止済み・旧Shortsを除き、動画IDを持つ公開行だけを計測対象にする。 */
-export function analyticsTargets(publications) {
+/** asOf（記録の取得時刻）を渡すと、それより後に公開した動画を外す。記録に載りようがなく、次の取得まで照合が必ず落ちるため（DN-1063） */
+export function analyticsTargets(publications, { asOf = null } = {}) {
   return publications.filter((p) => p.status === 'published' && !p.legacy && p.videoId && p.format !== 'reel')
+    .filter((p) => !(asOf && Date.parse(p.publishedAt) > Date.parse(asOf)))
     .map((p) => ({ publicationId: p.id, videoId: p.videoId, packId: p.work, kind: p.format === 'short' ? 'short' : 'longform' }))
     .sort((a, b) => a.publicationId.localeCompare(b.publicationId));
 }

@@ -50,6 +50,21 @@ export function assertOldUnchanged(actual, frozen) {
   const scheduledTransition = frozen.status.privacyStatus === 'private' && frozen.status.publishAt && Date.parse(frozen.status.publishAt) <= Date.now() && actual.status.privacyStatus === 'public';
   if (!scheduledTransition && (actual.status.privacyStatus !== frozen.status.privacyStatus || actual.status.publishAt !== frozen.status.publishAt)) throw new Error('Old video visibility/schedule drift');
 }
+/** 処理待ちと読む理由（ログ用）。待ち続ける動画の原因を実行記録から読めるようにする（DN-1354） */
+export function processingState(video) {
+  const f = video?.fileDetails;
+  return { processing: video?.processingDetails?.processingStatus ?? null, upload: video?.status?.uploadStatus ?? null,
+    fileDetailsAvailability: video?.processingDetails?.fileDetailsAvailability ?? null,
+    fileDetails: Boolean(f), fileSize: f?.fileSize != null, video: Boolean(f?.videoStreams), audio: Boolean(f?.audioStreams) };
+}
+/**
+ * 投稿時に実体（バイト数・映像・音声）を照合済みの動画で、あとから fileDetails だけが返らなくなったか。
+ * 長さは contentDetails で照合し直す。fileDetails が一部でも返るときは使わず、通常の照合に任せる。
+ */
+export function processedEarlier(video, { processedAt, media }) {
+  return Boolean(processedAt) && !video?.fileDetails && video?.processingDetails?.processingStatus === 'succeeded' &&
+    video?.status?.uploadStatus === 'processed' && Math.abs(durationSeconds(video.contentDetails?.duration ?? 'PT0S') - media.duration) <= 1.1;
+}
 export function assertProcessed(video, item) {
   if (!video || video.snippet.channelId !== item.oldVideo.snippet.channelId || video.id === item.oldVideo.id) throw new Error('Wrong replacement video');
   if (video.processingDetails?.processingStatus !== 'succeeded' || video.status.uploadStatus !== 'processed') return false;

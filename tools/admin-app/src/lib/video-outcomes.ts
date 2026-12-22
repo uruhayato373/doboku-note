@@ -203,7 +203,7 @@ export function videoOutcomes(): VideoOutcomes {
 
   const youtubeFile = readLatest(root, 'youtube.analytics');
   const youtubeParsed = youtubeFile ? YoutubeAnalytics.safeParse(youtubeFile.data) : null;
-  const youtubeTargets = analyticsTargets(youtubePublications(root));
+  const youtubeTargets = analyticsTargets(youtubePublications(root), { asOf: youtubeFile?.data?.fetchedAt });
   const youtubeChannelId = readDataset(root, 'config.youtube-formats').channel.id;
   const youtubeCheck = checkAnalyticsSnapshot(youtubeFile?.data ?? null, youtubeTargets, { channelId: youtubeChannelId });
   const youtubeAnalytics: VideoOutcomes['youtubeAnalytics'] = youtubeParsed?.success && youtubeCheck.errors.length === 0
