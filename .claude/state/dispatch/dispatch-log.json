@@ -20793,6 +20793,58 @@
       "commit": "af4dcf55d67c",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1428",
+      "at": "2026-12-22",
+      "task": "行政書士の過去問解説の判例を判決文と照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-12",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "resumed",
+      "note": "判決文を取得できるようになり照合を終えた",
+      "verification": null,
+      "commit": "96d42b86b011",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1428",
+      "at": "2026-12-22",
+      "task": "行政書士の過去問解説の判例を判決文と照合する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-12",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "令和3〜7年度 15 本の判例に触れた 279 件のうち 277 件を照合し、判例・条文の説明を直した。正答の誤り 0 件。残る 2 件（令和3年度 問3 肢4 の下級審、問26 肢ウの小学校の廃止条例）は裁判所のサイトに判決文が無く、判決名を挙げない書き方で残した",
+      "commit": "96d42b86b011",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1519",
+      "at": "2026-12-22",
+      "task": "発行元の入口ページで公式原典と国交省版との関係を先に見せ、条文から過去問への導線のクリックを読む",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "blocked",
+      "note": "実装は済み。残りは本番反映後の計測だけ",
+      "verification": null,
+      "commit": "96d42b86b011",
+      "changes": {
+        "待ち": "観測",
+        "再開": "PR 2067 の本番反映から28日後にクリックを読む（確認 2027-01-22）"
+      }
     }
   ]
 }
