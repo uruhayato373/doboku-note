@@ -20019,6 +20019,242 @@
       "note": "応用情報技術者を2027年度からの新制度へ移すかも、2027-03にここで決める（一緒に決めるはずだった DN-1425 は2026-12-22に見送り）",
       "verification": null,
       "commit": "6ad9f511d6c5"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "observed",
+      "note": "2026-12-22 に KDP の Select 管理画面で 57 冊を読んだ（kdp-publish.mjs --select-status・設定は変更なし）。登録中 50 冊のうち 48 冊は自動更新オン。終了日（米国太平洋時間）: A-01〜A-06 は 1/5、A-00・d-01 は 1/6、d-02 は 1/7、e-01 は 1/10、b-reiwa は 1/11、b-heisei は 1/15、c-01〜c-09 は 1/18、c-10・c-11・c-I・f-01〜f-07 は 1/22、e-02・f-08〜f-16 は 1/29、g-02 は 2/23、c-04-r07・c-05-r07 は 2/26、s-01-r0608・s-02-r0608 は 3/6、s-01-r0405・s-02-r0405 は 3/12。新刊 2 冊は 3/20 までで、取り消せる期限は s-03 が 12/23、c-06-r0608 が 12/24。未登録 7 冊: d-00・d-03・g-01・h-01・i-01・j-01・j-03。販売停止の 21 冊（A-03〜A-06・b-heisei・f-01〜f-16）も登録と自動更新が残る",
+      "verification": null,
+      "commit": "8cae4c7f0bcf"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "observed",
+      "note": "規約（2026-10-21 改定）の Select の条項: 登録中は実質的に似た本もデジタルで他所で売る・配ることができない。90 日ごとに自動更新され、販売停止後も期間の終わりまで残る。違反時は読み放題分の不払い・相殺・返金請求、調査中は全冊の受取を最大 90 日保留、利用停止がありうる。重複: note が元の 20 冊の原稿 242 本は全て note で公開中、サイトが元の巻は全章がサイトで無料公開中。入稿版と同じ EPUB がある 10 冊は文の 67〜93% が公開本文と一致。残りの入稿版は手元に無く本文は未照合",
+      "verification": null,
+      "commit": "8cae4c7f0bcf"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "observed",
+      "note": "統合分: DN-1306 は本棚で d-00 が下書き（12/7 に停止済み）で完了。DN-1336 の c-I・c-04・c-04-r07・c-05-r07 は本棚で販売中・未出版の変更なし（販売版の本文は未確認）。DN-1411 の自動更新オフは、11/28 の全巻を Select に入れる決定と食い違うので運営者の判断を待つ。DN-1337 の表示確認は運営者。g-01 は日本の実効の印税が 35% だったので台帳を直した",
+      "verification": null,
+      "commit": "8cae4c7f0bcf"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "blocked",
+      "note": "Select の状態と重複の照合は済み。最初の更新は 2027-01-05（米国太平洋時間）で、続けるかは運営者の判断",
+      "verification": null,
+      "commit": "8cae4c7f0bcf",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が Select の自動更新を止める範囲を決めたとき（確認 2026-12-28）"
+      }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "updated",
+      "note": "最初の自動更新（A 系・2027-01-05 PST）に間に合うよう年内に決める",
+      "verification": null,
+      "commit": "8cae4c7f0bcf",
+      "changes": {
+        "期日": "2026-12-28"
+      }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "observed",
+      "note": "2026-12-22 に運営者の承認を得て、販売停止の 21 冊（A-03〜A-06・b-heisei・f-01〜f-16）の Select の自動更新をオフにした。保存後と別の起動で読み直し、21 冊ともオフ、販売中の対照 2 冊（A-02・c-01）はオンのまま。登録は A-03〜A-06 が 1/5、b-heisei が 1/15、f-01〜f-07 が 1/22、f-08〜f-16 が 1/29（米国太平洋時間）に終わり、それまでは独占の条件が残る。残る判断は販売中の 29 冊",
+      "verification": null,
+      "commit": "981d5e3e3aea"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "observed",
+      "note": "2026-12-22 に運営者が決定: 販売中で登録中の 29 冊は Select を続ける（自動更新オンのまま・変更なし）。次回以降の提出と Select 加入も台帳の plans どおり進めてよい。販売を止める本は増えないので、購入済みの読者への対応は要らない。A 系の自動更新をオフにする 2026-08-27 の判断は、この決定に置き換わった（content/kindle/strategy.md §1）。残りは DN-1337 の正誤記号の表示と、DN-1336 の 4 冊の販売版の本文の確認",
+      "verification": null,
+      "commit": "1a39000c042a"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-22",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "claude",
+      "session": "kdp-1435",
+      "outcome": "blocked",
+      "note": "Select の判断は済み。残りはプレビューアでの表示確認。12/28 の新刊の提出でも同じ画面を開く",
+      "verification": null,
+      "commit": "1a39000c042a",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が KDP オンラインプレビューアで正誤記号と再出版した4冊の表示を確認したとき（確認 2026-12-28）"
+      }
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-22",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "observed",
+      "note": "12/19 の土曜の回は不合格（連続は 0 回に戻る）。pre で moshimo・kdp・note-traffic・note-sales・coconala・product-sales の 6 段が失敗。原因は記事の索引が古く、記録の commit が check-category-curriculum で落ちたこと。12/20 に収集の前に索引を作り直すよう修正済み（DN-1507・PR 2037）。退避された記録は 12/20 の取り直しで develop に入り、残っていた moshimo の 2 ファイルは 12/22 に退避先から戻した。kdp の検算の失敗は、12 月に公開した 8 冊の公開日が台帳に無く 10 月分の不足に数えられたためで、12/22 に公開日を入れて合格。post は 3 段とも ok。段ごとの確認: Chrome の残りによる見送り 0 件、「Insufficient free disk」0 件、note-sync は打ち切り無し（problems 0・synced 1097・ready 0）、Issue 1217 は 12/5 に閉じている。次は 12/26 と 1/2 の 2 回で判定する",
+      "verification": null,
+      "commit": "280987e3b9b8"
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-22",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "blocked",
+      "note": "12/19 の回が不合格で、連続が 0 回に戻った",
+      "verification": null,
+      "commit": "280987e3b9b8",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月26日・1月2日の土曜収集の結果を読む（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-22",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "updated",
+      "note": "次の判定日が 1/2 になったので時期を延ばす",
+      "verification": null,
+      "commit": "f98b17a5fe38",
+      "changes": {
+        "時期": "2026-11..2027-01"
+      }
+    },
+    {
+      "id": "DN-1314",
+      "at": "2026-12-22",
+      "task": "販売中の Kindle 4 冊の内容紹介を、採点を断定しない文に差し替える（KDP の詳細ページの更新手段を足す）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "observed",
+      "note": "kdp-publish.mjs に --update-description を足し、4 冊の販売中の本でいまの紹介文を読んで差分を出した（読み取りだけ・変更なし）。残っている断定の言い方は h-01 が 2 行、i-01・j-01 が各 3 行、j-03 が 1 行。i-01・j-01 の description は 2027-03 に差し替える次の版の文なので、いまの版の文を liveDescription に分けた（原稿を差し替えたら消す）。保存と再出版の動作は承認後の 1 冊目で確かめる",
+      "verification": null,
+      "commit": "4f43d5177d20"
+    },
+    {
+      "id": "DN-1314",
+      "at": "2026-12-22",
+      "task": "販売中の Kindle 4 冊の内容紹介を、採点を断定しない文に差し替える（KDP の詳細ページの更新手段を足す）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "blocked",
+      "note": "差し替え文と更新手段ができ、残りは再出版の承認",
+      "verification": null,
+      "commit": "4f43d5177d20",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が 4 冊の内容紹介の差し替え文と再出版を承認したとき（確認 2026-12-28）"
+      }
+    },
+    {
+      "id": "DN-1314",
+      "at": "2026-12-22",
+      "task": "販売中の Kindle 4 冊の内容紹介を、採点を断定しない文に差し替える（KDP の詳細ページの更新手段を足す）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "observed",
+      "note": "運営者の承認（2026-12-22）で PR 2066 をマージし、h-01・i-01・j-01・j-03 の内容紹介を差し替えて再出版を申請した。4 冊とも、編集欄の読み直しで新しい文と一致し、ほかの 38 欄は変化なし。価格は変更なし。残りは審査の後（最大 72 時間）に販売ページの紹介文で新しい文を確かめること",
+      "verification": null,
+      "commit": "e6e52a5aff49"
+    },
+    {
+      "id": "DN-1314",
+      "at": "2026-12-22",
+      "task": "販売中の Kindle 4 冊の内容紹介を、採点を断定しない文に差し替える（KDP の詳細ページの更新手段を足す）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "claude",
+      "session": "kdp-1314",
+      "outcome": "blocked",
+      "note": "再出版を申請済みで、反映待ち",
+      "verification": null,
+      "commit": "e6e52a5aff49",
+      "changes": {
+        "待ち": "観測",
+        "再開": "再出版の審査が終わり、4 冊の販売ページの内容紹介を読めるとき（確認 2026-12-26）"
+      }
     }
   ]
 }

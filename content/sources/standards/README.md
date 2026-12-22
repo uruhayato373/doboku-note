@@ -78,3 +78,11 @@ npm run drive-vault-sync -- --pull --path content/sources/standards/tohoku/ --co
 ## テキスト層について
 
 対象の PDF はすべて born-digital（スキャンではない）で、PDF 自身がテキスト層を持つ。`text/pNNNN.txt` はそれを `pdftotext -layout` でページ境界ごとに割ったもので、OCR ではない。OCR 由来の読み違いは起きない。ただし PDF 側のフォント対応表が壊れているとテキスト層そのものが化ける。companion では関東の `kanto/manual`（243 ページ中 31 ページ）などに文字化けがあり（2026-10-18 時点の機械判定で 6 文書 51 ページ）、そのページはテキストでなく `pages/` の画像が正になる。OCR が要るのはスキャン教材（`content/sources/textbook/`）の側で、そちらは別のパイプライン（`/pdf-to-mdx --scanned`）が扱う。
+
+## 新しい版を取り込んだとき
+
+年度の改定で章記事を作り直したら、commit する前に次の順で影響を確かめる。
+
+1. `npm run report-standards-revision-impact -- --old HEAD`（取り込みを commit した後は、その前のコミット）で、変わった条と読み直す記事・過去問を出す。exit 1（読めない章・比べた条が 0）は「変更なし」ではない。
+2. `npm run check-standards-links` で、リンク切れと、「この条文を使う過去問」の根拠の文言が条から消えた組を見る。
+3. 「番号の移動」「削除」は候補なので、原典の新旧を読んで確定する。設問の解説・実務記事・`config/standards-exam-links.json`（`evidence`・`verifiedEdition`）を人が直す。過去問の正答は、改定を理由に書き換えない。

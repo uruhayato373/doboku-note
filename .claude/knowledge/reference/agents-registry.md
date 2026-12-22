@@ -162,7 +162,7 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 
 | エージェント | 役割 | 対象 | 種別 | model | 領域 | 説明 | 呼び出すスキル |
 |---|---|---|---|---|---|---|---|
-| `affiliate-operator` | 運用 | affiliate | 編集可 | sonnet | affiliate | A8・もしも・afb の提携照合、申請、ASP 間比較を行う。成果 CSV 取込・案件開拓は担当外。Use when [ASP 横断比較, 提携申請]. | — |
+| `affiliate-operator` | 運用 | affiliate | 編集可 | sonnet | affiliate | A8・もしもの提携照合、申請、ASP 間比較を行う。成果 CSV 取込・案件開拓は担当外。Use when [ASP 横断比較, 提携申請]. | — |
 | `ai-image-fidelity-auditor` | 採点 | ai-image | 監査のみ | sonnet | site | 記事の写真・動画/商品素材の AI 生成画像が実物・本文どおりかを ok/fail で判定する Evaluator。修正・記録はしない。 | `/create-pop-image` |
 | `article-proofreader` | 採点 | textbook | 監査のみ | sonnet | site | 既存の土木・コンクリ textbook/guide を PDF なしで 5 軸校正する Evaluator。修正はしない。原典照合は textbook-qa。 | `/civil-figure-rework` `/improve-article` `/quality-cycle` |
 | `backlog-curator` | 監査 | backlog | 監査のみ | sonnet | plan | backlog カードの分類・重複・陳腐化を監査し処分案を返す Evaluator。編集・実行・週次計画はしない。Use when [バックログ棚卸し]. | `/backlog-sweep` |

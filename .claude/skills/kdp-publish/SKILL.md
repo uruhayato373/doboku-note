@@ -119,11 +119,19 @@ npm run kdp-batch -- --draft-only f-10       # 下書きまで
 確かめる（制限に当たっても**本は作成されない**ので状態は汚れない）。まとめて出さず分割する。
 提出のペースと公開の期限 → [strategy.md](../../../content/kindle/strategy.md) §4。
 
+### KDP セレクトの状態（読み取り）
+```
+node scripts/kindle/kdp-publish.mjs --select-status [--ids c-01,c-02]   # .tmp/kdp-select-status.json
+```
+登録・期間の終了日・自動更新を冊ごとに読む。保存は押さない。上の「提出前の確認」はこれで行う。`autoRenew: null` は読めなかった意味で、オフではない（exit 1）。
+
+販売停止の本の自動更新は `--select-renewal-off --ids <id,...> [--commit]` でオフにする（運営者の承認後。販売中の本は拒否し、保存後に開き直して確かめる）。販売を止めても登録と独占の条件は期間の終わりまで残り、自動更新も止まらない（2026-12-22 に停止済みの 21 冊で実測）。販売停止にしたら一緒に行う。
+
 ### 状態同期（LIVE 化の記録・重複突合）
 ```
 node scripts/kindle/kdp-publish.mjs --sync-status   # .tmp/kdp-sync-status.json
 ```
-→ kdp-operator が catalog と突合し、in_review→live 遷移・新規 ASIN を catalog/08戦略doc/README の3箇所へ。
+→ kdp-operator が catalog と突合し、in_review→live 遷移・新規 ASIN・`publishedDate`（確認した日。無いと過去の月の売上の検算で「不足」に数えられる）を catalog/08戦略doc/README の3箇所へ。
 
 **catalog 駆動のタイトル検索**で各冊を本棚に問う方式（2026-07-30 に列挙方式から置換）。本棚の列挙は
 ページネーションで先頭10冊しか DOM に無く、`title-setup/kindle/` の ID も 13〜14 桁の内部ID（例
@@ -170,10 +178,11 @@ node scripts/kindle/kdp-publish.mjs --diag-category --asin <既存draft ASIN>
 ```
 → カスケード最深 select の候補（=「場所」チェックボックスの選択肢）を実測。`books[id].kdp.categoryLeaf` に設定。
 
-### 既刊の原稿・表紙の差し替え
+### 既刊の原稿・表紙・内容紹介の差し替え
 ```
 node scripts/kindle/kdp-publish.mjs --id <id> --update-manuscript [--commit [--commit-publish]] # 原稿(EPUB)だけ
 node scripts/kindle/kdp-publish.mjs --id <id> --update-cover [--commit [--commit-publish]]    # 表紙だけ・既定 scripts/kindle-dist/<id>.jpg
+node scripts/kindle/kdp-publish.mjs --id <id> --update-description [--commit [--commit-publish]] # 内容紹介だけ・文は config/kdp-memo.json の liveDescription(無ければ description)
 ```
 
 **販売ページへ出す手順（2026-11-27・DN-1310）**: 差し替えは `--commit` で下書き保存まで、`--commit-publish` を足すと同じ実行で再出版まで進む（原稿・表紙のどちらも同じ）。

@@ -151,6 +151,7 @@ export const DATASETS = [
   d('config.figure-sources', 'config/figure-sources.json', 'config', 'site', '記事図の元素材の所在と品質', { schema: 'ConfigFigureSources' }),
   d('config.image-limits', 'config/image-limits.json', 'config', 'site', '画像アセットの品質ガードの閾値', { schema: 'ConfigImageLimits' }),
   d('config.public-view-breakpoints', 'config/public-view-breakpoints.json', 'config', 'site', '公開ページの見え方検査の画面幅', { schema: 'ConfigPublicViewBreakpoints' }),
+  d('config.standards-exam-links', 'config/standards-exam-links.json', 'config', 'site', '共通仕様書の条の項から、根拠になる過去問の設問への対応（「この条文を使う過去問」）', { schema: 'ConfigStandardsExamLinks' }),
   d('config.standards-structure', 'config/standards-structure.json', 'config', 'site', '土木工事共通仕様書の構造化の設定', { schema: 'ConfigStandardsStructure' }),
   d('config.ogp-settings', 'config/ogp/settings.json', 'config', 'site', 'OGP の設定（テンプレートの自動選定・定義＝note カバー共通・タイトルの改行と字の大きさ）', { schema: 'ConfigOgpSettings' }),
   d('config.ogp-backgrounds', 'config/ogp/backgrounds/{name}.png', 'config', 'site', 'OGP の資格別の背景画像（AI で作った一点物。実体は private R2・素材の group ogp-background。2026-10-10 に git から外した）', { local: true, regen: 'npm run asset-hydrate -- --group ogp-background（R2 から取り戻す。作り直しは scripts/build/generate-ogp-backgrounds.mjs だが同じ画素は再現しない）' }),

@@ -165,8 +165,8 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | スキル | 領域 | 説明 |
 |---|---|---|
 | `/a8-report` | affiliate | A8.net 成果レポートの収集済み記録を読み、doboku-note 分のサイト別・プログラム別・期間別から EPC 判定の分母を分析する。Use when user says "A8レポート", "EPCを更新", "a8-report". |
-| `/affiliate-apply` | affiliate | もしも / afb で提携申請を実行する（dry-run 既定・--commit は毎回ユーザーの明示許可）。A8 は /scout-asp の担当。Use when user says "提携申請", "アフィリを申請", "もしもで申請", "affiliate-apply". |
-| `/affiliate-status` | affiliate | A8 / もしも / afb の提携状態をカタログと最終照合日から読み取り専用で報告する（取得できなかった ASP は「提携なし」でなく unknown）。Use when user says "アフィリ提携状況", "提携状態を確認", "affiliate-status". |
+| `/affiliate-apply` | affiliate | もしもで提携申請を実行する（dry-run 既定・--commit は毎回ユーザーの明示許可）。A8 は /scout-asp の担当。Use when user says "提携申請", "アフィリを申請", "もしもで申請", "affiliate-apply". |
+| `/affiliate-status` | affiliate | A8 / もしもの提携状態をカタログと最終照合日から読み取り専用で報告する（取得できなかった ASP は「提携なし」でなく unknown）。Use when user says "アフィリ提携状況", "提携状態を確認", "affiliate-status". |
 | `/scout-asp` | affiliate | A8.net の提携状況確認・未提携案件の検索・申請・承認昇格・広告コード取得を Playwright で行う（転職スコープ）。Use when user says "A8確認", "申請済みアフィリを見る", "A8案件を探す", "A8提携状況", "scout-asp". |
 <!-- generated:skills:end -->
 

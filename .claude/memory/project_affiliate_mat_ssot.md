@@ -18,6 +18,7 @@ metadata:
 
 ## 統合: 3ASP 横断のサイトガード（旧 affiliate_3asp_site_guard・2026-07-27）
 - 運用 SSOT `.claude/knowledge/reference/affiliate-operations.md`、機械可読 `data/ads/affiliate-catalog.json`（提携状態）＋`config/affiliate-asp.json`（接続設定）。
+- **afb は 2026-12-20 に撤退（DN-1511）。ログイン・照合を頼まない。** 以下の afb は撤退前の教訓。
 - **3 ASP すべてで doboku-note と stats47 が同一口座に同居し、afb は既定が stats47。** 切り替えずに読むと他サイトを自分のものと誤認する（実際に stats47 の一覧を読み「afb に建設系 0 件」と誤報告した）。再発防止＝`scripts/lib/asp-site-guard.mjs` の `assertSiteOrThrow` が**戻り値でなく例外**で止める。**警告して続行できる形に戻さない・`--force` 相当も作らない。** 回帰 `tests/asp-site-guard.test.mjs`。
 - 運用: `/affiliate-status`（read-only 照合）・`/affiliate-apply`（dry-run 既定・`--commit` gate・申請は規約同意なので**都度ユーザー許可**）・`affiliate-operator`。A8 成果取込 `/a8-report`、案件開拓 `/scout-asp` とは守備範囲が直交。
 - **「見つからなかった」と「探せなかった」を混同しない**: カタログ `status` は `none`（未提携と確認）と `unknown`（調べていない）を分ける。afb 走査は検索5語中2語が回線タイムアウトで未取得＝「建設案件が無い」ではない。実走検証（3ASP で `affiliate:status`・わざと stats47 を選んで throw を確認）は未実施。

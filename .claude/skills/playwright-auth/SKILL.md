@@ -36,7 +36,7 @@ domain: ops
 - migrationはtarget非空、service lock、Chromium利用中なら停止する。sourceは削除しない。
 - lockを自動削除せず、processをkillしない。
 - login/statusは投稿・公開・購入・申請・download・uploadを行わない。
-- afbの別process statusは`unsupported`。GmailはPlaywright対象外。
+- GmailはPlaywright対象外。afbは2026-12-20に撤退した。
 - CIはログインしない（resolverがAUTH_CI_NO_LOGINで拒否）。ログインが要る取得は土曜のMac収集（`weekly-collect`）だけが行う。
 - エージェントのセッション（`CLAUDECODE=1`）は収集用scriptのprofileを使えない。収集の記録と最終取得日を読む。取り直しは運営者が端末で`node scripts/ops/weekly-collect.mjs --only <段>`。
 
