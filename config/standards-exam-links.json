@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "_doc": "共通仕様書の条の項 → その項が正誤の根拠になる過去問の設問（「この条文を使う過去問」の正本）。過去問の解説から条へのリンク（DN-0879）と 1 対 1 で、原典の本文と照合した組だけを entries に置く。evidence は項の本文にある根拠の文言で、改定で変わると npm run check-standards-links が止めて読み直しを促す。結ばない組は held に理由を書く。",
+  "document": "mlit/common",
+  "verifiedEdition": "令和8年3月",
+  "verifiedAt": "2026-12-22",
+  "entries": [
+    {"article": "1-2-3-4", "item": 3, "doc": "civil-construction-1-primary-h25-a", "question": 5, "choice": 2, "topic": "補強盛土の基礎底面の仕上げ", "evidence": "不陸の整地を行なう"},
+    {"article": "1-2-4-4", "item": 5, "doc": "civil-construction-2-primary-h25", "question": 19, "choice": 3, "topic": "盛土路床の1層の仕上り厚", "evidence": "一層の仕上り厚を20㎝以下とし"},
+    {"article": "1-3-6-4", "item": 9, "doc": "civil-construction-2-primary-h21", "question": 6, "choice": 2, "topic": "打ち込んだコンクリートの横移動", "evidence": "型枠内で横移動させてはならない"},
+    {"article": "1-3-6-5", "item": 1, "doc": "civil-construction-1-primary-h25-a", "question": 9, "choice": 1, "topic": "棒状バイブレータと型枠バイブレータの使い分け", "evidence": "薄い壁等バイブレータの使用が困難な場所には、型枠バイブレータ"},
+    {"article": "1-3-6-5", "item": 3, "doc": "civil-construction-2-primary-h25", "question": 7, "choice": 3, "topic": "下層コンクリートへのバイブレータの挿入", "evidence": "下層のコンクリート中に10㎝程度挿入し"},
+    {"article": "1-3-6-6", "item": 1, "doc": "civil-construction-1-primary-h25-a", "question": 9, "choice": 3, "topic": "柱とスラブが連続する部位の打込み", "evidence": "沈下がほぼ終了してからスラブまたは梁のコンクリートを打設"},
+    {"article": "1-3-6-9", "item": 2, "doc": "civil-construction-2-primary-h21", "question": 8, "choice": 2, "topic": "打込み後のコンクリートの湿潤養生", "evidence": "十分な湿潤状態に保たなければならない"},
+    {"article": "1-3-7-4", "item": 3, "doc": "civil-construction-2-primary-h25", "question": 8, "choice": 2, "topic": "型枠に接するスペーサの材質", "evidence": "コンクリート製あるいはモルタル製"},
+    {"article": "1-3-10-2", "item": 1, "doc": "civil-construction-2-primary-h25", "question": 6, "choice": 4, "topic": "寒中コンクリートの材料の加熱", "evidence": "セメントはどんな場合でも直接これを熱してはならない"},
+    {"article": "3-2-3-23", "item": 5, "doc": "civil-construction-1-primary-h25-a", "question": 16, "choice": 3, "topic": "高力ボルトの締付け順序", "evidence": "中央のボルトから順次端部ボルトに向かって"},
+    {"article": "3-2-5-1", "item": 5, "doc": "civil-construction-1-primary-h25-a", "question": 22, "choice": 1, "topic": "石張り（積み）工の積み方", "evidence": "設計図書に示されていない場合は谷積"},
+    {"article": "3-2-6-3", "item": 22, "doc": "civil-construction-2-primary-h21", "question": 19, "choice": 3, "topic": "プライムコートに使う乳剤の種類", "evidence": "PK-3の規格に適合"},
+    {"article": "3-2-6-7", "item": 3, "doc": "civil-construction-1-primary-h25-a", "question": 28, "choice": 3, "topic": "安定処理路盤の施工継目", "evidence": "石灰を用いた場合には前日の施工端部を乱して"},
+    {"article": "3-2-6-7", "item": 4, "doc": "civil-construction-2-primary-h21", "question": 21, "choice": 1, "topic": "敷均し時の混合物の温度", "evidence": "混合物の温度は110℃以上"},
+    {"article": "3-2-6-7", "item": 4, "doc": "civil-construction-2-primary-h25", "question": 20, "choice": 4, "topic": "上層と下層の横継目の位置", "evidence": "各層の縦継目の位置を15㎝以上、横継目の位置を1m以上ずらさなければ"},
+    {"article": "3-2-6-9", "item": 4, "doc": "civil-construction-1-primary-h25-a", "question": 30, "choice": 4, "topic": "排水性舗装のタックコート", "evidence": "原則としてゴム入りアスファルト乳剤（PKR-T）"},
+    {"article": "3-2-6-9", "item": 4, "doc": "civil-construction-2-primary-h21", "question": 22, "choice": 3, "topic": "排水性舗装のタックコート", "evidence": "原則としてゴム入りアスファルト乳剤（PKR-T）"},
+    {"article": "3-2-6-12", "item": 12, "doc": "civil-construction-1-primary-h25-a", "question": 32, "choice": 2, "topic": "コンクリート版の後期養生", "evidence": "完全に湿潤状態になるよう散水"},
+    {"article": "9-1-4-9", "item": 6, "doc": "civil-construction-1-primary-h25-a", "question": 33, "choice": 2, "topic": "柱状ブロック工法の隣接ブロックのリフト差", "evidence": "上下流方向で4リフト、ダム軸方向で8リフト以内"}
+  ],
+  "held": []
+}

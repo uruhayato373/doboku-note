@@ -14,21 +14,29 @@
  *   - #アンカー … そのページに出る本文の見出しの ID（src/lib/heading-id.mjs・節ページは standards-section-split.mjs で切り出す）。
  *     節ページに分けた章の章ページは節の一覧だけなので、条のアンカーは付けられない
  *
+ * あわせて「この条文を使う過去問」の台帳（config/standards-exam-links.json）を逆向きに照合する:
+ *   - 過去問が公開中で、設問の該当の選択肢の解説から同じ条へリンクしている
+ *   - 条の項があり、根拠の文言（evidence）が項の本文に残っている（改定で変わったら、設問と記事を読み直す）
+ *   - 過去問の解説から条へのリンクは、すべて台帳の entries か、理由つきの held にある
+ *
  * 出力: 走査した MDX の数・/standards リンクを持つファイル数・リンク数・検査したリンク数。
- * 終了コード: 0 = 全リンク実在 / 1 = リンク切れあり、または /standards リンクを 1 本も見つけられない（検査不成立）
+ * 終了コード: 0 = 全リンク実在 / 1 = リンク切れ・台帳との食い違いあり、または /standards リンクを 1 本も見つけられない（検査不成立）
  */
 import { readFileSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { dirname, join, relative } from 'node:path';
 import { REPO_ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
+import { datasetPath } from '../lib/datasets.mjs';
 import { listSiteMdx } from '../lib/mdx-files.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 import { extractHeadings } from '../../src/lib/heading-id.mjs';
 import { splitChapterBySection, sectionPageMarkdown } from '../../src/lib/standards-section-split.mjs';
 import { withStandardHeadingIds } from '../../src/lib/standards-heading-ids.mjs';
 import { chapterHome } from '../../src/lib/standards-chapter-merge.mjs';
+import { examLinkKey, examQuestionSections, standardArticleItems } from '../../src/lib/standards-exam-links.mjs';
 
 const ARTICLES_ROOT = join(SITE_CONTENT_ROOT, 'standards-articles');
 const CATALOG_PATH = join(SITE_CONTENT_ROOT, 'standards-library', 'catalog.json');
+const EXAM_LINKS_PATH = join(REPO_ROOT, datasetPath('config.standards-exam-links'));
 const STATIC_PAGES = new Set(['/standards', '/standards/compare', '/standards/data']);
 
 /** Markdown リンク・JSX の href から /standards のリンクを行番号つきで抜く（コードブロックの中は除く）。 */
@@ -155,6 +163,77 @@ export function auditStandardsLinks({ files = listSiteMdx(), source = repository
   return { scanned: scanned.length, filesWithLinks, links, checked, broken };
 }
 
+/** 過去問の設問の解説にある、文書 document の条へのリンクを { question, choice, article } で返す。 */
+export function examClauseLinks(mdx, document) {
+  const found = [];
+  for (const [question, body] of examQuestionSections(mdx)) {
+    for (const line of body.split('\n')) {
+      const choice = /^(\d+)\. /u.exec(line);
+      for (const { href } of extractStandardsLinks(line)) {
+        const target = /\/standards\/([^/]+\/[^/]+)\/[^#]+#(\d+-\d+-\d+-\d+)/u.exec(href);
+        if (target && target[1] === document) found.push({ question, choice: choice ? Number(choice[1]) : null, article: target[2] });
+      }
+    }
+  }
+  return found;
+}
+
+/**
+ * 「この条文を使う過去問」の台帳を、過去問の MDX（docs: slug → 本文）と条の本文に照合する。
+ * @returns {{ checked: number, held: number, examLinks: number, problems: string[] }}
+ */
+export function auditExamLinks({ ledger, docs, source }) {
+  const problems = [];
+  const [agency, document] = ledger.document.split('/');
+  const itemsByChapter = new Map();
+  const itemsOf = (article) => {
+    const chapterId = article.split('-').slice(0, 2).join('-');
+    if (!itemsByChapter.has(chapterId)) {
+      const chapter = source.manifest(agency, document)?.chapters?.find((c) => c.chapterId === chapterId);
+      const items = chapter ? standardArticleItems(source.chapterMarkdown(agency, document, chapter)) : [];
+      itemsByChapter.set(chapterId, new Map(items.map((entry) => [examLinkKey(entry.article, entry.item), entry.text])));
+    }
+    return itemsByChapter.get(chapterId);
+  };
+  const pairKey = (doc, link) => `${doc} No.${link.question} 選択肢${link.choice} → ${link.article}`;
+  const actual = new Set();
+  for (const [slug, mdx] of docs) for (const link of examClauseLinks(mdx, ledger.document)) actual.add(pairKey(slug, link));
+
+  const listed = new Set();
+  for (const entry of [...ledger.entries, ...ledger.held]) {
+    const key = pairKey(entry.doc, entry);
+    if (listed.has(key)) problems.push(`${key}: 台帳に 2 回ある`);
+    listed.add(key);
+  }
+  for (const entry of ledger.held) if (!entry.reason) problems.push(`${pairKey(entry.doc, entry)}: held の理由（reason）が空`);
+  for (const entry of ledger.entries) {
+    const key = pairKey(entry.doc, entry);
+    const mdx = docs.get(entry.doc);
+    if (!mdx) {
+      problems.push(`${key}: 過去問の記事が無い`);
+      continue;
+    }
+    if (!/^published: true\s*$/mu.test(mdx)) problems.push(`${key}: 過去問が公開中でない`);
+    if (!examQuestionSections(mdx).has(entry.question)) problems.push(`${key}: 設問の見出しが無い`);
+    else if (!actual.has(key)) problems.push(`${key}: 解説の選択肢から条へ戻るリンクが無い`);
+    const text = itemsOf(entry.article).get(examLinkKey(entry.article, entry.item));
+    if (text === undefined) problems.push(`${key}: 条に第${entry.item}項が無い（改定で番号が変わったか削除された）`);
+    else if (!entry.evidence || !text.includes(entry.evidence)) problems.push(`${key}: 第${entry.item}項に根拠の文言「${entry.evidence ?? ''}」が無い（改定で本文が変わった。設問の解説と実務記事を読み直す）`);
+  }
+  for (const key of actual) if (!listed.has(key)) problems.push(`${key}: 台帳に無い（条の本文と照合して entries へ、結ばないなら理由つきで held へ）`);
+  return { checked: ledger.entries.length, held: ledger.held.length, examLinks: actual.size, problems };
+}
+
+/** リポジトリの台帳と過去問を読む。 */
+export function repositoryExamLinks() {
+  const docs = new Map();
+  for (const file of listSiteMdx({ articleOnly: true })) {
+    const mdx = readFileSync(file, 'utf8');
+    if (/^## +問題 No\.\d+/mu.test(mdx)) docs.set(relative(SITE_CONTENT_ROOT, dirname(file)).replace(/[\\/]/g, '-'), mdx);
+  }
+  return { ledger: JSON.parse(readFileSync(EXAM_LINKS_PATH, 'utf8')), docs };
+}
+
 if (isCliEntry(import.meta.url)) {
   const r = auditStandardsLinks();
   console.log(`共通仕様書へのリンク検査: MDX ${r.scanned} 本を走査 / /standards リンクを持つファイル ${r.filesWithLinks} 本 / リンク ${r.links} 本 / 検査 ${r.checked} 本 / 切れ ${r.broken.length} 本`);
@@ -167,5 +246,15 @@ if (isCliEntry(import.meta.url)) {
     process.exitCode = 1;
   } else {
     console.log('OK: すべてのリンク先が実在する');
+  }
+  const { ledger, docs } = repositoryExamLinks();
+  const exam = auditExamLinks({ ledger, docs, source: repositorySource() });
+  console.log(`この条文を使う過去問: 設問形式の記事 ${docs.size} 本 / 解説から条へのリンク ${exam.examLinks} 組 / 台帳 ${exam.checked} 組を検査・保留 ${exam.held} 組 / 食い違い ${exam.problems.length} 件`);
+  if (exam.checked === 0) {
+    console.error('検査不成立: 「この条文を使う過去問」の台帳の entries が 0 組');
+    process.exitCode = 1;
+  } else if (exam.problems.length) {
+    for (const problem of exam.problems) console.error(`  ${problem}`);
+    process.exitCode = 1;
   }
 }

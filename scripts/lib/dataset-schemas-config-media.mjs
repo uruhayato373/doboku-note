@@ -286,6 +286,33 @@ export const ConfigPublicViewBreakpoints = z
 const AGENCY_DOC = /^[a-z0-9-]+\/[a-z0-9-]+$/;
 const agencyDoc = z.string().regex(AGENCY_DOC, '機関/文書（kinki/common など）');
 
+const standardsExamLink = z.object({
+  article: z.string().regex(/^\d+-\d+-\d+-\d+$/, '条番号（3-2-6-12 の形）').describe('条番号'),
+  item: z.number().int().positive().describe('条の項の番号（「12. …」の見出し）'),
+  doc: z.string().regex(/^[a-z0-9-]+$/, '記事のスラッグ').describe('過去問の記事'),
+  question: z.number().int().positive().describe('設問番号'),
+  choice: z.number().int().positive().describe('この項が根拠になる選択肢の番号'),
+});
+
+export const ConfigStandardsExamLinks = z
+  .object({
+    schemaVersion: schemaVersion1,
+    _doc: doc(),
+    document: agencyDoc.describe('照合した文書（機関/文書）。この文書のページにだけ出す'),
+    verifiedEdition: z.string().min(1).describe('照合した版'),
+    verifiedAt: jstDate('照合した日'),
+    entries: z
+      .array(standardsExamLink.extend({
+        topic: z.string().min(1).describe('画面に出す論点。答えは書かない'),
+        evidence: z.string().min(4).describe('項の本文にある根拠の文言。改定で消えたら check-standards-links が止める'),
+      }).strict())
+      .min(1)
+      .describe('原典と照合して結ぶ組'),
+    held: z.array(standardsExamLink.extend({ reason: z.string().min(1).describe('結ばない理由') }).strict()).describe('照合して結ばないと決めた組'),
+  })
+  .strict()
+  .meta({ title: '共通仕様書の条の項 → 過去問の設問' });
+
 export const ConfigStandardsStructure = z
   .object({
     schemaVersion: schemaVersion1,
