@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Readable } from 'node:stream';
-import { uploadReplacement, assertOldUnchanged, assertProcessed, MIGRATION } from '../scripts/lib/youtube-migration.mjs';
+import { uploadReplacement, assertOldUnchanged, assertProcessed, processedEarlier, processingState, MIGRATION } from '../scripts/lib/youtube-migration.mjs';
 const old = { id: 'oldVideo001', snippet: { channelId: 'channel', title: '題名', description: '概要', categoryId: '27', tags: ['試験'] },
   status: { privacyStatus: 'private', publishAt: '2099-01-01T00:00:00Z', selfDeclaredMadeForKids: false }, contentDetails: { duration: 'PT40S' } };
 const item = { sourceKey: 'exam/pack/longform', oldVideo: old, media: { sha256: 'a'.repeat(64), duration: 40.2, width: 1920, height: 1080, bytes: 1000 } };
@@ -87,4 +87,16 @@ test('whole-second API rounding is allowed with exact uploaded bytes and streams
   v.fileDetails.fileSize = '1000'; delete v.fileDetails.durationMs; assert.equal(assertProcessed(v, e), true);
   v.contentDetails.duration = 'PT1M35S'; assert.throws(() => assertProcessed(v, e), /duration/);
   v.contentDetails.duration = 'PT41S'; assert.equal(assertProcessed(v, item), true);
+});
+
+test('照合済みの動画は fileDetails が返らなくなっても進め、未照合・処理中・長さ違い・部分的な fileDetails は止める（DN-1354）', () => {
+  const v = structuredClone(processed); delete v.fileDetails;
+  const ok = { processedAt: '2026-11-22T12:59:53.176Z', media: item.media };
+  assert.equal(assertProcessed(v, item), false);
+  assert.equal(processedEarlier(v, ok), true);
+  assert.equal(processingState(v).fileDetails, false);
+  assert.equal(processedEarlier(v, { media: item.media }), false);
+  assert.equal(processedEarlier({ ...v, fileDetails: {} }, ok), false);
+  assert.equal(processedEarlier({ ...v, processingDetails: { processingStatus: 'processing' } }, ok), false);
+  assert.equal(processedEarlier({ ...v, contentDetails: { duration: 'PT5M' } }, ok), false);
 });

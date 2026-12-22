@@ -51,6 +51,11 @@ test('公開中の動画パックだけを選び、欠測数・行数・重複�
     { id: 'legacy', videoId: 'legacy', work: 'legacy', format: 'short', status: 'published', legacy: true },
   ]);
   assert.deepEqual(targets, [target]);
+  const published = (publishedAt) => [{ ...target, id: target.publicationId, work: target.packId, format: 'longform', status: 'published', legacy: false, publishedAt }];
+  const asOf = '2026-12-18T00:02:43.176Z';
+  assert.equal(analyticsTargets(published('2026-12-19T22:30:14.000Z'), { asOf }).length, 0, '取得より後に公開した動画は照合の対象外');
+  assert.equal(analyticsTargets(published('2026-12-17T22:30:14.000Z'), { asOf }).length, 1, '取得より前に公開した動画は対象に残す');
+  assert.equal(analyticsTargets(published(undefined), { asOf }).length, 1, '公開日時が分からない動画は対象に残す');
   const snapshot = analyticsSnapshot({ channelId: 'UCtest', period: { startDate: '2026-10-01', endDate: '2026-10-25' }, fetchedAt: '2026-10-26T00:00:00.000Z', videos: [{ ...target, ...basicMetrics(basic), trafficSources: trafficSources(traffic) }] });
   assert.equal(YoutubeAnalytics.safeParse(snapshot).success, true);
   assert.equal(YoutubeAnalytics.safeParse({ ...snapshot, coverage: { ...snapshot.coverage, targets: 0 } }).success, false);

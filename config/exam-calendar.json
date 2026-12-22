@@ -853,48 +853,46 @@
     },
     "pipe-work-1": {
       "label": "1級管工事施工管理技術検定",
-      "year": 2026,
+      "year": 2027,
       "source": "https://www.jctc.jp/exam/kankouji-1/",
       "events": {
         "applicationOpen": {
           "label": "受検申込受付 開始（インターネット・新受検資格）",
-          "date": "2026-05-07",
+          "date": "2027-05-06",
           "kind": "application"
         },
         "applicationDeadline": {
           "label": "受検申込受付 締切（インターネット・新受検資格）",
-          "date": "2026-05-21",
+          "date": "2027-05-20",
           "kind": "application"
         },
         "first": {
           "label": "第一次検定",
-          "date": "2026-09-06",
+          "date": "2027-09-05",
           "kind": "exam"
         },
         "firstResult": {
           "label": "第一次検定 合格発表",
-          "date": "2026-10-08",
+          "date": "2027-10-08",
           "kind": "result"
         },
         "second": {
           "label": "第二次検定",
-          "date": "2026-12-06",
+          "date": "2027-12-05",
           "kind": "exam"
         },
         "secondResult": {
           "label": "第二次検定 合格発表",
-          "date": "2027-03-03",
+          "date": "2028-03-01",
           "kind": "result"
         }
       },
-      "note": "旧受検資格は書面申込（申込書販売 4/22〜）。2026-09-26 に JCTC 公式ページで照合。",
+      "note": "令和9年度。受検の手引（令和9年度版）は 2027-04-21 に掲載予定。令和8年度の第二次検定の合格発表は 2027-03-03。2026-12-22 に JCTC 公式ページで照合。",
       "verification": {
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-22",
         "checkedBy": "self",
         "unresolved": [],
-        "pending": [
-          "2026-12-18 に公式ページで令和9年度の日程を確認済み（申込 2027-05-06〜05-20・一次 2027-09-05・二次 2027-12-05・合格発表 一次 2027-10-08／二次 2028-03-01）。2026-12-20 の判定の予定が消えるため、12-21 以降に events へ登録する"
-        ],
+        "pending": [],
         "notPublished": []
       }
     },

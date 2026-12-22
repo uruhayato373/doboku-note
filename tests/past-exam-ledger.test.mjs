@@ -172,3 +172,16 @@ test('測量士の午前は gozen-rNN の記事から r04-01 の形の ID を作
   assert.equal(locateSources(inv, LEDGER_EXAMS.surveyor.locate('r07-13', {})).question, 'R07/R07_午前_問題1.pdf');
   assert.equal(locateSources(inv, LEDGER_EXAMS.surveyor.locate('r07-14', {})).question, 'R07/R07_午前_問題2.pdf');
 });
+
+test('技術士一次の環境部門は記事の見出しから演習データと同じ形の ID を作り、環境部門の PDF に当てる（DN-1045）', () => {
+  const cfg = LEDGER_EXAMS['pe-first-stage'];
+  const { headingId } = cfg.source.mdx;
+  assert.equal(headingId('III-1', 'r01-retry-environment'), 'r01-retry-environment-ⅲ-1');
+  assert.equal(headingId('IV-35', 'h23-environment'), 'h23-environment-ⅳ-35');
+  const inv = { years: [{ year: 2019, files: [
+    { kind: 'question', section: '専門科目 19 環境部門（再試験）', file: 'q-retry.pdf', acquiredAt: 'x' },
+    { kind: 'question', section: '専門科目 19 環境部門', file: 'q.pdf', acquiredAt: 'x' },
+  ] }] };
+  assert.equal(locateSources(inv, cfg.locate('r01-environment-ⅲ-1', {})).question, 'q.pdf');
+  assert.equal(locateSources(inv, cfg.locate('r01-retry-environment-ⅲ-1', {})).question, 'q-retry.pdf');
+});

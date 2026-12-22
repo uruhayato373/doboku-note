@@ -13,7 +13,7 @@ import { longformInputHash } from './longform-render-integrity.mjs';
 import { acceptedApproval, readPolicy } from './video-publish-gate.mjs';
 import { requirePopDiagramStandard } from './longform-pop-images.mjs';
 import { findDuplicateLongforms } from './video-duplicate-check.mjs';
-import { assertChannel, assertProcessed, getVideo, sameSnippet, writableStatus } from './youtube-migration.mjs';
+import { assertChannel, assertProcessed, getVideo, processedEarlier, processingState, sameSnippet, writableStatus } from './youtube-migration.mjs';
 import { channelInventory } from './youtube-channel-inventory.mjs';
 import sharp from 'sharp';
 import { acceptedAuthorityNotices } from './youtube-authority-notice.mjs';
@@ -286,7 +286,8 @@ export async function publishYoutubePublication(root, { pubId, phase = 'upload',
     let actual = await readIdentity();
     if (['failed', 'terminated'].includes(actual.processingDetails?.processingStatus) || ['failed', 'rejected', 'deleted'].includes(actual.status?.uploadStatus)) throw new Error('動画処理失敗。旧動画を変更せず新規再投稿もしない');
     const media = { bytes: plan.facts.video.bytes, duration: plan.facts.video.durationSec, width: plan.facts.cover.width, height: plan.facts.cover.height };
-    if (!assertProcessed(actual, { oldVideo: { id: plan.source.platform?.id, snippet: { channelId: plan.channel.id } }, media })) return { ...summary, result: 'processing-pending' };
+    if (!assertProcessed(actual, { oldVideo: { id: plan.source.platform?.id, snippet: { channelId: plan.channel.id } }, media }) &&
+        !processedEarlier(actual, { processedAt: pub.delivery.processedAt, media })) return { ...summary, result: 'processing-pending', processing: processingState(actual) };
     pub.delivery.processedAt ??= at(); await journalSave();
     let scheduled = actual.status.publishAt && Date.parse(actual.status.publishAt) === Date.parse(pub.publishAt);
     if (actual.status.privacyStatus === 'public') {

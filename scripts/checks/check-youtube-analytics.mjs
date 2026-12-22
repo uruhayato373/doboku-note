@@ -43,11 +43,13 @@ export function checkAnalyticsSnapshot(snapshot, targets, { channelId, now = Dat
 }
 
 function main() {
-  const targets = analyticsTargets(youtubePublications(REPO_ROOT));
+  const publications = youtubePublications(REPO_ROOT);
   const snapshot = readLatest(REPO_ROOT, 'youtube.analytics')?.data ?? null;
+  const targets = analyticsTargets(publications, { asOf: snapshot?.fetchedAt });
+  const publishedLater = analyticsTargets(publications).length - targets.length;
   const channelId = readDataset(REPO_ROOT, 'config.youtube-formats').channel.id;
   const result = checkAnalyticsSnapshot(snapshot, targets, { channelId });
-  console.log(`check-youtube-analytics: 対象 ${result.targets} 本 / 記録 ${result.checked} 本 / 指標行 ${result.measured} 本 / ${result.retention ? `維持率曲線 取得 ${result.retention.measured}・行なし ${result.retention.noData}・失敗 ${result.retention.failed}（対象 ${result.retention.targets}）` : '維持率曲線 未取得（取り始める前の記録）'} / 不一致 ${result.errors.length} 件`);
+  console.log(`check-youtube-analytics: 対象 ${result.targets} 本 / 記録 ${result.checked} 本 / 指標行 ${result.measured} 本 / ${result.retention ? `維持率曲線 取得 ${result.retention.measured}・行なし ${result.retention.noData}・失敗 ${result.retention.failed}（対象 ${result.retention.targets}）` : '維持率曲線 未取得（取り始める前の記録）'} / 取得後に公開 ${publishedLater} 本（照合の対象外） / 不一致 ${result.errors.length} 件`);
   for (const error of result.errors) console.error(`  ${error}`);
   if (result.errors.length || result.targets === 0) process.exitCode = 1;
 }
