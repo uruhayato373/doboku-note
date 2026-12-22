@@ -20269,6 +20269,119 @@
       "note": "2026-12-22 運営者の指示で判定を待たず展開した（PR 2067）。やること1（機関ページの原典・国交省版との関係）は実装済み。過去問への導線は1級・2級土木 第1次検定の公開中の全年度 253組へ広げたので、広げるかの判断も済み。残りは、本番反映から28日後に standards-exam-question と standards-regional-relation のクリックを読み、機関ページは EXP-078 の判定で順位の悪化が無いかを見ること",
       "verification": null,
       "commit": "af04c141c67b"
+    },
+    {
+      "id": "DN-0749",
+      "at": "2026-12-22",
+      "task": "GA4 週次レポートのアフィリ意匠実験の案別行を細らせ、上限の例外（data/ga4/reports/）を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fc2d3a9e41c3",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-0749",
+      "at": "2026-12-22",
+      "task": "GA4 週次レポートのアフィリ意匠実験の案別行を細らせ、上限の例外（data/ga4/reports/）を外す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-15",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "GA4 の週次レポートを列名と文字列の辞書で詰め、22日分すべてで復元の一致を確認。最大14.2→1.9 MiB。data/ga4/reports/ の容量の例外を外した（16f568156）。行は減らしていない",
+      "commit": "fc2d3a9e41c3",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1503",
+      "at": "2026-12-22",
+      "task": "技術士の日程表記を令和9年度の確定版にそろえる（台帳・記事・教材・note の説明）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fc2d3a9e41c3",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1503",
+      "at": "2026-12-22",
+      "task": "技術士の日程表記を令和9年度の確定版にそろえる（台帳・記事・教材・note の説明）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "文部科学省の令和9年度の実施通知（2026-12-18付・第一次 1413549_00011・第二次 1413547_00010）で確認し、試験日の台帳と上下水道・水産のガイド4本を直した（58a035356）。サイト・note・ココナラの原稿を検索し、ほかに案・予定の表記は無い。申込案内の様式の照合は DN-0345（統合した DN-0911）が持つ",
+      "commit": "fc2d3a9e41c3",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1512",
+      "at": "2026-12-22",
+      "task": "1級土木の勉強法ガイド3本の末尾に、無料の過去問演習から教材へ進む枠を置く",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "updated",
+      "note": "運営者の2026-12-22の指示で前倒しして着手",
+      "verification": null,
+      "commit": "fc2d3a9e41c3",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1512",
+      "at": "2026-12-22",
+      "task": "1級土木の勉強法ガイド3本の末尾に、無料の過去問演習から教材へ進む枠を置く",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "勉強法ガイド2本の記事末に無料の過去問演習を出し、その後ろに既存の教材の案内が続く。公務員試験の記事は技術士一次の無料演習へつなぐ（fc2d3a9e4）。運営者の指示（2026-12-22・実験は不要、展開できるものは展開）により実験台帳には登録せず、表示とクリックは週次の GA4 で見る。基準 2026-11-20〜12-17 の教材の表示・クリックは study-plan 70・0、study-method 12・2",
+      "commit": "fc2d3a9e41c3",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1409",
+      "at": "2026-12-22",
+      "task": "過去問の原典待ち（1級土木 一次の公式キー 24 件・解説と図の要照合・コンクリート主任技士の未収録問題）を、原典が手に入ったものから照合する",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "observed",
+      "note": "2026-12-22、Drive vault に公式の問題・正答 PDF（平成26〜令和2年度の問題A・B・正答）があり、14本672問の正答を機械照合した。食い違い0。h28-a の19件・h29-a No.38・h29-b No.3/12/17/21 の24件も公式正答と一致し、この項目は解消。残りは解説・図の要照合とコンクリート主任技士",
+      "verification": null,
+      "commit": "fc2d3a9e41c3"
     }
   ]
 }
