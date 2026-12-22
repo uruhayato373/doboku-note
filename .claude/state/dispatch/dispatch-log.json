@@ -20382,6 +20382,22 @@
       "note": "2026-12-22、Drive vault に公式の問題・正答 PDF（平成26〜令和2年度の問題A・B・正答）があり、14本672問の正答を機械照合した。食い違い0。h28-a の19件・h29-a No.38・h29-b No.3/12/17/21 の24件も公式正答と一致し、この項目は解消。残りは解説・図の要照合とコンクリート主任技士",
       "verification": null,
       "commit": "fc2d3a9e41c3"
+    },
+    {
+      "id": "DN-1502",
+      "at": "2026-12-22",
+      "task": "Muse の公開用原稿 3 本（合格発表後の次の一手・選択科目別の合格率・専任特例）を照合して公開する",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-20",
+      "executor": "claude",
+      "session": "backlog-sweep-1222",
+      "outcome": "done",
+      "note": "",
+      "verification": "3本のうち2本は既に公開済みだった（合格発表後の次の一手＝1級 guide-after-pass・2級 guide-after-pass、専任特例＝1級 guide-engineer-assignment）。重複記事を作らず、不足していた選択科目別の合格率を pe-construction/nanido-goukakuritsu に追加（日本技術士会の統計 PDF 令和3〜7年度。11科目の合計が公式の部門計と全年度で一致）。本番へは次のデプロイで反映",
+      "commit": "1619b18af06b",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }

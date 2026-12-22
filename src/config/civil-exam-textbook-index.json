@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:46:06.424Z",
+  "generated_at": "2026-12-22T07:50:15.043Z",
   "questionToTextbooks": {
     "primary-h18-a": {
       "問題-1": [
@@ -5573,6 +5573,11 @@
       ],
       "問題-57": [
         {
+          "slug": "textbook-embankment",
+          "title": "盛土",
+          "score": 2
+        },
+        {
           "slug": "textbook-river-act",
           "title": "河川法の出題論点｜1級土木の許可の正誤ひっかけ",
           "score": 1.3
@@ -6088,6 +6093,11 @@
         }
       ],
       "問題-5": [
+        {
+          "slug": "textbook-embankment",
+          "title": "盛土",
+          "score": 2
+        },
         {
           "slug": "guide-earthwork-key-points",
           "title": "土工の重要ポイント",
@@ -6865,24 +6875,9 @@
       ],
       "問題-11": [
         {
-          "slug": "guide-concrete-key-points",
-          "title": "コンクリートの重要ポイント",
-          "score": 1.6
-        },
-        {
           "slug": "guide-schedule-management",
           "title": "工程管理の重要ポイント",
           "score": 1.45
-        },
-        {
-          "slug": "textbook-concrete-materials",
-          "title": "コンクリートの概説と材料",
-          "score": 0.6
-        },
-        {
-          "slug": "textbook-concrete-mix-design",
-          "title": "配合設計とレディーミクストコンクリート",
-          "score": 0.6
         },
         {
           "slug": "textbook-schedule-overview",
@@ -6950,7 +6945,7 @@
         {
           "slug": "textbook-safety-machinery-crane",
           "title": "建設機械・クレーン等の作業安全",
-          "score": 1.05
+          "score": 1.35
         },
         {
           "slug": "guide-four-management",
@@ -6996,6 +6991,11 @@
         {
           "slug": "textbook-concrete-placement",
           "title": "コンクリートの運搬・打込み・締固め・養生",
+          "score": 0.6
+        },
+        {
+          "slug": "textbook-safety-industrial-safety-law",
+          "title": "労働安全衛生法の体系と計画の届出",
           "score": 0.6
         }
       ],
@@ -7049,12 +7049,12 @@
         {
           "slug": "guide-concrete-key-points",
           "title": "コンクリートの重要ポイント",
-          "score": 1.45
+          "score": 1.6
         },
         {
           "slug": "textbook-special-concrete-inspection",
           "title": "寒中・暑中・マスコンクリートと品質管理・検査",
-          "score": 1.2
+          "score": 1.05
         },
         {
           "slug": "textbook-concrete-mix-design",
@@ -7113,11 +7113,6 @@
           "score": 1.6
         },
         {
-          "slug": "textbook-concrete-placement",
-          "title": "コンクリートの運搬・打込み・締固め・養生",
-          "score": 0.75
-        },
-        {
           "slug": "textbook-concrete-properties",
           "title": "コンクリートの性質・耐久性・維持管理",
           "score": 0.75
@@ -7126,6 +7121,11 @@
           "slug": "textbook-special-concrete-inspection",
           "title": "寒中・暑中・マスコンクリートと品質管理・検査",
           "score": 0.75
+        },
+        {
+          "slug": "guide-concrete-maintenance",
+          "title": "コンクリート構造物の維持管理の要点",
+          "score": 0.6
         }
       ],
       "問題-31": [
@@ -7140,16 +7140,6 @@
           "slug": "guide-machinery",
           "title": "建設機械の重要ポイント",
           "score": 1.6
-        },
-        {
-          "slug": "guide-earthwork-key-points",
-          "title": "土工の重要ポイント",
-          "score": 1.3
-        },
-        {
-          "slug": "textbook-earthwork-planning",
-          "title": "土工計画・建設機械の作業能力",
-          "score": 0.6
         },
         {
           "slug": "textbook-tractor-bulldozer",
@@ -21765,12 +21755,6 @@
     ],
     "textbook-special-concrete-inspection": [
       {
-        "examSlug": "primary-h27-b",
-        "examTitle": "平成27年度 第1次検定 問題B",
-        "section": "問題-27",
-        "score": 1.2
-      },
-      {
         "examSlug": "primary-r02-b",
         "examTitle": "令和2年度 第1次検定 問題B",
         "section": "問題-29",
@@ -21810,6 +21794,12 @@
         "examSlug": "primary-h22-b",
         "examTitle": "平成22年度 第1次検定 問題B",
         "section": "問題-28",
+        "score": 1.05
+      },
+      {
+        "examSlug": "primary-h27-b",
+        "examTitle": "平成27年度 第1次検定 問題B",
+        "section": "問題-27",
         "score": 1.05
       },
       {
@@ -26367,12 +26357,6 @@
         "score": 0.6
       },
       {
-        "examSlug": "primary-h27-b",
-        "examTitle": "平成27年度 第1次検定 問題B",
-        "section": "問題-32",
-        "score": 0.6
-      },
-      {
         "examSlug": "primary-r02-a",
         "examTitle": "令和2年度 第1次検定 問題A",
         "section": "問題-22",
@@ -26509,6 +26493,12 @@
     ],
     "textbook-safety-machinery-crane": [
       {
+        "examSlug": "primary-h27-b",
+        "examTitle": "平成27年度 第1次検定 問題B",
+        "section": "問題-17",
+        "score": 1.35
+      },
+      {
         "examSlug": "secondary-r03",
         "examTitle": "令和3年度 第2次検定",
         "section": "問題-10",
@@ -26547,12 +26537,6 @@
       {
         "examSlug": "primary-h26-b",
         "examTitle": "平成26年度 第1次検定 問題B",
-        "section": "問題-17",
-        "score": 1.05
-      },
-      {
-        "examSlug": "primary-h27-b",
-        "examTitle": "平成27年度 第1次検定 問題B",
         "section": "問題-17",
         "score": 1.05
       },
@@ -29878,7 +29862,7 @@
     "textbookCount": 133,
     "examCount": 53,
     "questionsWithMatches": 1422,
-    "totalMatches": 3654,
+    "totalMatches": 3652,
     "threshold": 0.45
   }
 }
