@@ -1212,7 +1212,8 @@ function resolvePlacementRaw(
   if (slug.startsWith('pe-water-supply-guide-')) {
     return { top: slot('pe-water-required-magazine', slug, 'top'), inline: [] };
   }
-  if (slug.startsWith('pipe-work-guide-')) {
+  // 第一次検定の年度別過去問（pipe-work-primary-*・DN-1523）は、次に受ける第二次検定の施工記述の教材を案内する
+  if (slug.startsWith('pipe-work-')) {
     // 令和8年度の出題予想（PC-011）は公開されたら top に出し、機器別バンクを本文中へ回す。
     // 未公開のあいだは getMagazine が null を返すので、これまでどおりバンクだけが出る。
     if (getMagazine('pipe-work-1-r8-yosou')) {

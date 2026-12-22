@@ -172,11 +172,13 @@ doboku-note は複数の資格試験を扱うが、試験ごとに「**何を / 
 - 出題テーマの入力は `content/note/技術士水産部門/出題テーマ_R01-R08.md`（問題文は転載しない）。一次の専門科目（水産部門）16 回分 `pe-first-stage/*-fisheries` へは選択科目のガイドから一覧でつなぐ。
 - 運営者は水産部門の合格者ではない。合格者・合格答案を名乗らない（`src/config/author.ts` の資格だけを書く）。
 
-### 新資格メモ: 管工事施工管理技士（`pipe-work`、2026-11-04 展開中へ昇格・ガイドのみ）
+### 新資格メモ: 管工事施工管理技士（`pipe-work`、2026-11-04 展開中へ昇格・2026-12-22 に第一次検定の過去問を追加）
 
-- groups = guide のみ（受験ガイド 4 本: 試験概要・施工記述・工程表・学習計画）。variant=civil / テーマ色 `--exam-pipe-work`（`#1d6a7a`・note カバーの管工事色と同一）。ExamKey は `pipe-work`、商品は `pipe-work-sekou-kijutsu-bank`（note 単品）を全ガイドの top CTA に置く。
+- groups = guide（受験ガイド: 試験概要・施工記述・工程表・学習計画）と primary（第一次検定の令和4〜8年度。1級は `primary-rNN-1kyu-a`・`-b`、2級は `primary-rNN-2kyu-zenki`・`-kouki`。問題文つき・問題台帳は `pipe-work-1`・`pipe-work-2`）。variant=civil / テーマ色 `--exam-pipe-work`（`#1d6a7a`・note カバーの管工事色と同一）。ExamKey は `pipe-work`、商品は `pipe-work-sekou-kijutsu-bank`（note 単品）を全ガイドの top CTA に置く。
 - 第二次検定は令和6年度から「施工記述」（試験側が機器を指定）。問題文・図は転載せず、出題分析は `content/note/管工事/第二次検定-出題分析.md`。日程・受験者数は `exam-calendar.json` / `exam-stats.json`（JCTC 照合済み）。
-- 運営者は 1級管工事施工管理技士で、技術士（上下水道部門）でもある。発注者として給水装置工事・排水設備の審査と占用許可に携わった（2026-11-17 運営者の申告。資格の正本は `src/config/author.ts`）。空調は公的資料（公共建築工事標準仕様書）で照合する。合格を保証しない。択一の過去問は DN-0454。
+- 運営者は 1級管工事施工管理技士で、技術士（上下水道部門）でもある。発注者として給水装置工事・排水設備の審査と占用許可に携わった（2026-11-17 運営者の申告。資格の正本は `src/config/author.ts`）。空調は公的資料（公共建築工事標準仕様書）で照合する。合格を保証しない。
+- 建築（`building-construction`）の第一次検定は、実施機関の建設業振興基金が問題の転載を禁じているので問題文・選択肢を写さない。公式 PDF の該当ページへのリンク・正答・独自解説だけを `primary-rNN-1kyu`・`primary-rNN-2kyu-zenki` などに置き、`officialQuestions` を付けず、問題台帳の対象にもしない（DN-1523）。
+- 測量士の午後（`surveyor/gogo-rNN`・group は past-exam）は、問題文・公式の解答・使う式と要点までを載せる。代入後の途中式は有料マガジン `surveyor-gogo-bunya-magazine` の中身なので書かない（DN-1522）。
 
 ### 新資格メモ: RCCM（`rccm`、2026-09-16 新設・**ガイドのみ**）
 
