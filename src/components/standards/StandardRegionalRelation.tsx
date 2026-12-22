@@ -19,11 +19,16 @@ const [baseAgency = 'mlit', baseDocument = 'common'] = (comparisonJson as unknow
 const linkClass = 'text-(--accent) underline underline-offset-4';
 const boxClass = 'mt-4 mb-8 rounded-card-sm border border-(--rule-soft) px-4 py-3 text-px-14 leading-[1.8] text-(--ink-body) dark:border-(--rule-soft)';
 
+/** 比較の基準（国交省版の共通仕様書）か */
+export function isStandardBaseDocument(document: StandardDocument): boolean {
+  return document.agencyId === baseAgency && document.documentId === baseDocument;
+}
+
 export default function StandardRegionalRelation({ document }: { document: StandardDocument }) {
   if (document.role !== 'common') return null;
   const base = getStandardDocument(baseAgency, baseDocument);
   if (!base) return null;
-  const isBase = document.agencyId === baseAgency && document.documentId === baseDocument;
+  const isBase = isStandardBaseDocument(document);
 
   if (isBase) {
     const same = rows.filter((row) => row.status === 'identical' && !(row.amendedChapterIds?.length));

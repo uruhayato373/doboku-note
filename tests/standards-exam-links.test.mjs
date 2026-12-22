@@ -104,6 +104,6 @@ test('ページの差し込み: 国交省版にだけ全組を出し、行き先
   assert.equal(r.inserted, r.items);
   assert.ok(r.sectionPages > 0, '節ページの表示形式を検査している');
   assert.equal(r.hrefs.length, r.entries, '全組にリンクがある');
-  for (const href of r.hrefs) assert.match(href, /^\/exam\/civil-construction-[12]\/primary\/h\d\d(?:-[ab])?#問題-no\d+$/u);
+  for (const href of r.hrefs) assert.match(href, /^\/exam\/civil-construction-[12]\/primary\/[hr]\d\d(?:-(?:[ab]|zenki|kouki))?#問題-no\d+$/u);
   assert.deepEqual(r.none, []);
 });
