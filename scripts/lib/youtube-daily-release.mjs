@@ -8,6 +8,7 @@
  *   （関連動画は親が公開されてから Studio で設定するので、毎晩の実行で設定してから予約できる間を空ける）
  * - 投稿（アップロード）の本数に 1 日の上限は置かない（2026-11-11・運営者の決定。アップロードは別枠の 100 本/日で、実際の本数はそれより十分少ない）
  */
+import { join } from 'node:path';
 import { parsePubId } from './content-registry.mjs';
 import { liveParents, SHORT_AFTER_PARENT_HOURS } from './shorts-release.mjs';
 
@@ -21,6 +22,11 @@ export function shortRestoreArgs(pubId) {
 }
 
 export { SHORT_AFTER_PARENT_HOURS };
+
+/** 描画の作業場を持つ checkout を roots の順（先頭がメインの作業ツリー）に探す。描画の記録が揃った所だけを返す */
+export function findRenderWorkspace(roots, work, exists) {
+  return roots.map((root) => join(root, '.tmp/video-render', work)).find((dir) => exists(join(dir, 'render-manifest.json'))) ?? null;
+}
 
 /**
  * 今日の作業の一覧を作る。

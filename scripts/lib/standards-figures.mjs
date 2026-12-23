@@ -19,6 +19,9 @@
  *
  * 生成器（build-standard-articles.mjs）はこの台帳を読んでキャプションの位置に <ArticleImage> を差し込み、
  * check-standard-articles（検査 20）が「図の SourceRef ごとに画像がある」ことと、台帳と章記事の食い違いを見る。
+ *   - tableGroup（任意）は、表の「測定箇所」の欄の図（施工管理基準・DN-1521）。キャプションの行を持たないので、章記事でなく
+ *     工種ごとに組み直した表示（chapters/*.grouped.json）の、sourceRef のページの表で上から tableGroup 番目（0 始まり）の工種に置く。
+ *     label は 1 つの工種に図が何枚もあるときの図の題、displayWidth は画面での幅の上限（px）
  */
 
 import { existsSync, readFileSync } from 'node:fs';
@@ -56,9 +59,19 @@ export function validateFigureEntry(entry) {
     problems.push('bbox が [x0, y0, x1, y1]（x0<x1・y0<y1 の整数）でない');
   }
   if (!Number.isInteger(entry.width) || !Number.isInteger(entry.height) || entry.width < 1 || entry.height < 1) problems.push('width・height が正の整数でない');
+  if (entry.tableGroup !== undefined && (!Number.isInteger(entry.tableGroup) || entry.tableGroup < 0)) problems.push('tableGroup が 0 以上の整数でない');
   if (typeof entry.file === 'string' && !/^[A-Za-z0-9][A-Za-z0-9._-]*\.webp$/.test(entry.file)) problems.push('file が webp のファイル名でない');
   if (entry.review?.status !== 'approved') problems.push(`照合で承認されていない（review.status=${entry.review?.status}）`);
   return problems;
+}
+
+/** 表の「測定箇所」の欄の図か（章記事でなく grouped の表示に置く） */
+export const isTableGroupFigure = (entry) => entry.tableGroup !== undefined;
+
+/** grouped の表示用: 章の (pages, tableGroup) → 図の Markdown の列。tableGroup を省くとその表の図の全部。 */
+export function tableFiguresOf(documentKey, chapterId, ledger = loadFigureLedger(documentKey)) {
+  const entries = (ledger?.figures ?? []).filter((e) => isTableGroupFigure(e) && e.chapterId === chapterId && e.review?.status === 'approved');
+  return (pages, group) => entries.filter((e) => e.sourceRef === pages && (group === undefined || e.tableGroup === group)).map((e) => renderFigureImage(documentKey, e));
 }
 
 /** 生成器用: (chapterId, sourceRef, caption) → 台帳の 1 件。承認された件だけを引く。重複は投げる。 */
@@ -77,7 +90,9 @@ export function figureLookup(documentKey) {
 /** 章記事に差し込む <ArticleImage>（alt はキャプション）。 */
 export function renderFigureImage(documentKey, entry) {
   const alt = entry.caption.replace(/"/g, '&quot;');
-  return `<ArticleImage src="${figureImageSrc(documentKey, entry.file)}" alt="${alt}" width="${entry.width}" height="${entry.height}" size="medium" />`;
+  const label = entry.label ? ` caption="${entry.label.replace(/"/g, '&quot;')}"` : '';
+  const cap = entry.displayWidth ? ` maxDisplayWidth="${entry.displayWidth}"` : '';
+  return `<ArticleImage src="${figureImageSrc(documentKey, entry.file)}" alt="${alt}"${label} width="${entry.width}" height="${entry.height}" size="medium"${cap} />`;
 }
 
 /**
