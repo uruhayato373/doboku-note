@@ -2,7 +2,9 @@
  * MDX一括コンパイル検証スクリプト
  *
  * 全MDXファイルを @mdx-js/mdx でコンパイルし、エラーを検出する。
- * npm run build（2-5分）より高速（30秒程度）。
+ * npm run build（2-5分）より高速。ファイルを worker に分けて並列にコンパイルする
+ * （1 件ずつ順に処理すると CI で 180 秒の上限に達した・DN-1531）。
+ * worker の失敗と検査件数の不足は合格にしない（exit 1）。
  *
  * Usage:
  *   npm run validate-mdx              # 全ファイル検証
@@ -10,7 +12,9 @@
  */
 
 import { readdirSync, readFileSync, statSync, existsSync } from "fs";
+import { availableParallelism } from "os";
 import { join, relative } from "path";
+import { isMainThread, parentPort, Worker, workerData } from "worker_threads";
 import matter from "gray-matter";
 import { compileMDX } from "next-mdx-remote/rsc";
 import remarkMath from "remark-math";
@@ -20,6 +24,8 @@ import { checkLineEndings as detectLineEndingIssue } from "../lib/line-endings.m
 import { REPO_ROOT, SITE_CONTENT_ROOT } from "../lib/repository-paths.mjs";
 
 const CONTENT_DIR = SITE_CONTENT_ROOT;
+const MAX_WORKERS = 4;
+const MIN_FILES_PER_WORKER = 50;
 
 // ── File scanner (from generate-search-index.mjs) ──
 
@@ -59,6 +65,45 @@ async function compileMdx(content) {
   });
 }
 
+// ── Validation ──
+
+async function validateFiles(files) {
+  const errors = [];
+  let checked = 0;
+  for (const file of files) {
+    checked++;
+    try {
+      const raw = readFileSync(file, "utf-8");
+      const lineEndingError = checkLineEndings(raw, file);
+      if (lineEndingError) {
+        errors.push({ file, error: lineEndingError });
+        continue; // Skip compile if line endings are broken
+      }
+      const { content } = matter(raw);
+      await compileMdx(content);
+    } catch (e) {
+      const msg = e.message || "Unknown error";
+      // Extract the meaningful part of the error (skip the [next-mdx-remote] prefix)
+      const meaningful = msg.replace(/^\[next-mdx-remote\] error compiling MDX:\s*/i, "").split("\n")[0];
+      errors.push({ file, error: meaningful || msg.split("\n").slice(0, 3).join(" ") });
+    }
+  }
+  return { checked, errors };
+}
+
+function runWorker(files) {
+  return new Promise((resolve, reject) => {
+    let result = null;
+    const worker = new Worker(new URL(import.meta.url), { workerData: { files } });
+    worker.on("message", (message) => { result = message; });
+    worker.on("error", reject);
+    worker.on("exit", (code) => {
+      if (code === 0 && result) resolve(result);
+      else reject(new Error(`worker が結果を返さずに終了した（exit ${code}）`));
+    });
+  });
+}
+
 // ── Main ──
 
 async function main() {
@@ -69,46 +114,26 @@ async function main() {
   if (args.length > 0) {
     // Validate specific files
     files = args.filter((f) => existsSync(f));
-    if (files.length === 0) {
-      console.error("No valid files provided.");
-      process.exit(1);
-    }
   } else {
     // Validate all MDX files
     files = scanMdxFiles(CONTENT_DIR);
   }
+  if (files.length === 0) {
+    console.error(scanAll ? "検査対象の MDX が 0 件（検査不成立）" : "No valid files provided.");
+    process.exit(1);
+  }
 
-  console.log(`Validating ${files.length} MDX files...\n`);
+  const workers = Math.max(1, Math.min(MAX_WORKERS, availableParallelism(), Math.ceil(files.length / MIN_FILES_PER_WORKER)));
+  console.log(`Validating ${files.length} MDX files (${workers} workers)...\n`);
 
-  const errors = [];
-  let checked = 0;
-
-  for (const file of files) {
-    checked++;
-    const raw = readFileSync(file, "utf-8");
-
-    // 1. Line ending check
-    const lineEndingError = checkLineEndings(raw, file);
-    if (lineEndingError) {
-      errors.push({ file, error: lineEndingError });
-      continue; // Skip compile if line endings are broken
-    }
-
-    // 2. MDX compile check
-    try {
-      const { content } = matter(raw);
-      await compileMdx(content);
-    } catch (e) {
-      const msg = e.message || "Unknown error";
-      // Extract the meaningful part of the error (skip the [next-mdx-remote] prefix)
-      const meaningful = msg.replace(/^\[next-mdx-remote\] error compiling MDX:\s*/i, "").split("\n")[0];
-      errors.push({ file, error: meaningful || msg.split("\n").slice(0, 3).join(" ") });
-    }
-
-    // Progress indicator (every 100 files)
-    if (checked % 100 === 0) {
-      process.stdout.write(`  ${checked}/${files.length} checked...\r`);
-    }
+  // 重い記事は同じフォルダに固まるので、連続した範囲でなく 1 件おきに配る
+  const chunks = Array.from({ length: workers }, (_, n) => files.filter((_file, i) => i % workers === n));
+  const results = workers === 1 ? [await validateFiles(files)] : await Promise.all(chunks.map(runWorker));
+  const errors = results.flatMap((r) => r.errors);
+  const checked = results.reduce((sum, r) => sum + r.checked, 0);
+  if (checked !== files.length) {
+    console.error(`検査件数が合わない: 対象 ${files.length} 件 / 実検査 ${checked} 件（検査不成立）`);
+    process.exit(1);
   }
 
   // ── Results ──
@@ -116,7 +141,7 @@ async function main() {
   console.log(`\n${"=".repeat(60)}`);
 
   if (errors.length === 0) {
-    console.log(`✓ All ${files.length} MDX files validated successfully.`);
+    console.log(`✓ All ${checked} MDX files validated successfully.`);
     process.exit(0);
   } else {
     console.error(`✗ ${errors.length} error(s) found:\n`);
@@ -129,4 +154,11 @@ async function main() {
   }
 }
 
-main();
+if (isMainThread) {
+  main().catch((e) => {
+    console.error(`検査を完了できなかった: ${e.message}`);
+    process.exit(1);
+  });
+} else {
+  parentPort.postMessage(await validateFiles(workerData.files));
+}
