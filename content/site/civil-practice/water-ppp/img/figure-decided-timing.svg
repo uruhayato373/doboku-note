@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="導入検討から事業開始までの流れと決定済みになる時点の図。レベル4は実施方針の公表、レベル3.5は募集要項等の公表で、交付申請までに済ませる">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555;text-anchor:middle}.b{font-weight:bold;fill:#1a3a5c}.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.l{text-anchor:start}.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.su{fill:#f5f5f5;stroke:#d7d7d7}</style><marker id="c" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0L9,4L0,8z" fill="#2e6da4"/></marker><marker id="w" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0L9,4L0,8z" fill="#d4a017"/></marker></defs>
+<text x="200" y="20" class="b">時間の流れ（上から下）</text>
+<rect class="su" x="112" y="32" width="176" height="44" rx="6"/>
+<text x="200" y="51" class="n">導入検討</text>
+<text x="200" y="68">可能性調査・市場調査</text>
+<path d="M200,76V127" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<rect class="br" x="112" y="128" width="176" height="32" rx="6"/>
+<text x="200" y="149" class="n">実施方針の公表</text>
+<path d="M200,160V231" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<rect class="br" x="112" y="232" width="176" height="32" rx="6"/>
+<text x="200" y="253" class="n">募集要項等の公表</text>
+<path d="M200,264V391" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<rect class="su" x="112" y="392" width="176" height="32" rx="6"/>
+<text x="200" y="413" class="n">事業者の選定・契約</text>
+<path d="M200,424V451" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<rect class="su" x="112" y="452" width="176" height="32" rx="6"/>
+<text x="200" y="473" class="n">事業開始</text>
+<path d="M288,144H303" fill="none" stroke="#3a7d44" stroke-width="2"/>
+<rect class="po" x="304" y="116" width="90" height="56" rx="6"/>
+<text x="349" y="134" class="b">レベル4</text>
+<text x="349" y="150" class="b">ここで</text>
+<text x="349" y="165" class="b">決定済み</text>
+<path d="M112,144H97" fill="none" stroke="#8a8a8a" stroke-width="2"/>
+<rect class="su" x="6" y="116" width="90" height="56" rx="6"/>
+<text x="51" y="134" class="b">レベル3.5</text>
+<text x="51" y="150">これだけでは</text>
+<text x="51" y="165">足りない</text>
+<path d="M112,248H97" fill="none" stroke="#3a7d44" stroke-width="2"/>
+<rect class="po" x="6" y="220" width="90" height="56" rx="6"/>
+<text x="51" y="238" class="b">レベル3.5</text>
+<text x="51" y="254" class="b">ここで</text>
+<text x="51" y="269" class="b">決定済み</text>
+<text x="58" y="86">募集要項の公表まで</text>
+<text x="58" y="101">2〜3年が目安</text>
+<path d="M288,248H352V283" fill="none" stroke="#d4a017" stroke-width="2" marker-end="url(#w)"/>
+<rect class="wa" x="224" y="284" width="170" height="56" rx="6"/>
+<text x="309" y="302" class="n">交付申請</text>
+<text x="309" y="318">公表はこの時までに</text>
+<text x="309" y="333">済ませておく</text>
+<text x="309" y="358">早期着工でさかのぼる</text>
+<text x="309" y="373">場合はその日まで</text>
+<text x="98" y="330">レベル3.5で入札・</text>
+<text x="98" y="346">公募以外で選ぶ場合は</text>
+<text x="98" y="362" class="b">契約締結が決定済み</text>
+<path d="M98,370V408H111" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+
+</svg>

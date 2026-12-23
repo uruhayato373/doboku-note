@@ -130,7 +130,10 @@ export function figureColumnNotes(text) {
   return s.split(/[ \n]+/u).filter((token) => /。|、|\S：\S|^[Ⓐ-Ⓩ]\S{3,}|^.は\S{3,}|^中心線の変位$/u.test(token));
 }
 
-function renderPart(part, raw, { varying, key, unit, previous }) {
+/** 工種ごとの束の番号（表の中で上から 0 始まり・部分表をまたいで通し）に当たる「測定箇所」の図を返す関数の既定（図なし） */
+const NO_FIGURES = () => [];
+
+function renderPart(part, raw, { varying, key, unit, previous, figuresOf, firstGroup }) {
   const { names, roles, items, values, type } = classifyGroupedTable(part);
   const blocks = [];
   const coverage = [];
@@ -151,9 +154,13 @@ function renderPart(part, raw, { varying, key, unit, previous }) {
   const headerLabels = (indices) => indices.map((c) => unique(part.header.slice(1).map((h) => h[c])).join(' ／ ') || '規格値');
   const isEmptyRow = (row) => [...items, ...values].every((c) => !row[c]);
   const noteText = (row) => roles.flatMap((role, c) => role === 'note' && row[c] ? [row[c]] : []);
-  for (const group of groups) {
-    // 前の表の続きで図だけの行（鋼製堰堤 p.138）は、見出しと空の表を出さない
-    if (group.rows.every(({ row }) => isEmptyRow(row) && !noteText(row).length)) continue;
+  for (const [index, group] of groups.entries()) {
+    const images = figuresOf(firstGroup + index);
+    // 前の表の続きで図だけの行（鋼製堰堤 p.138）は、見出しと空の表を出さない（図があれば図だけを出す）
+    if (group.rows.every(({ row }) => isEmptyRow(row) && !noteText(row).length)) {
+      if (images.length) blocks.push('**測定箇所**', ...images);
+      continue;
+    }
     const hs = headings(group.rows[0].row, names, varying, key);
     hs.forEach((h, i) => {
       if (previous[i] === undefined || groupValue(previous[i]) !== groupValue(h)) {
@@ -243,15 +250,18 @@ function renderPart(part, raw, { varying, key, unit, previous }) {
     const figureNotes = unique(figures.flatMap(figureColumnNotes));
     const codeNotes = unique(roles.flatMap((role, c) => role === 'code' ? group.rows.map(({ row }) => splitCode(row[c])[1]) : []));
     if (codeNotes.length) blocks.push('**摘要**', ...codeNotes.map(escape));
-    if (figureNotes.length) blocks.push('**測定箇所**', ...figureNotes.map(escape));
+    if (images.length || figureNotes.length) blocks.push('**測定箇所**', ...images, ...figureNotes.map(escape));
     // 図ラベルの代わりの原本リンクは表ごとに出さない（同じ PDF への繰り返しになる。2026-11-15 運営者判断）。
     // 原本へはページ末の出典表示（StandardsAttribution）の「原本PDF（p.N〜M）」1 か所から開く。
   }
-  return { ok: true, markdown: blocks.join('\n\n'), coverage };
+  return { ok: true, markdown: blocks.join('\n\n'), coverage, groupCount: groups.length };
 }
 
-/** canonical の marker を保持したまま表示だけ差し替える。records は生成器の照合成功順。 */
-export function projectGroupedChapter(markdown, records, { sourceUrl }) {
+/**
+ * canonical の marker を保持したまま表示だけ差し替える。records は生成器の照合成功順。
+ * figuresOf(pages, group) は、その表の group 番目の工種の「測定箇所」に置く図の Markdown の列（台帳 figures.json の tableGroup）。
+ */
+export function projectGroupedChapter(markdown, records, { sourceUrl, figuresOf = NO_FIGURES }) {
   const varying = varyingGroups(records);
   const previous = [];
   const tables = [];
@@ -268,14 +278,20 @@ export function projectGroupedChapter(markdown, records, { sourceUrl }) {
     const blocks = [];
     if (prepared.ok) {
       const unit = prepared.parts.find((p) => p.kind !== 'table' && /^単位[：:]/u.test(p.text ?? ''))?.text ?? (prepared.parts.some((p) => p.kind === 'table' && classifyGroupedTable(p).type !== 'quality') ? '単位：mm' : null);
+      let firstGroup = 0;
+      const hasFigures = figuresOf(pages).length > 0;
       for (const [index, part] of prepared.parts.entries()) {
         if (part.kind === 'table') {
-          const rendered = renderPart(part, prepared.raw[index], { varying, key, sourceUrl, pages, unit, previous });
+          const rendered = renderPart(part, prepared.raw[index], { varying, key, sourceUrl, pages, unit, previous, firstGroup, figuresOf: (group) => figuresOf(pages, group) });
           if (!rendered.ok) { result.ok = false; result.reason = rendered.reason; break; }
+          firstGroup += rendered.groupCount;
           blocks.push(rendered.markdown);
           result.coverage.push(...rendered.coverage.map((cell) => ({ part: index, ...cell })));
-        } else if (part.kind === 'verbatim') blocks.push(key === '39a76733f2e3e2fa'
-          ? 'd＝D÷(n－1)' : `測定箇所・計算式の図：原本 p.${pages}`);
+        } else if (part.kind === 'verbatim') {
+          // 計算式の図が切り出してあれば（アンカー工の d＝√(x²＋y²)）、原本への案内は出さない
+          if (key === '39a76733f2e3e2fa') blocks.push('d＝D÷(n－1)');
+          else if (!hasFigures) blocks.push(`測定箇所・計算式の図：原本 p.${pages}`);
+        }
         else if (part.text !== unit && part.text !== '（次頁に続く）') blocks.push(escape(part.text));
       }
     }

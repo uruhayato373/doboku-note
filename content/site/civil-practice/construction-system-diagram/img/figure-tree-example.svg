@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の市道改良工事の体系図。元請A社の下に一次B社とC社、B社の下に二次D社。建設業法の項目と安全衛生の欄を色分け">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#1a3a5c}.h{font-size:13px;font-weight:bold}.m{fill:#555}.c{text-anchor:middle}rect,path,line{stroke-width:1.5}.b{fill:#e8f0fe;stroke:#2e6da4}.g{fill:#d0e8d0;stroke:#3a7d44}.w{fill:#fff3cd;stroke:#d4a017}.s{fill:#f5f5f5;stroke:#d7d7d7}.p{fill:#fff;stroke:#2e6da4}.l{fill:none;stroke:#2e6da4}.n{fill:none;stroke:#8a8a8a}.d{stroke-dasharray:4 3}</style></defs>
+<text x="8" y="16" class="h">架空の例：市道改良工事の体系図</text>
+<rect class="b" x="8" y="26" width="14" height="12" rx="2"/>
+<text x="26" y="36">建設業法の表示項目</text>
+<rect class="w d" x="156" y="26" width="14" height="12" rx="2"/>
+<text x="174" y="36">項目外（安全衛生の欄）</text>
+<rect class="b" x="8" y="48" width="270" height="76" rx="6"/>
+<text x="16" y="65" class="h">元請 A社（作成した建設業者）</text>
+<text x="16" y="83">工事の名称・工期／発注者</text>
+<text x="16" y="99">主任技術者または監理技術者の氏名</text>
+<text x="16" y="115">置くとき：補佐・専門技術者（担当工事も）</text>
+<rect class="w d" x="288" y="48" width="104" height="76" rx="6"/>
+<text x="340.0" y="83.0" class="c">元方安全衛生</text>
+<text x="340.0" y="99.0" class="c">管理者</text>
+<path class="l" d="M20 124V372H40"/>
+<path class="l" d="M20 184H40"/>
+<rect class="b" x="40" y="140" width="352" height="88" rx="6"/>
+<text x="52" y="157" class="h">一次 B社　土工・床掘り</text>
+<text x="52" y="176">代表者の氏名／一般・特定の別／許可番号</text>
+<text x="52" y="192">工事の内容・工期／特定専門工事の有無</text>
+<text x="52" y="208">主任技術者の氏名</text>
+<text x="52" y="223">専門技術者と担当工事（置くとき）</text>
+<rect class="w d" x="300" y="196" width="88" height="28" rx="3"/>
+<text x="344" y="214" class="c">安全衛生責任者</text>
+<path class="l" d="M56 228V292H72"/>
+<rect class="b" x="72" y="244" width="320" height="88" rx="6"/>
+<text x="84" y="261" class="h">二次 D社　掘削土の運搬</text>
+<text x="84" y="280">代表者の氏名／一般・特定の別／許可番号</text>
+<text x="84" y="296">工事の内容・工期／特定専門工事の有無</text>
+<text x="84" y="312">主任技術者の氏名</text>
+<text x="84" y="327">専門技術者と担当工事（置くとき）</text>
+<rect class="w d" x="300" y="300" width="88" height="28" rx="3"/>
+<text x="344" y="318" class="c">安全衛生責任者</text>
+<rect class="b" x="40" y="348" width="352" height="88" rx="6"/>
+<text x="52" y="365" class="h">一次 C社　舗装</text>
+<text x="52" y="384">代表者の氏名／一般・特定の別／許可番号</text>
+<text x="52" y="400">工事の内容・工期／特定専門工事の有無</text>
+<text x="52" y="416">主任技術者の氏名</text>
+<text x="52" y="431">専門技術者と担当工事（置くとき）</text>
+<rect class="w d" x="300" y="404" width="88" height="28" rx="3"/>
+<text x="344" y="422" class="c">安全衛生責任者</text>
+<text x="8" y="456" class="h">D社はB社の下に、C社はA社の直下につなぐ</text>
+<text x="8" y="474" class="m">無許可の下請は、商号・代表者名・工事の内容と工期だけ</text>
+<text x="8" y="491" class="m">特定専門工事に当たると、主任技術者がいないことがある</text>
+</svg>

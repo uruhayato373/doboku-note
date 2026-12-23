@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T08:52:53.934Z",
+    "generated_at": "2026-12-23T23:09:15.418Z",
     "path": "content/site/**/img/*.svg",
     "file": null,
     "note": "exam crop dirs (h*-primary, primary-h*) are audited for HIGH only — design/canvas patterns are left to figure-crop-auditor"
   },
   "summary": {
-    "scanned_files": 1641,
-    "matched_files": 1641,
+    "scanned_files": 1868,
+    "matched_files": 1868,
     "parse_errors": 0,
-    "exam_crops_high_only": 24,
-    "files_with_issues": 121,
-    "total_findings": 254,
+    "exam_crops_high_only": 25,
+    "files_with_issues": 128,
+    "total_findings": 265,
     "by_severity": {
       "HIGH": 0,
-      "MEDIUM": 124,
+      "MEDIUM": 135,
       "LOW": 130
     },
     "by_pattern": {
       "P11-concept-title": 37,
       "P4-tiny-font": 130,
       "P5-wide-viewbox": 44,
-      "P2-text-overlap": 8,
-      "P9-text-rect-overflow": 23,
+      "P2-text-overlap": 13,
+      "P9-text-rect-overflow": 29,
       "P3-missing-role": 2,
       "P3-missing-aria": 2,
       "P9-text-shape-overlap": 4,
@@ -1384,6 +1384,54 @@
       "detail": "allowlist 外の色: C（svg-tokens.json の colorsAllowList 参照）"
     },
     {
+      "file": "content/site/civil-practice/pre-disaster-road-width-evidence/img/figure-scale-reading.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「これは路肩・側溝・法面などの合」が rect(x=10,w=380) 右端 x=390 を超過（bbox 右端 x=395）"
+    },
+    {
+      "file": "content/site/civil-practice/multiple-agency-inquiries-deadline-list/img/figure-inquiry-deadline-list.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「第43日」と「照会 6/10　期限 第25日」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/multi-year-works-payment-year-allocation/img/figure-year-end-partial-payment.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「年度1：実績7,000＞予定6」が rect(x=40,w=320) 右端 x=360 を超過（bbox 右端 x=371）"
+    },
+    {
+      "file": "content/site/civil-practice/multi-year-works-payment-year-allocation/img/figure-year-end-partial-payment.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「履行のあった日の属する年度（施」が rect(x=40,w=320) 右端 x=360 を超過（bbox 右端 x=373）"
+    },
+    {
+      "file": "content/site/civil-practice/multi-year-works-payment-year-allocation/img/figure-year-end-partial-payment.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「部分払の各回の置き方は、団体の」が rect(x=40,w=320) 右端 x=360 を超過（bbox 右端 x=371）"
+    },
+    {
+      "file": "content/site/civil-practice/ict-correction-eligibility-check/img/figure-correction-eligibility-matrix.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「○」と「×」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/ict-correction-eligibility-check/img/figure-correction-eligibility-matrix.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「○」と「補正の対象になる手法（令和8年」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/ict-correction-eligibility-check/img/figure-correction-eligibility-matrix.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「×」と「補正の対象になる手法（令和8年」の bbox が重複"
+    },
+    {
       "file": "content/site/civil-practice/ict-construction-workflow/img/figure-method-narrowing.svg",
       "pattern": "P9-text-rect-overflow",
       "severity": "MEDIUM",
@@ -1412,6 +1460,24 @@
       "pattern": "P9-text-rect-overflow",
       "severity": "MEDIUM",
       "detail": "「鉄筋間隔程度離して両側に走査線」が rect(x=24,w=352) 右端 x=376 を超過（bbox 右端 x=381）"
+    },
+    {
+      "file": "content/site/civil-practice/box-culvert-ground-change-recheck/img/figure-culvert-before-after-improvement.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「改良 深さ2.0m」が rect(x=250,w=60) 右端 x=310 を超過（bbox 右端 x=321）"
+    },
+    {
+      "file": "content/site/civil-practice/average-end-area-earthwork-sheet-check/img/figure-check-table.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「両端（小数1位止め）」と「2位止め」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/adjacent-damage-sites-one-work-unit-check/img/figure-prefecture-city-boundary.svg",
+      "pattern": "P9-text-rect-overflow",
+      "severity": "MEDIUM",
+      "detail": "「管理の境界」が rect(x=100,w=60) 右端 x=160 を超過（bbox 右端 x=167）"
     },
     {
       "file": "content/site/civil-construction-2/guide-quality-management/img/figure-acceptance-criteria.svg",
@@ -1740,6 +1806,7 @@
     "content/site/pe-comprehensive-management/h24-primary/img/bpt-distribution-unknown-ii-1-28.svg",
     "content/site/pe-comprehensive-management/h24-primary/img/bpt-distribution-known-ii-1-28.svg",
     "content/site/pe-comprehensive-management/h24-primary/img/affinity-diagram-ii-1-3.svg",
+    "content/site/civil-construction-1/primary-h29-b/img/h29-b-fig-27.svg",
     "content/site/civil-construction-1/primary-h29-b/img/h29-b-fig-03-cp.svg",
     "content/site/civil-construction-1/primary-h29-b/img/h29-b-fig-02.svg",
     "content/site/civil-construction-1/primary-h28-a/img/h28-a-fig-13.svg",

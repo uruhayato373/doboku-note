@@ -1,0 +1,60 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="通常の査定と早期確認型査定の流れを時間順に2本並べた図。金額が決まるのは通常は査定、早期確認型は後査定">
+<defs><style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.h{font-size:14px;font-weight:bold;fill:#1a3a5c}
+.b{font-size:13px;font-weight:bold;fill:#1a3a5c}
+.s{font-size:11px}
+.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.red{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sur{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#d7d7d7;stroke-width:1.5;fill:none}
+.x{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+</defs>
+<text x="100" y="20" class="h c">通常の査定</text>
+<text x="300" y="20" class="h c">早期確認型査定</text>
+<path class="l" d="M200,8V440"/>
+<circle cx="100" cy="46" r="6" class="red"/><circle cx="300" cy="46" r="6" class="red"/>
+<text x="112" y="50">被災</text>
+<text x="312" y="50">被災</text>
+<path class="a" d="M100,52V92" marker-end="url(#ah)"/>
+<path class="a" d="M300,52V80" marker-end="url(#ah)"/>
+<rect x="14" y="94" width="172" height="70" rx="6" class="brand"/>
+<text x="100" y="115" class="b c">測量・設計・積算</text>
+<text x="100" y="133" class="s c">目論見書と設計書を</text>
+<text x="100" y="151" class="s c">そろえて申請</text>
+<rect x="214" y="82" width="172" height="70" rx="6" class="brand"/>
+<text x="300" y="103" class="b c">前査定</text>
+<text x="300" y="121" class="s c">被害報告額で申請し</text>
+<text x="300" y="139" class="s c">現地で範囲を固める</text>
+<path class="a" d="M100,164V252" marker-end="url(#ah)"/>
+<path class="a" d="M300,152V172" marker-end="url(#ah)"/>
+<rect x="214" y="174" width="172" height="56" rx="6" class="brand"/>
+<text x="300" y="197" class="b c">詳細設計・積算</text>
+<text x="300" y="215" class="s c">前査定の後にそろえる</text>
+<path class="a" d="M300,230V252" marker-end="url(#ah)"/>
+<rect x="14" y="254" width="172" height="80" rx="6" class="warn"/>
+<text x="100" y="280" class="b c">査定</text>
+<text x="100" y="298" class="h c">金額が決まる</text>
+<text x="100" y="316" class="s c">目安は被災後2か月以内</text>
+<path class="red" d="M28,245l9,9l-9,9l-9,-9z"/>
+<rect x="214" y="254" width="172" height="80" rx="6" class="warn"/>
+<text x="300" y="280" class="b c">後査定</text>
+<text x="300" y="298" class="h c">金額が決まる</text>
+<text x="300" y="316" class="s c">詳細設計の後</text>
+<path class="red" d="M228,245l9,9l-9,9l-9,-9z"/>
+<path class="a" d="M100,334V382" marker-end="url(#ah)"/>
+<path class="a" d="M300,334V382" marker-end="url(#ah)"/>
+<rect x="14" y="384" width="172" height="52" rx="6" class="pos"/>
+<text x="100" y="414" class="b c">発注・着手</text>
+<rect x="214" y="384" width="172" height="52" rx="6" class="pos"/>
+<text x="300" y="414" class="b c">発注・着手</text>
+<text x="200" y="464" class="s c">前査定の時期は発災の終息から1か月程度が目安</text>
+<text x="200" y="484" class="s c">上から下へ進む順序（間隔は日数に比例しない）</text>
+
+</svg>

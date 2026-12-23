@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { releaseQueue, shortRestoreArgs } from '../scripts/lib/youtube-daily-release.mjs';
+import { findRenderWorkspace, releaseQueue, shortRestoreArgs } from '../scripts/lib/youtube-daily-release.mjs';
 
 const NOW = Date.parse('2026-11-12T12:30:00Z'); // JST 21:30
 const lf = (work, extra = {}) => ({ id: `e/${work}/youtube.longform`, channel: 'youtube', format: 'longform', exam: 'e', work, status: 'qa_passed', media: { video: 'v' }, ...extra });
@@ -65,4 +65,13 @@ test('予約の前に素材を戻すため、ショートの公開 ID から res
   assert.deepEqual(shortRestoreArgs('pe-construction/toan-kousei-template/youtube.short.point-koukarisk-2'), { pack: 'pe-construction/toan-kousei-template', key: 'point-koukarisk-2' });
   assert.throws(() => shortRestoreArgs('pe-construction/toan-kousei-template/youtube.longform'), /ショート/);
   assert.throws(() => shortRestoreArgs('not-an-id'), /ショート/);
+});
+
+test('描画の作業場は、メインの作業ツリーを先に、無ければほかの worktree から探す（DN-1533）', () => {
+  const has = (...files) => (path) => files.includes(path);
+  const main = '/repo/.tmp/video-render/v1', other = '/repo/wt/.tmp/video-render/v1';
+  const roots = ['/repo', '/repo/wt'];
+  assert.equal(findRenderWorkspace(roots, 'v1', has(`${main}/render-manifest.json`, `${other}/render-manifest.json`)), main);
+  assert.equal(findRenderWorkspace(roots, 'v1', has(`${other}/render-manifest.json`)), other);
+  assert.equal(findRenderWorkspace(roots, 'v1', has(other)), null, '描画の記録が無いフォルダは使わない');
 });

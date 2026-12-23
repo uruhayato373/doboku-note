@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="漁港の平面模式図（架空の例）。用地の施設は貸付け、泊地の水面は占用か運営権とし、漁船の停泊・航行や漁の作業動線と分ける">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:11px;fill:#555}.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}</style><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<!-- doboku-note 自作。架空の漁港の平面（縮尺なし） -->
+<text class="b" x="10" y="22">架空の例</text>
+<rect x="10" y="32" width="380" height="164" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text class="n" x="20" y="52">漁港の用地</text>
+<rect x="224" y="46" width="156" height="92" fill="#fff3cd" stroke="#d4a017" stroke-width="2"/>
+<path fill="#fff" stroke="#555" d="M250,126V98L280,80L310,98V126ZM320,126V104H360V126Z"/>
+<text class="b" x="302" y="67" text-anchor="middle">食堂などの用地：貸付け</text>
+<rect x="24" y="68" width="112" height="56" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="80" y="92" text-anchor="middle">漁の作業の場所</text>
+<text x="80" y="110" text-anchor="middle">荷さばきなど</text>
+<path stroke="#2e6da4" stroke-width="3" fill="none" d="M80,124V194" marker-end="url(#ah)"/>
+<text class="b" x="90" y="160">漁の作業動線</text>
+<path stroke="#b22234" stroke-width="3" stroke-dasharray="7 4" fill="none" d="M390,164H306V194M352,164V139"/>
+<text class="b" x="298" y="158" text-anchor="end">来訪者の動線</text>
+<rect x="10" y="196" width="380" height="180" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<path fill="#d7d7d7" stroke="#555" stroke-width="1.5" d="M184,196H198V322H184ZM10,376H278V392H10Z"/>
+<g fill="#fff" stroke="#2e6da4" stroke-width="1.5">
+<path d="M34,206H54V236L44,250L34,236ZM66,206H86V236L76,250L66,236ZM98,206H118V236L108,250L98,236Z"/>
+</g>
+<text class="n" x="96" y="286" text-anchor="middle">漁業で使う泊地</text>
+<text x="96" y="304" text-anchor="middle">漁船の停泊・航行</text>
+<path stroke="#2e6da4" stroke-width="2" fill="none" stroke-dasharray="6 4" d="M96,316V360H330V414" marker-end="url(#ah)"/>
+<text x="138" y="353">漁船の航路</text>
+<rect x="212" y="208" width="166" height="116" fill="#d0e8d0" stroke="#3a7d44" stroke-width="2" stroke-dasharray="6 3"/>
+<text class="n" x="295" y="240" text-anchor="middle">体験・遊漁の水面</text>
+<text class="b" x="295" y="266" text-anchor="middle">占用、または運営権</text>
+<text x="295" y="290" text-anchor="middle">運営権は10年以内で更新可</text>
+<path fill="#fff" stroke="#3a7d44" stroke-width="1.5" d="M262,306H322L310,318H274Z"/>
+<rect x="10" y="426" width="380" height="68" rx="6" fill="#fff" stroke="#d7d7d7" stroke-width="1.5"/>
+<g text-anchor="middle"><text class="b" x="200" y="447">漁業の利用とは、場所と時間が重ならないよう調整</text><text class="b" x="200" y="465">漁の作業・漁船の動きと、来訪者の動線を分ける</text><text x="200" y="484">事業で泊地や航路を使う場合、手引きでは水域の占用</text></g>
+</svg>

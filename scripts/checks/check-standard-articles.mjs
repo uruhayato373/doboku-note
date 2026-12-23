@@ -38,7 +38,7 @@ import { loadManifest as loadAssetManifest } from '../lib/asset-storage.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { chapterPreambleText, sectionPageMarkdown, splitChapterBySection } from '../../src/lib/standards-section-split.mjs';
 import { stripAmendmentBlocks } from '../lib/standards-amendments.mjs';
-import { figureImagePath, figureKey, figureRefsOf, loadFigureLedger, validateFigureEntry } from '../lib/standards-figures.mjs';
+import { figureImagePath, figureImageSrc, figureKey, figureRefsOf, isTableGroupFigure, loadFigureLedger, tableFiguresOf, validateFigureEntry } from '../lib/standards-figures.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
@@ -544,6 +544,18 @@ function checkFigures(def, { manifest, agencyId, documentId, overrides }) {
       if (!existsSync(figureImagePath(documentKey, ref.file))) violations.push(`${where}: img/${ref.file} の実体が無い`);
       else images += 1;
     }
+  }
+  // 表の「測定箇所」の欄の図（tableGroup）は、章記事でなく grouped の表示に 1 回だけ出る
+  const presentationOf = new Map(manifest.chapters.filter((ch) => ch.presentationFile).map((ch) => [ch.chapterId, ch.presentationFile]));
+  for (const entry of entries.filter(isTableGroupFigure)) {
+    refs += 1;
+    used.add(entry);
+    const where = `台帳 ${entry.chapterId} p${entry.sourceRef}「${entry.caption}」`;
+    const { text } = presentationOf.has(entry.chapterId) ? readChapterFile(agencyId, documentId, presentationOf.get(entry.chapterId)) : { text: null };
+    const count = text === null ? 0 : text.split(figureImageSrc(documentKey, entry.file)).length - 1;
+    if (count !== 1) violations.push(`${where}: 表の表示に ${count} 回出ている（1 回のはず。tableGroup の番号を確かめる）`);
+    if (!existsSync(figureImagePath(documentKey, entry.file))) violations.push(`${where}: img/${entry.file} の実体が無い`);
+    else if (count === 1) images += 1;
   }
   for (const entry of entries) {
     if (!used.has(entry)) violations.push(`台帳 ${entry.chapterId} p${entry.sourceRef}「${entry.caption}」が章記事のどの図にも当たらない（キャプション・ページが変わった疑い）`);
@@ -1294,7 +1306,7 @@ function checkGroupedTables(def, { manifest, agencyId, documentId, document }) {
     }));
     if (!records.length) continue;
     checked += records.length;
-    const expected = projectGroupedChapter(markdown, records, { sourceUrl: document.sourceUrl });
+    const expected = projectGroupedChapter(markdown, records, { sourceUrl: document.sourceUrl, figuresOf: tableFiguresOf(`${agencyId}/${documentId}`, chapter.chapterId) });
     cells += expected.tables.reduce((sum, t) => sum + t.coverage.length, 0);
     fallbacks += expected.tables.filter((t) => !t.ok).length;
     violations.push(...groupedCoverageErrors(expected));

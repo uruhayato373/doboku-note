@@ -221,7 +221,7 @@
       "work": "c2-niji-muryo-moshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-2/c2-niji-muryo-moshi/youtube.longform/cover",
         "scene-001": "civil-construction-2/c2-niji-muryo-moshi/youtube.longform/scene-001",
@@ -245,7 +245,59 @@
         "video": "civil-construction-2/c2-niji-muryo-moshi/youtube.longform/video",
         "subtitles": "civil-construction-2/c2-niji-muryo-moshi/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/civil-construction-2/c2-niji-muryo-moshi/youtube.json#longform"
+      "copy": "content/sns/video-packs/civil-construction-2/c2-niji-muryo-moshi/youtube.json#longform",
+      "publishAt": "2027-10-01T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-23T21:55:37.095Z",
+          "digest": "7fd39e9115c8bb99e2206124c7d6a961bfae33bc5b5b234da0148fc305e16123"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-23T21:55:37.095Z",
+        "contentSha256": "0fb98af8ac3fb9a8e96221e49d65015036439c65aa519440ce9c789a6e41ddd0"
+      },
+      "times": {
+        "rendered": "2026-12-23T21:55:53.071Z",
+        "uploaded": "2026-12-23T21:59:46.094Z",
+        "scheduled": "2026-12-23T21:59:54.555Z"
+      },
+      "delivery": {
+        "inputSha256": "8796a3e65885a5cefea78d1ea8b1704e0b87c55046c24757c28233912e161241",
+        "marker": "dn-single-fca487d953081cc563c8c3c2305dd21fc38ab170",
+        "uploadRequestedAt": "2026-12-23T21:59:03.534Z",
+        "videoId": "aAXEvm_FMp4",
+        "processedAt": "2026-12-23T21:59:45.555Z",
+        "thumbnailRequestedAt": "2026-12-23T21:59:46.129Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/aAXEvm_FMp4/default.jpg?sqp=CLSGsdkG&rs=AOn4CLCc9tYlEU-HoOgN6yLi57Dt-NWszQ",
+          "https://i9.ytimg.com/vi/aAXEvm_FMp4/mqdefault.jpg?sqp=CLSGsdkG&rs=AOn4CLDyeAFfhbY67VKN01WEXgAnOW8Tdg",
+          "https://i9.ytimg.com/vi/aAXEvm_FMp4/hqdefault.jpg?sqp=CLSGsdkG&rs=AOn4CLA_CAP1tOScjuDTcDZNRevtc7clnQ",
+          "https://i9.ytimg.com/vi/aAXEvm_FMp4/sddefault.jpg?sqp=CLSGsdkG&rs=AOn4CLBgqiRvLjQaZ93eTtJYlmpGqaGOaw",
+          "https://i9.ytimg.com/vi/aAXEvm_FMp4/maxresdefault.jpg?sqp=CLSGsdkG&rs=AOn4CLA183M6FkT56v6AUrCmS8aPFuhjbw",
+          "https://i9.ytimg.com/vi/aAXEvm_FMp4/fhddefault.jpg?sqp=CLSGsdkG&rs=AOn4CLCicKrQO_SQXHiuuoM6hpPa9qR_ug"
+        ],
+        "thumbnailAcceptedAt": "2026-12-23T21:59:50.138Z",
+        "scheduleRequestedAt": "2026-12-23T21:59:50.959Z",
+        "scheduleAt": "2027-10-01T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-23T21:59:54.555Z"
+      },
+      "platform": {
+        "id": "aAXEvm_FMp4",
+        "url": "https://www.youtube.com/watch?v=aAXEvm_FMp4",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-2/c2-niji-muryo-moshi/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-23T21:59:50.138Z"
+      }
     },
     {
       "id": "civil-construction-2/gakka-2kyu-doko/youtube.longform",

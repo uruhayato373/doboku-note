@@ -1,0 +1,48 @@
+<!-- authored 2026-12-24 doboku-note 自作。架空の例。金額の実数は使っていない -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の例。3年目に重なった3漁港の保全工事のうちAとBを早め、年度の費用をならす棒グラフ">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:14px;font-weight:bold;fill:#222}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}.s{font-size:11px}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.da{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.su{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}.wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}
+.l{fill:none;stroke:#555;stroke-width:1.5}.d{fill:none;stroke:#8a8a8a;stroke-width:1.5;stroke-dasharray:4 3}
+.go{fill:none;stroke:#2e6da4;stroke-width:2}.red{fill:none;stroke:#b22234;stroke-width:2;stroke-dasharray:6 3}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<text x="10" y="20" class="n">早める工事で、費用の山をならす</text>
+<text x="10" y="40">架空の例（3漁港の保全工事費。金額は示さない）</text>
+<rect x="14" y="52" width="14" height="14" class="br"/>
+<text x="34" y="64">漁港A（順位1）</text>
+<rect x="144" y="52" width="14" height="14" class="po"/>
+<text x="164" y="64">漁港B（順位2）</text>
+<rect x="274" y="52" width="14" height="14" class="wa"/>
+<text x="294" y="64">漁港C（順位3）</text>
+<text x="10" y="98" class="b">前: 3年目に重なり、予算を超える</text>
+<path d="M40,246H390" class="l"/>
+<text x="82" y="262" text-anchor="middle">1年目</text>
+<text x="164" y="262" text-anchor="middle">2年目</text>
+<rect x="222" y="194" width="48" height="52" class="br"/>
+<text x="246" y="224.0" class="b" text-anchor="middle">A</text>
+<rect x="222" y="146" width="48" height="48" class="po"/>
+<text x="246" y="174.0" class="b" text-anchor="middle">B</text>
+<rect x="222" y="102" width="48" height="44" class="wa"/>
+<text x="246" y="128.0" class="b" text-anchor="middle">C</text>
+<text x="246" y="262" text-anchor="middle">3年目</text>
+<text x="328" y="262" text-anchor="middle">4年目</text>
+<path d="M40,158H390" class="red"/>
+<text x="390" y="152" class="b" text-anchor="end">年度の予算</text>
+<text x="10" y="302" class="b">後: 順位の高いAとBを早める</text>
+<path d="M40,450H390" class="l"/>
+<rect x="58" y="398" width="48" height="52" class="br"/>
+<text x="82" y="428.0" class="b" text-anchor="middle">A</text>
+<text x="82" y="466" text-anchor="middle">1年目</text>
+<rect x="140" y="402" width="48" height="48" class="po"/>
+<text x="164" y="430.0" class="b" text-anchor="middle">B</text>
+<text x="164" y="466" text-anchor="middle">2年目</text>
+<rect x="222" y="406" width="48" height="44" class="wa"/>
+<text x="246" y="432.0" class="b" text-anchor="middle">C</text>
+<text x="246" y="466" text-anchor="middle">3年目</text>
+<text x="328" y="466" text-anchor="middle">4年目</text>
+<path d="M40,362H390" class="red"/>
+<text x="390" y="356" class="b" text-anchor="end">年度の予算</text>
+<text x="200" y="488" class="s" text-anchor="middle">縦の長さは費用の大きさ（目盛りなし）</text>
+</svg>
