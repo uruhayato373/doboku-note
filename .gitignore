@@ -371,6 +371,8 @@ content/sns/instagram/**/*.png
 content/sns/x/draft/*/img/tweet-*.png
 content/sns/instagram/**/*.jpg
 content/sns/instagram/**/*.jpeg
+content/sns/instagram/muse-queue/**/*.mp4
+content/sns/instagram/muse-queue/**/*.mov
 
 # 教材の原典 PDF は実体を Google Drive vault（drive-vault.json の textbook-source-pdf group・
 # 台帳 drive-manifest.json）に置く。2026-07 に R2 へ出し、2026-08-22 に git 履歴からも除去した

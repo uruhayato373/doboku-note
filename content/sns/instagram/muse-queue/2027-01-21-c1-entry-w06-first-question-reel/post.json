@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "status": "queued",
+  "account": "@dobokunotecom",
+  "format": "reel",
+  "plannedAt": "2027-01-21T20:30:00+09:00",
+  "media": {
+    "drive": "uruhayato373@gmail.com のマイドライブ",
+    "folder": "doboku-note/制作物/IGキュー/2027-01-21-c1-entry-w06-first-question-reel",
+    "files": [
+      { "name": "video.mp4", "role": "video", "driveFileId": "19-SspJj3qmySnuLiRr0WsblemOaZe2vo", "width": 1080, "height": 1920 },
+      { "name": "cover.jpg", "role": "cover", "driveFileId": "1g2p6ZLR75p_9da70M8oSynkbHx6amyax", "width": 1080, "height": 1920 }
+    ]
+  },
+  "caption": "caption.txt",
+  "title": "1級土木 資格の入口 W6：まず過去問を1問開く（リール）",
+  "registryId": "civil-construction-1/c1-kw-entry-w06-first-question/instagram.reel",
+  "source": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question/reels",
+  "checkBeforeApproval": [
+    "同じ内容のカルーセルを 2026-12-18 に投稿済み（https://www.instagram.com/p/DhFHDoRDk6r/）。これはそのリール版で、二重投稿ではない。本文は 1 行目の頭に「リール版：」を付けたほかはカルーセルと同じ",
+    "リールは Muse 経由では初めて。28 秒・無音。音楽の自動付与と Facebook への同時共有が付いていないかを確かめる",
+    "カバー（cover.jpg）は動画の冒頭のコマ。plannedAt は目安で、投稿日時は運営者が決める"
+  ],
+  "posted": null
+}
