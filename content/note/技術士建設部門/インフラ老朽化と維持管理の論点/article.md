@@ -47,7 +47,7 @@ cover:
 年度別の出題傾向や1,800字のフル答案構成そのものは、末尾で案内する有料マガジンで深掘りしてください。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## なぜ老朽化が必須科目Iで頻出なのか
 
@@ -111,9 +111,9 @@ cover:
 
 なお令和8年度のコンピテンシー改訂では、データ活用・ステークホルダーとの合意形成・持続可能な成果・文化的価値の尊重が明文化されており、老朽化テーマとも親和性が高い点を押さえておきましょう。
 
-改訂の答案への影響は[令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-roukyuuka&utm_content=r8-revision)で詳しく整理しています。
+改訂の答案への影響は[令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-roukyuuka&utm_content=r8-revision&utm_term=n93924bcacec3)で詳しく整理しています。
 
-維持管理・更新の論点を用語単位で網羅するなら、[インフラ維持管理・更新の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/iji-kanri-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-roukyuuka&utm_content=kw-iji-kanri)もサイトにあります。
+維持管理・更新の論点を用語単位で網羅するなら、[インフラ維持管理・更新の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/iji-kanri-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-roukyuuka&utm_content=kw-iji-kanri&utm_term=n93924bcacec3)もサイトにあります。
 
 施策名・年度の取り違えは減点に直結します。
 
@@ -123,7 +123,7 @@ cover:
 
 ここまでで、老朽化テーマを「課題抽出 → 予防保全への転換 → リスク・倫理」という型に落とし込む骨格はつかめたはずです。あとは、これを実際に約1,800字のフル答案として書き切れるかどうかが合否を分けます。
 
-過去問の設問分解から、課題の選び方、最重要課題の絞り込み、フル模範解答までを年度ごとに収録した、必須科目Iの模範解答集です。過去5年分に加え、令和8年度の予想問題まで揃えています。
+過去問の設問分解から、課題の選び方、最重要課題の絞り込み、フル模範解答までを年度ごとに収録した、必須科目Iの模範解答集です。過去6年分（令和3〜8年度）に加え、令和8年度・令和9年度に向けた予想問題まで揃えています。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

@@ -2733,7 +2733,7 @@
         "status": "proposed",
         "packs": [],
         "products": [],
-        "make": ""
+        "make": "一問の候補: ネットワーク工程表で2本の作業が集まる結合点の最早開始時刻（小さいほうを選ぶ誤り）。記事 textbook-network-schedule の演習を使う"
       },
       "role": "attract",
       "window": {
@@ -3697,6 +3697,46 @@
           "docs/marketing/10_YouTube長尺10分の骨子_土木施工管理技士.md"
         ],
         "next": "既存の単論点の動画（再生中央値 4 回）と、再生・視聴維持・note への流入を 4〜8 週で比べる"
+      }
+    },
+    {
+      "id": "as-keisan-2027",
+      "exam": "assistant-surveyor",
+      "format": "single-topic-zukai",
+      "title": "測量士補 手計算の間違え方（試行）",
+      "stance": "as-keisan",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": "0度をまたぐ角度の平均を、そのまま足して割る誤りから直す。記事 assistant-keisan の練習へつなぐ"
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-02"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "assistant-surveyor-tekeisan-48"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "在庫は無い。記事の練習問題から作る",
+      "reason": {
+        "reader": "電卓なしの計算でどこを間違えるか確かめたい",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "間違え方の一例を無料で示し、手計算の反復は note で買う",
+        "demand": "測量士補の動画の検索で、計算問題の解き方の動画が最も再生されている（2026-12-11 の取得）。自社の測量の動画は無く、実績は未検証",
+        "evidence": [
+          "data/analysis/qualification-market/2026-12-11.json"
+        ],
+        "next": "1 本を出して平均視聴時間と記事への流入を見てから、本数を決める"
       }
     }
   ],

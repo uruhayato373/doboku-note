@@ -51,7 +51,7 @@ cover:
 なお、2050年カーボンニュートラルは2020年10月に政府が宣言した目標、GXはそこへ向かう構造転換の総称です。答案では「目標（CN）」と「手段（GX施策）」を切り分けて書くと、論旨がぶれません。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 建設分野のCO2を三つの論点に分解する
 
@@ -77,8 +77,8 @@ cover:
 
 必須科目I全体の頻出テーマ系統や、記述式そのものの書き方の骨格は、サイト側の解説でより詳しく扱っています。あわせて読むと、脱炭素テーマの位置づけが立体的になります。
 
-- [記述式の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=essay-guide)
-- [必須科目I 頻出テーマ系統の全体像](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=exam-themes)
+- [記述式の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=essay-guide&utm_term=na5c037797084)
+- [必須科目I 頻出テーマ系統の全体像](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=exam-themes&utm_term=na5c037797084)
 
 ## 必須科目Iの型に落とし込む
 
@@ -92,9 +92,9 @@ cover:
 
 設問(4)では、令和8年度のコンピテンシー改訂で明文化される「持続可能な成果」「ステークホルダーとの合意形成」とも整合させ、住民・利用者・将来世代への責任という観点で締めると一貫性が出ます。
 
-令和8年度の改訂内容は、サイトの[コンピテンシー改訂の解説](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=r8-revision)も参照してください。
+令和8年度の改訂内容は、サイトの[コンピテンシー改訂の解説](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=r8-revision&utm_term=na5c037797084)も参照してください。
 
-脱炭素・環境保全の論点を用語単位で押さえるなら、[低炭素社会・環境保全の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=kw-datsutanso)もサイトにあります。
+脱炭素・環境保全の論点を用語単位で押さえるなら、[低炭素社会・環境保全の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/datsutanso-kankyo-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-gx&utm_content=kw-datsutanso&utm_term=na5c037797084)もサイトにあります。
 
 ### 発注者視点という差別化の引き出し
 
@@ -110,7 +110,7 @@ cover:
 
 ここまでで「論点の分解」と「型の骨格」はつかめます。次に必要になるのは、実際の過去問を相手に、設問(1)から(4)までを通しで書き切る練習です。
 
-令和3〜7年度の必須科目Iについて、設問分解からフル模範解答までを一問ずつ収録した模範解答集です。令和8年度の予想問題も揃えています。
+令和3〜8年度の必須科目Iについて、設問分解からフル模範解答までを一問ずつ収録した模範解答集です。令和8年度・令和9年度に向けた予想問題も揃えています。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

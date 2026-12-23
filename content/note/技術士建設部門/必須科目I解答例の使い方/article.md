@@ -45,7 +45,7 @@ cover:
 このガイドは、模範解答を「写経」で終わらせず、本番で再現できる論述の型として吸収する手順を整理したものです。完成答案を5年分読む価値、そこから何を抜き出すべきかを示します。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## なぜ解答例を「読むだけ」では伸びないのか
 
@@ -79,7 +79,7 @@ cover:
 
 古い解答例を読むときは、これらの新しい観点が骨子に組み込まれているかを自分で補う視点が要ります。
 
-改訂の詳細は[令和8年度コンピテンシー改訂の解説記事](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-hissu-kaitourei)にまとめています。
+改訂の詳細は[令和8年度コンピテンシー改訂の解説記事](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-hissu-kaitourei&utm_term=n8f9e12fb262e)にまとめています。
 
 骨子を箇条書きにしたら、各論点の横に対応するコンピテンシーを書き添えてみてください。「評価」や「技術者倫理」に対応する論点が薄ければ、それが本番で失点しやすい弱点です。
 
@@ -107,11 +107,11 @@ cover:
 
 最後の**置換**が本番力に直結します。模範解答の論点をそのまま借りるのではなく、自分が説明できる事例・数値・制度に置き換えて初めて、口頭試験でも崩れない答案になります。
 
-出題テーマの全体像は[必須科目I 出題テーマ分析（R01〜R07）](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-hissu-kaitourei)で先につかんでおくと、置換のネタ集めが効率化します。
+出題テーマの全体像は[必須科目I 出題テーマ分析（R01〜R07）](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-hissu-kaitourei&utm_term=n8f9e12fb262e)で先につかんでおくと、置換のネタ集めが効率化します。
 
 過去問の問題文そのものは当サイトで令和元年度〜令和7年度まで無料公開しています。まず問題文で設問の問われ方を確認し、その上で完成答案を骨子層に分解する、という順序が効率的です。
 
-書き方そのものは[記述式答案の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-hissu-kaitourei)で設問対応・論点の絞り込み・読みやすい文章の作法を体系化しています。
+書き方そのものは[記述式答案の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-hissu-kaitourei&utm_term=n8f9e12fb262e)で設問対応・論点の絞り込み・読みやすい文章の作法を体系化しています。
 
 ## さらに深く学ぶには
 
@@ -121,7 +121,7 @@ cover:
 
 https://note.com/dobokunote/m/m0f3bc3933454
 
-R03〜R07の5年分と令和8年度の予想問題について、設問分解からフル模範解答までを収録し、各答案には発注者（元自治体土木職・道路/河川/都市計画で建設部門合格）の視点コメントを添えました。
+R03〜R08の6年分と令和8年度・令和9年度に向けた予想問題について、設問分解からフル模範解答までを収録し、各答案には発注者（元自治体土木職・道路/河川/都市計画で建設部門合格）の視点コメントを添えました。
 
 本記事で示した「設問層→骨子層→展開層」の3層が、年度ごとにそのまま追える構成です。
 

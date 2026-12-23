@@ -108,6 +108,49 @@ https://note.com/dobokunote/n/n1fcaf65dc75b
 
 ---
 
+## 管工事施工管理技士（1級・2級）
+
+有料教材は、第二次検定の問題4（空調）・問題5（衛生）で書く施工記述が対象です。受ける級と設問で選んでください。
+
+- 1級・2級で問題4・5の施工記述を準備する → [機器別 模範解答バンク](https://note.com/dobokunote/n/n538762ec7f12)（両級共通・13機器）
+- 第一次検定や工程表などを学ぶ → [本サイトの管工事ページ](https://doboku-note.com/exam/pipe-work?utm_source=note&utm_medium=referral&utm_campaign=100-content-index&utm_term=n296a88f64ac2)
+
+[1級 令和8年度の出題予想と模範解答](https://note.com/dobokunote/n/n44c518675a51)は、2026年12月6日の第二次検定に向けた過年度の予想です。次の年度に向けた予想ではなく、2級向けでもありません。
+
+---
+
+## ITパスポート・基本情報技術者・応用情報技術者
+
+3資格それぞれに、過去問PDF、学習ノート、その2点を収録した直前パックがあります。
+
+過去問PDFかノートの一方を持っている方は、持っていないほうの単品を選んでください。パックを買うと、持っている分が重なります。これから両方そろえる方は、直前パックも比べてください。
+
+### ITパスポート
+
+- 過去問を全選択肢の理由まで確かめる → [過去問PDF](https://note.com/dobokunote/n/n806e0bea55fd)（令和元〜8年度の公開問題800問）
+- 頻出の論点と計算の型を覚える → [直前暗記ノート](https://note.com/dobokunote/n/nce22e57bfc19)（一問一答150問）
+- 両方を初めてそろえる → [直前パック](https://note.com/dobokunote/m/me11ac91f0e58)
+
+### 基本情報技術者
+
+- 過去問を紙で解く → [過去問PDF](https://note.com/dobokunote/n/n5ab93bdbc2c5)（公開問題 令和5〜8年度の104問と、平成29年度春期〜令和元年度秋期の午前480問）
+- 科目B の解き方を練習する → [科目B 解き方ノート](https://note.com/dobokunote/n/ne396a3e258e2)（トレースの型と自作例題36問）
+- 両方を初めてそろえる → [直前パック](https://note.com/dobokunote/m/mce200b58f3d6)
+
+### 応用情報技術者
+
+- 午前の過去問を解く → [午前 過去問PDF](https://note.com/dobokunote/n/nb93b6431213e)（令和5〜7年度の480問。午後の問題は含みません）
+- 午後の記述の書き方を練習する → [午後 解答ノート](https://note.com/dobokunote/n/n315972c21a92)（11分野の型と自作例題）
+- 両方を初めてそろえる → [直前パック](https://note.com/dobokunote/m/m8b417a62f97f)
+
+---
+
+## 行政書士
+
+[行政書士 過去問PDF](https://note.com/dobokunote/n/n6e4e3e942a37)は、令和3〜7年度の公表問題277問を全肢解説つきで収録しています。法令等の択一式・多肢選択式・記述式（解答例つき）・基礎知識が対象です。著作権の都合で公表されていない問は含みません。
+
+---
+
 ## 技術士 第一次試験
 
 試験まで残り3週間前後の方は、まず無料の記事で、直近3年の過去問を専門・基礎・適性の順に回す手順を確かめてください。
@@ -130,8 +173,8 @@ https://note.com/dobokunote/m/mfa3fcffdd85d
 
 過去問演習・キーワード解説・全文検索は本サイトが充実しています。
 
-- [本サイト（過去問・キーワード解説・全文検索）](https://doboku-note.com/?utm_source=note&utm_medium=referral&utm_campaign=100-content-index)
-- [リンク集（各 SNS・商品への入口）](https://doboku-note.com/links?utm_source=note&utm_medium=referral&utm_campaign=100-content-index)
+- [本サイト（過去問・キーワード解説・全文検索）](https://doboku-note.com/?utm_source=note&utm_medium=referral&utm_campaign=100-content-index&utm_term=n296a88f64ac2)
+- [リンク集（各 SNS・商品への入口）](https://doboku-note.com/links?utm_source=note&utm_medium=referral&utm_campaign=100-content-index&utm_term=n296a88f64ac2)
 
 ---
 
@@ -144,6 +187,9 @@ https://note.com/dobokunote/m/mfa3fcffdd85d
 - **コンクリート技士・主任技士・診断士を対策したい** → [コンクリート資格もくじ](https://note.com/dobokunote/n/nd59f471c9214)
 - **RCCM 問題III 管理技術力の模範論文がほしい** → [RCCMもくじ](https://note.com/dobokunote/n/nd297cb9b31e0)
 - **技術士第一次試験を過去問で進めたい** → [令和元〜7年度 全560問の過去問PDF](https://note.com/dobokunote/n/n466132e6fd74)／直前は[過去問PDF＋暗記ノートの直前パック](https://note.com/dobokunote/m/mfa3fcffdd85d)
+- **管工事の施工記述を準備したい** → [機器別 模範解答バンク](https://note.com/dobokunote/n/n538762ec7f12)
+- **ITパスポート・基本情報・応用情報を対策したい** → 上の資格別の比較から
+- **行政書士の過去問を解きたい** → [行政書士 過去問PDF](https://note.com/dobokunote/n/n6e4e3e942a37)
 - **どの資格を受けるか迷っている** → 上の各資格の説明を読み比べてください
 
 ---

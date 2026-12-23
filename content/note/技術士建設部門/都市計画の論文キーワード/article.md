@@ -49,7 +49,7 @@ cover:
 同じ「立地適正化計画」というキーワードでも、II-1では制度を正確に説明し、IIIでは課題解決の文脈に置く、と使い分ける前提で読み進めてください。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 都市計画で頻出する6つのキーワード
 
@@ -74,7 +74,7 @@ cover:
 
 この「解決策が新たなリスクを生む」構造こそ、IIIで求められる多面性の見せどころです。
 
-都市計画の論点をもう少し具体的な過去問の傾向と結びつけたい場合は、[都市計画の出題テーマ分析](https://doboku-note.com/exam/pe-construction/keywords/urban-planning-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-urban-planning-keyword&utm_content=urban-planning-exam-themes) で頻出テーマと出題傾向を整理しています。
+都市計画の論点をもう少し具体的な過去問の傾向と結びつけたい場合は、[都市計画の出題テーマ分析](https://doboku-note.com/exam/pe-construction/keywords/urban-planning-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-urban-planning-keyword&utm_content=urban-planning-exam-themes&utm_term=n49c670fd81ad) で頻出テーマと出題傾向を整理しています。
 
 あわせて読むと、キーワードがどの設問でどう問われるかの感覚が掴めます。
 
@@ -114,7 +114,7 @@ https://note.com/dobokunote/m/m5f63da67c0f3
 
 https://note.com/dobokunote/m/mc8bd949f1f51
 
-あわせて、必須科目Iの記述力も固めておきたいところです。過去5年分と令和8年度の予想問題を収めた模範解答集をおすすめします。
+あわせて、必須科目Iの記述力も固めておきたいところです。過去6年分（令和3〜8年度）と令和8年度・令和9年度に向けた予想問題を収めた模範解答集をおすすめします。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

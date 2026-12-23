@@ -49,7 +49,7 @@ cover:
 技術一辺倒になりがちな防災の論文に、発注者視点の制約条件をどう織り込むかも、後半で具体的に触れます。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## なぜ防災・国土強靱化が最頻出なのか
 
@@ -97,11 +97,11 @@ R06 I-2では能登半島地震を例に、DXを活用して事前の防災・�
 
 施策名は「だいたいの意味」で書かず、定義を一言で添えられる状態にしておくと、専門知識の正確さが伝わります。流域治水を「ダムを増やすこと」と誤って要約するような答案は伝わりにくくなるので注意してください。
 
-論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-bousai&utm_content=essay-guide)もあわせてどうぞ。
+論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-bousai&utm_content=essay-guide&utm_term=n696fbce4da9f)もあわせてどうぞ。
 
-必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-bousai&utm_content=exam-themes)にまとめています。
+必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-bousai&utm_content=exam-themes&utm_term=n696fbce4da9f)にまとめています。
 
-防災・減災の論点を用語単位で網羅したい場合は、[防災・減災の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/bousai-genseigai-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-bousai&utm_content=kw-bousai)もサイトにまとめています。
+防災・減災の論点を用語単位で網羅したい場合は、[防災・減災の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/bousai-genseigai-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-bousai&utm_content=kw-bousai&utm_term=n696fbce4da9f)もサイトにまとめています。
 
 ## 発注者視点を一文織り込む
 
@@ -130,7 +130,7 @@ R06 I-2では能登半島地震を例に、DXを活用して事前の防災・�
 
 この記事で示したのは、防災・国土強靱化を書ききるための「骨格」までです。実際の試験では、設問文の動詞をどう読み、3軸の課題をどの順で並べ、1,800字をどう配分するかという「答案そのもの」の精度が合否を分けます。
 
-そこで、設問分解からフル模範解答までを揃えたのが、必須科目Iの模範解答集です。過去5年分に加え、令和8年度の予想問題まで収録しています。
+そこで、設問分解からフル模範解答までを揃えたのが、必須科目Iの模範解答集です。過去6年分（令和3〜8年度）に加え、令和8年度・令和9年度に向けた予想問題まで収録しています。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

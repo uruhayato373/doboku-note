@@ -47,7 +47,7 @@ cover:
 この記事では、建設DXを論文で論じるための骨組みを、目的から手段、必須科目Iの設問構成への落とし込みまで一気通貫で示します。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## まず「目的」から押さえる
 
@@ -86,7 +86,7 @@ ICT施工や遠隔臨場は、その基盤の上で動く個別技術として�
 
 発注・データ仕様・検査制度の側から論じられると、受注者側の受験者が書きにくい角度になり、答案の差別化につながります。
 
-論文の全体像から押さえたい場合は、[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-dx&utm_content=essay-guide)もあわせて読むと骨組みが固まります。
+論文の全体像から押さえたい場合は、[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-dx&utm_content=essay-guide&utm_term=n03ff3e6203ef)もあわせて読むと骨組みが固まります。
 
 ## 必須科目Iの設問構成に落とし込む
 
@@ -103,9 +103,9 @@ ICT施工や遠隔臨場は、その基盤の上で動く個別技術として�
 
 令和8年度のコンピテンシー改訂では、データ活用・ステークホルダー合意・持続可能な成果・文化的価値の尊重が明文化されました。建設DXの答案では、データ活用とステークホルダー合意がそのまま得点源になります。
 
-3次元データを誰がどう共有し、住民や関係機関との合意形成にどう生かすかまで踏み込めると、改訂後の評価軸に正面から応えられます。必須科目Iの系統と年度別の出題傾向は、[必須科目Iの頻出テーマ系統](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-dx&utm_content=exam-themes)で整理しています。
+3次元データを誰がどう共有し、住民や関係機関との合意形成にどう生かすかまで踏み込めると、改訂後の評価軸に正面から応えられます。必須科目Iの系統と年度別の出題傾向は、[必須科目Iの頻出テーマ系統](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-dx&utm_content=exam-themes&utm_term=n03ff3e6203ef)で整理しています。
 
-建設DX・担い手の論点を用語単位で押さえるなら、[担い手確保・生産性向上の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/ninaite-dx-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-dx&utm_content=kw-ninaite-dx)もサイトにあります。
+建設DX・担い手の論点を用語単位で押さえるなら、[担い手確保・生産性向上の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/ninaite-dx-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-dx&utm_content=kw-ninaite-dx&utm_term=n03ff3e6203ef)もサイトにあります。
 
 ## DXのリスクを「対策まで」書く
 
@@ -124,7 +124,7 @@ ICT施工や遠隔臨場は、その基盤の上で動く個別技術として�
 
 ここまでで建設DXを論じる骨組み（目的→手段の階層→4部構成への配置）は固まったはずです。次の壁は、この骨組みを実際に1,800字のフル答案へ仕上げる段階です。
 
-過去5年分の必須科目Iと令和8年度の予想問題について、設問分解からフル模範解答までを収録した模範解答集です。
+令和3〜8年度の必須科目Iと、令和8年度・令和9年度に向けた予想問題について、設問分解からフル模範解答までを収録した模範解答集です。
 
 建設DXを含む各テーマが、本記事で示した「目的→手段→リスク→倫理」の流れで実際にどう文章化されるのか、完成形を確認できます。
 

@@ -46,7 +46,7 @@ cover:
 なお筆者は、地方自治体の土木職（発注者）として工事の発注・監督・積算審査に携わり、道路・河川・都市計画の3科目で建設部門に合格しています。
 
 <!-- cta:pack-top -->
-建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の「必須科目I 模範解答集（R03-R07＋R8予想）」がまず1冊目。
+建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の「必須科目I 模範解答集（R03-R08＋R8・R9予想）」がまず1冊目。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 
@@ -94,9 +94,9 @@ https://note.com/dobokunote/n/n7279ca0d926f
 - インフラメンテナンス第2フェーズ（令和4年12月提言）：中央自動車道笹子トンネル事故（2012年）を契機とする第1フェーズ（2012〜2021年）の成果を総括し、「群マネ」を中核とした新たな展開方向を示した提言書です。速やかに実行すべき5施策として、群マネの展開・市区町村の体制構築・新技術活用・DXによるデジタル国土管理・国民参加とパートナーシップへの進展が示されています。
 - 包括的民間委託：複数の施設・業務を一括して民間事業者に委託する手法です。技術系職員が不足する地方公共団体の維持管理体制を補完し、スケールメリットによるコスト縮減と専門性の確保を同時に実現します。群マネの展開において中核的な手法として位置づけられています。
 
-論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-iji-keyword)もあわせてどうぞ。
+論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-iji-keyword&utm_term=n5589c6bc255f)もあわせてどうぞ。
 
-必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-iji-keyword)にまとめています。
+必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-iji-keyword&utm_term=n5589c6bc255f)にまとめています。
 
 ## 発注者視点で一段差をつける
 
@@ -120,7 +120,7 @@ https://note.com/dobokunote/n/n7279ca0d926f
 
 そこで、設問分解からフル模範解答までを揃えたのが、必須科目Iの模範解答集です。
 
-過去5年分に加え、令和8年度の予想問題まで収録しています。
+過去6年分（令和3〜8年度）に加え、令和8年度・令和9年度に向けた予想問題まで収録しています。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

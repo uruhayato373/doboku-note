@@ -50,7 +50,7 @@ cover:
 なお筆者は、地方自治体の土木職（発注者）として工事の発注・監督・積算審査に携わり、道路・河川・都市計画の3科目で建設部門に合格しています。
 
 <!-- cta:pack-top -->
-建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の「必須科目I 模範解答集（R03-R07＋R8予想）」がまず1冊目。
+建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の「必須科目I 模範解答集（R03-R08＋R8・R9予想）」がまず1冊目。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 
@@ -196,9 +196,9 @@ PPP/PFI未実施の自治体が主な対象です。
 
 とくに「社会資本整備重点計画（社会資本の重点目標）」「国土形成計画（10年スパンの国土構造の方向性）」「交通政策基本計画（交通分野の施策）」は役割が違うため、混同しないようにします。
 
-論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword)もあわせてどうぞ。
+論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword&utm_term=nd6565c6c7fd0)もあわせてどうぞ。
 
-必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword)にまとめています。
+必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword&utm_term=nd6565c6c7fd0)にまとめています。
 
 ## 発注者視点で一段差をつける
 
@@ -220,7 +220,7 @@ PPP/PFI未実施の自治体が主な対象です。
 
 そこで、設問分解からフル模範解答までを揃えたのが、必須科目Iの模範解答集です。
 
-過去5年分に加え、令和8年度の予想問題まで収録しています。
+過去6年分（令和3〜8年度）に加え、令和8年度・令和9年度に向けた予想問題まで収録しています。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 
@@ -256,7 +256,7 @@ PPPはより広い官民連携の総称で、PFI方式・コンセッション�
 
 A. この記事は出題テーマ「社会資本整備」の論点キーワードを、白書・重点計画ベースで知識として整理するインプット用の記事です。
 
-課題抽出から解決策・新たなリスクへと流す4部構成の書き方そのものは、[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword)や[必須科目Iのテーマ整理ハブ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword)で扱っています。
+課題抽出から解決策・新たなリスクへと流す4部構成の書き方そのものは、[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword&utm_term=nd6565c6c7fd0)や[必須科目Iのテーマ整理ハブ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-shakai-shihon-keyword&utm_term=nd6565c6c7fd0)で扱っています。
 
 ---
 

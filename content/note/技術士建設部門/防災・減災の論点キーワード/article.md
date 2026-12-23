@@ -48,7 +48,7 @@ cover:
 なお筆者は、地方自治体の土木職（発注者）として工事の発注・監督・積算審査に携わり、道路・河川・都市計画の3科目で建設部門に合格しています。
 
 <!-- cta:pack-top -->
-建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の「必須科目I 模範解答集（R03-R07＋R8予想）」がまず1冊目。
+建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の「必須科目I 模範解答集（R03-R08＋R8・R9予想）」がまず1冊目。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 
@@ -94,9 +94,9 @@ https://note.com/dobokunote/n/n7279ca0d926f
 
 とくに「国土強靱化基本計画（基本方針）」「国土強靱化実施中期計画（5年間の事業）」「社会資本整備重点計画（社会資本の重点目標）」は役割が違うため、混同しないようにします。
 
-論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-bosai-keyword)もあわせてどうぞ。
+論文全体の構成や添削観点をひととおり確認したい場合は、サイトの[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-bosai-keyword&utm_term=n70ec506e7be6)もあわせてどうぞ。
 
-必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-bosai-keyword)にまとめています。
+必須科目Iの6系統と年度別出題の整理は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-bosai-keyword&utm_term=n70ec506e7be6)にまとめています。
 
 ## 発注者視点で一段差をつける
 
@@ -116,7 +116,7 @@ https://note.com/dobokunote/n/n7279ca0d926f
 
 実際の試験では、設問文の動詞をどう読み、これらのキーワードをどの順で組み立て、1,800字をどう配分するかという「答案そのもの」の精度が合否を分けます。
 
-そこで、設問分解からフル模範解答までを揃えたのが、必須科目Iの模範解答集です。過去5年分に加え、令和8年度の予想問題まで収録しています。
+そこで、設問分解からフル模範解答までを揃えたのが、必須科目Iの模範解答集です。過去6年分（令和3〜8年度）に加え、令和8年度・令和9年度に向けた予想問題まで収録しています。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 
