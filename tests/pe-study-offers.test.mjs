@@ -63,6 +63,30 @@ test('年度のセットを購入済みで全年度を選ぶと、重なる 4 �
   assert.deepEqual([r.alternative.offer.id, r.alternative.overlap], [id('road', 'r07-set'), 0]);
 });
 
+test('道路と土質: 重なりなしでそろう組合せ（複数の教材を含む）があるのに、重なる 1 件を勧めない', () => {
+  for (const key of ['road', 'geotechnical']) {
+    const offers = offersOf(key);
+    for (const range of ['all', 'r08', 'r07', 'elective', 'required']) {
+      const wanted = rangeOf(key, range);
+      for (let bits = 0; bits < 2 ** offers.length; bits += 1) {
+        const held = offers.filter((_, i) => bits & (1 << i));
+        const owned = new Set(held.flatMap((o) => o.parts));
+        const lack = wanted.filter((a) => !owned.has(a));
+        if (!lack.length) continue;
+        const { recommended } = choosePeOffers(offers, wanted, held.map((o) => o.id));
+        const rest = offers.filter((o) => !held.includes(o));
+        for (let pickBits = 1; pickBits < 2 ** rest.length; pickBits += 1) {
+          const parts = rest.filter((_, i) => pickBits & (1 << i)).flatMap((o) => o.parts);
+          const union = new Set(parts);
+          if (!lack.every((a) => union.has(a))) continue;
+          const overlap = parts.length - union.size + [...union].filter((a) => owned.has(a)).length;
+          assert.ok(recommended.overlap <= overlap, `${key} ${range} ${bits}`);
+        }
+      }
+    }
+  }
+});
+
 test('構成が循環する・記事が無い教材は案内を作らずに止まる', () => {
   assert.throws(() => articlesOf(new Map([['a', { id: 'a', includes: ['a'] }]]), 'a'));
   assert.throws(() => articlesOf(new Map([['a', { id: 'a', members: [] }]]), 'a'));

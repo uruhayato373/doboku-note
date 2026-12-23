@@ -8,6 +8,7 @@ import PeStudyPicker, { type PeSubjectOffers } from './PeStudyPicker';
 import { articlesOf } from '@/lib/pe-study-offers';
 import { PE_CONSTRUCTION_SUBJECTS } from '@/lib/pe-construction-subjects';
 import { getPublicDocPath } from '@/lib/content-routes';
+import PeWaterChoice from './PeWaterChoice';
 import StudyPicker, { ApplicationNotice, type StudyGoal } from './StudyPicker';
 import SurveyPractice from './SurveyPractice';
 import PavementPractice, { GRADES, REIWA_YEARS, pastExamHref } from './PavementPractice';
@@ -104,6 +105,9 @@ const links: Record<"surveyor" | "pavement", readonly (readonly [string, string,
 export default function StudyRoutes({ category }: { category: string }) {
   if (category === 'pe-construction') return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
     <PeStudyPicker subjects={peSubjects()} />
+  </section>;
+  if (category === 'pe-water-supply') return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
+    <PeWaterChoice />
   </section>;
   if (category !== 'surveyor' && category !== 'pavement') return null;
   const survey = category === 'surveyor';

@@ -16,7 +16,7 @@ published: true
 publishedAt: '2026-04-16'
 seoTitle: "トータルフロートの求め方とインターフェアリングフロート（IF＝TF−FF）【1級土木 ネットワーク式工程表】"
 created: 2026-04-16
-dateModified: 2026-11-12
+dateModified: 2026-12-23
 reviewStatus: needs-review
 lastRewrittenAt: 2026-05-17
 revisionCycle: 1
@@ -259,6 +259,19 @@ $$
 
 これまでの4時刻とフロートの計算を、次の小さなネットワークで通して確かめる。4つの結合点①〜④を、作業 A（①→②、4日）・B（①→③、3日）・E（②→③、2日）・C（②→④、6日）・D（③→④、5日）でつないだ例である。
 
+先に1問だけ解いてみる。下の図には答えの数値が書いてあるので、図を見る前に紙で計算してほしい。**結合点③の最早開始時刻は何日か。**
+
+<details>
+<summary>答えと途中式</summary>
+
+**6日**。まず②は、作業 A の4日から $0+4=4$ となる。③へ入る経路は、B だけの経路と、A の後に E を通る経路の2つある。合流点では大きいほうを採る。
+
+$$
+\max(0+3,\ 4+2)=\max(3,\ 6)=6
+$$
+
+</details>
+
 {/* source: doboku-note 自作 SVG */}
 <ArticleImage
   src="/posts/civil-construction-1/textbook-network-schedule/img/figure-nw-worked-example.svg"
@@ -301,6 +314,8 @@ $$
 - 作業 C（②→④）：TF＝11−4−6＝1日、FF＝11−4−6＝1日
 
 クリティカルパス上の作業 A・E・D はいずれも TF＝0 で、遅れると全体工期が延びる。一方、B と C には余裕があり、その範囲内なら全体工期に影響しない。
+
+同じ型の過去問として、[令和7年度 第1次検定 問題B の No.6](/exam/civil-construction-1/primary/r07-b#問題-no6)に進める。より経路の多いネットワークで、最早開始時刻、工期、クリティカルパス、作業が遅れたときの影響を確かめる問題である。
 
 <ExamPoint
   summary="全体工期＝CP（最長経路）、CP上はTF=0"

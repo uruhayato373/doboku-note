@@ -1722,6 +1722,7 @@ export const NoteFunnel = z
   .object({
     _doc: z.string(),
     L1: funnelNote.describe('全資格サイトマップの記事'),
+    noteFolders: z.record(z.string().min(1), z.array(ID).min(1)).optional().describe('もくじの無い資格の原稿フォルダ（content/note/<名前>）→ registry の資格 id'),
     exams: z.record(
       ID,
       z
