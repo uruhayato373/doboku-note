@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の例の元請・一次・二次の流れ。通知と掲示、再下請負通知書と契約写しの提出、下請ごとの綴り方">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#1a3a5c}.h{font-size:13px;font-weight:bold}.m{fill:#555}.c{text-anchor:middle}rect,path,line{stroke-width:1.5}.b{fill:#e8f0fe;stroke:#2e6da4}.g{fill:#d0e8d0;stroke:#3a7d44}.w{fill:#fff3cd;stroke:#d4a017}.s{fill:#f5f5f5;stroke:#d7d7d7}.p{fill:#fff;stroke:#2e6da4}.l{fill:none;stroke:#2e6da4}.n{fill:none;stroke:#8a8a8a}.d{stroke-dasharray:4 3}</style><marker id="a" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 3.5L0 7z" fill="#2e6da4"/></marker></defs>
+<text x="8" y="16" class="m">架空の例（下請が二次まである工事）</text>
+<rect class="b" x="14" y="24" width="96" height="26" rx="6"/>
+<text x="62" y="42" class="h c">元請A</text>
+<path class="n d" d="M62 50V348"/>
+<rect class="g" x="152" y="24" width="96" height="26" rx="6"/>
+<text x="200" y="42" class="h c">一次B</text>
+<path class="n d" d="M200 50V348"/>
+<rect class="w" x="290" y="24" width="96" height="26" rx="6"/>
+<text x="338" y="42" class="h c">二次</text>
+<path class="n d" d="M338 50V304"/>
+<path class="l" d="M62 88H200" marker-end="url(#a)"/>
+<text x="131.0" y="82" class="c">①通知する</text>
+<text x="131.0" y="102" class="c m">商号・通知義務・提出先</text>
+<rect class="p" x="10" y="120" width="104" height="48" rx="3"/>
+<text x="62" y="140" class="c">①現場に掲示</text>
+<text x="62" y="157" class="c m">同じ事項</text>
+<path class="l" d="M200 142H338" marker-end="url(#a)"/>
+<text x="269.0" y="136" class="c">②請け負わせる</text>
+<path class="l" d="M200 188H338" marker-end="url(#a)"/>
+<text x="269.0" y="182" class="c">③通知事項を</text>
+<text x="269.0" y="202" class="c m">書面で伝える</text>
+<path class="p" d="M140 222h77l9 9v35h-86z M217 222v9h9"/>
+<text x="181" y="240" class="c">再下請負</text>
+<text x="181" y="256" class="c">通知書</text>
+<path class="p" d="M254 222h73l9 9v35h-82z M327 222v9h9"/>
+<text x="293" y="240" class="c">B・二次の</text>
+<text x="293" y="256" class="c">契約写し</text>
+<text x="240" y="249" class="h c">＋</text>
+<path class="l" d="M200 292H62" marker-end="url(#a)"/>
+<text x="131.0" y="286" class="c">④遅滞なく</text>
+<text x="131.0" y="306" class="c m">都度知らせる</text>
+<text x="338" y="322" class="c m">三次以下も</text>
+<text x="338" y="338" class="c m">同じ流れ</text>
+<text x="8" y="372" class="h">⑤元請は下請ごとに分担が分かるように綴る</text>
+<path class="p" d="M10 386h75l9 9v91h-84z M85 386v9h9"/>
+<text x="50" y="432" class="c">元請の</text>
+<text x="50" y="448" class="c">欄</text>
+<rect class="g" x="104" y="382" width="142" height="110" rx="6"/>
+<path class="p" d="M112 390h117l9 9v35h-126z M229 390v9h9"/>
+<text x="172" y="417" class="c">一次Bの欄</text>
+<path class="p" d="M112 442h117l9 9v35h-126z M229 442v9h9"/>
+<text x="172" y="469" class="c">Bが出した通知</text>
+<path class="l" d="M175 434V442" marker-end="url(#a)"/>
+<rect class="s" x="254" y="382" width="138" height="110" rx="6"/>
+<path class="p" d="M262 390h113l9 9v35h-122z M375 390v9h9"/>
+<text x="320" y="417" class="c">一次Cの欄</text>
+<path class="p" d="M262 442h113l9 9v35h-122z M375 442v9h9"/>
+<text x="320" y="469" class="c">Cの二次の通知</text>
+<path class="l" d="M323 434V442" marker-end="url(#a)"/>
+</svg>

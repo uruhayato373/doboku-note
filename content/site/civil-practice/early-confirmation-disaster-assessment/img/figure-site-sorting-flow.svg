@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="被災箇所を1件ずつ、所管、調査の段階、協議設計、後査定の終了時期で早期確認型と通常査定に仕分ける流れ図">
+<defs><style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.h{font-size:14px;font-weight:bold;fill:#1a3a5c}
+.b{font-size:13px;font-weight:bold;fill:#1a3a5c}
+.s{font-size:11px}
+.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.red{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sur{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#d7d7d7;stroke-width:1.5;fill:none}
+.x{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+</defs>
+<rect x="10" y="6" width="270" height="36" rx="18" class="sur"/>
+<text x="145" y="29" class="b c">要件を満たす市町村の被災箇所 1件</text>
+<path class="a" d="M145,42V54" marker-end="url(#ah)"/>
+<path class="brand" d="M145,56L280,92L145,128L10,92Z"/>
+<text x="145" y="90" class="b c">水管理・国土保全局の</text>
+<text x="145" y="107" class="b c">所管か</text>
+<path class="brand" d="M145,152L280,188L145,224L10,188Z"/>
+<text x="145" y="186" class="b c">調査が何段も要るか</text>
+<text x="145" y="203" class="s c">例：地すべり・上下水道</text>
+<path class="brand" d="M145,248L280,284L145,320L10,284Z"/>
+<text x="145" y="282" class="b c">協議設計になりそうか</text>
+<text x="145" y="299" class="s c">国との協議が実施の条件</text>
+<path class="brand" d="M145,344L280,380L145,416L10,380Z"/>
+<text x="145" y="378" class="b c">後査定が原則12月</text>
+<text x="145" y="395" class="b c">までに終わるか</text>
+<path class="a" d="M145,128V152" marker-end="url(#ah)"/>
+<text x="153" y="143" class="s">はい</text>
+<path class="a" d="M280,92H330"/>
+<text x="284" y="86" class="s">いいえ</text>
+<path class="a" d="M145,224V248" marker-end="url(#ah)"/>
+<text x="153" y="239" class="s">いいえ</text>
+<path class="a" d="M280,188H330"/>
+<text x="284" y="182" class="s">はい</text>
+<path class="a" d="M145,320V344" marker-end="url(#ah)"/>
+<text x="153" y="335" class="s">いいえ</text>
+<path class="a" d="M280,284H330"/>
+<text x="284" y="278" class="s">はい</text>
+<path class="a" d="M145,416V438" marker-end="url(#ah)"/>
+<text x="153" y="431" class="s">はい</text>
+<path class="a" d="M280,380H330"/>
+<text x="284" y="374" class="s">いいえ</text>
+<path class="a" d="M330,92V436" marker-end="url(#ah)"/>
+<rect x="268" y="438" width="124" height="52" rx="6" class="warn"/>
+<text x="330" y="462" class="h c">通常査定へ</text>
+<text x="330" y="480" class="s c">（原則）</text>
+<rect x="60" y="440" width="170" height="50" rx="6" class="pos"/>
+<text x="145" y="471" class="h c">早期確認型</text>
+
+</svg>

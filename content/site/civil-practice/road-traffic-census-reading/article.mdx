@@ -94,6 +94,16 @@ $$
 
 PDF版とExcel版では、推定値が斜体で示されます。CSV版を読み込んだり、値だけを別の表へ貼ったりすると、斜体の目印は残りません。コードの列も一緒に写してください。
 
+次の図は架空の区間の1行です。コードの列を先に見て、斜体の値がどの列にあるかを確かめてください。
+
+{/* source: doboku-note による自作 SVG（教材原図の複製ではない。論点を再構成） */}
+<ArticleImage
+  src="/posts/civil-practice/road-traffic-census-reading/img/figure-census-row-reading.svg"
+  alt="架空の区間の表の1行で、区間番号、観測コード、12時間と24時間、大型車混入率、混雑度を読む位置"
+  width={400}
+  height={500}
+/>
+
 もう一つ、個別調査の観測値を活用した区間があります。平成27年度の調査の後に別の目的で数えた値を基に、令和3年の年平均日交通量に当たる値を推定したものです。秋に数えた区間とは算定の方法が違うので、活用の有無の列も見ます。
 
 <Callout type="warning" title="数字に添える4点">
@@ -146,6 +156,16 @@ $$
 ## 舗装の検討には、大型車の1車線当たりに直す
 
 舗装の設計で使う舗装計画交通量は、大型の自動車の1車線当たりの日交通量（台/日・方向）です。全車種の台数でも、両方向の合計でもありません。平成13年の[技術基準](https://www.mlit.go.jp/road/sign/kijyun/pdf/20010629hosou.pdf)は、片側2車線以下なら、方向別の大型車がすべて1車線を通るものと扱う定めです。片側3車線以上は、車線の分布を勘案し、70％以上が1車線を通るとします。
+
+下の図は片側2車線以下の場合の絞り込み方です。青く残る車が段ごとに絞られ、最後に1車線へ集まる様子を見てください。
+
+{/* source: doboku-note による自作 SVG（教材原図の複製ではない。論点を再構成） */}
+<ArticleImage
+  src="/posts/civil-practice/road-traffic-census-reading/img/figure-heavy-vehicle-per-lane.svg"
+  alt="片側2車線の道路の平面図で、全車種の両方向から大型車、一方向、1車線当たりへ絞る4段階"
+  width={400}
+  height={500}
+/>
 
 令和9年4月1日以降に着手する設計には、改定した[技術基準](https://www.mlit.go.jp/road/sign/kijyun/pdf/20270401hosou.pdf)が適用されます。区分や構造の読み方は[舗装の構造と修繕](/practice/pavement-structure-repair)を見てください。
 

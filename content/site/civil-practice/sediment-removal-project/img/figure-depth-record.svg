@@ -1,0 +1,17 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="堆積厚の記録の模式図。スタッフを当てて厚さを読み、撤去済みの場所は壁に残る跡を測る。測点は地区内で偏らせず最低3〜5箇所程度。">
+<style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555}.n,.n text{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}.m{text-anchor:middle}</style>
+<g class="n m"><text x="100" y="20">残っている場所</text><text x="300" y="20">撤去した場所</text></g>
+<g fill="#f5f5f5" stroke="#555" stroke-width="1.5"><path d="M20,42h30v168H20zM220,42h30v168h-30z"/></g>
+<path d="M50,140Q100,132 192,144V210H50z" fill="#d4a017" fill-opacity=".6"/>
+<path d="M10,210H192M210,210H392" stroke="#1a3a5c" stroke-width="2"/>
+<g fill="#fff" stroke="#1a3a5c" stroke-width="1.5"><path d="M118,56h14v154h-14z"/><path d="M118,76h8M118,96h8M118,116h8M118,136h8M118,156h8M118,176h8M118,196h8"/></g>
+<path d="M250,140H330" stroke="#d4a017" stroke-width="3" stroke-dasharray="6 3"/>
+<g stroke="#b22234" stroke-width="1.5" fill="none"><path d="M150,142V208M143,142h14M143,208h14M300,142V208M293,142h14M293,208h14"/></g>
+<g><text x="138" y="70">スタッフ</text><text class="b" x="158" y="180">厚さ</text><text x="256" y="132">壁に残る跡</text><text class="b" x="310" y="180">跡の高さ</text></g>
+<g class="m"><text x="100" y="228">厚さが読める写真と位置を残す</text><text x="300" y="228">跡を測った写真を残す</text></g>
+<path d="M8,244H392" stroke="#d7d7d7" stroke-width="1.5"/>
+<g class="n m"><text x="200" y="266">地区内の測点の置き方（平面）</text></g>
+<g stroke-width="1.5"><path d="M16,286L180,278L188,420L24,428z" fill="#f8d7da" stroke="#b22234"/><path d="M212,286L376,278L384,420L220,428z" fill="#d0e8d0" stroke="#3a7d44"/></g>
+<g fill="#1a3a5c"><circle cx="42" cy="308" r="6"/><circle cx="64" cy="302" r="6"/><circle cx="50" cy="328" r="6"/><circle cx="74" cy="322" r="6"/><circle cx="66" cy="344" r="6"/><circle cx="238" cy="308" r="6"/><circle cx="352" cy="302" r="6"/><circle cx="296" cy="352" r="6"/><circle cx="246" cy="402" r="6"/><circle cx="358" cy="398" r="6"/></g>
+<g class="m"><text class="b" x="102" y="448">一角に偏っている</text><text class="b" x="298" y="448">地区全体に散らす</text><text x="200" y="470">面積に応じて最低3〜5箇所程度を測る</text><text x="200" y="489">平均堆積厚 × 宅地面積 ＝ 土量の推計</text></g>
+</svg>
