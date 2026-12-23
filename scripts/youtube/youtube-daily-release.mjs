@@ -76,7 +76,7 @@ function ensureRenderWorkspace(work) {
   if (existsSync(join(here, 'render-manifest.json'))) return;
   const roots = parseWorktreeList(git('worktree', 'list', '--porcelain')).map((w) => w.path);
   const source = findRenderWorkspace(roots, work, existsSync);
-  if (!source) throw new Error(`${work}: 描画の作業場（.tmp/video-render）が無い。worktree ${roots.length} か所を探した。Drive にあれば drive-vault-sync -- --pull --group video-render-artifact、無ければ描き直す`);
+  if (!source) throw new Error(`${work}: 描画の作業場（.tmp/video-render）が無い。worktree ${roots.length} か所を探した。Drive にあれば drive-vault-sync -- --pull --group video-render-artifact --commit、無ければ描き直す`);
   cpSync(source, here, { recursive: true });
   copiedRenders.push(here);
 }
