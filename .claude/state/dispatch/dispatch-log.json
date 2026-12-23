@@ -21594,6 +21594,20 @@
         "ref": "公開可否の承認待ちで記録が枝に残った一回限りの件。上書きは publicationHold で止めた"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1535",
+      "at": "2026-12-23",
+      "task": "Kindle g-01（コンクリート診断士）の表紙を採用済みの POP 版へ差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "claude",
+      "session": "e959d92dcf90",
+      "outcome": "observed",
+      "note": "2026-12-23 表紙を KDP に下書き保存し再読込で差し替えを確認。残りは運営者のプレビュー目視と承認後の再出版（--publish-only --commit-publish）",
+      "verification": null,
+      "commit": "4204864c0af2"
     }
   ]
 }
