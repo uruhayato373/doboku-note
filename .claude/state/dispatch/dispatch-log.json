@@ -21715,6 +21715,26 @@
       "delivery": "implemented",
       "effectDue": "2027-01-20",
       "plan": null
+    },
+    {
+      "id": "DN-1538",
+      "at": "2026-12-24",
+      "task": "行政書士 過去問PDFのnote表紙の帯「行政書士が解説」を「試験合格者が解説」に直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "公開APIの表紙画像を目視し帯が「試験合格者が解説」。価格・本文・タグ・添付3本は変更前と同じ。audit:ci 145件合格",
+      "commit": "6397f785dc21",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-character-cover.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
