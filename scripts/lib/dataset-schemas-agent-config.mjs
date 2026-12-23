@@ -227,6 +227,11 @@ const NoteOverclaimBaseline = z
   .object({ _doc: note('説明'), files: z.record(relPath, z.number().int().positive()).describe('記事 → 件数（増やせない。直したら下げる）') })
   .strict();
 
+/** 有料境界より前に戻り先が無い有料記事の承認待ちの一覧（check-note-paid-cta） */
+const NotePaidCtaPending = z
+  .object({ _doc: note('説明'), pending: z.array(z.object({ noteId: z.string().regex(/^n[0-9a-f]{12}$/, 'note の記事 id'), reason: text, condition: text }).strict()) })
+  .strict();
+
 /** 書き手が未記入のデータセットの基準線（DN-1240・scripts/lib/dataset-writers.mjs・check-datasets） */
 const DatasetWriterBaseline = z
   .object({ _doc: note('説明'), missing: z.array(z.string().regex(/^[a-z0-9]+(\.[a-z0-9-]+)+$/, 'データセットの id')).describe('書き手が未記入のデータセットの id（増やせない。書いたら消す）') })
@@ -265,6 +270,7 @@ export const AGENT_CONFIG_SCHEMAS = {
   'note-intro-benefit-allow.json': NoteIntroBenefitAllow,
   'note-live-tags-allow.json': NoteLiveTagsAllow,
   'note-overclaim-baseline.json': NoteOverclaimBaseline,
+  'note-paid-cta-pending.json': NotePaidCtaPending,
   'note-public-view.json': NotePublicView,
   'note-structure-allow.json': NoteStructureAllow,
   'playwright-auth-profiles.json': PlaywrightAuthProfiles,

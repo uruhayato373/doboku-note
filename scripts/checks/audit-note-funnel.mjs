@@ -7,6 +7,8 @@
 //   D3 L2 もくじが L1 サイトマップから未リンク
 //   D4 L2 もくじ本文の bottomCta URL が config の L2 noteId と不一致
 //   D5 公開記事の CTA が「ライブ note に未反映」（--live のみ。ソースは正でも再投稿もれ＝今回の事故）
+//
+// D1〜D3 のリンクは、購入前の読者が辿れる本文（note-reader-links.mjs）にあるものだけを数える。
 //   D6 topCtaExcludeDirs 対象の記事に冒頭パック CTA マーカーが残存（除外宣言と実体のドリフト＝トピック不一致CTAの再混入）
 //
 // 真実源: config/note-funnel.json / src/lib/note-magazines.ts / .claude/knowledge/reference/note-funnel-architecture.md
@@ -24,6 +26,10 @@ import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { fetchNoteDetails } from '../lib/note-api.mjs';
 import { noteMagazines } from '../lib/note-catalog.mjs';
+import { judgeLinks, loadNoteDirectory, noteIdOf, readerLinks } from '../lib/note-reader-links.mjs';
+import { liveHrefs } from '../lib/note-live-check.mjs';
+import { listNoteArticleFiles } from '../lib/note-content-type.mjs';
+import { NOTE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 
 const CI = process.argv.includes('--ci');
 // --live: 公開記事の CTA が「ライブ note に反映済みか」を note 公開 API(body+embedded)で機械検証する（D5）。
@@ -65,19 +71,19 @@ let liveChecked = 0;
 
 // L1 本文（D3 用）
 const L1file = join(ROOT, CONFIG.L1.articleDir, 'article.md');
-const L1body = existsSync(L1file) ? readFileSync(L1file, 'utf8') : '';
+const L1links = existsSync(L1file) ? readerLinks(readFileSync(L1file, 'utf8')).ids : null;
 
 for (const [key, ex] of Object.entries(CONFIG.exams)) {
   if (!ex.L2.noteId) { info.push(`[${key}] L2 もくじ未構築（スキップ）`); continue; }
 
   // D3: L1 が L2 をリンクしているか
-  if (L1body && !L1body.includes(ex.L2.noteId)) {
+  if (L1links && !L1links.includes(ex.L2.noteId)) {
     drifts.push(`D3 [${key}] L2「${ex.L2.title}」(${ex.L2.noteId}) が L1 サイトマップから未リンク`);
   }
 
   // L2 もくじ本文
   const L2file = join(ROOT, ex.L2.articleDir, 'article.md');
-  const L2body = existsSync(L2file) ? readFileSync(L2file, 'utf8') : '';
+  const L2links = existsSync(L2file) ? readerLinks(readFileSync(L2file, 'utf8')).ids : null;
 
   // D4: L2 の bottomCta URL 整合（config 内）
   if (ex.bottomCta.text && !ex.bottomCta.text.includes(ex.L2.noteId)) {
@@ -121,6 +127,12 @@ for (const [key, ex] of Object.entries(CONFIG.exams)) {
     const miss = [];
     if (ex.topCta.text && !topExcluded && !raw.includes(ex.topCta.marker)) miss.push('冒頭');
     if (ex.bottomCta.text && !raw.includes(ex.bottomCta.marker)) miss.push('末尾');
+    // マーカーがあっても、購入前に辿れるもくじへのリンクが無ければ欠落
+    if (ex.bottomCta.text && ex.L2.noteId) {
+      const read = readerLinks(raw);
+      if (!read.ok) miss.push(`末尾（${read.reason}）`);
+      else if (read.ownId !== ex.L2.noteId && !read.ids.includes(ex.L2.noteId)) miss.push('末尾（辿れるもくじリンク）');
+    }
     if (miss.length) drifts.push(`D1 [${key}] 公開記事「${name}」に ${miss.join('・')} CTA 欠落`);
 
     // マーカーは HTML コメント全体で厳密一致させる（bare `cta:pack-top` の部分文字列一致だと
@@ -165,9 +177,48 @@ for (const [key, ex] of Object.entries(CONFIG.exams)) {
   const matchId = (id, s) => (s.startsWith('^') ? id.startsWith(s.slice(1)) : id.includes(s));
   const examMags = MAGS.filter(mg => (ex.magazineExamMatch || []).some(s => matchId(mg.id, s)));
   for (const mg of examMags) {
-    if (mg.noteId && L2body && !L2body.includes(mg.noteId)) {
+    if (mg.noteId && L2links && !L2links.includes(mg.noteId)) {
       drifts.push(`D2 [${key}] 公開マガジン ${mg.id}(${mg.noteId}) が L2「${ex.L2.title}」に未収録`);
     }
+  }
+}
+
+// ── 到達の集計（①無料本文→商品 ②有料記事の無料部分→戻り先）。②の合否は check-note-paid-cta が持つ
+const directory = loadNoteDirectory(ROOT);
+const reach = { files: 0, free: 0, skipped: 0, unreadable: [], linked: new Set(), paid: 0, paidBad: [], sourceIds: new Set() };
+for (const f of listNoteArticleFiles(NOTE_CONTENT_ROOT)) {
+  reach.files++;
+  const raw = readFileSync(f, 'utf8');
+  const read = readerLinks(raw);
+  reach.sourceIds.add(read.ownId);
+  const published = Boolean(read.data.noteId || read.data.noteUrl);
+  if (!published || read.data.notePricing === 'membership') { reach.skipped++; continue; }
+  const paid = read.data.notePricing === 'paid';
+  if (!read.ok) { reach.unreadable.push(`${f.slice(ROOT.length + 1)}: ${read.reason}`); continue; }
+  if (paid) {
+    reach.paid++;
+    const path = f.slice(ROOT.length + 1).replaceAll('\\', '/');
+    const r = judgeLinks(read, { sourceQuals: directory.qualsOfPath(path), targets: directory.targets });
+    if (!r.ok) reach.paidBad.push(read.ownId);
+  } else {
+    reach.free++;
+    for (const id of read.ids) if (id !== read.ownId) reach.linked.add(id);
+  }
+}
+const onShelf = directory.products.filter((p) => !p.shelved);
+const unlinked = onShelf.filter((p) => !reach.linked.has(p.noteId));
+const noSource = directory.products.filter((p) => p.single && !reach.sourceIds.has(p.noteId));
+
+// 原稿の無い公開記事は、公開 API が返す無料部分で戻り先を確かめる（--live のみ）
+if (LIVE) {
+  for (const p of noSource) {
+    const { data } = await fetchNoteDetails(p.noteId, { timeoutSec: 25 });
+    liveChecked++;
+    if (!data) { liveWarn.push(`「${p.id}」live 取得失敗（noteId=${p.noteId}）`); continue; }
+    const urls = [...liveHrefs(data.body || ''), ...(data.embedded_contents || []).map((e) => e.url)];
+    const ids = urls.map(noteIdOf).filter(Boolean);
+    const r = judgeLinks({ ids, ownId: p.noteId }, { sourceQuals: p.quals, targets: directory.targets });
+    if (!r.ok) drifts.push(`D7 公開記事 ${p.id}(${p.noteId}) の無料部分に戻り先が無い: ${r.reason}`);
   }
 }
 
@@ -175,6 +226,11 @@ console.log('=== note 導線ドリフト監査 ' + (LIVE ? '(ソース + ライ�
 for (const i of info) console.log('  info: ' + i);
 if (LIVE) console.log(`  live: 公開記事 ${liveChecked} 本のライブCTA反映を検証` + (liveWarn.length ? `（取得失敗 ${liveWarn.length} 本）` : ''));
 for (const w of liveWarn) console.log('  warn: ' + w);
+console.log(`  到達: 原稿 ${reach.files} 本を走査（対象外: 未公開・会員限定 ${reach.skipped}／判定不能 ${reach.unreadable.length}）`);
+console.log(`  ① 無料本文→商品の直接リンク: 分母 ${onShelf.length} 商品（売り場から外した ${directory.products.length - onShelf.length} は対象外）・無料記事 ${reach.free} 本を実検査・未直結 ${unlinked.length}${unlinked.length ? `: ${unlinked.map((p) => p.id).join(', ')}` : ''}`);
+console.log(`  ② 有料記事の無料部分→戻り先: 分母 ${reach.paid + noSource.length} 本・実検査 ${reach.paid}・原稿なし ${noSource.length}${LIVE ? '（live で検査）' : '（未検査）'}・未接続 ${reach.paidBad.length}${reach.paidBad.length ? `: ${reach.paidBad.join(', ')}` : ''}`);
+if (noSource.length) console.log(`     原稿なし: ${noSource.map((p) => `${p.id}(${p.noteId})`).join(', ')}`);
+for (const u of reach.unreadable) console.log('     判定不能: ' + u);
 if (!LIVE) console.log('  hint: ライブ反映の検証は `npm run audit-note-funnel -- --live`（ソースOKでもライブ未反映=再投稿もれを検出）');
 if (reviewCandidates.length) {
   console.log(`\n  review候補（冒頭パック CTA のトピック不一致の疑い・非ゲート／${reviewCandidates.length}件）:`);

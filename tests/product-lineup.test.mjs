@@ -15,6 +15,8 @@ import {
   cellKeys,
   withStages,
   unclassifiedProducts,
+  classifySale,
+  lineupKey,
 } from '../scripts/lib/product-lineup.mjs';
 import { loadProducts } from '../scripts/lib/product-registry.mjs';
 
@@ -78,8 +80,7 @@ test('validateLineupConfig: 未定義マス・不正な正規表現・未知チ�
   assert.ok(errors.some((e) => e.includes('apps.a: cells が空')));
 });
 
-test('classifySale: 売上の接頭辞を外し、salesRules → rules.note の順で写す', async () => {
-  const { classifySale } = await import('../scripts/lib/product-lineup.mjs');
+test('classifySale: 売上の接頭辞を外し、salesRules → rules.note の順で写す', () => {
   const config = { salesRules: [{ match: '^bk-', cells: ['b:written'] }], rules: { note: [{ match: '^civil-1-', cells: ['c:second'] }] } };
   assert.deepEqual(classifySale(config, 'article:bk-road-r8'), ['b:written']);
   assert.deepEqual(classifySale(config, 'membership:civil-1-lab'), ['c:second']);
@@ -123,4 +124,30 @@ test('実データ: 商品の正本の全商品がラインナップの規則に
   assert.deepEqual(errors, []);
   for (const channel of ['note', 'coconala', 'kindle']) assert.ok(products.some((p) => p.channel === channel), `${channel} の商品を読めていない`);
   assert.deepEqual(unclassifiedProducts(loadLineupConfig(), products), []);
+});
+
+test('実データ: 単一の資格区分を持つ商品は、そのマスに分類される', () => {
+  const config = loadLineupConfig();
+  const known = new Set(cellKeys(config));
+  const owned = loadProducts().products.filter((p) => known.has(`${p.qualification}:${p.stage}`));
+  assert.ok(owned.length > 0);
+  const wrong = owned.filter((p) => !classifyProduct(config.rules[p.channel], lineupKey(p))?.includes(`${p.qualification}:${p.stage}`));
+  assert.deepEqual(wrong.map((p) => p.id), []);
+});
+
+test('1級土木の一次セットは、収録する過去問PDF・出る順ノートと同じ一次だけに属する', () => {
+  const rules = loadLineupConfig().rules.note;
+  for (const id of ['civil-1-ichiji-pack', 'civil-1-takuitsu-pdf', 'civil-1-ichiji-ronten']) {
+    assert.deepEqual(classifyProduct(rules, id), ['civil-construction-1:first'], id);
+  }
+  assert.deepEqual(classifyProduct(rules, 'civil-1-anki-note'), ['civil-construction-1:second']);
+});
+
+test('管工事: 級を名乗る商品はその級だけ、共通の商品は両級の二次に属する', () => {
+  const config = loadLineupConfig();
+  const both = ['pipe-work-1:second', 'pipe-work-2:second'];
+  assert.deepEqual(classifyProduct(config.rules.note, 'pipe-work-1-r8-yosou'), [both[0]]);
+  assert.deepEqual(classifyProduct(config.rules.note, 'pipe-work-2-r9-yosou'), [both[1]]);
+  assert.deepEqual(classifyProduct(config.rules.note, 'pipe-work-sekou-kijutsu-bank'), both);
+  assert.deepEqual(classifySale(config, 'article:pipe-work-1-r8-yosou'), [both[0]]);
 });

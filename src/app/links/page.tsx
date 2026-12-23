@@ -73,6 +73,12 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
           <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span className="flex-1">無料で学ぶ</span><Arrow />
         </Link>
+        {exam.id === 'pe-water-supply' && (
+          <Link href={exam.siteHref + '#study-path'} data-cta="nav" data-cta-label={'choose-' + exam.id} data-cta-placement="links-hub"
+            className={`${ROW_CLASS} text-sm font-bold text-(--accent)`}>
+            <span className="flex-1">口頭試験・申込の教材の違いを見る</span><Arrow />
+          </Link>
+        )}
         {(exam.id === 'pavement' || exam.id === 'surveyor' || exam.id === 'pe-construction') && (
           <Link href={exam.siteHref + '#study-path'} data-cta="nav" data-cta-label={'choose-' + exam.id} data-cta-placement="links-hub"
             className={`${ROW_CLASS} text-sm font-bold text-(--accent)`}>

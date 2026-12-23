@@ -6,6 +6,15 @@
     "articleDir": "content/note/共通/コンテンツ総合案内",
     "noteUrl": "https://note.com/dobokunote/n/n296a88f64ac2"
   },
+  "noteFolders": {
+    "ITパスポート": ["it-passport"],
+    "応用情報技術者": ["applied-information-engineer"],
+    "基本情報技術者": ["fundamental-information-engineer"],
+    "技術士一次": ["pe-first-stage"],
+    "技術士水産部門": ["pe-fisheries"],
+    "行政書士": ["administrative-scrivener"],
+    "管工事": ["pipe-work-1", "pipe-work-2"]
+  },
   "exams": {
     "rccm": {
       "qualification": "rccm",

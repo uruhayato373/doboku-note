@@ -59,7 +59,9 @@ export function examTimeline(calendar, ids, period, buyWindowWeeks) {
       const marks = [];
       for (const ev of Object.values(exam.events ?? {})) {
         if (!ev?.date) continue;
-        for (const [date, estimated] of [[ev.date, false], [shiftYear(ev.date, 1), true]]) {
+        // 過年度の行事（exam.year より前。商品の期限として残す日）は、今年度の行事と重なるので推定に使わない
+        const past = exam.year && ev.date < String(exam.year);
+        for (const [date, estimated] of past ? [[ev.date, false]] : [[ev.date, false], [shiftYear(ev.date, 1), true]]) {
           const t = toTime(date);
           if (inside(t)) marks.push({ kind: ev.kind, label: ev.label, date, at: pos(t), estimated });
         }

@@ -20,6 +20,13 @@
  *   2. L2 もくじ CTA を有料境界の直前（＝無料プレビューの末尾）へ移設 / 新規挿入。
  *   （旧 3. civil 二次系の記事末尾へのメンバーシップ CTA 追加は、2026-09-30 の合格ラボ撤退で廃止）
  *
+ * どちらの資格でも、有料境界より前の本文から読者が辿れるリンク（note-reader-links.mjs）で戻り先を確かめる。
+ * 管理欄の noteUrl・自分自身・コメント・コード・有料部分・非公開や別資格の行き先は数えない。
+ * もくじのある資格は、そのもくじへのリンクが要る。
+ *
+ * 承認待ち: 公開反映を運営者の承認まで止めている不合格は .claude/config/note-paid-cta-pending.json に置く。
+ * 件数を表示して通すが、一覧に無い不合格と、直ったのに残っている行は落とす（減らす方向だけ）。
+ *
  * 使い方:
  *   node scripts/note/wire-note-paid-cta.mjs                 # dry-run（既定・書き込まない）
  *   node scripts/note/wire-note-paid-cta.mjs --apply         # 実書き込み
@@ -31,11 +38,13 @@
  * ---------------------------------------------------------------------------
  */
 import { readFileSync, writeFileSync } from 'node:fs';
-import { relative } from 'node:path';
+import { join, relative } from 'node:path';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { NOTE_CONTENT_ROOT, REPO_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { backPath, loadNoteDirectory, noteIdOf, reconcilePending } from '../lib/note-reader-links.mjs';
 
+const PENDING_PATH = join(REPO_ROOT, '.claude/config/note-paid-cta-pending.json');
 const DEFAULT_BOUNDARY = '試験問題|予想問題';
 const CFG = readDataset(REPO_ROOT, 'config.note-funnel');
 
@@ -64,32 +73,33 @@ function boundaryIdx(lines, boundary) {
 }
 const lastNonBlank = (lines, from) => { let i = from; while (i >= 0 && lines[i].trim() === '') i--; return i; };
 
-const stats = { scanned: 0, paid: 0, dedupedImg: 0, movedMokuji: 0, insertedMokuji: 0, alreadyOk: 0, noBoundary: [], noExam: [], noExamNoCta: [] };
+const stats = { scanned: 0, paid: 0, inspected: 0, notPaid: 0, unpublished: 0, dedupedImg: 0, movedMokuji: 0, insertedMokuji: 0, alreadyOk: 0, noBoundary: [], noExam: 0, noBackPath: [] };
+const directory = loadNoteDirectory(REPO_ROOT);
+const sourceIds = new Set();
+function checkBackPath(file, raw, exam) {
+  stats.inspected++;
+  const r = backPath(raw, { sourceQuals: directory.qualsOfPath(file), targets: directory.targets, require: exam?.l2Id ?? null });
+  if (!r.ok) stats.noBackPath.push({ file, id: fmv(raw, 'noteId') ?? noteIdOf(fmv(raw, 'noteUrl')), reason: r.reason });
+}
 const changed = [];
 
 for (const abs of listFiles(NOTE_CONTENT_ROOT, { allowMissing: true, followLinks: true, match: (_p, name) => /^article(-[^/\\]+)?\.md$/.test(name) })) {
   const file = relative(REPO_ROOT, abs).split('\\').join('/');
   stats.scanned++;
   const raw = readFileSync(abs, 'utf8');
-  if (fmv(raw, 'notePricing') !== 'paid') continue;
+  sourceIds.add(fmv(raw, 'noteId') ?? noteIdOf(fmv(raw, 'noteUrl')));
+  if (fmv(raw, 'notePricing') !== 'paid') { stats.notPaid++; continue; }
   // 公開判定は noteId / noteUrl の有無で行う（check-note-boundary.mjs と同一）。
   // 2026-07-31: 当初 noteStatus:'published' を必須にしていたが、この行を持たない
   // 公開済み記事が 326 本あり（577 中）、静かに検査対象から落ちていた。
-  if (!fmv(raw, 'noteId') && !fmv(raw, 'noteUrl')) continue;
+  if (!fmv(raw, 'noteId') && !fmv(raw, 'noteUrl')) { stats.unpublished++; continue; }
   stats.paid++;
 
   const exam = EXAMS.find((e) => file.startsWith(e.dir + '/'));
   if (!exam) {
-    // L2 もくじ未定義の資格（concrete 系・技術士一次 等）は「もくじ CTA の自動配線」はできない。
-    // だが**導線がゼロでよい理由にはならない**——2026-07-31 にコンクリート診断士の有料8本が
-    // 「対象外」として素通りし、マガジンへの導線が1本も無いまま公開されていた（検査ゼロを
-    // PASS と呼んでいた状態）。配線はできなくても検査はできるので、無料域に note 商品への
-    // 導線（マガジン /m/ か単品 /n/）が1つでもあるかだけは必ず見る。
-    stats.noExam.push(file);
-    const lines0 = raw.split(/\r?\n/);
-    const bi0 = boundaryIdx(lines0, fmv(raw, 'paidBoundary') || DEFAULT_BOUNDARY);
-    const free0 = bi0 >= 0 ? lines0.slice(0, bi0).join('\n') : raw;
-    if (!/note\.com\/dobokunote\/[mn]\//.test(free0)) stats.noExamNoCta.push(file);
+    // もくじ未定義の資格は自動配線できないが、戻り先の検査はする（2026-07-31、対象外として素通りした有料 8 本に導線が無かった）
+    stats.noExam++;
+    checkBackPath(file, raw, null);
     continue;
   }
 
@@ -117,7 +127,7 @@ for (const abs of listFiles(NOTE_CONTENT_ROOT, { allowMissing: true, followLinks
 
   // --- 2. もくじ CTA を無料域（有料境界の直前）へ ---
   const bi = boundaryIdx(lines, fmv(raw, 'paidBoundary') || DEFAULT_BOUNDARY);
-  if (bi < 0) { stats.noBoundary.push(file); continue; }
+  if (bi < 0) { stats.noBoundary.push(file); checkBackPath(file, raw, exam); continue; }
 
   const mi = lines.findIndex((l) => l.trim() === exam.marker);
   let removedTailBlock = false;
@@ -128,7 +138,7 @@ for (const abs of listFiles(NOTE_CONTENT_ROOT, { allowMissing: true, followLinks
       // 既存ブロック（marker 〜 L2 URL 行）を撤去
       let ui = mi;
       while (ui < lines.length && !lines[ui].includes(exam.l2Id)) ui++;
-      if (ui >= lines.length) { stats.noBoundary.push(file + ' (L2 URL 行が見つからない)'); continue; }
+      if (ui >= lines.length) { stats.noBoundary.push(file + ' (L2 URL 行が見つからない)'); checkBackPath(file, raw, exam); continue; }
       lines.splice(mi, ui - mi + 1);
       // 末尾に取り残された空行と区切り線を掃除
       let e = lastNonBlank(lines, lines.length - 1);
@@ -152,26 +162,41 @@ for (const abs of listFiles(NOTE_CONTENT_ROOT, { allowMissing: true, followLinks
   }
 
   const after = lines.join('\n');
+  checkBackPath(file, after, exam); // 配線した後の本文で確かめる（--check は配線の要る記事を別に落とす）
   if (after === before) continue;
   changed.push(file);
   if (APPLY) writeFileSync(abs, lines.join(eol) + (endsWithNewline ? eol : ''), 'utf8');
 }
 
+// 原稿がこのリポジトリに無い公開済みの単品（非公開保管）。ソースでは検査できないので分母に入れて名指しする
+const noSource = directory.products.filter((p) => p.single && !sourceIds.has(p.noteId));
+
 console.log(`[wire-note-paid-cta] 走査 ${stats.scanned} 件 / paid+published(noteId有) ${stats.paid} 件を実検査`);
+console.log(`  対象外: 有料でない ${stats.notPaid} 件・未公開 ${stats.unpublished} 件`);
+console.log(`  戻り先の検査: 分母 ${stats.paid + noSource.length} 件（実検査 ${stats.inspected}・原稿なし未検査 ${noSource.length}）/ 不合格 ${stats.noBackPath.length} 件`);
+if (noSource.length) console.log(`  原稿なし未検査（非公開保管。audit-note-funnel --live で公開の無料部分を確かめる）: ${noSource.map((p) => `${p.id}(${p.noteId})`).join(', ')}`);
+const pending = JSON.parse(readFileSync(PENDING_PATH, 'utf8')).pending;
+const back = reconcilePending(stats.noBackPath, pending);
+if (back.waiting.length) {
+  console.log(`  承認待ち ${back.waiting.length} 本（戻り先なし・公開反映の承認まで不合格のまま）: ${back.waiting.map((f) => f.id).join(', ')}`);
+}
 console.log(`  もくじ移設(有料域→無料域): ${stats.movedMokuji}`);
 console.log(`  もくじ新規挿入(未配線)   : ${stats.insertedMokuji}`);
 console.log(`  重複画像を除去した記事    : ${stats.dedupedImg}`);
 console.log(`  既に無料域にあり(据置)    : ${stats.alreadyOk}`);
-if (stats.noExam.length) console.log(`  L2 もくじ未定義の資格     : ${stats.noExam.length} 件（もくじ自動配線は対象外・導線有無は検査済み／うち導線ゼロ ${stats.noExamNoCta.length} 件）`);
+console.log(`  L2 もくじ未定義の資格     : ${stats.noExam} 件（もくじ自動配線は対象外・戻り先は検査済み）`);
 if (stats.noBoundary.length) { console.log(`  有料境界を解決できず      : ${stats.noBoundary.length} 件`); stats.noBoundary.forEach((f) => console.log('    - ' + f)); }
 console.log(`  => 変更対象 ${changed.length} 件 ${APPLY ? '(書き込み済み)' : '(dry-run・未書き込み)'}`);
 
 if (stats.paid === 0) { console.error('[wire-note-paid-cta] FAIL: paid 記事を 1 件も検査していない（検査ゼロは PASS ではない）'); process.exit(1); }
 if (LIST_OUT) { writeFileSync(LIST_OUT, changed.join('\n') + '\n', 'utf8'); console.log(`  -> ${LIST_OUT}`); }
-if (CHECK && stats.noExamNoCta.length) {
-  console.error(`[wire-note-paid-cta] FAIL: L2 もくじ未定義の資格で、無料域に note 商品への導線が 1 つも無い有料記事 ${stats.noExamNoCta.length} 件:`);
-  for (const f of stats.noExamNoCta) console.error('    - ' + f);
-  console.error('  対処: 所属マガジン URL（bare URL 単独行）を有料境界の直前に置く。価格は本文に書かない（content-principles §14-c）');
-  process.exit(1);
+if (CHECK && changed.length) { console.error(`[wire-note-paid-cta] FAIL: ${changed.length} 件の有料記事で L3 CTA が非購入者に見えない位置にある。 node scripts/note/wire-note-paid-cta.mjs --apply`); }
+if (CHECK && stats.noBoundary.length) console.error(`[wire-note-paid-cta] FAIL: 有料境界か もくじ行を解決できない記事 ${stats.noBoundary.length} 件`);
+if (CHECK && back.fresh.length) {
+  console.error(`[wire-note-paid-cta] FAIL: 有料境界より前の本文に戻り先が無い有料記事 ${back.fresh.length} 件（承認待ちの一覧に無い）:`);
+  for (const f of back.fresh) console.error(`    - ${f.file} (${f.id}): ${f.reason}`);
+  console.error('  対処: 同じ資格のもくじか所属マガジンの URL（単独行）を有料境界の直前に置く。価格は本文に書かない（content-principles §14-c）');
 }
-if (CHECK && changed.length) { console.error(`[wire-note-paid-cta] FAIL: ${changed.length} 件の有料記事で L3 CTA が非購入者に見えない位置にある。 node scripts/note/wire-note-paid-cta.mjs --apply`); process.exit(1); }
+if (CHECK && back.stale.length) console.error(`[wire-note-paid-cta] FAIL: 不合格でなくなった記事が承認待ちの一覧に残っている ${back.stale.length} 件（行を消す）: ${back.stale.join(', ')}`);
+if (CHECK && back.invalid.length) console.error(`[wire-note-paid-cta] FAIL: 承認待ちの一覧に noteId・理由・確認の条件の欠けか重複がある ${back.invalid.length} 行`);
+if (CHECK && (changed.length || stats.noBoundary.length || back.fresh.length || back.stale.length || back.invalid.length)) process.exit(1);

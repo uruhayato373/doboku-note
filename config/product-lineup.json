@@ -30,7 +30,7 @@
         ]
       },
       {
-        "match": "^civil-1-(ichiji-ronten|takuitsu-pdf|reading-guide)$",
+        "match": "^civil-1-(ichiji-ronten|ichiji-pack|takuitsu-pdf|reading-guide)$",
         "cells": [
           "civil-construction-1:first"
         ]
@@ -149,6 +149,18 @@
         "match": "^surveyor-",
         "cells": [
           "surveyor:written"
+        ]
+      },
+      {
+        "match": "^pipe-work-1-",
+        "cells": [
+          "pipe-work-1:second"
+        ]
+      },
+      {
+        "match": "^pipe-work-2-",
+        "cells": [
+          "pipe-work-2:second"
         ]
       },
       {

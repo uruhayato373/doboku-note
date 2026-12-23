@@ -125,6 +125,16 @@ function resolveCivil2SecondaryLead(nowMs = Date.now()): MagazineId {
 }
 
 /**
+ * 1級管工事の令和8年度の出題予想を出せるか（令和8年度の第二次検定の当日 JST まで・ビルド時の日付で決まる）。
+ * 予想は年度限定なので、毎年動く行事 second ではなく令和8年度の日（r8Second）に結ぶ。翌年度の日程が入っても
+ * 前年版は戻らない。日付が台帳に無ければ出さない（機器別バンクだけになる）。
+ */
+function isPipeWorkR8ForecastOpen(nowMs = Date.now()): boolean {
+  const events: Record<string, { date?: string } | undefined> = examCalendar.exams['pipe-work-1'].events;
+  return /^\d{4}-\d{2}-\d{2}$/.test(events['r8Second']?.date ?? '') && !isAfterExamDay('pipe-work-1', 'r8Second', nowMs);
+}
+
+/**
  * pe-comprehensive-management-{r0X}-essay-{persona} → ペルソナ別 magazine。
  */
 function matchPersonaEssay(slug: string): MagazineId | null {
@@ -1212,14 +1222,26 @@ function resolvePlacementRaw(
   if (slug.startsWith('pe-water-supply-guide-')) {
     return { top: slot('pe-water-required-magazine', slug, 'top'), inline: [] };
   }
-  // 第一次検定の年度別過去問（pipe-work-primary-*・DN-1523）は、次に受ける第二次検定の施工記述の教材を案内する
+  // 管工事の主力は両級に使える機器別バンク。1級の令和8年度の出題予想（PC-011）は年度と級が限られる。
+  // 第一次検定の年度別過去問（DN-1523）は一次の復習が先なので、冒頭と本文中に出さず記事末で次の段階として案内する。
+  if (slug.startsWith('pipe-work-primary-')) {
+    return {
+      scopeNotice: 'まずはこのページで第一次検定を復習してください。以下は、次の段階の第二次検定（施工記述）で使う教材です。',
+      end: slot('pipe-work-sekou-kijutsu-bank', slug, 'end'),
+      inline: [],
+    };
+  }
+  // 工程表は本文の無料の例題と解説が先。問題4・5の教材は冒頭に置かず記事末だけにする。
+  if (slug === 'pipe-work-guide-kotei-hyo') {
+    return { end: slot('pipe-work-sekou-kijutsu-bank', slug, 'end'), inline: [] };
+  }
   if (slug.startsWith('pipe-work-')) {
-    // 令和8年度の出題予想（PC-011）は公開されたら top に出し、機器別バンクを本文中へ回す。
-    // 未公開のあいだは getMagazine が null を返すので、これまでどおりバンクだけが出る。
-    if (getMagazine('pipe-work-1-r8-yosou')) {
-      return { top: slot('pipe-work-1-r8-yosou', slug, 'top'), inline: [slot('pipe-work-sekou-kijutsu-bank', slug, 'inline-1')] };
+    const bank = slot('pipe-work-sekou-kijutsu-bank', slug, 'top');
+    // 出題予想は級が混ざる概要の記事末だけ（冒頭は両級の教材で、級の違いを本文で確かめてから1級向けに進む）
+    if (slug === 'pipe-work-guide-overview' && isPipeWorkR8ForecastOpen() && getMagazine('pipe-work-1-r8-yosou')) {
+      return { top: bank, end: slot('pipe-work-1-r8-yosou', slug, 'end'), inline: [] };
     }
-    return { top: slot('pipe-work-sekou-kijutsu-bank', slug, 'top'), inline: [] };
+    return { top: bank, inline: [] };
   }
 
   return EMPTY;

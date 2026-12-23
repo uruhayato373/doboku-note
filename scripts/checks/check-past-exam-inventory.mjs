@@ -89,7 +89,8 @@ export function evaluateInventory({ inventory, formats, calendar, manifest, driv
       }
     }
     const cal = calendar.exams?.[id];
-    const examDate = Object.values(cal?.events || {}).filter(e => e.kind === 'exam' && e.date).map(e => e.date).sort()[0];
+    // cal.year より前の行事（過年度の商品の期限として残す日）は、今年度の試験に数えない
+    const examDate = Object.values(cal?.events || {}).filter(e => e.kind === 'exam' && e.date >= String(cal.year)).map(e => e.date).sort()[0];
     const lag = exam.official?.publishLagDays;
     if (cal && examDate && Number.isInteger(lag) && !examYears.has(cal.year)
       && today.getTime() >= Date.parse(examDate + 'T00:00:00+09:00') + lag * DAY) {
