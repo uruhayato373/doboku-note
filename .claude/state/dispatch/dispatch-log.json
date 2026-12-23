@@ -21574,6 +21574,26 @@
         "ref": "原稿の記述の誤りで、条文と原本の読み合わせでしか見つからない"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1532",
+      "at": "2026-12-23",
+      "task": "Codex の枝に残る Kindle 表紙の差し替えと診断士 note 6 本の追記の記録を develop へ移す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-23",
+      "executor": "claude",
+      "session": "e959d92dcf90",
+      "outcome": "done",
+      "note": "",
+      "verification": "表紙10冊は制作記録・実物・入稿記録の sha256 が一致し本棚は販売中・未出版の変更0。g-01 は入稿記録どおり165点版。note 6本は公開 API の有料部分の文字数が追記後の原稿と合致",
+      "commit": "8b7d8562a0b4",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "公開可否の承認待ちで記録が枝に残った一回限りの件。上書きは publicationHold で止めた"
+      },
+      "plan": null
     }
   ]
 }
