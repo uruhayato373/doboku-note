@@ -39,6 +39,10 @@ import { loadMonthReceipts } from '../lib/net-receipts-ledger.mjs';
 import { shiftMonth } from '../lib/net-receipts.mjs';
 import { runCheckedCommand, commandTimeoutMs } from '../lib/check-execution.mjs';
 import { loadRegistry as loadContentRegistry } from '../lib/content-registry.mjs';
+import { judge } from '../lib/search-monitor.mjs';
+import { loadSearchMonitor, scopeLabeler } from '../lib/search-monitor-io.mjs';
+import { renderSearchReviewSection, SEARCH_SECTION } from '../lib/search-review-section.mjs';
+import { lastChangeOfPage } from '../lib/page-last-change.mjs';
 import { renderCoverageSection, renderSnsInflowSection, renderYoutubeWeekSection } from '../lib/weekly-draft-sections.mjs';
 
 const TAG = '[weekly-review-draft]';
@@ -125,6 +129,17 @@ for (const m of [thisMonth, shiftMonth(thisMonth, -1)]) {
   md.push(`| ${m}${m === thisMonth ? '（途中）' : ''} | ${r.total == null ? '—' : `¥${r.total.toLocaleString('ja-JP')}`}${r.complete ? '（確定）' : ''} | ${r.channels.map(cell).join(' | ')} |`);
 }
 md.push('');
+
+// 検索の日次監視の判定。履歴を読むだけ（取得は日次の cloudflare-metrics.yml）
+try {
+  const { config, ...input } = loadSearchMonitor(REPO_ROOT);
+  const judged = judge(input, config);
+  if (judged.broken) missing.push('検索の日次監視の判定（check-search-monitor。日別の履歴の欠け）');
+  md.push(...renderSearchReviewSection(judged, { week, ga4: input.ga4, noteSales: { value: kpi(cells, 'noteSales', 'all')?.value ?? null, period: `${windowPeriod.startDate}〜${windowPeriod.endDate}` }, experiments: readDatasetIf(REPO_ROOT, 'business.experiments')?.experiments ?? [], changesOf: (page) => lastChangeOfPage(REPO_ROOT, page), labelOf: scopeLabeler(REPO_ROOT) }));
+} catch (e) {
+  missing.push(`検索の日次監視の判定（${String(e.message).slice(0, 120)}）`);
+  md.push(`## ${SEARCH_SECTION}`, '', '- 判定できない（日別の履歴か設定を読めない）', '');
+}
 
 md.push(`## 資格別 KPI（${windowWeek} 窓・前週比）`, '');
 md.push(`| 指標 | 全体 | 前週比 | ${QUALS.map((q) => qualificationShortLabel(REGISTRY, q) ?? q).join(' | ')} |`, `|---|--:|--:|${QUALS.map(() => '--:').join('|')}|`);

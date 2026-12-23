@@ -197,12 +197,15 @@
       ],
       "scheduleJst": "解析 毎日 05:23・設定の監査 金 22:47",
       "login": [],
-      "purpose": "毎日はゾーン解析を data/cloudflare へ記録し、金曜の夜はゾーン設定のずれを検知する（土曜の週次レビューが新しい結果を読めるよう・DN-0847。旧 cloudflare-config-audit.yml を統合・DN-0853）",
+      "purpose": "毎日はゾーン解析を data/cloudflare へ、検索の日別の履歴を data/gsc・data/ga4 へ記録して順位と流入の案件を判定し、金曜の夜はゾーン設定のずれを検知する（土曜の週次レビューが新しい結果を読めるよう・DN-0847。旧 cloudflare-config-audit.yml を統合・DN-0853）",
       "readers": [
         "admin:/metrics",
         "issue:cloudflare-metrics",
         "issue:cloudflare-config",
-        "quality-audit:cloudflare-metrics-freshness"
+        "issue:search-daily",
+        "issue:search-alert",
+        "quality-audit:cloudflare-metrics-freshness",
+        "quality-audit:search-daily-freshness"
       ]
     },
     {

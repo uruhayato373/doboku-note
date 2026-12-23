@@ -15,6 +15,7 @@ import { documentLink } from '../../../../../../scripts/lib/page-documents.mjs';
 import { readDatasetIf } from '../../../../../../scripts/lib/dataset-io.mjs';
 import { judgeLedger } from '../../../../../../scripts/lib/experiment-due.mjs';
 import { parseBacklog } from '../../../../../../scripts/lib/backlog-lib.mjs';
+import { SearchMonitorSummary } from '@/components/SearchMonitorPanel';
 import { dnsByExperiment, experimentDns } from '@/lib/dn-refs';
 import { jstDateTime } from '@/lib/format';
 import { GAP_LABEL } from '@/lib/kpi-tree';
@@ -514,6 +515,11 @@ export function ReviewBody({ d, cadenceId, tab, base }: { d: ReviewData; cadence
         <>
           <Current sel={d.selected} cadenceId={cadenceId} />
           {d.cadence && <Outcome c={d.cadence} review={d.selected.review} gate={d.selected.current ? d.gate : null} />}
+          {d.selected.current && (
+            <Section title="検索の順位と流入">
+              <SearchMonitorSummary />
+            </Section>
+          )}
           {d.selected.current && (
             <Section title="期限の来た実験">
               <DueExperiments due={d.dueExperiments} />

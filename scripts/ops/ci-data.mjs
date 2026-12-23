@@ -27,7 +27,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync,
 import { dirname, join, resolve } from 'node:path';
 import { AREAS, datasetDir, datasetsFor, latestFile, patternOf, resolveDataset } from '../lib/datasets.mjs';
 import { validateFiles } from '../lib/dataset-validate.mjs';
-import { REPORT_KINDS, latestReportRef } from '../lib/metric-reports.mjs';
+import { REPORT_KINDS, latestReportRef, mergeReportTexts } from '../lib/metric-reports.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 
@@ -104,7 +104,10 @@ export function restore(root, dir, { excludeDatasets = [] } = {}) {
       }
       const dest = join(root, f);
       mkdirSync(dirname(dest), { recursive: true });
-      copyFileSync(join(dir, 'files', f), dest);
+      // GA4・GSC の日別ファイルは 1 日に複数の種類の枠を持つ。丸ごと写すと、job の間に develop へ入った別の枠が消えるので枠ごとに合わせる
+      const source = matchesAny(f, ['ga4.reports']) ? 'ga4' : matchesAny(f, ['gsc.reports']) ? 'gsc' : null;
+      if (source && existsSync(dest)) writeFileSync(dest, mergeReportTexts(source, readFileSync(dest, 'utf8'), readFileSync(join(dir, 'files', f), 'utf8')).text);
+      else copyFileSync(join(dir, 'files', f), dest);
       files++;
     }
     for (const f of man.deleted) {
