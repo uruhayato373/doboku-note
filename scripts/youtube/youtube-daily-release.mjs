@@ -14,7 +14,7 @@
  */
 import { execFileSync, spawnSync } from 'node:child_process';
 import { cpSync, existsSync, rmSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { join } from 'node:path';
 import { loadRegistry } from '../lib/content-registry.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -22,8 +22,9 @@ import { shortsStatus } from '../lib/shorts-factory.mjs';
 import { dispatchAndWatch } from '../lib/publish-sync.mjs';
 import { readPolicy } from '../lib/video-publish-gate.mjs';
 import { nextShortPublishAt } from '../lib/shorts-release.mjs';
-import { releaseQueue, shortRestoreArgs } from '../lib/youtube-daily-release.mjs';
+import { findRenderWorkspace, releaseQueue, shortRestoreArgs } from '../lib/youtube-daily-release.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
+import { parseWorktreeList } from '../lib/disk-hygiene.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { loadLocalEnv } from '../lib/local-env.mjs';
 
@@ -67,15 +68,15 @@ function runPublishWorkflow(pub, digest) {
 }
 
 /**
- * 関門の「完成動画の照合」（media verify-render）は描画の作業場 .tmp/video-render/<作品> を読む。描画した checkout（メインの作業ツリー）にしか無く、
- * Drive の在庫にも入らないので、専用の worktree に無ければメインの作業ツリーから複製する（2026-11-12・初回の実行が 4 本とも関門で落ちた）
+ * 関門の「完成動画の照合」（media verify-render）は描画の作業場 .tmp/video-render/<作品> を読む。描画した checkout にしか無いので、専用の worktree に
+ * 無ければ、メインの作業ツリーとほかの worktree の順に探して複製する（worktree で描いてメインへ写し忘れ、3 回止まった・DN-1533）
  */
 function ensureRenderWorkspace(work) {
   const here = join(ROOT, '.tmp/video-render', work);
   if (existsSync(join(here, 'render-manifest.json'))) return;
-  const main = dirname(resolve(ROOT, git('rev-parse', '--git-common-dir').trim()));
-  const source = join(main, '.tmp/video-render', work);
-  if (main === ROOT || !existsSync(join(source, 'render-manifest.json'))) throw new Error(`${work}: 描画の作業場（.tmp/video-render）が無い`);
+  const roots = parseWorktreeList(git('worktree', 'list', '--porcelain')).map((w) => w.path);
+  const source = findRenderWorkspace(roots, work, existsSync);
+  if (!source) throw new Error(`${work}: 描画の作業場（.tmp/video-render）が無い。worktree ${roots.length} か所を探した。Drive にあれば drive-vault-sync -- --pull --group video-render-artifact --commit、無ければ描き直す`);
   cpSync(source, here, { recursive: true });
   copiedRenders.push(here);
 }

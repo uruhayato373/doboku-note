@@ -110,7 +110,22 @@ https://note.com/dobokunote/n/n1fcaf65dc75b
 
 ## 管工事施工管理技士（1級・2級）
 
-有料教材は、第二次検定の問題4（空調）・問題5（衛生）で書く施工記述が対象です。受ける級と設問で選んでください。
+工程表は、無料の例題で解き方を試せます。1級は[ネットワーク工程表を1問解く](https://note.com/dobokunote/n/n9d4dc2e28e39)、2級は[バーチャートと累積比率を1問解く](https://note.com/dobokunote/n/n50612f54da1e)です。
+
+有料教材は第二次検定が対象です。受ける級と設問で選んでください。
+
+**必須の問題1〜3と短文・推敲の演習**
+
+問題はすべて架空の自作で、過去問ではありません。
+
+- 1級の演習4本をまとめて → [1級 問題1〜3と推敲の演習セット](https://note.com/dobokunote/m/md33420868e6a)
+- 2級の演習3本をまとめて → [2級 問題1〜3と短文の演習セット](https://note.com/dobokunote/m/m05458a73f1c1)
+- 1本ずつ選ぶ → [設備全般（1級・2級）](https://note.com/dobokunote/n/ne8b11ae89501)／[1級 ネットワーク工程表](https://note.com/dobokunote/n/n356b1c2c6365)／[2級 バーチャートと短文](https://note.com/dobokunote/n/nda31ac44f8ba)／[労働安全衛生（1級・2級）](https://note.com/dobokunote/n/na3d6b568f465)／[1級 施工記述の推敲](https://note.com/dobokunote/n/n81154619ac73)
+
+設備全般と労働安全衛生は両方のセットに入っています。セットを買う方は、同じ単品を重ねて買う必要はありません。
+
+**選択の問題4・5の施工記述**
+
 
 - 1級・2級で問題4・5の施工記述を準備する → [機器別 模範解答バンク](https://note.com/dobokunote/n/n538762ec7f12)（両級共通・13機器）
 - 第一次検定や工程表などを学ぶ → [本サイトの管工事ページ](https://doboku-note.com/exam/pipe-work?utm_source=note&utm_medium=referral&utm_campaign=100-content-index&utm_term=n296a88f64ac2)
@@ -148,6 +163,8 @@ https://note.com/dobokunote/n/n1fcaf65dc75b
 ## 行政書士
 
 [行政書士 過去問PDF](https://note.com/dobokunote/n/n6e4e3e942a37)は、令和3〜7年度の公表問題277問を全肢解説つきで収録しています。法令等の択一式・多肢選択式・記述式（解答例つき）・基礎知識が対象です。著作権の都合で公表されていない問は含みません。
+
+記述式の答案を自分で書いて直す練習には、[記述式 40字を書き直す自作演習12問](https://note.com/dobokunote/n/n9a170962d9a1)があります。民法6問・行政法6問の自作問題で、過去問は含みません。
 
 ---
 
@@ -188,6 +205,7 @@ https://note.com/dobokunote/m/mfa3fcffdd85d
 - **RCCM 問題III 管理技術力の模範論文がほしい** → [RCCMもくじ](https://note.com/dobokunote/n/nd297cb9b31e0)
 - **技術士第一次試験を過去問で進めたい** → [令和元〜7年度 全560問の過去問PDF](https://note.com/dobokunote/n/n466132e6fd74)／直前は[過去問PDF＋暗記ノートの直前パック](https://note.com/dobokunote/m/mfa3fcffdd85d)
 - **管工事の施工記述を準備したい** → [機器別 模範解答バンク](https://note.com/dobokunote/n/n538762ec7f12)
+- **管工事の工程表や労働安全を演習したい** → [1級セット](https://note.com/dobokunote/m/md33420868e6a)／[2級セット](https://note.com/dobokunote/m/m05458a73f1c1)
 - **ITパスポート・基本情報・応用情報を対策したい** → 上の資格別の比較から
 - **行政書士の過去問を解きたい** → [行政書士 過去問PDF](https://note.com/dobokunote/n/n6e4e3e942a37)
 - **どの資格を受けるか迷っている** → 上の各資格の説明を読み比べてください

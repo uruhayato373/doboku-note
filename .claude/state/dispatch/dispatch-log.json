@@ -21715,6 +21715,58 @@
       "delivery": "implemented",
       "effectDue": "2027-01-20",
       "plan": null
+    },
+    {
+      "id": "DN-1538",
+      "at": "2026-12-24",
+      "task": "行政書士 過去問PDFのnote表紙の帯「行政書士が解説」を「試験合格者が解説」に直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "公開APIの表紙画像を目視し帯が「試験合格者が解説」。価格・本文・タグ・添付3本は変更前と同じ。audit:ci 145件合格",
+      "commit": "6397f785dc21",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-character-cover.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1044",
+      "at": "2026-12-24",
+      "task": "技術士一次の無料解説範囲をEXP-067で判定し、他資格への適用順を決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-08",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "blocked",
+      "note": "2026-12-24 に EXP-067 を判定。閲覧の比 1.037 で落ちていないが、合本・直前パックの売上 0 件のため規則どおり延長。技術士一次は今のまま、他資格へは広げない",
+      "verification": null,
+      "commit": "09e5df8b567b",
+      "changes": {
+        "待ち": "観測",
+        "再開": "2027-03-31 の EXP-067 の途中確認、または 2027-11 の試験期の後の判定"
+      }
+    },
+    {
+      "id": "DN-0979",
+      "at": "2026-12-24",
+      "task": "添削の販売実績を積み、動画と公式LINEからの集客を作る",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-11-04",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "①受注の商品別の集計（2026-12-24・orders.json 11 件・スナップショット 12/20 と件数一致）: PDF 3 件（予想模試 2・フルパック 1。どちらも販売停止中）、単発の診断・添削 5 件（主任技士 2・建設部門 2・総監 1。11/26〜11/29 に集中）、月額 3 件（土木 1・建設部門 1・総監 1）。出品中で受注 0 は主任技士の月額・水道の単発と月額・土木の単発診断の 4 つ。②受注枠: 週の枠は単発 2〜5・月額 10 で、枠に当たった週は無い。変える根拠が無いので今の値のままにする。1 件あたりの作業時間（tensakuMinutes）が全件未記入なので、枠の上限は時間から決められない。次の受注から記入し、3 件たまったら月額の枠 10 を見直す。③④は残り",
+      "verification": null,
+      "commit": "8288e64ff3d7"
     }
   ]
 }

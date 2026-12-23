@@ -31,7 +31,7 @@ import { writeMdxFile } from '../lib/mdx-io.mjs';
 import { prepareGroupedTable, projectGroupedChapter, groupedCoverageErrors, groupedArtifact } from '../lib/standards-grouped-tables.mjs';
 import { applyTableOverride, tableKey, tryGfmTable, tryStandardsList } from '../lib/standards-table.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
-import { RE_STANDARD_FIGURE_TITLE, figureLookup, isFigureCaption, renderFigureImage } from '../lib/standards-figures.mjs';
+import { RE_STANDARD_FIGURE_TITLE, figureLookup, isFigureCaption, renderFigureImage, tableFiguresOf } from '../lib/standards-figures.mjs';
 import { editionDuplicateOf } from '../../src/lib/standards-editions.mjs';
 import {
   AMENDMENT_BLOCK_END,
@@ -739,7 +739,7 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
     verbatimTables.push(...chapterTables.map((table) => ({ ...table, document: `${document.agencyId}/${document.documentId}` })));
     const file = `chapters/${chapter.chapterId}.md`;
     if (write) writeMdxFile(join(outDir, file), markdown);
-    const grouped = groupedRecords?.length ? projectGroupedChapter(markdown, groupedRecords, { sourceUrl: document.sourceUrl }) : null;
+    const grouped = groupedRecords?.length ? projectGroupedChapter(markdown, groupedRecords, { sourceUrl: document.sourceUrl, figuresOf: tableFiguresOf(documentKey, chapter.chapterId) }) : null;
     const presentationFile = grouped ? `chapters/${chapter.chapterId}.grouped.json` : null;
     if (grouped) {
       const errors = groupedCoverageErrors(grouped);

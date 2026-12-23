@@ -10,6 +10,7 @@ import {
   isFigureCaption,
   loadFigureLedger,
   renderFigureImage,
+  tableFiguresOf,
   validateFigureEntry,
 } from '../scripts/lib/standards-figures.mjs';
 
@@ -156,4 +157,23 @@ test('実データ: 中部の特記 1-3 の図3-1・図3-2（表の領域・p.53
     assert.equal(ref?.file, figure.file);
     assert.equal(ref?.sourceRef, figure.sourceRef);
   }
+});
+
+test('表の測定箇所の図は、章・ページ・工種の番号が合う所だけに、題と幅の上限つきで返る（DN-1521）', () => {
+  const cell = { ...entry, chapterId: '3-7', sourceRef: '139', caption: '測定箇所の図 鋼製伸縮継手製作工（部材長）', label: '部材長', tableGroup: 1, displayWidth: 380 };
+  const ledger = { figures: [entry, cell, { ...cell, tableGroup: 2, review: { status: 'draft' } }] };
+  const figures = tableFiguresOf('mlit/sekou-kanri-kijun', '3-7', ledger);
+  assert.equal(figures('139', 1).length, 1);
+  assert.match(figures('139', 1)[0], /caption="部材長" .*maxDisplayWidth="380"/);
+  assert.deepEqual([figures('139', 0), figures('139', 2), figures('140', 1)], [[], [], []]);
+  assert.equal(figures('139').length, 1, '番号を省くとその表の承認済みの図の全部');
+  assert.deepEqual(validateFigureEntry(cell), []);
+  assert.match(validateFigureEntry({ ...cell, tableGroup: -1 }).join(), /tableGroup/);
+});
+
+test('施工管理基準の「図に示す各点」の図が、覆工コンクリート工と吹付工の節にある', () => {
+  const read = (id) => JSON.parse(readFileSync(`content/site/standards-articles/mlit/sekou-kanri-kijun/chapters/${id}.grouped.json`, 'utf8')).markdown; // root-ok: テストはルートで走る
+  const section = (id, title) => read(id).split(/\n(?=#{2,4} )/).find((s) => s.includes(title) && s.startsWith('###'));
+  assert.match(section('8-4', '覆工コンクリート工'), /sokutei-p203-1\.webp/);
+  assert.match(section('8-3', '吹付工'), /sokutei-p201-3\.webp/);
 });

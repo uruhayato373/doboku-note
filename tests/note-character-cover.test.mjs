@@ -7,7 +7,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import sharp from 'sharp';
 import { readFileSync } from 'node:fs';
-import { coverCopy, headlineLayout, resolveCoverExam, renderNoteCharacterCover, coverPoseCandidates, assignCoverPoses, coverFitIssues, COVER_LAYOUTS, magazineDisplayCopy } from '../scripts/lib/note-character-cover.mjs';
+import { coverCopy, headlineLayout, resolveCoverExam, renderNoteCharacterCover, coverPoseCandidates, assignCoverPoses, coverFitIssues, COVER_LAYOUTS, magazineDisplayCopy, authorityBadge } from '../scripts/lib/note-character-cover.mjs';
 import { loadNoteCoverInventory } from '../scripts/lib/note-cover-inventory.mjs';
 import { MAGAZINES } from '../scripts/build/generate-magazine-covers.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -149,4 +149,11 @@ test('headlines that fit on one line are not wrapped just to be larger', () => {
   assert.deepEqual(one.lines, ['管理技術者の要件']);
   const short = headlineLayout('工程管理', measure, COVER_LAYOUTS.article.headline);
   assert.equal(short.size, 100, '短い見出しは最大サイズで 1 行');
+});
+
+test('行政書士の帯は試験合格者と名乗る（運営者は行政書士会に未登録・DN-1538）', () => {
+  const tokens = JSON.parse(readFileSync(new URL('../scripts/assets/design-tokens/note-cover-tokens.json', import.meta.url), 'utf8'));
+  const palette = tokens.exams['administrative-scrivener'];
+  assert.equal(authorityBadge({ palette }), '試験合格者が解説');
+  assert.equal(authorityBadge({ palette, magazine: true }), '試験合格者が制作');
 });
