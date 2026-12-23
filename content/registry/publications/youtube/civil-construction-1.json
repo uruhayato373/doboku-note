@@ -1776,7 +1776,7 @@
       "work": "c1-niji-muryo-moshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-niji-muryo-moshi/youtube.longform/scene-001",
@@ -1816,7 +1816,42 @@
         "contentSha256": "44e19126e846224cec33010d7779c0350543f662f204c0ae95b64a7977b310a9"
       },
       "times": {
-        "rendered": "2026-12-23T21:55:48.851Z"
+        "rendered": "2026-12-23T21:55:48.851Z",
+        "uploaded": "2026-12-23T21:57:39.468Z",
+        "scheduled": "2026-12-23T21:57:49.664Z"
+      },
+      "delivery": {
+        "inputSha256": "11d542d5ca0a3dd4074372e31b8deb61f94746cdedc32f3074c16a9e48a77a7a",
+        "marker": "dn-single-d10c20847639948711b48a6731f924bee79d8d21",
+        "uploadRequestedAt": "2026-12-23T21:56:50.616Z",
+        "videoId": "lPaC2uYAh2s",
+        "processedAt": "2026-12-23T21:57:38.886Z",
+        "thumbnailRequestedAt": "2026-12-23T21:57:39.520Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/lPaC2uYAh2s/default.jpg?sqp=CLSGsdkG&rs=AOn4CLAt4OUki1GH9eFrd7nDSniUvrEm5Q",
+          "https://i9.ytimg.com/vi/lPaC2uYAh2s/mqdefault.jpg?sqp=CLSGsdkG&rs=AOn4CLAYbZ9kOyP55ZL5BUDPHqr3-VoACQ",
+          "https://i9.ytimg.com/vi/lPaC2uYAh2s/hqdefault.jpg?sqp=CLSGsdkG&rs=AOn4CLAbjNzSgCUo9HK23KZ3TEj_hdPg9Q",
+          "https://i9.ytimg.com/vi/lPaC2uYAh2s/sddefault.jpg?sqp=CLSGsdkG&rs=AOn4CLB2XTKo4xI9Qw8O0F2qnaj9MxcVvA",
+          "https://i9.ytimg.com/vi/lPaC2uYAh2s/maxresdefault.jpg?sqp=CLSGsdkG&rs=AOn4CLCWvg_GgZ3_rtBafZEjNBQ3d3jlXQ",
+          "https://i9.ytimg.com/vi/lPaC2uYAh2s/fhddefault.jpg?sqp=CLSGsdkG&rs=AOn4CLB9hyBckvQvSQTao2bZiDNi-eD6ng"
+        ],
+        "thumbnailAcceptedAt": "2026-12-23T21:57:43.393Z",
+        "scheduleRequestedAt": "2026-12-23T21:57:46.521Z",
+        "scheduleAt": "2027-08-27T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-23T21:57:49.664Z"
+      },
+      "platform": {
+        "id": "lPaC2uYAh2s",
+        "url": "https://www.youtube.com/watch?v=lPaC2uYAh2s",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-niji-muryo-moshi/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-23T21:57:43.393Z"
       }
     },
     {
