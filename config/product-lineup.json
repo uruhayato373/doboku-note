@@ -36,7 +36,7 @@
         ]
       },
       {
-        "match": "^civil-2-(takuitsu-pdf|reading-guide)$",
+        "match": "^civil-2-(takuitsu-pdf|reading-guide|ichiji-tokinaoshi-48)$",
         "cells": [
           "civil-construction-2:first"
         ]

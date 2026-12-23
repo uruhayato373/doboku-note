@@ -632,6 +632,19 @@ const MAGAZINES_RAW = {
     ctaButton: '出る順を見てみる',
     ctaPose: 'pointing',
   },
+  // 2026-12-23 公開（n1b59f65883eb・¥780・境界=問題編）。原稿は非公開の保管先（1級・2級土木/2級土木/一次択一-解き直し演習48）。
+  'civil-2-ichiji-tokinaoshi-48': {
+    id: 'civil-2-ichiji-tokinaoshi-48',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n1b59f65883eb',
+    qualification: 'civil-construction-2',
+    title: '2級土木 第一次検定｜間違え方から直す 解き直し演習48問（自作問題）',
+    description: '2級土木 第一次検定で似た問題に迷う人向けの、自作問題の演習。似た言葉、数字の区切り、計算の分母など間違え方を6つに分け、24論点を2問ずつ解き直す。過去問の解説は含まない。',
+    shortTitle: '2級土木 一次の解き直し48問',
+    shortDescription: '間違え方を6つに分け、24論点を2問ずつ解き直す。',
+    price: '¥780',
+    badge: 'note 限定 教材',
+  },
   'civil-2-keiken-agri-forest-pack': {
     id: 'civil-2-keiken-agri-forest-pack',
     published: true,
@@ -3089,6 +3102,19 @@ const MAGAZINES_RAW = {
   },
   // </generated:products applied-information-engineer>
   // <generated:products administrative-scrivener> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-23 公開（n9a170962d9a1・¥780・境界=演習12問）。原稿は非公開の保管先（行政書士/記述式-書き直し演習12）。
+  'gyosei-kijutsu-12': {
+    id: 'gyosei-kijutsu-12',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n9a170962d9a1',
+    qualification: 'administrative-scrivener',
+    title: '行政書士 記述式｜40字を書き直す自作演習12問（民法6・行政法6）',
+    description: '行政書士の記述式を、下書き・骨組み・直す前と直した後・自己点検の順で練習する自作12問（民法6・行政法6）。解答例は一つの書き方で、採点の基準ではない。過去問は含まない。',
+    shortTitle: '行政書士 記述式の書き直し12問',
+    shortDescription: '民法6・行政法6の自作問題で、40字の答案を直す。',
+    price: '¥780',
+    badge: 'note 限定 教材',
+  },
   // 2026-12-12 note 公開（¥1,480）・PDF 3 本を添付（ライブ添付 3）。PDF は scripts/build/build-takuitsu-pdf.mjs（spec=content/note/行政書士/過去問PDF/spec*.json）。過去問の掲載はセンターの許諾済み（出典表示不要・有料可）
   'gyosei-pdf': {
     id: 'gyosei-pdf',
@@ -3281,6 +3307,33 @@ const MAGAZINES_RAW = {
   },
   // </generated:products pe-water-supply>
   // <generated:products pipe-work> config/products.json から生成（npm run product -- gen）。手で直さない
+  // 2026-12-23 公開（md33420868e6a・¥2,480）。設備全般と労働安全衛生は1級・2級の両方のセットに入る。
+  'pipe-work-1-enshu-pack': {
+    id: 'pipe-work-1-enshu-pack',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/md33420868e6a',
+    qualification: 'pipe-work',
+    title: '1級管工事 第二次検定 問題1〜3と推敲の演習セット',
+    description: '1級管工事 第二次検定の必須問題（設備全般・ネットワーク工程表・労働安全衛生）と施工記述の推敲を練習する演習4本のセット。問題は架空の自作。問題4・5の機器別の模範解答は含まない。',
+    shortTitle: '1級管工事 第二次の演習セット',
+    shortDescription: '設備全般・工程表・安全の穴埋めと推敲12題の4本。',
+    price: '¥2,480（4本・単品合計¥3,320）',
+    badge: 'note 限定 セット',
+    noteTitle: '1級管工事 第二次検定 問題1〜3と推敲の演習セット',
+  },
+  // 2026-12-23 公開（n356b1c2c6365・¥780・境界=問1）。原稿は非公開の保管先（管工事/1級-ネットワーク工程表-演習3問）。
+  'pipe-work-1-kotei-3': {
+    id: 'pipe-work-1-kotei-3',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n356b1c2c6365',
+    qualification: 'pipe-work',
+    title: '1級管工事 第二次検定 問題2｜ネットワーク工程表の演習3問（途中式と誤答の理由つき）',
+    description: '1級管工事 第二次検定 問題2のネットワーク工程表を3問で練習する演習。余裕日数、進捗の遅れ、短縮の組合せを途中式で解き、よくある誤答がなぜ違うかも示す。問題は架空の自作。',
+    shortTitle: '1級管工事 工程表の演習',
+    shortDescription: 'ネットワーク工程表3問を、途中式と誤答の理由つきで。',
+    price: '¥780',
+    badge: 'note 限定 教材',
+  },
   // 2026-11-17 に下書きを作成（PC-011・DN-1236）。2026-11-18 に ¥2,480 で公開（機器別バンクとのセットは作らない）。
   'pipe-work-1-r8-yosou': {
     id: 'pipe-work-1-r8-yosou',
@@ -3294,6 +3347,59 @@ const MAGAZINES_RAW = {
     price: '¥2,480',
     badge: 'note 限定 教材',
   },
+  // 2026-12-23 公開（n81154619ac73・¥980・境界=推敲1 排水横枝管の合流）。原稿は非公開の保管先（管工事/1級-施工記述の推敲12）。
+  'pipe-work-1-suikou-12': {
+    id: 'pipe-work-1-suikou-12',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/n81154619ac73',
+    qualification: 'pipe-work',
+    title: '1級管工事 第二次検定｜施工記述の推敲演習12題（直す前・直した後・直した理由）',
+    description: '1級管工事 第二次検定の施工記述で、短くぼやけた答案を直す推敲の演習12題。直す前・直した後・直した理由を並べる。機器別の模範解答は含まない。答案は架空。',
+    shortTitle: '1級管工事 施工記述の推敲',
+    shortDescription: '直す前と直した後を並べた12題。直した理由つき。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
+  // 2026-12-23 公開（m05458a73f1c1・¥1,980）。設備全般と労働安全衛生は1級・2級の両方のセットに入る。
+  'pipe-work-2-enshu-pack': {
+    id: 'pipe-work-2-enshu-pack',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/m/m05458a73f1c1',
+    qualification: 'pipe-work',
+    title: '2級管工事 第二次検定 問題1〜3と短文の演習セット',
+    description: '2級管工事 第二次検定の必須問題（設備全般・バーチャート・労働安全衛生）と短文を練習する演習3本のセット。問題は架空の自作。問題4・5の機器別の模範解答は含まない。',
+    shortTitle: '2級管工事 第二次の演習セット',
+    shortDescription: '設備全般・バーチャートと短文・安全の穴埋めの3本。',
+    price: '¥1,980（3本・単品合計¥2,540）',
+    badge: 'note 限定 セット',
+    noteTitle: '2級管工事 第二次検定 問題1〜3と短文の演習セット',
+  },
+  // 2026-12-23 公開（nda31ac44f8ba・¥980・境界=工程表 問1）。原稿は非公開の保管先（管工事/2級-バーチャートと短文-演習）。
+  'pipe-work-2-kotei-tanbun': {
+    id: 'pipe-work-2-kotei-tanbun',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/nda31ac44f8ba',
+    qualification: 'pipe-work',
+    title: '2級管工事 第二次検定｜バーチャート演習2問と短文練習16題（途中式・誤答の理由・解答例）',
+    description: '2級管工事 第二次検定のバーチャートを2問、機材の特徴と施工の留意事項を書く短文を16題で練習する演習。累積比率の数え間違いを途中式で直す。問題は架空の自作。',
+    shortTitle: '2級管工事 工程表と短文の演習',
+    shortDescription: 'バーチャート2問と、特徴・留意事項の短文16題。',
+    price: '¥980',
+    badge: 'note 限定 教材',
+  },
+  // 2026-12-23 公開（na3d6b568f465・¥580・境界=選んで答える穴埋め）。原稿は非公開の保管先（管工事/労働安全衛生-穴埋め40）。
+  'pipe-work-anzen-anaume-40': {
+    id: 'pipe-work-anzen-anaume-40',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/na3d6b568f465',
+    qualification: 'pipe-work',
+    title: '管工事施工管理技士 第二次検定 問題3｜労働安全衛生の穴埋め演習（1級・2級／選択20・記述20）',
+    description: '管工事 第二次検定 問題3の労働安全衛生を、選ぶ20問と書く20問の穴埋めで練習する演習。1級・2級対応。答えごとに根拠の条文を示す。問題は架空の自作。',
+    shortTitle: '管工事 労働安全衛生の穴埋め',
+    shortDescription: '選ぶ20問と書く20問。答えに条文の根拠つき。',
+    price: '¥580',
+    badge: 'note 限定 教材',
+  },
   // 2026-10-28 公開（n538762ec7f12・¥1,980・境界=機器別の模範解答）。2026-11-04 に管工事の active 化に合わせて正本へ登録（DN-0452）。
   'pipe-work-sekou-kijutsu-bank': {
     id: 'pipe-work-sekou-kijutsu-bank',
@@ -3305,6 +3411,19 @@ const MAGAZINES_RAW = {
     shortTitle: '管工事 施工記述の模範解答バンク',
     shortDescription: '問題4・5の施工記述を13機器の模範解答で。公的資料で数値を確認。',
     price: '¥1,980',
+    badge: 'note 限定 教材',
+  },
+  // 2026-12-23 公開（ne8b11ae89501・¥980・境界=正誤の短文30問）。原稿は非公開の保管先（管工事/設備全般-演習）。
+  'pipe-work-setsubi-zenpan-30': {
+    id: 'pipe-work-setsubi-zenpan-30',
+    published: true,
+    noteUrl: 'https://note.com/dobokunote/n/ne8b11ae89501',
+    qualification: 'pipe-work',
+    title: '管工事施工管理技士 第二次検定 問題1｜設備全般の演習（1級・2級／正誤30問・継手8・改善9題）',
+    description: '管工事 第二次検定 問題1の設備全般を、正しそうな文のどこが違うか確かめながら練習する演習。正誤30問・継手の名称と特徴8・改善9題。1級・2級の共通問題と級別の問題を分けた。問題は架空の自作。',
+    shortTitle: '管工事 設備全般の演習',
+    shortDescription: '正誤30問・継手8・改善9題。正誤は仕様書の節番号つき。',
+    price: '¥980',
     badge: 'note 限定 教材',
   },
   // </generated:products pipe-work>
