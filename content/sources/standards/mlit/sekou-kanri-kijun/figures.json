@@ -81,6 +81,2791 @@
         "by": "codex",
         "method": "270dpi の原本ページと切り出し画像を目視照合"
       }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "21",
+      "caption": "測定箇所の図 掘削工",
+      "tableGroup": 0,
+      "imagePage": 21,
+      "bbox": [
+        2217,
+        396,
+        2736,
+        613
+      ],
+      "file": "sokutei-p021-1.webp",
+      "width": 519,
+      "height": 217,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "22",
+      "caption": "測定箇所の図 掘削工（面管理の場合）",
+      "tableGroup": 0,
+      "imagePage": 22,
+      "bbox": [
+        2217,
+        434,
+        2736,
+        1082
+      ],
+      "file": "sokutei-p022-1.webp",
+      "width": 519,
+      "height": 648,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "23",
+      "caption": "測定箇所の図 盛土工",
+      "tableGroup": 1,
+      "imagePage": 23,
+      "bbox": [
+        2217,
+        1053,
+        2736,
+        1258
+      ],
+      "file": "sokutei-p023-2.webp",
+      "width": 519,
+      "height": 205,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "24",
+      "caption": "測定箇所の図 盛土工（面管理の場合）",
+      "tableGroup": 0,
+      "imagePage": 24,
+      "bbox": [
+        2217,
+        425,
+        2736,
+        1012
+      ],
+      "file": "sokutei-p024-1.webp",
+      "width": 519,
+      "height": 587,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "25",
+      "caption": "測定箇所の図 盛土補強工（補強土（テールアルメ）壁工法）（多数アンカー式補強土工法）（ジオテキスタイルを用いた補強土工法）",
+      "tableGroup": 0,
+      "imagePage": 25,
+      "bbox": [
+        2217,
+        525,
+        2736,
+        673
+      ],
+      "file": "sokutei-p025-1.webp",
+      "width": 519,
+      "height": 148,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "25",
+      "caption": "測定箇所の図 法面整形工（盛土部）",
+      "tableGroup": 1,
+      "imagePage": 25,
+      "bbox": [
+        2217,
+        1015,
+        2736,
+        1147
+      ],
+      "file": "sokutei-p025-2.webp",
+      "width": 519,
+      "height": 132,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "25",
+      "caption": "測定箇所の図 堤防天端工",
+      "tableGroup": 2,
+      "imagePage": 25,
+      "bbox": [
+        2217,
+        1537,
+        2736,
+        1819
+      ],
+      "file": "sokutei-p025-3.webp",
+      "width": 519,
+      "height": 282,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "26",
+      "caption": "測定箇所の図 掘削工",
+      "tableGroup": 0,
+      "imagePage": 26,
+      "bbox": [
+        2217,
+        458,
+        2736,
+        656
+      ],
+      "file": "sokutei-p026-1.webp",
+      "width": 519,
+      "height": 198,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "27",
+      "caption": "測定箇所の図 掘削工（面管理の場合）",
+      "tableGroup": 0,
+      "imagePage": 27,
+      "bbox": [
+        2217,
+        420,
+        2736,
+        1194
+      ],
+      "file": "sokutei-p027-1.webp",
+      "width": 519,
+      "height": 774,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "28",
+      "caption": "測定箇所の図 路体盛土工路床盛土工",
+      "tableGroup": 0,
+      "imagePage": 28,
+      "bbox": [
+        2217,
+        444,
+        2736,
+        675
+      ],
+      "file": "sokutei-p028-1.webp",
+      "width": 519,
+      "height": 231,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "29",
+      "caption": "測定箇所の図 路体盛土工（面管理の場合）路床盛土工（面管理の場合）",
+      "tableGroup": 0,
+      "imagePage": 29,
+      "bbox": [
+        2217,
+        433,
+        2736,
+        1060
+      ],
+      "file": "sokutei-p029-1.webp",
+      "width": 519,
+      "height": 627,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "30",
+      "caption": "測定箇所の図 法面整形工（盛土部）",
+      "tableGroup": 0,
+      "imagePage": 30,
+      "bbox": [
+        2217,
+        412,
+        2736,
+        573
+      ],
+      "file": "sokutei-p030-1.webp",
+      "width": 519,
+      "height": 161,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "2-1",
+      "sourceRef": "30",
+      "caption": "測定箇所の図 組立て",
+      "tableGroup": 1,
+      "imagePage": 30,
+      "bbox": [
+        2217,
+        859,
+        2736,
+        1656
+      ],
+      "file": "sokutei-p030-2.webp",
+      "width": 519,
+      "height": 797,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "31",
+      "caption": "測定箇所の図 矢板工（指定仮設・任意仮設は除く）（鋼矢板）（軽量鋼矢板）（コンクリート矢板）（広幅鋼矢板）（可とう鋼矢板）",
+      "tableGroup": 0,
+      "imagePage": 31,
+      "bbox": [
+        2217,
+        348,
+        2736,
+        920
+      ],
+      "file": "sokutei-p031-1.webp",
+      "width": 519,
+      "height": 572,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "31",
+      "caption": "測定箇所の図 小型標識工",
+      "tableGroup": 2,
+      "imagePage": 31,
+      "bbox": [
+        2217,
+        1485,
+        2736,
+        1777
+      ],
+      "file": "sokutei-p031-3.webp",
+      "width": 519,
+      "height": 292,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "32",
+      "caption": "測定箇所の図 防止柵工（立入防止柵）（転落（横断）防止柵）（車止めポスト）",
+      "tableGroup": 0,
+      "imagePage": 32,
+      "bbox": [
+        2217,
+        372,
+        2736,
+        877
+      ],
+      "file": "sokutei-p032-1.webp",
+      "width": 519,
+      "height": 505,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "32",
+      "caption": "測定箇所の図 路側防護柵工（ガードレール）",
+      "tableGroup": 1,
+      "imagePage": 32,
+      "bbox": [
+        2217,
+        1000,
+        2736,
+        1552
+      ],
+      "file": "sokutei-p032-2.webp",
+      "width": 519,
+      "height": 552,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "33",
+      "caption": "測定箇所の図 路側防護柵工（ガードケーブル）",
+      "tableGroup": 0,
+      "imagePage": 33,
+      "bbox": [
+        2217,
+        370,
+        2736,
+        837
+      ],
+      "file": "sokutei-p033-1.webp",
+      "width": 519,
+      "height": 467,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "33",
+      "caption": "測定箇所の図 道路付属物工（視線誘導標）（距離標）",
+      "tableGroup": 2,
+      "imagePage": 33,
+      "bbox": [
+        2217,
+        1444,
+        2736,
+        1789
+      ],
+      "file": "sokutei-p033-3.webp",
+      "width": 519,
+      "height": 345,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "34",
+      "caption": "測定箇所の図 プレテンション桁製作工（購入工） （けた橋）",
+      "tableGroup": 1,
+      "imagePage": 34,
+      "bbox": [
+        2217,
+        702,
+        2736,
+        1332
+      ],
+      "file": "sokutei-p034-2.webp",
+      "width": 519,
+      "height": 630,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "34",
+      "caption": "測定箇所の図 プレテンション桁製作工（購入工） （スラブ桁）",
+      "tableGroup": 2,
+      "imagePage": 34,
+      "bbox": [
+        2217,
+        1395,
+        2736,
+        1986
+      ],
+      "file": "sokutei-p034-3.webp",
+      "width": 519,
+      "height": 591,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "35",
+      "caption": "測定箇所の図 ポストテンション桁製作工",
+      "tableGroup": 0,
+      "imagePage": 35,
+      "bbox": [
+        2217,
+        406,
+        2736,
+        913
+      ],
+      "file": "sokutei-p035-1.webp",
+      "width": 519,
+      "height": 507,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "36",
+      "caption": "測定箇所の図 ＰＣホロースラブ製作工",
+      "tableGroup": 0,
+      "imagePage": 36,
+      "bbox": [
+        2217,
+        385,
+        2736,
+        661
+      ],
+      "file": "sokutei-p036-1.webp",
+      "width": 519,
+      "height": 276,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "37",
+      "caption": "測定箇所の図 ＰＣ箱桁製作工",
+      "tableGroup": 0,
+      "imagePage": 37,
+      "bbox": [
+        2217,
+        391,
+        2736,
+        671
+      ],
+      "file": "sokutei-p037-1.webp",
+      "width": 519,
+      "height": 280,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "38",
+      "caption": "測定箇所の図 ＰＣ押出し箱桁製作工",
+      "tableGroup": 0,
+      "imagePage": 38,
+      "bbox": [
+        2217,
+        369,
+        2736,
+        638
+      ],
+      "file": "sokutei-p038-1.webp",
+      "width": 519,
+      "height": 269,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "39",
+      "caption": "測定箇所の図 根固めブロック工（層積）",
+      "label": "層積",
+      "tableGroup": 0,
+      "imagePage": 39,
+      "bbox": [
+        2217,
+        418,
+        2736,
+        797
+      ],
+      "file": "sokutei-p039-1.webp",
+      "width": 519,
+      "height": 379,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "39",
+      "caption": "測定箇所の図 根固めブロック工（乱積）",
+      "label": "乱積",
+      "tableGroup": 0,
+      "imagePage": 39,
+      "bbox": [
+        2217,
+        1113,
+        2736,
+        1541
+      ],
+      "file": "sokutei-p039-2.webp",
+      "width": 519,
+      "height": 428,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "39",
+      "caption": "測定箇所の図 沈床工",
+      "tableGroup": 1,
+      "imagePage": 39,
+      "bbox": [
+        2217,
+        1570,
+        2736,
+        1926
+      ],
+      "file": "sokutei-p039-3.webp",
+      "width": 519,
+      "height": 356,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "40",
+      "caption": "測定箇所の図 捨石工",
+      "tableGroup": 0,
+      "imagePage": 40,
+      "bbox": [
+        2217,
+        379,
+        2736,
+        627
+      ],
+      "file": "sokutei-p040-1.webp",
+      "width": 519,
+      "height": 248,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "40",
+      "caption": "測定箇所の図 階段工",
+      "tableGroup": 1,
+      "imagePage": 40,
+      "bbox": [
+        2217,
+        754,
+        2736,
+        1212
+      ],
+      "file": "sokutei-p040-2.webp",
+      "width": 519,
+      "height": 458,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "40",
+      "caption": "測定箇所の図 伸縮装置工（ゴムジョイント）",
+      "tableGroup": 2,
+      "imagePage": 40,
+      "bbox": [
+        2217,
+        1286,
+        2736,
+        1685
+      ],
+      "file": "sokutei-p040-3.webp",
+      "width": 519,
+      "height": 399,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "41",
+      "caption": "測定箇所の図 伸縮装置工（鋼製フィンガージョイント）",
+      "tableGroup": 0,
+      "imagePage": 41,
+      "bbox": [
+        2217,
+        363,
+        2736,
+        1085
+      ],
+      "file": "sokutei-p041-1.webp",
+      "width": 519,
+      "height": 722,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "41",
+      "caption": "測定箇所の図 伸縮装置工（埋設型ジョイント）",
+      "tableGroup": 1,
+      "imagePage": 41,
+      "bbox": [
+        2217,
+        1195,
+        2736,
+        1398
+      ],
+      "file": "sokutei-p041-2.webp",
+      "width": 519,
+      "height": 203,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "41",
+      "caption": "測定箇所の図 多自然型護岸工(巨石張り、巨石積み)",
+      "tableGroup": 2,
+      "imagePage": 41,
+      "bbox": [
+        2217,
+        1602,
+        2736,
+        1725
+      ],
+      "file": "sokutei-p041-3.webp",
+      "width": 519,
+      "height": 123,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "42",
+      "caption": "測定箇所の図 多自然型護岸工（かごマット）",
+      "tableGroup": 0,
+      "imagePage": 42,
+      "bbox": [
+        2217,
+        447,
+        2736,
+        663
+      ],
+      "file": "sokutei-p042-1.webp",
+      "width": 519,
+      "height": 216,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "42",
+      "caption": "測定箇所の図 羽口工（じゃかご）",
+      "tableGroup": 1,
+      "imagePage": 42,
+      "bbox": [
+        2217,
+        834,
+        2736,
+        1047
+      ],
+      "file": "sokutei-p042-2.webp",
+      "width": 519,
+      "height": 213,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "42",
+      "caption": "測定箇所の図 羽口工(ふとんかご、かご枠)",
+      "tableGroup": 2,
+      "imagePage": 42,
+      "bbox": [
+        2217,
+        1194,
+        2736,
+        1655
+      ],
+      "file": "sokutei-p042-3.webp",
+      "width": 519,
+      "height": 461,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "43",
+      "caption": "測定箇所の図 プレキャストカルバート工（プレキャストボックス工）（プレキャストパイプ工）",
+      "tableGroup": 0,
+      "imagePage": 43,
+      "bbox": [
+        2217,
+        397,
+        2736,
+        803
+      ],
+      "file": "sokutei-p043-1.webp",
+      "width": 519,
+      "height": 406,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "43",
+      "caption": "測定箇所の図 側溝工（プレキャストＵ型側溝）（Ｌ型側溝工）（自由勾配側溝）（管渠）",
+      "tableGroup": 1,
+      "imagePage": 43,
+      "bbox": [
+        2217,
+        989,
+        2736,
+        1366
+      ],
+      "file": "sokutei-p043-2.webp",
+      "width": 519,
+      "height": 377,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "44",
+      "caption": "測定箇所の図 側溝工（場所打水路工）",
+      "tableGroup": 0,
+      "imagePage": 44,
+      "bbox": [
+        2217,
+        430,
+        2736,
+        767
+      ],
+      "file": "sokutei-p044-1.webp",
+      "width": 519,
+      "height": 337,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "44",
+      "caption": "測定箇所の図 側溝工（暗渠工）",
+      "tableGroup": 1,
+      "imagePage": 44,
+      "bbox": [
+        2217,
+        1029,
+        2736,
+        1314
+      ],
+      "file": "sokutei-p044-2.webp",
+      "width": 519,
+      "height": 285,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "45",
+      "caption": "測定箇所の図 集水桝工",
+      "tableGroup": 0,
+      "imagePage": 45,
+      "bbox": [
+        2217,
+        395,
+        2736,
+        774
+      ],
+      "file": "sokutei-p045-1.webp",
+      "width": 519,
+      "height": 379,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-1",
+      "sourceRef": "45",
+      "caption": "測定箇所の図 一般事項（切込砂利）（砕石基礎工）（割ぐり石基礎工）（均しコンクリート）",
+      "tableGroup": 2,
+      "imagePage": 45,
+      "bbox": [
+        2217,
+        1509,
+        2736,
+        1711
+      ],
+      "file": "sokutei-p045-3.webp",
+      "width": 519,
+      "height": 202,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-5",
+      "sourceRef": "120",
+      "caption": "測定箇所の図 路面切削工",
+      "tableGroup": 0,
+      "imagePage": 120,
+      "bbox": [
+        2183,
+        582,
+        2701,
+        853
+      ],
+      "file": "sokutei-p120-1.webp",
+      "width": 518,
+      "height": 271,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-5",
+      "sourceRef": "120",
+      "caption": "測定箇所の図 路面切削工（面管理の場合）標高較差または厚さｔのみ",
+      "tableGroup": 1,
+      "imagePage": 120,
+      "bbox": [
+        2183,
+        1134,
+        2701,
+        1409
+      ],
+      "file": "sokutei-p120-2.webp",
+      "width": 518,
+      "height": 275,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-5",
+      "sourceRef": "121",
+      "caption": "測定箇所の図 舗装打換え工",
+      "tableGroup": 0,
+      "imagePage": 121,
+      "bbox": [
+        2183,
+        723,
+        2701,
+        927
+      ],
+      "file": "sokutei-p121-1.webp",
+      "width": 518,
+      "height": 204,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-5",
+      "sourceRef": "121",
+      "caption": "測定箇所の図 オーバーレイ工",
+      "tableGroup": 1,
+      "imagePage": 121,
+      "bbox": [
+        2183,
+        1305,
+        2701,
+        1559
+      ],
+      "file": "sokutei-p121-2.webp",
+      "width": 518,
+      "height": 254,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "132",
+      "caption": "測定箇所の図 鋳造費（大型ゴム支承工）",
+      "tableGroup": 1,
+      "imagePage": 132,
+      "bbox": [
+        2186,
+        1350,
+        2705,
+        1825
+      ],
+      "file": "sokutei-p132-2.webp",
+      "width": 519,
+      "height": 475,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "133",
+      "caption": "測定箇所の図 刃口金物製作工",
+      "tableGroup": 1,
+      "imagePage": 133,
+      "bbox": [
+        2186,
+        782,
+        2705,
+        1030
+      ],
+      "file": "sokutei-p133-2.webp",
+      "width": 519,
+      "height": 248,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "134",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（フランジ幅・腹板高・腹板間隔）",
+      "label": "フランジ幅・腹板高・腹板間隔",
+      "tableGroup": 0,
+      "imagePage": 134,
+      "bbox": [
+        2186,
+        451,
+        2705,
+        744
+      ],
+      "file": "sokutei-p134-1.webp",
+      "width": 519,
+      "height": 293,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "134",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（板の平面度）",
+      "label": "板の平面度",
+      "tableGroup": 0,
+      "imagePage": 134,
+      "bbox": [
+        2186,
+        828,
+        2705,
+        989
+      ],
+      "file": "sokutei-p134-2.webp",
+      "width": 519,
+      "height": 161,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "134",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（フランジの直角度）",
+      "label": "フランジの直角度",
+      "tableGroup": 0,
+      "imagePage": 134,
+      "bbox": [
+        2186,
+        1045,
+        2705,
+        1301
+      ],
+      "file": "sokutei-p134-3.webp",
+      "width": 519,
+      "height": 256,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "134",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（部材長）",
+      "label": "部材長",
+      "tableGroup": 0,
+      "imagePage": 134,
+      "bbox": [
+        2186,
+        1429,
+        2705,
+        1561
+      ],
+      "file": "sokutei-p134-4.webp",
+      "width": 519,
+      "height": 132,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "134",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（圧縮材の曲がり）",
+      "label": "圧縮材の曲がり",
+      "tableGroup": 0,
+      "imagePage": 134,
+      "bbox": [
+        2186,
+        1669,
+        2705,
+        1839
+      ],
+      "file": "sokutei-p134-5.webp",
+      "width": 519,
+      "height": 170,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（全長・支間長）",
+      "label": "全長・支間長",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        417,
+        2705,
+        589
+      ],
+      "file": "sokutei-p135-1.webp",
+      "width": 519,
+      "height": 172,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（主桁、主構の中心間距離）",
+      "label": "主桁、主構の中心間距離",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        635,
+        2705,
+        780
+      ],
+      "file": "sokutei-p135-2.webp",
+      "width": 519,
+      "height": 145,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（主構の組立高さ）",
+      "label": "主構の組立高さ",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        813,
+        2705,
+        912
+      ],
+      "file": "sokutei-p135-3.webp",
+      "width": 519,
+      "height": 99,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（主桁、主構の通り）",
+      "label": "主桁、主構の通り",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        968,
+        2705,
+        1108
+      ],
+      "file": "sokutei-p135-4.webp",
+      "width": 519,
+      "height": 140,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（主桁、主構のそり）",
+      "label": "主桁、主構のそり",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        1147,
+        2705,
+        1333
+      ],
+      "file": "sokutei-p135-5.webp",
+      "width": 519,
+      "height": 186,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（主桁、主構の橋端における出入差）",
+      "label": "主桁、主構の橋端における出入差",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        1403,
+        2705,
+        1542
+      ],
+      "file": "sokutei-p135-6.webp",
+      "width": 519,
+      "height": 139,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（主桁、主構の鉛直度）",
+      "label": "主桁、主構の鉛直度",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        1569,
+        2705,
+        1677
+      ],
+      "file": "sokutei-p135-7.webp",
+      "width": 519,
+      "height": 108,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "135",
+      "caption": "測定箇所の図 桁製作工 （仮組立による検査を実施する場合） （シミュレーション仮組立検査を行う場合）（現場継手部のすき間）",
+      "label": "現場継手部のすき間",
+      "tableGroup": 0,
+      "imagePage": 135,
+      "bbox": [
+        2186,
+        1704,
+        2705,
+        1917
+      ],
+      "file": "sokutei-p135-8.webp",
+      "width": 519,
+      "height": 213,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "136",
+      "caption": "測定箇所の図 桁製作工 （仮組立検査を実施しない場合）（フランジ幅・腹板高）",
+      "label": "フランジ幅・腹板高",
+      "tableGroup": 0,
+      "imagePage": 136,
+      "bbox": [
+        2190,
+        369,
+        2708,
+        654
+      ],
+      "file": "sokutei-p136-1.webp",
+      "width": 518,
+      "height": 285,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "136",
+      "caption": "測定箇所の図 桁製作工 （仮組立検査を実施しない場合）（板の平面度）",
+      "label": "板の平面度",
+      "tableGroup": 0,
+      "imagePage": 136,
+      "bbox": [
+        2190,
+        804,
+        2708,
+        1085
+      ],
+      "file": "sokutei-p136-2.webp",
+      "width": 518,
+      "height": 281,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "136",
+      "caption": "測定箇所の図 桁製作工 （仮組立検査を実施しない場合）（フランジの直角度）",
+      "label": "フランジの直角度",
+      "tableGroup": 0,
+      "imagePage": 136,
+      "bbox": [
+        2190,
+        1169,
+        2708,
+        1414
+      ],
+      "file": "sokutei-p136-3.webp",
+      "width": 518,
+      "height": 245,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "136",
+      "caption": "測定箇所の図 桁製作工 （仮組立検査を実施しない場合）（部材長）",
+      "label": "部材長",
+      "tableGroup": 0,
+      "imagePage": 136,
+      "bbox": [
+        2190,
+        1521,
+        2708,
+        1670
+      ],
+      "file": "sokutei-p136-4.webp",
+      "width": 518,
+      "height": 149,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "138",
+      "caption": "測定箇所の図 桁製作工（鋼製堰堤製作工）",
+      "tableGroup": 0,
+      "imagePage": 138,
+      "bbox": [
+        1647,
+        379,
+        2708,
+        1546
+      ],
+      "file": "sokutei-p138-1.webp",
+      "width": 1061,
+      "height": 1167,
+      "displayWidth": 640,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "139",
+      "caption": "測定箇所の図 鋼製伸縮継手製作工（部材長）",
+      "label": "部材長",
+      "tableGroup": 1,
+      "imagePage": 139,
+      "bbox": [
+        2190,
+        751,
+        2708,
+        860
+      ],
+      "file": "sokutei-p139-2.webp",
+      "width": 518,
+      "height": 109,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "139",
+      "caption": "測定箇所の図 鋼製伸縮継手製作工（組合せる伸縮装置との高さの差・フィンガーの食い違い）",
+      "label": "組合せる伸縮装置との高さの差・フィンガーの食い違い",
+      "tableGroup": 1,
+      "imagePage": 139,
+      "bbox": [
+        2190,
+        965,
+        2708,
+        1273
+      ],
+      "file": "sokutei-p139-3.webp",
+      "width": 518,
+      "height": 308,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "140",
+      "caption": "測定箇所の図 アンカーフレーム製作工",
+      "tableGroup": 1,
+      "imagePage": 140,
+      "bbox": [
+        2190,
+        726,
+        2708,
+        1121
+      ],
+      "file": "sokutei-p140-2.webp",
+      "width": 518,
+      "height": 395,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "141",
+      "caption": "測定箇所の図 プレビーム用桁製作工（フランジ幅・腹板高）",
+      "label": "フランジ幅・腹板高",
+      "tableGroup": 0,
+      "imagePage": 141,
+      "bbox": [
+        2190,
+        370,
+        2708,
+        639
+      ],
+      "file": "sokutei-p141-1.webp",
+      "width": 518,
+      "height": 269,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "141",
+      "caption": "測定箇所の図 プレビーム用桁製作工（フランジの直角度）",
+      "label": "フランジの直角度",
+      "tableGroup": 0,
+      "imagePage": 141,
+      "bbox": [
+        2190,
+        690,
+        2708,
+        999
+      ],
+      "file": "sokutei-p141-2.webp",
+      "width": 518,
+      "height": 309,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "141",
+      "caption": "測定箇所の図 プレビーム用桁製作工（部材長）",
+      "label": "部材長",
+      "tableGroup": 0,
+      "imagePage": 141,
+      "bbox": [
+        2190,
+        1084,
+        2708,
+        1311
+      ],
+      "file": "sokutei-p141-3.webp",
+      "width": 518,
+      "height": 227,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "141",
+      "caption": "測定箇所の図 プレビーム用桁製作工（主桁のそり）",
+      "label": "主桁のそり",
+      "tableGroup": 0,
+      "imagePage": 141,
+      "bbox": [
+        2190,
+        1424,
+        2708,
+        1670
+      ],
+      "file": "sokutei-p141-4.webp",
+      "width": 518,
+      "height": 246,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（全長・支間長）",
+      "label": "全長・支間長",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        339,
+        2708,
+        522
+      ],
+      "file": "sokutei-p143-1.webp",
+      "width": 518,
+      "height": 183,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（通り）",
+      "label": "通り",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        542,
+        2708,
+        680
+      ],
+      "file": "sokutei-p143-2.webp",
+      "width": 518,
+      "height": 138,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（そり）",
+      "label": "そり",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        709,
+        2708,
+        895
+      ],
+      "file": "sokutei-p143-3.webp",
+      "width": 518,
+      "height": 186,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（主桁、主構の中心間距離）",
+      "label": "主桁、主構の中心間距離",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        955,
+        2708,
+        1085
+      ],
+      "file": "sokutei-p143-4.webp",
+      "width": 518,
+      "height": 130,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（主桁の橋端における出入差）",
+      "label": "主桁の橋端における出入差",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        1124,
+        2708,
+        1325
+      ],
+      "file": "sokutei-p143-5.webp",
+      "width": 518,
+      "height": 201,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（主桁、主構の鉛直度）",
+      "label": "主桁、主構の鉛直度",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        1348,
+        2708,
+        1500
+      ],
+      "file": "sokutei-p143-6.webp",
+      "width": 518,
+      "height": 152,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-7",
+      "sourceRef": "143",
+      "caption": "測定箇所の図 架設工（鋼橋）（クレーン架設）（ケーブルクレーン架設）（ケーブルエレクション架設）（架設桁架設）（送出し架設）（トラベラークレーン架設）（現場継手部のすき間）",
+      "label": "現場継手部のすき間",
+      "tableGroup": 0,
+      "imagePage": 143,
+      "bbox": [
+        2190,
+        1519,
+        2708,
+        1775
+      ],
+      "file": "sokutei-p143-7.webp",
+      "width": 518,
+      "height": 256,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "146",
+      "caption": "測定箇所の図 吹付工（コンクリート）（モルタル）",
+      "tableGroup": 0,
+      "imagePage": 146,
+      "bbox": [
+        2190,
+        492,
+        2708,
+        1343
+      ],
+      "file": "sokutei-p146-1.webp",
+      "width": 518,
+      "height": 851,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "147",
+      "caption": "測定箇所の図 法枠工（現場打法枠工）（現場吹付法枠工）",
+      "tableGroup": 0,
+      "imagePage": 147,
+      "bbox": [
+        2190,
+        592,
+        2708,
+        857
+      ],
+      "file": "sokutei-p147-1.webp",
+      "width": 518,
+      "height": 265,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "148",
+      "caption": "測定箇所の図 アンカー工",
+      "tableGroup": 0,
+      "imagePage": 148,
+      "bbox": [
+        2190,
+        408,
+        2708,
+        831
+      ],
+      "file": "sokutei-p148-1.webp",
+      "width": 518,
+      "height": 423,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "148",
+      "caption": "測定箇所の図 一般事項（場所打擁壁工）",
+      "tableGroup": 1,
+      "imagePage": 148,
+      "bbox": [
+        2190,
+        932,
+        2708,
+        1907
+      ],
+      "file": "sokutei-p148-2.webp",
+      "width": 518,
+      "height": 975,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "149",
+      "caption": "測定箇所の図 プレキャスト擁壁工",
+      "tableGroup": 0,
+      "imagePage": 149,
+      "bbox": [
+        2190,
+        487,
+        2708,
+        772
+      ],
+      "file": "sokutei-p149-1.webp",
+      "width": 518,
+      "height": 285,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "149",
+      "caption": "測定箇所の図 補強土壁工（補強土（テールアルメ）壁工法）（多数アンカー式補強土工法）（ジオテキスタイルを用いた補強土工法）",
+      "tableGroup": 1,
+      "imagePage": 149,
+      "bbox": [
+        2190,
+        1042,
+        2708,
+        1802
+      ],
+      "file": "sokutei-p149-2.webp",
+      "width": 518,
+      "height": 760,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "150",
+      "caption": "測定箇所の図 井桁ブロック工",
+      "tableGroup": 0,
+      "imagePage": 150,
+      "bbox": [
+        2190,
+        329,
+        2708,
+        1014
+      ],
+      "file": "sokutei-p150-1.webp",
+      "width": 518,
+      "height": 685,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "151",
+      "caption": "測定箇所の図 浚渫船運転工（ポンプ浚渫船）",
+      "tableGroup": 0,
+      "imagePage": 151,
+      "bbox": [
+        2190,
+        583,
+        2708,
+        789
+      ],
+      "file": "sokutei-p151-1.webp",
+      "width": 518,
+      "height": 206,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "151",
+      "caption": "測定箇所の図 浚渫船運転工（グラブ浚渫船）（バックホウ浚渫船）",
+      "tableGroup": 1,
+      "imagePage": 151,
+      "bbox": [
+        2190,
+        1430,
+        2708,
+        1637
+      ],
+      "file": "sokutei-p151-2.webp",
+      "width": 518,
+      "height": 207,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "153",
+      "caption": "測定箇所の図 床版工",
+      "tableGroup": 0,
+      "imagePage": 153,
+      "bbox": [
+        2190,
+        406,
+        2708,
+        661
+      ],
+      "file": "sokutei-p153-1.webp",
+      "width": 518,
+      "height": 255,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "3-8",
+      "sourceRef": "153",
+      "caption": "測定箇所の図 護岸付属物工",
+      "tableGroup": 1,
+      "imagePage": 153,
+      "bbox": [
+        2190,
+        1504,
+        2708,
+        1912
+      ],
+      "file": "sokutei-p153-2.webp",
+      "width": 518,
+      "height": 408,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "183",
+      "caption": "測定箇所の図 落石防護柵工",
+      "tableGroup": 0,
+      "imagePage": 183,
+      "bbox": [
+        2190,
+        444,
+        2708,
+        701
+      ],
+      "file": "sokutei-p183-1.webp",
+      "width": 518,
+      "height": 257,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "183",
+      "caption": "測定箇所の図 防雪柵工",
+      "tableGroup": 1,
+      "imagePage": 183,
+      "bbox": [
+        2190,
+        1023,
+        2708,
+        1524
+      ],
+      "file": "sokutei-p183-2.webp",
+      "width": 518,
+      "height": 501,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "184",
+      "caption": "測定箇所の図 雪崩予防柵工",
+      "tableGroup": 0,
+      "imagePage": 184,
+      "bbox": [
+        2190,
+        400,
+        2708,
+        802
+      ],
+      "file": "sokutei-p184-1.webp",
+      "width": 518,
+      "height": 402,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "184",
+      "caption": "測定箇所の図 遮音壁基礎工",
+      "tableGroup": 1,
+      "imagePage": 184,
+      "bbox": [
+        2190,
+        971,
+        2708,
+        1239
+      ],
+      "file": "sokutei-p184-2.webp",
+      "width": 518,
+      "height": 268,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "184",
+      "caption": "測定箇所の図 遮音壁本体工",
+      "tableGroup": 2,
+      "imagePage": 184,
+      "bbox": [
+        2190,
+        1287,
+        2708,
+        1738
+      ],
+      "file": "sokutei-p184-3.webp",
+      "width": 518,
+      "height": 451,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "187",
+      "caption": "測定箇所の図 大型標識工 （標識基礎工）",
+      "tableGroup": 4,
+      "imagePage": 187,
+      "bbox": [
+        2186,
+        1544,
+        2705,
+        1886
+      ],
+      "file": "sokutei-p187-3.webp",
+      "width": 519,
+      "height": 342,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "188",
+      "caption": "測定箇所の図 大型標識工 （標識柱工）",
+      "tableGroup": 0,
+      "imagePage": 188,
+      "bbox": [
+        2186,
+        335,
+        2705,
+        621
+      ],
+      "file": "sokutei-p188-1.webp",
+      "width": 519,
+      "height": 286,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "188",
+      "caption": "測定箇所の図 ケーブル配管工",
+      "tableGroup": 1,
+      "imagePage": 188,
+      "bbox": [
+        2186,
+        689,
+        2705,
+        1221
+      ],
+      "file": "sokutei-p188-2.webp",
+      "width": 519,
+      "height": 532,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "188",
+      "caption": "測定箇所の図 ケーブル配管工 （ハンドホール）",
+      "tableGroup": 2,
+      "imagePage": 188,
+      "bbox": [
+        2186,
+        1312,
+        2705,
+        1743
+      ],
+      "file": "sokutei-p188-3.webp",
+      "width": 519,
+      "height": 431,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-1",
+      "sourceRef": "189",
+      "caption": "測定箇所の図 照明工 （照明柱基礎工）",
+      "tableGroup": 0,
+      "imagePage": 189,
+      "bbox": [
+        2186,
+        375,
+        2705,
+        775
+      ],
+      "file": "sokutei-p189-1.webp",
+      "width": 519,
+      "height": 400,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-3",
+      "sourceRef": "200",
+      "caption": "測定箇所の図 地覆工",
+      "tableGroup": 1,
+      "imagePage": 200,
+      "bbox": [
+        2186,
+        757,
+        2705,
+        1046
+      ],
+      "file": "sokutei-p200-2.webp",
+      "width": 519,
+      "height": 289,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-3",
+      "sourceRef": "200",
+      "caption": "測定箇所の図 橋梁用防護柵工 橋梁用高欄工",
+      "tableGroup": 2,
+      "imagePage": 200,
+      "bbox": [
+        2186,
+        1152,
+        2705,
+        1792
+      ],
+      "file": "sokutei-p200-3.webp",
+      "width": 519,
+      "height": 640,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-3",
+      "sourceRef": "201",
+      "caption": "測定箇所の図 プレビーム桁製作工（現場）",
+      "tableGroup": 1,
+      "imagePage": 201,
+      "bbox": [
+        2186,
+        719,
+        2705,
+        1070
+      ],
+      "file": "sokutei-p201-2.webp",
+      "width": 519,
+      "height": 351,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-3",
+      "sourceRef": "201",
+      "caption": "測定箇所の図 吹付工",
+      "tableGroup": 2,
+      "imagePage": 201,
+      "bbox": [
+        2186,
+        1371,
+        2705,
+        1620
+      ],
+      "file": "sokutei-p201-3.webp",
+      "width": 519,
+      "height": 249,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-4",
+      "sourceRef": "203",
+      "caption": "測定箇所の図 覆工コンクリート工",
+      "tableGroup": 0,
+      "imagePage": 203,
+      "bbox": [
+        2186,
+        382,
+        2705,
+        760
+      ],
+      "file": "sokutei-p203-1.webp",
+      "width": 519,
+      "height": 378,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-4",
+      "sourceRef": "204",
+      "caption": "測定箇所の図 インバート本体工",
+      "tableGroup": 1,
+      "imagePage": 204,
+      "bbox": [
+        2186,
+        769,
+        2705,
+        1122
+      ],
+      "file": "sokutei-p204-2.webp",
+      "width": 519,
+      "height": 353,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-4",
+      "sourceRef": "204",
+      "caption": "測定箇所の図 坑門本体工",
+      "tableGroup": 2,
+      "imagePage": 204,
+      "bbox": [
+        2186,
+        1318,
+        2705,
+        1637
+      ],
+      "file": "sokutei-p204-3.webp",
+      "width": 519,
+      "height": 319,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-4",
+      "sourceRef": "205",
+      "caption": "測定箇所の図 明り巻工",
+      "tableGroup": 0,
+      "imagePage": 205,
+      "bbox": [
+        2186,
+        356,
+        2705,
+        1047
+      ],
+      "file": "sokutei-p205-1.webp",
+      "width": 519,
+      "height": 691,
+      "displayWidth": 520,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-4",
+      "sourceRef": "205",
+      "caption": "測定箇所の図 現場打躯体工",
+      "tableGroup": 1,
+      "imagePage": 205,
+      "bbox": [
+        2186,
+        1165,
+        2705,
+        1670
+      ],
+      "file": "sokutei-p205-2.webp",
+      "width": 519,
+      "height": 505,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "206",
+      "caption": "測定箇所の図 カラー継手工",
+      "tableGroup": 0,
+      "imagePage": 206,
+      "bbox": [
+        2186,
+        372,
+        2705,
+        753
+      ],
+      "file": "sokutei-p206-1.webp",
+      "width": 519,
+      "height": 381,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "206",
+      "caption": "測定箇所の図 防水工（防水）",
+      "tableGroup": 1,
+      "imagePage": 206,
+      "bbox": [
+        2186,
+        870,
+        2705,
+        1006
+      ],
+      "file": "sokutei-p206-2.webp",
+      "width": 519,
+      "height": 136,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "206",
+      "caption": "測定箇所の図 防水工（防水保護工）",
+      "tableGroup": 2,
+      "imagePage": 206,
+      "bbox": [
+        2186,
+        1185,
+        2705,
+        1252
+      ],
+      "file": "sokutei-p206-3.webp",
+      "width": 519,
+      "height": 67,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "206",
+      "caption": "測定箇所の図 防水工（防水壁）",
+      "tableGroup": 3,
+      "imagePage": 206,
+      "bbox": [
+        2186,
+        1390,
+        2705,
+        1797
+      ],
+      "file": "sokutei-p206-4.webp",
+      "width": 519,
+      "height": 407,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "207",
+      "caption": "測定箇所の図 プレキャスト躯体工",
+      "tableGroup": 0,
+      "imagePage": 207,
+      "bbox": [
+        2186,
+        402,
+        2705,
+        611
+      ],
+      "file": "sokutei-p207-1.webp",
+      "width": 519,
+      "height": 209,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "207",
+      "caption": "測定箇所の図 管路工（管路部）",
+      "tableGroup": 1,
+      "imagePage": 207,
+      "bbox": [
+        2186,
+        811,
+        2705,
+        1343
+      ],
+      "file": "sokutei-p207-2.webp",
+      "width": 519,
+      "height": 532,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "207",
+      "caption": "測定箇所の図 プレキャストボックス工（特殊部）",
+      "tableGroup": 2,
+      "imagePage": 207,
+      "bbox": [
+        2186,
+        1431,
+        2705,
+        1644
+      ],
+      "file": "sokutei-p207-3.webp",
+      "width": 519,
+      "height": 213,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-5",
+      "sourceRef": "208",
+      "caption": "測定箇所の図 ハンドホール工",
+      "tableGroup": 0,
+      "imagePage": 208,
+      "bbox": [
+        2186,
+        370,
+        2705,
+        795
+      ],
+      "file": "sokutei-p208-1.webp",
+      "width": 519,
+      "height": 425,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-6",
+      "sourceRef": "209",
+      "caption": "測定箇所の図 切削オーバーレイ工",
+      "tableGroup": 0,
+      "imagePage": 209,
+      "bbox": [
+        2239,
+        452,
+        2758,
+        762
+      ],
+      "file": "sokutei-p209-1.webp",
+      "width": 519,
+      "height": 310,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-6",
+      "sourceRef": "209",
+      "caption": "測定箇所の図 切削オーバーレイ工 （面管理の場合） 厚さｔまたは標高較差（切削）のみ",
+      "tableGroup": 1,
+      "imagePage": 209,
+      "bbox": [
+        2239,
+        1142,
+        2758,
+        1452
+      ],
+      "file": "sokutei-p209-2.webp",
+      "width": 519,
+      "height": 310,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-6",
+      "sourceRef": "210",
+      "caption": "測定箇所の図 路上再生工 路盤工",
+      "tableGroup": 0,
+      "imagePage": 210,
+      "bbox": [
+        2239,
+        487,
+        2758,
+        767
+      ],
+      "file": "sokutei-p210-1.webp",
+      "width": 519,
+      "height": 280,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-6",
+      "sourceRef": "211",
+      "caption": "測定箇所の図 桁補強材製作工（フランジ幅・腹板高・腹板間隔）",
+      "label": "フランジ幅・腹板高・腹板間隔",
+      "tableGroup": 0,
+      "imagePage": 211,
+      "bbox": [
+        2186,
+        457,
+        2705,
+        791
+      ],
+      "file": "sokutei-p211-1.webp",
+      "width": 519,
+      "height": 334,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-6",
+      "sourceRef": "211",
+      "caption": "測定箇所の図 桁補強材製作工（フランジの直角度）",
+      "label": "フランジの直角度",
+      "tableGroup": 0,
+      "imagePage": 211,
+      "bbox": [
+        2186,
+        991,
+        2705,
+        1313
+      ],
+      "file": "sokutei-p211-2.webp",
+      "width": 519,
+      "height": 322,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
+    },
+    {
+      "chapterId": "8-6",
+      "sourceRef": "211",
+      "caption": "測定箇所の図 桁補強材製作工（圧縮材の曲がり）",
+      "label": "圧縮材の曲がり",
+      "tableGroup": 0,
+      "imagePage": 211,
+      "bbox": [
+        2186,
+        1450,
+        2705,
+        1702
+      ],
+      "file": "sokutei-p211-3.webp",
+      "width": 519,
+      "height": 252,
+      "displayWidth": 380,
+      "review": {
+        "status": "approved",
+        "by": "claude-code",
+        "method": "270dpi の原本ページから欄の罫線の内側を切り出し、一覧画像で目視照合"
+      }
     }
   ],
   "source": "原本のページ画像（Drive vault・270dpi）。bbox は原本ピクセル、幅1200pxを超える図だけ縮小。"

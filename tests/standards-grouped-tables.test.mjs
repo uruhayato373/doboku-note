@@ -17,6 +17,7 @@ import { loadTableOverrides, loadDocumentPages, ARTICLES_ROOT, getCatalog, loadO
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { resolveTablePart } from '../scripts/lib/standards-table.mjs';
 import { classifyGroupedTable, prepareGroupedTable, projectGroupedChapter, groupedCoverageErrors, groupedArtifact, figureColumnNotes } from '../scripts/lib/standards-grouped-tables.mjs';
+import { isTableGroupFigure, tableFiguresOf } from '../scripts/lib/standards-figures.mjs';
 import { restoreStandardSearchText } from '../scripts/lib/standards-search-text.mjs';
 import { isIndexableHtml } from '../scripts/build/build-search-index.mjs';
 
@@ -29,7 +30,7 @@ const presentation = (id) => JSON.parse(readFileSync(join(root, 'chapters', `${i
 const project = (id) => {
   const md = canonical(id);
   const records = [...md.matchAll(/table-override: ([a-f0-9]{16}) \*\//gu)].map((m) => ({ key: m[1], prepared: prepareGroupedTable(overrides.get(m[1]), (key) => overrides.get(key)) }));
-  return projectGroupedChapter(md, records, { sourceUrl });
+  return projectGroupedChapter(md, records, { sourceUrl, figuresOf: tableFiguresOf('mlit/sekou-kanri-kijun', id) });
 };
 const expectedTypes = { dekigata: 107, dekigata_dual: 12, dekigata_scale: 70, quality: 54 };
 
@@ -127,7 +128,7 @@ test('全28表示章のMDXをコンパイルしてSSR、検索投入の全セル
   let tables = 0;
   for (const ch of manifest.chapters.filter((c) => c.presentationFile)) {
     const p = presentation(ch.chapterId);
-    const { content } = await compileMDX({ source: p.markdown, components: { SourceRef: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
+    const { content } = await compileMDX({ source: p.markdown, components: { SourceRef: () => null, ArticleImage: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
     const html = renderToStaticMarkup(React.createElement('main', null, content));
     assert.match(html, /^<main>/u);
     assert.doesNotMatch(html, /フォーマットエラー/u);
@@ -232,7 +233,7 @@ test('セルと注記の改行はbrで表示し、特殊文字を逃がし、文
   assert.match(p.markdown, /\| 項目A<br \/>項目B \| 粗骨材 3.0%以下<br \/>スラグ 5.0%以下 \| 着手前<br \/>材料変更時 \|/u);
   assert.match(p.markdown, /\*\*摘要\*\*\n\n注意&lt;原文&gt;<br \/>次の行/u);
   assert.deepEqual(groupedCoverageErrors(p), []);
-  const { content } = await compileMDX({ source: p.markdown, components: { SourceRef: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
+  const { content } = await compileMDX({ source: p.markdown, components: { SourceRef: () => null, ArticleImage: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
   const html = renderToStaticMarkup(content);
   assert.match(html, /<td>項目A<br\/>項目B<\/td>/u);
   assert.match(html, /<p>注意&lt;原文&gt;<br\/>次の行<\/p>/u);
@@ -281,14 +282,16 @@ test('旧例外7件: 表部品は3列以下、式・図の版面はページ注�
   let checked = 0;
   for (const id of ['3-2', '3-6', '3-8', '6-1']) {
     const p = project(id);
-    const { content } = await compileMDX({ source: p.markdown, components: { SourceRef: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
+    const { content } = await compileMDX({ source: p.markdown, components: { SourceRef: () => null, ArticleImage: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
     const html = renderToStaticMarkup(content);
     assert.doesNotMatch(html, /原典の表|<pre|ｄ＝/u);
     const search = restoreStandardSearchText(html, p.tables);
     for (const t of p.tables.filter(t => keys.includes(t.key))) {
       checked++;
       assert.equal(t.ok, true, t.key);
-      assert.match(t.markdown, new RegExp(`測定箇所・計算式の図：原本 p\\.${t.pages}`));
+      // 図を切り出してある表（3-8 章のアンカー工の d＝√(x²＋y²)）は、原本への案内の代わりに図を出す
+      if (tableFiguresOf('mlit/sekou-kanri-kijun', id)(t.pages).length) assert.match(t.markdown, /<ArticleImage /u);
+      else assert.match(t.markdown, new RegExp(`測定箇所・計算式の図：原本 p\\.${t.pages}`));
       assert.doesNotMatch(t.markdown, /https?:|<a\b|\]\(/u);
       const raw = overrides.get(t.key);
       const lines = raw.kind === 'verbatim' ? raw.layout : raw.parts.filter(part => part.kind === 'verbatim').flatMap(part => part.lines);
@@ -317,7 +320,7 @@ test('9-1の目次41項目を原文の行どおり保持して連結せず描く
   const md = presentation('9-1').markdown;
   const items = md.split('\n').filter(l => /^\d+ .+Ⅱ － \d+$/u.test(l));
   assert.deepEqual(items, original);
-  const { content } = await compileMDX({ source: md, components: { SourceRef: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
+  const { content } = await compileMDX({ source: md, components: { SourceRef: () => null, ArticleImage: () => null }, options: { mdxOptions: { remarkPlugins: [remarkGfm] } } });
   const html = renderToStaticMarkup(content);
   const paragraphs = [...html.matchAll(/<p>([^<]+)<\/p>/gu)].map(m => m[1]);
   assert.deepEqual(paragraphs.filter(p => /^\d+ .+Ⅱ － \d+$/u.test(p)), original);
@@ -341,8 +344,9 @@ test('構成図とロックボルト図1〜3を承認済み切り出し画像で
   assert.match(one, /^## 3\. 構成$/mu);
   assert.doesNotMatch(one, /出来形管理施工管理/u);
   const ledger = JSON.parse(readFileSync(join(REPO_ROOT, 'content/sources/standards/mlit/sekou-kanri-kijun/figures.json')));
-  assert.equal(ledger.figures.length, 4);
-  for (const f of ledger.figures) {
+  const captioned = ledger.figures.filter((f) => !isTableGroupFigure(f));
+  assert.equal(captioned.length, 4);
+  for (const f of captioned) {
     assert.equal(f.review.status, 'approved');
     assert.ok(existsSync(join(root, 'img', f.file)));
     assert.ok(canonical(f.chapterId).includes(`/img/${f.file}`));

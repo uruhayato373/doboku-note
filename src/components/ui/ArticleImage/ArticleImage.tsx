@@ -17,6 +17,8 @@ interface ArticleImageProps {
   width?: number;
   height?: number;
   size?: "small" | "medium" | "default" | "large";
+  /** 画面での幅の上限（px）。MDX から来るので文字列も受ける */
+  maxDisplayWidth?: number | string;
 }
 
 export default function ArticleImage({
@@ -28,6 +30,7 @@ export default function ArticleImage({
   width = 800,
   height = 600,
   size = "medium",
+  maxDisplayWidth,
 }: ArticleImageProps) {
   // サイズプリセットの定義
   const sizeClasses = {
@@ -40,7 +43,7 @@ export default function ArticleImage({
   const isSvg = src.endsWith(".svg");
   const containerClass = isSvg ? "w-full max-w-2xl mx-auto px-6" : sizeClasses[size];
 
-  const cap = isSvg ? undefined : DISPLAY_WIDTHS[src];
+  const cap = isSvg ? undefined : Number(maxDisplayWidth) || DISPLAY_WIDTHS[src];
   return (
     <figure
       className={`my-8 ${containerClass} ${className}`}
