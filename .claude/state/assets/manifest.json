@@ -99509,6 +99509,18 @@
       "width": 1200,
       "height": 630,
       "srcHash": "404d25aad9a7ae94"
+    },
+    "content/note/舗装/舗装もくじ/img/cover.png": {
+      "bucket": "private",
+      "r2Key": "note/covers/舗装/舗装もくじ/img/cover.png",
+      "sha256": "ff969a21125550f234146ebc310f0aeed4ed6c5df5e6de5e971e1fe559cb06b8",
+      "bytes": 430321,
+      "visibility": "private",
+      "regenerable": false,
+      "group": "note-cover-png",
+      "verifiedAt": "2026-12-23T00:36:01.403Z",
+      "width": 1280,
+      "height": 670
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
