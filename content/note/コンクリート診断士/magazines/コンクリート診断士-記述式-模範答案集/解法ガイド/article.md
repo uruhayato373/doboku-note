@@ -9,6 +9,8 @@ title: "コンクリート診断士 記述式 突破法｜構造物の診断の�
 notePublishedAt: "2026-07-31"
 noteMagazine: コンクリート診断士-記述式-模範答案集
 noteStatus: published
+# 公開中の本文はこの原稿より新しい（2026-12-20 に有料部分へ演習を追記）。全文は非公開の保管。戻すまで本文を同期しない（DN-1532）
+publicationHold: true
 paidBoundary: "答案の型（5ステップ）"
 price: 1480
 coverTitle: "コンクリート診断士 記述式 突破法"
