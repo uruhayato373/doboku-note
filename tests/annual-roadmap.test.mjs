@@ -45,3 +45,9 @@ test('lastYearSalesByMonth: 前年同月の資格別売上を降順で返し、0
   assert.deepEqual(r['2026-11'].items, []);
   assert.equal(r['2026-11'].total, 0);
 });
+
+test('examTimeline: 過年度の行事（商品の期限として残す日）から翌年の推定を作らない', () => {
+  const calendar = { exams: { x: { label: 'x', year: 2027, events: { old: { label: '旧', date: '2026-12-06', kind: 'exam' }, now: { label: '今', date: '2027-12-05', kind: 'exam' } } } } };
+  const [row] = examTimeline(calendar, ['x'], { start: '2027-01', end: '2027-12' }, 8);
+  assert.deepEqual(row.marks.map((m) => [m.date, m.estimated]), [['2027-12-05', false]]);
+});

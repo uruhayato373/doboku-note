@@ -7,6 +7,7 @@ import { addDays, isoWeekKey, reviewWindowOfWeek, weekPeriod } from './review-we
 import { checksRouting } from './review-wiring.mjs';
 import { parseBacklog, TODO_DIR } from './backlog-lib.mjs';
 import { selectBacklogVerification } from './backlog-verification.mjs';
+import { SEARCH_SECTION, searchSectionGaps } from './search-review-section.mjs';
 import { buildDnIndex, ISSUE_MAP_SECTION, issueMapRouting } from './issue-map.mjs';
 
 export function reviewReader(root, ref = null) {
@@ -42,7 +43,7 @@ export function weeklyReviewCompletion(week, reader) {
   checked.push('businessReview');
   if (!record || !record.snapshot || !readJson(record.snapshot)) missing.push(`${window.startDate}〜${window.endDate} の事業レビュー記録と snapshot`);
   const config = readJson('.claude/config/review-wiring.json');
-  const expected = config?.cadences?.weekly?.checks?.map((k) => k.command) ?? [];
+  const expected = config?.cadences?.weekly?.checks?.filter((k) => !k.since || week >= k.since).map((k) => k.command) ?? [];
   const checks = reader.list(datasetDir('business.checks-weekly')).filter((f) => f.includes(`/checks-weekly-${week}`)).map(readJson).filter(Boolean).sort((a, b) => b.ranAt.localeCompare(a.ranAt))[0];
   checked.push('checks');
   if (!checks || !expected.length || checks.runKey !== week || expected.some((cmd) => checks.checks.filter((c) => c.command === cmd).length !== 1)) missing.push(`点検全 ${expected.length} 本の実行記録`);
@@ -76,5 +77,12 @@ export function weeklyReviewCompletion(week, reader) {
       if (routing.unrouted.length) missing.push(`イシューマップの更新か行き先 ${routing.unrouted.map((d) => d.key).join(', ')}`);
     }
   }
-  return { week, complete: missing.length === 0, checked: checked.length, expected: issueStep && (!issueStep.since || week >= issueStep.since) ? 6 : 5, missing, provisional: record?.status === 'provisional' };
+  // 検索の順位と流入（日次監視の判定・担当・次回日。review-wiring の procedure の since の週から）
+  const searchStep = config?.cadences?.weekly?.procedure?.find((p) => p.sections?.includes(SEARCH_SECTION));
+  const searchDue = Boolean(searchStep && (!searchStep.since || week >= searchStep.since));
+  if (searchDue) {
+    checked.push('searchMonitor');
+    missing.push(...searchSectionGaps(report, { gsc: readJson(datasetPath('gsc.daily')), decisions: readJson(datasetPath('gsc.search-decisions')), config: readJson(datasetPath('config.search-monitor')), windowEnd: window.endDate, reviewEnd: weekPeriod(week).endDate }));
+  }
+  return { week, complete: missing.length === 0, checked: checked.length, expected: 5 + (issueStep && (!issueStep.since || week >= issueStep.since) ? 1 : 0) + (searchDue ? 1 : 0), missing, provisional: record?.status === 'provisional' };
 }

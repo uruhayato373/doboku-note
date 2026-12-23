@@ -1192,3 +1192,29 @@ export const ConfigLocalResources = z
   })
   .strict()
   .meta({ title: '手元 PC の資源の閾値' });
+
+// ---- config.search-monitor -----------------------------------------------------------------------
+
+const positive = z.number().positive();
+/** 検索の日次監視の設定（config/search-monitor.json） */
+export const ConfigSearchMonitor = z.strictObject({
+  schemaVersion: z.literal(1),
+  _doc: note,
+  _why: note,
+  historyStart: jstDate('履歴の先頭'),
+  overlapDays: posInt.describe('毎回取り直す直近の日数'),
+  windowDays: z.literal(7).describe('曜日をそろえるため 7 日'),
+  baselineDays: z.literal(28),
+  data: z.strictObject({ checkDays: posInt, gscLagDays: posInt.describe('確定待ちとして欠けに数えない日数'), ga4LagDays: posInt, fetchOverdueHours: positive.describe('予定が 2 回続けて動いていないとみなす時間') }),
+  notice: z.strictObject({ positionDrop: positive, clicksDropPct: positive, impressionsDropPct: positive }),
+  investigate: z.strictObject({ positionDrop: positive, dropPct: positive, minImpressions: posInt, minBaseClicks: posInt, consecutiveEnds: posInt }),
+  segment: z.strictObject({ minImpressions: posInt, minBaseClicks: posInt }),
+  trafficHalf: z.strictObject({ clicksDropPct: positive, maxPositionDrop: positive }),
+  recover: z.strictObject({ positionDrop: positive, clicksDropPct: positive, consecutiveEnds: posInt }),
+  worsen: z.strictObject({ positionStep: positive, clicksPctStep: positive }).describe('同じ案件をもう一度知らせる悪化の幅'),
+  pairs: z.strictObject({ minImpressions: posInt, minPageImpressions: posInt.describe('下がったページとして挙げる、前の週の表示の下限') }),
+  ctr: z.strictObject({ minImpressions: posInt, maxPositionShift: positive, relativeDropPct: positive, pointDrop: positive }),
+  events: z.record(z.string(), z.strictObject({ since: jstDate('送信を始めた日'), label: text })),
+  eventStop: z.strictObject({ days: posInt, minBaseEvents: posInt, minSessionShare: positive }),
+  organicSources: nonEmptyStrings,
+}).meta({ title: '検索の日次監視の設定' });

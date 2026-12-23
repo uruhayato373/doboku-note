@@ -9,6 +9,8 @@ noteId: "ncc5f3f67f326"
 title: "コンクリート診断士 記述式 模範答案｜RC配水池のひび割れ・漏水"
 noteUrl: "https://note.com/dobokunote/n/ncc5f3f67f326"
 noteStatus: published
+# 公開中の本文はこの原稿より新しい（2026-12-20 に有料部分へ演習を追記）。全文は非公開の保管。戻すまで本文を同期しない（DN-1532）
+publicationHold: true
 published: false
 technicalReview: approved
 paidBoundary: "答案の方針"

@@ -9,6 +9,8 @@ noteId: "n6e5ca4e6933c"
 title: "コンクリート診断士 記述式 模範答案｜RC擁壁の豆板・コールドジョイントと中性化"
 noteUrl: "https://note.com/dobokunote/n/n6e5ca4e6933c"
 noteStatus: published
+# 公開中の本文はこの原稿より新しい（2026-12-20 に有料部分へ演習を追記）。全文は非公開の保管。戻すまで本文を同期しない（DN-1532）
+publicationHold: true
 published: false
 technicalReview: approved
 paidBoundary: "答案の方針"

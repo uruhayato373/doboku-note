@@ -197,6 +197,7 @@ export const DATASETS = [
   d('config.local-resources', 'config/local-resources.json', 'config', 'ops', '手元 PC の空き容量・メモリの閾値', { schema: 'ConfigLocalResources' }),
   d('config.workflow-health', 'config/workflow-health.json', 'config', 'ops', '重要なワークフローの健全性の閾値', { schema: 'ConfigWorkflowHealth' }),
   d('config.automations', 'config/automations.json', 'config', 'ops', '自動化の台帳（どこで何がいつ動き、ログインが要るか・何を書き・誰が読むか。check-automations が実物と照合・管理画面 /ops/mac・/ops/ci）', { schema: 'ConfigAutomations' }),
+  d('config.search-monitor', 'config/search-monitor.json', 'config', 'site', '検索の日次監視のしきい値・期間・見るイベント', { schema: 'ConfigSearchMonitor' }),
   d('config.cloudflare', 'config/cloudflare.json', 'config', 'ops', 'Cloudflare の解析とゾーン設定監視の設定', { schema: 'ConfigCloudflare' }),
 
   // ===== data/: 取得元ごとの記録 =====
@@ -250,6 +251,7 @@ export const DATASETS = [
   d('affiliate.catalog', 'data/affiliate/catalog.json', 'master', 'affiliate', '3 ASP の提携案件と広告素材の一覧', { schema: 'AffiliateCatalog' }),
   // GA4
   d('ga4.reports', 'data/ga4/reports/{date}.json', 'series', 'site', 'GA4 の週次取得（取得日ごとに1ファイル。意匠実験を含む種類と読み書きはscripts/lib/metric-reports.mjs）', { retain: { family: 'ga4', maxAgeDays: 90, keepNewestPerSection: true, alsoKeepNewestWhere: { path: ['reports', 'cta-clicks-by-label:month', 'meta', 'windowKind'], equals: 'month' } }, freshness: { warnDays: 10 }, schema: 'Ga4Reports' }),
+  d('ga4.daily', 'data/ga4/daily.json', 'ledger', 'site', 'GA4 の日別の履歴（訪問・自然検索元別・主なイベント。全地域）。日次監視の入力', { schema: 'Ga4Daily' }),
   d('ga4.admin-history', 'data/ga4/admin-history.json', 'ledger', 'site', 'GA4 管理画面の設定の点検の記録', { schema: 'Ga4AdminHistory' }),
   d('ga4.admin-inventory', 'data/ga4/admin-inventory.json', 'state', 'site', 'GA4 管理画面の設定の最新', { freshness: { warnDays: 90 }, schema: 'Ga4AdminInventory' }),
   d('ga4.admin-last-run', 'data/ga4/admin-last-run.json', 'state', 'site', 'GA4 管理画面の設定を画面から最後に揃えた記録', { planned: true }),
@@ -259,7 +261,9 @@ export const DATASETS = [
   d('ga4.ui-diff', 'data/ga4/ui-diff/{ts}.json', 'series', 'site', 'GA4 の画面取得の前回との差', { planned: true, retain: { family: 'ga4-ui', keepAll: true } }),
   d('ga4.ui-raw', 'data/ga4/ui/{ts}/{**}', 'raw', 'site', 'GA4 の画面から取った CSV', { local: true, regen: 'npm run ga4-ui:fetch（画面から取り直す）' }),
   // GSC
-  d('gsc.reports', 'data/gsc/reports/{date}.json', 'series', 'site', 'GSC の検索指標（取得した日ごとに 1 ファイル・page／query／page×query／date。水曜分の page は 1000 行で打ち切り）', { retain: { family: 'gsc', maxAgeDays: 90, keepNewestPerSection: true }, schema: 'GscReports' }),
+  d('gsc.reports', 'data/gsc/reports/{date}.json', 'series', 'site', 'GSC の検索指標（取得した日ごとに 1 ファイル・page／query／page×query／date。正本の取得条件だけを書く＝report-contract.mjs。2026-12-18 までの登録検査の日の page は 1000 行で打ち切り）', { retain: { family: 'gsc', maxAgeDays: 90, keepNewestPerSection: true }, schema: 'GscReports' }),
+  d('gsc.daily', 'data/gsc/daily.json', 'ledger', 'site', 'GSC の日別の履歴（全体・端末・速報・入口別の合計。検索語は持たない）。日次監視（scripts/lib/search-monitor.mjs）の入力', { schema: 'GscDaily' }),
+  d('gsc.search-decisions', 'data/gsc/search-decisions.json', 'ledger', 'site', '検索の日次監視の案件への裁定（担当・次の行動・再判定日・季節差としての解除）。週次レビューが追記する', { schema: 'GscSearchDecisions' }),
   d('gsc.sitemaps', 'data/gsc/sitemaps.json', 'state', 'site', 'サイトマップの送信状態', { freshness: { warnDays: 10 }, schema: 'GscSitemaps' }),
   d('gsc.index-coverage-history', 'data/gsc/index-coverage.json', 'ledger', 'site', 'インデックス登録率の推移（全体と資格別）', { schema: 'GscIndexCoverage' }),
   d('gsc.rank-watch', 'data/gsc/rank-watch/{month}.jsonl', 'ledger', 'site', '退役した SEO Rank Watch の順位（watch-…）と判断（run-…）の記録（2026-09〜10-13）。書き手は無く、検索の改善は search-strategy の実験だけで回す', { immutable: true, schema: 'RankWatch' }),

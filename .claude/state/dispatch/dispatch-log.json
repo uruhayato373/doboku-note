@@ -21574,6 +21574,100 @@
         "ref": "原稿の記述の誤りで、条文と原本の読み合わせでしか見つからない"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1532",
+      "at": "2026-12-23",
+      "task": "Codex の枝に残る Kindle 表紙の差し替えと診断士 note 6 本の追記の記録を develop へ移す",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-23",
+      "executor": "claude",
+      "session": "e959d92dcf90",
+      "outcome": "done",
+      "note": "",
+      "verification": "表紙10冊は制作記録・実物・入稿記録の sha256 が一致し本棚は販売中・未出版の変更0。g-01 は入稿記録どおり165点版。note 6本は公開 API の有料部分の文字数が追記後の原稿と合致",
+      "commit": "8b7d8562a0b4",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "公開可否の承認待ちで記録が枝に残った一回限りの件。上書きは publicationHold で止めた"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1535",
+      "at": "2026-12-23",
+      "task": "Kindle g-01（コンクリート診断士）の表紙を採用済みの POP 版へ差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "claude",
+      "session": "e959d92dcf90",
+      "outcome": "observed",
+      "note": "2026-12-23 表紙を KDP に下書き保存し再読込で差し替えを確認。残りは運営者のプレビュー目視と承認後の再出版（--publish-only --commit-publish）",
+      "verification": null,
+      "commit": "4204864c0af2"
+    },
+    {
+      "id": "DN-1535",
+      "at": "2026-12-23",
+      "task": "Kindle g-01（コンクリート診断士）の表紙を採用済みの POP 版へ差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "claude",
+      "session": "e959d92dcf90",
+      "outcome": "blocked",
+      "note": "2026-12-23 運営者の承認後に再出版。KDP の提出画面で新しい表紙と価格990円、本棚で変更事項のレビュー中を確認",
+      "verification": null,
+      "commit": "2ed7c9bc4bf7",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "Amazon の審査の完了後、本棚で g-01 が「販売中」だけになったら閉じる（確認 2026-12-26）"
+      }
+    },
+    {
+      "id": "DN-1221",
+      "at": "2026-12-23",
+      "task": "2級二次の年度別ページと実務記事で次に読むページへの案内を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "claude",
+      "session": "ef706945-3f0e-427e-9597-61c3399a6b67",
+      "outcome": "observed",
+      "note": "EXP-083（2級の工種別の段）の本番反映は 2026-12-21 08:24 JST（main の ce47218e8）と祖先関係で確認。実験台帳は proposed のままなので、12/24 の確認と合わせて開始日をこの日で記録し、28日後の 2027-01-18 に表示 1,000 以上のパックだけを判定する",
+      "verification": null,
+      "commit": "9dbaa9bbb473"
+    },
+    {
+      "id": "DN-0345",
+      "at": "2026-12-23",
+      "task": "技術士の「業務内容の詳細」（受験申込書の 720 字）を全部門共通で書ける商品にする（申込期の 2〜4 月に向けて）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-09-26",
+      "executor": "claude",
+      "session": "ef706945-3f0e-427e-9597-61c3399a6b67",
+      "outcome": "observed",
+      "note": "全部門共通の 720 字の書き方（架空の例 8 件・点検 12 項目）の下書きを手元の非公開フォルダに用意し、独立評価で内容は合格。令和9年度の日程は公表済みの日付にした。2027-02-01 に受験申込み案内の様式と字数を照合してから、公開と価格の承認を諮る",
+      "verification": null,
+      "commit": "9dbaa9bbb473"
+    },
+    {
+      "id": "DN-0427",
+      "at": "2026-12-23",
+      "task": "合格発表後に候補資格の昇格・見送りを決める（建築の有料化・舗装・技術士の他部門ほか）",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-09-26",
+      "executor": "claude",
+      "session": "ef706945-3f0e-427e-9597-61c3399a6b67",
+      "outcome": "observed",
+      "note": "候補の判断材料として、水産（既刊の点検 32 原稿）・管工事両級・建築両級・2級土木一次・行政書士の記述・2級舗装の下書きを手元の非公開フォルダに用意した。どれも未公開で価格は案。水産と建築は公開前に専門家か有資格者の確認が要る",
+      "verification": null,
+      "commit": "9dbaa9bbb473"
     }
   ]
 }

@@ -101,11 +101,12 @@ jobs:
           node scripts/search/inspection-cycle.mjs plan --sitemap .tmp/all-urls.txt --mode "$MODE" \
             --out .tmp/inspect-urls.txt --carry .tmp/inspection-carry.json --outputs "$GITHUB_OUTPUT"
 
+      # 上限を付けない。1,000 行で切ると同じ日の全件の枠と条件が食い違い、枠に書かれない（report-contract.mjs）
       - name: Fetch fresh GSC page snapshot (28d)
         if: steps.plan.outputs.action != 'skip'
         env:
           GOOGLE_SERVICE_ACCOUNT_KEY_PATH: ./credentials/gsc-service-account.json
-        run: npm run fetch-gsc-data -- --dimension page --days 28 --limit 1000
+        run: npm run fetch-gsc-data -- --dimension page --days 28 --all
 
       # 時間切れは job timeout でなく step 内の `timeout -s INT` で受ける。INT を受けた inspect-url は
       # 新規取得を止めて部分結果を flush し exit 3 で返る（timeout 自体は 124 を返す）。-k 60 は

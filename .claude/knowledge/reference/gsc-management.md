@@ -138,6 +138,14 @@ Google の「Move a site with URL changes」（2026-08-20 更新）の手順ど�
 > 以後の定期取得は土曜の Mac 収集（gsc 段）が担い、失効時だけ人が `npm run auth:login -- --service google` で再ログインする（`check-gsc-ui-due` が催促を続ける）。将来セッションはこれを「ローカルで計測する
 > な」ルール違反と誤認して退役させないこと（[measurement-incidents.md](measurement-incidents.md) 2026-06-05 の対象は API）。
 
+## 日次監視（順位と流入の悪化を毎日見る）
+
+- **流れ**: `cloudflare-metrics.yml` の毎日の回（05:23 JST）が `fetch-search-daily` で日別の履歴（台帳 `gsc.daily`・`ga4.daily`）を更新し、同じ判定（`scripts/lib/search-monitor.mjs`）を通知・週次・月次・管理画面 `/metrics/gsc` が読む。止まったときは `ops-audit.yml`（07:45）の `search-daily-freshness` が赤くなる。
+- **母集団**: GSC は全地域・Web・確定値・太平洋時間。全体は byProperty、速報とそれ以外は日ごとに見出しリンクを畳んでから足した byPage。週次の「Google クリック」（日本のみ）とは引き算しない。速報の一覧は `config/exam-day-pages.json` から作るので、当日ページを足せば追従し、該当の日は次の回が取り直す。
+- **要調査**: 速報以外で、両週 1,000 表示以上・基準週 50 クリック以上のとき、順位が 2 位以上後退し、クリックか表示が 25% 以上減った状態が確定日 2 日続いたら案件にする。発生前の 7 日を固定の基準にし、差が順位 1 位以内・クリック 15% 減以内に 3 確定日続けて戻ったら復旧、季節差などは `npm run record-search-decision -- --close` で根拠を書いて解除する。欠測の日は進めも戻しもしない。
+- **しきい値の根拠（2026-12-23・2026-09-14〜12-21 の 99 終端を再生）**: 案件は 2 件。9/16 発生・9/25 復旧（9 月上旬の試験期の反動と見られる）と、12/10 発生（12/11 に 2 日目）。試験直後の 10/11〜10/12・11/1〜11/6 は表示とクリックの減で注意だけが付き、案件にならない。12/6 は全体が +3.47 位でも速報の反動だけなので注意どまり。4 週運用したら見直す。
+- **戻し方**: 取得や通知が乱れたら、ワークフローの `Fetch daily search history and judge` の段を外す。履歴のファイルは消さない（`npm run fetch-search-daily -- --full` で作り直せる。GSC は 16 か月まで）。
+
 ## 判断マトリクス（原因バケット → 打ち手）
 
 URL Inspection の `coverage_state` と `page_fetch_state` から真因を切り分ける（推測ではなく実データで）。memory `reference_gsc_diagnosis_toolkit` の判定ロジックを本 doc に移植・SSOT 化。

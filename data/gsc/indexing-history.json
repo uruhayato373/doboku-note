@@ -3697,6 +3697,45 @@
         "/exam/applied-information-engineer/guide/overview"
       ],
       "acceptedSlugs": []
+    },
+    {
+      "runId": "2026-12-22T22-40-09Z",
+      "collectedAt": "2026-12-22T22:40:09.266Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 13,
+      "accepted": 8,
+      "alreadyIndexed": 4,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-first-stage/primary/h24-fisheries",
+        "/exam/applied-information-engineer/secondary/r06h-q07",
+        "/exam/applied-information-engineer/primary/r06a-strategy",
+        "/exam/applied-information-engineer/guide/overview",
+        "/exam/surveyor/guide/start-study",
+        "/exam/civil-construction-1/textbook/quality-inspection",
+        "/exam/concrete-chief-engineer/textbook/production-qc",
+        "/tools/keishin-gijutsusha-score",
+        "/exam/administrative-scrivener/primary/r04-kiso",
+        "/exam/administrative-scrivener/primary/r04-tashi-kijutsu",
+        "/exam/administrative-scrivener/primary/r05-houreitou",
+        "/exam/administrative-scrivener/primary/r05-kiso",
+        "/exam/administrative-scrivener/primary/r05-tashi-kijutsu"
+      ],
+      "acceptedSlugs": [
+        "/exam/applied-information-engineer/guide/overview",
+        "/exam/surveyor/guide/start-study",
+        "/exam/civil-construction-1/textbook/quality-inspection",
+        "/exam/concrete-chief-engineer/textbook/production-qc",
+        "/tools/keishin-gijutsusha-score",
+        "/exam/administrative-scrivener/primary/r04-kiso",
+        "/exam/administrative-scrivener/primary/r04-tashi-kijutsu",
+        "/exam/administrative-scrivener/primary/r05-kiso"
+      ]
     }
   ]
 }

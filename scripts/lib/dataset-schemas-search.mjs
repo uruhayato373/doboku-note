@@ -1024,3 +1024,69 @@ export const CloudflareZone = z
     }),
   })
   .meta({ title: 'Cloudflare のゾーンの解析' });
+
+// -- 検索の日次監視（読み手 scripts/lib/search-monitor.mjs） --
+
+const dailyTotals = z.strictObject({ clicks: count('クリック数'), impressions: count('表示回数'), positionSum: nonNegative('Σ(表示×順位)。平均順位は表示の合計で割って出す') });
+const dailySeries = (days) => days.superRefine((list, ctx) => list.forEach((d, i) => { if (i && list[i - 1].date >= d.date) flag(ctx, [i, 'date'], `日付が昇順でない（${list[i - 1].date} の次に ${d.date}）`); }));
+
+/** GSC の日別の履歴（data/gsc/daily.json） */
+export const GscDaily = z.strictObject({
+  schemaVersion: z.literal(1),
+  fetchedAt: utcTime('最後に取得できた時刻'),
+  days: dailySeries(z.array(z.strictObject({
+    date: z.iso.date().describe('GSC の日付（太平洋時間）'),
+    fetchedAt: utcTime('この日の値を取得した時刻'),
+    property: dailyTotals.describe('全体（byProperty・全地域）'),
+    devices: z.record(z.string(), dailyTotals).describe('端末別'),
+    flash: z.record(z.string(), dailyTotals).describe('速報（当日ページ）のパス別'),
+    segments: z.record(z.string(), dailyTotals).describe('速報以外の入口別（byPage・見出しを畳んだ後）'),
+    pastExam: dailyTotals.describe('速報以外のうち過去問のページ'),
+  }))),
+  pairs: z.array(z.strictObject({
+    end: z.iso.date().describe('比べた直近 7 日の終わり'),
+    common: count('両週に共通の検索語×URL の組'),
+    prevWeightedDelta: z.number().nullable().describe('前の週の表示で重みを付けた順位差（正が悪化）'),
+    curWeightedDelta: z.number().nullable().describe('直近の週の表示で重みを付けた順位差'),
+    prevCoverage: z.number().nullable().describe('前の週の明細の表示のうち共通の組の割合'),
+    curCoverage: z.number().nullable().describe('直近の週の明細の表示のうち共通の組の割合'),
+    leftTop10: count('10 位以内から出た組'),
+    enteredTop10: count('10 位以内に入った組'),
+    lost: count('直近の週に消えた組'),
+    added: count('直近の週に現れた組'),
+    worstPages: z.array(z.strictObject({ page: z.string(), pairs: count('組の数'), impressions: count('前の週の表示'), positionDelta: z.number() })),
+    ctrDrops: z.array(z.strictObject({ page: z.string(), prevCtr: nonNegative('前の週のクリック率（%）'), curCtr: nonNegative('直近の週のクリック率（%）'), impressions: count('直近の週の表示'), position: nonNegative('直近の週の順位') })).describe('順位が動かずクリック率だけ下がった組（検索語は持たない）'),
+  })).superRefine(uniqueBy((p) => p.end, 'end')).optional(),
+}).meta({ title: 'GSC の日別の履歴' });
+
+/** GA4 の日別の履歴（data/ga4/daily.json） */
+export const Ga4Daily = z.strictObject({
+  schemaVersion: z.literal(1),
+  fetchedAt: utcTime('最後に取得できた時刻'),
+  days: dailySeries(z.array(z.strictObject({
+    date: jstDate('計測の日付'),
+    fetchedAt: utcTime('この日の値を取得した時刻'),
+    sessions: count('訪問'),
+    organic: z.record(z.string(), z.strictObject({ sessions: count('訪問'), answerReveals: count('解答表示'), nextNav: count('サイト内の移動'), noteClicks: count('note 案内のクリック') })).describe('自然検索の検索元別'),
+    events: z.record(z.string(), count('回数')).describe('イベント別の回数'),
+  }))),
+}).meta({ title: 'GA4 の日別の履歴' });
+
+/** 検索の日次監視の案件への裁定（data/gsc/search-decisions.json） */
+export const GscSearchDecisions = z.strictObject({
+  schemaVersion: z.literal(1),
+  decisions: z.array(z.strictObject({
+    incidentId: z.string().regex(/^search-drop-\d{4}-\d{2}-\d{2}$/),
+    decidedAt: utcTime('裁定した時刻'),
+    decidedForEnd: z.iso.date().describe('裁定で見た確定日'),
+    owner: z.string().min(1).describe('担当'),
+    action: z.string().min(1).describe('次の行動'),
+    nextCheckDate: jstDate('再判定する日'),
+    backlog: z.string().regex(/^DN-\d{4}$/).nullable(),
+    measured: z.string().min(1).describe('実測'),
+    hypothesis: z.string().nullable().describe('仮説（未確認の原因）'),
+    unknown: z.string().nullable().describe('確かめられていないこと'),
+    close: z.boolean().describe('季節差などとして解除する'),
+    reason: z.string().min(1).describe('判断の理由'),
+  })),
+}).meta({ title: '検索の案件への裁定' });

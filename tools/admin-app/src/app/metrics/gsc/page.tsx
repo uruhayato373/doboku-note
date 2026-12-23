@@ -1,5 +1,6 @@
 import { DataTable, FilterBar, FilterChip, PanelCard, StatCard, toDataTable, type DataTableCol } from '@/components/admin';
 import { Grid, Stack } from '@/components/layout';
+import SearchMonitorPanel from '@/components/SearchMonitorPanel';
 import SearchTabs from '@/components/SearchTabs';
 import { Freshness, PageHead, SnapshotPicker, fmt } from '@/components/ui';
 import {
@@ -62,6 +63,7 @@ export default async function GscPage({
       <SearchTabs current="/metrics/gsc" />
 
       <Stack>
+      <SearchMonitorPanel />
       <Grid min="sm">
         <StatCard label="総クリック（上位100クエリ）" value={measured ? fmt.int(totClicks) : '—'} sub={measured ? undefined : 'データなし'} />
         <StatCard label="総表示" value={measured ? fmt.int(totImpr) : '—'} sub={measured ? undefined : 'データなし'} />

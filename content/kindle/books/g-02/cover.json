@@ -1,5 +1,6 @@
 {
   "bookId": "g-02",
+  "adoptedImage": "content/kindle/books/g-02/pop-image.json",
   "background": "content/kindle/cover-backgrounds/a-05.png",
   "accent": "#1E73C8",
   "kicker": "コンクリート主任技士",
@@ -28,7 +29,7 @@
       "303問"
     ],
     "redBand": "8分野別に収録",
-    "navyBand": "図版57点収録",
+    "navyBand": "選択肢ごとに正誤を解説",
     "scene": "コンクリートの打設と品質試験の現場",
     "reference": "scripts/kindle-dist/c-05.jpg"
   }

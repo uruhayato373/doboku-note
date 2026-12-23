@@ -986,7 +986,7 @@
     "content/note/技術士建設部門/技術士を受けて得たもの-無料/article.md": "699e6d97589ad879",
     "content/note/管工事/施工記述-機器別模範解答バンク/article.md": "41f2ef0ba0a33738",
     "content/note/測量士/magazines/測量士午後-分野別/00-序章/article.md": "cceee126ee12d52e",
-    "content/note/測量士/magazines/測量士午後-分野別/01-必須No1-法規・公共測量/article.md": "85b7ff8d14af8101",
+    "content/note/測量士/magazines/測量士午後-分野別/01-必須No1-法規・公共測量/article.md": "51cb26b6dc9b8bbc",
     "content/note/測量士/magazines/測量士午後-分野別/02-基準点・水準測量/article.md": "90d9f5d90a6fd696",
     "content/note/測量士/magazines/測量士午後-分野別/03-写真・レーザ測量/article.md": "40b285eb29ea8c02",
     "content/note/測量士/magazines/測量士午後-分野別/04-地図編集・GIS/article.md": "c490b4a38e34ae74",
@@ -8559,8 +8559,8 @@
       "canon": "cceee126ee12d52e"
     },
     "content/note/測量士/magazines/測量士午後-分野別/01-必須No1-法規・公共測量/article.md": {
-      "of": "85b7ff8d14af8101",
-      "canon": "85b7ff8d14af8101"
+      "of": "51cb26b6dc9b8bbc",
+      "canon": "51cb26b6dc9b8bbc"
     },
     "content/note/測量士/magazines/測量士午後-分野別/02-基準点・水準測量/article.md": {
       "of": "90d9f5d90a6fd696",
@@ -15839,6 +15839,46 @@
       "sha256": "77ef210aaa18f46b600e3e9df8ff7d987ad7f38566ebe4601c2159a0ed75045a",
       "liveUrl": "https://assets.st-note.com/production/uploads/images/354084086/rectangle_large_type_2_1254907b44c10fdddc3910e4ecb856d3.png?fit=bounds&quality=85&width=1280",
       "registeredAt": "2026-12-22T22:19:44.298Z"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-2/article.md": {
+      "noteKey": "n40a315190fcf",
+      "design": "2026-09-28-text-first",
+      "inputHash": "9047a8c49c4eb69b",
+      "sha256": "3827870121b3eddc4ece32e186432c221ef2699d4ba1b8cbf5ade581f1126fd8",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354084723/rectangle_large_type_2_ab8ea95f6386c51744c114dafe755377.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-22T22:21:06.881Z"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-3/article.md": {
+      "noteKey": "n7525e8b31c5a",
+      "design": "2026-09-28-text-first",
+      "inputHash": "26a7ba6b9b0399ab",
+      "sha256": "091dee1118d64d72a3c592bd969b94843616a2188df6dc856064b7205f76b7b1",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354084979/rectangle_large_type_2_99e8f8b97f7a33e2e95fe89a1705c0d6.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-22T22:21:49.891Z"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-4/article.md": {
+      "noteKey": "necdfe4e6ca0f",
+      "design": "2026-09-28-text-first",
+      "inputHash": "a8ed00458c4b56e1",
+      "sha256": "1290572b3f15dd82dd43000ad155d86cbd88f38b997376272088294bbbd04fa0",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354085207/rectangle_large_type_2_c819d4e51c5660accc2acdc0235faaad.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-22T22:22:32.843Z"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-5/article.md": {
+      "noteKey": "n1d9c77b9f540",
+      "design": "2026-09-28-text-first",
+      "inputHash": "f4e9540680e4cb7f",
+      "sha256": "20201dbc6d5a5a9b802746b6efec1f7fa3d385f06b06cfb67c4cc99b8053983c",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354085416/rectangle_large_type_2_932ac0475aae6611fc784170ae388cda.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-22T22:23:17.210Z"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-6/article.md": {
+      "noteKey": "n81eed6bfbebf",
+      "design": "2026-09-28-text-first",
+      "inputHash": "7ca6350ca5a3bf97",
+      "sha256": "39eb36366397a60c6d9c7723f28b832e8505a0005625cde5e076c1553c9d2d9f",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354085625/rectangle_large_type_2_8ca2ad6f5622687c797f243250378ace.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-22T22:24:01.461Z"
     },
     "content/note/技術士建設部門/magazines/口頭試験対策-全部門共通/article.md": {
       "noteKey": "n1fcaf65dc75b",

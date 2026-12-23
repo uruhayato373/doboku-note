@@ -288,7 +288,7 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
     process.exitCode = 1;
     return;
   }
-  const outPath = writeReport(".", "ga4.affiliate-by-page", data, { stamp }).ref;
+  const outPath = writeReport(".", "ga4.affiliate-by-page", data, { stamp, allow: ["windowDays"] }).ref;
   console.log(`出力: ${outPath}`);
 }
 

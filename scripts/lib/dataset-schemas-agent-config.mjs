@@ -190,7 +190,7 @@ const reviewCadence = z
         })
         .strict(),
     ),
-    checks: z.array(z.object({ command: text, label: text }).strict()),
+    checks: z.array(z.object({ command: text, label: text, since: text.optional() }).strict()),
     handoffSection: text.optional(),
   })
   .strict();
@@ -225,6 +225,11 @@ const StatePathLiteralBaseline = z
 /** note 記事の根拠の無い言い切りの基準線（scripts/lib/note-overclaim.mjs・check-note-overclaim） */
 const NoteOverclaimBaseline = z
   .object({ _doc: note('説明'), files: z.record(relPath, z.number().int().positive()).describe('記事 → 件数（増やせない。直したら下げる）') })
+  .strict();
+
+/** 有料境界より前に戻り先が無い有料記事の承認待ちの一覧（check-note-paid-cta） */
+const NotePaidCtaPending = z
+  .object({ _doc: note('説明'), pending: z.array(z.object({ noteId: z.string().regex(/^n[0-9a-f]{12}$/, 'note の記事 id'), reason: text, condition: text }).strict()) })
   .strict();
 
 /** 書き手が未記入のデータセットの基準線（DN-1240・scripts/lib/dataset-writers.mjs・check-datasets） */
@@ -265,6 +270,7 @@ export const AGENT_CONFIG_SCHEMAS = {
   'note-intro-benefit-allow.json': NoteIntroBenefitAllow,
   'note-live-tags-allow.json': NoteLiveTagsAllow,
   'note-overclaim-baseline.json': NoteOverclaimBaseline,
+  'note-paid-cta-pending.json': NotePaidCtaPending,
   'note-public-view.json': NotePublicView,
   'note-structure-allow.json': NoteStructureAllow,
   'playwright-auth-profiles.json': PlaywrightAuthProfiles,
