@@ -3736,6 +3736,34 @@
         "/exam/administrative-scrivener/primary/r04-tashi-kijutsu",
         "/exam/administrative-scrivener/primary/r05-kiso"
       ]
+    },
+    {
+      "runId": "2026-12-23T22-40-22Z",
+      "collectedAt": "2026-12-23T22:40:22.517Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 8,
+      "accepted": 2,
+      "alreadyIndexed": 5,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-first-stage/primary/h24-fisheries",
+        "/exam/applied-information-engineer/secondary/r06h-q07",
+        "/exam/applied-information-engineer/primary/r06a-strategy",
+        "/exam/administrative-scrivener/primary/r05-houreitou",
+        "/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
+        "/exam/administrative-scrivener/primary/r06-houreitou",
+        "/exam/administrative-scrivener/primary/r06-kiso",
+        "/exam/administrative-scrivener/primary/r06-tashi-kijutsu"
+      ],
+      "acceptedSlugs": [
+        "/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
+        "/exam/administrative-scrivener/primary/r06-kiso"
+      ]
     }
   ]
 }

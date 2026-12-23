@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-22T22-40-09Z",
-  "collectedAt": "2026-12-22T22:40:09.266Z",
+  "runId": "2026-12-23T22-40-22Z",
+  "collectedAt": "2026-12-23T22:40:22.517Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "15eb9c836",
+  "scriptVersion": "9150b6f17",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 171,
+  "targetCount": 163,
   "items": [
     {
       "slug": "/exam/pe-first-stage/primary/h24-fisheries",
@@ -64,125 +64,6 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/exam/applied-information-engineer/guide/overview",
-      "url": "https://doboku-note.com/exam/applied-information-engineer/guide/overview",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "URL が Google に認識されていません",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/surveyor/guide/start-study",
-      "url": "https://doboku-note.com/exam/surveyor/guide/start-study",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "検出 - インデックス未登録",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/civil-construction-1/textbook/quality-inspection",
-      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/quality-inspection",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/10 20:55:04",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/concrete-chief-engineer/textbook/production-qc",
-      "url": "https://doboku-note.com/exam/concrete-chief-engineer/textbook/production-qc",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/10 7:32:20",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/tools/keishin-gijutsusha-score",
-      "url": "https://doboku-note.com/tools/keishin-gijutsusha-score",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "検出 - インデックス未登録",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/administrative-scrivener/primary/r04-kiso",
-      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r04-kiso",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "URL が Google に認識されていません",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/administrative-scrivener/primary/r04-tashi-kijutsu",
-      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r04-tashi-kijutsu",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "検出 - インデックス未登録",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
       "slug": "/exam/administrative-scrivener/primary/r05-houreitou",
       "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r05-houreitou",
       "inspected": {
@@ -200,8 +81,8 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/exam/administrative-scrivener/primary/r05-kiso",
-      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r05-kiso",
+      "slug": "/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
+      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
       "inspected": {
         "state": "not-indexed",
         "reason": "検出 - インデックス未登録",
@@ -217,11 +98,45 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
-      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
+      "slug": "/exam/administrative-scrivener/primary/r06-houreitou",
+      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r06-houreitou",
+      "inspected": {
+        "state": "indexed",
+        "reason": null,
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": false,
+        "status": "already-indexed"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/administrative-scrivener/primary/r06-kiso",
+      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r06-kiso",
       "inspected": {
         "state": "not-indexed",
         "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/administrative-scrivener/primary/r06-tashi-kijutsu",
+      "url": "https://doboku-note.com/exam/administrative-scrivener/primary/r06-tashi-kijutsu",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "検出 - インデックス未登録",
         "lastCrawl": null,
         "discoveredVia": "sitemap",
         "crawlAllowed": null,
@@ -236,9 +151,9 @@
   ],
   "status": "ok",
   "summary": {
-    "inspected": 13,
-    "accepted": 8,
-    "alreadyIndexed": 4,
+    "inspected": 8,
+    "accepted": 2,
+    "alreadyIndexed": 5,
     "unreadable": 0
   }
 }
