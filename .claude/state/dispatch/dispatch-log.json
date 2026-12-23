@@ -21608,6 +21608,24 @@
       "note": "2026-12-23 表紙を KDP に下書き保存し再読込で差し替えを確認。残りは運営者のプレビュー目視と承認後の再出版（--publish-only --commit-publish）",
       "verification": null,
       "commit": "4204864c0af2"
+    },
+    {
+      "id": "DN-1535",
+      "at": "2026-12-23",
+      "task": "Kindle g-01（コンクリート診断士）の表紙を採用済みの POP 版へ差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "claude",
+      "session": "e959d92dcf90",
+      "outcome": "blocked",
+      "note": "2026-12-23 運営者の承認後に再出版。KDP の提出画面で新しい表紙と価格990円、本棚で変更事項のレビュー中を確認",
+      "verification": null,
+      "commit": "2ed7c9bc4bf7",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "Amazon の審査の完了後、本棚で g-01 が「販売中」だけになったら閉じる（確認 2026-12-26）"
+      }
     }
   ]
 }
