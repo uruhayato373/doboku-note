@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T06:40:57.151Z",
+  "updated_at": "2026-12-23T21:37:43.701Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -11179,7 +11179,7 @@
       "hypothesis": "/exam/civil-construction-1/guide/future は 1 語が11〜30位（最良 13.1 位・表示 16）。検索意図に合わせて title・description・冒頭の答え・見出し・内部リンクを直せば、同じ検索語の順位が上がる",
       "target_metric": "対象ページ × 直す前の検索語 1 語の GSC 平均順位（本番反映の前 28 日・後 28 日）",
       "target_delta": "平均順位が 10% 以上良くなる。前後どちらかの表示が 10 未満なら判定不能",
-      "status": "running",
+      "status": "done",
       "created_at": "2026-11-08",
       "searchStrategy": {
         "cluster": "qualification",
@@ -11250,6 +11250,16 @@
           "date": "2026-12-17",
           "event": "verdict-proposed",
           "note": "事後窓 11/12〜12/9 は完了。平均順位 13.9→4.6、表示 9→97 回。順位は 10 位以内に入ったが、前の期間の母数が基準に届かず自動の判定は「データ不足」。対象は 1 語だけ。"
+        },
+        {
+          "at": "2026-12-23T21:37:43.700Z",
+          "event": "closed",
+          "result": "partial",
+          "verdictHint": "insufficient-data",
+          "measurement": {
+            "pre": 13.9,
+            "post": 4.6
+          }
         }
       ],
       "implementation": {
@@ -11370,7 +11380,10 @@
         {
           "action": "EXP-060 を閉じるか決める。提案は「一部達成」（前の期間の表示が 9 回で、事前の最低数 10 回に 1 回足りない）"
         }
-      ]
+      ],
+      "result": "partial",
+      "learnings": "平均順位 13.9→4.6 位と大きく上がったが、前の期間の表示が 9 回で、事前に決めた最低数 10 回に 1 回足りない。効果とは断定しない。次は基準の期間の表示が 10 回を超えるページと検索語を選ぶ",
+      "closed_at": "2026-12-23T21:37:43.700Z"
     },
     {
       "id": "EXP-061",
