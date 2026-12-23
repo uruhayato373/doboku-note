@@ -22,6 +22,12 @@ A. NSM 指標取得（既定 = スナップショット読み）:
      全体 sessions、CTR、検索順位、トップクエリ）
 - いずれの出力も「## NSM（オーガニック検索流入）」セクションとしてレビューに埋め込む
 
+A2. Google検索の順位と流入（日次監視）:
+- `npm run check-search-monitor`（読むだけ）。毎朝 05:23 の CI（cloudflare-metrics.yml）が更新した日別の履歴から、全体・速報以外・端末・入口の 7 日対前 7 日と、
+  要調査の案件（速報以外の順位が 2 位以上下がり、クリックか表示が 25% 以上減った状態が確定日 2 日続いたもの）を出す。
+- 週の途中で発生して戻った案件も 1 度は節に載る。しきい値は `config/search-monitor.json`（根拠は gsc-management.md「日次監視」）。
+- これは全地域の数。A の国内の値とは母集団が違うので引き算しない。
+
 B. 実験進捗レポート:
 - **期限判定はまず `npm run check-experiment-due -- --json` を実行し、その結果を転記する**（2026-09-19 に check-experiments-due を統合・削除。判定の唯一の実装は `scripts/lib/experiment-due.mjs`）
   （LLM が経過日数を数え直さない。期限計算は決定的に決まる＝CLAUDE.md §5）。

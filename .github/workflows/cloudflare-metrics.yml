@@ -6,6 +6,10 @@ name: ☁️ Cloudflare zone analytics (daily) + config audit (Friday)
 # - 毎日（23 20 * * *）: Zone Analytics（GraphQL）の日次トラフィック指標を取得し、記録（台帳 cloudflare.zone）として commit する
 #   実装: scripts/fetch/fetch-cloudflare-analytics.mjs（lib: scripts/lib/cloudflare-analytics.mjs）
 #   exit: 0 取得成功 / 1 認証・ネットワーク失敗 / 2 検査不成立（0 件取得。成果物は書かない）。Issue channel: cloudflare-metrics
+# - 毎日（同じ回）: 検索の日別の履歴（台帳 gsc.daily・ga4.daily）を更新し、順位と流入の案件を判定する（読み取りだけ・LLM なし）
+#   実装: scripts/fetch/fetch-search-daily.mjs（判定: scripts/lib/search-monitor.mjs・しきい値: config/search-monitor.json）
+#   Issue channel: search-daily（取得の失敗）・search-alert（要調査。発生と悪化のときだけ追記し、開いている案件が無くなれば閉じる）
+#   動かなかった日は ops-audit.yml（07:45 JST）の search-daily-freshness が拾う
 # - 金曜（47 13 * * 5）: ゾーン設定（キャッシュ/圧縮/WAF/Bot Management）を REST API から取得し、baseline との差分だけを検知する
 #   read-only audit。是正はしない。土曜の週次レビューが新しい結果を読めるよう金曜の夜に回す（DN-0847）
 #   実装: scripts/fetch/fetch-cloudflare-zone-config.mjs（lib: scripts/lib/cloudflare-zone-config.mjs）
@@ -45,7 +49,7 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       # 定期実行はどちらの cron で起きたかで、手動は target で決める
       - name: Decide what to run
@@ -104,6 +108,26 @@ jobs:
           set +e
           node scripts/fetch/fetch-cloudflare-analytics.mjs 2>&1 | tee "$RUNNER_TEMP/cf.log"
           echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+
+      # 検索の日次監視（GSC・GA4 は読み取りだけ）。取得と判定は scripts/fetch/fetch-search-daily.mjs。
+      # サイトマップ送信・インデックス申請・実験の更新はしない（金曜の fetch-metrics.yml とは別の軽い取得）
+      - name: Fetch daily search history and judge
+        id: search
+        if: steps.plan.outputs.analytics == 'true'
+        continue-on-error: true
+        env:
+          GOOGLE_SERVICE_ACCOUNT_KEY_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_KEY_JSON }}
+          GOOGLE_SERVICE_ACCOUNT_KEY_PATH: ./credentials/gsc-service-account.json
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+        run: |
+          mkdir -p credentials
+          printf '%s' "$GOOGLE_SERVICE_ACCOUNT_KEY_JSON" > credentials/gsc-service-account.json
+          chmod 600 credentials/gsc-service-account.json
+          set -o pipefail
+          set +e
+          timeout -k 30 10m node scripts/fetch/fetch-search-daily.mjs --alert-body "$RUNNER_TEMP/search-alert.md" 2>&1 | tee "$RUNNER_TEMP/search.log"
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          rm -f credentials/gsc-service-account.json
 
       - name: Audit Cloudflare zone config
         id: audit
@@ -187,6 +211,48 @@ jobs:
           node scripts/reports/report-automation-failure.mjs --resolve --channel cloudflare-metrics \
             --body "復旧 run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
 
+      # ---- 検索の日次監視の通知（取得の失敗＝channel: search-daily・要調査の案件＝channel: search-alert）----
+      # 保存（Publish）の後に置く。保存に失敗した回は通知せず、次の回が同じ変化をもう一度見つける
+      - name: Report - search history fetch failure (automation-failure Issue)
+        if: steps.plan.outputs.analytics == 'true' && steps.search.outputs.exit_code != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          node scripts/reports/report-automation-failure.mjs \
+            --channel search-daily \
+            --title "検索の日次の取得に失敗（rc=${{ steps.search.outputs.exit_code }}）" \
+            --body-file "$RUNNER_TEMP/search.log"
+
+      - name: Resolve - close search-daily Issue on recovery
+        if: steps.plan.outputs.analytics == 'true' && steps.search.outputs.exit_code == '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          node scripts/reports/report-automation-failure.mjs --resolve --channel search-daily \
+            --body "復旧 run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Report - search drop opened or worsened (automation-failure Issue)
+        if: steps.plan.outputs.analytics == 'true' && (steps.search.outputs.notify == 'open' || steps.search.outputs.notify == 'worse')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          node scripts/reports/report-automation-failure.mjs \
+            --channel search-alert \
+            --title "検索の要調査（速報以外の順位と流入）" \
+            --body-file "$RUNNER_TEMP/search-alert.md"
+
+      - name: Resolve - close search-alert Issue when no incident is open
+        if: steps.plan.outputs.analytics == 'true' && steps.search.outputs.notify == 'close'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          node scripts/reports/report-automation-failure.mjs --resolve --channel search-alert \
+            --body-file "$RUNNER_TEMP/search-alert.md"
+
       # ---- 設定の監査の通知（channel: cloudflare-config）----
       - name: Report - config drift (automation-failure Issue)
         if: steps.plan.outputs.config == 'true' && steps.audit.outputs.exit_code == '2'
@@ -220,10 +286,13 @@ jobs:
             --body "復旧 run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
 
       - name: Fail on fetch error, drift or audit error
-        if: (steps.plan.outputs.analytics == 'true' && steps.fetch.outputs.exit_code != '0') || (steps.plan.outputs.config == 'true' && steps.audit.outputs.exit_code != '0')
+        if: (steps.plan.outputs.analytics == 'true' && (steps.fetch.outputs.exit_code != '0' || steps.search.outputs.exit_code != '0')) || (steps.plan.outputs.config == 'true' && steps.audit.outputs.exit_code != '0')
         run: |
           if [ "${{ steps.plan.outputs.analytics }}" = "true" ] && [ "${{ steps.fetch.outputs.exit_code }}" != "0" ]; then
             echo "::error::fetch-cloudflare-analytics.mjs が失敗しました（rc=${{ steps.fetch.outputs.exit_code }}）。automation-failure Issue（channel: cloudflare-metrics）を参照。"
+          fi
+          if [ "${{ steps.plan.outputs.analytics }}" = "true" ] && [ "${{ steps.search.outputs.exit_code }}" != "0" ]; then
+            echo "::error::fetch-search-daily.mjs が失敗しました（rc=${{ steps.search.outputs.exit_code }}）。automation-failure Issue（channel: search-daily）を参照。"
           fi
           if [ "${{ steps.plan.outputs.config }}" = "true" ] && [ "${{ steps.audit.outputs.exit_code }}" = "2" ]; then
             echo "::error::Cloudflare zone 設定にドリフトを検出しました。.claude/state/cloudflare/zone-config-drift.json を確認し、意図した変更なら手動実行（target=config・accept_baseline=true）で承認してください。"

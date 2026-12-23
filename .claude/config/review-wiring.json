@@ -128,6 +128,24 @@
           "role": "点検"
         },
         {
+          "command": "fetch-search-daily",
+          "label": "検索の日別の履歴の補完（日次の CI が欠けたとき）",
+          "stage": "検索",
+          "role": "点検"
+        },
+        {
+          "command": "check-search-monitor",
+          "label": "検索の順位・表示・クリックの日次監視の判定",
+          "stage": "検索",
+          "role": "判断"
+        },
+        {
+          "command": "record-search-decision",
+          "label": "検索の案件の担当・次の行動・再判定日の記録",
+          "stage": "検索",
+          "role": "判断"
+        },
+        {
           "command": "report-search-opportunities",
           "label": "検索キーワード戦略の改善候補（起票）",
           "stage": "検索",
@@ -334,6 +352,15 @@
           ]
         },
         {
+          "label": "検索の順位と流入",
+          "does": "日次監視の判定を載せ、開いている案件の全件に担当・次の行動・再判定日・DN か理由を記録する",
+          "evidence": "sections",
+          "sections": [
+            "Google検索の順位と流入"
+          ],
+          "since": "2026-W53"
+        },
+        {
           "label": "分析と統合",
           "does": "計画との差・成果・課題・学びと、台帳・自動化の失敗を振り返る",
           "evidence": "sections",
@@ -412,6 +439,11 @@
         {
           "command": "quality:audit:weekly",
           "label": "土曜の週次の点検（quality-audit の cadence weekly）"
+        },
+        {
+          "command": "check-search-monitor",
+          "label": "検索の日次監視（要調査の案件・計測の止まり）",
+          "since": "2026-W53"
         }
       ]
     },
@@ -517,6 +549,12 @@
           "command": "report-career-funnel",
           "label": "転職導線（流入→回遊→成果）",
           "stage": "受取・販売",
+          "role": "判断"
+        },
+        {
+          "command": "check-search-monitor",
+          "label": "検索の順位と流入の 28 日対前 28 日と案件",
+          "stage": "検索",
           "role": "判断"
         },
         {
@@ -645,6 +683,15 @@
           "label": "事業の判断",
           "does": "月の受取額と目標の差から、チャネル → 入口へ原因を降りて判断を記録する",
           "evidence": "reviewRecord"
+        },
+        {
+          "label": "検索の順位と流入の推移",
+          "does": "28 日対前 28 日の全体・速報以外・資格別と、案件の発生・継続・復旧を読み、未検証の課題と次月の配分を書く",
+          "evidence": "sections",
+          "sections": [
+            "検索の順位と流入の推移"
+          ],
+          "since": "2026-12"
         },
         {
           "label": "検索クラスターの推移",

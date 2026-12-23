@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "_doc": ".claude/knowledge/reference/gsc-management.md",
+  "_why": "検索の日次監視の設定。取得（scripts/fetch/fetch-search-daily.mjs）・判定（scripts/lib/search-monitor.mjs）・週次と月次のレビュー・管理画面がこの 1 か所を読む。GSC は全地域・Web・確定値・byProperty（日付は太平洋時間）、GA4 は全地域・除外なし（日付は JST）。週次の国内 KPI（成長パック）とは地域が違うので、数を引き算しない。",
+  "historyStart": "2026-09-01",
+  "overlapDays": 4,
+  "windowDays": 7,
+  "baselineDays": 28,
+  "data": {
+    "checkDays": 14,
+    "gscLagDays": 5,
+    "ga4LagDays": 2,
+    "fetchOverdueHours": 50
+  },
+  "notice": { "positionDrop": 2, "clicksDropPct": 25, "impressionsDropPct": 25 },
+  "investigate": { "positionDrop": 2, "dropPct": 25, "minImpressions": 1000, "minBaseClicks": 50, "consecutiveEnds": 2 },
+  "segment": { "minImpressions": 300, "minBaseClicks": 20 },
+  "trafficHalf": { "clicksDropPct": 50, "maxPositionDrop": 1 },
+  "recover": { "positionDrop": 1, "clicksDropPct": 15, "consecutiveEnds": 3 },
+  "worsen": { "positionStep": 1, "clicksPctStep": 10 },
+  "pairs": { "minImpressions": 5, "minPageImpressions": 30 },
+  "ctr": { "minImpressions": 100, "maxPositionShift": 1, "relativeDropPct": 40, "pointDrop": 2 },
+  "events": {
+    "answer_reveal": { "since": "2026-10-02", "label": "解答表示" },
+    "note_cta_click": { "since": "2026-09-01", "label": "note 案内のクリック" },
+    "internal_nav_click": { "since": "2026-09-01", "label": "サイト内の移動" },
+    "qualification_bridge_impression": { "since": "2026-09-25", "label": "資格案内の表示" },
+    "qualification_bridge_click": { "since": "2026-09-25", "label": "資格案内のクリック" }
+  },
+  "eventStop": { "days": 2, "minBaseEvents": 20, "minSessionShare": 0.5 },
+  "organicSources": ["google", "bing", "yahoo"]
+}

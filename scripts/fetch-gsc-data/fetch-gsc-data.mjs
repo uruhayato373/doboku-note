@@ -11,14 +11,20 @@
  *   npm run fetch-gsc-data -- --query "技術士"          # クエリフィルタ
  *   npm run fetch-gsc-data -- --page "/docs/"           # URLフィルタ（部分一致）
  *
+ *   npm run fetch-gsc-data -- --page "/standards/" --out .tmp/standards.json  # 調査の結果をファイルに出す
+ *
+ * 保存: 正本の条件（絞り込みなし・全行・query/page/page×query は 28 日・date は 7 日）の取得だけを data/gsc/reports/ に書く。
+ *       絞り込みや行数の上限にかかった取得は表示だけで、書くなら --out で作業用のファイルを指す（scripts/lib/report-contract.mjs）。
+ *
  * 注意: Search Analytics API は全行の返却を保証しない（sampling / privacy filtering で欠落し得る）。
  *       cannibalization / content-decay 分析には page×query を週次で取得する（fetch-metrics.yml）。
  */
 
 import { google } from "googleapis";
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
-import { join } from "path";
-import { reportIdOf, writeReport } from "../lib/metric-reports.mjs";
+import { dirname } from "path";
+import { REPORT_KINDS, writeReport } from "../lib/metric-reports.mjs";
+import { gscContractIssues } from "../lib/report-contract.mjs";
 import { getDateRange, validateRange } from "../lib/gsc-date-range.mjs";
 import { loadLocalEnv } from "../lib/local-env.mjs";
 import { fetchGscPages } from "../lib/gsc-pagination.mjs";
@@ -51,6 +57,7 @@ const FLAGS = {
   all: { type: "boolean" },
   query: { type: "string" },
   page: { type: "string" },
+  out: { type: "string" }, // 正本の枠でなくこのファイルに書く（調査用）
 };
 
 function parseArgs() {
@@ -76,6 +83,7 @@ function parseArgs() {
     all: parsed.all,
     query: parsed.query,
     page: parsed.page,
+    out: parsed.out,
   };
   for (const key of ["startDate", "endDate", "country", "device"]) if (parsed[key] != null) opts[key] = parsed[key];
   if (parsed.exact) opts.exact = true;
@@ -219,10 +227,25 @@ function printSummary(data) {
   }
 }
 
+/** 取得結果を書く。正本の条件ならレポートの枠、違うなら --out のファイルだけ。{ ref } か { ref: null, issues } */
+export function saveResult(root, data, { effectiveDimensions, out }) {
+  if (out) {
+    mkdirSync(dirname(out), { recursive: true });
+    writeFileSync(out, `${JSON.stringify(data)}\n`);
+    return { ref: out, issues: [] };
+  }
+  const section = effectiveDimensions.join("-"); // page,query → 枠 page-query（metrics-analyzer が参照）
+  const known = Object.values(REPORT_KINDS).find((k) => k.source === "gsc" && k.section === section);
+  const issues = known ? gscContractIssues(known.id, data) : [`枠の無いディメンション ${section}`];
+  if (issues.length) return { ref: null, issues };
+  return { ref: writeReport(root, known.id, data).ref, issues };
+}
+
 function saveJson(data, opts) {
-  // 複数ディメンションは page,query → 枠 page-query（metrics-analyzer が参照）。
-  const { ref } = writeReport(".", reportIdOf("gsc", opts.effectiveDimensions.join("-")), data);
-  console.log(`\n出力: ${ref}`);
+  const { ref, issues } = saveResult(".", data, opts);
+  if (ref) console.log(`\n出力: ${ref}`);
+  // main のワークフローは deploy まで古い引数を渡すので、枠に書かないことは失敗にしない（直前の正本の記録が残る）
+  else console.log(`\n保存しない（正本の取得条件と違う: ${issues.join(" / ")}）。残すなら --out <ファイル>`);
 }
 
 // ── Main ──

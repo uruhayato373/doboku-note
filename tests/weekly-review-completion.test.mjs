@@ -81,3 +81,23 @@ test('not-due work is excluded only with an explicit recorded disposition', () =
   verification.coverage.notDueCards = 1;
   assert.equal(weeklyReviewCompletion('2026-W42', f.reader).complete, true);
 });
+
+test('検索の節は開始週から要り、前の週は従来どおり', () => {
+  const step = { sections: ['Google検索の順位と流入'], since: '2026-W43' };
+  const f = fixture();
+  const weekly = f.files.get('.claude/config/review-wiring.json').cadences.weekly;
+  weekly.procedure = [step];
+  weekly.checks.push({ command: 'check-search-monitor', since: '2026-W43' });
+  assert.equal(weeklyReviewCompletion('2026-W42', f.reader).complete, true);
+  step.since = '2026-W42';
+  const due = weeklyReviewCompletion('2026-W42', f.reader);
+  assert.equal(due.expected, 6);
+  assert.ok(due.missing.includes('レポートの「## Google検索の順位と流入」節'));
+});
+
+test('検索の節は対象の週が違えば完了にならない', () => {
+  const f = fixture();
+  f.files.get('.claude/config/review-wiring.json').cadences.weekly.procedure = [{ sections: ['Google検索の順位と流入'] }];
+  f.files.set('docs/reviews/weekly/2026-W42-review.md', '# 週次レビュー 2026-W42\n\n## Google検索の順位と流入\n\n判定 search-2026-10-01（…）\n');
+  assert.ok(weeklyReviewCompletion('2026-W42', f.reader).missing.some((m) => m.startsWith('検索の判定の対象の週')));
+});

@@ -91,6 +91,14 @@ pre-commit の `scripts/checks/check-handoff-extraction.mjs` が 2026-W39 以降
 - Organic Search users の増減: ...（コンテンツ追加・SEO 改善・試験シーズン影響などの要因）
 - 注目クエリ: 順位上位だが CTR が低い → title/description 改善候補
 
+## Google検索の順位と流入
+
+<!-- 下書き（weekly-review:draft）の同じ節をそのまま写す。先頭の「判定 search-YYYY-MM-DD」を残す（完了検査がこの確定日の時点を履歴から作り直して照合する）。
+     全体・速報以外・PC・スマホの 7 日対前 7 日、検索元別の訪問とその後の行動、注意、案件。正常な週は表と「注意 0 件・案件 0 件」だけでよい。 -->
+- 開いている案件: 1 件ずつ `npm run record-search-decision` で実測・仮説・未確認・担当・次の行動・再判定日・DN か理由を記録してから、下書きの節を作り直して写す
+- 案件が無く全体か速報以外の注意があるとき: `- 注意の行き先: DN-#### ／ EXP-### ／ 定常 ／ 理由` を 1 行書く
+- 判定できない（日別の欠け）週は、`npm run fetch-search-daily` で補ってから書く。欠けたまま正常と書かない
+
 ## 計測ダイジェスト
 
 <!-- Agent G の `npm run growth-digest -- --print` の出力をそのまま貼る（先頭のマーカーを残す）。 -->

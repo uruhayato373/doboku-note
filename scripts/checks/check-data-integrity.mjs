@@ -22,7 +22,7 @@ import { readFileSync, readdirSync, writeFileSync, writeSync } from 'node:fs';
 import { join } from "node:path";
 import { datasetDir } from "../lib/datasets.mjs";
 import { assessGscPerformanceSnapshot } from "../lib/gsc-data-integrity.mjs";
-import { latestReportRef, readJsonOrReport } from "../lib/metric-reports.mjs";
+import { excludedReports, latestReportRef, readJsonOrReport } from "../lib/metric-reports.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 
 const THRESHOLDS = {
@@ -232,6 +232,9 @@ if (opts.json) {
     console.log(`- ${check.label}: ${check.healthy ? "OK" : "INCOMPLETE"} (${check.path || "missing"})`);
     for (const reason of check.reasons) console.log(`  - ${reason}`);
   }
+  const excluded = ["gsc.query", "gsc.page", "gsc.page-query"].flatMap((id) => excludedReports(".", id).map((r) => ({ id, ...r })));
+  console.log(`- 正本の条件と違うため使わない枠: ${excluded.length} 件`);
+  for (const r of excluded.slice(0, 5)) console.log(`  - ${r.id} ${r.stamp}: ${r.issues.join(" / ")}`);
 }
 
 if (opts.reportPath) {

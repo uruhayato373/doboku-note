@@ -190,7 +190,7 @@ const reviewCadence = z
         })
         .strict(),
     ),
-    checks: z.array(z.object({ command: text, label: text }).strict()),
+    checks: z.array(z.object({ command: text, label: text, since: text.optional() }).strict()),
     handoffSection: text.optional(),
   })
   .strict();

@@ -3,7 +3,7 @@
  *
  * 置き場: 取得した日（JST）ごとに 1 ファイル。fetch-metrics.yml が取得する登録済みレポートを
  *   data/ga4/reports/<日付>.json・data/gsc/reports/<日付>.json の reports.<種類> に入れる。
- *   同じ日に同じ種類を取り直したら上書きする（以前は別名のファイルが増えていた）。
+ *   同じ日に同じ種類を同じ条件で取り直したら上書きする。条件の違う取得（絞り込み・行数の上限）は書かずに投げる（report-contract.mjs）。
  *   GA4 の CTA ラベル別だけは「暦月の窓」の取得（meta.windowKind === 'month'）を別の枠 cta-clicks-by-label:month に置く。
  *
  * 読み手は種類の id（台帳の旧い id と同じ ga4.page・gsc.query など）で引く。参照は「ファイル#種類」。
@@ -16,6 +16,7 @@ import { datasetFiles, datasetPath } from './datasets.mjs';
 import { jstDayOf } from './jst-date.mjs';
 import { writeJson } from './json-io.mjs';
 import { packReports, unpackReports } from './report-columns.mjs';
+import { gscContractIssues, mergeReportDays, replaceBlock } from './report-contract.mjs';
 
 /** 種類 id → 取得元とファイル内の枠の名前（枠の名前は移す前のファイル名の前半） */
 export const REPORT_KINDS = Object.fromEntries([
@@ -63,14 +64,19 @@ function readDay(root, abs) {
  * レポートを 1 つ書く（その日のファイルの枠を上書きする）。data は従来どおり { meta, rows, ... }。
  * @returns {{ file: string, ref: string }} file はリポジトリ相対、ref は「file#枠」
  */
-export function writeReport(root, id, data, { stamp = nowStamp() } = {}) {
+export function writeReport(root, id, data, { stamp = nowStamp(), allow = [] } = {}) {
   const k = kindOf(id);
+  const issues = gscContractIssues(id, data);
+  if (issues.length) throw new Error(`${id}: 正本の取得条件と違うので書かない — ${issues.join(' / ')}`);
   const date = jstDayOfStamp(stamp);
   const file = datasetPath(`${k.source}.reports`, { date });
   const abs = join(root, file);
   const day = readDay(root, abs) ?? { schemaVersion: 1, source: k.source, date, reports: {} };
   const section = k.section + (data?.meta?.windowKind === 'month' && id === 'ga4.cta-clicks-by-label' ? MONTH_SUFFIX : '');
-  day.reports[section] = { stamp: stamp.replace(/Z$/, ''), ...data };
+  const next = { stamp: stamp.replace(/Z$/, ''), ...data };
+  const block = replaceBlock(id, day.reports[section], next, { allow });
+  if (block) throw new Error(`${id}: ${file} の枠 ${section} を置き換えない — ${block}`);
+  day.reports[section] = next;
   day.reports = Object.fromEntries(Object.entries(day.reports).sort(([a], [b]) => a.localeCompare(b)));
   // 明細が Git の 4 MiB 上限を超えるため、行数を絞らず字下げを省く。
   // GA4 はさらに列名を 1 回だけ書く形に詰める（読むときに戻す・DN-0749）。
@@ -82,8 +88,13 @@ export function writeReport(root, id, data, { stamp = nowStamp() } = {}) {
  * その種類のレポートを新しい順に返す。{ id, file, ref, stamp, data }（data は書いたときの { meta, rows, ... }）
  * windowKind を渡すと meta.windowKind が一致するものだけ（by-label は同じ日に 28 日窓と暦月の 2 枠があり、
  * 暦月の方が後に書かれる＝新しい順の先頭が暦月になる。28 日窓の配置別と並べる読み手は 'days' を指定する）
+ * GSC の枠のうち正本の取得条件と違うもの（過去の上書きの跡）は返さない。includeScoped: true で含める
+ * （除いたことを知らせるのは excludedReports。最新が除かれると 1 つ前の取得日が先頭になる）
+ * @param {string} root
+ * @param {string} id
+ * @param {{ windowKind?: string, includeScoped?: boolean }} [opts]
  */
-export function listReports(root, id, { windowKind } = {}) {
+export function listReports(root, id, { windowKind, includeScoped = false } = {}) {
   const k = kindOf(id);
   const out = [];
   for (const file of datasetFiles(root, `${k.source}.reports`)) {
@@ -97,6 +108,7 @@ export function listReports(root, id, { windowKind } = {}) {
       if (section !== k.section && section !== k.section + MONTH_SUFFIX) continue;
       const { stamp, ...data } = report;
       if (windowKind && (data?.meta?.windowKind ?? 'days') !== windowKind) continue;
+      if (!includeScoped && gscContractIssues(id, data).length) continue;
       out.push({ id, file, ref: `${file}#${section}`, stamp, data });
     }
   }
@@ -105,6 +117,18 @@ export function listReports(root, id, { windowKind } = {}) {
 
 /** その種類の最新のレポート（無ければ null） */
 export const latestReport = (root, id, opts) => listReports(root, id, opts)[0] ?? null;
+
+/** 正本の条件と違うので listReports が返さなかった枠（新しい順）。{ ref, stamp, issues } */
+export const excludedReports = (root, id) =>
+  listReports(root, id, { includeScoped: true })
+    .map((r) => ({ ref: r.ref, stamp: r.stamp, issues: gscContractIssues(id, r.data) }))
+    .filter((r) => r.issues.length);
+
+/** CI の書き戻し用: 同じ日のファイルの中身（文字列）を枠ごとに合わせる。{ text, kept } */
+export function mergeReportTexts(source, baseText, incomingText) {
+  const merged = mergeReportDays((section) => reportIdOf(source, section.replace(MONTH_SUFFIX, '')), unpackReports(JSON.parse(baseText)), unpackReports(JSON.parse(incomingText)));
+  return { text: `${JSON.stringify(source === 'ga4' ? packReports(merged.day) : merged.day)}\n`, kept: merged.kept };
+}
 
 const LEGACY_RE = /^data\/metrics\/(ga4|gsc)\/((?:ga4|gsc)-[A-Za-z-]+|bot-audit)-(\d{4}-\d{2}-\d{2}T\d{2}-\d{2}-\d{2})Z?\.json$/; // path-literal-ok: 移す前の名前を読み替える
 
