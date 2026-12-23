@@ -3505,6 +3505,270 @@
           ]
         }
       }
+    },
+    "pipe-work-1-notes": {
+      "qualification": "pipe-work-1",
+      "material": "notes",
+      "source": [
+        "pipe-work-setsubi-zenpan-30",
+        "pipe-work-1-kotei-3",
+        "pipe-work-anzen-anaume-40"
+      ],
+      "evidence": [
+        "config/products.json#pipe-work-setsubi-zenpan-30",
+        "config/products.json#pipe-work-1-kotei-3",
+        "config/products.json#pipe-work-anzen-anaume-40"
+      ],
+      "body": {
+        "format": {
+          "width": 1120,
+          "height": 560
+        },
+        "copy": {
+          "qualification": "管工事",
+          "title": "演習教材"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #1d6a7a、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/pipe-work/_shared/img/cta-notes-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/pipe-work/_shared/img/cta-notes-body-v1.webp?v=2fd26ff7746a",
+          "sha256": "2fd26ff7746acacc2d38acae3f65bc55b221cf324f45d3cadbfb3557a4cabb3c",
+          "bytes": 49670,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-23",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            815,
+            100,
+            200,
+            54
+          ]
+        }
+      }
+    },
+    "pipe-work-2-notes": {
+      "qualification": "pipe-work-2",
+      "material": "notes",
+      "source": [
+        "pipe-work-2-kotei-tanbun"
+      ],
+      "evidence": [
+        "config/products.json#pipe-work-2-kotei-tanbun"
+      ],
+      "body": {
+        "format": {
+          "width": 1120,
+          "height": 560
+        },
+        "copy": {
+          "qualification": "2級管工事",
+          "title": "演習教材"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #1d6a7a、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/pipe-work/_shared/img/cta-2-notes-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/pipe-work/_shared/img/cta-2-notes-body-v1.webp?v=57bd0f973528",
+          "sha256": "57bd0f973528853aa580ae8a044f1e2705ac476aee1421fdb96e80507559e80b",
+          "bytes": 53946,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-23",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            815,
+            100,
+            200,
+            54
+          ]
+        }
+      }
+    },
+    "pipe-work-1-pack": {
+      "qualification": "pipe-work-1",
+      "material": "pack",
+      "source": [
+        "pipe-work-1-enshu-pack"
+      ],
+      "evidence": [
+        "config/products.json#pipe-work-1-enshu-pack"
+      ],
+      "body": {
+        "format": {
+          "width": 1120,
+          "height": 560
+        },
+        "copy": {
+          "qualification": "1級管工事",
+          "title": "演習セット"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #1d6a7a、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/pipe-work/_shared/img/cta-1-pack-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/pipe-work/_shared/img/cta-1-pack-body-v1.webp?v=7a92d51afa4e",
+          "sha256": "7a92d51afa4eff56f3c28330048278a5d205ecb15df2378e0c148da1ab208b72",
+          "bytes": 51732,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-23",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            815,
+            100,
+            200,
+            54
+          ]
+        }
+      }
+    },
+    "pipe-work-2-pack": {
+      "qualification": "pipe-work-2",
+      "material": "pack",
+      "source": [
+        "pipe-work-2-enshu-pack"
+      ],
+      "evidence": [
+        "config/products.json#pipe-work-2-enshu-pack"
+      ],
+      "body": {
+        "format": {
+          "width": 1120,
+          "height": 560
+        },
+        "copy": {
+          "qualification": "2級管工事",
+          "title": "演習セット"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #1d6a7a、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/pipe-work/_shared/img/cta-2-pack-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/pipe-work/_shared/img/cta-2-pack-body-v1.webp?v=90e9c3109e7d",
+          "sha256": "90e9c3109e7dac7634babad587effd600fbc9740324c23f216c35d98d855c3ef",
+          "bytes": 52462,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-23",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            815,
+            100,
+            200,
+            54
+          ]
+        }
+      }
+    },
+    "administrative-scrivener-written": {
+      "qualification": "administrative-scrivener",
+      "material": "written",
+      "source": [
+        "gyosei-kijutsu-12"
+      ],
+      "evidence": [
+        "config/products.json#gyosei-kijutsu-12"
+      ],
+      "body": {
+        "format": {
+          "width": 1120,
+          "height": 560
+        },
+        "copy": {
+          "qualification": "行政書士",
+          "title": "記述式対策"
+        },
+        "references": [
+          {
+            "path": "content/sns/_assets/character/_source/material-front.png",
+            "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+          },
+          {
+            "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+            "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+          }
+        ],
+        "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #8a5a2b、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+        "original": {
+          "filename": "material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        "output": {
+          "path": "content/site/administrative-scrivener/_shared/img/cta-written-body-v1.webp",
+          "url": "https://storage.doboku-note.com/posts/administrative-scrivener/_shared/img/cta-written-body-v1.webp?v=41324455a971",
+          "sha256": "41324455a9717ad385ecb243f3d3351d253745896160572809f0e818e05dd16a",
+          "bytes": 49934,
+          "quality": 85
+        },
+        "review": {
+          "date": "2026-12-23",
+          "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+          "helmetBox": [
+            815,
+            100,
+            200,
+            54
+          ]
+        }
+      }
     }
   },
   "tiles": {
@@ -4340,6 +4604,48 @@
         "url": "https://storage.doboku-note.com/posts/administrative-scrivener/_shared/img/cta-tile-v2.webp?v=1ab4e6b4bf70",
         "sha256": "1ab4e6b4bf70e611a1eaba5ef6fefe4e24060d8698e75235a625ec0822c6a3dc",
         "bytes": 60418,
+        "quality": 85
+      },
+      "review": {
+        "date": "2026-12-20",
+        "result": "資格名・教材名と先生の顔、ヘルメットの doboku-note を照合。",
+        "helmetBox": [
+          535,
+          125,
+          259,
+          70
+        ]
+      }
+    },
+    "pipe-work-2": {
+      "format": {
+        "width": 864,
+        "height": 720
+      },
+      "copy": {
+        "qualification": "管工事",
+        "title": "学習教材"
+      },
+      "references": [
+        {
+          "path": "content/sns/_assets/character/_source/material-front.png",
+          "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+        },
+        {
+          "path": "content/site/civil-construction-1/_shared/img/cta-tile-tile-v2.webp",
+          "sha256": "7e3a320c040d9549f0eb8c8db29b80ce104b623891ada2bf34562b7c9465e34d"
+        }
+      ],
+      "prompt": "教材案内の共通版。先生は material-front の紺色の doboku-note 入り胸像。資格色 #1d6a7a、黄の資格名と白の教材名を Noto Sans JP 900 で組む。画像内ボタンは省く。",
+      "original": {
+        "filename": "material-front.png",
+        "sha256": "6b1369b55889587a87b23e2df60ed7d045b12b86e3d25a11771b5016db51d4d8"
+      },
+      "output": {
+        "path": "content/site/pipe-work/_shared/img/cta-tile-tile-v2.webp",
+        "url": "https://storage.doboku-note.com/posts/pipe-work/_shared/img/cta-tile-tile-v2.webp?v=223a70d56558",
+        "sha256": "223a70d56558be39306a335e0a3bafd296a9936fd53c00cfcbe963a35a973c77",
+        "bytes": 61516,
         "quality": 85
       },
       "review": {

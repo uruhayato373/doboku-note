@@ -8,9 +8,9 @@ const MATERIAL_RULES = [
   ['oral', /oral/],
   ['reading', /reading-guide$/],
   ['pdf', /takuitsu.*pdf$|^(assistant-surveyor|surveyor-gozen|it-passport|fe|ap|gyosei)-pdf$/],
-  ['notes', /anki-note$|ichiji-ronten$|r8-bunseki$|^surveyor-keisan-20$|^pavement-[12]-sentaku-hinshutsu$|^assistant-surveyor-tekeisan-48$|^pavement-2-sentaku-anaume-80$|^fe-kamoku-b-note$|^ap-gogo-note$/],
+  ['notes', /anki-note$|ichiji-ronten$|r8-bunseki$|^surveyor-keisan-20$|^pavement-[12]-sentaku-hinshutsu$|^assistant-surveyor-tekeisan-48$|^pavement-2-sentaku-anaume-80$|^pipe-work-setsubi-zenpan-30$|^pipe-work-1-kotei-3$|^pipe-work-2-kotei-tanbun$|^pipe-work-anzen-anaume-40$|^civil-2-ichiji-tokinaoshi-48$|^fe-kamoku-b-note$|^ap-gogo-note$/],
   ['practice', /mock3-pdf$|mix-.*practice$|r8-mc-(40|50)$|takuitsu-yosou-50$|^r8-essay-forecast$/],
-  ['written', /^essay-.*-magazine$|-r\d{2}-set$|experience-essay$|pastexam-essay$|combo-essay$|keiken-|koji-bank$|small-infra-|gakka-kijutsu$|essay-reiwa-pack$|essay-mokuji$|^cd-(essay-magazine|structure-case-bank|road-bridge-pack|water-underground-pack|building-facility-pack|problem-[ab]-pack)$|^pe-(construction|water)-.*-magazine$|^rccm-mondai[13]-|^setsumon3-|^tradeoff-|^surveyor-gogo-bunya-magazine$|^surveyor-gogo-tanbun-20$|^pavement-2-keiken$|^pipe-work-sekou-kijutsu-bank$|^pipe-work-1-r8-yosou$/],
+  ['written', /^essay-.*-magazine$|-r\d{2}-set$|experience-essay$|pastexam-essay$|combo-essay$|keiken-|koji-bank$|small-infra-|gakka-kijutsu$|essay-reiwa-pack$|essay-mokuji$|^cd-(essay-magazine|structure-case-bank|road-bridge-pack|water-underground-pack|building-facility-pack|problem-[ab]-pack)$|^pe-(construction|water)-.*-magazine$|^rccm-mondai[13]-|^setsumon3-|^tradeoff-|^surveyor-gogo-bunya-magazine$|^surveyor-gogo-tanbun-20$|^pavement-2-keiken$|^pipe-work-sekou-kijutsu-bank$|^pipe-work-1-r8-yosou$|^pipe-work-1-suikou-12$|^gyosei-kijutsu-12$/],
   ['pack', /pack$/],
 ] as const;
 

@@ -1181,8 +1181,13 @@ function resolvePlacementRaw(
   }
 
   // 行政書士（2026-12-12 に過去問PDF を公開）: 過去問とガイドの全ページで過去問PDF を top に出す。
+  // 記述式を含む年度ページは、解き終えたあとの記事末に記述式の演習を出す。
   if (slug.startsWith('administrative-scrivener-')) {
-    return { top: slot('gyosei-pdf', slug, 'top'), inline: [] };
+    return {
+      top: slot('gyosei-pdf', slug, 'top'),
+      ...(slug.endsWith('-tashi-kijutsu') ? { end: slot('gyosei-kijutsu-12', slug, 'end') } : {}),
+      inline: [],
+    };
   }
 
   // 舗装の年度別一般試験（1級・2級の r04〜r08）: 解説は無料で読めるので、同じ級の応用試験の選択問題教材を top に1つだけ置く。

@@ -76,31 +76,31 @@ try {
   if (!COMMIT) { console.log('PROBE のみ（--commit で作成）'); await ctx.close(); process.exit(0); }
 
   // --- 作成（note掲載文.txt 駆動）---
-  await page.locator('input[type=text]').first().fill(meta.title); await sleep(400);
-  // 説明欄の placeholder は種別で異なる（有料=「…まとめ…」/ 無料=「例: ステキなクリエイター…」）。
-  // 無料フォームには textarea が1つしかないので first() で拾う（2026-08-06 実測）。
-  const descSel = FREE ? 'textarea' : 'textarea[placeholder*="まとめ"]';
-  await page.locator(descSel).first().fill(meta.description); await sleep(400);
+  // 欄はラベルで探す。2026-12-23 に note が入力例（placeholder）を外し、カテゴリを select からチェックボックスへ変えた。
+  const field = (label) => page.getByLabel(label).first();
+  const category = page.getByRole('checkbox', { name: 'キャリア', exact: true }).first();
+  const publicSwitch = page.getByRole('switch', { name: '公開' }).first();
+  await field('マガジンタイトル').fill(meta.title); await sleep(400);
+  await field('マガジンの説明').fill(meta.description); await sleep(400);
   if (!FREE) {
-    await page.locator('input[type=number]').first().fill(String(price)); await sleep(400);
-    const appeal = page.locator('textarea[placeholder*="購読"]');
-    if (await appeal.count()) { await appeal.first().fill(meta.appealPoint); await sleep(400); }
-    const sel = page.locator('select');
-    if (await sel.count()) { await sel.first().selectOption({ label: 'キャリア' }).catch(async () => { await sel.first().selectOption({ index: 1 }); }); await sleep(400); }
+    await field('販売価格').fill(String(price)); await sleep(400);
+    await field('マガジンのアピールポイント').fill(meta.appealPoint); await sleep(400);
+    await category.setChecked(true, { force: true }); await sleep(400);
   }
   // 読み戻し検証
-  const filled = await page.evaluate((sel) => ({
-    title: document.querySelector('input[type=text]')?.value || '',
-    price: document.querySelector('input[type=number]')?.value || '',
-    descLen: (document.querySelector(sel)?.value || '').length,
-    appealLen: (document.querySelector('textarea[placeholder*="購読"]')?.value || '').length,
-    category: (() => { const s = document.querySelector('select'); return s ? s.options[s.selectedIndex]?.text : ''; })(),
-  }), descSel);
+  const filled = {
+    title: await field('マガジンタイトル').inputValue(),
+    price: FREE ? '' : await field('販売価格').inputValue(),
+    descLen: (await field('マガジンの説明').inputValue()).length,
+    appealLen: FREE ? 0 : (await field('マガジンのアピールポイント').inputValue()).length,
+    category: FREE ? null : await category.isChecked(),
+    public: (await publicSwitch.count()) ? await publicSwitch.isChecked() : null,
+  };
   console.log('[filled]', JSON.stringify(filled));
   await page.screenshot({ path: join(ROOT, '.tmp/mag-create-filled.png') });
   // 読み戻しゲート: タイトルは必須一致。価格は有料のときだけ見る（無料は入力欄が無い）。
   // 説明が空のまま作ると必須未充足で作成が通らないので、ここで一緒に見る。
-  if (filled.title !== meta.title || (!FREE && filled.price !== String(price)) || !filled.descLen) {
+  if (filled.title !== meta.title || (!FREE && filled.price !== String(price)) || !filled.descLen || (!FREE && !filled.category) || filled.public === false) {
     console.log('ABORT: 読み戻し不一致→作成中止'); await ctx.close(); process.exit(3);
   }
   // 作成（リダイレクト遅延に強い polling で key 取得）

@@ -91,7 +91,8 @@ test('全ページ × 全時点: 出題予想は試験当日までの概要だ�
         assert.deepEqual([s.top, s.mid, s.sidebar, s.end], [undefined, undefined, undefined, BANK], where);
         assert.match(s.scopeNotice, /第一次検定を復習.*次の段階/, where);
       }
-      if (d === doc('guide-kotei-hyo')) assert.deepEqual([s.top, s.end], [undefined, BANK], where);
+      // 工程表は級別の演習2本とバンクを本文の後半に手で置く（手置きがあると自動の記事末は出ない）
+      if (d === doc('guide-kotei-hyo')) assert.deepEqual([s.top, s.end, s.cards], [undefined, undefined, ['pipe-work-1-kotei-3', 'pipe-work-2-kotei-tanbun', BANK]], where);
       checked += 1;
     }
   }
@@ -100,7 +101,7 @@ test('全ページ × 全時点: 出題予想は試験当日までの概要だ�
 
 test('2級のページと、級を分けない面（資格トップ・台帳・/links の先頭）に 1級限定の商品を出さない', () => {
   const only1 = Object.values(NOTE_MAGAZINES).filter((m) => m.qualification === 'pipe-work' && /^1級/.test(m.title) && !m.title.includes('2級')).map((m) => m.id);
-  assert.deepEqual(only1, [YOSOU]);
+  assert.deepEqual(only1.sort(), ['pipe-work-1-enshu-pack', 'pipe-work-1-kotei-3', YOSOU, 'pipe-work-1-suikou-12']);
   const second = docs.filter((d) => d.meta.slug.includes('2kyu'));
   assert.ok(second.length >= 8, `2級のページ ${second.length} 本`);
   for (const t of TIMES) {
