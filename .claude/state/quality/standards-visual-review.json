@@ -96,6 +96,14 @@
       "chapters": 30,
       "pass": 18,
       "fail": 12
+    },
+    {
+      "runId": "20261223T222333Z",
+      "at": "2026-12-23T22:28:24.252Z",
+      "base": "https://doboku-note.com",
+      "chapters": 12,
+      "pass": 11,
+      "fail": 1
     }
   ],
   "chapters": {
@@ -878,57 +886,57 @@
     },
     "mlit/sekou-kanri-kijun/2-1": {
       "outputSha256": "895cd57be875955b82db4de366e7b67151f7a170dd0fa9eed65338b0d85d2ad5",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/2-1"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/2-1"
       ],
       "findings": [
-        {
-          "severity": "major",
-          "type": "figure",
-          "detail": "測定箇所の図がすべて画面に無い。原本 p21〜p27 の法長ℓ・幅w・厚さt の断面図や面管理の計測点・計測密度の図などが欠けている（table-01.png、table-02.png、table-03.png、table-04.png、table-05.png、table-06.png、table-07.png、table-08.png、table-09.png、table-10.png の表の周辺と page-01〜04。4 組立ての配筋・かぶりの図も無い）。",
-          "shot": "table-01.png",
-          "sourcePage": 21
-        }
-      ],
-      "deterministic": [],
-      "ticket": "DN-1521"
-    },
-    "mlit/sekou-kanri-kijun/3-1": {
-      "outputSha256": "a77e4037c891a51acf1c99dd612fac27991b4862719ad71c973a039424079a4f",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
-      "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/3-1"
-      ],
-      "findings": [
-        {
-          "severity": "major",
-          "type": "figure",
-          "detail": "原本の「測定箇所」欄の図が画面に一つも無い。矢板の変位、小型標識（p31）、防止柵・ガードレール（p32）、ガードケーブル・視線誘導標（p33）、桁の断面図・側面図・平面図（p34）、ポストテンション桁（p35）、PCホロースラブ（p36）など。table-01,03,04,06,09,10,13,15 に対応し、w・h・H・δ などの寸法記号がどこを指すか読めない。",
-          "shot": "table-01.png",
-          "sourcePage": 31
-        },
-        {
-          "severity": "major",
-          "type": "missing",
-          "detail": "伸縮装置工（ゴムジョイント p39、鋼製フィンガージョイント p40）の「測定箇所」欄にある図と説明文（据付け高さ・仕上げ高さの定義、咬み合い部の高低差の取り方など）が画面に無い。",
-          "shot": "page-03.png",
-          "sourcePage": 39
-        },
         {
           "severity": "minor",
           "type": "layout",
-          "detail": "摘要欄の長い注（非破壊試験の適用）が「15 PCホロースラブ製作工」の見出しの括弧内に入り、見出しが数行の長文になる。",
-          "shot": "table-15.png",
-          "sourcePage": 36
+          "detail": "組立ての計算式 d＝D÷(n－1) が、原本では測定基準の冒頭にあるが、画面では測定箇所の図の後ろに置かれている。※かぶりの注も図の中と図の下の2回出る。",
+          "shot": "page-08.png",
+          "sourcePage": 30
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "組立ての測定基準の記号定義と注1）〜注3）が1段落に詰まっている。",
+          "shot": "page-08.png",
+          "sourcePage": 30
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
+    },
+    "mlit/sekou-kanri-kijun/3-1": {
+      "outputSha256": "a77e4037c891a51acf1c99dd612fac27991b4862719ad71c973a039424079a4f",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
+      "urls": [
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-1"
+      ],
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "table",
+          "detail": "羽口工（じゃかご）の2行目が「ℓ≧3m」だけで、原本の結合見出し「法長ℓ」が付いていない。",
+          "shot": "page-07.png",
+          "sourcePage": 42
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "伸縮装置工（ゴムジョイント）の図中の文字が、図の下に本文としてもう一度並ぶ。",
+          "shot": "page-05.png",
+          "sourcePage": 40
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/3-2": {
       "outputSha256": "df95e3e01230d66b23854112558937df7956fe50ece2a7437184a696ed8bc075",
@@ -952,87 +960,86 @@
     },
     "mlit/sekou-kanri-kijun/3-3": {
       "outputSha256": "ff882cbd947e85c76eab9ccd9bb22b9472ec70c9c7153b636b55cfde0b1bcd74",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/3-3"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-3"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "missing",
-          "detail": "原本の「測定箇所」欄の注記（中規模以上・小規模工事の定義＝施工面積10,000㎡以上または混合物3,000t以上など、厚さの10個に9個以上と平均値の判定、コアー採取について、維持工事は平坦性を省略可）が画面のどこにも無い。table-03〜22 と page-01〜04 の範囲に共通で、中規模以上・小規模以下の区分が定義できない。",
-          "shot": "table-03.png",
-          "sourcePage": 52
+          "severity": "minor",
+          "type": "text",
+          "detail": "平坦性の規格値が1行につながり「2.4㎜以下直読式(足付き)」と区切りなく読める（table-49.pngも同じ）。原本は改行がある。",
+          "shot": "table-23.png",
+          "sourcePage": 62
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/3-4": {
       "outputSha256": "e1f1d36ada36dd53fb22daf9bd047b9751ff7c619e062765237f377ce7ac896e",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/3-4"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-4"
       ],
       "findings": [
         {
-          "severity": "major",
+          "severity": "minor",
           "type": "table",
-          "detail": "10-1 透水性舗装工（路盤工）の厚さで、中規模以上の「個々の測定値」欄が値でなく条件「t<15cm」「t≧15cm」になり、値 -30・-45 は小規模以下の表に条件なしの「厚さ」2行として出る。原本は t<15cm が -30（平均 -10）、t≧15cm が -45（平均 -15）。",
-          "shot": "page-04.png",
-          "sourcePage": 84
+          "detail": "規格値の列が「10個の測定値の平均」「個々の測定値」の順で、原本と左右が逆（table の各撮影で同じ。見出しと値の対応は正しい）。",
+          "shot": "table-01.png",
+          "sourcePage": 73
         },
         {
-          "severity": "major",
-          "type": "table",
-          "detail": "10-2 透水性舗装工（路盤工・面管理）で、中規模以上の「個々の測定値」欄が「t<15cm」「t≧15cm」だけになり、+90 -70 と ±90 は小規模以下の表に条件なしで出る。どの厚さの値か読めない。",
-          "shot": "page-04.png",
+          "severity": "minor",
+          "type": "text",
+          "detail": "10-2・10-4 の注「※歩道舗装に適用する。」が測定基準の項目5の文末に続けて表示される（原本は独立した行）。",
+          "shot": "page-06.png",
           "sourcePage": 85
         },
         {
-          "severity": "major",
-          "type": "missing",
-          "detail": "原本の「測定箇所」欄の注記（工事規模の考え方＝中規模以上・小規模工事の定義、コアー採取について、維持工事は平坦性を省略可）が画面のどこにも無い。table-01〜21 と page-01〜04 の範囲に共通。",
-          "shot": "table-01.png",
-          "sourcePage": 73
+          "severity": "minor",
+          "type": "layout",
+          "detail": "一部の小見出しが「測　定　基　準」と字間の空いた表記になり、他の「測定基準」と不揃い。",
+          "shot": "page-02.png",
+          "sourcePage": 75
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/3-5": {
       "outputSha256": "89e351e49c90438dbcd51d3a84e687f66a2ddd0418d7602b63556ef5488374c8",
       "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/3-5"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-5"
       ],
       "findings": [
         {
           "severity": "major",
-          "type": "missing",
-          "detail": "原本の「測定箇所」欄の注記（工事規模の考え方＝中規模・小規模の定義、厚さは10個に9個以上かつ平均値X10を満足すること、コアー採取について、維持工事は平坦性を省略可）が画面のどこにも無い。table-01,04,07,10,13,17,20,23,26,29 と page-01〜04 の範囲に共通で、中規模以上・小規模以下の区分の定義が読めない。",
-          "shot": "table-01.png",
-          "sourcePage": 94
-        },
-        {
-          "severity": "major",
-          "type": "figure",
-          "detail": "路面切削工（15-1・15-2）の「測定箇所」欄にある断面図（CL、切削厚さt、現舗装幅w）が画面に無い。",
-          "shot": "page-04.png",
-          "sourcePage": 120
+          "type": "table",
+          "detail": "13-3・13-4・13-5 の測定基準が「〔1〕厚さ：幅は延長80m毎に…厚さは…コアー採取」「〔2〕幅：「3次元計測技術…」」と項目に振り分けられている（page-06・page-07、table-54 の番号）。原本 p114-116 は厚さと幅にまたがる1つの欄で、幅の測定頻度が厚さの下に入り、3次元計測の規定が幅だけのものと読める。",
+          "shot": "page-07.png",
+          "sourcePage": 116
         },
         {
           "severity": "minor",
-          "type": "table",
-          "detail": "12-4（粒度調整路盤工・面管理）の表で「厚さあるいは標高較差 -8 / -55」が同じ内容で2行出る（小規模以下の -66 の表も2行）。原本は1行。",
-          "shot": "table-07.png",
-          "sourcePage": 97
+          "type": "text",
+          "detail": "複数の測定項目にまたがる原本の測定基準が項目ごとに同じ長文で繰り返される（12-9・12-19 の〔1〕厚さと〔2〕幅、12-10・12-20 の〔1〕厚さと〔2〕平坦性）。番号付きの本文も1段落に詰まり読みにくい。",
+          "shot": "page-05.png",
+          "sourcePage": 103
+        },
+        {
+          "severity": "minor",
+          "type": "layout",
+          "detail": "一部の小見出しが「測　定　基　準」と字間の空いた表記になり不揃い。",
+          "shot": "page-04.png"
         }
       ],
       "deterministic": [],
@@ -1073,64 +1080,57 @@
     },
     "mlit/sekou-kanri-kijun/3-7": {
       "outputSha256": "99648be9a7fcc7b81aff58badc174f57c5910b92109d410ffac596ecf51f2862",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/3-7"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-7"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "測定箇所の図がすべて画面に無い。原本 p132（大型ゴム支承の w/L/t/D）、p133（刃口の h）、p135・p136（桁の L/B/h/δ）、p139（δ1/δ2）、p140（b/h/δ）、p143（架設工）などの図が欠け、寸法記号がどこを指すか読めない（table-01,02,04,05,07,08,11,13,14 の表の周辺と page-01〜04）。",
-          "shot": "table-01.png",
-          "sourcePage": 132
-        },
-        {
-          "severity": "major",
-          "type": "figure",
-          "detail": "3-3 鋼製堰堤の「次頁に続く」側は原本では W/H/L/ℓ/w を示す図6点だけだが、画面は見出し「測定項目」と空の行1つの表になり、図が全部無い。",
-          "shot": "table-10.png",
-          "sourcePage": 138
-        },
-        {
           "severity": "minor",
           "type": "table",
-          "detail": "架設工（鋼橋）の2つ目の表は、行が「〔8〕」だけで値が空になっており、原本の注「※は仮組立検査を実施しない工事に適用」が測定項目1件のように見える（注の文自体は表示される）。",
-          "shot": "page-04.png",
-          "sourcePage": 143
+          "detail": "「中心距離」の小見出し「ボスの突起を基準とした孔の位置ずれ」が規格値の列に入り、同じ行が2回出る。原本では測定項目と規格値の2列にまたがる見出し。行順と数値は合っている。",
+          "shot": "table-01.png",
+          "sourcePage": 131
         },
         {
           "severity": "minor",
           "type": "other",
-          "detail": "名称の無い見出し「1-1」「3-3」や「（次頁に続く）」の文言が本文に残っている。",
-          "shot": "table-02.png",
+          "detail": "鋳造費(金属支承工)の続きの表の見出しが「1-1」だけで、工種名と摘要番号が無い。",
+          "shot": "page-01.png",
           "sourcePage": 132
+        },
+        {
+          "severity": "minor",
+          "type": "other",
+          "detail": "章題は3-2-12・3-2-13だが、末尾に「14 法面工共通」の2-1 植生工(3-2-14-2)が自身の見出し付きで載る(原本ページ区切りによる)。",
+          "shot": "page-08.png",
+          "sourcePage": 144
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/3-8": {
       "outputSha256": "64e230118d077a543d8f92ba5992291f2a8325588051860cfd82b32d19a31cfb",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/3-8"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-8"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "測定箇所の図がすべて画面に無い。原本 p146（吹付工の法長ℓの取り方3図）、p147（法枠の a/w/h）、p148（アンカー工の d/θ/ℓ と d=√(x²+y²) の式、場所打擁壁の w1/w2/h/t）、p149（補強土壁の鉛直度△）、p150（井桁ブロックの L1/L2/t1〜t3）が欠け、寸法記号や配置誤差 d の定義が読めない（table-02〜09 と page-01〜04）。",
-          "shot": "table-02.png",
-          "sourcePage": 146
+          "severity": "minor",
+          "type": "other",
+          "detail": "章は植生工2-2から始まり、同じ3-2-14-2の2-1 植生工(原本p144)は前章3-7の末尾にある。",
+          "shot": "page-01.png",
+          "sourcePage": 145
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/4-1": {
       "outputSha256": "89cb73bb7889117ae72bc0b37d4e0376da06670afdeff468c10595960be33652",
@@ -1241,37 +1241,23 @@
     },
     "mlit/sekou-kanri-kijun/8-1": {
       "outputSha256": "805b5c4c083745b980a608e7ef0a4bed18cf2ca48d8e543224845de371c8b1a3",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/8-1"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/8-1"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "missing",
-          "detail": "table-06・07 と page-03.png の歩道路盤工（10-2-4）で、原本 p165 の「測定箇所」欄にある文章「工事規模の考え方」（中規模・小規模の定義、厚さは10個に9個以上かつ平均値X10を満足、10個未満は平均値を適用しない）と「コアー採取について」が画面に無い。表は「中規模以上」「小規模以下」に分けて出ているのに区分の定義が読めない（章の Markdown にはあるが grouped の表示に無い）",
-          "shot": "page-03.png",
-          "sourcePage": 165
-        },
-        {
-          "severity": "minor",
-          "type": "figure",
-          "detail": "table-01〜05: 原本の「測定箇所」欄の標準図が画面に無い（表示側の意図した省略）",
-          "shot": "table-01.png",
-          "sourcePage": 163
-        },
-        {
           "severity": "minor",
           "type": "table",
-          "detail": "table-02・03 の基礎の「高さ h」〔4〕に上位項目「基礎」が付かず、柵の「高さ h」〔1〕と同名になる（測定基準の「基礎1基毎」で区別はできる）。table-03 の「埋込みℓ」に「アンカー長」、table-05 の「ずれ a」以降に「支柱」が付かない",
-          "shot": "table-02.png",
-          "sourcePage": 163
+          "detail": "原本の縦の区分「基礎」「アンカー長」「支柱」が先頭行にしか付かず、区分の範囲が分かりにくく「高さh」が2行出る(table-03・table-05の基礎、table-05のアンカー長、table-09の支柱)。測定基準と数値は合っている。",
+          "shot": "table-05.png",
+          "sourcePage": 184
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/8-2": {
       "outputSha256": "9916b0dcf185d2d133a5a602ca72905769ba17c3c7569762f805054f125346b3",
@@ -1316,111 +1302,97 @@
     },
     "mlit/sekou-kanri-kijun/8-3": {
       "outputSha256": "c97b8a9ce9272670d77e2430ec42136110b3cb9584aba6d221ad0c5a3be51adf",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/8-3"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/8-3"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "原本の「測定箇所」欄の図がすべて画面に無い（p200 地覆工・橋梁用防護柵工/高欄工、p201 プレビーム桁製作工・吹付工の(1)-(7)の図。該当は page-02〜page-04）。w1・w2・h1・h2・w3 の寸法記号や「図に示す(1)～(7)」の位置が画面だけでは分からない。",
-          "shot": "page-03.png",
-          "sourcePage": 180
-        },
-        {
           "severity": "minor",
-          "type": "text",
-          "detail": "プレビーム桁の高さhの規格値が、原本の上下2段（10／−5）から「10 −5」と横に連結されている。",
-          "shot": "page-04.png",
+          "type": "other",
+          "detail": "章題は10-4・10-5だが、末尾に10-6トンネル（NATM）の吹付工（10-6-4-3、原本p201）が入っている。見出しは付いており内容は読める。",
+          "shot": "page-05.png",
           "sourcePage": 201
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/8-4": {
       "outputSha256": "5bdf462a6d2e701f0193461a92312d660c2e768106b3b5038a77135aa52b04ae",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/8-4"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/8-4"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "原本の「測定箇所」欄の図がすべて画面に無い（p203 覆工コンクリート工の測定点(1)-(7)、p204 インバート本体工・坑門本体工、p205 明り巻工の①-⑩・現場打躯体工の寸法図。該当は page-01〜page-03 の各表）。測定基準の本文は「図に示す各点」を参照しているため、画面だけでは測定位置と寸法記号が分からない。",
+          "severity": "minor",
+          "type": "text",
+          "detail": "10-6-5-3 の測定基準が改行・箇条書きを失い1段落になっている（page-02 の 10-6-6-4 も同様）。",
           "shot": "page-01.png",
           "sourcePage": 203
         },
         {
           "severity": "minor",
-          "type": "text",
-          "detail": "覆工コンクリート工の測定基準が、原本では(1)(2)(ｲ)(ﾛ)(ﾊ)と箇条の改行があるのに1段落に連結されている。",
-          "shot": "page-01.png",
-          "sourcePage": 203
+          "type": "other",
+          "detail": "題名がトンネル（10-6）の章の末尾に 11 共同溝の現場打躯体工（10-11-6-2）が入っている（見出しで区別はできる）。",
+          "shot": "page-05.png",
+          "sourcePage": 205
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/8-5": {
       "outputSha256": "b2eb77f4aa5f9718069df6cd0ff6d0ba3fc89630b9ab77606054680ce05deefe",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/8-5"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/8-5"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "原本の「測定箇所」欄の図がすべて画面に無い（p206 カラー継手工・防水工3種、p207 プレキャスト躯体工・管路工・プレキャストボックス工、p208 ハンドホール工。該当は page-01〜page-03）。t・w・L・h や t1～t5 がどの寸法か画面だけでは分からない。",
+          "severity": "minor",
+          "type": "other",
+          "detail": "題名が 10-11〜10-13 の章に現場打躯体工（10-11-6-2）が無く、前の章 8-4（トンネル）側に掲載されている。",
+          "shot": "page-01.png",
+          "sourcePage": 205
+        },
+        {
+          "severity": "minor",
+          "type": "layout",
+          "detail": "小見出しが「測　定　基　準」と字間の空いた表記になっている（他章は「測定基準」）。",
           "shot": "page-01.png",
           "sourcePage": 206
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/8-6": {
       "outputSha256": "0abd51de5e6b155b9886216e1a25509d5acda085f98d6b72b29b42587fe548bc",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-22T08:02:45.876Z",
-      "runId": "20261222T074635Z",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-23T22:28:24.249Z",
+      "runId": "20261223T222333Z",
       "urls": [
-        "http://localhost:3025/standards/mlit/sekou-kanri-kijun/8-6"
+        "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/8-6"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "原本の「測定箇所」欄の図がすべて画面に無い（p209 切削オーバーレイ工2件、p210 路上再生工、p211 桁補強材製作工の I型鋼桁・トラス弦材・直角度δ・曲がりδの図。該当は page-01〜page-03）。",
-          "shot": "page-01.png",
-          "sourcePage": 209
-        },
-        {
-          "severity": "major",
-          "type": "missing",
-          "detail": "原本の測定箇所欄にある注記「維持工事においては、平坦性の項目を省略することが出来る。」（5-1・5-2の2か所）が画面に無い（page-01・page-02の切削オーバーレイ工）。",
-          "shot": "page-01.png",
-          "sourcePage": 209
-        },
-        {
           "severity": "minor",
           "type": "table",
-          "detail": "路上再生工の規格値は原本では個々の測定値と平均の両欄にまたがる結合セルだが、画面は「個々の測定値（X）」の列見出しだけになっている。",
-          "shot": "page-03.png",
+          "detail": "路上再生工の規格値は原本では「個々の測定値」「平均」の2列にまたがる結合セルだが、画面の列見出しは「個々の測定値(X)」になっている。値は合っている。",
+          "shot": "table-09.png",
           "sourcePage": 210
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/9-1": {
       "outputSha256": "241fea5886c39c60708c9ef0b38416a5503ccf74603147f13db189235cfe73b9",
