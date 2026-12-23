@@ -1,7 +1,7 @@
 /**
  * hub 強化対象の特定 + 現状分析
  *
- * GSC page データから hub 候補（pillar / keyword-2026 / exam-index / guide）を抽出し、
+ * GSC page データから hub 候補（pillar / keyword-2026・2027 / exam-index / guide）を抽出し、
  * impressions / position / CTR を比較して強化優先度を出力する。
  *
  * Usage:
@@ -20,7 +20,7 @@ function parseArgs() {
 
 const HUB_PATTERNS = [
   { name: "PE pillar (5管理)", regex: /\/pe-comprehensive-management-(economic|human-resource|information|safety|social-environment)-management-pillar/ },
-  { name: "PE keyword-2026", regex: /\/pe-comprehensive-management-keyword-2026/ },
+  { name: "PE keyword-2026/2027", regex: /\/pe-comprehensive-management-keyword-202[67]/ },
   { name: "PE exam-index", regex: /\/pe-comprehensive-management-exam-index/ },
   { name: "PE management-tradeoffs", regex: /\/pe-comprehensive-management-management-tradeoffs/ },
   { name: "PE 過去問 hub", regex: /\/pe-comprehensive-management-(h|r)\d{2}-(primary|secondary)$/ },

@@ -36,7 +36,7 @@ function loadKeywords() {
     if (!slug.startsWith("pe-comprehensive-management-")) continue;
     if (/-(essay|guide|pillar|exam-index|overview|pattern|index)/.test(slug)) continue;
     if (/^pe-comprehensive-management-r\d/.test(slug)) continue;
-    if (slug === "pe-comprehensive-management-keyword-2026") continue;
+    if (/^pe-comprehensive-management-keyword-20\d{2}$/.test(slug)) continue;
     if (slug === "pe-comprehensive-management-last-minute-2026") continue;
 
     const tags = m.tags || [];

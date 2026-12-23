@@ -42,11 +42,11 @@ function priorityForPattern(pattern, slug) {
   // 戦略資産（保護対象）
   // - pillar / guide / textbook 系: 主要 hub なので impressions=0 でも保持
   // - 主要過去問（最近5年）: 受験期に流入見込みあるので保持
-  // - exam-index, keyword-2026 等の hub
+  // - exam-index, keyword-2026・keyword-2027 等の hub
   if (pattern === "pe-pillar") return { priority: "PROTECT", reason: "ピラーは戦略資産" };
   if (pattern === "civil-guide") return { priority: "PROTECT", reason: "civil guide は試験ガイド hub" };
   if (pattern === "civil-textbook") return { priority: "PROTECT", reason: "civil textbook は教科書本体" };
-  if (slug.includes("exam-index") || slug.includes("keyword-2026") || slug.includes("strategy"))
+  if (slug.includes("exam-index") || slug.includes("keyword-2026") || slug.includes("keyword-2027") || slug.includes("strategy"))
     return { priority: "PROTECT", reason: "サイト hub" };
 
   // 直近過去問は保護
