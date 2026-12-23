@@ -26,7 +26,7 @@ function Card({ item }: { item: Item }) {
         <li>買い足し: {item.skip}</li>
       </ul>
       <a className={LINK} href={note(item.sample.id)} target="_blank" rel={NOTE_LINK_REL}
-        data-cta="note" data-cta-label={item.sample.id} data-cta-placement={PLACEMENT}>{item.sample.label} ↗</a>
+        data-cta="note-article" data-cta-label={item.sample.id} data-cta-placement={PLACEMENT}>{item.sample.label} ↗</a>
     </li>
   );
 }
