@@ -1,5 +1,6 @@
 {
   "bookId": "g-01",
+  "adoptedImage": "content/kindle/books/g-01/pop-image.json",
   "background": "content/kindle/cover-backgrounds/a-03.png",
   "accent": "#2A7050",
   "kicker": "コンクリート診断士",
@@ -15,7 +16,7 @@
   ],
   "subLines": [
     "変状・劣化機構・調査・診断・対策・維持管理",
-    "演習8回 全98問／図版30点"
+    "演習8回 全98問／図版165点"
   ],
   "brand": "doboku-note",
   "pop": {
@@ -28,7 +29,7 @@
       "98問"
     ],
     "redBand": "6分野を体系的に解説",
-    "navyBand": "図版30点収録",
+    "navyBand": "図版165点収録",
     "scene": "ひび割れたコンクリート構造物を点検・調査する現場",
     "reference": "scripts/kindle-dist/c-05.jpg"
   }
