@@ -47,7 +47,7 @@ cover:
 発注者の現場で見てきた視点も交えて解説します。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 答案分量と評価軸の違いを先につかむ
 
@@ -101,7 +101,7 @@ IIIと必須科目Iの最大の違いは論じる土俵です。必須科目Iは
 
 必須科目Iの頻出テーマや出題系統を押さえておくと、IIIとの違いがさらに鮮明になります。
 
-詳しくは [必須科目I 頻出テーマ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-sentaku-kakiwake&utm_content=required-exam-themes) を参照してください。
+詳しくは [必須科目I 頻出テーマ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-sentaku-kakiwake&utm_content=required-exam-themes&utm_term=n601cfce4d651) を参照してください。
 
 ## 書き分けの起点は「設問が測る力」の特定
 
@@ -115,7 +115,7 @@ IIIと必須科目Iの最大の違いは論じる土俵です。必須科目Iは
 
 ここまでで「設問が測る力」を見抜く軸は掴めたはずです。ただ、本番で伝わる答案を書くには、設問を分解して骨子に落とし、規定字数のフル解答まで仕上げる訓練が欠かせません。
 
-まず取り組みやすいのが必須科目Iです。令和3〜7年度の出題と令和8年度の予想問題を題材に、設問分解からフル模範解答までを一気通貫で示した模範解答集があります。
+まず取り組みやすいのが必須科目Iです。令和3〜8年度の出題と令和8年度・令和9年度に向けた予想問題を題材に、設問分解からフル模範解答までを一気通貫で示した模範解答集があります。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

@@ -46,10 +46,10 @@ cover:
 
 本記事では合格答案の骨格を「現状→課題→解決策→効果・リスク」としてテンプレ化し、多面的な観点の出し方、最重要課題の選び方、新たなリスクの書き方を、例とともに具体化します。
 
-なお、設問対応や文章作法そのものは別の[書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-toan-kousei)に譲り、本記事はその実践編として「構成の型」に集中します。
+なお、設問対応や文章作法そのものは別の[書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-toan-kousei&utm_term=nf2bae03c9891)に譲り、本記事はその実践編として「構成の型」に集中します。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 答案の骨格は4ブロックで固定する
 
@@ -92,7 +92,7 @@ cover:
 
 テーマごとの課題の引き出しは、必須科目Iの6系統（防災・国土強靱化／担い手確保・生産性向上／カーボンニュートラル／老朽化・維持管理／国土形成・地域づくり／インフラDX）で整理しておくと再現性が高まります。
 
-系統別の出題傾向は[必須科目Iのテーマ別出題傾向](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-toan-kousei)で確認できます。
+系統別の出題傾向は[必須科目Iのテーマ別出題傾向](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-toan-kousei&utm_term=nf2bae03c9891)で確認できます。
 
 ## 最重要課題は「理由」とセットで選ぶ
 
@@ -125,7 +125,7 @@ cover:
 
 令和8年度のコンピテンシー改訂では、データ活用・ステークホルダーとの合意形成・持続可能な成果・文化的価値の尊重が明文化されており、合意形成や持続可能性に触れる答案がより伝わりやすくなる見込みです。
 
-詳細は[令和8年度コンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-toan-kousei)を参照してください。
+詳細は[令和8年度コンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-toan-kousei&utm_term=nf2bae03c9891)を参照してください。
 
 このテンプレートは「破綻させないための型」です。型に当てはめれば合格答案になるわけではなく、各ブロックに入れる中身（具体的な施策名・地域事情・専門知識）の質が最終的な評価を決めます。
 
@@ -135,9 +135,9 @@ cover:
 
 ここまでで答案の骨格は頭に入ったはずです。次に必要なのは、この型に「実際の出題でどう肉付けするか」という中身です。
 
-過去5年分の必須科目Iの設問を、本記事の「現状→課題→解決策→効果・リスク」の骨格に沿って分解した模範解答集です。設問(1)〜(4)それぞれに何を書くかを示したうえで、フル模範解答まで掲載しています。
+過去6年分（令和3〜8年度）の必須科目Iの設問を、本記事の「現状→課題→解決策→効果・リスク」の骨格に沿って分解した模範解答集です。設問(1)〜(4)それぞれに何を書くかを示したうえで、フル模範解答まで掲載しています。
 
-令和8年度の予想問題も収録しました。
+令和8年度・令和9年度に向けた予想問題も収録しました。
 
 https://note.com/dobokunote/m/m0f3bc3933454
 

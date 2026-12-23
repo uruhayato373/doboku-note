@@ -47,7 +47,7 @@ cover:
 筆者は地方自治体の土木職（発注者）として道路管理者の立場で実務に携わり、建設部門（道路・河川・都市計画）に合格しています。受注者側の受験者が見落としがちな発注者視点を、各テーマで添えていきます。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 道路選択科目の4つのキーワード系統
 
@@ -92,7 +92,7 @@ II-1（専門知識・600字）は個別技術として、II-2（応用能力）
 
 道路分野では、ダブル連結トラック対応、中継輸送拠点、高速道路ネットワークの機能強化が解決策として書けます。担い手不足という必須科目Iのテーマとも直結する、近年の重要キーワードです。
 
-道路選択科目の年度別出題分析は、サイトの解説記事（[道路の出題テーマ分析](https://doboku-note.com/exam/pe-construction/keywords/road-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-road-keyword&utm_content=road-exam-themes)）でも整理しています。
+道路選択科目の年度別出題分析は、サイトの解説記事（[道路の出題テーマ分析](https://doboku-note.com/exam/pe-construction/keywords/road-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-road-keyword&utm_content=road-exam-themes&utm_term=n4bb25dc905b6)）でも整理しています。
 
 ## キーワードを論文へ落とし込む
 
@@ -106,7 +106,7 @@ II-1（専門知識・600字）は個別技術として、II-2（応用能力）
 
 発注者として住民対応・行政調整を担ってきた経験からも、合意形成プロセスを具体的に書けるかが差になります。
 
-記述式の答案構成そのものの作り方は、書き方ガイド（[二次試験 論文の書き方](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-road-keyword&utm_content=pe-secondary-essay-guide)）にまとめています。
+記述式の答案構成そのものの作り方は、書き方ガイド（[二次試験 論文の書き方](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-road-keyword&utm_content=pe-secondary-essay-guide&utm_term=n4bb25dc905b6)）にまとめています。
 
 ## さらに深く学ぶには
 
@@ -120,7 +120,7 @@ https://note.com/dobokunote/m/mebca45bcc745
 
 https://note.com/dobokunote/m/m9e825cfd8348
 
-あわせて、道路の論点と地続きの必須科目Iも押さえておきたいところです。過去5年分と令和8年度の予想問題を収録しました。
+あわせて、道路の論点と地続きの必須科目Iも押さえておきたいところです。過去6年分（令和3〜8年度）と令和8年度・令和9年度に向けた予想問題を収録しました。
 
 「インフラ老朽化」「担い手不足」など、道路選択科目から横展開できるテーマを必須Iの水準で押さえられます。
 

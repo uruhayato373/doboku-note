@@ -45,7 +45,7 @@ cover:
 本記事は、このテーマを論文として書けるようにするための論点と型を整理する入口です。各設問の構成や答案作法そのものは別記事に譲り、ここでは「何を論じるか」を国の計画に沿って押さえます。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## このテーマの背景にある3つの計画
 
@@ -109,7 +109,7 @@ cover:
 
 地域づくりのテーマは、まさにこれらを正面から問えるテーマであり、合意形成を軸に据えた論述の重要性はさらに高まります。
 
-コンピテンシー改訂の詳細は[令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=r8-revision)にまとめています。
+コンピテンシー改訂の詳細は[令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=r8-revision&utm_term=ne217917f3f45)にまとめています。
 
 ## 答案に落とし込む順序
 
@@ -122,17 +122,17 @@ cover:
 
 施策と計画の中身を押さえたら、あとは設問への当てはめです。
 
-答案の組み立て方そのものは[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=essay-guide)で体系的に解説しています。
+答案の組み立て方そのものは[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=essay-guide&utm_term=ne217917f3f45)で体系的に解説しています。
 
-また、必須科目Iで問われる6つの頻出テーマ系統の全体像は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=exam-themes)で俯瞰できます。
+また、必須科目Iで問われる6つの頻出テーマ系統の全体像は[こちら](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=exam-themes&utm_term=ne217917f3f45)で俯瞰できます。
 
-地域づくりの論点を用語単位で押さえるなら、[持続可能で活力ある地域づくりの論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/chiiki-dukuri-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=kw-chiiki)も参照してください。
+地域づくりの論点を用語単位で押さえるなら、[持続可能で活力ある地域づくりの論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/chiiki-dukuri-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-kokudo&utm_content=kw-chiiki&utm_term=ne217917f3f45)も参照してください。
 
 ## さらに深く学ぶには
 
 ここまでで「何を論じるか」の骨格は掴めたはずです。ただ、本番で問われるのは、この論点を設問の流れに沿って1,800字の答案へ落とし込めるかどうかです。
 
-過去5年分の必須科目Iと令和8年度の予想問題について、設問の分解から課題抽出・解決策・リスク・倫理までを含むフル模範解答を収録した模範解答集です。
+令和3〜8年度の必須科目Iと、令和8年度・令和9年度に向けた予想問題について、設問の分解から課題抽出・解決策・リスク・倫理までを含むフル模範解答を収録した模範解答集です。
 
 国土形成・地域づくりを含む頻出テーマが、実際の答案ではどう展開されるのか——その型を、合格者の解答で確認できます。
 

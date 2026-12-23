@@ -45,7 +45,7 @@ cover:
 それでも出題は国土交通省の重点施策や白書から繰り返されるため、独学でも対策の方向は十分に絞り込めます。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 二次試験の勉強法は「型」と「ネタ」の二本柱
 
@@ -55,7 +55,7 @@ cover:
 
 どちらか一方では合格答案になりません。型がなければ知識が空回りし、ネタがなければ抽象論で終わります。独学ではこの二本柱を意識的に分けて積み上げるのが近道です。
 
-型の作り方は [二次試験 論文の書き方](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=pe-secondary-essay-guide) で、ネタの全体像は [必須科目I 頻出テーマ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=required-exam-themes) で詳しく扱っています。
+型の作り方は [二次試験 論文の書き方](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=pe-secondary-essay-guide&utm_term=n2d5a97eb6c3e) で、ネタの全体像は [必須科目I 頻出テーマ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=required-exam-themes&utm_term=n2d5a97eb6c3e) で詳しく扱っています。
 
 ## 科目別の特性と対策の順序
 
@@ -89,7 +89,7 @@ II-1の専門知識を軸に、必須Iの型・II-2の手順・IIIの解決策�
 
 なお、建設部門の必須科目Iは「多面的な課題抽出→最重要課題の解決策→新たなリスクと対策→技術者倫理・社会の持続可能性」という4設問構成が繰り返されます。この型を体に入れておくと、年度が変わっても答案の骨格に迷いません。
 
-必須科目Iの年度別マクロテーマの整理は [必須科目I 頻出テーマ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=required-exam-themes) に、令和8年度のコンピテンシー改訂の影響は [令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=competency-revision-r8) にまとめています。
+必須科目Iの年度別マクロテーマの整理は [必須科目I 頻出テーマ](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=required-exam-themes&utm_term=n2d5a97eb6c3e) に、令和8年度のコンピテンシー改訂の影響は [令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-construction-secondary-study-method&utm_content=competency-revision-r8&utm_term=n2d5a97eb6c3e) にまとめています。
 
 ## 過去問の使い方とキーワード整理
 
@@ -115,7 +115,7 @@ II-1の専門知識を軸に、必須Iの型・II-2の手順・IIIの解決策�
 
 この記事では独学の進め方と順序までを整理しました。ここから先、必須科目Iを実際にどう書ききるかは、過去問の模範解答を読むのがいちばんの近道です。
 
-令和3〜7年度の必須科目Iと令和8年度の予想問題について、設問分解からフル模範解答までを収録した模範解答集です。
+令和3〜8年度の必須科目Iと、令和8年度・令和9年度に向けた予想問題について、設問分解からフル模範解答までを収録した模範解答集です。
 
 発注者視点を踏まえた論点の盛り込み方、課題抽出から解決策・リスク・倫理までの一貫した骨格を、年度ごとに追体験できます。
 

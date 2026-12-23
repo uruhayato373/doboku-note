@@ -45,7 +45,7 @@ cover:
 このテーマは形を変えて何度も出題されてきました。本記事では、構造的背景から施策、そして答案の型までを、元・地方自治体の土木職（発注者）として工事の発注・積算審査に携わった立場から整理します。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## なぜ必須科目Iで繰り返し問われるのか
 
@@ -59,7 +59,7 @@ cover:
 
 担い手確保は「防災・国土強靱化」「カーボンニュートラル」「インフラ老朽化」「国土形成」「インフラDX」と並ぶ、必須科目Iの6テーマ系統のひとつです。どのテーマが出ても、担い手不足という制約は背景に絡みます。
 
-年度別のマクロテーマと6テーマ系統の関係は、[必須科目Iの頻出テーマ系統](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=exam-themes)で一覧できます。
+年度別のマクロテーマと6テーマ系統の関係は、[必須科目Iの頻出テーマ系統](https://doboku-note.com/exam/pe-construction/keywords/required-exam-themes?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=exam-themes&utm_term=n7d3872f81e0a)で一覧できます。
 
 ## 構造的背景 — なぜ担い手が足りないのか
 
@@ -111,19 +111,19 @@ i-Construction を中心に据える場合は、DXは目的ではなく担い手
 
 担い手テーマは、施工データの活用（生産性の可視化）や、発注者・受注者・地域の合意形成と相性がよく、改訂後の評価軸にも乗せやすい題材です。
 
-改訂の詳細は[令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=r8-revision)にまとめています。
+改訂の詳細は[令和8年度のコンピテンシー改訂](https://doboku-note.com/exam/pe-construction/guide/competency-revision-r8?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=r8-revision&utm_term=n7d3872f81e0a)にまとめています。
 
 論点の引き出しを増やすには、年度別の出題傾向と、隣接する6テーマとの接続を押さえておくことが近道です。
 
-答案そのものの組み立て方は[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=essay-guide)も参考にしてください。
+答案そのものの組み立て方は[記述式論文の書き方ガイド](https://doboku-note.com/exam/pe-construction/guide/pe-secondary-essay-guide?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=essay-guide&utm_term=n7d3872f81e0a)も参考にしてください。
 
-担い手・生産性向上の論点を用語単位で押さえるなら、[担い手確保・生産性向上の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/ninaite-dx-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=kw-ninaite-dx)もどうぞ。
+担い手・生産性向上の論点を用語単位で押さえるなら、[担い手確保・生産性向上の論点キーワード集](https://doboku-note.com/exam/pe-construction/keywords/ninaite-dx-ronbun-keyword?utm_source=note&utm_medium=referral&utm_campaign=pe-ninaite&utm_content=kw-ninaite-dx&utm_term=n7d3872f81e0a)もどうぞ。
 
 ## さらに深く学ぶには
 
 ここまでで「担い手確保・生産性向上」をどう論じるかの骨格は見えてきたはずです。ただ、実際の試験で点になるのは、この論点を**設問の指示どおりに分解し、1,800字のフル模範解答として最後まで書き切る力**です。
 
-令和3〜7年度の必須科目Iと令和8年度の予想問題について、設問の読み解きから課題抽出・解決策・リスク・倫理までを、元公務員・発注者視点でフル答案に落とし込んだ模範解答集です。
+令和3〜8年度の必須科目Iと、令和8年度・令和9年度に向けた予想問題について、設問の読み解きから課題抽出・解決策・リスク・倫理までを、元公務員・発注者視点でフル答案に落とし込んだ模範解答集です。
 
 担い手テーマがどう問われ、どう書けば伝わるのかを、年度をまたいで具体的に確認できます。
 

@@ -41,7 +41,7 @@ cover:
 この記事では、受験を勧誘するのではなく、受けて何が残ったかを正直に書きます。私自身の実感に加えて、技術士を持つ技術者に話を聞いたときによく挙がる声を、特定の職場に寄らない形でまとめました。
 
 <!-- cta:pack-top -->
-> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R07＋R8予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
+> 建設部門は「必須科目I＋選択科目」の組み合わせで合否が決まります。全受験者共通の[必須科目I 模範解答集（R03-R08＋R8・R9予想）](https://note.com/dobokunote/m/m0f3bc3933454)がまず1冊目。あなたの選択科目の模範解答集は[建設部門もくじ](https://note.com/dobokunote/n/n7279ca0d926f)から選べます（単品を1本ずつ買うより約8割お得）。
 
 ## 受験の過程で身につく3つの力
 
@@ -101,7 +101,7 @@ cover:
 
 3件そろえば、受験する部門と選択科目を選ぶ段階に進めます。そろわなければ、いまの業務で技術的判断に関わる機会を増やすほうが近道です。どちらに転んでも、この作業そのものが仕事に役立ちます。
 
-土木公務員にとって技術士が必要か、建設部門と他部門のどちらを選ぶかは、サイトの記事「[土木公務員に技術士は必要？](https://doboku-note.com/exam/pe-construction/guide/public-servant-merit?utm_source=note&utm_medium=referral&utm_campaign=pe-merit-process)」で詳しく整理しています。
+土木公務員にとって技術士が必要か、建設部門と他部門のどちらを選ぶかは、サイトの記事「[土木公務員に技術士は必要？](https://doboku-note.com/exam/pe-construction/guide/public-servant-merit?utm_source=note&utm_medium=referral&utm_campaign=pe-merit-process&utm_term=nf1bb265e9a7b)」で詳しく整理しています。
 
 ---
 
