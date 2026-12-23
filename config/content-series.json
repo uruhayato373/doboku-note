@@ -481,6 +481,85 @@
               ],
               "wave": 5,
               "note": "2026-11-25 の照合で見つけた穴（content/sources/series/municipal-civil-engineer-gap-review-2026-11.md）"
+            },
+            {
+              "id": "A-83",
+              "title": "道路啓開計画とは — 法律に入った内容と、市町村の道路担当が備えること",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/road-clearing-plan/article.mdx"
+              ],
+              "sources": [
+                "road-act",
+                "mlit-road-law-2025-partial-enforcement",
+                "mlit-road-clearing-framework-2025-06",
+                "mlit-road-clearing-guideline-quake-2025",
+                "disaster-countermeasures-basic-act",
+                "mlit-road-clearing-guideline-snow-2026"
+              ],
+              "wave": 9,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-84",
+              "title": "無電柱化の進め方 — 電線共同溝・単独地中化・迂回配線の選び方と占用の制限",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/utility-pole-free-roads/article.mdx"
+              ],
+              "sources": [
+                "pole-free-promotion-act",
+                "mlit-pole-free-plan-3rd-2026",
+                "cable-common-duct-act",
+                "mlit-pole-free-road-project-guide-v2-2023",
+                "mlit-pole-free-support-menu",
+                "road-act-rules",
+                "road-act",
+                "mlit-pole-occupancy-ban-operation-2023"
+              ],
+              "wave": 9,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-85",
+              "title": "自転車通行空間の選び方 — 自転車道・専用通行帯・車道混在をどう決めるか",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/bicycle-network-plan/article.mdx"
+              ],
+              "sources": [
+                "bicycle-promotion-plan-3rd-2026",
+                "mlit-npa-bicycle-environment-guideline-2024",
+                "mlit-bicycle-network-data-guide-2026",
+                "road-structure-order",
+                "road-traffic-act-order",
+                "npa-residential-road-speed-limit",
+                "road-traffic-act",
+                "npa-traffic-regulation-standard-2026",
+                "road-act"
+              ],
+              "wave": 9,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-92",
+              "title": "道路交通センサスの見方 — 交通量・大型車・混雑度を道路の計画に使う",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/road-traffic-census-reading/article.mdx"
+              ],
+              "sources": [
+                "mlit-road-census-r3-section-guide",
+                "mlit-road-census-r3-release",
+                "mlit-road-census-r7-od-preliminary",
+                "mlit-road-census-r3-viewing-guide",
+                "mlit-pavement-structure-technical-standard-2001",
+                "mlit-pavement-structure-technical-standard-2026",
+                "hrr-design-manual-pavement",
+                "mlit-npa-bicycle-environment-guideline-2024"
+              ],
+              "wave": 11,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
             }
           ]
         },
@@ -693,6 +772,71 @@
               ],
               "wave": 5,
               "note": "2026-11-25 の照合で見つけた穴（content/sources/series/municipal-civil-engineer-gap-review-2026-11.md）"
+            },
+            {
+              "id": "A-88",
+              "title": "港湾の協働防護とは — 海面上昇に官民で備える計画と協定",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/port-collaborative-protection/article.mdx"
+              ],
+              "sources": [
+                "mlit-port-collaborative-protection-plan-guideline",
+                "coast-act",
+                "port-act",
+                "mlit-port-collaborative-protection-plan-guideline-appendix",
+                "mlit-port-collaborative-protection-agreement-guide"
+              ],
+              "wave": 10,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-89",
+              "title": "漁港施設等活用事業の進め方 — 海業で漁港を貸すときの計画と認定",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-facility-utilization/article.mdx"
+              ],
+              "sources": [
+                "fishing-port-act",
+                "jfa-fishing-port-utilization-guide-2024",
+                "jfa-fishing-port-utilization-basic-policy-2023"
+              ],
+              "wave": 10,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-90",
+              "title": "水門・陸閘を減らす、閉めておく、自動で動かす — 操作員を守る対策の選び方",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/floodgate-consolidation-automation/article.mdx"
+              ],
+              "sources": [
+                "mlit-gate-management-system-guideline-v3-3",
+                "coast-act",
+                "mlit-gate-good-practices-hardware-2026-06",
+                "coastal-facility-standard-order",
+                "mlit-gate-good-practices-software-2026-06"
+              ],
+              "wave": 11,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-91",
+              "title": "漁港施設の機能保全計画 — 点検と健全度の評価から対策の順番を決める",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-maintenance-plan/article.mdx"
+              ],
+              "sources": [
+                "fishing-port-act",
+                "jfa-fisheries-infra-stock-management-guideline-2024",
+                "jfa-fisheries-infra-inspection-manual-2020",
+                "jfa-function-maintenance-plan-guide-2024"
+              ],
+              "wave": 11,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
             }
           ]
         },
@@ -1108,6 +1252,84 @@
               ],
               "wave": 5,
               "note": "2026-11-25 の照合で見つけた穴（content/sources/series/municipal-civil-engineer-gap-review-2026-11.md）"
+            },
+            {
+              "id": "A-76",
+              "title": "施工体制台帳の書き方 — 作成義務・記入欄・添付書類と、差し戻される箇所",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/construction-system-ledger-entries/article.mdx"
+              ],
+              "sources": [
+                "public-works-bidding-fairness-act",
+                "construction-business-act-order",
+                "construction-business-act-rule",
+                "mlit-site-organization-ledger-notice-2022",
+                "construction-business-act",
+                "mlit-ledger-submission-guideline-2021",
+                "mlit-site-organization-ledger-checklist-docx",
+                "public-works-bidding-fairness-act-rule"
+              ],
+              "wave": 7,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-77",
+              "title": "施工体系図の書き方 — 台帳から図に移す項目と、掲示する場所",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/construction-system-diagram/article.mdx"
+              ],
+              "sources": [
+                "construction-business-act",
+                "mlit-site-organization-ledger-notice-2022",
+                "construction-business-act-rule",
+                "mlit-construction-system-diagram-sample-tree",
+                "mlit-construction-system-diagram-sample-table",
+                "public-works-bidding-fairness-act",
+                "mlit-site-organization-ledger-checklist-docx",
+                "mlit-civil-works-common-specification-2026"
+              ],
+              "wave": 7,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-78",
+              "title": "作業員名簿の書き方 — 資格・社会保険・年齢の欄と、入場前の確認",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/worker-roster-entries/article.mdx"
+              ],
+              "sources": [
+                "mlit-site-organization-ledger-notice-2022",
+                "construction-business-act-rule",
+                "mlit-worker-roster-sample",
+                "mlit-social-insurance-guideline-2025",
+                "labor-safety-act",
+                "labor-standards-act",
+                "mlit-ledger-submission-guideline-2021",
+                "personal-information-protection-act",
+                "labor-safety-rules"
+              ],
+              "wave": 7,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-86",
+              "title": "群マネの始め方 — 広域と多分野の束ね方を市町村が決める順番",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/infrastructure-group-management/article.mdx"
+              ],
+              "sources": [
+                "mlit-gunmane-guide-v1-main-2026-08",
+                "mlit-gunmane-tool-status-manual-2025-10",
+                "mlit-comprehensive-outsourcing-guide-2023",
+                "local-autonomy-act",
+                "road-act"
+              ],
+              "wave": 10,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
             }
           ]
         },
@@ -1442,6 +1664,25 @@
                   "figKey": "civil-practice/waterworks-business/img/photo-water-main-renewal"
                 }
               ]
+            },
+            {
+              "id": "A-87",
+              "title": "水の官民連携（ウォーターPPP）とは — レベル3.5の要件と、下水道担当が決めること",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/water-ppp/article.mdx"
+              ],
+              "sources": [
+                "mlit-sewer-water-ppp-guideline-v3-basic-2026-04",
+                "mlit-sewer-ppp-page",
+                "mlit-sewer-water-ppp-guideline-v3-practice-2026-04",
+                "local-autonomy-act",
+                "sewerage-act-order",
+                "sewerage-act",
+                "pfi-act"
+              ],
+              "wave": 10,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
             }
           ]
         },
@@ -1715,6 +1956,83 @@
               ],
               "wave": 5,
               "note": "2026-11-25 の照合で見つけた穴（content/sources/series/municipal-civil-engineer-gap-review-2026-11.md）"
+            },
+            {
+              "id": "A-79",
+              "title": "早期確認型査定とは — 通常の災害査定との違いと、使う判断",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/early-confirmation-disaster-assessment/article.mdx"
+              ],
+              "sources": [
+                "disaster-restoration-subsidy-act-order",
+                "mlit-disaster-recovery-flow",
+                "mlit-large-disaster-assessment-policy-explanation-2024",
+                "mlit-disaster-assessment-simplification-2025-09",
+                "mlit-early-confirmation-assessment-trial-review-2023-02"
+              ],
+              "wave": 8,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-80",
+              "title": "水道施設の災害復旧と査定 — 応急復旧から国庫負担の申請まで",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/waterworks-disaster-recovery/article.mdx"
+              ],
+              "sources": [
+                "disaster-restoration-subsidy-act",
+                "mlit-water-sewer-disaster-recovery-lecture-2024",
+                "disaster-restoration-subsidy-act-order",
+                "mlit-water-disaster-assessment-points-2025-05",
+                "waterworks-act",
+                "disaster-relief-act",
+                "mlit-water-supply-disaster-assessment-cases-2024",
+                "mlit-water-original-form-restoration-notice-2026-11",
+                "mlit-large-disaster-assessment-policy-explanation-2024",
+                "mlit-water-sewer-budget-r7"
+              ],
+              "wave": 8,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-81",
+              "title": "宅地に流れ込んだ土砂は誰が片付けるか — 堆積土砂排除事業と災害廃棄物の分け方",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/sediment-removal-project/article.mdx"
+              ],
+              "sources": [
+                "mlit-sediment-debris-removal-case-guide-2025",
+                "mlit-sediment-removal-project-briefing-2022",
+                "mlit-urban-disaster-subsidy-basic-policy-2011",
+                "waste-management-act",
+                "disaster-relief-act-order",
+                "mlit-urban-disaster-recovery-handbook-2026",
+                "env-mlit-joint-sediment-waste-subsidy-notice-2024",
+                "severe-disaster-act"
+              ],
+              "wave": 8,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-82",
+              "title": "事前復興まちづくり計画の作り方 — 地域防災計画との違いと、土木担当が用意する資料",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/pre-disaster-reconstruction-plan/article.mdx"
+              ],
+              "sources": [
+                "mlit-pre-disaster-reconstruction-plan-guideline-2023",
+                "disaster-countermeasures-basic-act",
+                "mlit-pre-disaster-preparation-status-2025",
+                "urban-renaissance-act",
+                "mlit-sediment-debris-removal-case-guide-2025",
+                "mlit-pre-disaster-reconstruction-plan-guideline-summary-2023"
+              ],
+              "wave": 8,
+              "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
             }
           ]
         },
