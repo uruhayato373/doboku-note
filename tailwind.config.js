@@ -21,6 +21,7 @@ module.exports = {
         'zenn-sp': '577px',        // ≥577 （Zenn ≤576 の反転）
         'zenn-tablet': '769px',    // ≥769 （Zenn ≤768 の反転）
         'zenn-desktop': '993px',   // ≥993 （Zenn ≤992 の反転、サイドバー可視化境界）
+        handbook: '1400px',        // ≥1400 実務の手引きの目次を左の列に出す幅（本文 600px を残せる幅）
       },
       colors: {
         // カッコム専用カラーパレット（青系統一）

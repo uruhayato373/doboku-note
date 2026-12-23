@@ -6,10 +6,12 @@ import { getCategoryJumps } from '@/lib/category-jumps';
 import { getRelatedTools } from '@/lib/tools';
 import { getDocsMetaByCategory } from '@/lib/docs';
 import { getPublicDocPath } from '@/lib/content-routes';
+import { practiceShelves } from '@/lib/practice-handbook';
 import { resolveNavTitle } from '@/lib/doc-title';
 
 export default function CategoryStudyNav({ category }: { category: string }) {
-  const links = category === 'civil-practice' ? [
+  const shelves = category === 'civil-practice' ? practiceShelves() : null;
+  const links = shelves ? shelves.map(shelf => ({ href: `#sec-${shelf.id}`, label: shelf.title })) : category === 'civil-practice' ? [
     {href:'#practice-field-0',label:'土工の判断・管理'},
     {href:'#practice-field-1',label:'コンクリート・鉄筋'},
     {href:'#practice-field-2',label:'現場の安全管理'},
