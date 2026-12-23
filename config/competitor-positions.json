@@ -1597,6 +1597,86 @@
       ]
     },
     {
+      "id": "assistant-surveyor",
+      "exams": [
+        "assistant-surveyor"
+      ],
+      "reviewedOn": "2026-12-23",
+      "read": [
+        "data/analysis/qualification-market/2026-12-11.json"
+      ],
+      "summary": "動画は計算の解き方と独学の案内が見られ、講座の会社が勉強法と制度の解説を続けている。自社は電卓なしの手計算の教材があるので、計算の間違え方に絞る。",
+      "rivals": [
+        {
+          "channel": "youtube",
+          "handle": "UCmbCfKwjaJjWIacaAH9HuOg",
+          "holds": "計算問題の解き方のまとめ"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCaeFQe_zESrw0r7HjT8yJWA",
+          "holds": "独学で合格する方法の案内"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCoJyWQcKEv4ZM9rAPyObi5g",
+          "holds": "数学が苦手な人向けの勉強法"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UC4xbiSxnKDOajUXVeCNOkPA",
+          "holds": "問題番号ごとの過去問の解説と計算の基礎"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCA-wrerDVgts_W8toD2ILRQ",
+          "holds": "通信講座への導線と勉強法・制度の解説"
+        }
+      ],
+      "dismissed": [],
+      "avoid": [
+        {
+          "id": "as-guide",
+          "text": "勉強法と制度の案内の動画",
+          "why": "講座の会社と独学の案内が先に出ていて、差が出にくい",
+          "rivals": [
+            {
+              "channel": "youtube",
+              "handle": "UCA-wrerDVgts_W8toD2ILRQ"
+            },
+            {
+              "channel": "youtube",
+              "handle": "UCaeFQe_zESrw0r7HjT8yJWA"
+            }
+          ],
+          "formats": []
+        }
+      ],
+      "stances": [
+        {
+          "id": "as-keisan",
+          "stage": "一次の学習",
+          "text": "手計算の間違え方を一つずつ見せ、計算の練習へつなぐ",
+          "why": "計算の解き方は見られているテーマで、自社には手計算の記事と練習教材がある",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site",
+            "note"
+          ],
+          "evidence": [
+            "data/analysis/qualification-market/2026-12-11.json"
+          ],
+          "probes": []
+        }
+      ],
+      "limits": [
+        "市場の確認は検索語ごとの上位の結果だけで、全件ではない。題名に語が無い動画は拾えず、順位は日で変わる",
+        "動画の中身は見ておらず、題名と再生だけで分けた",
+        "note とココナラの相手は追跡していない"
+      ]
+    },
+    {
       "id": "pavement",
       "exams": [
         "pavement-1",
