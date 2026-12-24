@@ -1,0 +1,66 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="代行・共同発注・協議会の3形の比較。代行は幹事が契約を一本化し、共同発注は各自治体が別々に契約と指示、協議会は事務局が協議会の名で発注手続と完了検査を担う。A市・B町・C村は架空の例">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555;text-anchor:middle}.b{font-weight:bold;fill:#1a3a5c}.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.l{text-anchor:start}.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.su{fill:#f5f5f5;stroke:#d7d7d7}</style><marker id="c" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0L9,4L0,8z" fill="#2e6da4"/></marker><marker id="i" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0L9,4L0,8z" fill="#d4a017"/></marker><marker id="g" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0L9,4L0,8z" fill="#8a8a8a"/></marker></defs>
+<path d="M24,14H58" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<text x="64" y="18" class="l">契約</text>
+<path d="M118,14H152" fill="none" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#i)"/>
+<text x="158" y="18" class="l">指示・監理</text>
+<path d="M240,14H270" fill="none" stroke="#555" stroke-width="2" marker-end="url(#g)"/>
+<text x="276" y="18" class="l">事務を任せる・手続き</text>
+<rect class="su" x="6" y="30" width="388" height="128" rx="8"/>
+<text x="16" y="48" class="n l">代行</text>
+<text x="52" y="48" class="l">幹事が契約を一本化</text>
+<rect class="br" x="16" y="60" width="78" height="26" rx="6"/>
+<text x="55.0" y="77" class="b">B町</text>
+<rect class="br" x="16" y="108" width="78" height="26" rx="6"/>
+<text x="55.0" y="125" class="b">C村</text>
+<rect class="po" x="144" y="84" width="90" height="26" rx="6"/>
+<text x="189.0" y="101" class="b">A市（幹事）</text>
+<rect class="wa" x="304" y="70" width="84" height="54" rx="6"/>
+<text x="346" y="101.0" class="n">事業者</text>
+<path d="M94,73L143,92" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#g)"/>
+<path d="M94,121L143,102" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#g)"/>
+<text x="119" y="150">事務負担料を幹事に納める例も</text>
+<path d="M234,88H303" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<text x="269" y="81">契約</text>
+<path d="M234,106H303" fill="none" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#i)"/>
+<text x="269" y="122">発注・監理</text>
+<rect class="su" x="6" y="166" width="388" height="150" rx="8"/>
+<text x="16" y="184" class="n l">共同発注</text>
+<text x="76" y="184" class="l">契約も指示も自治体ごと</text>
+<rect class="wa" x="304" y="198" width="84" height="106" rx="6"/>
+<text x="346" y="255.0" class="n">事業者</text>
+<rect class="br" x="58" y="200" width="78" height="26" rx="6"/>
+<text x="97.0" y="217" class="b">A市</text>
+<path d="M136,207H303" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<path d="M136,220H303" fill="none" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#i)"/>
+<rect class="br" x="58" y="238" width="78" height="26" rx="6"/>
+<text x="97.0" y="255" class="b">B町</text>
+<path d="M136,245H303" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<path d="M136,258H303" fill="none" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#i)"/>
+<rect class="br" x="58" y="276" width="78" height="26" rx="6"/>
+<text x="97.0" y="293" class="b">C村</text>
+<path d="M136,283H303" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#c)"/>
+<path d="M136,296H303" fill="none" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#i)"/>
+<path d="M54,202H44V300H54" fill="none" stroke="#1a3a5c" stroke-width="2"/>
+<text x="26" y="244" class="b">事業者</text>
+<text x="26" y="258" class="b">選びは</text>
+<text x="26" y="272" class="b">共同</text>
+<rect class="su" x="6" y="324" width="388" height="170" rx="8"/>
+<text x="16" y="342" class="n l">協議会</text>
+<text x="64" y="342" class="l">事務局が協議会の名で手続き</text>
+<rect class="br" x="16" y="352" width="190" height="132" rx="10"/>
+<text x="111" y="370" class="n">協議会</text>
+<rect class="po" x="32" y="380" width="158" height="26" rx="6"/>
+<text x="111.0" y="397" class="b">A市（事務局）</text>
+<rect class="br" x="32" y="416" width="74" height="26" rx="6"/>
+<text x="69.0" y="433" class="b">B町</text>
+<rect class="br" x="116" y="416" width="74" height="26" rx="6"/>
+<text x="153.0" y="433" class="b">C村</text>
+<text x="111" y="462">事務局の持ち回りの例も</text>
+<rect class="wa" x="304" y="380" width="84" height="66" rx="6"/>
+<text x="346" y="417.0" class="n">事業者</text>
+<path d="M206,412H303" fill="none" stroke="#555" stroke-width="2" marker-end="url(#g)"/>
+<text x="255" y="389">発注手続</text>
+<text x="255" y="404">完了検査</text>
+<text x="300" y="478">A市・B町・C村は架空の例</text>
+</svg>

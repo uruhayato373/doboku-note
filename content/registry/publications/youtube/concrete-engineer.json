@@ -87,7 +87,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-pitfalls-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-pitfalls-2",
       "relatedTo": "concrete-engineer/ce-haigou-kakunin-jun/youtube.longform",
       "idException": "imported-before-cutover",
@@ -139,20 +139,20 @@
       "platform": {
         "id": "s9t64nE0EK0",
         "url": "https://www.youtube.com/watch?v=s9t64nE0EK0",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-engineer/ce-haigou-kakunin-jun/youtube.json#shorts/point-pitfalls-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-24T03:42:54.219Z"
         },
         "relatedVideoId": "xASuNnTD_1A",
-        "desiredRelatedVideoId": "xASuNnTD_1A"
+        "desiredRelatedVideoId": "xASuNnTD_1A",
+        "publishedAt": "2026-12-23T22:30:21.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:14:46.726Z"
       },
-      "uploadedPublishAt": "2026-12-19T08:30:00Z",
-      "reason": "公開日時を付け直した（元 2026-12-19T08:30:00Z・関連動画を設定できないまま過ぎた）"
+      "uploadedPublishAt": "2026-12-19T08:30:00Z"
     },
     {
       "id": "concrete-engineer/ce-haigou-kakunin-jun/youtube.short.point-wc-1",

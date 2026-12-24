@@ -368,9 +368,11 @@ async function shootChapter({ desktop, mobile, base, chapter, dir, maxShots, max
         e.globalIndex = ownStart + j;
         e.mdPages = assigned[e.globalIndex];
       }
-      const picked = new Set(pickEvenly(chapter.totalElementsHint ?? count, maxShots));
+      // 1 ページの章は画面の数から選ぶ（組み直した章は画面の表と図が Markdown より多く、Markdown の数で選ぶと先頭しか撮らない）
+      const total = chapter.urls.length === 1 ? count : chapter.totalElementsHint;
+      const picked = new Set(pickEvenly(total ?? count, maxShots));
       for (const e of own) {
-        if (!picked.has(e.globalIndex) && chapter.totalElementsHint !== undefined) continue;
+        if (!picked.has(e.globalIndex) && total !== undefined) continue;
         const n = String(e.globalIndex + 1).padStart(2, '0');
         const file = `${e.kind}-${n}.png`;
         const truncated = await shootElement(d, e.locator, join(dir, file));

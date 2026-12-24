@@ -937,7 +937,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ryuui-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-ryuui-1",
       "relatedTo": "civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.longform",
       "idException": "imported-before-cutover",
@@ -989,20 +989,20 @@
       "platform": {
         "id": "Da6dvYHZF8w",
         "url": "https://www.youtube.com/watch?v=Da6dvYHZF8w",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/c1-keiken-hinshitsu-kakikata/youtube.json#shorts/point-ryuui-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-24T03:42:54.219Z"
         },
         "relatedVideoId": "JRTCqMLXA8Y",
-        "desiredRelatedVideoId": "JRTCqMLXA8Y"
+        "desiredRelatedVideoId": "JRTCqMLXA8Y",
+        "publishedAt": "2026-12-23T08:30:00.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-15T22:13:11.590Z"
       },
-      "uploadedPublishAt": "2026-12-18T22:30:00Z",
-      "reason": "公開日時を付け直した（元 2026-12-18T22:30:00Z・関連動画を設定できないまま過ぎた）"
+      "uploadedPublishAt": "2026-12-18T22:30:00Z"
     },
     {
       "id": "civil-construction-1/c1-keiken-kouji-gaiyou/youtube.longform",

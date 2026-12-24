@@ -1,0 +1,16 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="堆積土砂排除事業の規模要件3つの平面模式図。市街地の総量30,000m3以上、一団2,000m3以上、50m以内の間隔で連続し2,000m3以上。道路・農地の土砂も数える。">
+<style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555}.n,.n text{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}.m{text-anchor:middle}</style>
+<g fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 3"><rect x="6" y="6" width="388" height="152" rx="8"/><rect x="6" y="164" width="388" height="132" rx="8"/><rect x="6" y="302" width="388" height="140" rx="8"/></g>
+<g class="n"><text x="16" y="26">1 市街地の総量 30,000m³以上</text><text x="16" y="184">2 一団の土砂 2,000m³以上</text><text x="16" y="322">3 50m以内で連続し 2,000m³以上</text></g>
+<g fill="#f5f5f5" stroke="#d7d7d7"><path d="M14,82h372v24H14zM14,226h372v24H14zM14,366h372v24H14z"/></g>
+<path d="M14,116h372v18H14z" fill="#e8f0fe" stroke="#2e6da4"/>
+<path d="M282,34h104v44H282z" fill="#d0e8d0" stroke="#3a7d44"/>
+<g fill="#fff" stroke="#555"><path d="M24,58l14,-12l14,12v20H24zM84,58l14,-12l14,12v20H84zM144,58l14,-12l14,12v20h-28z"/><path d="M150,200l14,-10l14,10v20h-28zM198,200l14,-10l14,10v20h-28zM40,342l14,-10l14,10v20H40zM176,342l14,-10l14,10v20h-28z"/></g>
+<g fill="#d4a017" fill-opacity=".6"><ellipse cx="60" cy="72" rx="30" ry="8"/><ellipse cx="162" cy="74" rx="26" ry="7"/><ellipse cx="230" cy="94" rx="30" ry="10"/><ellipse cx="80" cy="125" rx="24" ry="7"/><ellipse cx="340" cy="60" rx="26" ry="11"/><path d="M130,236C126,196 168,190 196,204C228,190 262,214 250,238C232,262 148,262 130,236z"/><ellipse cx="62" cy="366" rx="34" ry="16"/><ellipse cx="194" cy="372" rx="36" ry="17"/><ellipse cx="320" cy="370" rx="26" ry="16"/></g>
+<g class="m"><text x="54" y="42">宅地</text><text x="334" y="46">農地</text><text x="360" y="98">道路</text><text x="360" y="129">河川</text><text x="124" y="208">宅地</text><text x="340" y="208">色の部分＝土砂</text><text x="360" y="242">道路</text><text x="360" y="382">道路</text></g>
+<path d="M97,372H157M97,366v12M157,366v12M230,372H293M230,366v12M293,366v12" stroke="#1a3a5c" stroke-width="1.5" fill="none"/>
+<g class="m"><text class="b" x="127" y="405">50m以内</text><text class="b" x="262" y="405">50m以内</text>
+<text class="b" x="200" y="151">全部を足す → 市町村全体で1箇所</text><text class="b" x="200" y="285">ひと固まりで判定 → まとまりごとに1箇所</text><text class="b" x="200" y="431">連なり全体で判定 → まとまりごとに1箇所</text></g>
+<rect x="6" y="450" width="388" height="44" rx="8" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<g class="m"><text class="b" x="200" y="469">宅地の分だけで数えない</text><text x="200" y="486">道路・河川・農地など他の制度で処理する土砂も含める</text></g>
+</svg>

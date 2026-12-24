@@ -1347,6 +1347,54 @@ export const ConfigContentSeries = z
   .strict()
   .meta({ title: 'サイト記事のシリーズ企画' });
 
+const kebabId = (what) => z.string().regex(/^[a-z0-9-]+$/).describe(what);
+const PracticeHandbook = z
+  .object({
+    id: kebabId('手引きの id'),
+    slug: kebabId('手引きの URL（/practice/<slug>）'),
+    published: z.boolean().describe('公開するか。false の間は公開画面のどこにも出ない'),
+    title: z.string().min(1).describe('手引きの名前'),
+    seoTitle: z.string().min(1).describe('検索結果の題'),
+    lead: z.string().min(1).describe('手引きのトップの説明'),
+    topic: kebabId('つなぐ横断テーマの slug'),
+    chapters: z.array(z
+      .object({
+        id: kebabId('章の id'),
+        title: z.string().min(1).describe('章の題'),
+        summary: z.string().min(1).describe('章の説明'),
+        slugs: z.array(kebabId('実務記事の slug')).min(1).describe('章の記事（読む順）'),
+        laws: z.array(kebabId('法令ページの slug')).optional().describe('章の終わりに出す法令'),
+        drills: z.array(kebabId('演習記事の slug')).optional().describe('章の終わりに出す演習'),
+      })
+      .strict()).min(1).superRefine(uniqueBy('id', '章の id')),
+  })
+  .strict();
+
+/** 実務の手引きと、実務トップの棚（config/practice-handbooks.json）。読み手は src/lib/practice-handbook.ts */
+export const ConfigPracticeHandbooks = z
+  .object({
+    schemaVersion: schemaVersion1,
+    description: doc(),
+    handbooks: z.array(PracticeHandbook).min(1).superRefine(uniqueBy('id', '手引きの id')),
+    shelves: z
+      .object({
+        published: z.boolean().describe('棚を公開するか。false の間は従来の並び'),
+        items: z.array(z
+          .object({
+            id: kebabId('棚の id'),
+            title: z.string().min(1).describe('棚の名前'),
+            description: z.string().min(1).describe('棚の説明'),
+            handbooks: z.array(kebabId('手引きの id')).optional().describe('棚の先頭に出す手引き'),
+            blocks: z.array(kebabId('カリキュラムの区分の id')).min(1).describe('棚に並べる区分'),
+          })
+          .strict()).min(1).superRefine(uniqueBy('id', '棚の id')),
+      })
+      .strict()
+      .describe('実務トップの棚'),
+  })
+  .strict()
+  .meta({ title: '実務の手引きと棚' });
+
 // ---- YouTube の動画の型 --------------------------------------------------------------------
 
 const youtubeFormat = z

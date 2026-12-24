@@ -1,0 +1,66 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="18歳未満、高年齢、一号特定技能と技能実習の作業員ごとに、名簿の印や欄と次に確かめることを分岐で示す図">
+<defs><style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.h{font-size:14px;font-weight:bold;fill:#1a3a5c}
+.b{font-size:13px;font-weight:bold;fill:#1a3a5c}
+.s{font-size:11px}
+.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.red{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sur{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#d7d7d7;stroke-width:1.5;fill:none}
+.x{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+</defs>
+<circle cx="34" cy="24" r="11" class="brand"/><path class="brand" d="M16,62v-8a18,16 0 0 1 36,0v8z"/>
+<text x="64" y="36" class="h">名簿の1人の行を見る</text>
+<text x="64" y="56">属性ごとに、次の確認が変わる</text>
+<path class="a" d="M34,66V408"/>
+<path class="a" d="M34,138H66" marker-end="url(#ah)"/>
+<text x="70" y="86" class="b">18歳未満</text>
+<circle cx="100" cy="138" r="30" class="red"/>
+<text x="100" y="145" class="h c">未</text>
+<path class="a" d="M130,138H144"/>
+<path class="a" d="M144,116V164"/>
+<path class="a" d="M144,116H160" marker-end="url(#ah)"/>
+<rect x="162" y="96" width="228" height="42" rx="6" class="sur"/>
+<text x="172" y="113">年齢を証明する戸籍証明書を</text>
+<text x="172" y="130">事業場に備え付けているか</text>
+<path class="a" d="M144,164H160" marker-end="url(#ah)"/>
+<rect x="162" y="144" width="228" height="42" rx="6" class="sur"/>
+<text x="172" y="161">予定作業が、就かせては</text>
+<text x="172" y="178">ならない危険有害業務でないか</text>
+<path class="a" d="M34,272H66" marker-end="url(#ah)"/>
+<text x="70" y="220" class="b">高年齢</text>
+<circle cx="100" cy="272" r="30" class="warn"/>
+<text x="100" y="277" class="b c">年齢欄</text>
+<path class="a" d="M130,272H144"/>
+<path class="a" d="M144,250V298"/>
+<path class="a" d="M144,250H160" marker-end="url(#ah)"/>
+<rect x="162" y="230" width="228" height="42" rx="6" class="sur"/>
+<text x="172" y="247">高所・重量物・暑い時期の</text>
+<text x="172" y="264">作業に当たるか</text>
+<path class="a" d="M144,298H160" marker-end="url(#ah)"/>
+<rect x="162" y="278" width="228" height="42" rx="6" class="sur"/>
+<text x="172" y="295">本人の状態を聞いて</text>
+<text x="172" y="312">配置と作業を決める</text>
+<path class="a" d="M34,408H66" marker-end="url(#ah)"/>
+<text x="70" y="356" class="b">一号特定技能・技能実習</text>
+<circle cx="100" cy="408" r="30" class="brand"/>
+<text x="100" y="413" class="b c">記号</text>
+<path class="a" d="M130,408H144"/>
+<path class="a" d="M144,386V434"/>
+<path class="a" d="M144,386H160" marker-end="url(#ah)"/>
+<rect x="162" y="366" width="228" height="42" rx="6" class="sur"/>
+<text x="172" y="383">台帳側の有無の表示と</text>
+<text x="172" y="400">食い違っていないか</text>
+<path class="a" d="M144,434H160" marker-end="url(#ah)"/>
+<rect x="162" y="414" width="228" height="42" rx="6" class="sur"/>
+<text x="172" y="431">就労できる範囲を</text>
+<text x="172" y="448">確かめたか</text>
+
+</svg>

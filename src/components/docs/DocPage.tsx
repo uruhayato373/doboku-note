@@ -1,6 +1,8 @@
 
 import { PracticeGuide, PracticeContents } from '@/components/docs/PracticeTextbook';
 import { practicePosition } from '@/lib/practice-textbook';
+import { HandbookEnd, HandbookGuide, HandbookRail } from '@/components/docs/PracticeHandbook';
+import { handbookPath, handbookPosition } from '@/lib/practice-handbook';
 import { notFound } from 'next/navigation';
 import { getDoc, getAllDocsMeta, getDocsMetaByCategory } from '@/lib/docs';
 import PageShell from '@/components/layout/PageShell';
@@ -217,10 +219,13 @@ export async function renderDocPage(slugStr: string) {
   const categoryArticles = category
     ? (await getDocsMetaByCategory(category)).filter(d => !d.tags?.includes('模範論文') && !d.hideFromCategory)
     : [];
-  const practice = practicePosition(category, slugStr, categoryArticles);
   const relatedArticles = getAllDocsMeta().filter(
     (d) => d.published !== false && !d.tags?.includes('模範論文') && !d.hideFromCategory,
   );
+
+  // 手引き（道路・河川）に入る記事は手引きの目次を、ほかの自治体シリーズの記事は従来の目次を出す
+  const handbook = handbookPosition(category, slugStr, relatedArticles);
+  const practice = handbook ? null : practicePosition(category, slugStr, categoryArticles);
 
   // Determine page classification for navigation cards
   const docGroup = classifyDoc(doc.meta);
@@ -318,7 +323,8 @@ export async function renderDocPage(slugStr: string) {
 
   const sidebarInput = articleSidebarInput(doc.meta, articlePlan, categoryArticles);
   const sidebarCards = buildArticleSidebarCards(sidebarInput);
-  const sidebarGroups = articleSidebarContinuation(sidebarInput, doc.meta, relatedArticles, body.length);
+  // 手引きの記事は左の列が回遊を持つので、右の欄の組は AdSense の枠が付く 3 組目までにする
+  const sidebarGroups = articleSidebarContinuation(sidebarInput, doc.meta, relatedArticles, body.length).slice(0, handbook ? 3 : undefined);
   const images = articleImagePlacements(careerPlacements, inline.map(s => s.slot), Math.min(sidebarCards.length, RAIL_AFFILIATE_MAX));
   const pixels = articlePixelCandidates(careerPlacements, renderedCareerSlots, images);
 
@@ -333,6 +339,7 @@ export async function renderDocPage(slugStr: string) {
         <TwoColumnShell
           gutter="flush-mobile"
           stretchAside
+          lead={handbook ? <HandbookRail position={handbook} /> : undefined}
           aside={
             <ArticleSidebar cards={sidebarCards} groups={sidebarGroups} placements={careerPlacements} questionSeries={isQuestionSeries} followHeadings={showTableOfContents ? headings : []} />
           }
@@ -346,12 +353,13 @@ export async function renderDocPage(slugStr: string) {
                 title={doc.meta.title}
                 category={category}
                 categoryLabel={category ? getCategoryLabel(category) : null}
-                groupLabel={category ? getGroupLabel(category, docGroup) : null}
-                groupHref={category && getCategoryJumps(category).some((j) => j.href === `#sec-${docGroup}`) ? `${getCategoryHubPath(category)}#sec-${docGroup}` : null}
+                groupLabel={handbook ? handbook.book.handbook.title : category ? getGroupLabel(category, docGroup) : null}
+                groupHref={handbook ? handbookPath(handbook.book.handbook) : category && getCategoryJumps(category).some((j) => j.href === `#sec-${docGroup}`) ? `${getCategoryHubPath(category)}#sec-${docGroup}` : null}
                 description={doc.meta.description}
                 publishedAt={doc.meta.publishedAt || doc.meta.created}
                 updatedAt={docModifiedAt(doc.meta)}
               />
+              {handbook && <HandbookGuide position={handbook} />}
               {practice && <PracticeGuide position={practice} />}
               {showTableOfContents && (
                 <div className="mb-6">
@@ -398,6 +406,7 @@ export async function renderDocPage(slugStr: string) {
                 />
               </div>
               <span data-note-reading-end aria-hidden="true" className="block h-px -mb-px" />
+              {handbook && <HandbookEnd position={handbook} />}
               {practice && <PracticeContents position={practice} />}
               {endNoteSlot && <MagazineHeroCta id={endNoteSlot.magazineId}
                 utmContent={`${endNoteSlot.utmContent}-end`} placement="article-end"

@@ -8,6 +8,7 @@ import { loadTsModule } from './lib/load-ts.mjs';
 
 const { municipalTextbook, practicePosition } = await loadTsModule('src/lib/practice-textbook.ts');
 const { resolveArticleSeriesNav } = await loadTsModule('src/lib/next-in-series.ts');
+const { handbookOfDoc } = await loadTsModule('src/lib/practice-handbook.ts');
 const doc = (suffix, props = {}) => ({ slug: 'civil-practice-' + suffix, title: suffix, published: true, ...props });
 const article = (suffix) => 'content/site/civil-practice/' + suffix + '/article.mdx';
 
@@ -44,6 +45,7 @@ test('公開済みの自治体記事がすべて目次順に前後でつなが�
   assert.deepEqual(position.book.lessons.map(d => d.slug), slugs);
   assert.equal(new Set(position.book.chapters.map(c => c.anchor)).size, position.book.chapters.length);
   for (const [i, slug] of slugs.entries()) {
+    if (handbookOfDoc(slug)) continue; // 公開中の手引きの記事は手引きの順でつながる（practice-handbook.test.mjs）
     const nav = resolveArticleSeriesNav('civil-practice', slug, available);
     assert.equal(nav.prev?.slug, slugs[i - 1], slug);
     assert.equal(nav.next?.slug, slugs[i + 1], slug);

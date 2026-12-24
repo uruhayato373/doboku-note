@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="漁港施設等活用事業の流れを管理者・事業者・知事に分けた図。活用推進計画、募集、申請、公告と縦覧、認定、貸付けなど、原状回復の順">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:11px;fill:#555}.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}</style><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<!-- doboku-note 自作。漁港漁場整備法 第41〜44条・第49条、施行規則第38条 -->
+<path fill="#f5f5f5" d="M10,8H180V494H10ZM188,8H290V494H188ZM298,8H390V494H298Z"/>
+<g text-anchor="middle"><text class="n" x="95" y="27">漁港管理者</text><text class="n" x="239" y="27">事業者</text><text class="n" x="344" y="27">知事</text></g>
+<g fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5">
+<rect x="18" y="38" width="154" height="80" rx="6"/>
+<rect x="18" y="140" width="154" height="42" rx="6"/>
+<rect x="194" y="194" width="90" height="56" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="18" y="262" width="154" height="46" rx="6"/>
+<rect x="18" y="330" width="154" height="46" rx="6"/>
+<rect x="18" y="398" width="154" height="46" rx="6"/>
+<rect x="194" y="434" width="90" height="56" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="304" y="38" width="80" height="80" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+</g>
+<g text-anchor="middle">
+<text class="b" x="95" y="58">活用推進計画を定める</text><text x="95" y="76">同意取得と意見聴取</text><text x="95" y="92">公表し、農林水産</text><text x="95" y="108">大臣に送付</text>
+<text class="b" x="95" y="158">募集・選定</text><text x="95" y="174">選ぶなら公募などを検討</text>
+<text class="b" x="239" y="218">実施計画の</text><text class="b" x="239" y="236">認定を申請</text>
+<text class="b" x="95" y="282">公告・縦覧</text><text x="95" y="299">実施計画を1週間以上</text>
+<text class="b" x="95" y="350">4要件で認定</text><text x="95" y="367">認定した内容を公表</text>
+<text class="b" x="95" y="418">貸付け・占用</text><text x="95" y="435">運営権の設定</text>
+<text class="b" x="239" y="458">原状回復</text><text x="239" y="475">事業者が負担</text>
+<text class="b" x="344" y="58">協議を受け</text><text class="b" x="344" y="74">同意する</text><text x="344" y="94">水面の運営権を</text><text x="344" y="108">設ける場合</text>
+</g>
+<g stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)">
+<path d="M304,78H174"/><path d="M95,118V139"/><path d="M172,161H239V193"/><path d="M239,250V285H174"/><path d="M95,308V329"/><path d="M95,376V397"/><path d="M95,444V462H193"/>
+</g>
+</svg>

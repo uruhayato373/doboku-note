@@ -1,0 +1,16 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="発災後の対応を時間の流れで並べた図。応急給水、応急仮工事、本復旧は費用の根拠が違い、漏水調査などは大規模災害時の別の補助。">
+<style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555}.n,.n text{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}.m{text-anchor:middle}</style>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="9" refX="10" refY="4.5" orient="auto"><path d="M0,0L10,4.5L0,9z" fill="#555"/></marker></defs>
+<path d="M20,66V376" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<g class="m"><text class="b" x="20" y="60">発災</text><text x="20" y="392">時間</text>
+<text class="n" x="99" y="24">応急給水</text><text class="n" x="217" y="24">応急仮工事</text><text class="n" x="335" y="24">本復旧</text>
+<text x="99" y="42">住民に水を届ける</text><text x="217" y="42">施設を仮に動かす</text><text x="335" y="42">施設を元に戻す</text></g>
+<g stroke-width="1.5"><rect x="44" y="66" width="110" height="180" rx="8" fill="#fff3cd" stroke="#d4a017"/><g fill="#e8f0fe" stroke="#2e6da4"><rect x="162" y="66" width="110" height="180" rx="8"/><rect x="280" y="262" width="110" height="128" rx="8"/></g></g>
+<g class="m"><text class="b" x="99" y="90">給水車など</text><text x="99" y="126">水道法</text><text x="99" y="142">第39条の2の連携</text><text x="99" y="176">災害救助法の</text><text x="99" y="192">飲料水の供給に</text><text x="99" y="208">当たるかは</text><text x="99" y="224">防災担当と確認</text>
+<text class="b" x="217" y="90">負担法</text><text x="217" y="126">代替の取水施設</text><text x="217" y="142">仮設配管</text><text x="217" y="158">共同給水装置など</text><text x="217" y="194">ポンプと</text><text x="217" y="210">モーターは</text><text x="217" y="226">損料計算が原則</text>
+<text class="b" x="335" y="304">負担法</text><text x="335" y="326">査定で</text><text x="335" y="342">事業費を決定</text><text x="335" y="370">査定前の着工も可</text></g>
+<path d="M278,254H394" stroke="#b22234" stroke-width="1.5" stroke-dasharray="6 3"/>
+<g class="m"><text class="b" x="335" y="224">査定</text><text x="335" y="241">原則 2か月以内</text></g>
+<rect x="10" y="406" width="380" height="86" rx="8" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<g class="m"><text class="n" x="200" y="428">大規模災害のときの別の補助</text><text x="200" y="450">漏水調査</text><text x="200" y="467">配水管の分岐から最初の止水栓までの給水施設の復旧</text><text x="200" y="484">対象の規模と当年度の扱いは都道府県を通じて確認</text></g>
+</svg>

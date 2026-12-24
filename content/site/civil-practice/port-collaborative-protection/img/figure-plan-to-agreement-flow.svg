@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="港湾計画への記載から区域と協議会、協働防護計画の公表、認可を受けた協定までの流れを、港湾管理者と実施主体の役割に分けた図">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;font-size:11px;fill:#555}.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}</style><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<!-- doboku-note 自作。港湾法 第3条の3・第51条の6〜13 -->
+<path fill="#f5f5f5" d="M10,8H195V438H10ZM205,8H390V438H205Z"/>
+<text class="n" x="102" y="27" text-anchor="middle">港湾管理者</text>
+<text class="n" x="297" y="27" text-anchor="middle">実施主体（民間企業など）</text>
+<g fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5">
+<rect x="18" y="38" width="170" height="50" rx="6"/>
+<rect x="18" y="108" width="170" height="50" rx="6"/>
+<rect x="18" y="178" width="364" height="54" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="18" y="258" width="170" height="58" rx="6"/>
+<rect x="212" y="350" width="170" height="60" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
+<rect x="18" y="350" width="170" height="60" rx="6"/>
+</g>
+<g text-anchor="middle">
+<text class="b" x="103" y="59">港湾計画に記載（任意）</text><text x="103" y="77">高さと機能の事項・概要を公示</text>
+<text class="b" x="103" y="129">区域を定める</text><text x="103" y="147">事前の公告と公聴会</text>
+<text class="b" x="200" y="201">協働防護協議会（組織できる）</text><text x="200" y="220">管理者・実施見込者・地方公共団体などで協議</text>
+<text class="b" x="103" y="280">協働防護計画を作成</text><text x="103" y="297">遅滞なく公表し、</text><text x="103" y="310">大臣と実施主体に送付</text>
+<text class="b" x="297" y="375">協働防護協定を締結</text><text x="297" y="394">高さ・管理・費用などを定める</text>
+<text class="b" x="103" y="375">協定を認可</text><text x="103" y="392">公告して2週間の縦覧、</text><text x="103" y="405">認可を公示</text>
+<text x="297" y="129">協議会がなければ</text><text x="297" y="145">設置を要請できる</text>
+<text x="297" y="277">計画に書くには</text><text x="297" y="293">あらかじめ同意</text>
+<text x="297" y="337">全員の合意</text>
+</g>
+<g stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#ah)">
+<path d="M103,88V107"/><path d="M103,158V177"/><path d="M103,232V257"/><path d="M297,154V177"/><path d="M243,300H190"/><path d="M103,316V349"/><path d="M212,380H190"/><path d="M103,410V447"/>
+</g>
+<rect x="10" y="448" width="380" height="46" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<g text-anchor="middle"><text class="b" x="200" y="468">公示の後に施設の所有者・管理者や</text><text class="b" x="200" y="485">敷地の権利者になった人にも効力が及ぶ</text></g>
+</svg>

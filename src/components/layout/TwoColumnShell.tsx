@@ -43,6 +43,8 @@ interface TwoColumnShellProps {
   mainClassName?: string;
   /** 右サイドバーの中身。<aside> 要素・幅（w-[316px]）・表示制御（≥993px）はシェルが所有する */
   aside?: ReactNode;
+  /** 左の列（実務の手引きの目次）。1400px 以上だけ出し、そのときだけ外枠を広げて本文の幅を保つ */
+  lead?: ReactNode;
   /** 記事の右欄を本文の高さに伸ばし、下の回遊を分散する。 */
   stretchAside?: boolean;
   children: ReactNode;
@@ -53,12 +55,14 @@ export default function TwoColumnShell({
   as = 'main',
   mainClassName = 'py-10',
   aside,
+  lead,
   stretchAside = false,
   children,
 }: TwoColumnShellProps) {
   const Body = as;
   return (
-    <div className={`max-w-[1280px] mx-auto ${GUTTERS[gutter]} flex ${gutter === 'flush-mobile' ? 'gap-(--shell-gap)' : 'gap-10'} relative`}>
+    <div className={`max-w-[1280px] ${lead ? 'handbook:max-w-[1520px]' : ''} mx-auto ${GUTTERS[gutter]} flex ${gutter === 'flush-mobile' ? 'gap-(--shell-gap)' : 'gap-10'} relative`}>
+      {lead && <div className="hidden w-[240px] shrink-0 py-10 handbook:block">{lead}</div>}
       {/* 上端揃えの不変条件: aside の py-10 は main の上 padding（既定 mainClassName='py-10'、
           category は 'pt-8 sm:pt-10'＝≥993px で 40px）と同値であること。ここが唯一の縦位置供給源。
           main/aside の先頭要素に独自 margin-top を持たせない（先頭が下がって上端がズレる）。 */}

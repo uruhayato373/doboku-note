@@ -50,6 +50,18 @@ const HardHat = ({ className }: IconProps) => (
   </SvgIcon>
 );
 
+// lucide "landmark"（実務。計算・演習のヘルメットと区別する）
+const Landmark = ({ className }: IconProps) => (
+  <SvgIcon className={className}>
+    <path d="M10 18v-7" />
+    <path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z" />
+    <path d="M14 18v-7" />
+    <path d="M18 18v-7" />
+    <path d="M3 22h18" />
+    <path d="M6 18v-7" />
+  </SvgIcon>
+);
+
 const GraduationCap = ({ className }: IconProps) => (
   <SvgIcon className={className}>
     <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
@@ -120,7 +132,8 @@ function CategoryIcon({ variant, className }: { variant: string; className?: str
 const DRAWER_FOCUSABLE_SELECTOR =
   'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
-export default function Header() {
+/** practice: 実務の入口を単独の項目で出す（実務トップの棚の公開と同時・PageShell が渡す） */
+export default function Header({ practice = false }: { readonly practice?: boolean }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isCategoryOpen, setIsCategoryOpen] = useState(false);
   const categoryDropdownRef = useRef<HTMLDivElement>(null);
@@ -299,6 +312,16 @@ export default function Header() {
                   </div>
                 )}
               </div>
+
+              {practice && (
+                <Link
+                  href="/practice"
+                  className="focus-ring hidden flex-col items-center gap-1 text-(--ink-body) hover:text-(--accent) hover:bg-(--accent-fill) px-3 py-2 rounded-card-inline transition-colors lg:flex"
+                >
+                  <Landmark className="w-5 h-5" />
+                  <span className="text-px-11 font-medium">実務</span>
+                </Link>
+              )}
 
               <Link
                 href="/topics"
