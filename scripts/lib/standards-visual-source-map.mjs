@@ -2,7 +2,7 @@
  * 基準書の画面判定で、画面の表・図を原本のページに結ぶ判定（standards-visual-review.mjs から呼ぶ）。
  * 表を見出し＋3 列以下に組み直した章は、元の表 1 つが画面で複数の表になり、順番では数が合わない。
  * 組み直した表は `<section data-standard-table="standard-table-<key>-<n>">` の key で元の表（Markdown の
- * 「table-override: <key>」の印）に結び、それ以外は従来どおり出てくる順で結ぶ。
+ * 「table-override: <key>」の印）に結ぶ（同じ section の中の「測定箇所」の図も同じ・DN-1521）。それ以外は従来どおり出てくる順で結ぶ。
  */
 
 const TABLE_OVERRIDE_KEY = /^\{\/\*\s*table-override:\s*([a-f0-9]{16})\s*\*\/\}$/u;
@@ -26,7 +26,7 @@ export function standardTableKeyFromId(id) {
 export function assignSourcePages(mdElements, domElements) {
   const byKey = new Map();
   for (const e of mdElements) if (e.key && !byKey.has(e.key)) byKey.set(e.key, e);
-  const keyed = domElements.map((d) => (d.kind === 'table' && d.tableKey ? byKey.get(d.tableKey) ?? null : null));
+  const keyed = domElements.map((d) => (d.tableKey ? byKey.get(d.tableKey) ?? null : null));
   const used = new Set(keyed.filter(Boolean));
   // key で結べなかったものは従来どおり順番（数が足りない・種類が違うものは結ばない）
   const mdRest = mdElements.filter((e) => !used.has(e));
