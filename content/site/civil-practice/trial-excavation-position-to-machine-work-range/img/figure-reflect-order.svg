@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="試掘の実測から協議、範囲図の描き直し、周知を経て機械掘削に着手する順番の図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例　試掘から着手までの順番</text>
+<rect class="k" x="32" y="34" width="336" height="48" rx="6"/>
+<text class="b" x="44" y="54" text-anchor="start">1 試掘で実測する</text>
+<text class="s" x="44" y="72" text-anchor="start">平面・深さを目視で（要綱 第42）</text>
+<line x1="200" y1="82" x2="200" y2="96" stroke="#555" stroke-width="1.5"/>
+<polygon points="195,90 205,90 200,97" fill="#555"/>
+<rect class="k" x="32" y="97" width="336" height="48" rx="6"/>
+<text class="b" x="44" y="117" text-anchor="start">2 管理者と協議する</text>
+<text class="s" x="356" y="117" text-anchor="end">離れもこの協議で決める（整理）</text>
+<text class="s" x="44" y="135" text-anchor="start">防護・立会・実施区分を決める（要綱 第44）</text>
+<line x1="200" y1="145" x2="200" y2="159" stroke="#555" stroke-width="1.5"/>
+<polygon points="195,153 205,153 200,160" fill="#555"/>
+<rect class="w" x="32" y="160" width="336" height="48" rx="6"/>
+<text class="b" x="44" y="180" text-anchor="start">3 範囲図を描き直す</text>
+<text class="s" x="44" y="198" text-anchor="start">知り得た結果に適応（安衛則 第355条）</text>
+<line x1="200" y1="208" x2="200" y2="222" stroke="#555" stroke-width="1.5"/>
+<polygon points="195,216 205,216 200,223" fill="#555"/>
+<rect class="w" x="32" y="223" width="336" height="48" rx="6"/>
+<text class="b" x="44" y="243" text-anchor="start">4 作業計画を見直す</text>
+<text class="s" x="44" y="261" text-anchor="start">経路と作業方法（安衛則 第155条）</text>
+<line x1="200" y1="271" x2="200" y2="285" stroke="#555" stroke-width="1.5"/>
+<polygon points="195,279 205,279 200,286" fill="#555"/>
+<rect class="w" x="32" y="286" width="336" height="48" rx="6"/>
+<text class="b" x="44" y="306" text-anchor="start">5 周知し、路面に示す</text>
+<text class="s" x="44" y="324" text-anchor="start">作業員に伝達（要綱 第44）</text>
+<line x1="200" y1="334" x2="200" y2="348" stroke="#555" stroke-width="1.5"/>
+<polygon points="195,342 205,342 200,349" fill="#555"/>
+<rect class="j" x="32" y="349" width="336" height="48" rx="6"/>
+<text class="b" x="44" y="369" text-anchor="start">6 機械掘削を始める</text>
+<text class="s" x="44" y="387" text-anchor="start">立入禁止か誘導者（安衛則 第158条）</text>
+<rect class="k" x="24" y="420" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="430" text-anchor="start">確かめて決める段</text>
+<rect class="w" x="24" y="438" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="448" text-anchor="start">図と計画を直して伝える段（未完なら待つ）</text>
+<rect class="j" x="24" y="456" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="466" text-anchor="start">着手</text>
+</svg>

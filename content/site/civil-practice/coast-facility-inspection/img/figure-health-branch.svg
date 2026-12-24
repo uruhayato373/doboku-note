@@ -1,0 +1,54 @@
+<!-- authored 2026-12-24 doboku-note 自作 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="堤防・護岸の健全度の目安の分かれ道。Aに当たるか、次にB、全てdならD、残りはC">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:13px;font-weight:bold;fill:#222}.b{font-weight:bold;fill:#1a3a5c}.s{font-size:11px}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.da{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.su{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}.l{fill:none;stroke:#555}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<rect class="su" x="8" y="36" width="272" height="140" rx="4"/>
+<text x="18" y="56" class="b">次のどれかに当たるか</text>
+<text x="18" y="76" class="s">・防護高さが下がり機能低下が明らか</text>
+<text x="18" y="94" class="s">（余裕高の範囲内で必要高さを</text>
+<text x="29" y="112" class="s">満たす場合は除く）</text>
+<text x="18" y="130" class="s">・影響する変状があり、空洞も確認</text>
+<text x="18" y="148" class="s">・砂浜の侵食で防護機能が損なわれる</text>
+<text x="18" y="166" class="s">・砂浜が消え基礎下端や矢板が露出</text>
+<path class="l" marker-end="url(#h)" d="M280 106.0H308"/>
+<text x="294" y="100.0" class="s" text-anchor="middle">はい</text>
+<rect class="da" x="310" y="78.0" width="82" height="56" rx="4"/>
+<text x="351" y="106.0" class="n" text-anchor="middle">A</text>
+<text x="351" y="124.0" class="s" text-anchor="middle">措置段階</text>
+<path class="l" marker-end="url(#h)" d="M144 176V200"/>
+<text x="154" y="193" class="s">いいえ</text>
+<rect class="su" x="8" y="202" width="272" height="104" rx="4"/>
+<text x="18" y="222" class="b">次のどれかに当たるか</text>
+<text x="18" y="242" class="s">・aランクがあるが空洞はない</text>
+<text x="18" y="260" class="s">・スパンの8割程度がb以上</text>
+<text x="18" y="278" class="s">・砂浜の侵食で将来は防護機能が</text>
+<text x="29" y="296" class="s">損なわれると想定される</text>
+<path class="l" marker-end="url(#h)" d="M280 254.0H308"/>
+<text x="294" y="248.0" class="s" text-anchor="middle">はい</text>
+<rect class="wa" x="310" y="226.0" width="82" height="56" rx="4"/>
+<text x="351" y="254.0" class="n" text-anchor="middle">B</text>
+<text x="351" y="272.0" class="s" text-anchor="middle">予防保全段階</text>
+<path class="l" marker-end="url(#h)" d="M144 306V330"/>
+<text x="154" y="323" class="s">いいえ</text>
+<rect class="su" x="8" y="332" width="272" height="56" rx="4"/>
+<text x="18" y="352" class="b">全ての点検位置がdか</text>
+<text x="18" y="372" class="s">区間内の全位置を確認する</text>
+<path class="l" marker-end="url(#h)" d="M280 360.0H308"/>
+<text x="294" y="354.0" class="s" text-anchor="middle">はい</text>
+<rect class="po" x="310" y="332.0" width="82" height="56" rx="4"/>
+<text x="351" y="360.0" class="n" text-anchor="middle">D</text>
+<text x="351" y="378.0" class="s" text-anchor="middle">異常なし</text>
+<path class="l" marker-end="url(#h)" d="M144 388V412"/>
+<text x="154" y="405" class="s">いいえ</text>
+<rect class="br" x="8" y="414" width="272" height="40" rx="4"/>
+<text x="18" y="439" class="b">どれにも当たらない</text>
+<path class="l" marker-end="url(#h)" d="M280 434H308"/>
+<rect class="br" x="310" y="408" width="82" height="52" rx="4"/>
+<text x="351" y="432" class="n" text-anchor="middle">C</text>
+<text x="351" y="450" class="s" text-anchor="middle">要監視段階</text>
+<text x="12" y="486" class="s">目安であり、機械的な判定基準ではない。</text>
+</svg>

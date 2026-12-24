@@ -20,9 +20,9 @@
     },
     "pe-comprehensive-management": {
       "lead": "mokuji",
-      "tile": { "title1": "記述式・R8予想", "title2": "キーワード対策" },
+      "tile": { "title1": "記述式・R9予想", "title2": "キーワード対策" },
       "seasons": [
-        { "kind": "before-exam", "event": "written", "days": 42, "product": "r8-essay-forecast", "sub": "出る6テーマ×専門" },
+        { "kind": "before-exam", "event": "written", "days": 42, "product": "r8-essay-forecast", "sub": "R9とR8の予想12テーマ" },
         { "kind": "after-event", "event": "writtenResult", "days": 89, "product": "tankan-oral-complete", "title": "口頭試験の完全準備", "sub": "想定25問＋立場別の回答例" }
       ]
     },
@@ -30,7 +30,7 @@
       "lead": "mokuji",
       "tile": { "title1": "必須I・選択科目", "title2": "模範解答集" },
       "seasons": [
-        { "kind": "before-exam", "event": "written", "days": 42, "product": "pe-construction-required-magazine", "sub": "R03-R08＋R8予想" },
+        { "kind": "before-exam", "event": "written", "days": 42, "product": "pe-construction-required-magazine", "sub": "R03-R08＋R9予想" },
         { "kind": "after-event", "event": "writtenResult", "days": 89, "product": "pe-construction-oral-guide", "title": "口頭試験対策", "sub": "想定問答33問＋準備ロードマップ" }
       ]
     },

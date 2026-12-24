@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の候補Y・Z・Wの講習の有効期限と雇用開始日を、入札申込日と交代予定日に並べた時間軸。Yは期限切れ、Zは申込日の後の雇用">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の架空の例　雇用と講習の有効期限</text>
+<line stroke="#d7d7d7" x1="88.7" y1="40" x2="88.7" y2="320"/>
+<text class="s" x="88.7" y="336" text-anchor="middle">2020</text>
+<line stroke="#d7d7d7" x1="146.2" y1="40" x2="146.2" y2="320"/>
+<text class="s" x="146.2" y="336" text-anchor="middle">2022</text>
+<line stroke="#d7d7d7" x1="203.6" y1="40" x2="203.6" y2="320"/>
+<text class="s" x="203.6" y="336" text-anchor="middle">2024</text>
+<line stroke="#d7d7d7" x1="261.1" y1="40" x2="261.1" y2="320"/>
+<text class="s" x="261.1" y="336" text-anchor="middle">2026</text>
+<line stroke="#d7d7d7" x1="318.5" y1="40" x2="318.5" y2="320"/>
+<text class="s" x="318.5" y="336" text-anchor="middle">2028</text>
+<line stroke="#d7d7d7" x1="376.0" y1="40" x2="376.0" y2="320"/>
+<text class="s" x="376.0" y="336" text-anchor="middle">2030</text>
+<text class="b" x="24" y="62" text-anchor="start">候補Y</text>
+<text class="s" x="84" y="62" text-anchor="start">講習が交代日の前に切れる</text>
+<text class="s" x="24" y="84" text-anchor="start">雇用</text>
+<rect class="j" x="60.0" y="72" width="308.0" height="16"/><polygon fill="#3a7d44" points="368,70 376,80 368,90"/>
+<text class="s" x="24" y="106" text-anchor="start">講習</text>
+<rect class="r" x="130.1" y="94" width="159.7" height="16"/>
+<text class="s" x="24" y="124" text-anchor="start">Yの雇用は2015年から（左は省略）</text>
+<text class="b" x="24" y="152" text-anchor="start">候補Z</text>
+<text class="s" x="84" y="152" text-anchor="start">雇用が申込日より後</text>
+<text class="s" x="24" y="174" text-anchor="start">雇用</text>
+<rect class="r" x="277.8" y="162" width="90.2" height="16"/><polygon fill="#b22234" points="368,160 376,170 368,180"/>
+<text class="s" x="24" y="196" text-anchor="start">講習</text>
+<rect class="j" x="207.2" y="184" width="168.8" height="16"/>
+<text class="b" x="24" y="242" text-anchor="start">候補W</text>
+<text class="s" x="84" y="242" text-anchor="start">日付の条件は満たす</text>
+<text class="s" x="24" y="264" text-anchor="start">雇用</text>
+<rect class="j" x="67.1" y="252" width="300.9" height="16"/><polygon fill="#3a7d44" points="368,250 376,260 368,270"/>
+<text class="s" x="24" y="286" text-anchor="start">講習</text>
+<rect class="j" x="200.4" y="274" width="146.9" height="16"/>
+<line stroke="#2e6da4" stroke-width="2" stroke-dasharray="4 3" x1="272.0" y1="44" x2="272.0" y2="320"/>
+<line stroke="#222" stroke-width="2" x1="290.9" y1="44" x2="290.9" y2="320"/>
+<line stroke="#2e6da4" stroke-width="2" stroke-dasharray="4 3" x1="24" y1="356" x2="56" y2="356"/>
+<text class="s" x="64" y="360" text-anchor="start">入札の申込日　2026年5月20日</text>
+<line stroke="#222" stroke-width="2" x1="24" y1="374" x2="56" y2="374"/>
+<text class="s" x="64" y="378" text-anchor="start">交代の予定日　2027年1月15日</text>
+<rect class="j" x="24" y="390" width="12" height="12"/>
+<text class="s" x="44" y="400" text-anchor="start">条件を満たす期間</text>
+<rect class="r" x="24" y="408" width="12" height="12"/>
+<text class="s" x="44" y="418" text-anchor="start">その条件で外れる候補の期間</text>
+<text class="s" x="240" y="400" text-anchor="start">矢印は雇用の継続</text>
+<text class="s" x="24" y="450" text-anchor="start">講習の期限：Y 2026/12/31、Z 2029/12/31、</text>
+<text class="s" x="24" y="468" text-anchor="start">W 2028/12/31。同等の技術力は日付で決まらない</text>
+</svg>

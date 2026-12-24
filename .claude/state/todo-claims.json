@@ -8,11 +8,18 @@
   },
   "claims": [
     {
-      "id": "DN-1521",
+      "id": "DN-1349",
       "owner": "Claude Code",
       "session": "fa465be51775f295f50b6540",
-      "startedAt": "2026-12-23T21:43:19.382Z",
-      "branch": "fix/validate-mdx-parallel-2026-12-24"
+      "startedAt": "2026-12-24T05:36:28.598Z",
+      "branch": "develop"
+    },
+    {
+      "id": "DN-1049",
+      "owner": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "startedAt": "2026-12-24T06:28:42.797Z",
+      "branch": "develop"
     }
   ]
 }

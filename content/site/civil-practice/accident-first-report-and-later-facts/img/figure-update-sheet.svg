@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="三項目が第1報から第3報へ改まる更新票の図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の事故）　上書きせず行を足す</text>
+<text class="b" x="24" y="52" text-anchor="start">発生時刻</text>
+<rect class="w" x="24" y="60" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="77" text-anchor="start">第1報 14:20</text>
+<text x="34" y="94" text-anchor="start">14:05ごろ（推定）</text>
+<rect class="j" x="24" y="108" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="125" text-anchor="start">第2報 15:30</text>
+<text x="34" y="142" text-anchor="start">13:58（確認：監視カメラ）</text>
+<text class="b" x="24" y="174" text-anchor="start">けがの状態</text>
+<rect class="g" x="24" y="182" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="199" text-anchor="start">第1報 14:20</text>
+<text x="34" y="216" text-anchor="start">意識はある（伝聞）</text>
+<rect class="g" x="24" y="230" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="247" text-anchor="start">第3報 17:40</text>
+<text x="34" y="264" text-anchor="start">右足の骨折（伝聞：病院の診断）</text>
+<text class="b" x="24" y="296" text-anchor="start">歩道の影響</text>
+<rect class="g" x="24" y="304" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="321" text-anchor="start">第1報 14:20</text>
+<text x="34" y="338" text-anchor="start">影響なし（伝聞）</text>
+<rect class="g" x="24" y="352" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="369" text-anchor="start">第2報 15:30</text>
+<text x="34" y="386" text-anchor="start">亀裂と沈下、幅を狭める（伝聞）</text>
+<rect class="g" x="24" y="400" width="352" height="42" rx="5"/>
+<text class="s" x="34" y="417" text-anchor="start">第3報 17:40</text>
+<text x="34" y="434" text-anchor="start">通行止めにした（伝聞）</text>
+<rect class="g" x="24" y="456" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="466" text-anchor="start">伝聞</text>
+<rect class="w" x="110" y="456" width="12" height="12" rx="5"/>
+<text class="s" x="130" y="466" text-anchor="start">推定</text>
+<rect class="j" x="260" y="456" width="12" height="12" rx="5"/>
+<text class="s" x="280" y="466" text-anchor="start">確認</text>
+</svg>

@@ -1,0 +1,50 @@
+<!-- authored 2026-12-24 doboku-note 自作。本文の判断の順を図にしたもの -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設備と土木の評価から総合的健全度を決める流れ。該当する条件を上から順に当てはめる">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:14px;font-weight:bold;fill:#222}.b{font-weight:bold;fill:#1a3a5c}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.da{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.su{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}.go{fill:none;stroke:#2e6da4;stroke-width:2}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<text x="10" y="22" class="n">上から順に当てはめ、当たった所で決まる</text>
+<text x="10" y="42" class="">設備は×・△1〜△3・○、土木構造物はA〜D</text>
+<rect x="10" y="56" width="206" height="72" rx="6" class="su"/>
+<text x="113" y="88" text-anchor="middle" class="n">設備が×、または</text>
+<text x="113" y="106" text-anchor="middle" class="n">土木構造物がA</text>
+<rect x="262" y="56" width="128" height="72" rx="6" class="da"/>
+<text x="326" y="88" text-anchor="middle" class="n">A*</text>
+<text x="326" y="106" text-anchor="middle" class="b">措置段階</text>
+<path d="M216,92H260" class="go" marker-end="url(#h)"/>
+<text x="224" y="84" class="b">はい</text>
+<path d="M113,128V158" class="go" marker-end="url(#h)"/>
+<text x="122" y="148" class="b">いいえ</text>
+<rect x="10" y="160" width="206" height="72" rx="6" class="su"/>
+<text x="113" y="192" text-anchor="middle" class="n">設備が△1か△2、</text>
+<text x="113" y="210" text-anchor="middle" class="n">または土木構造物がB</text>
+<rect x="262" y="160" width="128" height="72" rx="6" class="wa"/>
+<text x="326" y="192" text-anchor="middle" class="n">B*</text>
+<text x="326" y="210" text-anchor="middle" class="b">予防保全段階</text>
+<path d="M216,196H260" class="go" marker-end="url(#h)"/>
+<text x="224" y="188" class="b">はい</text>
+<path d="M113,232V262" class="go" marker-end="url(#h)"/>
+<text x="122" y="252" class="b">いいえ</text>
+<rect x="10" y="264" width="206" height="72" rx="6" class="su"/>
+<text x="113" y="296" text-anchor="middle" class="n">設備が△3、</text>
+<text x="113" y="314" text-anchor="middle" class="n">または土木構造物がC</text>
+<rect x="262" y="264" width="128" height="72" rx="6" class="br"/>
+<text x="326" y="296" text-anchor="middle" class="n">C*</text>
+<text x="326" y="314" text-anchor="middle" class="b">要監視段階</text>
+<path d="M216,300H260" class="go" marker-end="url(#h)"/>
+<text x="224" y="292" class="b">はい</text>
+<path d="M113,336V366" class="go" marker-end="url(#h)"/>
+<text x="122" y="356" class="b">いいえ</text>
+<rect x="10" y="368" width="206" height="72" rx="6" class="su"/>
+<text x="113" y="400" text-anchor="middle" class="n">残るのは</text>
+<text x="113" y="418" text-anchor="middle" class="n">設備○かつ土木D</text>
+<rect x="262" y="368" width="128" height="72" rx="6" class="po"/>
+<text x="326" y="400" text-anchor="middle" class="n">D*</text>
+<text x="326" y="418" text-anchor="middle" class="b">異常なし</text>
+<path d="M216,404H260" class="go" marker-end="url(#h)"/>
+<text x="10" y="470" class="">一般点検設備を持つ水門・陸閘の場合</text>
+<text x="10" y="490" class="">致命的な部位ごとの評価は、最も厳しいもので代表</text>
+</svg>
