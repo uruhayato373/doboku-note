@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="発災前と復興期で使う計画の対応" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif">
+<defs><marker id="b" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8z" fill="#2e6da4"/></marker><marker id="g" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8z" fill="#3a7d44"/></marker></defs>
+<rect x="0" y="0" width="400" height="328" fill="#f5f5f5"/>
+<text x="16" y="22" font-size="14" fill="#1a3a5c" text-anchor="start" font-weight="bold">平時（発災前）</text>
+<rect x="12" y="36" width="176" height="92" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="100" y="58" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">立地適正化計画の</text>
+<text x="100" y="76" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">防災指針</text>
+<text x="100" y="98" font-size="11" fill="#555" text-anchor="middle">居住や都市機能の誘導を</text>
+<text x="100" y="114" font-size="11" fill="#555" text-anchor="middle">図るための防災の指針</text>
+<rect x="212" y="36" width="176" height="92" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="300" y="58" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">地域防災計画</text>
+<text x="300" y="82" font-size="11" fill="#555" text-anchor="middle">今の市街地が前提</text>
+<text x="300" y="100" font-size="11" fill="#555" text-anchor="middle">被害をできるだけ</text>
+<text x="300" y="116" font-size="11" fill="#555" text-anchor="middle">小さくする</text>
+<path d="M100 128V196" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#b)"/>
+<text x="108" y="158" font-size="11" fill="#555" text-anchor="start">災害リスクの</text>
+<text x="108" y="174" font-size="11" fill="#555" text-anchor="start">分析で参考にする</text>
+<rect x="12" y="198" width="240" height="100" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="132" y="224" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">事前復興まちづくり計画</text>
+<text x="132" y="250" font-size="11" fill="#555" text-anchor="middle">大規模な災害で被害が出て、</text>
+<text x="132" y="267" font-size="11" fill="#555" text-anchor="middle">そこから復興することが前提</text>
+<text x="132" y="286" font-size="11" fill="#555" text-anchor="middle">平時に考えておく</text>
+<path d="M340 128V376" fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#b)"/>
+<text x="332" y="238" font-size="11" fill="#555" text-anchor="end">復旧復興の</text>
+<text x="332" y="254" font-size="11" fill="#555" text-anchor="end">事項も定める</text>
+<path d="M0 328H400" stroke="#b22234" stroke-width="3" stroke-dasharray="10 5"/>
+<rect x="160" y="316" width="80" height="24" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="200" y="333" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">発災</text>
+<path d="M100 298V376" fill="none" stroke="#3a7d44" stroke-width="3" marker-end="url(#g)"/>
+<text x="108" y="360" font-size="12" fill="#222" text-anchor="start" font-weight="bold">下敷きにする</text>
+<text x="394" y="350" font-size="14" fill="#1a3a5c" text-anchor="end" font-weight="bold">復興期</text>
+<rect x="12" y="378" width="240" height="66" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="132" y="405" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">被災後の</text>
+<text x="132" y="425" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">復興まちづくり計画</text>
+<rect x="276" y="378" width="112" height="66" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="332" y="398" font-size="12" fill="#222" text-anchor="middle">地域防災計画の</text>
+<text x="332" y="416" font-size="12" fill="#222" text-anchor="middle">復旧復興の</text>
+<text x="332" y="434" font-size="12" fill="#222" text-anchor="middle">事項別の計画</text>
+<text x="200" y="472" font-size="12" fill="#555" text-anchor="middle">事前の計画は検討のたたき台。</text>
+<text x="200" y="490" font-size="12" fill="#555" text-anchor="middle">実際の復興がそのとおりになるとは限らない</text>
+</svg>

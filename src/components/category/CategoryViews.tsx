@@ -9,6 +9,8 @@ import { type DocGroup } from '@/lib/category-groups';
 import { DocSection } from '@/components/category/CategorySections';
 import { resolveCurriculum, resolveKeywordSection, resolveTextbookChapters } from '@/lib/category-curriculum';
 import { CurriculumSection, CurriculumList, CareerSection, ExamGuideSection } from '@/components/category/CurriculumSections';
+import PracticeShelves from '@/components/category/PracticeShelves';
+import { practiceShelves } from '@/lib/practice-handbook';
 import { KeywordSection } from '@/components/category/KeywordSections';
 import PeConstructionRoadmap from '@/components/category/PeConstructionRoadmap';
 import { quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
@@ -141,9 +143,12 @@ export function PracticeView({ groups, sectionBreaks = [] }: { groups: DocGroup[
   const curriculum = resolveCurriculum(category, guideGroup?.docs ?? []);
   const restDocs = [...(curriculum.examGuide?.docs ?? []), ...curriculum.unassigned];
   const others = groups.filter(g => g.key !== 'guide');
+  const shelves = practiceShelves();
   return (
     <>
-      <FieldsSection curriculum={curriculum} requireDocs previewFirst />
+      {shelves && curriculum.fields
+        ? <PracticeShelves shelves={shelves} blocks={curriculum.fields.blocks} />
+        : <FieldsSection curriculum={curriculum} requireDocs previewFirst />}
       {restDocs.length > 0 && (
         <CurriculumSection id="guide" title="その他の実務ノート" count={restDocs.length}>
           <CurriculumList blocks={[{ docs: restDocs }]} />

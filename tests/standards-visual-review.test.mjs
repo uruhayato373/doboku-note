@@ -194,6 +194,8 @@ test('assignSourcePages: 組み直した表は key で、組み直していな�
   // 元の表 2 つが画面で 5 つの表になる（数は合わない）
   const dom = [k1, k1, k1, k2, k2].map((k) => ({ kind: 'table', tableKey: k }));
   assert.deepEqual(assignSourcePages(mdElements, dom), [[10], [10], [10], [11, 12], [11, 12]]);
+  // 同じ section の中の図（Markdown には無い「測定箇所」の図）も、その表のページに結ぶ
+  assert.deepEqual(assignSourcePages(mdElements, [dom[0], { kind: 'figure', tableKey: k1 }, dom[3]]), [[10], [10], [11, 12]]);
 });
 
 test('assignSourcePages: 組み直していない章は従来どおり順番（数が足りなければ全部 null）', async () => {

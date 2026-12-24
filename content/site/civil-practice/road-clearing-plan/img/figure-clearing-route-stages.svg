@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="3段階の啓開ルートと目標時間を拠点につなぐ模式図" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif">
+<text x="12" y="20" font-size="13" fill="#222" text-anchor="start" font-weight="bold">架空の例</text>
+<rect x="130" y="10" width="140" height="36" rx="6" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="200" y="33" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">被災地の外</text>
+<path d="M200 46V146" fill="none" stroke="#b22234" stroke-width="8"/>
+<rect x="10" y="66" width="166" height="54" rx="6" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="93" y="88" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">1　広域支援ルート</text>
+<text x="93" y="108" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">概ね24時間以内</text>
+<ellipse cx="200" cy="350" rx="188" ry="124" fill="#f5f5f5" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="96" y="286" font-size="13" fill="#1a3a5c" text-anchor="middle" font-weight="bold">被災地</text>
+<path d="M200 146V254" fill="none" stroke="#d4a017" stroke-width="8"/>
+<rect x="224" y="160" width="166" height="54" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="307" y="182" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">2　被災地進出ルート</text>
+<text x="307" y="202" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">概ね48時間以内</text>
+<path d="M200 254V410M200 290L104 318M200 290L300 318M200 372L98 396M200 372L302 396" fill="none" stroke="#2e6da4" stroke-width="4"/>
+<circle cx="200" cy="254" r="8" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="58" y="304" width="76" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="96.0" y="325" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">市役所</text>
+<rect x="266" y="304" width="76" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="304.0" y="325" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">病院</text>
+<rect x="52" y="382" width="76" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="90.0" y="403" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">消防</text>
+<rect x="270" y="382" width="76" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="308.0" y="403" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">避難所</text>
+<rect x="146" y="402" width="108" height="32" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="200.0" y="423" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">物資の集積場所</text>
+<rect x="96" y="440" width="208" height="48" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="200" y="459" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">3　被災地内ルート</text>
+<text x="200" y="479" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">概ね72時間以内（拠点を結ぶ）</text>
+</svg>

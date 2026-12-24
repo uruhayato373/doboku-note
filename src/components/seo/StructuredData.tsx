@@ -6,6 +6,7 @@ import { CONTACT_EMAIL, SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { getCategoryBySlug, getCategoryHubPath, getCategoryLabel } from '@/lib/categories';
 import { categoryBreadcrumbHead } from '@/lib/category-breadcrumb';
 import { getPublicDocPath } from '@/lib/content-routes';
+import { handbookOfDoc, handbookPath } from '@/lib/practice-handbook';
 import { normalizeFaqs, type DocFaq } from '@/lib/doc-faqs';
 import { docLatestAt, docPublishedAt } from '@/lib/doc-dates';
 import { getOgpImageUrl } from '@/lib/r2-image-loader';
@@ -47,6 +48,17 @@ function generateBreadcrumbSchema(
       position: items.length + 1,
       name: getCategoryLabel(category),
       item: `${baseUrl}${getCategoryHubPath(category)}`,
+    });
+  }
+
+  // 手引き（道路・河川）に入る実務記事は、画面のパンくずと同じく手引きの段を入れる
+  const handbook = handbookOfDoc(meta.slug)?.handbook;
+  if (handbook) {
+    items.push({
+      "@type": "ListItem",
+      position: items.length + 1,
+      name: handbook.title,
+      item: `${baseUrl}${handbookPath(handbook)}`,
     });
   }
 

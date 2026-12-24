@@ -21799,6 +21799,40 @@
       "note": "総監の記事650本の参照先と集計を2027年版へ移した（2026-12-24）。外れた23語は2026年版への参照を残し注記した。残る判断: noteの変更点の記事を新しく書くか改訂するか／追加語のうち個別ページを作る語（候補 約14語）／本番反映",
       "verification": null,
       "commit": "e4d0f08a09cc"
+    },
+    {
+      "id": "DN-1531",
+      "at": "2026-12-24",
+      "task": "CI の validate-mdx が 180 秒の上限に達し、本番公開を止めることがある",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 2078 の CI で validate-mdx が 67.1 秒（上限 180 秒の半分以下）・全件検査と 0 件不合格のテスト 3 件が合格",
+      "commit": "aad584982a81",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/validate-mdx.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1521",
+      "at": "2026-12-24",
+      "task": "施工管理基準の「測定箇所」の図を原本から切り出して表の節に入れ、不合格の12章を判定し直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24: 測定箇所の図 125 枚を本番へ反映し、不合格の 12 章を本番の画面で判定し直した。11 章が合格。残る 3-5 章は図でなく、薄層カラー舗装工（13-3〜13-5）の測定基準の 1 欄が厚さと幅に分かれていたのが原因で、表の JSON 3 件を原本 p.114〜116 に合わせて直した。本番反映の後に 3-5 章だけ判定し直して閉じる",
+      "verification": null,
+      "commit": "aad584982a81"
     }
   ]
 }

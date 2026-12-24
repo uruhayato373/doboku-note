@@ -1,0 +1,46 @@
+<!-- authored 2026-12-24 doboku-note 自作。本文の論点を模式化（国の資料の図の構図は使っていない） -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="陸閘を廃止して堤防を閉じ、歩行者は階段、車両はスロープで通行を残す断面の模式図">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:14px;font-weight:bold;fill:#222}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}.s{font-size:11px}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.da{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.su{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}.wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}
+.l{fill:none;stroke:#555;stroke-width:1.5}.d{fill:none;stroke:#8a8a8a;stroke-width:1.5;stroke-dasharray:4 3}
+.go{fill:none;stroke:#2e6da4;stroke-width:2}.red{fill:none;stroke:#b22234;stroke-width:2;stroke-dasharray:6 3}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<text x="10" y="18" class="n">今: 陸閘（開口部を扉で閉める）</text>
+<path d="M10,130H390" class="l"/>
+<text x="14" y="148">海側</text>
+<text x="386" y="148" text-anchor="end">陸側</text>
+<rect x="184" y="56" width="32" height="74" class="d"/>
+<rect x="194" y="58" width="12" height="72" class="wa"/>
+<circle cx="70" cy="105" r="4" class="br"/><path d="M70,109V121L65,130M70,121L75,130M64,113H76" class="go"/>
+<path d="M270,125v-8h7l5,-8h13l6,8h7v8z" class="br"/><circle cx="279" cy="126" r="4" class="wall"/><circle cx="299" cy="126" r="4" class="wall"/>
+<path d="M88,116H180" class="go" marker-end="url(#h)"/>
+<path d="M262,116H220" class="go" marker-end="url(#h)"/>
+<text x="222" y="66">扉（開閉の操作が要る）</text>
+<text x="200" y="148" text-anchor="middle">地盤の高さのまま通る</text>
+<text x="10" y="184" class="n">歩行者だけなら: 堤防を閉じて階段</text>
+<path d="M10,300H390" class="l"/>
+<text x="14" y="318">海側</text>
+<text x="386" y="318" text-anchor="end">陸側</text>
+<path d="M104,300h14v-12h14v-12h14v-12h14v-12h14v-12h14v-12h32v12h14v12h14v12h14v12h14v12h14v12h14z" class="po"/>
+<rect x="188" y="228" width="24" height="72" class="wall"/>
+<circle cx="66" cy="275" r="4" class="br"/><path d="M66,279V291L61,300M66,291L71,300M60,283H72" class="go"/>
+<circle cx="153" cy="239" r="4" class="br"/><path d="M153,243V255L148,264M153,255L158,264M147,247H159" class="go"/>
+<text x="228" y="218">堤防は切れ目なし</text>
+<path d="M226,218L206,229" class="l"/>
+<text x="200" y="318" text-anchor="middle">扉の操作はなくなる</text>
+<text x="10" y="354" class="n">車両も通すなら: 堤防を閉じてスロープ</text>
+<path d="M10,464H390" class="l"/>
+<text x="14" y="482">海側</text>
+<text x="386" y="482" text-anchor="end">陸側</text>
+<path d="M50,464L184,404H216L350,464z" class="po"/>
+<rect x="188" y="404" width="24" height="60" class="wall"/>
+<g transform="translate(94,444.3) rotate(-24.1)">
+<path d="M0,-5v-8h7l5,-8h13l6,8h7v8z" class="br"/><circle cx="9" cy="-4" r="4" class="wall"/><circle cx="29" cy="-4" r="4" class="wall"/>
+</g>
+<text x="228" y="394">車両はスロープで越える</text>
+<path d="M270,400L270,425" class="l"/>
+<text x="200" y="492" class="s" text-anchor="middle">断面の模式図。寸法・勾配は表していない</text>
+</svg>

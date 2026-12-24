@@ -1,0 +1,99 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="片側2車線の道路の平面図で、全車種の両方向の交通量から大型車、一方向、1車線当たりへ絞る4段階の図" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="11" fill="#222">
+<rect width="400" height="500" fill="#ffffff"/>
+<text text-anchor="middle" x="200" y="20" font-size="13" font-weight="bold">片側2車線以下の場合（台数は模式）</text>
+<rect x="130" y="34" width="250" height="84" fill="#ffffff" stroke="#555"/>
+<line x1="130" y1="76" x2="380" y2="76" stroke="#555" stroke-width="2.5"/>
+<line x1="130" y1="55" x2="380" y2="55" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<line x1="130" y1="97" x2="380" y2="97" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<text text-anchor="middle" x="66" y="64" font-weight="bold" font-size="13">1. 全車種</text>
+<text text-anchor="middle" x="66" y="84" font-size="12" fill="#1a3a5c">両方向の合計</text>
+<rect x="212" y="38" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="255" y="38" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="345" y="38" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="152" y="59" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="282" y="59" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="342" y="59" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="222" y="80" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="338" y="80" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="148" y="101" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="190" y="101" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="318" y="101" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="150" y="38" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="300" y="38" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="215" y="59" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="170" y="80" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="280" y="80" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="235" y="101" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<path d="M387 49l8 6l-8 6z" fill="#555"/>
+<path d="M395 91l-8 6l8 6z" fill="#555"/>
+<path d="M57 102h18v22h8l-17 17l-17-17h8z" fill="#2e6da4"/>
+<rect x="130" y="151" width="250" height="84" fill="#ffffff" stroke="#555"/>
+<line x1="130" y1="193" x2="380" y2="193" stroke="#555" stroke-width="2.5"/>
+<line x1="130" y1="172" x2="380" y2="172" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<line x1="130" y1="214" x2="380" y2="214" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<text text-anchor="middle" x="66" y="181" font-weight="bold" font-size="13">2. 大型車だけ</text>
+<text text-anchor="middle" x="66" y="201" font-size="12" fill="#1a3a5c">両方向の合計</text>
+<rect x="212" y="155" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="255" y="155" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="345" y="155" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="152" y="176" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="282" y="176" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="342" y="176" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="222" y="197" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="338" y="197" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="148" y="218" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="190" y="218" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="318" y="218" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="150" y="155" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="300" y="155" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="215" y="176" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="170" y="197" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="280" y="197" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="235" y="218" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<path d="M387 166l8 6l-8 6z" fill="#555"/>
+<path d="M395 208l-8 6l8 6z" fill="#555"/>
+<path d="M57 219h18v22h8l-17 17l-17-17h8z" fill="#2e6da4"/>
+<rect x="130" y="268" width="250" height="84" fill="#ffffff" stroke="#555"/>
+<line x1="130" y1="310" x2="380" y2="310" stroke="#555" stroke-width="2.5"/>
+<line x1="130" y1="289" x2="380" y2="289" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<line x1="130" y1="331" x2="380" y2="331" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<text text-anchor="middle" x="66" y="298" font-weight="bold" font-size="13">3. 大型車だけ</text>
+<text text-anchor="middle" x="66" y="318" font-size="12" fill="#1a3a5c">一方向</text>
+<rect x="212" y="272" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="255" y="272" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="345" y="272" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="152" y="293" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="282" y="293" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="342" y="293" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="222" y="314" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="338" y="314" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="148" y="335" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="190" y="335" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="318" y="335" width="22" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="150" y="272" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="300" y="272" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="215" y="293" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="170" y="314" width="40" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="280" y="314" width="40" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<rect x="235" y="335" width="40" height="13" fill="#f5f5f5" stroke="#d7d7d7" rx="3"/>
+<path d="M387 283l8 6l-8 6z" fill="#555"/>
+<path d="M395 325l-8 6l8 6z" fill="#d7d7d7"/>
+<path d="M57 336h18v22h8l-17 17l-17-17h8z" fill="#2e6da4"/>
+<rect x="130" y="385" width="250" height="84" fill="#ffffff" stroke="#555"/>
+<line x1="130" y1="427" x2="380" y2="427" stroke="#555" stroke-width="2.5"/>
+<line x1="130" y1="406" x2="380" y2="406" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<line x1="130" y1="448" x2="380" y2="448" stroke="#d7d7d7" stroke-dasharray="8 6"/>
+<rect x="131" y="386" width="248" height="19" fill="#fff3cd"/>
+<text text-anchor="middle" x="66" y="415" font-weight="bold" font-size="13">4. 大型車だけ</text>
+<text text-anchor="middle" x="66" y="435" font-size="12" fill="#1a3a5c">1車線当たり</text>
+<rect x="150" y="389" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="215" y="389" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<rect x="300" y="389" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<path d="M387 400l8 6l-8 6z" fill="#555"/>
+<path d="M395 442l-8 6l8 6z" fill="#d7d7d7"/>
+<rect x="20" y="456" width="40" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<text x="68" y="467" font-size="12">大型車</text>
+<rect x="29" y="477" width="22" height="13" fill="#e8f0fe" stroke="#2e6da4" rx="3"/>
+<text x="68" y="488" font-size="12">小型車</text>
+<text text-anchor="middle" x="255" y="490" font-size="12" fill="#1a3a5c">台/日・方向（舗装計画交通量の単位）</text>
+</svg>

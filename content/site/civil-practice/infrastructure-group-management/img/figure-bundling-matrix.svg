@@ -1,0 +1,83 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="単独と複数の自治体、単一と多分野の2軸で、束ねる業務の範囲を比べた図。従来の包括委託は手引きの主な範囲の外、広域連携と多分野連携とその両方が群マネ">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555;text-anchor:middle}.b{font-weight:bold;fill:#1a3a5c}.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.l{text-anchor:start}.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.su{fill:#f5f5f5;stroke:#d7d7d7}</style></defs>
+<text x="228" y="18" class="n">自治体の枠を越える →</text>
+<text x="139" y="38">単独の自治体</text>
+<text x="311" y="38">複数の自治体</text>
+<text x="28" y="135" class="b">単一の</text>
+<text x="28" y="150" class="b">分野</text>
+<text x="28" y="325" class="b">多分野</text>
+<text x="28" y="365" class="n">↓</text>
+<text x="28" y="383">分野の</text>
+<text x="28" y="398">枠を</text>
+<text x="28" y="413">越える</text>
+<rect class="su" x="56" y="48" width="166" height="184" rx="8"/>
+<text x="139" y="67" class="n">従来の包括委託</text>
+<text x="130" y="88">A市</text>
+<text x="182" y="88">B町</text>
+<text x="80" y="113">道路</text>
+<rect x="106" y="96" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="158" y="96" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<text x="80" y="143">河川</text>
+<rect x="106" y="126" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="158" y="126" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<text x="80" y="173">公園</text>
+<rect x="106" y="156" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="158" y="156" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="103" y="93" width="54" height="30" rx="5" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="139" y="203">手引きが主に扱う</text>
+<text x="139" y="219">範囲の外側</text>
+<rect class="br" x="228" y="48" width="166" height="184" rx="8"/>
+<text x="311" y="67" class="n">広域連携</text>
+<text x="302" y="88">A市</text>
+<text x="354" y="88">B町</text>
+<text x="252" y="113">道路</text>
+<rect x="278" y="96" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="330" y="96" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<text x="252" y="143">河川</text>
+<rect x="278" y="126" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="330" y="126" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<text x="252" y="173">公園</text>
+<rect x="278" y="156" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="330" y="156" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="275" y="93" width="106" height="30" rx="5" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="311" y="203">自治体をまたいで</text>
+<text x="311" y="219">同じ分野を束ねる</text>
+<rect class="br" x="56" y="238" width="166" height="184" rx="8"/>
+<text x="139" y="257" class="n">多分野連携</text>
+<text x="130" y="278">A市</text>
+<text x="182" y="278">B町</text>
+<text x="80" y="303">道路</text>
+<rect x="106" y="286" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="158" y="286" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<text x="80" y="333">河川</text>
+<rect x="106" y="316" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="158" y="316" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<text x="80" y="363">公園</text>
+<rect x="106" y="346" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="158" y="346" width="48" height="24" rx="3" fill="#fff" stroke="#8a8a8a"/>
+<rect x="103" y="283" width="54" height="90" rx="5" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="139" y="393">一つの自治体で</text>
+<text x="139" y="409">分野をまたいで束ねる</text>
+<rect class="po" x="228" y="238" width="166" height="184" rx="8"/>
+<text x="311" y="257" class="n">広域＋多分野</text>
+<text x="302" y="278">A市</text>
+<text x="354" y="278">B町</text>
+<text x="252" y="303">道路</text>
+<rect x="278" y="286" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="330" y="286" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<text x="252" y="333">河川</text>
+<rect x="278" y="316" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="330" y="316" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<text x="252" y="363">公園</text>
+<rect x="278" y="346" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="330" y="346" width="48" height="24" rx="3" fill="#2e6da4" stroke="#8a8a8a"/>
+<rect x="275" y="283" width="106" height="90" rx="5" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="311" y="393">両方を重ねる形</text>
+<rect class="br" x="58" y="440" width="20" height="14" rx="3"/>
+<rect class="po" x="84" y="440" width="20" height="14" rx="3"/>
+<text x="112" y="451" class="b l">群マネ</text>
+<rect x="200" y="440" width="20" height="14" rx="3" fill="#2e6da4"/>
+<rect x="200" y="440" width="20" height="14" rx="3" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="228" y="451" class="l">まとめて扱う業務</text>
+<text x="200" y="480">道路・河川・公園とA市・B町の組合せは架空の例</text>
+</svg>

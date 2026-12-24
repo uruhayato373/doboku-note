@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-23T01:33:49.315Z",
+  "fetchedAt": "2026-12-24T00:30:47.954Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -4122,8 +4122,8 @@
     },
     {
       "date": "2026-12-22",
-      "fetchedAt": "2026-12-23T01:22:28.423Z",
-      "sessions": 648,
+      "fetchedAt": "2026-12-24T00:30:47.954Z",
+      "sessions": 641,
       "organic": {
         "google": {
           "sessions": 79,
@@ -4132,7 +4132,7 @@
           "noteClicks": 1
         },
         "bing": {
-          "sessions": 342,
+          "sessions": 343,
           "answerReveals": 129,
           "nextNav": 76,
           "noteClicks": 1
@@ -4156,6 +4156,44 @@
         "internal_nav_click": 175,
         "qualification_bridge_impression": 123,
         "qualification_bridge_click": 0
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "fetchedAt": "2026-12-24T00:30:47.954Z",
+      "sessions": 658,
+      "organic": {
+        "google": {
+          "sessions": 114,
+          "answerReveals": 47,
+          "nextNav": 38,
+          "noteClicks": 2
+        },
+        "bing": {
+          "sessions": 331,
+          "answerReveals": 87,
+          "nextNav": 86,
+          "noteClicks": 3
+        },
+        "yahoo": {
+          "sessions": 37,
+          "answerReveals": 31,
+          "nextNav": 20,
+          "noteClicks": 2
+        },
+        "other": {
+          "sessions": 9,
+          "answerReveals": 0,
+          "nextNav": 0,
+          "noteClicks": 0
+        }
+      },
+      "events": {
+        "answer_reveal": 257,
+        "note_cta_click": 11,
+        "internal_nav_click": 222,
+        "qualification_bridge_impression": 90,
+        "qualification_bridge_click": 1
       }
     }
   ]

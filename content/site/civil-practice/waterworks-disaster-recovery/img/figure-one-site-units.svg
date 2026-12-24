@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="単独の水道系統で一箇所を数える模式図。導水の区間と送水・配水の区域は別の単位で、浄水場は1箇所。単位内の被災は離れていても1箇所、単位をまたぐと近くても別。">
+<style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#555}.n,.n text{font-size:13px;font-weight:bold;fill:#1a3a5c}.b{font-size:12px;font-weight:bold;fill:#1a3a5c}.m{text-anchor:middle}</style>
+<text class="m" x="200" y="16">単独の系統の模式図（架空の例）・×は被災箇所</text>
+<g stroke-width="1.5" stroke-dasharray="5 3"><rect x="6" y="26" width="190" height="380" rx="8" fill="#e8f0fe" stroke="#2e6da4"/><rect x="204" y="26" width="190" height="380" rx="8" fill="#d0e8d0" stroke="#3a7d44"/></g>
+<g class="m"><text class="n" x="101" y="48">導水の区間</text><text class="n" x="299" y="48">送水・配水の区域</text></g>
+<g fill="none" stroke="#2e6da4" stroke-width="6"><path d="M150,92V430H156"/><path d="M244,430H250V92M282,78H330V250M330,185H376"/></g>
+<g fill="#fff" stroke="#1a3a5c" stroke-width="1.5"><rect x="112" y="64" width="76" height="28" rx="4"/><rect x="220" y="64" width="62" height="28" rx="4"/><rect x="156" y="414" width="88" height="34" rx="4"/></g>
+<g class="m"><text class="b" x="150" y="83">取水</text><text class="b" x="251" y="83">配水池</text><text class="b" x="200" y="436">浄水場</text><text x="362" y="170">配水管</text><text x="278" y="240">送水管</text></g>
+<g stroke="#b22234" stroke-width="4"><path d="M142,122l16,16m0,-16l-16,16M142,332l16,16m0,-16l-16,16M242,332l16,16m0,-16l-16,16M344,177l16,16m0,-16l-16,16"/></g>
+<g stroke="#555" fill="none"><path d="M128,130V340M122,130h12M122,340h12"/><path d="M165,340H235M165,334v12M235,334v12"/></g>
+<g text-anchor="end"><text class="b" x="120" y="220">100m以上</text><text x="120" y="237">離れていても</text><text x="120" y="253">同じ単位</text></g>
+<text class="b m" x="200" y="322">100m未満</text>
+<g class="m"><text class="b" x="75" y="372">区間内は</text><text class="b" x="75" y="389">まとめて1箇所</text><text class="b" x="325" y="372">区域内は</text><text class="b" x="325" y="389">まとめて1箇所</text><text x="200" y="364">単位が違えば別</text><text class="b" x="200" y="466">浄水場は1箇所と数える</text><text x="200" y="488">複数の系統をつなぐ場合は、まとめ方が変わる</text></g>
+</svg>

@@ -17,6 +17,7 @@
 import type { ReactNode } from 'react';
 import Header from './Header';
 import Footer from './Footer';
+import { practiceShelves } from '@/lib/practice-handbook';
 
 type PageShellVariant = 'default' | 'content' | 'article';
 type RailWidth = '780' | '820' | '860';
@@ -74,7 +75,7 @@ export default function PageShell({
   return (
     <div className="min-h-screen flex flex-col bg-(--bg) transition-colors duration-300">
       {beforeHeader}
-      <Header />
+      <Header practice={practiceShelves() !== null} />
       {region}
       <Footer />
     </div>

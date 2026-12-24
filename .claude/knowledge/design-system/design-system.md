@@ -266,7 +266,7 @@
 | 用途 | 基準 |
 |---|---|
 | Site shell（外枠） | `max-w-[1280px]` + `px-4 sm:px-6 lg:px-10`（真実源 = `layout/container.ts` の `WIDE_CONTAINER`。最大幅と余白は同じ要素に付ける。手書きで分けると 1280px を超える幅で中身が左右 40px 広がる＝`npm run site-visual-review` の edge） |
-| Article shell（2カラム） | `max-w-[1280px]` + カラム間 `gap-10`(40px)。記事（`flush-mobile`）は外周 `--shell-gutter`・列間 `--shell-gap`。真実源 = `TwoColumnShell` |
+| Article shell（2カラム） | `max-w-[1280px]` + カラム間 `gap-10`(40px)。実務の手引きの記事だけ `lead` で左に目次（240px）を足し、`handbook:`（≥1400px）で `max-w-[1520px]` に広げる。記事（`flush-mobile`）は外周 `--shell-gutter`・列間 `--shell-gap`。真実源 = `TwoColumnShell` |
 | Content rail（読み幅） | `max-w-[780px]`〜`860px`（PageShell `rail`） |
 | Sidebar | `316px`（`w-[316px]`＝300px バナー + 内側 padding 16px・`TwoColumnShell` 所有・≥993px でのみ表示） |
 | 記事カード 横 padding | ≤576px `16px`（`--article-gutter-sp`）/ ≥577px `--article-pad`。本文が狭くなる 577px と 993px（右欄が出る）では外周 16px・内側 20px・列間 24px から始め、幅が広がるにつれ 40／44px へ傾斜で戻す（2026-12-21・段で急に変えない）。表（`.table-scroll`）は左右の余白 0・幅 100% |

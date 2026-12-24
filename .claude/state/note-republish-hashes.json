@@ -18336,6 +18336,22 @@
       "liveUrl": "https://assets.st-note.com/production/uploads/images/343574970/rectangle_large_type_2_f113766e4c65b0f1490caf96aa890d39.png?fit=bounds&quality=85&width=1280",
       "registeredAt": "2026-12-02T00:30:46.686Z"
     },
+    "content/note/管工事/1級-ネットワーク工程表を1問解く-無料/article.md": {
+      "noteKey": "n9d4dc2e28e39",
+      "design": "2026-09-28-text-first",
+      "inputHash": "fe789f9963f47187",
+      "sha256": "15d1741cd4a53dd1d40de10709aade1dd6ce6fa221ff20ebb021fb363679b843",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354633122/rectangle_large_type_2_75326be49cf91b525a7e848c40d5fe2d.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-23T22:31:39.920Z"
+    },
+    "content/note/管工事/2級-バーチャートを1問解く-無料/article.md": {
+      "noteKey": "n50612f54da1e",
+      "design": "2026-09-28-text-first",
+      "inputHash": "afc1f8e8f46e1b51",
+      "sha256": "715a2995be761d6dcd2d7c1ff9a8836cddd1a28793537d331694357fb91087d3",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354633467/rectangle_large_type_2_0bf65b2056c13d5bcc9c5ac51853909d.png?fit=bounds&quality=85&width=1280",
+      "registeredAt": "2026-12-23T22:32:28.930Z"
+    },
     "content/note/管工事/R8予想-1級第二次/article.md": {
       "noteKey": "n44c518675a51",
       "design": "2026-09-28-text-first",
@@ -19613,6 +19629,24 @@
       "liveUrl": "https://assets.st-note.com/production/uploads/images/330448306/magazine_cover_landscape_6d873f9c827001271f449ef6d4398218.png",
       "registeredAt": "2026-10-31T02:55:54.440Z",
       "magazineDir": "content/note/技術士一次/magazines/技術士一次-直前パック"
+    },
+    "magazine:pipe-work-1-enshu-pack": {
+      "noteKey": "md33420868e6a",
+      "design": "2026-09-29-magazine-pop",
+      "inputHash": "38c29ecd968a4596",
+      "sha256": "4d5c0c2ee52b17cce5c3633ed0240eea08f2b810579322422773e37fbdfaf328",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354633875/magazine_cover_landscape_bd73eb1f1ff222d9627045a359e809db.png",
+      "registeredAt": "2026-12-23T22:33:40.431Z",
+      "magazineDir": "content/note/管工事/magazines/1級管工事-演習セット"
+    },
+    "magazine:pipe-work-2-enshu-pack": {
+      "noteKey": "m05458a73f1c1",
+      "design": "2026-09-29-magazine-pop",
+      "inputHash": "d7e052e8e8c7cf36",
+      "sha256": "c670f826edb7771192a06e8c9af5e703fd98699545b406410f70ce994617dd35",
+      "liveUrl": "https://assets.st-note.com/production/uploads/images/354634347/magazine_cover_landscape_bf9513705316b43ba976f230023cdc1b.png",
+      "registeredAt": "2026-12-23T22:34:50.369Z",
+      "magazineDir": "content/note/管工事/magazines/2級管工事-演習セット"
     },
     "magazine:port-municipality": {
       "noteKey": "mf762f616c065",

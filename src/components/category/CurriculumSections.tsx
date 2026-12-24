@@ -167,7 +167,8 @@ export function CurriculumList({
                         {block.chapterNo}
                       </span>
                     )}
-                    <span className="min-w-0 truncate font-serif text-lg font-bold text-(--ink)">{block.label}</span>
+                    {/* 章番号の無い区分名（実務の棚）は手がかりが題だけなので、切らずに折り返す */}
+                    <span className={`min-w-0 ${block.chapterNo ? 'truncate ' : ''}font-serif text-lg font-bold text-(--ink)`}>{block.label}</span>
                   </span>
                 }
                 meta={<span className="font-mono text-px-11 tabular-nums text-(--ink-muted)">{count}記事</span>}
