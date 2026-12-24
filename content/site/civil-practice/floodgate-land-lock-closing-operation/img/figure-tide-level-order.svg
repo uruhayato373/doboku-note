@@ -1,7 +1,7 @@
 <!-- authored 2026-12-24 doboku-note 自作。地盤高に応じた閉鎖潮位の模式図 -->
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="地盤が低い陸閘は潮位T1で先に閉め、高い陸閘は潮位T2で後に閉める断面の模式図">
 <g font-family="Inter,'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif" font-size="12" fill="#555">
-<text x="20" y="24" font-weight="bold" fill="#222">潮位が上がると、低い口から順に閉める</text>
+<text x="20" y="56" font-weight="bold" fill="#222">潮位が上がると、低い口から順に閉める</text>
 <g fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"><path d="M20,204H130V230H20Z"/><path d="M20,404H130V430H20Z"/></g>
 <g fill="#d7d7d7" stroke="#555" stroke-width="1.5">
 <path d="M130,230V180H190V230Z"/><path d="M270,230V110H300V230Z"/>
