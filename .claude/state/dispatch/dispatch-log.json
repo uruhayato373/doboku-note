@@ -21833,6 +21833,60 @@
       "note": "2026-12-24: 測定箇所の図 125 枚を本番へ反映し、不合格の 12 章を本番の画面で判定し直した。11 章が合格。残る 3-5 章は図でなく、薄層カラー舗装工（13-3〜13-5）の測定基準の 1 欄が厚さと幅に分かれていたのが原因で、表の JSON 3 件を原本 p.114〜116 に合わせて直した。本番反映の後に 3-5 章だけ判定し直して閉じる",
       "verification": null,
       "commit": "aad584982a81"
+    },
+    {
+      "id": "DN-1521",
+      "at": "2026-12-24",
+      "task": "施工管理基準の「測定箇所」の図を原本から切り出して表の節に入れ、不合格の12章を判定し直す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-22",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "本番の画面で 12 章を判定し直し、全章 pass（standards-visual-review の台帳・実行 20261223T222333Z と 20261224T051951Z）。測定箇所の図 125 枚が本番で 200",
+      "commit": "fbc362a41880",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/standards-figures.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1537",
+      "at": "2026-12-24",
+      "task": "検索の日次の判定が本番で動くことを確かめ、継続中の低下に最初の裁定を記録する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24: 本番反映後の最初の日次（run 51473496338・00:30Z）で検索の取得と判定が成功し、data/gsc/daily.json と data/ga4/daily.json が更新された。1 日目。2026-12-25 の日次も成功したら閉じる",
+      "verification": null,
+      "commit": "647aca71a712"
+    },
+    {
+      "id": "DN-1533",
+      "at": "2026-12-24",
+      "task": "YouTube通常動画の予約が「描画の作業場(.tmp/video-render)が無い」で失敗する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-24 朝の日次で c1・c2-niji-muryo-moshi の通常動画 2 本が投稿・予約され、公開台帳が scheduled（YouTube 側の予約の確認 21:57Z・21:59Z）。作業場が無いときに復旧する修正とテストは PR 2078（この実行の直後に取り込み）",
+      "commit": "a2183a85ab99",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/youtube-daily-release.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
