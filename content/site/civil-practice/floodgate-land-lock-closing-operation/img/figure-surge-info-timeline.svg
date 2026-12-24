@@ -1,0 +1,29 @@
+<!-- authored 2026-12-24 doboku-note 自作。本文の高潮情報の発表時期の目安を時間軸にした図 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="浸水のおそれの約18時間前までにレベル2、約12時間前までにレベル3、約6時間前までにレベル4が出る時間軸">
+<g font-family="Inter,'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif" font-size="12" fill="#555">
+<text x="20" y="24" font-weight="bold" fill="#222">上から下へ時間が進む</text>
+<path d="M84,50V418" fill="none" stroke="#555" stroke-width="2"/>
+<polygon points="79,416 89,416 84,428" fill="#555"/>
+<g stroke="#555" stroke-width="1.5"><path d="M76,60H100M76,180H100M76,300H100"/></g>
+<g text-anchor="end" font-weight="bold" fill="#1a3a5c"><text x="72" y="64">18時間前</text><text x="72" y="184">12時間前</text><text x="72" y="304">6時間前</text></g>
+<g stroke-width="1.5">
+<rect x="108" y="40" width="258" height="76" rx="6" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="108" y="160" width="258" height="76" rx="6" fill="#fff3cd" stroke="#d4a017"/>
+<rect x="108" y="280" width="258" height="76" rx="6" fill="#f8d7da" stroke="#b22234"/>
+<rect x="24" y="434" width="342" height="44" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/>
+</g>
+<g font-size="14" font-weight="bold" fill="#222">
+<text x="120" y="66">レベル2 高潮注意報</text>
+<text x="120" y="186">レベル3 高潮警報</text>
+<text x="120" y="306">レベル4 高潮危険警報</text>
+<text x="195" y="461" text-anchor="middle">浸水のおそれがある状況</text>
+</g>
+<text x="120" y="88">連絡体制を確かめ、潮位を追う</text>
+<text x="120" y="106">低い施設を潮位で閉める例も</text>
+<text x="120" y="208">発表で全ての門を閉める例も</text>
+<text x="120" y="226">（例示。施設の条件で選ぶ）</text>
+<text x="120" y="328">発表で全ての門を閉める例も</text>
+<text x="120" y="346">（例示。時刻は目安）</text>
+<text x="108" y="392" font-size="11">時刻は、この状況より前の発表の目安</text>
+</g>
+</svg>
