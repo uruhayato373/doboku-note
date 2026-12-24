@@ -5,7 +5,7 @@
     {
       "id": "river",
       "slug": "river-management-handbook",
-      "published": false,
+      "published": true,
       "title": "河川管理の手引き",
       "seoTitle": "河川管理の手引き｜許可・審査・点検・災害復旧を仕事の順に",
       "lead": "川の管理者を確かめるところから、許可、工作物の審査、点検と操作、護岸と堤防、出水と災害復旧まで。河川管理の仕事を、手続きの順に引ける目次です。条文は e-Gov の原文へつなぎます。",
@@ -38,7 +38,7 @@
     }
   ],
   "shelves": {
-    "published": false,
+    "published": true,
     "items": [
       { "id": "public-assets", "title": "公物の管理", "description": "道路・河川・海岸と港湾・公園・上下水道を管理する仕事", "handbooks": ["river", "road"], "blocks": ["municipal", "municipal-town"] },
       { "id": "ordering", "title": "発注・監督・検査", "description": "予算と用地、契約、監督、検査、会計検査への備え", "blocks": ["municipal-basics", "municipal-projects", "municipal-supervision", "municipal-site-check", "municipal-consultant", "municipal-practice-g01", "municipal-practice-g02", "municipal-practice-g03", "municipal-practice-g05", "municipal-practice-g06", "municipal-practice-g07", "municipal-work-style"] },
