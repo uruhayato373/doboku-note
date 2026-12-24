@@ -177,18 +177,12 @@ Search Console の実測。外部の検索量は調べていない。
 | 追記（道路・漁港） | 水路沿いの転落防止柵／高盛土と集水地形の点検／無電柱化の浅層埋設と試掘／漁港協力団体の指定／漁港の航路・泊地の埋没対策／操作員に渡す確認表 |
 | 追記（財源・災害・安全） | 緊急防災・減災と緊急浚渫の起債／防災・安全交付金の重点配分／海岸・漁港の小規模事業の起債（未確認）／融雪による災害の採択／排水ポンプ車の派遣要請／外国人作業員への安全指示 |
 
-#### 参考資料を最後まで読んで足した控え
+#### 参考資料を最後まで読んで足した論点
 
-大部の資料 178 文書を最後まで読み、論点 144 件を [論点の控え](./municipal-civil-engineer-topic-candidates-2026-12.json) にまとめた（価値が高いもの 47、新規 4、残りは既存記事への追記）。1 件ごとに、読者の問い・要約・根拠の頁・数値を確かめた結果を持つ。書く前に、原本の頁と最新版を照合する。`needsPublicSource` が付いたものは、公表資料での裏付けが先に要る。
+大部の資料 178 文書を最後まで読み、論点 144 件を見つけた。2026-12-24 に公表資料の最新版と照合し、143 件を記事に書いた。書かなかった 1 件は、小さな樋門の長寿命化計画（根拠が県の手引きの案だけで、公表版が見つからない）。論点と書いた先は [一覧](./municipal-civil-engineer-topic-candidates-2026-12.json) にある。
 
-先に選ぶ束は次のとおり。
-
-- **漁港の維持管理**（`fishing-port-maintenance-plan`）: 老朽化度を決める数値、点検の間隔、鋼矢板の残り年数、エプロンの空洞、泊地の埋没
-- **海岸の点検と水門・陸閘**（`coast-port-administrators`・`floodgate-consolidation-automation`）: 重点箇所の一次点検、健全度の読み方、高潮の閉鎖基準と新しい防災気象情報、操作の委託契約
-- **河川の許可と撤去**（`river-crossing-structure-review`）: 階段・坂路・函渠の基準、旧い樋管を取る深さ
-- **堤防と護岸**（`levee-cross-section-construction`・`levee-failure-reinforcement`・`revetment-type-embedment`）: 開削時の調査、漏水対策が効かない条件、代表流速
-- **地盤調査と斜面**（`survey-geotechnical-results-reading`・`slope-drainage-monitoring`）: 樋門のボーリングの本数と深さ、変状の後に測るもの
-- **道路の地下**（`road-occupancy-permit-review`・`utility-pole-free-roads`）: 浅層埋設の深さ、試掘の時期、導通試験
+- 新しい記事 8 本（A-93〜A-100。漁港 5 本、海岸 3 本）は非公開で入れた。公開の手順は [公開のチェックリスト](./municipal-civil-engineer-publish-checklist.md)
+- 残りは既存の記事 54 本への追記。公開中の記事は、題名と冒頭を変えていない
 
 ## 5. 既存記事 22 本への追記
 

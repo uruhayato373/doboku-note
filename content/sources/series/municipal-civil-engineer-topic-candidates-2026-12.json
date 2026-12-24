@@ -1,5 +1,5 @@
 {
- "description": "参考資料を 2026-12-24 に読んで見つけた論点の控え。執筆は 2/12 の判定の後に選ぶ。content は要約なので、書く前に原本の頁と最新版を確かめる。needsPublicSource は公表資料での裏付けが先に要るもの",
+ "description": "参考資料を 2026-12-24 に読んで見つけた論点と、書いた先の記録。同じ日に公表資料と照合し、143 件を記事に書いた。事実は記事の本文と出典が正で、ここの content は照合の前の要約。",
  "topics": [
   {
    "id": "19-1",
@@ -12,7 +12,9 @@
    "source": "R05.3 海岸保全施設維持管理マニュアル_本文（表-2.2 注1）",
    "page": "p23",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "19-2",
@@ -33,7 +35,9 @@
      "source": "長寿命化計画ガイドライン/R05.3 海岸保全施設維持管理マニュアル_本文",
      "page": "p68-69, p73, p83-84"
     }
-   ]
+   ],
+   "article": "civil-practice/coast-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "20-3",
@@ -54,7 +58,9 @@
      "source": "R05.3 海岸保全施設維持管理マニュアル付録1～6（付録6 表27・28）",
      "page": "p102-p103"
     }
-   ]
+   ],
+   "article": "civil-practice/floodgate-land-lock-inspection",
+   "status": "書いた"
   },
   {
    "id": "22-1",
@@ -75,7 +81,9 @@
      "source": "水門・陸閘等管理システムガイドライン Ver3.3 新旧比較表",
      "page": "p3-p11"
     }
-   ]
+   ],
+   "article": "civil-practice/floodgate-land-lock-closing-operation",
+   "status": "書いた"
   },
   {
    "id": "39-2",
@@ -88,7 +96,9 @@
    "source": "漁港施設等活用事業の運用に関する留意点（R6.9.24担当者会議資料）内の漁港の維持管理に係る行政処分の通知改正",
    "page": "p11-p12",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-port-administrators",
+   "status": "書いた"
   },
   {
    "id": "16-1",
@@ -101,7 +111,9 @@
    "source": "H27.5 水産基盤施設 機能保全計画策定の手引き",
    "page": "p50-p58（作成例 2-21〜2-29）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/concrete-repair-leakage",
+   "status": "書いた"
   },
   {
    "id": "35-1",
@@ -114,7 +126,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p316, p319-p325, p328",
    "check": "合っている。p316、p320-324、p328。負担法は市町村60万円以上（都道府県・指定市120万円以上）、本土2/3・離島等4/5。暫定法の漁業用施設は40万円以上、6.5/10。集落環境施設は200万円以上・受益2戸以上、5/10（落雷は親災不要）。共同利用施設は40万円以上、2/10で、激甚災害の告示地域は13万円以上、40万円まで4/10・超える部分9/10、その他の地域は3/10・5/10。法定耐用年数の1.4倍を経過していない施設に限る。p324の図では地方公共団体所有分に種苗生産施設・公害防止施設と注記があり、「自治体の共同利用施設」は範囲を原本で確認する。災害関連事業は市町村600万円以上（都道府県・指定市800万円以上）、基準5/10。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/disaster-recovery-assessment",
+   "status": "書いた"
   },
   {
    "id": "A-1",
@@ -127,7 +141,9 @@
    "source": "河川砂防技術基準 計画編 基本計画編 第5章第2節（令和4年6月版）",
    "page": "p107, p112",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/district-plan-location-optimization",
+   "status": "書いた"
   },
   {
    "id": "E-1",
@@ -140,7 +156,9 @@
    "source": "災害に強い水産地域づくりガイドライン（令和6年3月）",
    "page": "p221-229、p245-247",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-bcp",
+   "status": "書いた"
   },
   {
    "id": "39-3",
@@ -153,7 +171,9 @@
    "source": "漁港漁場整備法及び水産業協同組合法の一部を改正する法律の施行について（令和6年1月31日 5水港第2371号）",
    "page": "p5-p12、p39",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-utilization",
+   "status": "書いた"
   },
   {
    "id": "16-2",
@@ -174,7 +194,9 @@
      "source": "長寿命化計画ガイドライン/R02.9 水産基盤施設の維持管理点検マニュアル",
      "page": "p231-239, p268-276"
     }
-   ]
+   ],
+   "article": "civil-practice/fishing-port-steel-corrosion",
+   "status": "書いた"
   },
   {
    "id": "17-1",
@@ -187,7 +209,9 @@
    "source": "H27.5 水産基盤施設ストックマネジメントのためのガイドライン",
    "page": "巻末1-2〜1-13（p132〜143）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "17-2",
@@ -200,7 +224,9 @@
    "source": "R02.9 水産基盤施設の維持管理点検マニュアル",
    "page": "p13〜17（PDF p18〜21）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "18-1",
@@ -221,7 +247,9 @@
      "source": "H27.5 水産基盤施設 機能保全計画策定の手引き",
      "page": "p83-p91（2-54〜2-62）"
     }
-   ]
+   ],
+   "article": "civil-practice/fishing-port-maintenance-plan",
+   "status": "書いた"
   },
   {
    "id": "18-2",
@@ -242,7 +270,9 @@
      "source": "R02.9 水産基盤施設の維持管理点検マニュアル",
      "page": "p25・p40（PDF p29・p44）、参-19〜20（p68〜69）"
     }
-   ]
+   ],
+   "article": "civil-practice/fishing-port-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "24-1",
@@ -255,7 +285,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/07_第3編_材料及び諸係数",
    "page": "p8-p12",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-steel-corrosion",
+   "status": "書いた"
   },
   {
    "id": "29-1",
@@ -276,7 +308,9 @@
      "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/05_第2編_設計条件（第1章～第6章）",
      "page": "p28-p30（設計潮位はp4-p5）"
     }
-   ]
+   ],
+   "article": "civil-practice/fishing-port-seismic-tsunami",
+   "status": "書いた"
   },
   {
    "id": "31-1",
@@ -289,7 +323,9 @@
    "source": "[国交省]港湾における護岸等の耐震性調査耐震改良のためのガイドライン",
    "page": "p103-p109（解説I）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "32-1",
@@ -302,7 +338,9 @@
    "source": "耐震・耐津波設計指針/平成23年東日本大震災を踏まえた漁港施設の地震・津波対策の基本的な考え方(抜粋)、岸壁等の耐震化及び耐津波化の基本的な考え方(H26.11.4 漁第1121-1号)",
    "page": "基本的な考え方 p2-p5, p7, p76-p77／兵庫県通知 p4-p6",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-seismic-tsunami",
+   "status": "書いた"
   },
   {
    "id": "39-1",
@@ -315,7 +353,9 @@
    "source": "漁港機能増進事業実施要領（令和7年3月31日改正）、同運用（同日改正）、漁港機能増進事業等補助金交付要綱（令和6年4月1日改正）",
    "page": "要領p1-p3、運用p1-p3・p8-p12、交付要綱p12-p16",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-maintenance-plan",
+   "status": "書いた"
   },
   {
    "id": "21-2",
@@ -328,7 +368,9 @@
    "source": "水門・陸閘 操作・退避 優良事例集 ハード対策編",
    "page": "p4-p44",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-consolidation-automation",
+   "status": "書いた"
   },
   {
    "id": "22-2",
@@ -349,7 +391,9 @@
      "source": "水門・陸閘 操作・退避 優良事例集 ソフト対策・運用編",
      "page": "p4, p6, p8, p16"
     }
-   ]
+   ],
+   "article": "civil-practice/floodgate-land-lock-closing-operation",
+   "status": "書いた"
   },
   {
    "id": "30-1",
@@ -362,7 +406,9 @@
    "source": "耐震・耐津波設計指針/[国交省]参考資料",
    "page": "p19-20",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-inspection",
+   "status": "書いた"
   },
   {
    "id": "8-2",
@@ -375,7 +421,9 @@
    "source": "国土交通省河川砂防技術基準/参考２【新旧】設計編_第１章第４節 護岸・水制",
    "page": "31〜32（根固工の安定性照査モデル）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/foot-protection-block-check",
+   "status": "書いた"
   },
   {
    "id": "2-1",
@@ -388,7 +436,9 @@
    "source": "国土交通省河川砂防技術基準 計画編（施設配置等計画編）第2-1章第1節 1.4.1・1.4.2・1.5.4",
    "page": "26〜27、34",
    "check": "合っている。p31〜33、p40。2つの水位の高い方、ピークが無関係な場合に本川水位の水平線にできる例、既往の計画高水位を上回らせない原則、滑らかな合流（支川流量が本川に比べ極めて小さく影響が小さい場合を除く）は一致。抜けている例示が1つある。支川の計画高水流量が本川に比べて小さい場合は、2つ目の水位の代わりに、支川の計画高水流量に対する等流計算の水位にできる（p33）。やむを得ず計画高水位を上げる場合は範囲をできるだけ小さくし、既往洪水の最高水位以下が望ましい（p32）。支川の合流点を扱う段落は、指定の記事を背水・支川・合流点で検索して見当たらない。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/levee-cross-section-construction",
+   "status": "書いた"
   },
   {
    "id": "5-1",
@@ -409,7 +459,9 @@
      "source": "国土交通省河川砂防技術基準 調査編（第15章第2節2.4 平成26年4月版）",
      "page": "第15章第2節 −27〜−28（通し466〜467）"
     }
-   ]
+   ],
+   "article": "civil-practice/levee-cross-section-construction",
+   "status": "書いた"
   },
   {
    "id": "9-2",
@@ -422,7 +474,9 @@
    "source": "河川堤防の浸透に対する照査・設計のポイント（平成26年7月）",
    "page": "9.1〜9.2、10.2、11.1〜11.2、12章",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/levee-failure-reinforcement",
+   "status": "書いた"
   },
   {
    "id": "9-5",
@@ -435,7 +489,9 @@
    "source": "河川堤防の浸透に対する照査・設計のポイント（平成26年7月）",
    "page": "2.1、6.2【堤防の声】",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/levee-failure-reinforcement",
+   "status": "書いた"
   },
   {
    "id": "31-2",
@@ -448,7 +504,9 @@
    "source": "[国交省]港湾における防潮堤(胸壁)の耐津波設計ガイドライン(H25.11)",
    "page": "p11・p18-p23",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/port-collaborative-protection",
+   "status": "書いた"
   },
   {
    "id": "40-1",
@@ -461,7 +519,9 @@
    "source": "公共建築工事の円滑な施工確保対策 ~「営繕積算方式」の普及・促進~",
    "page": "スライド23",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/quotation-based-price-record",
+   "status": "書いた"
   },
   {
    "id": "1-1",
@@ -474,7 +534,9 @@
    "source": "河川砂防技術基準 計画編（基本計画編）【令和5年10月】第3章第7節 土砂災害警戒情報",
    "page": "通し77-78",
    "check": "合っている。p83。地震の影響を受けた地域は、震度に応じて暫定的にCLを引き下げる必要がある（考え方）。暫定基準の扱いは都道府県と気象庁が事前に協議して定める（必須）。引き下げ幅の数値はこの文書にない。CL超過の予想は「おおむね2時間先」。原文は「引き下げを行う必要がある」なので、「引き下げることがあり」はやや弱い。rainfall-work-suspensionの記事には地震後の暫定基準の記述がない。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/rainfall-work-suspension",
+   "status": "書いた"
   },
   {
    "id": "34-1",
@@ -487,7 +549,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p193-194, p200-201",
    "check": "確かめられない。この範囲はチェックリストのp312だけ。「漁港及び漁港海岸」と「漁場等」に分けた協定、漁港に精通した建設業団体との協定、水産業協同組合との流木撤去の役割分担の協議は確認できる。二者・四者協定の組み方と重機の在場把握は、この範囲に根拠がない。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-bcp",
+   "status": "書いた"
   },
   {
    "id": "8-1",
@@ -500,7 +564,9 @@
    "source": "国土交通省河川砂防技術基準/資料２【技術資料】設計編_第１章第４節 護岸・水制",
    "page": "第4節-16〜17（4.4.3(2) 安全性能の照査）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/revetment-type-embedment",
+   "status": "書いた"
   },
   {
    "id": "8-3",
@@ -513,7 +579,9 @@
    "source": "国土交通省河川砂防技術基準/参考２【新旧】設計編_第１章第４節 護岸・水制",
    "page": "21〜22（4.4.4(1) のり覆工）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/revetment-type-embedment",
+   "status": "書いた"
   },
   {
    "id": "9-1",
@@ -526,7 +594,9 @@
    "source": "工作物設置許可基準",
    "page": "第12章 道路（第25〜27）、第14章 坂路（第30〜31）、第15章 階段（第32）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-crossing-structure-review",
+   "status": "書いた"
   },
   {
    "id": "10-1",
@@ -539,7 +609,9 @@
    "source": "河川関係通知・基準等/20020312_「鉄道橋・道路橋が河川を渡河するために設置する函渠（樋門・樋管を除く）の構造上の基準」について",
    "page": "基準の第3〜第7項と解説（頁番号の表示なし）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-crossing-structure-review",
+   "status": "書いた"
   },
   {
    "id": "11-1",
@@ -552,7 +624,9 @@
    "source": "許可工作物技術審査の手引きチェックリスト/第26章_旧施設撤去（平成23年5月）",
    "page": "p3",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-crossing-structure-review",
+   "status": "書いた"
   },
   {
    "id": "11-2",
@@ -565,7 +639,9 @@
    "source": "許可工作物技術審査の手引きチェックリスト/第13章_道路、第15章_坂路、第16章_階段",
    "page": "第13章p3、第15章p3、第16章p3",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-crossing-structure-review",
+   "status": "書いた"
   },
   {
    "id": "20-2",
@@ -578,7 +654,9 @@
    "source": "長寿命化計画ガイドライン/樋門・門扉の簡易な長寿命化計画策定の手引き(案)",
    "page": "p3-13, p15-18, p25",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-facility-inspection-operation",
+   "status": "書かなかった（公表された根拠が見つからない）"
   },
   {
    "id": "33-1",
@@ -591,7 +669,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p53-55",
    "check": "直す。p53-55。3ルートの判定条件は合っている（陸は幹線道路が土砂災害警戒区域等にあるか津波浸水のおそれ、海は耐震強化岸壁がないか設計基準を満たす施設がない、空はヘリ離発着場所を確保できない）。「陸路が1本しかない集落」は誤りで、原典は陸・海・空のうち1ルートしか確保できない集落。数値を補う: 平成31年調査で対象4,711集落（人口5,000人未満・漁家2戸以上）のうち、3ルートすべて遮断の可能性が約44%（2,080）、1ルートのみを含めると約89%（4,198）。「文字化けがある」の断りは外せる。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/road-clearing-plan",
+   "status": "書いた"
   },
   {
    "id": "36-1",
@@ -612,7 +692,9 @@
      "source": "道路の無電柱化低コスト手法導入の手引き（案）",
      "page": "2-1、5-2"
     }
-   ]
+   ],
+   "article": "civil-practice/road-occupancy-permit-review",
+   "status": "書いた"
   },
   {
    "id": "1-2",
@@ -625,7 +707,9 @@
    "source": "河川砂防技術基準 計画編（基本計画編）【令和5年10月】第3章第3節 3.4 計画安全率",
    "page": "通し64（第3章-22）",
    "check": "合っている。p69。現況安全率は0.95〜1.00に仮定、計画安全率は1.10〜1.20、応急対策でも1.05以上、運動ブロックごとに定める（標準）。簡便法と逆算法による経験値で、工事後の安定性を示すものではない。抜けていた数値として、発生前を1.00としたとき5〜10%程度の安全率低下で活発化した事例が根拠に挙げられている。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sabo-landslide-steep-slope-facilities",
+   "status": "書いた"
   },
   {
    "id": "7-1",
@@ -638,7 +722,9 @@
    "source": "国土交通省河川砂防技術基準 調査編（令和5年10月、第18章は令和5年5月版）",
    "page": "第18章第3節 pp.613-616",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/slope-drainage-monitoring",
+   "status": "書いた"
   },
   {
    "id": "5-2",
@@ -651,7 +737,9 @@
    "source": "河川砂防技術基準 調査編（令和5年10月、第15章は平成26年4月版）",
    "page": "444-447（第15章第2節、表15-2-1）",
    "check": "合っている。p461-462。N値4以下、300kN/m2以下、1kN以下で沈下、第1次は約200mに1か所・計画堤防高の約3倍、第2次は約100m。補える数値：第1次のサウンディングは50～100mに1か所。透水性の第2次は基礎地盤上面から最低10m、連続した不透水層まで又は20mまで（p462）。支持層はN値30以上が3～5m程度連続する深さ（p460）。200m等の密度は推奨の目安。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/survey-geotechnical-results-reading",
+   "status": "書いた"
   },
   {
    "id": "6-1",
@@ -664,7 +752,9 @@
    "source": "国土交通省河川砂防技術基準 調査編（第15章第3節 平成26年4月版）",
    "page": "第15章第3節 −30〜−33（通し469〜471）",
    "check": "合っている。p485。基礎1基ごと、幅5m以下程度の1連樋門は管軸3か所（函渠が短ければ1～2か所）、砂・砂礫はN値30以上、粘性土は20以上が3～5m以上、沖積層が支持層なら全層。止水矢板用の粒度と透水性はp487。これらは推奨の扱い。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/survey-geotechnical-results-reading",
+   "status": "書いた"
   },
   {
    "id": "36-2",
@@ -685,7 +775,9 @@
      "source": "無電柱化のコスト縮減の手引き【参考資料編】",
      "page": "p92〜p95"
     }
-   ]
+   ],
+   "article": "civil-practice/utility-pole-free-roads",
+   "status": "書いた"
   },
   {
    "id": "36-3",
@@ -698,7 +790,9 @@
    "source": "無電柱化のコスト縮減の手引き",
    "page": "本編p33-34、p38-40",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/utility-pole-free-roads",
+   "status": "書いた"
   },
   {
    "id": "31-5",
@@ -711,7 +805,9 @@
    "source": "[国交省]参考資料－8",
    "page": "p1・p4-p21（画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-construction-1/textbook-soft-ground-drainage",
+   "status": "書いた"
   },
   {
    "id": "C-3",
@@ -724,7 +820,9 @@
    "source": "河川砂防技術基準 調査編 第7章第3節（令和4年6月版）",
    "page": "p269, p274",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/3d-measurement-selection",
+   "status": "書いた"
   },
   {
    "id": "2-3",
@@ -737,7 +835,9 @@
    "source": "国土交通省河川砂防技術基準 計画編（施設配置等計画編）第2-1章第1節 1.8 河道計画と維持管理",
    "page": "43〜45",
    "check": "合っている。p22、p49〜51。再堆積への留意、長期の維持費を含む3つの着眼（堆積・樹林化、河床低下、河岸侵食）、堆積分の余裕断面（マージン）の事例、堰などの撤去で上流の河床が下がる点は一致。維持管理の留意点はp51では「河床低下や局所洗掘」なので、河床低下を加える。留意点と区間を維持管理計画に書くのは推奨の扱い。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/backfill-river-excavation",
+   "status": "書いた"
   },
   {
    "id": "15-1",
@@ -750,7 +850,9 @@
    "source": "長寿命化計画ガイドライン/190716 漁第1124号 水産庁インフラ長寿命化計画に基づく個別施設計画の策定について（添付の平成30年4月2日事務連絡）",
    "page": "p30-34",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/budget-and-funding-sources",
+   "status": "書いた"
   },
   {
    "id": "7-3",
@@ -763,7 +865,9 @@
    "source": "国土交通省河川砂防技術基準 調査編（令和5年10月、第21章は平成26年4月版）",
    "page": "第21章第12節 pp.678-679",
    "check": "合っている。p694-695。天端陥没時は表法先の洗掘、止水矢板の損傷、堤体内の空洞と発生機構を整理する（標準）。高波・津波の前後の汀線と等深線の変化を整理し、局所洗掘の把握は津波について書かれている（p695）。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "14-2",
@@ -776,7 +880,9 @@
    "source": "津波防災インフラ整備計画/H27.6 津波防災インフラ整備計画",
    "page": "p15-p17",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/coast-port-administrators",
+   "status": "書いた"
   },
   {
    "id": "19-3",
@@ -789,7 +895,9 @@
    "source": "R05.3 海岸保全施設維持管理マニュアル_本文（3-2 巡視）",
    "page": "p38-p40",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "19-4",
@@ -802,7 +910,9 @@
    "source": "R05.3 海岸保全施設維持管理マニュアル_本文（3-3 臨時点検、表-3.5）",
    "page": "p43",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-inspection",
+   "status": "書いた"
   },
   {
    "id": "20-4",
@@ -815,7 +925,9 @@
    "source": "長寿命化計画ガイドライン/R05.3 海岸保全施設維持管理マニュアル_本文",
    "page": "p60-65",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-inspection",
+   "status": "書いた"
   },
   {
    "id": "20-5",
@@ -828,7 +940,9 @@
    "source": "長寿命化計画ガイドライン/R05.3 海岸保全施設維持管理マニュアル_本文",
    "page": "p105-106, p114",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "30-2",
@@ -841,7 +955,9 @@
    "source": "耐震・耐津波設計指針/[国交省]参考資料",
    "page": "p9-13, p20, p30",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "32-4",
@@ -854,7 +970,9 @@
    "source": "耐震・耐津波設計指針/漁港の津波漂流物対策施設設計ガイドライン(案)(H28.12)",
    "page": "p11, p14, p21, p26",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-bcp",
+   "status": "書いた"
   },
   {
    "id": "34-2",
@@ -867,7 +985,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p190, p214",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-closing-operation",
+   "status": "書いた"
   },
   {
    "id": "34-4",
@@ -880,7 +1000,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p192-195",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-bcp",
+   "status": "書いた"
   },
   {
    "id": "35-2",
@@ -893,7 +1015,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p317, p326-p327",
    "check": "直す。p317、p326-327。泊地・航路の流木撤去（市町村60万円以上、2/3等）と、緊急大規模漂着流木事業（海岸保全区域内、施設の区域と1km以内、1,000立方メートル以上、200万円以上、1/2）は合っている。災害等廃棄物処理事業は海岸保全区域外が対象と確認できるが、「2分の1、残りに特別交付税措置」はこの文では確かめられない。特別交付税措置の記述は、p317では海岸漂着物等地域対策推進事業（環境省・通常時）の欄にあるとみられる。原本で確認できるまで率と交付税は書かない。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-port-administrators",
+   "status": "書いた"
   },
   {
    "id": "D-2",
@@ -906,7 +1030,9 @@
    "source": "河川砂防技術基準 調査編 第21章第14節（平成26年4月版）",
    "page": "p699-700",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/coast-port-administrators",
+   "status": "書いた"
   },
   {
    "id": "17-3",
@@ -919,7 +1045,9 @@
    "source": "H27.5 水産基盤施設ストックマネジメントのためのガイドライン",
    "page": "参考5-3〜5-5（p115〜117）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/concrete-repair-leakage",
+   "status": "書いた"
   },
   {
    "id": "40-3",
@@ -932,7 +1060,9 @@
    "source": "公共建築工事の円滑な施工確保対策 ~「営繕積算方式」の普及・促進~",
    "page": "スライド34・35",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/contract-advance-partial-payment-slide",
+   "status": "書いた"
   },
   {
    "id": "C-1",
@@ -945,7 +1075,9 @@
    "source": "河川砂防技術基準 調査編 第2章第2節（令和4年6月版）",
    "page": "p27-28",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/distant-rain-gauge-abnormal-weather-evidence-check",
+   "status": "書いた"
   },
   {
    "id": "28-2",
@@ -958,7 +1090,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/46_漁港・漁場の施設の設計参考図書_新旧対照表【R7.6変更】",
    "page": "p76〜p79（第22編第4章、画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/earthquake-tsunami-site-response",
+   "status": "書いた"
   },
   {
    "id": "6-3",
@@ -971,7 +1105,9 @@
    "source": "国土交通省河川砂防技術基準 調査編（第15章第2節2.1.5 平成26年4月版）",
    "page": "第15章第2節 −16〜−19（通し455〜458）",
    "check": "合っている。p471-473。起こした文は「500m」だが、原本の頁画像（p471）で「500㎡に1か所」と確認した。p473の表は起こした文に数値がなく、画像で、5m×20mに沈下量12点・現場密度9点・コーン指数9点と確認した。転圧回数は2・4・6・8・10回。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/embankment-quality-control",
+   "status": "書いた"
   },
   {
    "id": "7-2",
@@ -984,7 +1120,9 @@
    "source": "国土交通省河川砂防技術基準 調査編（令和5年10月、第19章は令和5年5月版）",
    "page": "第19章第4節 p.625",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/emergency-removal-before-photo-range",
+   "status": "書いた"
   },
   {
    "id": "38-1",
@@ -997,7 +1135,9 @@
    "source": "騒音に係る環境基準の評価マニュアル/道路に面する地域編",
    "page": "p9, p21-22, p42, p56-57",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/environment-neighborhood",
+   "status": "書いた"
   },
   {
    "id": "30-3",
@@ -1010,7 +1150,9 @@
    "source": "耐震・耐津波設計指針/[国交省]参考資料－1～7",
    "page": "p20",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/excavation-pre-survey",
+   "status": "書いた"
   },
   {
    "id": "23-3",
@@ -1023,7 +1165,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/05_第2編_設計条件（第1章～第6章）（供用期間と再現期間の標準値は04_第1編_総論 p8、p21）",
    "page": "p26-p27",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/explaining-to-residents-and-council",
+   "status": "書いた"
   },
   {
    "id": "39-4",
@@ -1036,7 +1180,9 @@
    "source": "漁港漁場整備法及び水産業協同組合法の一部を改正する法律の施行について（令和6年1月31日 5水港第2371号）",
    "page": "p10",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-utilization",
+   "status": "書いた"
   },
   {
    "id": "39-5",
@@ -1049,7 +1195,9 @@
    "source": "漁港施設等活用事業の運用に関する留意点（R6.9.24担当者会議資料）",
    "page": "p7、p15-p17、p21",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-utilization",
+   "status": "書いた"
   },
   {
    "id": "16-4",
@@ -1062,7 +1210,9 @@
    "source": "H27.5 水産基盤施設 機能保全計画策定の手引き／同ガイドライン",
    "page": "手引き p63-p66（2-34〜2-37）、ガイドライン p46",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-maintenance-plan",
+   "status": "書いた"
   },
   {
    "id": "16-5",
@@ -1075,7 +1225,9 @@
    "source": "H27.5 水産基盤施設ストックマネジメントのためのガイドライン",
    "page": "p22、参考1-1-4〜1-1-10（p54-p60）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "25-1",
@@ -1088,7 +1240,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/12_第6編_係留施設（第1章～第3章）",
    "page": "p34-35（印字509-510頁）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-quay-repair-dimensions",
+   "status": "書いた"
   },
   {
    "id": "25-2",
@@ -1101,7 +1255,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/12_第6編_係留施設（第1章～第3章）",
    "page": "p23-26（印字499-501頁）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-quay-repair-dimensions",
+   "status": "書いた"
   },
   {
    "id": "26-1",
@@ -1114,7 +1270,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/13_第6編_係留施設（第4章～第10章）",
    "page": "p62-p65（画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-quay-repair-dimensions",
+   "status": "書いた"
   },
   {
    "id": "26-2",
@@ -1127,7 +1285,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/13_第6編_係留施設（第4章～第10章）",
    "page": "p51-p52（画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-quay-repair-dimensions",
+   "status": "書いた"
   },
   {
    "id": "29-2",
@@ -1140,7 +1300,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/48_説明会資料",
    "page": "p9-p22",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-seismic-tsunami",
+   "status": "書いた"
   },
   {
    "id": "32-2",
@@ -1153,7 +1315,9 @@
    "source": "耐震・耐津波設計指針/平成23年東日本大震災を踏まえた漁港施設の地震・津波対策の基本的な考え方(抜粋)、[国交省]防波堤の耐津波設計ガイドライン(H25.9)",
    "page": "基本的な考え方 p72-p74／国交省ガイドライン p28",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-seismic-tsunami",
+   "status": "書いた"
   },
   {
    "id": "3-2",
@@ -1166,7 +1330,9 @@
    "source": "国土交通省 河川砂防技術基準 調査編（令和5年10月版）",
    "page": "第3章第2節2.4 主要な流出モデルの事例（135〜136頁）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/flood-control-facilities",
+   "status": "書いた"
   },
   {
    "id": "A-3",
@@ -1179,7 +1345,9 @@
    "source": "河川砂防技術基準 計画編 基本計画編 第2章第2節（令和4年6月版）",
    "page": "p29",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/flood-control-facilities",
+   "status": "書いた"
   },
   {
    "id": "B-2",
@@ -1192,7 +1360,9 @@
    "source": "河川砂防技術基準 計画編（施設配置等計画編）第2-2章 内水処理施設（平成16年3月版）",
    "page": "p71",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/flood-control-facilities",
+   "status": "書いた"
   },
   {
    "id": "C-2",
@@ -1205,7 +1375,9 @@
    "source": "河川砂防技術基準 調査編 第7章第1節〜第3節（令和4年6月版）",
    "page": "p266-267, p273",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/flood-control-facilities",
+   "status": "書いた"
   },
   {
    "id": "5-5",
@@ -1218,7 +1390,9 @@
    "source": "河川砂防技術基準 調査編（令和5年10月、第14章は平成26年4月版）",
    "page": "421, 426（第14章第2節）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/flood-season-river-work",
+   "status": "書いた"
   },
   {
    "id": "11-3",
@@ -1231,7 +1405,9 @@
    "source": "許可工作物技術審査の手引きチェックリスト/第27章_仮説（仮設）",
    "page": "p5-p6",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/flood-season-river-work",
+   "status": "書いた"
   },
   {
    "id": "14-1",
@@ -1244,7 +1420,9 @@
    "source": "津波防災インフラ整備計画/H27.6 津波防災インフラ整備計画(R2.10版の表5.2も同じ区分)",
    "page": "p12",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/floodgate-consolidation-automation",
+   "status": "書いた"
   },
   {
    "id": "21-4",
@@ -1257,7 +1435,9 @@
    "source": "水門・陸閘 操作・退避 優良事例集 ハード対策編",
    "page": "p34, p37-p40",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-consolidation-automation",
+   "status": "書いた"
   },
   {
    "id": "21-5",
@@ -1270,7 +1450,9 @@
    "source": "水門・陸閘 操作・退避 優良事例集 ソフト対策・運用編",
    "page": "p14",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-closing-operation",
+   "status": "書いた"
   },
   {
    "id": "22-3",
@@ -1283,7 +1465,9 @@
    "source": "同ガイドライン Ver3.3 本編",
    "page": "p149（6-17）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-closing-operation",
+   "status": "書いた"
   },
   {
    "id": "22-4",
@@ -1296,7 +1480,9 @@
    "source": "同ガイドライン Ver3.3 本編",
    "page": "p97〜p99、p104〜p105、p131〜p132",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-consolidation-automation",
+   "status": "書いた"
   },
   {
    "id": "22-5",
@@ -1309,7 +1495,9 @@
    "source": "同ガイドライン Ver3.3 本編（現場操作ハンドブックVer1.1も同旨）",
    "page": "p139〜p142（6-7〜6-10）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-land-lock-closing-operation",
+   "status": "書いた"
   },
   {
    "id": "10-2",
@@ -1322,7 +1510,9 @@
    "source": "河川関係通知・基準等/20120203_河川構造物の耐震性能照査指針",
    "page": "水門・樋門及び堰編（令和2年2月）まえがき、4.3、4.4、6.2.6",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-design",
+   "status": "書いた"
   },
   {
    "id": "10-4",
@@ -1335,7 +1525,9 @@
    "source": "河川関係通知・基準等/20120203_河川構造物の耐震性能照査指針",
    "page": "堤防編2.2解説（p2〜3）、自立式構造の特殊堤編2.1（p3）、揚排水機場編2.1（p3）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/floodgate-design",
+   "status": "書いた"
   },
   {
    "id": "5-3",
@@ -1348,7 +1540,9 @@
    "source": "河川砂防技術基準 調査編（令和5年10月、第15章は平成26年4月版）",
    "page": "443-444（第15章第2節、図15-2-1）",
    "check": "合っている。p458（図15-2-1）。軟弱地盤が圧密沈下で凹状になり、堤体下部の密度と拘束力が下がって浸透水が滞留し、飽和域ができる。p459は予備調査の段階から留意するよう推奨している。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/levee-cross-section-construction",
+   "status": "書いた"
   },
   {
    "id": "9-3",
@@ -1361,7 +1555,9 @@
    "source": "河川堤防の浸透に対する照査・設計のポイント（平成26年7月）",
    "page": "8.1、8.2、8.4",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/levee-failure-reinforcement",
+   "status": "書いた"
   },
   {
    "id": "5-4",
@@ -1374,7 +1570,9 @@
    "source": "河川砂防技術基準 調査編（令和5年10月、第11章は平成26年4月版）",
    "page": "346-351（第11章第16節）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/nature-oriented-river-works",
+   "status": "書いた"
   },
   {
    "id": "31-4",
@@ -1387,7 +1585,9 @@
    "source": "[国交省]港湾における護岸等の耐震性調査耐震改良のためのガイドライン",
    "page": "p17-p24・p55-p56・p77",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/port-collaborative-protection",
+   "status": "書いた"
   },
   {
    "id": "32-3",
@@ -1400,7 +1600,9 @@
    "source": "耐震・耐津波設計指針/津波を考慮した胸壁の設計の考え方(暫定版)(H27.11)",
    "page": "p6-p7, p20-p24",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/port-collaborative-protection",
+   "status": "書いた"
   },
   {
    "id": "26-3",
@@ -1413,7 +1615,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/16_第9編 漁港施設用地、30_第23編防風施設",
    "page": "第9編 p5-p8、第23編 p2（第9編は画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/pre-construction-other-law-procedures",
+   "status": "書いた"
   },
   {
    "id": "34-3",
@@ -1426,7 +1630,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p185-188",
    "check": "確かめられない。p64の施設・用地の役割で、ヘリポート、宿営地と緊急物資の一時保管、避難場所と仮設住宅用地、瓦礫の仮置き場という用途は確認できる（復旧・復興の作業用地もある）。40m×40mの目安、進入空域、後発津波への配慮は、この範囲にない。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/pre-disaster-reconstruction-plan",
+   "status": "書いた"
   },
   {
    "id": "35-3",
@@ -1439,7 +1645,9 @@
    "source": "耐震・耐津波設計指針/災害に強い水産地域づくりガイドライン(R6.3)",
    "page": "p301-p302",
    "check": "合っている。p301-302。かさ上げ項目がなく土量を確保できなかった例、残土の仮置き場を必要箇所の近くに置いて経費が削減された事例、復興計画の全貌が見えた段階で調整する点は一致。「担当を決めておく」は原典にない提案なので、記事では地の提案として書き分ける。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/pre-disaster-reconstruction-plan",
+   "status": "書いた"
   },
   {
    "id": "E-2",
@@ -1452,7 +1660,9 @@
    "source": "災害に強い水産地域づくりガイドライン（令和6年3月）",
    "page": "p120-121、p257、p287-289",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/pre-disaster-reconstruction-plan",
+   "status": "書いた"
   },
   {
    "id": "24-3",
@@ -1465,7 +1675,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/08_第4編_基礎（第1章～第5章）",
    "page": "p27-p28",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/precast-pile-methods",
+   "status": "書いた"
   },
   {
    "id": "17-4",
@@ -1478,7 +1690,9 @@
    "source": "H27.5 ストックマネジメントガイドライン 参考資料3／R02.9 維持管理点検マニュアル 参考資料B",
    "page": "参考3-7〜3-10（p102〜105）／参-8〜10・参-24（p57〜59・p73）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-inspection",
+   "status": "書いた"
   },
   {
    "id": "38-2",
@@ -1491,7 +1705,9 @@
    "source": "騒音に係る環境基準の評価マニュアル/道路に面する地域編",
    "page": "p14-16, p40（一般地域編 p8-10, p15にも同旨）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/public-works-environmental-care",
+   "status": "書いた"
   },
   {
    "id": "40-2",
@@ -1504,7 +1720,9 @@
    "source": "公共建築工事の円滑な施工確保対策 ~「営繕積算方式」の普及・促進~",
    "page": "スライド37",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/rainfall-record-schedule-extension-days-check",
+   "status": "書いた"
   },
   {
    "id": "3-3",
@@ -1517,7 +1735,9 @@
    "source": "国土交通省 河川砂防技術基準 調査編（令和5年10月版）",
    "page": "第2章第3節3.2 水位の基準面の取り方、3.5.3〜3.5.4（27頁、32〜33頁）",
    "check": "直す。p42の3通りの基準面とY.P.（利根川）、A.P.（荒川・多摩川）、O.P.（淀川）は一致。「水位計の零点高は水準基標を基準に測る」は、原文では「水位標の零点高」（p47）なので直す。水準基標は、零点高とT.P.・水系の統一基準面との関係を定めるために置く（p48、2級水準測量）。補える数値は、読取単位1/100m（p42）、零点高を少なくとも年1回測ること（p48）。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/reading-civil-drawings",
+   "status": "書いた"
   },
   {
    "id": "12-1",
@@ -1530,7 +1750,9 @@
    "source": "地域防災計画・国土強靱化計画/H27.9 地域防災計画(神戸市)01kyotuhen",
    "page": "共通編 80〜83頁（防災組織計画 第3章3-3）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/regional-disaster-plan-flood-fighting",
+   "status": "書いた"
   },
   {
    "id": "12-2",
@@ -1543,7 +1765,9 @@
    "source": "地域防災計画・国土強靱化計画/H27.9 地域防災計画(神戸市)01kyotuhen",
    "page": "共通編 114〜115頁（予防計画 第3章3-2）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/regional-disaster-plan-flood-fighting",
+   "status": "書いた"
   },
   {
    "id": "14-3",
@@ -1556,7 +1780,9 @@
    "source": "地域防災計画・国土強靱化計画/地域防災計画r201jishinn2(兵庫県・第2編第4章第1節)",
    "page": "127-128",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/regional-disaster-plan-flood-fighting",
+   "status": "書いた"
   },
   {
    "id": "8-4",
@@ -1569,7 +1795,9 @@
    "source": "国土交通省河川砂防技術基準/資料２【技術資料】設計編_第１章第４節 護岸・水制",
    "page": "第4節-11（4.4.2(1) 使用材料）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/revetment-type-embedment",
+   "status": "書いた"
   },
   {
    "id": "8-5",
@@ -1582,7 +1810,9 @@
    "source": "国土交通省河川砂防技術基準/参考２【新旧】設計編_第１章第４節 護岸・水制",
    "page": "34〜44（4.5 水制の基本的な構造）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/revetment-type-embedment",
+   "status": "書いた"
   },
   {
    "id": "11-4",
@@ -1595,7 +1825,9 @@
    "source": "許可工作物技術審査の手引きチェックリスト/第21章_公園・緑地及び広場など",
    "page": "p3-p5",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-area-permits",
+   "status": "書いた"
   },
   {
    "id": "B-1",
@@ -1608,7 +1840,9 @@
    "source": "河川砂防技術基準 計画編（施設配置等計画編）第2-1章第5節（平成31年3月版）",
    "page": "p65〜66",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-crossing-structure-review",
+   "status": "書いた"
   },
   {
    "id": "9-4",
@@ -1621,7 +1855,9 @@
    "source": "樋門等構造物周辺堤防詳細点検要領（平成24年5月）",
    "page": "8. 地震後の点検におけるポイント",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/river-facility-inspection-operation",
+   "status": "書いた"
   },
   {
    "id": "38-3",
@@ -1634,7 +1870,9 @@
    "source": "sensus/［全項目版］一般交通量調査の概要及び調査事項の解説v2",
    "page": "4.(2)交通量調査 1)①〜④（本文の(2)〜(3)付近）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/road-traffic-census-reading",
+   "status": "書いた"
   },
   {
    "id": "2-2",
@@ -1647,7 +1885,9 @@
    "source": "国土交通省河川砂防技術基準 計画編（施設配置等計画編）第3-2章第8節 急傾斜地崩壊対策施設配置計画",
    "page": "117〜119",
    "check": "合っている。p123〜125。抑制（排水工、のり面保護工、押え盛土工、切土工＝オーバーハング部・表層の不安定土層・浮石の除去）、抑止（安定する勾配や高さまでの切土、擁壁工、アンカー・地山補強土工、杭工）、待受け（構造物と背後地山の間に計画の崩壊土砂を堆積させ確実に捕捉）は一致。切土工は抑制と抑止の両方に出る。待受工の例は待受式コンクリート擁壁と待受式高エネルギー吸収型崩壊土砂防護柵（p123）。本文に数値の抜けはない。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sabo-landslide-steep-slope-facilities",
+   "status": "書いた"
   },
   {
    "id": "A-2",
@@ -1660,7 +1900,9 @@
    "source": "河川砂防技術基準 計画編 基本計画編 第3章第2節（平成31年3月版）",
    "page": "p54-55",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sabo-landslide-steep-slope-facilities",
+   "status": "書いた"
   },
   {
    "id": "1-3",
@@ -1673,7 +1915,9 @@
    "source": "河川砂防技術基準 計画編（基本計画編）【令和5年10月】第3章第7節 土砂災害に係る避難訓練",
    "page": "通し80",
    "check": "合っている。p85。避難訓練は毎年1回以上を基本とする（必須）。出水期前等の適切な時期に実施する。地域防災計画に名称と所在地を定めた要配慮者利用施設は、避難確保計画に基づき訓練し、結果を市町村に報告する。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sediment-disaster-erosion-control",
+   "status": "書いた"
   },
   {
    "id": "6-4",
@@ -1686,7 +1930,9 @@
    "source": "国土交通省河川砂防技術基準 調査編（第17章第3節3.3.4 令和5年5月版）",
    "page": "第17章‐25〜26",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sediment-disaster-erosion-control",
+   "status": "書いた"
   },
   {
    "id": "33-2",
@@ -1699,7 +1945,9 @@
    "source": "耐震・耐津波設計指針/漁港海岸保全施設の耐震性能設計のガイドライン(案)(H22.3)",
    "page": "p17-23, p38-39",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/seismic-design-levels",
+   "status": "書いた"
   },
   {
    "id": "4-2",
@@ -1712,7 +1960,9 @@
    "source": "国土交通省河川砂防技術基準 調査編【令和5年10月】第3章第2節（平成26年4月版）表3-2-9",
    "page": "通し138",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sewerage-and-stormwater",
+   "status": "書いた"
   },
   {
    "id": "13-1",
@@ -1725,7 +1975,9 @@
    "source": "地域防災計画・国土強靱化計画/H27.9 地域防災計画(神戸市)01kyotuhen",
    "page": "共通編-156（7-7 避難所における仮設トイレの整備）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": true
+   "needsPublicSource": true,
+   "article": "civil-practice/sewerage-and-stormwater",
+   "status": "書いた"
   },
   {
    "id": "15-2",
@@ -1738,7 +1990,9 @@
    "source": "長寿命化計画ガイドライン/H24.1(R2.3一部改訂)漁業集落排水施設におけるストックマネジメントの手引き",
    "page": "p20, p46, p50, p60",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sewerage-and-stormwater",
+   "status": "書いた"
   },
   {
    "id": "27-2",
@@ -1751,7 +2005,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/32_第24編漁業集落環境整備施設（4章）",
    "page": "p14-p20",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sewerage-and-stormwater",
+   "status": "書いた"
   },
   {
    "id": "24-2",
@@ -1764,7 +2020,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/09_第4編_基礎（第6章）",
    "page": "p30-p34, p48",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/soil-improvement-sandbag",
+   "status": "書いた"
   },
   {
    "id": "33-3",
@@ -1777,7 +2035,9 @@
    "source": "耐震・耐津波設計指針/漁港海岸保全施設の耐震性能設計のガイドライン(案)(H22.3)",
    "page": "p74, p132-134",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/soil-improvement-sandbag",
+   "status": "書いた"
   },
   {
    "id": "28-1",
@@ -1790,7 +2050,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/41_資料篇第3編_材料及び諸係数",
    "page": "p1（資料153、表3-1-1、画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-steel-corrosion",
+   "status": "書いた"
   },
   {
    "id": "10-3",
@@ -1803,7 +2065,9 @@
    "source": "河川関係通知・基準等/20120203_河川構造物の耐震性能照査指針",
    "page": "堤防編（平成28年3月）6.3（p14〜16）、水門・樋門及び堰編6.3.2（p31〜32）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/survey-geotechnical-results-reading",
+   "status": "書いた"
   },
   {
    "id": "23-2",
@@ -1816,7 +2080,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/06_第2編_設計条件（第7章～第15章）",
    "page": "p25、p27",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/survey-geotechnical-results-reading",
+   "status": "書いた"
   },
   {
    "id": "D-1",
@@ -1829,7 +2095,9 @@
    "source": "河川砂防技術基準 調査編 第15章第2節（平成26年4月版）",
    "page": "p467, p475",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/survey-geotechnical-results-reading",
+   "status": "書いた"
   },
   {
    "id": "36-4",
@@ -1842,7 +2110,9 @@
    "source": "無電柱化のコスト縮減の手引き",
    "page": "本編p84-87",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/utility-pole-free-roads",
+   "status": "書いた"
   },
   {
    "id": "36-5",
@@ -1863,7 +2133,9 @@
      "source": "道路の無電柱化低コスト手法導入の手引き（案）",
      "page": "2-2、3-1"
     }
-   ]
+   ],
+   "article": "civil-practice/utility-pole-free-roads",
+   "status": "書いた"
   },
   {
    "id": "37-4",
@@ -1876,7 +2148,9 @@
    "source": "道路の無電柱化低コスト手法導入の手引き（案）（収録の電線敷設工事資金貸付金貸付要綱）",
    "page": "要綱第1〜8条、第14条",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/utility-pole-free-roads",
+   "status": "書いた"
   },
   {
    "id": "37-5",
@@ -1889,7 +2163,9 @@
    "source": "電線共同溝マニュアル（近畿地方整備局、平成25年8月。手引きのテキストに連結して収録）",
    "page": "4-1〜4-13",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/utility-pole-free-roads",
+   "status": "書いた"
   },
   {
    "id": "27-1",
@@ -1902,7 +2178,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/39_資料篇第2編_設計条件（1～12）",
    "page": "p52（資料2.7、画像読取）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "laws/coast-act",
+   "status": "書いた"
   },
   {
    "id": "31-3",
@@ -1915,7 +2193,9 @@
    "source": "[国交省]港湾における護岸等の耐震性調査耐震改良のためのガイドライン",
    "page": "p32・p118-p123",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "laws/port-act",
+   "status": "書いた"
   },
   {
    "id": "4-1",
@@ -1928,7 +2208,9 @@
    "source": "国土交通省河川砂防技術基準 調査編【令和5年10月】第3章第2節（平成26年4月版）表3-2-5〜3-2-8",
    "page": "通し137〜138",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "laws/specified-urban-river-act",
+   "status": "書いた"
   },
   {
    "id": "4-3",
@@ -1941,7 +2223,9 @@
    "source": "国土交通省河川砂防技術基準 調査編【令和5年10月】第7章第2節（令和4年6月版）",
    "page": "通し252",
    "check": "合っている。p268。縦横断測量のない中小河川は航空レーザ測量データで河道断面を作る。通常時の水深が比較的大きい川で水面下の計測がないデータを使うと、断面積が著しく過小評価になるおそれがあり、グリーンレーザ測量等で補正する。一致し、本文に数値はない。記事は88行付近で航空レーザ測深を扱っているので、そこへの追記が合う。",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/3d-measurement-selection",
+   "status": "書いた"
   },
   {
    "id": "25-3",
@@ -1954,7 +2238,9 @@
    "source": "漁港・漁場の施設の設計参考図書（令和7年6月）/11_第5編_外郭施設（第3章～第12章）",
    "page": "p32-35（印字480-483頁）",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/fishing-port-facility-utilization",
+   "status": "書いた"
   },
   {
    "id": "15-3",
@@ -1967,7 +2253,9 @@
    "source": "長寿命化計画ガイドライン/H24.1(R2.3一部改訂)漁業集落排水施設におけるストックマネジメントの手引き",
    "page": "p79-80",
    "check": "数値は執筆の前に原本の頁で照合する",
-   "needsPublicSource": false
+   "needsPublicSource": false,
+   "article": "civil-practice/sewerage-and-stormwater",
+   "status": "書いた"
   }
  ]
 }

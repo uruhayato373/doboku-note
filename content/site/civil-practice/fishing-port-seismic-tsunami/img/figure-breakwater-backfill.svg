@@ -1,0 +1,27 @@
+<!-- authored 2026-12-24 doboku-note 自作。越流と港内側の腹付けの位置関係（模式図・縮尺なし） -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="防波堤の断面模式図。越流と港内側の腹付け">
+<defs><marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#b22234"/></marker></defs>
+<g font-family="Inter,'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif" font-size="12" fill="#222">
+<rect x="0" y="100" width="150" height="260" fill="#e8f0fe"/>
+<rect x="240" y="180" width="160" height="180" fill="#e8f0fe"/>
+<path d="M0 100H150C190 78 236 82 254 100C272 130 278 186 280 242" fill="none" stroke="#b22234" stroke-width="2" marker-end="url(#h)"/>
+<path d="M30 360L90 310H300L370 360Z" fill="#d7d7d7" stroke="#555" stroke-width="1.5"/>
+<path d="M240 310V250H306L352 347L300 310Z" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<rect x="150" y="130" width="90" height="180" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<rect x="0" y="360" width="400" height="14" fill="#d7d7d7"/>
+<text x="195" y="224" text-anchor="middle" font-size="14" font-weight="bold">堤体</text>
+<text x="16" y="40" font-size="14" font-weight="bold">港外側</text>
+<text x="300" y="40" font-size="14" font-weight="bold">港内側</text>
+<text x="16" y="88">津波</text>
+<text x="166" y="68" fill="#b22234" font-weight="bold">越流</text>
+<text x="290" y="212">水塊が落ちる</text>
+<g fill="none" stroke="#555" stroke-width="1.5"><path d="M128 130V310M122 130H134M122 310H134M322 250V310M316 250H328M316 310H328"/></g>
+<text x="116" y="224" text-anchor="end">堤体高</text>
+<text x="334" y="284">約1/3</text>
+<g stroke="#8a8a8a" stroke-width="1.5"><path d="M270 290V400"/><path d="M180 342V430"/></g>
+<text x="366" y="416" text-anchor="end" font-weight="bold">腹付け（嵩上げ）</text>
+<text x="366" y="436" text-anchor="end" font-size="11">通常の安定計算には入れない</text>
+<text x="180" y="446" text-anchor="middle">捨石マウンド</text>
+<text x="200" y="478" text-anchor="middle" font-size="11">模式図（縮尺なし）。天端幅を広げすぎない</text>
+</g>
+</svg>

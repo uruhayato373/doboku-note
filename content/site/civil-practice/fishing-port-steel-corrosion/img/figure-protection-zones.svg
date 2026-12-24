@@ -1,0 +1,46 @@
+<!-- authored 2026-12-24 doboku-note 自作。漁港の鋼矢板の高さごとの腐食と防食の受け持ち -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="鋼矢板の高さごとに、被覆防食と電気防食の受け持ちが重なる位置と背面土の腐食代を示す図">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:14px;font-weight:bold;fill:#222}.b{font-weight:bold;fill:#1a3a5c}.s{font-size:11px}
+.l{fill:none;stroke:#8a8a8a;stroke-width:1.5;stroke-dasharray:4 3}</style></defs>
+<text x="10" y="40">上は被覆防食、下は電気防食が受け持つ</text>
+<rect x="10" y="100" width="100" height="370" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<rect x="112" y="60" width="12" height="410" fill="#8a8a8a"/>
+<rect x="124" y="140" width="140" height="260" fill="#e8f0fe"/>
+<rect x="124" y="400" width="140" height="70" fill="#d7d7d7"/>
+<path d="M124,140H264M124,230H264M124,266H264M124,320H264M124,400H264" class="l"/>
+<g class="s">
+<text x="130" y="136">H.W.L.</text>
+<text x="130" y="226">M.L.W.L.</text>
+<text x="130" y="262">L.W.L.</text>
+<text x="130" y="316">L.W.L.の1m下</text>
+<text x="130" y="396">海底面</text>
+</g>
+<g class="b" text-anchor="end">
+<text x="258" y="80">海上大気中</text>
+<text x="258" y="112">飛沫帯</text>
+<text x="258" y="184">干満帯</text>
+<text x="258" y="358">海中部</text>
+<text x="258" y="440">海底土中部</text>
+</g>
+<g fill="#b22234">
+<circle cx="118" cy="128" r="7"/><circle cx="118" cy="246" r="7"/>
+</g>
+<g class="s" style="fill:#b22234">
+<text x="130" y="116">腐食が最大</text>
+<text x="130" y="246">集中腐食に注意</text>
+</g>
+<rect x="274" y="60" width="40" height="260" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<rect x="322" y="230" width="40" height="240" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<g class="b" text-anchor="middle">
+<text x="294" y="130">被</text><text x="294" y="148">覆</text><text x="294" y="166">防</text><text x="294" y="184">食</text>
+<text x="342" y="350">電</text><text x="342" y="368">気</text><text x="342" y="386">防</text><text x="342" y="404">食</text>
+</g>
+<text x="318" y="490" text-anchor="middle">重なる範囲は併用</text>
+<g text-anchor="middle">
+<text x="60" y="280" class="b">背面の土</text>
+<text x="60" y="302">腐食代を</text>
+<text x="60" y="319">加えるのが</text>
+<text x="60" y="336">原則</text>
+</g>
+</svg>
