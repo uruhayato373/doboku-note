@@ -21835,6 +21835,26 @@
       "note": "2026-12-24: 本番反映後の最初の日次（run 51473496338・00:30Z）で検索の取得と判定が成功し、data/gsc/daily.json と data/ga4/daily.json が更新された。1 日目。2026-12-25 の日次も成功したら閉じる",
       "verification": null,
       "commit": "647aca71a712"
+    },
+    {
+      "id": "DN-1533",
+      "at": "2026-12-24",
+      "task": "YouTube通常動画の予約が「描画の作業場(.tmp/video-render)が無い」で失敗する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-24 朝の日次で c1・c2-niji-muryo-moshi の通常動画 2 本が投稿・予約され、公開台帳が scheduled（YouTube 側の予約の確認 21:57Z・21:59Z）。作業場が無いときに復旧する修正とテストは PR 2078（この実行の直後に取り込み）",
+      "commit": "a2183a85ab99",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/youtube-daily-release.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
