@@ -76,7 +76,7 @@ cover:
 
 ## 有料マガジン（まず必須I、次に自分の科目）
 
-単品は 1 記事、年度のセットは 4 記事、科目のマガジンは 21 記事（令和9年度予想を加えた都市計画・土質基礎・鋼コン・鉄道・トンネルは 24 記事、道路は 30 記事）、必須科目 I は 18 記事です。パックは必須科目 I と科目のマガジンを合わせたもので、中身は同じです。
+単品は 1 記事、年度のセットは 4 記事、科目のマガジンは 24 記事（道路は 30 記事）、必須科目 I は 18 記事です。パックは必須科目 I と科目のマガジンを合わせたもので、中身は同じです。
 
 科目と購入済みの教材から選びたい方は、[doboku-note の教材の選び方](https://doboku-note.com/links?utm_source=note&utm_medium=referral&utm_campaign=102-pe-construction-index&utm_term=n7279ca0d926f)をどうぞ。
 
@@ -89,14 +89,14 @@ https://note.com/dobokunote/m/m0f3bc3933454
 ### 必須Iと選択科目をまとめる
 
 - [道路 まるごと合格パック](https://note.com/dobokunote/m/mebca45bcc745) — 必須I＋道路、全48記事
-- [河川砂防 まるごと合格パック](https://note.com/dobokunote/m/m99468c7c717f) — 必須I＋河川・砂防及び海岸・海洋、全39記事
+- [河川砂防 まるごと合格パック](https://note.com/dobokunote/m/m99468c7c717f) — 必須I＋河川・砂防及び海岸・海洋、全42記事
 - [都市計画 まるごと合格パック](https://note.com/dobokunote/m/m5f63da67c0f3) — 必須I＋都市及び地方計画、全42記事
 - [土質基礎 まるごと合格パック](https://note.com/dobokunote/m/m621daa62a087) — 必須I＋土質及び基礎、全42記事
 - [鋼コン まるごと合格パック](https://note.com/dobokunote/m/m56b2dcc4cca2) — 必須I＋鋼構造及びコンクリート、全42記事
-- [施工計画 まるごと合格パック](https://note.com/dobokunote/m/m8bc3c8660afb) — 必須I＋施工計画・施工設備及び積算、全39記事
-- [建設環境 まるごと合格パック](https://note.com/dobokunote/m/me506e9bdde6a) — 必須I＋建設環境、全39記事
-- [港湾空港 まるごと合格パック](https://note.com/dobokunote/m/m64bd0cbd7111) — 必須I＋港湾及び空港、全39記事
-- [電力土木 まるごと合格パック](https://note.com/dobokunote/m/m476ad50d2942) — 必須I＋電力土木、全39記事
+- [施工計画 まるごと合格パック](https://note.com/dobokunote/m/m8bc3c8660afb) — 必須I＋施工計画・施工設備及び積算、全42記事
+- [建設環境 まるごと合格パック](https://note.com/dobokunote/m/me506e9bdde6a) — 必須I＋建設環境、全42記事
+- [港湾空港 まるごと合格パック](https://note.com/dobokunote/m/m64bd0cbd7111) — 必須I＋港湾及び空港、全42記事
+- [電力土木 まるごと合格パック](https://note.com/dobokunote/m/m476ad50d2942) — 必須I＋電力土木、全42記事
 - [鉄道 まるごと合格パック](https://note.com/dobokunote/m/m98f92c18412e) — 必須I＋鉄道、全42記事
 - [トンネル まるごと合格パック](https://note.com/dobokunote/m/m2029e394e260) — 必須I＋トンネル、全42記事
 

@@ -7,6 +7,7 @@
 .wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}.l{fill:none;stroke:#555;stroke-width:1.5}</style>
 <marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#b22234"/></marker>
 <marker id="g" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<g transform="translate(0,-36)">
 <rect x="12" y="150" width="88" height="240" class="br"/>
 <text x="56" y="175" class="n m">海</text>
 <rect x="100" y="120" width="86" height="270" class="wall"/>
@@ -28,6 +29,7 @@
 <text x="76" y="444">防砂板（堤体の目地をふさぐ）</text>
 <line x1="40" y1="466" x2="66" y2="466" stroke="#3a7d44" stroke-width="4" stroke-dasharray="9 4"/>
 <text x="76" y="470">防砂シート（裏込材の背後など）</text>
-<text x="200" y="34" class="s m">形状と寸法は省略した模式図</text>
-<text x="200" y="70" class="m">土が抜けるとエプロンが沈む</text>
+</g>
+<text x="200" y="36" class="n m">土が抜けるとエプロンが沈む</text>
+<text x="200" y="474" class="s m">形状と寸法は省略した模式図</text>
 </svg>
