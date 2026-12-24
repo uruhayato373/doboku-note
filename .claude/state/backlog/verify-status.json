@@ -1,14 +1,14 @@
 {
   "_doc": "check-backlog-verify が前回の status を覚えておくための状態。red → green の遷移だけが「完了の疑い」で、常時 green は [検証:] の指定が完了判定になっていない疑い（surfacer を指している）。",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-24",
   "coverage": {
-    "candidateCards": 2,
-    "targetedCards": 1,
+    "candidateCards": 1,
+    "targetedCards": 0,
     "notDueCards": 1,
-    "targeted": 1,
-    "executed": 1,
+    "targeted": 0,
+    "executed": 0,
     "pass": 0,
-    "fail": 1,
+    "fail": 0,
     "timeout": 0,
     "inconclusive": 0,
     "skipped": 0
@@ -20,38 +20,8 @@
       "command": "check-content-expansion:linked",
       "when": "2027-02",
       "due": null,
-      "reason": "開始予定 2027-02（検証日 2026-12-20）"
+      "reason": "開始予定 2027-02（検証日 2026-12-24）"
     }
   ],
-  "commands": {
-    "check-drive-vault": {
-      "cmd": "check-drive-vault",
-      "status": "red",
-      "before": "red",
-      "turnedGreen": false,
-      "alwaysGreen": false,
-      "outcome": "fail",
-      "exitCode": 1,
-      "startedAt": "2026-12-20T01:06:41.967Z",
-      "durationMs": 1462,
-      "monoMs": 1462,
-      "sleptMs": 0,
-      "loadavg1": 2.52,
-      "timeoutMs": 180000,
-      "outputLog": ".tmp/backlog-verify/2026-12-20T01-06-41.966Z/check-drive-vault.log",
-      "failedTests": [],
-      "stdoutTail": "[check-drive-vault] パス 12865 件を実検査 / いずれかの group に一致 0 / 衝突 0 / 移行中(pending)の重なり 0\n  audience 検査 9 group（asset-storage.json）/ Drive group active 25・pending 1 / 台帳 46659 エントリ\n  mount: /Users/mini/Library/CloudStorage/GoogleDrive-uruhayato373@gmail.com/マイドライブ/doboku-note（candidate:~/Library/CloudStorage/GoogleDrive-*/マイドライブ/doboku-note）— 実在確認 46659 件 / sha256 実照合 31 件（サンプル。全件は --deep） / 未同期 0 / ローカルが新しい 0 / vault が新しい 0\n",
-      "stderrTail": "  [INFO] audience-exception group note-cover-png は human なのに R2 に残っている（例外: Mac の週次 note-sync-routine（記事単位の同期）が note へ登録したカバーの控え。約 1,000…）\n  [INFO] audience-exception group git-history-bundle は human なのに R2 に残っている（例外: DN-0111 で切り詰めた git 履歴の bundle 2.65GB。書き込み一回・復元時だけ人が使う。Finder…）\n  [FAIL] vault-missing content/sources/books/pe-essay-writing-guide__技術士論文の書き方/source/001.pdf — 台帳にあるが vault に無い: 原資料PDF/書籍/pe-essay-writing-guide__技術士論文の書き方/source/001.pdf\n  [FAIL] vault-missing content/sources/books/surveyor-calc-zukei-2026__図形で解く測量士計算対策2026/source/001.pdf — 台帳にあるが vault に無い: 原資料PDF/書籍/surveyor-calc-zukei-2026__図形で解く測量士計算対策2026/source/001.pdf\n  [FAIL] vault-missing content/sources/books/surveyor-calc-strategy__行間を可視化する測量士計算問題の戦略図/source/001.pdf — 台帳にあるが vault に無い: 原資料PDF/書籍/surveyor-calc-strategy__行間を可視化する測量士計算問題の戦略図/source/001.pdf\n  [FAIL] vault-missing content/sources/books/surveyor-assistant-200q__測量士補合格問題集200問/source/001.pdf — 台帳にあるが vault に無い: 原資料PDF/書籍/surveyor-assistant-200q__測量士補合格問題集200問/source/001.pdf\n[check-drive-vault] FAIL 4 件（WARN 0 件）\n",
-      "reason": null,
-      "cards": [
-        {
-          "line": 592,
-          "tier": "mid",
-          "kind": "不具合",
-          "title": "書籍原本4件のDrive台帳と実際の保管先を照合し、復元できる状態に戻す"
-        }
-      ],
-      "at": "2026-12-20"
-    }
-  }
+  "commands": {}
 }
