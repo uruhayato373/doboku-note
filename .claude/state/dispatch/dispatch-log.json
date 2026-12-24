@@ -21801,6 +21801,24 @@
       "commit": "e4d0f08a09cc"
     },
     {
+      "id": "DN-1463",
+      "at": "2026-12-24",
+      "task": "総監キーワード集2027年版（文科省 2026-11 公表）にサイトと note を対応させる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "keyword-2027",
+      "outcome": "blocked",
+      "note": "総監の全記事の参照先を2027年版へ移し終えた。残りは運営者の判断",
+      "verification": null,
+      "commit": "d7f503104c08",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が次を決めたとき: (1) note の変更点の記事を2027年版で新しく書くか改訂するか (2) 追加語27のうち個別ページを作る語（新規が要る案は約14語） (3) 本番反映（確認 2027-01-07）"
+      }
+    },
+    {
       "id": "DN-1531",
       "at": "2026-12-24",
       "task": "CI の validate-mdx が 180 秒の上限に達し、本番公開を止めることがある",
@@ -21887,6 +21905,55 @@
         "ref": "tests/youtube-daily-release.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1221",
+      "at": "2026-12-24",
+      "task": "2級二次の年度別ページと実務記事で次に読むページへの案内を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "resumed",
+      "note": "2026-12-24 の確認日。EXP-068 の判定が実験台帳に入った",
+      "verification": null,
+      "commit": "9e866ef2e04f",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1221",
+      "at": "2026-12-24",
+      "task": "2級二次の年度別ページと実務記事で次に読むページへの案内を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "EXP-068 を no-effect で閉鎖（橋渡しの表示 0.259→0.251・クリック 8→14）。位置の変更をやめる理由は実験台帳の learnings にある。2級二次の側は EXP-083 が 2027-01-18 に判定する",
+      "commit": "9e866ef2e04f",
+      "delivery": "implemented",
+      "prevention": null,
+      "plan": null
+    },
+    {
+      "id": "DN-1539",
+      "at": "2026-12-24",
+      "task": "実務の新しい17章・手引き・既存21本の追記を、1/4 の再判定の後に波ごとに公開する",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-24",
+      "executor": "Claude",
+      "session": "077faf56efb8f4fcb416c7ce",
+      "outcome": "observed",
+      "note": "2026-12-24: 公開の準備を済ませた。PR 2084（公開前の確認16件・公開中の記事の下水道法と道路法の改正の施行日の直し・関東の書類の章からの案内）と、波ごとのブランチ feature/practice-wave1〜wave6（公開の切り替え・リンク46か所・追記21本）。PR 2082 は波へ分けて入れたので閉じた。公開する日の手順は公開チェック表の「準備の状態」。PR 2084 は改正法の施行日 2027-01-12 より前に本番へ出す。",
+      "verification": null,
+      "commit": "1b2faea88220"
     }
   ]
 }
