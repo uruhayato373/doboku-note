@@ -15,10 +15,12 @@ import type { Topic } from '@/lib/topics';
 import type { StandardDocument } from '@/lib/standards';
 import { standardChapterPath, type StandardChapter } from '@/lib/standards-articles';
 import {
+  getStandardChapterRelatedDocs,
   getStandardChapterTopics,
   getStandardEntryChapters,
   getStandardRegionalVersions,
   getStandardRelatedDocs,
+  type StandardRelatedDocs,
 } from '@/lib/standards-discovery';
 
 /**
@@ -46,8 +48,8 @@ function DocList({ docs, showQualification = false }: { docs: DocMeta[]; showQua
 }
 
 /** テーマの入口記事（実務・試験対策）とテーマのページ */
-function RelatedReading({ topics, heading }: { topics: Topic[]; heading: string }) {
-  const { practice, exam } = getStandardRelatedDocs(topics);
+function RelatedReading({ topics, heading, docs = getStandardRelatedDocs(topics) }: { topics: Topic[]; heading: string; docs?: StandardRelatedDocs }) {
+  const { practice, exam } = docs;
   if (practice.length === 0 && exam.length === 0) return null;
   return (
     <MetaCard padding="compact" ariaLabel={heading} trackNav="standards-related" className="dark:border-(--rule-soft)" title={heading}>
@@ -119,7 +121,7 @@ function discoveryItems(cards: RailItem[], betweenCards?: ReactNode): RailItem[]
 export function standardChapterDiscoveryItems({ document, chapter, withBridge, betweenCards }: { document: StandardDocument; chapter: StandardChapter; withBridge: boolean; betweenCards?: ReactNode }): RailItem[] {
   const topics = getStandardChapterTopics(chapter);
   return discoveryItems([
-    { kind: 'nav', node: RelatedReading({ topics, heading: 'この章を実務・試験で深める' }) },
+    { kind: 'nav', node: RelatedReading({ topics, heading: 'この章を実務・試験で深める', docs: getStandardChapterRelatedDocs(document, chapter) }) },
     { kind: 'nav', node: RegionalVersions({ document, chapter }) },
     { kind: 'bridge', node: withBridge && <QualificationBridge placement="standards-bridge-sidebar" layout="sidebar" /> },
   ], betweenCards);
