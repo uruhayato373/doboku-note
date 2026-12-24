@@ -7,7 +7,7 @@ import { getPublicDocPath } from './content-routes';
 import { getPopularDocs } from './popular';
 import { createCardPicker, withRailAdSense, type RailGroup, type RailLink, type RailSource } from './rail-continuation';
 import type { StandardDocument } from './standards';
-import { getStandardChapterTopics, getStandardRelatedDocs } from './standards-discovery';
+import { getStandardChapterRelatedDocs } from './standards-discovery';
 import { getStandardChapters, standardChapterPath, type StandardChapter } from './standards-articles';
 
 /**
@@ -46,13 +46,12 @@ export function standardsSidebarContinuation(
   if (!count) return withRailAdSense([]);
 
   // 上の束の「この章を実務・試験で深める」に出ている記事は出さない
-  const topics = getStandardChapterTopics(chapter);
   const usedHrefs = new Set<string>();
-  const shown = getStandardRelatedDocs(topics, 3);
+  const shown = getStandardChapterRelatedDocs(document, chapter, 3);
   [...shown.practice, ...shown.exam].forEach(doc => usedHrefs.add(getPublicDocPath(doc.slug)));
   usedHrefs.add(standardChapterPath(document, chapter));
 
-  const wide = getStandardRelatedDocs(topics, 12);
+  const wide = getStandardChapterRelatedDocs(document, chapter, 12);
   const categoryDocs = getAllDocsMeta().filter(doc => doc.category === STANDARDS_QUALIFICATION && doc.published !== false && !doc.hideFromCategory && !doc.tags?.includes('模範論文'));
   const sources: RailSource[] = [
     { label: 'rail-standards-practice', title: 'この章に近い実務の記事', links: docLinks(wide.practice) },
