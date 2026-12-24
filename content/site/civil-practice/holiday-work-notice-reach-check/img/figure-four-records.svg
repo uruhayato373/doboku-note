@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="11月23日への変更後に4か所の記録を並べた図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の工事）</text>
+<rect class="k" x="24" y="34" width="352" height="40" rx="5"/>
+<text class="b" x="34" y="52" text-anchor="start">11/20 15:00 の変更後の予定</text>
+<text class="s" x="34" y="68" text-anchor="start">11/23（月・祝）8:30〜17:00 に作業</text>
+<rect class="r" x="24" y="88" width="352" height="70" rx="5"/>
+<text class="b" x="34" y="110" text-anchor="start">① 受注者の書面</text>
+<text x="34" y="130" text-anchor="start">11/21 の分のみ。11/23 の書面がない</text>
+<text class="s" x="34" y="148" text-anchor="start">現道上は書面の提出が要る</text>
+<rect class="r" x="24" y="168" width="352" height="70" rx="5"/>
+<text class="b" x="34" y="190" text-anchor="start">② 近隣のお知らせ</text>
+<text x="34" y="210" text-anchor="start">日付は 11/21 のまま</text>
+<text class="s" x="34" y="228" text-anchor="start">問合せ先は休日に出ない</text>
+<rect class="w" x="24" y="248" width="352" height="70" rx="5"/>
+<text class="b" x="34" y="270" text-anchor="start">③ 現地の標示板</text>
+<text x="34" y="290" text-anchor="start">時間帯 8:30〜17:00 は合う</text>
+<text class="s" x="34" y="308" text-anchor="start">連絡先は休日に出ない番号</text>
+<rect class="r" x="24" y="328" width="352" height="70" rx="5"/>
+<text class="b" x="34" y="350" text-anchor="start">④ 監督の記録と当直</text>
+<text x="34" y="370" text-anchor="start">打合せ簿に変更の行がない</text>
+<text class="s" x="34" y="388" text-anchor="start">当直へ引き継いでいない</text>
+<rect class="r" x="24" y="422" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="432" text-anchor="start">変更後の予定と合わない</text>
+<rect class="w" x="24" y="442" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="452" text-anchor="start">一部だけ合う</text>
+<rect class="k" x="24" y="462" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="472" text-anchor="start">変更後の予定</text>
+</svg>

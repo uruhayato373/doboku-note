@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の5者を、体系図へ追加を求める2者、表示対象外の見込みの2者、派遣の疑いを別に確かめる1者に分けた照合表">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の架空の例　7月14日の現場</text>
+<text class="b" x="24" y="42" text-anchor="start">事業者と実際の作業</text>
+<text class="b" x="228" y="42" text-anchor="start">扱い</text>
+<rect class="g" x="24" y="54" width="184" height="48" rx="5"/>
+<text x="32" y="74" text-anchor="start">D社（B社から請負）</text>
+<text class="s" x="32" y="92" text-anchor="start">側溝の据付</text>
+<line class="a" x1="208" y1="78" x2="224" y2="78"/><polygon fill="#555" points="224.0,78.0 217.7,81.0 217.7,75.0"/>
+<rect class="k" x="228" y="54" width="148" height="48" rx="5"/>
+<text class="b" x="236" y="74" text-anchor="start">体系図へ追加</text>
+<text class="s" x="236" y="92" text-anchor="start">再下請負通知も確認</text>
+<rect class="g" x="24" y="112" width="184" height="48" rx="5"/>
+<text x="32" y="132" text-anchor="start">E社（B社と運搬契約）</text>
+<text class="s" x="32" y="150" text-anchor="start">残土を運ぶだけ</text>
+<line class="a" x1="208" y1="136" x2="224" y2="136"/><polygon fill="#555" points="224.0,136.0 217.7,139.0 217.7,133.0"/>
+<rect class="g" x="228" y="112" width="148" height="48" rx="5"/>
+<text class="b" x="236" y="132" text-anchor="start">対象外の見込み</text>
+<text class="s" x="236" y="150" text-anchor="start">施工していないか確認</text>
+<rect class="g" x="24" y="170" width="184" height="48" rx="5"/>
+<text x="32" y="190" text-anchor="start">F社（A社と警備契約）</text>
+<text class="s" x="32" y="208" text-anchor="start">交通誘導 2名</text>
+<line class="a" x1="208" y1="194" x2="224" y2="194"/><polygon fill="#555" points="224.0,194.0 217.7,197.0 217.7,191.0"/>
+<rect class="g" x="228" y="170" width="148" height="48" rx="5"/>
+<text class="b" x="236" y="190" text-anchor="start">対象外の見込み</text>
+<text class="s" x="236" y="208" text-anchor="start">台帳は要領で確認</text>
+<rect class="g" x="24" y="228" width="184" height="48" rx="5"/>
+<text x="32" y="248" text-anchor="start">G（個人・許可なし）</text>
+<text class="s" x="32" y="266" text-anchor="start">鉄筋の加工組立</text>
+<line class="a" x1="208" y1="252" x2="224" y2="252"/><polygon fill="#555" points="224.0,252.0 217.7,255.0 217.7,249.0"/>
+<rect class="k" x="228" y="228" width="148" height="48" rx="5"/>
+<text class="b" x="236" y="248" text-anchor="start">体系図へ追加</text>
+<text class="s" x="236" y="266" text-anchor="start">無許可でも対象</text>
+<rect class="g" x="24" y="286" width="184" height="48" rx="5"/>
+<text x="32" y="306" text-anchor="start">H社の2人（C社指示）</text>
+<text class="s" x="32" y="324" text-anchor="start">舗装の手元作業</text>
+<line class="a" x1="208" y1="310" x2="224" y2="310"/><polygon fill="#555" points="224.0,310.0 217.7,313.0 217.7,307.0"/>
+<rect class="r" x="228" y="286" width="148" height="48" rx="5"/>
+<text class="b" x="236" y="306" text-anchor="start">別に確認</text>
+<text class="s" x="236" y="324" text-anchor="start">派遣の疑い</text>
+<text class="s" x="24" y="358" text-anchor="start">B社・C社は初めから体系図にある</text>
+<text class="b" x="24" y="382" text-anchor="start">追加 2者 ＋ 対象外の見込み 2者 ＋ 別に確認 1者 ＝ 5者</text>
+<rect class="k" x="24" y="410" width="12" height="12"/>
+<text class="s" x="44" y="420" text-anchor="start">体系図へ追加を求める</text>
+<rect class="g" x="24" y="428" width="12" height="12"/>
+<text class="s" x="44" y="438" text-anchor="start">事業者と作業の欄／対象外の見込み</text>
+<rect class="r" x="24" y="446" width="12" height="12"/>
+<text class="s" x="44" y="456" text-anchor="start">派遣の疑いを別に確かめる</text>
+</svg>
