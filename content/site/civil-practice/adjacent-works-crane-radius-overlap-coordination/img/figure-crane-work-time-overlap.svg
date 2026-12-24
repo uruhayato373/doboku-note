@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="A工事とB工事の吊り作業の時間帯を並べた図。10時から11時と、14時から15時の2回、合わせて2時間が重なる。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.a{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.g{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.o{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.n{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="16" y="24">自作の架空の例　吊り作業の時間帯</text>
+<line class="d" x1="60" y1="70" x2="60" y2="300"/>
+<text class="s" x="60" y="60" text-anchor="middle">9時</text>
+<line class="d" x1="104" y1="70" x2="104" y2="300"/>
+<text class="s" x="104" y="60" text-anchor="middle">10時</text>
+<line class="d" x1="148" y1="70" x2="148" y2="300"/>
+<text class="s" x="148" y="60" text-anchor="middle">11時</text>
+<line class="d" x1="192" y1="70" x2="192" y2="300"/>
+<text class="s" x="192" y="60" text-anchor="middle">12時</text>
+<line class="d" x1="236" y1="70" x2="236" y2="300"/>
+<text class="s" x="236" y="60" text-anchor="middle">13時</text>
+<line class="d" x1="280" y1="70" x2="280" y2="300"/>
+<text class="s" x="280" y="60" text-anchor="middle">14時</text>
+<line class="d" x1="324" y1="70" x2="324" y2="300"/>
+<text class="s" x="324" y="60" text-anchor="middle">15時</text>
+<line class="d" x1="368" y1="70" x2="368" y2="300"/>
+<text class="s" x="368" y="60" text-anchor="middle">16時</text>
+<text class="b" x="16" y="120">A工事</text>
+<text class="b" x="16" y="200">B工事</text>
+<text class="b" x="16" y="280">重なり</text>
+<rect class="a" x="60" y="100" width="88" height="34" rx="5"/>
+<text class="s" x="104.0" y="122" text-anchor="middle">9〜11時</text>
+<rect class="a" x="236" y="100" width="88" height="34" rx="5"/>
+<text class="s" x="280.0" y="122" text-anchor="middle">13〜15時</text>
+<rect class="g" x="104" y="180" width="88" height="34" rx="5"/>
+<text class="s" x="148.0" y="202" text-anchor="middle">10〜12時</text>
+<rect class="g" x="280" y="180" width="88" height="34" rx="5"/>
+<text class="s" x="324.0" y="202" text-anchor="middle">14〜16時</text>
+<rect class="o" x="104" y="260" width="44" height="34" rx="5"/>
+<text class="s" x="126.0" y="282" text-anchor="middle">1時間</text>
+<rect class="o" x="280" y="260" width="44" height="34" rx="5"/>
+<text class="s" x="302.0" y="282" text-anchor="middle">1時間</text>
+<rect class="n" x="16" y="330" width="368" height="100" rx="5"/>
+<text class="b" x="28" y="356">重なる2時間の扱いを決める</text>
+<text x="28" y="380">・どちらが吊り、どちらが止まるか</text>
+<text x="28" y="400">・交代を知らせる合図と連絡の相手</text>
+<text x="28" y="420">・重なる区域に入らない条件</text>
+<rect class="a" x="16" y="446" width="14" height="14" rx="2"/>
+<text class="s" x="38" y="458">A工事の作業時間</text>
+<rect class="g" x="150" y="446" width="14" height="14" rx="2"/>
+<text class="s" x="172" y="458">B工事の作業時間</text>
+<rect class="o" x="16" y="468" width="14" height="14" rx="2"/>
+<text class="s" x="38" y="480">両方が吊る時間</text>
+</svg>

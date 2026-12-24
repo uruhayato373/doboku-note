@@ -59,6 +59,22 @@ export function canonicalizeProductId(rawId) {
 const namesOf = (m) => [m.noteTitle, m.title, m.shortTitle].filter(Boolean);
 
 /**
+ * 改題したマガジンの旧題名 → カタログの id。販売履歴には販売時の題名が残り、改題後の題名とは部分一致もしない。
+ * 台帳の過去行は再取得で消えることがあるので、ここに持つ。マガジンを改題したら旧題名を足す。
+ */
+const OLD_MAGAZINE_TITLES = new Map([
+  ['建設部門2次｜土質基礎まるごと合格パック', 'pe-construction-geotechnical-pack'],
+  ['技術士 建設部門｜道路 選択科目 模範解答集 R3-R8', 'pe-construction-road-magazine'],
+  ['技術士 建設部門｜都市計画 選択科目 模範解答集 R3-R8', 'pe-construction-urban-planning-magazine'],
+  ['技術士 建設部門｜土質基礎 選択科目 模範解答集 R3-R8', 'pe-construction-geotechnical-magazine'],
+  ['技術士 建設部門｜鋼コン 選択科目 模範解答集 R3-R8', 'pe-construction-steel-concrete-magazine'],
+  ['技術士 建設部門｜鉄道 選択科目 模範解答集 R3-R8', 'pe-construction-railway-magazine'],
+  ['技術士 建設部門｜トンネル 選択科目 模範解答集 R3-R8', 'pe-construction-tunnel-magazine'],
+  ['技術士 総監｜記述式 R8予想問題集 2026最終予想', 'r8-essay-forecast'],
+  ['技術士 総監 記述式 完全パック｜21ペルソナ222記事', 'essay-complete-pack'],
+]);
+
+/**
  * note-magazines.ts の配列から、タイトル文字列に一致するマガジン id を解決する。
  * 完全一致（noteTitle・title・shortTitle）→ 部分一致（商品名が名前を含む）→ 逆向きの部分一致の順で試す。
  * 販売履歴の商品名は noteTitle で出るので、title・shortTitle だけを見ると取り直しのたびに unknown へ戻る
@@ -70,21 +86,14 @@ const namesOf = (m) => [m.noteTitle, m.title, m.shortTitle].filter(Boolean);
  * @returns {string|null} マガジン id（canonicalize 済み）
  */
 export function resolveMagazineId(rawTitle, magazines) {
-  // 旧名は販売履歴の再取得で消えることもあるため、台帳の過去行だけに依存しない。
-  const oldTitles = new Map([
-    ['建設部門2次｜土質基礎まるごと合格パック', '技術士 建設部門｜土質基礎まるごと合格パック'],
-  ]);
   const title = String(rawTitle || '').trim();
   if (!title || !Array.isArray(magazines)) return null;
 
   for (const m of magazines) {
     if (namesOf(m).includes(title)) return canonicalizeProductId(m.id);
   }
-  const renamed = oldTitles.get(title);
-  if (renamed) {
-    const match = magazines.find(m => namesOf(m).includes(renamed));
-    if (match) return canonicalizeProductId(match.id);
-  }
+  const renamedId = OLD_MAGAZINE_TITLES.get(title);
+  if (renamedId && magazines.some((m) => m.id === renamedId)) return canonicalizeProductId(renamedId);
   for (const m of magazines) {
     if (namesOf(m).some((name) => title.includes(name))) return canonicalizeProductId(m.id);
   }

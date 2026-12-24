@@ -1,0 +1,33 @@
+<!-- authored 2026-12-24 doboku-note 自作 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="岸壁の断面の模式図。堤体の目地に防砂板、裏込工の背後に防砂シート">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.s{font-size:11px}.m{text-anchor:middle}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.su{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}.l{fill:none;stroke:#555;stroke-width:1.5}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#b22234"/></marker>
+<marker id="g" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<rect x="12" y="150" width="88" height="240" class="br"/>
+<text x="56" y="175" class="n m">海</text>
+<rect x="100" y="120" width="86" height="270" class="wall"/>
+<text x="143" y="260" class="n m">堤体</text>
+<path d="M186 140 H250 L300 390 H186 Z" class="wa"/>
+<text x="220" y="230" class="n m">裏込工</text>
+<text x="220" y="248" class="s m">砕石など</text>
+<path d="M250 140 H388 V390 H300 Z" class="su"/>
+<text x="342" y="260" class="n m">埋立土</text>
+<rect x="100" y="120" width="288" height="20" class="wall"/>
+<text x="290" y="110" class="n m">エプロン（舗装）</text>
+<rect x="12" y="390" width="376" height="22" class="su"/>
+<text x="200" y="406" class="s m">基礎・地盤</text>
+<line x1="186" y1="145" x2="186" y2="388" stroke="#2e6da4" stroke-width="5"/>
+<line x1="250" y1="140" x2="300" y2="390" stroke="#3a7d44" stroke-width="4" stroke-dasharray="9 4"/>
+<path d="M350 310 H196" fill="none" stroke="#b22234" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#h)"/>
+<text x="344" y="300" class="n m">抜ける向き</text>
+<line x1="40" y1="440" x2="66" y2="440" stroke="#2e6da4" stroke-width="5"/>
+<text x="76" y="444">防砂板（堤体の目地をふさぐ）</text>
+<line x1="40" y1="466" x2="66" y2="466" stroke="#3a7d44" stroke-width="4" stroke-dasharray="9 4"/>
+<text x="76" y="470">防砂シート（裏込材の背後など）</text>
+<text x="200" y="34" class="s m">形状と寸法は省略した模式図</text>
+<text x="200" y="70" class="m">土が抜けるとエプロンが沈む</text>
+</svg>

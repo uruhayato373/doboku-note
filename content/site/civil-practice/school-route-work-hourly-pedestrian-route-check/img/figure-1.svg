@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="学校の前の道路を上から見た動線図。作業帯、歩行者通路、通路の両側の移動さく、通路を横切って作業帯へ入る出入口、誘導員の位置を示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例（架空の学校と道路）</text>
+<rect x="20" y="36" width="360" height="52" fill="#e8f0fe" stroke="#2e6da4"/>
+<text class="b" x="200" y="67" text-anchor="middle">学校（正門は右端）</text>
+<rect x="60" y="96" width="220" height="56" fill="#fff3cd" stroke="#d4a017"/>
+<text class="b" x="138" y="121" text-anchor="middle">作業帯（側溝の入替え）</text>
+<text class="s" x="138" y="141" text-anchor="middle">民地側</text>
+<line x1="20" y1="156" x2="222" y2="156" stroke="#2e6da4" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="266" y1="156" x2="380" y2="156" stroke="#2e6da4" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="20" y="160" width="360" height="58" fill="#d0e8d0" stroke="#3a7d44"/>
+<text class="b" x="30" y="184" text-anchor="start">歩行者通路（車道側）</text>
+<text class="s" x="30" y="204" text-anchor="start">児童の経路</text>
+<rect x="20" y="224" width="360" height="92" fill="#f5f5f5" stroke="#d7d7d7"/>
+<text x="30" y="250" text-anchor="start">車道（2車線）</text>
+<line x1="20" y1="270" x2="380" y2="270" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="10 8"/>
+<line x1="20" y1="221" x2="222" y2="221" stroke="#2e6da4" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="266" y1="221" x2="380" y2="221" stroke="#2e6da4" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="222" y="152" width="44" height="164" fill="#f8d7da" stroke="#b22234" fill-opacity="0.85"/>
+<line x1="244" y1="306" x2="244" y2="120" stroke="#b22234" stroke-width="3"/>
+<path d="M244 110 L236 126 L252 126 Z" fill="#b22234"/>
+<line x1="34" y1="212" x2="368" y2="212" stroke="#3a7d44" stroke-width="3"/>
+<path d="M376 212 L362 205 L362 219 Z" fill="#3a7d44"/>
+<circle cx="284" cy="192" r="9" fill="#2e6da4"/>
+<text class="b" x="284" style="fill:#ffffff" y="197" text-anchor="middle">誘</text>
+<text class="s" x="200" y="336" text-anchor="middle">赤の帯：工事車両の出入口（通路を横切る）</text>
+<rect x="20" y="355" width="14" height="14" fill="#d0e8d0" stroke="#3a7d44"/>
+<text class="s" x="42" y="366" text-anchor="start">歩行者通路と児童の経路（緑の矢印）</text>
+<rect x="20" y="379" width="14" height="14" fill="#fff3cd" stroke="#d4a017"/>
+<text class="s" x="42" y="390" text-anchor="start">作業帯</text>
+<rect x="20" y="403" width="14" height="14" fill="#f8d7da" stroke="#b22234"/>
+<text class="s" x="42" y="414" text-anchor="start">出入口と車両の経路（交差＝時刻を確認）</text>
+<rect x="20" y="427" width="14" height="14" fill="#e8f0fe" stroke="#2e6da4"/>
+<text class="s" x="42" y="438" text-anchor="start">学校、青の破線は移動さく、青丸は誘導員</text>
+<text class="s" x="20" y="478" text-anchor="start">通路の幅と高さは、寸法を図に書き込んで確かめる</text>
+</svg>

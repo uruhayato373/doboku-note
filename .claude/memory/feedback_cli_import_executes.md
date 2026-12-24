@@ -16,4 +16,6 @@ scripts/ の CLI（note-*・coconala-*・kdp-* など）を、書き換え後の
 - 挙動を確かめたいときは、そのスクリプトの dry-run の引数を明示して 1 本だけ実行する（ログインを伴う CLI はユーザーに知らせてから）
 - 誤って起動したら、プロファイルの閲覧履歴（Default/History をコピーして sqlite3 で visits を読む）で何をしたかを確かめて報告する
 
+- 使い方を見るつもりで `--help` も付けない。未対応の CLI は引数を無視して全件の処理を始める（2026-12-24、`generate-magazine-covers.mjs --help` がマガジンの表紙を描き始め、手元に2枚書いた）。用途は冒頭コメントか `npm run cmd -- <語>` で読む
+
 関連: [[feedback_verify_your_excuses]]

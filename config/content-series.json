@@ -837,6 +837,137 @@
               ],
               "wave": 11,
               "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-93",
+              "title": "漁港施設の点検 — 老朽化度の数値・点検の間隔・エプロン下の空洞",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-facility-inspection/article.mdx"
+              ],
+              "sources": [
+                "jfa-function-maintenance-plan-guide-2024",
+                "jfa-fisheries-infra-inspection-manual-2020",
+                "jfa-inspection-manual-reference-b-2020",
+                "jfa-fisheries-infra-stock-management-guideline-2024",
+                "jfa-stock-management-guideline-comparison-2024",
+                "mlit-port-revetment-seismic-guideline-2018"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-94",
+              "title": "漁港の鋼矢板の腐食 — 肉厚の測定と残り年数・防食の受け持ち",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-steel-corrosion/article.mdx"
+              ],
+              "sources": [
+                "jfa-function-maintenance-plan-guide-2024",
+                "jfa-fisheries-infra-stock-management-guideline-2024",
+                "jfa-fisheries-infra-inspection-manual-2020",
+                "jfa-fishing-port-design-reference-part3-2025",
+                "jfa-fishing-port-design-reference-coating-2023",
+                "port-act"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-95",
+              "title": "漁港施設の地震・津波対策 — 対象施設・設計沖波の点検・防波堤の粘り強さ",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-seismic-tsunami/article.mdx"
+              ],
+              "sources": [
+                "fishing-port-act",
+                "jfa-fishing-port-earthquake-tsunami-basic-2014",
+                "jfa-fishing-port-design-reference-2023",
+                "jfa-climate-adaptation-design-briefing-2023"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-96",
+              "title": "漁港の岸壁・エプロン・船揚場を直すときの寸法と材料 — 原因を調べてから目安と比べる",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-quay-repair-dimensions/article.mdx"
+              ],
+              "sources": [
+                "jfa-fishing-port-design-reference-2023"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-97",
+              "title": "漁港の業務継続と漂流物への備え — 復旧目標・協定・漂流防止柵",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-bcp/article.mdx"
+              ],
+              "sources": [
+                "jfa-resilient-fishing-community-guideline-2024",
+                "jfa-tsunami-drift-prevention-design-guideline-2016"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-98",
+              "title": "海岸堤防の点検 — 一次点検・変状ランク・健全度と修繕",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/coast-facility-inspection/article.mdx"
+              ],
+              "sources": [
+                "coast-act-rules",
+                "mlit-maff-coastal-facility-maintenance-manual-2026",
+                "mlit-coastal-facility-maintenance-manual-comparison-2026",
+                "mlit-coastal-facility-maintenance-manual-appendix-2026",
+                "mlit-river-sabo-standard-survey-21-coast",
+                "mlit-port-seawall-tsunami-design-reference-2013"
+              ],
+              "wave": 13,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-99",
+              "title": "水門・陸閘の点検 — 管理運転・臨時点検・設備の更新",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/floodgate-land-lock-inspection/article.mdx"
+              ],
+              "sources": [
+                "coast-act",
+                "mlit-maff-coastal-facility-maintenance-manual-2026",
+                "mlit-coastal-facility-maintenance-manual-comparison-2026",
+                "mlit-coastal-facility-maintenance-manual-appendix-2026",
+                "mlit-port-seawall-tsunami-design-reference-2013"
+              ],
+              "wave": 13,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-100",
+              "title": "水門・陸閘の閉鎖の決め方 — 高潮の基準・操作時間・委託契約・解除後の開放",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/floodgate-land-lock-closing-operation/article.mdx"
+              ],
+              "sources": [
+                "coast-act",
+                "coast-act-rules",
+                "mlit-gate-management-system-guideline-v3-3",
+                "mlit-gate-good-practices-software-2026-06",
+                "jfa-resilient-fishing-community-guideline-2024"
+              ],
+              "wave": 13,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
             }
           ]
         },
@@ -5730,7 +5861,22 @@
                 "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-52 に関連。教材案「役割と作業内容の照合表」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-52 に関連。教材案「役割と作業内容の照合表」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/site-entity-not-in-construction-system-diagram/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "図に無い事業者を、指示の出どころと建設工事の請負かの順に分ける流れ図",
+                  "figKey": "civil-practice/site-entity-not-in-construction-system-diagram/img/figure-role-sorting-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "架空の5者を、追加2・対象外の見込み2・派遣の疑い1に分けた照合表",
+                  "figKey": "civil-practice/site-entity-not-in-construction-system-diagram/img/figure-role-matching-table"
+                }
+              ]
             },
             {
               "id": "P086",
@@ -5740,7 +5886,22 @@
                 "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-52 に関連。教材案「新旧技術者の引継ぎ表」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-52 に関連。教材案「新旧技術者の引継ぎ表」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/engineer-replacement-handover-records/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "新旧技術者の引継ぎ表（自作の例）",
+                  "figKey": "civil-practice/engineer-replacement-handover-records/img/figure-handover-sheet"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "架空の候補3人の講習の有効期限と雇用開始日の時間軸",
+                  "figKey": "civil-practice/engineer-replacement-handover-records/img/figure-candidate-timeline"
+                }
+              ]
             },
             {
               "id": "P087",
@@ -5750,7 +5911,22 @@
                 "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-52 に関連。教材案「契約の枝分かれ図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-52 に関連。教材案「契約の枝分かれ図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/subcontract-additional-order-trace/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "当初の下請と追加の枝（同じ相手の変更・新規の一次・再下請）の契約の枝分かれ図",
+                  "figKey": "civil-practice/subcontract-additional-order-trace/img/figure-branch"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "追加で元請の下請総額が4,620→4,880→5,060万円となり5,000万円の線を越える棒グラフ",
+                  "figKey": "civil-practice/subcontract-additional-order-trace/img/figure-total-threshold"
+                }
+              ]
             },
             {
               "id": "P088",
@@ -5760,7 +5936,22 @@
                 "content/site/civil-practice/site-organization-engineer-assignment/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-52 に関連。教材案「施工範囲の比較図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-52 に関連。教材案「施工範囲の比較図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/re-subcontract-scope-overlap-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "二社の施工範囲を測点の帯と期間で比べた図（No.4〜5の20mと7/1〜7/15の重なり）",
+                  "figKey": "civil-practice/re-subcontract-scope-overlap-check/img/figure-scope-band"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "一次が請けた範囲と二次の範囲の関係（収まる・はみ出す・ほぼ全部を出す）",
+                  "figKey": "civil-practice/re-subcontract-scope-overlap-check/img/figure-contain"
+                }
+              ]
             },
             {
               "id": "P089",
@@ -5770,7 +5961,22 @@
                 "content/site/civil-practice/owner-safety-responsibility/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-30 に関連。教材案「登下校時の動線図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-30 に関連。教材案「登下校時の動線図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/school-route-work-hourly-pedestrian-route-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "学校前の動線図（作業帯・歩行者通路・出入口の交差・誘導員）",
+                  "figKey": "civil-practice/school-route-work-hourly-pedestrian-route-check/img/figure-1"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "登下校と工事車両の出入りを重ねた帯図（移す前後）",
+                  "figKey": "civil-practice/school-route-work-hourly-pedestrian-route-check/img/figure-2"
+                }
+              ]
             },
             {
               "id": "P090",
@@ -5780,7 +5986,22 @@
                 "content/site/civil-practice/owner-safety-responsibility/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-30 に関連。教材案「交通規制の平面図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-30 に関連。教材案「交通規制の平面図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/alternating-traffic-intersection-consultation-drawings/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "丁字路を含む規制の平面図（作業帯・停止線・誘導員3人）",
+                  "figKey": "civil-practice/alternating-traffic-intersection-consultation-drawings/img/figure-1"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "相手（道路管理者・警察・周知先）ごとに確かめる中身",
+                  "figKey": "civil-practice/alternating-traffic-intersection-consultation-drawings/img/figure-2"
+                }
+              ]
             },
             {
               "id": "P091",
@@ -5790,7 +6011,22 @@
                 "content/site/civil-practice/owner-safety-responsibility/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-30 に関連。教材案「作業半径の重ね図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-30 に関連。教材案「作業半径の重ね図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/adjacent-works-crane-radius-overlap-coordination/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "2台のクレーンの作業範囲の重ね図（重なりの幅5.5m、点P・Q）",
+                  "figKey": "civil-practice/adjacent-works-crane-radius-overlap-coordination/img/figure-crane-radius-overlap-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "2工事の吊り作業の時間帯と重なる2時間",
+                  "figKey": "civil-practice/adjacent-works-crane-radius-overlap-coordination/img/figure-crane-work-time-overlap"
+                }
+              ]
             },
             {
               "id": "P092",
@@ -5800,7 +6036,22 @@
                 "content/site/civil-practice/owner-safety-responsibility/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-30 に関連。教材案「高さ関係の模式図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-30 に関連。教材案「高さ関係の模式図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/overhead-line-position-site-record-plan-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "道路面と作業地盤の段差、電線の高さ、機械の先端の断面模式図",
+                  "figKey": "civil-practice/overhead-line-position-site-record-plan-check/img/figure-overhead-line-height-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "立会記録と施工計画図の高さを起点をそろえて比べ、上限と機械の高さを示す図",
+                  "figKey": "civil-practice/overhead-line-position-site-record-plan-check/img/figure-record-plan-height-compare"
+                }
+              ]
             },
             {
               "id": "P093",
@@ -5810,7 +6061,22 @@
                 "content/site/civil-practice/owner-safety-responsibility/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-30 に関連。教材案「試掘位置の重ね図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-30 に関連。教材案「試掘位置の重ね図」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/trial-excavation-position-to-machine-work-range/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "掘削溝の平面に図面の管と試掘の実測を重ね、機械を使わない帯と未確認区間を塗り分けた図",
+                  "figKey": "civil-practice/trial-excavation-position-to-machine-work-range/img/figure-overlay-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "試掘から協議・範囲図の描き直し・周知・着手までの順番",
+                  "figKey": "civil-practice/trial-excavation-position-to-machine-work-range/img/figure-reflect-order"
+                }
+              ]
             },
             {
               "id": "P094",
@@ -5820,7 +6086,22 @@
                 "content/site/civil-practice/construction-supervisor-duties/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-68 に関連。教材案「工程の前後比較」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-68 に関連。教材案「工程の前後比較」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/construction-sequence-swap-plan-history-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "当初・入替えなし・入替え後の工程の前後比較",
+                  "figKey": "civil-practice/construction-sequence-swap-plan-history-check/img/figure-sequence-compare"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "順番を入れ替えるときの前提と提出時期の確認一覧",
+                  "figKey": "civil-practice/construction-sequence-swap-plan-history-check/img/figure-premise-check"
+                }
+              ]
             },
             {
               "id": "P095",
@@ -5830,7 +6111,22 @@
                 "content/site/civil-practice/construction-supervisor-duties/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-68 に関連。教材案「連絡先と時系列」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-68 に関連。教材案「連絡先と時系列」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/holiday-work-notice-reach-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "日取り変更後の4箇所（受注者の書面・近隣のお知らせ・標示板・監督記録と当直）の食い違い。自作の例",
+                  "figKey": "civil-practice/holiday-work-notice-reach-check/img/figure-four-records"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "変更の電話から苦情までの時系列と、開庁していた135分。自作の例",
+                  "figKey": "civil-practice/holiday-work-notice-reach-check/img/figure-time-window"
+                }
+              ]
             },
             {
               "id": "P096",
@@ -5840,7 +6136,22 @@
                 "content/site/civil-practice/owner-safety-responsibility/article.mdx"
               ],
               "wave": 8,
-              "note": "第6章 A-30 に関連。教材案「時刻別の更新票」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第6章 A-30 に関連。教材案「時刻別の更新票」。調査候補は建設業法・施工体制台帳の作成要領・土木工事安全施工技術指針・道路工事の保安施設要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/accident-first-report-and-later-facts/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "発生時刻・けがの状態・歩道の影響を、第1報から第3報まで行を足して残す更新票。自作の例",
+                  "figKey": "civil-practice/accident-first-report-and-later-facts/img/figure-update-sheet"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "発生時刻の訂正で経過分が15分から22分に変わる時系列。自作の例",
+                  "figKey": "civil-practice/accident-first-report-and-later-facts/img/figure-time-revision"
+                }
+              ]
             }
           ]
         },

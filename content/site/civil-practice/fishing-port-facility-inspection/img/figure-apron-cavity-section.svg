@@ -1,0 +1,22 @@
+<!-- authored 2026-12-24 doboku-note 自作 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" font-family="Inter,'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif" font-size="12" fill="#222" role="img" aria-label="岸壁の目地から裏込め土が吸い出され、エプロン下に空洞ができる断面図">
+<defs><marker id="h" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0,0 9,4 0,8" fill="#b22234"/></marker></defs>
+<rect x="10" y="150" width="110" height="230" fill="#e8f0fe"/>
+<path d="M10 150h110" stroke="#2e6da4" stroke-width="2"/>
+<rect x="120" y="190" width="270" height="190" fill="#f5f5f5"/>
+<path d="M175 190h25L255 380h-80z" fill="#d7d7d7"/>
+<g fill="#d7d7d7" stroke="#555" stroke-width="1.5"><rect x="110" y="110" width="65" height="90"/><rect x="110" y="208" width="65" height="84"/><rect x="110" y="300" width="65" height="80"/></g>
+<path d="M175 110H390v24H175z" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<path d="M175 134H330Q310 180 250 182Q200 180 175 196z" fill="#ffffff" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 3"/>
+<g stroke="#b22234" stroke-width="2.5" fill="none" marker-end="url(#h)"><path d="M235 230Q205 205 178 204"/><path d="M172 204H92"/></g>
+<g text-anchor="middle" font-size="13" font-weight="bold"><text x="290" y="126">エプロン（舗装）</text><text x="245" y="160" fill="#b22234">空洞</text></g>
+<g text-anchor="middle"><text x="142" y="160">堤体</text><text x="320" y="300">裏込め・裏埋め</text><text x="60" y="140">海面</text></g>
+<g stroke="#555" fill="none"><path d="M70 224L140 205"/><path d="M75 352L98 372"/><path d="M230 70L215 108"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="62" y="240">目地の開き</text><text x="62" y="256">（吸出しの道）</text></g>
+<ellipse cx="96" cy="376" rx="20" ry="8" fill="#d4a017"/>
+<g text-anchor="middle"><text x="62" y="328">目地の下端に</text><text x="62" y="344">裏込材が堆積</text></g>
+<ellipse cx="220" cy="110" rx="22" ry="4" fill="#2e6da4"/>
+<g text-anchor="middle" font-weight="bold"><text x="255" y="48">境界の水たまり</text><text x="255" y="64" font-weight="normal">（降雨後に利用者へ聞く）</text></g>
+<rect x="20" y="404" width="360" height="80" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<g text-anchor="middle" font-size="13"><text x="200" y="429" font-weight="bold">表面の評価が軽くても、下は別に確かめる</text><text x="200" y="452">兆候があれば空洞化調査へ</text><text x="200" y="472">舗装の重ね張りだけで終わらせない</text></g>
+</svg>
