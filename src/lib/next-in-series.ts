@@ -1,4 +1,5 @@
 import { practicePosition } from '@/lib/practice-textbook';
+import { handbookPosition } from '@/lib/practice-handbook';
 import { getCategoryCurriculum } from '@/config/category-curriculum';
 import type { DocMeta } from '@/lib/docs';
 import { isCareerDoc } from '@/lib/doc-classifier';
@@ -133,6 +134,9 @@ export function resolveArticleSeriesNav(
   categoryArticles: readonly DocMeta[],
   ownGroup?: SeriesGroupOf,
 ): SeriesNav | null {
+  // 道路・河川の手引きに入る記事は、手引きの順を優先する。
+  const handbook = handbookPosition(category, currentSlug, categoryArticles);
+  if (handbook) return handbook.nav;
   // 自治体シリーズ内では章をまたいでも目次順を保つ。
   const position = practicePosition(category, currentSlug, categoryArticles);
   if (position) return position.nav;

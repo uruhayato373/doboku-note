@@ -1,0 +1,63 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の作業員の保険欄の記入例。健康保険と年金は名称、雇用保険は下4桁を書き、記号番号は打ち消して書かない。適用除外の人の欄は空白にせず明記する">
+<defs><style>
+text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.h{font-size:14px;font-weight:bold;fill:#1a3a5c}
+.b{font-size:13px;font-weight:bold;fill:#1a3a5c}
+.s{font-size:11px}
+.c{text-anchor:middle}
+.brand{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.warn{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.pos{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.red{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.sur{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#d7d7d7;stroke-width:1.5;fill:none}
+.x{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="ah" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker>
+</defs>
+<text x="12" y="22" class="h">作業員Aの保険欄（架空の例）</text>
+<rect x="10" y="34" width="380" height="330" rx="4" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<path class="l" d="M96,34V364M10,62H390M10,166H390M10,246H390"/>
+<text x="53" y="53" class="b c">欄</text>
+<text x="243" y="53" class="s c">青枠は書く・赤線は書かない</text>
+<text x="20" y="110" class="b">健康保険</text>
+<rect x="108" y="74" width="200" height="34" rx="6" class="brand"/>
+<text x="208" y="96" class="h c">協会けんぽ</text>
+<text x="316" y="95" class="s">名称</text>
+<rect x="108" y="126" width="100" height="26" rx="4" class="sur"/>
+<text x="158.0" y="143" class="s c">保険者番号</text>
+<path class="x" d="M114,139H202"/>
+<rect x="216" y="126" width="164" height="26" rx="4" class="sur"/>
+<text x="298.0" y="143" class="s c">被保険者等記号・番号</text>
+<path class="x" d="M222,139H374"/>
+<text x="20" y="202" class="b">年金保険</text>
+<rect x="108" y="176" width="200" height="34" rx="6" class="brand"/>
+<text x="208" y="198" class="h c">厚生年金</text>
+<text x="316" y="197" class="s">名称</text>
+<rect x="108" y="214" width="136" height="26" rx="4" class="sur"/>
+<text x="176.0" y="231" class="s c">基礎年金番号</text>
+<path class="x" d="M114,227H238"/>
+<text x="254" y="232" class="s">受給者は「受給者」</text>
+<text x="20" y="292" class="b">雇用保険</text>
+<text x="20" y="310" class="s">被保険者番号</text>
+<rect x="108" y="270" width="126" height="26" rx="4" class="sur"/>
+<text x="171.0" y="287" class="s c">下4桁より前の桁</text>
+<path class="x" d="M114,283H228"/>
+<rect x="240" y="266" width="68" height="34" rx="6" class="brand"/>
+<text x="274" y="288" class="h c">1234</text>
+<text x="316" y="287" class="s">下4桁</text>
+<text x="108" y="324" class="s">日雇労働被保険者は「日雇保険」</text>
+<text x="108" y="348" class="s">番号の「1234」は架空の数字</text>
+<text x="12" y="392" class="b">雇用保険の適用を受けない人の欄</text>
+<rect x="10" y="404" width="120" height="40" rx="6" class="red"/>
+<text x="70" y="429" class="c">（空白）</text>
+<path class="a" d="M130,424H158" marker-end="url(#ah)"/>
+<text x="168" y="421">未加入なのか書き忘れか</text>
+<text x="168" y="438">区別できない</text>
+<rect x="10" y="452" width="120" height="40" rx="6" class="pos"/>
+<text x="70" y="477" class="b c">適用除外</text>
+<path class="a" d="M130,472H158" marker-end="url(#ah)"/>
+<text x="168" y="477">適用を受けないと分かる</text>
+
+</svg>

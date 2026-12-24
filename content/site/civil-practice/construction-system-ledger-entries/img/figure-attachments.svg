@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="台帳の欄と裏付け書類の対応。下請は全段階の契約書面の写し、元請の技術者は資格と雇用の書面">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:11px;fill:#1a3a5c}.h{font-size:13px;font-weight:bold}.m{fill:#555}.c{text-anchor:middle}rect,path,line{stroke-width:1.5}.b{fill:#e8f0fe;stroke:#2e6da4}.g{fill:#d0e8d0;stroke:#3a7d44}.w{fill:#fff3cd;stroke:#d4a017}.s{fill:#f5f5f5;stroke:#d7d7d7}.p{fill:#fff;stroke:#2e6da4}.l{fill:none;stroke:#2e6da4}.n{fill:none;stroke:#8a8a8a}.d{stroke-dasharray:4 3}</style></defs>
+<text x="8" y="18" class="h">台帳の欄</text>
+<text x="232" y="18" class="h">裏付ける書類</text>
+<rect class="b" x="32" y="30" width="140" height="44" rx="3"/>
+<text x="40" y="56.0">発注者との契約</text>
+<path class="p" d="M232 30h151l9 9v35h-160z M383 30v9h9"/>
+<text x="306.0" y="49.0" class="c">発注者と元請の</text>
+<text x="306.0" y="65.0" class="c">契約書面の写し</text>
+<path class="l" d="M172 52H232"/>
+<rect class="g" x="32" y="86" width="140" height="40" rx="3"/>
+<text x="40" y="110.0">下請の契約（一次）</text>
+<rect class="g" x="32" y="134" width="140" height="40" rx="3"/>
+<text x="40" y="151.0">下請の契約</text>
+<text x="40" y="167.0" class="m">（二次以下）</text>
+<path class="p" d="M232 86h151l9 9v79h-160z M383 86v9h9"/>
+<text x="306.0" y="127.0" class="c">下請の全段階の</text>
+<text x="306.0" y="143.0" class="c">契約書面の写し</text>
+<path class="l" d="M172 106H202V154H172"/>
+<path class="l" d="M202 130H232"/>
+<text x="206" y="192" class="m">建設業法19条の事項がそろう書面</text>
+<text x="206" y="208" class="m">公共：全て金額入り</text>
+<text x="206" y="224" class="m">民間：二次以下は金額を除ける</text>
+<rect class="w" x="32" y="244" width="140" height="52" rx="3"/>
+<text x="40" y="274">主任・監理技術者</text>
+<path class="p" d="M232 244h151l9 9v43h-160z M383 244v9h9"/>
+<text x="312" y="266" class="c">資格の書面</text>
+<text x="312" y="284" class="c">＋雇用の書面</text>
+<path class="l" d="M172 270H232"/>
+<rect class="w" x="32" y="308" width="140" height="52" rx="3"/>
+<text x="40" y="338">監理技術者補佐</text>
+<path class="p" d="M232 308h151l9 9v43h-160z M383 308v9h9"/>
+<text x="312" y="330" class="c">補佐の資格の書面</text>
+<text x="312" y="348" class="c">＋雇用の書面</text>
+<path class="l" d="M172 334H232"/>
+<rect class="w" x="32" y="372" width="140" height="52" rx="3"/>
+<text x="40" y="402">専門技術者</text>
+<path class="p" d="M232 372h151l9 9v43h-160z M383 372v9h9"/>
+<text x="312" y="394" class="c">主任技術者資格の書面</text>
+<text x="312" y="412" class="c">＋雇用の書面</text>
+<path class="l" d="M172 398H232"/>
+<text x="32" y="439" class="m">雇用の書面：元請が期間を限定せず雇用していることを示す</text>
+<rect class="s" x="32" y="448" width="140" height="50" rx="3"/>
+<text x="40" y="478">下請の技術者</text>
+<path class="n d" d="M172 474H232"/>
+<rect class="s d" x="232" y="448" width="160" height="50" rx="6"/>
+<text x="312" y="470" class="c">資格書面は添付の対象外</text>
+<text x="312" y="488" class="c">欄の記載で確かめる</text>
+</svg>

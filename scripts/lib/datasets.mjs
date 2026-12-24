@@ -187,6 +187,7 @@ export const DATASETS = [
   d('config.egov-laws', 'config/egov-laws.json', 'config', 'material', 'e-Gov の法令（法令 ID・題名・条の一覧・最新の改正の施行日）。記事の e-Gov へのリンクと参考文献の台帳の法令を照合する', { schema: 'ConfigEgovLaws' }),
   d('config.content-series', 'config/content-series.json', 'config', 'site', 'サイト記事のシリーズ企画（目次・計画・根拠。状態は記事の実体から出す）', { schema: 'ConfigContentSeries' }),
   d('config.content-series-basis', 'config/content-series-basis.json', 'config', 'site', '書籍の全項目をシリーズの項目・記事に割り当てる（使わない項目は理由）。項目 id だけで見出しは持たない', { schema: 'ConfigContentSeriesBasis' }),
+  d('config.practice-handbooks', 'config/practice-handbooks.json', 'config', 'site', '実務の手引き（道路・河川の目次）と実務トップの棚。公開の切り替えもここ', { schema: 'ConfigPracticeHandbooks' }),
   // 管理
   d('config.admin-pages', 'config/admin-pages.json', 'config', 'ops', '管理画面の全画面と答える問い・画面の上限', { schema: 'ConfigAdminPages' }),
   d('config.domains', 'config/domains.json', 'config', 'ops', '事業の領域・サイドバー・文書の割り当て', { schema: 'DomainsConfig' }),

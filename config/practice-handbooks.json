@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "description": "実務の手引き（道路・河川など、公物の管理の仕事の順に記事・法令・演習を束ねた目次）と、実務トップの棚。published: false の間はどの画面にも出ない（手元では PRACTICE_PREVIEW=1 で見える）。記事は 1 つの手引きだけに入れる。未公開の記事は自動で目次から外れる。検査は tests/practice-handbook.test.mjs。",
+  "handbooks": [
+    {
+      "id": "river",
+      "slug": "river-management-handbook",
+      "published": false,
+      "title": "河川管理の手引き",
+      "seoTitle": "河川管理の手引き｜許可・審査・点検・災害復旧を仕事の順に",
+      "lead": "川の管理者を確かめるところから、許可、工作物の審査、点検と操作、護岸と堤防、出水と災害復旧まで。河川管理の仕事を、手続きの順に引ける目次です。条文は e-Gov の原文へつなぎます。",
+      "topic": "rivers-disaster-prevention",
+      "chapters": [
+        { "id": "owner", "title": "誰の川かを確かめる", "summary": "河川の種類と管理者を決めてから、適用する法令と窓口を選びます。", "slugs": ["river-act-framework", "satomichi-suiro-management"], "laws": ["river-act"] },
+        { "id": "permit", "title": "使う・占める許可", "summary": "土地の占用、工作物の新築、掘削などの行為ごとに、要る許可を分けます。", "slugs": ["river-area-permits"], "laws": ["river-act"] },
+        { "id": "review", "title": "工作物の技術審査", "summary": "橋・樋門・水門などが川の流れと堤防に障らないかを図面で確かめます。", "slugs": ["river-crossing-structure-review", "floodgate-design", "inverted-siphon-design"], "laws": ["river-act"] },
+        { "id": "maintain", "title": "点検と操作", "summary": "堤防・護岸・水門を点検し、評価を修繕と操作の体制へつなげます。", "slugs": ["river-facility-inspection-operation", "floodgate-consolidation-automation"], "laws": ["river-act"] },
+        { "id": "works", "title": "護岸・堤防・流域治水", "summary": "川を守る施設の選び方と、現場で確かめる断面・根入れです。", "slugs": ["flood-control-facilities", "nature-oriented-river-works", "revetment-type-embedment", "levee-cross-section-construction", "levee-failure-reinforcement", "river-park-erosion-control"], "laws": ["specified-urban-river-act", "river-act"], "drills": ["foot-protection-block-check", "side-wall-revetment-earth-pressure", "gabion-wall-embedment-check"] },
+        { "id": "flood", "title": "出水と災害復旧", "summary": "出水期の備え、水防の体制、被災した施設の記録と査定です。", "slugs": ["flood-season-river-work", "regional-disaster-plan-flood-fighting", "disaster-recovery-assessment"], "laws": ["flood-control-act"], "drills": ["flood-fighting-record-and-prefecture-report", "large-sandbag-soil-volume-state"] }
+      ]
+    },
+    {
+      "id": "road",
+      "slug": "road-management-handbook",
+      "published": false,
+      "title": "道路管理の手引き",
+      "seoTitle": "道路管理の手引き｜認定・占用・点検・構造基準を仕事の順に",
+      "lead": "道路の種類と管理者から、認定と供用開始、占用と工事の承認、点検と修繕、構造の基準、災害時の啓開まで。道路管理の仕事を、手続きの順に引ける目次です。条文は e-Gov の原文へつなぎます。",
+      "topic": "roads",
+      "chapters": [
+        { "id": "owner", "title": "誰の道かを確かめる", "summary": "道路の種類と管理者、管理の権限の分かれ方です。", "slugs": ["road-act-framework", "arterial-road-network-tolls"], "laws": ["road-act"] },
+        { "id": "open", "title": "認定・供用開始・台帳・境界", "summary": "道路として管理を始める手続きと、区域と境界の記録です。", "slugs": ["service-commencement", "road-boundary-and-road-ledger"], "laws": ["road-act"] },
+        { "id": "permit", "title": "占用・承認工事・使用許可", "summary": "道路を使う・掘る・ふさぐときの許可を、道路管理者と警察で分けます。", "slugs": ["road-occupancy-permit-review", "road-work-approval-vs-road-use-permit"], "laws": ["road-act", "road-traffic-act"] },
+        { "id": "maintain", "title": "点検・橋・舗装", "summary": "点検の結果を判定し、修繕の順番と工法へつなげます。", "slugs": ["road-inspection-longevity-plan", "bridge-periodic-inspection", "pavement-structure-repair"], "laws": ["road-act"], "drills": ["road-repair-unit-price-records"] },
+        { "id": "structure", "title": "構造の基準と安全施設", "summary": "幅員・勾配などの基準と、附属物・歩道の納め方です。", "slugs": ["road-structure-standards", "road-fixtures-precast", "pavement-roadside-installation-checkpoints", "barrier-free-roads-stations"], "laws": ["road-act"], "drills": ["rockfall-fence-loose-rock-coverage"] },
+        { "id": "plan", "title": "啓開・無電柱化・自転車・交通量", "summary": "道路網を計画として見直す仕事です。", "slugs": ["road-clearing-plan", "utility-pole-free-roads", "bicycle-network-plan", "road-traffic-census-reading"], "laws": ["road-act"], "drills": ["pre-disaster-road-width-evidence"] }
+      ]
+    }
+  ],
+  "shelves": {
+    "published": false,
+    "items": [
+      { "id": "public-assets", "title": "公物の管理", "description": "道路・河川・海岸と港湾・公園・上下水道を管理する仕事", "handbooks": ["river", "road"], "blocks": ["municipal", "municipal-town"] },
+      { "id": "ordering", "title": "発注・監督・検査", "description": "予算と用地、契約、監督、検査、会計検査への備え", "blocks": ["municipal-basics", "municipal-projects", "municipal-supervision", "municipal-site-check", "municipal-consultant", "municipal-practice-g01", "municipal-practice-g02", "municipal-practice-g03", "municipal-practice-g05", "municipal-practice-g06", "municipal-practice-g07", "municipal-work-style"] },
+      { "id": "disaster", "title": "災害", "description": "気象と水防、応急対応、災害査定と復旧", "blocks": ["municipal-disaster", "municipal-practice-g04"] },
+      { "id": "site-work", "title": "施工と安全", "description": "土工・コンクリート・構造物の施工、施工計画、安全管理", "blocks": ["earthwork", "concrete", "structures", "construction-materials", "management", "safety"] },
+      { "id": "survey-business", "title": "測量・経営・法務", "description": "測量と情報化、建設業の許可・下請・担い手", "blocks": ["survey-informatics", "construction-business"] }
+    ]
+  }
+}
