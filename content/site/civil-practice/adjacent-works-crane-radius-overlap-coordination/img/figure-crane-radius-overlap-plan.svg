@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="2台のクレーンの作業範囲の平面図。Aの半径13.5mとBの半径12mの円が、中心間20mで5.5m重なる。点Pは重なりの中、点QはBの範囲だけにある。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.a{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.g{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.o{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.n{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="16" y="24">自作の架空の例　平面図</text>
+<circle cx="130" cy="200" r="108.0" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<circle cx="290" cy="200" r="96" fill="#d0e8d0" fill-opacity="0.7" stroke="#3a7d44" stroke-width="1.5"/>
+<path d="M 217.7 136.9 A 108.0 108.0 0 0 1 217.7 263.1 A 96 96 0 0 1 217.7 136.9 Z" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<circle cx="130" cy="200" r="5" fill="#222"/>
+<text class="b" x="130" y="190" text-anchor="middle">クレーンA</text>
+<circle cx="290" cy="200" r="5" fill="#222"/>
+<text class="b" x="290" y="190" text-anchor="middle">クレーンB</text>
+<circle cx="210" cy="168" r="4" fill="#b22234"/>
+<text class="b" x="214" y="160" text-anchor="middle">P</text>
+<circle cx="242" cy="152" r="4" fill="#b22234"/>
+<text class="b" x="254" y="148" text-anchor="middle">Q</text>
+<line class="d" x1="130" y1="206" x2="130" y2="320"/>
+<line class="d" x1="290" y1="206" x2="290" y2="320"/>
+<line class="l" x1="130" y1="320" x2="290" y2="320"/>
+<line class="l" x1="130" y1="314" x2="130" y2="326"/>
+<line class="l" x1="290" y1="314" x2="290" y2="326"/>
+<text class="s" x="210" y="340" text-anchor="middle">中心間 20 m</text>
+<line class="l" x1="194" y1="368" x2="238" y2="368"/>
+<line class="l" x1="194" y1="360" x2="194" y2="376"/>
+<line class="l" x1="238" y1="360" x2="238" y2="376"/>
+<text class="b" x="216" y="394" text-anchor="middle">重なりの幅 5.5 m</text>
+<rect class="a" x="16" y="416" width="14" height="14" rx="2"/>
+<text class="s" x="38" y="428">Aの範囲（半径12 m＋荷の半長1.5 m）</text>
+<rect class="g" x="16" y="438" width="14" height="14" rx="2"/>
+<text class="s" x="38" y="450">Bの範囲（半径10 m＋荷の半長2 m）</text>
+<rect class="o" x="16" y="460" width="14" height="14" rx="2"/>
+<text class="s" x="38" y="472">重なる区域（両方の荷が入り得る）</text>
+<text class="s" x="16" y="492">点P・Qは検討用の点（赤い丸）</text>
+</svg>

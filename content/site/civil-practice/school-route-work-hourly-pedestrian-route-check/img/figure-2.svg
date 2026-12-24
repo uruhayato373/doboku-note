@@ -1,0 +1,68 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="7時から17時の帯図。当初は7時45分と15時15分の出入りが登下校に重なり、移した後は重ならない。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例（架空の時刻）　学校への聞き取りで確かめる</text>
+<text class="b" x="20" y="52" text-anchor="start">当初の予定（出入り3回）</text>
+<rect x="56.0" y="66" width="24.0" height="100" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="280.0" y="66" width="48.0" height="100" fill="#e8f0fe" stroke="#2e6da4"/>
+<text class="s" x="56.0" y="184" text-anchor="start">登校</text>
+<text class="s" x="304.0" y="184" text-anchor="middle">下校</text>
+<line x1="40.0" y1="66" x2="40.0" y2="170" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="40.0" y="202" text-anchor="middle">7時</text>
+<line x1="104.0" y1="66" x2="104.0" y2="170" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="104.0" y="202" text-anchor="middle">9時</text>
+<line x1="168.0" y1="66" x2="168.0" y2="170" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="168.0" y="202" text-anchor="middle">11時</text>
+<line x1="232.0" y1="66" x2="232.0" y2="170" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="232.0" y="202" text-anchor="middle">13時</text>
+<line x1="296.0" y1="66" x2="296.0" y2="170" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="296.0" y="202" text-anchor="middle">15時</text>
+<line x1="360.0" y1="66" x2="360.0" y2="170" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="360.0" y="202" text-anchor="middle">17時</text>
+<line x1="20" y1="166" x2="380" y2="166" stroke="#555" stroke-width="1"/>
+<line x1="64.0" y1="82" x2="64.0" y2="166" stroke="#b22234" stroke-width="2"/>
+<circle cx="64.0" cy="82" r="7" fill="#b22234"/>
+<text class="b" x="85.0" y="87" text-anchor="start">7:45</text>
+<line x1="136.0" y1="110" x2="136.0" y2="166" stroke="#3a7d44" stroke-width="2"/>
+<circle cx="136.0" cy="110" r="7" fill="#3a7d44"/>
+<text class="b" x="148.0" y="115" text-anchor="start">10:00</text>
+<line x1="304.0" y1="138" x2="304.0" y2="166" stroke="#b22234" stroke-width="2"/>
+<circle cx="304.0" cy="138" r="7" fill="#b22234"/>
+<text class="b" x="292.0" y="143" text-anchor="end">15:15</text>
+<text class="b" x="20" y="246" text-anchor="start">移した後</text>
+<rect x="56.0" y="260" width="24.0" height="100" fill="#e8f0fe" stroke="#2e6da4"/>
+<rect x="280.0" y="260" width="48.0" height="100" fill="#e8f0fe" stroke="#2e6da4"/>
+<text class="s" x="56.0" y="378" text-anchor="start">登校</text>
+<text class="s" x="304.0" y="378" text-anchor="middle">下校</text>
+<line x1="40.0" y1="260" x2="40.0" y2="364" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="40.0" y="396" text-anchor="middle">7時</text>
+<line x1="104.0" y1="260" x2="104.0" y2="364" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="104.0" y="396" text-anchor="middle">9時</text>
+<line x1="168.0" y1="260" x2="168.0" y2="364" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="168.0" y="396" text-anchor="middle">11時</text>
+<line x1="232.0" y1="260" x2="232.0" y2="364" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="232.0" y="396" text-anchor="middle">13時</text>
+<line x1="296.0" y1="260" x2="296.0" y2="364" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="296.0" y="396" text-anchor="middle">15時</text>
+<line x1="360.0" y1="260" x2="360.0" y2="364" stroke="#d7d7d7" stroke-width="1"/>
+<text class="s" x="360.0" y="396" text-anchor="middle">17時</text>
+<line x1="20" y1="360" x2="380" y2="360" stroke="#555" stroke-width="1"/>
+<line x1="88.0" y1="276" x2="88.0" y2="360" stroke="#3a7d44" stroke-width="2"/>
+<circle cx="88.0" cy="276" r="7" fill="#3a7d44"/>
+<text class="b" x="100.0" y="281" text-anchor="start">8:30</text>
+<line x1="136.0" y1="304" x2="136.0" y2="360" stroke="#3a7d44" stroke-width="2"/>
+<circle cx="136.0" cy="304" r="7" fill="#3a7d44"/>
+<text class="b" x="148.0" y="309" text-anchor="start">10:00</text>
+<line x1="333.3333333333333" y1="332" x2="333.3333333333333" y2="360" stroke="#3a7d44" stroke-width="2"/>
+<circle cx="333.3333333333333" cy="332" r="7" fill="#3a7d44"/>
+<text class="b" x="321.3333333333333" y="337" text-anchor="end">16:10</text>
+<rect x="20" y="423" width="14" height="14" fill="#e8f0fe" stroke="#2e6da4"/>
+<text class="s" x="42" y="434" text-anchor="start">登下校の時間帯（登校7:30〜8:15、下校14:30〜16:00）</text>
+<rect x="20" y="445" width="14" height="14" fill="#f8d7da" stroke="#b22234"/>
+<text class="s" x="42" y="456" text-anchor="start">時間帯に重なる出入り</text>
+<rect x="20" y="467" width="14" height="14" fill="#d0e8d0" stroke="#3a7d44"/>
+<text class="s" x="42" y="478" text-anchor="start">重ならない出入り</text>
+</svg>
