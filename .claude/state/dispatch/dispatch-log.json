@@ -21855,6 +21855,41 @@
         "ref": "tests/youtube-daily-release.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1221",
+      "at": "2026-12-24",
+      "task": "2級二次の年度別ページと実務記事で次に読むページへの案内を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "resumed",
+      "note": "2026-12-24 の確認日。EXP-068 の判定が実験台帳に入った",
+      "verification": null,
+      "commit": "9e866ef2e04f",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1221",
+      "at": "2026-12-24",
+      "task": "2級二次の年度別ページと実務記事で次に読むページへの案内を検証する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-15",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "EXP-068 を no-effect で閉鎖（橋渡しの表示 0.259→0.251・クリック 8→14）。位置の変更をやめる理由は実験台帳の learnings にある。2級二次の側は EXP-083 が 2027-01-18 に判定する",
+      "commit": "9e866ef2e04f",
+      "delivery": "implemented",
+      "prevention": null,
+      "plan": null
     }
   ]
 }
