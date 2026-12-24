@@ -46,3 +46,5 @@ doc・todo・追跡解除・config・`data/` の直 push で、何度も develop
 - **動画の改訂版の作り直しは旧行を先に止める**: 制作入力を変える前に旧行の `registry stop --reason superseded`（**運営者だけ**）を頼む。採用表紙を変えたら `drive-vault-sync --group content-media --verify --deep --cloud --commit --paths-file` で driveFileId まで記録（2026-11-25、develop が赤のままになった）。
 
 関連: [[feedback_session_start_git_sync]] [[feedback_gate_zero_coverage_false_pass]]
+
+**push の直後に deploy:main を走らせない（2026-12-24）**: 検査の run がまだ登録されていないと、一つ前の合格済み commit が昇格先に選ばれ、exit 0 で「完了」と出る。`gh run list --branch develop` に push した commit の Pre-merge check が出てから始め、終わったら出力の「昇格先」が出したい commit かを読む。
