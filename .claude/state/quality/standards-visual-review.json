@@ -104,6 +104,14 @@
       "chapters": 12,
       "pass": 11,
       "fail": 1
+    },
+    {
+      "runId": "20261224T051951Z",
+      "at": "2026-12-24T05:21:57.759Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 1,
+      "fail": 0
     }
   ],
   "chapters": {
@@ -1013,37 +1021,38 @@
       "ticket": null
     },
     "mlit/sekou-kanri-kijun/3-5": {
-      "outputSha256": "89e351e49c90438dbcd51d3a84e687f66a2ddd0418d7602b63556ef5488374c8",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-23T22:28:24.249Z",
-      "runId": "20261223T222333Z",
+      "outputSha256": "95d75291de7b796e5c96ed1f9f06a83382ff00fb943423a399293e1217c63c69",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-24T05:21:57.757Z",
+      "runId": "20261224T051951Z",
       "urls": [
         "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-5"
       ],
       "findings": [
         {
-          "severity": "major",
+          "severity": "minor",
           "type": "table",
-          "detail": "13-3・13-4・13-5 の測定基準が「〔1〕厚さ：幅は延長80m毎に…厚さは…コアー採取」「〔2〕幅：「3次元計測技術…」」と項目に振り分けられている（page-06・page-07、table-54 の番号）。原本 p114-116 は厚さと幅にまたがる1つの欄で、幅の測定頻度が厚さの下に入り、3次元計測の規定が幅だけのものと読める。",
-          "shot": "page-07.png",
-          "sourcePage": 116
+          "detail": "規格値の表は原本が「個々の測定値」「平均」の順だが、画面は平均の列が先に並ぶ（table-01 ほか2値列の撮影全般）。見出しと値の対応は合っている。",
+          "shot": "table-01.png",
+          "sourcePage": 94
         },
         {
           "severity": "minor",
           "type": "text",
-          "detail": "複数の測定項目にまたがる原本の測定基準が項目ごとに同じ長文で繰り返される（12-9・12-19 の〔1〕厚さと〔2〕幅、12-10・12-20 の〔1〕厚さと〔2〕平坦性）。番号付きの本文も1段落に詰まり読みにくい。",
-          "shot": "page-05.png",
+          "detail": "12-10・12-20（page-04・page-05）の測定基準は、原本では結合セルの1回分の文が〔1〕厚さと〔2〕平坦性の下に同文で繰り返され、番号1-5が1段落に詰まっている。",
+          "shot": "table-19.png",
           "sourcePage": 103
         },
         {
           "severity": "minor",
           "type": "layout",
-          "detail": "一部の小見出しが「測　定　基　準」と字間の空いた表記になり不揃い。",
-          "shot": "page-04.png"
+          "detail": "一部の小見出しが「測　定　基　準」と字間の空いた表記になっている（page-05・page-06・page-07）。",
+          "shot": "table-49.png",
+          "sourcePage": 116
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1521"
+      "ticket": null
     },
     "mlit/sekou-kanri-kijun/3-6": {
       "outputSha256": "292ec302dcfb3f0fe0d8f6ca260f6898b1bf3fc2c5e2dd1a6a4e84805dee085a",
