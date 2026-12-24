@@ -237,13 +237,15 @@
         },
         {
           "names": [
-            "建設部門2次｜港湾空港 選択科目 模範解答集"
+            "建設部門2次｜港湾空港 選択科目 模範解答集",
+            "技術士 建設部門｜港湾空港 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-port-airport-secondary-magazine"
         },
         {
           "names": [
-            "建設部門2次｜河川砂防 選択科目 模範解答集"
+            "建設部門2次｜河川砂防 選択科目 模範解答集",
+            "技術士 建設部門｜河川砂防 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-river-coast-secondary-magazine"
         },
@@ -264,7 +266,8 @@
         },
         {
           "names": [
-            "建設部門2次｜建設環境 選択科目 模範解答集"
+            "建設部門2次｜建設環境 選択科目 模範解答集",
+            "技術士 建設部門｜建設環境 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-environment-secondary-magazine"
         },
@@ -983,10 +986,10 @@
         },
         {
           "names": [
-            "技術士 建設部門｜{道路ほか6科目} R9予想 選択科目{II-1/II-2/III}"
+            "技術士 建設部門｜{全11科目} R9予想 選択科目{II-1/II-2/III}"
           ],
           "productId": "article:{subject}-r9-yosou-{ii1|ii2|iii}",
-          "note": "（2026-12-24 公開・¥1,480。同日、科目のマガジンとまるごと合格パックに収録）",
+          "note": "（6科目は 2026-12-24、残り5科目は 2026-12-25 公開・¥1,480。同日、科目のマガジンとまるごと合格パックに収録）",
           "examples": [
             "bk-01-road-r9-yosou-ii1",
             "bk-01-road-r9-yosou-ii2",
@@ -1005,7 +1008,22 @@
             "bk-urban-planning-r9-yosou-iii",
             "bk-railway-r9-yosou-ii1",
             "bk-railway-r9-yosou-ii2",
-            "bk-railway-r9-yosou-iii"
+            "bk-railway-r9-yosou-iii",
+            "bk-river-coast-r9-yosou-ii1",
+            "bk-river-coast-r9-yosou-ii2",
+            "bk-river-coast-r9-yosou-iii",
+            "bk-construction-planning-r9-yosou-ii1",
+            "bk-construction-planning-r9-yosou-ii2",
+            "bk-construction-planning-r9-yosou-iii",
+            "bk-environment-r9-yosou-ii1",
+            "bk-environment-r9-yosou-ii2",
+            "bk-environment-r9-yosou-iii",
+            "bk-port-airport-r9-yosou-ii1",
+            "bk-port-airport-r9-yosou-ii2",
+            "bk-port-airport-r9-yosou-iii",
+            "bk-power-civil-r9-yosou-ii1",
+            "bk-power-civil-r9-yosou-ii2",
+            "bk-power-civil-r9-yosou-iii"
           ]
         },
         {
