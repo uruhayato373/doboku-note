@@ -174,6 +174,17 @@ test('手当表の id はすべて商品ラインナップ（product-lineup.json
   assert.deepEqual(classifySale(config, 'pe-construction-geotechnical-pack'), ['pe-construction:written']);
 });
 
+test('resolveMagazineId は改題前の題名（販売履歴に残る）でも、改題後のカタログの id に解決する', () => {
+  const renamed = [
+    { id: 'pe-construction-road-magazine', title: '道路 模範解答集', noteTitle: '技術士 建設部門｜道路 模範解答集 R3-R8＋R9予想' },
+    { id: 'r8-essay-forecast', title: '総監記述式 R9予想問題集', noteTitle: '技術士 総監｜記述式 R9予想問題集（R8予想も収録）' },
+    { id: 'essay-complete-pack', title: '技術士 総監 記述式 完全パック｜21ペルソナ228記事' },
+  ];
+  assert.equal(resolveMagazineId('技術士 建設部門｜道路 選択科目 模範解答集 R3-R8', renamed), 'bk-road-secondary-magazine');
+  assert.equal(resolveMagazineId('技術士 総監｜記述式 R8予想問題集 2026最終予想', renamed), 'r8-essay-forecast');
+  assert.equal(resolveMagazineId('技術士 総監 記述式 完全パック｜21ペルソナ222記事', renamed), 'essay-complete-pack');
+});
+
 test('resolveMagazineId は一致しなければ null（誤推定より保留を優先）', () => {
   assert.equal(resolveMagazineId('まったく無関係の商品名', MAGAZINES), null);
 });

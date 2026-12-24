@@ -1,0 +1,66 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="図に無い事業者を見つけたら、事実を記録し、誰の指示で働くか、建設工事の請負かの順に確かめて、次の一手を分ける流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の整理　上から順に確かめる</text>
+<rect class="g" x="24" y="34" width="352" height="34" rx="5"/>
+<text class="b" x="200" y="56" text-anchor="middle">体系図に無い事業者を見たら、事実を記録</text>
+<line class="a" x1="200" y1="68" x2="200" y2="82"/><polygon fill="#555" points="200.0,82.0 197.0,75.7 203.0,75.7"/>
+<rect class="g" x="24" y="82" width="352" height="44" rx="5"/>
+<text class="b" x="200" y="100" text-anchor="middle">他社の指示で働く別会社の人か</text>
+<text class="s" x="200" y="117" text-anchor="middle">指示している人・会社を確かめる</text>
+<line class="a" x1="100" y1="126" x2="100" y2="158"/><polygon fill="#555" points="100.0,158.0 97.0,151.7 103.0,151.7"/>
+<text class="s" x="108" y="146" text-anchor="start">はい</text>
+<line class="a" x1="290" y1="126" x2="290" y2="158"/><polygon fill="#555" points="290.0,158.0 287.0,151.7 293.0,151.7"/>
+<text class="s" x="298" y="146" text-anchor="start">いいえ</text>
+<rect class="r" x="24" y="158" width="152" height="60" rx="5"/>
+<text class="b" x="32" y="178" text-anchor="start">派遣の疑い</text>
+<text class="s" x="32" y="195" text-anchor="start">労働者派遣を別に確認</text>
+<text class="s" x="32" y="211" text-anchor="start">元請に説明を求める</text>
+<rect class="g" x="204" y="158" width="172" height="60" rx="5"/>
+<text class="b" x="290" y="176" text-anchor="middle">建設工事の完成を</text>
+<text class="b" x="290" y="192" text-anchor="middle">請け負っているか</text>
+<text class="s" x="290" y="210" text-anchor="middle">契約の名称でなく中身で</text>
+<line class="a" x1="230" y1="218" x2="90" y2="260"/><polygon fill="#555" points="90.0,260.0 95.2,255.4 96.9,261.2"/>
+<text class="s" x="124" y="238" text-anchor="start">はい</text>
+<line class="a" x1="290" y1="218" x2="290" y2="240"/>
+<line class="a" x1="200" y1="240" x2="320" y2="240"/>
+<line class="a" x1="200" y1="240" x2="200" y2="260"/><polygon fill="#555" points="200.0,260.0 197.0,253.7 203.0,253.7"/>
+<line class="a" x1="320" y1="240" x2="320" y2="260"/><polygon fill="#555" points="320.0,260.0 317.0,253.7 323.0,253.7"/>
+<text class="s" x="298" y="234" text-anchor="start">いいえ</text>
+<rect class="k" x="24" y="260" width="112" height="112" rx="5"/>
+<text class="b" x="30" y="280" text-anchor="start">建設工事の下請</text>
+<text class="s" x="30" y="302" text-anchor="start">工期の中なら</text>
+<text class="s" x="30" y="319" text-anchor="start">体系図へ</text>
+<text class="s" x="30" y="340" text-anchor="start">二次以下は再下請</text>
+<text class="s" x="30" y="357" text-anchor="start">負通知書を確認</text>
+<rect class="g" x="144" y="260" width="112" height="112" rx="5"/>
+<text class="b" x="150" y="280" text-anchor="start">建設工事でない</text>
+<text class="b" x="150" y="296" text-anchor="start">業務の会社</text>
+<text class="s" x="150" y="319" text-anchor="start">対象外の見込み</text>
+<text class="s" x="150" y="340" text-anchor="start">運搬・警備など</text>
+<text class="s" x="150" y="357" text-anchor="start">施工の有無を確認</text>
+<rect class="g" x="264" y="260" width="112" height="112" rx="5"/>
+<text class="b" x="270" y="280" text-anchor="start">雇用する作業員</text>
+<text class="s" x="270" y="302" text-anchor="start">会社の欄でなく</text>
+<text class="s" x="270" y="319" text-anchor="start">作業員名簿の側</text>
+<rect class="w" x="24" y="376" width="352" height="40" rx="5"/>
+<text class="s" x="32" y="394" text-anchor="start">分からないときは、契約した元請・下請に</text>
+<text class="s" x="32" y="410" text-anchor="start">注文書や契約書の写しを求める</text>
+<rect class="k" x="24" y="424" width="12" height="12"/>
+<text class="s" x="44" y="434" text-anchor="start">体系図に載せる側</text>
+<rect class="g" x="24" y="442" width="12" height="12"/>
+<text class="s" x="44" y="452" text-anchor="start">対象外の見込み・名簿の側・確認の問い</text>
+<rect class="r" x="24" y="460" width="12" height="12"/>
+<text class="s" x="44" y="470" text-anchor="start">別の法律（派遣）の問題</text>
+<rect class="w" x="24" y="478" width="12" height="12"/>
+<text class="s" x="44" y="488" text-anchor="start">情報を足してから判断</text>
+</svg>

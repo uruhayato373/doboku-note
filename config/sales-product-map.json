@@ -114,7 +114,8 @@
           "names": [
             "R8予想問題集",
             "R8予想 2026最終予想",
-            "記述式 R8予想問題集"
+            "記述式 R8予想問題集",
+            "技術士 総監｜記述式 R9予想問題集（R8予想も収録）"
           ],
           "productId": "r8-essay-forecast"
         },
@@ -222,13 +223,15 @@
         },
         {
           "names": [
-            "建設部門2次｜道路 選択科目 模範解答集"
+            "建設部門2次｜道路 選択科目 模範解答集",
+            "技術士 建設部門｜道路 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-road-secondary-magazine"
         },
         {
           "names": [
-            "建設部門2次｜土質基礎 選択科目 模範解答集"
+            "建設部門2次｜土質基礎 選択科目 模範解答集",
+            "技術士 建設部門｜土質基礎 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-geotechnical-secondary-magazine"
         },
@@ -247,13 +250,15 @@
         {
           "names": [
             "建設部門2次｜鋼コン 選択科目 模範解答集",
-            "鋼構造及びコンクリート 選択科目 模範解答集"
+            "鋼構造及びコンクリート 選択科目 模範解答集",
+            "技術士 建設部門｜鋼コン 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-steel-concrete-secondary-magazine"
         },
         {
           "names": [
-            "建設部門2次｜都市計画 選択科目 模範解答集"
+            "建設部門2次｜都市計画 選択科目 模範解答集",
+            "技術士 建設部門｜都市計画 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-urban-planning-secondary-magazine"
         },
@@ -265,7 +270,8 @@
         },
         {
           "names": [
-            "建設部門2次｜鉄道 選択科目 模範解答集"
+            "建設部門2次｜鉄道 選択科目 模範解答集",
+            "技術士 建設部門｜鉄道 模範解答集 R3-R8＋R9予想"
           ],
           "productId": "bk-railway-secondary-magazine"
         },
@@ -977,6 +983,33 @@
         },
         {
           "names": [
+            "技術士 建設部門｜{道路ほか6科目} R9予想 選択科目{II-1/II-2/III}"
+          ],
+          "productId": "article:{subject}-r9-yosou-{ii1|ii2|iii}",
+          "note": "（2026-12-24 公開・¥1,480。同日、科目のマガジンとまるごと合格パックに収録）",
+          "examples": [
+            "bk-01-road-r9-yosou-ii1",
+            "bk-01-road-r9-yosou-ii2",
+            "bk-01-road-r9-yosou-iii",
+            "bk-steel-concrete-r9-yosou-ii1",
+            "bk-steel-concrete-r9-yosou-ii2",
+            "bk-steel-concrete-r9-yosou-iii",
+            "bk-tunnel-r9-yosou-ii1",
+            "bk-tunnel-r9-yosou-ii2",
+            "bk-tunnel-r9-yosou-iii",
+            "bk-04-dositu-r9-yosou-ii1",
+            "bk-04-dositu-r9-yosou-ii2",
+            "bk-04-dositu-r9-yosou-iii",
+            "bk-urban-planning-r9-yosou-ii1",
+            "bk-urban-planning-r9-yosou-ii2",
+            "bk-urban-planning-r9-yosou-iii",
+            "bk-railway-r9-yosou-ii1",
+            "bk-railway-r9-yosou-ii2",
+            "bk-railway-r9-yosou-iii"
+          ]
+        },
+        {
+          "names": [
             "技術士 建設部門｜必須科目I R8予想"
           ],
           "productId": "article:bk-i-r8-yosou-*"
@@ -1017,6 +1050,21 @@
           "note": "（過去問単品） （例: bk-tunnel-r06-ii2）",
           "examples": [
             "bk-tunnel-r06-ii2"
+          ]
+        },
+        {
+          "names": [
+            "令和9年度 総監記述式 R9予想問題｜{テーマ}"
+          ],
+          "productId": "article:r9-forecast-{theme}",
+          "note": "（2026-12-24 公開・¥1,480。同日、予想問題集・コアパック・完全パックに収録。AIの実装と責任／巨大地震の事前防災／担い手確保と組織運営／エネルギーとGXの移行／供給網と物流の強靱化／集約再編とインフラマネジメントの順）",
+          "examples": [
+            "r9-forecast-ai-responsibility",
+            "r9-forecast-pre-disaster",
+            "r9-forecast-workforce",
+            "r9-forecast-energy-gx",
+            "r9-forecast-logistics-resilience",
+            "r9-forecast-infrastructure-consolidation"
           ]
         },
         {
