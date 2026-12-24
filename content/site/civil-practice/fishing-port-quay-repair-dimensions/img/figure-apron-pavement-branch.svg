@@ -12,7 +12,7 @@
 <text x="200" y="52" class="s m">（荷役機械の荷重を考える時は別の照査も）</text>
 <path d="M95 76 V234" class="l" marker-end="url(#g)"/>
 <path d="M290 76 V122" class="l" marker-end="url(#g)"/>
-<text x="112" y="104" class="s" text-anchor="end">概ね100台未満</text>
+<text x="103" y="104" class="s">概ね100台未満</text>
 <text x="282" y="104" class="s" text-anchor="end">概ね100台以上</text>
 <rect x="220" y="124" width="168" height="50" rx="6" class="wa"/>
 <text x="304" y="144" class="n m">曲げ強度指定の</text>
@@ -21,7 +21,7 @@
 <path d="M340 174 V352" class="l" marker-end="url(#g)"/>
 <text x="258" y="208" class="s">入手できない</text>
 <text x="348" y="208" class="s">できる</text>
-<text x="258" y="224" class="s">（離島・小規模）</text>
+<text x="258" y="224" class="s">離島・小規模</text>
 <rect x="12" y="236" width="166" height="128" rx="6" class="po"/>
 <text x="95" y="256" class="n m">圧縮 18N/mm²</text>
 <text x="95" y="274" class="m m">版厚 20cm・鉄網</text>
