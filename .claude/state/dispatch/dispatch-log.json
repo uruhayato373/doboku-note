@@ -22016,6 +22016,76 @@
       "note": "参考資料178文書を最後まで読了。論点144件は控えのJSONに残し、2/12 の判定の後に選ぶ。公開中の記事3本（1級土木の海岸・港湾、被災時の雨量の証明、洪水調節施設）の食い違いを PR 2085 で直した。残り: PR 2085 のマージと本番反映（運営者の承認待ち）",
       "verification": null,
       "commit": "8f0a0a7e4ff9"
+    },
+    {
+      "id": "DN-1490",
+      "at": "2026-12-24",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24 第8組12本（P085〜P096）を本番へ公開し、12ページのHTTP 200と図の一致を確認。次は第9組 P097〜P108",
+      "verification": null,
+      "commit": "6d9dfec0bed1"
+    },
+    {
+      "id": "DN-1049",
+      "at": "2026-12-24",
+      "task": "土木職の公務員試験の対策を立ち上げる（無料ハブ→有料 note）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-08",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24 公務員試験の比較ページを本番へ公開（HTTP 200・本文と図を確認）。残りは本人の体験が要る記事と公開後の計測、2027年度の受験案内（1/20・2/12・3/5）での値の更新",
+      "verification": null,
+      "commit": "6d9dfec0bed1"
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-24",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24 本番反映の r2-sync が、上書き1枚（施工体系図の樹状図）の purge 401 で失敗。アップロードは成功。通常URLは控えの期限（12/25 14時ごろ）まで旧版。トークン未登録のまま",
+      "verification": null,
+      "commit": "6d9dfec0bed1"
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-24",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24 6科目18本のR9予想を単品1,480円で公開しPDFを添付。公開APIで全数一致。有料原稿は非公開フォルダに保管。残りはマガジン6冊とパック6本への収録・題名・もくじ（承認待ち）と残り5科目15本",
+      "verification": null,
+      "commit": "670329cca34d"
+    },
+    {
+      "id": "DN-1350",
+      "at": "2026-12-24",
+      "task": "総監の令和9年度の note の棚の枠を決め、記事の順を /pe-note-plan で決めて出す",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24 総監のR9予想6テーマを単品1,480円で公開。公開APIで全数一致。残りは予想問題集・コアパック・完全パックへの収録と題名・表紙・もくじの更新（承認待ち）、無料の予想記事の更新",
+      "verification": null,
+      "commit": "670329cca34d"
     }
   ]
 }
