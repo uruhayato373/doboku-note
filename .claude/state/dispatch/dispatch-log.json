@@ -21821,6 +21821,20 @@
         "ref": "tests/standards-figures.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1537",
+      "at": "2026-12-24",
+      "task": "検索の日次の判定が本番で動くことを確かめ、継続中の低下に最初の裁定を記録する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-24: 本番反映後の最初の日次（run 51473496338・00:30Z）で検索の取得と判定が成功し、data/gsc/daily.json と data/ga4/daily.json が更新された。1 日目。2026-12-25 の日次も成功したら閉じる",
+      "verification": null,
+      "commit": "647aca71a712"
     }
   ]
 }
