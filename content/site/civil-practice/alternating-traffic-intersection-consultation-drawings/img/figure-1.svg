@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="丁字路を含む規制の平面図。作業帯、残した1車線、3方向の停止線と誘導員、進む向きと行き先の矢印、横断歩道を示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例（架空の丁字路）　寸法は設問1の値</text>
+<rect x="20" y="80" width="360" height="120" fill="#f5f5f5" stroke="#d7d7d7"/>
+<rect x="170" y="200" width="80" height="130" fill="#f5f5f5" stroke="#d7d7d7"/>
+<rect x="120" y="80" width="180" height="52" fill="#fff3cd" stroke="#d4a017"/>
+<text class="b" x="210" y="111" text-anchor="middle">作業帯 2.60 m</text>
+<line x1="120" y1="137" x2="300" y2="137" stroke="#2e6da4" stroke-width="5" stroke-dasharray="8 4"/>
+<rect x="20" y="140" width="360" height="60" fill="#d0e8d0" stroke="none" fill-opacity="0.7"/>
+<text class="b" x="210" y="176" text-anchor="middle">残す1車線 3.10 m</text>
+<rect x="175" y="210" width="7" height="22" fill="#555" stroke="none"/>
+<rect x="187" y="210" width="7" height="22" fill="#555" stroke="none"/>
+<rect x="199" y="210" width="7" height="22" fill="#555" stroke="none"/>
+<rect x="211" y="210" width="7" height="22" fill="#555" stroke="none"/>
+<rect x="223" y="210" width="7" height="22" fill="#555" stroke="none"/>
+<rect x="235" y="210" width="7" height="22" fill="#555" stroke="none"/>
+<line x1="72" y1="80" x2="72" y2="140" stroke="#b22234" stroke-width="5"/>
+<line x1="352" y1="140" x2="352" y2="200" stroke="#b22234" stroke-width="5"/>
+<line x1="172" y1="268" x2="210" y2="268" stroke="#b22234" stroke-width="5"/>
+<path d="M24 110 H54" fill="none" stroke="#222" stroke-width="2.5"/>
+<path d="M64 110 L52 104 L52 116 Z" fill="#222"/>
+<path d="M378 170 H368" fill="none" stroke="#222" stroke-width="2.5"/>
+<path d="M356 170 L369 164 L369 176 Z" fill="#222"/>
+<path d="M191 326 V288" fill="none" stroke="#222" stroke-width="2.5"/>
+<path d="M191 276 L185 289 L197 289 Z" fill="#222"/>
+<circle cx="72" cy="64" r="11" fill="#2e6da4"/>
+<text class="b" x="72" y="69" text-anchor="middle" style="fill:#ffffff">1</text>
+<circle cx="352" cy="216" r="11" fill="#2e6da4"/>
+<text class="b" x="352" y="221" text-anchor="middle" style="fill:#ffffff">2</text>
+<circle cx="112" cy="268" r="11" fill="#2e6da4"/>
+<text class="b" x="112" y="273" text-anchor="middle" style="fill:#ffffff">3</text>
+<text class="s" x="66" y="160" text-anchor="end">停止線</text>
+<text class="s" x="344" y="194" text-anchor="end">停止線</text>
+<text class="s" x="166" y="273" text-anchor="end">停止線</text>
+<text class="s" x="20" y="220" text-anchor="start">1は直進・右折</text>
+<text class="s" x="380" y="246" text-anchor="end">2は直進・左折</text>
+<text class="s" x="258" y="300" text-anchor="start">3は左折・右折</text>
+<text class="s" x="20" y="52" text-anchor="start">主道路</text>
+<text class="s" x="210" y="348" text-anchor="middle">脇道</text>
+<rect x="20" y="373" width="14" height="14" fill="#fff3cd" stroke="#d4a017"/>
+<text class="s" x="42" y="384" text-anchor="start">作業帯（青の破線は保安施設 0.30 m）</text>
+<rect x="20" y="395" width="14" height="14" fill="#d0e8d0" stroke="#3a7d44"/>
+<text class="s" x="42" y="406" text-anchor="start">残す1車線（流入1・2・3が交代で使う）</text>
+<rect x="20" y="417" width="14" height="14" fill="#f8d7da" stroke="#b22234"/>
+<text class="s" x="42" y="428" text-anchor="start">赤の線は停止線、青丸は誘導員（番号は流入）</text>
+<rect x="20" y="439" width="14" height="14" fill="#555" stroke="#555"/>
+<text class="s" x="42" y="450" text-anchor="start">縞は横断歩道</text>
+<text class="s" x="20" y="472" text-anchor="start">黒の矢印は進む向き（行き先は番号の文字）</text>
+<text class="s" x="20" y="492" text-anchor="start">信号がある場合の扱いは、警察と協議して決める</text>
+</svg>

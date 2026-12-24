@@ -2,7 +2,7 @@
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg"
   style="max-width:400px;width:100%"
   role="img"
-  aria-label="海岸堤防の3形式（緩傾斜型・傾斜型・直立型）の断面比較。根固工・消波工は各形式の法先（波打ち際）に設置し、越波の抑えやすさが形式ごとに異なる">
+  aria-label="海岸堤防の緩傾斜型・傾斜型・直立型の断面比較。根固工・消波工は各形式の法先（波打ち際）に設置し、越波の抑えやすさが形式ごとに異なる">
   <defs>
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; }
@@ -17,7 +17,7 @@
     </style>
   </defs>
 
-  <text class="t-lead" x="200" y="16" text-anchor="middle">波浪条件で緩傾斜・傾斜・直立の3形式を選び前面に根固工を置く</text>
+  <text class="t-lead" x="200" y="16" text-anchor="middle">緩傾斜（傾斜型のうち3割以上）・傾斜・直立の断面と根固工</text>
 
   <!-- 緩傾斜型 -->
   <rect class="box-b" x="20" y="26" width="360" height="136" rx="6"/>
