@@ -22156,6 +22156,22 @@
       "note": "2026-12-24 残り5科目（河川砂防・施工計画・建設環境・港湾空港・電力土木）のR9予想15本の原稿・カバー・タグ・PDFを非公開フォルダに用意した。執筆・事実照合・採点・修正の担当を分け、行数とnoteの検査は全数合格。改正電気事業法の施行日は親が法令データで直した。公開・価格と、マガジン5冊とパック5本への収録の承認が残る",
       "verification": null,
       "commit": "ae11efa7549a"
+    },
+    {
+      "id": "DN-1349",
+      "at": "2026-12-25",
+      "task": "技術士（建設部門）の令和9年度の note の棚を、必須科目I から売れ筋の科目の順に整える",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "必須科目Iと全11科目のR9予想39本をnoteで公開し、科目マガジンと合格パックに収録した。価格は据え置き。公開APIでマガジン139冊・単品62件ズレ0",
+      "verification": "npm run check-products && npm run check-magazine-membership",
+      "commit": "33149410add9",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
