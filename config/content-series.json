@@ -837,6 +837,137 @@
               ],
               "wave": 11,
               "note": "2026-12-24 の Drive 資料の棚卸しで足した章（content/sources/series/municipal-civil-engineer-drive-plan-2026-12.md）"
+            },
+            {
+              "id": "A-93",
+              "title": "漁港施設の点検 — 老朽化度の数値・点検の間隔・エプロン下の空洞",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-facility-inspection/article.mdx"
+              ],
+              "sources": [
+                "jfa-function-maintenance-plan-guide-2024",
+                "jfa-fisheries-infra-inspection-manual-2020",
+                "jfa-inspection-manual-reference-b-2020",
+                "jfa-fisheries-infra-stock-management-guideline-2024",
+                "jfa-stock-management-guideline-comparison-2024",
+                "mlit-port-revetment-seismic-guideline-2018"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-94",
+              "title": "漁港の鋼矢板の腐食 — 肉厚の測定と残り年数・防食の受け持ち",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-steel-corrosion/article.mdx"
+              ],
+              "sources": [
+                "jfa-function-maintenance-plan-guide-2024",
+                "jfa-fisheries-infra-stock-management-guideline-2024",
+                "jfa-fisheries-infra-inspection-manual-2020",
+                "jfa-fishing-port-design-reference-part3-2025",
+                "jfa-fishing-port-design-reference-coating-2023",
+                "port-act"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-95",
+              "title": "漁港施設の地震・津波対策 — 対象施設・設計沖波の点検・防波堤の粘り強さ",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-seismic-tsunami/article.mdx"
+              ],
+              "sources": [
+                "fishing-port-act",
+                "jfa-fishing-port-earthquake-tsunami-basic-2014",
+                "jfa-fishing-port-design-reference-2023",
+                "jfa-climate-adaptation-design-briefing-2023"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-96",
+              "title": "漁港の岸壁・エプロン・船揚場を直すときの寸法と材料 — 原因を調べてから目安と比べる",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-quay-repair-dimensions/article.mdx"
+              ],
+              "sources": [
+                "jfa-fishing-port-design-reference-2023"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-97",
+              "title": "漁港の業務継続と漂流物への備え — 復旧目標・協定・漂流防止柵",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/fishing-port-bcp/article.mdx"
+              ],
+              "sources": [
+                "jfa-resilient-fishing-community-guideline-2024",
+                "jfa-tsunami-drift-prevention-design-guideline-2016"
+              ],
+              "wave": 12,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-98",
+              "title": "海岸堤防の点検 — 一次点検・変状ランク・健全度と修繕",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/coast-facility-inspection/article.mdx"
+              ],
+              "sources": [
+                "coast-act-rules",
+                "mlit-maff-coastal-facility-maintenance-manual-2026",
+                "mlit-coastal-facility-maintenance-manual-comparison-2026",
+                "mlit-coastal-facility-maintenance-manual-appendix-2026",
+                "mlit-river-sabo-standard-survey-21-coast",
+                "mlit-port-seawall-tsunami-design-reference-2013"
+              ],
+              "wave": 13,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-99",
+              "title": "水門・陸閘の点検 — 管理運転・臨時点検・設備の更新",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/floodgate-land-lock-inspection/article.mdx"
+              ],
+              "sources": [
+                "coast-act",
+                "mlit-maff-coastal-facility-maintenance-manual-2026",
+                "mlit-coastal-facility-maintenance-manual-comparison-2026",
+                "mlit-coastal-facility-maintenance-manual-appendix-2026",
+                "mlit-port-seawall-tsunami-design-reference-2013"
+              ],
+              "wave": 13,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
+            },
+            {
+              "id": "A-100",
+              "title": "水門・陸閘の閉鎖の決め方 — 高潮の基準・操作時間・委託契約・解除後の開放",
+              "plan": "new",
+              "paths": [
+                "content/site/civil-practice/floodgate-land-lock-closing-operation/article.mdx"
+              ],
+              "sources": [
+                "coast-act",
+                "coast-act-rules",
+                "mlit-gate-management-system-guideline-v3-3",
+                "mlit-gate-good-practices-software-2026-06",
+                "jfa-resilient-fishing-community-guideline-2024"
+              ],
+              "wave": 13,
+              "note": "2026-12-24 に参考資料を最後まで読んで足した章（content/sources/series/municipal-civil-engineer-topic-candidates-2026-12.json）"
             }
           ]
         },
