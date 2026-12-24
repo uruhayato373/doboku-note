@@ -154,3 +154,55 @@ title: 新しい17章の公開チェック表（A-76〜A-92）
 - 記事: `content/site/civil-practice/road-traffic-census-reading/article.mdx` → `/practice/road-traffic-census-reading`
 - リンクを足す: pavement-structure-repair — 「舗装計画交通量は、大型車の1車線あたりの日交通量」の節に 1 文
 - リンクを足す: road-structure-standards — 「区分を決める」の節に、実績の交通量の調べ方への 1 文
+
+## 第7波（漁港。日付は 2/12 の判定で決める。ブランチは未作成）
+
+### A-93 漁港施設の点検 — 老朽化度の数値・点検の間隔・エプロン下の空洞
+
+- 記事: `content/site/civil-practice/fishing-port-facility-inspection/article.mdx` → `/practice/fishing-port-facility-inspection`
+- リンクを足す: preventive-maintenance-diagnosis — 「コンクリートの劣化をどう診断するか」に 1 文
+- リンクを足す: fishing-port-maintenance-plan — 点検の節に 1 文（相互）
+
+### A-94 漁港の鋼矢板の腐食 — 肉厚の測定と残り年数・防食の受け持ち
+
+- 記事: `content/site/civil-practice/fishing-port-steel-corrosion/article.mdx` → `/practice/fishing-port-steel-corrosion`
+- リンクを足す: steel-material-properties — 「腐食の仕組みと防食法の選び方」に 1 文
+- リンクを足す: fishing-port-maintenance-plan — 「水中や空洞は、詳しい調査と専門家へ」に 1 文（相互）
+
+### A-95 漁港施設の地震・津波対策 — 対象施設・設計沖波の点検・防波堤の粘り強さ
+
+- 記事: `content/site/civil-practice/fishing-port-seismic-tsunami/article.mdx` → `/practice/fishing-port-seismic-tsunami`
+- リンクを足す: seismic-design-levels — 二段階の地震動の節に 1 文
+- リンクを足す: earthquake-tsunami-site-response — 津波の節に 1 文
+
+### A-96 漁港の岸壁・エプロン・船揚場を直すときの寸法と材料 — 原因を調べてから目安と比べる
+
+- 記事: `content/site/civil-practice/fishing-port-quay-repair-dimensions/article.mdx` → `/practice/fishing-port-quay-repair-dimensions`
+- リンクを足す: coast-port-administrators — 漁港の維持管理の節に 1 文
+- リンクを足す: fishing-port-facility-inspection — エプロンの節に 1 文（相互）
+
+### A-97 漁港の業務継続と漂流物への備え — 復旧目標・協定・漂流防止柵
+
+- 記事: `content/site/civil-practice/fishing-port-bcp/article.mdx` → `/practice/fishing-port-bcp`
+- リンクを足す: regional-disaster-plan-flood-fighting — 協定の節に 1 文
+- リンクを足す: coast-port-administrators — 漁港の節に 1 文
+
+## 第8波（海岸。日付は 2/12 の判定で決める。ブランチは未作成）
+
+### A-98 海岸堤防の点検 — 一次点検・変状ランク・健全度と修繕
+
+- 記事: `content/site/civil-practice/coast-facility-inspection/article.mdx` → `/practice/coast-facility-inspection`
+- リンクを足す: coast-port-administrators — 維持管理の節に 1 文
+- リンクを足す: laws/coast-act — 維持・修繕の節に 1 文
+
+### A-99 水門・陸閘の点検 — 管理運転・臨時点検・設備の更新
+
+- 記事: `content/site/civil-practice/floodgate-land-lock-inspection/article.mdx` → `/practice/floodgate-land-lock-inspection`
+- リンクを足す: coast-port-administrators — 操作規則の節に 1 文
+- リンクを足す: floodgate-consolidation-automation — 本文に 1 文（相互）
+
+### A-100 水門・陸閘の閉鎖の決め方 — 高潮の基準・操作時間・委託契約・解除後の開放
+
+- 記事: `content/site/civil-practice/floodgate-land-lock-closing-operation/article.mdx` → `/practice/floodgate-land-lock-closing-operation`
+- リンクを足す: coast-port-administrators — 操作規則の節に 1 文
+- リンクを足す: floodgate-consolidation-automation — 操作の節に 1 文（相互）

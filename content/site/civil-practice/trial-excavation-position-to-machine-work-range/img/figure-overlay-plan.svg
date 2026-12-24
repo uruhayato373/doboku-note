@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="掘削溝の平面に図面の管と試掘の実測位置を重ね、機械を使わない帯と未確認区間を示した重ね図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例　平面の重ね図（数値・離れは架空）</text>
+<text class="s" x="24" y="44" text-anchor="start">横: 中心線からの距離（右が正）　縦: 測点</text>
+<rect class="g" x="62.0" y="80" width="156.0" height="80" rx="0"/>
+<rect class="g" x="62.0" y="320" width="156.0" height="80" rx="0"/>
+<rect class="j" x="62.0" y="160" width="156.0" height="160" rx="0"/>
+<polygon class="r" points="156.2,160 130.2,240 104.2,320 218.0,320 218.0,160"/>
+<rect x="62.0" y="80" width="156.0" height="320" fill="none" stroke="#222" stroke-width="1.5"/>
+<text class="s" x="140" y="124.0" text-anchor="middle">試掘なし</text>
+<text class="s" x="140" y="364.0" text-anchor="middle">試掘なし</text>
+<text class="s" x="68.0" y="215" text-anchor="start">帯の外</text>
+<line x1="140" y1="80" x2="140" y2="400" stroke="#555" stroke-width="1" stroke-dasharray="2 4"/>
+<text class="s" x="140" y="72" text-anchor="middle">中心線</text>
+<text class="s" x="62.0" y="72" text-anchor="middle">−0.6</text>
+<text class="s" x="218.0" y="72" text-anchor="middle">+0.6</text>
+<line x1="257.0" y1="80" x2="257.0" y2="400" stroke="#2e6da4" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="s" x="257.0" y="72" text-anchor="middle">図面の管</text>
+<polyline class="a" style="stroke:#222;stroke-width:2" points="231.0,160 205.0,240 179.0,320"/>
+<circle cx="231.0" cy="160" r="5" fill="#222"/>
+<text class="s" x="286" y="157" text-anchor="start">5m　右0.7m</text>
+<circle cx="205.0" cy="240" r="5" fill="#222"/>
+<text class="s" x="286" y="237" text-anchor="start">10m　右0.5m</text>
+<circle cx="179.0" cy="320" r="5" fill="#222"/>
+<text class="s" x="286" y="317" text-anchor="start">15m　右0.3m</text>
+<text class="b" x="286" y="172" text-anchor="start">重なり 0.475m</text>
+<text class="b" x="286" y="252" text-anchor="start">重なり 0.675m</text>
+<text class="b" x="286" y="332" text-anchor="start">重なり 0.875m</text>
+<text class="s" x="62" y="78" text-anchor="start"></text>
+<text class="s" x="52" y="84" text-anchor="end">0</text>
+<text class="s" x="52" y="164" text-anchor="end">5</text>
+<text class="s" x="52" y="244" text-anchor="end">10</text>
+<text class="s" x="52" y="324" text-anchor="end">15</text>
+<text class="s" x="52" y="404" text-anchor="end">20</text>
+<rect class="r" x="24" y="420" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="430" text-anchor="start">機械を使わない帯（管の外面から0.5m・仮定）</text>
+<rect class="j" x="24" y="438" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="448" text-anchor="start">帯の外（試掘で確かめた区間）</text>
+<rect class="g" x="24" y="456" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="466" text-anchor="start">未確認（試掘なし・区分を保留）</text>
+<line x1="24" y1="480" x2="36" y2="480" stroke="#2e6da4" stroke-width="2" stroke-dasharray="4 3"/>
+<text class="s" x="44" y="484" text-anchor="start">図面の管　●と実線は実測（点の間は推定）</text>
+</svg>

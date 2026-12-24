@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="協議の相手を道路管理者、所轄警察署、経路を使う人に分け、それぞれに確かめる中身を示す図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例　相手は団体と警察の定めで確かめる</text>
+<rect x="20" y="36" width="360" height="100" fill="#e8f0fe" stroke="#2e6da4" rx="6"/>
+<text class="b" x="32" y="58" text-anchor="start">道路管理者</text>
+<text x="32" y="82" text-anchor="start">・規制する区間と幅、占用物件との関係</text>
+<text x="32" y="104" text-anchor="start">・道路法46条で制限する場合の扱い</text>
+<text x="32" y="126" text-anchor="start">・指示された標識・保安施設</text>
+<rect x="20" y="152" width="360" height="100" fill="#fff3cd" stroke="#d4a017" rx="6"/>
+<text class="b" x="32" y="174" text-anchor="start">所轄警察署</text>
+<text x="32" y="198" text-anchor="start">・使用許可の申請と見取図、添付</text>
+<text x="32" y="220" text-anchor="start">・信号の扱いと誘導員の範囲</text>
+<text x="32" y="242" text-anchor="start">・交通規制の手続きの有無と期間</text>
+<rect x="20" y="268" width="360" height="100" fill="#d0e8d0" stroke="#3a7d44" rx="6"/>
+<text class="b" x="32" y="290" text-anchor="start">経路を使う人（周知）</text>
+<text x="32" y="314" text-anchor="start">・沿道の居住者、学校</text>
+<text x="32" y="336" text-anchor="start">・路線バス、収集車、緊急車両の関係先</text>
+<text x="32" y="358" text-anchor="start">・通行の変わる期間と迂回路</text>
+<text class="b" x="20" y="398" text-anchor="start">協議の回答がそろったら</text>
+<text x="20" y="420" text-anchor="start">施工計画書に反映し、許可条件と突き合わせる</text>
+<text class="s" x="20" y="456" text-anchor="start">色は相手の区別（青＝道路管理者、黄＝警察、緑＝周知）</text>
+</svg>

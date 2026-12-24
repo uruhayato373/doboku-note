@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の例の下請総額。当初4,620万円、B社の追加で4,880万円、D社の新規で5,060万円となり、5,000万円の線を越える棒グラフ">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.t{stroke:#b22234;stroke-width:2;stroke-dasharray:6 4;fill:none}
+.a{stroke:#d7d7d7;stroke-width:1;fill:none}
+</style></defs>
+<text x="24" y="22">自作の例（架空の工事）　元請の下請契約の総額</text>
+<line class="a" x1="24" y1="380" x2="384" y2="380"/>
+<rect class="k" x="48" y="149" width="72" height="231"/>
+<rect class="k" x="164" y="136" width="72" height="244"/>
+<rect class="r" x="280" y="127" width="72" height="253"/>
+<line class="t" x1="24" y1="130" x2="384" y2="130"/>
+<text class="b" x="24" y="56">5,000万円の線（建築一式は8,000万円）</text>
+<path class="a" d="M36 66 V128"/>
+<text class="b" x="84" y="171" text-anchor="middle">4,620</text>
+<text class="b" x="200" y="158" text-anchor="middle">4,880</text>
+<text class="b" x="316" y="116" text-anchor="middle">5,060</text>
+<text x="84" y="402" text-anchor="middle">当初</text>
+<text x="84" y="420" text-anchor="middle">B社・C社</text>
+<text x="200" y="402" text-anchor="middle">記録1の後</text>
+<text x="200" y="420" text-anchor="middle">B社 +260</text>
+<text x="316" y="402" text-anchor="middle">記録2の後</text>
+<text x="316" y="420" text-anchor="middle">D社 +180</text>
+<rect class="k" x="24" y="444" width="14" height="14"/>
+<text x="46" y="456">線より下（単位：万円）</text>
+<rect class="r" x="24" y="470" width="14" height="14"/>
+<text x="46" y="482">線以上：監理技術者と特定の許可が要る</text>
+</svg>

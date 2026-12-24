@@ -1,8 +1,8 @@
-<!-- authored 2026-10-08 doboku-note 自作。堤防・護岸・胸壁の断面と基準水位（HHWL・HWL・LWL）の関係を示す概念図。特定の書籍図の複製・トレースではない -->
+<!-- authored 2026-10-08 doboku-note 自作。堤防（波返工つき）・護岸の断面と基準水位（HHWL・HWL・LWL）の関係を示す概念図。特定の書籍図の複製・トレースではない -->
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg"
   style="max-width:400px;width:100%"
   role="img"
-  aria-label="海岸堤防と護岸の断面と基準水位。堤防は裏法を持ち天端に胸壁（波返し）を載せる。護岸は裏法がなく天端が地盤とほぼ同じ高さ。水位は高い順に既往最高潮位HHWL（設計高潮位の候補の一つ）、朔望平均満潮位HWL、朔望平均干潮位LWL">
+  aria-label="海岸堤防と護岸の断面と基準水位。堤防は裏法を持ち天端に波返工がある。護岸は裏法がなく天端が地盤とほぼ同じ高さ。水位は高い順に既往最高潮位HHWL（設計高潮位の候補の一つ）、朔望平均満潮位HWL、朔望平均干潮位LWL">
   <defs>
     <style>
       text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; }
@@ -19,9 +19,9 @@
     </style>
   </defs>
 
-  <text class="t-lead" x="200" y="16" text-anchor="middle">胸壁を載せた堤防と護岸の断面、左側に基準水位</text>
+  <text class="t-lead" x="200" y="16" text-anchor="middle">波返工のある堤防と護岸の断面、左側に基準水位</text>
 
-  <!-- 上段：堤防＋胸壁 -->
+  <!-- 上段：堤防＋波返工 -->
   <rect class="frame" x="20" y="28" width="360" height="244" rx="6"/>
   <text class="t-desc" x="34" y="50">海</text>
   <text class="t-desc" x="346" y="50">陸</text>
@@ -35,7 +35,7 @@
   <text class="t-lv" x="36" y="134">HHWL</text>
   <text class="t-lv" x="36" y="180">HWL</text>
   <text class="t-lv" x="36" y="216">LWL</text>
-  <text class="t-desc" x="96" y="72">胸壁（波返し）</text>
+  <text class="t-desc" x="132" y="76">波返工</text>
   <line class="leader" x1="170" y1="76" x2="176" y2="85"/>
   <text class="t-name" x="205" y="192" text-anchor="middle">堤防</text>
   <text class="t-desc" x="205" y="208" text-anchor="middle">裏法あり</text>
