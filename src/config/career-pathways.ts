@@ -176,6 +176,7 @@ const NEED_RULES: ReadonlyArray<{ readonly need: CareerNeed; readonly patterns: 
       "company-types",
       "career-change",
       "exam-study",
+      "exam-comparison",
       "haken-seishain",
       "young-career",
       "age-career",
