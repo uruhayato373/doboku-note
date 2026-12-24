@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="発生時刻の改めで経過の分が変わる時系列の図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　時刻は架空。上下は同じ時間軸</text>
+<rect class="w" x="24" y="40" width="352" height="150" rx="5"/>
+<text class="b" x="34" y="62" text-anchor="start">改める前（第1報の推定）</text>
+<line class="l" x1="50" y1="120" x2="350" y2="120"/>
+<circle cx="117" cy="120" r="5" fill="#2e6da4"/>
+<text x="117" y="108" text-anchor="middle">14:05ごろ</text>
+<text class="s" x="117" y="140" text-anchor="middle">発生</text>
+<circle cx="217" cy="120" r="5" fill="#2e6da4"/>
+<text x="217" y="108" text-anchor="middle">14:20</text>
+<text class="s" x="217" y="140" text-anchor="middle">第1報</text>
+<circle cx="317" cy="120" r="5" fill="#2e6da4"/>
+<text x="317" y="108" text-anchor="middle">14:35</text>
+<text class="s" x="317" y="140" text-anchor="middle">搬送</text>
+<text x="34" y="164" text-anchor="start">発生から第1報まで 15分</text>
+<text x="34" y="182" text-anchor="start">発生から搬送まで 30分</text>
+<text class="b" x="24" y="214" text-anchor="start">発生が7分早かった</text>
+<rect class="j" x="24" y="230" width="352" height="150" rx="5"/>
+<text class="b" x="34" y="252" text-anchor="start">改めた後（第2報で確認）</text>
+<line class="l" x1="50" y1="310" x2="350" y2="310"/>
+<circle cx="70" cy="310" r="5" fill="#2e6da4"/>
+<text x="70" y="298" text-anchor="middle">13:58</text>
+<text class="s" x="70" y="330" text-anchor="middle">発生</text>
+<circle cx="117" cy="310" r="5" fill="#fff" stroke="#555" stroke-width="1.5" stroke-dasharray="2 2"/>
+<text class="s" x="117" y="330" text-anchor="start">旧推定</text>
+<circle cx="217" cy="310" r="5" fill="#2e6da4"/>
+<text x="217" y="298" text-anchor="middle">14:20</text>
+<text class="s" x="217" y="330" text-anchor="middle">第1報</text>
+<circle cx="317" cy="310" r="5" fill="#2e6da4"/>
+<text x="317" y="298" text-anchor="middle">14:35</text>
+<text class="s" x="317" y="330" text-anchor="middle">搬送</text>
+<text x="34" y="354" text-anchor="start">発生から第1報まで 22分</text>
+<text x="34" y="372" text-anchor="start">発生から搬送まで 37分</text>
+<rect class="w" x="24" y="400" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="410" text-anchor="start">推定の時刻で数えた値</text>
+<rect class="j" x="24" y="420" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="430" text-anchor="start">確認した時刻で数えた値</text>
+<text class="s" x="24" y="460" text-anchor="start">搬送の時刻 14:35 は第2報で分かった。</text>
+<text class="s" x="24" y="478" text-anchor="start">15分の値も消さず、推定の時点を添えて残す。</text>
+</svg>
