@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="立会記録の道路面から6.5mを作業地盤からの高さに直すと7.3mになり、施工計画図の8.1mと0.8m食い違う。高圧の目安1.2mを引いた機械の高さの上限は、7.3mなら6.1m、8.1mなら6.9mになる。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.a{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.g{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.o{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.n{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="16" y="22">自作の架空の例　起点は作業地盤にそろえる</text>
+<rect class="a" x="16" y="40" width="176" height="92" rx="5"/>
+<text class="b" x="28" y="64">立会記録</text>
+<text x="28" y="86">道路面から 6.5 m</text>
+<text class="s" x="28" y="106">段差 ＋0.8 m</text>
+<text class="b" x="28" y="124">換算 7.3 m</text>
+<rect class="o" x="208" y="40" width="176" height="92" rx="5"/>
+<text class="b" x="220" y="64">施工計画図</text>
+<text x="220" y="86">作業地盤から</text>
+<text class="b" x="220" y="108">8.1 m</text>
+<text class="s" x="220" y="124">根拠の記載なし</text>
+<text x="200" y="160" text-anchor="middle">差は 0.8 m。どちらを使うかで判定が変わる</text>
+<text class="b" x="16" y="196">高さから離隔の目安 1.2 m を引いた上限</text>
+<rect class="a" x="70" y="212" width="231.79999999999998" height="30" rx="5"/>
+<text class="s" x="16" y="232">記録</text>
+<text class="b" x="84" y="232">6.1 m</text>
+<rect class="o" x="70" y="252" width="262.2" height="30" rx="5"/>
+<text class="s" x="16" y="272">図</text>
+<text class="b" x="84" y="272">6.9 m</text>
+<rect class="g" x="70" y="292" width="247.0" height="30" rx="5"/>
+<text class="s" x="16" y="312">機械</text>
+<text class="b" x="84" y="312">6.5 m</text>
+<line class="d" x1="317.0" y1="206" x2="317.0" y2="330"/>
+<text class="s" x="16" y="354">機械の先端の最大高さは 6.5 m</text>
+<rect class="n" x="16" y="372" width="368" height="66" rx="5"/>
+<text x="28" y="396">記録の値を使うと 6.5 m は上限を超える</text>
+<text x="28" y="420">図の値を使うと上限内に見えてしまう</text>
+<rect class="a" x="16" y="452" width="14" height="14" rx="2"/>
+<text class="s" x="36" y="464">立会記録から</text>
+<rect class="o" x="150" y="452" width="14" height="14" rx="2"/>
+<text class="s" x="170" y="464">施工計画図から</text>
+<rect class="g" x="292" y="452" width="14" height="14" rx="2"/>
+<text class="s" x="312" y="464">機械</text>
+<text class="s" x="16" y="490">段差は道路面 TP 10.00 と作業地盤 TP 9.20 の差</text>
+</svg>

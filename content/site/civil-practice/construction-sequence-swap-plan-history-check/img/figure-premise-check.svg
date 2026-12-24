@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="順番の指定、試掘、排水、規制と許可、機械の経路、提出時期の6項目を順に確かめる一覧。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例　順番を入れ替えるときの前提の確認</text>
+<rect class="k" x="32" y="34" width="336" height="50" rx="6"/>
+<text class="b" x="44" y="55" text-anchor="start">① 順番の指定はあるか</text>
+<text class="s" x="44" y="73" text-anchor="start">特記仕様書・図面（約款 第1条第3項）</text>
+<rect class="w" x="32" y="94" width="336" height="50" rx="6"/>
+<text class="b" x="44" y="115" text-anchor="start">② 区間Bの試掘と協議は済むか</text>
+<text class="s" x="44" y="133" text-anchor="start">掘削の時期と順序（安衛則 第355条）</text>
+<rect class="w" x="32" y="154" width="336" height="50" rx="6"/>
+<text class="b" x="44" y="175" text-anchor="start">③ 下流が無くても排水できるか</text>
+<text class="s" x="44" y="193" text-anchor="start">仮排水の計画を確かめる</text>
+<rect class="w" x="32" y="214" width="336" height="50" rx="6"/>
+<text class="b" x="44" y="235" text-anchor="start">④ 規制図と許可の条件は合うか</text>
+<text class="s" x="44" y="253" text-anchor="start">警察署・道路管理者に確かめる</text>
+<rect class="w" x="32" y="274" width="336" height="50" rx="6"/>
+<text class="b" x="44" y="295" text-anchor="start">⑤ 経路と周知を取り直すか</text>
+<text class="s" x="44" y="313" text-anchor="start">作業計画（安衛則 第155条）</text>
+<rect class="j" x="32" y="334" width="336" height="50" rx="6"/>
+<text class="b" x="44" y="355" text-anchor="start">⑥ 着手前に版2を出したか</text>
+<text class="s" x="44" y="373" text-anchor="start">共通仕様書 1-1-1-6 第2項</text>
+<rect class="k" x="24" y="404" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="414" text-anchor="start">指定があれば設計変更の手続きへ</text>
+<rect class="w" x="24" y="422" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="432" text-anchor="start">入替えで崩れやすい前提</text>
+<rect class="j" x="24" y="440" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="450" text-anchor="start">提出の時期</text>
+</svg>

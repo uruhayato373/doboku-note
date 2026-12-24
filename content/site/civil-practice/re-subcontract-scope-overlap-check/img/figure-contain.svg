@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="一次下請が請けた区間と二次の区間を比べた3つの例。収まる、はみ出す、ほぼ全部を出すの順。架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+</style></defs>
+<text x="24" y="22">自作の例（架空の工事）　一次と二次の範囲を比べる</text>
+<text class="b" x="24" y="56">例1　収まる</text>
+<rect class="k" x="24" y="66" width="300" height="30" rx="4"/>
+<text x="32" y="86">一次が請けた区間 No.0〜5</text>
+<rect class="j" x="84" y="102" width="180" height="30" rx="4"/>
+<text x="92" y="122">二次の区間 No.1〜4</text>
+<text x="24" y="152">分担の区切りを書面で残す</text>
+<text class="b" x="24" y="190">例2　はみ出す</text>
+<rect class="k" x="24" y="200" width="300" height="30" rx="4"/>
+<text x="32" y="220">一次が請けた区間 No.0〜5</text>
+<rect class="j" x="24" y="236" width="300" height="30" rx="4"/>
+<text x="32" y="256">二次の通知 No.0〜6</text>
+<rect class="r" x="324" y="236" width="60" height="30" rx="4"/>
+<text x="24" y="286">はみ出した1区間（20 m）：変更の書面を確かめる</text>
+<text class="b" x="24" y="324">例3　ほぼ全部を出す</text>
+<rect class="k" x="24" y="334" width="300" height="30" rx="4"/>
+<text x="32" y="354">一次が請けた舗装工事</text>
+<rect class="w" x="24" y="370" width="300" height="30" rx="4"/>
+<text x="32" y="390">二次が施工する舗装工事</text>
+<text x="24" y="420">一次の実質の関与を項目ごとに確かめる</text>
+<rect class="k" x="24" y="442" width="14" height="14"/>
+<text x="46" y="454">一次が請けた範囲</text>
+<rect class="j" x="200" y="442" width="14" height="14"/>
+<text x="222" y="454">二次の範囲</text>
+<rect class="r" x="24" y="470" width="14" height="14"/>
+<text x="46" y="482">範囲の外</text>
+<rect class="w" x="200" y="470" width="14" height="14"/>
+<text x="222" y="482">二次がほぼ全部</text>
+</svg>

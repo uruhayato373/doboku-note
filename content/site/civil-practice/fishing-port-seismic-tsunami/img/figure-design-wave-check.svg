@@ -1,0 +1,23 @@
+<!-- authored 2026-12-24 doboku-note 自作。本文の設計沖波の点検の分かれ道 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計沖波の点検の流れ図">
+<defs><marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#2e6da4"/></marker></defs>
+<g font-family="Inter,'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif" font-size="13" fill="#1a3a5c" text-anchor="middle">
+<g fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"><rect x="40" y="10" width="320" height="58" rx="6"/><rect x="20" y="96" width="360" height="86" rx="6"/></g>
+<text x="200" y="34">前回の設定からおおむね10年</text>
+<text x="200" y="54" font-size="12">または甚大な災害・越波増・浸水多発</text>
+<text x="200" y="118" font-weight="bold">一次点検（簡易）</text>
+<text x="200" y="142" font-size="12">1. 年最大有義波高が上昇傾向か</text>
+<text x="200" y="164" font-size="12">2. 適切な手法で設定していないか</text>
+<g fill="none" stroke="#2e6da4" stroke-width="2" marker-end="url(#h)"><path d="M200 68V94"/><path d="M110 182V240"/><path d="M290 182V240"/><path d="M110 298V328"/><path d="M110 404V432"/></g>
+<text x="152" y="208" font-size="12">どちらか該当</text>
+<text x="334" y="208" font-size="12">両方とも</text>
+<text x="334" y="226" font-size="12">該当しない</text>
+<g stroke-width="1.5"><rect x="20" y="242" width="180" height="56" rx="6" fill="#fff3cd" stroke="#d4a017"/><rect x="230" y="242" width="150" height="56" rx="6" fill="#d0e8d0" stroke="#3a7d44"/><rect x="20" y="330" width="180" height="74" rx="6" fill="#e8f0fe" stroke="#2e6da4"/><rect x="20" y="434" width="360" height="56" rx="6" fill="#f5f5f5" stroke="#d7d7d7"/></g>
+<text x="110" y="276" font-weight="bold">二次点検へ</text>
+<text x="305" y="276" font-weight="bold">点検終了</text>
+<text x="110" y="354" font-size="12">実測値（なければ推算）</text>
+<text x="110" y="374" font-size="12">で沖波を算定し直し、</text>
+<text x="110" y="394" font-size="12">前回の値と比べる</text>
+<text x="200" y="468" font-weight="bold">見直しの要否を判断する</text>
+</g>
+</svg>
