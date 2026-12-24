@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-23T01:33:49.315Z",
+  "fetchedAt": "2026-12-24T00:30:47.954Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -15496,6 +15496,181 @@
         "impressions": 217,
         "positionSum": 1822
       }
+    },
+    {
+      "date": "2026-12-22",
+      "fetchedAt": "2026-12-24T00:30:47.954Z",
+      "property": {
+        "clicks": 76,
+        "impressions": 2027,
+        "positionSum": 26502
+      },
+      "devices": {
+        "desktop": {
+          "clicks": 45,
+          "impressions": 1257,
+          "positionSum": 19947
+        },
+        "mobile": {
+          "clicks": 30,
+          "impressions": 750,
+          "positionSum": 6097
+        },
+        "tablet": {
+          "clicks": 1,
+          "impressions": 20,
+          "positionSum": 458
+        }
+      },
+      "flash": {
+        "/exam/civil-construction-2/guide/r08-secondary-answers": {
+          "clicks": 0,
+          "impressions": 11,
+          "positionSum": 470
+        },
+        "/exam/concrete-chief-engineer/guide/r08-answers": {
+          "clicks": 2,
+          "impressions": 13,
+          "positionSum": 37
+        },
+        "/exam/concrete-engineer/guide/r08-answers": {
+          "clicks": 8,
+          "impressions": 86,
+          "positionSum": 574
+        },
+        "/exam/pe-first-stage/guide/r08-answers": {
+          "clicks": 1,
+          "impressions": 13,
+          "positionSum": 96
+        }
+      },
+      "segments": {
+        "exam/administrative-scrivener": {
+          "clicks": 0,
+          "impressions": 4,
+          "positionSum": 97
+        },
+        "exam/applied-information-engineer": {
+          "clicks": 1,
+          "impressions": 20,
+          "positionSum": 229
+        },
+        "exam/building-construction": {
+          "clicks": 0,
+          "impressions": 5,
+          "positionSum": 60
+        },
+        "exam/civil-construction-1": {
+          "clicks": 8,
+          "impressions": 286,
+          "positionSum": 4800
+        },
+        "exam/civil-construction-2": {
+          "clicks": 5,
+          "impressions": 87,
+          "positionSum": 3342
+        },
+        "exam/concrete-chief-engineer": {
+          "clicks": 2,
+          "impressions": 33,
+          "positionSum": 276
+        },
+        "exam/concrete-diagnostician": {
+          "clicks": 2,
+          "impressions": 25,
+          "positionSum": 552
+        },
+        "exam/concrete-engineer": {
+          "clicks": 0,
+          "impressions": 55,
+          "positionSum": 1555
+        },
+        "exam/fundamental-information-engineer": {
+          "clicks": 0,
+          "impressions": 11,
+          "positionSum": 339
+        },
+        "exam/it-passport": {
+          "clicks": 1,
+          "impressions": 26,
+          "positionSum": 748
+        },
+        "exam/pavement": {
+          "clicks": 0,
+          "impressions": 8,
+          "positionSum": 109
+        },
+        "exam/pe-comprehensive-management": {
+          "clicks": 6,
+          "impressions": 300,
+          "positionSum": 3768
+        },
+        "exam/pe-construction": {
+          "clicks": 6,
+          "impressions": 68,
+          "positionSum": 1106
+        },
+        "exam/pe-first-stage": {
+          "clicks": 8,
+          "impressions": 131,
+          "positionSum": 2978
+        },
+        "exam/pe-fisheries": {
+          "clicks": 0,
+          "impressions": 4,
+          "positionSum": 55
+        },
+        "exam/pe-water-supply": {
+          "clicks": 0,
+          "impressions": 3,
+          "positionSum": 15
+        },
+        "exam/pipe-work": {
+          "clicks": 0,
+          "impressions": 1,
+          "positionSum": 33
+        },
+        "exam/rccm": {
+          "clicks": 1,
+          "impressions": 31,
+          "positionSum": 617
+        },
+        "exam/surveyor": {
+          "clicks": 0,
+          "impressions": 56,
+          "positionSum": 633
+        },
+        "laws": {
+          "clicks": 2,
+          "impressions": 36,
+          "positionSum": 483
+        },
+        "other": {
+          "clicks": 2,
+          "impressions": 27,
+          "positionSum": 806
+        },
+        "practice": {
+          "clicks": 16,
+          "impressions": 586,
+          "positionSum": 5682
+        },
+        "standards": {
+          "clicks": 5,
+          "impressions": 247,
+          "positionSum": 3367
+        },
+        "topics": {
+          "clicks": 0,
+          "impressions": 1,
+          "positionSum": 7
+        }
+      },
+      "pastExam": {
+        "clicks": 18,
+        "impressions": 364,
+        "positionSum": 7082
+      }
     }
   ],
   "pairs": [
@@ -15528,6 +15703,45 @@
           "pairs": 7,
           "impressions": 181,
           "positionDelta": 1.0579145838814346
+        }
+      ],
+      "ctrDrops": []
+    },
+    {
+      "end": "2026-12-22",
+      "common": 82,
+      "prevWeightedDelta": 0.7931812652243938,
+      "curWeightedDelta": 0.7637625693432036,
+      "prevCoverage": 0.25447201384881707,
+      "curCoverage": 0.2928979980934223,
+      "leftTop10": 3,
+      "enteredTop10": 3,
+      "lost": 1535,
+      "added": 1084,
+      "worstPages": [
+        {
+          "page": "/practice/urban-greening",
+          "pairs": 3,
+          "impressions": 34,
+          "positionDelta": 22.52703505644682
+        },
+        {
+          "page": "/practice/service-commencement",
+          "pairs": 3,
+          "impressions": 233,
+          "positionDelta": 2.030499497762762
+        },
+        {
+          "page": "/exam/civil-construction-1/textbook/scraper",
+          "pairs": 5,
+          "impressions": 138,
+          "positionDelta": 1.9573671497584542
+        },
+        {
+          "page": "/practice/construction-inspection-types",
+          "pairs": 4,
+          "impressions": 120,
+          "positionDelta": 1.3817215908623837
         }
       ],
       "ctrDrops": []
