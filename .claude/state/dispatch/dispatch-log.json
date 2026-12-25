@@ -23669,6 +23669,26 @@
       "note": "2026-12-25 監査に通った45本の概要欄を YouTube へ反映し、API の読み戻しが45/45一致（youtube-single-publish の sync-funnel・試し1本→残り44本）。残りは不合格5本の文言の直し（運営者の承認が要る）",
       "verification": null,
       "commit": "3698c6a977a8"
+    },
+    {
+      "id": "DN-1543",
+      "at": "2026-12-25",
+      "task": "基準書 tohoku/reference の 1 章が画面の目視判定で不合格（16-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-25",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "done",
+      "note": "",
+      "verification": "standards-visual-review record（本番・全52件を撮影して原本と照合・pass）",
+      "commit": "c81e7e6ec186",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "standards-visual-review"
+      },
+      "plan": null
     }
   ]
 }

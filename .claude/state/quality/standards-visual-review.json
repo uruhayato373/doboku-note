@@ -136,6 +136,14 @@
       "chapters": 1,
       "pass": 0,
       "fail": 1
+    },
+    {
+      "runId": "20261225T100143Z",
+      "at": "2026-12-25T10:02:58.705Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 1,
+      "fail": 0
     }
   ],
   "chapters": {
@@ -1621,66 +1629,52 @@
       "ticket": null
     },
     "tohoku/reference/16-1": {
-      "outputSha256": "3cd99dc668faf18207bbf8a415d9d535def899e9bbaab63c5dc747c92bbc96a7",
-      "verdict": "fail",
-      "reviewedAt": "2026-12-25T04:38:10.245Z",
-      "runId": "20261225T043502Z",
+      "outputSha256": "6ca8dcedf9d709a8a58e8442a355a2d0d9bbc2b98e00ffaceea45422ef98d328",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-25T10:02:58.704Z",
+      "runId": "20261225T100143Z",
       "urls": [
         "https://doboku-note.com/standards/tohoku/reference/16-1"
       ],
       "findings": [
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "保安施設標準様式図の「様式および標準寸法」行が空欄で、原本 p360〜p368 にある標識・標示板・保安灯・コーン等の姿図と寸法が画面に無い。table-02〜table-11 と page-02 が該当する（⑩⑪の「小型 大型」や⑬の「または」だけが残る）。注の中の矢印記号も抜け、「矢印｢ ｣」「または の文字」になっている（table-08、原本 p365）。",
-          "shot": "table-02.png",
-          "sourcePage": 360
-        },
-        {
-          "severity": "major",
-          "type": "figure",
-          "detail": "第3の表の「記号」列で、原本 p356・p357 にある照明灯・保安灯・歩道柵・バリケード・保安要員・交通誘導員・標識搭載車・簡易信号機の図記号が空欄になっている（page-01 の第3の表。照明灯・保安灯の表は table-01）。標準図の凡例として読めない。",
+          "severity": "minor",
+          "type": "table",
+          "detail": "保安施設の表（table-01.png、table-02.png、table-03.png）は、照明灯・保安灯・歩道柵・バリケード・保安要員・交通誘導員・標識搭載車・簡易信号機の図記号が HTML の表では空欄。直後の原本切り抜き画像（figure-04.png、figure-05.png）で記号は読める。",
           "shot": "table-01.png",
           "sourcePage": 356
         },
         {
-          "severity": "major",
-          "type": "figure",
-          "detail": "原本 p388〜p393 の「保安施設の設置・撤去手順（案）」の配置図がすべて画面に無く、図中の吹き出しや「工事予告掲示板」の文字だけが順序の崩れた段落として並んでいる（page-07、page-08）。どの位置で何をする手順かが読めない。",
-          "shot": "page-07.png",
-          "sourcePage": 388
-        },
-        {
-          "severity": "major",
+          "severity": "minor",
           "type": "text",
-          "detail": "備考の体感マット記号（丸囲みの「体」）が抜け、「は体感マット。」だけになっている。A−1〜A−3、C−1、C−2、E−2、F−3、H−1、H−2 の備考が該当する（page-03〜page-05。原本 p370〜p375、p377〜p380）。",
-          "shot": "page-04.png",
-          "sourcePage": 374
+          "detail": "⑪⑫⑬の注の表（table-16.png、page-03.png）で矢印の記号が抜け、「矢印｢ ｣」「または の文字」になっている。直下の様式図（figure-17.png）では矢印が読める。",
+          "shot": "table-16.png",
+          "sourcePage": 365
         },
         {
           "severity": "minor",
           "type": "text",
-          "detail": "A−2・A−3 の備考付近に「作」「業」の1字ずつの段落や項目途中の「備 考」が混じり、A−4・F−3 の後にも「備 考」が残る。標準図の題名にも「Ａ −３ 型標 準図」のような不自然な空白がある。",
-          "shot": "page-03.png",
-          "sourcePage": 371
-        },
-        {
-          "severity": "minor",
-          "type": "text",
-          "detail": "原本のページ番号（−356−、ー377ー、ー378ー など）が本文や文の途中に出ている。第4(3)の文は「（白 紙）」の段落で分断されている。",
-          "shot": "page-07.png",
-          "sourcePage": 386
-        },
-        {
-          "severity": "minor",
-          "type": "figure",
-          "detail": "標準図 figure-14〜figure-24（原本 p370〜p380）は本文幅では寸法や記号の文字が小さく、拡大しないと読みにくい。11枚とも欠け・向きの誤り・題名との取り違えは見当たらない。",
-          "shot": "figure-14.png",
+          "detail": "備考の本文で丸囲みの「体」の記号が抜けて「は体感マット。」になり、A-2・A-3・F-3 の備考では「作」「業」「備 考」の断片が段落に混じる。図内の備考とキャプションで意味は読める。",
+          "shot": "figure-25.png",
           "sourcePage": 370
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "設置・撤去手順の図の後ろに吹き出しの文字が順不同の段落で重複し、「工事予告掲示板」や凡例の語が連結して出る（page-08.png、page-09.png）。「撤去手順の提案」の見出しは(7)の行末に埋もれている。図とキャプションは原本どおりで内容は読める。",
+          "shot": "figure-39.png",
+          "sourcePage": 389
+        },
+        {
+          "severity": "minor",
+          "type": "table",
+          "detail": "二段見出しの下段「体感マット」「クッションドラム」が本文の 1 行目として出ている。列の対応は原本どおり。",
+          "shot": "table-36.png",
+          "sourcePage": 383
         }
       ],
       "deterministic": [],
-      "ticket": "DN-1543"
+      "ticket": null
     }
   }
 }
