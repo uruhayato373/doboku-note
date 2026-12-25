@@ -56,6 +56,7 @@ import { collectFailedRequests } from "../lib/report-honesty.mjs";
 import { normalizeTargetPath, parseLegacyRedirects } from "../lib/legacy-routes.mjs";
 import { GSC_PROPERTY, SITE_ORIGIN } from "../lib/site-identity.mjs";
 import { showsTargetUrl } from "../lib/gsc-inspect-text.mjs";
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 const REQUESTS = datasetPath("gsc.indexing-requests");
 const HISTORY = datasetPath("gsc.indexing-history");
@@ -63,20 +64,13 @@ const META = "src/config/doc-meta-index.json";
 const REDIRECTS = "public/_redirects";
 
 function parseArgs() {
-  const a = process.argv.slice(2);
-  const o = { commit: false, headed: false, fromSsot: false, urls: null, file: null, group: null, category: null, limit: 10, stopAtLimit: false };
-  for (let i = 0; i < a.length; i++) {
-    if (a[i] === "--commit") o.commit = true;
-    else if (a[i] === "--headed") o.headed = true;
-    else if (a[i] === "--stop-at-limit") o.stopAtLimit = true;
-    else if (a[i] === "--from-ssot") o.fromSsot = true;
-    else if (a[i] === "--urls") o.urls = a[++i];
-    else if (a[i] === "--file") o.file = a[++i];
-    else if (a[i] === "--group") o.group = a[++i];
-    else if (a[i] === "--category") o.category = a[++i];
-    else if (a[i] === "--limit") o.limit = parseInt(a[++i], 10) || 10;
-  }
-  return o;
+  const flag = { type: 'boolean' }, value = { type: 'string' };
+  const o = parseCliArgs(
+    { commit: flag, headed: flag, 'stop-at-limit': flag, 'from-ssot': flag, urls: value, file: value, group: value, category: value, limit: value },
+    process.argv.slice(2),
+    { inline: false },
+  );
+  return { ...o, limit: parseInt(o.limit, 10) || 10 };
 }
 
 function gitCommit() {

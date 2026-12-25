@@ -30,6 +30,7 @@ import { DESCRIPTION_LINT_MAX, DESCRIPTION_MAX, DESCRIPTION_MIN, TITLE_MAX } fro
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 const POSTS_ROOT = join(ROOT, 'content/site');
 const TAGS_ALLOWLIST_PATH = join(ROOT, 'src/config/tags.json');
@@ -47,16 +48,13 @@ const TITLE_SUFFIX = '｜doboku-note';
 // ── 引数パース ─────────────────────────────────────────────────
 
 function parseArgs(argv) {
-  const args = { targets: [], all: false, stdin: false, json: false };
-  for (let i = 2; i < argv.length; i++) {
-    const a = argv[i];
-    if (a === '--all') args.all = true;
-    else if (a === '--stdin') args.stdin = true;
-    else if (a === '--json') args.json = true;
-    else if (a === '--help' || a === '-h') args.help = true;
-    else args.targets.push(a);
-  }
-  return args;
+  const targets = [];
+  const flag = { type: 'boolean' };
+  const args = parseCliArgs({ all: flag, stdin: flag, json: flag, help: { type: 'boolean', alias: '-h' } }, argv.slice(2), {
+    inline: false,
+    onUnknown: (arg) => { targets.push(arg); },
+  });
+  return { ...args, targets };
 }
 
 // ── MDX 列挙 ────────────────────────────────────────────────────

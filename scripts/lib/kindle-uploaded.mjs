@@ -13,6 +13,7 @@
  */
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
+import { strFromU8, unzipSync } from 'fflate'
 
 /** ファイルの sha256。無ければ null。 */
 export function fileSha256(path) {
@@ -43,6 +44,30 @@ export function kindleDrift(book, local) {
     return up === local[part] ? 'ok' : 'drift'
   }
   return { epub: one('epub'), cover: one('cover') }
+}
+
+/** EPUB の書名（OPF の dc:title）。読めなければ null。 */
+export function epubTitle(path) {
+  if (!path || !existsSync(path)) return null
+  try {
+    const files = unzipSync(new Uint8Array(readFileSync(path)), { filter: (f) => f.name.endsWith('.opf') })
+    const opf = Object.values(files)[0]
+    return opf ? strFromU8(opf).match(/<dc:title[^>]*>([^<]*)</)?.[1]?.trim() || null : null
+  } catch {
+    return null
+  }
+}
+
+/**
+ * 純粋: 上げようとしている EPUB が、その本の中身か。違えば理由の文、合っていれば null。
+ * なぜ要るか: 手元の kindle-dist には、同じ id で別の収録範囲（合本の id に単年度版など）をビルドした EPUB が残る。
+ * 本棚の照合は KDP 側の本しか見ないので、このまま差し替えると販売中の本の中身が別の本になる（2026-12-25 に 20 冊で確認）。
+ */
+export function epubTitleIssue(actual, { title }) {
+  const flat = (s) => (s || '').replaceAll('&amp;', '&').normalize('NFKC').replace(/\s/g, '')
+  if (!actual) return 'EPUB の書名を読めない'
+  if (flat(actual).startsWith(flat(title))) return null
+  return `EPUB の書名が台帳と違う\n  EPUB=${actual}\n  台帳=${title}`
 }
 
 /** KDP に上がっている（上げた版を比べる意味がある）状態か。 */

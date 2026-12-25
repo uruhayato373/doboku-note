@@ -39,11 +39,12 @@
 //   node scripts/build/build-civil-exam-textbook-index.mjs --verbose
 //   node scripts/build/build-civil-exam-textbook-index.mjs --dry-run     # 書き出さない
 
-import { readFileSync, readdirSync, statSync, mkdirSync, existsSync } from 'node:fs';
-import { join, resolve, dirname } from 'node:path';
+import { readFileSync, mkdirSync, existsSync } from 'node:fs';
+import { join, resolve, dirname, basename } from 'node:path';
 import matter from 'gray-matter';
 import { writeJsonIfChanged } from '../lib/write-generated.mjs';
 import { isUnpublishedMdx } from '../lib/mdx-published.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const VERBOSE = process.argv.includes('--verbose');
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -55,18 +56,9 @@ const CATEGORY_CONFIGS = [
 ];
 
 function collectMdx(dir) {
-  const out = [];
-  for (const entry of readdirSync(dir)) {
-    const p = join(dir, entry);
-    if (statSync(p).isDirectory()) {
-      const article = join(p, 'article.mdx');
-      try {
-        statSync(article);
-        out.push({ slug: entry, path: article });
-      } catch { /* skip */ }
-    }
-  }
-  return out;
+  // 直下のディレクトリの article.mdx だけ（dir 直下のファイルと孫以下は含めない）
+  return listFiles(dir, { maxDepth: 1, followLinks: true, match: (path, name) => name === 'article.mdx' && dirname(path) !== join(dir) })
+    .map((path) => ({ slug: basename(dirname(path)), path }));
 }
 
 function extractKeywords(text) {

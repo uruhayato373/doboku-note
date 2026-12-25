@@ -44,7 +44,7 @@ import {
 } from '../lib/note-cover-live.mjs';
 import { buildSyncPlan, countPlan, orderForRun, withLiveCovers } from '../lib/note-sync-plan.mjs';
 import { readSyncSignals } from '../lib/note-sync-priority.mjs';
-import { classifyNoteSyncRun } from '../lib/note-sync-results.mjs';
+import { classifyNoteSyncRun, reconcileNoteSync } from '../lib/note-sync-results.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { NOTE_CREATOR } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -191,6 +191,7 @@ async function syncArticles(planned) {
     if (run.status === 2) { // account gate（dobokunote 未ログイン）
       problems.push('note にログインできていない（account gate で停止）');
       notify('note のログインが切れています。同期を止めました');
+      defer([...chunk, ...items.slice(i)], 'logged-out');
       return { updated, failed, deferred, attempted, stopped: true, loggedOut: true };
     }
     const results = classifyNoteSyncRun(chunk, run.out);
@@ -231,7 +232,7 @@ async function syncArticles(planned) {
       return { updated, failed, deferred, attempted, stopped: true };
     }
     console.log(`${TAG} 記事 ${i}/${items.length}（更新 ${updated.length}・失敗 ${failed.length}・翌週へ ${deferred.length}・1 記事 ${(perArticleMs({ articles: tried, elapsedMs: spentMs }) / 60_000).toFixed(1)} 分）`);
-    if (/\[ABORT\] \d+ 本連続で失敗/.test(run.out)) { problems.push('記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）'); return { updated, failed, deferred, attempted, stopped: true }; }
+    if (/\[ABORT\] \d+ 本連続で失敗/.test(run.out)) { defer(items.slice(i), 'consecutive-failures'); problems.push('記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）'); return { updated, failed, deferred, attempted, stopped: true }; }
   }
   return { updated, failed, deferred, attempted, stopped: false };
 }
@@ -348,6 +349,10 @@ if (art.updated.some((x) => x.parts.includes('cover'))) {
 if (mag.updated.length) {
   save(['scripts/storage/drive-vault-sync.mjs', '--group', 'note-magazine-cover-png', '--commit'], 'マガジンカバーを Drive へ保存できなかった（drive-vault-sync）');
 }
+// 選んだ記事が更新・失敗・次回へのどれにも無い、または 2 か所にあるときは、記録を成功に見せない（DN-1357）
+const tally = reconcileNoteSync(articles, art);
+if (tally.missing.length) art.deferred.push(...tally.missing.map((x) => ({ path: x.path, parts: x.parts, reason: 'unaccounted' })));
+if (!tally.ok) problems.push(`同期の件数が合わない（選んだ ${articles.length}・行き先なし ${tally.missing.length}・二重 ${tally.duplicated.length}・対象外 ${tally.unexpected.length}）`);
 appendSyncLog({
   startedAt, finishedAt: new Date().toISOString(),
   plan: { synced: counts.synced, ready: counts.ready, blocked: counts.blocked, blockers: counts.blockers, ...(ONLY ? { only: ONLY } : {}), ...(MAGAZINES_ONLY ? { magazinesOnly: true } : {}) },
@@ -360,7 +365,7 @@ commitAndPush();
 console.log(`${TAG} 更新 記事 ${art.updated.length}/${articles.length}・マガジン ${mag.updated.length}/${magPlan.pending.length}`);
 if (art.deferred.length) {
   const by = Object.entries(art.deferred.reduce((m, d) => ({ ...m, [d.reason]: (m[d.reason] ?? 0) + 1 }), {}));
-  const label = { 'attachment-daily-limit': '添付の日次上限', 'time-budget': '締め切り', 'drive-unavailable': 'Drive が読めない', stopped: '止められた' };
+  const label = { 'attachment-daily-limit': '添付の日次上限', 'time-budget': '締め切り', 'drive-unavailable': 'Drive が読めない', stopped: '止められた', 'logged-out': 'ログイン切れ', 'consecutive-failures': '連続失敗で停止', unaccounted: '行き先なし' };
   console.log(`${TAG} 未反映 ${art.deferred.length} 記事は次回へ回す（${by.map(([r, n]) => `${label[r] ?? r} ${n}`).join('・')}）`);
 }
 if (art.failed.length || mag.failed.length || problems.length) {

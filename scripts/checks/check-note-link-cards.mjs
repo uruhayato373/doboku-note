@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 // 記事 MDX の <NoteLink>（自作 note へのリンクカード）が規約どおりかを検査する。
 // imageSrc は /images/note-links/*.webp で実在し拡張子と実体が WebP で一致すること、廃止済み coverImage の不使用、価格・割引率の記載禁止。exit 1 = 違反あり。
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { REPO_ROOT as ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 
 import { noteLinkHasPrice } from '../lib/site-product-copy.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const POSTS_DIR = SITE_CONTENT_ROOT;
 const OWN_NOTE_ARTICLE = /https?:\/\/(?:www\.)?note\.com\/dobokunote\/n\/[A-Za-z0-9]+[^\s)"'>]*/g;
@@ -13,13 +14,7 @@ const NOTE_LINK_BLOCK = /<NoteLink\b[\s\S]*?\/>/g;
 const SITE_IMAGE = /^\/images\/note-links\/[A-Za-z0-9._/-]+\.webp$/;
 
 function listArticles(dir) {
-  const files = [];
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const path = join(dir, entry.name);
-    if (entry.isDirectory()) files.push(...listArticles(path));
-    else if (entry.name === "article.mdx") files.push(path);
-  }
-  return files;
+  return listFiles(dir, { match: (_path, name) => name === "article.mdx" });
 }
 
 function lineAt(content, index) {

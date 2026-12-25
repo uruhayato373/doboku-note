@@ -165,6 +165,7 @@ const Ga4Sections = z.strictObject({
   source: ga4DimensionReport('source').optional(),
   'sourceMedium-sns': ga4DimensionReport('sourceMedium').optional(),
   'page-adsense': ga4AdsenseReport('page').optional(),
+  'page-adsense-28d': ga4AdsenseReport('page').optional(),
   'adUnit-adsense': ga4AdsenseReport('adUnit').optional(),
   campaign: ga4DimensionReport('campaign').optional(),
   'campaign-note-cta': z.strictObject({
@@ -218,6 +219,30 @@ const Ga4Sections = z.strictObject({
           }),
         )
         .superRefine(uniqueBy('page', 'page')),
+    })
+    .optional(),
+  'body-links': z
+    .strictObject({
+      stamp: reportStamp,
+      meta: z
+        .looseObject({
+          ...dateRange,
+          windowKind: z.enum(['days', 'month', 'explicit']),
+          mode: z.literal('body-links'),
+          japanOnly: z.boolean(),
+          propertyId: GA4_PROPERTY,
+          rowCount: count('API が返した総行数'),
+          truncated: z.boolean().describe('上限で打ち切ったか'),
+        })
+        .superRefine(rangeOrdered),
+      rows: z
+        .array(z.strictObject({
+          page: z.string().describe('リンクを押したページ'),
+          target: z.string().describe('行き先のパス'),
+          placement: z.string().describe('body-text（文中）・body-card（カード）'),
+          eventCount: count('クリック件数'),
+        }))
+        .superRefine(uniqueBy((r) => [r.page, r.target, r.placement].join('\u0000'), 'page×target×placement')),
     })
     .optional(),
   'affiliate-by-page': z
@@ -274,6 +299,7 @@ const Ga4Sections = z.strictObject({
         .superRefine(rangeOrdered),
       rows: z.array(z.looseObject({ eventName: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy('eventName', 'eventName')),
       placementRows: z.array(z.looseObject({ eventName: z.string().min(1), placement: z.string(), eventCount: count('イベント件数') })),
+      peRows: z.array(z.looseObject({ eventName: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy('eventName', 'eventName')).optional().describe('技術士一次の演習ページのイベント（2026-12-25〜）'),
     })
     .superRefine((r, ctx) => {
       if (r.meta.placementStatus !== 'available' && r.placementRows.length > 0) flag(ctx, ['placementRows'], `placementStatus が ${r.meta.placementStatus} なのに配置別の行がある`);

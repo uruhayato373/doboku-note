@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="上り3パーセントから下り2パーセントへ変わる長さ120メートルの凸形縦断曲線。始点から72メートルで勾配がゼロになり、標高53.480メートルの最高点になる" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="13" fill="#1a3a5c">
+<text x="200" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">最高点は勾配がゼロになる位置</text>
+<line x1="50" y1="320" x2="362" y2="320" stroke="#8a8a8a" stroke-width="1"/>
+<line x1="50.0" y1="250.0" x2="150.0" y2="100.0" stroke="#8a8a8a" stroke-dasharray="4 4"/>
+<polyline points="50.0,250.0 60.0,235.4 70.0,221.7 80.0,208.8 90.0,196.7 100.0,185.4 110.0,175.0 120.0,165.4 130.0,156.7 140.0,148.8 150.0,141.7 160.0,135.4 170.0,130.0 180.0,125.4 190.0,121.7 200.0,118.8 210.0,116.7 220.0,115.4 230.0,115.0 240.0,115.4 250.0,116.7 260.0,118.7 270.0,121.7 280.0,125.4 290.0,130.0 300.0,135.4 310.0,141.7 320.0,148.7 330.0,156.7 340.0,165.4 350.0,175.0" fill="none" stroke="#2e6da4" stroke-width="3"/>
+<line x1="50.0" y1="250.0" x2="50.0" y2="320" stroke="#d7d7d7"/><text x="50.0" y="338" text-anchor="middle" fill="#555">0</text>
+<line x1="230.0" y1="115.0" x2="230.0" y2="320" stroke="#d7d7d7"/><text x="230.0" y="338" text-anchor="middle" fill="#555">72</text>
+<line x1="350.0" y1="175.0" x2="350.0" y2="320" stroke="#d7d7d7"/><text x="350.0" y="338" text-anchor="middle" fill="#555">120 m</text>
+<circle cx="50.0" cy="250.0" r="5" fill="#1a3a5c"/><text x="58.0" y="272.0">始点 52.400 m</text>
+<circle cx="230.0" cy="115.0" r="6" fill="#b22234"/><text x="230.0" y="99.0" text-anchor="middle" font-weight="bold" fill="#b22234">最高点 53.480 m</text>
+<circle cx="350.0" cy="175.0" r="5" fill="#1a3a5c"/><text x="350.0" y="197.0" text-anchor="end">終点 53.000 m</text>
+<text x="54" y="80" fill="#3a7d44">始点の勾配 +3.0%</text><text x="346" y="80" text-anchor="end" fill="#b22234">終点の勾配 −2.0%</text>
+<rect x="14" y="358" width="372" height="56" rx="8" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="28" y="382" font-weight="bold">x ＝ 0.030 × 120 ÷ 0.050 ＝ 72 m</text><text x="28" y="403">曲線の中央60 mではなく、緩い下り側に寄る</text>
+<rect x="14" y="426" width="372" height="56" rx="8" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="28" y="450" font-weight="bold">確かめること</text><text x="28" y="471">x が 0 以上 120 m 以下なら曲線内の頂点</text>
+</svg>

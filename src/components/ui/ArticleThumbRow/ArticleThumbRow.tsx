@@ -54,13 +54,14 @@ export default function ArticleThumbRow({ href, title, caption, image, ctaLabel,
   const label = { ...data, ...(image ? { 'data-thumb': image.band ? 'photo' : 'ogp' } : {}), ...(ctaLabel ? { 'data-cta-label': ctaLabel } : {}) };
   if (variant === 'feed') {
     const width = thumbSize === 'wide' ? 'w-[128px] sm:w-[188px] md:w-[204px]' : 'w-[124px] sm:w-[168px]';
+    // 260px 以下（400% 拡大など）は画像を上に積む。横に並べると題名と日付の幅が足りず横にはみ出す
     // sizes は CSS の実幅と同じ境界（sm＝640px・md＝768px ちょうどを含む min-width を大きい順に）
     const sizes = thumbSize === 'wide' ? '(min-width: 768px) 204px, (min-width: 640px) 188px, 128px' : '(min-width: 640px) 168px, 124px';
     const row = (
         <Link href={href} {...label} className={framed
-          ? `focus-ring nav-tile nav-chevron-host group gap-3 p-3 sm:gap-4 sm:p-4 ${chevron ? 'items-center' : 'items-start'}`
-          : 'focus-ring group flex gap-3 py-4 sm:gap-4'}>
-          {image && <div data-thumb-frame="" className={`relative aspect-1200/630 ${width} shrink-0 self-start overflow-hidden ${framed ? 'rounded-[8px]' : 'border border-(--rule-soft)'} bg-(--bg)`}>
+          ? `focus-ring nav-tile nav-chevron-host group gap-3 p-3 max-[260px]:flex-wrap sm:gap-4 sm:p-4 ${chevron ? 'items-center' : 'items-start'}`
+          : 'focus-ring group flex gap-3 py-4 max-[260px]:flex-wrap sm:gap-4'}>
+          {image && <div data-thumb-frame="" className={`relative aspect-1200/630 ${width} shrink-0 max-[260px]:w-full self-start overflow-hidden ${framed ? 'rounded-[8px]' : 'border border-(--rule-soft)'} bg-(--bg)`}>
             <ContentThumbnail src={image.src} fallback={image.fallback} band={band ? image.band : null} eager={eager} sizes={sizes} />
           </div>}
           <div className="flex min-w-0 flex-1 gap-2.5">

@@ -44,3 +44,24 @@ test('書面と電子の共通受付日の開始から締切日の最後の1ミ�
     assert.equal(applicationOpen(now,start,end),expected);
   }
 });
+
+test('測量の締切当日23:59は受付中、翌日0:00に切り替わる（日付は試験カレンダーから）', async () => {
+  const { loadTsModule } = await import('./lib/load-ts.mjs');
+  const dates = await loadTsModule('src/lib/exam-dates.ts');
+  const { exams } = JSON.parse(readFileSync('config/exam-calendar.json', 'utf8'));
+  // 受付の案内は測量士の日付を使う。測量士補と違う日付になったら案内を分ける必要がある
+  for (const key of ['applicationOpen', 'applicationDeadline', 'exam']) {
+    assert.equal(exams['assistant-surveyor'].events[key].date, exams.surveyor.events[key].date, key);
+  }
+  const start = dates.examDayStartUtcMs('surveyor', 'applicationOpen');
+  const end = dates.examDayEndUtcMs('surveyor', 'applicationDeadline');
+  const lastDay = Date.parse('2027-01-14T23:59:00+09:00');
+  const nextDay = Date.parse('2027-01-15T00:00:00+09:00');
+  assert.equal(applicationOpen(lastDay, start, end), true);
+  assert.equal(applicationOpen(nextDay - 1, start, end), true);
+  assert.equal(applicationOpen(nextDay, start, end), false);
+  // 締切を過ぎても試験日の表示（本試験前の案内）は残る
+  for (const now of [lastDay, nextDay]) {
+    assert.equal(dates.beforeExamCatch('surveyor', 'exam', '復習。', now), '5/16の本試験前に、復習。');
+  }
+});

@@ -42,10 +42,10 @@ export default function NoteImageCta({ href, image, trackLabel, placement, compa
   return <>
     {scopeNotice && <p className="not-prose mb-2 text-sm leading-relaxed text-(--ink-body)">{scopeNotice}</p>}
     <NoteCtaLink href={href} trackLabel={trackLabel} placement={placement}
-      className={`note-image-cta ${compact ? 'flex items-start bg-(--paper)' : 'block'} overflow-hidden ${className}`}>
+      className={`note-image-cta ${compact ? 'flex flex-wrap items-start bg-(--paper)' : 'block'} overflow-hidden ${className}`}>
     <Image src={image.src} alt={showDescription && image.caption ? '' : image.alt} width={image.width} height={image.height}
       unoptimized className={compact ? 'block h-auto w-28 shrink-0 sm:w-44' : 'block h-auto w-full'} />
-    {(compact || showDescription) && image.caption && <span className="block min-w-0 bg-(--paper) px-4 py-3 text-(--ink)">
+    {(compact || showDescription) && image.caption && <span className="block min-w-0 flex-[1_1_8rem] bg-(--paper) px-4 py-3 text-(--ink)">
       <span className="block text-sm font-bold leading-relaxed">{image.caption.title}</span>
       {showDescription && <span className="mt-2 block text-sm leading-relaxed text-(--ink-body)">{image.caption.description}</span>}
       {actionLabel && <span className="mt-2 block text-px-13 font-bold text-(--accent)">{actionLabel}</span>}

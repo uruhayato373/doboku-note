@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg"
+     style="max-width:400px;width:100%"
+     role="img"
+     aria-label="斜距離を水平距離、基準面上の距離、平面直角座標系の平面距離へ順に直し、戻すときは逆の演算をする流れ図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif; }
+      .t-title { font-size: 15px; font-weight: bold; fill: #222; }
+      .t-text  { font-size: 14px; font-weight: bold; fill: #1a3a5c; }
+      .t-label { font-size: 13px; fill: #555; }
+      .box-brand    { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .box-positive { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .flow { stroke: #2e6da4; stroke-width: 2; }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#2e6da4"/>
+    </marker>
+  </defs>
+  <text class="t-title" x="200" y="28" text-anchor="middle">距離の補正は順番に掛け、戻すときは割る</text>
+
+  <rect class="box-brand" x="60" y="48" width="280" height="56" rx="8"/>
+  <text class="t-text" x="200" y="73" text-anchor="middle">斜距離 D</text>
+  <text class="t-label" x="200" y="93" text-anchor="middle">TSで測った値</text>
+
+  <line class="flow" x1="200" y1="106" x2="200" y2="160" marker-end="url(#arrow)"/>
+  <text class="t-label" x="214" y="138">× cos α</text>
+
+  <rect class="box-brand" x="60" y="162" width="280" height="56" rx="8"/>
+  <text class="t-text" x="200" y="187" text-anchor="middle">水平距離 S</text>
+  <text class="t-label" x="200" y="207" text-anchor="middle">観測した高さでの距離</text>
+
+  <line class="flow" x1="200" y1="220" x2="200" y2="274" marker-end="url(#arrow)"/>
+  <text class="t-label" x="214" y="252">× R ／ (R＋H＋N)</text>
+
+  <rect class="box-brand" x="60" y="276" width="280" height="56" rx="8"/>
+  <text class="t-text" x="200" y="301" text-anchor="middle">基準面上の距離 S₀</text>
+  <text class="t-label" x="200" y="321" text-anchor="middle">楕円体面に投影した値</text>
+
+  <line class="flow" x1="200" y1="334" x2="200" y2="388" marker-end="url(#arrow)"/>
+  <text class="t-label" x="214" y="366">× 縮尺係数 m</text>
+
+  <rect class="box-positive" x="60" y="390" width="280" height="56" rx="8"/>
+  <text class="t-text" x="200" y="415" text-anchor="middle">平面距離 s</text>
+  <text class="t-label" x="200" y="435" text-anchor="middle">座標差から出る距離と照合</text>
+
+  <text class="t-label" x="200" y="476" text-anchor="middle">平面距離から地上へ戻すときは、下から順に割る</text>
+</svg>

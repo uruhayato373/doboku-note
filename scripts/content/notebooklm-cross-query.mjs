@@ -32,6 +32,7 @@ import { spawnSync } from 'node:child_process';
 import { existsSync, writeSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 // ~/bin/notebooklm.bat（または notebooklm bash）ラッパー経由を優先。
 // 理由: bat 内で activate.bat を呼んで venv の PATH・VIRTUAL_ENV を整え、corporate proxy（HTTPS_PROXY）
@@ -52,22 +53,20 @@ const NOTEBOOKLM_BIN = (() => {
 })();
 
 function parseArgs(argv) {
-  const args = { notebooks: null, question: null, json: false };
   const positional = [];
-  for (let i = 2; i < argv.length; i++) {
-    const a = argv[i];
-    if (a === '--notebooks') args.notebooks = argv[++i];
-    else if (a === '--json') args.json = true;
-    else if (a === '-h' || a === '--help') {
-      console.log('Usage: notebooklm-cross-query.mjs --notebooks "A,B,..." "QUESTION" [--json]');
-      process.exit(0);
-    } else if (a.startsWith('--')) {
-      console.error(`Unknown option: ${a}`);
-      process.exit(1);
-    } else {
+  const args = parseCliArgs({ notebooks: { type: 'string' }, json: { type: 'boolean' } }, argv.slice(2), {
+    inline: false,
+    onUnknown: (a) => {
+      if (a === '-h' || a === '--help') {
+        console.log('Usage: notebooklm-cross-query.mjs --notebooks "A,B,..." "QUESTION" [--json]');
+        process.exit(0);
+      } else if (a.startsWith('--')) {
+        console.error(`Unknown option: ${a}`);
+        process.exit(1);
+      }
       positional.push(a);
-    }
-  }
+    },
+  });
   if (!args.notebooks) {
     console.error('Error: --notebooks "A,B,..." is required');
     process.exit(1);
@@ -76,8 +75,7 @@ function parseArgs(argv) {
     console.error('Error: exactly one QUESTION positional argument required');
     process.exit(1);
   }
-  args.question = positional[0];
-  return args;
+  return { ...args, question: positional[0] };
 }
 
 function runNotebooklm(args, opts = {}) {

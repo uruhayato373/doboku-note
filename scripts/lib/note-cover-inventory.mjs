@@ -4,7 +4,7 @@
 // generate-note-character-covers（独立出力先への一括生成）/ check-note-cover-fit（pre-commit ゲート）が
 // 同じ関数で対象と入力を組み立てる。ポーズは全件に割り当ててから絞り込むので、どの入口から
 // 1 件だけ再生成しても一括生成と同じポーズになる（note-cover-character-v5.md「ポーズの使い分け」）。
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -14,10 +14,11 @@ import { loadRegistry } from './qualification-registry.mjs';
 import { readDataset } from './dataset-io.mjs';
 import { readJson } from './json-io.mjs';
 import { DESIGN_TOKENS_REL } from './repository-paths.mjs';
+import { listFiles } from './fs-walk.mjs';
+import { toPosix } from './posix-path.mjs';
 
 export const hashBytes = (value) => createHash('sha256').update(value).digest('hex');
 export const ARTICLE_FILE_RE = /^article(?:-[^/]+)?\.md$/;
-const toPosix = (p) => p.replaceAll('\\', '/');
 
 /** 生成に要る設定を読む。config（補完定義）だけは生成器側の checkout から読めるよう root を分ける。 */
 export function loadCoverSources(sourceRoot, configRoot = sourceRoot) {
@@ -33,13 +34,7 @@ export function loadCoverSources(sourceRoot, configRoot = sourceRoot) {
 /** content/note 配下の article*.md を絶対パスの昇順で返す（img/ とシンボリックリンクは辿らない）。 */
 export function collectArticleFiles(sourceRoot) {
   const files = [];
-  const walk = (dir) => {
-    for (const entry of readdirSync(dir, { withFileTypes: true })) {
-      const path = join(dir, entry.name);
-      if (entry.isDirectory() && entry.name !== 'img' && !entry.isSymbolicLink()) walk(path);
-      else if (entry.isFile() && ARTICLE_FILE_RE.test(entry.name)) files.push(path);
-    }
-  };
+  const walk = (dir) => files.push(...listFiles(dir, { skipDir: (_path, name) => name === 'img', match: (_path, name) => ARTICLE_FILE_RE.test(name) }));
   walk(join(sourceRoot, 'content/note'));
   return files.sort();
 }

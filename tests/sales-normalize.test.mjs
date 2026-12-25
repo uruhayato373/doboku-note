@@ -244,6 +244,59 @@ test('resolveSaleEntry: 想定工事バンクの初売れを unknown にしな�
   assert.equal(miss.productId, 'article:unknown-20261021-0');
 });
 
+test('実データ: 総監の立場別論文の単品は、題名がマガジンの名前を含んでも単品の id になる', async () => {
+  const { bankArticleIndex, normalizeTitle, personaEssayProductId } = await import('../scripts/lib/note-bank-articles.mjs');
+  assert.equal(personaEssayProductId('essay-core-pack', 'content/note/技術士総監/magazines/総監模範論文-ゼネコン/R07/article.md'), null);
+  const catalog = catalogMagazines(readFileSync(join(ROOT, 'src/lib/note-magazines.ts'), 'utf8'));
+  const index = bankArticleIndex();
+  const essays = [...index].filter(([, id]) => id.startsWith('article:essay-'));
+  assert.ok(essays.length >= 180, `立場別論文が ${essays.length} 本しか索引に無い`);
+  for (const [title, id] of essays) {
+    assert.deepEqual(resolveSaleEntry({ title: `記事購入・${title}`, date: '2026-12-25' }, catalog, 0, index), { type: 'article', productId: id, resolved: true });
+  }
+  // 売上台帳に記録済みの単品と同じ id になる（命名が割れない）
+  const { sales } = JSON.parse(readFileSync(datasetPath('note.sales'), 'utf8'));
+  const sold = sales.filter((s) => index.get(normalizeTitle(s.title))?.startsWith('article:essay-'));
+  assert.ok(sold.length > 0, '台帳と照合できた単品が 0 件');
+  for (const s of sold) assert.equal(index.get(normalizeTitle(s.title)), s.productId, s.title);
+});
+
+test('同名異商品・価格変更・改題のあとも、記録済みの売上と同じ商品に当てる', () => {
+  const sales = [
+    { title: '合格パック', productId: 'pack-a', type: 'magazine', price: 4980 },
+    { title: '合格パック', productId: 'pack-a', type: 'magazine', price: 9800 },
+    { title: '論文集', productId: 'article:essay-x', type: 'article', price: 980 },
+    { title: '論文集', productId: 'essay-x-magazine', type: 'magazine', price: 2480 },
+  ];
+  assert.equal(resolveKnownSaleEntry('合格パック', sales).productId, 'pack-a', '価格が変わっても題名が同じなら同じ商品');
+  assert.equal(resolveKnownSaleEntry('論文集', sales), null, '同じ題名の単品とマガジンは推測しない');
+  assert.equal(resolveSaleEntry({ title: '論文集', date: '2026-12-25' }, [], 0).resolved, false, '決められない行は未帰属として残す');
+});
+
+test('実データ: 売上台帳の全行を引き直しても、商品・件数・金額が変わらない', async () => {
+  const { bankArticleIndex } = await import('../scripts/lib/note-bank-articles.mjs');
+  const catalog = catalogMagazines(readFileSync(join(ROOT, 'src/lib/note-magazines.ts'), 'utf8'));
+  const index = bankArticleIndex();
+  const { sales } = JSON.parse(readFileSync(datasetPath('note.sales'), 'utf8'));
+  assert.ok(sales.length >= 400, `台帳が ${sales.length} 行しか無い`);
+  const total = (rows) => {
+    const by = new Map();
+    for (const r of rows) {
+      const id = canonicalizeProductId(r.productId);
+      const v = by.get(id) ?? { count: 0, yen: 0 };
+      by.set(id, { count: v.count + 1, yen: v.yen + r.price });
+    }
+    return Object.fromEntries([...by].sort());
+  };
+  const again = sales.map((s) => ({ ...s, productId: (resolveKnownSaleEntry(s.title, sales) ?? resolveSaleEntry(s, catalog, 0, index)).productId }));
+  assert.deepEqual(total(again), total(sales));
+  // 記録が無い題名として引いたとき、別の商品に化けない（未帰属になるのは許す）
+  for (const s of sales) {
+    const first = resolveSaleEntry(s, catalog, 0, index);
+    if (first.resolved) assert.equal(first.productId, canonicalizeProductId(s.productId), s.title);
+  }
+});
+
 test('emptyDetailVerdict: 販売の無い月（明細 0 行・総額 ¥0）は正常、総額が読めない・¥0 でないのに 0 行は止める（DN-1355）', async () => {
   const { emptyDetailVerdict } = await import('../scripts/lib/sales-normalize.mjs');
   assert.equal(emptyDetailVerdict(0, 0), 'empty-month');

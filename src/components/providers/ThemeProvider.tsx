@@ -22,7 +22,8 @@ function getSystemTheme(): ResolvedTheme {
 
 function getInitialTheme(): Theme {
   if (typeof window === 'undefined') return 'system';
-  const stored = localStorage.getItem(STORAGE_KEY);
+  let stored: string | null = null;
+  try { stored = localStorage.getItem(STORAGE_KEY); } catch { /* 保存を拒否するブラウザでは端末の設定に従う（投げるとサイト全体が開けない） */ }
   return stored === 'light' || stored === 'dark' ? stored : 'system';
 }
 
@@ -67,11 +68,10 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     setThemeState(newTheme);
     setResolvedTheme(resolved);
     applyResolved(resolved);
-    if (newTheme === 'system') {
-      localStorage.removeItem(STORAGE_KEY);
-    } else {
-      localStorage.setItem(STORAGE_KEY, newTheme);
-    }
+    try {
+      if (newTheme === 'system') localStorage.removeItem(STORAGE_KEY);
+      else localStorage.setItem(STORAGE_KEY, newTheme);
+    } catch { /* 保存できなくても、この画面の切り替えは効く */ }
   };
 
   return (

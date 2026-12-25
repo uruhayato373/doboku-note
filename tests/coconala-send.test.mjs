@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { attachmentShown, countFingerprint, messageFingerprint } from '../scripts/lib/coconala-send.mjs';
-import { diffServiceFields } from '../scripts/lib/coconala-form.mjs';
+import { diffServiceFields } from '../scripts/lib/coconala-read-back.mjs';
 
 test('本文の指紋は空白を除いた先頭30字で、画面の出現数を数える（二重送信の防止）', () => {
   const fp = messageFingerprint('gucchis1989様\n\n2本目のご依頼をありがとうございます。明日の本番に間に合うよう');

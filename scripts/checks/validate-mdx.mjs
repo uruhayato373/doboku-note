@@ -11,9 +11,9 @@
  *   node scripts/checks/validate-mdx.mjs path/to/file.mdx  # 単一ファイル
  */
 
-import { readdirSync, readFileSync, statSync, existsSync } from "fs";
+import { readFileSync, existsSync } from "fs";
 import { availableParallelism } from "os";
-import { join, relative } from "path";
+import { relative } from "path";
 import { isMainThread, parentPort, Worker, workerData } from "worker_threads";
 import matter from "gray-matter";
 import { compileMDX } from "next-mdx-remote/rsc";
@@ -22,6 +22,7 @@ import remarkGfm from "remark-gfm";
 import rehypeKatex from "rehype-katex";
 import { checkLineEndings as detectLineEndingIssue } from "../lib/line-endings.mjs";
 import { REPO_ROOT, SITE_CONTENT_ROOT } from "../lib/repository-paths.mjs";
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const CONTENT_DIR = SITE_CONTENT_ROOT;
 const MAX_WORKERS = 4;
@@ -29,18 +30,8 @@ const MIN_FILES_PER_WORKER = 50;
 
 // ── File scanner (from generate-search-index.mjs) ──
 
-function scanMdxFiles(dir, files = []) {
-  if (!existsSync(dir)) return files;
-  for (const entry of readdirSync(dir)) {
-    const fullPath = join(dir, entry);
-    const stat = statSync(fullPath);
-    if (stat.isDirectory()) {
-      scanMdxFiles(fullPath, files);
-    } else if (entry.endsWith(".mdx")) {
-      files.push(fullPath);
-    }
-  }
-  return files;
+function scanMdxFiles(dir) {
+  return listFiles(dir, { ext: ".mdx", allowMissing: true, followLinks: true });
 }
 
 // ── Line ending check ──

@@ -1,8 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import Link from 'next/link';
-import { PanelCard } from '@/components/admin';
-import { Badge } from '@/components/ui/badge';
+import { PanelCard, StatusBadge, type Tone } from '@/components/admin';
 import { findRepoRoot } from '@/lib/repo-root';
 import { buildReport, reviewPeriod } from '../../../../scripts/lib/business-direction.mjs';
 import { buildGate } from '../../../../scripts/lib/backlog-gate.mjs';
@@ -13,11 +12,11 @@ import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 type StepState = 'done' | 'waiting' | 'todo' | 'human';
 type Step = { key: string; group: string; label: string; state: StepState; detail: string; command?: string };
 
-const STATE: Record<StepState, { label: string; variant: 'success' | 'outline' | 'warning' | 'destructive' }> = {
-  done: { label: '済', variant: 'success' },
-  waiting: { label: '待ち', variant: 'outline' },
-  todo: { label: 'やる', variant: 'warning' },
-  human: { label: '人が判断', variant: 'destructive' },
+const STATE: Record<StepState, { label: string; tone: Tone }> = {
+  done: { label: '済', tone: 'good' },
+  waiting: { label: '待ち', tone: 'neutral' },
+  todo: { label: 'やる', tone: 'warn' },
+  human: { label: '人が判断', tone: 'bad' },
 };
 
 const readJson = (root: string, rel: string) => {
@@ -77,7 +76,7 @@ export function MonthlyReviewPlan() {
                 return (
                   <li key={s.key} className="grid grid-cols-[1.5rem_4.5rem_1fr] items-start gap-2">
                     <span className="text-sm text-muted-foreground tabular-nums">{n}</span>
-                    <Badge variant={STATE[s.state].variant}>{STATE[s.state].label}</Badge>
+                    <StatusBadge tone={STATE[s.state].tone}>{STATE[s.state].label}</StatusBadge>
                     <div className="flex flex-col gap-0.5">
                       <span className={`text-sm ${s.state === 'done' ? 'text-muted-foreground' : 'font-semibold'}`}>{s.label}</span>
                       <span className="text-xs text-muted-foreground">{s.detail}</span>

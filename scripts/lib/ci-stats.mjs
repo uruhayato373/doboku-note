@@ -67,6 +67,26 @@ export function gateTimeline(runs, { workflowName, branch = 'develop' }) {
   };
 }
 
+/**
+ * 失敗・取消・再試行を分けた合計。失敗率の分母は結論の出た実行（成功＋失敗）で、取消・見送りは入れない。
+ * 再試行（attempt が 2 以上）は最後の結論だけが残るので、「やり直して通った」回数を別に出す（失敗率だけ見ると消える）。
+ */
+export function outcomeTotals(runs) {
+  const t = { success: 0, failure: 0, cancelled: 0, skipped: 0, running: 0, other: 0, retried: 0, passedOnRetry: 0 };
+  for (const run of runs) {
+    if (run.status !== 'completed') { t.running += 1; continue; }
+    if (['success', 'cancelled', 'skipped'].includes(run.conclusion)) t[run.conclusion] += 1;
+    else if (['failure', 'timed_out', 'startup_failure'].includes(run.conclusion)) t.failure += 1;
+    else t.other += 1;
+    if (run.attempt > 1) {
+      t.retried += 1;
+      if (run.conclusion === 'success') t.passedOnRetry += 1;
+    }
+  }
+  const decided = t.success + t.failure;
+  return { ...t, failureRate: decided ? t.failure / decided : null };
+}
+
 /** `gh run view --log-failed` の出力から、quality-audit が落とした検査の id を抜く（色コードは落としてから読む）。 */
 export function failedCheckIds(log) {
   // eslint-disable-next-line no-control-regex
@@ -76,4 +96,10 @@ export function failedCheckIds(log) {
     for (const id of m[1].split(',')) if (id.trim()) ids.add(id.trim());
   }
   return [...ids];
+}
+
+/** `gh run view --json jobs` の jobs から、落ちた job と手順の名前（検査の前の準備・build で落ちた実行の原因）。 */
+export function failedSteps(jobs) {
+  return (jobs ?? []).filter((j) => j.conclusion === 'failure')
+    .flatMap((j) => (j.steps ?? []).filter((s) => s.conclusion === 'failure').map((s) => `${j.name}: ${s.name}`));
 }

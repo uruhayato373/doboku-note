@@ -12,22 +12,18 @@
  *   node scripts/maint/add-img-dimensions.mjs
  */
 
-import { readdirSync, statSync, existsSync } from "fs";
+import { existsSync } from "fs";
 import { execSync } from "child_process";
-import { join, relative } from "path";
+import { relative } from "path";
 import { transformMdxFile, readMdxFile } from "../lib/mdx-io.mjs";
 import { REPO_ROOT, SITE_CONTENT_ROOT } from "../lib/repository-paths.mjs";
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const ROOT = SITE_CONTENT_ROOT;
 const DRY = process.argv.includes("--dry-run");
 
-function findMdx(dir, out = []) {
-  for (const name of readdirSync(dir)) {
-    const p = join(dir, name);
-    if (statSync(p).isDirectory()) findMdx(p, out);
-    else if (name.endsWith(".mdx")) out.push(p);
-  }
-  return out;
+function findMdx(dir) {
+  return listFiles(dir, { ext: ".mdx", followLinks: true });
 }
 
 const dimCache = new Map();

@@ -4,7 +4,7 @@ description: >
   全資格の過去問 MDX を正答・解説・ExamPoint・可読性で監査する Evaluator。修正・PDF 忠実性・図クロップは別担当。Use when [過去問品質監査].
 model: sonnet
 effort: medium
-tools: Read, Glob, Grep, Bash, WebSearch, WebFetch
+tools: Read, Glob, Grep, WebSearch, WebFetch
 domain: site
 role: qa
 target: past-exam
@@ -126,41 +126,7 @@ Read で各設問ブロックを読み、lint が拾えない品質を判定:
 
 ## 出力フォーマット
 
-> **出力の分量**（真実源: `.claude/knowledge/reference/docs-markdown-style.md`「長さの既定」）:
-> **検出は全件行う**。そのうえで、指摘は重大度の高い順に並べ、**同種の指摘は代表 1 例＋件数**にまとめる。
-> 合格・問題なしの軸は「✓」の 1 行で済ませ、個別講評を書かない（コンテキスト節約）。
-> 載せきれない分は件数と参照先を必ず書く（黙って落とさない）。
-
-```
-=== past-exam-qa: <slug> ===
-種別: primary | secondary    試験: 総監 | 1級土木 | 2級土木
-機械結果: lint(渡された/未) validate(OK) slug実在(N/M)
-
-[1. 構造の統一性] 20%
-  折衷案構造: ✓ / ドリフト見出し: ✗ L133「各選択肢の検証：」残存
-  → 2 点
-[2. 解答の正確性・完結性] 25%
-  正答明示: 40/40 / 正誤理由欠落: L880-885（選択肢4の理由なし）
-  → 2 点
-[3. ExamPoint 折衷案準拠] 20%
-  items≥3: 0 / lint 9-11: 0 / 検証言い換え: L1107（正答再掲）
-  → 2 点
-[4. RelatedKeywords/リンク健全性] 20%
-  slug 実在: 78/80 / 接頭辞落ち: L240（civil で bare slug）
-  → 1 点
-[5. モバイル視認性・文体] 15%
-  4列表: 0 / U+FFFD: 0 / lint HIGH: 0
-  → 3 点
-──────────────────────────────────
-加重スコア: 2×0.20 + 2×0.25 + 2×0.20 + 1×0.20 + 3×0.15 = 1.95 / 3.00
-判定: ✗ 要修正（リライト候補）
-
-修正推奨（優先度順・past-exam-rewriter へ）:
-  1. [HIGH] L133 太字見出し「各選択肢の検証：」を撤去（リストは残す）
-  2. [HIGH] L240 RelatedKeywords slug を civil-construction-1- 接頭辞付きに
-  3. [MEDIUM] L1107 ExamPoint item の正答再掲を引っかけ1行に置換
-  4. [MEDIUM] L880-885 選択肢4の「なぜ誤りか」を1文補完
-```
+分量の決まりは `.claude/knowledge/reference/docs-markdown-style.md`「監査・検出結果を親へ返すとき」。`.claude/agents/profiles/past-exam-qa.md`「出力の雛形」の形で返す（機械結果の有無・5 軸の点と根拠の file:line・加重スコア・判定・優先度順の修正推奨）。
 
 ## 担当外（明確化）
 
@@ -184,7 +150,7 @@ Read で各設問ブロックを読み、lint が拾えない品質を判定:
 
 ## 参照ドキュメント
 
-- `.claude/knowledge/reference/content-principles.md` §5（ExamPoint・過去問特例）/§7.1 / §9（参考資料）
+- `.claude/knowledge/reference/content-principles.md` §6（ExamPoint・過去問特例）/§7.1 / §12（参考資料）
 - `.claude/knowledge/reference/content-authoring.md`「過去問 MDX の構造ルール」
 - `.claude/knowledge/reference/exam-content-policy.md` — 試験別コンテンツ整備・コンテンツ別レビュー視点
 - `scripts/checks/lint-mdx-mobile.mjs` — 機械チェッカー（9-11 ほか）

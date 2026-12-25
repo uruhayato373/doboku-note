@@ -7,13 +7,33 @@ import { splitArticles } from './standards-article-compare.mjs';
 /** 番号の移動とみなす本文の最短の長さ（正規化後）。短い定型文（「～の規定による」など）は別の条とも一致するため */
 const MIN_MOVE_CHARS = 40;
 
+/** 分割とみなす文の最短の長さと、旧条の文のうち新しい条に見つかる割合 */
+const MIN_SENTENCE_CHARS = 20;
+const SPLIT_COVERAGE = 0.8;
+
 const contentOf = (article) => `${article.signature.text}\n${article.signature.cells.join('|')}`;
 const titleOf = (article) => article.heading.normalize('NFKC').replace(/^\D*\d+-\d+-\d+-\d+\s*/u, '').replace(/\s/gu, '');
+
+const sentencesOf = (article) => article.signature.text.split(/[。\n]/u).filter((x) => x.length >= MIN_SENTENCE_CHARS);
+
+/**
+ * 旧条の文が 2 本以上の条に分かれて残っていれば、その番号を返す（1 本の条で足りるなら分割ではない）。
+ * 旧版の時点で別の条にもあった文は数えない（「設計図書によらなければならない」などの定型文を分割先と取り違えるため）。
+ */
+function splitTargets(number, article, before, after) {
+  const others = [...before].filter(([other]) => other !== number).map(([, other]) => other.signature.text);
+  const sentences = sentencesOf(article).filter((x) => !others.some((text) => text.includes(x)));
+  if (sentences.length < 2) return [];
+  const hits = [...after].map(([number, next]) => ({ number, found: sentences.filter((x) => next.signature.text.includes(x)) })).filter((x) => x.found.length);
+  if (hits.length < 2 || hits.some((x) => x.found.length === sentences.length)) return [];
+  const covered = new Set(hits.flatMap((x) => x.found));
+  return covered.size / sentences.length >= SPLIT_COVERAGE ? hits.map((x) => x.number) : [];
+}
 
 /**
  * @param {Map<string, string|null>} oldChapters 章 ID → Markdown（読めなかった章は null）
  * @param {Map<string, string|null>} newChapters
- * @returns {{ articles: Map<string, { state: 'same'|'changed'|'moved'|'removed'|'added', to?: string, title: string }>, compared: number, failedChapters: string[] }}
+ * @returns {{ articles: Map<string, { state: 'same'|'changed'|'moved'|'split'|'unidentified'|'removed'|'added', to?: string|string[], title: string }>, compared: number, failedChapters: string[] }}
  */
 export function diffEditions(oldChapters, newChapters) {
   const failedChapters = [...new Set([...oldChapters, ...newChapters].filter(([, markdown]) => markdown === null).map(([id]) => id))];
@@ -37,10 +57,17 @@ export function diffEditions(oldChapters, newChapters) {
   for (const [number, article] of before) {
     const title = article.heading;
     const candidates = (byContent.get(contentOf(article)) ?? []).filter((to) => to !== number);
+    let to;
     if (isSame(number)) articles.set(number, { state: 'same', title });
     else if (candidates.length === 1) {
       articles.set(number, { state: 'moved', to: candidates[0], title });
       movedTo.add(candidates[0]);
+    } else if (candidates.length > 1) {
+      // 同じ本文の条が複数あり、どれが移動先か決められない。推測で 1 本に絞らない
+      articles.set(number, { state: 'unidentified', to: candidates, title });
+    } else if ((to = splitTargets(number, article, before, after)).length) {
+      articles.set(number, { state: 'split', to, title });
+      for (const target of to) movedTo.add(target);
     } else articles.set(number, { state: after.has(number) ? 'changed' : 'removed', title });
   }
   for (const [number, article] of after) {
@@ -73,6 +100,8 @@ export function standardReferences(mdx, document) {
 const REASON = {
   changed: () => '条の本文か題名が変わった',
   moved: (entry) => `条番号が ${entry.to} へ移った可能性`,
+  split: (entry) => `条が ${entry.to.join('・')} に分かれた可能性`,
+  unidentified: (entry) => `同じ本文の条が ${entry.to.join('・')} にあり、移動先を決められない（未同定）`,
   removed: () => '条が無くなった（削除か、内容を変えて移動）',
 };
 

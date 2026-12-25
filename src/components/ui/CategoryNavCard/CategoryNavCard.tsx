@@ -31,7 +31,7 @@ interface CategoryNavCardProps {
 
 /* ─── 共通: セルリンク ─── */
 function CellLink({ slug, label, currentSlug }: { slug: string | undefined; label: string; currentSlug: string }) {
-  if (!slug) return <span className="text-(--ink-muted) opacity-50">—</span>;
+  if (!slug) return <span className="text-(--ink-muted)">—</span>;
   if (slug === currentSlug) return <span className="font-bold text-(--ink)">{label}</span>;
   return (
     <Link href={getPublicDocPath(slug)} className="text-brand hover:text-brand-deep hover:underline">

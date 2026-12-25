@@ -170,7 +170,7 @@ export default async function NoteSyncPage({ searchParams }: { searchParams: Pro
       ) : (
         <>
           <StatusPanels plan={plan} runs={runs} />
-          <TabsList aria-label="反映の状態">
+          <TabsList aria-label="反映の状態" className="max-w-full justify-start overflow-x-auto">
             {TABS.map((t) => (
               <TabsTrigger key={t.id} href={`/content/note-sync?tab=${t.id}`} active={t.id === tab}>
                 {t.label}

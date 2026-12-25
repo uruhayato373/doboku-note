@@ -69,7 +69,7 @@ for (const file of args) {
   // hashtags.txt は「存在」だけでなく「タグ数」も検査する。10 個等の過少生成
   // （generator 未実行・手書き最小）が gate を素通りして本番へ到達していた
   // （2026-07-05、civil 二次学科13本が10個・LP がライブ3個で発覚）。
-  // 標準は note 上限 99 近くの ~90 個（/note-hashtags）。下限 MIN 未満は未完扱い。
+  // 標準は note の上限 30 個まで（/note-hashtags）。下限 MIN 未満は未完扱い。
   else if (hasTags) {
     const nTags = (readFileSync(tagsPath, "utf-8").match(/#/g) || []).length;
     if (nTags < MIN_TAGS) miss.push(`hashtags.txt(タグ ${nTags}<${MIN_TAGS}・note の上限 30)`);
@@ -84,6 +84,6 @@ if (reports.length === 0) {
   console.log("3-point set : NG（公開状態の記事にアセット欠落）");
   reports.forEach(({ file, miss }) => console.log(`  欠落 ${file}: ${miss.join(" / ")}`));
   console.log(`\nTotal: ${reports.length} 記事でアセット欠落/過少`);
-  console.log("生成: タグ= /note-hashtags <slug>（~90個生成）");
+  console.log("生成: タグ= /note-hashtags <slug>（20〜30個生成）");
   process.exit(1);
 }

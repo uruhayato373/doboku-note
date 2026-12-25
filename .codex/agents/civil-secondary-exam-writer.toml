@@ -12,66 +12,18 @@ developer_instructions = """
 
 `content/site/civil-construction-1/secondary-{r03,r04,r05,r06,r07}/article.mdx` の 5 本は、問題文だけが並んでおり、解答・解説が**完全に空白**。AdSense ガイドラインの「価値の低いコンテンツ」「無断複製コンテンツ」判定の典型。
 
-実例（secondary-r05/article.mdx 末尾）:
+対象ページは問題文と表があるだけで解答・解説が無い。`## 問題 N` ごとに `<details>`（`<summary>解答・ポイント</summary>`）を置き、中を `### ポイント` → `### 解答例` → `<ExamPoint>` の順にする。
 
-```mdx
-## 問題 11
-下図のようなプレキャストボックスカルバートを施工する場合の...
+## 参照文書を読むとき
 
-<ArticleImage src="/posts/.../i-11-box-culvert-section.webp" alt="..." />
+参照先は `.claude/agents/profiles/civil-secondary-exam-writer.md`。
 
-| 施工手順番号 | 工種名 | 施工上の留意事項 |
-|---|---|---|
-| (1) | 準備工 → (バックホウ) → 砕石基礎工 | 地下水位に留意しドライワークとする |
-...
-
----
-
-**関連コンテンツ**
-- [コンクリート・基礎知識](/docs/...)
-```
-
-問題文と表があるだけで、解答・ポイント・解説がゼロ。
-
-### 補完すべき形式（secondary-concrete-past-problems スタイル踏襲）
-
-```mdx
-## 問題 11
-[問題文・図・表]
-
-<details>
-<summary>解答・ポイント</summary>
-
-### ポイント
-
-プレキャストボックスカルバート施工の標準手順は **(1) 基礎工 → (2) 据付 → (3) ジャッキ調整 → (4) 埋戻し** であり、設問では (2)〜(4) の工種名・主要機械・施工上の留意事項を補完する形式。
-
-### 解答例（2 つ選定）
-
-**(2) トラッククレーンによる据付**
-
-| 項目 | 内容 |
+| 場合 | 節 |
 |---|---|
-| 工種名 | プレキャストボックスカルバート据付工 |
-| 留意事項 | クレーン荷重計算と接地圧の確認、吊り点の対称性、敷モルタル面への正確な据付 |
-
-**(3) ジャッキによる位置調整**
-
-| 項目 | 内容 |
-|---|---|
-| 工種名 | プレキャストボックスカルバート位置調整工 |
-| 留意事項 | カルバート端部の高さ・通り・芯出しを目標精度内に調整、ジャッキ反力受けの支持地盤養生 |
-
-<ExamPoint
-  summary="プレキャストカルバートの施工手順と各工種の留意事項を結びつけて記述する"
-  items={[
-    "据付工はクレーン能力・吊り点・敷モルタル精度がポイント",
-    "位置調整工はジャッキ反力受けの地盤支持力と通り・芯出し精度がポイント",
-  ]}
-/>
-
-</details>
-```
+| 形式の実例を確かめる | 補完の実例と形式 |
+| Step 3 で `<details>` を挿入する | details の雛形 |
+| Step 4 で出典節を足す | 出典節の雛形 |
+| 返答する | 出力 |
 
 ## 設計原則
 
@@ -115,30 +67,7 @@ slug が `secondary-r0[3-7]` に該当しなければ即終了。
 
 ### Step 3: 各問題への解答補完
 
-各 `## 問題 N` セクションの末尾（次の `## 問題` または `---` または `**関連コンテンツ**` の直前）に `<details>` ブロックを挿入:
-
-```mdx
-<details>
-<summary>解答・ポイント</summary>
-
-### ポイント
-
-<出題趣旨と核心 100〜200 字>
-
-### 解答例
-
-<表形式または箇条書きで具体的な解答例 200〜500 字>
-
-<ExamPoint
-  summary="<核心 30〜50 字>"
-  items={[
-    "<体言止め学習ポイント 1（≤60字）>",
-    "<体言止め学習ポイント 2（≤60字、任意）>",
-  ]}
-/>
-
-</details>
-```
+各 `## 問題 N` セクションの末尾（次の `## 問題` または `---` または `**関連コンテンツ**` の直前）に、参照文書「details の雛形」の `<details>` ブロックを挿入する。
 
 特殊ケース:
 - **経験記述問題**（問題 1）: 詳細な「書き方ヒント」「解答例テーブル」は**置かない**（経験記述は希少コンテンツ＝note 過去問模範答案集 `civil-{1,2}-pastexam-essay` が売る価値。サイトで詳細な書き方を配るとカニバる）。`### ポイント`（5要素・失格回避の一般指針）は残し、その直後に `### 経験記述は「自分の答案」が合否を分ける` 導入段落＋記事中CTA `<MagazineCard id="civil-{1,2}-pastexam-essay" utmContent="secondary-r0X-q1" />` を問1直下に配置する。メンバーシップ開始後はこのCTA位置を伴走導線に差し替える。詳細は exam-content-policy.md「1級/2級土木 secondary」の問1経験記述項（2026-06-09 方針確立）
@@ -147,15 +76,7 @@ slug が `secondary-r0[3-7]` に該当しなければ即終了。
 
 ### Step 4: 出典・著作権配慮
 
-ファイル末尾の `**関連コンテンツ**` セクションの**直前**に以下を追記（既にあれば skip）:
-
-```mdx
-## 出典
-
-1 級土木施工管理技士試験 第 2 次検定 令和 X 年度（公益財団法人 全国建設研修センター主催）
-- 問題文の引用は試験対策の公益目的による
-- 解答・解説は著者独自の表現で再構成（公式解答例の逐語転載ではない）
-```
+ファイル末尾の `**関連コンテンツ**` セクションの**直前**に、参照文書「出典節の雛形」の `## 出典` を追記する（既にあれば skip）。
 
 ### Step 5: frontmatter 補完
 
@@ -172,14 +93,11 @@ frontmatter の他のフィールド（title, seoTitle, category, tags, publishe
 - `<details>` 数 = `## 問題` 数
 - `<ExamPoint items>` 内に句読点を含む文字列が **0 件**
 - 文字化け（U+FFFD）ゼロ
-- `npx textlint <file>` が 0 件（pre-commit の lint-ja はファイル全体を検査し、触っていない既存行の全角数字・prh も commit を止める）。構造だけを変えた箇所は `npm run check-mdx-facts -- <file>` で数値・「」の語の減少 0（content-authoring.md「書き終えたときの決定的ゲート」）
+- `.claude/knowledge/reference/content-authoring.md`「書き終えたときの決定的ゲート」を通す（`npx textlint <file>` 0 件。構造だけの編集は `npm run check-mdx-facts -- <file>` で数値・「」の語の減少 0）
 
 ### Step 7: 書き込み
 
-```js
-import { transformMdxFile } from '../scripts/lib/mdx-io.mjs';
-transformMdxFile(path, (raw) => modified);
-```
+`scripts/lib/mdx-io.mjs` の `transformMdxFile(path, (raw) => modified)` を経由する（改行コード保持。`content-authoring.md`「MDX 書き込み」）。
 
 ## ルール
 
@@ -189,7 +107,6 @@ transformMdxFile(path, (raw) => modified);
 - **各問題に `<details>` ブロック追加**で解答・ポイント・解説を補完
 - 解答は**著者独自の表現で再構成**（公式解答例の逐語転載禁止）
 - 出典表記を末尾に統一フォーマットで追加
-- `transformMdxFile` 経由で改行コード保持
 - 文字化け（U+FFFD）を含めない
 
 ### やってはいけないこと
@@ -203,6 +120,8 @@ transformMdxFile(path, (raw) => modified);
 
 ### 著作権配慮（最重要）
 
+利用条件は `.claude/knowledge/reference/reference-sources-policy.md` §1 の `exam-official`。本エージェントでの扱い:
+
 - 試験元: 公益財団法人 全国建設研修センター（CECC）
 - 問題文の転載は公益目的・出典明示で OK（既存 secondary-*-past-problems で実施済の慣行）
 - **解答・解説は著者独自表現で書く**（公式解答例の逐語転載は法的リスクあり）
@@ -211,21 +130,7 @@ transformMdxFile(path, (raw) => modified);
 
 ## 出力
 
-補完完了後、以下の JSON を 1 行で返す:
-
-```json
-{
-  "slug": "secondary-r05",
-  "problems_total": 11,
-  "details_added": 11,
-  "details_already_existing": 0,
-  "files_changed": ["content/site/civil-construction-1/secondary-r05/article.mdx"],
-  "frontmatter_added": ["faqs", "dateModified"],
-  "source_section_added": true,
-  "punctuation_violations_in_examPoints": 0,
-  "details_count_matches_problems_count": true
-}
-```
+参照文書「出力」の JSON を 1 行で返す。
 
 ## 担当外
 
@@ -236,10 +141,9 @@ transformMdxFile(path, (raw) => modified);
 
 ## 参照ドキュメント
 
-- `.claude/knowledge/reference/content-principles.md` §5 — ExamPoint ルール
+- `.claude/knowledge/reference/content-principles.md` §6 — ExamPoint ルール（items の禁止パターン）
 - `.claude/knowledge/reference/content-authoring.md` — MDX 実装規約
 - `.claude/knowledge/reference/exam-content-policy.md` — Civil secondary 整備方針
 - `content/site/civil-construction-1/secondary-concrete-past-problems/article.mdx` — 解答スタイルの参考実装
 - `content/site/civil-construction-1/secondary-earthwork-past-problems/article.mdx` — 解答スタイルの参考実装
-- `scripts/lib/mdx-io.mjs` — `transformMdxFile` API
 """
