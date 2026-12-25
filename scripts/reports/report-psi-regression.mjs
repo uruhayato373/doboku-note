@@ -26,17 +26,13 @@ import { datasetDir, datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { exitCodeOf, readJsonOrNull } from '../lib/run-audit.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { medianOfFinite as median } from '../lib/stats.mjs';
 
 const TAG = '[report-psi-regression]';
 export const REGRESSION = { window: 5, minRecent: 3, minBaseline: 2, performanceDrop: 10, lcpRiseMs: 500, clsRise: 0.05 };
 const BAD_FIELD = new Set(['AVERAGE', 'SLOW']);
 
-export function median(values) {
-  const v = values.filter((x) => typeof x === 'number' && Number.isFinite(x)).sort((a, b) => a - b);
-  if (v.length === 0) return null;
-  const m = v.length >> 1;
-  return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
-}
+export { median };
 
 /** LCP 要素から打ち手の分岐を返す（pure）。 */
 export function lcpPattern(lcpElement) {

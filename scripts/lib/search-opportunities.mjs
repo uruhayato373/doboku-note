@@ -24,6 +24,7 @@ import { buildContentIndex } from './content-index.mjs';
 import { REPO_ROOT, SITE_CONTENT_ROOT } from './repository-paths.mjs';
 import { jstDayOf, todayJst } from './jst-date.mjs';
 import { PHASES, RESULTS, dispatchIndex, experimentsByPage, implementationOf, isSearchExperiment, latestMeasurement, phaseOf, weeklyQuota } from './search-improvement.mjs';
+import { medianOfFinite as median } from './stats.mjs';
 
 export const CONFIG = datasetPath('config.search-strategy');
 
@@ -116,12 +117,7 @@ export function topLowCtrPages(rows, { maxPosition, minImpressions, maxCtr }) {
 }
 
 /** 中央値（空なら null） */
-export function median(values) {
-  const v = values.filter((x) => Number.isFinite(x)).sort((a, b) => a - b);
-  if (!v.length) return null;
-  const mid = Math.floor(v.length / 2);
-  return v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2;
-}
+export { median };
 
 /**
  * 山を除いた平常値（純関数）。snaps は日別の集計（gsc.date）の新しい順。最新の窓と、重ならない直前の窓の

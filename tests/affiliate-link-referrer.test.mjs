@@ -4,16 +4,12 @@
 // クリック計測は中クリック（auxclick）も拾う。
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { listFiles } from '../scripts/lib/fs-walk.mjs';
 
-function walk(dir, out = []) {
-  for (const name of readdirSync(dir)) {
-    const p = join(dir, name);
-    if (statSync(p).isDirectory()) walk(p, out);
-    else if (/\.(tsx|jsx)$/.test(name)) out.push(p);
-  }
-  return out;
+function walk(dir) {
+  return listFiles(dir, { followLinks: true, match: (_path, name) => /\.(tsx|jsx)$/.test(name) });
 }
 
 const DEFINITION = join("src", "components", "ui", "AffiliateParts.tsx");

@@ -1,5 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { countDebt, compare } from '../scripts/checks/check-admin-ui-debt.mjs';
 
 test('className の単語 "card" だけを数え、card-grid などの別クラスは数えない', () => {
@@ -75,3 +78,20 @@ test('shadcn の Card・Badge の直接利用と、手で組んだ表（TableFra
   assert.equal(c.handTable, 2);
 });
 
+
+// 手で組んだ表を残してよい画面と、共通の DataTable・KeyValueTable で表せない理由。足すときは理由を書き、移したら消す。
+const HAND_TABLE_ALLOWED = new Map([
+  ['tools/admin-app/src/app/content/lineup/page.tsx', '資格×チャネルの行列（資格の見出しを rowSpan で段へ結合する）'],
+  ['tools/admin-app/src/app/content/series/page.tsx', '章の見出し行（colSpan の rowgroup）で区切った目次順の一覧'],
+  ['tools/admin-app/src/app/metrics/kpi/page.tsx', 'KPI ツリー（群ごとの tbody と見出し行・階層の字下げ・資格が列）'],
+  ['tools/admin-app/src/app/plan/roadmap/page.tsx', '月ごとの工程表（行が #month-YYYY-MM の飛び先・今月の行を塗る・列幅固定）'],
+  ['tools/admin-app/src/app/schedule/page.tsx', '月のカレンダー（7 曜日の格子）'],
+  ['tools/admin-app/src/app/todo/page.tsx', '行が #DN-ID の飛び先・行ごとの強調・狭い画面で列を隠す（DataTable は行の id・class・列の表示切替を持たない）'],
+  ['tools/admin-app/src/components/channel-annual-board.tsx', '時期順の年間の設計図（1 セルに枠の束・列幅固定・並べ替えない）'],
+]);
+
+test('手で組んだ表が残る画面は、理由つきの許可リストと一致する', () => {
+  const { files } = JSON.parse(readFileSync(join(REPO_ROOT, '.claude/config/admin-ui-debt-baseline.json'), 'utf8'));
+  const hand = Object.entries(files).filter(([, c]) => c.handTable > 0).map(([f]) => f).sort();
+  assert.deepEqual(hand, [...HAND_TABLE_ALLOWED.keys()].sort());
+});

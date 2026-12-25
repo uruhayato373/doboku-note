@@ -17,10 +17,11 @@
  * ── 実行環境 ──
  *   macOS only。パスはスクリプト位置からプロジェクトルートを解決する。
  */
-import { readdirSync, readFileSync, writeFileSync, statSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { readMdxFile, writeMdxFile } from '#lib/mdx-io.mjs';
 import { REPO_ROOT as ROOT } from '../../../lib/repository-paths.mjs';
+import { listFiles } from '../../../lib/fs-walk.mjs';
 
 const POSTS_ROOT = join(ROOT, 'content/site/pe-comprehensive-management');
 const BACKUP_ROOT = '/tmp/fix-legal-citations-backup';
@@ -93,15 +94,8 @@ function toHalfWidth(str) {
   return str.replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0));
 }
 
-function collectMdxFiles(dir, out = []) {
-  if (!existsSync(dir)) return out;
-  for (const entry of readdirSync(dir)) {
-    const full = join(dir, entry);
-    const st = statSync(full);
-    if (st.isDirectory()) collectMdxFiles(full, out);
-    else if (entry === 'article.mdx') out.push(full);
-  }
-  return out;
+function collectMdxFiles(dir) {
+  return listFiles(dir, { allowMissing: true, followLinks: true, match: (_path, name) => name === 'article.mdx' });
 }
 
 /**

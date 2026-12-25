@@ -10,6 +10,7 @@ import { parseRouteTable } from '../lib/legacy-routes.mjs';
 import { buildRobotsTxt } from '../lib/robots-txt.mjs';
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
 import { findPathConflict, locToPath, parseNoindexHeaderPatterns } from '../lib/sitemap-conflicts.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const OUT_DIR = 'out';
 const POSTS_DIR = SITE_CONTENT_ROOT;
@@ -86,17 +87,12 @@ function resolveLastmod(data, fullPath, gitDatesLazy) {
 // src/lib/docs.ts::findMdxFiles() と同じ命名規約を踏襲:
 //   Convention A: {dir}/{file}.mdx → slug = "{dir}-{file}"
 //   Convention B: {dir}/article.mdx → slug = "{dir}"
-function walkMdxFiles(dir, gitDatesLazy, segments = [], results = []) {
-  if (!existsSync(dir)) return results;
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const full = join(dir, entry.name);
-    if (entry.isDirectory()) {
-      walkMdxFiles(full, gitDatesLazy, [...segments, entry.name], results);
-      continue;
-    }
-    if (!entry.isFile() || !entry.name.endsWith('.mdx')) continue;
-
-    const slug = siteSlugFromParts(segments, entry.name);
+function walkMdxFiles(dir, gitDatesLazy) {
+  const results = [];
+  for (const full of listFiles(dir, { ext: '.mdx', allowMissing: true })) {
+    const segments = relative(dir, full).split(sep);
+    const name = segments.pop();
+    const slug = siteSlugFromParts(segments, name);
     if (!slug) continue;
 
     const fileContents = readFileSync(full, 'utf8');

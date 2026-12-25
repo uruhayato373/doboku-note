@@ -4,6 +4,7 @@ import { extname, join, relative, resolve, sep } from 'node:path';
 import matter from 'gray-matter';
 import { renderDocument, type DocumentHeading } from './markdown';
 import { listFiles } from '../../../../scripts/lib/fs-walk.mjs';
+import { toPosix } from '../../../../scripts/lib/posix-path.mjs';
 
 /**
  * document-store.ts — リポジトリ内 Markdown/JSON を安全に列挙・検索・読込する共通実装。
@@ -60,8 +61,6 @@ export interface LoadedDocument {
 }
 
 export type { DocumentHeading };
-
-const toPosix = (value: string) => value.split(sep).join('/');
 
 /**
  * 一覧の要約・検索用の平文。語中の `-` `_` は残す（`DN-0622`・`channel-annual-plan` で当てるため）。

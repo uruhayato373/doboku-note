@@ -1,8 +1,9 @@
 /** Keep one paid primary CTA and a clearly secondary, relevant free article. */
 export function buildYoutubeFunnelDescription({ intro, promise, primary, site, chapters = [], disclosure, notice = '※制度・日程は変更される場合があります。受検年度の公式情報も確認してください。', credit, hashtags }) {
   if (!primary?.label || !primary?.url) throw new Error('YouTube の主 CTA がありません');
+  // 冒頭 3 行は要約・主 CTA の見出し・URL（折りたたみの上に出る・DN-0110）
   const lines = [
-    intro, '',
+    intro,
     `▼ ${primary.label}`, primary.url, '',
     `この動画で分かること：${promise}`, '',
   ];

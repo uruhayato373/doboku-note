@@ -29,12 +29,12 @@
  */
 import { readFileSync, existsSync, writeSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { spawnSync } from 'node:child_process';
 import { fetchNote } from '../lib/note-api.mjs';
 import { MAX_FETCH_FAIL_RATE, fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { REPO_ROOT, NOTE_CONTENT_ROOT as ROOT, AGENT_CONFIG_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { NOTE_TAG_MIN } from '../lib/note-tag-plan.mjs';
+import { sleepSync } from '../lib/sleep.mjs';
 
 const CONFIG_PATH = join(AGENT_CONFIG_ROOT, 'note-live-tags-allow.json');
 const CONFIG = relative(REPO_ROOT, CONFIG_PATH).split('\\').join('/'); // 表示用（リポジトリからの相対）
@@ -49,8 +49,6 @@ const LIST = (() => { const i = argv.indexOf('--list'); return i >= 0 ? argv[i +
 
 const cfg = existsSync(CONFIG_PATH) ? JSON.parse(readFileSync(CONFIG_PATH, 'utf-8')) : { allow: {} };
 const ALLOW = cfg.allow || {};
-
-const sleep = (ms) => spawnSync(process.execPath, ['-e', `setTimeout(()=>{},${ms})`]);
 
 // note API の取得は共通部品（note-api.mjs の fetchNote）に任せる。エラー応答・削除済みはタグ 0 ではなく
 // 取得失敗として数える（以前は error を見ずに 0 本＝不足と数えていた・DN-1370）。
@@ -93,7 +91,7 @@ const unmeasurable = [];
 let fetchFail = 0;
 let done = 0;
 for (const t of targets) {
-  if (done++) sleep(THROTTLE_MS);
+  if (done++) sleepSync(THROTTLE_MS);
   if (!JSON_OUT && done % 50 === 0) process.stderr.write(`  ...${done}/${targets.length}\n`);
   const { n, unmeasurable: unmeas, error } = await liveTagCount(t.noteId);
   if (error != null && n == null) { fetchFail++; continue; }

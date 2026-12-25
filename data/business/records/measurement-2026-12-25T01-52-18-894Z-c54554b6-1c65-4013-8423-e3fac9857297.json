@@ -1,0 +1,18 @@
+{
+  "kind": "measurement",
+  "qualification": "all",
+  "period": {
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30"
+  },
+  "channel": "operations",
+  "subject": "netReceipts",
+  "coverage": "complete",
+  "source": "note 売上管理 2026-11 の売上詳細「手数料控除後売上」129,169円（売上 154,240円・手数料 25,071円）＋ココナラ 売上履歴 2026-11 計上分 7,410円（手数料控除後・トークルームのクローズ日で計上）＋KDP ロイヤリティ確定値 35,230円（catalog 対象書籍のみ）。振込手数料は含めない。record-net-receipts で取得。",
+  "values": {
+    "netReceipts": 171809
+  },
+  "schemaVersion": 1,
+  "createdAt": "2026-12-25T01:52:18.894Z",
+  "strategyHash": "cb489135745c989d2334dd38506ceff2e607b3e3cc8963f9db48b368cec91b9f"
+}

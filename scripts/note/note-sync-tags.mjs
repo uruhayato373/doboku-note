@@ -36,6 +36,7 @@ import { isUnmeasurable } from '../lib/note-live-check.mjs';
 import { fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -187,6 +188,7 @@ try {
   for (const p of plans) {
     try {
       console.log(`\n[article] ${p.noteId} — 不足${p.missing.length}タグ追加${p.extra.length ? `・余分${p.extra.length}タグ削除` : ''}`);
+      await requireNoStrayDraft(ctx, p.noteId);
       await page.goto(`https://editor.note.com/notes/${p.noteId}/edit/`, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForSelector('[contenteditable=true]', { timeout: 30000 });
       await sleep(3000);

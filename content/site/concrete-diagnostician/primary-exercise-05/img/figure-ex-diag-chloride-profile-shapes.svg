@@ -2,7 +2,7 @@
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg"
   style="max-width:400px;width:100%"
   role="img"
-  aria-label="全塩化物イオン量の深さ方向分布の二つの型。外部から浸透した場合は表面で最大となり内部へ単調に減少し、建設時に持ち込まれた内在塩では内部にピークを持つ山型になる">
+  aria-label="全塩化物イオン量の深さ方向分布の二つの型。外部から浸透した場合は内部へ向かって減り、深部ではほとんど検出されない。表層が中性化すると表面付近が低い山型になる。建設時に持ち込まれた内在塩では、深部まで一定の量が残る">
   <defs>
     <marker id="ab" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker>
     <marker id="ar" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#b22234"/></marker>
@@ -32,16 +32,18 @@
   <line class="line-dash" x1="60" y1="58" x2="60" y2="164"/>
   <text class="t-axis" x="355" y="180" text-anchor="end">表面からの深さ</text>
   <text class="t-axis" x="64" y="56">全塩化物イオン量</text>
-  <path class="line-main" d="M60,62 C 120,95 200,130 350,160"/>
-  <text class="t-desc" x="200" y="196" text-anchor="middle">表面で最大、内部へ向かって単調に減少する</text>
+  <path class="line-main" d="M60,62 C 90,120 150,158 350,162"/>
+  <path class="line-red" d="M60,138 C 72,134 80,92 94,92 C 118,96 160,156 350,162" stroke-dasharray="6 4"/>
+  <text class="t-label" x="124" y="104">破線：表層が中性化した場合</text>
+  <text class="t-desc" x="200" y="196" text-anchor="middle">深部ではほとんど検出されない</text>
   <text class="t-b" x="24" y="244">建設時に持ち込まれた塩化物（内在塩）</text>
   <line class="line-dash" x1="60" y1="364" x2="360" y2="364"/>
   <line class="line-dash" x1="60" y1="258" x2="60" y2="364"/>
   <text class="t-axis" x="355" y="380" text-anchor="end">表面からの深さ</text>
   <text class="t-axis" x="64" y="256">全塩化物イオン量</text>
-  <path class="line-main" d="M60,352 C 90,346 120,296 160,290 C 210,296 280,330 350,356"/>
-  <text class="t-desc" x="200" y="396" text-anchor="middle">表面付近は低く、内部にピークを持つ山型になる</text>
-  <text class="t-desc" x="200" y="438" text-anchor="middle">表面側が低いのは、長い供用の間に雨などで溶け出したため</text>
-  <text class="t-label" x="200" y="462" text-anchor="middle">分布の形から、塩化物がどこから来たかを読み取る</text>
+  <path class="line-main" d="M60,340 C 74,336 86,312 104,310 L 350,310"/>
+  <text class="t-desc" x="200" y="396" text-anchor="middle">深部まで、ほぼ一定の量が残る</text>
+  <text class="t-desc" x="200" y="438" text-anchor="middle">中性化した表層の塩化物は、未中性化側へ移動して濃縮する</text>
+  <text class="t-label" x="200" y="462" text-anchor="middle">山の有無だけでなく、深部の濃度で由来を読み取る</text>
 
 </svg>

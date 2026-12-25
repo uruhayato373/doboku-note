@@ -17,6 +17,7 @@
  * 記録と同じ記事は飛ばす。公開後に公開 API で冒頭の文面を確かめてから記録する。
  * ---------------------------------------------------------------------------
  */
+import { AUTHOR_BRIDGE_SOURCE } from '../lib/note-author-bridge.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, resolve, relative } from 'node:path';
 import { launchNoteContext, assertAccountGate, sleep, ROOT } from '../lib/note-browser.mjs';
@@ -26,6 +27,7 @@ import { publishLive } from '../lib/note-live-publish.mjs';
 import { recordPublishedHash, recordPublishedAssetHash, loadState, bodyHash } from '../lib/note-republish-hash.mjs';
 import { introRangeEndpoints, headingsDiff } from '../lib/note-intro-range.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const argv = process.argv.slice(2);
 const val = (k) => (argv.includes(k) ? argv[argv.indexOf(k) + 1] : null);
@@ -37,7 +39,7 @@ const files = val('--list') ? readFileSync(val('--list'), 'utf8').split('\n').ma
 
 const P1_PROBE = 'この教材は、技術士（総合技術監理部門）を持つ';
 const LAB_RE = /書き換えた答案を「これで通るか」|書いた答案を第三者の目で見てもらう手段がない|月例の予想問題と施工経験記述のマンツーマン添削|土木セコカン\s*合格ラボ|完成答案ライブラリ、月例予想、添削つきプラン/;
-const BRIDGE_RE = /^上位資格の分析力・発注者として書類を評価してきた目・合格者の当事者性で、あなたの答案を合格ラインへ引き上げます。$/;
+const BRIDGE_RE = new RegExp(`^${AUTHOR_BRIDGE_SOURCE}$`);
 const OLD_PDF_TEXT_RE = /印刷用PDFへ収録する前提で整備/;
 
 export function parseSource(rel) {
@@ -104,6 +106,7 @@ async function deleteBlocksDesc(page, idxs) {
 async function processArticle(page, src) {
   const { body: tokenMd, images, missing } = extractBodyImages(src.introMd, dirname(src.abs), { render: true });
   if (missing.length) throw new Error(`冒頭の画像がローカルに無い: ${missing.join(' / ')}`);
+  await requireNoStrayDraft(page.context(), src.noteId);
   await page.goto(`https://editor.note.com/notes/${src.noteId}/edit`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); await sleep(2500);
   const before = await snap(page);

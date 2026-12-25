@@ -16,11 +16,12 @@
  *   source-unavailable … 元 PDF から切り出し直そうとしたが原典が手元に無い（入手待ち・ループの対象外）
  */
 import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import matter from 'gray-matter';
 import { escapeRegExp } from './regexp-escape.mjs';
 import { toPosix } from './posix-path.mjs';
+import { listFiles } from './fs-walk.mjs';
 
 export const LEDGER_FILE = '.claude/state/quality/figure-review-ledger.json';
 export const VERDICTS = ['ok', 'needs-source', 'source-unavailable'];
@@ -185,10 +186,8 @@ export function servedExt(baseAbs, refExt, exists = existsSync) {
 export function listFigureKeys(siteRoot) {
   const bases = new Set();
   const walk = (dir) => {
-    for (const e of readdirSync(dir, { withFileTypes: true })) {
-      const full = join(dir, e.name);
-      if (e.isDirectory()) { walk(full); continue; }
-      if (!/\.(png|webp|jpg|jpeg)$/i.test(e.name) || /^ogp\./i.test(e.name)) continue;
+    const images = listFiles(dir, { match: (_path, name) => /\.(png|webp|jpg|jpeg)$/i.test(name) && !/^ogp\./i.test(name) });
+    for (const full of images) {
       const rel = toPosix(relative(siteRoot, full));
       if (!/\/img\/[^/]+$/.test(rel)) continue;
       bases.add(rel.replace(/\.(png|webp|jpg|jpeg)$/i, ''));

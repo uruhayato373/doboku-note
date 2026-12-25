@@ -99,6 +99,7 @@ import { launchNoteContext } from '../lib/note-browser.mjs';
 import { stripHtmlComments } from '../lib/strip-markup.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const sha256File = (p) => createHash('sha256').update(readFileSync(p)).digest('hex');
 
@@ -379,6 +380,10 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
 
   // 2. 編集 URL へ遷移
   const editUrl = `https://editor.note.com/notes/${noteId}/edit`;
+  // 本文を置き換えない更新（カバー・題名・タグ・画像の追加だけ）は、残った下書きの本文をそのまま公開してしまう
+  if (COMMIT && (!doBody || IMAGES_ONLY)) {
+    try { await requireNoStrayDraft(page.context(), noteId); } catch (e) { console.error(`[FAIL] ${e.message}`); return false; }
+  }
   await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(3000);
   try {

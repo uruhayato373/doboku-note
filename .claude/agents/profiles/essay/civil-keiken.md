@@ -52,7 +52,7 @@ essay-writer と essay-qa が、資格 `civil-keiken` で呼ばれたときに�
 
 frontmatter（`notePricing: paid` / `noteSeries` / `noteMagazine` / `utmCampaign` / `coverTitle` / `price`）＋**note公開メタ4行を `noteMagazine:` 直後に必ず入れる**：`noteUrl: ""` / `noteId: ""` / `notePublishedAt: ""` / `noteStatus: draft`（4行セット・空文字で初期化）。この4行が無いと `note-publish.mjs` の公開後 writeback が URL を記録できず（旧実装は行の置換のみ）、`note-publish-magazine` の冪等ガードも効かず一括で重複公開する事故になる（2026-07-02 writeback は「行が無ければ挿入」へ堅牢化済みだが、テンプレ側でも初めから入れて診断可能にする）。本文構成は既存記事のテンプレに合わせる（こんな人 / わかること / マガジン案内 / 失格注意 / 採点者ポイント or 問題文再掲 / 完成答案 / もう一方の組合せ早見 / 置換ガイド / NG→OK or 採点者視点 / 出典(pastexam) / 関連リンク）。
 
-- **ハッシュタグは本文に入れない**。note タグの SoT は別ファイル `{記事dir}/hashtags.txt`（既存全 note 記事の規約。`/note-hashtags` 準拠・**単一行 space 区切り**・`#tag` のみ・最大99・80–90個目安）。記事生成後に `/note-hashtags {slug}` で生成する。マガジン/関連記事への導線リンクカード用 URL のみ本文に単独行で置く（[[feedback_note_link_card]]）。
+- **ハッシュタグは本文に入れない**。note タグの SoT は別ファイル `{記事dir}/hashtags.txt`（既存全 note 記事の規約。`/note-hashtags` 準拠・**単一行 space 区切り**・`#tag` のみ・20〜30個・上限30）。記事生成後に `/note-hashtags {slug}` で生成する。マガジン/関連記事への導線リンクカード用 URL のみ本文に単独行で置く（[[feedback_note_link_card]]）。
 
 **解答欄字数の厳守（最重要・商品価値の核）**: 各設問の答案本文は本番の解答欄（罫線・約25字/行）に**そのまま書き写せる字数**で書く。これを超えると「完成答案・雛形」として機能しない。真実源は `config/keiken-answer-sheet-limits.json`、各設問の目標は **上限の約95%以内**（余裕を残す）：
 - 現行2テーマ(R06〜) **1級** 各区画 = 8行 → **190字以内**（上限200） / **2級** 各区画 = **235字以内**（上限250。公式の固定行数はないため、行数は対象年度の実物で確認）
@@ -178,7 +178,7 @@ node scripts/content/keiken-charcount.mjs <対象 article.md> --strict
 - 字数: `keiken-charcount --strict` が exit 0（要圧縮(×)・大幅(✗)= 0）。1件でも超過なら不合格。解答欄に収まらない答案は「完成答案・雛形」として機能せず商品価値を満たさないため必須ゲート。超過設問は `issues` に列挙。
 - 構造欠落なし: 失格注意・置換ガイド・答案の自己点検ポイント（前置きつき。pastexam は問題文再掲）が揃う。**字数回避のための注釈/問題文/概要の削除や blockquote 化が無い**（Generator が過去にカウンタ回避でこれらを欠落させた事故あり）。
 - 固定値リテラル: 法定・規格の固定値（酸欠 `18`% 等）が誤って `〇〇` 化されていない（現場固有値のみ `〇〇`）。
-- （推奨・非ゲート）`{記事dir}/hashtags.txt`（note タグ SoT・単一行 space 区切り・80–90個）の有無。**本文中にハッシュタグ羅列があれば規約違反**として `issues` に記録（タグは hashtags.txt に置く）。
+- （推奨・非ゲート）`{記事dir}/hashtags.txt`（note タグ SoT・単一行 space 区切り・20〜30個）の有無。**本文中にハッシュタグ羅列があれば規約違反**として `issues` に記録（タグは hashtags.txt に置く）。
 
 ### 出力の例（civil-keiken 固有の欄）
 

@@ -28,6 +28,7 @@ import { evaluatePostSaveGate, evaluatePreSaveGate, expectationsByNoteId, record
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const DEFAULT_BOUNDARY = '試験問題|予想問題';
 
@@ -103,6 +104,7 @@ async function main() {
     for (const a of articles) {
       console.log(`\n[article] ${a.noteId} — ${a.rel}`);
       try {
+        await requireNoStrayDraft(context, a.noteId);
         await page.goto(`https://editor.note.com/notes/${a.noteId}/edit/`, { waitUntil: 'domcontentloaded', timeout: 60000 });
         await page.waitForSelector('[contenteditable=true]', { timeout: 30000 });
         await sleep(4000);

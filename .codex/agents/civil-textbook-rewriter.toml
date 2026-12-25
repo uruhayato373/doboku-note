@@ -95,48 +95,14 @@ developer_instructions = """
 ### 品質ガード
 
 - リライト後、**`lint-mdx-mobile.mjs` のカテゴリ 0/1/9 HIGH 違反を新たに引き起こさないこと**
-- `npx textlint <file>` が 0 件（pre-commit の lint-ja はファイル全体を検査し、触っていない既存行の全角数字・prh も commit を止める）。構造だけを変えた箇所は `npm run check-mdx-facts -- <file>` で数値・「」の語の減少 0（content-authoring.md「書き終えたときの決定的ゲート」）
+- `.claude/knowledge/reference/content-authoring.md`「書き終えたときの決定的ゲート」を通す（`npx textlint <file>` 0 件。構造だけの編集は `npm run check-mdx-facts -- <file>` で数値・「」の語の減少 0）
 - MDX 構文を壊さない（既存の `<details>`、`<ExamPoint>`、表を尊重）
-- **R パターン（参考資料）適用時**:
-  - 公的（go.jp/or.jp/ac.jp）＋民間の両方を最低1件ずつ
-  - **書籍（著者名＋書名＋出版社）は記載禁止** — Web リソースのみ
-  - URL は推測禁止。実在確認の責任はリライト実行者が負う（WebFetch で HEAD 確認推奨）
-- **I パターン（画像移行）適用時**:
-  - alt は ≤80字、caption は帰属情報のみ（≤60字）
-  - 写真は AI 生成だけ（`npm run gen-article-photo`。実写の CC/PD 写真は使わない）。公的資料の図なら `{/* source: 提供者, 利用規約, URL */}` コメントと caption の提供者
-  - 画像ファイルが `public/posts/` または R2 上に実在することを前提とする
-  - 新規画像生成はしない（既存画像のコンポーネント移行のみ）。写真の差し替えが要るときは、親が `npm run gen-article-photo` の別作業で行う
-- **G パターン（表変換）適用時**:
-  - **情報量ゼロロス**: 元の表の全セルの文言が、変換後の箇条書きのいずれかに 1対1 で出現すること
-  - 対象: 4列以上の表 / 3列×いずれかセル15字超の表
-  - 対象外: 2列表、3列×全セル15字以内、コード・数式を含む表
-  - `lint-mdx-mobile.mjs` カテゴリ 1-4 / 6-1 の MEDIUM が該当箇所で減ること
-- **B パターン（guide 限定）適用時**:
-  - 実在する過去問スラッグにのみリンク（primary-h26-a, secondary-r03 等）
-  - `.claude/state/exam-keyword-backlinks.json`（なければ MDX 横断 grep）でリンク候補を探す
+- 参考資料の書き方は `content-principles.md` §12（書籍は記載禁止・URL の推測禁止・公的＋民間の両方）
+- 選んだパターンが R / I / G / B のときは、適用前に `.claude/agents/profiles/civil-textbook-rewriter.md`「パターン別の品質ガード」の該当項を読む（I は画像の生成をしない、G は情報量ゼロロス、B は実在する過去問スラッグだけ）
 
 ## 出力
 
-リライト完了後、以下の JSON を1行で返す（`/civil-textbook-cycle --mode rewrite` が集約する）:
-
-```json
-{
-  "slug": "textbook-crane",
-  "applied_patterns": ["G", "I"],
-  "added_sections": [],
-  "converted_tables": 2,
-  "migrated_images": 5,
-  "before_chars": 1234,
-  "after_chars": 1456,
-  "added_chars": 222,
-  "frontmatter_changes": ["reviewStatus", "lastRewrittenAt", "revisionCycle"],
-  "lint_high_before": 0,
-  "lint_high_after": 0,
-  "lint_medium_before": 15,
-  "lint_medium_after": 3,
-  "mojibake": false
-}
-```
+同じ参照文書の「出力」の JSON を 1 行で返す（`/civil-textbook-cycle --mode rewrite` が集約する）。
 
 ## 担当外
 
@@ -146,33 +112,9 @@ developer_instructions = """
 - **新規ページ作成・PDF→MDX 変換**: `/pdf-to-mdx --exam civil-construction-1` が担当
 - **過去問・総監の評価/改訂**: `content-qa` / `keyword-qa` / `keyword-rewriter`
 
-## 連携パターン
-
-```
-[/civil-textbook-cycle --mode rewrite]
-        ↓
-.claude/state/civil-quality-scores.json から weighted < 2.5 のページを抽出
-        ↓
-バッチ並列で civil-textbook-rewriter を呼び出し（Task subagent）
-        ↓
-改訂版 article.mdx (reviewStatus: needs-review)
-        ↓
-[/civil-textbook-cycle --mode verify]
-        ↓
-article-proofreader で再評価
-        ↓
-スコア改善 → state: verified
-        ↓
-[/civil-textbook-cycle --mode review]
-        ↓
-.claude/state/civil-review-queue.md（人間向け）
-        ↓
-人間が承認 → reviewStatus: approved
-```
-
 ## 参照ドキュメント
 
-- `.claude/knowledge/reference/content-principles.md` — コンテンツ原則の真実源（特に §5: ExamPoint, §8: ArticleImage caption, §9: 参考資料）
+- `.claude/knowledge/reference/content-principles.md` — コンテンツ原則の真実源（特に §6: ExamPoint, §8: ArticleImage caption, §12: 参考資料）
 - `.claude/knowledge/reference/content-authoring.md` — MDX 実装規約
 - `.claude/knowledge/reference/image-policy.md` — 画像出典ポリシー
 - `.claude/agents/article-proofreader.md` — Evaluator 側の評価ルーブリック

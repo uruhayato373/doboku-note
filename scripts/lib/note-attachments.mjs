@@ -18,6 +18,7 @@ import { join, dirname, relative } from 'node:path';
 import { datasetPath } from './datasets.mjs';
 import { deliveryCopy, matchesDelivery } from './note-delivery-copy.mjs';
 import { PDF_PROMISE_RE } from './note-frontmatter.mjs';
+import { listFiles } from './fs-walk.mjs';
 
 /** 型別 article-II1.md 等を落とさない（`join()` の `\` 区切りに引っかからないようファイル名で判定する）。 */
 export const ARTICLE_RE = /^article(-[^/\\]+)?\.md$/;
@@ -80,13 +81,8 @@ export function expectedPdfs(file, { root }) {
 }
 
 /** content/note 配下の article*.md を再帰列挙する（globSync は Node22+ のため使わない）。 */
-export function walkArticles(dir, acc = []) {
-  for (const e of readdirSync(dir, { withFileTypes: true })) {
-    const p = join(dir, e.name);
-    if (e.isDirectory()) walkArticles(p, acc);
-    else if (ARTICLE_RE.test(e.name)) acc.push(p);
-  }
-  return acc;
+export function walkArticles(dir) {
+  return listFiles(dir, { match: (_path, name) => ARTICLE_RE.test(name) });
 }
 
 export function frontmatterValue(raw, key) {

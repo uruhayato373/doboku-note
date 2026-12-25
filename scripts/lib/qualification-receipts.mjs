@@ -21,7 +21,7 @@ function rowQualification(lineup, row) {
 }
 
 /** note の販売の型。商品の正本に結びつけばその tier（売上台帳の id は bk-* など正本と系統が違うので joinSaleProduct で引く）、結びつかない単品記事・会員は台帳の type */
-function noteTier(row, lineup, tierOf) {
+export function noteTier(row, lineup, tierOf) {
   const tier = tierOf.get(joinSaleProduct(lineup, row.productId)?.id ?? row.productId) ?? row.type;
   return tier === 'article' ? 'single' : tier;
 }

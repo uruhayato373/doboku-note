@@ -1,0 +1,1753 @@
+{
+  "_doc": "自動生成（npm run build-pe-study-articles）。手で書かない。",
+  "articles": {
+    "content/note/技術士建設部門/magazines/BK-01_道路/R03/article-II1.md": {
+      "id": "nb50d168c443a",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R03/article-II2.md": {
+      "id": "nbdc14e2faab7",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R03/article-III.md": {
+      "id": "n93378353b1bc",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R04/article-II1.md": {
+      "id": "n5183149e4525",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R04/article-II2.md": {
+      "id": "n79e7ace541b1",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R04/article-III.md": {
+      "id": "na2310186e903",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R05/article-II1.md": {
+      "id": "n5b4a27a3ab18",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R05/article-II2.md": {
+      "id": "n7e41b8911e3a",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R05/article-III.md": {
+      "id": "n1bd919ee9622",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R06/article-II1.md": {
+      "id": "ne337da816a9d",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R06/article-II2.md": {
+      "id": "ncb69f6f34f9f",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R06/article-III.md": {
+      "id": "n888b869434a1",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R07/article-II1.md": {
+      "id": "n9c791def70f4",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R07/article-II2.md": {
+      "id": "nb5a05a648236",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R07/article-III.md": {
+      "id": "n7f2753f242eb",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/II-1/article.md": {
+      "id": "nabb335218302",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/II-2-1_道路空間再配分/article.md": {
+      "id": "n15223b0ea869",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2",
+      "theme": "①新モビリティ対応の道路空間再配分計画"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/II-2-2_インフラDX維持管理/article.md": {
+      "id": "n1b9ad659acd3",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2",
+      "theme": "②インフラDXを活用した道路維持管理計画"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/II-2-3_道路啓開災害復旧/article.md": {
+      "id": "n6363519b0a28",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2",
+      "theme": "③道路啓開・災害復旧の施工計画"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/II-2-4_床版取替施工/article.md": {
+      "id": "n08c5223cca00",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2",
+      "theme": "④橋梁RC床版取替えの施工計画"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/III-1_脱炭素/article.md": {
+      "id": "n238cb3cc22b5",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III",
+      "theme": "①道路の脱炭素化"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/III-2_4車線化/article.md": {
+      "id": "n2795047de750",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III",
+      "theme": "②高速道路 暫定2車線の4車線化"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/III-3_事前防災/article.md": {
+      "id": "n54e5dfb2866d",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III",
+      "theme": "③道路ネットワークの事前防災・強靱化"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08-yosou/III-4_xROAD/article.md": {
+      "id": "ne6c57911349b",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III",
+      "theme": "④xROADを核とした道路管理のDX深化"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08/article-II1.md": {
+      "id": "n3540f9543329",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08/article-II2.md": {
+      "id": "n9200e4724d4d",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-01_道路/R08/article-III.md": {
+      "id": "n3f39d234575a",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R03/article-II1.md": {
+      "id": "n11bf14f07563",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R03/article-II2.md": {
+      "id": "n6ebef7e5faba",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R03/article-III.md": {
+      "id": "nce729552bd63",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R04/article-II1.md": {
+      "id": "nd9214d87b35f",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R04/article-II2.md": {
+      "id": "nfb84d57dcb16",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R04/article-III.md": {
+      "id": "n6403edd7aaff",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R05/article-II1.md": {
+      "id": "ndd8b883f2324",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R05/article-II2.md": {
+      "id": "n7335af02e09d",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R05/article-III.md": {
+      "id": "nfb0d7279534f",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R06/article-II1.md": {
+      "id": "nab1fa68c9d5e",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R06/article-II2.md": {
+      "id": "nf9c488a387e7",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R06/article-III.md": {
+      "id": "n30f156fdce3c",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R07/article-II1.md": {
+      "id": "n09641e4bde18",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R07/article-II2.md": {
+      "id": "n0a8a6b00b5e1",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R07/article-III.md": {
+      "id": "nb5566fb8984f",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R08-yosou/article-II1.md": {
+      "id": "ne542468cb0e0",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R08-yosou/article-II2.md": {
+      "id": "n11815f9d9ce2",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R08-yosou/article-III.md": {
+      "id": "n4448dca0797f",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R08/article-II1.md": {
+      "id": "nf6e6195b962c",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R08/article-II2.md": {
+      "id": "n4c84f9500f9e",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-02_河川砂防/R08/article-III.md": {
+      "id": "n3f73de90ed77",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R03/article-II1.md": {
+      "id": "nedf89a91cba6",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R03/article-II2.md": {
+      "id": "nc793eb50cc36",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R03/article-III.md": {
+      "id": "n0881a019af8f",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R04/article-II1.md": {
+      "id": "nd72df5ee3465",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R04/article-II2.md": {
+      "id": "n0dc39bae798a",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R04/article-III.md": {
+      "id": "n656f3e2ed64c",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R05/article-II1.md": {
+      "id": "n93cd978c4235",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R05/article-II2.md": {
+      "id": "n963537408eae",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R05/article-III.md": {
+      "id": "nd1c380096f22",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R06/article-II1.md": {
+      "id": "nd1e7dd450821",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R06/article-II2.md": {
+      "id": "n14336171356b",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R06/article-III.md": {
+      "id": "neaaace3785d2",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R07/article-II1.md": {
+      "id": "nabc1ccd9e72f",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R07/article-II2.md": {
+      "id": "ndaa4a6d2aec3",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R07/article-III.md": {
+      "id": "n4a06fc8dbc31",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R08-yosou/article-II1.md": {
+      "id": "neb0cae7fce5a",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R08-yosou/article-II2.md": {
+      "id": "n7d0ea9365639",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R08-yosou/article-III.md": {
+      "id": "n6cadab07edf8",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R08/article-II1.md": {
+      "id": "ncb7fb0630e0d",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R08/article-II2.md": {
+      "id": "nb2d750bfa608",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-03_都市計画/R08/article-III.md": {
+      "id": "n81f259486b66",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R03/article-II1.md": {
+      "id": "nace4835eedb8",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R03/article-II2.md": {
+      "id": "n3357df0f454e",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R03/article-III.md": {
+      "id": "nab67908f5d88",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R04/article-II1.md": {
+      "id": "nca8949dd51aa",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R04/article-II2.md": {
+      "id": "n96b3bd56aeeb",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R04/article-III.md": {
+      "id": "n166586a43349",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R05/article-II1.md": {
+      "id": "nfbb996c643cf",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R05/article-II2.md": {
+      "id": "n087bf371d1e8",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R05/article-III.md": {
+      "id": "naa783d58c205",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R06/article-II1.md": {
+      "id": "n43c853b91347",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R06/article-II2.md": {
+      "id": "n129239f9c1db",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R06/article-III.md": {
+      "id": "n254c1194a46c",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R07/article-II1.md": {
+      "id": "n3f034e2f889f",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R07/article-II2.md": {
+      "id": "n90c1a25eba76",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R07/article-III.md": {
+      "id": "n0ed4e5d4dd17",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R08-yosou/article-II1.md": {
+      "id": "n9187e7396ccb",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R08-yosou/article-II2.md": {
+      "id": "n9f997f0c4ac7",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R08-yosou/article-III.md": {
+      "id": "n341b0076f917",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R08/article-II1.md": {
+      "id": "n858de00dcb6c",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R08/article-II2.md": {
+      "id": "n722adeca77cc",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-04_土質及び基礎/R08/article-III.md": {
+      "id": "n05eb031c1f4f",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R03/article-II1.md": {
+      "id": "n4b536927a5e0",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R03/article-II2.md": {
+      "id": "ne22d00b0e7a2",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R03/article-III.md": {
+      "id": "n39ae4bebe14f",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R04/article-II1.md": {
+      "id": "n7e3cb3711ffe",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R04/article-II2.md": {
+      "id": "nab991d6a3cd5",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R04/article-III.md": {
+      "id": "n455cbf0a6f8a",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R05/article-II1.md": {
+      "id": "nb5cf34ff481a",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R05/article-II2.md": {
+      "id": "nf5ce8808ee55",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R05/article-III.md": {
+      "id": "n6d8b1caa8f10",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R06/article-II1.md": {
+      "id": "ne7a81085ff01",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R06/article-II2.md": {
+      "id": "n22e35545b510",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R06/article-III.md": {
+      "id": "n07955b87fb0b",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R07/article-II1.md": {
+      "id": "n671ab2d75c1b",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R07/article-II2.md": {
+      "id": "nbab2d4603691",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R07/article-III.md": {
+      "id": "n8dc1d6634aa2",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/article-II1.md": {
+      "id": "nc5339dfd9d2e",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/article-II2.md": {
+      "id": "n2b0f92897bf5",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08-yosou/article-III.md": {
+      "id": "n4863a5b0659b",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08/article-II1.md": {
+      "id": "n7b5e252a5f20",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08/article-II2.md": {
+      "id": "nd92b376b1d98",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-05_鋼構造及びコンクリート/R08/article-III.md": {
+      "id": "nbec1d52f7ce2",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R03/article-II1.md": {
+      "id": "n2ba40dbf7829",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R03/article-II2.md": {
+      "id": "n783dce3314e0",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R03/article-III.md": {
+      "id": "n4c437543784a",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R04/article-II1.md": {
+      "id": "n885e6ae3beb9",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R04/article-II2.md": {
+      "id": "n763e063eab9f",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R04/article-III.md": {
+      "id": "nd025639d6697",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R05/article-II1.md": {
+      "id": "n132f4d1d4cb8",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R05/article-II2.md": {
+      "id": "n7b703556f9f7",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R05/article-III.md": {
+      "id": "n387bc30586d6",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R06/article-II1.md": {
+      "id": "n54b982bc44e4",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R06/article-II2.md": {
+      "id": "nb0438364485f",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R06/article-III.md": {
+      "id": "naefdce189773",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R07/article-II1.md": {
+      "id": "ndfdb0800f462",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R07/article-II2.md": {
+      "id": "nddd74430c395",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R07/article-III.md": {
+      "id": "n09be9089e1d9",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R08-yosou/article-II1.md": {
+      "id": "nac1ee98b8b8b",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R08-yosou/article-II2.md": {
+      "id": "nfff423285c77",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R08-yosou/article-III.md": {
+      "id": "n76a35d3c2113",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R08/article-II1.md": {
+      "id": "nde8ec38e1bf7",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R08/article-II2.md": {
+      "id": "n99dc4e825a72",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-06_施工計画/R08/article-III.md": {
+      "id": "n2038656117dc",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R03/article-II1.md": {
+      "id": "n4207f0e93c95",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R03/article-II2.md": {
+      "id": "n3fe26f2ea619",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R03/article-III.md": {
+      "id": "n308e3036f93e",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R04/article-II1.md": {
+      "id": "n3ca86e3357de",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R04/article-II2.md": {
+      "id": "n06791ef4958d",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R04/article-III.md": {
+      "id": "n22230cdeec20",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R05/article-II1.md": {
+      "id": "nbb36500d638d",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R05/article-II2.md": {
+      "id": "nda84ae7bf936",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R05/article-III.md": {
+      "id": "n7629b91a741e",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R06/article-II1.md": {
+      "id": "nca38c42109ef",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R06/article-II2.md": {
+      "id": "n9fa06c4c2c43",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R06/article-III.md": {
+      "id": "n194f08beebac",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R07/article-II1.md": {
+      "id": "n34561a93d08e",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R07/article-II2.md": {
+      "id": "n0b7b597d422b",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R07/article-III.md": {
+      "id": "n2a429546988d",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R08-yosou/article-II1.md": {
+      "id": "nb7d3c4731893",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R08-yosou/article-II2.md": {
+      "id": "n698f232bc702",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R08-yosou/article-III.md": {
+      "id": "n885b35a0de4c",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R08/article-II1.md": {
+      "id": "n891f78276f6c",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R08/article-II2.md": {
+      "id": "nad968483ec82",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-07_建設環境/R08/article-III.md": {
+      "id": "na15f68bf3f80",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R03/article-II1.md": {
+      "id": "n28e0be784ed6",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R03/article-II2.md": {
+      "id": "n9737b7737dd9",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R03/article-III.md": {
+      "id": "n638e44301c1f",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R04/article-II1.md": {
+      "id": "n8f2a4ca9a6a3",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R04/article-II2.md": {
+      "id": "n26f7fd3c0308",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R04/article-III.md": {
+      "id": "nf54279b546f7",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R05/article-II1.md": {
+      "id": "n6ec0b69f75d0",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R05/article-II2.md": {
+      "id": "ne2e235e94742",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R05/article-III.md": {
+      "id": "n0d1f16c1135e",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R06/article-II1.md": {
+      "id": "n19033f5172e4",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R06/article-II2.md": {
+      "id": "nc3184e84dc6b",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R06/article-III.md": {
+      "id": "ndd7b3933c8a2",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R07/article-II1.md": {
+      "id": "n40ae3709d884",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R07/article-II2.md": {
+      "id": "n1152ec79dbe0",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R07/article-III.md": {
+      "id": "n60406918595b",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08-yosou/article-II1.md": {
+      "id": "n6ea0a86911f4",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08-yosou/article-II2.md": {
+      "id": "n93d409ee67fb",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08-yosou/article-III.md": {
+      "id": "nbc7f930a7bd9",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08/article-II1.md": {
+      "id": "n849740549dff",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08/article-II2.md": {
+      "id": "n6cd31dc9f3c5",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-08_港湾及び空港/R08/article-III.md": {
+      "id": "ndebefeb944fc",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R03/article-II1.md": {
+      "id": "naaa766d0a2ff",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R03/article-II2.md": {
+      "id": "n123b13c13595",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R03/article-III.md": {
+      "id": "nb1fd167b3930",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R04/article-II1.md": {
+      "id": "n49faeab182cf",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R04/article-II2.md": {
+      "id": "n1d29b4c1f636",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R04/article-III.md": {
+      "id": "n5704dfc67066",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R05/article-II1.md": {
+      "id": "n771dab94c271",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R05/article-II2.md": {
+      "id": "nf6179d355fed",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R05/article-III.md": {
+      "id": "na0b1573c5fcf",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R06/article-II1.md": {
+      "id": "n1984e17eeb54",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R06/article-II2.md": {
+      "id": "nff82dd7df482",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R06/article-III.md": {
+      "id": "n9254d13a876e",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R07/article-II1.md": {
+      "id": "nb13537790771",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R07/article-II2.md": {
+      "id": "n097236ad6336",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R07/article-III.md": {
+      "id": "nce6738ce5f89",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R08-yosou/article-II1.md": {
+      "id": "n925da9ad94e0",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R08-yosou/article-II2.md": {
+      "id": "na4eeb78b55b0",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R08-yosou/article-III.md": {
+      "id": "n26297aa46164",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R08/article-II1.md": {
+      "id": "n13d4168399f9",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R08/article-II2.md": {
+      "id": "n9fc82753f2ee",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-09_電力土木/R08/article-III.md": {
+      "id": "ndfa29476367f",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R03/article-II1.md": {
+      "id": "n94ee119b3cb9",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R03/article-II2.md": {
+      "id": "n82d4eca32241",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R03/article-III.md": {
+      "id": "nb90bd267149a",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R04/article-II1.md": {
+      "id": "ncfe9282efcd9",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R04/article-II2.md": {
+      "id": "n578c05c6e283",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R04/article-III.md": {
+      "id": "n0de486cd01cf",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R05/article-II1.md": {
+      "id": "n47dfb60d52ec",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R05/article-II2.md": {
+      "id": "n2caf4299437a",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R05/article-III.md": {
+      "id": "n9d9bdcfa422f",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R06/article-II1.md": {
+      "id": "n42bfa964435f",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R06/article-II2.md": {
+      "id": "n03caa00cb71e",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R06/article-III.md": {
+      "id": "n329e9700404a",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R07/article-II1.md": {
+      "id": "n4b921418b0ec",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R07/article-II2.md": {
+      "id": "n1e9c9d93f596",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R07/article-III.md": {
+      "id": "n64ae7892e25c",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R08-yosou/article-II1.md": {
+      "id": "n44418c163b26",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R08-yosou/article-II2.md": {
+      "id": "ncf693e43a180",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R08-yosou/article-III.md": {
+      "id": "n31042910b6fa",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R08/article-II1.md": {
+      "id": "nb70dff660594",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R08/article-II2.md": {
+      "id": "nf1531b01dc71",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-10_鉄道/R08/article-III.md": {
+      "id": "n7a618a6dadf7",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R03/article-II1.md": {
+      "id": "n04a072374e37",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R03/article-II2.md": {
+      "id": "nd3a547a69423",
+      "year": "r03",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R03/article-III.md": {
+      "id": "n6c286f187e36",
+      "year": "r03",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R04/article-II1.md": {
+      "id": "nffa65bb2f698",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R04/article-II2.md": {
+      "id": "nc91789634fa9",
+      "year": "r04",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R04/article-III.md": {
+      "id": "n494cfb0cfcfc",
+      "year": "r04",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R05/article-II1.md": {
+      "id": "nba39acf74674",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R05/article-II2.md": {
+      "id": "n0692df0d0020",
+      "year": "r05",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R05/article-III.md": {
+      "id": "n1ccd5f3b9e20",
+      "year": "r05",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R06/article-II1.md": {
+      "id": "n73bea5f5573f",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R06/article-II2.md": {
+      "id": "na54f986161d1",
+      "year": "r06",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R06/article-III.md": {
+      "id": "n795d5eaaf410",
+      "year": "r06",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R07/article-II1.md": {
+      "id": "nda0f0de32ff3",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R07/article-II2.md": {
+      "id": "nb45d158f2fd9",
+      "year": "r07",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R07/article-III.md": {
+      "id": "n77e352751e97",
+      "year": "r07",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R08-yosou/article-II1.md": {
+      "id": "n032d23ed032e",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R08-yosou/article-II2.md": {
+      "id": "ne1f0b3082f6b",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R08-yosou/article-III.md": {
+      "id": "n1aef26488a93",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R08/article-II1.md": {
+      "id": "n1c5b03884d98",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-1"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R08/article-II2.md": {
+      "id": "nea89b596ed86",
+      "year": "r08",
+      "kind": "past",
+      "section": "II-2"
+    },
+    "content/note/技術士建設部門/magazines/BK-11_トンネル/R08/article-III.md": {
+      "id": "n94a453dffbfa",
+      "year": "r08",
+      "kind": "past",
+      "section": "III"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R03/article.md": {
+      "id": "nb1ddc4eb7622",
+      "year": "r03",
+      "kind": "past",
+      "section": "I"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R04/article.md": {
+      "id": "n8d72cf82ca72",
+      "year": "r04",
+      "kind": "past",
+      "section": "I"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R05/article.md": {
+      "id": "n7c4de5d27342",
+      "year": "r05",
+      "kind": "past",
+      "section": "I"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R06/article.md": {
+      "id": "n149dd5284f51",
+      "year": "r06",
+      "kind": "past",
+      "section": "I"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R07/article.md": {
+      "id": "n6cbd95df5aad",
+      "year": "r07",
+      "kind": "past",
+      "section": "I"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-1/article.md": {
+      "id": "n6b2feea921ee",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "①担い手確保 × 建設DX・生産性革命"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-2/article.md": {
+      "id": "n0174f5234557",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "②気候変動適応・国土強靱化・防災"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-3/article.md": {
+      "id": "n05deb788626f",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "③インフラ老朽化のアセットマネジメント深化"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-4/article.md": {
+      "id": "ne5a0462bd180",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "④カーボンニュートラル・GX"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-5/article.md": {
+      "id": "ndcab74303a04",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "⑤持続可能な国土・地域づくり"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08-yosou-6/article.md": {
+      "id": "n943bde735946",
+      "year": "r08",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "⑥インフラDX・データ活用による生産性向上と質の確保"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R08/article.md": {
+      "id": "nffbdcd25eaf7",
+      "year": "r08",
+      "kind": "past",
+      "section": "I"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-1/article.md": {
+      "id": "n0e4344657700",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "①インフラマネジメントへの戦略的転換"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-2/article.md": {
+      "id": "n40a315190fcf",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "②地下インフラの安全確保と道路陥没の防止"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-3/article.md": {
+      "id": "n7525e8b31c5a",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "③経済成長を牽引するインフラと既存ストックの再構築"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-4/article.md": {
+      "id": "necdfe4e6ca0f",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "④AI・フィジカルAIの社会実装と技術者の役割"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-5/article.md": {
+      "id": "n1d9c77b9f540",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "⑤巨大地震に備える事前防災"
+    },
+    "content/note/技術士建設部門/magazines/BK-I_必須科目I/R09-yosou-6/article.md": {
+      "id": "n81eed6bfbebf",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "I",
+      "theme": "⑥物流と地域交通を支えるネットワークの再構築"
+    },
+    "note:n0498440dc418": {
+      "id": "n0498440dc418",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n1a8032718367": {
+      "id": "n1a8032718367",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n31f7657c70f9": {
+      "id": "n31f7657c70f9",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n360f5f24819a": {
+      "id": "n360f5f24819a",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n3e551c3a2792": {
+      "id": "n3e551c3a2792",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n474dfc3db33b": {
+      "id": "n474dfc3db33b",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n4d3971296efb": {
+      "id": "n4d3971296efb",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n4d9144606fad": {
+      "id": "n4d9144606fad",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n4e18bd469fbb": {
+      "id": "n4e18bd469fbb",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n4e5a5b3c58a0": {
+      "id": "n4e5a5b3c58a0",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n4f1652529a01": {
+      "id": "n4f1652529a01",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n592381a886bd": {
+      "id": "n592381a886bd",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n624f82da9308": {
+      "id": "n624f82da9308",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n7a3129185f82": {
+      "id": "n7a3129185f82",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n7c4f616d47e0": {
+      "id": "n7c4f616d47e0",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n7ca7ebfd5e20": {
+      "id": "n7ca7ebfd5e20",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n7d30d3a1b1e5": {
+      "id": "n7d30d3a1b1e5",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n82cd5d4fdcef": {
+      "id": "n82cd5d4fdcef",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n855b11a6fd18": {
+      "id": "n855b11a6fd18",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n8817956b1679": {
+      "id": "n8817956b1679",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:n8cc54efe0a80": {
+      "id": "n8cc54efe0a80",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n937dafeff417": {
+      "id": "n937dafeff417",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:n95674daa57b1": {
+      "id": "n95674daa57b1",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:n9cd613a68098": {
+      "id": "n9cd613a68098",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:na10f27cf0d65": {
+      "id": "na10f27cf0d65",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:nb16738b3fd8a": {
+      "id": "nb16738b3fd8a",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:nb69b055d9f48": {
+      "id": "nb69b055d9f48",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:nc2df7084b3b6": {
+      "id": "nc2df7084b3b6",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-2"
+    },
+    "note:nc6ff1c068aac": {
+      "id": "nc6ff1c068aac",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:ne5efcf355927": {
+      "id": "ne5efcf355927",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:ne91bf2a33f2b": {
+      "id": "ne91bf2a33f2b",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "II-1"
+    },
+    "note:nf0b1f381c51d": {
+      "id": "nf0b1f381c51d",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    },
+    "note:nfd3fbd0af97a": {
+      "id": "nfd3fbd0af97a",
+      "year": "r09",
+      "kind": "yosou",
+      "section": "III"
+    }
+  }
+}

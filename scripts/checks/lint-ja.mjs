@@ -23,7 +23,7 @@
 // node scripts/checks/lint-ja.mjs --files <a.mdx> … — 指定した MDX だけを staged と同じ判定で検査（違反で exit 1）。コミット前・サブエージェントの自己確認用（stage できない担当でも pre-commit と同じ結果を見られる）
 
 import { execFileSync, spawnSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, relative, resolve, sep } from 'node:path';
 import { createRequire } from 'node:module';
@@ -31,6 +31,7 @@ import { hasOfficialQuestionMark, officialTextRanges, restoreOfficialText } from
 import { readMdxFile, writeMdxFile } from '../lib/mdx-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 // in-process でも呼べるよう run() に包んである（DN-0688・pre-commit-dispatch が import して呼ぶ）。
 // process.argv / process.exit / process.exitCode は runBody が渡す __argv / __exit / __status への読み替え。
@@ -69,17 +70,7 @@ const stagedMdxFiles = () => diffMdxFiles(['--cached']);
 const changedMdxFiles = (base) => diffMdxFiles([base, 'HEAD']);
 
 function allMdxFiles(dir) {
-  const results = [];
-  for (const entry of readdirSync(dir)) {
-    const full = join(dir, entry);
-    const stat = statSync(full);
-    if (stat.isDirectory()) {
-      results.push(...allMdxFiles(full));
-    } else if (SCAN_EXT.test(entry)) {
-      results.push(full);
-    }
-  }
-  return results;
+  return listFiles(dir, { followLinks: true, match: (_path, name) => SCAN_EXT.test(name) });
 }
 
 // pre-commit の中（CI の bot の commit を含む）は staged を見る。CI の比較元との差分を見るのは quality-audit から呼ばれたときだけ

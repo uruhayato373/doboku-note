@@ -249,6 +249,20 @@ const CoconalaOrderRow = z
       .array(z.object({ file: z.string(), sha256: sha256.nullable(), builtAt: isoTime('作成日時').nullable() }).strict())
       .describe('納品した成果物'),
     tensakuMinutes: count('最終赤入れの所要時間（分）').nullable().optional(),
+    works: z
+      .array(
+        z
+          .object({
+            kind: z.enum(['first', 'resubmit']).describe('first=新しい答案、resubmit=書き直しの再提出'),
+            receivedAt: isoTime('答案を受け取った日時'),
+            dueAt: isoTime('約束した返却期限（受領から数える。返信期限とは別）').nullable(),
+            returnedAt: isoTime('返却した日時').nullable().describe('未返却は null'),
+            minutes: count('最終赤入れの所要時間（分）').nullable().describe('測っていないものは null。0 は 0 分'),
+          })
+          .strict(),
+      )
+      .optional()
+      .describe('添削 1 本ごとの記録（月額の複数本と再提出を分ける）'),
     memo: z.string().optional(),
     verdict: z
       .object({
@@ -303,6 +317,10 @@ const CoconalaOrderRow = z
   .superRefine((o, ctx) => {
     if (o.status !== 'received' && !o.deliveredAt) flag(ctx, ['deliveredAt'], `status が ${o.status} なのに納品日時が無い`);
     if (o.deliveredAt && jstDayOf(o.deliveredAt) < o.date) flag(ctx, ['deliveredAt'], `納品日時 ${o.deliveredAt} が販売日 ${o.date} より前`);
+    (o.works ?? []).forEach((w, i) => {
+      if (w.returnedAt && toMs(w.returnedAt) < toMs(w.receivedAt)) flag(ctx, ['works', i, 'returnedAt'], '返却日時が受領日時より前');
+      if (w.dueAt && toMs(w.dueAt) < toMs(w.receivedAt)) flag(ctx, ['works', i, 'dueAt'], '返却期限が受領日時より前');
+    });
     if (o.quote && toMs(o.quote.proposedAt) > toMs(o.quote.purchasedAt)) flag(ctx, ['quote', 'proposedAt'], '見積りの提案日時が購入日時より後');
     const r = o.rating;
     if (r?.comment != null && r.commentChars !== [...r.comment].length) flag(ctx, ['rating', 'commentChars'], `commentChars ${r.commentChars} がコメントの字数 ${[...r.comment].length} と合わない`);
@@ -501,6 +519,7 @@ const AutoMeasurement = z
     salesLedgerThrough: jstDate('売上台帳の最終販売日（売上の指標だけ）').nullable().optional(),
     deltaPct: z.number().nullable().describe('日あたりの変化率（%）。順位は差'),
     verdictHint: z.string().describe('判定の目安（裁定ではない）。語彙は experiment-measure.mjs の verdictHint'),
+    constraints: z.array(z.string()).optional().describe('売上の実験だけ。同じ期間に重なった価格・題名・説明・収録の変更など、単独の効果と読めない理由（product-change-log.mjs）'),
   })
   .strict();
 
@@ -1695,7 +1714,7 @@ export const ExamCalendar = z
           label: z.string().min(1).describe('公式名称'),
           year: z.number().int().min(2000),
           source: z.string().url().describe('公式の発表ページ'),
-          events: z.record(z.string().min(1), z.object({ label: z.string().min(1), date: jstDate('日付'), kind: z.string().min(1) }).strict()).describe('日付が確定した日程'),
+          events: z.record(z.string().min(1), z.object({ label: z.string().min(1), date: jstDate('日付'), kind: z.string().min(1), status: z.enum(['postponed', 'unconfirmed']).optional().describe('延期・未確認（サイトの発表・締切の案内が公式確認の文に切り替わる）') }).strict()).describe('日付が確定した日程'),
           periods: z.record(z.string().min(1), z.object({ label: z.string().min(1), window: z.string().min(1) }).strict()).optional().describe('日付が未発表の日程（期間の文言）'),
           verification: calendarVerification,
           note: z.string().min(1).optional(),

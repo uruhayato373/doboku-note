@@ -1,0 +1,31 @@
+{
+  "kind": "review",
+  "qualification": "all",
+  "cadence": "monthly",
+  "period": {
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30"
+  },
+  "status": "complete",
+  "snapshot": "data/business/records/snapshot-2026-12-25T02-05-43-813Z-0f991de9-e350-4dbb-86d2-e6cae40df08b.json",
+  "supersedes": "data/business/records/review-2026-11-30T21-29-22-167Z-96051cfd-a794-479a-abb0-41c15c11384b.json",
+  "qualificationsReviewed": [
+    "civil-construction-1",
+    "pe-comprehensive-management",
+    "pe-construction",
+    "rccm"
+  ],
+  "findings": "11 月の受取額は確定 ¥171,809（note ¥129,169・KDP ¥35,230・ココナラ ¥7,410）で、目標 ¥100,000 を超えた。10 月の確定 ¥67,991 の約 2.5 倍。資格別は建設部門 ¥60,883・コンクリート主任技士 ¥53,273・総監 ¥29,805・上下水道 ¥8,341・技術士一次 ¥6,896・コンクリート技士 ¥5,879 の順で、資格別の和と受取額の差は 0、未帰属は 0 件。1級土木は KDP の ¥1,719 だけ、RCCM は ¥0。費用は ¥47,282（按分前の全額）。承認済みの広告報酬は A8 の ¥100、AdSense は未計測。初回購入から 30 日以内に同じ資格の教材を買い足した人は、確定した対象 202 人のうち 24 人（11/30 までの台帳・ゲストと会員を除く）。",
+  "decision": "目標 ¥100,000 は、試験期の 1 か月だけで上げず据え置く。11 月の増加は、主任技士（11/22 試験）と技術士の筆記の合否発表（11/4）の時期と重なり、施策の効果とは分けられない。11/30 の技術士の値上げ（EXP-069）は 11 月の販売にほぼ入っていないので、価格の判定には使わない。重点 4 資格は変えない。1級土木と RCCM の販売 0 件は、試験の後の時期として扱い、原因は未確認のまま残す。",
+  "nextAction": "(1) 12 月の受取額は KDP の確定後（1/16 以降）に同じ手順で記録する。(2) 12 月の販売が確定する 1/2 以降に、買い足しと形式別の販売を npm run qualification-receipts と npm run compare-note-sales で読む。(3) AdSense の 11/23 以降の収益を集計し、欠測の理由を分ける（DN-1379）。",
+  "experimentIds": [
+    "EXP-069",
+    "EXP-063",
+    "EXP-054",
+    "EXP-055"
+  ],
+  "nextReviewDate": "2027-01-04",
+  "schemaVersion": 1,
+  "createdAt": "2026-12-25T02:05:45.710Z",
+  "strategyHash": "cb489135745c989d2334dd38506ceff2e607b3e3cc8963f9db48b368cec91b9f"
+}

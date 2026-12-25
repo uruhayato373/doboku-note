@@ -461,7 +461,7 @@ function loadAutomation(root: string, cadenceId: 'weekly' | 'monthly', key: stri
 /** 回の選択（月次＝月・週次＝週）。各回に判定を添える。 */
 export function RunPicker({ base, options, selected }: { base: string; options: RunOption[]; selected: string }) {
   return (
-    <TabsList aria-label="回">
+    <TabsList aria-label="回" className="max-w-full justify-start overflow-x-auto">
       {options.map((o, i) => (
         <TabsTrigger key={o.key} href={i === 0 ? base : `${base}?run=${o.key}`} active={o.key === selected}>
           {o.label}
