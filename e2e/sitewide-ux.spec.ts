@@ -69,3 +69,21 @@ test('検索の資格・ページが再読み込みと戻るで復元され、�
   await page.reload();
   await expect(page.locator('main input[type="text"]')).toHaveValue('');
 });
+
+test('記事カードの画像が 1 枚も読めなくても、代わりを試すのを有限回でやめる', async ({ page }) => {
+  // 候補が尽きたあとも試し続けると、見た目は変わらないまま計算が止まらず、端末が重くなる
+  await page.addInitScript(() => {
+    const decode = HTMLImageElement.prototype.decode;
+    (window as unknown as { decodes: number }).decodes = 0;
+    HTMLImageElement.prototype.decode = function () { (window as unknown as { decodes: number }).decodes += 1; return decode.call(this); };
+  });
+  await page.route((url) => /\.(webp|png|jpe?g|avif)$/.test(url.pathname), (route) => route.abort());
+  await page.goto('/exam/pe-construction', { waitUntil: 'domcontentloaded' });
+  await page.evaluate(() => { for (const image of document.images) image.loading = 'eager'; });
+  await expect.poll(() => page.locator('[data-thumb-frame][hidden]').count()).toBeGreaterThan(0);
+  const count = () => page.evaluate(() => (window as unknown as { decodes: number }).decodes);
+  await page.waitForTimeout(1500);
+  const settled = await count();
+  await page.waitForTimeout(1000);
+  expect(await count()).toBe(settled);
+});
