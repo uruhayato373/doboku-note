@@ -23809,6 +23809,26 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1545",
+      "at": "2026-12-26",
+      "task": "答案8本の配布PDFに、本文では直した制度の誤りが残っている",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-25",
+      "executor": "claude",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "8本の添付を新しいPDFへ差し替え。公開APIで本文・リンク・題名・価格・公開状態が前後で同じ、有料側の添付は各1件・無料側0件、check-note-pdf-textで8本の不一致0、Drive登録8件のsha256一致",
+      "commit": "b939b5a80c41",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-pdf-text"
+      },
+      "plan": null
     }
   ]
 }
