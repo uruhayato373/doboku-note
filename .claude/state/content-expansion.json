@@ -46678,19 +46678,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:01",
           "need": "測量士の計算「基礎計算の立て直し」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、16問の型を照合。途中式つきで扱う12・考え方だけ4・扱いなし0。不足の型は DN-1358。",
+          "reason": "2026-12-25、16問の型を照合。途中式つきで扱う12・考え方だけ4・扱いなし0。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 13〜30 頁（第1章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "数値を代入した途中式と表で手順を追えるので、図は足さない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -46719,7 +46719,7 @@
             },
             {
               "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
-              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+              "sha256": "9f0f82db5edc537d588db0790a70dfe4fba4aa85a5dad8e929f887d48c48b9df"
             },
             {
               "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
@@ -46744,6 +46744,10 @@
             {
               "path": "content/site/surveyor/primary-r08/article.mdx",
               "sha256": "ae8ce4a30375689f7eacd077c4e6ef0e88c300ff3f2b206733ead494bea55ac5"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-zahyo-suijun/article.mdx",
+              "sha256": "9193cc52bedb304c015bbbecb74bf33e2997c072c52dfc09069692dec167f711"
             }
           ],
           "backlogIds": [
@@ -46754,19 +46758,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:02",
           "need": "測量士の計算「座標・方向角・面積・精度」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、20問の型を照合。途中式つきで扱う11・考え方だけ9・扱いなし0。不足の型は DN-1358。",
+          "reason": "2026-12-25、20問の型を照合。途中式つきで扱う11・考え方だけ9・扱いなし0。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 31〜72 頁（第2章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "数値を代入した途中式と表で手順を追えるので、図は足さない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -46791,7 +46795,7 @@
             },
             {
               "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
-              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+              "sha256": "9f0f82db5edc537d588db0790a70dfe4fba4aa85a5dad8e929f887d48c48b9df"
             },
             {
               "path": "content/site/surveyor/primary-r06/article.mdx",
@@ -46800,6 +46804,10 @@
             {
               "path": "content/site/surveyor/primary-r07/article.mdx",
               "sha256": "0989b01118f8d4e9d43119e4c7de12a66fa665cb697f91339addba5d1dd5dce7"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-zahyo-suijun/article.mdx",
+              "sha256": "9193cc52bedb304c015bbbecb74bf33e2997c072c52dfc09069692dec167f711"
             }
           ],
           "backlogIds": [
@@ -46810,19 +46818,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:03",
           "need": "測量士の計算「水準・調整・距離補正」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、16問の型を照合。途中式つきで扱う6・考え方だけ10・扱いなし0。不足の型は DN-1358。",
+          "reason": "2026-12-25、16問の型を照合。途中式つきで扱う6・考え方だけ10・扱いなし0。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 73〜106 頁（第3章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "created",
+            "reason": "要点を自作の図にした。原本の図は流用しない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -46847,7 +46855,7 @@
             },
             {
               "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
-              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+              "sha256": "9f0f82db5edc537d588db0790a70dfe4fba4aa85a5dad8e929f887d48c48b9df"
             },
             {
               "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
@@ -46860,6 +46868,18 @@
             {
               "path": "content/site/surveyor/primary-r06/article.mdx",
               "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-zahyo-suijun/article.mdx",
+              "sha256": "9193cc52bedb304c015bbbecb74bf33e2997c072c52dfc09069692dec167f711"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-zahyo-suijun/img/figure-turning-point.svg",
+              "sha256": "78673b3643ca09699d17767dd8e4bd87b227673168a6ef1fdd1e501cc2fd2422"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-zahyo-suijun/img/figure-distance-chain.svg",
+              "sha256": "aa6ffb5e3f74792f8c8a569c64b7e088295f23fe62d6b099c472fe05df74718f"
             }
           ],
           "backlogIds": [
@@ -46870,19 +46890,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:04",
           "need": "測量士の計算「GNSS・三次元の計算」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、10問の型を照合。途中式つきで扱う1・考え方だけ9・扱いなし0。不足の型は DN-1358。",
+          "reason": "2026-12-25、10問の型を照合。途中式つきで扱う1・考え方だけ9・扱いなし0。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 107〜128 頁（第4章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "created",
+            "reason": "要点を自作の図にした。原本の図は流用しない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -46908,6 +46928,14 @@
             {
               "path": "content/site/surveyor/primary-r08/article.mdx",
               "sha256": "ae8ce4a30375689f7eacd077c4e6ef0e88c300ff3f2b206733ead494bea55ac5"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-gnss-shashin/article.mdx",
+              "sha256": "3cd8083bd44057cd4d0607c63da8fe7164d56d9b14442c3cc4a0a5e36fd868fb"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-gnss-shashin/img/figure-1.svg",
+              "sha256": "3426b0a4731d14c33206938f1993dc07b36693045c66886a9a5c2a1fb75a139a"
             }
           ],
           "backlogIds": [
@@ -46918,19 +46946,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:05",
           "need": "測量士の計算「写真・点群」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、14問の型を照合。途中式つきで扱う4・考え方だけ10・扱いなし0。不足の型は DN-1358。",
+          "reason": "2026-12-25、14問の型を照合。途中式つきで扱う4・考え方だけ10・扱いなし0。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 129〜158 頁（第5章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "created",
+            "reason": "要点を自作の図にした。原本の図は流用しない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -46968,6 +46996,14 @@
             {
               "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
               "sha256": "d9a14812ccb7f2ac131f996c0f1b5ce90a64aea6d066eb724d2c90e5c46744c9"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-gnss-shashin/article.mdx",
+              "sha256": "3cd8083bd44057cd4d0607c63da8fe7164d56d9b14442c3cc4a0a5e36fd868fb"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-gnss-shashin/img/figure-2.svg",
+              "sha256": "1f2ea4ade9cfc33f46f2aaf778a6afe8c69256f86ba26864cef6a5ee810d08eb"
             }
           ],
           "backlogIds": [
@@ -46978,19 +47014,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:06",
           "need": "測量士の計算「路線・土量」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、14問の型を照合。途中式つきで扱う3・考え方だけ10・扱いなし1。不足の型は DN-1358。",
+          "reason": "2026-12-25、14問の型を照合。途中式つきで扱う3・考え方だけ10・扱いなし1。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 159〜188 頁（第6章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "created",
+            "reason": "要点を自作の図にした。原本の図は流用しない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -47016,6 +47052,18 @@
             {
               "path": "content/site/surveyor/primary-r08/article.mdx",
               "sha256": "ae8ce4a30375689f7eacd077c4e6ef0e88c300ff3f2b206733ead494bea55ac5"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-rosen-doryou/article.mdx",
+              "sha256": "2607946f99f172eb4da1f453bb8ff079fd402ce1d55eefc45f17832e1c8eaf07"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-rosen-doryou/img/figure-1.svg",
+              "sha256": "8478aacd7af44bfc6e7edd09208fcc0f8e2afd1882285152f785f62780c6bdc6"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-rosen-doryou/img/figure-2.svg",
+              "sha256": "42ee3af47c2017af730389c9ee40509e45104f36b704c83aa94d775cac5a87a5"
             }
           ],
           "backlogIds": [
@@ -47026,19 +47074,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:07",
           "need": "測量士の計算「地図・画像・品質」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、6問の型を照合。途中式つきで扱う2・考え方だけ3・扱いなし1。不足の型は DN-1358。",
+          "reason": "2026-12-25、6問の型を照合。途中式つきで扱う2・考え方だけ3・扱いなし1。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 189〜202 頁（第7章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "数値を代入した途中式と表で手順を追えるので、図は足さない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -47051,7 +47099,7 @@
             },
             {
               "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
-              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+              "sha256": "9f0f82db5edc537d588db0790a70dfe4fba4aa85a5dad8e929f887d48c48b9df"
             },
             {
               "path": "content/site/surveyor/primary-r05/article.mdx",
@@ -47060,6 +47108,10 @@
             {
               "path": "content/site/surveyor/primary-r07/article.mdx",
               "sha256": "0989b01118f8d4e9d43119e4c7de12a66fa665cb697f91339addba5d1dd5dce7"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-rosen-doryou/article.mdx",
+              "sha256": "2607946f99f172eb4da1f453bb8ff079fd402ce1d55eefc45f17832e1c8eaf07"
             }
           ],
           "backlogIds": [
@@ -47070,19 +47122,19 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:08",
           "need": "測量士の計算「複合計算」を、図から式を選んで解く",
-          "content": "partial",
+          "content": "covered",
           "evidenceLevel": "body-reviewed",
-          "reason": "2026-12-25、4問の型を照合。途中式つきで扱う0・考え方だけ3・扱いなし1。不足の型は DN-1358。",
+          "reason": "2026-12-25、4問の型を照合。途中式つきで扱う0・考え方だけ3・扱いなし1。不足していた型は、自作の数値による途中式を計算ガイドに書き、別の担当が全問を再計算した。",
           "locators": [
             "紙版 203〜212 頁（第8章）"
           ],
           "visual": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "数値を代入した途中式と表で手順を追えるので、図は足さない。"
           },
           "derivative": {
-            "decision": "unreviewed",
-            "reason": "不足の型を書くときに決める。"
+            "decision": "unnecessary",
+            "reason": "長い途中式が中心で短い投稿に向かない。サイトの計算ガイドで扱う。"
           },
           "artifacts": [
             {
@@ -47108,6 +47160,10 @@
             {
               "path": "content/site/surveyor/primary-r06/article.mdx",
               "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            },
+            {
+              "path": "content/site/surveyor/guide-keisan-rosen-doryou/article.mdx",
+              "sha256": "2607946f99f172eb4da1f453bb8ff079fd402ce1d55eefc45f17832e1c8eaf07"
             }
           ],
           "backlogIds": [
