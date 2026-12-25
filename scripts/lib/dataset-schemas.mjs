@@ -501,6 +501,7 @@ const AutoMeasurement = z
     salesLedgerThrough: jstDate('売上台帳の最終販売日（売上の指標だけ）').nullable().optional(),
     deltaPct: z.number().nullable().describe('日あたりの変化率（%）。順位は差'),
     verdictHint: z.string().describe('判定の目安（裁定ではない）。語彙は experiment-measure.mjs の verdictHint'),
+    constraints: z.array(z.string()).optional().describe('売上の実験だけ。同じ期間に重なった価格・題名・説明・収録の変更など、単独の効果と読めない理由（product-change-log.mjs）'),
   })
   .strict();
 

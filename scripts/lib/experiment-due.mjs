@@ -53,7 +53,7 @@ export function judgeExperiment(e, nowMs = Date.now(), t = DEFAULT_THRESHOLDS) {
   const finalAuto = (e.measurements ?? []).filter((m) => m?.source === 'auto' && m.complete);
   if ((st === 'running' || st === 'measuring') && finalAuto.length) {
     const m = finalAuto.at(-1);
-    reasons.push({ kind: 'VERDICT_DUE', detail: `自動計測の事後窓が完了（${m.metric} ${m.pre?.value ?? '—'}→${m.post?.value ?? '—'}・目安 ${m.verdictHint}）。裁定して close する` });
+    reasons.push({ kind: 'VERDICT_DUE', detail: `自動計測の事後窓が完了（${m.metric} ${m.pre?.value ?? '—'}→${m.post?.value ?? '—'}・目安 ${m.verdictHint}${m.constraints?.length ? `・単独の効果と読めない: ${m.constraints.join(' / ')}` : ''}）。裁定して close する` });
   }
   const pending = Array.isArray(e.pending_user_actions) ? e.pending_user_actions : [];
   if (pending.length > 0 && st !== 'done' && st !== 'abandoned') {
