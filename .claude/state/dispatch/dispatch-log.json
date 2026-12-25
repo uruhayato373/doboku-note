@@ -23257,6 +23257,34 @@
       "note": "波ごとの公開・切り戻しの手順は依頼書フォルダの証拠/D35-波の公開手順.mdに置いた",
       "verification": null,
       "commit": "2e7d6c4aff25"
+    },
+    {
+      "id": "DN-1409",
+      "at": "2026-12-25",
+      "task": "過去問の原典待ち（1級土木 一次の公式キー 24 件・解説と図の要照合・コンクリート主任技士の未収録問題）を、原典が手に入ったものから照合する",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "主任技士の未収録22問は原典が手元にある。書籍2022年版（Drive vault）の平成25年度はPDF127〜133頁（印字264〜277）、平成24年度の問14・16〜18はPDF136〜137頁（印字282〜285）。次は頁画像を目視して書き起こし、別の担当が正答と照合する",
+      "verification": null,
+      "commit": "22dbb5c102ca"
+    },
+    {
+      "id": "DN-0110",
+      "at": "2026-12-25",
+      "task": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-21",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "update-youtube-authority-metadata を --commit で流すと、承認済み・予約済みの動画の概要欄も旧い表記へ書き換わる（177件中101件・読み取りだけで再現）。使う前に対象を未承認の動画へ絞る",
+      "verification": null,
+      "commit": "22dbb5c102ca"
     }
   ]
 }
