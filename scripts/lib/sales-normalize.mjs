@@ -75,6 +75,7 @@ const OLD_MAGAZINE_TITLES = new Map([
   ['技術士 建設部門｜建設環境 選択科目 模範解答集 R3-R8', 'pe-construction-environment-magazine'],
   ['技術士 建設部門｜港湾空港 選択科目 模範解答集 R3-R8', 'pe-construction-port-airport-magazine'],
   ['技術士 建設部門｜電力土木 選択科目 模範解答集 R3-R8', 'pe-construction-power-civil-magazine'],
+  ['技術士 建設部門｜必須科目I 模範解答集 R3-R8', 'pe-construction-required-magazine'],
   ['技術士 総監｜記述式 R8予想問題集 2026最終予想', 'r8-essay-forecast'],
   ['技術士 総監 記述式 完全パック｜21ペルソナ222記事', 'essay-complete-pack'],
 ]);
