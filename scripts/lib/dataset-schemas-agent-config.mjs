@@ -89,6 +89,9 @@ const MagazineCtaBaseline = z
 
 const noteAllowEntry = z.object({ noteId: z.string().regex(/^n[0-9a-f]{12}$/, 'note の記事 id'), title: text, reason: text }).strict();
 const NoteAttachmentsAllow = z.object({ _doc: note('説明'), _added: day, entries: z.array(noteAllowEntry) }).strict();
+const NotePdfTextBaseline = z
+  .object({ _doc: note('説明'), known: z.record(text, z.array(z.string().regex(/^[0-9a-f]{12}$/)).min(1)) })
+  .strict();
 const NoteIntroBenefitAllow = z
   .object({ _doc: note('説明'), _added: day, _caution: text, entries: z.array(noteAllowEntry) })
   .strict();
@@ -271,6 +274,7 @@ export const AGENT_CONFIG_SCHEMAS = {
   'note-live-tags-allow.json': NoteLiveTagsAllow,
   'note-overclaim-baseline.json': NoteOverclaimBaseline,
   'note-paid-cta-pending.json': NotePaidCtaPending,
+  'note-pdf-text-baseline.json': NotePdfTextBaseline,
   'note-public-view.json': NotePublicView,
   'note-structure-allow.json': NoteStructureAllow,
   'playwright-auth-profiles.json': PlaywrightAuthProfiles,

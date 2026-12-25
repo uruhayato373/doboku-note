@@ -271,6 +271,7 @@
     "lint:ja:all": "node scripts/checks/lint-ja.mjs --all",
     "check-memory": "node scripts/checks/check-memory.mjs",
     "check-note-attachments": "node scripts/checks/check-note-attachments.mjs",
+    "check-note-pdf-text": "node scripts/checks/check-note-pdf-text.mjs",
     "check-note-attachments:live": "node scripts/checks/check-note-attachments.mjs --live",
     "check-note-boundary": "node scripts/checks/check-note-boundary.mjs",
     "check-rccm-essay": "node scripts/checks/check-rccm-essay.mjs",
