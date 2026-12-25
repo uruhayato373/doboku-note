@@ -17,6 +17,7 @@ import { R2_PUBLIC_HOST, SITE_HOST } from '../../../lib/site-identity.mjs';
 import { classifyExternalLink, extractExternalUrlsFromText, summarizeExternalLinks } from '../../../lib/external-link-results.mjs';
 import { parseCliArgs } from '../../../lib/cli-args.mjs';
 import { writeJson } from '../../../lib/json-io.mjs';
+import { listFiles } from '../../../lib/fs-walk.mjs';
 
 const args = parseCliArgs({ concurrency: { type: 'integer', default: 10 }, report: { type: 'string' } });
 const postsDir = SITE_CONTENT_ROOT;
@@ -28,19 +29,7 @@ const SKIP_DOMAINS = new Set(['localhost', R2_PUBLIC_HOST, SITE_HOST]);
 
 // Step 1: 全MDXファイルから外部URLを抽出
 function findMdxFiles(dir) {
-  const results = [];
-  if (!fs.existsSync(dir)) return results;
-  const entries = fs.readdirSync(dir, { withFileTypes: true });
-  for (const entry of entries) {
-    const fullPath = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      if (entry.name === 'img' || entry.name === 'node_modules') continue;
-      results.push(...findMdxFiles(fullPath));
-    } else if (entry.isFile() && entry.name.endsWith('.mdx')) {
-      results.push(fullPath);
-    }
-  }
-  return results;
+  return listFiles(dir, { ext: '.mdx', allowMissing: true, skipDir: (_path, name) => name === 'img' || name === 'node_modules' });
 }
 
 function extractExternalUrls(filePath) {

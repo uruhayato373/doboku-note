@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // /topics の配線を検査する: topics.json の slug・tags・featured・roadmap・商品参照、法令ページの lawId と e-Gov の写し、
 // 公開機関（地方 10 機関＋本省）の数、公開実務ガイドがいずれかの topic に接続されているか。exit 1 = 問題あり。auditTopicWiring() は他の検査からも import される。
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import matter from 'gray-matter';
 import { buildAliasMap, normalizeTags } from '../lib/content-taxonomy.mjs';
@@ -9,6 +9,7 @@ import { topicsOfDoc } from '../../src/lib/topic-membership.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 // 地方 10 機関＋本省（2026-10-14 に施工管理基準の本省版を追加・DN-0393）
 const EXPECTED_AGENCIES = [
@@ -17,13 +18,7 @@ const EXPECTED_AGENCIES = [
 ];
 
 function findMdxFiles(directory) {
-  const files = [];
-  for (const entry of readdirSync(directory)) {
-    const path = join(directory, entry);
-    if (statSync(path).isDirectory()) files.push(...findMdxFiles(path));
-    else if (entry.endsWith('.mdx')) files.push(path);
-  }
-  return files;
+  return listFiles(directory, { ext: '.mdx', followLinks: true });
 }
 
 export function auditTopicWiring(root = REPO_ROOT) {

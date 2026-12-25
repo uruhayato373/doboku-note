@@ -2,6 +2,7 @@
 
 import { useState, type CSSProperties } from 'react';
 import CopyButton from './CopyButton';
+import { StatusBadge } from './admin/status-badge';
 import type { readCharacterCatalog } from '../../../../scripts/lib/character-catalog.mjs';
 import { FRAME_LABELS, frameGeometry } from '../../../../scripts/lib/character-frame-geometry.mjs';
 import styles from './CharacterCatalog.module.css';
@@ -89,11 +90,11 @@ export default function CharacterCatalog({ catalog }: { catalog: Catalog }) {
       {filtered.map(p => <article className={styles.card} key={p.slug} data-pose={p.slug}>
         {picture(p)}
         <div className={styles.body}>
-          <div className={styles.controls}><span className={'badge ' + (p.quality?.status === 'ready' ? 'accent' : 'neutral')}>{v.qualities[p.quality?.status ?? 'unreviewed']}</span>{!p.available && <span className="badge neutral">素材なし</span>}</div>
+          <div className={styles.controls}><StatusBadge tone={p.quality?.status === 'ready' ? 'info' : 'neutral'}>{v.qualities[p.quality?.status ?? 'unreviewed']}</StatusBadge>{!p.available && <StatusBadge>素材なし</StatusBadge>}</div>
           {p.quality?.status === 'needs-fix' && <p className={styles.issue}>{p.quality.note}</p>}
           <h2>{p.label}</h2>
           {frameDetails(p)}
-          <div className={styles.tags}>{p.composition?.uses.map(k => <span className="badge neutral" key={k}>{v.uses[k]}</span>)}</div>
+          <div className={styles.tags}>{p.composition?.uses.map(k => <StatusBadge key={k}>{v.uses[k]}</StatusBadge>)}</div>
           {p.composition ? <>
             <dl><dt>配置</dt><dd>{p.composition.placements.map(k => v.placements[k]).join('・')}</dd>
               <dt>顔の向き</dt><dd>{v.facings[p.composition.facing]}</dd>

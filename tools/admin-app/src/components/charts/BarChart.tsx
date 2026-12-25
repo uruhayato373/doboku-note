@@ -31,7 +31,7 @@ export function BarChart({
   const y = (v: number) => padT + (H - padT - padB) * (1 - v / max);
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', maxWidth: W, height: 'auto' }} role="img">
+    <svg viewBox={`0 0 ${W} ${H}`} className="h-auto w-full max-w-[720px]" role="img">
       {milestone ? (
         <g>
           <line

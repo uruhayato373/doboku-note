@@ -146,6 +146,8 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         run: |
           npm run fetch-ga4-data -- --dimension page --adsense --days 7 --limit 500
+          # 手入れするページを選ぶための 28 日分（7 日分を足すと収集の無い日と 501 位以下が抜ける・DN-1379）
+          npm run fetch-ga4-data -- --dimension page --adsense --days 28 --limit 10000
           npm run fetch-ga4-data -- --dimension adUnit --adsense --days 7 --limit 50
 
       # 動画パック単位の送客（DN-0110 Phase 3）。utm_campaign = packId なので campaign 別に見ると
@@ -327,6 +329,14 @@ jobs:
           GOOGLE_SERVICE_ACCOUNT_KEY_PATH: ./credentials/gsc-service-account.json
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         run: npm run fetch-ga4-cta-clicks -- --key-events
+
+      # 本文リンクを 出発ページ × 行き先 で取る（公務員の比較→学習計画、実務の手引き→章、条文→次の一問の遷移の判定に使う）
+      - name: Fetch GA4 (body links by page and target)
+        continue-on-error: true
+        env:
+          GOOGLE_SERVICE_ACCOUNT_KEY_PATH: ./credentials/gsc-service-account.json
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+        run: npm run fetch-ga4-cta-clicks -- --body-links
 
       # 月次の突き合わせ（report-site-to-sales）は暦月ちょうどの by-label を要る。週次の 28 日窓は月とずれるので、
       # 月初 7 日以内の金曜だけ前月 1 日〜末日の by-label を取る（年 12 回・同じ月を何度も取らない）。

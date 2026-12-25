@@ -116,6 +116,7 @@ export function DataTable({
       {filter && (
         <Input
           placeholder={filter}
+          aria-label={filter}
           value={globalFilter}
           onChange={(e) => setGlobalFilter(e.target.value)}
           className="max-w-sm"
@@ -126,7 +127,11 @@ export function DataTable({
           {table.getHeaderGroups().map((group) => (
             <TableRow key={group.id}>
               {group.headers.map((header) => (
-                <TableHead key={header.id} className={cn(colOf(header.column.columnDef.meta).num && numCol)}>
+                <TableHead
+                  key={header.id}
+                  className={cn(colOf(header.column.columnDef.meta).num && numCol)}
+                  aria-sort={header.column.getIsSorted() === 'asc' ? 'ascending' : header.column.getIsSorted() === 'desc' ? 'descending' : undefined}
+                >
                   {header.isPlaceholder ? null : flexRender(header.column.columnDef.header, header.getContext())}
                 </TableHead>
               ))}

@@ -4,6 +4,7 @@ import { strFromU8, unzipSync } from 'fflate';
 import { datasetPath } from './datasets.mjs';
 import { readDataset } from './dataset-io.mjs';
 import { toPosix } from './posix-path.mjs';
+import { listFiles } from './fs-walk.mjs';
 
 export const SCAN_TARGETS = [
   { kind: 'dir', path: 'content/note/1級・2級土木', label: 'note（1級・2級土木）' },
@@ -309,14 +310,8 @@ export function analyzeText({ text, file = '<memory>', limits, sheetLinesHint = 
   return { violations, claims, measurements, sheetLines: ownSheetLines };
 }
 
-function walkTextFiles(abs, out = []) {
-  if (!existsSync(abs)) return out;
-  for (const entry of readdirSync(abs, { withFileTypes: true })) {
-    const p = join(abs, entry.name);
-    if (entry.isDirectory()) walkTextFiles(p, out);
-    else if (entry.isFile() && TEXT_EXTENSIONS.has(extname(entry.name).toLowerCase())) out.push(p);
-  }
-  return out;
+function walkTextFiles(abs) {
+  return listFiles(abs, { allowMissing: true, match: (_path, name) => TEXT_EXTENSIONS.has(extname(name).toLowerCase()) });
 }
 
 function zipDocuments(abs, rel) {

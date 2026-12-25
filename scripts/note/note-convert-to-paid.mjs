@@ -16,6 +16,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { launchNoteContext, assertAccountGate, sleep } from '../lib/note-browser.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -60,6 +61,7 @@ try {
   for (const j of jobs) {
     try {
       console.log(`\n[article] ${j.noteId} price=${j.price} boundary="${j.boundary}"`);
+      await requireNoStrayDraft(ctx, j.noteId);
       await page.goto(`https://editor.note.com/notes/${j.noteId}/edit/`, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForSelector('[contenteditable=true]', { timeout: 30000 });
       await sleep(3000);

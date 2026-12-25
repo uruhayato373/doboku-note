@@ -19,6 +19,7 @@ import { channelFamily } from './utm-channels.mjs';
 import { assembleCompilation } from './video-compilation.mjs';
 import { loadVideoState } from './registry-video-state.mjs';
 import { readLongformPopImages } from './longform-pop-images.mjs';
+import { listFiles } from './fs-walk.mjs';
 
 const CONFIG_PATH = 'config/video-content.json'; // path-literal-ok: tests/video-publication-check.test.mjs が lib を単体で tmp にコピーして走らせる（datasets.mjs・zod が解決できない）
 const UTM_TEMPLATES_PATH = 'config/utm-templates.json'; // path-literal-ok: 同上（台帳 id: config.utm-templates）
@@ -174,13 +175,8 @@ export function loadPackSummaries(root, config, state) {
   return rows;
 }
 
-function walkFiles(dir, out = []) {
-  for (const name of readdirSync(dir)) {
-    const p = join(dir, name);
-    if (statSync(p).isDirectory()) walkFiles(p, out);
-    else out.push(p);
-  }
-  return out;
+function walkFiles(dir) {
+  return listFiles(dir, { followLinks: true });
 }
 
 /**

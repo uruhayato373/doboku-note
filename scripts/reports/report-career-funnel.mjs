@@ -38,13 +38,13 @@ import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from "../lib/fs-walk.mjs";
 import { foldFragmentRows } from "../lib/gsc-fragment-fold.mjs";
+import { toPosix } from '../lib/posix-path.mjs';
 
 const CONFIG = join(ROOT, datasetPath("config.career-funnel"));
 const SITE_DIR = join(ROOT, "content/site");
 const NOTE_DIR = join(ROOT, "content/note");
 
 const readReportJson = (p) => readJsonOrReport(ROOT, p);
-const toPosix = (p) => p.split("\\").join("/");
 /** リポジトリ相対のパス。既に相対（GA4・GSC の「ファイル#枠」の参照など）ならそのまま返す（先頭を切ると 2026-10-02 以降の参照が「son#…」に壊れていた） */
 const relative = (p) => {
   const posix = toPosix(p);

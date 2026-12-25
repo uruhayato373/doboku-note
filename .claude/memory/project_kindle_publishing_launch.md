@@ -10,7 +10,7 @@ metadata:
 - 状態・ASIN・価格・版: `config/products.json`（channel kindle・管理画面「販売状態 → Kindle」）。ASIN の台帳はここだけ
 - 制作物: `content/kindle/books/{id}/`。配布物の正本は private R2 `kindle/dist/`（`scripts/kindle-dist/README.md`）
 - 役割: kindle-book-composer（構成・前付け）/ kindle-book-qa（監査）/ kdp-operator（提出・台帳）。スキル `/kindle-build`・`/kdp-publish`
-- 提出・価格変更・販売停止は 1 冊ずつ運営者の承認を得る（`docs/handoffs/2026-11-30-kindle-kdp.md`）
+- 提出・価格変更・販売停止は 1 冊ずつ運営者の承認を得る（`content/kindle/strategy.md`）
 - 1級土木の穴を拾う位置付け（[[project_revenue_diagnosis_2026_06]]）
 - `in_review`・`live` の本は、明示の改訂作業でなければ前付けを変えない
 

@@ -16,7 +16,8 @@ function withAuthorityNotice(description) {
   const withoutOldNotice = String(description ?? '')
     .replace(new RegExp(`\\n*${escapeRegExp(marker)}\\n[^\\n]*(?:\\n[^\\n]*)?`), '')
     .trim();
-  const anchor = withoutOldNotice.search(/^▼ /m);
+  // 冒頭は主 CTA なので、表記は本文の後ろ（注意書き・音声表記・ハッシュタグの前）へ入れる（DN-0110）
+  const anchor = withoutOldNotice.search(/^(?:※|音声：|#)/m);
   if (anchor < 0) return `${withoutOldNotice}\n\n${DISCLOSURE.authorityNotice}`.trim();
   const before = withoutOldNotice.slice(0, anchor).trimEnd();
   const after = withoutOldNotice.slice(anchor).trimStart();

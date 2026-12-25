@@ -32,6 +32,7 @@ import { REPO_ROOT, NOTE_CONTENT_ROOT as ROOT } from '../lib/repository-paths.mj
 import { listFiles } from '../lib/fs-walk.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 import { stripHtmlComments, stripTags } from '../lib/strip-markup.mjs';
+import { sleepSync } from '../lib/sleep.mjs';
 
 const repoRel = (p) => relative(REPO_ROOT, p).split('\\').join('/');
 const ROOT_REL = repoRel(ROOT);
@@ -74,8 +75,6 @@ function boundaryIndex(lines, boundary) {
   return -1;
 }
 
-// Windows でも動く同期 sleep（Unix の `sleep` バイナリに依存しない）。
-const sleep = (ms) => spawnSync(process.execPath, ['-e', `setTimeout(()=>{},${ms})`]);
 
 // curl 経路（verify-note-magazines.mjs の curlJson を踏襲）。プロキシ env は curl が自動利用。
 function fetchNote(noteId, retries = 3) {
@@ -93,7 +92,7 @@ function fetchNote(noteId, retries = 3) {
     } else {
       lastErr = (r.stderr || '').trim().split('\n')[0] || `non-json (${body.slice(0, 40)})`;
     }
-    if (a < retries) sleep(1200 * (a + 1)); // バックオフ（レート制限対策）
+    if (a < retries) sleepSync(1200 * (a + 1)); // バックオフ（レート制限対策）
   }
   return { data: null, error: lastErr };
 }
@@ -162,7 +161,7 @@ const findings = [];
 function runAll() {
   let done = 0;
   for (const t of targets) {
-    if (done++) sleep(THROTTLE_MS);
+    if (done++) sleepSync(THROTTLE_MS);
     if (!JSON_OUT && done % 50 === 0) process.stderr.write(`  ...${done}/${targets.length}\n`);
     const { data, error } = fetchNote(t.noteId);
     if (error || !data) { findings.push({ sev: 'INFO', code: 'FETCH_ERR', f: t.f, note: t.noteId, msg: error || 'no data' }); continue; }

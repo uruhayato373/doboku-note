@@ -31,9 +31,13 @@ const convert = (type, raw, flag) => {
 /**
  * @param {Record<string, FlagSpec>} spec キーは先頭の -- を除いたフラグ名（'dry-run'）
  * @param {string[]} [argv] 既定は process.argv.slice(2)
+ * @param {object} [opts]
+ * @param {boolean} [opts.inline] `--name=value` を受ける（既定 true）。false は宣言に無い引数として扱う
+ * @param {(arg: string) => void | false} [opts.onUnknown] 宣言に無い引数（フラグでない引数を含む）を順に受ける。
+ *   指定したときは _ に積まない。false を返すとそこで読むのをやめる
  * @returns {Record<string, any> & { _: string[] }} 宣言したフラグの値と、フラグでない引数（_）
  */
-export function parseCliArgs(spec, argv = process.argv.slice(2)) {
+export function parseCliArgs(spec, argv = process.argv.slice(2), { inline = true, onUnknown } = {}) {
   const byFlag = new Map();
   const out = { _: [] };
   for (const [name, s] of Object.entries(spec)) {
@@ -53,11 +57,13 @@ export function parseCliArgs(spec, argv = process.argv.slice(2)) {
   };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
-    const eq = arg.startsWith('--') ? arg.indexOf('=') : -1;
+    const eq = inline && arg.startsWith('--') ? arg.indexOf('=') : -1;
     const flag = eq > 0 ? arg.slice(0, eq) : arg;
     const s = byFlag.get(flag);
     if (!s) {
-      if (!arg.startsWith('-')) out._.push(arg);
+      if (onUnknown) {
+        if (onUnknown(arg) === false) break;
+      } else if (!arg.startsWith('-')) out._.push(arg);
       continue;
     }
     if (s.type === 'boolean') {
@@ -66,6 +72,28 @@ export function parseCliArgs(spec, argv = process.argv.slice(2)) {
     }
     const raw = eq > 0 ? arg.slice(eq + 1) : argv[++i];
     assign(s, convert(s.type, raw, flag));
+  }
+  return out;
+}
+
+/**
+ * 宣言なしで読む: `--key value` は文字列、値が無い（次が `--` で始まる・末尾）`--key` は true。
+ * キーはフラグ名のまま（camelCase にしない）。`--` で始まらない引数は無視する。
+ * @param {string[]} [argv] 既定は process.argv.slice(2)
+ * @returns {Record<string, string | true>}
+ */
+export function parseLooseFlags(argv = process.argv.slice(2)) {
+  const out = {};
+  for (let i = 0; i < argv.length; i++) {
+    if (!argv[i].startsWith('--')) continue;
+    const key = argv[i].slice(2);
+    const next = argv[i + 1];
+    if (next !== undefined && !next.startsWith('--')) {
+      out[key] = next;
+      i++;
+    } else {
+      out[key] = true;
+    }
   }
   return out;
 }

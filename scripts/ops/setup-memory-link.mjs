@@ -19,6 +19,7 @@ import { homedir } from 'node:os';
 import { basename, dirname, join, resolve } from 'node:path';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 /** Claude Code のプロジェクトキー（~/.claude/projects/<key>） */
 export function claudeProjectKey(cwd) {
@@ -38,17 +39,18 @@ export function defaultMemoryTarget(cwd) {
 }
 
 function parseArgs(argv) {
-  const a = { dryRun: false, migrate: false, cwd: REPO_ROOT, home: homedir(), target: null, settings: null };
-  for (let i = 0; i < argv.length; i++) {
-    const x = argv[i];
-    if (x === '--dry-run') a.dryRun = true;
-    else if (x === '--migrate') a.migrate = true;
-    else if (x === '--cwd') a.cwd = argv[++i];
-    else if (x === '--home') a.home = argv[++i];
-    else if (x === '--target') a.target = argv[++i];
-    else if (x === '--settings') a.settings = argv[++i];
-    else throw new Error(`unknown option: ${x}`);
-  }
+  const a = parseCliArgs(
+    {
+      'dry-run': { type: 'boolean' },
+      migrate: { type: 'boolean' },
+      cwd: { type: 'string', default: REPO_ROOT },
+      home: { type: 'string', default: homedir() },
+      target: { type: 'string' },
+      settings: { type: 'string' },
+    },
+    argv,
+    { inline: false, onUnknown: (x) => { throw new Error(`unknown option: ${x}`); } },
+  );
   if (!a.target) a.target = defaultMemoryTarget(a.cwd);
   a.target = resolve(a.target);
   return a;

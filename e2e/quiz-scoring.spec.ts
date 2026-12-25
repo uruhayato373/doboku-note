@@ -24,3 +24,16 @@ for(const unscored of [true,false]){
   await expect(page.getByText(unscored?'/ 0 問正解':'/ 1 問正解',{exact:true})).toBeVisible();
  });
 }
+
+test('記録を消す確認へ切り替えても、やめても、キーボードの位置を失わない', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('dnq:pe-first-stage:tally', JSON.stringify({ answered: 3, correct: 1 })));
+  await page.goto('/tools/kakomon-quiz/pe-first-stage');
+  const open = page.getByRole('button', { name: 'この端末の演習記録を消す' });
+  await expect(open).toBeVisible();
+  await expect(open).not.toBeFocused();
+  await open.press('Enter');
+  const cancel = page.getByRole('button', { name: 'やめる' });
+  await expect(cancel).toBeFocused();
+  await cancel.press('Enter');
+  await expect(open).toBeFocused();
+});

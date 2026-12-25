@@ -42,6 +42,7 @@ import { assertLiveBody, expectedFreePreviewMin } from '../lib/note-live-check.m
 import { walkArticles, articleNoteId, frontmatterValue } from '../lib/note-attachments.mjs';
 import { spawnSync } from 'node:child_process';
 import { writeFileSync, mkdirSync } from 'node:fs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 
 // ---- args ----
@@ -199,6 +200,7 @@ try {
       const expectedPdfCount = (EXPECT.get(a.key)?.expected || []).length;
 
       // 記事編集画面を開く。遷移失敗（net::ERR_ABORTED 等）はリトライし、**開けないまま保存へ進まない**。
+      await requireNoStrayDraft(ctx, a.key);
       let opened = false;
       for (let attempt = 1; attempt <= 3 && !opened; attempt++) {
         try {

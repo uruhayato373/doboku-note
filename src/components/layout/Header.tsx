@@ -227,7 +227,7 @@ export default function Header({ practice = false }: { readonly practice?: boole
         className="bg-(--paper) border-b border-(--rule-soft) transition-colors duration-300"
       >
         <div className={WIDE_CONTAINER}>
-          <div className="flex justify-between items-center h-16 sm:h-[72px]">
+          <div className="flex flex-wrap justify-between items-center min-h-16 sm:min-h-[72px]">
             <div className="flex items-center">
               <Link
                 href="/"

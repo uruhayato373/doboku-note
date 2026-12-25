@@ -8,7 +8,7 @@ import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node
 import { tmpdir } from 'node:os';
 import { join, relative } from 'node:path';
 import { listFiles, skipHiddenAndNodeModules } from '../scripts/lib/fs-walk.mjs';
-import { parseCliArgs } from '../scripts/lib/cli-args.mjs';
+import { parseCliArgs, parseLooseFlags } from '../scripts/lib/cli-args.mjs';
 
 function tree() {
   const root = mkdtempSync(join(tmpdir(), 'fs-walk-'));
@@ -76,4 +76,17 @@ test('parseCliArgs: multiple・alias・key', () => {
   assert.deepEqual(parseCliArgs(spec, ['--tag', 'a', '--tag=b', '-v', '--out', 'x.json']), { _: [], tag: ['a', 'b'], verbose: true, outFile: 'x.json' });
   assert.deepEqual(parseCliArgs({ tag: { type: 'string', multiple: true, default: ['z'] } }, []).tag, ['z']);
   assert.deepEqual(parseCliArgs({ tag: { type: 'string', multiple: true, default: ['z'] } }, ['--tag', 'a']).tag, ['a']);
+});
+
+test('parseCliArgs: inline:false は --name=value を知らない引数にし、onUnknown は順に受けて false で打ち切る', () => {
+  const spec = { run: { type: 'string' }, json: { type: 'boolean' } };
+  assert.deepEqual(parseCliArgs(spec, ['--run=x', 'p'], { inline: false }), { _: ['p'], run: null, json: false });
+  const seen = [];
+  assert.deepEqual(parseCliArgs(spec, ['p', '--run=x', '--json'], { inline: false, onUnknown: (a) => { seen.push(a); } }), { _: [], run: null, json: true });
+  assert.deepEqual(seen, ['p', '--run=x']);
+  assert.equal(parseCliArgs(spec, ['--bogus', '--json'], { onUnknown: () => false }).json, false);
+});
+
+test('parseLooseFlags: 宣言なしで読み、値が無いフラグは true（キーはフラグ名のまま）', () => {
+  assert.deepEqual(parseLooseFlags(['--exam-dir', 'a', 'x', '--all', '--dry-run']), { 'exam-dir': 'a', all: true, 'dry-run': true });
 });

@@ -3,14 +3,13 @@ import { dirname, join } from 'node:path';
 import matter from 'gray-matter';
 import { repoPath } from './repo-root';
 import { NOTE_CONTENT_ROOT, SITE_CONTENT_ROOT, SNS_CONTENT_ROOT } from '../../../../scripts/lib/repository-paths.mjs';
+import { toPosix } from '../../../../scripts/lib/posix-path.mjs';
 
 /**
  * gallery.ts — ギャラリー走査（tools/admin/lib/scan.mjs の要点を findRepoRoot ベースで移植）。
  * 画像 URL はすべて /media/{posts|sns|note}/... 形式で返す。
  * 大量ファイル（OGP 1100+/figure 1300+）対策に module-level TTL キャッシュを噛ませる。
  */
-
-const toPosix = (p: string) => p.replace(/\\/g, '/');
 
 // ── TTL キャッシュ（300s。コンテンツは頻繁に変わらない） ──
 const TTL_MS = 300_000;

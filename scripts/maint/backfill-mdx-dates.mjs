@@ -24,7 +24,7 @@
  */
 
 import { execFileSync } from "node:child_process";
-import { readdirSync, existsSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { join, relative } from "node:path";
 import { readMdxFile, writeMdxFile } from "../lib/mdx-io.mjs";
 import { loadGitDates, lookupGitDates } from "../lib/git-dates.mjs";
@@ -32,6 +32,7 @@ import { classifyStagedDiff, frontmatterEndLine } from "../lib/staged-diff-kind.
 import { todayJst } from "../lib/jst-date.mjs";
 import { REPO_ROOT, SITE_CONTENT_ROOT } from "../lib/repository-paths.mjs";
 import { isCliEntry, runAsCli } from "../lib/cli-run.mjs";
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const POSTS_DIR = SITE_CONTENT_ROOT;
 
@@ -46,16 +47,7 @@ const LIMIT = limitIdx >= 0 ? parseInt(args[limitIdx + 1], 10) : Infinity;
 // ── Helpers ──
 
 function findMdxFiles(dir) {
-  const results = [];
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const full = join(dir, entry.name);
-    if (entry.isDirectory()) {
-      results.push(...findMdxFiles(full));
-    } else if (entry.name.endsWith(".mdx")) {
-      results.push(full);
-    }
-  }
-  return results;
+  return listFiles(dir, { ext: ".mdx" });
 }
 
 // git log の呼出は共通 lib `./lib/git-dates.mjs` に委譲（全ファイル一括解析）

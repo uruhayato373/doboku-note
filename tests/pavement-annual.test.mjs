@@ -1,4 +1,4 @@
-import { parsePavementQuestions } from '../src/lib/pavement-questions.mjs';
+import { BASIS_LINE, parsePavementQuestions } from '../src/lib/pavement-questions.mjs';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { execFileSync } from 'node:child_process';
@@ -64,7 +64,7 @@ test('両級5年分の全500問が連番で番号が重複せず、各問題に�
       assert.equal(Number(m[1]), i + 1, label);
       assert.ok(section.includes('[問' + m[1] + 'を原本で解く'), label);
       assert.ok(section.includes('/exam/pavement?grade=' + grade + '&topic='), label);
-      assert.match(section, /^根拠\s+.*\]\(https:\/\/[^)\s]+\)/m, label);
+      assert.match(section, BASIS_LINE, label);
       if (section.includes('判定保留')) {
         assert.ok(!section.includes('独自解答'), label);
         held.push(i + 1);

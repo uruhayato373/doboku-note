@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { Button } from '@/components/ui/button';
 
 /**
  * CopyButton — テキストをクリップボードへコピーするだけの最小ボタン。
@@ -11,9 +12,10 @@ import { useState } from 'react';
 export default function CopyButton({ text, label = 'promptをコピー' }: { text: string; label?: string }) {
   const [done, setDone] = useState(false);
   return (
-    <button
+    <Button
       type="button"
-      className="badge neutral cursor-pointer"
+      variant="outline"
+      size="xs"
       onClick={async () => {
         try {
           await navigator.clipboard.writeText(text);
@@ -25,6 +27,6 @@ export default function CopyButton({ text, label = 'promptをコピー' }: { tex
       }}
     >
       {done ? 'コピーした' : label}
-    </button>
+    </Button>
   );
 }

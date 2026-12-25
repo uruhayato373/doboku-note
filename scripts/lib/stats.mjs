@@ -18,3 +18,16 @@ export function medianOrZero(values) {
   const m = Math.floor(s.length / 2);
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 }
+
+/** 中央値。有限の数だけを使う（null・undefined・NaN・文字列は除く）。1 件も無ければ null。偶数個は中央 2 つの平均をそのまま返す（丸めない）。 */
+export function medianOfFinite(values) {
+  const s = values.filter((v) => Number.isFinite(v)).sort((a, b) => a - b);
+  if (!s.length) return null;
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+
+/** 有限の数だけの median（偶数個は四捨五入・1 件も無ければ null）。 */
+export function medianOfFiniteRounded(values) {
+  return median(values.filter((v) => Number.isFinite(v)));
+}

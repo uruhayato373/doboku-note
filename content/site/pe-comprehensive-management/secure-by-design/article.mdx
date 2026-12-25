@@ -1,0 +1,78 @@
+---
+title: セキュア・バイ・デザイン／セキュリティ・バイ・デザイン
+description: "企画・設計の段階から安全を組み込むセキュア・バイ・デザインの考え方、セキュア・バイ・デフォルトやゼロトラストとの違いを整理。技術士総合技術監理キーワード集2027（情報管理）。"
+category: pe-comprehensive-management
+group: keyword
+section: '4.5'
+tags:
+  - 総合技術監理
+  - keyword
+  - 情報管理
+published: true
+publishedAt: '2026-12-25'
+reviewStatus: approved
+seoTitle: "セキュア・バイ・デザイン ｜ 技術士 総合技術監理部門 キーワード集"
+created: 2026-12-25
+dateModified: 2026-12-25
+sources:
+  - cisa-secure-by-design
+---
+
+## 後付けの対策との違い
+
+**セキュア・バイ・デザイン**（Secure by Design）は、製品やシステムの企画・設計の段階から、セキュリティを要件として組み込む考え方である。完成してから対策を後付けするのではなく、想定する脅威を分析し、防ぐ仕組みを設計に織り込む。
+
+米国CISAなどが各国の機関と共同で示した指針は、ソフトウェアの製造者に対し、顧客のセキュリティを事業の中心的な要件とし、経営層が責任を持つことを求めている。日本からは内閣サイバーセキュリティセンター（当時）とJPCERT/CCが共同で参加した。
+
+日本語の**セキュリティ・バイ・デザイン**は、デジタル庁の政府情報システム向けガイドライン（DS-200）で、情報システムの企画から運用まで一貫したセキュリティ対策を実施することとして使われている。設計時点だけで終わらず、運用まで続ける点を押さえる。
+
+## 具体的な進め方
+
+上流の工程で決めることが多い。
+
+- **脅威の分析**: 守る情報と想定する攻撃を洗い出し、要件にする
+- **設計**: 権限を必要最小限にし、複数の層で防ぐ（[深層防護](/docs/pe-comprehensive-management-defense-in-depth)）
+- **開発と調達**: 安全な開発手法、部品や委託先の確認、脆弱性の検査を工程に入れる
+- **運用**: 更新の提供、ログの監視、脆弱性が見つかったときの対応を決める
+
+対になる考え方に**セキュア・バイ・デフォルト**（Secure by Default）がある。利用者が追加の設定や費用をかけなくても、出荷時の状態で主要な対策が有効になっていることをいう。上の指針は、これをセキュア・バイ・デザインの一つの形としている。
+
+## 混同しやすい語との違い
+
+[ゼロトラスト](/docs/pe-comprehensive-management-zero-trust)は、社内外を問わず暗黙に信頼せず、アクセスのたびに確認するという考え方である。セキュア・バイ・デザインは、いつ、どう安全を組み込むかという開発と運用の原則で、ゼロトラストを設計に採用することもできる。
+
+[本質安全](/docs/pe-comprehensive-management-inherent-safety)が危険源そのものを除く・減らすという安全の考え方であるのと似て、上流で対策するほど後からの手直しが小さくなる。[デザインレビュー](/docs/pe-comprehensive-management-design-review)や[フロントローディング](/docs/pe-comprehensive-management-front-loading)とも結び付く。
+
+## 過去の出題との関係
+
+このキーワードそのものを問う出題は、当サイトが収録する過去問（平成21年度〜令和8年度）では確認できていない。情報セキュリティの認証制度は、[R05 Ⅰ-1-19](/docs/pe-comprehensive-management-r05-primary#1-19)や[R07 Ⅰ-1-20](/docs/pe-comprehensive-management-r07-primary#1-20)で問われた。
+
+## 総合技術監理における位置づけ
+
+総合技術監理キーワード集2027では[**4.5 情報セキュリティ**](/docs/pe-comprehensive-management-keyword-2027#45-情報セキュリティ)に位置づけられる。
+
+上流の対策は、後からの改修費と事故による停止を減らすが、初期の費用と開発期間が増える。利便性を下げる対策は、利用者が回避する操作を招くこともある。総監の答案では、情報資産の重要度に応じて対策の水準を決め、調達仕様と保守の契約に反映するところまで書くと具体になる。
+
+<ExamPoint
+  summary="セキュリティを企画・設計段階から要件として組み込み、運用まで続ける"
+  items={[
+    "後付けではなく上流で脅威を分析して組み込む",
+    "セキュア・バイ・デフォルトは初期状態で主要な対策が有効なこと",
+    "ゼロトラストはアクセスの確認の考え方で別の概念",
+    "デジタル庁のDS-200は、企画から運用まで一貫した対策の進め方を示す",
+  ]}
+/>
+
+<RelatedKeywords items={[
+  { label: "ゼロトラスト", slug: "zero-trust" },
+  { label: "脆弱性", slug: "vulnerability" },
+  { label: "深層防護", slug: "defense-in-depth" },
+  { label: "デザインレビュー", slug: "design-review" },
+  { label: "IoT", slug: "iot" },
+]} />
+
+## 参考資料
+
+- [Secure by Design](https://www.cisa.gov/securebydesign)（CISA）
+- [Shifting the Balance of Cybersecurity Risk: Principles and Approaches for Secure by Design Software](https://www.cisa.gov/sites/default/files/2023-10/SecureByDesign_1025_508c.pdf)（CISAほか）
+- [デジタル社会推進標準ガイドライン（DS-200）](https://www.digital.go.jp/resources/standard_guidelines)（デジタル庁）

@@ -84,8 +84,8 @@
  * ルールの重大度・資格×種別の有効/無効は `config/content-rules.json` が SSOT。
  * config 不在/破損時は各ルール function 内のハードコード severity へフォールバックする。
  */
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync } from 'node:fs';
-import { join, resolve, dirname, relative, sep } from 'node:path';
+import { readFileSync, writeFileSync, mkdirSync, statSync, existsSync } from 'node:fs';
+import { resolve, dirname, relative, sep } from 'node:path';
 import { execSync } from 'node:child_process';
 import { datasetPath } from '../lib/datasets.mjs';
 import { lintMdxHygiene, detailsBraceStats } from '#lib/mdx-hygiene-rules.mjs';
@@ -94,6 +94,7 @@ import { blankOfficialQuestionLines, hasOfficialQuestionMark, officialQuestionLi
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 // in-process でも呼べるよう run() に包んである（DN-0688・pre-commit-dispatch が import して呼ぶ）。
 // process.argv / process.exit / process.exitCode は runBody が渡す __argv / __exit / __status への読み替え。
@@ -233,12 +234,7 @@ function resolveTargets(positional, flags) {
 }
 
 function collectMdx(dir, out) {
-  for (const entry of readdirSync(dir)) {
-    const p = join(dir, entry);
-    const st = statSync(p);
-    if (st.isDirectory()) collectMdx(p, out);
-    else if (entry.endsWith('.mdx')) out.push(p);
-  }
+  out.push(...listFiles(dir, { ext: '.mdx', followLinks: true }));
 }
 
 // ── パーサ ───────────────────────────────────────────────────────────────────

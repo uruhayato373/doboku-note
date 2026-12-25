@@ -20,6 +20,7 @@ import StructuredData from "@/components/seo/StructuredData";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { NOTE_BODY_VARIANT_SCRIPT } from "@/lib/note-body-experiment.mjs";
 import { PROGRAM_SPLIT_SCRIPT } from "@/lib/program-split-experiment.mjs";
+import { SUBJECT_LEAD_ENABLED, subjectLeadScript } from "@/lib/subject-lead-experiment.mjs";
 
 // AdSense の所有権確認はメタタグで行う。広告用スクリプトは AdSenseScript（2026-11-16 承認後）。
 export const metadata: Metadata = {
@@ -38,13 +39,14 @@ export default function RootLayout({
         {/* Flash-prevention: set dark class before React mounts to avoid FOUC */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var s=localStorage.getItem('doboku-note-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}})()`,
+            __html: `(function(){var s;try{s=localStorage.getItem('doboku-note-theme')}catch(e){}if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}})()`,
           }}
         />
         {/* EXP-081: 本文中の note 案内の案（新カード／文字）を描画前に決める。選ばれなかった案は globals.css が隠す */}
         <script dangerouslySetInnerHTML={{ __html: NOTE_BODY_VARIANT_SCRIPT }} />
         {/* EXP-055: 配置ルールの出し分け（転職広告の案件）の側を描画前に決める。選ばれなかった方の枠は globals.css が隠す */}
         <script dangerouslySetInnerHTML={{ __html: PROGRAM_SPLIT_SCRIPT }} />
+        {SUBJECT_LEAD_ENABLED && <script dangerouslySetInnerHTML={{ __html: subjectLeadScript() }} />}
         <StructuredData type="website" />
         <StructuredData type="organization" />
       </head>

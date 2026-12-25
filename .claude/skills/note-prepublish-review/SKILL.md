@@ -40,7 +40,7 @@ domain: product
   │   ├ 太字レンダリング崩れ: `**…（…）…**` Pattern A（リンク有無不問・全汎用） / `)**（` 境界 Pattern B' を regex 検出（note 独自パーサで描画崩れを起こす既知パターン、content-principles.md §14-b 準拠）
   │   ├ リンク anchor↔slug 整合: anchor テキストとスラッグの title が概念一致しているか辞書（pe-chapters.json + frontmatter fallback）で突合（過去問スラッグは対象外）
   │   ├ 文字数バンド: free 2,000〜3,000 / paid 4,000〜6,000
-  │   ├ 3点セット: hashtags.txt 存在（4e・--require で BLOCK。カバーは note-publish が公開時に最新デザインで生成）+ ハッシュタグ形式（99 行以下 / 純粋 / 重複なし＝WARN）
+  │   ├ 3点セット: hashtags.txt 存在（4e・--require で BLOCK。カバーは note-publish が公開時に最新デザインで生成）+ ハッシュタグ形式（30 行以下 / 純粋 / 重複なし＝WARN）
   │   ├ 段落長: >120 字の段落を WARN（4f・note 可読性。reflow ツールで文境界分割を適用）
   │   ├ 売れる構成（観点喚起・report-only・自動判定/BLOCK しない）: 無料部分が `.claude/knowledge/reference/note-selling-structures.md` の5ステップ骨格（悩み→原因→解決→読後の変化→次の行動）を満たし、記事タイプに合う型（悩み直撃/Before→After 等）が機能しているか目視確認を喚起
   │   └ マガジン模範論文（magazines/ 配下のみ）: 試験問題セクション存在 / トレードオフ再掲節の不在 / 設問別解答字数（上限超過=NG・健全帯 85〜100%）/ 答案本文の散文化 / 図版なし / 設問(3) スコープ（国家施策設問の目視）
@@ -147,7 +147,7 @@ else
   dups=$(sort "$H" | uniq -d | wc -l | tr -d ' ')
   echo "HASHTAGS: 行数=$total / # 開始=$hashlines / 空行=$blanks / コメント=$comments / 重複=$dups"
   if [ "$hashlines" -gt 30 ]; then echo "HASHTAGS FAIL: note の上限 30 個超え（$hashlines 個）＝公開も更新も保存されない"; fi
-  if [ "$hashlines" -lt 20 ]; then echo "HASHTAGS FAIL: 20 個未満（$hashlines 個）＝check-note-hashtags で赤落ち。有効レンジ 90〜99"; fi
+  if [ "$hashlines" -lt 20 ]; then echo "HASHTAGS FAIL: 20 個未満（$hashlines 個）＝check-note-hashtags で赤落ち。有効レンジ 20〜30"; fi
   if [ "$blanks" -gt 0 ] || [ "$comments" -gt 0 ]; then
     echo "HASHTAGS WARN: 純粋ハッシュタグになっていない（空行/コメント混入）→ コピペで失敗する可能性"
   fi

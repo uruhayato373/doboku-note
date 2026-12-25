@@ -180,6 +180,8 @@ node scripts/kindle/kdp-publish.mjs --id <id> --update-cover [--commit [--commit
 node scripts/kindle/kdp-publish.mjs --id <id> --update-description [--commit [--commit-publish]] # 内容紹介だけ・文は config/kdp-memo.json の liveDescription(無ければ description)
 ```
 
+**中身の取り違え防止**: 新規提出と原稿の差し替えは、上げる EPUB の書名（dc:title）が台帳の書名で始まらなければブラウザを開く前に止まる（`epubTitleIssue`）。止まったら、その id の原稿から EPUB を作り直す。
+
 **販売ページへ出す手順（2026-11-27・DN-1310）**: 差し替えは `--commit` で下書き保存まで、`--commit-publish` を足すと同じ実行で再出版まで進む（原稿・表紙のどちらも同じ）。
 1. `--commit` だけで実行し、下書き保存と再読込での確認（原稿は「原稿チェックが完了しました」とファイル名、表紙はサムネイルの版）を通す
 2. 運営者の承認後に `--commit --commit-publish` を付けて実行する。content で「回答が正しいことを確認」のチェックを付け直し、「保存して続行」で価格ページへ進み、JP 価格が catalog の priceJpy と一致したら出版を押す（スクリプトの `republishFromContent`）。このチェックは運営者の申告への同意なので、出版の承認を得てから付ける

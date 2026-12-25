@@ -21,6 +21,7 @@
  * 正典: .claude/knowledge/reference/author-authority-banner.md「1級 note の冒頭・末尾の標準形」
  * ---------------------------------------------------------------------------
  */
+import { AUTHOR_BRIDGE_SOURCE } from '../lib/note-author-bridge.mjs';
 import { existsSync, mkdirSync, copyFileSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
@@ -58,7 +59,7 @@ export function classify(b) {
   if (/^https:\/\/note\.com\/dobokunote\/m\/\w+$/.test(b)) return 'MAG';
   if (/^<!-- cta:civil-mokuji -->/.test(b)) return 'MOKUJI';
   if (/^https:\/\/note\.com\/dobokunote\/n\/\w+$/.test(b)) return 'NOTEURL';
-  if (/上位資格の分析力・発注者として書類を評価してきた目/.test(b)) return 'BRIDGE';
+  if (new RegExp(AUTHOR_BRIDGE_SOURCE).test(b)) return 'BRIDGE';
   if (/^本記事は\s*(\*\*|「)?[^。*」]{2,40}?(\*\*|」)?[^。]{0,24}の(収録記事|補充答案)です/.test(b)
     || /別マガジン|もあわせてご(覧|活用)ください/.test(b) && b.length < 260) return 'MAG';
   if (/失格/.test(b) && /経験/.test(b)) return 'DQ';
@@ -130,7 +131,7 @@ export function rebuildIntro(introRaw, rel) {
 export function dropTailBanners(rest) {
   return rest
     .replace(/\n*!\[[^\]]*\]\(img\/figure-author-authority[^)]*\)\n*/g, '\n\n')
-    .replace(/\n*上位資格の分析力・発注者として書類を評価してきた目・合格者の当事者性で、あなたの答案を合格ラインへ引き上げます。\n*/g, '\n\n')
+    .replace(new RegExp(`\\n*${AUTHOR_BRIDGE_SOURCE}\\n*`, 'g'), '\n\n')
     // 本文側に残った旧ココナラ導線（冒頭の標準形と重複）も外す
     .replace(/\n*<!-- cta:coconala-custom -->\n[^\n]*\n(\n*(https:\/\/coconala\.com\/services\/\d+|まだ答案が無い人は[^\n]*)\n)*/g, '\n\n')
     .replace(/\n{3,}/g, '\n\n');
