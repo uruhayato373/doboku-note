@@ -1,5 +1,8 @@
 // deploy-main の判定の意図: 検査を通った commit だけを昇格し、失敗を見逃さない。
 import { test } from 'node:test';
+import { spawnSync } from 'node:child_process';
+import { join } from 'node:path';
+import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 import assert from 'node:assert/strict';
 import { blockingNightlyIssues, deployRunOutcome, findDeployRun, GATE_WAIT_LIMIT_MS, gateWaitExpired, pickGateTarget, pushRejectedAsStale, ssrVerdict, stepConclusion, unverifiedPrCommits } from '../scripts/lib/deploy-main.mjs';
 
@@ -73,6 +76,8 @@ test('夜間の全件検査の未解決 Issue だけが昇格を止める', () =
 test('昇格先より新しい PR の commit を取り残さない（台帳と bot の commit は除く）', () => {
   assert.deepEqual(unverifiedPrCommits(['feat(site): AdSense を戻す (#1426)', 'todo: DN-1 を起票する', 'chore(metrics): daily [skip ci]']), ['feat(site): AdSense を戻す (#1426)']);
   assert.deepEqual(unverifiedPrCommits([]), []);
+  // merge commit で入った PR を見落とし、1 つ前の commit を昇格して「完了」と出した（2026-12-25・PR 2097）
+  assert.deepEqual(unverifiedPrCommits(['Merge pull request #2097 from o/feature/x', "Merge remote-tracking branch 'origin/develop' into develop"]), ['Merge pull request #2097 from o/feature/x']);
 });
 
 test('deployRunOutcome: 進行中の run は失敗にせず待ち直す（watch の途中終了を失敗と誤判定しない・DN-1234）', () => {
@@ -85,4 +90,12 @@ test('deployRunOutcome: 完了した run は conclusion で決める', () => {
   assert.equal(deployRunOutcome({ status: 'completed', conclusion: 'success' }), 'success');
   assert.equal(deployRunOutcome({ status: 'completed', conclusion: 'failure' }), 'failure');
   assert.equal(deployRunOutcome({ status: 'completed', conclusion: 'cancelled' }), 'failure');
+});
+
+test('本番・note を動かすスクリプトは、知らない引数で何もせず exit 2 で止まる', () => {
+  for (const script of ['scripts/ops/deploy-main.mjs', 'scripts/note/note-sync-routine.mjs']) {
+    const res = spawnSync(process.execPath, [join(ROOT, script), '--dry-run', '--help'], { cwd: ROOT, encoding: 'utf8', timeout: 20000 });
+    assert.equal(res.status, 2, script);
+    assert.match(res.stderr, /知らない引数: --help/, script);
+  }
 });
