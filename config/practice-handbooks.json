@@ -40,7 +40,7 @@
   "shelves": {
     "published": false,
     "items": [
-      { "id": "public-assets", "title": "公物の管理", "description": "道路・河川・海岸と港湾・公園・上下水道を管理する仕事", "handbooks": ["river", "road"], "blocks": ["municipal", "municipal-town"] },
+      { "id": "public-assets", "title": "公物の管理", "description": "道路・河川・海岸と港湾・公園・上下水道を管理する仕事", "handbooks": ["river", "road"], "blocks": ["municipal", "municipal-town", "municipal-practice-g10"] },
       { "id": "ordering", "title": "発注・監督・検査", "description": "予算と用地、契約、監督、検査、会計検査への備え", "blocks": ["municipal-basics", "municipal-projects", "municipal-supervision", "municipal-site-check", "municipal-consultant", "municipal-practice-g01", "municipal-practice-g02", "municipal-practice-g03", "municipal-practice-g05", "municipal-practice-g06", "municipal-practice-g07", "municipal-practice-g08", "municipal-practice-g09", "municipal-work-style"] },
       { "id": "disaster", "title": "災害", "description": "気象と水防、応急対応、災害査定と復旧", "blocks": ["municipal-disaster", "municipal-practice-g04"] },
       { "id": "site-work", "title": "施工と安全", "description": "土工・コンクリート・構造物の施工、施工計画、安全管理", "blocks": ["earthwork", "concrete", "structures", "construction-materials", "management", "safety"] },

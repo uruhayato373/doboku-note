@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="公図から現地と聞取りまで、七つの資料を順に並べ、分かることと分からないことを添えた流れ図。自作の整理">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.u{stroke:#2e6da4;stroke-width:4;fill:none}
+.ud{stroke:#2e6da4;stroke-width:3;fill:none;stroke-dasharray:7 5}
+.o{stroke:#555;stroke-width:8;fill:none}
+.n{stroke:#3a7d44;stroke-width:8;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の整理（法令が定めた順番ではない）</text>
+<rect class="k" x="24" y="34" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="52" text-anchor="start">① 公図</text>
+<text class="s" x="34" y="67" text-anchor="start">分かる: 位置・形・地番</text>
+<text class="s" x="34" y="81" text-anchor="start">分からない: 幅・水の有無</text>
+<line class="a" x1="200" y1="86" x2="200" y2="93"/><path d="M195 91L200 98L205 91Z" fill="#555"/>
+<rect class="k" x="24" y="98" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="116" text-anchor="start">② 譲与の記録（特定図面）</text>
+<text class="s" x="34" y="131" text-anchor="start">分かる: 譲与を申請した箇所（移転は契約書・一覧表で）</text>
+<text class="s" x="34" y="145" text-anchor="start">分からない: 今の状態</text>
+<line class="a" x1="200" y1="150" x2="200" y2="157"/><path d="M195 155L200 162L205 155Z" fill="#555"/>
+<rect class="k" x="24" y="162" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="180" text-anchor="start">③ 法定の台帳（河川・下水道）</text>
+<text class="s" x="34" y="195" text-anchor="start">分かる: 別の法の施設か</text>
+<text class="s" x="34" y="209" text-anchor="start">分からない: 台帳に無い水の道</text>
+<line class="a" x1="200" y1="214" x2="200" y2="221"/><path d="M195 219L200 226L205 219Z" fill="#555"/>
+<rect class="k" x="24" y="226" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="244" text-anchor="start">④ 地籍調査の成果</text>
+<text class="s" x="34" y="259" text-anchor="start">分かる: 測量に基づく区画</text>
+<text class="s" x="34" y="273" text-anchor="start">分からない: 調査後の変化</text>
+<line class="a" x1="200" y1="278" x2="200" y2="285"/><path d="M195 283L200 290L205 283Z" fill="#555"/>
+<rect class="k" x="24" y="290" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="308" text-anchor="start">⑤ 旧版地図・空中写真</text>
+<text class="s" x="34" y="323" text-anchor="start">分かる: 変化した時期の幅</text>
+<text class="s" x="34" y="337" text-anchor="start">分からない: 地下の流れ</text>
+<line class="a" x1="200" y1="342" x2="200" y2="349"/><path d="M195 347L200 354L205 347Z" fill="#555"/>
+<rect class="k" x="24" y="354" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="372" text-anchor="start">⑥ 庁内の許可・廃止の記録</text>
+<text class="s" x="34" y="387" text-anchor="start">分かる: 過去の手続</text>
+<text class="s" x="34" y="401" text-anchor="start">分からない: 無断の改変</text>
+<line class="a" x1="200" y1="406" x2="200" y2="413"/><path d="M195 411L200 418L205 411Z" fill="#555"/>
+<rect class="k" x="24" y="418" width="352" height="52" rx="5"/>
+<text class="b" x="34" y="436" text-anchor="start">⑦ 現地と聞取り</text>
+<text class="s" x="34" y="451" text-anchor="start">分かる: 今の水と使い手</text>
+<text class="s" x="34" y="465" text-anchor="start">分からない: 所有者や権利の関係</text>
+</svg>

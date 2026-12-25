@@ -897,7 +897,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ippanron-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-ippanron-1",
       "relatedTo": "pe-construction/pe-fugoukaku-toan/youtube.longform",
       "idException": "imported-before-cutover",
@@ -950,19 +950,19 @@
       "platform": {
         "id": "ggOr74pTYpc",
         "url": "https://www.youtube.com/watch?v=ggOr74pTYpc",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-ippanron-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-25T03:23:25.012Z"
         },
         "relatedVideoId": "VQ0OLSQQCgc",
-        "desiredRelatedVideoId": "VQ0OLSQQCgc"
+        "desiredRelatedVideoId": "VQ0OLSQQCgc",
+        "publishedAt": "2026-12-24T22:30:16.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-11-22T13:01:34.370Z"
-      },
-      "reason": "公開日時を付け直した（元 2026-12-20T22:30:00Z・関連動画を設定できないまま過ぎた）"
+      }
     },
     {
       "id": "pe-construction/pe-fugoukaku-toan/youtube.short.point-tejun-2",

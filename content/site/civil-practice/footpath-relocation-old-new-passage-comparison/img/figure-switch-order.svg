@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="事前協議から旧い施設の工事まで、付替えの順番を6段で示す流れ図。松江市の案内をもとにした自作の整理">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.u{stroke:#2e6da4;stroke-width:4;fill:none}
+.ud{stroke:#2e6da4;stroke-width:3;fill:none;stroke-dasharray:7 5}
+.o{stroke:#555;stroke-width:8;fill:none}
+.n{stroke:#3a7d44;stroke-width:8;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">松江市の案内の流れを自作の図で整理</text>
+<rect class="k" x="40" y="34" width="320" height="54" rx="5"/>
+<text class="b" x="200" y="57" text-anchor="middle">① 事前協議</text>
+<text class="s" x="200" y="77" text-anchor="middle">機能と財産の担当に相談する</text>
+<line class="a" x1="200" y1="88" x2="200" y2="103"/><path d="M195 101L200 108L205 101Z" fill="#555"/>
+<rect class="k" x="40" y="108" width="320" height="54" rx="5"/>
+<text class="b" x="200" y="131" text-anchor="middle">② 付替承認の申請・通知</text>
+<text class="s" x="200" y="151" text-anchor="middle">同意書・図面を添える</text>
+<line class="a" x1="200" y1="162" x2="200" y2="177"/><path d="M195 175L200 182L205 175Z" fill="#555"/>
+<rect class="k" x="40" y="182" width="320" height="54" rx="5"/>
+<text class="b" x="200" y="205" text-anchor="middle">③ 代替施設の工事</text>
+<text class="s" x="200" y="225" text-anchor="middle">着手届を出して始める</text>
+<line class="a" x1="200" y1="236" x2="200" y2="251"/><path d="M195 249L200 256L205 249Z" fill="#555"/>
+<rect class="k" x="40" y="256" width="320" height="54" rx="5"/>
+<text class="b" x="200" y="279" text-anchor="middle">④ 完了検査</text>
+<text class="s" x="200" y="299" text-anchor="middle">検査済証の交付を受ける</text>
+<line class="a" x1="200" y1="310" x2="200" y2="325"/><path d="M195 323L200 330L205 323Z" fill="#555"/>
+<rect class="k" x="40" y="330" width="320" height="54" rx="5"/>
+<text class="b" x="200" y="353" text-anchor="middle">⑤ 所有権の移転と引渡し</text>
+<text class="s" x="200" y="373" text-anchor="middle">双方の財産を引き渡す</text>
+<line class="a" x1="200" y1="384" x2="200" y2="399"/><path d="M195 397L200 404L205 397Z" fill="#555"/>
+<rect class="k" x="40" y="404" width="320" height="54" rx="5"/>
+<text class="b" x="200" y="427" text-anchor="middle">⑥ 旧い施設の工事</text>
+<text class="s" x="200" y="447" text-anchor="middle">ここで初めて手を付ける</text>
+<text class="s" x="24" y="492" text-anchor="start">団体ごとに順番と時点は違う</text>
+</svg>

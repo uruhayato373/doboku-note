@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="距離標2点を結んだ線は平らに見えるが、間の天端には低まりがあることを示す模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ax{stroke:#888;stroke-width:1;fill:none}
+.gr{stroke:#e3e3e3;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">模式図　天端の縦断（高さは強調して描く）</text>
+<text class="b" x="24" y="54" text-anchor="start">距離標の値だけを結ぶと</text>
+<line x1="50" y1="110" x2="350" y2="110" stroke="#2e6da4" stroke-width="2.5"/>
+<circle cx="50" cy="110" r="5" fill="#2e6da4"/>
+<circle cx="350" cy="110" r="5" fill="#2e6da4"/>
+<text class="s" x="50" y="136" text-anchor="middle">距離標</text>
+<text class="s" x="350" y="136" text-anchor="middle">距離標</text>
+<text class="s" x="200" y="98" text-anchor="middle">まっすぐに見える</text>
+<line x1="200" y1="148" x2="200" y2="180" stroke="#555" stroke-width="1.5"/><path d="M195 179L200 186L205 179Z" fill="#555"/>
+<text class="b" x="24" y="214" text-anchor="start">間の高さを測ると</text>
+<line x1="50" y1="260" x2="350" y2="260" stroke="#2e6da4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="50,260 110,258 155,266 200,310 245,272 300,259 350,260" fill="none" stroke="#b22234" stroke-width="2.5"/>
+<circle cx="50" cy="260" r="5" fill="#2e6da4"/>
+<circle cx="350" cy="260" r="5" fill="#2e6da4"/>
+<circle cx="110" cy="258" r="4" fill="#b22234"/>
+<circle cx="155" cy="266" r="4" fill="#b22234"/>
+<circle cx="200" cy="310" r="4" fill="#b22234"/>
+<circle cx="245" cy="272" r="4" fill="#b22234"/>
+<circle cx="300" cy="259" r="4" fill="#b22234"/>
+<text class="b" x="200" y="332" text-anchor="middle">局所の低まり</text>
+<text class="s" x="50" y="286" text-anchor="middle">距離標</text>
+<text class="s" x="350" y="286" text-anchor="middle">距離標</text>
+<line x1="30" y1="352" x2="60" y2="352" stroke="#2e6da4" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="s" x="68" y="356" text-anchor="start">距離標を結んだ線</text>
+<line x1="210" y1="352" x2="240" y2="352" stroke="#b22234" stroke-width="2.5"/>
+<text class="s" x="248" y="356" text-anchor="start">間の実際の高さ</text>
+<rect class="g" x="24" y="372" width="352" height="112" rx="5"/>
+<text class="b" x="38" y="394" text-anchor="start">定期測量が測るもの</text>
+<text class="s" x="38" y="416" text-anchor="start">縦断：距離標と堤防の変化点、主な構造物</text>
+<text class="s" x="38" y="436" text-anchor="start">横断：距離標を結ぶ視通線上の変化点</text>
+<text class="s" x="38" y="456" text-anchor="start">なだらかな低まりは変化点にならず抜けうる</text>
+<text class="s" x="38" y="474" text-anchor="start">確かめたい区間は測点を指定して追加する</text>
+</svg>

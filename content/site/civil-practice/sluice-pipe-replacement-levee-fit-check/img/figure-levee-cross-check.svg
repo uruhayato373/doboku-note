@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="計画堤防と現況堤防を重ねた堤体横断の模式図。函体の端の胸壁が計画法面に接し、函体の川表側の端に立つ門柱が計画堤防の天端より高いことを示す自作の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.old{fill:#f8d7da;stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 2}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.water{stroke:#2e6da4;stroke-width:1.5;fill:none;stroke-dasharray:2 3}
+.bed{stroke:#3a7d44;stroke-width:1.5;fill:none}
+.env{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.a{stroke:#222;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の模式図　堤体横断（左が川側）</text>
+<path class="g" d="M40 380 L160 180 L240 180 L360 380 Z"/>
+<path class="env" d="M75 380 L170 215 L230 215 L325 380"/>
+<line class="water" x1="8" y1="240" x2="124" y2="240"/>
+<text class="s" x="8" y="232" text-anchor="start">計画高水位</text>
+<rect class="k" x="92" y="168" width="8" height="142" rx="0"/>
+<text class="b" x="96" y="160" text-anchor="middle">門柱</text>
+<rect class="j" x="82" y="310" width="236" height="50" rx="0"/>
+<text class="b" x="200" y="340" text-anchor="middle">函体</text>
+<rect class="k" x="82" y="294" width="10" height="16" rx="0"/>
+<rect class="k" x="308" y="294" width="10" height="16" rx="0"/>
+<text class="s" x="48" y="290" text-anchor="start">胸壁</text>
+<text class="s" x="352" y="290" text-anchor="end">胸壁</text>
+<line class="a" x1="160" y1="172" x2="160" y2="180"/>
+<text class="s" x="200" y="148" text-anchor="start">法線（表法肩）</text>
+<path class="a" d="M198 146 L162 176"/>
+<line class="l" x1="8" y1="380" x2="392" y2="380"/>
+<text class="s" x="36" y="398" text-anchor="start">川側（堤外）</text>
+<text class="s" x="364" y="398" text-anchor="end">堤内</text>
+<rect class="g" x="24" y="414" width="14" height="10" rx="2"/>
+<text x="44" y="424" text-anchor="start">灰: 計画堤防</text>
+<line class="env" x1="150" y1="419" x2="164" y2="419"/>
+<text x="170" y="424" text-anchor="start">赤の破線: 現況堤防</text>
+<rect class="j" x="24" y="434" width="14" height="10" rx="2"/>
+<text x="44" y="444" text-anchor="start">緑: 函体</text>
+<rect class="k" x="150" y="434" width="14" height="10" rx="2"/>
+<text x="170" y="444" text-anchor="start">青: 胸壁・門柱</text>
+</svg>

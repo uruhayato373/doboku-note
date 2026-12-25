@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="二つの目印から公図の線を落とすと食い違い、その間を探す帯にすることを示す模式図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.u{stroke:#2e6da4;stroke-width:4;fill:none}
+.ud{stroke:#2e6da4;stroke-width:3;fill:none;stroke-dasharray:7 5}
+.o{stroke:#555;stroke-width:8;fill:none}
+.n{stroke:#3a7d44;stroke-width:8;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">模式図（自作の例）。縮尺と寸法は描いていない</text>
+<rect x="150" y="60" width="95" height="330" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line class="u" x1="150" y1="70" x2="150" y2="385"/>
+<line class="ud" x1="245" y1="70" x2="245" y2="385"/>
+<text class="s" x="150" y="52" text-anchor="middle">Aから測った線</text>
+<text class="s" x="245" y="52" text-anchor="middle">Bから測った線</text>
+<circle cx="40" cy="120" r="9" fill="#3a7d44"/>
+<text class="b" x="40" y="104" text-anchor="middle">目印A</text>
+<circle cx="360" cy="120" r="9" fill="#3a7d44"/>
+<text class="b" x="360" y="104" text-anchor="middle">目印B</text>
+<line class="a" x1="49" y1="120" x2="150" y2="120"/>
+<line class="a" x1="351" y1="120" x2="245" y2="120"/>
+<text class="s" x="72" y="140" text-anchor="middle">距離</text>
+<text class="s" x="328" y="140" text-anchor="middle">距離</text>
+<rect x="177.5" y="330" width="40" height="28" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text class="s" x="197.5" y="374" text-anchor="middle">集水桝</text>
+<text class="b" x="197.5" y="204" text-anchor="middle">この幅を</text>
+<text class="b" x="197.5" y="222" text-anchor="middle">「探す帯」</text>
+<text class="b" x="197.5" y="240" text-anchor="middle">にする</text>
+<line class="a" x1="152" y1="265" x2="243" y2="265"/>
+<path d="M152 265L162 260L162 270Z" fill="#555"/>
+<path d="M243 265L233 260L233 270Z" fill="#555"/>
+<line class="u" x1="24" y1="412" x2="54" y2="412"/>
+<text class="s" x="62" y="416" text-anchor="start">目印Aを基準に落とした公図の線</text>
+<line class="ud" x1="24" y1="434" x2="54" y2="434"/>
+<text class="s" x="62" y="438" text-anchor="start">目印Bを基準に落とした公図の線</text>
+<rect x="24" y="449" width="30" height="14" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text class="s" x="62" y="460" text-anchor="start">探す帯（水路の位置は確定しない）</text>
+<text class="s" x="24" y="485" text-anchor="start">帯の外の水の通り道も確かめる</text>
+</svg>
