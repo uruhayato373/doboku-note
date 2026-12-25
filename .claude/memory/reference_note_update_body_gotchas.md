@@ -66,3 +66,5 @@ autocomplete が初回 Enter を飲み、タグが連結して赤枠になる（
 - 箇条書きの項目の下に字下げで note の URL を置くと、カード化のときに項目の文ごと公開側から消える（2026-12-25・総監マガジンの歩き方で8項目）。項目をやめて「段落 → 空行 → URL」にする。同日の走査でほかの原稿に同じ書き方は0件。
 
 関連: [[reference_note_publish_price_field]] [[reference_note_status_reconciler]] [[project_note_write_automation]] [[project_note_revenue_strategy_2026]] [[feedback_note_article_three_set_dod]]
+
+- **文字が同じままリンク先だけ替える**: `note-update-partial` の `replaceLink`・`replaceElementHtml` は、本文中のリンクではエディタに元の URL へ戻される（2026-12-25・n5a823955985c。前者は保存後の再読、後者は保存前の検証で止まった）。添付の無い無料記事は `note-update-body --parts body --article <path> --commit` で入れ直す。添付のある有料記事には使わない（添付が消える）。
