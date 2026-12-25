@@ -23533,6 +23533,114 @@
       "note": "2026-12-25 運営者の決定で、公開済み動画の概要欄の行の並べ替えは、機械の検査とエージェントの監査に通れば方針で承認できるようにした（metadataRepair）。50本を監査し45本が合格、5本は不合格で反映しない（pe1-kiso-senmon・pe1-tekisei-3shiten・shunin-r8-juuten・shunin-shiken-zentaizou は終わった試験の案内、gakka-2kyu-doko は教材名と動画名のずれ。文言を直すので運営者の承認が要る）。空行だけの88本は反映しない",
       "verification": null,
       "commit": "eebe2a57d947"
+    },
+    {
+      "id": "DN-0272",
+      "at": "2026-12-25",
+      "task": "部分更新の `replaceTopCta`／`insertTopCta` が冒頭 CTA を見出しにし、直後の見出しをカードで割る",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-09-23",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 対象の2本は全文の更新で公開側が原稿と一致し、見出しの割れ0（check-note-live-headings）。冒頭CTAの部分更新の実機確認は、文面を変える機会がまだ無いため残る",
+      "verification": null,
+      "commit": "eebe2a57d947"
+    },
+    {
+      "id": "DN-1357",
+      "at": "2026-12-25",
+      "task": "paidBoundary指定記事でPDF添付時に有料境界を維持できることを確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 PDF添付の1日の上限に達したため未実施。次の反映で note-attach-file を使う有料記事1本で、files と leakedFiles を確かめる",
+      "verification": null,
+      "commit": "eebe2a57d947"
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-25",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 6本とも公開版と下書きを端末に控えて比べ、文字・リンク・有料境界が同じで、差は編集画面の内部属性だけと確認。noteの編集画面と記事一覧には下書きだけを破棄する操作が無い（あるのは公開が止まる「下書きに戻す」と「削除」）。同じ内容で「更新する」を押せば消えるが、公開中の有料記事の更新になるので運営者の判断を待つ",
+      "verification": null,
+      "commit": "eebe2a57d947"
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-25",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 本番反映の r2-sync 2回が purge 401 で失敗表示。アップロードは成功し、抜き取り41枚が新しい画像と一致。通常URLは最長1日で切り替わる。トークン未登録のまま",
+      "verification": null,
+      "commit": "eebe2a57d947"
+    },
+    {
+      "id": "DN-1543",
+      "at": "2026-12-25",
+      "task": "基準書 tohoku/reference の 1 章が画面の目視判定で不合格（16-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-25",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 本番に反映済み（85枚が表示・欠け0・横はみ出し0）。残りは原本との目視判定の記録",
+      "verification": null,
+      "commit": "eebe2a57d947"
+    },
+    {
+      "id": "DN-1142",
+      "at": "2026-12-25",
+      "task": "ココナラの商品画像の差し替えが、既存の画像を消さずに 2 枚目へ足し、ok:true を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "resumed",
+      "note": "運営者の承認で本番の差し替えを1件実施し、枚数1・先頭が新画像と確認",
+      "verification": null,
+      "commit": "eebe2a57d947",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1142",
+      "at": "2026-12-25",
+      "task": "ココナラの商品画像の差し替えが、既存の画像を消さずに 2 枚目へ足し、ok:true を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-12",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "done",
+      "note": "",
+      "verification": "coconala-edit --replace-image --commit（保存後1枚・先頭は新しい画像）",
+      "commit": "eebe2a57d947",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "coconala-edit"
+      },
+      "plan": null
     }
   ]
 }
