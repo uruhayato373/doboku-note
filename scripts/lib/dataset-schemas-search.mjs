@@ -221,6 +221,30 @@ const Ga4Sections = z.strictObject({
         .superRefine(uniqueBy('page', 'page')),
     })
     .optional(),
+  'body-links': z
+    .strictObject({
+      stamp: reportStamp,
+      meta: z
+        .looseObject({
+          ...dateRange,
+          windowKind: z.enum(['days', 'month', 'explicit']),
+          mode: z.literal('body-links'),
+          japanOnly: z.boolean(),
+          propertyId: GA4_PROPERTY,
+          rowCount: count('API が返した総行数'),
+          truncated: z.boolean().describe('上限で打ち切ったか'),
+        })
+        .superRefine(rangeOrdered),
+      rows: z
+        .array(z.strictObject({
+          page: z.string().describe('リンクを押したページ'),
+          target: z.string().describe('行き先のパス'),
+          placement: z.string().describe('body-text（文中）・body-card（カード）'),
+          eventCount: count('クリック件数'),
+        }))
+        .superRefine(uniqueBy((r) => [r.page, r.target, r.placement].join('\u0000'), 'page×target×placement')),
+    })
+    .optional(),
   'affiliate-by-page': z
     .strictObject({
       stamp: reportStamp,

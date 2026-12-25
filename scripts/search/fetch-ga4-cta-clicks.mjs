@@ -25,6 +25,7 @@
  *                                                #   表示は日付なしの窓の合計（どのページのどの広告が押されたか。A8 の発生日と突き合わせる）
  *   npm run fetch-ga4-cta-clicks -- --by-product # 商品への送客（product_impression / product_click）を販売先 × 商品 ID × 置き場所で（DN-0947）
  *                                                #   → ga4 レポートの product-referrals。要カスタムディメンション product_destination・product_id・cta_placement。
+ *   npm run fetch-ga4-cta-clicks -- --body-links # 本文リンクのクリックを 出発ページ × 行き先 × 置き場所 で取る（ga4.body-links）
  *   npm run fetch-ga4-cta-clicks -- --key-events # pagePath × sessions / keyEvents / sessionKeyEventRate（標準指標）
  *                                                #   → ga4-key-events-by-page-*.json。イベント名では絞らない（キーイベント定義は
  *                                                #     GA4 側＝ga4-admin-desired-state.json）。0 行はサイト全体 0 セッションで異常のため exit 1。
@@ -53,6 +54,7 @@ import {
   parseAffiliateByPageRows,
   summarizeAffiliateByPage,
 } from "../lib/ga4-affiliate-by-page.mjs";
+import { buildBodyLinksRequest, parseBodyLinkRows } from "../lib/ga4-body-links.mjs";
 import { buildAffiliateExperimentRequest, parseAffiliateExperimentRows, summarizeAffiliateExperiment } from "../lib/affiliate-experiment-report.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
 
@@ -124,6 +126,7 @@ function parseArgs() {
     "by-label": { type: "boolean" },
     "by-placement": { type: "boolean" },
     "by-page": { type: "boolean" },
+    "body-links": { type: "boolean" },
     "by-experiment": { type: "boolean" },
     "by-product": { type: "boolean" },
     "key-events": { type: "boolean" },
@@ -136,6 +139,7 @@ function parseArgs() {
     byPlacement: v.byPlacement,
     keyEvents: v.keyEvents,
     byPage: v.byPage,
+    bodyLinks: v.bodyLinks,
     byExperiment: v.byExperiment,
     byProduct: v.byProduct,
     month: v.month,
@@ -296,6 +300,27 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
   console.log(`出力: ${outPath}`);
 }
 
+/** 本文リンクのクリック（出発ページ × 行き先）。0 行は計測の異常（サイト全体で毎日押されている）なので出力しない。 */
+async function mainBodyLinks(client, propertyId, opts, stamp) {
+  const { startDate, endDate, windowKind } = resolveWindow(opts);
+  const report = await runPageReport(client, buildBodyLinksRequest({ propertyId, startDate, endDate, japanOnly: opts.japanOnly }));
+  const rows = parseBodyLinkRows(report.rows);
+  if (rows.length === 0) {
+    console.error("[fetch-ga4-cta-clicks] body-links: 0 行。計測か取得の異常。出力しない。");
+    process.exitCode = 1;
+    return;
+  }
+  const data = {
+    meta: {
+      startDate, endDate, windowKind, mode: "body-links", japanOnly: opts.japanOnly, propertyId,
+      rowCount: report.rowCount, truncated: report.truncated, limited: isLimited(report.metadata),
+    },
+    rows,
+  };
+  const outPath = writeReport(".", "ga4.body-links", data, { stamp }).ref;
+  console.log(`本文リンク: ${rows.length} 組 / クリック ${rows.reduce((n, r) => n + r.eventCount, 0)}${report.truncated ? "（上限で打ち切り）" : ""}\n出力: ${outPath}`);
+}
+
 /** 商品への送客。行は 販売先 × 商品 ID × 置き場所 × イベント（表示・クリック）。0 行は未デプロイ・未登録なら正常（awaiting-data）。 */
 async function mainProductReferrals(client, propertyId, opts, stamp) {
   const { startDate, endDate, windowKind } = resolveWindow(opts);
@@ -359,6 +384,10 @@ async function main() {
   }
   if (opts.keyEvents) {
     await mainKeyEvents(client, propertyId, opts, stamp);
+    return;
+  }
+  if (opts.bodyLinks) {
+    await mainBodyLinks(client, propertyId, opts, stamp);
     return;
   }
   if (opts.byPage) {
