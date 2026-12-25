@@ -41,6 +41,7 @@ import { resolveHubCta } from '@/lib/hub-cta';
 import { resolveOffsiteCta } from '@/lib/offsite-cta';
 import { getMagazine, buildMagazineUrl } from '@/lib/note-magazines';
 import MagazineHeroCta from '@/components/ui/MagazineHeroCta/MagazineHeroCta';
+import SubjectLead from './SubjectLead';
 import MagazineTopBanner from '@/components/ui/MagazineTopBanner';
 import KoshuLadder from '@/components/ui/KoshuLadder';
 import MetaRow from '@/components/ui/MetaRow/MetaRow';
@@ -366,6 +367,7 @@ export async function renderDocPage(slugStr: string) {
                   <TableOfContents headings={headings} variant="mobile" />
                 </div>
               )}
+              <SubjectLead slug={slugStr} />
               {/* 年度別過去問: 問1へのリンクと折りたたみ番号一覧（5 問以上） */}
               {isQuestionSeries && <QuestionJumpNav headings={headings} {...questionJumpLinks(slugStr, category, categoryArticles)} />}
               {/* 記事冒頭 CTA。全ページで小さめ表示（左に小さな表紙・右に商品名とボタン）。752×376 の画像が最初の画面の

@@ -98,6 +98,10 @@ const EVENT_NAMES = [
   "note_body_experiment_click",
   "note_body_experiment_view",
   "note_body_experiment_end",
+  // DN-1437: 道路・土質の冒頭案内の比較（無効の間は 0 行）。--by-label で案 × 科目
+  "subject_lead_view",
+  "subject_lead_product_click",
+  "subject_lead_nav_click",
   // 過去問ページの「解答・解説」を開いた回数（2026-10-02 新設）。--by-label でページ別、--by-placement で問題番号別。
   "answer_reveal",
 ];

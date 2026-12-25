@@ -1447,6 +1447,11 @@ html[data-program-split="alternate"] [data-program-split-arm="primary"] {
   display: none;
 }
 
+/* DN-1437: 道路・土質の冒頭案内（src/lib/subject-lead-experiment.mjs）。割当が無い・control のときは出さない。 */
+html:not([data-subject-lead="lead"]) [data-subject-lead-arm="lead"] {
+  display: none;
+}
+
 /* AdSense の手動の枠（src/components/ads/AdSlot.tsx）。配信の無い枠と、要求が出なかった枠（data-ad-empty・DN-1228）は畳む */
 .adsense-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]),
 .adsense-slot[data-ad-empty] {
