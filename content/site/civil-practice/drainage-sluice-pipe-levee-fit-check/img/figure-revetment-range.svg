@@ -16,18 +16,20 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <text class="s" x="16" y="20" text-anchor="start">自作の例　堤防の法線方向の護岸の範囲</text>
 <text class="b" x="16" y="52" text-anchor="start">上流（左）から下流（右）</text>
 <text class="" x="16" y="92" text-anchor="start">条文の区間（両端から各10m）</text>
-<rect class="ok" x="57" y="100" width="286" height="26"/>
-<rect class="g" x="167" y="100" width="66" height="26"/>
-<text class="s" x="200" y="118" text-anchor="middle">翼壁6m</text>
-<text class="s" x="200" y="144" text-anchor="middle">6＋10×2＝26m</text>
+<rect class="ok" x="57" y="100" width="286" height="34"/>
+<rect class="g" x="167" y="100" width="66" height="34"/>
+<text class="s" x="200" y="114" text-anchor="middle">翼壁端の</text>
+<text class="s" x="200" y="128" text-anchor="middle">間隔6m</text>
+<text class="s" x="200" y="152" text-anchor="middle">6＋10×2＝26m</text>
 <text class="" x="16" y="180" text-anchor="start">図面の護岸</text>
-<rect class="new" x="57" y="188" width="264" height="26"/>
-<rect class="g" x="167" y="188" width="66" height="26"/>
-<text class="s" x="200" y="206" text-anchor="middle">翼壁6m</text>
-<text class="s" x="200" y="232" text-anchor="middle">上流10m、下流8m</text>
-<line class="ng" x1="343" y1="188" x2="343" y2="214"/>
+<rect class="new" x="57" y="188" width="264" height="34"/>
+<rect class="g" x="167" y="188" width="66" height="34"/>
+<text class="s" x="200" y="202" text-anchor="middle">翼壁端の</text>
+<text class="s" x="200" y="216" text-anchor="middle">間隔6m</text>
+<text class="s" x="200" y="240" text-anchor="middle">上流10m、下流8m</text>
+<line class="ng" x1="343" y1="188" x2="343" y2="222"/>
 <line class="ng" x1="321" y1="188" x2="343" y2="188"/>
-<line class="ng" x1="321" y1="214" x2="343" y2="214"/>
+<line class="ng" x1="321" y1="222" x2="343" y2="222"/>
 <text class="b" x="343" y="262" text-anchor="end">下流2m不足</text>
 <rect class="g" x="16" y="292" width="368" height="120"/>
 <text class="b" x="28" y="316" text-anchor="start">HWLの高さの開削幅</text>

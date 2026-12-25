@@ -5,6 +5,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 .b{font-weight:bold}
 .r{fill:#b22234;font-weight:bold}
 .bl{fill:#2e6da4;font-weight:bold}
+ .water{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1}
 .box{fill:#f5f5f5;stroke:#999999;stroke-width:1.2}
 .bb{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
 .gr{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
@@ -16,25 +17,28 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 </style></defs>
 <text class="s" x="24" y="28" text-anchor="start">自作の模式図（断面。構造は例）</text>
 <text class="b" x="24" y="50" text-anchor="start">同じ点で測る4項目</text>
-<path class="box" d="M140 120 L376 120 L376 360 L330 360 Z" fill="#f5f5f5"/>
-<text class="s" x="330" y="300" text-anchor="end">背面の土</text>
-<path class="bb" d="M96 142 L152 210 L180 187 L124 119 Z" />
-<path class="bb" d="M160 220 L216 288 L244 265 L188 197 Z" />
-<path class="bb" d="M224 298 L280 366 L316 343 L260 275 Z" />
-<line class="red" x1="152" y1="210" x2="160" y2="220"/>
-<circle fill="none" stroke="#b22234" stroke-width="2" cx="156" cy="214" r="12"/>
-<text class="r" x="128" y="246" text-anchor="end">①目地の開き</text>
-<line class="red" x1="130" y1="213" x2="143" y2="214"/>
-<path class="red" d="M216 288 L232 275" />
-<text class="r" x="206" y="322" text-anchor="end">②段差</text>
-<line class="red" x1="208" y1="316" x2="224" y2="296"/>
-<path class="red" d="M140 120 Q165 156 196 120" fill="#ffffff"/>
-<line class="dim" x1="168" y1="120" x2="168" y2="138"/>
-<text class="r" x="168" y="104" text-anchor="middle">③陥没の深さ</text>
-<path class="rd" d="M214 196 q26 -14 40 8 q6 26 -22 28 q-30 -6 -18 -36 Z" fill="#ffffff"/>
-<text class="r" x="266" y="208" text-anchor="start">④空洞</text>
-<text class="s" x="266" y="224" text-anchor="start">（叩音）</text>
-<text class="bl" x="24" y="370" text-anchor="start">← 水面側</text>
+<path class="water" d="M24 300 L107.6 300 L69 345 L24 345 Z"/>
+<text class="bl" x="28" y="362" text-anchor="start">水面側</text>
+<path class="box" d="M86.7,344.3 L266.8,134.4 L250.1,120.1 L376 120 L376 345 L86.7 345 Z"/>
+<text class="s" x="364" y="300" text-anchor="end">堤体の土</text>
+<text class="s" x="366" y="140" text-anchor="end">天端</text>
+<path class="bb" d="M76.8,335.9 L119.8,285.8 L136.5,300.1 L93.5,350.2 Z"/>
+<path class="bb" d="M114.3,278.4 L157.2,228.3 L173.9,242.6 L131,292.7 Z"/>
+<path class="bb" d="M165,219.2 L208,169.1 L224.7,183.4 L181.7,233.5 Z"/>
+<path class="bb" d="M209.3,167.6 L250.1,120.1 L266.8,134.4 L226,181.9 Z"/>
+<path class="rd" transform="rotate(-49.4 163.8,277.4)" d="M133.8 277.4 a30 13 0 1 0 60 0 a30 13 0 1 0 -60 0" style="fill:#ffffff"/>
+<text class="r" x="204" y="292" text-anchor="start">④空洞</text>
+<text class="s" x="204" y="308" text-anchor="start">（叩音）</text>
+<line class="red" x1="188" y1="286" x2="200" y2="288"/>
+<circle fill="none" stroke="#b22234" stroke-width="2" cx="165.7" cy="227.6" r="12"/>
+<line class="red" x1="132" y1="204" x2="156.7" y2="219.6"/>
+<text class="r" x="134" y="198" text-anchor="end">①目地の開き</text>
+<line class="red" x1="113.6" y1="279.1" x2="120.4" y2="285" style="stroke-width:3"/>
+<line class="red" x1="82" y1="264" x2="115.1" y2="280.4" style="stroke-width:1"/>
+<text class="r" x="80" y="262" text-anchor="end">②段差</text>
+<path class="red" d="M296 120 Q319 156 342 120" style="fill:#ffffff"/>
+<line class="dim" x1="319" y1="120" x2="319" y2="138"/>
+<text class="r" x="319" y="104" text-anchor="middle">③陥没の深さ</text>
 <text x="24" y="412" text-anchor="start">①目地番号を決めて、同じ点の幅</text>
 <text x="24" y="430" text-anchor="start">②基準にする面からの差</text>
 <text x="24" y="448" text-anchor="start">③範囲と最大の深さ</text>

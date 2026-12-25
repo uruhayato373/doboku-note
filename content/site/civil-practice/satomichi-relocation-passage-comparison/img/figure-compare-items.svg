@@ -26,7 +26,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <rect class="bl" x="30" y="308" width="340" height="60" rx="4"/>
 <text class="b" x="44" y="332" text-anchor="start">使い続ける条件</text>
 <text class="s" x="44" y="354" text-anchor="start">路面・排水・寄附と管理</text>
-<line x1="200" y1="368" x2="200" y2="386" class="ln"/><path d="M195 383 L200 390 L205 383" class="ln"/>
+<path d="M200 368 L200 377 M112 386 L112 377 L287 377 L287 386" class="ln"/><path d="M107 383 L112 390 L117 383 M282 383 L287 390 L292 383" class="ln"/>
 <rect class="ok" x="30" y="390" width="165" height="62" rx="4"/>
 <text class="b" x="112" y="416" text-anchor="middle">足りている</text>
 <text class="s" x="112" y="438" text-anchor="middle">団体の基準へ</text>

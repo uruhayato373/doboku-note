@@ -19,10 +19,8 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <rect class="road" x="132" y="176" width="136" height="14"/>
 <rect class="shoulder" x="116" y="176" width="16" height="14"/>
 <rect class="shoulder" x="268" y="176" width="16" height="14"/>
-<polygon class="shoulder" points="284,190 292,190 322,240 314,240"/>
-<polygon class="shoulder" points="116,190 108,190 78,240 86,240"/>
-<line class="ln" x1="284" y1="176" x2="292" y2="190"/>
-<line class="ln" x1="116" y1="176" x2="108" y2="190"/>
+<polygon class="shoulder" points="284,176 292,190 322,240 314,240 284,190"/>
+<polygon class="shoulder" points="116,176 108,190 78,240 86,240 116,190"/>
 <text class="b" x="200" y="96" text-anchor="middle">路面・路盤・路肩・附属物</text>
 <text class="s" x="200" y="112" text-anchor="middle">（道路専用施設）</text>
 <line class="ax" x1="200" y1="118" x2="200" y2="176"/>

@@ -32,6 +32,8 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <text class="s" x="36" y="315" text-anchor="start">天端</text>
 <line class="red" x1="200" y1="190" x2="200" y2="262"/>
 <text class="r" x="208" y="212" text-anchor="start">目地の開き</text>
+<path class="red" d="M176 280 L198 280 L198 271 L220 271"/>
+<text class="r" x="226" y="280" text-anchor="start">段差</text>
 <rect fill="#ffffff" stroke="#b22234" stroke-width="1.5" stroke-dasharray="4 3" x="246" y="296" width="54" height="28"/>
 <text class="r" x="273" y="315" text-anchor="middle">陥没</text>
 <path class="dim" d="M320 100 L260 200" />
@@ -40,7 +42,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <path class="dim" d="M200 130 L200 188" />
 <circle class="bb" cx="200" cy="130" r="11"/>
 <text class="bl" x="200" y="134" text-anchor="middle">2</text>
-<path class="dim" d="M100 230 L190 240" />
+<path class="dim" d="M100 230 L186 274" />
 <circle class="bb" cx="100" cy="230" r="11"/>
 <text class="bl" x="100" y="234" text-anchor="middle">3</text>
 <path class="dim" d="M273 370 L273 328" />
