@@ -54,6 +54,9 @@ import { DRIVE_FAIL_LIMIT, driveState, fitCount, isTransientFailure, perArticleM
 
 const TAG = '[note-sync]';
 const args = process.argv.slice(2);
+const VALUE_FLAGS = ['--max', '--deadline-min', '--only'];
+const unknown = args.filter((arg, i) => !['--dry-run', '--no-push', '--magazines-only', ...VALUE_FLAGS].includes(arg) && !VALUE_FLAGS.includes(args[i - 1]));
+if (unknown.length) { console.error(`${TAG} 知らない引数: ${unknown.join(' ')}。note に触らず終える（使い方は冒頭コメント）`); process.exit(2); }
 const DRY = args.includes('--dry-run');
 const NO_PUSH = args.includes('--no-push');
 const MAX = Number(args[args.indexOf('--max') + 1]) || 200;
