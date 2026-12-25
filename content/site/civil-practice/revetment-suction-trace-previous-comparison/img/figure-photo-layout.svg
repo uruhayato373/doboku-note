@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="護岸を上から見た図。全景、目地の正面、段差の側面、陥没の俯瞰の4か所の撮影位置と鋲Aと鋲Bを示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.r{fill:#b22234;font-weight:bold}
+.bl{fill:#2e6da4;font-weight:bold}
+.box{fill:#f5f5f5;stroke:#999999;stroke-width:1.2}
+.bb{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.gr{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ln{stroke:#222222;stroke-width:1.5;fill:none}
+.ax{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.red{stroke:#b22234;stroke-width:2;fill:none}
+.rd{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="24" y="28" text-anchor="start">自作の模式図（上から見た図）</text>
+<text class="b" x="24" y="50" text-anchor="start">同じ位置と向きで撮る</text>
+<rect class="bb" x="24" y="70" width="352" height="90"/>
+<text class="bl" x="36" y="92" text-anchor="start">河川（水面）</text>
+<rect class="box" x="24" y="160" width="352" height="130"/>
+<text class="s" x="36" y="182" text-anchor="start">護岸のり面</text>
+<line class="ax" x1="68" y1="190" x2="68" y2="290"/>
+<line class="ax" x1="112" y1="190" x2="112" y2="290"/>
+<line class="ax" x1="156" y1="190" x2="156" y2="290"/>
+<line class="ax" x1="200" y1="190" x2="200" y2="290"/>
+<line class="ax" x1="244" y1="190" x2="244" y2="290"/>
+<line class="ax" x1="288" y1="190" x2="288" y2="290"/>
+<line class="ax" x1="332" y1="190" x2="332" y2="290"/>
+<line class="ax" x1="24" y1="240" x2="376" y2="240"/>
+<rect class="gr" x="24" y="290" width="352" height="40"/>
+<text class="s" x="36" y="315" text-anchor="start">天端</text>
+<line class="red" x1="200" y1="190" x2="200" y2="262"/>
+<text class="r" x="208" y="212" text-anchor="start">目地の開き</text>
+<rect fill="#ffffff" stroke="#b22234" stroke-width="1.5" stroke-dasharray="4 3" x="246" y="296" width="54" height="28"/>
+<text class="r" x="273" y="315" text-anchor="middle">陥没</text>
+<path class="dim" d="M320 100 L260 200" />
+<circle class="bb" cx="320" cy="100" r="11"/>
+<text class="bl" x="320" y="104" text-anchor="middle">1</text>
+<path class="dim" d="M200 130 L200 188" />
+<circle class="bb" cx="200" cy="130" r="11"/>
+<text class="bl" x="200" y="134" text-anchor="middle">2</text>
+<path class="dim" d="M100 230 L190 240" />
+<circle class="bb" cx="100" cy="230" r="11"/>
+<text class="bl" x="100" y="234" text-anchor="middle">3</text>
+<path class="dim" d="M273 370 L273 328" />
+<circle class="bb" cx="273" cy="370" r="11"/>
+<text class="bl" x="273" y="374" text-anchor="middle">4</text>
+<path class="ln" d="M68 307 L76 321 L60 321 Z" fill="#222222"/>
+<path class="ln" d="M346 307 L354 321 L338 321 Z" fill="#222222"/>
+<text class="s" x="68" y="342" text-anchor="middle">鋲A</text>
+<text class="s" x="346" y="342" text-anchor="middle">鋲B</text>
+<text x="24" y="400" text-anchor="start">1 全景（対岸から。距離標が分かる位置）</text>
+<text x="24" y="420" text-anchor="start">2 目地の正面（目盛を面に沿わせる）</text>
+<text x="24" y="440" text-anchor="start">3 段差の側面（基準の面を入れる）</text>
+<text x="24" y="460" text-anchor="start">4 陥没を上から（範囲と深さ）</text>
+<text class="b" x="24" y="484" text-anchor="start">写真の名前に鋲と撮影位置の番号を入れる</text>
+</svg>

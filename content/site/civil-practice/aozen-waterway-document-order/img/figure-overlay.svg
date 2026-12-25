@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="旧図の青線が現況の庭の上を通り、下流側の桝にだけ水が見える重ね図。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.ok{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.bl{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.wn{fill:#fff4d6;stroke:#d4a017;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="16" y="24" text-anchor="start">旧図の青線と現況を重ねる</text>
+<text class="s" x="16" y="44" text-anchor="start">自作の架空の例</text>
+<rect class="g" x="30" y="66" width="160" height="300" rx="4"/>
+<rect class="g" x="210" y="66" width="160" height="300" rx="4"/>
+<text x="44" y="90" text-anchor="start">12番（宅地）</text>
+<text x="356" y="90" text-anchor="end">13番（宅地）</text>
+<rect class="ok" x="56" y="130" width="90" height="70" rx="4"/>
+<text x="101" y="170" text-anchor="middle">庭の芝生</text>
+<rect class="wn" x="240" y="150" width="104" height="60" rx="4"/>
+<text x="292" y="185" text-anchor="middle">物置</text>
+<path d="M200 66 L188 130 L120 180 L150 260 L200 320 L200 366" stroke="#2e6da4" stroke-width="4" fill="none" stroke-dasharray="8 5"/>
+<rect class="bl" x="182" y="372" width="36" height="30" rx="4"/>
+<text class="s" x="228" y="392" text-anchor="start">下流の桝（水あり）</text>
+<line x1="200" y1="402" x2="200" y2="420" class="ln"/>
+<text class="s" x="212" y="420" text-anchor="start">下流の水路へ</text>
+<line x1="30" y1="438" x2="66" y2="438" stroke="#2e6da4" stroke-width="4" fill="none" stroke-dasharray="8 5"/>
+<text class="s" x="76" y="442" text-anchor="start">旧図の青線（公図の写し）</text>
+<text class="b" x="30" y="464" text-anchor="start">ずれていても、線は境界ではない</text>
+<text class="s" x="30" y="484" text-anchor="start">庭を通る位置の理由は、この図だけでは不明</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="1.0kから1.4kの区間で、前回と今回の天端の高さ、計画堤防高8.40m、計画高水位8.00mを重ねた比較グラフ。追加した1.26kの点が8.30mで計画堤防高を下回る。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.r{fill:#b22234;font-weight:bold}
+.bl{fill:#2e6da4;font-weight:bold}
+.box{fill:#f5f5f5;stroke:#999999;stroke-width:1.2}
+.bb{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.gr{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ln{stroke:#222222;stroke-width:1.5;fill:none}
+.ax{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.red{stroke:#b22234;stroke-width:2;fill:none}
+.rd{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="24" y="28" text-anchor="start">自作の例（架空の値・標高 T.P. m）</text>
+<text class="b" x="24" y="50" text-anchor="start">前回と今回の天端の高さを重ねる</text>
+<line class="ax" x1="70" y1="380.0" x2="360" y2="380.0"/>
+<text class="s" x="62" y="384.0" text-anchor="end">7.9</text>
+<line class="ax" x1="70" y1="310.0000000000002" x2="360" y2="310.0000000000002"/>
+<text class="s" x="62" y="314.0000000000002" text-anchor="end">8.1</text>
+<line class="ax" x1="70" y1="239.9999999999999" x2="360" y2="239.9999999999999"/>
+<text class="s" x="62" y="243.9999999999999" text-anchor="end">8.3</text>
+<line class="ax" x1="70" y1="170.0000000000001" x2="360" y2="170.0000000000001"/>
+<text class="s" x="62" y="174.0000000000001" text-anchor="end">8.5</text>
+<line class="ax" x1="70" y1="100.0000000000004" x2="360" y2="100.0000000000004"/>
+<text class="s" x="62" y="104.0000000000004" text-anchor="end">8.7</text>
+<line class="ax" x1="70.0" y1="100.0000000000004" x2="70.0" y2="380.0"/>
+<text class="s" x="70.0" y="398" text-anchor="middle">1.0k</text>
+<line class="ax" x1="214.99999999999997" y1="100.0000000000004" x2="214.99999999999997" y2="380.0"/>
+<text class="s" x="214.99999999999997" y="398" text-anchor="middle">1.2k</text>
+<line class="ax" x1="359.99999999999994" y1="100.0000000000004" x2="359.99999999999994" y2="380.0"/>
+<text class="s" x="359.99999999999994" y="398" text-anchor="middle">1.4k</text>
+<line class="rd" x1="70" y1="205.0" x2="360" y2="205.0"/>
+<text class="r" x="72" y="220.0" text-anchor="start">計画堤防高 8.40</text>
+<line class="dim" x1="70" y1="345.0000000000001" x2="360" y2="345.0000000000001"/>
+<text class="bl" x="72" y="339.0000000000001" text-anchor="start">計画高水位 8.00</text>
+<path class="ln" d="M70.0 128.0 L215.0 131.5 L360.0 135.0" stroke-dasharray="3 4"/>
+<path class="ln" d="M70.0 135.0 L215.0 142.0 L258.5 240.0 L287.5 229.5 L360.0 145.5" stroke-width="2.5"/>
+<rect x="66.0" y="124.0" width="8" height="8" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<rect x="211.0" y="127.5" width="8" height="8" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<rect x="356.0" y="131.0" width="8" height="8" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<circle fill="#222222" cx="70.0" cy="135.0" r="4"/>
+<circle fill="#222222" cx="215.0" cy="142.0" r="4"/>
+<circle fill="#222222" cx="258.5" cy="240.0" r="4"/>
+<circle fill="#222222" cx="287.5" cy="229.5" r="4"/>
+<circle fill="#222222" cx="360.0" cy="145.5" r="4"/>
+<text class="b" x="265.75" y="257.9999999999999" text-anchor="middle">8.30</text>
+<line class="ln" stroke-dasharray="3 4" x1="76" y1="426" x2="104" y2="426"/>
+<text x="112" y="430" text-anchor="start">前回（距離標のみ）</text>
+<line class="ln" style="stroke-width:2.5" x1="76" y1="448" x2="104" y2="448"/>
+<text x="112" y="452" text-anchor="start">今回（追加点を含む）</text>
+<text class="b" x="24" y="482" text-anchor="start">前回の追加点は無く、いつ下がったかは不明</text>
+</svg>

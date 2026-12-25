@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="公図・譲与の記録・管理の記録・古い写真と地図・現地の順に、言えることと言えないことを並べた図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.ok{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.bl{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.wn{fill:#fff4d6;stroke:#d4a017;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="16" y="24" text-anchor="start">資料を当てる順番</text>
+<text class="s" x="16" y="44" text-anchor="start">この順は実務の組み立ての例（定めではない）</text>
+<rect class="bl" x="16" y="60" width="368" height="70" rx="4"/>
+<text class="b" x="28" y="80" text-anchor="start">1 公図</text>
+<text x="28" y="102" text-anchor="start">言える：位置と前後のつながり</text>
+<text class="s" x="28" y="121" text-anchor="start">言えない：幅・現地の位置</text>
+<line x1="200" y1="130" x2="200" y2="142" class="ln"/><path d="M195 139 L200 146 L205 139" class="ln"/>
+<rect class="bl" x="16" y="146" width="368" height="70" rx="4"/>
+<text class="b" x="28" y="166" text-anchor="start">2 譲与の記録</text>
+<text x="28" y="188" text-anchor="start">言える：市町村へ渡った区間</text>
+<text class="s" x="28" y="207" text-anchor="start">言えない：幅員・面積</text>
+<line x1="200" y1="216" x2="200" y2="228" class="ln"/><path d="M195 225 L200 232 L205 225" class="ln"/>
+<rect class="bl" x="16" y="232" width="368" height="70" rx="4"/>
+<text class="b" x="28" y="252" text-anchor="start">3 管理の記録</text>
+<text x="28" y="274" text-anchor="start">言える：許可・廃止・境界の経過</text>
+<text class="s" x="28" y="293" text-anchor="start">言えない：記録のない事実</text>
+<line x1="200" y1="302" x2="200" y2="314" class="ln"/><path d="M195 311 L200 318 L205 311" class="ln"/>
+<rect class="bl" x="16" y="318" width="368" height="70" rx="4"/>
+<text class="b" x="28" y="338" text-anchor="start">4 古い写真・地図</text>
+<text x="28" y="360" text-anchor="start">言える：撮影・作成時の見た目</text>
+<text class="s" x="28" y="379" text-anchor="start">言えない：所有・境界</text>
+<line x1="200" y1="388" x2="200" y2="400" class="ln"/><path d="M195 397 L200 404 L205 397" class="ln"/>
+<rect class="bl" x="16" y="404" width="368" height="70" rx="4"/>
+<text class="b" x="28" y="424" text-anchor="start">5 現地（雨の日も）</text>
+<text x="28" y="446" text-anchor="start">言える：水の通り道の有無</text>
+<text class="s" x="28" y="465" text-anchor="start">言えない：地下の接続のすべて</text>
+</svg>

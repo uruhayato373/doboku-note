@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="直線の旧道と、点Pと点Qで折れる新路を並べ、区間の延長・幅・高さを示した架空の代替ルート図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.ok{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.bl{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.wn{fill:#fff4d6;stroke:#d4a017;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="16" y="24" text-anchor="start">旧道と新路を同じ図に重ねる</text>
+<text class="s" x="16" y="44" text-anchor="start">自作の架空の例（寸法は模式・縮尺なし）</text>
+<rect class="g" x="122" y="190" width="156" height="80" rx="4"/>
+<text x="200" y="235" text-anchor="middle">申出者の敷地</text>
+<line x1="60" y1="300" x2="340" y2="300" stroke="#b22234" stroke-width="4" stroke-dasharray="8 5"/>
+<path d="M60 300 L60 150 L340 150 L340 300" stroke="#2e6da4" stroke-width="5" fill="none"/>
+<circle cx="60" cy="300" r="6" fill="#222"/>
+<circle cx="60" cy="150" r="6" fill="#222"/>
+<circle cx="340" cy="150" r="6" fill="#222"/>
+<circle cx="340" cy="300" r="6" fill="#222"/>
+<text class="b" x="60" y="324" text-anchor="middle">A 10.00</text>
+<text class="b" x="340" y="324" text-anchor="middle">B 10.80</text>
+<text class="b" x="60" y="134" text-anchor="middle">P 11.20</text>
+<text class="b" x="340" y="134" text-anchor="middle">Q 11.20</text>
+<text class="s" x="72" y="215" text-anchor="start">15 m</text>
+<text class="s" x="72" y="233" text-anchor="start">幅1.5</text>
+<text class="s" x="200" y="176" text-anchor="middle">30 m・幅1.8</text>
+<text class="s" x="328" y="215" text-anchor="end">10 m</text>
+<text class="s" x="328" y="233" text-anchor="end">幅1.2</text>
+<text class="s" x="200" y="292" text-anchor="middle">旧道 40 m・幅1.5</text>
+<line x1="30" y1="372" x2="70" y2="372" stroke="#b22234" stroke-width="4" stroke-dasharray="8 5"/>
+<text class="s" x="80" y="376" text-anchor="start">旧道（用途廃止の候補）</text>
+<line x1="30" y1="398" x2="70" y2="398" stroke="#2e6da4" stroke-width="5"/>
+<text class="s" x="80" y="402" text-anchor="start">新路（代替施設の案）</text>
+<text class="s" x="30" y="436" text-anchor="start">高さはm。A とB の高さは新旧で同じ</text>
+<text class="s" x="30" y="460" text-anchor="start">途中で P・Q の高さまで上がって下りる</text>
+</svg>

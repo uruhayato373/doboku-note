@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="上流の宅地から対象の水路敷を通り下流の田へ水が流れる地区に、回答ありと未回答を書き分けた架空の聞取図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.ok{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.bl{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.wn{fill:#fff4d6;stroke:#d4a017;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="16" y="24" text-anchor="start">排水系統の聞取図</text>
+<text class="s" x="16" y="44" text-anchor="start">自作の架空の例。矢印は測って確かめた向き</text>
+<rect class="ok" x="20" y="66" width="100" height="52" rx="4"/>
+<text class="b" x="70" y="88" text-anchor="middle">上流の宅地1</text>
+<text class="s" x="70" y="108" text-anchor="middle">回答あり</text>
+<rect class="wn" x="280" y="66" width="100" height="52" rx="4"/>
+<text class="b" x="330" y="88" text-anchor="middle">上流の宅地2</text>
+<text class="s" x="330" y="108" text-anchor="middle">未回答</text>
+<line x1="70" y1="118" x2="70" y2="152" class="ln"/>
+<line x1="330" y1="118" x2="330" y2="152" class="ln"/>
+<line x1="70" y1="152" x2="330" y2="152" class="ln"/>
+<line x1="200" y1="152" x2="200" y2="182" class="ln"/><path d="M195 179 L200 186 L205 179" class="ln"/>
+<rect class="bl" x="176" y="186" width="48" height="104" rx="4"/>
+<text class="b" x="236" y="226" text-anchor="start">対象の水路敷</text>
+<text class="s" x="236" y="246" text-anchor="start">（廃止の申出）</text>
+<rect class="ok" x="20" y="210" width="100" height="52" rx="4"/>
+<text class="b" x="70" y="232" text-anchor="middle">隣接の宅地</text>
+<text class="s" x="70" y="252" text-anchor="middle">回答あり</text>
+<line x1="120" y1="236" x2="176" y2="236" class="ln"/>
+<line x1="200" y1="290" x2="200" y2="332" class="ln"/><path d="M195 329 L200 336 L205 329" class="ln"/>
+<rect class="bl" x="150" y="336" width="100" height="30" rx="4"/>
+<text x="200" y="356" text-anchor="middle">下流の桝</text>
+<line x1="200" y1="366" x2="200" y2="376" class="ln"/>
+<line x1="120" y1="376" x2="280" y2="376" class="ln"/>
+<line x1="120" y1="376" x2="120" y2="394" class="ln"/><path d="M115 391 L120 398 L125 391" class="ln"/>
+<line x1="280" y1="376" x2="280" y2="394" class="ln"/><path d="M275 391 L280 398 L285 391" class="ln"/>
+<rect class="ok" x="70" y="398" width="100" height="52" rx="4"/>
+<text class="b" x="120" y="420" text-anchor="middle">下流の田A</text>
+<text class="s" x="120" y="440" text-anchor="middle">回答あり</text>
+<rect class="wn" x="230" y="398" width="100" height="52" rx="4"/>
+<text class="b" x="280" y="420" text-anchor="middle">下流の田B</text>
+<text class="s" x="280" y="440" text-anchor="middle">未回答</text>
+<text class="s" x="16" y="476" text-anchor="start">緑＝回答あり　黄＝未回答（利用なしではない）</text>
+</svg>
