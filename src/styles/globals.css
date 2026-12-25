@@ -826,6 +826,14 @@
   @apply prose-invert;
 }
 
+/* 記事の図（SVG）の多くは背景が透明で文字が黒いため、ダークでは白い面を敷く（DN-1542）。
+   図は ArticleImage・<img>・markdown の 3 経路で描かれるので、部品ではなくここで一括して当てる。
+   余白は影で外側へ広げ、図の寸法と前後の間隔を変えない。 */
+.dark :is(.prose-blog, .quiz-rich-text) img[src*="/posts/"][src$=".svg"] {
+  background-color: #fff;
+  box-shadow: 0 0 0 8px #fff;
+}
+
 @utility katex {
   .prose-blog & {
     letter-spacing: normal;
