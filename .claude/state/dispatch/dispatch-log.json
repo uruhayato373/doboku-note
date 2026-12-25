@@ -22309,6 +22309,68 @@
         "ref": "記事の図を描く3経路と過去問演習を1つの配色ルールで覆ったため、図を足しても同じ不具合は起きない"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1472",
+      "at": "2026-12-25",
+      "task": "サイト内を移動したあとのカードのクリックと表示が、GA4 で別のページに付く",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "reviewed",
+      "note": "修正は効いた。サイト内移動後のページ別の計測は pagePath でも読める（12/18 以降の分）",
+      "verification": "GA4 Data API・日本のみ。pagePath と pageLocation の食い違い: 12/1〜12/14 は page_view 3,528/17,057（20.7%）・note_cta_click 54/159（34.0%）・internal_nav_click 1,195/3,584（33.3%）→ 12/18〜12/24 は 0/5,297・0/50・0/1,128。page_view/session_start は 1.73→1.65 で二重計上なし。直近1〜2日は確定前の値",
+      "commit": "f34712e5d254",
+      "effectDue": "2026-12-25"
+    },
+    {
+      "id": "DN-0958",
+      "at": "2026-12-25",
+      "task": "note の no referrer が月 1 万に増えた原因を数え、note の閲覧の指標を決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-04",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 11:34〜11:36 に実施。API（/api/v3/notes/）20回・全部200: n2abab9b8d0bd（港湾桟橋。閲覧は10月3・11月1）。通常のGET 20回・全部200: ncc5f3f67f326（RC配水池。10月2・11月1）。GETはJavaScriptを動かさない。その前に /n/ncc5f3f67f326 の短縮URLへ20回送り、全部404だった（数えられない見込み）。12/26の収集で12月の値が約20増えていれば、その呼び方が閲覧に数えられている",
+      "verification": null,
+      "commit": "f34712e5d254"
+    },
+    {
+      "id": "DN-0958",
+      "at": "2026-12-25",
+      "task": "note の no referrer が月 1 万に増えた原因を数え、note の閲覧の指標を決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-04",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "resumed",
+      "note": "12/25 の呼び出しを実施した",
+      "verification": null,
+      "commit": "f34712e5d254",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-0958",
+      "at": "2026-12-25",
+      "task": "note の no referrer が月 1 万に増えた原因を数え、note の閲覧の指標を決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-04",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "blocked",
+      "note": "12/25 の呼び出しは完了。収集待ち",
+      "verification": null,
+      "commit": "f34712e5d254",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12/26 の土曜収集の記事別の閲覧（12月）で n2abab9b8d0bd と ncc5f3f67f326 の増えた数を読む（確認 2026-12-26）"
+      }
     }
   ]
 }
