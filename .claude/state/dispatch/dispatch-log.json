@@ -23689,6 +23689,34 @@
         "ref": "standards-visual-review"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-25",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 運営者の承認で、6本を同じ文面のまま更新し、下書きを片付けた。6本とも has_draft false で、文面・リンク・画像・添付・有料境界・題名・価格・タグが事前の控えと一致。残りは原稿の置き場と同期の方法を決めて publicationHold を外すこと",
+      "verification": null,
+      "commit": "866128812ea7"
+    },
+    {
+      "id": "DN-1357",
+      "at": "2026-12-25",
+      "task": "paidBoundary指定記事でPDF添付時に有料境界を維持できることを確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 添付の無い19本は反映済み。PDF添付のある16本を12/26以降に反映するときに、境界と添付の位置を確かめる",
+      "verification": null,
+      "commit": "866128812ea7"
     }
   ]
 }
