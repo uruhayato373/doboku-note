@@ -73,7 +73,22 @@ cover:
 
 端数処理は、特記がなければ最終結果で行います。実務の配合設計や本試験では、問題文や適用規格に指定された丸め方を優先してください。
 
-無料で基礎を確認したい場合は、先に[配合設計の要点解説](https://doboku-note.com/exam/concrete-chief-engineer/textbook/mix-design?utm_source=note&utm_medium=referral&utm_campaign=cce-mix-calculation-practice&utm_content=textbook)と[配合設計の過去問解説](https://doboku-note.com/exam/concrete-chief-engineer/primary/mix-design?utm_source=note&utm_medium=referral&utm_campaign=cce-mix-calculation-practice&utm_content=primary)を一周すると、演習効果が上がります。
+無料で基礎を確認したい場合は、先に[配合設計の要点解説](https://doboku-note.com/exam/concrete-chief-engineer/textbook/mix-design?utm_source=note&utm_medium=referral&utm_campaign=cce-mix-calculation-practice&utm_content=textbook&utm_term=n5a55ae6dc16b)と[配合設計の過去問解説](https://doboku-note.com/exam/concrete-chief-engineer/primary/mix-design?utm_source=note&utm_medium=referral&utm_campaign=cce-mix-calculation-practice&utm_content=primary&utm_term=n5a55ae6dc16b)を一周すると、演習効果が上がります。
+
+## 無料の見本｜単位容積質量を求める
+
+有料部分の12問とは別に作った見本です。
+
+1m³当たりの材料が、水165kg、セメント300kg、細骨材800kg、粗骨材1,020kgで、空気量が4.5%のとき、フレッシュコンクリートの単位容積質量はどれか。
+
+1. 1,985kg/m³
+2. 2,120kg/m³
+3. 2,285kg/m³
+4. 2,330kg/m³
+
+**正答：3**。165＋300＋800＋1,020＝2,285kg/m³です。空気は容積を占めますが、質量は0として扱います。1はセメント、2は水を足し忘れた値です。4は空気量4.5%を容積の45Lに直し、そのまま45kgとして足した値です。
+
+**誤答原因：** 容積の計算と質量の計算を混ぜ、空気の45Lを質量に足すこと。
 
 ---
 
@@ -83,6 +98,8 @@ cover:
 https://note.com/dobokunote/n/nd59f471c9214
 
 ---
+
+この教材は「コンクリート主任技士 択一｜直前パック」にも入っています。そのパックをお持ちの方は、買い足さなくて大丈夫です。
 
 ## 実戦問題1｜水セメント比から単位セメント量を求める
 
