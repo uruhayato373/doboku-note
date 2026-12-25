@@ -23,7 +23,8 @@ function previewUrl(s: PreviewSurface, variant: string | null) {
 function Frame({ src, width }: { src: string; width: PreviewWidth }) {
   const f = FRAME[width];
   return (
-    <div className="flex flex-col gap-1">
+    // 実ページの幅は固定。狭い画面では見本の中だけを横に送る
+    <div className="flex max-w-full flex-col gap-1 overflow-x-auto">
       <div className="flex items-center justify-between text-xs text-muted-foreground">
         <span>{f.label}</span>
         <a href={src} target="_blank" rel="noreferrer">開く</a>

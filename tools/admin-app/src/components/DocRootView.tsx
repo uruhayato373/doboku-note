@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { PageHead } from '@/components/ui';
-import { Card, CardContent } from '@/components/ui/card';
 import { listDocuments, matchesQuery } from '@/lib/document-store';
 import { type RootDescriptor } from '@/lib/document-roots';
 import { loadProjectEntries } from '@/lib/project';
@@ -172,9 +171,7 @@ export function DocRootView({
         ))}
       </div>
       {cards.length === 0 && (
-        <Card>
-          <CardContent className="py-6 text-center text-sm text-muted-foreground">{totalCount === 0 ? descriptor.emptyState : '一致する文書はありません。'}</CardContent>
-        </Card>
+        <div className="empty">{totalCount === 0 ? descriptor.emptyState : '一致する文書はありません。'}</div>
       )}
     </>
   );

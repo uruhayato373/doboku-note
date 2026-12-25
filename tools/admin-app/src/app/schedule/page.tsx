@@ -71,6 +71,12 @@ const SOURCE_CHANNEL: Record<ScheduleEventView['sourceId'], ScheduleChannel> = {
   'business-review': 'review',
 };
 const WEEK_HEADERS = ['月', '火', '水', '木', '金', '土', '日'];
+const OVERDUE_COLUMNS: DataTableColumn[] = [
+  { key: 'date', label: '日付' },
+  { key: 'channel', label: 'チャネル' },
+  { key: 'label', label: '内容', wrap: true },
+];
+
 const DAY_COLUMNS: DataTableColumn[] = [
   { key: 'time', label: '時刻' },
   { key: 'channel', label: 'チャネル' },
@@ -286,37 +292,42 @@ function OverdueCard({
   }
   return (
     <PanelCard title={`${month} の超過一覧`} className="schedule-overdue-card mt-4">
-      <TableFrame>
-        <TableHeader>
-          <TableRow>
-            <TableHead>日付</TableHead>
-            <TableHead>チャネル</TableHead>
-            <TableHead>内容</TableHead>
-          </TableRow>
-        </TableHeader>
-        <TableBody>
-          {ytOverdue.length ? (
-            <TableRow>
-              <TableCell className="font-mono">{ytOldest} 〜</TableCell>
-              <TableCell><span className="ch-dot youtube" /> YouTube</TableCell>
-              <TableCell className="schedule-yt-aggregate">
-                公開予約時刻を経過・公開実体は未検証の動画が <strong>{ytOverdue.length}件</strong>（DN-0131）
-              </TableCell>
-            </TableRow>
-          ) : null}
-          {overdue.map((e) => (
-            <TableRow key={e.id}>
-              <TableCell className="font-mono">{e.date}{e.time ? ` ${e.time}` : ''}</TableCell>
-              <TableCell><span className={`ch-dot ${e.channel}`} /> {CHANNEL_LABEL[e.channel]}</TableCell>
-              <TableCell className="whitespace-normal">
+      <DataTable
+        columns={OVERDUE_COLUMNS}
+        rows={[
+          ...(ytOverdue.length
+            ? [
+                {
+                  id: 'youtube-aggregate',
+                  values: { date: ytOldest, channel: 'YouTube', label: '公開予約時刻を経過・公開実体は未検証の動画' },
+                  cells: {
+                    date: <span className="font-mono">{ytOldest} 〜</span>,
+                    channel: <><span className="ch-dot youtube" /> YouTube</>,
+                    label: (
+                      <span className="schedule-yt-aggregate">
+                        公開予約時刻を経過・公開実体は未検証の動画が <strong>{ytOverdue.length}件</strong>（DN-0131）
+                      </span>
+                    ),
+                  },
+                } satisfies DataTableRow,
+              ]
+            : []),
+          ...overdue.map((e): DataTableRow => ({
+            id: e.id,
+            values: { date: `${e.date}${e.time ? ` ${e.time}` : ''}`, channel: CHANNEL_LABEL[e.channel], label: e.label },
+            cells: {
+              date: <span className="font-mono">{e.date}{e.time ? ` ${e.time}` : ''}</span>,
+              channel: <><span className={`ch-dot ${e.channel}`} /> {CHANNEL_LABEL[e.channel]}</>,
+              label: (
                 <DetailSheet trigger={e.label} title={e.label} description={e.date}>
                   <DetailList items={[{ label: 'ソース', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> }]} />
                 </DetailSheet>
-              </TableCell>
-            </TableRow>
-          ))}
-        </TableBody>
-      </TableFrame>
+              ),
+            },
+          })),
+        ]}
+        pageSize={100}
+      />
     </PanelCard>
   );
 }
