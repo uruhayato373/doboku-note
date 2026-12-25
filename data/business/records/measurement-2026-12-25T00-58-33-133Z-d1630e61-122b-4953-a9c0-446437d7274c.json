@@ -1,0 +1,18 @@
+{
+  "kind": "measurement",
+  "qualification": "all",
+  "period": {
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20"
+  },
+  "channel": "GSC",
+  "subject": "aggregate",
+  "coverage": "complete",
+  "source": "GSC Search Analytics API sc-domain:doboku-note.com・日本/Web/final・太平洋時間。dimensions=[]・aggregation=byProperty・取得1行。全プロパティ集計。",
+  "values": {
+    "gscClicks": 361
+  },
+  "schemaVersion": 1,
+  "createdAt": "2026-12-25T00:58:33.133Z",
+  "strategyHash": "cb489135745c989d2334dd38506ceff2e607b3e3cc8963f9db48b368cec91b9f"
+}

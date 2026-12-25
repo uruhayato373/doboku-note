@@ -3764,6 +3764,45 @@
         "/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
         "/exam/administrative-scrivener/primary/r06-kiso"
       ]
+    },
+    {
+      "runId": "2026-12-24T22-45-07Z",
+      "collectedAt": "2026-12-24T22:45:07.173Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 11,
+      "accepted": 10,
+      "alreadyIndexed": 1,
+      "unreadable": 0,
+      "slugs": [
+        "/standards/kanto/manual/2-2",
+        "/exam/pe-first-stage/guide/after-pass",
+        "/standards/tohoku/reference/40-1",
+        "/practice/river-facility-inspection-operation",
+        "/standards/mlit/sekou-kanri-kijun/9-9",
+        "/exam/fundamental-information-engineer/guide/from-it-passport",
+        "/exam/pe-comprehensive-management/keywords/equipment-economics",
+        "/standards/kyushu/hikkei-common-08/2-3",
+        "/exam/pe-comprehensive-management/pillar/information-management-pillar",
+        "/standards/tohoku/reference/33-1",
+        "/standards/mlit/sekou-kanri-kijun/3-1"
+      ],
+      "acceptedSlugs": [
+        "/standards/kanto/manual/2-2",
+        "/exam/pe-first-stage/guide/after-pass",
+        "/standards/tohoku/reference/40-1",
+        "/practice/river-facility-inspection-operation",
+        "/standards/mlit/sekou-kanri-kijun/9-9",
+        "/exam/fundamental-information-engineer/guide/from-it-passport",
+        "/exam/pe-comprehensive-management/keywords/equipment-economics",
+        "/exam/pe-comprehensive-management/pillar/information-management-pillar",
+        "/standards/tohoku/reference/33-1",
+        "/standards/mlit/sekou-kanri-kijun/3-1"
+      ]
     }
   ]
 }

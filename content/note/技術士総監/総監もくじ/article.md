@@ -107,7 +107,7 @@ https://note.com/dobokunote/m/m6854c7437d4d
 知識を読むだけで終えず、「いま持っている型を時間内に出せる状態」にするための演習素材です。次回試験の直前期には、年度・制度の最新情報を確認したうえで使ってください。
 
 - [直前総仕上げロードマップ｜本番1ヶ月前からの逆算チェックリスト（無料）](https://note.com/dobokunote/n/n97e01a94e650) ← 直前にやること/やらないこと
-- [令和8年度 総監記述式 R8予想問題（無料版）](https://note.com/dobokunote/n/n8e92e4673a99) ← 年度別アーカイブで実戦演習
+- [令和9年度 総監記述式 R9予想問題（無料版）](https://note.com/dobokunote/n/n8e92e4673a99) ← 予想6テーマの根拠と、外れても使える解答の型
 - 有料版は、上の「有料マガジン」の R9予想問題集・コアパックに収録しています（令和9年度の6テーマを含みます）。
 
 ---
@@ -172,7 +172,7 @@ https://note.com/dobokunote/m/m6854c7437d4d
 - **まず教材の全体像を知りたい** → [総監マガジンの歩き方](https://note.com/dobokunote/n/nc874692256bb)
 - **択一の点を上げたい** → [択一17年分分析](https://note.com/dobokunote/n/n3bcb87efddad)＋[計算6パターン](https://note.com/dobokunote/n/ne190c3ef2fca)
 - **記述式の型がほしい** → [コアパック](https://note.com/dobokunote/m/m6e7de5e4ea3d) → 自分の立場の模範論文
-- **本番形式でテーマ演習をしたい** → [R8予想問題（無料・年度別アーカイブ）](https://note.com/dobokunote/n/n8e92e4673a99) → [R9予想問題集](https://note.com/dobokunote/m/m6854c7437d4d)
+- **本番形式でテーマ演習をしたい** → [R9予想問題（無料版）](https://note.com/dobokunote/n/n8e92e4673a99) → [R9予想問題集](https://note.com/dobokunote/m/m6854c7437d4d)
 - **自分の立場の模範論文を選びたい** → [総監マガジンの歩き方](https://note.com/dobokunote/n/nc874692256bb)で3分診断
 - **公務員・発注者の立場で考えたい** → 上の「公務員・発注者クラスター」
 

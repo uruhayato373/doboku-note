@@ -1,0 +1,60 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="長さ12m高さ2.5mの壁面に水抜き孔10個を置く配置と、8個で1区画3.75平方メートルになる配置。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}
+.soil{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.got{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.miss{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.design{fill:none;stroke:#2e6da4;stroke-width:2;stroke-dasharray:6 4}
+.hole{stroke:#d4a017;stroke-width:6}
+.lv{stroke:#555;stroke-width:1;stroke-dasharray:3 3}
+.cell{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="24">壁面を区画に分けて孔を置く</text>
+<text class="s" x="16" y="44">自作の例　長さ12m　高さ2.5m　30平方メートル</text>
+<text class="s" x="16" y="60">図は高さ方向を2倍に誇張</text>
+<text class="b" x="20" y="78">10個　1区画 2.4m×1.25m＝3.0平方メートル</text>
+<rect class="cell" x="20" y="84" width="72" height="75"/>
+<circle cx="56" cy="147" r="6" fill="#d4a017"/>
+<rect class="cell" x="92" y="84" width="72" height="75"/>
+<circle cx="128" cy="147" r="6" fill="#d4a017"/>
+<rect class="cell" x="164" y="84" width="72" height="75"/>
+<circle cx="200" cy="147" r="6" fill="#d4a017"/>
+<rect class="cell" x="236" y="84" width="72" height="75"/>
+<circle cx="272" cy="147" r="6" fill="#d4a017"/>
+<rect class="cell" x="308" y="84" width="72" height="75"/>
+<circle cx="344" cy="147" r="6" fill="#d4a017"/>
+<rect class="cell" x="20" y="159" width="72" height="75"/>
+<circle cx="56" cy="222" r="6" fill="#d4a017"/>
+<rect class="cell" x="92" y="159" width="72" height="75"/>
+<circle cx="128" cy="222" r="6" fill="#d4a017"/>
+<rect class="cell" x="164" y="159" width="72" height="75"/>
+<circle cx="200" cy="222" r="6" fill="#d4a017"/>
+<rect class="cell" x="236" y="159" width="72" height="75"/>
+<circle cx="272" cy="222" r="6" fill="#d4a017"/>
+<rect class="cell" x="308" y="159" width="72" height="75"/>
+<circle cx="344" cy="222" r="6" fill="#d4a017"/>
+<text class="b" x="20" y="276">8個　1区画 3m×1.25m＝3.75平方メートル</text>
+<rect class="ng" x="20" y="286" width="90" height="75"/>
+<circle cx="65" cy="349" r="6" fill="#d4a017"/>
+<rect class="ng" x="110" y="286" width="90" height="75"/>
+<circle cx="155" cy="349" r="6" fill="#d4a017"/>
+<rect class="ng" x="200" y="286" width="90" height="75"/>
+<circle cx="245" cy="349" r="6" fill="#d4a017"/>
+<rect class="ng" x="290" y="286" width="90" height="75"/>
+<circle cx="335" cy="349" r="6" fill="#d4a017"/>
+<rect class="ng" x="20" y="361" width="90" height="75"/>
+<circle cx="65" cy="424" r="6" fill="#d4a017"/>
+<rect class="ng" x="110" y="361" width="90" height="75"/>
+<circle cx="155" cy="424" r="6" fill="#d4a017"/>
+<rect class="ng" x="200" y="361" width="90" height="75"/>
+<circle cx="245" cy="424" r="6" fill="#d4a017"/>
+<rect class="ng" x="290" y="361" width="90" height="75"/>
+<circle cx="335" cy="424" r="6" fill="#d4a017"/>
+<circle cx="26" cy="456" r="6" fill="#d4a017"/><text class="s" x="40" y="461">水抜き孔（各区画の底から0.20m）</text>
+<rect class="cell" x="16" y="472" width="14" height="14"/><text class="s" x="36" y="484">3平方メートル以内</text>
+<rect class="ng" x="212" y="472" width="14" height="14"/><text class="s" x="232" y="484">3平方メートル超</text>
+</svg>

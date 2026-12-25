@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="函渠側壁が頂版とハンチにつながる隅角部の模式図。一般部はかぶり82mm、隅角部はD13の段取り筋が接してかぶり69mm。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.s{font-size:13px;fill:#555}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style></defs>
+<text x="16" y="22" text-anchor="start" class="s">自作の例（架空の寸法）　側壁を縦に切った模式</text>
+<path class="g" d="M40 40 H384 V80 H302 L270 112 V370 H40 Z"/>
+<text x="378" y="64" text-anchor="end" class="s">頂版（鉄筋は省略）</text>
+<text x="294" y="108" text-anchor="start" class="s">ハンチ</text>
+<text x="44" y="58" text-anchor="start" class="s">コンクリート</text>
+<line class="l" x1="40" y1="40" x2="40" y2="370" style="stroke:#222;stroke-width:3"/>
+<text x="36" y="388" text-anchor="start" class="s">表面</text>
+<rect x="171.2" y="70" width="25.6" height="290" fill="#2e6da4"/>
+<circle cx="160.8" cy="112" r="10.4" fill="#b22234"/>
+<line class="l" x1="40" y1="166" x2="330" y2="166" stroke-dasharray="5 4"/>
+<text x="236" y="88" text-anchor="start" class="b">隅角部</text>
+<text x="236" y="188" text-anchor="start" class="b">一般部</text>
+<line class="l" x1="40" y1="112" x2="150.4" y2="112"/>
+<line class="l" x1="40" y1="107" x2="40" y2="117"/>
+<line class="l" x1="150.4" y1="107" x2="150.4" y2="117"/>
+<text x="95.2" y="102" text-anchor="middle" class="b">69</text>
+<line class="l" x1="40" y1="250" x2="171.2" y2="250"/>
+<line class="l" x1="40" y1="245" x2="40" y2="255"/>
+<line class="l" x1="171.2" y1="245" x2="171.2" y2="255"/>
+<text x="105.6" y="240" text-anchor="middle" class="b">82</text>
+<line class="l" x1="40" y1="300" x2="184.0" y2="300"/>
+<line class="l" x1="40" y1="295" x2="40" y2="305"/>
+<line class="l" x1="184.0" y1="295" x2="184.0" y2="305"/>
+<text x="112.0" y="320" text-anchor="middle">90（中心まで）</text>
+<line class="l" x1="184.0" y1="70" x2="184.0" y2="310" stroke-dasharray="3 3"/>
+<rect class="w" x="40" y="205" width="131.20000000000002" height="12" rx="0"/>
+<text x="50" y="201" text-anchor="start" class="s">スペーサー</text>
+<line class="l" x1="168.8" y1="116" x2="236" y2="130"/>
+<text x="236" y="134" text-anchor="start">D13 段取り筋</text>
+<text x="236" y="152" text-anchor="start" class="s">（図に無い鋼材）</text>
+<line class="l" x1="196.8" y1="350" x2="236" y2="350"/>
+<text x="236" y="346" text-anchor="start">D16 主鉄筋</text>
+<rect class="r" x="16" y="400" width="368" height="86" rx="6"/>
+<text x="28" y="422" text-anchor="start" class="b">隅角部のかぶり　82 − 13 ＝ 69mm</text>
+<text x="28" y="444" text-anchor="start">最小かぶり 70mm（架空の値）に 1mm 足りない</text>
+<text x="28" y="466" text-anchor="start">一般部　90 − 8 ＝ 82mm（主鉄筋の半径8mm）</text>
+
+</svg>

@@ -464,8 +464,8 @@ const MAGAZINES_RAW = {
     shortDescription: '令和9年度6テーマ＋令和8年度6テーマの予想問題を、骨子とフル模範論文で演習する。',
     price: '¥3,480（12テーマセット・各¥1,480、単品比80%OFF）',
     badge: 'note 限定',
-    ctaCatch: 'R8で何が出るか、6テーマに絞り込みました',
-    ctaButton: '最終予想を見てみる',
+    ctaCatch: 'R9とR8の予想12テーマを、フル答案で演習',
+    ctaButton: '予想問題集を見てみる',
     ctaPose: 'pointing',
   },
   // 原稿配置: content/note/技術士総監/magazines/総監記述式-設問3国家施策バンク/（序章 + 11 テーマ）

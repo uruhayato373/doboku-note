@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="天端を 10.04 m まで削りすぎた場合の比較。天端から測ると 1.55 m で足りて見えるが、下側主鉄筋中心からは 1.39 m で 0.05 m 不足する。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.ax{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.sup{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.pile{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ft{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.bar{stroke:#222222;stroke-width:2.5;fill:none}
+.foot{stroke:#d4a017;stroke-width:3;fill:none}
+.sl{stroke:#3a7d44;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の例（架空の設計図の値）　天端を削りすぎた場合</text>
+<text class="b" x="16" y="56" text-anchor="start">天端から測る</text>
+<rect class="ft" x="16" y="71.99999999999989" width="170" height="280.0"/>
+<rect class="pile" x="56" y="345.6" width="90" height="54.39999999999998"/>
+<line class="bar" x1="71" y1="400.0" x2="71" y2="97.59999999999991"/>
+<line class="foot" x1="20" y1="320.0" x2="182" y2="320.0"/>
+<text class="s" x="78" y="93.59999999999991" text-anchor="start">先端 11.59</text>
+<text class="s" x="78" y="315.0" text-anchor="start">10.20</text>
+<text class="s" x="78" y="363.6" text-anchor="start">天端 10.04</text>
+<text class="b" x="214" y="56" text-anchor="start">主鉄筋中心から測る</text>
+<rect class="ft" x="214" y="71.99999999999989" width="170" height="280.0"/>
+<rect class="pile" x="254" y="345.6" width="90" height="54.39999999999998"/>
+<line class="bar" x1="269" y1="400.0" x2="269" y2="97.59999999999991"/>
+<line class="foot" x1="218" y1="320.0" x2="380" y2="320.0"/>
+<text class="s" x="276" y="93.59999999999991" text-anchor="start">先端 11.59</text>
+<text class="s" x="276" y="315.0" text-anchor="start">10.20</text>
+<text class="s" x="276" y="363.6" text-anchor="start">天端 10.04</text>
+<line class="ng" x1="136" y1="97.59999999999991" x2="136" y2="345.6"/><path d="M132 104.59999999999991 L136 97.59999999999991 L140 104.59999999999991 M132 338.6 L136 345.6 L140 338.6" fill="none" stroke="#b22234" stroke-width="1.5"/>
+<text class="b" x="130" y="215.99999999999994" text-anchor="end">1.55</text>
+<text class="s" x="130" y="231.99999999999994" text-anchor="end">≧1.54</text>
+<line class="dim" x1="334" y1="97.59999999999991" x2="334" y2="320.0"/><path d="M330 104.59999999999991 L334 97.59999999999991 L338 104.59999999999991 M330 313.0 L334 320.0 L338 313.0" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="b" x="340" y="215.99999999999994" text-anchor="start">1.39</text>
+<text class="s" x="340" y="231.99999999999994" text-anchor="start">＜1.44</text>
+<rect class="g" x="16" y="414" width="170" height="34"/>
+<text class="b" x="101" y="436" text-anchor="middle">足りて見える</text>
+<rect class="g" x="214" y="414" width="170" height="34"/>
+<text class="b" x="299" y="436" text-anchor="middle">0.05 不足</text>
+<text class="s" x="16" y="470" text-anchor="start">黄＝下側主鉄筋中心　黒＝杭の鉄筋　赤破線＝天端基準</text>
+<text class="s" x="16" y="488" text-anchor="start">青矢印＝主鉄筋基準　薄青＝杭　灰＝フーチング</text>
+</svg>

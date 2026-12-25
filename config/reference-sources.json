@@ -12385,6 +12385,63 @@
         "kind": "external",
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000662343.pdf"
       }
+    },
+    {
+      "id": "mlit-ts-gnss-compaction-supervision-guide-2021",
+      "title": "TS・GNSSを用いた盛土の締固め管理の監督・検査要領（令和3年3月・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001612920.pdf"
+      }
+    },
+    {
+      "id": "mlit-ri-density-gauge-embankment-compaction-guide-1996",
+      "title": "RI計器を用いた盛土の締固め管理要領（案）（平成8年8月・近畿地方整備局掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.kkr.mlit.go.jp/plan/jigyousya/technical_information/gijutsukanri/hikkei_kouji/qgl8vl00000050p0-att/29.pdf"
+      }
+    },
+    {
+      "id": "building-standards-act-enforcement-order",
+      "title": "建築基準法施行令（昭和25年政令第338号・e-Gov法令検索）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://laws.e-gov.go.jp/law/325CO0000000338"
+      },
+      "egov": {
+        "lawId": "325CO0000000338"
+      }
+    },
+    {
+      "id": "nikkenren-pile-bearing-layer-confirmation-2017",
+      "title": "杭の施工管理における支持層到達の確認方法（既製コンクリート杭 埋込み工法・平成29年2月・日本建設業連合会）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nikkenren.com/publication/pdf/233/sijisou_kakunin.pdf"
+      }
+    },
+    {
+      "id": "saitama-bridge-design-guide-substructure-2021",
+      "title": "橋りょう設計の手引き 第2編 下部構造（令和3年3月・埼玉県県土整備部）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.saitama.lg.jp/documents/51755/r3tebiki_07_part2-6.pdf"
+      }
+    },
+    {
+      "id": "hrr-design-guide-bridge-chapter9",
+      "title": "設計要領 第9章 橋梁（北陸地方整備局・PDFは2022年4月作成）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.hrr.mlit.go.jp/gijyutu/kaitei/sekkei_r/02Split/09.pdf"
+      }
     }
   ]
 }

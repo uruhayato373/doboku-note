@@ -1,0 +1,80 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="側壁の側面10.0m×2.4mを展開した図。一般部48個、隅角部の帯4個で合計52個。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.s{font-size:13px;fill:#555}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style></defs>
+<text x="16" y="22" text-anchor="start" class="s">自作の例（架空）　側面の展開　縦横の縮尺は異なる</text>
+<text x="20" y="50" text-anchor="start" class="b">側面 10.0m × 2.4m ＝ 24m²</text>
+<rect class="r" x="20" y="62" width="360" height="50" rx="0"/>
+<rect class="k" x="20" y="112" width="360" height="200" rx="0"/>
+<text x="28" y="79" text-anchor="start">隅角部の帯 幅0.4m（4m²）・4個</text>
+<circle cx="65" cy="98" r="5" fill="#b22234"/>
+<circle cx="155" cy="98" r="5" fill="#b22234"/>
+<circle cx="245" cy="98" r="5" fill="#b22234"/>
+<circle cx="335" cy="98" r="5" fill="#b22234"/>
+<circle cx="35" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="65" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="95" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="125" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="155" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="185" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="215" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="245" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="275" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="305" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="335" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="365" cy="138" r="5" fill="#2e6da4"/>
+<circle cx="35" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="65" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="95" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="125" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="155" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="185" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="215" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="245" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="275" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="305" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="335" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="365" cy="184" r="5" fill="#2e6da4"/>
+<circle cx="35" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="65" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="95" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="125" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="155" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="185" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="215" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="245" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="275" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="305" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="335" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="365" cy="230" r="5" fill="#2e6da4"/>
+<circle cx="35" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="65" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="95" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="125" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="155" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="185" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="215" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="245" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="275" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="305" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="335" cy="276" r="5" fill="#2e6da4"/>
+<circle cx="365" cy="276" r="5" fill="#2e6da4"/>
+<text x="28" y="128" text-anchor="start">一般部 幅2.0m（20m²）・48個</text>
+<rect class="j" x="20" y="328" width="360" height="56" rx="6"/>
+<text x="32" y="350" text-anchor="start" class="b">面全体　52個 ≧ 24×2＝48個（足りる）</text>
+<text x="32" y="372" text-anchor="start">点の数　帯4個＋一般部48個＝52個</text>
+<rect class="r" x="20" y="392" width="360" height="56" rx="6"/>
+<text x="32" y="414" text-anchor="start" class="b">帯だけ　4個÷4m²＝1.0個/m²</text>
+<text x="32" y="436" text-anchor="start">帯で2個/m²を求めるなら8個（4個不足）</text>
+<text x="20" y="470" text-anchor="start" class="s">一般部は 48個÷20m²＝2.4個/m²</text>
+<text x="20" y="490" text-anchor="start" class="s">面の平均でよいかは条文に定めがない</text>
+
+</svg>
