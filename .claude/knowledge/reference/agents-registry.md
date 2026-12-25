@@ -310,6 +310,21 @@ SNSの表紙・冒頭は [SNS画像ポリシー §0](./sns-image-policy.md) を�
 
 ---
 
+## 定義から分けた参照文書
+
+本文 150 行の上限に合わせ、毎回は要らない材料を `.claude/agents/profiles/` に置く。読む条件は各定義の本文が指定する。
+
+| 参照文書 | 中身 |
+|---|---|
+| [pe-secondary-exam-writer.md](../../agents/profiles/pe-secondary-exam-writer.md) | 記事テンプレート・予想モード・梱包・上下水道部門 |
+| [civil-secondary-exam-writer.md](../../agents/profiles/civil-secondary-exam-writer.md) | 補完の実例・挿入と出力の雛形 |
+| [civil-textbook-rewriter.md](../../agents/profiles/civil-textbook-rewriter.md) | パターン別の品質ガード・出力・連携 |
+| [past-exam-qa.md](../../agents/profiles/past-exam-qa.md) | レポートの雛形 |
+| [note-fact-checker.md](../../agents/profiles/note-fact-checker.md) | レポートの雛形・過去問データの読み方 |
+| [metrics-analyzer.md](../../agents/profiles/metrics-analyzer.md) | Pattern 6・7 の条件・出力の雛形 |
+
+---
+
 ## 新規エージェント追加時の手順
 
 1. `.claude/agents/{agent-name}.md` を作成

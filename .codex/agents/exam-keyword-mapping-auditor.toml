@@ -116,30 +116,9 @@ confidence は次の 3 要素を加重合計（合計重み 1.0、最大 1.0）:
 - `uncovered_issues` が 2 件以上 surface された
 - 過去問本文が極端に短い（100 字未満）など評価コンテキストが不足している
 
-## ワークフロー
+## 処理順の補足
 
-```
-入力: exam_slug + anchor + current_slugs
-
-1. 過去問 MDX の該当設問本文を Read（範囲限定）
-
-2. Stage 1: current_slugs 各本文 Read + 論点カバレッジ判定
-   → covered / partial / uncovered_issues を確定
-   → uncovered_issues が空 → Stage 2 skip
-
-3. Stage 2（条件付き）: keyword-summaries.json + tag-dictionary.json 読み
-   → uncovered_issue ごとにショートリスト 30 件
-   → 上位 5 件のみ本文 Read
-   → candidates_to_add 確定
-
-4. Stage 1 partial slug → candidates_to_remove
-
-5. confidence 算出 + tier 分類 + reject フィルタ
-
-6. keyword_priority_annotations を pe-priority-2026-05-11.json から照合（参照のみ、付与）
-
-7. JSON 出力（標準出力にそのまま吐く、ファイル書き込みなし）
-```
+Stage 1 → Stage 2（`uncovered_issues` が空なら省く）→ Stage 1 の `partial` を削除候補へ → confidence・tier・reject の除外 → `keyword_priority_annotations` を `.claude/state/improvements/pe-priority-2026-05-11.json` と照合して付与（参照のみ）→ JSON を標準出力へ出す。
 
 ## 制約
 
