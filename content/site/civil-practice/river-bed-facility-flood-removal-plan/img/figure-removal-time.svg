@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="撤去にかかる時間の比較の横棒。昼間は90分、夜間は150分、夜間に1班だけなら220分。水位が施設に届くまでの150分の線を超えるのは1班だけの場合で、夜間2班は線ちょうど。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.p{fill:#fff;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<rect x="0" y="0" width="400" height="500" fill="#fff"/>
+<text class="b" x="16" y="28">撤去の時間と水位が届くまで（架空の例）</text>
+<text class="s" x="16" y="48">呼出し1.50m → 冠水2.50m、毎時0.40mなら150分</text>
+<text class="b" x="16" y="88">昼間（2班）</text>
+<rect class="g" x="40" y="96" width="42.0" height="34" rx="2"/>
+<text class="s" x="61.0" y="118" text-anchor="middle">参集30</text>
+<rect class="k" x="82.0" y="96" width="84.0" height="34" rx="2"/>
+<text class="s" x="124.0" y="118" text-anchor="middle">作業60</text>
+<text class="b" x="172.0" y="118">90分</text>
+<text class="b" x="16" y="168">夜間（2班）</text>
+<rect class="g" x="40" y="176" width="84.0" height="34" rx="2"/>
+<text class="s" x="82.0" y="198" text-anchor="middle">参集60</text>
+<rect class="k" x="124.0" y="176" width="125.99999999999999" height="34" rx="2"/>
+<text class="s" x="187.0" y="198" text-anchor="middle">作業90</text>
+<text class="b" x="256.0" y="198">150分</text>
+<text class="b" x="16" y="248">夜間（1班だけ）</text>
+<rect class="g" x="40" y="256" width="84.0" height="34" rx="2"/>
+<text class="s" x="82.0" y="278" text-anchor="middle">参集60</text>
+<rect class="w" x="124.0" y="256" width="224.0" height="34" rx="2"/>
+<text class="s" x="300" y="278" text-anchor="middle">作業160</text>
+<text class="b" x="354.0" y="278">220分</text>
+<line x1="250.0" y1="76" x2="250.0" y2="310" style="stroke:#b22234;stroke-width:2;stroke-dasharray:5 3"/>
+<text x="250.0" y="328" text-anchor="middle" style="fill:#b22234" class="b">150分（冠水）</text>
+<rect class="p" x="16" y="350" width="370" height="128" rx="6"/>
+<text class="b" x="28" y="374">読み方</text>
+<text class="s" x="28" y="398">班の中の作業は足し、班どうしは並行で長い方</text>
+<text class="s" x="28" y="420">灰色は参集、青と黄は撤去の作業</text>
+<text class="s" x="28" y="442">線ちょうどは余裕が0分。冠水する前に終える</text>
+<text class="s" x="28" y="464">とは言えない</text>
+</svg>
