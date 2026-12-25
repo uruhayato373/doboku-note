@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="部材W2の呼び名で、小黒板、引き写真、撮影位置図、写真管理項目、出来形管理図表を結ぶ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.red{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e6da4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text x="20" y="24" text-anchor="start" class="b">呼び名W2でつなぐ5か所（自作の例）</text>
+<rect class="w" x="110" y="218" width="180" height="62" rx="5"/>
+<text x="200" y="245" text-anchor="middle" class="s">部材の呼び名</text>
+<text x="200" y="268" text-anchor="middle" class="b">W2</text>
+<rect class="k" x="20" y="70" width="160" height="60" rx="5"/>
+<text x="100.0" y="96" text-anchor="middle" class="b">小黒板</text>
+<text x="100.0" y="116" text-anchor="middle" class="s">測点（位置）の欄</text>
+<rect class="k" x="220" y="70" width="160" height="60" rx="5"/>
+<text x="300.0" y="96" text-anchor="middle" class="b">引きの写真</text>
+<text x="300.0" y="116" text-anchor="middle" class="s">呼び名の表示板</text>
+<rect class="k" x="20" y="338" width="160" height="60" rx="5"/>
+<text x="100.0" y="364" text-anchor="middle" class="b">撮影位置図</text>
+<text x="100.0" y="384" text-anchor="middle" class="s">図上の記号</text>
+<rect class="k" x="220" y="338" width="160" height="60" rx="5"/>
+<text x="300.0" y="364" text-anchor="middle" class="b">写真管理項目</text>
+<text x="300.0" y="384" text-anchor="middle" class="s">撮影箇所と参考図</text>
+<rect class="k" x="110" y="416" width="180" height="60" rx="5"/>
+<text x="200.0" y="442" text-anchor="middle" class="b">出来形管理図表</text>
+<text x="200.0" y="462" text-anchor="middle" class="s">部材の欄</text>
+<line class="n" x1="140" y1="218" x2="100" y2="132"/>
+<line class="n" x1="260" y1="218" x2="300" y2="132"/>
+<line class="n" x1="140" y1="280" x2="100" y2="336"/>
+<line class="n" x1="260" y1="280" x2="300" y2="336"/>
+<line class="n" x1="200" y1="280" x2="200" y2="414"/>
+<text x="200" y="165" text-anchor="middle" class="s">同じ呼び名を書く</text>
+<text x="20" y="492" text-anchor="start" class="s">対で撮る定めではなく、取り違えを防ぐ整理</text>
+</svg>

@@ -6776,7 +6776,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「撮影位置図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-61 に関連。教材案「撮影位置図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/unreadable-station-photo-position-map-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "擁壁の平面に撮影位置と向き、集水桝、電柱、測点を重ねた撮影位置図（自作の例）",
+                  "figKey": "civil-practice/unreadable-station-photo-position-map-check/img/figure-shooting-position-map"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "手掛かりを順に当てて「決まる・範囲まで・決まらない」に分ける流れ図（自作の整理）",
+                  "figKey": "civil-practice/unreadable-station-photo-position-map-check/img/figure-station-judgement-flow"
+                }
+              ]
             },
             {
               "id": "P122",
@@ -6786,7 +6801,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「引きと寄りの模式図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-61 に関連。教材案「引きと寄りの模式図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "部材の呼び名で小黒板・引き写真・位置図・写真管理項目・管理図表を結ぶ図（自作の整理）",
+                  "figKey": "civil-practice/wide-and-close-photo-same-member-link/img/figure-member-id-five-places"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "擁壁3ブロックの正面の模式図と寄り写真の範囲（自作の例）",
+                  "figKey": "civil-practice/wide-and-close-photo-same-member-link/img/figure-wide-close-elevation"
+                }
+              ]
             },
             {
               "id": "P123",
@@ -6796,7 +6826,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「視線と標尺の角度図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-61 に関連。教材案「視線と標尺の角度図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/oblique-staff-photo-reading-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "視線と標尺の角度図。端と目盛り面の間が40mmのとき読みが10mm小さく出る例（自作）",
+                  "figKey": "civil-practice/oblique-staff-photo-reading-check/img/figure-sight-line-parallax"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "鉛直の標尺と6度傾いた標尺の読みの比較（自作）",
+                  "figKey": "civil-practice/oblique-staff-photo-reading-check/img/figure-tilted-staff-reading"
+                }
+              ]
             },
             {
               "id": "P124",
@@ -6806,7 +6851,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「管頂と路面の断面図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-61 に関連。教材案「管頂と路面の断面図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/buried-pipe-cover-depth-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "歩道下の管の断面（路面高・管頂高・管底高と土かぶり。演習とは別の架空値）",
+                  "figKey": "civil-practice/buried-pipe-cover-depth-record/img/figure-cover-depth-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "同じ管頂高で仮復旧・本復旧・改修案の土かぶりを比べる図",
+                  "figKey": "civil-practice/buried-pipe-cover-depth-record/img/figure-surface-stage-compare"
+                }
+              ]
             },
             {
               "id": "P125",
@@ -6816,7 +6876,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「仮ベンチマーク関係図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-61 に関連。教材案「仮ベンチマーク関係図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/batter-board-removed-height-recovery/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "仮BMの後視と測る点の前視の関係（模式図）",
+                  "figKey": "civil-practice/batter-board-removed-height-recovery/img/figure-level-relation"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "仮BM一覧から図表・写真までの資料のつながり",
+                  "figKey": "civil-practice/batter-board-removed-height-recovery/img/figure-evidence-chain"
+                }
+              ]
             },
             {
               "id": "P126",
@@ -6826,7 +6901,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「新旧測点対照表」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-61 に関連。教材案「新旧測点対照表」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/restationed-photo-crosswalk/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "起点が移った場合の新旧の測点軸",
+                  "figKey": "civil-practice/restationed-photo-crosswalk/img/figure-origin-shift-axes"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "線形変更で換算できる区間とできない区間",
+                  "figKey": "civil-practice/restationed-photo-crosswalk/img/figure-alignment-change-zones"
+                }
+              ]
             },
             {
               "id": "P127",
@@ -6836,7 +6926,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「区間分割の演習図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-61 に関連。教材案「区間分割の演習図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "合計で数える場合と施工箇所ごとに数える場合の比較",
+                  "figKey": "civil-practice/measurement-count-remainder-section-check/img/figure-split-by-site"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "施工箇所の区分から図表照合までの流れ",
+                  "figKey": "civil-practice/measurement-count-remainder-section-check/img/figure-count-flow"
+                }
+              ]
             },
             {
               "id": "P128",
@@ -6846,7 +6951,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「丸め方の比較表」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-61 に関連。教材案「丸め方の比較表」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "丸め方3通りで合否の見え方が変わる比較表",
+                  "figKey": "civil-practice/tolerance-limit-raw-value-rounding-check/img/figure-rounding-compare"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "規格値の際の値を見たときの確認の流れ",
+                  "figKey": "civil-practice/tolerance-limit-raw-value-rounding-check/img/figure-boundary-check-flow"
+                }
+              ]
             },
             {
               "id": "P129",
@@ -6856,7 +6976,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「変更前後の管理図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-61 に関連。教材案「変更前後の管理図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/as-built-chart-old-design-value-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "変更前と変更後の設計値で差を取った管理図",
+                  "figKey": "civil-practice/as-built-chart-old-design-value-check/img/figure-before-after-chart"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "指示の記録から図表・完成図・黒板へ反映を追う流れ",
+                  "figKey": "civil-practice/as-built-chart-old-design-value-check/img/figure-change-propagation"
+                }
+              ]
             },
             {
               "id": "P130",
@@ -6866,7 +7001,22 @@
                 "content/site/civil-practice/as-built-management/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-61 に関連。教材案「測定値の推移図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第6章 A-61 に関連。教材案「測定値の推移図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "偏りの出方3型の模式図",
+                  "figKey": "civil-practice/as-built-one-sided-deviation-check/img/figure-bias-patterns"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "偏りを確かめる順番の流れ図",
+                  "figKey": "civil-practice/as-built-one-sided-deviation-check/img/figure-bias-check-flow"
+                }
+              ]
             },
             {
               "id": "P131",
@@ -6876,17 +7026,47 @@
                 "content/site/civil-practice/ict-construction-owner-role/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-69 に関連。教材案「点群の欠測図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-69 に関連。教材案「点群の欠測図」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/point-cloud-missing-area-pass-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "対象外の範囲と点のない範囲の平面模式図",
+                  "figKey": "civil-practice/point-cloud-missing-area-pass-check/img/figure-missing-area-map"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "合否の欄を読む前の確認順の流れ図",
+                  "figKey": "civil-practice/point-cloud-missing-area-pass-check/img/figure-missing-check-flow"
+                }
+              ]
             },
             {
               "id": "P132",
-              "title": "電子納品の写真フォルダから欠番と重複を探す",
+              "title": "電子納品の写真フォルダの欠番と重複を仕分ける",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/work-style-reform-documents/article.mdx"
               ],
               "wave": 11,
-              "note": "第6章 A-63 に関連。教材案「写真一覧の照合例」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第6章 A-63 に関連。教材案「写真一覧の照合例」。調査候補は写真管理基準・デジタル写真管理情報基準・土木工事施工管理基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "写真フォルダ・PHOTO.XML・撮影頻度の照合の模式図",
+                  "figKey": "civil-practice/photo-folder-serial-gap-duplicate-check/img/figure-three-lists"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "番号の飛び・重複・過不足・撮影回数の確認順",
+                  "figKey": "civil-practice/photo-folder-serial-gap-duplicate-check/img/figure-check-order"
+                }
+              ]
             }
           ]
         },
@@ -6901,7 +7081,22 @@
                 "content/site/civil-practice/service-commencement/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-07 に関連。教材案「告示区間の比較図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-07 に関連。教材案「告示区間の比較図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/service-section-completion-gap/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "区域・供用公示・完成の区間を重ねた4区分の比較図",
+                  "figKey": "civil-practice/service-section-completion-gap/img/figure-section-comparison"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "ずれを見つけたときの確認順",
+                  "figKey": "civil-practice/service-section-completion-gap/img/figure-check-order"
+                }
+              ]
             },
             {
               "id": "P134",
@@ -6911,7 +7106,22 @@
                 "content/site/civil-practice/service-commencement/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-07 に関連。教材案「引継ぎ年表」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-07 に関連。教材案「引継ぎ年表」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/old-road-handover-switch-date/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "旧道引継ぎの年表",
+                  "figKey": "civil-practice/old-road-handover-switch-date/img/figure-handover-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "切替日の4分類と拾う資料",
+                  "figKey": "civil-practice/old-road-handover-switch-date/img/figure-four-switch-dates"
+                }
+              ]
             },
             {
               "id": "P135",
@@ -6921,7 +7131,22 @@
                 "content/site/civil-practice/road-boundary-and-road-ledger/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-10 に関連。教材案「重ね図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-10 に関連。教材案「重ね図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/road-ledger-cadastral-map-width-mismatch/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "公示・台帳・公図・現地の幅の重ね図",
+                  "figKey": "civil-practice/road-ledger-cadastral-map-width-mismatch/img/figure-width-overlay"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "相談の振り分けの流れ図",
+                  "figKey": "civil-practice/road-ledger-cadastral-map-width-mismatch/img/figure-consultation-routing"
+                }
+              ]
             },
             {
               "id": "P136",
@@ -6931,7 +7156,22 @@
                 "content/site/civil-practice/road-boundary-and-road-ledger/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-10 に関連。教材案「復元資料の位置図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-10 に関連。教材案「復元資料の位置図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/lost-boundary-marker-past-witness-records/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "復元資料の位置図",
+                  "figKey": "civil-practice/lost-boundary-marker-past-witness-records/img/figure-restoration-clue-map"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "記録の確認から復元か原因調査かまでの流れ図",
+                  "figKey": "civil-practice/lost-boundary-marker-past-witness-records/img/figure-restoration-decision-flow"
+                }
+              ]
             },
             {
               "id": "P137",
@@ -6941,7 +7181,22 @@
                 "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-08 に関連。教材案「有効幅員の断面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第3章 A-08 に関連。教材案「有効幅員の断面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/scaffold-sidewalk-occupancy-range/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "足場と朝顔の断面図。出幅、有効幅員の残り、朝顔の下端の読み方",
+                  "figKey": "civil-practice/scaffold-sidewalk-occupancy-range/img/figure-section-reading"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "平面図で接地部分と上空の張り出しに分ける占用面積",
+                  "figKey": "civil-practice/scaffold-sidewalk-occupancy-range/img/figure-plan-area"
+                }
+              ]
             },
             {
               "id": "P138",
@@ -6951,7 +7206,22 @@
                 "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-08 に関連。教材案「立面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-08 に関連。教材案「立面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/overhead-sign-application-dimension-reading/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "壁面・床の寸法を境界からの出幅と路面からの高さに読み替える立面図",
+                  "figKey": "civil-practice/overhead-sign-application-dimension-reading/img/figure-elevation-datum"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "看板の申請図を読む順番",
+                  "figKey": "civil-practice/overhead-sign-application-dimension-reading/img/figure-reading-order"
+                }
+              ]
             },
             {
               "id": "P139",
@@ -6961,7 +7231,22 @@
                 "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-08 に関連。教材案「地下埋設物の重ね図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-08 に関連。教材案「地下埋設物の重ね図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/buried-pipe-renewal-clearance-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "中心間隔から外面の水平離隔と最短距離を出す横断図",
+                  "figKey": "civil-practice/buried-pipe-renewal-clearance-check/img/figure-cross-section-clearance"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "交差部の鉛直離隔の読み方",
+                  "figKey": "civil-practice/buried-pipe-renewal-clearance-check/img/figure-crossing-vertical"
+                }
+              ]
             },
             {
               "id": "P140",
@@ -6971,7 +7256,22 @@
                 "content/site/civil-practice/road-occupancy-permit-review/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-08 に関連。教材案「許可履歴の比較表」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-08 に関連。教材案「許可履歴の比較表」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/occupancy-renewal-condition-and-site-recheck/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "許可履歴の比較表（架空の雨よけ）",
+                  "figKey": "civil-practice/occupancy-renewal-condition-and-site-recheck/img/figure-history-comparison"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "安全性の報告の時期の時間軸",
+                  "figKey": "civil-practice/occupancy-renewal-condition-and-site-recheck/img/figure-period-report-timeline"
+                }
+              ]
             },
             {
               "id": "P141",
@@ -6981,7 +7281,22 @@
                 "content/site/civil-practice/road-work-approval-vs-road-use-permit/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-09 に関連。教材案「横断と軌跡の図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-09 に関連。教材案「横断と軌跡の図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/store-driveway-curb-cut-width-slope/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "出入口の平面模式図（乗入れ幅、車の軌跡、横断歩道からの距離）",
+                  "figKey": "civil-practice/store-driveway-curb-cut-width-slope/img/figure-plan-view"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "既設マウントアップ歩道の乗入れ部の横断模式図と通達の数値",
+                  "figKey": "civil-practice/store-driveway-curb-cut-width-slope/img/figure-cross-section"
+                }
+              ]
             },
             {
               "id": "P142",
@@ -6991,7 +7306,22 @@
                 "content/site/civil-practice/road-work-approval-vs-road-use-permit/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-09 に関連。教材案「位置図への記入例」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第3章 A-09 に関連。教材案「位置図への記入例」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/private-side-ditch-cover-consultation-intake/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "位置図への記入例（敷地、道路、側溝、蓋の希望範囲、集水桝、隣地）",
+                  "figKey": "civil-practice/private-side-ditch-cover-consultation-intake/img/figure-location-map"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "側溝の蓋の相談を仕分ける聞き取りの流れ",
+                  "figKey": "civil-practice/private-side-ditch-cover-consultation-intake/img/figure-sorting-flow"
+                }
+              ]
             },
             {
               "id": "P143",
@@ -7001,7 +7331,22 @@
                 "content/site/civil-practice/road-inspection-longevity-plan/article.mdx"
               ],
               "wave": 12,
-              "note": "第3章 A-11 に関連。教材案「道路パトロール記録例」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第3章 A-11 に関連。教材案「道路パトロール記録例」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/pothole-report-temporary-repair-recheck/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "道路パトロール記録票の例",
+                  "figKey": "civil-practice/pothole-report-temporary-repair-recheck/img/figure-patrol-record"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "通報から再確認までの流れ図",
+                  "figKey": "civil-practice/pothole-report-temporary-repair-recheck/img/figure-report-to-recheck-flow"
+                }
+              ]
             },
             {
               "id": "P144",
@@ -7011,7 +7356,22 @@
                 "content/site/civil-practice/pavement-roadside-installation-checkpoints/article.mdx"
               ],
               "wave": 12,
-              "note": "第8章 A-73 に関連。教材案「端末位置の平面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第8章 A-73 に関連。教材案「端末位置の平面図」。調査候補は道路法・道路占用許可基準・自治体の承認工事手引き・道路台帳。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/guardrail-end-near-driveway-site-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "水路沿いの道路の平面模式図（必要な区間、前後の延長、開口の両側の端部）",
+                  "figKey": "civil-practice/guardrail-end-near-driveway-site-check/img/figure-plan-end-positions"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "現地確認の順番の流れ図",
+                  "figKey": "civil-practice/guardrail-end-near-driveway-site-check/img/figure-check-sequence"
+                }
+              ]
             }
           ]
         },

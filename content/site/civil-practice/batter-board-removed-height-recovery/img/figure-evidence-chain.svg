@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="高さの原点の仮BM一覧から、野帳、設計図書、図表と写真へ順に読む流れの図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.r{stroke:#b22234;stroke-width:2;fill:none}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.g{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.rt{fill:#b22234}
+.nt{fill:#2e6da4}
+</style></defs>
+<text class="s" x="24" y="20">自作の例　高さの原点から結果へ読む</text>
+<rect x="48" y="36" width="304" height="62" rx="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="2"/><text class="b" x="200" y="62" text-anchor="middle">仮BM一覧</text><text class="s" x="200" y="83" text-anchor="middle">番号・標高・版・復元や移設の日</text>
+<rect x="48" y="126" width="304" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/><text class="b" x="200" y="152" text-anchor="middle">野帳</text><text class="s" x="200" y="173" text-anchor="middle">後視・前視・器械高・測った日</text>
+<rect x="48" y="216" width="304" height="62" rx="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/><text class="b" x="200" y="242" text-anchor="middle">設計図書</text><text class="s" x="200" y="263" text-anchor="middle">基準高と測る位置の定義</text>
+<rect x="48" y="306" width="304" height="62" rx="6" fill="#fff3cd" stroke="#d4a017" stroke-width="2"/><text class="b" x="200" y="332" text-anchor="middle">図表と写真</text><text class="s" x="200" y="353" text-anchor="middle">当時の実測値・黒板・撮影日</text>
+<line x1="200" y1="98" x2="200" y2="118" stroke="#555" stroke-width="2"/><polygon points="194,118 206,118 200,126" fill="#555"/>
+<line x1="200" y1="188" x2="200" y2="208" stroke="#555" stroke-width="2"/><polygon points="194,208 206,208 200,216" fill="#555"/>
+<line x1="200" y1="278" x2="200" y2="298" stroke="#555" stroke-width="2"/><polygon points="194,298 206,298 200,306" fill="#555"/>
+<rect x="24" y="404" width="12" height="12" fill="#d0e8d0" stroke="#3a7d44"/><text class="s" x="44" y="414">緑：高さの原点</text>
+<rect x="24" y="426" width="12" height="12" fill="#e8f0fe" stroke="#2e6da4"/><text class="s" x="44" y="436">青：計算と比較の材料</text>
+<rect x="24" y="448" width="12" height="12" fill="#fff3cd" stroke="#d4a017"/><text class="s" x="44" y="458">黄：結果の記録</text>
+<text class="s" x="24" y="486">途中が欠けると、下の値は確かめられなくなる</text>
+</svg>

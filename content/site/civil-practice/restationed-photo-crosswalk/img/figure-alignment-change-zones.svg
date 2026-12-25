@@ -1,0 +1,22 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="線形が変わった場合に、手前は同じ番号、変更区間は換算できず、先は一定の差になることを示す図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+</style></defs>
+<text class="s" x="24" y="20">自作の例　中心線の一部が変わる</text>
+<path d="M 30 250 L 120 250 L 280 250 L 370 250" stroke="#2e6da4" stroke-width="3" fill="none" stroke-dasharray="7 4"/>
+<path d="M 30 250 L 120 250 C 160 130, 240 130, 280 250 L 370 250" stroke="#3a7d44" stroke-width="3" fill="none"/>
+<text class="s" x="30" y="238">起点側</text><text class="s" x="370" y="238" text-anchor="end">終点側</text>
+<line x1="120" y1="120" x2="120" y2="380" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="280" y1="120" x2="280" y2="380" stroke="#555" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="30" y="292" width="90" height="62" rx="6" fill="#d0e8d0" stroke="#3a7d44"/><text class="b" x="75" y="316" text-anchor="middle">手前</text><text class="s" x="75" y="336" text-anchor="middle">番号は同じ</text>
+<rect x="126" y="292" width="148" height="62" rx="6" fill="#f8d7da" stroke="#b22234"/><text class="b" x="200" y="316" text-anchor="middle">変更区間</text><text class="s" x="200" y="336" text-anchor="middle">定数では換算不可</text>
+<rect x="280" y="292" width="90" height="62" rx="6" fill="#fff3cd" stroke="#d4a017"/><text class="b" x="325" y="316" text-anchor="middle">先</text><text class="s" x="325" y="336" text-anchor="middle">一定の差</text>
+<text class="s" x="200" y="100" text-anchor="middle">新しい線形（経路が長い）</text><text class="s" x="200" y="272" text-anchor="middle">旧い線形</text>
+<rect x="24" y="400" width="12" height="4" fill="#2e6da4"/><text class="s" x="44" y="406">青の破線：旧い中心線</text>
+<rect x="24" y="418" width="12" height="4" fill="#3a7d44"/><text class="s" x="44" y="424">緑の実線：新しい中心線</text>
+<rect x="24" y="434" width="12" height="12" fill="#d0e8d0" stroke="#3a7d44"/><text class="s" x="44" y="444">緑の箱：手前の区間</text>
+<rect x="24" y="452" width="12" height="12" fill="#f8d7da" stroke="#b22234"/><text class="s" x="44" y="462">赤の箱：固定物や座標で確かめる区間</text>
+<rect x="24" y="470" width="12" height="12" fill="#fff3cd" stroke="#d4a017"/><text class="s" x="44" y="480">黄の箱：差を足して換算する区間</text>
+</svg>

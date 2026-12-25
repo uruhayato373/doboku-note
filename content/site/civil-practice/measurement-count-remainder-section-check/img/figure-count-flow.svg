@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="施工箇所を分け、項目の単位を選び、切り上げて下限を当て、図表の行数と照らす流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">図表を受け取ったときの順番</text>
+<rect class="k" x="32" y="36" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="57" text-anchor="middle">1　施工箇所を分ける</text>
+<text class="s" x="200" y="75" text-anchor="middle">点在する場所は箇所ごと。迷えば協議</text>
+<line class="a" x1="200" y1="88" x2="200" y2="102"/>
+<polygon points="195,100 205,100 200,108" fill="#555"/>
+<rect class="k" x="32" y="110" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="131" text-anchor="middle">2　項目ごとの単位を選ぶ</text>
+<text class="s" x="200" y="149" text-anchor="middle">基準高と延長と写真は別の欄</text>
+<line class="a" x1="200" y1="162" x2="200" y2="176"/>
+<polygon points="195,174 205,174 200,182" fill="#555"/>
+<rect class="k" x="32" y="184" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="205" text-anchor="middle">3　割って小数点以下を切り上げる</text>
+<text class="s" x="200" y="223" text-anchor="middle">四捨五入はしない</text>
+<line class="a" x1="200" y1="236" x2="200" y2="250"/>
+<polygon points="195,248 205,248 200,256" fill="#555"/>
+<rect class="k" x="32" y="258" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="279" text-anchor="middle">4　短い箇所の下限を当てる</text>
+<text class="s" x="200" y="297" text-anchor="middle">単位の延長以下は2箇所の欄を確かめる</text>
+<line class="a" x1="200" y1="310" x2="200" y2="324"/>
+<polygon points="195,322 205,322 200,330" fill="#555"/>
+<rect class="j" x="32" y="332" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="353" text-anchor="middle">5　図表の行数と照らす</text>
+<text class="s" x="200" y="371" text-anchor="middle">足りない箇所を書き出す</text>
+<rect class="g" x="32" y="396" width="336" height="68" rx="6"/>
+<text class="s" x="44" y="414" text-anchor="start">青：数える手順</text>
+<text class="s" x="44" y="430" text-anchor="start">緑：照合して結果を残す</text>
+<text class="s" x="44" y="446" text-anchor="start">位置の決め方は施工計画書で確かめる</text>
+</svg>

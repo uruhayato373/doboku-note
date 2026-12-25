@@ -1,0 +1,62 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ実測値の差が、変更前の設計値では下限を超える点があり、変更後では全点が規格値内に入る管理図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の架空の例　差の単位はmm</text>
+<text class="b" x="24" y="48" text-anchor="start">変更前の設計値で差を取る</text>
+<line x1="62" y1="81" x2="366" y2="81" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="s" x="54" y="85" text-anchor="end">+50</text>
+<line x1="62" y1="136" x2="366" y2="136" stroke="#999" stroke-width="1.5"/>
+<text class="s" x="54" y="140" text-anchor="end">0</text>
+<line x1="62" y1="191" x2="366" y2="191" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="s" x="54" y="195" text-anchor="end">−50</text>
+<circle cx="88" cy="125" r="5" fill="#2e6da4"/>
+<text class="s" x="88" y="115" text-anchor="middle">+10</text>
+<text class="s" x="88" y="216" text-anchor="middle">No.1</text>
+<circle cx="152" cy="149" r="5" fill="#2e6da4"/>
+<text class="s" x="152" y="168" text-anchor="middle">−12</text>
+<text class="s" x="152" y="216" text-anchor="middle">No.2</text>
+<circle cx="216" cy="174" r="5" fill="#2e6da4"/>
+<text class="s" x="226" y="178" text-anchor="start">−35</text>
+<text class="s" x="216" y="216" text-anchor="middle">No.3</text>
+<circle cx="280" cy="200" r="5" fill="#b22234"/>
+<text class="s" x="290" y="203" text-anchor="start">−58</text>
+<text class="s" x="280" y="216" text-anchor="middle">No.4</text>
+<circle cx="344" cy="167" r="5" fill="#2e6da4"/>
+<text class="s" x="344" y="185" text-anchor="middle">−28</text>
+<text class="s" x="344" y="216" text-anchor="middle">No.5</text>
+<text class="b" x="24" y="240" text-anchor="start">変更後の設計値で差を取る</text>
+<line x1="62" y1="273" x2="366" y2="273" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="s" x="54" y="277" text-anchor="end">+50</text>
+<line x1="62" y1="328" x2="366" y2="328" stroke="#999" stroke-width="1.5"/>
+<text class="s" x="54" y="332" text-anchor="end">0</text>
+<line x1="62" y1="383" x2="366" y2="383" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text class="s" x="54" y="387" text-anchor="end">−50</text>
+<circle cx="88" cy="317" r="5" fill="#2e6da4"/>
+<text class="s" x="88" y="307" text-anchor="middle">+10</text>
+<text class="s" x="88" y="408" text-anchor="middle">No.1</text>
+<circle cx="152" cy="341" r="5" fill="#2e6da4"/>
+<text class="s" x="152" y="360" text-anchor="middle">−12</text>
+<text class="s" x="152" y="408" text-anchor="middle">No.2</text>
+<circle cx="216" cy="322" r="5" fill="#2e6da4"/>
+<text class="s" x="216" y="312" text-anchor="middle">+5</text>
+<text class="s" x="216" y="408" text-anchor="middle">No.3</text>
+<circle cx="280" cy="348" r="5" fill="#2e6da4"/>
+<text class="s" x="280" y="366" text-anchor="middle">−18</text>
+<text class="s" x="280" y="408" text-anchor="middle">No.4</text>
+<circle cx="344" cy="315" r="5" fill="#2e6da4"/>
+<text class="s" x="344" y="304" text-anchor="middle">+12</text>
+<text class="s" x="344" y="408" text-anchor="middle">No.5</text>
+<rect class="g" x="24" y="424" width="342" height="64" rx="6"/>
+<text class="s" x="36" y="442" text-anchor="start">変更：No.3から先の設計を40mm下げる</text>
+<text class="s" x="36" y="458" text-anchor="start">青の点：規格値内　赤の点：規格値の外</text>
+<text class="s" x="36" y="474" text-anchor="start">黄の破線：規格値±50mm　灰の線：設計値</text>
+</svg>

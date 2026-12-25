@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="乗入れ部の横断の模式図。民地側に1m以上の平坦部、車道側にすりつけ部、歩車道境界の段差5cm">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">横断の模式図（既設マウントアップ歩道）</text>
+<text class="s" x="20" y="44" text-anchor="start">左が民地、右が車道。縮尺なし</text>
+<text class="b" x="30" y="110" text-anchor="start">民地側</text>
+<text class="b" x="380" y="292" text-anchor="end">車道</text>
+<rect class="j" x="20" y="171" width="180" height="28" rx="0"/>
+<path class="w" d="M 200 171 L 300 227 L 300 250 L 200 250 Z"/>
+<rect class="g" x="312" y="251" width="68" height="20" rx="0"/>
+<path class="n" d="M 20 170 L 200 170 L 300 226 L 312 226 L 312 250 L 380 250" style="stroke-width:2.5"/>
+<line class="n" x1="20" y1="150" x2="200" y2="150"/>
+<line class="n" x1="20" y1="144" x2="20" y2="156"/>
+<line class="n" x1="200" y1="144" x2="200" y2="156"/>
+<text class="b" x="110" y="138" text-anchor="middle">平坦部 1m以上</text>
+<line class="n" x1="200" y1="150" x2="300" y2="150"/>
+<line class="n" x1="200" y1="144" x2="200" y2="156"/>
+<line class="n" x1="300" y1="144" x2="300" y2="156"/>
+<text class="b" x="250" y="138" text-anchor="middle">すりつけ部</text>
+<line class="d" x1="312" y1="226" x2="344" y2="226"/>
+<text class="s" x="344" y="222" text-anchor="start">段差</text>
+<text class="s" x="344" y="238" text-anchor="start">5cm</text>
+<text x="190" y="270" text-anchor="middle">15cm超は横断勾配15%以下</text>
+<text class="s" x="190" y="290" text-anchor="middle">（特殊縁石は10%以下）</text>
+<rect class="g" x="20" y="306" width="360" height="178" rx="4"/>
+<text class="b" x="30" y="328" text-anchor="start">国の通達で確かめる数値</text>
+<text x="30" y="352" text-anchor="start">平坦部の幅　原則1m以上（2mは努力）</text>
+<text x="30" y="374" text-anchor="start">歩道の高さ15cmなら、すりつけ長75cmが標準</text>
+<text x="30" y="396" text-anchor="start">高低差15cm超　横断勾配15%以下</text>
+<text x="30" y="418" text-anchor="start">全面切下げ　縦断勾配5%以下</text>
+<text x="30" y="440" text-anchor="start">歩車道境界の段差　5cmが標準</text>
+<text class="s" x="30" y="468" text-anchor="start">団体の審査基準が違えば、そちらを確かめる</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="区域・供用公示・完成の区間を重ねて4区分する比較図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#888;stroke-width:1;stroke-dasharray:3 3}
+</style><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例（架空の市道）　起点からの距離 m</text>
+<line class="d" x1="40" y1="56" x2="40" y2="64"/>
+<line class="d" x1="40" y1="84" x2="40" y2="128"/>
+<line class="d" x1="40" y1="148" x2="40" y2="192"/>
+<line class="d" x1="40" y1="212" x2="40" y2="248"/>
+<line class="d" x1="40" y1="268" x2="40" y2="300"/>
+<line class="d" x1="224.615" y1="56" x2="224.615" y2="64"/>
+<line class="d" x1="224.615" y1="84" x2="224.615" y2="128"/>
+<line class="d" x1="224.615" y1="148" x2="224.615" y2="192"/>
+<line class="d" x1="224.615" y1="212" x2="224.615" y2="248"/>
+<line class="d" x1="224.615" y1="268" x2="224.615" y2="300"/>
+<line class="d" x1="261.538" y1="56" x2="261.538" y2="64"/>
+<line class="d" x1="261.538" y1="84" x2="261.538" y2="128"/>
+<line class="d" x1="261.538" y1="148" x2="261.538" y2="192"/>
+<line class="d" x1="261.538" y1="212" x2="261.538" y2="248"/>
+<line class="d" x1="261.538" y1="268" x2="261.538" y2="300"/>
+<line class="d" x1="335.385" y1="56" x2="335.385" y2="64"/>
+<line class="d" x1="335.385" y1="84" x2="335.385" y2="128"/>
+<line class="d" x1="335.385" y1="148" x2="335.385" y2="192"/>
+<line class="d" x1="335.385" y1="212" x2="335.385" y2="248"/>
+<line class="d" x1="335.385" y1="268" x2="335.385" y2="300"/>
+<line class="d" x1="360" y1="56" x2="360" y2="64"/>
+<line class="d" x1="360" y1="84" x2="360" y2="128"/>
+<line class="d" x1="360" y1="148" x2="360" y2="192"/>
+<line class="d" x1="360" y1="212" x2="360" y2="248"/>
+<line class="d" x1="360" y1="268" x2="360" y2="300"/>
+<text class="s" x="40" y="50" text-anchor="middle">0</text>
+<text class="s" x="224.615" y="50" text-anchor="middle">150</text>
+<text class="s" x="261.538" y="50" text-anchor="middle">180</text>
+<text class="s" x="336.385" y="50" text-anchor="end">240</text>
+<text class="s" x="358" y="50" text-anchor="start">260</text>
+<text class="b" x="20" y="78" text-anchor="start">区域の決定（0〜260）</text>
+<rect class="k" x="40" y="84" width="320" height="28" rx="4"/>
+<text class="b" x="20" y="142" text-anchor="start">供用開始の公示（0〜180）</text>
+<rect class="k" x="40" y="148" width="221.538" height="28" rx="4"/>
+<text class="b" x="20" y="206" text-anchor="start">工事の完成・引渡し（0〜150、180〜240）</text>
+<rect class="k" x="40" y="212" width="184.615" height="28" rx="4"/>
+<rect class="k" x="261.538" y="212" width="73.8462" height="28" rx="4"/>
+<text class="b" x="20" y="262" text-anchor="start">区分</text>
+<rect class="j" x="40" y="268" width="184.615" height="28" rx="4"/>
+<rect class="r" x="224.615" y="268" width="36.9231" height="28" rx="4"/>
+<rect class="w" x="261.538" y="268" width="73.8462" height="28" rx="4"/>
+<rect class="g" x="335.385" y="268" width="24.6154" height="28" rx="4"/>
+<text class="b" x="132.308" y="287" text-anchor="middle">①</text>
+<text class="b" x="243.077" y="287" text-anchor="middle">②</text>
+<text class="b" x="298.462" y="287" text-anchor="middle">③</text>
+<text class="b" x="347.692" y="287" text-anchor="middle">④</text>
+<rect class="j" x="20" y="322" width="24" height="18" rx="4"/>
+<text class="" x="54" y="336" text-anchor="start">① 公示あり・完成　150 m</text>
+<rect class="r" x="20" y="352" width="24" height="18" rx="4"/>
+<text class="" x="54" y="366" text-anchor="start">② 公示あり・未完成　30 m</text>
+<rect class="w" x="20" y="382" width="24" height="18" rx="4"/>
+<text class="" x="54" y="396" text-anchor="start">③ 公示なし・完成　60 m</text>
+<rect class="g" x="20" y="412" width="24" height="18" rx="4"/>
+<text class="" x="54" y="426" text-anchor="start">④ 公示なし・未完成　20 m</text>
+<rect class="k" x="20" y="444" width="24" height="18" rx="4"/>
+<text class="" x="54" y="458" text-anchor="start">青の帯は、その手続き・工事がある区間</text>
+<text class="b" x="20" y="488" text-anchor="start">合計 150＋30＋60＋20＝260 m（区域と一致）</text>
+</svg>

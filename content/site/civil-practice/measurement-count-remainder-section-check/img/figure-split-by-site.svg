@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="延長110m・30m・20mの3施工箇所を、合計で数えると4箇所、箇所ごとに数えると7箇所になる比較図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の架空の例　基準高の単位は40m</text>
+<text class="b" x="24" y="52" text-anchor="start">合計で数える</text>
+<rect class="r" x="24" y="62" width="342" height="34" rx="5"/>
+<text x="195" y="84" text-anchor="middle">160m ÷ 40 ＝ 4 → 4箇所</text>
+<text class="b" x="24" y="128" text-anchor="start">施工箇所ごとに数える</text>
+<text class="b" x="24" y="152" text-anchor="start">箇所1　110m → 3箇所</text>
+<rect class="k" x="24" y="160" width="330" height="16" rx="3"/>
+<circle cx="79" cy="168" r="4" fill="#3a7d44"/>
+<circle cx="189" cy="168" r="4" fill="#3a7d44"/>
+<circle cx="299" cy="168" r="4" fill="#3a7d44"/>
+<text class="s" x="24" y="194" text-anchor="start">110÷40＝2.75を切り上げ</text>
+<text class="b" x="24" y="224" text-anchor="start">箇所2　30m → 2箇所</text>
+<rect class="k" x="24" y="232" width="90" height="16" rx="3"/>
+<circle cx="46" cy="240" r="4" fill="#3a7d44"/>
+<circle cx="92" cy="240" r="4" fill="#3a7d44"/>
+<text class="s" x="24" y="266" text-anchor="start">40m以下は下限の2箇所</text>
+<text class="b" x="24" y="296" text-anchor="start">箇所3　20m → 2箇所</text>
+<rect class="k" x="24" y="304" width="60" height="16" rx="3"/>
+<circle cx="39" cy="312" r="4" fill="#3a7d44"/>
+<circle cx="69" cy="312" r="4" fill="#3a7d44"/>
+<text class="s" x="24" y="338" text-anchor="start">40m以下は下限の2箇所</text>
+<rect class="j" x="24" y="366" width="342" height="40" rx="6"/>
+<text class="b" x="195" y="391" text-anchor="middle">箇所ごとの合計　3＋2＋2＝7箇所</text>
+<rect class="g" x="24" y="420" width="342" height="62" rx="6"/>
+<text class="s" x="36" y="440" text-anchor="start">緑の丸：箇所の数を示す（位置は例示）</text>
+<text class="s" x="36" y="456" text-anchor="start">青の帯：施工箇所の延長（長さは模式）</text>
+<text class="s" x="36" y="472" text-anchor="start">赤の枠：分けずに割った数え方</text>
+</svg>

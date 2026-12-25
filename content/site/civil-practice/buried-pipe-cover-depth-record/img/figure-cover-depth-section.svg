@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="歩道下の管の断面。路面高11.262m、管頂高9.912m、管底高9.600mと土かぶり1.350mの関係。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.r{stroke:#b22234;stroke-width:2;fill:none}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.g{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.rt{fill:#b22234}
+.nt{fill:#2e6da4}
+</style></defs>
+<text class="s" x="24" y="20">自作の例（架空の値）　歩道の下の配水管の断面</text>
+<rect x="24" y="70" width="352" height="22" fill="#d7d7d7"/><rect x="24" y="92" width="352" height="330" fill="#fff3cd"/>
+<line x1="24" y1="70" x2="376" y2="70" stroke="#222" stroke-width="2"/>
+<text class="b" x="32" y="60">路面高 11.262 m（本復旧）</text>
+<circle cx="200" cy="325" r="55" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/><circle cx="200" cy="325" r="45" fill="#ffffff" stroke="#2e6da4" stroke-width="1"/>
+<line class="g" x1="90" y1="270" x2="376" y2="270"/><line class="g" x1="90" y1="370" x2="376" y2="370"/>
+<line class="r" x1="90" y1="70" x2="90" y2="270"/><line class="r" x1="85" y1="70" x2="95" y2="70"/><line class="r" x1="85" y1="270" x2="95" y2="270"/>
+<text class="rt b" x="100" y="160">土かぶり</text><text class="rt b" x="100" y="176">1.350 m</text>
+<text class="b" x="262" y="262">管頂高 9.912 m</text>
+<text class="s" x="268" y="386">管底高（内面）</text><text class="b" x="268" y="402">9.600 m</text>
+<line class="n" x1="300" y1="280" x2="300" y2="370"/><line class="n" x1="295" y1="280" x2="305" y2="280"/><line class="n" x1="295" y1="370" x2="305" y2="370"/>
+<text class="nt" x="308" y="322">内径</text><text class="nt" x="308" y="338">0.300 m</text>
+<line class="n" x1="335" y1="270" x2="335" y2="280"/><line class="n" x1="330" y1="270" x2="340" y2="270"/><line class="n" x1="330" y1="280" x2="340" y2="280"/>
+<text class="nt s" x="345" y="290" style="fill:#2e6da4">管厚</text><text class="s" x="318" y="304" style="fill:#2e6da4">0.012 m</text>
+<rect x="24" y="436" width="12" height="4" fill="#b22234"/><text class="s" x="44" y="442">赤：土かぶり（路面高と管頂高の差）</text>
+<rect x="24" y="454" width="12" height="4" fill="#2e6da4"/><text class="s" x="44" y="460">青：管頂高の換算に使う内径と管厚</text>
+<text class="s" x="24" y="484">寸法は関係を示す模式図で、縮尺は実物と違う</text>
+</svg>

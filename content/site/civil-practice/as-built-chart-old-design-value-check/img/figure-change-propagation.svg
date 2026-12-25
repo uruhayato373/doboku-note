@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="指示の記録から、変更図面、図表の設計値と規格値を直して差を取り直し、数量と完成図、黒板へ反映を追う流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">設計値が現れる場所を追う</text>
+<rect class="k" x="32" y="36" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="57" text-anchor="middle">指示・変更を認めた協議</text>
+<text class="s" x="200" y="75" text-anchor="middle">打合せ簿の番号、日付、適用範囲</text>
+<line class="a" x1="200" y1="88" x2="200" y2="102"/>
+<polygon points="195,100 205,100 200,108" fill="#555"/>
+<rect class="k" x="32" y="110" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="131" text-anchor="middle">変更図面</text>
+<text class="s" x="200" y="149" text-anchor="middle">対象の測点と寸法を確かめる</text>
+<line class="a" x1="200" y1="162" x2="200" y2="176"/>
+<polygon points="195,174 205,174 200,182" fill="#555"/>
+<rect class="j" x="32" y="184" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="205" text-anchor="middle">図表の設計値・規格値を直し、差を取り直す</text>
+<text class="s" x="200" y="223" text-anchor="middle">指示番号を添え、合否の入れ替わりを見る</text>
+<line class="a" x1="200" y1="236" x2="200" y2="250"/>
+<polygon points="195,248 205,248 200,256" fill="#555"/>
+<rect class="j" x="32" y="258" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="279" text-anchor="middle">出来形数量と完成図</text>
+<text class="s" x="200" y="297" text-anchor="middle">変更後の寸法でそろえる</text>
+<line class="a" x1="200" y1="310" x2="200" y2="324"/>
+<polygon points="195,322 205,322 200,330" fill="#555"/>
+<rect class="w" x="32" y="332" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="353" text-anchor="middle">撮影済みの黒板は書き換えない</text>
+<text class="s" x="200" y="371" text-anchor="middle">台帳に指示番号と日付を添える</text>
+<rect class="g" x="32" y="396" width="336" height="52" rx="6"/>
+<text class="s" x="44" y="414" text-anchor="start">青：変更の根拠　緑：直す欄</text>
+<text class="s" x="44" y="430" text-anchor="start">黄：直さずに記録を添えるもの</text>
+</svg>

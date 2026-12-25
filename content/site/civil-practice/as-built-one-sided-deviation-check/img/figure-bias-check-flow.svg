@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="差を向きをそろえて並べ、条件を足し、群で比べ、別の基準で測り直して記録する流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">偏りに気づいてからの順番</text>
+<rect class="k" x="24" y="34" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="54" text-anchor="middle">1　差の向きをそろえて並べる</text>
+<text class="s" x="200" y="72" text-anchor="middle">実測 − 設計。測点順と施工順の両方で</text>
+<line class="a" x1="200" y1="84" x2="200" y2="94"/>
+<polygon points="195,93 205,93 200,100" fill="#555"/>
+<rect class="k" x="24" y="102" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="122" text-anchor="middle">2　条件の列を足す</text>
+<text class="s" x="200" y="140" text-anchor="middle">日・班・機器・基準点・設計値の版</text>
+<line class="a" x1="200" y1="152" x2="200" y2="162"/>
+<polygon points="195,161 205,161 200,168" fill="#555"/>
+<rect class="k" x="24" y="170" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="190" text-anchor="middle">3　境目で分けて比べる</text>
+<text class="s" x="200" y="208" text-anchor="middle">群ごとの平均と、符号の数</text>
+<line class="a" x1="200" y1="220" x2="200" y2="230"/>
+<polygon points="195,229 205,229 200,236" fill="#555"/>
+<rect class="w" x="24" y="238" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="258" text-anchor="middle">4　別の基準で測り直す</text>
+<text class="s" x="200" y="276" text-anchor="middle">測り方のずれか、出来上がりのずれか</text>
+<line class="a" x1="200" y1="288" x2="200" y2="298"/>
+<polygon points="195,297 205,297 200,304" fill="#555"/>
+<rect class="j" x="24" y="306" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="326" text-anchor="middle">5　扱いを打合せ簿に残す</text>
+<text class="s" x="200" y="344" text-anchor="middle">原因が決まらなければ、そのまま書く</text>
+<rect class="g" x="24" y="368" width="352" height="48" rx="6"/>
+<text class="s" x="36" y="386" text-anchor="start">青：記録の上で確かめる　黄：現地で確かめる</text>
+<text class="s" x="36" y="403" text-anchor="start">緑：結果を残す</text>
+</svg>

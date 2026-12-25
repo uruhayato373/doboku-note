@@ -7026,7 +7026,7 @@
     },
     {
       "id": "mlit-survey-work-regulation-standard",
-      "title": "作業規程の準則（平成20年国土交通省告示第413号・令和7年3月31日一部改正）（国土地理院掲載）",
+      "title": "作業規程の準則（平成20年国土交通省告示第413号・令和8年12月3日一部改正）（国土地理院掲載）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
@@ -12764,6 +12764,285 @@
       "origin": {
         "kind": "external",
         "url": "https://www.mhlw.go.jp/wp/hakusyo/roudou/19/dl/19-1-2-3.pdf"
+      }
+    },
+    {
+      "id": "mlit-digital-photo-standard-2023-corrected",
+      "title": "デジタル写真管理情報基準（国土交通省・令和5年3月・令和5年12月正誤訂正版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cals-ed.go.jp/mg/wp-content/uploads/photo9.pdf"
+      }
+    },
+    {
+      "id": "mlit-shallow-buried-pipe-notice-1999",
+      "title": "電線、水管、ガス管又は下水道管を道路の地下に設ける場合における埋設の深さ等について（建設省通知・平成11年3月31日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/071/79000158/79000158.html"
+      }
+    },
+    {
+      "id": "gsi-benchmark-elevation-revision-2025-04",
+      "title": "令和7年4月1日に基準点の標高成果を改定します（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/WNEW/PRESS-RELEASE/keikaku61003_00001.html"
+      }
+    },
+    {
+      "id": "tochigi-road-ledger-guideline-2018",
+      "title": "栃木県道路台帳整備要綱（改訂版・平成30年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.tochigi.lg.jp/h05/documents/youkou.pdf"
+      }
+    },
+    {
+      "id": "kobe-road-handover-guideline-2023",
+      "title": "神戸市 道路の引継ぎに関する要綱（令和5年4月1日改正）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kobe.lg.jp/documents/9516/20230401douro.pdf"
+      }
+    },
+    {
+      "id": "moj-registry-map-guide-1302",
+      "title": "登記所の地図には、どのようなことが記載されているのですか（法務局・情報番号1302）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://houmukyoku.moj.go.jp/homu/content/000130963.pdf"
+      }
+    },
+    {
+      "id": "moj-registry-map-plan-policy-2024",
+      "title": "次期地図整備計画の策定に向けた基本方針（法務省・令和6年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.moj.go.jp/content/001416766.pdf"
+      }
+    },
+    {
+      "id": "real-property-registration-rule",
+      "title": "不動産登記規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://laws.e-gov.go.jp/law/417M60000010018"
+      }
+    },
+    {
+      "id": "kawasaki-land-boundary-rule",
+      "title": "川崎市 土地境界確定等取扱規則（公開版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/530/cmsfiles/contents/0000018/18013/toriatukaikisoku.pdf"
+      }
+    },
+    {
+      "id": "kawasaki-land-boundary-guide-2026",
+      "title": "川崎市の管理している道水路等に係る境界確定等業務の手引き（令和8年4月1日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/530/cmsfiles/contents/0000018/18013/tebiki20260401.pdf"
+      }
+    },
+    {
+      "id": "shizuoka-road-occupancy-renewal",
+      "title": "道路占用更新許可申請（静岡県）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shizuoka.jp/1066349/1066357/1067881/1074030/1074067.html"
+      }
+    },
+    {
+      "id": "saitama-chichibu-road-occupancy-renewal",
+      "title": "期間更新申請について（埼玉県秩父県土整備事務所・2026年3月10日掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.saitama.lg.jp/b1007/kanri/dourosenyoukikan.html"
+      }
+    },
+    {
+      "id": "mlit-national-road-maintenance-standard-2013",
+      "title": "国が管理する一般国道及び高速自動車国道の維持管理基準（案）（国土交通省道路局・平成25年）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/road/sign/kijyun/pdf/2013ijikanrikijun.pdf"
+      }
+    },
+    {
+      "id": "kanto-road-emergency-dial-9910",
+      "title": "道路緊急ダイヤル（#9910）（国土交通省関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/road/shihon/road_shihon00000104.html"
+      }
+    },
+    {
+      "id": "tachikawa-road-occupancy-standard",
+      "title": "立川市道路占用許可基準",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.tachikawa.lg.jp/_res/projects/default_project/_page_/001/022/563/kyokakizyun.pdf"
+      }
+    },
+    {
+      "id": "sumida-scaffold-occupancy-standard",
+      "title": "道路占用許可申請（足場板囲、落下物防護用施設）の占用許可基準（墨田区）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.sumida.lg.jp/matizukuri/douro/sinsei/dourosenyouasiba.html"
+      }
+    },
+    {
+      "id": "sumida-scaffold-drawing-guide",
+      "title": "平面図、立面図、断面図の作成方法（足場等）（墨田区）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.sumida.lg.jp/matizukuri/douro/sinsei/dourosenyouasiba.files/zumensakuseihouhou.pdf"
+      }
+    },
+    {
+      "id": "koganei-scaffold-occupancy-standard",
+      "title": "足場占用の許可基準（小金井市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.koganei.lg.jp/kurashi/482/doro/dourosennyou.files/kyokakijun.pdf"
+      }
+    },
+    {
+      "id": "nagano-road-occupancy-standard",
+      "title": "長野県道路占用許可基準",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.nagano.lg.jp/sakuken/ijikanri/documents/sennyoukijun.pdf"
+      }
+    },
+    {
+      "id": "mlit-public-accident-prevention-civil-comparison",
+      "title": "建設工事公衆災害防止対策要綱（土木工事編）新旧対比表（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001304737.pdf"
+      }
+    },
+    {
+      "id": "mlit-public-accident-prevention-building-comparison",
+      "title": "建設工事公衆災害防止対策要綱（建築工事等編）新旧対比表（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001304738.pdf"
+      }
+    },
+    {
+      "id": "tachikawa-projecting-sign-occupancy",
+      "title": "道路占用許可申請（突き出し看板）（立川市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.tachikawa.lg.jp/kurashi/kotsu/1001934/1022612.html"
+      }
+    },
+    {
+      "id": "taito-projecting-sign-occupancy",
+      "title": "突出看板等の道路占用申請（台東区・2023年7月14日更新）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.taito.lg.jp/kenchiku/doro2/doro/kanban.html"
+      }
+    },
+    {
+      "id": "yokohama-projecting-sign-occupancy",
+      "title": "突出看板の道路占用（横浜市・2026年4月1日更新）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/tukidasikanban.html"
+      }
+    },
+    {
+      "id": "yamagata-road-occupancy-standard-2023",
+      "title": "山形県道路占用許可基準（令和5年3月31日現在）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.yamagata.jp/documents/4053/senyokizyun.pdf"
+      }
+    },
+    {
+      "id": "mlit-sidewalk-general-structure-standard-2005",
+      "title": "歩道の一般的構造に関する基準（国土交通省・平成17年2月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/kisha/kisha05/06/060203/03.pdf"
+      }
+    },
+    {
+      "id": "shiga-road-approval-work-standard-2011",
+      "title": "道路法承認工事審査基準（滋賀県・平成23年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shiga.lg.jp/documents/10510/20703.pdf"
+      }
+    },
+    {
+      "id": "ehime-road-approval-work-standard",
+      "title": "道路法第24条の承認工事の審査基準（愛媛県・車両出入口の承認基準と乗入規格表）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.ehime.jp/uploaded/attachment/39160.pdf"
+      }
+    },
+    {
+      "id": "utsunomiya-road-approval-work-standard",
+      "title": "宇都宮市道路工事施行承認審査基準",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/657/01_sekoushouninkyokakijun.pdf"
+      }
+    },
+    {
+      "id": "kochi-grating-road-object-guide",
+      "title": "道路上の占用物の設置について（グレーチング）（高知市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kochi.kochi.jp/uploaded/life/148363_514263_misc.pdf"
+      }
+    },
+    {
+      "id": "mlit-guard-fence-standard-notice-2004",
+      "title": "防護柵の設置基準の改定について（国土交通省道路局長通達・平成16年3月31日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/road/sign/kijyun/pdf/20040331bougosaku.pdf"
       }
     }
   ]

@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="外径0.20mと0.30mの管の中心が水平に0.80m、高低差0.30mのとき、水平の外面間0.55m、最短0.60mになる自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.m{stroke:#555;stroke-width:1;fill:none}
+.e{stroke:#222;stroke-width:1.5;fill:none}
+.bd{stroke:#b22234;stroke-width:1.5;stroke-dasharray:5 3;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の寸法）　中心と外面を分ける</text>
+<line class="e" x1="24" y1="80" x2="376" y2="80"/>
+<text class="s" x="376" y="72" text-anchor="end">路面</text>
+<circle class="k" cx="120" cy="230" r="15"/>
+<text class="s" x="120" y="262" text-anchor="middle">既設管 外径0.20</text>
+<circle class="j" cx="240" cy="275" r="22.5"/>
+<text class="s" x="240" y="320" text-anchor="middle">新しい管 外径0.30</text>
+<line class="m" x1="120" y1="150" x2="240" y2="150"/><line class="m" x1="120" y1="146" x2="120" y2="154"/><line class="m" x1="240" y1="146" x2="240" y2="154"/>
+<text class="s" x="180" y="142" text-anchor="middle">中心の水平間隔 0.80</text>
+<line class="m" x1="120" y1="150" x2="120" y2="230"/>
+<line class="m" x1="240" y1="150" x2="240" y2="275"/>
+<line class="m" x1="330" y1="230" x2="330" y2="275"/><line class="m" x1="326" y1="230" x2="334" y2="230"/><line class="m" x1="326" y1="275" x2="334" y2="275"/>
+<line class="m" x1="135" y1="230" x2="330" y2="230"/>
+<line class="m" x1="262" y1="275" x2="330" y2="275"/>
+<text class="s" x="338" y="246" text-anchor="start">中心の</text>
+<text class="s" x="338" y="262" text-anchor="start">高低差</text>
+<text class="s" x="338" y="278" text-anchor="start">0.30</text>
+<line class="bd" x1="134" y1="235" x2="219" y2="267"/>
+<rect class="g" x="24" y="350" width="352" height="132" rx="6"/>
+<text class="s" x="36" y="372" text-anchor="start">水平の外面間 = 0.80 − (0.20＋0.30)/2</text>
+<text x="36" y="390" text-anchor="start">　　　　　　 = 0.55 m</text>
+<text class="s" x="36" y="416" text-anchor="start">最短の外面間 = √(0.80²＋0.30²) − 0.25</text>
+<text x="36" y="434" text-anchor="start">　　　　　　 ≒ 0.60 m</text>
+<text class="s" x="36" y="468" text-anchor="start">赤い破線は2本の中心を結ぶ向き。寸法は m</text>
+</svg>

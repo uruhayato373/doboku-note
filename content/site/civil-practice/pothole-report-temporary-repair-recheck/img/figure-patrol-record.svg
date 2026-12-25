@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="通報の受付、現地の測定、仮補修、再確認の欄を持つパトロール記録票の例。自作の例で実在の様式ではない">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例　実在の様式ではない</text>
+<text class="b" x="24" y="42" text-anchor="start">パトロール記録票（穴ぼこ対応）</text>
+<text class="s" x="376" y="42" text-anchor="end">番号（　　）</text>
+<rect class="k" x="16" y="52" width="368" height="86" rx="5"/>
+<text class="b" x="28" y="71" text-anchor="start">1　受付</text>
+<text class="s" x="28" y="92" text-anchor="start">日時・通報者の連絡先</text>
+<line x1="172" y1="95" x2="370" y2="95" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="112" text-anchor="start">路線・目印・車道歩道</text>
+<line x1="172" y1="115" x2="370" y2="115" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="132" text-anchor="start">緊急の判断と判断者</text>
+<line x1="172" y1="135" x2="370" y2="135" stroke="#999" stroke-width="0.8"/>
+<rect class="w" x="16" y="146" width="368" height="86" rx="5"/>
+<text class="b" x="28" y="165" text-anchor="start">2　現地</text>
+<text class="s" x="28" y="186" text-anchor="start">穴の長さ・幅・深さ</text>
+<line x1="172" y1="189" x2="370" y2="189" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="206" text-anchor="start">写真の番号</text>
+<line x1="172" y1="209" x2="370" y2="209" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="226" text-anchor="start">掘削の跡・占用物件</text>
+<line x1="172" y1="229" x2="370" y2="229" stroke="#999" stroke-width="0.8"/>
+<rect class="j" x="16" y="240" width="368" height="86" rx="5"/>
+<text class="b" x="28" y="259" text-anchor="start">3　仮補修</text>
+<text class="s" x="28" y="280" text-anchor="start">整形の寸法・使用量</text>
+<line x1="172" y1="283" x2="370" y2="283" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="300" text-anchor="start">省いた工程</text>
+<line x1="172" y1="303" x2="370" y2="303" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="320" text-anchor="start">通行の安全措置</text>
+<line x1="172" y1="323" x2="370" y2="323" stroke="#999" stroke-width="0.8"/>
+<rect class="r" x="16" y="334" width="368" height="86" rx="5"/>
+<text class="b" x="28" y="353" text-anchor="start">4　再確認と次の行動</text>
+<text class="s" x="28" y="374" text-anchor="start">予定日・実施日</text>
+<line x1="172" y1="377" x2="370" y2="377" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="394" text-anchor="start">段差・ひび割れ</text>
+<line x1="172" y1="397" x2="370" y2="397" stroke="#999" stroke-width="0.8"/>
+<text class="s" x="28" y="414" text-anchor="start">次の行動と担当</text>
+<line x1="172" y1="417" x2="370" y2="417" stroke="#999" stroke-width="0.8"/>
+</svg>

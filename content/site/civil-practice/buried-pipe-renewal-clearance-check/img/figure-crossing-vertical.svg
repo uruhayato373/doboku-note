@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="上を横切る管の下端と下の管の頂部の差を、鉛直の離隔0.40mとして読む自作の交差部の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.m{stroke:#555;stroke-width:1;fill:none}
+.e{stroke:#222;stroke-width:1.5;fill:none}
+.bd{stroke:#b22234;stroke-width:1.5;stroke-dasharray:5 3;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の寸法）　交差する所は上下で読む</text>
+<line class="e" x1="24" y1="80" x2="376" y2="80"/>
+<text class="s" x="376" y="72" text-anchor="end">路面</text>
+<circle class="k" cx="200" cy="185" r="20"/>
+<text class="s" x="228" y="182" text-anchor="start">上を横切る管</text>
+<text class="s" x="228" y="198" text-anchor="start">（断面）</text>
+<rect class="j" x="24" y="265" width="352" height="45" rx="0"/>
+<text class="b" x="200" y="292" text-anchor="middle">下の管（縦方向）</text>
+<line class="m" x1="160" y1="80" x2="160" y2="165"/><line class="m" x1="156" y1="80" x2="164" y2="80"/><line class="m" x1="156" y1="165" x2="164" y2="165"/>
+<text class="s" x="152" y="128" text-anchor="end">上の管の頂部</text>
+<text class="s" x="152" y="144" text-anchor="end">路面から0.56</text>
+<line class="m" x1="160" y1="205" x2="160" y2="265"/><line class="m" x1="156" y1="205" x2="164" y2="205"/><line class="m" x1="156" y1="265" x2="164" y2="265"/>
+<text class="s" x="152" y="232" text-anchor="end">鉛直の離隔</text>
+<text class="s" x="152" y="248" text-anchor="end">0.40</text>
+<line class="m" x1="350" y1="80" x2="350" y2="265"/><line class="m" x1="346" y1="80" x2="354" y2="80"/><line class="m" x1="346" y1="265" x2="354" y2="265"/>
+<text class="s" x="342" y="232" text-anchor="end">下の管の頂部</text>
+<text class="s" x="342" y="248" text-anchor="end">路面から1.22</text>
+<line class="m" x1="160" y1="165" x2="200" y2="165"/>
+<line class="m" x1="160" y1="205" x2="200" y2="205"/>
+<rect class="g" x="24" y="356" width="352" height="108" rx="6"/>
+<text class="s" x="36" y="378" text-anchor="start">上の管の下端 = 0.56 ＋ 外径0.26 = 0.82</text>
+<text x="36" y="398" text-anchor="start">鉛直の離隔 = 1.22 − 0.82 = 0.40 m</text>
+<text class="s" x="36" y="428" text-anchor="start">下の管の頂部が深いほど、</text>
+<text class="s" x="36" y="446" text-anchor="start">上の管の下端との離隔は大きくなる</text>
+<text class="s" x="24" y="488" text-anchor="start">寸法の単位は m。縦横の尺度は別</text>
+</svg>

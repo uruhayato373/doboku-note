@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="現地確認の流れ。設置の理由、開口と必要な区間の位置関係、延長、端部の向き、視認性、記録の順に確かめる">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">現地確認の順番</text>
+<rect class="k" x="40" y="38" width="320" height="52" rx="4"/>
+<text class="b" x="200" y="59" text-anchor="middle">1 設置の理由</text>
+<text x="200" y="80" text-anchor="middle">なぜこの柵が置かれたか</text>
+<line class="n" x1="200" y1="90" x2="200" y2="97"/>
+<polygon points="200,104 194,95 206,95" fill="#222"/>
+<rect class="k" x="40" y="104" width="320" height="52" rx="4"/>
+<text class="b" x="200" y="125" text-anchor="middle">2 位置の関係</text>
+<text x="200" y="146" text-anchor="middle">必要な区間・開口・柵の端</text>
+<line class="n" x1="200" y1="156" x2="200" y2="163"/>
+<polygon points="200,170 194,161 206,161" fill="#222"/>
+<rect class="k" x="40" y="170" width="320" height="52" rx="4"/>
+<text class="b" x="200" y="191" text-anchor="middle">3 延長</text>
+<text x="200" y="212" text-anchor="middle">区間の前後に何m残るか</text>
+<line class="n" x1="200" y1="222" x2="200" y2="229"/>
+<polygon points="200,236 194,227 206,227" fill="#222"/>
+<rect class="k" x="40" y="236" width="320" height="52" rx="4"/>
+<text class="b" x="200" y="257" text-anchor="middle">4 端部の向き</text>
+<text x="200" y="278" text-anchor="middle">進入側はどちらか</text>
+<line class="n" x1="200" y1="288" x2="200" y2="295"/>
+<polygon points="200,302 194,293 206,293" fill="#222"/>
+<rect class="k" x="40" y="302" width="320" height="52" rx="4"/>
+<text class="b" x="200" y="323" text-anchor="middle">5 視認性</text>
+<text x="200" y="344" text-anchor="middle">進入路から車道が見えるか</text>
+<line class="n" x1="200" y1="354" x2="200" y2="361"/>
+<polygon points="200,368 194,359 206,359" fill="#222"/>
+<rect class="j" x="40" y="368" width="320" height="52" rx="4"/>
+<text class="b" x="200" y="389" text-anchor="middle">6 記録</text>
+<text x="200" y="410" text-anchor="middle">台帳・写真・協議の日付</text>
+<text class="s" x="200" y="452" text-anchor="middle">延長や端部の処理が原則どおりにできないときは</text>
+<text class="s" x="200" y="474" text-anchor="middle">進入路の位置や端部の処理を協議する</text>
+</svg>

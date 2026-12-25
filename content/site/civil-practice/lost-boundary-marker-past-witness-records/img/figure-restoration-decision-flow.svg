@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="記録を集め、現地を確かめ、距離と座標で候補を出し、一致すれば立会いと確認へ、食い違えば原因調査へ進む流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の整理</text>
+<rect class="k" x="60" y="30" width="280" height="40" rx="5"/>
+<text class="b" x="200.0" y="47.0" text-anchor="middle">記録を集める</text>
+<text class="s" x="200.0" y="63.0" text-anchor="middle">確定図・地積測量図・台帳・写真</text>
+<line class="a" x1="200" y1="70" x2="200" y2="81"/><path d="M196 80L200 86L204 80Z" fill="#555"/>
+<rect class="k" x="60" y="86" width="280" height="40" rx="5"/>
+<text class="b" x="200.0" y="103.0" text-anchor="middle">現地を確かめる</text>
+<text class="s" x="200.0" y="119.0" text-anchor="middle">亡失した点と、残る境界標</text>
+<line class="a" x1="200" y1="126" x2="200" y2="137"/><path d="M196 136L200 142L204 136Z" fill="#555"/>
+<rect class="k" x="60" y="142" width="280" height="40" rx="5"/>
+<text class="b" x="200.0" y="159.0" text-anchor="middle">残る境界標どうしの距離を照合</text>
+<text class="s" x="200.0" y="175.0" text-anchor="middle">図面の寸法と比べる</text>
+<line class="a" x1="200" y1="182" x2="200" y2="193"/><path d="M196 192L200 198L204 192Z" fill="#555"/>
+<rect class="k" x="60" y="198" width="280" height="40" rx="5"/>
+<text class="b" x="200.0" y="215.0" text-anchor="middle">距離や座標で候補を出す</text>
+<text class="s" x="200.0" y="231.0" text-anchor="middle">3方向や別の記録でも確かめる</text>
+<line class="a" x1="200" y1="238" x2="200" y2="249"/><path d="M196 248L200 254L204 248Z" fill="#555"/>
+<rect class="w" x="60" y="254" width="280" height="40" rx="5"/>
+<text class="b" x="200.0" y="271.0" text-anchor="middle">記録と現地は合うか</text>
+<text class="s" x="200.0" y="287.0" text-anchor="middle">寸法・座標・地物</text>
+<line class="a" x1="110" y1="294" x2="110" y2="319"/><path d="M106 318L110 324L114 318Z" fill="#555"/>
+<line class="a" x1="290" y1="294" x2="290" y2="319"/><path d="M286 318L290 324L294 318Z" fill="#555"/>
+<text class="s" x="118" y="314" text-anchor="start">合う</text>
+<text class="s" x="298" y="314" text-anchor="start">合わない</text>
+<rect class="j" x="24" y="324" width="170" height="40" rx="5"/>
+<text class="b" x="109.0" y="341.0" text-anchor="middle">仮杭を置く</text>
+<text class="s" x="109.0" y="357.0" text-anchor="middle">隣の土地の所有者に説明</text>
+<line class="a" x1="109" y1="364" x2="109" y2="379"/><path d="M105 378L109 384L113 378Z" fill="#555"/>
+<rect class="j" x="24" y="384" width="170" height="40" rx="5"/>
+<text class="b" x="109.0" y="401.0" text-anchor="middle">立会い・確認</text>
+<text class="s" x="109.0" y="417.0" text-anchor="middle">団体の要領で</text>
+<line class="a" x1="109" y1="424" x2="109" y2="439"/><path d="M105 438L109 444L113 438Z" fill="#555"/>
+<rect class="j" x="24" y="444" width="170" height="40" rx="5"/>
+<text class="b" x="109.0" y="461.0" text-anchor="middle">境界標を設置</text>
+<text class="s" x="109.0" y="477.0" text-anchor="middle">経過と図面を保管</text>
+<rect class="r" x="206" y="324" width="170" height="40" rx="5"/>
+<text class="b" x="291.0" y="341.0" text-anchor="middle">仮杭を置かない</text>
+<text class="s" x="291.0" y="357.0" text-anchor="middle">原因を調べる</text>
+<line class="a" x1="291" y1="364" x2="291" y2="379"/><path d="M287 378L291 384L295 378Z" fill="#555"/>
+<rect class="r" x="206" y="384" width="170" height="40" rx="5"/>
+<text class="b" x="291.0" y="401.0" text-anchor="middle">管理者に報告</text>
+<text class="s" x="291.0" y="417.0" text-anchor="middle">協議の進め方を決める</text>
+<line class="a" x1="291" y1="424" x2="291" y2="439"/><path d="M287 438L291 444L295 438Z" fill="#555"/>
+<rect class="r" x="206" y="444" width="170" height="40" rx="5"/>
+<text class="b" x="291.0" y="461.0" text-anchor="middle">決まらなければ</text>
+<text class="s" x="291.0" y="477.0" text-anchor="middle">筆界特定などを案内</text>
+</svg>
