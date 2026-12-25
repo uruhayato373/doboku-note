@@ -234,3 +234,15 @@ test('[検証:] の照合先は origin/develop の package.json（未マージ�
   assert.ok(fb.names.has('only-on-feature'));
   assert.match(fb.notice, /origin\/develop/);
 });
+
+test('画面の点検の自動起票が付ける [検証:] は、実在し、週次の照合で使えるコマンドである', async () => {
+  const { UNFIT_VERIFY } = await import('../scripts/checks/check-backlog-schema.mjs');
+  const { readFileSync } = await import('node:fs');
+  const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+  const npmScripts = JSON.parse(read('package.json')).scripts;
+  for (const path of ['scripts/standards/standards-visual-review.mjs', 'scripts/reports/site-visual-review.mjs']) {
+    const name = /'--verify', '([^']+)'/u.exec(read(path))?.[1];
+    assert.ok(name && npmScripts[name], `${path}: ${name}`);
+    assert.ok(!UNFIT_VERIFY.has(name) && name.endsWith(':status'), `${path}: ${name}`);
+  }
+});
