@@ -21,6 +21,8 @@ export type LearningProduct = {
   title: string;
   href: string;
   deadline: string;
+  /** 添削・相談だけ: 月額（定期購入）か、1本ごとの単発か */
+  plan?: 'single' | 'monthly';
 };
 
 export type LearningQualification = {
@@ -100,6 +102,7 @@ export function buildLearningCatalog(): LearningQualification[] {
       scope = [...service.examScope];
       product = {
         ...base, channel: 'coconala', title: service.shortTitle ?? service.title,
+        plan: service.priceNote?.startsWith('月額') ? 'monthly' : 'single',
         href: coconalaAffiliateHref(service.serviceUrl),
         deadline: service.examScope.includes('concrete-chief-engineer')
           ? withTensakuDeadline('concrete-chief-engineer', 'exam', '') : '',
