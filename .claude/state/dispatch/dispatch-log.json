@@ -23373,6 +23373,20 @@
       "commit": "1290552ca08e",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1490",
+      "at": "2026-12-25",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 運営者の依頼で、残り96本（第11〜18組）をワークフローで続けて下書きする。第11・12組 P121〜P144 の24本・図48枚は完了（ブランチ feature/practice-g11-18・未push・published: false）。一覧は同ブランチの計画書。公開と本番反映は別に承認を得る",
+      "verification": null,
+      "commit": "491354be1a9a"
     }
   ]
 }
