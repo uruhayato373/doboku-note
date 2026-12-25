@@ -169,3 +169,15 @@ node scripts/build/render-note-figures.mjs content/note/{slug}/img
 4. note への反映は `note-update-body`（PNG はその場で SVG から作られる）
 
 PNG は Git に置かない（`.gitignore` の `content/note/**/img/figure-*.png`）。SVG の無い図（PNG 自体が正本）を足すときだけ `git add -f` する。原稿の画像参照が Git の checkout だけで解決できることは `tests/note-figure-sources.test.mjs` が止める。
+
+### SVG の無い図を描くスクリプト
+
+次の図は PNG 自体が正本（Git で追跡）で、直すときはスクリプトを直して作り直す（`node scripts/build/<名前>` が同じ場所の PNG を上書きする。文字の描画は実行する Mac のフォントで変わる）。
+
+| スクリプト | 図を載せる記事（`content/note/` 配下） | 画像（記事の `img/`） |
+|---|---|---|
+| `render-figure-2c-entry-cluster.mjs` | `1級・2級土木/2級土木/` の「2級土木 独学合格の学習設計」「2級と1級どちらから受けるか」「2級土木 受験資格と実務経験」「2級土木 二次検定の全体像」「第一次検定の独学突破」 | 記事順に `figure-1-reverse-schedule.png`・`figure-1-grade-compare.png`・`figure-1-eligibility-flow.png`・`figure-1-secondary-structure.png`・`figure-1-primary-steps.png` |
+| `render-figure-2c-essay-cluster.mjs` | `1級・2級土木/2級土木/` の「工事概要の書き方」「経験記述R6新形式」「経験記述テーマ選び」「経験記述を自分の現場に置換」 | 記事順に `figure-1-outline-consistency.png`・`figure-1-format-comparison.png`・`figure-1-theme-by-site.png`・`figure-1-adapt-steps.png` |
+| `render-figure-2c-essay-fail.mjs` | `1級・2級土木/2級土木/施工経験記述で落ちる答案` | `figure-1-four-failure-types.png` |
+| `render-figure-civil1-essay-cluster.mjs` | `1級・2級土木/1級土木/` の「1級経験記述で落ちる答案」「1級工事概要の書き方」「1級経験記述R6新形式と設問書き分け」「1級経験記述テーマ選び5管理」「1級経験記述を自分の現場に置換」 | 記事順に `figure-1-four-failure-types.png`・`figure-1-outline-consistency.png`・`figure-1-format-split.png`・`figure-1-theme5-by-site.png`・`figure-1-adapt-steps.png` |
+| `render-figure-soukan-analysis.mjs` | `技術士総監/総監択一式17年分分析` | `figure-distribution-40q.png`・`figure-trend-timeline.png` |
