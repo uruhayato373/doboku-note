@@ -1,0 +1,66 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="項目ごとに図面の値、計算書の値、差を並べる照合表の形を示した図。自作の例で、数値の記入例は入れていない">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.m{stroke:#555;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　照合表の形</text>
+<rect class="g" x="20" y="40" width="360" height="32" rx="4"/>
+<text class="b" x="28" y="61" text-anchor="start">項目</text>
+<text class="b" x="185" y="61" text-anchor="middle">図面の値</text>
+<text class="b" x="273" y="61" text-anchor="middle">計算書の値</text>
+<text class="b" x="348" y="61" text-anchor="middle">差</text>
+<rect x="20" y="72" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="97" text-anchor="start">断面の寸法</text>
+<text class="s" x="185" y="97" text-anchor="middle">―</text>
+<text class="s" x="273" y="97" text-anchor="middle">―</text>
+<text class="s" x="348" y="97" text-anchor="middle">―</text>
+<rect x="20" y="112" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="137" text-anchor="start">橋脚の高さ</text>
+<text class="s" x="185" y="137" text-anchor="middle">―</text>
+<text class="s" x="273" y="137" text-anchor="middle">―</text>
+<text class="s" x="348" y="137" text-anchor="middle">―</text>
+<rect x="20" y="152" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="177" text-anchor="start">上部構造の重量</text>
+<text class="s" x="185" y="177" text-anchor="middle">―</text>
+<text class="s" x="273" y="177" text-anchor="middle">―</text>
+<text class="s" x="348" y="177" text-anchor="middle">―</text>
+<rect x="20" y="192" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="217" text-anchor="start">支承の条件</text>
+<text class="s" x="185" y="217" text-anchor="middle">―</text>
+<text class="s" x="273" y="217" text-anchor="middle">―</text>
+<text class="s" x="348" y="217" text-anchor="middle">―</text>
+<rect x="20" y="232" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="257" text-anchor="start">材料の値</text>
+<text class="s" x="185" y="257" text-anchor="middle">―</text>
+<text class="s" x="273" y="257" text-anchor="middle">―</text>
+<text class="s" x="348" y="257" text-anchor="middle">―</text>
+<rect x="20" y="272" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="297" text-anchor="start">地盤種別</text>
+<text class="s" x="185" y="297" text-anchor="middle">―</text>
+<text class="s" x="273" y="297" text-anchor="middle">―</text>
+<text class="s" x="348" y="297" text-anchor="middle">―</text>
+<rect x="20" y="312" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="337" text-anchor="start">基礎の形式</text>
+<text class="s" x="185" y="337" text-anchor="middle">―</text>
+<text class="s" x="273" y="337" text-anchor="middle">―</text>
+<text class="s" x="348" y="337" text-anchor="middle">―</text>
+<rect x="20" y="352" width="360" height="40" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+<text class="" x="28" y="377" text-anchor="start">水平震度</text>
+<text class="s" x="185" y="377" text-anchor="middle">―</text>
+<text class="s" x="273" y="377" text-anchor="middle">―</text>
+<text class="s" x="348" y="377" text-anchor="middle">―</text>
+<line class="d" x1="142" y1="40" x2="142" y2="392"/>
+<line class="d" x1="229" y1="40" x2="229" y2="392"/>
+<line class="d" x1="317" y1="40" x2="317" y2="392"/>
+<text class="s" x="200" y="420" text-anchor="middle">差の欄に判定への影響を書き添える</text>
+<rect class="g" x="60" y="440" width="14" height="14" rx="4"/>
+<text class="s" x="80" y="452" text-anchor="start">見出し行（値は橋脚ごとに記入）</text>
+</svg>

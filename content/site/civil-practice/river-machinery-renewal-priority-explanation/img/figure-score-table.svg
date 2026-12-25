@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の機器5件のうち×は緊急保全、△2と△1の2件は仮の得点で比べ、△3と○は順位の外とする自作の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">架空の5件を分ける（仮の点）</text>
+<rect class="r" x="20" y="44" width="360" height="66" rx="5"/>
+<text class="b" x="34" y="70" text-anchor="start">ア　予備動力エンジン　×</text>
+<text class="s" x="34" y="96" text-anchor="start">順位の外で緊急保全</text>
+<text class="b" x="20" y="138" text-anchor="start">ウ　機側操作盤　△2</text>
+<rect class="k" x="20" y="148" width="270" height="28" rx="5"/>
+<text x="300" y="167" text-anchor="start">得点 6.0</text>
+<text class="b" x="20" y="212" text-anchor="start">エ　水密ゴム　△1</text>
+<rect class="k" x="20" y="222" width="162" height="28" rx="5"/>
+<text x="192" y="241" text-anchor="start">得点 3.6</text>
+<rect class="j" x="20" y="272" width="360" height="66" rx="5"/>
+<text class="b" x="34" y="298" text-anchor="start">オ　減速機　△3</text>
+<text class="s" x="34" y="324" text-anchor="start">経過観察。順位表の外で観察欄に記録</text>
+<rect class="j" x="20" y="360" width="360" height="66" rx="5"/>
+<text class="b" x="34" y="386" text-anchor="start">イ　ワイヤロープ（常用）　○</text>
+<text class="s" x="34" y="412" text-anchor="start">使用14年。継続使用し健全度を見極める</text>
+<text class="s" x="20" y="456" text-anchor="start">点は演習の仮定。健全度×致命度×設置条件。</text>
+<text class="s" x="20" y="476" text-anchor="start">赤は緊急保全、青の棒は順位の比較、緑は継続と観察。</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="新旧の下水道管を重ねた架空の平面図。区間A70mと区間B10mに分け、区間Bはガス管が上を横切る">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の架空の平面図（縮尺なし）　延長80m</text>
+<text class="b" x="20" y="52" text-anchor="start">新管（切替え先）</text>
+<line x1="40" y1="90" x2="360" y2="90" stroke="#2e6da4" stroke-width="10"/>
+<text class="b" x="20" y="150" text-anchor="start">既設管 内径0.60m（使うのをやめる）</text>
+<line x1="40" y1="180" x2="320" y2="180" stroke="#555" stroke-width="12"/>
+<line x1="320" y1="180" x2="360" y2="180" stroke="#b22234" stroke-width="12"/>
+<line class="l" x1="290" y1="97" x2="290" y2="172" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="s" x="298" y="128" text-anchor="start">1.2m</text>
+<line x1="340" y1="140" x2="340" y2="200" stroke="#d4a017" stroke-width="8"/>
+<text class="s" x="334" y="258" text-anchor="end">ガス管（上を横切る）</text>
+<line class="l" x1="40" y1="205" x2="320" y2="205" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="b" x="180" y="224" text-anchor="middle">区間A　70m</text>
+<line class="l" x1="320" y1="205" x2="360" y2="205" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="b" x="360" y="224" text-anchor="end">区間B　10m</text>
+<rect class="k" x="20" y="290" width="360" height="80" rx="5"/>
+<text class="b" x="32" y="314" text-anchor="start">区間A（灰の線）</text>
+<text x="32" y="336" text-anchor="start">撤去か中詰めかを比較する</text>
+<text class="s" x="32" y="358" text-anchor="start">他の管が近くに無い区間の例</text>
+<rect class="r" x="20" y="384" width="360" height="80" rx="5"/>
+<text class="b" x="32" y="408" text-anchor="start">区間B（赤の線）</text>
+<text x="32" y="430" text-anchor="start">撤去の可否をガス管理者と確かめる</text>
+<text class="s" x="32" y="452" text-anchor="start">他の管が近い区間の例</text>
+<text class="s" x="200" y="488" text-anchor="middle">黄の線はガス管、青の線は新管</text>
+</svg>

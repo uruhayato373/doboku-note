@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="開削した溝に雨水排水管を置いた断面。路面から管の外側の頂部までが土被りH、管の外径Dc、矢板中心の溝幅Bbを示す。自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.c{text-anchor:middle}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.p{fill:#fff;stroke:#2e6da4;stroke-width:2}
+.a{stroke:#555;stroke-width:1.2;fill:none}
+.h{stroke:#222;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none}
+.dash{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24" y="24" text-anchor="start">開削した溝と管の断面（模式・寸法は記号）</text>
+<rect class="g" x="40" y="70" width="320" height="16" rx="0"/>
+<text class="s" x="46" y="62" text-anchor="start">路面（高さは計画図で確かめる）</text>
+<rect class="w" x="100" y="86" width="200" height="304" rx="0"/>
+<line class="h" x1="100" y1="70" x2="100" y2="420"/>
+<line class="h" x1="300" y1="70" x2="300" y2="420"/>
+<circle class="p" cx="200" cy="300" r="70"/>
+<circle class="a" cx="200" cy="300" r="56" fill="none"/>
+<rect class="j" x="100" y="370" width="200" height="40" rx="0"/>
+<text class="" x="200" y="396" text-anchor="middle">基礎</text>
+<text class="b" x="200" y="305" text-anchor="middle">雨水排水管</text>
+<line class="dash" x1="200" y1="230" x2="340" y2="230"/>
+<line class="a" x1="330" y1="70" x2="330" y2="230"/><line class="a" x1="325" y1="70" x2="335" y2="70"/><line class="a" x1="325" y1="230" x2="335" y2="230"/>
+<text class="b" x="338" y="150" text-anchor="start">H</text>
+<text class="s" x="338" y="166" text-anchor="start">土被り</text>
+
+<line class="a" x1="130" y1="192" x2="270" y2="192"/><line class="a" x1="130" y1="187" x2="130" y2="197"/><line class="a" x1="270" y1="187" x2="270" y2="197"/>
+<text class="" x="200" y="184" text-anchor="middle">管外径 Dc</text>
+<line class="dash" x1="130" y1="192" x2="130" y2="300"/>
+<line class="dash" x1="270" y1="192" x2="270" y2="300"/>
+<line class="a" x1="100" y1="430" x2="300" y2="430"/><line class="a" x1="100" y1="425" x2="100" y2="435"/><line class="a" x1="300" y1="425" x2="300" y2="435"/>
+<text class="" x="200" y="450" text-anchor="middle">矢板中心の溝幅 Bb</text>
+<text class="s" x="24" y="470" text-anchor="start">土被り H は、路面から管の外側の頂部まで</text>
+<text class="s" x="24" y="486" text-anchor="start">黄は埋戻し土、緑は基礎、両側の太線は矢板</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="橋の管理者への照会から、耐震性が確保されれば添架、おそれや不明なら別の橋や独立水管橋を検討し、やむを得ず添架するなら応急対策を作る流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.c{text-anchor:middle}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.p{fill:#fff;stroke:#2e6da4;stroke-width:2}
+.a{stroke:#555;stroke-width:1.2;fill:none}
+.h{stroke:#222;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none}
+.dash{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24" y="24" text-anchor="start">添架の前の確認の順番</text>
+<rect class="k" x="60" y="40" width="280" height="44" rx="6"/>
+<text class="" x="200.0" y="66.0" text-anchor="middle">橋の管理者へ書面で照会</text>
+<line class="a" x1="200" y1="84" x2="200.0" y2="103.0"/><polygon points="200,108 203.8,101.0 196.2,101.0" fill="#555"/>
+<rect class="w" x="60" y="108" width="280" height="44" rx="6"/>
+<text class="" x="200.0" y="134.0" text-anchor="middle">耐震性が確保されているか</text>
+<line class="a" x1="130" y1="152" x2="102.6" y2="195.8"/><polygon points="100,200 107.0,196.1 100.5,192.0" fill="#555"/>
+<line class="a" x1="270" y1="152" x2="297.4" y2="195.8"/><polygon points="300,200 299.5,192.0 293.0,196.1" fill="#555"/>
+<text class="s" x="84" y="180" text-anchor="middle">確保</text>
+<text class="s" x="338" y="180" text-anchor="middle">おそれ・不明</text>
+<rect class="j" x="24" y="200" width="150" height="60" rx="6"/>
+<text class="" x="99.0" y="226.0" text-anchor="middle">添架を進める</text>
+<text class="" x="99.0" y="242.0" text-anchor="middle">回答の版を記録</text>
+<rect class="w" x="208" y="200" width="168" height="60" rx="6"/>
+<text class="" x="292.0" y="226.0" text-anchor="middle">別の橋への添架か</text>
+<text class="" x="292.0" y="242.0" text-anchor="middle">独立水管橋を検討</text>
+<line class="a" x1="292" y1="260" x2="292.0" y2="295.0"/><polygon points="292,300 295.8,293.0 288.2,293.0" fill="#555"/>
+<text class="s" x="304" y="284" text-anchor="start">難しい</text>
+<rect class="r" x="208" y="300" width="168" height="60" rx="6"/>
+<text class="" x="292.0" y="326.0" text-anchor="middle">やむを得ず添架</text>
+<text class="" x="292.0" y="342.0" text-anchor="middle">（事業者の判断）</text>
+<line class="a" x1="292" y1="360" x2="292.0" y2="387.0"/><polygon points="292,392 295.8,385.0 288.2,385.0" fill="#555"/>
+<rect class="r" x="208" y="392" width="168" height="56" rx="6"/>
+<text class="" x="292.0" y="416.0" text-anchor="middle">応急対策を作る</text>
+<text class="" x="292.0" y="432.0" text-anchor="middle">当面はこれで対応</text>
+<text class="s" x="24" y="470" text-anchor="start">緑は進める、黄は検討、赤はやむを得ない場合</text>
+<text class="s" x="24" y="488" text-anchor="start">出典は国土交通省の事務連絡（令和7年9月）</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="掘削端から外側の絶縁線までの距離dで仕上げ範囲が変わる図。dがnより大きくn+1.2m未満なら絶縁線まで、それ以外はnの線まで">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.c{text-anchor:middle}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.p{fill:#fff;stroke:#2e6da4;stroke-width:2}
+.a{stroke:#555;stroke-width:1.2;fill:none}
+.h{stroke:#222;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none}
+.dash{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24" y="24" text-anchor="start">仕上げ範囲と絶縁線（片側を示す模式）</text>
+<text class="b" x="24" y="56" text-anchor="start">絶縁線が n 以下（n の線まで）</text>
+<rect class="g" x="24" y="70" width="352" height="34" rx="0"/>
+<rect class="r" x="24" y="70" width="96" height="34" rx="0"/>
+<text class="" x="72" y="92" text-anchor="middle">掘削部分</text>
+<rect class="j" x="120" y="70" width="88" height="34" rx="0"/>
+<line class="h" x1="172" y1="64" x2="172" y2="124"/>
+<text class="s" x="172" y="138" text-anchor="middle">絶縁線</text>
+<line class="dash" x1="208" y1="66" x2="208" y2="108"/>
+<line class="dash" x1="312" y1="66" x2="312" y2="108"/>
+<text class="s" x="208" y="120" text-anchor="middle">n</text>
+<text class="s" x="312" y="120" text-anchor="middle">n+1.2m</text>
+<text class="b" x="24" y="176" text-anchor="start">絶縁線が n と n+1.2m の間（絶縁線まで）</text>
+<rect class="g" x="24" y="190" width="352" height="34" rx="0"/>
+<rect class="r" x="24" y="190" width="96" height="34" rx="0"/>
+<text class="" x="72" y="212" text-anchor="middle">掘削部分</text>
+<rect class="k" x="120" y="190" width="144" height="34" rx="0"/>
+<line class="h" x1="264" y1="184" x2="264" y2="244"/>
+<text class="s" x="264" y="258" text-anchor="middle">絶縁線</text>
+<line class="dash" x1="208" y1="186" x2="208" y2="228"/>
+<line class="dash" x1="312" y1="186" x2="312" y2="228"/>
+<text class="s" x="208" y="240" text-anchor="middle">n</text>
+<text class="s" x="312" y="240" text-anchor="middle">n+1.2m</text>
+<text class="b" x="24" y="296" text-anchor="start">絶縁線が n+1.2m 以上（n の線まで）</text>
+<rect class="g" x="24" y="310" width="352" height="34" rx="0"/>
+<rect class="r" x="24" y="310" width="96" height="34" rx="0"/>
+<text class="" x="72" y="332" text-anchor="middle">掘削部分</text>
+<rect class="j" x="120" y="310" width="88" height="34" rx="0"/>
+<line class="h" x1="348" y1="304" x2="348" y2="364"/>
+<text class="s" x="348" y="378" text-anchor="middle">絶縁線</text>
+<line class="dash" x1="208" y1="306" x2="208" y2="348"/>
+<line class="dash" x1="312" y1="306" x2="312" y2="348"/>
+<text class="s" x="208" y="360" text-anchor="middle">n</text>
+<text class="s" x="312" y="360" text-anchor="middle">n+1.2m</text>
+<rect class="r" x="24" y="394" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="404" text-anchor="start">掘削部分</text>
+<rect class="j" x="24" y="412" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="422" text-anchor="start">端から n まで仕上げる</text>
+<rect class="k" x="24" y="430" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="440" text-anchor="start">絶縁線まで仕上げる</text>
+<text class="s" x="24" y="460" text-anchor="start">d は掘削端から絶縁線まで</text>
+<text class="s" x="24" y="476" text-anchor="start">中心線に垂直な膨張目地は1.2mを1.8mに読み替える</text>
+<text class="s" x="24" y="492" text-anchor="start">n=k×路盤の厚さ（アスファルト系は k=1.0）</text>
+</svg>

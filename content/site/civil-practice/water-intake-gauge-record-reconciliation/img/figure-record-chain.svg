@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="水位計からデータロガー、伝送、換算、日報へと進む流れと、各段で生じる食い違いを示す自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">記録が日報になるまで（模式図）</text>
+<text class="s" x="20" y="48" text-anchor="start">青は値の流れ、黄は起こり得る食い違い。</text>
+<rect class="k" x="20" y="64" width="170" height="60" rx="5"/>
+<text class="b" x="105" y="99" text-anchor="middle">水位計</text>
+<rect class="w" x="220" y="64" width="160" height="60" rx="5"/>
+<text x="300" y="89" text-anchor="middle">読みのずれ</text>
+<text x="300" y="111" text-anchor="middle">零点の変化</text>
+<line class="l" x1="190" y1="94" x2="220" y2="94" stroke-dasharray="4 3"/>
+<line class="l" x1="105" y1="124" x2="105" y2="142"/><path d="M105 150 L100 140 L110 140 Z" fill="#555"/>
+<rect class="k" x="20" y="150" width="170" height="60" rx="5"/>
+<text class="b" x="105" y="185" text-anchor="middle">データロガー</text>
+<rect class="w" x="220" y="150" width="160" height="60" rx="5"/>
+<text x="300" y="175" text-anchor="middle">欠測</text>
+<text x="300" y="197" text-anchor="middle">時計のずれ</text>
+<line class="l" x1="190" y1="180" x2="220" y2="180" stroke-dasharray="4 3"/>
+<line class="l" x1="105" y1="210" x2="105" y2="228"/><path d="M105 236 L100 226 L110 226 Z" fill="#555"/>
+<rect class="k" x="20" y="236" width="170" height="60" rx="5"/>
+<text class="b" x="105" y="271" text-anchor="middle">通信で伝送</text>
+<rect class="w" x="220" y="236" width="160" height="60" rx="5"/>
+<text x="300" y="261" text-anchor="middle">欠測</text>
+<text x="300" y="283" text-anchor="middle">値の保持</text>
+<line class="l" x1="190" y1="266" x2="220" y2="266" stroke-dasharray="4 3"/>
+<line class="l" x1="105" y1="296" x2="105" y2="314"/><path d="M105 322 L100 312 L110 312 Z" fill="#555"/>
+<rect class="k" x="20" y="322" width="170" height="60" rx="5"/>
+<text class="b" x="105" y="357" text-anchor="middle">換算式で流量へ</text>
+<rect class="w" x="220" y="322" width="160" height="60" rx="5"/>
+<text x="300" y="347" text-anchor="middle">式の係数</text>
+<text x="300" y="369" text-anchor="middle">単位の誤り</text>
+<line class="l" x1="190" y1="352" x2="220" y2="352" stroke-dasharray="4 3"/>
+<line class="l" x1="105" y1="382" x2="105" y2="400"/><path d="M105 408 L100 398 L110 398 Z" fill="#555"/>
+<rect class="k" x="20" y="408" width="170" height="60" rx="5"/>
+<text class="b" x="105" y="443" text-anchor="middle">日報と報告</text>
+<rect class="w" x="220" y="408" width="160" height="60" rx="5"/>
+<text x="300" y="433" text-anchor="middle">仮の値の混入</text>
+<text x="300" y="455" text-anchor="middle">根拠の不明</text>
+<line class="l" x1="190" y1="438" x2="220" y2="438" stroke-dasharray="4 3"/>
+</svg>

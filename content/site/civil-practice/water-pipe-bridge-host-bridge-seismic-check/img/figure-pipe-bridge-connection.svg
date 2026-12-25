@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="道路橋の桁に支持金具で管を添架した図。支承、落橋を防ぐ仕組み、橋台の耐震性、橋台をまたぐ管の継手を確かめる位置に示す">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.c{text-anchor:middle}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.p{fill:#fff;stroke:#2e6da4;stroke-width:2}
+.a{stroke:#555;stroke-width:1.2;fill:none}
+.h{stroke:#222;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none}
+.dash{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24" y="24" text-anchor="start">道路橋に管を添架する形（模式）</text>
+<rect class="g" x="24" y="96" width="352" height="14" rx="0"/>
+<text class="s" x="200" y="88" text-anchor="middle">路面</text>
+<rect class="k" x="48" y="110" width="304" height="48" rx="0"/>
+<rect class="j" x="24" y="110" width="24" height="230" rx="0"/>
+<rect class="j" x="352" y="110" width="24" height="230" rx="0"/>
+<rect class="j" x="48" y="170" width="46" height="170" rx="0"/>
+<rect class="j" x="306" y="170" width="46" height="170" rx="0"/>
+<text class="" x="200" y="127" text-anchor="middle">橋桁（上部構造）</text>
+<text class="b" x="71" y="312" text-anchor="middle">橋台</text>
+<text class="b" x="329" y="312" text-anchor="middle">橋台</text>
+<rect class="p" x="4" y="136" width="392" height="16" rx="4"/>
+<rect x="12" y="132" width="10" height="24" fill="#555"/>
+<rect x="378" y="132" width="10" height="24" fill="#555"/>
+<rect x="115" y="132" width="6" height="24" fill="#555"/>
+<rect x="197" y="132" width="6" height="24" fill="#555"/>
+<rect x="279" y="132" width="6" height="24" fill="#555"/>
+<line class="a" x1="118" y1="156" x2="118" y2="180"/>
+<text class="s" x="118" y="194" text-anchor="middle">支持金具</text>
+<line class="a" x1="236" y1="152" x2="236" y2="202"/>
+<text class="" x="236" y="218" text-anchor="middle">添架した管</text>
+<rect class="w" x="52" y="158" width="24" height="12" rx="0"/>
+<rect class="w" x="324" y="158" width="24" height="12" rx="0"/>
+<circle class="r" cx="88" cy="164" r="10"/><text class="b" x="88" y="168" text-anchor="middle">1</text>
+<circle class="r" cx="336" cy="122" r="10"/><text class="b" x="336" y="126" text-anchor="middle">2</text>
+<circle class="r" cx="71" cy="274" r="10"/><text class="b" x="71" y="278" text-anchor="middle">3</text>
+<circle class="r" cx="14" cy="176" r="10"/><text class="b" x="14" y="180" text-anchor="middle">4</text>
+<text class="" x="24" y="368" text-anchor="start">1 支承（黄）が壊れた後の対策</text>
+<text class="" x="24" y="388" text-anchor="start">2 桁の落下・横ずれを防ぐ仕組み</text>
+<text class="" x="24" y="408" text-anchor="start">3 橋台の耐震性（管理者の照査）</text>
+<text class="" x="24" y="428" text-anchor="start">4 橋台をまたぐ管の継手と変位</text>
+<text class="s" x="24" y="468" text-anchor="start">青は桁と管、緑は橋台、黄は支承、濃い灰は継手と支持金具</text>
+<text class="s" x="24" y="486" text-anchor="start">薄い灰は路面、赤丸の番号は確かめる位置</text>
+</svg>

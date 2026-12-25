@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="杭配置の平面図。隅の杭から橋軸方向と直角方向の端までの距離を2本の寸法線で示す自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.e{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.m{stroke:#222;stroke-width:1.2;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　杭配置の平面（模式）</text>
+<rect class="g" x="60" y="60" width="280" height="300" rx="0"/>
+<circle class="k" cx="110" cy="120" r="24"/>
+<circle class="k" cx="110" cy="210" r="24"/>
+<circle class="k" cx="110" cy="300" r="24"/>
+<circle class="k" cx="200" cy="120" r="24"/>
+<circle class="k" cx="200" cy="210" r="24"/>
+<circle class="k" cx="200" cy="300" r="24"/>
+<circle class="j" cx="290" cy="120" r="24"/>
+<circle class="k" cx="290" cy="210" r="24"/>
+<circle class="k" cx="290" cy="300" r="24"/>
+<line class="e" x1="290" y1="120" x2="340" y2="120"/>
+<line class="e" x1="290" y1="115" x2="290" y2="125"/>
+<line class="e" x1="340" y1="115" x2="340" y2="125"/>
+<line class="n" x1="290" y1="60" x2="290" y2="120"/>
+<line class="n" x1="285" y1="60" x2="295" y2="60"/>
+<line class="n" x1="285" y1="120" x2="295" y2="120"/>
+<text class="b" x="348" y="124" text-anchor="start">e1</text>
+<text class="b" x="298" y="82" text-anchor="start">e2</text>
+<line class="m" x1="60" y1="378" x2="150" y2="378"/>
+<polygon points="150,373 162,378 150,383" fill="#222"/>
+<text class="s" x="170" y="383" text-anchor="start">橋軸方向（e1）</text>
+<line class="m" x1="34" y1="300" x2="34" y2="210"/>
+<polygon points="29,212 34,198 39,212" fill="#222"/>
+<text class="s" x="20" y="188" text-anchor="start">直角</text>
+<rect class="j" x="30" y="410" width="14" height="14" rx="4"/>
+<text class="s" x="52" y="422" text-anchor="start">緑：確かめる隅の杭</text>
+<rect class="k" x="220" y="410" width="14" height="14" rx="4"/>
+<text class="s" x="242" y="422" text-anchor="start">青：ほかの杭</text>
+<line class="e" x1="30" y1="445" x2="58" y2="445"/>
+<text class="s" x="66" y="449" text-anchor="start">赤：橋軸方向の距離 e1</text>
+<line class="n" x1="30" y1="468" x2="58" y2="468"/>
+<text class="s" x="66" y="472" text-anchor="start">青線：直角方向の距離 e2</text>
+</svg>

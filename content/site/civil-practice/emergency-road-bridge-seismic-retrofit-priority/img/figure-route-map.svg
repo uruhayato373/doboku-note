@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の路線図。重要防災路線と他の緊急輸送道路にB1からB6の橋と資材置場S1・S2を配置">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ext{stroke:#555;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.pt{fill:#2e6da4}
+.line{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">架空の路線図（距離と橋は自作の例）</text>
+<path d="M50 150 L350 150" stroke="#222" stroke-width="7" fill="none"/>
+<path d="M200 150 C200 62 340 62 340 150" stroke="#2e6da4" stroke-width="3" fill="none" stroke-dasharray="7 4"/>
+<path d="M50 150 L50 330 L350 330" stroke="#555" stroke-width="3" fill="none"/>
+<rect class="k" x="14" y="108" width="60" height="28" rx="5"/>
+<text class="" x="44" y="127" text-anchor="middle">拠点A</text>
+<rect class="k" x="326" y="160" width="60" height="28" rx="5"/>
+<text class="" x="356" y="179" text-anchor="middle">拠点B</text>
+<circle cx="120" cy="150" r="11" class="r"/>
+<text class="b" x="120" y="132" text-anchor="middle">B2</text>
+<circle cx="66" cy="150" r="11" class="w"/>
+<text class="b" x="68" y="177" text-anchor="middle">B4</text>
+<circle cx="225" cy="150" r="11" class="r"/>
+<text class="b" x="228" y="175" text-anchor="middle">B1</text>
+<circle cx="305" cy="150" r="11" class="r"/>
+<text class="b" x="305" y="175" text-anchor="middle">B6</text>
+<circle cx="130" cy="330" r="11" class="r"/>
+<text class="b" x="130" y="315" text-anchor="middle">B3</text>
+<circle cx="260" cy="330" r="11" class="w"/>
+<text class="b" x="260" y="315" text-anchor="middle">B5</text>
+<rect class="g" x="243" y="210" width="44" height="24" rx="4"/>
+<text class="b" x="265" y="227" text-anchor="middle">S1</text>
+<line class="line" x1="265" y1="210" x2="265" y2="153"/>
+<text class="s" x="248" y="252" text-anchor="start">S1→B1→B2 12km</text>
+<rect class="g" x="68" y="210" width="44" height="24" rx="4"/>
+<text class="b" x="90" y="227" text-anchor="middle">S2</text>
+<line class="line" x1="90" y1="210" x2="90" y2="153"/>
+<text class="s" x="68" y="252" text-anchor="start">S2→B2 18km</text>
+<text class="s" x="62" y="280" text-anchor="start">縮尺なし。S2→B2の途中に要対策の橋は無い</text>
+<line class="line" x1="24" y1="366" x2="60" y2="366"/>
+<path d="M24 366 L60 366" stroke="#222" stroke-width="7"/>
+<text class="s" x="68" y="371" text-anchor="start">重要防災路線</text>
+<path d="M24 390 L60 390" stroke="#2e6da4" stroke-width="3" stroke-dasharray="7 4"/>
+<text class="s" x="68" y="395" text-anchor="start">迂回路（他の緊急輸送道路）</text>
+<path d="M24 414 L60 414" stroke="#555" stroke-width="3"/>
+<text class="s" x="68" y="419" text-anchor="start">そのほかの緊急輸送道路</text>
+<circle cx="42" cy="438" r="9" class="r"/>
+<text class="s" x="68" y="443" text-anchor="start">落橋等防止性能が無い橋</text>
+<circle cx="42" cy="462" r="9" class="w"/>
+<text class="s" x="68" y="467" text-anchor="start">性能は有り、機能回復は未確保</text>
+<text class="s" x="20" y="492" text-anchor="start">S1・S2は資材置場。縦の線は路線へ出る道</text>
+
+</svg>
