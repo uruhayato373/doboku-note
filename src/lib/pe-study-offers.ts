@@ -4,6 +4,7 @@
  * マガジンと年度のセットは同じ記事を収録するので、商品 id の単位（study-selection.ts）では重なりが見えない。
  * parts は収録記事の note キー。推奨は 1 案、比較は 1 案まで。値段はここに持たず、販売先で確かめてもらう。
  */
+import { examYearLabel } from '@/lib/exam-year.mjs';
 import type { Offer } from '@/lib/study-selection';
 
 type ProductRow = { id: string; includes?: readonly string[]; members?: readonly string[] };
@@ -104,7 +105,7 @@ export function choosePeOffers(offers: readonly Offer[], wanted: readonly string
 }
 
 /** 年度の表示。r08 → 令和8年度 */
-export const peYearLabel = (year: string | null) => (year ? `令和${Number(year.slice(1))}年度` : '年度を確認');
+export const peYearLabel = (year: string | null) => (year ? examYearLabel(year) : '年度を確認');
 
 /** 記事の短い名前。例: 令和8年度 II-1 / 令和9年度予想 必須I ①インフラマネジメントへの戦略的転換 */
 export function peArticleLabel(a: PeArticle): string {
