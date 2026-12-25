@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T21:37:43.701Z",
+  "updated_at": "2026-12-25T01:00:27.833Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -12441,6 +12441,27 @@
           "complete": false,
           "deltaPct": 56.6,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-25T01:00:25.742Z",
+          "specHash": "7f2141a296eb",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 15.2,
+            "volume": 72
+          },
+          "post": {
+            "startDate": "2026-12-05",
+            "endDate": "2026-12-21",
+            "value": 23.5,
+            "volume": 16
+          },
+          "complete": false,
+          "deltaPct": 54.6,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -12536,7 +12557,32 @@
       ],
       "started_at": "2026-12-07",
       "next_check_date": "2027-01-11",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-07",
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-25T01:00:25.745Z",
+          "specHash": "46f843905752",
+          "metric": "bing.ctr",
+          "pre": {
+            "startDate": "2026-11-09",
+            "endDate": "2026-12-06",
+            "value": 0.0099,
+            "volume": 2319,
+            "weeks": 3
+          },
+          "post": {
+            "startDate": "2026-12-14",
+            "endDate": "2026-12-21",
+            "value": null,
+            "volume": 0,
+            "weeks": 0
+          },
+          "complete": false,
+          "deltaPct": null,
+          "verdictHint": "in-progress"
+        }
+      ]
     },
     {
       "id": "EXP-073",
@@ -12589,6 +12635,29 @@
           "date": "2026-12-17T12:00:00.000Z",
           "action": "note",
           "summary": "construction-inspection-types は題名と説明を変えず、書き出しだけを既済部分検査の定義から始める形に直した（2026-12-17・Issue 1939）。1/12 の判定では、このページの事後窓の途中から書き出しの変更が重なることを併せて読む。"
+        }
+      ],
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-25T01:00:26.433Z",
+          "specHash": "a6f05c9ec756",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-12-07",
+            "value": 9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-21",
+            "value": 0,
+            "volume": 0
+          },
+          "complete": false,
+          "deltaPct": -100,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -12664,6 +12733,29 @@
           "action": "start",
           "summary": "DN-1404・DN-1323 の処置として記録。本番反映は次の deploy。"
         }
+      ],
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-25T01:00:27.208Z",
+          "specHash": "d5fb17f15541",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-12-07",
+            "value": 8,
+            "volume": 8
+          },
+          "post": {
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-21",
+            "value": 2,
+            "volume": 2
+          },
+          "complete": false,
+          "deltaPct": 0,
+          "verdictHint": "in-progress"
+        }
       ]
     },
     {
@@ -12709,6 +12801,29 @@
           "date": "2026-12-10T10:00:00.000Z",
           "action": "start",
           "summary": "GSC の資格トップの比較から記録。PR #1916（develop 向け）。本番反映は次の deploy で、判定日はその 28 日後＋遅れ 7 日を見込んで 2027-01-21。"
+        }
+      ],
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2026-12-25T01:00:27.832Z",
+          "specHash": "87945618a3c2",
+          "metric": "gsc.impressions",
+          "pre": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 27,
+            "volume": 27
+          },
+          "post": {
+            "startDate": "2026-12-17",
+            "endDate": "2026-12-21",
+            "value": 4,
+            "volume": 4
+          },
+          "complete": false,
+          "deltaPct": -17,
+          "verdictHint": "in-progress"
         }
       ]
     },

@@ -3,20 +3,20 @@
   "measured": true,
   "status": "collecting",
   "source": {
-    "startDate": "2026-11-20",
-    "endDate": "2026-12-17",
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-24",
     "pagePath": "/tools/kakomon-quiz"
   },
   "metrics": {
-    "quizUsers": 1,
-    "quizCompletions": 1,
-    "reviewUsers": 1,
+    "quizUsers": 2,
+    "quizCompletions": 0,
+    "reviewUsers": 0,
     "premiumViewUsers": 1,
     "premiumIntentUsers": 0,
     "premiumIntentRate": 0,
     "emailInterestUsers": 0,
     "lineInterestUsers": 0,
-    "noteCtaUsers": 0
+    "noteCtaUsers": 1
   },
   "gates": {
     "quizUsers100": false,
