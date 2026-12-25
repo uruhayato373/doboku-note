@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="代替施設の建設費から処分利益と減耗分を引くと建設費の補償額になり、土地代などは別に扱う構成図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="200" y="24" text-anchor="middle">代替施設を建設する場合の建設費の補償</text>
+<rect class="k" x="40" y="44" width="320" height="64" rx="6"/>
+<text class="b" x="200" y="72" text-anchor="middle">代替施設の建設費（復成価格）</text>
+<text class="s" x="200" y="94" text-anchor="middle">同等の施設を建てる費用</text>
+<text class="b" x="200" y="136" text-anchor="middle">−（引く）</text>
+<rect class="w" x="40" y="150" width="320" height="56" rx="6"/>
+<text class="b" x="200" y="174" text-anchor="middle">処分利益</text>
+<text class="s" x="200" y="194" text-anchor="middle">古い施設を処分して得る分</text>
+<text class="b" x="200" y="232" text-anchor="middle">−（引く）</text>
+<rect class="w" x="40" y="246" width="320" height="56" rx="6"/>
+<text class="b" x="200" y="270" text-anchor="middle">財産価値の減耗分</text>
+<text class="s" x="200" y="290" text-anchor="middle">廃止の時までに減った価値</text>
+<text class="b" x="200" y="328" text-anchor="middle">＝</text>
+<rect class="j" x="40" y="342" width="320" height="48" rx="6"/>
+<text class="b" x="200" y="372" text-anchor="middle">建設費の補償額</text>
+<rect class="g" x="40" y="412" width="320" height="48" rx="6"/>
+<text x="200" y="433" text-anchor="middle">土地代・建設雑費などは別に扱う</text>
+<text class="s" x="200" y="451" text-anchor="middle">建設費の式には入れない</text>
+<text class="s" x="200" y="486" text-anchor="middle">青は起点、黄は引く項目、緑は結果、灰は別扱い</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="背面の傾斜地と上段の荷重、前後の水位差と浮力、前面の埋戻し土の受働土圧を記号で示した擁壁の模式断面。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.wall{fill:#d9d9d9;stroke:#555;stroke-width:1.5}
+.soil{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.ok{stroke:#3a7d44;stroke-width:2;fill:none}
+.ng{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 4}
+.wt{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.bl{stroke:#2e6da4;stroke-width:2;fill:none}
+.tg{fill:#3a7d44}.tr{fill:#b22234}.tb{fill:#2e6da4}
+</style></defs>
+<text x="16" y="24" class="b" text-anchor="start">背面・水・前面の土で確かめる所（模式図）</text>
+<polygon class="soil" points="190,180 250,180 384,90 384,360 190,360"/>
+<polygon class="wall" points="150,180 190,180 190,360 130,360"/>
+<rect class="g" x="194" y="142" width="54" height="38"/>
+<text x="221" y="159" class="" text-anchor="middle">上段の</text>
+<text x="221" y="174" class="" text-anchor="middle">荷重</text>
+<polygon class="wt" points="16,250 142.2,250 134.4,320 16,320"/>
+<polygon class="soil" points="16,320 134.4,320 130,360 16,360"/>
+<text x="24" y="270" class="tb" text-anchor="start">水位（前面）</text>
+<line class="bl" x1="190" y1="230" x2="300" y2="230"/>
+<text x="198" y="223" class="tb" text-anchor="start">水位（背面）</text>
+<line class="bl" x1="145" y1="392" x2="145" y2="366"/>
+<polygon points="145,362 140,372 150,372" fill="#2e6da4"/>
+<line class="bl" x1="160" y1="392" x2="160" y2="366"/>
+<polygon points="160,362 155,372 165,372" fill="#2e6da4"/>
+<line class="bl" x1="175" y1="392" x2="175" y2="366"/>
+<polygon points="175,362 170,372 180,372" fill="#2e6da4"/>
+<line class="ng" x1="40" y1="342" x2="120" y2="342"/>
+<polygon points="128,342 116,336 116,348" fill="#b22234"/>
+<circle cx="330" cy="108" r="11" fill="#fff" stroke="#222"/>
+<text x="330" y="113" class="b" text-anchor="middle">背</text>
+<circle cx="221" cy="126" r="11" fill="#fff" stroke="#222"/>
+<text x="221" y="131" class="b" text-anchor="middle">背</text>
+<circle cx="118" cy="232" r="11" fill="#fff" stroke="#222"/>
+<text x="118" y="237" class="b" text-anchor="middle">水</text>
+<circle cx="195" cy="390" r="11" fill="#fff" stroke="#222"/>
+<text x="195" y="395" class="b" text-anchor="middle">水</text>
+<circle cx="28" cy="334" r="11" fill="#fff" stroke="#222"/>
+<text x="28" y="339" class="b" text-anchor="middle">前</text>
+<text x="16" y="420" class="" text-anchor="start">背　天端より先の地形が水平か傾斜か</text>
+<text x="16" y="440" class="" text-anchor="start">背　上段の擁壁や盛土の荷重</text>
+<text x="16" y="460" class="tb" text-anchor="start">水　水位差（残留水圧）と浮力</text>
+<text x="16" y="480" class="tr" text-anchor="start">前　前面の土の抵抗を数えるか（破線）</text>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="床止めの上下流の縦断模式図。流れは左から右。上流側護床工、本体、水叩き、下流側護床工AとBを区分し、長さの根拠を示す。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .water { stroke: #2e6da4; stroke-width: 1.5; fill: none; stroke-dasharray: 5 3; }
+      .dim { stroke: #222; stroke-width: 1.2; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="8,0 0,3.5 8,7" fill="#222"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="10" width="380" height="280" rx="8"/>
+  <text class="b" x="20" y="34">縦断の模式図（流れは左から右）</text>
+  <path class="dim" d="M290,30H350" marker-end="url(#a)"/>
+  <polygon class="sf" points="20,134 110,134 110,200 380,200 380,230 20,230"/>
+  <rect class="brand" x="40" y="120" width="70" height="14"/>
+  <polygon class="warn" points="110,120 130,120 150,200 110,200"/>
+  <rect class="warn" x="150" y="186" width="40" height="14"/>
+  <rect class="brand" x="190" y="186" width="80" height="14"/>
+  <rect class="brand" x="270" y="186" width="100" height="14"/>
+  <path class="water" d="M22,86H106L132,94Q160,106 170,150Q186,166 210,154Q240,136 270,146H378"/>
+  <text class="m" x="22" y="78">計画高水位</text>
+  <text class="b c" x="75" y="114">上流側</text>
+  <text class="b c" x="124" y="60">本体（床止め）</text>
+  <text class="b c" x="170" y="182">水叩き</text>
+  <text class="b c" x="230" y="182">下流A</text>
+  <text class="b c" x="320" y="182">下流B</text>
+  <path class="dim" d="M41,212H109" marker-start="url(#s)" marker-end="url(#a)"/>
+  <path class="dim" d="M191,212H269" marker-start="url(#s)" marker-end="url(#a)"/>
+  <path class="dim" d="M271,212H369" marker-start="url(#s)" marker-end="url(#a)"/>
+  <text class="c" x="75" y="250">長さ（1）</text>
+  <text class="c" x="230" y="250">長さ（2）</text>
+  <text class="c" x="320" y="250">長さ（3）</text>
+  <text class="m c" x="200" y="278">起点は図面と計算書でそろえる</text>
+  <rect class="brand" x="10" y="304" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="22" y="326">（1）上流側の護床工</text>
+  <text class="t12" x="22" y="346">計画高水位時の上流の水深程度以上</text>
+  <rect class="brand" x="10" y="368" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="22" y="390">（2）下流側A（跳水で乱れる区間）</text>
+  <text class="t12" x="22" y="410">射流の区間と跳水区間から計算する</text>
+  <rect class="brand" x="10" y="432" width="380" height="56" rx="8"/>
+  <text class="t12 b" x="22" y="454">（3）下流側B（整流とすり付けの区間）</text>
+  <text class="t12" x="22" y="474">下流側の計画高水位時の水深の3〜5倍程度</text>
+</svg>

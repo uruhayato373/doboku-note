@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="盛土の一部取りやめ、材料の変更、道路位置の移動の3つで、計算し直す対象を分けた自作の一覧">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#222;stroke-width:1.5;fill:none}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 3}
+.a{stroke:#222;stroke-width:2;fill:none}
+</style></defs>
+<text x="20" y="22" text-anchor="start" class="s">自作の整理（変更の連絡を受けたとき）</text>
+<rect class="w" x="20" y="40" width="360" height="40" rx="5"/>
+<text x="32" y="57" text-anchor="start" class="b">盛土の一部を取りやめる</text>
+<text x="32" y="73" text-anchor="start" class="s">重さが減る</text>
+<line class="a" x1="200" y1="82" x2="200" y2="96"/>
+<polygon fill="#222" points="200,96 195,87 205,87"/>
+<rect class="k" x="20" y="98" width="360" height="50" rx="5"/>
+<text x="32" y="118" text-anchor="start" class="b">安定計算をやり直す</text>
+<text x="32" y="137" text-anchor="start" class="s">抵抗する側の重さを使うため</text>
+<rect class="w" x="20" y="175" width="360" height="40" rx="5"/>
+<text x="32" y="192" text-anchor="start" class="b">盛土の材料を替える</text>
+<text x="32" y="208" text-anchor="start" class="s">重さや強さが変わる</text>
+<line class="a" x1="200" y1="217" x2="200" y2="231"/>
+<polygon fill="#222" points="200,231 195,222 205,222"/>
+<rect class="k" x="20" y="233" width="360" height="50" rx="5"/>
+<text x="32" y="253" text-anchor="start" class="b">安定計算の条件を確かめ直す</text>
+<text x="32" y="272" text-anchor="start" class="s">単位重量・強さ・排水が前提</text>
+<rect class="w" x="20" y="310" width="360" height="40" rx="5"/>
+<text x="32" y="327" text-anchor="start" class="b">道路の位置を移す</text>
+<text x="32" y="343" text-anchor="start" class="s">必要な幅が変わる</text>
+<line class="a" x1="200" y1="352" x2="200" y2="366"/>
+<polygon fill="#222" points="200,366 195,357 205,357"/>
+<rect class="k" x="20" y="368" width="360" height="50" rx="5"/>
+<text x="32" y="388" text-anchor="start" class="b">設置幅と数量、安定を算定し直す</text>
+<text x="32" y="407" text-anchor="start" class="s">狭くなれば数量も減る</text>
+<rect class="w" x="20" y="452" width="14" height="14" rx="2"/>
+<text x="40" y="464" text-anchor="start" class="s">変更の内容</text>
+<rect class="k" x="180" y="452" width="14" height="14" rx="2"/>
+<text x="200" y="464" text-anchor="start" class="s">計算し直す対象</text>
+<text x="20" y="490" text-anchor="start" class="s">指示や承諾の手続きを経て施工に入る</text>
+
+</svg>

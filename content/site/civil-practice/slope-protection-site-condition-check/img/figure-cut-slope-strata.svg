@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="切土の横断図で、石灰岩を想定した法面の中ほどに泥岩が露出し、開放型の枠が泥岩を覆う位置を示す自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　切土の横断図（模式図）</text>
+<path d="M24 350 L90 350 L330 70 L376 70 L376 380 L24 380 Z" class="g"/>
+<path d="M162.0 266.0 L258.0 154.0 L376 174.0 L376 286.0 Z" class="w"/>
+<path d="M78 340 L318 60" stroke="#2e6da4" stroke-width="6" fill="none" stroke-dasharray="14 5"/>
+<text class="b" x="318" y="250" text-anchor="middle">泥岩（露出）</text>
+<text class="s" x="318" y="268" text-anchor="middle">想定と違う</text>
+<text x="318" y="330" text-anchor="middle">石灰岩（想定）</text>
+<text class="s" x="345" y="105" text-anchor="middle">石灰岩</text>
+<text class="b" x="40" y="150" text-anchor="start">開放型の枠</text>
+<text class="s" x="40" y="168" text-anchor="start">栗石などを中詰</text>
+<path d="M110 176 L200.0 186.0" stroke="#555" stroke-width="1" fill="none"/>
+<text class="s" x="40" y="370" text-anchor="start">法尻側</text>
+<rect class="w" x="24" y="404" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="415" text-anchor="start">黄は想定と違う泥岩の範囲</text>
+<rect class="g" x="24" y="426" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="437" text-anchor="start">灰は想定した石灰岩</text>
+<line x1="24" y1="455" x2="38" y2="455" stroke="#2e6da4" stroke-width="5"/>
+<text class="s" x="44" y="459" text-anchor="start">青の破線は当初設計の開放型の保護工</text>
+<text class="s" x="24" y="486" text-anchor="start">範囲は法面の斜面長で測って残す</text>
+
+</svg>

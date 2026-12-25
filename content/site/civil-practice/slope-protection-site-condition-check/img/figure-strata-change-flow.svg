@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="地層が想定と違えば施工を止めて調査し、当初の型で性能を確保できれば施工、できなければ書面で変更する流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の整理　想定と違う地層が見えたら</text>
+<rect class="k" x="32" y="30" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="49" text-anchor="middle">整形後の地層を確かめる</text>
+<text class="s" x="160" y="67" text-anchor="middle">断面ごとに範囲を測る</text>
+<path d="M160 74 L160 93" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M155 85 L160 94 L165 85" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="w" x="32" y="94" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="113" text-anchor="middle">想定と一致するか</text>
+<text class="s" x="160" y="131" text-anchor="middle">地質・形状・保護の型</text>
+<path d="M288 116 L344 116" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M344 116 L344 175" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M339 167 L344 176 L349 167" stroke="#555" stroke-width="1.5" fill="none"/>
+<text class="s" x="316" y="108" text-anchor="middle">一致</text>
+<path d="M160 138 L160 175" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M155 167 L160 176 L165 167" stroke="#555" stroke-width="1.5" fill="none"/>
+<text class="s" x="168" y="160" text-anchor="start">違う</text>
+<rect class="r" x="32" y="176" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="195" text-anchor="middle">当初の型の施工を止める</text>
+<text class="s" x="160" y="213" text-anchor="middle">受注者は通知し確認を請求</text>
+<path d="M160 220 L160 239" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M155 231 L160 240 L165 231" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="k" x="32" y="240" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="259" text-anchor="middle">立会いで調査する</text>
+<text class="s" x="160" y="277" text-anchor="middle">範囲・風化・湧水を記録</text>
+<path d="M160 284 L160 303" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M155 295 L160 304 L165 295" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="k" x="32" y="304" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="323" text-anchor="middle">型と性能を検討する</text>
+<text class="s" x="160" y="341" text-anchor="middle">設計担当・専門の者と確かめる</text>
+<path d="M160 348 L160 367" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M155 359 L160 368 L165 359" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="w" x="32" y="368" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="387" text-anchor="middle">当初の型で性能を確保できるか</text>
+<text class="s" x="160" y="405" text-anchor="middle">確認した結果を記録</text>
+<path d="M288 390 L344 390 L344 231" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M339 239 L344 230 L349 239" stroke="#555" stroke-width="1.5" fill="none"/>
+<text class="s" x="316" y="382" text-anchor="middle">できる</text>
+<rect class="j" x="300" y="176" width="88" height="54" rx="5"/>
+<text class="b" x="344" y="200" text-anchor="middle">当初の型</text>
+<text class="s" x="344" y="218" text-anchor="middle">記録して施工</text>
+<path d="M160 412 L160 431" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M155 423 L160 432 L165 423" stroke="#555" stroke-width="1.5" fill="none"/>
+<text class="s" x="168" y="426" text-anchor="start">できない</text>
+<rect class="k" x="32" y="432" width="256" height="44" rx="5"/>
+<text class="b" x="160" y="451" text-anchor="middle">書面で指示し変更する</text>
+<text class="s" x="160" y="469" text-anchor="middle">変更図と数量を残す</text>
+<text class="s" x="24" y="495" text-anchor="start">赤は止める、黄は判断、青は確認と変更、緑は進む</text>
+</svg>

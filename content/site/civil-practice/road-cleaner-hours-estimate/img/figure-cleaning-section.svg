@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="工事区域の2つの出入口と、一般道に沿った清掃区間の延長を示す平面図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="24" text-anchor="start">自作の例　平面の模式図（縮尺なし・上が北）</text>
+<rect class="g" x="24" y="150" width="352" height="60" rx="0"/>
+<text class="s" x="135" y="185" text-anchor="middle">一般道（東西方向）</text>
+<rect class="k" x="40" y="300" width="320" height="100" rx="6"/>
+<text class="b" x="200" y="356" text-anchor="middle">工事区域（道路の南側）</text>
+<rect class="w" x="88" y="210" width="56" height="90" rx="0"/>
+<text class="s" x="116" y="260" text-anchor="middle">出入口1</text>
+<rect class="w" x="272" y="210" width="56" height="90" rx="0"/>
+<text class="s" x="300" y="260" text-anchor="middle">出入口2</text>
+<path d="M40 216H230" stroke="#3a7d44" stroke-width="6" fill="none"/>
+<path d="M272 216H336" stroke="#3a7d44" stroke-width="6" fill="none"/>
+<text class="b" x="135" y="136" text-anchor="middle">清掃区間1　延長270 m</text>
+<text class="b" x="314" y="136" text-anchor="middle">区間2　90 m</text>
+<path class="a" d="M40 144V210M230 144V210M272 144V210M336 144V210" stroke-dasharray="4 4"/>
+<rect class="g" x="24" y="424" width="352" height="70" rx="6"/>
+<text class="s" x="38" y="444" text-anchor="start">緑の線：清掃する区間（合計360 m）</text>
+<text class="s" x="38" y="462" text-anchor="start">黄：出入口　青：工事区域　灰：一般道</text>
+<text class="s" x="38" y="480" text-anchor="start">区間の端は車両の出る方向と水の流れで決める</text>
+</svg>

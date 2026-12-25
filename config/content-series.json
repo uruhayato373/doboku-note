@@ -7996,7 +7996,22 @@
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 15,
-              "note": "第9章 A-55 に関連。教材案「清水と濁水の系統図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r02/2020-r02-0394-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0458-0.htm"
+              "note": "第9章 A-55 に関連。教材案「清水と濁水の系統図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r02/2020-r02-0394-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0458-0.htm",
+              "paths": [
+                "content/site/civil-practice/tunnel-turbid-water-capacity-selection/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "掘削延長と濁水量、規格の能力と入替え時期（架空の例）",
+                  "figKey": "civil-practice/tunnel-turbid-water-capacity-selection/img/figure-flow-by-length"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "清水と濁水の系統図",
+                  "figKey": "civil-practice/tunnel-turbid-water-capacity-selection/img/figure-clear-turbid-system"
+                }
+              ]
             },
             {
               "id": "P170",
@@ -8006,7 +8021,22 @@
                 "content/site/civil-practice/bridge-periodic-inspection/article.mdx"
               ],
               "wave": 15,
-              "note": "第3章 A-56 に関連。教材案「点検年度と橋ごとの履歴」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0361-0.htm"
+              "note": "第3章 A-56 に関連。教材案「点検年度と橋ごとの履歴」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0361-0.htm",
+              "paths": [
+                "content/site/civil-practice/farm-road-bridge-inspection-plan/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "台帳の仕分けから点検計画・個別施設計画へ進み台帳へ戻す流れ",
+                  "figKey": "civil-practice/farm-road-bridge-inspection-plan/img/figure-ledger-to-plan-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "点検年度と次回年度の一覧の例（演習と別の橋）",
+                  "figKey": "civil-practice/farm-road-bridge-inspection-plan/img/figure-history-list-example"
+                }
+              ]
             },
             {
               "id": "P171",
@@ -8016,7 +8046,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-60 に関連。教材案「勤務割と実績の対照表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0473-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0428-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0573-0.htm"
+              "note": "第6章 A-60 に関連。教材案「勤務割と実績の対照表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0473-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0428-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0573-0.htm",
+              "paths": [
+                "content/site/civil-practice/security-guard-estimate-vs-actual-deployment/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "設計の条件・日報・差の理由・手続きの順",
+                  "figKey": "civil-practice/security-guard-estimate-vs-actual-deployment/img/figure-check-order"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "2交替と1人の長時間拘束の時間帯比較",
+                  "figKey": "civil-practice/security-guard-estimate-vs-actual-deployment/img/figure-shift-timeline"
+                }
+              ]
             },
             {
               "id": "P172",
@@ -8026,7 +8071,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-60 に関連。教材案「清掃区間と作業時間」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0372-1.htm"
+              "note": "第6章 A-60 に関連。教材案「清掃区間と作業時間」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0372-1.htm",
+              "paths": [
+                "content/site/civil-practice/road-cleaner-hours-estimate/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "出入口と清掃区間の平面図",
+                  "figKey": "civil-practice/road-cleaner-hours-estimate/img/figure-cleaning-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "区間から人日までの組み立て",
+                  "figKey": "civil-practice/road-cleaner-hours-estimate/img/figure-hours-build-up"
+                }
+              ]
             },
             {
               "id": "P173",
@@ -8036,7 +8096,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-60 に関連。教材案「運搬経路と積算内訳」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0052-1.htm"
+              "note": "第6章 A-60 に関連。教材案「運搬経路と積算内訳」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0052-1.htm",
+              "paths": [
+                "content/site/civil-practice/pc-girder-transport-cost-inclusion-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "工場から架設までと費用の入る場所",
+                  "figKey": "civil-practice/pc-girder-transport-cost-inclusion-check/img/figure-girder-route"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "単価の受渡し条件から別計上を決める流れ",
+                  "figKey": "civil-practice/pc-girder-transport-cost-inclusion-check/img/figure-price-condition"
+                }
+              ]
             },
             {
               "id": "P174",
@@ -8046,17 +8121,47 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-60 に関連。教材案「数量と費目の照合表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0287-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0417-1.htm"
+              "note": "第6章 A-60 に関連。教材案「数量と費目の照合表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0287-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0417-1.htm",
+              "paths": [
+                "content/site/civil-practice/revetment-bridge-repair-estimate-input-review/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "個当たり単価を面積当たりに直す単位の向き",
+                  "figKey": "civil-practice/revetment-bridge-repair-estimate-input-review/img/figure-unit-conversion"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "対象額から共通仮設費・現場管理費へ進む流れと確かめる点",
+                  "figKey": "civil-practice/revetment-bridge-repair-estimate-input-review/img/figure-indirect-cost-base"
+                }
+              ]
             },
             {
               "id": "P175",
-              "title": "下水道の更生材料を施工条件から選ぶには",
+              "title": "下水道の更生材料を施工条件と材料単価で選ぶには",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
               ],
               "wave": 15,
-              "note": "第7章 A-36 に関連。教材案「施工条件と材料単価の比較」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0338-0.htm"
+              "note": "第7章 A-36 に関連。教材案「施工条件と材料単価の比較」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r01/2019-r01-0338-0.htm",
+              "paths": [
+                "content/site/civil-practice/sewer-lining-material-selection/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "施工条件と材料単価で工法を選ぶ順番",
+                  "figKey": "civil-practice/sewer-lining-material-selection/img/figure-selection-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "見積りで決められる範囲（国の直轄の運用）",
+                  "figKey": "civil-practice/sewer-lining-material-selection/img/figure-quote-threshold"
+                }
+              ]
             },
             {
               "id": "P176",
@@ -8066,7 +8171,22 @@
                 "content/site/civil-practice/land-acquisition-compensation/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-23 に関連。教材案「管路の使用年数と補償の内訳」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0331-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0341-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0343-0.htm"
+              "note": "第6章 A-23 に関連。教材案「管路の使用年数と補償の内訳」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0331-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0341-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0343-0.htm",
+              "paths": [
+                "content/site/civil-practice/utility-pipe-relocation-depreciation-deduction/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "建設費から処分利益と減耗分を引く構成",
+                  "figKey": "civil-practice/utility-pipe-relocation-depreciation-deduction/img/figure-compensation-structure"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "減耗分を控除するかを順に確かめる流れ",
+                  "figKey": "civil-practice/utility-pipe-relocation-depreciation-deduction/img/figure-exception-check"
+                }
+              ]
             },
             {
               "id": "P177",
@@ -8076,7 +8196,22 @@
                 "content/site/civil-practice/budget-and-funding-sources/article.mdx"
               ],
               "wave": 15,
-              "note": "第2章 A-05 に関連。教材案「交付決定と実績報告の対照表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0281-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0433-0.htm"
+              "note": "第2章 A-05 に関連。教材案「交付決定と実績報告の対照表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r04/2022-r04-0281-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0433-0.htm",
+              "paths": [
+                "content/site/civil-practice/subsidy-eligible-cost-split-bridge-inspection/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "交付決定・仕様書・成果品の対照",
+                  "figKey": "civil-practice/subsidy-eligible-cost-split-bridge-inspection/img/figure-scope-match-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "占用者の負担分を控除して交付対象事業費を出す分解（架空の金額）",
+                  "figKey": "civil-practice/subsidy-eligible-cost-split-bridge-inspection/img/figure-deduction-breakdown"
+                }
+              ]
             },
             {
               "id": "P178",
@@ -8086,7 +8221,22 @@
                 "content/site/civil-practice/land-acquisition-compensation/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-23 に関連。教材案「用地図と調書の対応」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0317-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0454-0.htm"
+              "note": "第6章 A-23 に関連。教材案「用地図と調書の対応」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0317-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0454-0.htm",
+              "paths": [
+                "content/site/civil-practice/road-land-cost-drawing-to-record-trace/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "用地実測図から用地費までの資料の順",
+                  "figKey": "civil-practice/road-land-cost-drawing-to-record-trace/img/figure-document-chain"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "崖地を含む画地で格差率を掛ける範囲",
+                  "figKey": "civil-practice/road-land-cost-drawing-to-record-trace/img/figure-cliff-rate-target"
+                }
+              ]
             },
             {
               "id": "P179",
@@ -8096,7 +8246,22 @@
                 "content/site/civil-practice/river-crossing-structure-review/article.mdx"
               ],
               "wave": 15,
-              "note": "第4章 A-15 に関連。教材案「引継ぎの役割分担図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0531-0.htm"
+              "note": "第4章 A-15 に関連。教材案「引継ぎの役割分担図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h27/2015-h27-0531-0.htm",
+              "paths": [
+                "content/site/civil-practice/river-ancillary-works-handover/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "費用の分け方（従前機能の限度と機能向上分、架空の例）",
+                  "figKey": "civil-practice/river-ancillary-works-handover/img/figure-cost-split"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "附帯工事の引継ぎの役割分担図",
+                  "figKey": "civil-practice/river-ancillary-works-handover/img/figure-handover-roles"
+                }
+              ]
             },
             {
               "id": "P180",
@@ -8106,7 +8271,22 @@
                 "content/site/civil-practice/board-of-audit-inspection/article.mdx"
               ],
               "wave": 15,
-              "note": "第6章 A-31 に関連。教材案「数量・契約額・補助対象額の連動表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第6章 A-31 に関連。教材案「数量・契約額・補助対象額の連動表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/audit-quantity-correction-to-subsidy-settlement/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "受注者との契約・国の補助金・市の予算の分離",
+                  "figKey": "civil-practice/audit-quantity-correction-to-subsidy-settlement/img/figure-three-ledgers"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "数量の差から国費の差までの連動順",
+                  "figKey": "civil-practice/audit-quantity-correction-to-subsidy-settlement/img/figure-quantity-to-subsidy-chain"
+                }
+              ]
             }
           ]
         },
@@ -8115,13 +8295,28 @@
           "items": [
             {
               "id": "P181",
-              "title": "擁壁の安定計算で、現地断面のどこを読み違えるのか",
+              "title": "擁壁の安定計算で現地断面のどこを読み違えるのか",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 16,
-              "note": "第9章 A-55 に関連。教材案「斜面断面と荷重の矢印」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0298-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0353-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0353-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0311-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0295-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0313-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0354-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0444-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0297-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0439-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0420-0.htm"
+              "note": "第9章 A-55 に関連。教材案「斜面断面と荷重の矢印」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0298-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0353-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0353-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0311-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0295-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0313-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0354-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0444-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0297-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0439-0.htm 、 https://report.jbaudit.go.jp/org/h28/2016-h28-0420-0.htm",
+              "paths": [
+                "content/site/civil-practice/retaining-wall-stability-section-reading-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "待受式擁壁の斜面の高さと距離の正誤を示す断面",
+                  "figKey": "civil-practice/retaining-wall-stability-section-reading-check/img/figure-slope-height-distance"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "背面の地形と荷重、水位と浮力、前面の土を示す模式断面",
+                  "figKey": "civil-practice/retaining-wall-stability-section-reading-check/img/figure-back-water-front"
+                }
+              ]
             },
             {
               "id": "P182",
@@ -8131,7 +8326,22 @@
                 "content/site/civil-practice/sabo-landslide-steep-slope-facilities/article.mdx"
               ],
               "wave": 16,
-              "note": "第10章 A-64 に関連。教材案「斜面と防護網の位置図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0313-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0282-0.htm"
+              "note": "第10章 A-64 に関連。教材案「斜面と防護網の位置図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0313-0.htm 、 https://report.jbaudit.go.jp/org/r05/2023-r05-0282-0.htm",
+              "paths": [
+                "content/site/civil-practice/rockfall-net-source-position-reading/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "斜面の正面図で、浮石を開口より上、網が覆う範囲、網の幅の外の3か所に分けた自作の例",
+                  "figKey": "civil-practice/rockfall-net-source-position-reading/img/figure-rockfall-net-source-positions"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "浮石の位置、網の型、能力、除去の手当て、設計図書への反映の順に確かめ、抜けは設計者に戻す流れ図",
+                  "figKey": "civil-practice/rockfall-net-source-position-reading/img/figure-rockfall-net-check-order"
+                }
+              ]
             },
             {
               "id": "P183",
@@ -8141,7 +8351,22 @@
                 "content/site/civil-practice/sediment-disaster-erosion-control/article.mdx"
               ],
               "wave": 16,
-              "note": "第10章 A-39 に関連。教材案「区域境界と斜面の位置図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0418-0.htm"
+              "note": "第10章 A-39 に関連。教材案「区域境界と斜面の位置図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0418-0.htm",
+              "paths": [
+                "content/site/civil-practice/road-area-outside-hazard-inventory/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "道路区域の境界より上の斜面に浮石と渓流があり、尾根までを判読範囲とする自作の断面図",
+                  "figKey": "civil-practice/road-area-outside-hazard-inventory/img/figure-road-boundary-slope"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "区域の線を引き、斜面を尾根まで読み、三つに分けて理由を残し、管理者を書いて調整へ渡す流れ図",
+                  "figKey": "civil-practice/road-area-outside-hazard-inventory/img/figure-outside-hazard-flow"
+                }
+              ]
             },
             {
               "id": "P184",
@@ -8151,7 +8376,22 @@
                 "content/site/civil-practice/road-fixtures-precast/article.mdx"
               ],
               "wave": 16,
-              "note": "第3章 A-12 に関連。教材案「支柱と擁壁の取り合い断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0309-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0064-0.htm"
+              "note": "第3章 A-12 に関連。教材案「支柱と擁壁の取り合い断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r03/2021-r03-0309-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0064-0.htm",
+              "paths": [
+                "content/site/civil-practice/guardrail-load-retaining-wall-joint-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "支柱と擁壁の位置3通りで照査が変わる模式断面",
+                  "figKey": "civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-post-wall-positions"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "架空の40m区間の照査の確認表",
+                  "figKey": "civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-segment-check-table"
+                }
+              ]
             },
             {
               "id": "P185",
@@ -8161,7 +8401,22 @@
                 "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
               ],
               "wave": 16,
-              "note": "第8章 A-70 に関連。教材案「切土の横断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h29/2017-h29-0299-0.htm"
+              "note": "第8章 A-70 に関連。教材案「切土の横断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h29/2017-h29-0299-0.htm",
+              "paths": [
+                "content/site/civil-practice/slope-protection-site-condition-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "切土の横断図で、石灰岩を想定した法面の中ほどに泥岩が露出し、開放型の枠が泥岩を覆う位置を示す自作の例",
+                  "figKey": "civil-practice/slope-protection-site-condition-check/img/figure-cut-slope-strata"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "整形後の地層が想定と違う場合に、当初の型での施工を止め、通知・調査・型の検討・書面の指示へ進む流れ図",
+                  "figKey": "civil-practice/slope-protection-site-condition-check/img/figure-strata-change-flow"
+                }
+              ]
             },
             {
               "id": "P186",
@@ -8171,7 +8426,22 @@
                 "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
               ],
               "wave": 16,
-              "note": "第8章 A-70 に関連。教材案「地形と盛土範囲の比較図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0323-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0447-0.htm"
+              "note": "第8章 A-70 に関連。教材案「地形と盛土範囲の比較図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0323-0.htm 、 https://report.jbaudit.go.jp/org/h27/2015-h27-0447-0.htm",
+              "paths": [
+                "content/site/civil-practice/counterweight-vs-lightweight-fill-choice/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "地すべり末端の押え盛土と斜面拡幅の軽量盛土の働き",
+                  "figKey": "civil-practice/counterweight-vs-lightweight-fill-choice/img/figure-two-methods"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "変更の種類ごとに計算し直す対象",
+                  "figKey": "civil-practice/counterweight-vs-lightweight-fill-choice/img/figure-recalculation"
+                }
+              ]
             },
             {
               "id": "P187",
@@ -8181,7 +8451,22 @@
                 "content/site/civil-practice/revetment-type-embedment/article.mdx"
               ],
               "wave": 16,
-              "note": "第4章 A-65 に関連。教材案「上下流の縦断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0238-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0286-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0191-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0231-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0360-1.htm"
+              "note": "第4章 A-65 に関連。教材案「上下流の縦断図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0238-0.htm 、 https://report.jbaudit.go.jp/org/r04/2022-r04-0286-0.htm 、 https://report.jbaudit.go.jp/org/r02/2020-r02-0191-0.htm 、 https://report.jbaudit.go.jp/org/r01/2019-r01-0231-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0360-1.htm",
+              "paths": [
+                "content/site/civil-practice/bed-protection-design-range-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "堰の上下流の縦断と護床工の区分・長さの根拠",
+                  "figKey": "civil-practice/bed-protection-design-range-check/img/figure-1"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "吸い出しの経路と中詰め・マットの対策",
+                  "figKey": "civil-practice/bed-protection-design-range-check/img/figure-2"
+                }
+              ]
             },
             {
               "id": "P188",
@@ -8191,17 +8476,47 @@
                 "content/site/civil-practice/revetment-type-embedment/article.mdx"
               ],
               "wave": 16,
-              "note": "第4章 A-65 に関連。教材案「護岸平面と端部断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0356-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0442-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0300-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0442-0.htm"
+              "note": "第4章 A-65 に関連。教材案「護岸平面と端部断面」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は60分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r05/2023-r05-0356-0.htm 、 https://report.jbaudit.go.jp/org/h30/2018-h30-0442-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0300-0.htm 、 https://report.jbaudit.go.jp/org/h29/2017-h29-0442-0.htm",
+              "paths": [
+                "content/site/civil-practice/revetment-end-connection-range-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "床止め周りの平面と護岸の必要範囲",
+                  "figKey": "civil-practice/revetment-end-connection-range-check/img/figure-1"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "天端を隣に合わせると根入れが失われる側面模式図",
+                  "figKey": "civil-practice/revetment-end-connection-range-check/img/figure-2"
+                }
+              ]
             },
             {
               "id": "P189",
-              "title": "洪水吐の設計で確認する水の通り道",
+              "title": "ため池の洪水吐を流れの順に確かめる",
               "plan": "new",
               "links": [
                 "content/site/civil-practice/river-facility-inspection-operation/article.mdx"
               ],
               "wave": 16,
-              "note": "第4章 A-16 に関連。教材案「流下方向と断面の対照図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0240-0.htm"
+              "note": "第4章 A-16 に関連。教材案「流下方向と断面の対照図」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0240-0.htm",
+              "paths": [
+                "content/site/civil-practice/spillway-wall-backfill-height-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "流れの順の区間と確認欄",
+                  "figKey": "civil-practice/spillway-wall-backfill-height-check/img/figure-1"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "U型断面の左右の盛土高と土の力",
+                  "figKey": "civil-practice/spillway-wall-backfill-height-check/img/figure-2"
+                }
+              ]
             },
             {
               "id": "P190",
@@ -8211,7 +8526,22 @@
                 "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
               ],
               "wave": 16,
-              "note": "第8章 A-66 に関連。教材案「水路の横断図と出来形記録」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0242-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0323-0.htm"
+              "note": "第8章 A-66 に関連。教材案「水路の横断図と出来形記録」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/r06/2024-r06-0242-0.htm 、 https://report.jbaudit.go.jp/org/r03/2021-r03-0323-0.htm",
+              "paths": [
+                "content/site/civil-practice/waterway-bottom-slab-lap-length-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "L型部材の間の底版の突出鉄筋と底版鉄筋の重なり",
+                  "figKey": "civil-practice/waterway-bottom-slab-lap-length-check/img/figure-bottom-slab"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "打設前に照合する図面・部材・現物・記録",
+                  "figKey": "civil-practice/waterway-bottom-slab-lap-length-check/img/figure-before-pouring"
+                }
+              ]
             },
             {
               "id": "P191",
@@ -8221,7 +8551,22 @@
                 "content/site/civil-practice/cost-estimation-practice/article.mdx"
               ],
               "wave": 16,
-              "note": "第6章 A-60 に関連。教材案「鋼矢板断面と比較表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h30/2018-h30-0482-0.htm"
+              "note": "第6章 A-60 に関連。教材案「鋼矢板断面と比較表」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h30/2018-h30-0482-0.htm",
+              "paths": [
+                "content/site/civil-practice/sheet-pile-comparison-hat-type-omission/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "板幅400・600・900mmの鋼矢板の模式図と必要枚数",
+                  "figKey": "civil-practice/sheet-pile-comparison-hat-type-omission/img/figure-sheet-width"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "延長で順位が入れ替わる架空の工費比較",
+                  "figKey": "civil-practice/sheet-pile-comparison-hat-type-omission/img/figure-cost-by-length"
+                }
+              ]
             },
             {
               "id": "P192",
@@ -8231,7 +8576,22 @@
                 "content/site/civil-practice/flood-control-facilities/article.mdx"
               ],
               "wave": 16,
-              "note": "第4章 A-17 に関連。教材案「河川縦断と未整備箇所」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0666-0.htm"
+              "note": "第4章 A-17 に関連。教材案「河川縦断と未整備箇所」。調査候補は会計検査院の原文・当時の適用基準・発注機関の現行要領。報告の事実・指摘区分と現在の取扱いを分ける。初回確認の目安は40分。会計検査院の原文候補 https://report.jbaudit.go.jp/org/h28/2016-h28-0666-0.htm",
+              "paths": [
+                "content/site/civil-practice/levee-continuity-bridge-profile-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "縦断図に計画堤防高・計画高水位・現況堤防高・橋を重ねた模式図",
+                  "figKey": "civil-practice/levee-continuity-bridge-profile-check/img/figure-profile"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "低い所が残る理由ごとの協議の相手",
+                  "figKey": "civil-practice/levee-continuity-bridge-profile-check/img/figure-partners"
+                }
+              ]
             }
           ]
         },

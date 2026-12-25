@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="橋X・Y・Zの最後の点検年度から5年後の次回年度を並べた一覧の例。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例（架空の橋）　単位は年度</text>
+<rect class="g" x="20" y="40" width="100" height="34" rx="6"/>
+<text class="b" x="70" y="62" text-anchor="middle">橋</text>
+<rect class="g" x="120" y="40" width="90" height="34" rx="6"/>
+<text class="b" x="165" y="62" text-anchor="middle">最後の点検</text>
+<rect class="g" x="210" y="40" width="80" height="34" rx="6"/>
+<text class="b" x="250" y="62" text-anchor="middle">5年後</text>
+<rect class="g" x="290" y="40" width="90" height="34" rx="6"/>
+<text class="b" x="335" y="62" text-anchor="middle">扱い</text>
+<rect class="g" x="20" y="82" width="100" height="48" rx="6"/>
+<text class="" x="70" y="111" text-anchor="middle">橋X</text>
+<rect class="g" x="120" y="82" width="90" height="48" rx="6"/>
+<text class="" x="165" y="111" text-anchor="middle">2025</text>
+<rect class="g" x="210" y="82" width="80" height="48" rx="6"/>
+<text class="" x="250" y="111" text-anchor="middle">2030</text>
+<rect class="j" x="290" y="82" width="90" height="48" rx="6"/>
+<text class="s" x="335" y="111" text-anchor="middle">予定に入れる</text>
+<rect class="g" x="20" y="138" width="100" height="48" rx="6"/>
+<text class="" x="70" y="167" text-anchor="middle">橋Y</text>
+<rect class="g" x="120" y="138" width="90" height="48" rx="6"/>
+<text class="" x="165" y="167" text-anchor="middle">2020</text>
+<rect class="g" x="210" y="138" width="80" height="48" rx="6"/>
+<text class="" x="250" y="167" text-anchor="middle">2025</text>
+<rect class="r" x="290" y="138" width="90" height="48" rx="6"/>
+<text class="s" x="335" y="167" text-anchor="middle">超過を確認</text>
+<rect class="g" x="20" y="194" width="100" height="48" rx="6"/>
+<text class="" x="70" y="223" text-anchor="middle">橋Z</text>
+<rect class="g" x="120" y="194" width="90" height="48" rx="6"/>
+<text class="" x="165" y="223" text-anchor="middle">記録なし</text>
+<rect class="g" x="210" y="194" width="80" height="48" rx="6"/>
+<text class="" x="250" y="223" text-anchor="middle">—</text>
+<rect class="w" x="290" y="194" width="90" height="48" rx="6"/>
+<text class="s" x="335" y="223" text-anchor="middle">早めに点検</text>
+<text class="s" x="20" y="276" text-anchor="start">基準の年度は令和9年度（2027年度）とする</text>
+<rect class="g" x="20" y="296" width="360" height="88" rx="6"/>
+<text class="b" x="200" y="322" text-anchor="middle">一覧に足す列</text>
+<text class="s" x="200" y="346" text-anchor="middle">判定区分／重要な施設か／橋長</text>
+<text class="s" x="200" y="366" text-anchor="middle">措置の有無／次回の点検の根拠</text>
+<text class="s" x="20" y="416" text-anchor="start">緑：予定に入れる　赤：5年を超えている</text>
+<text class="s" x="20" y="436" text-anchor="start">黄：点検の記録が無い</text>
+<text class="s" x="20" y="468" text-anchor="start">次回の年度は、状態や重要度で短くする場合もある</text>
+</svg>

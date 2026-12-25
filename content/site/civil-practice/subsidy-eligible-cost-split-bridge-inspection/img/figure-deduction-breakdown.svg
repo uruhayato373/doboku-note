@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="橋の工事費8,000万円から占用者が負担する200万円を除き、交付対象事業費を7,800万円にする図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例（架空の金額）</text>
+<rect class="g" x="40" y="44" width="320" height="64" rx="6"/>
+<text class="b" x="200" y="71" text-anchor="middle">橋の工事費</text>
+<text class="" x="200" y="93" text-anchor="middle">8,000万円</text>
+<path class="a" d="M200 108V126M115 141V126H285V141"/><path d="M110 141L115 148L120 141Z" fill="#555"/><path d="M280 141L285 148L290 141Z" fill="#555"/>
+<rect class="w" x="40" y="148" width="150" height="80" rx="6"/>
+<text class="b" x="115" y="176" text-anchor="middle">占用者の負担</text>
+<text class="" x="115" y="200" text-anchor="middle">200万円</text>
+<text class="s" x="115" y="218" text-anchor="middle">控除する</text>
+<rect class="j" x="210" y="148" width="150" height="80" rx="6"/>
+<text class="b" x="285" y="176" text-anchor="middle">道路側の工事</text>
+<text class="" x="285" y="200" text-anchor="middle">7,800万円</text>
+<text class="s" x="285" y="218" text-anchor="middle">交付対象</text>
+<path class="a" d="M285 228V264"/><path d="M280 261L285 268L290 261Z" fill="#555"/>
+<rect class="j" x="40" y="268" width="320" height="64" rx="6"/>
+<text class="b" x="200" y="295" text-anchor="middle">交付対象事業費</text>
+<text class="" x="200" y="317" text-anchor="middle">7,800万円</text>
+<text class="s" x="20" y="368" text-anchor="start">黄：占用の許可を受けた者が負担する分</text>
+<text class="s" x="20" y="388" text-anchor="start">緑：交付対象の計算に残す分</text>
+<rect class="g" x="20" y="404" width="360" height="76" rx="6"/>
+<text class="b" x="200" y="431" text-anchor="middle">交付金の額は</text>
+<text class="s" x="200" y="455" text-anchor="middle">7,800万円に、交付の割合を掛けて求める</text>
+<text class="s" x="200" y="473" text-anchor="middle">割合は要綱や交付決定で確かめる</text>
+</svg>

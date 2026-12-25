@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="道路区域の境界より上の斜面に浮石と渓流があり、尾根までを判読範囲とする自作の断面図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　道路の横断図（左が谷側、右が山側）</text>
+<path d="M24 330 L150 330 L190 300 L376 90 L376 380 L24 380 Z" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<rect class="k" x="48" y="314" width="100" height="16" rx="0"/>
+<text class="b" x="98" y="350" text-anchor="middle">道路</text>
+<line x1="200" y1="120" x2="200" y2="376" stroke="#b22234" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="b" x="200" y="398" text-anchor="middle">道路区域の境界</text>
+<circle class="w" cx="262" cy="207" r="11"/>
+<text x="248" y="200" text-anchor="end">浮石</text>
+<path d="M330 120 L322 150 L342 140 Z" class="w"/>
+<text x="312" y="140" text-anchor="end">渓流の土砂</text>
+<circle cx="376" cy="90" r="4" fill="#222"/>
+<text class="b" x="372" y="78" text-anchor="end">尾根</text>
+<path d="M200 52 L376 52" stroke="#2e6da4" stroke-width="1.5" fill="none"/>
+<path d="M208 47 L200 52 L208 57 M368 47 L376 52 L368 57" stroke="#2e6da4" stroke-width="1.5" fill="none"/>
+<text class="s" x="288" y="44" text-anchor="middle">境界の外も尾根まで読む</text>
+<text class="s" x="112" y="232" text-anchor="middle">区域内：点検の対象</text>
+<text class="b" x="290" y="300" text-anchor="middle">区域外</text>
+<text class="s" x="290" y="318" text-anchor="middle">防災上の点検</text>
+<rect class="k" x="24" y="420" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="431" text-anchor="start">青は道路</text>
+<rect class="w" x="24" y="442" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="453" text-anchor="start">黄は道路に届き得る危険の候補</text>
+<line x1="24" y1="470" x2="36" y2="470" stroke="#b22234" stroke-width="2" stroke-dasharray="4 3"/>
+<text class="s" x="44" y="474" text-anchor="start">赤の破線は区域の境界（危険が止まる線ではない）</text>
+
+</svg>

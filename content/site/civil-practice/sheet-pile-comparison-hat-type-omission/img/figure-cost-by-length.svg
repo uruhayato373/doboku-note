@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="延長90mではU形600が安く、450mではハット形900が安くなる架空の工費比較の棒グラフ。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.wall{fill:#d9d9d9;stroke:#555;stroke-width:1.5}
+.soil{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.ok{stroke:#3a7d44;stroke-width:2;fill:none}
+.ng{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 4}
+.wt{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.bl{stroke:#2e6da4;stroke-width:2;fill:none}
+.tg{fill:#3a7d44}.tr{fill:#b22234}.tb{fill:#2e6da4}
+</style></defs>
+<text x="16" y="24" class="b" text-anchor="start">延長で順位が入れ替わる例（架空の値）</text>
+<text x="16" y="60" class="b" text-anchor="start">延長90 m（U形が30万円安い）</text>
+<rect x="90" y="72" width="274" height="30" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="16" y="93" class="" text-anchor="start">U形600</text>
+<rect x="90" y="112" width="280" height="30" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="16" y="133" class="" text-anchor="start">ハット900</text>
+<text x="98" y="93" class="" text-anchor="start">1,490 万円</text>
+<text x="98" y="133" class="" text-anchor="start">1,520 万円</text>
+<text x="16" y="190" class="b" text-anchor="start">延長450 m（ハット形が70万円安い）</text>
+<rect x="90" y="202" width="280" height="30" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="16" y="223" class="" text-anchor="start">U形600</text>
+<rect x="90" y="242" width="277" height="30" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="16" y="263" class="" text-anchor="start">ハット900</text>
+<text x="98" y="223" class="" text-anchor="start">7,190 万円</text>
+<text x="98" y="263" class="" text-anchor="start">7,120 万円</text>
+<text x="16" y="320" class="" text-anchor="start">内訳（材料費・打設日数・固定費）</text>
+<text x="16" y="346" class="tb" text-anchor="start">U形600: 7万円/枚・12枚/日・固定50万円</text>
+<text x="16" y="368" class="tg" text-anchor="start">ハット900: 11万円/枚・10枚/日・固定120万円</text>
+<text x="16" y="394" class="s" text-anchor="start">打設1日30万円。日数は切り上げ</text>
+<text x="16" y="434" class="s" text-anchor="start">上下の段は縮尺が違う</text>
+<text x="16" y="456" class="s" text-anchor="start">強度と打設の可否を満たす案だけを比べる</text>
+
+</svg>

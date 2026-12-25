@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="縦断図で計画高水位と計画堤防高に現況堤防高を重ね、未整備区間と低い橋の位置を示した自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#222;stroke-width:1.5;fill:none}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 3}
+.a{stroke:#222;stroke-width:2;fill:none}
+</style></defs>
+<text x="20" y="22" text-anchor="start" class="s">縦断の模式図（自作・数値は示さない）</text>
+<text x="20" y="46" text-anchor="start" class="s">左が下流、右が上流</text>
+<polygon class="g" points="20,300 380,240 380,330 20,330"/>
+<polyline class="n" points="20,150 380,90"/>
+<polyline class="d" points="20,200 380,140"/>
+<polyline class="a" points="20,135 80,125 130,130"/>
+<polyline class="a" points="130,215 200,203"/>
+<polyline class="a" points="200,110 260,98 380,80"/>
+<line class="a" x1="130" y1="130" x2="130" y2="215"/>
+<line class="a" x1="200" y1="203" x2="200" y2="110"/>
+<text x="165" y="238" text-anchor="middle" class="s">未整備の区間</text>
+<rect class="w" x="276" y="121" width="48" height="10" rx="0"/>
+<line class="l" x1="280" y1="131" x2="280" y2="262"/>
+<line class="l" x1="320" y1="131" x2="320" y2="255"/>
+<text x="300" y="291" text-anchor="middle" class="s">橋（桁下が低い）</text>
+<line class="l" x1="300" y1="134" x2="300" y2="258"/>
+<line class="n" x1="20" y1="356" x2="50" y2="356"/>
+<text x="58" y="361" text-anchor="start">計画堤防高</text>
+<line class="d" x1="20" y1="382" x2="50" y2="382"/>
+<text x="58" y="387" text-anchor="start">計画高水位</text>
+<line class="a" x1="20" y1="408" x2="50" y2="408"/>
+<text x="58" y="413" text-anchor="start">現況の堤防高</text>
+<rect class="w" x="20" y="426" width="30" height="12" rx="0"/>
+<text x="58" y="437" text-anchor="start">橋の桁</text>
+<rect class="g" x="20" y="450" width="30" height="12" rx="0"/>
+<text x="58" y="461" text-anchor="start">地盤</text>
+<text x="20" y="490" text-anchor="start" class="s">橋の下の線は、橋脚の位置を示す</text>
+
+</svg>

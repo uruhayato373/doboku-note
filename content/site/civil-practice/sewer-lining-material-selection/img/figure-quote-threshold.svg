@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="調達価格100万円未満かつ材料単価10万円未満だけ見積り可、他は特別調査などになる図。国の直轄の運用">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker>
+</defs>
+<text class="b" x="24" y="22" text-anchor="start">見積りで決められる範囲（国の直轄工事の運用）</text>
+<text class="s" x="24" y="42" text-anchor="start">他の方法で単価が決まらない材料の場合</text>
+<text class="s" x="236" y="70" text-anchor="middle">調達価格（単価×数量）</text>
+<text class="b" x="172" y="90" text-anchor="middle">100万円未満</text>
+<text class="b" x="308" y="90" text-anchor="middle">100万円以上</text>
+<text x="24" y="142" text-anchor="start">単価</text>
+<text x="24" y="160" text-anchor="start">10万円未満</text>
+<text x="24" y="262" text-anchor="start">単価</text>
+<text x="24" y="280" text-anchor="start">10万円以上</text>
+<rect class="j" x="106" y="102" width="132" height="110" rx="6"/>
+<text class="b" x="172" y="150" text-anchor="middle">見積りで</text>
+<text class="b" x="172" y="168" text-anchor="middle">決めてもよい</text>
+<rect class="r" x="242" y="102" width="132" height="110" rx="6"/>
+<text x="308" y="150" text-anchor="middle">見積りだけでは</text>
+<text x="308" y="168" text-anchor="middle">決めない</text>
+<rect class="r" x="106" y="218" width="132" height="110" rx="6"/>
+<text x="172" y="266" text-anchor="middle">見積りだけでは</text>
+<text x="172" y="284" text-anchor="middle">決めない</text>
+<rect class="r" x="242" y="218" width="132" height="110" rx="6"/>
+<text x="308" y="266" text-anchor="middle">見積りだけでは</text>
+<text x="308" y="284" text-anchor="middle">決めない</text>
+<rect class="g" x="24" y="346" width="352" height="58" rx="6"/>
+<text x="200" y="370" text-anchor="middle">両方の条件がそろうときだけ緑に入る</text>
+<text class="s" x="200" y="390" text-anchor="middle">赤の区分は特別調査などで単価を決める</text>
+<rect class="w" x="24" y="416" width="352" height="72" rx="6"/>
+<text class="b" x="36" y="438" text-anchor="start">確かめること</text>
+<text class="s" x="36" y="458" text-anchor="start">同じ資材の別規格は合計額で判断する</text>
+<text class="s" x="36" y="476" text-anchor="start">自治体の基準額は団体の積算基準で確かめる</text>
+</svg>

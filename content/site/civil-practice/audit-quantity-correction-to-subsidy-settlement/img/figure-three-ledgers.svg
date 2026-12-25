@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="数量の訂正が、受注者との契約、国の補助金、市の予算の三つの帳面に分かれて影響する図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の整理　三つの帳面を分けて扱う</text>
+<rect class="w" x="80" y="40" width="240" height="52" rx="6"/>
+<text class="b" x="200" y="71" text-anchor="middle">数量の訂正</text>
+<path class="a" d="M80 66H36V362H53M36 170H53M36 266H53"/><path d="M53 165L60 170L53 175Z" fill="#555"/><path d="M53 261L60 266L53 271Z" fill="#555"/><path d="M53 357L60 362L53 367Z" fill="#555"/>
+<rect class="g" x="60" y="128" width="320" height="84" rx="6"/>
+<text class="b" x="220" y="156" text-anchor="middle">受注者との契約</text>
+<text class="s" x="220" y="180" text-anchor="middle">請求や変更ができるかは</text>
+<text class="s" x="220" y="198" text-anchor="middle">契約と経緯で確かめる</text>
+<rect class="k" x="60" y="224" width="320" height="84" rx="6"/>
+<text class="b" x="220" y="252" text-anchor="middle">国の補助金</text>
+<text class="s" x="220" y="276" text-anchor="middle">補助対象額と国費の差を出し</text>
+<text class="s" x="220" y="294" text-anchor="middle">処分の通知で返還の扱いを確かめる</text>
+<rect class="j" x="60" y="320" width="320" height="84" rx="6"/>
+<text class="b" x="220" y="348" text-anchor="middle">市の予算</text>
+<text class="s" x="220" y="372" text-anchor="middle">返還があるなら歳出の予算を</text>
+<text class="s" x="220" y="390" text-anchor="middle">財政担当と確かめる</text>
+<text class="s" x="20" y="440" text-anchor="start">三つは相手と根拠が違う。同じ額になるとは限らない</text>
+<text class="s" x="20" y="462" text-anchor="start">黄：数量　灰：契約　青：補助金　緑：市の予算</text>
+</svg>

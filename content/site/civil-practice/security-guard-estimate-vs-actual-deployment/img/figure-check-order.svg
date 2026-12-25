@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計の条件、日報の実配置、差の理由、手続きの順に突き合わせる流れ。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="24" text-anchor="start">自作の例　突き合わせの順番</text>
+<rect class="k" x="24" y="40" width="352" height="82" rx="6"/>
+<text class="b" x="38" y="62" text-anchor="start">1　設計の条件</text>
+<text class="s" x="38" y="82" text-anchor="start">人数・場所・時間帯・交替の組み方</text>
+<text class="s" x="38" y="99" text-anchor="start">指定か任意かを特記仕様書で確かめる</text>
+<path class="a" d="M200 122V145M195 140L200 146L205 140"/>
+<rect class="k" x="24" y="150" width="352" height="82" rx="6"/>
+<text class="b" x="38" y="172" text-anchor="start">2　日報の実配置</text>
+<text class="s" x="38" y="192" text-anchor="start">日ごとの人数と拘束の時刻</text>
+<text class="s" x="38" y="209" text-anchor="start">指示書や写真があれば同じ行に添える</text>
+<path class="a" d="M200 232V255M195 250L200 256L205 250"/>
+<rect class="k" x="24" y="260" width="352" height="82" rx="6"/>
+<text class="b" x="38" y="282" text-anchor="start">3　差の理由</text>
+<text class="s" x="38" y="302" text-anchor="start">中止、交替なし、増員、条件の違い</text>
+<text class="s" x="38" y="319" text-anchor="start">記録が無ければ数に入れる前に確かめる</text>
+<path class="a" d="M200 342V365M195 360L200 366L205 360"/>
+<rect class="k" x="24" y="370" width="352" height="82" rx="6"/>
+<text class="b" x="38" y="392" text-anchor="start">4　手続きと数量</text>
+<text class="s" x="38" y="412" text-anchor="start">条件の違いは確認して設計図書を直す</text>
+<text class="s" x="38" y="429" text-anchor="start">そのあとで単価と人数を決める</text>
+</svg>

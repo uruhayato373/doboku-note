@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="控除するか、控除しないことができるかを、施設の種類、管理者の区分、やむを得ない事情の順に確かめる流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="200" y="24" text-anchor="middle">減耗分を控除するかを順に確かめる</text>
+<rect class="k" x="16" y="40" width="260" height="58" rx="6"/>
+<text class="b" x="146" y="64" text-anchor="middle">算定が不可能・不適当な施設か</text>
+<text class="s" x="146" y="85" text-anchor="middle">道路・水路等、一部付替の線路等（第7の3）</text>
+<rect class="w" x="296" y="40" width="88" height="58" rx="6"/>
+<text class="s" x="340" y="57" text-anchor="middle">はい</text>
+<text class="s" x="340" y="74" text-anchor="middle">控除しない</text>
+<text class="s" x="340" y="90" text-anchor="middle">ことができる</text>
+<line class="a" x1="276" y1="69" x2="296" y2="69"/>
+<line class="a" x1="146" y1="98" x2="146" y2="122"/>
+<path d="M146 126 l-5 -8 h10 z" fill="#555"/>
+<text class="s" x="156" y="116" text-anchor="start">いいえ</text>
+<rect class="k" x="16" y="126" width="260" height="58" rx="6"/>
+<text class="b" x="146" y="150" text-anchor="middle">国・自治体や準ずる団体の管理か</text>
+<text class="s" x="146" y="171" text-anchor="middle">公益事業者・村落共同体を含む</text>
+<rect class="j" x="296" y="126" width="88" height="58" rx="6"/>
+<text class="s" x="340" y="151" text-anchor="middle">いいえ</text>
+<text class="s" x="340" y="169" text-anchor="middle">控除する</text>
+<line class="a" x1="276" y1="155" x2="296" y2="155"/>
+<line class="a" x1="146" y1="184" x2="146" y2="208"/>
+<path d="M146 212 l-5 -8 h10 z" fill="#555"/>
+<text class="s" x="156" y="202" text-anchor="start">はい</text>
+<rect class="k" x="16" y="212" width="260" height="74" rx="6"/>
+<text class="b" x="146" y="236" text-anchor="middle">やむを得ない事情があるか</text>
+<text class="s" x="146" y="257" text-anchor="middle">継続的な赤字で調達が極めて困難、</text>
+<text class="s" x="146" y="275" text-anchor="middle">または資金調達力がない</text>
+<rect class="j" x="296" y="212" width="88" height="74" rx="6"/>
+<text class="s" x="340" y="246" text-anchor="middle">ない</text>
+<text class="s" x="340" y="264" text-anchor="middle">控除する</text>
+<line class="a" x1="276" y1="249" x2="296" y2="249"/>
+<line class="a" x1="146" y1="286" x2="146" y2="310"/>
+<path d="M146 314 l-5 -8 h10 z" fill="#555"/>
+<text class="s" x="156" y="304" text-anchor="start">ある</text>
+<rect class="w" x="16" y="314" width="260" height="58" rx="6"/>
+<text class="b" x="146" y="338" text-anchor="middle">限度内で控除しないことも可</text>
+<text class="s" x="146" y="359" text-anchor="middle">全部か一部か、理由と資料を残す</text>
+<rect class="g" x="16" y="394" width="368" height="54" rx="6"/>
+<text x="200" y="416" text-anchor="middle">決算書・内部留保・協議の記録で裏づける</text>
+<text class="s" x="200" y="436" text-anchor="middle">適用する版の細部運用も確かめる</text>
+<text class="s" x="200" y="470" text-anchor="middle">青は確かめる問い、緑は控除、</text>
+<text class="s" x="200" y="488" text-anchor="middle">黄は控除しないことができる側、灰は資料</text>
+</svg>
