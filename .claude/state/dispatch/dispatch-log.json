@@ -23973,6 +23973,20 @@
         "再開": null,
         "待ち": null
       }
+    },
+    {
+      "id": "DN-1357",
+      "at": "2026-12-26",
+      "task": "paidBoundary指定記事でPDF添付時に有料境界を維持できることを確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-26 note-attach-file の実機確認は合格。12/24〜25 に paidBoundary 指定の R9 予想31本へ添付したとき、境界の検査が31本とも files=1・leakedFiles なし・見出しの直前（例 nb16738b3fd8a・n7ca7ebfd5e20）。DN-1545 で差し替えた8本も、公開APIで有料側の添付1つ・下書きなし・価格一致（8/8）。残りは同じ判定を note-live-publish・note-append-cta・note-convert-to-paid へ入れる作業だけ",
+      "verification": null,
+      "commit": "ae7a57dad651"
     }
   ]
 }
