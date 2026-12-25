@@ -87,3 +87,16 @@ test('記事カードの画像が 1 枚も読めなくても、代わりを試�
   await page.waitForTimeout(1000);
   expect(await count()).toBe(settled);
 });
+
+test('保存を拒否するブラウザでも、記事が開き、配色を切り替えられる', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('denied', 'SecurityError'); } });
+  });
+  await page.goto('/exam/pe-construction');
+  await expect(page.locator('main h1').first()).toBeVisible();
+  const toggle = page.locator('button[title^="現在:"]:visible');
+  const dark = () => page.locator('html').evaluate((e) => e.classList.contains('dark'));
+  const before = await dark();
+  await toggle.click();
+  await expect.poll(dark).toBe(!before);
+});

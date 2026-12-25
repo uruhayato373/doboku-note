@@ -39,7 +39,7 @@ export default function RootLayout({
         {/* Flash-prevention: set dark class before React mounts to avoid FOUC */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var s=localStorage.getItem('doboku-note-theme');if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}})()`,
+            __html: `(function(){var s;try{s=localStorage.getItem('doboku-note-theme')}catch(e){}if(s==='dark'||(s!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}})()`,
           }}
         />
         {/* EXP-081: 本文中の note 案内の案（新カード／文字）を描画前に決める。選ばれなかった案は globals.css が隠す */}
