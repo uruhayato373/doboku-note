@@ -5,7 +5,7 @@ import { WIDE_CONTAINER } from '@/components/layout/container';
 
 export default function Hero() {
   return (
-    <section className="google-anno-skip relative h-[280px] w-full overflow-hidden bg-white sm:h-[320px]">
+    <section className="google-anno-skip relative h-[280px] w-full overflow-hidden bg-white [--accent:var(--hero-ink)] [--bg:#fff] sm:h-[320px]">
       <img
         src="/images/hero-home-sensei.webp"
         width={1942}

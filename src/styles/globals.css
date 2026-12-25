@@ -61,6 +61,13 @@
   [role='button']:not(:disabled) {
     cursor: pointer;
   }
+
+  /* focus-ring を付けていないリンク・summary の既定の枠（ブラウザの auto 1px 青）は、暗い表示の地で 3:1 に届かない
+     （実測 2.82）。テーマに追従する --accent の 2px にする。focus-ring などのユーティリティが上書きする。 */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
 }
 
 @utility card-interactive {
