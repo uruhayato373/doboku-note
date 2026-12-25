@@ -22244,6 +22244,20 @@
       "commit": "e0903ae59570",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-1490",
+      "at": "2026-12-25",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 第9組 P097〜P108 の骨子・記事12本・図24枚を published: false で書いた（ブランチ feature/practice-g09・未push）。題と中身のずれの一覧は同ブランチの計画書「第9組」。全体の検査は、記事と無関係な手元の EPUB 不足の2件を除き合格。公開・本番反映の承認が残る。次は第10組 P109〜P120",
+      "verification": null,
+      "commit": "3cd203b7ade6"
     }
   ]
 }
