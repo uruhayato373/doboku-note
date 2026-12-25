@@ -23229,6 +23229,34 @@
       "note": "2026-12-25 第10組 P109〜P120 の12本を運営者の承認で公開し本番反映（main bf10aee96・deploy exit 0）。本番で12ページ200・図24枚が原稿と一致・親講義6本から12本へリンク・サイトマップ12本・スマホ幅の明暗を目視。次は第11組 P121〜P132 の下書き。指示書と道具は手元の .tmp/dn1490-kit",
       "verification": null,
       "commit": "525209bdb734"
+    },
+    {
+      "id": "DN-1329",
+      "at": "2026-12-25",
+      "task": "資格をまたぐ添削の下書き役と確認役（tensaku-drafter・tensaku-qa と資格別プロファイル）を作る",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-11-28",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "修正後の再採点は合格（機械の検査の違反0・平均2.6・下書きの見分け5/5）。残りは次の実際の受注での確認",
+      "verification": null,
+      "commit": "2e7d6c4aff25"
+    },
+    {
+      "id": "DN-1539",
+      "at": "2026-12-25",
+      "task": "実務の新しい17章・手引き・既存21本の追記を、1/4 の再判定の後に波ごとに公開する",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-24",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "波ごとの公開・切り戻しの手順は依頼書フォルダの証拠/D35-波の公開手順.mdに置いた",
+      "verification": null,
+      "commit": "2e7d6c4aff25"
     }
   ]
 }
