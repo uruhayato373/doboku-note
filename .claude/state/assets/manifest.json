@@ -100130,6 +100130,45 @@
       "width": 1200,
       "height": 630,
       "srcHash": "88f1f2292d30996d"
+    },
+    "content/site/surveyor/guide-keisan-rosen-doryou/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/surveyor/guide-keisan-rosen-doryou/ogp.png",
+      "sha256": "b21db47a90fc468a176efa3ea458fd453c5437c8da7b9a2b6f3bfbef0512d7a1",
+      "bytes": 55970,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-25T05:46:29.045Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "621257b9999ddc1f"
+    },
+    "content/site/surveyor/guide-keisan-zahyo-suijun/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/surveyor/guide-keisan-zahyo-suijun/ogp.png",
+      "sha256": "36bc00e7f680ed9b6d541877bfc31ddbf3cedec43fbdeb1a378cc7f20e580dd0",
+      "bytes": 57230,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-25T05:46:29.074Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "63c5272ee30a01d1"
+    },
+    "content/site/surveyor/guide-keisan-gnss-shashin/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/surveyor/guide-keisan-gnss-shashin/ogp.png",
+      "sha256": "35df6d032bfcc35be26ceff717b3754c3c64671b80236ad73d1122184779fdfe",
+      "bytes": 56063,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-25T05:46:29.116Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "033c574781f50597"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
