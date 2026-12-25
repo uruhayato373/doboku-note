@@ -31,6 +31,10 @@
     "enabled": true,
     "decidedBy": "運営者（2026-11-25 のチャット・DN-1239）。改訂版が予約済みか公開済みになった旧通常動画の行は、まだ非公開なら人の操作なしで superseded として止める"
   },
+  "metadataRepair": {
+    "enabled": true,
+    "decidedBy": "運営者（2026-12-25 のチャット・DN-0110）。公開済み動画の概要欄の修正は、機械の検査とエージェントの監査に通れば本人の承認なしで反映する"
+  },
   "hold": [],
   "audio": {
     "model": "~/.cache/whisper/ggml-small.bin",

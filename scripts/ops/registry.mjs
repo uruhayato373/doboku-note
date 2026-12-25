@@ -33,12 +33,13 @@
  *   npm run registry -- stage-youtube --pub <公開 ID> [--commit]   # 初回の投稿の動画と表紙を CI へ渡す private R2 に置く
  *   npm run registry -- reanchor-render --media <素材の ID> [--commit]                  # 表紙だけを変えた後に完成動画の記録を今の制作入力へ結び直す（DN-1146）
  *   npm run registry -- auto-approve-short --pub <ショートの公開 ID>                     # prepare-short の判定を通し直して方針で承認する（shorts.autoApprove）
+ *   npm run registry -- auto-approve-metadata --plan <同期計画の JSON> [--commit]       # 公開済み動画の概要欄の並べ替えを、機械の検査と監査の合格で承認する（metadataRepair）
  *   npm run registry -- record-related --pub <ショートの公開 ID> --video-id <親の動画 ID>  # Studio で設定した関連動画を記録する（予約の前提）
  *   npm run registry -- replace-youtube-cover --pub <公開 ID> --cover <素材 ID> [--stage-r2 | --commit --expect <digest>]  # 投稿済みの動画の表紙だけを台帳の表紙に差し替える（--stage-r2 は手元で R2 に置く・--commit は CI が送って読み戻す）
  *
  * 取り込み（import）は既定で dry-run。approve は --expect（画面で見た版の digest）が今の中身と一致したときだけ書く。
  * approve・stop は運営者の判断なので、エージェント（Claude Code の Bash＝環境変数 CLAUDECODE=1）からは実行できない。
- * 例外は方針の入口だけ（video-factory の auto-approve・retire-superseded。config/video-auto-publish.json）。
+ * 例外は方針の入口だけ（video-factory の auto-approve・retire-superseded、ここの auto-approve-short・auto-approve-metadata。config/video-auto-publish.json）。
  *
  * npm run registry -- prepare-youtube --pub <公開ID> --publish-at <ISO日時> — 同じ日時の youtube.json を確認し、未承認の通常動画へ文面と予定を結線する。既定 dry-run、--commit で台帳へ書く。承認・状態は変更しない
  *
@@ -52,7 +53,7 @@ import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { execFileSync } from 'node:child_process';
-import { loadRegistry, loadRegistryConfig, publicationStage, resolveCopy } from '../lib/content-registry.mjs';
+import { approvalParts, loadRegistry, loadRegistryConfig, publicationStage, resolveCopy } from '../lib/content-registry.mjs';
 import { removePublications, removeWorks, upsertMedia, upsertPublications, upsertWorks } from '../lib/content-registry-write.mjs';
 import { applyVideoRows, loadVideoState, planVideoRows, videoPackRows } from '../lib/registry-video-state.mjs';
 import { discoverVideoPacks } from '../lib/content-registry-check.mjs';
@@ -399,6 +400,35 @@ async function reanchorRender() {
   if (!args.commit) { console.log('dry-run（台帳へは書いていない）。書くときは --commit'); return; }
   upsertMedia(ROOT, exam, [Object.fromEntries(Object.entries(row).filter(([k]) => !['file', 'exam'].includes(k)))]);
   console.log(`結び直した: ${row.id}（表紙だけの変更・根拠 ${row.provenance.reanchored.commit.slice(0, 9)}）`);
+}
+
+/**
+ * 公開済み動画の概要欄の修正を方針で承認する（2026-12-25・運営者の決定。台帳 config.video-auto-publish の metadataRepair）。
+ * 同期計画の全件が lib/youtube-metadata-repair.mjs の関門（行の並べ替えだけ・監査の合格・ほかの変更なし）を通ったときだけ、by=policy で書く
+ */
+async function autoApproveMetadata() {
+  const { METADATA_REPAIR_KIND, metadataRepairProblems, metadataRepairScope } = await import('../lib/youtube-metadata-repair.mjs');
+  if (!/^content\/sns\/youtube\/metadata-plans\/[a-z0-9-]+\.json$/.test(args.plan ?? '')) throw new Error('auto-approve-metadata には --plan <content/sns/youtube/metadata-plans/計画.json> が要る');
+  const items = readJsonIf(ROOT, args.plan)?.items ?? [];
+  if (!items.length || items.some((i) => i.repairKind !== METADATA_REPAIR_KIND)) throw new Error(`計画が空か、repairKind が ${METADATA_REPAIR_KIND} でない行がある`);
+  const policy = readPolicy(ROOT);
+  const reg = loadRegistry(ROOT);
+  const pubs = new Map(reg.publications.map((p) => [p.id, p]));
+  const mediaById = new Map(reg.media.map((m) => [m.id, m]));
+  const checked = items.map((item) => {
+    const pub = pubs.get(item.publicationId);
+    const state = pub && approvalState(ROOT, pub, mediaById);
+    return { item, pub, state, problems: metadataRepairProblems({ policy, item, pub, state, parts: pub && approvalParts(ROOT, pub, mediaById) }) };
+  });
+  const bad = checked.filter((c) => c.problems.length);
+  for (const c of bad) console.error(`  不合格 ${c.item.publicationId}: ${c.problems.join(' / ')}`);
+  console.log(`概要欄の修正の関門: 対象 ${items.length} / 実検 ${checked.length} / 合格 ${checked.length - bad.length} / 不合格 ${bad.length}`);
+  if (bad.length) throw new Error('全件が通るまで承認を書かない');
+  const todo = checked.filter((c) => !c.state.final.valid);
+  if (!args.commit) { console.log(`dry-run（承認を書く対象 ${todo.length} 件）。書くときは --commit`); return; }
+  const at = new Date().toISOString();
+  for (const c of todo) writePublication(c.pub, { approval: { by: 'policy', at, contentSha256: c.state.final.current, scope: metadataRepairScope(args.plan) } });
+  console.log(`方針の承認を書いた: ${todo.length} 件`);
 }
 
 /**
@@ -764,7 +794,7 @@ async function replaceYoutubeCover() {
   console.log(JSON.stringify(await applyCoverReplace(ROOT, plan, google.youtube({ version: 'v3', auth, retry: false })), null, 2));
 }
 
-const commands = { 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'record-instagram-posted': recordInstagramPosted, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
+const commands = { 'auto-approve-metadata': autoApproveMetadata, 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'record-instagram-posted': recordInstagramPosted, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
 if (!commands[command]) {
   console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|record-instagram-posted|import-x|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|retime-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
   process.exit(2);
