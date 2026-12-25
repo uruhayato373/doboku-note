@@ -23791,6 +23791,24 @@
       "note": "2026-12-25 note の無料記事 n5a823955985c の建設JOBsの1文とリンクも運営者の承認で直し、公開側で確認した。サイトの4記事も本番へ反映した。残りは1月の検索流入と到達の判定",
       "verification": null,
       "commit": "51326b170961"
+    },
+    {
+      "id": "DN-1545",
+      "at": "2026-12-26",
+      "task": "答案8本の配布PDFに、本文では直した制度の誤りが残っている",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-25",
+      "executor": "claude",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "resumed",
+      "note": "運営者の指示で、土曜の収集の前（12/26 朝）に差し替えを始める",
+      "verification": null,
+      "commit": "9f972e32185a",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
     }
   ]
 }
