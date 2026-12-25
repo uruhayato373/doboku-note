@@ -70,6 +70,20 @@ export function readBoundarySeq() {
 export const freeAttachmentNames = (raw) => frontmatterValue(raw, 'freeAttachments').split(/[,、]/).map((s) => s.trim().normalize('NFC')).filter(Boolean);
 
 /**
+ * ラインより前（無料側）に有料の添付が無いかを判定する（pure）。境界見出しは見ないので、ラインを動かさない更新でも使える。
+ * 無料で配ると原稿に書いたもの（freeAttachments）は除く（DN-1461）。添付があるのにラインを読めないときは、
+ * どちら側にあるか分からないので NG。添付が並びに 1 つも無ければ OK（files が 0 であることは呼び出し側に見せる）。
+ * @param {{tag:string,text:string}[]} seq
+ */
+export function attachmentSideVerdict(seq, { freeAttachments = [] } = {}) {
+  const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.text || ''));
+  const files = seq.filter((el) => el.tag === 'FILE').length;
+  const leakedFiles = seq.slice(0, Math.max(0, lineIdx))
+    .filter((el) => el.tag === 'FILE' && !freeAttachments.includes(el.text)).map((el) => el.text);
+  return { lineIdx, files, leakedFiles, attachmentsOk: leakedFiles.length === 0 && (lineIdx >= 0 || files === 0) };
+}
+
+/**
  * 有料エリア画面の並び（h1/h2/h3/p/button の tag と text）から、ライン「このラインより先を有料にする」が
  * 境界見出しの直前にあるかを判定する（pure）。間に本文が 1 つでもあれば NG。
  * ラインより前に添付があれば、無料で配ると原稿に書いたもの（freeAttachments）を除いて NG（有料の付録の無料漏れ・DN-1461）。
@@ -77,7 +91,7 @@ export const freeAttachmentNames = (raw) => frontmatterValue(raw, 'freeAttachmen
  */
 export function boundaryVerdict(seq, boundary, { freeAttachments = [] } = {}) {
   const bre = boundaryHeadingRe(boundary);
-  const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.text || ''));
+  const { lineIdx, files, leakedFiles } = attachmentSideVerdict(seq, { freeAttachments });
   const hIdx = seq.findIndex((el) => el.tag === 'H2' && bre.test((el.text || '').trim()));
   let between = 0;
   if (lineIdx >= 0 && hIdx > lineIdx) {
@@ -86,9 +100,7 @@ export function boundaryVerdict(seq, boundary, { freeAttachments = [] } = {}) {
       if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++;
     }
   }
-  const leakedFiles = seq.slice(0, Math.max(0, lineIdx))
-    .filter((el) => el.tag === 'FILE' && !freeAttachments.includes(el.text)).map((el) => el.text);
-  return { lineIdx, hIdx, between, files: seq.filter((el) => el.tag === 'FILE').length, leakedFiles,
+  return { lineIdx, hIdx, between, files, leakedFiles,
     boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 && leakedFiles.length === 0 };
 }
 
