@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="非灌漑期の晴れた日、灌漑期、雨の後の三つに調査時期を分ける図。灌漑期の月は架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.u{stroke:#2e6da4;stroke-width:4;fill:none}
+.ud{stroke:#2e6da4;stroke-width:3;fill:none;stroke-dasharray:7 5}
+.o{stroke:#555;stroke-width:8;fill:none}
+.n{stroke:#3a7d44;stroke-width:8;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">調査の時期を分ける（月と期間は架空の例）</text>
+<rect class="g" x="24.0" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="38.0" y="102" text-anchor="middle">1</text>
+<rect class="g" x="53.3" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="67.3" y="102" text-anchor="middle">2</text>
+<rect class="g" x="82.6" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="96.6" y="102" text-anchor="middle">3</text>
+<rect class="j" x="111.9" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="125.9" y="102" text-anchor="middle">4</text>
+<rect class="j" x="141.2" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="155.2" y="102" text-anchor="middle">5</text>
+<rect class="j" x="170.5" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="184.5" y="102" text-anchor="middle">6</text>
+<rect class="j" x="199.8" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="213.8" y="102" text-anchor="middle">7</text>
+<rect class="j" x="229.1" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="243.1" y="102" text-anchor="middle">8</text>
+<rect class="j" x="258.4" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="272.4" y="102" text-anchor="middle">9</text>
+<rect class="g" x="287.7" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="301.7" y="102" text-anchor="middle">10</text>
+<rect class="g" x="317.0" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="331.0" y="102" text-anchor="middle">11</text>
+<rect class="g" x="346.3" y="50" width="28" height="36" rx="3"/>
+<text class="s" x="360.3" y="102" text-anchor="middle">12</text>
+<text class="s" x="200" y="120" text-anchor="middle">月</text>
+<rect class="g" x="24" y="140" width="352" height="82" rx="5"/>
+<text class="b" x="36" y="162" text-anchor="start">非灌漑期の晴れた日</text>
+<text class="s" x="36" y="183" text-anchor="start">水が無いことは、ふだんの姿とは限らない</text>
+<text class="s" x="36" y="203" text-anchor="start">（年度末や冬の観察だけで決めない）</text>
+<rect class="j" x="24" y="240" width="352" height="82" rx="5"/>
+<text class="b" x="36" y="262" text-anchor="start">灌漑期</text>
+<text class="s" x="36" y="283" text-anchor="start">取水する人と、引く水の量を確かめる</text>
+<text class="s" x="36" y="303" text-anchor="start">月日は地区と水源で違う</text>
+<rect x="24" y="340" width="352" height="82" rx="5" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text class="b" x="36" y="362" text-anchor="start">雨の後</text>
+<text class="s" x="36" y="383" text-anchor="start">あふれる場所と、流れる先を確かめる</text>
+<text class="s" x="36" y="403" text-anchor="start">降り終わりからの時間と雨量を記録</text>
+<rect class="j" x="24" y="444" width="14" height="14" rx="2"/>
+<text class="s" x="46" y="456" text-anchor="start">灌漑期の月（架空）</text>
+<rect class="g" x="200" y="444" width="14" height="14" rx="2"/>
+<text class="s" x="222" y="456" text-anchor="start">非灌漑期の月</text>
+<text class="s" x="24" y="485" text-anchor="start">雨の後の調査は、どの月でも行う</text>
+</svg>

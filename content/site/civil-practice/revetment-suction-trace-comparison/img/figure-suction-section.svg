@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="護岸の断面の模式図。目地の開きから背面の土が流れ出て、裏の空洞と背後の沈みができる">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ax{stroke:#888;stroke-width:1;fill:none}
+.gr{stroke:#e3e3e3;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">模式図　ブロック積み護岸の断面</text>
+<path d="M150 110H376V360H60L150 110Z" fill="#efe3cc" stroke="#8a7a55" stroke-width="1"/>
+<path d="M24 280H89L60 360H24Z" fill="#dbeafe"/>
+<line x1="24" y1="280" x2="89" y2="280" stroke="#2e6da4" stroke-width="2"/>
+<path d="M60 360L150 110L172 110L82 360Z" fill="#d7d7d7" stroke="#555" stroke-width="1.5"/>
+<line x1="75.12" y1="318" x2="97.12" y2="318" stroke="#555" stroke-width="1"/>
+<line x1="90.24" y1="276" x2="112.24" y2="276" stroke="#555" stroke-width="1"/>
+<line x1="105.36" y1="234" x2="127.36" y2="234" stroke="#555" stroke-width="1"/>
+<line x1="120.47999999999999" y1="192" x2="142.48" y2="192" stroke="#555" stroke-width="1"/>
+<line x1="135.6" y1="150" x2="157.6" y2="150" stroke="#555" stroke-width="1"/>
+<path d="M118 195L140 190L139 202L117 206Z" fill="#fff" stroke="#b22234" stroke-width="1.5"/>
+<ellipse cx="177" cy="186" rx="30" ry="36" fill="#fff" stroke="#b22234" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M162 110Q188 148 214 110Z" fill="#fff" stroke="#b22234" stroke-width="1.5"/>
+<line x1="150" y1="196" x2="98" y2="214" stroke="#b22234" stroke-width="2"/>
+<path d="M94 216L104 208L106 217Z" fill="#b22234"/>
+<text class="s" x="30" y="300" text-anchor="start">川の水</text>
+<text class="s" x="280" y="250" text-anchor="start">背面の土</text>
+<text class="b" x="26" y="188" text-anchor="start">② 目地が開く</text>
+<line x1="98" y1="190" x2="116" y2="196" stroke="#888" stroke-width="1"/>
+<text class="b" x="26" y="240" text-anchor="start">③ 土が</text>
+<text class="b" x="26" y="258" text-anchor="start">流れ出る</text>
+<line x1="62" y1="228" x2="92" y2="217" stroke="#888" stroke-width="1"/>
+<text class="b" x="226" y="190" text-anchor="start">④ 裏に空洞</text>
+<line x1="208" y1="187" x2="224" y2="187" stroke="#888" stroke-width="1"/>
+<text class="b" x="226" y="84" text-anchor="start">⑤ 背後が沈む</text>
+<line x1="200" y1="120" x2="228" y2="90" stroke="#888" stroke-width="1"/>
+<text class="b" x="26" y="66" text-anchor="start">① 水が裏に入り、</text>
+<text class="b" x="26" y="84" text-anchor="start">引くときに土を運ぶ</text>
+<rect class="g" x="24" y="388" width="352" height="96" rx="5"/>
+<text class="b" x="38" y="410" text-anchor="start">表から見えるのは一部</text>
+<text class="s" x="38" y="432" text-anchor="start">目地の開き、段差、背後の沈み、叩いたときの音</text>
+<text class="s" x="38" y="452" text-anchor="start">裏の空洞の大きさは、目視では分からない</text>
+<text class="s" x="38" y="472" text-anchor="start">原因が吸い出しかは、点検を続けて確かめる</text>
+</svg>
