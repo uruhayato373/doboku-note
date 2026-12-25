@@ -31,6 +31,16 @@ note マガジンの `article.md` を、紙に印刷して読むための A4 PDF
 
 配布 PDF は原稿を直しても変わらない。`npm run check-note-pdf-text` が、原稿で直した文が PDF に無い記事を出す（土曜の収集でも回る）。出た記事は PDF を作り直し、note の添付の差し替えは運営者の承認を得てから行い、Drive へ登録する。
 
+公開中の添付を差し替える手順（2026-12-26 に 8 本で実施。1 本 1 分弱）:
+
+1. 今の `pdf/{out}.pdf` を別の場所へ控え、新しい PDF を同じ名前で置く。`deliveryCopy` がある記事は `sha256` だけを新版に替える（`previousSha256` は記事直下に残る旧版の値なので触らない）。無い記事には足さない
+2. 公開 API（`/api/v3/notes/<noteId>`）の応答を控える。本文に未反映の直しが無いことを `check-note-republish` で確かめる（本文も一緒に貼り直されるため）
+3. `node scripts/note/note-update-body.mjs --article <article.md> --reattach-pdf --commit`。1 本目を確かめてから `--list` で残りを流す
+4. 控えと比べる。本文・題名・価格が同じで、`remained_file_num`（有料側の添付）が前と同じ数なら合格
+5. `drive-vault-sync --group note-delivery-pdf --commit` で登録し、反映の記録・台帳・`magazine-pdf.json` を同じ commit に入れる。push の前に `node --test tests/note-delivery-copy.test.mjs` を通す（pre-commit では回らない）
+
+`note-attach-file` は足すだけで古い添付を外さないので、差し替えには使わない。ログイン済みのブラウザを使うほかの処理（土曜の収集など）と重ならなければ、時刻は選ばない。
+
 ## 実行手順
 
 ### ケース 1: 既存マガジンの再生成（spec 済み）
