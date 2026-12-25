@@ -4,6 +4,7 @@ import { dirname, join } from 'node:path';
 import test from 'node:test';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 import { listFiles } from '../scripts/lib/fs-walk.mjs';
+import { canRewrite } from '../scripts/youtube/update-youtube-authority-metadata.mjs';
 import { acceptedAuthorityNotices } from '../scripts/lib/youtube-authority-notice.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
@@ -26,4 +27,11 @@ test('全YouTubeメタデータが著者主体・AI制作補助の表記を持�
   }
   assert.ok(videos >= files.length, '各パックの通常動画を実検査する');
   assert.equal(disclosure.containsSyntheticMedia, false);
+});
+
+test('制作表記の差し込み直しは、台帳で下書きかつ未承認の動画だけを書き換える（DN-0110）', () => {
+  assert.equal(canRewrite({ status: 'draft' }), true);
+  for (const status of ['qa_passed', 'scheduled', 'published', 'stopped']) assert.equal(canRewrite({ status }), false, status);
+  assert.equal(canRewrite({ status: 'draft', approval: { by: 'operator' } }), false);
+  assert.equal(canRewrite(undefined), false, '台帳に無い動画は状態が分からないので触らない');
 });

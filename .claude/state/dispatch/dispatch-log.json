@@ -22401,34 +22401,6 @@
       "commit": "eaf30b46cdf1"
     },
     {
-      "id": "DN-1490",
-      "at": "2026-12-25",
-      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
-      "kind": "制作",
-      "tier": "high",
-      "filed": "2026-12-18",
-      "executor": "Claude Code",
-      "session": "fa465be51775f295f50b6540",
-      "outcome": "observed",
-      "note": "2026-12-25 第10組 P109〜P120 の12本を運営者の承認で公開し本番反映（main bf10aee96・deploy exit 0）。本番で12ページ200・図24枚が原稿と一致・親講義6本から12本へリンク・サイトマップ12本・スマホ幅の明暗を目視。次は第11組 P121〜P132 の下書き。指示書と道具は手元の .tmp/dn1490-kit",
-      "verification": null,
-      "commit": "525209bdb734"
-    },
-    {
-      "id": "DN-1490",
-      "at": "2026-12-25",
-      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
-      "kind": "制作",
-      "tier": "high",
-      "filed": "2026-12-18",
-      "executor": "Claude Code",
-      "session": "fa465be51775f295f50b6540",
-      "outcome": "observed",
-      "note": "2026-12-25 運営者の依頼で、残り96本（第11〜18組）をワークフローで続けて下書きする。第11・12組 P121〜P144 の24本・図48枚は完了（ブランチ feature/practice-g11-18・未push・published: false）。一覧は同ブランチの計画書。公開と本番反映は別に承認を得る",
-      "verification": null,
-      "commit": "491354be1a9a"
-    },
-    {
       "id": "DN-1435",
       "at": "2026-12-25",
       "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
@@ -23245,6 +23217,20 @@
       "commit": "d3dba8412630"
     },
     {
+      "id": "DN-1490",
+      "at": "2026-12-25",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 第10組 P109〜P120 の12本を運営者の承認で公開し本番反映（main bf10aee96・deploy exit 0）。本番で12ページ200・図24枚が原稿と一致・親講義6本から12本へリンク・サイトマップ12本・スマホ幅の明暗を目視。次は第11組 P121〜P132 の下書き。指示書と道具は手元の .tmp/dn1490-kit",
+      "verification": null,
+      "commit": "525209bdb734"
+    },
+    {
       "id": "DN-1329",
       "at": "2026-12-25",
       "task": "資格をまたぐ添削の下書き役と確認役（tensaku-drafter・tensaku-qa と資格別プロファイル）を作る",
@@ -23315,6 +23301,92 @@
       "commit": "b440ae6dda46",
       "into": "DN-1543",
       "transfer": "標準図11枚は合格。残りは様式図（原本p360〜368）・記号欄・体感マット記号・設置撤去手順の配置図（p388〜393）の欠け"
+    },
+    {
+      "id": "DN-1409",
+      "at": "2026-12-25",
+      "task": "過去問の原典待ち（解説と図の要照合・コンクリート主任技士の令和6・7年度）を、原典が手に入ったものから照合する",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "2026-12-25 に書いた「主任技士の未収録22問は原典が手元にある」は誤り。22問は DN-0462（2026-09-30）で収録済みで、古い記述を見て書いた。残りは R6・R7 と解説・図の要照合",
+      "verification": null,
+      "commit": "c93bba08a2c8"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-25",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "g-02（コンクリート主任技士）の副題は「平成26〜令和5年度 303問」だが、303問は平成24年度からの数で、平成26年度からなら当時265問。サイトは現在 平成24〜令和5年度の334問。次の改版で年度と問題数を直す（KDP の変更なので承認待ち）",
+      "verification": null,
+      "commit": "c93bba08a2c8"
+    },
+    {
+      "id": "DN-0110",
+      "at": "2026-12-25",
+      "task": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-21",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "差し込み直しの道具を、台帳で下書きかつ未承認の動画だけに絞った。177本を検査し、対象20本・承認済みか制作済みで除外81本。概要欄140本の反映は承認待ちのまま",
+      "verification": null,
+      "commit": "c93bba08a2c8"
+    },
+    {
+      "id": "DN-1543",
+      "at": "2026-12-25",
+      "task": "基準書 tohoku/reference の 1 章が画面の目視判定で不合格（16-1）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-25",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "observed",
+      "note": "抜けていた様式図9枚・図記号の表2枚・手順図と凡例16枚・体感マットの記号の説明を入れた。検査20は図43件すべて合格、画面は390px・1280pxで38枚すべて表示・はみ出し0。残りは本番反映後の目視判定",
+      "verification": null,
+      "commit": "c93bba08a2c8"
+    },
+    {
+      "id": "DN-1358",
+      "at": "2026-12-25",
+      "task": "測量士の計算で、途中式つきの例が無い61の型を記事へ足す",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "done",
+      "note": "",
+      "verification": "61の型を数値の途中式つきでガイド3本に書いた。3本とも別の担当が全例題を再計算し指摘を反映。過去問などのリンク59件を実ページで確認。台帳の8章は covered",
+      "commit": "1290552ca08e",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1490",
+      "at": "2026-12-25",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 運営者の依頼で、残り96本（第11〜18組）をワークフローで続けて下書きする。第11・12組 P121〜P144 の24本・図48枚は完了（ブランチ feature/practice-g11-18・未push・published: false）。一覧は同ブランチの計画書。公開と本番反映は別に承認を得る",
+      "verification": null,
+      "commit": "491354be1a9a"
     }
   ]
 }

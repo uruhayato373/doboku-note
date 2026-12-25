@@ -7,6 +7,7 @@ import {
   figureKey,
   figureLedgerPath,
   figureRefsOf,
+  insertAnchoredFigures,
   isFigureCaption,
   loadFigureLedger,
   renderFigureImage,
@@ -176,4 +177,27 @@ test('施工管理基準の「図に示す各点」の図が、覆工コンク�
   const section = (id, title) => read(id).split(/\n(?=#{2,4} )/).find((s) => s.includes(title) && s.startsWith('###'));
   assert.match(section('8-4', '覆工コンクリート工'), /sokutei-p203-1\.webp/);
   assert.match(section('8-3', '吹付工'), /sokutei-p201-3\.webp/);
+});
+
+test('キャプションの無い図は、台帳の anchor の行の前後に入り、行が無ければ止まる（DN-1543）', () => {
+  const fig = (file, anchor, extra = {}) => ({ ...entry, file, anchor, ...extra });
+  const insert = (...figures) => insertAnchoredFigures('手順A\n\n手順B\n\n手順A', 'tohoku/reference', '1-3', { figures });
+  const order = (md) => md.split('\n').filter(Boolean).map((l) => l.match(/img\/([^"]+)/)?.[1] ?? l);
+  assert.deepEqual(
+    order(insert(fig('a.webp', { after: '手順A' }), fig('b.webp', { after: '手順A' }), fig('c.webp', { before: '手順A', nth: 2 }))),
+    ['手順A', 'a.webp', 'b.webp', '手順B', 'c.webp', '手順A'],
+  );
+  assert.equal(insert(fig('a.webp', { after: '手順A' }, { review: { status: 'draft' } })), '手順A\n\n手順B\n\n手順A');
+  assert.throws(() => insert(fig('a.webp', { after: '手順C' })), /置き場所/);
+  assert.deepEqual(validateFigureEntry(fig('a.webp', { after: '手順A' })), []);
+  assert.match(validateFigureEntry(fig('a.webp', { after: 'x', before: 'y' })).join(), /anchor/);
+});
+
+test('東北 16-1 の様式図・記号・手順図が、それぞれの場所にある（DN-1543）', () => {
+  const md = readFileSync('content/site/standards-articles/tohoku/reference/chapters/16-1.md', 'utf8'); // root-ok: テストはルートで走る
+  const at = (s) => { const i = md.indexOf(s); assert.ok(i >= 0, s); return i; };
+  assert.ok(at('fig-p0357-1.webp') < at('（設 置）第４'));
+  assert.ok(at('\\-356-') < at('fig-p0361-1.webp') && at('fig-p0361-1.webp') < at('\\-357-'));
+  assert.ok(at('(4)両車線通行止めの解除') < at('fig-p0392-1.webp') && at('fig-p0392-1.webp') < at('fig-p0392-2.webp'));
+  assert.equal(md.match(/<ArticleImage /g).length, 38);
 });

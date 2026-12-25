@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="楕円体高h、標高H、ジオイド高Nの関係。ジオイドが楕円体面より上ならNは正、下ならNは負で、どちらもH=h−N" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="13" fill="#1a3a5c">
+<defs><marker id="s" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto-start-reverse"><polygon points="0,0 8,3.5 0,7" fill="#1a3a5c"/></marker></defs>
+<rect x="10" y="10" width="380" height="225" rx="8" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="24" y="34" font-size="14" font-weight="bold" fill="#222">N が正：ジオイドが楕円体面より上</text>
+<line x1="24" y1="200" x2="300" y2="200" stroke="#2e6da4" stroke-width="2"/>
+<line x1="24" y1="152" x2="300" y2="152" stroke="#3a7d44" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="24" y1="65" x2="300" y2="65" stroke="#d4a017" stroke-width="2"/>
+<text x="306" y="69">地表の点</text>
+<text x="306" y="156">ジオイド</text>
+<text x="306" y="204">楕円体面</text>
+<line x1="70" y1="198" x2="70" y2="67" stroke="#1a3a5c" stroke-width="1.5" marker-start="url(#s)" marker-end="url(#s)"/>
+<text x="78" y="130">h（楕円体高）</text>
+<line x1="220" y1="150" x2="220" y2="67" stroke="#1a3a5c" stroke-width="1.5" marker-start="url(#s)" marker-end="url(#s)"/>
+<text x="228" y="112">H（標高）</text>
+<line x1="220" y1="198" x2="220" y2="154" stroke="#1a3a5c" stroke-width="1.5" marker-start="url(#s)" marker-end="url(#s)"/>
+<text x="228" y="180">N ＞ 0</text>
+<rect x="10" y="247" width="380" height="243" rx="8" fill="#f5f5f5" stroke="#d7d7d7" stroke-width="1.5"/>
+<text x="24" y="271" font-size="14" font-weight="bold" fill="#222">N が負：ジオイドが楕円体面より下</text>
+<line x1="24" y1="300" x2="300" y2="300" stroke="#d4a017" stroke-width="2"/>
+<line x1="24" y1="385" x2="300" y2="385" stroke="#2e6da4" stroke-width="2"/>
+<line x1="24" y1="430" x2="300" y2="430" stroke="#3a7d44" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="306" y="304">地表の点</text>
+<text x="306" y="389">楕円体面</text>
+<text x="306" y="434">ジオイド</text>
+<line x1="70" y1="383" x2="70" y2="302" stroke="#1a3a5c" stroke-width="1.5" marker-start="url(#s)" marker-end="url(#s)"/>
+<text x="78" y="348">h</text>
+<line x1="220" y1="428" x2="220" y2="302" stroke="#1a3a5c" stroke-width="1.5" marker-start="url(#s)" marker-end="url(#s)"/>
+<text x="228" y="348">H</text>
+<line x1="150" y1="428" x2="150" y2="387" stroke="#1a3a5c" stroke-width="1.5" marker-start="url(#s)" marker-end="url(#s)"/>
+<text x="158" y="413">N ＜ 0</text>
+<text x="200" y="473" text-anchor="middle" font-size="14" font-weight="bold">どちらの場合も H ＝ h − N</text>
+</svg>

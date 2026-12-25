@@ -31,7 +31,7 @@ import { writeMdxFile } from '../lib/mdx-io.mjs';
 import { prepareGroupedTable, projectGroupedChapter, groupedCoverageErrors, groupedArtifact } from '../lib/standards-grouped-tables.mjs';
 import { applyTableOverride, tableKey, tryGfmTable, tryStandardsList } from '../lib/standards-table.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
-import { RE_STANDARD_FIGURE_TITLE, figureLookup, isFigureCaption, renderFigureImage, tableFiguresOf } from '../lib/standards-figures.mjs';
+import { RE_STANDARD_FIGURE_TITLE, figureLookup, insertAnchoredFigures, isFigureCaption, renderFigureImage, tableFiguresOf } from '../lib/standards-figures.mjs';
 import { editionDuplicateOf } from '../../src/lib/standards-editions.mjs';
 import {
   AMENDMENT_BLOCK_END,
@@ -727,7 +727,7 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
     const amendmentPages = amendment?.byChapter.get(chapter.chapterId) ?? null;
     const rows = amendment?.rowsByChapter.get(chapter.chapterId) ?? [];
     const groupedRecords = overrides.documents?.[documentKey]?.tableLayout === 'grouped' ? [] : null;
-    const markdown = renderChapter(
+    const markdown = insertAnchoredFigures(renderChapter(
       documentKey === 'mlit/sekou-kanri-kijun' ? { ...chapter, nodes: sekouKanriNodes(chapter) } : chapter,
       tableOutcomes, tableOverrides, chapterTables,
       amendmentPages ? renderAmendmentNote(amendment, rows.length > 0) : null,
@@ -735,7 +735,7 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
       figureOf,
       transcribedTables,
       { standardFigureTitles: overrides.documents?.[`${document.agencyId}/${document.documentId}`]?.standardFigureTitles === true, groupedRecords },
-    );
+    ), documentKey, chapter.chapterId);
     verbatimTables.push(...chapterTables.map((table) => ({ ...table, document: `${document.agencyId}/${document.documentId}` })));
     const file = `chapters/${chapter.chapterId}.md`;
     if (write) writeMdxFile(join(outDir, file), markdown);
