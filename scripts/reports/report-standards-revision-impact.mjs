@@ -59,13 +59,15 @@ function traceMaterials(diff, impacts, document) {
   };
   const files = [NOTE_CONTENT_ROOT, join(REPO_ROOT, 'content', 'kindle')].flatMap((dir) => listFiles(dir, { ext: '.md', allowMissing: true }));
   const manuscripts = [];
-  if (affected.articles.size) for (const file of files) {
+  // 変わった条も読み直す記事も無ければ照合していないので、照合した本数は 0 と出す
+  const targets = affected.articles.size || affected.pages.size ? files : [];
+  for (const file of targets) {
     const reasons = manuscriptImpact(readFileSync(file, 'utf8'), affected);
     if (reasons.length) manuscripts.push({ file: relative(REPO_ROOT, file), reasons });
   }
   const products = productsContaining(new Set(manuscripts.map((m) => m.file)), readJson(REPO_ROOT, datasetPath('config.products')).products)
     .map((p) => ({ id: p.id, channel: p.channel, claimsPdf: /PDF/u.test(`${p.catalog?.title ?? ''}${p.catalog?.description ?? ''}`), descriptionNamesStandard: /仕様書/u.test(p.catalog?.description ?? '') }));
-  return { checkedManuscripts: files.length, manuscripts, products };
+  return { checkedManuscripts: targets.length, manuscripts, products };
 }
 
 export function run({ argv = [], quiet = false } = {}) {

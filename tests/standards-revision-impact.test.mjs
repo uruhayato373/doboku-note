@@ -1,11 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { diffEditions, referenceImpact, standardReferences } from '../scripts/lib/standards-revision-impact.mjs';
 import { figuresNear, manuscriptImpact, productsContaining } from '../scripts/lib/standards-revision-materials.mjs';
 import { run } from '../scripts/reports/report-standards-revision-impact.mjs';
+import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
 // 基準の改定で読み直す記事を拾う道具の契約（架空の版）。取得失敗・比較 0 を「変更なし」にしない。
 
@@ -74,6 +75,24 @@ test('CLI: 存在しない版・空のフォルダは exit 1 で「検査不成�
     assert.match(run({ argv: ['--old', empty], quiet: true }).stderr, /読めない章/u);
   } finally {
     rmSync(empty, { recursive: true, force: true });
+  }
+});
+
+test('CLI: 条が増えただけの改定でも、その章へリンクする原稿を照合する', () => {
+  const chapters = join(REPO_ROOT, 'content/site/standards-articles/mlit/common/chapters');
+  const old = mkdtempSync(join(tmpdir(), 'standards-added-'));
+  try {
+    cpSync(chapters, old, { recursive: true });
+    const file = join(old, '1-1.md');
+    const text = readFileSync(file, 'utf8');
+    const next = text.replace(/^### 1-1-1-2 [\s\S]*?(?=^### )/mu, '');
+    assert.notEqual(next, text);
+    writeFileSync(file, next);
+    const report = JSON.parse(run({ argv: ['--old', old, '--json'], quiet: true }).stdout);
+    assert.deepEqual(report.changes.map((c) => [c.number, c.state]), [['1-1-1-2', 'added']]);
+    assert.ok(report.materials.checkedManuscripts > 0);
+  } finally {
+    rmSync(old, { recursive: true, force: true });
   }
 });
 

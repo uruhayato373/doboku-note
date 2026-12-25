@@ -58,6 +58,17 @@ test('成功条件は100利用者・閲覧比5%以上・購入意向10人をす�
   assert.equal(summarizeQuizPremiumFunnel(snapshot(100, 200, 10)).status, 'ready');
 });
 
+test('技術士一次の演習は別に数え、合否の判定に混ぜない。記録が無い版は未取得とする', () => {
+  const base = snapshot(99, 200, 10);
+  assert.equal(summarizeQuizPremiumFunnel(base).peFirstStage, null);
+  const result = summarizeQuizPremiumFunnel({ ...base, peRows: [
+    { eventName: 'quiz_start', totalUsers: 40, eventCount: 60 },
+    { eventName: 'quiz_second_complete', totalUsers: 7, eventCount: 7 },
+  ] });
+  assert.deepEqual(result.peFirstStage, { quizUsers: 40, secondCompleteUsers: 7, writtenGuideUsers: 0 });
+  assert.equal(result.status, 'collecting');
+});
+
 test('未取得は0件でなくnot_measuredとして扱う', () => {
   const summary = summarizeQuizPremiumFunnel(null);
   assert.equal(summary.measured, false);
