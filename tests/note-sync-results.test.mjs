@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { classifyNoteSyncRun } from '../scripts/lib/note-sync-results.mjs';
+import { classifyNoteSyncRun, reconcileNoteSync } from '../scripts/lib/note-sync-results.mjs';
 
 const items = ['na1', 'nb2', 'nc3', 'nd4'].map((noteId) => ({ noteId, path: `article/${noteId}`, parts: ['body'] }));
 
@@ -58,4 +58,15 @@ test('時間切れの当人は再試行せず、後続の未着手だけを次�
   assert.deepEqual(classifyNoteSyncRun(items, log.split('[done]')[0]).remaining, []);
   assert.deepEqual(classifyNoteSyncRun(items, log + '\n[article] nc3').remaining, []);
   assert.deepEqual(classifyNoteSyncRun(items, log.replace('TIMEOUT] nb2', 'TIMEOUT] na1')).remaining, []);
+});
+
+test('選んだ記事が更新・失敗・次回へのどれか 1 つに入っているときだけ、件数が合ったと判定する（DN-1357）', () => {
+  const [a, b, c, d] = items;
+  assert.equal(reconcileNoteSync(items, { updated: [a], failed: [b], deferred: [c, d] }).ok, true);
+  const lost = reconcileNoteSync(items, { updated: [a], failed: [b], deferred: [c] });
+  assert.equal(lost.ok, false);
+  assert.deepEqual(lost.missing, [d]);
+  const twice = reconcileNoteSync(items, { updated: [a], failed: [a, b], deferred: [c, d] });
+  assert.deepEqual(twice.duplicated, [a.path]);
+  assert.deepEqual(reconcileNoteSync([a], { updated: [a, b] }).unexpected, [b.path]);
 });

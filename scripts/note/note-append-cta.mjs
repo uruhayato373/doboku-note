@@ -29,6 +29,7 @@ import { mkdirSync } from 'node:fs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -67,6 +68,7 @@ try {
   console.log('[1] account gate OK (dobokunote)');
 
   // 2. 既存記事の編集画面（/new ではない）
+  await requireNoStrayDraft(ctx, NOTE);
   await page.goto(`https://editor.note.com/notes/${NOTE}/edit`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(3500);
   try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); }

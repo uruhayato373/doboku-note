@@ -18,6 +18,8 @@ import { cardifyBareUrls } from '../lib/note-cardify.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { strayDraftVerdict } from '../lib/note-draft-guard.mjs';
+import { readNoteAsAuthor } from '../lib/note-tag-editor.mjs';
 
 /**
  * 公開済み note 記事の「指定した範囲だけ」を更新する。
@@ -813,6 +815,8 @@ async function runSpec(page, specArg) {
   if (spec.note && spec.note !== noteId) throw new Error(`spec.note(${spec.note}) != article.noteId(${noteId})`);
 
   console.log(`[prep] note=${noteId} article=${spec.article} operations=${spec.operations.length} mode=${COMMIT ? 'COMMIT' : 'DRY-READONLY'}`);
+  // 下書きが残る記事では、エディタが公開版でなく下書きを開く。全操作が反映済みの下書き（この処理の中断の続き）だけ公開を再開する
+  const draftBefore = COMMIT ? strayDraftVerdict(await readNoteAsAuthor(page.context(), noteId)) : { ok: true };
   await openEditor(page, noteId);
   const before = await editorState(page);
   if (before.chars < 300) throw new Error(`本文が短すぎる（chars=${before.chars}）`);
@@ -850,6 +854,7 @@ async function runSpec(page, specArg) {
     console.log('[skip] 全 operation が既に反映済み。更新しない。');
     return { noteId, changed: false, planned: 0, attachments: attachmentsBefore.hrefs.length };
   } else {
+    if (!draftBefore.ok) throw new Error(`stray-draft ${noteId}: ${draftBefore.reason}`);
     for (const [index, op] of spec.operations.entries()) {
       const result = await preflight(page, op);
       if (result.already) continue;

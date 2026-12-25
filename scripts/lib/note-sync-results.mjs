@@ -56,3 +56,18 @@ export function classifyNoteSyncRun(items, text) {
   }
   return { updated, failed, deferred, remaining, attempted: Object.keys(results).length, dailyLimit: limitIndex >= 0, launchBlocked };
 }
+
+/**
+ * 選んだ記事がすべて「更新・失敗・次回へ」のどれか 1 つに入っているかを照合する（DN-1357）。
+ * 途中で止めた回に、記録のどこにも出ない記事があると「残り 0」に見えて次回の確認から漏れる。
+ * @returns {{ ok: boolean, missing: any[], duplicated: string[], unexpected: string[] }} missing は選んだのに行き先の無い記事そのもの
+ */
+export function reconcileNoteSync(selected, { updated = [], failed = [], deferred = [] }) {
+  const seen = new Map();
+  for (const x of [...updated, ...failed, ...deferred]) seen.set(x.path, (seen.get(x.path) ?? 0) + 1);
+  const want = new Set(selected.map((x) => x.path));
+  const missing = selected.filter((x) => !seen.has(x.path));
+  const duplicated = [...seen].filter(([, n]) => n > 1).map(([path]) => path);
+  const unexpected = [...seen.keys()].filter((path) => !want.has(path));
+  return { ok: !missing.length && !duplicated.length && !unexpected.length, missing, duplicated, unexpected };
+}

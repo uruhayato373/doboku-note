@@ -33,6 +33,7 @@ import { todayJst } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const DONE_LOG = join(ROOT, '.claude/state/note-swap-banner-done.json');
 const NEW_PROSE_PREFIX = 'この教材は、技術士（総合技術監理部門）を持つ';
@@ -1015,6 +1016,7 @@ async function verifyPublishedBody(noteId, { requireNewProse = true, requirePop 
 
 async function processArticle(page, article) {
   console.log(`\n[article] ${article.noteId} — ${article.relativePath}`);
+  await requireNoStrayDraft(page.context(), article.noteId);
   await page.goto(`https://editor.note.com/notes/${article.noteId}/edit/`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   try {
     await page.waitForSelector('[contenteditable=true]', { timeout: 30000 });

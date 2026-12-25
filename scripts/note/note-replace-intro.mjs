@@ -26,6 +26,7 @@ import { publishLive } from '../lib/note-live-publish.mjs';
 import { recordPublishedHash, recordPublishedAssetHash, loadState, bodyHash } from '../lib/note-republish-hash.mjs';
 import { introRangeEndpoints, headingsDiff } from '../lib/note-intro-range.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const argv = process.argv.slice(2);
 const val = (k) => (argv.includes(k) ? argv[argv.indexOf(k) + 1] : null);
@@ -104,6 +105,7 @@ async function deleteBlocksDesc(page, idxs) {
 async function processArticle(page, src) {
   const { body: tokenMd, images, missing } = extractBodyImages(src.introMd, dirname(src.abs), { render: true });
   if (missing.length) throw new Error(`冒頭の画像がローカルに無い: ${missing.join(' / ')}`);
+  await requireNoStrayDraft(page.context(), src.noteId);
   await page.goto(`https://editor.note.com/notes/${src.noteId}/edit`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); await sleep(2500);
   const before = await snap(page);

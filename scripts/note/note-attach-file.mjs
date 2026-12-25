@@ -36,6 +36,7 @@ import { listAttachedFiles, countEmbeds, saveAttachmentDraft, countLiveAttachmen
 import { boundaryVerdict, findArticleForNote, freeAttachmentNames, frontmatterValue, readBoundarySeq, resolvePaidBoundary } from '../lib/note-paid-boundary.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 
 const argv = process.argv.slice(2);
@@ -86,7 +87,8 @@ try {
   if (!acct) { console.error('ABORT: account != dobokunote'); await ctx.close(); process.exit(2); }
   console.log('[1] account gate OK');
 
-  // エディタ
+  // エディタ（--draft-only で下書きに付けた続きは、中身を確かめたうえで --allow-draft を付けて開く）
+  if (MUTATE && !argv.includes('--allow-draft')) await requireNoStrayDraft(ctx, NOTE);
   await page.goto(`https://editor.note.com/notes/${NOTE}/edit/`, { waitUntil: 'domcontentloaded', timeout: 60000 }); await sleep(3000);
   try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); }
   catch { console.error('ABORT: editor not loaded'); await ctx.close(); process.exit(3); }
