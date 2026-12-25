@@ -19,7 +19,7 @@ import { overlappingPairs, trafficWindows } from '../lib/note-traffic-window.mjs
 import { classifySale, loadLineupConfig } from '../lib/product-lineup.mjs';
 import { NOTE_CONTENT_ROOT, REPO_ROOT } from '../lib/repository-paths.mjs';
 import { qualificationKey } from '../lib/sales-by-qualification.mjs';
-import { toLedgerProductId } from '../lib/sales-normalize.mjs';
+import { canonicalizeProductId } from '../lib/sales-normalize.mjs';
 import { salesByForm } from '../lib/sales-window.mjs';
 
 const f = parseCliArgs({ windows: { type: 'string' }, changed: { type: 'string' }, articles: { type: 'string' }, products: { type: 'string', default: '' } });
@@ -62,7 +62,7 @@ for (const w of rows) {
   }
   const all = sold(w, () => true);
   console.log(`- 販売（${all.complete ? '確定' : `途中: ${all.unsettled.join('・')} が未確定。0 件は販売なしを意味しない`}）`);
-  for (const id of products) console.log(`  - ${id}: ${show(sold(w, (s) => s.productId === toLedgerProductId(id)))}`);
+  for (const id of products) console.log(`  - ${id}: ${show(sold(w, (s) => canonicalizeProductId(s.productId) === canonicalizeProductId(id)))}`);
   for (const q of quals) console.log(`  - 資格の合計 ${q}: ${show(sold(w, (s) => qualificationKey(classifySale(lineup, s.productId)) === q))}`);
 }
 const lacking = rows.filter((w) => w.state !== 'ok');

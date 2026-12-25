@@ -63,7 +63,8 @@ test('期間比較は形式ごとに数え、未確定の月にかかる期間�
 });
 
 test('前年同期は台帳の開始日で切り詰め、当年側も同じ月日から比べる', () => {
-  assert.deepEqual(priorYearWindow({ startDate: '2027-05-01', endDate: '2027-07-31' }, '2026-05-11'), { window: { startDate: '2026-05-11', endDate: '2026-07-31' }, truncated: true, alignedStart: '2027-05-11' });
+  assert.deepEqual(priorYearWindow({ startDate: '2027-05-01', endDate: '2027-07-31' }, '2026-05-11'), { window: { startDate: '2026-05-11', endDate: '2026-07-31' }, truncated: true, current: { startDate: '2027-05-11', endDate: '2027-07-31' } });
+  assert.deepEqual(priorYearWindow({ startDate: '2026-12-20', endDate: '2027-01-10' }, '2025-12-25').current, { startDate: '2026-12-25', endDate: '2027-01-10' }, '年をまたいでも当年側の年がずれない');
   assert.equal(priorYearWindow({ startDate: '2027-01-01', endDate: '2027-01-31' }, '2026-05-11').window, null);
 });
 

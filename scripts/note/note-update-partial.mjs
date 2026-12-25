@@ -34,6 +34,7 @@ import { readNoteAsAuthor } from '../lib/note-tag-editor.mjs';
  * npm run note-update-partial -- --spec .tmp/note-partial/example.json --commit
  * npm run note-update-partial -- --list .tmp/note-partial/specs.list.txt --commit
  * npm run note-update-partial -- --spec <spec> --commit --paid-line-bottom   # 有料記事の境界 line を末尾の直前へ置き直して公開（末尾だけ有料の記事用）
+ * npm run note-update-partial -- --spec <spec> --commit --resume-draft      # 中断した更新の下書きが残る記事で、下書きの中身を編集画面で確かめたあとに公開だけ再開する
  * npm run note-update-partial -- --spec <spec> --commit --trial-line-bottom # 会員記事のほぼ全文プレビューを保持（memberTrial: bottom でも有効）
  */
 
@@ -44,6 +45,7 @@ const LIST_ARG = getArg('--list');
 const LIMIT = Number.parseInt(getArg('--limit') || '0', 10);
 const START = Number.parseInt(getArg('--start') || '1', 10);
 const COMMIT = argv.includes('--commit');
+const RESUME_DRAFT = argv.includes('--resume-draft');
 if ((!SPEC_ARG && !LIST_ARG) || (SPEC_ARG && LIST_ARG)) {
   console.error('required: exactly one of --spec <path.json> / --list <path.txt> [--start N] [--limit N] [--commit]');
   process.exit(1);
@@ -815,7 +817,7 @@ async function runSpec(page, specArg) {
   if (spec.note && spec.note !== noteId) throw new Error(`spec.note(${spec.note}) != article.noteId(${noteId})`);
 
   console.log(`[prep] note=${noteId} article=${spec.article} operations=${spec.operations.length} mode=${COMMIT ? 'COMMIT' : 'DRY-READONLY'}`);
-  // 下書きが残る記事では、エディタが公開版でなく下書きを開く。全操作が反映済みの下書き（この処理の中断の続き）だけ公開を再開する
+  // 下書きが残る記事では、エディタが公開版でなく下書きを開く。公開の再開は --resume-draft のときだけ（別の処理の下書きがたまたま同じ文言を含むと、下書きの全文が公開される）
   const draftBefore = COMMIT ? strayDraftVerdict(await readNoteAsAuthor(page.context(), noteId)) : { ok: true };
   await openEditor(page, noteId);
   const before = await editorState(page);
@@ -862,6 +864,7 @@ async function runSpec(page, specArg) {
       await sleep(350);
     }
   }
+  if (!draftBefore.ok && !RESUME_DRAFT) throw new Error(`stray-draft ${noteId}: ${draftBefore.reason}（中身を確かめたうえで再開するなら --resume-draft）`);
   const after = await editorState(page);
   const attachmentsAfter = await attachmentSnapshot(page);
   const verification = await verifyOperations(page, spec);

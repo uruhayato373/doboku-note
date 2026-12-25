@@ -16,7 +16,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { classifySale, joinSaleProduct, loadLineupConfig } from '../lib/product-lineup.mjs';
-import { toLedgerProductId } from '../lib/sales-normalize.mjs';
+import { canonicalizeProductId } from '../lib/sales-normalize.mjs';
 import { qualificationKey } from '../lib/sales-by-qualification.mjs';
 import { FORM_LABELS, priorYearWindow, saleForm, salesByForm, salesByWeeksToExam } from '../lib/sales-window.mjs';
 import { changeLabel, concurrentChanges } from '../lib/product-change-log.mjs';
@@ -60,12 +60,12 @@ if (f.weeks) {
 } else {
   const windows = { pre: range('pre'), post: range('post') };
   const summarize = (window, extra = () => true) => salesByForm({ sales, months, window, include: (s) => include(s) && extra(s), formOf });
-  const isTarget = (s) => s.productId === toLedgerProductId(f.product);
+  const isTarget = (s) => canonicalizeProductId(s.productId) === canonicalizeProductId(f.product);
   out.pre = summarize(windows.pre);
   out.post = summarize(windows.post);
   if (f.product) out.product = { id: f.product, pre: summarize(windows.pre, isTarget), post: summarize(windows.post, isTarget) };
   const prior = priorYearWindow(windows.post, ledgerFrom);
-  out.priorYear = prior.window ? { ...prior, sales: summarize(prior.window) } : prior;
+  out.priorYear = prior.window ? { ...prior, sales: summarize(prior.window), currentSales: summarize(prior.current) } : prior;
   const inQual = (c) => { const p = byId.get(c.productId); return p ? !quals || quals.includes(p.qualification) : false; };
   const [kinds, day] = String(f.changed ?? '').split(':');
   if (f.changed && !DAY.test(day ?? '')) stop('--changed は 種類[+種類]:YYYY-MM-DD（種類は price・title・description・members）');
@@ -80,7 +80,11 @@ if (f.weeks) {
   out.versions = log.versions;
 }
 
-if (f.json) { process.stdout.write(`${JSON.stringify(out, null, 2)}\n`); process.exit(0); }
+if (f.json) {
+  // 書き終わる前に exit すると、パイプの先で JSON が途中で切れる
+  await new Promise((done) => { process.stdout.write(`${JSON.stringify(out, null, 2)}\n`, done); });
+  process.exit(0);
+}
 if (out.weeks) {
   console.log(`## 試験までの週数ごとの販売（台帳は ${ledgerFrom} から。それより前は未計測）`);
   for (const [i, c] of out.weeks.current.entries()) {
@@ -91,6 +95,7 @@ if (out.weeks) {
   console.log(`## 期間の比較${quals ? `（${quals.join('・')}）` : ''}`);
   console.log(line('前', out.pre)); console.log(line('後', out.post));
   if (out.product) { console.log(line(`${out.product.id} 前`, out.product.pre)); console.log(line(`${out.product.id} 後`, out.product.post)); }
+  if (out.priorYear.truncated && out.priorYear.window) console.log(line('後のうち前年と比べる分', out.priorYear.currentSales));
   console.log(out.priorYear.window ? line(`前年同期${out.priorYear.truncated ? '（台帳の開始日から）' : ''}`, out.priorYear.sales) : `- 前年同期: 未計測（台帳は ${ledgerFrom} から）`);
   console.log(`\n## 同じ期間の変更（公開状態の記録 ${out.versions} 版から）\n${out.changes.isolated ? '- ほかの変更は見つからない' : `- 単独の効果と読めない: ${out.changes.reasons.join(' / ')}`}`);
   for (const c of out.changes.changes) console.log(`- ${c.productId ?? c.key}: ${changeLabel(c.kind)}${c.kind === 'members' || c.kind === 'price' ? ` ${c.from} → ${c.to}` : ''}（${c.changedAfter} の取得後〜${c.observedBy} の取得まで）`);

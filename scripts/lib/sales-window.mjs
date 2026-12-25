@@ -45,14 +45,17 @@ export function salesByForm({ sales, months, window, include, formOf }) {
   return { window, days: windowDays(window), complete: unsettled.length === 0, unsettled, forms, total };
 }
 
-/** 前年同期間。台帳の開始日より前にかかる分は切り詰め、切り詰めたことを返す（取得前を 0 と読まない） */
+/**
+ * 前年同期間。台帳の開始日より前にかかる分は切り詰め、切り詰めたことを返す（取得前を 0 と読まない）。
+ * 切り詰めたときの current は、同じ月日から数え直した当年側の期間（比べるのはこちら。元の期間と並べると日数が違う）
+ */
 export function priorYearWindow(window, ledgerFrom) {
   const back = (d) => `${Number(d.slice(0, 4)) - 1}${d.slice(4) === '-02-29' ? '-02-28' : d.slice(4)}`;
   const full = { startDate: back(window.startDate), endDate: back(window.endDate) };
   if (full.endDate < ledgerFrom) return { window: null, truncated: true };
-  if (full.startDate >= ledgerFrom) return { window: full, truncated: false };
-  // 比べる相手も同じ日数になるよう、当年側も同じ月日から数える
-  return { window: { startDate: ledgerFrom, endDate: full.endDate }, truncated: true, alignedStart: `${window.startDate.slice(0, 4)}${ledgerFrom.slice(4)}` };
+  if (full.startDate >= ledgerFrom) return { window: full, truncated: false, current: window };
+  const forward = `${Number(ledgerFrom.slice(0, 4)) + 1}${ledgerFrom.slice(4) === '-02-29' ? '-03-01' : ledgerFrom.slice(4)}`;
+  return { window: { startDate: ledgerFrom, endDate: full.endDate }, truncated: true, current: { startDate: forward, endDate: window.endDate } };
 }
 
 /** 試験日から数えた週（1 = 試験日の前日〜7日前）ごとの販売。試験日当日以降は含めない */
