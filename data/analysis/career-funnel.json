@@ -1,345 +1,321 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T00:03:50.543Z",
+  "generatedAt": "2026-12-25T01:00:05.517Z",
   "windows": {
     "ga4": {
-      "start": "2026-11-20",
-      "end": "2026-12-17"
+      "start": "2026-11-27",
+      "end": "2026-12-24"
     },
     "gsc": {
-      "start": "2026-11-17",
-      "end": "2026-12-14"
+      "start": "2026-11-24",
+      "end": "2026-12-21"
     },
     "aligned": false,
     "usable": true
   },
   "inputs": {
-    "ga4Label": "data/ga4/reports/2026-12-18.json#cta-clicks-by-label",
-    "ga4Placement": "data/ga4/reports/2026-12-18.json#cta-clicks-by-placement",
-    "ga4ByPage": "data/ga4/reports/2026-12-18.json#affiliate-by-page",
-    "ga4Device": "data/ga4/reports/2026-12-18.json#cta-clicks-by-device",
-    "ga4Page": "data/ga4/reports/2026-12-18.json#page",
-    "gscPageQuery": "data/gsc/reports/2026-12-18.json#page-query",
+    "ga4Label": "data/ga4/reports/2026-12-25.json#cta-clicks-by-label",
+    "ga4Placement": "data/ga4/reports/2026-12-25.json#cta-clicks-by-placement",
+    "ga4ByPage": "data/ga4/reports/2026-12-25.json#affiliate-by-page",
+    "ga4Device": "data/ga4/reports/2026-12-25.json#cta-clicks-by-device",
+    "ga4Page": "data/ga4/reports/2026-12-25.json#page",
+    "gscPageQuery": "data/gsc/reports/2026-12-25.json#page-query",
     "a8": "data/a8/report-log.json",
     "afb": null
   },
   "coverage": {
-    "docMetaIndexTotal": 1896,
-    "careerArticles": 49,
-    "siteMdxScanned": 1936,
+    "docMetaIndexTotal": 2032,
+    "careerArticles": 50,
+    "siteMdxScanned": 2097,
     "extraLinkSourcesScanned": 1,
-    "gscRowsTotal": 8861,
-    "gscRowsMatchedCareer": 289,
-    "ga4LabelRowsMatched": 18,
-    "ga4PlacementRowsMatched": 37,
-    "careerArticlesInGa4Top": 21,
+    "gscRowsTotal": 8373,
+    "gscRowsMatchedCareer": 271,
+    "ga4LabelRowsMatched": 14,
+    "ga4PlacementRowsMatched": 29,
+    "careerArticlesInGa4Top": 23,
     "noteCareerArticles": 24
   },
   "funnel": {
     "highIntentQuery": {
-      "impressions": 717,
-      "clicks": 7,
+      "impressions": 594,
+      "clicks": 8,
       "rows": [
         {
           "query": "公務員 土木 年収",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/public-engineer-salary-table",
-          "impressions": 42,
+          "impressions": 35,
           "clicks": 0,
-          "position": 19.214285714285715
-        },
-        {
-          "query": "技術士 実務経験 公務員",
-          "url": "https://doboku-note.com/exam/pe-construction/guide/public-servant-merit",
-          "impressions": 40,
-          "clicks": 0,
-          "position": 8.525
+          "position": 19.771428571428572
         },
         {
           "query": "建築施工管理技士 50代 転職 厳しい",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/age-career",
-          "impressions": 31,
+          "impressions": 27,
           "clicks": 0,
-          "position": 9.483870967741936
+          "position": 9.703703703703704
         },
         {
-          "query": "施工管理 転職エージェント おすすめ",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
-          "impressions": 25,
+          "query": "技術士 実務経験 公務員",
+          "url": "https://doboku-note.com/exam/pe-construction/guide/public-servant-merit",
+          "impressions": 27,
           "clicks": 0,
-          "position": 67.2
+          "position": 8.037037037037038
         },
         {
           "query": "公務員 土木 転職 後悔",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/quit-public-engineer",
           "impressions": 24,
           "clicks": 1,
-          "position": 10.458333333333334
+          "position": 11.166666666666666
         },
         {
           "query": "施工管理 転職エージェント",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
           "impressions": 24,
           "clicks": 0,
-          "position": 56.5
+          "position": 53.541666666666664
         },
         {
-          "query": "rccm 受験資格 公務員",
-          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
-          "impressions": 23,
+          "query": "施工管理 転職エージェント おすすめ",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
+          "impressions": 22,
           "clicks": 0,
-          "position": 8.130434782608695
-        },
-        {
-          "query": "rccm 公務員",
-          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
-          "impressions": 20,
-          "clicks": 1,
-          "position": 9
+          "position": 63.04545454545455
         },
         {
           "query": "施工管理 転職サイト おすすめ",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
-          "impressions": 19,
+          "impressions": 21,
           "clicks": 0,
-          "position": 32.21052631578947
-        },
-        {
-          "query": "施工管理転職エージェント",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
-          "impressions": 16,
-          "clicks": 0,
-          "position": 62.75
-        },
-        {
-          "query": "建設 転職 エージェント 評判",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
-          "impressions": 15,
-          "clicks": 0,
-          "position": 43.8
+          "position": 30.666666666666668
         },
         {
           "query": "公務員 土木 資格 おすすめ",
           "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
-          "impressions": 14,
+          "impressions": 18,
           "clicks": 2,
-          "position": 4
-        },
-        {
-          "query": "土木公務員 資格",
-          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
-          "impressions": 14,
-          "clicks": 1,
-          "position": 5.571428571428571
+          "position": 4.277777777777778
         },
         {
           "query": "公務員土木年収",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/public-engineer-salary-table",
           "impressions": 14,
           "clicks": 0,
-          "position": 14.357142857142858
+          "position": 16.92857142857143
         },
         {
-          "query": "土木 公務員 年収",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/public-engineer-salary-table",
-          "impressions": 13,
+          "query": "rccm 受験資格 公務員",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
+          "impressions": 14,
           "clicks": 0,
-          "position": 7.615384615384615
+          "position": 8.571428571428571
         },
         {
-          "query": "土木公務員 年収",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/public-engineer-salary-table",
+          "query": "土木公務員 資格",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
+          "impressions": 12,
+          "clicks": 1,
+          "position": 5.583333333333333
+        },
+        {
+          "query": "建設 転職 エージェント 評判",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
           "impressions": 12,
           "clicks": 0,
-          "position": 8.25
-        },
-        {
-          "query": "施工管理 転職理由",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/interview",
-          "impressions": 11,
-          "clicks": 0,
-          "position": 38.63636363636363
-        },
-        {
-          "query": "2級土木施工管理技士 年収",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-path",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 24.8
-        },
-        {
-          "query": "土木施工管理技士 年収",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-path",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 18.8
-        },
-        {
-          "query": "1級建築施工管理技士 年収",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-salary",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 22.3
-        },
-        {
-          "query": "公務員 土木 資格",
-          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
-          "impressions": 10,
-          "clicks": 0,
-          "position": 5
-        },
-        {
-          "query": "土木職 公務員 資格",
-          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
-          "impressions": 9,
-          "clicks": 0,
-          "position": 7.888888888888889
-        },
-        {
-          "query": "現場監督 転職エージェント",
-          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
-          "impressions": 8,
-          "clicks": 0,
-          "position": 22.875
+          "position": 41.75
         },
         {
           "query": "転職エージェント 施工管理",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
-          "impressions": 8,
+          "impressions": 12,
           "clicks": 0,
-          "position": 50.625
+          "position": 45.166666666666664
+        },
+        {
+          "query": "rccm 公務員",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
+          "impressions": 11,
+          "clicks": 1,
+          "position": 8.181818181818182
+        },
+        {
+          "query": "施工管理転職エージェント",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
+          "impressions": 10,
+          "clicks": 0,
+          "position": 60.6
+        },
+        {
+          "query": "施工管理 転職理由",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/interview",
+          "impressions": 9,
+          "clicks": 0,
+          "position": 36.55555555555556
         },
         {
           "query": "一級 土木施工管理技士 公務員",
           "url": "https://doboku-note.com/exam/civil-construction-1/guide/public-servant-merit",
+          "impressions": 9,
+          "clicks": 0,
+          "position": 7.333333333333333
+        },
+        {
+          "query": "公務員 土木職 資格",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
+          "impressions": 9,
+          "clicks": 0,
+          "position": 5.222222222222222
+        },
+        {
+          "query": "土木公務員 年収",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/public-engineer-salary-table",
           "impressions": 8,
           "clicks": 0,
-          "position": 7.375
+          "position": 7.125
+        },
+        {
+          "query": "現場監督 年収 上げる方法",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/salary-up",
+          "impressions": 8,
+          "clicks": 0,
+          "position": 12.75
+        },
+        {
+          "query": "公務員 土木 資格",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
+          "impressions": 8,
+          "clicks": 0,
+          "position": 4.875
+        },
+        {
+          "query": "建築建設 転職エージェント おすすめ",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 8.857142857142858
+        },
+        {
+          "query": "土木 公務員 資格",
+          "url": "https://doboku-note.com/exam/pe-comprehensive-management/guide/public-engineer-qualification-map",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 4.571428571428571
+        },
+        {
+          "query": "技術士業務経歴公務員",
+          "url": "https://doboku-note.com/exam/pe-construction/guide/public-servant-merit",
+          "impressions": 7,
+          "clicks": 0,
+          "position": 13.857142857142858
+        },
+        {
+          "query": "現場監督 転職エージェント",
+          "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-agent-comparison",
+          "impressions": 6,
+          "clicks": 0,
+          "position": 21.5
         }
       ]
     },
     "internalLinks": {
-      "market-value": 56,
-      "career-path": 77,
-      "service-choice": 12,
+      "market-value": 54,
+      "career-path": 84,
+      "service-choice": 14,
       "quit": 14,
       "application": 14
     },
     "affiliateCta": {
       "byPlacement": {
-        "article-banner": {
-          "impressions": 34937,
-          "clicks": 29
-        },
-        "article-banner-2": {
-          "impressions": 24978,
-          "clicks": 3
-        },
         "article-rail": {
-          "impressions": 22698,
-          "clicks": 7
-        },
-        "article-rail-2": {
-          "impressions": 19670,
-          "clicks": 0
-        },
-        "article-banner-end": {
-          "impressions": 12224,
+          "impressions": 17719,
           "clicks": 4
         },
-        "article-banner-3": {
-          "impressions": 5130,
+        "article-banner": {
+          "impressions": 16004,
+          "clicks": 16
+        },
+        "article-rail-2": {
+          "impressions": 15250,
+          "clicks": 0
+        },
+        "article-banner-2": {
+          "impressions": 10748,
           "clicks": 1
         },
-        "article-rail-3": {
-          "impressions": 2069,
+        "article-banner-end": {
+          "impressions": 8007,
           "clicks": 2
         },
         "standards-rail": {
-          "impressions": 1529,
+          "impressions": 1475,
           "clicks": 0
         },
-        "article-rail-4": {
-          "impressions": 1353,
+        "article-banner-3": {
+          "impressions": 1228,
           "clicks": 0
         },
         "standards-rail-2": {
-          "impressions": 1232,
-          "clicks": 0
-        },
-        "category-sidebar": {
-          "impressions": 993,
+          "impressions": 1173,
           "clicks": 0
         },
         "standards-list-rail": {
-          "impressions": 865,
+          "impressions": 744,
           "clicks": 0
         },
-        "category-mobile": {
-          "impressions": 758,
-          "clicks": 0
-        },
-        "standards-inline": {
-          "impressions": 630,
+        "category-sidebar": {
+          "impressions": 724,
           "clicks": 0
         },
         "standards-list-end": {
-          "impressions": 622,
+          "impressions": 527,
           "clicks": 0
         },
-        "standards-inline-2": {
-          "impressions": 361,
+        "standards-inline": {
+          "impressions": 370,
           "clicks": 0
         },
-        "tool-end": {
-          "impressions": 304,
-          "clicks": 2
+        "category-mobile": {
+          "impressions": 330,
+          "clicks": 0
         },
         "standards-end": {
-          "impressions": 292,
+          "impressions": 288,
           "clicks": 0
         },
         "standards-list-rail-2": {
-          "impressions": 281,
+          "impressions": 236,
           "clicks": 0
         },
-        "standards-inline-3": {
-          "impressions": 217,
+        "standards-inline-2": {
+          "impressions": 214,
           "clicks": 0
         },
         "search-rail": {
-          "impressions": 215,
+          "impressions": 197,
           "clicks": 0
         },
-        "standards-rail-fill": {
-          "impressions": 173,
+        "tool-end": {
+          "impressions": 137,
+          "clicks": 1
+        },
+        "standards-inline-3": {
+          "impressions": 127,
           "clicks": 0
         },
         "topic-rail": {
-          "impressions": 62,
-          "clicks": 0
-        },
-        "standards-rail-3": {
-          "impressions": 52,
+          "impressions": 68,
           "clicks": 0
         },
         "home-section": {
-          "impressions": 36,
+          "impressions": 28,
           "clicks": 0
         },
         "topic-end": {
-          "impressions": 11,
+          "impressions": 7,
           "clicks": 0
         },
         "tool-inline": {
           "impressions": 4,
-          "clicks": 0
-        },
-        "article-mid": {
-          "impressions": 2,
-          "clicks": 0
-        },
-        "article-rail-fill": {
-          "impressions": 1,
           "clicks": 0
         },
         "laws-list-end": {
@@ -349,53 +325,49 @@
       },
       "byLabel": {
         "BuildJob-sidebar": {
-          "impressions": 60235,
-          "clicks": 35
+          "impressions": 35130,
+          "clicks": 19
         },
         "RsgKensetsu-sidebar": {
-          "impressions": 21633,
+          "impressions": 13267,
+          "clicks": 0
+        },
+        "Constwork-sidebar": {
+          "impressions": 11048,
           "clicks": 1
         },
         "DainishinsotsuNeo-sidebar": {
-          "impressions": 21400,
-          "clicks": 4
-        },
-        "Constwork-sidebar": {
-          "impressions": 16696,
-          "clicks": 3
-        },
-        "DXConsulting-sidebar": {
-          "impressions": 4269,
+          "impressions": 6790,
           "clicks": 2
         },
-        "KensetsuJobs-sidebar": {
-          "impressions": 3579,
-          "clicks": 1
+        "DXConsulting-sidebar": {
+          "impressions": 3853,
+          "clicks": 2
         },
         "MyVisionAgent-sidebar": {
-          "impressions": 3180,
+          "impressions": 2913,
+          "clicks": 0
+        },
+        "KensetsuJobs-sidebar": {
+          "impressions": 2377,
+          "clicks": 0
+        },
+        "SamuraiJob-sidebar": {
+          "impressions": 126,
           "clicks": 0
         },
         "NewMA-sidebar": {
-          "impressions": 377,
-          "clicks": 2
-        },
-        "SamuraiJob-sidebar": {
-          "impressions": 294,
+          "impressions": 70,
           "clicks": 0
         },
         "KenchikuTenshoku-sidebar": {
-          "impressions": 35,
-          "clicks": 0
-        },
-        "ビルドジョブ": {
-          "impressions": 2,
+          "impressions": 32,
           "clicks": 0
         }
       },
-      "totalImpressions": 131700,
-      "totalClicks": 48,
-      "ctr": 0.00036446469248291574,
+      "totalImpressions": 75606,
+      "totalClicks": 24,
+      "ctr": 0.00031743512419649236,
       "notSet": [],
       "byRule": [
         {
@@ -409,7 +381,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 112,
+            "impressions": 106,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -437,7 +409,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 40,
+            "impressions": 30,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -493,7 +465,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 732,
+            "impressions": 448,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -521,7 +493,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 703,
+            "impressions": 285,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -549,7 +521,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 30,
+            "impressions": 53,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -577,7 +549,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 5,
+            "impressions": 2,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -661,7 +633,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 35,
+            "impressions": 27,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -717,7 +689,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 11,
+            "impressions": 7,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -745,11 +717,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 302,
-            "clicks": 2,
+            "impressions": 137,
+            "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.006622516556291391,
+            "ctr": 0.0072992700729927005,
             "sharedWith": []
           },
           "a8": {
@@ -801,7 +773,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 8,
+            "impressions": 6,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -857,7 +829,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 77,
+            "impressions": 80,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -911,7 +883,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 2,
+            "impressions": 6,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -965,7 +937,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 622,
+            "impressions": 527,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -991,9 +963,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 626,
+            "impressions": 367,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1019,9 +991,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 361,
+            "impressions": 214,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1045,9 +1017,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 215,
+            "impressions": 125,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1075,7 +1047,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1517,
+            "impressions": 1462,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1103,7 +1075,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 292,
+            "impressions": 288,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1131,7 +1103,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 863,
+            "impressions": 742,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1159,35 +1131,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1231,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0072",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "standards-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 52,
+            "impressions": 1171,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1215,7 +1159,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 281,
+            "impressions": 236,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1241,11 +1185,11 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 11336,
+            "impressions": 10732,
             "clicks": 10,
-            "impressionsShared": 99,
+            "impressionsShared": 101,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -1271,11 +1215,11 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 8221,
+            "impressions": 7768,
             "clicks": 0,
-            "impressionsShared": 83,
+            "impressionsShared": 88,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -1299,11 +1243,11 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 550,
+            "impressions": 303,
             "clicks": 0,
-            "impressionsShared": 41,
+            "impressionsShared": 43,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -1331,11 +1275,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 5131,
-            "clicks": 3,
+            "impressions": 5045,
+            "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0005846813486649776,
+            "ctr": 0.00019821605550049553,
             "sharedWith": []
           },
           "a8": {
@@ -1359,63 +1303,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 4283,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0079",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 112,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0080",
-          "program": "kensetsu-jobs",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 105,
+            "impressions": 4223,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1443,11 +1331,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 4898,
+            "impressions": 4831,
             "clicks": 2,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0004083299305839118,
+            "ctr": 0.00041399296211964395,
             "sharedWith": []
           },
           "a8": {
@@ -1469,67 +1357,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
-            "windowDays": 28,
-            "impressions": 1952,
-            "clicks": 2,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0.0010245901639344263,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0085",
-          "program": "constwork",
-          "slot": "article-banner-2",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-26T12:00:00+09:00",
-          "ga4": {
-            "source": "page",
             "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 634,
-            "clicks": 0,
+            "impressions": 1143,
+            "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0086",
-          "program": "rsg-kensetsu",
-          "slot": "article-banner-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-26T12:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 7,
-            "windowDays": 28,
-            "impressions": 451,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
+            "ctr": 0.0008748906386701663,
             "sharedWith": []
           },
           "a8": {
@@ -1553,11 +1387,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 3711,
+            "impressions": 3730,
             "clicks": 2,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0005389382915656157,
+            "ctr": 0.0005361930294906167,
             "sharedWith": []
           },
           "a8": {
@@ -1581,63 +1415,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 3387,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0089",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 159,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0090",
-          "program": "kensetsu-jobs",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 18,
+            "impressions": 3412,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1665,7 +1443,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 745,
+            "impressions": 677,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1691,9 +1469,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 478,
+            "impressions": 287,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1719,9 +1497,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 350,
+            "impressions": 194,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1747,9 +1525,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 211,
+            "impressions": 111,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1775,11 +1553,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 853,
-            "clicks": 1,
+            "impressions": 860,
+            "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0011723329425556857,
+            "ctr": 0,
             "sharedWith": []
           },
           "a8": {
@@ -1803,63 +1581,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 767,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0099",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 58,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0100",
-          "program": "rsg-kensetsu",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 58,
+            "impressions": 770,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1887,7 +1609,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 212,
+            "impressions": 197,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1915,7 +1637,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 5,
+            "impressions": 7,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1943,7 +1665,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1,
+            "impressions": 3,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -1997,7 +1719,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 4,
+            "impressions": 5,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2025,67 +1747,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 3,
+            "impressions": 5,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
             "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0109",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 0,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": null,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0110",
-          "program": "kensetsu-jobs",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 0,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": null,
             "sharedWith": []
           },
           "a8": {
@@ -2135,9 +1801,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 13,
+            "impressions": 7,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2161,9 +1827,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 12,
+            "impressions": 6,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2189,7 +1855,7 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
             "impressions": 3,
             "clicks": 0,
@@ -2217,7 +1883,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 19,
+            "impressions": 22,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2243,39 +1909,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1,
+            "impressions": 2,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
             "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0119",
-          "program": "rsg-kensetsu",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 0,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": null,
             "sharedWith": []
           },
           "a8": {
@@ -2325,13 +1963,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 2969,
+            "impressions": 2570,
             "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0003368137420006736,
+            "ctr": 0.0003891050583657588,
             "sharedWith": []
           },
           "a8": {
@@ -2353,13 +1991,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 2274,
+            "impressions": 1926,
             "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.00043975373790677223,
+            "ctr": 0.0005192107995846313,
             "sharedWith": []
           },
           "a8": {
@@ -2379,9 +2017,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 655,
+            "impressions": 373,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2409,11 +2047,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 2130,
+            "impressions": 1936,
             "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.00046948356807511736,
+            "ctr": 0.0005165289256198347,
             "sharedWith": []
           },
           "a8": {
@@ -2437,7 +2075,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1878,
+            "impressions": 1711,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2465,7 +2103,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1308,
+            "impressions": 1217,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2491,9 +2129,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 220,
+            "impressions": 124,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2519,9 +2157,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 168,
+            "impressions": 97,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2547,9 +2185,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 92,
+            "impressions": 51,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2577,7 +2215,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 415,
+            "impressions": 428,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2605,63 +2243,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 276,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0139",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 9,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0140",
-          "program": "kensetsu-jobs",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 4,
+            "impressions": 330,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2689,7 +2271,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 107,
+            "impressions": 96,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2713,11 +2295,11 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 754,
+            "impressions": 387,
             "clicks": 0,
-            "impressionsShared": 7,
+            "impressionsShared": 8,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -2743,11 +2325,11 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 411,
+            "impressions": 212,
             "clicks": 0,
-            "impressionsShared": 6,
+            "impressionsShared": 8,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -2773,9 +2355,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 119,
+            "impressions": 72,
             "clicks": 0,
             "impressionsShared": 2,
             "clicksShared": 0,
@@ -2805,7 +2387,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1450,
+            "impressions": 1348,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2833,7 +2415,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 1314,
+            "impressions": 1213,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2861,7 +2443,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 723,
+            "impressions": 622,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2885,13 +2467,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 16604,
-            "clicks": 13,
+            "impressions": 409,
+            "clicks": 1,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0007829438689472417,
+            "ctr": 0.0024449877750611247,
             "sharedWith": []
           },
           "a8": {
@@ -2913,13 +2495,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 12547,
-            "clicks": 2,
+            "impressions": 322,
+            "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.00015940065354267953,
+            "ctr": 0,
             "sharedWith": []
           },
           "a8": {
@@ -2941,13 +2523,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 2856,
-            "clicks": 1,
+            "impressions": 200,
+            "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.00035014005602240897,
+            "ctr": 0,
             "sharedWith": []
           },
           "a8": {
@@ -2971,7 +2553,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 5377,
+            "impressions": 880,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -2999,63 +2581,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 4830,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0159",
-          "program": "dainishinsotsu-agent-neo",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 1498,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [
-              "2026-12"
-            ],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0160",
-          "program": "kensetsu-jobs",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 1005,
+            "impressions": 787,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3083,11 +2609,11 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 4080,
-            "clicks": 2,
+            "impressions": 223,
+            "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.0004901960784313725,
+            "ctr": 0,
             "sharedWith": []
           },
           "a8": {
@@ -3109,7 +2635,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 3599,
+            "impressions": 3458,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3137,59 +2663,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 2917,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0166",
-          "program": "newma",
-          "slot": "article-rail-3",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 230,
-            "clicks": 0,
-            "impressionsShared": 0,
-            "clicksShared": 0,
-            "ctr": 0,
-            "sharedWith": []
-          },
-          "a8": {
-            "scope": "program",
-            "months": [],
-            "conversions": 0,
-            "approved": 0,
-            "revenueYen": 0
-          }
-        },
-        {
-          "ruleId": "PL-0167",
-          "program": "samurai-job",
-          "slot": "article-rail-4",
-          "experiment": null,
-          "from": "2026-11-15T00:00:00+09:00",
-          "until": "2026-11-22T00:00:00+09:00",
-          "ga4": {
-            "source": "page",
-            "coveredDays": 2,
-            "windowDays": 28,
-            "impressions": 161,
+            "impressions": 2789,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3215,7 +2689,7 @@
             "source": "page",
             "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 131,
+            "impressions": 125,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3239,13 +2713,13 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 476,
+            "impressions": 225,
             "clicks": 2,
             "impressionsShared": 0,
             "clicksShared": 0,
-            "ctr": 0.004201680672268907,
+            "ctr": 0.008888888888888889,
             "sharedWith": []
           },
           "a8": {
@@ -3267,9 +2741,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 261,
+            "impressions": 124,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3293,9 +2767,9 @@
           "until": "2026-12-04T00:00:00+09:00",
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 7,
             "windowDays": 28,
-            "impressions": 145,
+            "impressions": 70,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3319,9 +2793,9 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 27,
+            "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 60,
+            "impressions": 66,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3347,9 +2821,9 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 27,
+            "coveredDays": 28,
             "windowDays": 28,
-            "impressions": 212,
+            "impressions": 194,
             "clicks": 0,
             "impressionsShared": 0,
             "clicksShared": 0,
@@ -3375,11 +2849,11 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
-            "impressionsShared": 99,
+            "impressionsShared": 101,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -3405,11 +2879,11 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
-            "impressionsShared": 83,
+            "impressionsShared": 88,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -3433,11 +2907,11 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
-            "impressionsShared": 41,
+            "impressionsShared": 43,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -3463,11 +2937,11 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
-            "impressionsShared": 7,
+            "impressionsShared": 8,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -3493,11 +2967,11 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
-            "impressionsShared": 6,
+            "impressionsShared": 8,
             "clicksShared": 0,
             "ctr": null,
             "sharedWith": [
@@ -3523,7 +2997,7 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
@@ -3553,7 +3027,7 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
@@ -3581,7 +3055,7 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
@@ -3607,7 +3081,7 @@
           "until": null,
           "ga4": {
             "source": "page",
-            "coveredDays": 14,
+            "coveredDays": 21,
             "windowDays": 28,
             "impressions": 0,
             "clicks": 0,
@@ -3626,28 +3100,14 @@
         }
       ],
       "byRuleWindow": {
-        "start": "2026-11-20",
-        "end": "2026-12-17",
+        "start": "2026-11-27",
+        "end": "2026-12-24",
         "source": "page"
       },
       "unattributed": {
-        "impressions": 279,
-        "clicks": 3,
+        "impressions": 49,
+        "clicks": 1,
         "top": [
-          {
-            "page": "/exam/pe-comprehensive-management/keywords/fool-proof",
-            "label": "NewMA-sidebar",
-            "placement": "article-rail-3",
-            "impressions": 0,
-            "clicks": 1
-          },
-          {
-            "page": "/exam/pe-comprehensive-management/keywords/load-capacity",
-            "label": "NewMA-sidebar",
-            "placement": "article-rail-3",
-            "impressions": 0,
-            "clicks": 1
-          },
           {
             "page": "/exam/surveyor/primary/r06",
             "label": "BuildJob-sidebar",
@@ -3659,54 +3119,77 @@
             "page": "/exam/pe-construction",
             "label": "DXConsulting-sidebar",
             "placement": "category-sidebar",
-            "impressions": 24,
+            "impressions": 22,
             "clicks": 0
           },
           {
-            "page": "/exam/pe-first-stage",
+            "page": "/exam/pe-construction",
+            "label": "DXConsulting-sidebar",
+            "placement": "category-mobile",
+            "impressions": 5,
+            "clicks": 0
+          },
+          {
+            "page": "/exam/concrete-chief-engineer",
             "label": "BuildJob-sidebar",
             "placement": "article-banner",
-            "impressions": 18,
+            "impressions": 4,
             "clicks": 0
           },
           {
-            "page": "/standards/kinki/common/chapters/1-3",
+            "page": "/exam/concrete-chief-engineer",
+            "label": "RsgKensetsu-sidebar",
+            "placement": "article-rail-2",
+            "impressions": 3,
+            "clicks": 0
+          },
+          {
+            "page": "/exam/pe-construction",
+            "label": "RsgKensetsu-sidebar",
+            "placement": "article-rail-2",
+            "impressions": 2,
+            "clicks": 0
+          },
+          {
+            "page": "/",
             "label": "BuildJob-sidebar",
-            "placement": "standards-rail-fill",
-            "impressions": 11,
+            "placement": "category-mobile",
+            "impressions": 1,
             "clicks": 0
           },
           {
-            "page": "/standards/kinki/common/chapters/1-1",
+            "page": "/",
             "label": "BuildJob-sidebar",
-            "placement": "standards-rail-fill",
-            "impressions": 10,
+            "placement": "category-sidebar",
+            "impressions": 1,
             "clicks": 0
           },
           {
-            "page": "/standards/kinki/common/chapters/1-1",
-            "label": "DainishinsotsuNeo-sidebar",
-            "placement": "standards-rail-fill",
-            "impressions": 9,
-            "clicks": 0
-          },
-          {
-            "page": "/standards/chubu/special/chapters/1-3",
+            "page": "/exam/civil-construction-1",
             "label": "BuildJob-sidebar",
-            "placement": "standards-rail-fill",
-            "impressions": 9,
+            "placement": "article-rail",
+            "impressions": 1,
             "clicks": 0
           },
           {
-            "page": "/standards/kinki/common/chapters/1-3",
-            "label": "DainishinsotsuNeo-sidebar",
-            "placement": "standards-rail-fill",
-            "impressions": 9,
+            "page": "/exam/pe-comprehensive-management",
+            "label": "BuildJob-sidebar",
+            "placement": "home-section",
+            "impressions": 1,
             "clicks": 0
           }
         ]
       },
       "clickLog": [
+        {
+          "date": "2026-12-21",
+          "page": "/tools/kakomon-quiz/pe-first-stage",
+          "label": "BuildJob-sidebar",
+          "placement": "tool-end",
+          "program": "buildjob",
+          "ruleId": "PL-0037",
+          "clicks": 1
+        },
         {
           "date": "2026-12-07",
           "page": "/exam/concrete-engineer/guide/r08-answers",
@@ -3832,150 +3315,6 @@
           "program": "buildjob",
           "ruleId": "PL-0154",
           "clicks": 1
-        },
-        {
-          "date": "2026-11-25",
-          "page": "/exam/civil-construction-2/secondary/r08",
-          "label": "KensetsuJobs-sidebar",
-          "placement": "article-rail",
-          "program": "kensetsu-jobs",
-          "ruleId": "PL-0097",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-25",
-          "page": "/practice/concrete-mix-acceptance",
-          "label": "BuildJob-sidebar",
-          "placement": "article-banner",
-          "program": "buildjob",
-          "ruleId": "PL-0084",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-24",
-          "page": "/exam/pavement/guide/overview",
-          "label": "BuildJob-sidebar",
-          "placement": "article-rail",
-          "program": "buildjob",
-          "ruleId": "PL-0077",
-          "clicks": 2
-        },
-        {
-          "date": "2026-11-24",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "BuildJob-sidebar",
-          "placement": "article-banner",
-          "program": "buildjob",
-          "ruleId": "PL-0154",
-          "clicks": 2
-        },
-        {
-          "date": "2026-11-24",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "DainishinsotsuNeo-sidebar",
-          "placement": "article-banner-2",
-          "program": "dainishinsotsu-agent-neo",
-          "ruleId": "PL-0155",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-24",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "RsgKensetsu-sidebar",
-          "placement": "article-banner-3",
-          "program": "rsg-kensetsu",
-          "ruleId": "PL-0156",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-23",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "BuildJob-sidebar",
-          "placement": "article-banner",
-          "program": "buildjob",
-          "ruleId": "PL-0154",
-          "clicks": 2
-        },
-        {
-          "date": "2026-11-23",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "Constwork-sidebar",
-          "placement": "article-banner-end",
-          "program": "constwork",
-          "ruleId": "PL-0163",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-22",
-          "page": "/exam/pe-comprehensive-management/keywords/fool-proof",
-          "label": "NewMA-sidebar",
-          "placement": "article-rail-3",
-          "program": "newma",
-          "ruleId": null,
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-22",
-          "page": "/exam/pe-comprehensive-management/keywords/load-capacity",
-          "label": "NewMA-sidebar",
-          "placement": "article-rail-3",
-          "program": "newma",
-          "ruleId": null,
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-22",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "BuildJob-sidebar",
-          "placement": "article-banner",
-          "program": "buildjob",
-          "ruleId": "PL-0154",
-          "clicks": 7
-        },
-        {
-          "date": "2026-11-22",
-          "page": "/exam/pe-first-stage/guide/r08-answers",
-          "label": "DainishinsotsuNeo-sidebar",
-          "placement": "article-banner-2",
-          "program": "dainishinsotsu-agent-neo",
-          "ruleId": "PL-0155",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-22",
-          "page": "/exam/pe-first-stage/primary/r06-basic",
-          "label": "Constwork-sidebar",
-          "placement": "article-banner-end",
-          "program": "constwork",
-          "ruleId": "PL-0163",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-22",
-          "page": "/tools/kakomon-quiz/pe-first-stage",
-          "label": "BuildJob-sidebar",
-          "placement": "tool-end",
-          "program": "buildjob",
-          "ruleId": "PL-0037",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-21",
-          "page": "/exam/pe-first-stage/primary/r07-aptitude",
-          "label": "BuildJob-sidebar",
-          "placement": "article-banner",
-          "program": "buildjob",
-          "ruleId": "PL-0154",
-          "clicks": 1
-        },
-        {
-          "date": "2026-11-21",
-          "page": "/tools/kakomon-quiz/pe-first-stage",
-          "label": "BuildJob-sidebar",
-          "placement": "tool-end",
-          "program": "buildjob",
-          "ruleId": "PL-0037",
-          "clicks": 1
         }
       ],
       "conversions": [
@@ -4009,13 +3348,13 @@
     },
     "a8": {
       "window": {
-        "clicks": 516,
+        "clicks": 680,
         "conversions": 1,
         "approved": 1,
         "revenueYen": 100
       },
       "allTime": {
-        "clicks": 928,
+        "clicks": 1092,
         "conversions": 3,
         "approved": 1,
         "revenueYen": 100
@@ -4030,31 +3369,31 @@
   "pillars": {
     "market-value": {
       "articles": 12,
-      "gscImpressions": 311,
+      "gscImpressions": 226,
       "gscClicks": 2,
-      "inboundLinks": 56
+      "inboundLinks": 54
     },
     "career-path": {
-      "articles": 22,
-      "gscImpressions": 401,
+      "articles": 23,
+      "gscImpressions": 302,
       "gscClicks": 2,
-      "inboundLinks": 77
+      "inboundLinks": 84
     },
     "service-choice": {
       "articles": 5,
-      "gscImpressions": 175,
+      "gscImpressions": 209,
       "gscClicks": 0,
-      "inboundLinks": 12
+      "inboundLinks": 14
     },
     "quit": {
       "articles": 5,
-      "gscImpressions": 36,
+      "gscImpressions": 35,
       "gscClicks": 1,
       "inboundLinks": 14
     },
     "application": {
       "articles": 5,
-      "gscImpressions": 173,
+      "gscImpressions": 168,
       "gscClicks": 0,
       "inboundLinks": 14
     }
@@ -4088,8 +3427,8 @@
           "clicks": 0
         }
       ],
-      "ga4Users": 11,
-      "ga4Sessions": 12,
+      "ga4Users": 19,
+      "ga4Sessions": 22,
       "inboundLiteralLinks": 1,
       "careerAffiliateCount": 0,
       "placements": []
@@ -4102,13 +3441,13 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 31,
+      "gscImpressions": 27,
       "gscClicks": 0,
-      "gscPosition": 9.5,
+      "gscPosition": 9.7,
       "topQueries": [
         {
           "query": "建築施工管理技士 50代 転職 厳しい",
-          "impressions": 31,
+          "impressions": 27,
           "clicks": 0
         }
       ],
@@ -4126,13 +3465,13 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 14,
+      "gscImpressions": 12,
       "gscClicks": 0,
-      "gscPosition": 38.3,
+      "gscPosition": 37.9,
       "topQueries": [
         {
           "query": "1級建築施工管理技士 資格手当",
-          "impressions": 5,
+          "impressions": 4,
           "clicks": 0
         },
         {
@@ -4146,8 +3485,8 @@
           "clicks": 0
         }
       ],
-      "ga4Users": 2,
-      "ga4Sessions": 2,
+      "ga4Users": 1,
+      "ga4Sessions": 1,
       "inboundLiteralLinks": 2,
       "careerAffiliateCount": 1,
       "placements": []
@@ -4204,29 +3543,29 @@
       "reviewStatus": "needs-review",
       "group": "guide",
       "pillar": "service-choice",
-      "gscImpressions": 169,
+      "gscImpressions": 186,
       "gscClicks": 0,
-      "gscPosition": 32.6,
+      "gscPosition": 29.2,
       "topQueries": [
-        {
-          "query": "施工管理 転職エージェント おすすめ",
-          "impressions": 25,
-          "clicks": 0
-        },
         {
           "query": "施工管理 転職エージェント",
           "impressions": 24,
           "clicks": 0
         },
         {
+          "query": "施工管理 転職エージェント おすすめ",
+          "impressions": 22,
+          "clicks": 0
+        },
+        {
           "query": "施工管理 転職サイト おすすめ",
-          "impressions": 19,
+          "impressions": 21,
           "clicks": 0
         }
       ],
       "ga4Users": null,
       "ga4Sessions": null,
-      "inboundLiteralLinks": 6,
+      "inboundLiteralLinks": 8,
       "careerAffiliateCount": 1,
       "placements": []
     },
@@ -4238,18 +3577,23 @@
       "reviewStatus": "needs-review",
       "group": "guide",
       "pillar": "service-choice",
-      "gscImpressions": 5,
+      "gscImpressions": 22,
       "gscClicks": 0,
-      "gscPosition": 84,
+      "gscPosition": 44.5,
       "topQueries": [
         {
-          "query": "土木施工管理 転職エージェント",
-          "impressions": 3,
+          "query": "施工管理 転職エージェント",
+          "impressions": 5,
           "clicks": 0
         },
         {
           "query": "転職エージェント 施工管理",
-          "impressions": 2,
+          "impressions": 5,
+          "clicks": 0
+        },
+        {
+          "query": "土木施工管理 転職エージェント",
+          "impressions": 3,
           "clicks": 0
         }
       ],
@@ -4267,17 +3611,12 @@
       "reviewStatus": "needs-review",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 2,
+      "gscImpressions": 1,
       "gscClicks": 0,
-      "gscPosition": 5,
+      "gscPosition": 6,
       "topQueries": [
         {
           "query": "1級土木施工管理技士 将来性",
-          "impressions": 1,
-          "clicks": 0
-        },
-        {
-          "query": "年収アップ",
           "impressions": 1,
           "clicks": 0
         }
@@ -4314,28 +3653,28 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 70,
+      "gscImpressions": 28,
       "gscClicks": 0,
-      "gscPosition": 15.4,
+      "gscPosition": 17.9,
       "topQueries": [
         {
           "query": "土木施工管理技士 履歴書",
-          "impressions": 29,
+          "impressions": 14,
+          "clicks": 0
+        },
+        {
+          "query": "2級土木施工管理技士 将来性",
+          "impressions": 4,
           "clicks": 0
         },
         {
           "query": "2級土木施工管理技士 年収",
-          "impressions": 10,
-          "clicks": 0
-        },
-        {
-          "query": "土木施工管理技士 年収",
-          "impressions": 10,
+          "impressions": 4,
           "clicks": 0
         }
       ],
-      "ga4Users": 5,
-      "ga4Sessions": 5,
+      "ga4Users": 4,
+      "ga4Sessions": 4,
       "inboundLiteralLinks": 12,
       "careerAffiliateCount": 1,
       "placements": []
@@ -4348,29 +3687,19 @@
       "reviewStatus": "needs-review",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 41,
+      "gscImpressions": 1,
       "gscClicks": 0,
-      "gscPosition": 22.8,
+      "gscPosition": 31,
       "topQueries": [
         {
-          "query": "1級建築施工管理技士 年収",
-          "impressions": 10,
-          "clicks": 0
-        },
-        {
           "query": "土木施工管理技士 年収",
-          "impressions": 6,
-          "clicks": 0
-        },
-        {
-          "query": "1級土木施工管理技士 将来性",
-          "impressions": 3,
+          "impressions": 1,
           "clicks": 0
         }
       ],
-      "ga4Users": 2,
-      "ga4Sessions": 2,
-      "inboundLiteralLinks": 3,
+      "ga4Users": 1,
+      "ga4Sessions": 1,
+      "inboundLiteralLinks": 2,
       "careerAffiliateCount": 0,
       "placements": []
     },
@@ -4382,22 +3711,22 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 22,
+      "gscImpressions": 20,
       "gscClicks": 0,
-      "gscPosition": 50.6,
+      "gscPosition": 53.9,
       "topQueries": [
         {
           "query": "サブコンとは コンサル",
-          "impressions": 3,
-          "clicks": 0
-        },
-        {
-          "query": "ゼネコン サブコン",
-          "impressions": 3,
+          "impressions": 4,
           "clicks": 0
         },
         {
           "query": "サブコン と は",
+          "impressions": 2,
+          "clicks": 0
+        },
+        {
+          "query": "サブコン ゼネコン",
           "impressions": 2,
           "clicks": 0
         }
@@ -4416,28 +3745,23 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 27,
+      "gscImpressions": 13,
       "gscClicks": 0,
-      "gscPosition": 13.6,
+      "gscPosition": 15.9,
       "topQueries": [
         {
           "query": "建設コンサルタント 施工管理 違い",
-          "impressions": 17,
+          "impressions": 7,
           "clicks": 0
         },
         {
           "query": "施工管理から設計",
-          "impressions": 9,
-          "clicks": 0
-        },
-        {
-          "query": "施工管理 コンサル",
-          "impressions": 1,
+          "impressions": 6,
           "clicks": 0
         }
       ],
-      "ga4Users": 3,
-      "ga4Sessions": 3,
+      "ga4Users": 2,
+      "ga4Sessions": 2,
       "inboundLiteralLinks": 3,
       "careerAffiliateCount": 1,
       "placements": []
@@ -4465,8 +3789,8 @@
           "clicks": 0
         }
       ],
-      "ga4Users": 1,
-      "ga4Sessions": 2,
+      "ga4Users": 2,
+      "ga4Sessions": 3,
       "inboundLiteralLinks": 4,
       "careerAffiliateCount": 0,
       "placements": []
@@ -4497,28 +3821,28 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 105,
+      "gscImpressions": 66,
       "gscClicks": 2,
-      "gscPosition": 20.8,
+      "gscPosition": 17.6,
       "topQueries": [
         {
           "query": "技術士 オワコン",
-          "impressions": 73,
+          "impressions": 41,
           "clicks": 2
         },
         {
-          "query": "技術士 建設部門 将来性",
-          "impressions": 11,
+          "query": "技術士 役に立たない",
+          "impressions": 8,
           "clicks": 0
         },
         {
-          "query": "技術士 役に立たない",
-          "impressions": 11,
+          "query": "技術士 建設部門 将来性",
+          "impressions": 7,
           "clicks": 0
         }
       ],
-      "ga4Users": 7,
-      "ga4Sessions": 7,
+      "ga4Users": 5,
+      "ga4Sessions": 5,
       "inboundLiteralLinks": 1,
       "careerAffiliateCount": 1,
       "placements": []
@@ -4531,13 +3855,13 @@
       "reviewStatus": "needs-review",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 55,
+      "gscImpressions": 50,
       "gscClicks": 1,
-      "gscPosition": 14.3,
+      "gscPosition": 14.7,
       "topQueries": [
         {
           "query": "土木施工管理技士 難易度",
-          "impressions": 8,
+          "impressions": 11,
           "clicks": 0
         },
         {
@@ -4547,12 +3871,12 @@
         },
         {
           "query": "2級土木施工管理技士 難易度",
-          "impressions": 6,
+          "impressions": 4,
           "clicks": 0
         }
       ],
-      "ga4Users": 21,
-      "ga4Sessions": 24,
+      "ga4Users": 15,
+      "ga4Sessions": 18,
       "inboundLiteralLinks": 2,
       "careerAffiliateCount": 0,
       "placements": []
@@ -4565,10 +3889,16 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 0,
+      "gscImpressions": 2,
       "gscClicks": 0,
-      "gscPosition": null,
-      "topQueries": [],
+      "gscPosition": 25.5,
+      "topQueries": [
+        {
+          "query": "施工管理 補助 外注",
+          "impressions": 2,
+          "clicks": 0
+        }
+      ],
       "ga4Users": null,
       "ga4Sessions": null,
       "inboundLiteralLinks": 12,
@@ -4583,23 +3913,23 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "application",
-      "gscImpressions": 36,
+      "gscImpressions": 28,
       "gscClicks": 0,
-      "gscPosition": 29.2,
+      "gscPosition": 23.1,
       "topQueries": [
         {
           "query": "施工管理 転職理由",
-          "impressions": 11,
+          "impressions": 9,
           "clicks": 0
         },
         {
           "query": "施工管理 面接",
-          "impressions": 10,
+          "impressions": 9,
           "clicks": 0
         },
         {
           "query": "施工管理 志望動機 転職",
-          "impressions": 7,
+          "impressions": 5,
           "clicks": 0
         }
       ],
@@ -4617,29 +3947,29 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 14,
+      "gscImpressions": 10,
       "gscClicks": 0,
-      "gscPosition": 14,
+      "gscPosition": 15.7,
       "topQueries": [
         {
           "query": "1級土木施工管理技士 将来性",
-          "impressions": 8,
-          "clicks": 0
-        },
-        {
-          "query": "1級土木施工管理技士 年収",
-          "impressions": 3,
+          "impressions": 6,
           "clicks": 0
         },
         {
           "query": "土木施工管理技士 収入",
           "impressions": 2,
           "clicks": 0
+        },
+        {
+          "query": "1級土木施工管理技士 年収",
+          "impressions": 1,
+          "clicks": 0
         }
       ],
-      "ga4Users": 7,
-      "ga4Sessions": 7,
-      "inboundLiteralLinks": 15,
+      "ga4Users": 5,
+      "ga4Sessions": 5,
+      "inboundLiteralLinks": 14,
       "careerAffiliateCount": 1,
       "placements": []
     },
@@ -4662,6 +3992,24 @@
       "placements": [
         "career-multi-register"
       ]
+    },
+    {
+      "slug": "civil-construction-1-guide-public-engineer-exam-comparison",
+      "category": "civil-construction-1",
+      "title": "土木職の公務員試験を比較",
+      "published": true,
+      "reviewStatus": null,
+      "group": "guide",
+      "pillar": "career-path",
+      "gscImpressions": 0,
+      "gscClicks": 0,
+      "gscPosition": null,
+      "topQueries": [],
+      "ga4Users": null,
+      "ga4Sessions": null,
+      "inboundLiteralLinks": 1,
+      "careerAffiliateCount": 0,
+      "placements": []
     },
     {
       "slug": "civil-construction-1-guide-public-engineer-exam-study",
@@ -4688,7 +4036,7 @@
       ],
       "ga4Users": 4,
       "ga4Sessions": 5,
-      "inboundLiteralLinks": 3,
+      "inboundLiteralLinks": 5,
       "careerAffiliateCount": 1,
       "placements": []
     },
@@ -4700,13 +4048,13 @@
       "reviewStatus": null,
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 105,
+      "gscImpressions": 81,
       "gscClicks": 0,
-      "gscPosition": 7.4,
+      "gscPosition": 8.9,
       "topQueries": [
         {
           "query": "公務員 土木 年収",
-          "impressions": 42,
+          "impressions": 35,
           "clicks": 0
         },
         {
@@ -4715,8 +4063,8 @@
           "clicks": 0
         },
         {
-          "query": "土木 公務員 年収",
-          "impressions": 13,
+          "query": "土木公務員 年収",
+          "impressions": 8,
           "clicks": 0
         }
       ],
@@ -4734,9 +4082,9 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 10,
+      "gscImpressions": 8,
       "gscClicks": 0,
-      "gscPosition": 22.2,
+      "gscPosition": 23.9,
       "topQueries": [
         {
           "query": "土木公務員仕事内容",
@@ -4744,19 +4092,19 @@
           "clicks": 0
         },
         {
-          "query": "施工管理から公務員",
+          "query": "施工管理技士公務員転職",
           "impressions": 2,
           "clicks": 0
         },
         {
-          "query": "施工管理技士公務員転職",
-          "impressions": 2,
+          "query": "一級 土木施工管理技士 公務員",
+          "impressions": 1,
           "clicks": 0
         }
       ],
-      "ga4Users": 3,
-      "ga4Sessions": 3,
-      "inboundLiteralLinks": 4,
+      "ga4Users": 4,
+      "ga4Sessions": 4,
+      "inboundLiteralLinks": 5,
       "careerAffiliateCount": 1,
       "placements": []
     },
@@ -4768,29 +4116,29 @@
       "reviewStatus": null,
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 21,
+      "gscImpressions": 10,
       "gscClicks": 0,
-      "gscPosition": 41.7,
+      "gscPosition": 28,
       "topQueries": [
         {
-          "query": "公務員 土木",
-          "impressions": 3,
-          "clicks": 0
-        },
-        {
-          "query": "土木 公務員",
+          "query": "土木職",
           "impressions": 3,
           "clicks": 0
         },
         {
           "query": "土木 公務員 勝ち組",
-          "impressions": 3,
+          "impressions": 2,
+          "clicks": 0
+        },
+        {
+          "query": "公務員 土木",
+          "impressions": 1,
           "clicks": 0
         }
       ],
-      "ga4Users": 16,
-      "ga4Sessions": 17,
-      "inboundLiteralLinks": 0,
+      "ga4Users": 12,
+      "ga4Sessions": 12,
+      "inboundLiteralLinks": 2,
       "careerAffiliateCount": 1,
       "placements": []
     },
@@ -4854,9 +4202,9 @@
       "reviewStatus": null,
       "group": "guide",
       "pillar": "quit",
-      "gscImpressions": 27,
+      "gscImpressions": 26,
       "gscClicks": 1,
-      "gscPosition": 15.9,
+      "gscPosition": 14.8,
       "topQueries": [
         {
           "query": "公務員 土木 転職 後悔",
@@ -4865,12 +4213,12 @@
         },
         {
           "query": "公務員 建築 辞めたい",
-          "impressions": 3,
+          "impressions": 2,
           "clicks": 0
         }
       ],
-      "ga4Users": 2,
-      "ga4Sessions": 2,
+      "ga4Users": 3,
+      "ga4Sessions": 3,
       "inboundLiteralLinks": 3,
       "careerAffiliateCount": 1,
       "placements": []
@@ -4901,23 +4249,23 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 41,
+      "gscImpressions": 23,
       "gscClicks": 0,
-      "gscPosition": 29.2,
+      "gscPosition": 32.4,
       "topQueries": [
         {
-          "query": "施工管理 年収",
-          "impressions": 7,
-          "clicks": 0
-        },
-        {
           "query": "現場所長 年収",
-          "impressions": 7,
+          "impressions": 4,
           "clicks": 0
         },
         {
-          "query": "施工 管理 年収",
-          "impressions": 4,
+          "query": "土木現場監督 年収",
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "query": "施工管理 年収",
+          "impressions": 3,
           "clicks": 0
         }
       ],
@@ -4935,9 +4283,9 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 11,
+      "gscImpressions": 10,
       "gscClicks": 0,
-      "gscPosition": 26.7,
+      "gscPosition": 19.6,
       "topQueries": [
         {
           "query": "現場監督 年収 上げる方法",
@@ -5005,18 +4353,13 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 13,
+      "gscImpressions": 4,
       "gscClicks": 0,
-      "gscPosition": 30.9,
+      "gscPosition": 28.7,
       "topQueries": [
         {
           "query": "施工管理 女性",
-          "impressions": 9,
-          "clicks": 0
-        },
-        {
-          "query": "女性 施工管理",
-          "impressions": 2,
+          "impressions": 3,
           "clicks": 0
         },
         {
@@ -5039,29 +4382,29 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 24,
+      "gscImpressions": 27,
       "gscClicks": 0,
-      "gscPosition": 26.2,
+      "gscPosition": 23.2,
       "topQueries": [
         {
           "query": "一級 土木施工管理技士 公務員",
-          "impressions": 8,
+          "impressions": 9,
           "clicks": 0
         },
         {
           "query": "1級土木施工管理技士 実務経験 公務員",
-          "impressions": 5,
+          "impressions": 3,
           "clicks": 0
         },
         {
-          "query": "1級土木施工管理技士 公務員",
-          "impressions": 2,
+          "query": "土木施工管理技士 公務員",
+          "impressions": 3,
           "clicks": 0
         }
       ],
-      "ga4Users": 25,
+      "ga4Users": 26,
       "ga4Sessions": 27,
-      "inboundLiteralLinks": 7,
+      "inboundLiteralLinks": 8,
       "careerAffiliateCount": 0,
       "placements": []
     },
@@ -5073,23 +4416,28 @@
       "reviewStatus": null,
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 2,
+      "gscImpressions": 8,
       "gscClicks": 0,
-      "gscPosition": 10.5,
+      "gscPosition": 32.1,
       "topQueries": [
         {
-          "query": "二級土木施工管理技士合格発表",
+          "query": "土木施工管理技士 合格発表",
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "query": "2級土木 合格発表",
           "impressions": 1,
           "clicks": 0
         },
         {
-          "query": "土木施工管理技士 2級 合格発表",
+          "query": "2級土木合格発表",
           "impressions": 1,
           "clicks": 0
         }
       ],
-      "ga4Users": null,
-      "ga4Sessions": null,
+      "ga4Users": 1,
+      "ga4Sessions": 1,
       "inboundLiteralLinks": 1,
       "careerAffiliateCount": 0,
       "placements": []
@@ -5120,18 +4468,18 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 18,
+      "gscImpressions": 30,
       "gscClicks": 0,
-      "gscPosition": 51.5,
+      "gscPosition": 54.1,
       "topQueries": [
         {
           "query": "土木施工管理技士 メリット",
-          "impressions": 8,
+          "impressions": 15,
           "clicks": 0
         },
         {
           "query": "2 級 建設 機械 施工 技士 メリット",
-          "impressions": 3,
+          "impressions": 8,
           "clicks": 0
         },
         {
@@ -5140,8 +4488,8 @@
           "clicks": 0
         }
       ],
-      "ga4Users": 6,
-      "ga4Sessions": 6,
+      "ga4Users": 5,
+      "ga4Sessions": 5,
       "inboundLiteralLinks": 12,
       "careerAffiliateCount": 1,
       "placements": []
@@ -5190,23 +4538,23 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 23,
+      "gscImpressions": 21,
       "gscClicks": 0,
-      "gscPosition": 25.2,
+      "gscPosition": 25.1,
       "topQueries": [
-        {
-          "query": "施工管理 派遣 正社員 違い",
-          "impressions": 4,
-          "clicks": 0
-        },
         {
           "query": "派遣施工管理 デメリット",
           "impressions": 4,
           "clicks": 0
         },
         {
-          "query": "現場監督 派遣から正社員",
-          "impressions": 4,
+          "query": "施工管理 契約社員 転職",
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "query": "施工管理 派遣 正社員 違い",
+          "impressions": 3,
           "clicks": 0
         }
       ],
@@ -5224,10 +4572,15 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 6,
+      "gscImpressions": 12,
       "gscClicks": 0,
-      "gscPosition": 40.3,
+      "gscPosition": 29.3,
       "topQueries": [
+        {
+          "query": "施工管理 きつい",
+          "impressions": 3,
+          "clicks": 0
+        },
         {
           "query": "土木施工管理 きつい",
           "impressions": 2,
@@ -5235,11 +4588,6 @@
         },
         {
           "query": "2級土木施工管理技士 将来性",
-          "impressions": 1,
-          "clicks": 0
-        },
-        {
-          "query": "土木施工",
           "impressions": 1,
           "clicks": 0
         }
@@ -5282,28 +4630,28 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "application",
-      "gscImpressions": 137,
+      "gscImpressions": 140,
       "gscClicks": 0,
-      "gscPosition": 28.1,
+      "gscPosition": 25.6,
       "topQueries": [
         {
           "query": "職務経歴書土木",
-          "impressions": 22,
+          "impressions": 18,
+          "clicks": 0
+        },
+        {
+          "query": "施工管理 職務経歴書",
+          "impressions": 17,
           "clicks": 0
         },
         {
           "query": "施工管理 職務経歴書 テンプレート",
           "impressions": 16,
           "clicks": 0
-        },
-        {
-          "query": "施工管理の職務経歴書テンプレート",
-          "impressions": 15,
-          "clicks": 0
         }
       ],
-      "ga4Users": null,
-      "ga4Sessions": null,
+      "ga4Users": 1,
+      "ga4Sessions": 1,
       "inboundLiteralLinks": 2,
       "careerAffiliateCount": 1,
       "placements": []
@@ -5316,23 +4664,23 @@
       "reviewStatus": "approved",
       "group": "guide",
       "pillar": "market-value",
-      "gscImpressions": 11,
+      "gscImpressions": 15,
       "gscClicks": 0,
-      "gscPosition": 30.2,
+      "gscPosition": 26.2,
       "topQueries": [
         {
           "query": "2級土木施工管理技士 将来性",
-          "impressions": 4,
+          "impressions": 5,
+          "clicks": 0
+        },
+        {
+          "query": "2級建築施工管理技士 年収",
+          "impressions": 3,
           "clicks": 0
         },
         {
           "query": "土木施工管理技士 年収",
           "impressions": 3,
-          "clicks": 0
-        },
-        {
-          "query": "2級土木施工管理技士 年収",
-          "impressions": 1,
           "clicks": 0
         }
       ],
@@ -5368,28 +4716,28 @@
       "reviewStatus": null,
       "group": "guide",
       "pillar": "career-path",
-      "gscImpressions": 25,
+      "gscImpressions": 28,
       "gscClicks": 0,
-      "gscPosition": 19,
+      "gscPosition": 24.6,
       "topQueries": [
         {
-          "query": "技術士副業",
+          "query": "建設業 副業",
           "impressions": 6,
           "clicks": 0
         },
         {
-          "query": "建設業 副業",
-          "impressions": 3,
+          "query": "技術士副業",
+          "impressions": 4,
           "clicks": 0
         },
         {
-          "query": "技術士事務所",
+          "query": "技術士 名義貸し 相場",
           "impressions": 3,
           "clicks": 0
         }
       ],
-      "ga4Users": 8,
-      "ga4Sessions": 8,
+      "ga4Users": 9,
+      "ga4Sessions": 9,
       "inboundLiteralLinks": 0,
       "careerAffiliateCount": 0,
       "placements": []
@@ -5626,13 +4974,12 @@
     }
   ],
   "baselineDrift": [
-    "affiliate 表示: 起票時 7370 → 今回 131700（1787%）",
-    "affiliate クリック: 起票時 19 → 今回 48（253%）",
-    "高意図 query 表示: 起票時 7 → 今回 717（10243%）"
+    "affiliate 表示: 起票時 7370 → 今回 75606（1026%）",
+    "高意図 query 表示: 起票時 7 → 今回 594（8486%）"
   ],
   "warnings": [
     "入力欠落 1 件: afb（CI の fetch-metrics 供給を確認する）",
-    "窓が不一致（GA4 2026-11-20〜2026-12-17 / GSC 2026-11-17〜2026-12-14）。取得元の遅延差なので異常ではないが、出所を跨いで CTR/EPC を割らないこと",
-    "ページ別のクリック 3 件がどの配置ルールにも当たらない（撤去前の面・ラベル未登録・ページ不明。unattributed.top を見る）"
+    "窓が不一致（GA4 2026-11-27〜2026-12-24 / GSC 2026-11-24〜2026-12-21）。取得元の遅延差なので異常ではないが、出所を跨いで CTR/EPC を割らないこと",
+    "ページ別のクリック 1 件がどの配置ルールにも当たらない（撤去前の面・ラベル未登録・ページ不明。unattributed.top を見る）"
   ]
 }
