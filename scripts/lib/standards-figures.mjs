@@ -22,6 +22,8 @@
  *   - tableGroup（任意）は、表の「測定箇所」の欄の図（施工管理基準・DN-1521）。キャプションの行を持たないので、章記事でなく
  *     工種ごとに組み直した表示（chapters/*.grouped.json）の、sourceRef のページの表で上から tableGroup 番目（0 始まり）の工種に置く。
  *     label は 1 つの工種に図が何枚もあるときの図の題、displayWidth は画面での幅の上限（px）
+ *   - anchor（任意）は、キャプションの無い図（様式図の姿図・手順の配置図・表の中の図記号）の置き場所。
+ *     { before | after: 章記事の行の先頭の文字, nth?: 何番目か（1 始まり・省略 1）}。同じ場所の図は台帳の順に並ぶ
  */
 
 import { existsSync, readFileSync } from 'node:fs';
@@ -60,6 +62,11 @@ export function validateFigureEntry(entry) {
   }
   if (!Number.isInteger(entry.width) || !Number.isInteger(entry.height) || entry.width < 1 || entry.height < 1) problems.push('width・height が正の整数でない');
   if (entry.tableGroup !== undefined && (!Number.isInteger(entry.tableGroup) || entry.tableGroup < 0)) problems.push('tableGroup が 0 以上の整数でない');
+  if (entry.anchor !== undefined) {
+    const { before, after, nth = 1 } = entry.anchor ?? {};
+    if ([before, after].filter((x) => typeof x === 'string' && x).length !== 1 || !Number.isInteger(nth) || nth < 1) problems.push('anchor が { before か after のどちらか 1 つ, nth は 1 以上 } でない');
+    if (entry.tableGroup !== undefined) problems.push('anchor と tableGroup は一緒に書けない');
+  }
   if (typeof entry.file === 'string' && !/^[A-Za-z0-9][A-Za-z0-9._-]*\.webp$/.test(entry.file)) problems.push('file が webp のファイル名でない');
   if (entry.review?.status !== 'approved') problems.push(`照合で承認されていない（review.status=${entry.review?.status}）`);
   return problems;
@@ -79,12 +86,31 @@ export function figureLookup(documentKey) {
   const ledger = loadFigureLedger(documentKey);
   const byKey = new Map();
   for (const entry of ledger?.figures ?? []) {
-    if (entry.review?.status !== 'approved') continue;
+    if (entry.review?.status !== 'approved' || isAnchoredFigure(entry)) continue;
     const key = figureKey(entry.chapterId, entry.sourceRef, entry.caption);
     if (byKey.has(key)) throw new Error(`${figureLedgerPath(documentKey)}: 同じ図（${key}）が 2 件ある`);
     byKey.set(key, entry);
   }
   return (chapterId, sourceRef, caption) => byKey.get(figureKey(chapterId, sourceRef, caption)) ?? null;
+}
+
+/** 置き場所を行で指す図か（キャプションの照合の対象にしない） */
+export const isAnchoredFigure = (entry) => entry.anchor !== undefined;
+
+/** 章記事へ anchor の図を差し込む。置き場所の行が無ければ投げる（図が黙って消えないように）。 */
+export function insertAnchoredFigures(markdown, documentKey, chapterId, ledger = loadFigureLedger(documentKey)) {
+  const entries = (ledger?.figures ?? []).filter((e) => isAnchoredFigure(e) && e.chapterId === chapterId && e.review?.status === 'approved');
+  if (!entries.length) return markdown;
+  const lines = markdown.split('\n');
+  const slots = new Map();
+  for (const entry of entries) {
+    const { before, after, nth = 1 } = entry.anchor;
+    const at = lines.flatMap((line, i) => (line.startsWith(before ?? after) ? [i] : []))[nth - 1];
+    if (at === undefined) throw new Error(`${documentKey} ${chapterId}: 図 ${entry.file} の置き場所「${before ?? after}」（${nth} 番目）の行が無い`);
+    const slot = before ? at : at + 1;
+    slots.set(slot, [...(slots.get(slot) ?? []), before ? [renderFigureImage(documentKey, entry), ''] : ['', renderFigureImage(documentKey, entry)]].flat(1));
+  }
+  return [...lines, null].flatMap((line, i) => [...(slots.get(i) ?? []), ...(line === null ? [] : [line])]).join('\n');
 }
 
 /** 章記事に差し込む <ArticleImage>（alt はキャプション）。 */
