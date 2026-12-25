@@ -21,6 +21,18 @@ title: 新しい17章の公開チェック表（A-76〜A-92）
 | `feature/practice-wave5` | 2/1。第5波3本、論文の記事6本と河川の点検の記事への追記 |
 | `feature/practice-wave6` | 2/8。残りの既存記事5本への追記 |
 
+### 法改正の原稿（1/12 に反映）
+
+ブランチ `feature/law-2027-01-12`（2026-12-25 作成）。下水道法等の一部を改正する法律（令和8年法律第65号）が令和9年1月12日に施行された後の条文で、記事13本と図2枚を書いてある。**1/12 より前に develop へ入れない**。新しい条へのリンクが23か所あり、e-Gov の写しを取り直すまで `npm run egov-laws` が不合格になるので、早く入れると CI が止める。波の公開を見送る場合も、これは 1/12 に行う。
+
+1. e-Gov で下水道法・道路法の施行日の版が現行になったことを確かめる。原稿は 2026-12-25 に取得した施行日の版と照合してある。
+2. develop（公開済みなら第1波・第2波を含む）を取り込み、`npm run refresh-indexes`。
+3. `npm run egov-laws -- --sync` で写しを取り直し、`npm run egov-laws` が違反0件になることを確かめる。
+4. 記事の `dateModified` を公開日にする。コミットのフックが日付を入れるので、いまは 2026-12-25 になっている。
+5. `npm run quality:audit:ci`、PR、`npm run deploy:main`。本番で `/laws/sewerage-act`・`/laws/road-act`・`/practice/road-occupancy-permit-review`・`/practice/sewerage-and-stormwater` と図2枚を確かめる。
+
+第4波より後のブランチとは、water-ppp の `dateModified` の1行だけがぶつかる。波の側の日付を取る。ほかの波とはぶつからない（2026-12-25 に試した）。
+
 公開する日にすること:
 
 1. その波のブランチに develop を取り込む。`public/_redirects` と `src/config/category-curriculum.json` がぶつかったら develop 側を取り、`npm run refresh-indexes` で作り直す。
