@@ -23955,6 +23955,24 @@
       "note": "2026-12-26 口頭試験対策2本（n5bc0bcde96ac・n1fcaf65dc75b）は、12/6 に作った新しい PDF が note にも Drive にも入っておらず、反映の記録は 11 月の旧版。建設部門版は旧16ページ・新24ページで、旧版には令和8年度の設問別の想定問答が無い。全部門共通版は案内文の差だけ。新版は本体 checkout の手元にしか無い。差し替えは運営者の承認待ち",
       "verification": null,
       "commit": "4fa63de6decb"
+    },
+    {
+      "id": "DN-1357",
+      "at": "2026-12-26",
+      "task": "paidBoundary指定記事でPDF添付時に有料境界を維持できることを確認する",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "resumed",
+      "note": "待っていたPDF添付時の境界検査が31本で合格した。残りはコードの作業で承認は要らない",
+      "verification": null,
+      "commit": "dcb891658d7c",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
     }
   ]
 }
