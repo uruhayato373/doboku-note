@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="仮の道路の横断の模式図。歩行者用通路0.90メートル以上と1車線の車道3.00メートル以上を柵で区分する。車道の幅は指示が無い場合の標準、歩行者用通路は確保しなければならない幅">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">通行を制限するときの幅の数え方</text>
+<rect class="g" x="35" y="60" width="20" height="100" rx="0"/>
+<rect class="j" x="55" y="60" width="90" height="100" rx="0"/>
+<text class="b" x="100.0" y="104" text-anchor="middle">歩行者</text>
+<text class="s" x="100.0" y="128" text-anchor="middle">0.90以上</text>
+<rect class="w" x="145" y="60" width="24" height="100" rx="0"/>
+<rect class="k" x="169" y="60" width="176" height="100" rx="0"/>
+<text class="b" x="257.0" y="104" text-anchor="middle">車道1車線</text>
+<text class="s" x="257.0" y="128" text-anchor="middle">3.00以上</text>
+<rect class="g" x="345" y="60" width="20" height="100" rx="0"/>
+<text class="s" x="200" y="184" text-anchor="middle">単位はm。柵の幅は現場で実測して足す</text>
+<rect class="g" x="24" y="204" width="352" height="92" rx="5"/>
+<text class="b" x="36" y="228" text-anchor="start">車道（指示が無い場合の標準）</text>
+<text class="s" x="36" y="252" text-anchor="start">1車線 3.00 m 以上、2車線 5.5 m 以上</text>
+<text class="s" x="36" y="276" text-anchor="start">1車線の交互交通は原則、交通誘導警備員を配置</text>
+<rect class="g" x="24" y="308" width="352" height="92" rx="5"/>
+<text class="b" x="36" y="332" text-anchor="start">歩行者用通路（確保しなければならない幅）</text>
+<text class="s" x="36" y="356" text-anchor="start">0.90 m 以上（多い箇所は 1.5 m 以上）</text>
+<text class="s" x="36" y="380" text-anchor="start">高齢者・車椅子の想定が無ければ 0.75 m 以上</text>
+<rect class="j" x="24" y="420" width="12" height="12" rx="0"/>
+<text class="s" x="42" y="431" text-anchor="start">歩行者用通路</text>
+<rect class="k" x="136" y="420" width="12" height="12" rx="0"/>
+<text class="s" x="154" y="431" text-anchor="start">車道</text>
+<rect class="w" x="200" y="420" width="12" height="12" rx="0"/>
+<text class="s" x="218" y="431" text-anchor="start">間の柵</text>
+<rect class="g" x="270" y="420" width="12" height="12" rx="0"/>
+<text class="s" x="288" y="431" text-anchor="start">外側の柵</text>
+<text class="s" x="200" y="470" text-anchor="middle">車道は、道路管理者と警察署長の指示があれば指示に従う</text>
+</svg>

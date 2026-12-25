@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="3段階の交通動線の模式図。段階2は旧道Aの中央を閉じて仮の道路Bへ回り新道Cを造り、段階3はCを通る。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例（架空の区域）　西が左・東が右</text>
+<rect class="g" x="24" y="30" width="352" height="128" rx="5"/>
+<text class="b" x="36" y="50" text-anchor="start">段階1　Aを通行、Bを造る</text>
+<line x1="40" y1="116" x2="360" y2="116" stroke="#2e6da4" stroke-width="6"/>
+<text class="s" x="44" y="107" text-anchor="start">旧道A</text>
+<line x1="100" y1="80" x2="300" y2="80" stroke="#d4a017" stroke-width="6" stroke-dasharray="8 6"/>
+<text class="s" x="206" y="72" text-anchor="start">仮B（工事中）</text>
+<rect class="g" x="24" y="166" width="352" height="128" rx="5"/>
+<text class="b" x="36" y="186" text-anchor="start">段階2　Aの中央を閉鎖、Bを通行</text>
+<line x1="40" y1="252" x2="120" y2="252" stroke="#2e6da4" stroke-width="6"/>
+<line x1="120" y1="252" x2="320" y2="252" stroke="#b22234" stroke-width="6" stroke-dasharray="3 3"/>
+<line x1="320" y1="252" x2="360" y2="252" stroke="#2e6da4" stroke-width="6"/>
+<text class="s" x="214" y="243" text-anchor="middle">閉鎖区間</text>
+<line x1="100" y1="216" x2="330" y2="216" stroke="#3a7d44" stroke-width="6"/>
+<line x1="100" y1="216" x2="100" y2="252" stroke="#3a7d44" stroke-width="6"/>
+<line x1="330" y1="216" x2="330" y2="252" stroke="#3a7d44" stroke-width="6"/>
+<text class="s" x="206" y="208" text-anchor="middle">仮B（通行）</text>
+<line x1="40" y1="278" x2="360" y2="278" stroke="#d4a017" stroke-width="6" stroke-dasharray="8 6"/>
+<text class="s" x="214" y="269" text-anchor="middle">新道C（工事中）</text>
+<rect class="g" x="24" y="302" width="352" height="128" rx="5"/>
+<text class="b" x="36" y="322" text-anchor="start">段階3　Cの供用開始後、Bを撤去</text>
+<line x1="40" y1="414" x2="360" y2="414" stroke="#555" stroke-width="6"/>
+<text class="s" x="200" y="405" text-anchor="middle">新道C（供用開始の期日以後）</text>
+<line x1="24" y1="450" x2="46" y2="450" stroke="#2e6da4" stroke-width="6"/>
+<text class="s" x="52" y="454" text-anchor="start">旧道A</text>
+<line x1="124" y1="450" x2="146" y2="450" stroke="#d4a017" stroke-width="6" stroke-dasharray="8 6"/>
+<text class="s" x="152" y="454" text-anchor="start">工事中</text>
+<line x1="216" y1="450" x2="238" y2="450" stroke="#3a7d44" stroke-width="6"/>
+<text class="s" x="244" y="454" text-anchor="start">仮Bを通行</text>
+<line x1="24" y1="470" x2="46" y2="470" stroke="#b22234" stroke-width="6" stroke-dasharray="3 3"/>
+<text class="s" x="52" y="474" text-anchor="start">閉鎖</text>
+<line x1="124" y1="470" x2="146" y2="470" stroke="#555" stroke-width="6"/>
+<text class="s" x="152" y="474" text-anchor="start">新道C</text>
+<text class="s" x="24" y="494" text-anchor="start">段階ごとに、各宅地の出入口がどの道につながるかを書き足す</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="マンホール3基の管底高の実測値と設計値を示す縦断図。勾配は実測5.0‰、設計6‰の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 3}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#d7d7d7;stroke-width:1.5}
+.m{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.p{stroke:#d4a017;stroke-width:2;fill:none;stroke-dasharray:6 4}
+.dot{fill:#2e6da4}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の架空の例　高さは誇張して表示</text>
+<line class="d" x1="60" y1="60" x2="60" y2="400.9999999999992"/>
+<text class="b" x="60" y="54" text-anchor="middle">MH1</text>
+<line class="d" x1="205" y1="60" x2="205" y2="400.9999999999992"/>
+<text class="b" x="205" y="54" text-anchor="middle">MH2</text>
+<line class="d" x1="340" y1="60" x2="340" y2="400.9999999999992"/>
+<text class="b" x="340" y="54" text-anchor="middle">MH3</text>
+<polyline class="m" points="60,120.0 205,240.0 340,352.0"/>
+<polyline class="p" points="60,120.0 205,264.0 340,398.4"/>
+<circle class="dot" cx="60" cy="120.0" r="4"/>
+<circle class="dot" cx="205" cy="240.0" r="4"/>
+<circle class="dot" cx="340" cy="352.0" r="4"/>
+<text class="s" x="66" y="110.0" text-anchor="start">23.480</text>
+<text class="s" x="211" y="230.0" text-anchor="start">23.330</text>
+<text class="s" x="346" y="356.0" text-anchor="start">23.190</text>
+<text class="s" x="197" y="282.0" text-anchor="end">設計 23.300</text>
+<text x="132.5" y="400" text-anchor="middle">30.0 m</text>
+<text x="272.5" y="400" text-anchor="middle">28.0 m</text>
+<line class="a" x1="60" y1="408" x2="340" y2="408"/>
+<text class="s" x="132.5" y="424" text-anchor="middle">実測 5.0‰</text>
+<text class="s" x="272.5" y="424" text-anchor="middle">実測 5.0‰</text>
+<line class="m" x1="24" y1="452" x2="54" y2="452"/>
+<text class="s" x="62" y="456" text-anchor="start">実測の管底高</text>
+<line class="p" x1="196" y1="452" x2="226" y2="452"/>
+<text class="s" x="234" y="456" text-anchor="start">設計勾配 6‰</text>
+<text class="s" x="24" y="484" text-anchor="start">MH2の実測は設計より30 mm高い</text>
+
+</svg>

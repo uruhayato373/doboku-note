@@ -7386,7 +7386,22 @@
                 "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-54 に関連。教材案「基準点の対照表」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-54 に関連。教材案「基準点の対照表」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/old-new-survey-elevation-datum-alignment/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "旧標高と新標高の対照表",
+                  "figKey": "civil-practice/old-new-survey-elevation-datum-alignment/img/figure-benchmark-table"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "高さをそろえる判断の流れ",
+                  "figKey": "civil-practice/old-new-survey-elevation-datum-alignment/img/figure-align-flow"
+                }
+              ]
             },
             {
               "id": "P146",
@@ -7396,7 +7411,22 @@
                 "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-54 に関連。教材案「既知点との照合図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-54 に関連。教材案「既知点との照合図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/survey-overlay-coordinate-mismatch-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "ずれの4つの型の模式図",
+                  "figKey": "civil-practice/survey-overlay-coordinate-mismatch-check/img/figure-offset-patterns"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "型を見分ける順番",
+                  "figKey": "civil-practice/survey-overlay-coordinate-mismatch-check/img/figure-check-flow"
+                }
+              ]
             },
             {
               "id": "P147",
@@ -7406,7 +7436,22 @@
                 "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-54 に関連。教材案「測線配置の平面図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第9章 A-54 に関連。教材案「測線配置の平面図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/cross-section-gap-structure-change-points/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "測線と構造物の変化点を重ねた模式平面図",
+                  "figKey": "civil-practice/cross-section-gap-structure-change-points/img/figure-plan-stations"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "直線補間と実際の地盤の差の縦断模式図",
+                  "figKey": "civil-practice/cross-section-gap-structure-change-points/img/figure-profile-interpolation"
+                }
+              ]
             },
             {
               "id": "P148",
@@ -7416,7 +7461,22 @@
                 "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-54 に関連。教材案「ボーリングの投影図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第9章 A-54 に関連。教材案「ボーリングの投影図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/borehole-collar-elevation-section-mismatch/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "平面図の孔の位置のずれと、横断図に置く柱の高さの差",
+                  "figKey": "civil-practice/borehole-collar-elevation-section-mismatch/img/figure-projection"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "高さの差を切り分ける順番の流れ図",
+                  "figKey": "civil-practice/borehole-collar-elevation-section-mismatch/img/figure-isolate-order"
+                }
+              ]
             },
             {
               "id": "P149",
@@ -7426,7 +7486,22 @@
                 "content/site/civil-practice/survey-geotechnical-results-reading/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-54 に関連。教材案「水位の経時変化図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-54 に関連。教材案「水位の経時変化図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/groundwater-level-date-rainfall-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "水面の深度を標高に直す模式図",
+                  "figKey": "civil-practice/groundwater-level-date-rainfall-record/img/figure-depth-to-elevation"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "水位の標高と前3日の降雨量の経時変化（演習の解答の節）",
+                  "figKey": "civil-practice/groundwater-level-date-rainfall-record/img/figure-level-rainfall-chart"
+                }
+              ]
             },
             {
               "id": "P150",
@@ -7436,7 +7511,22 @@
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-55 に関連。教材案「未確定条件の一覧」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-55 に関連。教材案「未確定条件の一覧」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/design-handover-condition-table/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "概略・予備・詳細で条件が固まる順番と、予備設計が無い場合の扱い",
+                  "figKey": "civil-practice/design-handover-condition-table/img/figure-stage-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "条件表の欄と確認状況の3区分（自作の様式）",
+                  "figKey": "civil-practice/design-handover-condition-table/img/figure-condition-table-columns"
+                }
+              ]
             },
             {
               "id": "P151",
@@ -7446,7 +7536,22 @@
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-55 に関連。教材案「比較条件の対照表」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-55 に関連。教材案「比較条件の対照表」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/alternative-design-cost-items-comparison/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "請負工事費の構成と、工事費の外の用地・補償・維持管理",
+                  "figKey": "civil-practice/alternative-design-cost-items-comparison/img/figure-cost-structure"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "比較条件の対照表の様式（空欄・自作）",
+                  "figKey": "civil-practice/alternative-design-cost-items-comparison/img/figure-comparison-sheet"
+                }
+              ]
             },
             {
               "id": "P152",
@@ -7456,7 +7561,22 @@
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-55 に関連。教材案「図面番号と計算箇所の対応」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第9章 A-55 に関連。教材案「図面番号と計算箇所の対応」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "逆T型擁壁の5つの配筋位置の呼び方（模式図）",
+                  "figKey": "civil-practice/rebar-diameter-change-calculation-drawing-check/img/figure-wall-positions"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "版の確認から設計者への照会までの照合の順番",
+                  "figKey": "civil-practice/rebar-diameter-change-calculation-drawing-check/img/figure-check-flow"
+                }
+              ]
             },
             {
               "id": "P153",
@@ -7466,7 +7586,22 @@
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-55 に関連。教材案「照査履歴の一覧」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-55 に関連。教材案「照査履歴の一覧」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/review-comment-reflection-tracking/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "指摘・回答・修正・版と確認日の記録の流れ",
+                  "figKey": "civil-practice/review-comment-reflection-tracking/img/figure-tracking-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "部材厚の指摘が図面・計算書・数量・概算工事費へ波及する枝分かれ",
+                  "figKey": "civil-practice/review-comment-reflection-tracking/img/figure-ripple-check"
+                }
+              ]
             },
             {
               "id": "P154",
@@ -7476,7 +7611,22 @@
                 "content/site/civil-practice/design-consultant-supervision/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-55 に関連。教材案「差分の重ね図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-55 に関連。教材案「差分の重ね図」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/cad-pdf-dimension-match-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "版・寸法値・図形の長さの3段の照合",
+                  "figKey": "civil-practice/cad-pdf-dimension-match-check/img/figure-three-step-check"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "CADとPDFを基準点で重ねた差分の例",
+                  "figKey": "civil-practice/cad-pdf-dimension-match-check/img/figure-overlay-difference"
+                }
+              ]
             },
             {
               "id": "P155",
@@ -7486,7 +7636,22 @@
                 "content/site/civil-practice/construction-damage-survey/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-67 に関連。教材案「撮影位置と方向の記録」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-67 に関連。教材案「撮影位置と方向の記録」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/house-survey-same-crack-matching/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "撮影位置・向き・撮影番号を平面図に記す例",
+                  "figKey": "civil-practice/house-survey-same-crack-matching/img/figure-shooting-position"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "照合する順番の流れ図",
+                  "figKey": "civil-practice/house-survey-same-crack-matching/img/figure-matching-order"
+                }
+              ]
             },
             {
               "id": "P156",
@@ -7496,7 +7661,22 @@
                 "content/site/civil-practice/construction-damage-survey/article.mdx"
               ],
               "wave": 13,
-              "note": "第9章 A-67 に関連。教材案「測定値と施工の時系列」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第9章 A-67 に関連。教材案「測定値と施工の時系列」。調査候補は測量成果の作成要領・地質調査業務共通仕様書・設計業務等共通仕様書・照査要領。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/construction-vibration-log-daily-report/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "測定器の時計のずれを直す模式図",
+                  "figKey": "civil-practice/construction-vibration-log-daily-report/img/figure-clock-offset"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "実時刻に直した測定と作業時間の時系列（演習の解答の節）",
+                  "figKey": "civil-practice/construction-vibration-log-daily-report/img/figure-timeline"
+                }
+              ]
             }
           ]
         },
@@ -7511,7 +7691,22 @@
                 "content/site/civil-practice/development-permit-public-facilities/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-33 に関連。教材案「管理区分の色分け図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-33 に関連。教材案「管理区分の色分け図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/development-road-drainage-manager-handover/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "開発道路と宅地の横断面を管理者で色分け",
+                  "figKey": "civil-practice/development-road-drainage-manager-handover/img/figure-color-cross-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "部品ごとに管理者を確かめる流れ図",
+                  "figKey": "civil-practice/development-road-drainage-manager-handover/img/figure-sorting-flow"
+                }
+              ]
             },
             {
               "id": "P158",
@@ -7521,7 +7716,22 @@
                 "content/site/civil-practice/development-permit-public-facilities/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-33 に関連。教材案「排水経路の系統図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-33 に関連。教材案「排水経路の系統図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/development-outfall-downstream-path-trace/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "開発区域から河川までの系統図",
+                  "figKey": "civil-practice/development-outfall-downstream-path-trace/img/figure-flow-system"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "区間ごとの開発前後の流量と流せる量の棒グラフ",
+                  "figKey": "civil-practice/development-outfall-downstream-path-trace/img/figure-section-comparison"
+                }
+              ]
             },
             {
               "id": "P159",
@@ -7531,7 +7741,22 @@
                 "content/site/civil-practice/development-permit-public-facilities/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-33 に関連。教材案「求積と境界の平面図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第7章 A-33 に関連。教材案「求積と境界の平面図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/development-park-area-coordinate-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "求積図の境界・境界標の実測・柵の位置を重ねた平面図",
+                  "figKey": "civil-practice/development-park-area-coordinate-check/img/figure-park-plan-overlay"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "面積の3つの使い道（許可基準・完了検査・登記）",
+                  "figKey": "civil-practice/development-park-area-coordinate-check/img/figure-area-three-uses"
+                }
+              ]
             },
             {
               "id": "P160",
@@ -7541,7 +7766,22 @@
                 "content/site/civil-practice/development-permit-public-facilities/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-33 に関連。教材案「引継ぎ資料の対応表」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-33 に関連。教材案「引継ぎ資料の対応表」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/development-completion-ledger-drawing-selection/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "受け取った8図面と3台帳の対応図",
+                  "figKey": "civil-practice/development-completion-ledger-drawing-selection/img/figure-drawing-to-ledger"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "管底高の実測と設計勾配の縦断図",
+                  "figKey": "civil-practice/development-completion-ledger-drawing-selection/img/figure-invert-profile"
+                }
+              ]
             },
             {
               "id": "P161",
@@ -7551,7 +7791,22 @@
                 "content/site/civil-practice/land-readjustment-project/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-34 に関連。教材案「段階別の交通動線」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-34 に関連。教材案「段階別の交通動線」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/land-readjustment-temporary-road-switching/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "3段階の交通動線の模式図",
+                  "figKey": "civil-practice/land-readjustment-temporary-road-switching/img/figure-stage-traffic-lines"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "通行を制限するときの車道と歩行者用通路の幅の模式図",
+                  "figKey": "civil-practice/land-readjustment-temporary-road-switching/img/figure-temporary-road-width"
+                }
+              ]
             },
             {
               "id": "P162",
@@ -7561,7 +7816,22 @@
                 "content/site/civil-practice/barrier-free-roads-stations/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-43 に関連。教材案「連続横断の比較図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-43 に関連。教材案「連続横断の比較図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/sidewalk-driveway-continuous-cross-slope/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "3測点の横断勾配を、歩道内すりつけ型と全面切下げ型で比べる図",
+                  "figKey": "civil-practice/sidewalk-driveway-continuous-cross-slope/img/figure-continuous-comparison"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "高さを取る4点と測点の平面位置",
+                  "figKey": "civil-practice/sidewalk-driveway-continuous-cross-slope/img/figure-four-points"
+                }
+              ]
             },
             {
               "id": "P163",
@@ -7571,7 +7841,22 @@
                 "content/site/civil-practice/barrier-free-roads-stations/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-43 に関連。教材案「歩行経路の拡大図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第7章 A-43 に関連。教材案「歩行経路の拡大図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/tactile-paving-manhole-plan-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "30cmの帯と蓋の円の重なりの条件",
+                  "figKey": "civil-practice/tactile-paving-manhole-plan-check/img/figure-band-and-lid"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "直線の移設、蓋の上への敷設、緩やかな迂回の3案",
+                  "figKey": "civil-practice/tactile-paving-manhole-plan-check/img/figure-three-options"
+                }
+              ]
             },
             {
               "id": "P164",
@@ -7581,7 +7866,22 @@
                 "content/site/civil-practice/urban-park-management/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-35 に関連。教材案「点検と再確認の一覧」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第7章 A-35 に関連。教材案「点検と再確認の一覧」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/playground-inspection-action-record-followup/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "発見から履歴書の記載までの欄の流れ",
+                  "figKey": "civil-practice/playground-inspection-action-record-followup/img/figure-action-record-flow"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "記録欄の埋まりと空欄の読み方の例（演習とは別の遊具）",
+                  "figKey": "civil-practice/playground-inspection-action-record-followup/img/figure-open-item-matrix"
+                }
+              ]
             },
             {
               "id": "P165",
@@ -7591,7 +7891,22 @@
                 "content/site/civil-practice/urban-greening/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-44 に関連。教材案「歩道の模式断面」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第7章 A-44 に関連。教材案「歩道の模式断面」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/street-tree-root-heave-utility-overlay/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "幹・根の範囲の目安・持ち上がり・管を重ねた横断の模式図",
+                  "figKey": "civil-practice/street-tree-root-heave-utility-overlay/img/figure-overlay-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "通報から根の扱いを決めるまでの流れ図",
+                  "figKey": "civil-practice/street-tree-root-heave-utility-overlay/img/figure-decision-flow"
+                }
+              ]
             },
             {
               "id": "P166",
@@ -7601,7 +7916,22 @@
                 "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-36 に関連。教材案「水位別の流れ図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-36 に関連。教材案「水位別の流れ図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/stormwater-storage-outlet-overflow-route-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "水位3段階で水が放流口と余水吐のどこから出るかの断面模式図",
+                  "figKey": "civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-three-water-levels"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "余水吐の先の通路・側溝・宅地の標高を示す架空の平面図",
+                  "figKey": "civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-overflow-route-levels"
+                }
+              ]
             },
             {
               "id": "P167",
@@ -7611,7 +7941,22 @@
                 "content/site/civil-practice/sewerage-and-stormwater/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-36 に関連。教材案「汚水と雨水の色分け図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-36 に関連。教材案「汚水と雨水の色分け図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/separate-sewer-misconnection-pipe-map-reading/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "汚水管と雨水管の色分け平面図",
+                  "figKey": "civil-practice/separate-sewer-misconnection-pipe-map-reading/img/figure-sewage-storm-pipe-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "水を流した口と出た先で接続を分ける表",
+                  "figKey": "civil-practice/separate-sewer-misconnection-pipe-map-reading/img/figure-water-test-classification"
+                }
+              ]
             },
             {
               "id": "P168",
@@ -7621,7 +7966,22 @@
                 "content/site/civil-practice/waterworks-business/article.mdx"
               ],
               "wave": 14,
-              "note": "第7章 A-45 に関連。教材案「仕切弁と給水区域の図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第7章 A-45 に関連。教材案「仕切弁と給水区域の図」。調査候補は都市計画法・自治体の開発許可手引き・公共施設の引継基準・移動等円滑化基準。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/water-main-switchover-outage-area-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "仕切弁と給水区域の架空の管網図",
+                  "figKey": "civil-practice/water-main-switchover-outage-area-check/img/figure-valve-service-area"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "切替の前に確かめる順の流れ図",
+                  "figKey": "civil-practice/water-main-switchover-outage-area-check/img/figure-switchover-check-flow"
+                }
+              ]
             }
           ]
         },

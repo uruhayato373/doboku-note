@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="逆T型擁壁の断面に、背面縦壁、かかと版上面、つま先版下面、前面、底版下面の5位置を番号で示した図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="24" y="20" text-anchor="start">逆T型擁壁の位置の呼び方（断面の模式図）</text>
+<rect x="190" y="70" width="166" height="260" fill="#fff3cd" stroke="none"/>
+<path d="M150 70 H190 V330 H330 V380 H60 V330 H150 Z" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
+<text class="s" x="280" y="120" text-anchor="middle">背面（土の側）</text>
+<text class="s" x="100" y="120" text-anchor="middle">前面</text>
+<line x1="182" y1="82" x2="182" y2="362" stroke="#2e6da4" stroke-width="3"/>
+<line x1="158" y1="82" x2="158" y2="362" stroke="#2e6da4" stroke-width="3"/>
+<line x1="150" y1="340" x2="322" y2="340" stroke="#2e6da4" stroke-width="3"/>
+<line x1="68" y1="370" x2="205" y2="370" stroke="#2e6da4" stroke-width="3"/>
+<circle cx="225" cy="370" r="4" fill="#b22234"/>
+<circle cx="250" cy="370" r="4" fill="#b22234"/>
+<circle cx="275" cy="370" r="4" fill="#b22234"/>
+<circle cx="300" cy="370" r="4" fill="#b22234"/>
+<circle cx="325" cy="370" r="4" fill="#b22234"/>
+<line class="l" x1="182" y1="180" x2="230" y2="180"/>
+<circle cx="241" cy="180" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/><text class="b" x="241" y="184" text-anchor="middle">1</text>
+<line class="l" x1="285" y1="340" x2="285" y2="305"/>
+<circle cx="285" cy="294" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/><text class="b" x="285" y="298" text-anchor="middle">2</text>
+<line class="l" x1="90" y1="370" x2="90" y2="405"/>
+<circle cx="90" cy="416" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/><text class="b" x="90" y="420" text-anchor="middle">3</text>
+<line class="l" x1="158" y1="220" x2="108" y2="220"/>
+<circle cx="97" cy="220" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/><text class="b" x="97" y="224" text-anchor="middle">4</text>
+<line class="l" x1="275" y1="370" x2="275" y2="405"/>
+<circle cx="275" cy="416" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/><text class="b" x="275" y="420" text-anchor="middle">5</text>
+<text class="s" x="24" y="444" text-anchor="start">1 縦壁の背面　2 かかと版の上面　3 つま先版の下面</text>
+<text class="s" x="24" y="460" text-anchor="start">4 縦壁の前面　5 底版下面の配力筋</text>
+<text class="s" x="24" y="478" text-anchor="start">青線：鉄筋の位置　赤丸：配力筋　黄：背面の土</text>
+<text class="s" x="24" y="495" text-anchor="start">寸法・かぶりは示さない模式図</text>
+</svg>

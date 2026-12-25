@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="条件表の欄の例。条件、確認状況の3区分、根拠資料、決める人、決める期限、影響する成果、備考を並べる">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="24" y="20" text-anchor="start">条件表の欄の例（自作の様式）</text>
+<rect class="g" x="24" y="34" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="52" text-anchor="start">① 条件</text>
+<text class="s" x="36" y="68" text-anchor="start">何を決めるか。1行に1件</text>
+<rect class="g" x="24" y="84" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="102" text-anchor="start">② 確認状況</text>
+<text class="s" x="36" y="118" text-anchor="start">○ 全部確定 / △ 一部 / × 未確定</text>
+<rect class="g" x="24" y="134" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="152" text-anchor="start">③ 根拠資料</text>
+<text class="s" x="36" y="168" text-anchor="start">資料名、日付、頁</text>
+<rect class="g" x="24" y="184" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="202" text-anchor="start">④ 決める人</text>
+<text class="s" x="36" y="218" text-anchor="start">担当、協議の窓口</text>
+<rect class="g" x="24" y="234" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="252" text-anchor="start">⑤ 決める期限</text>
+<text class="s" x="36" y="268" text-anchor="start">成果を作り始める日から逆算</text>
+<rect class="g" x="24" y="284" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="302" text-anchor="start">⑥ 影響する成果</text>
+<text class="s" x="36" y="318" text-anchor="start">図面・計算書・数量のどれか</text>
+<rect class="g" x="24" y="334" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="352" text-anchor="start">⑦ 備考</text>
+<text class="s" x="36" y="368" text-anchor="start">確定の予定、遅れた場合の扱い</text>
+<rect class="j" x="24" y="388" width="110" height="44" rx="5"/>
+<text x="79" y="415" text-anchor="middle">○ 全部確定</text>
+<rect class="w" x="145" y="388" width="110" height="44" rx="5"/>
+<text x="200" y="415" text-anchor="middle">△ 一部確定</text>
+<rect class="r" x="266" y="388" width="110" height="44" rx="5"/>
+<text x="321" y="415" text-anchor="middle">× 未確定</text>
+<text class="s" x="24" y="448" text-anchor="start">判定は資料の有無・区間の対応・回答の書面で行う</text>
+<text class="s" x="24" y="466" text-anchor="start">緑：根拠がそろう　黄：一部が空く　赤：根拠がない</text>
+<text class="s" x="24" y="486" text-anchor="start">区分の線引きはこの図の整理の目安です</text>
+</svg>

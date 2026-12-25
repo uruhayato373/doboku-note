@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="公園の平面図。求積図の北辺はX16.000、境界標を測った北辺はX15.700で、柵はさらに内側にある。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の公園）　単位 m　北が上</text>
+<polygon points="56.0,300.0 344.0,300.0 344.0,108.0 104.0,108.0 56.0,156.0" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/>
+<line x1="104.0" y1="111.60000000000002" x2="344.0" y2="111.60000000000002" stroke="#b22234" stroke-width="2"/>
+<line x1="56.0" y1="156.0" x2="104.0" y2="111.60000000000002" stroke="#b22234" stroke-width="2"/>
+<line x1="111.19999999999999" y1="120.0" x2="336.79999999999995" y2="120.0" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="56.0" cy="300.0" r="3.5" fill="#2e6da4"/>
+<text class="b" x="52.0" y="316.0" text-anchor="end">P1</text>
+<circle cx="344.0" cy="300.0" r="3.5" fill="#2e6da4"/>
+<text class="b" x="348.0" y="316.0" text-anchor="start">P2</text>
+<circle cx="344.0" cy="108.0" r="3.5" fill="#2e6da4"/>
+<text class="b" x="348.0" y="104.0" text-anchor="start">P3</text>
+<circle cx="104.0" cy="108.0" r="3.5" fill="#2e6da4"/>
+<text class="b" x="102.0" y="100.0" text-anchor="end">P4</text>
+<circle cx="56.0" cy="156.0" r="3.5" fill="#2e6da4"/>
+<text class="b" x="50.0" y="156.0" text-anchor="end">P5</text>
+<circle cx="104.0" cy="111.60000000000002" r="3.5" fill="#b22234"/>
+<circle cx="344.0" cy="111.60000000000002" r="3.5" fill="#b22234"/>
+<text class="s" x="200" y="86" text-anchor="middle">北辺 求積図 X=16.000</text>
+<text class="s" x="200" y="140" text-anchor="middle">実測 X=15.700</text>
+<text class="b" x="200" y="215" text-anchor="middle">公園</text>
+<text class="s" x="200" y="318" text-anchor="middle">東西 24.000</text>
+<line x1="24" y1="340" x2="48" y2="340" stroke="#2e6da4" stroke-width="2"/>
+<text class="s" x="56" y="344" text-anchor="start">求積図の境界</text>
+<line x1="24" y1="362" x2="48" y2="362" stroke="#b22234" stroke-width="2"/>
+<text class="s" x="56" y="366" text-anchor="start">境界標の実測</text>
+<line x1="24" y1="384" x2="48" y2="384" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="s" x="56" y="388" text-anchor="start">柵の位置（境界ではない）</text>
+<rect class="g" x="24" y="402" width="352" height="72" rx="5"/>
+<text class="b" x="36" y="424" text-anchor="start">境界の点で面積を求める</text>
+<text class="s" x="36" y="444" text-anchor="start">柵や縁石の内側を測っても境界にならない</text>
+<text class="s" x="36" y="462" text-anchor="start">3本の線を混ぜずに比べる</text>
+</svg>
