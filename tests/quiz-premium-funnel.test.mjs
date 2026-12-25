@@ -24,7 +24,10 @@ test('イベント契約は exam / placement / mode の列挙値だけを送る'
   assert.deepEqual(QUIZ_FUNNEL_EVENTS, [
     'quiz_start', 'quiz_complete', 'review_start', 'premium_view',
     'premium_intent', 'email_interest', 'line_interest', 'note_cta_click',
+    'quiz_second_complete', 'written_guide_click',
   ]);
+  const { QUIZ_FUNNEL_EVENT_NAMES } = await import('../scripts/lib/quiz-premium-funnel.mjs');
+  assert.deepEqual(QUIZ_FUNNEL_EVENT_NAMES, [...QUIZ_FUNNEL_EVENTS], '送る側と集める側のイベント名が同じ');
   const payload = buildQuizFunnelEvent('premium_intent', {
     exam: 'civil-1', placement: 'quiz_result', mode: 'random',
   });

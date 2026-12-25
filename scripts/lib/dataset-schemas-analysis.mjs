@@ -324,6 +324,8 @@ const QuizFunnelMetrics = z.object({
   emailInterestUsers: count('メール関心'),
   lineInterestUsers: count('LINE 関心'),
   noteCtaUsers: count('note への遷移'),
+  secondCompleteUsers: count('2 回目の完了（2026-12-25〜）').optional(),
+  writtenGuideUsers: count('記述の解説への移動（2026-12-25〜）').optional(),
 }).strict();
 /** 演習アプリの有料化 Phase 0 の判定（data/analysis/quiz-premium-funnel.json）。未計測は 0 件でなく not_measured */
 export const QuizPremiumFunnel = z

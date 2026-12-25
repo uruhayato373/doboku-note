@@ -15,6 +15,23 @@ import {
   type QuizFunnelMode,
   type QuizFunnelPlacement,
 } from "@/lib/quiz/funnel";
+import { fieldKeyOfId, fieldLabel } from "@/lib/quiz/fields";
+import {
+  addCompletion,
+  clearQuizRecords,
+  parseCount,
+  parseTally,
+  parseWrongIds,
+  quizStorageKeys,
+  readStored,
+  writeStored,
+  type Tally,
+} from "@/lib/quiz/storage";
+import { writtenGuidesFor } from "@/lib/quiz/written-guides";
+import MailSignup from "@/components/mail/MailSignup";
+import ClearRecords from "@/components/quiz/ClearRecords";
+import WeakFieldReview from "@/components/quiz/WeakFieldReview";
+import WrittenGuideLinks from "@/components/quiz/WrittenGuideLinks";
 import { withNoteUtm } from "@/lib/note-utm";
 import { quizQuestionCount, quizYearCount, quizYearRange } from "@/lib/quiz-summary";
 import { READING_CONTAINER } from '@/components/layout/container';
@@ -26,7 +43,7 @@ import { TOOL_LABEL, ToolLayout, ToolPanel } from '@/components/tools/ToolParts'
  * src/config/civil-1-exam-questions.json を正規化・トリムして生成、全1,098問/12年）を
  * 実行時 fetch で読み込む（クライアント JS バンドルを軽く保つため）。
  *
- * モード: 年度別 / ランダム20問 / 間違い復習（localStorage）。
+ * モード: 年度別 / ランダム20問 / 間違い復習（localStorage・分野を選んで解き直せる）。
  * 収益導線: 結果画面に note「一次 出る順」への UTM 付き CTA。
  * PWA 共通エンジン化の Phase 0 = 本ファイル。総監・2級は同じ型で後から追加する。
  */
@@ -81,8 +98,9 @@ type Mode =
   | { kind: "year"; year: string }
   | { kind: "subject"; subject: string }
   | { kind: "random" }
-  | { kind: "review" };
-type Tally = { answered: number; correct: number };
+  | { kind: "review"; field?: string };
+
+const browserStorage = () => window.localStorage;
 
 function shuffle<T>(arr: T[]): T[] {
   const a = arr.slice();
@@ -94,10 +112,12 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?: KakomonQuizConfig }) {
-  const wrongKey = `dnq:${config.exam}:wrong`;
-  const tallyKey = `dnq:${config.exam}:tally`;
-  const completionKey = `dnq:${config.exam}:completions`;
-  const specialtyKey = `dnq:${config.exam}:specialty`;
+  const {
+    wrong: wrongKey,
+    tally: tallyKey,
+    completions: completionKey,
+    specialty: specialtyKey,
+  } = quizStorageKeys(config.exam);
   const [data, setData] = useState<QuizDataset | null>(null);
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState(false);
@@ -107,30 +127,21 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
   const [completionCount, setCompletionCount] = useState(0);
   const [specialty, setSpecialty] = useState<string | null>(config.specialties?.[0]?.subject ?? null);
   const dataRef = useRef<QuizDataset | null>(null);
+  const completionRef = useRef(0);
 
-  // localStorage 読み出しは mount 後（SSR/hydration 安全）
+  // localStorage 読み出しは mount 後（SSR/hydration 安全）。壊れた値は項目ごとに捨てる
   useEffect(() => {
-    try {
-      const w = JSON.parse(localStorage.getItem(wrongKey) || "[]");
-      if (Array.isArray(w)) setWrong(new Set(w));
-      const t = JSON.parse(localStorage.getItem(tallyKey) || "null");
-      if (t && typeof t.answered === "number") setTally(t);
-      const completions = Number(localStorage.getItem(completionKey) || "0");
-      if (Number.isSafeInteger(completions) && completions >= 0) setCompletionCount(completions);
-      const savedSpecialty = localStorage.getItem(specialtyKey);
-      if (savedSpecialty && config.specialties?.some((item) => item.subject === savedSpecialty)) setSpecialty(savedSpecialty);
-    } catch {
-      /* 破損時は無視 */
-    }
+    setWrong(new Set(parseWrongIds(readStored(browserStorage, wrongKey))));
+    setTally(parseTally(readStored(browserStorage, tallyKey)));
+    completionRef.current = parseCount(readStored(browserStorage, completionKey));
+    setCompletionCount(completionRef.current);
+    const savedSpecialty = readStored(browserStorage, specialtyKey);
+    if (savedSpecialty && config.specialties?.some((item) => item.subject === savedSpecialty)) setSpecialty(savedSpecialty);
   }, [completionKey, config.specialties, specialtyKey, tallyKey, wrongKey]);
 
   const chooseSpecialty = useCallback((subject: string) => {
     setSpecialty(subject);
-    try {
-      localStorage.setItem(specialtyKey, subject);
-    } catch {
-      /* 保存不可でも演習は継続 */
-    }
+    writeStored(browserStorage, specialtyKey, subject);
   }, [specialtyKey]);
 
   // 年度別・ランダムの出題範囲: 部門を選ぶ試験では、選んでいない部門の専門科目を外す
@@ -162,13 +173,23 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
     async (m: Mode) => {
       const d = await ensureData();
       if (d) {
+        if (m.kind === "review") {
+          // 問題データから消えた ID は復習できないので、記録からも外す（件数と出題をそろえる）
+          const known = new Set(d.questions.map((q) => q.id));
+          const kept = [...wrong].filter((id) => known.has(id));
+          if (kept.length !== wrong.size) {
+            setWrong(new Set(kept));
+            writeStored(browserStorage, wrongKey, JSON.stringify(kept));
+          }
+          if (!kept.some((id) => !m.field || fieldKeyOfId(config.exam, id) === m.field)) return;
+        }
         setMode(m);
         const context = { exam: config.exam, placement: "quiz_menu" as const, mode: m.kind };
         event(buildQuizFunnelEvent("quiz_start", context));
         if (m.kind === "review") event(buildQuizFunnelEvent("review_start", context));
       }
     },
-    [config.exam, ensureData],
+    [config.exam, ensureData, wrong, wrongKey],
   );
 
   const recordAnswer = useCallback((id: string, isCorrect: boolean) => {
@@ -176,35 +197,31 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
       const nextSet = new Set(prev);
       if (isCorrect) nextSet.delete(id);
       else nextSet.add(id);
-      try {
-        localStorage.setItem(wrongKey, JSON.stringify([...nextSet]));
-      } catch {
-        /* 保存不可でも演習は継続 */
-      }
+      writeStored(browserStorage, wrongKey, JSON.stringify([...nextSet]));
       return nextSet;
     });
     setTally((prev) => {
       const next = { answered: prev.answered + 1, correct: prev.correct + (isCorrect ? 1 : 0) };
-      try {
-        localStorage.setItem(tallyKey, JSON.stringify(next));
-      } catch {
-        /* noop */
-      }
+      writeStored(browserStorage, tallyKey, JSON.stringify(next));
       return next;
     });
   }, [tallyKey, wrongKey]);
 
   const recordCompletion = useCallback(() => {
-    setCompletionCount((previous) => {
-      const next = previous + 1;
-      try {
-        localStorage.setItem(completionKey, String(next));
-      } catch {
-        /* 保存不可でも演習は継続 */
-      }
-      return next;
-    });
+    const next = addCompletion(browserStorage, completionKey, completionRef.current);
+    completionRef.current = next;
+    setCompletionCount(next);
+    return next;
   }, [completionKey]);
+
+  const clearRecords = useCallback(() => {
+    clearQuizRecords(browserStorage, config.exam);
+    completionRef.current = 0;
+    setWrong(new Set());
+    setTally({ answered: 0, correct: 0 });
+    setCompletionCount(0);
+    setSpecialty(config.specialties?.[0]?.subject ?? null);
+  }, [config.exam, config.specialties]);
 
   const questions = useMemo<QuizQuestion[]>(() => {
     if (!data || !mode) return [];
@@ -220,7 +237,9 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
       return shuffle(data.questions.filter(inScope)).slice(0, RANDOM_COUNT);
     }
     // review
-    return data.questions.filter((q) => wrong.has(q.id));
+    return data.questions.filter(
+      (q) => wrong.has(q.id) && (!mode.field || fieldKeyOfId(config.exam, q.id) === mode.field),
+    );
     // wrong を依存に入れると復習中に集合が縮んで問題が消えるため、開始時点で固定
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, mode, inScope]);
@@ -235,6 +254,7 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
         onComplete={recordCompletion}
         onExit={() => setMode(null)}
         modeKind={mode.kind}
+        specialty={specialty}
       />
     );
   }
@@ -244,7 +264,8 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
       data={data}
       loading={loading}
       loadError={loadError}
-      wrongCount={wrong.size}
+      wrongIds={wrong}
+      onClear={clearRecords}
       tally={tally}
       completionCount={completionCount}
       onStart={start}
@@ -267,7 +288,7 @@ function modeTitle(mode: Mode, data: QuizDataset | null, config: KakomonQuizConf
     return data?.subjects?.find((item) => item.subject === mode.subject)?.subjectLabel ?? mode.subject;
   }
   if (mode.kind === "random") return `ランダム20問${specialtyLabel ? `（${specialtyLabel}）` : ""}`;
-  return "間違い復習";
+  return mode.field ? `間違い復習（${fieldLabel(config.exam, mode.field)}）` : "間違い復習";
 }
 
 /* ---------------- メニュー ---------------- */
@@ -276,7 +297,8 @@ function MenuScreen({
   data,
   loading,
   loadError,
-  wrongCount,
+  wrongIds,
+  onClear,
   tally,
   completionCount,
   onStart,
@@ -289,7 +311,8 @@ function MenuScreen({
   data: QuizDataset | null;
   loading: boolean;
   loadError: boolean;
-  wrongCount: number;
+  wrongIds: ReadonlySet<string>;
+  onClear: () => void;
   tally: Tally;
   completionCount: number;
   onStart: (m: Mode) => void;
@@ -299,6 +322,7 @@ function MenuScreen({
   onChooseSpecialty: (subject: string) => void;
   inScope: (q: QuizQuestion) => boolean;
 }) {
+  const wrongCount = wrongIds.size;
   const totalPct = tally.answered > 0 ? Math.round((tally.correct / tally.answered) * 100) : null;
   return (
     <ToolLayout>
@@ -373,6 +397,13 @@ function MenuScreen({
         </button>
       </div>
 
+      <WeakFieldReview
+        exam={config.exam}
+        wrongIds={wrongIds}
+        disabled={loading}
+        onSelect={(field) => onStart({ kind: "review", field })}
+      />
+
       {config.premiumPilot && shouldShowMenuPremium(completionCount, wrongCount) && (
         <PremiumInterestCard config={config} placement="quiz_menu" mode="menu" />
       )}
@@ -427,6 +458,8 @@ function MenuScreen({
       <p className="mt-6 text-px-12 text-(--ink-muted)">
         {config.sourceNote}
       </p>
+
+      {(wrongCount > 0 || tally.answered > 0 || completionCount > 0) && <ClearRecords onClear={onClear} />}
     </ToolLayout>
   );
 }
@@ -447,14 +480,16 @@ function QuizRunner({
   onComplete,
   onExit,
   modeKind,
+  specialty,
 }: {
   title: string;
   questions: QuizQuestion[];
   config: KakomonQuizConfig;
   onRecord: (id: string, isCorrect: boolean) => void;
-  onComplete: () => void;
+  onComplete: () => number;
   onExit: () => void;
   modeKind: Exclude<QuizFunnelMode, "menu">;
+  specialty: string | null;
 }) {
   const [idx, setIdx] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
@@ -495,7 +530,10 @@ function QuizRunner({
   useEffect(() => {
     if (!finished || completionRecorded.current) return;
     completionRecorded.current = true;
-    onComplete();
+    // この端末で 2 回目の完了だけを別に数える（3 回目以降は送らない）
+    if (onComplete() === 2) {
+      event(buildQuizFunnelEvent("quiz_second_complete", { exam: config.exam, placement: "quiz_result", mode: modeKind }));
+    }
     const payload = buildQuizFunnelEvent("quiz_complete", {
       exam: config.exam,
       placement: "quiz_result",
@@ -530,6 +568,13 @@ function QuizRunner({
           <PremiumInterestCard config={config} placement="quiz_result" mode={modeKind} />
         )}
         <FunnelLinks config={config} mode={modeKind} />
+        <WrittenGuideLinks
+          guides={writtenGuidesFor(config.exam, specialty)}
+          onSelect={() =>
+            event(buildQuizFunnelEvent("written_guide_click", { exam: config.exam, placement: "quiz_result", mode: modeKind }))
+          }
+        />
+        <MailSignup className="mt-6" />
       </div>
     );
   }

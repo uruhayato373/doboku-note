@@ -299,6 +299,7 @@ const Ga4Sections = z.strictObject({
         .superRefine(rangeOrdered),
       rows: z.array(z.looseObject({ eventName: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy('eventName', 'eventName')),
       placementRows: z.array(z.looseObject({ eventName: z.string().min(1), placement: z.string(), eventCount: count('イベント件数') })),
+      peRows: z.array(z.looseObject({ eventName: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy('eventName', 'eventName')).optional().describe('技術士一次の演習ページのイベント（2026-12-25〜）'),
     })
     .superRefine((r, ctx) => {
       if (r.meta.placementStatus !== 'available' && r.placementRows.length > 0) flag(ctx, ['placementRows'], `placementStatus が ${r.meta.placementStatus} なのに配置別の行がある`);
