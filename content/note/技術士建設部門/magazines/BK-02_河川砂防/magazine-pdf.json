@@ -237,7 +237,11 @@
           "from": "^## フル模範解答",
           "to": "^## 答案の自己点検ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "a4721cfacc49e1b74d2f4236ac3d0836258d368dec216beecc6c2636646ce69b",
+        "previousSha256": "4f41c4863b54d052b5aa1960f943cb14f01b0147630dc1d9c13df4f80ee92769"
+      }
     },
     {
       "src": "R08-yosou/article-III.md",

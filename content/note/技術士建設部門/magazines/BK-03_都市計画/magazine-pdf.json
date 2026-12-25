@@ -13,7 +13,11 @@
           "from": "^## フル模範解答",
           "to": "^## 答案の自己点検ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "6b8c11b604b9726025be64ee49ede955e1a6ae987aea7c26b226971c22e1b948",
+        "previousSha256": "b5f6e0087314d22c148a055920cd9b9d4521b67e653685988fc2b8d7873a3cdf"
+      }
     },
     {
       "src": "R03/article-II2.md",
@@ -223,7 +227,11 @@
           "from": "^## フル模範解答",
           "to": "^## 答案の自己点検ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "99848febab4b5783953f465252762525f8ed678ebb30dd4ecb5951d1bea0b2b0",
+        "previousSha256": "5e67b1883ee82ebdf4298669054c20466d3513984a2f53279b0511f9e08c2317"
+      }
     },
     {
       "src": "R08-yosou/article-II2.md",
@@ -237,7 +245,11 @@
           "from": "^## フル模範解答",
           "to": "^## 答案の自己点検ポイント"
         }
-      ]
+      ],
+      "deliveryCopy": {
+        "sha256": "6a7ad3e740fb8b2289c9b612b2ebaa530c45f579450cd92b1278c6528926e364",
+        "previousSha256": "c31194cfe05baa12fd32b2c967e1c9cd9e598e2ac599009691b781b030623ca9"
+      }
     },
     {
       "src": "R08-yosou/article-III.md",
