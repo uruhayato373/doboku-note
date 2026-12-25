@@ -6,27 +6,18 @@
  *   node scripts/monitor/check-frontmatter.mjs [interval_sec]
  */
 
-import { readdirSync, readFileSync, statSync, existsSync } from "fs";
-import { join, relative } from "path";
+import { readFileSync } from "fs";
+import { relative } from "path";
 import matter from "gray-matter";
 import { REPO_ROOT, SITE_CONTENT_ROOT } from "../lib/repository-paths.mjs";
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const CONTENT_DIR = SITE_CONTENT_ROOT;
 const REQUIRED_FIELDS = ["title", "description", "category", "tags", "published"];
 const INTERVAL = (parseInt(process.argv[2]) || 60) * 1000;
 
-function scanMdxFiles(dir, files = []) {
-  if (!existsSync(dir)) return files;
-  for (const entry of readdirSync(dir)) {
-    const fullPath = join(dir, entry);
-    const stat = statSync(fullPath);
-    if (stat.isDirectory()) {
-      scanMdxFiles(fullPath, files);
-    } else if (entry.endsWith(".mdx")) {
-      files.push(fullPath);
-    }
-  }
-  return files;
+function scanMdxFiles(dir) {
+  return listFiles(dir, { ext: ".mdx", allowMissing: true, followLinks: true });
 }
 
 function checkFrontmatter() {

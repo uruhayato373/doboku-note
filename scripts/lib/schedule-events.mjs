@@ -38,10 +38,12 @@
 import { activeIds } from './qualification-registry.mjs';
 import { mapRevenueCalendar } from './revenue-calendar.mjs';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { basename, join } from 'node:path';
+import { basename, dirname, join, relative } from 'node:path';
 import { jstDayTime, todayJst } from './jst-date.mjs';
 import { parseBacklog } from './backlog-lib.mjs';
 import { datasetDir, datasetPath } from './datasets.mjs';
+import { listFiles } from './fs-walk.mjs';
+import { toPosix } from './posix-path.mjs';
 import { youtubePublications } from './registry-youtube-view.mjs';
 import { loadVideoState } from './registry-video-state.mjs';
 import { loadXPosts } from './registry-x-store.mjs';
@@ -779,13 +781,11 @@ function readNoteArticles(rootDir, todayKey) {
   return readSource('note-articles', 'note', relRoot, () => {
     const entries = [];
     const walk = (rel) => {
-      for (const d of readdirSync(join(rootDir, rel), { withFileTypes: true })) {
-        const child = `${rel}/${d.name}`;
-        if (d.isDirectory()) walk(child);
-        else if (/^article(-[^/\\]+)?\.md$/.test(d.name)) {
-          const fm = frontmatterOf(readFileSync(join(rootDir, child), 'utf8'));
-          if (fm.notePublishedAt) entries.push({ rel: child, title: basename(rel), status: fm.noteStatus ?? '', date: fm.notePublishedAt });
-        }
+      const dir = join(rootDir, rel);
+      for (const file of listFiles(dir, { match: (_path, name) => /^article(-[^/\\]+)?\.md$/.test(name) })) {
+        const child = `${rel}/${toPosix(relative(dir, file))}`;
+        const fm = frontmatterOf(readFileSync(file, 'utf8'));
+        if (fm.notePublishedAt) entries.push({ rel: child, title: basename(dirname(child)), status: fm.noteStatus ?? '', date: fm.notePublishedAt });
       }
     };
     walk(relRoot);

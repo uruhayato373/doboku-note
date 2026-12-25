@@ -67,6 +67,8 @@ function photoVersionFor(ogpRel) {
   return m ? availablePhotoVersion(m[1], m[2]) : null;
 }
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 const POSTS_DIR = SITE_CONTENT_ROOT;
 const categories = JSON.parse(
@@ -76,21 +78,15 @@ const categories = JSON.parse(
 // ------------------------------------------------------------------ CLI
 
 function parseArgs(argv) {
-  const args = { check: false, write: false, json: false, backfill: false, slugsFile: null };
-  for (let i = 0; i < argv.length; i++) {
-    const a = argv[i];
-    if (a === '--check') args.check = true;
-    else if (a === '--write') args.write = true;
-    else if (a === '--json') args.json = true;
-    else if (a === '--backfill') args.backfill = true;
-    else if (a === '--slugs-file') args.slugsFile = argv[++i];
-    else {
+  const flag = { type: 'boolean' };
+  return parseCliArgs({ check: flag, write: flag, json: flag, backfill: flag, 'slugs-file': { type: 'string' } }, argv, {
+    inline: false,
+    onUnknown: (a) => {
       console.error(`[update-ogp-srchash] 未知の引数: ${a}`);
       process.exitCode = 2;
-      return args;
-    }
-  }
-  return args;
+      return false;
+    },
+  });
 }
 
 // ------------------------------------------------------------------ MDX 走査
@@ -98,15 +94,12 @@ function parseArgs(argv) {
 // scripts/checks/check-ogp-coverage.mjs:39-71 と同一ロジック（そちらも main 相当のトップレベル文が
 // 無条件実行される非モジュールなので import せず複製する。ロジックを変えたら両方直すこと）。
 
-function findMdx(dir, parts = []) {
-  const out = [];
-  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (e.name === 'img' || e.name === '.DS_Store') continue;
-    const full = path.join(dir, e.name);
-    if (e.isDirectory()) out.push(...findMdx(full, [...parts, e.name]));
-    else if (e.name.endsWith('.mdx')) out.push({ full, parts, file: e.name });
-  }
-  return out;
+function findMdx(dir) {
+  return listFiles(dir, { ext: '.mdx', match: (_path, name) => name !== 'img' && name !== '.DS_Store', skipDir: (_path, name) => name === 'img' || name === '.DS_Store' }).map((full) => {
+    const parts = path.relative(dir, full).split(path.sep);
+    const file = parts.pop();
+    return { full, parts, file };
+  });
 }
 
 function buildFullSlug(parts, file) {

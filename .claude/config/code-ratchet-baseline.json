@@ -2,16 +2,16 @@
   "_doc": "スクリプトの共通部品の写しと readJson の写しの基準値（DN-0802）。増えたら tests/script-helpers-ratchet.test.mjs・tests/read-json-ratchet.test.mjs が赤。減ったら pre-commit の scripts/ops/tighten-ratchets.mjs が下げて同じ commit に入れる（手で上げない）。数え方は scripts/lib/code-ratchets.mjs",
   "scriptHelpers": {
     "root": 0,
-    "walk": 19,
-    "parseArgs": 15,
+    "walk": 6,
+    "parseArgs": 3,
     "curlJson": 0,
-    "mdxWalk": 22,
+    "mdxWalk": 0,
     "escapeRegExp": 0,
     "siteSlug": 0,
     "headingId": 0,
-    "sleep": 5,
-    "toPosix": 6,
-    "median": 5
+    "sleep": 1,
+    "toPosix": 0,
+    "median": 2
   },
   "readJson": 4
 }

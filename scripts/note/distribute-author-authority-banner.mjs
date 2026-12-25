@@ -8,9 +8,10 @@
 //   node scripts/note/distribute-author-authority-banner.mjs --exam concrete --all      # concrete 3資格の全 article.md
 //   node scripts/note/distribute-author-authority-banner.mjs --migrate --dry             # civil の既存バナーを変更せず移行確認
 //   node scripts/note/distribute-author-authority-banner.mjs --exam concrete --migrate   # concrete の既存バナーを移行
-import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { REPO_ROOT as ROOT, NOTE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const EXAM_CONFIG = {
   civil: {
@@ -65,14 +66,7 @@ const isExcluded = (p) => EXCLUDE.some((k) => p.includes(k));
 
 // 再帰で article.md を列挙
 function findArticles(dir) {
-  const out = [];
-  for (const name of readdirSync(dir)) {
-    const p = join(dir, name);
-    const st = statSync(p);
-    if (st.isDirectory()) out.push(...findArticles(p));
-    else if (name === 'article.md') out.push(p);
-  }
-  return out;
+  return listFiles(dir, { followLinks: true, match: (_path, name) => name === 'article.md' });
 }
 
 const noteUrlRe = /^https?:\/\/note\.com\/\S+\s*$/;
