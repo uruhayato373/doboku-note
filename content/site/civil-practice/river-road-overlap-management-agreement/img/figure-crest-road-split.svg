@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="堤防の天端を通る道路の断面図。路面と路肩は道路管理者、路肩から法長1.0メートルの法面は維持だけ道路管理者、残りの法面と堤体は河川管理者。協定が準則どおりと仮定した自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.p{fill:#fff;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<rect x="0" y="0" width="400" height="500" fill="#fff"/>
+<text class="b" x="16" y="28">堤防の天端に道路がある場合の分担（自作の例）</text>
+<text class="s" x="16" y="48">協定が国の準則どおりと仮定した断面</text>
+<polygon class="j" points="30,290 130,150 270,150 370,290"/>
+<path d="M130,150L105,185" style="stroke:#d4a017;stroke-width:12;fill:none"/>
+<path d="M270,150L295,185" style="stroke:#d4a017;stroke-width:12;fill:none"/>
+<rect class="k" x="130" y="136" width="140" height="22"/>
+<text class="s" x="200" y="151" text-anchor="middle">路面と路肩</text>
+<line class="l" x1="10" y1="290" x2="390" y2="290"/>
+<line class="l" x1="8" y1="272" x2="34" y2="272" style="stroke:#2e6da4"/>
+<text class="s" x="8" y="262">川の水</text>
+<text class="b" x="12" y="316">堤外（川の側）</text>
+<text class="b" x="388" y="316" text-anchor="end">堤内（人家の側）</text>
+<text class="s" x="200" y="230" text-anchor="middle">堤体と法面</text>
+<text class="s" x="200" y="248" text-anchor="middle">河川管理者</text>
+<line class="l" x1="284" y1="136" x2="309" y2="171" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="s" x="300" y="136">法長1.0m</text>
+<line class="l" x1="309" y1="171" x2="384" y2="276" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="s" x="330" y="196">残りの法面</text>
+<text class="s" x="200" y="112" text-anchor="middle">道路専用施設</text>
+<line class="l" x1="200" y1="116" x2="200" y2="134" marker-end="url(#a)"/>
+<rect class="p" x="16" y="336" width="368" height="152" rx="8"/>
+<rect class="k" x="28" y="350" width="14" height="14"/>
+<text x="50" y="362">道路専用施設：道路管理者が管理</text>
+<rect x="28" y="376" width="14" height="14" style="fill:#d4a017"/>
+<text x="50" y="388">路肩から法長1.0mの法面：</text>
+<text x="50" y="406">維持は道路、改築・修繕は河川</text>
+<rect class="j" x="28" y="420" width="14" height="14"/>
+<text x="50" y="432">それ以外の部分：河川管理者が管理</text>
+<text class="s" x="28" y="458">災害復旧は、傷んだ部分の区分と緊急の度合い</text>
+<text class="s" x="28" y="476">で担当が分かれる。個別の協定書を読んで確かめる</text>
+</svg>
