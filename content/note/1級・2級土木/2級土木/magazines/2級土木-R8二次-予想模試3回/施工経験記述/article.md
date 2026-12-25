@@ -82,6 +82,8 @@ https://note.com/dobokunote/m/m2d9a069b6f87
 
 https://note.com/dobokunote/n/n4fde0f62dc20
 
+この教材は2026年度の試験向けに作りました。次の年度を受ける方は、練習用としてお使いください。
+
 ## 予想模試3回分｜施工経験記述
 
 各回は、予想問題を先に解いてから記述例を開く想定です。工事概要と本文の工種、施工時期、現場条件が食い違わないようにしてください。
@@ -336,8 +338,8 @@ PDFも令和3〜7年度の傾向から独自作成した演習教材であり、
 
 **関連リンク**
 
-- [2級土木 施工経験記述｜出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-r8-mock3-keiken&utm_content=experience-writing-guide)
-- [2級土木 施工経験記述｜工種別 記入例](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-r8-mock3-keiken&utm_content=experience-writing-examples)
+- [2級土木 施工経験記述｜出題傾向と対策](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-r8-mock3-keiken&utm_content=experience-writing-guide&utm_term=n50aefe3ad7da)
+- [2級土木 施工経験記述｜工種別 記入例](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-r8-mock3-keiken&utm_content=experience-writing-examples&utm_term=n50aefe3ad7da)
 
 ---
 

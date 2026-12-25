@@ -44,7 +44,7 @@ cover:
 - 自分の現場への置換ガイドと、管理ごとの減点NG→合格の直し方
 - 2テーマ必答（R06+）に備えた管理の組合せ早見表
 
-> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜7年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
+> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜8年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
 
 ---
 
@@ -262,7 +262,7 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **(2) (1)の技術的課題を解決するために検討した項目とその対応処置**
 
-ⅰ）製作ヤードでのコンクリート打設面にはセメントペースト流出防止のため排水升と沈砂池を設け、上澄みのみを処理してから排水した。ⅱ）ブロック据付時の海底砂巻き上がりを最小限にするため、クレーンの吊り下ろし速度を抑え、吊り荷が海面に触れる直前に一旦停止し静かに着底させる手順を定めた。ⅲ）作業中は作業船からSS計で海水の濁りを定期測定し、【〇〇】mg/Lを超えた場合は当該作業を中断する基準を設け、漁業協同組合に測定結果を報告した。これにより海水の濁りを基準値以内に保ち、海生生物への影響なく工事を完了した。
+ⅰ）製作ヤードでのコンクリート打設面にはセメントペースト流出防止のため排水升と沈砂池を設け、上澄みのみを処理してから排水した。ⅱ）ブロック据付時の海底砂巻き上がりを最小限にするため、クレーンの吊り下ろし速度を抑え、海面の直前で一旦停止し静かに着底させる手順を定めた。ⅲ）作業中は作業船からSS計で海水の濁りを定期測定し、【〇〇】mg/Lを超えた場合は当該作業を中断する基準を設け、漁業協同組合に測定結果を報告した。これにより海水の濁りを基準値以内に保ち、海生生物への影響なく工事を完了した。
 
 ### 置換ガイド／減点NG→OK（環境対策）
 
@@ -300,8 +300,8 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **関連リンク**
 
-- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji57&utm_content=guide)
-- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji57&utm_content=examples)
+- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji57&utm_content=guide&utm_term=n18bba45a0f64)
+- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji57&utm_content=examples&utm_term=n18bba45a0f64)
 
 ---
 

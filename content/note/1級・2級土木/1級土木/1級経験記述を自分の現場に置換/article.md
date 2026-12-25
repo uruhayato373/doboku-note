@@ -85,6 +85,42 @@ https://note.com/dobokunote/m/m8290970a7f05
 
 骨格は共通でも、構造物も対策も数値も自分のものに替わります。
 
+## 練習：工種と悩みから1つ選び、手持ちの工事に置き換える
+
+自分の工事に近い例を1つ選び、かっこの中を埋めてみてください。例は練習用に作った架空の工事です。
+
+**土工 × 締固めの品質が心配**
+
+- 例の骨格：降雨のあとで盛土材の含水比が高い → 乾燥を待つ・材料を替える・改良するを比べる → 曝気乾燥を選び、試験で締固めの条件を決め直す → 現場密度試験で確かめる
+- 自分の工事：材料は（　）、困った原因は（　）、比べた案は（　）と（　）、選んだ理由は（　）、確かめた試験は（　）
+
+**コンクリート × ひび割れが心配**
+
+- 例の骨格：夏に壁を打ち込み、温度によるひび割れが心配 → 打込み時刻・養生・区画の大きさを比べる → 早朝の打込みと湿潤養生の延長を選ぶ → 型枠を外したあとに外観と幅を測る
+- 自分の工事：部材は（　）、打込みの時期は（　）、比べた案は（　）と（　）、選んだ理由は（　）、測ったものは（　）
+
+**舗装・道路維持 × 交通規制の時間が足りない**
+
+- 例の骨格：夜間の規制時間内に開放できないおそれ → 1回の施工延長・班の数・機械の配置を比べる → 延長を短く区切り、撤収を始める時刻を先に決める → 毎回の開放時刻を記録する
+- 自分の工事：規制の時間は（　）、間に合わない工程は（　）、比べた案は（　）と（　）、選んだ理由は（　）、残した記録は（　）
+
+**管路・掘削 × 作業員の安全が心配**
+
+- 例の骨格：地下水が出て掘削面が崩れるおそれ → 土留めの形式と排水の方法を比べる → 現場条件に合う土留めを選び、作業前の点検項目を決める → 点検記録と、手直しの有無で確かめる
+- 自分の工事：掘削の深さと土質は（　）、崩れる要因は（　）、比べた案は（　）と（　）、選んだ理由は（　）、点検したことは（　）
+
+近い工種が無ければ、悩みが同じ例を選んでください。残すのは矢印の順番だけで、工法や数値は借りません。
+
+### 埋めたあとに確かめる5つ
+
+1. **季節と対策が合っているか** — 冬の工事なのに、暑中コンクリートの対策になっていないか
+2. **工事の規模と人数・日数が合っているか** — 施工量を工期で割って、1日の量に無理がないか
+3. **工法と土質・場所が合っているか** — その地盤や作業スペースで本当に使える工法か
+4. **対策をした人が自分か** — 協力会社や設計者がしたことを、自分の判断のように書いていないか
+5. **結果が課題の答えになっているか** — 品質の課題なのに、工期を守れたことで締めていないか
+
+1つでも合わなければ、数値を直す前に、その工事を題材にしてよいかを考え直します。**埋まらない欄が3つ以上あるなら、別の工事を選ぶほうが早い**です。
+
 ## 残す骨格・替える中身
 
 読み手が「当事者が書いた答案」と受け取りやすくなる決め手は、**その現場でしか出ない数値と固有条件**です。施工量・構造形式・土質・温度・規制条件は、完成答案の値をそのまま残さず、必ず自分の経験値に替えます。
@@ -105,17 +141,17 @@ https://note.com/dobokunote/m/m150c9db08902
 
 **施工経験記述 出題傾向と対策**（無料・doboku-note）
 
-https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide
+https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=c1-essay-adapt&utm_term=nd88d5ec77f2d
 
 **施工経験記述 改善例**（無料・doboku-note）
 
-https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-examples
+https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=c1-essay-adapt&utm_term=nd88d5ec77f2d
 
 **1級土木 施工経験記述 完成答案集**（置換ガイド・読み手の視点つきフル答案）
 
 https://note.com/dobokunote/m/m150c9db08902
 
-自分の現場に置き換える作業の前段（題材の決め方・学習順）は[第2次検定のはじめ方](https://doboku-note.com/exam/civil-construction-1/secondary/getting-started?utm_source=note&utm_medium=referral&utm_campaign=c1-essay-adapt&utm_content=secondary-getting-started)にまとめています。
+自分の現場に置き換える作業の前段（題材の決め方・学習順）は[第2次検定のはじめ方](https://doboku-note.com/exam/civil-construction-1/secondary/getting-started?utm_source=note&utm_medium=referral&utm_campaign=c1-essay-adapt&utm_content=secondary-getting-started&utm_term=nd88d5ec77f2d)にまとめています。
 
 ---
 

@@ -44,7 +44,7 @@ cover:
 - 自分の現場への置換ガイドと、管理ごとの減点NG→合格の直し方
 - 2テーマ必答（R06+）に備えた管理の組合せ早見表
 
-> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜7年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
+> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜8年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
 
 ---
 
@@ -227,7 +227,7 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **(2) (1)の技術的課題を解決するために検討した項目とその対応処置**
 
-ⅰ）発進・到達立坑の候補位置を複数選定し、設計図書と試掘で既設埋設物の位置・深度を確認して干渉のない位置に決定し、土留め工法は地下水位と掘削深度から鋼矢板工法を選定した。ⅱ）道路管理者・警察と占用位置・交通規制方法・作業時間帯を着工前に協議して承認を得、下水道管理者とも接続計画・施工方法を協議して施工フローに組み込んだ。ⅲ）推進ルートの土質・地下水条件を把握してリスクを洗い出し、補助工法の要否と山留め仮設計画を施工計画書に取りまとめ発注者に提出した。この計画により制約を整合させ、工期内に施工を完了した。
+ⅰ）発進・到達立坑の候補位置を複数選定し、設計図書と試掘で既設埋設物を確認して干渉のない位置に決定し、土留め工法は地下水位と掘削深度から鋼矢板工法を選定した。ⅱ）道路管理者・警察と占用位置・交通規制方法・作業時間帯を着工前に協議して承認を得、下水道管理者とも接続計画・施工方法を協議して施工フローに組み込んだ。ⅲ）推進ルートの土質・地下水条件を把握してリスクを洗い出し、補助工法の要否と山留め仮設計画を施工計画書に取りまとめ発注者に提出した。この計画により制約を整合させ、工期内に施工を完了した。
 
 ### 置換ガイド／減点NG→OK（施工計画）
 
@@ -301,8 +301,8 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **関連リンク**
 
-- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji65&utm_content=guide)
-- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji65&utm_content=examples)
+- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji65&utm_content=guide&utm_term=n6fc4b78f012e)
+- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji65&utm_content=examples&utm_term=n6fc4b78f012e)
 
 ---
 

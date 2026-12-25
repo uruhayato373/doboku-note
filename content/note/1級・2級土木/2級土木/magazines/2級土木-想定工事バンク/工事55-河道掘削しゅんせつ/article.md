@@ -43,7 +43,7 @@ cover:
 - 自分の現場への置換ガイドと、管理ごとの減点NG→合格の直し方
 - 2テーマ必答（R06+）に備えた管理の組合せ早見表
 
-> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜7年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
+> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜8年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
 
 ---
 
@@ -179,7 +179,7 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **(2) (1)で記述した留意事項に対して講じた対策とその理由**
 
-ⅰ）工程の遅れを事前に防ぐため、過去の降雨日数実績をもとに非出水期の実施工可能日数を 【〇〇】日と見込み、1日当たり必要掘削量 【〇〇〇】m³ を算出してネットワーク工程表に組み込んだ。ⅱ）日当たり掘削量を確保する目的で、バックホウ 【〇】台と大型ダンプ 【〇】台を組み合わせて並行作業を行い、掘削と搬出が滞らない機械編成を計画した。ⅲ）遅れを早期に把握して挽回するため、週次で実出来形と工程表を照合し、降雨による中断分は段取り替えで効率化して出水期前に全掘削を完了させた。これにより所定の工期内に河道掘削を完成させた。
+ⅰ）工程の遅れを事前に防ぐため、過去の降雨日数実績をもとに非出水期の実施工可能日数を 【〇〇】日と見込み、1日当たり必要掘削量 【〇〇〇】m³ を算出してネットワーク工程表に組み込んだ。ⅱ）日当たり掘削量を確保する目的で、バックホウ 【〇】台と大型ダンプ 【〇】台を組み合わせて並行作業を行い、掘削と搬出を滞らせなかった。ⅲ）遅れを早期に把握して挽回するため、週次で実出来形と工程表を照合し、降雨による中断分は段取り替えで効率化して出水期前に全掘削を完了させた。これにより所定の工期内に河道掘削を完成させた。
 
 ### 旧形式（令和5年度以前：3項目）への組み替え
 
@@ -299,8 +299,8 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **関連リンク**
 
-- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji55&utm_content=guide)
-- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji55&utm_content=examples)
+- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji55&utm_content=guide&utm_term=neb20a7d909a6)
+- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji55&utm_content=examples&utm_term=neb20a7d909a6)
 
 ---
 

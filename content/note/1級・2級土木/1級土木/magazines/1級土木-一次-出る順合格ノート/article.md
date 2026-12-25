@@ -38,7 +38,7 @@ cover:
 
 - 平成26〜令和7年度の第1次検定 全1162問を機械集計し、施工管理法（安全・品質・施工計画・工程・環境）の必須分野と、選択で得点源になる法規の論点を「出る順」に並べています
 - 各論点が「12年中何年で出たか・何問出たか」を明示し、どこに時間を集中し、どこを薄くするかの判断材料にできます
-- 得点しやすい必須分野と、深追いすべきでない選択分野（捨て問戦略）を分けて、合格ラインを最短で超える学習配分を示します
+- 得点しやすい必須分野と、深追いすべきでない選択分野（捨て問戦略）を分けて、時間をかける分野と短く済ませる分野の配分を示します
 
 この記事は出題予想ではありません。過去12年に実際に出題された論点を集計した、後ろ向きの頻度分析です。ヤマを張るのではなく、繰り返し出ている論点を確実に取り切るための優先順位づけに使ってください。
 
@@ -46,8 +46,20 @@ cover:
 
 **関連リンク**
 
-- [第2次検定のはじめ方（無料）](https://doboku-note.com/exam/civil-construction-1/secondary/getting-started?utm_source=note&utm_medium=referral&utm_campaign=civil1-ichiji-ronten&utm_content=secondary-start)
-- [第1次検定 出題傾向と得点戦略（無料）](https://doboku-note.com/exam/civil-construction-1/guide/strategy?utm_source=note&utm_medium=referral&utm_campaign=civil1-ichiji-ronten&utm_content=civil1-strategy)
+- [第2次検定のはじめ方（無料）](https://doboku-note.com/exam/civil-construction-1/secondary/getting-started?utm_source=note&utm_medium=referral&utm_campaign=civil1-ichiji-ronten&utm_content=secondary-start&utm_term=nec34238ca6d6)
+- [第1次検定 出題傾向と得点戦略（無料）](https://doboku-note.com/exam/civil-construction-1/guide/strategy?utm_source=note&utm_medium=referral&utm_campaign=civil1-ichiji-ronten&utm_content=civil1-strategy&utm_term=nec34238ca6d6)
+
+## 無料の見本｜足場の作業床の数値
+
+有料部分では、このような数値を出る順に整理しています。まず1問、解き方を確かめてください。
+
+高さ2m以上の足場の作業床について、正しいものはどれか（つり足場の場合を除く）。
+
+1. 床材の幅は30cm以上とする。
+2. 床材間のすき間は3cm以下とする。
+3. 床材と建地とのすき間は15cm未満とする。
+
+**正答：2**。労働安全衛生規則第563条では、幅は40cm以上、床材間のすき間は3cm以下、床材と建地とのすき間は12cm未満です。「以上・以下・未満」と数値を組で覚え、解き直すときは3つを何も見ずに書き出してください。
 
 ---
 
@@ -55,6 +67,8 @@ cover:
 1級・2級土木のほかの記事・経験記述の答案集は「土木もくじ」から一覧できます。
 
 https://note.com/dobokunote/n/n4fde0f62dc20
+
+この教材は「1級土木 一次｜過去問PDF＋出る順ノート」にも入っています。そのパックをお持ちの方は、買い足さなくて大丈夫です。
 
 ## 第1次検定の全体像と出る順の考え方
 
