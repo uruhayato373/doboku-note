@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="斜面の下端から上端までの高さ24mと壁背面までの距離1.2mを正とし、法肩で測った6mと4.2mを誤りとして並べた断面。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.wall{fill:#d9d9d9;stroke:#555;stroke-width:1.5}
+.soil{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.ok{stroke:#3a7d44;stroke-width:2;fill:none}
+.ng{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 4}
+.wt{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.bl{stroke:#2e6da4;stroke-width:2;fill:none}
+.tg{fill:#3a7d44}.tr{fill:#b22234}.tb{fill:#2e6da4}
+</style></defs>
+<text x="16" y="24" class="b" text-anchor="start">待受式擁壁の高さと距離（架空の例）</text>
+<polygon class="soil" points="150,380 225,320 340,140 384,140 384,404 120,404 120,380"/>
+<polygon class="wall" points="96,380 108,300 120,300 120,380"/>
+<line stroke="#555" stroke-width="1.5" x1="16" y1="380" x2="96" y2="380"/>
+<text x="94" y="290" class="" text-anchor="start">擁壁</text>
+<circle cx="150" cy="380" r="4" fill="#222"/>
+<circle cx="225" cy="320" r="4" fill="#222"/>
+<circle cx="340" cy="140" r="4" fill="#222"/>
+<text x="156" y="396" style="font-size:12px" text-anchor="start">下端20.0m</text>
+<text x="233" y="336" class="" text-anchor="start">切土の法肩 26.0 m</text>
+<text x="378" y="128" class="" text-anchor="end">上端 44.0 m</text>
+<line stroke="#d7d7d7" stroke-width="1" x1="56" y1="140" x2="340" y2="140"/>
+<line class="ok" x1="56" y1="140" x2="56" y2="380"/>
+<line class="ok" x1="50" y1="140" x2="62" y2="140"/>
+<line class="ok" x1="50" y1="380" x2="62" y2="380"/>
+<text x="66" y="220" class="tg b" text-anchor="start">正 高さ</text>
+<text x="66" y="238" class="tg b" text-anchor="start">24.0 m</text>
+<line class="ng" x1="372" y1="320" x2="372" y2="380"/>
+<line class="ng" x1="366" y1="320" x2="378" y2="320"/>
+<line class="ng" x1="366" y1="380" x2="378" y2="380"/>
+<line class="ng" x1="225" y1="320" x2="372" y2="320"/>
+<text x="362" y="358" class="tr b" text-anchor="end">誤 6.0 m</text>
+<line class="ok" x1="120" y1="412" x2="150" y2="412"/>
+<line class="ok" x1="120" y1="406" x2="120" y2="418"/>
+<line class="ok" x1="150" y1="406" x2="150" y2="418"/>
+<text x="114" y="431" class="tg b" text-anchor="start">正 距離 1.2 m</text>
+<line class="ng" x1="120" y1="448" x2="225" y2="448"/>
+<line class="ng" x1="120" y1="442" x2="120" y2="454"/>
+<line class="ng" x1="225" y1="442" x2="225" y2="454"/>
+<line class="ng" x1="225" y1="320" x2="225" y2="442"/>
+<text x="235" y="453" class="tr b" text-anchor="start">誤 4.2 m</text>
+<line class="ok" x1="16" y1="468" x2="40" y2="468"/>
+<text x="48" y="473" class="s" text-anchor="start">斜面全体で取る値</text>
+<line class="ng" x1="200" y1="468" x2="224" y2="468"/>
+<text x="232" y="473" class="s" text-anchor="start">法肩で取り違えた値</text>
+<text x="16" y="492" class="s" text-anchor="start">高さと距離は別の縮尺の模式図</text>
+
+</svg>

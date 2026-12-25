@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="4回の水位の標高と前3日の降雨量を並べた経時変化の図。仮の条件6.00の線つき">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.lk{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.lj{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.lr{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="20" y="22" text-anchor="start">水位の標高と前3日の雨（演習の値）</text>
+<text class="s" x="20" y="44" text-anchor="start">水位 T.P.m</text>
+<line class="d" x1="56" y1="300.0" x2="380" y2="300.0"/>
+<text class="s" x="50" y="304.0" text-anchor="end">5.0</text>
+<line class="d" x1="56" y1="225.0" x2="380" y2="225.0"/>
+<text class="s" x="50" y="229.0" text-anchor="end">5.5</text>
+<line class="d" x1="56" y1="150.0" x2="380" y2="150.0"/>
+<text class="s" x="50" y="154.0" text-anchor="end">6.0</text>
+<line class="d" x1="56" y1="75.0" x2="380" y2="75.0"/>
+<text class="s" x="50" y="79.0" text-anchor="end">6.5</text>
+<line class="lr" x1="56" y1="150.0" x2="380" y2="150.0"/>
+<text class="s" x="376" y="143.0" text-anchor="end">仮の条件 6.00</text>
+<path class="lk" d="M80,180 L145,143 L210,225 L340,240"/>
+<circle class="k" cx="80" cy="180" r="5"/>
+<text class="b" x="80" y="202" text-anchor="middle">5.80</text>
+<circle class="k" cx="145" cy="143" r="5"/>
+<text class="b" x="145" y="131" text-anchor="middle">6.05</text>
+<circle class="k" cx="210" cy="225" r="5"/>
+<text class="b" x="210" y="247" text-anchor="middle">5.50</text>
+<circle class="k" cx="340" cy="240" r="5"/>
+<text class="b" x="340" y="262" text-anchor="middle">5.40</text>
+<text class="s" x="20" y="334" text-anchor="start">前3日の雨 mm</text>
+<rect class="j" x="64" y="421" width="32" height="3" rx="1"/>
+<text class="s" x="80" y="415" text-anchor="middle">4</text>
+<text x="80" y="442" text-anchor="middle">10/10</text>
+<rect class="j" x="129" y="352" width="32" height="72" rx="1"/>
+<text class="s" x="145" y="346" text-anchor="middle">96</text>
+<text x="145" y="442" text-anchor="middle">10/17</text>
+<rect class="j" x="194" y="422" width="32" height="2" rx="1"/>
+<text class="s" x="210" y="416" text-anchor="middle">2</text>
+<text x="210" y="442" text-anchor="middle">10/24</text>
+<text class="s" x="340" y="418" text-anchor="middle">0</text>
+<text x="340" y="442" text-anchor="middle">11/7</text>
+<line class="ln" x1="56" y1="424" x2="380" y2="424"/>
+<text class="s" x="20" y="472" text-anchor="start">10/3 の掘削中の値 7.20 は図に入れない</text>
+<text class="s" x="20" y="490" text-anchor="start">点を結ぶ線は観測日の間の水位を示さない</text>
+</svg>

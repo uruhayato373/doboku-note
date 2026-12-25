@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="地震の力が上部構造、支承、柱、フーチング、地盤へ順に伝わり、柱だけの照査では下の部材が残ることを示す図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.m{stroke:#555;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例（橋脚の模式図）</text>
+<rect class="g" x="60" y="48" width="280" height="42" rx="4"/>
+<text class="b" x="200" y="74" text-anchor="middle">上部構造（桁・床版）</text>
+<line class="n" x1="200" y1="90" x2="200" y2="108"/>
+<polygon points="195,104 205,104 200,112" fill="#2e6da4"/>
+<rect class="g" x="150" y="112" width="100" height="30" rx="4"/>
+<text class="b" x="200" y="132" text-anchor="middle">支承</text>
+<line class="n" x1="200" y1="142" x2="200" y2="160"/>
+<polygon points="195,156 205,156 200,164" fill="#2e6da4"/>
+<rect class="j" x="140" y="164" width="120" height="120" rx="4"/>
+<text class="b" x="200" y="220" text-anchor="middle">柱</text>
+<text class="s" x="200" y="240" text-anchor="middle">巻立てて照査</text>
+<line class="n" x1="200" y1="284" x2="200" y2="300"/>
+<polygon points="195,296 205,296 200,304" fill="#2e6da4"/>
+<rect class="w" x="100" y="304" width="200" height="52" rx="4"/>
+<text class="b" x="200" y="327" text-anchor="middle">フーチング</text>
+<text class="s" x="200" y="346" text-anchor="middle">照査が抜けやすい</text>
+<line class="n" x1="200" y1="356" x2="200" y2="372"/>
+<polygon points="195,368 205,368 200,376" fill="#2e6da4"/>
+<rect class="k" x="60" y="376" width="280" height="44" rx="4"/>
+<text class="b" x="200" y="403" text-anchor="middle">地盤（支持力）</text>
+<rect class="j" x="20" y="440" width="14" height="14" rx="4"/>
+<text class="s" x="40" y="452" text-anchor="start">補強して照査</text>
+<rect class="w" x="200" y="440" width="14" height="14" rx="4"/>
+<text class="s" x="220" y="452" text-anchor="start">抜けの確認が必要</text>
+<rect class="g" x="20" y="466" width="14" height="14" rx="4"/>
+<text class="s" x="40" y="478" text-anchor="start">力を伝える上の部材</text>
+<rect class="k" x="200" y="466" width="14" height="14" rx="4"/>
+<text class="s" x="220" y="478" text-anchor="start">地盤</text>
+</svg>

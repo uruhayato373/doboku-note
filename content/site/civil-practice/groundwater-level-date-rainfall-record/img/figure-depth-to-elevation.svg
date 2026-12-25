@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="孔口標高から水位の深度を引いて、水位の標高を求める模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.lk{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.lj{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.lr{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">深度を標高に直す（自作の例）</text>
+<line class="ln" x1="20" y1="90" x2="380" y2="90"/>
+<text class="s" x="24" y="82" text-anchor="start">地表</text>
+<rect class="g" x="160" y="90" width="40" height="320" rx="2"/>
+<rect class="k" x="160" y="200" width="40" height="210" rx="2"/>
+<text class="b" x="210" y="84" text-anchor="start">孔口の標高 12.00</text>
+<line class="lr" x1="130" y1="90" x2="130" y2="200"/>
+<line class="lr" x1="122" y1="90" x2="138" y2="90"/>
+<line class="lr" x1="122" y1="200" x2="138" y2="200"/>
+<text x="118" y="150" text-anchor="end">深度 2.00 m</text>
+<line class="d" x1="200" y1="200" x2="230" y2="200"/>
+<text class="b" x="236" y="205" text-anchor="start">水面の標高 10.00</text>
+<rect class="w" x="30" y="424" width="340" height="52" rx="5"/>
+<text class="b" x="200" y="446" text-anchor="middle">12.00 − 2.00 ＝ 10.00</text>
+<text class="s" x="200" y="466" text-anchor="middle">標高は T.P. などの基準を必ず併記する</text>
+</svg>

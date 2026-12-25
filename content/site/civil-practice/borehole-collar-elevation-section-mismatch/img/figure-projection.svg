@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="平面図で断面線から離れた孔と、横断図に投影した柱状図の高さのずれを示す図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.lk{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.lj{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.lr{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="20" y="24" text-anchor="start">平面図（上から見る）</text>
+<line class="d" x1="20" y1="90" x2="380" y2="90"/>
+<text class="s" x="380" y="82" text-anchor="end">中心線</text>
+<line class="lk" x1="130" y1="40" x2="130" y2="170"/>
+<text x="136" y="52" text-anchor="start">設計の横断面</text>
+<circle class="r" cx="260" cy="140" r="7"/>
+<text x="260" y="166" text-anchor="middle">ボーリングの位置</text>
+<line class="d" x1="130" y1="140" x2="250" y2="140"/>
+<text class="s" x="190" y="132" text-anchor="middle">前後のずれ</text>
+<line class="ln" x1="284" y1="90" x2="284" y2="140"/>
+<text class="s" x="292" y="120" text-anchor="start">左右のずれ</text>
+<text class="b" x="20" y="210" text-anchor="start">横断図（断面で切って見る）</text>
+<path class="ln" d="M20,260 L120,268 L220,282 L380,296"/>
+<text class="s" x="380" y="284" text-anchor="end">断面の地盤</text>
+<path class="d" d="M20,292 L120,300 L220,314 L380,328"/>
+<text class="s" x="380" y="348" text-anchor="end">孔の位置の地盤</text>
+<rect class="r" x="160" y="274" width="26" height="120" rx="2"/>
+<rect class="j" x="230" y="315" width="26" height="120" rx="2"/>
+<text class="s" x="150" y="416" text-anchor="middle">断面の地盤に</text>
+<text class="s" x="150" y="432" text-anchor="middle">吊り下げた柱</text>
+<text class="s" x="268" y="456" text-anchor="middle">孔口標高で置いた柱</text>
+<line class="d" x1="186" y1="274" x2="230" y2="274"/>
+<line class="ln" x1="208" y1="274" x2="208" y2="315"/>
+<text class="b" x="200" y="252" text-anchor="middle">差</text>
+<text class="s" x="20" y="484" text-anchor="start">赤と緑の差が、位置のずれで生じる分を含む</text>
+</svg>

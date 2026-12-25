@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="交差部の断面図。給水管の下端と汚水管の頂部の差が鉛直の離隔。地盤高、土かぶり、管底高で表す。自作の整理">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の整理　交差部を拡大した断面（縮尺なし）</text>
+<line class="l" x1="20" y1="70" x2="380" y2="70" />
+<text class="b" x="20" y="62" text-anchor="start">地盤高 G</text>
+<circle class="k" cx="200" cy="165" r="22"/>
+<text x="232" y="162" text-anchor="start">給水管（外径 Dw）</text>
+<text class="s" x="232" y="180" text-anchor="start">下端 = G−c−Dw</text>
+<line class="l" x1="200" y1="72" x2="200" y2="141" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="s" x="190" y="112" text-anchor="end">土かぶり c</text>
+<circle class="w" cx="200" cy="315" r="50"/>
+<text x="262" y="312" text-anchor="start">汚水管（内径 d）</text>
+<text class="s" x="262" y="330" text-anchor="start">管厚 t</text>
+<text class="b" x="200" y="320" text-anchor="middle">汚水</text>
+<line class="l" x1="80" y1="187" x2="200" y2="187" stroke-dasharray="4 4"/>
+<line class="l" x1="90" y1="265" x2="200" y2="265" stroke-dasharray="4 4"/>
+<line class="l" x1="100" y1="189" x2="100" y2="263" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="b" x="110" y="230" text-anchor="start">鉛直の離隔</text>
+<text class="s" x="20" y="269" text-anchor="start">汚水の頂部</text>
+<line class="l" x1="80" y1="353" x2="200" y2="353" stroke-dasharray="4 4"/>
+<text class="s" x="20" y="357" text-anchor="start">管底高 H</text>
+<rect class="g" x="20" y="390" width="360" height="96" rx="5"/>
+<text class="b" x="32" y="414" text-anchor="start">給水管が上の場合の離隔</text>
+<text x="32" y="438" text-anchor="start">（G−c−Dw）−（H＋d＋t）</text>
+<text class="s" x="32" y="466" text-anchor="start">H は人孔の管底高を距離で按分</text>
+</svg>

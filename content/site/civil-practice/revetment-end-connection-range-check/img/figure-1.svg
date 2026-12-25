@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="床止め周りの平面模式図。流れは左から右。本体端と護床工端などから、上下流それぞれ遠い方の地点まで護岸が要る。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .gr { stroke: #3a7d44; stroke-width: 8; fill: none; }
+      .dim { stroke: #222; stroke-width: 1.2; fill: none; }
+      .gd { stroke: #555; stroke-width: 1; stroke-dasharray: 3 3; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="10" width="380" height="296" rx="8"/>
+  <text class="b" x="20" y="34">平面の模式図（流れは左から右）</text>
+  <path class="dim" d="M250,30H300" marker-end="url(#a)"/>
+  <rect class="sf" x="22" y="100" width="356" height="100"/>
+  <rect class="brand" x="80" y="100" width="70" height="100"/>
+  <polygon class="warn" points="150,100 172,100 172,200 150,200"/>
+  <rect class="warn" x="172" y="100" width="42" height="100"/>
+  <rect class="brand" x="214" y="100" width="100" height="100"/>
+  <path class="gr" d="M28,90H370"/>
+  <path class="gr" d="M28,210H370"/>
+  <path class="gd" d="M80,84V240M150,100V240M214,200V240M314,84V240"/>
+  <text class="b c" x="115" y="152">上流の</text>
+  <text class="b c" x="115" y="166">護床工</text>
+  <text class="b c" x="161" y="122">本</text>
+<text class="b c" x="161" y="138">体</text>
+  <text class="b c" x="194" y="152">水叩き</text>
+  <text class="b c" x="264" y="152">下流の</text>
+  <text class="b c" x="264" y="166">護床工</text>
+  <text class="m" x="22" y="74">護岸（緑の帯）</text>
+  <text class="c" x="80" y="256">護床工上流端</text>
+  <text class="c" x="150" y="272">本体上流端</text>
+  <text class="c" x="214" y="256">水叩き下流端</text>
+  <text class="c" x="314" y="272">護床工下流端</text>
+  <text class="m c" x="200" y="294">長さは縮尺どおりではない</text>
+  <rect class="brand" x="10" y="320" width="380" height="80" rx="8"/>
+  <text class="t12 b" x="22" y="342">上流側の端（遠いほうを採る）</text>
+  <text class="t12" x="22" y="364">本体上流端から10mの地点と、</text>
+  <text class="t12" x="22" y="384">護床工上流端から5mの地点を比べる</text>
+  <rect class="brand" x="10" y="410" width="380" height="80" rx="8"/>
+  <text class="t12 b" x="22" y="432">下流側の端（遠いほうを採る）</text>
+  <text class="t12" x="22" y="454">水叩き下流端から15mの地点と、</text>
+  <text class="t12" x="22" y="474">護床工下流端から5mの地点を比べる</text>
+</svg>

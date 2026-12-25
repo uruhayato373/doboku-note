@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="岸壁の鋼矢板と防食、浮桟橋と係留アンカー、係船浮標の構成と、浮桟橋の水深と重しの上の水深を示した模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="b" x="24" y="22" text-anchor="start">係留施設の構成と確かめる値（自作の模式図）</text>
+<rect x="24" y="90" width="352" height="200" fill="#e8f0fe"/>
+<line class="d" x1="24" y1="90" x2="376" y2="90"/>
+<text class="s" x="130" y="84" text-anchor="start">水面</text>
+<polygon class="g" points="24,290 376,290 376,330 24,330"/>
+<text class="s" x="230" y="324" text-anchor="middle">海底地盤</text>
+<rect class="g" x="24" y="66" width="46" height="224" rx="0"/>
+<rect class="j" x="70" y="66" width="10" height="304" rx="0"/>
+<text class="s" x="90" y="376" text-anchor="start">鋼矢板の下端</text>
+<text class="s" x="90" y="392" text-anchor="start">台帳・推定・実測のどれか</text>
+<rect class="w" x="78" y="120" width="14" height="18" rx="2"/>
+<text class="s" x="98" y="134" text-anchor="start">防食の陽極</text>
+<rect class="k" x="196" y="76" width="60" height="30" rx="3"/>
+<text x="226" y="95" text-anchor="middle">浮桟橋</text>
+<line class="l" x1="204" y1="106" x2="196" y2="262"/>
+<line class="l" x1="248" y1="106" x2="262" y2="262"/>
+<rect class="w" x="178" y="262" width="36" height="28" rx="2"/>
+<rect class="w" x="244" y="262" width="36" height="28" rx="2"/>
+<text class="s" x="196" y="305" text-anchor="middle">アンカー</text>
+<text class="s" x="262" y="305" text-anchor="middle">アンカー</text>
+<line x1="170" y1="90" x2="170" y2="290" stroke="#555" stroke-width="2"/><polygon fill="#555" points="170,90 166.5,97.2 173.5,97.2"/><polygon fill="#555" points="170,290 173.5,282.8 166.5,282.8"/>
+<text class="s" x="164" y="200" text-anchor="end">水深</text>
+<line class="d" x1="280" y1="262" x2="296" y2="262"/>
+<line x1="290" y1="90" x2="290" y2="262" stroke="#555" stroke-width="2"/><polygon fill="#555" points="290,90 286.5,97.2 293.5,97.2"/><polygon fill="#555" points="290,262 293.5,254.8 286.5,254.8"/>
+<text class="s" x="296" y="184" text-anchor="start">重しの上の</text>
+<text class="s" x="296" y="200" text-anchor="start">水深</text>
+<circle cx="362" cy="88" r="13" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<line class="l" x1="362" y1="101" x2="362" y2="278"/>
+<rect class="w" x="350" y="278" width="24" height="12" rx="2"/>
+<text class="s" x="376" y="58" text-anchor="end">係船浮標</text>
+<rect class="j" x="24" y="414" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="424" text-anchor="start">緑: 鋼矢板</text>
+<rect class="w" x="130" y="414" width="12" height="12" rx="2"/>
+<text class="s" x="150" y="424" text-anchor="start">黄: 陽極とアンカー</text>
+<rect class="k" x="24" y="434" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="444" text-anchor="start">青: 浮桟橋と水</text>
+<rect class="r" x="154" y="434" width="12" height="12" rx="2"/>
+<text class="s" x="174" y="444" text-anchor="start">赤: 係船浮標の浮体</text>
+<rect class="g" x="300" y="434" width="12" height="12" rx="2"/>
+<text class="s" x="320" y="444" text-anchor="start">灰: 地盤</text>
+<text class="s" x="24" y="474" text-anchor="start">深さは同じ基準面にそろえてから比べる</text>
+</svg>

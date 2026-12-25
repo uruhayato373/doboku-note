@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="U型水路の断面。右の盛土が高く左が低いので、土の力の差が左向きに残り、底面の摩擦が抵抗する。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .c { text-anchor: middle; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .soil { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .f { stroke: #b22234; stroke-width: 3; fill: none; }
+      .g { stroke: #3a7d44; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="r" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="9" refX="10" refY="4.5" orient="auto"><polygon points="0,0 10,4.5 0,9" fill="#b22234"/></marker>
+    <marker id="gm" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="9" refX="10" refY="4.5" orient="auto"><polygon points="0,0 10,4.5 0,9" fill="#3a7d44"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="10" width="380" height="370" rx="8"/>
+  <text class="t12 b" x="22" y="34">U型水路の断面（左右は下流を見た向き）</text>
+  <path class="brand" d="M120,100H140V280H260V100H280V300H120Z"/>
+  <polygon class="soil" points="280,100 375,100 375,300 280,300"/>
+  <polygon class="soil" points="40,240 120,240 120,300 40,300"/>
+  <path class="f" d="M340,200H282" marker-end="url(#r)"/>
+  <path class="f" d="M80,268H118" marker-end="url(#r)"/>
+  <path class="g" d="M150,318H250" marker-end="url(#gm)"/>
+  <text class="b c" x="328" y="128">右の盛土（高い）</text>
+  <text class="b c" x="80" y="228">左の盛土（低い）</text>
+  <text class="t12 c" x="325" y="190">大きい力</text>
+  <text class="t12 c" x="80" y="256">小さい力</text>
+  <text class="t12 c" x="200" y="338">底面の摩擦（抵抗）</text>
+  <text class="m c" x="200" y="362">赤は土の力、緑は抵抗の向き</text>
+  <rect class="brand" x="10" y="392" width="380" height="98" rx="8"/>
+  <text class="t12 b" x="22" y="418">確かめること</text>
+  <text class="t12" x="22" y="442">抵抗の力÷左右の力の差が、定めた安全率以上か</text>
+  <text class="t12" x="22" y="464">常時と地震時を別々に読む</text>
+  <text class="t12" x="22" y="484">転倒と支持力の照査も別に確かめる</text>
+</svg>

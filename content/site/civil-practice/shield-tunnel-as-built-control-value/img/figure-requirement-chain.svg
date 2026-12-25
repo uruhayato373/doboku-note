@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設備の要件から設計図書の管理値、出来形管理表、測定へつながる順と、項目が欠けた場合の影響を示す自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.e{stroke:#b22234;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　管理値は設備の要件からたどる</text>
+<rect class="g" x="24" y="40" width="352" height="58" rx="5"/>
+<text class="b" x="36" y="64" text-anchor="start">設備の要件</text>
+<text x="36" y="84" text-anchor="start">取り付け位置の余裕と建築限界</text>
+<line class="l" x1="200" y1="98" x2="200" y2="118"/>
+<path d="M195 117 L200 124 L205 117 Z" fill="#555"/>
+<rect class="k" x="24" y="124" width="352" height="58" rx="5"/>
+<text class="b" x="36" y="148" text-anchor="start">設計図書</text>
+<text x="36" y="168" text-anchor="start">特記仕様書に項目と許容範囲</text>
+<line class="l" x1="200" y1="182" x2="200" y2="202"/>
+<path d="M195 201 L200 208 L205 201 Z" fill="#555"/>
+<rect class="k" x="24" y="208" width="352" height="58" rx="5"/>
+<text class="b" x="36" y="232" text-anchor="start">出来形管理表</text>
+<text x="36" y="252" text-anchor="start">設計値と実測値を対比する欄</text>
+<line class="l" x1="200" y1="266" x2="200" y2="286"/>
+<path d="M195 285 L200 292 L205 285 Z" fill="#555"/>
+<rect class="g" x="24" y="292" width="352" height="58" rx="5"/>
+<text class="b" x="36" y="316" text-anchor="start">測定</text>
+<text x="36" y="336" text-anchor="start">リングごとの回転を記録</text>
+<text class="s" x="24" y="372" text-anchor="start">青は書類、灰は現場と設備、赤は欠けた場合</text>
+<rect class="r" x="24" y="382" width="352" height="96" rx="5"/>
+<text class="b" x="36" y="406" text-anchor="start">設計図書に項目が無いと</text>
+<text x="36" y="428" text-anchor="start">管理表に欄が立たず、ずれを測っても</text>
+<text x="36" y="448" text-anchor="start">合否を判定できないまま進む</text>
+<text class="s" x="36" y="468" text-anchor="start">掘進の前に、条件を通知して協議する</text>
+</svg>

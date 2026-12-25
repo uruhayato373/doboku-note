@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="落橋等防止性能が無い橋、重要防災路線、他の緊急輸送道路の迂回路が無い路線の順に優先する整理図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ext{stroke:#555;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.pt{fill:#2e6da4}
+.line{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">検査院の意見の順番を整理（自作の図）</text>
+<rect class="r" x="30" y="44" width="340" height="70" rx="6"/>
+<text class="" x="200.0" y="75.0" text-anchor="middle">段1　落橋等防止性能が無い橋</text>
+<text class="" x="200.0" y="93.0" text-anchor="middle">性能のある橋より先に置く</text>
+<line class="line" x1="200" y1="114" x2="200" y2="144"/>
+<path d="M200 144 L196.9 136.6 L203.1 136.6 Z" fill="#555"/>
+<rect class="w" x="30" y="146" width="340" height="88" rx="6"/>
+<text class="" x="200.0" y="177.0" text-anchor="middle">段2　重要な防災拠点を定め</text>
+<text class="" x="200.0" y="195.0" text-anchor="middle">拠点を結ぶ重要防災路線の橋を</text>
+<text class="" x="200.0" y="213.0" text-anchor="middle">ほかの緊急輸送道路の橋より先に</text>
+<line class="line" x1="200" y1="234" x2="200" y2="264"/>
+<path d="M200 264 L196.9 256.6 L203.1 256.6 Z" fill="#555"/>
+<rect class="j" x="30" y="266" width="340" height="70" rx="6"/>
+<text class="" x="200.0" y="292.0" text-anchor="middle">段3　重要防災路線の中では</text>
+<text class="" x="200.0" y="310.0" text-anchor="middle">他の緊急輸送道路による迂回路が</text>
+<text class="" x="200.0" y="328.0" text-anchor="middle">無い路線の橋を先に</text>
+<line class="line" x1="200" y1="336" x2="200" y2="366"/>
+<path d="M200 366 L196.9 358.6 L203.1 358.6 Z" fill="#555"/>
+<rect class="k" x="30" y="368" width="340" height="72" rx="6"/>
+<text class="" x="200.0" y="400.0" text-anchor="middle">同じ順位の橋は、状態や工事の</text>
+<text class="" x="200.0" y="418.0" text-anchor="middle">制約を足して並べ、理由を残す</text>
+<text class="s" x="20" y="466" text-anchor="start">段2・3の並べ方は、性能の無い組・有る組の</text>
+<text class="s" x="20" y="484" text-anchor="start">それぞれの中で当てはめる</text>
+
+</svg>

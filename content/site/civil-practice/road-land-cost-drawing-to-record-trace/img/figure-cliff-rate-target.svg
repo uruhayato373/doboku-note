@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="平坦部と崖地からなる画地の模式図。面積割合を織り込んだ格差率は画地全体に掛けることを示す">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="200" y="24" text-anchor="middle">格差率が何の面積の率かを確かめる</text>
+<text class="s" x="40" y="50" text-anchor="start">画地の平面模式図（寸法は示さない）</text>
+<rect class="j" x="40" y="62" width="220" height="120"/>
+<rect class="w" x="260" y="62" width="100" height="120"/>
+<text class="b" x="150" y="126" text-anchor="middle">平坦地部分</text>
+<text class="b" x="310" y="126" text-anchor="middle">崖地部分</text>
+<rect x="38" y="60" width="324" height="124" fill="none" stroke="#2e6da4" stroke-width="3"/>
+<text class="s" x="200" y="204" text-anchor="middle">青の枠 ＝ 画地全体（対象地の総面積）</text>
+<rect class="k" x="24" y="222" width="352" height="104" rx="6"/>
+<text class="b" x="200" y="248" text-anchor="middle">格差率 ＝ 1 − 減価率 × 崖地面積 ／ 総面積</text>
+<text x="200" y="278" text-anchor="middle">面積の割合が式に入っている</text>
+<text class="b" x="200" y="306" text-anchor="middle">画地全体に掛ける率</text>
+<rect class="r" x="24" y="346" width="352" height="92" rx="6"/>
+<text class="b" x="40" y="370" text-anchor="start">起こりやすい誤り</text>
+<text x="40" y="398" text-anchor="start">この率を崖地部分だけに掛ける</text>
+<text class="s" x="40" y="422" text-anchor="start">平坦地が値下げされず、用地費が過大になる</text>
+<text class="s" x="200" y="466" text-anchor="middle">緑は平坦地、黄は崖地、青は率の掛け先、</text>
+<text class="s" x="200" y="484" text-anchor="middle">赤は誤り</text>
+</svg>

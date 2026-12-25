@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="配筋図、部材の仕様書、現物の寸法、撮影と確認の記録を打設前に突き合わせる自作の流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#222;stroke-width:1.5;fill:none}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 3}
+.a{stroke:#222;stroke-width:2;fill:none}
+</style></defs>
+<text x="20" y="22" text-anchor="start" class="s">打設前の照合（自作の整理）</text>
+<rect class="k" x="20" y="40" width="360" height="58" rx="5"/>
+<text x="32" y="64" text-anchor="start" class="b">配筋図（図面）</text>
+<text x="32" y="86" text-anchor="start" class="s">底版鉄筋の有無・径・間隔・長さ</text>
+<line class="a" x1="200" y1="100" x2="200" y2="116"/>
+<polygon fill="#222" points="200,116 195,107 205,107"/>
+<rect class="j" x="20" y="120" width="360" height="58" rx="5"/>
+<text x="32" y="144" text-anchor="start" class="b">部材の仕様書・製作図</text>
+<text x="32" y="166" text-anchor="start" class="s">突出の長さ・径・本数</text>
+<line class="a" x1="200" y1="180" x2="200" y2="196"/>
+<polygon fill="#222" points="200,196 195,187 205,187"/>
+<rect class="w" x="20" y="200" width="360" height="58" rx="5"/>
+<text x="32" y="224" text-anchor="start" class="b">現物の寸法</text>
+<text x="32" y="246" text-anchor="start" class="s">間の幅 g・突出 p・鉄筋の位置</text>
+<line class="a" x1="200" y1="260" x2="200" y2="276"/>
+<polygon fill="#222" points="200,276 195,267 205,267"/>
+<rect class="g" x="20" y="280" width="360" height="58" rx="5"/>
+<text x="32" y="304" text-anchor="start" class="b">写真と確認の書面</text>
+<text x="32" y="326" text-anchor="start" class="s">測点と定規の入った記録</text>
+<line class="a" x1="200" y1="340" x2="200" y2="356"/>
+<polygon fill="#222" points="200,356 195,347 205,347"/>
+<rect class="r" x="20" y="360" width="360" height="56" rx="5"/>
+<text x="32" y="383" text-anchor="start" class="b">重なりを計算し、設計の長さと比べる</text>
+<text x="32" y="404" text-anchor="start" class="s">足りなければ打設を止めて書面で指示</text>
+<text x="20" y="438" text-anchor="start" class="s">色は照合する物の種類を分けるためのもの</text>
+<rect class="k" x="20" y="450" width="12" height="12" rx="2"/>
+<text x="38" y="461" text-anchor="start" class="s">図面</text>
+<rect class="j" x="100" y="450" width="12" height="12" rx="2"/>
+<text x="118" y="461" text-anchor="start" class="s">部材</text>
+<rect class="w" x="180" y="450" width="12" height="12" rx="2"/>
+<text x="198" y="461" text-anchor="start" class="s">現物</text>
+<rect class="g" x="260" y="450" width="12" height="12" rx="2"/>
+<text x="278" y="461" text-anchor="start" class="s">記録</text>
+<rect class="r" x="20" y="474" width="12" height="12" rx="2"/>
+<text x="38" y="485" text-anchor="start" class="s">判断（打設の前）</text>
+
+</svg>

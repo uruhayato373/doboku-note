@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="車両出入口の平面の模式図。乗入れ幅、車の軌跡、横断歩道からの5mを確かめる位置を示す">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">平面の模式図（縮尺なし）</text>
+<rect class="g" x="20" y="38" width="360" height="72" rx="4"/>
+<text class="b" x="30" y="62" text-anchor="start">民地（店舗の駐車場）</text>
+<rect class="j" x="20" y="110" width="360" height="80" rx="0"/>
+<text class="b" x="28" y="132" text-anchor="start">歩道</text>
+<rect class="w" x="110" y="110" width="150" height="80" rx="0"/>
+<text x="118" y="154" text-anchor="start">切り下げる部分</text>
+<rect class="g" x="20" y="240" width="360" height="110" rx="0"/>
+<text class="b" x="28" y="338" text-anchor="start">車道</text>
+<line class="n" x1="110" y1="208" x2="260" y2="208"/>
+<line class="n" x1="110" y1="202" x2="110" y2="214"/>
+<line class="n" x1="260" y1="202" x2="260" y2="214"/>
+<text class="b" x="206" y="230" text-anchor="end">乗入れ幅（道路の延長方向）</text>
+<line class="d" x1="20" y1="300" x2="328" y2="300"/>
+<text class="s" x="96" y="318" text-anchor="start">中央線</text>
+<text class="s" x="160" y="338" text-anchor="start">対向車線の向き ←</text>
+<path class="n" d="M 60 272 C 160 272, 222 250, 222 170 L 222 84" style="stroke:#2e6da4;stroke-width:2.5"/>
+<polygon points="222,72 215,88 229,88" fill="#2e6da4"/>
+<text x="234" y="84" text-anchor="start">車の軌跡</text>
+<rect class="k" x="330" y="248" width="40" height="10" rx="0"/>
+<rect class="k" x="330" y="268" width="40" height="10" rx="0"/>
+<rect class="k" x="330" y="288" width="40" height="10" rx="0"/>
+<rect class="k" x="330" y="308" width="40" height="10" rx="0"/>
+<rect class="k" x="330" y="328" width="40" height="10" rx="0"/>
+<text class="s" x="380" y="370" text-anchor="end">横断歩道</text>
+<line class="n" x1="260" y1="258" x2="330" y2="258"/>
+<line class="n" x1="260" y1="252" x2="260" y2="264"/>
+<line class="n" x1="330" y1="252" x2="330" y2="264"/>
+<text class="s" x="290" y="276" text-anchor="middle">横断歩道まで</text>
+<text class="s" x="290" y="292" text-anchor="middle">5m以内か</text>
+<rect class="g" x="20" y="382" width="360" height="102" rx="4"/>
+<text class="b" x="30" y="404" text-anchor="start">平面図で確かめること</text>
+<text x="30" y="428" text-anchor="start">1 最大の車が軌跡どおり出入りできるか</text>
+<text x="30" y="450" text-anchor="start">2 幅の区分（団体の審査基準）</text>
+<text x="30" y="472" text-anchor="start">3 横断歩道・交差点からの距離</text>
+</svg>

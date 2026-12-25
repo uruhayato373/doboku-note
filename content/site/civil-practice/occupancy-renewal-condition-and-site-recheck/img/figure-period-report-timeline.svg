@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="期間10年以内の水管などと5年以内のその他の物件で、更新時と5年経過時の安全性の報告の位置を示す時間軸。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の整理（期間の長さは上限の例）</text>
+<rect class="g" x="16" y="32" width="368" height="200" rx="5"/>
+<text class="b" x="28" y="54" text-anchor="start">電柱・電線・水管など（期間10年の例）</text>
+<line class="a" x1="48" y1="132" x2="352" y2="132"/>
+<circle cx="48" cy="132" r="7" fill="#2e6da4"/>
+<circle cx="200" cy="132" r="7" fill="#d4a017"/>
+<circle cx="352" cy="132" r="7" fill="#d4a017"/>
+<text class="b" x="48" y="158" text-anchor="middle">許可</text>
+<text class="b" x="200" y="158" text-anchor="middle">5年経過</text>
+<text class="b" x="352" y="158" text-anchor="middle">更新</text>
+<text class="s" x="200" y="110" text-anchor="middle">安全性の報告</text>
+<text class="s" x="368" y="110" text-anchor="end">安全性の報告</text>
+<text class="s" x="28" y="192" text-anchor="start">点検の状況や結果の報告は、道路管理者が</text>
+<text class="s" x="28" y="208" text-anchor="start">定める頻度でも求められる</text>
+<rect class="g" x="16" y="246" width="368" height="150" rx="5"/>
+<text class="b" x="28" y="268" text-anchor="start">その他の物件（看板など、期間5年の例）</text>
+<line class="a" x1="48" y1="332" x2="200" y2="332"/>
+<circle cx="48" cy="332" r="7" fill="#2e6da4"/>
+<circle cx="200" cy="332" r="7" fill="#d4a017"/>
+<text class="b" x="48" y="358" text-anchor="middle">許可</text>
+<text class="b" x="200" y="358" text-anchor="middle">更新</text>
+<text class="s" x="200" y="310" text-anchor="middle">安全性の報告</text>
+<text class="s" x="28" y="384" text-anchor="start">5年経過の時点の規定はない</text>
+<circle cx="30" cy="424" r="7" fill="#2e6da4"/>
+<text class="s" x="46" y="428" text-anchor="start">許可の時点</text>
+<circle cx="150" cy="424" r="7" fill="#d4a017"/>
+<text class="s" x="166" y="428" text-anchor="start">安全性を確認した旨の報告</text>
+<text class="s" x="24" y="462" text-anchor="start">起算日の数え方と様式は、管理者の定めで確かめる</text>
+</svg>

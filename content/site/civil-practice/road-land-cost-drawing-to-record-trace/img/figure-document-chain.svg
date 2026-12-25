@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="用地実測図の画地と面積から、標準地調査書、格差の認定基準表、評価調書を経て用地費へつながる流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="200" y="24" text-anchor="middle">図面から用地費まで、資料を順に結ぶ</text>
+<rect class="k" x="50" y="44" width="300" height="56" rx="6"/>
+<text class="b" x="200" y="67" text-anchor="middle">用地実測図・面積計算</text>
+<text class="s" x="200" y="87" text-anchor="middle">画地・現況地目・取得する面積</text>
+<line class="a" x1="200" y1="100" x2="200" y2="118"/>
+<path d="M200 122 l-5 -8 h10 z" fill="#555"/>
+<rect class="g" x="50" y="122" width="300" height="56" rx="6"/>
+<text class="b" x="200" y="145" text-anchor="middle">取引事例地調査表・標準地調査書</text>
+<text class="s" x="200" y="165" text-anchor="middle">基準にする土地と単価</text>
+<line class="a" x1="200" y1="178" x2="200" y2="196"/>
+<path d="M200 200 l-5 -8 h10 z" fill="#555"/>
+<rect class="g" x="50" y="200" width="300" height="56" rx="6"/>
+<text class="b" x="200" y="223" text-anchor="middle">格差の認定基準表</text>
+<text class="s" x="200" y="243" text-anchor="middle">比準表の格差率をどう当てるか</text>
+<line class="a" x1="200" y1="256" x2="200" y2="274"/>
+<path d="M200 278 l-5 -8 h10 z" fill="#555"/>
+<rect class="g" x="50" y="278" width="300" height="56" rx="6"/>
+<text class="b" x="200" y="301" text-anchor="middle">評価調書</text>
+<text class="s" x="200" y="321" text-anchor="middle">画地ごとの格差と評価単価</text>
+<line class="a" x1="200" y1="334" x2="200" y2="352"/>
+<path d="M200 356 l-5 -8 h10 z" fill="#555"/>
+<rect class="j" x="50" y="356" width="300" height="56" rx="6"/>
+<text class="b" x="200" y="379" text-anchor="middle">用地費</text>
+<text class="s" x="200" y="399" text-anchor="middle">評価単価 × 取得する面積</text>
+<text class="s" x="200" y="448" text-anchor="middle">どの段も「どの資料の何行目か」を言えるようにする</text>
+<text class="s" x="200" y="478" text-anchor="middle">青は面積の出どころ、灰は評価の資料、緑は結果</text>
+</svg>

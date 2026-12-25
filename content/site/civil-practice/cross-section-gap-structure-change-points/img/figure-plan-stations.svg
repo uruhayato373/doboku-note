@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="0から60mまで20mごとの測線と構造物の変化点を重ねた模式平面図。測線の無い2か所を赤で示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text x="24" y="24" text-anchor="start" class="s">自作の例（模式平面図・数字は起点からの距離m）</text>
+<line class="l" x1="40" y1="240" x2="340" y2="240"/>
+<text x="344" y="232" text-anchor="start" class="s">中心線</text>
+<text x="40" y="348" text-anchor="middle" class="s">起点</text>
+<line x1="40" y1="150" x2="40" y2="330" stroke="#2e6da4" stroke-width="2"/>
+<text x="40" y="140" text-anchor="middle" class="b">0</text>
+<line x1="140" y1="150" x2="140" y2="330" stroke="#2e6da4" stroke-width="2"/>
+<text x="140" y="140" text-anchor="middle" class="b">20</text>
+<line x1="240" y1="150" x2="240" y2="330" stroke="#2e6da4" stroke-width="2"/>
+<text x="240" y="140" text-anchor="middle" class="b">40</text>
+<line x1="340" y1="150" x2="340" y2="330" stroke="#2e6da4" stroke-width="2"/>
+<text x="340" y="140" text-anchor="middle" class="b">60</text>
+<text x="200" y="66" text-anchor="middle" class="b">変化点と測線の対応</text>
+<text x="190" y="118" text-anchor="middle" class="s">青い縦線が測線</text>
+<circle cx="140" cy="240" r="8" fill="#3a7d44"/>
+<text x="98" y="264" text-anchor="middle">乗入れ 20</text>
+<circle cx="205" cy="200" r="8" fill="#b22234"/>
+<text x="190" y="180" text-anchor="middle">管の横断 33</text>
+<circle cx="300" cy="290" r="8" fill="#b22234"/>
+<text x="290" y="316" text-anchor="middle">擁壁変化 52</text>
+<rect class="g" x="24" y="360" width="352" height="110" rx="5"/>
+<circle cx="44" cy="386" r="8" fill="#3a7d44"/>
+<text x="60" y="391" text-anchor="start">測線がある（20m）</text>
+<circle cx="44" cy="418" r="8" fill="#b22234"/>
+<text x="60" y="423" text-anchor="start">測線が無い（33m・52m）</text>
+<line class="l" x1="34" y1="450" x2="54" y2="450" stroke="#2e6da4"/>
+<line x1="34" y1="450" x2="54" y2="450" stroke="#2e6da4" stroke-width="2"/>
+<text x="60" y="455" text-anchor="start">横断の測線（0・20・40・60m）</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="公示6.0m、台帳6.0m、公図4.2m、現地5.2mの幅を重ねた比較図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#888;stroke-width:1;stroke-dasharray:3 3}
+</style><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例：同じ地点の道路を横に切った比較</text>
+<line class="d" x1="80" y1="54" x2="80" y2="100"/>
+<line class="d" x1="80" y1="124" x2="80" y2="170"/>
+<line class="d" x1="80" y1="194" x2="80" y2="240"/>
+<line class="d" x1="80" y1="264" x2="80" y2="330"/>
+<line class="d" x1="320" y1="54" x2="320" y2="100"/>
+<line class="d" x1="320" y1="124" x2="320" y2="170"/>
+<line class="d" x1="320" y1="194" x2="320" y2="240"/>
+<line class="d" x1="320" y1="264" x2="320" y2="330"/>
+<text class="b" x="20" y="46" text-anchor="start">区域の公示：敷地の幅員</text>
+<rect class="k" x="80" y="54" width="240" height="36" rx="4"/>
+<text class="b" x="200" y="77" text-anchor="middle">6.0 m</text>
+<text class="b" x="20" y="116" text-anchor="start">台帳図の区域境界線の間隔</text>
+<rect class="k" x="80" y="124" width="240" height="36" rx="4"/>
+<text class="b" x="200" y="147" text-anchor="middle">図上6 mm×1000＝6.0 m</text>
+<text class="b" x="20" y="186" text-anchor="start">公図の道路の土地の幅</text>
+<rect class="w" x="96" y="194" width="168" height="36" rx="4"/>
+<text class="b" x="180" y="217" text-anchor="middle">7 mm×600＝4.2 m</text>
+<text class="b" x="20" y="256" text-anchor="start">現地：側溝の外面どうし</text>
+<rect class="j" x="96" y="264" width="208" height="36" rx="4"/>
+<text class="b" x="200" y="287" text-anchor="middle">5.2 m</text>
+<text class="s" x="200" y="324" text-anchor="middle">台帳の車道の幅員は4.0 m（別の項目）</text>
+<rect class="k" x="20" y="346" width="24" height="18" rx="4"/>
+<text class="" x="54" y="360" text-anchor="start">青：道路として管理する範囲の幅</text>
+<rect class="w" x="20" y="376" width="24" height="18" rx="4"/>
+<text class="" x="54" y="390" text-anchor="start">黄：登記の土地の形（寸法の保証なし）</text>
+<rect class="j" x="20" y="406" width="24" height="18" rx="4"/>
+<text class="" x="54" y="420" text-anchor="start">緑：いま現地にある構造物の幅</text>
+<text class="s" x="20" y="452" text-anchor="start">点線は公示の区域の端。公図の左右の位置は</text>
+<text class="s" x="20" y="470" text-anchor="start">重ね方で動くため、図では説明用の配置。</text>
+<text class="b" x="20" y="490" text-anchor="start">差 6.0−4.2＝1.8 m の原因はこの図では決まらない</text>
+</svg>

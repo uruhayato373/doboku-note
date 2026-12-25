@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="橋の形の確認、要否の判定、向き、断面、定着、遊間の順に確かめる流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.m{stroke:#555;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　確かめる順</text>
+<rect class="k" x="60" y="40" width="280" height="48" rx="4"/>
+<text class="b" x="200" y="61" text-anchor="middle">1 橋の形</text>
+<text class="s" x="200" y="79" text-anchor="middle">直線・斜め・曲線</text>
+<line class="n" x1="200" y1="88" x2="200" y2="102"/>
+<polygon points="195,101 205,101 200,109" fill="#2e6da4"/>
+<rect class="k" x="60" y="110" width="280" height="48" rx="4"/>
+<text class="b" x="200" y="131" text-anchor="middle">2 要否の判定</text>
+<text class="s" x="200" y="149" text-anchor="middle">判定の式と回転の条件を確認</text>
+<line class="n" x1="200" y1="158" x2="200" y2="172"/>
+<polygon points="195,171 205,171 200,179" fill="#2e6da4"/>
+<rect class="k" x="60" y="180" width="280" height="48" rx="4"/>
+<text class="b" x="200" y="201" text-anchor="middle">3 向きと置き場所</text>
+<text class="s" x="200" y="219" text-anchor="middle">回転の向きを平面図に描く</text>
+<line class="n" x1="200" y1="228" x2="200" y2="242"/>
+<polygon points="195,241 205,241 200,249" fill="#2e6da4"/>
+<rect class="k" x="60" y="250" width="280" height="48" rx="4"/>
+<text class="b" x="200" y="271" text-anchor="middle">4 断面の照査</text>
+<text class="s" x="200" y="289" text-anchor="middle">水平と鉛直の両方</text>
+<line class="n" x1="200" y1="298" x2="200" y2="312"/>
+<polygon points="195,311 205,311 200,319" fill="#2e6da4"/>
+<rect class="k" x="60" y="320" width="280" height="48" rx="4"/>
+<text class="b" x="200" y="341" text-anchor="middle">5 鉄筋の定着</text>
+<text class="s" x="200" y="359" text-anchor="middle">支える側へ入る長さ</text>
+<line class="n" x1="200" y1="368" x2="200" y2="382"/>
+<polygon points="195,381 205,381 200,389" fill="#2e6da4"/>
+<rect class="k" x="60" y="390" width="280" height="48" rx="4"/>
+<text class="b" x="200" y="411" text-anchor="middle">6 遊間</text>
+<text class="s" x="200" y="429" text-anchor="middle">固定側と可動側を照合</text>
+<text class="s" x="200" y="466" text-anchor="middle">式に当たらなくても、曲線や別の条件は確認</text>
+<text class="s" x="200" y="486" text-anchor="middle">不明な点は道路管理者と設計者に確認</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="非破壊試験の箇所の数え方の改定前後。床版は1枚ごとから2枚ごと、接合部は接合部ごとから支間ごとへ。自作の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.e{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.m{stroke:#222;stroke-width:1.2;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の模式図　高速道路3社の要領</text>
+<text class="b" x="110" y="52" text-anchor="middle">改定前</text>
+<text class="b" x="290" y="52" text-anchor="middle">令和5年9月から</text>
+<text class="b" x="200" y="84" text-anchor="middle">プレキャスト床版</text>
+<rect class="g" x="20" y="96" width="170" height="110" rx="4"/>
+<rect class="j" x="210" y="96" width="170" height="110" rx="4"/>
+<text class="b" x="105" y="126" text-anchor="middle">1枚ごと</text>
+<text class="s" x="105" y="150" text-anchor="middle">上面と下面の</text>
+<text class="s" x="105" y="174" text-anchor="middle">2箇所</text>
+<text class="b" x="295" y="126" text-anchor="middle">2枚ごと</text>
+<text class="s" x="295" y="150" text-anchor="middle">上面と下面の</text>
+<text class="s" x="295" y="174" text-anchor="middle">2箇所</text>
+<text class="b" x="200" y="240" text-anchor="middle">接合部</text>
+<rect class="g" x="20" y="252" width="170" height="110" rx="4"/>
+<rect class="j" x="210" y="252" width="170" height="110" rx="4"/>
+<text class="b" x="105" y="282" text-anchor="middle">1接合部ごと</text>
+<text class="s" x="105" y="306" text-anchor="middle">上面と下面の</text>
+<text class="s" x="105" y="330" text-anchor="middle">2箇所</text>
+<text class="b" x="295" y="282" text-anchor="middle">1支間ごと</text>
+<text class="s" x="295" y="306" text-anchor="middle">上面と下面の</text>
+<text class="s" x="295" y="330" text-anchor="middle">6箇所</text>
+<rect class="g" x="20" y="392" width="14" height="14" rx="4"/>
+<text class="s" x="42" y="404" text-anchor="start">灰：改定前</text>
+<rect class="j" x="200" y="392" width="14" height="14" rx="4"/>
+<text class="s" x="222" y="404" text-anchor="start">緑：改定後</text>
+<text class="s" x="20" y="436" text-anchor="start">場所打ち床版は橋軸10mごとに上下2箇所</text>
+<text class="s" x="20" y="458" text-anchor="start">自治体の工事は特記仕様書・要領で確かめる</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="桁の端から橋座の縁端までの長さを、側面図と平面図の4箇所で測ることを示した図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="b" x="24" y="22" text-anchor="start">桁かかり長を測る位置（自作の模式図）</text>
+<text class="s" x="24" y="52" text-anchor="start">側面図（片方の橋台）</text>
+<rect class="j" x="120" y="70" width="252" height="36" rx="2"/>
+<text x="280" y="93" text-anchor="middle">桁</text>
+<polygon class="g" points="60,106 210,106 210,190 60,190"/>
+<text x="100" y="160" text-anchor="middle">橋台</text>
+<rect class="g" x="60" y="62" width="56" height="44" rx="2"/>
+<text class="s" x="88" y="88" text-anchor="middle">胸壁</text>
+<line class="d" x1="120" y1="110" x2="120" y2="218"/>
+<line class="d" x1="210" y1="192" x2="210" y2="218"/>
+<line x1="165" y1="210" x2="122" y2="210" stroke="#555" stroke-width="2"/><polygon fill="#555" points="122,210 129.2,213.5 129.2,206.5"/>
+<line x1="165" y1="210" x2="208" y2="210" stroke="#555" stroke-width="2"/><polygon fill="#555" points="208,210 200.8,206.5 200.8,213.5"/>
+<text class="s" x="165" y="232" text-anchor="middle">桁の端から橋座の縁端まで</text>
+<text class="s" x="24" y="256" text-anchor="start">平面図（測る4箇所）</text>
+<rect class="g" x="50" y="284" width="60" height="130" rx="2"/>
+<rect class="g" x="290" y="284" width="60" height="130" rx="2"/>
+<text class="b" x="80" y="276" text-anchor="middle">A1</text>
+<text class="b" x="320" y="276" text-anchor="middle">A2</text>
+<rect class="j" x="70" y="300" width="260" height="24" rx="2"/>
+<rect class="j" x="70" y="372" width="260" height="24" rx="2"/>
+<text x="200" y="317" text-anchor="middle">上流側の桁</text>
+<text x="200" y="389" text-anchor="middle">下流側の桁</text>
+<circle cx="96" cy="312" r="9" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/><text class="s" x="96" y="316" text-anchor="middle">①</text>
+<circle cx="304" cy="312" r="9" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/><text class="s" x="304" y="316" text-anchor="middle">②</text>
+<circle cx="96" cy="384" r="9" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/><text class="s" x="96" y="388" text-anchor="middle">③</text>
+<circle cx="304" cy="384" r="9" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/><text class="s" x="304" y="388" text-anchor="middle">④</text>
+<text class="s" x="200" y="354" text-anchor="middle">橋の軸の向き</text>
+<line x1="150" y1="362" x2="250" y2="362" stroke="#555" stroke-width="2"/><polygon fill="#555" points="250,362 242.8,358.5 242.8,365.5"/>
+<text class="s" x="24" y="442" text-anchor="start">4箇所の値を測点ごとに記録する</text>
+<rect class="j" x="24" y="456" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="466" text-anchor="start">緑: 桁</text>
+<rect class="g" x="110" y="456" width="12" height="12" rx="2"/>
+<text class="s" x="130" y="466" text-anchor="start">灰: 橋台と胸壁</text>
+<rect class="w" x="250" y="456" width="12" height="12" rx="2"/>
+<text class="s" x="270" y="466" text-anchor="start">黄: 測る点</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="30cmの帯と半径20cmの蓋を重ねた平面の模式図。中心の離れが35cm未満なら重なる">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:14px;fill:#222}
+.s{font-size:13px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.jl{stroke:#3a7d44;stroke-width:3;fill:none}
+.rl{stroke:#b22234;stroke-width:3;fill:none}
+.kl{stroke:#2e6da4;stroke-width:2;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">帯と蓋の円の重なりを測る</text>
+<text class="s" x="20" y="46" text-anchor="start">平面の模式図。寸法は架空の例</text>
+<rect class="w" x="20" y="185" width="360" height="90" rx="0"/>
+<line class="d" x1="20" y1="230" x2="380" y2="230"/>
+<text class="s" x="24" y="178" text-anchor="start">ブロックの帯 幅30cm</text>
+<circle class="r" cx="230" cy="320" r="60"/>
+<text class="s" x="230" y="360" text-anchor="middle">蓋 半径20cm</text>
+<path d="M 190.3 275 A 60 60 0 0 1 269.7 275 Z" fill="#e4606d" stroke="#b22234" stroke-width="1.5"/>
+<circle class="g" cx="230" cy="320" r="3"/>
+<line class="n" x1="230" y1="230" x2="230" y2="320"/>
+<text class="" x="238" y="292" text-anchor="start">離れ</text>
+<text class="" x="238" y="310" text-anchor="start">30cm</text>
+<line class="n" x1="100" y1="230" x2="100" y2="275"/>
+<text class="s" x="108" y="258" text-anchor="start">帯の半分 15cm</text>
+<text class="b" x="20" y="412" text-anchor="start">重なる条件</text>
+<text class="" x="20" y="436" text-anchor="start">離れ ＜ 半径＋15cm</text>
+<text class="s" x="20" y="458" text-anchor="start">この例：30 ＜ 35 なので重なる</text>
+<rect class="w" x="20" y="474" width="14" height="14" rx="0"/>
+<text class="s" x="40" y="486" text-anchor="start">黄＝帯</text>
+<rect class="r" x="100" y="474" width="14" height="14" rx="0"/>
+<text class="s" x="120" y="486" text-anchor="start">薄赤＝蓋</text>
+<rect x="200" y="474" width="14" height="14" rx="0" fill="#e4606d" stroke="#b22234" stroke-width="1.5"/>
+<text class="s" x="220" y="486" text-anchor="start">濃赤＝帯と蓋の重なり</text>
+</svg>

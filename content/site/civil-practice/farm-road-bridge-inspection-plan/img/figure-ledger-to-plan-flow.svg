@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="農道橋の台帳を仕分け、点検計画、定期点検、個別施設計画へ進み、結果を台帳へ戻す流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　農道橋の点検の流れ</text>
+<rect class="g" x="40" y="40" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="65" text-anchor="middle">① 台帳を仕分ける</text>
+<text class="s" x="200" y="86" text-anchor="middle">道路法の道路か・橋長・重要度</text>
+<path class="a" d="M200 100V124"/><path d="M195 121L200 128L205 121Z" fill="#555"/>
+<rect class="g" x="40" y="128" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="153" text-anchor="middle">② 点検計画をつくる</text>
+<text class="s" x="200" y="174" text-anchor="middle">時期・方法・体制・安全・工程</text>
+<path class="a" d="M200 188V212"/><path d="M195 209L200 216L205 209Z" fill="#555"/>
+<rect class="g" x="40" y="216" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="241" text-anchor="middle">③ 定期点検と診断</text>
+<text class="s" x="200" y="262" text-anchor="middle">重要な施設は5年に1回が基本</text>
+<path class="a" d="M200 276V300"/><path d="M195 297L200 304L205 297Z" fill="#555"/>
+<rect class="g" x="40" y="304" width="320" height="80" rx="6"/>
+<text class="b" x="200" y="328" text-anchor="middle">④ 個別施設計画に落とす</text>
+<text class="s" x="200" y="349" text-anchor="middle">対策の時期・費用・優先順位</text>
+<text class="s" x="200" y="370" text-anchor="middle">橋長15m以上が対象（15m未満は管理者の判断）</text>
+<path class="a" d="M200 384V404"/><path d="M195 401L200 408L205 401Z" fill="#555"/>
+<rect class="g" x="40" y="408" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="433" text-anchor="middle">⑤ 記録を残して台帳を直す</text>
+<text class="s" x="200" y="454" text-anchor="middle">利用期間中は保存、毎年度更新</text>
+<text class="s" x="200" y="490" text-anchor="middle">⑤の台帳が、次の点検計画の出発点になる</text>
+</svg>

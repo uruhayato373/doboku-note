@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="管理の切替を法令・協定・台帳・土地の4つに分けた対応図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#888;stroke-width:1;stroke-dasharray:3 3}
+</style><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="22" text-anchor="start">「いつから市か」を4つに分ける（自作の整理）</text>
+<rect class="j" x="20" y="42" width="360" height="84" rx="8"/>
+<text class="b" x="36" y="68" text-anchor="start">法令上の管理の切替</text>
+<text class="" x="36" y="92" text-anchor="start">拾う資料：区域・路線の公示</text>
+<text class="s" x="36" y="114" text-anchor="start">答える場面：通報や管理の窓口</text>
+<rect class="k" x="20" y="142" width="360" height="84" rx="8"/>
+<text class="b" x="36" y="168" text-anchor="start">協定で決めた引継ぎ日</text>
+<text class="" x="36" y="192" text-anchor="start">拾う資料：協定書・引継書</text>
+<text class="s" x="36" y="214" text-anchor="start">答える場面：費用や残工事の分担</text>
+<rect class="w" x="20" y="242" width="360" height="84" rx="8"/>
+<text class="b" x="36" y="268" text-anchor="start">台帳と資料の引継ぎ</text>
+<text class="" x="36" y="292" text-anchor="start">拾う資料：受領書・要綱の期限</text>
+<text class="s" x="36" y="314" text-anchor="start">答える場面：図面や調書の確認</text>
+<rect class="r" x="20" y="342" width="360" height="84" rx="8"/>
+<text class="b" x="36" y="368" text-anchor="start">土地の名義の移転</text>
+<text class="" x="36" y="392" text-anchor="start">拾う資料：登記事項・議決</text>
+<text class="s" x="36" y="414" text-anchor="start">答える場面：財産や登記の問い合わせ</text>
+<rect class="g" x="20" y="450" width="360" height="36" rx="8"/>
+<text class="b" x="200" y="473" text-anchor="middle">日付が一致しなければ、用途ごとに答える</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="弾性舗装の断面と、各層を覆う前に残す記録。路盤、基層、プライマー、弾性層、プライマー、トップコートを重ねた自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.e{stroke:#b22234;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　弾性舗装の断面と、覆う前に残す記録</text>
+<text class="s" x="24" y="48" text-anchor="start">上の層ほど後で施工する</text>
+<rect class="g" x="24" y="60" width="150" height="40" rx="3"/>
+<text class="b" x="99" y="84" text-anchor="middle">トップコート</text>
+<line class="l" x1="174" y1="80" x2="196" y2="80"/>
+<text x="202" y="77" text-anchor="start">塗り回数と間隔</text>
+<text class="s" x="202" y="93" text-anchor="start">2回塗りの時刻</text>
+<rect class="r" x="24" y="106" width="150" height="36" rx="3"/>
+<text class="b" x="99" y="128" text-anchor="middle">プライマー</text>
+<line class="l" x1="174" y1="124" x2="196" y2="124"/>
+<text x="202" y="121" text-anchor="start">清掃と全面塗布</text>
+<text class="s" x="202" y="137" text-anchor="start">養生の経過・使用量</text>
+<rect class="g" x="24" y="148" width="150" height="60" rx="3"/>
+<text class="b" x="99" y="182" text-anchor="middle">弾性層</text>
+<line class="l" x1="174" y1="178" x2="196" y2="178"/>
+<text x="202" y="175" text-anchor="start">敷均しの時刻</text>
+<text class="s" x="202" y="191" text-anchor="start">厚さと締固め</text>
+<rect class="r" x="24" y="214" width="150" height="36" rx="3"/>
+<text class="b" x="99" y="236" text-anchor="middle">プライマー</text>
+<line class="l" x1="174" y1="232" x2="196" y2="232"/>
+<text x="202" y="229" text-anchor="start">全面の塗布状況</text>
+<text class="s" x="202" y="245" text-anchor="start">区画・使用量・時刻</text>
+<rect class="g" x="24" y="256" width="150" height="62" rx="3"/>
+<text class="b" x="99" y="291" text-anchor="middle">基層</text>
+<line class="l" x1="174" y1="287" x2="196" y2="287"/>
+<text x="202" y="284" text-anchor="start">清掃と乾燥</text>
+<text class="s" x="202" y="300" text-anchor="start">気温と路面温度</text>
+<rect class="g" x="24" y="324" width="150" height="54" rx="3"/>
+<text class="b" x="99" y="355" text-anchor="middle">路盤</text>
+<line class="l" x1="174" y1="351" x2="196" y2="351"/>
+<text x="202" y="348" text-anchor="start">締固めと高さ</text>
+<text class="s" x="202" y="364" text-anchor="start">通常の施工管理</text>
+<rect class="r" x="24" y="394" width="352" height="86" rx="5"/>
+<text class="b" x="36" y="418" text-anchor="start">プライマーは、上の層を施工すると見えなくなる</text>
+<text x="36" y="442" text-anchor="start">覆う前に、全景と使用量を区画ごとに残す</text>
+<text class="s" x="36" y="466" text-anchor="start">赤の2層が、覆う前の確認が特に必要な層</text>
+</svg>

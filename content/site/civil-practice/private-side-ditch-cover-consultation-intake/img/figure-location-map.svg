@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の位置図への記入例。申請者の敷地、道路、側溝、蓋の希望範囲、集水桝、隣地を記号AからFで示す">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">位置図への記入例（自作の架空の例）</text>
+<rect class="g" x="20" y="40" width="265" height="120" rx="4"/>
+<text class="b" x="30" y="62" text-anchor="start">A 申請者の敷地</text>
+<text class="s" x="30" y="82" text-anchor="start">地番と所有者を書く</text>
+<rect class="w" x="290" y="40" width="90" height="120" rx="4"/>
+<text class="b" x="335" y="100" text-anchor="middle">F 隣地</text>
+<text class="s" x="335" y="120" text-anchor="middle">出入口と蓋</text>
+<rect class="k" x="20" y="160" width="360" height="40" rx="0"/>
+<text class="b" x="30" y="185" text-anchor="start">C 側溝（U形）</text>
+<rect class="j" x="130" y="160" width="160" height="40" rx="0"/>
+<text class="b" x="195" y="185" text-anchor="middle">D 蓋の希望範囲</text>
+<rect class="r" x="330" y="162" width="36" height="36" rx="0"/>
+<text class="b" x="372" y="224" text-anchor="end">E 集水桝</text>
+<line class="n" x1="130" y1="214" x2="290" y2="214"/>
+<line class="n" x1="130" y1="208" x2="130" y2="220"/>
+<line class="n" x1="290" y1="208" x2="290" y2="220"/>
+<text class="s" x="195" y="236" text-anchor="middle">蓋の延長</text>
+<rect class="g" x="20" y="256" width="360" height="64" rx="0"/>
+<text class="b" x="30" y="282" text-anchor="start">B 道路（市道・路線名）</text>
+<text class="s" x="30" y="304" text-anchor="start">道路台帳で区域を確かめる</text>
+<line class="d" x1="20" y1="155" x2="380" y2="155"/>
+<line class="n" x1="275" y1="310" x2="275" y2="108" style="stroke:#2e6da4;stroke-width:2"/>
+<polygon points="275,100 269,114 281,114" fill="#2e6da4"/>
+<text class="s" x="264" y="120" text-anchor="end">車の入る向き</text>
+<rect class="g" x="20" y="336" width="360" height="146" rx="4"/>
+<text class="b" x="30" y="358" text-anchor="start">書き込む内容</text>
+<text x="30" y="380" text-anchor="start">A 地番・所有者　B 道路の種別と区域</text>
+<text x="30" y="402" text-anchor="start">C 側溝の形と寸法　D 蓋の目的と長さ</text>
+<text x="30" y="424" text-anchor="start">E 集水桝と流末　F 隣地の出入口と蓋</text>
+<text class="s" x="30" y="450" text-anchor="start">相談者の寸法と実測の寸法は欄を分ける</text>
+<text class="s" x="30" y="470" text-anchor="start">破線は敷地と道路の境（確認前の仮の線）</text>
+</svg>

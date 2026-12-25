@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="写真番号、始点、向きと長さ、幅の測定点の順に照合する流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.lk{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.lj{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.lr{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">照合する順番（自作）</text>
+<rect class="k" x="30" y="44" width="340" height="56" rx="5"/>
+<text class="b" x="200" y="66" text-anchor="middle">1　壁と写真番号を合わせる</text>
+<text class="s" x="200" y="88" text-anchor="middle">同じ室の同じ壁の記録か</text>
+<text class="b" x="200" y="120" text-anchor="middle">↓</text>
+<rect class="k" x="30" y="132" width="340" height="56" rx="5"/>
+<text class="b" x="200" y="154" text-anchor="middle">2　始点の寸法を合わせる</text>
+<text class="s" x="200" y="176" text-anchor="middle">基準の角からの距離が一致するか</text>
+<text class="b" x="200" y="208" text-anchor="middle">↓</text>
+<rect class="k" x="30" y="220" width="340" height="56" rx="5"/>
+<text class="b" x="200" y="242" text-anchor="middle">3　向きと長さを比べる</text>
+<text class="s" x="200" y="264" text-anchor="middle">写真の見た目でなく座標で計算</text>
+<text class="b" x="200" y="296" text-anchor="middle">↓</text>
+<rect class="k" x="30" y="308" width="340" height="56" rx="5"/>
+<text class="b" x="200" y="330" text-anchor="middle">4　幅を測った点をそろえる</text>
+<text class="s" x="200" y="352" text-anchor="middle">点が違えば同じ点の増減は決めない</text>
+<text class="b" x="200" y="384" text-anchor="middle">↓</text>
+<rect class="j" x="30" y="396" width="340" height="68" rx="5"/>
+<text class="b" x="200" y="418" text-anchor="middle">結果は「読める」「決まらない」</text>
+<text class="b" x="200" y="438" text-anchor="middle">「事前の記録に見当たらない」</text>
+<text class="s" x="200" y="456" text-anchor="middle">原因はここで決めない</text>
+<text class="s" x="20" y="480" text-anchor="start">壁・始点・向きが合わなければ、室内の全景へ戻る</text>
+<text class="s" x="20" y="496" text-anchor="start">（長さの違いは、増減として読む）</text>
+</svg>

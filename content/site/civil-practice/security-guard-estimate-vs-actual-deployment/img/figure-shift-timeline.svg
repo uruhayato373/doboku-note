@@ -1,0 +1,50 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計の2交替は8時から翌2時まで。規制が21時で終わる日に1人が通して立つ実績との比較。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="24" text-anchor="start">自作の例　時刻は架空</text>
+<text class="b" x="24" y="52" text-anchor="start">設計の指定　2交替（2人）</text>
+<rect class="k" x="40.0" y="66" width="166.5" height="34" rx="4"/>
+<text x="123.25" y="88" text-anchor="middle">1組　8〜17時</text>
+<rect class="j" x="206.5" y="108" width="166.5" height="34" rx="4"/>
+<text x="289.75" y="130" text-anchor="middle">2組　17〜翌2時</text>
+<path class="a" d="M40.0 156H373.0"/>
+<path class="a" d="M40.0 152V160"/>
+<text class="s" x="40.0" y="176" text-anchor="middle">8時</text>
+<path class="a" d="M114.0 152V160"/>
+<text class="s" x="114.0" y="176" text-anchor="middle">12時</text>
+<path class="a" d="M206.5 152V160"/>
+<text class="s" x="206.5" y="176" text-anchor="middle">17時</text>
+<path class="a" d="M280.5 152V160"/>
+<text class="s" x="280.5" y="176" text-anchor="middle">21時</text>
+<path class="a" d="M373.0 152V160"/>
+<text class="s" x="373.0" y="176" text-anchor="middle">翌2時</text>
+<text class="b" x="24" y="224" text-anchor="start">日報の実績　交替なし（1人）</text>
+<rect class="w" x="40.0" y="238" width="240.5" height="34" rx="4"/>
+<text x="160.25" y="260" text-anchor="middle">同じ1人　8〜21時（拘束13時間）</text>
+<text class="s" x="24" y="334" text-anchor="start">注: この日の規制は21時まで（架空の例）</text>
+<path class="a" d="M40.0 292H373.0"/>
+<path class="a" d="M40.0 288V296"/>
+<text class="s" x="40.0" y="312" text-anchor="middle">8時</text>
+<path class="a" d="M114.0 288V296"/>
+<text class="s" x="114.0" y="312" text-anchor="middle">12時</text>
+<path class="a" d="M206.5 288V296"/>
+<text class="s" x="206.5" y="312" text-anchor="middle">17時</text>
+<path class="a" d="M280.5 288V296"/>
+<text class="s" x="280.5" y="312" text-anchor="middle">21時</text>
+<path class="a" d="M373.0 288V296"/>
+<text class="s" x="373.0" y="312" text-anchor="middle">翌2時</text>
+<rect class="g" x="24" y="348" width="352" height="120" rx="6"/>
+<text class="b" x="38" y="372" text-anchor="start">図で読み取ること</text>
+<text class="s" x="38" y="394" text-anchor="start">・日報の人数と拘束の時刻を分けて読む</text>
+<text class="s" x="38" y="414" text-anchor="start">・17時をまたぐ時間帯を分けて読む</text>
+<text class="s" x="38" y="434" text-anchor="start">・指定と違う配置は、条件の違いとして確認する</text>
+<text class="s" x="38" y="454" text-anchor="start">・区分ごとの割増しは基準で確かめる</text>
+</svg>

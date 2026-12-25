@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="通報の受付から再確認までの流れと、経過観察・本復旧の判断・占用者の確認の行き先。複数当てはまれば全てに渡す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の整理</text>
+<rect class="k" x="60" y="30" width="280" height="44" rx="5"/>
+<text class="b" x="200.0" y="49.0" text-anchor="middle">通報を受け付ける</text>
+<text class="s" x="200.0" y="65.0" text-anchor="middle">場所・大きさ・事故の有無</text>
+<line class="a" x1="200" y1="74" x2="200" y2="87"/><path d="M196 86L200 92L204 86Z" fill="#555"/>
+<rect class="k" x="60" y="92" width="280" height="44" rx="5"/>
+<text class="b" x="200.0" y="111.0" text-anchor="middle">緊急度を判断し、手配する</text>
+<text class="s" x="200.0" y="127.0" text-anchor="middle">囲い・誘導・受託者への指示</text>
+<line class="a" x1="200" y1="136" x2="200" y2="149"/><path d="M196 148L200 154L204 148Z" fill="#555"/>
+<rect class="k" x="60" y="154" width="280" height="44" rx="5"/>
+<text class="b" x="200.0" y="173.0" text-anchor="middle">現地で測って撮る</text>
+<text class="s" x="200.0" y="189.0" text-anchor="middle">埋める前の寸法を残す</text>
+<line class="a" x1="200" y1="198" x2="200" y2="211"/><path d="M196 210L200 216L204 210Z" fill="#555"/>
+<rect class="k" x="60" y="216" width="280" height="44" rx="5"/>
+<text class="b" x="200.0" y="235.0" text-anchor="middle">仮補修する</text>
+<text class="s" x="200.0" y="251.0" text-anchor="middle">使用量と省いた工程を記録</text>
+<line class="a" x1="200" y1="260" x2="200" y2="273"/><path d="M196 272L200 278L204 272Z" fill="#555"/>
+<rect class="w" x="60" y="278" width="280" height="44" rx="5"/>
+<text class="b" x="200.0" y="297.0" text-anchor="middle">日を決めて再確認する</text>
+<text class="s" x="200.0" y="313.0" text-anchor="middle">沈み・すき間・ひび割れ</text>
+<line class="a" x1="200" y1="322" x2="200" y2="339"/><path d="M196 338L200 344L204 338Z" fill="#555"/>
+<line class="a" x1="70" y1="344" x2="330" y2="344"/>
+<line class="a" x1="70" y1="344" x2="70" y2="367"/><path d="M66 366L70 372L74 366Z" fill="#555"/>
+<line class="a" x1="200" y1="344" x2="200" y2="367"/><path d="M196 366L200 372L204 366Z" fill="#555"/>
+<line class="a" x1="330" y1="344" x2="330" y2="367"/><path d="M326 366L330 372L334 366Z" fill="#555"/>
+<rect class="j" x="12" y="372" width="116" height="74" rx="5"/>
+<text class="s" x="70" y="394" text-anchor="middle">状態が保たれる</text>
+<text class="b" x="70" y="414" text-anchor="middle">経過を見る</text>
+<text class="s" x="70" y="434" text-anchor="middle">次の日を記録</text>
+<rect class="r" x="142" y="372" width="116" height="74" rx="5"/>
+<text class="s" x="200" y="394" text-anchor="middle">沈みやひびが出る</text>
+<text class="b" x="200" y="414" text-anchor="middle">本復旧を判断する</text>
+<text class="s" x="200" y="434" text-anchor="middle">原因も確かめる</text>
+<rect class="w" x="272" y="372" width="116" height="74" rx="5"/>
+<text class="s" x="330" y="394" text-anchor="middle">掘削の跡がある</text>
+<text class="b" x="330" y="414" text-anchor="middle">占用の担当へ</text>
+<text class="s" x="330" y="434" text-anchor="middle">占用者に確認</text>
+<text class="s" x="200" y="468" text-anchor="middle">当てはまる行き先が複数あるときは、すべてに渡す</text>
+<text class="s" x="200" y="486" text-anchor="middle">どの行き先でも、次の担当と期日を書いてから閉じる</text>
+</svg>

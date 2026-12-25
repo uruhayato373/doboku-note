@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="室内の平面図に撮影位置と向きと写真番号を記した例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.lk{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.lj{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.lr{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="20" y="24" text-anchor="start">撮影位置の記録（自作の例）</text>
+<rect class="g" x="40" y="50" width="320" height="280" rx="2"/>
+<line class="ln" x1="40" y1="50" x2="360" y2="50"/>
+<line class="lk" x1="150" y1="50" x2="260" y2="50"/>
+<text class="s" x="205" y="42" text-anchor="middle">窓（北の壁）</text>
+<line x1="272" y1="50" x2="304" y2="50" stroke="#b22234" stroke-width="7"/>
+<line class="ln" x1="292" y1="55" x2="304" y2="82"/>
+<text class="s" x="308" y="96" text-anchor="middle">亀裂</text>
+<circle class="k" cx="205" cy="170" r="9"/>
+<text class="b" x="205" y="175" text-anchor="middle">1</text>
+<path class="ln" d="M211,162 L276,72"/>
+<path class="ln" d="M276,72 L264,78 M276,72 L275,85"/>
+<text class="s" x="196" y="200" text-anchor="middle">写真番号1</text>
+<circle class="k" cx="90" cy="250" r="9"/>
+<text class="b" x="90" y="255" text-anchor="middle">2</text>
+<path class="d" d="M95,242 L170,66"/>
+<path class="ln" d="M170,66 L171,79 M170,66 L160,75"/>
+<text class="s" x="112" y="280" text-anchor="middle">写真番号2（室内の全景）</text>
+<text x="48" y="348" text-anchor="start">北</text>
+<path class="ln" d="M58,388 L58,356 M52,366 L58,356 L64,366"/>
+<rect class="g" x="40" y="400" width="320" height="84" rx="5"/>
+<text class="b" x="52" y="422" text-anchor="start">写真番号・立った位置・向き</text>
+<text class="s" x="52" y="444" text-anchor="start">亀裂の始点と終点（基準の角からの寸法）</text>
+<text class="s" x="52" y="462" text-anchor="start">幅を測った点</text>
+<text class="s" x="52" y="478" text-anchor="start">矢印の向きは自作で追加した欄</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="床板、固定具、桁、支承、橋座、橋台を上から順に分け、下向き・水平・上向きの力と確かめる点を示した分解図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+</style></defs>
+<text class="b" x="24" y="22" text-anchor="start">床を支える部材の分解図（自作の模式図）</text>
+<rect class="g" x="40" y="48" width="200" height="28" rx="3"/>
+<text x="140" y="67" text-anchor="middle">床板（歩く面）</text>
+<line x1="64" y1="88" x2="64" y2="116" stroke="#2e6da4" stroke-width="2"/><polygon fill="#2e6da4" points="64,116 67.5,108.8 60.5,108.8"/>
+<line x1="216" y1="116" x2="216" y2="88" stroke="#b22234" stroke-width="2"/><polygon fill="#b22234" points="216,88 212.5,95.2 219.5,95.2"/>
+<rect class="g" x="76" y="90" width="128" height="24" rx="3"/>
+<text x="140" y="106" text-anchor="middle">固定具（ビスなど）</text>
+<rect class="g" x="40" y="142" width="200" height="40" rx="3"/>
+<text x="140" y="167" text-anchor="middle">桁</text>
+<line x1="80" y1="204" x2="200" y2="204" stroke="#d4a017" stroke-width="2"/><polygon fill="#d4a017" points="80,204 87.2,207.5 87.2,200.5"/><polygon fill="#d4a017" points="200,204 192.8,200.5 192.8,207.5"/>
+<rect class="g" x="96" y="224" width="90" height="22" rx="2"/>
+<text x="140" y="240" text-anchor="middle">支承</text>
+<rect class="g" x="60" y="268" width="160" height="30" rx="3"/>
+<text x="140" y="288" text-anchor="middle">橋座</text>
+<polygon class="g" points="90,310 190,310 210,392 70,392"/>
+<text x="140" y="356" text-anchor="middle">橋台・杭</text>
+<text class="s" x="256" y="67" text-anchor="start">自重と人の荷重</text>
+<text class="s" x="256" y="101" text-anchor="start">波の持ち上げは</text>
+<text class="s" x="256" y="116" text-anchor="start">固定具が受ける</text>
+<text class="s" x="256" y="165" text-anchor="start">たわみと腐食</text>
+<text class="s" x="256" y="215" text-anchor="start">地震で橋の軸の</text>
+<text class="s" x="256" y="230" text-anchor="start">向きにずれる</text>
+<text class="s" x="256" y="288" text-anchor="start">桁が掛かる長さ</text>
+<text class="s" x="256" y="356" text-anchor="start">安定と地盤</text>
+<line x1="36" y1="424" x2="36" y2="442" stroke="#2e6da4" stroke-width="2"/><polygon fill="#2e6da4" points="36,442 39.5,434.8 32.5,434.8"/>
+<text class="s" x="52" y="438" text-anchor="start">青: 下向き（重さ）</text>
+<line x1="36" y1="468" x2="36" y2="450" stroke="#b22234" stroke-width="2"/><polygon fill="#b22234" points="36,450 32.5,457.2 39.5,457.2"/>
+<text class="s" x="52" y="464" text-anchor="start">赤: 上向き（波の力）</text>
+<line x1="210" y1="433" x2="246" y2="433" stroke="#d4a017" stroke-width="2"/><polygon fill="#d4a017" points="246,433 238.8,429.5 238.8,436.5"/><polygon fill="#d4a017" points="210,433 217.2,436.5 217.2,429.5"/>
+<text class="s" x="254" y="438" text-anchor="start">黄: 水平（地震）</text>
+<text class="s" x="24" y="490" text-anchor="start">上向きの力は、桟橋のように水面に近い床で問題になる</text>
+</svg>

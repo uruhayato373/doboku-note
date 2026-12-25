@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="構造の有無と省略の根拠を見た後、全支点で桁かかり長を確かめ、構造があれば定着も見て記録する流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ext{stroke:#555;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.pt{fill:#2e6da4}
+.line{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">支点ごとに確かめる順（自作の整理）</text>
+<rect class="k" x="60" y="36" width="280" height="40" rx="6"/>
+<text x="200" y="61" text-anchor="middle">落橋防止構造は図にあるか</text>
+<line class="line" x1="110" y1="76" x2="110" y2="112"/>
+<path d="M110 112 L106.9 104.6 L113.1 104.6 Z" fill="#555"/>
+<text class="s" x="118" y="98" text-anchor="start">ない</text>
+<rect class="w" x="24" y="112" width="188" height="60" rx="6"/>
+<text x="118" y="138" text-anchor="middle">省略の条件と前提に</text>
+<text x="118" y="156" text-anchor="middle">当たる根拠があるか</text>
+<line class="line" x1="110" y1="172" x2="110" y2="212"/>
+<path d="M110 212 L106.9 204.6 L113.1 204.6 Z" fill="#555"/>
+<text class="s" x="118" y="196" text-anchor="start">当たらない</text>
+<rect class="r" x="24" y="212" width="188" height="60" rx="6"/>
+<text x="118" y="238" text-anchor="middle">設置が必要かを</text>
+<text x="118" y="256" text-anchor="middle">設計者に確認する</text>
+<line class="line" x1="312" y1="76" x2="312" y2="296"/>
+<path d="M312 296 L308.9 288.6 L315.1 288.6 Z" fill="#555"/>
+<text class="s" x="320" y="98" text-anchor="start">ある</text>
+<line class="line" x1="212" y1="142" x2="258" y2="142"/>
+<line class="line" x1="258" y1="142" x2="258" y2="296"/>
+<path d="M258 296 L254.9 288.6 L261.1 288.6 Z" fill="#555"/>
+<text class="s" x="218" y="134" text-anchor="start">当たる</text>
+<line class="line" x1="110" y1="272" x2="110" y2="296"/>
+<path d="M110 296 L106.9 288.6 L113.1 288.6 Z" fill="#555"/>
+<rect class="j" x="24" y="296" width="352" height="48" rx="6"/>
+<text x="200" y="325" text-anchor="middle">全支点で桁かかり長の必要値と実寸を確かめる</text>
+<line class="line" x1="200" y1="344" x2="200" y2="368"/>
+<path d="M200 368 L196.9 360.6 L203.1 360.6 Z" fill="#555"/>
+<rect class="j" x="24" y="368" width="352" height="48" rx="6"/>
+<text x="200" y="397" text-anchor="middle">構造がある支点は定着の計算書も確かめる</text>
+<line class="line" x1="200" y1="416" x2="200" y2="440"/>
+<path d="M200 440 L196.9 432.6 L203.1 432.6 Z" fill="#555"/>
+<rect class="k" x="24" y="440" width="352" height="44" rx="6"/>
+<text x="200" y="467" text-anchor="middle">結果と根拠を支点の行に記録する</text>
+
+</svg>

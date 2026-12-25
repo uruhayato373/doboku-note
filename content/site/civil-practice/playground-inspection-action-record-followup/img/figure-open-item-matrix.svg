@@ -1,0 +1,63 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の遊具3基の記録欄の例。空欄がある行は未完として残り、該当のない欄は不要と書く。演習とは別の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">一覧の読み方の例（架空の遊具。演習とは別）</text>
+<text class="b" x="134" y="46" text-anchor="middle">応急</text>
+<text class="b" x="184" y="46" text-anchor="middle">方針</text>
+<text class="b" x="234" y="46" text-anchor="middle">本格</text>
+<text class="b" x="284" y="46" text-anchor="middle">再開</text>
+<text class="b" x="334" y="46" text-anchor="middle">履歴</text>
+<text x="24" y="88" text-anchor="start">うんてい</text>
+<rect class="j" x="112" y="64" width="44" height="38" rx="5"/>
+<text x="134" y="88" text-anchor="middle">済</text>
+<rect class="j" x="162" y="64" width="44" height="38" rx="5"/>
+<text x="184" y="88" text-anchor="middle">済</text>
+<rect class="j" x="212" y="64" width="44" height="38" rx="5"/>
+<text x="234" y="88" text-anchor="middle">済</text>
+<rect class="j" x="262" y="64" width="44" height="38" rx="5"/>
+<text x="284" y="88" text-anchor="middle">済</text>
+<rect class="j" x="312" y="64" width="44" height="38" rx="5"/>
+<text x="334" y="88" text-anchor="middle">済</text>
+<text x="24" y="148" text-anchor="start">シーソー</text>
+<rect class="j" x="112" y="124" width="44" height="38" rx="5"/>
+<text x="134" y="148" text-anchor="middle">済</text>
+<rect class="j" x="162" y="124" width="44" height="38" rx="5"/>
+<text x="184" y="148" text-anchor="middle">済</text>
+<rect class="r" x="212" y="124" width="44" height="38" rx="5"/>
+<text x="234" y="148" text-anchor="middle">空</text>
+<rect class="r" x="262" y="124" width="44" height="38" rx="5"/>
+<text x="284" y="148" text-anchor="middle">空</text>
+<rect class="r" x="312" y="124" width="44" height="38" rx="5"/>
+<text x="334" y="148" text-anchor="middle">空</text>
+<text x="24" y="208" text-anchor="start">砂場の枠</text>
+<rect class="j" x="112" y="184" width="44" height="38" rx="5"/>
+<text x="134" y="208" text-anchor="middle">済</text>
+<rect class="g" x="162" y="184" width="44" height="38" rx="5"/>
+<text x="184" y="208" text-anchor="middle">不要</text>
+<rect class="g" x="212" y="184" width="44" height="38" rx="5"/>
+<text x="234" y="208" text-anchor="middle">不要</text>
+<rect class="g" x="262" y="184" width="44" height="38" rx="5"/>
+<text x="284" y="208" text-anchor="middle">不要</text>
+<rect class="j" x="312" y="184" width="44" height="38" rx="5"/>
+<text x="334" y="208" text-anchor="middle">済</text>
+<rect class="j" x="24" y="256" width="14" height="14" rx="2"/>
+<text class="s" x="46" y="268" text-anchor="start">埋まっている</text>
+<rect class="r" x="190" y="256" width="14" height="14" rx="2"/>
+<text class="s" x="212" y="268" text-anchor="start">空欄（終わっていない）</text>
+<rect class="g" x="24" y="280" width="14" height="14" rx="2"/>
+<text class="s" x="46" y="292" text-anchor="start">該当なし</text>
+<rect class="g" x="24" y="314" width="352" height="150" rx="5"/>
+<text class="b" x="36" y="340" text-anchor="start">行ごとの読み方</text>
+<text class="s" x="36" y="366" text-anchor="start">うんてい：全部埋まり、行を閉じる</text>
+<text class="s" x="36" y="390" text-anchor="start">シーソー：方針は決まったが、実施がまだ</text>
+<text class="s" x="36" y="414" text-anchor="start">砂場の枠：その場の修繕で完了し、記録もある</text>
+<text class="s" x="36" y="444" text-anchor="start">空欄のある行には、担当と次の確認日を書く</text>
+</svg>

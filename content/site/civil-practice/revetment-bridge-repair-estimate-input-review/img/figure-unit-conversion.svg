@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="円毎個の単価に個毎平方メートルを掛けると円毎平方メートルになり、割ると単位が合わないことを示す図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="200" y="24" text-anchor="middle">単位を約分して、換算の向きを確かめる</text>
+<rect class="j" x="24" y="44" width="352" height="150" rx="6"/>
+<text class="b" x="40" y="68" text-anchor="start">掛ける: 面積当たりの単価になる</text>
+<rect class="k" x="40" y="86" width="96" height="54" rx="6"/>
+<text x="88" y="108" text-anchor="middle">単価</text>
+<text class="s" x="88" y="128" text-anchor="middle">円／個</text>
+<text class="b" x="150" y="118" text-anchor="middle">×</text>
+<rect class="k" x="164" y="86" width="96" height="54" rx="6"/>
+<text x="212" y="108" text-anchor="middle">使用個数</text>
+<text class="s" x="212" y="128" text-anchor="middle">個／m²</text>
+<text class="b" x="274" y="118" text-anchor="middle">＝</text>
+<rect class="j" x="288" y="86" width="76" height="54" rx="6"/>
+<text class="b" x="326" y="118" text-anchor="middle">円／m²</text>
+<text class="s" x="40" y="172" text-anchor="start">「個」が消えて、円／m² が残る</text>
+<rect class="r" x="24" y="214" width="352" height="130" rx="6"/>
+<text class="b" x="40" y="238" text-anchor="start">割る: 単位が合わない</text>
+<text x="40" y="272" text-anchor="start">円／個 ÷ 個／m² ＝ 円・m²／個²</text>
+<text class="s" x="40" y="300" text-anchor="start">「個」が2乗で残り、面積当たりにならない</text>
+<text class="s" x="40" y="322" text-anchor="start">式を書くと向きの違いに気づける</text>
+<rect class="w" x="24" y="366" width="352" height="94" rx="6"/>
+<text class="b" x="40" y="390" text-anchor="start">大小の手がかり</text>
+<text x="40" y="418" text-anchor="start">1個が1m²より大きければ、個数は1未満</text>
+<text x="40" y="442" text-anchor="start">面積当たりの材料費は単価より安くなる</text>
+<text class="s" x="200" y="486" text-anchor="middle">緑は正しい式、赤は誤り、黄は確かめ方、青は入力の値</text>
+</svg>

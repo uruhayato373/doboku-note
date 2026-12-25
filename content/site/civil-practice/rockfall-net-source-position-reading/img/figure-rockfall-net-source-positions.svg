@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="斜面の正面図で、浮石を開口より上、網が覆う範囲、網の幅の外の3か所に分けた自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　斜面を正面から見た図</text>
+<rect class="g" x="24" y="36" width="352" height="340" rx="8"/>
+<text class="s" x="36" y="56" text-anchor="start">斜面</text>
+<rect class="k" x="96" y="170" width="200" height="170" rx="0"/>
+<line x1="96" y1="170" x2="296" y2="170" stroke="#2e6da4" stroke-width="4"/>
+<text class="s" x="196" y="190" text-anchor="middle">開口部（網の上端）</text>
+<text class="b" x="196" y="262" text-anchor="middle">網が覆う範囲</text>
+<text class="s" x="196" y="282" text-anchor="middle">拘束する設計かを確かめる</text>
+<line class="l" x1="24" y1="340" x2="376" y2="340"/>
+<text class="s" x="36" y="362" text-anchor="start">道路（下端）</text>
+<circle class="w" cx="160" cy="100" r="16"/>
+<text x="184" y="96" text-anchor="start">開口より上</text>
+<text class="s" x="184" y="112" text-anchor="start">能力を確かめる</text>
+<circle class="j" cx="140" cy="236" r="12"/>
+<circle class="r" cx="336" cy="140" r="14"/>
+<text class="b" x="336" y="170" text-anchor="middle">幅の外</text>
+<text class="s" x="336" y="186" text-anchor="middle">別の手当て</text>
+<path d="M160 120 L160 162" stroke="#d4a017" stroke-width="2" fill="none"/>
+<path d="M155 154 L160 164 L165 154" stroke="#d4a017" stroke-width="2" fill="none"/>
+<rect class="w" x="24" y="400" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="411" text-anchor="start">開口より上の浮石：吸収できるエネルギー</text>
+<rect class="j" x="24" y="422" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="433" text-anchor="start">網の下の浮石：網で拘束する設計か</text>
+<rect class="r" x="24" y="444" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="455" text-anchor="start">網の幅の外の浮石：除去や延長の検討</text>
+<rect class="k" x="24" y="466" width="12" height="12" rx="2"/>
+<text class="s" x="44" y="477" text-anchor="start">青は防護網</text>
+
+</svg>

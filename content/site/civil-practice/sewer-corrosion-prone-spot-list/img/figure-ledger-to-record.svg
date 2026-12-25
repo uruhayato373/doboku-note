@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="下水道台帳と竣工図の情報を区間番号で結んで点検対象の一覧を作り、点検の記録を戻す流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="26" text-anchor="start">自作の整理：3つの資料を区間番号で結ぶ</text>
+<rect class="k" x="20" y="44" width="172" height="100" rx="5"/>
+<text class="b" x="106" y="68" text-anchor="middle">下水道台帳</text>
+<text class="s" x="106" y="92" text-anchor="middle">管底高・区間距離</text>
+<text class="s" x="106" y="112" text-anchor="middle">マンホールの位置</text>
+<text class="s" x="106" y="132" text-anchor="middle">（材質の項目なし）</text>
+<rect class="w" x="208" y="44" width="172" height="100" rx="5"/>
+<text class="b" x="294" y="68" text-anchor="middle">竣工図・補修記録</text>
+<text class="s" x="294" y="92" text-anchor="middle">管の材料</text>
+<text class="s" x="294" y="112" text-anchor="middle">防食の有無</text>
+<text class="s" x="294" y="132" text-anchor="middle">不明は不明と書く</text>
+<line class="l" x1="106" y1="146" x2="160" y2="196" marker-end="url(#a)"/>
+<line class="l" x1="294" y1="146" x2="240" y2="196" marker-end="url(#a)"/>
+<rect class="j" x="60" y="198" width="280" height="92" rx="5"/>
+<text class="b" x="200" y="224" text-anchor="middle">点検対象の一覧（自作）</text>
+<text class="s" x="200" y="248" text-anchor="middle">拾った理由・外した理由</text>
+<text class="s" x="200" y="270" text-anchor="middle">判定保留と確かめ先</text>
+<line class="l" x1="200" y1="292" x2="200" y2="330" marker-end="url(#a)"/>
+<rect class="g" x="60" y="332" width="280" height="92" rx="5"/>
+<text class="b" x="200" y="358" text-anchor="middle">点検の記録</text>
+<text class="s" x="200" y="382" text-anchor="middle">年月日・実施者・結果</text>
+<text class="s" x="200" y="404" text-anchor="middle">どこまで見えたか</text>
+<text class="b" x="200" y="452" text-anchor="middle">結果を一覧に戻し、次の期限を更新</text>
+<text class="s" x="200" y="478" text-anchor="middle">変更があれば台帳も訂正</text>
+</svg>

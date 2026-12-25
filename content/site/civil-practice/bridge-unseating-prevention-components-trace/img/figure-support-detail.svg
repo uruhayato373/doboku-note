@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="支点の側面図。桁と支承、桁かかり長、掛かり合う突起で桁を止める落橋防止構造と定着長Lを示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ext{stroke:#555;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.pt{fill:#2e6da4}
+.line{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例　1つの支点の側面（橋軸方向）</text>
+<rect class="g" x="30" y="70" width="30" height="230" rx="0"/>
+<rect class="g" x="30" y="300" width="290" height="120" rx="0"/>
+<text class="s" x="266" y="408" text-anchor="start">橋座</text>
+<rect class="k" x="96" y="150" width="284" height="70" rx="0"/>
+<text class="b" x="230" y="192" text-anchor="middle">桁</text>
+<rect class="j" x="140" y="225" width="60" height="75" rx="0"/>
+<text class="" x="170" y="268" text-anchor="middle">支承</text>
+<rect class="r" x="212" y="220" width="24" height="56" rx="0"/>
+<rect class="r" x="246" y="252" width="46" height="48" rx="0"/>
+<text class="b" x="298" y="252" text-anchor="start">落橋防止構造</text>
+<text class="s" x="298" y="272" text-anchor="start">（突起の例）</text>
+<line class="dim" x1="256" y1="262" x2="256" y2="380"/>
+<line class="dim" x1="282" y1="262" x2="282" y2="380"/>
+<line class="dim" x1="232" y1="300" x2="232" y2="380"/>
+<circle class="pt" cx="232" cy="300" r="4"/><circle class="pt" cx="232" cy="380" r="4"/>
+<text class="b" x="220" y="345" text-anchor="end">定着長L</text>
+<text class="s" x="326" y="345" text-anchor="start">定着の鉄筋</text>
+<line class="ext" x1="284" y1="341" x2="322" y2="341"/>
+<line class="ext" x1="96" y1="220" x2="96" y2="462"/>
+<line class="ext" x1="320" y1="300" x2="320" y2="462"/>
+<line class="dim" x1="96" y1="455" x2="320" y2="455"/>
+<circle class="pt" cx="96" cy="455" r="4"/><circle class="pt" cx="320" cy="455" r="4"/>
+<text class="b" x="208.0" y="448" text-anchor="middle">桁かかり長</text>
+<rect class="j" x="20" y="476" width="12" height="12" rx="0"/>
+<text class="s" x="36" y="487" text-anchor="start">支承</text>
+<rect class="r" x="84" y="476" width="12" height="12" rx="0"/>
+<text class="s" x="100" y="487" text-anchor="start">落橋防止構造</text>
+<rect class="k" x="196" y="476" width="12" height="12" rx="0"/>
+<text class="s" x="212" y="487" text-anchor="start">桁</text>
+<rect class="g" x="246" y="476" width="12" height="12" rx="0"/>
+<text class="s" x="262" y="487" text-anchor="start">橋台・胸壁</text>
+
+</svg>

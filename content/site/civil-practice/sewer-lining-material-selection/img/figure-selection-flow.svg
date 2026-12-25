@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="施工条件で絞り、耐力と流下能力を確かめ、材料単価を比べて価格の根拠を記録する4段の流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker>
+</defs>
+<text class="b" x="24" y="22" text-anchor="start">更生工法と材料単価を決める順番（整理図）</text>
+<rect class="k" x="24" y="40" width="352" height="70" rx="6"/>
+<text class="b" x="200" y="68" text-anchor="middle">1　施工条件で絞る</text>
+<text class="s" x="200" y="90" text-anchor="middle">管径、延長、供用下の施工、自立管か複合管か</text>
+<line x1="200" y1="110" x2="200" y2="134" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect class="k" x="24" y="136" width="352" height="70" rx="6"/>
+<text class="b" x="200" y="164" text-anchor="middle">2　残った工法を確かめる</text>
+<text class="s" x="200" y="186" text-anchor="middle">耐力と流下能力を同じ前提で計算する</text>
+<line x1="200" y1="206" x2="200" y2="230" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect class="j" x="24" y="232" width="352" height="70" rx="6"/>
+<text class="b" x="200" y="260" text-anchor="middle">3　材料単価を比べる</text>
+<text class="s" x="200" y="282" text-anchor="middle">適合する工法どうしで費用の有利な方を選ぶ</text>
+<line x1="200" y1="302" x2="200" y2="326" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect class="w" x="24" y="328" width="352" height="70" rx="6"/>
+<text class="b" x="200" y="356" text-anchor="middle">4　価格の根拠を記録する</text>
+<text class="s" x="200" y="378" text-anchor="middle">物価資料、特別調査、見積りのどれか</text>
+<rect class="g" x="24" y="428" width="352" height="60" rx="6"/>
+<text x="200" y="450" text-anchor="middle">工法をまたいだ見積りの平均を使わない</text>
+<text class="s" x="200" y="470" text-anchor="middle">青は絞り込み、緑は比較、黄は記録</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="看板の申請図を、境界、出幅、下端の高さ、歩道か車道か、団体の基準、付属物、他の手続の順に読む流れの図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.m{stroke:#555;stroke-width:1;fill:none}
+.e{stroke:#222;stroke-width:1.5;fill:none}
+.bd{stroke:#b22234;stroke-width:1.5;stroke-dasharray:5 3;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の整理　看板の申請図を読む順番</text>
+<rect class="k" x="48" y="34" width="304" height="48" rx="6"/><text class="b" x="200" y="53" text-anchor="middle">1. 道路境界の線を探す</text><text class="s" x="200" y="71" text-anchor="middle">線が無ければ確かめてから先へ</text>
+<line class="m" x1="200" y1="82" x2="200" y2="98"/><polygon points="195,93 205,93 200,100" fill="#555"/>
+<rect class="k" x="48" y="100" width="304" height="48" rx="6"/><text class="b" x="200" y="119" text-anchor="middle">2. 出幅を境界からの寸法に直す</text><text class="s" x="200" y="137" text-anchor="middle">壁面からの寸法から後退を引く</text>
+<line class="m" x1="200" y1="148" x2="200" y2="164"/><polygon points="195,159 205,159 200,166" fill="#555"/>
+<rect class="k" x="48" y="166" width="304" height="48" rx="6"/><text class="b" x="200" y="185" text-anchor="middle">3. 下端の高さを路面からに直す</text><text class="s" x="200" y="203" text-anchor="middle">直下でいちばん高い路面を使う</text>
+<line class="m" x1="200" y1="214" x2="200" y2="230"/><polygon points="195,225 205,225 200,232" fill="#555"/>
+<rect class="k" x="48" y="232" width="304" height="48" rx="6"/><text class="b" x="200" y="251" text-anchor="middle">4. 歩道の上か、車道の上か</text><text class="s" x="200" y="269" text-anchor="middle">区分で下端の下限が変わる</text>
+<line class="m" x1="200" y1="280" x2="200" y2="296"/><polygon points="195,291 205,291 200,298" fill="#555"/>
+<rect class="k" x="48" y="298" width="304" height="48" rx="6"/><text class="b" x="200" y="317" text-anchor="middle">5. 団体の占用許可基準に当てる</text><text class="s" x="200" y="335" text-anchor="middle">出幅と高さの組み合わせを確かめる</text>
+<line class="m" x1="200" y1="346" x2="200" y2="362"/><polygon points="195,357 205,357 200,364" fill="#555"/>
+<rect class="k" x="48" y="364" width="304" height="48" rx="6"/><text class="b" x="200" y="383" text-anchor="middle">6. 照明・金具の扱いを確かめる</text><text class="s" x="200" y="401" text-anchor="middle">含めるかが基準で分からなければ照会</text>
+<line class="m" x1="200" y1="412" x2="200" y2="428"/><polygon points="195,423 205,423 200,430" fill="#555"/>
+<rect class="k" x="48" y="430" width="304" height="48" rx="6"/><text class="b" x="200" y="449" text-anchor="middle">7. 占用以外の手続を分ける</text><text class="s" x="200" y="467" text-anchor="middle">屋外広告物の許可などは別に確認</text>
+</svg>

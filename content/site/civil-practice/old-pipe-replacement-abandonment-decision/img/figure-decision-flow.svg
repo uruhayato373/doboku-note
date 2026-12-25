@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="既設管を使い続けるかを分け、やめる管は撤去を検討し、不適当なら理由を整理して道路管理者と協議する流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="26" text-anchor="start">自作の整理</text>
+<rect class="g" x="60" y="40" width="280" height="48" rx="5"/>
+<text class="b" x="200" y="70" text-anchor="middle">同じ管を使い続けるか</text>
+<line class="l" x1="130" y1="88" x2="100" y2="126" marker-end="url(#a)"/>
+<text class="s" x="70" y="112" text-anchor="start">使う</text>
+<line class="l" x1="270" y1="88" x2="290" y2="126" marker-end="url(#a)"/>
+<text class="s" x="312" y="112" text-anchor="start">やめる</text>
+<rect class="j" x="20" y="128" width="160" height="56" rx="5"/>
+<text class="b" x="100" y="152" text-anchor="middle">更生などの設計</text>
+<text class="s" x="100" y="172" text-anchor="middle">占用の変更を確認</text>
+<rect class="k" x="208" y="128" width="172" height="56" rx="5"/>
+<text class="b" x="294" y="152" text-anchor="middle">撤去できるか</text>
+<text class="s" x="294" y="172" text-anchor="middle">掘削・他の管・交通</text>
+<line class="l" x1="260" y1="184" x2="160" y2="234" marker-end="url(#a)"/>
+<text class="s" x="150" y="206" text-anchor="start">できる</text>
+<line class="l" x1="320" y1="184" x2="320" y2="234" marker-end="url(#a)"/>
+<text class="s" x="330" y="210" text-anchor="start">不適当</text>
+<rect class="j" x="20" y="236" width="180" height="56" rx="5"/>
+<text class="b" x="110" y="260" text-anchor="middle">撤去して復旧</text>
+<text class="s" x="110" y="280" text-anchor="middle">数量と工程に入れる</text>
+<rect class="w" x="214" y="236" width="170" height="56" rx="5"/>
+<text class="b" x="299" y="260" text-anchor="middle">理由を整理</text>
+<text class="s" x="299" y="280" text-anchor="middle">構造と安全の条件</text>
+<line class="l" x1="299" y1="292" x2="299" y2="322" marker-end="url(#a)"/>
+<rect class="w" x="214" y="324" width="170" height="56" rx="5"/>
+<text class="b" x="299" y="348" text-anchor="middle">道路管理者と協議</text>
+<text class="s" x="299" y="368" text-anchor="middle">措置の指示を書面で確認</text>
+<line class="l" x1="299" y1="380" x2="299" y2="410" marker-end="url(#a)"/>
+<line class="l" x1="110" y1="292" x2="110" y2="410" marker-end="url(#a)"/>
+<rect class="g" x="20" y="412" width="364" height="56" rx="5"/>
+<text class="b" x="202" y="436" text-anchor="middle">位置と措置を完了図・記録に残す</text>
+<text class="s" x="202" y="456" text-anchor="middle">台帳の記載は速やかに訂正</text>
+<text class="s" x="200" y="490" text-anchor="middle">緑：実施　青・黄：判断と協議　灰：分かれ目と記録</text>
+</svg>

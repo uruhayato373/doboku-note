@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="護床ブロックの下の断面を3つ並べた図。対策なしでは下の土が隙間を抜け、中詰め石や吸出し防止マットで防ぐ。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .blk { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .rk { fill: #f5f5f5; stroke: #555; stroke-width: 1.2; }
+      .soil { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .mat { stroke: #3a7d44; stroke-width: 5; fill: none; }
+      .fill { fill: #d4e9d7; stroke: #3a7d44; stroke-width: 1.2; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ng { stroke: #b22234; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="r" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#b22234"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="10" width="380" height="154" rx="8"/>
+  <text class="t12 b" x="22" y="32">対策なし：下の土が隙間を抜ける</text>
+  <rect class="blk" x="40" y="44" width="90" height="34"/>
+  <rect class="blk" x="150" y="44" width="90" height="34"/>
+  <rect class="blk" x="260" y="44" width="90" height="34"/>
+  <circle class="rk" cx="70" cy="94" r="15"/><circle class="rk" cx="115" cy="94" r="15"/><circle class="rk" cx="170" cy="94" r="15"/><circle class="rk" cx="215" cy="94" r="15"/><circle class="rk" cx="280" cy="94" r="15"/><circle class="rk" cx="325" cy="94" r="15"/>
+  <rect class="soil" x="30" y="112" width="340" height="24"/>
+  <path class="ng" d="M140,124V42" marker-end="url(#r)"/>
+  <path class="ng" d="M250,124V42" marker-end="url(#r)"/>
+  <text class="b" x="195" y="66" text-anchor="middle">ブロック</text>
+  <text class="b" x="200" y="128" text-anchor="middle">下の土</text>
+  <text x="378" y="32" text-anchor="end">丸は割栗石</text>
+  <text x="22" y="154">割栗石の隙間とブロックの目地が水みちになる</text>
+  <rect class="wh" x="10" y="174" width="380" height="154" rx="8"/>
+  <text class="t12 b" x="22" y="196">中詰め：ブロックの間を栗石などで詰める</text>
+  <rect class="blk" x="40" y="208" width="90" height="34"/>
+  <rect class="blk" x="150" y="208" width="90" height="34"/>
+  <rect class="blk" x="260" y="208" width="90" height="34"/>
+  <rect class="fill" x="130" y="208" width="20" height="34"/>
+  <rect class="fill" x="240" y="208" width="20" height="34"/>
+  <circle class="rk" cx="70" cy="258" r="15"/><circle class="rk" cx="115" cy="258" r="15"/><circle class="rk" cx="170" cy="258" r="15"/><circle class="rk" cx="215" cy="258" r="15"/><circle class="rk" cx="280" cy="258" r="15"/><circle class="rk" cx="325" cy="258" r="15"/>
+  <rect class="soil" x="30" y="276" width="340" height="24"/>
+  <text x="22" y="318">詰める石の粒径は下の土と流れで決める</text>
+  <rect class="wh" x="10" y="338" width="380" height="154" rx="8"/>
+  <text class="t12 b" x="22" y="360">マット：設置面に吸出し防止材を敷く</text>
+  <rect class="blk" x="40" y="372" width="90" height="34"/>
+  <rect class="blk" x="150" y="372" width="90" height="34"/>
+  <rect class="blk" x="260" y="372" width="90" height="34"/>
+  <path class="mat" d="M30,410H370"/>
+  <circle class="rk" cx="70" cy="428" r="15"/><circle class="rk" cx="115" cy="428" r="15"/><circle class="rk" cx="170" cy="428" r="15"/><circle class="rk" cx="215" cy="428" r="15"/><circle class="rk" cx="280" cy="428" r="15"/><circle class="rk" cx="325" cy="428" r="15"/>
+  <rect class="soil" x="30" y="446" width="340" height="24"/>
+  <text x="22" y="486">敷く範囲は埋め戻した範囲と一致させる</text>
+</svg>

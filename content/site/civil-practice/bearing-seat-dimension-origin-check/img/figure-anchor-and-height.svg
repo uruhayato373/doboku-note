@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="上はアンカー中心から下へ45度の面と縁端距離a、下は橋座面と胸壁天端の2つの基準から測る高さ。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ext{stroke:#555;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.pt{fill:#2e6da4}
+.line{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例　アンカーの面と高さの基準</text>
+<text class="b" x="20" y="48" text-anchor="start">上: 45度の抵抗面（側面）</text>
+<rect class="g" x="30" y="90" width="170" height="130" rx="0"/>
+<line class="line" x1="100" y1="70" x2="100" y2="140"/>
+<text class="s" x="64" y="66" text-anchor="start">アンカー中心</text>
+<path d="M100 90 L200 90 L200 190 Z" class="w"/>
+<text class="s" x="142" y="112" text-anchor="start">面</text>
+<text class="s" x="126" y="188" text-anchor="start">45度</text>
+<line class="ext" x1="100" y1="90" x2="100" y2="250"/>
+<line class="ext" x1="200" y1="220" x2="200" y2="250"/>
+<line class="dim" x1="100" y1="244" x2="200" y2="244"/>
+<circle class="pt" cx="100" cy="244" r="4"/><circle class="pt" cx="200" cy="244" r="4"/>
+<text class="b" x="150.0" y="237" text-anchor="middle">a</text>
+<text class="s" x="212" y="110" text-anchor="start">aが短いほど</text>
+<text class="s" x="212" y="128" text-anchor="start">面は小さくなる</text>
+<text class="s" x="212" y="160" text-anchor="start">始点はアンカー中心</text>
+<text class="s" x="212" y="178" text-anchor="start">終点は前面の縁</text>
+<text class="b" x="20" y="285" text-anchor="start">下: 高さの基準は2つ</text>
+<rect class="g" x="60" y="310" width="34" height="150" rx="0"/>
+<rect class="g" x="60" y="430" width="170" height="30" rx="0"/>
+<line class="line" x1="94" y1="350" x2="130" y2="350"/>
+<rect class="k" x="130" y="340" width="40" height="20" rx="0"/>
+<text class="s" x="150" y="334" text-anchor="middle">部材</text>
+<line class="ext" x1="170" y1="350" x2="270" y2="350"/>
+<line class="ext" x1="94" y1="310" x2="250" y2="310"/>
+<line class="ext" x1="94" y1="430" x2="300" y2="430"/>
+<line class="dim" x1="270" y1="430" x2="270" y2="350"/>
+<circle class="pt" cx="270" cy="430" r="4"/><circle class="pt" cx="270" cy="350" r="4"/>
+<text class="b" x="280" y="395" text-anchor="start">橋座面から</text>
+<text class="b" x="280" y="412" text-anchor="start">の高さh</text>
+<line class="dim" x1="230" y1="310" x2="230" y2="350"/>
+<circle class="pt" cx="230" cy="310" r="4"/><circle class="pt" cx="230" cy="350" r="4"/>
+<text class="b" x="240" y="330" text-anchor="start">天端からの下がりd</text>
+<text class="s" x="20" y="488" text-anchor="start">天端の高さH − d = h。図と計算書の基準をそろえる</text>
+
+</svg>

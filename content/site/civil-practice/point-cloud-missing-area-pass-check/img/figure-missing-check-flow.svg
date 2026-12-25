@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計面積から対象外を引き、評価面積と比べ、空白を補って分布図で残りを確かめる流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">合否の欄を読む前の順番</text>
+<rect class="k" x="24" y="34" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="54" text-anchor="middle">1　設計の面積を出す</text>
+<text class="s" x="200" y="72" text-anchor="middle">3次元設計データの対象範囲</text>
+<line class="a" x1="200" y1="84" x2="200" y2="94"/>
+<polygon points="195,93 205,93 200,100" fill="#555"/>
+<rect class="k" x="24" y="102" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="122" text-anchor="middle">2　対象外の面積を引く</text>
+<text class="s" x="200" y="140" text-anchor="middle">根拠は打合せ簿。端の帯は要領の定め</text>
+<line class="a" x1="200" y1="152" x2="200" y2="162"/>
+<polygon points="195,161 205,161 200,168" fill="#555"/>
+<rect class="k" x="24" y="170" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="190" text-anchor="middle">3　帳票の評価面積と比べる</text>
+<text class="s" x="200" y="208" text-anchor="middle">差があれば、どこかを分布図で探す</text>
+<line class="a" x1="200" y1="220" x2="200" y2="230"/>
+<polygon points="195,229 205,229 200,236" fill="#555"/>
+<rect class="w" x="24" y="238" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="258" text-anchor="middle">4　空白は別の計測で補う</text>
+<text class="s" x="200" y="276" text-anchor="middle">同じ工種で使える技術を選ぶ</text>
+<line class="a" x1="200" y1="288" x2="200" y2="298"/>
+<polygon points="195,297 205,297 200,304" fill="#555"/>
+<rect class="j" x="24" y="306" width="352" height="48" rx="6"/>
+<text class="b" x="200" y="326" text-anchor="middle">5　分布図で空白が残らないか確かめる</text>
+<text class="s" x="200" y="344" text-anchor="middle">残れば4へ戻る。合成前後のデータを残す</text>
+<rect class="g" x="24" y="368" width="352" height="48" rx="6"/>
+<text class="s" x="36" y="386" text-anchor="start">青：帳票と図で確かめる　黄：受注者に求める</text>
+<text class="s" x="36" y="403" text-anchor="start">緑：最後にもう一度確かめる</text>
+</svg>

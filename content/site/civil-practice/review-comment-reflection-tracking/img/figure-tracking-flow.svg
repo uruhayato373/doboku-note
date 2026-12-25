@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="指摘、回答、資料の修正、版の記録へ進む流れ図。対応しない回答は理由と合意の記録を確かめる枝に分かれる。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　指摘1件を1行で追う</text>
+<rect class="k" x="24" y="36" width="190" height="46" rx="5"/>
+<text x="119" y="56" text-anchor="middle">照査の指摘</text>
+<text class="s" x="119" y="72" text-anchor="middle">照査報告書の番号を写す</text>
+<line class="l" x1="119" y1="82" x2="119" y2="106"/>
+<path d="M119 106 L122 99.7 L116 99.7 Z" fill="#555"/>
+<rect class="k" x="24" y="106" width="190" height="46" rx="5"/>
+<text x="119" y="126" text-anchor="middle">回答</text>
+<text class="s" x="119" y="142" text-anchor="middle">修正する／対応しない</text>
+<line class="l" x1="214" y1="129" x2="274" y2="129"/>
+<path d="M274 129 L267.7 126 L267.7 132 Z" fill="#555"/>
+<text class="s" x="217" y="121" text-anchor="start">対応しない</text>
+<rect class="k" x="274" y="106" width="102" height="46" rx="5"/>
+<text x="325" y="126" text-anchor="middle">理由と合意の</text>
+<text x="325" y="142" text-anchor="middle">記録を確かめる</text>
+<line class="l" x1="325" y1="152" x2="325" y2="200"/>
+<path d="M325 200 L328 193.7 L322 193.7 Z" fill="#555"/>
+<rect class="j" x="274" y="200" width="102" height="46" rx="5"/>
+<text x="325" y="220" text-anchor="middle">対応しない</text>
+<text x="325" y="236" text-anchor="middle">（記録あり）</text>
+<text class="s" x="274" y="264" text-anchor="start">記録が無い行は</text>
+<text class="s" x="274" y="279" text-anchor="start">閉じない</text>
+<line class="l" x1="119" y1="152" x2="119" y2="200"/>
+<path d="M119 200 L122 193.7 L116 193.7 Z" fill="#555"/>
+<text class="s" x="127" y="180" text-anchor="start">修正する</text>
+<rect class="k" x="24" y="200" width="190" height="46" rx="5"/>
+<text x="119" y="220" text-anchor="middle">直す資料を直す</text>
+<text class="s" x="119" y="236" text-anchor="middle">図面・計算・数量など</text>
+<line class="l" x1="119" y1="246" x2="119" y2="278"/>
+<path d="M119 278 L122 271.7 L116 271.7 Z" fill="#555"/>
+<rect class="g" x="24" y="278" width="190" height="46" rx="5"/>
+<text x="119" y="298" text-anchor="middle">すべて直っているか</text>
+<text class="s" x="119" y="314" text-anchor="middle">最終版を開いて確かめる</text>
+<line class="l" x1="90" y1="324" x2="90" y2="368"/>
+<path d="M90 368 L93 361.7 L87 361.7 Z" fill="#555"/>
+<line class="l" x1="180" y1="324" x2="270" y2="368"/>
+<path d="M270 368 L265.7 362.5 L263 367.9 Z" fill="#555"/>
+<text class="s" x="98" y="352" text-anchor="start">はい</text>
+<text class="s" x="236" y="343" text-anchor="start">いいえ</text>
+<rect class="j" x="24" y="368" width="170" height="52" rx="5"/>
+<text x="109" y="391" text-anchor="middle">版と確認日を記録</text>
+<text class="s" x="109" y="407" text-anchor="middle">反映を確認</text>
+<rect class="w" x="206" y="368" width="170" height="52" rx="5"/>
+<text x="291" y="391" text-anchor="middle">一部反映か未反映</text>
+<text class="s" x="291" y="407" text-anchor="middle">直す資料を書き残す</text>
+<text class="s" x="24" y="462" text-anchor="start">回答欄の「修正する」だけでは行を閉じない</text>
+</svg>
