@@ -278,6 +278,8 @@ export function buildStages({ today = todayJst(), kdpMonths = [], competitorScan
       id: 'note-live', phase: 'post', title: 'note の添付のライブ照合', timeoutMin: 90, browser: true,
       commands: [
         { argv: ['npm', 'run', '-s', 'check-note-attachments:live', '--', '--api-first'], warn: [1], failPattern: '検査不成立' },
+        // exit 1 = 原稿で直した文が配布 PDF に無い（DN-1545）。同期は止めない（本文は先に直してよい）。PDF の作り直しと差し替えは人が決める
+        { argv: ['scripts/checks/check-note-pdf-text.mjs'], warn: [1], failPattern: '検査不成立' },
       ],
     },
     {
