@@ -190,7 +190,7 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 
 公開済みの動画は、空でない行の並べ替えだけなら、機械の検査とエージェントの監査に通れば運営者の承認なしで反映する（運営者の決定 2026-12-25・`config/video-auto-publish.json` の `metadataRepair`）。リンク・題名・クレジット・制作の説明を含め、行が 1 つでも変わるものと、監査で不合格のものは、運営者の承認に回す。
 
-1. 文面の JSON（公開行の `copy`）を直し、`node scripts/youtube/youtube-metadata-plan.mjs --out content/sns/youtube/metadata-plans/<日付-名前>.json` で同期計画を作る。変更前の全文が入り、戻すときの控えになる。最初は `--limit 1` で試しの計画を分け、残りは `--skip <試しの計画>` で作る
+1. 文面の JSON（公開行の `copy`）を直し、`node scripts/youtube/youtube-metadata-plan.mjs --out content/sns/youtube/metadata-plans/<日付-名前>.json` で同期計画を作る。変更前の全文が入り、戻すときの控えになる。置き場は `.gitignore` の対象なので `git add -f` で足す。最初は `--limit 1` で試しの計画を分け、残りは `--skip <試しの計画>` で作る
 2. 改訂を書いていないエージェントが 1 本ずつ読み、`[{ publicationId, toSha256, verdict, note }]` を返す。`--record <判定.json>` で計画へ写す。迷ったら fail
 3. `npm run registry -- auto-approve-metadata --plan <計画> --commit` で承認を書く。全件が関門に通らないと 1 件も書かない
 4. develop へ入れてから、`youtube-single-publish.yml` を mode=`sync-funnel` で試しの計画に対して回し、読み戻しの一致を見て残りを回す。同じ関門を反映の直前にも通し、YouTube の文面が計画の変更前とも変更後とも違えば止まる。途中で止まったら同じ計画で打ち直す（反映済みは飛ばす）
