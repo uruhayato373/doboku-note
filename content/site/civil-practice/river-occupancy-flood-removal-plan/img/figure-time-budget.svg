@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="撤去開始から冠水までの時間に、召集、撤去と搬出、余裕が収まるかを読む模式図。自作の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.road{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.shoulder{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.riv{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.water{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.ax{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の模式図（水位の上がり方は一定と仮定）</text>
+<text class="b" x="16" y="44" text-anchor="start">撤去にあてられる時間の読み方</text>
+<line class="ln" x1="56" y1="70" x2="56" y2="330"/>
+<line class="ln" x1="56" y1="330" x2="384" y2="330"/>
+<text class="s" x="16" y="70" text-anchor="start">水位</text>
+<text class="s" x="384" y="346" text-anchor="end">時刻</text>
+<line class="ng" x1="56" y1="130" x2="384" y2="130"/>
+<text class="b" x="384" y="122" text-anchor="end">施設が冠水する水位</text>
+<line class="ax" x1="56" y1="250" x2="384" y2="250"/>
+<text class="b" x="384" y="268" text-anchor="end">撤去を始める水位</text>
+<line class="ax" x1="56" y1="290" x2="384" y2="290"/>
+<text class="b" x="384" y="308" text-anchor="end">体制に入る水位</text>
+<path class="dim" d="M72 315 L322 130"/>
+<circle cx="159.8" cy="250" r="4" fill="#2e6da4"/>
+<circle cx="322" cy="130" r="4" fill="#b22234"/>
+<line class="ax" x1="159.8" y1="250" x2="159.8" y2="372"/>
+<line class="ax" x1="322" y1="130" x2="322" y2="372"/>
+<line class="dim" x1="159.8" y1="372" x2="322" y2="372"/>
+<path class="dim" d="M166.8 368 L159.8 372 L166.8 376 M315 368 L322 372 L315 376"/>
+<text class="b" x="240.9" y="392" text-anchor="middle">使える時間</text>
+<rect class="shoulder" x="159.8" y="404" width="62" height="26"/>
+<text class="s" x="190.8" y="422" text-anchor="middle">召集</text>
+<rect class="road" x="221.8" y="404" width="70.19999999999999" height="26"/>
+<text class="s" x="256.9" y="422" text-anchor="middle">撤去と搬出</text>
+<rect class="riv" x="292" y="404" width="30" height="26"/>
+<text class="s" x="307" y="422" text-anchor="middle">余裕</text>
+<text class="s" x="16" y="458" text-anchor="start">使える時間＝（冠水の水位−開始の水位）÷上昇の速さ</text>
+<text class="s" x="16" y="478" text-anchor="start">召集、撤去、搬出の合計が、この時間に収まるかを見る</text>
+</svg>

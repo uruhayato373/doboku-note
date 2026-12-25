@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="計画高水位の間 80 m の横断面に、幅 1.2 m の旧橋脚 3 基（20・40・60 m）と幅 1.8 m の新橋脚 2 基（27・53 m）を示した図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.old{fill:#d7d7d7;stroke:#555;stroke-width:1.5}
+.new{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.ln{stroke:#222;stroke-width:1.5;fill:none}
+.wl{stroke:#2e6da4;stroke-width:1.5;fill:none;stroke-dasharray:6 3}
+.fs{fill:#f8d7da;stroke:none}
+.ok{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の例（架空の川と橋）　橋脚の位置と幅を重ねる</text>
+<text class="b" x="16" y="52" text-anchor="start">旧橋（撤去予定）</text>
+<line class="wl" x1="40" y1="90" x2="360" y2="90"/>
+<text class="s" x="40" y="84" text-anchor="start">HWL</text>
+<path class="ln" d="M16 70 L40 90 L52 150 L348 150 L360 90 L384 70"/>
+<rect class="old" x="117.6" y="70" width="4.8" height="80"/>
+<text class="s" x="120" y="166" text-anchor="middle">20m</text>
+<text class="s" x="120" y="66" text-anchor="middle">幅1.2m</text>
+<rect class="old" x="197.6" y="70" width="4.8" height="80"/>
+<text class="s" x="200" y="166" text-anchor="middle">40m</text>
+<text class="s" x="200" y="66" text-anchor="middle">幅1.2m</text>
+<rect class="old" x="277.6" y="70" width="4.8" height="80"/>
+<text class="s" x="280" y="166" text-anchor="middle">60m</text>
+<text class="s" x="280" y="66" text-anchor="middle">幅1.2m</text>
+<text class="b" x="16" y="212" text-anchor="start">新橋（8m下流）</text>
+<line class="wl" x1="40" y1="250" x2="360" y2="250"/>
+<text class="s" x="40" y="244" text-anchor="start">HWL</text>
+<path class="ln" d="M16 230 L40 250 L52 310 L348 310 L360 250 L384 230"/>
+<rect class="new" x="144.4" y="230" width="7.2" height="80"/>
+<text class="s" x="148" y="326" text-anchor="middle">27m</text>
+<text class="s" x="148" y="226" text-anchor="middle">幅1.8m</text>
+<rect class="new" x="248.4" y="230" width="7.2" height="80"/>
+<text class="s" x="252" y="326" text-anchor="middle">53m</text>
+<text class="s" x="252" y="226" text-anchor="middle">幅1.8m</text>
+<line class="dim" x1="40" y1="368" x2="360" y2="368"/><path d="M46 364 L40 368 L46 372 M354 364 L360 368 L354 372" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="s" x="200" y="388" text-anchor="middle">HWL間の距離 L＝80.0m（左岸からの距離で表示）</text>
+<rect class="g" x="16" y="410" width="368" height="58"/>
+<text class="" x="28" y="432" text-anchor="start">比べる項目</text>
+<text class="" x="28" y="452" text-anchor="start">橋脚の幅の合計 ÷ L、重なる期間、撤去の深さ</text>
+<text class="s" x="16" y="490" text-anchor="start">灰＝旧橋脚　薄青＝新橋脚　青破線＝計画高水位</text>
+</svg>

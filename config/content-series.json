@@ -6471,7 +6471,22 @@
                 "content/site/civil-practice/river-act-framework/article.mdx"
               ],
               "wave": 10,
-              "note": "第4章 A-13 に関連。教材案「管理境界の色分け図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第4章 A-13 に関連。教材案「管理境界の色分け図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/river-road-shared-structure-agreement/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "堤防の天端の市道の管理区分を色分けした断面（道路専用施設・路肩の法面の法長1m・堤体）。自作の例",
+                  "figKey": "civil-practice/river-road-shared-structure-agreement/img/figure-responsibility-zones"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "兼用工作物の協定を探す順番。自作の整理図",
+                  "figKey": "civil-practice/river-road-shared-structure-agreement/img/figure-search-order"
+                }
+              ]
             },
             {
               "id": "P110",
@@ -6481,7 +6496,22 @@
                 "content/site/civil-practice/river-area-permits/article.mdx"
               ],
               "wave": 10,
-              "note": "第4章 A-14 に関連。教材案「一時使用の配置図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第4章 A-14 に関連。教材案「一時使用の配置図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/river-area-one-day-event-triage/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "架空の河川敷の一時使用の配置図。自作の例",
+                  "figKey": "civil-practice/river-area-one-day-event-triage/img/figure-event-layout"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "催しの相談を仕分ける問いの順番。自作の整理図",
+                  "figKey": "civil-practice/river-area-one-day-event-triage/img/figure-triage-questions"
+                }
+              ]
             },
             {
               "id": "P111",
@@ -6491,7 +6521,22 @@
                 "content/site/civil-practice/river-area-permits/article.mdx"
               ],
               "wave": 10,
-              "note": "第4章 A-14 に関連。教材案「搬出経路と所要時間」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第4章 A-14 に関連。教材案「搬出経路と所要時間」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/river-occupancy-flood-removal-plan/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "架空の運動場の搬出経路と班ごとの所要時間。自作の例",
+                  "figKey": "civil-practice/river-occupancy-flood-removal-plan/img/figure-removal-route"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "冠水までの時間に召集・撤去・搬出が収まるかを読む模式図。自作の図",
+                  "figKey": "civil-practice/river-occupancy-flood-removal-plan/img/figure-time-budget"
+                }
+              ]
             },
             {
               "id": "P112",
@@ -6501,7 +6546,22 @@
                 "content/site/civil-practice/river-crossing-structure-review/article.mdx"
               ],
               "wave": 10,
-              "note": "第4章 A-15 に関連。教材案「新旧橋脚の重ね図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第4章 A-15 に関連。教材案「新旧橋脚の重ね図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/bridge-replacement-flow-area-overlay/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "計画高水位間の横断に新旧の橋脚の位置と幅を重ねた図。自作の例",
+                  "figKey": "civil-practice/bridge-replacement-flow-area-overlay/img/figure-old-new-piers"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "旧橋・新橋・併存中の塞がる幅の比較。自作の例",
+                  "figKey": "civil-practice/bridge-replacement-flow-area-overlay/img/figure-blocked-width-stages"
+                }
+              ]
             },
             {
               "id": "P113",
@@ -6511,7 +6571,22 @@
                 "content/site/civil-practice/river-crossing-structure-review/article.mdx"
               ],
               "wave": 10,
-              "note": "第4章 A-15 に関連。教材案「堤体横断図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第4章 A-15 に関連。教材案「堤体横断図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/drainage-sluice-pipe-levee-fit-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "現況と計画の堤防横断に函体を重ねた図。自作の例",
+                  "figKey": "civil-practice/drainage-sluice-pipe-levee-fit-check/img/figure-section-overlay"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "護岸の条文区間と図面の延長の比較、HWL位置の開削幅。自作の例",
+                  "figKey": "civil-practice/drainage-sluice-pipe-levee-fit-check/img/figure-revetment-range"
+                }
+              ]
             },
             {
               "id": "P114",
@@ -6521,7 +6596,22 @@
                 "content/site/civil-practice/river-crossing-structure-review/article.mdx"
               ],
               "wave": 10,
-              "note": "第4章 A-15 に関連。教材案「河道内作業の工程図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第4章 A-15 に関連。教材案「河道内作業の工程図」。調査候補は河川法・河川管理施設等構造令・河川占用の審査資料・法定外公共物の管理条例。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/cofferdam-period-vs-flood-season/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "仮締切の当初工程と出水期を並べた工程図。自作の例",
+                  "figKey": "civil-practice/cofferdam-period-vs-flood-season/img/figure-schedule-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "遅れた撤去と仮締切の天端高の比較。自作の例",
+                  "figKey": "civil-practice/cofferdam-period-vs-flood-season/img/figure-delay-and-height"
+                }
+              ]
             },
             {
               "id": "P115",

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="催しの仕分け図。場所、置く物、独占、期間の順に確かめ、自由使用、届出、許可、他の手続きに分ける。自作の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.road{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.shoulder{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.riv{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.water{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.ax{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の整理図</text>
+<text class="b" x="16" y="44" text-anchor="start">相談を仕分ける問いの順番</text>
+<rect class="road" x="16" y="60" width="368" height="66" rx="6"/>
+<text class="b" x="28" y="84" text-anchor="start">① どこで行うか</text>
+<text class="s" x="28" y="103" text-anchor="start">河川区域の内外、民有地か、公園などの</text>
+<text class="s" x="28" y="118" text-anchor="start">占用者がいる土地か</text>
+<line class="ln" x1="200" y1="126" x2="200" y2="135"/><polygon points="195,134 205,134 200,142" fill="#555"/>
+<rect class="road" x="16" y="142" width="368" height="66" rx="6"/>
+<text class="b" x="28" y="166" text-anchor="start">② 何を置くか</text>
+<text class="s" x="28" y="185" text-anchor="start">置かない／すぐ撤去できる簡易な物か</text>
+<text class="s" x="28" y="200" text-anchor="start">大きな仮設か</text>
+<line class="ln" x1="200" y1="208" x2="200" y2="217"/><polygon points="195,216 205,216 200,224" fill="#555"/>
+<rect class="road" x="16" y="224" width="368" height="66" rx="6"/>
+<text class="b" x="28" y="248" text-anchor="start">③ 場所を独占するか</text>
+<text class="s" x="28" y="267" text-anchor="start">ほかの人が同じ場所を使えなくなるか</text>
+<text class="s" x="28" y="282" text-anchor="start">予約のような扱いを求めていないか</text>
+<line class="ln" x1="200" y1="290" x2="200" y2="299"/><polygon points="195,298 205,298 200,306" fill="#555"/>
+<rect class="road" x="16" y="306" width="368" height="66" rx="6"/>
+<text class="b" x="28" y="330" text-anchor="start">④ いつからいつまで</text>
+<text class="s" x="28" y="349" text-anchor="start">設置と撤去を含む日数、繰り返しの有無</text>
+<text class="s" x="28" y="364" text-anchor="start">出水期や河川工事と重なるか</text>
+<line class="ln" x1="200" y1="372" x2="200" y2="381"/><polygon points="195,380 205,380 200,388" fill="#555"/>
+<rect class="shoulder" x="16" y="388" width="368" height="82" rx="6"/>
+<text class="b" x="28" y="410" text-anchor="start">行き先の候補</text>
+<text class="s" x="28" y="428" text-anchor="start">自由使用／一時使用の届出（事務所の扱い）／</text>
+<text class="s" x="28" y="444" text-anchor="start">占用の許可（一時占用を含む）・工作物の許可</text>
+<text class="s" x="28" y="460" text-anchor="start">＋公園の管理者、警察・消防などの手続き</text>
+</svg>

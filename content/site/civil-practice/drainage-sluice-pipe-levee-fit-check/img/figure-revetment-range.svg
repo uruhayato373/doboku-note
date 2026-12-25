@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="翼壁端の間隔 6 m、条文の護岸区間 26 m、図面の上流 10 m と下流 8 m を並べた図。下流が 2 m 不足し、開削幅は 10 m。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.old{fill:#d7d7d7;stroke:#555;stroke-width:1.5}
+.new{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.ln{stroke:#222;stroke-width:1.5;fill:none}
+.wl{stroke:#2e6da4;stroke-width:1.5;fill:none;stroke-dasharray:6 3}
+.fs{fill:#f8d7da;stroke:none}
+.ok{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の例　堤防の法線方向の護岸の範囲</text>
+<text class="b" x="16" y="52" text-anchor="start">上流（左）から下流（右）</text>
+<text class="" x="16" y="92" text-anchor="start">条文の区間（両端から各10m）</text>
+<rect class="ok" x="57" y="100" width="286" height="26"/>
+<rect class="g" x="167" y="100" width="66" height="26"/>
+<text class="s" x="200" y="118" text-anchor="middle">翼壁6m</text>
+<text class="s" x="200" y="144" text-anchor="middle">6＋10×2＝26m</text>
+<text class="" x="16" y="180" text-anchor="start">図面の護岸</text>
+<rect class="new" x="57" y="188" width="264" height="26"/>
+<rect class="g" x="167" y="188" width="66" height="26"/>
+<text class="s" x="200" y="206" text-anchor="middle">翼壁6m</text>
+<text class="s" x="200" y="232" text-anchor="middle">上流10m、下流8m</text>
+<line class="ng" x1="343" y1="188" x2="343" y2="214"/>
+<line class="ng" x1="321" y1="188" x2="343" y2="188"/>
+<line class="ng" x1="321" y1="214" x2="343" y2="214"/>
+<text class="b" x="343" y="262" text-anchor="end">下流2m不足</text>
+<rect class="g" x="16" y="292" width="368" height="120"/>
+<text class="b" x="28" y="316" text-anchor="start">HWLの高さの開削幅</text>
+<text class="" x="28" y="340" text-anchor="start">底幅4.0＋2×(勾配1.0×深さ3.0)＝10.0m</text>
+<text class="b" x="28" y="370" text-anchor="start">手引き「開削幅＋5m」</text>
+<text class="" x="28" y="394" text-anchor="start">10.0＋5.0＝15.0m（起点と測り方は要確認）</text>
+<text class="s" x="16" y="450" text-anchor="start">緑＝条文の区間　薄青＝図面の護岸</text>
+<text class="s" x="16" y="472" text-anchor="start">赤破線＝図面に足りない部分</text>
+</svg>

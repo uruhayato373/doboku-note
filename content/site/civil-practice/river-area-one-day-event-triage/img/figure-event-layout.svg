@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="架空の河川敷の配置図。公園のテント、前日に組む舞台、販売車、民有地、臨時駐車場を示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.road{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.shoulder{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.riv{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.water{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.ax{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の配置図（架空の河川敷）</text>
+<text class="b" x="16" y="44" text-anchor="start">催しの相談で、図に落とすもの</text>
+<rect class="water" x="16" y="60" width="368" height="32"/>
+<text class="s" x="200" y="81" text-anchor="middle">流水（低水路）</text>
+<rect class="g" x="16" y="92" width="368" height="230"/>
+<text class="s" x="24" y="110" text-anchor="start">高水敷</text>
+<rect class="riv" x="32" y="126" width="150" height="100"/>
+<text class="b" x="107" y="146" text-anchor="middle">市の河川公園</text>
+<rect class="road" x="48" y="160" width="52" height="36"/>
+<text class="b" x="74" y="183" text-anchor="middle">A</text>
+<rect class="road" x="112" y="160" width="52" height="36"/>
+<text class="b" x="138" y="183" text-anchor="middle">B</text>
+<text class="s" x="107" y="214" text-anchor="middle">テント2張</text>
+<rect class="shoulder" x="210" y="126" width="96" height="70"/>
+<text class="b" x="258" y="150" text-anchor="middle">C</text>
+<text class="s" x="258" y="167" text-anchor="middle">大型の舞台</text>
+<text class="s" x="258" y="183" text-anchor="middle">（前日に組む）</text>
+<rect class="shoulder" x="322" y="126" width="50" height="70"/>
+<text class="b" x="347" y="157" text-anchor="middle">D</text>
+<text class="s" x="347" y="174" text-anchor="middle">販売車</text>
+<rect class="g" x="32" y="246" width="150" height="56"/>
+<text class="b" x="107" y="268" text-anchor="middle">E 民有地</text>
+<text class="s" x="107" y="286" text-anchor="middle">（河川区域の中）</text>
+<rect class="g" x="210" y="226" width="162" height="76"/>
+<text class="b" x="291" y="252" text-anchor="middle">F 臨時駐車場</text>
+<text class="s" x="291" y="270" text-anchor="middle">車両の乗り入れ</text>
+<text class="s" x="291" y="286" text-anchor="middle">を希望</text>
+<rect class="road" x="16" y="322" width="368" height="26"/>
+<text class="s" x="200" y="340" text-anchor="middle">堤防の天端の道路</text>
+<text class="b" x="16" y="378" text-anchor="start">配置図に書き込む項目</text>
+<text class="s" x="16" y="400" text-anchor="start">A・B：張る時刻と片づける時刻</text>
+<text class="s" x="16" y="420" text-anchor="start">C：大きさ、固定の方法、撤去にかかる時間</text>
+<text class="s" x="16" y="440" text-anchor="start">D：営業の有無と、車両の出入りの経路</text>
+<text class="s" x="16" y="460" text-anchor="start">E：土地の権原を持つ者</text>
+<text class="s" x="16" y="480" text-anchor="start">F：乗り入れ禁止区域の指定の有無</text>
+</svg>

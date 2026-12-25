@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="兼用工作物の協定を探す順番。道路台帳、公示、協定書と別図、現地の順に当たり、なければ照会する。自作の図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.road{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.shoulder{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.riv{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.water{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.ax{stroke:#8a8a8a;stroke-width:1;stroke-dasharray:4 3;fill:none}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の整理図</text>
+<text class="b" x="16" y="44" text-anchor="start">協定を探すときに当たる順</text>
+<rect class="road" x="32" y="64" width="336" height="62" rx="6"/>
+<text class="b" x="200" y="86" text-anchor="middle">① 道路台帳を見る</text>
+<text class="s" x="200" y="104" text-anchor="middle">道路と効用を兼ねる主要な他の工作物の欄と図面</text>
+<line class="ln" x1="200" y1="126" x2="200" y2="141"/><polygon points="195,140 205,140 200,148" fill="#555"/>
+<rect class="road" x="32" y="148" width="336" height="62" rx="6"/>
+<text class="b" x="200" y="170" text-anchor="middle">② 協定の公示を探す</text>
+<text class="s" x="200" y="188" text-anchor="middle">道路管理者は成立した協議の内容を公示する</text>
+<line class="ln" x1="200" y1="210" x2="200" y2="225"/><polygon points="195,224 205,224 200,232" fill="#555"/>
+<rect class="riv" x="32" y="232" width="336" height="62" rx="6"/>
+<text class="b" x="200" y="254" text-anchor="middle">③ 協定書と別図を読む</text>
+<text class="s" x="200" y="272" text-anchor="middle">対象の区間、道路専用施設の範囲、費用</text>
+<line class="ln" x1="200" y1="294" x2="200" y2="309"/><polygon points="195,308 205,308 200,316" fill="#555"/>
+<rect class="riv" x="32" y="316" width="336" height="78" rx="6"/>
+<text class="b" x="200" y="338" text-anchor="middle">④ 現地の位置を別図に重ねる</text>
+<text class="s" x="200" y="356" text-anchor="middle">区間の外、別図にない部分は</text>
+<text class="s" x="200" y="372" text-anchor="middle">両方の管理者に確かめる</text>
+<rect class="shoulder" x="32" y="414" width="336" height="62" rx="6"/>
+<text class="b" x="200" y="436" text-anchor="middle">①②で見つからないとき</text>
+<text class="s" x="200" y="454" text-anchor="middle">協定がないと決めず、占用や許可の記録と</text>
+<text class="s" x="200" y="469" text-anchor="middle">両管理者への照会で、扱いを確かめる</text>
+</svg>
