@@ -229,6 +229,7 @@ https://note.com/dobokunote/n/n9231484f250e
 
 ---
 
+<!-- cta:tankan-mokuji -->
 答案の立場は、すべて自治体などの発注者です。施工会社やコンサルタントの立場で読みたい方は、立場別の模範論文から選べます。
 
 https://note.com/dobokunote/n/n3ed4c77ceed6
