@@ -45,7 +45,7 @@ https://note.com/dobokunote/m/m8554e87ca6ec
 2. その工事ページで、品質・安全・工程の完成答案（現行R6形式・各250字以内）を読む。
 3. 各答案末尾の「置換ガイド」に沿って、自分の現場の数値・条件へ置き換える。
 
-> **必出は品質・安全・工程。** 施工計画・環境は「保険」です。2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜7年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、各工事ページに万一に備えた「保険」として同じ工事で用意しています。まず主となる3管理を固めてください。
+> **必出は品質・安全・工程。** 施工計画・環境は「保険」です。2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜8年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、各工事ページに万一に備えた「保険」として同じ工事で用意しています。まず主となる3管理を固めてください。
 
 ## 全体をまとめて手に入れる
 
@@ -233,7 +233,7 @@ https://note.com/dobokunote/m/mbb2f9f5640a8
 
 https://note.com/dobokunote/m/m8554e87ca6ec
 
-工事を選ぶ前に記述の型を押さえたい方は、[2級 施工経験記述 出題傾向と書き方](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-index&utm_content=experience-writing-guide)を無料で公開しています。
+工事を選ぶ前に記述の型を押さえたい方は、[2級 施工経験記述 出題傾向と書き方](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-index&utm_content=experience-writing-guide&utm_term=ned33a34bc42f)を無料で公開しています。
 
 ---
 

@@ -47,6 +47,8 @@ cover:
 
 https://note.com/dobokunote/m/m8290970a7f05
 
+**重複購入にご注意ください**　この記事の品質管理と安全管理の答案は、収録記事「山岳トンネル（NATM・発破掘削）5管理」とほぼ同じ内容です。その記事かパックをお持ちなら、この記事を単品で買う必要はありません。
+
 施工経験記述は「自分が経験した工事」を書く問題であり、経験していない工事を書いたことが判明すると失格となります。本記事の答案はそのまま書き写すためのものではなく、**自分の現場に合わせて改変する前提のテンプレート**（雛形）です。
 
 数値の 【〇〇】 は自分の現場の値に必ず差し替えてください。
@@ -250,8 +252,8 @@ NATM山岳トンネルの坑内安全管理を題材にした答案。有害ガ�
 
 **関連リンク**
 
-- [施工経験記述 出題傾向と対策（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-pack-tunnel&utm_content=guide)
-- [施工経験記述 改善例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-pack-tunnel&utm_content=examples)
+- [施工経験記述 出題傾向と対策（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-pack-tunnel&utm_content=guide&utm_term=n37ec4034b2d8)
+- [施工経験記述 改善例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-1/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil1-keiken-pack-tunnel&utm_content=examples&utm_term=n37ec4034b2d8)
 
 ---
 

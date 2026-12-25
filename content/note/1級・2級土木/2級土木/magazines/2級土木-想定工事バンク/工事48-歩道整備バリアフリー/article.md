@@ -43,7 +43,7 @@ cover:
 - 自分の現場への置換ガイドと、管理ごとの減点NG→合格の直し方
 - 2テーマ必答（R06+）に備えた管理の組合せ早見表
 
-> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜7年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
+> **必出は品質・安全・工程の3管理／施工計画・環境は「保険」** 2級 第2次検定の問題1（経験記述）で問われるのは、品質・安全・工程の3管理です（令和3〜8年度の実出題）。施工計画・環境対策はこれまで経験記述では出題されていませんが、令和6年度からの2テーマ必答化など出題範囲が広がる傾向を踏まえ、**万一に備えた「保険」として同じ工事で用意**しています。まず主となる3管理を固め、余力で施工計画・環境に目を通す使い方を推奨します。
 
 ---
 
@@ -99,7 +99,7 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **(2) (1)の技術的課題を解決するために検討した項目とその対応処置**
 
-ⅰ）縁石の沈下箇所では既設縁石を一旦撤去して路盤を再整形し、水平器と測量レベルで高さを確認しながら縁石を据え直し、横断勾配が 2% 以下になるよう舗装打設厚を調整した。ⅱ）舗装の平坦性を確保するため、透水性舗装の打設ごとに直尺で不陸を測定し、【〇〇】mm を超える箇所は直ちに補修してから次の施工区画に進んだ。ⅲ）視覚障害者誘導用ブロックの位置精度を保つため、敷設前に基準線をトランシットで設定し、ブロック中心のズレが 【〇〇】mm 以内になるよう管理した。これにより全延長で移動等円滑化基準に適合した品質を確保した。
+ⅰ）縁石の沈下箇所では縁石を撤去して路盤を再整形し、水平器と測量レベルで高さを確認しながら縁石を据え直し、横断勾配が 2% 以下になるよう舗装打設厚を調整した。ⅱ）舗装の平坦性を確保するため、透水性舗装の打設ごとに直尺で不陸を測定し、【〇〇】mm を超える箇所は直ちに補修してから次の施工区画に進んだ。ⅲ）視覚障害者誘導用ブロックの位置精度を保つため、敷設前に基準線をトランシットで設定し、ブロック中心のズレが 【〇〇】mm 以内になるよう管理した。これにより全延長で移動等円滑化基準に適合した品質を確保した。
 
 ### 旧形式（令和5年度以前：3項目）への組み替え
 
@@ -299,8 +299,8 @@ https://note.com/dobokunote/n/n4fde0f62dc20
 
 **関連リンク**
 
-- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji48&utm_content=guide)
-- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji48&utm_content=examples)
+- [出題傾向と書き方（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-guide?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji48&utm_content=guide&utm_term=n0dfcc6d47748)
+- [工種別 記入例（無料・doboku-note）](https://doboku-note.com/exam/civil-construction-2/secondary/experience-writing-examples?utm_source=note&utm_medium=referral&utm_campaign=civil2-koji-bank-koji48&utm_content=examples&utm_term=n0dfcc6d47748)
 
 ---
 
