@@ -383,7 +383,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tenken-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-fugokaku-tenken/youtube.json#shorts/point-tenken-2",
       "relatedTo": "pe-comprehensive-management/cm-fugokaku-tenken/youtube.longform",
       "idException": "imported-before-cutover",
@@ -436,19 +436,19 @@
       "platform": {
         "id": "CnBFpn7o-R8",
         "url": "https://www.youtube.com/watch?v=CnBFpn7o-R8",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-comprehensive-management/cm-fugokaku-tenken/youtube.json#shorts/point-tenken-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-25T03:23:25.012Z"
         },
         "relatedVideoId": "JDMeEBkcX5U",
-        "desiredRelatedVideoId": "JDMeEBkcX5U"
+        "desiredRelatedVideoId": "JDMeEBkcX5U",
+        "publishedAt": "2026-12-24T08:30:28.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-11-22T12:59:57.380Z"
-      },
-      "reason": "公開日時を付け直した（元 2026-12-20T08:30:00Z・関連動画を設定できないまま過ぎた）"
+      }
     },
     {
       "id": "pe-comprehensive-management/cm-mondaibun-yomikata/youtube.longform",

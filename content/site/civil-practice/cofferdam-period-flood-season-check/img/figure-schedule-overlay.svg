@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="仮締切の設置から撤去までの工程の帯に、非出水期と出水期の帯を重ねた自作の模式図。撤去と堤防復旧の完了日が出水期の初日より前かを見る">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.old{fill:#f8d7da;stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 2}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.water{stroke:#2e6da4;stroke-width:1.5;fill:none;stroke-dasharray:2 3}
+.bed{stroke:#3a7d44;stroke-width:1.5;fill:none}
+.env{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.a{stroke:#222;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の模式図　工程の帯に出水期を重ねる</text>
+<rect x="304" y="40" width="80" height="276" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text class="b" x="344" y="58" text-anchor="middle">出水期</text>
+<text class="b" x="160" y="58" text-anchor="middle">非出水期</text>
+<rect class="j" x="24" y="86" width="40" height="14" rx="3"/>
+<text class="s" x="24" y="82" text-anchor="start">仮締切の設置</text>
+<rect class="j" x="66" y="126" width="42" height="14" rx="3"/>
+<text class="s" x="66" y="122" text-anchor="start">開削・旧函撤去</text>
+<rect class="j" x="100" y="166" width="66" height="14" rx="3"/>
+<text class="s" x="100" y="162" text-anchor="start">函体の構築</text>
+<rect class="j" x="160" y="206" width="46" height="14" rx="3"/>
+<text class="s" x="160" y="202" text-anchor="start">護岸など</text>
+<rect class="w" x="190" y="246" width="58" height="14" rx="3"/>
+<text class="s" x="248" y="242" text-anchor="end">堤防の復旧</text>
+<rect class="j" x="246" y="286" width="40" height="14" rx="3"/>
+<text class="s" x="286" y="282" text-anchor="end">仮締切の撤去</text>
+<line class="d" x1="286" y1="330" x2="286" y2="70"/>
+<line class="a" x1="304" y1="330" x2="304" y2="316"/>
+<line class="a" x1="286" y1="324" x2="304" y2="324"/>
+<text class="b" x="280" y="328" text-anchor="end">余裕</text>
+<rect class="j" x="24" y="336" width="14" height="10" rx="2"/>
+<text class="s" x="44" y="346" text-anchor="start">緑: 作業</text>
+<rect class="w" x="96" y="336" width="14" height="10" rx="2"/>
+<text class="s" x="116" y="346" text-anchor="start">黄: 堤防の復旧</text>
+<rect class="r" x="230" y="336" width="14" height="10" rx="2"/>
+<text class="s" x="250" y="346" text-anchor="start">赤: 出水期</text>
+<rect class="k" x="24" y="356" width="352" height="56" rx="5"/>
+<text x="32" y="378" text-anchor="start">仮締切が川にある期間</text>
+<text class="s" x="32" y="400" text-anchor="start">設置の開始から撤去の完了まで</text>
+<rect class="g" x="24" y="422" width="352" height="56" rx="5"/>
+<text x="32" y="444" text-anchor="start">完了日は堤防が元の機能を取り戻す日</text>
+<text class="s" x="32" y="466" text-anchor="start">出水期の初日より前かを2通りで数える</text>
+</svg>

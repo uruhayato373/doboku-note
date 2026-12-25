@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="北と南の市道を結ぶ旧道24mと新道38m、途中の電柱と斜路を示す模式の平面図。寸法は架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.u{stroke:#2e6da4;stroke-width:4;fill:none}
+.ud{stroke:#2e6da4;stroke-width:3;fill:none;stroke-dasharray:7 5}
+.o{stroke:#555;stroke-width:8;fill:none}
+.n{stroke:#3a7d44;stroke-width:8;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">架空の例の模式図（縮尺は合っていない）</text>
+<rect class="g" x="24" y="34" width="352" height="30" rx="5"/>
+<text class="b" x="200" y="54" text-anchor="middle">北の市道</text>
+<rect class="g" x="24" y="366" width="352" height="30" rx="5"/>
+<text class="b" x="200" y="386" text-anchor="middle">南の市道</text>
+<line class="o" x1="120" y1="64" x2="120" y2="366"/>
+<path class="n" d="M150 64 L150 80 L300 80 L300 366"/>
+<text class="b" x="108" y="205" text-anchor="end">旧道</text>
+<text class="s" x="108" y="224" text-anchor="end">幅1.2m</text>
+<text class="s" x="108" y="240" text-anchor="end">延長24m</text>
+<text class="s" x="108" y="256" text-anchor="end">高低差1.2m</text>
+<circle cx="300" cy="290" r="8" fill="#b22234"/>
+<text class="s" x="288" y="294" text-anchor="end">電柱</text>
+<text class="s" x="288" y="310" text-anchor="end">0.35m張り出し</text>
+<line class="a" x1="318" y1="250" x2="318" y2="340"/>
+<line class="a" x1="311" y1="250" x2="325" y2="250"/>
+<line class="a" x1="311" y1="340" x2="325" y2="340"/>
+<text class="b" x="288" y="262" text-anchor="end">斜路8m</text>
+<text class="b" x="288" y="104" text-anchor="end">新道</text>
+<text class="s" x="288" y="122" text-anchor="end">幅1.5m</text>
+<text class="s" x="288" y="138" text-anchor="end">延長38m</text>
+<text class="s" x="288" y="154" text-anchor="end">平坦30m＋斜路8m</text>
+<line class="o" x1="24" y1="420" x2="54" y2="420"/>
+<text class="s" x="62" y="424" text-anchor="start">旧い里道（一定の勾配）</text>
+<line class="n" x1="24" y1="444" x2="54" y2="444"/>
+<text class="s" x="62" y="448" text-anchor="start">申請者の新しい道</text>
+<circle cx="39" cy="466" r="7" fill="#b22234"/>
+<text class="s" x="62" y="470" text-anchor="start">通れる幅を狭める電柱</text>
+<text class="s" x="24" y="492" text-anchor="start">高低差は新道も1.2m（斜路の区間で処理）</text>
+</svg>

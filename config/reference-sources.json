@@ -12444,8 +12444,8 @@
       }
     },
     {
-      "id": "mlit-levee-road-shared-structure-agreement-1972",
-      "title": "堤防と道路との兼用工作物管理協定（準則）について（昭和47年6月19日 河政発第57号・道政発第49号・建設省河川局長・道路局長通達）",
+      "id": "mlit-levee-road-dual-use-agreement-model-1972",
+      "title": "堤防と道路との兼用工作物管理協定（準則）について（昭和47年6月19日・建設省）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
@@ -12453,26 +12453,17 @@
       }
     },
     {
-      "id": "agano-shared-structure-agreement-notice-2026",
-      "title": "兼用工作物管理協定（令和8年1月27日 阿賀野市告示第10号）",
-      "class": "government-publication",
-      "origin": {
-        "kind": "external",
-        "url": "https://www.city.agano.niigata.jp/material/files/group/3/kokuji6-10.pdf"
-      }
-    },
-    {
-      "id": "mlit-river-erosion-control-maintenance-standard-2021",
-      "title": "河川砂防技術基準 維持管理編（河川編）（令和3年10月版・国土交通省）",
+      "id": "mlit-levee-road-dual-use-agreement-notice-1974",
+      "title": "指定区間内の国道と堤防との兼用工作物管理協定の公示の取扱い（昭和49年3月4日 建設省道政発第17号）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/ijikanri/kasen/pdf/ijikanri_honbun.pdf"
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/076/79000313/79000313.html"
       }
     },
     {
       "id": "mlit-river-land-occupancy-rule-2016",
-      "title": "河川敷地占用許可準則（最終改正 平成28年5月30日・国土交通省）",
+      "title": "河川敷地占用許可準則（平成28年5月30日改正・国土交通省）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
@@ -12480,44 +12471,80 @@
       }
     },
     {
-      "id": "yodogawa-river-temporary-use",
+      "id": "mlit-river-land-occupancy-bureau-notice-1999",
+      "title": "河川敷地の占用許可について（平成11年8月5日 河川局長通達）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/hourei_tsutatsu/riyou/kasen_riyou/kyoka/h110805_kyokutyou.pdf"
+      }
+    },
+    {
+      "id": "yodogawa-river-temporary-use-guide",
       "title": "河川敷地におけるイベントなどの一時使用について（国土交通省 淀川河川事務所）",
-      "class": "government-publication",
+      "class": "external-primary",
       "origin": {
         "kind": "external",
         "url": "https://www.kkr.mlit.go.jp/yodogawa/use/process/bd083b0000002lox.html"
       }
     },
     {
-      "id": "numazu-river-temporary-use",
-      "title": "河川の一時使用について（国土交通省 沼津河川国道事務所）",
-      "class": "government-publication",
-      "origin": {
-        "kind": "external",
-        "url": "https://www.cbr.mlit.go.jp/numazu/jimusyo/riyouriver/river_law_06.html"
-      }
-    },
-    {
-      "id": "keihin-river-temporary-use",
+      "id": "keihin-river-temporary-use-guide",
       "title": "河川の一時使用について（国土交通省 京浜河川事務所）",
-      "class": "government-publication",
+      "class": "external-primary",
       "origin": {
         "kind": "external",
         "url": "https://www.ktr.mlit.go.jp/keihin/keihin00450.html"
       }
     },
     {
-      "id": "tonejo-flood-structure-removal-plan",
-      "title": "洪水時における工作物の撤去計画書 記載例（国土交通省 利根川上流河川事務所）",
-      "class": "government-publication",
+      "id": "kofu-river-temporary-use-guide",
+      "title": "河川の一時使用について（国土交通省 甲府河川国道事務所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/koufu/koufu00715.html"
+      }
+    },
+    {
+      "id": "kanto-river-use-procedure-leaflet",
+      "title": "河川を利用するには手続きが必要となる場合があります（国土交通省 関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000866490.pdf"
+      }
+    },
+    {
+      "id": "kanto-river-flood-removal-plan-example",
+      "title": "洪水時における工作物の撤去計画書（記載例・国土交通省 関東地方整備局）",
+      "class": "external-primary",
       "origin": {
         "kind": "external",
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000963436.pdf"
       }
     },
     {
+      "id": "tonegawa-karyu-river-occupancy-documents",
+      "title": "許可申請書類（河川の占用・国土交通省 利根川下流河川事務所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/tonege/tonege00078.html"
+      }
+    },
+    {
+      "id": "mlit-cofferdam-levee-standard-kinki",
+      "title": "仮締切堤設置基準（案）（国土交通省・近畿地方整備局掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.kkr.mlit.go.jp/plan/jigyousya/technical_information/gijutsukanri/hikkei_kouji/qgl8vl00000050p0-att/23-1.pdf"
+      }
+    },
+    {
       "id": "mlit-river-facility-operation-rule-standard-2019",
-      "title": "河川管理施設の操作規則の作成基準の改正について（令和元年6月20日 国水環第4号・国土交通省河川環境課長通達）",
+      "title": "河川管理施設の操作規則の作成基準（令和元年6月改正・国土交通省）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
@@ -12525,34 +12552,25 @@
       }
     },
     {
-      "id": "mlit-levee-channel-inspection-reference-2019",
-      "title": "堤防等河川管理施設及び河道の点検・評価要領 参考資料（平成31年4月・国土交通省河川環境課）",
+      "id": "mlit-river-sabo-standard-maintenance-river",
+      "title": "河川砂防技術基準 維持管理編（河川編）（国土交通省）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "https://www.mlit.go.jp/river/shishin_guideline/kasen/pdf/08_teiboukadou_tenkenkekka_sankou.pdf"
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/ijikanri/kasen/pdf/ijikanri_honbun.pdf"
       }
     },
     {
-      "id": "mlit-cadastral-survey-kouzu-explanation-2006",
-      "title": "公図を正確な地図にするための地籍調査について（参考資料2・国土交通省・平成18年7月）",
+      "id": "gsi-elevation-revision-2024",
+      "title": "全国の標高成果の改定（国土地理院）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "https://www.mlit.go.jp/kisha/kisha06/03/030719/03.pdf"
+        "url": "https://www.gsi.go.jp/sokuchikijun/hyoko2024rev.html"
       }
     },
     {
-      "id": "habikino-public-land-boundary-procedure",
-      "title": "公共用地境界確定申請の手続きについて（羽曳野市）",
-      "class": "external-primary",
-      "origin": {
-        "kind": "external",
-        "url": "https://www.city.habikino.lg.jp/material/files/group/21/85527165.pdf"
-      }
-    },
-    {
-      "id": "gsi-old-maps-service",
+      "id": "gsi-old-map-inspection",
       "title": "旧版地図等の閲覧及び交付・提供（国土地理院）",
       "class": "external-primary",
       "origin": {
@@ -12561,48 +12579,57 @@
       }
     },
     {
-      "id": "kawamata-public-property-abolition-rule",
-      "title": "川俣町公共用財産の用途廃止取扱要領（平成13年訓令第76号）",
+      "id": "gsi-map-photo-service",
+      "title": "地図・空中写真閲覧サービス（国土地理院）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "https://www1.g-reiki.net/kawamata/reiki_honbun/c519RG00000581.html"
+        "url": "https://service.gsi.go.jp/map-photos/"
       }
     },
     {
-      "id": "kanzaki-statutory-external-property-rule",
-      "title": "神埼市法定外公共物事務取扱要綱（平成18年要綱第55号）",
+      "id": "ota-gunma-statutory-external-property",
+      "title": "法定外公共物の工事・占用に関する公表資料（群馬県太田市）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "https://www.city.kanzaki.saga.jp/reiki_int/reiki_honbun/r305RG00000347.html"
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/12559.pdf"
       }
     },
     {
-      "id": "takahama-statutory-external-property-abolition-rule",
-      "title": "高浜町法定外公共物用途廃止等に関する規則（平成19年規則第11号）",
+      "id": "matsue-statutory-external-property-relocation",
+      "title": "法定外公共物の付替承認申請について（松江市）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "http://www.town.takahama.fukui.jp/reiki/reiki_honbun/i235RG00000404.html"
+        "url": "https://www.city.matsue.lg.jp/material/files/group/98/2-1_tukekaesyounin-shinnsei.pdf"
       }
     },
     {
-      "id": "inagawa-statutory-external-property-relocation",
-      "title": "法定外公共物の付替申請について（猪名川町）",
+      "id": "matsue-statutory-external-property-abolition",
+      "title": "法定外公共物の用途廃止兼譲渡申請について（松江市）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
-        "url": "https://www.town.inagawa.lg.jp/soshiki/1022/gyomu/3_1/995.html"
+        "url": "https://www.city.matsue.lg.jp/material/files/group/98/48553227.pdf"
       }
     },
     {
-      "id": "chikuma-public-property-abolition-guide",
+      "id": "chikuma-abolition-guide",
       "title": "用途廃止の手引き（千曲市）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
         "url": "https://www.city.chikuma.lg.jp/material/files/group/27/youtohaisi_manual.pdf"
+      }
+    },
+    {
+      "id": "kawasaki-road-property-disposal-guideline",
+      "title": "道路等の管理及び処分に関する事務処理要領（川崎市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/templates/outline/cmsfiles/contents/0000008/8282/youryou.pdf"
       }
     },
     {
