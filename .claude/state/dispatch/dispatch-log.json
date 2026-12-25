@@ -23471,6 +23471,26 @@
       "note": "2026-12-25 表紙の再出版は承認済み。KDPのログインが切れているため、ログイン後に実施",
       "verification": null,
       "commit": "b094c3220766"
+    },
+    {
+      "id": "DN-1544",
+      "at": "2026-12-25",
+      "task": "content/site の追跡総量が上限まで残り 0.1 MiB で、数本の記事を足すと CI が落ちる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-25",
+      "executor": "Claude Code",
+      "session": "a6ed4a73",
+      "outcome": "done",
+      "note": "",
+      "verification": "npm run check-git-binary-policy",
+      "commit": "d5d4af5e6dfc",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-git-binary-policy"
+      },
+      "plan": null
     }
   ]
 }
