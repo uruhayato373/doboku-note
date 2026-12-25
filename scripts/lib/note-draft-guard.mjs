@@ -20,7 +20,7 @@ export function strayDraftVerdict(note) {
   return { ok: true, reason: null };
 }
 
-export async function requireNoStrayDraft(ctx, noteId, { read = readNoteAsAuthor } = {}) {
+export async function requireNoStrayDraft(ctx, noteId, { read = readNoteAsAuthor, hint = null } = {}) {
   const v = strayDraftVerdict(await read(ctx, noteId));
-  if (!v.ok) throw new Error(`stray-draft ${noteId}: ${v.reason}`);
+  if (!v.ok) throw new Error(`stray-draft ${noteId}: ${v.reason}${hint ? `（${hint}）` : ''}`);
 }

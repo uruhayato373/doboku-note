@@ -80,20 +80,35 @@ JIS判断も同じです。規格番号や限界値を断片的に覚えるだ�
 5. 1m³の容積収支では、水・結合材・骨材・空気の合計を確認する
 6. JIS判断では、注文、製造、試験、検査、記録のどの段階かを先に決める
 
-無料で基礎を整理する場合は、[配合設計テキスト](https://doboku-note.com/exam/concrete-engineer/textbook/mix-design?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=textbook-mix)と[製造・品質管理テキスト](https://doboku-note.com/exam/concrete-engineer/textbook/production-qc?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=textbook-qc)を先に確認してください。
+無料で基礎を整理する場合は、[配合設計テキスト](https://doboku-note.com/exam/concrete-engineer/textbook/mix-design?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=textbook-mix&utm_term=n63568f1ae404)と[製造・品質管理テキスト](https://doboku-note.com/exam/concrete-engineer/textbook/production-qc?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=textbook-qc&utm_term=n63568f1ae404)を先に確認してください。
 
 ここから先は、問題を解いてから解説を開く使い方を想定しています。1周目は正答率、2周目は途中式、3周目は誤答肢の修正説明まで行うと、知識を選択肢判断へ変換できます。
+
+## 無料の見本｜質量を絶対容積に直す
+
+有料部分の12問とは別に作った見本です。
+
+単位セメント量が315kg/m³、セメントの密度が3.15g/cm³のとき、コンクリート1m³に占めるセメントの絶対容積はどれか。
+
+1. 10L
+2. 100L
+3. 315L
+4. 992L
+
+**正答：2**。密度3.15g/cm³は3.15kg/Lと同じ値なので、315÷3.15＝100Lです。1は桁を1つ誤った値、3は質量をそのまま容積とした値、4は割るところを掛けた値です。
+
+**誤答原因：** 「質量÷密度＝容積」の向きを確かめずに計算すること。
 
 ---
 
 <!-- cta:concrete-mokuji -->
 コンクリート技士・主任技士・診断士の無料記事と教材は「コンクリート資格もくじ」から一覧できます。
 
-上位資格の分析力・発注者として書類を評価してきた目・合格者の当事者性で、あなたの答案を合格ラインへ引き上げます。
-
 https://note.com/dobokunote/n/nd59f471c9214
 
 ---
+
+この教材は「コンクリート技士 択一｜直前パック」にも入っています。そのパックをお持ちの方は、買い足さなくて大丈夫です。
 
 ## 実戦問題1｜水結合材比と混合材の質量
 
@@ -351,7 +366,7 @@ AEコンクリートをポンプ圧送したところ、筒先で空気量が荷
 
 3周目は、誤りの選択肢を一文だけ直して正しい記述へ変えます。「水を増やす」を「水を減らす」へ変えるだけでなく、なぜその方向になるかまで声に出すと、似た新問にも対応できます。
 
-無料の[コンクリート技士 オリジナル演習48問](https://doboku-note.com/exam/concrete-engineer?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=free-practice)と組み合わせ、材料→性質→配合→[品質管理](https://doboku-note.com/exam/pe-comprehensive-management/keywords/quality-control?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=kw-quality-control)→施工→環境の順で弱点分野へ戻ってください。
+無料の[コンクリート技士 オリジナル演習48問](https://doboku-note.com/exam/concrete-engineer?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=free-practice&utm_term=n63568f1ae404)と組み合わせ、材料→性質→配合→[品質管理](https://doboku-note.com/exam/pe-comprehensive-management/keywords/quality-control?utm_source=note&utm_medium=referral&utm_campaign=ce-mix-jis-practice&utm_content=kw-quality-control&utm_term=n63568f1ae404)→施工→環境の順で弱点分野へ戻ってください。
 
 ## 免責と参照先
 
