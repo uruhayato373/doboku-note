@@ -1,7 +1,7 @@
 // ci-stats の数え方。CI の構成を変えた前後を比べる物差しなので、赤の時間と取消の扱いを固定する。
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { failedCheckIds, gateTimeline, median, summarizeRuns } from '../scripts/lib/ci-stats.mjs';
+import { failedCheckIds, failedSteps, gateTimeline, median, outcomeTotals, summarizeRuns } from '../scripts/lib/ci-stats.mjs';
 
 const GATE = 'Pre-merge check (quality audit + build)';
 const run = (id, conclusion, start, end, extra = {}) => ({
@@ -52,4 +52,22 @@ test('落ちた検査の id は色コードを落としてから読む（色つ�
   const log = 'audit\tQuality audit\t2026-11-11T05:41:53Z \x1b[31m[quality-audit] CI 失敗: unit-tests, media-references\x1b[0m\n';
   assert.deepEqual(failedCheckIds(log), ['unit-tests', 'media-references']);
   assert.deepEqual(failedCheckIds('Process completed with exit code 1.'), []);
+});
+
+test('取消・見送りは失敗率に入れず、やり直して通った実行を失敗と別に数える', () => {
+  const o = outcomeTotals([
+    run(1, 'success', '01:00', '01:07'), run(2, 'success', '01:00', '01:07', { attempt: 2 }),
+    run(3, 'failure', '01:00', '01:07'), run(4, 'timed_out', '01:00', '01:07'),
+    run(5, 'cancelled', '01:00', '01:07'), run(6, 'skipped', '01:00', '01:01'), run(7, '', '01:00', '01:01', { status: 'in_progress' }),
+  ]);
+  assert.deepEqual(o, { success: 2, failure: 2, cancelled: 1, skipped: 1, running: 1, other: 0, retried: 1, passedOnRetry: 1, failureRate: 0.5 });
+  assert.equal(outcomeTotals([run(1, 'cancelled', '01:00', '01:07')]).failureRate, null, '結論が 0 件なら率を作らない');
+});
+
+test('検査の前の準備で落ちた実行は、job と手順の名前で原因を出す', () => {
+  assert.deepEqual(failedSteps([
+    { name: 'audit', conclusion: 'failure', steps: [{ name: 'Checkout', conclusion: 'success' }, { name: 'Hydrate Kindle dist', conclusion: 'failure' }] },
+    { name: 'build', conclusion: 'cancelled', steps: [{ name: 'Build', conclusion: 'cancelled' }] },
+  ]), ['audit: Hydrate Kindle dist']);
+  assert.deepEqual(failedSteps(undefined), []);
 });
