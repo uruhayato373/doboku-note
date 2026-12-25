@@ -22200,6 +22200,64 @@
       "note": "PR 2090（公表PDFの原本との照合の修正）を 2026-12-25 に本番へ反映した（本番 3180fa8f7）。直した公開記事の新しい文が本番に出ていること、A-93〜A-100 が 404 であることを確認。wave1〜6 にも同じ修正を取り込み済み",
       "verification": null,
       "commit": "b90d4118dea2"
+    },
+    {
+      "id": "DN-1350",
+      "at": "2026-12-25",
+      "task": "総監の令和9年度の note の棚の枠を決め、記事の順を /pe-note-plan で決めて出す",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-01",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 無料の予想記事（n8e92e4673a99）をR9の6テーマへ更新する案を非公開フォルダに用意した（本文・図3枚・表紙・タグ30個）。公開中の版は単品とセットの古い価格と、はみ出した図を載せたまま。note への反映は運営者の承認待ち",
+      "verification": null,
+      "commit": "36819295971d"
+    },
+    {
+      "id": "DN-1539",
+      "at": "2026-12-25",
+      "task": "実務の新しい17章・手引き・既存21本の追記を、1/4 の再判定の後に波ごとに公開する",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-24",
+      "executor": "Claude",
+      "session": "077faf56efb8f4fcb416c7ce",
+      "outcome": "observed",
+      "note": "2026-12-25: 1/12 施行の下水道法・道路法の改正に合わせた原稿を feature/law-2027-01-12 に用意した（記事13本と図2枚。対象の10本に、項番号が動く道路交通法のページと技術士一次の過去問2本を足した）。施行日の条文の写しで照合して違反0件、全テスト失敗0件。いまの条文では新しい条へのリンク23か所が不合格になるので、1/12 より前には入らない。1/12 の手順は公開チェック表の『法改正の原稿』の節。note の記事9本は DN-1541",
+      "verification": null,
+      "commit": "b6e59845b87a"
+    },
+    {
+      "id": "DN-1537",
+      "at": "2026-12-25",
+      "task": "検索の日次の判定が本番で動くことを確かめ、継続中の低下に最初の裁定を記録する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "本番反映後の日次の取得と判定が2日続けて成功した（run 51473496338・51693323326）。継続中の案件 search-drop-2026-12-10 の裁定は記録済みで、再判定 2027-01-04 は search-decisions.json と週次レビューが持つ",
+      "verification": "npm run check-search-monitor",
+      "commit": "e0903ae59570",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1490",
+      "at": "2026-12-25",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-25 第9組 P097〜P108 の骨子・記事12本・図24枚を published: false で書いた（ブランチ feature/practice-g09・未push）。題と中身のずれの一覧は同ブランチの計画書「第9組」。全体の検査は、記事と無関係な手元の EPUB 不足の2件を除き合格。公開・本番反映の承認が残る。次は第10組 P109〜P120",
+      "verification": null,
+      "commit": "3cd203b7ade6"
     }
   ]
 }
