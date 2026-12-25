@@ -26,7 +26,7 @@ import {
   ROOT, launchContext, waitForLogin, assertAccount, sleep, readCatalog, readListings, writeBackCatalog, resolveImagePath,
 } from '../lib/coconala-session.mjs';
 import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageKeys, listSubmitButtons, readServiceForm, readEmptyRequiredGroups } from '../lib/coconala-form.mjs';
-import { judgeImageReplace, judgeReadBack } from '../lib/coconala-read-back.mjs';
+import { judgeImageReplace, judgeReadBack, isServiceEditUrl } from '../lib/coconala-read-back.mjs';
 import { judgeFillResult } from '../lib/coconala-fill-judge.mjs';
 
 const argv = process.argv.slice(2);
@@ -174,7 +174,7 @@ try {
     await page.goto(`https://coconala.com/mypage/services/${numericId}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
     try { await page.waitForLoadState('networkidle', { timeout: 15000 }); } catch {}
     await sleep(3000);
-    const onTarget = new RegExp(`/mypage/services/${numericId}(?:[/?#]|$)`).test(page.url());
+    const onTarget = isServiceEditUrl(page.url(), numericId);
     const j = onTarget ? judgeImageReplace({ beforeFirst: beforeFirstImage, after: await readImageKeys(page) }) : { ok: false, reason: '対象の出品の編集画面を開き直せない' };
     imageCheck = j.ok ? 'ok' : 'mismatch';
     if (j.ok) console.log('[edit] 保存後に画像を読み直し: 1 枚だけ・先頭は新しい画像');

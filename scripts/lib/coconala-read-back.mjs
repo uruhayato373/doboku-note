@@ -44,6 +44,11 @@ export function diffServiceFields(fields, read) {
 /** diffServiceFields が実際に比べる欄。ここに無い欄（カテゴリ・チェック欄など）は読み直しても照合していない */
 export const READ_BACK_FIELDS = ['title', 'catchphrase', 'body', 'purchaseNote', 'priceYen', 'deliveryDays', 'faq'];
 
+/** その出品の編集画面の URL か（番号は前方一致で通さない） */
+export function isServiceEditUrl(url, numericId) {
+  return /^\d+$/.test(String(numericId)) && String(url).match(/\/mypage\/services\/(\d+)(?:[/?#]|$)/)?.[1] === String(numericId);
+}
+
 /**
  * 保存後の読み直しの判定（純関数・DN-0894）。別の出品・ログイン画面を読んだとき、欄を 1 つも読めないとき、比べた欄が 0 のときは ok にしない。
  * @param {{ url: string, numericId: string, fields: Record<string, any>, read: Record<string, any> | null }} p
@@ -54,7 +59,7 @@ export function judgeReadBack({ url, numericId, fields, read }) {
   const compared = sent.filter((k) => READ_BACK_FIELDS.includes(k));
   const unchecked = sent.filter((k) => !READ_BACK_FIELDS.includes(k));
   const fail = (reason, diffs = []) => ({ ok: false, compared, unchecked, diffs, reason });
-  if (!new RegExp(`/mypage/services/${numericId}(?:[/?#]|$)`).test(String(url))) return fail('保存後に対象の出品の編集画面へ戻れない（別の出品かログイン画面）');
+  if (!isServiceEditUrl(url, numericId)) return fail('保存後に対象の出品の編集画面へ戻れない（別の出品かログイン画面）');
   if (!read || READ_BACK_FIELDS.every((k) => { const v = read[k === 'priceYen' ? 'price' : k]; return v == null || (Array.isArray(v) && !v.length); })) return fail('保存後の編集画面から欄を 1 つも読めない');
   if (!compared.length) return fail('読み直しで比べられる欄が 1 つも無い（画面で確かめる）');
   const diffs = diffServiceFields(fields, read);
