@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="設計の透水層10.20〜12.20mと記録10.45〜12.00mを重ねた断面。孔10.40mの裏が覆われていない。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}
+.soil{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1}
+.got{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.miss{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.design{fill:none;stroke:#2e6da4;stroke-width:2;stroke-dasharray:6 4}
+.hole{stroke:#d4a017;stroke-width:6}
+.lv{stroke:#555;stroke-width:1;stroke-dasharray:3 3}
+.cell{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ng{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="24">透水層の範囲を高さで重ねる</text>
+<text class="s" x="16" y="44">自作の例　高さはm　厚さは0.30</text>
+<rect class="soil" x="200" y="49" width="80" height="325"/>
+<rect class="soil" x="150" y="49" width="50" height="65"/>
+<rect class="wall" x="100" y="49" width="50" height="325"/>
+<rect class="got" x="150" y="140" width="50" height="202"/>
+<rect class="miss" x="150" y="342" width="50" height="32"/>
+<rect class="miss" x="150" y="114" width="50" height="26"/>
+<rect class="design" x="150" y="114" width="50" height="260"/>
+<line class="hole" x1="88" y1="348" x2="150" y2="348"/>
+<line class="hole" x1="88" y1="185" x2="150" y2="185"/>
+<text x="84" y="352" text-anchor="end">孔10.40</text>
+<text x="84" y="189" text-anchor="end">孔11.65</text>
+<line class="lv" x1="200" y1="49" x2="286" y2="49"/>
+<text x="290" y="53">天端12.70</text>
+<line class="lv" x1="200" y1="114" x2="286" y2="114"/>
+<text x="290" y="116">設計上端12.20</text>
+<line class="lv" x1="200" y1="140" x2="286" y2="140"/>
+<text x="290" y="149">記録上端12.00</text>
+<line class="lv" x1="200" y1="342" x2="286" y2="342"/>
+<text x="290" y="343">記録下端10.45</text>
+<line class="lv" x1="200" y1="374" x2="286" y2="374"/>
+<text x="290" y="382">設計下端10.20</text>
+<text class="s" x="125" y="390" text-anchor="middle">壁</text>
+<text class="s" x="240" y="244" text-anchor="middle">埋戻し土</text>
+<rect class="got" x="16" y="430" width="14" height="14"/><text class="s" x="36" y="442">記録で入っていた範囲</text>
+<rect class="miss" x="212" y="430" width="14" height="14"/><text class="s" x="232" y="442">不足している範囲</text>
+<line class="design" x1="16" y1="464" x2="30" y2="464"/><text class="s" x="36" y="469">設計の範囲</text>
+<line class="hole" x1="212" y1="464" x2="226" y2="464"/><text class="s" x="232" y="469">水抜き孔</text>
+<text class="b" x="200" y="492" text-anchor="middle" style="fill:#b22234">下段の孔の裏に透水層がない</text>
+</svg>

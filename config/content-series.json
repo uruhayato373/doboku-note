@@ -6166,7 +6166,22 @@
                 "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-70 に関連。教材案「掘削底面の測点配置図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第8章 A-70 に関連。教材案「掘削底面の測点配置図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/soft-ground-replacement-bottom-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "置換区間の底面6点の実測標高の平面図。自作の例",
+                  "figKey": "civil-practice/soft-ground-replacement-bottom-record/img/figure-bottom-point-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "No.2断面の横断と底面3点の標高。自作の例",
+                  "figKey": "civil-practice/soft-ground-replacement-bottom-record/img/figure-bottom-cross-section"
+                }
+              ]
             },
             {
               "id": "P098",
@@ -6176,7 +6191,22 @@
                 "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-70 に関連。教材案「層別施工の断面」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第8章 A-70 に関連。教材案「層別施工の断面」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/embankment-lift-pass-count-same-lot/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "区画B-2の5層の断面と層厚。自作の例",
+                  "figKey": "civil-practice/embankment-lift-pass-count-same-lot/img/figure-lift-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "層厚・転圧回数・密度試験の記録の突合表。自作の例",
+                  "figKey": "civil-practice/embankment-lift-pass-count-same-lot/img/figure-record-matrix"
+                }
+              ]
             },
             {
               "id": "P099",
@@ -6186,7 +6216,22 @@
                 "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-70 に関連。教材案「試験位置の平面図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第8章 A-70 に関連。教材案「試験位置の平面図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/field-density-test-location-bias/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "15点の試験位置と10m格子の平面図。自作の例",
+                  "figKey": "civil-practice/field-density-test-location-bias/img/figure-test-point-plan"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "列ごとの締固め度の平均と点数。自作の例",
+                  "figKey": "civil-practice/field-density-test-location-bias/img/figure-column-means"
+                }
+              ]
             },
             {
               "id": "P100",
@@ -6196,7 +6241,22 @@
                 "content/site/civil-practice/earthwork-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-70 に関連。教材案「試験と降雨の時系列」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第8章 A-70 に関連。教材案「試験と降雨の時系列」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/moisture-change-day-compaction-record/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "降雨・含水比測定・締固めの1日の時間軸。自作の例",
+                  "figKey": "civil-practice/moisture-change-day-compaction-record/img/figure-day-timeline"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "含水比の範囲と区画Bの締固め度の再計算。自作の例",
+                  "figKey": "civil-practice/moisture-change-day-compaction-record/img/figure-moisture-range"
+                }
+              ]
             },
             {
               "id": "P101",
@@ -6206,7 +6266,22 @@
                 "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-66 に関連。教材案「流下方向と高さの縦断」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第8章 A-66 に関連。教材案「流下方向と高さの縦断」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/side-ditch-joint-invert-level-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "5点の設計底高と実測底高の縦断（4〜6mで2mm逆転）。自作の例",
+                  "figKey": "civil-practice/side-ditch-joint-invert-level-check/img/figure-invert-profile"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "継目の両側の読みで見る順の段差と逆の段差。自作の例",
+                  "figKey": "civil-practice/side-ditch-joint-invert-level-check/img/figure-joint-steps"
+                }
+              ]
             },
             {
               "id": "P102",
@@ -6216,7 +6291,22 @@
                 "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-66 に関連。教材案「桝の展開図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第8章 A-66 に関連。教材案「桝の展開図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/catch-basin-opening-inlet-pipe-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "内側から見た桝4面の展開図と開口の面・高さ。自作の例",
+                  "figKey": "civil-practice/catch-basin-opening-inlet-pipe-check/img/figure-unfolded-faces"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "西面の開口と流入管の重ね合わせ（下端で30mm干渉）。自作の例",
+                  "figKey": "civil-practice/catch-basin-opening-inlet-pipe-check/img/figure-opening-pipe-offset"
+                }
+              ]
             },
             {
               "id": "P103",
@@ -6226,7 +6316,22 @@
                 "content/site/civil-practice/block-masonry-drainage-structures/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-66 に関連。教材案「裏込め断面」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第8章 A-66 に関連。教材案「裏込め断面」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/weep-hole-drainage-layer-extent-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "透水層の設計範囲と施工記録を重ねた断面。自作の例",
+                  "figKey": "civil-practice/weep-hole-drainage-layer-extent-check/img/figure-layer-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "壁面30平方メートルの区画と水抜き孔10個・8個の配置。自作の例",
+                  "figKey": "civil-practice/weep-hole-drainage-layer-extent-check/img/figure-weep-hole-layout"
+                }
+              ]
             },
             {
               "id": "P104",
@@ -6236,7 +6341,22 @@
                 "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-71 に関連。教材案「隅角部の配筋詳細」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。"
+              "note": "第8章 A-71 に関連。教材案「隅角部の配筋詳細」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は40分。",
+              "paths": [
+                "content/site/civil-practice/corner-spacer-cover-reading/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "函渠側壁の隅角部の模式断面。一般部かぶり82mmと、図に無いD13段取り筋が接する隅角部69mm。自作の例",
+                  "figKey": "civil-practice/corner-spacer-cover-reading/img/figure-corner-section"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "側面24m2の展開。一般部48個と隅角部の帯4個の個数密度。自作の例",
+                  "figKey": "civil-practice/corner-spacer-cover-reading/img/figure-spacer-count"
+                }
+              ]
             },
             {
               "id": "P105",
@@ -6246,7 +6366,22 @@
                 "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-71 に関連。教材案「施工日の履歴図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第8章 A-71 に関連。教材案「施工日の履歴図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/construction-joint-treatment-history/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "施工日の履歴図（7/3、7/14、7/25、8/5予定と打継ぎ面J1〜J3の記録状況）。自作の例",
+                  "figKey": "civil-practice/construction-joint-treatment-history/img/figure-placement-history"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "J3の打込み前に確認する5段の順番と記録の有無。自作の例",
+                  "figKey": "civil-practice/construction-joint-treatment-history/img/figure-check-order"
+                }
+              ]
             },
             {
               "id": "P106",
@@ -6256,7 +6391,22 @@
                 "content/site/civil-practice/concrete-supervision-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-71 に関連。教材案「試験成績書の対応表」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。"
+              "note": "第8章 A-71 に関連。教材案「試験成績書の対応表」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は25分。",
+              "paths": [
+                "content/site/civil-practice/concrete-specimen-delivery-trace/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "供試体ラベルから納入書、打設記録を経てA区画へたどる対応の鎖。自作の例",
+                  "figKey": "civil-practice/concrete-specimen-delivery-trace/img/figure-trace-chain"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "荷卸しの時間帯に採取時刻を重ねた図（同じ車番が2回来る例）。自作の例",
+                  "figKey": "civil-practice/concrete-specimen-delivery-trace/img/figure-truck-timeline"
+                }
+              ]
             },
             {
               "id": "P107",
@@ -6266,7 +6416,22 @@
                 "content/site/civil-practice/pile-installation-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-72 に関連。教材案「深度比較図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第8章 A-72 に関連。教材案「深度比較図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/pile-bearing-layer-elevation-check/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "ボーリング B-1 の深度と杭の掘削記録を同じ標高に並べた深度比較図。自作の例",
+                  "figKey": "civil-practice/pile-bearing-layer-elevation-check/img/figure-depth-to-elevation"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "2本のボーリングの間の支持層上面を直線で推定した断面。自作の例",
+                  "figKey": "civil-practice/pile-bearing-layer-elevation-check/img/figure-between-boreholes"
+                }
+              ]
             },
             {
               "id": "P108",
@@ -6276,7 +6441,22 @@
                 "content/site/civil-practice/pile-installation-checkpoints/article.mdx"
               ],
               "wave": 9,
-              "note": "第8章 A-72 に関連。教材案「杭頭の寸法図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。"
+              "note": "第8章 A-72 に関連。教材案「杭頭の寸法図」。調査候補は工種別の共通仕様書・施工管理基準・段階確認の要領・材料規格。現行版・対象団体・契約条件と演習の仮定を分ける。初回確認の目安は60分。",
+              "paths": [
+                "content/site/civil-practice/pile-head-rebar-anchorage-datum/article.mdx"
+              ],
+              "visuals": [
+                {
+                  "kind": "figure",
+                  "subject": "杭頭の寸法図（定着長の起点と天端から測る長さ）。自作の例",
+                  "figKey": "civil-practice/pile-head-rebar-anchorage-datum/img/figure-anchorage-datum"
+                },
+                {
+                  "kind": "figure",
+                  "subject": "天端を削りすぎた場合、天端基準では足りて見える対比。自作の例",
+                  "figKey": "civil-practice/pile-head-rebar-anchorage-datum/img/figure-low-head-false-pass"
+                }
+              ]
             }
           ]
         },

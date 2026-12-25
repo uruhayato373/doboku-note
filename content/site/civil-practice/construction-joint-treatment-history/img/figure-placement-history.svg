@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="擁壁の打込み日7月3日、7月14日、7月25日、8月5日予定と打継ぎ面J1からJ3の記録の有無を示す施工日の履歴図。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.s{font-size:13px;fill:#555}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.p{fill:#fff;stroke:#555;stroke-width:1.5;stroke-dasharray:6 4}
+</style></defs>
+<text x="16" y="22" text-anchor="start" class="s">自作の例（架空の擁壁）　打込み日と打継ぎ面</text>
+<rect class="g" x="20" y="340" width="170" height="54" rx="5"/>
+<text x="30" y="362" text-anchor="start" class="b">L0 フーチング</text>
+<text x="30" y="382" text-anchor="start">7月3日</text>
+<rect class="g" x="20" y="260" width="170" height="54" rx="5"/>
+<text x="30" y="282" text-anchor="start" class="b">L1 壁 1リフト</text>
+<text x="30" y="302" text-anchor="start">7月14日</text>
+<rect class="g" x="20" y="180" width="170" height="54" rx="5"/>
+<text x="30" y="202" text-anchor="start" class="b">L2 壁 2リフト</text>
+<text x="30" y="222" text-anchor="start">7月25日</text>
+<rect class="p" x="20" y="80" width="170" height="54" rx="5"/>
+<text x="30" y="102" text-anchor="start" class="b">L3 壁 3リフト</text>
+<text x="30" y="122" text-anchor="start">8月5日（予定）</text>
+<line class="l" x1="20" y1="327" x2="210" y2="327" stroke-dasharray="6 4" style="stroke:#222;stroke-width:2"/>
+<rect class="j" x="214" y="299" width="170" height="56" rx="5"/>
+<text x="224" y="319" text-anchor="start" class="b">J1　記録あり</text>
+<text x="224" y="341" text-anchor="start">除去7/4・吸水7/14</text>
+<line class="l" x1="20" y1="247" x2="210" y2="247" stroke-dasharray="6 4" style="stroke:#222;stroke-width:2"/>
+<rect class="w" x="214" y="219" width="170" height="56" rx="5"/>
+<text x="224" y="239" text-anchor="start" class="b">J2　時刻を確認</text>
+<text x="224" y="261" text-anchor="start">除去7/15・吸水7/25</text>
+<line class="l" x1="20" y1="167" x2="210" y2="167" stroke-dasharray="6 4" style="stroke:#222;stroke-width:2"/>
+<rect class="r" x="214" y="139" width="170" height="56" rx="5"/>
+<text x="224" y="159" text-anchor="start" class="b">J3　記録が欠ける</text>
+<text x="224" y="181" text-anchor="start">締直しの記録なし</text>
+<text x="20" y="414" text-anchor="start" class="s">上へ向かって打ち重ねる。間隔はいずれも11日</text>
+<rect class="j" x="20" y="425" width="14" height="13" rx="2"/>
+<text x="39" y="436" text-anchor="start">記録あり</text>
+<rect class="w" x="106" y="425" width="14" height="13" rx="2"/>
+<text x="125" y="436" text-anchor="start">時刻を確認</text>
+<rect class="r" x="208" y="425" width="14" height="13" rx="2"/>
+<text x="227" y="436" text-anchor="start">記録が欠ける</text>
+<rect class="p" x="323" y="425" width="14" height="13" rx="2"/>
+<text x="342" y="436" text-anchor="start">予定</text>
+<rect class="g" x="20" y="447" width="364" height="48" rx="6"/>
+<text x="32" y="467" text-anchor="start" class="b">次の打込み（L3）の前に J3 の記録を揃える</text>
+<text x="32" y="487" text-anchor="start">8月2日の鉄筋作業の後の清掃も確かめる</text>
+
+</svg>

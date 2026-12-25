@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="荷卸しの時間帯を通し3、10、11で示し、A組9時20分とB組10時55分の採取時刻を線で重ねた図。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.s{font-size:13px;fill:#555}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style></defs>
+<text x="16" y="22" text-anchor="start" class="s">自作の例（架空の打設日）　荷卸しの時間帯と採取</text>
+<line class="l" x1="40.0" y1="60" x2="40.0" y2="330" style="stroke:#d7d7d7"/>
+<text x="40.0" y="350" text-anchor="middle" class="s">9:00</text>
+<line class="l" x1="106.0" y1="60" x2="106.0" y2="330" style="stroke:#d7d7d7"/>
+<text x="106.0" y="350" text-anchor="middle" class="s">9:30</text>
+<line class="l" x1="172.0" y1="60" x2="172.0" y2="330" style="stroke:#d7d7d7"/>
+<text x="172.0" y="350" text-anchor="middle" class="s">10:00</text>
+<line class="l" x1="238.0" y1="60" x2="238.0" y2="330" style="stroke:#d7d7d7"/>
+<text x="238.0" y="350" text-anchor="middle" class="s">10:30</text>
+<line class="l" x1="304.0" y1="60" x2="304.0" y2="330" style="stroke:#d7d7d7"/>
+<text x="304.0" y="350" text-anchor="middle" class="s">11:00</text>
+<line class="l" x1="370.0" y1="60" x2="370.0" y2="330" style="stroke:#d7d7d7"/>
+<text x="370.0" y="350" text-anchor="middle" class="s">11:30</text>
+<rect class="k" x="75.2" y="80" width="30.8" height="34" rx="3"/>
+<text x="146.0" y="94" text-anchor="start" class="b">通し3（車番128）</text>
+<text x="146.0" y="114" text-anchor="start">9:16〜9:30</text>
+<rect class="j" x="271.0" y="160" width="33.0" height="34" rx="3"/>
+<text x="250" y="174" text-anchor="end" class="b">通し10（車番141）</text>
+<text x="250" y="194" text-anchor="end">10:45〜11:00</text>
+<rect class="k" x="308.4" y="240" width="35.2" height="34" rx="3"/>
+<text x="250" y="254" text-anchor="end" class="b">通し11（車番128）</text>
+<text x="250" y="274" text-anchor="end">11:02〜11:18</text>
+<line class="l" x1="84.0" y1="60" x2="84.0" y2="330" style="stroke:#b22234;stroke-width:2"/>
+<line class="l" x1="293.0" y1="60" x2="293.0" y2="330" style="stroke:#b22234;stroke-width:2"/>
+<text x="84.0" y="52" text-anchor="middle" class="b">A組 9:20</text>
+<text x="293.0" y="52" text-anchor="middle" class="b">B組 10:55</text>
+<rect class="g" x="20" y="366" width="360" height="128" rx="6"/>
+<text x="32" y="486" text-anchor="start" class="s">帯の色　青：車番128　緑：車番141</text>
+<text x="32" y="390" text-anchor="start" class="b">赤い線が採取の時刻</text>
+<text x="32" y="414" text-anchor="start">A組　通し3　累計12m³　→ A区画</text>
+<text x="32" y="438" text-anchor="start">B組　通し10　累計40m³　→ B区画</text>
+<text x="32" y="462" text-anchor="start">A区画は累計24m³まで、B区画はそれ以後</text>
+
+</svg>

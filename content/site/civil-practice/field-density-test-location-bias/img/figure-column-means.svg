@@ -1,0 +1,65 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="列ごとの15点の締固め度の分布図。規格値92の線。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の工事）　締固め度 %</text>
+<text class="b" x="24" y="46" text-anchor="start">列ごとの 15 点の値</text>
+<line class="l" x1="50" y1="80" x2="50" y2="340"/>
+<line class="l" x1="50" y1="340" x2="370" y2="340"/>
+<line class="l" x1="46" y1="340" x2="50" y2="340"/>
+<text class="s" x="42" y="344" text-anchor="end">84</text>
+<line class="l" x1="46" y1="300" x2="50" y2="300"/>
+<text class="s" x="42" y="304" text-anchor="end">86</text>
+<line class="l" x1="46" y1="260" x2="50" y2="260"/>
+<text class="s" x="42" y="264" text-anchor="end">88</text>
+<line class="l" x1="46" y1="220" x2="50" y2="220"/>
+<text class="s" x="42" y="224" text-anchor="end">90</text>
+<line class="l" x1="46" y1="180" x2="50" y2="180"/>
+<text class="s" x="42" y="184" text-anchor="end">92</text>
+<line class="l" x1="46" y1="140" x2="50" y2="140"/>
+<text class="s" x="42" y="144" text-anchor="end">94</text>
+<line class="l" x1="46" y1="100" x2="50" y2="100"/>
+<text class="s" x="42" y="104" text-anchor="end">96</text>
+<line class="d" x1="50" y1="180" x2="370" y2="180"/>
+<text class="s" x="370" y="196" text-anchor="end">規格値 92</text>
+<circle class="k" cx="80" cy="140" r="5"/>
+<circle class="k" cx="67" cy="120" r="5"/>
+<circle class="k" cx="80" cy="120" r="5"/>
+<circle class="k" cx="93" cy="120" r="5"/>
+<circle class="k" cx="73.5" cy="100" r="5"/>
+<circle class="k" cx="86.5" cy="100" r="5"/>
+<text x="80" y="360" text-anchor="middle">列1</text>
+<text class="s" x="80" y="376" text-anchor="middle">6点</text>
+<circle class="k" cx="144" cy="160" r="5"/>
+<circle class="k" cx="137.5" cy="140" r="5"/>
+<circle class="k" cx="150.5" cy="140" r="5"/>
+<circle class="k" cx="144" cy="120" r="5"/>
+<text x="144" y="360" text-anchor="middle">列2</text>
+<text class="s" x="144" y="376" text-anchor="middle">4点</text>
+<circle class="k" cx="208" cy="200" r="5"/>
+<circle class="k" cx="208" cy="180" r="5"/>
+<text x="208" y="360" text-anchor="middle">列3</text>
+<text class="s" x="208" y="376" text-anchor="middle">2点</text>
+<circle class="k" cx="272" cy="240" r="5"/>
+<circle class="k" cx="272" cy="220" r="5"/>
+<text x="272" y="360" text-anchor="middle">列4</text>
+<text class="s" x="272" y="376" text-anchor="middle">2点</text>
+<circle class="k" cx="336" cy="280" r="5"/>
+<text x="336" y="360" text-anchor="middle">列5</text>
+<text class="s" x="336" y="376" text-anchor="middle">1点</text>
+<text class="s" x="24" y="408" text-anchor="start">列1 が進入路側。縦軸は 84 から始まる</text>
+<circle class="k" cx="30" cy="432" r="5"/>
+<text class="s" x="44" y="436" text-anchor="start">試験点の値（同じ値は横に並べる）</text>
+<line class="d" x1="22" y1="456" x2="38" y2="456"/>
+<text class="s" x="44" y="460" text-anchor="start">規格値（管理単位の平均に適用）</text>
+</svg>

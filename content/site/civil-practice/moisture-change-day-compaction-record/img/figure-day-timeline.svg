@@ -1,0 +1,61 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="8時から15時の時間軸。降雨と区画A・B・Cの締固めと含水比の測定。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の工事）</text>
+<text class="b" x="24" y="46" text-anchor="start">1 日の時間軸（上から下へ）</text>
+<line class="l" x1="72" y1="74" x2="72" y2="396"/>
+<line class="l" x1="68" y1="74" x2="76" y2="74"/>
+<text class="s" x="62" y="78" text-anchor="end">8時</text>
+<line class="l" x1="68" y1="120" x2="76" y2="120"/>
+<text class="s" x="62" y="124" text-anchor="end">9時</text>
+<line class="l" x1="68" y1="166" x2="76" y2="166"/>
+<text class="s" x="62" y="170" text-anchor="end">10時</text>
+<line class="l" x1="68" y1="212" x2="76" y2="212"/>
+<text class="s" x="62" y="216" text-anchor="end">11時</text>
+<line class="l" x1="68" y1="258" x2="76" y2="258"/>
+<text class="s" x="62" y="262" text-anchor="end">12時</text>
+<line class="l" x1="68" y1="304" x2="76" y2="304"/>
+<text class="s" x="62" y="308" text-anchor="end">13時</text>
+<line class="l" x1="68" y1="350" x2="76" y2="350"/>
+<text class="s" x="62" y="354" text-anchor="end">14時</text>
+<line class="l" x1="68" y1="396" x2="76" y2="396"/>
+<text class="s" x="62" y="400" text-anchor="end">15時</text>
+<rect class="j" x="88" y="74" width="288" height="38" rx="4"/>
+<text x="96" y="89" text-anchor="start">8:00 含水比 14.0 % を測定</text>
+<text class="s" x="96" y="104" text-anchor="start">朝の材料の試料（区画B の成績表が使用）</text>
+<rect class="j" x="88" y="120" width="288" height="56" rx="4"/>
+<text x="96" y="135.0" text-anchor="start">9:30 区画A を締固め</text>
+<text class="s" x="96" y="151" text-anchor="start">締固め後に同じ孔の土を測定　13.5 %</text>
+<text class="s" x="96" y="167" text-anchor="start">同じ孔の値で計算できる</text>
+<rect class="w" x="88" y="189.0" width="288" height="23" rx="4"/>
+<text x="96" y="205.0" text-anchor="start">10:30〜11:00 降雨</text>
+<rect class="r" x="88" y="235.0" width="288" height="38" rx="4"/>
+<text x="96" y="250.0" text-anchor="start">12:00 区画B を締固め</text>
+<text class="s" x="96" y="265.0" text-anchor="start">成績表は 8:00 の 14.0 % を使用</text>
+<rect class="k" x="88" y="285.6" width="288" height="38" rx="4"/>
+<text x="96" y="300.6" text-anchor="start">13:00 区画B の含水比 19.5 %</text>
+<text class="s" x="96" y="315.6" text-anchor="start">12:00 の孔の土の結果</text>
+<rect class="k" x="88" y="350.0" width="288" height="38" rx="4"/>
+<text x="96" y="365.0" text-anchor="start">14:00 区画C を締固め</text>
+<text class="s" x="96" y="380.0" text-anchor="start">曝気後の土 17.0 %</text>
+<rect class="j" x="24" y="406" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="416" text-anchor="start">雨の前の測定と締固め</text>
+<rect class="w" x="24" y="424" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="434" text-anchor="start">降雨</text>
+<rect class="r" x="24" y="442" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="452" text-anchor="start">前提の確かめが必要</text>
+<rect class="k" x="24" y="460" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="470" text-anchor="start">雨の後の別の測定</text>
+<text class="s" x="24" y="492" text-anchor="start">区画D は 10 時にまき出し、11:30 に締固め（未測定）</text>
+</svg>

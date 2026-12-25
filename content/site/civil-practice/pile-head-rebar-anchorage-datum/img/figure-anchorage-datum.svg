@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="杭頭の寸法図。下側主鉄筋の中心 10.20 m から鉄筋先端 11.64 m までが定着長 1.44 m で、処理後の天端 10.10 m からは 1.54 m になる。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.ax{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.sup{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.pile{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ft{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.bar{stroke:#222222;stroke-width:2.5;fill:none}
+.foot{stroke:#d4a017;stroke-width:3;fill:none}
+.sl{stroke:#3a7d44;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の例（架空の設計図の値）　標高は m</text>
+<text class="b" x="16" y="44" text-anchor="start">定着長は下側の主鉄筋から上へ測る</text>
+<rect class="ft" x="60" y="62.99999999999977" width="280" height="306.0000000000001"/>
+<rect class="pile" x="130" y="351.99999999999994" width="120" height="68.00000000000006"/>
+<line class="bar" x1="145" y1="420.0" x2="145" y2="90.19999999999976"/>
+<line class="bar" x1="235" y1="420.0" x2="235" y2="90.19999999999976"/>
+<line class="foot" x1="66" y1="335.0" x2="334" y2="335.0"/>
+<text class="s" x="64" y="78.99999999999977" text-anchor="start">フーチング</text>
+<text class="s" x="175" y="406.4" text-anchor="start">場所打ち杭</text>
+<line class="ax" x1="230" y1="90.19999999999976" x2="396" y2="90.19999999999976"/>
+<text class="b" x="392" y="84.19999999999976" text-anchor="end">先端 11.64</text>
+<text class="s" x="64" y="329.0" text-anchor="start">主鉄筋 10.20</text>
+<line class="ax" x1="250" y1="351.99999999999994" x2="396" y2="351.99999999999994"/>
+<text class="s" x="392" y="347.99999999999994" text-anchor="end">天端 10.10</text>
+<text class="s" x="392" y="382.9999999999999" text-anchor="end">下面 10.00</text>
+<line class="ax" x1="340" y1="368.9999999999999" x2="396" y2="368.9999999999999"/>
+<line class="dim" x1="185" y1="90.19999999999976" x2="185" y2="335.0"/><path d="M181 97.19999999999976 L185 90.19999999999976 L189 97.19999999999976 M181 328.0 L185 335.0 L189 328.0" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="s" x="191" y="198.9999999999999" text-anchor="start">定着長</text>
+<text class="b" x="191" y="215.9999999999999" text-anchor="start">1.44</text>
+<line class="dim" x1="276" y1="90.19999999999976" x2="276" y2="351.99999999999994"/><path d="M272 97.19999999999976 L276 90.19999999999976 L280 97.19999999999976 M272 344.99999999999994 L276 351.99999999999994 L280 344.99999999999994" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="s" x="282" y="198.9999999999999" text-anchor="start">天端から</text>
+<text class="b" x="282" y="215.9999999999999" text-anchor="start">1.54</text>
+<text class="s" x="16" y="470" text-anchor="start">黄＝下側主鉄筋　黒＝杭の主鉄筋　薄青＝杭　青矢印＝長さ</text>
+<text class="s" x="16" y="487" text-anchor="start">天端から 1.44 を測ると先端は 11.54 で、0.10 足りない</text>
+</svg>
