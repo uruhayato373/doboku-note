@@ -17,6 +17,7 @@
  * 記録と同じ記事は飛ばす。公開後に公開 API で冒頭の文面を確かめてから記録する。
  * ---------------------------------------------------------------------------
  */
+import { AUTHOR_BRIDGE_SOURCE } from '../lib/note-author-bridge.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { dirname, resolve, relative } from 'node:path';
 import { launchNoteContext, assertAccountGate, sleep, ROOT } from '../lib/note-browser.mjs';
@@ -38,7 +39,7 @@ const files = val('--list') ? readFileSync(val('--list'), 'utf8').split('\n').ma
 
 const P1_PROBE = 'この教材は、技術士（総合技術監理部門）を持つ';
 const LAB_RE = /書き換えた答案を「これで通るか」|書いた答案を第三者の目で見てもらう手段がない|月例の予想問題と施工経験記述のマンツーマン添削|土木セコカン\s*合格ラボ|完成答案ライブラリ、月例予想、添削つきプラン/;
-const BRIDGE_RE = /^上位資格の分析力・発注者として書類を評価してきた目・合格者の当事者性で、あなたの答案を合格ラインへ引き上げます。$/;
+const BRIDGE_RE = new RegExp(`^${AUTHOR_BRIDGE_SOURCE}$`);
 const OLD_PDF_TEXT_RE = /印刷用PDFへ収録する前提で整備/;
 
 export function parseSource(rel) {

@@ -8,6 +8,7 @@
 //   node scripts/note/distribute-author-authority-banner.mjs --exam concrete --all      # concrete 3資格の全 article.md
 //   node scripts/note/distribute-author-authority-banner.mjs --migrate --dry             # civil の既存バナーを変更せず移行確認
 //   node scripts/note/distribute-author-authority-banner.mjs --exam concrete --migrate   # concrete の既存バナーを移行
+import { AUTHOR_BRIDGE } from '../lib/note-author-bridge.mjs';
 import { readFileSync, writeFileSync, copyFileSync, mkdirSync, existsSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { REPO_ROOT as ROOT, NOTE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
@@ -36,8 +37,6 @@ const PROSE_MARKER = 'この教材は、技術士（総合技術監理部門）�
 const PROSE_P2 =
   '総監の5つの管理の視点で記述を分析し、発注者として施工計画書や工事成績評定の書類を審査してきた目で「評価される書き方」を整理しています。';
 const ALT = '';
-const BRIDGE =
-  '上位資格の分析力・発注者として書類を評価してきた目・合格者の当事者性で、あなたの答案を合格ラインへ引き上げます。';
 
 const args = process.argv.slice(2);
 const ALL = args.includes('--all');
@@ -141,7 +140,7 @@ for (const file of BASE_DIRS.flatMap(findArticles)) {
   const bannerName = bannerNameFor(file);
   const imgRel = `img/${bannerName}`;
   const topBlock = ['', `![${ALT}](${imgRel})`, '', PROSE_P1, '', PROSE_P2, ''];
-  const bottomBlock = ['', `![${ALT}](${imgRel})`, '', BRIDGE, ''];
+  const bottomBlock = ['', `![${ALT}](${imgRel})`, '', AUTHOR_BRIDGE, ''];
 
   // TOP: 最初の H1 直後へ
   let out = [...lines];
