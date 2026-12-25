@@ -49,6 +49,23 @@ export function expectedPdfName(article, root = process.cwd()) {
   return null;
 }
 
+/**
+ * 同じ magazine-pdf.json の別の記事が配る PDF の名前。1 つのフォルダに複数の記事があると、隣の記事の PDF も同じ置き場に並ぶ。
+ * 自分の配布名が決まっている記事だけが対象（決まっていなければ、どれが自分の PDF か言えないので空）。
+ */
+export function siblingPdfNames(article, root = process.cwd()) {
+  const own = expectedPdfName(article, root);
+  if (!own) return new Set();
+  const file = resolve(root, article);
+  for (let dir = dirname(file); ; dir = dirname(dir)) {
+    const spec = specs.get(join(dir, 'magazine-pdf.json'));
+    if (!spec) continue;
+    return new Set((spec.articles ?? [])
+      .filter((a) => a.out && a.out + '.pdf' !== own && dirname(resolve(dir, a.src)) === dirname(file) && resolve(dir, a.src) !== file)
+      .map((a) => a.out + '.pdf'));
+  }
+}
+
 export function matchesDelivery(file, expected) {
   return existsSync(file) && createHash('sha256').update(readFileSync(file)).digest('hex') === expected;
 }

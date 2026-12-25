@@ -858,7 +858,7 @@ try {
         console.error(`[SKIP] ${parsed.noteId} は前回中断している（${prevAbort.at}: ${prevAbort.reason}）`);
         console.error('  note のエディタには中断時の状態（全文置換済み・添付削除済み等）が残る。');
         console.error('  live を実査して問題がないことを確認してから --force-retry を付けて再実行すること:');
-        console.error(`    npm run check-note-attachments:live -- --only ${parsed.noteId}`);
+        console.error(`    curl -s https://note.com/api/v3/notes/${parsed.noteId}（本文・価格が前と同じ、remained_file_num＝有料側の添付数、has_draft が false）`);
         fail++; consecFail++;
         if (articles.length > 1 && consecFail >= MAX_CONSEC_FAIL) { console.error('\n[ABORT] 連続 SKIP/失敗で中断'); break; }
         continue;

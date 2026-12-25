@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { listAttachedFiles, saveAttachmentDraft } from '../scripts/lib/note-attach.mjs';
+import { listAttachedFiles, openInsertMenu, saveAttachmentDraft } from '../scripts/lib/note-attach.mjs';
 import { attachmentNeedsReview, isDraftOnlyLoss } from '../scripts/lib/note-attachments.mjs';
 
 function draftPage(buttonNames, persistedFiles) {
@@ -225,4 +225,17 @@ test('一部添付・期待値不一致・異なる場所の同名PDFは一括�
     {pdfs:['a/ガ.pdf', 'カ\u3099.pdf']}, {pdfs:['a.pdf', null]}]) {
     assert.equal(attachmentNeedsReview({...item, ...change}), true);
   }
+});
+
+test('挿入メニューのクリックが返らないときは、開いていなければ 1 回だけ押し直す', async () => {
+  const run = async (failures, open) => {
+    let clicks = 0;
+    const button = { click: async () => { clicks++; if (clicks <= failures) throw new Error('Timeout 8000ms exceeded.'); } };
+    const error = await openInsertMenu(button, { count: async () => open }, 0).then(() => null, (e) => e.message);
+    return { clicks, error };
+  };
+  assert.deepEqual(await run(0, 0), { clicks: 1, error: null });
+  assert.deepEqual(await run(1, 1), { clicks: 1, error: null }, '開いているなら押さない（押すと閉じる）');
+  assert.deepEqual(await run(1, 0), { clicks: 2, error: null });
+  assert.deepEqual(await run(2, 0), { clicks: 2, error: 'Timeout 8000ms exceeded.' }, '2 回とも返らなければ止める');
 });
