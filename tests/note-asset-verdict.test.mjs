@@ -66,6 +66,22 @@ test('部品を記録していない旧記録は、PDF が絡んでハッシュ�
   assert.equal(assetVerdict('0000000000000000', undefined, parts(img)).state, 'drift', '手元で全部確認できて違うなら改訂');
 });
 
+test('同じフォルダの別の記事の PDF だけが変わっても改訂にしない（自分の PDF が変われば改訂・2026-12-26）', (t) => {
+  const build = (own, other, declared = true) => {
+    const f = fixture(t, { withPdf: own, ledgerPdf: own });
+    const dir = join(f.root, 'content/note/架空/mag/2026');
+    writeFileSync(join(dir, 'pdf/隣.pdf'), other);
+    const articles = [{ src: '2026/article.md', out: '教材' }, ...(declared ? [{ src: '2026/article-2.md', out: '隣' }] : [])];
+    writeFileSync(join(f.root, 'content/note/架空/mag/magazine-pdf.json'), JSON.stringify({ srcDir: 'content/note/架空/mag', articles }));
+    return parts(f);
+  };
+  const old = build('v1', 'n1');
+  assert.equal(assetVerdict(old.hash, old.parts, build('v1', 'n2')).state, 'same');
+  const both = assetVerdict(old.hash, old.parts, build('v2', 'n2'));
+  assert.deepEqual([both.state, both.labels], ['drift', ['pdf/教材.pdf']]);
+  assert.equal(assetVerdict(old.hash, old.parts, build('v1', 'n2', false)).state, 'drift', '仕様に無い PDF は隣の記事のものと言えない');
+});
+
 test('照合不能は同期計画で保留（blocked）になり、反映待ちにも反映済みにも数えない', () => {
   const base = { bodyReason: null, assetDrift: false, tagDrift: false, metaDrift: false, coverReason: null, abort: null, imageMissing: [], pdfPending: false, pdfLocal: false };
   const hold = classifySync({ ...base, assetUnverified: true });

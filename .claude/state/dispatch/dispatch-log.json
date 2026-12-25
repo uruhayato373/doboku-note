@@ -23921,6 +23921,40 @@
         "待ち": "観測",
         "再開": "7冊の審査が終わり、本棚で未出版の変更なしになったとき。運営者が販売ページで h-01・i-01・j-01・j-03 の紹介文も見る（確認 2026-12-29）"
       }
+    },
+    {
+      "id": "DN-1545",
+      "at": "2026-12-26",
+      "task": "答案8本の配布PDFに、本文では直した制度の誤りが残っている",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-25",
+      "executor": "claude",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "done",
+      "note": "",
+      "verification": "8本の添付を新しいPDFへ差し替え。公開APIで本文・リンク・題名・価格・公開状態が前後で同じ、有料側の添付は各1件・無料側0件、check-note-pdf-textで8本の不一致0、Drive登録8件のsha256一致",
+      "commit": "b939b5a80c41",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-note-pdf-text"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1546",
+      "at": "2026-12-26",
+      "task": "土木の配布PDF 214本に残る採点の言い切りを、作り直して差し替えるか決める",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-25",
+      "executor": "claude",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "observed",
+      "note": "2026-12-26 口頭試験対策2本（n5bc0bcde96ac・n1fcaf65dc75b）は、12/6 に作った新しい PDF が note にも Drive にも入っておらず、反映の記録は 11 月の旧版。建設部門版は旧16ページ・新24ページで、旧版には令和8年度の設問別の想定問答が無い。全部門共通版は案内文の差だけ。新版は本体 checkout の手元にしか無い。差し替えは運営者の承認待ち",
+      "verification": null,
+      "commit": "4fa63de6decb"
     }
   ]
 }
