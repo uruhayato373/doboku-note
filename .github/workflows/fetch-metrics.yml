@@ -146,6 +146,8 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         run: |
           npm run fetch-ga4-data -- --dimension page --adsense --days 7 --limit 500
+          # 手入れするページを選ぶための 28 日分（7 日分を足すと収集の無い日と 501 位以下が抜ける・DN-1379）
+          npm run fetch-ga4-data -- --dimension page --adsense --days 28 --limit 10000
           npm run fetch-ga4-data -- --dimension adUnit --adsense --days 7 --limit 50
 
       # 動画パック単位の送客（DN-0110 Phase 3）。utm_campaign = packId なので campaign 別に見ると

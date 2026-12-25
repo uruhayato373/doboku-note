@@ -165,6 +165,7 @@ const Ga4Sections = z.strictObject({
   source: ga4DimensionReport('source').optional(),
   'sourceMedium-sns': ga4DimensionReport('sourceMedium').optional(),
   'page-adsense': ga4AdsenseReport('page').optional(),
+  'page-adsense-28d': ga4AdsenseReport('page').optional(),
   'adUnit-adsense': ga4AdsenseReport('adUnit').optional(),
   campaign: ga4DimensionReport('campaign').optional(),
   'campaign-note-cta': z.strictObject({

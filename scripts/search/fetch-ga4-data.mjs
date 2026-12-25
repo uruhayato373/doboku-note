@@ -361,7 +361,7 @@ function printSummary(data) {
 }
 
 function saveJson(data, opts) {
-  const suffix = `${opts.organicOnly ? "-organic" : ""}${opts.snsOnly ? "-sns" : ""}${opts.eventName ? '-note-cta' : ''}${opts.adsense ? '-adsense' : ''}`;
+  const suffix = `${opts.organicOnly ? "-organic" : ""}${opts.snsOnly ? "-sns" : ""}${opts.eventName ? '-note-cta' : ''}${opts.adsense ? '-adsense' : ''}${opts.adsense && opts.dimension === 'page' && opts.days === 28 ? '-28d' : ''}`;
   const { ref } = writeReport(".", reportIdOf("ga4", `${opts.dimension}${suffix}`), data);
   console.log(`\n出力: ${ref}`);
 }

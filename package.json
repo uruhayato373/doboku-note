@@ -414,6 +414,7 @@
     "coconala-edit": "node scripts/coconala/coconala-edit.mjs",
     "coconala-orders": "node scripts/coconala/coconala-orders.mjs",
     "coconala-needs": "node scripts/coconala/coconala-needs-summary.mjs",
+    "report-ad-revenue-pages": "node scripts/reports/report-ad-revenue-pages.mjs",
     "coconala-workload": "node scripts/coconala/coconala-workload-summary.mjs",
     "coconala-send": "node scripts/coconala/coconala-send.mjs",
     "coconala-talkroom": "node scripts/coconala/coconala-talkroom.mjs",
