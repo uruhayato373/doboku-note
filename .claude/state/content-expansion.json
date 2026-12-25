@@ -46672,27 +46672,80 @@
     },
     {
       "sourceId": "surveyor-calc-zukei-2026",
-      "scopeNote": "原本は紙版1〜360頁がすべて写っている（2026-12-25 に全649画像の印字の頁を照合。重複94枚は同じ画面の連写で、欠けは無い）。分野別の8章を単位とし、模試2回・解答・巻末資料は章の計算の組み合わせなので単位にしない。文字起こしと、サイトの過去問解説・ガイドとの照合は DN-1358。",
+      "scopeNote": "原本は紙版1〜360頁がすべて写っている（2026-12-25 に全649画像の印字の頁を照合。重複94枚は同じ画面の連写）。機械の文字認識を登録し、分野別8章・100問の型をサイトの記事と1問ずつ照合した。模試2回・解答・巻末資料は章の計算の組み合わせなので単位にしない。",
       "units": [
         {
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:01",
           "need": "測量士の計算「基礎計算の立て直し」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、16問の型を照合。途中式つきで扱う12・考え方だけ4・扱いなし0。不足の型は DN-1358。",
           "locators": [
             "紙版 13〜30 頁（第1章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r04/article.mdx",
+              "sha256": "a858ac60ae977b328737083774c7faf0393afcbb6acbe47d3918069c24c855d5"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r08/article.mdx",
+              "sha256": "b8117efc6b8feed8385056f859807423d2b0a8c6c52402195e8a80520b34552e"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "e0072bc7c44e1103495ac3ec6797e936d1021e8cebd15c3b6ee980bd3387541f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "db585021543691604dfe1788103516f1b4f629742a733f770bd5166905fcb2e6"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "afd9bdc2483d3fdf38e237ccf1423f91dc8280b80ad94ca4bc9b248f95e962b2"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "99c40951b1349479f0e8f3cd84b55ab4927d4b8b98e5187752de0eac1707701b"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "d9a14812ccb7f2ac131f996c0f1b5ce90a64aea6d066eb724d2c90e5c46744c9"
+            },
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "525dc2598262a514fd48b13fcb69d95bb447a220bad3f7860e5d926f5c0cbaed"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "45433ff728be23ef8e5fa21e8a6d1119d7766dbcb7e298d84e617a1d95816752"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "0989b01118f8d4e9d43119e4c7de12a66fa665cb697f91339addba5d1dd5dce7"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "ae8ce4a30375689f7eacd077c4e6ef0e88c300ff3f2b206733ead494bea55ac5"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46701,21 +46754,54 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:02",
           "need": "測量士の計算「座標・方向角・面積・精度」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、20問の型を照合。途中式つきで扱う11・考え方だけ9・扱いなし0。不足の型は DN-1358。",
           "locators": [
             "紙版 31〜72 頁（第2章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "e0072bc7c44e1103495ac3ec6797e936d1021e8cebd15c3b6ee980bd3387541f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "db585021543691604dfe1788103516f1b4f629742a733f770bd5166905fcb2e6"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "afd9bdc2483d3fdf38e237ccf1423f91dc8280b80ad94ca4bc9b248f95e962b2"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r07/article.mdx",
+              "sha256": "99c40951b1349479f0e8f3cd84b55ab4927d4b8b98e5187752de0eac1707701b"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "96a624d8db212f39b4c7e86de8da0836f2083b00d61704891f62de811ade4240"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "0989b01118f8d4e9d43119e4c7de12a66fa665cb697f91339addba5d1dd5dce7"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46724,21 +46810,58 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:03",
           "need": "測量士の計算「水準・調整・距離補正」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、16問の型を照合。途中式つきで扱う6・考え方だけ10・扱いなし0。不足の型は DN-1358。",
           "locators": [
             "紙版 73〜106 頁（第3章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r04/article.mdx",
+              "sha256": "a858ac60ae977b328737083774c7faf0393afcbb6acbe47d3918069c24c855d5"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r05/article.mdx",
+              "sha256": "fd02dc8f985c18bd98ddb727b2e6a19a7d00e89753a5fdf67bd64ebbb130027e"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r07/article.mdx",
+              "sha256": "8a4939a98f21b82cb667ad43780dc8145b4aab007635157a4cffd733ce431e59"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "db585021543691604dfe1788103516f1b4f629742a733f770bd5166905fcb2e6"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "96a624d8db212f39b4c7e86de8da0836f2083b00d61704891f62de811ade4240"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "d9a14812ccb7f2ac131f996c0f1b5ce90a64aea6d066eb724d2c90e5c46744c9"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "45433ff728be23ef8e5fa21e8a6d1119d7766dbcb7e298d84e617a1d95816752"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46747,21 +46870,46 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:04",
           "need": "測量士の計算「GNSS・三次元の計算」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、10問の型を照合。途中式つきで扱う1・考え方だけ9・扱いなし0。不足の型は DN-1358。",
           "locators": [
             "紙版 107〜128 頁（第4章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r04/article.mdx",
+              "sha256": "a858ac60ae977b328737083774c7faf0393afcbb6acbe47d3918069c24c855d5"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r06/article.mdx",
+              "sha256": "360fb9307b3f296f4a43e40117c70069e0fd3638795bf00877f13ed1103030ca"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r08/article.mdx",
+              "sha256": "b8117efc6b8feed8385056f859807423d2b0a8c6c52402195e8a80520b34552e"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "96a624d8db212f39b4c7e86de8da0836f2083b00d61704891f62de811ade4240"
+            },
+            {
+              "path": "content/site/surveyor/primary-r04/article.mdx",
+              "sha256": "525dc2598262a514fd48b13fcb69d95bb447a220bad3f7860e5d926f5c0cbaed"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "ae8ce4a30375689f7eacd077c4e6ef0e88c300ff3f2b206733ead494bea55ac5"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46770,21 +46918,58 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:05",
           "need": "測量士の計算「写真・点群」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、14問の型を照合。途中式つきで扱う4・考え方だけ10・扱いなし0。不足の型は DN-1358。",
           "locators": [
             "紙版 129〜158 頁（第5章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r04/article.mdx",
+              "sha256": "a858ac60ae977b328737083774c7faf0393afcbb6acbe47d3918069c24c855d5"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r05/article.mdx",
+              "sha256": "fd02dc8f985c18bd98ddb727b2e6a19a7d00e89753a5fdf67bd64ebbb130027e"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r06/article.mdx",
+              "sha256": "360fb9307b3f296f4a43e40117c70069e0fd3638795bf00877f13ed1103030ca"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r07/article.mdx",
+              "sha256": "8a4939a98f21b82cb667ad43780dc8145b4aab007635157a4cffd733ce431e59"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r08/article.mdx",
+              "sha256": "b8117efc6b8feed8385056f859807423d2b0a8c6c52402195e8a80520b34552e"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "e0072bc7c44e1103495ac3ec6797e936d1021e8cebd15c3b6ee980bd3387541f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r05/article.mdx",
+              "sha256": "db585021543691604dfe1788103516f1b4f629742a733f770bd5166905fcb2e6"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "afd9bdc2483d3fdf38e237ccf1423f91dc8280b80ad94ca4bc9b248f95e962b2"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "d9a14812ccb7f2ac131f996c0f1b5ce90a64aea6d066eb724d2c90e5c46744c9"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46793,21 +46978,46 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:06",
           "need": "測量士の計算「路線・土量」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、14問の型を照合。途中式つきで扱う3・考え方だけ10・扱いなし1。不足の型は DN-1358。",
           "locators": [
             "紙版 159〜188 頁（第6章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r05/article.mdx",
+              "sha256": "fd02dc8f985c18bd98ddb727b2e6a19a7d00e89753a5fdf67bd64ebbb130027e"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r04/article.mdx",
+              "sha256": "e0072bc7c44e1103495ac3ec6797e936d1021e8cebd15c3b6ee980bd3387541f"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r06/article.mdx",
+              "sha256": "afd9bdc2483d3fdf38e237ccf1423f91dc8280b80ad94ca4bc9b248f95e962b2"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "d9a14812ccb7f2ac131f996c0f1b5ce90a64aea6d066eb724d2c90e5c46744c9"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            },
+            {
+              "path": "content/site/surveyor/primary-r08/article.mdx",
+              "sha256": "ae8ce4a30375689f7eacd077c4e6ef0e88c300ff3f2b206733ead494bea55ac5"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46816,21 +47026,42 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:07",
           "need": "測量士の計算「地図・画像・品質」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、6問の型を照合。途中式つきで扱う2・考え方だけ3・扱いなし1。不足の型は DN-1358。",
           "locators": [
             "紙版 189〜202 頁（第7章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r04/article.mdx",
+              "sha256": "a858ac60ae977b328737083774c7faf0393afcbb6acbe47d3918069c24c855d5"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r06/article.mdx",
+              "sha256": "360fb9307b3f296f4a43e40117c70069e0fd3638795bf00877f13ed1103030ca"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-keisan/article.mdx",
+              "sha256": "653a3384f764ccf52db494ca7b810c680dc16a8f11518b39811c631294145133"
+            },
+            {
+              "path": "content/site/surveyor/primary-r05/article.mdx",
+              "sha256": "45433ff728be23ef8e5fa21e8a6d1119d7766dbcb7e298d84e617a1d95816752"
+            },
+            {
+              "path": "content/site/surveyor/primary-r07/article.mdx",
+              "sha256": "0989b01118f8d4e9d43119e4c7de12a66fa665cb697f91339addba5d1dd5dce7"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
@@ -46839,21 +47070,46 @@
           "sourceId": "surveyor-calc-zukei-2026",
           "id": "surveyor-calc-zukei-2026:08",
           "need": "測量士の計算「複合計算」を、図から式を選んで解く",
-          "content": "unreviewed",
-          "evidenceLevel": "topic-map",
-          "reason": "章の構成と原本がそろっていることは確認済み。本文の文字起こしと、サイトの記事との照合がまだ。",
+          "content": "partial",
+          "evidenceLevel": "body-reviewed",
+          "reason": "2026-12-25、4問の型を照合。途中式つきで扱う0・考え方だけ3・扱いなし1。不足の型は DN-1358。",
           "locators": [
             "紙版 203〜212 頁（第8章）"
           ],
           "visual": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
           "derivative": {
             "decision": "unreviewed",
-            "reason": "照合の前なので未判断。"
+            "reason": "不足の型を書くときに決める。"
           },
-          "artifacts": [],
+          "artifacts": [
+            {
+              "path": "content/site/surveyor/gogo-r04/article.mdx",
+              "sha256": "a858ac60ae977b328737083774c7faf0393afcbb6acbe47d3918069c24c855d5"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r05/article.mdx",
+              "sha256": "fd02dc8f985c18bd98ddb727b2e6a19a7d00e89753a5fdf67bd64ebbb130027e"
+            },
+            {
+              "path": "content/site/surveyor/gogo-r06/article.mdx",
+              "sha256": "360fb9307b3f296f4a43e40117c70069e0fd3638795bf00877f13ed1103030ca"
+            },
+            {
+              "path": "content/site/surveyor/gozen-r08/article.mdx",
+              "sha256": "96a624d8db212f39b4c7e86de8da0836f2083b00d61704891f62de811ade4240"
+            },
+            {
+              "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx",
+              "sha256": "d9a14812ccb7f2ac131f996c0f1b5ce90a64aea6d066eb724d2c90e5c46744c9"
+            },
+            {
+              "path": "content/site/surveyor/primary-r06/article.mdx",
+              "sha256": "a0c71676f817e2f494005156ca6921076f7f634d8636aa6c09a1ff4ad0d267da"
+            }
+          ],
           "backlogIds": [
             "DN-1358"
           ]
