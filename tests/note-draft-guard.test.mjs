@@ -20,6 +20,13 @@ test('状態を読めない・下書きの欄が無いときは「下書き無�
   await requireNoStrayDraft({}, 'n000000', { read: async () => ({ status: 'published', hasDraft: false }) });
 });
 
+test('下書きの続きを公開できる CLI は、止めるときに指定の仕方を示し、追記だけでは素通りさせない', async () => {
+  const read = async () => ({ status: 'published', hasDraft: true });
+  await assert.rejects(requireNoStrayDraft({}, 'n000000', { read, hint: '--allow-draft を足す' }), /--allow-draft を足す/);
+  const cta = readFileSync(join(REPO_ROOT, 'scripts/note/note-append-cta.mjs'), 'utf8');
+  assert.match(cta, /const ALLOW_DRAFT = SAVE_ONLY && argv\.includes\('--allow-draft'\)/);
+});
+
 test('公開中の記事の編集画面を開いて更新する処理は、すべて下書きの検査を通す', () => {
   // 開いても公開しない・記事を消す・新しく公開する処理は対象外
   const exempt = new Set(['note-publish.mjs', 'note-publish-discover.mjs', 'note-delete-note.mjs']);

@@ -100,3 +100,10 @@ test('保存を拒否するブラウザでも、記事が開き、配色を切�
   await toggle.click();
   await expect.poll(dark).toBe(!before);
 });
+
+test('幅 188px（400% 拡大に近い幅）でも、トップの新着記事が横にはみ出さない', async ({ page }) => {
+  await page.setViewportSize({ width: 188, height: 700 });
+  await page.goto('/');
+  await expect(page.locator('main [data-thumb-frame]').first()).toBeAttached();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(188);
+});

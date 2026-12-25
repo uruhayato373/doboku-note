@@ -88,7 +88,7 @@ try {
   console.log('[1] account gate OK');
 
   // エディタ（--draft-only で下書きに付けた続きは、中身を確かめたうえで --allow-draft を付けて開く）
-  if (MUTATE && !argv.includes('--allow-draft')) await requireNoStrayDraft(ctx, NOTE);
+  if (MUTATE && !argv.includes('--allow-draft')) await requireNoStrayDraft(ctx, NOTE, { hint: '--draft-only で付けた続きなら、中身を編集画面で確かめて --allow-draft を足す' });
   await page.goto(`https://editor.note.com/notes/${NOTE}/edit/`, { waitUntil: 'domcontentloaded', timeout: 60000 }); await sleep(3000);
   try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); }
   catch { console.error('ABORT: editor not loaded'); await ctx.close(); process.exit(3); }

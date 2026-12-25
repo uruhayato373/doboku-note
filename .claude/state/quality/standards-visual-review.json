@@ -112,6 +112,30 @@
       "chapters": 1,
       "pass": 1,
       "fail": 0
+    },
+    {
+      "runId": "20261225T043502Z",
+      "at": "2026-12-25T04:37:39.359Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 0,
+      "fail": 1
+    },
+    {
+      "runId": "20261225T043502Z",
+      "at": "2026-12-25T04:37:54.187Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 0,
+      "fail": 1
+    },
+    {
+      "runId": "20261225T043502Z",
+      "at": "2026-12-25T04:38:10.247Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 0,
+      "fail": 1
     }
   ],
   "chapters": {
@@ -1595,6 +1619,68 @@
       ],
       "deterministic": [],
       "ticket": null
+    },
+    "tohoku/reference/16-1": {
+      "outputSha256": "3cd99dc668faf18207bbf8a415d9d535def899e9bbaab63c5dc747c92bbc96a7",
+      "verdict": "fail",
+      "reviewedAt": "2026-12-25T04:38:10.245Z",
+      "runId": "20261225T043502Z",
+      "urls": [
+        "https://doboku-note.com/standards/tohoku/reference/16-1"
+      ],
+      "findings": [
+        {
+          "severity": "major",
+          "type": "figure",
+          "detail": "保安施設標準様式図の「様式および標準寸法」行が空欄で、原本 p360〜p368 にある標識・標示板・保安灯・コーン等の姿図と寸法が画面に無い。table-02〜table-11 と page-02 が該当する（⑩⑪の「小型 大型」や⑬の「または」だけが残る）。注の中の矢印記号も抜け、「矢印｢ ｣」「または の文字」になっている（table-08、原本 p365）。",
+          "shot": "table-02.png",
+          "sourcePage": 360
+        },
+        {
+          "severity": "major",
+          "type": "figure",
+          "detail": "第3の表の「記号」列で、原本 p356・p357 にある照明灯・保安灯・歩道柵・バリケード・保安要員・交通誘導員・標識搭載車・簡易信号機の図記号が空欄になっている（page-01 の第3の表。照明灯・保安灯の表は table-01）。標準図の凡例として読めない。",
+          "shot": "table-01.png",
+          "sourcePage": 356
+        },
+        {
+          "severity": "major",
+          "type": "figure",
+          "detail": "原本 p388〜p393 の「保安施設の設置・撤去手順（案）」の配置図がすべて画面に無く、図中の吹き出しや「工事予告掲示板」の文字だけが順序の崩れた段落として並んでいる（page-07、page-08）。どの位置で何をする手順かが読めない。",
+          "shot": "page-07.png",
+          "sourcePage": 388
+        },
+        {
+          "severity": "major",
+          "type": "text",
+          "detail": "備考の体感マット記号（丸囲みの「体」）が抜け、「は体感マット。」だけになっている。A−1〜A−3、C−1、C−2、E−2、F−3、H−1、H−2 の備考が該当する（page-03〜page-05。原本 p370〜p375、p377〜p380）。",
+          "shot": "page-04.png",
+          "sourcePage": 374
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "A−2・A−3 の備考付近に「作」「業」の1字ずつの段落や項目途中の「備 考」が混じり、A−4・F−3 の後にも「備 考」が残る。標準図の題名にも「Ａ −３ 型標 準図」のような不自然な空白がある。",
+          "shot": "page-03.png",
+          "sourcePage": 371
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "原本のページ番号（−356−、ー377ー、ー378ー など）が本文や文の途中に出ている。第4(3)の文は「（白 紙）」の段落で分断されている。",
+          "shot": "page-07.png",
+          "sourcePage": 386
+        },
+        {
+          "severity": "minor",
+          "type": "figure",
+          "detail": "標準図 figure-14〜figure-24（原本 p370〜p380）は本文幅では寸法や記号の文字が小さく、拡大しないと読みにくい。11枚とも欠け・向きの誤り・題名との取り違えは見当たらない。",
+          "shot": "figure-14.png",
+          "sourcePage": 370
+        }
+      ],
+      "deterministic": [],
+      "ticket": "DN-1543"
     }
   }
 }
