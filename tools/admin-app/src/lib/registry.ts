@@ -1,8 +1,9 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join, relative, sep } from 'node:path';
+import { join, relative } from 'node:path';
 import matter from 'gray-matter';
 import { repoPath } from './repo-root';
 import { listFiles } from '../../../../scripts/lib/fs-walk.mjs';
+import { toPosix } from '../../../../scripts/lib/posix-path.mjs';
 
 /**
  * registry.ts — .claude/agents/*.md と .claude/skills/**\/SKILL.md の
@@ -33,8 +34,6 @@ export interface RegistryResult<T> {
   items: T[];
   errors: string[];
 }
-
-const toPosix = (p: string) => p.split(sep).join('/');
 
 function firstLine(s: unknown): string {
   return String(s ?? '')

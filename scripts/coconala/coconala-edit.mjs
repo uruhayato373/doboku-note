@@ -25,7 +25,8 @@ import { join } from 'node:path';
 import {
   ROOT, launchContext, waitForLogin, assertAccount, sleep, readCatalog, readListings, writeBackCatalog, resolveImagePath,
 } from '../lib/coconala-session.mjs';
-import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageSlots, readImageKeys, judgeImageReplace, listSubmitButtons, readServiceForm, diffServiceFields, readEmptyRequiredGroups } from '../lib/coconala-form.mjs';
+import { fillServiceForm, submitForm, uploadImage, replaceImage, readImageKeys, listSubmitButtons, readServiceForm, readEmptyRequiredGroups } from '../lib/coconala-form.mjs';
+import { judgeImageReplace, judgeReadBack, isServiceEditUrl } from '../lib/coconala-read-back.mjs';
 import { judgeFillResult } from '../lib/coconala-fill-judge.mjs';
 
 const argv = process.argv.slice(2);
@@ -110,7 +111,7 @@ try {
   let beforeFirstImage = null;
   // 画像アップロード（--image）。IMAGE_ONLY なら本文フィールドは触らない（画像だけ更新）。
   if (IMAGE_ABS && LIVE_DRY_RUN) {
-    const slots = await readImageSlots(page);
+    const slots = await readImageKeys(page); // 今の画面（media-tile）と旧画面の両方を数える
     console.log(`[edit] dry-run 画像: 現在 ${slots.length} 枚 → ${REPLACE_IMAGE ? '差し替え' : '追加'}予定 ${IMAGE_ABS}（未実行）`);
   } else if (IMAGE_ABS) {
     if (REPLACE_IMAGE) beforeFirstImage = (await readImageKeys(page))[0] || null;
@@ -158,25 +159,26 @@ try {
     await page.goto(`https://coconala.com/mypage/services/${numericId}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
     try { await page.waitForLoadState('networkidle', { timeout: 15000 }); } catch {}
     await sleep(3000);
-    const diffs = diffServiceFields(fields, await readServiceForm(page));
-    readBack = diffs.length ? 'mismatch' : 'ok';
-    if (diffs.length) {
-      console.error(`[edit] ★保存後に読み直すと、${diffs.length} 欄が正本と違う（送信は成功と出たが反映されていない）:`);
-      for (const d of diffs) console.error(`    - ${d.field}: 正本「${d.want}」／画面「${d.got}」`);
+    const back = judgeReadBack({ url: page.url(), numericId, fields, read: await readServiceForm(page).catch(() => null) });
+    readBack = back.ok ? 'ok' : 'mismatch';
+    if (!back.ok) {
+      console.error(`[edit] ★保存後の読み直しが合わない（送信は成功と出たが、反映を確かめられない）: ${back.reason}`);
+      for (const d of back.diffs) console.error(`    - ${d.field}: 正本「${d.want}」／画面「${d.got}」`);
       r.ok = false;
-    } else console.log('[edit] 保存後に読み直し: 入れた文字の欄はすべて正本どおり');
+    } else console.log(`[edit] 保存後に読み直し: ${back.compared.length} 欄（${back.compared.join('・')}）が正本どおり${back.unchecked.length ? `。照合していない欄: ${back.unchecked.join('・')}（画面で確かめる）` : ''}`);
   }
   // 画像の差し替えは、保存後に読み直して 1 枚だけ・先頭が新しいことを確かめる（ok:true だけでは古い画像が残っていた・DN-1142）
   let imageCheck = null;
-  if (COMMIT && r.ok && REPLACE_IMAGE && IMAGE_ABS) {
+  if (COMMIT && r.ok && IMAGE_ABS && REPLACE_IMAGE) {
     await sleep(3000);
     await page.goto(`https://coconala.com/mypage/services/${numericId}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
     try { await page.waitForLoadState('networkidle', { timeout: 15000 }); } catch {}
     await sleep(3000);
-    const j = judgeImageReplace({ beforeFirst: beforeFirstImage, after: await readImageKeys(page) });
+    const onTarget = isServiceEditUrl(page.url(), numericId);
+    const j = onTarget ? judgeImageReplace({ beforeFirst: beforeFirstImage, after: await readImageKeys(page) }) : { ok: false, reason: '対象の出品の編集画面を開き直せない' };
     imageCheck = j.ok ? 'ok' : 'mismatch';
     if (j.ok) console.log('[edit] 保存後に画像を読み直し: 1 枚だけ・先頭は新しい画像');
-    else { console.error(`[edit] ★画像の差し替えが反映されていない: ${j.reason}`); process.exitCode = 1; }
+    else { console.error(`[edit] ★画像の差し替えが反映されていない: ${j.reason}`); r.ok = false; }
   }
   if (!r.ok) process.exitCode = 2;
   console.log('RESULT:', JSON.stringify({ service: SERVICE, id: numericId, mode: COMMIT ? 'commit' : r.dryRun ? 'dry-run' : 'draft', ok: r.ok, readBack, imageCheck }));

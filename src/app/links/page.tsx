@@ -51,6 +51,23 @@ function ProductRow({ product, image }: { product: LearningProduct; image?: Lead
   );
 }
 
+/** 添削の選び方。自習で足りる人には勧めない（受付中のものだけを材料にする） */
+function SupportGuide({ support }: { support: LearningProduct[] }) {
+  const single = support.some((product) => product.plan === 'single');
+  const monthly = support.some((product) => product.plan === 'monthly');
+  if (!single && !monthly) return null;
+  return (
+    <div className="px-4 py-3 text-xs leading-relaxed text-(--ink-muted)">
+      <p className="font-bold text-(--ink)">答案を人に見てもらうか迷ったら</p>
+      <ul className="mt-1 list-disc space-y-1 pl-4">
+        <li>見本と比べて自分で直せる：無料ページと教材で続ける</li>
+        {single && <li>どこが弱いか知りたい：1本だけ出す単発（診断は書き換え案が付かない）</li>}
+        {monthly && <li>書き直しまで続けて見てほしい：月額（毎月自動で更新、使わない分は繰り越せない）</li>}
+      </ul>
+    </div>
+  );
+}
+
 function QualificationCard({ exam }: { exam: LearningQualification }) {
   const mainNote = exam.materials.find((product) => product.channel === 'note');
   const mainBook = exam.materials.find((product) => product.channel === 'kindle');
@@ -98,6 +115,7 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
           </a>
         )}
         {featured.filter((product) => product !== exam.featured).map((product) => <ProductRow key={product.id} product={product} image={imageFor(product.id)} />)}
+        <SupportGuide support={exam.support} />
         {exam.support.map((product) => <ProductRow key={product.id} product={product} />)}
       </div>
       {remaining.length > 0 && (

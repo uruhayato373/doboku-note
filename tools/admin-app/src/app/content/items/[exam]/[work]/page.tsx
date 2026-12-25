@@ -1,10 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
-import {
-  DataTable, DetailSheet, DetailText, type DataTableColumn, type DataTableRow,
-  PanelCard, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableRow, type Tone,
-} from '@/components/admin';
+import { DataTable, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, PanelCard, StatusBadge, type Tone, KeyValueTable } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import CopyButton from '@/components/CopyButton';
 import {
@@ -29,15 +26,6 @@ const STATUS_TONE: Record<string, Tone> = {
 };
 const flagTone = (f: string): Tone => (f === '要復元' ? 'bad' : f === '承認待ち' ? 'info' : 'warn');
 
-function Row({ k, v }: { k: string; v: ReactNode }) {
-  return (
-    <TableRow>
-      <TableHead className="w-40 align-top font-normal text-muted-foreground">{k}</TableHead>
-      <TableCell className="whitespace-normal">{v}</TableCell>
-    </TableRow>
-  );
-}
-
 const SUBTITLE_COLUMNS: DataTableColumn[] = [
   { key: 'start', label: '開始' },
   { key: 'end', label: '終了' },
@@ -51,7 +39,7 @@ function MissingNote({ examId, workId }: { examId: string; workId: string }) {
   return (
     <span className="flex flex-wrap items-center gap-2">
       <StatusBadge tone="bad">要復元</StatusBadge>
-      <code className="text-xs">{cmd}</code>
+      <code className="min-w-0 text-xs [overflow-wrap:anywhere]">{cmd}</code>
       <CopyButton text={cmd} label="コマンドをコピー" />
     </span>
   );
@@ -73,11 +61,7 @@ function MediaBlock({ m, detail, examId, workId }: { m: ItemMedia; detail: Media
             {detail.metrics.notes.map((n, i) => <li key={i}>{n}</li>)}
           </ul>
         ) : null}
-        <TableFrame>
-          <TableBody>
-            {detail.metrics.rows.map((r) => <Row key={r.key} k={r.key} v={r.value} />)}
-          </TableBody>
-        </TableFrame>
+        <KeyValueTable items={detail.metrics.rows.map((r) => ({ label: r.key, value: r.value }))} />
       </>
     ) : m.availability === 'missing' || detail.textMissing ? <MissingNote examId={examId} workId={workId} /> : <span className="text-sm text-muted-foreground">中身を読めない</span>;
   } else if (m.role === 'subtitles') {
@@ -138,23 +122,23 @@ function Publication({ p, detail, examId, workId }: { p: ItemPublication; detail
         {p.flags.map((x) => <StatusBadge key={x} tone={flagTone(x)}>{x}</StatusBadge>)}
       </div>
 
-      <TableFrame>
-        <TableBody>
-          <Row k="公開予定（JST）" v={p.publishAtJst ?? '—'} />
-          <Row k="アカウント" v={p.account} />
-          {p.stopReason ? <Row k="止めた理由" v={p.stopReason} /> : null}
-          <Row
-            k="外部 ID・URL"
-            v={p.platform?.id || p.platform?.url ? (
+      <KeyValueTable
+        items={[
+          { label: '公開予定（JST）', value: p.publishAtJst ?? '—' },
+          { label: 'アカウント', value: p.account },
+          ...(p.stopReason ? [{ label: '止めた理由', value: p.stopReason }] : []),
+          {
+            label: '外部 ID・URL',
+            value: p.platform?.id || p.platform?.url ? (
               <>
                 {p.platform.id ? <code>{p.platform.id}</code> : null}
                 {p.platform.privacy ? <> <StatusBadge tone="neutral">{p.platform.privacy}</StatusBadge></> : null}
                 {p.platform.url ? <> <a href={p.platform.url} target="_blank" rel="noopener noreferrer">開く</a></> : null}
               </>
-            ) : '—'}
-          />
-        </TableBody>
-      </TableFrame>
+            ) : '—',
+          },
+        ]}
+      />
 
       <div className="flex flex-col gap-4">
         <h3 className="m-0 font-semibold">表紙・コンテンツ画像・動画</h3>
@@ -179,25 +163,25 @@ function Publication({ p, detail, examId, workId }: { p: ItemPublication; detail
       <div className="flex flex-col gap-1">
         <h3 className="m-0 font-semibold">文面</h3>
         {copy ? (
-          <TableFrame>
-            <TableBody>
-              {copy.title ? <Row k="タイトル" v={copy.title} /> : null}
-              {copy.description ? <Row k="説明" v={<pre className="m-0 whitespace-pre-wrap text-sm">{copy.description}</pre>} /> : null}
-              {copy.tags?.length ? <Row k="タグ" v={copy.tags.join(' / ')} /> : null}
-              {copy.caption ? <Row k="キャプション" v={<pre className="m-0 whitespace-pre-wrap text-sm">{copy.caption}</pre>} /> : null}
-              {copy.text ? <Row k="本文" v={<pre className="m-0 whitespace-pre-wrap text-sm">{copy.text}</pre>} /> : null}
-            </TableBody>
-          </TableFrame>
+          <KeyValueTable
+            items={[
+              ...(copy.title ? [{ label: 'タイトル', value: copy.title }] : []),
+              ...(copy.description ? [{ label: '説明', value: <pre className="m-0 whitespace-pre-wrap text-sm">{copy.description}</pre> }] : []),
+              ...(copy.tags?.length ? [{ label: 'タグ', value: copy.tags.join(' / ') }] : []),
+              ...(copy.caption ? [{ label: 'キャプション', value: <pre className="m-0 whitespace-pre-wrap text-sm">{copy.caption}</pre> }] : []),
+              ...(copy.text ? [{ label: '本文', value: <pre className="m-0 whitespace-pre-wrap text-sm">{copy.text}</pre> }] : []),
+            ]}
+          />
         ) : <p className="text-sm text-muted-foreground">文面を読めない。</p>}
       </div>
 
       <div className="flex flex-col gap-1">
         <h3 className="m-0 font-semibold">承認</h3>
-        <TableFrame>
-          <TableBody>
-            <Row
-              k="画面確認"
-              v={
+        <KeyValueTable
+          items={[
+            {
+              label: '画面確認',
+              value: (
                 <>
                   <StatusBadge tone={p.approval.visual.valid ? 'good' : 'warn'}>{p.approval.visual.status}</StatusBadge>
                   {p.approval.visual.at ? <> {fmtJstAt(p.approval.visual.at)}</> : null}
@@ -206,11 +190,11 @@ function Publication({ p, detail, examId, workId }: { p: ItemPublication; detail
                   </div>
                   {p.approval.visual.reason ? <div className="text-sm">無効の理由: {p.approval.visual.reason}</div> : null}
                 </>
-              }
-            />
-            <Row
-              k="最終承認"
-              v={
+              ),
+            },
+            {
+              label: '最終承認',
+              value: (
                 <>
                   <StatusBadge tone={p.approval.final.valid ? 'good' : 'warn'}>
                     {p.approval.final.valid ? '有効' : p.approval.final.by ? '無効' : '未承認'}
@@ -221,10 +205,10 @@ function Publication({ p, detail, examId, workId }: { p: ItemPublication; detail
                   </div>
                   {p.approval.final.reason ? <div className="text-sm">無効の理由: {p.approval.final.reason}</div> : null}
                 </>
-              }
-            />
-          </TableBody>
-        </TableFrame>
+              ),
+            },
+          ]}
+        />
       </div>
 
       {p.commands.length ? (
@@ -233,7 +217,7 @@ function Publication({ p, detail, examId, workId }: { p: ItemPublication; detail
           {p.commands.map((c) => (
             <div key={c.cmd} className="flex flex-wrap items-center gap-2 text-sm">
               <span>{c.label}</span>
-              <code className="text-xs">{c.cmd}</code>
+              <code className="min-w-0 text-xs [overflow-wrap:anywhere]">{c.cmd}</code>
               <CopyButton text={c.cmd} label="コピー" />
             </div>
           ))}
@@ -267,12 +251,12 @@ export default async function ItemDetailPage({ params }: { params: Promise<{ exa
       </p>
 
       <PanelCard title="作品" className="mb-4">
-        <TableFrame>
-          <TableBody>
-            <Row k="kind" v={w.work.kind + (w.work.format ? `・${w.work.format}` : '')} />
-            <Row k="QA" v={qa ? `平均 ${qa.avg ?? '—'} · ブロック ${qa.blocks ?? '—'} · ${fmtJstAt(qa.at)} ${qa.by ?? ''}` : '—'} />
-          </TableBody>
-        </TableFrame>
+        <KeyValueTable
+          items={[
+            { label: 'kind', value: w.work.kind + (w.work.format ? `・${w.work.format}` : '') },
+            { label: 'QA', value: qa ? `平均 ${qa.avg ?? '—'} · ブロック ${qa.blocks ?? '—'} · ${fmtJstAt(qa.at)} ${qa.by ?? ''}` : '—' },
+          ]}
+        />
       </PanelCard>
 
       {w.candidateMedia.length ? (

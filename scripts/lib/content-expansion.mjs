@@ -2,6 +2,8 @@ import { readFileSync, existsSync, realpathSync } from 'node:fs';
 import { resolve, relative, isAbsolute, sep } from 'node:path';
 import { createHash } from 'node:crypto';
 import { readDataset } from './dataset-io.mjs';
+import { listFiles } from './fs-walk.mjs';
+import { toPosix } from './posix-path.mjs';
 
 export const EXPANSION_PATH = '.claude/state/content-expansion.json';
 export const CONTENT_DECISIONS = ['covered', 'partial', 'unreviewed', 'blocked', 'excluded'];
@@ -130,18 +132,15 @@ export function expansionReport(root, data = loadExpansion(root), registry = nul
  */
 export async function linkedProductsByUnit(root, report) {
   const { slugFromKey } = await import('./url-normalization.mjs');
-  const { readdirSync } = await import('node:fs');
-  const { join } = await import('node:path');
+  const { join, relative } = await import('node:path');
   const urlRe = /https?:\/\/(?:www\.)?doboku-note\.com(\/(?:exam|practice|standards|topics|laws|docs)\/[A-Za-z0-9/_-]+)/g;
   const bySlug = new Map();
   const walk = (rel) => {
-    let entries;
-    try { entries = readdirSync(join(root, rel), { withFileTypes: true }); } catch { return; }
-    for (const d of entries) {
-      const child = `${rel}/${d.name}`;
-      if (d.isDirectory()) { if (!d.name.startsWith('_archive')) walk(child); continue; }
-      if (!/\.mdx?$/.test(d.name)) continue;
-      const text = readFileSync(join(root, child), 'utf8');
+    const dir = join(root, rel);
+    const found = listFiles(dir, { allowMissing: true, skipDir: (_path, name) => name.startsWith('_archive'), match: (_path, name) => /\.mdx?$/.test(name) });
+    for (const file of found) {
+      const child = `${rel}/${toPosix(relative(dir, file))}`;
+      const text = readFileSync(file, 'utf8');
       for (const m of text.matchAll(urlRe)) {
         const slug = slugFromKey(m[1]);
         if (!slug) continue;

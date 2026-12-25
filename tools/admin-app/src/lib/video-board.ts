@@ -43,7 +43,7 @@ export interface VideoPackBoard {
 /** 動画パックの資格（registry の資格 id）の短い表示名。registry のごく短い名前（badgeLabel）を引く（写さない） */
 export const examLabel = (id: string): string => qualificationBadgeLabel(registry, id);
 
-/** ステージ → バッジ色（globals.css の badge good/warn/bad/neutral） */
+/** ステージ → 状態の色（StatusBadge の tone） */
 export function stageClass(stage: string | null): string {
   switch (stage) {
     case 'published':

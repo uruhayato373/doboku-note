@@ -34,29 +34,13 @@ import { join, resolve } from 'node:path';
 
 import { renderSlide } from '#lib/sns-common/slide-render.mjs';
 import { SNS_CONTENT_ROOT } from '../lib/repository-paths.mjs';
+import { parseLooseFlags } from '../lib/cli-args.mjs';
 
 const IG_BASE = join(SNS_CONTENT_ROOT, 'instagram');
 const HIGHLIGHTS_BASE = join(IG_BASE, 'highlights');
 
 const WIDTH = 1080;
 const HEIGHT = 1920;
-
-function parseArgs(argv) {
-  const out = {};
-  for (let i = 0; i < argv.length; i++) {
-    if (argv[i].startsWith('--')) {
-      const key = argv[i].slice(2);
-      const next = argv[i + 1];
-      if (next !== undefined && !next.startsWith('--')) {
-        out[key] = next;
-        i++;
-      } else {
-        out[key] = true;
-      }
-    }
-  }
-  return out;
-}
 
 async function generateOne(packDir) {
   const slideDataPath = join(packDir, 'slide-data.json');
@@ -122,7 +106,7 @@ async function generateOne(packDir) {
 }
 
 async function main() {
-  const args = parseArgs(process.argv.slice(2));
+  const args = parseLooseFlags(process.argv.slice(2));
 
   let targets = [];
   if (args.all) {

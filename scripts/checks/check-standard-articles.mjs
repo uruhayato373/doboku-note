@@ -38,7 +38,7 @@ import { loadManifest as loadAssetManifest } from '../lib/asset-storage.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { chapterPreambleText, sectionPageMarkdown, splitChapterBySection } from '../../src/lib/standards-section-split.mjs';
 import { stripAmendmentBlocks } from '../lib/standards-amendments.mjs';
-import { figureImagePath, figureImageSrc, figureKey, figureRefsOf, isTableGroupFigure, loadFigureLedger, tableFiguresOf, validateFigureEntry } from '../lib/standards-figures.mjs';
+import { figureImagePath, figureImageSrc, figureKey, figureRefsOf, isAnchoredFigure, isTableGroupFigure, loadFigureLedger, tableFiguresOf, validateFigureEntry } from '../lib/standards-figures.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
@@ -554,6 +554,18 @@ function checkFigures(def, { manifest, agencyId, documentId, overrides }) {
     const { text } = presentationOf.has(entry.chapterId) ? readChapterFile(agencyId, documentId, presentationOf.get(entry.chapterId)) : { text: null };
     const count = text === null ? 0 : text.split(figureImageSrc(documentKey, entry.file)).length - 1;
     if (count !== 1) violations.push(`${where}: 表の表示に ${count} 回出ている（1 回のはず。tableGroup の番号を確かめる）`);
+    if (!existsSync(figureImagePath(documentKey, entry.file))) violations.push(`${where}: img/${entry.file} の実体が無い`);
+    else if (count === 1) images += 1;
+  }
+  // 置き場所を行で指す図（anchor）は、章記事に 1 回だけ出る（場所は生成器が決め、行が無ければ生成が止まる）
+  for (const entry of entries.filter(isAnchoredFigure)) {
+    refs += 1;
+    used.add(entry);
+    const where = `台帳 ${entry.chapterId} p${entry.sourceRef}「${entry.caption}」`;
+    const chapter = manifest.chapters.find((ch) => ch.chapterId === entry.chapterId);
+    const { text } = chapter ? readChapterFile(agencyId, documentId, chapter.file) : { text: null };
+    const count = text === null ? 0 : text.split(`"${figureImageSrc(documentKey, entry.file)}"`).length - 1;
+    if (count !== 1) violations.push(`${where}: 章記事に ${count} 回出ている（1 回のはず。章記事を作り直す）`);
     if (!existsSync(figureImagePath(documentKey, entry.file))) violations.push(`${where}: img/${entry.file} の実体が無い`);
     else if (count === 1) images += 1;
   }

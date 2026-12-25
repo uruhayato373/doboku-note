@@ -33,6 +33,7 @@ import {
   REPORT_LOG_NOTES,
   normalizeA8ResultCsv,
 } from "../lib/a8-report-csv.mjs";
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 const STATE_DIR = datasetDir("a8.ui-raw");
 const REPORT_LOG = datasetPath("a8.report-log");
@@ -47,19 +48,19 @@ const BUCKET = {
 };
 
 function parseArgs() {
-  const a = process.argv.slice(2);
-  const opts = { latest: false, run: null, dryRun: false };
-  for (let i = 0; i < a.length; i++) {
-    if (a[i] === "--latest") opts.latest = true;
-    else if (a[i] === "--dry-run") opts.dryRun = true;
-    else if (a[i] === "--run") opts.run = a[++i];
-    else {
+  const opts = parseCliArgs(
+    { latest: { type: 'boolean' }, 'dry-run': { type: 'boolean' }, run: { type: 'string' } },
+    process.argv.slice(2),
+    {
+      inline: false,
       // 知らない引数（--help の打ち間違い等）で黙って取り込みを走らせない（2026-09-26: --help で
       // 古い手元 run を取り込み、SSOT を書き換えた）
-      console.error(`未知の引数: ${a[i]}\n使い方: node scripts/affiliate/normalize-a8-csv.mjs [--latest | --run <dir>] [--dry-run]`);
-      process.exit(a[i] === "--help" || a[i] === "-h" ? 0 : 2);
-    }
-  }
+      onUnknown: (arg) => {
+        console.error(`未知の引数: ${arg}\n使い方: node scripts/affiliate/normalize-a8-csv.mjs [--latest | --run <dir>] [--dry-run]`);
+        process.exit(arg === "--help" || arg === "-h" ? 0 : 2);
+      },
+    },
+  );
   if (!opts.latest && !opts.run) opts.latest = true;
   return opts;
 }

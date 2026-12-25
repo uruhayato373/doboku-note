@@ -32,6 +32,7 @@ import { todayJst } from '../lib/jst-date.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { median } from '../lib/stats.mjs';
+import { sleepSync } from '../lib/sleep.mjs';
 
 const CONFIG_PATH = join(ROOT, datasetPath('config.competitors')); // 取得元ごとの枠 x
 
@@ -164,10 +165,6 @@ function computeDrift(current, previous) {
 }
 const fmt = (n) => (n == null ? '—' : n.toLocaleString('ja-JP'));
 
-function sleep(ms) {
-  spawnSync(process.execPath, ['-e', `setTimeout(()=>{}, ${ms})`], { timeout: ms + 2000 }); // 同期 jitter
-}
-
 function main() {
   if (!TW) {
     console.error('ERROR: twitter CLI（agent-reach）が見つかりません（~/.local/bin/twitter）。');
@@ -205,7 +202,7 @@ function main() {
       console.log(`   follower ${fmt(r.profile.followerCount)} / 総投稿 ${fmt(r.counts.tweetsTotal)} / ${pe.accountAgeYears}年 / ${pe.verified ? '認証済' : '一般'}`);
       console.log(`   更新: 30日${r.cadence.recent30}本 / 最新${r.cadence.latestDaysAgo ?? '—'}日前  エンゲージ平均${fmt(pe.avgEngagement)}(率${pe.engagementRate ?? '—'}%)`);
     }
-    sleep(1500 + Math.floor(now.getTime() % 1500)); // jitter 1.5〜3.0s（礼節・bot 足跡最小化）
+    sleepSync(1500 + Math.floor(now.getTime() % 1500)); // jitter 1.5〜3.0s（礼節・bot 足跡最小化）
   }
 
   const stamp = todayStamp();

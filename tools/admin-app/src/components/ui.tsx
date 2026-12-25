@@ -1,5 +1,4 @@
-import { Badge } from '@/components/ui/badge';
-import { FilterBar, FilterChip } from '@/components/admin';
+import { FilterBar, FilterChip, StatusBadge, type Tone } from '@/components/admin';
 import type { SnapshotFile } from '@/lib/snapshots';
 import { ageInDays } from '@/lib/snapshots';
 import { num } from '@/lib/format';
@@ -18,24 +17,15 @@ export function PageHead({ title, sub }: { title: string; sub?: string }) {
 
 /** スナップショットの鮮度バッジ（CI 週次: 8 日超で遅延=赤、なし=neutral）。 */
 export function Freshness({ snapshot }: { snapshot: SnapshotFile | null }) {
-  if (!snapshot) return <Badge variant="secondary">スナップショットなし</Badge>;
+  if (!snapshot) return <StatusBadge tone="info">スナップショットなし</StatusBadge>;
   const age = ageInDays(snapshot);
-  const cls =
-    age === null ? 'neutral' : age > 8 ? 'bad' : age > 1 ? 'warn' : 'good';
+  const tone: Tone = age === null ? 'info' : age > 8 ? 'bad' : age > 1 ? 'warn' : 'good';
   const label =
     age === null ? snapshot.stamp : age <= 0 ? '本日' : `${age}日前`;
-  const variant =
-    cls === 'bad'
-      ? 'destructive'
-      : cls === 'warn'
-        ? 'warning'
-        : cls === 'good'
-          ? 'success'
-          : 'secondary';
   return (
-    <Badge variant={variant} title={snapshot.file}>
+    <StatusBadge tone={tone} title={snapshot.file}>
       {label}
-    </Badge>
+    </StatusBadge>
   );
 }
 

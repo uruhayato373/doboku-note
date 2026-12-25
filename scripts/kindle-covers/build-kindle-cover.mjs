@@ -24,16 +24,13 @@ import satori from 'satori'
 import sharp from 'sharp'
 import { REPO_ROOT as REPO, FONTS_ROOT } from '../lib/repository-paths.mjs'
 import { ensureLocalFromVault } from '../lib/drive-vault.mjs'
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 const FONT_DIR = FONTS_ROOT
 const W = 1600, H = 2560
 
 function parseArgs(argv) {
-  const a = { spec: null, out: null }
-  for (let i = 0; i < argv.length; i++) {
-    if (argv[i] === '--spec') a.spec = argv[++i]
-    else if (argv[i] === '--out') a.out = argv[++i]
-  }
+  const a = parseCliArgs({ spec: { type: 'string' }, out: { type: 'string' } }, argv, { inline: false })
   if (!a.spec) throw new Error('--spec content/kindle/books/*/cover.json は必須')
   return a
 }

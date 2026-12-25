@@ -1,10 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { diffEditions, referenceImpact, standardReferences } from '../scripts/lib/standards-revision-impact.mjs';
+import { figuresNear, manuscriptImpact, productsContaining } from '../scripts/lib/standards-revision-materials.mjs';
 import { run } from '../scripts/reports/report-standards-revision-impact.mjs';
+import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
 // 基準の改定で読み直す記事を拾う道具の契約（架空の版）。取得失敗・比較 0 を「変更なし」にしない。
 
@@ -76,10 +78,63 @@ test('CLI: 存在しない版・空のフォルダは exit 1 で「検査不成�
   }
 });
 
+test('CLI: 条が増えただけの改定でも、その章へリンクする原稿を照合する', () => {
+  const chapters = join(REPO_ROOT, 'content/site/standards-articles/mlit/common/chapters');
+  const old = mkdtempSync(join(tmpdir(), 'standards-added-'));
+  try {
+    cpSync(chapters, old, { recursive: true });
+    const file = join(old, '1-1.md');
+    const text = readFileSync(file, 'utf8');
+    const next = text.replace(/^### 1-1-1-2 [\s\S]*?(?=^### )/mu, '');
+    assert.notEqual(next, text);
+    writeFileSync(file, next);
+    const report = JSON.parse(run({ argv: ['--old', old, '--json'], quiet: true }).stdout);
+    assert.deepEqual(report.changes.map((c) => [c.number, c.state]), [['1-1-1-2', 'added']]);
+    assert.ok(report.materials.checkedManuscripts > 0);
+  } finally {
+    rmSync(old, { recursive: true, force: true });
+  }
+});
+
 test('CLI: 同じ版どうしは全条を比べて変更 0（検査数を出す）', () => {
   const result = run({ argv: ['--old', 'content/site/standards-articles/mlit/common/chapters', '--json'], quiet: true });
   const report = JSON.parse(result.stdout);
   assert.equal(result.code, 0);
   assert.ok(report.compared > 1000 && report.references > 50, `条 ${report.compared}・参照 ${report.references}`);
   assert.deepEqual([report.changes, report.impacts], [[], []]);
+});
+
+test('分割: 旧条の文が 2 つの条に分かれたら両方を示し、片方に全部残るなら分割と呼ばない', () => {
+  const A = '受注者は、打込みに先立ち型枠と鉄筋の状態を点検し、異物を取り除かなければならない。';
+  const B = '受注者は、打ち終わったコンクリートを所定の期間、湿潤な状態に保たなければならない。';
+  const old = chapter(['1-3-6-4', '打設と養生', A + B]);
+  const split = diff(chapter(['1-3-6-4', '打設', A], ['1-3-6-5', '養生', B]), old);
+  assert.deepEqual(split.articles.get('1-3-6-4'), { state: 'split', to: ['1-3-6-4', '1-3-6-5'], title: '1-3-6-4 打設と養生' });
+  assert.equal(split.articles.has('1-3-6-5'), false);
+  assert.match(impact(split, '[条](/standards/mlit/common/1-3#1-3-6-4)').reasons[0], /1-3-6-4・1-3-6-5 に分かれた可能性/u);
+  assert.equal(state(diff(chapter(['1-3-6-4', '打設と養生', A + B + '記録を残す。'], ['1-3-6-5', '別', A]), old), '1-3-6-4'), 'changed');
+});
+
+test('分割: 旧版からほかの条にもある定型文は、分割先に数えない', () => {
+  const common = '受注者は、これにより難い場合は、設計図書に関して監督職員と協議しなければならない。';
+  const own = '受注者は、打込みの高さと順序を定めた計画書を、施工の前に作成しなければならない。';
+  const old = chapter(['1-3-6-4', '打設', own + common], ['1-3-6-5', '養生', common]);
+  assert.equal(state(diff(chapter(['1-3-6-4', '打設', own + '記録を残す。'], ['1-3-6-5', '養生', common]), old), '1-3-6-4'), 'changed');
+});
+
+test('未同定: 同じ本文の条が複数あるときは、移動先を 1 本に決めない', () => {
+  const result = diff(chapter(['1-3-7-1', '打設', LONG], ['1-3-8-1', '打設', LONG]), chapter(['1-3-6-4', '打設', LONG]));
+  assert.equal(state(result, '1-3-6-4'), 'unidentified');
+  assert.match(impact(result, '[条](/standards/mlit/common/1-3#1-3-6-4)').reasons[0], /未同定/u);
+});
+
+test('逆引き: 同じ節の図、条番号かリンクで結ばれた原稿、まとめ商品までをたどる', () => {
+  assert.deepEqual(figuresNear('## 問題 No.1\n![a](/x/a.svg)\n## 問題 No.2\n根拠\n![b](/x/b.svg)\n## 問題 No.3\n![c](/x/c.svg)', 4), ['/x/b.svg']);
+  const affected = { articles: new Set(['1-3-6-4']), pages: new Set(['/standards/mlit/common/1-3']) };
+  assert.equal(manuscriptImpact('共通仕様書 1-3-6-4 による。', affected).length, 1);
+  assert.equal(manuscriptImpact('電話 1-3-6-4 へ。\n仕様書 1-3-6-45 と 21-3-6-4', affected).length, 0);
+  assert.equal(manuscriptImpact('[条](https://doboku-note.com/standards/mlit/common/1-3#x)', affected).length, 1);
+  assert.equal(manuscriptImpact('/standards/mlit/common/1-3-6 と /standards/mlit/common/1-30', affected).length, 0);
+  const products = [{ id: 'single', members: ['a.md'] }, { id: 'pack', includes: ['single'] }, { id: 'all', includes: ['pack'] }, { id: 'other', members: ['b.md'] }];
+  assert.deepEqual(productsContaining(new Set(['a.md']), products).map((p) => p.id), ['single', 'pack', 'all']);
 });

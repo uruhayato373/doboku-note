@@ -130,11 +130,10 @@ function makeDescription({ scene, manifest, youtube, profile }) {
   const url = findPrimaryUrl(youtube.longform?.description, manifest.packId);
   return [
     `${firstSentence(scene.narration)}詳しい解説は、このShortの関連動画から確認できます。`,
-    '',
-    AUTHORITY_NOTICE,
-    '',
     '▼ 詳しい解説を見る',
     url,
+    '',
+    AUTHORITY_NOTICE,
     '',
     `${profile.tag} #試験対策 #Shorts`,
   ].join('\n');

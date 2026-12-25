@@ -10,12 +10,13 @@
  *
  * 検証内容:
  *   - /docs/{slug} の slug 存在（content/site 由来の有効 slug 集合）
+ *   - /exam/<資格>/<群>/<名>・/practice/<名> が公開 URL の表にあるか（非公開の記事が書いたものは見ない）
  *   - /category/{slug} の存在（src/config/categories.json）
  *   - #anchor 断片の存在（リンク先ページの見出し ID 集合と照合）
  *   - note.com の PLACEHOLDER リンク（未発売プレースホルダとして INFO 報告。HIGH に数えない）
  *
  * Usage:
- *   node check-links.mjs [--scope note|site|all] [--json] [--report <dir>]
+ *   node check-links.mjs [--scope note|site|all | --file <path>] [--json] [--report <dir>]
  *
  * 終了コード: HIGH（リンク切れ・アンカー切れ）が 1 件以上で 1
  */
@@ -42,6 +43,7 @@ function getArg(name, def = null) {
 const scope = getArg('--scope', 'all');
 const jsonOut = argv.includes('--json');
 const reportDir = getArg('--report', null);
+const onlyFile = getArg('--file', null);
 
 // 検証対象の静的ページ（有効なものだけ。これ以外の静的プレフィックスはリンク切れ扱い）
 const KNOWN_STATIC = new Set(['/', '/about', '/privacy', '/search']);
@@ -96,11 +98,13 @@ function findNoteFiles(dir) {
   return results;
 }
 
-const targets = [];
-if (scope === 'site' || scope === 'all') {
+const targets = onlyFile ? [path.resolve(onlyFile)] : [];
+if (onlyFile) {
+  // 1 本だけ見る（--scope は使わない）
+} else if (scope === 'site' || scope === 'all') {
   for (const f of siteFiles) targets.push(f.filePath);
 }
-if (scope === 'note' || scope === 'all') {
+if (!onlyFile && (scope === 'note' || scope === 'all')) {
   for (const fp of findNoteFiles(NOTE_DIR)) targets.push(fp);
 }
 
@@ -123,6 +127,9 @@ function normalizeHref(href) {
   if (/^\/(exam|practice|standards|topics|laws)\//.test(base)) {
     const slug = slugFromKey(base);
     if (slug) return { kind: 'docs', href: `/docs/${slug}${h.slice(base.length)}` };
+    // 記事の URL の形（/exam/<資格>/<群>/<名>・/practice/<名>）なのに公開 URL の表に無ければリンク切れ。
+    // 対象外にすると、群の名前を間違えたリンクが件数にも出ずに素通りする（2026-12-25 に測量士の記事で 20 件）
+    if (/^\/(exam(\/[^/]+){3}|practice\/[^/]+)\/?$/.test(base)) return { kind: 'route', href: h };
   }
   if (base === '/' || STATIC_PREFIX_RE.test(base)) return { kind: 'static', href: h };
   return null; // その他の内部パスは対象外（元スクリプトの挙動を踏襲）
@@ -152,6 +159,11 @@ function extractLinks(content) {
       const norm = normalizeHref(url);
       if (norm) links.push({ text: '', raw: url, kind: norm.kind, href: norm.href, line: lineNum });
     }
+  }
+  // JSX の href="/…"（<SeeAlso> など）
+  for (const m of content.matchAll(/\bhref=["'](\/[^"']+)["']/g)) {
+    const norm = normalizeHref(m[1]);
+    if (norm) links.push({ text: '', raw: m[1], kind: norm.kind, href: norm.href, line: content.slice(0, m.index).split('\n').length });
   }
   // JSX <RelatedKeywords items={[ ... ]} /> 内の slug を抽出（複数行ブロック対応）
   // ブロック単位で line 番号を保持するため、開始行を起点に内部の slug 行を計算
@@ -228,7 +240,9 @@ for (const filePath of targets) {
     linksChecked++;
     const base = { file: rel, line: link.line, text: link.text, href: link.raw };
 
-    if (link.kind === 'placeholder') {
+    if (link.kind === 'route') {
+      if (!/^published:\s*false\s*$/m.test(content)) findings.push({ ...base, severity: 'HIGH', status: 'BROKEN_ROUTE' });
+    } else if (link.kind === 'placeholder') {
       findings.push({ ...base, severity: 'INFO', status: 'PLACEHOLDER' });
     } else if (link.kind === 'docs') {
       const [slug, anchor] = link.href.replace('/docs/', '').split('#');

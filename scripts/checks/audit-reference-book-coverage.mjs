@@ -56,6 +56,7 @@ import { buildBriefs } from '../lib/book-coverage-briefs.mjs';
 import { expansionCommits, headSha } from '../lib/book-coverage-commits.mjs';
 import { loadReferenceSources } from '../lib/reference-sources.mjs';
 import { REPO_ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const require = createRequire(import.meta.url);
 const NAME = 'audit-reference-book-coverage';
@@ -379,13 +380,7 @@ function sitePool(source) {
   const missingDirs = [...dirs].filter((d) => !fs.existsSync(path.join(siteRoot, d)));
   if (missingDirs.length) throw new Error(`${source.id}: coverageSiteDirs の資格ディレクトリが content/site/ に無い: ${missingDirs.join(', ')}`);
   const articles = [];
-  const walk = (d) => {
-    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
-      const p = path.join(d, e.name);
-      if (e.isDirectory()) walk(p);
-      else if (e.name.endsWith('.mdx')) articles.push(p);
-    }
-  };
+  const walk = (d) => articles.push(...listFiles(d, { ext: '.mdx' }));
   walk(siteRoot);
   const parsed = [];
   for (const p of articles) {

@@ -19,6 +19,7 @@
  * 使い方:
  *   node scripts/note/note-append-cta.mjs --note <noteId> --text "<文章>" --url <magazineUrl>            # dry-run（安全・既定）
  *   node scripts/note/note-append-cta.mjs --note <noteId> --text "<文章>" --url <magazineUrl> --commit   # 実更新（公開に進む→更新する）
+ *   … --save-only --allow-draft --keep-boundary --commit   # 前回の追記が下書きにだけ残ったとき、中身を確かめてから公開する
  *
  * 前提: OS標準auth rootのnote profile が note.com/dobokunote にログイン済み
  *       （初回のみ `npm run note-edit-session` で手動ログイン）。
@@ -29,12 +30,14 @@ import { mkdirSync } from 'node:fs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
 const COMMIT = argv.includes('--commit');
 const FORCE = argv.includes('--force'); // 冪等スキップを無効化（中断ドラフト残骸の上書き等・原則使わない）
 const SAVE_ONLY = argv.includes('--save-only'); // 挿入せず、既存下書き（CTA配置済）の publish フローのみ実行
+const ALLOW_DRAFT = SAVE_ONLY && argv.includes('--allow-draft'); // 下書きの中身を編集画面で確かめたうえで公開する。追記では使えない（別の下書きに重ねて公開しない）
 const BEFORE_FIRST_H2 = argv.includes('--before-first-h2'); // 本文最初の H2 直前へ挿入（＝イントロ直後・冒頭の無料領域）
 const KEEP_BOUNDARY = argv.includes('--keep-boundary'); // 有料記事: 境界を動かさず既存を保持して更新（試験問題H2が無い記事用）
 
@@ -67,6 +70,7 @@ try {
   console.log('[1] account gate OK (dobokunote)');
 
   // 2. 既存記事の編集画面（/new ではない）
+  if (!ALLOW_DRAFT) await requireNoStrayDraft(ctx, NOTE, { hint: SAVE_ONLY ? '中身を編集画面で確かめたら --save-only に --allow-draft を足す' : null });
   await page.goto(`https://editor.note.com/notes/${NOTE}/edit`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(3500);
   try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); }

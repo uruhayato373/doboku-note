@@ -42,7 +42,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, writeSync, statSync
 import { join, basename } from 'node:path';
 import { createHash } from 'node:crypto';
 import { homedir } from 'node:os';
-import { fileSha256, recordUploaded } from '../lib/kindle-uploaded.mjs';
+import { epubTitle, epubTitleIssue, fileSha256, recordUploaded } from '../lib/kindle-uploaded.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { selectShelfRow } from '../lib/kdp-shelf-match.mjs';
@@ -105,6 +105,8 @@ if (ID && (MODE_SET_PRICE || MODE_UPDATE_COVER) && !hasSpec(ID)) {
     for (const [label, f] of requiredFiles) {
       if (!existsSync(f)) { console.error(`ABORT: ${label} が無い: ${f}\n（先に npm run sync-kindle-dist -- --downloads ${ID} で配置）`); process.exit(1); }
     }
+    const issue = epubTitleIssue(epubTitle(book.epub), book);
+    if (issue) { console.error(`ABORT: ${issue}\n（この id の原稿から作り直す。別の本の中身を上げない）`); process.exit(1); }
   }
   if (!book.catVerified) console.log(`[prep] ⚠ カテゴリー末端「${book.catLeaf}」は未検証。提出前に --diag-category で確認推奨`);
   console.log(`[prep] id=${ID} title="${(book.title || '').slice(0, 34)}" price=¥${book.price} mode=${COMMIT_PUBLISH ? 'PUBLISH(出版する)' : 'DRAFT(下書きのみ)'}`);

@@ -14,7 +14,7 @@ import { loadRegistry, orderedQualifications } from './qualification-registry.mj
 import { datasetPath } from './datasets.mjs';
 import { readDataset } from './dataset-io.mjs';
 import { classifyProduct } from '../../src/lib/product-classification.mjs';
-import { toLedgerProductId } from './sales-normalize.mjs';
+import { canonicalizeProductId, toLedgerProductId } from './sales-normalize.mjs';
 import { REPO_ROOT as ROOT } from './repository-paths.mjs';
 export { classifyProduct } from '../../src/lib/product-classification.mjs';
 
@@ -48,7 +48,8 @@ export function withSaleProducts(config, products) {
 
 /** 売上の productId に結びつく商品（products.json の note 商品）。結びつかない（単品記事など）は null */
 export function joinSaleProduct(config, productId) {
-  return config.saleProducts?.get(String(productId).replace(/^(article|membership):/, '')) ?? null;
+  // 台帳には改名前の id の行も残る（建設部門の必須I は 2 通り）。正規化してから引く
+  return config.saleProducts?.get(canonicalizeProductId(String(productId).replace(/^(article|membership):/, ''))) ?? null;
 }
 
 /** マスの資格を registry の展開中（portfolio: active）から付ける。product-lineup.json には資格を書かない */

@@ -56,7 +56,7 @@ test('「公開する」は完了画面へ進んだときだけ成功にする',
   assert.equal(isPublishDone('下書きで保存', 'https://coconala.com/mypage/services_lists'), true);
 });
 
-import { judgeImageReplace } from '../scripts/lib/coconala-form.mjs';
+import { judgeImageReplace } from '../scripts/lib/coconala-read-back.mjs';
 
 test('画像の差し替え判定: 1 枚だけで先頭が新しければ ok', () => {
   assert.equal(judgeImageReplace({ beforeFirst: 'old', after: ['new'] }).ok, true);

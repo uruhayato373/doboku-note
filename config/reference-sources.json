@@ -9474,10 +9474,7 @@
             "expectedPdfPages": 649,
             "section": "全巻"
           }
-        ],
-        "ocrPending": {
-          "backlogId": "DN-1358"
-        }
+        ]
       },
       "notes": "2026-12-02 に Google Drive の参考資料/資格試験/測量士(補) から原資料PDF/書籍 へコピーして登録。画像だけのPDF（機械OCRのみ・内部利用）。"
     },
@@ -12630,6 +12627,140 @@
       "origin": {
         "kind": "external",
         "url": "https://www.city.kawasaki.jp/templates/outline/cmsfiles/contents/0000008/8282/youryou.pdf"
+      }
+    },
+    {
+      "id": "freelance-transaction-act",
+      "title": "特定受託事業者に係る取引の適正化等に関する法律（フリーランス・事業者間取引適正化等法）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "505AC0000000025"
+      }
+    },
+    {
+      "id": "electrical-appliance-safety-act",
+      "title": "電気用品安全法",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "336AC0000000234"
+      }
+    },
+    {
+      "id": "biodiversity-activity-promotion-act",
+      "title": "地域における生物の多様性の増進のための活動の促進等に関する法律（地域生物多様性増進法）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "506AC0000000018"
+      }
+    },
+    {
+      "id": "recycling-upgrade-act",
+      "title": "資源循環の促進のための再資源化事業等の高度化に関する法律（再資源化事業等高度化法）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "506AC0000000041"
+      }
+    },
+    {
+      "id": "mhlw-guideline-customer-harassment",
+      "title": "カスタマーハラスメント防止の措置等の指針（令和8年厚生労働省告示第51号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mhlw.go.jp/content/11900000/001662584.pdf"
+      }
+    },
+    {
+      "id": "mhlw-guideline-jobseeker-harassment",
+      "title": "求職者等に対するセクシュアルハラスメント防止の措置等の指針（令和8年厚生労働省告示第52号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mhlw.go.jp/content/11900000/001662589.pdf"
+      }
+    },
+    {
+      "id": "watt-bit-report-1",
+      "title": "ワット・ビット連携官民懇談会取りまとめ1.0（総務省・経済産業省・2025年6月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/001014454.pdf"
+      }
+    },
+    {
+      "id": "ipa-jc-star",
+      "title": "セキュリティ要件適合評価及びラベリング制度（JC-STAR）（IPA）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/security/jc-star/index.html"
+      }
+    },
+    {
+      "id": "cisa-secure-by-design",
+      "title": "Principles and Approaches for Secure by Design Software（CISA ほか・2023年10月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cisa.gov/sites/default/files/2023-10/SecureByDesign_1025_508c.pdf"
+      }
+    },
+    {
+      "id": "w3c-webauthn-3",
+      "title": "Web Authentication Level 3（W3C）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.w3.org/TR/webauthn-3/"
+      }
+    },
+    {
+      "id": "nist-sp800-63b-4",
+      "title": "NIST SP 800-63B-4",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      }
+    },
+    {
+      "id": "safety-i-ii-white-paper",
+      "title": "From Safety-I to Safety-II: A White Paper（Hollnagel ほか）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.england.nhs.uk/signuptosafety/wp-content/uploads/sites/16/2015/10/safety-1-safety-2-whte-papr.pdf"
+      }
+    },
+    {
+      "id": "reason-2000-bmj",
+      "title": "Human error: models and management（Reason・BMJ・2000年）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/"
+      }
+    },
+    {
+      "id": "mhlw-labour-economy-2019-engagement",
+      "title": "令和元年版 労働経済の分析 第Ⅱ部第3章（ワーク・エンゲイジメント・厚生労働省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mhlw.go.jp/wp/hakusyo/roudou/19/dl/19-1-2-3.pdf"
       }
     }
   ]

@@ -14,10 +14,11 @@
 //
 // 設計原則: 追加のみ（既存 CTA・おすすめ記事は壊さない）。元の改行コードを保持する。
 
-import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const CONFIG = readDataset(ROOT, 'config.note-funnel');
 // 1級土木の公開記事の冒頭は standardize-civil1-note-intro.mjs が持つ（収録元＋上位の2枚・順序つき）。ここでは触らない。
@@ -55,16 +56,10 @@ const exclude = new Set(ex.excludeDirs || []);
 // 再帰的に article.md を収集する（magazines/ 配下と excludeDirs・もくじ自身は除外）。
 // 土木のような入れ子（1級土木/2級土木/{slug}/article.md）にも対応する。
 function collectArticles(dir) {
-  const out = [];
-  for (const e of readdirSync(dir, { withFileTypes: true })) {
-    if (e.isDirectory()) {
-      if ((e.name === 'magazines' && !INCLUDE_MAG) || exclude.has(e.name)) continue;
-      out.push(...collectArticles(join(dir, e.name)));
-    } else if (e.name === 'article.md') {
-      out.push(dir);
-    }
-  }
-  return out;
+  return listFiles(dir, {
+    skipDir: (_path, name) => (name === 'magazines' && !INCLUDE_MAG) || exclude.has(name),
+    match: (_path, name) => name === 'article.md',
+  }).map((file) => dirname(file));
 }
 const articleDirs = collectArticles(baseDir);
 

@@ -12,6 +12,8 @@ import { QUIZ_FUNNEL_EVENT_NAMES } from '../lib/quiz-premium-funnel.mjs';
 loadLocalEnv();
 
 const PAGE_PATH = '/tools/kakomon-quiz';
+// 技術士一次の演習。有料化の判定（PAGE_PATH）には混ぜず、復習・2回目の完了・記述への移動を数えるために別の行で取る
+const PE_PAGE_PATH = '/tools/kakomon-quiz/pe-first-stage';
 const argv = process.argv.slice(2);
 const value = (flag, fallback) => {
   const index = argv.indexOf(flag);
@@ -34,15 +36,22 @@ function clientFromEnv() {
   };
 }
 
-const eventFilter = {
+const filterFor = (pagePath) => ({
   andGroup: {
     expressions: [
       { filter: { fieldName: 'eventName', inListFilter: { values: QUIZ_FUNNEL_EVENT_NAMES } } },
-      pageFilter(PAGE_PATH),
+      pageFilter(pagePath),
       { filter: { fieldName: 'country', stringFilter: { matchType: 'EXACT', value: 'Japan' } } },
     ],
   },
-};
+});
+const eventFilter = filterFor(PAGE_PATH);
+
+const eventRows = (report) => (report.rows ?? []).map((row) => ({
+  eventName: row.dimensionValues?.[0]?.value ?? '',
+  eventCount: Number(row.metricValues?.[0]?.value ?? 0),
+  totalUsers: Number(row.metricValues?.[1]?.value ?? 0),
+}));
 
 async function run() {
   const { client, property } = clientFromEnv();
@@ -80,6 +89,15 @@ async function run() {
       : 'request_failed';
   }
 
+  const [pe] = await client.runReport({
+    property,
+    dateRanges: [{ startDate, endDate }],
+    dimensions: [{ name: 'eventName' }],
+    metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }],
+    dimensionFilter: filterFor(PE_PAGE_PATH),
+    limit: 100,
+  });
+
   const data = {
     meta: {
       startDate,
@@ -91,12 +109,9 @@ async function run() {
       eventNames: QUIZ_FUNNEL_EVENT_NAMES,
       placementStatus,
     },
-    rows: (summary.rows ?? []).map((row) => ({
-      eventName: row.dimensionValues?.[0]?.value ?? '',
-      eventCount: Number(row.metricValues?.[0]?.value ?? 0),
-      totalUsers: Number(row.metricValues?.[1]?.value ?? 0),
-    })),
+    rows: eventRows(summary),
     placementRows,
+    peRows: eventRows(pe),
   };
 
   const output = writeReport(".", 'ga4.quiz-funnel', data).ref;

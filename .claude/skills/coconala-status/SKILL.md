@@ -25,11 +25,11 @@ domain: product
    ⚠ が出たら**棚が止まったままになっていないか**を必ず報告する（長期不在の全件休止から戻し忘れると、売上ゼロのまま誰も気づかない）。
 2. **KPI を読む**: 取得（`coconala-analytics -- --append-kpi`）は土曜の Mac の収集（weekly-collect の coconala 段）だけが行う。セッションはログインして取りに行かず、`data/coconala/kpi.json` の `weekly` / `blogsWeekly`（`weekOf`＝ISO 週初の月曜）と `npm run check-coconala-analytics`（鮮度・欠測・マスク値・kpi.json 整合）を読み、`data/coconala/analytics.json` の取得日を報告に書く。古い・空なら数値を埋めず「未取得」と書き、次の土曜の収集を待つか、運営者が収集用 worktree（`.claude/worktrees/weekly-collect`）の端末で `node scripts/ops/weekly-collect.mjs --only coconala` を実行する。読み方は下の「分析の記録の読み方」。数値の**手動貼付があればそれも正規化してよい**。**読み取れない項目は `null`。推測で埋めない**。
    数値は `period` 区間の累計（`cumulative: true`・既定30日ローリング）なので、**前週行との引き算で「今週の伸び」を出さない**。
-3. **受注サマリ**: `data/coconala/orders.json` から 直近4週の serviceId 別 受注件数・平均 `tensakuMinutes` を集計。
+3. **受注サマリ**: `data/coconala/orders.json` から 直近4週の serviceId 別 受注件数を集計し、作業時間・再提出・返却の遅れは `npm run coconala-workload` で読む（単発と月額は別）。
 4. **判定を報告**:
    - **撤退ライン**（ココナラ展開キット §6）: 出品4週経過で **S2 受注3件未満 → 「投資停止・看板維持のみ」を推奨**（判断はユーザー）。
    - **成功の感触**: 4週で S1+S2 合計5件以上 → 価格引き上げ（S2 ¥8,000→¥12,000 は評価20件が目安）を検討。
-   - **工数警告**: `tensakuMinutes` の平均が30分超 → 受付枠（`weeklyCapacity`）の引き下げを推奨。
+   - **工数警告**: 作業時間の中央値が30分超（「実測不足」なら判定しない） → 受付枠（`weeklyCapacity`）の引き下げを推奨。
    - **満枠**: 当週の受注が `weeklyCapacity` に達していれば `status: 'full'` への flip を提案。
 5. **解釈の起動条件**: 上の判定（撤退ライン該当・工数警告・満枠）または `check-coconala-analytics` の異常（鮮度・partial 以外の KPI の急変）が出た**週だけ** `coconala-traffic-analyst`（sonnet・分析役）を 1 回起動する。入力は `kpi.json`・`analytics.json`・`orders.json` と手順 0〜1 の `check-*` の出力だけで、返り値（変化・考えられる理由・確かめ方・次の手）を報告に添える。異常のない週は起動しない。判定の閾値（受注 3 件・5 件・30 分）は上の手順を親が適用する（現状これらを判定するスクリプトは無い。スクリプト化はバックログで扱う）。KPI の取得・記録は土曜の Mac 収集と親が行い、analyst は書かない。
 ## 入力（既定は自動取得・貼付でも可）

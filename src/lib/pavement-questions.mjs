@@ -2,6 +2,9 @@ import { generateHeadingId } from './heading-id.mjs';
 
 const topics = new Set(['設計','材料','施工','維持修繕','管理','法規']);
 
+/** 「根拠」は設問の要点を直接述べた資料。「参考資料」は解説の一部だけを支える資料（2026-12 の全500問の照合で分けた） */
+export const BASIS_LINE = /^(?:根拠|参考資料（この資料だけでは答えは決まりません）)\s+.*\]\(https:\/\/[^)\s]+\)/m;
+
 /**
  * 年度の記事を唯一の解答源にする。原本・根拠・分野のどれかがない設問は採点しない。
  * @param {string} raw
@@ -26,7 +29,7 @@ export function parsePavementQuestions(raw, grade, year, href) {
     if (!pdf || Number(original?.[1]) !== no || !details || details.includes('判定保留')) continue;
     if (pdf.split('#')[0].split('/').at(-1) !== (2018 + year) + '_H' + grade + '_i.pdf') continue;
     const answers = [...details.matchAll(/\*\*独自解答\s*（([1-4])）\*\*/g)];
-    if (answers.length !== 1 || !/^根拠\s+.*\]\(https:\/\/[^)\s]+\)/m.test(details)) continue;
+    if (answers.length !== 1 || !BASIS_LINE.test(details)) continue;
     const answer = Number(answers[0][1]);
     const query = block.match(/\]\(\/exam\/pavement\?([^)#]+)#pavement-drill\)/)?.[1];
     if (!query) continue;

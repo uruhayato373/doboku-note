@@ -190,8 +190,6 @@ https://coconala.com/services/4484121
 問題A・問題Bの考え方と、塩害・中性化・ASR・凍害・疲労複合の答案をまとめた記述式教材はこちらです。
 
 
-上位資格の分析力・発注者として書類を評価してきた目・合格者の当事者性で、あなたの答案を合格ラインへ引き上げます。
-
 https://note.com/dobokunote/m/mf2a132408b6f
 
 [診断士の無料記事・過去問・分野別テキスト一覧](https://doboku-note.com/exam/concrete-diagnostician?utm_source=note&utm_medium=referral&utm_campaign=103-concrete-index&utm_term=nd59f471c9214)

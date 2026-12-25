@@ -30,6 +30,9 @@ import { writeDataset } from '../lib/dataset-write.mjs';
 import { latestReport } from '../lib/metric-reports.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { recordAffiliateExperimentMeasurements } from '../lib/affiliate-experiment-report.mjs';
+import { concurrentChanges } from '../lib/product-change-log.mjs';
+import { loadChangeLog } from '../lib/product-change-history.mjs';
+import { toLedgerProductId } from '../lib/sales-normalize.mjs';
 import { ga4FromEnv, japanFilter, spamExclusion, andFilter, runReportAll, runPageReport } from '../lib/ga4-client.mjs';
 import { getAuth, fetchSearchAnalytics } from '../fetch-gsc-data/fetch-gsc-data.mjs';
 
@@ -79,6 +82,14 @@ async function gscValue(auth, spec, windows, legacy) {
   return { pre: await one(windows.pre), post: await one(windows.post) };
 }
 
+/** 売上の実験の期間に、対象の商品の価格・題名・説明・収録の変更が重なっていないか（単独の効果と読めない理由の一覧）。版が 1 つしか読めなければ調べられない */
+function salesConstraints(log, spec, windows) {
+  if (log.versions < 2) return ['公開状態の過去の版が読めず、同じ期間の変更を調べていない（npm run compare-note-sales で確かめる）'];
+  const { productIds = [], productPrefix } = spec.scope;
+  const targets = (c) => Boolean(c.productId) && [c.productId, toLedgerProductId(c.productId)].some((id) => productIds.includes(id) || (productPrefix && id.startsWith(productPrefix)));
+  return concurrentChanges({ log, windows, targets }).reasons;
+}
+
 async function main() {
   const commit = process.argv.includes('--commit');
   const ledger = readDataset('.', 'business.experiments');
@@ -111,6 +122,7 @@ async function main() {
   }
   const salesLedger = needs('sales.') ? JSON.parse(readFileSync(SALES, 'utf8')) : { sales: [] };
   const sales = salesLedger.sales;
+  const productChanges = needs('sales.') ? loadChangeLog('.') : null;
   // 売上は note の確定日（翌月 2 日）以降に取得・検算された月だけを確定扱いにする（未確定を target-missed と誤読しない）
   const salesThrough = sales.reduce((a, s) => (s.date > a ? s.date : a), '');
 
@@ -134,12 +146,12 @@ async function main() {
       const m = {
         source: 'auto', measuredAt: new Date().toISOString(), specHash: hash, metric: spec.metric,
         pre: { ...windows.pre, ...v.pre }, post: { ...windows.post, ...v.post }, complete: windows.complete,
-        ...(spec.metric.startsWith('sales.') ? { salesLedgerThrough: salesThrough || null } : {}),
+        ...(spec.metric.startsWith('sales.') ? { salesLedgerThrough: salesThrough || null, constraints: salesConstraints(productChanges, spec, windows) } : {}),
         deltaPct: deltaPct(spec, v.pre, v.post, windows), verdictHint: verdictHint(spec, v.pre, v.post, windows),
       };
       (e.measurements ??= []).push(m);
       appended++;
-      console.log(`${TAG} ${e.id}: ${spec.metric} ${m.pre.value} → ${m.post.value}（日あたり ${m.deltaPct ?? '—'}%・${m.complete ? '確定' : '途中'}）→ ${m.verdictHint}`);
+      console.log(`${TAG} ${e.id}: ${spec.metric} ${m.pre.value} → ${m.post.value}（日あたり ${m.deltaPct ?? '—'}%・${m.complete ? '確定' : '途中'}）→ ${m.verdictHint}${m.constraints?.length ? `（単独の効果と読めない: ${m.constraints.join(' / ')}）` : ''}`);
     } catch (err) {
       failures.push(e.id);
       console.error(`${TAG} ${e.id}: 取得失敗 ${String(err?.message ?? err).slice(0, 200)}`);

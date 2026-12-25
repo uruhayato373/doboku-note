@@ -140,7 +140,7 @@ grep -nc "^> " "<path>"                                                  # block
 - blockquote 濫用 0: フレーミング文（本記事の構成・A案/B案対象者注記 等）に `>` を使っていない（公開済 河川/都市計画/下水道が基準＝全記事 0）。設問前文・白書原文の真正引用のみ例外。
 - 本文に価格（¥）・noteUrl/noteId 直書き 0（SoT は note-magazines.ts／note掲載文.txt）。**マガジン/関連記事への導線リンクカード用 URL 単独行は許可**（[[feedback_note_link_card]]）。
 - 導入部文体混在: 新規生成は 0 を目指す（`essay-shisaku-charcount` の「導入部文体混在(警告) N」。警告＝既存の許容は人間判断）。
-- 記事ごとアセット（推奨検査）: `img/cover.png` ＋ `hashtags.txt`（単一行 space 区切り・80–90個）の有無。本文中のハッシュタグ羅列は規約違反として `issues` に記録。
+- 記事ごとアセット（推奨検査）: `img/cover.png` ＋ `hashtags.txt`（単一行 space 区切り・20〜30個）の有無。本文中のハッシュタグ羅列は規約違反として `issues` に記録。
 
 ### 出力の例（cem 固有の欄）
 

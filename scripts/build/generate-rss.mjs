@@ -1,11 +1,12 @@
-import { readdirSync, readFileSync, existsSync, writeFileSync, mkdirSync } from 'fs';
-import { join, relative } from 'path';
+import { readFileSync, existsSync, writeFileSync, mkdirSync } from 'fs';
+import { join, relative, sep } from 'path';
 import matter from 'gray-matter';
 import { loadGitDates, lookupGitDates } from '../lib/git-dates.mjs';
 import { SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { parseRouteTable } from '../lib/legacy-routes.mjs';
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const SITE_TITLE = 'doboku-note - 土木系資格試験 専門技術ノート';
 const SITE_DESCRIPTION =
@@ -60,17 +61,12 @@ function resolveDate(data, fullPath, gitDatesLazy, key) {
   return new Date(0);
 }
 
-function walkMdxFiles(dir, gitDatesLazy, segments = [], results = []) {
-  if (!existsSync(dir)) return results;
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const full = join(dir, entry.name);
-    if (entry.isDirectory()) {
-      walkMdxFiles(full, gitDatesLazy, [...segments, entry.name], results);
-      continue;
-    }
-    if (!entry.isFile() || !entry.name.endsWith('.mdx')) continue;
-
-    const slug = siteSlugFromParts(segments, entry.name);
+function walkMdxFiles(dir, gitDatesLazy) {
+  const results = [];
+  for (const full of listFiles(dir, { ext: '.mdx', allowMissing: true })) {
+    const segments = relative(dir, full).split(sep);
+    const name = segments.pop();
+    const slug = siteSlugFromParts(segments, name);
     if (!slug) continue;
 
     const fileContents = readFileSync(full, 'utf8');

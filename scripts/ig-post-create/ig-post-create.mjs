@@ -39,27 +39,10 @@ import { Resvg } from '@resvg/resvg-js';
 import { todayJst } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT, FONTS_ROOT } from '../lib/repository-paths.mjs';
 import { stripTags } from '../lib/strip-markup.mjs';
+import { parseLooseFlags } from '../lib/cli-args.mjs';
 
 
 // ─── ヘルパー ────────────────────────────────────────────────
-
-function parseArgs(argv) {
-  const result = {};
-  for (let i = 0; i < argv.length; i++) {
-    if (argv[i].startsWith('--')) {
-      const key = argv[i].slice(2);
-      const next = argv[i + 1];
-      // 次トークンが別フラグ or 無ければ boolean フラグ扱い
-      if (next !== undefined && !next.startsWith('--')) {
-        result[key] = next;
-        i++;
-      } else {
-        result[key] = true;
-      }
-    }
-  }
-  return result;
-}
 
 const MANAGEMENT_LABEL_MAP = {
   '経済性管理': 'economic',
@@ -188,7 +171,7 @@ const { svgToPng } = await import(
   pathToFileURL(resolve(ROOT, 'scripts/sns/lib/svg-to-png.mjs')).href
 );
 
-const args = parseArgs(process.argv.slice(2));
+const args = parseLooseFlags(process.argv.slice(2));
 throw new Error('旧 Instagram パック生成スクリプトは終了した。新規投稿は個別の素材フォルダと台帳行から作る');
 const slug = args.slug;
 const examId = args.exam; // 例: r07-pack-01

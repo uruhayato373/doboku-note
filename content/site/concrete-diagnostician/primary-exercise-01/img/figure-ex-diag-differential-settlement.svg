@@ -2,7 +2,7 @@
 <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg"
   style="max-width:400px;width:100%"
   role="img"
-  aria-label="杭基礎の建物で中央の杭だけが沈下したときの架構の変形。梁は中央が下がり、通常の鉛直荷重時とは逆向きの曲げが生じる">
+  aria-label="杭基礎の建物で中央の杭だけが沈下したときの架構の変形。沈下した中央の柱に接する梁端は下端が、外側の柱に接する梁端は上端が引張になる">
   <defs>
     <marker id="ab" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#2e6da4"/></marker>
     <marker id="ar" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#b22234"/></marker>
@@ -46,8 +46,16 @@
   <text class="t-desc" x="76" y="152">梁（破線＝沈下前の位置）</text>
   <line class="line-red" x1="200" y1="170" x2="200" y2="188" marker-end="url(#ar)"/>
   <text class="t-label" x="212" y="214">中央が下がる</text>
+  <g class="line-red">
+    <line x1="84" y1="246" x2="84" y2="258"/><line x1="92" y1="247" x2="92" y2="258"/>
+    <line x1="308" y1="247" x2="308" y2="258"/><line x1="316" y1="246" x2="316" y2="258"/>
+    <line x1="184" y1="261" x2="184" y2="273"/><line x1="192" y1="262" x2="192" y2="274"/>
+    <line x1="208" y1="262" x2="208" y2="274"/><line x1="216" y1="261" x2="216" y2="273"/>
+  </g>
+  <text class="t-desc" x="78" y="240">上端が引張</text>
+  <text class="t-desc" x="212" y="290">下端が引張</text>
   </g>
   <rect class="box" x="20" y="392" width="360" height="74" rx="6"/>
-  <text class="t-desc" x="200" y="418" text-anchor="middle">梁：通常の鉛直荷重時とは逆向きの曲げが作用する</text>
+  <text class="t-desc" x="200" y="418" text-anchor="middle">赤線＝ひび割れが生じやすい位置（沈下で加わる曲げ）</text>
   <text class="t-label" x="200" y="448" text-anchor="middle">どこが沈下したかを読み取ることが原因推定の起点</text>
 </svg>

@@ -25,6 +25,7 @@ import { join, resolve } from 'node:path';
 
 import { visualLength, classifyTitle } from '../lib/sns-common/fit-title.mjs';
 import { REPO_ROOT as ROOT, SNS_CONTENT_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
+import { parseLooseFlags } from '../lib/cli-args.mjs';
 
 const IG_BASE = join(SNS_CONTENT_ROOT, 'instagram');
 const HIGHLIGHTS_BASE = join(IG_BASE, 'highlights');
@@ -50,23 +51,6 @@ const COVER_SIZES = {
   medium: tokens.typography.coverTitleMid,
   small:  tokens.typography.coverTitleSm,
 };
-
-function parseArgs(argv) {
-  const out = {};
-  for (let i = 0; i < argv.length; i++) {
-    if (argv[i].startsWith('--')) {
-      const key = argv[i].slice(2);
-      const next = argv[i + 1];
-      if (next !== undefined && !next.startsWith('--')) {
-        out[key] = next;
-        i++;
-      } else {
-        out[key] = true;
-      }
-    }
-  }
-  return out;
-}
 
 function findSlideDataJsons(baseDir, depth = 0, maxDepth = 4) {
   if (!existsSync(baseDir) || depth > maxDepth) return [];
@@ -107,7 +91,7 @@ function lintFile(filePath, sizes, sourceLabel) {
 }
 
 function main() {
-  const args = parseArgs(process.argv.slice(2));
+  const args = parseLooseFlags(process.argv.slice(2));
 
   const targets = [];
   if (args.dir) {

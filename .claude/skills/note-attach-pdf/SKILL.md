@@ -30,6 +30,7 @@ node scripts/note/note-attach-magazine-pdfs.mjs --dir <magazineDir> --commit   #
 node scripts/note/note-attach-file.mjs --note <noteKey> --file <pdf path>            # probe（挿入メニュー構造ダンプ）
 node scripts/note/note-attach-file.mjs --note <noteKey> --file <pdf path> --draft-only # 下書きへ実添付して保存
 node scripts/note/note-attach-file.mjs --note <noteKey> --file <pdf path> --commit   # 実添付（既定＝本文末尾へ）
+node scripts/note/note-attach-file.mjs --note <noteKey> --file <pdf path> --commit --allow-draft # 公開済みの記事に --draft-only で付けた続き（下書きの中身を編集画面で確かめてから）
 
 # 各セクション内に配置（無料記事など）: 指定テキストを含む最小段落の直後へ挿入（未検出は exit 7 ABORT＝誤挿入防止）
 node scripts/note/note-attach-file.mjs --note <noteKey> --file <pdf path> --anchor "<段落の一部>" --commit --force

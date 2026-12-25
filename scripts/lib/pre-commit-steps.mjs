@@ -248,7 +248,7 @@ export const STEPS = [
   // 定期ジョブが実行するファイルを実行対象外のブランチで変更していないか（WARN・非ブロッキング）
   // 「push 先 ≠ 実行ブランチ」の取り違え防止。検査の故障時のみ exit 1 なので判定は付ける。
   s('check-scheduled-exec-branch', ['--staged'], { requireFile: true }),
-  // note 記事ハッシュタグは 90 個以上（発見性ゲート・staged の hashtags*.txt のみ）
+  // note 記事ハッシュタグは 20〜30 個（発見性ゲート・staged の hashtags*.txt のみ）
   s('check-note-hashtags'),
   // 有料 note 記事の無料プレビュー内に「この記事でわかること」があるか（購入判断材料の欠落防止）
   s('check-note-intro-benefit'),

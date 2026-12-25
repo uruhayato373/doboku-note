@@ -15,9 +15,11 @@
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, relative } from 'node:path';
 import { escapeRegExp } from './regexp-escape.mjs';
 import { writerDeclOf } from './dataset-writers.mjs';
+import { listFiles } from './fs-walk.mjs';
+import { toPosix } from './posix-path.mjs';
 
 /**
  * 置き場。strict の置き場（config/・data/）は JSON に型が必須で、コードのパスの直書きを止める。
@@ -513,18 +515,10 @@ export function listAreaFiles(root, area, { tracked = false } = {}) {
     const out = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z', '--', `${dir}/`], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
     return out.split('\0').filter((f) => f && !f.endsWith('/.gitkeep'));
   }
-  const files = [];
-  const walk = (rel) => {
-    const abs = join(root, rel);
-    if (!existsSync(abs)) return;
-    for (const e of readdirSync(abs, { withFileTypes: true })) {
-      const p = `${rel}/${e.name}`;
-      if (e.isDirectory()) walk(p);
-      else if (e.isFile() && e.name !== '.gitkeep') files.push(p);
-    }
-  };
-  walk(dir);
-  return files.sort();
+  const base = join(root, dir);
+  return listFiles(base, { allowMissing: true, match: (_path, name) => name !== '.gitkeep' })
+    .map((p) => `${dir}/${toPosix(relative(base, p))}`)
+    .sort();
 }
 
 // ---- 読み書き（パスを直書きせず台帳から引く） ---------------------------------------
