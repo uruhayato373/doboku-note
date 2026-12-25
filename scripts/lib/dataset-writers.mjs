@@ -326,7 +326,7 @@ export const WRITERS = {
   'state.note-attach-done': { writer: ['file:scripts/note/note-update-body.mjs', 'file:scripts/note/note-attach-batch.mjs'], note: '本文の更新時の付け直しは note-update-body、まとめての添付は note-attach-batch' },
   'state.note-republish-hashes': { writer: ['script:note-update-body', 'file:scripts/lib/note-republish-hash.mjs', 'automation:weekly-review'], note: '反映した記事の行は note の運用スクリプトが共通の保存関数（note-republish-hash）で書く' },
   'state.note-swap-banner-done': ['script:note-swap-author-banner'],
-  'state.note-update-aborted': ['script:note-update-body', 'automation:weekly-review'],
+  'state.note-update-aborted': { writer: ['script:note-update-body', 'script:note-patch-body', 'automation:weekly-review'], note: '中断の追加と解除は note-update-body。note-patch-body は、部分更新で反映できた記事の行を外すだけ' },
   'state.video-publication-verify': ['script:verify-video-publication'],
   'state.x-sync-last-run': ['script:x-sync-status'],
   'state.x-repost-queue': { writer: ['file:scripts/x-repost/x-repost-discover.ts', 'agent:x-repost-curator'], note: '候補は x-repost-discover、承認の一覧は x-repost-curator' },

@@ -11,6 +11,7 @@
 // note 上に今カバーが付いているか（画像が消えた等）は公開 API が要るので、CI の check-note-sync が見る。
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
+import { writeJson } from './json-io.mjs';
 import { dirname, join, relative, sep } from 'node:path';
 import { deliveryCopy, deliveryProblem, matchesDelivery } from './note-delivery-copy.mjs';
 import { syncPriorities } from './note-sync-priority.mjs';
@@ -61,6 +62,13 @@ export const BLOCKERS = {
 
 function readAborted(root) {
   try { return JSON.parse(readFileSync(join(root, ABORT_LEDGER), 'utf8')).aborted || []; } catch { return []; }
+}
+
+/** 反映できた記事を中断台帳から外す。 */
+export function clearAborted(root, noteId) {
+  const aborted = readAborted(root);
+  const left = aborted.filter((a) => a.noteId !== noteId);
+  if (left.length !== aborted.length) writeJson(root, ABORT_LEDGER, { aborted: left });
 }
 
 function driveEntries(root) {

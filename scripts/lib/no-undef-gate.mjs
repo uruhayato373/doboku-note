@@ -19,7 +19,7 @@ const BROWSER = [
   'innerWidth', 'innerHeight', 'scrollX', 'scrollY', 'devicePixelRatio', 'requestAnimationFrame', 'Image', 'CSS',
   'HTMLElement', 'HTMLInputElement', 'HTMLTextAreaElement', 'HTMLAnchorElement', 'HTMLImageElement', 'HTMLSelectElement',
   'Element', 'Node', 'NodeFilter', 'SVGElement', 'XMLSerializer', 'MutationObserver', 'IntersectionObserver',
-  'Event', 'CustomEvent', 'MouseEvent', 'KeyboardEvent', 'InputEvent', 'ClipboardEvent', 'DataTransfer', 'FileReader', 'File',
+  'Event', 'CustomEvent', 'MouseEvent', 'KeyboardEvent', 'InputEvent', 'ClipboardEvent', 'DataTransfer', 'FileReader', 'DOMParser', 'File',
 ];
 const COMMONJS = ['require', 'module', 'exports', '__dirname', '__filename'];
 
