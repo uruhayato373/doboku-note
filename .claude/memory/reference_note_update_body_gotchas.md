@@ -63,5 +63,6 @@ autocomplete が初回 Enter を飲み、タグが連結して赤枠になる（
 - `check-note-structure` の有料 probe は、無料側に同じ文があると PAYWALL_LEAK になる（無料部分に無い行から選ぶよう修正済み）。
 - 未マージ branch で配信した記事は develop の frontmatter が draft で偽赤。API で実体を確認して frontmatter だけ develop に取り込む。
 - `check-note-attachments:live --only` は PDF を約束する記事だけが対象。対象 0 は「壊れていない」ではなく射程外。
+- 箇条書きの項目の下に字下げで note の URL を置くと、カード化のときに項目の文ごと公開側から消える（2026-12-25・総監マガジンの歩き方で8項目）。項目をやめて「段落 → 空行 → URL」にする。同日の走査でほかの原稿に同じ書き方は0件。
 
 関連: [[reference_note_publish_price_field]] [[reference_note_status_reconciler]] [[project_note_write_automation]] [[project_note_revenue_strategy_2026]] [[feedback_note_article_three_set_dod]]
