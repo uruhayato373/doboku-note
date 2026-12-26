@@ -328,6 +328,12 @@
       "legacyKey": "108-civil1-prestress-diagrams"
     },
     {
+      "id": "evergreen",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/123-evergreen-2027",
+      "legacyKey": "123-evergreen-2027"
+    },
+    {
       "id": "owner-career-before-moving",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-career-before-moving",
@@ -410,6 +416,12 @@
         "by": "Claude Code video-content-qa",
         "inputSha256": "b328632fac18ebe4f561ce40199bed9d61867e0932d252a5944c2963b4e52407"
       }
+    },
+    {
+      "id": "public-questions",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/124-public-questions-2027",
+      "legacyKey": "124-public-questions-2027"
     }
   ]
 }

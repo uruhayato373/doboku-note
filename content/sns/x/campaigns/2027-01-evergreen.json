@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 2,
+  "month": "2027-01",
+  "timezone": "Asia/Tokyo",
+  "status": "draft-plan",
+  "examCalendar": {
+    "口頭試験": "公表は令和9年1月中旬まで（受験者ごとに通知）"
+  },
+  "coverage": {
+    "from": "2027-01-15",
+    "to": "2027-01-22",
+    "perDay": 1
+  },
+  "strategy": {
+    "cadence": "1日1本",
+    "note": "常設の学習投稿5本（123）と質問への答え3本（124）。口頭試験の計画（1/8〜1/14）の翌日から重ねずに置く。123 の Tweet 02（技術士一次）は年間の枠の 8 月以降に回す",
+    "mix": {
+      "pe-construction": 1,
+      "civil-1": 7
+    },
+    "funnelMix": {
+      "linkless": 1,
+      "site": 7
+    },
+    "rules": [
+      "販売の投稿は入れない",
+      "リンク先は投稿ごとに別のページ",
+      "数値・答案は架空の例と明記し、合否や成績を断定しない"
+    ]
+  },
+  "posts": [
+    {
+      "date": "2027-01-15",
+      "time": "19:42",
+      "slot": "C",
+      "exam": "pe-construction",
+      "type": "論述の型",
+      "funnel": "linkless",
+      "target": null,
+      "image": null,
+      "topic": "口頭の答えに、分かれた点と比較材料を足す",
+      "frame": "x-pc-oral-2026",
+      "draft": "123-evergreen-2027",
+      "tweet": 6
+    },
+    {
+      "date": "2027-01-16",
+      "time": "12:17",
+      "slot": "B",
+      "exam": "civil-1",
+      "type": "ハウツー",
+      "funnel": "site",
+      "target": "https://doboku-note.com/tools/kakomon-quiz?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "設問の最後を先に読む",
+      "frame": "x-c1-restart-2027",
+      "draft": "123-evergreen-2027",
+      "tweet": 1
+    },
+    {
+      "date": "2027-01-17",
+      "time": "20:08",
+      "slot": "C",
+      "exam": "civil-1",
+      "type": "キーワード解説",
+      "funnel": "site",
+      "target": "https://doboku-note.com/practice/service-commencement?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "供用開始は工事の完成と別",
+      "frame": "x-c1-restart-2027",
+      "draft": "124-public-questions-2027",
+      "tweet": 1
+    },
+    {
+      "date": "2027-01-18",
+      "time": "07:24",
+      "slot": "A",
+      "exam": "civil-1",
+      "type": "ハウツー",
+      "funnel": "site",
+      "target": "https://doboku-note.com/practice/reading-civil-drawings?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "FHとGHは凡例と同じ測点で確かめる",
+      "frame": "x-c1-restart-2027",
+      "draft": "123-evergreen-2027",
+      "tweet": 3
+    },
+    {
+      "date": "2027-01-19",
+      "time": "12:46",
+      "slot": "B",
+      "exam": "civil-1",
+      "type": "引っかけ",
+      "funnel": "site",
+      "target": "https://doboku-note.com/exam/civil-construction-1/textbook/river-act?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "河川法24条と26条",
+      "frame": "x-c1-restart-2027",
+      "draft": "124-public-questions-2027",
+      "tweet": 2
+    },
+    {
+      "date": "2027-01-20",
+      "time": "19:36",
+      "slot": "C",
+      "exam": "civil-1",
+      "type": "論述の型",
+      "funnel": "site",
+      "target": "https://doboku-note.com/tools/keiken-charcount?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "工程を工夫した、の直し方",
+      "frame": "x-c1-restart-2027",
+      "draft": "123-evergreen-2027",
+      "tweet": 5
+    },
+    {
+      "date": "2027-01-21",
+      "time": "12:31",
+      "slot": "B",
+      "exam": "civil-1",
+      "type": "数字",
+      "funnel": "site",
+      "target": "https://doboku-note.com/practice/asphalt-pavement-control?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "舗装の温度は測る場面を先に決める",
+      "frame": "x-c1-restart-2027",
+      "draft": "123-evergreen-2027",
+      "tweet": 4
+    },
+    {
+      "date": "2027-01-22",
+      "time": "08:21",
+      "slot": "A",
+      "exam": "civil-1",
+      "type": "要点圧縮",
+      "funnel": "site",
+      "target": "https://doboku-note.com/practice/partial-payment-cumulative-quantity-check?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post",
+      "image": null,
+      "topic": "既済部分の今回数量",
+      "frame": "x-c1-restart-2027",
+      "draft": "124-public-questions-2027",
+      "tweet": 3
+    }
+  ]
+}
