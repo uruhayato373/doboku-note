@@ -400,8 +400,8 @@
       "reason": "四肢択一演習98問PDF（¥1,480・n4acd2c7a2f13）を記述式完全パック16記事と合わせて収録。単体記事でnoteMagazineラベルを持たないため集計に乗らない。"
     },
     "essay-complete-pack": {
-      "count": 22,
-      "reason": "国家施策バンク12記事、択一PDF2記事、頻出計算1記事、完全パック案内1記事。2026-09-19の公開API実体と照合。上記packs.labelsに含まれない既存収録物。 2026-10-23に完全パック案内を今の版（n93ee41c64411）へ差し替えた（旧版は staleLive）。。2026-12-24 公開の R9予想6本（n9251890562b4・n0cb0056f1c60・ne67db63184a0・nd81d739e45bf・na8c6118557dc・n9231484f250e）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+      "count": 23,
+      "reason": "国家施策バンク12記事、択一PDF2記事、頻出計算1記事、完全パック案内1記事。2026-09-19の公開API実体と照合。上記packs.labelsに含まれない既存収録物。 2026-10-23に完全パック案内を今の版（n93ee41c64411）へ差し替えた（旧版は staleLive）。。2026-12-24 公開の R9予想6本（n9251890562b4・n0cb0056f1c60・ne67db63184a0・nd81d739e45bf・na8c6118557dc・n9231484f250e）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない 2026-12-26 公開の7日間の練習帳（n4ae27e7a8318）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
     },
     "rccm-marugoto-pack": {
       "count": 9,
@@ -466,6 +466,10 @@
     "pe-construction-power-civil-magazine": {
       "count": 3,
       "reason": "2026-12-25 公開の R9予想3本（nb69b055d9f48・n7a3129185f82・n7ca7ebfd5e20）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-required-magazine": {
+      "count": 1,
+      "reason": "2026-12-26 公開の7日間の練習帳（n8f9278c4c27d）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
     }
   }
 }
