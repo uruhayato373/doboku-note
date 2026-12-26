@@ -65,7 +65,7 @@ function RailToc({ headings }: { headings: TocHeading[] }) {
  * 上の束（転職バナーは先頭から 2 つまで）も下の組（回遊カード・1 組目と 3 組目に AdSense）も上詰めで並べ、最後に追従ブロック（現在地の目次＋AdSense 1 枠）を置く。
  * 入れ物は RailStack（右の欄の唯一の入れ物）。followHeadings が空なら追従ブロックは広告だけ（年度別の過去問は設問ナビが上の束にある）。
  */
-export default function ArticleSidebar({ cards, groups = [], placements, questionSeries = false, followHeadings = [], adAfterToc = false }: { cards: RailItem[]; groups?: RailGroup[]; placements: ResolvedPlacements; questionSeries?: boolean; followHeadings?: TocHeading[]; /** 1 組目の広告を短い目次の直後へ上げる（C1 の比較・ad-placement-trials.mjs） */ adAfterToc?: boolean }) {
+export default function ArticleSidebar({ cards, groups = [], placements, questionSeries = false, followHeadings = [], adAfterToc = false }: { cards: RailItem[]; groups?: RailGroup[]; placements: ResolvedPlacements; questionSeries?: boolean; followHeadings?: TocHeading[]; /** 1 組目の広告を短い目次の直後へ上げる（C1・ad-placement-trials.mjs） */ adAfterToc?: boolean }) {
   // 転職バナーは上の束の先頭から 2 つまで（RAIL_AFFILIATE_MAX）。ピクセルの計画（DocPage の articleImagePlacements）と同じ数にする
   const images = articleImagePlacements(placements, [], Math.min(cards.length, RAIL_AFFILIATE_MAX));
   const items = cards.flatMap((card, index): RailItem[] => [

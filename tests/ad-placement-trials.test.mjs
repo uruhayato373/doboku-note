@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { AD_TRIALS, AD_TRIAL_KEYS, PAGES_CHANGED_WITH_TRIAL, adTrialArm, examGroupEndPosition, isLiveAnswerPage, previewTrial } from '../src/lib/ad-placement-trials.mjs';
+import { AD_TRIALS, AD_TRIAL_KEYS, examGroupEndPosition, isLiveAnswerPage, previewTrial, usesAdPlacement } from '../src/lib/ad-placement-trials.mjs';
 import { loadTsModule } from './lib/load-ts.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
@@ -11,60 +11,58 @@ const pages = run(`
   import { classifyDoc, isCareerDoc } from './src/lib/doc-classifier.ts';
   process.stdout.write(JSON.stringify(getAllDocsMeta().filter(d => d.published !== false).map(d => ({ slug: d.slug, category: d.category, docGroup: classifyDoc(d), career: isCareerDoc(d) }))));
 `);
-// 見出しと字数は、どちらの案も対象にする値で当てる（取り合いを多めに見つける側）
-const all = [...pages.map((p) => ({ ...p, h2Count: 6, bodyLength: 20000 })), { slug: 'category:civil-construction-1' }];
-const armsOf = (key, enabled = [key]) => all.map((p) => adTrialArm(key, p, { enabled, preview: null }));
+// 見出しと字数は、どの案も対象にする値で当てる（重なりを多めに見つける側）
+const all = [...pages.map((p) => ({ ...p, h2Count: 6, bodyLength: 20000 })), { slug: 'category:civil-construction-1' }, { slug: 'category:civil-construction-2' }];
+const placed = (key, options = {}) => all.filter((p) => usesAdPlacement(key, p, { preview: null, ...options }));
 
-test('既定ではどの案も有効でなく、どのページも変わらない', () => {
+test('4 案とも有効で、対象があり、戻す目安を持つ', () => {
   assert.ok(all.length > 1500, `記事を読めていない: ${all.length}`);
   for (const key of AD_TRIAL_KEYS) {
-    assert.equal(AD_TRIALS[key].enabled, false, `${key} を有効にするなら、実験台帳への登録と運営者の承認を先に`);
-    assert.ok(all.every((p) => adTrialArm(key, p, { preview: null }) === null));
+    const { id, title, stop, enabled } = AD_TRIALS[key];
+    assert.ok(id && title && stop && enabled, key);
+    assert.ok(placed(key).length, `${key} の対象が 0 件`);
   }
 });
 
-test('それぞれの案に、対象・始める条件・止める条件・戻し方がある', () => {
-  for (const key of AD_TRIAL_KEYS) {
-    const trial = AD_TRIALS[key];
-    for (const field of ['id', 'title', 'start', 'stop', 'revert']) assert.ok(trial[field], `${key}.${field}`);
-    assert.ok(armsOf(key).some(Boolean), `${key} の対象が 0 件`);
-  }
-});
-
-test('ページで分ける案は、ほぼ半分ずつに分かれ、何度読んでも同じ側になる', () => {
-  for (const key of AD_TRIAL_KEYS.filter((k) => AD_TRIALS[k].assignment === 'page')) {
-    const arms = armsOf(key).filter(Boolean);
-    const change = arms.filter((a) => a === 'change').length / arms.length;
-    assert.ok(arms.length >= 100 && change > 0.42 && change < 0.58, `${key}: ${arms.length} 件・変更 ${change}`);
-    assert.deepEqual(armsOf(key), armsOf(key));
-  }
-});
-
-test('同じページを取り合う案を同時に有効にしても、1 ページで 2 つは動かない', () => {
+test('C1 と C3 が重なるページは C3 だけを出す。対象の全ページがどちらか 1 つになる', () => {
+  const both = all.filter((p) => AD_TRIALS['rail-first'].includes(p) && AD_TRIALS['guide-end'].includes(p));
+  assert.ok(both.length, '重なるページが無い');
+  for (const p of both) assert.deepEqual(AD_TRIAL_KEYS.filter((key) => usesAdPlacement(key, p, { preview: null })), ['guide-end'], p.slug);
   for (const p of all) {
-    assert.ok(AD_TRIAL_KEYS.filter((key) => adTrialArm(key, p, { enabled: AD_TRIAL_KEYS, preview: null })).length <= 1, p.slug);
+    const eligible = AD_TRIAL_KEYS.filter((key) => AD_TRIALS[key].includes(p)).length;
+    assert.equal(AD_TRIAL_KEYS.filter((key) => usesAdPlacement(key, p, { preview: null })).length, Math.min(eligible, 1), p.slug);
   }
-  const guide = all.find((p) => AD_TRIALS['rail-first'].includes(p) && AD_TRIALS['guide-end'].includes(p));
-  assert.ok(guide, 'C1 と C3 が取り合うページが無い');
-  assert.equal(adTrialArm('rail-first', guide, { enabled: AD_TRIAL_KEYS, preview: null }), null);
 });
 
-test('速報・転職・過去問・実務の並びは C1・C3 の対象から外す', () => {
+test('1 案ずつ戻せて、ほかの案は変わらない。C3 を戻すと重なるページは C1 になる。全部戻すと 0 件', () => {
+  for (const off of AD_TRIAL_KEYS) {
+    const enabled = AD_TRIAL_KEYS.filter((k) => k !== off);
+    assert.equal(placed(off, { enabled }).length, 0, off);
+    for (const key of enabled.filter((k) => AD_TRIALS[k].yieldsTo !== off)) assert.equal(placed(key, { enabled }).length, placed(key).length, `${off} を戻して ${key} が変わった`);
+  }
+  const enabled = AD_TRIAL_KEYS.filter((k) => k !== 'guide-end');
+  assert.equal(placed('rail-first', { enabled }).length, all.filter((p) => AD_TRIALS['rail-first'].includes(p)).length);
+  for (const key of AD_TRIAL_KEYS) assert.equal(placed(key, { enabled: [] }).length, 0);
+});
+
+test('速報・転職・過去問・実務の並びは C1・C3 の対象から外す。C2・C4 は決めたページだけ', () => {
   const live = pages.filter((p) => isLiveAnswerPage(p.slug)).map((p) => p.slug);
   for (const slug of ['civil-construction-2-guide-r08-secondary-answers', 'concrete-chief-engineer-guide-r08-answers', 'concrete-engineer-guide-r08-answers', 'pe-first-stage-guide-r08-answers']) assert.ok(live.includes(slug), slug);
   for (const key of ['rail-first', 'guide-end']) {
-    const hit = all.filter((p) => AD_TRIALS[key].includes(p));
-    assert.equal(hit.filter((p) => p.career || isLiveAnswerPage(p.slug) || ['primary', 'secondary', 'pastExam'].includes(p.docGroup)).length, 0, key);
+    assert.equal(placed(key).filter((p) => p.career || isLiveAnswerPage(p.slug) || ['primary', 'secondary', 'pastExam'].includes(p.docGroup)).length, 0, key);
   }
-  assert.equal(all.filter((p) => p.category === 'civil-practice' && AD_TRIALS['guide-end'].includes(p)).length, 0);
-  assert.deepEqual(all.filter((p) => AD_TRIALS['exam-group-end'].includes(p)).map((p) => p.slug).sort(), ['pe-comprehensive-management-r05-primary', 'pe-comprehensive-management-r06-primary']);
+  assert.equal(placed('guide-end').filter((p) => p.category === 'civil-practice').length, 0);
+  assert.deepEqual(placed('exam-group-end').map((p) => p.slug).sort(), ['pe-comprehensive-management-r05-primary', 'pe-comprehensive-management-r06-primary']);
+  assert.deepEqual(placed('category-feed').map((p) => p.slug), ['category:civil-construction-1']);
 });
 
-test('変更案の見比べは開発サーバーだけ。知らない名前は無視する', () => {
+test('案の見比べは開発サーバーだけ。知らない名前は無視する。見比べ中はほかの案を出さない', () => {
   assert.equal(previewTrial({ NODE_ENV: 'production', DN_AD_TRIAL_PREVIEW: 'rail-first' }), null);
   assert.equal(previewTrial({ NODE_ENV: 'development', DN_AD_TRIAL_PREVIEW: 'rail-first' }), 'rail-first');
   assert.equal(previewTrial({ NODE_ENV: 'development', DN_AD_TRIAL_PREVIEW: 'x' }), null);
   assert.equal(previewTrial({}), null);
+  const guide = { slug: 'x', docGroup: 'guide', category: 'pe-first-stage', h2Count: 6, bodyLength: 20000 };
+  assert.deepEqual(AD_TRIAL_KEYS.filter((key) => usesAdPlacement(key, guide, { preview: 'rail-first' })), ['rail-first']);
 });
 
 test('択一の区切り: 8 問ごとの解説の後だけ。隣に枠があれば次の区切り、番号が崩れていれば置かない', () => {
@@ -86,16 +84,8 @@ test('右の欄の位置別ユニット: 3 つそろうまで今のユニット�
   assert.equal(r.other.identified, true);
 });
 
-test('本文を変えたページは実在し、右の欄の比較に入らない。型枠の記事は入る', () => {
-  for (const slug of PAGES_CHANGED_WITH_TRIAL) {
-    assert.ok(pages.some((p) => p.slug === slug), slug);
-    assert.equal(adTrialArm('rail-first', { slug, docGroup: 'guide', h2Count: 6 }, { enabled: ['rail-first'], preview: null }), null);
-  }
-  assert.ok(adTrialArm('rail-first', { slug: 'civil-practice-formwork-removal-timing', docGroup: 'guide', h2Count: 6 }, { enabled: ['rail-first'], preview: null }));
-});
-
-test('操作のリンクの全画面広告の除外は、既定では付けない。有効にすると公式の属性になる', async () => {
+test('操作のリンクには、全画面広告を出さない公式の属性が付く。戻すと消える', async () => {
   const { operationLinkProps } = await loadTsModule('src/config/adsense.ts');
-  assert.deepEqual(operationLinkProps(), {});
-  assert.deepEqual(operationLinkProps(true), { 'data-google-vignette': 'false' });
+  assert.deepEqual(operationLinkProps(), { 'data-google-vignette': 'false' });
+  assert.deepEqual(operationLinkProps(false), {});
 });

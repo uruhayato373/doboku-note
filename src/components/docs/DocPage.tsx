@@ -59,7 +59,7 @@ import { planArticleCtas } from '@/lib/article-cta-plan';
 import { remarkArticleBanners } from '@/lib/article-inline-slots.mjs';
 import { ArticleBanner, articleImagePlacements, articlePixelCandidates } from '@/components/ui/ArticleAffiliateBanners/ArticleAffiliateBanners';
 import ArticleAffiliatePixels from './ArticleAffiliatePixels';
-import { adTrialArm, examGroupEndPosition } from '@/lib/ad-placement-trials.mjs';
+import { usesAdPlacement, examGroupEndPosition } from '@/lib/ad-placement-trials.mjs';
 import AdSlot from '@/components/ads/AdSlot';
 import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 import { affiliateSlotPreview } from '@/lib/affiliate-slot-preview.mjs';
@@ -274,9 +274,9 @@ export async function renderDocPage(slugStr: string) {
   const showTableOfContents = !isQuestionSeries && headings.some((h) => h.level === 2);
 
   const { body, inlineCareerAd, careerMidCard, midSlot, endNoteSlot, midKinds, renderedCareerSlots, inline } = articlePlan;
-  // AdSense の位置の比較（無効の間はどれも null で、描画は変わらない）
+  // AdSense の位置の 4 案の対象か（ad-placement-trials.mjs）
   const trialPage = { slug: slugStr, category, docGroup, career: isCareerDoc(doc.meta), h2Count: headings.filter((h) => h.level === 2).length, bodyLength: body.length };
-  const groupEnd = adTrialArm('exam-group-end', trialPage) === 'change' ? examGroupEndPosition(headings, articlePlan.effectiveMidPositions) : null;
+  const groupEnd = usesAdPlacement('exam-group-end', trialPage) ? examGroupEndPosition(headings, articlePlan.effectiveMidPositions) : null;
   const effectiveMidPositions = groupEnd === null ? articlePlan.effectiveMidPositions : [...articlePlan.effectiveMidPositions, groupEnd];
   const midSlots = midKinds.map(kind => () => {
     if (kind === 'note' && midSlot) return <MidArticleCta mode="note" id={midSlot.magazineId} utmContent={`${midSlot.utmContent}-mid`} scopeNotice={magazinePlacement.scopeNotice} />;
@@ -350,7 +350,7 @@ export async function renderDocPage(slugStr: string) {
           stretchAside
           lead={handbook ? <HandbookRail position={handbook} /> : undefined}
           aside={
-            <ArticleSidebar cards={sidebarCards} groups={sidebarGroups} placements={careerPlacements} questionSeries={isQuestionSeries} followHeadings={showTableOfContents ? headings : []} adAfterToc={showTableOfContents && adTrialArm('rail-first', trialPage) === 'change'} />
+            <ArticleSidebar cards={sidebarCards} groups={sidebarGroups} placements={careerPlacements} questionSeries={isQuestionSeries} followHeadings={showTableOfContents ? headings : []} adAfterToc={showTableOfContents && usesAdPlacement('rail-first', trialPage)} />
           }
         >
             {/* Editorial article card: 12px radius, soft border + shadow。
@@ -446,7 +446,7 @@ export async function renderDocPage(slugStr: string) {
               offsiteCta={offsiteCta}
               faqs={faqs}
               hasCategoryNavCard={hasCategoryNavCard}
-              adBeforeAuthor={adTrialArm('guide-end', trialPage) === 'change'}
+              adBeforeAuthor={usesAdPlacement('guide-end', trialPage)}
               authorDates={authorDates}
             />
         </TwoColumnShell>

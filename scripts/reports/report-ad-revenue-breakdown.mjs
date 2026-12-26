@@ -4,7 +4,7 @@
  * 使い方:
  *   npm run report-ad-revenue-breakdown -- --end 2026-12-24 --pages <現行ページの一覧。1 列目が URL かパス>
  *   npm run report-ad-revenue-breakdown -- --end 2026-12-24 --days 7,28
- *   npm run report-ad-revenue-breakdown -- --trial rail-first --start 2027-01-08 --end 2027-02-04   # 位置の比較の群別
+ *   npm run report-ad-revenue-breakdown -- --trial rail-first --start 2026-12-28 --end 2027-01-24   # 広告の位置の案の対象ページだけを、直前の同じ長さの期間と並べる
  * 読む人: 広告の位置を変える担当。変更の前と、試験の判定のとき。週次の数字は report-ad-revenue-pages（CI の取得を読む）。
  * 罠: 個別の収益なので、結果は .tmp/ad-revenue/ だけに置く（リポジトリ・PR に写さない）。取り直すたびに別のファイルにし、前の結果を上書きしない。
  *     GA4 の収益は推定で、AdSense の確定額ではない。2026-11-23 より前は欠測（0 円ではない）。
@@ -12,8 +12,8 @@
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { AD_TRIALS, adTrialArm } from '../../src/lib/ad-placement-trials.mjs';
-import { compareArms, eventsPer1000Sessions, explainChange, foldPages, joinInventory, namedRows, reportIssues, sensitivity, splitFlash, unallocated } from '../lib/ad-revenue-breakdown.mjs';
+import { AD_TRIALS, usesAdPlacement } from '../../src/lib/ad-placement-trials.mjs';
+import { eventsPer1000Sessions, explainChange, foldPages, joinInventory, namedRows, reportIssues, sensitivity, splitFlash, unallocated } from '../lib/ad-revenue-breakdown.mjs';
 import { ADSENSE_LINKED_ON } from '../lib/ad-revenue-pages.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { andFilter, ga4FromEnv, japanFilter, runReportAll } from '../lib/ga4-client.mjs';
@@ -73,10 +73,10 @@ async function readWindow(query, startDate, endDate, inventory) {
   };
 }
 
-/** サイトの記事を、比較の割付が読む形（分類・字数）で並べる。割付はサイトの描画と同じ関数で決める */
+/** サイトの記事と資格トップを、広告の位置の案が読む形（分類・字数）で並べる。対象はサイトの描画と同じ関数で決める */
 async function trialPages() {
   const load = (path) => import(join(REPO_ROOT, 'src', 'lib', path));
-  const [docs, plan, classifier, routes] = await Promise.all(['docs.ts', 'article-cta-plan.ts', 'doc-classifier.ts', 'content-routes.ts'].map(load));
+  const [docs, plan, classifier, routes, categories] = await Promise.all(['docs.ts', 'article-cta-plan.ts', 'doc-classifier.ts', 'content-routes.ts', 'categories.ts'].map(load));
   const out = [];
   for (const meta of docs.getAllDocsMeta().filter((d) => d.published !== false)) {
     const doc = await docs.getDoc(meta.slug);
@@ -84,25 +84,28 @@ async function trialPages() {
     const { docGroup, headings, body } = plan.planArticleCtas(doc, []);
     out.push({ path: routes.getPublicDocPath(meta.slug), slug: meta.slug, category: meta.category, docGroup, career: classifier.isCareerDoc(meta), h2Count: headings.filter((h) => h.level === 2).length, bodyLength: body.length });
   }
+  for (const { slug } of categories.getAllCategories()) out.push({ path: categories.getCategoryHubPath(slug), slug: `category:${slug}` });
   return out;
 }
 
 async function readTrial(query, key, startDate, endDate) {
-  const arms = { control: new Set(), change: new Set() };
-  for (const p of await trialPages()) { const arm = adTrialArm(key, p, { enabled: [key], preview: null }); if (arm) arms[arm].add(p.path); }
-  // 群のページで実際に記録された URL（クエリ違いを含む）を先に集め、その URL だけに絞って合計を取る＝訪問が重複しない
-  const listed = await settle(query({ startDate, endDate, dimensions: ['pageLocation'] }));
-  const pages = listed.rows ? foldPages(listed.rows, { origin: SITE_ORIGIN, metrics: METRICS }).pages : [];
-  const urls = (set) => pages.filter((p) => set.has(p.page)).flatMap((p) => p.locations);
-  const only = (values) => [{ filter: { fieldName: 'pageLocation', inListFilter: { values } } }];
-  const read = (values) => (values.length ? settle(query({ startDate, endDate, metrics: [...METRICS, 'sessions'], filters: only(values) })) : { rows: null, issues: [] });
-  const actions = (values) => (values.length ? settle(query({ startDate, endDate, dimensions: ['eventName'], metrics: ['eventCount'], filters: [...only(values), { filter: { fieldName: 'eventName', inListFilter: { values: READER_EVENTS } } }] })) : { rows: null, issues: [] });
-  const [controlActions, changeActions] = await Promise.all([actions(urls(arms.control)), actions(urls(arms.change))]);
-  const [control, change, union] = await Promise.all([read(urls(arms.control)), read(urls(arms.change)), read([...urls(arms.control), ...urls(arms.change)])]);
-  const requestIssues = Object.fromEntries(Object.entries({ listed, control, change, union, controlActions, changeActions }).filter(([, v]) => v.issues.length).map(([k, v]) => [k, v.issues]));
-  const assigned = { control: arms.control.size, change: arms.change.size };
-  return { trial: key, startDate, endDate, ...compareArms({ control: control.rows?.[0] ?? null, change: change.rows?.[0] ?? null, union: union.rows?.[0] ?? null, assigned }), assigned, requestIssues,
-    actions: { control: eventsPer1000Sessions(controlActions.rows, control.rows?.[0]?.sessions), change: eventsPer1000Sessions(changeActions.rows, change.rows?.[0]?.sessions) } };
+  const paths = new Set((await trialPages()).filter((p) => usesAdPlacement(key, p, { preview: null })).map((p) => p.path));
+  const days = (Date.parse(endDate) - Date.parse(startDate)) / 86_400_000 + 1;
+  const read = async (from, to) => {
+    // 対象ページで実際に記録された URL（クエリ違いを含む）を先に集め、その URL だけに絞って合計を取る＝訪問が重複しない
+    const listed = await settle(query({ startDate: from, endDate: to, dimensions: ['pageLocation'] }));
+    const values = listed.rows ? foldPages(listed.rows, { origin: SITE_ORIGIN, metrics: METRICS }).pages.filter((p) => paths.has(p.page)).flatMap((p) => p.locations) : [];
+    if (!values.length) return { startDate: from, endDate: to, total: null, events: null, issues: [...listed.issues, '対象ページの記録が無い'] };
+    const only = { filter: { fieldName: 'pageLocation', inListFilter: { values } } };
+    const [total, events] = await Promise.all([
+      settle(query({ startDate: from, endDate: to, metrics: [...METRICS, 'sessions'], filters: [only] })),
+      settle(query({ startDate: from, endDate: to, dimensions: ['eventName'], metrics: ['eventCount'], filters: [only, { filter: { fieldName: 'eventName', inListFilter: { values: READER_EVENTS } } }] })),
+    ]);
+    return { startDate: from, endDate: to, total: total.rows?.[0] ?? null, events: eventsPer1000Sessions(events.rows, total.rows?.[0]?.sessions), issues: [...listed.issues, ...total.issues, ...events.issues] };
+  };
+  const beforeStart = shift(startDate, -days);
+  const [before, after] = await Promise.all([beforeStart >= ADSENSE_LINKED_ON ? read(beforeStart, shift(startDate, -1)) : null, read(startDate, endDate)]);
+  return { trial: key, pages: paths.size, before, after, change: explainChange(before?.total, after.total) };
 }
 
 const args = parseCliArgs({ start: { type: 'string' }, end: { type: 'string' }, days: { type: 'string', default: '7,28' }, pages: { type: 'string' }, trial: { type: 'string' } });
@@ -126,10 +129,14 @@ writeFileSync(file, `${JSON.stringify(result, null, 2)}\n`, { flag: 'wx' });
 
 const yen = (v) => (v == null ? '—' : v.toFixed(2));
 if (args.trial) {
-  const t = result.trial;
-  console.log(`${TAG} ${t.trial} ${t.startDate}〜${t.endDate} / 割り当て 対照 ${t.assigned.control}・変更 ${t.assigned.change} ページ / 両方を見た訪問 ${t.mixedSessions ?? '—'} / 問題 ${[...t.issues, ...Object.values(t.requestIssues).flat()].join('・') || 'なし'}`);
-  for (const [arm, events] of Object.entries(t.actions)) console.log(`  ${arm === 'control' ? '対照' : '変更'}の操作（1,000 訪問あたり）: ${events ? Object.entries(events).map(([k, v]) => `${k} ${v.per1000.toFixed(1)}`).join('・') || '記録なし' : '取れない'}`);
-  process.exitCode = t.issues.length || Object.keys(t.requestIssues).length ? 1 : 0;
+  const { trial, pages, before, after, change } = result.trial;
+  console.log(`${TAG} ${trial} 対象 ${pages} ページ（ほかの変更と季節の差を含む。位置だけの効果ではない）`);
+  for (const [label, w] of [['前', before], ['後', after]]) {
+    if (!w) { console.log(`  ${label}: 計測の開始日 ${ADSENSE_LINKED_ON} より前にかかるので比べない`); continue; }
+    console.log(`  ${label} ${w.startDate}〜${w.endDate}: ${yen(w.total?.totalAdRevenue)} 円・${w.total?.screenPageViews ?? '—'} PV・${w.total?.sessions ?? '—'} 訪問 / 操作（1,000 訪問あたり） ${w.events ? Object.entries(w.events).map(([k, v]) => `${k} ${v.per1000.toFixed(1)}`).join('・') || '記録なし' : '取れない'}${w.issues.length ? ` / 問題 ${w.issues.join('・')}` : ''}`);
+  }
+  if (change) console.log(`  差 ${yen(change.total)} 円 = 閲覧数の変化 ${yen(change.byViews)} ＋ 千 PV あたり収益の変化 ${yen(change.byRpm)}`);
+  process.exitCode = !pages || !after.total ? 2 : before?.issues.length || after.issues.length ? 1 : 0;
 } else {
   for (const w of result.windows) {
     if (w.startDate < ADSENSE_LINKED_ON) console.warn(`${TAG} ${w.startDate} は計測の開始日 ${ADSENSE_LINKED_ON} より前（欠測を含む）`);

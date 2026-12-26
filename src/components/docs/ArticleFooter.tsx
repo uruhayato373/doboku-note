@@ -70,7 +70,7 @@ interface ArticleFooterProps {
   readonly offsiteCta: readonly OffsiteCtaItem[];
   readonly faqs: { q: string; a: string }[];
   readonly hasCategoryNavCard: boolean;
-  /** 記事末の広告を著者情報の前に出す（C3 の比較・ad-placement-trials.mjs） */
+  /** 記事末の広告を著者情報の前に出す（C3・ad-placement-trials.mjs） */
   readonly adBeforeAuthor?: boolean;
   readonly authorDates: {
     publishedAt?: string;

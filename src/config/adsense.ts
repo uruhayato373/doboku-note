@@ -53,9 +53,9 @@ export const ADSENSE_UNIT_NAMES: Record<AdSenseSlot, string> = {
 };
 
 /**
- * 問題番号・前後の年度・演習へ進む操作のリンクで、全画面の自動広告を出さないか。既定は false（いまと同じ）。
+ * 問題番号・前後の年度・演習へ進む操作のリンクで、全画面の自動広告を出さないか（2026-12-26 から出さない・運営者判断）。
  * 公式の指定は、リンクごとの data-google-vignette="false"（support.google.com/adsense/answer/17016693）。
- * 全画面広告が減るので、次の問題への到達や演習の完了が落ちていると分かったときだけ true にし、頻度の設定とは同時に変えない。
+ * 戻すときは false にして配信する。
  */
-const EXEMPT_OPERATION_LINKS: boolean = false;
+const EXEMPT_OPERATION_LINKS: boolean = true;
 export const operationLinkProps = (exempt: boolean = EXEMPT_OPERATION_LINKS): { 'data-google-vignette'?: 'false' } => (exempt ? { 'data-google-vignette': 'false' } : {});
