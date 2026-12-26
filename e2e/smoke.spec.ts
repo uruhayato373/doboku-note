@@ -25,7 +25,7 @@ test('存在しないURLで404案内と復帰リンクを表示する', async ({
 });
 
 // 古いブックマーク・壊れたリンクの形。入力した URL を画面に出さず、別のページへ勝手に移さず、分野の入口を出す（M8）
-for (const path of ['/docs/old-page-that-never-existed', '/exam/civil-construction-1/guide/removed-article', '/unknown/deep/path', '/%E3%81%82%3Cscript%3E', '/https:/example.com/login'] as const) {
+for (const path of ['/docs/old-page-that-never-existed', '/exam/civil-construction-1/guide/removed-article', '/unknown/deep/path', '/%E3%81%82%3Cscript%3E', '/https:/example.com/login'] as const) { // check-e2e-targets:expect-404
   test(`行き先の無い URL ${path} で分野の入口を出す`, async ({ page }) => {
     const response = await page.goto(path);
     expect(response?.status()).toBe(404);
