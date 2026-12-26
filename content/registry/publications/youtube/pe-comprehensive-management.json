@@ -1639,7 +1639,6 @@
       "work": "sanso-kozo",
       "account": "youtube:main",
       "format": "longform",
-      "status": "published",
       "media": {
         "cover": "pe-comprehensive-management/sanso-kozo/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/sanso-kozo/youtube.longform/scene-001",
@@ -1669,7 +1668,6 @@
         "video": "pe-comprehensive-management/sanso-kozo/youtube.longform/video",
         "subtitles": "pe-comprehensive-management/sanso-kozo/youtube.longform/subtitles"
       },
-      "publishAt": "2026-11-06T11:30:00Z",
       "copy": "content/sns/video-packs/pe-comprehensive-management/sanso-kozo/youtube.json#longform",
       "review": {
         "visual": {
@@ -1678,16 +1676,6 @@
           "at": "2026-11-04T23:46:13.638Z",
           "digest": "126e7f052d0c79c38a519ef049111302541e5d01f1d42ad1c3ddfb4c725b1743"
         }
-      },
-      "approval": {
-        "by": "policy",
-        "at": "2026-11-04T23:46:13.638Z",
-        "contentSha256": "62f4af0fda3775ad644ee38cb20aeb561b839b08d836826374ad79b0461d631c"
-      },
-      "times": {
-        "rendered": "2026-11-04T23:46:14.255Z",
-        "uploaded": "2026-11-04T23:57:26.646Z",
-        "scheduled": "2026-11-04T23:57:36.467Z"
       },
       "delivery": {
         "inputSha256": "fb619524fa5a69cb49e14ff406df7b52bc048d271f412174400712c1a99709b0",
@@ -1713,16 +1701,38 @@
         "id": "MMRMmDWtyWo",
         "url": "https://www.youtube.com/watch?v=MMRMmDWtyWo",
         "privacy": "public",
+        "publishedAt": "2026-11-06T11:30:17.000Z",
         "evidence": {
           "kind": "youtube-api",
           "ref": "videos.list@2026-11-11T03:00:15.244Z"
-        },
-        "publishedAt": "2026-11-06T11:30:17.000Z"
+        }
+      },
+      "status": "published",
+      "publishAt": "2026-11-06T11:30:00Z",
+      "approval": {
+        "by": "policy",
+        "at": "2026-11-04T23:46:13.638Z",
+        "contentSha256": "62f4af0fda3775ad644ee38cb20aeb561b839b08d836826374ad79b0461d631c"
+      },
+      "times": {
+        "rendered": "2026-11-04T23:46:14.255Z",
+        "uploaded": "2026-11-04T23:57:26.646Z",
+        "scheduled": "2026-11-04T23:57:36.467Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-11-04T23:57:31.377Z"
       }
+    },
+    {
+      "id": "pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin",
+      "work": "sanso-kozo",
+      "account": "youtube:main",
+      "format": "short",
+      "variant": "tradeoff-kotei-kakunin",
+      "status": "draft",
+      "copy": "content/sns/video-packs/pe-comprehensive-management/sanso-kozo/youtube.json#shorts/tradeoff-kotei-kakunin",
+      "relatedTo": "pe-comprehensive-management/sanso-kozo/youtube.longform"
     },
     {
       "id": "pe-comprehensive-management/sokan-kojutsu-kangaekata/youtube.longform",
