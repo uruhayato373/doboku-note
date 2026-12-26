@@ -52,16 +52,16 @@ test('dispatch の前に控えた run id より新しい run を待つ（直前�
 
 // 実 git で rebase の競合を作る
 const sh = (cwd, ...a) => execFileSync('git', a, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
-function repoWith(oursEntries, theirsEntries) {
+function repoWith(oursEntries, theirsEntries, baseEntries = { base: e(1) }) {
   const dir = mkdtempSync(join(tmpdir(), 'publish-sync-'));
   const origin = join(dir, 'origin.git'), work = join(dir, 'work'), other = join(dir, 'other');
   sh(dir, 'init', '--bare', '-b', 'develop', origin);
   for (const d of [work, other]) { sh(dir, 'clone', origin, d); sh(d, 'config', 'user.email', 't@t'); sh(d, 'config', 'user.name', 't'); sh(d, 'checkout', '-B', 'develop'); }
   const write = (d, entries) => { mkdirSync(join(d, '.claude/state/assets'), { recursive: true }); writeFileSync(join(d, DRIVE_MANIFEST_REL), serializeDriveManifest(man(entries))); };
-  write(work, { base: e(1) }); sh(work, 'add', '.'); sh(work, 'commit', '-m', 'base'); sh(work, 'push', 'origin', 'develop');
+  write(work, baseEntries); sh(work, 'add', '.'); sh(work, 'commit', '-m', 'base'); sh(work, 'push', 'origin', 'develop');
   sh(other, 'pull', 'origin', 'develop');
-  write(other, { base: e(1), ...theirsEntries }); sh(other, 'commit', '-am', 'theirs'); sh(other, 'push', 'origin', 'develop');
-  write(work, { base: e(1), ...oursEntries }); sh(work, 'commit', '-am', 'ours');
+  write(other, { ...baseEntries, ...theirsEntries }); sh(other, 'commit', '-am', 'theirs'); sh(other, 'push', 'origin', 'develop');
+  write(work, { ...baseEntries, ...oursEntries }); sh(work, 'commit', '-am', 'ours');
   return { dir, work };
 }
 
@@ -80,4 +80,26 @@ test('同じキーが別の値なら rebase は解かず例外になる', () => 
   try {
     assert.throws(() => pullRebaseResolvingManifest(r.work), /同じキーで食い違う/);
   } finally { rmSync(r.dir, { recursive: true, force: true }); }
+});
+
+// 実物の台帳は約 16MB。git show の出力が spawnSync の既定の上限（1MB）で切れ、空の台帳を書いていた（2026-12-26）
+test('1MB を超える drive-manifest でも、全件を残して解く', () => {
+  const base = Object.fromEntries(Array.from({ length: 12000 }, (_, i) => [`k${i}`, e(i)]));
+  const r = repoWith({ ours: e(2) }, { theirs: e(3) }, base);
+  try {
+    const path = join(r.work, DRIVE_MANIFEST_REL);
+    assert.ok(readFileSync(path).length > 1024 * 1024);
+    assert.equal(pullRebaseResolvingManifest(r.work).resolved, 1);
+    assert.equal(Object.keys(JSON.parse(readFileSync(path, 'utf8')).entries).length, 12002);
+  } finally { rmSync(r.dir, { recursive: true, force: true }); }
+});
+
+test('競合した両側の台帳を読めないときは、空とみなさず例外にする', () => {
+  const git = (args) => {
+    if (args[0] === 'pull') return { status: 1, stdout: '', stderr: 'conflict' };
+    if (args[0] === 'diff') return { status: 0, stdout: `${DRIVE_MANIFEST_REL}\n` };
+    if (args[0] === 'show') return { status: null, stdout: '', error: new Error('ENOBUFS') };
+    throw new Error(`ここへ進まない: ${args.join(' ')}`);
+  };
+  assert.throws(() => pullRebaseResolvingManifest('/x', { git }), /読めない/);
 });
