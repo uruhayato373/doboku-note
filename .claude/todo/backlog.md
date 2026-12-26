@@ -441,6 +441,16 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1556] ココナラの取引 room 18788264 が orders.json に無く、土曜の収集の記録が退避されたまま
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
+
+週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の coconala 段が、ココナラに取引があるのに orders.json に記録が無い（room 18788264・coconala-pe-sokan-monthly・¥5000・2026-12-23）ため pre-commit の check-coconala-orders で落ち、4 ファイルを ~/Library/Logs/doboku-note/weekly-collect-setaside-20261226T005158-coconala に退避した。DM 10497689（既読の問い合わせ・対象商品不明）も同じ段で報告されている。
+
+**次**: 運営者が room 18788264 の取引内容を確かめたうえで orders.json に 1 件記録し（スキーマ・手順は .claude/knowledge/reference/coconala-operations.md）、退避先の 4 ファイルを取り込んで commit する。DM 10497689 の商品は運営者が判断する。
+
+**完了条件**: check-coconala-orders が通り、退避した 4 ファイルが develop に入り、次の土曜の収集で coconala 段が failed にならない。
+
+
 ### [DN-1555] 土曜の note 売上の収集が、題名が台帳に無いために失敗する
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
 
