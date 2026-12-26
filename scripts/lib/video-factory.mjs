@@ -74,7 +74,7 @@ const quote = (text) => `『${oneLine(text)}』`;
  * 表（sheet）と比較（compare）の行を指示にする。items だけを渡していたため、行の文字と数字が指示から抜け、
  * 見出しとアイコンだけの画面が採用されていた（2026-12-26）。
  */
-function rowsPrompt({ rows = [], sheetTitle, ngLabel, okLabel } = {}) {
+function rowsPrompt({ rows = [], heading, sheetTitle, ngLabel, okLabel } = {}) {
   if (!rows.length) return [];
   if (rows.some((r) => r.ng !== undefined || r.ok !== undefined)) {
     return [
@@ -84,7 +84,7 @@ function rowsPrompt({ rows = [], sheetTitle, ngLabel, okLabel } = {}) {
   }
   const cells = rows.map((r) => ({ label: r.label, bar: BAR.exec(r.value ?? '')[1].length, value: oneLine(r.value).replace(BAR, '') }));
   return [
-    sheetTitle ? `図の表題${quote(sheetTitle)}。` : '',
+    sheetTitle && sheetTitle !== heading ? `図の表題${quote(sheetTitle)}。` : '',
     `行ごとに項目と値を対にし、次の文字を全部入れる: ${cells.map((c, i) => `${i + 1}行目 ${quote(c.label)}${c.value ? ` ${quote(c.value)}` : ''}`).join('、')}。`,
     cells.some((c) => c.bar) ? `各行に横棒を1本描き、左端を揃えて、長さを ${cells.map((c) => c.bar).join('：')} の比に正確に合わせる（0 は棒を描かない）。目盛りと軸の数字は描かない。` : '',
   ];
