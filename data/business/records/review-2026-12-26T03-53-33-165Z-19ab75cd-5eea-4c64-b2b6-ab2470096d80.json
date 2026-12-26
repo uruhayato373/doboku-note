@@ -1,0 +1,29 @@
+{
+  "kind": "review",
+  "qualification": "all",
+  "cadence": "weekly",
+  "period": {
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-20"
+  },
+  "status": "provisional",
+  "snapshot": "data/business/records/snapshot-2026-12-26T03-53-23-400Z-9a2d5c70-c025-4d40-95e6-853832181b1c.json",
+  "qualificationsReviewed": [
+    "civil-construction-1",
+    "pe-comprehensive-management",
+    "pe-construction",
+    "rccm"
+  ],
+  "findings": "W51 窓（12/14〜12/20）。GSC クリック 361（基線週平均 6,051.5・-94%・前週比 -50.7%）、自然検索 2,268（前週比 -21.7%）。Google 流入は GA4 591 セッション。12/9 以降の Google アップデートと試験後の季節減が重なった急落と読むが、アップデートの影響の大きさは未確認（案件 search-drop-2026-12-10・再判定 2027-01-04）。資格別の自然検索は 1級土木 212・総監 191・建設部門 132・RCCM 10、note CTA は 87（+26.1%）。note の販売・売上・ココナラの 0 は部分の取得で、販売なしとは読まない。月の受取額は 2026-12（途中）¥52,777・2026-11 確定 ¥171,809。土曜 12/26 の収集は note-sales（題名未登録）・coconala（room 18788264 が orders.json に無い）・x-bookmarks（x はブロック）が失敗し、auth・psi・coconala は材料としても未取得。取れなかった値は 0 にしていない。",
+  "decision": "重点 4 資格と教材の品質優先を維持する。方針・目標は変えない。検索の急落は題名・本文の一括変更をせず、2 週の推移を見て再判定する。収集の失敗 3 件は DN-1555・DN-1556・DN-1557 に起票した。計測トリアージ 9 件は処分済み（先送り 4・見送り 5）。欠測があるため provisional。",
+  "nextAction": "(1) DN-1555〜1557 で土曜の収集の失敗を直す。(2) 運営者が KDP のログインと X の状態を対応し、ココナラ総監添削の連絡（#2051・#2089）を行う。(3) 2027-01-04 に検索の急落を再判定する。(4) EXP-045・063・066 の続行を運営者が判断する。(5) DN-1435・DN-1379（期日 12/28）。",
+  "experimentIds": [
+    "EXP-045",
+    "EXP-063",
+    "EXP-066"
+  ],
+  "nextReviewDate": "2027-01-05",
+  "schemaVersion": 1,
+  "createdAt": "2026-12-26T03:53:33.165Z",
+  "strategyHash": "4878696cf53e96a882ed50b3b1d65a2994043fd77da654ceaede9ee5919ef1be"
+}
