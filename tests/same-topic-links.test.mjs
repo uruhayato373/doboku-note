@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { REPO_ROOT, SITE_CONTENT_ROOT } from '../scripts/lib/repository-paths.mjs';
-import { buildSameTopicLinks, examPage } from '../scripts/build/build-same-topic-links.mjs';
+import { buildSameTopicLinks, examPage, yearInHeading } from '../scripts/build/build-same-topic-links.mjs';
 import { isSameQuestion, parseQuestions, subjectOf } from '../scripts/lib/same-topic.mjs';
 import { extractHeadings } from '../scripts/lib/heading-id.mjs';
 import { isUnpublishedMdx } from '../scripts/lib/mdx-published.mjs';
@@ -25,11 +25,19 @@ function page(slug) {
     const content = readFileSync(path, 'utf8');
     assert.ok(!isUnpublishedMdx(content), `非公開の記事: ${slug}`);
     assert.ok(slug in (docs.docs ?? docs), `公開の索引に無い: ${slug}`);
-    cache.set(slug, { category, dir, content, questions: new Map(parseQuestions(content).map((q) => [q.anchor, q])) });
+    const questions = new Map(parseQuestions(content).map((q) => [q.anchor, q]));
+    // 経験記述の行き先は問題 1 の見出し（解答欄は設問2 の下にある）
+    const experience = category.startsWith('civil-') && dir.startsWith('secondary-')
+      && extractHeadings(content, { minLevel: 2 }).find((h) => /^問題\s*1$/.test(h.text));
+    if (experience && !questions.has(experience.id)) {
+      const asked = [...questions.values()].find((q) => /設問\s*2/.test(q.heading));
+      if (asked) questions.set(experience.id, { ...asked, anchor: experience.id, heading: experience.text });
+    }
+    cache.set(slug, { category, dir, content, questions });
   }
   return cache.get(slug);
 }
-const yearOf = (slug, q) => examPage(page(slug).category, page(slug).dir).year ?? /(平成|令和)(元|\d+)年度/.exec(q.heading.normalize('NFKC'))?.[0];
+const yearOf = (slug, q) => examPage(page(slug).category, page(slug).dir).year ?? yearInHeading(q.heading);
 
 test('全リンクの元と行き先の見出しが実在し、自分・同じ年度・同じ問を指さない', () => {
   let checked = 0;
@@ -46,6 +54,17 @@ test('全リンクの元と行き先の見出しが実在し、自分・同じ�
     }
   }
   assert.ok(checked > 1000, `検査 ${checked} 件`);
+});
+
+test('第2次検定: 2級 令和7年度から別の年度へ結ばれ、行き先は同じ級の第2次検定', () => {
+  assert.ok(Object.keys(pages['civil-construction-2-secondary-r07']?.q ?? {}).length >= 1);
+  let checked = 0;
+  for (const [slug, { q = {} }] of Object.entries(pages)) {
+    const family = /^civil-construction-[12]-secondary-/.exec(slug)?.[0];
+    if (!family) continue;
+    for (const [to] of Object.values(q)) { assert.ok(to.startsWith(family), `${slug} → ${to}`); checked++; }
+  }
+  assert.ok(checked >= 150, `検査 ${checked} 件`);
 });
 
 test('教科書の節末: H2 と行き先の問が実在し、3 問の部品がある節には出さず、同じ問を 2 度使わない', () => {

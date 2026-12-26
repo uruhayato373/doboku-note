@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildSnsFunnel, buildSnsStages, groupByQualificationType } from '../scripts/lib/sns-funnel.mjs';
+import { buildSnsFunnel, buildSnsStages, groupByQualificationType, usersCell } from '../scripts/lib/sns-funnel.mjs';
 
 const input = (campaigns, clicks = []) => ({ campaigns, clicks, xNames: new Set(['x-a', 'both', 'x-unpublished']), videoNames: new Set(['pack-a', 'both']) });
 
@@ -45,4 +45,26 @@ test('同じ作品の複数の形式（カルーセルとリール）は 1 つ�
 test('X のプロフィールのリンクは、Instagram の共有リンクと分ける', () => {
   const r = buildSnsFunnel(input([{ campaign: 'x-profile', sessions: 3 }, { campaign: 'bio-link', sessions: 1 }]));
   assert.deepEqual(r.rows.map((x) => x.group), ['instagram-shared', 'x-shared']);
+});
+
+const usersOf = (campaigns) => groupByQualificationType(buildSnsStages({ rows: buildSnsFunnel(input(campaigns)).rows, events: [], meta, endDate: '2026-12-24' }));
+
+test('利用者の列が無い保存データは未取得にし、0 人は 0 のまま出す', () => {
+  assert.equal(usersCell(usersOf([{ campaign: 'x-a', sessions: 5 }])[0]), '未取得');
+  assert.equal(usersCell(usersOf([{ campaign: 'x-a', sessions: 0, activeUsers: 0 }])[0]), '0');
+});
+
+test('キャンペーンをまたぐ利用者は延べと断り、GA4 の重複なしの値があればそれを使う', () => {
+  const meta2 = new Map([['x-a', meta.get('x-a')], ['pack-a', meta.get('x-a')]]);
+  const rows = buildSnsFunnel(input([{ campaign: 'x-a', sessions: 5, activeUsers: 4 }, { campaign: 'pack-a', sessions: 3, activeUsers: 3 }])).rows;
+  const [g] = groupByQualificationType(buildSnsStages({ rows, events: [], meta: meta2, endDate: '2026-12-24' }));
+  assert.deepEqual([g.campaigns, g.names.sort(), usersCell(g)], [2, ['pack-a', 'x-a'], '延べ 7']);
+  assert.equal(usersCell(g, 5), '5');
+  assert.equal(usersCell(g, null), '未取得');
+});
+
+test('1 つでも利用者が欠けた組は、残りだけを足さない', () => {
+  const rows = [{ group: 'x', campaign: 'x-a', sessions: 1, users: 1 }, { group: 'x', campaign: 'x-late', sessions: 1, users: null }];
+  const [g] = groupByQualificationType(buildSnsStages({ rows, events: [], meta, endDate: '2026-12-24' }));
+  assert.equal(usersCell(g), '未取得');
 });

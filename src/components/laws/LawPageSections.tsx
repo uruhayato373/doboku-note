@@ -24,7 +24,7 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
         <MetaCard ariaLabel="この法令が関わるテーマ" title="この法令が関わるテーマ" lead="この法令を本文で引く記事が多い分野・立場のテーマです（かっこ内は記事の本数）。">
           <p className="flex flex-wrap gap-x-4 gap-y-2 text-px-15" data-cta="nav" data-cta-label="law-page:topics">
             {topics.map((t) => (
-              <Link key={t.slug} href={topicPath(t.slug)} className="text-(--accent) hover:underline">
+              <Link key={t.slug} href={topicPath(t.slug)} className="text-(--accent) underline">
                 {t.label}<span className="ml-1 text-px-12 text-(--ink-muted)">（{t.count}）</span>
               </Link>
             ))}
@@ -71,7 +71,7 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
           <ul className="space-y-1.5 text-px-14">
             {enforced.map((e) => (
               <li key={e.lawId}>
-                <a href={e.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">{e.title}</a>
+                <a href={e.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) underline">{e.title}</a>
                 <span className="ml-2 text-(--ink-muted)">{e.enforced ?? '施行日の記録なし'}</span>
               </li>
             ))}

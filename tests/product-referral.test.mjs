@@ -146,3 +146,37 @@ test('表示 0 でクリックだけの案内は、クリック率を出さな�
   const [row] = buildProductFunnel({ report, ledgers: [], index: buildProductIndex([]) }).rows;
   assert.deepEqual([row.impressions, row.clicks, row.ctr], [0, 1, null]);
 });
+
+test('再描画で同じリンクをもう一度観測しても、表示は延びず二重にも数えない', () => {
+  const h = harness();
+  h.tracker.update('a', 1);
+  h.advance(600);
+  h.tracker.update('a', 1);
+  h.advance(400);
+  assert.deepEqual(h.sent, ['a'], '最初に見えてから 1 秒');
+  h.tracker.update('a', 1);
+  h.advance(5000);
+  assert.deepEqual(h.sent, ['a']);
+});
+
+test('次のページの新しい計測は数え直し、前のページの待ち中の表示は移動後に送らない', () => {
+  const first = harness();
+  first.tracker.update('a', 1);
+  first.advance(999);
+  first.tracker.dispose();
+  first.advance(5000);
+  assert.deepEqual(first.sent, []);
+  const next = harness();
+  next.tracker.update('a', 1);
+  next.advance(PRODUCT_IMPRESSION_DWELL_MS);
+  assert.deepEqual(next.sent, ['a']);
+});
+
+test('商品の計測はページごとに作り直し、中クリックは数えて右クリックは数えない', () => {
+  const provider = readFileSync(join(ROOT, 'src/components/providers/AnalyticsProvider.tsx'), 'utf8');
+  const effect = provider.slice(provider.indexOf('// 商品への送客'));
+  assert.match(effect, /e\.type === "auxclick" && e\.button !== 1\) return;/);
+  assert.match(effect, /addEventListener\("auxclick", onClick/);
+  assert.match(effect, /const observed = new WeakSet<Element>\(\);/, '二重の観測を避ける記録は effect の中');
+  assert.match(effect, /tracker\.dispose\(\);\s*};\s*}, \[pathname\]\);/);
+});

@@ -103,13 +103,14 @@ async function main() {
   if (!isPreviewHost(new URL(args.base).hostname)) { console.error(`${TAG} 手元の配信だけを検査する: ${args.base}`); process.exitCode = 2; return; }
   const [shard, shards] = args.shard.split('/').map(Number);
   let scoped = args.routes ? args.routes.split(',') : args.routesFile ? readFileSync(args.routesFile, 'utf8').split('\n').map((s) => s.trim()).filter(Boolean) : null;
-  if (args.changed !== undefined && !scoped) {
+  if (args.changed !== null && !scoped) {
     const articles = parseRouteTable(readFileSync(join(REPO_ROOT, 'public/_redirects'), 'utf8'));
     const choice = routesForChanges(args.changed.split(',').map((s) => s.trim()).filter(Boolean), articles);
     console.log(`${TAG} 変更の影響: ${choice.all ? `全ページ（${choice.reason}）` : `${choice.routes.length} ページ`}`);
     if (!choice.all) scoped = choice.routes;
   }
   const routes = (scoped ?? listBuiltRoutes(args.out)).filter((_, i) => i % shards === shard - 1);
+  if (!routes.length) { console.error(`${TAG} 検査不成立: 対象が 0 件（npm run build をしたか）`); process.exitCode = 2; return; }
   const viewports = parseViewports(args.viewports);
   if (!routes.length) { console.error(`${TAG} 対象 0 件`); process.exitCode = 2; return; }
   const dir = join(REPO_ROOT, '.tmp', 'ad-safety', args.name);

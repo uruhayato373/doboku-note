@@ -6,6 +6,7 @@ import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
 import { BODY_LINK_CLICK_EVENT, bodyLinkOf } from "@/lib/body-link.mjs";
 import { navPlacement } from "@/lib/nav-tracking.mjs";
+import { createSectionReach, SECTION_REACH_EVENT } from "@/lib/section-reach.mjs";
 import { NOTE_BODY_ADOPTED, noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
 import { isSameSubjectProduct, subjectLeadLabel } from "@/lib/subject-lead-experiment.mjs";
 import {
@@ -106,7 +107,9 @@ export default function AnalyticsProvider() {
       if (e.type === "auxclick" && e.button !== 1) return;
       const start = e.target as Element | null;
       // 実リンク（<a>）のクリックのみ計上（root に data-cta を付けた nav で見出しクリックを除外）。
-      const anchor = start?.closest?.("a") as HTMLAnchorElement | null;
+      // ボタンは、それ自身に data-cta="nav" を付けたもの（検索の絞り込み解除）だけ。中クリックでは動かないので数えない。
+      const anchor = (start?.closest?.("a")
+        ?? (e.type === "click" ? start?.closest?.('button[data-cta="nav"]') : null)) as HTMLAnchorElement | null;
       if (!anchor) return;
       const el = start?.closest?.("[data-cta]") as HTMLElement | null;
       const kind = el?.dataset.cta;
@@ -208,6 +211,34 @@ export default function AnalyticsProvider() {
     return () => {
       for (const type of ["input", "change", "click"]) document.removeEventListener(type, onInput);
       completion.dispose();
+    };
+  }, [pathname]);
+
+  // 記事の節の到達: いちばん深く画面に入った H2 の順番と総数（例 3/8）を、ページを離れる時に 1 閲覧 1 回だけ送る。
+  // 本文・見出しの文字は送らない。サイト内の移動では URL が次のページに変わっているので、読んでいたページを page_location で指定する。
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined") return;
+    const headings: Element[] = [...document.querySelectorAll("article .prose-blog h2")];
+    if (headings.length === 0) return;
+    const page = window.location.origin + window.location.pathname;
+    const reach = createSectionReach({
+      total: headings.length,
+      send: (label: string) => gtag.event({
+        action: SECTION_REACH_EVENT,
+        category: "article-section",
+        label,
+        params: { page_location: page, transport_type: "beacon" },
+      }),
+    });
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) if (entry.isIntersecting) reach.see(headings.indexOf(entry.target));
+    });
+    headings.forEach((heading) => observer.observe(heading));
+    window.addEventListener("pagehide", reach.flush);
+    return () => {
+      window.removeEventListener("pagehide", reach.flush);
+      observer.disconnect();
+      reach.flush();
     };
   }, [pathname]);
 

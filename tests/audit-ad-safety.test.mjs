@@ -2,6 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildIdOf, listBuiltRoutes, parseViewports } from '../scripts/checks/audit-ad-safety.mjs';
@@ -15,6 +16,15 @@ test('トップ・下の階層・index を公開 URL に直し、404 と所有�
     for (const f of ['index.html', '404.html', '_not-found.html', 'googleabc123.html', 'exam.html', 'exam/a/index.html', 'exam/a/b.html', 'feed.xml']) writeFileSync(join(dir, f), '');
     assert.deepEqual(listBuiltRoutes(dir), ['/', '/exam', '/exam/a', '/exam/a/b']);
   } finally { rmSync(dir, { recursive: true }); }
+});
+
+test('--changed を付けない実行が引数の処理で落ちず、対象 0 件は検査不成立（exit 2）で返す', () => {
+  const out = mkdtempSync(join(tmpdir(), 'ad-safety-'));
+  try {
+    const r = spawnSync(process.execPath, ['scripts/checks/audit-ad-safety.mjs', '--out', out, '--name', 'test-empty'], { encoding: 'utf8' });
+    assert.equal(r.status, 2, r.stderr);
+    assert.match(r.stderr, /検査不成立: 対象が 0 件/u);
+  } finally { rmSync(out, { recursive: true, force: true }); }
 });
 
 test('画面幅は「幅x高さ」だけを受け取る', () => {

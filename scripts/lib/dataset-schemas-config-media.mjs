@@ -294,6 +294,21 @@ const standardsExamLink = z.object({
   choice: z.number().int().positive().describe('この項が根拠になる選択肢の番号'),
 });
 
+export const ConfigSameTopicRules = z
+  .object({
+    schemaVersion: schemaVersion1,
+    _doc: doc(),
+    secondaryTopics: z
+      .array(z.object({ id: z.string().min(1), label: z.string().min(1), match: z.array(z.string().min(2)).min(1) }).strict())
+      .min(1)
+      .describe('第2次検定の論点。冒頭の問いの文に当てる正規表現'),
+    composite: z.array(z.string().min(2)).describe('複合問題（結ばない）の正規表現'),
+    textbookSections: z
+      .array(z.object({ page: z.string().min(1), section: z.string().min(1), match: z.string().min(2) }).strict())
+      .describe('教科書の節（H2 の見出し）と、過去問の問題文に当てる正規表現'),
+  })
+  .strict();
+
 export const ConfigStandardsExamLinks = z
   .object({
     schemaVersion: schemaVersion1,

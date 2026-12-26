@@ -98,3 +98,34 @@ export function compareSales({ sales, classify, today, qualifications, keepRate 
   });
   return { periods, rows };
 }
+
+/**
+ * 季節別の 1 行に足す直接費と制作の負担。事業の計測記録（資格別の costYen・workMinutes）があれば実績、
+ * 無ければ試算の仮定（perHour の受注 1 件あたり）を見込みとして出す。どちらも無ければ「未記録」（0 にしない）。
+ * @param {{ qualification: string, stage: string }} row
+ * @param {{ measurements: object[], perHour: object[], products: object[], groups: Record<string, {members: string[]}> }} input
+ */
+export function seasonBurden(row, { measurements, perHour, products, groups }) {
+  const covers = (q) => q === row.qualification || (groups?.[q]?.members ?? []).includes(row.qualification);
+  const assumed = (perHour ?? []).filter((entry) => {
+    const product = (products ?? []).find((p) => p.id === entry.productId);
+    return product && product.stage === row.stage && covers(product.qualification);
+  });
+  const cell = (metric, recorded, estimate) => {
+    const latest = (measurements ?? [])
+      .filter((r) => r.qualification === row.qualification && typeof r.values?.[metric] === 'number')
+      .sort((a, b) => String(b.period.endDate).localeCompare(String(a.period.endDate)))[0];
+    if (latest) {
+      const basis = latest.coverage === 'complete' ? '確定' : '一部の記録';
+      return { basis, text: `${recorded(latest.values[metric])}（資格全体・${latest.period.startDate}〜${latest.period.endDate}・${basis}）` };
+    }
+    const parts = assumed.map((entry) => ({ name: entry.name, text: estimate(entry) }));
+    if (!parts.some((p) => p.text !== null)) return { basis: '未記録', text: '未記録' };
+    return { basis: '見込み', text: parts.map((p) => `${p.name} ${p.text ?? '未記録'}`).join('、') };
+  };
+  const yen = (v) => `¥${v.toLocaleString('ja-JP')}`;
+  const hours = (minutes) => `${Math.round(minutes / 6) / 10} 時間`;
+  const directCost = cell('costYen', yen, (e) => (typeof e.variableYen === 'number' ? `受注1件 ${yen(e.variableYen)}` : null));
+  const workload = cell('workMinutes', hours, (e) => (typeof e.minutes === 'number' ? `受注1件 ${hours(e.minutes)}` : null));
+  return { directCost, workload, basis: `直接費: ${directCost.basis}／負担: ${workload.basis}` };
+}

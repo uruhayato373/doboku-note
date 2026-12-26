@@ -21,7 +21,8 @@ export function buildSnsFunnel({ campaigns, clicks, xNames, videoNames }) {
     const group = SHARED.get(r.campaign) ?? (owners.length > 1 ? 'ambiguous' : owners[0]);
     if (!group) continue;
     // 教材クリックのレポートに行が無いのは、取得の打ち切りが無ければ 0 回
-    rows.push({ group, campaign: r.campaign, sessions: r.sessions, noteClicks: clickBy.get(r.campaign) ?? 0 });
+    // 利用者の列が無い取得（古い保存データ）は 0 にせず null
+    rows.push({ group, campaign: r.campaign, sessions: r.sessions, users: r.activeUsers ?? null, noteClicks: clickBy.get(r.campaign) ?? 0 });
   }
   rows.sort((a, b) => a.group.localeCompare(b.group) || b.sessions - a.sessions);
   const defined = new Set([...xNames, ...videoNames]);
@@ -67,10 +68,24 @@ export function groupByQualificationType(stageRows) {
   const out = new Map();
   for (const r of stageRows) {
     const key = `${r.qualification}\u0000${r.type}`;
-    const g = out.get(key) ?? out.set(key, { qualification: r.qualification, type: r.type, campaigns: 0, sessions: 0, stages: Object.fromEntries(FUNNEL_STAGES.map(([l]) => [l, r.stages[l] === null ? null : 0])) }).get(key);
+    const g = out.get(key) ?? out.set(key, { qualification: r.qualification, type: r.type, campaigns: 0, names: [], sessions: 0, userSum: 0, stages: Object.fromEntries(FUNNEL_STAGES.map(([l]) => [l, r.stages[l] === null ? null : 0])) }).get(key);
     g.campaigns += 1;
+    g.names.push(r.campaign);
+    g.userSum = g.userSum === null || (r.users ?? null) === null ? null : g.userSum + r.users;
     g.sessions += r.sessions;
     for (const [label] of FUNNEL_STAGES) g.stages[label] = g.stages[label] === null || r.stages[label] === null ? null : g.stages[label] + r.stages[label];
   }
   return [...out.values()].sort((a, b) => b.sessions - a.sessions);
+}
+
+/**
+ * 資格×型の利用者数の欄。利用者はキャンペーンをまたいで重複するので、重複を除いた値は GA4 にまとめて聞いた deduped だけ。
+ * 保存データしか無いときは、キャンペーンが 1 つならその値、2 つ以上なら「延べ」。取れていなければ「未取得」（0 にしない）。
+ * @param {{ campaigns: number, userSum: number|null }} group
+ * @param {number|null} [deduped] 省略は保存データ、null は聞いたが取れなかった
+ */
+export function usersCell(group, deduped) {
+  if (deduped !== undefined) return deduped === null ? '未取得' : String(deduped);
+  if (group.userSum === null) return '未取得';
+  return group.campaigns === 1 ? String(group.userSum) : `延べ ${group.userSum}`;
 }

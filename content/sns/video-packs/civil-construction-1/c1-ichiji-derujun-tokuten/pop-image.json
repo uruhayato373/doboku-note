@@ -3624,7 +3624,7 @@
           "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-cover.ee72eeda.png",
           "sha256": "ee72eeda19501f7903f94988bd68eb95134b5959c43ab408a0de73fee97d6f10"
         },
-        "generatedAt": "2026-12-26T06:33:06.720Z"
+        "generatedAt": "2026-12-26T07:28:59.569Z"
       },
       "copy": {
         "exam": "civil-construction-1",
@@ -3647,7 +3647,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-26T06:33:06.720Z",
+        "checkedAt": "2026-12-26T07:28:59.569Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "文字: 『1級土木 一次』『46問の』『取り方』『総監・元発注者』が指示と一字一句一致。先生の顔・黒縁眼鏡・ひげ・白ヘルメット・紺作業服・反射帯は破綻なし、手指も5本で正常",
         "userImageReview": "pending"
@@ -3678,7 +3678,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-answer.83e0d252.png",
               "sha256": "83e0d25256bcd3615fa42ebd668380446793b37c8d970a3b96bbeacfe99bb6c9"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/answer-diagram.113759f6.png",
@@ -3692,7 +3692,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -3715,7 +3715,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-premise.3cb35a5c.png",
               "sha256": "3cb35a5c72772cf563e62a947e18b9ad340f927e862b8a40ab54d0c521e50406"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/premise-diagram.a0f2bde8.png",
@@ -3729,9 +3729,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "見出し、左右の列見出し、2行の項目と左右の文が指示と一字ずつ一致。思い込みと見方の対比の向きが正しく、下端は無地（見出し上の余白は狭いが切れはない）。",
+            "reason": "見出し、左右の列見出し、2行の文字が指示と一致。語りの「下がる年が続いたから年々難しくなっているという見方」は画面の「年々難しくなる」を思い込みとする対比と矛盾せず、下端は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -3752,7 +3752,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-limits.20f5585f.png",
               "sha256": "20f5585f50fb42b5fa0d7c8b53510829c192c353632965a7f5a819e00f69988d"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/limits-diagram.aaf804b4.png",
@@ -3766,7 +3766,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -3789,7 +3789,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-struct.611cf421.png",
               "sha256": "611cf42175b1c04e736df46ed8a9826008002339559c2774a2fbd6d5a6f264f6"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/struct-diagram.8ad0a4b4.png",
@@ -3803,7 +3803,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、問題A・問題B・合計の出題数と解答数が指示と一致。矢印は原稿どおりで、下端は無地。",
             "userReview": "pending",
@@ -3826,7 +3826,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-line.d64eb4a2.png",
               "sha256": "d64eb4a2c30006e403c17fe3a9d28e2c1246415f1a18a2c2fac7efe2ec13d620"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/line-diagram.7983c117.png",
@@ -3840,7 +3840,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -3863,7 +3863,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-old.5a7dd62f.png",
               "sha256": "5a7dd62fa3d42d396cc7f17ee7737f23728bbb2c008c819f521c027c51b03f80"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/old-diagram.d85a89e1.png",
@@ -3877,7 +3877,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し、左右の列見出し、3行の項目と96・101・65・70・39・42問の数字が指示と一致。重複や増えた文字はなく、下端は無地。",
             "userReview": "pending",
@@ -3900,7 +3900,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-bands.5e25add9.png",
               "sha256": "5e25add95103c755364a3ec7b60d7ec8375cb8f4e1c55d6698c58caf421ae430"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/bands-diagram.9c210742.png",
@@ -3914,7 +3914,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -3937,7 +3937,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-discard.23aeb4b9.png",
               "sha256": "23aeb4b9cdfca4558e31fda0d19ee8ab68d43c239b17eea23d36c4f72910ddb1"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/discard-diagram.54f34e90.png",
@@ -3951,7 +3951,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4行の分野・問数は指示と一致。合計行の強調枠は文字に重ならない。下端の実測は y=763px（高さ941px、下端から18.9%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
             "userReview": "pending",
@@ -3974,7 +3974,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-cover-page.d998ed37.png",
               "sha256": "d998ed374ba918d9aabae60666aa52c8799c5625062961fa9fc65ccfbdad9779"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/cover-page-diagram.b1fbc6b7.png",
@@ -3988,7 +3988,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、3行のNo.の範囲と選ぶ問数が指示と一致。矢印は範囲から選ぶ数への対応で、下端は無地。",
             "userReview": "pending",
@@ -3997,10 +3997,10 @@
         },
         {
           "sceneId": "rate1",
-          "inputSha256": "1c7f760b9305c4ebf5246962bc16cc2926187bafd4df2eccecee345c66a65f51",
+          "inputSha256": "0ee62c8066c813e6dcab79008ae2890954570a5e6d789784d4e27d303382ebce",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第一次検定の合格率』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和3年度』 『60.6%』、2行目 『令和4年度』 『54.6%』、3行目 『令和5年度』 『49.5%』、4行目 『令和6年度』 『44.4%』、5行目 『令和7年度』 『43.1%』。 この場面の説明（文字にしない）: ここで合格率を見ます。第一次の合格率は、令和3年度が60.6パーセント、4年度が54.6、5年度が49.5、6年度が44.4、7年度が43.1と、下がってきています。 前回の不合格の理由を直す: 折れ線・矢印・グラフは描かない。5つの年度と合格率を、5行の表だけで大きく見せる。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第一次検定の合格率』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和3年度』 『60.6%』、2行目 『令和4年度』 『54.6%』、3行目 『令和5年度』 『49.5%』、4行目 『令和6年度』 『44.4%』、5行目 『令和7年度』 『43.1%』、6行目 『令和8年度』 『49.8%』。 この場面の説明（文字にしない）: ここで合格率を見ます。第一次の合格率は、令和3年度が60.6パーセント、4年度が54.6、5年度が49.5、6年度が44.4、7年度が43.1と下がり、8年度は49.8パーセントに上がりました。 前回の不合格の理由を直す: 折れ線・点・矢印・グラフは描かない。6つの年度と合格率を、6行の表だけで大きく見せる。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -4008,26 +4008,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-rate1.cb59ec11.png",
-              "sha256": "cb59ec1112623d150c5043671835c7fc92bc9008f65ddf51d1cc7bd0698b9487"
+              "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-rate1.501186c3.png",
+              "sha256": "501186c37ff1f64f69612c9b8e43fb8255984c83089ab36493c9d58c58638a43"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
-            "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/rate1-diagram.db19eb88.png",
-            "sha256": "db19eb887c032692856ff24b21b1c6d9cb088888390ff16dbe5fe740c49f508d",
+            "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/rate1-diagram.95e16c1b.png",
+            "sha256": "95e16c1bd2b9a5c6113f0748f2dea88a813a9bba1cc9a954f39f9be85596915d",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "cb59ec1112623d150c5043671835c7fc92bc9008f65ddf51d1cc7bd0698b9487"
+            "sourceSha256": "501186c37ff1f64f69612c9b8e43fb8255984c83089ab36493c9d58c58638a43"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "見出しと5年度の合格率は指示と一致し、表題の重複と折れ線は解消。下端の実測は y=785px（高さ941px、下端から16.6%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+            "reason": "見出しと令和3〜8年度の年度・合格率が指示と一字ずつ一致し、指示にない折れ線と点はなくなった。重複や切れはなく読める大きさで、表の下端は約y=755px（下端から約20%）と字幕の検査範囲13%より上。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -4048,7 +4048,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-rate2.84ed9727.png",
               "sha256": "84ed97274a296b5b358711f0053388b01b895e3448ee843d0b9603c26c1c24a7"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/rate2-diagram.586fe754.png",
@@ -4062,9 +4062,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
+            "reason": "見出しと3つの文が指示と一致。今の語り（年により上下し、7年度までの低下も難化と即断できない、受験資格緩和が一因、目安にとどめる）と画面の流れが矛盾せず、切れや重なりはなく字幕の検査範囲は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -4085,7 +4085,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-gen-intro.c62cc37a.png",
               "sha256": "c62cc37a909a848bdbe05dc7906d44f517544c7d0d3d8a649875d96b929ac85b"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/gen-intro-diagram.4176cabe.png",
@@ -4099,7 +4099,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4122,7 +4122,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-gen-split.485049db.png",
               "sha256": "485049db2e21806401ebf58f8099895ebd5d42652e88b18f1f9515cd1f30c3c0"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/gen-split-diagram.9308708e.png",
@@ -4136,7 +4136,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4行の項目・問数は指示と一致。行内の山形は項目と値の対応で手順に読めない。下端の実測は y=793px（高さ941px、下端から15.7%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
             "userReview": "pending",
@@ -4159,7 +4159,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-earthwork.cf7b525f.png",
               "sha256": "cf7b525f6c6a6c82c193478ce7f514104c7bffdafc19428cbe29c4e3215987ad"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/earthwork-diagram.25a2cfcb.png",
@@ -4173,7 +4173,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4196,7 +4196,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-concrete.39afe215.png",
               "sha256": "39afe215ef4732269e9230fabcb66736b5ea5284366d360dc85dc8730b62cf47"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/concrete-diagram.749fb8a3.png",
@@ -4210,7 +4210,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4233,7 +4233,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-found.ad084b2f.png",
               "sha256": "ad084b2fc4036f7cdbc63a10b3e626c113e628ef354945966e287d55be000723"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/found-diagram.d98fa2da.png",
@@ -4247,7 +4247,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4270,7 +4270,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-gen-way.28841261.png",
               "sha256": "2884126185d29aa809cce1254530a19384b0dd2a3323feca95ce74f598796377"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/gen-way-diagram.613a7ac7.png",
@@ -4284,7 +4284,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4307,7 +4307,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-gen-target.6e14be63.png",
               "sha256": "6e14be630bd90cddf2897d5cb7c8333edc6a3004508d03e752006c3b44070b7f"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/gen-target-diagram.0b424d5d.png",
@@ -4321,7 +4321,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、土木一般と工学基礎の計算式（12問×75%→9問、5問×60%→3問）が指示と一字ずつ一致し、指示にない横棒はなくなった。切れや重なりはなく読める大きさで、表の下端は約y=712px（下端から約24%）と字幕の検査範囲13%より上。",
             "userReview": "pending",
@@ -4344,7 +4344,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-intro.270ff834.png",
               "sha256": "270ff83440e1cab5da8cc720c69461c6f023952d256a961a09927c48281ca65f"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-intro-diagram.680a98cd.png",
@@ -4358,7 +4358,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4381,7 +4381,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-count1.51b26df2.png",
               "sha256": "51b26df239ac44753af16784a604bc9eef34dd6bd472054b64c8ece9fff3b82d"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-count1-diagram.faa25b5e.png",
@@ -4395,7 +4395,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4418,7 +4418,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-count2.b77e3ed9.png",
               "sha256": "b77e3ed97ebbf61158f784fab75d3a09a19910c72fac20e28fdb2a23889def65"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-count2-diagram.6247264f.png",
@@ -4432,7 +4432,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと6行の分野・問数は指示と一致。下端の実測は y=761px（高さ941px、下端から19.1%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
             "userReview": "pending",
@@ -4455,7 +4455,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-road.92ac674e.png",
               "sha256": "92ac674e2b3e3d2db23c8db191af293c63a23c90c2cc4c4d4a77f8d98b2bb3ec"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-road-diagram.c8d5390f.png",
@@ -4469,7 +4469,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、3行の項目と値が指示と一致。行内の矢印は項目から内訳への対応で、項目間の順序には読めない。下端は無地。",
             "userReview": "pending",
@@ -4492,7 +4492,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-eg.bacc70bd.png",
               "sha256": "bacc70bd78aac302d921358a7039ec1d0a05d6ea644cfe680e12dc26766f5a72"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-eg-diagram.7faeeafb.png",
@@ -4506,7 +4506,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4529,7 +4529,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-fixed.c8a17209.png",
               "sha256": "c8a1720986a366dbd82e4405cdf9f24c6e02bb20996307bd55044f537e054e94"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-fixed-diagram.f88dfcfa.png",
@@ -4543,7 +4543,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、3行の分野・問数と内容が指示と一致。鉄道・ダム・山岳トンネルの絵は分野と合い、下端は無地（下の余白はほぼ2割ちょうど）。",
             "userReview": "pending",
@@ -4566,7 +4566,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-core.734803ec.png",
               "sha256": "734803eca00191af8fe6839e1173c5ce9b04c81c89c346e581aad45da6419341"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-core-diagram.18388633.png",
@@ -4580,7 +4580,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと5行の分野・問数は指示と一致し、合計15問も合う。下端の実測は y=762px（高さ941px、下端から19.0%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
             "userReview": "pending",
@@ -4603,7 +4603,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-pit.a778ab1a.png",
               "sha256": "a778ab1a86b32520bf4437925855471433ab9f3bc9bdac78ca94fa7340819a68"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-pit-diagram.2e1e7400.png",
@@ -4617,7 +4617,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し・列見出し・項目と左右の文は指示と一致し、紙の枚数が逆に見える点は解消。下端の実測は y=759px（高さ941px、下端から19.3%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
             "userReview": "pending",
@@ -4640,7 +4640,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-pattern.0aebf0d7.png",
               "sha256": "0aebf0d7d786bd391ce7e29ea876c1504257293ad70e00a1152c5a881b183c05"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-pattern-diagram.3bc56832.png",
@@ -4654,7 +4654,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、3系統の分野の組合せが指示と一字ずつ一致。行内の矢印は系統と組合せの対応で、下端は無地。",
             "userReview": "pending",
@@ -4677,7 +4677,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sp-target.3fb1a344.png",
               "sha256": "3fb1a344b16da93b85afe68613d24148848d3fd9609ccc5955542acec7f30103"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sp-target-diagram.c3f1603b.png",
@@ -4691,7 +4691,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4714,7 +4714,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-law1.470ee08f.png",
               "sha256": "470ee08faa1817f72fc5144d715758cdeab1d8c78e762ce2de6475f6ad4a2c48"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/law1-diagram.36702bb6.png",
@@ -4728,7 +4728,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、労働基準法・労働安全衛生法・建設業法の各2問と上の3法令6問が指示と一致。切れや重なりはなく、下端は無地。",
             "userReview": "pending",
@@ -4751,7 +4751,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-law2.98408770.png",
               "sha256": "984087703cfbb1a3c5a03311573295f08085a96276238dea50616dbff6ff1900"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/law2-diagram.40c5238c.png",
@@ -4765,7 +4765,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、6法令の各1問が指示と一致。装飾の線は数字と矛盾せず、下端は無地（下の余白はほぼ2割ちょうど）。",
             "userReview": "pending",
@@ -4788,7 +4788,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-law-way.e1b3d528.png",
               "sha256": "e1b3d528923e5d1b0edfe308dd83cec6b5d5bd5240592189d6cce5a6b1a1105d"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/law-way-diagram.d89b25fb.png",
@@ -4802,7 +4802,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4825,7 +4825,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-law-target.0ab92aaa.png",
               "sha256": "0ab92aaa70ab07606c838760cf0b89e2df588763d0b1943f62a673128de6d08b"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/law-target-diagram.d7a90b53.png",
@@ -4839,7 +4839,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4862,7 +4862,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-b-intro.b84dc095.png",
               "sha256": "b84dc095e9def87b72bced5b44ee79866eded7027188ba0146162dcac93e19ef"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/b-intro-diagram.ebb73624.png",
@@ -4876,7 +4876,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -4899,7 +4899,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-b-count.c5702080.png",
               "sha256": "c57020801ab2970686942c3f2d7e9a491932575367338358fbe0785c959b01a2"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/b-count-diagram.842d24b0.png",
@@ -4913,7 +4913,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと5分野の項目・問数が指示と一致。指示にない横棒は左端が揃い、長さが約10.5、9、6、4、4の比に合っていて数字と矛盾しない。下端は無地。",
             "userReview": "pending",
@@ -4936,7 +4936,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-b-theme.5b153ea7.png",
               "sha256": "5b153ea73160ba76c0aeec35f89dee2199a76f7bf40341f540881e2d71c34de8"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/b-theme-diagram.02def375.png",
@@ -4950,7 +4950,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと5行の分野・テーマが指示と一字ずつ一致。行頭の三角は装飾で手順に読めず、切れはなく下端は無地。",
             "userReview": "pending",
@@ -4959,10 +4959,10 @@
         },
         {
           "sceneId": "b-way",
-          "inputSha256": "1ae65176a5df2e0b731ba5381f68e585d5cb32fc548827c9c1437db66ab54f09",
+          "inputSha256": "5f6412979512422e217832762d9a38069e4b1d8ee98227d7cc3497bd000d4cc3",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問題Bの攻め方』。 図に入れる文字: 『安全管理は暗記で最優先』 『工程表は解き方の型を覚える』 『品質管理は読み取りの型』。 この場面の説明（文字にしない）: 攻め方は、出題数の多い順です。安全管理は暗記で押し切れるので最優先。ネットワーク工程表は計算が絡むので、解き方の型を手で覚える。ヒストグラムと管理図は、読み取りの型を理解すれば、失点しにくくなります。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問題Bの攻め方』。 図に入れる文字: 『安全管理は暗記で最優先』 『工程表は解き方の型を覚える』 『品質管理は読み取りの型』。 この場面の説明（文字にしない）: 攻め方です。出題数が最も多い安全管理は、暗記で押し切れるので最優先。ネットワーク工程表は計算が絡むので、解き方の型を手で覚える。ヒストグラムと管理図は、読み取りの型を理解すれば、失点しにくくなります。 前回の不合格の理由を直す: 矢印は1本も描かない。3つの枠は並列なので、枠と枠の間は空白だけにする。ネットワーク図は、分かれた2本の経路を最後に1つの丸へ合流させる。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -4970,26 +4970,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-b-way.3d3c9a88.png",
-              "sha256": "3d3c9a888cf998e723c5a8ebcf30f5acb3846b2366166df2f2d09b0be07af5c1"
+              "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-b-way.d34f21fc.png",
+              "sha256": "d34f21fc3d9ef1a0c8ae5d8ce415a0ac7a3d235b95e20f7485dbe2a0b1c18ea2"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
-            "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/b-way-diagram.da562f8a.png",
-            "sha256": "da562f8ac7cfd139d0e85f08fbaca810e5031de20c1d44d0900391403acdd3ef",
+            "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/b-way-diagram.6dd5bf63.png",
+            "sha256": "6dd5bf635850a739d1c2fd3f3bccc400709d11f6c1c75f4d10f7f2c733be8e6c",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "3d3c9a888cf998e723c5a8ebcf30f5acb3846b2366166df2f2d09b0be07af5c1"
+            "sourceSha256": "d34f21fc3d9ef1a0c8ae5d8ce415a0ac7a3d235b95e20f7485dbe2a0b1c18ea2"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
+            "reason": "見出しと3枠の文字が原稿と一致し、枠を結ぶ矢印はなくなって3分野が並列に読める。ネットワーク図は1つの始点と終点になり、ヒストグラムと管理図も語りと合う。切れや重なりはなく、字幕の検査範囲は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -5010,7 +5010,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-b-target.53a64511.png",
               "sha256": "53a64511bd3c5395ac6b0c8b76bfdb165b21f2fff63239d36b28728fc0837949"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/b-target-diagram.31028eef.png",
@@ -5024,7 +5024,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -5047,7 +5047,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-m-intro.3e7add5e.png",
               "sha256": "3e7add5e3387d9672ebe297dde624944a88554fc5287786abe9e1880f1308b94"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/m-intro-diagram.9092a946.png",
@@ -5061,7 +5061,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -5084,7 +5084,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-m-table.aa44183c.png",
               "sha256": "aa44183c0dff93a10d41d9ce813948d8ccc1242d45bdee28f0a15130c364685c"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/m-table-diagram.b1268732.png",
@@ -5098,7 +5098,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しは1回で、6行の問数・正解率・目標が指示と一致し、切れや重なりはなく下端は無地。",
             "userReview": "pending",
@@ -5121,7 +5121,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-m-margin.3e0b86d5.png",
               "sha256": "3e0b86d5301272ae39f8d8dc4bb5aa57b1f27467cae3151acd1acc1655142fd5"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/m-margin-diagram.fcf7a5ea.png",
@@ -5135,7 +5135,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し、列見出し、2行の項目と左右の文が指示と一致。42問から46問への矢印は合格ラインに余裕を上積みする向きで説明と矛盾せず、下端は無地。",
             "userReview": "pending",
@@ -5158,7 +5158,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-order.78172cc2.png",
               "sha256": "78172cc2c906f254f42f6c7476e5884dd8cb5982ae509c730c0833a7f3fc2058"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/order-diagram.31110cd7.png",
@@ -5172,7 +5172,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -5195,7 +5195,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-prio.5a903941.png",
               "sha256": "5a90394104cf6c8bc45e11677a115d10d15f30abb096a66a9acb20e3687199f5"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/prio-diagram.1944aad6.png",
@@ -5209,7 +5209,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3段の優先度・分野は指示と一致。下端の実測は y=765px（高さ941px、下端から18.7%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
             "userReview": "pending",
@@ -5232,7 +5232,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-index.dc444d85.png",
               "sha256": "dc444d8511cd0f33c0c75917c3d7eff8d2824b2d7ab6a3641cd8b4b230159268"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/index-diagram.15c5039d.png",
@@ -5246,9 +5246,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
+            "reason": "文字は原稿どおりで、左の帯は7本あり語りの七つのカテゴリと合う。索引から目次、解説へたどる矢印は語りと矛盾せず、字幕の検査範囲は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -5269,7 +5269,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sum1.9fbbeb73.png",
               "sha256": "9fbbeb737c9acb1c0aa04bef1cbf64766b0b7f9f0c1923dfd175fdc939942303"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sum1-diagram.60b9a331.png",
@@ -5283,7 +5283,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -5306,7 +5306,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-sum2.bdcdf521.png",
               "sha256": "bdcdf521e59c6f5cd274ce764179365f1ae69aa3b9d8c01763e7871f55e34751"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/sum2-diagram.db25bd86.png",
@@ -5320,9 +5320,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
+            "reason": "文字と数字は原稿どおりで、9+3+7+6+21=46が語りと合う。合流する矢印は合計への集約と読め、切れや重なりはない。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -5343,7 +5343,7 @@
               "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-caveat.06c1021d.png",
               "sha256": "06c1021d120b40c145b366abb2a098227ced81d0250123a7972ddbf5743c19ee"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
             "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/caveat-diagram.277f48b1.png",
@@ -5357,7 +5357,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
             "userReview": "pending",
@@ -5369,7 +5369,7 @@
           "inputSha256": "011ec943c3b8d38ad38d3a058adf53336d63dcbb4c8c9df82e485cc0603c7e25",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄のセットを確認』 『無料のサイト記事も概要欄に』。 この場面の説明（文字にしない）: 論点ごとにどこから手をつけるかの優先順位を付けた学習ノートと、全問題の過去問PDFは、概要欄のセットで確認できます。無料のサイト記事も、概要欄に載せています。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄のセットを確認』 『無料のサイト記事も概要欄に』。 この場面の説明（文字にしない）: 論点ごとにどこから手をつけるかの優先順位を付けた学習ノートと、平成26年度から令和8年度までの過去問PDFは、概要欄のセットで確認できます。無料のサイト記事も、概要欄に載せています。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -5377,26 +5377,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-cta.6a77015a.png",
-              "sha256": "6a77015a3526251a1bb4eccf15122e80a8194c122b65841372bde3e72d2030b3"
+              "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/factory/raw-cta.0a0fbda6.png",
+              "sha256": "0a0fbda6f89e163e74635f4998172e67c23af8390ab1f7b694b83bf82a6ee99e"
             },
-            "generatedAt": "2026-12-26T06:33:06.720Z"
+            "generatedAt": "2026-12-26T07:28:59.569Z"
           },
           "output": {
-            "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/cta-diagram.c03ac2a6.png",
-            "sha256": "c03ac2a6df8860f3dad7a74beef95bf3507ddda39b2c6149597a37aa8a430399",
+            "path": ".tmp/media/civil-construction-1/c1-ichiji-derujun-tokuten/work/cta-diagram.f54954f8.png",
+            "sha256": "f54954f84f2ef8e268a24823d7b43dd9f86499a06546bdbd1eab91a95cabfcd2",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "6a77015a3526251a1bb4eccf15122e80a8194c122b65841372bde3e72d2030b3"
+            "sourceSha256": "0a0fbda6f89e163e74635f4998172e67c23af8390ab1f7b694b83bf82a6ee99e"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:06.720Z",
+            "checkedAt": "2026-12-26T07:28:59.569Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
+            "reason": "文字は原稿どおり。矢印は「概要欄のセットを確認」からセットの中身（ノートと過去問の束）を指すもので、無料のサイト記事は矢印なしで並列に置かれ、語りと矛盾しない。下端は字幕の検査範囲より上で無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
