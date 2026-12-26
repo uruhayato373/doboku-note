@@ -1502,6 +1502,8 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **完了条件**: x-bookmarks 段が failed にならず、data/x/bookmarks.json に新しい行が足される。
 
+**観測（2026-12-26）**　2026-12-26 夕: 運営者が auth:login で入り直し、本人確認は成功。続く予約一覧の読み取り（x-schedule-guard --queue --headed）は SideNav_AccountSwitcher_Button を待って時間切れ。アプリ内ブラウザで見た X の画面では、この目印と投稿画面の tweetTextarea_0・scheduleOption・tweetButton が無い（画面の作りの変更とみられる）。publish-x・x-scheduled-queue・x-bookmarks-collect・ログインの確認が同じ目印に頼るため、役割と表示名で探す形へ直す必要がある。guard は一覧を読めなくても WARN のまま通過と出すので、キュー照合の代わりにしない。
+
 
 
 
