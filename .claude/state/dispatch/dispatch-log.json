@@ -24007,6 +24007,48 @@
         "ref": "tests/note-paid-line-check.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1470",
+      "at": "2026-12-26",
+      "task": "AdSense の自動広告が全ページのヘッダーの中に入り、本文を約300px押し下げる（CLS 0.21）",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-17",
+      "executor": "claude",
+      "session": "eb495fd7",
+      "outcome": "observed",
+      "note": "画面に付いて動く部品の重なりは手元の全2,950ページ×2幅で0。右の欄の目次の高さを固定し、図の寸法を先に渡して、広告以外の表示ずれの原因を2つ消した。残りは運営者のヘッダー除外（手順書を渡した）と、1/17の実ユーザー値の判定",
+      "verification": null,
+      "commit": "91885b7d54c0"
+    },
+    {
+      "id": "DN-1431",
+      "at": "2026-12-26",
+      "task": "記事の右の欄の回遊カードとテーマのハブ枠を外し、note の案内と押される導線に置き換える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-13",
+      "executor": "claude",
+      "session": "eb495fd7",
+      "outcome": "observed",
+      "note": "右の欄の1組目の広告を目次の直後へ上げる比較案を、無効のまま用意した（ad-placement-trials の rail-first・対照623／変更576ページ）。1/7以降のEXP-066・071の判定と、位置別の広告ユニット3つの作成（運営者）の後に始める",
+      "verification": null,
+      "commit": "91885b7d54c0"
+    },
+    {
+      "id": "DN-1379",
+      "at": "2026-12-26",
+      "task": "28 日分の収益がそろったら、ページ別の収益と訪問数で UI を手入れするページを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-03",
+      "executor": "claude",
+      "session": "eb495fd7",
+      "outcome": "observed",
+      "note": "ページ・端末・速報の別と、比較の群別に収益を取り直す道具 report-ad-revenue-breakdown を足した。12/28以降にこれで28日分を取り直して、手入れするページを決める",
+      "verification": null,
+      "commit": "91885b7d54c0"
     }
   ]
 }
