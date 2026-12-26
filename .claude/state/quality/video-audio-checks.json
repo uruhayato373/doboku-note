@@ -640,18 +640,13 @@
       }
     },
     "pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform": {
-      "videoSha256": "cc7180b9f26217962e72fa4f113abb2daa653f54696fe8fd3cf14813cbb984f7",
-      "at": "2026-12-26T06:52:41.555Z",
-      "similarity": 0.951,
-      "sceneSimilarityMin": 0.914,
-      "sceneSimilarityMinScene": 3,
+      "videoSha256": "a6ec97fc60dc3d08a68b7fdf1affde75e7f4792d584a3e42628f52932e7a4883",
+      "at": "2026-12-26T07:30:12.852Z",
+      "similarity": 0.947,
+      "sceneSimilarityMin": 0.878,
+      "sceneSimilarityMinScene": 4,
       "sceneCount": 12,
       "tokenMisreads": [
-        {
-          "scene": 1,
-          "token": "1",
-          "expected": "イチ"
-        },
         {
           "scene": 3,
           "token": "4設",
@@ -683,12 +678,22 @@
           "expected": "ヨンリョオ"
         },
         {
+          "scene": 4,
+          "token": "4設",
+          "expected": "ヨンシツラエ"
+        },
+        {
+          "scene": 4,
+          "token": "3設",
+          "expected": "サンシツラエ"
+        },
+        {
           "scene": 7,
           "token": "1",
           "expected": "イチ"
         },
         {
-          "scene": 9,
+          "scene": 8,
           "token": "3",
           "expected": "サン"
         },
@@ -701,8 +706,8 @@
       "maxVolumeDb": -1.4,
       "durationGapSec": 0,
       "chars": {
-        "expected": 1339,
-        "heard": 1265
+        "expected": 1385,
+        "heard": 1311
       }
     },
     "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.longform": {
@@ -1090,11 +1095,11 @@
       }
     },
     "civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform": {
-      "videoSha256": "e0ff53d398d7c90c2d7d4f1156a032144c61b9a2adb3ef5fd1003bc5612a7d1a",
-      "at": "2026-12-26T06:56:33.570Z",
-      "similarity": 0.952,
-      "sceneSimilarityMin": 0.6,
-      "sceneSimilarityMinScene": 27,
+      "videoSha256": "202901ae1cb4cd729c9282fcb72f9a45e7b56de4df5ee385cf5805a4b76bfc03",
+      "at": "2026-12-26T07:31:42.232Z",
+      "similarity": 0.955,
+      "sceneSimilarityMin": 0.835,
+      "sceneSimilarityMinScene": 16,
       "sceneCount": 48,
       "tokenMisreads": [
         {
@@ -1153,16 +1158,6 @@
           "expected": "ゴモン"
         },
         {
-          "scene": 13,
-          "token": "6問",
-          "expected": "ロクモン"
-        },
-        {
-          "scene": 13,
-          "token": "4問",
-          "expected": "ヨンモン"
-        },
-        {
           "scene": 18,
           "token": "5問",
           "expected": "ゴモン"
@@ -1178,19 +1173,9 @@
           "expected": "ヨン"
         },
         {
-          "scene": 19,
-          "token": "10問",
-          "expected": "ジュウモン"
-        },
-        {
           "scene": 20,
           "token": "4問",
           "expected": "ヨンモン"
-        },
-        {
-          "scene": 21,
-          "token": "2問",
-          "expected": "ニモン"
         },
         {
           "scene": 21,
@@ -1213,9 +1198,34 @@
           "expected": "ロクモン"
         },
         {
+          "scene": 37,
+          "token": "35問",
+          "expected": "サンジュウゴモン"
+        },
+        {
+          "scene": 37,
+          "token": "21問",
+          "expected": "ニジュウイチモン"
+        },
+        {
+          "scene": 39,
+          "token": "21問",
+          "expected": "ニジュウイチモン"
+        },
+        {
           "scene": 45,
-          "token": "6問",
-          "expected": "ロクモン"
+          "token": "9問",
+          "expected": "キュウモン"
+        },
+        {
+          "scene": 45,
+          "token": "7問",
+          "expected": "ナナモン"
+        },
+        {
+          "scene": 45,
+          "token": "21問",
+          "expected": "ニジュウイチモン"
         },
         {
           "scene": 47,
@@ -1226,8 +1236,8 @@
       "maxVolumeDb": -1.4,
       "durationGapSec": 0,
       "chars": {
-        "expected": 4067,
-        "heard": 3842
+        "expected": 4114,
+        "heard": 3923
       }
     },
     "civil-construction-2/c2-niji-gakka-mihon/youtube.longform": {
