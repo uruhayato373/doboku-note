@@ -2043,7 +2043,7 @@
       "work": "c1-tensaku-zengo-jitsuen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.json#longform",
       "media": {
         "cover": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/cover",
@@ -2079,7 +2079,42 @@
         "contentSha256": "62dfa3fd99a34d64e0309c12ce3d85532cfd4e7f3b6375a64da4aff0f1643047"
       },
       "times": {
-        "rendered": "2026-12-26T04:25:12.207Z"
+        "rendered": "2026-12-26T04:25:12.207Z",
+        "uploaded": "2026-12-26T04:27:23.354Z",
+        "scheduled": "2026-12-26T04:27:31.118Z"
+      },
+      "delivery": {
+        "inputSha256": "df5d36f45401f77342e1af77bd4cd82f08ccf838af4b8bc19f1968ed26806028",
+        "marker": "dn-single-af032e74c497defad4c68b4b88d375257236a15b",
+        "uploadRequestedAt": "2026-12-26T04:26:39.866Z",
+        "videoId": "mfJl4o18wqo",
+        "processedAt": "2026-12-26T04:27:22.788Z",
+        "thumbnailRequestedAt": "2026-12-26T04:27:23.407Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/default.jpg?sqp=CJyDvdkG&rs=AOn4CLDe-khQYPERPVESllr99ZxkdFT4Bg",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/mqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLCn1FRkbWgb6-wze3xKgezCkNy4xg",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/hqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLAeG1FaLWiFRJqoRA71ihVdTu0Uqw",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/sddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLDz3BD_whbqwuHkxGceSoTd1UDpNg",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/maxresdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLBTeXUXwkEmM2h-O0RaC1g_VXkI8w",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/fhddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLDUMQmRYla_qbXjqJ-MGCafUmr5sQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T04:27:26.761Z",
+        "scheduleRequestedAt": "2026-12-26T04:27:27.650Z",
+        "scheduleAt": "2027-04-02T12:15:00+09:00",
+        "scheduledVerifiedAt": "2026-12-26T04:27:31.118Z"
+      },
+      "platform": {
+        "id": "mfJl4o18wqo",
+        "url": "https://www.youtube.com/watch?v=mfJl4o18wqo",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T04:27:26.761Z"
       }
     },
     {
