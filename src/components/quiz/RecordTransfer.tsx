@@ -79,7 +79,7 @@ export default function RecordTransfer({
 
   const merged = preview ? mergeRecords(preview.current, preview.incoming) : null;
   return (
-    <Disclosure summary="記録の書き出し・読み込み" className="mt-6">
+    <Disclosure summary="記録の書き出し・読み込み" summaryClassName="text-sm font-semibold text-(--ink)" className="mt-6">
       <div className="px-4 pb-4">
         <p className="text-sm leading-6 text-(--ink-body)">
           問題の番号と進み具合だけをファイルにします。別の端末のこのページで読み込めます。

@@ -903,7 +903,8 @@ function QuizRichText({
 }) {
   // 中身（段落・表・画像・空欄の枠・数式）の見た目は src/styles/quiz-content.css（iOS アプリと共有）。ここは文字の大きさと色だけ
   const styles = `quiz-rich-text min-w-0 text-px-13 leading-6 text-(--ink-body) ${strong ? "text-px-15 sm:text-px-16 leading-[1.9] font-bold text-(--ink)" : ""} ${className}`;
-  if (!html) return <span className={styles}>{text}</span>;
+  // HTML を持たない設問の文は、太字の記号（**）だけを太字にする
+  if (!html) return <span className={styles}>{text.split('**').map((part, i) => (i % 2 ? <strong key={i} className="underline underline-offset-4">{part}</strong> : part))}</span>;
   // HTML は scripts/build/build-quiz-data.mjs が追跡下のMDXだけからビルドした信頼済みデータ。
   return <div className={styles} dangerouslySetInnerHTML={{ __html: html }} />;
 }

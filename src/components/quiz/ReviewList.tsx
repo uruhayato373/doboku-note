@@ -52,7 +52,7 @@ export default function ReviewList({
           </Button>
         )}
       </div>
-      <Disclosure summary="一覧を見る" className="mt-3">
+      <Disclosure summary="一覧を見る" summaryClassName="text-sm font-semibold text-(--ink)" className="mt-3">
         <ul className="divide-y divide-(--rule-soft) px-4 pb-3">
           {items.slice(0, SHOWN).map((item) => {
             const ref = questionRef(exam, item.id);
