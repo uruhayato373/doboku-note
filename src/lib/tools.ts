@@ -80,6 +80,12 @@ export const TOOLS = [
     tag: "確認票",
   },
   {
+    href: "/tools/readiness-check",
+    title: "独学の準備診断（1級土木・技術士建設部門）",
+    desc: "学習済みの範囲と例題の答えから、1級土木・技術士建設部門の独学で最初に学ぶ単元と、その記事を示します。",
+    tag: "準備診断",
+  },
+  {
     href: "/tools/cost-structure",
     title: "工事原価 構成比計算ツール",
     desc: "直接工事費・共通仮設費・現場管理費・一般管理費等の金額から構成比を計算。赤字の判定は行いません。",
@@ -115,8 +121,9 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'civil-practice-eigyosho-gijutsusha-shikaku': ['keishin-gijutsusha-score'],
   'civil-construction-1-guide-market-value': ['keishin-gijutsusha-score'],
   // 2026-12-22: 勉強法を読み終えた人を、記事末の教材の案内の前に無料の過去問演習へ（DN-1512）
-  'civil-construction-1-guide-study-plan': ['kakomon-quiz'],
-  'civil-construction-1-guide-study-method': ['kakomon-quiz'],
+  'civil-construction-1-guide-study-plan': ['readiness-check', 'kakomon-quiz'],
+  'civil-construction-1-guide-study-method': ['readiness-check', 'kakomon-quiz'],
+  'pe-construction-gakushuu-jikan-schedule': ['readiness-check'],
   'civil-construction-1-textbook-concrete-mix-design': ['water-content'],
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
   'concrete-engineer-textbook-mix-design': ['water-content'],
@@ -125,7 +132,8 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
 
 /** 資格の一覧ページに出すツール（記事ごとの対応は ARTICLE_TOOLS）。 */
 const CATEGORY_TOOLS: Record<string, string[]> = {
-  'civil-construction-1': ['kakomon-quiz', 'keiken-charcount'],
+  'civil-construction-1': ['readiness-check', 'kakomon-quiz', 'keiken-charcount'],
+  'pe-construction': ['readiness-check'],
   'civil-construction-2': ['keiken-charcount', 'juken-shikaku'],
   'pe-first-stage': ['kakomon-quiz/pe-first-stage'],
   'civil-practice': ['concrete-time-check', 'sling-tension'],
@@ -143,7 +151,8 @@ export function getRelatedTools(category: string, slug = '') {
   const paths = slug
     ? ARTICLE_TOOLS[slug] ?? PAST_EXAM_TOOLS.find(rule => rule.category === category && rule.slug.test(slug))?.paths ?? []
     : CATEGORY_TOOLS[category] ?? [];
-  return paths.flatMap(path => TOOLS.filter(t => t.href === `/tools/${path}`)).slice(0, 2);
+  // 記事の末尾は 2 件まで。資格の一覧は 3 件まで
+  return paths.flatMap(path => TOOLS.filter(t => t.href === `/tools/${path}`)).slice(0, slug ? 2 : 3);
 }
 
 /** ツールのページが自分の題・説明をツール一覧（TOOLS）から引く。一覧に無い href は投げる（ページと一覧の食い違いをビルドで止める） */

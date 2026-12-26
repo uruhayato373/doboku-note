@@ -41,6 +41,7 @@ const FLOWS: Record<string, string> = {
   'rebar-splice-check': '径・寸法 → 継手の適合確認', 'cost-structure': '費用の内訳 → 構成比', 'keishin-gijutsusha-score': '資格の区分ごとの人数 → 技術職員数値・評点',
   'water-content': '水セメント比・セメント量 → 水量',
   'site-checksheet': '作業の条件 → 印刷する確認票',
+  'readiness-check': '既習の範囲・例題の答え → 最初に学ぶ単元',
 };
 
 export default function ToolsIndexPage() {
