@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ実測値で、元の差は外れ、値を先に丸めると内側、差をcmに丸めても内側になる比較表。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の架空の例　基準高の規格値 ±50mm</text>
+<rect class="g" x="24" y="34" width="342" height="40" rx="6"/>
+<text class="b" x="36" y="59" text-anchor="start">設計 18.426m　実測 18.375m</text>
+<rect class="r" x="24" y="88" width="342" height="88" rx="6"/>
+<text class="b" x="36" y="110" text-anchor="start">1　丸めずに差を取る</text>
+<text x="36" y="134" text-anchor="start">18.375 − 18.426</text>
+<text x="36" y="154" text-anchor="start">＝ −0.051m（−51mm）</text>
+<text class="b" x="354" y="154" text-anchor="end">外れ</text>
+<rect class="w" x="24" y="188" width="342" height="88" rx="6"/>
+<text class="b" x="36" y="210" text-anchor="start">2　値を丸めてから差を取る</text>
+<text x="36" y="234" text-anchor="start">18.38 − 18.43</text>
+<text x="36" y="254" text-anchor="start">＝ −0.05m（−50mm）</text>
+<text class="b" x="354" y="254" text-anchor="end">内側に見える</text>
+<rect class="w" x="24" y="288" width="342" height="88" rx="6"/>
+<text class="b" x="36" y="310" text-anchor="start">3　差をcmに丸める</text>
+<text x="36" y="334" text-anchor="start">−5.1cm → −5cm</text>
+<text x="36" y="354" text-anchor="start">（−50mm）</text>
+<text class="b" x="354" y="354" text-anchor="end">内側に見える</text>
+<rect class="g" x="24" y="394" width="342" height="88" rx="6"/>
+<text class="s" x="36" y="416" text-anchor="start">赤：丸める前の差で、下限を超える</text>
+<text class="s" x="36" y="434" text-anchor="start">黄：丸めたために内側に見える</text>
+<text class="b" x="36" y="458" text-anchor="start">判定には丸める前の差を使う</text>
+<text class="s" x="36" y="474" text-anchor="start">丸めの扱いは団体の定めで確かめる</text>
+</svg>

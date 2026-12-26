@@ -1,0 +1,61 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="河川管理者と工作物の管理者の役割分担図。通知、協定、計画、施行、引継ぎ、点検の順に並ぶ">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker>
+</defs>
+<text class="b" x="24" y="22" text-anchor="start">附帯工事の引継ぎまでの役割（整理図）</text>
+<text class="b" x="106" y="46" text-anchor="middle">河川管理者</text>
+<text class="b" x="294" y="46" text-anchor="middle">工作物の管理者</text>
+<rect class="k" x="24" y="58" width="164" height="46" rx="6"/>
+<text x="106" y="80" text-anchor="middle">附帯工事の通知</text>
+<text class="s" x="106" y="96" text-anchor="middle">第2条</text>
+<rect class="j" x="212" y="58" width="164" height="46" rx="6"/>
+<text x="294" y="86" text-anchor="middle">通知を受ける</text>
+<line x1="188" y1="81" x2="210" y2="81" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="200" y1="106" x2="200" y2="122" stroke="#d7d7d7" stroke-width="1"/>
+<rect class="k" x="24" y="124" width="164" height="46" rx="6"/>
+<text x="106" y="146" text-anchor="middle">費用の協定を結ぶ</text>
+<text class="s" x="106" y="162" text-anchor="middle">計画を定める前</text>
+<rect class="j" x="212" y="124" width="164" height="46" rx="6"/>
+<text x="294" y="152" text-anchor="middle">費用の協定を結ぶ</text>
+<line x1="188" y1="147" x2="210" y2="147" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="200" y1="172" x2="200" y2="188" stroke="#d7d7d7" stroke-width="1"/>
+<rect class="k" x="24" y="190" width="164" height="46" rx="6"/>
+<text x="106" y="212" text-anchor="middle">附帯工事計画を通知</text>
+<text class="s" x="106" y="228" text-anchor="middle">第4条</text>
+<rect class="j" x="212" y="190" width="164" height="46" rx="6"/>
+<text x="294" y="218" text-anchor="middle">内容を確かめる</text>
+<line x1="188" y1="213" x2="210" y2="213" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="200" y1="238" x2="200" y2="254" stroke="#d7d7d7" stroke-width="1"/>
+<rect class="k" x="24" y="256" width="164" height="46" rx="6"/>
+<text x="106" y="278" text-anchor="middle">附帯工事を施行</text>
+<text class="s" x="106" y="294" text-anchor="middle">工事中</text>
+<rect class="j" x="212" y="256" width="164" height="46" rx="6"/>
+<text x="294" y="284" text-anchor="middle">進み具合を確かめる</text>
+<line x1="188" y1="279" x2="210" y2="279" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="200" y1="304" x2="200" y2="320" stroke="#d7d7d7" stroke-width="1"/>
+<rect class="k" x="24" y="322" width="164" height="46" rx="6"/>
+<text x="106" y="344" text-anchor="middle">引継ぎ（精算書）</text>
+<text class="s" x="106" y="360" text-anchor="middle">第8条</text>
+<rect class="j" x="212" y="322" width="164" height="46" rx="6"/>
+<text x="294" y="350" text-anchor="middle">引き受ける</text>
+<line x1="188" y1="345" x2="210" y2="345" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="200" y1="370" x2="200" y2="386" stroke="#d7d7d7" stroke-width="1"/>
+<rect class="k" x="24" y="388" width="164" height="46" rx="6"/>
+<text x="106" y="410" text-anchor="middle">台帳の記載を確認</text>
+<text class="s" x="106" y="426" text-anchor="middle">引継ぎ後</text>
+<rect class="j" x="212" y="388" width="164" height="46" rx="6"/>
+<text x="294" y="416" text-anchor="middle">点検と記録を続ける</text>
+<line x1="188" y1="411" x2="210" y2="411" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<text class="s" x="24" y="452" text-anchor="start">協定は管理者に費用を負担させる場合</text>
+<text class="s" x="24" y="470" text-anchor="start">青は河川管理者、緑は工作物の管理者の役割</text>
+<text class="s" x="24" y="488" text-anchor="start">条の番号は費用負担の省令のもの</text>
+</svg>

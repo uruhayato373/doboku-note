@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="点検の判定が×なら緊急保全、○は継続使用、△は健全度を評価し△3は経過観察、他は順位を付ける流れの自作模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">点検の判定から順位まで（模式図）</text>
+<rect class="g" x="130" y="42" width="140" height="44" rx="5"/>
+<text class="b" x="200" y="69" text-anchor="middle">点検の判定</text>
+<line class="l" x1="150" y1="86" x2="70" y2="122"/><path d="M70 122 L79 122 L76 115 Z" fill="#555"/>
+<line class="l" x1="200" y1="86" x2="200" y2="122"/><path d="M200 122 L204 114 L196 114 Z" fill="#555"/>
+<line class="l" x1="250" y1="86" x2="330" y2="122"/><path d="M330 122 L324 115 L321 122 Z" fill="#555"/>
+<rect class="j" x="20" y="124" width="110" height="70" rx="5"/>
+<text class="b" x="75" y="152" text-anchor="middle">○</text>
+<text x="75" y="176" text-anchor="middle">継続使用</text>
+<rect class="w" x="145" y="124" width="110" height="70" rx="5"/>
+<text class="b" x="200" y="152" text-anchor="middle">△</text>
+<text x="200" y="176" text-anchor="middle">診断へ</text>
+<rect class="r" x="270" y="124" width="110" height="70" rx="5"/>
+<text class="b" x="325" y="152" text-anchor="middle">×</text>
+<text x="325" y="176" text-anchor="middle">事後保全</text>
+<line class="l" x1="325" y1="194" x2="325" y2="226"/><path d="M325 226 L329 218 L321 218 Z" fill="#555"/>
+<rect class="r" x="270" y="228" width="110" height="86" rx="5"/>
+<text class="s" x="325" y="252" text-anchor="middle">致命的機器</text>
+<text class="b" x="325" y="274" text-anchor="middle">緊急保全</text>
+<text class="s" x="325" y="298" text-anchor="middle">順位を待たない</text>
+<line class="l" x1="200" y1="194" x2="200" y2="226"/><path d="M200 226 L204 218 L196 218 Z" fill="#555"/>
+<rect class="k" x="20" y="228" width="235" height="54" rx="5"/>
+<text class="b" x="137" y="250" text-anchor="middle">健全度の評価（△1〜△3）</text>
+<text class="s" x="137" y="271" text-anchor="middle">傾向管理と診断の結果</text>
+<path class="l" d="M137 294 H262 V355 H268"/><path d="M270 355 L262 351 L262 359 Z" fill="#555"/>
+<rect class="j" x="270" y="326" width="110" height="58" rx="5"/>
+<text class="b" x="325" y="350" text-anchor="middle">△3は経過観察</text>
+<text class="s" x="325" y="372" text-anchor="middle">順位表の外</text>
+<text class="s" x="129" y="298" text-anchor="end">△1・△2</text>
+<line class="l" x1="137" y1="282" x2="137" y2="304"/><path d="M137 304 L141 296 L133 296 Z" fill="#555"/>
+<rect class="k" x="20" y="306" width="235" height="54" rx="5"/>
+<text class="b" x="137" y="328" text-anchor="middle">機器の致命度と設置条件</text>
+<text class="s" x="137" y="349" text-anchor="middle">影響の大きさと劣化の速さ</text>
+<line class="l" x1="137" y1="360" x2="137" y2="382"/><path d="M137 382 L141 374 L133 374 Z" fill="#555"/>
+<rect class="k" x="20" y="384" width="235" height="54" rx="5"/>
+<text class="b" x="137" y="406" text-anchor="middle">機能的耐用限界も確認</text>
+<text class="s" x="137" y="427" text-anchor="middle">法令改定・予備品の調達</text>
+<line class="l" x1="137" y1="438" x2="137" y2="456"/><path d="M137 456 L141 448 L133 448 Z" fill="#555"/>
+<rect class="j" x="20" y="458" width="235" height="34" rx="5"/>
+<text class="b" x="137" y="480" text-anchor="middle">優先順位と中長期の計画</text>
+<text class="s" x="268" y="398" text-anchor="start">緑は継続・観察・計画</text>
+<text class="s" x="268" y="418" text-anchor="start">黄は診断へ</text>
+<text class="s" x="268" y="438" text-anchor="start">赤は緊急保全</text>
+<text class="s" x="268" y="458" text-anchor="start">青は順位づけ</text>
+</svg>

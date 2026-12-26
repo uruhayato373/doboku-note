@@ -1,0 +1,81 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="案ごとに費用の段階、税の扱い、含む作業、用地と補償、維持管理を含むかを記入する対照表の様式">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="24" y="20" text-anchor="start">比較条件の対照表（自作の様式・空欄）</text>
+<rect class="g" x="24" y="32" width="148" height="26" rx="5"/>
+<text class="b" x="98" y="50" text-anchor="middle">確かめる項目</text>
+<rect class="g" x="178" y="32" width="62" height="26" rx="5"/>
+<text class="b" x="209" y="50" text-anchor="middle">案A</text>
+<rect class="g" x="246" y="32" width="62" height="26" rx="5"/>
+<text class="b" x="277" y="50" text-anchor="middle">案B</text>
+<rect class="g" x="314" y="32" width="62" height="26" rx="5"/>
+<text class="b" x="345" y="50" text-anchor="middle">案C</text>
+<rect class="k" x="24" y="62" width="148" height="32" rx="5"/>
+<text x="32" y="82" text-anchor="start">費用の段階</text>
+<rect class="g" x="178" y="62" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="62" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="62" width="62" height="32" rx="5"/>
+<rect class="k" x="24" y="98" width="148" height="32" rx="5"/>
+<text x="32" y="118" text-anchor="start">税抜か税込か</text>
+<rect class="g" x="178" y="98" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="98" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="98" width="62" height="32" rx="5"/>
+<rect class="j" x="24" y="134" width="148" height="32" rx="5"/>
+<text x="32" y="154" text-anchor="start">残土処分</text>
+<rect class="g" x="178" y="134" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="134" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="134" width="62" height="32" rx="5"/>
+<rect class="j" x="24" y="170" width="148" height="32" rx="5"/>
+<text x="32" y="190" text-anchor="start">仮設（土留め等）</text>
+<rect class="g" x="178" y="170" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="170" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="170" width="62" height="32" rx="5"/>
+<rect class="j" x="24" y="206" width="148" height="32" rx="5"/>
+<text x="32" y="226" text-anchor="start">撤去・支障物移設</text>
+<rect class="g" x="178" y="206" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="206" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="206" width="62" height="32" rx="5"/>
+<rect class="w" x="24" y="242" width="148" height="32" rx="5"/>
+<text x="32" y="262" text-anchor="start">用地（工事と別払い）</text>
+<rect class="g" x="178" y="242" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="242" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="242" width="62" height="32" rx="5"/>
+<rect class="w" x="24" y="278" width="148" height="32" rx="5"/>
+<text x="32" y="298" text-anchor="start">補償（工事と別払い）</text>
+<rect class="g" x="178" y="278" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="278" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="278" width="62" height="32" rx="5"/>
+<rect class="w" x="24" y="314" width="148" height="32" rx="5"/>
+<text x="32" y="334" text-anchor="start">維持管理の年数と額</text>
+<rect class="g" x="178" y="314" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="314" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="314" width="62" height="32" rx="5"/>
+<rect class="g" x="24" y="350" width="148" height="32" rx="5"/>
+<text x="32" y="370" text-anchor="start">単価の出どころ</text>
+<rect class="g" x="178" y="350" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="350" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="350" width="62" height="32" rx="5"/>
+<rect class="g" x="24" y="386" width="148" height="32" rx="5"/>
+<text x="32" y="406" text-anchor="start">数量の根拠</text>
+<rect class="g" x="178" y="386" width="62" height="32" rx="5"/>
+<rect class="g" x="246" y="386" width="62" height="32" rx="5"/>
+<rect class="g" x="314" y="386" width="62" height="32" rx="5"/>
+<rect class="k" x="24" y="430" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="440" text-anchor="start">金額の基準</text>
+<rect class="j" x="150" y="430" width="12" height="12" rx="5"/>
+<text class="s" x="170" y="440" text-anchor="start">含む作業</text>
+<rect class="w" x="24" y="450" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="460" text-anchor="start">工事費の外</text>
+<rect class="g" x="150" y="450" width="12" height="12" rx="5"/>
+<text class="s" x="170" y="460" text-anchor="start">根拠と記入欄</text>
+<text class="s" x="24" y="486" text-anchor="start">各欄には「含む」「含まない」と金額を記入する</text>
+</svg>

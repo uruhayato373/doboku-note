@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="床版の下面図2枚。上は繊維が橋軸方向で主鉄筋と同じ向き、下は水流方向で主鉄筋と直交する自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.e{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.m{stroke:#222;stroke-width:1.2;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　床版の下面（模式）</text>
+<text class="b" x="20" y="52" text-anchor="start">橋軸方向に貼る</text>
+<rect class="g" x="60" y="64" width="280" height="130" rx="4"/>
+<line class="l" x1="80" y1="84" x2="320" y2="84"/>
+<line class="l" x1="80" y1="106" x2="320" y2="106"/>
+<line class="l" x1="80" y1="128" x2="320" y2="128"/>
+<line class="l" x1="80" y1="150" x2="320" y2="150"/>
+<line class="l" x1="80" y1="172" x2="320" y2="172"/>
+<text class="s" x="200" y="214" text-anchor="middle">繊維は主鉄筋と同じ向き</text>
+<text class="b" x="20" y="252" text-anchor="start">水流方向に貼られた</text>
+<rect class="g" x="60" y="264" width="280" height="130" rx="4"/>
+<line class="e" x1="80" y1="276" x2="80" y2="382"/>
+<line class="e" x1="140" y1="276" x2="140" y2="382"/>
+<line class="e" x1="200" y1="276" x2="200" y2="382"/>
+<line class="e" x1="260" y1="276" x2="260" y2="382"/>
+<line class="e" x1="320" y1="276" x2="320" y2="382"/>
+<text class="s" x="200" y="414" text-anchor="middle">繊維は主鉄筋と直交する</text>
+<line class="m" x1="70" y1="436" x2="190" y2="436"/>
+<polygon points="190,431 200,436 190,441" fill="#222"/>
+<text class="s" x="206" y="441" text-anchor="start">橋軸方向（主鉄筋）</text>
+<line class="m" x1="40" y1="450" x2="40" y2="484"/>
+<polygon points="35,452 40,442 45,452" fill="#222"/>
+<text class="s" x="52" y="470" text-anchor="start">水流方向</text>
+<line class="l" x1="150" y1="466" x2="180" y2="466"/>
+<text class="s" x="186" y="470" text-anchor="start">緑：橋軸方向</text>
+<line class="e" x1="280" y1="466" x2="300" y2="466"/>
+<text class="s" x="306" y="470" text-anchor="start">赤：直交</text>
+</svg>

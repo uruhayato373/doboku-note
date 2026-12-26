@@ -1,0 +1,24 @@
+<!-- authored 2026-12-24 doboku-note 自作。地盤高に応じた閉鎖潮位の模式図 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="地盤が低い陸閘は潮位T1で先に閉め、高い陸閘は潮位T2で後に閉める断面の模式図">
+<g font-family="Inter,'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif" font-size="12" fill="#555">
+<text x="20" y="56" font-weight="bold" fill="#222">潮位が上がると、低い口から順に閉める</text>
+<g fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"><path d="M20,204H130V230H20Z"/><path d="M20,404H130V430H20Z"/></g>
+<g fill="#d7d7d7" stroke="#555" stroke-width="1.5">
+<path d="M130,230V180H190V230Z"/><path d="M270,230V110H300V230Z"/>
+<path d="M130,430V350H190V430Z"/><path d="M270,430V310H300V430Z"/>
+</g>
+<g fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"><rect x="190" y="110" width="80" height="70"/><rect x="190" y="310" width="80" height="40"/></g>
+<g stroke="#b22234" stroke-width="2" stroke-dasharray="6 3" fill="none"><path d="M20,192H310"/><path d="M20,362H310"/></g>
+<g font-weight="bold" fill="#1a3a5c">
+<text x="24" y="186">潮位 T1</text><text x="24" y="356">潮位 T2</text>
+<text x="230" y="140" text-anchor="middle">陸閘A</text><text x="230" y="336" text-anchor="middle">陸閘B</text>
+</g>
+<text x="24" y="222">海側</text><text x="24" y="422">海側</text>
+<text x="160" y="212" text-anchor="middle">低い敷高</text><text x="160" y="396" text-anchor="middle">高い敷高</text>
+<text x="310" y="150">T1に達する</text><text x="310" y="168">時点で閉鎖</text>
+<text x="310" y="336">T2に達する</text><text x="310" y="354">時点で閉鎖</text>
+<text x="20" y="260" font-size="11">敷高＝開口部の地盤の高さ。T2はT1より高い</text>
+<text x="20" y="462">潮位の値は地盤高に応じて施設ごとに決める</text>
+<text x="20" y="482">水門は背後の堤防高なども踏まえて定める</text>
+</g>
+</svg>

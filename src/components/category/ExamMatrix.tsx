@@ -150,7 +150,7 @@ export default function ExamMatrix({
                         {c.label}
                       </Link>
                     ) : (
-                      <span className="text-(--ink-muted) opacity-50">—</span>
+                      <span className="text-(--ink-muted)">—</span>
                     )}
                   </td>
                 ))}

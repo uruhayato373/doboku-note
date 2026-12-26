@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="水を流した口と出た先の組み合わせで、想定どおりか誤接続かを分ける表。出た先が不明なら未確認とする。自作の整理">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="20" text-anchor="start">水を流した口と出た先で分ける</text>
+<text class="s" x="16" y="38" text-anchor="start">家の外や中の口から水を流し、下流のマンホールで確かめる</text>
+<rect class="g" x="16" y="52" width="96" height="40" rx="5"/>
+<text class="b" x="64" y="76" text-anchor="middle">流した口</text>
+<rect class="r" x="116" y="52" width="132" height="40" rx="5"/>
+<text class="b" x="182" y="76" text-anchor="middle">汚水管に出た</text>
+<rect class="k" x="252" y="52" width="132" height="40" rx="5"/>
+<text class="b" x="318" y="76" text-anchor="middle">雨水管に出た</text>
+<rect class="g" x="16" y="96" width="96" height="86" rx="5"/>
+<text class="b" x="64" y="136" text-anchor="middle">雨どい・</text>
+<text class="b" x="64" y="154" text-anchor="middle">屋外の雨水口</text>
+<rect class="w" x="116" y="96" width="132" height="86" rx="5"/>
+<text x="182" y="136" text-anchor="middle">雨水が汚水側へ</text>
+<text x="182" y="154" text-anchor="middle">（誤接続の候補）</text>
+<rect class="j" x="252" y="96" width="132" height="86" rx="5"/>
+<text x="318" y="136" text-anchor="middle">分流の想定どおり</text>
+<rect class="g" x="16" y="190" width="96" height="86" rx="5"/>
+<text class="b" x="64" y="230" text-anchor="middle">台所・風呂・</text>
+<text class="b" x="64" y="248" text-anchor="middle">便所の排水</text>
+<rect class="j" x="116" y="190" width="132" height="86" rx="5"/>
+<text x="182" y="230" text-anchor="middle">分流の想定どおり</text>
+<rect class="r" x="252" y="190" width="132" height="86" rx="5"/>
+<text x="318" y="230" text-anchor="middle">汚水が雨水側へ</text>
+<text x="318" y="248" text-anchor="middle">（急いで対応）</text>
+<rect class="g" x="16" y="292" width="368" height="60" rx="5"/>
+<text class="b" x="28" y="314" text-anchor="start">どちらにも出ない・確かめられない</text>
+<text class="s" x="28" y="334" text-anchor="start">接続は未確認。結果を空欄にせず理由を残す</text>
+<rect class="g" x="16" y="366" width="368" height="120" rx="5"/>
+<text class="b" x="28" y="388" text-anchor="start">色の意味</text>
+<text class="s" x="28" y="408" text-anchor="start">黄：雨天時に汚水管の水を増やす向き</text>
+<text class="s" x="28" y="426" text-anchor="start">赤：汚水が川などへ出るおそれがある向き</text>
+<text class="s" x="28" y="444" text-anchor="start">緑：想定どおり　灰：確かめ先が残る</text>
+<text class="s" x="28" y="462" text-anchor="start">表頭の赤と青は汚水管と雨水管を示す</text>
+<text class="s" x="28" y="478" text-anchor="start">自作の整理。調査の方法は団体の要領で確かめる</text>
+
+</svg>

@@ -50,9 +50,10 @@
       "status": "published",
       "publishAt": "2026-10-17T20:00:00+09:00",
       "approval": {
-        "by": "user",
-        "at": "2026-10-18T21:53:42.320Z",
-        "contentSha256": "40c6d86cdbd8de5e5278f425986931f0d99ff24db82adda0821899c7566e9b73"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "9f7f26241d33aeccb9138ca4a70a2a37ada56f28c34826b438a65f8a925d7512",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-10-15T12:27:34.659Z",
@@ -333,8 +334,8 @@
       "publishAt": "2026-10-12T02:31:00Z",
       "approval": {
         "by": "user",
-        "at": "2026-10-31T04:32:26.078Z",
-        "contentSha256": "513111daea6a9dad40c2b9b9f4619885c0a4f2fd06ba56aa45df26fd09b9e5e6"
+        "at": "2026-12-25T22:01:06.120Z",
+        "contentSha256": "02b08f4438ff75b3cf27967f204a0447f7b1ca79cd8709644b8c9da1e2bc2af1"
       },
       "times": {
         "rendered": "2026-09-05T05:01:43.773Z",
@@ -546,9 +547,10 @@
       "status": "published",
       "publishAt": "2026-10-19T20:00:00+09:00",
       "approval": {
-        "by": "user",
-        "at": "2026-10-31T04:32:26.408Z",
-        "contentSha256": "ec3a9f90f4fa6fca71d141eb4d7072bd13ef5482952034406aadf1cb13d575d5"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "a9c378c26987646d8cc4e93a7373132943518027ea46186a06d7171827f37ef0",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-10-15T22:08:32.023Z",
@@ -784,8 +786,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-05T00:44:19.143Z",
-        "contentSha256": "b9d310c360f090de17a15849d8d0a92361fc044701cdddaf3ec14e0e1b8ba233"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "736d1d0cb23dc95f7cea781d9c0ff865a05f8b831e8f429b70652f559cfc9e12",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "delivery": {
         "inputSha256": "564f92bf1d464ea1f7ded6e15ef1db02fd6f43879e1af2e4f0c05b870182aa87",

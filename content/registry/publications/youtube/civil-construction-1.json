@@ -436,8 +436,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-02T21:57:48.501Z",
-        "contentSha256": "3c65883c41e0a1208ce022b2731d44e37e05cd169ec776c8c34686c335e0ad0a"
+        "at": "2026-12-25T08:42:40.711Z",
+        "contentSha256": "5c607944b9dd76e1a5ded5195366cb353e2e9bd4776d3a6096441cfd2d91b692",
+        "scope": "metadata-repair:2026-12-25-reorder-trial"
       },
       "times": {
         "rendered": "2026-12-02T21:57:48.686Z",
@@ -508,8 +509,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-03T22:51:17.257Z",
-        "contentSha256": "2d10b9a1d5d06de257c9232ecdb47fe35edd64cb4bda48a0afac37b1224cee19"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "b0defa5bda5d51dc3500329b8c2fd899718121421c70b47e5fac7f31e2a34cc4",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-03T22:51:17.448Z",
@@ -660,8 +662,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-17T21:55:50.598Z",
-        "contentSha256": "a374a6a0dafe90cff36aabc7b6d80099dff4e548301fa5d849a52904483abd56"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "4f1e7820baa83e39ae8604f53d56d540264f6f89b919f5c0e4683ff7af303c2c",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-14T22:05:49.595Z",
@@ -733,8 +736,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-18T21:54:22.272Z",
-        "contentSha256": "a3dffa3a2e8ea34f009ffb5900317c2d5654463903117c790bf1e6cef84a85ba"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "258177bef4162461b13b2f7479778687620c651fae682b0c68d08b349bb94b3b",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-14T22:07:23.527Z",
@@ -885,8 +889,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-18T21:54:27.577Z",
-        "contentSha256": "a2f14a6f2f3fc1488d11353d28d9a0a1f2878a7e89317843425b751ba52b39c6"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "192df1abf3ffe6f55d277a2533d46856a5cbd72a8be9d6b8ea77f009ddcd4e7c",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-14T22:08:59.104Z",
@@ -958,8 +963,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-18T23:39:16.481Z",
-        "contentSha256": "943f560a78b32ff43c611b2d7ff576126cdb4a6d17338bb998d3b988e7b00c41"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "15102d31f49111838b01e1073c19e59b78f1f6a94c36fbbbf4a8226eecf49a39",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-14T22:11:06.356Z",
@@ -1110,8 +1116,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-30T13:00:15.843Z",
-        "contentSha256": "4f8a4c9acb45b5aa25cc9275441591a4005a00b00cf61b321bc6e93d09684b93"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "739521632c8d86529b623828cc3bab202eca15ee5bfe684397851d32845cfd28",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-30T13:00:16.030Z",
@@ -1182,8 +1189,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-30T13:02:55.676Z",
-        "contentSha256": "e6a7e5dcff8d460beb9a8ba05bde76580b135e5df3bb90d25f5fc5b47422c15a"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "efff2dd2dd821e19c60ab8e576dc4eb780291c0528528352e53384a1ec4f2c8e",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-30T13:02:55.867Z",
@@ -1333,8 +1341,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-03T23:04:02.143Z",
-        "contentSha256": "f6667dfa6cbb8e49bb6bad6fe4abee19f65607d1d21c2ea878b687e178b59eb9"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "668af59a8da30e5e25842b57bd8930759e631f2abd19920af5787c90bb5ce157",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-03T23:04:02.339Z",
@@ -1405,8 +1414,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-12-03T23:35:43.992Z",
-        "contentSha256": "184305d46dd5c538ea737e435650e315e3dc3a7a898c8c79186ce6daf2c0aa40"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "2ac3a0e8260fd786919b4e1bd20b9a21be47945ba3b53f43d87659cfd0e775ab",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-12-03T23:35:44.182Z",

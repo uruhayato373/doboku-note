@@ -24,6 +24,9 @@ const nextConfig = {
       '@/lib',
       'lucide-react',
     ],
+    // 全ページ共通の __next._index.txt は gzip 後 約2,070 バイトで、既定の 2,048 をわずかに超えて
+    // 1 ページ 1 ファイルずつ出る。ページ側へまとめて Cloudflare Pages の件数上限（20,000）に収める。
+    prefetchInlining: { maxSize: 4096 },
   },
 
   // 開発時は /posts/* をローカル画像サーバーへ転送する。

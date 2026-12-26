@@ -1,0 +1,92 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="赤の汚水管と青の雨水管を道路に並べ、MH1からMH4と沿道の家の取付管を示した平面図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="20" text-anchor="start">汚水管と雨水管の色分け図（架空の例）</text>
+<rect class="g" x="16" y="34" width="368" height="26" rx="5"/>
+<line x1="28" y1="47" x2="52" y2="47" stroke="#b22234" stroke-width="4"/>
+<text class="s" x="58" y="51" text-anchor="start">汚水管</text>
+<line x1="130" y1="47" x2="154" y2="47" stroke="#2e6da4" stroke-width="4"/>
+<text class="s" x="160" y="51" text-anchor="start">雨水管</text>
+<text class="s" x="240" y="51" text-anchor="start">矢印は流れの向き</text>
+<rect class="g" x="16" y="218" width="368" height="94" rx="0"/>
+<text class="s" x="24" y="307" text-anchor="start">道路</text>
+<line x1="24" y1="250" x2="376" y2="250" stroke="#b22234" stroke-width="4"/>
+<line x1="24" y1="290" x2="376" y2="290" stroke="#2e6da4" stroke-width="4"/>
+<rect class="j" x="54" y="96" width="40" height="50" rx="5"/>
+<text class="b" x="74" y="126" text-anchor="middle">家</text>
+<rect class="j" x="54" y="360" width="40" height="50" rx="5"/>
+<text class="b" x="74" y="390" text-anchor="middle">家</text>
+<line x1="59" y1="146" x2="59" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="59" cy="250" r="3.5" fill="#222"/>
+<line x1="69" y1="146" x2="69" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="69" cy="290" r="3.5" fill="#222"/>
+<line x1="79" y1="360" x2="79" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="79" cy="250" r="3.5" fill="#222"/>
+<line x1="89" y1="360" x2="89" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="89" cy="290" r="3.5" fill="#222"/>
+<rect class="j" x="156" y="96" width="40" height="50" rx="5"/>
+<text class="b" x="176" y="126" text-anchor="middle">家</text>
+<rect class="j" x="156" y="360" width="40" height="50" rx="5"/>
+<text class="b" x="176" y="390" text-anchor="middle">家</text>
+<line x1="161" y1="146" x2="161" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="161" cy="250" r="3.5" fill="#222"/>
+<line x1="171" y1="146" x2="171" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="171" cy="290" r="3.5" fill="#222"/>
+<line x1="181" y1="360" x2="181" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="181" cy="250" r="3.5" fill="#222"/>
+<line x1="191" y1="360" x2="191" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="191" cy="290" r="3.5" fill="#222"/>
+<rect class="j" x="204" y="96" width="40" height="50" rx="5"/>
+<text class="b" x="224" y="126" text-anchor="middle">家</text>
+<rect class="j" x="204" y="360" width="40" height="50" rx="5"/>
+<text class="b" x="224" y="390" text-anchor="middle">家</text>
+<line x1="209" y1="146" x2="209" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="209" cy="250" r="3.5" fill="#222"/>
+<line x1="219" y1="146" x2="219" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="219" cy="290" r="3.5" fill="#222"/>
+<line x1="229" y1="360" x2="229" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="229" cy="250" r="3.5" fill="#222"/>
+<line x1="239" y1="360" x2="239" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="239" cy="290" r="3.5" fill="#222"/>
+<rect class="j" x="304" y="96" width="40" height="50" rx="5"/>
+<text class="b" x="324" y="126" text-anchor="middle">家</text>
+<rect class="j" x="304" y="360" width="40" height="50" rx="5"/>
+<text class="b" x="324" y="390" text-anchor="middle">家</text>
+<line x1="309" y1="146" x2="309" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="309" cy="250" r="3.5" fill="#222"/>
+<line x1="319" y1="146" x2="319" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="319" cy="290" r="3.5" fill="#222"/>
+<line x1="329" y1="360" x2="329" y2="250" stroke="#b22234" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="329" cy="250" r="3.5" fill="#222"/>
+<line x1="339" y1="360" x2="339" y2="290" stroke="#2e6da4" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="339" cy="290" r="3.5" fill="#222"/>
+<polygon fill="#b22234" points="118,250 104,242 104,258"/>
+<polygon fill="#2e6da4" points="118,290 104,282 104,298"/>
+<polygon fill="#b22234" points="302,250 288,242 288,258"/>
+<polygon fill="#2e6da4" points="302,290 288,282 288,298"/>
+<circle cx="36" cy="250" r="9" fill="#fff" stroke="#b22234" stroke-width="2"/>
+<text class="b" x="36" y="234" text-anchor="middle">MH1</text>
+<circle cx="36" cy="290" r="7" fill="#fff" stroke="#2e6da4" stroke-width="2"/>
+<circle cx="136" cy="250" r="9" fill="#fff" stroke="#b22234" stroke-width="2"/>
+<text class="b" x="136" y="234" text-anchor="middle">MH2</text>
+<circle cx="136" cy="290" r="7" fill="#fff" stroke="#2e6da4" stroke-width="2"/>
+<circle cx="264" cy="250" r="9" fill="#fff" stroke="#b22234" stroke-width="2"/>
+<text class="b" x="264" y="234" text-anchor="middle">MH3</text>
+<circle cx="264" cy="290" r="7" fill="#fff" stroke="#2e6da4" stroke-width="2"/>
+<circle cx="364" cy="250" r="9" fill="#fff" stroke="#b22234" stroke-width="2"/>
+<text class="b" x="364" y="234" text-anchor="middle">MH4</text>
+<circle cx="364" cy="290" r="7" fill="#fff" stroke="#2e6da4" stroke-width="2"/>
+<rect class="w" x="16" y="424" width="368" height="62" rx="5"/>
+<text class="s" x="28" y="444" text-anchor="start">点線は取付管の想定、黒丸は本管との接続点</text>
+<text class="s" x="28" y="461" text-anchor="start">宅地内の排水設備が実際にどうつながるかは</text>
+<text class="s" x="28" y="478" text-anchor="start">この図では分からない</text>
+
+</svg>

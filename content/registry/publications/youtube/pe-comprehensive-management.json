@@ -109,8 +109,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-29T12:51:25.249Z",
-        "contentSha256": "cc88be0bdbccf62b2eb2040f9b5d8dad1ce9b2e6475114b597b8f15eb7c64fed"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "714efef93bd276ab5a7e284ec2a2ee9bc4c44b59d4f57dee4eefb49e64d3102b",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-29T12:51:25.438Z",
@@ -181,8 +182,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-29T12:54:41.871Z",
-        "contentSha256": "e171d3a17aa3f749c775ede28eaf8c47253db2a6f87356c22a9c524afa88f783"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "98952c1e5ee86d161c32a1a57969c9c3cdac517d35cddcf9f31d9c1e212602e2",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-29T12:54:42.062Z",
@@ -332,8 +334,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-17T13:05:13.896Z",
-        "contentSha256": "a4aee692e2cb91cf76cfd53f6a4389b33ac8786eb34698a4e05d8e1584fa2d71"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "bc7d812bfe396b66e427143a3aabdcbb6be4955749d9aae211fed4577b270ef4",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-17T13:05:14.085Z",
@@ -383,7 +386,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-tenken-2",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-comprehensive-management/cm-fugokaku-tenken/youtube.json#shorts/point-tenken-2",
       "relatedTo": "pe-comprehensive-management/cm-fugokaku-tenken/youtube.longform",
       "idException": "imported-before-cutover",
@@ -436,19 +439,19 @@
       "platform": {
         "id": "CnBFpn7o-R8",
         "url": "https://www.youtube.com/watch?v=CnBFpn7o-R8",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-comprehensive-management/cm-fugokaku-tenken/youtube.json#shorts/point-tenken-2"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-25T03:23:25.012Z"
         },
         "relatedVideoId": "JDMeEBkcX5U",
-        "desiredRelatedVideoId": "JDMeEBkcX5U"
+        "desiredRelatedVideoId": "JDMeEBkcX5U",
+        "publishedAt": "2026-12-24T08:30:28.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-11-22T12:59:57.380Z"
-      },
-      "reason": "公開日時を付け直した（元 2026-12-20T08:30:00Z・関連動画を設定できないまま過ぎた）"
+      }
     },
     {
       "id": "pe-comprehensive-management/cm-mondaibun-yomikata/youtube.longform",
@@ -557,8 +560,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-25T13:01:03.124Z",
-        "contentSha256": "cc9a2f85fd8a9f2ed98db111590b396499c28cba04017561c7cc240a5ac722c6"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "040ec1f163d43603385b77c5ec6daca3e60d29220d6034afd73c16d538d17b35",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-25T13:01:03.352Z",
@@ -629,8 +633,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-25T13:03:23.015Z",
-        "contentSha256": "10f4f89918ef6e3a93afbda1f36f9e80fcd9668b784fa8cf3917914b886ac18a"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "24f5f52d4e8f6be1e1e0806c9264cbdabf0096c1493d3f96048fd0466c4cc54c",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-25T13:03:23.223Z",
@@ -780,8 +785,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-30T12:55:37.113Z",
-        "contentSha256": "4f500cd19c99e321693b3f5c097d7a4e47c7f1d7bd382083fda38fde06256086"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "35ff874b326c853efe534644eafd94418de5e8755ba2d78d28dab403a44c33eb",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-30T12:55:37.302Z",
@@ -852,8 +858,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-30T12:58:07.407Z",
-        "contentSha256": "882ef2ff9607e27d1e26e56d550956ac7585179853b1e1f743c4ad8b224b7b97"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "5181d8cdbeddad7b70db2c64aa61f2cc48aef8aa9681420b3cbf5580f600e52a",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-30T12:58:07.598Z",
@@ -1003,8 +1010,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-27T12:55:43.369Z",
-        "contentSha256": "ef97402136004a78862438356744f259847198c84138ed64ad595c98d376376b"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "4eec09da79e42a85bd71d434e8698fbafe7cc1b4167ce3aa404098fc74670f3b",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-27T12:55:43.582Z",
@@ -1075,8 +1083,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-27T12:57:21.628Z",
-        "contentSha256": "fa5872ad64355d1a01e0064cb2b5e44f53d96c883312e1adc4b87767083737c1"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "cfcf736cb77152d24a1a7967d2c4c808bee280105880c5d3ae4540a77deccb84",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-27T12:57:21.815Z",

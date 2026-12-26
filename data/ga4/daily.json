@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T00:30:47.954Z",
+  "fetchedAt": "2026-12-26T00:15:35.296Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -4160,8 +4160,8 @@
     },
     {
       "date": "2026-12-23",
-      "fetchedAt": "2026-12-24T00:30:47.954Z",
-      "sessions": 658,
+      "fetchedAt": "2026-12-25T00:23:31.765Z",
+      "sessions": 656,
       "organic": {
         "google": {
           "sessions": 114,
@@ -4193,6 +4193,82 @@
         "note_cta_click": 11,
         "internal_nav_click": 222,
         "qualification_bridge_impression": 90,
+        "qualification_bridge_click": 1
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "fetchedAt": "2026-12-26T00:15:35.296Z",
+      "sessions": 689,
+      "organic": {
+        "google": {
+          "sessions": 88,
+          "answerReveals": 26,
+          "nextNav": 29,
+          "noteClicks": 2
+        },
+        "bing": {
+          "sessions": 364,
+          "answerReveals": 98,
+          "nextNav": 89,
+          "noteClicks": 2
+        },
+        "yahoo": {
+          "sessions": 28,
+          "answerReveals": 82,
+          "nextNav": 21,
+          "noteClicks": 0
+        },
+        "other": {
+          "sessions": 6,
+          "answerReveals": 0,
+          "nextNav": 1,
+          "noteClicks": 0
+        }
+      },
+      "events": {
+        "answer_reveal": 282,
+        "note_cta_click": 5,
+        "internal_nav_click": 165,
+        "qualification_bridge_impression": 106,
+        "qualification_bridge_click": 0
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "fetchedAt": "2026-12-26T00:15:35.296Z",
+      "sessions": 612,
+      "organic": {
+        "google": {
+          "sessions": 70,
+          "answerReveals": 31,
+          "nextNav": 21,
+          "noteClicks": 1
+        },
+        "bing": {
+          "sessions": 271,
+          "answerReveals": 77,
+          "nextNav": 78,
+          "noteClicks": 4
+        },
+        "yahoo": {
+          "sessions": 19,
+          "answerReveals": 66,
+          "nextNav": 22,
+          "noteClicks": 2
+        },
+        "other": {
+          "sessions": 6,
+          "answerReveals": 0,
+          "nextNav": 0,
+          "noteClicks": 0
+        }
+      },
+      "events": {
+        "answer_reveal": 222,
+        "note_cta_click": 9,
+        "internal_nav_click": 148,
+        "qualification_bridge_impression": 89,
         "qualification_bridge_click": 1
       }
     }

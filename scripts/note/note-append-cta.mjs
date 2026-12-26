@@ -19,6 +19,7 @@
  * 使い方:
  *   node scripts/note/note-append-cta.mjs --note <noteId> --text "<文章>" --url <magazineUrl>            # dry-run（安全・既定）
  *   node scripts/note/note-append-cta.mjs --note <noteId> --text "<文章>" --url <magazineUrl> --commit   # 実更新（公開に進む→更新する）
+ *   … --save-only --allow-draft --keep-boundary --commit   # 前回の追記が下書きにだけ残ったとき、中身を確かめてから公開する
  *
  * 前提: OS標準auth rootのnote profile が note.com/dobokunote にログイン済み
  *       （初回のみ `npm run note-edit-session` で手動ログイン）。
@@ -29,12 +30,15 @@ import { mkdirSync } from 'node:fs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { launchNoteContext } from '../lib/note-browser.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
+import { checkPaidLine } from '../lib/note-paid-line-check.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
 const COMMIT = argv.includes('--commit');
 const FORCE = argv.includes('--force'); // 冪等スキップを無効化（中断ドラフト残骸の上書き等・原則使わない）
 const SAVE_ONLY = argv.includes('--save-only'); // 挿入せず、既存下書き（CTA配置済）の publish フローのみ実行
+const ALLOW_DRAFT = SAVE_ONLY && argv.includes('--allow-draft'); // 下書きの中身を編集画面で確かめたうえで公開する。追記では使えない（別の下書きに重ねて公開しない）
 const BEFORE_FIRST_H2 = argv.includes('--before-first-h2'); // 本文最初の H2 直前へ挿入（＝イントロ直後・冒頭の無料領域）
 const KEEP_BOUNDARY = argv.includes('--keep-boundary'); // 有料記事: 境界を動かさず既存を保持して更新（試験問題H2が無い記事用）
 
@@ -44,10 +48,11 @@ const URL = getArg('--url');
 // --after <needle>: 指定文字列(テキスト/URLキー)を含むブロックの直後に挿入（無料プレビュー内へ）。
 // 省略時は本文末尾に追記。有料記事は末尾だと有料エリア＝購入者しか見えないため --after で free プレビューに置く。
 const AFTER = getArg('--after');
-// --boundary-h2 <regex>: 有料記事の境界基準にする H2 の先頭一致パターン（既定=試験問題|予想問題）。
+// --boundary-h2 <見出しの先頭>: 有料記事の境界基準にする H2（「|」区切りの候補・既定=試験問題|予想問題）。
+// 保存前の検査は文字どおりに照合するので、正規表現の記号を入れると保存せずに止まる。
 // 例: 計算問題集は「## パターン 1…」が初の有料節 → --boundary-h2 'パターン'。
 const BOUNDARY_RE = getArg('--boundary-h2') || '試験問題|予想問題';
-if (!NOTE || !TEXT || !URL) { console.error('required: --note <noteId> --text "<文章>" --url <magazineUrl> [--after <needle>] [--boundary-h2 <regex>]'); process.exit(1); }
+if (!NOTE || !TEXT || !URL) { console.error('required: --note <noteId> --text "<文章>" --url <magazineUrl> [--after <needle>] [--boundary-h2 <見出しの先頭>]'); process.exit(1); }
 // マガジン key（m... / n...）を URL から抽出（DOM 冪等チェック用の安定キー）
 const URL_KEY = (URL.match(/\/(?:m|n)\/([a-z0-9]+)/) || [])[1] || URL;
 mkdirSync(join(ROOT, '.tmp'), { recursive: true });
@@ -67,6 +72,7 @@ try {
   console.log('[1] account gate OK (dobokunote)');
 
   // 2. 既存記事の編集画面（/new ではない）
+  if (!ALLOW_DRAFT) await requireNoStrayDraft(ctx, NOTE, { hint: SAVE_ONLY ? '中身を編集画面で確かめたら --save-only に --allow-draft を足す' : null });
   await page.goto(`https://editor.note.com/notes/${NOTE}/edit`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(3500);
   try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); }
@@ -164,6 +170,7 @@ try {
     await page.screenshot({ path: join(ROOT, `.tmp/append-keepboundary-${NOTE}.png`) });
     console.log('[6b] 既存境界line=' + hasLine);
     if (!hasLine) { console.error('ABORT: 有料記事だが既存境界lineを確認できず。保存せず中断（paywall保護）。'); await ctx.close(); process.exit(14); }
+    if (!(await checkPaidLine(page, NOTE, { tag: '[6b]' })).ok) { console.error('ABORT: 添付が有料側にあると確認できず。保存せず中断（paywall 保護）。'); await ctx.close(); process.exit(11); }
     // 境界は触らず 6c へ
   } else if (await area.count()) {
     console.log('[6b] 有料記事フロー（境界保持）');
@@ -182,17 +189,9 @@ try {
     console.log('[6b] boundary target:', JSON.stringify(t));
     if (!t.ok) { console.error('ABORT: 有料境界の基準(試験/予想問題 H2)を特定できず。保存せず中断。'); await page.screenshot({ path: join(ROOT, `.tmp/append-boundary-${NOTE}.png`) }); await ctx.close(); process.exit(10); }
     await page.click('[data-np-target="1"]'); await sleep(2500);
-    const v = await page.evaluate((bre) => {
-      const RE = new RegExp('^(' + bre + ')');
-      const seq = Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'));
-      const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.innerText || ''));
-      const hIdx = seq.findIndex((el) => el.tagName === 'H2' && RE.test((el.innerText || '').trim()));
-      let between = 0; if (lineIdx >= 0 && hIdx > lineIdx) for (let i = lineIdx + 1; i < hIdx; i++) { const tx = (seq[i].innerText || '').trim(); if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++; }
-      return { lineIdx, hIdx, between, boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 };
-    }, BOUNDARY_RE);
-    console.log('[6b] boundary verify:', JSON.stringify(v));
+    const v = await checkPaidLine(page, NOTE, { boundary: BOUNDARY_RE, tag: '[6b]' });
     await page.screenshot({ path: join(ROOT, `.tmp/append-boundary-${NOTE}.png`) });
-    if (!v.boundaryBeforeExam) { console.error('ABORT: 有料境界が「予想問題/試験問題」直前に揃わない。保存せず中断（paywall 保護）。'); await ctx.close(); process.exit(11); }
+    if (!v.ok) { console.error('ABORT: 有料境界が境界見出しの直前に揃わないか、添付が無料側にある。保存せず中断（paywall 保護）。'); await ctx.close(); process.exit(11); }
   }
 
   // 6c. 更新する（公開済み記事。新規の「投稿する/公開」とは別ラベル）

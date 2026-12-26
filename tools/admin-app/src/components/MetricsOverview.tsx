@@ -1,4 +1,4 @@
-import { PanelCard, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow } from '@/components/admin';
+import { PanelCard, DataTable, type DataTableRow } from '@/components/admin';
 import { Stack } from '@/components/layout';
 import LineChart, { type LinePoint } from '@/components/charts/LineChart';
 import { Freshness } from '@/components/ui';
@@ -54,32 +54,26 @@ export default function MetricsOverview() {
       </PanelCard>
 
       <PanelCard title="データの更新">
-        <TableFrame>
-            <TableHeader>
-              <TableRow>
-                <TableHead>データ</TableHead>
-                <TableHead>最終取得</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {(
-                [
-                  ['GA4', gaSnap],
-                  ['GSC', gscSnap],
-                  ['PSI', psiSnap],
-                  ['Instagram', igSnap],
-                  ['Cloudflare', cfSnap],
-                ] as [string, SnapshotFile | null][]
-              ).map(([label, snap]) => (
-                <TableRow key={label}>
-                  <TableCell>{label}</TableCell>
-                  <TableCell>
-                    <Freshness snapshot={snap} />
-                  </TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-        </TableFrame>
+        <DataTable
+          columns={[
+            { key: 'label', label: 'データ' },
+            { key: 'stamp', label: '最終取得' },
+          ]}
+          rows={(
+            [
+              ['GA4', gaSnap],
+              ['GSC', gscSnap],
+              ['PSI', psiSnap],
+              ['Instagram', igSnap],
+              ['Cloudflare', cfSnap],
+            ] as [string, SnapshotFile | null][]
+          ).map(([label, snap]): DataTableRow => ({
+            id: label,
+            // 未取得は null（並べ替えで末尾）
+            values: { label, stamp: snap?.stamp ?? null },
+            cells: { stamp: <Freshness snapshot={snap} /> },
+          }))}
+        />
       </PanelCard>
     </Stack>
   );

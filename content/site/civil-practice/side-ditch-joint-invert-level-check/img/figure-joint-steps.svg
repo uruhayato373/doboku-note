@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="継目甲は上流側が7mm高く水が落ちる向きの段差、継目乙は上流側が7mm低く水をせき止める向きの段差を示した図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.g{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.a{stroke:#2e6da4;stroke-width:2;fill:none}
+</style></defs>
+<text class="b" x="16" y="24">継目の両側を別々に読む</text>
+<text class="s" x="16" y="44">自作の例　器械高 11.884 m　段差は誇張</text>
+<text class="b" x="16" y="80">継目甲　順の段差（水は落ちる）</text>
+<rect class="g" x="32" y="150" width="166" height="28"/>
+<rect class="g" x="202" y="130" width="166" height="28"/>
+<line class="a" x1="330" y1="112" x2="90" y2="112"/>
+<path d="M90 112 l12 -6 v12 z" fill="#2e6da4"/>
+<text class="s" x="210" y="104" text-anchor="middle">流れの向き（左が下流）</text>
+<text x="115" y="200" text-anchor="middle">下流側 10.015</text>
+<text class="s" x="115" y="218" text-anchor="middle">読み 1.869</text>
+<text x="285" y="200" text-anchor="middle">上流側 10.022</text>
+<text class="s" x="285" y="218" text-anchor="middle">読み 1.862</text>
+<text class="b" x="200" y="244" text-anchor="middle">上流が 7 mm 高い</text>
+<text class="b" x="16" y="284">継目乙　逆の段差（水がたまる）</text>
+<rect class="r" x="32" y="334" width="166" height="28"/>
+<rect class="r" x="202" y="354" width="166" height="28"/>
+<line class="a" x1="330" y1="316" x2="90" y2="316"/>
+<path d="M90 316 l12 -6 v12 z" fill="#2e6da4"/>
+<text x="115" y="404" text-anchor="middle">下流側 10.020</text>
+<text class="s" x="115" y="422" text-anchor="middle">読み 1.864</text>
+<text x="285" y="404" text-anchor="middle">上流側 10.013</text>
+<text class="s" x="285" y="422" text-anchor="middle">読み 1.871</text>
+<text class="b" x="200" y="448" text-anchor="middle">上流が 7 mm 低い</text>
+<rect class="g" x="16" y="468" width="14" height="14"/>
+<text class="s" x="36" y="480">水が落ちる向き</text>
+<rect class="r" x="180" y="468" width="14" height="14"/>
+<text class="s" x="200" y="480">水をせき止める向き</text>
+</svg>

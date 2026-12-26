@@ -96,27 +96,9 @@ GSC/GA4 の JSON データを読み込み、**改善候補のパターン検出*
 
 **注**: ページ存在判定は Grep で title/slug にクエリ主要語が含まれるかで判定（完全一致は不要）。
 
-### Pattern 6: Cannibalization（同一クエリの共食い）
+### Pattern 6・7: Cannibalization・Content-Decay
 
-**条件**: `gsc.page-query`（最新）で、同一 query に対して impressions ≥ 5 の page が **2 つ以上**あり、いずれも position ≤ 30。
-
-**正規化（必須）**: グルーピング前に page URL の `#fragment` を除去して正規化する（同一ページのアンカー付き URL 行が「複数ページ競合」に見える誤検出防止。2026-07-15 初回実測では site-wide 検出 3 件すべてがこの誤検出だった）。正規化後に同一 page となった行は impressions/clicks を合算し、position は impressions 加重平均で代表させる。
-
-**理由**: 1 つのクエリに複数の自ページが競合して表示され、クリック・順位が分散している疑い。統合・内部リンクでの主従整理（canonical 的に 1 ページへ寄せる）候補。**新規ページ追加ではなく既存の統合方向**で surface する（[[no-new-keyword-pages]] と整合）。
-
-**出力項目**: query、競合 page 群（URL / impr / clicks / position）、主候補（最も clicks/position の良い page）
-
-**前提**: `gsc.page-query` が無ければ本パターンをスキップし「page×query 未生成」と 1 行。
-
-### Pattern 7: Content-Decay（順位/クリックの継続悪化）
-
-**条件**: `gsc.page-query` の最新と前週スナップショットで**同一 (page, query) ペア**を追跡し、clicks が −30% 以上 かつ position が +3 以上悪化しているペア（前週 clicks ≥ 3）。page は Pattern 7 と同じく `#fragment` 除去で正規化してからペア突合する（アンカー行の分散で clicks が割れる／週によって fragment が変わりペアが不一致になるのを防ぐ）。
-
-**理由**: 一度上位だったページの品質再評価・鮮度劣化・競合台頭のシグナル。コアアップデート demote の早期検知にも効く（gsc-management.md 2026-07-10 の教訓）。
-
-**出力項目**: page、query、前週→今週の clicks / position、悪化幅
-
-**前提**: 前週スナップショットが無ければスキップし「decay 判定はデータ不足（1 週分のみ）」と記録。
+ダイジェストの `seo-cannibalization`・`seo-decay` が持つ。条件・URL の `#fragment` 正規化・スキップの前提を確かめるときは `.claude/agents/profiles/metrics-analyzer.md`「Pattern 6・7 の条件」を読む。同一クエリの競合は**新規ページ追加ではなく既存の統合方向**で出す。
 
 ### Pattern 8: AdSense-Revenue（広告収益の読み）
 
@@ -131,53 +113,7 @@ GSC/GA4 の JSON データを読み込み、**改善候補のパターン検出*
 
 ## 出力フォーマット
 
-> **出力の分量**（真実源: `.claude/knowledge/reference/docs-markdown-style.md`「長さの既定」）:
-> **検出は全件行う**。そのうえで、指摘は重大度の高い順に並べ、**同種の指摘は代表 1 例＋件数**にまとめる。
-> 合格・問題なしの軸は「✓」の 1 行で済ませ、個別講評を書かない（コンテキスト節約）。
-> 載せきれない分は件数と参照先を必ず書く（黙って落とさない）。
-
-以下の形の Markdown を**親へ返す**（親が `.claude/state/improvements/{YYYY-MM-DD}.md` へ保存する。本エージェントはファイルを書かない）:
-
-```markdown
----
-date: YYYY-MM-DD
-source_gsc: gsc-query-{timestamp}.json, gsc-page-{timestamp}.json
-source_ga4: ga4-page-{timestamp}.json, ga4-date-{timestamp}.json
-total_candidates: N
----
-
-# 改善候補 YYYY-MM-DD
-
-## サマリー
-- High-Impr-Low-CTR: N 件
-- Rank-Stuck: N 件
-- Traffic-Drop: N 件
-- Hidden-Winner: N 件
-- Orphan-Query: N 件
-- Cannibalization: N 件
-- Content-Decay: N 件
-- AdSense-Revenue: 全体の 1,000 回あたり収益 ¥N・低い上位ページ N 件
-
-## Pattern 1: High-Impr-Low-CTR（タイトル改善候補）
-
-| URL | impr | CTR | pos | 想定click増 |
-|---|---|---|---|---|
-| /docs/... | 44 | 0% | 7.5 | +1.3/週 |
-
-### コメント
-（全体的な所感・注目すべき1-2件のハイライト）
-
-## Pattern 2: Rank-Stuck（コンテンツ強化候補）
-
-| URL | 主要クエリ | impr | pos | 強化案 |
-|---|---|---|---|---|
-
-（...以下同様）
-
-## 次アクションへの橋渡し
-
-上位候補を `/nsm-experiment propose` に渡して rubric 採点させるか、直接 meta 改善を実施するかを判断してください。
-```
+分量の決まりは `.claude/knowledge/reference/docs-markdown-style.md`「監査・検出結果を親へ返すとき」。結果は `.claude/agents/profiles/metrics-analyzer.md`「出力の雛形」の Markdown で**親へ返す**（保存は親が `.claude/state/improvements/{YYYY-MM-DD}.md` へ行う。本エージェントはファイルを書かない）。
 
 ## 実行手順
 

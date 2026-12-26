@@ -25,13 +25,14 @@
 //
 // npm run verify-note-status — frontmatter noteStatus ↔ note ライブ公開状態の照合（read-only・土曜の収集の note-audit 段が週次で `--ci --json --snapshot`）。`-- --fix` はライブ published に合わせ既存 noteStatus 行だけ是正し、実際に書き換わった本数を「是正」と数える（CRLF 記事で 1 バイトも変わらず是正済みと数えた偽成功が 2026-09-19 にあり・書き換え不能は UNFIXED で exit 1）
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { setNoteStatus } from '../lib/note-status.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { MAX_FETCH_FAIL_RATE } from '../lib/inconclusive-gate.mjs';
 import { join, dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const NOTE_DIR = join(ROOT, 'content/note');
 const FIX = process.argv.includes('--fix');
@@ -51,17 +52,9 @@ const sleepSync = (sec) => { try { execFileSync('sleep', [String(sec)]); } catch
 
 // content/note 配下の article.md を再帰収集
 function findArticles(dir) {
-  const out = [];
-  let entries = [];
-  try { entries = readdirSync(dir, { withFileTypes: true }); } catch { return out; }
-  for (const e of entries) {
-    const p = join(dir, e.name);
-    if (e.isDirectory()) out.push(...findArticles(p));
-    // 型別ファイル（article-<型>.md）を落とさない。固定名にすると建設部門の大半が
-    // 最初から対象外になり「検査したつもり」になる（2026-07-28 に他4本で直した欠陥クラス）。
-    else if (/^article(-[^/\\]+)?\.md$/.test(e.name)) out.push(p);
-  }
-  return out;
+  // 型別ファイル（article-<型>.md）を落とさない。固定名にすると建設部門の大半が
+  // 最初から対象外になり「検査したつもり」になる（2026-07-28 に他4本で直した欠陥クラス）。
+  return listFiles(dir, { allowMissing: true, match: (_path, name) => /^article(-[^/\\]+)?\.md$/.test(name) });
 }
 
 // frontmatter ブロック（先頭 --- … ---）

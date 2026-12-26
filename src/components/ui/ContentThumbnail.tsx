@@ -29,15 +29,17 @@ export default function ContentThumbnail({ src, fallback, sizes = '(min-width: 6
   const step = state.key === key ? state.step : 0;
   const image = useRef<HTMLImageElement>(null);
   const next = () => setState((s) => ({ key, step: (s.key === key ? s.step : 0) + 1 }));
+  const failed = step >= sources.length;
   useEffect(() => {
+    // 候補が尽きたら数えない。最後の画像は壊れたままなので、続けると更新が止まらずページ全体が固まる
+    if (failed) return undefined;
     // SSR 画像がハイドレーションより先に失敗した場合も次の候補へ進む
     let active = true;
     if (image.current?.complete && image.current.naturalWidth === 0) {
       image.current.decode().catch(() => { if (active) setState((s) => ({ key, step: (s.key === key ? s.step : 0) + 1 })); });
     }
     return () => { active = false; };
-  }, [key, step]);
-  const failed = step >= sources.length;
+  }, [key, step, failed]);
   useEffect(() => {
     // 候補が尽きたら枠を隠す（題名とリンクはそのまま残る）。枠を持たない呼び出しでは何もしない
     if (failed) image.current?.parentElement?.closest('[data-thumb-frame]')?.setAttribute('hidden', '');

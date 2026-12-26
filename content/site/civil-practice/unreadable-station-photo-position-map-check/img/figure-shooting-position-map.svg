@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="擁壁の平面図に撮影位置と向きを番号で示し、集水桝と電柱と測点を重ねた撮影位置図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.red{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e6da4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text x="20" y="24" text-anchor="start" class="b">撮影位置図の例（平面・自作の架空の例）</text>
+<text x="20" y="46" text-anchor="start" class="s">擁壁の延長方向を縦に描く。下が起点側</text>
+<rect class="g" x="170" y="70" width="44" height="350" rx="2"/>
+<text x="192" y="446" text-anchor="middle" class="s">擁壁</text>
+<line class="d" x1="92" y1="400" x2="170" y2="400"/>
+<text x="46" y="405" text-anchor="start" class="b">No.10</text>
+<line class="d" x1="92" y1="250" x2="170" y2="250"/>
+<text x="46" y="255" text-anchor="start" class="b">No.11</text>
+<line class="d" x1="92" y1="100" x2="170" y2="100"/>
+<text x="46" y="105" text-anchor="start" class="b">No.12</text>
+<line class="l" x1="26" y1="375" x2="26" y2="130" marker-end="url(#ag)"/>
+<text x="16" y="440" text-anchor="start" class="s">起点側</text>
+<text x="16" y="66" text-anchor="start" class="s">終点側</text>
+<rect class="w" x="230" y="180" width="22" height="22" rx="2"/>
+<text x="262" y="190" text-anchor="start" class="b">集水桝</text>
+<text x="262" y="208" text-anchor="start" class="s">No.11+8 m</text>
+<circle class="w" cx="245" cy="385" r="10"/>
+<text x="262" y="383" text-anchor="start" class="b">電柱</text>
+<text x="262" y="401" text-anchor="start" class="s">No.10付近</text>
+<line class="n" x1="120" y1="365" x2="165" y2="315" marker-end="url(#a)"/>
+<circle class="k" cx="120" cy="365" r="13"/>
+<text x="120" y="370" text-anchor="middle" class="b">1</text>
+<line class="n" x1="120" y1="215" x2="165" y2="170" marker-end="url(#a)"/>
+<circle class="k" cx="120" cy="215" r="13"/>
+<text x="120" y="220" text-anchor="middle" class="b">2</text>
+<line class="n" x1="300" y1="285" x2="230" y2="245" marker-end="url(#a)"/>
+<circle class="k" cx="300" cy="285" r="13"/>
+<text x="300" y="290" text-anchor="middle" class="b">3</text>
+<rect class="k" x="20" y="458" width="14" height="14" rx="7"/>
+<text x="40" y="470" text-anchor="start">撮影位置と向き</text>
+<rect class="w" x="160" y="458" width="14" height="14" rx="2"/>
+<text x="180" y="470" text-anchor="start">固定物</text>
+<rect class="g" x="250" y="458" width="14" height="14" rx="2"/>
+<text x="270" y="470" text-anchor="start">擁壁</text>
+<text x="20" y="492" text-anchor="start" class="s">番号は写真管理項目の撮影箇所に記す記号</text>
+</svg>

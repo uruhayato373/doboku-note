@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="円形断面の頂部のインサートが中心軸まわりに回転し、弧の長さだけずれる模式図。半径と角度を示す自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.e{stroke:#b22234;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　円形断面のインサートが回転でずれる</text>
+<circle cx="200" cy="200" r="144" fill="#f5f5f5" stroke="#999" stroke-width="1.5"/>
+<circle cx="200" cy="200" r="130" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<line class="d" x1="200" y1="200" x2="200.0" y2="70.0"/>
+<line class="d" x1="200" y1="200" x2="261.0" y2="85.2"/>
+<path class="e" d="M200.0 70.0 A130 130 0 0 1 261.0 85.2"/>
+<circle cx="200.0" cy="70.0" r="7" fill="#2e6da4"/>
+<circle cx="261.0" cy="85.2" r="7" fill="#b22234"/>
+<path class="l" d="M200 168 A32 32 0 0 1 215.0 171.7"/>
+<text class="b" x="208" y="158" text-anchor="start">θ</text>
+<text class="s" x="190" y="140" text-anchor="end">半径 r</text>
+<text class="s" x="200" y="222" text-anchor="middle">トンネル中心</text>
+<circle cx="200" cy="200" r="3" fill="#222"/>
+<circle cx="36" cy="374" r="6" fill="#2e6da4"/>
+<text x="50" y="378" text-anchor="start">青　設計の位置</text>
+<circle cx="36" cy="398" r="6" fill="#b22234"/>
+<text x="50" y="402" text-anchor="start">赤　回転でずれた位置と弧の長さ</text>
+<rect class="g" x="24" y="418" width="352" height="62" rx="5"/>
+<text class="b" x="36" y="442" text-anchor="start">ずれの長さ ＝ 半径 r × 角度 θ（ラジアン）</text>
+<text class="s" x="36" y="464" text-anchor="start">角度の管理値は、長さに直して取り付けの余裕と比べる</text>
+</svg>

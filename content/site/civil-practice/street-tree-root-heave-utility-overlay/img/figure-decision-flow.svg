@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="通報から段差の当面の処理、埋設物の確認、根の試掘、切る・残す判断へ進む流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:14px;fill:#222}
+.s{font-size:13px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.jl{stroke:#3a7d44;stroke-width:3;fill:none}
+.rl{stroke:#b22234;stroke-width:3;fill:none}
+.kl{stroke:#2e6da4;stroke-width:2;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">通報から根の扱いを決めるまで</text>
+<rect class="k" x="70" y="46" width="260" height="52" rx="6"/>
+<text class="b" x="200" y="68" text-anchor="middle">通報・現地の確認</text>
+<text class="s" x="200" y="87" text-anchor="middle">段差の当面の処理</text>
+<line class="n" x1="200" y1="98" x2="200" y2="120"/>
+<path class="n" d="M 195 114 L 200 120 L 205 114"/>
+<rect class="k" x="70" y="120" width="260" height="52" rx="6"/>
+<text class="b" x="200" y="142" text-anchor="middle">台帳と占用者の立会い</text>
+<text class="s" x="200" y="161" text-anchor="middle">管の位置と深さ</text>
+<line class="n" x1="200" y1="172" x2="200" y2="194"/>
+<path class="n" d="M 195 188 L 200 194 L 205 188"/>
+<rect class="w" x="70" y="194" width="260" height="52" rx="6"/>
+<text class="b" x="200" y="216" text-anchor="middle">断面に重ねる</text>
+<text class="s" x="200" y="235" text-anchor="middle">幹・根の目安・持ち上がり・管</text>
+<line class="n" x1="200" y1="246" x2="200" y2="268"/>
+<path class="n" d="M 195 262 L 200 268 L 205 262"/>
+<rect class="w" x="70" y="268" width="260" height="52" rx="6"/>
+<text class="b" x="200" y="290" text-anchor="middle">試掘で根を確かめる</text>
+<text class="s" x="200" y="309" text-anchor="middle">支持根かどうか</text>
+<line class="n" x1="200" y1="320" x2="200" y2="342"/>
+<path class="n" d="M 195 336 L 200 342 L 205 336"/>
+<rect class="j" x="70" y="342" width="260" height="52" rx="6"/>
+<text class="b" x="200" y="364" text-anchor="middle">根を切る／残すを決める</text>
+<text class="s" x="200" y="383" text-anchor="middle">残すならすり付けと点検</text>
+<line class="n" x1="200" y1="394" x2="200" y2="416"/>
+<path class="n" d="M 195 410 L 200 416 L 205 410"/>
+<rect class="g" x="70" y="416" width="260" height="52" rx="6"/>
+<text class="b" x="200" y="438" text-anchor="middle">記録と次の点検の時期</text>
+<text class="s" x="200" y="457" text-anchor="middle">切った根・重ねた断面</text>
+<text class="s" x="20" y="492" text-anchor="start">青＝調べる　黄＝重ねる　緑＝決める　灰＝残す</text>
+</svg>

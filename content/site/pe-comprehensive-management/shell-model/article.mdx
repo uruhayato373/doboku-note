@@ -1,0 +1,84 @@
+---
+title: SHELLモデル
+description: "人を中心にソフトウェア・ハードウェア・環境・周囲の人との接点から事故要因を探るSHELLモデルと、m-SHEL・4M・スイスチーズモデルとの使い分けを整理。技術士総合技術監理キーワード集2027（安全管理）。"
+category: pe-comprehensive-management
+group: keyword
+section: '5.6'
+tags:
+  - 総合技術監理
+  - keyword
+  - 安全管理
+published: true
+publishedAt: '2026-12-25'
+reviewStatus: approved
+seoTitle: "SHELLモデル・m-SHEL ｜ 技術士 総合技術監理部門 キーワード集"
+created: 2026-12-25
+dateModified: 2026-12-25
+---
+
+## SHELLモデルとは
+
+**SHELLモデル**は、人と周りの要素との接点（インターフェース）に着目して、ヒューマンエラーの要因を探る枠組みである。航空分野で広く使われる。Edwardsが1972年にSHELの考え方を示し、Hawkinsが1975年に図に表した。
+
+名前は要素の頭文字である。
+
+- **S（Software）**: 手順、規則、作業指示、教育などのソフト面
+- **H（Hardware）**: 機械、道具、設備
+- **E（Environment）**: 温度、湿度、照明などの作業環境
+- **L（Liveware）中央**: 作業する本人
+- **L（Liveware）周囲**: 一緒に働く人
+
+中央の本人と、S・H・E・周囲のLとの4つの接点がうまく合っていないところに、エラーの要因があると考える。本人の注意力だけを問題にせず、接点の合わせ方を直すことに意味がある。
+
+## m-SHELモデル
+
+**m-SHELモデル**は、SHELLにm（management: 会社の組織・管理・体制、安全文化など）を加えた形である。国土交通省の運輸安全マネジメントの資料などで使われている。m は特定の接点の一つではなく、全体を整える要素として扱う。
+
+## 現場での使い方
+
+建設現場で操作を誤った事例なら、次のように接点ごとに確かめる。
+
+- **L-S**: 手順書は現場の作業の順序と合っていたか
+- **L-H**: 操作レバーや表示は誤りにくい配置か
+- **L-E**: 暗さ、騒音、暑さは影響していないか
+- **L-L**: 合図と引継ぎは相手に伝わっていたか
+- **m**: 工程や人員の計画に無理はなかったか
+
+## 4M・スイスチーズモデルとの使い分け
+
+[4M分析](/docs/pe-comprehensive-management-four-m-analysis)は、要因を人・機械・媒体（環境や情報）・管理に分けて漏れなく挙げる分類である。SHELLは、人と他の要素の**関係**に注目する点が違う。
+
+[スイスチーズモデル](/docs/pe-comprehensive-management-tripod-theory)は、複数の防護層の穴が重なって事故になることを説明するモデルである。SHELLで見つけた接点の不整合は、どの防護層の穴かを考える材料になる。原因を階層で遡る[根本原因分析](/docs/pe-comprehensive-management-root-cause-analysis)と組み合わせてもよい。
+
+## 過去の出題との関係
+
+このキーワードそのものを問う出題は、当サイトが収録する過去問（平成21年度〜令和8年度）では確認できていない。ヒューマンエラーの分析は、[H22 Ⅱ-1-29](/docs/pe-comprehensive-management-h22-primary#1-29)や、トライポッド理論を扱う[H24 Ⅱ-1-25](/docs/pe-comprehensive-management-h24-primary#1-25)などで問われている。
+
+## 総合技術監理における位置づけ
+
+総合技術監理キーワード集2027では[**5.6 システム安全工学手法**](/docs/pe-comprehensive-management-keyword-2027#56-システム安全工学手法)に位置づけられる。
+
+手順や機器の改善は安全性を高めるが、改修費と再教育の時間がかかる。接点の一つを直すと別の接点に新しい負担が出ることがある（表示を増やして見落としが増えるなど）ため、変更後の確認まで計画する。
+
+<ExamPoint
+  summary="中央の本人と、S・H・E・周囲のLとの接点から要因を探る"
+  items={[
+    "要素はSoftware・Hardware・Environment・Liveware（本人と周囲の人）",
+    "m-SHELは管理（management）を加えた形",
+    "4Mは要因の分類、SHELLは接点の整合に注目する",
+    "個人の注意喚起で終えず、手順・機器・環境・体制を直す",
+  ]}
+/>
+
+<RelatedKeywords items={[
+  { label: "ヒューマンファクターズ", slug: "human-factors" },
+  { label: "4M分析", slug: "four-m-analysis" },
+  { label: "トライポッド理論", slug: "tripod-theory" },
+  { label: "人間工学の原則", slug: "ergonomic-principles" },
+  { label: "根本原因分析（RCA）", slug: "root-cause-analysis" },
+]} />
+
+## 参考資料
+
+- [ICAO SHELL Model](https://skybrary.aero/articles/icao-shell-model)（SKYbrary Aviation Safety）
+- [運輸安全マネジメント制度について（m-SHELモデル）](https://www.mlit.go.jp/kisha/kisha07/00/001023/06.pdf)（国土交通省）

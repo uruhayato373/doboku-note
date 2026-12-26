@@ -1,0 +1,62 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="区画B-2の5層の3記録の有無の表。4層目は転圧記録なし。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の工事）　区画 B-2</text>
+<text class="b" x="24" y="46" text-anchor="start">層ごとの記録の突き合わせ</text>
+<text class="b" x="130" y="76" text-anchor="middle">仕上り標高</text>
+<text class="b" x="220" y="76" text-anchor="middle">転圧回数</text>
+<text class="b" x="312" y="76" text-anchor="middle">密度試験</text>
+<text x="24" y="112" text-anchor="start">B-2-L5</text>
+<rect class="j" x="88" y="88" width="84" height="36" rx="4"/>
+<text x="130" y="111" text-anchor="middle">21.45</text>
+<rect class="j" x="178" y="88" width="84" height="36" rx="4"/>
+<text x="220" y="111" text-anchor="middle">6 回</text>
+<rect class="j" x="270" y="88" width="84" height="36" rx="4"/>
+<text x="312" y="111" text-anchor="middle">あり</text>
+<text x="24" y="156" text-anchor="start">B-2-L4</text>
+<rect class="j" x="88" y="132" width="84" height="36" rx="4"/>
+<text x="130" y="155" text-anchor="middle">21.17</text>
+<rect class="w" x="178" y="132" width="84" height="36" rx="4"/>
+<text x="220" y="155" text-anchor="middle">記録なし</text>
+<rect class="j" x="270" y="132" width="84" height="36" rx="4"/>
+<text x="312" y="155" text-anchor="middle">あり</text>
+<text x="24" y="200" text-anchor="start">B-2-L3</text>
+<rect class="j" x="88" y="176" width="84" height="36" rx="4"/>
+<text x="130" y="199" text-anchor="middle">20.89</text>
+<rect class="j" x="178" y="176" width="84" height="36" rx="4"/>
+<text x="220" y="199" text-anchor="middle">6 回</text>
+<rect class="j" x="270" y="176" width="84" height="36" rx="4"/>
+<text x="312" y="199" text-anchor="middle">あり</text>
+<text x="24" y="244" text-anchor="start">B-2-L2</text>
+<rect class="j" x="88" y="220" width="84" height="36" rx="4"/>
+<text x="130" y="243" text-anchor="middle">20.57</text>
+<rect class="j" x="178" y="220" width="84" height="36" rx="4"/>
+<text x="220" y="243" text-anchor="middle">6 回</text>
+<rect class="j" x="270" y="220" width="84" height="36" rx="4"/>
+<text x="312" y="243" text-anchor="middle">あり</text>
+<text x="24" y="288" text-anchor="start">B-2-L1</text>
+<rect class="j" x="88" y="264" width="84" height="36" rx="4"/>
+<text x="130" y="287" text-anchor="middle">20.28</text>
+<rect class="j" x="178" y="264" width="84" height="36" rx="4"/>
+<text x="220" y="287" text-anchor="middle">6 回</text>
+<rect class="j" x="270" y="264" width="84" height="36" rx="4"/>
+<text x="312" y="287" text-anchor="middle">あり</text>
+<text x="24" y="332" text-anchor="start">L4 の日報は区画 B-1 の記入だけで、B-2 は空</text>
+<text class="s" x="24" y="352" text-anchor="start">L2 は 6 回の記入で、稼働は 25 分</text>
+<rect class="j" x="24" y="376" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="386" text-anchor="start">記録がある</text>
+<rect class="w" x="24" y="394" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="404" text-anchor="start">記録が無い</text>
+<text class="s" x="24" y="452" text-anchor="start">記録が無い欄は「0 回」でも「合格」でもない</text>
+</svg>

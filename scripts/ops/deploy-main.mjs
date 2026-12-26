@@ -3,6 +3,7 @@
 //
 //   npm run deploy:main             # 検査の完了を待って昇格し、本番を確かめる
 //   npm run deploy:main -- --dry-run # 昇格先と差分だけ出す
+//   ほかの引数（--help など）は何もせず exit 2。無視すると、使い方を見るつもりで本番へ出る（2026-12-25）
 //
 // 途中の失敗で必ず止まり、exit 0 は「本番の確認まで通った」ときだけ。手で連結したコマンドは、
 // push の失敗の後も本番確認が旧版に対して緑を出す（2026-11-05 の事故。経緯は feedback_shell_fail_fast）。
@@ -20,6 +21,11 @@ const GATE = 'Pre-merge check (quality audit + build)';
 const DEPLOY = 'cloudflare-deploy.yml';
 const SSR_STEP = 'Verify production SSR'; // cloudflare-deploy.yml のステップ名
 const REPO_URL = 'https://github.com/uruhayato373/doboku-note.git';
+const unknown = process.argv.slice(2).filter((arg) => arg !== '--dry-run');
+if (unknown.length) {
+  console.error(`[deploy-main] 知らない引数: ${unknown.join(' ')}（使えるのは --dry-run だけ）。何もせず終える`);
+  process.exit(2);
+}
 const dryRun = process.argv.includes('--dry-run');
 
 function run(cmd, args, { allowFail = false } = {}) {

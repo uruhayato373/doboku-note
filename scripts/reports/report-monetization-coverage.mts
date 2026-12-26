@@ -46,6 +46,8 @@ import { resolveHubCta } from "../../src/lib/hub-cta.ts";
 import { getMagazine, NOTE_MAGAZINES } from "../../src/lib/note-magazines.ts";
 import { sidebarProduct } from "../../src/lib/sidebar-discovery.ts";
 import { resolvePlacements } from "../../src/lib/affiliate-placement.ts";
+import { summarizeUncovered } from "../lib/monetization-uncovered.mjs";
+import examLinks from "../../config/standards-exam-links.json" with { type: "json" };
 
 const ROOT = process.cwd(); // root-ok: テストが一時ディレクトリを cwd にして実行する
 const OUT_DIR = join(ROOT, datasetDir("analysis.monetization-coverage"));
@@ -402,6 +404,11 @@ const coverage = {
 if (coverage.trafficRows === 0 || coverage.matchedTrafficRows === 0) {
   throw new Error(`収益導線の集計不成立: GA4入力 ${coverage.trafficRows} URL / 照合 ${coverage.matchedTrafficRows} URL`);
 }
+// 対象外の URL を「導線ゼロ」と読まないよう、対象外の理由で分ける（DN-1519）
+const uncovered = summarizeUncovered(coverage.unmatchedTrafficPages, traffic, {
+  linkedChapters: new Set(examLinks.entries.map((e) => e.article.split("-").slice(0, 2).join("-"))),
+  unlistedCategories: new Set(Object.values(metaIndex).map((m) => m.category).filter((c) => getCategoryBySlug(c)?.visible === false)),
+});
 const ctr = (clicks: number | null, users: number) =>
   clicks === null ? "n.d." : users > 0 ? `${((clicks / users) * 100).toFixed(1)}%` : "—";
 const noteLabel = (r: Row) => (r.noteCta.length ? r.noteCta.join("+") : "—");
@@ -423,6 +430,17 @@ lines.push(
     `　/　**note 導線ゼロ**（アフィリのみ）: **${noteOnlyGaps.length}**`,
 );
 lines.push("");
+
+if (coverage.unmatchedTrafficPages.length) {
+  lines.push(`### 集計対象外 ${coverage.unmatchedTrafficPages.length} URL の内訳（うち基準書 ${uncovered.standards}）`);
+  lines.push("");
+  lines.push("| 理由 | URL数 | 利用者の多いページ |");
+  lines.push("|---|--:|---|");
+  for (const k of uncovered.kinds) if (k.urls) lines.push(`| ${k.reason} | ${k.urls} | ${k.topPages.slice(0, 2).map((p) => `\`${p.page.slice(0, 70)}\`（${p.users}）`).join("、")} |`);
+  lines.push("");
+  lines.push("> 対象外は「導線ゼロ」ではない。「判定不能」は条文と設問の照合がまだという意味で、案内を足す根拠にはしない。");
+  lines.push("");
+}
 
 if (gaps.length) {
   lines.push(`### 要対応ギャップ（高流入 × 無導線）`);

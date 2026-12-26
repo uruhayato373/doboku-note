@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="適用基準、対象の数、入力条件、抜き取り計算、判定の順に確かめ、合わないときは前の段へ戻る流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.m{stroke:#555;stroke-width:1;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　照合の順番</text>
+<rect class="k" x="40" y="44" width="240" height="52" rx="4"/>
+<text class="b" x="160" y="67" text-anchor="middle">適用基準</text>
+<text class="s" x="160" y="85" text-anchor="middle">版と指示の記録</text>
+<line class="n" x1="160" y1="96" x2="160" y2="116"/>
+<polygon points="155,115 165,115 160,123" fill="#2e6da4"/>
+<rect class="k" x="40" y="124" width="240" height="52" rx="4"/>
+<text class="b" x="160" y="147" text-anchor="middle">対象の数</text>
+<text class="s" x="160" y="165" text-anchor="middle">一覧と結果を突き合わせる</text>
+<line class="n" x1="160" y1="176" x2="160" y2="196"/>
+<polygon points="155,195 165,195 160,203" fill="#2e6da4"/>
+<rect class="k" x="40" y="204" width="240" height="52" rx="4"/>
+<text class="b" x="160" y="227" text-anchor="middle">入力条件</text>
+<text class="s" x="160" y="245" text-anchor="middle">図面と計算書を照合</text>
+<line class="n" x1="160" y1="256" x2="160" y2="276"/>
+<polygon points="155,275 165,275 160,283" fill="#2e6da4"/>
+<rect class="k" x="40" y="284" width="240" height="52" rx="4"/>
+<text class="b" x="160" y="307" text-anchor="middle">抜き取り計算</text>
+<text class="s" x="160" y="325" text-anchor="middle">境界に近い橋脚から</text>
+<line class="n" x1="160" y1="336" x2="160" y2="356"/>
+<polygon points="155,355 165,355 160,363" fill="#2e6da4"/>
+<rect class="j" x="40" y="364" width="240" height="52" rx="4"/>
+<text class="b" x="160" y="387" text-anchor="middle">判定</text>
+<text class="s" x="160" y="405" text-anchor="middle">根拠と値の出所を残す</text>
+<path d="M 280 310 L 326 310 L 326 70 L 290 70" fill="none" stroke="#d4a017" stroke-width="1.5"/>
+<polygon points="289,65 289,75 281,70" fill="#d4a017"/>
+<text class="s" x="336" y="170" text-anchor="start">合わな</text>
+<text class="s" x="336" y="186" text-anchor="start">ければ</text>
+<text class="s" x="336" y="202" text-anchor="start">戻る</text>
+<rect class="k" x="20" y="462" width="14" height="14" rx="4"/>
+<text class="s" x="40" y="474" text-anchor="start">確認の段</text>
+<rect class="j" x="120" y="462" width="14" height="14" rx="4"/>
+<text class="s" x="140" y="474" text-anchor="start">結論</text>
+<line x1="200" y1="469" x2="224" y2="469" stroke="#d4a017" stroke-width="1.5"/>
+<text class="s" x="230" y="474" text-anchor="start">前の段へ戻る</text>
+</svg>

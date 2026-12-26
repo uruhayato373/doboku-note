@@ -1,0 +1,54 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="横断図に民地側端、通る帯の車道側端、縁石天端、車道面の4点を示し、平面図に測点を3つ置いた図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:14px;fill:#222}
+.s{font-size:13px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.jl{stroke:#3a7d44;stroke-width:3;fill:none}
+.rl{stroke:#b22234;stroke-width:3;fill:none}
+.kl{stroke:#2e6da4;stroke-width:2;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">高さは4点を同じ基準面で取る</text>
+<text class="s" x="20" y="46" text-anchor="start">横断の模式図（マウントアップ形。左が民地）</text>
+<path class="j" d="M 40 130 L 250 150 L 250 220 L 40 220 Z"/>
+<rect class="g" x="250" y="150" width="20" height="70" rx="0"/>
+<rect class="g" x="270" y="190" width="110" height="30" rx="0"/>
+<line class="d" x1="40" y1="130" x2="40" y2="101"/>
+<circle class="k" cx="40" cy="88" r="13"/>
+<text class="b" x="40" y="93" text-anchor="middle">1</text>
+<line class="d" x1="232" y1="148" x2="222" y2="101"/>
+<circle class="k" cx="222" cy="88" r="13"/>
+<text class="b" x="222" y="93" text-anchor="middle">2</text>
+<line class="d" x1="260" y1="150" x2="272" y2="101"/>
+<circle class="k" cx="272" cy="88" r="13"/>
+<text class="b" x="272" y="93" text-anchor="middle">3</text>
+<line class="d" x1="330" y1="190" x2="330" y2="101"/>
+<circle class="k" cx="330" cy="88" r="13"/>
+<text class="b" x="330" y="93" text-anchor="middle">4</text>
+<line class="n" x1="20" y1="220" x2="380" y2="220"/>
+<text class="s" x="20" y="240" text-anchor="start">基準面</text>
+<text class="s" x="40" y="268" text-anchor="start">1 民地側の端　2 通る帯の車道側の端</text>
+<text class="s" x="40" y="288" text-anchor="start">3 縁石の天端　4 車道面</text>
+<text class="s" x="20" y="308" text-anchor="start">緑＝歩道（通る帯）　青＝番号と乗入れ部　灰＝他</text>
+<text class="b" x="20" y="330" text-anchor="start">平面：測点を延長方向に3つ置く</text>
+<rect class="g" x="30" y="345" width="340" height="24" rx="0"/>
+<text class="s" x="36" y="362" text-anchor="start">民地</text>
+<rect class="j" x="30" y="369" width="340" height="60" rx="0"/>
+<rect class="k" x="190" y="369" width="100" height="60" rx="0"/>
+<text class="s" x="240" y="404" text-anchor="middle">乗入れ部</text>
+<rect class="g" x="30" y="429" width="340" height="24" rx="0"/>
+<text class="s" x="36" y="446" text-anchor="start">車道</text>
+<line class="rl" x1="90" y1="369" x2="90" y2="429"/>
+<text class="s" x="90" y="474" text-anchor="middle">始点</text>
+<line class="rl" x1="140" y1="369" x2="140" y2="429"/>
+<text class="s" x="140" y="474" text-anchor="middle">中間</text>
+<line class="rl" x1="190" y1="369" x2="190" y2="429"/>
+<text class="s" x="190" y="474" text-anchor="middle">終点</text>
+<text class="s" x="20" y="495" text-anchor="start">赤線＝横断図を描く位置（間隔は模式）</text>
+</svg>

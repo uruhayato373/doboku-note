@@ -6,6 +6,7 @@ import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
 import { BODY_LINK_CLICK_EVENT, bodyLinkOf } from "@/lib/body-link.mjs";
 import { noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
+import { isSameSubjectProduct, subjectLeadLabel } from "@/lib/subject-lead-experiment.mjs";
 import {
   PRODUCT_CLICK_EVENT,
   PRODUCT_IMPRESSION_DWELL_MS,
@@ -34,6 +35,13 @@ const noteBodyArmOf = (el: Element) => el.closest<HTMLElement>("[data-note-body-
 const placementOf = (el: Element) =>
   el.closest<HTMLElement>("[data-cta-placement]")?.dataset.ctaPlacement || "(unknown)";
 
+/** DN-1437: 対象ページ（data-subject-lead-page）で割当があるときだけ、案と科目を返す。control のページも数える */
+function subjectLeadOf(): { arm: string; subject: string } | null {
+  const arm = document.documentElement.dataset.subjectLead;
+  const subject = document.querySelector<HTMLElement>("[data-subject-lead-page]")?.dataset.subjectLeadPage;
+  return arm && subject ? { arm, subject } : null;
+}
+
 function experimentContext(el: HTMLElement): { variant: string; program: string } | null {
   const owner = el.dataset.cta === "affiliate" ? el : document.querySelector<HTMLElement>(`[data-cta-experiment="${AFFILIATE_EXPERIMENT_ID}"][data-cta-variant]`);
   if (owner?.dataset.ctaExperiment !== AFFILIATE_EXPERIMENT_ID || !owner.dataset.ctaVariant) return null;
@@ -45,6 +53,11 @@ function experimentContext(el: HTMLElement): { variant: string; program: string 
  */
 export default function AnalyticsProvider() {
   const pathname = usePathname();
+
+  useEffect(() => {
+    const lead = subjectLeadOf();
+    if (lead) gtag.event({ action: "subject_lead_view", category: "subject-lead", label: subjectLeadLabel(lead.arm, lead.subject, "page") });
+  }, [pathname]);
 
   // ページの移動（App Router のクライアント遷移）の page_view は GA4 の拡張計測が URL の変化から送る。
   // ここから送ると二重に数える（DN-1472 で実測）。
@@ -114,6 +127,13 @@ export default function AnalyticsProvider() {
           ...(kind === "affiliate" ? affiliateParams(anchor) : {}),
           cta_placement: el.dataset.ctaPlacement || (kind === "nav" && anchor.dataset.thumb ? `thumb-${anchor.dataset.thumb}` : kind === "nav" ? "text" : "(unknown)"),
         },
+      });
+      const lead = kind === "note" || kind === "nav" ? subjectLeadOf() : null;
+      const productId = (anchor.dataset.ctaLabel || el.dataset.ctaLabel || "").split(":")[0];
+      if (lead && (kind === "nav" || isSameSubjectProduct(lead.subject, productId))) gtag.event({
+        action: kind === "note" ? "subject_lead_product_click" : "subject_lead_nav_click",
+        category: "subject-lead",
+        label: subjectLeadLabel(lead.arm, lead.subject, kind === "note" ? productId : "nav"),
       });
       const arm = kind === "note" ? noteBodyArmOf(el) : undefined;
       if (arm) gtag.event({

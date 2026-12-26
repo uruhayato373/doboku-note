@@ -23,6 +23,7 @@ test('概要欄生成は主CTAを一つにし、追加リンクが無い動画�
   const text = buildYoutubeFunnelDescription({ intro: '説明', promise: '学べる', primary: { label: '商品を見る', url: 'https://note.com/example' }, disclosure: '開示', credit: '音声：VOICEVOX:青山龍星', hashtags: '#試験対策' });
   assert.equal((text.match(/https?:\/\//g) ?? []).length, 1);
   assert.ok(text.indexOf('商品を見る') < text.indexOf('学べる'));
+  assert.deepEqual(text.split('\n').slice(0, 3), ['説明', '▼ 商品を見る', 'https://note.com/example']);
 });
 
 test("主CTAがサイト記事の概要欄は、先頭のリンクがその記事であれば通す（DN-1004）", () => {

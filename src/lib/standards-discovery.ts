@@ -1,6 +1,6 @@
 import 'server-only';
 
-import type { DocMeta } from '@/lib/docs';
+import { getAllDocsMeta, type DocMeta } from '@/lib/docs';
 import { getAllTopics, getTopicDocs, type Topic } from '@/lib/topics';
 import { getStandardDocument, getStandardsCatalog, type StandardDocument } from '@/lib/standards';
 import { getStandardChapter, getStandardChapters, standardChapterPath, type StandardChapter } from '@/lib/standards-articles';
@@ -74,6 +74,23 @@ function publishedTopicDocs(topic: Topic): DocMeta[] {
 }
 
 export type StandardRelatedDocs = { practice: DocMeta[]; exam: DocMeta[] };
+
+/** 章の主題をそのまま扱う実務の記事。テーマからの自動の選び方では先頭に来ないので指定する。未公開の記事は getAllDocsMeta に無いので出ない */
+const CHAPTER_PRACTICE_SLUGS: Record<string, string[]> = {
+  'kanto/manual/1-2': ['civil-practice-construction-system-ledger-entries', 'civil-practice-worker-roster-entries'],
+  'kanto/manual/2-1': ['civil-practice-construction-system-ledger-entries', 'civil-practice-construction-system-diagram', 'civil-practice-worker-roster-entries'],
+  'kanto/manual/2-3': ['civil-practice-construction-system-diagram', 'civil-practice-construction-system-ledger-entries'],
+};
+
+/** 章に添える記事。章に指定した実務の記事を先に置き、残りをテーマから選ぶ */
+export function getStandardChapterRelatedDocs(document: StandardDocument, chapter: StandardChapter, limit = 3): StandardRelatedDocs {
+  const related = getStandardRelatedDocs(getStandardChapterTopics(chapter), limit);
+  const slugs = CHAPTER_PRACTICE_SLUGS[`${document.agencyId}/${document.documentId}/${chapter.chapterId}`];
+  if (!slugs) return related;
+  const docs = getAllDocsMeta();
+  const pinned = slugs.map((slug) => docs.find((doc) => doc.slug === slug)).filter((doc): doc is DocMeta => Boolean(doc));
+  return { ...related, practice: [...pinned, ...related.practice.filter((doc) => !pinned.includes(doc))].slice(0, limit) };
+}
 
 /**
  * テーマの記事を、実務と試験対策に分けて各 limit 件。公開中のものだけ。

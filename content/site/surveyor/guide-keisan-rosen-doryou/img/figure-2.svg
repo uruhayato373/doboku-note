@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="距離0メートルの切土9平方メートルから距離20メートルの盛土6平方メートルへ直線で変わる区間。12メートルで面積がゼロになり、切土54立方メートルと盛土24立方メートルに分かれる" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="13" fill="#1a3a5c">
+<text x="200" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">面積がゼロの位置で区間を分ける</text>
+<polygon points="60,210 60,84 228,210" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/>
+<polygon points="228,210 340,210 340,294" fill="#d0e8d0" stroke="#3a7d44" stroke-width="2"/>
+<line x1="40" y1="210" x2="362" y2="210" stroke="#555"/>
+<text x="54" y="74">切土 9 m²</text><text x="340" y="316" text-anchor="end">盛土 6 m²</text>
+<text x="60" y="230" fill="#555">0 m</text><circle cx="228" cy="210" r="5" fill="#b22234"/><text x="236" y="186" text-anchor="start" font-weight="bold" fill="#b22234">x ＝ 12 m</text><text x="340" y="202" text-anchor="end" fill="#555">20 m</text>
+<text x="102" y="180" text-anchor="middle" font-weight="bold">54 m³</text><text x="306.40000000000003" y="240" text-anchor="middle" font-weight="bold">24 m³</text>
+<rect x="14" y="340" width="372" height="56" rx="8" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="28" y="364" font-weight="bold">切土（地山）</text><text x="28" y="385">9 ÷ 2 × 12 ＝ 54 m³</text>
+<rect x="14" y="408" width="372" height="56" rx="8" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="28" y="432" font-weight="bold">盛土（締固め後）</text><text x="28" y="453">6 ÷ 2 × 8 ＝ 24 m³</text>
+<text x="200" y="488" text-anchor="middle" fill="#555">面積が距離に対して直線で変化する仮定</text>
+</svg>

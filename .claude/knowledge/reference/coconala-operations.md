@@ -145,6 +145,7 @@ title: ココナラ運用 SSOT（受注・KPI・カタログ整合）
 | `deliveredAt` | 納品した日時（ISO）。未納品は null |
 | `artifacts` | 納品した成果物 `[{ file, sha256, builtAt }]`。**どの版を送ったかを特定するため** |
 | `tensakuMinutes` | 最終赤入れの所要時間（工数の実測・定員判断の根拠）。C系 PDF は null |
+| `works` | 添削 1 本ごとの記録 `[{ kind: first/resubmit, receivedAt, dueAt, returnedAt, minutes }]`。**答案を受け取った時点で 1 行足し**（`dueAt` は出品の納期を受領から数える・`returnedAt` と `minutes` は null）、返却したら 2 欄を埋める。書き直しは `resubmit` で別の行。測り忘れは null のまま（0 や推定を入れない）。`replyDueAt`（連絡の期限）と `dueAt`（返却の期限）は別。集計は `npm run coconala-workload`（単発と月額を分け、3 本に満たない群は中央値を出さない） |
 | `verdict` | 任意。添削・診断の判定 `{ overall: A/B/C, axes?: { 観点名: A/B/C } }`。納品のたびに書く。`grade`（級）とは別の欄。観点名は各運用テンプレの判定の典型例の表のとおり |
 | `needs` | 任意。納品文で聞いたニーズの質問と回答 `[{ askedOn, answeredOn（答えなしは null）, interest: yes/maybe/no, perMonth, acceptablePriceYen, note }]`。購入者の文面は写さず、`note` は個人が分からない要旨だけ。月次レビューが `npm run coconala-needs -- --month YYYY-MM` で件数と中央値だけを読む（質問が 0 件の月は「聞いていない」で、需要なしとは読まない） |
 | `rating` | 出品者→購入者の評価を送ったら記録 `{ providerRatedAt, stars{overall,demand,communication,schedule}, commentChars, comment, dueAt, verified }`。公開・取消不可なので**送った文面そのもの**を残す |
@@ -445,7 +446,7 @@ npm run coconala-rate-buyer -- <talkroomId> <コメントtxt> --submit   # 送�
 3. 判定:
    - **撤退ライン**: 出品4週で S2 受注3件未満 → 投資停止・看板維持のみ（キット §6）
    - **価格引き上げ**: 4週で S1+S2 合計5件以上 → S2 の引き上げを検討（評価20件が目安）
-   - **工数警告**: `tensakuMinutes` 平均が30分超 → `weeklyCapacity` 引き下げ
+   - **工数警告**: `npm run coconala-workload` の中央値が30分超 → `weeklyCapacity` 引き下げ（「実測不足」のときは判定しない）
    - **満枠**: 当週受注が `weeklyCapacity` 到達 → `status: 'full'` flip を提案
 4. 売上は月次で `data/coconala/orders.json`（closed）→ `data/note/sales.json` へ転記（`coconala:<id>`・[sales-tracking.md](sales-tracking.md)）
 

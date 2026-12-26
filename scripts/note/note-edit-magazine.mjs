@@ -35,6 +35,7 @@ import { assertAccountGate, launchNoteContext } from '../lib/note-browser.mjs';
 import { NOTE_CREATOR as CREATOR } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { curlJson as apiCurlJson } from '../lib/note-api.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 
 // ---- args ----
@@ -142,6 +143,7 @@ try {
     for (const n of notes) {
       if (String(n.price) === articlePrice) { console.log(`  ${n.key}: 既に¥${articlePrice} (skip)`); continue; }
       try {
+        await requireNoStrayDraft(ctx, n.key);
         await page.goto(`https://editor.note.com/notes/${n.key}/edit/`, { waitUntil: 'networkidle', timeout: 45000 });
         await page.waitForTimeout(3000);
         await page.locator('button:has-text("公開に進む")').first().click();

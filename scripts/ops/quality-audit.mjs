@@ -300,7 +300,7 @@ export const CHECKS = [
   { id: 'note-funnel', npm: 'check-note-funnel', timeout: 90_000, ci: true },
   { id: 'cta-surfaces', npm: 'check-cta-surfaces', timeout: 120_000, ci: true, note: 'サイトの広い面（資格トップ・横の欄・記事末のタイル・/links の先頭）の案内先の台帳（site-cta-surfaces.json）: 資格の行の漏れ・商品の公開・試験日の行事と窓の重なり・もくじの有無・コードの直書き（DN-1223）' },
   { id: 'magazine-cta-reachability', npm: 'check-magazine-cta:ci', timeout: 120_000, ci: true, note: '公開マガジンがサイト内で 1 面以上 CTA として出るか（top / 中間CTA / MagazineCard）と、1級・2級土木の公開記事に CTA ゼロのページが無いか。baseline 外の新規 0 面・ゼロページで落ちる' },
-  { id: 'note-hashtags', npm: 'check-note-hashtags', timeout: 90_000, ci: true, note: 'note 記事ハッシュタグ 90 個以上（全量 backstop・pre-commit は staged のみ）' },
+  { id: 'note-hashtags', npm: 'check-note-hashtags', timeout: 90_000, ci: true, note: 'note 記事ハッシュタグ 20 個以上（全量 backstop・pre-commit は staged のみ）' },
   { id: 'note-boundary', npm: 'check-note-boundary', timeout: 90_000, ci: true, note: 'paid published 記事の有料境界(paidBoundary)解決可能性（全ロック/漏洩の RULE_GAP 再発防止・全量）' },
   { id: 'rccm-essay', npm: 'check-rccm-essay', timeout: 60_000, ci: true, note: 'RCCM 問題III 模範論文の出題条件（1,200〜1,600 字・指定用語「」4 語以上・問題再現節なし・paidBoundary 実在）。対象 0 件は exit 2＝検査不成立で赤（記事が 1 本も無い状態で緑にしない）' },
   { id: 'cce-essay', npm: 'check-cce-essay', timeout: 60_000, ci: true, note: 'コンクリート主任技士 小論文の模範答案の型（SSOT cce-essay-history.json の answerModel＝(1)〜(4)・字数帯・出題年一致。テーマ別は (3) に8立場、立場別は1立場で同テーマの (1)(4) 同文を H12 で止める）と、サイト/note の出題履歴ブロックが SSOT の生成結果と一致するか。対象 0 件は exit 2＝検査不成立' },

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="要求性能の整理から、特定材料の理由の有無で分かれ、特記と積算を照合する流れの自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.e{stroke:#b22234;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　指定と単価を突き合わせる順</text>
+<rect class="k" x="40" y="38" width="320" height="56" rx="5"/>
+<text class="b" x="200" y="60" text-anchor="middle">要求性能を書き出す</text>
+<text class="s" x="200" y="80" text-anchor="middle">床版の状態と施工条件から</text>
+<line class="l" x1="200" y1="94" x2="200" y2="110"/>
+<path d="M195 109 L200 116 L205 109 Z" fill="#555"/>
+<rect class="k" x="40" y="116" width="320" height="56" rx="5"/>
+<text class="b" x="200" y="138" text-anchor="middle">特定の材料が必要な理由はあるか</text>
+<text class="s" x="200" y="158" text-anchor="middle">補強材の併用などの設計条件</text>
+<line class="l" x1="110" y1="172" x2="110" y2="200"/>
+<path d="M105 199 L110 206 L115 199 Z" fill="#555"/>
+<line class="l" x1="290" y1="172" x2="290" y2="200"/>
+<path d="M285 199 L290 206 L295 199 Z" fill="#555"/>
+<text x="118" y="192" text-anchor="start">ある</text>
+<text x="298" y="192" text-anchor="start">ない</text>
+<rect class="w" x="24" y="206" width="170" height="86" rx="5"/>
+<text class="b" x="109" y="230" text-anchor="middle">材料を特記に明記</text>
+<text x="109" y="252" text-anchor="middle">理由を記録する</text>
+<text class="s" x="109" y="272" text-anchor="middle">積算も同じ材料</text>
+<rect class="j" x="206" y="206" width="170" height="86" rx="5"/>
+<text class="b" x="291" y="230" text-anchor="middle">要求性能を満たす</text>
+<text x="291" y="250" text-anchor="middle">候補を経済性で比較</text>
+<text class="s" x="291" y="272" text-anchor="middle">材料は指定しない</text>
+<line class="l" x1="109" y1="292" x2="109" y2="316"/>
+<path d="M104 315 L109 322 L114 315 Z" fill="#555"/>
+<line class="l" x1="291" y1="292" x2="291" y2="316"/>
+<path d="M286 315 L291 322 L296 315 Z" fill="#555"/>
+<rect class="g" x="40" y="322" width="320" height="56" rx="5"/>
+<text class="b" x="200" y="344" text-anchor="middle">特記・積算・図面が同じかを照合</text>
+<text class="s" x="200" y="364" text-anchor="middle">受注者の使用材料も確かめる</text>
+<rect class="w" x="24" y="396" width="16" height="12" rx="2"/>
+<text class="s" x="48" y="407" text-anchor="start">黄　理由があって指定する場合</text>
+<rect class="j" x="24" y="420" width="16" height="12" rx="2"/>
+<text class="s" x="48" y="431" text-anchor="start">緑　理由が無く、比較して選ぶ場合</text>
+<text class="s" x="24" y="462" text-anchor="start">青は共通の確認、灰は仕上げの照合</text>
+</svg>

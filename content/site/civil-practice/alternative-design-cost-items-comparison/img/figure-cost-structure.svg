@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="請負工事費の構成を直接工事費から消費税まで積み上げ、用地・補償・維持管理は別枠に置いた図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="24" y="20" text-anchor="start">請負工事費の構成（国の積算要領の区分）</text>
+<rect class="k" x="24" y="32" width="352" height="40" rx="5"/>
+<text class="b" x="200.0" y="49.0" text-anchor="middle">直接工事費</text>
+<text class="s" x="200.0" y="65.0" text-anchor="middle">材料費・労務費・直接経費</text>
+<rect class="k" x="24" y="76" width="352" height="40" rx="5"/>
+<text class="b" x="200.0" y="93.0" text-anchor="middle">共通仮設費</text>
+<text class="s" x="200.0" y="109.0" text-anchor="middle">事業損失防止施設費などを含む</text>
+<text class="s" x="200" y="132" text-anchor="middle">ここまでが純工事費</text>
+<rect class="k" x="24" y="140" width="352" height="40" rx="5"/>
+<text class="b" x="200.0" y="157.0" text-anchor="middle">現場管理費</text>
+<text class="s" x="200.0" y="173.0" text-anchor="middle">通常の事業損失の補償費を含む</text>
+<text class="s" x="200" y="196" text-anchor="middle">ここまでが工事原価</text>
+<rect class="k" x="24" y="204" width="352" height="30" rx="5"/>
+<text class="b" x="200.0" y="223.0" text-anchor="middle">一般管理費等</text>
+<text class="s" x="200" y="249" text-anchor="middle">ここまでが工事価格</text>
+<rect class="w" x="24" y="256" width="352" height="30" rx="5"/>
+<text class="b" x="200.0" y="275.0" text-anchor="middle">消費税等相当額</text>
+<text class="s" x="200" y="304" text-anchor="middle">ここまでが請負工事費</text>
+<text class="b" x="24" y="336" text-anchor="start">工事費の外に置いて別に数える費用</text>
+<rect class="r" x="24" y="346" width="352" height="30" rx="5"/>
+<text class="b" x="200.0" y="365.0" text-anchor="middle">用地費・補償費（用地に関するもの）</text>
+<rect class="r" x="24" y="380" width="352" height="30" rx="5"/>
+<text class="b" x="200.0" y="399.0" text-anchor="middle">維持管理費</text>
+<rect class="r" x="24" y="414" width="352" height="30" rx="5"/>
+<text class="b" x="200.0" y="433.0" text-anchor="middle">構造物の更新費</text>
+<rect class="k" x="24" y="458" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="468" text-anchor="start">工事原価と一般管理費</text>
+<rect class="w" x="190" y="458" width="12" height="12" rx="5"/>
+<text class="s" x="210" y="468" text-anchor="start">税</text>
+<rect class="r" x="24" y="478" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="488" text-anchor="start">工事費に入らない別枠</text>
+</svg>

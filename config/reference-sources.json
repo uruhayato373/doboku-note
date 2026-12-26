@@ -7026,7 +7026,7 @@
     },
     {
       "id": "mlit-survey-work-regulation-standard",
-      "title": "作業規程の準則（平成20年国土交通省告示第413号・令和7年3月31日一部改正）（国土地理院掲載）",
+      "title": "作業規程の準則（平成20年国土交通省告示第413号・令和8年12月3日一部改正）（国土地理院掲載）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
@@ -7053,7 +7053,7 @@
     },
     {
       "id": "gsi-public-survey-result-revision-manual",
-      "title": "公共測量成果改定マニュアル（国土地理院技術資料 A1-No.337・令和7年4月）",
+      "title": "公共測量成果改定マニュアル（国土地理院技術資料 A1-No.337・令和8年12月）",
       "class": "external-primary",
       "origin": {
         "kind": "external",
@@ -9357,15 +9357,6 @@
       }
     },
     {
-      "id": "mlit-shikoku-ground-deformation-survey-guideline-2018",
-      "title": "地盤変動影響調査算定要領（平成30年掲載版・国土交通省 四国地方整備局）",
-      "class": "external-primary",
-      "origin": {
-        "kind": "external",
-        "url": "https://www.skr.mlit.go.jp/youti/kankeigyoumu/kouson/jibanhendou.pdf"
-      }
-    },
-    {
       "id": "mlit-water-depletion-damage-procedure",
       "title": "公共事業に係る工事の施行に起因する水枯渇等により生ずる損害等に係る事務処理要領（平成15年7月11日改正・国土交通省）",
       "class": "external-primary",
@@ -9474,10 +9465,7 @@
             "expectedPdfPages": 649,
             "section": "全巻"
           }
-        ],
-        "ocrPending": {
-          "backlogId": "DN-1358"
-        }
+        ]
       },
       "notes": "2026-12-02 に Google Drive の参考資料/資格試験/測量士(補) から原資料PDF/書籍 へコピーして登録。画像だけのPDF（機械OCRのみ・内部利用）。"
     },
@@ -11766,6 +11754,546 @@
       }
     },
     {
+      "id": "mlit-river-sabo-standard-planning-basic-2025",
+      "title": "国土交通省 河川砂防技術基準 計画編（基本計画編）統合版 令和7年8月時点",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/keikaku/pdf/keikaku_kihon_all_2025.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-planning-facility-2025",
+      "title": "国土交通省 河川砂防技術基準 計画編（施設配置等計画編）統合版 令和7年8月時点",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/keikaku/pdf/keikaku_shisetsu_all_2025.pdf"
+      }
+    },
+    {
+      "id": "mlit-sediment-disaster-prevention-basic-guideline-2026",
+      "title": "土砂災害防止対策基本指針（令和8年5月21日 国土交通省告示第636号、国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sabo/content/002002165.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-15-geotech",
+      "title": "河川砂防技術基準 調査編 第15章 土質地質調査（平成26年4月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/15.pdf"
+      }
+    },
+    {
+      "id": "mlit-small-river-flood-hazard-map-guide-2023",
+      "title": "小規模河川の洪水浸水想定区域図作成の手引き（令和5年7月）国土交通省河川環境課水防企画室・国総研水害研究室",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nilim.go.jp/lab/rcg/newhp/seika.files/pdf/tebiki_4.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-02-02-rainfall",
+      "title": "河川砂防技術基準 調査編 第2章第2節 降水量等観測（令和4年6月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_02_02.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-03-hydrology",
+      "title": "河川砂防技術基準 調査編 第3章 水文解析（平成26年4月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/03.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-07-inundation",
+      "title": "河川砂防技術基準 調査編 第7章 氾濫解析（令和4年6月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_07.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-14-brackish",
+      "title": "河川砂防技術基準 調査編 第14章 汽水域・河口域の環境調査（平成26年4月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/14.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-11-environment",
+      "title": "河川砂防技術基準 調査編 第11章 河川環境調査（令和6年6月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_11.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-02-03-water-level",
+      "title": "河川砂防技術基準 調査編 第2章第3節 水位観測（令和4年6月版）国土交通省 水管理・国土保全局",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_02_03.pdf"
+      }
+    },
+    {
+      "id": "mlit-runoff-coefficient-notice-521-2004",
+      "title": "流出雨水量の最大値を算定する際に用いる土地利用形態ごとの流出係数を定める告示（平成16年国土交通省告示第521号）国土交通省",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/kasen/tokuteitoshikasen/pdf/12.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-design-01-04-revetment",
+      "title": "河川砂防技術基準 設計編 技術資料 第1章第4節 護岸・水制（令和5年10月、国土交通省水管理・国土保全局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/sekkei/pdf/sekkei_gijutsushiryou_01_04.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-18-landslide",
+      "title": "河川砂防技術基準 調査編 第18章 地すべり調査（令和5年5月、国土交通省水管理・国土保全局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_18.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-21-coast",
+      "title": "河川砂防技術基準 調査編 第21章 海岸調査（平成26年4月版、国土交通省水管理・国土保全局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/21.pdf"
+      }
+    },
+    {
+      "id": "mlit-tsunami-inundation-guide-2023",
+      "title": "津波浸水想定の設定の手引き Ver.2.11（2023年4月、国土交通省水管理・国土保全局海岸室・国土技術政策総合研究所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/sogoseisaku/point/content/001621078.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-19-steep-slope",
+      "title": "河川砂防技術基準 調査編 第19章 急傾斜地調査（令和5年5月、国土交通省水管理・国土保全局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_19.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-17-sabo",
+      "title": "河川砂防技術基準 調査編 第17章 砂防調査（令和5年5月、国土交通省水管理・国土保全局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_17.pdf"
+      }
+    },
+    {
+      "id": "pwri-levee-seepage-check-points-2014",
+      "title": "河川堤防の浸透に対する照査・設計のポイント（平成26年7月、独立行政法人土木研究所 地質・地盤研究グループ土質・振動チーム）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pwri.go.jp/team/smd/pdf/syousasekkei_point1407.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-crossing-culvert-structure-standard-2002",
+      "title": "「鉄道・道路等が河川を渡河するために設置する函渠（樋門・樋管を除く",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.nagano.lg.jp/gijukan/infra/kensetsu/gijutsu/documents/8-6kasen.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-structure-seismic-performance-guideline",
+      "title": "河川構造物の耐震性能照査指針・解説（国土交通省水管理・国土保全局治水課",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/bousai/wf_environment/structure/index3.html"
+      }
+    },
+    {
+      "id": "mlit-sluice-surrounding-levee-inspection-2012",
+      "title": "樋門等構造物周辺堤防詳細点検要領（平成24年5月、国土交通省水管理・国土保全局治水課）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/bousai/gijyutukaihatu/pdf/himon_nado_tenken_youryou_120517.pdf"
+      }
+    },
+    {
+      "id": "mic-mlit-bidding-contract-notice-2026-04",
+      "title": "公共工事の入札及び契約の適正化並びに円滑な施工確保に向けた取組について（令和8年4月8日・総行行第185号、国不入企第1号・総務省、国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/001072759.pdf"
+      }
+    },
+    {
+      "id": "mic-public-facility-management-project-2026",
+      "title": "公共施設等適正管理推進事業（令和8年度・総務省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/001066674.pdf"
+      }
+    },
+    {
+      "id": "hyogo-tsunami-infrastructure-plan-2015",
+      "title": "津波防災インフラ整備計画（平成27年6月・兵庫県）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://web.pref.hyogo.lg.jp/kk41/documents/tsunamibousai-infra.pdf"
+      }
+    },
+    {
+      "id": "mlit-single-item-slide-manual-2022",
+      "title": "工事請負契約書第26条第5項（単品スライド条項）運用マニュアル（案）（令和4年7月・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/content/001579320.pdf"
+      }
+    },
+    {
+      "id": "kobe-disaster-plan-common-2026",
+      "title": "神戸市地域防災計画 共通編（令和8年3月・神戸市防災会議）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kobe.lg.jp/documents/14602/20260424185233.pdf"
+      }
+    },
+    {
+      "id": "mlit-manhole-toilet-guideline-2025",
+      "title": "マンホールトイレ整備・運用のためのガイドライン 2025年版（令和7年10月・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/001964877.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-village-sewerage-stock-guide-2020",
+      "title": "漁業集落排水施設におけるストックマネジメントの手引き（案）（平成24年1月、令和2年3月一部改訂・水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_hourei/attach/pdf/index-104.pdf"
+      }
+    },
+    {
+      "id": "jfa-channel-siltation-guideline-2014",
+      "title": "航路・泊地埋没対策ガイドライン（平成26年3月・水産庁漁港漁場整備部）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/study/keikaku/pdf/150216_a.pdf"
+      }
+    },
+    {
+      "id": "jfa-stock-management-guideline-comparison-2024",
+      "title": "水産基盤施設ストックマネジメントのためのガイドライン（令和6年4月改訂・水産庁）新旧対照表",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/attach/pdf/index-209.pdf"
+      }
+    },
+    {
+      "id": "jfa-inspection-manual-reference-b-2020",
+      "title": "水産基盤施設の維持管理点検マニュアル 参考資料B 点検に活用できる調査技術の事例（令和2年9月・水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/attach/pdf/index-6.pdf"
+      }
+    },
+    {
+      "id": "mlit-maff-coastal-facility-maintenance-manual-2026",
+      "title": "海岸保全施設維持管理マニュアル（令和2年6月、令和8年3月一部変更）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/kaigan/ijikanrimanuR8.3.pdf"
+      }
+    },
+    {
+      "id": "mlit-coastal-facility-maintenance-manual-comparison-2026",
+      "title": "海岸保全施設維持管理マニュアル（令和2年6月、令和8年3月一部変更",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/kowan/content/001991598.pdf"
+      }
+    },
+    {
+      "id": "mlit-coastal-facility-maintenance-manual-appendix-2026",
+      "title": "海岸保全施設維持管理マニュアル（令和2年6月、令和8年3月一部変更",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/kowan/content/001991596.pdf"
+      }
+    },
+    {
+      "id": "mlit-port-seawall-tsunami-design-reference-2013",
+      "title": "港湾における防潮堤（胸壁）の耐津波設計ガイドライン 参考資料「防潮堤等の地震・津波による被災事例と耐津波設計を行う上での留意点」（平成25年11月、国土交通省港湾局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001020135.pdf"
+      }
+    },
+    {
+      "id": "mlit-port-revetment-seismic-reference-1-7-2018",
+      "title": "港湾における護岸等の耐震性調査・耐震改良のためのガイドライン 参考資料－1～7（平成30年6月、国土交通省港湾局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001239731.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-design-reference-part3-2025",
+      "title": "漁港・漁場の施設の設計参考図書 2023年版（2025年6月一部改訂）第3編 材料及び諸係数（水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sekkei_kaitei-97.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-design-reference-2023",
+      "title": "漁港・漁場の施設の設計参考図書 2023年版（2025年6月一部改訂・水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/sekkei_kaitei.html"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-design-reference-part9-2025",
+      "title": "漁港・漁場の施設の設計参考図書 2023年版（2025年6月一部改訂）第9編 漁港施設用地・第23編 防風施設（水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sekkei_kaitei-103.pdf"
+      }
+    },
+    {
+      "id": "mlit-port-revetment-seismic-guideline-2018",
+      "title": "港湾における護岸等の耐震性調査・耐震改良のためのガイドライン（平成30年6月、国土交通省港湾局）解説I",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001240456.pdf"
+      }
+    },
+    {
+      "id": "mlit-port-seawall-tsunami-design-guideline-2013",
+      "title": "港湾における防潮堤（胸壁）の耐津波設計ガイドライン（平成25年11月、国土交通省港湾局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001020134.pdf"
+      }
+    },
+    {
+      "id": "mlit-port-revetment-seismic-reference-8-2018",
+      "title": "港湾における護岸等の耐震性調査・耐震改良のためのガイドライン 参考資料－8 耐震改良工法の概要（平成30年6月の同ガイドラインの公表ページに掲載、国土交通省港湾局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001239732.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-design-reference-part22-2025",
+      "title": "漁港・漁場の施設の設計参考図書（2023年版、令和7年6月一部改訂）第22編漁港環境整備施設 第4章（水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sekkei_kaitei-116.pdf"
+      }
+    },
+    {
+      "id": "jfa-climate-adaptation-design-briefing-2023",
+      "title": "「漁港・漁場の施設の設計参考図書」改訂の説明会資料（令和5年、水産庁）のうち「漁港施設等における気候変動適応策の設計に係る手引き（暫定版）」の解説",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sekkei_kaitei-34.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-design-reference-part24-2025",
+      "title": "漁港・漁場の施設の設計参考図書（2023年版、令和7年6月一部改訂）第24編漁業集落環境整備施設（4章）（水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sekkei_kaitei-119.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-design-reference-coating-2023",
+      "title": "漁港・漁場の施設の設計参考図書（2023年版）資料篇第3編 材料及び諸係数 資料3.1 被覆防食法に用いる主な工法とその特徴（水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sekkei_kaitei-86.pdf"
+      }
+    },
+    {
+      "id": "nilim-permissible-overtopping-2006",
+      "title": "許容越波流量に関する資料（国土技術政策総合研究所資料 第312号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0312pdf/ks0312004.pdf"
+      }
+    },
+    {
+      "id": "jfa-resilient-fishing-community-guideline-2024",
+      "title": "災害に強い水産地域づくりガイドライン（令和5年3月、令和6年3月一部改訂）水産庁漁港漁場整備部",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/attach/pdf/index-185.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-earthquake-tsunami-basic-2014",
+      "title": "平成23年東日本大震災を踏まえた漁港施設の地震・津波対策の基本的な考え方（平成25年8月30日、最終改正 平成26年1月23日 25水港第2583号）水産庁漁港漁場整備部整備課長通知",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/attach/pdf/index-64.pdf"
+      }
+    },
+    {
+      "id": "jfa-tsunami-drift-prevention-design-guideline-2016",
+      "title": "漁港の津波漂流物対策施設設計ガイドライン（案）（平成28年12月）水産庁漁港漁場整備部",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_hourei/attach/pdf/index-23.pdf"
+      }
+    },
+    {
+      "id": "jfa-mlit-seawall-tsunami-design-concept-2015",
+      "title": "津波を考慮した胸壁の設計の考え方（暫定版）（平成27年11月）水産庁防災漁村課・国土交通省港湾局海岸・防災課",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_hourei/attach/pdf/index-22.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-coast-seismic-design-guideline-2010",
+      "title": "漁港海岸保全施設の耐震性能設計のガイドライン（案）（平成22年3月）水産庁漁港漁場整備部防災漁村課",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/taishin.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-permit-notice-2024",
+      "title": "漁港法における漁港の維持管理に係る許認可等の行政処分について（平成13年3月30日付け12水港第4829号水産庁長官通知、最終改正 令和6年3月27日付け5水港第2974号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sub60-27.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-function-enhancement-2026",
+      "title": "漁港機能増進事業（令和8年度予算の事業概要、水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/g_biki/hojo/r8/attach/pdf/260401_3-1.pdf"
+      }
+    },
+    {
+      "id": "env-road-noise-evaluation-manual-2015",
+      "title": "騒音に係る環境基準の評価マニュアル 道路に面する地域編（平成27年10月、環境省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.env.go.jp/air/noise/manual/index.html"
+      }
+    },
+    {
+      "id": "maff-subsidized-property-disposal-standard-2024",
+      "title": "補助事業等により取得し、又は効用の増加した財産の処分等の承認基準について（平成20年5月23日20経第385号、最終改正 令和6年12月25日・農林水産省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sub60-46.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-preservation-casebook-mooring-2018",
+      "title": "漁港施設機能保全対策事例集 第3章 係留施設（平成30年11月・水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/attach/pdf/index-66.pdf"
+      }
+    },
+    {
+      "id": "jfa-fishing-port-preservation-casebook-outer-2018",
+      "title": "漁港施設機能保全対策事例集 第2章（平成30年11月・水産庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_gideline/attach/pdf/index-69.pdf"
+      }
+    },
+    {
+      "id": "mlit-building-estimation-method-manual-2026-03",
+      "title": "営繕積算方式活用マニュアル（令和8年3月・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/gobuild/content/001733290.pdf"
+      }
+    },
+    {
       "id": "jfa-fisheries-infra-inspection-manual-2020",
       "title": "水産基盤施設の維持管理点検マニュアル（令和2年9月・水産庁漁港漁場整備部整備課）",
       "class": "external-primary",
@@ -11790,6 +12318,2241 @@
       "origin": {
         "kind": "external",
         "url": "https://www.mlit.go.jp/totikensangyo/const/content/001752849.xlsx"
+      }
+    },
+    {
+      "id": "mlit-lump-subcontract-prohibition-notice-2016",
+      "title": "一括下請負の禁止について（国土建第275号・平成28年10月14日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001203447.pdf"
+      }
+    },
+    {
+      "id": "mlit-road-work-safety-facility-standard-draft-2024",
+      "title": "道路工事保安施設設置基準（案）（令和6年2月・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.skr.mlit.go.jp/road/r6hoan.pdf"
+      }
+    },
+    {
+      "id": "mpd-road-use-permit-review-criteria",
+      "title": "審査基準 道路の使用の許可（警視庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/johokoukai_portal/shinsa_syobun/shinsa/kotsu.files/1_kotsu_013.pdf"
+      }
+    },
+    {
+      "id": "mhlw-overhead-line-clearance-guide",
+      "title": "架空電線等への接近による感電防止（職場のあんぜんサイト）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://anzeninfo.mhlw.go.jp/anzen/sai/taisaku/sai10-71-40-1.htm"
+      }
+    },
+    {
+      "id": "cbr-overhead-line-accident-prevention-manual-2020",
+      "title": "架空線等上空施設の事故防止マニュアル（案）（令和2年10月・中部地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/373183.pdf"
+      }
+    },
+    {
+      "id": "ktr-overhead-line-disaster-prevention-manual-2016",
+      "title": "公衆災害防止マニュアル（河川部運用案）架空線等上空施設編（平成28年12月・関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000662343.pdf"
+      }
+    },
+    {
+      "id": "mlit-ts-gnss-compaction-supervision-guide-2021",
+      "title": "TS・GNSSを用いた盛土の締固め管理の監督・検査要領（令和3年3月・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001612920.pdf"
+      }
+    },
+    {
+      "id": "mlit-ri-density-gauge-embankment-compaction-guide-1996",
+      "title": "RI計器を用いた盛土の締固め管理要領（案）（平成8年8月・近畿地方整備局掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.kkr.mlit.go.jp/plan/jigyousya/technical_information/gijutsukanri/hikkei_kouji/qgl8vl00000050p0-att/29.pdf"
+      }
+    },
+    {
+      "id": "building-standards-act-enforcement-order",
+      "title": "建築基準法施行令（昭和25年政令第338号・e-Gov法令検索）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://laws.e-gov.go.jp/law/325CO0000000338"
+      },
+      "egov": {
+        "lawId": "325CO0000000338"
+      }
+    },
+    {
+      "id": "nikkenren-pile-bearing-layer-confirmation-2017",
+      "title": "杭の施工管理における支持層到達の確認方法（既製コンクリート杭 埋込み工法・平成29年2月・日本建設業連合会）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nikkenren.com/publication/pdf/233/sijisou_kakunin.pdf"
+      }
+    },
+    {
+      "id": "saitama-bridge-design-guide-substructure-2021",
+      "title": "橋りょう設計の手引き 第2編 下部構造（令和3年3月・埼玉県県土整備部）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.saitama.lg.jp/documents/51755/r3tebiki_07_part2-6.pdf"
+      }
+    },
+    {
+      "id": "hrr-design-guide-bridge-chapter9",
+      "title": "設計要領 第9章 橋梁（北陸地方整備局・PDFは2022年4月作成）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.hrr.mlit.go.jp/gijyutu/kaitei/sekkei_r/02Split/09.pdf"
+      }
+    },
+    {
+      "id": "mlit-levee-road-dual-use-agreement-model-1972",
+      "title": "堤防と道路との兼用工作物管理協定（準則）について（昭和47年6月19日・建設省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/067/79000028/79000028.html"
+      }
+    },
+    {
+      "id": "mlit-levee-road-dual-use-agreement-notice-1974",
+      "title": "指定区間内の国道と堤防との兼用工作物管理協定の公示の取扱い（昭和49年3月4日 建設省道政発第17号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/076/79000313/79000313.html"
+      }
+    },
+    {
+      "id": "mlit-river-land-occupancy-rule-2016",
+      "title": "河川敷地占用許可準則（平成28年5月30日改正・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/hourei_tsutatsu/riyou/kasen_riyou/kyoka/h110805_jimujikan_h280530_kaisei.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-land-occupancy-bureau-notice-1999",
+      "title": "河川敷地の占用許可について（平成11年8月5日 河川局長通達）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/hourei_tsutatsu/riyou/kasen_riyou/kyoka/h110805_kyokutyou.pdf"
+      }
+    },
+    {
+      "id": "yodogawa-river-temporary-use-guide",
+      "title": "河川敷地におけるイベントなどの一時使用について（国土交通省 淀川河川事務所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.kkr.mlit.go.jp/yodogawa/use/process/bd083b0000002lox.html"
+      }
+    },
+    {
+      "id": "keihin-river-temporary-use-guide",
+      "title": "河川の一時使用について（国土交通省 京浜河川事務所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/keihin/keihin00450.html"
+      }
+    },
+    {
+      "id": "kofu-river-temporary-use-guide",
+      "title": "河川の一時使用について（国土交通省 甲府河川国道事務所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/koufu/koufu00715.html"
+      }
+    },
+    {
+      "id": "kanto-river-use-procedure-leaflet",
+      "title": "河川を利用するには手続きが必要となる場合があります（国土交通省 関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000866490.pdf"
+      }
+    },
+    {
+      "id": "kanto-river-flood-removal-plan-example",
+      "title": "洪水時における工作物の撤去計画書（記載例・国土交通省 関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000963436.pdf"
+      }
+    },
+    {
+      "id": "tonegawa-karyu-river-occupancy-documents",
+      "title": "許可申請書類（河川の占用・国土交通省 利根川下流河川事務所）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/tonege/tonege00078.html"
+      }
+    },
+    {
+      "id": "mlit-cofferdam-levee-standard-kinki",
+      "title": "仮締切堤設置基準（案）（国土交通省・近畿地方整備局掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.kkr.mlit.go.jp/plan/jigyousya/technical_information/gijutsukanri/hikkei_kouji/qgl8vl00000050p0-att/23-1.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-facility-operation-rule-standard-2019",
+      "title": "河川管理施設の操作規則の作成基準（令和元年6月改正・国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/kasen/pdf/sisetsusousa_kisokukijun.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-maintenance-river",
+      "title": "河川砂防技術基準 維持管理編（河川編）（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/ijikanri/kasen/pdf/ijikanri_honbun.pdf"
+      }
+    },
+    {
+      "id": "gsi-elevation-revision-2024",
+      "title": "全国の標高成果の改定（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/sokuchikijun/hyoko2024rev.html"
+      }
+    },
+    {
+      "id": "gsi-old-map-inspection",
+      "title": "旧版地図等の閲覧及び交付・提供（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/MAP/HISTORY/koufu.html"
+      }
+    },
+    {
+      "id": "gsi-map-photo-service",
+      "title": "地図・空中写真閲覧サービス（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://service.gsi.go.jp/map-photos/"
+      }
+    },
+    {
+      "id": "ota-gunma-statutory-external-property",
+      "title": "法定外公共物の工事・占用に関する公表資料（群馬県太田市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.ota.gunma.jp/uploaded/attachment/12559.pdf"
+      }
+    },
+    {
+      "id": "matsue-statutory-external-property-relocation",
+      "title": "法定外公共物の付替承認申請について（松江市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.matsue.lg.jp/material/files/group/98/2-1_tukekaesyounin-shinnsei.pdf"
+      }
+    },
+    {
+      "id": "matsue-statutory-external-property-abolition",
+      "title": "法定外公共物の用途廃止兼譲渡申請について（松江市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.matsue.lg.jp/material/files/group/98/48553227.pdf"
+      }
+    },
+    {
+      "id": "chikuma-abolition-guide",
+      "title": "用途廃止の手引き（千曲市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.chikuma.lg.jp/material/files/group/27/youtohaisi_manual.pdf"
+      }
+    },
+    {
+      "id": "kawasaki-road-property-disposal-guideline",
+      "title": "道路等の管理及び処分に関する事務処理要領（川崎市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/templates/outline/cmsfiles/contents/0000008/8282/youryou.pdf"
+      }
+    },
+    {
+      "id": "freelance-transaction-act",
+      "title": "特定受託事業者に係る取引の適正化等に関する法律（フリーランス・事業者間取引適正化等法）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "505AC0000000025"
+      }
+    },
+    {
+      "id": "electrical-appliance-safety-act",
+      "title": "電気用品安全法",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "336AC0000000234"
+      }
+    },
+    {
+      "id": "biodiversity-activity-promotion-act",
+      "title": "地域における生物の多様性の増進のための活動の促進等に関する法律（地域生物多様性増進法）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "506AC0000000018"
+      }
+    },
+    {
+      "id": "recycling-upgrade-act",
+      "title": "資源循環の促進のための再資源化事業等の高度化に関する法律（再資源化事業等高度化法）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "506AC0000000041"
+      }
+    },
+    {
+      "id": "mhlw-guideline-customer-harassment",
+      "title": "カスタマーハラスメント防止の措置等の指針（令和8年厚生労働省告示第51号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mhlw.go.jp/content/11900000/001662584.pdf"
+      }
+    },
+    {
+      "id": "mhlw-guideline-jobseeker-harassment",
+      "title": "求職者等に対するセクシュアルハラスメント防止の措置等の指針（令和8年厚生労働省告示第52号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mhlw.go.jp/content/11900000/001662589.pdf"
+      }
+    },
+    {
+      "id": "watt-bit-report-1",
+      "title": "ワット・ビット連携官民懇談会取りまとめ1.0（総務省・経済産業省・2025年6月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.soumu.go.jp/main_content/001014454.pdf"
+      }
+    },
+    {
+      "id": "ipa-jc-star",
+      "title": "セキュリティ要件適合評価及びラベリング制度（JC-STAR）（IPA）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ipa.go.jp/security/jc-star/index.html"
+      }
+    },
+    {
+      "id": "cisa-secure-by-design",
+      "title": "Principles and Approaches for Secure by Design Software（CISA ほか・2023年10月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cisa.gov/sites/default/files/2023-10/SecureByDesign_1025_508c.pdf"
+      }
+    },
+    {
+      "id": "w3c-webauthn-3",
+      "title": "Web Authentication Level 3（W3C）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.w3.org/TR/webauthn-3/"
+      }
+    },
+    {
+      "id": "nist-sp800-63b-4",
+      "title": "NIST SP 800-63B-4",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      }
+    },
+    {
+      "id": "safety-i-ii-white-paper",
+      "title": "From Safety-I to Safety-II: A White Paper（Hollnagel ほか）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.england.nhs.uk/signuptosafety/wp-content/uploads/sites/16/2015/10/safety-1-safety-2-whte-papr.pdf"
+      }
+    },
+    {
+      "id": "reason-2000-bmj",
+      "title": "Human error: models and management（Reason・BMJ・2000年）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/"
+      }
+    },
+    {
+      "id": "mhlw-labour-economy-2019-engagement",
+      "title": "令和元年版 労働経済の分析 第Ⅱ部第3章（ワーク・エンゲイジメント・厚生労働省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mhlw.go.jp/wp/hakusyo/roudou/19/dl/19-1-2-3.pdf"
+      }
+    },
+    {
+      "id": "mlit-digital-photo-standard-2023-corrected",
+      "title": "デジタル写真管理情報基準（国土交通省・令和5年3月・令和5年12月正誤訂正版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cals-ed.go.jp/mg/wp-content/uploads/photo9.pdf"
+      }
+    },
+    {
+      "id": "mlit-shallow-buried-pipe-notice-1999",
+      "title": "電線、水管、ガス管又は下水道管を道路の地下に設ける場合における埋設の深さ等について（建設省通知・平成11年3月31日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/notice/noticedata/sgml/071/79000158/79000158.html"
+      }
+    },
+    {
+      "id": "gsi-benchmark-elevation-revision-2025-04",
+      "title": "令和7年4月1日に基準点の標高成果を改定します（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/WNEW/PRESS-RELEASE/keikaku61003_00001.html"
+      }
+    },
+    {
+      "id": "tochigi-road-ledger-guideline-2018",
+      "title": "栃木県道路台帳整備要綱（改訂版・平成30年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.tochigi.lg.jp/h05/documents/youkou.pdf"
+      }
+    },
+    {
+      "id": "kobe-road-handover-guideline-2023",
+      "title": "神戸市 道路の引継ぎに関する要綱（令和5年4月1日改正）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kobe.lg.jp/documents/9516/20230401douro.pdf"
+      }
+    },
+    {
+      "id": "moj-registry-map-guide-1302",
+      "title": "登記所の地図には、どのようなことが記載されているのですか（法務局・情報番号1302）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://houmukyoku.moj.go.jp/homu/content/000130963.pdf"
+      }
+    },
+    {
+      "id": "moj-registry-map-plan-policy-2024",
+      "title": "次期地図整備計画の策定に向けた基本方針（法務省・令和6年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.moj.go.jp/content/001416766.pdf"
+      }
+    },
+    {
+      "id": "real-property-registration-rule",
+      "title": "不動産登記規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://laws.e-gov.go.jp/law/417M60000010018"
+      }
+    },
+    {
+      "id": "kawasaki-land-boundary-rule",
+      "title": "川崎市 土地境界確定等取扱規則（公開版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/530/cmsfiles/contents/0000018/18013/toriatukaikisoku.pdf"
+      }
+    },
+    {
+      "id": "kawasaki-land-boundary-guide-2026",
+      "title": "川崎市の管理している道水路等に係る境界確定等業務の手引き（令和8年4月1日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/530/cmsfiles/contents/0000018/18013/tebiki20260401.pdf"
+      }
+    },
+    {
+      "id": "shizuoka-road-occupancy-renewal",
+      "title": "道路占用更新許可申請（静岡県）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shizuoka.jp/1066349/1066357/1067881/1074030/1074067.html"
+      }
+    },
+    {
+      "id": "saitama-chichibu-road-occupancy-renewal",
+      "title": "期間更新申請について（埼玉県秩父県土整備事務所・2026年3月10日掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.saitama.lg.jp/b1007/kanri/dourosenyoukikan.html"
+      }
+    },
+    {
+      "id": "mlit-national-road-maintenance-standard-2013",
+      "title": "国が管理する一般国道及び高速自動車国道の維持管理基準（案）（国土交通省道路局・平成25年）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/road/sign/kijyun/pdf/2013ijikanrikijun.pdf"
+      }
+    },
+    {
+      "id": "kanto-road-emergency-dial-9910",
+      "title": "道路緊急ダイヤル（#9910）（国土交通省関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/road/shihon/road_shihon00000104.html"
+      }
+    },
+    {
+      "id": "tachikawa-road-occupancy-standard",
+      "title": "立川市道路占用許可基準",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.tachikawa.lg.jp/_res/projects/default_project/_page_/001/022/563/kyokakizyun.pdf"
+      }
+    },
+    {
+      "id": "sumida-scaffold-occupancy-standard",
+      "title": "道路占用許可申請（足場板囲、落下物防護用施設）の占用許可基準（墨田区）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.sumida.lg.jp/matizukuri/douro/sinsei/dourosenyouasiba.html"
+      }
+    },
+    {
+      "id": "sumida-scaffold-drawing-guide",
+      "title": "平面図、立面図、断面図の作成方法（足場等）（墨田区）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.sumida.lg.jp/matizukuri/douro/sinsei/dourosenyouasiba.files/zumensakuseihouhou.pdf"
+      }
+    },
+    {
+      "id": "koganei-scaffold-occupancy-standard",
+      "title": "足場占用の許可基準（小金井市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.koganei.lg.jp/kurashi/482/doro/dourosennyou.files/kyokakijun.pdf"
+      }
+    },
+    {
+      "id": "nagano-road-occupancy-standard",
+      "title": "長野県道路占用許可基準",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.nagano.lg.jp/sakuken/ijikanri/documents/sennyoukijun.pdf"
+      }
+    },
+    {
+      "id": "mlit-public-accident-prevention-civil-comparison",
+      "title": "建設工事公衆災害防止対策要綱（土木工事編）新旧対比表（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001304737.pdf"
+      }
+    },
+    {
+      "id": "mlit-public-accident-prevention-building-comparison",
+      "title": "建設工事公衆災害防止対策要綱（建築工事等編）新旧対比表（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/totikensangyo/const/content/001304738.pdf"
+      }
+    },
+    {
+      "id": "tachikawa-projecting-sign-occupancy",
+      "title": "道路占用許可申請（突き出し看板）（立川市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.tachikawa.lg.jp/kurashi/kotsu/1001934/1022612.html"
+      }
+    },
+    {
+      "id": "taito-projecting-sign-occupancy",
+      "title": "突出看板等の道路占用申請（台東区・2023年7月14日更新）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.taito.lg.jp/kenchiku/doro2/doro/kanban.html"
+      }
+    },
+    {
+      "id": "yokohama-projecting-sign-occupancy",
+      "title": "突出看板の道路占用（横浜市・2026年4月1日更新）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/doro/kanri_senyo/senyo/tukidasikanban.html"
+      }
+    },
+    {
+      "id": "yamagata-road-occupancy-standard-2023",
+      "title": "山形県道路占用許可基準（令和5年3月31日現在）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.yamagata.jp/documents/4053/senyokizyun.pdf"
+      }
+    },
+    {
+      "id": "mlit-sidewalk-general-structure-standard-2005",
+      "title": "歩道の一般的構造に関する基準（国土交通省・平成17年2月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/kisha/kisha05/06/060203/03.pdf"
+      }
+    },
+    {
+      "id": "shiga-road-approval-work-standard-2011",
+      "title": "道路法承認工事審査基準（滋賀県・平成23年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.shiga.lg.jp/documents/10510/20703.pdf"
+      }
+    },
+    {
+      "id": "ehime-road-approval-work-standard",
+      "title": "道路法第24条の承認工事の審査基準（愛媛県・車両出入口の承認基準と乗入規格表）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.ehime.jp/uploaded/attachment/39160.pdf"
+      }
+    },
+    {
+      "id": "utsunomiya-road-approval-work-standard",
+      "title": "宇都宮市道路工事施行承認審査基準",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/657/01_sekoushouninkyokakijun.pdf"
+      }
+    },
+    {
+      "id": "kochi-grating-road-object-guide",
+      "title": "道路上の占用物の設置について（グレーチング）（高知市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kochi.kochi.jp/uploaded/life/148363_514263_misc.pdf"
+      }
+    },
+    {
+      "id": "mlit-guard-fence-standard-notice-2004",
+      "title": "防護柵の設置基準の改定について（国土交通省道路局長通達・平成16年3月31日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/road/sign/kijyun/pdf/20040331bougosaku.pdf"
+      }
+    },
+    {
+      "id": "gsi-elevation-revision-public-survey-response",
+      "title": "令和7年度 電子基準点、三角点、水準点等の標高改定に伴う公共測量における対応について（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/sokuryosidou/sokuryosidou41048.html"
+      }
+    },
+    {
+      "id": "gsi-elevation-revision-qa",
+      "title": "全国の標高成果の改定に関するQ&A（国土地理院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.gsi.go.jp/sokuchikijun/hyoko2024rev-QA.html"
+      }
+    },
+    {
+      "id": "zenchiren-borehole-log-guideline-2026",
+      "title": "ボーリング柱状図作成及びボーリングコア取扱い・保管要領（案）・同解説（全国地質調査業協会連合会・令和8年6月版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.zenchiren.or.jp/koukai/pdf/kaisetsu2026_06.pdf"
+      }
+    },
+    {
+      "id": "mlit-geotechnical-e-delivery-2026",
+      "title": "地質・土質調査成果電子納品要領（国土交通省・令和8年2月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cals-ed.go.jp/mg/wp-content/uploads/boring_R8.2_1.pdf"
+      }
+    },
+    {
+      "id": "cgr-bridge-detailed-design-check-2022",
+      "title": "橋梁詳細設計照査要領（国土交通省中国地方整備局・令和4年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cgr.mlit.go.jp/techserv/documents/07/07-2/006.pdf"
+      }
+    },
+    {
+      "id": "jma-past-weather-data-faq",
+      "title": "過去の気象データ よくある質問（気象庁）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.data.jma.go.jp/stats/mdrr/faq/index_k.html"
+      }
+    },
+    {
+      "id": "mlit-condition-disclosure-guideline-detailed-design-2014",
+      "title": "条件明示ガイドライン（案）（詳細設計・国土交通省・平成26年9月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001067965.pdf"
+      }
+    },
+    {
+      "id": "mlit-condition-disclosure-checksheet-sluice",
+      "title": "条件明示チェックシート（案）樋門・樋管詳細設計（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001067966.lzh"
+      }
+    },
+    {
+      "id": "mlit-detailed-design-check-guideline-2022",
+      "title": "詳細設計照査要領（国土交通省監修・中国地方整備局掲載・令和4年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cgr.mlit.go.jp/techserv/documents/07/07-2/001.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2007-dust-control-ground-improvement",
+      "title": "平成19年度決算検査報告 粉じんの発生を抑制する必要がある地盤改良工事の工法の選定（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h19/2007-h19-0587-0.htm"
+      }
+    },
+    {
+      "id": "ktr-road-detailed-design-check-2022",
+      "title": "道路詳細設計照査要領（関東地方整備局掲載・令和4年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000827977.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2012-box-culvert-design",
+      "title": "平成24年度決算検査報告 ボックスカルバートの設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h24/2012-h24-0495-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2019-retaining-wall-design",
+      "title": "令和元年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0313-0.htm"
+      }
+    },
+    {
+      "id": "mlit-cad-drafting-guideline-2025",
+      "title": "CAD製図基準に関する運用ガイドライン（国土交通省・令和7年12月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.cals-ed.go.jp/mg/wp-content/uploads/guide_cad8.pdf"
+      }
+    },
+    {
+      "id": "mlit-shikoku-ground-deformation-survey-guideline-2022",
+      "title": "地盤変動影響調査算定要領（令和4年12月1日改正・国土交通省 四国地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.skr.mlit.go.jp/youti/kankeigyoumu/kouson/jibanhendou_youryou.%28R4.12.1-1%29.pdf"
+      }
+    },
+    {
+      "id": "chiba-article39-handover-form",
+      "title": "都市計画法第39条の規定に基づく公共施設の管理引継書（千葉市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.chiba.jp/kensetsu/gesuidokikaku/eigyo/documents/39jyoukannrihikitugisho.pdf"
+      }
+    },
+    {
+      "id": "akashi-public-facility-handover-guide-2026",
+      "title": "公共施設等引継書作成の手引き（明石市・令和8年4月1日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.akashi.lg.jp/documents/2865/a-5-1_koukyousisetutou_hikitugisyosakuseitebiki_r080401.pdf"
+      }
+    },
+    {
+      "id": "takarazuka-discharge-capacity-example",
+      "title": "放流先水路・側溝等の排水能力の検討 流量計算事例（宝塚市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/015/105/gesui2.pdf"
+      }
+    },
+    {
+      "id": "kawasaki-development-sewer-standard-2014",
+      "title": "開発行為等下水道施設指導基準（川崎市上下水道局・平成26年7月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kawasaki.jp/800/cmsfiles/contents/0000083/83548/sidokijun.pdf"
+      }
+    },
+    {
+      "id": "public-accident-prevention-outline-civil-2019-text",
+      "title": "建設工事公衆災害防止対策要綱（土木工事編・令和元年国土交通省告示第496号・東京都建設局掲載）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000045865.pdf"
+      }
+    },
+    {
+      "id": "tokyo-national-road-street-tree-manual-2022",
+      "title": "街路樹管理マニュアル（東京国道事務所・令和4年2月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821452.pdf"
+      }
+    },
+    {
+      "id": "pwrc-street-tree-root-lift-2022",
+      "title": "街路樹における根上りの発生実態と要因（土木技術資料64-3・2022年）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pwrc.or.jp/thesis_shouroku/thesis_pdf/2203-P034-037_iizuka.pdf"
+      }
+    },
+    {
+      "id": "saitama-stormwater-storage-structure",
+      "title": "雨水貯留浸透施設の構造（埼玉県・第7章）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.saitama.lg.jp/documents/251172/07kouzou.pdf"
+      }
+    },
+    {
+      "id": "nagoya-stormwater-storage-technical-guideline-2012",
+      "title": "雨水浸透阻害行為許可等のための雨水貯留浸透施設設計・施工技術指針（名古屋市・平成24年4月改訂）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/kasen/tokuteitoshikasen/pdf/amamizu_sankou/07.pdf"
+      }
+    },
+    {
+      "id": "chiba-stormwater-runoff-control-standard-2019",
+      "title": "雨水流出抑制指導基準（千葉市・平成31年4月改訂）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.chiba.jp/kensetsu/gesuidokikaku/eigyo/documents/sidoukijyunn.pdf"
+      }
+    },
+    {
+      "id": "mlit-rainfall-derived-infiltration-guideline-2020",
+      "title": "雨天時浸入水対策ガイドライン（案）（国土交通省・令和2年1月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/001327259.pdf"
+      }
+    },
+    {
+      "id": "mlit-drainage-misconnection-notice-2013",
+      "title": "排水設備等の誤接続に対する適切な対応等について（国水下管第1号・平成25年8月21日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001179029.pdf"
+      }
+    },
+    {
+      "id": "water-facility-technical-standard-ordinance",
+      "title": "水道施設の技術的基準を定める省令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "412M50000100015"
+      }
+    },
+    {
+      "id": "kurume-water-service-piping-construction",
+      "title": "給水装置の工事 配管施工（久留米市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kurume.fukuoka.jp/1050kurashi/2090suidougasu/3010jyousui/files/dai5shouhaikannsekou.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0458-0",
+      "title": "トンネル工事における濁水処理設備の規格の選定に係る改善の処置（平成28年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0458-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2020-r02-0394-0",
+      "title": "トンネル工事における濁水処理工の清濁分離に係る改善の処置（令和2年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0394-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2019-r01-0338-0",
+      "title": "下水道管渠の更生工事に係る更生材料費の積算の改善の処置（令和元年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0338-0.htm"
+      }
+    },
+    {
+      "id": "mlit-sewer-rehabilitation-grant-operation-2019",
+      "title": "下水道管きょの更生工法による改築に関する交付対象の運用について（事務連絡）（国土交通省 下水道事業課・令和元年7月3日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/002019201.pdf"
+      }
+    },
+    {
+      "id": "mlit-sewer-rehabilitation-grant-notes-2026",
+      "title": "下水道管きょの更生工法による改築に関する交付対象の運用についての留意事項（事務連絡）（国土交通省 下水道事業課・令和8年7月30日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/002019202.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2014-h26-0486-0",
+      "title": "河川工事に伴う附帯工事の実施に当たり工作物の管理者の把握と費用負担を求めたもの（平成26年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h26/2014-h26-0486-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0531-0",
+      "title": "河川工事に伴う附帯工事の工作物の維持管理及び費用負担等に係る処置の結果（平成27年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0531-0.htm"
+      }
+    },
+    {
+      "id": "river-ancillary-works-cost-rule",
+      "title": "河川附帯工事の費用負担に関する事務取扱規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "340M50004000020"
+      }
+    },
+    {
+      "id": "mlit-condition-disclosure-notice-2002",
+      "title": "条件明示について（国官技第369号）（国土交通省・平成14年3月28日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001068298.pdf"
+      }
+    },
+    {
+      "id": "mlit-traffic-guard-estimation-notice-2018",
+      "title": "交通誘導警備員の積算基準の改定について（国官技第281号）（国土交通省・平成30年3月20日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001226104.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0473-0",
+      "title": "令和5年度決算検査報告 舗装補修工事の交通監視員に係る費用（不当事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0473-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0573-0",
+      "title": "平成29年度決算検査報告 安全巡視員に係る費用の積算（改善の処置）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0573-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0428-0",
+      "title": "令和4年度決算検査報告 警備業務契約の警備労務費の積算（改善の処置）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0428-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0372-1",
+      "title": "令和3年度決算検査報告 道路清掃員費の積算の必要時間数（改善の処置）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0372-1.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2019-r01-0052-1",
+      "title": "令和元年度決算検査報告 橋りょう護岸工事のPC桁の運搬費等の積算（不当事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0052-1.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0287-0",
+      "title": "令和4年度決算検査報告 護岸工の積算が過大となっていたもの（不当事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0287-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0417-1",
+      "title": "平成28年度決算検査報告 既設橋りょうの維持管理工事の実施に当たり、間接工事費の算定が適切でなかったため、契約額が割高となっていたもの（不当事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0417-1.htm"
+      }
+    },
+    {
+      "id": "public-compensation-outline",
+      "title": "公共事業の施行に伴う公共補償基準要綱（国土交通省 掲載・昭和42年2月21日閣議決定）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001206678.pdf"
+      }
+    },
+    {
+      "id": "public-compensation-outline-operation",
+      "title": "公共補償基準要綱の運用申し合せ（用地対策連絡会（国土交通省 掲載）・最近改正 平成30年3月22日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001237998.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0331-0",
+      "title": "平成27年度決算検査報告 水道管等の移設補償費の算定が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0331-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0341-0",
+      "title": "平成27年度決算検査報告 国営かんがい排水事業の移設補償費の支払（不当事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0341-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0343-0",
+      "title": "平成27年度決算検査報告 既存公共施設等の移設補償費の算定（是正の処置要求・是正改善の処置）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0343-0.htm"
+      }
+    },
+    {
+      "id": "land-valuation-procedure",
+      "title": "土地評価事務処理要領（損失補償基準細則 別記1）（用地対策連絡会（国土交通省 掲載））",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001206685.pdf"
+      }
+    },
+    {
+      "id": "ktr-land-survey-common-spec",
+      "title": "用地調査等業務共通仕様書（国土交通省関東地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000877597.pdf"
+      }
+    },
+    {
+      "id": "public-land-acquisition-loss-compensation-outline",
+      "title": "公共用地の取得に伴う損失補償基準要綱（国土交通省 掲載・昭和37年6月29日閣議決定）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001338602.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0317-0",
+      "title": "令和3年度決算検査報告 都市計画道路の整備に係る用地費の算定が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0317-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0454-0",
+      "title": "平成27年度決算検査報告 道路の拡幅等に係る用地費の算定が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0454-0.htm"
+      }
+    },
+    {
+      "id": "maff-farm-road-maintenance-guide-role-2021",
+      "title": "農道保全対策の手引き（役割）（農林水産省農村振興局整備部・令和3年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.maff.go.jp/j/nousin/seibi/sogo/s_seibi/attach/pdf/noudou2-19.pdf"
+      }
+    },
+    {
+      "id": "maff-farm-road-maintenance-guide-2021",
+      "title": "農道保全対策の手引き（本体）（農林水産省農村振興局整備部・令和3年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.maff.go.jp/j/nousin/seibi/sogo/s_seibi/attach/pdf/noudou2-11.pdf"
+      }
+    },
+    {
+      "id": "maff-farm-bridge-inspection-manual-2023",
+      "title": "農道橋直営点検マニュアル（案）（農林水産省・令和5年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.maff.go.jp/j/nousin/seibi/sogo/s_seibi/attach/pdf/noudou2-31.pdf"
+      }
+    },
+    {
+      "id": "maff-infrastructure-action-plan-2021",
+      "title": "インフラ長寿命化計画（行動計画） 農村振興局（農林水産省農村振興局・平成26年8月策定・令和3年3月改定）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.maff.go.jp/j/nousin/sekkei/infra/keikaku/attach/pdf/infura-5.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0361-0",
+      "title": "平成28年度決算検査報告 広域農道等の橋りょう等の保全対策（改善の処置を講じた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0361-0.htm"
+      }
+    },
+    {
+      "id": "maff-rural-disaster-reduction-guideline-2026",
+      "title": "農村地域防災減災事業実施要領（農林水産省・最終改正 令和8年4月7日 7農振第3046号）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.maff.go.jp/j/nousin/nn_youkou/attach/pdf/youkou-629.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0281-0",
+      "title": "令和4年度決算検査報告 農道橋の点検業務が補助の対象とならないもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0281-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0433-0",
+      "title": "平成28年度決算検査報告 橋りょうの交付対象事業費の算定が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0433-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0353-0",
+      "title": "令和5年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0353-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0353-0",
+      "title": "令和4年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0353-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0439-0",
+      "title": "平成29年度決算検査報告 擁壁の設計が適切でなかったもの（もたれ式）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0439-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0297-0",
+      "title": "平成29年度決算検査報告 擁壁の設計が適切でなかったもの（ブロック積）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0297-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0311-0",
+      "title": "令和3年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0311-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0298-0",
+      "title": "令和6年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0298-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0354-0",
+      "title": "平成30年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0354-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2020-r02-0295-0",
+      "title": "令和2年度決算検査報告 擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0295-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0309-0",
+      "title": "令和3年度決算検査報告 ガードレール及びブロック積擁壁の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0309-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0064-0",
+      "title": "平成30年度決算検査報告 防護柵工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0064-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0482-0",
+      "title": "平成30年度決算検査報告 鋼矢板工の経済的な設計（改善の処置済事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0482-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0313-0",
+      "title": "令和6年度決算検査報告 落石対策工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0313-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0282-0",
+      "title": "令和5年度決算検査報告 覆式落石防護網工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0282-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0418-0",
+      "title": "令和6年度決算検査報告 道路区域外危険箇所の土砂災害対策（改善の処置を要求）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0418-0.htm"
+      }
+    },
+    {
+      "id": "mlit-road-slope-point-cloud-extraction-draft",
+      "title": "三次元点群データを活用した道路斜面災害リスク箇所の抽出要領（案）（審議会参考資料）（国土交通省・令和3年（案・月の記載なし））",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/policy/shingikai/content/001428667.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0299-0",
+      "title": "平成29年度決算検査報告 法面保護工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0299-0.htm"
+      }
+    },
+    {
+      "id": "mlit-road-earthwork-structure-standard",
+      "title": "道路土工構造物技術基準（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/road/sign/kijyun/dokou/kijyun.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-design-landslide-2025",
+      "title": "河川砂防技術基準 設計編 第4章 地すべり防止施設編（国土交通省 水管理・国土保全局・令和7年6月版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/sekkei/pdf/gijutsu_sekkei_04.pdf"
+      }
+    },
+    {
+      "id": "hrr-design-guideline-road-soft-ground",
+      "title": "設計要領（道路編）第4章 軟弱地盤対策（国土交通省 北陸地方整備局）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.hrr.mlit.go.jp/gijyutu/kaitei/sekkei_r/02Split/04.PDF"
+      }
+    },
+    {
+      "id": "gunma-soft-ground-design",
+      "title": "第12章 軟弱地盤対策（群馬県）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.pref.gunma.jp/uploaded/attachment/657771.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0323-0",
+      "title": "平成28年度決算検査報告 押え盛土工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0323-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0447-0",
+      "title": "平成27年度決算検査報告 軽量盛土工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0447-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0242-0",
+      "title": "令和6年度決算検査報告 水路工の施工が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0242-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0323-0",
+      "title": "令和3年度決算検査報告 水路工の設計及び施工が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0323-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0666-0",
+      "title": "平成28年度決算検査報告 堤防等の未整備箇所・改築が必要な橋りょうが残存している事態（特に掲記を要すると認めた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0666-0.htm"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-design-integrated-2026",
+      "title": "河川砂防技術基準 設計編（統合版）第1章第6節 床止め（国土交通省 水管理・国土保全局・第6節は令和4年6月版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/sekkei/pdf/sekkei_all_2026.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0238-0",
+      "title": "令和6年度決算検査報告 護床工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0238-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0286-0",
+      "title": "令和4年度決算検査報告 護床工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0286-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2020-r02-0191-0",
+      "title": "令和2年度決算検査報告 護床工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0191-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2019-r01-0231-0",
+      "title": "令和元年度決算検査報告 護床工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0231-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0360-1",
+      "title": "平成30年度決算検査報告 護床工の施工が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0360-1.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0442-0",
+      "title": "平成30年度決算検査報告 護岸工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0442-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0356-0",
+      "title": "令和5年度決算検査報告 護岸の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0356-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0442-0",
+      "title": "平成29年度決算検査報告 護岸工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0442-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0300-0",
+      "title": "平成29年度決算検査報告 頭首工及び護岸工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0300-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0240-0",
+      "title": "令和6年度決算検査報告 洪水吐の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0240-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0341-0",
+      "title": "令和3年度決算検査報告 改善の処置（河川構造物と一体の建物の耐震診断）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0341-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0478-0",
+      "title": "平成30年度決算検査報告 改善の処置（防災施設の電気設備の耐震調査）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0478-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2020-r02-0319-0",
+      "title": "令和2年度決算検査報告 改善の処置（河川管理施設の機械設備の維持管理）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r02/2020-r02-0319-0.htm"
+      }
+    },
+    {
+      "id": "mlit-river-gate-maintenance-manual-2015",
+      "title": "河川用ゲート設備点検・整備・更新マニュアル（案）（国土交通省・平成27年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/common/001104406.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-gate-diagnosis-standard-2025",
+      "title": "河川用ゲート設備診断標準要領（案）（国土交通省・令和7年3月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/tec/constplan/content/001886669.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2019-r01-0219-0",
+      "title": "令和元年度決算検査報告 不当事項（取水量測定自動化事業）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0219-0.htm"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-02-04-discharge",
+      "title": "河川砂防技術基準 調査編 第2章第4節 流量観測（国土交通省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_02_04.pdf"
+      }
+    },
+    {
+      "id": "mlit-river-sabo-standard-survey-02-05-data-quality",
+      "title": "河川砂防技術基準 調査編 第2章第5節 水文資料の整理・保存と品質管理（国土交通省・令和4年6月版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/river/shishin_guideline/gijutsu/gijutsukijunn/chousa/pdf/chousa_02_05.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0490-0",
+      "title": "平成30年度決算検査報告 不当事項（園地整備工事の橋りょう上部工等）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0490-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0362-0",
+      "title": "令和5年度決算検査報告 不当事項（桟橋のウッドデッキの設計）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0362-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2018-h30-0450-1",
+      "title": "平成30年度決算検査報告 不当事項（電気防食工の計画）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h30/2018-h30-0450-1.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0440-0",
+      "title": "平成29年度決算検査報告 不当事項（係船浮標の再利用）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0440-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0512-0",
+      "title": "平成28年度決算検査報告 不当事項（浮桟橋の係留アンカー）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0512-0.htm"
+      }
+    },
+    {
+      "id": "port-act-enforcement-regulation",
+      "title": "港湾法施行規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "326M50000800098"
+      }
+    },
+    {
+      "id": "mlit-port-inspection-guideline-general-2026",
+      "title": "港湾の施設の点検診断ガイドライン（令和8年改訂版）第1部 総論（国土交通省港湾局・令和8年4月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/kowan/content/001996909.pdf"
+      }
+    },
+    {
+      "id": "mlit-port-maintenance-plan-guideline-general-2026",
+      "title": "港湾の施設の維持管理計画策定ガイドライン（令和8年改訂版）第1部 総論（国土交通省港湾局・令和8年改訂版）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/kowan/content/002022907.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0364-0",
+      "title": "令和5年度決算検査報告 不当事項（橋台の設計）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0364-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0445-0",
+      "title": "令和5年度決算検査報告 給水管又は汚水排水管の埋設を伴う工事の改善の処置（防衛省）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0445-0.htm"
+      }
+    },
+    {
+      "id": "water-supply-device-standard-ordinance",
+      "title": "給水装置の構造及び材質の基準に関する省令",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "409M50000100014"
+      }
+    },
+    {
+      "id": "isesaki-water-service-construction-standard-2025",
+      "title": "給水装置工事設計施工基準（伊勢崎市上下水道局・令和7年10月1日施行）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.isesaki.lg.jp/material/files/group/62/sekoukijunn_R710.pdf"
+      }
+    },
+    {
+      "id": "kakegawa-water-service-construction-standard-2022",
+      "title": "掛川市給水装置工事設計・施工基準（掛川市上下水道部・2022年12月一部改訂）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.kakegawa.shizuoka.jp/fs/2/4/4/1/6/2/_/_______R4.1.1_____.pdf"
+      }
+    },
+    {
+      "id": "wakayama-water-service-construction-standard-05",
+      "title": "給水装置工事の基準 第5章 施工（和歌山市）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/032/482/20240411daigosyou.pdf"
+      }
+    },
+    {
+      "id": "sewerage-act-enforcement-regulation",
+      "title": "下水道法施行規則",
+      "class": "external-primary",
+      "origin": {
+        "kind": "none"
+      },
+      "egov": {
+        "lawId": "342M50004000037"
+      }
+    },
+    {
+      "id": "mlit-sewer-corrosion-inspection-notice-2026",
+      "title": "腐食のおそれの大きい下水道管路における5年に1回以上の点検実施の徹底について（事務連絡）（国土交通省・令和8年2月26日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/001990898.pdf"
+      }
+    },
+    {
+      "id": "mlit-sewer-corrosion-past-result-notice-2026",
+      "title": "下水道管路の腐食のおそれが大きい箇所における過去の点検結果の確認について（事務連絡）（国土交通省・令和8年10月6日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/002025949.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0383-0",
+      "title": "令和4年度決算検査報告 下水道管路施設の老朽化対策の改善の処置（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0383-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0458-0",
+      "title": "平成27年度決算検査報告 不当事項（下水道管の更新で既設管を残置）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0458-0.htm"
+      }
+    },
+    {
+      "id": "fuchu-road-excavation-standard-2017",
+      "title": "掘削に伴う道路占用等工事の取扱基準（第16条）（府中市・平成29年12月28日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.city.fuchu.tokyo.jp/kurashi/machi/dourokouen/douroshinsei/jihikouji.files/kussaku_kijyun.pdf"
+      }
+    },
+    {
+      "id": "mlit-road-basic-policy-meeting-89",
+      "title": "社会資本整備審議会 道路分科会 第89回基本政策部会 議事録（国土交通省・令和8年4月16日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/policy/shingikai/content/002008164.pdf"
+      }
+    },
+    {
+      "id": "mlit-road-underground-space-committee-2",
+      "title": "「道路地下空間利用のあり方等検討委員会（第2回）」の開催について（国土交通省・令和8年12月16日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/report/press/road01_hh_002185.html"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0444-0",
+      "title": "平成27年度決算検査報告 雨水排水管工の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0444-0.htm"
+      }
+    },
+    {
+      "id": "maff-pipeline-design-standard-09",
+      "title": "土地改良事業計画設計基準 パイプライン 9.管路の構造設計（農林水産省）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.maff.go.jp/j/nousin/pipeline/attach/pdf/pipeline-61.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0513-0",
+      "title": "平成27年度決算検査報告 道路の復旧を伴う下水道の函渠埋設工事（改善の処置を講じた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0513-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0350-0",
+      "title": "令和5年度決算検査報告 水管橋の設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0350-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0334-0",
+      "title": "令和6年度決算検査報告 添架水管橋の耐震性（改善の処置を講じた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0334-0.htm"
+      }
+    },
+    {
+      "id": "mlit-water-pipe-bridge-seismic-notice-2025",
+      "title": "上下水道事業における水管橋の耐震対策について（事務連絡）（国土交通省・令和7年9月26日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/watersupply/content/001966087.pdf"
+      }
+    },
+    {
+      "id": "mlit-attached-water-pipe-bridge-notice-2026",
+      "title": "添架水管橋の耐震化状況の調査結果を踏まえた応急対策等の策定について（事務連絡）（国土交通省・令和8年3月25日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/watersupply/content/001997915.pdf"
+      }
+    },
+    {
+      "id": "mlit-sewer-seismic-notice-2025",
+      "title": "下水道施設の耐震・耐津波対策について（事務連絡）（国土交通省・令和7年9月12日）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/001967033.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0461-0",
+      "title": "平成27年度決算検査報告 園路広場整備工における弾性ゴム舗装の施工が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0461-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2021-r03-0297-0",
+      "title": "令和3年度決算検査報告 シールドトンネル工事の出来形管理値を定めておらず設計が適切でなかったもの（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r03/2021-r03-0297-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0569-0",
+      "title": "平成29年度決算検査報告 橋りょう部の舗装補修工事における床版防水工の設計及び積算（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0569-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0393-0",
+      "title": "令和4年度決算検査報告 橋りょう工事における床版防水工の設計（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0393-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0359-0",
+      "title": "橋脚の耐震補強の設計が適切でなかったもの（令和5年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0359-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0529-0",
+      "title": "既設橋りょうの耐震補強工事の設計について（平成27年度決算検査報告・処置の結果）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0529-0.htm"
+      }
+    },
+    {
+      "id": "nilim-0700-bridge-seismic-retrofit",
+      "title": "既設橋の耐震補強設計に関する技術資料（国総研資料第700号）（国土技術政策総合研究所・2012年11月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0700pdf/ks0700.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0303-0",
+      "title": "橋りょうの横変位拘束構造の設計が適切でなかったもの（令和6年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0303-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0434-0",
+      "title": "平成29年度決算検査報告 橋りょうの変位制限構造の設計が適切でなかったもの（平成29年度・和歌山県）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0434-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0437-0",
+      "title": "平成29年度決算検査報告 橋りょうの横変位拘束構造の設計が適切でなかったもの（平成29年度・山口県）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0437-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0302-0",
+      "title": "平成29年度決算検査報告 橋りょうの変位制限構造の設計が適切でなかったもの（平成29年度・農林水産省）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0302-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0525-0",
+      "title": "耐震補強設計業務委託契約における鋼製橋脚の耐震補強の要否の判定（令和4年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0525-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0429-0",
+      "title": "変位制限構造等の所要の安全度が確保されていなかったもの（平成27年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0429-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0307-0",
+      "title": "橋りょうの橋座部の設計が適切でなかったもの（令和6年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0307-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0359-0",
+      "title": "橋りょうの支承部及び橋台の設計が適切でなかったもの（令和4年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0359-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2019-r01-0311-0",
+      "title": "橋りょうの橋座部等の設計が適切でなかったもの（令和元年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r01/2019-r01-0311-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2016-h28-0423-0",
+      "title": "橋台の胸壁の設計が適切でなかったもの（平成28年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h28/2016-h28-0423-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2017-h29-0304-0",
+      "title": "落橋防止システムの設計が適切でなかったもの（平成29年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h29/2017-h29-0304-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0532-0",
+      "title": "水路橋の落橋防止システムの設計が適切でなかったもの（令和4年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0532-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0382-0",
+      "title": "緊急輸送道路にある橋りょうの耐震補強に関する意見表示（令和5年度決算検査報告）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0382-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2024-r06-0348-0",
+      "title": "令和6年度決算検査報告 緊急輸送道路にある橋りょうの耐震補強の効率的な実施等について（処置の結果）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r06/2024-r06-0348-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2023-r05-0471-0",
+      "title": "令和5年度決算検査報告 高速道路における橋脚補強の整備手法について（処置の結果）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r05/2023-r05-0471-0.htm"
+      }
+    },
+    {
+      "id": "mlit-emergency-road-bridge-seismic-2025",
+      "title": "緊急輸送道路上の橋梁の耐震化（国土交通省・令和7年3月末時点）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/road/bosai/measures/pdf/r7_3.pdf"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0364-0",
+      "title": "令和4年度決算検査報告 床版補強工の設計が適切でなかったもの（不当事項・国土交通省）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0364-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0445-0",
+      "title": "平成27年度決算検査報告 橋りょうの補強工事の炭素繊維シートの選定（不当事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0445-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0503-0",
+      "title": "平成27年度決算検査報告 炭素繊維シートの種類等の組合せ（改善の処置を講じた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0503-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2022-r04-0469-0",
+      "title": "令和4年度決算検査報告 プレキャスト床版及び接合部の非破壊試験の頻度（改善の処置を講じた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/r04/2022-r04-0469-0.htm"
+      }
+    },
+    {
+      "id": "jbaudit-2015-h27-0629-0",
+      "title": "平成27年度決算検査報告 場所打ち杭等とフーチングの接合部の設計（改善の処置を講じた事項）（会計検査院）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://report.jbaudit.go.jp/org/h27/2015-h27-0629-0.htm"
+      }
+    },
+    {
+      "id": "mlit-sewer-pipeline-maintenance-report-2024",
+      "title": "令和6年度 下水道管路メンテナンス年報（概要）（国土交通省・令和8年7月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/mizukokudo/sewerage/content/001769331.pdf"
+      }
+    },
+    {
+      "id": "mlit-park-green-construction-control-standard-2026",
+      "title": "公園緑地工事施工管理基準（国土交通省都市局・令和8年6月）",
+      "class": "external-primary",
+      "origin": {
+        "kind": "external",
+        "url": "https://www.mlit.go.jp/toshi/park/content/001743005.pdf"
       }
     }
   ]

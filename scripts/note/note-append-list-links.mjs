@@ -41,6 +41,7 @@ import { join } from 'node:path';
 import { leanContextOptions } from '../lib/playwright-launch.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const PROFILE = resolveProfileDir('note', { cwd: ROOT, repoRoot: ROOT });
 const argv = process.argv.slice(2);
@@ -68,6 +69,7 @@ try {
   if (!acct) { console.error('ABORT: account != dobokunote'); await ctx.close(); process.exit(2); }
   console.log('[1] account gate OK');
   // 2. 編集画面
+  await requireNoStrayDraft(ctx, NOTE);
   await page.goto(`https://editor.note.com/notes/${NOTE}/edit`, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(3500);
   try { await page.waitForSelector('[contenteditable=true]', { timeout: 30000 }); } catch { console.error('ABORT: editor 未ロード'); await ctx.close(); process.exit(3); }

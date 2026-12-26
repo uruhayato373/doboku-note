@@ -8,6 +8,7 @@ const commonLoaders = {
   ArticleImage: () => import("@/components/ui/ArticleImage/ArticleImage").then((m) => m.default),
   Callout: () => import("@/components/ui/Callout/Callout").then((m) => m.default),
   ExamPoint: () => import("@/components/ui/ExamPoint/ExamPoint").then((m) => m.default),
+  ExamDateStatus: () => import("@/components/ui/ExamDateStatus/ExamDateStatus").then((m) => m.default),
   RelatedKeywords: () => import("@/components/ui/RelatedKeywords/RelatedKeywords").then((m) => m.default),
   SpecSheetList: () => import("@/components/ui/SpecSheetList/SpecSheetList").then((m) => m.default),
   LinkCard: () => import("@/components/ui/LinkCard/LinkCard").then((m) => m.default),

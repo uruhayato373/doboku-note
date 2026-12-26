@@ -1562,5 +1562,9 @@ export const ConfigVideoAutoPublish = z.object({
     enabled: z.boolean().describe('改訂版が予約・公開へ進んだ旧通常動画（まだ非公開）の行を、方針で superseded として止める（video-factory retire-superseded）'),
     decidedBy: z.string().min(1),
   }).strict().optional(),
+  metadataRepair: z.object({
+    enabled: z.boolean().describe('公開済み動画の概要欄の行の並べ替えを、機械の検査とエージェントの監査で承認する（registry auto-approve-metadata・lib/youtube-metadata-repair.mjs）'),
+    decidedBy: z.string().min(1),
+  }).strict().optional(),
   audio: z.object({ model: z.string().min(1), language: z.string().min(1), minSimilarity: z.number(), minSceneSimilarity: z.number(), maxTokenMisreads: z.number().int().min(0).nullable(), minMaxVolumeDb: z.number(), maxMaxVolumeDb: z.number(), maxDurationGapSec: z.number() }).strict(),
 }).strict();

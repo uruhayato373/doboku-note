@@ -1,0 +1,73 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="同じ向きのずれ、途中からの段差、少しずつの移り変わりの3つの偏り方を示す模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">偏りの出方の模式図（自作、数値なし）</text>
+<text class="b" x="24" y="48" text-anchor="start">ア　はじめから同じ向きにずれる</text>
+<rect class="g" x="24" y="58" width="352" height="90" rx="4"/>
+<line x1="70" y1="103" x2="366" y2="103" stroke="#555" stroke-width="1.5"/>
+<line x1="70" y1="68" x2="366" y2="68" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="70" y1="138" x2="366" y2="138" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text class="s" x="34" y="72" text-anchor="start">上限</text>
+<text class="s" x="34" y="107" text-anchor="start">設計</text>
+<text class="s" x="34" y="142" text-anchor="start">下限</text>
+<circle cx="88" cy="85" r="4.5" fill="#2e6da4"/>
+<circle cx="117" cy="81" r="4.5" fill="#2e6da4"/>
+<circle cx="146" cy="86" r="4.5" fill="#2e6da4"/>
+<circle cx="175" cy="83" r="4.5" fill="#2e6da4"/>
+<circle cx="204" cy="80" r="4.5" fill="#2e6da4"/>
+<circle cx="233" cy="84" r="4.5" fill="#2e6da4"/>
+<circle cx="262" cy="82" r="4.5" fill="#2e6da4"/>
+<circle cx="291" cy="85" r="4.5" fill="#2e6da4"/>
+<circle cx="320" cy="81" r="4.5" fill="#2e6da4"/>
+<circle cx="349" cy="83" r="4.5" fill="#2e6da4"/>
+<text class="b" x="24" y="170" text-anchor="start">イ　途中の測点から段を作る</text>
+<rect class="g" x="24" y="180" width="352" height="90" rx="4"/>
+<line x1="70" y1="225" x2="366" y2="225" stroke="#555" stroke-width="1.5"/>
+<line x1="70" y1="190" x2="366" y2="190" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="70" y1="260" x2="366" y2="260" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text class="s" x="34" y="194" text-anchor="start">上限</text>
+<text class="s" x="34" y="229" text-anchor="start">設計</text>
+<text class="s" x="34" y="264" text-anchor="start">下限</text>
+<circle cx="88" cy="224" r="4.5" fill="#2e6da4"/>
+<circle cx="117" cy="229" r="4.5" fill="#2e6da4"/>
+<circle cx="146" cy="222" r="4.5" fill="#2e6da4"/>
+<circle cx="175" cy="227" r="4.5" fill="#2e6da4"/>
+<circle cx="204" cy="223" r="4.5" fill="#2e6da4"/>
+<circle cx="233" cy="203" r="4.5" fill="#2e6da4"/>
+<circle cx="262" cy="200" r="4.5" fill="#2e6da4"/>
+<circle cx="291" cy="204" r="4.5" fill="#2e6da4"/>
+<circle cx="320" cy="202" r="4.5" fill="#2e6da4"/>
+<circle cx="349" cy="201" r="4.5" fill="#2e6da4"/>
+<text class="b" x="24" y="292" text-anchor="start">ウ　少しずつ片側へ移る</text>
+<rect class="g" x="24" y="302" width="352" height="90" rx="4"/>
+<line x1="70" y1="347" x2="366" y2="347" stroke="#555" stroke-width="1.5"/>
+<line x1="70" y1="312" x2="366" y2="312" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="70" y1="382" x2="366" y2="382" stroke="#b22234" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text class="s" x="34" y="316" text-anchor="start">上限</text>
+<text class="s" x="34" y="351" text-anchor="start">設計</text>
+<text class="s" x="34" y="386" text-anchor="start">下限</text>
+<circle cx="88" cy="353" r="4.5" fill="#2e6da4"/>
+<circle cx="117" cy="349" r="4.5" fill="#2e6da4"/>
+<circle cx="146" cy="347" r="4.5" fill="#2e6da4"/>
+<circle cx="175" cy="344" r="4.5" fill="#2e6da4"/>
+<circle cx="204" cy="340" r="4.5" fill="#2e6da4"/>
+<circle cx="233" cy="336" r="4.5" fill="#2e6da4"/>
+<circle cx="262" cy="333" r="4.5" fill="#2e6da4"/>
+<circle cx="291" cy="328" r="4.5" fill="#2e6da4"/>
+<circle cx="320" cy="325" r="4.5" fill="#2e6da4"/>
+<circle cx="349" cy="320" r="4.5" fill="#2e6da4"/>
+<rect class="w" x="24" y="410" width="352" height="76" rx="6"/>
+<text class="s" x="36" y="430" text-anchor="start">青の点：測点順の「実測 − 設計」</text>
+<text class="s" x="36" y="447" text-anchor="start">黒の線：設計値。上が高い・長い側</text>
+<text class="s" x="36" y="464" text-anchor="start">赤の破線：上下限（片側だけの項目もある）</text>
+<text class="s" x="36" y="481" text-anchor="start">どの出方でも、全点が内側に収まることはある</text>
+</svg>

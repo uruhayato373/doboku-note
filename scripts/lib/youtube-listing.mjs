@@ -9,16 +9,12 @@
  * 書き手: scripts/youtube/youtube-own-metrics.mjs（自社）・scripts/youtube/scout-youtube-competitors.mjs（競合）。集計の純関数はテストが読む。
  */
 import { execFileSync } from 'node:child_process';
+import { medianOfFiniteRounded as median } from './stats.mjs';
 
 const YTDLP = process.env.YTDLP_BIN || 'yt-dlp';
 
 /** 中央値（空なら null） */
-export function median(values) {
-  const xs = values.filter((v) => Number.isFinite(v)).sort((a, b) => a - b);
-  if (xs.length === 0) return null;
-  const mid = Math.floor(xs.length / 2);
-  return xs.length % 2 ? xs[mid] : Math.round((xs[mid - 1] + xs[mid]) / 2);
-}
+export { median };
 
 /** 尺の区分（分）。06c の集計と同じ区切り */
 export const LENGTH_BUCKETS = [

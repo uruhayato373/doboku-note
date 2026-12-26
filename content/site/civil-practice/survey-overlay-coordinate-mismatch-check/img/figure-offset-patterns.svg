@@ -1,0 +1,67 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="ずれの型4種の模式図。平行な矢印で長さが違う入替え、同じ矢印の平行移動、扇形の回転、遠くへ飛ぶ系違い">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text x="24" y="24" text-anchor="start" class="b">ずれの型（模式図）</text>
+<rect class="g" x="20" y="40" width="176" height="190" rx="5"/>
+<text x="108" y="62" text-anchor="middle" class="b">型1　X・Yの入替え</text>
+<rect class="g" x="204" y="40" width="176" height="190" rx="5"/>
+<text x="292" y="62" text-anchor="middle" class="b">型2　平行移動</text>
+<rect class="g" x="20" y="250" width="176" height="190" rx="5"/>
+<text x="108" y="272" text-anchor="middle" class="b">型3　回転</text>
+<rect class="g" x="204" y="250" width="176" height="190" rx="5"/>
+<text x="292" y="272" text-anchor="middle" class="b">型4　系違い</text>
+<line x1="48" y1="202" x2="160" y2="90" stroke="#555" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="168" y="84" text-anchor="middle" class="s">45°線</text>
+<line class="l" x1="135" y1="135" x2="115" y2="115" marker-end="url(#a)"/>
+<circle cx="135" cy="135" r="5" fill="#2e6da4"/>
+<rect x="110" y="110" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="170" y1="150" x2="100" y2="80" marker-end="url(#a)"/>
+<circle cx="170" cy="150" r="5" fill="#2e6da4"/>
+<rect x="95" y="75" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="105" y1="195" x2="55" y2="145" marker-end="url(#a)"/>
+<circle cx="105" cy="195" r="5" fill="#2e6da4"/>
+<rect x="50" y="140" width="10" height="10" fill="#b22234"/>
+<text x="108" y="222" text-anchor="middle" class="s">平行で、長さが違う</text>
+<line class="l" x1="240" y1="100" x2="280" y2="120" marker-end="url(#a)"/>
+<circle cx="240" cy="100" r="5" fill="#2e6da4"/>
+<rect x="275" y="115" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="300" y1="140" x2="340" y2="160" marker-end="url(#a)"/>
+<circle cx="300" cy="140" r="5" fill="#2e6da4"/>
+<rect x="335" y="155" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="250" y1="170" x2="290" y2="190" marker-end="url(#a)"/>
+<circle cx="250" cy="170" r="5" fill="#2e6da4"/>
+<rect x="285" y="185" width="10" height="10" fill="#b22234"/>
+<text x="292" y="222" text-anchor="middle" class="s">同じ矢印がそろう</text>
+<circle cx="50" cy="400" r="10" fill="#2e6da4"/>
+<rect x="45.0" y="395.0" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="140" y1="400" x2="137.3" y2="378.2" marker-end="url(#a)"/>
+<circle cx="140" cy="400" r="5" fill="#2e6da4"/>
+<rect x="132.3" y="373.2" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="170" y1="350" x2="154.3" y2="322.5" marker-end="url(#a)"/>
+<circle cx="170" cy="350" r="5" fill="#2e6da4"/>
+<rect x="149.3" y="317.5" width="10" height="10" fill="#b22234"/>
+<text x="108" y="432" text-anchor="middle" class="s">基点は合い、遠いほど大</text>
+<circle cx="232" cy="320" r="5" fill="#2e6da4"/>
+<circle cx="248" cy="360" r="5" fill="#2e6da4"/>
+<circle cx="226" cy="390" r="5" fill="#2e6da4"/>
+<rect x="345" y="305" width="10" height="10" fill="#b22234"/>
+<rect x="361" y="345" width="10" height="10" fill="#b22234"/>
+<rect x="339" y="375" width="10" height="10" fill="#b22234"/>
+<line class="l" x1="262" y1="340" x2="330" y2="335" marker-end="url(#a)"/>
+<text x="292" y="432" text-anchor="middle" class="s">何十kmも離れる</text>
+<circle cx="30" cy="466" r="5" fill="#2e6da4"/>
+<text x="42" y="471" text-anchor="start" class="s">成果表の点</text>
+<rect x="135" y="461" width="10" height="10" fill="#b22234"/>
+<text x="152" y="471" text-anchor="start" class="s">図から読んだ位置</text>
+<line class="l" x1="270" y1="466" x2="300" y2="466" marker-end="url(#a)"/>
+<text x="308" y="471" text-anchor="start" class="s">ずれ</text>
+</svg>

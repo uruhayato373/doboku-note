@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="交付決定の目的、業務の仕様書、成果品を順に対照し、耐震性の調査が含まれるかを確かめる図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の例　名称ではなく中身で対照する</text>
+<rect class="g" x="40" y="40" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="65" text-anchor="middle">交付決定通知</text>
+<text class="s" x="200" y="86" text-anchor="middle">目的：耐震性点検</text>
+<path class="a" d="M200 100V124"/><path d="M195 121L200 128L205 121Z" fill="#555"/>
+<rect class="g" x="40" y="128" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="153" text-anchor="middle">仕様書・数量総括表</text>
+<text class="s" x="200" y="174" text-anchor="middle">耐震性を調べる項目があるか</text>
+<path class="a" d="M200 188V212"/><path d="M195 209L200 216L205 209Z" fill="#555"/>
+<rect class="g" x="40" y="216" width="320" height="60" rx="6"/>
+<text class="b" x="200" y="241" text-anchor="middle">成果品</text>
+<text class="s" x="200" y="262" text-anchor="middle">耐震性能を評価した記録があるか</text>
+<path class="a" d="M200 276V290M106 297V290H294V297"/><path d="M101 297L106 304L111 297Z" fill="#555"/><path d="M289 297L294 304L299 297Z" fill="#555"/>
+<rect class="j" x="20" y="304" width="172" height="84" rx="6"/>
+<text class="b" x="106" y="332" text-anchor="middle">調査がある</text>
+<text class="s" x="106" y="356" text-anchor="middle">ほかの要件も</text>
+<text class="s" x="106" y="374" text-anchor="middle">確かめる</text>
+<rect class="r" x="208" y="304" width="172" height="84" rx="6"/>
+<text class="b" x="294" y="332" text-anchor="middle">現況調査のみ</text>
+<text class="s" x="294" y="356" text-anchor="middle">対象外とされた</text>
+<text class="s" x="294" y="374" text-anchor="middle">報告がある</text>
+<text class="s" x="20" y="420" text-anchor="start">緑：耐震性の調査がある場合</text>
+<text class="s" x="20" y="440" text-anchor="start">赤：現況調査だけの場合</text>
+<text class="s" x="20" y="472" text-anchor="start">対象地域や実施主体の要件は、別に確かめる</text>
+</svg>

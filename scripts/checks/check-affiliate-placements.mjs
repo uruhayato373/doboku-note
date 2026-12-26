@@ -17,11 +17,12 @@
  * usage: node scripts/checks/check-affiliate-placements.mjs [--upcoming]
  * exit: 0 整合 / 1 違反（--upcoming は境界が近い）/ 2 入力を読めず検査不成立
  */
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { datasetPath } from '../lib/datasets.mjs';
 import { findOverlaps, findPairOverlaps } from '../../src/lib/affiliate-placement-core.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const read = (rel) => JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
 const DAY = 86400000;
@@ -140,15 +141,11 @@ const SITE = join(ROOT, 'content', 'site');
 let mdxScanned = 0;
 const inlineCategories = new Map();
 function walk(dir) {
-  for (const name of readdirSync(dir)) {
-    const p = join(dir, name);
-    if (statSync(p).isDirectory()) walk(p);
-    else if (name.endsWith('.mdx')) {
-      mdxScanned++;
-      if (/<CareerAffiliate\b[^>]*\bprogram=/.test(readFileSync(p, 'utf8'))) {
-        const category = relative(SITE, p).split(sep)[0];
-        inlineCategories.set(category, (inlineCategories.get(category) ?? 0) + 1);
-      }
+  for (const p of listFiles(dir, { ext: '.mdx', followLinks: true })) {
+    mdxScanned++;
+    if (/<CareerAffiliate\b[^>]*\bprogram=/.test(readFileSync(p, 'utf8'))) {
+      const category = relative(SITE, p).split(sep)[0];
+      inlineCategories.set(category, (inlineCategories.get(category) ?? 0) + 1);
     }
   }
 }

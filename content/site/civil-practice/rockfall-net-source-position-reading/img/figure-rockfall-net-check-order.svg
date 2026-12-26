@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="浮石の位置、網の型、能力、手当て、設計図書の順に確かめ、空欄や食い違いは原因で戻し先を分ける流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の整理　成果品を受け取る側の順</text>
+<rect class="k" x="56" y="36" width="288" height="48" rx="5"/>
+<text class="b" x="200" y="57" text-anchor="middle">1 位置</text>
+<text class="s" x="200" y="75" text-anchor="middle">浮石の座標と高さを一覧にする</text>
+<path d="M200 84 L200 99" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M195 91 L200 100 L205 91" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="k" x="56" y="100" width="288" height="48" rx="5"/>
+<text class="b" x="200" y="121" text-anchor="middle">2 型と範囲</text>
+<text class="s" x="200" y="139" text-anchor="middle">網のどこに当たるかを書き込む</text>
+<path d="M200 148 L200 163" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M195 155 L200 164 L205 155" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="k" x="56" y="164" width="288" height="48" rx="5"/>
+<text class="b" x="200" y="185" text-anchor="middle">3 能力</text>
+<text class="s" x="200" y="203" text-anchor="middle">1個ずつの値と網の能力を比べる</text>
+<path d="M200 212 L200 227" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M195 219 L200 228 L205 219" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="k" x="56" y="228" width="288" height="48" rx="5"/>
+<text class="b" x="200" y="249" text-anchor="middle">4 手当て</text>
+<text class="s" x="200" y="267" text-anchor="middle">除去・延長・対象外と理由</text>
+<path d="M200 276 L200 291" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M195 283 L200 292 L205 283" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="k" x="56" y="292" width="288" height="48" rx="5"/>
+<text class="b" x="200" y="313" text-anchor="middle">5 設計図書</text>
+<text class="s" x="200" y="331" text-anchor="middle">手当てが工種と数量にあるか</text>
+<path d="M200 340 L200 356" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M108 356 L292 356" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M108 356 L108 375" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M103 367 L108 376 L113 367" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M292 356 L292 375" stroke="#555" stroke-width="1.5" fill="none"/>
+<path d="M287 367 L292 376 L297 367" stroke="#555" stroke-width="1.5" fill="none"/>
+<rect class="j" x="24" y="376" width="168" height="104" rx="5"/>
+<text class="b" x="108" y="425" text-anchor="middle">すべて埋まり一致</text>
+<text class="s" x="108" y="443" text-anchor="middle">記録を残して施工へ</text>
+<rect class="r" x="208" y="376" width="168" height="104" rx="5"/>
+<text class="b" x="292" y="398" text-anchor="middle">空欄や食い違い</text>
+<text class="s" x="292" y="417" text-anchor="middle">原因で戻し先を分ける</text>
+<text class="s" x="292" y="437" text-anchor="middle">設計図書の書き漏れ</text>
+<text class="s" x="292" y="453" text-anchor="middle">→発注者側で直す</text>
+<text class="s" x="292" y="473" text-anchor="middle">成果品の漏れ→設計者へ</text>
+<text class="s" x="24" y="496" text-anchor="start">青は確認、緑は先へ進む、赤は戻す</text>
+</svg>

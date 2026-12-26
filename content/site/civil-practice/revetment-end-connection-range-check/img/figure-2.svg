@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="護岸の側面模式図。隣の護岸に合わせて天端と基礎を一緒に上げると、最深河床高からの根入れが浅くなる。">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; font-size: 11px; fill: #222; }
+      .b { font-weight: bold; fill: #1a3a5c; }
+      .t12 { font-size: 12px; }
+      .m { fill: #555; }
+      .brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .dng { fill: #f8d7da; stroke: #b22234; stroke-width: 1.5; }
+      .sf { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .wh { fill: #fff; stroke: #d7d7d7; stroke-width: 1.5; }
+      .ref { stroke: #3a7d44; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+      .dim { stroke: #222; stroke-width: 1.2; fill: none; }
+    </style>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0,0 8,3.5 0,7" fill="#222"/></marker>
+    <marker id="s" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="0" refY="3.5" orient="auto"><polygon points="8,0 0,3.5 8,7" fill="#222"/></marker>
+  </defs>
+  <rect class="wh" x="10" y="10" width="380" height="180" rx="8"/>
+  <text class="t12 b" x="22" y="32">当初：基礎は最深河床高より下</text>
+  <path class="brand" d="M40,60H250V120H40Z"/>
+  <rect class="warn" x="40" y="120" width="210" height="24"/>
+  <rect class="sf" x="262" y="44" width="110" height="76"/>
+  <path class="ref" d="M22,96H378"/>
+  <text class="b" x="48" y="84">護岸（復旧区間）</text>
+  <text class="b" x="48" y="137">基礎工</text>
+  <text class="m" x="270" y="84">隣の既設護岸</text>
+  <text class="m" x="22" y="174">緑の破線は最深河床高。基礎天端はその下に置く</text>
+  <rect class="wh" x="10" y="200" width="380" height="180" rx="8"/>
+  <text class="t12 b" x="22" y="222">変更：天端も基礎も持ち上げた</text>
+  <path class="brand" d="M40,248L250,232V292L40,308Z"/>
+  <polygon class="warn" points="40,308 250,292 250,316 40,332"/>
+  <rect class="sf" x="262" y="232" width="110" height="76"/>
+  <polygon class="dng" points="40,308 250,292 250,308"/>
+  <path class="ref" d="M22,284H258"/>
+  <text class="b" x="48" y="272">護岸</text>
+  <text class="b" x="270" y="266">隣の天端に</text>
+  <text class="b" x="270" y="282">合わせて上げた</text>
+  <text class="m" x="22" y="368">赤は根入れが不足する部分（当初の深さとの差）</text>
+  <rect class="brand" x="10" y="392" width="380" height="98" rx="8"/>
+  <text class="t12 b" x="22" y="416">確かめる順番</text>
+  <text class="t12" x="22" y="440">1. 天端の線と基礎の線を別々に追う</text>
+  <text class="t12" x="22" y="462">2. 断面ごとに 根入れ＝河床高−基礎天端高</text>
+  <text class="t12" x="22" y="482">3. 床固工の有無で考え方を分ける</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="工場、道路の輸送、現場の荷下ろし、架設の順に、単価と別行に入る費用の位置を示す図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="24" text-anchor="start">自作の例　橋と現場は架空</text>
+<rect class="k" x="24" y="56" width="170" height="62" rx="6"/>
+<text class="b" x="109" y="82" text-anchor="middle">工場で製作</text>
+<text class="s" x="109" y="102" text-anchor="middle">桁の製品費</text>
+<rect class="k" x="24" y="144" width="170" height="62" rx="6"/>
+<text class="b" x="109" y="170" text-anchor="middle">道路の輸送</text>
+<text class="s" x="109" y="190" text-anchor="middle">工場から現場まで</text>
+<rect class="w" x="24" y="232" width="170" height="62" rx="6"/>
+<text class="b" x="109" y="258" text-anchor="middle">現場の荷下ろし</text>
+<text class="s" x="109" y="278" text-anchor="middle">仮置きの有無</text>
+<rect class="w" x="24" y="320" width="170" height="62" rx="6"/>
+<text class="b" x="109" y="346" text-anchor="middle">架設</text>
+<text class="s" x="109" y="366" text-anchor="middle">据え付け</text>
+<path class="a" d="M109 118V139M104 134L109 140L114 134"/>
+<path class="a" d="M109 206V227M104 222L109 228L114 222"/>
+<path class="a" d="M109 294V315M104 310L109 316L114 310"/>
+<path class="a" d="M206 62H214V112H206"/>
+<text class="b" x="224" y="84" text-anchor="start">工場渡しの単価</text>
+<text class="s" x="224" y="102" text-anchor="start">運賃は別に考える</text>
+<path d="M318 62H326V200H318" stroke="#2e6da4" stroke-width="2" fill="none"/>
+<text class="b" x="334" y="128" text-anchor="start">現場渡し</text>
+<text class="s" x="334" y="146" text-anchor="start">単価に</text>
+<text class="s" x="334" y="163" text-anchor="start">運賃を含む</text>
+<path class="a" d="M206 238H214V376H206"/>
+<text class="b" x="224" y="296" text-anchor="start">単価の条件と歩掛で</text>
+<text class="s" x="224" y="314" text-anchor="start">含まれるかを確かめる</text>
+<rect class="g" x="24" y="412" width="352" height="68" rx="6"/>
+<text class="s" x="38" y="436" text-anchor="start">青：桁の製品と工場からの輸送</text>
+<text class="s" x="38" y="458" text-anchor="start">黄：現場での作業（歩掛の中身も読む）</text>
+</svg>

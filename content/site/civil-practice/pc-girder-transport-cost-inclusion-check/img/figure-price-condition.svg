@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="単価の受渡し条件を読み、現場渡しなら運賃を別計上せず、工場渡しなら運賃を加え、不明なら書面で確かめて読み直す流れ。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="24" text-anchor="start">自作の例　判断の順番</text>
+<rect class="k" x="60" y="40" width="280" height="54" rx="6"/>
+<text class="b" x="200" y="62" text-anchor="middle">単価の条件欄を読む</text>
+<text class="s" x="200" y="82" text-anchor="middle">引渡し場所・荷下ろし・本数</text>
+<path class="a" d="M200 94V125M195 120L200 126L205 120"/>
+<path class="a" d="M70 130H330M70 130V152M200 130V152M330 130V152"/>
+<rect class="k" x="16" y="152" width="108" height="84" rx="6"/>
+<text class="b" x="70" y="176" text-anchor="middle">現場渡し</text>
+<text class="s" x="70" y="198" text-anchor="middle">運賃は含む</text>
+<text class="s" x="70" y="218" text-anchor="middle">別に立てない</text>
+<rect class="k" x="146" y="152" width="108" height="84" rx="6"/>
+<text class="b" x="200" y="176" text-anchor="middle">工場渡し</text>
+<text class="s" x="200" y="198" text-anchor="middle">運賃は含まない</text>
+<text class="s" x="200" y="218" text-anchor="middle">別に加える</text>
+<rect class="g" x="276" y="152" width="108" height="84" rx="6"/>
+<text class="b" x="330" y="176" text-anchor="middle">条件が不明</text>
+<text class="s" x="330" y="198" text-anchor="middle">書面で確かめ</text>
+<text class="s" x="330" y="218" text-anchor="middle">条件欄へ戻る</text>
+<path class="a" d="M70 236V254H200V236"/>
+<path class="a" d="M384 194H392V67H341M346 62L340 67L346 72"/>
+<path class="a" d="M200 254V271M195 266L200 272L205 266"/>
+<rect class="k" x="40" y="276" width="320" height="64" rx="6"/>
+<text class="b" x="200" y="300" text-anchor="middle">荷下ろし・仮置き・架設の扱い</text>
+<text class="s" x="200" y="322" text-anchor="middle">架設の歩掛の内訳で確かめる</text>
+<path class="a" d="M200 340V375M195 370L200 376L205 370"/>
+<rect class="k" x="40" y="380" width="320" height="70" rx="6"/>
+<text class="b" x="200" y="406" text-anchor="middle">根拠資料に1行で残す</text>
+<text class="s" x="200" y="430" text-anchor="middle">受渡し条件と、別に立てた費用を書く</text>
+</svg>

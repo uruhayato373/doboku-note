@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="打継ぎ面J3の打込み前に確認する順番。位置、除去、鉄筋作業後の清掃、型枠のしめ直し、吸水の5段。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.s{font-size:13px;fill:#555}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style></defs>
+<text x="16" y="22" text-anchor="start" class="s">自作の例　J3（L2の上面）の打込み前の確認の順番</text>
+<rect class="g" x="20" y="38" width="360" height="56" rx="5"/>
+<text x="32" y="60" text-anchor="start" class="b">1　打継目の位置は図面どおりか</text>
+<text x="32" y="82" text-anchor="start">図面の定め。違えば協議の回答</text>
+<line class="l" x1="200" y1="94" x2="200" y2="108"/>
+<path d="M195 102 L200 110 L205 102 Z" fill="#555"/>
+<rect class="j" x="20" y="112" width="360" height="56" rx="5"/>
+<text x="32" y="134" text-anchor="start" class="b">2　除去の記録（7月26日・高圧水）</text>
+<text x="32" y="156" text-anchor="start">写真あり</text>
+<line class="l" x1="200" y1="168" x2="200" y2="182"/>
+<path d="M195 176 L200 184 L205 176 Z" fill="#555"/>
+<rect class="r" x="20" y="186" width="360" height="56" rx="5"/>
+<text x="32" y="208" text-anchor="start" class="b">3　鉄筋作業（8月2日）の後の清掃</text>
+<text x="32" y="230" text-anchor="start">記録なし。面を見て確かめる</text>
+<line class="l" x1="200" y1="242" x2="200" y2="256"/>
+<path d="M195 250 L200 258 L205 250 Z" fill="#555"/>
+<rect class="r" x="20" y="260" width="360" height="56" rx="5"/>
+<text x="32" y="282" text-anchor="start" class="b">4　型枠のしめ直し</text>
+<text x="32" y="304" text-anchor="start">記録なし</text>
+<line class="l" x1="200" y1="316" x2="200" y2="330"/>
+<path d="M195 324 L200 332 L205 324 Z" fill="#555"/>
+<rect class="w" x="20" y="334" width="360" height="56" rx="5"/>
+<text x="32" y="356" text-anchor="start" class="b">5　吸水（8月4日の散水）</text>
+<text x="32" y="378" text-anchor="start">打込み当日の朝の状態も確かめる</text>
+<rect class="g" x="20" y="412" width="360" height="76" rx="6"/>
+<text x="32" y="434" text-anchor="start" class="b">色の意味</text>
+<rect class="j" x="32" y="444" width="16" height="14" rx="2"/>
+<text x="56" y="456" text-anchor="start">記録がある</text>
+<rect class="r" x="202" y="444" width="16" height="14" rx="2"/>
+<text x="226" y="456" text-anchor="start">記録がない</text>
+<rect class="w" x="32" y="466" width="16" height="14" rx="2"/>
+<text x="56" y="478" text-anchor="start">当日の再確認</text>
+<rect class="g" x="202" y="466" width="16" height="14" rx="2"/>
+<text x="226" y="478" text-anchor="start">図面で確認</text>
+
+</svg>

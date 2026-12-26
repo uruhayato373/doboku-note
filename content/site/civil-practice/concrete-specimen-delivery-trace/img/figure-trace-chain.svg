@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="供試体0910-Aから納入書、打設記録を経て壁のA区画へたどる図。自作の架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.b{font-weight:bold}
+.s{font-size:13px;fill:#555}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+</style></defs>
+<text x="16" y="22" text-anchor="start" class="s">自作の例（架空）　番号から部位へたどる</text>
+<rect class="k" x="20" y="40" width="360" height="62" rx="5"/>
+<text x="32" y="64" text-anchor="start" class="b">供試体ラベル</text>
+<text x="32" y="88" text-anchor="start">0910-A　車番128　9:20採取</text>
+<line class="l" x1="200" y1="102" x2="200" y2="124"/>
+<path d="M195 116 L200 126 L205 116 Z" fill="#555"/>
+<rect class="k" x="20" y="126" width="360" height="62" rx="5"/>
+<text x="32" y="150" text-anchor="start" class="b">納入書</text>
+<text x="32" y="174" text-anchor="start">通し3（車番128）　累計12m³</text>
+<line class="l" x1="200" y1="188" x2="200" y2="210"/>
+<path d="M195 202 L200 212 L205 202 Z" fill="#555"/>
+<rect class="k" x="20" y="212" width="360" height="62" rx="5"/>
+<text x="32" y="236" text-anchor="start" class="b">打設記録</text>
+<text x="32" y="260" text-anchor="start">荷卸し 9:16〜9:30</text>
+<line class="l" x1="200" y1="274" x2="200" y2="296"/>
+<path d="M195 288 L200 298 L205 288 Z" fill="#555"/>
+<rect class="j" x="20" y="298" width="360" height="62" rx="5"/>
+<text x="32" y="322" text-anchor="start" class="b">打込み区画</text>
+<text x="32" y="346" text-anchor="start">A区画（累計24m³まで）</text>
+<text x="20" y="380" text-anchor="start" class="s">青：資料　緑：部位　黄：注意</text>
+<rect class="w" x="20" y="390" width="360" height="100" rx="6"/>
+<text x="32" y="412" text-anchor="start" class="b">同じ車番128は通し11（11:02〜）にも来る</text>
+<text x="32" y="436" text-anchor="start">車番だけでは1台に決まらない</text>
+<text x="32" y="458" text-anchor="start">時刻を足して通し3に絞る</text>
+<text x="32" y="480" text-anchor="start">区画の中のどこに打ったかは言えない</text>
+
+</svg>

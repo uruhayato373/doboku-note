@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="水門を上屋・設備の本体・固定部・河川構造物の4層に分け、確かめる資料を示す自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">耐震の確認で分ける4つの層（自作の整理）</text>
+<rect class="w" x="20" y="44" width="160" height="88" rx="5"/>
+<text class="b" x="32" y="92" text-anchor="start">1　上屋（操作室）</text>
+<rect class="g" x="196" y="44" width="184" height="88" rx="5"/>
+<text class="b" x="208" y="80" text-anchor="start">耐震診断</text>
+<text class="s" x="208" y="108" text-anchor="start">設計の基準を確かめる</text>
+<line class="l" x1="180" y1="88" x2="196" y2="88"/>
+<rect class="k" x="20" y="148" width="160" height="88" rx="5"/>
+<text class="b" x="32" y="196" text-anchor="start">2　設備の本体</text>
+<rect class="g" x="196" y="148" width="184" height="88" rx="5"/>
+<text class="b" x="208" y="184" text-anchor="start">固定と転倒の確認</text>
+<text class="s" x="208" y="212" text-anchor="start">台帳・銘板・据付図</text>
+<line class="l" x1="180" y1="192" x2="196" y2="192"/>
+<rect class="k" x="20" y="252" width="160" height="88" rx="5"/>
+<text class="b" x="32" y="300" text-anchor="start">3　設備の固定部</text>
+<rect class="g" x="196" y="252" width="184" height="88" rx="5"/>
+<text class="b" x="208" y="288" text-anchor="start">本数・径・定着先</text>
+<text class="s" x="208" y="316" text-anchor="start">現地写真と計算</text>
+<line class="l" x1="180" y1="296" x2="196" y2="296"/>
+<rect class="j" x="20" y="356" width="160" height="88" rx="5"/>
+<text class="b" x="32" y="404" text-anchor="start">4　河川構造物・基礎</text>
+<rect class="g" x="196" y="356" width="184" height="88" rx="5"/>
+<text class="b" x="208" y="392" text-anchor="start">耐震性能照査</text>
+<text class="s" x="208" y="420" text-anchor="start">指針の編と版を記録</text>
+<line class="l" x1="180" y1="400" x2="196" y2="400"/>
+<text class="s" x="20" y="478" text-anchor="start">緑は照査指針で確かめる部分。黄と青は</text>
+<text class="s" x="20" y="495" text-anchor="start">別の確認が要る（黄は建物、青は設備側）。</text>
+</svg>

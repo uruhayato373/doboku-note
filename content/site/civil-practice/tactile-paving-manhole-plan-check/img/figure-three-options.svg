@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="蓋に掛かる帯の直し方3案。直線をずらす、蓋の上に敷く、緩やかに迂回するの平面の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:14px;fill:#222}
+.s{font-size:13px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.jl{stroke:#3a7d44;stroke-width:3;fill:none}
+.rl{stroke:#b22234;stroke-width:3;fill:none}
+.kl{stroke:#2e6da4;stroke-width:2;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">蓋に掛かる帯の直し方の3案</text>
+<text class="s" x="20" y="46" text-anchor="start">平面の模式図。角度や長さは示さない</text>
+<text class="b" x="20" y="78" text-anchor="start">案1 直線をずらす</text>
+<text class="s" x="20" y="96" text-anchor="start">蓋の外へ帯を平行に移す</text>
+<circle class="r" cx="200" cy="150" r="18"/>
+<rect class="w" x="30" y="108" width="340" height="20" rx="0"/>
+<line class="d" x1="30" y1="150" x2="370" y2="150"/>
+<text class="s" x="378" y="154" text-anchor="end">元</text>
+<text class="b" x="20" y="210" text-anchor="start">案2 蓋の上に敷く</text>
+<text class="s" x="20" y="228" text-anchor="start">蓋の構造と点検時の扱いを確認</text>
+<circle class="g" cx="200" cy="262" r="26"/>
+<rect class="w" x="30" y="251" width="340" height="22" rx="0"/>
+<text class="b" x="20" y="330" text-anchor="start">案3 緩やかに迂回する</text>
+<text class="s" x="20" y="348" text-anchor="start">1と2が取れないときの案</text>
+<circle class="r" cx="200" cy="408" r="20"/>
+<path class="jl" d="M 30 408 C 110 408 130 368 200 368 C 270 368 290 408 370 408"/>
+<rect class="w" x="20" y="448" width="14" height="14" rx="0"/>
+<text class="s" x="40" y="460" text-anchor="start">黄・緑線＝ブロック</text>
+<rect class="r" x="20" y="472" width="14" height="14" rx="0"/>
+<text class="s" x="40" y="484" text-anchor="start">赤＝よけたい蓋　灰＝上に敷く蓋</text>
+</svg>

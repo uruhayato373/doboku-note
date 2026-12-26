@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="切羽側の濁水は処理設備へ、覆工区間の湧水は中央集水管で分けて清水として出す系統図。ためますで中央集水管の側への濁水の流入を止める">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker>
+</defs>
+<text class="b" x="24" y="22" text-anchor="start">坑内の水の系統（自作の概念図）</text>
+<text class="s" x="106" y="48" text-anchor="middle">掘削面側の水</text>
+<text class="s" x="294" y="48" text-anchor="middle">覆工区間の水</text>
+<rect class="w" x="24" y="58" width="164" height="46" rx="6"/>
+<text x="106" y="78" text-anchor="middle">工事使用水と湧水</text>
+<text class="s" x="106" y="95" text-anchor="middle">粉じんで濁る</text>
+<rect class="k" x="212" y="58" width="164" height="46" rx="6"/>
+<text x="294" y="78" text-anchor="middle">地山の湧水</text>
+<text class="s" x="294" y="95" text-anchor="middle">防水シートの外側</text>
+<line x1="106" y1="104" x2="106" y2="134" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="294" y1="104" x2="294" y2="134" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect class="w" x="24" y="136" width="164" height="46" rx="6"/>
+<text x="106" y="156" text-anchor="middle">ためます</text>
+<text class="s" x="106" y="173" text-anchor="middle">清水の側への流入を堰き止める</text>
+<rect class="k" x="212" y="136" width="164" height="46" rx="6"/>
+<text x="294" y="156" text-anchor="middle">横断排水管から</text>
+<text x="294" y="173" text-anchor="middle">中央集水管へ</text>
+<line x1="106" y1="182" x2="106" y2="212" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="294" y1="182" x2="294" y2="212" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect class="w" x="24" y="214" width="164" height="54" rx="6"/>
+<text class="b" x="106" y="236" text-anchor="middle">濁水処理設備</text>
+<text class="s" x="106" y="254" text-anchor="middle">濁度と中和の処理</text>
+<rect class="k" x="212" y="214" width="164" height="54" rx="6"/>
+<text class="b" x="294" y="236" text-anchor="middle">清水として分ける</text>
+<text class="s" x="294" y="254" text-anchor="middle">水質を測って確かめる</text>
+<line x1="106" y1="268" x2="106" y2="312" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="294" y1="268" x2="294" y2="312" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+<rect class="w" x="24" y="314" width="164" height="44" rx="6"/>
+<text x="106" y="341" text-anchor="middle">処理して放流</text>
+<rect class="k" x="212" y="314" width="164" height="44" rx="6"/>
+<text x="294" y="333" text-anchor="middle">そのまま、又は</text>
+<text x="294" y="350" text-anchor="middle">中和して放流</text>
+<rect class="g" x="24" y="382" width="352" height="104" rx="6"/>
+<text class="b" x="36" y="404" text-anchor="start">色の意味</text>
+<rect class="w" x="36" y="414" width="18" height="14" rx="6"/>
+<text x="62" y="426" text-anchor="start">濁水（処理する水）</text>
+<rect class="k" x="36" y="436" width="18" height="14" rx="6"/>
+<text x="62" y="448" text-anchor="start">清水（分けて出す水）</text>
+<text class="s" x="36" y="474" text-anchor="start">分離できる量は実測で確かめる</text>
+</svg>

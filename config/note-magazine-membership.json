@@ -400,8 +400,8 @@
       "reason": "四肢択一演習98問PDF（¥1,480・n4acd2c7a2f13）を記述式完全パック16記事と合わせて収録。単体記事でnoteMagazineラベルを持たないため集計に乗らない。"
     },
     "essay-complete-pack": {
-      "count": 16,
-      "reason": "国家施策バンク12記事、択一PDF2記事、頻出計算1記事、完全パック案内1記事。2026-09-19の公開API実体と照合。上記packs.labelsに含まれない既存収録物。 2026-10-23に完全パック案内を今の版（n93ee41c64411）へ差し替えた（旧版は staleLive）。"
+      "count": 22,
+      "reason": "国家施策バンク12記事、択一PDF2記事、頻出計算1記事、完全パック案内1記事。2026-09-19の公開API実体と照合。上記packs.labelsに含まれない既存収録物。 2026-10-23に完全パック案内を今の版（n93ee41c64411）へ差し替えた（旧版は staleLive）。。2026-12-24 公開の R9予想6本（n9251890562b4・n0cb0056f1c60・ne67db63184a0・nd81d739e45bf・na8c6118557dc・n9231484f250e）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
     },
     "rccm-marugoto-pack": {
       "count": 9,
@@ -418,6 +418,54 @@
     "ce-marugoto-pack": {
       "count": 3,
       "reason": "予想40問、配合計算・JIS判断 実戦演習12問、直前暗記ノートの単発3記事。2026-11-05に公開APIで全3記事を確認。"
+    },
+    "pe-construction-road-magazine": {
+      "count": 3,
+      "reason": "2026-12-24 公開の R9予想3本（ne91bf2a33f2b・nb16738b3fd8a・ne5efcf355927）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-urban-planning-magazine": {
+      "count": 3,
+      "reason": "2026-12-24 公開の R9予想3本（n474dfc3db33b・n0498440dc418・n8cc54efe0a80）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-geotechnical-magazine": {
+      "count": 3,
+      "reason": "2026-12-24 公開の R9予想3本（n9cd613a68098・n1a8032718367・n624f82da9308）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-steel-concrete-magazine": {
+      "count": 3,
+      "reason": "2026-12-24 公開の R9予想3本（n592381a886bd・nc2df7084b3b6・n937dafeff417）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-railway-magazine": {
+      "count": 3,
+      "reason": "2026-12-24 公開の R9予想3本（n4e5a5b3c58a0・na10f27cf0d65・nf0b1f381c51d）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-tunnel-magazine": {
+      "count": 3,
+      "reason": "2026-12-24 公開の R9予想3本（n95674daa57b1・n7c4f616d47e0・n31f7657c70f9）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "r8-essay-forecast": {
+      "count": 6,
+      "reason": "2026-12-24 公開の R9予想6本（n9251890562b4・n0cb0056f1c60・ne67db63184a0・nd81d739e45bf・na8c6118557dc・n9231484f250e）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-river-coast-magazine": {
+      "count": 3,
+      "reason": "2026-12-25 公開の R9予想3本（n82cd5d4fdcef・n360f5f24819a・nc6ff1c068aac）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-construction-planning-magazine": {
+      "count": 3,
+      "reason": "2026-12-25 公開の R9予想3本（n4e18bd469fbb・n4f1652529a01・nfd3fbd0af97a）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-environment-magazine": {
+      "count": 3,
+      "reason": "2026-12-25 公開の R9予想3本（n7d30d3a1b1e5・n8817956b1679・n855b11a6fd18）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-port-airport-magazine": {
+      "count": 3,
+      "reason": "2026-12-25 公開の R9予想3本（n3e551c3a2792・n4d9144606fad・n4d3971296efb）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
+    },
+    "pe-construction-power-civil-magazine": {
+      "count": 3,
+      "reason": "2026-12-25 公開の R9予想3本（nb69b055d9f48・n7a3129185f82・n7ca7ebfd5e20）。原稿は公開リポジトリに置かないため noteMagazine 集計に乗らない"
     }
   }
 }

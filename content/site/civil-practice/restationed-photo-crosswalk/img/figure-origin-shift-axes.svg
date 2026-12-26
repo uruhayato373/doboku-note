@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="起点が10m手前に移った場合の新旧の測点軸。同じ場所の番号と累加距離を縦の線で結ぶ。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+</style></defs>
+<text class="s" x="24" y="20">自作の例　起点だけが10 m手前へ移る（測点間隔20 m）</text>
+<text class="b" x="24" y="66" style="fill:#2e6da4">旧測点（黒板の番号）</text>
+<line x1="60.0" y1="140" x2="340.0" y2="140" stroke="#2e6da4" stroke-width="3"/>
+<text class="b" x="24" y="404" style="fill:#3a7d44">新測点（新しい図面）</text>
+<line x1="40.0" y1="320" x2="340.0" y2="320" stroke="#3a7d44" stroke-width="3"/>
+<line x1="60.0" y1="134" x2="60.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="60.0" y="124" text-anchor="middle">No.0</text>
+<line x1="100.0" y1="134" x2="100.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="100.0" y="124" text-anchor="middle">No.1</text>
+<line x1="140.0" y1="134" x2="140.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="140.0" y="124" text-anchor="middle">No.2</text>
+<line x1="180.0" y1="134" x2="180.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="180.0" y="124" text-anchor="middle">No.3</text>
+<line x1="220.0" y1="134" x2="220.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="220.0" y="124" text-anchor="middle">No.4</text>
+<line x1="260.0" y1="134" x2="260.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="260.0" y="124" text-anchor="middle">No.5</text>
+<line x1="300.0" y1="134" x2="300.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="300.0" y="124" text-anchor="middle">No.6</text>
+<line x1="340.0" y1="134" x2="340.0" y2="146" stroke="#2e6da4" stroke-width="2"/><text class="s" x="340.0" y="124" text-anchor="middle">No.7</text>
+<line x1="40.0" y1="314" x2="40.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="40.0" y="344" text-anchor="middle">No.0</text>
+<line x1="80.0" y1="314" x2="80.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="80.0" y="344" text-anchor="middle">No.1</text>
+<line x1="120.0" y1="314" x2="120.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="120.0" y="344" text-anchor="middle">No.2</text>
+<line x1="160.0" y1="314" x2="160.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="160.0" y="344" text-anchor="middle">No.3</text>
+<line x1="200.0" y1="314" x2="200.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="200.0" y="344" text-anchor="middle">No.4</text>
+<line x1="240.0" y1="314" x2="240.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="240.0" y="344" text-anchor="middle">No.5</text>
+<line x1="280.0" y1="314" x2="280.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="280.0" y="344" text-anchor="middle">No.6</text>
+<line x1="320.0" y1="314" x2="320.0" y2="326" stroke="#3a7d44" stroke-width="2"/><text class="s" x="320.0" y="344" text-anchor="middle">No.7</text>
+<line x1="180.0" y1="146" x2="180.0" y2="314" stroke="#b22234" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="180.0" cy="140" r="5" fill="#b22234"/><circle cx="180.0" cy="320" r="5" fill="#b22234"/>
+<text class="b" x="188.0" y="180" style="fill:#b22234">旧 No.3</text><text class="s" x="188.0" y="198">累加距離60 m</text>
+<text class="b" x="188.0" y="278" style="fill:#b22234">新 No.3+10</text><text class="s" x="188.0" y="296">累加距離70 m</text>
+<line x1="40.0" y1="96" x2="60.0" y2="96" stroke="#d4a017" stroke-width="4"/><text class="s" x="40.0" y="90">10 m</text>
+<rect x="24" y="428" width="12" height="4" fill="#2e6da4"/><text class="s" x="44" y="434">青：旧の軸</text><rect x="140" y="428" width="12" height="4" fill="#3a7d44"/><text class="s" x="160" y="434">緑：新の軸</text>
+<rect x="24" y="446" width="12" height="4" fill="#b22234"/><text class="s" x="44" y="452">赤：同じ場所を示す対応</text><rect x="220" y="446" width="12" height="4" fill="#d4a017"/><text class="s" x="240" y="452">黄：起点の移動分</text>
+<text class="s" x="24" y="486">この方法は、線形が変わらない場合に限る</text>
+</svg>

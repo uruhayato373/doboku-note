@@ -1,37 +1,17 @@
 {
   "_comment": "check-admin-ui-debt のラチェット基準値。ページごとの生 card クラス・インライン style・生の <table>・生の badge クラス・shadcn の Card と Badge の直接利用・手で組んだ表の件数。増えたら CI が落ちる。shadcn 部品へ移して減らしたら `node scripts/checks/check-admin-ui-debt.mjs --update` で下げる（DN-0432）。",
-  "_updatedAt": "2026-11-06",
+  "_updatedAt": "2026-12-25",
   "totals": {
     "rawCard": 0,
-    "inlineStyle": 2,
+    "inlineStyle": 1,
     "rawTable": 0,
-    "rawBadge": 4,
-    "uiCard": 2,
-    "uiBadge": 3,
-    "handTable": 15,
+    "rawBadge": 0,
+    "uiCard": 1,
+    "uiBadge": 0,
+    "handTable": 7,
     "handChip": 0
   },
   "files": {
-    "tools/admin-app/src/app/content/items/[exam]/[work]/page.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 0,
-      "uiBadge": 0,
-      "handTable": 5,
-      "handChip": 0
-    },
-    "tools/admin-app/src/app/content/ledger/coconala/[id]/page.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 0,
-      "uiBadge": 0,
-      "handTable": 1,
-      "handChip": 0
-    },
     "tools/admin-app/src/app/content/lineup/page.tsx": {
       "rawCard": 0,
       "inlineStyle": 0,
@@ -89,7 +69,7 @@
       "rawBadge": 0,
       "uiCard": 0,
       "uiBadge": 0,
-      "handTable": 2,
+      "handTable": 1,
       "handChip": 0
     },
     "tools/admin-app/src/app/todo/page.tsx": {
@@ -116,69 +96,9 @@
       "rawCard": 0,
       "inlineStyle": 1,
       "rawTable": 0,
-      "rawBadge": 3,
-      "uiCard": 0,
-      "uiBadge": 0,
-      "handTable": 0,
-      "handChip": 0
-    },
-    "tools/admin-app/src/components/charts/BarChart.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 1,
-      "rawTable": 0,
       "rawBadge": 0,
       "uiCard": 0,
       "uiBadge": 0,
-      "handTable": 0,
-      "handChip": 0
-    },
-    "tools/admin-app/src/components/CopyButton.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 1,
-      "uiCard": 0,
-      "uiBadge": 0,
-      "handTable": 0,
-      "handChip": 0
-    },
-    "tools/admin-app/src/components/DocRootView.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 1,
-      "uiBadge": 0,
-      "handTable": 0,
-      "handChip": 0
-    },
-    "tools/admin-app/src/components/MetricsOverview.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 0,
-      "uiBadge": 0,
-      "handTable": 1,
-      "handChip": 0
-    },
-    "tools/admin-app/src/components/MonthlyReviewPlan.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 0,
-      "uiBadge": 1,
-      "handTable": 0,
-      "handChip": 0
-    },
-    "tools/admin-app/src/components/ui.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 0,
-      "uiBadge": 2,
       "handTable": 0,
       "handChip": 0
     }

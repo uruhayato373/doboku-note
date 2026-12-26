@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="3つの測点で、歩道内すりつけ型は横断2%のまま、全面切下げで民地側固定は2%から6%へ増える比較図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:14px;fill:#222}
+.s{font-size:13px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#222;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.jl{stroke:#3a7d44;stroke-width:3;fill:none}
+.rl{stroke:#b22234;stroke-width:3;fill:none}
+.kl{stroke:#2e6da4;stroke-width:2;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">通る帯の横断勾配を測点で比べる</text>
+<text class="s" x="20" y="46" text-anchor="start">模式の架空の値（幅2.0m・民地側18cm）</text>
+<text class="b" x="150" y="74" text-anchor="middle">始点</text>
+<text class="b" x="245" y="74" text-anchor="middle">中間</text>
+<text class="b" x="340" y="74" text-anchor="middle">終点</text>
+<text class="b" x="20" y="100" text-anchor="start">歩道内</text>
+<text class="s" x="20" y="118" text-anchor="start">すりつけ型</text>
+<path class="j" d="M 114 146 L 186 158 L 186 200 L 114 200 Z"/>
+<text class="b" x="150" y="128" text-anchor="middle">2%</text>
+<path class="j" d="M 209 146 L 281 158 L 281 200 L 209 200 Z"/>
+<text class="b" x="245" y="128" text-anchor="middle">2%</text>
+<path class="j" d="M 304 146 L 376 158 L 376 200 L 304 200 Z"/>
+<text class="b" x="340" y="128" text-anchor="middle">2%</text>
+<text class="b" x="20" y="225" text-anchor="start">全面切下げ</text>
+<text class="s" x="20" y="243" text-anchor="start">民地側は固定</text>
+<path class="w" d="M 114 271 L 186 283 L 186 325 L 114 325 Z"/>
+<text class="b" x="150" y="253" text-anchor="middle">2%</text>
+<path class="w" d="M 209 271 L 281 295 L 281 325 L 209 325 Z"/>
+<text class="b" x="245" y="253" text-anchor="middle">4%</text>
+<path class="w" d="M 304 271 L 376 307 L 376 325 L 304 325 Z"/>
+<text class="b" x="340" y="253" text-anchor="middle">6%</text>
+<text class="s" x="20" y="358" text-anchor="start">車道側の縁の高さ</text>
+<text class="s" x="150" y="358" text-anchor="middle">14cm</text>
+<text class="s" x="245" y="358" text-anchor="middle">10cm</text>
+<text class="s" x="340" y="358" text-anchor="middle">6cm</text>
+<text class="s" x="20" y="376" text-anchor="start">（全面切下げ）</text>
+<rect class="j" x="20" y="396" width="16" height="16" rx="0"/>
+<text class="s" x="44" y="409" text-anchor="start">傾きが変わらない</text>
+<rect class="w" x="20" y="420" width="16" height="16" rx="0"/>
+<text class="s" x="44" y="433" text-anchor="start">傾きが途中で増える</text>
+<text class="s" x="20" y="462" text-anchor="start">各断面は左が民地側、右が車道側。</text>
+<text class="s" x="20" y="482" text-anchor="start">縮尺なし。高さは縁の高さのみ示す。</text>
+</svg>

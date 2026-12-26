@@ -9,10 +9,12 @@
  *
  * 1 回の実行でやること（scripts/ops/weekly-collect.mjs が収集用 worktree＝最新の develop で呼ぶ）:
  *   1. 反映計画（scripts/lib/note-sync-plan.mjs）＋ note 上の今のカバー → 記事ごとの未反映の部品（本文・カバー・タグ）
- *   2. 本文を上げ直す記事のうち、配布 PDF が手元に無いものは Drive vault から取り寄せる（添付を貼り直すため）
- *   3. note-update-body --sync で記事ごとに 1 回だけ更新（カバー → 本文 → タグ → 更新する → API で確認 → 台帳へ記録）
- *   4. マガジンのカバー（記事とは別の設定画面）も同じ判定で登録する
- *   5. 記事カバーは private R2、マガジンカバーは Drive vault へ保存し、台帳と実行記録を develop へ push する
+ *   2. 文の書き換えと段落の追加だけの記事は、note-patch-body で変えた箇所だけを直す（本文を消さないので PDF 添付に触れず、
+ *      添付の上げ直しも取り寄せも要らない。判定は lib/note-patch-plan.mjs・--dry-run で内訳が出る）。直せなければ 3・4 へ回す
+ *   3. 全文を貼り直す記事のうち、配布 PDF が手元に無いものは Drive vault から取り寄せる（添付を貼り直すため）
+ *   4. note-update-body --sync で記事ごとに 1 回だけ更新（カバー → 本文 → タグ → 更新する → API で確認 → 台帳へ記録）
+ *   5. マガジンのカバー（記事とは別の設定画面）も同じ判定で登録する
+ *   6. 記事カバーは private R2、マガジンカバーは Drive vault へ保存し、台帳と実行記録を develop へ push する
  *   止まっている記事（中断・会員特典の公開範囲未指定など）は触らず、管理画面の /content/note-sync に理由と直し方が出る。
  *
  * CLI（専用 worktree のルートで実行する。ブランチに乗った HEAD では --dry-run 以外を拒否する）:
@@ -35,7 +37,7 @@
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, relative } from 'node:path';
 import { loadNoteCoverInventory } from '../lib/note-cover-inventory.mjs';
 import { renderNoteCharacterCover } from '../lib/note-character-cover.mjs';
 import { fetchCreatorMagazines } from '../lib/note-api.mjs';
@@ -43,8 +45,9 @@ import {
   designVersions, fetchLiveArticles, fetchLiveMagazines, planCoverWork, readLedger, recordCover, sameImage, writeLedger,
 } from '../lib/note-cover-live.mjs';
 import { buildSyncPlan, countPlan, orderForRun, withLiveCovers } from '../lib/note-sync-plan.mjs';
+import { classifyPatchRun, planPatches } from '../lib/note-patch-route.mjs';
 import { readSyncSignals } from '../lib/note-sync-priority.mjs';
-import { classifyNoteSyncRun } from '../lib/note-sync-results.mjs';
+import { classifyNoteSyncRun, reconcileNoteSync } from '../lib/note-sync-results.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { NOTE_CREATOR } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -54,6 +57,9 @@ import { DRIVE_FAIL_LIMIT, driveState, fitCount, isTransientFailure, perArticleM
 
 const TAG = '[note-sync]';
 const args = process.argv.slice(2);
+const VALUE_FLAGS = ['--max', '--deadline-min', '--only'];
+const unknown = args.filter((arg, i) => !['--dry-run', '--no-push', '--magazines-only', ...VALUE_FLAGS].includes(arg) && !VALUE_FLAGS.includes(args[i - 1]));
+if (unknown.length) { console.error(`${TAG} 知らない引数: ${unknown.join(' ')}。note に触らず終える（使い方は冒頭コメント）`); process.exit(2); }
 const DRY = args.includes('--dry-run');
 const NO_PUSH = args.includes('--no-push');
 const MAX = Number(args[args.indexOf('--max') + 1]) || 200;
@@ -137,7 +143,20 @@ function runUpdate(chunk) {
   return { ...run, ms: Date.now() - t0 };
 }
 
+/** 部分更新に回せる記事を note-patch-body に渡し、結果の JSON（開けなければ null）とかかった時間を返す */
+function runPatches(inputs) {
+  mkdirSync(WORK, { recursive: true });
+  const file = join(WORK, `patch-${stamp()}.json`); const out = file.replace(/\.json$/, '-result.json');
+  writeFileSync(file, JSON.stringify({ items: inputs }, null, 2) + '\n');
+  const t0 = Date.now();
+  node(['scripts/note/note-patch-body.mjs', '--patches', relative(ROOT, file), '--out', relative(ROOT, out), '--commit'], file.replace(/\.json$/, '.log'));
+  return { results: existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')) : null, ms: Date.now() - t0 };
+}
+
 async function syncArticles(planned) {
+  // 文の書き換え・段落の追加だけの記事は、本文を消さずに直す（PDF 添付を上げ直さない）
+  const { patches } = planPatches(ROOT, planned);
+  console.log(`${TAG} 部分更新で足りる記事 ${patches.size} / 本文を直す記事 ${planned.filter((x) => x.parts.includes('body')).length}（残りは全文の貼り直し）`);
   const items = planned.slice();
   const updated = []; const failed = []; const deferred = []; let attempted = 0;
   const defer = (list, reason) => deferred.push(...list.map((item) => ({ path: item.path, parts: item.parts, reason })));
@@ -153,8 +172,23 @@ async function syncArticles(planned) {
       console.log(`${TAG} 締め切り（開始から ${DEADLINE_MIN} 分）までに次の記事が終わらない見込みなので区切る（更新 ${updated.length}・失敗 ${failed.length}・翌週へ ${items.length - i}）`);
       return { updated, failed, deferred, attempted, stopped: true };
     }
-    const slice = items.slice(i, i + n);
+    let slice = items.slice(i, i + n);
     i += slice.length;
+    const small = slice.filter((x) => patches.has(x.path));
+    if (small.length) {
+      const run = runPatches(small.map((x) => patches.get(x.path)));
+      const r = classifyPatchRun(small, run.results);
+      for (const x of small) patches.delete(x.path); // 部分更新は 1 回だけ試す
+      updated.push(...r.updated); failed.push(...r.failed);
+      const done = r.updated.length + r.failed.length;
+      spentMs += run.ms; tried += done; attempted += done;
+      console.log(`${TAG} 部分更新 ${small.length} 本: 反映 ${r.updated.length}・失敗 ${r.failed.length}・全文の貼り直しへ ${r.rest.length}`);
+      const rest = new Map(r.rest.map((x) => [x.path, x]));
+      const kept = slice.filter((x) => !small.includes(x) || rest.has(x.path)).map((x) => rest.get(x.path) ?? x);
+      items.splice(i - slice.length, slice.length, ...kept);
+      i -= slice.length - kept.length;
+      slice = kept;
+    }
     // 本文を上げ直す記事の配布 PDF を Drive から取り寄せる。取り寄せられなかった記事は note へ送らない
     // （送ると note-update-body が「添付がローカルに無い」で 1 本ずつ失敗し、5 本続くと残り全部が止まる。
     //   2026-10-04 の週次は BK-01 道路の 7 本でこれに当たり、以降の記事とマガジンが反映されなかった）
@@ -191,6 +225,7 @@ async function syncArticles(planned) {
     if (run.status === 2) { // account gate（dobokunote 未ログイン）
       problems.push('note にログインできていない（account gate で停止）');
       notify('note のログインが切れています。同期を止めました');
+      defer([...chunk, ...items.slice(i)], 'logged-out');
       return { updated, failed, deferred, attempted, stopped: true, loggedOut: true };
     }
     const results = classifyNoteSyncRun(chunk, run.out);
@@ -231,7 +266,7 @@ async function syncArticles(planned) {
       return { updated, failed, deferred, attempted, stopped: true };
     }
     console.log(`${TAG} 記事 ${i}/${items.length}（更新 ${updated.length}・失敗 ${failed.length}・翌週へ ${deferred.length}・1 記事 ${(perArticleMs({ articles: tried, elapsedMs: spentMs }) / 60_000).toFixed(1)} 分）`);
-    if (/\[ABORT\] \d+ 本連続で失敗/.test(run.out)) { problems.push('記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）'); return { updated, failed, deferred, attempted, stopped: true }; }
+    if (/\[ABORT\] \d+ 本連続で失敗/.test(run.out)) { defer(items.slice(i), 'consecutive-failures'); problems.push('記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）'); return { updated, failed, deferred, attempted, stopped: true }; }
   }
   return { updated, failed, deferred, attempted, stopped: false };
 }
@@ -323,6 +358,9 @@ console.log(`${TAG} 記事${ONLY ? `（${ONLY} の範囲）` : ''}: 反映済み
 console.log(`${TAG} 部品: ${JSON.stringify(counts.parts)} / PDF 取り寄せ ${counts.pdfPull} / マガジン 要登録 ${magPlan.pending.length}・保留 ${magPlan.hold.length}`);
 
 if (DRY) {
+  const { patches, reasons } = planPatches(ROOT, articles);
+  console.log(`${TAG} 本文を消さずに直せる記事 ${patches.size} / 全文の貼り直し ${reasons.size}`);
+  for (const [path, reason] of reasons) console.log(`  全文: ${path}（${reason}）`);
   for (const x of articles.slice(0, 30)) console.log(`  #${x.rank} ${x.path}（単品 ${x.priority.directYen ?? "—"}・マガジン按分 ${x.priority.magazineShareYen ?? "—"}・前月PV ${x.priority.pageViews ?? "—"}・${x.parts.join('・')}${x.needsPdfPull ? '・PDF 取り寄せ' : ''}）`);
   process.exit(0);
 }
@@ -348,6 +386,10 @@ if (art.updated.some((x) => x.parts.includes('cover'))) {
 if (mag.updated.length) {
   save(['scripts/storage/drive-vault-sync.mjs', '--group', 'note-magazine-cover-png', '--commit'], 'マガジンカバーを Drive へ保存できなかった（drive-vault-sync）');
 }
+// 選んだ記事が更新・失敗・次回へのどれにも無い、または 2 か所にあるときは、記録を成功に見せない（DN-1357）
+const tally = reconcileNoteSync(articles, art);
+if (tally.missing.length) art.deferred.push(...tally.missing.map((x) => ({ path: x.path, parts: x.parts, reason: 'unaccounted' })));
+if (!tally.ok) problems.push(`同期の件数が合わない（選んだ ${articles.length}・行き先なし ${tally.missing.length}・二重 ${tally.duplicated.length}・対象外 ${tally.unexpected.length}）`);
 appendSyncLog({
   startedAt, finishedAt: new Date().toISOString(),
   plan: { synced: counts.synced, ready: counts.ready, blocked: counts.blocked, blockers: counts.blockers, ...(ONLY ? { only: ONLY } : {}), ...(MAGAZINES_ONLY ? { magazinesOnly: true } : {}) },
@@ -360,7 +402,7 @@ commitAndPush();
 console.log(`${TAG} 更新 記事 ${art.updated.length}/${articles.length}・マガジン ${mag.updated.length}/${magPlan.pending.length}`);
 if (art.deferred.length) {
   const by = Object.entries(art.deferred.reduce((m, d) => ({ ...m, [d.reason]: (m[d.reason] ?? 0) + 1 }), {}));
-  const label = { 'attachment-daily-limit': '添付の日次上限', 'time-budget': '締め切り', 'drive-unavailable': 'Drive が読めない', stopped: '止められた' };
+  const label = { 'attachment-daily-limit': '添付の日次上限', 'time-budget': '締め切り', 'drive-unavailable': 'Drive が読めない', stopped: '止められた', 'logged-out': 'ログイン切れ', 'consecutive-failures': '連続失敗で停止', unaccounted: '行き先なし' };
   console.log(`${TAG} 未反映 ${art.deferred.length} 記事は次回へ回す（${by.map(([r, n]) => `${label[r] ?? r} ${n}`).join('・')}）`);
 }
 if (art.failed.length || mag.failed.length || problems.length) {

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="際の値を見たら元の記録を探し、あれば丸める前の差で内外を読み、無いか粗ければ協議し、扱いを残す流れ図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">際の値を見たときの確認</text>
+<rect class="w" x="32" y="36" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="57" text-anchor="middle">差が限度の近くに並ぶ</text>
+<text class="s" x="200" y="75" text-anchor="middle">合格の欄でも、ここで立ち止まる</text>
+<line class="a" x1="200" y1="88" x2="200" y2="102"/>
+<polygon points="195,100 205,100 200,108" fill="#555"/>
+<rect class="k" x="32" y="110" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="131" text-anchor="middle">野帳や計測データを探す</text>
+<text class="s" x="200" y="149" text-anchor="middle">どの値が元の測定かを確かめる</text>
+<path class="a" d="M200 162 V172 M116 172 H284 M116 172 V194 M284 172 V194"/>
+<polygon points="111,192 121,192 116,200" fill="#555"/>
+<polygon points="279,192 289,192 284,200" fill="#555"/>
+<text class="s" x="108" y="188" text-anchor="end">ある</text>
+<text class="s" x="292" y="188" text-anchor="start">無い・粗い</text>
+<rect class="k" x="32" y="202" width="164" height="86" rx="6"/>
+<text class="b" x="114" y="227" text-anchor="middle">丸める前の差と</text>
+<text class="b" x="114" y="245" text-anchor="middle">限度で内外を読む</text>
+<text class="s" x="114" y="269" text-anchor="middle">限度の端数も丸めない</text>
+<rect class="r" x="204" y="202" width="164" height="86" rx="6"/>
+<text class="b" x="286" y="227" text-anchor="middle">測り直しか</text>
+<text class="b" x="286" y="245" text-anchor="middle">別の記録かを協議</text>
+<text class="s" x="286" y="269" text-anchor="middle">元の値は消さない</text>
+<path class="a" d="M116 288 V308 H284 V288 M200 308 V322"/>
+<polygon points="195,322 205,322 200,330" fill="#555"/>
+<rect class="j" x="32" y="332" width="336" height="50" rx="6"/>
+<text class="b" x="200" y="353" text-anchor="middle">扱いと根拠を打合せ簿に残す</text>
+<text class="s" x="200" y="371" text-anchor="middle">器械、桁、丸めの扱い、日付</text>
+<rect class="g" x="32" y="396" width="336" height="52" rx="6"/>
+<text class="s" x="44" y="414" text-anchor="start">黄：きっかけ　青：確かめる手順</text>
+<text class="s" x="44" y="430" text-anchor="start">赤：記録で決められないとき　緑：残す記録</text>
+</svg>

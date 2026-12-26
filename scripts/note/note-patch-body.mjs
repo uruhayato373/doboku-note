@@ -11,13 +11,14 @@
  *   node scripts/note/note-patch-body.mjs --patches <file> --commit [--max 50] [--only <パスの先頭>]
  *   npm run note-patch-body -- --patches <file> --commit
  * 入力: { "items": [{ "article": "content/note/…/article.md", "baseHash": "<直す前の bodyHash>", "afterHash": "<直した後>", "ops": [...] }] }
- *   作るのは scripts/maint/fix-note-grader-claims.mjs（原稿を直すのと同時に書き出す）。
+ *   作るのは scripts/note/note-sync-routine.mjs（原稿の差分から・lib/note-patch-plan.mjs）と
+ *   scripts/maint/fix-note-grader-claims.mjs（原稿を直すのと同時に書き出す）。
  * 1 記事の流れ: 著者として API を読む（公開されていない下書きがあれば飛ばす）→ 編集画面を開く → 前提の確認（置き換える文の数が原稿の旧版と同じ）→ 書き換え →
- *   添付・画像・埋め込みの数が変わっていないか確認 → 境界を動かさずに「更新する」→ 編集画面を開き直し、著者として API の本文（有料部分を含む）でも確かめる。
+ *   直した所のほかの全ブロックと、添付・画像・埋め込みの数が変わっていないか確認 → 境界を動かさずに「更新する」→ 著者として読んだ API の本文（有料部分を含む）で確かめる。
  *   前提が合わない記事は触らずに飛ばす（理由を結果ファイルに残す）。書き換え後の確認で外れたら保存せずに止める。
  * 台帳: 直す前の原稿が公開ページと同じだった記事（台帳のハッシュ＝baseHash）で、原稿が afterHash のままのときだけ
  *   再公開ハッシュを記録する。それ以外は「未反映」のまま残し、週次の同期に任せる。
- * 結果: .tmp/note-patch-results-<日時>.json（成功・飛ばし・失敗と理由）。
+ * 結果: .tmp/note-patch-results-<日時>.json か --out のパス（成功・飛ばし・失敗と理由）。
  * exit: 0 = 失敗なし（飛ばしはあってよい）/ 1 = 失敗あり・連続失敗で中断・API に止められた（403・429）/ 2 = ログインのアカウント違い
  * 罠: note の API は短い間に読みすぎると 403 を返す。記事の間を 20 秒空け、403・429 は 1 分おきに 4 回まで読み直す。
  * 罠: 保存したあとに確認で外れた記事は、公開ページが書き換わっている。結果ファイルの failedAfterSave を人が見る。
@@ -30,7 +31,8 @@ import { launchNoteContext, assertAccountGate } from '../lib/note-browser.mjs';
 import { publishLive } from '../lib/note-live-publish.mjs';
 import { assertLiveBody, formatLiveIssues } from '../lib/note-live-check.mjs';
 import { bodyHash, loadState, recordPublishedHash } from '../lib/note-republish-hash.mjs';
-import { alreadyApplied, applyOps, htmlCounts, invariantProblems, liveHtmlProblems, planProblems, readBlocks, snapshotEditor, verifyProblems } from '../lib/note-editor-patch.mjs';
+import { alreadyApplied, applyOps, boundarySideProblems, embedList, invariantProblems, liveHtmlProblems, planProblems, readBlocks, readHtmlBlocks, sequenceProblems, snapshotEditor, verifyProblems } from '../lib/note-editor-patch.mjs';
+import { clearAborted } from '../lib/note-sync-plan.mjs';
 import { sleep } from '../lib/sleep.mjs';
 
 const args = parseCliArgs({
@@ -38,6 +40,7 @@ const args = parseCliArgs({
   commit: { type: 'boolean' },
   max: { type: 'string' },
   only: { type: 'string' },
+  out: { type: 'string' },
   'max-consecutive-fail': { type: 'string' },
 }, process.argv.slice(2));
 if (!args.patches) { console.error('--patches <file> が要る'); process.exit(2); }
@@ -67,7 +70,7 @@ async function readAsAuthor(noteId, { tries = 4, waitMs = 60000 } = {}) {
       const r = await ctx.request.get(`https://note.com/api/v3/notes/${noteId}`, { timeout: 30000 });
       if (r.ok()) {
         const d = (await r.json())?.data;
-        if (d) return { body: d.body || '', hasDraft: !!d.has_draft };
+        if (d) return { body: d.body || '', hasDraft: !!d.has_draft, separator: d.separator || null };
       } else if (![403, 429].includes(r.status())) return null;
       console.log(`  [api] ${r.status()} → ${waitMs / 1000} 秒待って読み直す（${i + 1}/${tries}）`);
     } catch { /* 通信の一時的な失敗は待って読み直す */ }
@@ -77,10 +80,12 @@ async function readAsAuthor(noteId, { tries = 4, waitMs = 60000 } = {}) {
 }
 
 /** 直す前の原稿が公開ページと同じで（台帳＝baseHash）、原稿が直した版のまま（afterHash）なら、再公開ハッシュを記録する。 */
-function recordIfSynced(it) {
+function recordIfSynced(it, noteId) {
   const st = loadState();
-  return st.hashes?.[it.article] === it.baseHash && bodyHash(readFileSync(join(ROOT, it.article), 'utf8')) === it.afterHash
+  const recorded = st.hashes?.[it.article] === it.baseHash && bodyHash(readFileSync(join(ROOT, it.article), 'utf8')) === it.afterHash
     && recordPublishedHash(it.article);
+  if (recorded) clearAborted(ROOT, noteId);
+  return recorded;
 }
 
 async function openEditor(page, noteId) {
@@ -113,7 +118,7 @@ try {
       if (pre.blocked) { console.error(`${tag} note の API に読ませてもらえない（403・429 が続く）→ 残りを流さない`); results.blocked = true; break; }
       if (pre.hasDraft) { console.log(`${tag} 公開されていない下書きがある → 触らずに飛ばす`); results.skipped.push({ article: it.article, reason: 'has_draft（公開されていない下書きがある）' }); consec = 0; continue; }
       if (!liveHtmlProblems(it.ops, pre.body).length) {
-        const rec = recordIfSynced(it);
+        const rec = recordIfSynced(it, noteId);
         console.log(`${tag} 公開本文はすでに直っている → 飛ばす${rec ? '（再公開ハッシュを記録）' : ''}`);
         results.already.push({ article: it.article, recorded: rec }); consec = 0; continue;
       }
@@ -130,28 +135,30 @@ try {
       if (!applied.ok) throw new Error(`書き換えられない: ${applied.reason}`);
       await sleep(1500);
       const after = await snapshotEditor(page);
-      const bad = [...verifyProblems(it.ops, await readBlocks(page)), ...invariantProblems(before, after)];
+      const edited = await readBlocks(page);
+      const bad = [...verifyProblems(it.ops, edited), ...sequenceProblems(it.ops, blocks, edited), ...invariantProblems(before, after)];
       if (bad.length) throw new Error(`書き換え後の確認で外れた（保存しない）: ${bad.join(' / ')}`);
 
       if (!(await publishLive(page, noteId, undefined, isPaid, { preserveLines: true, screenshotPrefix: 'np' }))) throw new Error('「更新する」まで進めない（保存していない可能性が高い。スクショ .tmp/np-*）');
 
-      // 公開された版を開き直して確かめる（有料部分も著者のエディタなら読める）
-      await sleep(3000);
-      await openEditor(page, noteId);
-      const liveBlocks = await readBlocks(page);
-      const liveSnap = await snapshotEditor(page);
-      const postBad = [...verifyProblems(it.ops, liveBlocks), ...invariantProblems(before, liveSnap)];
+      // 公開された版を、著者として読んだ API の本文（有料部分を含む）で確かめる。編集画面は開き直さない
+      // （公開の直後に開き直すと、公開版と同じ中身の下書きが残り、次の部分更新が飛ばされる。2026-12-25）
+      await sleep(5000);
+      const postBad = [];
       const post = await readAsAuthor(noteId);
       if (!post) postBad.push('更新後に著者として記事を読めない');
       else if (post.blocked) {
-        console.error(`${tag} 保存した。エディタでは確かめたが、API が 403・429 のため公開本文は確かめていない → 残りを流さない`);
+        console.error(`${tag} 保存した。書き換えは編集画面で確かめたが、API が 403・429 のため公開本文は確かめていない → 残りを流さない`);
         results.unverified = [...(results.unverified || []), { article: it.article, noteId }];
         break;
       } else {
         postBad.push(...liveHtmlProblems(it.ops, post.body));
+        postBad.push(...sequenceProblems(it.ops, await readHtmlBlocks(page, pre.body), await readHtmlBlocks(page, post.body)));
         if (post.hasDraft) postBad.push('更新後も下書きが残っている');
-        const a = htmlCounts(pre.body); const b = htmlCounts(post.body);
-        if (a.pdf !== b.pdf || a.img !== b.img || a.figure !== b.figure) postBad.push(`公開本文の添付・画像・埋め込みが変わった（pdf ${a.pdf}→${b.pdf}・img ${a.img}→${b.img}・figure ${a.figure}→${b.figure}）`);
+        if (post.separator !== pre.separator) postBad.push('有料境界のブロックが変わった');
+        postBad.push(...boundarySideProblems(it.ops, post.body, post.separator));
+        const a = embedList(pre.body); const b = embedList(post.body);
+        if (a.join('|') !== b.join('|')) postBad.push(`公開本文の添付・画像・リンクカードが変わった（${a.length} → ${b.length} 件）`);
       }
       const chk = await assertLiveBody(noteId, { paid: isPaid });
       if (!chk.fetchError && !chk.ok) postBad.push(`公開本文の検査: ${formatLiveIssues(chk, null)}`);
@@ -160,8 +167,8 @@ try {
         results.failedAfterSave.push({ article: it.article, noteId, reason: postBad.join(' / ') });
         break; // 保存後の外れは系統的な原因を疑い、残りを流さない
       }
-      const recorded = recordIfSynced(it);
-      console.log(`${tag} OK（添付 ${liveSnap.attachments.length}・画像 ${liveSnap.images}・埋め込み ${liveSnap.embeds} は変わらず）${recorded ? '・再公開ハッシュを記録' : '・台帳は未反映のまま（直す前から未反映の変更がある）'}`);
+      const recorded = recordIfSynced(it, noteId);
+      console.log(`${tag} OK（添付 ${after.attachments.length}・画像 ${after.images}・埋め込み ${after.embeds} は変わらず）${recorded ? '・再公開ハッシュを記録' : '・台帳は未反映のまま（直す前から未反映の変更がある）'}`);
       results.ok.push({ article: it.article, noteId, recorded: !!recorded });
       consec = 0;
       await sleep(PACE_MS); // API を読みすぎないよう、記事の間を空ける
@@ -174,7 +181,7 @@ try {
 } finally {
   await ctx.close().catch(() => {});
   mkdirSync(join(ROOT, '.tmp'), { recursive: true });
-  const out = join(ROOT, `.tmp/note-patch-results-${results.startedAt.replace(/[:.]/g, '-')}.json`);
+  const out = join(ROOT, args.out || `.tmp/note-patch-results-${results.startedAt.replace(/[:.]/g, '-')}.json`);
   writeFileSync(out, JSON.stringify(results, null, 2) + '\n');
   console.log(`\n[patch] 成功 ${results.ok.length}・反映済み ${results.already.length}・飛ばし ${results.skipped.length}・失敗 ${results.failed.length}・保存後の失敗 ${results.failedAfterSave.length}・保存後に API で未確認 ${(results.unverified || []).length}${results.blocked ? '・API に止められて中断' : ''}（${out.replace(ROOT + '/', '')}）`);
 }

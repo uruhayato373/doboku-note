@@ -58,9 +58,9 @@ test('添付・画像・埋め込みの数が変わったら外れる', () => {
 });
 
 test('公開本文（HTML）で置き換えと前置きを確かめる', async () => {
-  const { liveHtmlProblems, htmlCounts } = await import('../scripts/lib/note-editor-patch.mjs');
+  const { liveHtmlProblems, embedList } = await import('../scripts/lib/note-editor-patch.mjs');
   const html = '<h3>答案の自己点検ポイント（安全管理）</h3><p>採点基準は公表されていません。</p><h3>答案の自己点検ポイント（品質管理）</h3><p>a.pdf</p><img src="x">';
   assert.deepEqual(liveHtmlProblems(ops, html), []);
   assert.equal(liveHtmlProblems(ops, '<h3>採点者が見るポイント</h3>').length, 3);
-  assert.deepEqual(htmlCounts(html), { pdf: 1, img: 1, figure: 0 });
+  assert.deepEqual(embedList('<figure embedded-content-key="emb1"></figure><img alt="" src="a.png">'), ['emb1', 'a.png']);
 });

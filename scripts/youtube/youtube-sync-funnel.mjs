@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 /** Sync approved metadata repairs with exact before/after hashes and live state checks. */
-// node scripts/youtube/youtube-sync-funnel.mjs --plan <content/sns/youtube/metadata-plans/計画.json> — 既存動画の概要欄同期のdry-run。--commit は運営者が変更版の最終承認を記録した後、youtube-single-publish.yml の mode=sync-funnel から実行。旧/新SHA・公開範囲・動画IDを照合し、API更新後に読み戻す
+// node scripts/youtube/youtube-sync-funnel.mjs --plan <content/sns/youtube/metadata-plans/計画.json> — 既存動画の概要欄同期のdry-run。--commit は変更版の最終承認（運営者か、description-reorder は方針）を記録した後、youtube-single-publish.yml の mode=sync-funnel から実行。旧/新SHA・公開範囲・動画IDを照合し、API更新後に読み戻す
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { google } from 'googleapis';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
-import { loadRegistry, resolveCopy } from '../lib/content-registry.mjs';
+import { approvalParts, loadRegistry, resolveCopy } from '../lib/content-registry.mjs';
 import { approvalState } from '../lib/media-review.mjs';
+import { readPolicy } from '../lib/video-publish-gate.mjs';
+import { METADATA_REPAIR_KIND, metadataRepairProblems } from '../lib/youtube-metadata-repair.mjs';
 import { writableSnippet } from '../lib/youtube-migration.mjs';
 import { sleep } from '../lib/sleep.mjs';
 
@@ -28,18 +30,20 @@ const reg = loadRegistry(REPO_ROOT);
 const publications = new Map(reg.publications.map((p) => [p.id, p]));
 const media = new Map(reg.media.map((m) => [m.id, m]));
 const now = Date.now();
+const policy = readPolicy(REPO_ROOT);
 const targets = plan.items.map((item) => {
   const pub = publications.get(item.publicationId);
   const creditRepair = item.repairKind === 'voicevox-credit';
   const legacyFunnel = item.repairKind === 'legacy-funnel';
-  if (item.repairKind && !creditRepair && !legacyFunnel) throw new Error(`未対応の修復種別: ${item.publicationId}`);
+  const reorder = item.repairKind === METADATA_REPAIR_KIND;
+  if (item.repairKind && !creditRepair && !legacyFunnel && !reorder) throw new Error(`未対応の修復種別: ${item.publicationId}`);
   const stateMatches = legacyFunnel
     ? (['published', 'uploaded_private'].includes(item.expectedStatus) && pub?.status === item.expectedStatus &&
       (item.expectedStatus === 'uploaded_private' ? !pub.publishAt : Date.parse(pub.publishAt) < now - 5 * 60_000))
-    : creditRepair
+    : creditRepair || reorder
       ? pub?.status === 'published' && Date.parse(pub.publishAt) < now - 5 * 60_000
       : pub?.status === 'scheduled' && Date.parse(pub.publishAt) > now + 5 * 60_000;
-  if (!pub || pub.channel !== 'youtube' || pub.format !== 'longform' ||
+  if (!pub || pub.channel !== 'youtube' || !(pub.format === 'longform' || (reorder && pub.format === 'short')) ||
       pub.platform?.id !== item.videoId || (pub.publishAt ?? null) !== (item.publishAt ?? null) || !stateMatches) {
     throw new Error(`状態・動画ID・公開時刻が計画と違う: ${item.publicationId}`);
   }
@@ -47,11 +51,15 @@ const targets = plan.items.map((item) => {
   if (!copy?.title || !copy?.description || sha(copy.description) !== item.toSha256 ||
       !/^[0-9a-f]{64}$/.test(item.fromSha256)) throw new Error(`新概要欄のハッシュが計画と違う: ${item.publicationId}`);
   const approval = approvalState(REPO_ROOT, pub, media);
+  if (reorder) {
+    const problems = metadataRepairProblems({ policy, item, pub, parts: approvalParts(REPO_ROOT, pub, media), state: approval, now });
+    if (problems.length) throw new Error(`概要欄の並べ替えの関門に通らない: ${item.publicationId}（${problems.join(' / ')}）`);
+  }
   return { item, pub, copy, approval };
 });
 function finalApprovalReady(item, approval) {
   return ['user', 'policy'].includes(approval.final.by) && approval.final.valid &&
-    (item.repairKind !== 'legacy-funnel' || (!approval.final.grandfathered && approval.final.contentSha256 === approval.final.current));
+    (!['legacy-funnel', METADATA_REPAIR_KIND].includes(item.repairKind) || (!approval.final.grandfathered && approval.final.contentSha256 === approval.final.current));
 }
 console.log(`[youtube-funnel] 既存動画 ${targets.length} 本 / ${args.includes('--commit') ? 'API更新' : 'dry-run'}`);
 for (const { item, approval } of targets) console.log(`  ${item.publicationId} 承認=${finalApprovalReady(item, approval) ? '有効' : '要更新'}`);
@@ -80,7 +88,7 @@ async function readVideo(id) {
   return video;
 }
 function checkStatus(video, item) {
-  if (item.repairKind === 'voicevox-credit') {
+  if (item.repairKind === 'voicevox-credit' || item.repairKind === METADATA_REPAIR_KIND) {
     if (video.status?.privacyStatus !== 'public') throw new Error(`公開状態が違う: ${item.publicationId}`);
     return;
   }

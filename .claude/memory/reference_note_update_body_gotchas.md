@@ -15,7 +15,7 @@ metadata:
 - 無料の会員特典記事がラインを引かずに更新され全文会員限定になった事故がある（2026-09-23）。今は指定（`--trial-line-bottom`／`--keep-member-lock`）が無いと中断し、公開後 is_limited なら FAIL。
 
 ## 「完了」「OK」でも反映されていない／壊れている
-- 下書きにだけ入り公開版が旧版のまま: ABORT 後は下書きに追記が残り、次の実行が「既に存在」で skip する。公開 API に無ければ `--save-only --keep-boundary --text x --url <URL> --commit` で下書きを公開する（`--force` は再追記で重複）。
+- 下書きにだけ入り公開版が旧版のまま: ABORT 後は下書きに追記が残り、次の実行が「既に存在」で skip する。公開 API に無ければ `--save-only --allow-draft --keep-boundary --text x --url <URL> --commit` で下書きを公開する（先に編集画面で下書きの中身を確かめる。`--force` は再追記で重複）。
 - `[5e]` は構造の崩れしか見ない。新しい原稿の文・リンク先が公開本文に出たかは `[5g]`（`[5g]` の WARN や「材料が無い」は手で確かめる。公開 API の本文に新しい文字列があるか）。
 - 原稿の URL が公開本文で途中で切れることがある（`coconala.com/servi`）。`assertLiveBody` が FAIL にする。直し方は全文置換。台帳側の発見は `npm run content-ledger -- --refresh-cta` の `missing`。
 - `[5e] FAIL: 画像欠落(live=0)` は有料記事では偽陰性になる（公開 API は無料部分しか返さない）。`[4.4] 確定=N/N` と `[5c] 更新する` が通っていれば公開は成功。認証済みでライブを開いて画像と paid wall を確かめ、`recordPublishedHash`（`scripts/lib/note-republish-hash.mjs`）で drift を解消する。
@@ -63,5 +63,8 @@ autocomplete が初回 Enter を飲み、タグが連結して赤枠になる（
 - `check-note-structure` の有料 probe は、無料側に同じ文があると PAYWALL_LEAK になる（無料部分に無い行から選ぶよう修正済み）。
 - 未マージ branch で配信した記事は develop の frontmatter が draft で偽赤。API で実体を確認して frontmatter だけ develop に取り込む。
 - `check-note-attachments:live --only` は PDF を約束する記事だけが対象。対象 0 は「壊れていない」ではなく射程外。
+- 箇条書きの項目の下に字下げで note の URL を置くと、カード化のときに項目の文ごと公開側から消える（2026-12-25・総監マガジンの歩き方で8項目）。項目をやめて「段落 → 空行 → URL」にする。同日の走査でほかの原稿に同じ書き方は0件。
 
 関連: [[reference_note_publish_price_field]] [[reference_note_status_reconciler]] [[project_note_write_automation]] [[project_note_revenue_strategy_2026]] [[feedback_note_article_three_set_dod]]
+
+- **文字が同じままリンク先だけ替える**: `note-update-partial` の `replaceLink`・`replaceElementHtml` は、本文中のリンクではエディタに元の URL へ戻される（2026-12-25・n5a823955985c。前者は保存後の再読、後者は保存前の検証で止まった）。添付の無い無料記事は `note-update-body --parts body --article <path> --commit` で入れ直す。添付のある有料記事には使わない（添付が消える）。

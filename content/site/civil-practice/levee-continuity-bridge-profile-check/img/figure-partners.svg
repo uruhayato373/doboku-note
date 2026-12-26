@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="用地と住民の同意、境界、道路管理者との調整、橋の管理者の同意の4つの理由ごとに相手を並べた自作の一覧">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#222;stroke-width:1.5;fill:none}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none;stroke-dasharray:5 3}
+.a{stroke:#222;stroke-width:2;fill:none}
+</style></defs>
+<text x="20" y="22" text-anchor="start" class="s">低い所が残る理由と、次に話す相手（自作）</text>
+<rect class="w" x="20" y="44" width="360" height="40" rx="5"/>
+<text x="32" y="69" text-anchor="start" class="b">用地・住民の同意がない</text>
+<line class="a" x1="200" y1="86" x2="200" y2="98"/>
+<polygon fill="#222" points="200,98 195,89 205,89"/>
+<rect class="k" x="20" y="100" width="360" height="36" rx="5"/>
+<text x="32" y="123" text-anchor="start">土地の権利者と周辺の住民</text>
+<rect class="w" x="20" y="148" width="360" height="40" rx="5"/>
+<text x="32" y="173" text-anchor="start" class="b">境界が確定しない</text>
+<line class="a" x1="200" y1="190" x2="200" y2="202"/>
+<polygon fill="#222" points="200,202 195,193 205,193"/>
+<rect class="k" x="20" y="204" width="360" height="36" rx="5"/>
+<text x="32" y="227" text-anchor="start">権利者の特定と境界の手続き</text>
+<rect class="w" x="20" y="252" width="360" height="40" rx="5"/>
+<text x="32" y="277" text-anchor="start" class="b">道路との交差部が低い</text>
+<line class="a" x1="200" y1="294" x2="200" y2="306"/>
+<polygon fill="#222" points="200,306 195,297 205,297"/>
+<rect class="k" x="20" y="308" width="360" height="36" rx="5"/>
+<text x="32" y="331" text-anchor="start">道路管理者</text>
+<rect class="w" x="20" y="356" width="360" height="40" rx="5"/>
+<text x="32" y="381" text-anchor="start" class="b">橋の改築の同意がない</text>
+<line class="a" x1="200" y1="398" x2="200" y2="410"/>
+<polygon fill="#222" points="200,410 195,401 205,401"/>
+<rect class="k" x="20" y="412" width="360" height="36" rx="5"/>
+<text x="32" y="435" text-anchor="start">橋の管理者（鉄道事業者など）</text>
+<rect class="w" x="20" y="466" width="14" height="14" rx="2"/>
+<text x="40" y="478" text-anchor="start" class="s">残った理由</text>
+<rect class="k" x="180" y="466" width="14" height="14" rx="2"/>
+<text x="200" y="478" text-anchor="start" class="s">次に話す相手</text>
+
+</svg>

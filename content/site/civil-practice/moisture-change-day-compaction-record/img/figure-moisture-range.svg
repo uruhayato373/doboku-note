@@ -1,0 +1,55 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="含水比10〜18%の範囲に区画A・B・Cの測定値を置いた図と区画Bの計算条件。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の工事）</text>
+<text class="b" x="24" y="46" text-anchor="start">90 % が得られる含水比の範囲</text>
+<rect class="j" x="92" y="96" width="208" height="34" rx="0"/>
+<text x="196.0" y="118" text-anchor="middle">範囲内　10〜18 %</text>
+<line class="l" x1="40" y1="150" x2="352" y2="150"/>
+<line class="l" x1="40" y1="146" x2="40" y2="154"/>
+<text class="s" x="40" y="168" text-anchor="middle">8</text>
+<line class="l" x1="92" y1="146" x2="92" y2="154"/>
+<text class="s" x="92" y="168" text-anchor="middle">10</text>
+<line class="l" x1="144" y1="146" x2="144" y2="154"/>
+<text class="s" x="144" y="168" text-anchor="middle">12</text>
+<line class="l" x1="196" y1="146" x2="196" y2="154"/>
+<text class="s" x="196" y="168" text-anchor="middle">14</text>
+<line class="l" x1="248" y1="146" x2="248" y2="154"/>
+<text class="s" x="248" y="168" text-anchor="middle">16</text>
+<line class="l" x1="300" y1="146" x2="300" y2="154"/>
+<text class="s" x="300" y="168" text-anchor="middle">18</text>
+<line class="l" x1="352" y1="146" x2="352" y2="154"/>
+<text class="s" x="352" y="168" text-anchor="middle">20</text>
+<text class="s" x="370" y="184" text-anchor="end">含水比 %</text>
+<line class="l" x1="183.0" y1="150" x2="183.0" y2="196"/>
+<circle class="k" cx="183.0" cy="150" r="6"/>
+<text class="b" x="183.0" y="210" text-anchor="middle">A 13.5</text>
+<line class="l" x1="274.0" y1="150" x2="274.0" y2="196"/>
+<circle class="k" cx="274.0" cy="150" r="6"/>
+<text class="b" x="274.0" y="210" text-anchor="middle">C 17.0</text>
+<line class="l" x1="339.0" y1="150" x2="339.0" y2="196"/>
+<circle class="k" cx="339.0" cy="150" r="6"/>
+<text class="b" x="339.0" y="210" text-anchor="middle">B 19.5</text>
+<text class="b" x="24" y="252" text-anchor="start">区画B の締固め度を計算する条件</text>
+<rect class="g" x="24" y="266" width="352" height="96" rx="4"/>
+<text x="36" y="286" text-anchor="start">湿潤密度　1.930 g/cm3</text>
+<text x="36" y="308" text-anchor="start">最大乾燥密度　1.800 g/cm3</text>
+<text x="36" y="330" text-anchor="start">規格値　締固め度 90 % 以上</text>
+<text x="36" y="352" text-anchor="start">含水比　朝の 14.0 % と孔の 19.5 %</text>
+<text class="s" x="24" y="388" text-anchor="start">乾燥密度 ＝ 湿潤密度 ÷（1 ＋ 含水比）</text>
+<rect class="j" x="24" y="410" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="420" text-anchor="start">90 % が得られる含水比の範囲</text>
+<circle class="k" cx="30" cy="440" r="6"/>
+<text class="s" x="44" y="444" text-anchor="start">各区画の測定値</text>
+</svg>

@@ -54,17 +54,13 @@ import { matchesDelivery } from '../lib/note-delivery-copy.mjs'
 import { REPO_ROOT as REPO } from '../lib/repository-paths.mjs'
 import { extract } from '../lib/magazine-extract.mjs'
 import { markPdfBreaks } from '../lib/pdf-answer-break.mjs'
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 // 既定は会社 PC（Windows）の Chrome パス。Mac/CI 等では CHROME_PATH 環境変数で上書きする。
 const CHROME = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
 
 function parseArgs(argv) {
-  const args = { spec: null, desktop: false }
-  for (let i = 0; i < argv.length; i++) {
-    if (argv[i] === '--spec') args.spec = argv[++i]
-    else if (argv[i] === '--desktop') args.desktop = true
-    else if (argv[i] === '--in-place') args.inPlace = true
-  }
+  const args = parseCliArgs({ spec: { type: 'string' }, desktop: { type: 'boolean' }, 'in-place': { type: 'boolean' } }, argv, { inline: false })
   if (!args.spec) throw new Error('--spec <path> を指定してください')
   return args
 }

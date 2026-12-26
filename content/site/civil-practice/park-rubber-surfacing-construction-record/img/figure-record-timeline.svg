@@ -1,0 +1,46 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="基層の確認、塗布中、塗布後の全景、覆う直前の確認、覆った後の順に、残す記録を並べた時間軸の自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#999;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.e{stroke:#b22234;stroke-width:2;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例　塗布から覆うまでの記録の順</text>
+<rect class="k" x="24" y="40" width="352" height="54" rx="5"/>
+<text class="b" x="36" y="62" text-anchor="start">1　塗る前</text>
+<text x="36" y="82" text-anchor="start">基層の清掃と乾燥、気温</text>
+<line class="l" x1="200" y1="94" x2="200" y2="110"/>
+<path d="M195 109 L200 116 L205 109 Z" fill="#555"/>
+<rect class="k" x="24" y="116" width="352" height="54" rx="5"/>
+<text class="b" x="36" y="138" text-anchor="start">2　塗っている間</text>
+<text x="36" y="158" text-anchor="start">区画ごとの開始と終了、缶の数</text>
+<line class="l" x1="200" y1="170" x2="200" y2="186"/>
+<path d="M195 185 L200 192 L205 185 Z" fill="#555"/>
+<rect class="r" x="24" y="192" width="352" height="54" rx="5"/>
+<text class="b" x="36" y="214" text-anchor="start">3　塗り終えた直後</text>
+<text x="36" y="234" text-anchor="start">区画の境が入る全景、使用量</text>
+<line class="l" x1="200" y1="246" x2="200" y2="262"/>
+<path d="M195 261 L200 268 L205 261 Z" fill="#555"/>
+<rect class="r" x="24" y="268" width="352" height="54" rx="5"/>
+<text class="b" x="36" y="290" text-anchor="start">4　覆う直前</text>
+<text x="36" y="310" text-anchor="start">塗り残しの確認と打合せ簿の記載</text>
+<line class="l" x1="200" y1="322" x2="200" y2="338"/>
+<path d="M195 337 L200 344 L205 337 Z" fill="#555"/>
+<rect class="j" x="24" y="344" width="352" height="54" rx="5"/>
+<text class="b" x="36" y="366" text-anchor="start">5　覆った後</text>
+<text x="36" y="386" text-anchor="start">不陸・段差・はがれの兆し</text>
+<rect class="r" x="24" y="428" width="16" height="12" rx="2"/>
+<text class="s" x="48" y="439" text-anchor="start">赤　全面を目で見られる時間（3と4）</text>
+<rect class="k" x="24" y="450" width="16" height="12" rx="2"/>
+<text class="s" x="48" y="461" text-anchor="start">青　塗る前と塗布中の記録</text>
+<rect class="j" x="24" y="472" width="16" height="12" rx="2"/>
+<text class="s" x="48" y="483" text-anchor="start">緑　覆った後の確認</text>
+</svg>

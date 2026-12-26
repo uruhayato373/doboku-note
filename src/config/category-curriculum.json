@@ -973,6 +973,204 @@
             "multiple-agency-inquiries-deadline-list",
             "final-change-design-vs-consultation-reconciliation"
           ]
+        },
+        {
+          "id": "municipal-practice-g08",
+          "label": "自治体の土木担当の実務演習（施工体制と安全協議）",
+          "slugs": [
+            "site-entity-not-in-construction-system-diagram",
+            "engineer-replacement-handover-records",
+            "subcontract-additional-order-trace",
+            "re-subcontract-scope-overlap-check",
+            "school-route-work-hourly-pedestrian-route-check",
+            "alternating-traffic-intersection-consultation-drawings",
+            "adjacent-works-crane-radius-overlap-coordination",
+            "overhead-line-position-site-record-plan-check",
+            "trial-excavation-position-to-machine-work-range",
+            "construction-sequence-swap-plan-history-check",
+            "holiday-work-notice-reach-check",
+            "accident-first-report-and-later-facts"
+          ]
+        },
+        {
+          "id": "municipal-practice-g09",
+          "label": "自治体の土木担当の実務演習（現場立会と品質）",
+          "slugs": [
+            "soft-ground-replacement-bottom-record",
+            "embankment-lift-pass-count-same-lot",
+            "field-density-test-location-bias",
+            "moisture-change-day-compaction-record",
+            "side-ditch-joint-invert-level-check",
+            "catch-basin-opening-inlet-pipe-check",
+            "weep-hole-drainage-layer-extent-check",
+            "corner-spacer-cover-reading",
+            "construction-joint-treatment-history",
+            "concrete-specimen-delivery-trace",
+            "pile-bearing-layer-elevation-check",
+            "pile-head-rebar-anchorage-datum"
+          ]
+        },
+        {
+          "id": "municipal-practice-g10",
+          "label": "自治体の土木担当の実務演習（河川・水路と里道）",
+          "slugs": [
+            "river-road-overlap-management-agreement",
+            "river-bed-one-day-event-triage",
+            "river-bed-facility-flood-removal-plan",
+            "bridge-replacement-flow-area-obstruction-check",
+            "sluice-pipe-replacement-levee-fit-check",
+            "cofferdam-period-flood-season-check",
+            "sluice-operation-water-level-timeline",
+            "revetment-suction-trace-comparison",
+            "levee-crest-local-settlement-survey",
+            "blue-line-waterway-missing-document-order",
+            "footpath-relocation-old-new-passage-comparison",
+            "waterway-abolition-downstream-use-interview"
+          ]
+        },
+        {
+          "id": "municipal-practice-g11",
+          "label": "自治体の土木担当の実務演習（写真と出来形）",
+          "slugs": [
+            "unreadable-station-photo-position-map-check",
+            "wide-and-close-photo-same-member-link",
+            "oblique-staff-photo-reading-check",
+            "buried-pipe-cover-depth-record",
+            "batter-board-removed-height-recovery",
+            "restationed-photo-crosswalk",
+            "measurement-count-remainder-section-check",
+            "tolerance-limit-raw-value-rounding-check",
+            "as-built-chart-old-design-value-check",
+            "as-built-one-sided-deviation-check",
+            "point-cloud-missing-area-pass-check",
+            "photo-folder-serial-gap-duplicate-check"
+          ]
+        },
+        {
+          "id": "municipal-practice-g12",
+          "label": "自治体の土木担当の実務演習（道路管理と占用）",
+          "slugs": [
+            "service-section-completion-gap",
+            "old-road-handover-switch-date",
+            "road-ledger-cadastral-map-width-mismatch",
+            "lost-boundary-marker-past-witness-records",
+            "scaffold-sidewalk-occupancy-range",
+            "overhead-sign-application-dimension-reading",
+            "buried-pipe-renewal-clearance-check",
+            "occupancy-renewal-condition-and-site-recheck",
+            "store-driveway-curb-cut-width-slope",
+            "private-side-ditch-cover-consultation-intake",
+            "pothole-report-temporary-repair-recheck",
+            "guardrail-end-near-driveway-site-check"
+          ]
+        },
+        {
+          "id": "municipal-practice-g13",
+          "label": "自治体の土木担当の実務演習（測量と設計成果）",
+          "slugs": [
+            "old-new-survey-elevation-datum-alignment",
+            "survey-overlay-coordinate-mismatch-check",
+            "cross-section-gap-structure-change-points",
+            "borehole-collar-elevation-section-mismatch",
+            "groundwater-level-date-rainfall-record",
+            "design-handover-condition-table",
+            "alternative-design-cost-items-comparison",
+            "rebar-diameter-change-calculation-drawing-check",
+            "review-comment-reflection-tracking",
+            "cad-pdf-dimension-match-check",
+            "house-survey-same-crack-matching",
+            "construction-vibration-log-daily-report"
+          ]
+        },
+        {
+          "id": "municipal-practice-g14",
+          "label": "自治体の土木担当の実務演習（開発・公園・上下水道）",
+          "slugs": [
+            "development-road-drainage-manager-handover",
+            "development-outfall-downstream-path-trace",
+            "development-park-area-coordinate-check",
+            "development-completion-ledger-drawing-selection",
+            "land-readjustment-temporary-road-switching",
+            "sidewalk-driveway-continuous-cross-slope",
+            "tactile-paving-manhole-plan-check",
+            "playground-inspection-action-record-followup",
+            "street-tree-root-heave-utility-overlay",
+            "stormwater-storage-outlet-overflow-route-check",
+            "separate-sewer-misconnection-pipe-map-reading",
+            "water-main-switchover-outage-area-check"
+          ]
+        },
+        {
+          "id": "municipal-practice-g15",
+          "label": "自治体の土木担当の実務演習（検査報告から：積算と補償）",
+          "slugs": [
+            "tunnel-turbid-water-capacity-selection",
+            "farm-road-bridge-inspection-plan",
+            "security-guard-estimate-vs-actual-deployment",
+            "road-cleaner-hours-estimate",
+            "pc-girder-transport-cost-inclusion-check",
+            "revetment-bridge-repair-estimate-input-review",
+            "sewer-lining-material-selection",
+            "utility-pipe-relocation-depreciation-deduction",
+            "subsidy-eligible-cost-split-bridge-inspection",
+            "road-land-cost-drawing-to-record-trace",
+            "river-ancillary-works-handover",
+            "audit-quantity-correction-to-subsidy-settlement"
+          ]
+        },
+        {
+          "id": "municipal-practice-g16",
+          "label": "自治体の土木担当の実務演習（検査報告から：土工と河川の設計）",
+          "slugs": [
+            "retaining-wall-stability-section-reading-check",
+            "rockfall-net-source-position-reading",
+            "road-area-outside-hazard-inventory",
+            "guardrail-load-retaining-wall-joint-check",
+            "slope-protection-site-condition-check",
+            "counterweight-vs-lightweight-fill-choice",
+            "bed-protection-design-range-check",
+            "revetment-end-connection-range-check",
+            "spillway-wall-backfill-height-check",
+            "waterway-bottom-slab-lap-length-check",
+            "sheet-pile-comparison-hat-type-omission",
+            "levee-continuity-bridge-profile-check"
+          ]
+        },
+        {
+          "id": "municipal-practice-g17",
+          "label": "自治体の土木担当の実務演習（検査報告から：河川設備・港湾・上下水道）",
+          "slugs": [
+            "footbridge-pier-deck-support-check",
+            "river-structure-building-equipment-seismic-check",
+            "river-machinery-renewal-priority-explanation",
+            "water-intake-gauge-record-reconciliation",
+            "port-facility-reuse-site-check",
+            "water-sewer-crossing-clearance-check",
+            "sewer-corrosion-prone-spot-list",
+            "old-pipe-replacement-abandonment-decision",
+            "storm-drain-design-condition-section-check",
+            "excavated-road-restoration-pavement-thickness-check",
+            "park-rubber-surfacing-construction-record",
+            "shield-tunnel-as-built-control-value"
+          ]
+        },
+        {
+          "id": "municipal-practice-g18",
+          "label": "自治体の土木担当の実務演習（検査報告から：橋の耐震と床版）",
+          "slugs": [
+            "pier-retrofit-footing-verification-scope",
+            "bridge-lateral-restraint-direction-plan",
+            "bearing-seat-dimension-origin-check",
+            "bridge-unseating-prevention-components-trace",
+            "water-pipe-bridge-host-bridge-seismic-check",
+            "river-widening-abutment-condition-review",
+            "emergency-road-bridge-seismic-retrofit-priority",
+            "bridge-deck-reinforcement-material-performance-check",
+            "bridge-deck-waterproofing-spec-check",
+            "precast-deck-joint-cover-measurement",
+            "pier-retrofit-need-judgement-check",
+            "pile-footing-edge-distance-reading"
+          ]
         }
       ]
     }

@@ -353,21 +353,6 @@ export async function uploadImage(page, imgPath, { tag = '[img]', force = false 
   return { ok: after > before, added: after > before, before, after, reason: after > before ? undefined : 'アップロード後も画像枚数が増えない' };
 }
 
-/**
- * 画像の差し替え後の状態を判定する（純関数・DN-1142）。
- * replaceImage の ok:true は「入れた」だけで、古い画像が先頭に残っていても返っていた。
- * 保存後に読み直した画像の識別子（src か背景 URL）の並びで、1 枚だけ・先頭が差し替え前と違うことを確かめる。
- * @param {{beforeFirst: string|null, after: string[]}} p
- * @returns {{ok:boolean, reason?:string}}
- */
-export function judgeImageReplace({ beforeFirst, after }) {
-  const list = Array.isArray(after) ? after.filter(Boolean) : [];
-  if (list.length === 0) return { ok: false, reason: '差し替え後に画像が 0 枚（読み取れない or 消えた）' };
-  if (list.length !== 1) return { ok: false, reason: `差し替え後の画像が ${list.length} 枚（1 枚だけのはず）` };
-  if (beforeFirst && list[0] === beforeFirst) return { ok: false, reason: '先頭の画像が差し替え前と同じ（古い画像が残っている）' };
-  return { ok: true };
-}
-
 /** 画像の識別子の一覧を読むだけ（media-tile の img src か背景 URL。旧スロットは data-id）。 */
 export function readImageKeys(page) {
   return page.evaluate(() => {
@@ -558,27 +543,6 @@ export async function submitForm(page, { commit = false, dryRun = false, tag = '
 }
 
 
-/**
- * 保存後に編集画面を開き直して読んだ値（readServiceForm）と、入れたはずの値（fields）の食い違い（純関数）。
- * なぜ要るか: 2026-11-28、経験記述 合格診断の FAQ の回答が、送信は「成功」と出るのに保存されていなかった
- * （本文は新しい文になり、FAQ だけ古いまま・DN-1315）。送信の成否だけでは更新できたと言えない。
- * 比べるのは文字の欄（title・catchphrase・body・purchaseNote・FAQ）。空白と改行の差は無視する。
- */
-export function diffServiceFields(fields, read) {
-  const norm = (s) => String(s ?? '').replace(/\r\n/g, '\n').replace(/[ \t　]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
-  const out = [];
-  const cmp = (label, want, got) => { if (want !== undefined && norm(want) !== norm(got)) out.push({ field: label, want: norm(want).slice(0, 40), got: norm(got).slice(0, 40) }); };
-  if (fields.title !== undefined) cmp('title', String(fields.title).replace(/ます$/, ''), read.title);
-  cmp('catchphrase', fields.catchphrase, read.catchphrase);
-  cmp('body', fields.body, read.body);
-  cmp('purchaseNote', fields.purchaseNote, read.purchaseNote);
-  if (fields.faq?.length) {
-    if ((read.faq || []).length !== fields.faq.length) out.push({ field: 'faq', want: `${fields.faq.length} 件`, got: `${(read.faq || []).length} 件` });
-    else fields.faq.forEach((f, i) => { cmp(`faq[${i}].q`, f.q, read.faq[i].q); cmp(`faq[${i}].a`, f.a, read.faq[i].a); });
-  }
-  return out;
-}
-
 /** 編集画面の文字の欄を読む（保存はしない）。欄の見つけ方は fillVueServiceForm と同じ。 */
 export async function readServiceForm(page) {
   return page.evaluate(() => {
@@ -591,6 +555,8 @@ export async function readServiceForm(page) {
       body: v('textarea[placeholder^="サービスの内容、ユーザーのメリット"]'),
       purchaseNote: v('textarea[placeholder^="ユーザーに必ず書いて欲しい情報"]'),
       faq: qs.map((q, i) => ({ q, a: as[i] ?? '' })),
+      price: [...document.querySelectorAll('[role="combobox"]')].map((el) => el.textContent.trim()).find((t, i, all) => /^[\d,]+円$/.test(t) && all.filter((x) => /^[\d,]+円$/.test(x)).length === 1) ?? null,
+      deliveryDays: v('input[type="text"][id$="-days"]'),
     };
   });
 }

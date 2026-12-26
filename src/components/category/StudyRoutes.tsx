@@ -5,7 +5,8 @@ import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magaz
 import { examDayEndUtcMs, examDayStartUtcMs } from '@/lib/exam-dates';
 import { partsOf, type Offer } from '@/lib/study-selection';
 import PeStudyPicker, { type PeSubjectOffers } from './PeStudyPicker';
-import { articlesOf } from '@/lib/pe-study-offers';
+import { articlesOf, type PeArticle } from '@/lib/pe-study-offers';
+import peArticles from '@/config/pe-construction-articles.json';
 import { PE_CONSTRUCTION_SUBJECTS } from '@/lib/pe-construction-subjects';
 import { getPublicDocPath } from '@/lib/content-routes';
 import PeWaterChoice from './PeWaterChoice';
@@ -65,29 +66,42 @@ function studyOffers(category: 'surveyor' | 'pavement'): Offer[] {
   });
 }
 
-/** 建設部門の科目ごとの教材。年度のセットは公開中の科目だけ。収録は products.json の members / includes から数える */
-function peSubjects(): PeSubjectOffers[] {
+const sortKey = (a: PeArticle) => [a.year, a.kind, a.section, a.theme].join('|');
+
+/** 収録記事の年度・区分・note キー。表に無い記事は構成の誤りなので、案内を作らずに止める */
+function peArticlesOf(id: string): PeArticle[] {
+  const table: Record<string, unknown> = peArticles.articles;
+  return articlesOf(rows, id).map((ref) => {
+    if (!table[ref]) throw new Error('npm run build-pe-study-articles を実行してください ' + ref);
+    return table[ref] as PeArticle;
+  }).sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+}
+
+/** 建設部門の教材。年度のセットは公開中の科目だけ。収録は products.json の members / includes から数える */
+function peStudy(): { required: PeArticle[]; subjects: PeSubjectOffers[] } {
   const offerOf = (id: string): Offer | null => {
     const item = rows.has(id) ? getMagazine(id as MagazineId) : undefined;
     if (!item || item.retiredAt) return null;
-    return { id, title: item.shortTitle ?? item.title, parts: articlesOf(rows, id), href: buildMagazineUrl(item, 'pe-construction-selector-' + id) };
+    return { id, title: item.shortTitle ?? item.title, parts: peArticlesOf(id).map((a) => a.id), href: buildMagazineUrl(item, 'pe-construction-selector-' + id) };
   };
-  const required = offerOf('pe-construction-required-magazine');
-  if (!required) return [];
-  return PE_CONSTRUCTION_SUBJECTS.flatMap(({ key, label }) => {
+  const REQUIRED = 'pe-construction-required-magazine';
+  const required = offerOf(REQUIRED);
+  if (!required) return { required: [], subjects: [] };
+  const subjects = PE_CONSTRUCTION_SUBJECTS.flatMap(({ key, label }) => {
     if (key === 'required') return [];
+    const magazineId = `pe-construction-${key}-magazine`;
     const [elective, pack, r08, r07] = ['magazine', 'pack', 'r08-set', 'r07-set'].map((kind) => offerOf(`pe-construction-${key}-${kind}`));
     if (!elective || !pack) return [];
     return [{
-      key, label, required: required.parts, elective: elective.parts,
+      key, label, elective: peArticlesOf(magazineId),
       offers: [required, elective, r08, r07, pack].filter((o): o is Offer => !!o),
-      sets: { ...(r08 ? { r08: r08.parts } : {}), ...(r07 ? { r07: r07.parts } : {}) },
       samples: [
         { label: `令和8年度 ${label}の過去問`, href: getPublicDocPath(`pe-construction-r08-${key}`) },
         { label: '令和8年度 必須科目Iの過去問', href: getPublicDocPath('pe-construction-r08-required') },
       ],
     }];
   });
+  return { required: peArticlesOf(REQUIRED), subjects };
 }
 
 const links: Record<"surveyor" | "pavement", readonly (readonly [string, string, string, string, string])[]> = {
@@ -104,7 +118,7 @@ const links: Record<"surveyor" | "pavement", readonly (readonly [string, string,
 
 export default function StudyRoutes({ category }: { category: string }) {
   if (category === 'pe-construction') return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
-    <PeStudyPicker subjects={peSubjects()} />
+    <PeStudyPicker {...peStudy()} />
   </section>;
   if (category === 'pe-water-supply') return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
     <PeWaterChoice />

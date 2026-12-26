@@ -3764,6 +3764,85 @@
         "/exam/administrative-scrivener/primary/r05-tashi-kijutsu",
         "/exam/administrative-scrivener/primary/r06-kiso"
       ]
+    },
+    {
+      "runId": "2026-12-24T22-45-07Z",
+      "collectedAt": "2026-12-24T22:45:07.173Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 11,
+      "accepted": 10,
+      "alreadyIndexed": 1,
+      "unreadable": 0,
+      "slugs": [
+        "/standards/kanto/manual/2-2",
+        "/exam/pe-first-stage/guide/after-pass",
+        "/standards/tohoku/reference/40-1",
+        "/practice/river-facility-inspection-operation",
+        "/standards/mlit/sekou-kanri-kijun/9-9",
+        "/exam/fundamental-information-engineer/guide/from-it-passport",
+        "/exam/pe-comprehensive-management/keywords/equipment-economics",
+        "/standards/kyushu/hikkei-common-08/2-3",
+        "/exam/pe-comprehensive-management/pillar/information-management-pillar",
+        "/standards/tohoku/reference/33-1",
+        "/standards/mlit/sekou-kanri-kijun/3-1"
+      ],
+      "acceptedSlugs": [
+        "/standards/kanto/manual/2-2",
+        "/exam/pe-first-stage/guide/after-pass",
+        "/standards/tohoku/reference/40-1",
+        "/practice/river-facility-inspection-operation",
+        "/standards/mlit/sekou-kanri-kijun/9-9",
+        "/exam/fundamental-information-engineer/guide/from-it-passport",
+        "/exam/pe-comprehensive-management/keywords/equipment-economics",
+        "/exam/pe-comprehensive-management/pillar/information-management-pillar",
+        "/standards/tohoku/reference/33-1",
+        "/standards/mlit/sekou-kanri-kijun/3-1"
+      ]
+    },
+    {
+      "runId": "2026-12-25T22-50-11Z",
+      "collectedAt": "2026-12-25T22:50:11.209Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 12,
+      "accepted": 10,
+      "alreadyIndexed": 2,
+      "unreadable": 0,
+      "slugs": [
+        "/standards/kyushu/hikkei-common-08/2-3",
+        "/exam/civil-construction-1/textbook/pavement-repair-quality",
+        "/exam/civil-construction-1/textbook/embankment",
+        "/exam/pe-comprehensive-management/keywords/environmental-accounting",
+        "/exam/pe-comprehensive-management/keywords/hr-systems",
+        "/exam/pe-first-stage/primary/r08-management-engineering",
+        "/standards/hokkaido/local/1-3",
+        "/exam/civil-construction-1/primary/h25-a",
+        "/standards/mlit/common/10-4",
+        "/standards/tohoku/reference/35-1",
+        "/topics/safety-management-cem",
+        "/exam/pe-first-stage/primary/h26-fisheries"
+      ],
+      "acceptedSlugs": [
+        "/exam/civil-construction-1/textbook/pavement-repair-quality",
+        "/exam/civil-construction-1/textbook/embankment",
+        "/exam/pe-comprehensive-management/keywords/environmental-accounting",
+        "/exam/pe-first-stage/primary/r08-management-engineering",
+        "/standards/hokkaido/local/1-3",
+        "/exam/civil-construction-1/primary/h25-a",
+        "/standards/mlit/common/10-4",
+        "/standards/tohoku/reference/35-1",
+        "/topics/safety-management-cem",
+        "/exam/pe-first-stage/primary/h26-fisheries"
+      ]
     }
   ]
 }

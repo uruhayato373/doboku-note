@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="受け取った8種の図面を道路・下水道・公園の台帳へ結び、参照にとどめる図面を分けた対応図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 3}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例　受け取った図面と台帳の対応</text>
+<text class="b" x="24" y="44" text-anchor="start">受け取った図面</text>
+<text class="b" x="262" y="44" text-anchor="start">台帳の元にする</text>
+<rect class="g" x="24" y="54" width="188" height="30" rx="5"/>
+<text x="32" y="73" text-anchor="start">A 排水計画平面図（許可）</text>
+<rect class="j" x="24" y="94" width="188" height="30" rx="5"/>
+<text x="32" y="113" text-anchor="start">B 排水施設平面図（実測）</text>
+<rect class="j" x="24" y="134" width="188" height="30" rx="5"/>
+<text x="32" y="153" text-anchor="start">C 排水縦断図（出来形）</text>
+<rect class="k" x="24" y="174" width="188" height="30" rx="5"/>
+<text x="32" y="193" text-anchor="start">D 道路平面図（実測）</text>
+<rect class="g" x="24" y="214" width="188" height="30" rx="5"/>
+<text x="32" y="233" text-anchor="start">E 土地利用計画図（許可）</text>
+<rect class="w" x="24" y="254" width="188" height="30" rx="5"/>
+<text x="32" y="273" text-anchor="start">F 公園竣工平面図</text>
+<rect class="g" x="24" y="294" width="188" height="30" rx="5"/>
+<text x="32" y="313" text-anchor="start">G 地積測量図</text>
+<rect class="g" x="24" y="334" width="188" height="30" rx="5"/>
+<text x="32" y="353" text-anchor="start">H 位置図 1/2500</text>
+<rect class="j" x="262" y="90" width="114" height="48" rx="5"/>
+<text class="b" x="319" y="110" text-anchor="middle">下水道台帳</text>
+<text class="s" x="319" y="128" text-anchor="middle">施設平面図 1/500</text>
+<rect class="k" x="262" y="160" width="114" height="48" rx="5"/>
+<text class="b" x="319" y="180" text-anchor="middle">道路台帳</text>
+<text class="s" x="319" y="198" text-anchor="middle">1/1000以上</text>
+<rect class="w" x="262" y="246" width="114" height="48" rx="5"/>
+<text class="b" x="319" y="266" text-anchor="middle">都市公園台帳</text>
+<text class="s" x="319" y="284" text-anchor="middle">1/1200以上</text>
+<line class="a" x1="212" y1="109" x2="262" y2="105"/>
+<line class="a" x1="212" y1="149" x2="262" y2="125"/>
+<line class="a" x1="212" y1="189" x2="262" y2="184"/>
+<line class="a" x1="212" y1="269" x2="262" y2="270"/>
+<text class="s" x="24" y="392" text-anchor="start">灰の図面は、比較や区分の確認に使う参照用</text>
+<rect class="j" x="24" y="406" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="416" text-anchor="start">下水道台帳へ</text>
+<rect class="k" x="24" y="423" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="433" text-anchor="start">道路台帳へ</text>
+<rect class="w" x="24" y="440" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="450" text-anchor="start">都市公園台帳へ</text>
+<rect class="g" x="24" y="457" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="467" text-anchor="start">参照にとどめる</text>
+
+</svg>

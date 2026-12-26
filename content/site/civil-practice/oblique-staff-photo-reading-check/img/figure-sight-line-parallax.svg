@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="カメラの視線が手前の端を過ぎて標尺に届き、読みが小さくなる角度図。d40mmで10mmのずれの例。自作">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#888;stroke-width:1.5}
+.n{stroke:#2e6da4;stroke-width:2;fill:none}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#555;stroke-width:1;fill:none;stroke-dasharray:4 3}
+.red{stroke:#b22234;stroke-width:2;fill:none}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e6da4"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
+<text x="20" y="24" text-anchor="start" class="b">視線と標尺の角度（自作の例・模式図）</text>
+<text x="20" y="46" text-anchor="start" class="s">縮尺なし。カメラが端より高い場合</text>
+<rect class="k" x="20" y="92" width="34" height="26" rx="3"/>
+<text x="37" y="82" text-anchor="middle" class="b">カメラ</text>
+<rect class="g" x="140" y="245" width="90" height="140" rx="0"/>
+<text x="185" y="320" text-anchor="middle" class="b">壁</text>
+<rect class="w" x="290" y="90" width="22" height="295" rx="0"/>
+<text x="301" y="80" text-anchor="middle" class="b">標尺</text>
+<line class="red" x1="54" y1="119.9" x2="290" y2="287.6"/>
+<circle class="k" cx="230" cy="245" r="4"/>
+<line class="d" x1="54" y1="245" x2="290" y2="245"/>
+<line class="d" x1="312" y1="245" x2="344" y2="245"/>
+<line class="d" x1="312" y1="287.6" x2="344" y2="287.6"/>
+<text x="318" y="237" text-anchor="start">端の高さ</text>
+<text x="318" y="305.63157894736844" text-anchor="start">読み</text>
+<line class="l" x1="30" y1="120" x2="30" y2="245" marker-end="url(#ag)"/>
+<text x="38" y="185" text-anchor="start">H=300</text>
+<line class="d" x1="30" y1="245" x2="54" y2="245"/>
+<line class="l" x1="40" y1="410" x2="230" y2="410" marker-end="url(#ag)"/>
+<line class="l" x1="230" y1="410" x2="40" y2="410" marker-end="url(#ag)"/>
+<text x="135" y="432" text-anchor="middle">L=1,200</text>
+<line class="l" x1="230" y1="410" x2="290" y2="410" marker-end="url(#ag)"/>
+<line class="l" x1="290" y1="410" x2="230" y2="410" marker-end="url(#ag)"/>
+<text x="260" y="432" text-anchor="middle">d=40</text>
+<text x="20" y="464" text-anchor="start" class="b">読みのずれ e = 40 × 300 ÷ 1,200 = 10 mm</text>
+<text x="20" y="492" text-anchor="start" class="s">赤線は視線。上から見ると低く読める</text>
+</svg>

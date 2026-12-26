@@ -1,0 +1,49 @@
+<!-- authored 2026-12-24 doboku-note 自作 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="海岸堤防の断面模式図。巡視で拾うひび割れ、沈下、目地の開き、浜崖と基礎の露出、堤体内の空洞">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:13px;font-weight:bold;fill:#222}.b{font-weight:bold;fill:#1a3a5c}.s{font-size:11px}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.da{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.su{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}.l{fill:none;stroke:#555}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<text x="12" y="24" class="n">海側</text>
+<text x="388" y="24" class="n" text-anchor="end">陸側</text>
+<path class="br" d="M8 262H52V322H8Z"/>
+<text x="12" y="282" class="s">海面</text>
+<path class="wa" d="M8 322H52L60 300H112V334H8Z"/>
+<text x="66" y="318" class="b">砂浜</text>
+<path class="su" style="stroke:#555" d="M110 290L170 180H260L340 334H110Z"/>
+<path fill="none" stroke="#2e6da4" stroke-width="8" d="M112 290L172 182H260L338 332"/>
+<path class="br" d="M162 140H182V182H162Z"/>
+<path class="br" d="M94 286H122V334H94Z"/>
+<path class="da" stroke-dasharray="4 3" d="M192 190Q220 184 244 190Q236 214 214 212Q196 210 192 190Z"/>
+<text x="218" y="252" text-anchor="middle">堤体の土</text>
+<text x="188" y="152" class="s">波返工</text>
+<text x="108" y="349" class="s" text-anchor="middle">基礎工</text>
+<path fill="none" stroke="#b22234" stroke-width="2" d="M164 148L173 156L168 164L178 172"/>
+<path fill="none" stroke="#b22234" stroke-width="2" d="M200 182Q218 194 236 182"/>
+<path fill="none" stroke="#b22234" stroke-width="3" d="M138 228L152 238"/>
+<path class="l" marker-end="url(#h)" d="M100 92L167 150"/>
+<rect class="wa" x="8" y="48" width="152" height="44" rx="4"/>
+<text x="84.0" y="66" class="b" text-anchor="middle">部材のひび割れ</text>
+<text x="84.0" y="83" class="s" text-anchor="middle">幅5mm程度以上</text>
+<path class="l" marker-end="url(#h)" d="M300 92L222 185"/>
+<rect class="wa" x="210" y="48" width="180" height="44" rx="4"/>
+<text x="300.0" y="66" class="b" text-anchor="middle">天端の沈下・陥没</text>
+<text x="300.0" y="83" class="s" text-anchor="middle">水たまりができるほど</text>
+<path class="l" marker-end="url(#h)" d="M80 186L142 230"/>
+<rect class="wa" x="8" y="142" width="116" height="44" rx="4"/>
+<text x="66.0" y="160" class="b" text-anchor="middle">目地の開き</text>
+<text x="66.0" y="177" class="s" text-anchor="middle">大きな開き・ずれ</text>
+<path class="l" marker-end="url(#h)" d="M72 366L62 306"/>
+<rect class="wa" x="8" y="366" width="184" height="44" rx="4"/>
+<text x="100.0" y="384" class="b" text-anchor="middle">浜崖・汀線の後退</text>
+<text x="100.0" y="401" class="s" text-anchor="middle">基礎部が露出していないか</text>
+<path class="l" marker-end="url(#h)" d="M310 366L222 205"/>
+<rect class="da" x="208" y="366" width="182" height="44" rx="4"/>
+<text x="299.0" y="384" class="b" text-anchor="middle">堤体内の空洞</text>
+<text x="299.0" y="401" class="s" text-anchor="middle">陸からは直接見えない</text>
+<rect class="br" x="8" y="430" width="382" height="56" rx="4"/>
+<text x="199" y="452" class="b" text-anchor="middle">予兆や防護機能に影響する変状があれば</text>
+<text x="199" y="473" class="b" text-anchor="middle">定期点検の項目に準じて点検する</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="貯留施設の余水吐の先にある通路P11.00、側溝の肩Q10.85、境R10.78、宅地S10.70の標高を示す平面図。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="20" text-anchor="start">余水吐の先の標高（架空の例の平面図）</text>
+<rect class="k" x="16" y="36" width="150" height="170" rx="5"/>
+<text class="b" x="91" y="116" text-anchor="middle">雨水貯留施設</text>
+<text class="s" x="91" y="134" text-anchor="middle">余水吐は右側</text>
+<rect class="w" x="166" y="100" width="14" height="40" rx="2"/>
+<text class="s" x="91" y="152" text-anchor="middle">（黄の口）</text>
+<rect class="g" x="180" y="60" width="86" height="150" rx="5"/>
+<text class="s" x="223" y="80" text-anchor="middle">管理用通路</text>
+<circle cx="223" cy="128" r="4" fill="#222"/>
+<text class="b" x="223" y="116" text-anchor="middle">P 11.00</text>
+<rect class="k" x="266" y="60" width="34" height="150" rx="2"/>
+<text class="s" x="283" y="80" text-anchor="middle">側溝</text>
+<circle cx="266" cy="150" r="4" fill="#222"/>
+<text class="b" x="306" y="154" text-anchor="start">Q 10.85</text>
+<text class="s" x="306" y="170" text-anchor="start">側溝の肩</text>
+<rect class="j" x="16" y="260" width="284" height="100" rx="5"/>
+<text class="b" x="158" y="332" text-anchor="middle">宅地（南側）</text>
+<line x1="16" y1="250" x2="266" y2="250" stroke="#666" stroke-width="3"/>
+<text class="s" x="20" y="244" text-anchor="start">通路と宅地の境</text>
+<circle cx="223" cy="250" r="4" fill="#222"/>
+<text class="b" x="214" y="233" text-anchor="end">R 10.78（境）</text>
+<circle cx="130" cy="290" r="4" fill="#222"/>
+<text class="b" x="130" y="308" text-anchor="middle">S 10.70（地盤）</text>
+<text class="b" x="330" y="40" text-anchor="middle">北</text>
+<line x1="330" y1="66" x2="330" y2="46" stroke="#666" stroke-width="2"/>
+<polygon fill="#666" points="330.0,46.0 333.5,53.2 326.5,53.2"/>
+<rect class="g" x="16" y="376" width="368" height="108" rx="5"/>
+<text class="b" x="28" y="396" text-anchor="start">読み方</text>
+<text class="s" x="28" y="416" text-anchor="start">数値は標高（m）。高い所から低い所へ水は動く</text>
+<text class="s" x="28" y="434" text-anchor="start">水色は水が入る施設、緑は宅地、黄は越流の口</text>
+<text class="s" x="28" y="452" text-anchor="start">流れの向きと量は図に書いていない</text>
+<text class="s" x="28" y="470" text-anchor="start">演習用の架空の値（実在の施設ではない）</text>
+
+</svg>

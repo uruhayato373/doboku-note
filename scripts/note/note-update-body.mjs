@@ -99,6 +99,7 @@ import { launchNoteContext } from '../lib/note-browser.mjs';
 import { stripHtmlComments } from '../lib/strip-markup.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
 
 const sha256File = (p) => createHash('sha256').update(readFileSync(p)).digest('hex');
 
@@ -379,6 +380,10 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
 
   // 2. 編集 URL へ遷移
   const editUrl = `https://editor.note.com/notes/${noteId}/edit`;
+  // 本文を置き換えない更新（カバー・題名・タグ・画像の追加だけ）は、残った下書きの本文をそのまま公開してしまう
+  if (COMMIT && (!doBody || IMAGES_ONLY)) {
+    try { await requireNoStrayDraft(page.context(), noteId); } catch (e) { console.error(`[FAIL] ${e.message}`); return false; }
+  }
   await page.goto(editUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await sleep(3000);
   try {
@@ -853,7 +858,7 @@ try {
         console.error(`[SKIP] ${parsed.noteId} は前回中断している（${prevAbort.at}: ${prevAbort.reason}）`);
         console.error('  note のエディタには中断時の状態（全文置換済み・添付削除済み等）が残る。');
         console.error('  live を実査して問題がないことを確認してから --force-retry を付けて再実行すること:');
-        console.error(`    npm run check-note-attachments:live -- --only ${parsed.noteId}`);
+        console.error(`    curl -s https://note.com/api/v3/notes/${parsed.noteId}（本文・価格が前と同じ、remained_file_num＝有料側の添付数、has_draft が false）`);
         fail++; consecFail++;
         if (articles.length > 1 && consecFail >= MAX_CONSEC_FAIL) { console.error('\n[ABORT] 連続 SKIP/失敗で中断'); break; }
         continue;

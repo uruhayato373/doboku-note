@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="No.2断面の横断図。底面の3点の標高は左9.04m・中心9.06m・右8.99m。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.2;fill:none}
+.d{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:4 3}
+.n{stroke:#2e6da4;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">自作の例（架空の工事）　単位 m</text>
+<text class="b" x="24" y="46" text-anchor="start">No.2 断面の横断（縦は強調）</text>
+<line class="n" x1="40" y1="110" x2="360" y2="110"/>
+<text class="s" x="360" y="102" text-anchor="end">仕上り面の計画 10.00</text>
+<line class="d" x1="40" y1="330" x2="360" y2="330"/>
+<text class="s" x="360" y="348" text-anchor="end">設計の底面 9.00</text>
+<polygon class="g" points="60,110 60,321 90,321 200,317 310,332 340,332 340,110"/>
+<line class="l" x1="90" y1="110" x2="90" y2="321.20000000000016"/>
+<circle class="j" cx="90" cy="321.20000000000016" r="5"/>
+<text class="b" x="98" y="190" text-anchor="start">左</text>
+<text x="98" y="208" text-anchor="start">底 9.04</text>
+<line class="l" x1="200" y1="110" x2="200" y2="316.7999999999999"/>
+<circle class="j" cx="200" cy="316.7999999999999" r="5"/>
+<text class="b" x="208" y="190" text-anchor="start">中心</text>
+<text x="208" y="208" text-anchor="start">底 9.06</text>
+<line class="l" x1="310" y1="110" x2="310" y2="332.19999999999993"/>
+<circle class="j" cx="310" cy="332.19999999999993" r="5"/>
+<text class="b" x="302" y="190" text-anchor="end">右</text>
+<text x="302" y="208" text-anchor="end">底 8.99</text>
+<text x="24" y="385" text-anchor="start">厚さの見込み ＝ 仕上り面の計画標高 − 底面の標高</text>
+<text class="s" x="24" y="405" text-anchor="start">高い点の周りを追加で測ってから範囲を決める</text>
+<circle class="j" cx="30" cy="432" r="5"/>
+<text class="s" x="44" y="436" text-anchor="start">底面の測点</text>
+<rect class="g" x="24" y="444" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="454" text-anchor="start">置換する範囲（仕上り面から実測の底面まで）</text>
+</svg>

@@ -15,21 +15,16 @@
 //   node scripts/maint/migrate-civil-frontmatter.mjs            # 実行
 
 import { transformMdxFile, readMdxFile } from '../lib/mdx-io.mjs';
-import { readdirSync, statSync } from 'node:fs';
-import { join, resolve } from 'node:path';
+import { resolve } from 'node:path';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const baseArg = process.argv.find((a) => a.startsWith('--base='));
 const BASE = resolve(baseArg ? baseArg.slice('--base='.length) : 'content/site/civil-construction-1');
 const LEGACY_FIELDS = ['id', 'sidebar_label'];
 const DRY_RUN = process.argv.includes('--dry-run');
 
-function collectMdx(dir, out = []) {
-  for (const entry of readdirSync(dir)) {
-    const p = join(dir, entry);
-    if (statSync(p).isDirectory()) collectMdx(p, out);
-    else if (entry === 'article.mdx') out.push(p);
-  }
-  return out;
+function collectMdx(dir) {
+  return listFiles(dir, { followLinks: true, match: (_path, name) => name === 'article.mdx' });
 }
 
 function removeLegacyFields(raw) {

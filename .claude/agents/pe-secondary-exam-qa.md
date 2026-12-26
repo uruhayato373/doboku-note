@@ -46,7 +46,7 @@ target: essay
 > **必ず下記 python で測る**。`awk | wc -m` は Windows（git-bash の非 UTF-8 ロケール）で日本語を**大幅に過小カウント**し（実測 1,600 字が 900 字台に化ける）、字数不足の偽陽性・上限超過の偽陰性を生むため**使用禁止**（[[feedback_tool_output_hallucination]]）。
 
 ```bash
-python -X utf8 -c "import re,sys; t=open(sys.argv[1],encoding='utf-8').read(); s=t.find('## フル模範解答'); e=t.find('## 採点者',s+1); seg=t[s:(e if e>0 else len(t))]; ls=[l for l in seg.split(chr(10)) if not l.startswith('#') and l.strip()!='---']; print(len(re.sub(r'\s+','',re.sub(r'[#*\`\-|\[\]()> 　\t]+','',' '.join(ls)))))" "$path"
+python -X utf8 -c "import re,sys; t=open(sys.argv[1],encoding='utf-8').read(); s=t.find('## フル模範解答'); m=re.search(r'\n## (答案の自己点検|採点者)',t[s:]); e=s+m.start() if m else -1; seg=t[s:(e if e>0 else len(t))]; ls=[l for l in seg.split(chr(10)) if not l.startswith('#') and l.strip()!='---']; print(len(re.sub(r'\s+','',re.sub(r'[#*\`\-|\[\]()> 　\t]+','',' '.join(ls)))))" "$path"
 ```
 
 > **全区分が「全選択肢併載」方式**（2026-06-10〜）。1記事に当該区分の全選択肢の解答を収録する（必須I=I-1・I-2、II-1=全設問、II-2=II-2-1・II-2-2、III=III-1・III-2）。字数は記事総字数ではなく**各選択肢の解答が個別に枚数上限内か**で判定する（本番は受験者が1選択肢のみ手書きするため、各選択肢が上限内なら合格）。`### {選択肢番号}（約…字）` 見出し単位で実測する。
@@ -105,7 +105,7 @@ note 販売は記事単位のため、article.md 単体では公開不可。次�
 
 - **`cover:` frontmatter ブロック**の有無（`leadIn`/`headline`/`hi`/`hiSuffix`/`benefit`。`coverTitle` だけでも生成はされるが見出しの精密制御ができない）
 - **`{記事dir}/img/cover-{suffix}.png`** の有無（選択科目は `cover-II1.png` / `cover-II2.png` / `cover-III.png`、必須Iは `cover.png`。`generate-note-covers.mjs` で生成。ファイル名から機械導出されるため article 名と一致すること）
-- **`{記事dir}/hashtags-{suffix}.txt`** の有無と**タグ数（目安90個・最低でも~80）**＋**1行1個フォーマット（`行数==タグ数`、スペース区切り1行は不可＝note貼付不可）**。生成は `/note-hashtags` スキルが owner。選択科目は `hashtags-II1.txt` / `hashtags-II2.txt` / `hashtags-III.txt`、必須Iは `hashtags.txt`
+- **`{記事dir}/hashtags-{suffix}.txt`** の有無と**タグ数（20〜30個・上限30。正本は `scripts/lib/note-tag-plan.mjs`）**＋**1行1個フォーマット（`行数==タグ数`、スペース区切り1行は不可＝note貼付不可）**。生成は `/note-hashtags` スキルが owner。選択科目は `hashtags-II1.txt` / `hashtags-II2.txt` / `hashtags-III.txt`、必須Iは `hashtags.txt`
 - **マガジン階層**: `note掲載文.txt` / `_cover.png` / `hashtags.txt` / `note-magazines.ts` 登録（公開前 published:false）/ `magazine-placement.ts` 配線の有無。**`note-magazines.ts` の登録確認は id（`pe-construction-road-magazine` 等）で検索する**（"BK-01" 文字列では空振りする＝誤検知に注意）。**`magazine-placement.ts` はサイトの doc slug（`pe-construction-r0X-required` 等）→ マガジンの対応を定義するもので、配線はマガジン単位で1回成立していれば足りる。個別の note 記事 dir（`R0X` / `R08-yosou-N` 等の年度・予想サブdir）は固有のサイト slug を持たず placement 登録対象外なので、「この記事 dir が placement 未登録」だと指摘しない（誤検知）**
 - **`note掲載文.txt`（マガジン設定の単一SoT。旧 `_meta.yaml` は廃止）**: 4セクション（■マガジンタイトル／■価格／■説明／■アピールポイント）＋ **■機械用ブロック（セット価格/単品価格・編集しない自動同期）** で構成。字数上限は **`npm run note-meta-lint`**（タイトル≤30/説明≤400/アピール≤250）で検査し、違反を `issues` に列挙。「元公務員（発注者）からのコメントを収録」等の廃止節言及が無いこと。**■機械用ブロックは正常（flag しない）**。**選択科目 dir に旧 `_meta.yaml` が残っていれば `issues` に列挙**（note掲載文.txt へ移行）
 - **記事本文のプレースホルダー残骸**: `（※note公開後にURLを追加予定）` 等のドラフト文字列・未リンクの「本マガジンもあわせてご覧ください」自己言及ブロックが本文に無いこと（あれば `issues` に列挙）

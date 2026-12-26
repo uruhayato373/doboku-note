@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="写真フォルダ、PHOTO.XML、撮影頻度の3つの一覧を順に照らし合わせる模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="22" text-anchor="start">3つの一覧の照らし合わせ（自作の模式図）</text>
+<rect class="k" x="24" y="40" width="352" height="58" rx="6"/>
+<text class="b" x="200" y="64" text-anchor="middle">PICフォルダの写真ファイル</text>
+<text class="s" x="200" y="84" text-anchor="middle">置かれているファイル名の一覧</text>
+<line class="a" x1="200" y1="104" x2="200" y2="136"/>
+<polygon points="195,110 205,110 200,102" fill="#555"/>
+<polygon points="195,130 205,130 200,138" fill="#555"/>
+<text class="s" x="212" y="124" text-anchor="start">過不足・重複</text>
+<rect class="k" x="24" y="142" width="352" height="58" rx="6"/>
+<text class="b" x="200" y="166" text-anchor="middle">PHOTO.XMLの写真情報</text>
+<text class="s" x="200" y="186" text-anchor="middle">番号・ファイル名・区分・撮影日</text>
+<line class="a" x1="200" y1="206" x2="200" y2="238"/>
+<polygon points="195,212 205,212 200,204" fill="#555"/>
+<polygon points="195,232 205,232 200,240" fill="#555"/>
+<text class="s" x="212" y="226" text-anchor="start">回数と時期</text>
+<rect class="w" x="24" y="244" width="352" height="58" rx="6"/>
+<text class="b" x="200" y="268" text-anchor="middle">撮影箇所一覧表の撮影頻度</text>
+<text class="s" x="200" y="288" text-anchor="middle">いつ、何回撮るはずか</text>
+<rect class="j" x="24" y="322" width="352" height="66" rx="6"/>
+<text class="b" x="200" y="346" text-anchor="middle">照らした結果を分ける</text>
+<text class="s" x="200" y="366" text-anchor="middle">問題なし／受注者に確認／撮り直せない</text>
+<rect class="g" x="24" y="404" width="352" height="80" rx="6"/>
+<text class="s" x="36" y="424" text-anchor="start">青：電子データの中の一覧　黄：撮るはずの一覧</text>
+<text class="s" x="36" y="441" text-anchor="start">緑：照らした結果</text>
+<text class="s" x="36" y="458" text-anchor="start">番号の飛びだけでは、不足の証拠にならない</text>
+<text class="s" x="36" y="475" text-anchor="start">写真の内容は、開いて目で確かめる</text>
+</svg>

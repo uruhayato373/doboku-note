@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="支承部の側面図にA桁かかり長、B縁端距離、C遊間、D橋座の幅の始点と終点を示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ext{stroke:#555;stroke-width:1;stroke-dasharray:3 3;fill:none}
+.pt{fill:#2e6da4}
+.line{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="22" text-anchor="start">自作の例　支承部の側面（橋軸方向）</text>
+<text class="s" x="30" y="50" text-anchor="start">胸壁</text>
+<text class="s" x="336" y="50" text-anchor="middle">前面側 →</text>
+<rect class="g" x="30" y="60" width="30" height="190" rx="0"/>
+<rect class="g" x="30" y="250" width="300" height="50" rx="0"/>
+<rect class="k" x="90" y="150" width="290" height="55" rx="0"/>
+<text class="" x="250" y="183" text-anchor="middle">桁（端は左）</text>
+<rect class="w" x="150" y="210" width="60" height="40" rx="0"/>
+<text class="s" x="222" y="236" text-anchor="start">支承</text>
+<line class="line" x1="180" y1="190" x2="180" y2="285"/>
+<text class="s" x="188" y="281" text-anchor="start">アンカー</text>
+<text class="s" x="250" y="281" text-anchor="start">橋座</text>
+<line class="ext" x1="60" y1="250" x2="60" y2="455"/>
+<line class="ext" x1="90" y1="205" x2="90" y2="455"/>
+<line class="ext" x1="180" y1="285" x2="180" y2="400"/>
+<line class="ext" x1="330" y1="300" x2="330" y2="455"/>
+<line class="dim" x1="90" y1="330" x2="330" y2="330"/>
+<circle class="pt" cx="90" cy="330" r="4"/><circle class="pt" cx="330" cy="330" r="4"/>
+<text class="b" x="262" y="323" text-anchor="middle">A 桁かかり長</text>
+<line class="dim" x1="180" y1="365" x2="330" y2="365"/>
+<circle class="pt" cx="180" cy="365" r="4"/><circle class="pt" cx="330" cy="365" r="4"/>
+<text class="b" x="255.0" y="358" text-anchor="middle">B 縁端まで</text>
+<line class="dim" x1="60" y1="400" x2="90" y2="400"/>
+<circle class="pt" cx="60" cy="400" r="4"/><circle class="pt" cx="90" cy="400" r="4"/>
+<text class="b" x="75.0" y="393" text-anchor="middle"></text>
+<text class="b" x="54" y="404" text-anchor="end">C 遊間</text>
+<line class="dim" x1="60" y1="445" x2="330" y2="445"/>
+<circle class="pt" cx="60" cy="445" r="4"/><circle class="pt" cx="330" cy="445" r="4"/>
+<text class="b" x="195.0" y="438" text-anchor="middle">D 橋座の幅</text>
+<text class="s" x="20" y="476" text-anchor="start">丸が始点と終点。Aは桁の端、Bはアンカー中心から</text>
+<text class="s" x="20" y="494" text-anchor="start">C・Dは胸壁の面から測る</text>
+
+</svg>

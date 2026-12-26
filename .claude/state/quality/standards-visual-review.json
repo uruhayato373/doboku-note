@@ -112,6 +112,38 @@
       "chapters": 1,
       "pass": 1,
       "fail": 0
+    },
+    {
+      "runId": "20261225T043502Z",
+      "at": "2026-12-25T04:37:39.359Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 0,
+      "fail": 1
+    },
+    {
+      "runId": "20261225T043502Z",
+      "at": "2026-12-25T04:37:54.187Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 0,
+      "fail": 1
+    },
+    {
+      "runId": "20261225T043502Z",
+      "at": "2026-12-25T04:38:10.247Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 0,
+      "fail": 1
+    },
+    {
+      "runId": "20261225T100143Z",
+      "at": "2026-12-25T10:02:58.705Z",
+      "base": "https://doboku-note.com",
+      "chapters": 1,
+      "pass": 1,
+      "fail": 0
     }
   ],
   "chapters": {
@@ -1591,6 +1623,54 @@
           "detail": "余盛高さの規格値にあるビード幅と余盛高さの対応3行が、原本の行立てでなく連結して表示される（数値は一致）。",
           "shot": "page-03.png",
           "sourcePage": 266
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "tohoku/reference/16-1": {
+      "outputSha256": "6ca8dcedf9d709a8a58e8442a355a2d0d9bbc2b98e00ffaceea45422ef98d328",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-25T10:02:58.704Z",
+      "runId": "20261225T100143Z",
+      "urls": [
+        "https://doboku-note.com/standards/tohoku/reference/16-1"
+      ],
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "table",
+          "detail": "保安施設の表（table-01.png、table-02.png、table-03.png）は、照明灯・保安灯・歩道柵・バリケード・保安要員・交通誘導員・標識搭載車・簡易信号機の図記号が HTML の表では空欄。直後の原本切り抜き画像（figure-04.png、figure-05.png）で記号は読める。",
+          "shot": "table-01.png",
+          "sourcePage": 356
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "⑪⑫⑬の注の表（table-16.png、page-03.png）で矢印の記号が抜け、「矢印｢ ｣」「または の文字」になっている。直下の様式図（figure-17.png）では矢印が読める。",
+          "shot": "table-16.png",
+          "sourcePage": 365
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "備考の本文で丸囲みの「体」の記号が抜けて「は体感マット。」になり、A-2・A-3・F-3 の備考では「作」「業」「備 考」の断片が段落に混じる。図内の備考とキャプションで意味は読める。",
+          "shot": "figure-25.png",
+          "sourcePage": 370
+        },
+        {
+          "severity": "minor",
+          "type": "text",
+          "detail": "設置・撤去手順の図の後ろに吹き出しの文字が順不同の段落で重複し、「工事予告掲示板」や凡例の語が連結して出る（page-08.png、page-09.png）。「撤去手順の提案」の見出しは(7)の行末に埋もれている。図とキャプションは原本どおりで内容は読める。",
+          "shot": "figure-39.png",
+          "sourcePage": 389
+        },
+        {
+          "severity": "minor",
+          "type": "table",
+          "detail": "二段見出しの下段「体感マット」「クッションドラム」が本文の 1 行目として出ている。列の対応は原本どおり。",
+          "shot": "table-36.png",
+          "sourcePage": 383
         }
       ],
       "deterministic": [],

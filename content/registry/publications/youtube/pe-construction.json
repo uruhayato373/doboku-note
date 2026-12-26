@@ -177,9 +177,10 @@
         }
       },
       "approval": {
-        "by": "user",
-        "at": "2026-11-10T21:27:48.028Z",
-        "contentSha256": "4764e490e63fa9533b45422aa83dc1142dbd53e5ffa3976a5041215782f37c6d"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "66fe236c74e6d0c76be5af11358f2267d9eda607f00eb50fd04aefbc701778e0",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-10T21:28:05.318Z",
@@ -249,9 +250,10 @@
         }
       },
       "approval": {
-        "by": "user",
-        "at": "2026-11-10T21:27:48.673Z",
-        "contentSha256": "3de1281d97a2db3dac6bd4ac00c5bbebbd8d34cd688f01e7fef65cd2a5e5fd58"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "67556b6345141764b39ac6ede8f3d2f780dd59597da20dd14b5385b7ddb656ec",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-10T21:28:05.492Z",
@@ -467,9 +469,10 @@
         }
       },
       "approval": {
-        "by": "user",
-        "at": "2026-11-10T21:27:46.488Z",
-        "contentSha256": "c6a389b782f04de591737dd82d6bd8978cb08b123605f3bba31daf821051f9c5"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "0e12c2b30b4a570b2b7ebaa83aa3b9a7a3efdb07197e2ce9dc0e5aec807b5e2c",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-10T21:28:04.796Z",
@@ -539,9 +542,10 @@
         }
       },
       "approval": {
-        "by": "user",
-        "at": "2026-11-10T21:27:45.997Z",
-        "contentSha256": "f380741d1d16574d4dfd9461e1b0c06472bf8cf778faa43d7749f2d052c9d422"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "52d380d7bf9ab2aa91cd9594be8d2b390b0c8d0c70709aa237e265f861b9ee21",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-10T21:28:04.619Z",
@@ -897,7 +901,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "point-ippanron-1",
-      "status": "scheduled",
+      "status": "published",
       "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-ippanron-1",
       "relatedTo": "pe-construction/pe-fugoukaku-toan/youtube.longform",
       "idException": "imported-before-cutover",
@@ -950,19 +954,19 @@
       "platform": {
         "id": "ggOr74pTYpc",
         "url": "https://www.youtube.com/watch?v=ggOr74pTYpc",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan/youtube.json#shorts/point-ippanron-1"
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-25T03:23:25.012Z"
         },
         "relatedVideoId": "VQ0OLSQQCgc",
-        "desiredRelatedVideoId": "VQ0OLSQQCgc"
+        "desiredRelatedVideoId": "VQ0OLSQQCgc",
+        "publishedAt": "2026-12-24T22:30:16.000Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-11-22T13:01:34.370Z"
-      },
-      "reason": "公開日時を付け直した（元 2026-12-20T22:30:00Z・関連動画を設定できないまま過ぎた）"
+      }
     },
     {
       "id": "pe-construction/pe-fugoukaku-toan/youtube.short.point-tejun-2",
@@ -991,8 +995,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-25T12:58:33.817Z",
-        "contentSha256": "d5b07a1d3e25fccc2e71199e379ae4f4f491170bb9414867fa2ee385a3171a32"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "80a5e13a5412e6151760c04e67f24f71606f946eb89c685f03d3e0738d700316",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-25T12:58:34.016Z",
@@ -1141,8 +1146,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-17T13:00:18.658Z",
-        "contentSha256": "16620da98c4fe0f87a32ad1f136d0732cc8446ba3a56865fa9e369186e2f6bce"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "fbf4403800b65237854bf92553dbae93f9303c8ccd97bed1ebcd15578a1eaf77",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-17T13:00:18.844Z",
@@ -1213,8 +1219,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-17T13:03:16.730Z",
-        "contentSha256": "1b36735a17cdc33b8c169399faf23b726ce7f241f977f80d06c24284df42422e"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "0ad9b93ebeed3a1148f89d976ef25c6e175de94a76780f3ba5e4f649e6192f55",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-17T13:03:16.920Z",
@@ -1520,8 +1527,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-29T12:56:59.232Z",
-        "contentSha256": "c770fe284ccd6ff578b209315ff593f6d71fdbb2a9410776b926cd39868a08fe"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "90ab85b7f06a686e319f97e42455857af9c14f822a5a533fa2af513e89058bf2",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-29T12:56:59.425Z",
@@ -1592,8 +1600,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-29T12:59:20.868Z",
-        "contentSha256": "ca98ee54dfa4f42f936a0a6cad5859f5674441a977276b9a66384dcd42bed1a0"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "0dcd97abba7db0d01cc205c259f0d24a4ab07ceeaeb06e3527153bf2f74fce66",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-29T12:59:21.062Z",
@@ -1820,8 +1829,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-27T12:51:52.483Z",
-        "contentSha256": "4734d4f3337fdc185cce30dcd1c167bb2d5e4d3b7e95171a2e454ef86d634487"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "a900750c985b4c6bb2dacf69124e2b43f611f186e80015a858c8204086e93e17",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-27T12:51:52.675Z",
@@ -1892,8 +1902,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-27T12:53:48.229Z",
-        "contentSha256": "9e70a81db5920dda46857432c8024a3fba356bd52aac19c2942d6a6e12fba297"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "be8da2a7228a22f5bee32887211149a0ffae87bf62b184b5cc6b98eb177c72d0",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-27T12:53:48.420Z",
@@ -2611,8 +2622,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-14T13:10:39.090Z",
-        "contentSha256": "7e4fc9a8c0151a3e032f8068a6129c075b752cc05ab90b9ee97d518c7a93a848"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "a04190da3e034b19a707f4ec017524751e48180330082d46e6b331327add51f5",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-14T13:10:39.281Z",
@@ -2683,8 +2695,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-15T13:11:06.789Z",
-        "contentSha256": "96234283def74cd5438d83d5eb8b07dc8697aed357cb9c25490acd0c45dc8e7c"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "1981b1cb9d566115a1a7a4b702f1653c6782507d5f499d2f55794a3326a35b5f",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-15T13:11:06.981Z",
@@ -2833,8 +2846,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-12T02:57:25.942Z",
-        "contentSha256": "ad94b33819b65dbc863a78b8b03633ca400ebc013b2ad0187910127675925acd"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "40fa4aa0b6f3133e200495909e322a4f63908e8598fc417926229e6b6404e633",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-12T02:57:26.257Z",
@@ -2905,8 +2919,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-14T13:09:12.545Z",
-        "contentSha256": "0061dfd35951d38c8fcae116b14510db0a47f0539e9703283354da8c8abc5425"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "3b0f885eb910708bff420d89307301bb62324e08dc453a87c8fd71970aac0b7f",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-14T13:09:12.733Z",
@@ -3056,8 +3071,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-26T12:55:46.888Z",
-        "contentSha256": "78910317809d71a092893c076fc2110378d92c3bb71d07d3b457017e255717c3"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "58ebc6e36bee779c28aaecf410deb5c201b14e9fd6df1e72a8e1a1ebb385c463",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-26T12:55:47.094Z",
@@ -3128,8 +3144,9 @@
       },
       "approval": {
         "by": "policy",
-        "at": "2026-11-26T12:58:11.575Z",
-        "contentSha256": "6bb5cb49c94fa11040ec4d384888b5137cf9d4de7758b0d5b8c03a93ca76e4c1"
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "73abe3c12700efb8b76d5ed4fdf6f9abe4d5207b48a080259f3ca77252727921",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-26T12:58:11.768Z",
@@ -3313,9 +3330,10 @@
         }
       },
       "approval": {
-        "by": "user",
-        "at": "2026-11-10T21:27:47.485Z",
-        "contentSha256": "6d72737a3e87c6ed19d31278f29f15bd8f5a42bb8b25e8479158c0481ac3a17a"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "9470668e5fe91da94b6969760e840069ae1f73ec94bda6f399f3524fff4b437b",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-10T21:28:05.144Z",
@@ -3385,9 +3403,10 @@
         }
       },
       "approval": {
-        "by": "user",
-        "at": "2026-11-10T21:27:46.973Z",
-        "contentSha256": "5bfc7e32bcf592e304ba4fead0ad94542f8695b226b9de425526145a376ffdc6"
+        "by": "policy",
+        "at": "2026-12-25T08:42:40.867Z",
+        "contentSha256": "c258240f2f8f15cae6301f3f50f90db7d9dd0ac677e032e140b8b9bd645cd3e3",
+        "scope": "metadata-repair:2026-12-25-reorder-rest"
       },
       "times": {
         "rendered": "2026-11-10T21:28:04.970Z",

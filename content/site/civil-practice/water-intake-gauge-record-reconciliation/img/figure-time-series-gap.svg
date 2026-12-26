@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="装置の値の線が欠測で途切れ、一定のずれを持つ区間と、現地の実測点を並べた自作の模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">欠測とずれを時系列で見る（模式図）</text>
+<text class="s" x="20" y="48" text-anchor="start">数値は持たない形の図。</text>
+<line class="l" x1="40" y1="70" x2="40" y2="330"/><line class="l" x1="40" y1="330" x2="380" y2="330"/>
+<text class="s" x="46" y="84" text-anchor="start">取水量</text>
+<text class="s" x="380" y="352" text-anchor="end">時間</text>
+<rect x="170" y="70" width="60" height="260" fill="#f5f5f5"/>
+<text class="b" x="200" y="118" text-anchor="middle">欠測</text>
+<polyline points="40,230 70,215 100,222 135,200 170,208" fill="none" stroke="#2e6da4" stroke-width="2.5"/>
+<polyline points="230,205 262,176 295,184 330,160 370,168" fill="none" stroke="#2e6da4" stroke-width="2.5"/>
+<circle cx="70" cy="218" r="5" fill="#b22234"/>
+<circle cx="135" cy="203" r="5" fill="#b22234"/>
+<circle cx="262" cy="212" r="5" fill="#b22234"/>
+<circle cx="330" cy="198" r="5" fill="#b22234"/>
+<rect class="g" x="20" y="372" width="360" height="100" rx="5"/>
+<line x1="36" y1="394" x2="62" y2="394" stroke="#2e6da4" stroke-width="2.5"/>
+<text x="72" y="398" text-anchor="start">装置の値</text>
+<circle cx="49" cy="420" r="5" fill="#b22234"/>
+<text x="72" y="424" text-anchor="start">現地の実測</text>
+<rect x="38" y="438" width="22" height="14" fill="#f5f5f5" stroke="#888"/>
+<text x="72" y="450" text-anchor="start">欠測の期間（灰色）</text>
+<text class="s" x="20" y="492" text-anchor="start">右側は装置が高い状態が続く。原因を調べる。</text>
+</svg>

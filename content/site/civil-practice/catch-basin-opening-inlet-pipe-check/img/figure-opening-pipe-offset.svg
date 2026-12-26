@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="西面の開口と流入管を重ねた図。製作図の中心10.000mは管の中心9.950mとずれ、下端で30mm当たる。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.wall{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.in{fill:#e8f0fe;stroke:#2e6da4;stroke-width:2}
+.out{fill:#d0e8d0;stroke:#3a7d44;stroke-width:2}
+.pipe{fill:none;stroke:#3a7d44;stroke-width:2.5}
+.bad{fill:none;stroke:#b22234;stroke-width:2;stroke-dasharray:5 4}
+.badf{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.lv{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3}
+</style></defs>
+<text class="b" x="16" y="24">西面の開口と流入管を重ねる</text>
+<text class="s" x="16" y="44">自作の例　開口φ400　管の外径360　高さはm</text>
+<rect class="wall" x="50" y="70" width="240" height="360"/>
+<path class="badf" d="M239.05 270.4 A72 72 0 0 1 100.95 270.4 A80 80 0 0 0 239.05 270.4 Z"/>
+<circle class="bad" cx="170" cy="230" r="80"/>
+<circle class="pipe" cx="170" cy="250" r="72"/>
+<circle cx="170" cy="230" r="4" fill="#b22234"/>
+<circle cx="170" cy="250" r="4" fill="#3a7d44"/>
+<text x="304" y="74">天端10.400</text>
+<line class="lv" x1="170" y1="230" x2="300" y2="230"/>
+<text x="304" y="234">10.000</text>
+<line class="lv" x1="170" y1="250" x2="300" y2="250"/>
+<text x="304" y="254">9.950</text>
+<line class="lv" x1="170" y1="310" x2="300" y2="310"/>
+<line class="lv" x1="170" y1="322" x2="300" y2="322"/>
+<text x="304" y="308">9.800</text>
+<text x="304" y="331">9.770</text>
+<text class="b" x="170" y="352" text-anchor="middle" style="fill:#b22234">下端で30mm当たる</text>
+<text x="304" y="434">底9.500</text>
+<line class="bad" x1="16" y1="456" x2="48" y2="456"/><text class="s" x="56" y="461">製作図の開口（中心10.000）</text>
+<line class="pipe" x1="16" y1="478" x2="48" y2="478"/><text class="s" x="56" y="483">流入管の外面（中心9.950）</text>
+<text class="s" x="240" y="461">直すと中心9.950</text><text class="s" x="240" y="483">すき間は上下20mm</text>
+</svg>

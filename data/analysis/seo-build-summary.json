@@ -883,9 +883,33 @@
     },
     {
       "date": "2026-12-24",
-      "generatedAt": "2026-12-23T21:39:21.146Z",
-      "sitemapUrls": 2594,
-      "checked": 2594,
+      "generatedAt": "2026-12-24T07:09:26.443Z",
+      "sitemapUrls": 2607,
+      "checked": 2607,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T08:14:40.032Z",
+      "sitemapUrls": 2738,
+      "checked": 2738,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-25T22:22:23.543Z",
+      "sitemapUrls": 2738,
+      "checked": 2738,
       "errors": 0,
       "warnings": 427,
       "errorsByCode": {},

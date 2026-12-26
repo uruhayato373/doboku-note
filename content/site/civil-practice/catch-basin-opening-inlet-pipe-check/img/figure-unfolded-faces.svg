@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="集水桝の4面を内側から見た展開図。北面と西面が流入管、東面が流出管の開口で、南面は開口なし。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.wall{fill:#f5f5f5;stroke:#555;stroke-width:1.5}
+.in{fill:#e8f0fe;stroke:#2e6da4;stroke-width:2}
+.out{fill:#d0e8d0;stroke:#3a7d44;stroke-width:2}
+.pipe{fill:none;stroke:#3a7d44;stroke-width:2.5}
+.bad{fill:none;stroke:#b22234;stroke-width:2;stroke-dasharray:5 4}
+.badf{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.lv{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3}
+</style></defs>
+<text class="b" x="16" y="24">内側から見た4面の展開図</text>
+<text class="s" x="16" y="44">自作の例　高さはm　底9.500　天端10.400</text>
+<rect class="wall" x="44" y="74" width="126" height="189"/>
+<text class="b" x="44" y="68">北面（流入B）</text>
+<circle class="in" cx="107" cy="158" r="32"/>
+<text x="107" y="208" text-anchor="middle">開口φ300</text>
+<text x="107" y="225" text-anchor="middle">中心10.000</text>
+<rect class="wall" x="230" y="74" width="126" height="189"/>
+<text class="b" x="230" y="68">東面（流出）</text>
+<circle class="out" cx="293" cy="200" r="42"/>
+<text x="293" y="198" text-anchor="middle">開口φ400</text>
+<text x="293" y="215" text-anchor="middle">中心9.800</text>
+<text x="293" y="257" text-anchor="middle">管底9.650</text>
+<rect class="wall" x="44" y="296" width="126" height="189"/>
+<text class="b" x="44" y="290">南面</text>
+<text class="s" x="107" y="390" text-anchor="middle">開口なし</text>
+<rect class="wall" x="230" y="296" width="126" height="189"/>
+<text class="b" x="230" y="290">西面（流入A）</text>
+<circle class="in" cx="293" cy="391" r="42"/>
+<text x="293" y="389" text-anchor="middle">開口φ400</text>
+<text x="293" y="406" text-anchor="middle">中心9.950</text>
+</svg>

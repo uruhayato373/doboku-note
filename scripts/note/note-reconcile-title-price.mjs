@@ -27,7 +27,7 @@
  */
 import { readFileSync, writeFileSync, writeSync } from 'node:fs';
 import { join } from 'node:path';
-import { execFileSync, spawnSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import { bodyHash, canonBodyHash, metaHash, titleHash, TITLE_LIVE_MISMATCH, loadState, saveState } from '../lib/note-republish-hash.mjs';
 import { loadProducts, saveProducts, setArticlePrices, noteKeyOf } from '../lib/product-registry.mjs';
 import { loadSiteRoutes } from '../lib/site-links.mjs';
@@ -36,6 +36,7 @@ import { NOTE_CREATOR as CREATOR } from '../lib/site-identity.mjs';
 import { MAX_FETCH_FAIL_RATE, fetchFailDominant } from '../lib/inconclusive-gate.mjs';
 import { curlJson as apiCurlJson } from '../lib/note-api.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { sleepSync } from '../lib/sleep.mjs';
 
 const args = process.argv.slice(2);
 const COMMIT = args.includes('--commit');
@@ -45,7 +46,6 @@ const FILTER = args.includes('--filter') ? args[args.indexOf('--filter') + 1] : 
 const ROOT = 'content/note';
 const THROTTLE_MS = 250;
 
-const sleep = (ms) => spawnSync(process.execPath, ['-e', `setTimeout(()=>{},${ms})`]);
 // note API の取得は lib/note-api.mjs の curlJson に集約（DN-0694）。この script は { data } か { error } の従来の形（再試行 4 回・間隔は増やす）
 const curlJson = (url) => {
   const { json, error } = apiCurlJson(url, { retries: 3, delayMs: 1200 });
@@ -95,7 +95,7 @@ const r = { checked: targets.length, fetchFail: 0, edited: [], toPush: [], pendi
 /** 原稿へ書いた単品価格（最後にまとめて正本の articlePrices へ書く） */
 const priceChanged = [];
 targets.forEach((t, i) => {
-  if (i) sleep(THROTTLE_MS);
+  if (i) sleepSync(THROTTLE_MS);
   if (!JSON_OUT && i && i % 100 === 0) process.stderr.write(`  ...${i}/${targets.length}\n`);
   const { data, error } = curlJson(`https://note.com/api/v3/notes/${t.id}`);
   if (!data) { r.fetchFail++; if (!JSON_OUT) console.error(`  取得失敗 ${t.f}: ${error}`); return; }

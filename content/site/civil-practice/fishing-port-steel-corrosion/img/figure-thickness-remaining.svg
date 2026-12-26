@@ -1,0 +1,30 @@
+<!-- authored 2026-12-24 doboku-note 自作。手引きの例の測定高さと残り年数の計算 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="例の矢板で深さ3点を測り、残り腐食代1.2mmを年0.3mmで割って約4年とする図">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:14px;font-weight:bold;fill:#222}.b{font-weight:bold;fill:#1a3a5c}
+.l{fill:none;stroke:#8a8a8a;stroke-width:1.5;stroke-dasharray:4 3}</style></defs>
+<text x="10" y="20" class="n">① 深さ方向に測る（手引きの例）</text>
+<rect x="90" y="40" width="70" height="36" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="125" y="63" text-anchor="middle">上部工</text>
+<rect x="119" y="76" width="12" height="174" fill="#8a8a8a"/>
+<path d="M60,100H240" class="l"/>
+<text x="246" y="104">L.W.L. ±0.0m</text>
+<text x="170" y="74">下端 +0.6m</text>
+<g fill="#2e6da4"><circle cx="125" cy="86" r="7"/><circle cx="125" cy="140" r="7"/><circle cx="125" cy="220" r="7"/></g>
+<g class="b">
+<text x="142" y="90">+0.5m</text>
+<text x="142" y="144">-1.0m</text>
+<text x="142" y="224">-3.0m</text>
+</g>
+<text x="10" y="288" class="n">② 残りの腐食代を腐食速度で割る</text>
+<text x="20" y="316">設計の腐食代 9.0mm（30年×0.3mm/年）</text>
+<rect x="20" y="328" width="312" height="40" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<rect x="332" y="328" width="48" height="40" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
+<text x="176" y="353" class="b" text-anchor="middle">減った量（最大）7.8mm</text>
+<text x="356" y="353" class="b" text-anchor="middle">1.2</text>
+<text x="366" y="388" text-anchor="end">残り 1.2mm</text>
+<rect x="70" y="408" width="260" height="56" rx="8" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
+<text x="200" y="432" class="n" text-anchor="middle">1.2mm ÷ 0.3mm/年</text>
+<text x="200" y="452" class="n" text-anchor="middle">＝ 約4年で腐食代がなくなる</text>
+<text x="200" y="490" text-anchor="middle">実測の速度が設計より速ければ実測値を使う</text>
+</svg>

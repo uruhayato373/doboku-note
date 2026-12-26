@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="数量の差が直接工事費、工事価格、税込、契約相当額、補助対象額、国費の順に連動する図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="20" y="24" text-anchor="start">自作の整理　訂正の前後を同じ順で並べる</text>
+<rect class="w" x="50" y="40" width="300" height="48" rx="6"/>
+<text class="b" x="200" y="60" text-anchor="middle">数量の差 × 単価</text>
+<text class="s" x="200" y="79" text-anchor="middle">直接工事費の差</text>
+<path class="a" d="M200 88V104"/><path d="M195 101L200 108L205 101Z" fill="#555"/>
+<rect class="g" x="50" y="108" width="300" height="48" rx="6"/>
+<text class="b" x="200" y="128" text-anchor="middle">率を掛ける</text>
+<text class="s" x="200" y="147" text-anchor="middle">工事価格の差</text>
+<path class="a" d="M200 156V172"/><path d="M195 169L200 176L205 169Z" fill="#555"/>
+<rect class="g" x="50" y="176" width="300" height="48" rx="6"/>
+<text class="b" x="200" y="196" text-anchor="middle">消費税を足す</text>
+<text class="s" x="200" y="215" text-anchor="middle">税込の差</text>
+<path class="a" d="M200 224V240"/><path d="M195 237L200 244L205 237Z" fill="#555"/>
+<rect class="g" x="50" y="244" width="300" height="48" rx="6"/>
+<text class="b" x="200" y="264" text-anchor="middle">契約の置き方</text>
+<text class="s" x="200" y="283" text-anchor="middle">契約相当額の差（仮定）</text>
+<path class="a" d="M200 292V308"/><path d="M195 305L200 312L205 305Z" fill="#555"/>
+<rect class="k" x="50" y="312" width="300" height="48" rx="6"/>
+<text class="b" x="200" y="332" text-anchor="middle">補助の対象の部分</text>
+<text class="s" x="200" y="351" text-anchor="middle">補助対象事業費の差</text>
+<path class="a" d="M200 360V376"/><path d="M195 373L200 380L205 373Z" fill="#555"/>
+<rect class="j" x="50" y="380" width="300" height="48" rx="6"/>
+<text class="b" x="200" y="400" text-anchor="middle">補助率を掛ける</text>
+<text class="s" x="200" y="419" text-anchor="middle">国費の差</text>
+<text class="s" x="20" y="462" text-anchor="start">黄：数量　灰：積算と契約</text>
+<text class="s" x="20" y="482" text-anchor="start">青：補助の対象　緑：国費</text>
+</svg>

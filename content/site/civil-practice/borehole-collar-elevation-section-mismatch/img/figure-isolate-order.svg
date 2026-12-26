@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="孔口標高の差を位置、基準点、地盤の改変の順に切り分け、残りを確かめる流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.ln{stroke:#555;stroke-width:1.5;fill:none}
+.lk{stroke:#2e6da4;stroke-width:2.5;fill:none}
+.lj{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.lr{stroke:#b22234;stroke-width:2.5;fill:none}
+.d{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="20" y="26" text-anchor="start">差を分ける順番（自作）</text>
+<rect class="k" x="30" y="44" width="340" height="54" rx="5"/>
+<text class="b" x="200" y="66" text-anchor="middle">1　孔の位置を平面図で確かめる</text>
+<text class="s" x="200" y="86" text-anchor="middle">前後・左右のずれと地盤の勾配</text>
+<text class="b" x="200" y="120" text-anchor="middle">↓</text>
+<rect class="k" x="30" y="132" width="340" height="54" rx="5"/>
+<text class="b" x="200" y="154" text-anchor="middle">2　高さの基準点と値を比べる</text>
+<text class="s" x="200" y="174" text-anchor="middle">地質調査と設計の測量で同じか</text>
+<text class="b" x="200" y="208" text-anchor="middle">↓</text>
+<rect class="k" x="30" y="220" width="340" height="54" rx="5"/>
+<text class="b" x="200" y="242" text-anchor="middle">3　地盤が変わっていないか</text>
+<text class="s" x="200" y="262" text-anchor="middle">掘削の前後の整地・盛土の日付</text>
+<text class="b" x="200" y="296" text-anchor="middle">↓</text>
+<rect class="k" x="30" y="308" width="340" height="54" rx="5"/>
+<text class="b" x="200" y="330" text-anchor="middle">4　残った差は元の記録と照らす</text>
+<text class="s" x="200" y="350" text-anchor="middle">写し間違いがなければ値として残す</text>
+<text class="b" x="200" y="384" text-anchor="middle">↓</text>
+<rect class="j" x="30" y="396" width="340" height="64" rx="5"/>
+<text class="b" x="200" y="422" text-anchor="middle">地質調査の担当者へ確認を依頼し</text>
+<text class="b" x="200" y="444" text-anchor="middle">訂正は記録を残して行う</text>
+<text class="s" x="20" y="486" text-anchor="start">断面図や柱状図を、無断で書き換えない</text>
+</svg>

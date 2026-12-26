@@ -25,6 +25,7 @@ import { execFileSync } from 'node:child_process';
 import { REPO_ROOT as ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
+import { toPosix } from '../lib/posix-path.mjs';
 
 // in-process でも呼べるよう run() に包んである（DN-0688・pre-commit-dispatch が import して呼ぶ）。
 // process.argv / process.exit / process.exitCode は runBody が渡す __argv / __exit / __status への読み替え。
@@ -51,10 +52,6 @@ const allow = new Set((config.allow || []).map((a) => `${a.file}::${a.term || '*
 // Windows の join() は `\` 区切りを返すため、allow（config は `/` 区切り）と
 // 照合が外れ「登録済みなのに違反」になる。表示側も `\v` `\a` が制御文字として
 // 解釈されパスが読めなくなる。照合・表示の両方を `/` 区切りへ正規化してから使う。
-function toPosix(file) {
-  return file.split('\\').join('/');
-}
-
 function isAllowed(file, term) {
   const key = toPosix(file);
   return allow.has(`${key}::${term}`) || allow.has(`${key}::*`);

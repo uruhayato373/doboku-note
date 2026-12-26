@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="切る区間を決め、締める弁を選び、弁の状態を確かめて範囲を数え、周知し、洗管して戻すまでの流れ図。自作の整理">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="20" text-anchor="start">切替の前に確かめる順</text>
+<rect class="k" x="40" y="36" width="320" height="52" rx="5"/>
+<text class="b" x="56" y="58" text-anchor="start">1 切る区間を図で決める</text>
+<text class="s" x="56" y="77" text-anchor="start">新旧の管と接続点を平面図に示す</text>
+<line x1="200" y1="88" x2="200" y2="107" stroke="#666" stroke-width="2"/>
+<polygon fill="#666" points="200.0,107.0 196.5,99.8 203.5,99.8"/>
+<rect class="k" x="40" y="108" width="320" height="52" rx="5"/>
+<text class="b" x="56" y="130" text-anchor="start">2 締める弁を選ぶ</text>
+<text class="s" x="56" y="149" text-anchor="start">区間に水が入る道をすべて塞ぐ</text>
+<line x1="200" y1="160" x2="200" y2="179" stroke="#666" stroke-width="2"/>
+<polygon fill="#666" points="200.0,179.0 196.5,171.8 203.5,171.8"/>
+<rect class="w" x="40" y="180" width="320" height="52" rx="5"/>
+<text class="b" x="56" y="202" text-anchor="start">3 弁が使えるかを確かめる</text>
+<text class="s" x="56" y="221" text-anchor="start">締まらなければ次の弁へ広げる</text>
+<line x1="200" y1="232" x2="200" y2="251" stroke="#666" stroke-width="2"/>
+<polygon fill="#666" points="200.0,251.0 196.5,243.8 203.5,243.8"/>
+<rect class="k" x="40" y="252" width="320" height="52" rx="5"/>
+<text class="b" x="56" y="274" text-anchor="start">4 水が止まる家と施設を数える</text>
+<text class="s" x="56" y="293" text-anchor="start">行き止まりの先と消火栓も含める</text>
+<line x1="200" y1="304" x2="200" y2="323" stroke="#666" stroke-width="2"/>
+<polygon fill="#666" points="200.0,323.0 196.5,315.8 203.5,315.8"/>
+<rect class="j" x="40" y="324" width="320" height="52" rx="5"/>
+<text class="b" x="56" y="346" text-anchor="start">5 周知して実施する</text>
+<text class="s" x="56" y="365" text-anchor="start">区域と期間を事前に知らせる</text>
+<line x1="200" y1="376" x2="200" y2="395" stroke="#666" stroke-width="2"/>
+<polygon fill="#666" points="200.0,395.0 196.5,387.8 203.5,387.8"/>
+<rect class="j" x="40" y="396" width="320" height="52" rx="5"/>
+<text class="b" x="56" y="418" text-anchor="start">6 洗管と水質を確かめて戻す</text>
+<text class="s" x="56" y="437" text-anchor="start">弁を戻す順と確認の記録を残す</text>
+<text class="s" x="16" y="470" text-anchor="start">青は図で準備する段階、黄は範囲が広がりうる段階、</text>
+<text class="s" x="16" y="487" text-anchor="start">緑は実施と復旧の段階（自作の整理）</text>
+
+</svg>

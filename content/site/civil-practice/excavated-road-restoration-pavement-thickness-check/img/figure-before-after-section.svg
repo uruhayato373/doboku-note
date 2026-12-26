@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="開削前は表層5、基層5、上層路盤15、下層路盤25の計50センチ。函渠の上だけ戻す場合は頂部が路面から32センチで下層路盤が薄くなる架空の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.c{text-anchor:middle}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.p{fill:#fff;stroke:#2e6da4;stroke-width:2}
+.a{stroke:#555;stroke-width:1.2;fill:none}
+.h{stroke:#222;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none}
+.dash{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24" y="24" text-anchor="start">開削前と復旧後の舗装（自作の架空の例）</text>
+<text class="b" x="96" y="52" text-anchor="middle">開削前</text>
+<text class="b" x="276" y="52" text-anchor="middle">函渠の上だけ戻す</text>
+<rect class="k" x="24" y="64" width="144" height="30" rx="0"/>
+<text class="" x="96" y="83.0" text-anchor="middle">表層 5cm</text>
+<rect class="j" x="24" y="94" width="144" height="30" rx="0"/>
+<text class="" x="96" y="113.0" text-anchor="middle">基層 5cm</text>
+<rect class="w" x="24" y="124" width="144" height="90" rx="0"/>
+<text class="" x="96" y="173.0" text-anchor="middle">上層路盤 15cm</text>
+<rect class="g" x="24" y="214" width="144" height="150" rx="0"/>
+<text class="" x="96" y="293.0" text-anchor="middle">下層路盤 25cm</text>
+<rect class="k" x="204" y="64" width="144" height="30" rx="0"/>
+<text class="" x="276" y="83.0" text-anchor="middle">表層 5cm</text>
+<rect class="j" x="204" y="94" width="144" height="30" rx="0"/>
+<text class="" x="276" y="113.0" text-anchor="middle">基層 5cm</text>
+<rect class="w" x="204" y="124" width="144" height="90" rx="0"/>
+<text class="" x="276" y="173.0" text-anchor="middle">上層路盤 15cm</text>
+<rect class="g" x="204" y="214" width="144" height="42" rx="0"/>
+<text class="" x="276" y="239.0" text-anchor="middle">下層路盤</text>
+<rect class="r" x="204" y="256" width="144" height="108" rx="0"/>
+<text class="b" x="276" y="284" text-anchor="middle">函渠</text>
+<text class="s" x="276" y="304" text-anchor="middle">頂部は路面から</text>
+<text class="s" x="276" y="320" text-anchor="middle">32cm</text>
+<line class="a" x1="12" y1="64" x2="12" y2="364"/><line class="a" x1="7" y1="64" x2="17" y2="64"/><line class="a" x1="7" y1="364" x2="17" y2="364"/>
+<line class="a" x1="360" y1="64" x2="360" y2="256"/><line class="a" x1="355" y1="64" x2="365" y2="64"/><line class="a" x1="355" y1="256" x2="365" y2="256"/>
+<text class="s" x="366" y="166" text-anchor="start">32</text>
+<text class="s" x="366" y="182" text-anchor="start">cm</text>
+<text class="s" x="24" y="386" text-anchor="start">合計50cm</text>
+<text class="s" x="24" y="450" text-anchor="start">青は表層、緑は基層、黄は上層路盤</text>
+<text class="s" x="24" y="468" text-anchor="start">灰は下層路盤、赤は函渠</text>
+<text class="s" x="24" y="486" text-anchor="start">層の高さは厚さに比例して描いた</text>
+</svg>

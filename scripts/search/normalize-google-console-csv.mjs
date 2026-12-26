@@ -28,22 +28,19 @@ import { loadConfig } from "../lib/google-console-browser.mjs";
 import { normalizePageIndexingCsv } from "../lib/google-console-csv.mjs";
 import { writeUnitSsot, writeRunDiff, appendHistory, ssotDir, rawDir } from "../lib/google-console-ssot.mjs";
 import { GSC_PROPERTY } from "../lib/site-identity.mjs";
+import { parseCliArgs } from '../lib/cli-args.mjs';
 
 const STATE_DIR = rawDir("gsc-ui");
 const CHANNEL = "gsc-ui";
 
 function parseArgs() {
-  const a = process.argv.slice(2);
-  const o = { run: null, latest: false, file: null, issue: null, scope: null, uiTotal: null };
-  for (let i = 0; i < a.length; i++) {
-    if (a[i] === "--latest") o.latest = true;
-    else if (a[i] === "--run") o.run = a[++i];
-    else if (a[i] === "--file") o.file = a[++i];
-    else if (a[i] === "--issue") o.issue = a[++i];
-    else if (a[i] === "--scope") o.scope = a[++i];
-    else if (a[i] === "--ui-total") o.uiTotal = parseInt(a[++i], 10);
-  }
-  return o;
+  const value = { type: 'string' };
+  const o = parseCliArgs(
+    { latest: { type: 'boolean' }, run: value, file: value, issue: value, scope: value, 'ui-total': value },
+    process.argv.slice(2),
+    { inline: false },
+  );
+  return { ...o, uiTotal: o.uiTotal === null ? null : parseInt(o.uiTotal, 10) };
 }
 
 /**

@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="ボーリング B-1 と杭 P3 の掘削記録を同じ標高に並べた図。支持層上面は -3.25 m、掘削底は -3.10 m で、深度の差 0.70 m は標高では 0.15 m になる。拡大図は掘削底が支持層上面に 0.15 m 届かないことを示す。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.ax{stroke:#d7d7d7;stroke-width:1;stroke-dasharray:3 3}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.sup{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.pile{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.ft{fill:#f5f5f5;stroke:#999999;stroke-width:1.5}
+.dim{stroke:#2e6da4;stroke-width:1.5;fill:none}
+.ng{stroke:#b22234;stroke-width:1.5;fill:none;stroke-dasharray:5 3}
+.bar{stroke:#222222;stroke-width:2.5;fill:none}
+.foot{stroke:#d4a017;stroke-width:3;fill:none}
+.sl{stroke:#3a7d44;stroke-width:2;fill:none}
+.r{fill:#b22234;font-weight:bold}
+.red{stroke:#b22234;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="16" y="20" text-anchor="start">自作の例（架空の工事）　標高は m</text>
+<text class="b" x="16" y="42" text-anchor="start">ボーリング B-1</text>
+<text class="b" x="214" y="42" text-anchor="start">杭 P3 の掘削記録</text>
+<rect class="g" x="80" y="80.30000000000001" width="44" height="343.2"/>
+<rect class="sup" x="80" y="423.5" width="44" height="37.39999999999998"/>
+<rect class="pile" x="262" y="92.39999999999998" width="44" height="327.80000000000007"/>
+<line class="sl" x1="16" y1="423.5" x2="384" y2="423.5"/>
+<text class="s" x="16" y="76.30000000000001" text-anchor="start">孔口 12.35</text>
+<line class="dim" x1="70" y1="80.30000000000001" x2="134" y2="80.30000000000001"/>
+<text class="s" x="314" y="96.39999999999998" text-anchor="start">施工基面</text>
+<text class="s" x="314" y="110.39999999999998" text-anchor="start">11.80</text>
+<line class="dim" x1="252" y1="92.39999999999998" x2="310" y2="92.39999999999998"/>
+<line class="dim" x1="62" y1="80.30000000000001" x2="62" y2="423.5"/><path d="M58 87.30000000000001 L62 80.30000000000001 L66 87.30000000000001 M58 416.5 L62 423.5 L66 416.5" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="s" x="16" y="250.8" text-anchor="start">深度</text>
+<text class="b" x="16" y="266.8" text-anchor="start">15.60</text>
+<line class="dim" x1="248" y1="92.39999999999998" x2="248" y2="420.20000000000005"/><path d="M244 99.39999999999998 L248 92.39999999999998 L252 99.39999999999998 M244 413.20000000000005 L248 420.20000000000005 L252 413.20000000000005" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
+<text class="s" x="200" y="250.8" text-anchor="start">深度</text>
+<text class="b" x="200" y="266.8" text-anchor="start">14.90</text>
+<line class="dim" x1="262" y1="420.20000000000005" x2="316" y2="420.20000000000005"/>
+<text class="b" x="132" y="415.5" text-anchor="start">支持層上面 -3.25</text>
+<text class="s" x="318" y="398.20000000000005" text-anchor="start">掘削底</text>
+<text class="s" x="318" y="413.20000000000005" text-anchor="start">-3.10</text>
+<text class="s" x="90" y="444.4" text-anchor="start">支持層</text>
+<circle class="ng" cx="284" cy="422" r="14"/>
+<text class="r" x="264" y="444" text-anchor="end">A</text>
+<rect x="132" y="112" width="104" height="122" fill="#fff" stroke="#999999" stroke-width="1"/>
+<text class="s" x="138" y="128" text-anchor="start">A の拡大</text>
+<rect class="pile" x="146" y="136" width="34" height="30"/>
+<rect class="sup" x="138" y="200" width="92" height="26"/>
+<line class="sl" x1="138" y1="200" x2="230" y2="200"/>
+<line class="dim" x1="146" y1="166" x2="204" y2="166"/>
+<path class="red" d="M194 166 V200 M190 173 L194 166 L198 173 M190 193 L194 200 L198 193"/>
+<text class="r" x="200" y="181" text-anchor="start">0.15</text>
+<text class="r" x="142" y="188" text-anchor="start">未到達</text>
+<text class="s" x="182" y="150" text-anchor="start">掘削底</text>
+<text class="s" x="142" y="218" text-anchor="start">支持層上面</text>
+<text class="b" x="16" y="482" text-anchor="start">深度の差は 0.70 m だが、標高の差は 0.15 m</text>
+<text class="s" x="16" y="497" text-anchor="start">青＝掘削と寸法　緑＝支持層と上面　灰＝土層　赤＝不足</text>
+</svg>

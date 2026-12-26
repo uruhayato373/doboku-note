@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="公示と完成の区間のずれを確かめる順の流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+.d{stroke:#888;stroke-width:1;stroke-dasharray:3 3}
+</style><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L8,4L0,8z" fill="#555"/></marker></defs>
+<text class="s" x="20" y="22" text-anchor="start">ずれを見つけたときの確認の順（自作の整理）</text>
+<rect class="r" x="30" y="40" width="340" height="60" rx="8"/>
+<text class="b" x="46" y="65" text-anchor="start">1　公示あり・未完成の現地</text>
+<text class="" x="46" y="86" text-anchor="start">通行と保安。規制の要否を判断</text>
+<line class="a" x1="200" y1="100" x2="200" y2="126" marker-end="url(#m)"/>
+<rect class="w" x="30" y="128" width="340" height="60" rx="8"/>
+<text class="b" x="46" y="153" text-anchor="start">2　公示なし・完成の現地</text>
+<text class="" x="46" y="174" text-anchor="start">通行させていないか、根拠は何か</text>
+<line class="a" x1="200" y1="188" x2="200" y2="214" marker-end="url(#m)"/>
+<rect class="g" x="30" y="216" width="340" height="60" rx="8"/>
+<text class="b" x="46" y="241" text-anchor="start">3　公示の原本</text>
+<text class="" x="46" y="262" text-anchor="start">区間・期日を決裁と照合</text>
+<line class="a" x1="200" y1="276" x2="200" y2="302" marker-end="url(#m)"/>
+<rect class="g" x="30" y="304" width="340" height="60" rx="8"/>
+<text class="b" x="46" y="329" text-anchor="start">4　権原と施設</text>
+<text class="" x="46" y="350" text-anchor="start">追加で公示する候補を決める</text>
+<line class="a" x1="200" y1="364" x2="200" y2="390" marker-end="url(#m)"/>
+<rect class="g" x="30" y="392" width="340" height="60" rx="8"/>
+<text class="b" x="46" y="417" text-anchor="start">5　道路台帳</text>
+<text class="" x="46" y="438" text-anchor="start">供用の区間と年月日を合わせる</text>
+<text class="s" x="20" y="480" text-anchor="start">赤・黄は前の図の区分の色。3〜5は色分けなし</text>
+</svg>

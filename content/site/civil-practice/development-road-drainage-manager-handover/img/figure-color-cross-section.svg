@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="開発道路と宅地の横断面。排水の部品を道路・下水道・事業者・土地所有者の色と未記載の赤破線で分ける">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5;stroke-dasharray:4 3}
+.g{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+
+</style></defs>
+<text class="s" x="24" y="20" text-anchor="start">自作の例　開発道路と宅地の横断（模式図）</text>
+<text class="b" x="24" y="48" text-anchor="start">道路の区域（幅員6 m）</text>
+<text class="b" x="300" y="48" text-anchor="start">宅地</text>
+<line class="a" x1="24" y1="120" x2="276" y2="120"/>
+<line class="a" x1="276" y1="56" x2="276" y2="314"/>
+<text class="s" x="270" y="312" text-anchor="end">官民境界</text>
+<line class="a" x1="276" y1="110" x2="376" y2="110"/>
+<rect class="k" x="30" y="122" width="34" height="26" rx="5"/>
+<text class="s" x="70" y="134" text-anchor="start">① L型側溝</text>
+<text class="s" x="70" y="148" text-anchor="start">　集水ます</text>
+<polyline points="47,148 47,190 130,190" stroke="#b22234" stroke-width="7" stroke-dasharray="6 3" fill="none"/>
+<text class="s" x="84" y="208" text-anchor="middle">② 接続管</text>
+<circle class="j" cx="150" cy="190" r="20"/>
+<text class="b" x="150" y="194" text-anchor="middle">③</text>
+<text class="s" x="150" y="226" text-anchor="middle">雨水管 φ300</text>
+<circle class="j" cx="220" cy="258" r="16"/>
+<text class="b" x="220" y="262" text-anchor="middle">④</text>
+<text class="s" x="220" y="290" text-anchor="middle">汚水管 φ200</text>
+<rect class="r" x="236" y="252" width="54" height="12" rx="0"/>
+<rect class="r" x="290" y="234" width="28" height="48" rx="5"/>
+<text class="b" x="304" y="263" text-anchor="middle">⑤</text>
+<text class="s" x="282" y="298" text-anchor="start">公共汚水ます</text>
+<text class="s" x="282" y="312" text-anchor="start">と取付管</text>
+<rect class="g" x="318" y="246" width="30" height="10" rx="0"/>
+<rect class="g" x="348" y="236" width="26" height="30" rx="5"/>
+<text class="b" x="361" y="255" text-anchor="middle">⑥</text>
+<text class="s" x="361" y="222" text-anchor="middle">排水設備</text>
+<rect x="24" y="324" width="352" height="50" rx="5" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect class="w" x="34" y="331" width="150" height="36" rx="5"/>
+<text x="109" y="353" text-anchor="middle">⑦ 調整池と放流管</text>
+<text class="s" x="196" y="346" text-anchor="start">道路の外、開発区域の端に</text>
+<text class="s" x="196" y="362" text-anchor="start">ある施設（位置は模式）</text>
+<rect class="k" x="24" y="384" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="394" text-anchor="start">道路管理者</text>
+<rect class="j" x="24" y="401" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="411" text-anchor="start">下水道管理者</text>
+<rect class="w" x="24" y="418" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="428" text-anchor="start">事業者が管理（協議書に記載）</text>
+<rect class="g" x="24" y="435" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="445" text-anchor="start">土地所有者等（排水設備）</text>
+<rect class="r" x="24" y="452" width="12" height="12" rx="0"/>
+<text class="s" x="44" y="462" text-anchor="start">協議書に記載なし</text>
+
+</svg>

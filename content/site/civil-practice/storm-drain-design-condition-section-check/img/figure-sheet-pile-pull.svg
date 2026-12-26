@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="矢板を残す場合は壁際の摩擦が土の重さの一部を支え、抜く場合は地盤との縁が切れて管への荷重が大きくなる模式図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.c{text-anchor:middle}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.p{fill:#fff;stroke:#2e6da4;stroke-width:2}
+.a{stroke:#555;stroke-width:1.2;fill:none}
+.h{stroke:#222;stroke-width:2;fill:none}
+.d{stroke:#b22234;stroke-width:2;fill:none}
+.dash{stroke:#555;stroke-width:1;stroke-dasharray:4 3;fill:none}
+</style></defs>
+<text class="b" x="24" y="24" text-anchor="start">矢板を残す場合と抜く場合（考え方の模式）</text>
+<text class="b" x="24" y="58" text-anchor="start">残す（残置）</text>
+<rect class="w" x="120" y="72" width="160" height="150" rx="0"/>
+<circle class="p" cx="200" cy="188" r="34"/>
+<line class="h" x1="120" y1="68" x2="120" y2="228"/>
+<line class="h" x1="280" y1="68" x2="280" y2="228"/>
+<line class="a" x1="132" y1="124" x2="132.0" y2="103.0"/><polygon points="132,98 128.2,105.0 135.8,105.0" fill="#555"/>
+<line class="a" x1="268" y1="124" x2="268.0" y2="103.0"/><polygon points="268,98 264.2,105.0 271.8,105.0" fill="#555"/>
+<line class="a" x1="132" y1="154" x2="132.0" y2="133.0"/><polygon points="132,128 128.2,135.0 135.8,135.0" fill="#555"/>
+<line class="a" x1="268" y1="154" x2="268.0" y2="133.0"/><polygon points="268,128 264.2,135.0 271.8,135.0" fill="#555"/>
+<line class="a" x1="200" y1="80" x2="200.0" y2="141.0"/><polygon points="200,146 203.8,139.0 196.2,139.0" fill="#555"/>
+<text class="s" x="292" y="118" text-anchor="start">壁際の摩擦が</text>
+<text class="s" x="292" y="134" text-anchor="start">土の重さの</text>
+<text class="s" x="292" y="150" text-anchor="start">一部を支える</text>
+<text class="b" x="24" y="262" text-anchor="start">埋戻し後に抜く</text>
+<rect class="w" x="120" y="276" width="160" height="150" rx="0"/>
+<circle class="p" cx="200" cy="392" r="34"/>
+<line class="dash" x1="116" y1="272" x2="116" y2="432"/>
+<line class="dash" x1="284" y1="272" x2="284" y2="432"/>
+<line class="a" x1="116" y1="314" x2="116.0" y2="281.0"/><polygon points="116,276 112.2,283.0 119.8,283.0" fill="#555"/>
+<line class="a" x1="284" y1="314" x2="284.0" y2="281.0"/><polygon points="284,276 280.2,283.0 287.8,283.0" fill="#555"/>
+<line class="d" x1="176" y1="284" x2="176.0" y2="347.0"/><polygon points="176,352 179.8,345.0 172.2,345.0" fill="#b22234"/>
+<line class="d" x1="200" y1="284" x2="200.0" y2="347.0"/><polygon points="200,352 203.8,345.0 196.2,345.0" fill="#b22234"/>
+<line class="d" x1="224" y1="284" x2="224.0" y2="347.0"/><polygon points="224,352 227.8,345.0 220.2,345.0" fill="#b22234"/>
+<text class="s" x="292" y="322" text-anchor="start">地盤との</text>
+<text class="s" x="292" y="338" text-anchor="start">縁が切れ</text>
+<text class="s" x="292" y="354" text-anchor="start">管の荷重が</text>
+<text class="s" x="292" y="370" text-anchor="start">大きくなる</text>
+<text class="s" x="24" y="456" text-anchor="start">黄は埋戻し土、点線は抜いた矢板、灰の矢印は力の向き</text>
+<text class="s" x="24" y="474" text-anchor="start">赤の矢印は抜いたあとに管へ向かう荷重</text>
+<text class="s" x="24" y="492" text-anchor="start">計算式は管の種類と設計基準で確かめる</text>
+</svg>

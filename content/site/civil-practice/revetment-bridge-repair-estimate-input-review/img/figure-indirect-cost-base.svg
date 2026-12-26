@@ -1,0 +1,56 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="直接工事費から対象額を作り、共通仮設費と現場管理費へ進む流れと、途中で確かめる点を示す図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="200" y="24" text-anchor="middle">間接工事費は対象額に率を掛けて作る</text>
+<rect class="g" x="30" y="40" width="210" height="56" rx="6"/>
+<text class="b" x="135" y="63" text-anchor="middle">直接工事費</text>
+<text class="s" x="135" y="83" text-anchor="middle">材料費・労務費など</text>
+<rect class="w" x="258" y="40" width="120" height="56" rx="6"/>
+<text class="s" x="266" y="63" text-anchor="start">単位の換算と</text>
+<text class="s" x="266" y="83" text-anchor="start">個数の出所</text>
+<line class="a" x1="240" y1="68" x2="258" y2="68"/>
+<line class="a" x1="135" y1="96" x2="135" y2="110"/>
+<path d="M135 114 l-5 -8 h10 z" fill="#555"/>
+<rect class="k" x="30" y="114" width="210" height="56" rx="6"/>
+<text class="b" x="135" y="137" text-anchor="middle">対象額を作る</text>
+<text class="s" x="135" y="157" text-anchor="middle">含めない費目を抜く</text>
+<rect class="w" x="258" y="114" width="120" height="56" rx="6"/>
+<text class="s" x="266" y="137" text-anchor="start">材料の管理と</text>
+<text class="s" x="266" y="157" text-anchor="start">据付けの区分</text>
+<line class="a" x1="240" y1="142" x2="258" y2="142"/>
+<line class="a" x1="135" y1="170" x2="135" y2="184"/>
+<path d="M135 188 l-5 -8 h10 z" fill="#555"/>
+<rect class="j" x="30" y="188" width="210" height="56" rx="6"/>
+<text class="b" x="135" y="211" text-anchor="middle">共通仮設費</text>
+<text class="s" x="135" y="231" text-anchor="middle">対象額 × 率 ＋ 積上げ</text>
+<rect class="w" x="258" y="188" width="120" height="56" rx="6"/>
+<text class="s" x="266" y="211" text-anchor="start">工種区分は</text>
+<text class="s" x="266" y="231" text-anchor="start">工種の中身で</text>
+<line class="a" x1="240" y1="216" x2="258" y2="216"/>
+<line class="a" x1="135" y1="244" x2="135" y2="258"/>
+<path d="M135 262 l-5 -8 h10 z" fill="#555"/>
+<rect class="g" x="30" y="262" width="210" height="56" rx="6"/>
+<text class="b" x="135" y="285" text-anchor="middle">純工事費</text>
+<text class="s" x="135" y="305" text-anchor="middle">直接工事費＋共通仮設費</text>
+<line class="a" x1="135" y1="318" x2="135" y2="332"/>
+<path d="M135 336 l-5 -8 h10 z" fill="#555"/>
+<rect class="j" x="30" y="336" width="210" height="56" rx="6"/>
+<text class="b" x="135" y="359" text-anchor="middle">現場管理費</text>
+<text class="s" x="135" y="379" text-anchor="middle">対象の純工事費 × 率</text>
+<rect class="w" x="258" y="336" width="120" height="56" rx="6"/>
+<text class="s" x="266" y="359" text-anchor="start">費目ごとに</text>
+<text class="s" x="266" y="379" text-anchor="start">対象が違う</text>
+<line class="a" x1="240" y1="364" x2="258" y2="364"/>
+<text class="s" x="200" y="424" text-anchor="middle">率は対象額の大きさで求め直す</text>
+<text class="s" x="200" y="458" text-anchor="middle">青は対象額、緑は率を掛ける段、</text>
+<text class="s" x="200" y="476" text-anchor="middle">黄は確かめる点、灰はその他の金額</text>
+</svg>

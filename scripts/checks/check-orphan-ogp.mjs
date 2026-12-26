@@ -38,6 +38,7 @@ import path from 'node:path';
 import { REPO_ROOT as root, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { loadManifest } from '../lib/asset-storage.mjs';
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
+import { listFiles } from '../lib/fs-walk.mjs';
 
 const POSTS_DIR = SITE_CONTENT_ROOT;
 const categories = JSON.parse(
@@ -49,15 +50,12 @@ const doFix = process.argv.includes('--fix');
 const OGP_NAMES = new Set(['ogp.png', 'ogp.webp']);
 
 // 全 mdx を列挙（published 状態は不問）。check-ogp-coverage.mjs と同一の走査。
-function findMdx(dir, parts = []) {
-  const out = [];
-  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (e.name === 'img' || e.name === '.DS_Store') continue;
-    const full = path.join(dir, e.name);
-    if (e.isDirectory()) out.push(...findMdx(full, [...parts, e.name]));
-    else if (e.name.endsWith('.mdx')) out.push({ full, parts, file: e.name });
-  }
-  return out;
+function findMdx(dir) {
+  return listFiles(dir, { ext: '.mdx', match: (_path, name) => name !== 'img' && name !== '.DS_Store', skipDir: (_path, name) => name === 'img' || name === '.DS_Store' }).map((full) => {
+    const parts = path.relative(dir, full).split(path.sep);
+    const file = parts.pop();
+    return { full, parts, file };
+  });
 }
 
 // 全 ogp.png / ogp.webp を列挙（img 配下は除外）。

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="下流端0mから8mまで5点の設計底高と実測底高を並べた縦断図。4mから6mの区間で底高が2mm逆転している。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:13px;fill:#222}
+.s{fill:#555}
+.b{font-weight:bold}
+.design{stroke:#2e6da4;stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+.meas{stroke:#3a7d44;stroke-width:2.5;fill:none}
+.bad{stroke:#b22234;stroke-width:4;fill:none}
+.grid{stroke:#d7d7d7;stroke-width:1}
+</style></defs>
+<text class="b" x="16" y="24">継目ごとの底高を流れの向きに並べる</text>
+<text class="s" x="16" y="44">自作の例　高さは大きく誇張　左が下流</text>
+<line class="grid" x1="48" y1="60" x2="48" y2="300"/>
+<line class="grid" x1="128" y1="60" x2="128" y2="300"/>
+<line class="grid" x1="208" y1="60" x2="208" y2="300"/>
+<line class="grid" x1="288" y1="60" x2="288" y2="300"/>
+<line class="grid" x1="368" y1="60" x2="368" y2="300"/>
+<line class="design" x1="48" y1="290" x2="368" y2="98"/>
+<polyline class="meas" points="48,274 128,258 208,170"/>
+<polyline class="meas" points="288,186 368,82"/>
+<line class="bad" x1="208" y1="170" x2="288" y2="186"/>
+<circle cx="48" cy="274" r="5" fill="#3a7d44"/>
+<circle cx="128" cy="258" r="5" fill="#3a7d44"/>
+<circle cx="208" cy="170" r="5" fill="#b22234"/>
+<circle cx="288" cy="186" r="5" fill="#b22234"/>
+<circle cx="368" cy="82" r="5" fill="#3a7d44"/>
+<text class="b" x="248" y="220" text-anchor="middle" style="fill:#b22234">逆転 2 mm</text>
+<text x="48" y="322" text-anchor="middle">0m</text>
+<text x="128" y="322" text-anchor="middle">2m</text>
+<text x="208" y="322" text-anchor="middle">4m</text>
+<text x="288" y="322" text-anchor="middle">6m</text>
+<text x="368" y="322" text-anchor="middle">8m</text>
+<text class="s" x="16" y="348">実測の底高（m）</text>
+<text x="48" y="368" text-anchor="middle">10.002</text>
+<text x="128" y="368" text-anchor="middle">10.004</text>
+<text x="208" y="368" text-anchor="middle">10.015</text>
+<text x="288" y="368" text-anchor="middle">10.013</text>
+<text x="368" y="368" text-anchor="middle">10.026</text>
+<text class="s" x="16" y="392">設計の底高（m、勾配0.3%）</text>
+<text x="48" y="412" text-anchor="middle">10.000</text>
+<text x="128" y="412" text-anchor="middle">10.006</text>
+<text x="208" y="412" text-anchor="middle">10.012</text>
+<text x="288" y="412" text-anchor="middle">10.018</text>
+<text x="368" y="412" text-anchor="middle">10.024</text>
+<line class="design" x1="16" y1="440" x2="48" y2="440"/>
+<text class="s" x="56" y="445">設計の線</text>
+<line class="meas" x1="150" y1="440" x2="182" y2="440"/>
+<text class="s" x="190" y="445">実測の線</text>
+<line class="bad" x1="16" y1="470" x2="48" y2="470"/>
+<text class="s" x="56" y="475">逆転の区間（上流が低い）</text>
+</svg>

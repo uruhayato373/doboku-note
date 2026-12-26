@@ -1,0 +1,62 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="水源から仕切弁V1からV6を経て地区N・S・Eと沿道へ配水する架空の管網図。V2とV3の間が切替区間">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+</style></defs>
+<text class="b" x="16" y="20" text-anchor="start">仕切弁と給水区域の図（架空の管網）</text>
+<rect class="k" x="14" y="262" width="44" height="36" rx="5"/>
+<text class="b" x="36" y="284" text-anchor="middle">水源</text>
+<line x1="58" y1="280" x2="370" y2="280" stroke="#2e6da4" stroke-width="4"/>
+<line x1="100" y1="280" x2="100" y2="150" stroke="#2e6da4" stroke-width="3"/>
+<line x1="100" y1="150" x2="262" y2="150" stroke="#2e6da4" stroke-width="3"/>
+<line x1="262" y1="150" x2="262" y2="280" stroke="#2e6da4" stroke-width="3"/>
+<circle cx="100" cy="280" r="5" fill="#2e6da4"/>
+<circle cx="262" cy="280" r="5" fill="#2e6da4"/>
+<polygon fill="#fff3cd" stroke="#d4a017" stroke-width="2" points="67,273 85,287 85,273 67,287"/>
+<text class="b" x="76" y="304" text-anchor="middle">V1</text>
+<polygon fill="#fff3cd" stroke="#d4a017" stroke-width="2" points="121,273 139,287 139,273 121,287"/>
+<text class="b" x="130" y="304" text-anchor="middle">V2</text>
+<polygon fill="#fff3cd" stroke="#d4a017" stroke-width="2" points="223,273 241,287 241,273 223,287"/>
+<text class="b" x="232" y="304" text-anchor="middle">V3</text>
+<polygon fill="#fff3cd" stroke="#d4a017" stroke-width="2" points="291,273 309,287 309,273 291,287"/>
+<text class="b" x="300" y="304" text-anchor="middle">V4</text>
+<polygon fill="#fff3cd" stroke="#d4a017" stroke-width="2" points="93,211 107,229 93,229 107,211"/>
+<text class="b" x="82" y="224" text-anchor="middle">V5</text>
+<polygon fill="#fff3cd" stroke="#d4a017" stroke-width="2" points="255,211 269,229 255,229 269,211"/>
+<text class="b" x="282" y="224" text-anchor="middle">V6</text>
+<rect class="j" x="130" y="64" width="108" height="50" rx="5"/>
+<text class="b" x="184" y="86" text-anchor="middle">地区N</text>
+<text class="s" x="184" y="104" text-anchor="middle">12戸</text>
+<line x1="184" y1="114" x2="184" y2="150" stroke="#2e6da4" stroke-width="2"/>
+<line x1="180" y1="280" x2="180" y2="362" stroke="#2e6da4" stroke-width="3"/>
+<circle cx="180" cy="280" r="5" fill="#2e6da4"/>
+<rect class="j" x="130" y="362" width="100" height="48" rx="5"/>
+<text class="b" x="180" y="383" text-anchor="middle">地区S</text>
+<text class="s" x="180" y="401" text-anchor="middle">8戸（行き止まり）</text>
+<rect class="j" x="108" y="314" width="62" height="34" rx="5"/>
+<text class="s" x="139" y="335" text-anchor="middle">沿道 6戸</text>
+<line x1="155" y1="280" x2="155" y2="314" stroke="#666" stroke-width="1" stroke-dasharray="3 2"/>
+<rect class="j" x="268" y="310" width="70" height="34" rx="5"/>
+<text class="s" x="303" y="331" text-anchor="middle">沿道 5戸</text>
+<line x1="281" y1="280" x2="281" y2="310" stroke="#666" stroke-width="1" stroke-dasharray="3 2"/>
+<rect class="j" x="320" y="226" width="66" height="44" rx="5"/>
+<text class="b" x="353" y="244" text-anchor="middle">地区E</text>
+<text class="s" x="353" y="262" text-anchor="middle">20戸</text>
+<circle cx="355" cy="280" r="5" fill="#2e6da4"/>
+<rect x="243" y="312" width="12" height="16" fill="#b22234"/>
+<line x1="249" y1="280" x2="249" y2="312" stroke="#b22234" stroke-width="2"/>
+<text class="s" x="249" y="344" text-anchor="middle">消火栓</text>
+<line x1="130" y1="246" x2="232" y2="246" stroke="#3a7d44" stroke-width="3" stroke-dasharray="6 4"/>
+<text class="b" x="181" y="240" text-anchor="middle">改良区間</text>
+<rect class="g" x="16" y="428" width="368" height="58" rx="5"/>
+<text class="s" x="28" y="448" text-anchor="start">青：配水管　黄：仕切弁　赤：消火栓</text>
+<text class="s" x="28" y="465" text-anchor="start">緑の点線：切り替える区間　緑の箱：給水先</text>
+<text class="s" x="28" y="482" text-anchor="start">戸数は演習用の架空の値</text>
+
+</svg>

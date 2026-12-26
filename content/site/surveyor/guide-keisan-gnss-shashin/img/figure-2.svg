@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="TINの三角形P1P2P3の内側にある点Qは内挿、外側にある点Rは外挿。係数sとtで内外を判定する例" style="max-width:400px;width:100%" font-family="Inter, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif" font-size="13" fill="#1a3a5c">
+<text x="200" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">三角形の内側か外側かを先に確かめる</text>
+<polygon points="50,330 290,270 110,90" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/>
+<line x1="50" y1="330" x2="368.0" y2="330" stroke="#8a8a8a" stroke-width="1"/><line x1="50" y1="330" x2="50" y2="60" stroke="#8a8a8a" stroke-width="1"/>
+<text x="368.0" y="348" text-anchor="end" fill="#555">u ＝ x − 102</text><text x="58" y="70" fill="#555">v ＝ y − 205</text>
+<circle cx="50" cy="330" r="5" fill="#1a3a5c"/><text x="42" y="350" fill="#1a3a5c">P1 (0, 0)</text>
+<circle cx="290" cy="270" r="5" fill="#1a3a5c"/><text x="286" y="292" fill="#1a3a5c">P2 (8, 2)</text>
+<circle cx="110" cy="90" r="5" fill="#1a3a5c"/><text x="120" y="88" fill="#1a3a5c">P3 (2, 8)</text>
+<circle cx="140" cy="240" r="5" fill="#3a7d44"/><text x="150" y="245" fill="#3a7d44">Q (3, 3)</text>
+<circle cx="350" cy="120" r="5" fill="#b22234"/><text x="332" y="108" fill="#b22234">R (10, 7)</text>
+<rect x="14" y="372" width="372" height="52" rx="8" fill="#d0e8d0" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="28" y="394" font-weight="bold">Q：s ＝ 0.3、t ＝ 0.3、和 0.6</text><text x="28" y="414">どちらも 0 以上で和が 1 以下なので内側（内挿）</text>
+<rect x="14" y="434" width="372" height="52" rx="8" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
+<text x="28" y="456" font-weight="bold">R：s ＝ 1.1、t ＝ 0.6、和 1.7</text><text x="28" y="476">和が 1 を超えるので外側（外挿になる）</text>
+</svg>

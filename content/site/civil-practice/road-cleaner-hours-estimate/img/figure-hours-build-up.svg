@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="区間の延長、作業の区切り、1日の時間、清掃日数、人日の順に組み立てる流れ。自作の例">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.a{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="s" x="24" y="24" text-anchor="start">自作の例　時間の組み立て</text>
+<rect class="k" x="24" y="40" width="352" height="62" rx="6"/>
+<text class="b" x="38" y="62" text-anchor="start">1　区間の延長</text>
+<text class="s" x="38" y="82" text-anchor="start">出入口の前と、泥を運びやすい方向</text>
+<path class="a" d="M200 102V121M195 116L200 122L205 116"/>
+<rect class="k" x="24" y="126" width="352" height="62" rx="6"/>
+<text class="b" x="38" y="148" text-anchor="start">2　作業の区切り</text>
+<text class="s" x="38" y="168" text-anchor="start">いつ掃くか（午前・午後の終了時など）</text>
+<path class="a" d="M200 188V207M195 202L200 208L205 202"/>
+<rect class="k" x="24" y="212" width="352" height="62" rx="6"/>
+<text class="b" x="38" y="234" text-anchor="start">3　1日の必要時間</text>
+<text class="s" x="38" y="254" text-anchor="start">区間を掃く時間×1日の回数</text>
+<path class="a" d="M200 274V293M195 288L200 294L205 288"/>
+<rect class="k" x="24" y="298" width="352" height="62" rx="6"/>
+<text class="b" x="38" y="320" text-anchor="start">4　清掃日数</text>
+<text class="s" x="38" y="340" text-anchor="start">車両が一般道へ出る日を数える</text>
+<path class="a" d="M200 360V379M195 374L200 380L205 374"/>
+<rect class="k" x="24" y="384" width="352" height="62" rx="6"/>
+<text class="b" x="38" y="406" text-anchor="start">5　人日</text>
+<text class="s" x="38" y="426" text-anchor="start">1日の時間×清掃日数÷8時間</text>
+</svg>

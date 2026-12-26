@@ -1,0 +1,43 @@
+<!-- authored 2026-12-24 doboku-note 自作 -->
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="大型車の台数と曲げ強度指定の入手可否で分かれる流れ図">
+<defs><style>text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;font-size:12px;fill:#555}
+.n{font-size:13px;font-weight:bold;fill:#1a3a5c}.s{font-size:11px}.m{text-anchor:middle}
+.br{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}.po{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.wa{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}.su{fill:#f5f5f5;stroke:#8a8a8a;stroke-width:1.5}
+.wall{fill:#d7d7d7;stroke:#555;stroke-width:1.5}.l{fill:none;stroke:#555;stroke-width:1.5}</style>
+<marker id="h" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#b22234"/></marker>
+<marker id="g" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0,0 9,4 0,8" fill="#555"/></marker></defs>
+<rect x="40" y="14" width="320" height="62" rx="6" class="br"/>
+<text x="200" y="34" class="n m">盛漁期の大型車の日平均</text>
+<text x="200" y="52" class="s m">（荷役機械の荷重を考える時は別の照査も）</text>
+<path d="M95 76 V234" class="l" marker-end="url(#g)"/>
+<path d="M290 76 V122" class="l" marker-end="url(#g)"/>
+<text x="103" y="104" class="s">概ね100台未満</text>
+<text x="282" y="104" class="s" text-anchor="end">概ね100台以上</text>
+<rect x="220" y="124" width="168" height="50" rx="6" class="wa"/>
+<text x="304" y="144" class="n m">曲げ強度指定の</text>
+<text x="304" y="162" class="n m">生コンが手に入るか</text>
+<path d="M250 174 V232" class="l" marker-end="url(#g)"/>
+<path d="M340 174 V352" class="l" marker-end="url(#g)"/>
+<text x="258" y="208" class="s">入手できない</text>
+<text x="348" y="208" class="s">できる</text>
+<text x="258" y="224" class="s">離島・小規模</text>
+<rect x="12" y="236" width="166" height="128" rx="6" class="po"/>
+<text x="95" y="256" class="n m">圧縮 18N/mm²</text>
+<text x="95" y="274" class="m m">版厚 20cm・鉄網</text>
+<text x="95" y="292" class=" m">目地 概ね5mごと</text>
+<text x="95" y="310" class="s m">（縦横とも）</text>
+<text x="95" y="328" class=" m">路盤 最小15cm</text>
+<text x="95" y="346" class="s m">（通常1層）</text>
+<rect x="190" y="236" width="126" height="92" rx="6" class="po"/>
+<text x="253" y="256" class="n m">圧縮 24N/mm²</text>
+<text x="253" y="274" class="s m">版の他の点と</text>
+<text x="253" y="292" class="s m">目地・路盤は</text>
+<text x="253" y="310" class="s m">100台未満の方法</text>
+<rect x="190" y="356" width="198" height="100" rx="6" class="po"/>
+<text x="289" y="376" class="n m">曲げ 4.5N/mm²</text>
+<text x="289" y="394" class=" m">版厚 20cmとできる</text>
+<text x="289" y="412" class=" m">鉄網を設ける</text>
+<text x="289" y="430" class=" m">目地は必要に応じて</text>
+<text x="200" y="484" class="s m">強度は材齢28日の標準値</text>
+</svg>

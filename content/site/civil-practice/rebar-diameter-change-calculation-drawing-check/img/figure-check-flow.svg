@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" style="max-width:400px;width:100%" role="img" aria-label="版の確認、位置の対応、径と間隔の比較、配筋量の計算、鉄筋表の確認の順で進め、差は設計者へ返す流れ図">
+<defs><style>
+text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;font-size:12px;fill:#222}
+.s{font-size:11px;fill:#555}
+.b{font-weight:bold}
+.k{fill:#e8f0fe;stroke:#2e6da4;stroke-width:1.5}
+.j{fill:#d0e8d0;stroke:#3a7d44;stroke-width:1.5}
+.w{fill:#fff3cd;stroke:#d4a017;stroke-width:1.5}
+.r{fill:#f8d7da;stroke:#b22234;stroke-width:1.5}
+.g{fill:#f5f5f5;stroke:#d7d7d7;stroke-width:1.5}
+.l{stroke:#555;stroke-width:1.5;fill:none}
+</style></defs>
+<text class="b" x="24" y="20" text-anchor="start">照合の順番</text>
+<rect class="k" x="24" y="34" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="52" text-anchor="start">1 版をそろえる</text>
+<text class="s" x="36" y="68" text-anchor="start">計算書・配筋図・鉄筋表の版と改訂理由</text>
+<line class="l" x1="200" y1="76" x2="200" y2="87"/><polygon points="195,85 205,85 200,92" fill="#555"/>
+<rect class="k" x="24" y="92" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="110" text-anchor="start">2 位置を対応させる</text>
+<text class="s" x="36" y="126" text-anchor="start">部材と面を特定し、計算の頁と図番号を結ぶ</text>
+<line class="l" x1="200" y1="134" x2="200" y2="145"/><polygon points="195,143 205,143 200,150" fill="#555"/>
+<rect class="k" x="24" y="150" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="168" text-anchor="start">3 径と間隔を比べる</text>
+<text class="s" x="36" y="184" text-anchor="start">計算の決定値と図の表示</text>
+<line class="l" x1="200" y1="192" x2="200" y2="203"/><polygon points="195,201 205,201 200,208" fill="#555"/>
+<rect class="k" x="24" y="208" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="226" text-anchor="start">4 配筋量を出す</text>
+<text class="s" x="36" y="242" text-anchor="start">公称断面積×(1000÷間隔)</text>
+<line class="l" x1="200" y1="250" x2="200" y2="261"/><polygon points="195,259 205,259 200,266" fill="#555"/>
+<rect class="k" x="24" y="266" width="352" height="42" rx="5"/>
+<text class="b" x="36" y="284" text-anchor="start">5 鉄筋表と数量を見る</text>
+<text class="s" x="36" y="300" text-anchor="start">図と同じ径・本数になっているか</text>
+<path class="l" d="M200 308 V322 M107 331 V322 H293 V331"/><polygon points="102,329 112,329 107,336" fill="#555"/><polygon points="288,329 298,329 293,336" fill="#555"/>
+<rect class="j" x="24" y="336" width="166" height="66" rx="5"/>
+<text class="b" x="36" y="356" text-anchor="start">3つがそろう</text>
+<text class="s" x="36" y="374" text-anchor="start">一致を記録する</text>
+<text class="s" x="36" y="390" text-anchor="start">内容の正しさは別</text>
+<rect class="r" x="210" y="336" width="166" height="66" rx="5"/>
+<text class="b" x="222" y="356" text-anchor="start">差がある・欠けている</text>
+<text class="s" x="222" y="374" text-anchor="start">位置と頁を書いて</text>
+<text class="s" x="222" y="390" text-anchor="start">設計者に確かめる</text>
+<rect class="k" x="24" y="418" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="428" text-anchor="start">照合の作業</text>
+<rect class="j" x="24" y="438" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="448" text-anchor="start">そろった位置</text>
+<rect class="r" x="24" y="458" width="12" height="12" rx="5"/>
+<text class="s" x="44" y="468" text-anchor="start">返して確認する位置</text>
+</svg>
