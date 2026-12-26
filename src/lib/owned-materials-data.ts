@@ -108,3 +108,19 @@ export function ownedData(scope: OwnedScope): OwnedData {
   const noteUnits = new Set(products.flatMap((p) => (p.channel === 'note' && p.qualification === scope ? unitsOf(rows, p.id) ?? [] : [])));
   return { materials, goals, others: otherMaterials(scope, noteUnits, code) };
 }
+
+/** 同じ科目で販売中の Kindle が 2 冊以上ある組と、重なる原稿の数。台帳と収録の一覧で分かる分だけ */
+export function kindleRanges(qualification: string) {
+  const live = products.filter((p) => p.channel === 'kindle' && p.qualification === qualification && p.catalog.status === 'live');
+  const books = live.map((p) => {
+    const sources = kindleSources(p.catalog.id!);
+    const years = [...new Set(sources.flatMap((s) => s.match(/\/R(\d{2})\//u)?.[1] ?? []))].map(Number).sort((a, b) => a - b);
+    return { subject: /^kindle-(c-\d+)/u.exec(p.id)?.[1], title: p.catalog.title ?? p.id, sources, years };
+  });
+  return [...new Set(books.flatMap((b) => b.subject ?? []))].flatMap((subject) => {
+    const set = books.filter((b) => b.subject === subject);
+    if (set.length < 2) return [];
+    const shared = set[0]!.sources.filter((s) => set.slice(1).some((b) => b.sources.includes(s))).length;
+    return [{ subject, shared, books: set.map(({ title, years, sources }) => ({ title, years, count: sources.length })) }];
+  });
+}
