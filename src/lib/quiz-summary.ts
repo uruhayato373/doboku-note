@@ -18,3 +18,34 @@ export const quizYearRange = (exam: QuizExam): string => {
   const { firstYearLabel, lastYearLabel } = summary.exams[exam];
   return `${firstYearLabel.replace(/年度$/, '')}〜${lastYearLabel}`;
 };
+
+/** 採点する問題の数（公式正答の無い問題を除く） */
+export const quizScoredCount = (exam: QuizExam): string => summary.exams[exam].scored.toLocaleString('ja-JP');
+
+export const quizUnscoredCount = (exam: QuizExam): number => summary.exams[exam].questions - summary.exams[exam].scored;
+
+export const quizLastYear = (exam: QuizExam): { year: string; yearLabel: string } => ({
+  year: summary.exams[exam].lastYear,
+  yearLabel: summary.exams[exam].lastYearLabel,
+});
+
+/** 読み込み前に出す年度の一覧。excludeSubjects は選んでいない部門の専門科目 */
+export const quizYearList = (exam: QuizExam, excludeSubjects: readonly string[] = []) =>
+  summary.exams[exam].yearList.map(({ year, yearLabel, count, ...rest }) => {
+    const bySubject: Record<string, number> = 'bySubject' in rest ? (rest.bySubject as Record<string, number>) : {};
+    const excluded = excludeSubjects.reduce((sum, subject) => sum + (bySubject[subject] ?? 0), 0);
+    return { year, yearLabel, parts: [] as string[], count: count - excluded };
+  });
+
+export const quizSubjectList = (exam: QuizExam) => {
+  const entry = summary.exams[exam];
+  return 'subjects' in entry ? entry.subjects : [];
+};
+
+/** 解説の範囲の説明。正答の理由だけに絞った問題（src/config/answer-gate.json）がある試験は、その範囲を添える */
+export const quizExplanationScope = (exam: QuizExam): string => {
+  const { gated } = summary.exams[exam];
+  if (!gated) return '全選択肢解説つき';
+  const years = `${gated.firstYearLabel.replace(/年度$/, '')}〜${gated.lastYearLabel}`;
+  return `全選択肢解説つき（${years}の${gated.subjectLabels.join('・')}は正答の理由のみ）`;
+};

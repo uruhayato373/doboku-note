@@ -9,6 +9,7 @@ import type { PeChapter } from '@/config/pe-chapters';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { getCategoryHubPath } from '@/lib/categories';
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
+import { CEM_KEYWORD_SET } from '@/config/cem-keyword-set.mjs';
 
 const PE_CHAPTERS: PeChapter[] = peChaptersData.chapters;
 
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   // title テンプレート "%s | doboku-note" が自動付与するため "| doboku-note" を重ねない
   // （旧: "… キーワード索引 | doboku-note" + テンプレ = 二重サイト名だった）。
   title: '総合技術監理 キーワード索引',
-  description: '技術士・総合技術監理部門のキーワード集 2026（5 管理 × 26 セクション）の全キーワード索引。経済性管理・人的資源管理・情報管理・安全管理・社会環境管理の体系で整理。',
+  description: `技術士・総合技術監理部門のキーワード集 ${CEM_KEYWORD_SET.year}（5 管理 × 26 セクション）の全キーワード索引。経済性管理・人的資源管理・情報管理・安全管理・社会環境管理の体系で整理。`,
   alternates: {
     canonical: `${SITE_ORIGIN}/sitemap-keywords`,
   },
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     url: `${SITE_ORIGIN}/sitemap-keywords`,
     title: '総合技術監理 キーワード索引',
-    description: '技術士・総合技術監理部門のキーワード集 2026 の全キーワード索引。',
+    description: `技術士・総合技術監理部門のキーワード集 ${CEM_KEYWORD_SET.year} の全キーワード索引。`,
   },
   robots: {
     index: true,
@@ -136,7 +137,7 @@ export default async function SitemapKeywordsPage() {
         title="総合技術監理 キーワード索引"
         lead={
           <>
-            <a href="https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1411203_00007.htm" target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">文部科学省「総合技術監理 キーワード集 2026」</a>に基づき、5 管理（経済性 / 人的資源 / 情報 / 安全 / 社会環境）× 26 セクションの体系で整理した全キーワードの索引です。
+            <a href={CEM_KEYWORD_SET.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">文部科学省「総合技術監理 キーワード集 {CEM_KEYWORD_SET.year}」</a>に基づき、5 管理（経済性 / 人的資源 / 情報 / 安全 / 社会環境）× 26 セクションの体系で整理した全キーワードの索引です。
           </>
         }
         meta={<span className="tabular-nums">{keywordDocs.length.toLocaleString()} keywords</span>}

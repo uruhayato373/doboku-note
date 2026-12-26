@@ -154,7 +154,7 @@ function noteLifecycle(): ChannelLifecycle {
     const mags = magazines();
     if (mags.length === 0) return failed('note', 'note マガジン', href, source, 'マガジンを 1 件も読めていない');
     const counts = emptyCounts();
-    for (const m of mags) tally(counts, noteToStage({ published: m.published, hasLiveUrl: Boolean(m.noteUrl) }));
+    for (const m of mags) tally(counts, noteToStage({ published: m.published, hasLiveUrl: Boolean(m.noteUrl), retiredAt: m.retiredAt }));
     return done('note', 'note マガジン', href, source, counts);
   } catch (e) {
     return failed('note', 'note マガジン', href, source, (e as Error).message);

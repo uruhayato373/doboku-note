@@ -109,7 +109,7 @@ export function loadNoteItems(): LineupItem[] {
   const mags = magazines();
   const covers = noteCoverIndex(mags);
   return mags.map((m) => {
-    const stage = noteToStage({ published: m.published, hasLiveUrl: Boolean(m.noteUrl) });
+    const stage = noteToStage({ published: m.published, hasLiveUrl: Boolean(m.noteUrl), retiredAt: m.retiredAt });
     return {
       channel: 'note',
       id: m.id,

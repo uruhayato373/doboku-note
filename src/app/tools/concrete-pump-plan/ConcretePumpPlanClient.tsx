@@ -3,6 +3,13 @@
 import { eyebrowClass } from '@/components/ui/Eyebrow/Eyebrow';
 import { useState } from "react";
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolResultValue, ToolSources } from '@/components/tools/ToolParts';
+import {
+  BEND90_LENGTH_125A,
+  HORIZONTAL_LIMIT_M,
+  HOSE_LENGTH,
+  VERTICAL_COEF_125A,
+  horizontalEquivalent,
+} from '@/lib/concrete-pump-plan.mjs';
 
 /**
  * ポンプ車・アジテータ車 配車計算ツール（クライアント）。
@@ -14,12 +21,6 @@ import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolResultValue, ToolSou
  * 係数は125A（粗骨材最大寸法40mm）のみを検証済みとして採用し、他径は埋め込まない。
  * 出典は下部「根拠」に明記。
  */
-
-// 125A・水平換算係数（土木学会 コンクリートのポンプ施工指針）
-const VERTICAL_COEF_125A = 4; // m 換算 / m（垂直管）
-const BEND90_LENGTH_125A = 6; // m 換算 / か所（90°ベント管）
-const HOSE_LENGTH = 20; // m 換算 / 本（フレキシブルホース、長さ5〜8m）
-const HORIZONTAL_LIMIT_M = 100; // 水平圧送可能距離の目安
 
 // 現場実質の打込み速度（スランプ18cm程度・ポンプ工法の目安）
 const REAL_SPEED_MIN = 20;
@@ -60,15 +61,23 @@ export default function ConcretePumpPlanClient({ related }: { related?: React.Re
   const truckCount =
     targetRate && capacity && tripHour ? Math.ceil((targetRate * tripHour) / capacity) : null;
 
-  const hd = toNum(horizDist) ?? 0;
-  const vr = toNum(vertRise) ?? 0;
-  const bc = toNum(bendCount) ?? 0;
-  const hc = toNum(hoseCount) ?? 0;
-  const vertEq = vr * VERTICAL_COEF_125A;
-  const bendEq = bc * BEND90_LENGTH_125A;
-  const hoseEq = hc * HOSE_LENGTH;
-  const totalEq = hd + vertEq + bendEq + hoseEq;
-  const withinLimit = totalEq <= HORIZONTAL_LIMIT_M;
+  const { parts, total: totalEq, withinLimit } = horizontalEquivalent({
+    horizDist,
+    vertRise,
+    bendCount,
+    hoseCount,
+  });
+  const meters = (v: number | null) => (v === null ? "—" : `${v.toFixed(1)} m`);
+  let verdictText = "未判定（4つの欄に0以上の数値を入力してください。無い場合は0）";
+  let verdictTone = "text-(--ink-muted)";
+  let borderTone = "border-(--rule)";
+  if (totalEq !== null) {
+    verdictTone = withinLimit ? "text-(--color-positive)" : "text-(--color-danger)";
+    borderTone = withinLimit ? "border-(--color-positive)" : "border-(--color-danger)";
+    verdictText = withinLimit
+      ? `100mの目安以内です（残り ${(HORIZONTAL_LIMIT_M - totalEq).toFixed(1)} m）`
+      : `100mの目安を ${(totalEq - HORIZONTAL_LIMIT_M).toFixed(1)} m 超えています。ルートを見直すか機種を変更してください`;
+  }
 
   return (
     <ToolLayout>
@@ -260,44 +269,34 @@ export default function ConcretePumpPlanClient({ related }: { related?: React.Re
             <tbody>
               <tr className="border-b border-(--rule-soft)">
                 <td className="py-2 pr-3 text-(--ink-body)">水平距離</td>
-                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{hd.toFixed(1)} m</td>
+                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{meters(parts.horizontal)}</td>
               </tr>
               <tr className="border-b border-(--rule-soft)">
                 <td className="py-2 pr-3 text-(--ink-body)">垂直管換算（×{VERTICAL_COEF_125A}）</td>
-                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{vertEq.toFixed(1)} m</td>
+                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{meters(parts.vertical)}</td>
               </tr>
               <tr className="border-b border-(--rule-soft)">
                 <td className="py-2 pr-3 text-(--ink-body)">ベント管換算（×{BEND90_LENGTH_125A}）</td>
-                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{bendEq.toFixed(1)} m</td>
+                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{meters(parts.bend)}</td>
               </tr>
               <tr>
                 <td className="py-2 pr-3 text-(--ink-body)">ホース換算（×{HOSE_LENGTH}）</td>
-                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{hoseEq.toFixed(1)} m</td>
+                <td className="py-2 pl-3 text-right tabular-nums text-(--ink)">{meters(parts.hose)}</td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <div
-          className={`mt-4 rounded-card-content border-l-4 p-4 flex items-baseline justify-between ${
-            withinLimit ? "border-(--color-positive)" : "border-(--color-danger)"
-          }`}
+          className={`mt-4 rounded-card-content border-l-4 p-4 flex items-baseline justify-between ${borderTone}`}
           style={{ background: "var(--bg)" }}
         >
           <span className="text-sm text-(--ink-body)">水平換算距離の合計</span>
           <span className="font-serif font-black text-px-24 text-(--ink) tabular-nums">
-            {totalEq.toFixed(1)} m
+            {meters(totalEq)}
           </span>
         </div>
-        <p
-          className={`mt-2 text-sm font-bold ${
-            withinLimit ? "text-(--color-positive)" : "text-(--color-danger)"
-          }`}
-        >
-          {withinLimit
-            ? `100mの目安以内です（残り ${(HORIZONTAL_LIMIT_M - totalEq).toFixed(1)} m）`
-            : `100mの目安を ${(totalEq - HORIZONTAL_LIMIT_M).toFixed(1)} m 超えています。ルートを見直すか機種を変更してください`}
-        </p>
+        <p className={`mt-2 text-sm font-bold ${verdictTone}`}>{verdictText}</p>
       </ToolPanel>
 
       {/* 根拠 */}

@@ -11,6 +11,19 @@
  */
 import { readNoteAsAuthor } from './note-tag-editor.mjs';
 
+/**
+ * 著者として読んだ API の data を、下書きの判定に渡す形にする。has_draft が応答に無ければ null のまま
+ * （false に丸めると「下書きなし」として先へ進む・DN-1552）。
+ */
+export function authorBodyState(d) {
+  return {
+    body: d.body || '',
+    status: d.status ?? null,
+    hasDraft: typeof d.has_draft === 'boolean' ? d.has_draft : null,
+    separator: d.separator || null,
+  };
+}
+
 /** @param {{ status?: string|null, hasDraft?: boolean|null } | null} note readNoteAsAuthor の戻り値 */
 export function strayDraftVerdict(note) {
   if (!note) return { ok: false, reason: '記事の状態を読めない（ログイン切れ・note の制限）。下書きの有無が分からないので開かない' };

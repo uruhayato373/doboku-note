@@ -51,6 +51,11 @@ export function getAllCategories(): CategoryDef[] {
   return [...categories].sort((a, b) => a.order - b.order);
 }
 
+/** ナビと検索に出すカテゴリ（非表示を除く・並び順）。ヘッダー・フッター・検索が同じ一覧を使う */
+export function getVisibleCategories(): CategoryDef[] {
+  return getAllCategories().filter((c) => c.visible !== false);
+}
+
 /** /exam/{slug} に出す資格カテゴリ（area が exam・並び順）。/exam の静的パスとページの可否が使う */
 export function getExamCategories(): CategoryDef[] {
   return getAllCategories().filter((c) => c.area === 'exam');

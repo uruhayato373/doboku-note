@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
-import { readLongformPopImages, popSceneHash } from '../scripts/lib/longform-pop-images.mjs';
+import { readLongformPopImages, popSceneHash, isScreenDemoBoard, screenCaptureHash } from '../scripts/lib/longform-pop-images.mjs';
 
 const sha = b => createHash('sha256').update(b).digest('hex');
 async function fixture(t) {
@@ -118,4 +118,34 @@ test('一問一答のパックだけは表紙だけの画像指定を通し、�
   assert.equal(readLongformPopImages(f.root, f.dir, f.board).size, 0);
   delete f.board.imageDesign.coverRevision;
   assert.throws(() => readLongformPopImages(f.root, f.dir, f.board), /表紙だけ/);
+});
+
+test('実画面の実演だけは表紙だけの画像指定を通し、撮影記録が欠ければ止める', async t => {
+  const f = await fixture(t);
+  const output = { path: 'cover.png', sha256: 'a'.repeat(64) };
+  const capture = { path: '/tools/x', top: { css: 'main' } };
+  writeFileSync(join(f.root, 'shot.png'), f.png);
+  const screen = { sceneId: 'shot', visual: { art: { type: 'screen', source: 'shot.png', capture } } };
+  f.board.scenes = [{ sceneId: 'cover' }, screen, { sceneId: 'cta', visual: { art: { type: 'closing' } } }];
+  f.board.imageDesign = { mode: 'codex-pop', scope: 'cover', coverRevision: 'c1', layout: 'screen-demo' };
+  delete f.pop.activeBodyRevision;
+  Object.assign(f.pop, { activeCoverRevision: 'c1', revisions: { c1: { version: 'pop-poster-v3', generation: { tool: 'image_gen', prompt: '指示' }, output } } });
+  writeFileSync(join(f.dir, 'cover-design.json'), JSON.stringify({ covers: { longform: { design: 'pop-poster-v3', approvedImage: output } } }));
+  f.save();
+  assert.throws(() => readLongformPopImages(f.root, f.dir, f.board), /撮影記録/);
+  f.pop.screenCaptures = { shot: { path: capture.path, source: 'shot.png', captureSha256: screenCaptureHash(capture), sha256: sha(f.png) } }; f.save();
+  assert.equal(readLongformPopImages(f.root, f.dir, f.board, { local: true }).size, 0);
+  writeFileSync(join(f.root, 'shot.png'), 'x');
+  assert.throws(() => readLongformPopImages(f.root, f.dir, f.board, { local: true }), /sha と違う/);
+  const moved = structuredClone(f.board); moved.scenes[1].visual.art.capture.path = '/tools/y';
+  assert.throws(() => readLongformPopImages(f.root, f.dir, moved), /撮影記録/);
+});
+test('普通のパックは実画面の例外を使えない', async t => {
+  const f = await fixture(t);
+  f.board.imageDesign = { mode: 'codex-pop', scope: 'cover', coverRevision: 'c1', layout: 'screen-demo' };
+  delete f.pop.activeBodyRevision; f.save();
+  assert.throws(() => readLongformPopImages(f.root, f.dir, f.board), /一致/);
+  const screen = { visual: { art: { type: 'screen' } } }, closing = { visual: { art: { type: 'closing' } } }, plain = { visual: { kind: 'points' } };
+  assert.equal(isScreenDemoBoard({ scenes: [{}, screen, closing] }), true);
+  for (const scenes of [[{}, plain], [{}, screen, plain, closing], [{}, closing], [{}, closing, screen]]) assert.equal(isScreenDemoBoard({ scenes }), false);
 });

@@ -886,6 +886,30 @@
       "visualDigest": "7fd39e9115c8bb99e2206124c7d6a961bfae33bc5b5b234da0148fc305e16123",
       "finalDigest": "63dd15494f24bc570eb1663d94c96351157198522d065c3a49dca5501a84b1b0",
       "contentDigest": "63dd15494f24bc570eb1663d94c96351157198522d065c3a49dca5501a84b1b0"
+    },
+    "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform": {
+      "verdict": "pass",
+      "note": "再描画を確認(scene-sheet fe6fac77)。字幕の「二つ目」の分断は解消、点検表の前文の切れ端は上端の小さな点のみで表は全て読める。場面順・字幕と場面の対応・表紙・CTAに問題なし。音声は未確認",
+      "at": "2026-12-26T04:03:36.617Z",
+      "visualDigest": "dce2572576bff53f9c0fb2992165e4d9e213e3b7b3f9fb35b90476458f1cef42",
+      "finalDigest": "62dfa3fd99a34d64e0309c12ce3d85532cfd4e7f3b6375a64da4aff0f1643047",
+      "contentDigest": "841bc56473b9cb7ce1670b518d2d542bc88169a694ca4f1710f1903d8abd9abc"
+    },
+    "civil-construction-1/c1-sanmon-fukushu/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・場面順・字幕・CTA(学習計画記事1本、本番で演習ツールへの導線を確認)に問題なし。長い解説と選択肢は2場面で全体が映る。音声は未確認",
+      "at": "2026-12-26T04:00:55.886Z",
+      "visualDigest": "685a97efe435d8af600818529cde1a9c5802ce1691e3f3e65347c603ac6a15cb",
+      "finalDigest": "09cf43c52b92e00767480ae8b013d900f61fcdf33800e340f153b76e5ec1fcc4",
+      "contentDigest": "3d442334fe32be856ac013a27befb8cb6ce79273db3fecca54f3d195b2f25ce3"
+    },
+    "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・場面順・字幕・CTA(勉強法記事1本、本番で200と演習ツールへの導線を確認)に問題なし。音声は未確認",
+      "at": "2026-12-26T04:00:55.740Z",
+      "visualDigest": "fddb08ed5710c9a24877e14c20d3b1e292ec0ab78f0081441304b6c55866fb8a",
+      "finalDigest": "aee32cf5f3ecf029159f5e707cffc7d1b57706f72eafd9ce7e9b370504128306",
+      "contentDigest": "e109baefdf84b63ce0f959835251d2f7764e31eb762310d907b6f94d8d9c7a37"
     }
   }
 }

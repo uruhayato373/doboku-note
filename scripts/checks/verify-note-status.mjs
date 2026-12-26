@@ -21,12 +21,13 @@
 //   node scripts/checks/verify-note-status.mjs          # 照合レポート（read-only・exit 0）
 //   node scripts/checks/verify-note-status.mjs --fix     # ライブ published に合わせ既存 noteStatus 行を是正
 //   node scripts/checks/verify-note-status.mjs --json     # 結果を JSON で stdout 出力
-//   node scripts/checks/verify-note-status.mjs --ci       # ドリフト/検査不成立で exit 1（GitHub Actions 用）
+//   node scripts/checks/verify-note-status.mjs --ci       # exit 1 = ドリフト・要確認 / exit 2 = 検査不成立（取得失敗が支配的）
 //
 // npm run verify-note-status — frontmatter noteStatus ↔ note ライブ公開状態の照合（read-only・土曜の収集の note-audit 段が週次で `--ci --json --snapshot`）。`-- --fix` はライブ published に合わせ既存 noteStatus 行だけ是正し、実際に書き換わった本数を「是正」と数える（CRLF 記事で 1 バイトも変わらず是正済みと数えた偽成功が 2026-09-19 にあり・書き換え不能は UNFIXED で exit 1）
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { setNoteStatus } from '../lib/note-status.mjs';
+import { parseNoteApiResponse } from '../lib/note-live-check.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { MAX_FETCH_FAIL_RATE } from '../lib/inconclusive-gate.mjs';
 import { join, dirname } from 'node:path';
@@ -82,16 +83,13 @@ function fetchLiveStatus(noteId, attempt = 0) {
     );
   } catch { out = ''; }
   try {
-    const d = JSON.parse(out);
-    const data = d.data || d;
-    if (data && data.status) return data.status;
-    // JSON は取れたが status 無し＝error オブジェクト（不在/非公開）→ 確定 404 扱い（retry しない）
-    return '404';
-  } catch {
-    // 空/非JSON＝throttle or network。最大2回 retry（待ち時間を伸ばす）
-    if (attempt < 2) { sleepSync(1.5 + attempt); return fetchLiveStatus(noteId, attempt + 1); }
-    return null;
-  }
+    const { data, error } = parseNoteApiResponse(out);
+    if (data?.status) return data.status;
+    if (/^not_found/.test(error ?? '')) return '404'; // 不在が確定（retry しない）
+  } catch { /* 空/非JSON */ }
+  // not_found 以外は取得できていない（throttle・network・ほかの error）。最大2回 retry（待ち時間を伸ばす）
+  if (attempt < 2) { sleepSync(1.5 + attempt); return fetchLiveStatus(noteId, attempt + 1); }
+  return null;
 }
 
 // noteStatus 行の置換は scripts/lib/note-status.mjs（純関数・テスト対象）
@@ -198,4 +196,6 @@ if (JSON_OUT) {
   }
 }
 
-process.exit(CI && failed ? 1 : 0);
+// 検査不成立は指摘（exit 1）と分ける。週次の収集は終了コードだけで見分ける（--json の出力には文言が出ない・DN-1553）
+// process.exit は使わない: パイプ（週次の収集）への --json が途中で切れる
+if (CI && failed) process.exitCode = notConclusive ? 2 : 1;

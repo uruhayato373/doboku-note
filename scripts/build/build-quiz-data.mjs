@@ -19,6 +19,7 @@ import { extractStatementExplanations, renderStatementsHtml, withStatementHtml }
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { writeJsonIfChanged } from '../lib/write-generated.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { peYearRank, quizSummary } from '../lib/quiz-summary.mjs';
 
 // 出力先。既定は配信用の public/quiz。テストは --out-dir で一時ディレクトリへ出し、追跡中の生成物を書き換えない。
 const outDirArg = process.argv.indexOf('--out-dir');
@@ -80,13 +81,6 @@ export function toYearLabel(year) {
   const num = n === 1 ? '元' : String(n);
   const suffix = { '-retry': '（再試験）', z: '（前期）', k: '（後期）' }[m[3]] ?? '';
   return `${era}${num}年度${suffix}`;
-}
-
-/** 和暦コードを西暦相当の通し番号へ変換し、新しい年度から並べるために使う。 */
-function peYearRank(year) {
-  const m = /^([hr])0*(\d+)(-retry)?$/.exec(String(year).toLowerCase());
-  if (!m) return Number.NEGATIVE_INFINITY;
-  return Number(m[2]) + (m[1] === 'h' ? 1988 : 2018) + (m[3] ? 0.1 : 0);
 }
 
 /**
@@ -559,7 +553,7 @@ function main() {
   for (const source of SOURCES.filter((s) => s.web !== false)) {
     const { dataset, gated } = applyAnswerGate(buildDataset(source));
     if (gated) console.log(`[build-quiz-data] ${source.exam}: 解説を絞った問題 ${gated}問（src/config/answer-gate.json）`);
-    summary[source.exam] = quizSummary(dataset);
+    summary[source.exam] = quizSummary(dataset, ANSWER_GATE);
     const outPath = resolve(OUT_DIR, `${source.exam}.json`);
     mkdirSync(dirname(outPath), { recursive: true });
     // 決定的な出力（改行は LF）。生成物なので pre-commit の対象外だが LF で統一。
@@ -574,18 +568,6 @@ function main() {
   // 画面の「全◯問・◯〜◯年度」は配信データから数えた要約を読む（手で書いた件数が年度の追加に追いつかなかった・2026-10-27）。
   // テストの --out-dir では追跡中の要約を書き換えない
   if (outDirArg < 0) writeJsonIfChanged(resolve(ROOT, 'src/config/quiz-summary.json'), { schemaVersion: 1, exams: summary }, { volatileKeys: [] });
-}
-
-/** 演習データの要約（問題数・年度数・最も古い年度と新しい年度の表示名）。年度は新しい順に並んでいる前提にしない */
-export function quizSummary(dataset) {
-  const labels = new Map(dataset.years.map((y) => [y.year, y.yearLabel]));
-  const order = [...labels.keys()].sort((a, b) => peYearRank(a) - peYearRank(b));
-  return {
-    questions: dataset.questions.length,
-    years: order.length,
-    firstYearLabel: labels.get(order[0]),
-    lastYearLabel: labels.get(order.at(-1)),
-  };
 }
 
 // iOS の書き出しが import して使うので、直接実行されたときだけ public/quiz を書く

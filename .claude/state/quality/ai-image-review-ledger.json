@@ -1382,6 +1382,18 @@
       "reason": "見出し・『経験記述と学科記述の両方を扱う』『リンクは概要欄から』・『1級土木 二次検定まるごとパック』が一致、価格・URLなし",
       "reviewedAt": "2026-11-11T03:18:53.334Z"
     },
+    "media:civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/cover": {
+      "sha": "5fc26ba9f5829b42",
+      "verdict": "ok",
+      "reason": "指定の『画面と紙』『過去問の』『使い分け』、帯の「総監が制作」、ヘルメットの「doboku-note」を1字ずつ照合して一致し余計な文字は無い。文字の黒縁と発光縁は左8%(134px)の内側、下端18%(y772以降)は背景のみで、手指・装備・背景に破綻は無い。黄帯の文字の無いかすれ先端だけがx=116〜133pxに掛かるが可読性に影響しない",
+      "reviewedAt": "2026-12-26T03:59:01.571Z"
+    },
+    "media:civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-001": {
+      "sha": "5fc26ba9f5829b42",
+      "verdict": "ok",
+      "reason": "指定の『画面と紙』『過去問の』『使い分け』、帯の「総監が制作」、ヘルメットの「doboku-note」を1字ずつ照合して一致し余計な文字は無い。文字の黒縁と発光縁は左8%(134px)の内側、下端18%(y772以降)は背景のみで、手指・装備・背景に破綻は無い。黄帯の文字の無いかすれ先端だけがx=116〜133pxに掛かるが可読性に影響しない",
+      "reviewedAt": "2026-12-26T03:59:01.571Z"
+    },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/cover": {
       "sha": "dbad596bec93d0b0",
       "verdict": "ok",
@@ -2984,6 +2996,18 @@
       "reason": "見出し3行と「総監が制作」、ヘルメットのdoboku-noteが一致。手と顔の破綻、余計な文字、合格保証の表現なし",
       "reviewedAt": "2026-12-22T09:19:28.861Z"
     },
+    "media:civil-construction-1/c1-sanmon-fukushu/youtube.longform/cover": {
+      "sha": "bcf8a26a6ee5eccd",
+      "verdict": "ok",
+      "reason": "帯・見出し3行・ヘルメットのdoboku-noteが一字ずつ一致し余計な文字なし。先生の顔・装備・手指に破綻なし。左右8%内、字面は下端18%より上(決めるの黒縁下部のみ約13px越えるが可読性に影響なし)",
+      "reviewedAt": "2026-12-26T03:59:54.484Z"
+    },
+    "media:civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-001": {
+      "sha": "bcf8a26a6ee5eccd",
+      "verdict": "ok",
+      "reason": "帯・見出し3行・ヘルメットのdoboku-noteが一字ずつ一致し余計な文字なし。先生の顔・装備・手指に破綻なし。左右8%内、字面は下端18%より上(決めるの黒縁下部のみ約13px越えるが可読性に影響なし)",
+      "reviewedAt": "2026-12-26T03:59:54.485Z"
+    },
     "media:civil-construction-1/c1-tensaku-nagare/youtube.longform/cover": {
       "sha": "3303f2aed1e3f53c",
       "verdict": "ok",
@@ -3103,6 +3127,18 @@
       "verdict": "ok",
       "reason": "見出し・概要欄から出品ページへ・最新の条件は出品ページでの文字が指示と一致し、図に破綻はない",
       "reviewedAt": "2026-12-22T09:13:47.233Z"
+    },
+    "media:civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/cover": {
+      "sha": "682fd1f8e487f3ec",
+      "verdict": "ok",
+      "reason": "文字(総監が制作・経験記述の・一文を直す・前と後・doboku-note)は一致し余計な文字なし。人物・手指・左右8%は適合。下端18%には「前と後」の縁取りがわずかに掛かるのみで字面は枠内",
+      "reviewedAt": "2026-12-26T04:03:04.187Z"
+    },
+    "media:civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-001": {
+      "sha": "682fd1f8e487f3ec",
+      "verdict": "ok",
+      "reason": "文字(総監が制作・経験記述の・一文を直す・前と後・doboku-note)は一致し余計な文字なし。人物・手指・左右8%は適合。下端18%には「前と後」の縁取りがわずかに掛かるのみで字面は枠内",
+      "reviewedAt": "2026-12-26T04:03:04.187Z"
     },
     "media:civil-construction-1/civil-license-ladder-order/youtube.longform/cover": {
       "sha": "7f4cd3fc388ea573",

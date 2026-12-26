@@ -103,7 +103,9 @@ title: 動画コンテンツ運用ポリシー
 
 表紙はどの資格・改訂でも先生のキャラクターの POP にする（`cover-design.json` の `character` 必須。図解だけの表紙は作らない）。2026-10-19 の 2級土木の改訂が図解だけの表紙を例外で通し、1 本公開された（2026-11-11 に揃えた）。`npm run check-youtube-covers` が表紙の設計と、投稿へ進んだ通常動画の表紙の食い違いを CI で止め、`--live` が公開中の表紙を YouTube から取って週次で比べる。投稿済みの表紙の差し替えは `npm run registry -- replace-youtube-cover`（手元で `--stage-r2` → youtube-single-publish の `replace-cover`）。
 
-新規予約・改訂予約の入口は、`storyboard.imageDesign` の `mode=codex-pop`・`scope=all-body`・`layout=diagram-led`・`coverRevision`、`pop-image.json` の全場面記録、`cover-design.json` の `pop-poster-v3` 採用画像が一致しなければ停止する。過去の公開済み動画をこの条件だけで再投稿しない。画像制作中は原稿と生成履歴を保存し、完成PNGの実体SHA・字幕入り完成映像・全場面シートを見てから承認へ渡す。
+新規予約・改訂予約の入口は、`storyboard.imageDesign` の `mode=codex-pop`・`scope=all-body`・`layout=diagram-led`・`coverRevision`、`pop-image.json` の全場面記録、`cover-design.json` の `pop-poster-v3` 採用画像が一致しなければ停止する。過去の公開済み動画をこの条件だけで再投稿しない。
+
+例外は2つだけで、本文の画像を作らず表紙だけをPOPにする。一問一答（`quiz.json` を持つ・`layout=quiz`）と、実画面の実演（`layout=screen-demo`・表紙より後ろが `visual.art.type=screen` の場面だけで、末尾に締めの型 recap/checklist/closing だけが続く）。実画面は撮影元のパスと画像の sha を `pop-image.json.screenCaptures` に持ち、欠けや食い違いで停止する（撮り直し: `npm run capture-demo-screens -- --base <URL>`）。画像制作中は原稿と生成履歴を保存し、完成PNGの実体SHA・字幕入り完成映像・全場面シートを見てから承認へ渡す。
 
 - 16:9通常動画: 1920×1080
 - 縦型派生: 1080×1920

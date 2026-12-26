@@ -9,13 +9,17 @@ import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 export default function QuizNoteProducts({
   products,
   placement,
+  notice,
 }: {
   products: readonly { id: MagazineId; lead: string }[];
   placement: string;
+  /** 収録範囲の注意書き（演習で扱う範囲より商品が狭いとき） */
+  notice?: string;
 }) {
   // 幅は転職の横長バナーとそろえ、上に見出しは付けない（src/lib/cta-stack.ts）。1 件のときは全幅
   return (
     <div className={`${READING_CONTAINER} pb-10`}>
+      {notice && <p className="mb-3 text-sm text-(--ink-body)">{notice}</p>}
       <div data-cta-stack className={`${CTA_STACK_CLASS} grid gap-3${products.length > 1 ? ' sm:grid-cols-2' : ''}`}>
         {products.map(({ id, lead }) => {
           const mag = getMagazine(id);

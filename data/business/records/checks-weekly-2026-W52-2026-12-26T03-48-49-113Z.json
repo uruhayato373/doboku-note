@@ -1,0 +1,184 @@
+{
+  "cadence": "weekly",
+  "runKey": "2026-W52",
+  "ranAt": "2026-12-26T03:48:49.113Z",
+  "checks": [
+    {
+      "command": "check-workflow-health",
+      "label": "重要 workflow の健全性",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[check-workflow-health] ✗ 1 本が不健全",
+      "seconds": 11
+    },
+    {
+      "command": "node:check-backlog-health",
+      "label": "バックログの健全性",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[check-backlog-health] カード 94 件を実検査（判定はしない・候補の列挙のみ）",
+      "seconds": 1
+    },
+    {
+      "command": "check-taxonomy-wiring",
+      "label": "分類と回遊の配線",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "- GSC 2026-11-24〜2026-12-21: テーマページ 16 件・クリック 3・表示 122（上位: /topics/municipal-civil-engineers 31、/topics/safety-laws 23、/topics/ports-coasts 15、/topics/water-sewerage 10、/topics 8）",
+      "seconds": 3
+    },
+    {
+      "command": "standards-visual-review:status",
+      "label": "基準書の章ページの画面の目視判定",
+      "exitCode": 0,
+      "state": "ok",
+      "summary": "[standards-visual-review] 対象 556 章（中身が異なる章） / 判定済み 33（不合格 0・うち起票済み 0） / 中身が変わり判定待ち 0 / 未判定 523 / 最後の実行 2026-12-25",
+      "seconds": 0
+    },
+    {
+      "command": "site-visual-review:status",
+      "label": "サイトの代表ページの全画面幅の点検",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[site-visual-review] 設定 16 ページ × 6 幅 / 判定済み 16（不合格 0・うち起票済み 0） / 未判定 0 / 最後の実行 2026-11-24",
+      "seconds": 0
+    },
+    {
+      "command": "quality:audit:weekly",
+      "label": "土曜の週次の点検（quality-audit の cadence weekly）",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "[quality-audit] weekly 区分の失敗: competitor-scan-due, search-triage",
+      "seconds": 149
+    },
+    {
+      "command": "check-search-monitor",
+      "label": "検索の日次監視（要調査の案件・計測の止まり）",
+      "exitCode": 1,
+      "state": "fail",
+      "summary": "最も悪いとき 順位 +5.23・クリック -62.2%。担当 Claude（週次レビュー）・次の行動 題名や本文の一括変更をせず、アップデート完了後の 12/19〜1/1 の 2 週で、実務と1級土木の同じ検索語・同じ URL の順位が戻るかを見る。戻らない URL だけを検索意図と照合して直す・再判定 2027-01-04・DN-1537",
+      "seconds": 0
+    }
+  ],
+  "issues": [
+    {
+      "number": 1460,
+      "title": "[auto] ops: 投稿・配信・販売計測に遅れがあります",
+      "createdAt": "2026-11-08T01:48:04Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1475,
+      "title": "[auto] report-checks: quality-audit の report 区分に FAIL があります",
+      "createdAt": "2026-11-09T09:50:58Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1807,
+      "title": "[auto] workflow-health: 重要 workflow が赤いまま/動いていません",
+      "createdAt": "2026-11-30T11:31:54Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1873,
+      "title": "[auto] gsc-auto-review: 土曜の GSC の記録層（週次観測・coverage）が完了しませんでした",
+      "createdAt": "2026-12-05T02:46:43Z",
+      "labels": [
+        "automation-failure"
+      ]
+    },
+    {
+      "number": 1984,
+      "title": "Meta 連携（アプリ・トークン・投稿先アカウント）がどこで使われているかを洗い出す",
+      "createdAt": "2026-12-18T03:48:19Z",
+      "labels": []
+    },
+    {
+      "number": 2030,
+      "title": "[muse-weekly] 公開用原稿2本: 実務経験証明書チェックシート・1級土木19歳一次ロードマップ（照合済み）",
+      "createdAt": "2026-12-20T01:53:19Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2034,
+      "title": "[muse-weekly] 転職意図ユーザーの導線設計: 入口→診断→相談の3段化と0クリック面整理（推奨案承認済み）",
+      "createdAt": "2026-12-20T03:21:16Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2043,
+      "title": "[muse-weekly] YouTube長尺シリーズ設計: 資格別・信頼構築型（試行6本はIG判定後）",
+      "createdAt": "2026-12-20T05:46:49Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2044,
+      "title": "[muse-weekly] 公開用原稿: 総監キーワード差分（照合済み）",
+      "createdAt": "2026-12-20T05:55:28Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2045,
+      "title": "[muse-weekly] 公開用原稿: 直前期チェックシート（照合済み・公開前ゲート明記）",
+      "createdAt": "2026-12-20T06:14:03Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2050,
+      "title": "[muse-weekly] 次の展開の下ごしらえ: IGキュー空・YouTube年間枠・判定二段化",
+      "createdAt": "2026-12-20T16:30:55Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2051,
+      "title": "[muse-weekly] メール対応要: ココナラ添削の書き直し提出（2026-12-21受信）",
+      "createdAt": "2026-12-20T22:44:24Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2058,
+      "title": "[muse-weekly] 令和9年度1級土木の日程更新: 更新箇所8件と日程下書き（切替時期の判断待ち）",
+      "createdAt": "2026-12-21T04:59:55Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2060,
+      "title": "[muse-weekly] Instagram週次まとめ @dobokunotecom 2026-12-15〜12-21",
+      "createdAt": "2026-12-22T00:35:32Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    },
+    {
+      "number": 2089,
+      "title": "[muse-weekly] メール対応要: ココナラ総監添削 初回連絡期限2026-12-25 11:00＋新規相談1件・もしも提携否認",
+      "createdAt": "2026-12-24T22:30:46Z",
+      "labels": [
+        "muse-weekly"
+      ]
+    }
+  ],
+  "alerts": []
+}

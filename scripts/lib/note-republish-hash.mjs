@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 
 import { dirname, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { todayJst } from './jst-date.mjs';
+import { parseJson } from './json-io.mjs';
 import { loadSiteRoutes, rewriteLegacySiteLinks } from './site-links.mjs';
 import { expectedPdfName, siblingPdfNames } from './note-delivery-copy.mjs';
 import { figureSvgFor, NOTE_FIGURE_RENDER_VERSION } from './note-figure-png.mjs';
@@ -56,13 +57,22 @@ export function canonEntry(raw, routes = loadSiteRoutes()) {
   return routes.loaded ? { of: bodyHash(raw), canon: canonBodyHash(raw, routes) } : null;
 }
 
-export function loadState() {
-  if (!existsSync(STATE)) return { version: 1, hashes: {} };
-  try { return JSON.parse(readFileSync(STATE, 'utf8')); } catch { return { version: 1, hashes: {} }; }
+// ファイルが無いときだけ初期状態。読めない・形が違うときは投げる（初期状態とみなすと、次の記録が全行を消す・DN-1552）。
+export function loadState(file = STATE) {
+  if (!existsSync(file)) return { version: 1, hashes: {} };
+  const st = parseJson(readFileSync(file, 'utf8'), file);
+  if (!st?.hashes || typeof st.hashes !== 'object') throw new Error(`${file}: hashes が無い（台帳の形が違う）`);
+  return st;
 }
 export function saveState(st) {
   mkdirSync(dirname(STATE), { recursive: true });
   writeFileSync(STATE, JSON.stringify(st, null, 2) + '\n');
+}
+
+// 記録できなかった理由は黙って捨てない（台帳が壊れていれば上書きせずここへ来る）。
+function notRecorded(e) {
+  console.error(`[hash] 台帳に記録できない: ${e.message}`);
+  return false;
 }
 
 // 公開/フル本文更新スクリプトが「live へ反映成功した」直後に呼ぶ。当該記事の現本文ハッシュを記録し in-sync 化。
@@ -80,7 +90,7 @@ export function recordPublishedHash(filePath) {
     st.updatedAt = todayJst();
     saveState(st);
     return true;
-  } catch { return false; }
+  } catch (e) { return notRecorded(e); }
 }
 
 // ---- ハッシュタグ再公開ドリフト（本文とは別トラック。tagHashes: {hashtagsPath→hash}） ----
@@ -118,7 +128,7 @@ export function recordPublishedTagHash(hashtagsPath) {
     st.updatedAt = todayJst();
     saveState(st);
     return true;
-  } catch { return false; }
+  } catch (e) { return notRecorded(e); }
 }
 
 // ---- live 影響メタ（frontmatter）ドリフト（metaHashes: {articlePath→hash}） ----
@@ -321,7 +331,7 @@ export function recordPublishedTitleHash(filePath) {
     st.updatedAt = todayJst();
     saveState(st);
     return true;
-  } catch { return false; }
+  } catch (e) { return notRecorded(e); }
 }
 
 /** meta / asset の現ハッシュを記録して in-sync 化。反映系スクリプトが成功直後に呼ぶ。 */
@@ -333,7 +343,7 @@ export function recordPublishedMetaHash(filePath) {
     st.updatedAt = todayJst();
     saveState(st);
     return true;
-  } catch { return false; }
+  } catch (e) { return notRecorded(e); }
 }
 export function recordPublishedAssetHash(filePath) {
   try {
@@ -345,7 +355,7 @@ export function recordPublishedAssetHash(filePath) {
     st.updatedAt = todayJst();
     saveState(st);
     return true;
-  } catch { return false; }
+  } catch (e) { return notRecorded(e); }
 }
 
 // ---- カバー（coverHashes: {articlePath→記録} / magazineCovers: {magazine:ID→記録}） ----

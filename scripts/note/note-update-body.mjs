@@ -77,11 +77,11 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve, relative } from 'node:path';
 import { createHash } from 'node:crypto';
-import { recordPublishedHash, recordPublishedMetaHash, recordPublishedAssetHash, recordPublishedTagHash, recordPublishedTitleHash } from '../lib/note-republish-hash.mjs';
+import { loadState, recordPublishedHash, recordPublishedMetaHash, recordPublishedAssetHash, recordPublishedTagHash, recordPublishedTitleHash } from '../lib/note-republish-hash.mjs';
 import { replaceCoverInEditor } from '../lib/note-editor-cover.mjs';
 import { applyTagsOnSettings, readNoteAsAuthor } from '../lib/note-tag-editor.mjs';
 import { planTagSync, verifyTagSync } from '../lib/note-tag-plan.mjs';
-import { buildSyncPlan, runWithArticleTimeout, SAFE_ABORTS } from '../lib/note-sync-plan.mjs';
+import { buildSyncPlan, runWithArticleTimeout, SAFE_ABORTS, readAborted, recordAbort as recordAbortEntry, clearAborted } from '../lib/note-sync-plan.mjs';
 import { loadNoteCoverInventory } from '../lib/note-cover-inventory.mjs';
 import { renderNoteCharacterCover } from '../lib/note-character-cover.mjs';
 import { designVersions, readLedger, recordCover, sameImage, writeLedger } from '../lib/note-cover-live.mjs';
@@ -142,10 +142,6 @@ function attachedTodayCount() {
     return (j.attached || []).filter((a) => a.at === today).length;
   } catch { return 0; }
 }
-// 中断ログ。note のエディタは「保存しない」で抜けても**全文置換＋添付削除の状態を保持する**。
-// その記事を確かめずに再実行すると、汚れた状態（添付0など）を正として上書きしてしまう
-// （2026-07-31 の PDF 消失はこれ）。中断した記事は次回スキップし、人の確認を挟ませる。
-const ABORTED_LOG = join(ROOT, '.claude/state/note-update-aborted.json');
 /**
  * 直近の中断理由。updateArticle は ~20 箇所で false を返すが、呼び出し側は理由を区別できず
  * 全部を汎用文字列で記録していた（2026-08-18 まで aborted 13 件が全て同じ理由に見えていた）。
@@ -155,22 +151,11 @@ const ABORTED_LOG = join(ROOT, '.claude/state/note-update-aborted.json');
  */
 let abortReason = null;
 const FORCE_RETRY = argv.includes('--force-retry');
-function readAborted() {
-  try { return JSON.parse(readFileSync(ABORTED_LOG, 'utf8')); } catch { return { aborted: [] }; }
-}
-function recordAbort(noteId, reason) {
-  const j = readAborted();
-  j.aborted = (j.aborted || []).filter((a) => a.noteId !== noteId);
-  j.aborted.push({ noteId, reason: String(reason).slice(0, 120), at: new Date().toISOString().slice(0, 19) });
-  try { writeFileSync(ABORTED_LOG, JSON.stringify(j, null, 2) + '\n'); } catch {}
-}
-function clearAbort(noteId) {
-  const j = readAborted();
-  const before = (j.aborted || []).length;
-  j.aborted = (j.aborted || []).filter((a) => a.noteId !== noteId);
-  if (j.aborted.length !== before) { try { writeFileSync(ABORTED_LOG, JSON.stringify(j, null, 2) + '\n'); } catch {} }
-}
-function abortedEntry(noteId) { return (readAborted().aborted || []).find((a) => a.noteId === noteId) || null; }
+// 中断台帳（読み書きは lib/note-sync-plan.mjs）。note のエディタは「保存しない」で抜けても**全文置換＋添付削除の状態を保持する**。
+// その記事を確かめずに再実行すると、汚れた状態（添付0など）を正として上書きしてしまう
+// （2026-07-31 の PDF 消失はこれ）。中断した記事は次回スキップし、人の確認を挟ませる。
+const recordAbort = (noteId, reason) => recordAbortEntry(ROOT, noteId, reason);
+const abortedEntry = (noteId) => readAborted(ROOT).find((x) => x.noteId === noteId) || null;
 
 function recordAttach(noteId, pdfPath) {
   try {
@@ -779,6 +764,10 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   return true;
 }
 
+// 台帳が壊れていたら、ブラウザを開く前に止める（更新したあとで記録できない状態を作らない）。
+loadState();
+readAborted(ROOT);
+
 const articles = loadArticles();
 console.log(`=== note-update-body: ${articles.length} 件 / mode=${COMMIT ? 'COMMIT(ライブ反映)' : 'DRY-RUN(反映しない)'}${SYNC ? ' / 記事単位の同期' : ''} ===`);
 
@@ -875,7 +864,7 @@ try {
       }
       if (result) {
         // 下書きで貼り付けに成功しても、前回の中断を解消した証明にはならない。
-        if (COMMIT) clearAbort(parsed.noteId);
+        if (COMMIT) clearAborted(ROOT, parsed.noteId);
         ok++;
         // フル本文を live 反映できた → 本文・本文画像/PDF（上げ直し・貼り直し済み）のハッシュを in-sync 化（--commit 時のみ）。
         // カバーとタグは updateArticle が API で確かめてから記録する。
@@ -897,7 +886,9 @@ try {
       }
     } catch (e) {
       console.error('[ERROR]', artPath, e.message);
-      try { const pj = parseArticle(artPath); recordAbort(pj.noteId, e.message); } catch {}
+      let failedId = null;
+      try { failedId = parseArticle(artPath).noteId; } catch { /* 原稿が読めない記事は記録する id が無い */ }
+      if (failedId) recordAbort(failedId, e.message); // 台帳に書けなければ投げて、残りを流さない
       fail++; consecFail++;
     }
     if (articles.length > 1 && consecFail >= MAX_CONSEC_FAIL) {

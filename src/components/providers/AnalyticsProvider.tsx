@@ -5,6 +5,7 @@ import { useEffect } from "react";
 import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
 import { BODY_LINK_CLICK_EVENT, bodyLinkOf } from "@/lib/body-link.mjs";
+import { navPlacement } from "@/lib/nav-tracking.mjs";
 import { NOTE_BODY_ADOPTED, noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
 import { isSameSubjectProduct, subjectLeadLabel } from "@/lib/subject-lead-experiment.mjs";
 import {
@@ -124,9 +125,9 @@ export default function AnalyticsProvider() {
         // qualification-bridge 用。リンクにラベルが無い既存の面は従来どおり root → href）。
         label: anchor.dataset.ctaLabel || el.dataset.ctaLabel || anchor.getAttribute("href") || "(unknown)",
         params: {
-          // 回遊カードは、写真サムネイルか OGP の縮小かをカード（<a data-thumb>）が持つ（DN-1040）。面の placement が無ければそれを使う
+          // 回遊カードは、写真サムネイルか OGP の縮小かをカード（<a data-thumb>）が持つ（DN-1040）。配置名は表示と同じ navPlacement
           ...(kind === "affiliate" ? affiliateParams(anchor) : {}),
-          cta_placement: el.dataset.ctaPlacement || (kind === "nav" && anchor.dataset.thumb ? `thumb-${anchor.dataset.thumb}` : kind === "nav" ? "text" : "(unknown)"),
+          cta_placement: kind === "nav" ? navPlacement(el.dataset.ctaPlacement, anchor.dataset.thumb) : el.dataset.ctaPlacement || "(unknown)",
         },
       });
       const lead = kind === "note" || kind === "nav" ? subjectLeadOf() : null;
@@ -303,7 +304,7 @@ export default function AnalyticsProvider() {
             action: "internal_nav_impression",
             category: "internal-nav",
             label: root?.dataset.ctaLabel || "(unknown)",
-            params: { cta_placement: card.matches('[data-cta="nav"]') ? "text" : root?.dataset.ctaPlacement || `thumb-${card.dataset.thumb}` },
+            params: { cta_placement: navPlacement(root?.dataset.ctaPlacement, card.dataset.thumb) },
           });
         }
       },

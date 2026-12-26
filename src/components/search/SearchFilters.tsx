@@ -3,7 +3,7 @@
 import { useId, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { getAllCategories } from "@/lib/categories";
+import { getVisibleCategories } from "@/lib/categories";
 
 interface SearchFiltersProps {
   category: string;
@@ -12,7 +12,7 @@ interface SearchFiltersProps {
   hasQuery: boolean;
 }
 
-const CATEGORIES = getAllCategories().filter(c => c.visible !== false).map(c => ({ value: c.slug, label: c.label }));
+const CATEGORIES = getVisibleCategories().map(c => ({ value: c.slug, label: c.label }));
 
 const chipClass = (active: boolean) => cn(
   "min-h-11 shrink-0 whitespace-nowrap px-3 py-2 text-sm rounded-full border transition-colors",

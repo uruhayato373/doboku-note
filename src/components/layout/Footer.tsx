@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
-import { getAllCategories, getCategoryHubPath } from '@/lib/categories';
+import { getCategoryHubPath, getVisibleCategories } from '@/lib/categories';
 import { getAreaLabel } from '@/lib/content-taxonomy';
 import { WIDE_CONTAINER } from './container';
 
-const categories = getAllCategories().filter(category => category.visible !== false);
+const categories = getVisibleCategories();
 const siteLinks = [
   ['/links', '教材一覧'],
   ['/tools', '計算・演習'],

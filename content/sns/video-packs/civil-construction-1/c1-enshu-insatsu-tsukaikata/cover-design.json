@@ -15,10 +15,18 @@
       ],
       "accentLine": 0,
       "subtitle": "実際の画面で実演",
-      "design": "pop-v2",
+      "design": "pop-poster-v3",
       "pop": {
         "variant": "explain",
         "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/cover-pop.5fc26ba9.png",
+        "sha256": "5fc26ba9f5829b42820bc55907ec3b9c8a56b8ef19c9c52a38c4dfc6114825ef",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "101e2daf1d115bff7b98a5ac843c349d4206d5212b6a71ed0577b4fc8a995fb9"
       }
     }
   }

@@ -39,7 +39,8 @@ import ClearRecords from "@/components/quiz/ClearRecords";
 import WeakFieldReview from "@/components/quiz/WeakFieldReview";
 import WrittenGuideLinks from "@/components/quiz/WrittenGuideLinks";
 import { withNoteUtm } from "@/lib/note-utm";
-import { quizQuestionCount, quizYearCount, quizYearRange } from "@/lib/quiz-summary";
+import { quizExplanationScope, quizLastYear, quizQuestionCount, quizYearCount, quizYearList, quizYearRange } from "@/lib/quiz-summary";
+import { pe1ResultProduct } from "@/lib/quiz/pe-first-stage-coverage.mjs";
 import { READING_CONTAINER } from '@/components/layout/container';
 import { TOOL_LABEL, ToolLayout, ToolPanel } from '@/components/tools/ToolParts';
 
@@ -54,6 +55,8 @@ import { TOOL_LABEL, ToolLayout, ToolPanel } from '@/components/tools/ToolParts'
  * 収益導線: 結果画面に note「一次 出る順」への UTM 付き CTA。
  * PWA 共通エンジン化の Phase 0 = 本ファイル。総監・2級は同じ型で後から追加する。
  */
+
+type QuizNoteCta = { id: string; href: string; title: string; description: string };
 
 export type KakomonQuizConfig = {
   exam: string;
@@ -71,7 +74,9 @@ export type KakomonQuizConfig = {
   placeholderSubjects?: NonNullable<QuizDataset["subjects"]>;
   /** Phase 0の匿名Premium需要テスト対象。現時点では1級土木だけを有効化する。 */
   premiumPilot?: boolean;
-  noteCta: { id: string; href: string; title: string; description: string };
+  noteCta: QuizNoteCta;
+  /** 過去問 PDF の収録範囲がある試験（技術士一次）。収録外の年度・部門には reviewCta と注意書きを出す */
+  resultCoverage?: { pageMatch: string; reviewCta: QuizNoteCta };
   detailCta: { href: string; title: string; description: string };
 };
 
@@ -79,11 +84,12 @@ const DEFAULT_CONFIG: KakomonQuizConfig = {
   exam: "civil-1",
   dataUrl: "/quiz/civil-1.json",
   intro:
-    `1級土木施工管理技士 第一次検定の過去問を、1問ずつ即採点＋全選択肢の解説つきで演習できます。${quizYearRange('civil-1')}の${quizYearCount('civil-1')}年度分・全${quizQuestionCount('civil-1')}問を無料で収録しています。`,
+    `1級土木施工管理技士 第一次検定の過去問を、1問ずつ即採点＋${quizExplanationScope('civil-1')}で演習できます。${quizYearRange('civil-1')}の${quizYearCount('civil-1')}年度分・全${quizQuestionCount('civil-1')}問を無料で収録しています。`,
   sourceNote:
     "出典: 1級土木施工管理技術検定 第一次検定 過去問（各設問は原典で照合済み）。施工管理法（応用能力）等の図・記述系設問は4択演習の対象外です。",
   yearTitleSuffix: "・第一次検定",
   premiumPilot: true,
+  placeholderYears: quizYearList('civil-1'),
   noteCta: {
     id: "civil-1-ichiji",
     href: withNoteUtm("https://note.com/dobokunote/n/nec34238ca6d6", "quiz", { campaign: "civil-1-kakomon" }),
@@ -91,8 +97,8 @@ const DEFAULT_CONFIG: KakomonQuizConfig = {
     description: "頻出論点を出る順で総まとめ。直前の得点源に",
   },
   detailCta: {
-    href: "/exam/civil-construction-1/primary/r07-a",
-    title: "令和7年度 問題A 全解説",
+    href: `/exam/civil-construction-1/primary/${quizLastYear('civil-1').year}-a`,
+    title: `${quizLastYear('civil-1').yearLabel} 問題A 全解説`,
     description: "最新年度を引っかけ論点つきで無料解説",
   },
 };
@@ -604,7 +610,7 @@ function MenuScreen({
         <div className="text-sm text-(--ink-muted) py-6 text-center">読み込み中…</div>
       ) : (
         <div className="grid gap-2.5 grid-cols-2 sm:grid-cols-3">
-          {(data?.years ?? config.placeholderYears ?? PLACEHOLDER_YEARS).map((y) => (
+          {(data?.years ?? config.placeholderYears ?? []).map((y) => (
             <button
               key={y.year}
               type="button"
@@ -638,12 +644,6 @@ function MenuScreen({
     </ToolLayout>
   );
 }
-
-const PLACEHOLDER_YEARS = [
-  { year: "r07", yearLabel: "令和7年度", parts: ["A", "B"], count: 93 },
-  { year: "r06", yearLabel: "令和6年度", parts: ["A", "B"], count: 92 },
-  { year: "r05", yearLabel: "令和5年度", parts: ["A", "B"], count: 91 },
-];
 
 /* ---------------- 演習ランナー ---------------- */
 
@@ -770,7 +770,7 @@ function QuizRunner({
         {config.premiumPilot && (
           <PremiumInterestCard config={config} placement="quiz_result" mode={modeKind} />
         )}
-        <FunnelLinks config={config} mode={modeKind} />
+        <FunnelLinks config={config} mode={modeKind} questions={questions} specialty={specialty} />
         <WrittenGuideLinks
           guides={writtenGuidesFor(config.exam, specialty)}
           onSelect={() =>
@@ -1001,24 +1001,38 @@ function PremiumInterestCard({
   );
 }
 
-function FunnelLinks({ config, mode }: { config: KakomonQuizConfig; mode: Exclude<QuizFunnelMode, "menu"> }) {
+function FunnelLinks({
+  config,
+  mode,
+  questions,
+  specialty,
+}: {
+  config: KakomonQuizConfig;
+  mode: Exclude<QuizFunnelMode, "menu">;
+  questions: readonly QuizQuestion[];
+  specialty: string | null;
+}) {
+  const coverage = config.resultCoverage;
+  const result = coverage ? pe1ResultProduct({ pageMatch: coverage.pageMatch, questions, specialty }) : null;
+  const noteCta = coverage && result?.product === "review" ? coverage.reviewCta : config.noteCta;
   useEffect(() => {
     event({
       action: "quiz_cta_impression",
       category: "quiz_conversion",
-      label: config.noteCta.id,
+      label: noteCta.id,
       params: { exam: config.exam, cta_placement: "quiz_result" },
     });
-  }, [config.exam, config.noteCta.id]);
+  }, [config.exam, noteCta.id]);
 
   return (
     <div className="mt-6">
       <div className={`${TOOL_LABEL} mb-3`}>
         続けて合格へ
       </div>
+      {result?.notice && <p className="mb-3 text-sm text-(--ink-body)">{result.notice}</p>}
       <div className="grid gap-3 sm:grid-cols-2">
         <a
-          href={config.noteCta.href}
+          href={noteCta.href}
           target="_blank"
           rel="noopener"
           onClick={() =>
@@ -1032,15 +1046,15 @@ function FunnelLinks({ config, mode }: { config: KakomonQuizConfig; mode: Exclud
               event({
                 action: "quiz_cta_click",
                 category: "quiz_conversion",
-                label: config.noteCta.id,
+                label: noteCta.id,
                 params: { exam: config.exam, cta_placement: "quiz_result", destination: "note" },
               });
             }
           }
           className="focus-ring card-surface-content block p-4 shadow-none transition-colors hover:border-(--accent)"
         >
-          <div className="font-bold text-(--ink)">{config.noteCta.title}</div>
-          <div className="text-sm text-(--ink-body) mt-1">{config.noteCta.description}</div>
+          <div className="font-bold text-(--ink)">{noteCta.title}</div>
+          <div className="text-sm text-(--ink-body) mt-1">{noteCta.description}</div>
         </a>
         <Link
           href={config.detailCta.href}

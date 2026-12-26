@@ -35,28 +35,37 @@ function textOf(node) {
 
 const HEADINGS = new Set(['h1', 'h2', 'h3', 'h4', 'h5', 'h6']);
 
+/**
+ * 1 ページぶんの見出しの ID を、見出しの並び順に決める。本文（rehypeStandardHeadingIds）と構造化データの url が
+ * 同じものを使う（番号でない見出し「第N条」などや、同じ番号の 2 度目は、番号だけからは ID が決まらない・DN-1550）。
+ * @returns {(text: string) => { id: string, legacy: string, numbered: boolean }}
+ */
+export function createStandardHeadingIds(chapterId) {
+  const used = new Map();
+  const legacyUsed = new Map();
+  return (text) => {
+    const base = generateHeadingId(text);
+    const legacyCount = legacyUsed.get(base) ?? 0;
+    legacyUsed.set(base, legacyCount + 1);
+    const legacy = legacyCount > 0 ? `${base}-${legacyCount}` : base;
+    const numbered = standardHeadingId(text, chapterId);
+    if (!numbered) return { id: legacy, legacy, numbered: false };
+    const count = used.get(numbered) ?? 0;
+    used.set(numbered, count + 1);
+    return { id: count > 0 ? `${numbered}-${count}` : numbered, legacy, numbered: true };
+  };
+}
+
 /** rehype: 基準書の見出しに番号の ID を付け、旧 ID の空のアンカーを前に置く */
 export function rehypeStandardHeadingIds({ chapterId } = {}) {
   return (tree) => {
-    const used = new Map();
-    const legacyUsed = new Map();
+    const nextId = createStandardHeadingIds(chapterId);
     const walk = (node) => {
       const children = node.children ?? [];
       for (let i = 0; i < children.length; i += 1) {
         const child = children[i];
         if (child.type === 'element' && HEADINGS.has(child.tagName)) {
-          const text = textOf(child);
-          const base = generateHeadingId(text);
-          const legacyCount = legacyUsed.get(base) ?? 0;
-          legacyUsed.set(base, legacyCount + 1);
-          const legacy = legacyCount > 0 ? `${base}-${legacyCount}` : base;
-          const numbered = standardHeadingId(text, chapterId);
-          let id = numbered ?? legacy;
-          if (numbered) {
-            const count = used.get(numbered) ?? 0;
-            used.set(numbered, count + 1);
-            if (count > 0) id = `${numbered}-${count}`;
-          }
+          const { id, legacy, numbered } = nextId(textOf(child));
           child.properties = { ...(child.properties ?? {}), id };
           if (numbered && legacy !== id) {
             children.splice(i, 0, { type: 'element', tagName: 'span', properties: { id: legacy, ariaHidden: 'true' }, children: [] });

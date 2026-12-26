@@ -209,7 +209,8 @@ export function buildStages({ today = todayJst(), kdpMonths = [], competitorScan
       // 指摘（exit 1 など）は warn、取得失敗が支配的な検査不成立は failed。
       addPaths: ['content/note', datasetPath('config.products'), 'src/lib/note-magazines.ts'],
       commands: [
-        { argv: ['scripts/checks/verify-note-status.mjs', '--ci', '--json', '--snapshot'], warn: [1], failPattern: '検査不成立' },
+        // exit 2 = 検査不成立（取得失敗が支配的）
+        { argv: ['scripts/checks/verify-note-status.mjs', '--ci', '--json', '--snapshot'], warn: [1] },
         // exit 1 = 単品の照合が不成立・2 = ずれ（--contents が無いと収録が取れず check-magazine-membership の軸 C が検査不成立になる）
         { argv: ['scripts/checks/verify-note-magazines.mjs', '--vs-txt', '--contents', '--json'], warn: [2] },
         // snapshot を作り直した直後に三軸（repo・SoT・ライブ）を突き合わせる。exit 2 = 検査不成立
