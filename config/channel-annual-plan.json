@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "_doc": "docs/marketing/02_チャネル動線設計.md（チャネル横断の役割）・docs/marketing/05_動画コンテンツ運用設計.md（動画）。チャネルの年間の枠と型の正本。slots・entries・cycle・metrics は YouTube、channels は X・Instagram の枠と型を持つ。枠の stance は config.competitor-positions の立ち位置を指す。materials は entries と primaryCta に無い材料だけを持ち、写さない。編集後は check-channel-plan・check-youtube-plan・check-competitor-positions を通す",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-26",
   "cycle": {
     "id": "2026-11_2027-10",
     "window": {
@@ -3738,6 +3738,48 @@
         ],
         "next": "1 本を出して平均視聴時間と記事への流入を見てから、本数を決める"
       }
+    },
+    {
+      "id": "c1-demo-2027",
+      "exam": "civil-construction-1",
+      "format": "single-topic-zukai",
+      "title": "1級土木 無料ツールの実画面の実演（試行）",
+      "stance": "civil-second-answer",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-03",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx",
+          "content/site/civil-construction-1/guide-study-method/article.mdx",
+          "content/site/civil-construction-1/guide-study-plan/article.mdx"
+        ]
+      },
+      "count": 3,
+      "reuse": "new",
+      "reuseNote": "実画面と架空の例で新しく作る",
+      "reason": {
+        "reader": "無料の演習と添削の比較ツールの使い方が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "実画面で手順を見せ、解説記事からツールを使ってもらう",
+        "demand": "未計測（仮説）",
+        "evidence": [
+          "docs/marketing/05_動画コンテンツ運用設計.md"
+        ],
+        "next": "公開後に記事への流入を見る。公開日は PR 2111 の反映後に見直す"
+      }
     }
   ],
   "entries": [
@@ -5041,6 +5083,45 @@
       "target": "2027-02-23",
       "priority": "P3",
       "note": "候補。先の 4 本の結果を見てから採否を決める。章立ては未着手（video-pack.json の outline）"
+    },
+    {
+      "id": "y27-c1-demo-tensaku",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform",
+      "title": "1級土木 経験記述｜架空の答案を直す前と後の実演",
+      "action": "new",
+      "slot": "c1-demo-2027",
+      "start": "2027-03-23",
+      "ready": "2027-03-30",
+      "target": "2027-04-02",
+      "priority": "P2",
+      "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
+    },
+    {
+      "id": "y27-c1-demo-insatsu",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform",
+      "title": "1級土木｜無料の過去問演習と練習用紙の使い方",
+      "action": "new",
+      "slot": "c1-demo-2027",
+      "start": "2027-04-20",
+      "ready": "2027-04-27",
+      "target": "2027-04-30",
+      "priority": "P2",
+      "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
+    },
+    {
+      "id": "y27-c1-demo-sanmon",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/c1-sanmon-fukushu/youtube.longform",
+      "title": "1級土木｜3問解いて復習日を決めるまで",
+      "action": "new",
+      "slot": "c1-demo-2027",
+      "start": "2027-06-01",
+      "ready": "2027-06-08",
+      "target": "2027-06-11",
+      "priority": "P2",
+      "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
     }
   ]
 }
