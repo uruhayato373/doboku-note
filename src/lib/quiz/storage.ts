@@ -1,5 +1,5 @@
 // 演習の端末内記録（localStorage）の読み書き。壊れた値・保存できない環境でも演習を止めない。
-// 保存するのは間違えた問題の ID・累計の正誤数・完了回数・選んだ部門だけ（外部へは送らない）。
+// 保存するのは間違えた問題の ID・累計の正誤数・完了回数・選んだ部門・中断した 3 問・復習の予定だけ（外部へは送らない）。
 
 export type Tally = { answered: number; correct: number };
 
@@ -12,6 +12,8 @@ export function quizStorageKeys(exam: string) {
     tally: `dnq:${exam}:tally`,
     completions: `dnq:${exam}:completions`,
     specialty: `dnq:${exam}:specialty`,
+    quick: `dnq:${exam}:quick`,
+    review: `dnq:${exam}:review`,
   } as const;
 }
 
@@ -58,6 +60,17 @@ export function writeStored(storage: () => QuizStorage, key: string, value: stri
     storage().setItem(key, value);
   } catch {
     /* 保存不可でも演習は継続 */
+  }
+}
+
+/** この端末に記録を保存できるか（試しに書いて消す） */
+export function canStore(storage: () => QuizStorage): boolean {
+  try {
+    storage().setItem("dnq:probe", "1");
+    storage().removeItem("dnq:probe");
+    return true;
+  } catch {
+    return false;
   }
 }
 

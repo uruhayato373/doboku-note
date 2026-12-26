@@ -11,6 +11,10 @@ import { EYEBROW } from '@/components/ui/Eyebrow/Eyebrow';
 /** 入力欄・select・textarea の見た目。<input className={TOOL_INPUT}> のように使う */
 export const TOOL_INPUT = 'focus-ring w-full rounded-card-content border border-(--rule-soft) bg-(--bg) px-3 py-2 text-px-15 text-(--ink) focus:border-(--accent)';
 
+/** 選択肢のボタン（aria-pressed と組で使う）の見た目。選択中かどうかを渡す */
+export const toolChoiceClass = (selected: boolean) =>
+  `focus-ring min-h-11 rounded-card-content border px-3 py-2 text-sm font-bold transition-colors ${selected ? 'border-(--accent) bg-(--accent-fill) text-(--accent) dark:border-(--accent)' : 'border-(--rule-soft) text-(--ink-body) hover:border-(--accent) dark:border-(--rule-soft)'}`;
+
 /** 小見出しのラベル（入力欄の上・結果の上） */
 export const TOOL_LABEL = EYEBROW.label;
 

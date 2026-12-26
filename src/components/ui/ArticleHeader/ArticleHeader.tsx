@@ -10,7 +10,6 @@
  */
 
 import Breadcrumb from '@/components/ui/Breadcrumb/Breadcrumb';
-import { generateHeadingId } from '@/lib/toc';
 import MetaRow from '@/components/ui/MetaRow/MetaRow';
 import { getCategoryHubPath } from '@/lib/categories';
 import { categoryBreadcrumbHead } from '@/lib/category-breadcrumb';
@@ -55,8 +54,8 @@ export default function ArticleHeader({
         />
       )}
 
+      {/* H1 に ID を付けない。題名と同じ H2 がある記事で ID が重複し、目次から押すと節でなく記事の先頭へ飛んでいた */}
       <h1
-        id={generateHeadingId(title)}
         className="font-sans font-bold text-px-26 sm:text-px-28 text-(--ink) leading-[1.4] text-balance [word-break:auto-phrase] m-0"
         style={{ letterSpacing: '0.02em', fontFeatureSettings: '"palt" 1' }}
       >
