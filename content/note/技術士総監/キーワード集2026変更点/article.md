@@ -29,9 +29,9 @@ cover:
 
 この記事の一覧は、2026年版と2027年版のPDFを節ごとに突き合わせたものです。公式の改訂一覧ではないため、最後は[公表ページ](https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1411203_00008.htm)で確かめてください。
 
-> 全文は無料で読めます。検索もできるので、用語の有無をすぐに調べられます → [キーワード集2027 全文と変更点](https://doboku-note.com/exam/pe-comprehensive-management/guide/keyword-2027?utm_source=note&utm_medium=referral&utm_campaign=99-keyword-2026-changes&utm_term=n3923cbfb651b)
+> 2027年版の全文を、サイトで無料で読めます。用語の有無も、検索ですぐに調べられます → [キーワード集2027 全文と変更点](https://doboku-note.com/exam/pe-comprehensive-management/guide/keyword-2027?utm_source=note&utm_medium=referral&utm_campaign=99-keyword-2026-changes&utm_term=n3923cbfb651b)
 
-用語を5管理ごとにまとめて読み直したい方には、精読ガイドの5本セットがあります。
+用語の意味を管理ごとに通して読み直したい方には、精読ガイドの5本セットがあります。
 
 https://note.com/dobokunote/m/m607bf095b02a
 
