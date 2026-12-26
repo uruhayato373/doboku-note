@@ -29,6 +29,32 @@ function inside(root, path) {
 /** 一問一答のパックか。問題と答えの画面はデータから組むので、画像を作るのは表紙だけ。正本は quiz.json の有無 */
 export const isQuizPack = (packDir) => existsSync(join(packDir, 'quiz.json'));
 
+const CLOSING_ART = new Set(['recap', 'checklist', 'closing']);
+
+/** 実画面の実演か。表紙より後ろが実画面の場面だけで、末尾に締めの型（まとめ・点検・次の行動）だけが続くもの */
+export function isScreenDemoBoard(board) {
+  const body = (board?.scenes ?? []).slice(1);
+  let end = body.length;
+  while (end > 0 && CLOSING_ART.has(body[end - 1].visual?.art?.type)) end -= 1;
+  return end > 0 && body.slice(0, end).every((s) => s.visual?.art?.type === 'screen');
+}
+
+export const screenCaptureHash = (capture) => hash(JSON.stringify(capture));
+
+/** 実画面の撮影記録（pop-image.json の screenCaptures）が今の撮り方と一致するか。local は画像の実体も照合する */
+function checkScreenCaptures(root, pop, board, local) {
+  for (const scene of board.scenes.filter((s) => s.visual?.art?.type === 'screen')) {
+    const { capture, source } = scene.visual.art;
+    const record = pop.screenCaptures?.[scene.sceneId];
+    if (!capture?.path || !record || record.path !== capture.path || record.source !== source ||
+        record.captureSha256 !== screenCaptureHash(capture) || !digest.test(record.sha256 ?? '')) {
+      throw new Error(`${scene.sceneId}: 実画面の撮影記録（撮影元のパスと sha）が欠けているか古い。capture-demo-screens で撮り直す`);
+    }
+    const path = inside(root, source);
+    if (local && hash(readFileSync(path)) !== record.sha256) throw new Error(`${scene.sceneId}: 実画面の画像が撮影記録の sha と違う`);
+  }
+}
+
 /** CIではGit上の生成記録を検査。実画像はレンダー時に同じ契約でSHA照合する。 */
 export function readLongformPopImages(root, packDir, storyboard, { local = false } = {}) {
   const contract = storyboard.imageDesign;
@@ -40,9 +66,17 @@ export function readLongformPopImages(root, packDir, storyboard, { local = false
   }
   // 一方だけ消してテンプレートへ戻す事故も止める。
   if (!contract && !pop.activeBodyRevision) return new Map();
-  const coverOnly = contract?.scope === 'cover' && isQuizPack(packDir);
-  if (coverOnly && (contract.revision || pop.activeBodyRevision || !contract.coverRevision || contract.layout !== 'quiz')) {
+  const quizCover = contract?.scope === 'cover' && isQuizPack(packDir);
+  const screenCover = !quizCover && contract?.scope === 'cover' && contract.layout === 'screen-demo' && isScreenDemoBoard(storyboard);
+  const coverOnly = quizCover || screenCover;
+  if (quizCover && (contract.revision || pop.activeBodyRevision || !contract.coverRevision || contract.layout !== 'quiz')) {
     throw new Error('一問一答の画像指定は表紙だけ（scope: cover・layout: quiz・coverRevision）です');
+  }
+  if (screenCover) {
+    if (contract.revision || pop.activeBodyRevision || !contract.coverRevision) {
+      throw new Error('実画面の実演の画像指定は表紙だけ（scope: cover・layout: screen-demo・coverRevision）です');
+    }
+    checkScreenCaptures(root, pop, storyboard, local);
   }
   if (contract?.mode !== 'codex-pop' || (!coverOnly && contract.scope !== 'all-body') || contract.revision !== pop.activeBodyRevision) {
     throw new Error('storyboard.imageDesign と pop-image.activeBodyRevision が一致しません');
@@ -111,12 +145,13 @@ export function requirePopDiagramStandard(root, packDir) {
   const storyboard = JSON.parse(readFileSync(join(packDir, 'storyboard.json'), 'utf8'));
   const design = storyboard.imageDesign;
   const quiz = isQuizPack(packDir);
-  const [scope, layout] = quiz ? ['cover', 'quiz'] : ['all-body', 'diagram-led'];
+  const screen = !quiz && design?.layout === 'screen-demo' && isScreenDemoBoard(storyboard);
+  const [scope, layout] = quiz ? ['cover', 'quiz'] : screen ? ['cover', 'screen-demo'] : ['all-body', 'diagram-led'];
   if (design?.mode !== 'codex-pop' || design.scope !== scope || design.layout !== layout || !design.coverRevision) {
     throw new Error('通常動画はPOP表紙＋全本文の図解主体画像を指定してください');
   }
   const images = readLongformPopImages(root, packDir, storyboard);
-  if (!quiz && images.size !== storyboard.scenes.length - 1) throw new Error('図解の採用場面数が原稿と一致しません');
+  if (!quiz && !screen && images.size !== storyboard.scenes.length - 1) throw new Error('図解の採用場面数が原稿と一致しません');
   const pop = JSON.parse(readFileSync(join(packDir, 'pop-image.json'), 'utf8'));
   const cover = pop.revisions[design.coverRevision];
   if (cover.normalization?.mode !== 'full-frame-v1' || cover.normalization.sourceSha256 !== cover.generation.output?.sha256 ||

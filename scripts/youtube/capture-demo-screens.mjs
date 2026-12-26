@@ -1,27 +1,38 @@
 #!/usr/bin/env node
 /**
  * capture-demo-screens.mjs — 実演の動画パックの実画面を撮る。storyboard の visual.art.type=screen の場面ごとに、
- * art.capture（開くパスと操作）を新しいブラウザで順に行い、1150×640 の比で art.source（.tmp/media/ 配下）へ保存する。
- * ログインや保存済みのブラウザは使わない。撮ったあと render-longform で描く。
+ * art.capture（開くパスと操作）を新しいブラウザで順に行い、1150×640 の比で art.source（.tmp/media/ 配下）へ保存し、
+ * 撮影元のパスと画像の sha を pop-image.json の screenCaptures に記録する（欠けや食い違いは描画と関門が止める）。
+ * ログインや保存済みのブラウザは使わない。
  *
- * Usage: node scripts/youtube/capture-demo-screens.mjs --pack-dir content/sns/video-packs/{exam}/{slug} [--base http://localhost:3034]
+ * 本番で撮り直す手順（--pack-dir を省くと実画面を持つ全パック）:
+ *   npm run capture-demo-screens -- --base https://doboku-note.com
+ *   → パックごとに video-factory の render → 全場面シートの画面確認（video-review）→ audio-check → wire → gate
+ *
+ * Usage: npm run capture-demo-screens -- [--pack-dir content/sns/video-packs/{exam}/{slug}] [--base http://localhost:3034]
  */
-import { mkdirSync, readFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import { parseCliArgs } from '../lib/cli-args.mjs';
+import { readJson, writeJson } from '../lib/json-io.mjs';
+import { screenCaptureHash } from '../lib/longform-pop-images.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 
 const args = parseCliArgs({ 'pack-dir': { type: 'string' }, base: { type: 'string', default: 'http://localhost:3034' } });
-if (!args.packDir) throw new Error('--pack-dir が必要');
-const board = JSON.parse(readFileSync(resolve(REPO_ROOT, args.packDir, 'storyboard.json'), 'utf8'));
-const shots = board.scenes.filter((s) => s.visual?.art?.type === 'screen');
+const PACKS = 'content/sns/video-packs';
+const screenScenes = (dir) => readJson(REPO_ROOT, `${dir}/storyboard.json`).scenes.filter((s) => s.visual?.art?.type === 'screen');
+const dirs = args.packDir ? [args.packDir] : readdirSync(resolve(REPO_ROOT, PACKS), { withFileTypes: true }).filter((d) => d.isDirectory())
+  .flatMap((exam) => readdirSync(resolve(REPO_ROOT, PACKS, exam.name)).map((work) => join(PACKS, exam.name, work)))
+  .filter((dir) => existsSync(resolve(REPO_ROOT, dir, 'storyboard.json')) && screenScenes(dir).length);
+const shots = dirs.flatMap((dir) => screenScenes(dir).map((scene) => ({ dir, scene })));
 if (!shots.length) { console.error('撮る場面が 0 件'); process.exit(2); }
 
 const VIEW = { width: 640, height: 1400 };
 const browser = await chromium.launch();
 try {
-  for (const scene of shots) {
+  for (const { dir, scene } of shots) {
     const { source, capture } = scene.visual.art;
     if (!source.startsWith('.tmp/media/')) throw new Error(`${scene.sceneId}: source は .tmp/media/ 配下`);
     const context = await browser.newContext({ viewport: VIEW, deviceScaleFactor: 2, reducedMotion: 'reduce' });
@@ -48,6 +59,13 @@ try {
     const out = resolve(REPO_ROOT, source);
     mkdirSync(dirname(out), { recursive: true });
     await page.screenshot({ path: out, clip, fullPage: true });
+    const file = `${dir}/pop-image.json`;
+    const pop = existsSync(resolve(REPO_ROOT, file)) ? readJson(REPO_ROOT, file) : {};
+    (pop.screenCaptures ??= {})[scene.sceneId] = {
+      base: args.base, path: capture.path, source, captureSha256: screenCaptureHash(capture),
+      sha256: createHash('sha256').update(readFileSync(out)).digest('hex'), capturedAt: new Date().toISOString(),
+    };
+    writeJson(REPO_ROOT, file, pop);
     console.log(`✓ ${scene.sceneId} → ${source}`);
     await context.close();
   }

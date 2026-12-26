@@ -14,7 +14,7 @@ import { generateWithCodexAsync } from './codex-image.mjs';
 import { resolveVaultRoot, vaultAbsFor } from './drive-vault.mjs';
 import { readJson, writeJson } from './json-io.mjs';
 import { normalizeLearningFrame } from './learning-frame.mjs';
-import { isQuizPack, popNarrationHash, popSceneHash, popSceneHashMatches, requirePopDiagramStandard } from './longform-pop-images.mjs';
+import { isQuizPack, isScreenDemoBoard, popNarrationHash, popSceneHash, popSceneHashMatches, requirePopDiagramStandard } from './longform-pop-images.mjs';
 import { coverInputDigest } from './youtube-approved-cover.mjs';
 import { examPalette, loadImageRules } from './image-rules.mjs';
 
@@ -110,9 +110,10 @@ export function buildPlan(root, pack, { scope = 'all', date, refs = fileRef } = 
   if (!/^\d{8}$/.test(date ?? '')) throw new Error('date は YYYYMMDD');
   if (!['all', 'cover'].includes(scope)) throw new Error('scope は all か cover');
   const dir = packDirOf(pack);
-  if (isQuizPack(join(root, dir))) scope = 'cover'; // 一問一答の本文はデータから組む
   const exam = pack.split('/')[0];
   const board = readJson(root, `${dir}/storyboard.json`);
+  // 一問一答の本文はデータから、実画面の実演の本文は撮影と締めの型から組む
+  if (isQuizPack(join(root, dir)) || isScreenDemoBoard(board)) scope = 'cover';
   const spec = readJson(root, `${dir}/cover-design.json`).covers?.longform;
   if (!spec) throw new Error(`${pack}: cover-design.json に longform が無い`);
   const prior = new Map((readPlan(root, pack)?.items ?? []).map((i) => [i.id, i]));
@@ -348,8 +349,9 @@ export async function adoptPlan(root, pack, { now }) {
     pop.activeBodyRevision = plan.revision;
   }
   const quiz = isQuizPack(join(root, dir));
-  if (!quiz && !pop.activeBodyRevision) throw new Error('本文の採用済み改訂が無い。scope all で作る');
-  board.imageDesign = quiz ? { mode: 'codex-pop', scope: 'cover', coverRevision: plan.coverRevision, layout: 'quiz' } : { mode: 'codex-pop', scope: 'all-body', revision: pop.activeBodyRevision, coverRevision: plan.coverRevision, layout: 'diagram-led' };
+  const screen = !quiz && isScreenDemoBoard(board) && !pop.activeBodyRevision;
+  if (!quiz && !screen && !pop.activeBodyRevision) throw new Error('本文の採用済み改訂が無い。scope all で作る');
+  board.imageDesign = quiz || screen ? { mode: 'codex-pop', scope: 'cover', coverRevision: plan.coverRevision, layout: quiz ? 'quiz' : 'screen-demo' } : { mode: 'codex-pop', scope: 'all-body', revision: pop.activeBodyRevision, coverRevision: plan.coverRevision, layout: 'diagram-led' };
   // 図解表紙（人物なし）から POP 表紙へ移すときも、描画が読む character を欠かさない
   const nextSpec = { character: { pose: 'pop-explaining', frame: 'waist' }, ...spec, design: 'pop-poster-v3', layout: 'diagram-led' };
   const { approvedImage: _old, ...input } = nextSpec;
