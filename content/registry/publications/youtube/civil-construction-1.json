@@ -415,7 +415,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "niji-happyo-kakunin",
-      "status": "uploaded_private",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#shorts/niji-happyo-kakunin",
       "relatedTo": "civil-construction-1/c1-juken-junjo-2027/youtube.longform",
       "media": {
@@ -440,7 +440,8 @@
       },
       "times": {
         "rendered": "2026-12-26T05:00:08.883Z",
-        "uploaded": "2026-12-26T05:03:59.260Z"
+        "uploaded": "2026-12-26T05:03:59.260Z",
+        "scheduled": "2026-12-26T05:05:34.258Z"
       },
       "delivery": {
         "inputSha256": "6ee3116c78e9190947125f7e689e3bd77e074ce77034ba383915d323964322ac",
@@ -457,7 +458,10 @@
           "https://i9.ytimg.com/vi/3xTvl6g9vTU/maxresdefault.jpg?sqp=CNCTvdkG&rs=AOn4CLBirjYYVGVwuLlw8lNALCFt8ynC7A",
           "https://i9.ytimg.com/vi/3xTvl6g9vTU/sardefault.jpg?sqp=CNCTvdkG&rs=AOn4CLDXeqoBhiU8E_uFmorDEvLLpMlIhA"
         ],
-        "thumbnailAcceptedAt": "2026-12-26T05:04:05.610Z"
+        "thumbnailAcceptedAt": "2026-12-26T05:04:05.610Z",
+        "scheduleRequestedAt": "2026-12-26T05:05:30.453Z",
+        "scheduleAt": "2027-01-05T07:30:00+09:00",
+        "scheduledVerifiedAt": "2026-12-26T05:05:34.258Z"
       },
       "platform": {
         "id": "3xTvl6g9vTU",
