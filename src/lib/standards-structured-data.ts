@@ -1,7 +1,8 @@
 import { standardChapterHeading } from '@/lib/standards-chapter-labels';
 import type { StandardChapter, StandardChapterSection } from '@/lib/standards-articles';
 import type { StandardDocument } from '@/lib/standards';
-import { standardArticleAnchor, standardSectionAnchor } from '@/lib/standards-heading-ids.mjs';
+import { createStandardHeadingIds } from '@/lib/standards-heading-ids.mjs';
+import { standardSectionPageRange } from '@/lib/standards-section-split.mjs';
 import { CONTACT_EMAIL, SITE_ORIGIN } from '@/config/site-identity.mjs';
 import { standardsChapterPath, standardsDocumentPath, standardsSectionPath } from '@/lib/route-paths';
 import { chapterHome } from '@/lib/standards-chapter-merge.mjs';
@@ -193,13 +194,17 @@ export function buildStandardChapterStructuredData(
     }
   }
   const articleKey = (article: object) => articleKeys.get(article) ?? { textKey: '', idSuffix: '' };
+  // url のアンカーは、そのページの本文の見出しと同じ順に ID を決める（節ページに分けた章は節ごとに 1 ページ）
+  const chapterPageIds = createStandardHeadingIds(chapter.chapterId);
 
   chapter.sections.forEach((section, sectionIndex) => {
     // 節ページに分けた章は、節・条の URL を節ページ側へ向ける（章ページには本文が無い）
     const sectionPageUrl = chapter.splitBySection
       ? absoluteUrl(sectionPagePath(document, chapter, section.number))
       : null;
-    const sectionUrl = sectionPageUrl ?? `${chapterUrl}#${standardSectionAnchor(chapter.chapterId, section.number)}`;
+    const headingIds = sectionPageUrl ? createStandardHeadingIds(chapter.chapterId) : chapterPageIds;
+    const sectionUrl = sectionPageUrl ?? `${chapterUrl}#${headingIds(section.headingText).id}`;
+    const pages = standardSectionPageRange(chapter, sectionIndex);
     const sectionId = `${chapterUrl}#section-${chapter.bookNumber}-${chapter.chapterNumber}-${section.number}`;
     const articleRefs = section.articles.map((article) => ({
       '@id': `${chapterUrl}#clause-${articleKey(article).idSuffix}`,
@@ -211,8 +216,8 @@ export function buildStandardChapterStructuredData(
       name: section.headingText,
       identifier: `${chapter.bookNumber}-${chapter.chapterNumber}-${section.number}`,
       position: sectionIndex + 1,
-      pageStart: section.firstPage,
-      pageEnd: section.lastPage,
+      pageStart: pages.first,
+      pageEnd: pages.last,
       url: sectionUrl,
       isPartOf: { '@id': chapterId },
       ...(articleRefs.length > 0 ? { hasPart: articleRefs } : {}),
@@ -228,7 +233,7 @@ export function buildStandardChapterStructuredData(
         identifier: article.number,
         position: articleIndex + 1,
         pageStart: article.page,
-        url: `${sectionPageUrl ?? chapterUrl}#${standardArticleAnchor(article.number)}`,
+        url: `${sectionPageUrl ?? chapterUrl}#${headingIds(article.headingText).id}`,
         isPartOf: { '@id': sectionId },
         ...(text ? { text } : {}),
       });
@@ -246,7 +251,7 @@ export function buildStandardChapterStructuredData(
       identifier: article.number,
       position: articleIndex + 1,
       pageStart: article.page,
-      url: `${chapterUrl}#${standardArticleAnchor(article.number)}`,
+      url: `${chapterUrl}#${chapterPageIds(article.headingText).id}`,
       isPartOf: { '@id': chapterId },
       ...(text ? { text } : {}),
     };

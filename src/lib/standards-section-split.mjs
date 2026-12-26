@@ -82,3 +82,16 @@ export function sectionPageMarkdown(lines) {
 export function standardSectionPath(document, chapter, sectionNumber) {
   return `/standards/${document.agencyId}/${document.documentId}/${chapter.chapterId}-${sectionNumber}`;
 }
+
+/**
+ * 節が原本の何ページにわたるか。manifest の lastPage は最後の見出しのページなので、
+ * 表示は「次の節の始まるページ」（同じページで切り替わることがある）か章の最終ページまでとする。
+ * 節ページと、章・節の構造化データが同じものを使う（DN-1550）。
+ * @param {{ firstPage: number, lastPage: number, sections: { firstPage: number }[] }} chapter
+ * @param {number} index
+ */
+export function standardSectionPageRange(chapter, index) {
+  const first = chapter.sections[index]?.firstPage ?? chapter.firstPage;
+  const next = chapter.sections[index + 1];
+  return { first, last: next ? next.firstPage : chapter.lastPage };
+}
