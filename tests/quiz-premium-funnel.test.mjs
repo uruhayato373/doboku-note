@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildSync } from 'esbuild';
-import { summarizeQuizPremiumFunnel } from '../scripts/lib/quiz-premium-funnel.mjs';
+import { renderQuizPremiumFunnelMarkdown, summarizeQuizPremiumFunnel, summarizeQuizStages } from '../scripts/lib/quiz-premium-funnel.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 
 
@@ -24,7 +24,7 @@ test('イベント契約は exam / placement / mode の列挙値だけを送る'
   assert.deepEqual(QUIZ_FUNNEL_EVENTS, [
     'quiz_start', 'quiz_complete', 'review_start', 'premium_view',
     'premium_intent', 'email_interest', 'line_interest', 'note_cta_click',
-    'quiz_second_complete', 'written_guide_click',
+    'quiz_second_complete', 'written_guide_click', 'quiz_first_answer',
   ]);
   const { QUIZ_FUNNEL_EVENT_NAMES } = await import('../scripts/lib/quiz-premium-funnel.mjs');
   assert.deepEqual(QUIZ_FUNNEL_EVENT_NAMES, [...QUIZ_FUNNEL_EVENTS], '送る側と集める側のイベント名が同じ');
@@ -90,4 +90,18 @@ test('定期計測workflowが取得と判定を連続実行する', () => {
   const reportIndex = workflow.indexOf('node scripts/reports/report-quiz-premium-funnel.mjs');
   assert.ok(fetchIndex >= 0, 'GA4取得がworkflowにない');
   assert.ok(reportIndex > fetchIndex, '判定は取得後に実行する');
+});
+
+test('段の人数: 行が無いとき、0人・計測前の版・取得していないを分ける', () => {
+  const of = (rows, startDate, endDate, event) => summarizeQuizStages(rows, { startDate, endDate }).find((s) => s.event === event);
+  const rows = [{ eventName: 'quiz_start', totalUsers: 2, eventCount: 2 }];
+  assert.equal(of(rows, '2026-11-27', '2026-12-24', 'quiz_start').users, 2);
+  assert.deepEqual([of(rows, '2026-11-27', '2026-12-24', 'quiz_complete').users, of(rows, '2026-11-27', '2026-12-24', 'quiz_complete').reason], [0, null]);
+  assert.deepEqual([of(rows, '2026-11-27', '2026-12-24', 'quiz_first_answer').users, of(rows, '2026-11-27', '2026-12-24', 'quiz_first_answer').reason], [null, 'この期間は送っていない版']);
+  assert.equal(of(rows, '2026-12-20', '2027-01-16', 'quiz_first_answer').users, null);
+  assert.equal(of(rows, '2026-12-27', '2027-01-23', 'quiz_first_answer').users, 0);
+  assert.equal(of(undefined, '2026-11-27', '2026-12-24', 'quiz_start').reason, '取得していない');
+  const md = renderQuizPremiumFunnelMarkdown(summarizeQuizPremiumFunnel(snapshot(2, 0, 0)));
+  assert.match(md, /## 1級土木[\s\S]*## 技術士一次/);
+  assert.match(md, /\| 開始 \| — \| 取得していない \|/, '一次の行が無い記録を0人にしない');
 });

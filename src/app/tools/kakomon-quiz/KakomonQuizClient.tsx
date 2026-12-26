@@ -694,6 +694,7 @@ function QuizRunner({
   const [scoredAnswered, setScoredAnswered] = useState(resume.scored);
   const [finished, setFinished] = useState(resume.finished);
   const completionRecorded = useRef(false);
+  const firstAnswerRecorded = useRef(false);
 
   const q = questions[idx]!;
   const isScorable = q.correct != null;
@@ -701,6 +702,11 @@ function QuizRunner({
 
   function choose(num: number) {
     if (answered) return;
+    // 開いただけで離れた人と、1 問は解いた人を分ける（出題 1 回につき 1 度だけ・解答の中身は送らない）
+    if (!firstAnswerRecorded.current) {
+      firstAnswerRecorded.current = true;
+      event(buildQuizFunnelEvent("quiz_first_answer", { exam: config.exam, placement: "quiz_menu", mode: modeKind }));
+    }
     if (q.correct == null) {
       setSelected(num);
       setAnswered(true);
