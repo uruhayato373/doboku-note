@@ -81,6 +81,7 @@
     "build-pillar-exam-questions": "node scripts/build/build-pillar-exam-questions.mjs",
     "build-popular-pages": "node scripts/build/build-popular-pages.mjs",
     "build-quiz-data": "node scripts/build/build-quiz-data.mjs",
+    "capture-demo-screens": "node scripts/youtube/capture-demo-screens.mjs",
     "build-ios-quiz-bundle": "node scripts/build/build-ios-quiz-bundle.mjs",
     "build-svg-catalog": "node scripts/build/build-svg-catalog.mjs",
     "build-takuitsu-pdf": "node scripts/build/build-takuitsu-pdf.mjs",
