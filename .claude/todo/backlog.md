@@ -1695,6 +1695,16 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
 
+### [DN-1557] X のブックマーク収集が x.com/i/bookmarks への遷移で失敗する
+タグ: [領域:SNS] [種類:不具合] [起票:2026-12-26]
+
+週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の x-bookmarks 段が、https://x.com/i/bookmarks への遷移で net::ERR_HTTP_RESPONSE_CODE_FAILURE になり失敗した。X のログインは blocked（運営者対応待ち）。ブックマークの判定（/x-bookmarks）の入力が今週は足されていない。
+
+**次**: 運営者が X のログインと凍結対策を対応したあと、auth:status で状態を確かめて土曜の収集の x-bookmarks 段を再実行する（ログインは auth:login だけで行う）。
+
+**完了条件**: x-bookmarks 段が failed にならず、data/x/bookmarks.json に新しい行が足される。
+
+
 ### [DN-1553] note の週次の照合が、取得できなかったものを合格や警告に数える
 タグ: [領域:管理] [種類:不具合] [起票:2026-12-26]
 
