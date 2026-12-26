@@ -415,7 +415,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "niji-happyo-kakunin",
-      "status": "rendered",
+      "status": "uploaded_private",
       "copy": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#shorts/niji-happyo-kakunin",
       "relatedTo": "civil-construction-1/c1-juken-junjo-2027/youtube.longform",
       "media": {
@@ -439,13 +439,38 @@
         "contentSha256": "779f0fb1bc887b63146e975d24fc5979abdd86980ca51336d5099cb08b04ee40"
       },
       "times": {
-        "rendered": "2026-12-26T05:00:08.883Z"
+        "rendered": "2026-12-26T05:00:08.883Z",
+        "uploaded": "2026-12-26T05:03:59.260Z"
       },
       "delivery": {
         "inputSha256": "6ee3116c78e9190947125f7e689e3bd77e074ce77034ba383915d323964322ac",
         "marker": "dn-single-2ad8a3353cef844baf3924b635bb38acf449e829",
         "uploadRequestedAt": "2026-12-26T05:01:10.936Z",
-        "videoId": "3xTvl6g9vTU"
+        "videoId": "3xTvl6g9vTU",
+        "processedAt": "2026-12-26T05:03:58.654Z",
+        "thumbnailRequestedAt": "2026-12-26T05:03:59.302Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/3xTvl6g9vTU/default.jpg?sqp=CNCTvdkG&rs=AOn4CLBhsY9ok0oDiPlODVv3UYLy67c2Dg",
+          "https://i9.ytimg.com/vi/3xTvl6g9vTU/mqdefault.jpg?sqp=CNCTvdkG&rs=AOn4CLBp7uM7spJKqSSv1XLEeipatCn9RA",
+          "https://i9.ytimg.com/vi/3xTvl6g9vTU/hqdefault.jpg?sqp=CNCTvdkG&rs=AOn4CLDsOVXKWB4Gn7_aFmi6EihkfjMIHA",
+          "https://i9.ytimg.com/vi/3xTvl6g9vTU/sddefault.jpg?sqp=CNCTvdkG&rs=AOn4CLBaQoiRrG32N0D3XZvH1FHPVxfODA",
+          "https://i9.ytimg.com/vi/3xTvl6g9vTU/maxresdefault.jpg?sqp=CNCTvdkG&rs=AOn4CLBirjYYVGVwuLlw8lNALCFt8ynC7A",
+          "https://i9.ytimg.com/vi/3xTvl6g9vTU/sardefault.jpg?sqp=CNCTvdkG&rs=AOn4CLDXeqoBhiU8E_uFmorDEvLLpMlIhA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T05:04:05.610Z"
+      },
+      "platform": {
+        "id": "3xTvl6g9vTU",
+        "url": "https://www.youtube.com/watch?v=3xTvl6g9vTU",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#shorts/niji-happyo-kakunin"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T05:04:05.610Z"
       }
     },
     {
