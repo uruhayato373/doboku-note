@@ -56,3 +56,7 @@ test('結果の教材: 収録内は PDF、上下水道部門と収録外の年�
   assert.equal(mixed.product, 'pdf');
   assert.match(mixed.notice, /収録していない年度/);
 });
+
+test('演習の下の商品カードにも、専門科目が建設部門向けである注記を出す', () => {
+  assert.match(read('src/app/tools/kakomon-quiz/pe-first-stage/page.tsx'), /notice="[^"]*上下水道部門の専門科目は含みません/);
+});

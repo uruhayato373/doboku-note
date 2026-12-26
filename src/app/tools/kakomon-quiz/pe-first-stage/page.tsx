@@ -126,7 +126,8 @@ export default function PeFirstStageQuizPage() {
           ctaLabel="quiz-pe-first-stage-r08-answers"
         />
       </div>
-      <QuizNoteProducts products={NOTE_PRODUCTS} placement="tools-kakomon-quiz-pe-first-stage" />
+      <QuizNoteProducts products={NOTE_PRODUCTS} placement="tools-kakomon-quiz-pe-first-stage"
+        notice="次の教材の専門科目は建設部門向けです。上下水道部門の専門科目は含みません。" />
       {/* 転職の案内（ページ末に 1 枠。案件は配置ルール） */}
       <AffiliateSlot page={{ pageKind: "tool" }} slot="tool-end" className={`${READING_CONTAINER} pb-10`} />
     </PageShell>
