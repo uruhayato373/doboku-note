@@ -1,12 +1,35 @@
 {
-  "measuredAt": "2026-12-19",
-  "inspected": 734,
-  "target": 734,
+  "measuredAt": "2026-12-26",
+  "inspected": 740,
+  "target": 740,
   "fetchFail": 0,
-  "satisfied": 734,
-  "missingPromised": [],
+  "satisfied": 739,
+  "missingPromised": [
+    {
+      "noteId": "n1fcaf65dc75b",
+      "title": "技術士 口頭試験対策（全部門共通）— 令和8年度 改訂コンピテンシー対応の想定問答と、部門別の当てはめ例",
+      "live": 1,
+      "want": 2,
+      "pdfs": [
+        "content/note/技術士建設部門/magazines/口頭試験対策-全部門共通/技術士口頭試験対策-全部門共通-想定24問.pdf",
+        "content/note/技術士建設部門/magazines/口頭試験対策-全部門共通/技術士口頭試験対策-全部門共通-想定32問.pdf"
+      ]
+    }
+  ],
   "missingSilent": [],
-  "missing": [],
+  "missing": [
+    {
+      "noteId": "n1fcaf65dc75b",
+      "title": "技術士 口頭試験対策（全部門共通）— 令和8年度 改訂コンピテンシー対応の想定問答と、部門別の当てはめ例",
+      "live": 1,
+      "want": 2,
+      "pdfs": [
+        "content/note/技術士建設部門/magazines/口頭試験対策-全部門共通/技術士口頭試験対策-全部門共通-想定24問.pdf",
+        "content/note/技術士建設部門/magazines/口頭試験対策-全部門共通/技術士口頭試験対策-全部門共通-想定32問.pdf"
+      ],
+      "promises": true
+    }
+  ],
   "reverified": [
     {
       "noteId": "nc6c8bb7fb7d3",
@@ -18,9 +41,9 @@
   "recoveredInConfirm": [],
   "measurement": {
     "method": "public-api-with-author-fallback",
-    "apiSatisfied": 734,
-    "browserTargets": 0,
-    "browserInspected": 0,
+    "apiSatisfied": 739,
+    "browserTargets": 1,
+    "browserInspected": 1,
     "apiMeasurements": [
       {
         "noteId": "nc2a33b52a2f7",
@@ -2818,9 +2841,39 @@
         "want": 1
       },
       {
-        "noteId": "n1fcaf65dc75b",
+        "noteId": "n0e4344657700",
         "live": 1,
         "want": 1
+      },
+      {
+        "noteId": "n40a315190fcf",
+        "live": 1,
+        "want": 1
+      },
+      {
+        "noteId": "n7525e8b31c5a",
+        "live": 1,
+        "want": 1
+      },
+      {
+        "noteId": "necdfe4e6ca0f",
+        "live": 1,
+        "want": 1
+      },
+      {
+        "noteId": "n1d9c77b9f540",
+        "live": 1,
+        "want": 1
+      },
+      {
+        "noteId": "n81eed6bfbebf",
+        "live": 1,
+        "want": 1
+      },
+      {
+        "noteId": "n1fcaf65dc75b",
+        "live": 1,
+        "want": 2
       },
       {
         "noteId": "n5bc0bcde96ac",

@@ -1027,3 +1027,36 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
   - 登録済みから脱落した 22 件は次回 batch で戻るかを追う。2 回連続で crawled のままなら civil-construction-1 の textbook 群を個別に点検
 - **異常フラグ**: なし（ratio 91.8% ≥ 60%・前回比 +5.4pt・discovered 3.7% ≤ 20%・hygiene 0・inspected = sitemap・results 減少なし）
 - **注記**: 自動生成（gsc-index-auditor の診断）・最終決定は人間。前回 batch は git（3e16c34b0）から取り出して比較。canonical 不一致 40 件のうち kinki の件数と二重 URL の実在は未確認。URL ごとの検査日に 12-16 が混在
+
+### 2026-12-26（週次・自動レビュー）
+
+- **観測**: GSC page/query 11-24〜12-21（2,873 / 5,047 行・打ち切りなし）・GA4 11-27〜12-24・ダイジェスト W51（12-14〜12-20）。P1/P2/P3/P6 上位該当 0・P7 4 件・急落 1 件・P4 2 件・P5 4 件＋新規語・収益導線 3 件。週クリック 361 は基線比 -94% だが、基線が r08 解答速報の山を含むため平常比ではない
+- **上位候補と推奨**
+  - P4 `/practice/formwork-removal-timing`（3 週目）: GA4 28 日 664 セッション・エンゲージ率 85%・GSC 順位 5.8／CTR 3.2%・CTA クリック率 0% → CTA 枠の現物確認のうえ OPP-00f0fed9d2 を 1 URL の CTA 実験で propose（メタは触らない）
+  - P4 `/practice/reading-civil-drawings`（266 セッション・75%）・`asphalt-pavement-control`（204・82%）→ 流入クエリと資格の紐づけを現物確認してから導線実験の要否を判断
+  - P5 孤児クエリ「施工体制台帳」: 表示 117・順位 39 → 受けるページの有無を前週 4 語（安全パトロール 108・工程管理曲線 52・制約理論 48・品質証明書 39、いずれもクリック 0）と 1 回で確認。新規ページは作らない
+  - 他 10 件 → improvements/2026-12-26.md
+- **トリアージ待ち**
+  - OPP-00f0fed9d2（formwork-removal-timing の CTA 0%）→ 実験 propose 候補
+  - OPP-d9b180b989（pe-first-stage r08-answers）・OPP-56112b0fc1（concrete-chief-engineer r08-answers）→ 却下（季節要因・前週裁定と同型）
+  - OPP-d4f409f073（concrete-engineer r08-answers・7054→59）→ 却下案。GA4 28 日 9,978 セッションと大きいため tail 収束を来週 1 回確認
+  - OPP-d770bbc20e・OPP-913d4092d5（concrete-chief-engineer トップ・essay）→ 保留（OPP-f4837710b0 と同系・年明け 2 週で再確認）
+  - OPP-9a77f81ae7・OPP-1d00e4fd6e（pe-first-stage の CTA 0%・期待効果小）→ 保留／OPP-ba3632c4e5（EXP-063 の要人手 2 件）→ defer 継続
+  - P4 2 件目・P5（施工体制台帳・マトリクス組織の表記ゆれ束）は OPP なし → 起票の要否を growth-triage で判断
+- **注記**: 自動生成・人間の上書き歓迎。前週窓との週次比・P5 の受けるページの有無・AdSense（P8）は未確認。流入落ち込みの主因は季節減に見えるが順位・アルゴリズム変動の現物確認は未実施
+
+### 2026-12-26（coverage・自動レビュー）
+
+- **観測**（batch 2026-12-24・history を正）: inspected 2,606 / sitemap 2,606（前回 2,471・+135）・indexed 2,399・ratio 92.1%（前回 12-18 の 91.8% から +0.3pt）・discovered-not-indexed 54（前回 92）・crawled-not-indexed 85（前回 28）・hygiene（404+redirect）0・other 68（前回 82。未認識 45・別 canonical 選択 23）。results 2,606 件で partial なし（12-23 の batch は partial の周回 1 回目で率に使わない）
+- **crawled 28→85 の中身**: 登録済みからの脱落 78・継続 6・新規 1。前回の crawled 28 のうち 22 件は登録済みへ復帰（civil-construction-1 textbook 5 件を含む）。資格別は pe-comprehensive-management 39・civil-construction-1 16・pe-first-stage 8・pe-construction 4・topics 6。2 回連続 crawled の代表 `/exam/concrete-diagnostician/primary/exercise-03`・`/exam/pe-comprehensive-management/keywords/lgbtq`・`.../keywords/linear-regression`（総数 6）
+- **新規 +135 の中身**: 登録 120（89%）。practice 96（登録 84・未認識 12）・pipe-work 19・building-construction 14・surveyor 5
+- **原因バケット**
+  - 権威性: 軽度に該当。discovered 2.1%（20% 以下）で前回から減少。crawled 85 は fetch 成功済みで品質評価による入れ替わり寄り。脱落 78 件の last_crawl は 12/16〜12/23 に集中
+  - 技術: 問題なし。fetch 失敗・robots 拒否・5xx の確定は 0。UNSPECIFIED 99 件は未クロール（discovered 54＋未認識 45）に一致
+  - hygiene: 軽度に該当。404・redirect・noindex は 0。canonical 不一致 23 件（前回 40）。代表 `/standards/kinki/hikkei/12-2`・`12-6`・`12-7` が `/hikkei/chapters/12-x` を正規と判定（kinki 8・tohoku reference 6・tohoku special 4・kyushu hikkei-common-10 4・shikoku 1）
+- **推奨アクション**
+  - 全体は静観（ratio 微増・discovered 減少・新規の 89% が登録済み）。crawled への入れ替わり 78 件は直近クロール直後に偏るため、次回 batch で連続 crawled になるかを追う
+  - 総監の crawled 39 件は判断マトリクスの運用ルールどおり `npm run search-growth:cem-plan` で再分類し、2 回連続未登録の URL だけを動かす（一括 noindex・メタ一括変更はしない）
+  - canonical 不一致: 前週から 2 週続く kinki hikkei の `/hikkei/12-xx` と `/hikkei/chapters/12-xx` の二重を現物（sitemap・ルーティング）で確認し、意図外なら sitemap 掲載 URL を正規側へ揃える修正を backlog に起票
+- **異常フラグ**: なし（ratio 92.1% ≥ 60%・前回比 +0.3pt・discovered 2.1% ≤ 20%・hygiene 0・inspected = sitemap・results +5.5%）
+- **注記**: 自動生成（gsc-index-auditor の診断）・最終決定は人間。前回 batch は git（df7d29b4a）から取り出して URL 単位で比較。脱落 78 件が実際の脱落か状態更新の遅れか、連続 crawled 6 件の残り 2 件・今回 crawled の textbook 7 件の URL、canonical 不一致のうち hikkei 12 件と kinki 8 件の差は未確認

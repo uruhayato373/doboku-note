@@ -2799,6 +2799,270 @@
         "closeFailed": [],
         "held": []
       }
+    },
+    {
+      "phase": "pre",
+      "only": null,
+      "host": "DAISUKEnoMac-mini.local",
+      "startedAt": "2026-12-26T00:31:01.594Z",
+      "finishedAt": "2026-12-26T01:27:37.041Z",
+      "stages": [
+        {
+          "id": "drive",
+          "title": "Drive の読み取り（note 同期の配布 PDF）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 13
+        },
+        {
+          "id": "auth",
+          "title": "ログインの確認と入り直し",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "auth-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 180
+        },
+        {
+          "id": "a8",
+          "title": "A8 の成果（前月と当月）",
+          "status": "warn",
+          "reason": "1/4 本目（a8-ui:fetch -- --month 2026-11 --reports site-summary,program-detail,period-monthly,result-detail --site-filter self）: manifest: data/a8/ui/2026-12-26T00-34-53Z/manifest.json",
+          "exits": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "a8-report-due",
+              "exit": 0
+            },
+            {
+              "id": "a8-ui-run",
+              "exit": 0
+            }
+          ],
+          "durationSec": 396
+        },
+        {
+          "id": "moshimo",
+          "title": "もしもの成果（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0
+          ],
+          "verify": [
+            {
+              "id": "moshimo-report-due",
+              "exit": 0
+            }
+          ],
+          "durationSec": 27
+        },
+        {
+          "id": "kdp",
+          "title": "KDP のロイヤリティ",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "kdp-report-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 97
+        },
+        {
+          "id": "note-traffic",
+          "title": "note のアクセス（月と 2026-12-14〜2026-12-20）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 58
+        },
+        {
+          "id": "note-sales",
+          "title": "note の売上",
+          "status": "failed",
+          "reason": "scripts/lib/sales-normalize.mjs の SINGLE_ARTICLE_TITLE_RULES に題名と productId（sales-product-map の命名規則）を 1 行足して再実行する",
+          "exits": [
+            9
+          ],
+          "verify": [
+            {
+              "id": "sales-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 16
+        },
+        {
+          "id": "coconala",
+          "title": "ココナラの取引・出品分析・売上履歴",
+          "status": "failed",
+          "reason": "- DM 10497689: 既読の問い合わせ （対象商品不明） / 記録を commit できず退避した（4 ファイル・/Users/mini/Library/Logs/doboku-note/weekly-collect-setaside-20261226T005158-coconala）: commit が検査で落ちた: - ココナラに取引があるのに orders.json に記録がありません: room 18788264（coconala-pe-sokan-monthly / ¥5000 / 2026-12-23） / 運用・スキーマの真実源: .claude/knowledge/reference/coconala-operations.md / [pre-commit] check-coconala-orders で失敗（33 本目・70.1 秒）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "coconala-analytics",
+              "exit": 0
+            }
+          ],
+          "durationSec": 252
+        },
+        {
+          "id": "product-sales",
+          "title": "商品別の月次販売の台帳（前月と当月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [],
+          "durationSec": 3
+        },
+        {
+          "id": "business-records",
+          "title": "月の受取額と固定費の記録（前々月と前月）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1
+        },
+        {
+          "id": "gsc",
+          "title": "GSC の登録リクエスト 10 件と月次の理由別 CSV",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0
+          ],
+          "verify": [
+            {
+              "id": "gsc-ui-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-indexing-due",
+              "exit": 0
+            },
+            {
+              "id": "gsc-ui-run",
+              "exit": null,
+              "skipped": "この回は取得していない"
+            }
+          ],
+          "durationSec": 1
+        },
+        {
+          "id": "note-status",
+          "title": "note の公開状態・マガジン・題名と価格の照合（毎週）",
+          "status": "ok",
+          "reason": "",
+          "exits": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "verify": [],
+          "durationSec": 1133
+        },
+        {
+          "id": "note-audit",
+          "title": "note の全記事の照合（構造・タグ・本文・カード・導線。月 1 回）",
+          "status": "skipped",
+          "reason": "月 1 回（27 日ごと）の照合で、前回（2026-12-12）から 14 日。次は 2027-01-08 以降の土曜",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "note-public-view",
+          "title": "note の公開画面の照合（公開 API・全件）",
+          "status": "warn",
+          "reason": "[check-note-public-view] ✗ 読者から見て不整合 1 本（WARN 0）。スクリーンショット: /Users/mini/doboku-note/.claude/worktrees/weekly-collect/.tmp/note-public-view",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 488
+        },
+        {
+          "id": "x-bookmarks",
+          "title": "X のブックマーク（新しい分）",
+          "status": "failed",
+          "reason": "- navigating to \"https://x.com/i/bookmarks\", waiting until \"domcontentloaded\"",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 44
+        },
+        {
+          "id": "x-own-metrics",
+          "title": "X の自分の投稿の取得（いいね・リポスト・本文）",
+          "status": "skipped",
+          "reason": "twitter CLI（~/.local/bin/twitter）がこの Mac に無い（DN-1034）",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "x-reconcile",
+          "title": "X の予約の行を投稿済みへ結ぶ（照合）",
+          "status": "skipped",
+          "reason": "自分の投稿の一覧が更新されない（x-own-metrics を skip している）",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        },
+        {
+          "id": "competitors",
+          "title": "競合の公開データ（四半期）",
+          "status": "skipped",
+          "reason": "今の四半期の取得が済んでいる（note 2026-11-06・ココナラ 2026-10-01）",
+          "exits": [],
+          "verify": [],
+          "durationSec": 0
+        }
+      ],
+      "commit": {},
+      "leftover": [],
+      "browsers": {
+        "closed": [],
+        "closeFailed": [],
+        "held": []
+      }
     }
   ]
 }
