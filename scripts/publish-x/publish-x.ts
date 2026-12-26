@@ -389,6 +389,19 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
   const textbox = composer(page).locator("textarea").first();
   await textbox.waitFor({ state: "visible", timeout: 15000 });
 
+  // 日時は本文と画像より先に決める。本文が入った時点で必ず予約の状態になり（2026-04-18 の即時投稿の再発防止）、
+  // リンクのカードで画面が伸びて日時の小窓が画面の外に開くこともない（2026-12-26）。
+  if (scheduledDate) {
+    try {
+      await setSchedule(page, scheduledDate);
+    } catch (e) {
+      console.error(`🚨 予約の日時を決められない、投稿中止: ${e}`);
+      await saveScreenshot(page, `${label}-schedule-not-set`);
+      await discardComposer(page).catch(() => {});
+      return false;
+    }
+  }
+
   // 画像アップロード（テキスト入力より先に実行）
   if (tweet.imagePath) {
     const fileInput = composer(page).locator('input[type="file"]').first();
@@ -500,9 +513,9 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
 
   // 予約設定
   if (scheduledDate) {
-    // 日時の表示が指定と一致し、ボタンが「予約設定」に変わったときだけ先へ進む（2026-04-18 の即時投稿の再発防止）。
+    // 本文を入れたあとも予約の状態のままかを確かめる
     try {
-      await setSchedule(page, scheduledDate);
+      await assertScheduled(page, scheduleParts(scheduledDate).iso);
     } catch (e) {
       console.error(`🚨 予約モード未確認、投稿中止（即時投稿を回避）: ${e}`);
       await saveScreenshot(page, `${label}-schedule-mode-not-confirmed`);
@@ -521,7 +534,6 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
     // 名前が「予約設定」のボタンだけを押す（Ctrl+Enter は即時投稿にもなるので使わない）。
     // 書く画面が閉じたことを確かめ、閉じなければ保存失敗とみなす（2026-05-29 の偽成功の再発防止）。
     try {
-      await assertScheduled(page, scheduleParts(scheduledDate).iso);
       await composer(page).getByRole("button", { name: "予約設定", exact: true }).click();
       await composer(page).waitFor({ state: "hidden", timeout: 12000 });
     } catch (e) {

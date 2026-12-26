@@ -60,24 +60,25 @@ export async function discardComposer(page) {
   await dialog.waitFor({ state: 'hidden', timeout: 5000 });
 }
 
-/** 日時を決め、画面に出た予約の日時が指定と一致するところまで確かめる。違えば例外。 */
+/**
+ * 日時を決め、画面に出た予約の日時が指定と一致するところまで確かめる。違えば例外。
+ * 本文を入れる前に呼ぶ（リンクのカードで画面が伸びると、小窓が画面の外に開いて閉じる）。
+ */
 export async function setSchedule(page, date) {
   const want = scheduleParts(date);
+  const click = { timeout: 5000 };
+  await composer(page).getByRole('button', { name: 'ポストを予約', exact: true }).click(click);
   const picker = page.getByRole('dialog').filter({ has: page.locator('input[type="time"]') });
-  // リンクのカードが後から出ると画面が動き、小窓が開かない・閉じることがある。開いていないときだけ押し直す。
-  for (let i = 0; i < 3 && !(await picker.isVisible()); i++) {
-    await composer(page).getByRole('button', { name: 'ポストを予約', exact: true }).click();
-    await picker.waitFor({ state: 'visible', timeout: 4000 }).catch(() => {});
-  }
+  await picker.waitFor({ state: 'visible', timeout: 5000 });
   const month = picker.getByRole('button', { name: want.monthLabel, exact: true });
   for (let i = 0; i < 18 && !(await month.count()); i++) {
-    await picker.getByRole('button', { name: '翌月', exact: true }).click();
+    await picker.getByRole('button', { name: '翌月', exact: true }).click(click);
     await page.waitForTimeout(300);
   }
-  await picker.getByRole('button', { name: want.dayLabel, exact: true }).click();
-  await picker.locator('input[type="time"]').fill(want.time);
-  await picker.getByRole('button', { name: '予約設定', exact: true }).click();
-  await picker.waitFor({ state: 'hidden', timeout: 10000 });
+  await picker.getByRole('button', { name: want.dayLabel, exact: true }).click(click);
+  await picker.locator('input[type="time"]').fill(want.time, click);
+  await picker.getByRole('button', { name: '予約設定', exact: true }).click(click);
+  await picker.waitFor({ state: 'hidden', timeout: 5000 });
   await assertScheduled(page, want.iso);
 }
 
