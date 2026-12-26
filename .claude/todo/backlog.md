@@ -441,6 +441,16 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1555] 土曜の note 売上の収集が、題名が台帳に無いために失敗する
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
+
+週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の note-sales が止まり、sales.json を 1 バイトも書かなかった。note-sales-fetch は検算 OK（明細 9 件・¥37,640・差 0）のあと、2026-12-25 の「総監記述式で差がつく「5管理統合」の書き方｜令和7年度「少子高齢化」を題材に…」（content/note/技術士総監/記述式の書き方/article.md・utmCampaign: tankan-kijutsu-kakikata）の productId を引けずに ABORT した。ログ: ~/Library/Logs/doboku-note/weekly-review.log の note-sales 段。
+
+**次**: scripts/lib/sales-normalize.mjs の SINGLE_ARTICLE_TITLE_RULES に題名と productId（sales-product-map の命名規則）を 1 行足し、note-sales-fetch -- --month 2026-12 --commit を再実行する。再発防止に、公開済みの単品記事の題名が規則に無いときを公開の時点で検出できるか確かめる。
+
+**完了条件**: 次の土曜の収集で note-sales が failed にならず、2026-12 の note 売上が sales.json に入る。
+
+
 ### [DN-1554] 管理画面の KPI の合計・達成率と note の状態の件数が実際と食い違う
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
 
