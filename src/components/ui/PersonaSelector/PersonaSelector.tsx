@@ -24,7 +24,7 @@ import Eyebrow from '@/components/ui/Eyebrow/Eyebrow';
 const PERSONA_NAMES = {
   "general-contractor": "ゼネコン",
   "river-consultant": "河川コンサル",
-  "road-municipality": "道路発注者",
+  "road-municipality": "自治体 道路担当",
 } as const;
 
 type PersonaKey = keyof typeof PERSONA_NAMES;

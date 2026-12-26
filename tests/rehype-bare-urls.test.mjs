@@ -23,3 +23,7 @@ test('名前を付けたリンクは変えない', () => {
   rehypeBareUrls()(tree);
   assert.deepEqual(tree.children, [named]);
 });
+
+test('行き先の無い書きかけの URL はリンクにしない', () => {
+  assert.deepEqual(splitBareUrls('http://www.・・・、○○'), ['http://www.・・・、○○']);
+});
