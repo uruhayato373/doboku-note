@@ -26,6 +26,12 @@ export const TOOLS = [
     tag: "演習",
   },
   {
+    href: "/tools/oral-practice",
+    title: "技術士 口頭試験の模擬面接",
+    desc: "建設部門・総合技術監理部門の各3問を、質問・回答・掘り下げ・振り返りの順に時間を計って練習。録音はしません。",
+    tag: "演習",
+  },
+  {
     href: "/tools/juken-shikaku",
     title: "受験資格チェッカー",
     desc: "1級・2級土木施工管理技士の受験資格を、年齢・実務経験から判定。令和6年度〜の新受検資格に対応。",
@@ -129,6 +135,8 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'concrete-chief-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
   'concrete-chief-engineer-guide-essay': ['answer-rewrite'],
   'civil-construction-1-secondary-experience-writing-guide': ['keiken-charcount', 'answer-rewrite'],
+  'pe-construction-koutou-shiken': ['oral-practice'],
+  'pe-comprehensive-management-koutou-shiken': ['oral-practice'],
 };
 
 /** 資格の一覧ページに出すツール（記事ごとの対応は ARTICLE_TOOLS）。 */
