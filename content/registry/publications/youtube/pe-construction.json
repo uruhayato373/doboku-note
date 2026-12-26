@@ -1270,7 +1270,7 @@
       "work": "pe-goukaku-taikenki-80",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pe-construction/pe-goukaku-taikenki-80/youtube.longform/cover",
         "scene-001": "pe-construction/pe-goukaku-taikenki-80/youtube.longform/scene-001",
@@ -1339,6 +1339,9 @@
         "by": "policy",
         "at": "2026-12-26T08:42:53.481Z",
         "contentSha256": "424731aee57d2c376965994bf9e4ef4628955563614fca4756d6ddb300f03110"
+      },
+      "times": {
+        "rendered": "2026-12-26T08:43:29.837Z"
       }
     },
     {
