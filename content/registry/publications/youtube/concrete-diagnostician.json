@@ -4,6 +4,13 @@
   "exam": "concrete-diagnostician",
   "publications": [
     {
+      "id": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform",
+      "work": "cd-goukaku-go-shunin-shindanshi",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform",
       "work": "cd-mondai-b-kakikata",
       "account": "youtube:main",

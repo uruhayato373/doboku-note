@@ -3940,7 +3940,7 @@
         "reader": "仕事をしながら受かった人が、実際にどれくらい・どう勉強したのか分からない",
         "harm": "A（資格の取得）。合格という目標への近道を探している",
         "value": "公務員技術者24人の体験記を数えた結果を無料で示し、7つの型はサイトの記事へつなぐ",
-        "demand": "未検証。80本の技術士の集計（2027-01-22 公開）と同じ型で、先の結果を見て決められる",
+        "demand": "未検証。技術士の体験記80本の集計と同じ型で、先の結果を見て決められる",
         "evidence": [
           "content/site/civil-construction-1/guide-goukaku-pattern-koumuin/article.mdx"
         ],
@@ -5646,6 +5646,7 @@
     {
       "id": "y27-cd-kanban-next-1",
       "exam": "concrete-diagnostician",
+      "publicationId": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform",
       "title": "コンクリートの合格発表のあと 主任技士と診断士のどちらへ進むか",
       "action": "new",
       "slot": "cd-kanban-next-2027",

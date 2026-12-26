@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "packId": "cd-goukaku-go-shunin-shindanshi",
+  "exam": "concrete-diagnostician",
+  "title": "コンクリートの合格発表のあと｜次は主任技士か診断士か（講習の締切は2月1日）",
+  "audience": "コンクリート技士・主任技士の合格発表を見た人（受かった人も、結果が合わなかった人も）",
+  "pain": "次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかが分からない",
+  "promise": "仕事の向きと受験資格から進む先を1つ選び、診断士の講習と合格資格の登録の締切を押さえられる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/guide-difference-chief/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-chief-engineer/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "src/config/author.ts"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/pdf/shg_2026_tbk.pdf",
+      "title": "日本コンクリート工学会 コンクリート主任技士試験 2026年度 受験申込みの手引き"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/chart/gs_schedule.html",
+      "title": "日本コンクリート工学会 2026年度コンクリート技士・主任技士の資格取得までのスケジュール"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/shindan/pdf/shindan_announcement_20261106_a.pdf",
+      "title": "日本コンクリート工学会 2027年度コンクリート診断士講習eラーニングおよび試験のご案内"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/shindan/pdf/shindan_announcement_20261106_c.pdf",
+      "title": "日本コンクリート工学会 コンクリート診断士講習eラーニング Q&A"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx",
+    "campaign": "cd-goukaku-go-shunin-shindanshi"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 9,
+    "titleCandidates": [
+      "コンクリートの合格発表のあと｜次は主任技士か診断士か（講習の締切は2月1日）",
+      "【コンクリート診断士】講習の申込は2月1日まで｜技士・主任技士に受かった後の進み方",
+      "主任技士か診断士か｜合格発表のあとに申し込むもの（2027年）"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "つかみと締切",
+        "body": "診断士へ進むなら講習は2月1日まで。今回の合格者の登録申込は2月5日まで（予定）"
+      },
+      {
+        "at": "0:43",
+        "title": "あなたはどれ",
+        "body": "4つの立場から自分を選ぶ"
+      },
+      {
+        "at": "0:59",
+        "title": "進む先の違い",
+        "body": "つくる側と診る側・発注者の目線・公共工事の位置づけ"
+      },
+      {
+        "at": "2:07",
+        "title": "試験の中身と合格率",
+        "body": "出題の形・時間・合格率の読み方"
+      },
+      {
+        "at": "3:24",
+        "title": "受験資格",
+        "body": "診断士と主任技士の受験資格・もう一方への道"
+      },
+      {
+        "at": "5:33",
+        "title": "立場別の次の一手",
+        "body": "技士・主任技士・結果が合わなかった・未受験"
+      },
+      {
+        "at": "6:49",
+        "title": "費用",
+        "body": "診断士の講習と受験料・主任技士は2026年度の額"
+      },
+      {
+        "at": "7:13",
+        "title": "日程と申込の注意",
+        "body": "パソコンのみ・支払いまで・返金なし・講習の有効期間"
+      },
+      {
+        "at": "8:32",
+        "title": "進む先を1つ決める",
+        "body": "仕事の向きと受験資格で決め、2つの日付を書く"
+      }
+    ],
+    "free": [
+      "主任技士と診断士の比較と申込の日程",
+      "サイトの受験手順の記事"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "予定の日程は「予定」と言う。主任技士の2027年度の日付は言わない",
+      "合格率を易しさの順にしない。合格を保証しない",
+      "本人はコンクリート技士を持っていない。記録の無い体験は足さない"
+    ]
+  }
+}

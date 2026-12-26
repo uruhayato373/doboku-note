@@ -1,0 +1,975 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8,
+      "narration": "合格発表を見た人へ。診断士を2027年度に受ける人で、講習がまだなら、申込は2月1日までです。",
+      "caption": "診断士の講習の申込は2月1日まで",
+      "visual": {
+        "kind": "cover",
+        "heading": "次は主任技士か診断士か",
+        "items": [
+          "診断士の講習は2月1日締切"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "answer-two",
+      "start": 8,
+      "end": 19,
+      "narration": "今回、技士か主任技士に受かって診断士へ進むなら、講習の申込は2月1日まで。合格した資格の登録申込は、2月5日までの予定です。",
+      "caption": "講習は2月1日、登録申込は2月5日まで",
+      "visual": {
+        "kind": "sheet",
+        "heading": "診断士へ進む今回の合格者",
+        "sheetTitle": "2つの締切",
+        "rows": [
+          {
+            "label": "診断士の講習の申込",
+            "value": "2月1日まで",
+            "state": "focus"
+          },
+          {
+            "label": "合格した資格の登録申込",
+            "value": "2月5日まで（予定）",
+            "state": "focus"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "goal",
+      "start": 19,
+      "end": 30,
+      "narration": "この1本で、次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかを決めます。結果が合わなかった人の道も示します。",
+      "caption": "どちらへ進むか、何を申し込むか",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で決めること",
+        "items": [
+          "主任技士か、診断士か",
+          "いつまでに何を申し込むか",
+          "結果が合わなかった人の道"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "author",
+      "start": 30,
+      "end": 43,
+      "narration": "話すのは、元は自治体の土木職で、発注する側にいた者です。主任技士は2016年、診断士は2018年に取得しました。コンクリート技士は持っていません。",
+      "caption": "元発注者。主任技士と診断士を取得",
+      "visual": {
+        "kind": "points",
+        "heading": "作り手",
+        "items": [
+          "元・自治体の土木職（発注者）",
+          "コンクリート主任技士",
+          "コンクリート診断士"
+        ]
+      },
+      "sourceRef": "src/config/author.ts"
+    },
+    {
+      "sceneId": "which",
+      "start": 43,
+      "end": 59,
+      "narration": "まず、あなたはどれですか。一つ目、技士に受かった。二つ目、主任技士に受かった。三つ目、結果が合わなかった。四つ目、どちらも受けていない。後半で、それぞれの次の一手を示します。",
+      "caption": "4つの中から自分を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "あなたはどれですか",
+        "items": [
+          "技士に受かった",
+          "主任技士に受かった",
+          "結果が合わなかった",
+          "どちらも受けていない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "role",
+      "start": 59,
+      "end": 72,
+      "narration": "二つの違いは、ひと言で言うと、つくる側と診る側です。主任技士は、製造や工事の計画、管理、指導。診断士は、すでにある構造物の調査、診断、対策の提案です。",
+      "caption": "主任技士はつくる側、診断士は診る側",
+      "visual": {
+        "kind": "sheet",
+        "heading": "守備範囲の違い",
+        "sheetTitle": "どちらが上という話ではない",
+        "rows": [
+          {
+            "label": "主任技士",
+            "value": "計画・管理・指導（つくる側）",
+            "state": "done"
+          },
+          {
+            "label": "診断士",
+            "value": "調査・診断・対策（診る側）",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "work-chief",
+      "start": 72,
+      "end": 84,
+      "narration": "仕事で、配合や施工計画を考える、品質の不具合の原因を分析する、後輩を指導する。こうした場面が多いなら、主任技士の内容が近いでしょう。",
+      "caption": "つくる・管理する仕事なら主任技士",
+      "visual": {
+        "kind": "points",
+        "heading": "主任技士が近い仕事",
+        "items": [
+          "配合や施工計画を考える",
+          "不具合の原因を分析する",
+          "後輩や社内を指導する"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/guide-difference-chief/article.mdx"
+    },
+    {
+      "sceneId": "work-diag",
+      "start": 84,
+      "end": 94,
+      "narration": "ひび割れや剥がれを点検する、原因を推定する、補修の方法を選ぶ。こうした仕事が多いなら、診断士の内容が近くなります。",
+      "caption": "点検・診断の仕事なら診断士",
+      "visual": {
+        "kind": "points",
+        "heading": "診断士が近い仕事",
+        "items": [
+          "変状を点検する",
+          "原因を推定する",
+          "補修の方法を選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "owner-view",
+      "start": 94,
+      "end": 109,
+      "narration": "発注する側の目線も一つ。点検の報告書では、調査の項目が原因の推定に足りているか、判定が点検記録と食い違っていないかを見ます。診断士の学習は、この読み方とつながります。",
+      "caption": "報告書の根拠を読む力につながる",
+      "visual": {
+        "kind": "compare",
+        "heading": "点検の報告書の読み方",
+        "ngLabel": "結論だけ読む",
+        "okLabel": "根拠まで読む",
+        "rows": [
+          {
+            "label": "調査",
+            "ng": "結論の欄を見る",
+            "ok": "原因の推定に足りるかを見る"
+          },
+          {
+            "label": "判定",
+            "ng": "判定をそのまま受け取る",
+            "ok": "点検記録と食い違わないかを見る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "public",
+      "start": 109,
+      "end": 127,
+      "narration": "もう一つ。診断士は、国土交通省の登録資格です。橋、トンネル、道路土工構造物の点検と診断、合わせて8区分で、担当技術者の資格になっています。加点の有無や配点は業務ごとに違うので、入札公告で確かめます。",
+      "caption": "診断士は点検・診断の8区分に登録",
+      "visual": {
+        "kind": "sheet",
+        "heading": "国土交通省の登録資格（診断士）",
+        "sheetTitle": "点検と診断の担当技術者",
+        "rows": [
+          {
+            "label": "対象",
+            "value": "橋・トンネル・道路土工構造物",
+            "state": "done"
+          },
+          {
+            "label": "区分の数",
+            "value": "計8区分",
+            "state": "focus"
+          },
+          {
+            "label": "加点の有無",
+            "value": "入札公告で確かめる",
+            "state": "todo"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "format",
+      "start": 127,
+      "end": 140,
+      "narration": "次は試験の中身です。主任技士は、四肢択一と小論文。小論文は、令和2年度以降、1題です。診断士は、四肢択一と記述式で、記述は診断の問題を一題選びます。",
+      "caption": "どちらも択一と、書く問題がある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "試験の中身",
+        "sheetTitle": "どちらも書く問題がある",
+        "rows": [
+          {
+            "label": "主任技士",
+            "value": "四肢択一＋小論文（1題）",
+            "state": "done"
+          },
+          {
+            "label": "診断士",
+            "value": "四肢択一＋記述式（1題を選ぶ）",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "pass-line",
+      "start": 140,
+      "end": 151,
+      "narration": "どちらも、択一と書く問題のそれぞれで、基準点を超えることが条件です。択一が高くても、書く方が届かなければ合格になりません。",
+      "caption": "片方だけ高くても合格にならない",
+      "visual": {
+        "kind": "compare",
+        "heading": "合格の条件",
+        "ngLabel": "片方に寄せる",
+        "okLabel": "両方そろえる",
+        "rows": [
+          {
+            "label": "準備",
+            "ng": "択一だけを繰り返す",
+            "ok": "書く練習も並行する"
+          },
+          {
+            "label": "結果",
+            "ng": "書く方が届かないと不合格",
+            "ok": "それぞれで基準点を超える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "write-diff",
+      "start": 151,
+      "end": 164,
+      "narration": "書く内容も違います。主任技士は、自分の業務で何を判断したかを文章にします。診断士は、構造物の状態から、原因、調査、対策を筋道立てて書きます。",
+      "caption": "経験を書くか、状態を読んで書くか",
+      "visual": {
+        "kind": "points",
+        "heading": "書く問題で問われること",
+        "items": [
+          "主任技士：自分の業務の判断",
+          "診断士：変状の原因と調査",
+          "診断士：対策の筋道"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "hours",
+      "start": 164,
+      "end": 177,
+      "narration": "2026年度の試験時間は、技士が2時間、主任技士と診断士が3時間でした。参考に、診断士は受験の前に講習があり、2027年度の講習は約9時間です。",
+      "caption": "主任技士・診断士の試験は3時間",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2026年度の試験時間",
+        "sheetTitle": "2027年度の講習は約9時間",
+        "rows": [
+          {
+            "label": "技士",
+            "value": "2時間",
+            "state": "done"
+          },
+          {
+            "label": "主任技士",
+            "value": "3時間",
+            "state": "done"
+          },
+          {
+            "label": "診断士",
+            "value": "3時間",
+            "state": "focus"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "rate",
+      "start": 177,
+      "end": 191,
+      "narration": "合格率です。直近5年度で、技士は30.4から31.9パーセント。主任技士は13.0から13.8パーセント。診断士は15.7から17.7パーセントでした。",
+      "caption": "直近5年度の合格率（受験者比）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "直近5年度の合格率",
+        "sheetTitle": "合格者÷受験者",
+        "rows": [
+          {
+            "label": "技士（2021〜2025）",
+            "value": "30.4〜31.9％",
+            "state": "done"
+          },
+          {
+            "label": "主任技士（2021〜2025）",
+            "value": "13.0〜13.8％",
+            "state": "done"
+          },
+          {
+            "label": "診断士（2022〜2026）",
+            "value": "15.7〜17.7％",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "rate-read",
+      "start": 191,
+      "end": 204,
+      "narration": "この数字を、やさしい順に並べて読まないでください。受験資格も出題の形も違い、受けている人の集まりが別です。診断士の方が高いから楽、とは言えません。",
+      "caption": "受験者が違うので、順位にしない",
+      "visual": {
+        "kind": "compare",
+        "heading": "合格率の読み方",
+        "ngLabel": "早合点",
+        "okLabel": "正しい読み方",
+        "rows": [
+          {
+            "label": "比べ方",
+            "ng": "高い方が楽",
+            "ok": "受ける人の集まりが違う"
+          },
+          {
+            "label": "使い方",
+            "ng": "率で進む先を決める",
+            "ok": "仕事の向きで決める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/guide-difference-chief/article.mdx"
+    },
+    {
+      "sceneId": "elig-date",
+      "start": 204,
+      "end": 218,
+      "narration": "受験資格です。診断士は、2027年5月1日の時点で、指定の資格を「登録」しているか、学歴と実務経験の条件を満たすことが必要です。そのうえで講習を受けます。",
+      "caption": "5月1日時点の「登録」か、学歴と経験",
+      "visual": {
+        "kind": "sheet",
+        "heading": "診断士の受験資格",
+        "sheetTitle": "基準日は2027年5月1日",
+        "rows": [
+          {
+            "label": "道A",
+            "value": "指定の資格を登録している",
+            "state": "focus"
+          },
+          {
+            "label": "道B",
+            "value": "科目の履修と卒業＋実務経験",
+            "state": "done"
+          },
+          {
+            "label": "どちらも",
+            "value": "講習の受講が必須",
+            "state": "todo"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "register",
+      "start": 218,
+      "end": 231,
+      "narration": "落とし穴はここです。1月に合格しただけでは、登録した人になりません。今回の合格者の登録申込は2月5日まで、登録証の交付は4月1日の予定です。",
+      "caption": "合格の後に、登録申込が必要",
+      "visual": {
+        "kind": "sheet",
+        "heading": "今回の合格者の流れ（予定）",
+        "sheetTitle": "2026年度の技士・主任技士",
+        "rows": [
+          {
+            "label": "合否の確認",
+            "value": "1月15日",
+            "state": "done"
+          },
+          {
+            "label": "登録申込",
+            "value": "2月5日まで",
+            "state": "focus"
+          },
+          {
+            "label": "登録証の交付",
+            "value": "4月1日",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "both",
+      "start": 231,
+      "end": 247,
+      "narration": "期間内に登録を申し込めば、4月に登録証が交付され、5月1日の基準日に間に合う日程です。ほかの指定資格の登録も、学歴の道もない人は、この登録申込が必要です。講習の申込は別の手続きです。",
+      "caption": "ほかの道が無ければ、登録申込が必要",
+      "visual": {
+        "kind": "compare",
+        "heading": "診断士を受けるための手続き",
+        "ngLabel": "受けられない",
+        "okLabel": "済ませる手続き",
+        "rows": [
+          {
+            "label": "登録",
+            "ng": "指定資格の登録も学歴の道も無い",
+            "ok": "今回の合格分の登録申込"
+          },
+          {
+            "label": "講習",
+            "ng": "講習を受けていない",
+            "ok": "講習の申込"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "elig-other",
+      "start": 247,
+      "end": 260,
+      "narration": "指定の資格はほかにもあります。一級建築士、技術士の建設部門、RCCMの鋼構造及びコンクリートなどです。全部の区分は、JCIの案内で確かめてください。",
+      "caption": "指定の資格はほかにもある",
+      "visual": {
+        "kind": "points",
+        "heading": "指定の資格の例",
+        "items": [
+          "一級建築士",
+          "技術士（建設部門）",
+          "RCCM（鋼構造及びコンクリート）",
+          "全区分はJCIの案内で確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "elig-doboku",
+      "start": 260,
+      "end": 270,
+      "narration": "1級土木の人は注意です。必要なのは、監理技術者資格者証です。合格証明書や、監理技術者講習の修了証では足りません。",
+      "caption": "1級土木は資格者証が必要",
+      "visual": {
+        "kind": "compare",
+        "heading": "1級土木施工管理技士の場合",
+        "ngLabel": "足りない書類",
+        "okLabel": "必要な書類",
+        "rows": [
+          {
+            "label": "書類",
+            "ng": "合格証明書",
+            "ok": "監理技術者資格者証"
+          },
+          {
+            "label": "修了証",
+            "ng": "監理技術者講習の修了証",
+            "ok": "資格者証そのもの"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "elig-school",
+      "start": 270,
+      "end": 283,
+      "narration": "学歴の道もあります。コンクリート技術の科目を履修して卒業した人で、大学なら4年以上、短大や高専なら6年以上、高校なら8年以上の実務経験です。",
+      "caption": "学歴の道は、履修と実務年数",
+      "visual": {
+        "kind": "sheet",
+        "heading": "学歴と実務経験の道",
+        "sheetTitle": "コンクリート技術の科目を履修",
+        "rows": [
+          {
+            "label": "大学・高専専攻科",
+            "value": "4年以上",
+            "state": "done"
+          },
+          {
+            "label": "短大・高専",
+            "value": "6年以上",
+            "state": "done"
+          },
+          {
+            "label": "高校",
+            "value": "8年以上",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "elig-chief",
+      "start": 283,
+      "end": 312,
+      "narration": "主任技士は、今回技士に受かっただけでは、次の年度の受験資格になりません。技士の合格を使う道は、2026年度の手引きでは、2023年度までに合格し、その後2年以上の実務経験がある人です。同じ決まりが続けば、今回の合格者がこの道を使えるのは、2029年度からという計算です。実務経験7年以上、指定資格の登録、学歴の道に当たれば、2029年度より前でも受けられます。",
+      "caption": "今回の技士合格だけでは、まだ受けられない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "主任技士の受験資格の道",
+        "sheetTitle": "2026年度の決まり（今回の合格者は2029年度からの計算）",
+        "rows": [
+          {
+            "label": "技士の合格",
+            "value": "2023年度までに合格＋実務2年以上",
+            "state": "focus"
+          },
+          {
+            "label": "実務経験のみ",
+            "value": "7年以上",
+            "state": "done"
+          },
+          {
+            "label": "指定資格の登録",
+            "value": "実務経験の年数は不要",
+            "state": "done"
+          },
+          {
+            "label": "学歴の道",
+            "value": "大学・短大・高専4年／高校5年以上",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/guide-difference-chief/article.mdx"
+    },
+    {
+      "sceneId": "both-ways",
+      "start": 312,
+      "end": 333,
+      "narration": "ここは大事な点です。2026年度の決まりでは、診断士の登録があると、主任技士の受験資格になります。逆に、技士や主任技士の登録は、診断士の受験資格になります。どちらを先に選んでも、もう一方への道は残ります。私は、主任技士、診断士の順でした。",
+      "caption": "どちらを先にしても、道は残る",
+      "visual": {
+        "kind": "points",
+        "heading": "もう一方への道",
+        "items": [
+          "診断士の登録は、主任技士の受験資格に",
+          "技士・主任技士の登録は、診断士の受験資格に",
+          "受験資格は年度の案内で確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/guide-difference-chief/article.mdx"
+    },
+    {
+      "sceneId": "case-gishi",
+      "start": 333,
+      "end": 352,
+      "narration": "ここから、次の一手です。技士に受かった人が診る側へ行くなら、さきほどの講習の申込と登録の手続きです。つくる側を深めるなら、主任技士の受験資格を確かめます。今回の技士合格だけでは、次の年度の受験資格になりません。",
+      "caption": "技士合格者の次の一手",
+      "visual": {
+        "kind": "sheet",
+        "heading": "技士に受かった人",
+        "sheetTitle": "進みたい側で決める",
+        "rows": [
+          {
+            "label": "診る側へ",
+            "value": "講習の申込と登録の手続き",
+            "state": "focus"
+          },
+          {
+            "label": "つくる側へ",
+            "value": "主任技士の受験資格を確認（今回の合格だけでは不可）",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "case-shunin",
+      "start": 352,
+      "end": 365,
+      "narration": "主任技士に受かった人は、診断士を考える時期です。進むなら、講習を申し込み、登録の手続きを済ませます。今年は受けない人も、登録申込は忘れないでください。",
+      "caption": "受けない人も登録申込は忘れない",
+      "visual": {
+        "kind": "points",
+        "heading": "主任技士に受かった人",
+        "items": [
+          "診断士へ進むなら講習の申込",
+          "合格した主任技士の登録申込",
+          "受けない人も登録申込は忘れない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "case-fail",
+      "start": 365,
+      "end": 376,
+      "narration": "結果が合わなかった人へ。主任技士が不合格でも、技士の登録があり、5月1日の時点で有効なら、診断士の講習を申し込めます。",
+      "caption": "技士の登録があれば診断士を選べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "結果が合わなかった人",
+        "sheetTitle": "持っている資格で分かれる",
+        "rows": [
+          {
+            "label": "技士の登録がある",
+            "value": "診断士の講習を申し込める",
+            "state": "focus"
+          },
+          {
+            "label": "ほかの指定区分・学歴の道に該当",
+            "value": "診断士の講習を申し込める",
+            "state": "done"
+          },
+          {
+            "label": "どれにも当たらない",
+            "value": "講習は申し込まない",
+            "state": "todo"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "case-fail-next",
+      "start": 376,
+      "end": 394,
+      "narration": "指定の区分にも学歴の道にも当たらないときは、急がず次の受験の準備です。主任技士を受けた人は小論文の振り返り、技士を受けた人は間違えた分野の見直しを始めます。2027年度の日程は、公表されてから確かめます。",
+      "caption": "受けた試験に合わせて振り返る",
+      "visual": {
+        "kind": "points",
+        "heading": "どの区分にも当たらない人",
+        "items": [
+          "主任技士を受けた人：小論文の振り返り",
+          "技士を受けた人：間違えた分野の見直し",
+          "日程は公表されてから確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "case-new",
+      "start": 394,
+      "end": 409,
+      "narration": "どちらも受けていない人も、先に自分の区分を確かめます。指定の資格や学歴の道に当たるなら、診断士の講習を申し込めます。当たらないなら、技士か主任技士の受験資格を確かめます。",
+      "caption": "先に、自分の区分を確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "どちらも受けていない人",
+        "sheetTitle": "自分の区分で決める",
+        "rows": [
+          {
+            "label": "指定資格・学歴の道に該当",
+            "value": "診断士の講習を検討",
+            "state": "done"
+          },
+          {
+            "label": "該当しない",
+            "value": "技士・主任技士の受験資格を確認",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "fee",
+      "start": 409,
+      "end": 422,
+      "narration": "費用です。診断士は、講習が2万4750円、受験料が会員でない場合で1万6170円。合わせて4万920円です。合格後の登録料などは別にかかります。",
+      "caption": "診断士は講習と受験料で4万920円",
+      "visual": {
+        "kind": "sheet",
+        "heading": "診断士の費用（非会員）",
+        "sheetTitle": "合格後の登録料は別",
+        "rows": [
+          {
+            "label": "講習（テキスト込み）",
+            "value": "24,750円",
+            "state": "done"
+          },
+          {
+            "label": "受験料（2027年度）",
+            "value": "16,170円",
+            "state": "done"
+          },
+          {
+            "label": "合計",
+            "value": "40,920円",
+            "state": "focus"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "fee-chief",
+      "start": 422,
+      "end": 433,
+      "narration": "主任技士の受験料は、2026年度は、会員でない場合で1万6940円でした。2027年度の金額と日程は、まだ公表されていません。",
+      "caption": "主任技士の2027年度は未公表",
+      "visual": {
+        "kind": "points",
+        "heading": "主任技士の費用と日程",
+        "items": [
+          "2026年度の受験料：16,940円（非会員）",
+          "2027年度の金額は未公表",
+          "2027年度の日程は未公表"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "schedule-diag",
+      "start": 433,
+      "end": 446,
+      "narration": "診断士の2027年度の日程です。講習の申込は2月1日まで。受講は4月5日から5月18日の予定。試験の申込は別に4月の予定。試験は7月25日です。",
+      "caption": "講習の申込と試験の申込は別",
+      "visual": {
+        "kind": "sheet",
+        "heading": "診断士の2027年度",
+        "sheetTitle": "講習と試験の申込は別々",
+        "rows": [
+          {
+            "label": "講習の申込",
+            "value": "2月1日まで",
+            "state": "focus"
+          },
+          {
+            "label": "受講",
+            "value": "4月5日〜5月18日（予定）",
+            "state": "done"
+          },
+          {
+            "label": "試験の申込",
+            "value": "4月（予定）",
+            "state": "todo"
+          },
+          {
+            "label": "試験",
+            "value": "7月25日",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "schedule-chief",
+      "start": 446,
+      "end": 458,
+      "narration": "主任技士の2027年度の日程は、まだ公表されていません。参考に、2026年度は、申込が7月1日から8月25日、試験が11月29日でした。",
+      "caption": "主任技士は夏の申込（2026年度の例）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "主任技士の2026年度の実績",
+        "sheetTitle": "2027年度は未公表",
+        "rows": [
+          {
+            "label": "申込",
+            "value": "7月1日〜8月25日",
+            "state": "done"
+          },
+          {
+            "label": "試験",
+            "value": "11月29日",
+            "state": "done"
+          },
+          {
+            "label": "合格発表",
+            "value": "2027年1月15日",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "trap-pc",
+      "start": 458,
+      "end": 470,
+      "narration": "講習の申込の注意です。申込は、パソコンだけです。スマートフォンやタブレットは使えません。2027年度から申込の方法も変わりました。",
+      "caption": "講習の申込はパソコンだけ",
+      "visual": {
+        "kind": "compare",
+        "heading": "講習の申込に使う端末",
+        "ngLabel": "使えない",
+        "okLabel": "使う",
+        "rows": [
+          {
+            "label": "端末",
+            "ng": "スマートフォン",
+            "ok": "パソコン"
+          },
+          {
+            "label": "端末",
+            "ng": "タブレット",
+            "ok": "パソコン"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "trap-pay",
+      "start": 470,
+      "end": 480,
+      "narration": "2月1日までに、入力だけでなく支払いまで終えます。締め切り後は受け付けません。申込の取り消しも、返金もできません。",
+      "caption": "支払いまで2月1日。取消と返金は不可",
+      "visual": {
+        "kind": "points",
+        "heading": "支払いまでが申込",
+        "items": [
+          "2月1日までに支払いを終える",
+          "締切後は受け付けない",
+          "取り消しも返金もできない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "carry",
+      "start": 480,
+      "end": 498,
+      "narration": "講習の修了証は2年間有効です。2026年度に受けた人は、2027年度の受講が免除されます。2025年度以前の人は受け直しです。2027年度に受ければ、試験に受からなくても、次の年度は講習なしで受けられます。",
+      "caption": "修了証は2年間有効",
+      "visual": {
+        "kind": "sheet",
+        "heading": "前に受けた講習の扱い",
+        "sheetTitle": "修了証は2年間有効",
+        "rows": [
+          {
+            "label": "2026年度に受講",
+            "value": "2027年度の受講は免除",
+            "state": "focus"
+          },
+          {
+            "label": "2025年度以前に受講",
+            "value": "受け直し",
+            "state": "todo"
+          },
+          {
+            "label": "2027年度に受講",
+            "value": "次の年度も受験に使える",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "skip",
+      "start": 498,
+      "end": 512,
+      "narration": "今年は見送る、という選択もあります。返金がないので、受験資格を満たすか確かめてから申し込んでください。JCIも、各自で確認してから申し込むよう求めています。",
+      "caption": "迷ったら、先に受験資格を確かめる",
+      "visual": {
+        "kind": "compare",
+        "heading": "申し込む前に",
+        "ngLabel": "急いで払う",
+        "okLabel": "確かめて決める",
+        "rows": [
+          {
+            "label": "受験資格",
+            "ng": "後で確かめる",
+            "ok": "先に確かめる"
+          },
+          {
+            "label": "返金",
+            "ng": "戻ると思う",
+            "ok": "返金はない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "decide",
+      "start": 512,
+      "end": 526,
+      "narration": "では、進む先を一つ決めてください。仕事が、つくる、管理する側なら主任技士。点検、診断の側なら診断士。受験資格がそろわないなら、今は受験資格を満たす準備です。",
+      "caption": "仕事の向きで1つ決める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "進む先を1つ決める",
+        "sheetTitle": "仕事の向きで分ける",
+        "rows": [
+          {
+            "label": "つくる・管理する仕事",
+            "value": "主任技士",
+            "state": "done"
+          },
+          {
+            "label": "点検・診断の仕事",
+            "value": "診断士",
+            "state": "done"
+          },
+          {
+            "label": "受験資格がまだ",
+            "value": "受験資格を満たす準備",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 526,
+      "end": 546,
+      "narration": "まとめます。診断士の講習の申込は2月1日まで。今回の技士、主任技士の合格者は、登録申込が2月5日までの予定。手帳に、この二つを書いてください。講習がまだの人が2月2日以降に見たときは、次の年度の講習案内を確認してください。",
+      "caption": "2月1日と2月5日を手帳に書く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "手帳に書く2つの日",
+        "sheetTitle": "2027年",
+        "rows": [
+          {
+            "label": "診断士の講習の申込",
+            "value": "2月1日",
+            "state": "focus"
+          },
+          {
+            "label": "技士・主任技士の登録申込",
+            "value": "2月5日（予定）",
+            "state": "focus"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 546,
+      "end": 558,
+      "narration": "受験資格の区分、講習から登録までの流れは、概要欄のサイト記事にまとめています。申し込む前に、記事とJCIの最新の案内で確かめてください。",
+      "caption": "概要欄のサイト記事で受験の手順を確認",
+      "visual": {
+        "kind": "points",
+        "heading": "概要欄のサイト記事",
+        "items": [
+          "受験資格の確かめ方",
+          "講習から登録までの流れ",
+          "申込前にJCIの案内も確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    }
+  ]
+}
