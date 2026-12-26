@@ -4,7 +4,7 @@ import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magaz
 import { unitsOf, type ProductRow } from '@/lib/owned-materials';
 
 export type OwnedScope = 'pe-comprehensive-management' | 'civil-construction-1' | 'civil-construction-2';
-export interface OwnedMaterial {
+interface OwnedMaterial {
   readonly id: string;
   readonly title: string;
   /** 収録の単位（番号）。null は収録が不明 */
@@ -12,7 +12,7 @@ export interface OwnedMaterial {
   /** 販売中だけ入る。案内を終えた教材は、持っている人が選べるように一覧にだけ残す */
   readonly href: string | null;
 }
-export interface OwnedGoal { readonly label: string; readonly parts: string[] }
+interface OwnedGoal { readonly label: string; readonly parts: string[] }
 export interface OwnedData { readonly materials: OwnedMaterial[]; readonly goals: OwnedGoal[] }
 
 const GOALS: Record<OwnedScope, ReadonlyArray<readonly [string, readonly string[]]>> = {
