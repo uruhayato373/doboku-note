@@ -279,3 +279,12 @@ test('解答の開閉の中の導線（placement answer）は本文の枚数・�
   assert.deepEqual(rules(article(`<h2>本文</h2>${note('pdf', 'answer')}`)), ['note-answer-outside']);
   assert.deepEqual(rules(article(`<h2>本文</h2>${answer(2)}`)), ['note-answer-multiple']);
 });
+
+test('本文の手動の広告は 0、台帳の C2 が有効な総監の択一だけ 1 枠まで', () => {
+  const ad = '<div data-adsense="inArticle"></div>';
+  const adRules = (slug, n) => inspectHtml(article(`<h2>Ⅰ-1-1</h2>${ad.repeat(n)}`), slug).violations.filter(v => v.rule === 'body-adsense-manual').map(v => [v.count, v.limit]);
+  assert.deepEqual(adRules('exam/pe-comprehensive-management/past-exams/r05-primary', 1), []);
+  assert.deepEqual(adRules('exam/pe-comprehensive-management/past-exams/r05-primary', 2), [[2, 1]]);
+  assert.deepEqual(adRules('exam/pe-comprehensive-management/past-exams/r07-primary', 1), [[1, 0]]);
+  assert.deepEqual(adRules('exam/civil-construction-1/primary/r07-a', 1), [[1, 0]]);
+});

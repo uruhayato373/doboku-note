@@ -11,6 +11,8 @@ import { groupDocs } from '@/lib/category-groups';
 import { DocCard, DocSection } from '@/components/category/CategorySections';
 import { PopularShowcase, PopularRanking } from '@/components/category/PopularSections';
 import { getPopularDocs } from '@/lib/popular';
+import { limitFeedAds } from '@/lib/feed-ads-budget';
+import { usesAdPlacement } from '@/lib/ad-placement-trials.mjs';
 import { categorySidebarContinuation } from '@/lib/category-sidebar-continuation';
 import RailStack from '@/components/ui/RailStack/RailStack';
 import RailFollow from '@/components/ui/RailFollow/RailFollow';
@@ -54,6 +56,8 @@ export default async function CategoryPage({
   if (!cat) {
     notFound();
   }
+
+  if (usesAdPlacement('category-feed', { slug: `category:${slug}` })) limitFeedAds(1);
 
   const allDocs = await getDocsMetaByCategory(slug);
   const docs = allDocs.filter(d => d.published !== false && !d.tags?.includes('模範論文') && !d.hideFromCategory);

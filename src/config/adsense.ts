@@ -26,6 +26,23 @@ export const ADSENSE_LAYOUT_KEYS: Partial<Record<keyof typeof ADSENSE_SLOTS, str
 
 export type AdSenseSlot = keyof typeof ADSENSE_SLOTS;
 
+/** 右の欄の位置（1 組目・3 組目・最後の追従）。data-adsense-position に出す */
+export type AdRailPosition = 'rail-1' | 'rail-3' | 'rail-follow';
+
+/**
+ * 右の欄の位置ごとの広告ユニット。3 つとも同じ doboku-rail を使っている間は、AdSense の表で位置を見分けられない。
+ * 運営者が AdSense で 3 つ作ったら ID を入れる。1 つでも空なら全部 doboku-rail のまま（位置の比率が一部だけ欠けた表を作らない）。
+ */
+const ADSENSE_RAIL_UNITS: Record<AdRailPosition, string | null> = { 'rail-1': null, 'rail-3': null, 'rail-follow': null };
+
+/** 枠のユニット ID と、位置を見分けられるか */
+export function adUnitOf(slot: AdSenseSlot, position?: AdRailPosition, units = ADSENSE_RAIL_UNITS): { id: string; identified: boolean } {
+  const ids = Object.values(units);
+  const ready = ids.every(Boolean) && new Set(ids).size === ids.length;
+  const id = slot === 'rail' && position && ready ? units[position] : null;
+  return { id: id ?? ADSENSE_SLOTS[slot], identified: Boolean(id) || !position };
+}
+
 /** 管理画面の広告ユニット名（手元の目印に出す） */
 export const ADSENSE_UNIT_NAMES: Record<AdSenseSlot, string> = {
   inArticle: 'doboku-in-article-native',
@@ -34,3 +51,11 @@ export const ADSENSE_UNIT_NAMES: Record<AdSenseSlot, string> = {
   inFeedThumb: 'doboku-infeed-thumb',
   inFeedText: 'doboku-infeed-text',
 };
+
+/**
+ * 問題番号・前後の年度・演習へ進む操作のリンクで、全画面の自動広告を出さないか（2026-12-26 から出さない・運営者判断）。
+ * 公式の指定は、リンクごとの data-google-vignette="false"（support.google.com/adsense/answer/17016693）。
+ * 戻すときは false にして配信する。
+ */
+const EXEMPT_OPERATION_LINKS: boolean = true;
+export const operationLinkProps = (exempt: boolean = EXEMPT_OPERATION_LINKS): { 'data-google-vignette'?: 'false' } => (exempt ? { 'data-google-vignette': 'false' } : {});

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
+import { compactToc } from '@/lib/compact-toc.mjs';
 
 interface TocItem {
   id: string;
@@ -18,23 +19,14 @@ interface TocGroup {
 interface TableOfContentsProps {
   headings: TocItem[];
   variant?: 'sidebar' | 'mobile';
-  /**
-   * 右の欄の追従ブロック（RailFollow）用。画面の高さを超えないよう、現在の H2 の前後 COMPACT_AROUND 項目と、
-   * 現在の H2 の下の見出しを現在地の周り COMPACT_CHILDREN 項目だけ出す（欄内スクロールは使わない・design-system.md）。
-   */
+  /** 右の欄の追従ブロック（RailFollow）用。現在地の周りだけを、いつも同じ行数・1 項目 1 行で出す（行数の決め方と理由は compact-toc.mjs。欄内スクロールは使わない・design-system.md） */
   compact?: boolean;
 }
 
 /** 見出しがこの位置（画面の上端からの px）より上に来たら現在地にする */
 const ACTIVE_LINE_PX = 96;
-const COMPACT_AROUND = 2;
-const COMPACT_CHILDREN = 5;
-
-/** start から count 項目の窓を、center が入るように length の中で取る */
-function windowAround(length: number, center: number, count: number): [number, number] {
-  const start = Math.min(Math.max(0, center - Math.floor(count / 2)), Math.max(0, length - count));
-  return [start, start + count];
-}
+/** 追従ブロックの 1 行の高さ（1 行に切り詰めた項目 21px ＋ 間 8px） */
+const COMPACT_ROW_PX = 29;
 
 export default function TableOfContents({ headings, variant = 'sidebar', compact = false }: TableOfContentsProps) {
   const [activeId, setActiveId] = useState<string>('');
@@ -76,18 +68,10 @@ export default function TableOfContents({ headings, variant = 'sidebar', compact
     return result;
   }, [headings]);
 
-  // 追従ブロックでは現在地の周りだけを出す（まだ現在地が無いときは先頭から）
-  const visibleGroups = useMemo<TocGroup[]>(() => {
-    if (!compact) return groups;
-    const at = Math.max(0, groups.findIndex(g => g.heading.id === activeId || g.children.some(c => c.id === activeId)));
-    const [from, to] = windowAround(groups.length, at, COMPACT_AROUND * 2 + 1);
-    return groups.slice(from, to).map((group, i) => {
-      if (from + i !== at) return { ...group, children: [] };
-      const child = Math.max(0, group.children.findIndex(c => c.id === activeId));
-      const [cFrom, cTo] = windowAround(group.children.length, child, COMPACT_CHILDREN);
-      return { ...group, children: group.children.slice(cFrom, cTo) };
-    });
-  }, [compact, groups, activeId]);
+  const { groups: visibleGroups, rows } = useMemo(
+    () => (compact ? compactToc(groups, activeId) : { groups, rows: 0 }),
+    [compact, groups, activeId],
+  );
 
   if (headings.length === 0) return null;
 
@@ -111,6 +95,7 @@ export default function TableOfContents({ headings, variant = 'sidebar', compact
             href={`#${group.heading.id}`}
             onClick={(e) => handleClick(e, group.heading.id)}
             className={activeId === group.heading.id ? 'active' : undefined}
+            title={compact ? group.heading.text : undefined}
           >
             {group.heading.text}
           </a>
@@ -125,6 +110,7 @@ export default function TableOfContents({ headings, variant = 'sidebar', compact
                     href={`#${child.id}`}
                     onClick={(e) => handleClick(e, child.id)}
                     className={activeId === child.id ? 'active' : undefined}
+                    title={compact ? child.text : undefined}
                   >
                     {child.text}
                   </a>
@@ -166,7 +152,7 @@ export default function TableOfContents({ headings, variant = 'sidebar', compact
     return (
       <MetaCard as="div" padding="compact" trackNav="rail-follow-toc">
         <div className="toc-title">このページの現在地</div>
-        <nav aria-label="このページの目次（現在地の周り）" className="toc-content">{tocList}</nav>
+        <nav aria-label="このページの目次（現在地の周り）" className="toc-content toc-content-compact" style={{ minHeight: rows * COMPACT_ROW_PX }}>{tocList}</nav>
       </MetaCard>
     );
   }

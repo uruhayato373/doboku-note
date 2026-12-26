@@ -1,6 +1,6 @@
 ---
 title: 確率論的リスク評価
-description: "確率論的リスク評価（PRA）の定義・評価手順・決定論的手法との違いを解説。技術士総合技術監理キーワード集2026（安全管理）。"
+description: "確率論的リスク評価（PRA）の定義・評価手順・決定論的手法との違いを解説。技術士総合技術監理キーワード集2027（安全管理）。"
 category: pe-comprehensive-management
 group: keyword
 section: '5.5'
@@ -11,7 +11,7 @@ published: true
 publishedAt: '2026-04-09'
 seoTitle: "確率論的リスク評価 ｜ 技術士 総合技術監理部門 キーワード集"
 created: 2026-04-05
-dateModified: 2026-09-04
+dateModified: 2026-12-24
 reviewStatus: needs-review
 lastRewrittenAt: 2026-07-04T21:30:00+09:00
 revisionCycle: 2
@@ -33,7 +33,7 @@ PRA は、対象システムを構成する機器の故障や作業員の操作�
 
 この5ステップのうち、特に手間がかかり手法の巧拙が結果を左右するのが「事故シナリオの構築」と「発生確率の推定」である。総合技術監理のシステム安全工学では、シナリオ構築・発生確率推定を体系的に行うための解析手法がいくつも整備されており、PRA はこれらの手法を組み合わせて実行される。
 
-事故シナリオを頂上事象から原因側へ枝分かれさせながら整理する代表手法が[フォールトツリー分析（FTA）](/docs/pe-comprehensive-management-fta)である。FTA はトップダウン型の演繹的手法で、「どの機器の組み合わせが故障すれば頂上事象（重大事故）に至るか」を論理ゲート（AND/OR）で構造化する。これに対して、初期事象を起点に安全装置・対策の成功・失敗を時系列に分岐させ、結果側へ展開していくのが[イベントツリー分析（ETA）](/docs/pe-comprehensive-management-eta)である。ETA はボトムアップ型の帰納的手法であり、FTA と対をなす。PRA の実務では、まず ETA で事故シーケンスの骨格を洗い出し、各分岐点の失敗確率を FTA で詳細に分解するという形で、両手法を組み合わせて用いることが多い。
+事故シナリオを頂上事象から原因側へ枝分かれさせながら整理する代表手法が[フォールトツリー分析（FTA）](/docs/pe-comprehensive-management-fta)である。FTA はトップダウン型の演繹的手法で、「どの機器の組合せが故障すれば頂上事象（重大事故）に至るか」を論理ゲート（AND/OR）で構造化する。これに対して、初期事象を起点に安全装置・対策の成功・失敗を時系列に分岐させ、結果側へ展開していくのが[イベントツリー分析（ETA）](/docs/pe-comprehensive-management-eta)である。ETA はボトムアップ型の帰納的手法であり、FTA と対をなす。PRA の実務では、まず ETA で事故シーケンスの骨格を洗い出し、各分岐点の失敗確率を FTA で詳細に分解するという形で、両手法を組み合わせて用いることが多い。
 
 化学プラントのように多数のプロセスパラメータが相互に影響し合うシステムでは、[HAZOP](/docs/pe-comprehensive-management-hazop)（Hazard and Operability Study）が用いられる。流量・温度・圧力などのパラメータが「多い」「少ない」「逆流」といった想定外のずれを起こした場合に何が起こるかを系統的に洗い出す手法で、FTA・ETA とは異なり設計段階でのハザード同定そのものに強みを持つ。人間の操作ミスが主要な起因事象になりうる作業では、[THERP](/docs/pe-comprehensive-management-therp)のような人的過誤率予測手法を組み込み、機器故障と人的過誤の両方をイベントツリー上で評価する。
 
@@ -64,7 +64,7 @@ PRA が採用する確率論的アプローチと、従来からの決定論的�
 ## 総合技術監理における位置づけ
 
 
-総合技術監理キーワード集では[**5.5 危機管理**](/docs/pe-comprehensive-management-keyword-2026#55-危機管理)に位置づけられている。
+総合技術監理キーワード集では[**5.5 危機管理**](/docs/pe-comprehensive-management-keyword-2027#55-危機管理)に位置づけられている。
 
 確率論的リスク評価は[深層防護](/docs/pe-comprehensive-management-defense-in-depth)の有効性を定量的に検証する手法であり、[極端現象](/docs/pe-comprehensive-management-extreme-events)への対策を検討する際の科学的根拠を提供する。
 

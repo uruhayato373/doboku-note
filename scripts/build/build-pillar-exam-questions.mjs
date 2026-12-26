@@ -5,7 +5,7 @@
  *
  * 入力:
  *   - src/config/exam-question-keywords.json （過去問設問 → キーワード slug 配列）
- *   - content/site/pe-comprehensive-management/keyword-2026/article.mdx （5 管理 → キーワード集合）
+ *   - content/site/pe-comprehensive-management/keyword-2027/article.mdx （5 管理 → キーワード集合。無い語だけ keyword-2026 で補う）
  *
  * 出力:
  *   src/config/pillar-exam-questions.json
@@ -24,7 +24,10 @@ import { REPO_ROOT, SITE_CONTENT_ROOT } from "../lib/repository-paths.mjs";
 
 // ── Config ──
 
-const KEYWORD_2026_PATH = join(SITE_CONTENT_ROOT, "pe-comprehensive-management/keyword-2026/article.mdx");
+// 新しい版を先に読む。最新版で外れた語も過去問には出ているので、前の版で分野を補う
+const KEYWORD_GUIDE_PATHS = ["keyword-2027", "keyword-2026"].map((d) =>
+  join(SITE_CONTENT_ROOT, `pe-comprehensive-management/${d}/article.mdx`),
+);
 const EXAM_KW_JSON = join(REPO_ROOT, "src/config/exam-question-keywords.json");
 const OUT_PATH = join(REPO_ROOT, "src/config/pillar-exam-questions.json");
 // 出力 JSON と表示には従来どおりリポジトリ相対パスを書く
@@ -39,6 +42,7 @@ const PILLAR_INFO = {
 };
 
 const EXCLUDE_SLUGS = new Set([
+  "keyword-2027",
   "keyword-2026",
   "exam-index",
   "general-overview",
@@ -69,8 +73,7 @@ const YEAR_ORDER = ["r08", "r07", "r06", "r05", "r04", "r03", "r02", "r01", "h30
 // ── slug → 管理分野マップ ──
 
 function buildSlugToAreaMap() {
-  const raw = readFileSync(KEYWORD_2026_PATH, "utf-8");
-  const lines = raw.split(/\r?\n/);
+  const lines = KEYWORD_GUIDE_PATHS.flatMap((p) => readFileSync(p, "utf-8").split(/\r?\n/));
   const map = new Map();
   let area = null;
   const sectionRe = /^##\s+(\d+)\.\s+(.+)$/;
@@ -226,7 +229,7 @@ function main() {
     generated_at: new Date().toISOString(),
     source: {
       exam_question_keywords: repoRel(EXAM_KW_JSON),
-      keyword_2026: repoRel(KEYWORD_2026_PATH),
+      keyword_guides: KEYWORD_GUIDE_PATHS.map(repoRel),
     },
     pillars,
   };

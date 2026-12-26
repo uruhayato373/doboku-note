@@ -14,7 +14,7 @@ export default function RailContinuation({ groups }: { groups: RailGroup[] }) {
   // 組の下の空きは、欄の最後の追従ブロック（RailFollow）が受け持つ（2026-11-23。以前は縦長の AdSense を 1,000px ごとに最大 40 枠並べていた）
   return <div className="flex flex-col gap-6 pt-6" data-article-sidebar-continuation>
     {groups.map((group, index) => <div key={`${group.slot}-${index}`} className="space-y-3" data-article-sidebar-group>
-      {group.adsense && <div data-rail-kind="adsense"><AdSlot slot="rail" /></div>}
+      {group.adsense && <div data-rail-kind="adsense"><AdSlot slot="rail" position={index === 0 ? 'rail-1' : 'rail-3'} /></div>}
       {group.card && <div data-article-sidebar-card data-rail-kind={group.card.plain ? 'nav' : 'thumbs'}><RailArticleList card={group.card} /></div>}
     </div>)}
   </div>;

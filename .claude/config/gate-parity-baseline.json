@@ -1,8 +1,9 @@
 {
   "_doc": "check-gate-parity のラチェット baseline。package.json に定義があるが pre-commit / quality-audit / workflow / SKILL のどこからも呼ばれない検査を、理由付きで記録する。ここに無い新規オーファンは CI が落とす。配線したら該当行を削除する（スクリプトが info で知らせる）。",
-  "_updatedAt": "2026-11-23",
+  "_updatedAt": "2026-12-26",
   "orphans": {
     "check-rendered-pages": "out/ の全ページを Chrome で描画して画面の崩れを拾う手元の検査（2026-10-28）。ビルド済みの out/ と npm run serve と Chrome が要り、全件で約 55 分かかるので CI・pre-commit には配線しない。部品・生成器・記事の一括変更の後、deploy 前に人が回す（用途はスクリプトの冒頭コメント）",
+    "audit-ad-safety": "out/ の全ページを Chrome で描画し、画面に固定した操作と広告枠の重なりを全位置で調べる手元の検査（2026-12-26）。ビルド済みの out/ と npm run serve と Chrome が要り、全件 2 幅で約 1 時間かかるので CI には配線しない。CI は代表ページを e2e/ad-safety.spec.ts で見る。広告枠・固定の部品を変えた後、deploy 前に人が回す",
     "audit-figure-text": "図版内テキストの棚卸し。図を大量に作った直後に手で叩く調査ツールで、常時ゲートにすると既存債務で赤になる",
     "audit-pe-textbook-keyword-coverage": "総監テキストとキーワードの被覆調査。コンテンツ企画時に手で叩く分析ツールで、合否のあるゲートではない",
     "audit-reference-book-coverage": "書籍 bundle の章・節がサイトのどこで扱われているかの候補表。書籍→サイト展開の着手時に手で叩く調査ツールで、文字起こしは Drive 由来の手元複製のため CI では成立せず、合否のあるゲートではない（2026-10-08）",

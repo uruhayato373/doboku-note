@@ -6,7 +6,9 @@
  * 転職（career）と practice は方針どおり note 導線を置かないので対象外。
  *
  * 判定（ソース静的判定。本番 HTML の data-cta 位置による監査は build 後に別途行う）:
- *   記事    : placement.top が描画可能（getMagazine 非 null）、または本文冒頭 50% 以内に <MagazineCard> または有料 <NoteLink>
+ *   記事    : placement.top が描画可能（getMagazine 非 null）、または
+ *             手書きの商品カードに前半から着ける（判定は scripts/lib/sns-landing-cta.mjs の judgeArticleCards。
+ *             前半にカード／前半からカードの節へのページ内リンク／過去問は全設問の後ろ）
  *   tools   : サーバー page.tsx に note の静的リンクか NoteImageCta がある（クライアント描画のみは SSR に出ないので不可）
  *   資格トップ: resolveHubCta か sidebarProduct が非 null
  *   その他  : 対象外として件数だけ出す（/links・トップ等）
@@ -25,15 +27,14 @@ import { renderedNoteCards, resolvePlacement } from '../../src/lib/magazine-plac
 import { getAllPublicDocRoutes } from '../../src/lib/content-routes';
 import { resolveHubCta } from '../../src/lib/hub-cta';
 import { sidebarProduct } from '../../src/lib/sidebar-discovery';
-import { hasStaticToolNoteCta } from '../lib/sns-landing-cta.mjs';
+import { hasStaticToolNoteCta, judgeArticleCards } from '../lib/sns-landing-cta.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { LEGACY_PREFIX, isLegacyPath } from '../lib/legacy-routes.mjs';
 
 const CI = process.argv.includes('--ci');
 const SITE = join(ROOT, 'content/site');
-const SOURCES = [join(ROOT, 'content/sns'), join(ROOT, 'content/sns/x/campaigns')];
-const CARD_EARLY_RATIO = 0.5;
+const SOURCE = join(ROOT, 'content/sns'); // X の予約（x/campaigns）もこの下にある
 
 const GROUP_FIELD_MAP: Record<string, string> = {
   guide: 'guide', pillar: 'pillar', 'past-exam': 'pastExam', keyword: 'keyword',
@@ -68,14 +69,16 @@ function collectDocs(): Map<string, Doc> {
 
 // リンク先 URL（重複は 1 ページにまとめ、リンク件数も数える）
 const linkCount = new Map<string, number>();
-for (const src of SOURCES) {
-  for (const f of listFiles(src, { ext: ['.md', '.json', '.txt', '.mdx'], followLinks: true, allowMissing: true })) {
-    const text = readFileSync(f, 'utf8');
-    for (const m of text.matchAll(/https:\/\/doboku-note\.com(\/[A-Za-z0-9_\/%.-]*)/g)) {
-      const path = m[1]!.replace(/\/+$/, '') || '/';
-      linkCount.set(path, (linkCount.get(path) ?? 0) + 1);
-    }
+let sourceFiles = 0;
+for (const f of listFiles(SOURCE, { ext: ['.md', '.json', '.txt', '.mdx'], followLinks: true })) {
+  const text = readFileSync(f, 'utf8');
+  let found = false;
+  for (const m of text.matchAll(/https:\/\/doboku-note\.com(\/[A-Za-z0-9_\/%.-]*)/g)) {
+    const path = m[1]!.replace(/\/+$/, '') || '/';
+    linkCount.set(path, (linkCount.get(path) ?? 0) + 1);
+    found = true;
   }
+  if (found) sourceFiles++;
 }
 
 const docs = collectDocs();
@@ -85,6 +88,8 @@ for (const r of getAllPublicDocRoutes()) routeToSlug.set(r.path, r.legacySlug);
 type Verdict = { path: string; links: number; kind: string; ok: boolean; note: string };
 const verdicts: Verdict[] = [];
 const excluded = { career: 0, practice: 0, other: 0 };
+const finalPages = new Set<string>(); // 旧 /docs/ と現行 URL が同じ記事を指すとき 1 と数える
+let legacyPaths = 0;
 
 function toolSource(path: string): string | null {
   const file = join(ROOT, 'src/app', path, 'page.tsx');
@@ -102,18 +107,16 @@ for (const [path, links] of [...linkCount].sort()) {
   const slug = isLegacyPath(path) ? path.slice(LEGACY_PREFIX.length) : routeToSlug.get(path);
   const doc = slug ? docs.get(slug) : undefined;
   if (doc) {
+    finalPages.add(doc.slug);
+    if (isLegacyPath(path)) legacyPaths++;
     if (doc.isCareer) { excluded.career++; continue; }
     const p = resolvePlacement(doc.slug, doc.group as never, doc.isCareer, renderedNoteCards(doc.body));
     if (p.top && getMagazine(p.top.magazineId)) {
       verdicts.push({ path, links, kind: 'doc', ok: true, note: `top:${p.top.magazineId}` });
       continue;
     }
-    const cardIdx = doc.body.search(/<(?:MagazineCard\b|NoteLink\b(?=[^>]*\bkind=["']product["']))/);
-    if (cardIdx >= 0 && cardIdx / Math.max(doc.body.length, 1) <= CARD_EARLY_RATIO) {
-      verdicts.push({ path, links, kind: 'doc', ok: true, note: `手書き商品カード ${Math.round((cardIdx / doc.body.length) * 100)}%` });
-      continue;
-    }
-    verdicts.push({ path, links, kind: 'doc', ok: false, note: cardIdx >= 0 ? '手書き商品カードが本文後半のみ' : 'top 配線なし（末尾の枠だけ）' });
+    const cards = judgeArticleCards(doc.body, { isLive: (id) => !!getMagazine(id as never), isPastExam: doc.group === 'primary' });
+    verdicts.push({ path, links, kind: 'doc', ...cards });
     continue;
   }
   const cat = /^\/exam\/([a-z0-9-]+)$/.exec(path)?.[1];
@@ -125,6 +128,8 @@ for (const [path, links] of [...linkCount].sort()) {
   excluded.other++;
 }
 
+const totalLinks = [...linkCount.values()].reduce((a, b) => a + b, 0);
+console.log(`[audit-sns-landing-cta] 原稿 ${sourceFiles} ファイル・リンク ${totalLinks} 件 → 記事 ${finalPages.size} ページ（うち旧 URL 経由 ${legacyPaths} パス）`);
 const bad = verdicts.filter((v) => !v.ok);
 console.log(`[audit-sns-landing-cta] リンク先 ${linkCount.size} ページ（SNS 原稿＋X 予約）のうち検査 ${verdicts.length} ページ / 対象外: 転職 ${excluded.career}・practice ${excluded.practice}・その他 ${excluded.other}`);
 for (const kind of ['tool', 'category', 'doc']) {

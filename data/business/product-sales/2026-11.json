@@ -29,14 +29,14 @@
       "status": "measured",
       "provisional": false,
       "amountBasis": "approved",
-      "fetchedAt": "2026-12-19T00:31:16.313Z",
+      "fetchedAt": "2026-12-26T00:34:53.042Z",
       "note": "案件別の単月レポート。count は発生件数（キャンセルを含む）、amountYen は確定報酬。発生 0 の案件は行が無い＝計測済み・0 件"
     },
     "moshimo": {
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-12-19T00:36:20.035Z",
+      "fetchedAt": "2026-12-26T00:41:55.202Z",
       "note": "画面で観測した案件だけを収録。行のない案件は未計測。承認は後日の取得で変わり得る"
     }
   },
