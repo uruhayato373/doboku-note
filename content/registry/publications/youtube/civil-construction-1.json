@@ -87,7 +87,7 @@
       "work": "c1-enshu-insatsu-tsukaikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "copy": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.json#longform",
       "media": {
         "cover": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/cover",
@@ -123,7 +123,42 @@
         "contentSha256": "aee32cf5f3ecf029159f5e707cffc7d1b57706f72eafd9ce7e9b370504128306"
       },
       "times": {
-        "rendered": "2026-12-26T04:25:17.598Z"
+        "rendered": "2026-12-26T04:25:17.598Z",
+        "uploaded": "2026-12-26T04:29:44.474Z",
+        "scheduled": "2026-12-26T04:29:54.701Z"
+      },
+      "delivery": {
+        "inputSha256": "80c96773038e74475f9c586d712e699524ab2ad6316b7c3128582c09b263f52f",
+        "marker": "dn-single-392a36f381dcea2cd7ce28bea0a581a6e776d1e9",
+        "uploadRequestedAt": "2026-12-26T04:28:55.272Z",
+        "videoId": "7gJgkj3AzRw",
+        "processedAt": "2026-12-26T04:29:43.625Z",
+        "thumbnailRequestedAt": "2026-12-26T04:29:44.531Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/default.jpg?sqp=CJyDvdkG&rs=AOn4CLDmMfLW33Y8Yhsp9RYvAgCDphpLGQ",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/mqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLAJp06MNctIBn47R3EUkWQJCpRNlQ",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/hqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLCaRTm-_n9n-Df3OkXqQA1wo7eJhA",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/sddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLCAEf_KBNCdM7htnYDGK1JJ8Aq7rg",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/maxresdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLAgUaSwLAThuBkMEY0IPJ3C7X2Hvg",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/fhddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLBZqQa51xBKKbagwPHcFklSZDLOXg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T04:29:47.824Z",
+        "scheduleRequestedAt": "2026-12-26T04:29:51.174Z",
+        "scheduleAt": "2027-04-30T12:15:00+09:00",
+        "scheduledVerifiedAt": "2026-12-26T04:29:54.701Z"
+      },
+      "platform": {
+        "id": "7gJgkj3AzRw",
+        "url": "https://www.youtube.com/watch?v=7gJgkj3AzRw",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T04:29:47.824Z"
       }
     },
     {
