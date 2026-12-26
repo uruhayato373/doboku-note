@@ -32,7 +32,8 @@ import { publishLive } from '../lib/note-live-publish.mjs';
 import { assertLiveBody, formatLiveIssues } from '../lib/note-live-check.mjs';
 import { bodyHash, loadState, recordPublishedHash } from '../lib/note-republish-hash.mjs';
 import { alreadyApplied, applyOps, boundarySideProblems, embedList, invariantProblems, liveHtmlProblems, planProblems, readBlocks, readHtmlBlocks, sequenceProblems, snapshotEditor, verifyProblems } from '../lib/note-editor-patch.mjs';
-import { clearAborted } from '../lib/note-sync-plan.mjs';
+import { clearAborted, readAborted } from '../lib/note-sync-plan.mjs';
+import { authorBodyState, strayDraftVerdict } from '../lib/note-draft-guard.mjs';
 import { sleep } from '../lib/sleep.mjs';
 
 const args = parseCliArgs({
@@ -70,7 +71,7 @@ async function readAsAuthor(noteId, { tries = 4, waitMs = 60000 } = {}) {
       const r = await ctx.request.get(`https://note.com/api/v3/notes/${noteId}`, { timeout: 30000 });
       if (r.ok()) {
         const d = (await r.json())?.data;
-        if (d) return { body: d.body || '', hasDraft: !!d.has_draft, separator: d.separator || null };
+        if (d) return authorBodyState(d);
       } else if (![403, 429].includes(r.status())) return null;
       console.log(`  [api] ${r.status()} → ${waitMs / 1000} 秒待って読み直す（${i + 1}/${tries}）`);
     } catch { /* 通信の一時的な失敗は待って読み直す */ }
@@ -94,6 +95,10 @@ async function openEditor(page, noteId) {
   await sleep(4000);
 }
 
+// 台帳が壊れていたら、ブラウザを開く前に止める（更新したあとで記録できない状態を作らない）。
+loadState();
+readAborted(ROOT);
+
 const results = { startedAt: new Date().toISOString(), commit: !!args.commit, ok: [], already: [], skipped: [], failed: [], failedAfterSave: [] };
 const ctx = await launchNoteContext();
 let consec = 0;
@@ -116,7 +121,8 @@ try {
       const pre = await readAsAuthor(noteId);
       if (!pre) throw new Error('著者として記事を読めない（ログイン切れ・記事が無い）');
       if (pre.blocked) { console.error(`${tag} note の API に読ませてもらえない（403・429 が続く）→ 残りを流さない`); results.blocked = true; break; }
-      if (pre.hasDraft) { console.log(`${tag} 公開されていない下書きがある → 触らずに飛ばす`); results.skipped.push({ article: it.article, reason: 'has_draft（公開されていない下書きがある）' }); consec = 0; continue; }
+      const draft = strayDraftVerdict(pre);
+      if (!draft.ok) { console.log(`${tag} ${draft.reason} → 触らずに飛ばす`); results.skipped.push({ article: it.article, reason: draft.reason }); consec = 0; continue; }
       if (!liveHtmlProblems(it.ops, pre.body).length) {
         const rec = recordIfSynced(it, noteId);
         console.log(`${tag} 公開本文はすでに直っている → 飛ばす${rec ? '（再公開ハッシュを記録）' : ''}`);
@@ -154,7 +160,7 @@ try {
       } else {
         postBad.push(...liveHtmlProblems(it.ops, post.body));
         postBad.push(...sequenceProblems(it.ops, await readHtmlBlocks(page, pre.body), await readHtmlBlocks(page, post.body)));
-        if (post.hasDraft) postBad.push('更新後も下書きが残っている');
+        if (post.hasDraft !== false) postBad.push(post.hasDraft ? '更新後も下書きが残っている' : '更新後の下書きの有無が API の応答に無い');
         if (post.separator !== pre.separator) postBad.push('有料境界のブロックが変わった');
         postBad.push(...boundarySideProblems(it.ops, post.body, post.separator));
         const a = embedList(pre.body); const b = embedList(post.body);

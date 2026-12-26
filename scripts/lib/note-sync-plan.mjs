@@ -11,7 +11,7 @@
 // note 上に今カバーが付いているか（画像が消えた等）は公開 API が要るので、CI の check-note-sync が見る。
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
-import { writeJson } from './json-io.mjs';
+import { readJson, writeJson } from './json-io.mjs';
 import { dirname, join, relative, sep } from 'node:path';
 import { deliveryCopy, deliveryProblem, matchesDelivery } from './note-delivery-copy.mjs';
 import { syncPriorities } from './note-sync-priority.mjs';
@@ -60,8 +60,19 @@ export const BLOCKERS = {
   meta: { label: '価格・有料/無料・有料境界の設定が変わった（note 側で直接変えられた場合を含む）', action: '原稿の価格を正として node scripts/note/note-article-price-sweep.mjs で note へ反映してから同期する' },
 };
 
-function readAborted(root) {
-  try { return JSON.parse(readFileSync(join(root, ABORT_LEDGER), 'utf8')).aborted || []; } catch { return []; }
+/** 中断台帳の行。ファイルが無いときだけ空。読めない・形が違うときは投げる（空とみなすと中断の記録が消える・DN-1552）。 */
+export function readAborted(root) {
+  if (!existsSync(join(root, ABORT_LEDGER))) return [];
+  const ledger = readJson(root, ABORT_LEDGER);
+  if (!Array.isArray(ledger?.aborted)) throw new Error(`${ABORT_LEDGER}: aborted の配列が無い`);
+  return ledger.aborted;
+}
+
+/** 中断を記録する（同じ記事の前の行は置き換える）。書けないときは投げる。 */
+export function recordAbort(root, noteId, reason) {
+  const rest = readAborted(root).filter((a) => a.noteId !== noteId);
+  rest.push({ noteId, reason: String(reason).slice(0, 120), at: new Date().toISOString().slice(0, 19) });
+  writeJson(root, ABORT_LEDGER, { aborted: rest });
 }
 
 /** 反映できた記事を中断台帳から外す。 */
