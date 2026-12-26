@@ -14,6 +14,12 @@ export const TOOLS = [
     tag: "演習",
   },
   {
+    href: "/tools/calc-steps",
+    title: "配合計算・単位換算の段階別演習",
+    desc: "コンクリートの配合計算と単位換算を、前提・式・数値・単位・丸めの順に1段ずつ解き、間違えた段で理由を確認。",
+    tag: "演習",
+  },
+  {
     href: "/tools/juken-shikaku",
     title: "受験資格チェッカー",
     desc: "1級・2級土木施工管理技士の受験資格を、年齢・実務経験から判定。令和6年度〜の新受検資格に対応。",
@@ -111,10 +117,10 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   // 2026-12-22: 勉強法を読み終えた人を、記事末の教材の案内の前に無料の過去問演習へ（DN-1512）
   'civil-construction-1-guide-study-plan': ['kakomon-quiz'],
   'civil-construction-1-guide-study-method': ['kakomon-quiz'],
-  'civil-construction-1-textbook-concrete-mix-design': ['water-content'],
+  'civil-construction-1-textbook-concrete-mix-design': ['water-content', 'calc-steps'],
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
-  'concrete-engineer-textbook-mix-design': ['water-content'],
-  'concrete-chief-engineer-textbook-mix-design': ['water-content'],
+  'concrete-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'concrete-chief-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
 };
 
 /** 資格の一覧ページに出すツール（記事ごとの対応は ARTICLE_TOOLS）。 */
