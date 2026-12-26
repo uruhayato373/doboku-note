@@ -5,7 +5,7 @@
  * 真実源:
  *   - src/config/past-exam-backlinks.json … 論点キーワード → {年度・設問} 出現リスト
  *     （refresh-indexes が文字起こし済み過去問から生成。年度数・問数・論点数はすべてここから導く）
- *   - content/site/pe-comprehensive-management/keyword-2026/article.mdx
+ *   - content/site/pe-comprehensive-management/keyword-2027/article.mdx（無い語だけ keyword-2026 で補う）
  *     … 5管理（経済性/人的資源/情報/安全/社会環境）→ 論点 slug のマスター構造
  *
  * 出力: content/site/pe-comprehensive-management/frequent-topics/article.mdx
@@ -22,13 +22,16 @@ import { todayJst } from "../lib/jst-date.mjs";
 import { REPO_ROOT as ROOT } from "../lib/repository-paths.mjs";
 
 const BACKLINKS = join(ROOT, "src/config/past-exam-backlinks.json");
-const KEYWORD_2026 = join(ROOT, "content/site/pe-comprehensive-management/keyword-2026/article.mdx");
+// 新しい版を先に読む。最新版で外れた語（HACCP など）も過去問には出ているので、前の版で分野を補う
+const KEYWORD_GUIDES = ["keyword-2027", "keyword-2026"].map((d) =>
+  join(ROOT, `content/site/pe-comprehensive-management/${d}/article.mdx`),
+);
 const OUT = join(ROOT, "content/site/pe-comprehensive-management/frequent-topics/article.mdx");
 const CSV_OUT = join(ROOT, "public/data/pe-cem-frequent-topics.csv");
 const SITE_DIR = join(ROOT, "content/site/pe-comprehensive-management");
 
 const PUBLIC_KEYWORD_ROOT = "/exam/pe-comprehensive-management/keywords";
-const PUBLIC_KEYWORD_GUIDE = "/exam/pe-comprehensive-management/guide/keyword-2026";
+const PUBLIC_KEYWORD_GUIDE = "/exam/pe-comprehensive-management/guide/keyword-2027";
 
 function publicKeywordPath(slug) {
   return `${PUBLIC_KEYWORD_ROOT}/${slug}`;
@@ -70,7 +73,7 @@ if (existsSync(OUT)) {
   }
 }
 
-// --- 1. keyword-2026 を解析: slug → {kanri, title} ---
+// --- 1. キーワード集を解析: slug → {kanri, title} ---
 const kanriSections = [
   "経済性管理",
   "人的資源管理",
@@ -79,8 +82,8 @@ const kanriSections = [
   "社会環境管理",
 ];
 const slugMeta = new Map(); // slug -> { kanri, title }
-{
-  const lines = readFileSync(KEYWORD_2026, "utf-8").split("\n");
+for (const guide of KEYWORD_GUIDES) {
+  const lines = readFileSync(guide, "utf-8").split("\n");
   let current = null;
   const h2 = /^##\s+(?:\d+\.\s*)?(.+?)\s*$/;
   const link = /\[([^\]]+)\]\(\/docs\/pe-comprehensive-management-([a-z0-9-]+)\)/g;
@@ -209,14 +212,14 @@ ${kanriBlocks}
 
 本データの基礎データ・集計方法・カバー率・ダウンロード方法を、次の項目に分けて記す。
 
-- **基礎データ**: 当サイトが文字起こしした技術士総合技術監理部門 択一過去問（${yearRange}）。各設問は[総合技術監理 キーワード集 2026](${PUBLIC_KEYWORD_GUIDE})の論点体系に沿って分類した。
+- **基礎データ**: 当サイトが文字起こしした技術士総合技術監理部門 択一過去問（${yearRange}）。各設問は[総合技術監理 キーワード集 2027](${PUBLIC_KEYWORD_GUIDE})の論点体系に沿って分類した。
 - **集計**: 論点ごとの設問紐づけ件数・出題年度を機械集計（\`scripts/build/build-frequent-topics.mjs\`）。新年度の過去問を追加すると自動で更新される。
 - 各論点名のリンク先は、その論点の定義・過去問・試験対策ポイントをまとめた個別解説ページである。
 - **カバー率**: キーワード集掲載 ${slugMeta.size} 論点のうち出題実績（本データの出現）を持つのは ${totalTopics}（${((totalTopics / slugMeta.size) * 100).toFixed(1)}%）。5 管理への分類率は ${((topics.filter((t) => t.kanri !== "その他").length / totalTopics) * 100).toFixed(1)}%（未分類は「その他」に計上）。
 - **全 ${totalTopics} 論点の集計データ**は [CSV でダウンロード](/data/pe-cem-frequent-topics.csv) できる（出典リンクの明記を条件に引用・転載可）。
 
 <Callout type="note" title="関連ページ">
-- [総合技術監理 キーワード集 2026](${PUBLIC_KEYWORD_GUIDE}) — 5管理600+論点の全文解説
+- [総合技術監理 キーワード集 2027](${PUBLIC_KEYWORD_GUIDE}) — 全文と2026年版からの変更点
 </Callout>
 `;
 
