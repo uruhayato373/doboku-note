@@ -8,7 +8,7 @@
       "work": "cd-goukaku-go-shunin-shindanshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform/scene-001",
@@ -54,7 +54,21 @@
         "video": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform/video",
         "subtitles": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.json#longform",
+      "publishAt": "2027-01-19T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T23:25:27.547Z",
+          "digest": "c5cdbd05459e1b491819bc5630862d012bcec7a5fb77db9bfc088d601e586068"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T23:25:27.547Z",
+        "contentSha256": "312be35db5053c7702062085a68eb83800812039981d48a6a9c69fe23d8acd32"
+      }
     },
     {
       "id": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform",
