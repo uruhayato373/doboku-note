@@ -227,18 +227,18 @@
     "concrete-diagnostician": {
       "label": "コンクリート診断士",
       "issuer": "日本コンクリート工学会（JCI）",
-      "source": "https://www.jci-net.or.jp/",
+      "source": "https://www.jci-net.or.jp/j/exam/shindan/info/situation_2026.html",
       "latest": {
-        "year": "R7",
-        "fiscalYear": 2025,
-        "applicants": 3835,
-        "examinees": 3030,
-        "passers": 537,
-        "passRate": 17.7
+        "year": "R8",
+        "fiscalYear": 2026,
+        "applicants": 3792,
+        "examinees": 2999,
+        "passers": 498,
+        "passRate": 16.6
       },
-      "note": "申込 3,835 に対し受験 3,030（欠席率 約21%）。受験前に講習会受講が必須。受験者は微減トレンド（2021年 3,611 → 2025年 3,030）。",
+      "note": "申込 3,792 に対し受験 2,999（欠席率 約21%）。受験前に講習会受講が必須。受験者は微減トレンド（2021年 3,611 → 2025年 3,030 → 2026年 2,999）。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-26",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],
