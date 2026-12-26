@@ -35,13 +35,13 @@ export async function readScheduledQueue({ root = process.cwd(), headless = fals
     const rows = new Map(); let stable = 0;
     for (let i = 0; i < 100 && stable < 4; i++) {
       const size = rows.size;
-      const buttons = page.getByRole('button').filter({ hasText: /\d{4}年\d+月\d+日.*送信されます/ });
-      for (const text of await buttons.allInnerTexts()) {
+      const items = page.getByRole('dialog').getByRole('listitem').filter({ hasText: /\d{4}年\d+月\d+日.*送信されます/ });
+      for (const text of await items.allInnerTexts()) {
         const scheduledAt = parseQueueDate(text);
         if (!scheduledAt) throw new Error('X queue date is unreadable');
         rows.set(text, { text, scheduledAt });
       }
-      if (await buttons.count()) await buttons.last().scrollIntoViewIfNeeded();
+      if (await items.count()) await items.last().scrollIntoViewIfNeeded();
       await page.mouse.wheel(0, 900);
       await page.waitForTimeout(650);
       stable = size === rows.size ? stable + 1 : 0;
