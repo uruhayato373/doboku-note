@@ -63,8 +63,11 @@ export function salesByQualification(root, period, config = loadLineupConfig()) 
     const ownBooks = new Set(loadKindleCatalogIfPresent(root).map((b) => b.id));
     const months = new Set();
     for (let d = new Date(`${period.startDate}T00:00:00Z`); d.toISOString().slice(0, 10) <= period.endDate; d.setUTCMonth(d.getUTCMonth() + 1, 1)) months.add(d.toISOString().slice(0, 7));
+    // 1 か月の中の期間は、チャネル別（business-direction の kdpRoyalty）と同じく取得の期間が一致する月次だけを足す（DN-1554）
+    const oneMonth = months.size === 1;
     for (const entry of Object.values(readJson(root, kdpPath).months ?? {})) {
       if (!months.has(String(entry?.range?.start ?? '').slice(0, 7))) continue;
+      if (oneMonth && (entry.range.start !== period.startDate || entry.range.end !== period.endDate)) continue;
       for (const book of entry.books ?? []) {
         if (!ownBooks.has(book.bookId)) continue; // 共有 KDP 口座の他サイト書籍は除く
         add(qualificationKey(classifyProduct(config.rules?.kindle, book.bookId)), 'kdp', Number(book.royalty) || 0);

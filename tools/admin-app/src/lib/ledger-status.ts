@@ -73,7 +73,7 @@ export function drift(row: LedgerRow, part: 'body' | 'cover', blocker?: (id: str
   if (row.live) return productDrift(row.live, part);
   if (row.channel !== 'note' || row.kind !== '記事' || !row.published) return { state: 'none' };
   const sync = row.sync;
-  if (!sync) return { state: 'ok' };
+  if (!sync) return { state: 'unknown', why: '同期の索引に無く、反映の判定が無い' };
   const keys = part === 'body' ? ['body', 'tags', 'title'] : ['cover'];
   const hit = keys.filter((k) => sync.parts.includes(k));
   const stopped = sync.status === 'blocked' ? `止まっている理由: ${blocker?.(sync.blocker) ?? sync.blocker}` : null;

@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
+import { navPlacement } from '../src/lib/nav-tracking.mjs';
 
 const read = (rel) => readFileSync(join(REPO_ROOT, rel), 'utf8');
 
@@ -42,7 +43,7 @@ test('AnalyticsProvider はカードの表示と、クリックの thumb の pla
   const src = read('src/components/providers/AnalyticsProvider.tsx');
   assert.ok(src.includes('"internal_nav_impression"'), '表示のイベントが無い');
   assert.ok(src.includes(`'[data-cta="nav"] a[data-thumb]'`), 'カードの監視が無い');
-  assert.ok(src.includes('thumb-${anchor.dataset.thumb}'), 'クリックの placement が無い');
+  assert.ok(src.includes('navPlacement(el.dataset.ctaPlacement, anchor.dataset.thumb)'), 'クリックの placement が無い');
 });
 
 test('文字の面は50%で1回、サムネイル面はカードだけを数え、遅延追加でも面を重ねない', async () => {
@@ -65,7 +66,7 @@ test('文字の面は50%で1回、サムネイル面はカードだけを数え�
   const card = {dataset:{thumb:'photo'},matches:()=>false,closest:()=>thumbs};
   thumbs.thumb=card;
   const document = {querySelectorAll:selector=>selector.includes('a[data-thumb]')?[card]:[text,thumbs,delayed]};
-  runInNewContext(transformSync(block,{loader:'ts'}).code,{IntersectionObserver:Observer,WeakSet,document,observed:new WeakSet(),observeRevenueCtas:()=>{},gtag:{event:event=>events.push(event)}});
+  runInNewContext(transformSync(block,{loader:'ts'}).code,{navPlacement,IntersectionObserver:Observer,WeakSet,document,observed:new WeakSet(),observeRevenueCtas:()=>{},gtag:{event:event=>events.push(event)}});
   const observer=observers[0];
   assert.deepEqual(observer.targets,[card,text,delayed]);
   const intersect=(target,ratio)=>observer.callback([{target,isIntersecting:true,intersectionRatio:ratio}]);
@@ -79,6 +80,34 @@ test('文字の面は50%で1回、サムネイル面はカードだけを数え�
     ['internal_nav_impression','rail-related','thumb-photo'],
   ]);
   assert.ok(!observer.targets.includes(text) && !observer.targets.includes(card));
+});
+
+test('配置名を指定した面は、表示とクリックが同じ配置名になる（DN-1551）', async () => {
+  const { transformSync } = await import('esbuild');
+  const { runInNewContext } = await import('node:vm');
+  const src = read('src/components/providers/AnalyticsProvider.tsx');
+  const impression = transformSync(src.slice(src.indexOf('    const navSent ='), src.indexOf('    const mutationObserver =')), { loader: 'ts' }).code;
+  const click = src.match(/cta_placement: (kind === "nav" \? navPlacement\(.*),\n/)[1];
+  for (const [placement, thumb, expected] of [
+    ['see-also', undefined, 'see-also'], ['guide-step', undefined, 'guide-step'], ['links-hub', 'photo', 'links-hub'],
+    [undefined, undefined, 'text'], [undefined, 'ogp', 'thumb-ogp'],
+  ]) {
+    const events = [];
+    const observers = [];
+    class Observer {
+      constructor(callback) { this.callback = callback; observers.push(this); }
+      observe() {}
+      unobserve() {}
+    }
+    const surface = { dataset: { ctaPlacement: placement }, matches: () => !thumb, querySelector: () => (thumb ? card : null), closest: () => surface };
+    const card = { dataset: { thumb }, matches: () => false, closest: () => surface };
+    const target = thumb ? card : surface;
+    const document = { querySelectorAll: (selector) => (selector.includes('a[data-thumb]') ? (thumb ? [card] : []) : [surface]) };
+    runInNewContext(impression, { navPlacement, IntersectionObserver: Observer, WeakSet, document, observed: new WeakSet(), observeRevenueCtas: () => {}, gtag: { event: (event) => events.push(event) } });
+    observers[0].callback([{ target, isIntersecting: true, intersectionRatio: 1 }]);
+    const clicked = runInNewContext(click, { navPlacement, kind: 'nav', el: surface, anchor: target });
+    assert.deepEqual([events[0].params.cta_placement, clicked], [expected, expected]);
+  }
 });
 
 test('本文の途中に関連記事のカードを出さない（2026-11-26・表示 365 に対しクリック 2。記事末の関連記事に任せる）', () => {

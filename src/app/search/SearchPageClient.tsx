@@ -12,7 +12,7 @@ import { SearchResults } from "@/components/search/SearchResults";
 import { SearchFilters } from "@/components/search/SearchFilters";
 import { SearchPagination } from "@/components/search/SearchPagination";
 import { SearchZeroState, type PopularLink } from "@/components/search/SearchZeroState";
-import { getAllCategories, getCategoryLabel, type CategoryDef } from "@/lib/categories";
+import { getCategoryLabel, getVisibleCategories, type CategoryDef } from "@/lib/categories";
 import { type ExamData } from "@/lib/home-exam-cards";
 
 interface SearchPageClientProps {
@@ -32,7 +32,7 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
   const pathname = usePathname();
   const q = searchParams.get("q")?.trim() ?? "";
   const requestedCategory = searchParams.get("category") ?? "";
-  const category = getAllCategories().some(c => c.visible !== false && c.slug === requestedCategory) ? requestedCategory : "";
+  const category = getVisibleCategories().some(c => c.slug === requestedCategory) ? requestedCategory : "";
   const requestedPage = Number(searchParams.get("page") ?? 1);
   const page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
   const {

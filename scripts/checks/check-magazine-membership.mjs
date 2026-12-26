@@ -43,7 +43,7 @@
  *   node scripts/checks/check-magazine-membership.mjs --staged  関連 staged のときだけ・軸 A↔B のみ
  *   node scripts/checks/check-magazine-membership.mjs --json
  *
- * exit: 0 合格 / 1 件数ズレ・包含漏れ / 2 検査不成立（設定破損・対象ゼロ・--ci で snapshot 腐敗）
+ * exit: 0 合格 / 1 件数ズレ・包含漏れ / 2 検査不成立（設定破損・対象ゼロ・--ci で snapshot 腐敗か、ライブ収録数を照合できないマガジンがある）
  * 緊急回避: SKIP_MAGAZINE_MEMBERSHIP=1
  *
  * 真実源: config/note-magazine-membership.json
@@ -210,6 +210,16 @@ export function stagedRelevance(paths, snapshotRel) {
     || p.includes('src/lib/note-magazines.ts')
     || p === datasetPath('config.note-magazine-membership'));
   return { relevant, snapshot };
+}
+
+/**
+ * 終了コードを決める（純関数・テストから使う）。--ci はライブ軸で全件を照合する約束なので、
+ * 収録記事を取得できなかったマガジンが 1 件でもあれば、価格欄の件数が合っていても検査不成立（DN-1553）。
+ */
+export function membershipExitCode({ ci, rows, leaks = 0, inclusionUnverified = 0 }) {
+  if (ci && rows.some((r) => r.liveCount == null && r.kind !== 'no-sot')) return 2;
+  if (rows.some((r) => !r.ok) || leaks || (ci && inclusionUnverified)) return 1;
+  return 0;
 }
 
 function relevantStaged() {
@@ -402,6 +412,9 @@ function main(argv = process.argv.slice(2)) {
     say(`  ${r.ok ? '✓' : '✗'} ${r.id.padEnd(46)} 期待 ${String(r.expected).padStart(3)}`
       + `（repo ${r.repoCount}${r.extra ? ` +${r.extra}` : ''}${staleLive[r.id] ? `・旧版 ${staleLive[r.id].count} 本はライブだけ` : ''}）  SoT ${r.declared ?? '-'}  ライブ ${r.liveCount ?? '-'}`);
   }
+  // 価格欄の一致とライブの照合は別に数える（片方だけ合っていても「照合した」にしない）
+  const liveUnchecked = rows.filter((r) => r.liveCount == null);
+  say(`  照合できた件数: 価格欄の件数 ${rows.filter((r) => r.declared != null).length}/${rows.length}・ライブの収録数 ${rows.length - liveUnchecked.length}/${rows.length}`);
   const descWarns = rows.filter((r) => r.descWarn);
   for (const r of descWarns) say(`  ! ${r.id}: ${r.descWarn}（非ゲート）`);
   if (unreferenced.length) say(`  — どの分類からも参照されないマガジン ${unreferenced.length} 件（単発記事系など）`);
@@ -429,7 +442,6 @@ function main(argv = process.argv.slice(2)) {
 
   if (ci && inclusionUnverified.length) {
     console.error(`\n[check-magazine-membership] ✗ 包含を照合できない束ね ${inclusionUnverified.length} 組（snapshot にパックか構成元が無い）: ${inclusionUnverified.join(', ')}`);
-    exitWith(1);
   }
   if (leaks.length) {
     console.error(`\n[check-magazine-membership] ✗ 束ね商品の包含漏れ ${leaks.length} 組（構成元にあってパックに無い記事）`);
@@ -448,19 +460,21 @@ function main(argv = process.argv.slice(2)) {
   }
 
   // --ci は軸 C が使えることを保証している（使えなければ上で exit 2 済み）。
-  // その文脈で未照合が残るのは、snapshot にそのマガジンが無いということ＝見逃しになる。
-  if (ci && unverified.length) {
-    console.error(`\n[check-magazine-membership] ✗ 未照合 ${unverified.length} 件（--ci ではライブ軸で全件照合できるはず）`);
-    for (const r of unverified) console.error(`  ${r.id}  ${r.detail}`);
-    console.error('\n  snapshot にそのマガジンが無いか、noteUrl が SoT と食い違っている。');
-    exitWith(1);
+  // その文脈でライブの収録数が無いのは、収録記事の取得失敗か snapshot にそのマガジンが無い＝見逃しになる。
+  if (ci && liveUnchecked.length) {
+    console.error(`\n[check-magazine-membership] ✗ 検査不成立: ライブの収録数を照合できないマガジン ${liveUnchecked.length} 件`);
+    for (const r of liveUnchecked) console.error(`  ${r.id}`);
+    console.error('\n  収録記事の取得に失敗したか、noteUrl が SoT と食い違っている。npm run verify-note-magazines -- --contents --json で取り直す。');
   }
 
+  const code = membershipExitCode({ ci, rows, leaks: leaks.length, inclusionUnverified: inclusionUnverified.length });
   if (bad.length === 0) {
-    if (leaks.length) exitWith(1);
-    say('[check-magazine-membership] ✓ 期待収録数と SoT 表記'
-      + (freshness.ok ? '・ライブ収録数・束ね商品の包含' : '') + 'は一致');
-    exitWith(0);
+    if (code === 0) {
+      const checked = !freshness.ok ? '' : liveUnchecked.length ? '・束ね商品の包含' : '・ライブ収録数・束ね商品の包含';
+      const skipped = freshness.ok && liveUnchecked.length ? `（ライブの収録数は ${liveUnchecked.length} 件を照合していない）` : '';
+      say(`[check-magazine-membership] ✓ 期待収録数と SoT 表記${checked}は一致${skipped}`);
+    }
+    exitWith(code);
   }
 
   console.error(`\n[check-magazine-membership] ✗ ${bad.length} 件でズレ`);
@@ -472,7 +486,7 @@ function main(argv = process.argv.slice(2)) {
     + '\n  3. snapshot 再生成 npm run verify-note-magazines -- --contents --json'
     + `\nペルソナ dir の外から収録している例外は ${datasetPath('config.note-magazine-membership')} の extras に理由付きで。`,
   );
-  exitWith(1);
+  exitWith(code);
 }
 
 /** pre-commit-dispatch が in-process で呼ぶ入口（process.exit を呼ばず { code } を返す・DN-0688） */

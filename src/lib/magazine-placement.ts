@@ -17,13 +17,14 @@
  */
 import { NOTE_LIST_ARTICLES } from './cta-density-policy.mjs';
 import type { DocGroupKey } from './doc-classifier';
-import { getMagazine, type MagazineId } from './note-magazines';
+import { getMagazine, NOTE_MAGAZINES, type MagazineId } from './note-magazines';
 import examCalendar from '../../config/exam-calendar.json';
 import { matchNoteProductPage } from './note-product-classification';
 import { extractReferencesSection } from './extract-references';
 import { isAfterExamDay } from './exam-dates';
 import { activeSeason, surfaceLeadProductId } from './cta-surfaces';
 import { PE_FIRST_STAGE_OTHER_DEPTS, PE_FIRST_STAGE_SUBJECTS } from './pe-first-stage-subjects';
+import { pe1PdfCovers, peDeptScopeNotice } from './quiz/pe-first-stage-coverage.mjs';
 
 export interface PlacementSlot {
   readonly magazineId: MagazineId;
@@ -1050,13 +1051,14 @@ function resolvePlacementRaw(
   }
 
   // 旧年度・再試験・令和8年度は560問PDF（令和元〜7年度）の収録外。年度に依存しない要点整理へ案内する。
-  if (/^pe-first-stage-(h(?:2[3-9]|30)|r01-retry|r08)-(basic|aptitude|construction)$/.test(slug)) {
+  const pe1Year = /^pe-first-stage-(h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-(basic|aptitude|construction)$/.exec(slug);
+  if (pe1Year && !pe1PdfCovers(NOTE_MAGAZINES['pe1-takuitsu-pdf'].pageMatch!, pe1Year[1], pe1Year[2])) {
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [] };
   }
   // 上下水道・水産の専門教材は未発売。全部門共通の基礎・適性だけを対象として案内する。
   if (/^pe-first-stage-(?:(?:h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-water-supply|guide-water-supply-subject)$/.test(slug)) {
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [],
-      scopeNotice: '基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、上下水道の専門科目は含みません。' };
+      scopeNotice: peDeptScopeNotice('上下水道') };
   }
   // 建設・上下水道以外の部門の専門科目（水産・衛生工学・経営工学・情報工学・応用理学・環境）も同じ。部門名は slug から引く
   const pe1Dept = /^pe-first-stage-(?:h(?:2[3-9]|30)|r0[1-8](?:-retry)?)-([a-z-]+)$/.exec(slug)?.[1];
@@ -1064,7 +1066,7 @@ function resolvePlacementRaw(
   if (pe1DeptSubject) {
     const dept = pe1DeptSubject.label;
     return { top: slot('pe1-anki-note', slug, 'top'), inline: [],
-      scopeNotice: `基礎・適性科目の復習に使える教材です。収録の専門科目は建設部門向けで、${dept}部門の専門科目は含みません。` };
+      scopeNotice: peDeptScopeNotice(`${dept}部門`) };
   }
 
   // 11. 高流入なのに note 導線が無かった 5 面（DN-0128・2026-08-25）。
