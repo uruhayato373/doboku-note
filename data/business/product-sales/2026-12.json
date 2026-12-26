@@ -15,7 +15,7 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "royalty",
-      "fetchedAt": "2026-12-12T01:13:41.031Z",
+      "fetchedAt": "2026-12-26T00:45:38.538Z",
       "note": "件数は KDP レポートに無い（推計ロイヤリティの円だけ）。行の無い doboku-note の本は計測済み・0 円",
       "reason": "月末より前の取得（残りの日の販売が入っていない）"
     },
@@ -23,22 +23,22 @@
       "status": "partial",
       "provisional": true,
       "amountBasis": "net",
-      "fetchedAt": "2026-12-05T00:48:48.163Z",
+      "fetchedAt": "2026-12-20T00:59:48.000Z",
       "note": "クローズ日で計上・手数料控除後。おひねり（tip）は金額に入れ、件数に数えない"
     },
     "a8": {
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-12-19T00:33:39.300Z",
+      "fetchedAt": "2026-12-26T00:38:50.939Z",
       "note": "案件別の単月レポート。count は発生件数（キャンセルを含む）、amountYen は確定報酬。発生 0 の案件は行が無い＝計測済み・0 件",
-      "otherPrograms": 3
+      "otherPrograms": 4
     },
     "moshimo": {
       "status": "partial",
       "provisional": true,
       "amountBasis": "approved",
-      "fetchedAt": "2026-12-12T01:06:36.607Z",
+      "fetchedAt": "2026-12-26T00:42:09.079Z",
       "note": "画面で観測した案件だけを収録。行のない案件は未計測。承認は後日の取得で変わり得る"
     }
   },
@@ -51,30 +51,8 @@
         "B0HBR2F6KZ"
       ],
       "count": null,
-      "amountYen": 2203,
-      "kenpYen": 105
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-e-02",
-      "bookId": "e-02",
-      "destinationIds": [
-        "B0H3GX3HNW"
-      ],
-      "count": null,
-      "amountYen": 1170,
-      "kenpYen": 126
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-c-02",
-      "bookId": "c-02",
-      "destinationIds": [
-        "B0HB3JF9QZ"
-      ],
-      "count": null,
-      "amountYen": 1166,
-      "kenpYen": 117
+      "amountYen": 3440,
+      "kenpYen": 293
     },
     {
       "destination": "amazon",
@@ -84,19 +62,8 @@
         "B0HB3374VL"
       ],
       "count": null,
-      "amountYen": 1124,
-      "kenpYen": 75
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-c-06",
-      "bookId": "c-06",
-      "destinationIds": [
-        "B0HB37CTYN"
-      ],
-      "count": null,
-      "amountYen": 1113,
-      "kenpYen": 64
+      "amountYen": 2256,
+      "kenpYen": 158
     },
     {
       "destination": "amazon",
@@ -106,7 +73,7 @@
         "B0HBR397N3"
       ],
       "count": null,
-      "amountYen": 1056,
+      "amountYen": 2105,
       "kenpYen": 7
     },
     {
@@ -117,7 +84,7 @@
         "B0HB3KWZBD"
       ],
       "count": null,
-      "amountYen": 1049,
+      "amountYen": 2098,
       "kenpYen": 0
     },
     {
@@ -128,7 +95,62 @@
         "B0HBQSYKZ6"
       ],
       "count": null,
-      "amountYen": 1049,
+      "amountYen": 2098,
+      "kenpYen": 0
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-e-02",
+      "bookId": "e-02",
+      "destinationIds": [
+        "B0H3GX3HNW"
+      ],
+      "count": null,
+      "amountYen": 1322,
+      "kenpYen": 278
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-06",
+      "bookId": "c-06",
+      "destinationIds": [
+        "B0HB37CTYN"
+      ],
+      "count": null,
+      "amountYen": 1199,
+      "kenpYen": 150
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-02",
+      "bookId": "c-02",
+      "destinationIds": [
+        "B0HB3JF9QZ"
+      ],
+      "count": null,
+      "amountYen": 1173,
+      "kenpYen": 124
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-05",
+      "bookId": "c-05",
+      "destinationIds": [
+        "B0HB3CL6C7"
+      ],
+      "count": null,
+      "amountYen": 1136,
+      "kenpYen": 87
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-g-01",
+      "bookId": "g-01",
+      "destinationIds": [
+        "B0HGXCGGS2"
+      ],
+      "count": null,
+      "amountYen": 630,
       "kenpYen": 0
     },
     {
@@ -144,47 +166,36 @@
     },
     {
       "destination": "amazon",
-      "productId": "kindle-a-01",
-      "bookId": "A-01",
-      "destinationIds": [
-        "B0H8B1HYRY"
-      ],
-      "count": null,
-      "amountYen": 130,
-      "kenpYen": 130
-    },
-    {
-      "destination": "amazon",
       "productId": "kindle-d-01",
       "bookId": "d-01",
       "destinationIds": [
         "B0H8JHYGH9"
       ],
       "count": null,
-      "amountYen": 129,
-      "kenpYen": 129
+      "amountYen": 127,
+      "kenpYen": 127
     },
     {
       "destination": "amazon",
-      "productId": "kindle-c-03",
-      "bookId": "c-03",
+      "productId": "kindle-a-01",
+      "bookId": "A-01",
       "destinationIds": [
-        "B0HB3BLV94"
+        "B0H8B1HYRY"
       ],
       "count": null,
-      "amountYen": 60,
-      "kenpYen": 60
+      "amountYen": 124,
+      "kenpYen": 124
     },
     {
       "destination": "amazon",
-      "productId": "kindle-c-05",
-      "bookId": "c-05",
+      "productId": "kindle-s-01-r0608",
+      "bookId": "s-01-r0608",
       "destinationIds": [
-        "B0HB3CL6C7"
+        "B0HTKG7V5L"
       ],
       "count": null,
-      "amountYen": 35,
-      "kenpYen": 35
+      "amountYen": 106,
+      "kenpYen": 106
     },
     {
       "destination": "amazon",
@@ -194,30 +205,41 @@
         "B0HRS3HF3J"
       ],
       "count": null,
-      "amountYen": 32,
-      "kenpYen": 32
+      "amountYen": 85,
+      "kenpYen": 85
     },
     {
       "destination": "amazon",
-      "productId": "kindle-g-02",
-      "bookId": "g-02",
+      "productId": "kindle-s-02-r0608",
+      "bookId": "s-02-r0608",
       "destinationIds": [
-        "B0HGXLGJ5Y"
+        "B0HV1KYNGN"
       ],
       "count": null,
-      "amountYen": 19,
-      "kenpYen": 19
+      "amountYen": 85,
+      "kenpYen": 85
     },
     {
       "destination": "amazon",
-      "productId": "kindle-b-reiwa",
-      "bookId": "b-reiwa",
+      "productId": "kindle-c-03",
+      "bookId": "c-03",
       "destinationIds": [
-        "B0H94Y52ZL"
+        "B0HB3BLV94"
       ],
       "count": null,
-      "amountYen": 7,
-      "kenpYen": 7
+      "amountYen": 83,
+      "kenpYen": 83
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-s-02-r0405",
+      "bookId": "s-02-r0405",
+      "destinationIds": [
+        "B0HTKDK7QM"
+      ],
+      "count": null,
+      "amountYen": 79,
+      "kenpYen": 79
     },
     {
       "destination": "amazon",
@@ -227,8 +249,74 @@
         "B0HB3H3N7Y"
       ],
       "count": null,
+      "amountYen": 35,
+      "kenpYen": 35
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-g-02",
+      "bookId": "g-02",
+      "destinationIds": [
+        "B0HGXLGJ5Y"
+      ],
+      "count": null,
+      "amountYen": 34,
+      "kenpYen": 34
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-d-02",
+      "bookId": "d-02",
+      "destinationIds": [
+        "B0H8L2WXBY"
+      ],
+      "count": null,
+      "amountYen": 31,
+      "kenpYen": 31
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-c-09",
+      "bookId": "c-09",
+      "destinationIds": [
+        "B0HB34VG8C"
+      ],
+      "count": null,
+      "amountYen": 15,
+      "kenpYen": 15
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-b-reiwa",
+      "bookId": "b-reiwa",
+      "destinationIds": [
+        "B0H94Y52ZL"
+      ],
+      "count": null,
+      "amountYen": 10,
+      "kenpYen": 10
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-e-01",
+      "bookId": "e-01",
+      "destinationIds": [
+        "B0H8ZZMM7R"
+      ],
+      "count": null,
       "amountYen": 7,
       "kenpYen": 7
+    },
+    {
+      "destination": "amazon",
+      "productId": "kindle-s-01-r0405",
+      "bookId": "s-01-r0405",
+      "destinationIds": [
+        "B0HTK9GLH5"
+      ],
+      "count": null,
+      "amountYen": 5,
+      "kenpYen": 5
     },
     {
       "destination": "amazon",
@@ -320,6 +408,17 @@
     },
     {
       "destination": "amazon",
+      "productId": "kindle-c-06-r0608",
+      "bookId": "c-06-r0608",
+      "destinationIds": [
+        "B0HX38N8M8"
+      ],
+      "count": null,
+      "amountYen": 0,
+      "kenpYen": 0
+    },
+    {
+      "destination": "amazon",
       "productId": "kindle-c-07",
       "bookId": "c-07",
       "destinationIds": [
@@ -331,43 +430,10 @@
     },
     {
       "destination": "amazon",
-      "productId": "kindle-c-09",
-      "bookId": "c-09",
-      "destinationIds": [
-        "B0HB34VG8C"
-      ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
       "productId": "kindle-d-00",
       "bookId": "d-00",
       "destinationIds": [
         "B0H96JKYCX"
-      ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-d-02",
-      "bookId": "d-02",
-      "destinationIds": [
-        "B0H8L2WXBY"
-      ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
-      "productId": "kindle-e-01",
-      "bookId": "e-01",
-      "destinationIds": [
-        "B0H8ZZMM7R"
       ],
       "count": null,
       "amountYen": 0,
@@ -551,17 +617,6 @@
     },
     {
       "destination": "amazon",
-      "productId": "kindle-g-01",
-      "bookId": "g-01",
-      "destinationIds": [
-        "B0HGXCGGS2"
-      ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
-    },
-    {
-      "destination": "amazon",
       "productId": "kindle-h-01",
       "bookId": "h-01",
       "destinationIds": [
@@ -606,25 +661,23 @@
     },
     {
       "destination": "amazon",
-      "productId": "kindle-s-01-r0608",
-      "bookId": "s-01-r0608",
+      "productId": "kindle-s-03",
+      "bookId": "s-03",
       "destinationIds": [
-        "B0HTKG7V5L"
+        "B0HX2YRD69"
       ],
       "count": null,
       "amountYen": 0,
       "kenpYen": 0
     },
     {
-      "destination": "amazon",
-      "productId": "kindle-s-02-r0608",
-      "bookId": "s-02-r0608",
+      "destination": "coconala",
+      "productId": "coconala-pe-construction-tensaku",
       "destinationIds": [
-        "B0HV1KYNGN"
+        "4502256"
       ],
-      "count": null,
-      "amountYen": 0,
-      "kenpYen": 0
+      "count": 1,
+      "amountYen": 2340
     },
     {
       "destination": "coconala",
@@ -645,7 +698,7 @@
       "amountYen": 0,
       "grossYen": 0,
       "approvedCount": 0,
-      "clicks": 8
+      "clicks": 9
     },
     {
       "destination": "moshimo",
