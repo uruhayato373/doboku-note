@@ -1,5 +1,7 @@
 import StudyPlanClient from './StudyPlanClient';
+import ExamCalendarDownload, { type CalendarExam } from './ExamCalendarDownload';
 import examCalendar from '../../../../config/exam-calendar.json';
+import registry from '../../../../config/qualification-registry.json';
 import ToolPageShell from '@/components/tools/ToolPageShell';
 import RelatedPages from '@/components/ui/RelatedPages/RelatedPages';
 import AffiliateSlot from '@/components/ui/AffiliateSlot/AffiliateSlot';
@@ -20,6 +22,14 @@ const EXAMS = [
   { id: 'pe-comprehensive', label: `${qualificationShortLabel('pe-comprehensive-management')} 筆記（必須）`, date: events['pe-comprehensive-management'].events.written.date },
   { id: 'other', label: 'その他の試験', date: '' },
 ];
+
+// 展開中の資格だけを、資格の一覧と同じ順で出す
+const CALENDAR_EXAMS: CalendarExam[] = registry.qualifications
+  .filter((q) => q.portfolio === 'active' && q.id in events)
+  .map((q) => {
+    const exam = (events as unknown as Record<string, Omit<CalendarExam, 'id' | 'verifiedAt'> & { verification?: { checkedAt?: string } }>)[q.id]!;
+    return { id: q.id, label: qualificationShortLabel(q.id), source: exam.source, verifiedAt: exam.verification?.checkedAt ?? examCalendar.verifiedAt, events: exam.events };
+  });
 
 export const metadata = toolMetadata({
   path: '/tools/study-plan',
@@ -47,6 +57,9 @@ export default function StudyPlanPage() {
           />
         }
       />
+      <div className={`${READING_CONTAINER} pb-10 print:hidden`}>
+        <ExamCalendarDownload exams={CALENDAR_EXAMS} />
+      </div>
       {/* 印刷には出さない */}
       <div className="print:hidden">
         <AffiliateSlot page={{ pageKind: 'tool' }} slot="tool-end" className={`${READING_CONTAINER} pb-10`} />
