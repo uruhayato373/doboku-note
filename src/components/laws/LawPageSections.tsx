@@ -41,7 +41,7 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
           <ul className="flex flex-wrap gap-x-4 gap-y-2 text-px-14">
             {articles.map((a) => (
               <li key={`${a.lawId}-${a.article}`}>
-                <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">{a.label}</a>
+                <a href={a.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) underline">{a.label}</a>
                 <span className="ml-1 text-px-12 text-(--ink-muted)">（{a.count}）</span>
               </li>
             ))}

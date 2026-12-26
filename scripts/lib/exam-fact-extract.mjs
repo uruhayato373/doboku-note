@@ -177,6 +177,7 @@ export function checkPassRates({ text, dir, stats, examIds, title = '' }) {
       res.picked++;
       if (/[〜～~－-]\s*$/.test(prefix) || /から\s*$/.test(prefix)) { skip('範囲表記'); continue; }
       if (/合格基準|得点率|配点|正答率|基準点/.test(u.text)) { skip('合格基準などの文'); continue; }
+      if (/科目別/.test(prefix)) { skip('選択科目ごとの数字'); continue; }
       const fy = lastYearMarker(prefix);
       if (fy == null) { skip('年度が読み取れない'); continue; }
       let cands = narrowByAlias(clause, cands0);

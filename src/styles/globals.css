@@ -1185,8 +1185,10 @@
     scroll-padding-top: 5rem;
   }
 
+  /* 文字色の既定。指定の無い文字が黒のままだと、暗い表示で背景に沈んで読めない */
   body {
     @apply antialiased;
+    color: var(--ink-body);
   }
 
   /* モーション控えめ設定を尊重（.card-interactive 等の transform/transition を無効化） */
