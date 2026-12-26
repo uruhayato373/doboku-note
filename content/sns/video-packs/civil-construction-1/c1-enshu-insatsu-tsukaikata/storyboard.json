@@ -1,0 +1,263 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 3,
+      "narration": "画面と紙の使い分け。",
+      "caption": "過去問は画面と紙でどう使い分ける",
+      "visual": {
+        "kind": "cover",
+        "heading": "画面と紙、どう使い分ける？",
+        "items": [
+          "1級土木施工管理技士"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "premise",
+      "start": 3,
+      "end": 14,
+      "narration": "画面だと流し読みになる。紙にも書いて確かめたい。今日の完成形は、画面で理由を確かめ、A4の解答用紙に書いて解き直すことです。",
+      "caption": "画面で理由を確かめ、解答用紙で解き直す",
+      "visual": {
+        "heading": "今日の完成形",
+        "items": [
+          "画面の演習\n1問ずつ採点\n解説を読む",
+          "紙の練習用紙\n解答欄に書く\n答えは別の紙"
+        ],
+        "art": {
+          "type": "compare",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "start",
+      "start": 14,
+      "end": 22,
+      "narration": "1級土木の第一次検定の無料演習です。「まず3問だけ」で分野を選び、「3問始める」を押します。",
+      "caption": "分野を選んで3問始める",
+      "visual": {
+        "heading": "まず3問だけ始める",
+        "items": [
+          "分野を選ぶ",
+          "3問始める"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/screens/start.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              }
+            ],
+            "top": {
+              "text": "^まず3問だけ$"
+            },
+            "mark": {
+              "button": "3問始める"
+            }
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "explain",
+      "start": 22,
+      "end": 32,
+      "narration": "選ぶとすぐに採点され、選択肢ごとの解説が出ます。合っていた問題も、ほかの選択肢がどこで違うかを確かめます。",
+      "caption": "選択肢ごとの解説を確かめる",
+      "visual": {
+        "heading": "選んだら理由を読む",
+        "items": [
+          "すぐに採点",
+          "選択肢ごとの解説"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/screens/explain.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              },
+              {
+                "click": {
+                  "button": "3問始める"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              }
+            ],
+            "top": {
+              "text": "^不正解（正解は|^正解！$"
+            },
+            "margin": 40
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "print-setting",
+      "start": 32,
+      "end": 41,
+      "narration": "紙にするときは、「印刷する練習用紙を作る」へ。試験、年度、分野、件数を選びます。件数は最大50問です。",
+      "caption": "年度・分野・件数を選ぶ（最大50問）",
+      "visual": {
+        "heading": "練習用紙の条件を選ぶ",
+        "items": [
+          "年度と分野を選ぶ",
+          "件数は最大50問",
+          "別紙の有無を選ぶ"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/screens/print-setting.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz/print?exam=civil-1",
+            "top": {
+              "text": "^試験$"
+            },
+            "mark": {
+              "button": "^印刷する$"
+            },
+            "margin": 24
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "sheet",
+      "start": 41,
+      "end": 50,
+      "narration": "下には解答用紙ができます。紙に問題文は載りません。各問のURLを開いて読み、番号を解答欄に書きます。",
+      "caption": "問題文は各問のURLで読み、番号を書く",
+      "visual": {
+        "heading": "解答用紙に答えを書く",
+        "items": [
+          "問題番号とURL",
+          "問題文は画面で読む"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/screens/sheet.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz/print?exam=civil-1",
+            "top": {
+              "css": "#sheet-questions"
+            }
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "answers",
+      "start": 50,
+      "end": 59,
+      "narration": "答え合わせ用の紙は別に印刷されます。解き終わるまで裏返して、手の届かない所に置いておきましょう。",
+      "caption": "答えの紙は解き終わるまで見ない",
+      "visual": {
+        "heading": "答え合わせは別の紙",
+        "items": [
+          "答えは別紙",
+          "解き終えてから見る"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/screens/answers.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz/print?exam=civil-1",
+            "steps": [
+              {
+                "click": {
+                  "button": "画面で答えを見る"
+                }
+              }
+            ],
+            "top": {
+              "css": "#sheet-answers"
+            }
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 59,
+      "end": 70,
+      "narration": "まとめです。新しい分野は画面で理由を確かめる。覚えたか試すときは、答えを解答用紙に書く。間違えた問題は、画面の解説に戻ります。",
+      "caption": "理解は画面、確認は解答用紙、直しは画面",
+      "visual": {
+        "heading": "使い分けの目安",
+        "items": [
+          "新しい分野は画面で理由を確かめる",
+          "試すときは解答用紙に書く",
+          "間違えたら画面で解説に戻る"
+        ],
+        "art": {
+          "type": "checklist",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 70,
+      "end": 77,
+      "narration": "概要欄の勉強法の記事から無料演習を開いて、十問の練習用紙を一枚作ってください。",
+      "caption": "概要欄から、10問の用紙を1枚作る",
+      "visual": {
+        "heading": "10問の用紙を1枚作る",
+        "items": [
+          "概要欄の勉強法の記事を開く",
+          "10問の練習用紙を作る"
+        ],
+        "art": {
+          "type": "closing",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    }
+  ]
+}
