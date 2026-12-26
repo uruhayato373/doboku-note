@@ -13,6 +13,7 @@ import PracticeShelves from '@/components/category/PracticeShelves';
 import { practiceShelves } from '@/lib/practice-handbook';
 import { KeywordSection } from '@/components/category/KeywordSections';
 import PeConstructionRoadmap from '@/components/category/PeConstructionRoadmap';
+import { CEM_KEYWORD_SET } from '@/config/cem-keyword-set.mjs';
 import { quizExplanationScope, quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
 
 /** 分野別の節（受験ガイドの fields）。各資格の view が共用する */
@@ -276,7 +277,7 @@ export function PeComprehensiveView({ groups, sectionBreaks = [] }: { groups: Do
               </span>
             }
             title={`キーワードを全件見る（${keywordCount} 件）`}
-            description="文部科学省「総合技術監理 キーワード集 2026」に基づくセクション別索引へ"
+            description={`文部科学省「総合技術監理 キーワード集 ${CEM_KEYWORD_SET.year}」に基づくセクション別索引へ`}
           />
         </section>
       )}

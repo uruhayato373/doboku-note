@@ -19,6 +19,8 @@ import { dirname, join } from "node:path";
 import { readMdxFile, writeMdxFile } from "../lib/mdx-io.mjs";
 import { SITE_ORIGIN } from "../lib/site-identity.mjs";
 import { todayJst } from "../lib/jst-date.mjs";
+import { publicPathFromSlug } from "../lib/url-normalization.mjs";
+import { CEM_KEYWORD_SET } from "../../src/config/cem-keyword-set.mjs";
 import { REPO_ROOT as ROOT } from "../lib/repository-paths.mjs";
 
 const BACKLINKS = join(ROOT, "src/config/past-exam-backlinks.json");
@@ -31,7 +33,7 @@ const CSV_OUT = join(ROOT, "public/data/pe-cem-frequent-topics.csv");
 const SITE_DIR = join(ROOT, "content/site/pe-comprehensive-management");
 
 const PUBLIC_KEYWORD_ROOT = "/exam/pe-comprehensive-management/keywords";
-const PUBLIC_KEYWORD_GUIDE = "/exam/pe-comprehensive-management/guide/keyword-2027";
+const PUBLIC_KEYWORD_GUIDE = publicPathFromSlug(CEM_KEYWORD_SET.articleSlug);
 
 function publicKeywordPath(slug) {
   return `${PUBLIC_KEYWORD_ROOT}/${slug}`;
@@ -212,14 +214,14 @@ ${kanriBlocks}
 
 本データの基礎データ・集計方法・カバー率・ダウンロード方法を、次の項目に分けて記す。
 
-- **基礎データ**: 当サイトが文字起こしした技術士総合技術監理部門 択一過去問（${yearRange}）。各設問は[総合技術監理 キーワード集 2027](${PUBLIC_KEYWORD_GUIDE})の論点体系に沿って分類した。
+- **基礎データ**: 当サイトが文字起こしした技術士総合技術監理部門 択一過去問（${yearRange}）。各設問は[総合技術監理 キーワード集 ${CEM_KEYWORD_SET.year}](${PUBLIC_KEYWORD_GUIDE})の論点体系に沿って分類した。
 - **集計**: 論点ごとの設問紐づけ件数・出題年度を機械集計（\`scripts/build/build-frequent-topics.mjs\`）。新年度の過去問を追加すると自動で更新される。
 - 各論点名のリンク先は、その論点の定義・過去問・試験対策ポイントをまとめた個別解説ページである。
 - **カバー率**: キーワード集掲載 ${slugMeta.size} 論点のうち出題実績（本データの出現）を持つのは ${totalTopics}（${((totalTopics / slugMeta.size) * 100).toFixed(1)}%）。5 管理への分類率は ${((topics.filter((t) => t.kanri !== "その他").length / totalTopics) * 100).toFixed(1)}%（未分類は「その他」に計上）。
 - **全 ${totalTopics} 論点の集計データ**は [CSV でダウンロード](/data/pe-cem-frequent-topics.csv) できる（出典リンクの明記を条件に引用・転載可）。
 
 <Callout type="note" title="関連ページ">
-- [総合技術監理 キーワード集 2027](${PUBLIC_KEYWORD_GUIDE}) — 全文と2026年版からの変更点
+- [総合技術監理 キーワード集 ${CEM_KEYWORD_SET.year}](${PUBLIC_KEYWORD_GUIDE}) — 全文と${CEM_KEYWORD_SET.previousYear}年版からの変更点
 </Callout>
 `;
 

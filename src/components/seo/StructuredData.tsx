@@ -2,6 +2,7 @@ import type { DocMeta } from "@/lib/docs";
 import { inlinePlainText } from "@/lib/inline-links";
 
 import { AUTHOR } from "@/config/author";
+import { CEM_KEYWORD_SET } from "@/config/cem-keyword-set.mjs";
 import { CONTACT_EMAIL, SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { getCategoryBySlug, getCategoryHubPath, getCategoryLabel } from '@/lib/categories';
 import { categoryBreadcrumbHead } from '@/lib/category-breadcrumb';
@@ -14,7 +15,7 @@ import { qualificationLabel } from "@/lib/qualification-names";
 
 // キーワード集を持つ資格。名前は registry の正式名から作る（総監だけ版の年を付ける）
 const KEYWORD_SET_EDITION: Readonly<Record<string, string>> = {
-  "pe-comprehensive-management": " 2026",
+  "pe-comprehensive-management": ` ${CEM_KEYWORD_SET.year}`,
   "civil-construction-1": "",
   "civil-construction-2": "",
 };
@@ -93,7 +94,7 @@ function generateDefinedTermSchema(meta: DocMeta, baseUrl: string) {
       "@type": "DefinedTermSet",
       name: keywordSetName(category),
       url: category === "pe-comprehensive-management"
-        ? `${baseUrl}${getPublicDocPath('pe-comprehensive-management-keyword-2027')}`
+        ? `${baseUrl}${getPublicDocPath(CEM_KEYWORD_SET.articleSlug)}`
         : `${baseUrl}${getCategoryHubPath(category || 'uncategorized')}`,
     },
     inLanguage: "ja-JP",

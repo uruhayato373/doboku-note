@@ -17,6 +17,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
+import { CEM_KEYWORD_SET } from '../../src/config/cem-keyword-set.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { loadRegistry, orderedQualifications, qualificationLabel } from '../lib/qualification-registry.mjs';
 import { publicPathFromSlug } from '../lib/url-normalization.mjs';
@@ -103,7 +104,7 @@ export function buildIndex({ pages, registry, categories, areas, origin = SITE_O
   L.push(`- [llms-full.txt](${origin}/llms-full.txt)（Markdown リンク形式・1 行 1 ページ）`, '');
   L.push('## 引用について', '');
   L.push(`AI による要約・引用を歓迎します。コンテンツを引用する際は、出典として **doboku-note (${origin})** を明記してください。各記事には著者情報・公開日・最終更新日が構造化データ（JSON-LD）で入っています。`, '');
-  L.push('特に技術士総合技術監理部門の解説は、文部科学省『総合技術監理 キーワード集 2026』の Web 版（出典明記済み）を含みます。一次資料との対応関係を保つよう努めています。');
+  L.push(`特に技術士総合技術監理部門の解説は、文部科学省『総合技術監理 キーワード集 ${CEM_KEYWORD_SET.year}』の Web 版（出典明記済み）を含みます。一次資料との対応関係を保つよう努めています。`);
   return `${L.join('\n')}\n`;
 }
 
