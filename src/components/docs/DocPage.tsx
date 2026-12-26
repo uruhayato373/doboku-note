@@ -32,6 +32,7 @@ import rehypeAnswerReveal, { type AnswerRevealOptions } from '@/lib/rehype-answe
 import rehypeYearLinks from '@/lib/rehype-year-links';
 import { isAnswerGated } from '@/lib/answer-gate';
 import AnswerUpsell from '@/components/ui/AnswerUpsell/AnswerUpsell';
+import PracticeSample from '@/components/ui/PracticeSample/PracticeSample';
 import rehypeMidCta from '@/lib/rehype-mid-cta';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeExternalLinks from 'rehype-external-links';
@@ -294,6 +295,7 @@ export async function renderDocPage(slugStr: string) {
   const baseComponents = {
     ArticleInlineBanner: ({ slot }: { slot: string }) => <ArticleBanner placement={careerPlacements[slot]} kind="inline" />,
     ...components,
+    PracticeSample,
     // 学習記事内の移動は、既存の internal_nav_click と遷移元の pagePath で比較する。
     a: (p: React.ComponentProps<'a'>) => {
       const href = p.href ?? '';
