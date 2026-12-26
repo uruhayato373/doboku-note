@@ -232,6 +232,8 @@
 
 **観測（2026-12-25）**　新旧のキーワード27語の本文を執筆し、20ページを採点して9ページを直した。未確認はPUEの規格本文など4点
 
+**観測（2026-12-26）**　2026-12-26 の /code-audit で、2026年版の表記が残る箇所を確認した。構造化データは名称が2026年版・URLが2027年版で食い違う（src/components/seo/StructuredData.tsx:17 と 96）。画面は src/components/category/CategoryViews.tsx:279 と src/app/sitemap-keywords/page.tsx:19,27,139。版の年と全文記事の slug を 1 か所に置いて揃える。
+
 
 
 

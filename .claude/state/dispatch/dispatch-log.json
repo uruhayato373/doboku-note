@@ -24099,6 +24099,20 @@
         "待ち": "承認",
         "再開": "運営者が次を決めたとき: (1) note の変更点の記事を2027年版で新しく書くか改訂するか (2) 追加語27のうち個別ページを作る語（新規が要る案は約14語） (3) 本番反映（確認 2027-01-07）"
       }
+    },
+    {
+      "id": "DN-1463",
+      "at": "2026-12-26",
+      "task": "総監キーワード集2027年版（文科省 2026-11 公表）にサイトと note を対応させる",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-16",
+      "executor": "claude",
+      "session": "e26047c77be342961551a30a",
+      "outcome": "observed",
+      "note": "2026-12-26 の /code-audit で、2026年版の表記が残る箇所を確認した。構造化データは名称が2026年版・URLが2027年版で食い違う（src/components/seo/StructuredData.tsx:17 と 96）。画面は src/components/category/CategoryViews.tsx:279 と src/app/sitemap-keywords/page.tsx:19,27,139。版の年と全文記事の slug を 1 か所に置いて揃える。",
+      "verification": null,
+      "commit": "a12545d92dd3"
     }
   ]
 }
