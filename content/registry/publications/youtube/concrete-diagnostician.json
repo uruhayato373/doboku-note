@@ -8,7 +8,7 @@
       "work": "cd-goukaku-go-shunin-shindanshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform/scene-001",
@@ -70,7 +70,42 @@
         "contentSha256": "312be35db5053c7702062085a68eb83800812039981d48a6a9c69fe23d8acd32"
       },
       "times": {
-        "rendered": "2026-12-26T23:25:50.848Z"
+        "rendered": "2026-12-26T23:25:50.848Z",
+        "uploaded": "2026-12-26T23:28:39.190Z",
+        "scheduled": "2026-12-26T23:28:48.622Z"
+      },
+      "delivery": {
+        "inputSha256": "4a313a2627987c57abb1f3b5f16f45e4c6ce99fd02b70e116551784629c7f688",
+        "marker": "dn-single-b67bfba06f2af48683d73b106d393f5981535bc3",
+        "uploadRequestedAt": "2026-12-26T23:27:45.477Z",
+        "videoId": "iASj1137Gso",
+        "processedAt": "2026-12-26T23:28:38.610Z",
+        "thumbnailRequestedAt": "2026-12-26T23:28:39.335Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/iASj1137Gso/default.jpg?sqp=CMyZwdkG&rs=AOn4CLBop-7QfbvmlSNBWIQLZw7xlH6I8g",
+          "https://i9.ytimg.com/vi/iASj1137Gso/mqdefault.jpg?sqp=CMyZwdkG&rs=AOn4CLDVF9cmMWwgSkMr9aRjhgiAFjJwqA",
+          "https://i9.ytimg.com/vi/iASj1137Gso/hqdefault.jpg?sqp=CMyZwdkG&rs=AOn4CLD9pwzo91wLJ3PsG2bfBcSVMvL_bA",
+          "https://i9.ytimg.com/vi/iASj1137Gso/sddefault.jpg?sqp=CMyZwdkG&rs=AOn4CLDSWXKQCire3_AXaJfPiEZjM9DsOw",
+          "https://i9.ytimg.com/vi/iASj1137Gso/maxresdefault.jpg?sqp=CMyZwdkG&rs=AOn4CLDUrpkWymD3rYCvZOIaZvdXOzufJw",
+          "https://i9.ytimg.com/vi/iASj1137Gso/fhddefault.jpg?sqp=CMyZwdkG&rs=AOn4CLC-Y94mfq3rSQUtXTXbxVnhUsrltw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T23:28:43.453Z",
+        "scheduleRequestedAt": "2026-12-26T23:28:44.776Z",
+        "scheduleAt": "2027-01-19T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-26T23:28:48.622Z"
+      },
+      "platform": {
+        "id": "iASj1137Gso",
+        "url": "https://www.youtube.com/watch?v=iASj1137Gso",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T23:28:43.453Z"
       }
     },
     {
