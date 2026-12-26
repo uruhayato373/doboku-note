@@ -534,6 +534,12 @@
           "role": "判断"
         },
         {
+          "command": "report-business-scenarios",
+          "label": "添削の受注余力と制作費の回収件数（仮定の試算）",
+          "stage": "受取・販売",
+          "role": "判断"
+        },
+        {
           "command": "report-site-to-sales",
           "label": "サイト送客から販売まで",
           "stage": "受取・販売",

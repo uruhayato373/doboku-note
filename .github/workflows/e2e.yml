@@ -50,6 +50,7 @@ on:
       - "scripts/build/generate-rss.mjs"
       - "scripts/checks/check-public-bloat.mjs"
       - "scripts/build/build-frequent-topics.mjs"
+      - "scripts/build/build-kindle-coverage.mjs"
       - "scripts/build/build-llms-txt.mjs"
       - "scripts/build/build-llms-extra.ts"
       - "scripts/build/build-pe-study-articles.mjs"

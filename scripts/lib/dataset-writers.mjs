@@ -77,6 +77,7 @@ export const WRITERS = {
 
   // ===== 計画 =====
   'config.revenue-calendar': ['human'],
+  'config.business-scenarios': ['human'],
   'config.channel-annual-plan': ['human'],
   'config.annual-roadmap': ['human'],
   'state.todo-claims': { writer: ['script:todo:claim', 'script:todo:complete', 'script:todo:release'], note: 'claim が記録を足し、complete と release が外す' },

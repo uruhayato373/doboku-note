@@ -5,6 +5,7 @@ import PageShell from '@/components/layout/PageShell';
 import PageHeader from '@/components/layout/PageHeader';
 import { WIDE_CONTAINER } from '@/components/layout/container';
 import LinksToc from '@/components/links/LinksToc';
+import SupportSection from '@/components/links/SupportSection';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import Arrow from '@/components/ui/Arrow/Arrow';
 import { AFFILIATE_LINK_REFERRER_POLICY, AFFILIATE_LINK_REL, AffiliatePrBadge, TrackingPixel } from '@/components/ui/AffiliateParts';
@@ -96,7 +97,7 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
             <span className="flex-1">口頭試験・申込の教材の違いを見る</span><Arrow />
           </Link>
         )}
-        {(exam.id === 'pavement' || exam.id === 'surveyor' || exam.id === 'pe-construction') && (
+        {['pavement', 'surveyor', 'pe-construction', 'pe-comprehensive-management', 'civil-construction-1', 'civil-construction-2'].includes(exam.id) && (
           <Link href={exam.siteHref + '#study-path'} data-cta="nav" data-cta-label={'choose-' + exam.id} data-cta-placement="links-hub"
             className={`${ROW_CLASS} text-sm font-bold text-(--accent)`}>
             <span className="flex-1">購入済みの教材を除いて選ぶ</span><Arrow />
@@ -143,7 +144,8 @@ export default function LinksPage() {
         <div className="gap-5 md:columns-2 xl:columns-3">
           {catalog.map((exam) => <div key={exam.id} className="mb-5 break-inside-avoid"><QualificationCard exam={exam} /></div>)}
         </div>
-        <div className="mt-8 border-t border-(--rule-soft) pt-4 text-sm dark:border-(--rule-soft)">
+        <SupportSection />
+        <div className="pt-4 text-sm">
           <Link href="/about" className="focus-ring text-(--accent) hover:underline">運営者について</Link>
         </div>
         <TrackingPixel src={catalog.some((exam) => exam.support.length > 0) ? COCONALA_A8_PIXEL : undefined} />

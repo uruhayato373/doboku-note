@@ -16,7 +16,100 @@
     "premiumIntentRate": 0,
     "emailInterestUsers": 0,
     "lineInterestUsers": 0,
-    "noteCtaUsers": 1
+    "noteCtaUsers": 1,
+    "secondCompleteUsers": 0,
+    "writtenGuideUsers": 0
+  },
+  "peFirstStage": null,
+  "stages": {
+    "civil1": [
+      {
+        "event": "premium_view",
+        "label": "案内の表示",
+        "users": 1,
+        "reason": null
+      },
+      {
+        "event": "quiz_start",
+        "label": "開始",
+        "users": 2,
+        "reason": null
+      },
+      {
+        "event": "quiz_first_answer",
+        "label": "1問目の解答",
+        "users": null,
+        "reason": "この期間は送っていない版"
+      },
+      {
+        "event": "quiz_complete",
+        "label": "完了",
+        "users": 0,
+        "reason": null
+      },
+      {
+        "event": "review_start",
+        "label": "復習の開始",
+        "users": 0,
+        "reason": null
+      },
+      {
+        "event": "quiz_second_complete",
+        "label": "2回目の完了",
+        "users": null,
+        "reason": "この期間は送っていない版"
+      },
+      {
+        "event": "written_guide_click",
+        "label": "記述の解説へ移動",
+        "users": null,
+        "reason": "この期間は送っていない版"
+      }
+    ],
+    "peFirstStage": [
+      {
+        "event": "premium_view",
+        "label": "案内の表示",
+        "users": null,
+        "reason": "取得していない"
+      },
+      {
+        "event": "quiz_start",
+        "label": "開始",
+        "users": null,
+        "reason": "取得していない"
+      },
+      {
+        "event": "quiz_first_answer",
+        "label": "1問目の解答",
+        "users": null,
+        "reason": "取得していない"
+      },
+      {
+        "event": "quiz_complete",
+        "label": "完了",
+        "users": null,
+        "reason": "取得していない"
+      },
+      {
+        "event": "review_start",
+        "label": "復習の開始",
+        "users": null,
+        "reason": "取得していない"
+      },
+      {
+        "event": "quiz_second_complete",
+        "label": "2回目の完了",
+        "users": null,
+        "reason": "取得していない"
+      },
+      {
+        "event": "written_guide_click",
+        "label": "記述の解説へ移動",
+        "users": null,
+        "reason": "取得していない"
+      }
+    ]
   },
   "gates": {
     "quizUsers100": false,

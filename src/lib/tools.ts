@@ -14,9 +14,45 @@ export const TOOLS = [
     tag: "演習",
   },
   {
+    href: "/tools/calc-steps",
+    title: "配合計算・単位換算の段階別演習",
+    desc: "コンクリートの配合計算と単位換算を、前提・式・数値・単位・丸めの順に1段ずつ解き、間違えた段で理由を確認。",
+    tag: "演習",
+  },
+  {
+    href: "/tools/answer-rewrite",
+    title: "答案の書き直し比較（小論文・経験記述）",
+    desc: "初稿と改稿を並べて文字数と変更箇所を表示し、課題・理由・対策・結果を自分で点検。本文は保存も送信もしません。",
+    tag: "演習",
+  },
+  {
+    href: "/tools/oral-practice",
+    title: "技術士 口頭試験の模擬面接",
+    desc: "建設部門・総合技術監理部門の各3問を、質問・回答・掘り下げ・振り返りの順に時間を計って練習。録音はしません。",
+    tag: "演習",
+  },
+  {
+    href: "/tools/study-plan",
+    title: "試験日から逆算する学習計画の計算",
+    desc: "試験日・週の学習日数・1日の時間・復習の割合から、使える時間と今週の演習の目安を根拠つきで表示。",
+    tag: "計算",
+  },
+  {
+    href: "/tools/gyoumu-worksheet",
+    title: "技術士 申込書の720字と面接の準備シート",
+    desc: "経験の棚卸し・役割・工夫・成果・面接で聞かれそうな点を記入し、架空の記入例と比べて印刷。入力は保存も送信もしません。",
+    tag: "整理",
+  },
+  {
+    href: "/tools/lesson-sheets",
+    title: "研修・授業用の課題プリント",
+    desc: "コンクリート打込み時間の15分研修と、測量の単位・盛土の施工手順の課題。生徒用と講師用を分けて白黒で印刷。",
+    tag: "教材",
+  },
+  {
     href: "/tools/juken-shikaku",
     title: "受験資格チェッカー",
-    desc: "1級・2級土木施工管理技士の受験資格を、年齢・実務経験から判定。令和6年度〜の新受検資格に対応。",
+    desc: "土木施工管理技士・コンクリート技士と主任技士・測量士の受験条件を確認し、提出書類の一覧を印刷。",
     tag: "判定",
   },
   {
@@ -74,6 +110,18 @@ export const TOOLS = [
     tag: "判定",
   },
   {
+    href: "/tools/site-checksheet",
+    title: "施工の確認票（型枠・ポンプ圧送・継手）",
+    desc: "型枠の取り外し・コンクリートのポンプ圧送・鉄筋継手の確認票を、条件に合う基準値と根拠つきでA4印刷できます。",
+    tag: "確認票",
+  },
+  {
+    href: "/tools/readiness-check",
+    title: "独学の準備診断（1級土木・技術士建設部門）",
+    desc: "学習済みの範囲と例題の答えから、1級土木・技術士建設部門の独学で最初に学ぶ単元と、その記事を示します。",
+    tag: "準備診断",
+  },
+  {
     href: "/tools/cost-structure",
     title: "工事原価 構成比計算ツール",
     desc: "直接工事費・共通仮設費・現場管理費・一般管理費等の金額から構成比を計算。赤字の判定は行いません。",
@@ -109,17 +157,23 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'civil-practice-eigyosho-gijutsusha-shikaku': ['keishin-gijutsusha-score'],
   'civil-construction-1-guide-market-value': ['keishin-gijutsusha-score'],
   // 2026-12-22: 勉強法を読み終えた人を、記事末の教材の案内の前に無料の過去問演習へ（DN-1512）
-  'civil-construction-1-guide-study-plan': ['kakomon-quiz'],
-  'civil-construction-1-guide-study-method': ['kakomon-quiz'],
-  'civil-construction-1-textbook-concrete-mix-design': ['water-content'],
+  'civil-construction-1-guide-study-plan': ['readiness-check', 'kakomon-quiz'],
+  'civil-construction-1-guide-study-method': ['readiness-check', 'kakomon-quiz'],
+  'pe-construction-gakushuu-jikan-schedule': ['readiness-check'],
+  'civil-construction-1-textbook-concrete-mix-design': ['water-content', 'calc-steps'],
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
-  'concrete-engineer-textbook-mix-design': ['water-content'],
-  'concrete-chief-engineer-textbook-mix-design': ['water-content'],
+  'concrete-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'concrete-chief-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'concrete-chief-engineer-guide-essay': ['answer-rewrite'],
+  'civil-construction-1-secondary-experience-writing-guide': ['keiken-charcount', 'answer-rewrite'],
+  'pe-construction-koutou-shiken': ['oral-practice'],
+  'pe-comprehensive-management-koutou-shiken': ['oral-practice'],
 };
 
 /** 資格の一覧ページに出すツール（記事ごとの対応は ARTICLE_TOOLS）。 */
 const CATEGORY_TOOLS: Record<string, string[]> = {
-  'civil-construction-1': ['kakomon-quiz', 'keiken-charcount'],
+  'civil-construction-1': ['readiness-check', 'kakomon-quiz', 'keiken-charcount'],
+  'pe-construction': ['readiness-check'],
   'civil-construction-2': ['keiken-charcount', 'juken-shikaku'],
   'pe-first-stage': ['kakomon-quiz/pe-first-stage'],
   'civil-practice': ['concrete-time-check', 'sling-tension'],
@@ -137,7 +191,8 @@ export function getRelatedTools(category: string, slug = '') {
   const paths = slug
     ? ARTICLE_TOOLS[slug] ?? PAST_EXAM_TOOLS.find(rule => rule.category === category && rule.slug.test(slug))?.paths ?? []
     : CATEGORY_TOOLS[category] ?? [];
-  return paths.flatMap(path => TOOLS.filter(t => t.href === `/tools/${path}`)).slice(0, 2);
+  // 記事の末尾は 2 件まで。資格の一覧は 3 件まで
+  return paths.flatMap(path => TOOLS.filter(t => t.href === `/tools/${path}`)).slice(0, slug ? 2 : 3);
 }
 
 /** ツールのページが自分の題・説明をツール一覧（TOOLS）から引く。一覧に無い href は投げる（ページと一覧の食い違いをビルドで止める） */

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "_doc": "添削の受注余力と制作費の回収件数の試算に使う仮定（npm run report-business-scenarios）。実績ではない。実測は --input で手元の JSON を渡し、個別の売上・受注はここへ書かない。",
+  "basis": "仮定。作業時間の実測は受注 2〜3 件がそろってから置き換える（DN-1413）",
+  "capacity": {
+    "common": { "hoursPerWeek": 6, "reserveRatio": 0.2, "backlogMinutes": 0, "minutes": { "first": 90, "resubmit": 40, "contact": 10 } },
+    "scenarios": [
+      { "name": "通常", "weeks": [{ "orders": 1, "resubmits": 0 }, { "orders": 1, "resubmits": 1 }, { "orders": 1, "resubmits": 1 }] },
+      { "name": "試験前の集中", "weeks": [{ "orders": 3, "resubmits": 0 }, { "orders": 3, "resubmits": 2 }, { "orders": 1, "resubmits": 3 }] },
+      { "name": "再提出の集中", "weeks": [{ "orders": 1, "resubmits": 5 }, { "orders": 1, "resubmits": 4 }, { "orders": 0, "resubmits": 1 }] },
+      { "name": "作業時間が未計測", "minutes": { "first": null, "resubmit": 40, "contact": 10 }, "weeks": [{ "orders": 1, "resubmits": 0 }] }
+    ]
+  },
+  "investment": [
+    { "name": "無料の例を直す", "fixedYen": 0, "hours": 4, "hourlyYen": 2000, "receivedPerUnit": 2000, "variablePerUnit": 0, "lostPerUnit": 0 },
+    { "name": "既刊の見本を直す", "fixedYen": 0, "hours": 8, "hourlyYen": 2000, "receivedPerUnit": 2500, "variablePerUnit": 0, "lostPerUnit": 0 },
+    { "name": "既刊と重なる新商品", "fixedYen": 0, "hours": 30, "hourlyYen": 2000, "receivedPerUnit": 2500, "variablePerUnit": 0, "lostPerUnit": 1500 },
+    { "name": "広告だけで回収", "fixedYen": 0, "hours": 8, "hourlyYen": 2000, "receivedPerUnit": null, "variablePerUnit": 0, "lostPerUnit": 0 }
+  ],
+  "provision": {
+    "hourlyYen": 2000,
+    "sensitivity": { "people": [10, 30, 60], "updatesPerYear": [1, 3], "inquiryMinutesPerPerson": [2, 10] },
+    "conditions": [
+      { "name": "担当者への配布（1団体ごとの定額）", "terms": "仮定: 授業・研修内の複製だけを許し、再配布は不可。問い合わせは担当者1人からまとめて受ける", "setupHours": 12, "hoursPerUpdate": 3, "contractHours": 2, "receivedPerContract": 20000, "receivedPerPerson": 0, "people": 30, "updatesPerYear": 1, "inquiryMinutesPerPerson": 2 },
+      { "name": "受講者ごと（人数に応じた受取）", "terms": "仮定: 受講者1人ずつに配り、質問を直接受ける。答案の添削は含めない", "setupHours": 16, "hoursPerUpdate": 3, "contractHours": 3, "receivedPerContract": 0, "receivedPerPerson": 800, "people": 30, "updatesPerYear": 1, "inquiryMinutesPerPerson": 10 }
+    ]
+  }
+}

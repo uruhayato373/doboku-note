@@ -10,6 +10,8 @@ import peArticles from '@/config/pe-construction-articles.json';
 import { PE_CONSTRUCTION_SUBJECTS } from '@/lib/pe-construction-subjects';
 import { getPublicDocPath } from '@/lib/content-routes';
 import PeWaterChoice from './PeWaterChoice';
+import OwnedMaterialsPicker from './OwnedMaterialsPicker';
+import { ownedData } from '@/lib/owned-materials-data';
 import StudyPicker, { ApplicationNotice, type StudyGoal } from './StudyPicker';
 import SurveyPractice from './SurveyPractice';
 import PavementPractice, { GRADES, REIWA_YEARS, pastExamHref } from './PavementPractice';
@@ -123,6 +125,11 @@ export default function StudyRoutes({ category }: { category: string }) {
   if (category === 'pe-water-supply') return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
     <PeWaterChoice />
   </section>;
+  if (category === 'pe-comprehensive-management' || category === 'civil-construction-1' || category === 'civil-construction-2') {
+    return <section id="study-path" aria-label="教材の選び方" className="mt-5 scroll-mt-24">
+      <OwnedMaterialsPicker scope={category} {...ownedData(category)} />
+    </section>;
+  }
   if (category !== 'surveyor' && category !== 'pavement') return null;
   const survey = category === 'surveyor';
   const exam = calendar.exams.surveyor;

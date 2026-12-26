@@ -31,15 +31,23 @@ const TOOL_GROUPS = [
   { id: 'concrete', title: 'コンクリートの計算', icon: FlaskConical }, // qualification-ssot: allow ツール名で資格名ではない
   { id: 'construction', title: '施工・安全・原価', icon: HardHat },
 ];
-const toolGroup = (href: string) => /concrete-|water-content/.test(href) ? 'concrete' : /sling-|trench-|rebar-|cost-/.test(href) ? 'construction' : 'exam';
+const toolGroup = (href: string) => /concrete-|water-content/.test(href) ? 'concrete' : /sling-|trench-|rebar-|cost-|checksheet/.test(href) ? 'construction' : 'exam';
 const FLOWS: Record<string, string> = {
   'kakomon-quiz': '年度・問題を選ぶ → 解答・復習', 'pe-first-stage': '科目・年度を選ぶ → 解答・復習', // qualification-ssot: allow 操作手順の説明で資格名ではない
-  'juken-shikaku': '年齢・実務経験 → 受験資格', 'career-check': '工種・立場・経験 → 強みの整理',
+  'juken-shikaku': '資格・経路 → 条件と提出書類', 'career-check': '工種・立場・経験 → 強みの整理',
+  'calc-steps': '条件 → 式 → 数値 → 単位 → 丸め',
+  'answer-rewrite': '初稿と改稿 → 変更箇所と自己点検',
+  'oral-practice': '質問に回答 → 掘り下げ → 振り返り',
+  'study-plan': '試験日・学習時間 → 今週の目安',
+  'gyoumu-worksheet': '経験を記入 → 面接の想定 → 印刷',
+  'lesson-sheets': '教材と用紙を選ぶ → 印刷',
   'keiken-charcount': '答案を入力 → 解答欄との字数比較', 'concrete-time-check': '外気温・時刻 → 時間の限度',
   'concrete-pump-plan': '打込み量・ルート → 台数・圧送距離', 'sling-tension': '荷重・角度 → 張力',
   'trench-legal-check': '深さ・地山 → 確認すべき基準', 'concrete-maturity': '気温・日数 → 積算温度',
   'rebar-splice-check': '径・寸法 → 継手の適合確認', 'cost-structure': '費用の内訳 → 構成比', 'keishin-gijutsusha-score': '資格の区分ごとの人数 → 技術職員数値・評点',
   'water-content': '水セメント比・セメント量 → 水量',
+  'site-checksheet': '作業の条件 → 印刷する確認票',
+  'readiness-check': '既習の範囲・例題の答え → 最初に学ぶ単元',
 };
 
 export default function ToolsIndexPage() {

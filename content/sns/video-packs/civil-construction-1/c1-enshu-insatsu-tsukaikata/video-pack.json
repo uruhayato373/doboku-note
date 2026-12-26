@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-enshu-insatsu-tsukaikata",
+  "exam": "civil-construction-1",
+  "title": "1級土木 一次｜無料演習と印刷する練習用紙の使い方",
+  "audience": "1級土木の第一次検定の過去問を、画面で解いたうえで紙にも書いて確かめたい受検者",
+  "pain": "画面で解くと流し読みになりがちで、紙に書いて解き直す用意に手間がかかる",
+  "promise": "画面の演習で理由を確かめ、同じ分野の解答用紙をA4で作って解き直せる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-study-method/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-construction-1/guide-study-method/article.mdx",
+    "campaign": "c1-enshu-insatsu-tsukaikata"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

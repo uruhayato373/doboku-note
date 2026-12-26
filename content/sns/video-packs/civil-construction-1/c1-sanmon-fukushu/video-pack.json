@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-sanmon-fukushu",
+  "exam": "civil-construction-1",
+  "title": "1級土木 一次｜3問解いて復習の予定まで決める",
+  "audience": "勉強の時間が取りにくく、解いた過去問の復習が続かない1級土木の受検者",
+  "pain": "過去問を解いても、間違えた問題をいつ解き直すか決めないまま忘れる",
+  "promise": "3問解き、解説で理由を確かめ、次に解く日を決めて復習リストから戻れる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-construction-1/guide-study-plan/article.mdx",
+    "campaign": "c1-sanmon-fukushu"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

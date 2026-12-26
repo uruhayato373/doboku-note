@@ -10,6 +10,8 @@
  */
 export const PROGRAM_SPLIT_EXPERIMENT_ID = 'EXP-055';
 export const PROGRAM_SPLIT_ARMS = ['primary', 'alternate'];
+// 2026-12-26: 比較を打ち切り、primary（ビルドジョブ）を全員に出す。件数が足りず優劣は未判定。再開するときは true にし、splits の until も戻す
+export const PROGRAM_SPLIT_ACTIVE = false;
 export const PROGRAM_SPLIT_KEY = 'doboku-note:EXP-055:arm';
 
 export function assignProgramSplitArm(storage, random = Math.random) {
@@ -22,5 +24,5 @@ export function assignProgramSplitArm(storage, random = Math.random) {
   return arm;
 }
 
-/** <head> に置く描画前のスクリプト。assignProgramSplitArm と同じ判定（テストで突き合わせる） */
+/** <head> に置く描画前のスクリプト。比較中（splits の期間内）だけ layout が置く。assignProgramSplitArm と同じ判定（テストで突き合わせる） */
 export const PROGRAM_SPLIT_SCRIPT = `(function(){var k='${PROGRAM_SPLIT_KEY}',v;try{v=localStorage.getItem(k)}catch(e){}if(v!=='primary'&&v!=='alternate'){v=Math.random()<0.5?'primary':'alternate';try{localStorage.setItem(k,v)}catch(e){}}document.documentElement.setAttribute('data-program-split',v)})()`;
