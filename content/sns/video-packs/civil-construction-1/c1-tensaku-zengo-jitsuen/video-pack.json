@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-tensaku-zengo-jitsuen",
+  "exam": "civil-construction-1",
+  "title": "1級土木 経験記述｜架空の答案で添削の前後を実演",
+  "audience": "1級土木の第二次検定で経験記述の下書きを書き、どこを直せばよいか分からない受検者",
+  "pain": "下書きは書いたが、どの文が弱いのか、どう直せばよいのかが分からない",
+  "promise": "架空の答案の直す前と後を見比べ、状況・判断・確認の順に自分の一文を直せる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx",
+    "campaign": "c1-tensaku-zengo-jitsuen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

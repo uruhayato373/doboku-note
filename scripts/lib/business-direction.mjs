@@ -112,6 +112,7 @@ export function validateRecord(record, config, history = [], now = new Date()) {
       const metric = config.metrics.find(m => m.id === key && m.channel === r.channel);
       required(metric && (value === null || (typeof value === 'number' && Number.isFinite(value) && value >= 0 && Number.isInteger(value))), '計測値・指標が不正です');
     }
+    validateInstagramEntry(r, config);
     required(!currentRecords(history, 'measurement').some(x => x.channel === r.channel && x.qualification === r.qualification && x.subject === r.subject && samePeriod(x.period, r.period) && x.file !== r.supersedes), '同じ計測があります。訂正先を指定すると履歴を残して更新できます');
   }
   if (r.kind === 'target') {
@@ -140,6 +141,21 @@ export function validateRecord(record, config, history = [], now = new Date()) {
     required(Array.isArray(r.experimentIds) && r.experimentIds.every(x => typeof x === 'string' && x.length > 0 && x.length <= 120), '実験IDが不正です');
   }
   return r;
+}
+/**
+ * Instagram の試行の手入力（K7）。投稿単位は subject = 公開 ID（保存数・再生数）。
+ * プロフィール経由の 3 指標は共有リンクの値なので、投稿に割り振らず subject = 指標 id だけを受ける。
+ * 欠測は null にし、理由を source に「欠測理由: …」で残す（0 にしない）。
+ */
+const IG_PROFILE_METRICS = ['igBioSessions', 'igStudyPlanViews', 'igQuizStarts'];
+function validateInstagramEntry(r, config) {
+  const keys = Object.keys(r.values);
+  for (const key of keys.filter(k => IG_PROFILE_METRICS.includes(k))) required(r.subject === key, 'プロフィール経由の値は投稿に割り振れません（subject は指標 id）');
+  if (r.channel !== 'instagram' || r.subject === 'aggregate' || config.metrics.some(m => m.id === r.subject)) return;
+  const format = /^[a-z0-9-]+\/[a-z0-9-]+\/instagram\.(carousel|reel)$/.exec(r.subject)?.[1];
+  required(format, '投稿単位の subject は公開台帳の ID（…/instagram.carousel か .reel）にしてください');
+  required(keys.every(k => k === 'igSaves' || (k === 'igReelPlays' && format === 'reel')), 'カルーセルは保存数だけ、リールは保存数と再生数です');
+  required(!keys.some(k => r.values[k] === null) || r.source.includes('欠測理由'), '欠測（null）は source に欠測理由を書いてください');
 }
 export function saveRecord(root, input, now = new Date()) {
   return withLock(root, () => saveUnlocked(root, input, now));

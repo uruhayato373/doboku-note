@@ -3,6 +3,7 @@ import PageHeader from "@/components/layout/PageHeader";
 import type { Metadata } from "next";
 import KakomonQuizClient, { type KakomonQuizConfig } from "../KakomonQuizClient";
 import QuizNoteProducts from "../QuizNoteProducts";
+import { quizExam } from "@/lib/quiz/exams";
 import "katex/dist/katex.min.css";
 import type { MagazineId } from "@/lib/note-magazines";
 import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
@@ -57,10 +58,7 @@ const QUIZ_CONFIG: KakomonQuizConfig = {
     "出典: 公益社団法人 日本技術士会「技術士第一次試験 過去問題」。図・数式を含めて原典と照合済みです。平成23年度 適性科目Ⅱ-4は公式に2肢（1又は5）を正答扱い、平成30年度と令和元年度再試験の適性科目Ⅱ-14は公式に全員正解、令和7年度 専門科目（建設部門）Ⅲ-13は公式に正答の選択肢なし（選択者全員に得点）のため、演習では採点対象外としています。",
   yearTitleSuffix: "・全3科目",
   showSubjects: true,
-  specialties: [
-    { subject: "construction", label: "建設部門" },
-    { subject: "water-supply", label: "上下水道部門" },
-  ],
+  specialties: quizExam("pe-first-stage").specialties,
   placeholderYears: [
     { year: "r08", yearLabel: "令和8年度", parts: ["basic", "aptitude", "construction"], count: 80 },
     { year: "r07", yearLabel: "令和7年度", parts: ["basic", "aptitude", "construction"], count: 80 },

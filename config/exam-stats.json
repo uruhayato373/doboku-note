@@ -183,11 +183,14 @@
         "passRate": 31.5
       },
       "history": [
-        { "year": "R6", "fiscalYear": 2024, "applicants": 9934, "examinees": 8449, "passers": 2566, "passRate": 30.4 }
+        { "year": "R6", "fiscalYear": 2024, "applicants": 9934, "examinees": 8449, "passers": 2566, "passRate": 30.4 },
+        { "year": "R5", "fiscalYear": 2023, "applicants": 9889, "examinees": 8410, "passers": 2681, "passRate": 31.9 },
+        { "year": "R4", "fiscalYear": 2022, "applicants": 10365, "examinees": 8672, "passers": 2764, "passRate": 31.9 },
+        { "year": "R3", "fiscalYear": 2021, "applicants": 10617, "examinees": 9037, "passers": 2762, "passRate": 30.6 }
       ],
       "note": "直近3年平均で年間 約 8,500 人規模。受験者は緩やかに減少（2018年 8,946 → 2024年 8,449）。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-26",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],
@@ -206,9 +209,15 @@
         "passers": 366,
         "passRate": 13.2
       },
+      "history": [
+        { "year": "R6", "fiscalYear": 2024, "applicants": 3751, "examinees": 2872, "passers": 388, "passRate": 13.5 },
+        { "year": "R5", "fiscalYear": 2023, "applicants": 3825, "examinees": 2944, "passers": 384, "passRate": 13 },
+        { "year": "R4", "fiscalYear": 2022, "applicants": 3878, "examinees": 2946, "passers": 402, "passRate": 13.7 },
+        { "year": "R3", "fiscalYear": 2021, "applicants": 3847, "examinees": 3018, "passers": 415, "passRate": 13.8 }
+      ],
       "note": "直近3年平均で年間 約 2,900 人規模。四肢択一＋記述式1,000字。技士の約1/3の規模だが記述式ぶん1人当たり対策単価は高い。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-26",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],
@@ -218,18 +227,18 @@
     "concrete-diagnostician": {
       "label": "コンクリート診断士",
       "issuer": "日本コンクリート工学会（JCI）",
-      "source": "https://www.jci-net.or.jp/",
+      "source": "https://www.jci-net.or.jp/j/exam/shindan/info/situation_2026.html",
       "latest": {
-        "year": "R7",
-        "fiscalYear": 2025,
-        "applicants": 3835,
-        "examinees": 3030,
-        "passers": 537,
-        "passRate": 17.7
+        "year": "R8",
+        "fiscalYear": 2026,
+        "applicants": 3792,
+        "examinees": 2999,
+        "passers": 498,
+        "passRate": 16.6
       },
-      "note": "申込 3,835 に対し受験 3,030（欠席率 約21%）。受験前に講習会受講が必須。受験者は微減トレンド（2021年 3,611 → 2025年 3,030）。",
+      "note": "申込 3,792 に対し受験 2,999（欠席率 約21%）。受験前に講習会受講が必須。受験者は微減トレンド（2021年 3,611 → 2025年 3,030 → 2026年 2,999）。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-26",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],

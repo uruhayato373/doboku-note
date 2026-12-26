@@ -56,5 +56,6 @@ if (args.json) {
     const ctr = r.ctr === null ? '—' : `${(r.ctr * 100).toFixed(2)}%`;
     console.log(`${r.destination}:${r.destinationId}（${r.productId ?? unlistedLabel(r)}）表示 ${r.impressions}・クリック ${r.clicks}・率 ${ctr}・販売 ${months.map((m) => `${m} ${fmt(r.sales[m])}`).join(' / ')}`);
   }
+  console.log('数え方: 表示は販売先リンクの半分以上が 1 秒続けて見えた回数、クリックは横・下部・一覧を含む全リンク。report-note-funnel-efficiency は案内の箱が半分見えた瞬間に数え、横と下部を含まないので、同じ商品でも一致しない（2026-12-26 に内訳で照合。漏れではない）。');
   if (!funnel.rows.length) console.log('（行が無い。awaiting-data なら本番に届く前）');
 }

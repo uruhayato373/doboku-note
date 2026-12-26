@@ -362,6 +362,7 @@ export const CHECKS = [
   // 共通仕様書の章・節ページ（/standards/…）は check-links の対象外なので、同じ対象（site の MDX の内部リンク）を見る step として束ねる（DN-0879）。
   { id: 'internal-links', timeout: 240_000, ci: true, note: 'site の MDX の内部リンク切れを 1 検査で回す（手順ごとの理由は各 step の note）', steps: [
     { label: 'site-links', cmd: ['npm', 'run', '--silent', 'check-links', '--', '--scope', 'site'], timeout: 180_000, note: 'site scope の /docs・/category・anchor リンク切れ（RelatedKeywords 共通 resolver）' },
+    { label: 'unpublished-links', npm: 'check-unpublished-links', timeout: 60_000, note: '公開記事から非公開の記事へのリンク（/docs・RelatedKeywords・/laws は site-links を通る）。公開記事かリンクが 0 件なら検査不成立（DN-1539）' },
     { label: 'standards-links', npm: 'check-standards-links', timeout: 60_000, note: '過去問の解説などから共通仕様書の章・節・条（/standards/…#条の見出し）へのリンク先が catalog・manifest・章記事に実在するか。章・節・条の番号は毎年の改定で変わり、章記事を作り直すとリンクだけが黙って切れる。リンクを 1 本も見つけられなければ検査不成立で赤（DN-0879）' },
     { label: 'standards-legacy-urls', npm: 'check-standards-legacy-urls', timeout: 60_000, note: 'GSC・GA4 の記録（台帳 gsc.reports・ga4.reports）に出た基準書の旧 URL（/chapters/…・/part-NN）が、public/_redirects の転送の先で今の章・節・文書のページに着くか（2026-12-03 に国交省版を正本にし URL を番号の形へ変えた）。旧 URL が 0 件なら検査不成立' },
   ] },

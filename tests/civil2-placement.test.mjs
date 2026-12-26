@@ -27,6 +27,7 @@ async function loadPlacement() {
 const calendar = JSON.parse(readFileSync(join(ROOT, 'config/exam-calendar.json'), 'utf8'));
 const examDate = calendar.exams['civil-construction-2'].events.second.date;
 const examDayStartMs = Date.parse(`${examDate}T00:00:00+09:00`);
+const resultDayStartMs = Date.parse(`${calendar.exams['civil-construction-2'].events.secondResult.date}T00:00:00+09:00`);
 
 // 切替はビルド時の Date.now() で決まる（resolveCivil2SecondaryLead は非公開）。Date.now を差し替えて
 // 実 resolvePlacement の冒頭を見る。
@@ -40,12 +41,13 @@ function topAt(resolvePlacement, slug, nowMs) {
   }
 }
 
-test('2級二次の冒頭: 試験当日までは直前パック、翌日から二次まるごと', async () => {
+test('2級二次の冒頭: 試験当日までは直前パック、発表待ちは学科記述、発表の日から二次まるごと', async () => {
   const { resolvePlacement } = await loadPlacement();
   for (const slug of ['civil-construction-2-secondary-r07', 'civil-construction-2-secondary-getting-started']) {
     assert.equal(topAt(resolvePlacement, slug, examDayStartMs - 1).top?.magazineId, 'civil-2-chokuzen-pack', slug);
     assert.equal(topAt(resolvePlacement, slug, examDayStartMs + 86_400_000 - 1).top?.magazineId, 'civil-2-chokuzen-pack', slug);
-    assert.equal(topAt(resolvePlacement, slug, examDayStartMs + 86_400_000).top?.magazineId, 'civil-2-niji-marugoto-pack', slug);
+    assert.equal(topAt(resolvePlacement, slug, examDayStartMs + 86_400_000).top?.magazineId, 'civil-2-gakka-kijutsu', slug);
+    assert.equal(topAt(resolvePlacement, slug, resultDayStartMs).top?.magazineId, 'civil-2-niji-marugoto-pack', slug);
   }
 });
 

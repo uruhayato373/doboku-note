@@ -1,12 +1,13 @@
 /**
  * DN-1437: 建設部門の道路・土質及び基礎の記事の冒頭に「この科目の過去問と答案例」を出す比較。
- * 訪問者ごとに半数を「案内あり（lead）」「案内なし（control）」に固定し、同じ科目の商品へのクリックを読む。
+ * 2026-12-26 から、割り当てずに全員へ案内（lead）を出す（SUBJECT_LEAD_FIXED_ARM）。前後の数字は案の比較には使えない。
  *
- * SUBJECT_LEAD_ENABLED が false の間は、割当・表示・計測のどれも動かない（部品は何も描かず、<head> の処理も空）。
- * 始める条件: 同じページを使う EXP-055（転職広告の出し分け）と EXP-081（本文の教材カード）の判定が済み、
- * 実験台帳に登録してから true にする。止めるときは false に戻すだけでよい（保存した割当は残っても使われない）。
+ * SUBJECT_LEAD_FIXED_ARM を null にすると、訪問者ごとに半数を「案内あり（lead）」「案内なし（control）」に固定する比較になる。
+ * SUBJECT_LEAD_ENABLED を false にすると、割当・表示・計測のどれも動かない（部品は何も描かず、<head> の処理も空）。
  */
-export const SUBJECT_LEAD_ENABLED = false;
+export const SUBJECT_LEAD_ENABLED = true;
+/** 全員に出す案。null なら半々に割り当てる */
+export const SUBJECT_LEAD_FIXED_ARM = 'lead';
 export const SUBJECT_LEAD_ID = 'DN-1437';
 export const SUBJECT_LEAD_ARMS = ['control', 'lead'];
 export const SUBJECT_LEAD_KEY = `doboku-note:${SUBJECT_LEAD_ID}:arm`;
@@ -39,9 +40,9 @@ export function assignSubjectLeadArm(storage, random = Math.random) {
   return arm;
 }
 
-/** <head> の描画前の処理。無効の間は空文字（割当を保存しない） */
-export const subjectLeadScript = (enabled = SUBJECT_LEAD_ENABLED) => enabled
-  ? `(function(){var k='${SUBJECT_LEAD_KEY}',v;try{v=localStorage.getItem(k)}catch(e){}if(v!=='control'&&v!=='lead'){v=Math.random()<0.5?'control':'lead';try{localStorage.setItem(k,v)}catch(e){}}document.documentElement.setAttribute('data-subject-lead',v)})()`
+/** <head> の描画前の処理。無効の間は空文字。全員に出す間は端末に何も保存しない */
+export const subjectLeadScript = (enabled = SUBJECT_LEAD_ENABLED, fixedArm = SUBJECT_LEAD_FIXED_ARM) => enabled
+  ? fixedArm ? `document.documentElement.setAttribute('data-subject-lead','${fixedArm}')` : `(function(){var k='${SUBJECT_LEAD_KEY}',v;try{v=localStorage.getItem(k)}catch(e){}if(v!=='control'&&v!=='lead'){v=Math.random()<0.5?'control':'lead';try{localStorage.setItem(k,v)}catch(e){}}document.documentElement.setAttribute('data-subject-lead',v)})()`
   : '';
 
 /** 商品が、読んでいる記事と同じ科目か（主要指標の分子。別科目・必須 I だけの商品は入れない） */

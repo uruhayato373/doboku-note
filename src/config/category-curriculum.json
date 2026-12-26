@@ -746,6 +746,10 @@
             "arterial-road-network-tolls",
             "bridge-periodic-inspection",
             "pavement-structure-repair",
+            "road-clearing-plan",
+            "utility-pole-free-roads",
+            "bicycle-network-plan",
+            "road-traffic-census-reading",
             "river-act-framework",
             "river-area-permits",
             "river-crossing-structure-review",
@@ -754,6 +758,18 @@
             "nature-oriented-river-works",
             "coast-port-administrators",
             "revetment-type-embedment",
+            "port-collaborative-protection",
+            "fishing-port-facility-utilization",
+            "floodgate-consolidation-automation",
+            "fishing-port-maintenance-plan",
+            "fishing-port-facility-inspection",
+            "fishing-port-steel-corrosion",
+            "fishing-port-seismic-tsunami",
+            "fishing-port-quay-repair-dimensions",
+            "fishing-port-bcp",
+            "coast-facility-inspection",
+            "floodgate-land-lock-inspection",
+            "floodgate-land-lock-closing-operation",
             "satomichi-suiro-management"
           ]
         },
@@ -788,7 +804,11 @@
             "as-built-management",
             "construction-performance-rating",
             "work-style-reform-documents",
-            "ict-construction-owner-role"
+            "ict-construction-owner-role",
+            "construction-system-ledger-entries",
+            "construction-system-diagram",
+            "worker-roster-entries",
+            "infrastructure-group-management"
           ]
         },
         {
@@ -826,7 +846,8 @@
             "urban-park-management",
             "urban-greening",
             "sewerage-and-stormwater",
-            "waterworks-business"
+            "waterworks-business",
+            "water-ppp"
           ]
         },
         {
@@ -837,7 +858,11 @@
             "disaster-recovery-assessment",
             "regional-disaster-plan-flood-fighting",
             "sediment-disaster-erosion-control",
-            "sabo-landslide-steep-slope-facilities"
+            "sabo-landslide-steep-slope-facilities",
+            "early-confirmation-disaster-assessment",
+            "waterworks-disaster-recovery",
+            "sediment-removal-project",
+            "pre-disaster-reconstruction-plan"
           ]
         },
         {

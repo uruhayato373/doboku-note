@@ -7,6 +7,9 @@
  * PNG の無い CI は緑になる（DN-0259）。範囲を Git 側で決めてローカルと CI の結果を揃える。
  */
 import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { sha256File } from './asset-storage.mjs';
 
 const X_CARD_DIR = 'content/sns/x';
 
@@ -38,4 +41,24 @@ export function listScopedXCardPngs(root, run = (args) => execFileSync('git', ar
     return { ok: false, error: `git ls-files に失敗: ${error.message}` };
   }
   return { ok: true, pngs: [...new Set(parseLsFilesZ(out).filter(isXCardPng))].sort() };
+}
+
+/**
+ * 生成画像（POP）の PNG は gen-x-card が描かないので描画台帳に載らず、下書きの pop-image.json が制作記録になる。
+ * その記録で rel を確かめる。記録が無ければ null（呼び出し側は「台帳に無い」のまま扱う）。
+ * 配色は画像生成の目視で決めるためここでは見ない。見るのは実体の同一性・寸法・主題の文言・目視の結果。
+ * @returns {null | {problems: string[]}}
+ */
+export function checkPopImageRecord(root, rel) {
+  const file = join(root, dirname(dirname(rel)), 'pop-image.json');
+  if (!existsSync(file)) return null;
+  const record = JSON.parse(readFileSync(file, 'utf8'));
+  const entry = Object.values(record.outputs ?? {}).find((o) => o?.output?.path === rel);
+  if (!entry) return null;
+  const problems = [];
+  if (entry.output.sha256 !== sha256File(join(root, rel))) problems.push('PNG が pop-image.json の記録した画像と違う');
+  if (entry.output.width !== 1200 || entry.output.height !== 675) problems.push('記録の寸法が 1200×675 でない');
+  if (!entry.copy?.headline?.trim() || !entry.copy?.examLabel?.trim()) problems.push('主題か資格名の文言が空');
+  if ((entry.review?.status ?? entry.review?.result) !== 'ok') problems.push('目視の結果が ok でない');
+  return { problems };
 }

@@ -126,6 +126,7 @@ export const SINGLE_ARTICLE_TITLE_RULES = [
   { all: ['道路 R8予想', '選択科目II-2 予想③ '], productId: 'article:bk-01-road-r8-yosou-ii2-3' },
   { all: ['道路 R8予想', '選択科目III 予想① '], productId: 'article:bk-01-road-r8-yosou-iii-1' },
   { all: ['道路 R8予想', '選択科目III 予想③ '], productId: 'article:bk-01-road-r8-yosou-iii-3' },
+  { all: ['総監記述式で差がつく「5管理統合」の書き方'], productId: 'article:tankan-kijutsu-kakikata' },
 ];
 
 /** カタログに無い単品記事の題名から productId（`article:` 付き）を解決する。当たる規則が無ければ null。 */

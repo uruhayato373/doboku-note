@@ -1,0 +1,417 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 3,
+      "narration": "3問解いた後は？",
+      "caption": "3問解いた後、何をする？",
+      "visual": {
+        "kind": "cover",
+        "heading": "3問解いたら、次は何？",
+        "items": [
+          "1級土木施工管理技士"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "premise",
+      "start": 3,
+      "end": 13,
+      "narration": "過去問を解いても、直す日を決めずに忘れていませんか。今日の完成形は、3問解いて、次に解く日まで決めた状態です。",
+      "caption": "3問解いて、次に解く日まで決める",
+      "visual": {
+        "heading": "今日の完成形",
+        "items": [
+          "3問解く",
+          "理由を確かめる",
+          "次に解く日を決める",
+          "復習リストへ戻る"
+        ],
+        "art": {
+          "type": "steps",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "start",
+      "start": 13,
+      "end": 19,
+      "narration": "「まず3問だけ」の「3問始める」を押します。分野と組は選び直せます。",
+      "caption": "「3問始める」を押す",
+      "visual": {
+        "heading": "時間がない日は3問だけ",
+        "items": [
+          "分野と組を選べる",
+          "3問で区切る"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/screens/start.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              }
+            ],
+            "top": {
+              "text": "^まず3問だけ$"
+            },
+            "mark": {
+              "button": "3問始める"
+            }
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "answer",
+      "start": 19,
+      "end": 27,
+      "narration": "1問目です。適当でないものを一つ選びます。操作を見せるために、ここでは一番を選びます。",
+      "caption": "適当でないものを1つ選ぶ",
+      "visual": {
+        "heading": "1問目を解く",
+        "items": [
+          "設問の最後まで読む",
+          "1つ選ぶ"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/screens/answer.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              },
+              {
+                "click": {
+                  "button": "3問始める"
+                }
+              }
+            ],
+            "top": {
+              "text": "^問 1 / 3"
+            }
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "explain",
+      "start": 27,
+      "end": 36,
+      "narration": "不正解でした。正解と、選択肢ごとの理由が出ます。知らなかったのか、設問を読み違えたのかを分けておきます。",
+      "caption": "知識の不足か、読み違いかを分ける",
+      "visual": {
+        "heading": "解説で理由を確かめる",
+        "items": [
+          "知らなかった",
+          "読み違えた"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/screens/explain.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              },
+              {
+                "click": {
+                  "button": "3問始める"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              }
+            ],
+            "top": {
+              "text": "^不正解（正解は"
+            },
+            "margin": 40
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "schedule",
+      "start": 36,
+      "end": 46,
+      "narration": "解説の下で、自信のありなしと、次に解く日を選べます。明日、3日後、1週間後の三つです。選ばなくても先へ進めます。",
+      "caption": "自信の有無と次に解く日を選ぶ",
+      "visual": {
+        "heading": "自信と次に解く日を選ぶ",
+        "items": [
+          "自信：あり／なし",
+          "明日・3日後・1週間後"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/screens/schedule.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              },
+              {
+                "click": {
+                  "button": "3問始める"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "^なし$"
+                }
+              },
+              {
+                "click": {
+                  "button": "^明日$"
+                }
+              }
+            ],
+            "top": {
+              "text": "^任意です"
+            },
+            "margin": 92
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "result",
+      "start": 46,
+      "end": 54,
+      "narration": "3問終えると結果が出ます。点数よりも、間違えた理由を一言で言えるかを確かめてください。",
+      "caption": "点数より、理由を一言で言えるか",
+      "visual": {
+        "heading": "3問で区切る",
+        "items": [
+          "正解数を見る",
+          "理由を一言で言う"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/screens/result.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              },
+              {
+                "click": {
+                  "button": "3問始める"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "次の問題へ|結果を見る"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "次の問題へ|結果を見る"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "次の問題へ|結果を見る"
+                }
+              }
+            ],
+            "top": {
+              "text": "^結果 — 3問だけ"
+            },
+            "margin": 40
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "review",
+      "start": 54,
+      "end": 66,
+      "narration": "モード選択に戻ると、復習リストができています。決めた日が来たら「期日の問題を解く」から、すぐ直したいときは間違いだけ復習から解きます。",
+      "caption": "決めた日に復習リストから解き直す",
+      "visual": {
+        "heading": "復習リストから戻る",
+        "items": [
+          "期日の問題を解く",
+          "間違いだけ復習",
+          "記録はこの端末内"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/screens/review.png",
+          "note": "実際のサイト画面（公開前の版・試作）",
+          "capture": {
+            "path": "/tools/kakomon-quiz",
+            "steps": [
+              {
+                "select": {
+                  "css": "main select >> nth=1",
+                  "label": "10組目"
+                }
+              },
+              {
+                "click": {
+                  "button": "3問始める"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "次の問題へ|結果を見る"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "次の問題へ|結果を見る"
+                }
+              },
+              {
+                "click": {
+                  "button": "^\\s*1"
+                }
+              },
+              {
+                "click": {
+                  "button": "次の問題へ|結果を見る"
+                }
+              },
+              {
+                "click": {
+                  "button": "別のモードを選ぶ"
+                }
+              }
+            ],
+            "top": {
+              "text": "^復習リスト$"
+            },
+            "margin": 24
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 66,
+      "end": 77,
+      "narration": "まとめです。解く量は3問。理由を一言で言う。次に解く日を選ぶ。記録はこの端末だけに残るので、同じ端末で開いてください。",
+      "caption": "3問・理由・次の日。同じ端末で開く",
+      "visual": {
+        "heading": "続けるための決めごと",
+        "items": [
+          "解く量は3問から",
+          "間違えた理由を一言で言う",
+          "同じ端末で復習リストを開く"
+        ],
+        "art": {
+          "type": "checklist",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 77,
+      "end": 85,
+      "narration": "今日は3問だけで大丈夫です。概要欄の学習計画の記事から、無料演習を開いてください。",
+      "caption": "概要欄の学習計画の記事から開く",
+      "visual": {
+        "heading": "今日は3問だけ",
+        "items": [
+          "概要欄の学習計画の記事を開く",
+          "3問始める"
+        ],
+        "art": {
+          "type": "closing",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-study-plan/article.mdx"
+    }
+  ]
+}

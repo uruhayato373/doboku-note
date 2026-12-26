@@ -15,6 +15,11 @@
       }
     },
     {
+      "id": "c1-enshu-insatsu-tsukaikata",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata"
+    },
+    {
       "id": "c1-ichiji-derujun-tokuten",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-derujun-tokuten",
@@ -202,6 +207,11 @@
       }
     },
     {
+      "id": "c1-sanmon-fukushu",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu"
+    },
+    {
       "id": "c1-tensaku-nagare",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-tensaku-nagare",
@@ -212,6 +222,11 @@
         "by": "Claude Code video-content-qa",
         "inputSha256": "7ebdb1e0246eebd6d6bb156bf5274d9ecf616ce0bf939a940abed7171295b354"
       }
+    },
+    {
+      "id": "c1-tensaku-zengo-jitsuen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen"
     },
     {
       "id": "civil-09-a",

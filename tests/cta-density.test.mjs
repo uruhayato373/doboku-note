@@ -270,6 +270,9 @@ test('右の欄のある 2 列のページは、本文の列を白い面に載�
   assert.deepEqual(check('<article class="bg-(--paper) border">本文</article>'), [], '記事の白い面');
   assert.deepEqual(check('<div><h1>見出し</h1><section>本文</section></div>'), ['main-without-surface'], '背景の上に直に載った本文');
   assert.deepEqual(check('<div><h1>検索</h1></div>', 'search'), [], '検索は結果が 1 件ずつのカードなので除く');
+  const withLead = (body) => inspectHtml(page(body).replace('<div class="flex-1">', '<div class="w-[240px]"><nav>目次</nav></div><div class="flex-1">'), 'practice/x').violations.map(v => v.rule).filter(r => r === 'main-without-surface');
+  assert.deepEqual(withLead('<article class="bg-(--paper)">本文</article>'), [], '左に手引きの目次の列があっても、右の欄の前の列を本文と見る');
+  assert.deepEqual(withLead('<div><h1>見出し</h1></div>'), ['main-without-surface']);
 });
 
 test('解答の開閉の中の導線（placement answer）は本文の枚数・重複・広告との隣り合いに数えず、外に出たり 1 問 2 つ並んだりしたら止める', () => {

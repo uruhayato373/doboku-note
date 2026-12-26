@@ -5,19 +5,11 @@ export const NOTE_BODY_VARIANTS = ['study', 'text'];
 export const NOTE_BODY_VARIANT_KEY = `doboku-note:${NOTE_BODY_EXPERIMENT_ID}:variant`;
 export const NOTE_BODY_EXPERIMENT_EVENTS = ['note_body_experiment_impression', 'note_body_experiment_click', 'note_body_experiment_view', 'note_body_experiment_end'];
 
-/** storage が使えない・壊れているときは random で決め、保存に失敗しても戻り値をそのページで使う */
-export function assignNoteBodyVariant(storage, random = Math.random) {
-  try {
-    const saved = storage?.getItem(NOTE_BODY_VARIANT_KEY);
-    if (NOTE_BODY_VARIANTS.includes(saved)) return saved;
-  } catch { /* 保存を拒否されてもページは表示する */ }
-  const variant = NOTE_BODY_VARIANTS[random() < 0.5 ? 0 : 1];
-  try { storage?.setItem(NOTE_BODY_VARIANT_KEY, variant); } catch { /* ページ内で固定する */ }
-  return variant;
-}
+// 2026-12-26: 比較を打ち切り、新しい教材カード（study）を全員に出す。件数が足りず優劣は未判定。戻すときはこの値を 'text' にする
+export const NOTE_BODY_ADOPTED = 'study';
 
-/** <head> に置く描画前のスクリプト。assignNoteBodyVariant と同じ判定（テストで突き合わせる） */
-export const NOTE_BODY_VARIANT_SCRIPT = `(function(){var k='${NOTE_BODY_VARIANT_KEY}',v;try{v=localStorage.getItem(k)}catch(e){}if(v!=='study'&&v!=='text'){v=Math.random()<0.5?'study':'text';try{localStorage.setItem(k,v)}catch(e){}}document.documentElement.setAttribute('data-note-body-variant',v)})()`;
+/** <head> に置く描画前のスクリプト。全員に採用した案を出し、比較中に保存した割り当ては消す */
+export const NOTE_BODY_VARIANT_SCRIPT = `(function(){try{localStorage.removeItem('${NOTE_BODY_VARIANT_KEY}')}catch(e){}document.documentElement.setAttribute('data-note-body-variant','${NOTE_BODY_ADOPTED}')})()`;
 
 /** event_label。案・置き場所・note の CTA ラベル（<商品ID>:<面>）を並べる。個人情報は含めない */
 export function noteBodyExperimentLabel(variant, placement, ctaLabel) {
