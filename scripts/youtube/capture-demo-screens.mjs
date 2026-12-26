@@ -29,7 +29,8 @@ const dirs = args.packDir ? [args.packDir] : readdirSync(resolve(REPO_ROOT, PACK
 const shots = dirs.flatMap((dir) => screenScenes(dir).map((scene) => ({ dir, scene })));
 if (!shots.length) { console.error('撮る場面が 0 件'); process.exit(2); }
 
-const VIEW = { width: 640, height: 1400 };
+// スマホ幅で撮る。幅が狭いほど 1920 の画面で文字が大きくなり、スマホで読める（420px → 約 2.7 倍）
+const VIEW = { width: 440, height: 1400 };
 const browser = await chromium.launch();
 try {
   for (const { dir, scene } of shots) {
@@ -46,6 +47,7 @@ try {
     for (const step of capture.steps ?? []) {
       if (step.check) await locate(step.check).check();
       else if (step.select) await locate(step.select).selectOption({ label: step.select.label });
+      else if (step.fill) await locate(step.fill).fill(step.fill.value);
       else await locate(step.click).click();
       await page.waitForTimeout(500);
     }
@@ -54,7 +56,7 @@ try {
     const target = await locate(capture.top).boundingBox();
     if (!target) throw new Error(`${scene.sceneId}: 撮る位置が見つからない`);
     if (capture.mark) await locate(capture.mark).evaluate((el) => { el.style.outline = '5px solid #D9480F'; el.style.outlineOffset = '3px'; });
-    const width = capture.width ?? 608;
+    const width = capture.width ?? 420;
     const clip = { x: (VIEW.width - width) / 2, y: Math.max(0, target.y - (capture.margin ?? 14)), width, height: (width * 640) / 1150 };
     const out = resolve(REPO_ROOT, source);
     mkdirSync(dirname(out), { recursive: true });
