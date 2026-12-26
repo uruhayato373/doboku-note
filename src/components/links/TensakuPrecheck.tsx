@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { AFFILIATE_LINK_REFERRER_POLICY, AFFILIATE_LINK_REL, AffiliatePrBadge } from '@/components/ui/AffiliateParts';
 import { countAnswerChars } from '@/lib/keiken-charcount.mjs';
@@ -31,13 +31,19 @@ export default function TensakuPrecheck({ options }: { options: TensakuOption[] 
   const [timing, setTiming] = useState<TensakuTiming>('normal');
   const [done, setDone] = useState<string[]>([]);
   const [text, setText] = useState('');
+  const root = useRef<HTMLDivElement>(null);
+  // 記事・動画・投稿から確認票へ直接来た人には、折りたたみを開いて見せる
+  useEffect(() => {
+    const box = root.current?.closest('details');
+    if (box && window.location.hash === '#tensaku-check') box.open = true;
+  }, []);
   const option = options.find((o) => o.id === id);
   const kind = option?.kind ?? 'single';
   const checks = checksFor(kind);
   const next = option && tensakuNext({ kind, timing, open: Boolean(option.href), done });
 
   return (
-    <div className="text-sm leading-6 text-(--ink-body)">
+    <div ref={root} className="text-sm leading-6 text-(--ink-body)">
       <label className="block">申し込みを考えているサービス
         <select className={FIELD} value={id} onChange={(e) => setId(e.target.value)}>
           <option value="">サービスを選択</option>

@@ -133,6 +133,9 @@ export default function ConcreteMaturityClient({ related }: { related?: React.Re
             <strong className="text-(--ink)">積算温度 M = Σ(θ+10)Δt</strong>は、コンクリートの強度発現を温度と時間の積み重ねで捉えるマチュリティ（Saul の積算温度式）です。θは養生期間中の平均気温、Δtは日数を表します。
           </li>
           <li>
+            <strong className="text-(--ink)">計算例</strong>：日平均10℃で14日なら（10+10）×14＝280℃・D、日平均20℃で14日なら（20+10）×14＝420℃・Dです。日ごとに温度が違うときは、1日ずつ計算して足します。
+          </li>
+          <li>
             <strong className="text-(--ink)">標準養生28日相当 840℃・D</strong>は、標準養生（20℃）で材齢28日の積算温度（20+10）×28から求めた値です。
           </li>
           <li>

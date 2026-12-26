@@ -76,7 +76,7 @@ export default function WorksheetClient({ related }: { related?: ReactNode }) {
         記入例の業務・数値は架空で、合否を保証するものではありません。提出する内容は、自分が担当し、口頭で説明できる事実だけにしてください。様式は年度ごとに変わるため、次の年度の様式が公表されるまでは例示として使ってください。
       </ToolNotice>
       <ToolSources title="字数の数え方と根拠">
-        <li>申込書の「業務内容の詳細」は720字以内で、半角も1字と数えます（令和8年度の<a className="text-link underline" href="https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf" target="_blank" rel="noopener noreferrer">日本技術士会の受験申込み案内</a>）。</li>
+        <li>申込書の「業務内容の詳細」は720字以内で、半角も1字と数えます（令和8年度の<a className="text-(--accent) underline" href="https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf" target="_blank" rel="noopener noreferrer">日本技術士会の受験申込み案内</a>）。</li>
         <li>この画面は改行を数えず、空白は1字に数えます。改行や見出し語の扱いは案内に明記がないため、余裕を残してください。</li>
       </ToolSources>
       {related}

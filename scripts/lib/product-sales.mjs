@@ -300,5 +300,29 @@ export function buildProductFunnel({ report, ledgers, index }) {
     sales: Object.fromEntries((ledgers ?? []).map((l) => [l.month, ['note', 'amazon', 'coconala', 'a8', 'moshimo'].includes(row.destination) ? salesByDestinationId(l, row.destination, row.destinationId) : { status: 'unmeasured' }])),
   }));
   rows.sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions || a.destinationId.localeCompare(b.destinationId));
-  return { window: { startDate: report?.meta?.startDate ?? null, endDate: report?.meta?.endDate ?? null }, months, rows };
+  const destinations = Object.fromEntries([...new Set(rows.map((r) => r.destination))].map((d) => [d, { ...DESTINATION_AVAILABILITY[d], ledger: ledgerFreshness(ledgers, d) }]));
+  return { window: { startDate: report?.meta?.startDate ?? null, endDate: report?.meta?.endDate ?? null }, months, destinations, rows };
+}
+
+/**
+ * 販売先ごとに「販売先の商品ページの閲覧」と「商品ごとの手取」が取れるか（J1）。取れないものを 0 と読まないための表。
+ */
+export const DESTINATION_AVAILABILITY = {
+  note: { view: '記事は取れる（note の記事別 PV）。マガジンは取れない', net: '取れない（台帳は販売価格。手数料控除後は月の合計だけ）' },
+  amazon: { view: '取れない（KDP に商品ページの閲覧が無い）', net: '取れる（ロイヤリティ。推計の月は暫定）' },
+  coconala: { view: '取れる（出品分析の直近 30 日。暦月ではない）', net: '取れる（売上履歴の手数料控除後）' },
+  a8: { view: '取れない（ASP はクリックまで）', net: '確定報酬だけ（案件別を単月で取った月）' },
+  moshimo: { view: '取れない（ASP はクリックまで）', net: '確定報酬だけ（画面で取った案件）' },
+};
+
+/** 販売記録の月ごとの更新日と確定の状態。取得の記録が無い月は未計測（0 件ではない） */
+export function ledgerFreshness(ledgers, destination) {
+  return (ledgers ?? []).map((l) => {
+    const c = l.coverage?.[destination];
+    return {
+      month: l.month,
+      updatedAt: c?.fetchedAt ? String(c.fetchedAt).slice(0, 10) : null,
+      state: !c || c.status === 'unmeasured' ? '未計測' : c.provisional || c.status !== 'measured' ? '未確定' : '確定',
+    };
+  });
 }

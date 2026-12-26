@@ -119,7 +119,7 @@ function AdUnit({ slot, className, as, tall, position }: { slot: AdSenseSlot; cl
   </>;
   // 一覧の中（インフィード）は li（ul の一覧）か div（grid の一覧）で 1 項目として置き、導線の幅の規則（data-cta-stack）の外にする
   if (as === 'div') {
-    return <div ref={ref as React.Ref<HTMLDivElement>} data-adsense={slot} data-adsense-position={position} data-adsense-preview={preview || undefined} data-pagefind-ignore aria-label="広告" className={`not-prose adsense-slot relative ${className}`}>{body}</div>;
+    return <div ref={ref as React.Ref<HTMLDivElement>} data-adsense={slot} data-adsense-position={position} data-adsense-preview={preview || undefined} data-pagefind-ignore role="group" aria-label="広告" className={`not-prose adsense-slot relative ${className}`}>{body}</div>;
   }
   if (as === 'li') {
     return <li ref={ref as React.Ref<HTMLLIElement>} data-adsense={slot} data-adsense-position={position} data-adsense-preview={preview || undefined} data-pagefind-ignore aria-label="広告" className={`not-prose adsense-slot relative ${className}`}>{body}</li>;

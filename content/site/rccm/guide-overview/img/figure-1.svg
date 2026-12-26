@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="RCCM試験は試験A（問題Iと問題II）と試験B（問題IIIと問題IV）が各130分">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif; fill: #222; }
+      .t-title { font-size: 15px; font-weight: bold; }
+      .t-text { font-size: 13px; }
+      .t-sub { font-size: 13px; fill: #555; }
+      .box-brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .box-positive { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .box-warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .box-surface { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .line { stroke: #222; stroke-width: 1.5; fill: none; }
+      .arc { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .flow { stroke: #555; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="400" height="500" fill="#ffffff"/>
+  <text class="t-title" x="200" y="28" text-anchor="middle">CBT方式・試験Aと試験Bの2つ</text>
+  <rect class="box-surface" x="10" y="42" width="380" height="200" rx="8"/>
+  <text class="t-title" x="200" y="69" text-anchor="middle">試験A（130分）</text>
+  <rect class="box-brand" x="20" y="82" width="360" height="70" rx="8"/>
+  <text class="t-title" x="200" y="106" text-anchor="middle">問題I　記述式</text>
+  <text class="t-text" x="200" y="126" text-anchor="middle">受験部門の業務経験を書く</text>
+  <text class="t-sub" x="200" y="143" text-anchor="middle">2,400字以内</text>
+  <rect class="box-positive" x="20" y="160" width="360" height="70" rx="8"/>
+  <text class="t-title" x="200" y="184" text-anchor="middle">問題II　択一式</text>
+  <text class="t-text" x="200" y="204" text-anchor="middle">業務関連法制度・建設一般知識</text>
+  <text class="t-sub" x="200" y="221" text-anchor="middle">技術者倫理</text>
+  <rect class="box-surface" x="10" y="252" width="380" height="200" rx="8"/>
+  <text class="t-title" x="200" y="279" text-anchor="middle">試験B（130分）</text>
+  <rect class="box-brand" x="20" y="292" width="360" height="70" rx="8"/>
+  <text class="t-title" x="200" y="316" text-anchor="middle">問題III　記述式</text>
+  <text class="t-text" x="200" y="336" text-anchor="middle">管理技術力を書く</text>
+  <text class="t-sub" x="200" y="353" text-anchor="middle">1,200〜1,600字</text>
+  <rect class="box-positive" x="20" y="370" width="360" height="70" rx="8"/>
+  <text class="t-title" x="200" y="394" text-anchor="middle">問題IV　択一式</text>
+  <text class="t-text" x="200" y="414" text-anchor="middle">IV-1 土木基礎（全員共通）</text>
+  <text class="t-sub" x="200" y="431" text-anchor="middle">IV-2 専門技術（選んだ1部門）</text>
+  <text class="t-sub" x="200" y="480" text-anchor="middle">同日にまとめるか、別日にするかは受験者が選ぶ</text>
+</svg>

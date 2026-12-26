@@ -1280,6 +1280,78 @@
       "reason": "指定文字『はじめての方へ』『資格別の学び方』を原寸で照合。先生の顔・メガネ・ひげ・服装、指差しの手指、3方向の矢印に破綻がない。",
       "reviewedAt": "2026-10-31T06:10:52.982Z"
     },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover": {
+      "sha": "f168c7a3d6ec45db",
+      "verdict": "ok",
+      "reason": "測量士補・角度の誤差は・何ミリ？・測量士が制作・doboku-noteを1字ずつ照合して一致。先生の顔と装備、手指、トータルステーションの望遠鏡・表示部・三脚に破綻なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001": {
+      "sha": "f168c7a3d6ec45db",
+      "verdict": "ok",
+      "reason": "測量士補・角度の誤差は・何ミリ？・測量士が制作・doboku-noteを1字ずつ照合して一致。先生の顔と装備、手指、トータルステーションの望遠鏡・表示部・三脚に破綻なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-002": {
+      "sha": "74c046d0f08c5750",
+      "verdict": "ok",
+      "reason": "見出しと指定の4件を数字・′″・単位まで照合して一致し、余計な文字なし。角度の図は距離の線と横ずれの位置関係が正しく、破綻なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-003": {
+      "sha": "a98300ebe2bc5941",
+      "verdict": "ok",
+      "reason": "器械点Aから点Bへの線と角度θだけ開いた線の2本があり、ずれの矢印は点B側にある。指定の文字と注記全文が一致（注記の下端は字幕帯へ約13pxかかるが読みは妨げない）",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-004": {
+      "sha": "d01157aa21ebb9dd",
+      "verdict": "ok",
+      "reason": "見出し・表題・2行の項目と式（2×60＋30＝150″、150″÷1ラジアンの秒数）を記号まで照合して一致し、余計な文言なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-005": {
+      "sha": "edcb8d084e05059b",
+      "verdict": "ok",
+      "reason": "条件・秒に直す・掛ける・答えの4行を数字・′″・×÷・単位まで照合して一致。180000mm×150÷200000＝135mmで計算も合う",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-006": {
+      "sha": "e9511457c5a3ab8b",
+      "verdict": "ok",
+      "reason": "1分ぶん54mm・2.5分ぶん135mm・逆算150″の3式を桁数と記号まで照合して一致し、計算も合う",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-007": {
+      "sha": "726de1a21994ebb0",
+      "verdict": "ok",
+      "reason": "左右の列見出しと2行の比較（230″で207mm、150″で135mm、0.135m＝135mm）が指示どおりで、誤りと正しい側の取り違えなし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-008": {
+      "sha": "2e6ad8a39612878f",
+      "verdict": "ok",
+      "reason": "距離90m・誤差1′20″・1ラジアン＝20万秒・？mmが一致し、答えの36と80は見えない。角度と横ずれの位置関係も正しい",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-009": {
+      "sha": "924defc26df15caf",
+      "verdict": "ok",
+      "reason": "1′20″＝80″、90000×80÷200000、36mmを記号と桁数まで照合して一致し、計算も合う",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-010": {
+      "sha": "7e71587a3b0bc6f3",
+      "verdict": "ok",
+      "reason": "見出し『手順は3つ』と3つの手順の文字が一致。時計・角度・定規の絵に誤読を招く崩れや余計な文字なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-011": {
+      "sha": "3eec54def2c6d325",
+      "verdict": "ok",
+      "reason": "見出しと『計算問題の解き方（無料）』『48問ドリル（note・有料）』『リンクは概要欄』が一致し、余計な文言なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
     "media:brand/character-pop-v2/teacher-explaining": {
       "sha": "e88700289679362e",
       "verdict": "ok",
@@ -1398,295 +1470,295 @@
       "sha": "dbad596bec93d0b0",
       "verdict": "ok",
       "reason": "文字: 『1級土木 一次』『46問の』『取り方』『総監・元発注者』が指示と一字一句一致。先生の顔・黒縁眼鏡・ひげ・白ヘルメット・紺作業服・反射帯は破綻なし、手指も5本で正常",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-001": {
       "sha": "dbad596bec93d0b0",
       "verdict": "ok",
       "reason": "文字: 『1級土木 一次』『46問の』『取り方』『総監・元発注者』が指示と一字一句一致。先生の顔・黒縁眼鏡・ひげ・白ヘルメット・紺作業服・反射帯は破綻なし、手指も5本で正常",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-002": {
       "sha": "113759f6cc0c4369",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-003": {
-      "sha": "46d96a0bdb02255e",
+      "sha": "a0f2bde8e1ab0414",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出し、左右の列見出し、2行の項目と左右の文が指示と一字ずつ一致。思い込みと見方の対比の向きが正しく、下端は無地（見出し上の余白は狭いが切れはない）。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-004": {
       "sha": "aaf804b4c8f06b39",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-005": {
-      "sha": "02a114fdb5f4cf30",
+      "sha": "8ad0a4b4cb16fab6",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、問題A・問題B・合計の出題数と解答数が指示と一致。矢印は原稿どおりで、下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-006": {
       "sha": "7983c1179be4e5b7",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-007": {
-      "sha": "fd7097815448136c",
+      "sha": "d85a89e13e07fa45",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出し、左右の列見出し、3行の項目と96・101・65・70・39・42問の数字が指示と一致。重複や増えた文字はなく、下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-008": {
       "sha": "9c210742a3e8a406",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-009": {
-      "sha": "0eb4c37e56be2a76",
+      "sha": "54f34e90053153de",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと4行の分野・問数は指示と一致。合計行の強調枠は文字に重ならない。下端の実測は y=763px（高さ941px、下端から18.9%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-010": {
-      "sha": "55408ee445677664",
+      "sha": "b1fbc6b71145490a",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、3行のNo.の範囲と選ぶ問数が指示と一致。矢印は範囲から選ぶ数への対応で、下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-011": {
-      "sha": "e9427abe0aa6f23f",
+      "sha": "db19eb887c032692",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと5年度の合格率は指示と一致し、表題の重複と折れ線は解消。下端の実測は y=785px（高さ941px、下端から16.6%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-012": {
       "sha": "586fe75420ab014e",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-013": {
       "sha": "4176cabe7324ba31",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-014": {
-      "sha": "e48f03f5f3af2c75",
+      "sha": "9308708eae4ea6a1",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと4行の項目・問数は指示と一致。行内の山形は項目と値の対応で手順に読めない。下端の実測は y=793px（高さ941px、下端から15.7%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-015": {
       "sha": "25a2cfcb3576e243",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-016": {
       "sha": "749fb8a377745278",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-017": {
       "sha": "d98fa2da5e2dd7dc",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-018": {
       "sha": "613a7ac7779a1844",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-019": {
-      "sha": "81a3f050e3063c71",
+      "sha": "0b424d5d899cd835",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、土木一般と工学基礎の計算式（12問×75%→9問、5問×60%→3問）が指示と一字ずつ一致し、指示にない横棒はなくなった。切れや重なりはなく読める大きさで、表の下端は約y=712px（下端から約24%）と字幕の検査範囲13%より上。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-020": {
       "sha": "680a98cd9171f960",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-021": {
       "sha": "faa25b5e58cbf730",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-022": {
-      "sha": "b9918abacb4c0938",
+      "sha": "6247264fa3745e35",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと6行の分野・問数は指示と一致。下端の実測は y=761px（高さ941px、下端から19.1%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-023": {
-      "sha": "3e4b8817c5921d2e",
+      "sha": "c8d5390ff4c5dfda",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、3行の項目と値が指示と一致。行内の矢印は項目から内訳への対応で、項目間の順序には読めない。下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-024": {
       "sha": "7faeeafb40f5f509",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-025": {
-      "sha": "94f74e700bd6398d",
+      "sha": "f88dfcfaa4809d47",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、3行の分野・問数と内容が指示と一致。鉄道・ダム・山岳トンネルの絵は分野と合い、下端は無地（下の余白はほぼ2割ちょうど）。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-026": {
-      "sha": "4074c75729c88e45",
+      "sha": "1838863312883fac",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと5行の分野・問数は指示と一致し、合計15問も合う。下端の実測は y=762px（高さ941px、下端から19.0%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-027": {
-      "sha": "2c08fcf0020d7cb8",
+      "sha": "2e1e7400a2f5aa67",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出し・列見出し・項目と左右の文は指示と一致し、紙の枚数が逆に見える点は解消。下端の実測は y=759px（高さ941px、下端から19.3%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-028": {
-      "sha": "a5ce8ce448013e41",
+      "sha": "3bc56832dcb2f7d8",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、3系統の分野の組合せが指示と一字ずつ一致。行内の矢印は系統と組合せの対応で、下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-029": {
       "sha": "c3f1603bd5b65082",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-030": {
-      "sha": "6bfa84e21f74837a",
+      "sha": "36702bb6640b2672",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、労働基準法・労働安全衛生法・建設業法の各2問と上の3法令6問が指示と一致。切れや重なりはなく、下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-031": {
-      "sha": "e5efaa9f85eed5a1",
+      "sha": "40c5238c0182c666",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、6法令の各1問が指示と一致。装飾の線は数字と矛盾せず、下端は無地（下の余白はほぼ2割ちょうど）。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-032": {
       "sha": "d89b25fb9a229761",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-033": {
       "sha": "d7a90b536f48dee2",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-034": {
       "sha": "ebb736247d146f8a",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-035": {
-      "sha": "fe23dc1c4fb15357",
+      "sha": "842d24b00042cd60",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと5分野の項目・問数が指示と一致。指示にない横棒は左端が揃い、長さが約10.5、9、6、4、4の比に合っていて数字と矛盾しない。下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-036": {
-      "sha": "2f4b654352ad28c3",
+      "sha": "02def375762d4f44",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと5行の分野・テーマが指示と一字ずつ一致。行頭の三角は装飾で手順に読めず、切れはなく下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-037": {
       "sha": "da562f8ac7cfd139",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-038": {
       "sha": "31028eef04dd0fd2",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-039": {
       "sha": "9092a94631d11f65",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-040": {
-      "sha": "ad7c5f9269e430fa",
+      "sha": "b12687324716848f",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しは1回で、6行の問数・正解率・目標が指示と一致し、切れや重なりはなく下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-041": {
-      "sha": "466d95be56d0d4c4",
+      "sha": "fcf7a5ead02d6742",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出し、列見出し、2行の項目と左右の文が指示と一致。42問から46問への矢印は合格ラインに余裕を上積みする向きで説明と矛盾せず、下端は無地。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-042": {
       "sha": "31110cd752a74007",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-043": {
-      "sha": "30a7e73d44dc553c",
+      "sha": "1944aad6f254873c",
       "verdict": "ok",
-      "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reason": "見出しと3段の優先度・分野は指示と一致。下端の実測は y=765px（高さ941px、下端から18.7%）で字幕の検査範囲13%より上。切れや文字の重なりはなく、読める大きさ。",
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-044": {
       "sha": "15c5039d4a1470ac",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-045": {
       "sha": "60b9a33129871905",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-046": {
       "sha": "db25bd866981c3c2",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-047": {
       "sha": "277f48b11c792677",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/scene-048": {
       "sha": "c03ac2a6df8860f3",
       "verdict": "ok",
       "reason": "文字: 見出しと図中の日本語・数字が指示と一字ずつ一致し、誤字・余計な文字・崩れ字なし。図の構造と本文の説明に矛盾なし",
-      "reviewedAt": "2026-12-07T11:46:47.826Z"
+      "reviewedAt": "2026-12-26T06:55:48.911Z"
     },
     "media:civil-construction-1/c1-ichiji-quiz-houki/youtube.longform/cover": {
       "sha": "a76688e73ae124f2",
@@ -1783,6 +1855,12 @@
       "verdict": "ok",
       "reason": "文字: 見出し・ノート内『過去問の出題頻度を整理したノート』・吹き出し『リンクは概要欄から』・下の『1級土木 第1次検定 出る順 合格ノート』が一致。価格・URLなし",
       "reviewedAt": "2026-11-10T12:21:57.850Z"
+    },
+    "media:civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/cover": {
+      "sha": "1d90d307f9a9aaff",
+      "verdict": "ok",
+      "reason": "「1級土木」「2次の発表は」「1月8日」は誤字・余計な文字なし。ヘルメットのdoboku-noteは正確。白紙1枚を両手で持ち、手指の破綻なし",
+      "reviewedAt": "2026-12-26T04:54:54.744Z"
     },
     "media:civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform/cover": {
       "sha": "7732217876037ad0",
@@ -8765,6 +8843,12 @@
       "reason": "『続きは概要欄から』『総監記述式 完全パック』が正確で、箱からリンクのブラウザ窓への矢印図も説明に合う",
       "reviewedAt": "2026-11-04T23:40:50.988Z"
     },
+    "media:pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/cover": {
+      "sha": "558f2a40b389d71d",
+      "verdict": "ok",
+      "reason": "黒縁込みの余白は実測で左8%以上・右の最小が約6.3%、紙は高さ約41〜55%。文言とヘルメット表記は正しく、指さしと腰の手に破綻なし、胴体は下端まで続く",
+      "reviewedAt": "2026-12-26T05:06:53.935Z"
+    },
     "media:pe-comprehensive-management/setsumon3-shisaku/youtube.longform/cover": {
       "sha": "97df96e69e403105",
       "verdict": "ok",
@@ -11067,79 +11151,79 @@
       "sha": "29078ad4224edcb3",
       "verdict": "ok",
       "reason": "指定4文字列（総監が制作・河川砂防・海岸・海洋・出題の読み方）が誤字なく、先生の顔・黒縁眼鏡・白ヘルメット・紺作業服と反射帯が崩れていない",
-      "reviewedAt": "2026-11-11T02:27:32.015Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-001": {
       "sha": "29078ad4224edcb3",
       "verdict": "ok",
       "reason": "指定4文字列（総監が制作・河川砂防・海岸・海洋・出題の読み方）が誤字なく、先生の顔・黒縁眼鏡・白ヘルメット・紺作業服と反射帯が崩れていない",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-002": {
       "sha": "c0a58bc68cfc5791",
       "verdict": "ok",
       "reason": "見出し・3枠の文字・下の注記が指示と1字ずつ一致し、図も破綻なし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-003": {
-      "sha": "ee5083a2eb9f5f3d",
+      "sha": "55ca9a3aab56a4bd",
       "verdict": "ok",
-      "reason": "見出しと注記が指示どおりで、左右比較の図に誤字・崩れなし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reason": "見出し、左右の列見出し、項目「読む範囲」と左右の文、2行の注記が指示と一字ずつ一致。右の強調も指示どおりで、切れや重なりはなく下端は無地（見出し上の余白は狭い）。",
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-004": {
       "sha": "fb4d21cd80da0973",
       "verdict": "ok",
       "reason": "II-1/II-2/IIIの3行と注記が指示と一致、数字・枚数も正確",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-005": {
       "sha": "7ae21dc63208228d",
       "verdict": "ok",
       "reason": "4領域の見出し・キャプション・注記が指示と一致し、河道・ダム堆砂・土砂災害・海岸堤防の図も成立",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-006": {
       "sha": "a18c3bc49951ab18",
       "verdict": "ok",
       "reason": "2枠の文字と注記が指示の内容と一致、誤字なし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-007": {
       "sha": "02bb42dcde9152b0",
       "verdict": "ok",
       "reason": "(1)(2)(3)の設問文字と注記が指示と一致、崩れなし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-008": {
       "sha": "8a7bfae3ab55dfb5",
       "verdict": "ok",
       "reason": "II-2-1・II-2-2の文字と注記が指示と一致",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-009": {
       "sha": "3a0029fa28ee63b4",
       "verdict": "ok",
       "reason": "見出し・(1)〜(3)の文字・注記が指示と一致、アイコンも破綻なし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-010": {
       "sha": "cf9bde91359c53a4",
       "verdict": "ok",
       "reason": "見出し・3行・注記が指示と一致、誤字なし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-011": {
       "sha": "b25d4583d1b13b9c",
       "verdict": "ok",
       "reason": "見出し・3枠・条件を読む・注記が指示と一致、トータルステーション等の絵も成立",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-012": {
       "sha": "97e84dd5fcbfabbc",
       "verdict": "ok",
       "reason": "見出し・書名・収録内容の文字が指示と一致、価格・URLなし",
-      "reviewedAt": "2026-11-11T02:27:32.018Z"
+      "reviewedAt": "2026-12-26T06:52:27.040Z"
     },
     "media:pe-construction/pe-road-shutsudai-yomikata/youtube.longform/cover": {
       "sha": "a54c5afd376fc7e2",
@@ -28654,18 +28738,6 @@
       "reason": "8項目すべてを確認し、題材・実物・安全・人物・文字・AI感・切れ・明るさに問題がない（codexの指摘は当たらない、または許容範囲）",
       "reviewer": "codex+ai-image-fidelity-auditor",
       "reviewedAt": "2026-11-13T03:10:08.314Z"
-    },
-    "media:civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/cover": {
-      "sha": "1d90d307f9a9aaff",
-      "verdict": "ok",
-      "reason": "「1級土木」「2次の発表は」「1月8日」は誤字・余計な文字なし。ヘルメットのdoboku-noteは正確。白紙1枚を両手で持ち、手指の破綻なし",
-      "reviewedAt": "2026-12-26T04:54:54.744Z"
-    },
-    "media:pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/cover": {
-      "sha": "558f2a40b389d71d",
-      "verdict": "ok",
-      "reason": "黒縁込みの余白は実測で左8%以上・右の最小が約6.3%、紙は高さ約41〜55%。文言とヘルメット表記は正しく、指さしと腰の手に破綻なし、胴体は下端まで続く",
-      "reviewedAt": "2026-12-26T05:06:53.935Z"
     }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "assistant-surveyor",
+  "works": [
+    {
+      "id": "as-kakudo-gosa-ichizure",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/assistant-surveyor/as-kakudo-gosa-ichizure",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-26",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "47651f3d1a1a3a09b4820d7e60ffdf5a1228a675a892fb53b16399e6c8bb4028"
+      }
+    }
+  ]
+}

@@ -34,7 +34,7 @@ function CategoryLinks() {
 
 export default function Footer() {
   return (
-    <footer className="mt-8 border-t border-(--rule-soft) bg-(--paper) transition-colors duration-300">
+    <footer data-site-footer className="mt-8 border-t border-(--rule-soft) bg-(--paper) transition-colors duration-300">
       <div className={`${WIDE_CONTAINER} py-5 sm:py-6`}>
         <div className="sm:flex sm:gap-8">
           <div className="sm:w-48 sm:shrink-0">

@@ -26,6 +26,48 @@ export const memberMass = (length, height, thicknessMm, density) => length * hei
 /** 混和剤の容積 [L] = セメント量[kg/m³] × 量[m³] × 添加率 ÷ 密度[kg/L] */
 export const admixtureLitres = (cement, volume, percent, density) => safeDivide(cement * volume * (percent / 100), density);
 
+/** 一周の角度 [秒] */
+const TURN = 360 * 3600;
+const isAngle = (s) => Number.isFinite(s) && s >= 0 && s < TURN;
+const isAmount = (v) => Number.isFinite(v) && v >= 0;
+
+/** 度・分・秒を秒にする。度は 0〜359、分は 0〜59、秒は 60 未満。外れたら null */
+export function dmsToSeconds(d, m, s) {
+  const ok = Number.isInteger(d) && d >= 0 && d < 360 && Number.isInteger(m) && m >= 0 && m < 60 && s >= 0 && s < 60;
+  return ok ? d * 3600 + m * 60 + s : null;
+}
+
+/** 水平角 1 対回の平均 [秒]。正位・反位それぞれ「右目標の読定値 − 左目標の読定値」（負なら 360° を足す）を平均する */
+export function horizontalMean(rightFrom, rightTo, leftFrom, leftTo) {
+  if (![rightFrom, rightTo, leftFrom, leftTo].every(isAngle)) return null;
+  let a = (rightTo - rightFrom + TURN) % TURN;
+  let b = (leftTo - leftFrom + TURN) % TURN;
+  // 0° をはさんで分かれた 2 つの値は、小さい方に 360° を足してから平均する
+  if (Math.abs(a - b) > TURN / 2) {
+    if (a < b) a += TURN;
+    else b += TURN;
+  }
+  return ((a + b) / 2) % TURN;
+}
+
+/** 天頂角 z [秒] = (r − l + 360°) ÷ 2。z が 0〜180° に入らない読定の組は null */
+export function zenithAngle(r, l) {
+  if (!isAngle(r) || !isAngle(l)) return null;
+  const z = (r - l + TURN) / 2;
+  return z >= 0 && z <= TURN / 2 ? z : null;
+}
+
+/** 高度定数 K [秒] = r + l − 360°（符号つき） */
+export const heightConstant = (r, l) => (isAngle(r) && isAngle(l) ? r + l - TURN : null);
+
+/** 出荷時温度の下限 [℃] = 承諾を得た温度 − 25（土木工事共通仕様書の変動の範囲 ±25℃） */
+export const dischargeLowerLimit = (approved) => (Number.isFinite(approved) && approved >= 25 ? approved - 25 : null);
+/** 締固め度 [%] = 現場の密度 ÷ 基準密度 × 100 */
+export const compactionPercent = (field, base) => (isAmount(field) ? safeDivide(field * 100, base) : null);
+/** 混合物の質量 [t] = 幅[m] × 延長[m] × 厚さ[cm]/100 × 密度[t/m³]（割増しなし） */
+export const mixMass = (width, length, thicknessCm, density) =>
+  [width, length, thicknessCm, density].every(isAmount) ? width * length * (thicknessCm / 100) * density : null;
+
 export function roundTo(value, decimals) {
   const f = 10 ** decimals;
   return Math.round(value * f + 1e-9) / f;
@@ -160,6 +202,72 @@ export const TOPICS = [
         value: { prompt: '必要な混和剤を L で計算してください。', expected: admixtureLitres(320, 1.5, 0.9, 1.06), traps: [{ value: 320 * 1.5 * 0.009, why: '質量（kg）で止まっています。密度で割って容積にします。' }, { value: 320 * 0.009 / 1.06, why: '1 m³ 分になっています。練る量は 1.5 m³ です。' }, { value: 320 * 1.5 * 0.009 * 1.06, why: '密度を掛けています。容積は質量 ÷ 密度です。' }], scaleHint: '0.9 % は 0.009、1.06 g/mL は 1.06 kg/L です。' },
         unit: [choice('mL', false, 'kg ÷ (kg/L) は L です。mL なら 1000 倍の数値になります。'), choice('kg', false, '密度で割ったので、質量ではなく容積です。'), choice('L', true), choice('L/m³', false, '1.5 m³ 全体に使う量を求めています。')],
         explain: '320 × 1.5 × 0.009 = 4.32 kg、4.32 ÷ 1.06 = 4.075… → 4.08 L',
+      }),
+    ],
+  },
+  {
+    id: 'survey',
+    title: '測角と読定',
+    questions: [
+      build({
+        id: 'survey-horizontal', title: '水平角の平均', rounding: 0,
+        text: '水平角を1対回観測しました。正位は左の目標A 0°01′20″、右の目標B 52°34′50″、反位はA 180°01′30″、B 232°35′07″です。水平角の平均値は52°33′に何秒を足した値ですか。秒の整数に四捨五入します。',
+        premise: ['正位の水平角はどう求めますか。', choice('Bの読定値 − Aの読定値', true), choice('Aの読定値 ＋ Bの読定値', false, '読定値は目盛の位置です。2方向のはさむ角は差で求めます。'), choice('Bの読定値だけ', false, 'Aの読定値が0°ちょうどではないので、差し引きます。')],
+        formula: [choice('平均 = 正位の差 ＋ 反位の差', false, '足すと角が2倍になります。2で割ります。'), choice('平均 = (正位の差 ＋ 反位の差) ÷ 2', true), choice('平均 = (正位の読定値 ＋ 反位の読定値) ÷ 2', false, '反位の読定値は約180°ずれています。先に同じ望遠鏡の向きどうしで差を取ります。')],
+        value: { prompt: '秒の値を計算してください。', expected: horizontalMean(dmsToSeconds(0, 1, 20), dmsToSeconds(52, 34, 50), dmsToSeconds(180, 1, 30), dmsToSeconds(232, 35, 7)) % 60, traps: [{ value: 30, why: '正位の差だけになっています。反位の差と平均します。' }, { value: 37, why: '反位の差だけになっています。正位の差と平均します。' }, { value: 67, why: '2つの秒を足したままです。2で割ります。' }], scaleHint: '答えは秒の部分だけです。' },
+        unit: [choice('度', false, '聞いているのは秒の部分です。'), choice('分', false, '聞いているのは秒の部分です。'), choice('秒', true), choice('%', false, '% は割合の単位です。')],
+        explain: '正位 52°33′30″、反位 52°33′37″、平均 52°33′33.5″ → 34 秒',
+      }),
+      build({
+        id: 'survey-zenith', title: '天頂角', rounding: 0,
+        text: '鉛直角を観測し、望遠鏡の正位で r = 88°15′36″、反位で l = 271°44′35″ を読定しました。天頂角 z は88°15′に何秒を足した値ですか。秒の整数に四捨五入します。',
+        premise: ['天頂角はどこから測る角ですか。', choice('水平面', false, '水平面から測るのは高低角です。高低角は 90° − z です。'), choice('真上（天頂）の方向', true), choice('北の方向', false, '北から右回りに測るのは方向角や方位角です。')],
+        formula: [choice('z = (r ＋ l) ÷ 2', false, 'r ＋ l は約360°になり、目標の高さに関係なく約180°になります。'), choice('z = (r − l ＋ 360°) ÷ 2', true), choice('z = r ＋ l − 360°', false, 'これは高度定数 K の式です。')],
+        value: { prompt: '秒の値を計算してください。', expected: zenithAngle(dmsToSeconds(88, 15, 36), dmsToSeconds(271, 44, 35)) % 60, traps: [{ value: 36, why: '正位の読定値のままです。反位の読定値も使います。' }, { value: 11, why: '高度定数 K（r ＋ l − 360°）になっています。' }], scaleHint: '答えは秒の部分だけです。' },
+        unit: [choice('度', false, '聞いているのは秒の部分です。'), choice('秒', true), choice('ラジアン', false, '度分秒で読定した値です。'), choice('m', false, '角の値で、長さではありません。')],
+        explain: 'r − l ＋ 360° = 176°31′01″、2で割って 88°15′30.5″ → 31 秒',
+      }),
+      build({
+        id: 'survey-constant', title: '高度定数', rounding: 0,
+        text: '鉛直角を観測し、正位で r = 91°20′40″、反位で l = 268°39′32″ を読定しました。高度定数 K を秒で求めます。',
+        premise: ['器械の誤差や読定のずれがないとき、r ＋ l はいくつになりますか。', choice('360°', true), choice('180°', false, '鉛直角の正位と反位の読定値は、足すと360°になる関係です。'), choice('0°', false, '読定値は0°から360°の正の値です。')],
+        formula: [choice('K = r − l', false, '差は天頂角の計算に使います。'), choice('K = (r ＋ l) ÷ 2', false, '360° からのずれを求めます。'), choice('K = r ＋ l − 360°', true)],
+        value: { prompt: '高度定数を秒で計算してください。', expected: heightConstant(dmsToSeconds(91, 20, 40), dmsToSeconds(268, 39, 32)), traps: [{ value: 6, why: '2で割っています。高度定数は r ＋ l − 360° そのものです。' }, { value: 72, why: '秒の 40 と 32 を足しただけです。360°00′00″ からの差を求めます。' }], scaleHint: '1分は60秒です。' },
+        unit: [choice('秒', true), choice('分', false, '12分ではなく12秒です。'), choice('度', false, '角の小さなずれは秒で表します。'), choice('mm', false, '角の値で、長さではありません。')],
+        explain: '91°20′40″ ＋ 268°39′32″ − 360° = 12″ → 12 秒',
+      }),
+    ],
+  },
+  {
+    id: 'pavement',
+    title: '舗装の温度と締固め',
+    questions: [
+      build({
+        id: 'pave-discharge', title: '出荷温度の下限', rounding: 0,
+        text: '加熱アスファルト混合物の排出時（出荷時）の温度として165℃の承諾を得ました。土木工事共通仕様書では、温度の変動は承諾を得た温度の±25℃の範囲内とします。下限は何℃ですか。',
+        premise: ['±25℃の基準になる温度はどれですか。', choice('承諾を得た排出時（出荷時）の温度', true), choice('敷均し時の下限の110℃', false, '110℃は敷均したときの混合物の温度で、出荷時の変動の基準ではありません。'), choice('当日の気温', false, '気温は施工の可否の条件で、変動の基準ではありません。')],
+        formula: [choice('下限 = 承諾を得た温度 − 25', true), choice('下限 = 承諾を得た温度 ＋ 25', false, 'これは上限です。'), choice('下限 = 承諾を得た温度 × 0.75', false, '25 は割合ではなく温度の幅（℃）です。')],
+        value: { prompt: '下限の温度を計算してください。', expected: dischargeLowerLimit(165), traps: [{ value: 190, why: '上限（＋25℃）になっています。' }, { value: 110, why: '敷均し時の下限です。出荷時は承諾を得た温度から25℃を引きます。' }], scaleHint: '温度は℃のまま引きます。' },
+        unit: [choice('℃', true), choice('%', false, '幅は割合ではなく温度です。'), choice('分', false, '時間の単位です。'), choice('t', false, '質量の単位です。')],
+        explain: '165 − 25 = 140 → 140 ℃',
+      }),
+      build({
+        id: 'pave-compaction', title: '締固め度', rounding: 1,
+        text: '現場で求めた密度が 2.310 g/cm³、基準密度が 2.400 g/cm³ です。締固め度（%）を小数第1位まで求めます。',
+        premise: ['分子と分母の単位はどうしますか。', choice('同じ単位（g/cm³）にそろえる', true), choice('分子だけ t に直す', false, '単位が違うと比になりません。'), choice('そろえなくてよい', false, '同じ単位の比だから % で表せます。')],
+        formula: [choice('締固め度 = 基準密度 ÷ 現場の密度 × 100', false, '分子と分母が逆です。'), choice('締固め度 = 現場の密度 ÷ 基準密度 × 100', true), choice('締固め度 = 現場の密度 − 基準密度', false, '差ではなく比で表します。')],
+        value: { prompt: '締固め度を計算してください。', expected: compactionPercent(2.31, 2.4), traps: [{ value: compactionPercent(2.4, 2.31), why: '分子と分母が逆です。' }, { value: 2.31 / 2.4, why: '100を掛けていません。' }], scaleHint: '% は比に100を掛けます。' },
+        unit: [choice('g/cm³', false, '密度どうしの比なので単位は打ち消し合います。'), choice('%', true), choice('℃', false, '温度の単位です。'), choice('t', false, '質量の単位です。')],
+        explain: '2.310 ÷ 2.400 × 100 = 96.25 → 96.3 %',
+      }),
+      build({
+        id: 'pave-mass', title: '混合物の質量', rounding: 1,
+        text: '幅 3.5 m、延長 200 m、厚さ 5 cm の層に使う混合物の質量（t）を、密度 2.35 t/m³ として小数第1位まで求めます。材料の割増しは含めません。',
+        premise: ['計算の前にそろえるものはどれですか。', choice('厚さ 5 cm を 0.05 m に直す', true), choice('厚さ 5 cm を 0.5 m に直す', false, '1 m は 100 cm です。'), choice('幅と延長を cm に直し、密度はそのまま使う', false, '密度が t/m³ なので寸法は m にそろえます。')],
+        formula: [choice('質量 = 幅 × 延長 × 厚さ ÷ 密度', false, '質量は体積 × 密度です。'), choice('質量 = 幅 × 延長 × 密度', false, '厚さが抜けていて体積になっていません。'), choice('質量 = 幅 × 延長 × 厚さ × 密度', true)],
+        value: { prompt: '質量を t で計算してください。', expected: mixMass(3.5, 200, 5, 2.35), traps: [{ value: 35, why: '体積（m³）で止まっています。密度を掛けます。' }], scaleHint: '5 cm は 0.05 m です。' },
+        unit: [choice('kg', false, 't/m³ を掛けたので t です。'), choice('m³', false, '体積の単位です。'), choice('t', true), choice('%', false, '割合の単位です。')],
+        explain: '3.5 × 200 × 0.05 = 35 m³、35 × 2.35 = 82.25 → 82.3 t',
       }),
     ],
   },

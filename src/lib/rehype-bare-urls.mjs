@@ -14,6 +14,8 @@ export function splitBareUrls(text) {
   for (const match of plain.matchAll(URL_RUN)) {
     let url = match[0].replace(/[.,;:!?'"\]]+$/u, '');
     while (url.endsWith(')') && url.split(')').length > url.split('(').length) url = url.slice(0, -1).replace(/[.,;:]+$/u, '');
+    // 様式の見本の「http://www.・・・」のように、行き先の無い書きかけはリンクにしない
+    if (!/^https?:\/\/[^/.]+\.[^/.]/u.test(url)) continue;
     if (match.index > last) parts.push(plain.slice(last, match.index));
     parts.push({ url });
     last = match.index + url.length;

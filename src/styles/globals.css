@@ -1185,8 +1185,10 @@
     scroll-padding-top: 5rem;
   }
 
+  /* 文字色の既定。指定の無い文字が黒のままだと、暗い表示で背景に沈んで読めない */
   body {
     @apply antialiased;
+    color: var(--ink-body);
   }
 
   /* モーション控えめ設定を尊重（.card-interactive 等の transform/transition を無効化） */
@@ -1638,4 +1640,13 @@ html:not([data-subject-lead="lead"]) [data-subject-lead-arm="lead"] {
 @media print {
   /* 紙でも出典をたどれるように、外部リンクは URL を続けて書く */
   [data-print-sheet] a[href^="http"]::after { content: " (" attr(href) ")"; }
+}
+
+/* 紙面を持たない記事・一覧の印刷: サイトの枠・右の欄・広告・固定の操作・商品の案内を外し、本文だけを出す。
+   解説（details）は開いたものだけ紙に出る（閉じたまま刷れば問題用紙になる） */
+@media print {
+  body:not(:has([data-print-sheet], [data-print-root])) :is([data-site-header], [data-site-footer], [data-shell-aside], [data-adsense], ins.adsbygoogle, .google-auto-placed, :not(p, li, span) > [data-cta]:not([data-cta='nav']), nav, button, .fixed) { display: none !important; }
+  [data-offscreen-render='skip'] > * { content-visibility: visible !important; }
+  :is(figure, img, tr) { break-inside: avoid; }
+  :is(h2, h3, h4) { break-after: avoid; }
 }

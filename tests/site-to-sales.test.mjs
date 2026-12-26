@@ -204,3 +204,12 @@ test('出力先: 初回は月ファイル、同内容は書かない、内容が
   assert.deepEqual(planOutput(Object.keys(files), '2026-08', read(files), 'C'), { action: 'write', name: 'site-to-sales-2026-08-r3.json', supersedes: 'site-to-sales-2026-08-r2.json' });
   assert.equal(planOutput(Object.keys(files), '2026-08', read(files), 'B').action, 'unchanged');
 });
+
+test('クリックが 0 で販売がある商品は販売のまま残し、対応付けできない購入をどの商品の成果にもしない', () => {
+  const ga4 = { pick: { status: 'match', file: 'a.json' }, rows: [{ label: 'civil-1-pack:top', eventName: 'note_cta_impression', eventCount: 30 }] };
+  const report = buildSiteToSales({ month: '2026-08', resolver: resolver(), ga4, salesLog: SALES, referral: null });
+  const pack = report.products.find((p) => p.productId === 'civil-1-pack');
+  assert.deepEqual([pack.impressions, pack.clicks, pack.sales], [30, 0, 1]);
+  assert.equal(report.sales.unresolved.length, 1);
+  assert.ok(report.products.every((p) => p.productId !== 'mystery-magazine'));
+});

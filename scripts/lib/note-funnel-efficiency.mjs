@@ -135,3 +135,31 @@ export function renderNoteFunnelEfficiencyMarkdown(report, sources = {}) {
   );
   return lines.join('\n');
 }
+
+// 記事の中の置き場所（右欄を除く article-*）。案内の箱を数える note_cta_* が届くのはここだけ
+const IN_ARTICLE_PLACEMENT = /^article-(?!sidebar)/;
+
+/**
+ * 同じ商品の「販売先リンクの数え方」と「案内の箱の数え方」の表示・クリックの差を、置き場所の内と外に分ける（J1）。
+ * outside はリンクの数え方にしか無い置き場所、inArticle は同じ置き場所どうしの差（数え方の定義の差）。
+ * @param {{ referralRows: object[], labelRows: object[], productId: string, destinationIds: string[] }} input
+ *   referralRows は ga4.product-referrals、labelRows は ga4.cta-clicks-by-label の行
+ */
+export function reconcileProductCta({ referralRows, labelRows, productId, destinationIds }) {
+  const zero = () => ({ impressions: 0, clicks: 0 });
+  const referral = { inArticle: zero(), outside: zero(), byPlacement: {} };
+  for (const r of referralRows ?? []) {
+    const key = r.eventName === 'product_impression' ? 'impressions' : r.eventName === 'product_click' ? 'clicks' : null;
+    if (!key || r.destination !== 'note' || !destinationIds.includes(r.productId)) continue;
+    referral[IN_ARTICLE_PLACEMENT.test(r.placement) ? 'inArticle' : 'outside'][key] += r.eventCount;
+    (referral.byPlacement[r.placement] ??= zero())[key] += r.eventCount;
+  }
+  const cta = zero();
+  for (const r of labelRows ?? []) {
+    const key = r.eventName === 'note_cta_impression' ? 'impressions' : r.eventName === 'note_cta_click' ? 'clicks' : null;
+    if (key && productIdFromLabel(r.label) === productId) cta[key] += r.eventCount;
+  }
+  const diff = (a, b) => ({ impressions: a.impressions - b.impressions, clicks: a.clicks - b.clicks });
+  const total = { impressions: referral.inArticle.impressions + referral.outside.impressions, clicks: referral.inArticle.clicks + referral.outside.clicks };
+  return { productId, referral: { ...referral, total }, cta, diff: { total: diff(total, cta), outside: referral.outside, inArticle: diff(referral.inArticle, cta) } };
+}

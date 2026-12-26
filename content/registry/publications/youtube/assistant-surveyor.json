@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "channel": "youtube",
+  "exam": "assistant-surveyor",
+  "publications": [
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform",
+      "work": "as-kakudo-gosa-ichizure",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "approved",
+      "media": {
+        "cover": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover",
+        "scene-001": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001",
+        "scene-002": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-002",
+        "scene-003": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-003",
+        "scene-004": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-004",
+        "scene-005": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-005",
+        "scene-006": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-006",
+        "scene-007": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-007",
+        "scene-008": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-008",
+        "scene-009": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-009",
+        "scene-010": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-010",
+        "scene-011": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-011",
+        "video": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/video",
+        "subtitles": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.json#longform",
+      "publishAt": "2027-02-26T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T07:12:07.063Z",
+          "digest": "eabe2a3dcc4ee3ad2cd875c97bf61fcaf8d2856b962b1ee712923482554da991"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T07:12:07.063Z",
+        "contentSha256": "b4d4b2808182ec6796e249983db80232156480bf52d6bf12015a70e12ddeb290"
+      }
+    }
+  ]
+}

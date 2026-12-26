@@ -130,3 +130,9 @@ test('検査本体: 現在の記事で照合が 0 件でなく、結果が出力
   assert.match(r.stdout, /合格率: 拾った \d+ 件 \/ 照合 [1-9]\d* 件/);
   assert.equal(r.code, 0, r.stderr);
 });
+
+test('合格率: 選択科目ごとの数字は部門全体の正本と照合しない', () => {
+  const r = rates('科目別では、都市及び地方計画の最終合格率は令和7年度が10.6%です。', 'pe-construction');
+  assert.equal(r.checked, 0);
+  assert.equal(r.skipped['選択科目ごとの数字'], 1);
+});

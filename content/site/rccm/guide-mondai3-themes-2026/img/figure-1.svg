@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="問題IIIは指定された1テーマで現状と課題から取組のあり方へ書き進める">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif; fill: #222; }
+      .t-title { font-size: 15px; font-weight: bold; }
+      .t-text { font-size: 13px; }
+      .t-sub { font-size: 13px; fill: #555; }
+      .box-brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .box-positive { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .box-warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .box-surface { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .line { stroke: #222; stroke-width: 1.5; fill: none; }
+      .arc { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .flow { stroke: #555; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="400" height="500" fill="#ffffff"/>
+  <rect class="box-warn" x="20" y="12" width="360" height="64" rx="8"/>
+  <text class="t-title" x="200" y="39" text-anchor="middle">公開された6テーマ</text>
+  <text class="t-text" x="200" y="62" text-anchor="middle">当日は指定された1テーマを書く</text>
+  <line class="flow" x1="200" y1="79" x2="200" y2="99" marker-end="url(#a)"/>
+  <rect class="box-brand" x="20" y="104" width="360" height="100" rx="8"/>
+  <text class="t-title" x="200" y="130" text-anchor="middle">設問①　現状と課題（目安4割）</text>
+  <text class="t-text" x="200" y="156" text-anchor="middle">テーマに関わる社会的背景</text>
+  <text class="t-text" x="200" y="178" text-anchor="middle">そこから生じている具体的な課題</text>
+  <line class="flow" x1="200" y1="207" x2="200" y2="227" marker-end="url(#a)"/>
+  <text class="t-sub" x="268" y="222" text-anchor="middle">課題に対応</text>
+  <rect class="box-positive" x="20" y="232" width="360" height="122" rx="8"/>
+  <text class="t-title" x="200" y="258" text-anchor="middle">設問②　取組のあり方（目安6割）</text>
+  <text class="t-text" x="200" y="284" text-anchor="middle">建設コンサルタント・管理技術者として</text>
+  <text class="t-text" x="200" y="306" text-anchor="middle">誰が・何を・どう進めるか</text>
+  <text class="t-sub" x="200" y="332" text-anchor="middle">実行できる水準まで具体化する</text>
+  <rect class="box-surface" x="20" y="378" width="360" height="104" rx="8"/>
+  <text class="t-title" x="200" y="404" text-anchor="middle">指定用語のルール（①②の全体）</text>
+  <text class="t-text" x="200" y="430" text-anchor="middle">4つ以上を「」で囲んで使う</text>
+  <text class="t-text" x="200" y="452" text-anchor="middle">片方の設問に偏ってもよい</text>
+  <text class="t-sub" x="200" y="472" text-anchor="middle">合わせて1,200〜1,600字</text>
+</svg>

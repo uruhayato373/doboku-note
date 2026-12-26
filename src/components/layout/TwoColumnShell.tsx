@@ -68,7 +68,7 @@ export default function TwoColumnShell({
           main/aside の先頭要素に独自 margin-top を持たせない（先頭が下がって上端がズレる）。 */}
       <Body className={`flex-1 min-w-0 ${mainClassName}`}>{children}</Body>
       {aside && (
-        <aside className={`hidden ${stretchAside ? 'zenn-desktop:flex flex-col' : 'zenn-desktop:block'} w-[316px] shrink-0 py-10`}>{aside}</aside>
+        <aside data-shell-aside className={`hidden ${stretchAside ? 'zenn-desktop:flex flex-col' : 'zenn-desktop:block'} w-[316px] shrink-0 py-10`}>{aside}</aside>
       )}
     </div>
   );

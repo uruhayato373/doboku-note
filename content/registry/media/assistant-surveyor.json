@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "scope": "assistant-surveyor",
+  "media": [
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "f168c7a3d6ec45db9c0526d47d1f53aae2e00afa8dea6be17a1b377d123f6933",
+      "bytes": 695697,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover.f168c7a3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1F5F8B と濃色 #164566、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『測量士補』『角度の誤差は』『何ミリ？』を大きく配置。上部の黄色帯に小さく『測量士が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "f0190a08942d2576e3d84a904aed3de2fa3e8a1964dff8fca34c96dbf2c22d15",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/work/cover-pop.f168c7a3.png"
+      ]
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "f168c7a3d6ec45db9c0526d47d1f53aae2e00afa8dea6be17a1b377d123f6933",
+      "bytes": 695697,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001.f168c7a3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1F5F8B と濃色 #164566、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『測量士補』『角度の誤差は』『何ミリ？』を大きく配置。上部の黄色帯に小さく『測量士が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "f0190a08942d2576e3d84a904aed3de2fa3e8a1964dff8fca34c96dbf2c22d15",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "74c046d0f08c57509cd1f2a340be3ce38e760ee66a89b09ec32b87c3f9a7ea78",
+      "bytes": 1776638,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-002.74c046d0.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2分30秒は230秒ではない』。 図に入れる文字: 『1分は60秒』 『令和4・5・8年に同じ型』 『数値は仮の例で確かめる』 『180m・2′30″ → 135mm』。 この場面の説明（文字にしない）: 180メートル先で2分30秒の誤差があると、ずれは135ミリです。2分30秒を230秒と読むと外れます。測量士補の過去問では、令和4年、5年、8年に同じ型が出ています。解き方を順に確かめます。 前回の不合格の理由を直す: 文字: 指示にない『2分30秒＝2×60＋30＝150秒』の吹き出しが中央に足されている（指定4件以外の文言・数字）。計算の内容と指定の文字列（180m・2′30″→135mmを含む）は正しい",
+        "promptSha256": "6d80186b3ff2786c6c185c44580122179ae44b73208d7b72a5bf7cc0277fc132",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "a98300ebe2bc59417d30b3cff08206126e29577b09fafc38aa886a967c28ea84",
+      "bytes": 1522296,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-003.a98300eb.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『向きのずれは距離に比例』。 図に入れる文字: 『器械点A→点B』 『角度θだけ向きがずれる』 『ずれ≒距離×θ（ラジアン）』。 図の下、下端の字幕の帯より上に『同じ角度でも、遠いほどずれは大きい』の全文を省かずに入れる。この注記は2行に分け、横幅を図の幅の内側に収めて、左右の端に近づけない。 この場面の説明（文字にしない）: 考え方は一つです。器械点Aから点Bへ伸ばした線と、角度だけ開いたもう1本の線を描いて考えます。器械から目標を見る向きがわずかにずれると、目標の位置は横にずれます。角度が小さいときは、ずれの長さは、距離に、ラジアンで表した角度を掛けた値とみなせます。遠いほど、同じ角度でもずれは大きくなります。",
+        "promptSha256": "03d12d27d46070d721125e381488affdd8d9bc2dbd7982ebf2da57095517c764",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "d01157aa21ebb9dd03a0f142f4bdb5262c074001912a6f8663f5042b91bbb508",
+      "bytes": 1775260,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-004.d01157aa.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『秒にそろえてから割る』。 図の表題『角度の直し方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『秒に直す』 『2×60＋30＝150″』、2行目 『ラジアンに直す』 『150″÷1ラジアンの秒数』。 この場面の説明（文字にしない）: 式にする前に、角度を秒にそろえます。1分は60秒です。2分30秒は、2掛ける60で120秒、そこに30秒を足して150秒です。次に、ラジアンへの直し方です。150秒を、1ラジアンの秒数で割ります。秒の数は、問題文が指定した値を使います。",
+        "promptSha256": "c7dba828fbac5f58711035a76b3d461a4968869d3ce1963f8497040be96b8f6b",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "edcb8d084e05059b19a3a443ebbbfac53e04cff0ec311ddfacc8764101f7d408",
+      "bytes": 1631901,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-005.edcb8d08.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『仮の例（過去問ではありません）』。 図の表題『位置のずれ』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『条件』 『距離180m・誤差2′30″・1ラジアン＝20万秒』、2行目 『秒に直す』 『2×60＋30＝150″』、3行目 『掛ける』 『180000mm×150÷200000』、4行目 『答え』 『135mm』。 この場面の説明（文字にしない）: 仮の例で1問です。水平距離180メートル先の点を観測して、水平方向に2分30秒の誤差がありました。点の位置は何ミリずれるでしょう。1ラジアンは20万秒とします。まず2分30秒を秒に直します。2掛ける60に30を足して、150秒です。230秒ではありません。ずれは、距離に角度を掛けます。150を20万で割ると0.00075。180メートル、つまり18万ミリに掛けて、答えは135ミリです。",
+        "promptSha256": "3b361fec5769cc36b0830161d665eb00c5518bc5ee6b1a1c770338fdeaed7bd4",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "e9511457c5a3ab8b070680553fc72594169e43f268c964d1cac40d39445160dc",
+      "bytes": 1900336,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-006.e9511457.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2通りで135mmを確かめる』。 図の表題『検算』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『1分ぶん』 『180000mm×60÷200000＝54mm』、2行目 『2.5分ぶん』 『54mm×2.5＝135mm』、3行目 『逆算』 『135÷180000×200000＝150″』。 この場面の説明（文字にしない）: 別の道筋で検算します。まず、1分だけずれた場合を出します。18万ミリに、60を掛けて20万で割ると54ミリです。2分30秒は2.5分なので、54掛ける2.5で135ミリ。一致しました。もう一つ、逆向きの確認です。135ミリを18万ミリで割り、20万を掛けると150秒、つまり2分30秒に戻ります。逆算は割り算の確認です。秒の直し違いは、1分ぶんから出す方で確かめます。",
+        "promptSha256": "890c7746fcbf887cefaa49bdf377c6a0bf648f04267dbadcff79d9a878bd9974",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "726de1a21994ebb03f31bd39f7d04b21880d35d6e14767162a886f2c115db40c",
+      "bytes": 1649638,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-007.726de1a2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『外れる原因は読みと単位』。 左の列の見出し『間違い』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『秒への直し方』 左『2′30″＝230″で207mm』 右『2×60＋30＝150″で135mm』、2行目 項目『単位』 左『mで出した0.135を0.135mmと読む』 右『0.135m＝135mm』。 この場面の説明（文字にしない）: 間違いの出どころは二つです。一つ目は秒への直し方。230秒で計算すると207ミリになります。二つ目は単位です。距離はメートル、答えはミリなので、180メートルは先に18万ミリへ直しておきます。なお、1ラジアンの秒数は、問題文に206265秒とあれば、その値を使います。",
+        "promptSha256": "e2bd8398312fbf97028c73899014ca6ca819405d154db8d57c20befe8ad6fbc7",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "2e6ad8a39612878fb4a0992bdfc4045f86e3ad3c49a8fcba50bcc43a2f7ee983",
+      "bytes": 921990,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-008.2e6ad8a3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『もう1問、手で解く』。 図に入れる文字: 『距離90m』 『誤差1′20″』 『1ラジアン＝20万秒』 『？mm』。 この場面の説明（文字にしない）: 同じ順で、もう1問。距離は90メートル、誤差は1分20秒。1ラジアンは20万秒とします。何ミリでしょう。動画を止めて解いてみてください。",
+        "promptSha256": "8b0dbf1927e15d5cbcc30c7159b48cb1e4af922b078d872443889995226740dc",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "924defc26df15cafba95d521ee58d50e1d9d3a57961a9870799d17a844fdf8da",
+      "bytes": 934532,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-009.924defc2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『練習の答え』。 図に入れる文字: 『1′20″＝80″』 『90000×80÷200000』 『36mm』。 この場面の説明（文字にしない）: 答えは36ミリです。1分20秒は80秒。9万ミリ掛ける80割る20万です。",
+        "promptSha256": "442092a6d83f5d7dda6364d34b6ae81903b35ae64c4b396482c1acc3d9be2eb9",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "7e71587a3b0bc6f314e89a1c1de5589c370d060b241b89b470645ec6001dbb06",
+      "bytes": 1662359,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-010.7e71587a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順は3つ』。 図に入れる文字: 『分と秒は秒にそろえる』 『距離×角度（秒）÷1ラジアンの秒数』 『mmにそろえて検算』。 この場面の説明（文字にしない）: まとめです。分と秒は秒にそろえる。ずれは、距離に角度の秒を掛けて、1ラジアンの秒数で割る。単位はミリにそろえて、別の道筋で検算します。",
+        "promptSha256": "4e8a739d22ba688e9decb9f7c36f2591d6bd2283108b0c1eb692c5c874758c9e",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "3eec54def2c6d32544186e76d601552acbf4931ea4c19792285a5464c35353cc",
+      "bytes": 1858990,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-011.3eec54de.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『過去問で1問解いてみる』。 図に入れる文字: 『計算問題の解き方（無料）』 『48問ドリル（note・有料）』 『リンクは概要欄』。 この場面の説明（文字にしない）: 概要欄の無料の記事に、計算問題の解き方と過去問へのリンクがあります。次は、令和8年のナンバー14で同じ型を1問解いてみてください。手計算の反復には、48問の有料ドリルもあります。",
+        "promptSha256": "7cdd177c7b0752688e1c1e48ae8d90ce8cd9db99f2aded3f8c4c91a144e5b533",
+        "generatedAt": "2026-12-26T07:07:52.693Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "df6bcdd711326c4bb087a536052cefd8e25e0ab19ca7daf22440d63640536e0b",
+      "bytes": 6296,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/subtitles.df6bcdd7.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/assistant-surveyor/as-kakudo-gosa-ichizure/storyboard.json"
+      }
+    },
+    {
+      "id": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "225d88d7e208e7465f299df23dcc72a32aeea7eb33a7b524dd3e8209db12378a",
+      "bytes": 21103558,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/video.225d88d7.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/assistant-surveyor/as-kakudo-gosa-ichizure/storyboard.json",
+        "specSha256": "54bf4bb92fede9a44a1e3e4544c7958e7090acb8e33143d8cb9a50c371038161",
+        "renderInputSha256": "c47c13b05ef6ed11f3392519c5fd5c4f2d31cc5fe1f1857e72ed2abede94a0d9",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 208.3
+    }
+  ]
+}

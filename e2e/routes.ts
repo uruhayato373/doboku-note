@@ -11,5 +11,8 @@ export const representativeRoutes = [
   '/exam/civil-construction-1/textbook/network-schedule',
   '/standards/mlit/common/1-3',
   '/tools/keiken-charcount',
+  '/tools/lesson-sheets',
+  '/practice',
+  '/exam/civil-construction-1/textbook/embankment',
   '/search?q=コンクリート',
 ] as const;

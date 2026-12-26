@@ -138,6 +138,16 @@ doboku-note は複数の資格試験を扱うが、試験ごとに「**何を / 
 
 ---
 
+### 解答速報ページを翌年度へ切り替える
+
+年度ごとに別の記事にする。旧年度のページは書き換えず、URL も公開も残す（転送しない）。
+
+1. 日程は `config/exam-calendar.json` の確定分だけを使う。台帳の `events` が前年度のままの間は、`ExamDateStatus` に新年度を指定しない。
+2. 前年度の記事の型で `content/site/<資格>/guide-rNN-answers/article.mdx` を `published: false` で作る。状態は `unreleased`、前年度の正答・掲載日・訂正は持ち込まない。
+3. 公開するときに `published: true`・`publishedAt` を入れ、旧年度のページに新年度へのリンクを 1 本足す。`tests/answer-status.test.mjs` の一覧に足して `npm run refresh-indexes`。
+
+---
+
 ## Part 3: 全試験で共通のデザイン制約
 
 → 真実源は [content-authoring.md](./content-authoring.md)「全試験で共通のデザイン制約」（URL は検索意図別 `/exam/ /practice/ /standards/ /laws/ /topics/`）。分類の語彙（領域・記事型・タグ・テーマ）は [content-taxonomy.md](./content-taxonomy.md)。ここには複製しない。

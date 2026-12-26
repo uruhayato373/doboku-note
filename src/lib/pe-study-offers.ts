@@ -14,9 +14,14 @@ export interface PeArticle {
   readonly id: string;
   readonly year: string | null;
   readonly kind: 'past' | 'yosou' | null;
+  /** 練習帳（kind: workbook）は年度の解答ではない。isAnswer で除いてから渡す */
   readonly section: 'I' | 'II-1' | 'II-2' | 'III' | null;
   readonly theme?: string;
 }
+
+/** 不足・重なりの計算に入れる記事か。練習帳は特典なので「足りない解答」に数えない */
+export const isAnswer = (row: { kind: string | null }) => row.kind !== 'workbook';
+
 export type PeRange = 'all' | 'r08' | 'r07' | 'elective' | 'required';
 /** both: 本試験と予想の両方 / past: 本試験の過去問だけ / r09: 令和9年度の予想だけ */
 export type PeKind = 'both' | 'past' | 'r09';

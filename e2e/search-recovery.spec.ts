@@ -57,3 +57,24 @@ test('記事を開いて戻ると、検索語・ページ・結果が残る', as
   await expect(page).toHaveURL(/page=2/);
   await expect(results(page).first()).toHaveText(title, { useInnerText: true });
 });
+
+test('「1土木」と略しても、1級土木の入口が先頭のページに出る', async ({ page }) => {
+  await page.goto(`/search?q=${encodeURIComponent('1土木')}`);
+  await expect(results(page).first()).toBeVisible();
+  await expect(page.locator('[data-cta-label="search-results"] a[href^="/exam/civil-construction-1"]').first()).toBeVisible();
+});
+
+test('続けて別の語を入れると、最後の語の結果だけが残る', async ({ page }) => {
+  await page.goto('/search');
+  const box = page.locator('main input[type="text"]').first();
+  await box.fill('スランプ');
+  await box.fill('ブリーディング');
+  await box.press('Enter');
+  await expect(page.getByText(/「?ブリーディング」?の検索結果: \d+件/)).toBeVisible();
+  await expect(page).toHaveURL(/q=%E3%83%96/);
+});
+
+test('最後のページを超えた番号でも、空の一覧のまま止まらない', async ({ page }) => {
+  await page.goto(`/search?q=${encodeURIComponent('スランプ')}&page=9999`);
+  await expect(page.locator('[data-cta-label="search-results"] a').first()).toBeVisible();
+});

@@ -39,7 +39,7 @@ const TARGET_EXAMS = [
   'civil-construction-1', 'civil-construction-2',
   'concrete-engineer', 'concrete-chief-engineer', 'pe-first-stage',
   'pe-construction', 'pe-comprehensive-management',
-  'rccm', 'concrete-diagnostician',
+  'rccm', 'concrete-diagnostician', 'assistant-surveyor',
 ] as const;
 
 type TargetExam = (typeof TARGET_EXAMS)[number];
@@ -263,7 +263,9 @@ function cta(manifest: Manifest) {
 
 function supportingSite(manifest: Manifest) {
   if (manifest.primaryCta.kind !== 'note-magazine') return null;
-  const ref = manifest.sourceRefs?.find((r) => r.type === 'site' && !r.allowUnpublished && r.path?.startsWith(`content/site/${manifest.exam}/`));
+  // 測量士補の記事は測量士と同じ置き場（content/site/surveyor）にある
+  const siteDir = manifest.exam === 'assistant-surveyor' ? 'surveyor' : manifest.exam;
+  const ref = manifest.sourceRefs?.find((r) => r.type === 'site' && !r.allowUnpublished && r.path?.startsWith(`content/site/${siteDir}/`));
   if (!ref?.path) return null;
   let target: string;
   try { target = siteArticleUrl(ref.path, loadSiteRoutes(join(ROOT, 'public/_redirects'))); }
@@ -313,6 +315,7 @@ const EXTRA_KEYWORD: Record<TargetExam, string> = {
   'pe-construction': '技術士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
   'pe-comprehensive-management': '技術士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
   rccm: '建設コンサルタント', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'assistant-surveyor': '測量士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
   'concrete-diagnostician': 'コンクリート', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
 };
 function examMeta(exam: TargetExam) {

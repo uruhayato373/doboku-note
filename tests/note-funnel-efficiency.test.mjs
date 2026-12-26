@@ -4,6 +4,7 @@ import {
   buildNoteFunnelEfficiency,
   ctaProductIdFromSalesProductId,
   productIdFromLabel,
+  reconcileProductCta,
   renderNoteFunnelEfficiencyMarkdown,
 } from '../scripts/lib/note-funnel-efficiency.mjs';
 
@@ -60,4 +61,17 @@ test('Markdownは期間効率をCVRと誤認しない注意書きを持つ', () 
   });
   const markdown = renderNoteFunnelEfficiencyMarkdown(report);
   assert.match(markdown, /CVR・因果 attribution とは呼びません/);
+});
+
+test('2 つの数え方の差は、右欄などの置き場所と、記事内の定義の差に分かれる（合わせにいかない）', () => {
+  const referral = (placement, eventName, eventCount) => ({ destination: 'note', productId: 'mAAA', placement, eventName, eventCount });
+  const r = reconcileProductCta({
+    referralRows: [referral('article-top', 'product_impression', 90), referral('article-sidebar', 'product_impression', 20), referral('article-top', 'product_click', 5), referral('category-mobile', 'product_click', 1), referral('article-top', 'product_other', 9)],
+    labelRows: [{ label: 'x-pack:guide-top', eventName: 'note_cta_impression', eventCount: 100 }, { label: 'x-pack:guide-top', eventName: 'note_cta_click', eventCount: 4 }, { label: 'other:guide-top', eventName: 'note_cta_click', eventCount: 8 }],
+    productId: 'x-pack',
+    destinationIds: ['mAAA'],
+  });
+  assert.deepEqual(r.referral.total, { impressions: 110, clicks: 6 });
+  assert.deepEqual(r.cta, { impressions: 100, clicks: 4 });
+  assert.deepEqual(r.diff, { total: { impressions: 10, clicks: 2 }, outside: { impressions: 20, clicks: 1 }, inArticle: { impressions: -10, clicks: 1 } });
 });
