@@ -17,7 +17,7 @@ https://doboku-note.com/practice/service-commencement?utm_source=x&utm_medium=so
 河川法の24条と26条、迷いませんか。
 24条は土地の占用、26条は工作物の新築などの許可。
 河川管理者の土地に工作物を置くなら、両方が要ります。「片方を取れば足りる」は誤りです。
-https://doboku-note.com/laws/river-act?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post
+https://doboku-note.com/exam/civil-construction-1/textbook/river-act?utm_source=x&utm_medium=social&utm_campaign=x-evergreen-2027&utm_content=post
 
 #1級土木施工管理技士 #河川法
 
