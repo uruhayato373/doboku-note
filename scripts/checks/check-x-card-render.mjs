@@ -16,6 +16,7 @@
  *   error  bg が exam-palette の deep と違う（試験別テーマ色のドリフト）
  *   error  keywordName / headerLabel が空（主題の無いカードが出ている）
  *   error  台帳にあるのに PNG が無い（削除もれ）
+ *   台帳に無い PNG は、下書きの pop-image.json に制作記録があれば、画像の sha256・寸法・文言・目視結果で代わりに検査する（生成画像）
  *   warn   droppedLines > 0（本文が maxLines で切れている）
  *
  * 対象は Git が管理しうる PNG（追跡済み＋未追跡・非 ignore）だけ。.gitignore 済みの PNG
@@ -33,7 +34,7 @@ import { readFileSync, existsSync, statSync, writeSync } from 'node:fs';
 import { join, dirname, relative, sep } from 'node:path';
 import { examColor } from '../sns/lib/exam-palette.mjs';
 import { cardSpecHash, validateCharacterCard, validateAdoptedCardLedger } from '../lib/x-character-spec.mjs';
-import { isXCardPng, listScopedXCardPngs } from '../lib/x-card-render-scope.mjs';
+import { checkPopImageRecord, isXCardPng, listScopedXCardPngs } from '../lib/x-card-render-scope.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { sha256File } from '../lib/asset-storage.mjs';
@@ -68,10 +69,18 @@ const errors = [];
 const warnings = [];
 let inspected = 0;
 let reproducible = 0;
+let popInspected = 0;
 
 for (const rel of pngs) {
   const meta = entries[rel];
   if (!meta) {
+    let pop = null;
+    try { pop = checkPopImageRecord(ROOT, rel); } catch (error) { pop = { problems: [`pop-image.json を読めない: ${error.message}`] }; }
+    if (pop) {
+      popInspected += 1;
+      for (const msg of pop.problems) errors.push({ rule: 'pop-record', at: rel, msg });
+      continue;
+    }
     // 台帳に無い＝この画像がどの色・どの文字で描かれたか誰も知らない。--force で再生成すれば載る。
     errors.push({ rule: 'no-ledger', at: rel, msg: '描画台帳に無い（gen-x-card --force で再生成して台帳へ載せる）' });
     continue;
@@ -121,11 +130,11 @@ for (const k of stalePng) {
   errors.push({ rule: 'ledger-orphan', at: k, msg: '台帳にあるが PNG が無い（削除もれ）' });
 }
 
-const summary = `[${NAME}] Git 管理下の X カード PNG ${pngs.length} 枚（.gitignore 済み ${ignoredOnDisk} 枚は対象外） / 台帳 ${Object.keys(entries).length} 件 → 実検査 ${inspected} 枚`
+const summary = `[${NAME}] Git 管理下の X カード PNG ${pngs.length} 枚（.gitignore 済み ${ignoredOnDisk} 枚は対象外） / 台帳 ${Object.keys(entries).length} 件 → 実検査 ${inspected} 枚・POP 制作記録で実検査 ${popInspected} 枚`
   + ` / error ${errors.length} / warn ${warnings.length}`;
 
 if (JSON_OUT) {
-  writeSync(1, `${JSON.stringify({ pngs: pngs.length, ignoredOnDisk, ledger: Object.keys(entries).length, inspected, errors, warnings }, null, 2)}\n`);
+  writeSync(1, `${JSON.stringify({ pngs: pngs.length, ignoredOnDisk, ledger: Object.keys(entries).length, inspected, popInspected, errors, warnings }, null, 2)}\n`);
   process.exit(errors.length ? 1 : 0);
 }
 
@@ -138,7 +147,7 @@ if (pngs.length === 0) {
 for (const w of warnings.slice(0, 15)) console.log(`  [warn] ${w.at}  ${w.msg}`);
 if (warnings.length > 15) console.log(`  … ほか ${warnings.length - 15} 件の warn`);
 if (errors.length === 0) {
-  console.log(`[${NAME}] ✓ 配色は試験別テーマ色と一致・主題は全て非空`);
+  console.log(`[${NAME}] ✓ 違反なし（配色の照合は描画台帳の ${inspected} 枚だけ。生成画像の色は制作時の目視）`);
   process.exit(0);
 }
 for (const e of errors.slice(0, 25)) console.error(`  [${e.rule}] ${e.at}  ${e.msg}`);

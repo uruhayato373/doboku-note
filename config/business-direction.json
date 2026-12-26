@@ -471,6 +471,54 @@
       ]
     },
     {
+      "id": "igReelPlays",
+      "stage": "集客",
+      "label": "Instagram のリール再生数",
+      "unit": "回",
+      "definition": "投稿ごとのリール再生数。Business Suite などの画面の値を手入力する（自動取得は仮定しない）。画面の指標名を source に残し、リーチ・人数と混ぜない。",
+      "channel": "instagram",
+      "supply": "none",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
+      "id": "igBioSessions",
+      "stage": "集客",
+      "label": "Instagram のプロフィール経由セッション",
+      "unit": "回",
+      "definition": "GA4・instagram / social・utm_campaign=bio-link のセッション。プロフィールは全投稿の共有リンクなので、個別の投稿へ割り振らない。手入力（subject は指標 id）。",
+      "channel": "GA4",
+      "supply": "none",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
+      "id": "igStudyPlanViews",
+      "stage": "学習",
+      "label": "Instagram 流入の学習計画閲覧",
+      "unit": "回",
+      "definition": "GA4・instagram 流入セッションのうち学習計画ページを開いたセッション。着手の代理指標。手入力（subject は指標 id）。",
+      "channel": "GA4",
+      "supply": "none",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
+      "id": "igQuizStarts",
+      "stage": "学習",
+      "label": "Instagram 流入の演習開始",
+      "unit": "回",
+      "definition": "GA4・instagram 流入の quiz_start のイベント回数。人数ではない。手入力（subject は指標 id）。",
+      "channel": "GA4",
+      "supply": "none",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
       "id": "igFollowers",
       "stage": "集客",
       "label": "Instagram フォロワー",

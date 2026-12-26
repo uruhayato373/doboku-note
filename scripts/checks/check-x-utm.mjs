@@ -30,6 +30,18 @@ import { utmChannelFamily } from '../lib/utm-contract.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
 
+/** 1 行の原稿にある、UTM 以前の欠け: 本文に残った URL の差し込み口と、同じ utm_ の二重付け。 */
+export function xLinkShapeProblems(line) {
+  const problems = [];
+  const hole = line.match(/(?<!`)[{【［\[<（(]\s*(?:URL|リンク)\s*[}】］\]>）)](?![(`])/i);
+  if (hole) problems.push(`[url-missing] ${hole[0]}（実際の URL が入っていない）`);
+  for (const [url] of line.matchAll(/(?<!`)https?:\/\/[^\s)`">]+/g)) {
+    const keys = [...url.matchAll(/[?&](utm_[a-z]+)=/g)].map((m) => m[1]);
+    if (new Set(keys).size !== keys.length || (url.match(/\?/g) ?? []).length > 1) problems.push(`[utm-duplicate] ${url}（同じ utm_ の二重付けか ? が 2 個）`);
+  }
+  return problems;
+}
+
 // in-process でも呼べるよう run() に包んである（DN-0688・pre-commit-dispatch が import して呼ぶ）。
 // process.argv / process.exit / process.exitCode は runBody が渡す __argv / __exit / __status への読み替え。
 // 本文は字下げしていない（複数行の文字列を壊さないため）。CLI として起動したときの引数・出力・終了コードは従来と同じ。
@@ -75,6 +87,7 @@ for (const f of files) {
   // 除去ではなく空白化する（blankTweetMemos は行数を保つ）。
   const lines = blankTweetMemos(readFileSync(f, 'utf8')).split('\n');
   lines.forEach((line, i) => {
+    for (const p of xLinkShapeProblems(line)) problems.push(`${f}:${i + 1} ${p}`);
     let m;
     RE.lastIndex = 0;
     while ((m = RE.exec(line)) !== null) {
