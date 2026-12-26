@@ -5,14 +5,14 @@ import { readFileSync } from 'node:fs';
 import { toDataUrl } from './lib/load-ts.mjs';
 import { classifyPeArticle, collectPeArticles } from '../scripts/lib/pe-study-articles.mjs';
 
-const { articlesOf, choosePeOffers, peArticleLabel, wantedArticles } = await import(toDataUrl('src/lib/pe-study-offers.ts'));
+const { articlesOf, choosePeOffers, isAnswer, peArticleLabel, wantedArticles } = await import(toDataUrl('src/lib/pe-study-offers.ts'));
 const { products } = JSON.parse(readFileSync('config/products.json', 'utf8'));
 const table = JSON.parse(readFileSync('src/config/pe-construction-articles.json', 'utf8')).articles;
 const rows = new Map(products.map((p) => [p.id, p]));
 const REQUIRED = 'pe-construction-required-magazine';
 const subjects = products.filter((p) => /^pe-construction-.+-pack$/u.test(p.id) && p.catalog.published).map((p) => p.id.slice(16, -5));
 const id = (key, kind) => `pe-construction-${key}-${kind}`;
-const partsOf = (productId) => articlesOf(rows, productId).map((ref) => table[ref]);
+const partsOf = (productId) => articlesOf(rows, productId).map((ref) => table[ref]).filter(isAnswer);
 const offersOf = (key) => [REQUIRED, id(key, 'magazine'), id(key, 'r08-set'), id(key, 'r07-set'), id(key, 'pack')]
   .filter((x) => rows.get(x)?.catalog.published).map((x) => ({ id: x, title: x, href: x, parts: partsOf(x).map((a) => a.id) }));
 const required = partsOf(REQUIRED);
@@ -175,5 +175,9 @@ test('対応表は収録の全記事を持ち、販売先の分からない記�
   const core = (rowsOf) => Object.fromEntries(Object.entries(rowsOf).map(([ref, a]) => [ref, [a.id, a.year, a.kind, a.section]]));
   assert.deepEqual(core(table), core(articles), 'npm run build-pe-study-articles を実行する');
   assert.ok(Object.keys(table).length >= 288);
-  assert.ok(Object.values(table).every((a) => a.year && a.kind && a.section && /^n[0-9a-f]{12}$/u.test(a.id)));
+  assert.ok(Object.values(table).filter(isAnswer).every((a) => a.year && a.kind && a.section));
+  assert.ok(Object.values(table).every((a) => a.section && /^n[0-9a-f]{12}$/u.test(a.id)));
+  // 特典の練習帳を不足に数えると、解答を全部持つ人に買い足しを勧めてしまう
+  assert.ok(Object.values(table).some((a) => a.kind === 'workbook'));
+  assert.ok(required.every((a) => a.kind !== 'workbook'));
 });

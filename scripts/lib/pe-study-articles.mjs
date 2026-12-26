@@ -1,6 +1,6 @@
 /**
  * pe-study-articles.mjs — 技術士 建設部門の収録記事を、年度・本試験か予想か・区分（必須I／II-1／II-2／III）へ分ける純関数。
- * 分類は note の題名だけで行い、読み取れない項目は null にする（推測で埋めない）。使うのは build-pe-study-articles.mjs とテスト。
+ * 分類は note の題名だけで行い、読み取れない項目は null にする（推測で埋めない）。練習帳は年度の解答ではないので kind を workbook に分ける。使うのは build-pe-study-articles.mjs とテスト。
  */
 
 /** 題名 → { year, kind, section, theme? } */
@@ -12,7 +12,7 @@ export function classifyPeArticle(title) {
   const theme = t.match(/予想([①-⑳])\s*([^（(]+)/u);
   return {
     year: y ? 'r' + y[1].padStart(2, '0') : null,
-    kind: y ? (y[2] ? 'yosou' : 'past') : null,
+    kind: /練習帳/u.test(t) ? 'workbook' : y ? (y[2] ? 'yosou' : 'past') : null,
     section,
     ...(theme ? { theme: `${theme[1]}${theme[2].trim()}` } : {}),
   };
