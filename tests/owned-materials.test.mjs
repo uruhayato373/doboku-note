@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { toDataUrl } from './lib/load-ts.mjs';
 
-const { unitsOf, judgeOwned } = await import(toDataUrl('src/lib/owned-materials.ts'));
+const { unitsOf, judgeOwned, sharedSources, basisIds } = await import(toDataUrl('src/lib/owned-materials.ts'));
 const { products } = JSON.parse(readFileSync('config/products.json', 'utf8'));
 const rows = new Map(products.map((p) => [p.id, p]));
 const QUALS = ['pe-comprehensive-management', 'civil-construction-1', 'civil-construction-2'];
@@ -57,4 +57,17 @@ test('同じ記事が原稿のパスと note: の両方の書き方で収録さ�
   const refs = [...members].filter((m) => m.startsWith('note:'));
   assert.ok(members.size > 400, `収録 ${members.size} 件`);
   for (const ref of refs) assert.ok(!members.has(published.find((x) => x.noteId === ref.slice(5))?.path), ref);
+});
+
+test('Kindle は原稿が同じ記事だけを重なりに数え、サイトの過去問から作った本は不明のまま', () => {
+  const notes = new Set(products.filter((p) => p.channel === 'note' && QUALS.includes(p.qualification)).flatMap((p) => p.members ?? []));
+  const sourcesOf = (id) => JSON.parse(readFileSync(`content/kindle/books/${id}/spec.json`, 'utf8')).sources;
+  for (const id of ['i-01', 'j-01', 'j-03']) assert.ok(sharedSources(sourcesOf(id), notes)?.length >= 3, id);
+  for (const id of ['e-02', 'b-reiwa']) assert.equal(sharedSources(sourcesOf(id), notes), null, id);
+});
+
+test('ココナラの同じ中身は台帳の指定だけ。内訳を選ぶ出品は特定しない', () => {
+  assert.deepEqual(basisIds('pack | a + b'), ['pack']);
+  assert.deepEqual(basisIds('a + b'), ['a', 'b']);
+  assert.deepEqual(basisIds('each: a | b'), []);
 });

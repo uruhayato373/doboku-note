@@ -62,3 +62,21 @@ function greedy(offers: readonly Offer[], needed: readonly string[], have: Reado
     missing: left.size,
   };
 }
+
+/**
+ * Kindle の本が持つ収録の単位。本の仕様の原稿パス（spec.json の sources）が note の収録と同じ記事のものだけを数える。
+ * 1 本も一致しない本（サイトの過去問から作った本など）は、重なりが台帳で確かめられないので null。
+ */
+export function sharedSources(sources: readonly string[], noteUnits: ReadonlySet<string>): string[] | null {
+  const found = sources.filter((path) => noteUnits.has(path));
+  return found.length ? [...new Set(found)] : null;
+}
+
+/**
+ * ココナラの PDF が、台帳の notePriceBasis（note で同じ中身を買う方法）で指す note 教材。
+ * 「each:」は出品の中で内訳を選ぶ形なので、どれを持っているか分からず空で返す。
+ */
+export function basisIds(basis: string): string[] {
+  if (basis.startsWith('each:')) return [];
+  return (basis.split('|')[0] ?? '').split('+').map((id) => id.trim()).filter(Boolean);
+}
