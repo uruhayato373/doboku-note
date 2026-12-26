@@ -17,6 +17,7 @@ import { impressionKeyCounts } from '../lib/affiliate-link-keys.mjs';
 
 import { PAGE_ALLOWLIST, SURFACE_ALLOWLIST, articleImageKind } from '../../src/lib/cta-density-policy.mjs';
 import { RAIL_KINDS, RAIL_GROUP_AD_MAX } from '../../src/lib/rail-kinds.mjs';
+import { usesAdPlacement } from '../../src/lib/ad-placement-trials.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 export { PAGE_ALLOWLIST, SURFACE_ALLOWLIST };
 
@@ -141,9 +142,11 @@ export function inspectHtml(html, slug) {
     const railAds = rail.querySelectorAll('[data-adsense]').length;
     if (railAds > RAIL_GROUP_AD_MAX) add('rail-adsense-total', railAds, RAIL_GROUP_AD_MAX, [], ['adsense']);
   }
-  // 本文の AdSense は手動で置かず、自動広告のページ内広告に任せる（2026-11-23）
+  // 本文の AdSense は手動で置かず、自動広告のページ内広告に任せる（2026-11-23）。
+  // 例外は台帳（ad-placement-trials の C2）が有効なページの 1 枠だけ。C2 を無効に戻すと上限は 0 に戻る（2026-12-26）
   const bodyAds = prose ? prose.querySelectorAll('[data-adsense]').length : 0;
-  if (bodyAds) add('body-adsense-manual', bodyAds, 0, [], ['adsense']);
+  const bodyAdMax = usesAdPlacement('exam-group-end', { slug: slug.replace(/^exam\/([^/]+)\/past-exams\//, '$1-') }, { preview: null }) ? 1 : 0;
+  if (bodyAds > bodyAdMax) add('body-adsense-manual', bodyAds, bodyAdMax, [], ['adsense']);
   if (notes.length > 30) add('note-total', notes.length, 30, notes);
   // 解答の中の導線は、解答の開閉の外に出たり 1 問に 2 つ以上並んだりしたら止める
   const answerCtas = dom.querySelectorAll('[data-cta-placement="answer"]');

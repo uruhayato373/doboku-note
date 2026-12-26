@@ -426,7 +426,7 @@ CLAUDE.md §7 と一致:
 
 読書体験を壊さないための収益要素（第三者広告＝転職アフィリ／自社 note CTA）の上限。第三者広告と自社 note CTA を区別する。
 
-**本文の AdSense（2026-11-23・全ページ共通）**: 本文の中には手動の枠を置かず、自動広告のページ内広告に任せる（運営者判断。置く数・位置・間隔は AdSense の管理画面の設定）。以前（2026-11-22）は記事・基準書を 1,500 字ごと・過去問を 3 問ごとに最大 30 枠置いていたが、右の欄と合わせて長い章で 1 ページ 71 枠になり、本番の AdSense は上から約 19 枠しか処理しなかった。手動で残すのは右の欄（組の 2 枠＋追従の 1 枠）・記事末の Multiplex・一覧のインフィード。**機械**＝`check-cta-density` の `body-adsense-manual`（本文の中の手動の枠は 0）・`rail-adsense-total`。
+**本文の AdSense（2026-11-23・全ページ共通）**: 本文の中には手動の枠を置かず、自動広告のページ内広告に任せる（運営者判断。置く数・位置・間隔は AdSense の管理画面の設定）。以前（2026-11-22）は記事・基準書を 1,500 字ごと・過去問を 3 問ごとに最大 30 枠置いていたが、右の欄と合わせて長い章で 1 ページ 71 枠になり、本番の AdSense は上から約 19 枠しか処理しなかった。手動で残すのは右の欄（組の 2 枠＋追従の 1 枠）・記事末の Multiplex・一覧のインフィード。**機械**＝`check-cta-density` の `body-adsense-manual`（本文の中の手動の枠は 0。例外は総監の択一 R5・R6 の区切りの 1 枠＝`src/lib/ad-placement-trials.mjs` の C2 が有効な間だけ・2026-12-26）・`rail-adsense-total`。
 
 **一覧のインフィード広告（2026-11-16）**: 記事の一覧（資格トップのサムネイルの行・カリキュラムの文字の行・検索結果）には AdSense のインフィード広告を 1 項目（`<AdSlot as="li" slot="inFeedThumb|inFeedText">`）として挟む。10 項目ごとに 1 枠・1 つの一覧で最大 2 枠・先頭と末尾に置かない・1 ページ 3 枠まで（検索結果は 5 件目の後に 1 枠。PC は右の欄にも 1 枠・§3.4）。折りたたみ（閉じた `Disclosure`）の中の一覧には置かない。判定は `src/lib/feed-ads.ts`（`withFeedAds`）と `src/lib/feed-ads-budget.ts`（ページの残り枠）だけ。**機械**＝`check-cta-density` の `feed-ad-total`・`feed-ad-adjacent`、描画は `inspectFeedAdsInPage`（site-visual-review の `feed-ad`・`e2e/cta.spec.ts`）。
 
