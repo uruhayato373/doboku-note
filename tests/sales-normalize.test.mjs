@@ -141,6 +141,7 @@ test('手当表は別の商品に当てない: 似た題名（II-1・別科目�
   assert.equal(resolveSingleArticleId(undefined), null);
   // 各規則の見本題名が、その規則の id にだけ当たる（規則の語が他の規則の題名にも入って取り違えない）
   const samples = {
+    'article:tankan-kijutsu-kakikata': '総監記述式で差がつく「5管理統合」の書き方｜令和7年度「少子高齢化」を題材に合格答案の構造を解剖',
     'article:bk-construction-planning-r08-ii2': '技術士 建設部門｜施工計画、施工設備及び積算 R08 選択科目II-2 模範解答（II-2-1・II-2-2）',
     'article:cce-reiwa-civil-contractor-workforce': 'コンクリート主任技士 小論文 模範答案｜ゼネコン土木施工｜担い手不足と品質確保｜令和形式',
     'article:r8-disaster-recovery-compound': '令和8年度 総監記述式 R8予想問題｜災害復旧 × 複合災害対応',
