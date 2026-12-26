@@ -164,6 +164,7 @@ export default async function ContentNotePage({
   const plan = noteSyncPlanFromIndex();
   const syncByPath = new Map<string, SyncItem>(plan.items.map((s) => [s.path, s]));
   const syncOf = (i: NoteArticle) => syncByPath.get(noteRepoRelPath(i.rel)) ?? null;
+  const syncedPaths = new Set(plan.syncedPaths);
   const isReady = (i: NoteArticle) => plan.ok && syncOf(i)?.status === 'ready';
   const isBlocked = (i: NoteArticle) => plan.ok && syncOf(i)?.status === 'blocked';
 
@@ -226,10 +227,11 @@ export default async function ContentNotePage({
     const typeLabel = CONTENT_TYPES.find((type) => type.key === i.contentType)?.label ?? i.contentType;
     const pricingLabel = i.pricing === 'paid' ? '有料' : i.pricing === 'free' ? '無料' : i.pricing === 'membership' ? '会員' : '?';
     const ctaLabels = i.ctas.filter((c) => CTA_LABEL[c]).map((c) => CTA_LABEL[c]);
+    const isSynced = syncedPaths.has(noteRepoRelPath(i.rel));
     const syncLabel = !plan.ok ? '?'
       : sync?.status === 'blocked' ? '止'
         : sync?.status === 'ready' ? sync.parts.map((p) => PART_LABEL[p]).join('・')
-          : i.published ? '済' : null;
+          : i.published ? (isSynced ? '済' : '?') : null;
     return {
       id: i.rel,
       values: {
@@ -278,8 +280,10 @@ export default async function ContentNotePage({
               <StatusBadge key={p} tone="warn">{PART_LABEL[p]}</StatusBadge>
             ))}
           </span>
-        ) : i.published ? (
+        ) : i.published && isSynced ? (
           <StatusBadge tone="good">済</StatusBadge>
+        ) : i.published ? (
+          <StatusBadge tone="neutral" title="同期の索引に無く、反映の判定が無い">?</StatusBadge>
         ) : (
           <span className="text-muted-foreground">—</span>
         ),

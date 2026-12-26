@@ -32,6 +32,8 @@ export interface SyncPlan {
   counts: { synced: number; ready: number; blocked: number; pdfPull: number; parts: Record<SyncPart, number>; blockers: Record<string, number> };
   blockers: Record<string, { label: string; action: string }>;
   items: SyncItem[];
+  /** 索引で反映済みと分かる記事の path（noteSyncPlanFromIndex だけが持つ） */
+  syncedPaths?: string[];
 }
 export interface SyncRun {
   startedAt: string;
@@ -65,15 +67,17 @@ export function noteSyncPlanFromIndex(): SyncPlan {
     if (!index) throw new Error(error ?? '索引を読めない');
     if (!index.counts?.sync || !Array.isArray(index.notes)) throw new Error('索引に同期の欄が無い');
     const items: SyncItem[] = [];
+    const syncedPaths: string[] = [];
     for (const n of index.notes) {
-      if (!n.sync || n.sync.status === 'synced') continue;
+      if (!n.sync) continue;
+      if (n.sync.status === 'synced') { syncedPaths.push(n.path); continue; }
       items.push({
         path: n.path, noteId: '', title: n.title ?? '', exam: '', pricing: '', images: 0,
         parts: n.sync.parts as SyncPart[], reasons: (n.sync.reasons ?? {}) as SyncItem['reasons'], status: n.sync.status, blocker: n.sync.blocker,
         needsPdfPull: false, abort: null,
       });
     }
-    return { ok: true, error: null, counts: index.counts.sync as unknown as SyncPlan['counts'], blockers: index.blockers ?? {}, items };
+    return { ok: true, error: null, counts: index.counts.sync as unknown as SyncPlan['counts'], blockers: index.blockers ?? {}, items, syncedPaths };
   } catch (e) {
     return { ok: false, error: (e as Error).message.slice(0, 200), ...empty };
   }
@@ -89,8 +93,8 @@ export function noteSyncRuns(): SyncRun[] {
   }
 }
 
-/** 人の判断が要る止まり（boundary・trial-guard・meta は blocker、img-lost は中断の理由）。aborted の自動再試行待ちは含めない */
-const APPROVAL_BLOCKERS = new Set(['boundary', 'trial-guard', 'meta']);
+/** 人の判断が要る止まり（approval・boundary・trial-guard・meta は blocker、img-lost は中断の理由）。aborted の自動再試行待ちは含めない */
+const APPROVAL_BLOCKERS = new Set(['approval', 'boundary', 'trial-guard', 'meta']);
 export const needsApproval = (i: Pick<SyncItem, 'status' | 'blocker' | 'abort'>): boolean =>
   i.status === 'blocked' && (APPROVAL_BLOCKERS.has(i.blocker ?? '') || i.abort?.reason === 'img-lost');
 

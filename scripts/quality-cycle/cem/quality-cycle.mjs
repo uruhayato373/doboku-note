@@ -36,6 +36,7 @@ import matter from 'gray-matter';
 import { loadSiteRoutes, siteUrlForSlug } from '../../lib/site-links.mjs';
 import { REPO_ROOT, SITE_CONTENT_ROOT } from '../../lib/repository-paths.mjs';
 import { parseCliArgs } from '../../lib/cli-args.mjs';
+import { CEM_KEYWORD_SET } from '../../../src/config/cem-keyword-set.mjs';
 import {
   readScreen,
   writeScreen,
@@ -56,7 +57,7 @@ import { buildCemQaPrompt, buildRewriterPrompt } from './lib/cem-qa-prompt.mjs';
 
 const BASE_DIR = join(SITE_CONTENT_ROOT, 'pe-comprehensive-management');
 const LINT_SCRIPT = join(REPO_ROOT, 'scripts/checks/lint-mdx-mobile.mjs');
-const HUB_SLUG = 'pe-comprehensive-management-keyword-2027';
+const HUB_SLUG = CEM_KEYWORD_SET.articleSlug;
 const FLAGSHIP_COUNT = 100;
 const DEFAULT_TOP = 200;
 const DEFAULT_BATCH = 3;

@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolNotice, ToolSources } from '@/components/tools/ToolParts';
+import { MANUAL_GAS_WELD_MAX_DIFF_MM, judgeGasWeld } from '@/lib/rebar-splice-check.mjs';
+import { toNonNegative } from '@/lib/tool-input.mjs';
 
 /**
  * 鉄筋継手 判定ツール（クライアント）。
@@ -16,26 +18,12 @@ import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolNotice, ToolSources 
  */
 
 const STAGGER_MULTIPLIER = 25; // 千鳥配置：継手長さ+25d（d=鉄筋径）
-const MANUAL_GAS_WELD_MAX_DIFF_MM = 7; // 手動ガス圧接：径差7mm超は不可（D41-D51の組合せを除く）
-
-// JIS Z 3120 ガス圧接部の判定基準
-const BULGE_DIAMETER_MIN = 1.4; // ×d 以上
-const BULGE_LENGTH_MIN = 1.1; // ×d 以上
-const OFFSET_MAX = 1 / 4; // ×d 以下（圧接面のずれ）
-const ECCENTRICITY_MAX = 1 / 5; // ×d 以下（中心軸の偏心量）
-const BEND_MAX_DEG = 2; // 度以下（折れ曲がり）
-const ONE_SIDE_BULGE_MAX = 1 / 5; // ×d 以下（片ふくらみ）
-
-function toNum(s: string): number | null {
-  const n = Number.parseFloat(s);
-  return Number.isFinite(n) && n >= 0 ? n : null;
-}
-
-type CheckRow = {
-  label: string;
-  criterion: string;
-  pass: boolean | null;
-};
+const VERDICTS = {
+  pass: { text: '全項目 合格', tone: 'border-(--color-positive) text-(--color-positive)' },
+  fail: { text: '1項目以上が基準を満たしていません', tone: 'border-(--color-danger) text-(--color-danger)' },
+  rejected: { text: '不適合（径の差により手動ガス圧接は認められません）', tone: 'border-(--color-danger) text-(--color-danger)' },
+  incomplete: { text: '未判定（鉄筋径と実測値をすべて入力してください）', tone: 'border-(--rule) text-(--ink-muted)' },
+} as const;
 
 export default function RebarSpliceCheckClient({ related }: { related?: React.ReactNode }) {
   // ① ずらし量
@@ -52,61 +40,16 @@ export default function RebarSpliceCheckClient({ related }: { related?: React.Re
   const [bendAngle, setBendAngle] = useState("1");
   const [oneSideBulge, setOneSideBulge] = useState("3");
 
-  const d = toNum(diameter);
-  const sl = toNum(spliceLength);
+  const d = toNonNegative(diameter);
+  const sl = toNonNegative(spliceLength);
   const staggerDistance = d !== null && sl !== null ? sl + STAGGER_MULTIPLIER * d : null;
 
-  const gd = toNum(gasDiameter);
-  const od = toNum(otherDiameter);
-  const diffOk = gd !== null && od !== null ? Math.abs(gd - od) <= MANUAL_GAS_WELD_MAX_DIFF_MM : null;
-  const isD41D51 =
-    (gd === 41 && od === 51) || (gd === 51 && od === 41);
-
-  const bd = toNum(bulgeDiameter);
-  const bl = toNum(bulgeLength);
-  const off = toNum(offset);
-  const ecc = toNum(eccentricity);
-  const bend = toNum(bendAngle);
-  const osb = toNum(oneSideBulge);
-
-  const rows: CheckRow[] =
-    gd === null
-      ? []
-      : [
-          {
-            label: "ふくらみの直径",
-            criterion: `${(gd * BULGE_DIAMETER_MIN).toFixed(1)} mm 以上`,
-            pass: bd !== null ? bd >= gd * BULGE_DIAMETER_MIN : null,
-          },
-          {
-            label: "ふくらみの長さ",
-            criterion: `${(gd * BULGE_LENGTH_MIN).toFixed(1)} mm 以上`,
-            pass: bl !== null ? bl >= gd * BULGE_LENGTH_MIN : null,
-          },
-          {
-            label: "圧接面のずれ",
-            criterion: `${(gd * OFFSET_MAX).toFixed(1)} mm 以下`,
-            pass: off !== null ? off <= gd * OFFSET_MAX : null,
-          },
-          {
-            label: "中心軸の偏心量",
-            criterion: `${(gd * ECCENTRICITY_MAX).toFixed(1)} mm 以下`,
-            pass: ecc !== null ? ecc <= gd * ECCENTRICITY_MAX : null,
-          },
-          {
-            label: "圧接部の折れ曲がり",
-            criterion: `${BEND_MAX_DEG}度 以下`,
-            pass: bend !== null ? bend <= BEND_MAX_DEG : null,
-          },
-          {
-            label: "片ふくらみ",
-            criterion: `${(gd * ONE_SIDE_BULGE_MAX).toFixed(1)} mm 以下`,
-            pass: osb !== null ? osb <= gd * ONE_SIDE_BULGE_MAX : null,
-          },
-        ];
-
-  const allEntered = rows.every((r) => r.pass !== null);
-  const allPass = allEntered && rows.every((r) => r.pass === true);
+  const { rows, diffRejected, verdict } = judgeGasWeld({
+    diameter: gasDiameter,
+    otherDiameter,
+    measured: { bulgeDiameter, bulgeLength, offset, eccentricity, bendAngle, oneSideBulge },
+  });
+  const { text: verdictText, tone: verdictTone } = VERDICTS[verdict];
 
   return (
     <ToolLayout>
@@ -188,7 +131,11 @@ export default function RebarSpliceCheckClient({ related }: { related?: React.Re
           </div>
         </div>
 
-        {diffOk === false && !isD41D51 && (
+        <p className="mt-3 text-sm leading-6 text-(--ink-body)">
+          径が違うときは細い方の径で基準を出します。SD490 を含む継手は対象外です（直径 1.5倍以上・長さ 1.2倍以上と基準が厳しくなります）。
+        </p>
+
+        {diffRejected && (
           <ToolNotice tone="danger" className="mt-3">
             径の差が{MANUAL_GAS_WELD_MAX_DIFF_MM}mmを超えています。D41とD51の組合せを除き、手動ガス圧接そのものが認められません。
           </ToolNotice>
@@ -314,18 +261,12 @@ export default function RebarSpliceCheckClient({ related }: { related?: React.Re
           </table>
         </div>
 
-        {allEntered && (
-          <div
-            className={`mt-4 rounded-card-content border-l-4 p-4 text-center font-bold ${
-              allPass
-                ? "border-(--color-positive) text-(--color-positive)"
-                : "border-(--color-danger) text-(--color-danger)"
-            }`}
-            style={{ background: "var(--bg)" }}
-          >
-            {allPass ? "全項目 合格" : "1項目以上が基準を満たしていません"}
-          </div>
-        )}
+        <div
+          className={`mt-4 rounded-card-content border-l-4 p-4 text-center font-bold ${verdictTone}`}
+          style={{ background: "var(--bg)" }}
+        >
+          {verdictText}
+        </div>
       </ToolPanel>
 
       {/* 根拠 */}

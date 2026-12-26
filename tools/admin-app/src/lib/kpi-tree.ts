@@ -1,4 +1,4 @@
-import { addDays, buildReport, records, reviewPeriod } from '../../../../scripts/lib/business-direction.mjs';
+import { addDays, applicableTarget, buildReport, records, reviewPeriod } from '../../../../scripts/lib/business-direction.mjs';
 import { salesByQualification } from '../../../../scripts/lib/sales-by-qualification.mjs';
 import { latestIndexAsOf } from '../../../../scripts/lib/index-coverage.mjs';
 import { buildSearchOpportunities } from '../../../../scripts/lib/search-opportunities.mjs';
@@ -93,11 +93,8 @@ export function loadKpiView(month?: string): KpiView {
     }),
   }));
 
-  // 目標は適用日にかかわらず最新の全体目標を示す（達成の判定には使わない）。
-  const target = (records(root) as { kind: string; qualification: string; metric: string; value: number; direction: string; effectiveDate: string; reviewDate: string; createdAt?: string }[])
-    .filter((r) => r.kind === 'target' && r.qualification === 'all' && r.metric === 'netReceipts')
-    .sort((a, b) => String(a.createdAt ?? '').localeCompare(String(b.createdAt ?? '')))
-    .at(-1);
+  // 達成率を出すのは、表示する月の初日に適用中の全体目標があるときだけ（事業レポートの目標欄と同じ判定・DN-1554）
+  const target = applicableTarget(records(root), 'all', 'netReceipts', period.startDate) as Goal | undefined;
 
   const cell = (metric: string, scope: string) => groups.flatMap((g) => g.rows).find((r) => r.id === metric)?.cells[scope]?.value ?? null;
   let search: KpiView['search'] = { period: null, topLabel: null, clusters: [] };

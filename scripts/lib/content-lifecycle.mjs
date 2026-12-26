@@ -106,10 +106,12 @@ export function siteDocToStage({ published, redirected = false }) {
 
 /**
  * note 記事・マガジン（note-magazines.ts の published / repo にあるだけの原稿）
- * @param {{ published: boolean, hasLiveUrl?: boolean|null }} item
+ * 販売を終えた商品（retiredAt）は、published の値にかかわらず retired。
+ * @param {{ published: boolean, hasLiveUrl?: boolean|null, retiredAt?: string|null }} item
  * @returns {string}
  */
-export function noteToStage({ published, hasLiveUrl = null }) {
+export function noteToStage({ published, hasLiveUrl = null, retiredAt = null }) {
+  if (retiredAt) return 'retired';
   if (published) return 'published';
   // 未公開でも noteUrl が入っているものは公開手前（下書き作成済み）と読む
   return hasLiveUrl ? 'review' : 'draft';

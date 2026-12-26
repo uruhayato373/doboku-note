@@ -101,7 +101,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ m
                 </span>
               </>
             ) : (
-              <span className="text-xs">この月の受取額はまだ 1 つも取得していない</span>
+              <span className="text-xs">{r.total == null ? 'この月の受取額はまだ 1 つも取得していない' : 'この月に適用する目標は無い'}</span>
             )}
             <Stack gap="sm">
               {r.channels.map((c) => (

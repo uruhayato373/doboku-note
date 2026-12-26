@@ -3,15 +3,333 @@
   "exams": {
     "civil-1": {
       "questions": 1743,
+      "scored": 1743,
       "years": 18,
+      "firstYear": "h18",
       "firstYearLabel": "平成18年度",
-      "lastYearLabel": "令和8年度"
+      "lastYear": "r08",
+      "lastYearLabel": "令和8年度",
+      "yearList": [
+        {
+          "year": "h18",
+          "yearLabel": "平成18年度",
+          "count": 96
+        },
+        {
+          "year": "h21",
+          "yearLabel": "平成21年度",
+          "count": 96
+        },
+        {
+          "year": "h22",
+          "yearLabel": "平成22年度",
+          "count": 96
+        },
+        {
+          "year": "h24",
+          "yearLabel": "平成24年度",
+          "count": 96
+        },
+        {
+          "year": "h25",
+          "yearLabel": "平成25年度",
+          "count": 96
+        },
+        {
+          "year": "h26",
+          "yearLabel": "平成26年度",
+          "count": 96
+        },
+        {
+          "year": "h27",
+          "yearLabel": "平成27年度",
+          "count": 96
+        },
+        {
+          "year": "h28",
+          "yearLabel": "平成28年度",
+          "count": 96
+        },
+        {
+          "year": "h29",
+          "yearLabel": "平成29年度",
+          "count": 96
+        },
+        {
+          "year": "h30",
+          "yearLabel": "平成30年度",
+          "count": 96
+        },
+        {
+          "year": "r01",
+          "yearLabel": "令和元年度",
+          "count": 96
+        },
+        {
+          "year": "r02",
+          "yearLabel": "令和2年度",
+          "count": 96
+        },
+        {
+          "year": "r03",
+          "yearLabel": "令和3年度",
+          "count": 96
+        },
+        {
+          "year": "r04",
+          "yearLabel": "令和4年度",
+          "count": 96
+        },
+        {
+          "year": "r05",
+          "yearLabel": "令和5年度",
+          "count": 96
+        },
+        {
+          "year": "r06",
+          "yearLabel": "令和6年度",
+          "count": 101
+        },
+        {
+          "year": "r07",
+          "yearLabel": "令和7年度",
+          "count": 101
+        },
+        {
+          "year": "r08",
+          "yearLabel": "令和8年度",
+          "count": 101
+        }
+      ],
+      "gated": null
     },
     "pe-first-stage": {
       "questions": 1945,
+      "scored": 1941,
       "years": 17,
+      "firstYear": "h23",
       "firstYearLabel": "平成23年度",
-      "lastYearLabel": "令和8年度"
+      "lastYear": "r08",
+      "lastYearLabel": "令和8年度",
+      "yearList": [
+        {
+          "year": "r08",
+          "yearLabel": "令和8年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r07",
+          "yearLabel": "令和7年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r06",
+          "yearLabel": "令和6年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r05",
+          "yearLabel": "令和5年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r04",
+          "yearLabel": "令和4年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r03",
+          "yearLabel": "令和3年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r02",
+          "yearLabel": "令和2年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r01-retry",
+          "yearLabel": "令和元年度（再試験）",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "r01",
+          "yearLabel": "令和元年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h30",
+          "yearLabel": "平成30年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h29",
+          "yearLabel": "平成29年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h28",
+          "yearLabel": "平成28年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h27",
+          "yearLabel": "平成27年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h26",
+          "yearLabel": "平成26年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h25",
+          "yearLabel": "平成25年度",
+          "count": 115,
+          "bySubject": {
+            "basic": 30,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h24",
+          "yearLabel": "平成24年度",
+          "count": 110,
+          "bySubject": {
+            "basic": 25,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        },
+        {
+          "year": "h23",
+          "yearLabel": "平成23年度",
+          "count": 110,
+          "bySubject": {
+            "basic": 25,
+            "aptitude": 15,
+            "construction": 35,
+            "water-supply": 35
+          }
+        }
+      ],
+      "subjects": [
+        {
+          "subject": "basic",
+          "subjectLabel": "基礎科目",
+          "count": 500
+        },
+        {
+          "subject": "aptitude",
+          "subjectLabel": "適性科目",
+          "count": 255
+        },
+        {
+          "subject": "construction",
+          "subjectLabel": "専門科目（建設部門）",
+          "count": 595
+        },
+        {
+          "subject": "water-supply",
+          "subjectLabel": "専門科目（上下水道部門）",
+          "count": 595
+        }
+      ],
+      "gated": {
+        "questions": 175,
+        "firstYearLabel": "令和元年度",
+        "lastYearLabel": "令和5年度",
+        "subjectLabels": [
+          "専門科目（建設部門）"
+        ]
+      }
     }
   }
 }

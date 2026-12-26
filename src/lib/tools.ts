@@ -1,16 +1,16 @@
-import { quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
+import { quizExplanationScope, quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
 
 export const TOOLS = [
   {
     href: "/tools/kakomon-quiz/pe-first-stage",
     title: "技術士第一次試験 過去問 無料演習",
-    desc: `基礎・適性・専門（建設部門・上下水道部門）の${quizYearRange('pe-first-stage')}と令和元年度再試験 全${quizQuestionCount('pe-first-stage')}問。年度別・科目別・ランダム・間違い復習、図・数式・全選択肢解説つき。`,
+    desc: `基礎・適性・専門（建設部門・上下水道部門）の${quizYearRange('pe-first-stage')}と令和元年度再試験 全${quizQuestionCount('pe-first-stage')}問。年度別・科目別・ランダム・間違い復習、図・数式・${quizExplanationScope('pe-first-stage')}。`,
     tag: "演習",
   },
   {
     href: "/tools/kakomon-quiz",
     title: "1級土木 過去問 無料演習",
-    desc: `1級土木 第一次検定の過去問 全${quizQuestionCount('civil-1')}問を4択で演習。年度別・ランダム・間違い復習、即採点＋全選択肢解説つき。`,
+    desc: `1級土木 第一次検定の過去問 全${quizQuestionCount('civil-1')}問を4択で演習。年度別・ランダム・間違い復習、即採点＋${quizExplanationScope('civil-1')}。`,
     tag: "演習",
   },
   {
