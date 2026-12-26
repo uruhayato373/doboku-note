@@ -96,7 +96,7 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
             <span className="flex-1">口頭試験・申込の教材の違いを見る</span><Arrow />
           </Link>
         )}
-        {(exam.id === 'pavement' || exam.id === 'surveyor' || exam.id === 'pe-construction') && (
+        {['pavement', 'surveyor', 'pe-construction', 'pe-comprehensive-management', 'civil-construction-1', 'civil-construction-2'].includes(exam.id) && (
           <Link href={exam.siteHref + '#study-path'} data-cta="nav" data-cta-label={'choose-' + exam.id} data-cta-placement="links-hub"
             className={`${ROW_CLASS} text-sm font-bold text-(--accent)`}>
             <span className="flex-1">購入済みの教材を除いて選ぶ</span><Arrow />
