@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-construction",
+      "headline": [
+        "公務員の技術士",
+        "合格体験記",
+        "80本を数えた"
+      ],
+      "accentLine": 2,
+      "subtitle": "",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-goukaku-taikenki-80/work/cover-pop.c218e891.png",
+        "sha256": "c218e891b049f60e7d3e491e184e869c35c2048439de8a6608e2b295b8744a77",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "61fad16926ca5ef2557d073450cf639c80fdb6537d02c04536e04ec3983c2392"
+      }
+    }
+  }
+}
