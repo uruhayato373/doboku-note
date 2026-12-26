@@ -37,7 +37,7 @@ function PolicyItems({ policies }: { policies: readonly Row[] }) {
         <li key={p.id}>
           <p className="text-px-15">
             <Pill variant="outline" className="mr-2 text-(--ink-muted)">{KIND_LABEL[p.kind]}</Pill>
-            <a href={p.url} target="_blank" rel="noopener noreferrer" className="font-medium text-(--accent) hover:underline">{p.title}</a>
+            <a href={p.url} target="_blank" rel="noopener noreferrer" className="font-medium text-(--accent) underline">{p.title}</a>
           </p>
           <p className="mt-1 text-px-12 text-(--ink-muted)">
             {p.owner}・{p.decidedAt}{p.period ? `・${p.period}` : ''}
@@ -47,8 +47,8 @@ function PolicyItems({ policies }: { policies: readonly Row[] }) {
             <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-px-12">
               <span className="text-(--ink-muted)">根拠</span>
               {p.laws.map((law) => law.internal
-                ? <Link key={law.href} href={law.href} className="text-(--accent) hover:underline">{law.title}</Link>
-                : <a key={law.href} href={law.href} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">{law.title}</a>)}
+                ? <Link key={law.href} href={law.href} className="text-(--accent) underline">{law.title}</Link>
+                : <a key={law.href} href={law.href} target="_blank" rel="noopener noreferrer" className="text-(--accent) underline">{law.title}</a>)}
               {(p.basisLawTitles ?? []).filter((t) => !p.laws.some((l) => l.title === t)).map((t) => <span key={t} className="text-(--ink-body)">{t}</span>)}
             </p>
           )}
