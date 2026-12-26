@@ -2,9 +2,10 @@
 import { toReviewEntry, deviceToday, parseReview, type ReviewEntry } from "./review";
 import { parseCount, parseTally, parseWrongIds, quizStorageKeys, readStored, type QuizStorage, type Tally } from "./storage";
 
-export const BACKUP_FORMAT = "doboku-note.quiz-records";
-export const BACKUP_VERSION = 1;
+const BACKUP_FORMAT = "doboku-note.quiz-records";
+const BACKUP_VERSION = 1;
 export const BACKUP_MAX_BYTES = 512 * 1024;
+/** @public tests/quiz-study-tools.test.mjs が上限の境目を試す */
 export const BACKUP_MAX_ITEMS = 5000;
 
 export type QuizRecords = { wrong: string[]; tally: Tally; completions: number; review: ReviewEntry[] };

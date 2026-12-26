@@ -5,6 +5,7 @@ import { inQuizScope, pickStable } from "./select";
 import type { QuizQuestion } from "./types";
 
 export const SHEET_MAX = 50;
+/** @public tests/quiz-study-tools.test.mjs が直接試す */
 export const SHEET_DEFAULT = 10;
 export const SHEET_MAX_SET = 99;
 
