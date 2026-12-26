@@ -1,7 +1,8 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useState, type ReactNode } from 'react';
-import { computeStudyPlan, defaultExamDate } from '@/lib/study-plan.mjs';
+import { computeStudyPlan, defaultExamDate, STUDY_ENTRIES } from '@/lib/study-plan.mjs';
 import { todayJst } from '../../../../scripts/lib/jst-date.mjs';
 import Button from '@/components/ui/Button/Button';
 import { TOOL_INPUT, ToolField, ToolLayout, ToolNotice, ToolPanel, ToolResultValue, ToolSources } from '@/components/tools/ToolParts';
@@ -40,6 +41,8 @@ export default function StudyPlanClient({ exams, related }: { exams: readonly Ex
   const selected = exams.find((e) => e.id === examId)!;
   const unknown = today !== '' && examId !== 'other' && defaultExamDate(selected.date, today) === '';
   const plan = today && examDate ? computeStudyPlan({ examDate, today, daysPerWeek, hoursPerDay, reviewPercent }) : null;
+
+  const entries = (STUDY_ENTRIES as Record<string, readonly { href: string; label: string }[]>)[examId];
 
   const number = (id: string, label: string, value: string, set: (v: string) => void) => (
     <ToolField id={id} label={label}>
@@ -94,6 +97,16 @@ export default function StudyPlanClient({ exams, related }: { exams: readonly Ex
             </div>
           )}
         </div>
+        {entries && (
+          <div className="mt-5 print:hidden">
+            <h2 className="font-bold text-(--ink)">{selected.label}の演習を始める</h2>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-6">
+              {entries.map((e) => (
+                <li key={e.href}><Link href={e.href} prefetch={false} className="text-(--accent) underline">{e.label}</Link></li>
+              ))}
+            </ul>
+          </div>
+        )}
       </ToolPanel>
 
       <div className="print:hidden">

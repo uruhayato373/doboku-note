@@ -9,8 +9,8 @@ import { navPlacement } from "@/lib/nav-tracking.mjs";
 import { NOTE_BODY_ADOPTED, noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
 import { isSameSubjectProduct, subjectLeadLabel } from "@/lib/subject-lead-experiment.mjs";
 import {
+  createImpressionTracker,
   PRODUCT_CLICK_EVENT,
-  PRODUCT_IMPRESSION_DWELL_MS,
   PRODUCT_IMPRESSION_EVENT,
   PRODUCT_IMPRESSION_RATIO,
   productReferralOf,
@@ -341,7 +341,7 @@ export default function AnalyticsProvider() {
   // 商品への送客（DN-0947）。販売先（note / ココナラ / Amazon / A8 / もしも）へ出ていくリンクを、data-cta の有無に
   // かかわらず href から拾い、販売先・販売先での商品 ID・置き場所（cta_placement）で送る。上の note_cta_click などは
   // 時系列を切らないため並行して送る（同じクリックが 2 イベントに出るので足し合わせない）。
-  // 表示はリンクの 50% 以上が 1 秒続けて見えたとき、同じリンクはページ滞在中 1 回だけ。product_click はキーイベント
+  // 表示はリンクの 50% 以上が 1 秒続けて見えたとき（背面のタブでは数えない）、同じリンクはページ滞在中 1 回だけ。product_click はキーイベント
   // （config/ga4-admin-desired-state.json）。注文は GA4 では取らず、販売台帳（npm run product-sales）が同じ ID で突き合わせる。
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
@@ -366,33 +366,32 @@ export default function AnalyticsProvider() {
     }
 
     const observed = new WeakSet<Element>();
-    const timers = new Map<Element, number>();
+    const tracker = createImpressionTracker<HTMLAnchorElement>({
+      onImpression: (anchor) => {
+        observer.unobserve(anchor);
+        const referral = productReferralOf(anchor.href);
+        if (!referral) return;
+        gtag.event({
+          action: PRODUCT_IMPRESSION_EVENT,
+          category: "product-referral",
+          label: `${referral.destination}:${referral.productId}`,
+          params: productReferralParams(referral, placementOf(anchor)),
+        });
+      },
+      isHidden: () => document.visibilityState === "hidden",
+      setTimer: (fn, ms) => window.setTimeout(fn, ms),
+      clearTimer: (id: number) => window.clearTimeout(id),
+    });
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          const anchor = entry.target as HTMLAnchorElement;
-          if (!entry.isIntersecting || entry.intersectionRatio < PRODUCT_IMPRESSION_RATIO) {
-            window.clearTimeout(timers.get(anchor));
-            timers.delete(anchor);
-            continue;
-          }
-          if (timers.has(anchor)) continue;
-          timers.set(anchor, window.setTimeout(() => {
-            timers.delete(anchor);
-            observer.unobserve(anchor);
-            const referral = productReferralOf(anchor.href);
-            if (!referral) return;
-            gtag.event({
-              action: PRODUCT_IMPRESSION_EVENT,
-              category: "product-referral",
-              label: `${referral.destination}:${referral.productId}`,
-              params: productReferralParams(referral, placementOf(anchor)),
-            });
-          }, PRODUCT_IMPRESSION_DWELL_MS));
+          tracker.update(entry.target as HTMLAnchorElement, entry.isIntersecting ? entry.intersectionRatio : 0);
         }
       },
       { threshold: PRODUCT_IMPRESSION_RATIO },
     );
+    const onVisibility = () => tracker.visibilityChange();
+    document.addEventListener("visibilitychange", onVisibility);
     const observeProductLinks = () => {
       document.querySelectorAll<HTMLAnchorElement>(PRODUCT_LINK_SELECTOR).forEach((anchor) => {
         if (observed.has(anchor) || !productReferralOf(anchor.href)) return;
@@ -407,9 +406,10 @@ export default function AnalyticsProvider() {
     return () => {
       document.removeEventListener("click", onClick, { capture: true });
       document.removeEventListener("auxclick", onClick, { capture: true });
+      document.removeEventListener("visibilitychange", onVisibility);
       mutationObserver.disconnect();
       observer.disconnect();
-      timers.forEach((id) => window.clearTimeout(id));
+      tracker.dispose();
     };
   }, [pathname]);
 

@@ -33,3 +33,17 @@ test('添削の見本は、直す前・指摘・直した後がそろい、直�
   for (const r of REVIEW_SAMPLE) assert.ok(r.part && r.before && r.comment && r.after && r.before !== r.after);
   assert.ok(EXAMPLE_APPLICATION.includes('調査の追加、比較条件の設定、推奨案の選定を行った'));
 });
+
+test('N8: 生徒用の紙に出る文（ねらい・前提・問い・確認）に、解答が混ざらない', () => {
+  let answers = 0;
+  for (const lesson of LESSONS) {
+    const student = [lesson.title, lesson.goal, lesson.premise, ...lesson.check, ...lesson.questions.map((x) => x.q)].join('\n');
+    for (const { a, why } of lesson.questions) {
+      assert.ok(!student.includes(why), `${lesson.id}: 解説が生徒用に出る`);
+      // 短い数値の解答は前提の数値と重なるので、8 字以上の解答だけを照合する
+      if (a.length >= 8) assert.ok(!student.includes(a), `${lesson.id}: 解答「${a}」が生徒用に出る`);
+      answers += 1;
+    }
+  }
+  assert.ok(answers >= 9, String(answers));
+});

@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { computeStudyPlan, defaultExamDate, parseDate } from '../src/lib/study-plan.mjs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
+import { computeStudyPlan, defaultExamDate, parseDate, STUDY_ENTRIES } from '../src/lib/study-plan.mjs';
 
 const base = { today: '2026-12-26', examDate: '2027-07-04', daysPerWeek: '5', hoursPerDay: '1.5', reviewPercent: '30' };
 
@@ -36,4 +39,21 @@ test('既定の試験日は今日以降の確定日だけ', () => {
   assert.equal(defaultExamDate('2026-07-20', '2026-12-26'), '');
   assert.equal(defaultExamDate(undefined, '2026-12-26'), '');
   assert.equal(parseDate('2027-13-01'), null);
+});
+
+test('試験ごとの入口は公開中のページだけを指し、コンクリート技士がある', () => {
+  assert.ok(STUDY_ENTRIES['concrete-engineer'].length >= 2);
+  let checked = 0;
+  for (const { href } of Object.values(STUDY_ENTRIES).flat()) {
+    checked += 1;
+    const [, area, category, group, rest] = href.split('/');
+    if (area === 'tools') {
+      assert.ok(existsSync(join(REPO_ROOT, `src/app${href}/page.tsx`)), href);
+      continue;
+    }
+    const file = [rest, `${group}-${rest}`].map((dir) => join(REPO_ROOT, `content/site/${category}/${dir}/article.mdx`)).find((path) => existsSync(path));
+    assert.ok(file, href);
+    assert.match(readFileSync(file, 'utf8'), /^published: true$/m, href);
+  }
+  assert.ok(checked >= 12);
 });

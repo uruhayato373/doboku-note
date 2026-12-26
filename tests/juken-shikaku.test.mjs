@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { SECOND_ROUTES, judgeSecond, requirementsOf, judgeConcrete, documentsFor, applicationWindow } from '../src/lib/juken-shikaku.mjs';
+import { SECOND_ROUTES, judgeSecond, requirementsOf, judgeConcrete, documentsFor, applicationWindow, TYPE_KEYS, CONTACTS, RCCM_APPLICATION } from '../src/lib/juken-shikaku.mjs';
 
 const c1 = SECOND_ROUTES['civil-1'].find((r) => r.key === 'c1-1st');
 
@@ -46,4 +46,14 @@ test('申込期間: 年度が未確定（締切を過ぎた・掲載なし）な
   assert.equal(applicationWindow(events, 'applicationOpen', 'applicationDeadline', '2026-12-26'), null);
   assert.deepEqual(applicationWindow(events, 'applicationOpen', 'applicationDeadline', '2026-08-25'), { open: '2026-07-01', deadline: '2026-08-25' });
   assert.equal(applicationWindow({}, 'applicationOpen', 'applicationDeadline', '2026-01-01'), null);
+});
+
+test('RCCM は判定せず、経路・書類・窓口・根拠を持ち、令和9年度の日付は未公表と書く', () => {
+  assert.ok(TYPE_KEYS.includes('rccm'));
+  assert.ok(documentsFor({ type: 'rccm' }).some((d) => d.includes('原本')));
+  assert.ok(RCCM_APPLICATION.steps.some((step) => step.includes('簡易書留')));
+  assert.match(RCCM_APPLICATION.nextYear, /令和9年度.*未公表/);
+  assert.doesNotMatch(RCCM_APPLICATION.nextYear, /\d+月\d+日/);
+  assert.match(CONTACTS.rccm.source.href, /^https:\/\/www\.rccm-cpd\.com\//);
+  assert.equal(judgeConcrete('rccm', 'work', 10).status, 'unsupported');
 });

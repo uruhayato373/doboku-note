@@ -20,6 +20,7 @@ const EXAMS = [
   { id: 'pe-first-stage', label: qualificationShortLabel('pe-first-stage'), date: events['pe-first-stage'].events.exam.date },
   { id: 'pe-construction', label: `${qualificationShortLabel('pe-construction')} 筆記`, date: events['pe-construction'].events.written.date },
   { id: 'pe-comprehensive', label: `${qualificationShortLabel('pe-comprehensive-management')} 筆記（必須）`, date: events['pe-comprehensive-management'].events.written.date },
+  { id: 'concrete-engineer', label: qualificationShortLabel('concrete-engineer'), date: events['concrete-engineer'].events.exam.date },
   { id: 'other', label: 'その他の試験', date: '' },
 ];
 
@@ -34,7 +35,7 @@ const CALENDAR_EXAMS: CalendarExam[] = registry.qualifications
 export const metadata = toolMetadata({
   path: '/tools/study-plan',
   title: tool.title,
-  description: '試験日・週の学習日数・1日の時間・復習に残す割合から、使える学習時間と今週の演習の目安を計算する無料ツール。計算の根拠を表示し、印刷できます。技術士・1級土木・技術士一次に対応。',
+  description: '試験日・週の学習日数・1日の時間・復習に残す割合から、使える学習時間と今週の演習の目安を計算する無料ツール。計算の根拠を表示し、印刷できます。1級土木・技術士・コンクリート技士に対応。',
 });
 
 export default function StudyPlanPage() {
@@ -53,6 +54,7 @@ export default function StudyPlanPage() {
               { href: '/exam/civil-construction-1/guide/study-plan', title: '1級土木の勉強法', description: '第一次・第二次の学習計画' },
               { href: '/exam/pe-first-stage/guide/study-plan', title: '技術士第一次試験の勉強法', description: '過去問中心の逆算計画' },
               { href: '/exam/pe-construction/guide/gakushuu-jikan-schedule', title: '建設部門の勉強時間とスケジュール', description: '申込から筆記までの月単位の計画' },
+              { href: '/exam/concrete-engineer/guide/study-plan', title: 'コンクリート技士の勉強法', description: '12週間の計画と分野別の学習順' },
             ]}
           />
         }

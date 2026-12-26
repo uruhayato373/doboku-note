@@ -9,8 +9,8 @@ import { READING_CONTAINER } from '@/components/layout/container';
 import { toolByHref } from "@/lib/tools";
 
 const tool = toolByHref("/tools/juken-shikaku");
-const TITLE = `${tool.title}｜土木施工管理技士・コンクリート技士・主任技士・測量士`;
-const DESCRIPTION = "土木施工管理技士（1級・2級）、コンクリート技士・主任技士、測量士・測量士補の受験資格を条件から確認。提出書類の一覧の印刷、申込期間と公式の問い合わせ先もまとめて表示します。";
+const TITLE = `${tool.title}｜土木施工管理技士・コンクリート技士・主任技士・測量士・RCCM`;
+const DESCRIPTION = "土木施工管理技士（1級・2級）、コンクリート技士・主任技士、測量士・測量士補の受験資格を条件から確認。提出書類の一覧の印刷、RCCMは申込の経路と書類の確認票。申込期間と公式の窓口もまとめます。";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -33,7 +33,7 @@ export default function JukenShikakuPage() {
       title={tool.title}
       lead={
         <>
-          <strong className="text-(--ink)">土木施工管理技士・コンクリート技士と主任技士・測量士と測量士補</strong>の受験条件を確認し、提出書類と問い合わせ先を1枚にまとめて印刷できます。当てはまらない経歴は判定せず、公式の窓口を案内します。
+          <strong className="text-(--ink)">土木施工管理技士・コンクリート技士と主任技士・測量士と測量士補</strong>の受験条件を確認し、提出書類と問い合わせ先を1枚にまとめて印刷できます。当てはまらない経歴は判定せず、公式の窓口を案内します。RCCMは判定せず、申込の経路・書類・締切・窓口の確認票を出します。
         </>
       }
       affiliate={false}

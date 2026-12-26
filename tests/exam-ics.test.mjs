@@ -1,7 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { buildIcs, foldLine, nextDay, upcomingEvents } from '../src/lib/exam-ics.mjs';
+import { hubCategory, nextSteps } from '../src/lib/exam-next-steps.mjs';
 
 const calendar = JSON.parse(readFileSync(new URL('../config/exam-calendar.json', import.meta.url), 'utf8'));
 const base = { examId: 'x', examLabel: '試験', source: 'https://example.com/', verifiedAt: '2026-12-22' };
@@ -45,4 +48,34 @@ test('正本の全試験で、UID が重複しない予定ファイルが作れ�
     count += uids.length;
   }
   assert.ok(count > 50, `検査した予定 ${count} 件`);
+});
+
+test('中止・延期の日は同じ UID の取消になり、通常の日には取消が付かない', () => {
+  const exam = (status) => ({ events: { a: { label: '検定', date: '2027-07-04', kind: 'exam', status } } });
+  const ics = (status) => buildIcs({ ...base, events: upcomingEvents(exam(status), '2026-12-26') });
+  for (const [status, label] of [['cancelled', '中止'], ['postponed', '延期']]) {
+    assert.match(ics(status), /STATUS:CANCELLED\r\n/);
+    assert.ok(ics(status).includes(`SUMMARY:【${label}】試験 検定`));
+    assert.ok(ics(status).includes('UID:x-a@doboku-note.com'));
+  }
+  assert.doesNotMatch(ics(undefined), /STATUS:CANCELLED/);
+});
+
+test('予定には戻るページの URL が入り、行き先は実在する（全試験・申込／受験／発表）', () => {
+  const page = 'https://doboku-note.com/tools/juken-shikaku?type=rccm';
+  assert.ok(buildIcs({ ...base, events: [{ id: 'a', label: '締切', date: '2027-06-10', page }] }).includes(`URL:${page}\r\n`));
+  let checked = 0;
+  for (const examId of Object.keys(calendar.exams)) {
+    const registry = JSON.parse(readFileSync(join(REPO_ROOT, 'config/qualification-registry.json'), 'utf8'));
+    if (!registry.qualifications.some((q) => q.id === examId && q.portfolio === 'active')) continue;
+    const steps = nextSteps(examId, `/exam/${hubCategory(examId)}`);
+    assert.deepEqual(Object.keys(steps), Object.keys(calendar.eventKinds));
+    for (const { href } of Object.values(steps)) {
+      const [, area, category, group, slug] = href.split('?')[0].split('/');
+      const file = area === 'tools' ? `src/app${href.split('?')[0]}/page.tsx` : group ? `content/site/${category}/${group}-${slug}/article.mdx` : `content/site/${category}`;
+      assert.ok(existsSync(join(REPO_ROOT, file)), `${examId} ${href}`);
+      checked += 1;
+    }
+  }
+  assert.ok(checked >= 60, `検査した行き先 ${checked} 件`);
 });

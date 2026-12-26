@@ -32,6 +32,9 @@ import rehypeAnswerReveal, { type AnswerRevealOptions } from '@/lib/rehype-answe
 import rehypeYearLinks from '@/lib/rehype-year-links';
 import { isAnswerGated } from '@/lib/answer-gate';
 import AnswerUpsell from '@/components/ui/AnswerUpsell/AnswerUpsell';
+import SectionShare from '@/components/ui/SectionShare/SectionShare';
+import { shareSections } from '@/lib/share-link.mjs';
+import { SITE_ORIGIN } from '@/config/site-identity.mjs';
 import PracticeSample from '@/components/ui/PracticeSample/PracticeSample';
 import rehypeMidCta from '@/lib/rehype-mid-cta';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
@@ -72,6 +75,9 @@ import { normalizeFaqs } from '@/lib/doc-faqs';
 import { docLatestAt, docModifiedAt } from '@/lib/doc-dates';
 
 
+
+/** 資格どうしを表で比べる記事 */
+const QUALIFICATION_COMPARISONS = new Set(['civil-construction-1-guide-1-vs-2', 'civil-construction-1-guide-vs-pe', 'concrete-engineer-guide-difference-chief', 'rccm-guide-difference-pe']);
 
 type ArticleInlineSlot = { line: number; slot: string; afterLabel: string };
 
@@ -340,6 +346,9 @@ export async function renderDocPage(slugStr: string) {
         }
       : baseComponents;
 
+  // 見出しへのリンクと出典のコピー。過去問は全問、実務の記事と資格の比較は表のある見出し
+  const shareTargets = isQuestionSeries || category === 'civil-practice' || QUALIFICATION_COMPARISONS.has(slugStr)
+    ? shareSections(body, headings, isQuestionSeries) : [];
   const sidebarInput = articleSidebarInput(doc.meta, articlePlan, categoryArticles);
   const sidebarCards = buildArticleSidebarCards(sidebarInput);
   // 手引きの記事は左の列が回遊を持つので、右の欄の組は AdSense の枠が付く 3 組目までにする
@@ -426,6 +435,9 @@ export async function renderDocPage(slugStr: string) {
                 />
               </div>
               <span data-note-reading-end aria-hidden="true" className="block h-px -mb-px" />
+              {shareTargets.length > 0 && <SectionShare title={doc.meta.title} url={`${SITE_ORIGIN}${getPublicDocPath(slugStr)}`}
+                updatedOn={(toISOStringSafe(docLatestAt(doc.meta)) ?? '').slice(0, 10)} sections={shareTargets} subject={isQuestionSeries ? '問題' : '表'}
+                sources={references.filter((r) => r.url).slice(0, 3).map((r) => ({ label: r.title, href: r.url }))} />}
               {handbook && <HandbookEnd position={handbook} />}
               {practice && <PracticeContents position={practice} />}
               {endNoteSlot && <MagazineHeroCta id={endNoteSlot.magazineId}

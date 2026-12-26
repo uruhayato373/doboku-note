@@ -28,6 +28,7 @@ import {
 import { readRecords, type QuizRecords } from "@/lib/quiz/backup";
 import { afterAnswer, markEntry, type ReviewEntry } from "@/lib/quiz/review";
 import { parseSession, QUICK_COUNT, quickSet, restoreSession, retrySet, type QuickSession } from "@/lib/quiz/select";
+import { topicFromSearch, type QuizTopic } from "@/lib/quiz/topics";
 import AnswerMark from "@/components/quiz/AnswerMark";
 import QuickStart from "@/components/quiz/QuickStart";
 import RecordTransfer from "@/components/quiz/RecordTransfer";
@@ -112,7 +113,8 @@ type Mode =
   | { kind: "subject"; subject: string }
   | { kind: "random" }
   | { kind: "review"; field?: string; ids?: readonly string[] }
-  | { kind: "quick"; ids: readonly string[]; answers: Record<string, number> };
+  | { kind: "quick"; ids: readonly string[]; answers: Record<string, number> }
+  | { kind: "topic"; ids: readonly string[]; answers: Record<string, number>; topic: QuizTopic };
 
 const browserStorage = () => window.localStorage;
 
@@ -271,6 +273,29 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
     await start({ kind: "quick", ...restored }, true);
   }, [ensureData, saveSession, session, start]);
 
+  // 記事の節から来たとき（?topic=）は、その論点の問題をすぐ出す。途中で再読み込みしたら続きから
+  const topicStarted = useRef(false);
+  useEffect(() => {
+    if (topicStarted.current) return;
+    const topic = topicFromSearch(window.location.search, config.exam);
+    if (!topic) return;
+    topicStarted.current = true;
+    void (async () => {
+      const d = await ensureData();
+      if (!d) return;
+      const known = new Set(d.questions.filter((q) => q.correct != null).map((q) => q.id));
+      const ids = topic.ids.filter((id) => known.has(id));
+      if (ids.length === 0) {
+        setNotice("この論点の問題はいま出せません。分野を選んで始めてください。");
+        return;
+      }
+      const saved = parseSession(readStored(browserStorage, quickKey));
+      const answers = saved && saved.ids.join() === ids.join() ? saved.answers : {};
+      saveSession({ ids, answers });
+      await start({ kind: "topic", ids, answers, topic });
+    })();
+  }, [config.exam, ensureData, quickKey, saveSession, start]);
+
   const answerQuick = useCallback((id: string, choice: number) => {
     setSession((prev) => {
       if (!prev || !prev.ids.includes(id)) return prev;
@@ -340,7 +365,7 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
     if (mode.kind === "random") {
       return shuffle(data.questions.filter(inScope)).slice(0, RANDOM_COUNT);
     }
-    if (mode.kind === "quick" || mode.ids) {
+    if (mode.kind === "quick" || mode.kind === "topic" || mode.ids) {
       const byId = new Map(data.questions.map((q) => [q.id, q]));
       return (mode.ids ?? []).flatMap((id) => byId.get(id) ?? []);
     }
@@ -360,12 +385,13 @@ export default function KakomonQuizClient({ config = DEFAULT_CONFIG }: { config?
         config={config}
         onRecord={recordAnswer}
         onComplete={() => {
-          if (mode.kind === "quick") saveSession(null);
+          if (mode.kind === "quick" || mode.kind === "topic") saveSession(null);
           return recordCompletion();
         }}
         onExit={() => setMode(null)}
-        initialAnswers={mode.kind === "quick" ? mode.answers : undefined}
-        onAnswer={mode.kind === "quick" ? answerQuick : undefined}
+        initialAnswers={mode.kind === "quick" || mode.kind === "topic" ? mode.answers : undefined}
+        onAnswer={mode.kind === "quick" || mode.kind === "topic" ? answerQuick : undefined}
+        back={mode.kind === "topic" ? mode.topic.back : undefined}
         review={review}
         today={today}
         onMark={mark}
@@ -432,6 +458,7 @@ function modeTitle(mode: Mode, data: QuizDataset | null, config: KakomonQuizConf
   }
   if (mode.kind === "random") return `ランダム20問${specialtyLabel ? `（${specialtyLabel}）` : ""}`;
   if (mode.kind === "quick") return `${QUICK_COUNT}問だけ`;
+  if (mode.kind === "topic") return mode.topic.label;
   if (mode.ids) return "復習リスト";
   return mode.field ? `間違い復習（${fieldLabel(config.exam, mode.field)}）` : "間違い復習";
 }
@@ -658,12 +685,15 @@ function QuizRunner({
   specialty,
   initialAnswers,
   onAnswer,
+  back,
   review,
   today,
   onMark,
 }: {
   initialAnswers?: Record<string, number> | undefined;
   onAnswer?: ((id: string, choice: number) => void) | undefined;
+  /** 記事の節から始めたときの戻り先 */
+  back?: QuizTopic["back"] | undefined;
   review: readonly ReviewEntry[];
   today: string;
   onMark: (id: string, patch: Partial<Pick<ReviewEntry, "confidence" | "due">>) => void;
@@ -763,6 +793,7 @@ function QuizRunner({
           </div>
           <div className="mt-2 text-(--ink-body)">正答率 {pct}%</div>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
+            {back && <ButtonLink href={back.href} variant="soft">{back.label}</ButtonLink>}
             <Button variant="soft" onClick={onExit}>別のモードを選ぶ</Button>
           </div>
         </div>
@@ -798,6 +829,7 @@ function QuizRunner({
           style={{ width: `${((idx + (answered ? 1 : 0)) / questions.length) * 100}%` }}
         />
       </div>
+      {back && <p className="mb-3 text-px-12"><Link href={back.href} className="focus-ring inline-flex min-h-11 items-center font-bold text-(--accent) underline">{back.label}</Link></p>}
 
       <ToolPanel>
         <div className="overflow-x-auto mb-4">
