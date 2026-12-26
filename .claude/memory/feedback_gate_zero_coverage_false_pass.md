@@ -52,3 +52,8 @@ IG カルーセルのはみ出しを閾値の手当てで2回取りこぼし、�
 3. `scripts/note/note-lint.mjs` に denylist を足して pre-commit で BLOCK（QA の減点ルールは代わりにならない）。未マージの note-lint 変更があればそのブランチに集約（同じ行が衝突する）
 
 関連: [[feedback_platform_only_artifacts_destroyed_by_bulk_ops]] [[feedback_verify_your_excuses]] [[reference_ci_quality_gate_fixes]] [[feedback_exam_pdf_cross_reference]]
+
+## 「判定した」の件数を「検証済」に数えない（2026-12-26）
+100項目の記録で検証済90としたうち、要件の文ごとに実物へ当てると16項目が未達、74項目にも不足80条件があった。型は、同じ理由の文を何十行も使い回した「維持」、記録の件数と実行し直した値の不一致、古い out/ を数えて直した後の切れを「要修正」と報告、連続クリックの途中の位置を着地のずれと誤読。
+- 判定は対象ごとの実測値を理由に入れる。同じ理由が並んだら未判定と扱う。
+- 書き出し（out/）を数える検査は、書き出しの日時を先に見る。画面の位置は動きが止まってから測る。
