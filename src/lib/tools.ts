@@ -20,6 +20,12 @@ export const TOOLS = [
     tag: "演習",
   },
   {
+    href: "/tools/answer-rewrite",
+    title: "答案の書き直し比較（小論文・経験記述）",
+    desc: "初稿と改稿を並べて文字数と変更箇所を表示し、課題・理由・対策・結果を自分で点検。本文は保存も送信もしません。",
+    tag: "演習",
+  },
+  {
     href: "/tools/juken-shikaku",
     title: "受験資格チェッカー",
     desc: "1級・2級土木施工管理技士の受験資格を、年齢・実務経験から判定。令和6年度〜の新受検資格に対応。",
@@ -121,6 +127,8 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
   'concrete-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
   'concrete-chief-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'concrete-chief-engineer-guide-essay': ['answer-rewrite'],
+  'civil-construction-1-secondary-experience-writing-guide': ['keiken-charcount', 'answer-rewrite'],
 };
 
 /** 資格の一覧ページに出すツール（記事ごとの対応は ARTICLE_TOOLS）。 */
