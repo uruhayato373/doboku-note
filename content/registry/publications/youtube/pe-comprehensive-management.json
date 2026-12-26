@@ -1730,7 +1730,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "tradeoff-kotei-kakunin",
-      "status": "approved",
+      "status": "rendered",
       "copy": "content/sns/video-packs/pe-comprehensive-management/sanso-kozo/youtube.json#shorts/tradeoff-kotei-kakunin",
       "relatedTo": "pe-comprehensive-management/sanso-kozo/youtube.longform",
       "media": {
@@ -1752,6 +1752,9 @@
         "by": "policy",
         "at": "2026-12-26T05:13:30.699Z",
         "contentSha256": "b68bd0ac3cb529758d0900e9ec716978f8dad912d5367bf18749a302cefc62c7"
+      },
+      "times": {
+        "rendered": "2026-12-26T05:14:13.428Z"
       }
     },
     {
