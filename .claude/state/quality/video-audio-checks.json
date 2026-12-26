@@ -1378,6 +1378,68 @@
         "expected": 1164,
         "heard": 1109
       }
+    },
+    "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform": {
+      "videoSha256": "2df13048a50440313c3c669ff769718688fbedcf86f10b07f862c772762e4d24",
+      "at": "2026-12-26T04:02:59.410Z",
+      "similarity": 0.957,
+      "sceneSimilarityMin": 0.875,
+      "sceneSimilarityMinScene": 0,
+      "sceneCount": 10,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 612,
+        "heard": 582
+      }
+    },
+    "civil-construction-1/c1-sanmon-fukushu/youtube.longform": {
+      "videoSha256": "cae9f451bf57e4b892be44945da97a052ae23a0d2bbef37efb47a9f1af5f8f7a",
+      "at": "2026-12-26T03:59:49.697Z",
+      "similarity": 0.965,
+      "sceneSimilarityMin": 0.778,
+      "sceneSimilarityMinScene": 0,
+      "sceneCount": 12,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "3問",
+          "expected": "サンモン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 552,
+        "heard": 517
+      }
+    },
+    "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform": {
+      "videoSha256": "22ee31327935a77520c537ffcac83e33504dd92babe46559a6352e3e078c2665",
+      "at": "2026-12-26T03:58:53.205Z",
+      "similarity": 0.943,
+      "sceneSimilarityMin": 0.61,
+      "sceneSimilarityMinScene": 9,
+      "sceneCount": 10,
+      "tokenMisreads": [
+        {
+          "scene": 5,
+          "token": "50問",
+          "expected": "ゴジュウモン"
+        },
+        {
+          "scene": 6,
+          "token": "URL",
+          "expected": "ユウアアルエル"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 449,
+        "heard": 402
+      }
     }
   }
 }

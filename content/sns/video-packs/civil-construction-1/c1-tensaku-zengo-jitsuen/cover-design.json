@@ -15,10 +15,18 @@
       ],
       "accentLine": 1,
       "subtitle": "実際の画面で実演",
-      "design": "pop-v2",
+      "design": "pop-poster-v3",
       "pop": {
         "variant": "compare",
         "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/cover-pop.682fd1f8.png",
+        "sha256": "682fd1f8e487f3ec049ec014dcfc292fd94c859bbcf09e3eb4806dcd16696c95",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "32a64f680261fd3caf23543772faa25102e2994fbae3bcc4a5f69e09f1376c8e"
       }
     }
   }

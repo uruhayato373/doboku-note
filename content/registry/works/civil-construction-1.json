@@ -17,7 +17,14 @@
     {
       "id": "c1-enshu-insatsu-tsukaikata",
       "kind": "video-pack",
-      "definition": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata"
+      "definition": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-26",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "57377e38ca413d909f3b8aa7ff5ee5eebb0eb76202d2475e702abfe548946f80"
+      }
     },
     {
       "id": "c1-ichiji-derujun-tokuten",
@@ -209,7 +216,14 @@
     {
       "id": "c1-sanmon-fukushu",
       "kind": "video-pack",
-      "definition": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu"
+      "definition": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-26",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "342130b82434f6c31ce053fe7bf41dfb63a3f0aa2d0f9be8575a0ce6e63bd765"
+      }
     },
     {
       "id": "c1-tensaku-nagare",
@@ -226,7 +240,14 @@
     {
       "id": "c1-tensaku-zengo-jitsuen",
       "kind": "video-pack",
-      "definition": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen"
+      "definition": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-26",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "26b0d789d784a9dd77c3395bfe4ac34e60523b3b7497a7df6b67efaf1e48a545"
+      }
     },
     {
       "id": "civil-09-a",
