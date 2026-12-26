@@ -1,6 +1,6 @@
 // 自信度と次に解く日（端末内だけ）。日付は端末の暦の YYYY-MM-DD で持つ。
 
-export type Confidence = "sure" | "unsure";
+type Confidence = "sure" | "unsure";
 export type ReviewEntry = {
   id: string;
   /** null は不明 */
@@ -22,6 +22,7 @@ export const deviceToday = (now: Date = new Date()): string => now.toLocaleDateS
 
 const toUtc = (day: string) => Date.parse(`${day}T00:00:00Z`);
 
+/** @public tests/quiz-study-tools.test.mjs が直接試す */
 export function isDay(value: unknown): value is string {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const time = toUtc(value);
@@ -31,8 +32,9 @@ export function isDay(value: unknown): value is string {
 export const addDays = (day: string, days: number): string =>
   new Date(toUtc(day) + days * 86_400_000).toISOString().slice(0, 10);
 
-export type DueState = { kind: "none" | "today" | "upcoming" | "overdue"; days: number };
+type DueState = { kind: "none" | "today" | "upcoming" | "overdue"; days: number };
 
+/** @public tests/quiz-study-tools.test.mjs が直接試す */
 export function dueState(due: string | null, today: string): DueState {
   if (!due) return { kind: "none", days: 0 };
   const days = Math.round((toUtc(due) - toUtc(today)) / 86_400_000);
