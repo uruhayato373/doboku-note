@@ -131,6 +131,10 @@ export default function RebarSpliceCheckClient({ related }: { related?: React.Re
           </div>
         </div>
 
+        <p className="mt-3 text-(length:--fs-sm) leading-[1.7] text-(--ink-2)">
+          径が違うときは細い方の径で基準を出します。SD490 を含む継手は対象外です（直径 1.5倍以上・長さ 1.2倍以上と基準が厳しくなります）。
+        </p>
+
         {diffRejected && (
           <ToolNotice tone="danger" className="mt-3">
             径の差が{MANUAL_GAS_WELD_MAX_DIFF_MM}mmを超えています。D41とD51の組合せを除き、手動ガス圧接そのものが認められません。

@@ -7,7 +7,8 @@ import { toNonNegative } from './tool-input.mjs';
 
 export const MANUAL_GAS_WELD_MAX_DIFF_MM = 7; // 手動ガス圧接：径差7mm超は不可（D41-D51の組合せを除く）
 
-// JIS Z 3120 ガス圧接部の判定基準。ratio は鉄筋径 d に掛ける値
+// JIS Z 3120 ガス圧接部の判定基準。ratio は鉄筋径 d に掛ける値。
+// 径が異なるときの d は細い方の鉄筋径（国交省 土木工事施工管理基準「5 ガス圧接」）
 export const GAS_WELD_CRITERIA = [
   { key: 'bulgeDiameter', label: 'ふくらみの直径', ratio: 1.4, bound: 'min' },
   { key: 'bulgeLength', label: 'ふくらみの長さ', ratio: 1.1, bound: 'min' },
@@ -41,9 +42,10 @@ export function judgeGasWeld({ diameter, otherDiameter, measured }) {
   const diffRejected =
     d !== null && other !== null && !isD41D51 && Math.abs(d - other) > MANUAL_GAS_WELD_MAX_DIFF_MM;
 
+  const base = d === null || other === null ? d : Math.min(d, other);
   const rows = GAS_WELD_CRITERIA.map(({ key, label, ratio, degrees, bound }) => {
     const word = bound === 'min' ? '以上' : '以下';
-    const limit = degrees ?? (d === null ? null : exact(d * ratio));
+    const limit = degrees ?? (base === null ? null : exact(base * ratio));
     const value = toNonNegative(measured[key]);
     let criterion = '—';
     if (degrees !== undefined) criterion = `${degrees}度 ${word}`;

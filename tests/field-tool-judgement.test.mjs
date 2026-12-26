@@ -68,3 +68,10 @@ test('圧送: 明示の 0 は受け付ける', () => {
   assert.equal(result.total, 60);
   assert.equal(result.withinLimit, true);
 });
+
+test('ガス圧接: 径が違うときは、どちらの欄に入れても細い方の径で基準を出す', () => {
+  const thinFirst = judgeGasWeld({ diameter: '22', otherDiameter: '25', measured }).rows;
+  const thickFirst = judgeGasWeld({ diameter: '25', otherDiameter: '22', measured }).rows;
+  assert.deepEqual(thickFirst, thinFirst);
+  assert.equal(thickFirst.find((r) => r.key === 'bulgeDiameter').criterion, '30.8 mm 以上');
+});
