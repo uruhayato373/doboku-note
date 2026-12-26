@@ -16,6 +16,7 @@ import {
   productReferralOf,
   productReferralParams,
 } from "@/lib/product-referral.mjs";
+import { createToolCompletion, trackedTool } from "@/lib/tool-completion.mjs";
 
 // 販売先へ出ていくリンク（productReferralOf が読めるホストだけ）。querySelectorAll の候補を絞るための粗い条件。
 const PRODUCT_LINK_SELECTOR = ["note.com/", "coconala.com/", "amazon.co.jp/", "px.a8.net/", "af.moshimo.com/"]
@@ -188,6 +189,26 @@ export default function AnalyticsProvider() {
     // toggle はバブリングしないため capture で拾う。
     document.addEventListener("toggle", onToggle, { capture: true });
     return () => document.removeEventListener("toggle", onToggle, { capture: true });
+  }, [pathname]);
+
+  // 無料ツール: 使い始めと、結果まで進んだことを 1 閲覧につき 1 回ずつ数える。入力値と結果は送らない（tool-completion.mjs）
+  useEffect(() => {
+    const tool = trackedTool(pathname);
+    if (!tool) return;
+    const completion = createToolCompletion({
+      read: () => [...document.querySelectorAll("main [data-tool-result]")].map((el) => el.textContent),
+      send: (action) => gtag.event({ action, category: "tool", label: tool }),
+      setTimer: (fn, ms) => window.setTimeout(fn, ms),
+      clearTimer: (id: number) => window.clearTimeout(id),
+    });
+    const onInput = (e: Event) => {
+      if ((e.target as Element).closest?.(e.type === "click" ? "main button" : "main")) completion.touch();
+    };
+    for (const type of ["input", "change", "click"]) document.addEventListener(type, onInput);
+    return () => {
+      for (const type of ["input", "change", "click"]) document.removeEventListener(type, onInput);
+      completion.dispose();
+    };
   }, [pathname]);
 
   // CTA の50%以上が見えた時点を計測。アフィリの意匠実験（EXP-043）は案でカードの高さが違うため、

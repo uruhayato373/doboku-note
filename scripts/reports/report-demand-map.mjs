@@ -13,18 +13,25 @@
  *   npm run report-demand-map              # 読み物（Markdown）
  *   npm run report-demand-map -- --json    # 機械可読
  *   npm run report-demand-map -- --check   # 完走だけ（quality-audit ci）
+ *   npm run report-demand-map -- --actuals [--out <dir>]  # 前年同週・直前4週の販売を <dir>（既定 .tmp/ad-revenue）へ書く。金額は Git に入れない
+ * 季節別の表（重点資格×試験区分）と 30・60・90 日の着手項目は config/revenue-calendar.json の seasonRows・horizonItems（J2）
  * 終了コード: 0＝読めた / 1＝台帳が型を満たさない・打ち手の悩みの参照切れ（検査不成立ではなく正本の誤り）
  * ---------------------------------------------------------------------------
  */
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { parseCliArgs } from '../lib/cli-args.mjs';
-import { readDatasetIf } from '../lib/dataset-io.mjs';
+import { readDataset, readDatasetIf } from '../lib/dataset-io.mjs';
 import { ConfigDemandMap } from '../lib/dataset-schemas.mjs';
 import { dueJudgements, loadDemandView, painSearchMetrics, researchDue } from '../lib/demand-map.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { latestReport } from '../lib/metric-reports.mjs';
+import { classifySale, loadLineupConfig } from '../lib/product-lineup.mjs';
+import { qualificationKey } from '../lib/sales-by-qualification.mjs';
+import { compareSales, horizonBuckets, seasonRows } from '../lib/season-plan.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 
-const args = parseCliArgs({ json: { type: 'boolean' }, check: { type: 'boolean' } });
+const args = parseCliArgs({ json: { type: 'boolean' }, check: { type: 'boolean' }, actuals: { type: 'boolean' }, out: { type: 'string' } });
 const today = todayJst();
 const monthEnd = (() => {
   const [y, m] = today.split('-').map(Number);
@@ -49,7 +56,34 @@ const gsc = latestReport(ROOT, 'gsc.query');
 const search = gsc ? painSearchMetrics(view.pains, gsc.data.rows ?? []) : null;
 const research = researchDue(map, today);
 
+const calendarConfig = readDataset(ROOT, 'config.revenue-calendar');
+const season = seasonRows({ config: calendarConfig, calendar: readDataset(ROOT, 'config.exam-calendar'), products: readDataset(ROOT, 'config.products').products, today });
+const horizons = horizonBuckets(calendarConfig.horizonItems, today);
+
+if (args.actuals) {
+  const lineup = loadLineupConfig(ROOT);
+  const salesLog = readDataset(ROOT, 'note.sales');
+  const keepRate = readDataset(ROOT, 'config.channel-strategy').fees.note.keepRate;
+  const qualifications = readDataset(ROOT, 'config.business-direction').qualifications.map((q) => q.id);
+  const c = compareSales({ sales: salesLog.sales, classify: (id) => qualificationKey(classifySale(lineup, id)), today, qualifications, keepRate });
+  const cell = (v) => (v ? `${v.count} 件・¥${v.yen.toLocaleString('ja-JP')}${v.refunds ? `・返金 ${v.refunds}` : ''}${v.rebuys ? `・同じ人の同じ商品 ${v.rebuys}` : ''}` : '観測なし');
+  const span = (p) => `${p.startDate}〜${p.endDate}`;
+  const unsettled = Object.entries(salesLog.months ?? {}).filter(([month, m]) => m.finalized !== true && month >= c.periods.current.startDate.slice(0, 7)).map(([month]) => month);
+  const text = [`# note の販売の比較（${today}・手数料控除前。受取は控除後の割合 ${keepRate} を掛けた見込）`, '',
+    `今期 ${span(c.periods.current)}・前年同週 ${span(c.periods.previousYear)}・直前 ${span(c.periods.previous)}。未確定の月: ${unsettled.join('・') || 'なし'}`, '',
+    '| 資格 | 今期（受取の見込） | 前年同週と直前4週 |', '|---|---|---|',
+    ...c.rows.map((r) => `| ${r.qualification} | ${cell(r.current)}（${r.expectedNetYen === null ? '—' : `¥${r.expectedNetYen.toLocaleString('ja-JP')}`}） | 前年 ${cell(r.previousYear)}／直前 ${cell(r.previous)}・減った既刊 ${r.declined ? r.declined.length : '—'} 本 |`), '',
+    '含まないもの: KDP（月次だけ）・ココナラ・広告・転職の報酬（足し合わせない）。固定費は資格へ分けず record-operating-costs の記録、運営の負担は添削などの作業区分で読む。', ''].join('\n');
+  const dir = args.out ? resolve(args.out) : join(ROOT, '.tmp/ad-revenue');
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, 'season-actuals.md'), text);
+  console.log(`[report-demand-map] ${join(dir, 'season-actuals.md')} を書き出し（資格 ${c.rows.length}・販売記録 ${salesLog.sales.length} 件）`);
+  process.exit(0);
+}
+
 const result = {
+  season,
+  horizons,
   check: 'report-demand-map',
   today,
   until: monthEnd,
@@ -70,6 +104,13 @@ if (args.check) {
   const L = [];
   L.push(`# 悩みと商品候補の月次（${today}・判定日 ${monthEnd} まで）`, '');
   L.push(`対象: 悩み ${view.pains.length}・立場 ${view.positions.length}・商品候補 ${view.candidates.length}・打ち手 ${view.actions.length}`, '');
+  L.push('## 重点資格の季節別（日付は台帳にある分だけ）', '', '| 資格・区分 | 日程 | 入口・既刊・次の追加 |', '|---|---|---|');
+  for (const s of season) L.push(`| ${s.qualification} ${s.section} | 試験 ${s.date ?? '未発表'}・締切 ${s.deadline ?? '未発表'}・需要期 ${s.peak ?? '未定'}・判定 ${s.judgment ?? '未定'} | ${s.freeEntry}・販売中 ${s.selling} 件・${s.nextAdd}・担当 ${s.owner} |`);
+  L.push('', '前年同週・受取の見込・返金・買い直しは npm run report-demand-map -- --actuals（出力は .tmp/ad-revenue/）', '');
+  L.push('## 30・60・90日の着手項目と判断期限（案）', '');
+  for (const [key, label] of [['overdue', '期限を過ぎた'], ['30', '30日以内'], ['60', '31〜60日'], ['90', '61〜90日']]) {
+    L.push(`### ${label}`, '', ...(horizons[key].length ? horizons[key].map((h) => `- ${h.decideBy}（${h.qualification}）${h.item}。見送り: ${h.dropIf}`) : ['- なし']), '');
+  }
   L.push('## 判定日が来た候補・打ち手（判定か延長の理由を書く）', '');
   if (due.length === 0) L.push('- 0 件（判定日が今月末までのものは無い）');
   for (const d of due) L.push(`- ${d.id}（${d.status}・判定日 ${d.date}）${d.title} — 停止条件: ${d.stop ?? '—'}`);

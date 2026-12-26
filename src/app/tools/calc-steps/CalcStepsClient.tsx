@@ -68,7 +68,7 @@ export default function CalcStepsClient({ related }: { related?: ReactNode }) {
   };
 
   const hasNext = index + 1 < topic.questions.length;
-  const otherTopic = TOPICS.find((t) => t.id !== topic.id)!;
+  const otherTopic = TOPICS[(TOPICS.indexOf(topic) + 1) % TOPICS.length]!;
 
   return (
     <ToolLayout>
@@ -138,7 +138,7 @@ export default function CalcStepsClient({ related }: { related?: ReactNode }) {
           </div>
         ) : (
           <div>
-            <h2 ref={headingRef} tabIndex={-1} className="focus-ring font-bold text-(--ink)">正解：{question.answer} {question.unit}</h2>
+            <h2 ref={headingRef} tabIndex={-1} data-tool-result className="focus-ring font-bold text-(--ink)">正解：{question.answer} {question.unit}</h2>
             <p className="mt-2 leading-7 text-(--ink-body)">{question.explain}</p>
             <div className="mt-4 flex flex-wrap gap-2">
               <Button onClick={() => (hasNext ? open(topic.id, index + 1) : open(otherTopic.id, 0))}>{hasNext ? '次の問題へ' : `${otherTopic.title}へ`}</Button>

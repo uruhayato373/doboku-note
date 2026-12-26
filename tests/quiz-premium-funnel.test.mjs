@@ -1,9 +1,12 @@
 import { test } from 'node:test';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { latestReportRef, readJsonOrReport, writeReport } from '../scripts/lib/metric-reports.mjs';
+import { QuizPremiumFunnel } from '../scripts/lib/dataset-schemas-analysis.mjs';
 import { buildSync } from 'esbuild';
-import { renderQuizPremiumFunnelMarkdown, summarizeQuizPremiumFunnel, summarizeQuizStages } from '../scripts/lib/quiz-premium-funnel.mjs';
+import { quizFunnelRows, renderQuizPremiumFunnelMarkdown, summarizeQuizPremiumFunnel, summarizeQuizStages } from '../scripts/lib/quiz-premium-funnel.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 
 
@@ -104,4 +107,45 @@ test('段の人数: 行が無いとき、0人・計測前の版・取得して�
   const md = renderQuizPremiumFunnelMarkdown(summarizeQuizPremiumFunnel(snapshot(2, 0, 0)));
   assert.match(md, /## 1級土木[\s\S]*## 技術士一次/);
   assert.match(md, /\| 開始 \| — \| 取得していない \|/, '一次の行が無い記録を0人にしない');
+});
+
+test('商品が無い技術士一次の案内表示は、行が無くても有っても「対象外」で 0 人にしない', () => {
+  const window = { startDate: '2026-11-27', endDate: '2026-12-24' };
+  for (const rows of [[], undefined, [{ eventName: 'premium_view', totalUsers: 3, eventCount: 3 }]]) {
+    const view = summarizeQuizStages(rows, window, 'peFirstStage')[0];
+    assert.deepEqual([view.users, view.state], [null, 'not_applicable']);
+  }
+  assert.deepEqual([summarizeQuizStages([], window)[0].users, summarizeQuizStages([], window)[0].state], [0, 'counted']);
+  assert.equal(summarizeQuizStages(undefined, window)[0].state, 'missing');
+});
+
+test('API の応答 → 行 → 保存 → 読み戻しで、行と集計（端末別を含む）が一致する', () => {
+  const api = (values) => ({ rows: values.map(([dims, count, users]) => ({ dimensionValues: dims.map((value) => ({ value })), metricValues: [{ value: String(count) }, { value: String(users) }] })) });
+  const data = {
+    meta: { startDate: '2027-01-01', endDate: '2027-01-28', pagePath: '/tools/kakomon-quiz' },
+    rows: quizFunnelRows(api([[['quiz_start'], 9, 5], [['premium_view'], 2, 2]])),
+    peRows: quizFunnelRows(api([[['quiz_start'], 4, 3]])),
+    deviceRows: quizFunnelRows(api([[['quiz_start', 'mobile'], 6, 3], [['quiz_start', 'desktop'], 3, 2]]), { byDevice: true }),
+    peDeviceRows: quizFunnelRows(api([[['quiz_start', 'mobile'], 4, 3]]), { byDevice: true }),
+  };
+  assert.deepEqual(data.rows[0], { eventName: 'quiz_start', eventCount: 9, totalUsers: 5 });
+  const root = mkdtempSync(join(tmpdir(), 'quiz-funnel-'));
+  try {
+    writeReport(root, 'ga4.quiz-funnel', data);
+    const restored = readJsonOrReport(root, latestReportRef(root, 'ga4.quiz-funnel'));
+    for (const key of ['rows', 'peRows', 'deviceRows', 'peDeviceRows']) assert.deepEqual(restored[key], data[key], key);
+    const summary = summarizeQuizPremiumFunnel(restored);
+    assert.deepEqual(summary, summarizeQuizPremiumFunnel(data));
+    assert.equal(summary.deviceStages.civil1.mobile.find((s) => s.event === 'quiz_start').users, 3);
+    assert.equal(summary.deviceStages.civil1.tablet.find((s) => s.event === 'quiz_start').users, 0);
+    assert.equal(QuizPremiumFunnel.safeParse(JSON.parse(JSON.stringify({ schemaVersion: 1, ...summary }))).success, true);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('端末別の行を取っていない古い記録は null（0 人と読まない）', () => {
+  const summary = summarizeQuizPremiumFunnel(snapshot(2, 0, 0));
+  assert.deepEqual(summary.deviceStages, { civil1: null, peFirstStage: null });
+  assert.match(renderQuizPremiumFunnelMarkdown(summary), /端末別の行は取得していません/);
 });

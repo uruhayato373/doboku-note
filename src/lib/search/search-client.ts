@@ -1,4 +1,5 @@
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
+import { expandAbbreviations } from './query-alias';
 
 /**
  * Pagefind ベースのクライアントサイド検索クライアント
@@ -93,8 +94,8 @@ function toEntry(data: PagefindData): SearchIndexEntry {
   };
 }
 
-/** 全角の英数字・記号と余分な空白をそろえる（「ＰＣ」でも「PC」と同じ結果にする） */
-const normalizeQuery = (q: string) => q.normalize("NFKC").replace(/\s+/gu, " ").trim();
+/** 全角の英数字・記号と余分な空白をそろえ（「ＰＣ」でも「PC」と同じ結果）、「1土木」のような略し方を資格名に直す */
+const normalizeQuery = (q: string) => expandAbbreviations(q.normalize("NFKC").replace(/\s+/gu, " ").trim());
 
 export async function search(query: SearchQuery): Promise<SearchResult> {
   const q = normalizeQuery(query.q);

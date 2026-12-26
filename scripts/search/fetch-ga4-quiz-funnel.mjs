@@ -7,7 +7,7 @@ import { reportIdOf, writeReport } from '../lib/metric-reports.mjs';
 import { loadLocalEnv } from '../lib/local-env.mjs';
 import { resolveWindow } from '../lib/ga4-snapshot.mjs';
 import { pageFilter } from '../lib/ga4-client.mjs';
-import { QUIZ_FUNNEL_EVENT_NAMES } from '../lib/quiz-premium-funnel.mjs';
+import { QUIZ_FUNNEL_EVENT_NAMES, quizFunnelRows } from '../lib/quiz-premium-funnel.mjs';
 
 loadLocalEnv();
 
@@ -46,12 +46,6 @@ const filterFor = (pagePath) => ({
   },
 });
 const eventFilter = filterFor(PAGE_PATH);
-
-const eventRows = (report) => (report.rows ?? []).map((row) => ({
-  eventName: row.dimensionValues?.[0]?.value ?? '',
-  eventCount: Number(row.metricValues?.[0]?.value ?? 0),
-  totalUsers: Number(row.metricValues?.[1]?.value ?? 0),
-}));
 
 async function run() {
   const { client, property } = clientFromEnv();
@@ -98,6 +92,19 @@ async function run() {
     limit: 100,
   });
 
+  // 端末別（deviceCategory）。人数は端末ごとの重複排除なので、端末の合計は全体の人数と一致しない
+  const byDevice = async (pagePath) => {
+    const [report] = await client.runReport({
+      property,
+      dateRanges: [{ startDate, endDate }],
+      dimensions: [{ name: 'eventName' }, { name: 'deviceCategory' }],
+      metrics: [{ name: 'eventCount' }, { name: 'totalUsers' }],
+      dimensionFilter: filterFor(pagePath),
+      limit: 300,
+    });
+    return quizFunnelRows(report, { byDevice: true });
+  };
+
   const data = {
     meta: {
       startDate,
@@ -109,9 +116,11 @@ async function run() {
       eventNames: QUIZ_FUNNEL_EVENT_NAMES,
       placementStatus,
     },
-    rows: eventRows(summary),
+    rows: quizFunnelRows(summary),
     placementRows,
-    peRows: eventRows(pe),
+    peRows: quizFunnelRows(pe),
+    deviceRows: await byDevice(PAGE_PATH),
+    peDeviceRows: await byDevice(PE_PAGE_PATH),
   };
 
   const output = writeReport(".", 'ga4.quiz-funnel', data).ref;

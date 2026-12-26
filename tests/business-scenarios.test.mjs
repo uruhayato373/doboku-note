@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { breakEven, provision, simulateCapacity } from '../scripts/lib/business-scenarios.mjs';
+import { allocationRows, breakEven, hourlyRemainder, measuredUnits, provision, simulateCapacity } from '../scripts/lib/business-scenarios.mjs';
 
 const common = { hoursPerWeek: 6, reserveRatio: 0.2, backlogMinutes: 0, minutes: { first: 90, resubmit: 40, contact: 10 } };
 
@@ -40,4 +40,36 @@ test('研修向け: 更新は固定の時間、問い合わせは人数で増え
   assert.equal(provision({ ...base, updatesPerYear: 4 }).contracts, 4); // 固定 48,000
   assert.equal(provision({ ...base, people: 60, inquiryMinutesPerPerson: 10 }).status, 'no-profit');
   assert.deepEqual(provision({ ...base, people: null }), { status: 'missing', missing: ['people'] });
+});
+
+test('1時間当たりの残額は手数料と変動費を引く。作業時間が無ければ出さない', () => {
+  const r = hourlyRemainder({ priceYen: 2500, keepRate: 0.78, variableYen: 150, minutes: 90 });
+  assert.deepEqual([r.receivedYen, r.remainderYen, r.perHourYen], [1950, 1800, 1200]);
+  // 手計算: 単発 2000×0.78÷1h、月額 3000×0.5÷5h、変動費が受取を超える赤字
+  const per = (priceYen, keepRate, variableYen, minutes) => hourlyRemainder({ priceYen, keepRate, variableYen, minutes }).perHourYen;
+  assert.deepEqual([per(2000, 0.78, 0, 60), per(3000, 0.5, 0, 300), per(1000, 0.5, 800, 30)], [1560, 300, -600]);
+  assert.deepEqual(hourlyRemainder({ priceYen: 2500, keepRate: 0.78, variableYen: 0, minutes: null }), { status: 'missing', missing: ['minutes'] });
+  assert.equal(hourlyRemainder({ priceYen: 2500, keepRate: 0.78, variableYen: 0, minutes: 0 }).status, 'missing');
+});
+
+test('帰属できない受取からは件数を出さない。負の単価は欠測にする', () => {
+  const base = { fixedYen: 0, hours: 1, hourlyYen: 2000, receivedPerUnit: 1000, variablePerUnit: 0, lostPerUnit: 0 };
+  assert.deepEqual(breakEven({ ...base, attributable: false }), { status: 'unattributable' });
+  assert.equal(breakEven({ ...base, receivedPerUnit: -1 }).status, 'missing');
+});
+
+test('実務・試験期・通常期を分ける。広告の無い期は欠測、実務の教材は帰属不能', () => {
+  const ledger = (month, amountYen, status = 'measured') => ({ month, coverage: { note: { status } }, rows: [{ destination: 'note', count: 2, amountYen }] });
+  const units = measuredUnits({
+    adRows: [{ page: '/practice/a', totalAdRevenue: 10, screenPageViews: 100 }, { page: '/exam/a', totalAdRevenue: 60, screenPageViews: 200 }],
+    adWindow: { startDate: '2026-11-27', endDate: '2026-12-24' },
+    ledgers: [ledger('2026-07', 8000), ledger('2026-11', 4000), ledger('2026-12', 99999, 'partial')],
+    keepRate: 0.5,
+    examDates: ['2026-07-19'],
+  });
+  assert.deepEqual([units.実務['ad-1000pv'].value, units.通常期['ad-1000pv'].value, units.試験期['ad-1000pv'].value], [100, 300, null]);
+  assert.deepEqual([units.試験期['note-sale'].value, units.通常期['note-sale'].value], [2000, 1000]);
+  const allocation = { hourlyYen: 1000, candidates: [{ name: 'x', unit: 'note-sale', hours: 4, fixedYen: 0, variablePerUnit: 0, lostPerUnit: 0, assumedReceivedPerUnit: 2000 }] };
+  assert.deepEqual(allocationRows(allocation, units).map((r) => [r.period, r.result.status, r.result.units]), [['実務', 'unattributable', undefined], ['試験期', 'ok', 2], ['通常期', 'ok', 4]]);
+  assert.equal(allocationRows(allocation, null)[0].result.units, 2);
 });

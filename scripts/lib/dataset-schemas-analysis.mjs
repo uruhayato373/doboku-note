@@ -333,7 +333,10 @@ const QuizStage = z.object({
   label: z.string().min(1).describe('段の名前'),
   users: count('人数').nullable().describe('人数。数えられないときは null（0 人と分ける）'),
   reason: z.string().nullable().describe('欠測の理由か、数え始めた日'),
+  state: z.enum(['counted', 'missing', 'not_applicable']).optional().describe('数えた（0 人を含む）・欠測・対象外（2026-12-26〜）'),
 }).strict();
+
+const QuizDeviceStages = z.object({ mobile: z.array(QuizStage), desktop: z.array(QuizStage), tablet: z.array(QuizStage) }).strict().nullable();
 
 /** 演習アプリの有料化 Phase 0 の判定（data/analysis/quiz-premium-funnel.json）。未計測は 0 件でなく not_measured */
 export const QuizPremiumFunnel = z
@@ -348,6 +351,7 @@ export const QuizPremiumFunnel = z
       gates: z.object({ quizUsers100: z.boolean().describe('利用者 100 人以上'), premiumIntentRate5Pct: z.boolean().describe('購入意向が閲覧の 5% 以上'), premiumIntentUsers10: z.boolean().describe('購入意向 10 人以上') }).strict(),
       peFirstStage: z.object({ quizUsers: count('利用者'), secondCompleteUsers: count('2 回目の完了'), writtenGuideUsers: count('記述の解説への移動') }).strict().nullable().optional(),
       stages: z.object({ civil1: z.array(QuizStage), peFirstStage: z.array(QuizStage) }).strict().optional().describe('資格別の段の人数'),
+      deviceStages: z.object({ civil1: QuizDeviceStages, peFirstStage: QuizDeviceStages }).strict().optional().describe('端末別の段の人数。端末別の行を取っていない記録は null'),
     }).strict(),
   ])
   .superRefine((f, ctx) => {

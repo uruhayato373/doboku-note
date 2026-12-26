@@ -15,8 +15,8 @@ export const TOOLS = [
   },
   {
     href: "/tools/calc-steps",
-    title: "配合計算・単位換算の段階別演習",
-    desc: "コンクリートの配合計算と単位換算を、前提・式・数値・単位・丸めの順に1段ずつ解き、間違えた段で理由を確認。",
+    title: "配合・単位換算・測量・舗装の段階別計算演習",
+    desc: "コンクリートの配合・単位換算・測角・舗装の計算を、前提・式・数値・単位・丸めの順に1段ずつ解き、間違えた段で理由を確認。",
     tag: "演習",
   },
   {
@@ -164,6 +164,8 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
   'concrete-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
   'concrete-chief-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'surveyor-guide-assistant-keisan': ['calc-steps'],
+  'pavement-guide-sentaku-hinshutsu': ['calc-steps'],
   'concrete-chief-engineer-guide-essay': ['answer-rewrite'],
   'civil-construction-1-secondary-experience-writing-guide': ['keiken-charcount', 'answer-rewrite'],
   'pe-construction-koutou-shiken': ['oral-practice'],

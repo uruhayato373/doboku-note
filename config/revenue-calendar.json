@@ -212,5 +212,24 @@
       "judgmentDaysAfter": 14,
       "note": "週数は仮置き。既存の教材と演習の確認を制作開始とし、初回の観測後に見直す。CBT開始後の判定は中間確認とし、終了後に全期間を比較する。"
     }
+  ],
+  "seasonRows": [
+    {"qualification": "civil-construction-1", "stage": "first", "examEvent": "first", "freeEntry": "/tools/kakomon-quiz", "nextAdd": "案: 分野別の演習から記述の解説への移動を確かめる", "owner": "親"},
+    {"qualification": "civil-construction-1", "stage": "second", "examEvent": "second", "freeEntry": "/tools/keiken-charcount", "nextAdd": "案: 来季の経験記述の版へ改訂する", "owner": "親"},
+    {"qualification": "pe-comprehensive-management", "stage": "written", "examEvent": "written", "freeEntry": "/exam/pe-comprehensive-management", "nextAdd": "案: 来年度の模範論文と予想の改訂", "owner": "親"},
+    {"qualification": "pe-comprehensive-management", "stage": "oral", "examEvent": "oral", "freeEntry": "/exam/pe-comprehensive-management", "nextAdd": "案: 口頭試験の既刊の版と年度の確認", "owner": "親"},
+    {"qualification": "pe-construction", "stage": "written", "examEvent": "applicationDeadline", "freeEntry": "/exam/pe-construction", "nextAdd": "案: 申込書の記入式ワーク", "owner": "親"},
+    {"qualification": "pe-construction", "stage": "written", "examEvent": "written", "freeEntry": "/exam/pe-construction", "nextAdd": "案: 必須科目と選択科目の来年度版", "owner": "親"},
+    {"qualification": "pe-construction", "stage": "oral", "examEvent": "oral", "freeEntry": "/exam/pe-construction", "nextAdd": "案: 口頭試験の既刊の版と年度の確認", "owner": "親"},
+    {"qualification": "rccm", "stage": "written", "examEvent": "cbtStart", "freeEntry": "/exam/rccm", "nextAdd": "案: 管理技術の判断を問う独自例と書き直し用の演習票", "owner": "親"}
+  ],
+  "horizonItems": [
+    {"decideBy": "2027-01-07", "qualification": "all", "item": "案: EXP-066・EXP-071 の判定を読み、反応の無い転職案件を閉じたままにするかを決める", "dropIf": "判定の窓が欠けていれば判定せず、次の日を決めて残す"},
+    {"decideBy": "2027-01-15", "qualification": "civil-construction-1", "item": "案: 1級二次の合格発表後の案内（次の一次・二次の無料入口）へ切り替わったかを確かめる", "dropIf": "発表日の台帳が未確認なら切り替えを足さない"},
+    {"decideBy": "2027-01-25", "qualification": "pe-construction", "item": "案: 2027年度の申込日程の公式発表を照合し、台帳に入れる", "dropIf": "未発表なら前年から推測せず、次の確認日だけ決める"},
+    {"decideBy": "2027-02-24", "qualification": "pe-construction", "item": "案: 申込書の記入式ワーク（業務内容の詳細）の制作を始めるか決める", "dropIf": "既刊の収録と重なる分しか足せなければ作らず、既刊の案内だけにする"},
+    {"decideBy": "2027-02-24", "qualification": "rccm", "item": "案: RCCM の独自例と演習票を作るか決める", "dropIf": "様式・出題の公式資料を確かめられなければ見送る"},
+    {"decideBy": "2027-03-26", "qualification": "civil-construction-1", "item": "案: 1級の一次の無料入口と申込（3/23〜4/6）の案内を整える", "dropIf": "申込日程が変わっていれば台帳を直してから判断する"},
+    {"decideBy": "2027-03-26", "qualification": "pe-comprehensive-management", "item": "案: 最終合格発表（3/12）後の次年度の改訂順を決める", "dropIf": "販売の台帳が未確定の月だけなら判断を持ち越す"}
   ]
 }

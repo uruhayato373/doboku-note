@@ -1,6 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { collectSnsLinks, publicationState } from '../scripts/lib/sns-landing-links.mjs';
 import { hasStaticToolNoteCta, judgeArticleCards } from '../scripts/lib/sns-landing-cta.mjs';
 
 const pop = `import Promo from '@/components/ui/NoteImageCta/NoteImageCta';
@@ -62,4 +65,25 @@ test('過去問は全設問の後ろのカードを認め、設問の間のカ�
   assert.equal(judgeArticleCards(exam + card).ok, false);
   assert.equal(judgeArticleCards(`${exam}${card}\n\n## 問題 No.7\n\n${pad}`, { isPastExam: true }).ok, false);
   assert.equal(judgeArticleCards(guide(), { isPastExam: true }).ok, false, '設問が無いページは過去問の例外にしない');
+});
+
+test('同じ実体のファイルは 1 回だけ数え、投稿の状態ごとに分ける', (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'sns-links-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const url = (p) => `https://doboku-note.com${p}`;
+  mkdirSync(join(dir, 'x/campaigns'), { recursive: true });
+  writeFileSync(join(dir, 'x/campaigns/a.json'), JSON.stringify({ posts: [{ date: '2026-12-01', time: '07:00', target: url('/a') }, { date: '2027-12-01', time: '07:00', target: url('/b') }] }));
+  symlinkSync(join(dir, 'x/campaigns'), join(dir, 'campaigns-link'), 'dir');
+  mkdirSync(join(dir, 'video-packs/e/s'), { recursive: true });
+  writeFileSync(join(dir, 'video-packs/e/s/youtube.json'), JSON.stringify({ longform: { description: url('/c') }, shorts: [{ key: 'k', description: url('/d') }] }));
+  const publications = [{ id: 'e/s/youtube.longform', status: 'published', channel: 'youtube' }, { id: 'e/s/youtube.short.k', status: 'stopped', channel: 'youtube' }];
+  const r = collectSnsLinks(dir, { publications, now: Date.parse('2026-12-26T00:00:00+09:00') });
+  assert.deepEqual(r.links.map((l) => [l.path, l.state]).sort(), [['/a', '過去の予約'], ['/b', '予約（未公開）'], ['/c', '公開中'], ['/d', '非公開・停止']]);
+});
+
+test('台帳の状態の区分: 予約の時刻が過ぎたもの・非公開の公開済みを分ける', () => {
+  const now = Date.parse('2026-12-26T00:00:00Z');
+  assert.equal(publicationState({ status: 'scheduled', publishAt: '2026-12-25T00:00:00Z' }, now), '過去の予約');
+  assert.equal(publicationState({ status: 'published', platform: { privacy: 'private' } }, now), '非公開・停止');
+  assert.equal(publicationState({ status: 'qa_passed' }, now), '下書き');
 });

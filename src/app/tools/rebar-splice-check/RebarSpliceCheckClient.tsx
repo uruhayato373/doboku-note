@@ -246,7 +246,7 @@ export default function RebarSpliceCheckClient({ related }: { related?: React.Re
                 <tr key={r.label} className="border-b border-(--rule-soft) last:border-0">
                   <td className="py-2 pr-3 text-(--ink-body)">{r.label}</td>
                   <td className="py-2 px-3 text-(--ink-muted) whitespace-nowrap">{r.criterion}</td>
-                  <td className="py-2 pl-3 text-right whitespace-nowrap">
+                  <td data-tool-result className="py-2 pl-3 text-right whitespace-nowrap">
                     {r.pass === null ? (
                       <span className="text-(--ink-muted)">—</span>
                     ) : r.pass ? (
