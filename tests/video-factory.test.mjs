@@ -74,6 +74,18 @@ test('指示: 15字を超える注記は消さずに2行に分けて図の幅に
   assert.ok(withNote(long).includes('2行に分け'), '16字からは2行に分けさせる');
 });
 
+test('指示: 表と比較の行の文字を落とさない（2026-12-26）', () => {
+  const body = (visual) => buildBodyPrompt(scene('a', { visual: { heading: 'h', ...visual } }), 'pe-construction');
+  const sheet = body({ kind: 'sheet', sheetTitle: '80本のうち', rows: [{ label: '申込書', value: '47本' }, { label: '欄だけ' }] });
+  for (const word of ['『80本のうち』', '『申込書』 『47本』', '『欄だけ』']) assert.ok(sheet.includes(word), word);
+  assert.ok(!sheet.includes('横棒') && !sheet.includes('undefined'));
+  const bars = body({ kind: 'sheet', rows: [{ label: '1回目', value: '■■■　3本' }, { label: '5回目', value: '0本' }] });
+  assert.ok(bars.includes('『3本』') && bars.includes('3：0 の比') && !bars.includes('■'), '■ は文字でなく棒の長さにする');
+  const compare = body({ kind: 'compare', ngLabel: '成果だけ', okLabel: '判断', rows: [{ label: '検討', ng: '比較した', ok: '条件を決めた' }, { ng: '左だけ' }] });
+  for (const word of ['『成果だけ』', '『判断』', '項目『検討』 左『比較した』 右『条件を決めた』', '左『左だけ』']) assert.ok(compare.includes(word), word);
+  assert.ok(!compare.includes('undefined') && !compare.includes('『』、'));
+});
+
 test('機械検査: 比率と字幕の帯を止める', async () => {
   assert.deepEqual(await inspectImage(await png(1920, 1080), 'body'), []);
   assert.match((await inspectImage(await png(1536, 1024), 'body'))[0], /16:9/);
