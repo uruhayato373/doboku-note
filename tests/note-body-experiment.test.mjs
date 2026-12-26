@@ -12,48 +12,22 @@ import { execFileSync } from 'node:child_process';
 import { parse } from 'node-html-parser';
 
 import {
+  NOTE_BODY_ADOPTED,
   NOTE_BODY_VARIANT_KEY,
   NOTE_BODY_VARIANT_SCRIPT,
-  assignNoteBodyVariant,
   noteBodyExperimentLabel,
   parseNoteBodyExperimentLabel,
 } from '../src/lib/note-body-experiment.mjs';
 import { summarizeNoteBodyExperiment } from '../scripts/lib/note-body-experiment-report.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 
-const memory = (init = {}) => {
-  const m = new Map(Object.entries(init));
-  return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v), m };
-};
-
-test('保存済みの案を使い、無ければ半々で決めて保存する。保存できなくても案は返る', () => {
-  assert.equal(assignNoteBodyVariant(memory({ [NOTE_BODY_VARIANT_KEY]: 'text' })), 'text');
-  const s = memory();
-  assert.equal(assignNoteBodyVariant(s, () => 0.2), 'study');
-  assert.equal(s.m.get(NOTE_BODY_VARIANT_KEY), 'study');
-  assert.equal(assignNoteBodyVariant(memory(), () => 0.7), 'text');
-  const broken = { getItem: () => { throw new Error('denied'); }, setItem: () => { throw new Error('denied'); } };
-  assert.equal(assignNoteBodyVariant(broken, () => 0.9), 'text');
-});
-
-test('<head> のスクリプトは同じ鍵で案を決めて <html> に書き、localStorage が使えなくても止まらない', () => {
-  for (const [stored, random, want] of [['text', 0.1, 'text'], [null, 0.1, 'study'], [null, 0.9, 'text']]) {
+test('<head> のスクリプトは採用した案を全員に書き、保存が使えなくても止まらない', () => {
+  const broken = { removeItem: () => { throw new Error('x'); } };
+  for (const localStorage of [{ removeItem: () => {} }, broken]) {
     const attrs = {};
-    const store = memory(stored ? { [NOTE_BODY_VARIANT_KEY]: stored } : {});
-    vm.runInNewContext(NOTE_BODY_VARIANT_SCRIPT, {
-      localStorage: store,
-      Math: { random: () => random },
-      document: { documentElement: { setAttribute: (k, v) => { attrs[k] = v; } } },
-    });
-    assert.equal(attrs['data-note-body-variant'], want);
+    vm.runInNewContext(NOTE_BODY_VARIANT_SCRIPT, { localStorage, document: { documentElement: { setAttribute: (k, v) => { attrs[k] = v; } } } });
+    assert.equal(attrs['data-note-body-variant'], NOTE_BODY_ADOPTED);
   }
-  const attrs = {};
-  vm.runInNewContext(NOTE_BODY_VARIANT_SCRIPT, {
-    localStorage: { getItem: () => { throw new Error('x'); }, setItem: () => { throw new Error('x'); } },
-    Math: { random: () => 0.9 },
-    document: { documentElement: { setAttribute: (k, v) => { attrs[k] = v; } } },
-  });
-  assert.equal(attrs['data-note-body-variant'], 'text');
 });
 
 test('ラベルは案・置き場所・CTA ラベルを持ち、往復できる', () => {
