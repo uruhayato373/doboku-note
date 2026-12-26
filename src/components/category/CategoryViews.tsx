@@ -13,7 +13,7 @@ import PracticeShelves from '@/components/category/PracticeShelves';
 import { practiceShelves } from '@/lib/practice-handbook';
 import { KeywordSection } from '@/components/category/KeywordSections';
 import PeConstructionRoadmap from '@/components/category/PeConstructionRoadmap';
-import { quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
+import { quizExplanationScope, quizQuestionCount, quizYearRange } from '@/lib/quiz-summary';
 
 /** 分野別の節（受験ガイドの fields）。各資格の view が共用する */
 function FieldsSection({ curriculum, requireDocs = false, previewFirst = false }: { curriculum: ReturnType<typeof resolveCurriculum>; requireDocs?: boolean; previewFirst?: boolean }) {
@@ -187,7 +187,7 @@ function PeFirstStageEntry({ placement }: { placement: string }) {
         技術士第一次試験の過去問
       </h2>
       <p className="mt-2 text-px-14 leading-7 text-(--ink-body)">
-        第二次試験の前段となる第一次試験の基礎・適性・専門科目を、年度別に全選択肢の解説つきで公開しています。
+        第二次試験の前段となる第一次試験の基礎・適性・専門科目を、年度別に公開しています（{quizExplanationScope('pe-first-stage')}）。
       </p>
       <ul className="mt-3 flex flex-wrap gap-2">
         {PE1_ENTRY_LINKS.map(({ href, label }) => (
