@@ -406,6 +406,26 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1556] ココナラの取引 room 18788264 が orders.json に無く、土曜の収集の記録が退避されたまま
+タグ: [領域:商品] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
+
+週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の coconala 段が、ココナラに取引があるのに orders.json に記録が無い（room 18788264・coconala-pe-sokan-monthly・¥5000・2026-12-23）ため pre-commit の check-coconala-orders で落ち、4 ファイルを ~/Library/Logs/doboku-note/weekly-collect-setaside-20261226T005158-coconala に退避した。DM 10497689（既読の問い合わせ・対象商品不明）も同じ段で報告されている。
+
+**次**: 運営者が room 18788264 の取引内容を確かめたうえで orders.json に 1 件記録し（スキーマ・手順は .claude/knowledge/reference/coconala-operations.md）、退避先の 4 ファイルを取り込んで commit する。DM 10497689 の商品は運営者が判断する。
+
+**完了条件**: check-coconala-orders が通り、退避した 4 ファイルが develop に入り、次の土曜の収集で coconala 段が failed にならない。
+
+
+### [DN-1555] 土曜の note 売上の収集が、題名が台帳に無いために失敗する
+タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
+
+週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の note-sales が止まり、sales.json を 1 バイトも書かなかった。note-sales-fetch は検算 OK（明細 9 件・¥37,640・差 0）のあと、2026-12-25 の「総監記述式で差がつく「5管理統合」の書き方｜令和7年度「少子高齢化」を題材に…」（content/note/技術士総監/記述式の書き方/article.md・utmCampaign: tankan-kijutsu-kakikata）の productId を引けずに ABORT した。ログ: ~/Library/Logs/doboku-note/weekly-review.log の note-sales 段。
+
+**次**: scripts/lib/sales-normalize.mjs の SINGLE_ARTICLE_TITLE_RULES に題名と productId（sales-product-map の命名規則）を 1 行足し、note-sales-fetch -- --month 2026-12 --commit を再実行する。再発防止に、公開済みの単品記事の題名が規則に無いときを公開の時点で検出できるか確かめる。
+
+**完了条件**: 次の土曜の収集で note-sales が failed にならず、2026-12 の note 売上が sales.json に入る。
+
+
 ### [DN-1554] 管理画面の KPI の合計・達成率と note の状態の件数が実際と食い違う
 タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-26]
 
@@ -1568,6 +1588,16 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 ## 🟢 低 — 重要度が低い（時期未定を含む）
+
+### [DN-1557] X のブックマーク収集が x.com/i/bookmarks への遷移で失敗する
+タグ: [領域:SNS] [種類:不具合] [起票:2026-12-26]
+
+週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の x-bookmarks 段が、https://x.com/i/bookmarks への遷移で net::ERR_HTTP_RESPONSE_CODE_FAILURE になり失敗した。X のログインは blocked（運営者対応待ち）。ブックマークの判定（/x-bookmarks）の入力が今週は足されていない。
+
+**次**: 運営者が X のログインと凍結対策を対応したあと、auth:status で状態を確かめて土曜の収集の x-bookmarks 段を再実行する（ログインは auth:login だけで行う）。
+
+**完了条件**: x-bookmarks 段が failed にならず、data/x/bookmarks.json に新しい行が足される。
+
 
 ### [DN-1553] note の週次の照合が、取得できなかったものを合格や警告に数える
 タグ: [領域:管理] [種類:不具合] [起票:2026-12-26]

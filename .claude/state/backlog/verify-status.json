@@ -1,6 +1,6 @@
 {
   "_doc": "check-backlog-verify が前回の status を覚えておくための状態。red → green の遷移だけが「完了の疑い」で、常時 green は [検証:] の指定が完了判定になっていない疑い（surfacer を指している）。",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-26",
   "coverage": {
     "candidateCards": 1,
     "targetedCards": 0,
@@ -20,7 +20,7 @@
       "command": "check-content-expansion:linked",
       "when": "2027-02",
       "due": null,
-      "reason": "開始予定 2027-02（検証日 2026-12-24）"
+      "reason": "開始予定 2027-02（検証日 2026-12-26）"
     }
   ],
   "commands": {}
