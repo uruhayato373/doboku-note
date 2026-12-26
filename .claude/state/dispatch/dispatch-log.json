@@ -24848,6 +24848,34 @@
         "ref": "tests/add-note-utm-split.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1517",
+      "at": "2026-12-26",
+      "task": "表示監査 2026-12-21 で未確認の 4 項目を確かめる（小型サムネの形式・ヒーロー暗色・状態別の色・実機と200%）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-21",
+      "executor": "Claude Code",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "observed",
+      "note": "12月26日の公開で315画面（スマートフォン幅・暗い表示・PC）を確認。読み上げは名前と見出しの検査だけで、実機・読み上げソフトの音声・Firefox は未確認。",
+      "verification": null,
+      "commit": "bdcccfd93136"
+    },
+    {
+      "id": "DN-0628",
+      "at": "2026-12-26",
+      "task": "iOS 択一アプリ（土木施工管理技士 1級＋2級と、技術士アプリへの総監追加）を App Store で公開する",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-09",
+      "executor": "Claude Code",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "observed",
+      "note": "横向き・端末の文字サイズ・正誤の文字表示をシミュレータで確認し、アプリの PR 2 を統合。実機と機内モードは未確認。",
+      "verification": null,
+      "commit": "bdcccfd93136"
     }
   ]
 }
