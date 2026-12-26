@@ -164,7 +164,6 @@ export function buildEditorialArtwork(scene, { theme, image } = {}){
    s+=rect(x-4,y-4,w+8,h+8,'#B9C7BF',12)+`<image x="${x}" y="${y}" width="${w}" height="${h}" href="${image}" preserveAspectRatio="xMidYMid meet"/>`;
    const gap=24,bh=(h-gap*(items.length-1))/Math.max(1,items.length);
    items.forEach((t,i)=>{const by=y+i*(bh+gap);s+=rect(1290,by,534,bh,C.pale,18)+block(1316,by+Math.max(10,(bh-wrap(t,(482-15)/50).length*65)/2),482,bh-20,t,50,40);});
-   if(a.note)s+=label(96,y+h+38,a.note,28,C.muted);
   }
   else if(a.type==='focus'){
    s+=rect(96,325,16,418,C.gold)+block(167,349,1600,180,items[0]??v.heading,83,60);

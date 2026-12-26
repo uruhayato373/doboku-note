@@ -15,10 +15,18 @@
       ],
       "accentLine": 1,
       "subtitle": "実際の画面で実演",
-      "design": "pop-v2",
+      "design": "pop-poster-v3",
       "pop": {
         "variant": "plan",
         "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/cover-pop.bcf8a26a.png",
+        "sha256": "bcf8a26a6ee5eccd94cf91ef2453ed1867da8412b32069f847c408b7238a513c",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "8d377f40751d0885685730eb19fbbf5911c128ababdd1acfcf4e30021c3d16b9"
       }
     }
   }

@@ -87,8 +87,79 @@
       "work": "c1-enshu-insatsu-tsukaikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "draft",
-      "copy": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.json#longform"
+      "status": "scheduled",
+      "copy": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.json#longform",
+      "media": {
+        "cover": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/cover",
+        "scene-001": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-001",
+        "scene-002": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-002",
+        "scene-003": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-003",
+        "scene-004": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-004",
+        "scene-005": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-005",
+        "scene-006": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-006",
+        "scene-007": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-007",
+        "scene-008": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-008",
+        "scene-009": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-009",
+        "video": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/video",
+        "subtitles": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/subtitles",
+        "preview": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/preview",
+        "scene-sheet": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-sheet",
+        "preview-metrics": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/preview-metrics",
+        "scene-010": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-010",
+        "contact-sheet": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/contact-sheet"
+      },
+      "publishAt": "2027-04-30T12:15:00+09:00",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T04:10:13.756Z",
+          "digest": "fddb08ed5710c9a24877e14c20d3b1e292ec0ab78f0081441304b6c55866fb8a"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T04:10:13.756Z",
+        "contentSha256": "aee32cf5f3ecf029159f5e707cffc7d1b57706f72eafd9ce7e9b370504128306"
+      },
+      "times": {
+        "rendered": "2026-12-26T04:25:17.598Z",
+        "uploaded": "2026-12-26T04:29:44.474Z",
+        "scheduled": "2026-12-26T04:29:54.701Z"
+      },
+      "delivery": {
+        "inputSha256": "80c96773038e74475f9c586d712e699524ab2ad6316b7c3128582c09b263f52f",
+        "marker": "dn-single-392a36f381dcea2cd7ce28bea0a581a6e776d1e9",
+        "uploadRequestedAt": "2026-12-26T04:28:55.272Z",
+        "videoId": "7gJgkj3AzRw",
+        "processedAt": "2026-12-26T04:29:43.625Z",
+        "thumbnailRequestedAt": "2026-12-26T04:29:44.531Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/default.jpg?sqp=CJyDvdkG&rs=AOn4CLDmMfLW33Y8Yhsp9RYvAgCDphpLGQ",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/mqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLAJp06MNctIBn47R3EUkWQJCpRNlQ",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/hqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLCaRTm-_n9n-Df3OkXqQA1wo7eJhA",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/sddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLCAEf_KBNCdM7htnYDGK1JJ8Aq7rg",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/maxresdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLAgUaSwLAThuBkMEY0IPJ3C7X2Hvg",
+          "https://i9.ytimg.com/vi/7gJgkj3AzRw/fhddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLBZqQa51xBKKbagwPHcFklSZDLOXg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T04:29:47.824Z",
+        "scheduleRequestedAt": "2026-12-26T04:29:51.174Z",
+        "scheduleAt": "2027-04-30T12:15:00+09:00",
+        "scheduledVerifiedAt": "2026-12-26T04:29:54.701Z"
+      },
+      "platform": {
+        "id": "7gJgkj3AzRw",
+        "url": "https://www.youtube.com/watch?v=7gJgkj3AzRw",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T04:29:47.824Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform",
@@ -1877,8 +1948,81 @@
       "work": "c1-sanmon-fukushu",
       "account": "youtube:main",
       "format": "longform",
-      "status": "draft",
-      "copy": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/youtube.json#longform"
+      "status": "scheduled",
+      "copy": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/youtube.json#longform",
+      "media": {
+        "cover": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/cover",
+        "scene-001": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-001",
+        "scene-002": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-002",
+        "scene-003": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-003",
+        "scene-004": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-004",
+        "scene-005": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-005",
+        "scene-006": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-006",
+        "scene-007": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-007",
+        "scene-008": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-008",
+        "scene-009": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-009",
+        "scene-010": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-010",
+        "video": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/video",
+        "subtitles": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/subtitles",
+        "preview": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/preview",
+        "scene-sheet": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-sheet",
+        "preview-metrics": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/preview-metrics",
+        "scene-011": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-011",
+        "scene-012": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-012",
+        "contact-sheet": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/contact-sheet"
+      },
+      "publishAt": "2027-06-11T12:15:00+09:00",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T04:10:14.371Z",
+          "digest": "685a97efe435d8af600818529cde1a9c5802ce1691e3f3e65347c603ac6a15cb"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T04:10:14.371Z",
+        "contentSha256": "09cf43c52b92e00767480ae8b013d900f61fcdf33800e340f153b76e5ec1fcc4"
+      },
+      "times": {
+        "rendered": "2026-12-26T04:25:20.847Z",
+        "uploaded": "2026-12-26T04:49:59.707Z",
+        "scheduled": "2026-12-26T04:50:09.485Z"
+      },
+      "delivery": {
+        "inputSha256": "4f8ad44fdf925913de071a465bad6f9e12104a5215ee5e46ddd7fc11ad6424ee",
+        "marker": "dn-single-02ae52759d6fe072b2900e541300f5e64e8c0349",
+        "uploadRequestedAt": "2026-12-26T04:30:54.121Z",
+        "videoId": "FsyjrlZDSIc",
+        "processedAt": "2026-12-26T04:49:58.883Z",
+        "thumbnailRequestedAt": "2026-12-26T04:49:59.755Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/FsyjrlZDSIc/default.jpg?sqp=CPiOvdkG&rs=AOn4CLAN8y5A5pgGox-C3rh3X0acXqbvNQ",
+          "https://i9.ytimg.com/vi/FsyjrlZDSIc/mqdefault.jpg?sqp=CPiOvdkG&rs=AOn4CLCL8iEN65SEBrXqq1lelxR2G-bBLw",
+          "https://i9.ytimg.com/vi/FsyjrlZDSIc/hqdefault.jpg?sqp=CPiOvdkG&rs=AOn4CLATZx6CootryQ3XOdbouC8XJ3WrhQ",
+          "https://i9.ytimg.com/vi/FsyjrlZDSIc/sddefault.jpg?sqp=CPiOvdkG&rs=AOn4CLCA4UzF_ckopMZ3_Jzd-JHFGwvHUA",
+          "https://i9.ytimg.com/vi/FsyjrlZDSIc/maxresdefault.jpg?sqp=CPiOvdkG&rs=AOn4CLDI2LvpcLQ3xtmU3DrIS8whLMm-Hw",
+          "https://i9.ytimg.com/vi/FsyjrlZDSIc/fhddefault.jpg?sqp=CPiOvdkG&rs=AOn4CLBoCDAYHULc0FwPlMoetFSkLL1piA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T04:50:04.861Z",
+        "scheduleRequestedAt": "2026-12-26T04:50:05.852Z",
+        "scheduleAt": "2027-06-11T12:15:00+09:00",
+        "scheduledVerifiedAt": "2026-12-26T04:50:09.485Z"
+      },
+      "platform": {
+        "id": "FsyjrlZDSIc",
+        "url": "https://www.youtube.com/watch?v=FsyjrlZDSIc",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T04:50:04.861Z"
+      }
     },
     {
       "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform",
@@ -1969,8 +2113,79 @@
       "work": "c1-tensaku-zengo-jitsuen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "draft",
-      "copy": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.json#longform"
+      "status": "scheduled",
+      "copy": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.json#longform",
+      "media": {
+        "cover": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/cover",
+        "scene-001": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-001",
+        "scene-002": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-002",
+        "scene-003": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-003",
+        "scene-004": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-004",
+        "scene-005": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-005",
+        "scene-006": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-006",
+        "scene-007": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-007",
+        "scene-008": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-008",
+        "scene-009": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-009",
+        "scene-010": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-010",
+        "video": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/video",
+        "subtitles": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/subtitles",
+        "preview": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/preview",
+        "scene-sheet": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-sheet",
+        "preview-metrics": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/preview-metrics",
+        "contact-sheet": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/contact-sheet"
+      },
+      "publishAt": "2027-04-02T12:15:00+09:00",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T04:10:13.192Z",
+          "digest": "dce2572576bff53f9c0fb2992165e4d9e213e3b7b3f9fb35b90476458f1cef42"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T04:10:13.192Z",
+        "contentSha256": "62dfa3fd99a34d64e0309c12ce3d85532cfd4e7f3b6375a64da4aff0f1643047"
+      },
+      "times": {
+        "rendered": "2026-12-26T04:25:12.207Z",
+        "uploaded": "2026-12-26T04:27:23.354Z",
+        "scheduled": "2026-12-26T04:27:31.118Z"
+      },
+      "delivery": {
+        "inputSha256": "df5d36f45401f77342e1af77bd4cd82f08ccf838af4b8bc19f1968ed26806028",
+        "marker": "dn-single-af032e74c497defad4c68b4b88d375257236a15b",
+        "uploadRequestedAt": "2026-12-26T04:26:39.866Z",
+        "videoId": "mfJl4o18wqo",
+        "processedAt": "2026-12-26T04:27:22.788Z",
+        "thumbnailRequestedAt": "2026-12-26T04:27:23.407Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/default.jpg?sqp=CJyDvdkG&rs=AOn4CLDe-khQYPERPVESllr99ZxkdFT4Bg",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/mqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLCn1FRkbWgb6-wze3xKgezCkNy4xg",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/hqdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLAeG1FaLWiFRJqoRA71ihVdTu0Uqw",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/sddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLDz3BD_whbqwuHkxGceSoTd1UDpNg",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/maxresdefault.jpg?sqp=CJyDvdkG&rs=AOn4CLBTeXUXwkEmM2h-O0RaC1g_VXkI8w",
+          "https://i9.ytimg.com/vi/mfJl4o18wqo/fhddefault.jpg?sqp=CJyDvdkG&rs=AOn4CLDUMQmRYla_qbXjqJ-MGCafUmr5sQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T04:27:26.761Z",
+        "scheduleRequestedAt": "2026-12-26T04:27:27.650Z",
+        "scheduleAt": "2027-04-02T12:15:00+09:00",
+        "scheduledVerifiedAt": "2026-12-26T04:27:31.118Z"
+      },
+      "platform": {
+        "id": "mfJl4o18wqo",
+        "url": "https://www.youtube.com/watch?v=mfJl4o18wqo",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T04:27:26.761Z"
+      }
     },
     {
       "id": "civil-construction-1/civil-license-ladder-order/youtube.longform",
