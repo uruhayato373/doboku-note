@@ -142,6 +142,7 @@
       "loginUrl": "https://x.com/login",
       "checkUrl": "https://x.com/home",
       "accountConfigPath": "config/x-account.json",
+      "statusHeaded": true,
       "sessionMode": "profile",
       "interactiveLoginRequired": true,
       "notes": "x.com は datacenter IP からボット確認の挑戦ページになる（2026-09-21）ため、読み取り・投稿とも運営者の Mac で行う。",
