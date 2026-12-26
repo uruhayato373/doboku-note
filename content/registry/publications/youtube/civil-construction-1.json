@@ -87,7 +87,7 @@
       "work": "c1-enshu-insatsu-tsukaikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.json#longform",
       "media": {
         "cover": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/cover",
@@ -121,6 +121,9 @@
         "by": "policy",
         "at": "2026-12-26T04:10:13.756Z",
         "contentSha256": "aee32cf5f3ecf029159f5e707cffc7d1b57706f72eafd9ce7e9b370504128306"
+      },
+      "times": {
+        "rendered": "2026-12-26T04:25:17.598Z"
       }
     },
     {
@@ -1910,7 +1913,7 @@
       "work": "c1-sanmon-fukushu",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/youtube.json#longform",
       "media": {
         "cover": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/cover",
@@ -1946,6 +1949,9 @@
         "by": "policy",
         "at": "2026-12-26T04:10:14.371Z",
         "contentSha256": "09cf43c52b92e00767480ae8b013d900f61fcdf33800e340f153b76e5ec1fcc4"
+      },
+      "times": {
+        "rendered": "2026-12-26T04:25:20.847Z"
       }
     },
     {
@@ -2037,7 +2043,7 @@
       "work": "c1-tensaku-zengo-jitsuen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.json#longform",
       "media": {
         "cover": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/cover",
@@ -2071,6 +2077,9 @@
         "by": "policy",
         "at": "2026-12-26T04:10:13.192Z",
         "contentSha256": "62dfa3fd99a34d64e0309c12ce3d85532cfd4e7f3b6375a64da4aff0f1643047"
+      },
+      "times": {
+        "rendered": "2026-12-26T04:25:12.207Z"
       }
     },
     {
