@@ -979,16 +979,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-1303] pre-commit の unit-tests ゲートが大きいマージのときだけ content-theme のテストで落ちる
-タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-11-25] [待ち:観測] [再開:pre-commit の unit-tests で content-theme のテストが次に落ちたとき。落ちなければ見送りを諮る（確認 2027-01-31）]
-
-優先見積: 収益1 工数4 249ファイル規模の並列実行でだけ出る失敗の再現から始める
-
-**起点**: 2026-11-25、PR #1722 の衝突をマージで解いて commit しようとしたら、pre-commit の `unit-tests` ゲートで `tests/content-theme.test.mjs` の「実際の note の記事はすべてテーマに分類できる」が 2 回続けて落ちた。マージで develop の変更も含めて 249 ファイルが stage され、検査 24 本を並べて回した場面。同じテストの組（16 ファイル）を単独で回すと、worktree でも develop でも通った（pass 195）。PR は 1 コミットを develop に載せ直して避け、マージ済み。
-
-**残り**: 並列で回る別のゲートが `content/note/` に一時ファイルを作る、などの競合を疑う。`node scripts/pre-commit-ci-gates.mjs` を 249 ファイル規模の staged で再現し、どのゲートと同時に走ると落ちるかを特定して直す。落ちたときの assert の中身（unclassified の一覧）をゲートの出力に残せていないので、まずそれを出す。
-
-**完了条件**: 大きいマージの staged でも `pre-commit-ci-gates` の unit-tests が単独実行と同じ結果になる（再現手順つきの回帰テスト）。
 
 
 

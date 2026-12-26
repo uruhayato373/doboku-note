@@ -24810,6 +24810,44 @@
       "note": "2026-12-26: 優先の6本・3パックの収録・無料の予想記事まで公開済み。残りは承認済みの枠での直前期の告知だけ",
       "verification": null,
       "commit": "90b3ec4917f2"
+    },
+    {
+      "id": "DN-1303",
+      "at": "2026-12-26",
+      "task": "pre-commit の unit-tests ゲートが大きいマージのときだけ content-theme のテストで落ちる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-25",
+      "executor": "Claude Code",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "resumed",
+      "note": "原因を特定し修正が develop に入ったため再開",
+      "verification": null,
+      "commit": "5305423e9a1a",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1303",
+      "at": "2026-12-26",
+      "task": "pre-commit の unit-tests ゲートが大きいマージのときだけ content-theme のテストで落ちる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-11-25",
+      "executor": "Claude Code",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 2117 を統合。原因は試験が実物の note 原稿の置き場に一時フォルダを作ること。修正前 3/3 失敗、修正後 3/3 合格、CI 合格",
+      "commit": "5305423e9a1a",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/add-note-utm-split.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
