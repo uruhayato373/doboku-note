@@ -54,10 +54,10 @@ export async function run({ argv = [], quiet = false, root = REPO_ROOT } = {}) {
   }
 
   out.log(`\n🔄 X status sync ${DRY ? "[DRY RUN]" : ""} — ${NOW.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })}`);
-  out.log("📡 X 予約キューをダンプ中（Playwright、ヘッドレス）...");
+  out.log(`📡 X 予約キューをダンプ中（Playwright・画面${quiet ? "なし" : "あり"}）...`);
   let snippets, queueRows;
   try {
-    const snapshot = await readScheduledQueue({ root: ROOT });
+    const snapshot = await readScheduledQueue({ root: ROOT, headless: quiet }); // セッション開始時（quiet）は画面を開かない
     queueRows = snapshot.rows;
     snippets = new Set(snapshot.rows.flatMap(r => r.text.split("\n").map(s => s.trim()).filter(Boolean)));
     out.log(`   キュー取得: ${snippets.size} 行`);
