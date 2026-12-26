@@ -10,7 +10,7 @@ export default function ClearRecords({ onClear }: { onClear: () => void }) {
     <div className="mt-6 flex flex-wrap items-center gap-3 text-px-12 text-(--ink-muted)">
       {confirming ? (
         <>
-          <span>間違えた問題・累計・完了回数を消します。元に戻せません。</span>
+          <span>間違えた問題・累計・完了回数・復習の予定・中断した3問を消します。元に戻せません。</span>
           <Button
             variant="soft"
             onClick={() => {

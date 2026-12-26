@@ -1,0 +1,48 @@
+/* 練習用紙の印刷。用紙のある画面だけに効く（:has で限る） */
+@page quiz-sheet {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  /* 用紙とその親だけを残し、ヘッダー・フッター・広告・固定ボタンをすべて外す */
+  body:has([data-print-root]) *:not(:has([data-print-root])):not([data-print-root]):not([data-print-root] *) {
+    display: none !important;
+  }
+
+  body:has([data-print-root]) *:has([data-print-root]) {
+    display: block !important;
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    background: #fff !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  [data-print-root] {
+    page: quiz-sheet;
+    background: #fff;
+  }
+
+  [data-print-root] * {
+    color: #000 !important;
+    background: transparent !important;
+    border-color: #666 !important;
+  }
+
+  [data-print-root] ins.adsbygoogle,
+  [data-print-root] .google-auto-placed {
+    display: none !important;
+  }
+
+  [data-print-root] tr {
+    break-inside: avoid;
+  }
+
+  [data-print-answers] {
+    break-before: page;
+  }
+}
