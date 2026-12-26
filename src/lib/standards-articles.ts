@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { getStandardDocument, type StandardDocument } from '@/lib/standards';
 import { getSiteAssetR2Url } from '@/lib/r2-image-loader';
 import { chapterPreambleText, sectionPageMarkdown, splitChapterBySection } from '@/lib/standards-section-split.mjs';
+export { standardSectionPageRange } from '@/lib/standards-section-split.mjs';
 import { standardBookLabel } from '@/lib/standards-chapter-labels';
 import comparisonJson from '@/../content/site/standards-articles/comparison.json';
 import { standardsChapterPath, standardsSectionPath } from '@/lib/route-paths';
@@ -215,16 +216,6 @@ export function getStandardChapterSection(
   const lines = split.sections.find((entry) => entry.number === sectionNumber)?.lines;
   if (!lines) return null;
   return { document, chapter, section, index, markdown: sectionPageMarkdown(lines) };
-}
-
-/**
- * 節が原本の何ページにわたるか。manifest の lastPage は最後の見出しのページなので、
- * 表示は「次の節の始まるページ」（同じページで切り替わることがある）か章の最終ページまでとする。
- */
-export function standardSectionPageRange(chapter: StandardChapter, index: number): { first: number; last: number } {
-  const first = chapter.sections[index]?.firstPage ?? chapter.firstPage;
-  const next = chapter.sections[index + 1];
-  return { first, last: next ? next.firstPage : chapter.lastPage };
 }
 
 export function standardChapterPath(

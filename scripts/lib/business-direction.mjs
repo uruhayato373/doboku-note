@@ -89,6 +89,10 @@ export function currentRecords(rows, kind) {
   const replaced = new Set(rows.map(r => r.supersedes).filter(Boolean));
   return rows.filter(r => r.kind === kind && !replaced.has(r.file)).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
+/** その期間の初日に適用中の目標（訂正済みを除いた最新）。無ければ undefined（達成の判定をしない） */
+export function applicableTarget(history, qualification, metric, startDate) {
+  return currentRecords(history, 'target').find(t => t.qualification === qualification && t.metric === metric && t.effectiveDate <= startDate);
+}
 export function validateRecord(record, config, history = [], now = new Date()) {
   const r = record, scopes = ['all', ...config.qualifications.map(q => q.id)];
   required(['measurement', 'review', 'target', 'snapshot'].includes(r.kind), '記録種別が不正です');
@@ -520,7 +524,7 @@ export function buildReport(root, period = reviewPeriod('weekly'), now = new Dat
     const measured = observations.find(r => r.qualification === qualification && (r.subject === 'aggregate' || r.subject === metric.id) && samePeriod(r.period, period) && Object.hasOwn(r.values, metric.id));
     const auto = sources.find(r => r.qualification === qualification && r.metric === metric.id && samePeriod(r.period, period));
     const fact = measured ? { value: measured.values[metric.id], source: measured.file, coverage: measured.coverage, note: measured.source } : auto;
-    const target = currentRecords(history, 'target').find(t => t.qualification === qualification && t.metric === metric.id && t.effectiveDate <= period.startDate);
+    const target = applicableTarget(history, qualification, metric.id, period.startDate);
     const elsewhere = [...new Set(sources.filter(r => r.qualification === qualification && r.metric === metric.id && r.value != null && !samePeriod(r.period, period)).map(r => `${r.period.startDate}〜${r.period.endDate}`))];
     const missingNote = elsewhere.length ? `この期間の集計はありません。${elsewhere.join('・')} の値は別期間の既存計測に表示し、この期間へ按分・換算しません。` : 'この資格・指標・期間の集計は未取得です。';
     // 欠測の理由（管理画面が「—」の代わりに出す）: 取得元は読めたが値を確定できない／別の期間の値しか無い／誰が値を入れる指標か

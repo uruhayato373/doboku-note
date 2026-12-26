@@ -97,7 +97,7 @@ test('note-status（毎週）はレビューより前・ブラウザ不要・題
   const exits = audit.commands.map(() => 0);
   assert.equal(stageStatus(audit, exits.map((e, i) => (i === mags ? 2 : e))), 'warn');
   assert.equal(stageStatus(audit, exits.map((e, i) => (i === mags ? 1 : e))), 'failed');
-  assert.equal(stageStatus(audit, exits.map((e, i) => (i === 0 ? 1 : e)), ['✗ 検査不成立: 10本中9本が取得失敗']), 'failed');
+  assert.equal(stageStatus(audit, exits.map((e, i) => (i === 0 ? 2 : e))), 'failed');
 });
 
 test('検算の理由は結論の行を拾う（案内の行で埋もれさせない）', () => {

@@ -150,6 +150,19 @@ export async function publishLive(
     report.reason = 'no-settings';
     return false;
   }
+  // 有料記事の設定画面には「有料エリア設定」がある。見えないまま「更新する」を押すと境界を確かめずに公開するので、
+  // 少し待って読み直し、それでも無ければ保存せず中断する（DN-1552）。
+  if (isPaid) {
+    const paidArea = page.getByRole('button', { name: '有料エリア設定' });
+    let found = (await paidArea.count()) > 0;
+    for (let i = 0; i < 4 && !found; i++) { await sleep(1500); found = (await paidArea.count()) > 0; }
+    if (!found) {
+      console.error('[5b] ABORT: 有料記事なのに「有料エリア設定」が見つからない。保存せず中断（paywall 保護）。');
+      report.reason = 'paid-area-missing';
+      await page.screenshot({ path: shot('nopaidarea') });
+      return false;
+    }
+  }
   if (onSettings && !(await onSettings(page))) {
     await page.screenshot({ path: shot('onsettings') });
     report.reason = report.reason || 'settings-step';
@@ -159,7 +172,7 @@ export async function publishLive(
   if (preserveLines) {
     const area = page.getByRole('button', { name: '有料エリア設定' });
     const trial = page.getByRole('button', { name: '試し読みエリアを設定', exact: true });
-    if (isPaid && await area.count()) {
+    if (isPaid) {
       await area.first().click();
       let hasLine = false;
       for (let i = 0; i < 8 && !hasLine; i++) { await sleep(1200); hasLine = await page.evaluate(() => /このラインより先を有料にする/.test(document.body.innerText || '')); }
