@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { authorHash, externalLinks, isoWeek, mergeCollected, normalizeImageUrls, statusIdFromHref, takeUntilKnown } from '../scripts/lib/x-bookmarks.mjs';
+import { parseHTML } from 'linkedom';
+import { authorHash, externalLinks, extractPosts, isoWeek, mergeCollected, normalizeImageUrls, postedAtFromId, statusIdFromHref, takeUntilKnown } from '../scripts/lib/x-bookmarks.mjs';
 import { hashUser } from '../scripts/lib/x-reply-candidates.mjs';
 import { XBookmarks } from '../scripts/lib/dataset-schemas.mjs';
 
@@ -66,4 +67,43 @@ test('型: 判定した行は要約・種類・理由・判定日が要り、採
   assert.equal(ok({ ...triaged, verdict: 'adopt' }), false);
   assert.equal(ok({ ...triaged, verdict: 'adopt', destination: { ledger: 'backlog', id: 'DN-1500' } }), true);
   assert.equal(ok({ ...triaged, verdict: 'adopt', destination: { ledger: 'backlog', id: 'X-1' } }), false);
+});
+
+test('投稿日時は投稿 ID から取る（画面の time から取っていた台帳の値と一致）', () => {
+  assert.equal(postedAtFromId('2132792799288529073'), '2026-12-15T11:00:03.000Z');
+});
+
+// 2026-12-26 の画面の形（data-testid と time が無く、引用は article の入れ子）を写した見本
+const NAME = '<a href="/me"><img></a><a href="/me"><div dir="auto">名前</div></a>';
+const FOOT = '<div role="group"><button><span dir="ltr">1</span></button></div>';
+const SCREEN = `
+<article>${NAME}<a href="/me/status/3">12月23日</a>
+  <div lang="ja" dir="auto">書き出し<a href="https://t.co/a">t.co/a</a><button>さらに表示</button></div>
+  <a href="https://t.co/card"><img src="https://pbs.twimg.com/card_img/1"></a>${FOOT}</article>
+<article>${NAME}<a href="/me/status/2">12月22日</a><div dir="auto">引用した本文</div>
+  <div role="link"><a href="/you/status/9"></a><article><div dir="auto">相手</div><div dir="auto">引用先の本文</div><img src="https://pbs.twimg.com/media/q"></article></div>${FOOT}</article>
+<article>${NAME}<a href="/me/status/1">12月4日</a><a href="/me/status/1"><div dir="auto">記事の題名</div><div dir="auto">記事の書き出し</div></a>${FOOT}</article>`;
+
+async function extract(known, onMore) {
+  const { document } = parseHTML(`<body>${SCREEN}</body>`);
+  for (const b of document.querySelectorAll('button')) if (b.textContent === 'さらに表示') b.addEventListener('click', () => onMore(b));
+  globalThis.document = document;
+  try { return await extractPosts(known); } finally { delete globalThis.document; }
+}
+
+test('新しい画面の投稿を読む: 全文を開き、引用先の URL と記事の題名を取る', async () => {
+  const [a, b, c, ...rest] = await extract([], (button) => { button.parentElement.append('続き'); button.remove(); });
+  assert.equal(rest.length, 0, '引用の中の article は投稿に数えない');
+  assert.deepEqual([a.href, a.text, a.truncated, a.quoteHref], ['/me/status/3', '書き出しt.co/a続き', false, null]);
+  assert.deepEqual([a.linkHrefs, a.cardHrefs], [['https://t.co/a'], ['https://t.co/card']]);
+  assert.deepEqual([b.href, b.text, b.quoteHref, b.images.length], ['/me/status/2', '引用した本文', '/you/status/9', 1]);
+  assert.deepEqual([c.href, c.text], ['/me/status/1', '記事の題名\n記事の書き出し']);
+});
+
+test('台帳にある投稿は「さらに表示」を開かず、開けなかった投稿は途中までと分かる', async () => {
+  let clicks = 0;
+  assert.equal((await extract(['3'], () => { clicks++; }))[0].truncated, true);
+  assert.equal(clicks, 0);
+  assert.equal((await extract([], () => { clicks++; }))[0].truncated, true);
+  assert.equal(clicks, 1);
 });

@@ -9,55 +9,28 @@
  * Usage:
  *   node scripts/x/x-sync-status.mjs          # sync + 表示
  *   node scripts/x/x-sync-status.mjs --dry    # 変更せず確認のみ
- *   node scripts/x/x-sync-status.mjs --dry --max-age-minutes 240
- *       # 前回の完走（state.x-sync-last-run）が 240 分以内で、queued の不在が無かったなら Playwright を起動せず終わる。
- *       # SessionStart はこれで呼ぶ（毎セッション x.com をログイン済みプロファイルで開いて 9.6 秒掛かっていた・DN-0688）
  *   npm run x-sync-status
  */
 import { readScheduledQueue, isTweetInQueue } from "../lib/x-scheduled-queue.mjs";
 import { createOutput, isCliEntry, runAsCli } from "../lib/cli-run.mjs";
 import { REPO_ROOT } from "../lib/repository-paths.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
-import { datasetPath } from "../lib/datasets.mjs";
-import { readJsonIf, writeJson } from "../lib/json-io.mjs";
 import { loadXPosts } from "../lib/registry-x-store.mjs";
 import { upsertPublications } from "../lib/content-registry-write.mjs";
 
-const LAST_RUN = datasetPath("state.x-sync-last-run");
-
-/**
- * 前回の完走記録が TTL 内なら true。queued の不在（予約が消えている）を見つけた回は鮮度とみなさず、
- * 次のセッションでも Playwright を起動して警告を出し直す。
- */
-export function isSyncFresh(marker, nowMs, maxAgeMinutes) {
-  if (!marker || !Number.isFinite(maxAgeMinutes) || maxAgeMinutes <= 0) return false;
-  const t = Date.parse(marker.syncedAt);
-  if (!Number.isFinite(t) || t > nowMs) return false;
-  if (marker.missingFromQueue > 0) return false;
-  return nowMs - t <= maxAgeMinutes * 60_000;
-}
-
 // ── main ────────────────────────────────────────────────────────────────────
-// session-start.mjs は import して run({ argv: ['--dry'], quiet: true, root }) を呼ぶ（DN-0236・子の node を立てない）
 export async function run({ argv = [], quiet = false, root = REPO_ROOT } = {}) {
   const out = createOutput({ quiet });
   const ROOT = root;
-  const flags = parseCliArgs({ dry: { type: "boolean" }, "max-age-minutes": { type: "integer" } }, argv);
+  const flags = parseCliArgs({ dry: { type: "boolean" } }, argv);
   const DRY = flags.dry;
   const NOW = new Date();
 
-  const marker = readJsonIf(ROOT, LAST_RUN);
-  if (isSyncFresh(marker, NOW.getTime(), flags.maxAgeMinutes)) {
-    const ago = Math.round((NOW.getTime() - Date.parse(marker.syncedAt)) / 60_000);
-    out.log(`⏭ X status sync: 前回 ${ago} 分前に完走（TTL ${flags.maxAgeMinutes} 分内・キュー ${marker.queueRows ?? "?"} 行・不在 0）。Playwright は起動しない`);
-    return out.result(0);
-  }
-
   out.log(`\n🔄 X status sync ${DRY ? "[DRY RUN]" : ""} — ${NOW.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo" })}`);
-  out.log(`📡 X 予約キューをダンプ中（Playwright・画面${quiet ? "なし" : "あり"}）...`);
+  out.log(`📡 X 予約キューをダンプ中（Playwright・画面あり）...`);
   let snippets, queueRows;
   try {
-    const snapshot = await readScheduledQueue({ root: ROOT, headless: quiet }); // セッション開始時（quiet）は画面を開かない
+    const snapshot = await readScheduledQueue({ root: ROOT });
     queueRows = snapshot.rows;
     snippets = new Set(snapshot.rows.flatMap(r => r.text.split("\n").map(s => s.trim()).filter(Boolean)));
     out.log(`   キュー取得: ${snippets.size} 行`);
@@ -134,9 +107,6 @@ export async function run({ argv = [], quiet = false, root = REPO_ROOT } = {}) {
     unconfirmedList.forEach(p => out.log(`  ⚠ ${p.at?.slice(0, 16)}  ${p.title}`));
   }
   out.log();
-
-  // 完走の記録（台帳とは別の state。--dry でも書く＝次のセッションの TTL 判定に使う）
-  writeJson(ROOT, LAST_RUN, { schemaVersion: 1, syncedAt: NOW.toISOString(), dry: DRY, queueRows: queueRows.length, missingFromQueue, unconfirmed, queued });
 
   return out.result(missingFromQueue > 0 ? 1 : 0);
 }

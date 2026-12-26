@@ -118,6 +118,7 @@ const PlaywrightAuthProfiles = z
           checkUrl: z.url(),
           accountConfigPath: relPath.nullable(),
           sessionMode: z.enum(['profile', 'profile-plus-state', 'same-process']),
+          statusHeaded: z.literal(true).optional().describe('auth:status でも画面を出す（画面を出さない Chrome に HTTP エラーを返すサービス）'),
           interactiveLoginRequired: z.boolean(),
           notes: text,
           collectors: z

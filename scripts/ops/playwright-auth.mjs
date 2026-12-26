@@ -400,7 +400,7 @@ export async function statusAuthService(context = {}, service) {
     try {
       if (!context.skipSharedImport) importSharedState(service, options);
       if (!existsSync(resolveProfileDir(service, options))) return record({ status: 'expired', reason: 'profile未作成' });
-      opened = await openAuthContext(service, context, false);
+      opened = await openAuthContext(service, context, loadAuthRegistry({ cwd: repoRoot }).services[service].statusHeaded === true);
       await opened.page.goto(adapter.checkUrl, { waitUntil: 'domcontentloaded', timeout: context.timeoutMs ?? 60000 });
       const result = await pollAuthStatus(
         async () => classifyAuthSnapshot(adapter, await captureAuthSnapshot(service, opened.page)),

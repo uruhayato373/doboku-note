@@ -12,13 +12,14 @@
  * 罠:
  *   - リポジトリは公開。台帳には投稿 ID・相手のハッシュ・Drive の置き場だけを書く（ブックマークは X 上でも本人にしか見えない）
  *   - X はブックマークした日時を出さないので、取り込んだ ISO 週で代える
+ *   - X は画面を出さない Chrome に HTTP エラーを返す（2026-12-26 実測）ので、画面を出して動かす
  *   - 凍結対策で、毎週は台帳にある ID に届いた所で止める（--all は初回だけ）
  *
  * usage:
  *   node scripts/x/x-bookmarks-collect.mjs             台帳にある ID に届くまで（新しい分だけ）
  *   node scripts/x/x-bookmarks-collect.mjs --all       最後まで遡り、台帳に無い分を全部（初回）
  *   node scripts/x/x-bookmarks-collect.mjs --dry-run   集めて件数を出すだけ（保存しない）
- *   --limit N  取り込む件数の上限（試走用） / --headed  画面を出す
+ *   --limit N  取り込む件数の上限（試走用）
  *
  * exit: 0 = 成功（新着 0 件を含む） / 1 = 未ログイン・別アカウント・Drive が無い・取得失敗
  */
@@ -36,44 +37,26 @@ import { resolveProfileDir } from '../lib/playwright-auth-profile.mjs';
 import { leanContextOptions } from '../lib/playwright-launch.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { sleep } from '../lib/sleep.mjs';
-import { externalLinks, isoWeek, mergeCollected, normalizeImageUrls, statusIdFromHref, takeUntilKnown } from '../lib/x-bookmarks.mjs';
+import { externalLinks, extractPosts, isoWeek, mergeCollected, normalizeImageUrls, postedAtFromId, statusIdFromHref, takeUntilKnown } from '../lib/x-bookmarks.mjs';
+import { assertAccount } from '../lib/x-ui.mjs';
 
 const DRIVE_BASE = 'Xブックマーク';
 const PAGE_TEXT_MAX = 30000;
-const flags = parseCliArgs({ all: { type: 'boolean' }, 'dry-run': { type: 'boolean' }, limit: { type: 'integer' }, headed: { type: 'boolean' } });
+const flags = parseCliArgs({ all: { type: 'boolean' }, 'dry-run': { type: 'boolean' }, limit: { type: 'integer' } });
 const LIMIT = flags.limit ?? Infinity;
 const log = (msg) => console.log(`[x-bookmarks] ${msg}`);
 
 /** ブックマークのページを下へ送りながら、見えた投稿を上から順に集める */
 async function scrapeBookmarks(page, known, handle) {
+  // 2026-12 から /i/history の「ブックマーク」のタブへ転送される
   await page.goto('https://x.com/i/bookmarks', { waitUntil: 'domcontentloaded' });
-  const account = page.locator('[data-testid="SideNav_AccountSwitcher_Button"]').first();
-  await account.waitFor({ state: 'visible', timeout: 20000 }).catch(() => {});
-  const accountText = await account.innerText().catch(() => '');
-  if (!accountText.split(/\s+/).includes(`@${handle}`)) {
-    throw new Error(`@${handle} でログインしていない（画面: ${accountText.replace(/\s+/g, ' ').slice(0, 60) || 'なし'}）。npm run auth:login -- --service x で入り直す`);
-  }
+  await assertAccount(page, handle);
+  await page.getByRole('tab', { name: /ブックマーク/, selected: true }).waitFor({ state: 'visible', timeout: 20000 });
   await sleep(4000);
   const seen = new Map();
   let stale = 0;
   for (let i = 0; i < 400 && stale < 8; i++) {
-    const batch = await page.evaluate(() =>
-      [...document.querySelectorAll('article[data-testid="tweet"]')].map((art) => {
-        const time = art.querySelector('time');
-        const link = time ? time.closest('a[href*="/status/"]') : null;
-        const text = art.querySelector('[data-testid="tweetText"]');
-        const quote = [...art.querySelectorAll('div[role="link"]')].find((el) => el.querySelector('[data-testid="tweetText"], img[src*="pbs.twimg.com/media/"]'));
-        return {
-          href: link ? link.getAttribute('href') : null,
-          postedAt: time ? time.getAttribute('datetime') : null,
-          text: text ? text.innerText : '',
-          linkHrefs: text ? [...text.querySelectorAll('a[href]')].map((a) => a.href) : [],
-          cardHrefs: [...art.querySelectorAll('[data-testid="card.wrapper"] a[href]')].map((a) => a.href),
-          images: [...art.querySelectorAll('img[src*="pbs.twimg.com/media/"]')].map((img) => img.src),
-          hasQuote: Boolean(quote),
-        };
-      }),
-    );
+    const batch = await page.evaluate(extractPosts, [...known, ...seen.keys()]);
     const before = seen.size;
     for (const b of batch) {
       const sid = statusIdFromHref(b.href);
@@ -81,7 +64,7 @@ async function scrapeBookmarks(page, known, handle) {
     }
     stale = seen.size === before ? stale + 1 : 0;
     if (!flags.all && [...seen.keys()].some((id) => known.has(id))) break;
-    await page.evaluate(() => window.scrollBy(0, 1800));
+    await page.evaluate(() => window.scrollBy(0, 900));
     await sleep(2200);
   }
   return [...seen.values()];
@@ -108,25 +91,18 @@ async function captureLink(context, href, dir) {
   }
 }
 
-/** 引用している先の投稿を開き、URL・本文・リンク・画像を取る（ブックマークの一覧では引用先の URL が出ない） */
-async function captureQuote(context, url) {
+/** 引用している先の投稿を開き、本文の全文・リンク・画像を取る（一覧では途中までしか出ない）。読めなければ null */
+async function captureQuote(context, quoteHref) {
+  const sid = statusIdFromHref(quoteHref);
+  if (!sid) return null;
   const page = await context.newPage();
+  const url = `https://x.com${quoteHref}`;
   try {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
-    await sleep(5000);
-    const block = page.locator('article[data-testid="tweet"]').first().locator('div[role="link"]')
-      .filter({ has: page.locator('[data-testid="tweetText"], img[src*="pbs.twimg.com/media/"]') }).first();
-    if ((await block.count()) === 0) return null;
-    await block.click();
-    await page.waitForURL(/\/status\/\d+/, { timeout: 15000 }).catch(() => {});
-    await sleep(4000);
-    const sid = statusIdFromHref(new URL(page.url()).pathname);
-    if (!sid) return null;
-    const art = page.locator('article[data-testid="tweet"]').first();
-    const text = await art.locator('[data-testid="tweetText"]').first().innerText().catch(() => '');
-    const hrefs = await art.locator('[data-testid="tweetText"] a[href], [data-testid="card.wrapper"] a[href]').evaluateAll((as) => as.map((a) => a.href));
-    const images = await art.locator('img[src*="pbs.twimg.com/media/"]').evaluateAll((is) => is.map((i) => i.src));
-    return { url: `https://x.com/${sid.author}/status/${sid.id}`, author: sid.author, text, hrefs, images };
+    await page.locator('article').first().waitFor({ state: 'visible', timeout: 15000 });
+    await sleep(3000);
+    const post = (await page.evaluate(extractPosts, [])).find((b) => statusIdFromHref(b.href)?.id === sid.id);
+    return post ? { url, author: sid.author, text: post.text, hrefs: [...post.linkHrefs, ...post.cardHrefs], images: post.images } : null;
   } catch {
     return null;
   } finally {
@@ -158,7 +134,7 @@ async function main() {
   if (vault && !vault.root) throw new Error(vault.reason);
 
   const context = await chromium.launchPersistentContext(resolveProfileDir('x', { cwd: REPO_ROOT, repoRoot: REPO_ROOT }), leanContextOptions({
-    headless: !flags.headed, channel: 'chrome', viewport: { width: 1280, height: 1000 },
+    headless: false, channel: 'chrome', viewport: { width: 1280, height: 1000 },
     locale: 'ja-JP', timezoneId: 'Asia/Tokyo', args: ['--disable-blink-features=AutomationControlled'],
   }));
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'x-bookmarks-'));
@@ -169,6 +145,7 @@ async function main() {
     const targets = fresh.slice(0, LIMIT);
     log(`画面で見えた ${seen.length} 件 / 台帳に無い ${fresh.length} 件 / 取り込む ${targets.length} 件`);
     if (seen.length === 0 && known.size > 0) throw new Error('ブックマークを 1 件も読めなかった（画面の形が変わった可能性。台帳は書かない）');
+    log(`引用 ${targets.filter((b) => b.quoteHref).length} 件 / 本文なし ${targets.filter((b) => !b.text).length} 件 / 本文が途中まで ${targets.filter((b) => b.truncated).length} 件`);
     if (flags.dryRun || targets.length === 0) return;
 
     const date = todayJst();
@@ -179,7 +156,8 @@ async function main() {
       const dir = path.join(work, b.id);
       fs.mkdirSync(path.join(dir, 'images'), { recursive: true });
       const url = `https://x.com/${b.author}/status/${b.id}`;
-      const quote = b.hasQuote ? await captureQuote(context, url) : null;
+      const postedAt = postedAtFromId(b.id);
+      const quote = b.quoteHref ? await captureQuote(context, b.quoteHref) : null;
       const images = normalizeImageUrls([...b.images, ...(quote?.images ?? [])]);
       for (const [i, src] of images.entries()) {
         const res = await context.request.get(src).catch(() => null);
@@ -190,12 +168,12 @@ async function main() {
       for (const [i, href] of links.entries()) linkedUrls.push(await captureLink(context, href, path.join(dir, 'links', String(i + 1))));
       if (quote) linkedUrls.unshift(quote.url);
       fs.writeFileSync(path.join(dir, 'post.json'), JSON.stringify({
-        id: b.id, url, author: b.author, postedAt: b.postedAt, text: b.text,
+        id: b.id, url, author: b.author, postedAt, text: b.text,
         quote: quote && { url: quote.url, author: quote.author, text: quote.text },
         images, linkedUrls: [...new Set(linkedUrls)], collectedAt: new Date().toISOString(),
       }, null, 1));
-      collected.push({ id: b.id, author: b.author, postedAt: b.postedAt, driveFolder: `${driveRel}/${b.id}` });
-      log(`${b.id} 画像 ${images.length} / リンク ${links.length}${quote ? ' / 引用あり' : ''}`);
+      collected.push({ id: b.id, author: b.author, postedAt, driveFolder: `${driveRel}/${b.id}` });
+      log(`${b.id} 画像 ${images.length} / リンク ${links.length}${quote ? ' / 引用あり' : ''}${b.quoteHref && !quote ? ' / 引用先は読めず' : ''}${b.truncated ? ' / 本文は途中まで' : ''}`);
     }
 
     const copied = copyToDrive(work, path.join(vault.root, driveRel));
