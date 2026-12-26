@@ -4,14 +4,14 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **103**（更新: 2026-12-26）
+パック数: **104**（更新: 2026-12-26）
 
 ## 1級土木施工管理技士（26）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `c1-after-ichiji-niji-junbi` | 1級土木｜第一次検定のあとにやる二次の準備 | 第一次検定のあと、第二次検定の準備を何から始めればよいか分からず、参考書を読み進めて書く材料が決まらない | roadmap | 公開 | 台本/構成 | `civil-1-niji-marugoto-pack` |
-| `c1-enshu-insatsu-tsukaikata` | 1級土木 一次｜無料演習と印刷する練習用紙の使い方 | 画面で解くと流し読みになりがちで、紙に書いて解き直す用意に手間がかかる | howto | 未登録 | 台本/構成 | `site-article` |
+| `c1-enshu-insatsu-tsukaikata` | 1級土木 一次｜無料演習と印刷する練習用紙の使い方 | 画面で解くと流し読みになりがちで、紙に書いて試す用意に手間がかかる | howto | 予約 | 台本/構成 | `site-article` |
 | `c1-ichiji-derujun-tokuten` | 1級土木 第一次検定｜分野ごとの出題数から逆算する、46問の取り方 | 一次の範囲が広すぎて、どこから手をつけ、どこを捨ててよいのかが分からない | exam-point | レビュー | 台本/構成 | `civil-1-ichiji-pack` |
 | `c1-ichiji-quiz-houki` | 1級土木 第一次検定｜法規の一問一答20問（聞き流し） | 法規の条文の数字が似ていて、覚えたつもりでも選択肢で迷う | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-juken-junjo-2027` | 1級土木｜2027 年度の受検の順序 | 2027 年度に1級土木を受けたいが、申込・第一次検定・第二次検定の時期と、それに合わせて何をどの順で準備すればよいか分からない | roadmap | 公開 | 台本/構成 | `civil-1-ichiji-ronten` |
@@ -25,9 +25,9 @@
 | `c1-next-license-after-first` | 1級の次に取る資格 | 1級を取ったあと、技術士・RCCM・コンクリート診断士のどれを次に取るか、基準が分からず決められない | roadmap | 公開 | 台本/構成 | `site-article` |
 | `c1-next-pe-construction` | 1級土木に受かった人が技術士を受ける前に知ること｜同じ「記述」でも別の試験 | 1級の次に技術士（建設部門）を考えているが、経験記述の延長で書けるのか、何が違うのか分からない | roadmap | レビュー | 台本/構成 | `site-article` |
 | `c1-niji-muryo-moshi` | 1級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 二次の準備をしても、本番の形で解ける分野と解けない分野が自分で分からない | exam-point | 予約 | 台本/構成 | `civil-1-niji-marugoto-pack` |
-| `c1-sanmon-fukushu` | 1級土木 一次｜3問解いて復習の予定まで決める | 過去問を解いても、間違えた問題をいつ解き直すか決めないまま忘れる | howto | 未登録 | 台本/構成 | `site-article` |
+| `c1-sanmon-fukushu` | 1級土木 一次｜3問解いて復習の予定まで決める | 過去問を解いても、間違えた問題をいつ解き直すか決めないまま忘れる | howto | 予約 | 台本/構成 | `site-article` |
 | `c1-tensaku-nagare` | 1級・2級土木 経験記述の診断と添削｜返るものと申し込み方 | 下書きは書いたが、頼むと何が返ってくるのか分からず、申し込みをためらっている | diagnosis | 予約 | 台本/構成 | `coconala-shindan` |
-| `c1-tensaku-zengo-jitsuen` | 1級土木 経験記述｜架空の答案で添削の前後を実演 | 下書きは書いたが、どの文が弱いのか、どう直せばよいのかが分からない | howto | 未登録 | 台本/構成 | `site-article` |
+| `c1-tensaku-zengo-jitsuen` | 1級土木 経験記述｜架空の答案で添削の前後を実演 | 下書きは書いたが、どの文が弱いのか、どう直せばよいのかが分からない | howto | 予約 | 台本/構成 | `site-article` |
 | `civil-license-ladder-order` | 2級から1級、技術士へ進む順序 | 2級の次に1級を取るか技術士に進むか迷い、三つの資格の役割と受験の起点の違いが分からず、進む順序を決められない | roadmap | 公開 | 台本/構成 | `site-article` |
 | `owner-career-before-moving` | 発注者側へ移る前に知ること | 受注者側から発注者側へ移ると何が変わるのか、移った後の仕事の持ち方と最初に何を確かめるかが分からない | career | 公開 | 台本/構成 | `site-article` |
 | `owner-career-shigoto` | 発注者の仕事の中身 | 発注者側の土木技術者が1年を通じて何をしているかが分からず、受注者側から見た発注者の動きや判断の理由がつかめない | career | 公開 | 台本/構成 | `site-article` |
@@ -70,7 +70,7 @@
 | `pe1-tekisei-3shiten` | 技術士一次 適性科目の正誤判定で見る3つの視点 | 適性科目で、覚えたはずの内容でも選択肢の正誤判定に迷う | exam-point | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-zentaizou` | 技術士一次の全体像 — 3科目の構成と学習設計 | 基礎・適性・専門の3科目で何をどの配分から仕込めばよいか掴めない | roadmap | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 
-## 技術士（建設部門）（22）
+## 技術士（建設部門）（23）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -80,6 +80,7 @@
 | `pe-environment-shutsudai-yomikata` | 建設部門 建設環境｜出題の読み方 | 建設環境の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、題材が幅広い中で数の指定や除外の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-environment-magazine` |
 | `pe-fugoukaku-toan` | 技術士建設部門 不合格の答案はどこで落ちるか — 評価項目に照らして点検する | 筆記試験の答案がどこで点を落としたのか分からず、来年度の学習をどこから直せばよいか決められない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-geotechnical-shutsudai-yomikata` | 建設部門 土質及び基礎｜出題の読み方 | 土質及び基礎の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、数や図の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-geotechnical-magazine` |
+| `pe-goukaku-taikenki-80` | 公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか | 周りに技術士が少なく、受かった人が実際に何をしていたか分からないので、自分の準備が合っているか確かめられない | roadmap | レビュー | 台本/構成 | `site-article` |
 | `pe-gyoumu-shousai-720` | 建設部門｜業務内容の詳細 720 字の組み立て | 業務内容の詳細720字に何を書き、字数をどう配分すればよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-hissu1-jikan-haibun` | 建設部門 必須Ⅰ｜時間配分 | 必須Ⅰの2時間で、読解・構成・記述・見直しに何分ずつ使えばよいか決められず、書き切れるか不安 | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-hissu1-konkyo-tsumikata` | 建設部門 必須Ⅰ｜答案の組み立て — (2)の解決策に根拠を積む | 必須Ⅰの(2)で解決策の名前は浮かぶのに、なぜ効くのかを支える材料を何から集めて答案のどこに置けばよいか決められない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |

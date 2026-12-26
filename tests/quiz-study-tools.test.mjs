@@ -206,3 +206,23 @@ test('全問題の番号と解説ページの見出しが実在する', async ()
   }
   assert.ok(checked > 3000, `${checked} 問`);
 });
+
+test('記事の節から始める論点: 問題は正答つきで実在し、戻り先の見出しと入口の部品が記事にある', async () => {
+  const { QUIZ_TOPICS, topicFromSearch } = await load('topics');
+  const { extractHeadings } = await import('../src/lib/heading-id.mjs');
+  assert.ok(Object.keys(QUIZ_TOPICS).length >= 2);
+  for (const [id, topic] of Object.entries(QUIZ_TOPICS)) {
+    const source = SOURCES.find((s) => s.exam === topic.exam);
+    const byId = new Map(buildDataset(source).questions.map((q) => [q.id, q]));
+    assert.ok(topic.ids.length >= 1 && topic.ids.length <= 3 && new Set(topic.ids).size === topic.ids.length, id);
+    for (const q of topic.ids) assert.ok(byId.get(q)?.correct != null, `${id}: ${q}`);
+    const [path, hash] = topic.back.href.split('#');
+    const [, , category, group, slug] = path.split('/');
+    const body = readFileSync(join(SITE_CONTENT_ROOT, category, `${group}-${slug}`, 'article.mdx'), 'utf8');
+    assert.ok(body.includes(`<TopicQuiz id="${id}" />`), id);
+    assert.ok(extractHeadings(body, { minLevel: 2, maxLevel: 3 }).some((h) => h.id === hash), `${id}: 見出しが無い #${hash}`);
+    assert.equal(topicFromSearch(`?topic=${id}&utm_source=x`, topic.exam).id, id);
+    assert.equal(topicFromSearch(`?topic=${id}`, 'other'), null);
+  }
+  for (const bad of ['', '?topic=', '?topic=none', '?topic=__proto__', '?topic=toString']) assert.equal(topicFromSearch(bad, 'civil-1'), null);
+});

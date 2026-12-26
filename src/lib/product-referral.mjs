@@ -21,6 +21,45 @@ export const PRODUCT_CLICK_EVENT = 'product_click';
 export const PRODUCT_IMPRESSION_RATIO = 0.5;
 export const PRODUCT_IMPRESSION_DWELL_MS = 1000;
 
+/**
+ * 表示の数え方。50% 以上が 1 秒続けて見えた対象を 1 回だけ知らせる。背面のタブでは数えず、画面に戻ったら 1 秒を数え直す。
+ * @template T
+ * @param {{ onImpression: (target: T) => void, isHidden: () => boolean,
+ *   setTimer: (fn: () => void, ms: number) => unknown, clearTimer: (id: any) => void }} env
+ */
+export function createImpressionTracker({ onImpression, isHidden, setTimer, clearTimer }) {
+  const inView = new Set();
+  const timers = new Map();
+  const sent = new Set();
+  const stop = (target) => { clearTimer(timers.get(target)); timers.delete(target); };
+  const start = (target) => {
+    if (isHidden() || timers.has(target) || sent.has(target)) return;
+    timers.set(target, setTimer(() => {
+      timers.delete(target);
+      if (isHidden()) return;
+      sent.add(target);
+      inView.delete(target);
+      onImpression(target);
+    }, PRODUCT_IMPRESSION_DWELL_MS));
+  };
+  return {
+    /** @param {T} target @param {number} ratio 見えている割合（画面外は 0） */
+    update(target, ratio) {
+      if (ratio < PRODUCT_IMPRESSION_RATIO) { inView.delete(target); stop(target); return; }
+      inView.add(target);
+      start(target);
+    },
+    visibilityChange() {
+      if (isHidden()) [...timers.keys()].forEach(stop);
+      else inView.forEach(start);
+    },
+    dispose() {
+      [...timers.keys()].forEach(stop);
+      inView.clear();
+    },
+  };
+}
+
 
 /**
  * @param {string} href 絶対 URL（相対 URL・サイト内リンクは null）

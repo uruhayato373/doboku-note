@@ -6,6 +6,35 @@
 const DAY_MS = 86_400_000;
 export const MAX_REMAINING_DAYS = 1100;
 
+/** 試験ごとの演習と最初の問題への入口（収録して公開しているページだけ。実在は tests/study-plan.test.mjs が確かめる） */
+export const STUDY_ENTRIES = {
+  'civil-1-first': [
+    { href: '/exam/civil-construction-1/primary/r08-a', label: '最初の問題: 令和8年度 第一次検定 問題A' },
+    { href: '/tools/kakomon-quiz', label: '過去問を4択で演習する' },
+  ],
+  'civil-1-second': [
+    { href: '/exam/civil-construction-1/secondary/r08', label: '最初の問題: 令和8年度 第二次検定' },
+    { href: '/exam/civil-construction-1/secondary/experience-writing-guide', label: '経験記述の書き方を確かめる' },
+  ],
+  'pe-first-stage': [
+    { href: '/exam/pe-first-stage/primary/r08-basic', label: '最初の問題: 令和8年度 基礎科目' },
+    { href: '/tools/kakomon-quiz/pe-first-stage', label: '過去問を演習する' },
+  ],
+  'pe-construction': [
+    { href: '/exam/pe-construction/past-exams/r08-required-i-1', label: '最初の問題: 令和8年度 必須科目I-1' },
+    { href: '/exam/pe-construction/past-exams/r08-required', label: '令和8年度 必須科目Iの問題一覧' },
+  ],
+  'pe-comprehensive': [
+    { href: '/exam/pe-comprehensive-management/past-exams/r08-primary', label: '最初の問題: 令和8年度 択一式' },
+    { href: '/exam/pe-comprehensive-management/past-exams/r08-secondary', label: '令和8年度 記述式の問題' },
+  ],
+  'concrete-engineer': [
+    { href: '/exam/concrete-engineer/primary/materials', label: '最初の演習: 材料8問' },
+    { href: '/exam/concrete-engineer/primary/mix-design', label: '分野別の演習: 配合' },
+    { href: '/exam/concrete-engineer/guide/study-plan', label: '12週間の計画と分野別の学習順' },
+  ],
+};
+
 /** 実在する YYYY-MM-DD なら UTC 0 時の ms、そうでなければ null */
 export function parseDate(text) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(text))) return null;

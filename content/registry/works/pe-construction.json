@@ -96,6 +96,19 @@
       }
     },
     {
+      "id": "pe-goukaku-taikenki-80",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-goukaku-taikenki-80",
+      "idException": "imported-before-cutover",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-26",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "77a8758f3acde4795ab65a2db2427819784ca450c2eb12268548ec69eb348fd1"
+      }
+    },
+    {
       "id": "pe-gyoumu-shousai-720",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-construction/pe-gyoumu-shousai-720",

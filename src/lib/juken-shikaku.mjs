@@ -69,12 +69,13 @@ export const requirementsOf = (route) => [...new Set(route.conditions.map((c) =>
  * ここから下は、コンクリート技士・主任技士・測量士・測量士補の案内と、提出書類の一覧。
  * 出典: 日本コンクリート工学会「2026年度 受験申込みの手引き」（技士・主任技士）、国土地理院「令和9年 受験案内」、
  * 全国建設研修センター 令和8年度 受検の手引（1級・2級土木）。2026-12-26 に照合。
+ * RCCM は建設コンサルタンツ協会「RCCM資格試験 受験の手引」（2026年度版）。受験資格は判定せず、申込の確認票だけを出す。
  */
 
 export const CHECKED_ON = '2026-12-26';
 
 /** 案内する資格の区分（共有リンクの type）。画面の名前は資格の台帳から引く */
-export const TYPE_KEYS = /** @type {const} */ (['civil', 'concrete-engineer', 'concrete-chief', 'surveyor']);
+export const TYPE_KEYS = /** @type {const} */ (['civil', 'concrete-engineer', 'concrete-chief', 'surveyor', 'rccm']);
 
 /** 問い合わせ先（条件に当てはまらない・分からない経歴は、合否を出さずにここへ案内する） */
 export const CONTACTS = {
@@ -102,6 +103,24 @@ export const CONTACTS = {
     lines: ['電話 0120-998-960（令和9年1月22日まで）', 'それ以降は受験案内の問合せフォーム'],
     source: { label: '令和9年 測量士・測量士補試験 受験案内（国土地理院）', href: 'https://www.gsi.go.jp/LAW/R9shiken_00001.html' },
   },
+  // qualification-ssot: allow 問い合わせ先の表で、資格名の対応表ではない
+  rccm: {
+    name: '一般社団法人 建設コンサルタンツ協会 RCCM資格制度事務局',
+    lines: ['電話 03-3221-8855', 'メール: rccm@jcca-si.jp', '郵送先: 〒102-0075 東京都千代田区三番町1番地 KY三番町ビル8F'],
+    source: { label: 'RCCM資格試験の案内と受験の手引（建設コンサルタンツ協会）', href: 'https://www.rccm-cpd.com/rccm/rccmtop.html' },
+  },
+};
+
+/** RCCM の申込経路と、申込期間・締切の書き方。令和9年度は確認日の時点で公表されていないので日付を置かない */
+export const RCCM_APPLICATION = {
+  steps: [
+    'RCCMのWeb申請システムで受験申込書・職務経歴・建設コンサルタント等業務実績証明書（3枚）を作り、受験手数料を支払う',
+    '3枚を印刷し、本人が署名・捺印して、勤務先の証明（会社印・役職印）を受ける',
+    '添付書類を同封し、角2封筒で事務局へ簡易書留で郵送する',
+    '受理されると受験申込番号の通知が届くので、プロメトリック社で試験を予約する',
+  ],
+  nextYear: '令和9年度の申込期間・締切・試験予約期間: 未公表',
+  previousYear: '参考（令和8年度）: 申込は2026年5月11日〜6月10日（消印有効）、試験予約は7月4日〜10月27日',
 };
 
 /** コンクリートの受験経路。key は共有リンクにも使う */
@@ -183,6 +202,14 @@ export function documentsFor({ type, grade, exam, routeKey, assistant = false })
       highschool: ['実務経歴書とその証明', '卒業証明書', 'コンクリート技術の科目の履修（成績または単位修得）証明書'],
     }[routeKey ?? ''];
     return [...JCI_COMMON, ...(byPath ?? []), CHANGED_NAME];
+  }
+  if (type === 'rccm') {
+    return [
+      '受験申込書・職務経歴・建設コンサルタント等業務実績証明書（3枚の共通番号が同じ最終版。署名・捺印と勤務先の証明が必要）',
+      '初めて受験する人: 基準となる学歴の卒業・修了証明書などの原本（送付前1年以内の発行・コピー不可）',
+      '過去に受験した人: RCCM資格試験の通知書類（受験票・受験申込番号通知・合否通知票）の原本を代わりにできる',
+      '過去に合格した人・他部門を登録した人: 合格証・登録証・携帯登録証のA4コピーを代わりにできる',
+    ];
   }
   if (type === 'surveyor') {
     return [

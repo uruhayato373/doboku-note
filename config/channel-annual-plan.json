@@ -3700,6 +3700,48 @@
       }
     },
     {
+      "id": "pc-kanban-goukaku-2027",
+      "exam": "pe-construction",
+      "format": "kanban-survey",
+      "title": "技術士 合格体験記80本の集計（試行）",
+      "stance": "pc-restart",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-02"
+      },
+      "anchors": [
+        "finalResult",
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "公開済みの集計記事を素材に新しく作る。既存の口頭・筆記の動画と中身を重ねない",
+      "reason": {
+        "reader": "周りに技術士が少なく、受かった人が実際に何をしていたか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "80本の合格体験記を数えた一次の集計を無料で示し、7つの型はサイトの記事へつなぐ",
+        "demand": "未検証。通常動画の再生は口頭試験と小論文に偏り、体験記の集計の動画は自社にまだ無い",
+        "evidence": [
+          "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx",
+          "docs/marketing/07_YouTube戦略_技術士建設部門.md"
+        ],
+        "next": "10分級の試行3本と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
       "id": "as-keisan-2027",
       "exam": "assistant-surveyor",
       "format": "single-topic-zukai",
@@ -5083,6 +5125,19 @@
       "target": "2027-02-23",
       "priority": "P3",
       "note": "候補。先の 4 本の結果を見てから採否を決める。章立ては未着手（video-pack.json の outline）"
+    },
+    {
+      "id": "y27-pc-kanban-goukaku-1",
+      "exam": "pe-construction",
+      "publicationId": "pe-construction/pe-goukaku-taikenki-80/youtube.longform",
+      "title": "公務員技術者の技術士合格体験記80本を読んで数えた",
+      "action": "new",
+      "slot": "pc-kanban-goukaku-2027",
+      "start": "2026-12-26",
+      "ready": "2027-01-08",
+      "target": "2027-01-22",
+      "priority": "P2",
+      "note": "信頼を築く長尺の1本目（2026-12-26 運営者の決定）。企画と台本まで。音声・画像・公開は別の承認"
     },
     {
       "id": "y27-c1-demo-tensaku",

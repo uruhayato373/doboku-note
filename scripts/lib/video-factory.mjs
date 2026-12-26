@@ -66,6 +66,30 @@ export function fileRef(root, rel) {
 // 『』は指示の中の文字の区切り。括弧ごと描かれ、照合で落ちていた（2026-11-10・2 本）
 const QUOTE_RULE = '『』は描く文字の区切りで、括弧そのものは描かない。';
 
+// 値の頭の ■ は旧カード版の棒グラフ。文字として描かせると個数が狂うので、棒の長さの指示に変える
+const BAR = /^(■*)[\s\u3000]*/;
+const quote = (text) => `『${oneLine(text)}』`;
+
+/**
+ * 表（sheet）と比較（compare）の行を指示にする。items だけを渡していたため、行の文字と数字が指示から抜け、
+ * 見出しとアイコンだけの画面が採用されていた（2026-12-26）。
+ */
+function rowsPrompt({ rows = [], sheetTitle, ngLabel, okLabel } = {}) {
+  if (!rows.length) return [];
+  if (rows.some((r) => r.ng !== undefined || r.ok !== undefined)) {
+    return [
+      ngLabel || okLabel ? `左の列の見出し${quote(ngLabel ?? '')}、右の列の見出し${quote(okLabel ?? '')}。` : '',
+      `左右の2列を比べる図に、次の文字を全部入れる: ${rows.map((r, i) => `${i + 1}行目${r.label ? ` 項目${quote(r.label)}` : ''} 左${quote(r.ng ?? '')}${r.ok === undefined ? '' : ` 右${quote(r.ok)}`}`).join('、')}。`,
+    ];
+  }
+  const cells = rows.map((r) => ({ label: r.label, bar: BAR.exec(r.value ?? '')[1].length, value: oneLine(r.value).replace(BAR, '') }));
+  return [
+    sheetTitle ? `図の表題${quote(sheetTitle)}。` : '',
+    `行ごとに項目と値を対にし、次の文字を全部入れる: ${cells.map((c, i) => `${i + 1}行目 ${quote(c.label)}${c.value ? ` ${quote(c.value)}` : ''}`).join('、')}。`,
+    cells.some((c) => c.bar) ? `各行に横棒を1本描き、左端を揃えて、長さを ${cells.map((c) => c.bar).join('：')} の比に正確に合わせる（0 は棒を描かない）。目盛りと軸の数字は描かない。` : '',
+  ];
+}
+
 /** 本文の生成指示。場面の原稿だけから決まる（同じ原稿なら同じ指示）。 */
 export function buildBodyPrompt(scene, exam) {
   const palette = examPalette(exam);
@@ -80,6 +104,7 @@ export function buildBodyPrompt(scene, exam) {
     `見出し『${scene.visual?.heading ?? scene.sceneId}』。`,
     COMPOSITION[art.type] ? `構図: ${COMPOSITION[art.type]}。` : '',
     words.length ? `図に入れる文字: ${words.map((w) => `『${w}』`).join(' ')}。` : '',
+    ...rowsPrompt(scene.visual),
     art.center ? `図の中央に『${oneLine(art.center)}』。` : '',
     art.note ? `図の下、下端の字幕の帯より上に『${oneLine(art.note)}』の全文を省かずに入れる。${oneLine(art.note).length > NOTE_MAX_CHARS ? 'この注記は2行に分け、横幅を図の幅の内側に収めて、左右の端に近づけない。' : ''}` : '',
     `この場面の説明（文字にしない）: ${oneLine(scene.narration)}`,

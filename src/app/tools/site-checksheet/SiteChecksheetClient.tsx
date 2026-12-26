@@ -4,13 +4,13 @@ import { useState } from "react";
 import Link from "next/link";
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolSources } from '@/components/tools/ToolParts';
 import ShareResult, { useInitialSearch } from '@/components/tools/ShareResult';
-import { CHECKED_ON, SHEETS, SOURCES, buildSheet, conditionKeys, normalizeValues, type SheetKey } from '@/lib/site-checksheet.mjs';
+import { CHECKED_ON, NOTE_FIELDS, SHEETS, SOURCES, TERM_SECTIONS, buildSheet, conditionKeys, normalizeValues, type SheetKey } from '@/lib/site-checksheet.mjs';
 import { buildShareUrl, readShareParams, type ShareSchema } from '@/lib/share-link.mjs';
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
 
 /**
  * 施工の確認票（画面）。中身は src/lib/site-checksheet.mjs。
- * 工事名・測定値などは紙に手で書く欄だけを置き、画面では入力させない（共有リンクにも残らない）。
+ * 工事名・測定値などは紙に手で書く欄。計算結果・前提・未確認事項は画面でも書けるが、画面の状態にだけ置き、保存・送信せず共有リンクにも残らない。
  */
 
 const SHEET_KEYS = Object.keys(SHEETS) as SheetKey[];
@@ -38,6 +38,7 @@ export default function SiteChecksheetClient() {
 function Sheet({ initial }: { readonly initial: ReturnType<typeof readShareParams> }) {
   const [sheet, setSheet] = useState<SheetKey>(initial.sheet ?? 'formwork');
   const [values, setValues] = useState<Record<string, string>>(initial);
+  const [notes, setNotes] = useState<Record<string, string>>({});
   const current = normalizeValues(sheet, values);
   const keys = conditionKeys(sheet, current);
   const data = buildSheet(sheet, current);
@@ -101,15 +102,32 @@ function Sheet({ initial }: { readonly initial: ReturnType<typeof readShareParam
               ))}
             </tbody>
           </table>
-          <h3 className="mt-4 mb-1 font-bold text-(--ink) print:mt-2">根拠と版</h3>
+          {NOTE_FIELDS.map((f) => {
+            const id = `note-${sheet}-${f.key}`;
+            const value = notes[id] ?? '';
+            return (
+              <div key={id} className="mt-3 break-inside-avoid text-sm text-(--ink-body) print:mt-2">
+                <label htmlFor={id} className="font-bold text-(--ink)">{f.label}</label>
+                <textarea id={id} rows={2} autoComplete="off" value={value} onChange={(e) => setNotes({ ...notes, [id]: e.target.value })} className={`${TOOL_INPUT} mt-1 print:hidden`} />
+                {/* 紙は入力した全文を出す（入力欄は行が切れるため）。空なら手書きの枠 */}
+                <div className="hidden min-h-12 break-words whitespace-pre-wrap border border-(--rule) p-2 print:block">{value}</div>
+              </div>
+            );
+          })}
+          <p className="mt-1 text-px-12 text-(--ink-muted) print:hidden">記入した内容はこの画面の中だけに残り、再読み込みすると消えます。</p>
+          <h3 className="mt-4 mb-1 font-bold text-(--ink) print:mt-2 print:break-after-avoid">根拠と版</h3>
           <ol className="list-decimal pl-5 text-px-12 text-(--ink-body)">
-            {used.map((key) => <li key={key}><a className="text-(--accent) underline" href={`${SITE_ORIGIN}${SOURCES[key]!.href}`}>{SOURCES[key]!.label}</a></li>)}
+            {used.map((key) => <li key={key}><a className="text-(--accent) underline" href={`${SITE_ORIGIN}${SOURCES[key]!.href}`}>{SOURCES[key]!.label}</a>（{SOURCES[key]!.version}）</li>)}
           </ol>
-          <p className="mt-2 text-px-12 text-(--ink-muted)">照合日 {CHECKED_ON}。設計図書・特記仕様書の定めが優先します。未確認の事項と、安全や合否の判断はこの票に含みません。</p>
+          <p className="mt-2 text-px-12 text-(--ink-muted)">照合日 {CHECKED_ON}。設計図書・特記仕様書の定めが優先します。安全や合否の判断はこの票に含みません。</p>
         </div>
       </ToolPanel>
 
       <ShareResult title={data.title} url={url} checkedOn={CHECKED_ON} sources={used.map((k) => ({ label: SOURCES[k]!.label, href: `${SITE_ORIGIN}${SOURCES[k]!.href}` }))} printLabel="確認票をA4で印刷" />
+
+      <ToolSources title="用語と図を確かめる">
+        {TERM_SECTIONS[sheet].map((t) => <li key={t.href}><Link className="text-(--accent) underline" href={t.href}>{t.label}</Link></li>)}
+      </ToolSources>
 
       <ToolSources title="条件を確かめるページ">
         {BACK[sheet].map((b) => <li key={b.href}><Link className="text-(--accent) underline" href={b.href}>{b.label}</Link></li>)}

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { TOPICS, aggregateVolume, cementContent, compressiveStrength, admixtureLitres, judgeRounding, judgeValue, parseAnswer, safeDivide } from '../src/lib/calc-steps.mjs';
+import { TOPICS, aggregateVolume, cementContent, compressiveStrength, admixtureLitres, fineAggregate, memberMass, roundTo, judgeRounding, judgeValue, parseAnswer, safeDivide } from '../src/lib/calc-steps.mjs';
 
 // 実装の式を使わず、問題の条件から手で計算した答え
 const HAND = {
@@ -63,4 +63,29 @@ test('丸めの境界: 切り捨て・切り上げ・細かすぎる値は通さ
   assert.equal(judgeRounding(step('unit-strength', 'rounding'), '31.80').ok, true);
   assert.equal(judgeValue(step('mix-cement', 'value'), '305.96').ok, false);
   assert.equal(judgeValue(step('mix-cement', 'value'), '304.96').ok, true);
+});
+
+// N2: 問題文の数値（前提）から答えを作り直す。問題文だけ・計算だけを直すと落ちる
+const FROM_TEXT = {
+  'mix-cement': { fn: ([w, wc]) => cementContent(w, wc), skip: 0, digits: 0 },
+  'mix-volume': { fn: ([, w, c, density, air]) => aggregateVolume(w, c, density, air), skip: 1, digits: 0 },
+  'mix-fine': { fn: ([v, sa, density]) => fineAggregate(v, sa, density), skip: 0, digits: 0 },
+  'unit-strength': { fn: ([d, p]) => compressiveStrength(p, d), skip: 0, digits: 1 },
+  'unit-mass': { fn: ([l, h, t, density]) => memberMass(l, h, t, density), skip: 0, digits: 1 },
+  'unit-admixture': { fn: ([c, v, pct, density]) => admixtureLitres(c, v, pct, density), skip: 0, digits: 2 },
+};
+const USED = { 'mix-cement': 2, 'mix-volume': 5, 'mix-fine': 3, 'unit-strength': 2, 'unit-mass': 4, 'unit-admixture': 4 };
+
+test('問題文の前提から答えが出て、前提を変えると答えも変わる', () => {
+  for (const q of questions) {
+    const { fn, skip, digits } = FROM_TEXT[q.id];
+    const given = q.text.match(/\d+(\.\d+)?/g).map(Number).slice(0, USED[q.id]);
+    assert.equal(given.length, USED[q.id], q.id);
+    assert.equal(roundTo(fn(given), digits), q.answer, q.id);
+    assert.match(q.explain, new RegExp(`${q.answer.toLocaleString('en-US', { useGrouping: false }).replace('.', '\\.')} ${q.unit.replace('/', '\\/')}$`), q.id);
+    for (let i = skip; i < given.length; i += 1) {
+      const changed = given.map((v, j) => (j === i ? v * 1.2 : v));
+      assert.notEqual(roundTo(fn(changed), digits), q.answer, `${q.id}: 前提 ${i} を変えても答えが同じ`);
+    }
+  }
 });

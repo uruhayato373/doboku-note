@@ -1714,7 +1714,7 @@ export const ExamCalendar = z
           label: z.string().min(1).describe('公式名称'),
           year: z.number().int().min(2000),
           source: z.string().url().describe('公式の発表ページ'),
-          events: z.record(z.string().min(1), z.object({ label: z.string().min(1), date: jstDate('日付'), kind: z.string().min(1), status: z.enum(['postponed', 'unconfirmed']).optional().describe('延期・未確認（サイトの発表・締切の案内が公式確認の文に切り替わる）') }).strict()).describe('日付が確定した日程'),
+          events: z.record(z.string().min(1), z.object({ label: z.string().min(1), date: jstDate('日付'), kind: z.string().min(1), status: z.enum(['postponed', 'unconfirmed', 'cancelled']).optional().describe('延期・未確認・中止（サイトの発表・締切の案内が公式確認の文に切り替わる。延期・中止は予定ファイルに取消として出る）') }).strict()).describe('日付が確定した日程'),
           periods: z.record(z.string().min(1), z.object({ label: z.string().min(1), window: z.string().min(1) }).strict()).optional().describe('日付が未発表の日程（期間の文言）'),
           verification: calendarVerification,
           note: z.string().min(1).optional(),

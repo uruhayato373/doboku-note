@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-goukaku-taikenki-80",
+  "exam": "pe-construction",
+  "title": "公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか",
+  "audience": "技術士（建設部門など）を受けようとしている、または一度落ちた公務員技術者",
+  "pain": "周りに技術士が少なく、受かった人が実際に何をしていたか分からないので、自分の準備が合っているか確かめられない",
+  "promise": "80本の合格体験記の件数から、受かった人が何を材料に、いつ、誰と準備したかが分かり、自分の準備に足すものを1つ選べる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "type": "note",
+      "path": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md",
+      "access": "free"
+    },
+    {
+      "type": "note",
+      "path": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md",
+      "access": "free"
+    },
+    {
+      "type": "note",
+      "path": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md",
+      "access": "free"
+    },
+    {
+      "type": "site",
+      "path": "src/config/author.ts"
+    },
+    {
+      "type": "external",
+      "url": "https://doboku-note.com/about",
+      "title": "1級土木施工管理技士・技術士 試験対策サイトについて"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx",
+    "campaign": "pe-goukaku-taikenki-80"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 10,
+    "titleCandidates": [
+      "公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか",
+      "【技術士】公務員80人の合格体験記を数えた｜申込書・国の資料・人の目",
+      "【技術士】一度落ちた公務員へ｜技術士の合格体験記80本で準備を点検する"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "つかみ",
+        "body": "80本を読み、件数で並べた。最多は申込書から口頭試験の準備を組み立てること（47本）"
+      },
+      {
+        "at": "0:08",
+        "title": "答えを先に",
+        "body": "材料は申込書（80本のうち47本）と国の資料（46本）。決め手の最多は人に見てもらうこと（72本のうち21本）"
+      },
+      {
+        "at": "0:32",
+        "title": "読み方と作り手",
+        "body": "受かった人だけの集計。制作者は自治体の土木職（発注者）20年以上、技術士（建設・総合技術監理）"
+      },
+      {
+        "at": "0:47",
+        "title": "本編1　申込書",
+        "body": "47本・想定問答40本・模擬面接30本。架空の例で委託先の成果と自分の判断を分ける"
+      },
+      {
+        "at": "2:59",
+        "title": "本編2　国の資料",
+        "body": "46本（白書の名前33本）。骨子や型27本・添削22本。暗記は意見が分かれる"
+      },
+      {
+        "at": "4:35",
+        "title": "本編3　受験回数",
+        "body": "回数を書いた24本の分布と真ん中（3回目）。立て直しの3つの型（6・5・3）"
+      },
+      {
+        "at": "5:57",
+        "title": "本編4　時間",
+        "body": "総時間は2本だけ。朝・通勤・昼休み20本。仕事の予定より先に来る時間に置く"
+      },
+      {
+        "at": "7:08",
+        "title": "本編5　人に見てもらう",
+        "body": "21本と20本。頼った相手29・10・9・独学4"
+      },
+      {
+        "at": "8:40",
+        "title": "自分の点検",
+        "body": "4つの問いから、足りないものを1つ選ぶ"
+      },
+      {
+        "at": "9:29",
+        "title": "この集計の限界",
+        "body": "受かった人だけ・古い体験・書いていないことは不明"
+      },
+      {
+        "at": "9:56",
+        "title": "まとめと次の行動",
+        "body": "まとめと、概要欄のサイト記事"
+      }
+    ],
+    "free": [
+      "件数の集計と準備の点検",
+      "サイト記事の7つの型"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "受かった人だけの集計で、合格率・勉強時間の目安・効果の断定はしない",
+      "件数は母数と一緒に言い、割合に換算しない",
+      "家族と職場・総合技術監理部門の型は触れるだけにして記事に残す。有料商品は案内しない"
+    ]
+  }
+}
