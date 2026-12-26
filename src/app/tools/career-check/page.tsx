@@ -57,6 +57,19 @@ export default function CareerCheckPage() {
       <CareerCheckClient builtAt={BUILT_AT} />
       <TreatmentCompare />
 
+      <section aria-labelledby="career-check-scope" className="mx-auto mt-8 w-full max-w-[760px] px-4 text-px-14 text-(--ink-body) sm:px-0 print:hidden">
+        <h2 id="career-check-scope" className="text-lg font-bold text-(--ink)">このツールが合わない人</h2>
+        <p className="mt-2">土木施工管理の経験を整理するためのツールです。施工管理の経験がない人、建設以外の仕事を探す人には、次の公的な案内が向いています。</p>
+        <ul className="mt-2">
+          {[
+            ['https://www.hellowork.mhlw.go.jp/', 'ハローワークインターネットサービス（求人と窓口の案内）'],
+            ['https://shigoto.mhlw.go.jp/User/', 'job tag（厚生労働省の職業情報提供サイト）'],
+          ].map(([href, label]) => <li key={href}>
+            <a className="focus-ring flex min-h-11 items-center text-(--accent) underline" href={href} target="_blank" rel="noopener noreferrer">{label} ↗</a>
+          </li>)}
+        </ul>
+      </section>
+
       {/*
         JavaScript が無効でも、hub と 5 本の柱へ到達できるようにする素のリンク。
         ツール本体はクライアント側で動くため、これが無いとページが行き止まりになる。

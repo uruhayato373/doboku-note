@@ -35,6 +35,10 @@ test('購入後の案内は実在する無料解説へ戻り、未照合を訂�
   for (const item of AFTER_PURCHASE) {
     assert.ok(rows.has(item.productId), item.productId);
     if (item.correction.state === 'unverified') assert.match(item.correction.text, /未照合/u);
+    if (item.correction.state === 'corrected') {
+      assert.ok(item.correction.checkedAt && item.correction.records?.length, item.productId);
+      for (const r of item.correction.records) assert.ok(r.date <= item.correction.checkedAt && r.check.length > 10, r.where);
+    }
     for (const c of item.chapters) { assert.ok(existsSync(fileOf(c.doc)), c.doc); chapters += 1; }
   }
   assert.equal(chapters, 11);

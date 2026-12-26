@@ -7,6 +7,7 @@ import { COCONALA_SERVICES, type CoconalaService } from '@/lib/coconala-services
 import { getPublicDocPath } from '@/lib/content-routes';
 import { PRODUCT_STATE_MESSAGES, productStateOf } from '@/lib/product-availability.mjs';
 import { AFTER_PURCHASE } from '@/lib/after-purchase';
+import { kindleRanges } from '@/lib/owned-materials-data';
 import TensakuPrecheck, { type TensakuOption } from './TensakuPrecheck';
 
 const LINK = 'focus-ring flex min-h-11 items-center text-(--accent) underline';
@@ -34,6 +35,7 @@ function tensakuOptions(): TensakuOption[] {
     if (state === 'ended' || state === 'unknown') return [];
     return [{
       id: service.id, title: service.shortTitle ?? service.title, price: service.price,
+      kind: service.priceNote?.startsWith('月額') ? 'monthly' : 'single', deliver: service.priceNote ?? service.price,
       href: state === 'available' ? coconalaAffiliateHref(service.serviceUrl) : null,
       note: PRODUCT_STATE_MESSAGES[state], free: freeOf(service),
     }];
@@ -46,7 +48,7 @@ export default function SupportSection() {
       <section id="tensaku-check" aria-label="添削を申し込む前に" className="scroll-mt-24">
         <Disclosure variant="plain" className={BOX} summaryClassName={SUMMARY} summary="添削を申し込む前に: 返るものの見本と自己点検">
           <div className="max-w-2xl pb-4 text-sm leading-6 text-(--ink-body)">
-            <p className="font-bold text-(--ink)">架空の初稿（土木の経験記述）</p>
+            <p id="tensaku-sample" className="scroll-mt-24 font-bold text-(--ink)">架空の初稿（土木の経験記述）</p>
             <p>「掘削作業では安全に注意して施工した。」</p>
             <p className="mt-2 font-bold text-(--ink)">指摘と理由</p>
             <ul className="list-disc pl-5">
@@ -68,6 +70,18 @@ export default function SupportSection() {
           </div>
         </Disclosure>
       </section>
+      <section id="kindle-range" aria-label="Kindle の収録範囲と手持ちの重なり" className="scroll-mt-24">
+        <Disclosure variant="plain" className={BOX} summaryClassName={SUMMARY} summary="Kindle を買う前に: 手持ちと同じ年度が入っていないか（技術士 建設部門の例）">
+          <div className="max-w-2xl pb-4 text-sm leading-6 text-(--ink-body)">
+            <p>同じ科目で、年度が重なる本が並んでいることがあります。持っている本の年度と比べてから選んでください。下の一覧は当サイトの台帳で確かめた収録範囲で、売り場の状態は商品ページで確かめてください。</p>
+            {kindleRanges('pe-construction').map((range) => <div key={range.subject} className="mt-3">
+              <ul className="list-disc pl-5">{range.books.map((b) => <li key={b.title}>{b.title}: 令和{b.years.join('・')}年度の答案{b.count}本</li>)}</ul>
+              <p>{range.shared ? `このうち${range.shared}本は、両方の本に入る同じ答案です。` : '重なる答案はありません。'}</p>
+            </div>)}
+            <p className="mt-3">例: 土質及び基礎の「模範解答集」を持っている人が令和7年度の本を足すと、選択科目の3本は重なり、増えるのは必須科目Iの1本です。施工計画は、令和6〜8年度の本の9本がすべて模範解答集にも入っています。</p>
+          </div>
+        </Disclosure>
+      </section>
       <section id="after-purchase" aria-label="購入した後の学習順" className="scroll-mt-24">
         <Disclosure variant="plain" className={BOX} summaryClassName={SUMMARY} summary="購入した後に: 学習の順番と訂正の確認状況">
           <div className="max-w-2xl pb-4 text-sm leading-6 text-(--ink-body)">
@@ -75,6 +89,13 @@ export default function SupportSection() {
               <p className="mt-3 font-bold text-(--ink)">{item.title}</p>
               <p>学習の順番: {item.order}</p>
               <p data-correction={item.correction.state}>訂正: {item.correction.text}</p>
+              {item.correction.records && <Disclosure variant="plain" summary={`訂正の内容と版の確かめ方（${item.correction.checkedAt}に照合）`} summaryClassName="py-2">
+                <ul className="list-disc pl-5">
+                  {item.correction.records.map((r) => <li key={r.date + r.where} className="mb-2">
+                    <span className="font-bold text-(--ink)">{r.where}</span>（{r.date}）<br />{r.fixed}<br />版の確かめ方: {r.check}
+                  </li>)}
+                </ul>
+              </Disclosure>}
               {item.chapters.map((chapter) => <Disclosure key={chapter.label} variant="plain" summary={chapter.label} summaryClassName="py-2">
                 <Link className={LINK} href={getPublicDocPath(chapter.doc)} data-cta="nav" data-cta-label={chapter.doc} data-cta-placement="links-after-purchase">{chapter.free}</Link>
                 <p>次の復習: {chapter.next}</p>

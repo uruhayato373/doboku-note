@@ -661,6 +661,15 @@ export const ConfigBusinessScenarios = z
     investment: z
       .array(z.object({ name: text, fixedYen: assumedNumber, hours: assumedNumber, hourlyYen: assumedNumber, receivedPerUnit: assumedNumber.describe('手数料を引いた後の受取額'), variablePerUnit: assumedNumber, lostPerUnit: assumedNumber.describe('1 件で既刊の受取が減る見込み') }).strict())
       .min(1),
+    provision: z
+      .object({
+        hourlyYen: assumedNumber,
+        sensitivity: z.object({ people: z.array(z.number()).min(1), updatesPerYear: z.array(z.number()).min(1), inquiryMinutesPerPerson: z.array(z.number()).min(1) }).strict(),
+        conditions: z.array(z.object({ name: text, terms: text, setupHours: assumedNumber, hoursPerUpdate: assumedNumber, contractHours: assumedNumber, receivedPerContract: assumedNumber, receivedPerPerson: assumedNumber, people: assumedNumber, updatesPerYear: assumedNumber, inquiryMinutesPerPerson: assumedNumber }).strict()).min(2),
+      })
+      .strict()
+      .optional()
+      .describe('学校・社内研修向けの提供条件の仮定。公開ページに出さない'),
   })
   .strict();
 

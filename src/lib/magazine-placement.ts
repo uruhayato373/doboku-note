@@ -121,7 +121,11 @@ function resolveCivil2SecondaryLead(nowMs = Date.now()): MagazineId {
     throw new Error('Invalid civil-construction-2.events.second.date in exam-calendar.json');
   }
   const nextDayStartMs = examDayStartMs + 86_400_000;
-  return nowMs < nextDayStartMs ? 'civil-2-chokuzen-pack' : 'civil-2-niji-marugoto-pack';
+  if (nowMs < nextDayStartMs) return 'civil-2-chokuzen-pack';
+  // 合格発表を待つ間は、来年も使える単品（学科記述）を冒頭に置く。発表の日から二次まるごと（再受験）へ戻す。
+  // 2026-12-26・L3: 二次まるごとの冒頭は 11/27〜12/24 に 394 表示 0 クリック。本文中の二次まるごとは残る。
+  const resultMs = Date.parse(`${examCalendar.exams['civil-construction-2'].events.secondResult.date}T00:00:00+09:00`);
+  return nowMs < resultMs ? 'civil-2-gakka-kijutsu' : 'civil-2-niji-marugoto-pack';
 }
 
 /**
