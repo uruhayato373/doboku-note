@@ -20,7 +20,7 @@ export const COURSES = {
       unit('safety', '安全管理', `${C1}/guide/safety-management`, '墜落のおそれがある箇所で、作業床を設けることが原則として求められる高さはどれですか。', ['1.5m以上', '2m以上', '5m以上'], 1, '労働安全衛生規則第518条は、高さ2m以上の箇所を対象にしています。'),
     ],
     writing: { id: 'writing', label: '第二次検定の経験記述', href: `${C1}/secondary/experience-writing-guide` },
-    practice: { id: 'practice', label: '第一次・第二次の過去問', href: `${C1}/guide/strategy` },
+    practice: { id: 'practice', label: '出題傾向と過去問の進め方', href: `${C1}/guide/strategy` },
   },
   pe: {
     qualification: 'pe-construction',
