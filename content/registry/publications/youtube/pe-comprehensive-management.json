@@ -1730,9 +1730,29 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "tradeoff-kotei-kakunin",
-      "status": "draft",
+      "status": "approved",
       "copy": "content/sns/video-packs/pe-comprehensive-management/sanso-kozo/youtube.json#shorts/tradeoff-kotei-kakunin",
-      "relatedTo": "pe-comprehensive-management/sanso-kozo/youtube.longform"
+      "relatedTo": "pe-comprehensive-management/sanso-kozo/youtube.longform",
+      "media": {
+        "video": "pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/video",
+        "cover": "pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/cover",
+        "contact-sheet": "pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/contact-sheet",
+        "subtitles": "pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/subtitles"
+      },
+      "publishAt": "2027-01-12T07:30:00+09:00",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T05:13:30.699Z",
+          "digest": "8c83caea65c840255c45f2fc8a1851842ba7864e9fd63d484375fada4ad40aa0"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T05:13:30.699Z",
+        "contentSha256": "b68bd0ac3cb529758d0900e9ec716978f8dad912d5367bf18749a302cefc62c7"
+      }
     },
     {
       "id": "pe-comprehensive-management/sokan-kojutsu-kangaekata/youtube.longform",
