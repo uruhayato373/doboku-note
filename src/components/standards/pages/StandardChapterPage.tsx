@@ -32,6 +32,7 @@ import StandardExamLinks from '@/components/standards/StandardExamLinks';
 import { withExamLinks } from '@/lib/standards-exam-links-resolver';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
 import { rehypeStandardHeadingIds, withStandardHeadingIds } from '@/lib/standards-heading-ids.mjs';
+import rehypeBareUrls from '@/lib/rehype-bare-urls.mjs';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeShortTableCells from '@/lib/rehype-short-table-cells';
 import { buildPageMetadata } from '@/lib/metadata';
@@ -116,8 +117,8 @@ export default async function StandardChapterPage({ params }: { params: Promise<
   const inlinePlan = target.splitBySection ? null : planInlineSlots(markdown);
   const inlineSlots = inlinePlan ? inlinePlan.insertAt.map(({ slot }) => slot) : [];
   // 節ページに分けた章は本文が節の一覧なので、右の欄の下に続く束の見積もりは前置きの字数だけ
-  // 右の欄の最後の追従ブロックの目次（本文の 節・条。id は standards-heading-ids.mjs の番号の規則）
-  const followHeadings = withStandardHeadingIds(extractHeadings(preamble ?? markdown, 2, 3), target.chapterId);
+  // 右の欄の最後の追従ブロックの目次（このページの本文にある 節・条だけ。id は standards-heading-ids.mjs の番号の規則）
+  const followHeadings = withStandardHeadingIds(extractHeadings(target.splitBySection ? preamble ?? '' : markdown, 2, 3), target.chapterId);
   const railGroups = standardsSidebarContinuation(entry, target, inlinePlan?.chars ?? preamble?.length ?? 0);
   const relatedTopics = getTopicsForStandardText(entry, markdown);
   const referencedDocuments = getReferencedStandardDocuments(entry, markdown);
@@ -132,7 +133,7 @@ export default async function StandardChapterPage({ params }: { params: Promise<
   const mdxOptions = {
     blockJS: false as const,
     blockDangerousJS: true as const,
-    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: target.chapterId }), rehypeScrollableFocus, rehypeShortTableCells] },
+    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: target.chapterId }), rehypeBareUrls, rehypeScrollableFocus, rehypeShortTableCells] },
   };
   // 節（H2）が 2 つ以上ある長い章だけ、各節の終わりに「資料内を移動へ戻る」を置く（先頭の節の前は CSS で隠す）
   const longChapter = !target.splitBySection && (markdown.match(/^## /gm) ?? []).length >= 2;

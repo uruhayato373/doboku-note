@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { toR2Url } from "@/lib/r2-image-loader";
+import { figureSize } from "@/lib/figure-size.mjs";
 import displayWidths from "@/config/figure-display-width.json";
 import ZoomableFigure from "./ZoomableFigure";
 
@@ -40,6 +41,8 @@ export default function ArticleImage({
     large: "w-[calc(100%+4rem)] sm:w-[calc(100%+8rem)] -mx-8 sm:-mx-16",
   };
 
+  // 縦横比は実物に合わせる（指定が無い・違うと、読み込んだ時に下の本文が動く）
+  const actual = figureSize(src);
   const isSvg = src.endsWith(".svg");
   const containerClass = isSvg ? "w-full max-w-2xl mx-auto px-6" : sizeClasses[size];
 
@@ -51,16 +54,17 @@ export default function ArticleImage({
     >
       <div className="w-full">
         {isSvg ? (
-          // SVG は intrinsic 幅（viewBox 幅）で描画する（w-full を付けない）。
-          // 理由: SVG ファイル側で `style="max-width:{viewBox}px;width:100%"` を持つ前提で、
-          // img 要素に w-full を付けると SVG が container 幅まで拡大され、
-          // テキスト・図形が PC 上で 1.5〜1.8x に拡大されて巨大化する。
-          // 詳細: .claude/skills/content/create-svg/SKILL.md §最大表示幅の固定
+          // 幅を持つ SVG はその幅、持たない SVG（viewBox だけ）は欄の幅いっぱいに描かれる。
+          // 寸法を渡すのは縦横比を先に伝えて高さを確保するためで、表示の大きさは変えない
+          // （渡した width が効いて縮まないよう、幅を持たない図には 100% を明示する）。
           <img
             src={toR2Url(src)}
             alt={alt}
+            width={actual?.width}
+            height={actual?.height}
             className="h-auto block mx-auto"
             style={{
+              width: actual?.fluid ? "100%" : undefined,
               maxWidth: "100%",
               height: "auto",
               borderRadius: "2px",
@@ -71,8 +75,8 @@ export default function ArticleImage({
           <Image
             src={src}
             alt={alt}
-            width={width}
-            height={height}
+            width={actual?.width ?? width}
+            height={actual?.height ?? height}
             className="w-full h-auto"
             priority={priority}
             style={{

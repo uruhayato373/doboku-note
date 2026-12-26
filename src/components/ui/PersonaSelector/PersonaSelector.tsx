@@ -61,7 +61,7 @@ const SPOKE_DEFAULT_ITEMS: readonly PersonaSelectorItem[] = [
   {
     persona: "road-municipality",
     caption: "地方公共団体・道路担当課長クラス",
-    href: "#道路発注者",
+    href: "#自治体-道路担当",
   },
 ];
 

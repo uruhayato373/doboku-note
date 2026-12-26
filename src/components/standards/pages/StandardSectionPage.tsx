@@ -28,6 +28,7 @@ import StandardExamLinks from '@/components/standards/StandardExamLinks';
 import { withExamLinks } from '@/lib/standards-exam-links-resolver';
 import { standardsSidebarContinuation } from '@/lib/standards-sidebar-continuation';
 import { rehypeStandardHeadingIds, withStandardHeadingIds } from '@/lib/standards-heading-ids.mjs';
+import rehypeBareUrls from '@/lib/rehype-bare-urls.mjs';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeShortTableCells from '@/lib/rehype-short-table-cells';
 import { buildPageMetadata } from '@/lib/metadata';
@@ -123,7 +124,7 @@ export default async function StandardSectionPage({ params }: { params: Promise<
   const mdxOptions = {
     blockJS: false as const,
     blockDangerousJS: true as const,
-    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: chapter.chapterId }), rehypeScrollableFocus, rehypeShortTableCells] },
+    mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [() => rehypeStandardHeadingIds({ chapterId: chapter.chapterId }), rehypeBareUrls, rehypeScrollableFocus, rehypeShortTableCells] },
   };
   const components = {
     pre: StandardVerbatimTable,

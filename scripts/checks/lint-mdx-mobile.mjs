@@ -829,6 +829,8 @@ function lintArticleOpening(lines, raw, filePath, findings) {
     if (line.trim() === '' || /^\s*\{\/\*/.test(line)) continue;
     // 最初の実コンテンツ行だけを判定して終了
     let kind = null;
+    // 解答速報の状態の区画は、公式の発表状況と確認日を文で答える（試験日・合格発表日の当日ページの型）
+    if (/^<AnswerStatus\b/.test(line)) return;
     if (/^<Callout\b/.test(line)) kind = '<Callout>';
     else if (/^#{2,}\s/.test(line)) kind = `見出し「${line.trim().slice(0, 16)}」`;
     else if (/^\s*\|/.test(line)) kind = '表';

@@ -70,6 +70,8 @@ interface ArticleFooterProps {
   readonly offsiteCta: readonly OffsiteCtaItem[];
   readonly faqs: { q: string; a: string }[];
   readonly hasCategoryNavCard: boolean;
+  /** 記事末の広告を著者情報の前に出す（C3・ad-placement-trials.mjs） */
+  readonly adBeforeAuthor?: boolean;
   readonly authorDates: {
     publishedAt?: string;
     updatedAt?: string;
@@ -99,6 +101,7 @@ export default function ArticleFooter({
   offsiteCta,
   faqs,
   hasCategoryNavCard,
+  adBeforeAuthor = false,
   authorDates,
 }: ArticleFooterProps) {
   // 記事末の転職広告は小型カード（EXP-043 で B を採用）。2 枚並べ（EXP-048）は本文の枠だけで、記事末は 1 枚。noteの位置・順序・幅は固定する。
@@ -358,8 +361,9 @@ export default function ArticleFooter({
       </div>
 
       {/* 執筆者・最終更新日（全記事共通・E-A-T 強化） */}
+      {!adAfterTools && adBeforeAuthor && multiplex}
       <AuthorCard {...authorDates} />
-      {!adAfterTools && multiplex}
+      {!adAfterTools && !adBeforeAuthor && multiplex}
     </>
   );
 }
