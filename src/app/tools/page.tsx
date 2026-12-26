@@ -40,6 +40,7 @@ const FLOWS: Record<string, string> = {
   'oral-practice': '質問に回答 → 掘り下げ → 振り返り',
   'study-plan': '試験日・学習時間 → 今週の目安',
   'gyoumu-worksheet': '経験を記入 → 面接の想定 → 印刷',
+  'lesson-sheets': '教材と用紙を選ぶ → 印刷',
   'keiken-charcount': '答案を入力 → 解答欄との字数比較', 'concrete-time-check': '外気温・時刻 → 時間の限度',
   'concrete-pump-plan': '打込み量・ルート → 台数・圧送距離', 'sling-tension': '荷重・角度 → 張力',
   'trench-legal-check': '深さ・地山 → 確認すべき基準', 'concrete-maturity': '気温・日数 → 積算温度',

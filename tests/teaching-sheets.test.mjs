@@ -1,0 +1,29 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { APPLICATION_LIMIT, EXAMPLE_APPLICATION, WORK_STEPS, countApplicationChars } from '../src/lib/gyoumu-worksheet.mjs';
+import { LESSONS } from '../src/lib/lesson-sheets.mjs';
+
+test('申込書の字数は改行を除き、空白と半角を 1 字で数える', () => {
+  assert.equal(countApplicationChars('ab 1\r\nあ\n'), 5);
+  assert.ok(countApplicationChars(EXAMPLE_APPLICATION) <= APPLICATION_LIMIT);
+  assert.equal(WORK_STEPS.length, 5);
+});
+
+const byId = (id) => LESSONS.find((l) => l.id === id);
+const addMinutes = (hhmm, min) => {
+  const [h, m] = hhmm.split(':').map(Number);
+  const t = h * 60 + m + min;
+  return `${Math.floor(t / 60)}時${String(t % 60).padStart(2, '0')}分`;
+};
+
+test('講師用の解答が条件からの計算と一致する', () => {
+  const c = byId('concrete-time').questions;
+  assert.equal(c[0].a, addMinutes('9:10', 90));
+  assert.equal(c[1].a, addMinutes('13:40', 120));
+  assert.equal(c[2].a, `打ち終わり${addMinutes('10:00', 120)}、到着${addMinutes('10:00', 90)}`);
+  const s = byId('survey-units').questions.map((x) => x.a);
+  assert.deepEqual(s, [`${12 + 30 / 60}°`, `${Math.floor((45 * 60 + 40 + 30 * 60 + 35) / 60)}°${(40 + 35) % 60}′`, `${Math.round((0.6 / 20) * 100)}%`, `${2 * 1.5}m`, `${(25 * 40).toLocaleString('en-US')}㎡、${(25 * 40) / 10000}ha`, `${(4 * 500) / 100}m`]);
+  const e = byId('embankment-order').questions;
+  assert.equal(e[1].a, `${Math.ceil(120 / 30)}層`);
+  assert.equal(e[2].a, `${Math.ceil(120 / 20)}層`);
+});
