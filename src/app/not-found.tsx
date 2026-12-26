@@ -14,7 +14,7 @@ const ENTRANCES = [
 
 export default function NotFound() {
   return (
-    <div className="flex flex-col items-center justify-center min-h-[60vh] text-center px-4 bg-(--bg)">
+    <main className="flex flex-col items-center justify-center min-h-[60vh] text-center px-4 bg-(--bg)">
       <Eyebrow variant="mono" as="div" className="mb-2">404 — Not Found</Eyebrow>
       <h1 className="font-serif font-black text-(--ink) text-6xl sm:text-7xl tracking-tight">404</h1>
       <h2 className="mt-4 font-serif text-xl font-bold text-(--ink-body)">
@@ -33,6 +33,6 @@ export default function NotFound() {
       <nav aria-label="分野から探す" className="mt-10 w-full max-w-2xl grid gap-3 sm:grid-cols-2 text-left">
         {ENTRANCES.map((e) => <LinkTile key={e.href} {...e} />)}
       </nav>
-    </div>
+    </main>
   );
 }
