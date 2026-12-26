@@ -19,43 +19,21 @@
     {
       "sceneId": "premise",
       "start": 3,
-      "end": 14,
-      "narration": "下書きはあるのに、どこを直せばよいか分からない。今日の完成形はこれです。架空の答案を、状況、判断、確認の順に書き直します。",
-      "caption": "架空の答案を、状況・判断・確認の順に直す",
+      "end": 16,
+      "narration": "下書きはあるのに、どこを直せばよいか分からない。今日の完成形はこれです。架空の答案の、どの現場でも言える一文だけを、状況と判断が読める一文に直します。",
+      "caption": "架空の答案の一文だけを直す",
       "visual": {
         "heading": "今日の完成形（架空の答案）",
         "items": [
-          "直す前\n締固めに注意した。良い品質を確保できた。",
-          "直した後\n何が起きそうで\n何を検討・実施し\nどう確かめたか"
-        ],
-        "art": {
-          "type": "compare",
-          "section": "1級土木施工管理技士",
-          "badge": "1級土木施工管理技士",
-          "note": "この動画の答案はすべて架空の例です"
-        }
-      },
-      "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
-    },
-    {
-      "sceneId": "tool",
-      "start": 14,
-      "end": 26,
-      "narration": "使うのはサイトの比較ツールです。「1級土木の経験記述」を選び、「架空の見本を入れる」を押します。入力した本文は保存も送信もされません。",
-      "caption": "経験記述を選び、架空の見本を入れる",
-      "visual": {
-        "heading": "比較ツールに架空の見本を入れる",
-        "items": [
-          "経験記述を選ぶ",
-          "架空の見本を入れる",
-          "本文は保存も送信もしない"
+          "直すのは2文目だけ",
+          "状況と判断が読める形へ",
+          "答案はすべて架空"
         ],
         "art": {
           "type": "screen",
           "section": "1級土木施工管理技士",
           "badge": "1級土木施工管理技士",
-          "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/tool.png",
-          "note": "実際のサイト画面（公開前の版・試作）",
+          "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/premise.png",
           "capture": {
             "path": "/tools/answer-rewrite",
             "steps": [
@@ -65,8 +43,63 @@
                 }
               },
               {
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
+                }
+              }
+            ],
+            "top": {
+              "text": "^変更した箇所$"
+            },
+            "margin": -66
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
+    },
+    {
+      "sceneId": "tool",
+      "start": 16,
+      "end": 29,
+      "narration": "使うのはサイトの比較ツールです。「1級土木の経験記述」を選び、直す前の答案と、直した後の答案を並べて入れます。入力した本文は保存も送信もされません。",
+      "caption": "経験記述を選び、前と後を入れる",
+      "visual": {
+        "heading": "比較ツールに架空の答案を入れる",
+        "items": [
+          "経験記述を選ぶ",
+          "前と後を入れる",
+          "本文は保存も送信もしない"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/tool.png",
+          "capture": {
+            "path": "/tools/answer-rewrite",
+            "steps": [
+              {
                 "click": {
-                  "button": "架空の見本を入れる"
+                  "button": "経験記述"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
                 }
               }
             ],
@@ -74,7 +107,7 @@
               "button": "主任技士"
             },
             "mark": {
-              "button": "架空の見本"
+              "button": "経験記述"
             }
           }
         }
@@ -83,23 +116,22 @@
     },
     {
       "sceneId": "before",
-      "start": 26,
-      "end": 39,
-      "narration": "直す前の文です。品質管理が課題であった。締固めに注意して施工した。良い品質を確保できた。どの現場でも言えるので、何を判断したのかが読み取れません。",
-      "caption": "何を判断したのかが読み取れない",
+      "start": 29,
+      "end": 45,
+      "narration": "直す前の答案です。品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。二つ目の一文は、どの現場でも言えるので、何を判断したのかが読み取れません。",
+      "caption": "2文目は何を判断したのか読めない",
       "visual": {
-        "heading": "直す前：どの現場でも言える",
+        "heading": "直す前：2文目がどの現場でも言える",
         "items": [
           "状況がない",
           "判断がない",
-          "確かめ方がない"
+          "直すのは2文目"
         ],
         "art": {
           "type": "screen",
           "section": "1級土木施工管理技士",
           "badge": "1級土木施工管理技士",
           "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/before.png",
-          "note": "実際のサイト画面（公開前の版・試作）",
           "capture": {
             "path": "/tools/answer-rewrite",
             "steps": [
@@ -109,8 +141,15 @@
                 }
               },
               {
-                "click": {
-                  "button": "架空の見本を入れる"
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
                 }
               }
             ],
@@ -127,44 +166,21 @@
     },
     {
       "sceneId": "questions",
-      "start": 39,
-      "end": 48,
-      "narration": "直す前に、三つを自分に聞きます。何が起きそうだったか。何を調べて、何を決めたか。そして、どう確かめたか。",
-      "caption": "起きそうなこと・決めたこと・確かめ方",
+      "start": 45,
+      "end": 55,
+      "narration": "直す前に、二つを自分に聞きます。何が起きそうだったか。そして、何を調べて、何を決めたか。この二つが、直す理由です。",
+      "caption": "起きそうなことと、決めたこと",
       "visual": {
-        "heading": "見直しの3つの問い",
+        "heading": "直す理由は2つの問い",
         "items": [
           "何が起きそうだった？",
-          "何を調べて何を決めた？",
-          "どう確かめた？"
-        ],
-        "art": {
-          "type": "steps",
-          "section": "1級土木施工管理技士",
-          "badge": "1級土木施工管理技士"
-        }
-      },
-      "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
-    },
-    {
-      "sceneId": "after",
-      "start": 48,
-      "end": 62,
-      "narration": "直した後は、盛土材の含水比が高くなり、締固め度が下回るおそれ、という状況から始めます。含水比を測ってばっ気で乾かすと決め、現場密度試験で確かめています。",
-      "caption": "状況から始め、判断と確認までを書く",
-      "visual": {
-        "heading": "直した後：判断が読める",
-        "items": [
-          "状況：含水比が高い",
-          "判断：測って乾かす",
-          "確認：現場密度試験"
+          "何を調べて何を決めた？"
         ],
         "art": {
           "type": "screen",
           "section": "1級土木施工管理技士",
           "badge": "1級土木施工管理技士",
-          "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/after.png",
-          "note": "実際のサイト画面（公開前の版・試作）",
+          "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/questions.png",
           "capture": {
             "path": "/tools/answer-rewrite",
             "steps": [
@@ -174,8 +190,62 @@
                 }
               },
               {
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
+                }
+              }
+            ],
+            "top": {
+              "css": "label[for=\"draft-before\"]"
+            }
+          }
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
+    },
+    {
+      "sceneId": "after",
+      "start": 55,
+      "end": 70,
+      "narration": "直した一文はこれです。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。起きそうだった状況と、測って決めた対応が読めます。",
+      "caption": "状況と、測って決めた対応が読める",
+      "visual": {
+        "heading": "直した一文：状況と判断が読める",
+        "items": [
+          "状況：含水比が高くなるおそれ",
+          "判断：測って乾かす",
+          "他の文はそのまま"
+        ],
+        "art": {
+          "type": "screen",
+          "section": "1級土木施工管理技士",
+          "badge": "1級土木施工管理技士",
+          "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/after.png",
+          "capture": {
+            "path": "/tools/answer-rewrite",
+            "steps": [
+              {
                 "click": {
-                  "button": "架空の見本を入れる"
+                  "button": "経験記述"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
                 }
               }
             ],
@@ -192,23 +262,22 @@
     },
     {
       "sceneId": "diff",
-      "start": 62,
-      "end": 73,
-      "narration": "下には変更した箇所が出ます。削除は取り消し線、追加は下線です。字数の増減も出るので、解答欄からはみ出していないかも見直せます。",
-      "caption": "取り消し線が削除、下線が追加",
+      "start": 70,
+      "end": 80,
+      "narration": "下には変更した箇所が出ます。削除は取り消し線、追加は下線です。二つ目の一文だけが、変わりました。",
+      "caption": "変わったのは2文目だけ",
       "visual": {
-        "heading": "変わった箇所と字数を確かめる",
+        "heading": "変わった箇所を確かめる",
         "items": [
           "取り消し線＝削除",
           "下線＝追加",
-          "字数の増減"
+          "変更は1か所"
         ],
         "art": {
           "type": "screen",
           "section": "1級土木施工管理技士",
           "badge": "1級土木施工管理技士",
           "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/diff.png",
-          "note": "実際のサイト画面（公開前の版・試作）",
           "capture": {
             "path": "/tools/answer-rewrite",
             "steps": [
@@ -218,14 +287,22 @@
                 }
               },
               {
-                "click": {
-                  "button": "架空の見本を入れる"
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
+                }
+              },
+              {
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
                 }
               }
             ],
             "top": {
               "text": "^変更した箇所$"
-            }
+            },
+            "margin": -66
           }
         }
       },
@@ -233,9 +310,9 @@
     },
     {
       "sceneId": "checklist",
-      "start": 73,
-      "end": 85,
-      "narration": "最後は点検表です。課題、理由、対策、結果などの観点に、自分で印を付けます。公式の採点項目ではなく、書き直す場所を見つけるための表です。",
+      "start": 80,
+      "end": 92,
+      "narration": "最後は点検表です。課題、理由、対策などの観点に、自分で印を付けます。公式の採点項目ではなく、書き直す場所を見つけるための表です。",
       "caption": "公式の採点項目ではない自己点検表",
       "visual": {
         "heading": "最後は自分で点検する",
@@ -248,7 +325,6 @@
           "section": "1級土木施工管理技士",
           "badge": "1級土木施工管理技士",
           "source": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/screens/checklist.png",
-          "note": "実際のサイト画面（公開前の版・試作）",
           "capture": {
             "path": "/tools/answer-rewrite",
             "steps": [
@@ -258,13 +334,15 @@
                 }
               },
               {
-                "click": {
-                  "button": "架空の見本を入れる"
+                "fill": {
+                  "css": "#draft-before",
+                  "value": "品質管理が課題であった。盛土の締固めに注意して施工した。その結果、良い品質を確保できた。"
                 }
               },
               {
-                "check": {
-                  "css": "tbody tr:nth-child(1) td:nth-of-type(2) input"
+                "fill": {
+                  "css": "#draft-after",
+                  "value": "品質管理が課題であった。盛土材の含水比が高くなるおそれがあったため、使う前に含水比を測り、高い土は乾かしてから締め固めた。その結果、良い品質を確保できた。"
                 }
               },
               {
@@ -276,16 +354,13 @@
                 "check": {
                   "css": "tbody tr:nth-child(3) td:nth-of-type(2) input"
                 }
-              },
-              {
-                "check": {
-                  "css": "tbody tr:nth-child(4) td:nth-of-type(2) input"
-                }
               }
             ],
             "top": {
-              "text": "^自分で点検する$"
-            }
+              "css": "thead"
+            },
+            "margin": 16,
+            "width": 500
           }
         }
       },
@@ -293,8 +368,8 @@
     },
     {
       "sceneId": "summary",
-      "start": 85,
-      "end": 96,
+      "start": 92,
+      "end": 103,
       "narration": "見本の工法や数値は写さず、自分が関わった工事の事実だけで書きます。解答欄の指定と字数は、受検する年の問題で確かめてください。",
       "caption": "見本は写さず、自分の事実だけで書く",
       "visual": {
@@ -314,8 +389,8 @@
     },
     {
       "sceneId": "cta",
-      "start": 96,
-      "end": 104,
+      "start": 103,
+      "end": 111,
       "narration": "まずは一文だけ。概要欄の書き方ガイドを開いて、下の比較ツールで直してみてください。",
       "caption": "概要欄のガイドから、一文を直してみる",
       "visual": {
@@ -332,5 +407,11 @@
       },
       "sourceRef": "content/site/civil-construction-1/secondary-experience-writing-guide/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "cover",
+    "coverRevision": "cover-pop-20261226",
+    "layout": "screen-demo"
+  }
 }

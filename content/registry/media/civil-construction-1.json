@@ -326,6 +326,320 @@
       "durationSec": 255.7
     },
     {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/contact-sheet",
+      "role": "contact-sheet",
+      "type": "image/jpeg",
+      "sha256": "bfa9b658f3da63c6e73ad5128c9fde1dbd34f534ed9709ba71a5ede33f53636c",
+      "bytes": 158294,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/contact-sheet.bfa9b658.jpg"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json"
+      },
+      "width": 1920,
+      "height": 1620
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "5fc26ba9f5829b42820bc55907ec3b9c8a56b8ef19c9c52a38c4dfc6114825ef",
+      "bytes": 683695,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/cover.5fc26ba9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『画面と紙』『過去問の』『使い分け』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。 前回の不合格の理由を直す: 過去3回の不合格: (1)3行目の文字が下端18%の字幕の帯に入った (2)背景に矩形の貼り合わせ跡があった (3)3行目の黒縁が字幕の帯にはみ出し、左端8%に赤い線と黄色帯の装飾が入った。今回は3行の見出しを画面の高さの合計45%以内に小さめにして上寄せし、3行目の黒縁の下端を画像の上から75%より上に置く。左端8%には文字も帯も線も装飾も置かず背景だけにする。下端25%は背景だけを全面に続ける。背景は1枚の絵で継ぎ目を作らない。",
+        "promptSha256": "986752116d4f6313c76c424bfdeb2e72ca65e9ab4ee36592129ee25194e9fa86",
+        "generatedAt": "2026-12-26T03:22:17.885Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/work/cover-pop.5fc26ba9.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/preview",
+      "role": "preview",
+      "type": "video/mp4",
+      "sha256": "5a8abd0c28e02008f4b91d3313707a3bbafa4887533315272401b877f187a474",
+      "bytes": 904295,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/preview.5a8abd0c.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json"
+      },
+      "durationSec": 77.792
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/preview-metrics",
+      "role": "preview-metrics",
+      "type": "application/json",
+      "sha256": "9475867ee278f673f1107bc99e3c51f9b0ba0fdeb90894a536840eeeeacd5eef",
+      "bytes": 529,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/preview-metrics.9475867e.json"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "5fc26ba9f5829b42820bc55907ec3b9c8a56b8ef19c9c52a38c4dfc6114825ef",
+      "bytes": 683695,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-001.5fc26ba9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『画面と紙』『過去問の』『使い分け』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。 前回の不合格の理由を直す: 過去3回の不合格: (1)3行目の文字が下端18%の字幕の帯に入った (2)背景に矩形の貼り合わせ跡があった (3)3行目の黒縁が字幕の帯にはみ出し、左端8%に赤い線と黄色帯の装飾が入った。今回は3行の見出しを画面の高さの合計45%以内に小さめにして上寄せし、3行目の黒縁の下端を画像の上から75%より上に置く。左端8%には文字も帯も線も装飾も置かず背景だけにする。下端25%は背景だけを全面に続ける。背景は1枚の絵で継ぎ目を作らない。",
+        "promptSha256": "986752116d4f6313c76c424bfdeb2e72ca65e9ab4ee36592129ee25194e9fa86",
+        "generatedAt": "2026-12-26T03:22:17.885Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "710ab2cf74beee6d14fa514f6fa41147ccd538ad4a22663ff70eac379b31833b",
+      "bytes": 284350,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-002.710ab2cf.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#premise"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "7d90888823d73fd76448a1c4460c153cba0950c02fd18cd990217d02724a1e0b",
+      "bytes": 116096,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-003.7d908888.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#start"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "2173268d7a9989543dad221a9ebf505622e1cebeadd8f6f9c792c821d8760da4",
+      "bytes": 316829,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-004.2173268d.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#explain"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "2d412ee6678b4943b09485111a2d7fc251f4903387a8bf9f9bf653e7e4482c7b",
+      "bytes": 283883,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-005.2d412ee6.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#explain-rest"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "9b1e2807093decf648936a6eee9bd42482dbae749c3c9a44cfcde233caec5bb0",
+      "bytes": 126076,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-006.9b1e2807.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#print-setting"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "72008c8f1f7e56784c1498177ddc639eac577e918a8788330711a0b38100b5ad",
+      "bytes": 278230,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-007.72008c8f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#sheet"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "bfa0e3853caa0e736b32f76df4529218b4112643133dd42e26c056a417ae6f45",
+      "bytes": 254992,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-008.bfa0e385.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#answers"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "68f28450dbcfe21ff417d0c783a97dcb14c0f3af87b1cb77b3091fb20e9813dd",
+      "bytes": 85284,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-009.68f28450.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#summary"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "6a01876102aff3f87e44725fc64a208b638c9187eb68f1fac73b4f0fd795adc9",
+      "bytes": 70480,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-010.6a018761.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json#cta"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-sheet",
+      "role": "scene-sheet",
+      "type": "image/jpeg",
+      "sha256": "df80d98c8c815cfdf20d6ee2e327403a72573c65c48b41fa88557675cbe7fd8c",
+      "bytes": 411925,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/scene-sheet.df80d98c.jpg"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json"
+      },
+      "width": 1920,
+      "height": 1592
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "7fb70f26c6fe7b5fd7779b7023af44ff7ee08807e3379d4d4085df5a90e42ab6",
+      "bytes": 2891,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/subtitles.7fb70f26.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "22ee31327935a77520c537ffcac83e33504dd92babe46559a6352e3e078c2665",
+      "bytes": 5327882,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-enshu-insatsu-tsukaikata/youtube.longform/video.22ee3132.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-enshu-insatsu-tsukaikata/storyboard.json",
+        "specSha256": "38f45aa89b256dbdabf1eb31504fbf33131d28fff239dad8020b570eb1ba91ab",
+        "renderInputSha256": "cea4526b49fb470c45d80ed633108a3a424617e835ac4268afde796562df025a",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 77.8
+    },
+    {
       "id": "civil-construction-1/c1-ichiji-derujun-tokuten/youtube.longform/cover",
       "role": "cover",
       "type": "image/png",
@@ -7736,6 +8050,356 @@
       "durationSec": 265.7
     },
     {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/contact-sheet",
+      "role": "contact-sheet",
+      "type": "image/jpeg",
+      "sha256": "817413e77f5032ee3567344dc1a2afa40354c826b9e71d767a6efa48b2c54b77",
+      "bytes": 165462,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/contact-sheet.817413e7.jpg"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json"
+      },
+      "width": 1920,
+      "height": 1620
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "bcf8a26a6ee5eccd94cf91ef2453ed1867da8412b32069f847c408b7238a513c",
+      "bytes": 741456,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/cover.bcf8a26a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『3問解いて』『復習の日を』『決める』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。 前回の不合格の理由を直す: 安全域違反。文字列と人物は適合だが、3行目「決める」が下端18%の字幕域(941px中y=772より下)へ約50px食い込み、字面の下部が字幕と重なる",
+        "promptSha256": "07eb893311f69619ef51c654d6ae66d2d5bf74f33cbd616c3dc66a524bf876e0",
+        "generatedAt": "2026-12-26T03:09:27.568Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/c1-sanmon-fukushu/work/cover-pop.bcf8a26a.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/preview",
+      "role": "preview",
+      "type": "video/mp4",
+      "sha256": "eb5878d8916abc445d4e9fdab833317b7578fb7b32647393ee5bba75f858fe9a",
+      "bytes": 1094719,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/preview.eb5878d8.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json"
+      },
+      "durationSec": 92.363
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/preview-metrics",
+      "role": "preview-metrics",
+      "type": "application/json",
+      "sha256": "8773ed1c9dc8b2306e4d09b4a812f21f7a0eaf83eb878a83e9cb7d81daf37754",
+      "bytes": 510,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/preview-metrics.8773ed1c.json"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "bcf8a26a6ee5eccd94cf91ef2453ed1867da8412b32069f847c408b7238a513c",
+      "bytes": 741456,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-001.bcf8a26a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『3問解いて』『復習の日を』『決める』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。 前回の不合格の理由を直す: 安全域違反。文字列と人物は適合だが、3行目「決める」が下端18%の字幕域(941px中y=772より下)へ約50px食い込み、字面の下部が字幕と重なる",
+        "promptSha256": "07eb893311f69619ef51c654d6ae66d2d5bf74f33cbd616c3dc66a524bf876e0",
+        "generatedAt": "2026-12-26T03:09:27.568Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "1dd6c480992f2e55f11741e8a2926e9c5b6f4fe26885ef21b1fbef0d5a374aa0",
+      "bytes": 179994,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-002.1dd6c480.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#premise"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "90e99b490db0c5ea227cfb0596f815c1cf6de2e8489b1830977db7eea1defe65",
+      "bytes": 121357,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-003.90e99b49.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#start"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "885fabafabc4d4eff57083cc6437591928f02194d3d89e845eb13c21f61a64a5",
+      "bytes": 266721,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-004.885fabaf.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#answer"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "33d59305aa19f35e72794e27710f37a0a90d14e2e17fbca8ba7b2c0521496eeb",
+      "bytes": 251983,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-005.33d59305.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#answer-rest"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "df34bd60b087e4b06f6e1b43fb89433d892ff9e5dee2b73dd8f911797c41c1dc",
+      "bytes": 318473,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-006.df34bd60.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#explain"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "40940e3e7220a067e9a647d36568160fb9006b72542391ff2d9b4d60940059f4",
+      "bytes": 276915,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-007.40940e3e.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#explain-rest"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "79f50ddd638f0c59bdc01640ac90f35bdbe9f5abe57add1df59ed634a1974d2d",
+      "bytes": 173388,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-008.79f50ddd.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#schedule"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "e053cc5f277cc6604f4265cabffe3037244afb8cc779e6eb3123dfab6cfeee09",
+      "bytes": 122127,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-009.e053cc5f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#result"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "96037baf2f30066f28928f1a866e876a6f74ec9f438d12022e43fe38ae2c91ab",
+      "bytes": 185875,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-010.96037baf.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#review"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "5f69ff08848802c330a2a9f8532305d2e3f9e36d10982992f952f720b8bc0f8b",
+      "bytes": 77179,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-011.5f69ff08.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#summary"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-012",
+      "role": "scene-012",
+      "type": "image/png",
+      "sha256": "0b1d9676e712f818ab00a3638f52853f2aa01360b067f9a39b34fa4733dfe386",
+      "bytes": 55508,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-012.0b1d9676.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json#cta"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-sheet",
+      "role": "scene-sheet",
+      "type": "image/jpeg",
+      "sha256": "750b9b45e60df5336cc5ac08b2ee4b09b72ce833360529eb8ebdc9109e79a435",
+      "bytes": 461003,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/scene-sheet.750b9b45.jpg"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json"
+      },
+      "width": 1920,
+      "height": 1592
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "f60cbe54fb6b730d758794955a7a0e33ce7e5b185f2065b95d3a46f1da9df55d",
+      "bytes": 3500,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/subtitles.f60cbe54.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-sanmon-fukushu/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "cae9f451bf57e4b892be44945da97a052ae23a0d2bbef37efb47a9f1af5f8f7a",
+      "bytes": 5968528,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-sanmon-fukushu/youtube.longform/video.cae9f451.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-sanmon-fukushu/storyboard.json",
+        "specSha256": "471a8a6dd81c87cffb52483c739be9c79ac5919ff44e6d661ee7c34eb0794d65",
+        "renderInputSha256": "df862c14287fc43cd87d90edc544a1f8bb7d8ef17f86e153ed3df625f6bfab10",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 92.4
+    },
+    {
       "id": "civil-construction-1/c1-tensaku-nagare/youtube.longform/cover",
       "role": "cover",
       "type": "image/png",
@@ -8177,6 +8841,320 @@
         }
       },
       "durationSec": 348.2
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/contact-sheet",
+      "role": "contact-sheet",
+      "type": "image/jpeg",
+      "sha256": "8540a46b690e34cd73a7eca83cefb1460f71e96390f22d31a740511904ef2028",
+      "bytes": 227830,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/contact-sheet.8540a46b.jpg"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json"
+      },
+      "width": 1920,
+      "height": 1620
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "682fd1f8e487f3ec049ec014dcfc292fd94c859bbcf09e3eb4806dcd16696c95",
+      "bytes": 703564,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/cover.682fd1f8.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『経験記述の』『一文を直す』『前と後』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "f4db7f75801faac9bb52c9654c817cdd0c363972f2ebc73d1efefd2f4c03cb56",
+        "generatedAt": "2026-12-26T03:09:26.669Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/work/cover-pop.682fd1f8.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/preview",
+      "role": "preview",
+      "type": "video/mp4",
+      "sha256": "a0a0074f0db2efc17a2368e263405129a5f0f1677d64830481eefd88aa1493c2",
+      "bytes": 1138828,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/preview.a0a0074f.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json"
+      },
+      "durationSec": 103.947
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/preview-metrics",
+      "role": "preview-metrics",
+      "type": "application/json",
+      "sha256": "4bc926153c4885551bc21f80242003c05e992342bf07419fefa39a584ac746fc",
+      "bytes": 528,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/preview-metrics.4bc92615.json"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "682fd1f8e487f3ec049ec014dcfc292fd94c859bbcf09e3eb4806dcd16696c95",
+      "bytes": 703564,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-001.682fd1f8.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『経験記述の』『一文を直す』『前と後』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "f4db7f75801faac9bb52c9654c817cdd0c363972f2ebc73d1efefd2f4c03cb56",
+        "generatedAt": "2026-12-26T03:09:26.669Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "04863ce0eaf11d6585ca796a3d7420b4a4f2b3d49d47d16e7ee4fc7b14dfb493",
+      "bytes": 297574,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-002.04863ce0.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#premise"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "e4b2516e62fc084db88785a89824bbc753965f0a084fac23816801f84426daa0",
+      "bytes": 277072,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-003.e4b2516e.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#tool"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "9626167502779ed8ac82aa08f3722da716416982118d6361370a113383048bf9",
+      "bytes": 175928,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-004.96261675.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#before"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "05c9682e2ca55a2e18e65cf38d66edcb752da7a96cf64ffb7bfe1fed3e2d862b",
+      "bytes": 164281,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-005.05c9682e.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#questions"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "fda319ea44fcb29394afadfd197ae47bc7df84c4fc96a7adcbf8c30a8c2cfecd",
+      "bytes": 254853,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-006.fda319ea.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#after"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "683bb2ada108daa7b9b4c21e6b463d908b88a8483deb33455460be3c974f0771",
+      "bytes": 289700,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-007.683bb2ad.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#diff"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "f287c81b1b9a76d21cac945d06641d66d86515de12f9dd9624764e483a88961b",
+      "bytes": 177597,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-008.f287c81b.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#checklist"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "52eba49346a57a9e3f63e7d7bdfa66957ae57b6e768250252dfd5b07ff8b7784",
+      "bytes": 98809,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-009.52eba493.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#summary"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "300e534fcff8c3ad6a6a0c78d324af5c13dc61f9de55abe1741850230718fd3a",
+      "bytes": 61515,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-010.300e534f.png"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json#cta"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-sheet",
+      "role": "scene-sheet",
+      "type": "image/jpeg",
+      "sha256": "2718356a4cfe2442f9dcfed3e304dd2f4ea52406d0ac951d2ab244b713911dd0",
+      "bytes": 455496,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/scene-sheet.2718356a.jpg"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "media-preview",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json"
+      },
+      "width": 1920,
+      "height": 1592
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "09ef2391599055c569fa9370bebad59de841d6aea8659edbfe08c6453c65b441",
+      "bytes": 4010,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/subtitles.09ef2391.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "2df13048a50440313c3c669ff769718688fbedcf86f10b07f862c772762e4d24",
+      "bytes": 6676136,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/c1-tensaku-zengo-jitsuen/youtube.longform/video.2df13048.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/c1-tensaku-zengo-jitsuen/storyboard.json",
+        "specSha256": "51eff2aac60b9571496ca014c39dcfad6ce63969eeced9b9f05dc724b7a18cb6",
+        "renderInputSha256": "9a3a9fa6bcf31b80a2ba647710360e8df04ee3bc948478465433bdb2d0447f01",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 103.933
     },
     {
       "id": "civil-construction-1/civil-license-ladder-order/youtube.longform/cover",
