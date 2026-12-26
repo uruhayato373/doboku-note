@@ -1620,3 +1620,22 @@ html:not([data-subject-lead="lead"]) [data-subject-lead-arm="lead"] {
     --article-pad: clamp(20px, calc(8.362vw - 63.04px), 44px);
   }
 }
+
+/* 印刷する紙面（data-print-sheet）があるページは、その紙面だけを A4 に出す（広告・固定の操作・ヘッダーを混ぜない） */
+@page { margin: 12mm; }
+
+@media print {
+  body:has([data-print-sheet]) :not(:has([data-print-sheet])):not([data-print-sheet]):not([data-print-sheet] *) { display: none !important; }
+  body:has([data-print-sheet]) :has([data-print-sheet]) { display: block !important; position: static !important; margin: 0 !important; padding: 0 !important; max-width: none !important; min-height: 0 !important; border: 0 !important; box-shadow: none !important; }
+  body:has([data-print-sheet]), body:has([data-print-sheet]) :has([data-print-sheet]), [data-print-sheet], [data-print-sheet] * { background: white !important; color: black !important; box-shadow: none !important; }
+  [data-print-sheet] { display: block !important; margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 11pt; line-height: 1.6; }
+  [data-print-sheet] table { width: 100%; border-collapse: collapse; }
+  [data-print-sheet] th, [data-print-sheet] td { border: 1px solid black; padding: 1.5mm 2mm; text-align: left; vertical-align: top; }
+  [data-print-sheet] tr, [data-print-sheet] li { break-inside: avoid; }
+  [data-print-sheet] a { text-decoration: none; overflow-wrap: anywhere; }
+}
+
+@media print {
+  /* 紙でも出典をたどれるように、外部リンクは URL を続けて書く */
+  [data-print-sheet] a[href^="http"]::after { content: " (" attr(href) ")"; }
+}
