@@ -491,7 +491,7 @@
           "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-cover.2ae1d685.png",
           "sha256": "2ae1d6853d953a959b0f2f753e0231ef3ee9473882a7f16802c61c0a1dbfc265"
         },
-        "generatedAt": "2026-12-26T06:33:11.976Z"
+        "generatedAt": "2026-12-26T07:29:03.571Z"
       },
       "copy": {
         "exam": "pe-construction",
@@ -514,7 +514,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-26T06:33:11.976Z",
+        "checkedAt": "2026-12-26T07:29:03.571Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "指定4文字列（総監が制作・河川砂防・海岸・海洋・出題の読み方）が誤字なく、先生の顔・黒縁眼鏡・白ヘルメット・紺作業服と反射帯が崩れていない",
         "userImageReview": "pending"
@@ -545,7 +545,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-premise.7433fcc3.png",
               "sha256": "7433fcc3a05a2badde7974e552e83fa5dce6720d6e6b5b6a7a0363dc9ae7a54d"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/premise-diagram.c0a58bc6.png",
@@ -559,9 +559,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "見出し・3枠の文字・下の注記が指示と1字ずつ一致し、図も破綻なし",
+            "reason": "見出し、3つの枠の文字、注記が原稿どおりで、今の語りの流れと矛盾しない。右の建物と橋の絵は対象の選択を示す抽象図で、切れはなく下端は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -582,7 +582,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-myth.4727f8be.png",
               "sha256": "4727f8be39d50dbb51ef0781ce2e968293d76023203eebc67f5ed7ae647e45d1"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/myth-diagram.55ca9a3a.png",
@@ -596,9 +596,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "見出し、左右の列見出し、項目「読む範囲」と左右の文、2行の注記が指示と一字ずつ一致。右の強調も指示どおりで、切れや重なりはなく下端は無地（見出し上の余白は狭い）。",
+            "reason": "文字は原稿どおり。今の語り（テーマ名は入口で、その先に条件の読み取りが要る）と左右の対比が矛盾せず、下端は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -619,7 +619,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-forms.aba42927.png",
               "sha256": "aba42927eb2e9255fafaeda5b03f698166ea15dd38c51dd7a34594abd81c4f07"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/forms-diagram.fb4d21cd.png",
@@ -633,7 +633,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "II-1/II-2/IIIの3行と注記が指示と一致、数字・枚数も正確",
             "userReview": "pending",
@@ -656,7 +656,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-ii1.9ee223b7.png",
               "sha256": "9ee223b7026b93dc21dcf04fd5640a402ba637ef6b1b0f4623adf4f2c66229ef"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/ii1-diagram.7ae21dc6.png",
@@ -670,9 +670,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "4領域の見出し・キャプション・注記が指示と一致し、河道・ダム堆砂・土砂災害・海岸堤防の図も成立",
+            "reason": "見出し、4つの設問番号と題、注記の全文が指示と一致し、4つの絵は河道の縦断、ダムの堆砂、土砂災害、海岸堤防と合う。今の語り（4設問中3設問が複数挙げることまで求めた）と画面は矛盾しない。注記は指示の2行でなく1行だが左右の端に余裕があって読め、下端約22%は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -693,7 +693,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-ii1cond.e83e4169.png",
               "sha256": "e83e4169870405cde6ea678da99cd2a5fd8b688425d0380b214ccd509e90330e"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/ii1cond-diagram.a18c3bc4.png",
@@ -707,9 +707,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "2枠の文字と注記が指示の内容と一致、誤字なし",
+            "reason": "見出し、2つの枠、注記の文字が原稿どおりで、津波を除く2手法、目的と留意点を複数という語りと一致。丸数字は番号付きの枠の指示によるもの。下端は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -730,7 +730,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-ii2.8781fe28.png",
               "sha256": "8781fe284fa720c3a1e9892e19479c9f921cc078695f15c00e6b0221414abd96"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/ii2-diagram.02bb42dc.png",
@@ -744,9 +744,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "(1)(2)(3)の設問文字と注記が指示と一致、崩れなし",
+            "reason": "見出し、3つの設問、注記の文字が原稿どおりで、語りの(1)調査、(2)手順、(3)調整と一致。矢印は番号順の向きで矛盾せず、下端は無地。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -767,7 +767,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-ii2cond.0403c6b9.png",
               "sha256": "0403c6b9027c59ddde063e509a81948037dc6a3957acd726a1989e3087d9cfd8"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/ii2cond-diagram.8a7bfae3.png",
@@ -781,7 +781,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "II-2-1・II-2-2の文字と注記が指示と一致",
             "userReview": "pending",
@@ -804,7 +804,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-iii.e5171966.png",
               "sha256": "e5171966fb18a0efd8284df100a81eb97e05bf043fc2173a3a1acc98e11eaac9"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/iii-diagram.3a0029fa.png",
@@ -818,7 +818,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し・(1)〜(3)の文字・注記が指示と一致、アイコンも破綻なし",
             "userReview": "pending",
@@ -841,7 +841,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-steps.41cab271.png",
               "sha256": "41cab2712be20a223240eb4e13586de87a8dfd2a0e4d07e5a519a38d29c5ad8d"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/steps-diagram.cf9bde91.png",
@@ -855,7 +855,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し・3行・注記が指示と一致、誤字なし",
             "userReview": "pending",
@@ -867,7 +867,7 @@
           "inputSha256": "75c7c6e83cfcf3f3bd8a037726384984a1fcc6d153bb60d841cac00a8fa5db3c",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『河川砂防海岸の出題は、条件を読む』。 構図: 番号付きの大きな枠を横に並べる構図。 図に入れる文字: 『II-1：河道・ダム・砂防・海岸』 『II-2：調査・手順・調整』 『III：観点・解決策・新たなリスク』 『条件を読む』。 図の下、下端の字幕の帯より上に『本動画の独自の整理。受検年度は公式情報で確認』の全文を省かずに入れる。 この場面の説明（文字にしない）: まとめます。河川、砂防及び海岸・海洋の出題は、II-1、II-2、IIIで問われ方が違います。II-1は4領域から選び、II-2は調査、手順、調整の三つ、IIIは観点から新たなリスクまでです。そして、テーマ名より、問題文の条件を読むこと。受検年度の問題と日程は、公式の情報で確認してください。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『河川砂防海岸の出題は、条件を読む』。 構図: 番号付きの大きな枠を横に並べる構図。 図に入れる文字: 『II-1：河道・ダム・砂防・海岸』 『II-2：調査・手順・調整』 『III：観点・解決策・新たなリスク』 『条件を読む』。 図の下、下端の字幕の帯より上に『本動画の独自の整理。受検年度は公式情報で確認』の全文を省かずに入れる。この注記は2行に分け、横幅を図の幅の内側に収めて、左右の端に近づけない。 この場面の説明（文字にしない）: まとめます。令和8年度の河川、砂防及び海岸・海洋の出題は、II-1、II-2、IIIで問われ方が違います。II-1は4領域から選び、II-2は調査、手順、調整の三つ、IIIは観点から新たなリスクまでです。そして、テーマ名より、問題文の条件を読むこと。受検年度の問題と日程は、公式の情報で確認してください。 前回の不合格の理由を直す: 矢印は1本も描かない。3つの円は並列の区分なので、円と円の間は空白だけにする。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -875,26 +875,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-recap.a2dd4da3.png",
-              "sha256": "a2dd4da30ac7e1a4ab1e6c50715dd97bf22c4970cab4ad03a2c33bbf8f21ce42"
+              "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-recap.b9428a60.png",
+              "sha256": "b9428a6054b0bfcb983fe5213ffe8da7bad40b79d864709c26ec3ce259bf5a27"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
-            "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/recap-diagram.b25d4583.png",
-            "sha256": "b25d4583d1b13b9c7792d0b1cd9dc66334a310d498a373a41d10e63fb0272389",
+            "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/recap-diagram.91de6880.png",
+            "sha256": "91de688003a401e9c4d743cf02aa5f7aad1c3b2947819f467853963237730b88",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "a2dd4da30ac7e1a4ab1e6c50715dd97bf22c4970cab4ad03a2c33bbf8f21ce42"
+            "sourceSha256": "b9428a6054b0bfcb983fe5213ffe8da7bad40b79d864709c26ec3ce259bf5a27"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "見出し・3枠・条件を読む・注記が指示と一致、トータルステーション等の絵も成立",
+            "reason": "見出し、3枠、「条件を読む」、2行の注記の文字が原稿と一致し、矢印がなくなって3区分が並列に読める。区切りの全角コロンは描かれていないが、区分名の札と横線で内容が分かれていて意味は変わらない。下端は約y=775px（下端から約18%）で字幕の検査範囲より上。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -915,7 +915,7 @@
               "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/factory/raw-cta.0f1cdf87.png",
               "sha256": "0f1cdf87972f7aa50aff45c74b0551cc726045c59888b696702e1cea72fa43ae"
             },
-            "generatedAt": "2026-12-26T06:33:11.976Z"
+            "generatedAt": "2026-12-26T07:29:03.571Z"
           },
           "output": {
             "path": ".tmp/media/pe-construction/pe-river-coast-shutsudai-yomikata/work/cta-diagram.97e84dd5.png",
@@ -929,7 +929,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-26T06:33:11.976Z",
+            "checkedAt": "2026-12-26T07:29:03.571Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し・書名・収録内容の文字が指示と一致、価格・URLなし",
             "userReview": "pending",

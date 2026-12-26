@@ -2500,7 +2500,7 @@
       "work": "pe-river-coast-shutsudai-yomikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "rendered",
       "media": {
         "cover": "pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/cover",
         "scene-001": "pe-construction/pe-river-coast-shutsudai-yomikata/youtube.longform/scene-001",
@@ -2520,9 +2520,22 @@
       },
       "copy": "content/sns/video-packs/pe-construction/pe-river-coast-shutsudai-yomikata/youtube.json#longform",
       "times": {
-        "rendered": "2026-11-21T12:56:21.673Z"
+        "rendered": "2026-12-26T07:49:43.459Z"
       },
-      "publishAt": "2026-12-18T03:15:00Z"
+      "publishAt": "2027-05-10T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T07:33:26.134Z",
+          "digest": "7c49e454fdc2cdcd8c2b91f331386175abb9050e59fd77728c1af5fef5af568a"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T07:33:26.134Z",
+        "contentSha256": "2bf06cde9f30d9e96e06744584ab57a1d199e91778df9a0d017a98c44cd3c232"
+      }
     },
     {
       "id": "pe-construction/pe-road-shutsudai-yomikata/youtube.longform",
