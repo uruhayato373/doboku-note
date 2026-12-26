@@ -35,6 +35,10 @@ const toolGroup = (href: string) => /concrete-|water-content/.test(href) ? 'conc
 const FLOWS: Record<string, string> = {
   'kakomon-quiz': '年度・問題を選ぶ → 解答・復習', 'pe-first-stage': '科目・年度を選ぶ → 解答・復習', // qualification-ssot: allow 操作手順の説明で資格名ではない
   'juken-shikaku': '年齢・実務経験 → 受験資格', 'career-check': '工種・立場・経験 → 強みの整理',
+  'calc-steps': '条件 → 式 → 数値 → 単位 → 丸め',
+  'answer-rewrite': '初稿と改稿 → 変更箇所と自己点検',
+  'oral-practice': '質問に回答 → 掘り下げ → 振り返り',
+  'study-plan': '試験日・学習時間 → 今週の目安',
   'keiken-charcount': '答案を入力 → 解答欄との字数比較', 'concrete-time-check': '外気温・時刻 → 時間の限度',
   'concrete-pump-plan': '打込み量・ルート → 台数・圧送距離', 'sling-tension': '荷重・角度 → 張力',
   'trench-legal-check': '深さ・地山 → 確認すべき基準', 'concrete-maturity': '気温・日数 → 積算温度',

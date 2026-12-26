@@ -14,6 +14,30 @@ export const TOOLS = [
     tag: "演習",
   },
   {
+    href: "/tools/calc-steps",
+    title: "配合計算・単位換算の段階別演習",
+    desc: "コンクリートの配合計算と単位換算を、前提・式・数値・単位・丸めの順に1段ずつ解き、間違えた段で理由を確認。",
+    tag: "演習",
+  },
+  {
+    href: "/tools/answer-rewrite",
+    title: "答案の書き直し比較（小論文・経験記述）",
+    desc: "初稿と改稿を並べて文字数と変更箇所を表示し、課題・理由・対策・結果を自分で点検。本文は保存も送信もしません。",
+    tag: "演習",
+  },
+  {
+    href: "/tools/oral-practice",
+    title: "技術士 口頭試験の模擬面接",
+    desc: "建設部門・総合技術監理部門の各3問を、質問・回答・掘り下げ・振り返りの順に時間を計って練習。録音はしません。",
+    tag: "演習",
+  },
+  {
+    href: "/tools/study-plan",
+    title: "試験日から逆算する学習計画の計算",
+    desc: "試験日・週の学習日数・1日の時間・復習の割合から、使える時間と今週の演習の目安を根拠つきで表示。",
+    tag: "計算",
+  },
+  {
     href: "/tools/juken-shikaku",
     title: "受験資格チェッカー",
     desc: "1級・2級土木施工管理技士の受験資格を、年齢・実務経験から判定。令和6年度〜の新受検資格に対応。",
@@ -111,10 +135,14 @@ const ARTICLE_TOOLS: Record<string, string[]> = {
   // 2026-12-22: 勉強法を読み終えた人を、記事末の教材の案内の前に無料の過去問演習へ（DN-1512）
   'civil-construction-1-guide-study-plan': ['kakomon-quiz'],
   'civil-construction-1-guide-study-method': ['kakomon-quiz'],
-  'civil-construction-1-textbook-concrete-mix-design': ['water-content'],
+  'civil-construction-1-textbook-concrete-mix-design': ['water-content', 'calc-steps'],
   'civil-construction-1-textbook-concrete-placement': ['concrete-time-check', 'concrete-pump-plan'],
-  'concrete-engineer-textbook-mix-design': ['water-content'],
-  'concrete-chief-engineer-textbook-mix-design': ['water-content'],
+  'concrete-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'concrete-chief-engineer-textbook-mix-design': ['water-content', 'calc-steps'],
+  'concrete-chief-engineer-guide-essay': ['answer-rewrite'],
+  'civil-construction-1-secondary-experience-writing-guide': ['keiken-charcount', 'answer-rewrite'],
+  'pe-construction-koutou-shiken': ['oral-practice'],
+  'pe-comprehensive-management-koutou-shiken': ['oral-practice'],
 };
 
 /** 資格の一覧ページに出すツール（記事ごとの対応は ARTICLE_TOOLS）。 */
