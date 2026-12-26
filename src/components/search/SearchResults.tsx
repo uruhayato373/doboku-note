@@ -14,8 +14,12 @@ interface SearchResultsProps {
   images?: Record<string, CardImage>;
   results: SearchResult;
   isLoading: boolean;
-  error?: string | null;
+  error?: boolean;
   query: string;
+  /** 絞り込んでいる資格の名前（絞り込みなしは空） */
+  categoryLabel?: string;
+  /** 検索語を保ったまま、資格の絞り込みを外す */
+  onClearCategory?: () => void;
 }
 
 export function SearchResults({
@@ -24,6 +28,8 @@ export function SearchResults({
   isLoading,
   error,
   query,
+  categoryLabel = "",
+  onClearCategory,
 }: SearchResultsProps) {
   if (isLoading) {
     return (
@@ -36,8 +42,8 @@ export function SearchResults({
   if (error) {
     return (
       <div className="text-center py-12">
-        <p className="text-(--color-danger) mb-4">
-          検索中にエラーが発生しました: {error}
+        <p role="alert" className="text-(--color-danger) mb-4">
+          検索データを読み込めませんでした。通信の状態を確かめて、もう一度お試しください。
         </p>
         <Button onClick={() => window.location.reload()}>
           再試行
@@ -57,14 +63,21 @@ export function SearchResults({
   }
 
   if (results.posts.length === 0) {
+    const elsewhere = categoryLabel ? results.totalAll : 0;
     return (
-      <div className="text-center py-12">
-        <p className="text-(--ink-body) mb-2">
-          「{query}」に一致する記事が見つかりませんでした
+      <div className="py-12 text-center" role="status">
+        <p className="mb-2 text-(--ink-body)">
+          {categoryLabel ? `「${categoryLabel}」の中に、` : ""}「{query}」に一致する記事が見つかりませんでした
         </p>
-        <p className="text-sm text-(--ink-muted)">
-          別のキーワードで検索してみてください
-        </p>
+        {elsewhere > 0 ? (
+          <Button className="mt-3" onClick={onClearCategory}>
+            絞り込みを外して {elsewhere}件を見る
+          </Button>
+        ) : (
+          <p className="text-sm text-(--ink-muted)">
+            語を短くする・別の言い方にするか、下の資格・分野から探してください
+          </p>
+        )}
       </div>
     );
   }

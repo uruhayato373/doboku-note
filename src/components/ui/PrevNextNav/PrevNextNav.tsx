@@ -39,7 +39,7 @@ export function PrevNextPair({ prev, next, prevLabel, nextLabel, data }: PairPro
   );
 }
 
-interface PrevNextNavProps extends Omit<PairProps, 'data'> {
+interface PrevNextNavProps extends PairProps {
   readonly heading: string;
   readonly track: string;
 }

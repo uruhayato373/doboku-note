@@ -3,7 +3,7 @@
  * audit-pe-textbook-keyword-coverage.mjs
  *
  * 総監標準テキスト5管理（content/sources/textbook/技術士（総監）/テキスト/総監標準テキスト/）の
- * H3・H4 概念見出しを、公開ハブ（keyword-2026）＋個別キーワードページ＋設定
+ * H3・H4 概念見出しを、公開ハブ（keyword-2027）＋個別キーワードページ＋設定
  * （pe-chapters.json / doc-meta-index.json）と機械照合し、A〜G 意味判定の入力となる
  * 候補データ（candidates JSON）を生成する。
  *
@@ -55,7 +55,7 @@ const MANAGEMENT_FILES = [
 ];
 const HUB_PATH = path.join(
   ROOT,
-  'content/site/pe-comprehensive-management/keyword-2026/article.mdx',
+  'content/site/pe-comprehensive-management/keyword-2027/article.mdx',
 );
 const PE_POSTS_DIR = path.join(ROOT, 'content/site/pe-comprehensive-management');
 const PE_CHAPTERS = path.join(ROOT, 'src/config/pe-chapters.json');
@@ -315,7 +315,7 @@ for (const [slug, meta] of metaBySlug.entries()) {
 }
 
 // ---- 3. ハブ抽出 -----------------------------------------------------------
-const hubRaw = readFileOrDie(HUB_PATH, 'ハブ(keyword-2026)');
+const hubRaw = readFileOrDie(HUB_PATH, 'ハブ(keyword-2027)');
 inputContents.push(hubRaw);
 // 3-a. リンク: [label](/docs/pe-comprehensive-management-SLUG)
 const hubLinkSlugs = new Set();

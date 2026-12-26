@@ -77,6 +77,18 @@ export async function countEmbeds(page) {
   );
 }
 
+/** 挿入メニューを開く。ボタンは見えているのにクリックが返らないことがある（2026-12-26・neb0cae7fce5a）ので、開いていなければ 1 回だけ押し直す。 */
+export async function openInsertMenu(button, fileItem, waitMs = 2000) {
+  try {
+    await button.click({ timeout: 8000 });
+  } catch (e) {
+    if (await fileItem.count()) return;
+    console.log(`[attach] メニューのクリックが返らない → 1 回だけ押し直す（${e.message.split('\n')[0]}）`);
+    await sleep(waitMs);
+    await button.click({ timeout: 8000 });
+  }
+}
+
 /**
  * エディタへファイルを1件添付する。保存はしない（呼び出し側が公開フローを回す）。
  * @param {import('playwright').Page} page
@@ -118,10 +130,10 @@ export async function attachFileInEditor(page, fileAbs, { anchor = null, timeout
   const embedsBefore = await countEmbeds(page);
   const menu = page.locator('[aria-label="メニューを開く"]');
   if (!(await menu.count())) return { ok: false, reason: 'メニューを開く 未検出', embedsBefore, embedsAfter: embedsBefore };
-  await menu.last().click({ timeout: 8000 });
+  const fileItem = page.getByText('ファイル', { exact: true });
+  await openInsertMenu(menu.last(), fileItem);
   await sleep(1200);
 
-  const fileItem = page.getByText('ファイル', { exact: true });
   if (!(await fileItem.count())) return { ok: false, reason: 'メニューに「ファイル」未検出', embedsBefore, embedsAfter: embedsBefore };
 
   // アップロードの API の応答を控える。カードが出ないとき、上限・一時障害・未送信のどれかを見分ける材料にする

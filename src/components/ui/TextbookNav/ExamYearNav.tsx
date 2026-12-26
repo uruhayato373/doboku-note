@@ -1,3 +1,4 @@
+import { operationLinkProps } from '@/config/adsense';
 import type { DocMeta } from '@/lib/docs';
 import { findYearSiblings } from '@/lib/exam-year-nav.mjs';
 import PrevNextNav from '@/components/ui/PrevNextNav/PrevNextNav';
@@ -21,6 +22,7 @@ export default function ExamYearNav({ currentSlug, categoryArticles }: ExamYearN
         next={find(newer)}
         prevLabel="前の年度"
         nextLabel="次の年度"
+        data={operationLinkProps()}
       />
     </div>
   );

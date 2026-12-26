@@ -1,136 +1,17 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-24T22-45-07Z",
-  "collectedAt": "2026-12-24T22:45:07.173Z",
+  "runId": "2026-12-25T22-50-11Z",
+  "collectedAt": "2026-12-25T22:50:11.209Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "d92c5ce21",
+  "scriptVersion": "d656d27c7",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 205,
+  "targetCount": 195,
   "items": [
-    {
-      "slug": "/standards/kanto/manual/2-2",
-      "url": "https://doboku-note.com/standards/kanto/manual/2-2",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "URL が Google に認識されていません",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-first-stage/guide/after-pass",
-      "url": "https://doboku-note.com/exam/pe-first-stage/guide/after-pass",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/11/29 4:47:25",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/standards/tohoku/reference/40-1",
-      "url": "https://doboku-note.com/standards/tohoku/reference/40-1",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "URL が Google に認識されていません",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/practice/river-facility-inspection-operation",
-      "url": "https://doboku-note.com/practice/river-facility-inspection-operation",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/16 9:47:22",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/standards/mlit/sekou-kanri-kijun/9-9",
-      "url": "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/9-9",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "URL が Google に認識されていません",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/fundamental-information-engineer/guide/from-it-passport",
-      "url": "https://doboku-note.com/exam/fundamental-information-engineer/guide/from-it-passport",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/20 5:27:42",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-comprehensive-management/keywords/equipment-economics",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/equipment-economics",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/05 18:12:24",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
     {
       "slug": "/standards/kyushu/hikkei-common-08/2-3",
       "url": "https://doboku-note.com/standards/kyushu/hikkei-common-08/2-3",
@@ -149,12 +30,12 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/exam/pe-comprehensive-management/pillar/information-management-pillar",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/pillar/information-management-pillar",
+      "slug": "/exam/civil-construction-1/textbook/pavement-repair-quality",
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/pavement-repair-quality",
       "inspected": {
         "state": "not-indexed",
         "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/18 15:24:33",
+        "lastCrawl": "2026/10/11 1:54:40",
         "discoveredVia": "sitemap",
         "crawlAllowed": true,
         "indexingAllowed": true
@@ -166,8 +47,76 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/standards/tohoku/reference/33-1",
-      "url": "https://doboku-note.com/standards/tohoku/reference/33-1",
+      "slug": "/exam/civil-construction-1/textbook/embankment",
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/embankment",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/10/03 10:34:55",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/pe-comprehensive-management/keywords/environmental-accounting",
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/environmental-accounting",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/23 13:13:50",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/pe-comprehensive-management/keywords/hr-systems",
+      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/hr-systems",
+      "inspected": {
+        "state": "indexed",
+        "reason": null,
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": false,
+        "status": "already-indexed"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/pe-first-stage/primary/r08-management-engineering",
+      "url": "https://doboku-note.com/exam/pe-first-stage/primary/r08-management-engineering",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/16 14:21:47",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/hokkaido/local/1-3",
+      "url": "https://doboku-note.com/standards/hokkaido/local/1-3",
       "inspected": {
         "state": "not-indexed",
         "reason": "検出 - インデックス未登録",
@@ -183,8 +132,42 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/standards/mlit/sekou-kanri-kijun/3-1",
-      "url": "https://doboku-note.com/standards/mlit/sekou-kanri-kijun/3-1",
+      "slug": "/exam/civil-construction-1/primary/h25-a",
+      "url": "https://doboku-note.com/exam/civil-construction-1/primary/h25-a",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/17 13:17:11",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/mlit/common/10-4",
+      "url": "https://doboku-note.com/standards/mlit/common/10-4",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "URL が Google に認識されていません",
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/standards/tohoku/reference/35-1",
+      "url": "https://doboku-note.com/standards/tohoku/reference/35-1",
       "inspected": {
         "state": "not-indexed",
         "reason": "検出 - インデックス未登録",
@@ -198,13 +181,47 @@
         "status": "accepted"
       },
       "reachedVerdict": true
+    },
+    {
+      "slug": "/topics/safety-management-cem",
+      "url": "https://doboku-note.com/topics/safety-management-cem",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/11/12 17:37:29",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/pe-first-stage/primary/h26-fisheries",
+      "url": "https://doboku-note.com/exam/pe-first-stage/primary/h26-fisheries",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/17 14:33:28",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
     }
   ],
   "status": "ok",
   "summary": {
-    "inspected": 11,
+    "inspected": 12,
     "accepted": 10,
-    "alreadyIndexed": 1,
+    "alreadyIndexed": 2,
     "unreadable": 0
   }
 }

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { operationLinkProps } from '@/config/adsense';
 
 // 年度別過去問の問題番号のボタンと、次の行き先（前後の年度・演習アプリ）。冒頭の目次（QuestionJumpNav）と
 // 上端の追従バー（QuestionStickyBar）が同じものを出す（同じ並びを 2 か所で書かない）。hook を使わないので server でも client でも描ける。
@@ -49,6 +50,7 @@ export function QuestionChipList({ items, currentId, onPick }: {
     <li key={it.id}>
       <a
         href={`#${it.id}`}
+        {...operationLinkProps()}
         aria-label={`問題 ${it.label} へ移動`}
         aria-current={it.id === currentId ? 'location' : undefined}
         onClick={onPick}
@@ -84,19 +86,19 @@ export function QuestionNextLinkRow({ older, newer, quiz, onPick, labelPrefix }:
   return (
     <div className="flex flex-wrap gap-1.5">
       {older && (
-        <Link href={older.href} {...(onPick ? { onClick: onPick } : {})} data-cta-label={`${labelPrefix}-older`} className={NEXT_LINK}>
+        <Link href={older.href} {...operationLinkProps()} {...(onPick ? { onClick: onPick } : {})} data-cta-label={`${labelPrefix}-older`} className={NEXT_LINK}>
           <span aria-hidden="true" className="mr-1">←</span>
           {older.label}
         </Link>
       )}
       {newer && (
-        <Link href={newer.href} {...(onPick ? { onClick: onPick } : {})} data-cta-label={`${labelPrefix}-newer`} className={NEXT_LINK}>
+        <Link href={newer.href} {...operationLinkProps()} {...(onPick ? { onClick: onPick } : {})} data-cta-label={`${labelPrefix}-newer`} className={NEXT_LINK}>
           {newer.label}
           <span aria-hidden="true" className="ml-1">→</span>
         </Link>
       )}
       {quiz && (
-        <Link href={quiz.href} {...(onPick ? { onClick: onPick } : {})} data-cta-label={`${labelPrefix}-quiz`} className={`${NEXT_LINK} font-bold`}>
+        <Link href={quiz.href} {...operationLinkProps()} {...(onPick ? { onClick: onPick } : {})} data-cta-label={`${labelPrefix}-quiz`} className={`${NEXT_LINK} font-bold`}>
           {quiz.label}
           <span aria-hidden="true" className="ml-1">→</span>
         </Link>

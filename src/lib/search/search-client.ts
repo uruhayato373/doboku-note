@@ -27,6 +27,8 @@ export interface SearchQuery {
 export interface SearchResult {
   posts: SearchIndexEntry[];
   total: number;
+  /** 資格で絞り込む前の件数（0 件のとき、絞り込みを外せば見つかるかを伝える） */
+  totalAll: number;
   page: number;
   totalPages: number;
   query: string;
@@ -54,16 +56,12 @@ let cachedQuery: { q: string; results: Promise<PagefindResult[]>; entryAt: Map<n
 
 async function getPagefind(): Promise<PagefindModule> {
   if (pf) return pf;
-  try {
-    // @ts-expect-error - pagefind runtime is served from /pagefind/ at run time only
-    pf = await import(/* webpackIgnore: true */ /* turbopackIgnore: true */ "/pagefind/pagefind.js");
-    await pf!.init();
-    return pf!;
-  } catch {
-    throw new Error(
-      "検索インデックスが未生成です。npm run build を実行してください。"
-    );
-  }
+  // 索引はビルド時に作る。開発サーバーでは先に npm run build が要る
+  // @ts-expect-error - pagefind runtime is served from /pagefind/ at run time only
+  const loaded: PagefindModule = await import(/* webpackIgnore: true */ /* turbopackIgnore: true */ "/pagefind/pagefind.js");
+  await loaded.init();
+  pf = loaded;
+  return loaded;
 }
 
 function categoryFromPath(path: string): string {
@@ -95,12 +93,15 @@ function toEntry(data: PagefindData): SearchIndexEntry {
   };
 }
 
+/** 全角の英数字・記号と余分な空白をそろえる（「ＰＣ」でも「PC」と同じ結果にする） */
+const normalizeQuery = (q: string) => q.normalize("NFKC").replace(/\s+/gu, " ").trim();
+
 export async function search(query: SearchQuery): Promise<SearchResult> {
-  const q = query.q.trim();
+  const q = normalizeQuery(query.q);
   const page = query.page ?? 1;
   const limit = query.limit ?? 10;
 
-  if (!q) return { posts: [], total: 0, page, totalPages: 0, query: "" };
+  if (!q) return { posts: [], total: 0, totalAll: 0, page, totalPages: 0, query: "" };
 
   // 資格切替・ページ送りで同じ結果を再取得しない。
   // 保持は直近1検索だけ。失敗した取得は次の操作で再試行できる。
@@ -138,7 +139,7 @@ export async function search(query: SearchQuery): Promise<SearchResult> {
   }
   const totalPages = Math.ceil(total / limit);
 
-  return { posts: paged, total, page, totalPages, query: q };
+  return { posts: paged, total, totalAll: results.length, page, totalPages, query: query.q.trim() };
 }
 
 export async function getSuggestions(
@@ -148,7 +149,7 @@ export async function getSuggestions(
   if (q.length < 2) return [];
   try {
     const engine = await getPagefind();
-    const raw = await engine.search(q);
+    const raw = await engine.search(normalizeQuery(q));
     const top = raw.results.slice(0, limit);
     const dataList = await Promise.all(top.map((r) => r.data()));
     return dataList.map((d) => d.meta.title ?? "").filter(Boolean);

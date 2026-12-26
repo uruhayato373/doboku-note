@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { todayJst } from './jst-date.mjs';
 import { loadSiteRoutes, rewriteLegacySiteLinks } from './site-links.mjs';
-import { expectedPdfName } from './note-delivery-copy.mjs';
+import { expectedPdfName, siblingPdfNames } from './note-delivery-copy.mjs';
 import { figureSvgFor, NOTE_FIGURE_RENDER_VERSION } from './note-figure-png.mjs';
 import { resolveAuthorBannerOrigin } from './note-images.mjs';
 
@@ -244,7 +244,8 @@ export function assetParts(articlePath, { root = '', offloaded = OFFLOADED } = {
   }
   const expected = expectedPdfName(key, root || undefined);
   if (expected && !(`pdf/${expected}` in parts)) unplaced.push(`pdf/${expected}`);
-  return { parts, ledgerOnly, unplaced, hash: joinAssetParts(parts) };
+  const sibling = [...siblingPdfNames(key, root || undefined)].flatMap((n) => [`/${n}`, `pdf/${n}`]);
+  return { parts, ledgerOnly, unplaced, sibling, hash: joinAssetParts(parts) };
 }
 
 // 順序は従来の assetHash と同じ（本文画像→直下 PDF→pdf/ PDF の挿入順）ので、記録済みハッシュと互換
@@ -262,6 +263,7 @@ export function assetHash(articlePath, opts) {
  * 公開時に記録したアセット（記録ハッシュ rec・部品 recParts）と今の手元・台帳を比べる。
  *   same       … 一致（PDF を取り寄せる前でも後でも、同じ版なら同じ）
  *   drift      … 実際に変わった（手元か台帳で確認できる部品の内容が記録と違う・部品が増減した）
+ *                同じフォルダの別の記事の PDF（cur.sibling）だけが変わったときは、自分の添付は変わっていないので same
  *   unverified … 照合できない（記録の部品が手元にも台帳にも無い／部品を記録していない記録でハッシュが違い、
  *                手元に無い PDF が絡む）。反映済みにも反映待ちにもしない
  */
@@ -270,12 +272,14 @@ export function assetVerdict(rec, recParts, cur) {
   const weak = [...cur.unplaced, ...cur.ledgerOnly];
   if (!recParts) return weak.length ? { state: 'unverified', labels: weak } : { state: 'drift', labels: [] };
   const changed = [], unverified = [];
+  const sibling = new Set(cur.sibling);
   // 記録が MISSING の部品は、公開時の照合が実体を引けなかっただけ（著者バナーの原本を引く前の記録・DN-1485）。
   // いま実体が見えても「変わった」とは数えず、次の公開で実ハッシュに置き換わるのを待つ（一斉に改訂にしない）。
-  let adopted = 0;
+  let adopted = 0, others = 0;
   for (const [l, h] of Object.entries(cur.parts)) {
     if (recParts[l] === h) continue;
     if (recParts[l] === 'MISSING') { adopted++; continue; }
+    if (sibling.has(l)) { others++; continue; }
     changed.push(l);
   }
   for (const l of Object.keys(recParts)) {
@@ -286,7 +290,7 @@ export function assetVerdict(rec, recParts, cur) {
   }
   if (changed.length) return { state: 'drift', labels: changed };
   if (unverified.length) return { state: 'unverified', labels: unverified };
-  return adopted ? { state: 'same', labels: [] } : { state: 'drift', labels: [] };
+  return adopted || others ? { state: 'same', labels: [] } : { state: 'drift', labels: [] };
 }
 
 // ---- 題名（titleHashes: {articlePath→hash}） ----

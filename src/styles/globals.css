@@ -1284,6 +1284,12 @@
   font-weight: 700;
 }
 
+/* 追従ブロックの目次は 1 項目 1 行（折り返しで高さが変わると下の広告の枠が動く） */
+.toc-content.toc-content-compact a {
+  max-height: 1.5em;
+  -webkit-line-clamp: 1;
+}
+
 /* Vertical line */
 .toc-content .ol-depth-1::before {
   position: absolute;

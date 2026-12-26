@@ -21,17 +21,21 @@ export function SearchBox({
   const [uncontrolledValue, setUncontrolledValue] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const suggestionsRef = useRef<HTMLDivElement>(null);
+  // 最後に頼んだ候補だけを出す（遅れて届いた古い応答で上書きしない）
+  const latestInput = useRef("");
   const inputValue = value ?? uncontrolledValue;
   const fetchSuggestions = useCallback(async (input: string) => {
+    latestInput.current = input;
     if (input.length < 2) {
       setSuggestions([]);
       return;
     }
     try {
       const { getSuggestions } = await import("@/lib/search/search-client");
-      setSuggestions(await getSuggestions(input, 5));
+      const found = await getSuggestions(input, 5);
+      if (latestInput.current === input) setSuggestions(found);
     } catch {
-      setSuggestions([]);
+      if (latestInput.current === input) setSuggestions([]);
     }
   }, []);
 
@@ -75,6 +79,7 @@ export function SearchBox({
 
   // 検索クリア
   const handleClear = () => {
+    latestInput.current = "";
     onChange?.("");
     if (onChange === undefined) {
       setUncontrolledValue("");

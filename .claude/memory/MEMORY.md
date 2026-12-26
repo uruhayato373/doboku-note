@@ -143,6 +143,7 @@
 - [R2 上書きで他ブランチが落ちる](feedback_r2_overwrite_breaks_other_branches.md) — 同じキーを上げ直したら台帳を develop へ即反映
 - [iPhoneミラーリングでIG](reference_iphone_mirroring_instagram.md) — 文字入力は全画面操作・音楽自動付与とFB共有の罠・iCloud経由で画像
 - [details 内の波括弧](reference_mdx_details_bare_braces.md) — 裸で書くと式として実行・バッククォートで囲む
+- [note の PDF 差し替え](feedback_note_pdf_swap_lessons.md) — 旧版の欄は触らない・設定を変えたらその欄のテストを push 前に
 - [note 添付の日次上限](reference_note_attach_daily_limit.md) — 90 回が目安・全セッション合算・台帳で数える
 - [ログインの要る読み取りはしない](feedback_no_adhoc_login_reads.md) — 一時スクリプトは拒否をすり抜ける・公開 API と台帳で調べる
 - [Xcode 更新で git が止まる](reference_xcode_update_blocks_git.md) — 許諾は運営者・DEVELOPER_DIR で回避

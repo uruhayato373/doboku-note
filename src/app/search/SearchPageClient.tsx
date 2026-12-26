@@ -12,7 +12,7 @@ import { SearchResults } from "@/components/search/SearchResults";
 import { SearchFilters } from "@/components/search/SearchFilters";
 import { SearchPagination } from "@/components/search/SearchPagination";
 import { SearchZeroState, type PopularLink } from "@/components/search/SearchZeroState";
-import { getAllCategories, type CategoryDef } from "@/lib/categories";
+import { getAllCategories, getCategoryLabel, type CategoryDef } from "@/lib/categories";
 import { type ExamData } from "@/lib/home-exam-cards";
 
 interface SearchPageClientProps {
@@ -95,12 +95,6 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
       </div>
 
       {/* 検索結果 */}
-      {error && (
-        <div className="mb-6 rounded-card-content border border-(--color-danger) bg-(--color-danger-fill) p-4">
-          <p className="text-(--color-danger)">{error}</p>
-        </div>
-      )}
-
       {q ? (
         /* Pagefind の遅延ロード中はスピナー → 結果でレイアウトが伸びる（PSI 実測 CLS 0.58）ため、
            結果領域の高さを先に確保して下のフッターが跳ねないようにする。 */
@@ -110,6 +104,8 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
             isLoading={isLoading}
             error={error}
             query={q}
+            categoryLabel={category ? getCategoryLabel(category) : ""}
+            onClearCategory={() => navigate({ q, category: "", page: 1 })}
           />
 
           {/* ページネーション */}
@@ -119,6 +115,11 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
               totalPages={results.totalPages}
               onPageChange={(nextPage) => navigate({ q, category, page: nextPage })}
             />
+          )}
+
+          {/* どの資格にも無いときは、資格・分野の入口へ戻れるようにする */}
+          {!isLoading && !error && results.query === q && results.totalAll === 0 && (
+            <SearchZeroState examCards={examCards} otherCategories={otherCategories} popular={popular} />
           )}
         </div>
       ) : (
