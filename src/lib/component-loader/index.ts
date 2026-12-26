@@ -9,6 +9,8 @@ const commonLoaders = {
   Callout: () => import("@/components/ui/Callout/Callout").then((m) => m.default),
   ExamPoint: () => import("@/components/ui/ExamPoint/ExamPoint").then((m) => m.default),
   AnswerStatus: () => import("@/components/ui/AnswerStatus/AnswerStatus").then((m) => m.default),
+  ResultNext: () => import("@/components/quiz/ResultNext/ResultNext").then((m) => m.default),
+  TopicQuiz: () => import("@/components/ui/TopicQuiz/TopicQuiz").then((m) => m.default),
   ExamDateStatus: () => import("@/components/ui/ExamDateStatus/ExamDateStatus").then((m) => m.default),
   RelatedKeywords: () => import("@/components/ui/RelatedKeywords/RelatedKeywords").then((m) => m.default),
   SpecSheetList: () => import("@/components/ui/SpecSheetList/SpecSheetList").then((m) => m.default),

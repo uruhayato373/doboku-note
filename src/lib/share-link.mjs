@@ -57,9 +57,34 @@ export function buildShareUrl(url, state, schema) {
 }
 
 /**
- * 引用・共有用の文面（ページ名・確認日・URL・公式の出典）。
- * @param {{ title: string, url: string, checkedOn: string, sources: readonly { label: string, href: string }[] }} input
+ * 引用・共有用の文面（ページ名・日付・URL・公式の出典）。日付は、道具なら確認日、記事なら更新日。
+ * @param {{ title: string, url: string, checkedOn: string, sources: readonly { label: string, href: string }[], dateLabel?: string }} input
  */
-export function citationText({ title, url, checkedOn, sources }) {
-  return [`${title}（doboku-note、${checkedOn}確認）`, url, ...sources.map((s) => `出典: ${s.label} ${s.href}`)].join('\n');
+export function citationText({ title, url, checkedOn, sources, dateLabel = '確認' }) {
+  return [`${title}（doboku-note、${checkedOn}${dateLabel}）`, url, ...sources.map((s) => `出典: ${s.label} ${s.href}`)].join('\n');
+}
+
+/**
+ * 記事の見出しへのリンク。正規 URL から組み立て、開いている画面の URL（計測の印・入力した条件）は使わない。
+ * @param {string} url 正規 URL @param {string} id 見出しの id（空ならページの先頭）
+ */
+export const sectionUrl = (url, id) => (id ? `${url}#${encodeURIComponent(id)}` : url);
+
+/**
+ * 共有リンクを出す見出し。過去問は全部の見出し、ほかの記事は表のある H2・H3 だけ。
+ * @param {string} body @param {readonly { id: string, text: string }[]} headings @param {boolean} everyHeading
+ */
+export function shareSections(body, headings, everyHeading) {
+  if (everyHeading) return headings.map(({ id, text }) => ({ id, label: text }));
+  const blocks = body.split(/^(?=#{2,3} )/m).filter((b) => /^#{2,3} /.test(b));
+  // 見出しの並びは本文の順と同じ。同じ題名が 2 回あっても取り違えないよう、前から順に対応させる
+  let from = 0;
+  const out = [];
+  for (const block of blocks) {
+    const at = headings.findIndex((h, i) => i >= from && block.slice(0, block.indexOf('\n')).replace(/[*`]/g, '').includes(h.text));
+    if (at < 0) continue;
+    from = at + 1;
+    if (/^\|.*\|\s*$/m.test(block)) out.push({ id: headings[at].id, label: headings[at].text });
+  }
+  return out;
 }

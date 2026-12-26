@@ -55,11 +55,13 @@ export function readStored(storage: () => QuizStorage, key: string): string | nu
   }
 }
 
-export function writeStored(storage: () => QuizStorage, key: string, value: string): void {
+/** 保存できたか。保存不可でも演習は続けられるので、呼び出し側は無視してよい */
+export function writeStored(storage: () => QuizStorage, key: string, value: string): boolean {
   try {
     storage().setItem(key, value);
+    return true;
   } catch {
-    /* 保存不可でも演習は継続 */
+    return false;
   }
 }
 

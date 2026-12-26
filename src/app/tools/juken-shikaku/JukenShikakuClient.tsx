@@ -4,7 +4,7 @@ import { useState, useSyncExternalStore } from "react";
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolStatus, ToolSources } from '@/components/tools/ToolParts';
 import ShareResult, { useInitialSearch } from '@/components/tools/ShareResult';
 import {
-  CHECKED_ON, CONCRETE_PATHS, CONTACTS, SECOND_ROUTES, TYPE_KEYS,
+  CHECKED_ON, CONCRETE_PATHS, CONTACTS, RCCM_APPLICATION, SECOND_ROUTES, TYPE_KEYS,
   applicationWindow, documentsFor, judgeConcrete, judgeSecond, requirementsOf,
 } from '@/lib/juken-shikaku.mjs';
 import { buildShareUrl, readShareParams, type ShareSchema } from '@/lib/share-link.mjs';
@@ -15,7 +15,7 @@ import { qualificationLabel } from '@/lib/qualification-names';
 import calendar from '../../../../config/exam-calendar.json';
 
 /**
- * 受験資格の案内（クライアント）。土木施工管理技士・コンクリート技士/主任技士・測量士/士補。
+ * 受験資格の案内（クライアント）。土木施工管理技士・コンクリート技士/主任技士・測量士/士補。RCCM は判定せず申込の確認票だけ。
  * 条件の一覧・書類・問い合わせ先は src/lib/juken-shikaku.mjs（出典と照合日も同じ）。申込期間は config/exam-calendar.json。
  * 旧受検資格（学歴別）と当てはまらない経歴は判定せず、公式の問い合わせ先へ案内する。
  */
@@ -32,6 +32,7 @@ const TYPE_LABEL: Record<TypeKey, string> = {
   'concrete-engineer': qualificationLabel('concrete-engineer'),
   'concrete-chief': qualificationLabel('concrete-chief-engineer'),
   surveyor: `${qualificationLabel('surveyor')}・測量士補`,
+  rccm: qualificationLabel('rccm'),
 };
 const OTHER = 'other';
 const OTHER_LABEL = '上のどれにも当てはまらない・分からない';
@@ -55,6 +56,7 @@ const APPLICATION: Record<string, { exam: string; open: string; deadline: string
   'concrete-engineer': { exam: 'concrete-engineer', open: 'applicationOpen', deadline: 'applicationDeadline' },
   'concrete-chief': { exam: 'concrete-chief-engineer', open: 'applicationOpen', deadline: 'applicationDeadline' },
   surveyor: { exam: 'surveyor', open: 'applicationOpen', deadline: 'applicationDeadline' },
+  rccm: { exam: 'rccm', open: 'applicationOpen', deadline: 'applicationDeadline' },
 };
 
 const noSubscribe = () => () => {};
@@ -122,7 +124,7 @@ function Guide({ initial, related }: { readonly initial: ReturnType<typeof readS
   const routeKey = routeList.some((r) => r.key === route) || route === OTHER ? route : routeList[0]?.key ?? '';
   const civilRoute = civilRoutes.find((r) => r.key === routeKey);
   const concretePath = concretePaths?.find((p) => p.key === routeKey);
-  const isOther = routeKey === OTHER && !(type === 'civil' && exam === 'first') && type !== 'surveyor';
+  const isOther = routeKey === OTHER && !(type === 'civil' && exam === 'first') && type !== 'surveyor' && type !== 'rccm';
 
   const reqs = civilRoute ? requirementsOf(civilRoute) : [];
   const conditions = civilRoute ? judgeSecond(civilRoute, yearsNum, { specific, assistant }) : [];
@@ -137,7 +139,9 @@ function Guide({ initial, related }: { readonly initial: ReturnType<typeof readS
 
   // 判定（印刷する紙面と画面で同じ文を使う）
   let result: { label: string; tone: 'ok' | 'ng' | 'none'; detail: string };
-  if (type === 'surveyor') {
+  if (type === 'rccm') {
+    result = { label: 'ここでは判定しません', tone: 'none', detail: '受験資格（学歴別の実務経験年数と業務の範囲）は受験の手引で確認してください。下は申込の準備を確かめる1枚です。' };
+  } else if (type === 'surveyor') {
     result = { label: '受験できます', tone: 'ok', detail: '年齢・性別・学歴・実務経験・国籍の制限はありません。' };
   } else if (isOther) {
     result = { label: 'ここでは判定しません', tone: 'none', detail: '旧受検資格、国外の学歴や経歴などは、下の問い合わせ先で確認してください。' };
@@ -165,19 +169,19 @@ function Guide({ initial, related }: { readonly initial: ReturnType<typeof readS
   const heading = type === 'civil'
     ? `${GRADE_LABEL[grade]}土木施工管理技士 ${exam === 'first' ? '第一次検定' : '第二次検定'}`
     : TYPE_LABEL[type];
-  const routeLabel = type === 'surveyor' || (type === 'civil' && exam === 'first') ? null
+  const routeLabel = type === 'surveyor' || type === 'rccm' || (type === 'civil' && exam === 'first') ? null
     : isOther ? OTHER_LABEL : civilRoute && type === 'civil' ? civilRoute.label : concretePath?.label ?? null;
 
   const url = buildShareUrl(`${SITE_ORIGIN}/tools/juken-shikaku`, {
     type,
     ...(type === 'civil' ? { grade, exam } : {}),
-    ...(type === 'surveyor' || (type === 'civil' && exam === 'first') ? {} : { route: routeKey, years }),
+    ...(type === 'surveyor' || type === 'rccm' || (type === 'civil' && exam === 'first') ? {} : { route: routeKey, years }),
     ...(type === 'civil' && exam === 'first' ? { age } : {}),
     ...(reqs.includes('specific') && exam === 'second' ? { specific } : {}),
     ...(reqs.includes('assistant') && exam === 'second' ? { assistant } : {}),
   }, SCHEMA);
 
-  const showRoutes = type !== 'surveyor' && !(type === 'civil' && exam === 'first');
+  const showRoutes = type !== 'surveyor' && type !== 'rccm' && !(type === 'civil' && exam === 'first');
 
   return (
     <ToolLayout>
@@ -215,6 +219,7 @@ function Guide({ initial, related }: { readonly initial: ReturnType<typeof readS
             )}
           </>
         )}
+        {type === 'rccm' && <p className="text-sm text-(--ink-body)">RCCMは受験できるかを判定せず、申込の経路・書類・締切・窓口を1枚にまとめます。</p>}
         {type === 'surveyor' && <p className="text-sm text-(--ink-body)">測量士と測量士補の試験は、経歴を入力しなくても確認できます。</p>}
       </ToolPanel>
 
@@ -242,6 +247,15 @@ function Guide({ initial, related }: { readonly initial: ReturnType<typeof readS
             </ul>
           )}
 
+          {type === 'rccm' && (
+            <>
+              <h3 className="mt-4 mb-2 font-bold text-(--ink)">申込の経路（令和8年度の手引）</h3>
+              <ol className="mb-4 list-decimal pl-5 text-sm leading-6 text-(--ink-body)">
+                {RCCM_APPLICATION.steps.map((step) => <li key={step}>{step}</li>)}
+              </ol>
+            </>
+          )}
+
           {documents.length > 0 && (
             <>
               <h3 className="mt-4 mb-2 font-bold text-(--ink)">提出書類の確認欄</h3>
@@ -253,12 +267,19 @@ function Guide({ initial, related }: { readonly initial: ReturnType<typeof readS
             </>
           )}
 
-          <h3 className="mt-4 mb-1 font-bold text-(--ink)">申込期間</h3>
-          <p className="mb-3 text-sm text-(--ink-body)">
-            {period
-              ? `${jaDate(period.open)}から${jaDate(period.deadline)}まで。`
-              : today ? '次に受け付ける期間は、この案内にはまだ掲載していません。公式の発表を確認してください。' : '確認しています。'}
-          </p>
+          <h3 className="mt-4 mb-1 font-bold text-(--ink)">申込期間{type === 'rccm' ? 'と締切' : ''}</h3>
+          {type === 'rccm' ? (
+            <ul className="mb-3 text-sm text-(--ink-body)">
+              <li>{RCCM_APPLICATION.nextYear}</li>
+              <li>{RCCM_APPLICATION.previousYear}</li>
+            </ul>
+          ) : (
+            <p className="mb-3 text-sm text-(--ink-body)">
+              {period
+                ? `${jaDate(period.open)}から${jaDate(period.deadline)}まで。`
+                : today ? '次に受け付ける期間は、この案内にはまだ掲載していません。公式の発表を確認してください。' : '確認しています。'}
+            </p>
+          )}
           <h3 className="mt-4 mb-1 font-bold text-(--ink)">問い合わせ先</h3>
           <p className="text-sm text-(--ink-body)">{contact.name}</p>
           <ul className="mb-3 text-sm text-(--ink-body)">{contact.lines.map((l) => <li key={l}>{l}</li>)}</ul>

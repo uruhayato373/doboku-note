@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { SHEETS, SOURCES, buildSheet } from '../src/lib/site-checksheet.mjs';
+import { readFileSync } from 'node:fs';
+import { NOTE_FIELDS, SHEETS, SOURCES, TERM_SECTIONS, buildSheet } from '../src/lib/site-checksheet.mjs';
 
 const text = (sheet) => sheet.rows.map((r) => `${r.item} ${r.standard}`).join('\n');
 
@@ -30,4 +31,28 @@ test('すべての条件の組合せで、行の根拠が出典にある。未�
   }
   assert.ok(checked > 100);
   assert.equal(buildSheet('splice', { method: 'x' }).title, '鉄筋の重ね継手 確認票');
+});
+
+const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+
+test('用語と図の節は、記事に実在する見出しを指す', () => {
+  let checked = 0;
+  for (const sheet of Object.keys(SHEETS)) {
+    assert.ok(TERM_SECTIONS[sheet].length > 0, sheet);
+    for (const t of TERM_SECTIONS[sheet]) {
+      const article = read(`content/site/civil-practice/${t.path.split('/').pop()}/article.mdx`);
+      assert.ok(article.split('\n').includes(`## ${t.heading}`), t.heading);
+      checked += 1;
+    }
+  }
+  assert.ok(checked >= 6);
+});
+
+test('資料の版は共通仕様書・管理基準の取り込み元と一致し、記入欄は計算結果・前提・未確認を持つ', () => {
+  for (const [key, doc] of [['spec', 'common'], ['kanri', 'sekou-kanri-kijun']]) {
+    const title = JSON.parse(read(`content/site/standards-articles/mlit/${doc}/manifest.json`)).documentTitle;
+    assert.ok(title.includes(SOURCES[key].version.replace('版', '')), `${key}: ${title}`);
+  }
+  assert.ok(Object.values(SOURCES).every((source) => source.version));
+  assert.deepEqual(NOTE_FIELDS.map((f) => f.key), ['result', 'assumption', 'unchecked']);
 });

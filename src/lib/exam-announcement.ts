@@ -11,7 +11,7 @@ export type AnnouncementInput = {
   /** 確定日 YYYY-MM-DD。未登録なら undefined */
   date?: string | undefined;
   /** 台帳の events[].status（延期・未確認） */
-  status?: 'postponed' | 'unconfirmed' | undefined;
+  status?: 'postponed' | 'unconfirmed' | 'cancelled' | undefined;
   /** 日付が未発表のときの公式の期間の文言（periods[].window） */
   window?: string | undefined;
   /** 記事の年度の日程がもう台帳に無い（翌年度の日付に替わった）ときの年度の表示。翌年の日付を今年度の案内に出さないため */

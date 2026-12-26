@@ -13,7 +13,7 @@ export const QUIZ_FUNNEL_EVENTS = [
 ] as const;
 
 export type QuizFunnelAction = (typeof QUIZ_FUNNEL_EVENTS)[number];
-export type QuizFunnelMode = "menu" | "year" | "subject" | "random" | "review" | "quick";
+export type QuizFunnelMode = "menu" | "year" | "subject" | "random" | "review" | "quick" | "topic";
 export type QuizFunnelPlacement = "quiz_menu" | "quiz_result";
 
 export type QuizFunnelContext = {

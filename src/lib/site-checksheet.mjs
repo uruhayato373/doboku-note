@@ -6,14 +6,41 @@
  * 安全や合否の判断はしない。現場では設計図書・特記仕様書が優先する。
  */
 
+import { generateHeadingId } from './heading-id.mjs';
+
 export const CHECKED_ON = '2026-12-26';
 
 export const SOURCES = {
-  spec: { label: '国土交通省 土木工事共通仕様書（案）第1編第3章', href: '/standards/mlit/common/1-3' },
-  kanri: { label: '国土交通省 土木工事施工管理基準（品質管理基準・ガス圧接）', href: '/standards/mlit/sekou-kanri-kijun/9-2' },
-  jsceSpec: { label: '土木学会 コンクリート標準示方書［施工編］の参考値（当サイトの解説）', href: '/practice/formwork-removal-timing' },
-  jsceTime: { label: '土木学会 コンクリート標準示方書の打重ね時間間隔（時間管理チェッカー）', href: '/tools/concrete-time-check' },
-  jscePump: { label: '土木学会 コンクリートのポンプ施工指針の目安（当サイトの解説）', href: '/practice/concrete-pump-capacity' },
+  spec: { label: '国土交通省 土木工事共通仕様書（案）第1編第3章', version: '令和8年3月版', href: '/standards/mlit/common/1-3' },
+  kanri: { label: '国土交通省 土木工事施工管理基準（品質管理基準・ガス圧接）', version: '令和8年3月版', href: '/standards/mlit/sekou-kanri-kijun/9-2' },
+  jsceSpec: { label: '土木学会 コンクリート標準示方書［施工編］の参考値（当サイトの解説）', version: '版は当サイトで未確認', href: '/practice/formwork-removal-timing' },
+  jsceTime: { label: '土木学会 コンクリート標準示方書の打重ね時間間隔（時間管理チェッカー）', version: '版は当サイトで未確認', href: '/tools/concrete-time-check' },
+  jscePump: { label: '土木学会 コンクリートのポンプ施工指針の目安（当サイトの解説）', version: '版は当サイトで未確認', href: '/practice/concrete-pump-capacity' },
+};
+
+/** 紙面に残す記入欄。入力は端末の画面の中だけに置き、共有リンクにも外部にも出さない */
+export const NOTE_FIELDS = [
+  { key: 'result', label: '計算結果（使ったツールと値）' },
+  { key: 'assumption', label: '前提にした条件・仮定' },
+  { key: 'unchecked', label: '未確認の事項と確認先' },
+];
+
+const section = (path, heading, label) => ({ path, heading, label, href: `${path}#${generateHeadingId(heading)}` });
+
+/** 用語と図がある解説の節（見出しの実在は tests/site-checksheet.test.mjs が確かめる） */
+export const TERM_SECTIONS = {
+  formwork: [
+    section('/practice/formwork-removal-timing', '取り外してよい圧縮強度の3区分', '部材の面の区分と必要な圧縮強度（図）'),
+    section('/practice/formwork-removal-timing', '強度をどの供試体で確かめるか', '現場封かん養生・積算温度（用語）'),
+  ],
+  pumping: [
+    section('/practice/concrete-pump-capacity', '圧送距離は届くか — 水平換算長で確かめる', '水平換算長（用語と図）'),
+    section('/practice/concrete-pump-capacity', 'アジテータ車は何台で回すか', 'アジテータ車の回し方（図）'),
+  ],
+  splice: [
+    section('/practice/rebar-splice-selection', '重ね継手が現実的な条件', '継手位置のずらし方（図）'),
+    section('/practice/rebar-splice-selection', '3方式をどう比較するか', '3方式の比較（図）'),
+  ],
 };
 
 /** 画面の条件。共有リンクにもこの key と value だけを入れる */
