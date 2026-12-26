@@ -35,7 +35,13 @@
     "enabled": true,
     "decidedBy": "運営者（2026-12-25 のチャット・DN-0110）。公開済み動画の概要欄の修正は、機械の検査とエージェントの監査に通れば本人の承認なしで反映する"
   },
-  "hold": [],
+  "hold": [
+    {
+      "pack": "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi",
+      "reason": "運営者の指示（2026-12-26 のチャット）で、画面確認までで止める。承認と公開予約は運営者の判断を待つ",
+      "card": "DN-0110"
+    }
+  ],
   "audio": {
     "model": "~/.cache/whisper/ggml-small.bin",
     "language": "ja",
