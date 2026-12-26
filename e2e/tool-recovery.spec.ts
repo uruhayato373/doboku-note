@@ -127,3 +127,11 @@ test('N8: 生徒用の紙には解答が出ず、講師用だけに出る（印�
     await page.emulateMedia({ media: 'screen' });
   }
 });
+
+test('O2: 動画や投稿から確認票へ直接来ると、折りたたみが開いて選べる', async ({ page }) => {
+  await page.goto('/links?utm_source=line&utm_medium=message#tensaku-check');
+  const check = page.locator('#tensaku-check');
+  await expect(check.getByLabel('申し込みを考えているサービス')).toBeVisible();
+  await check.getByLabel('申し込みを考えているサービス').selectOption({ index: 1 });
+  await expect(check).toContainText('申し込む前に、次の');
+});
