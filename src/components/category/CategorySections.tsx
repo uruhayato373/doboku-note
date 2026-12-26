@@ -183,7 +183,7 @@ function PeConstructionExamTable({ docs }: { docs: DocMeta[] }) {
   // 列見出しは「年度」を除いた短い形（令和7・令和元）
   const colLabel = (code: string) => examYearLabel(code).replace(/年度$/, '');
   // モバイルチップ用の短縮年度。7 個を横に並べるため「令和7」(4字) では 3 行に折返す。
-  // R 表記はキーワード節のセル（"R01〜R07"）で既に使っている同一ページ内の語彙。
+  // R 表記はキーワード節のセル（"R01〜R08"）で既に使っている同一ページ内の語彙。
   const chipYear = (code: string) => {
     const num = parseInt(code.slice(1));
     return num === 1 ? 'R元' : `R${num}`;
