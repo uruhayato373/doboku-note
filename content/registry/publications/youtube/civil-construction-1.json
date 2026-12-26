@@ -335,7 +335,6 @@
       "work": "c1-juken-junjo-2027",
       "account": "youtube:main",
       "format": "longform",
-      "status": "published",
       "media": {
         "cover": "civil-construction-1/c1-juken-junjo-2027/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-juken-junjo-2027/youtube.longform/scene-001",
@@ -355,12 +354,6 @@
         "subtitles": "civil-construction-1/c1-juken-junjo-2027/youtube.longform/subtitles"
       },
       "copy": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#longform",
-      "times": {
-        "rendered": "2026-12-08T21:58:24.875Z",
-        "uploaded": "2026-12-08T22:07:25.840Z",
-        "scheduled": "2026-12-08T22:07:34.206Z"
-      },
-      "publishAt": "2026-12-14T03:15:00Z",
       "review": {
         "visual": {
           "status": "approved",
@@ -368,11 +361,6 @@
           "at": "2026-12-08T21:54:24.793Z",
           "digest": "0a1594392bb2c754aa604ee14cc1ea6a4b099ef528d68721703c7f981b26d8d9"
         }
-      },
-      "approval": {
-        "by": "policy",
-        "at": "2026-12-08T21:54:24.793Z",
-        "contentSha256": "1c0a80b7984ad28d0b4389b5e24d29cc36379082b713f088ffa399a1ccd9a238"
       },
       "delivery": {
         "inputSha256": "501a6c145a213ebde7296ebb6036be49ef1de605162637a53b1e4d917ffb1416",
@@ -398,15 +386,57 @@
         "id": "0IYCJfMzKoU",
         "url": "https://www.youtube.com/watch?v=0IYCJfMzKoU",
         "privacy": "public",
+        "publishedAt": "2026-12-14T03:15:12.000Z",
         "evidence": {
           "kind": "youtube-api",
           "ref": "videos.list@2026-12-14T11:00:23.137Z"
-        },
-        "publishedAt": "2026-12-14T03:15:12.000Z"
+        }
+      },
+      "status": "published",
+      "publishAt": "2026-12-14T03:15:00Z",
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-08T21:54:24.793Z",
+        "contentSha256": "1c0a80b7984ad28d0b4389b5e24d29cc36379082b713f088ffa399a1ccd9a238"
+      },
+      "times": {
+        "rendered": "2026-12-08T21:58:24.875Z",
+        "uploaded": "2026-12-08T22:07:25.840Z",
+        "scheduled": "2026-12-08T22:07:34.206Z"
       },
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-08T22:07:29.114Z"
+      }
+    },
+    {
+      "id": "civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin",
+      "work": "c1-juken-junjo-2027",
+      "account": "youtube:main",
+      "format": "short",
+      "variant": "niji-happyo-kakunin",
+      "status": "approved",
+      "copy": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#shorts/niji-happyo-kakunin",
+      "relatedTo": "civil-construction-1/c1-juken-junjo-2027/youtube.longform",
+      "media": {
+        "video": "civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/video",
+        "cover": "civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/cover",
+        "contact-sheet": "civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/contact-sheet",
+        "subtitles": "civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/subtitles"
+      },
+      "publishAt": "2027-01-05T07:30:00+09:00",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-26T04:58:23.282Z",
+          "digest": "1fe35339766051b661c7a8ed7e05e21f46637eebe686dc7fd07a2a91fe38f3f9"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-26T04:58:23.282Z",
+        "contentSha256": "779f0fb1bc887b63146e975d24fc5979abdd86980ca51336d5099cb08b04ee40"
       }
     },
     {
