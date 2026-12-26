@@ -2,6 +2,8 @@
  * after-purchase.ts — 購入した人向けの学習順・対応する無料解説・訂正の確認状況（L8）。有料の本文と購入者の情報は持たない。
  * 訂正は原典との照合を記録するまで「未照合」とし、「訂正なし」と書かない。照合したら state と確認日をここに書く。
  */
+import { examYearLabel } from './exam-year.mjs';
+
 export interface AfterPurchaseItem {
   readonly productId: string;
   /** 印刷物などから短く指すための節の id（/links#…） */
@@ -21,11 +23,11 @@ export const AFTER_PURCHASE: readonly AfterPurchaseItem[] = [
     title: '技術士 建設部門 必須科目I 模範解答集',
     order: '問題文を読む → 自分で骨子を作る → 答案例と比べる → 直した骨子で別の年度を解く',
     correction: UNVERIFIED,
-    chapters: [8, 7, 6, 5, 4, 3].map((year) => ({
-      label: `令和${year}年度`,
-      free: `令和${year}年度の問題文を読む`,
-      doc: `pe-construction-r0${year}-required`,
-      next: year > 3 ? `令和${year - 1}年度を同じ順番で解きます。` : '最初に解いた年度の骨子を書き直します。',
+    chapters: ['r08', 'r07', 'r06', 'r05', 'r04', 'r03'].map((year, i, all) => ({
+      label: examYearLabel(year),
+      free: `${examYearLabel(year)}の問題文を読む`,
+      doc: `pe-construction-${year}-required`,
+      next: all[i + 1] ? `${examYearLabel(all[i + 1]!)}を同じ順番で解きます。` : '最初に解いた年度の骨子を書き直します。',
     })),
   },
   {
