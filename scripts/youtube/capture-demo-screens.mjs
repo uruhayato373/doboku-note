@@ -36,7 +36,9 @@ try {
   for (const { dir, scene } of shots) {
     const { source, capture } = scene.visual.art;
     if (!source.startsWith('.tmp/media/')) throw new Error(`${scene.sceneId}: source は .tmp/media/ 配下`);
-    const context = await browser.newContext({ viewport: VIEW, deviceScaleFactor: 2, reducedMotion: 'reduce' });
+    // 広い切り出しは画面幅も広げる（広げないと切り出しが画面からはみ出し、左右に余白が出る）
+    const viewport = { ...VIEW, width: Math.max(VIEW.width, (capture.width ?? 0) + 20) };
+    const context = await browser.newContext({ viewport, deviceScaleFactor: 2, reducedMotion: 'reduce' });
     const page = await context.newPage();
     await page.goto(args.base + capture.path, { waitUntil: 'networkidle' });
     await page.addStyleTag({ content: 'nextjs-portal{display:none!important} header{position:static!important}' });
@@ -57,7 +59,7 @@ try {
     if (!target) throw new Error(`${scene.sceneId}: 撮る位置が見つからない`);
     if (capture.mark) await locate(capture.mark).evaluate((el) => { el.style.outline = '5px solid #D9480F'; el.style.outlineOffset = '3px'; });
     const width = capture.width ?? 420;
-    const clip = { x: (VIEW.width - width) / 2, y: Math.max(0, target.y - (capture.margin ?? 14)), width, height: (width * 640) / 1150 };
+    const clip = { x: (viewport.width - width) / 2, y: Math.max(0, target.y - (capture.margin ?? 14)), width, height: (width * 640) / 1150 };
     const out = resolve(REPO_ROOT, source);
     mkdirSync(dirname(out), { recursive: true });
     await page.screenshot({ path: out, clip, fullPage: true });
