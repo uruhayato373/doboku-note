@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="問題Iは業務実績証明書の業務から選び、業務その3で技術上と実施上の問題点を書く">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif; fill: #222; }
+      .t-title { font-size: 15px; font-weight: bold; }
+      .t-text { font-size: 13px; }
+      .t-sub { font-size: 13px; fill: #555; }
+      .box-brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .box-positive { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .box-warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .box-surface { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .line { stroke: #222; stroke-width: 1.5; fill: none; }
+      .arc { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .flow { stroke: #555; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="400" height="500" fill="#ffffff"/>
+  <text class="t-title" x="200" y="28" text-anchor="middle">問題Iの構成（受験対策サイトの共通情報）</text>
+  <rect class="box-warn" x="20" y="42" width="360" height="66" rx="8"/>
+  <text class="t-title" x="200" y="69" text-anchor="middle">申込時の業務実績証明書</text>
+  <text class="t-text" x="200" y="92" text-anchor="middle">記載した業務の中から選んで書く</text>
+  <line class="flow" x1="200" y1="111" x2="200" y2="131" marker-end="url(#a)"/>
+  <rect class="box-brand" x="20" y="136" width="360" height="92" rx="8"/>
+  <text class="t-title" x="200" y="162" text-anchor="middle">業務その1・その2（各400字程度）</text>
+  <text class="t-text" x="200" y="188" text-anchor="middle">名称・発注者・履行期間・目的</text>
+  <text class="t-text" x="200" y="210" text-anchor="middle">内容・自分の役割</text>
+  <line class="flow" x1="200" y1="231" x2="200" y2="251" marker-end="url(#a)"/>
+  <rect class="box-positive" x="20" y="256" width="360" height="208" rx="8"/>
+  <text class="t-title" x="200" y="282" text-anchor="middle">業務その3（残り約1,600字）</text>
+  <text class="t-text" x="200" y="306" text-anchor="middle">基本情報に加えて次の3つを書く</text>
+  <rect x="34" y="318" width="332" height="42" rx="6" fill="#ffffff" stroke="#3a7d44" stroke-width="1"/>
+  <text class="t-text" x="200" y="335" text-anchor="middle">技術上の問題点とその対応</text>
+  <text class="t-sub" x="200" y="353" text-anchor="middle">専門技術者としての判断</text>
+  <rect x="34" y="366" width="332" height="42" rx="6" fill="#ffffff" stroke="#3a7d44" stroke-width="1"/>
+  <text class="t-text" x="200" y="383" text-anchor="middle">業務の実施上の問題点とその対応</text>
+  <text class="t-sub" x="200" y="401" text-anchor="middle">工程・品質・調整など管理面</text>
+  <rect x="34" y="414" width="332" height="42" rx="6" fill="#ffffff" stroke="#3a7d44" stroke-width="1"/>
+  <text class="t-text" x="200" y="431" text-anchor="middle">現時点での評価</text>
+  <text class="t-sub" x="200" y="449" text-anchor="middle">担当した範囲に限って述べる</text>
+  <text class="t-sub" x="200" y="486" text-anchor="middle">正式な解答様式は受験の手引で確認</text>
+</svg>

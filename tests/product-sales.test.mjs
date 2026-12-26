@@ -148,3 +148,21 @@ test('DN-1368: 建設部門（台帳は bk-*）とココナラの行も販売先
   assert.deepEqual(l.rows.find((r) => r.productId === 'bk-geotechnical-pack').destinationIds, ['m0123456789ab']);
   assert.deepEqual(l.rows.find((r) => r.destination === 'coconala').destinationIds, ['111']);
 });
+
+test('販売先ごとの取得可否と販売記録の更新日: 未確定の月・取得の無い月を分ける', () => {
+  const report = { meta: { startDate: '2026-09-20', endDate: '2026-10-17' }, rows: [{ destination: 'note', productId: 'mfa3fcffdd85d', placement: 'article-top', eventName: 'product_impression', eventCount: 10 }] };
+  const f = buildProductFunnel({ report, ledgers: [build('2026-09'), build('2026-10'), { month: '2026-11', coverage: {}, rows: [] }], index: buildProductIndex(products) });
+  assert.match(f.destinations.note.net, /取れない/);
+  assert.match(f.destinations.note.view, /マガジンは取れない/);
+  assert.deepEqual(f.destinations.note.ledger, [
+    { month: '2026-09', updatedAt: '2026-10-14', state: '確定' },
+    { month: '2026-10', updatedAt: '2026-10-31', state: '未確定' },
+    { month: '2026-11', updatedAt: null, state: '未計測' },
+  ]);
+});
+
+test('クリックが 0 で販売がある商品は、そのまま並べる（クリックから販売を作らない）', () => {
+  const report = { meta: {}, rows: [{ destination: 'note', productId: 'mfa3fcffdd85d', placement: 'article-top', eventName: 'product_impression', eventCount: 10 }] };
+  const [row] = buildProductFunnel({ report, ledgers: [build('2026-09')], index: buildProductIndex(products) }).rows;
+  assert.deepEqual([row.clicks, row.sales['2026-09'].count], [0, 1]);
+});

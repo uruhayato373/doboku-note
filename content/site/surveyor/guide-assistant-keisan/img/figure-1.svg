@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" style="max-width:400px;width:100%" role="img" aria-label="水平角は正位と反位の読定値の差を平均し、鉛直角は天頂角を求める図">
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif; fill: #222; }
+      .t-title { font-size: 15px; font-weight: bold; }
+      .t-text { font-size: 13px; }
+      .t-sub { font-size: 13px; fill: #555; }
+      .box-brand { fill: #e8f0fe; stroke: #2e6da4; stroke-width: 1.5; }
+      .box-positive { fill: #d0e8d0; stroke: #3a7d44; stroke-width: 1.5; }
+      .box-warn { fill: #fff3cd; stroke: #d4a017; stroke-width: 1.5; }
+      .box-surface { fill: #f5f5f5; stroke: #d7d7d7; stroke-width: 1.5; }
+      .line { stroke: #222; stroke-width: 1.5; fill: none; }
+      .arc { stroke: #2e6da4; stroke-width: 2; fill: none; }
+      .flow { stroke: #555; stroke-width: 1.5; fill: none; }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#555"/></marker>
+  </defs>
+  <rect x="0" y="0" width="400" height="500" fill="#ffffff"/>
+  <rect class="box-surface" x="10" y="10" width="380" height="246" rx="8"/>
+  <text class="t-title" x="200" y="34" text-anchor="middle">水平角：右の読定値 − 左の読定値</text>
+  <line class="line" x1="200" y1="150" x2="82" y2="68"/>
+  <line class="line" x1="200" y1="150" x2="318" y2="68"/>
+  <path class="arc" d="M167,127 A40,40 0 0 1 233,127"/>
+  <circle cx="200" cy="150" r="5" fill="#222"/>
+  <text class="t-text" x="200" y="172" text-anchor="middle">器械点O</text>
+  <text class="t-text" x="70" y="60" text-anchor="middle">目標A（左）</text>
+  <text class="t-text" x="330" y="60" text-anchor="middle">目標B（右）</text>
+  <text class="t-text" x="200" y="98" text-anchor="middle">水平角</text>
+  <rect class="box-brand" x="20" y="182" width="360" height="66" rx="8"/>
+  <text class="t-text" x="32" y="207" text-anchor="start">正位 A 0°01′20″　B 52°34′50″ → 52°33′30″</text>
+  <text class="t-text" x="32" y="233" text-anchor="start">反位 A 180°01′30″　B 232°35′07″ → 52°33′37″</text>
+  <rect class="box-surface" x="10" y="268" width="380" height="222" rx="8"/>
+  <text class="t-title" x="200" y="292" text-anchor="middle">鉛直角：天頂（真上）からの角 z</text>
+  <line class="line" x1="70" y1="400" x2="70" y2="310"/>
+  <line class="line" x1="70" y1="400" x2="170" y2="372"/>
+  <path class="arc" d="M70,362 A38,38 0 0 1 107,390"/>
+  <circle cx="70" cy="400" r="5" fill="#222"/>
+  <text class="t-text" x="100" y="325" text-anchor="middle">天頂</text>
+  <text class="t-text" x="102" y="362" text-anchor="middle">z</text>
+  <text class="t-text" x="172" y="362" text-anchor="middle">目標</text>
+  <text class="t-text" x="70" y="422" text-anchor="middle">器械</text>
+  <rect class="box-brand" x="200" y="320" width="180" height="86" rx="8"/>
+  <text class="t-title" x="290" y="343" text-anchor="middle">読定値</text>
+  <text class="t-text" x="290" y="368" text-anchor="middle">正位 r = 88°15′36″</text>
+  <text class="t-text" x="290" y="392" text-anchor="middle">反位 l = 271°44′35″</text>
+  <rect class="box-positive" x="20" y="432" width="360" height="48" rx="8"/>
+  <text class="t-text" x="200" y="452" text-anchor="middle">z = (r − l + 360°) ÷ 2 = 88°15′30.5″</text>
+  <text class="t-text" x="200" y="472" text-anchor="middle">高度定数 K = r + l − 360° = 11″</text>
+</svg>

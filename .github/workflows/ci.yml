@@ -206,6 +206,10 @@ jobs:
         id: seo_build
         run: npm run check-seo-build:ci -- --summary-out "$RUNNER_TEMP/seo-build-run.json"
 
+      # 書き出した全ページの内部リンクの行き先（ページ・見出し）の実在。約 10 秒。原稿の検査では部品が作るリンクの切れを拾えない。
+      - name: Check internal links in the build output (out/)
+        run: npm run check-built-links
+
       # /standards が説明文を増やし一覧のリンク密度を落としていないか（config/standards-page-density.json）。
       - name: Check standards page density (out/)
         run: npm run check-standards-density

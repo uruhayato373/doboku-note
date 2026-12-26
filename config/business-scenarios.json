@@ -11,6 +11,19 @@
       { "name": "作業時間が未計測", "minutes": { "first": null, "resubmit": 40, "contact": 10 }, "weeks": [{ "orders": 1, "resubmits": 0 }] }
     ]
   },
+  "perHour": [
+    { "name": "単発の経験記述診断", "productId": "coconala-shindan", "variableYen": 0, "minutes": 60, "source": "仮定" },
+    { "name": "土木二次の月額添削（月2本）", "productId": "coconala-tensaku-4theme", "variableYen": 0, "minutes": 280, "source": "仮定" },
+    { "name": "総監の単発診断", "productId": "coconala-pe-sokan-tensaku", "variableYen": 0, "minutes": null, "source": "未計測" }
+  ],
+  "allocation": {
+    "hourlyYen": 2000,
+    "candidates": [
+      { "name": "広告のみ", "unit": "ad-1000pv", "hours": 4, "fixedYen": 0, "variablePerUnit": 0, "lostPerUnit": 0, "assumedReceivedPerUnit": null },
+      { "name": "無料例を改善", "unit": "note-sale", "hours": 4, "fixedYen": 0, "variablePerUnit": 0, "lostPerUnit": 0, "assumedReceivedPerUnit": 2000 },
+      { "name": "既刊の見本を改善", "unit": "note-sale", "hours": 8, "fixedYen": 0, "variablePerUnit": 0, "lostPerUnit": 0, "assumedReceivedPerUnit": 2500 }
+    ]
+  },
   "investment": [
     { "name": "無料の例を直す", "fixedYen": 0, "hours": 4, "hourlyYen": 2000, "receivedPerUnit": 2000, "variablePerUnit": 0, "lostPerUnit": 0 },
     { "name": "既刊の見本を直す", "fixedYen": 0, "hours": 8, "hourlyYen": 2000, "receivedPerUnit": 2500, "variablePerUnit": 0, "lostPerUnit": 0 },
@@ -19,6 +32,11 @@
   ],
   "provision": {
     "hourlyYen": 2000,
+    "adoption": {
+      "status": "案",
+      "adoptIf": "相談が実際に来て、使う素材の権利を確かめ、仮定の回収件数を1年で満たせる見込みがあるとき",
+      "declineReason": "法人からの相談が無く需要は仮説。素材の利用範囲も未確認なので、今は募集も制作もしない"
+    },
     "sensitivity": { "people": [10, 30, 60], "updatesPerYear": [1, 3], "inquiryMinutesPerPerson": [2, 10] },
     "conditions": [
       { "name": "担当者への配布（1団体ごとの定額）", "terms": "仮定: 授業・研修内の複製だけを許し、再配布は不可。問い合わせは担当者1人からまとめて受ける", "setupHours": 12, "hoursPerUpdate": 3, "contractHours": 2, "receivedPerContract": 20000, "receivedPerPerson": 0, "people": 30, "updatesPerYear": 1, "inquiryMinutesPerPerson": 2 },

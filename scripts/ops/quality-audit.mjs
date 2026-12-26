@@ -160,7 +160,7 @@ export const CHECKS = [
   { id: 'type-check', npm: 'type-check', timeout: 240_000, ci: true },
   // 管理画面（tools/admin-app）は別 tsconfig で、ルートの type-check が見ない。content-items.ts の 2 件が誰にも検査されないまま落ちていた（DN-0660）。結果は PR の diff だけで決まる
   // GitHub の runner では 3,000 件超のテストが 171〜182 秒掛かる（2026-10-11 の PR 3 本で実測。182 秒で timeout に当たり
-  // 0 fail なのに CI が赤になった）。上限は実測の 1.6 倍に置く。手元のスリープ由来の水増しは inconclusive が分ける
+  // 0 fail なのに CI が赤になった）。2026-12-26 は 240〜300 秒まで増え、300 秒の上限に当たった。上限は実測の約 1.6 倍（480 秒）に置く。手元のスリープ由来の水増しは inconclusive が分ける
   // Node の test runner 自体が並列実行する。lint/MDX 検証との競合で葉の timeout を消費しない。
   { id: 'unit-tests', npm: 'test', timeout: UNIT_TEST_TIMEOUT_MS, ci: true, serial: true },
   // `npm test` は tests/*.test.mjs しか見ない。scripts/ads/__tests__/ の 3 本（38 テスト）は

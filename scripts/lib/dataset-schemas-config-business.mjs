@@ -658,12 +658,25 @@ export const ConfigBusinessScenarios = z
         scenarios: z.array(z.object({ name: text, minutes: capacityMinutes.optional(), weeks: z.array(z.object({ orders: assumedNumber, resubmits: assumedNumber }).strict()).min(1) }).strict()).min(1),
       })
       .strict(),
+    perHour: z
+      .array(z.object({ name: text, productId: QID, variableYen: assumedNumber, minutes: assumedNumber, source: text.describe('仮定・未計測・実測の別') }).strict())
+      .optional()
+      .describe('添削 1 件の 1 時間当たりの残額の入力。価格は商品の正本から引く'),
+    allocation: z
+      .object({
+        hourlyYen: assumedNumber,
+        candidates: z.array(z.object({ name: text, unit: z.enum(['ad-1000pv', 'note-sale']), hours: assumedNumber, fixedYen: assumedNumber, variablePerUnit: assumedNumber, lostPerUnit: assumedNumber, assumedReceivedPerUnit: assumedNumber }).strict()).min(1),
+      })
+      .strict()
+      .optional()
+      .describe('実務・試験期・通常期で比べる候補'),
     investment: z
       .array(z.object({ name: text, fixedYen: assumedNumber, hours: assumedNumber, hourlyYen: assumedNumber, receivedPerUnit: assumedNumber.describe('手数料を引いた後の受取額'), variablePerUnit: assumedNumber, lostPerUnit: assumedNumber.describe('1 件で既刊の受取が減る見込み') }).strict())
       .min(1),
     provision: z
       .object({
         hourlyYen: assumedNumber,
+        adoption: z.object({ status: text, adoptIf: text, declineReason: text }).strict().describe('採る条件と見送る理由（案）'),
         sensitivity: z.object({ people: z.array(z.number()).min(1), updatesPerYear: z.array(z.number()).min(1), inquiryMinutesPerPerson: z.array(z.number()).min(1) }).strict(),
         conditions: z.array(z.object({ name: text, terms: text, setupHours: assumedNumber, hoursPerUpdate: assumedNumber, contractHours: assumedNumber, receivedPerContract: assumedNumber, receivedPerPerson: assumedNumber, people: assumedNumber, updatesPerYear: assumedNumber, inquiryMinutesPerPerson: assumedNumber }).strict()).min(2),
       })
@@ -702,6 +715,22 @@ export const ConfigRevenueCalendar = z
       )
       .min(1)
       .superRefine(uniqueBy((t) => `${t.qualification}/${t.examEvent}`, '資格×起点')),
+    seasonRows: z
+      .array(z.object({
+        qualification: QID.describe('重点資格の id'),
+        stage: z.enum(['first', 'second', 'written', 'oral']).describe('商品の試験区分'),
+        examEvent: text.describe('exam-calendar.json の events の id（無ければ未発表として出す）'),
+        freeEntry: z.string().startsWith('/').describe('無料の入口のパス'),
+        nextAdd: text.describe('次に足す内容（案）'),
+        owner: text.describe('担当'),
+      }).strict())
+      .min(1)
+      .optional()
+      .describe('重点資格×試験区分の季節別の表（report-demand-map）'),
+    horizonItems: z
+      .array(z.object({ decideBy: jstDate('判断期限'), qualification: z.string().min(1), item: text, dropIf: text.describe('見送り条件') }).strict())
+      .optional()
+      .describe('30・60・90日の着手項目（案）'),
   })
   .strict()
   .meta({ title: '収益カレンダーの設定' });

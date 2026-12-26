@@ -96,3 +96,33 @@ for (const mode of ['blocked', 'silent'] as const) {
     await expect(slot).toBeVisible();
   });
 }
+
+test('広告の JS が読まれる前に別のページへ移っても、次のページの枠を 1 回だけ要求する', async ({ page, baseURL }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  const origin = `http://${HOST}:${new URL(baseURL!).port}`;
+  let release!: () => void;
+  const held = new Promise<void>((resolve) => { release = resolve; });
+  await page.route((url) => url.hostname !== HOST, async (route) => {
+    if (!/adsbygoogle\.js/.test(route.request().url())) return route.abort();
+    await held;
+    return route.fulfill({ contentType: 'text/javascript', body: fakeAds('fill') });
+  });
+  await page.goto(origin + ARTICLE, { waitUntil: 'domcontentloaded' });
+  const queued = () => page.evaluate(() => (window as unknown as { adsbygoogle?: unknown[] }).adsbygoogle?.length ?? 0);
+  await expect.poll(queued).toBe(1);
+  const from = page.url();
+  await page.evaluate(() => {
+    [...document.querySelectorAll<HTMLAnchorElement>('main a')]
+      .find((el) => /textbook\/[a-z]/.test(el.pathname) && el.pathname !== location.pathname)!.click();
+  });
+  await expect.poll(() => page.url()).not.toBe(from);
+  await expect.poll(queued).toBe(2);
+  expect(await requests(page)).toEqual([]);
+  release();
+  await expect.poll(() => requests(page)).toEqual(['endMultiplex:']);
+  await page.waitForTimeout(300);
+  expect(await requests(page)).toEqual(['endMultiplex:']);
+  // 前のページの待ち分は、取る枠が無い（残った非表示の枠なら幅 0）というエラーが多くても 1 件出るだけ
+  expect((await errors(page)).length).toBeLessThanOrEqual(1);
+  await expect(page.locator('main h1')).toBeVisible();
+});

@@ -5,13 +5,16 @@
  *   npm run audit-ad-safety                                    # 全ページ × 390x844・1366x768
  *   npm run audit-ad-safety -- --routes /search,/practice      # 一部だけ
  *   npm run audit-ad-safety -- --routes-file .tmp/list.txt --viewports 320x640,1024x768,1440x900
- *   npm run audit-ad-safety -- --resume                        # 途中から（成功した行は飛ばし、失敗した行は回し直す）
+ *   npm run audit-ad-safety -- --resume                        # 途中から（成功した行は飛ばし、失敗した行は回し直す。ビルド・コードの版・幅・設定が前と違えば全部回し直す）
+ *   npm run audit-ad-safety -- --changed src/a.tsx,content/site/x/y/article.mdx  # 変更の影響があるページだけ（範囲が分からないファイルがあれば全ページ）
  *   npm run audit-ad-safety -- --screens                       # 初期画面も撮る（.tmp/ad-safety/<name>/screens）
  * 読む人: 固定部品・広告の枠・右の欄を変えた PR の担当。代表ページは CI の e2e/ad-safety.spec.ts が見る。
  * 罠: 外部への要求（広告・計測・画像）はすべて止める。枠は手元の目印の寸法で、実際の広告の寸法・配信・視認性は分からない。
  * exit: 0=全件合格 / 1=不合格あり / 2=検査不成立（対象 0 件・手元の配信でない・未検査が残る）
  */
-import { appendFileSync, existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { chromium } from 'playwright';
 import { parseCliArgs } from '../lib/cli-args.mjs';
@@ -20,6 +23,8 @@ import { listFiles } from '../lib/fs-walk.mjs';
 import { isPreviewHost } from '../../src/lib/preview-host.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { judgeAdSafety, readPageStateInPage, sweepAdSafetyInPage } from '../lib/ad-safety-inspect.mjs';
+import { resumeMismatch, routesForChanges, summarizeRun } from '../lib/ad-safety-run.mjs';
+import { parseRouteTable } from '../lib/legacy-routes.mjs';
 
 const TAG = '[audit-ad-safety]';
 const NOT_PAGES = /^\/(?:404|_not-found|google[0-9a-f]+)$/;
@@ -69,21 +74,56 @@ async function inspect(context, base, route, viewport, screenPath) {
   }
 }
 
+/** ビルドの識別子（out/_next/static/<BUILD_ID>）。分からなければ null */
+export function buildIdOf(outDir) {
+  const dir = join(outDir, '_next', 'static');
+  if (!existsSync(dir)) return null;
+  const ids = readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && !['chunks', 'media', 'css'].includes(d.name)).map((d) => d.name);
+  return ids.length === 1 ? ids[0] : null;
+}
+
+/** 検査の版: コミットと、検査の中身（このファイルと判定）の指紋 */
+function codeVersion() {
+  try {
+    const head = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: REPO_ROOT, encoding: 'utf8' }).trim();
+    const hash = createHash('sha256');
+    for (const f of ['scripts/checks/audit-ad-safety.mjs', 'scripts/lib/ad-safety-inspect.mjs', 'scripts/lib/ad-safety-run.mjs']) hash.update(readFileSync(join(REPO_ROOT, f)));
+    return `${head}:${hash.digest('hex').slice(0, 12)}`;
+  } catch {
+    return null;
+  }
+}
+
 async function main() {
   const args = parseCliArgs({
     base: { type: 'string', default: 'http://localhost:3025' }, out: { type: 'string', default: join(REPO_ROOT, 'out') },
     viewports: { type: 'string', default: '390x844,1366x768' }, routes: { type: 'string' }, 'routes-file': { type: 'string' },
-    name: { type: 'string', default: 'latest' }, concurrency: { type: 'integer', default: 5 }, resume: { type: 'boolean' }, screens: { type: 'boolean' }, shard: { type: 'string', default: '1/1' },
+    name: { type: 'string', default: 'latest' }, concurrency: { type: 'integer', default: 5 }, resume: { type: 'boolean' }, screens: { type: 'boolean' }, shard: { type: 'string', default: '1/1' }, changed: { type: 'string' },
   });
   if (!isPreviewHost(new URL(args.base).hostname)) { console.error(`${TAG} 手元の配信だけを検査する: ${args.base}`); process.exitCode = 2; return; }
   const [shard, shards] = args.shard.split('/').map(Number);
-  const routes = (args.routes ? args.routes.split(',') : args.routesFile ? readFileSync(args.routesFile, 'utf8').split('\n').map((s) => s.trim()).filter(Boolean) : listBuiltRoutes(args.out)).filter((_, i) => i % shards === shard - 1);
+  let scoped = args.routes ? args.routes.split(',') : args.routesFile ? readFileSync(args.routesFile, 'utf8').split('\n').map((s) => s.trim()).filter(Boolean) : null;
+  if (args.changed !== undefined && !scoped) {
+    const articles = parseRouteTable(readFileSync(join(REPO_ROOT, 'public/_redirects'), 'utf8'));
+    const choice = routesForChanges(args.changed.split(',').map((s) => s.trim()).filter(Boolean), articles);
+    console.log(`${TAG} 変更の影響: ${choice.all ? `全ページ（${choice.reason}）` : `${choice.routes.length} ページ`}`);
+    if (!choice.all) scoped = choice.routes;
+  }
+  const routes = (scoped ?? listBuiltRoutes(args.out)).filter((_, i) => i % shards === shard - 1);
   const viewports = parseViewports(args.viewports);
   if (!routes.length) { console.error(`${TAG} 対象 0 件`); process.exitCode = 2; return; }
   const dir = join(REPO_ROOT, '.tmp', 'ad-safety', args.name);
   mkdirSync(join(dir, 'screens'), { recursive: true });
   const file = join(dir, 'results.jsonl');
-  if (!args.resume) rmSync(file, { force: true });
+  const metaFile = join(dir, 'run.json');
+  const meta = { build: buildIdOf(args.out), version: codeVersion(), viewports: viewports.map((v) => v.key), base: args.base, screens: Boolean(args.screens) };
+  let resume = args.resume;
+  if (resume) {
+    const mismatch = resumeMismatch(existsSync(metaFile) ? JSON.parse(readFileSync(metaFile, 'utf8')) : null, meta);
+    if (mismatch.length) { console.log(`${TAG} 前の結果は引き継がない（${mismatch.join('・')} が違う）`); resume = false; }
+  }
+  if (!resume) rmSync(file, { force: true });
+  writeFileSync(metaFile, `${JSON.stringify(meta)}\n`);
   const readRows = () => (existsSync(file) ? readFileSync(file, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
   // 同じページを回し直したら後の行が正しい
   const latest = () => new Map(readRows().map((r) => [`${r.viewport} ${r.route}`, r]));
@@ -110,18 +150,15 @@ async function main() {
   }
   await Promise.all(browsers.map((browser) => browser.close()));
 
-  const rows = [...latest().values()].filter((r) => viewports.some((v) => v.key === r.viewport) && routes.includes(r.route));
-  const expected = routes.length * viewports.length;
-  const incomplete = rows.filter((r) => r.incomplete).length + (expected - rows.length);
-  const failed = rows.filter((r) => r.issues.length && !r.incomplete);
+  const { expected, incomplete, failed, passed, rows, exitCode } = summarizeRun(readRows(), routes, viewports.map((v) => v.key));
   const kinds = new Map();
   for (const r of failed) for (const issue of r.issues) { const k = `${r.viewport} ${issue.replace(/\d+px/, 'Npx')}`; kinds.set(k, (kinds.get(k) ?? 0) + 1); }
   const positions = rows.reduce((n, r) => n + (r.sweeps ?? []).reduce((m, s) => m + s.positions, 0), 0);
-  console.log(`${TAG} 対象 ${expected}（${routes.length} ページ × ${viewports.length} 幅）/ 実検査 ${rows.length - rows.filter((r) => r.incomplete).length} / 合格 ${rows.filter((r) => !r.issues.length).length} / 不合格 ${failed.length} / 未検査 ${incomplete} / 掃引した位置 ${positions}`);
+  console.log(`${TAG} 対象 ${expected}（${routes.length} ページ × ${viewports.length} 幅）/ 実検査 ${expected - incomplete} / 合格 ${passed} / 不合格 ${failed.length} / 未検査 ${incomplete} / 掃引した位置 ${positions}`);
   for (const [k, n] of [...kinds].sort((a, b) => b[1] - a[1])) console.log(`  ${n}  ${k}`);
   for (const r of rows.filter((row) => row.issues.length).slice(0, 15)) console.log(`  - ${r.viewport} ${r.route}: ${r.issues.join(' / ')}`);
   console.log(`${TAG} 記録: ${relative(REPO_ROOT, file)}`);
-  process.exitCode = incomplete ? 2 : failed.length ? 1 : 0;
+  process.exitCode = exitCode;
 }
 
 if (isCliEntry(import.meta.url)) await main();

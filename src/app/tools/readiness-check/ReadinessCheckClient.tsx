@@ -109,7 +109,7 @@ function Diagnosis({ initial }: { readonly initial: ReturnType<typeof readShareP
             <ToolPanel spaced>
               <div data-print-sheet>
                 <p className={`${TOOL_LABEL} mb-1`}>{qualificationLabel(def.qualification)} / 最初に学ぶところ</p>
-                <p className="mb-2 text-lg font-bold text-(--ink)">{result.next.label}</p>
+                <p data-tool-result className="mb-2 text-lg font-bold text-(--ink)">{result.next.label}</p>
                 <p className="mb-2 text-sm leading-6 text-(--ink-body)">{result.reason}</p>
                 <p className="text-sm"><a className="text-(--accent) underline" href={`${SITE_ORIGIN}${result.next.href}`}>この単元の記事を開く</a></p>
                 <p className="mt-3 text-px-12 text-(--ink-muted)">入力をもとに学ぶ順番を示すもので、合格の見込みは判断しません。</p>

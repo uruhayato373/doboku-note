@@ -7,7 +7,7 @@ import { getStandardDocument, standardDocumentPath, type StandardDocument } from
  *   国交省版 … 各地方整備局がこの版をそのまま使うか、一部を変えているか（局ごと）
  *   同じ局   … 本文が国交省版と同じこと。章は国交省版のページで読む
  *   違う局   … 国交省版と違う章だけを局の版で載せること（章ごとの印は文書ページの章の一覧・standardChapterRegionalLabel）
- * 判定は comparison.json（条ごとの比較・build-standards-comparison）。共通仕様書以外の文書には出さない。
+ * 判定は comparison.json（条ごとの比較・build-standards-comparison）。共通仕様書以外の文書は、参考資料にだけ本体への案内を出す。
  */
 type Row = {
   agencyId: string; documentId: string; agencyName: string; status: string;
@@ -25,7 +25,16 @@ export function isStandardBaseDocument(document: StandardDocument): boolean {
 }
 
 export default function StandardRegionalRelation({ document }: { document: StandardDocument }) {
-  if (document.role !== 'common') return null;
+  if (document.role !== 'common') {
+    // 参考資料は仕様書の本体を探す人も着くので、同じ局の本体へ案内する
+    const main = document.title.includes('参考資料') ? getStandardDocument(document.agencyId, 'common') : null;
+    if (!main) return null;
+    return (
+      <aside data-standards-regional-relation="reference" className={boxClass}>
+        <Link href={standardDocumentPath(main)} data-cta="nav" data-cta-label="standards-regional-relation" className={linkClass}>土木工事共通仕様書の本体</Link>は別の文書です。ここは参考資料です。
+      </aside>
+    );
+  }
   const base = getStandardDocument(baseAgency, baseDocument);
   if (!base) return null;
   const isBase = isStandardBaseDocument(document);

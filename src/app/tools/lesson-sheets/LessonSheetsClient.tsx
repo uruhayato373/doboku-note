@@ -61,10 +61,10 @@ export default function LessonSheetsClient() {
         <p className="text-xs">出典: doboku-note.com/tools/lesson-sheets（学習用の架空の課題です。実際の施工は契約図書と現場の指示に従ってください）</p>
       </section>
 
-      <ToolNotice className="mt-4">この用紙の利用条件は、サイトの<Link className="text-link underline" href="/terms">利用規約</Link>の例外として、上の「利用できる範囲」に限り認めるものです。</ToolNotice>
+      <ToolNotice className="mt-4">この用紙の利用条件は、サイトの<Link className="text-(--accent) underline" href="/terms">利用規約</Link>の例外として、上の「利用できる範囲」に限り認めるものです。</ToolNotice>
       <ul className="mt-4 list-disc pl-5 text-sm leading-7">
-        {lesson.source && <li><Link className="text-link underline" href={lesson.source.href}>{lesson.source.label}</Link></li>}
-        {lesson.review.map((r) => <li key={r.href}><Link className="text-link underline" href={r.href}>復習: {r.title}</Link></li>)}
+        {lesson.source && <li><Link className="text-(--accent) underline" href={lesson.source.href}>{lesson.source.label}</Link></li>}
+        {lesson.review.map((r) => <li key={r.href}><Link className="text-(--accent) underline" href={r.href}>復習: {r.title}</Link></li>)}
       </ul>
     </ToolLayout>
   );

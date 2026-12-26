@@ -65,7 +65,7 @@ export function ToolResultValue({ label, children, size = 'lg', toneClass = 'tex
   return (
     <div className={className}>
       {label && <div className={TOOL_LABEL}>{label}</div>}
-      <div className={`font-serif font-black ${VALUE_SIZE[size]} ${label ? 'mt-1 ' : ''}${toneClass} tabular-nums`}>{children}</div>
+      <div data-tool-result className={`font-serif font-black ${VALUE_SIZE[size]} ${label ? 'mt-1 ' : ''}${toneClass} tabular-nums`}>{children}</div>
     </div>
   );
 }
@@ -76,7 +76,7 @@ export function ToolStatus({ children, toneClass = 'border border-(--rule) text-
   readonly toneClass?: string;
   readonly style?: CSSProperties | undefined;
 }) {
-  return <span className={`inline-flex items-center rounded-full px-3 py-1 text-sm font-bold ${toneClass}`} style={style}>{children}</span>;
+  return <span data-tool-result className={`inline-flex items-center rounded-full px-3 py-1 text-sm font-bold ${toneClass}`} style={style}>{children}</span>;
 }
 
 /** 警告の左罫線の箱。tone で色、borderClass で任意の色（判定の区分の色） */

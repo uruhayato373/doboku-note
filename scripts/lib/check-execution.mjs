@@ -2,7 +2,7 @@
 import { spawn } from 'node:child_process';
 import { loadavg } from 'node:os';
 
-export const UNIT_TEST_TIMEOUT_MS = 300_000;
+export const UNIT_TEST_TIMEOUT_MS = 480_000;
 export function commandTimeoutMs(command, fallbackMs = 180_000) {
   if (command === 'test') return UNIT_TEST_TIMEOUT_MS;
   // Each aggregate bounds its children. An outer 180s deadline used to kill healthy suites.

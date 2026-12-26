@@ -2,6 +2,7 @@
 import { PracticeGuide, PracticeContents } from '@/components/docs/PracticeTextbook';
 import { practicePosition } from '@/lib/practice-textbook';
 import { HandbookEnd, HandbookGuide, HandbookRail } from '@/components/docs/PracticeHandbook';
+import ArticleTable from '@/components/docs/ArticleTable';
 import { handbookPath, handbookPosition } from '@/lib/practice-handbook';
 import { notFound } from 'next/navigation';
 import { getDoc, getAllDocsMeta, getDocsMetaByCategory } from '@/lib/docs';
@@ -326,11 +327,7 @@ export async function renderDocPage(slugStr: string) {
         ? <a data-cta="nav" data-cta-label={href} data-cta-placement="guide-step" {...p} />
         : <a {...p} />;
     },
-    table: (p: React.ComponentProps<'table'>) => (
-      <div className="table-scroll">
-        <table {...p} />
-      </div>
-    ),
+    table: ArticleTable,
     // MDX 本文に手書きした <CareerAffiliate> へ、現在の slug を自動で渡す。
     // slug が無いと悩み別 CTA が解決できず既定文言に倒れる（既存 168 箇所を書き換えずに配線する）。
     CareerAffiliate: (p: React.ComponentProps<typeof CareerAffiliate>) => {

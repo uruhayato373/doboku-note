@@ -2,27 +2,28 @@
   "description": "サイト図版SVGの派生カタログ（SSOT）。build-svg-catalog.mjs が生成。手動編集しない。",
   "source": "content/site/**/img/*.svg",
   "summary": {
-    "total": 1963,
-    "embedded": 1963,
+    "total": 2159,
+    "embedded": 2159,
     "orphan": 0,
     "missingConcept": 4,
     "withHighAudit": 0,
     "figures": {
-      "total": 1847,
-      "conforming": 1847,
+      "total": 2043,
+      "conforming": 2043,
       "needsRework": 0
     },
     "byCategory": {
       "civil-construction-1": 499,
       "civil-construction-2": 25,
-      "civil-practice": 740,
+      "civil-practice": 932,
       "concrete-chief-engineer": 140,
       "concrete-diagnostician": 144,
       "concrete-engineer": 71,
       "pe-comprehensive-management": 286,
       "pe-construction": 48,
       "pe-first-stage": 4,
-      "surveyor": 6
+      "rccm": 3,
+      "surveyor": 7
     }
   },
   "entries": [
@@ -9891,6 +9892,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/alternative-design-cost-items-comparison/img/figure-comparison-sheet.svg",
+      "category": "civil-practice",
+      "slug": "alternative-design-cost-items-comparison",
+      "name": "figure-comparison-sheet.svg",
+      "concept": "案ごとに費用の段階、税の扱い、含む作業、用地と補償、維持管理を含むかを記入する対照表の様式",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/alternative-design-cost-items-comparison/img/figure-cost-structure.svg",
+      "category": "civil-practice",
+      "slug": "alternative-design-cost-items-comparison",
+      "name": "figure-cost-structure.svg",
+      "concept": "請負工事費の構成を直接工事費から消費税まで積み上げ、用地・補償・維持管理は別枠に置いた図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/img/figure-quantity-diff-table.svg",
       "category": "civil-practice",
       "slug": "approximate-quantity-temporary-work-settlement",
@@ -10004,6 +10041,78 @@
       "slug": "arterial-road-network-tolls",
       "name": "figure-toll-vs-direct-control.svg",
       "concept": "有料道路方式と新直轄方式の対比図。有料道路方式は高速道路会社が料金で費用を償う。新直轄方式は主に直轄事業で、新設と改築は国が四分の三以上、残りは都道府県が負担する。県や市が料金を取って道路を造るときは、国土交通大臣の許可を受けた地方道路公社が担う。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/as-built-chart-old-design-value-check/img/figure-before-after-chart.svg",
+      "category": "civil-practice",
+      "slug": "as-built-chart-old-design-value-check",
+      "name": "figure-before-after-chart.svg",
+      "concept": "同じ実測値の差が、変更前の設計値では下限を超える点があり、変更後では全点が規格値内に入る管理図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/as-built-chart-old-design-value-check/img/figure-change-propagation.svg",
+      "category": "civil-practice",
+      "slug": "as-built-chart-old-design-value-check",
+      "name": "figure-change-propagation.svg",
+      "concept": "指示の記録から、変更図面、図表の設計値と規格値を直して差を取り直し、数量と完成図、黒板へ反映を追う流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/as-built-one-sided-deviation-check/img/figure-bias-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "as-built-one-sided-deviation-check",
+      "name": "figure-bias-check-flow.svg",
+      "concept": "差を向きをそろえて並べ、条件を足し、群で比べ、別の基準で測り直して記録する流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/as-built-one-sided-deviation-check/img/figure-bias-patterns.svg",
+      "category": "civil-practice",
+      "slug": "as-built-one-sided-deviation-check",
+      "name": "figure-bias-patterns.svg",
+      "concept": "同じ向きのずれ、途中からの段差、少しずつの移り変わりの3つの偏り方を示す模式図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -10305,6 +10414,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/audit-quantity-correction-to-subsidy-settlement/img/figure-quantity-to-subsidy-chain.svg",
+      "category": "civil-practice",
+      "slug": "audit-quantity-correction-to-subsidy-settlement",
+      "name": "figure-quantity-to-subsidy-chain.svg",
+      "concept": "数量の差が直接工事費、工事価格、税込、契約相当額、補助対象額、国費の順に連動する図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/audit-quantity-correction-to-subsidy-settlement/img/figure-three-ledgers.svg",
+      "category": "civil-practice",
+      "slug": "audit-quantity-correction-to-subsidy-settlement",
+      "name": "figure-three-ledgers.svg",
+      "concept": "数量の訂正が、受注者との契約、国の補助金、市の予算の三つの帳面に分かれて影響する図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/audit-question-evidence-matching/img/figure-question-evidence-rows.svg",
       "category": "civil-practice",
       "slug": "audit-question-evidence-matching",
@@ -10503,6 +10648,114 @@
       }
     },
     {
+      "file": "content/site/civil-practice/batter-board-removed-height-recovery/img/figure-evidence-chain.svg",
+      "category": "civil-practice",
+      "slug": "batter-board-removed-height-recovery",
+      "name": "figure-evidence-chain.svg",
+      "concept": "高さの原点の仮BM一覧から、野帳、設計図書、図表と写真へ順に読む流れの図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/batter-board-removed-height-recovery/img/figure-level-relation.svg",
+      "category": "civil-practice",
+      "slug": "batter-board-removed-height-recovery",
+      "name": "figure-level-relation.svg",
+      "concept": "仮BMの後視で器械高を決め、測る点の前視を引いて高さを出す関係を示す模式図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bearing-seat-dimension-origin-check/img/figure-anchor-and-height.svg",
+      "category": "civil-practice",
+      "slug": "bearing-seat-dimension-origin-check",
+      "name": "figure-anchor-and-height.svg",
+      "concept": "上はアンカー中心から下へ45度の面と縁端距離a、下は橋座面と胸壁天端の2つの基準から測る高さ。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bearing-seat-dimension-origin-check/img/figure-four-dimensions.svg",
+      "category": "civil-practice",
+      "slug": "bearing-seat-dimension-origin-check",
+      "name": "figure-four-dimensions.svg",
+      "concept": "支承部の側面図にA桁かかり長、B縁端距離、C遊間、D橋座の幅の始点と終点を示す。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bed-protection-design-range-check/img/figure-1.svg",
+      "category": "civil-practice",
+      "slug": "bed-protection-design-range-check",
+      "name": "figure-1.svg",
+      "concept": "床止めの上下流の縦断模式図。流れは左から右。上流側護床工、本体、水叩き、下流側護床工AとBを区分し、長さの根拠を示す。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bed-protection-design-range-check/img/figure-2.svg",
+      "category": "civil-practice",
+      "slug": "bed-protection-design-range-check",
+      "name": "figure-2.svg",
+      "concept": "護床ブロックの下の断面を3つ並べた図。対策なしでは下の土が隙間を抜け、中詰め石や吸出し防止マットで防ぐ。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/bicycle-network-plan/img/figure-speed-volume-form.svg",
       "category": "civil-practice",
       "slug": "bicycle-network-plan",
@@ -10683,6 +10936,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/borehole-collar-elevation-section-mismatch/img/figure-isolate-order.svg",
+      "category": "civil-practice",
+      "slug": "borehole-collar-elevation-section-mismatch",
+      "name": "figure-isolate-order.svg",
+      "concept": "孔口標高の差を位置、基準点、地盤の改変の順に切り分け、残りを確かめる流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/borehole-collar-elevation-section-mismatch/img/figure-projection.svg",
+      "category": "civil-practice",
+      "slug": "borehole-collar-elevation-section-mismatch",
+      "name": "figure-projection.svg",
+      "concept": "平面図で断面線から離れた孔と、横断図に投影した柱状図の高さのずれを示す図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/box-culvert-ground-change-recheck/img/figure-culvert-before-after-improvement.svg",
       "category": "civil-practice",
       "slug": "box-culvert-ground-change-recheck",
@@ -10719,6 +11008,114 @@
       }
     },
     {
+      "file": "content/site/civil-practice/bridge-deck-reinforcement-material-performance-check/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "bridge-deck-reinforcement-material-performance-check",
+      "name": "figure-check-order.svg",
+      "concept": "必要性能、繊維の向き、計算の寸法、候補の比較、図面と数量の順に照合する流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-reinforcement-material-performance-check/img/figure-fiber-direction.svg",
+      "category": "civil-practice",
+      "slug": "bridge-deck-reinforcement-material-performance-check",
+      "name": "figure-fiber-direction.svg",
+      "concept": "床版の下面図2枚。上は繊維が橋軸方向で主鉄筋と同じ向き、下は水流方向で主鉄筋と直交する自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-waterproofing-spec-check/img/figure-deck-layers.svg",
+      "category": "civil-practice",
+      "slug": "bridge-deck-waterproofing-spec-check",
+      "name": "figure-deck-layers.svg",
+      "concept": "表層、基層、床版防水層、鉄筋コンクリート床版の順に重ねた橋面舗装の断面と、各層の確認点を示す自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-waterproofing-spec-check/img/figure-spec-and-price-flow.svg",
+      "category": "civil-practice",
+      "slug": "bridge-deck-waterproofing-spec-check",
+      "name": "figure-spec-and-price-flow.svg",
+      "concept": "要求性能の整理から、特定材料の理由の有無で分かれ、特記と積算を照合する流れの自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-lateral-restraint-direction-plan/img/figure-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "bridge-lateral-restraint-direction-plan",
+      "name": "figure-check-flow.svg",
+      "concept": "橋の形の確認、要否の判定、向き、断面、定着、遊間の順に確かめる流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-lateral-restraint-direction-plan/img/figure-skew-plan.svg",
+      "category": "civil-practice",
+      "slug": "bridge-lateral-restraint-direction-plan",
+      "name": "figure-skew-plan.svg",
+      "concept": "斜角θの斜橋の平面図。橋軸方向と橋軸直角方向の矢印、全幅b、長さL、支承中心線を示す。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/bridge-replacement-flow-area-obstruction-check/img/figure-overlay-check-points.svg",
       "category": "civil-practice",
       "slug": "bridge-replacement-flow-area-obstruction-check",
@@ -10742,6 +11139,42 @@
       "slug": "bridge-replacement-flow-area-obstruction-check",
       "name": "figure-removal-depth.svg",
       "concept": "計画河床と河床包絡線の低い方から2m下を撤去下端の目安にし、新橋脚の基礎上面もその線以下にするかを見る自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-unseating-prevention-components-trace/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "bridge-unseating-prevention-components-trace",
+      "name": "figure-check-order.svg",
+      "concept": "構造の有無と省略の根拠を見た後、全支点で桁かかり長を確かめ、構造があれば定着も見て記録する流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/bridge-unseating-prevention-components-trace/img/figure-support-detail.svg",
+      "category": "civil-practice",
+      "slug": "bridge-unseating-prevention-components-trace",
+      "name": "figure-support-detail.svg",
+      "concept": "支点の側面図。桁と支承、桁かかり長、掛かり合う突起で桁を止める落橋防止構造と定着長Lを示す。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -10868,6 +11301,78 @@
       "slug": "buried-cultural-property-survey",
       "name": "figure-notification-vs-report.svg",
       "concept": "周知の埋蔵包蔵地を発掘する工事の手続を、民間と自治体の事業で比べた図。民間は第93条で、着手の60日前までに届出を行い、文化庁長官から調査などの指示がある。自治体の事業は第94条で、事業計画の策定に当たりあらかじめ通知を行い、文化庁長官から協議や勧告がある。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/buried-pipe-cover-depth-record/img/figure-cover-depth-section.svg",
+      "category": "civil-practice",
+      "slug": "buried-pipe-cover-depth-record",
+      "name": "figure-cover-depth-section.svg",
+      "concept": "歩道下の管の断面。路面高11.262m、管頂高9.912m、管底高9.600mと土かぶり1.350mの関係。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/buried-pipe-cover-depth-record/img/figure-surface-stage-compare.svg",
+      "category": "civil-practice",
+      "slug": "buried-pipe-cover-depth-record",
+      "name": "figure-surface-stage-compare.svg",
+      "concept": "同じ管頂高9.912mに対し、仮復旧・本復旧・後年の改修案の路面高と土かぶりを並べた比較図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/buried-pipe-renewal-clearance-check/img/figure-cross-section-clearance.svg",
+      "category": "civil-practice",
+      "slug": "buried-pipe-renewal-clearance-check",
+      "name": "figure-cross-section-clearance.svg",
+      "concept": "外径0.20mと0.30mの管の中心が水平に0.80m、高低差0.30mのとき、水平の外面間0.55m、最短0.60mになる自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/buried-pipe-renewal-clearance-check/img/figure-crossing-vertical.svg",
+      "category": "civil-practice",
+      "slug": "buried-pipe-renewal-clearance-check",
+      "name": "figure-crossing-vertical.svg",
+      "concept": "上を横切る管の下端と下の管の頂部の差を、鉛直の離隔0.40mとして読む自作の交差部の図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -11030,6 +11535,42 @@
       "slug": "cad-3d-model-visualization",
       "name": "figure-texture-not-shape.svg",
       "concept": "貼る前の平らな壁面、石積みの模様を貼った見た目、横から切った断面の三つを並べた図。見た目は石積みでも、断面は平らなまま、凹凸や目地の深さをモデルが持っているとは限らない。仕上げや材質は属性と図面で確かめる。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/cad-pdf-dimension-match-check/img/figure-overlay-difference.svg",
+      "category": "civil-practice",
+      "slug": "cad-pdf-dimension-match-check",
+      "name": "figure-overlay-difference.svg",
+      "concept": "CADの輪郭を実線、PDFの輪郭を破線で重ね、右側の幅が食い違う箇所を赤で示した差分の重ね図。高さは一致。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/cad-pdf-dimension-match-check/img/figure-three-step-check.svg",
+      "category": "civil-practice",
+      "slug": "cad-pdf-dimension-match-check",
+      "name": "figure-three-step-check.svg",
+      "concept": "版をそろえる、寸法値を比べる、図形の長さを比べるの3段の流れ図。版違いは出し直し、差や読めない箇所は種類で分けて示す。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -12645,6 +13186,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/construction-vibration-log-daily-report/img/figure-clock-offset.svg",
+      "category": "civil-practice",
+      "slug": "construction-vibration-log-daily-report",
+      "name": "figure-clock-offset.svg",
+      "concept": "測定器の時計が5分進んでいる場合に、記録の時刻から実際の時刻へ直す模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/construction-vibration-log-daily-report/img/figure-timeline.svg",
+      "category": "civil-practice",
+      "slug": "construction-vibration-log-daily-report",
+      "name": "figure-timeline.svg",
+      "concept": "午前と午後の作業時間に、時計を直した測定A、B、C、Dの位置を重ねた時系列図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/img/figure-proposal-flow.svg",
       "category": "civil-practice",
       "slug": "consultation-record-proposal-vs-instruction-breakdown",
@@ -12897,6 +13474,78 @@
       }
     },
     {
+      "file": "content/site/civil-practice/counterweight-vs-lightweight-fill-choice/img/figure-recalculation.svg",
+      "category": "civil-practice",
+      "slug": "counterweight-vs-lightweight-fill-choice",
+      "name": "figure-recalculation.svg",
+      "concept": "盛土の一部取りやめ、材料の変更、道路位置の移動の3つで、計算し直す対象を分けた自作の一覧",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/counterweight-vs-lightweight-fill-choice/img/figure-two-methods.svg",
+      "category": "civil-practice",
+      "slug": "counterweight-vs-lightweight-fill-choice",
+      "name": "figure-two-methods.svg",
+      "concept": "地すべりの末端に重さを足す押え盛土と、斜面の拡幅で荷重を減らす軽量盛土を並べた自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/cross-section-gap-structure-change-points/img/figure-plan-stations.svg",
+      "category": "civil-practice",
+      "slug": "cross-section-gap-structure-change-points",
+      "name": "figure-plan-stations.svg",
+      "concept": "0から60mまで20mごとの測線と構造物の変化点を重ねた模式平面図。測線の無い2か所を赤で示す。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/cross-section-gap-structure-change-points/img/figure-profile-interpolation.svg",
+      "category": "civil-practice",
+      "slug": "cross-section-gap-structure-change-points",
+      "name": "figure-profile-interpolation.svg",
+      "concept": "前後の測線を直線で結んだ推定と実際の地盤を重ねた縦断模式図。中間の窪みで差が出ることを示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/curved-side-ditch-centerline-vs-construction-length/img/figure-curve-plan-three-arcs.svg",
       "category": "civil-practice",
       "slug": "curved-side-ditch-centerline-vs-construction-length",
@@ -12933,6 +13582,150 @@
       }
     },
     {
+      "file": "content/site/civil-practice/design-handover-condition-table/img/figure-condition-table-columns.svg",
+      "category": "civil-practice",
+      "slug": "design-handover-condition-table",
+      "name": "figure-condition-table-columns.svg",
+      "concept": "条件表の欄の例。条件、確認状況の3区分、根拠資料、決める人、決める期限、影響する成果、備考を並べる",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/design-handover-condition-table/img/figure-stage-flow.svg",
+      "category": "civil-practice",
+      "slug": "design-handover-condition-table",
+      "name": "figure-stage-flow.svg",
+      "concept": "概略・予備・詳細の順に条件が確定し、概略の次に予備が無い場合は未確定の条件を発注者が拾う流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-completion-ledger-drawing-selection/img/figure-drawing-to-ledger.svg",
+      "category": "civil-practice",
+      "slug": "development-completion-ledger-drawing-selection",
+      "name": "figure-drawing-to-ledger.svg",
+      "concept": "受け取った8種の図面を道路・下水道・公園の台帳へ結び、参照にとどめる図面を分けた対応図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-completion-ledger-drawing-selection/img/figure-invert-profile.svg",
+      "category": "civil-practice",
+      "slug": "development-completion-ledger-drawing-selection",
+      "name": "figure-invert-profile.svg",
+      "concept": "マンホール3基の管底高の実測値と設計値を示す縦断図。勾配は実測5.0‰、設計6‰の架空の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-outfall-downstream-path-trace/img/figure-flow-system.svg",
+      "category": "civil-practice",
+      "slug": "development-outfall-downstream-path-trace",
+      "name": "figure-flow-system.svg",
+      "concept": "開発区域の水が区間1の側溝、区間2の横断管、区間3の水路を順に通り河川へ流れる系統図。架空の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-outfall-downstream-path-trace/img/figure-section-comparison.svg",
+      "category": "civil-practice",
+      "slug": "development-outfall-downstream-path-trace",
+      "name": "figure-section-comparison.svg",
+      "concept": "区間1から3の開発前後の流量と流せる量の棒グラフ。区間2は前から不足し、区間3は開発後に超える",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-park-area-coordinate-check/img/figure-area-three-uses.svg",
+      "category": "civil-practice",
+      "slug": "development-park-area-coordinate-check",
+      "name": "figure-area-three-uses.svg",
+      "concept": "面積の使い道を3つに分けた表。許可基準は条例と技術基準、完了検査は許可の内容、登記は端数の切り捨て。自作の整理",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-park-area-coordinate-check/img/figure-park-plan-overlay.svg",
+      "category": "civil-practice",
+      "slug": "development-park-area-coordinate-check",
+      "name": "figure-park-plan-overlay.svg",
+      "concept": "公園の平面図。求積図の北辺はX16.000、境界標を測った北辺はX15.700で、柵はさらに内側にある。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/development-permit-public-facilities/img/figure-handover-checklist.svg",
       "category": "civil-practice",
       "slug": "development-permit-public-facilities",
@@ -12956,6 +13749,42 @@
       "slug": "development-permit-public-facilities",
       "name": "figure-process-three-lanes.svg",
       "concept": "開発許可の流れを、開発者・知事等・市町村の三列に分けた流れ図。事前協議と同意は法第32条、開発許可は法第29条、工事、完了の届出、完了検査と完了公告は法第36条。公告の翌日を境に、市町村の列で管理と土地の帰属が始まり、そのあと認定・供用開始・台帳の登録へ進む。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-road-drainage-manager-handover/img/figure-color-cross-section.svg",
+      "category": "civil-practice",
+      "slug": "development-road-drainage-manager-handover",
+      "name": "figure-color-cross-section.svg",
+      "concept": "開発道路と宅地の横断面。排水の部品を道路・下水道・事業者・土地所有者の色と未記載の赤破線で分ける",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/development-road-drainage-manager-handover/img/figure-sorting-flow.svg",
+      "category": "civil-practice",
+      "slug": "development-road-drainage-manager-handover",
+      "name": "figure-sorting-flow.svg",
+      "concept": "部品を1つ取り、公共施設か、他の法律の管理者があるか、協議で定めたかを順に確かめる流れ図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -13455,6 +14284,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/emergency-road-bridge-seismic-retrofit-priority/img/figure-priority-steps.svg",
+      "category": "civil-practice",
+      "slug": "emergency-road-bridge-seismic-retrofit-priority",
+      "name": "figure-priority-steps.svg",
+      "concept": "落橋等防止性能が無い橋、重要防災路線、他の緊急輸送道路の迂回路が無い路線の順に優先する整理図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/emergency-road-bridge-seismic-retrofit-priority/img/figure-route-map.svg",
+      "category": "civil-practice",
+      "slug": "emergency-road-bridge-seismic-retrofit-priority",
+      "name": "figure-route-map.svg",
+      "concept": "架空の路線図。重要防災路線と他の緊急輸送道路にB1からB6の橋と資材置場S1・S2を配置",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/engineer-replacement-handover-records/img/figure-candidate-timeline.svg",
       "category": "civil-practice",
       "slug": "engineer-replacement-handover-records",
@@ -13527,6 +14392,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/excavated-road-restoration-pavement-thickness-check/img/figure-before-after-section.svg",
+      "category": "civil-practice",
+      "slug": "excavated-road-restoration-pavement-thickness-check",
+      "name": "figure-before-after-section.svg",
+      "concept": "開削前は表層5、基層5、上層路盤15、下層路盤25の計50センチ。函渠の上だけ戻す場合は頂部が路面から32センチで下層路盤が薄くなる架空の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/excavated-road-restoration-pavement-thickness-check/img/figure-restoration-range.svg",
+      "category": "civil-practice",
+      "slug": "excavated-road-restoration-pavement-thickness-check",
+      "name": "figure-restoration-range.svg",
+      "concept": "掘削端から外側の絶縁線までの距離dで仕上げ範囲が変わる図。dがnより大きくn+1.2m未満なら絶縁線まで、それ以外はnの線まで",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/excavation-bottom-failure/img/figure-failure-modes.svg",
       "category": "civil-practice",
       "slug": "excavation-bottom-failure",
@@ -13568,6 +14469,42 @@
       "slug": "explaining-to-residents-and-council",
       "name": "figure-materials-council-and-public.svg",
       "concept": "市町村が議会に出す資料と、住民に公表する資料を二つの列に並べた対比図。議会には、契約の議案（第96条第1項第5号）、予算と説明書（第211条）、決算と成果説明書類（第233条）、専決処分の報告（第179条・第180条）を出す。住民には、発注の見通しと入札契約の結果（入札契約適正化法第7条・第8条）と決算の要領を公表する。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/farm-road-bridge-inspection-plan/img/figure-history-list-example.svg",
+      "category": "civil-practice",
+      "slug": "farm-road-bridge-inspection-plan",
+      "name": "figure-history-list-example.svg",
+      "concept": "橋X・Y・Zの最後の点検年度から5年後の次回年度を並べた一覧の例。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/farm-road-bridge-inspection-plan/img/figure-ledger-to-plan-flow.svg",
+      "category": "civil-practice",
+      "slug": "farm-road-bridge-inspection-plan",
+      "name": "figure-ledger-to-plan-flow.svg",
+      "concept": "農道橋の台帳を仕分け、点検計画、定期点検、個別施設計画へ進み、結果を台帳へ戻す流れ図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -14247,6 +15184,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/footbridge-pier-deck-support-check/img/figure-1.svg",
+      "category": "civil-practice",
+      "slug": "footbridge-pier-deck-support-check",
+      "name": "figure-1.svg",
+      "concept": "床板、固定具、桁、支承、橋座、橋台を上から順に分け、下向き・水平・上向きの力と確かめる点を示した分解図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/footbridge-pier-deck-support-check/img/figure-2.svg",
+      "category": "civil-practice",
+      "slug": "footbridge-pier-deck-support-check",
+      "name": "figure-2.svg",
+      "concept": "桁の端から橋座の縁端までの長さを、側面図と平面図の4箇所で測ることを示した図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/footpath-relocation-old-new-passage-comparison/img/figure-old-new-plan.svg",
       "category": "civil-practice",
       "slug": "footpath-relocation-old-new-passage-comparison",
@@ -14715,6 +15688,114 @@
       }
     },
     {
+      "file": "content/site/civil-practice/groundwater-level-date-rainfall-record/img/figure-depth-to-elevation.svg",
+      "category": "civil-practice",
+      "slug": "groundwater-level-date-rainfall-record",
+      "name": "figure-depth-to-elevation.svg",
+      "concept": "孔口標高から水位の深度を引いて、水位の標高を求める模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/groundwater-level-date-rainfall-record/img/figure-level-rainfall-chart.svg",
+      "category": "civil-practice",
+      "slug": "groundwater-level-date-rainfall-record",
+      "name": "figure-level-rainfall-chart.svg",
+      "concept": "4回の水位の標高と前3日の降雨量を並べた経時変化の図。仮の条件6.00の線つき",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-end-near-driveway-site-check/img/figure-check-sequence.svg",
+      "category": "civil-practice",
+      "slug": "guardrail-end-near-driveway-site-check",
+      "name": "figure-check-sequence.svg",
+      "concept": "現地確認の流れ。設置の理由、開口と必要な区間の位置関係、延長、端部の向き、視認性、記録の順に確かめる",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-end-near-driveway-site-check/img/figure-plan-end-positions.svg",
+      "category": "civil-practice",
+      "slug": "guardrail-end-near-driveway-site-check",
+      "name": "figure-plan-end-positions.svg",
+      "concept": "水路に沿う道路の平面の例。必要な区間とその前後の延長、進入路の開口、開口の両側の端部の位置を示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-post-wall-positions.svg",
+      "category": "civil-practice",
+      "slug": "guardrail-load-retaining-wall-joint-check",
+      "name": "figure-post-wall-positions.svg",
+      "concept": "支柱が擁壁の天端、近接する土中、離れた土中の3つの位置で、照査の対象が変わる模式断面。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-segment-check-table.svg",
+      "category": "civil-practice",
+      "slug": "guardrail-load-retaining-wall-joint-check",
+      "name": "figure-segment-check-table.svg",
+      "concept": "延長40mの架空の区間を4つに分け、擁壁の照査まで及ぶ延長が12mになることを示す確認表。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/holiday-work-notice-reach-check/img/figure-four-records.svg",
       "category": "civil-practice",
       "slug": "holiday-work-notice-reach-check",
@@ -14738,6 +15819,42 @@
       "slug": "holiday-work-notice-reach-check",
       "name": "figure-time-window.svg",
       "concept": "11月20日の変更の電話から11月23日の苦情までの時系列の図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/house-survey-same-crack-matching/img/figure-matching-order.svg",
+      "category": "civil-practice",
+      "slug": "house-survey-same-crack-matching",
+      "name": "figure-matching-order.svg",
+      "concept": "写真番号、始点、向きと長さ、幅の測定点の順に照合する流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/house-survey-same-crack-matching/img/figure-shooting-position.svg",
+      "category": "civil-practice",
+      "slug": "house-survey-same-crack-matching",
+      "name": "figure-shooting-position.svg",
+      "concept": "室内の平面図に撮影位置と向きと写真番号を記した例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -15525,6 +16642,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/land-readjustment-temporary-road-switching/img/figure-stage-traffic-lines.svg",
+      "category": "civil-practice",
+      "slug": "land-readjustment-temporary-road-switching",
+      "name": "figure-stage-traffic-lines.svg",
+      "concept": "3段階の交通動線の模式図。段階2は旧道Aの中央を閉じて仮の道路Bへ回り新道Cを造り、段階3はCを通る。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/land-readjustment-temporary-road-switching/img/figure-temporary-road-width.svg",
+      "category": "civil-practice",
+      "slug": "land-readjustment-temporary-road-switching",
+      "name": "figure-temporary-road-width.svg",
+      "concept": "仮の道路の横断の模式図。歩行者用通路0.90メートル以上と1車線の車道3.00メートル以上を柵で区分する。車道の幅は指示が無い場合の標準、歩行者用通路は確保しなければならない幅",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/landscape-planning-public-works/img/figure-cultural-property-types.svg",
       "category": "civil-practice",
       "slug": "landscape-planning-public-works",
@@ -15849,6 +17002,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/levee-continuity-bridge-profile-check/img/figure-partners.svg",
+      "category": "civil-practice",
+      "slug": "levee-continuity-bridge-profile-check",
+      "name": "figure-partners.svg",
+      "concept": "用地と住民の同意、境界、道路管理者との調整、橋の管理者の同意の4つの理由ごとに相手を並べた自作の一覧",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/levee-continuity-bridge-profile-check/img/figure-profile.svg",
+      "category": "civil-practice",
+      "slug": "levee-continuity-bridge-profile-check",
+      "name": "figure-profile.svg",
+      "concept": "縦断図で計画高水位と計画堤防高に現況堤防高を重ね、未整備区間と低い橋の位置を示した自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/levee-crest-local-settlement-survey/img/figure-crest-profile-comparison.svg",
       "category": "civil-practice",
       "slug": "levee-crest-local-settlement-survey",
@@ -16155,6 +17344,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/lost-boundary-marker-past-witness-records/img/figure-restoration-clue-map.svg",
+      "category": "civil-practice",
+      "slug": "lost-boundary-marker-past-witness-records",
+      "name": "figure-restoration-clue-map.svg",
+      "concept": "亡失した点Xと残る境界標ア・イ・ウ、側溝ますと電柱の位置図。記録ごとに分かることを番号で示す。演習とは別の自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/lost-boundary-marker-past-witness-records/img/figure-restoration-decision-flow.svg",
+      "category": "civil-practice",
+      "slug": "lost-boundary-marker-past-witness-records",
+      "name": "figure-restoration-decision-flow.svg",
+      "concept": "記録を集め、現地を確かめ、距離と座標で候補を出し、一致すれば立会いと確認へ、食い違えば原因調査へ進む流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/material-selection-receiving/img/figure-1.svg",
       "category": "civil-practice",
       "slug": "material-selection-receiving",
@@ -16286,6 +17511,42 @@
       "slug": "material-selection-receiving",
       "name": "figure-wood-moisture-shrinkage.svg",
       "concept": "木材の含水率と収縮の関係を接線・半径・繊維方向で比べた図と、板目板と柾目板の取り方と乾燥後の変形の違いを示す図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/measurement-count-remainder-section-check/img/figure-count-flow.svg",
+      "category": "civil-practice",
+      "slug": "measurement-count-remainder-section-check",
+      "name": "figure-count-flow.svg",
+      "concept": "施工箇所を分け、項目の単位を選び、切り上げて下限を当て、図表の行数と照らす流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/measurement-count-remainder-section-check/img/figure-split-by-site.svg",
+      "category": "civil-practice",
+      "slug": "measurement-count-remainder-section-check",
+      "name": "figure-split-by-site.svg",
+      "concept": "延長110m・30m・20mの3施工箇所を、合計で数えると4箇所、箇所ごとに数えると7箇所になる比較図。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -17037,6 +18298,186 @@
       }
     },
     {
+      "file": "content/site/civil-practice/oblique-staff-photo-reading-check/img/figure-sight-line-parallax.svg",
+      "category": "civil-practice",
+      "slug": "oblique-staff-photo-reading-check",
+      "name": "figure-sight-line-parallax.svg",
+      "concept": "カメラの視線が手前の端を過ぎて標尺に届き、読みが小さくなる角度図。d40mmで10mmのずれの例。自作",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/oblique-staff-photo-reading-check/img/figure-tilted-staff-reading.svg",
+      "category": "civil-practice",
+      "slug": "oblique-staff-photo-reading-check",
+      "name": "figure-tilted-staff-reading.svg",
+      "concept": "鉛直の標尺と6度傾いた標尺を比べ、本当の高さ1000mmが約1006mmと読まれる図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/occupancy-renewal-condition-and-site-recheck/img/figure-history-comparison.svg",
+      "category": "civil-practice",
+      "slug": "occupancy-renewal-condition-and-site-recheck",
+      "name": "figure-history-comparison.svg",
+      "concept": "架空の雨よけの当初許可・変更許可・更新申請・現地を並べた比較表。出幅と条件の欄に確認が要る。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/occupancy-renewal-condition-and-site-recheck/img/figure-period-report-timeline.svg",
+      "category": "civil-practice",
+      "slug": "occupancy-renewal-condition-and-site-recheck",
+      "name": "figure-period-report-timeline.svg",
+      "concept": "期間10年以内の水管などと5年以内のその他の物件で、更新時と5年経過時の安全性の報告の位置を示す時間軸。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/old-new-survey-elevation-datum-alignment/img/figure-align-flow.svg",
+      "category": "civil-practice",
+      "slug": "old-new-survey-elevation-datum-alignment",
+      "name": "figure-align-flow.svg",
+      "concept": "版を確かめ、共通点の差を見て、差がそろえば直し方を選び、外れる点は別に調べる流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/old-new-survey-elevation-datum-alignment/img/figure-benchmark-table.svg",
+      "category": "civil-practice",
+      "slug": "old-new-survey-elevation-datum-alignment",
+      "name": "figure-benchmark-table.svg",
+      "concept": "4点の旧標高と新標高の対照表。3点は差が−0.042mでそろい、擁壁天端だけ−0.018mで外れる。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/old-pipe-replacement-abandonment-decision/img/figure-decision-flow.svg",
+      "category": "civil-practice",
+      "slug": "old-pipe-replacement-abandonment-decision",
+      "name": "figure-decision-flow.svg",
+      "concept": "既設管を使い続けるかを分け、やめる管は撤去を検討し、不適当なら理由を整理して道路管理者と協議する流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/old-pipe-replacement-abandonment-decision/img/figure-old-new-plan.svg",
+      "category": "civil-practice",
+      "slug": "old-pipe-replacement-abandonment-decision",
+      "name": "figure-old-new-plan.svg",
+      "concept": "新旧の下水道管を重ねた架空の平面図。区間A70mと区間B10mに分け、区間Bはガス管が上を横切る",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/old-road-handover-switch-date/img/figure-four-switch-dates.svg",
+      "category": "civil-practice",
+      "slug": "old-road-handover-switch-date",
+      "name": "figure-four-switch-dates.svg",
+      "concept": "管理の切替を法令・協定・台帳・土地の4つに分けた対応図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/old-road-handover-switch-date/img/figure-handover-timeline.svg",
+      "category": "civil-practice",
+      "slug": "old-road-handover-switch-date",
+      "name": "figure-handover-timeline.svg",
+      "concept": "旧道の引継ぎの日付を順に並べた年表。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/open-geospatial-data/img/figure-dem-accuracy.svg",
       "category": "civil-practice",
       "slug": "open-geospatial-data",
@@ -17253,6 +18694,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/overhead-sign-application-dimension-reading/img/figure-elevation-datum.svg",
+      "category": "civil-practice",
+      "slug": "overhead-sign-application-dimension-reading",
+      "name": "figure-elevation-datum.svg",
+      "concept": "壁面から0.90mの看板が、境界からの後退0.30mを引いて出幅0.60mとなり、下端は路面から3.05mとなる自作の立面図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/overhead-sign-application-dimension-reading/img/figure-reading-order.svg",
+      "category": "civil-practice",
+      "slug": "overhead-sign-application-dimension-reading",
+      "name": "figure-reading-order.svg",
+      "concept": "看板の申請図を、境界、出幅、下端の高さ、歩道か車道か、団体の基準、付属物、他の手続の順に読む流れの図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/owner-safety-responsibility/img/figure-owner-designation.svg",
       "category": "civil-practice",
       "slug": "owner-safety-responsibility",
@@ -17276,6 +18753,42 @@
       "slug": "owner-safety-responsibility",
       "name": "figure-owner-safety-steps.svg",
       "concept": "発注者が安全のために確かめる順番の図。設計で施工条件と埋設物を明示し、積算で安全衛生経費を見込み、契約で休日と悪天候を見込んだ工期と内訳書を確かめる。着工では分離発注なら統括の指名、監督では施工体制台帳と施工計画書の点検、事故や災害のときは中止と再発防止の確認を行う。各段階に根拠の法令・要綱を付けた。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/park-rubber-surfacing-construction-record/img/figure-layers-and-records.svg",
+      "category": "civil-practice",
+      "slug": "park-rubber-surfacing-construction-record",
+      "name": "figure-layers-and-records.svg",
+      "concept": "弾性舗装の断面と、各層を覆う前に残す記録。路盤、基層、プライマー、弾性層、プライマー、トップコートを重ねた自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/park-rubber-surfacing-construction-record/img/figure-record-timeline.svg",
+      "category": "civil-practice",
+      "slug": "park-rubber-surfacing-construction-record",
+      "name": "figure-record-timeline.svg",
+      "concept": "基層の確認、塗布中、塗布後の全景、覆う直前の確認、覆った後の順に、残す記録を並べた時間軸の自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -17433,6 +18946,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/pc-girder-transport-cost-inclusion-check/img/figure-girder-route.svg",
+      "category": "civil-practice",
+      "slug": "pc-girder-transport-cost-inclusion-check",
+      "name": "figure-girder-route.svg",
+      "concept": "工場、道路の輸送、現場の荷下ろし、架設の順に、単価と別行に入る費用の位置を示す図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pc-girder-transport-cost-inclusion-check/img/figure-price-condition.svg",
+      "category": "civil-practice",
+      "slug": "pc-girder-transport-cost-inclusion-check",
+      "name": "figure-price-condition.svg",
+      "concept": "単価の受渡し条件を読み、現場渡しなら運賃を別計上せず、工場渡しなら運賃を加え、不明なら書面で確かめて読み直す流れ。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/performance-rating-reason-records/img/figure-rating-flow.svg",
       "category": "civil-practice",
       "slug": "performance-rating-reason-records",
@@ -17456,6 +19005,114 @@
       "slug": "performance-rating-reason-records",
       "name": "figure-rating-reason-table.svg",
       "concept": "運用表の評価対象項目ごとに、該当か否か、根拠にした記録、記録の日付を並べた対応表の記入例。対象外の項目を除いた該当率でb評価と判断する",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "photo-folder-serial-gap-duplicate-check",
+      "name": "figure-check-order.svg",
+      "concept": "番号の飛び、重複、XMLとフォルダの過不足、撮影回数の順に確かめる流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/img/figure-three-lists.svg",
+      "category": "civil-practice",
+      "slug": "photo-folder-serial-gap-duplicate-check",
+      "name": "figure-three-lists.svg",
+      "concept": "写真フォルダ、PHOTO.XML、撮影頻度の3つの一覧を順に照らし合わせる模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pier-retrofit-footing-verification-scope/img/figure-jacket-section.svg",
+      "category": "civil-practice",
+      "slug": "pier-retrofit-footing-verification-scope",
+      "name": "figure-jacket-section.svg",
+      "concept": "2m角の柱を片側0.25m巻き立てて2.5m角にした平面図。柱の高さ10mと足されるコンクリートの範囲を示す。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pier-retrofit-footing-verification-scope/img/figure-load-path.svg",
+      "category": "civil-practice",
+      "slug": "pier-retrofit-footing-verification-scope",
+      "name": "figure-load-path.svg",
+      "concept": "地震の力が上部構造、支承、柱、フーチング、地盤へ順に伝わり、柱だけの照査では下の部材が残ることを示す図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pier-retrofit-need-judgement-check/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "pier-retrofit-need-judgement-check",
+      "name": "figure-check-order.svg",
+      "concept": "適用基準、対象の数、入力条件、抜き取り計算、判定の順に確かめ、合わないときは前の段へ戻る流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pier-retrofit-need-judgement-check/img/figure-input-result-table.svg",
+      "category": "civil-practice",
+      "slug": "pier-retrofit-need-judgement-check",
+      "name": "figure-input-result-table.svg",
+      "concept": "項目ごとに図面の値、計算書の値、差を並べる照合表の形を示した図。自作の例で、数値の記入例は入れていない",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -17523,6 +19180,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/pile-footing-edge-distance-reading/img/figure-edge-section.svg",
+      "category": "civil-practice",
+      "slug": "pile-footing-edge-distance-reading",
+      "name": "figure-edge-section.svg",
+      "concept": "フーチング端部と杭の断面。杭中心から端までの縁端距離と、杭周面から端までの距離を分けて示す自作の図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pile-footing-edge-distance-reading/img/figure-plan-two-ways.svg",
+      "category": "civil-practice",
+      "slug": "pile-footing-edge-distance-reading",
+      "name": "figure-plan-two-ways.svg",
+      "concept": "杭配置の平面図。隅の杭から橋軸方向と直角方向の端までの距離を2本の寸法線で示す自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/pile-head-rebar-anchorage-datum/img/figure-anchorage-datum.svg",
       "category": "civil-practice",
       "slug": "pile-head-rebar-anchorage-datum",
@@ -17546,6 +19239,78 @@
       "slug": "pile-head-rebar-anchorage-datum",
       "name": "figure-low-head-false-pass.svg",
       "concept": "天端を 10.04 m まで削りすぎた場合の比較。天端から測ると 1.55 m で足りて見えるが、下側主鉄筋中心からは 1.39 m で 0.05 m 不足する。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/playground-inspection-action-record-followup/img/figure-action-record-flow.svg",
+      "category": "civil-practice",
+      "slug": "playground-inspection-action-record-followup",
+      "name": "figure-action-record-flow.svg",
+      "concept": "発見から応急措置、方針、本格措置、再開の確認、履歴書への記載へ進む流れ図。その場で直して使う場合も記録は残す。自作の整理",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/playground-inspection-action-record-followup/img/figure-open-item-matrix.svg",
+      "category": "civil-practice",
+      "slug": "playground-inspection-action-record-followup",
+      "name": "figure-open-item-matrix.svg",
+      "concept": "架空の遊具3基の記録欄の例。空欄がある行は未完として残り、該当のない欄は不要と書く。演習とは別の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/point-cloud-missing-area-pass-check/img/figure-missing-area-map.svg",
+      "category": "civil-practice",
+      "slug": "point-cloud-missing-area-pass-check",
+      "name": "figure-missing-area-map.svg",
+      "concept": "設計の範囲に、協議で対象外にした所と、点のない所が別々にある平面の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/point-cloud-missing-area-pass-check/img/figure-missing-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "point-cloud-missing-area-pass-check",
+      "name": "figure-missing-check-flow.svg",
+      "concept": "設計面積から対象外を引き、評価面積と比べ、空白を補って分布図で残りを確かめる流れ図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -17654,6 +19419,78 @@
       "slug": "port-collaborative-protection",
       "name": "figure-protection-line-section.svg",
       "concept": "防護ラインの海側の堤外地と陸側の堤内地の断面模式図。レベル1相当と中・小規模の水位は堤外地に、レベル2相当は防護ラインを超えて内陸に届く",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/port-facility-reuse-site-check/img/figure-1.svg",
+      "category": "civil-practice",
+      "slug": "port-facility-reuse-site-check",
+      "name": "figure-1.svg",
+      "concept": "岸壁の鋼矢板と防食、浮桟橋と係留アンカー、係船浮標の構成と、浮桟橋の水深と重しの上の水深を示した模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/port-facility-reuse-site-check/img/figure-2.svg",
+      "category": "civil-practice",
+      "slug": "port-facility-reuse-site-check",
+      "name": "figure-2.svg",
+      "concept": "深さ、再利用、水深の3つの確認を並べ、当たるものを選んで値と出どころを表にする図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pothole-report-temporary-repair-recheck/img/figure-patrol-record.svg",
+      "category": "civil-practice",
+      "slug": "pothole-report-temporary-repair-recheck",
+      "name": "figure-patrol-record.svg",
+      "concept": "通報の受付、現地の測定、仮補修、再確認の欄を持つパトロール記録票の例。自作の例で実在の様式ではない",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/pothole-report-temporary-repair-recheck/img/figure-report-to-recheck-flow.svg",
+      "category": "civil-practice",
+      "slug": "pothole-report-temporary-repair-recheck",
+      "name": "figure-report-to-recheck-flow.svg",
+      "concept": "通報の受付から再確認までの流れと、経過観察・本復旧の判断・占用者の確認の行き先。複数当てはまれば全てに渡す。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -17919,6 +19756,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/precast-deck-joint-cover-measurement/img/figure-frequency-compare.svg",
+      "category": "civil-practice",
+      "slug": "precast-deck-joint-cover-measurement",
+      "name": "figure-frequency-compare.svg",
+      "concept": "非破壊試験の箇所の数え方の改定前後。床版は1枚ごとから2枚ごと、接合部は接合部ごとから支間ごとへ。自作の図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/precast-deck-joint-cover-measurement/img/figure-joint-section.svg",
+      "category": "civil-practice",
+      "slug": "precast-deck-joint-cover-measurement",
+      "name": "figure-joint-section.svg",
+      "concept": "プレキャスト床版の接合部の断面。仕上り面と設計の上面、上下の外側鉄筋を示し、かぶりを上下で測る自作の図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/preventive-maintenance-diagnosis/img/figure-inspection-cycle.svg",
       "category": "civil-practice",
       "slug": "preventive-maintenance-diagnosis",
@@ -17942,6 +19815,42 @@
       "slug": "preventive-maintenance-diagnosis",
       "name": "figure-support-tech-flow.svg",
       "concept": "ドローンなどで撮影し、AIが損傷の候補を検出し、技術者が現地での打音や触診を含めて確認し、調書に記録して措置を検討する流れ",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/private-side-ditch-cover-consultation-intake/img/figure-location-map.svg",
+      "category": "civil-practice",
+      "slug": "private-side-ditch-cover-consultation-intake",
+      "name": "figure-location-map.svg",
+      "concept": "架空の位置図への記入例。申請者の敷地、道路、側溝、蓋の希望範囲、集水桝、隣地を記号AからFで示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/private-side-ditch-cover-consultation-intake/img/figure-sorting-flow.svg",
+      "category": "civil-practice",
+      "slug": "private-side-ditch-cover-consultation-intake",
+      "name": "figure-sorting-flow.svg",
+      "concept": "側溝の蓋の相談を仕分ける流れ。溝の管理者、蓋の目的、荷重と寸法、清掃と帰属の順に確かめる",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -18567,6 +20476,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/img/figure-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "rebar-diameter-change-calculation-drawing-check",
+      "name": "figure-check-flow.svg",
+      "concept": "版の確認、位置の対応、径と間隔の比較、配筋量の計算、鉄筋表の確認の順で進め、差は設計者へ返す流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/img/figure-wall-positions.svg",
+      "category": "civil-practice",
+      "slug": "rebar-diameter-change-calculation-drawing-check",
+      "name": "figure-wall-positions.svg",
+      "concept": "逆T型擁壁の断面に、背面縦壁、かかと版上面、つま先版下面、前面、底版下面の5位置を番号で示した図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/rebar-schedule-lap-splice-double-count/img/figure-check-flow.svg",
       "category": "civil-practice",
       "slug": "rebar-schedule-lap-splice-double-count",
@@ -18765,6 +20710,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/restationed-photo-crosswalk/img/figure-alignment-change-zones.svg",
+      "category": "civil-practice",
+      "slug": "restationed-photo-crosswalk",
+      "name": "figure-alignment-change-zones.svg",
+      "concept": "線形が変わった場合に、手前は同じ番号、変更区間は換算できず、先は一定の差になることを示す図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/restationed-photo-crosswalk/img/figure-origin-shift-axes.svg",
+      "category": "civil-practice",
+      "slug": "restationed-photo-crosswalk",
+      "name": "figure-origin-shift-axes.svg",
+      "concept": "起点が10m手前に移った場合の新旧の測点軸。同じ場所の番号と累加距離を縦の線で結ぶ。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/restoration-method-change-consultation-cost-record/img/figure-cost-record-correspondence.svg",
       "category": "civil-practice",
       "slug": "restoration-method-change-consultation-cost-record",
@@ -18819,6 +20800,114 @@
       }
     },
     {
+      "file": "content/site/civil-practice/retaining-wall-stability-section-reading-check/img/figure-back-water-front.svg",
+      "category": "civil-practice",
+      "slug": "retaining-wall-stability-section-reading-check",
+      "name": "figure-back-water-front.svg",
+      "concept": "背面の傾斜地と上段の荷重、前後の水位差と浮力、前面の埋戻し土の受働土圧を記号で示した擁壁の模式断面。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/retaining-wall-stability-section-reading-check/img/figure-slope-height-distance.svg",
+      "category": "civil-practice",
+      "slug": "retaining-wall-stability-section-reading-check",
+      "name": "figure-slope-height-distance.svg",
+      "concept": "斜面の下端から上端までの高さ24mと壁背面までの距離1.2mを正とし、法肩で測った6mと4.2mを誤りとして並べた断面。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/revetment-bridge-repair-estimate-input-review/img/figure-indirect-cost-base.svg",
+      "category": "civil-practice",
+      "slug": "revetment-bridge-repair-estimate-input-review",
+      "name": "figure-indirect-cost-base.svg",
+      "concept": "直接工事費から対象額を作り、共通仮設費と現場管理費へ進む流れと、途中で確かめる点を示す図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/revetment-bridge-repair-estimate-input-review/img/figure-unit-conversion.svg",
+      "category": "civil-practice",
+      "slug": "revetment-bridge-repair-estimate-input-review",
+      "name": "figure-unit-conversion.svg",
+      "concept": "円毎個の単価に個毎平方メートルを掛けると円毎平方メートルになり、割ると単位が合わないことを示す図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/revetment-end-connection-range-check/img/figure-1.svg",
+      "category": "civil-practice",
+      "slug": "revetment-end-connection-range-check",
+      "name": "figure-1.svg",
+      "concept": "床止め周りの平面模式図。流れは左から右。本体端と護床工端などから、上下流それぞれ遠い方の地点まで護岸が要る。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/revetment-end-connection-range-check/img/figure-2.svg",
+      "category": "civil-practice",
+      "slug": "revetment-end-connection-range-check",
+      "name": "figure-2.svg",
+      "concept": "護岸の側面模式図。隣の護岸に合わせて天端と基礎を一緒に上げると、最深河床高からの根入れが浅くなる。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-hidden-band.svg",
       "category": "civil-practice",
       "slug": "revetment-suction-trace-comparison",
@@ -18842,6 +20931,42 @@
       "slug": "revetment-suction-trace-comparison",
       "name": "figure-suction-section.svg",
       "concept": "護岸の断面の模式図。目地の開きから背面の土が流れ出て、裏の空洞と背後の沈みができる",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/review-comment-reflection-tracking/img/figure-ripple-check.svg",
+      "category": "civil-practice",
+      "slug": "review-comment-reflection-tracking",
+      "name": "figure-ripple-check.svg",
+      "concept": "部材の厚さの指摘が設計図、設計計算書、数量計算書、概算工事費へ波及する枝分かれ図。影響なしの枝も理由を残す。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/review-comment-reflection-tracking/img/figure-tracking-flow.svg",
+      "category": "civil-practice",
+      "slug": "review-comment-reflection-tracking",
+      "name": "figure-tracking-flow.svg",
+      "concept": "指摘、回答、資料の修正、版の記録へ進む流れ図。対応しない回答は理由と合意の記録を確かめる枝に分かれる。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -18914,6 +21039,42 @@
       "slug": "river-act-framework",
       "name": "figure-river-survey-order.svg",
       "concept": "管内の川を調べる順番。川の名前と地点を特定し、一級・二級の指定と指定区間の内外を確かめ、準用河川の公示を確かめ、普通河川の条例の有無を確かめ、台帳で区域を確認する。一級・二級に当たれば国か県に照会し、準用河川に当たれば市町村長が管理し、条例がなければ財産管理の視点で整理する。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/river-ancillary-works-handover/img/figure-cost-split.svg",
+      "category": "civil-practice",
+      "slug": "river-ancillary-works-handover",
+      "name": "figure-cost-split.svg",
+      "concept": "現行基準で従前の機能を保つ費用は河川工事側、超える機能向上分は管理者の負担と分ける図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/river-ancillary-works-handover/img/figure-handover-roles.svg",
+      "category": "civil-practice",
+      "slug": "river-ancillary-works-handover",
+      "name": "figure-handover-roles.svg",
+      "concept": "河川管理者と工作物の管理者の役割分担図。通知、協定、計画、施行、引継ぎ、点検の順に並ぶ",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -19107,6 +21268,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/river-machinery-renewal-priority-explanation/img/figure-priority-flow.svg",
+      "category": "civil-practice",
+      "slug": "river-machinery-renewal-priority-explanation",
+      "name": "figure-priority-flow.svg",
+      "concept": "点検の判定が×なら緊急保全、○は継続使用、△は健全度を評価し△3は経過観察、他は順位を付ける流れの自作模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/river-machinery-renewal-priority-explanation/img/figure-score-table.svg",
+      "category": "civil-practice",
+      "slug": "river-machinery-renewal-priority-explanation",
+      "name": "figure-score-table.svg",
+      "concept": "架空の機器5件のうち×は緊急保全、△2と△1の2件は仮の得点で比べ、△3と○は順位の外とする自作の図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/river-park-erosion-control/img/figure-river-landform.svg",
       "category": "civil-practice",
       "slug": "river-park-erosion-control",
@@ -19197,6 +21394,78 @@
       }
     },
     {
+      "file": "content/site/civil-practice/river-structure-building-equipment-seismic-check/img/figure-anchor-balance.svg",
+      "category": "civil-practice",
+      "slug": "river-structure-building-equipment-seismic-check",
+      "name": "figure-anchor-balance.svg",
+      "concept": "盤の重量と水平地震力と支点の関係を示し、引張側ボルトに力が出ることを表す自作の架空例の図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/river-structure-building-equipment-seismic-check/img/figure-four-layers.svg",
+      "category": "civil-practice",
+      "slug": "river-structure-building-equipment-seismic-check",
+      "name": "figure-four-layers.svg",
+      "concept": "水門を上屋・設備の本体・固定部・河川構造物の4層に分け、確かめる資料を示す自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/river-widening-abutment-condition-review/img/figure-1.svg",
+      "category": "civil-practice",
+      "slug": "river-widening-abutment-condition-review",
+      "name": "figure-1.svg",
+      "concept": "改修前と改修後の河道を重ね、橋台の位置、桁下、根入れ、桁の掛かりが影響を受けることを示した図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/river-widening-abutment-condition-review/img/figure-2.svg",
+      "category": "civil-practice",
+      "slug": "river-widening-abutment-condition-review",
+      "name": "figure-2.svg",
+      "concept": "協議の一文を、河道から来る値、橋の形から来る値、方針に分けて条件表にする流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/road-act-framework/img/figure-road-manager-decision-flow.svg",
       "category": "civil-practice",
       "slug": "road-act-framework",
@@ -19233,6 +21502,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/road-area-outside-hazard-inventory/img/figure-outside-hazard-flow.svg",
+      "category": "civil-practice",
+      "slug": "road-area-outside-hazard-inventory",
+      "name": "figure-outside-hazard-flow.svg",
+      "concept": "区域の線を引き、斜面を尾根まで読み、三つに分けて理由を残し、管理者を書いて調整へ渡す流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-area-outside-hazard-inventory/img/figure-road-boundary-slope.svg",
+      "category": "civil-practice",
+      "slug": "road-area-outside-hazard-inventory",
+      "name": "figure-road-boundary-slope.svg",
+      "concept": "道路区域の境界より上の斜面に浮石と渓流があり、尾根までを判読範囲とする自作の断面図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/road-boundary-and-road-ledger/img/figure-boundary-confirmation-flow.svg",
       "category": "civil-practice",
       "slug": "road-boundary-and-road-ledger",
@@ -19256,6 +21561,42 @@
       "slug": "road-boundary-and-road-ledger",
       "name": "figure-three-boundary-lines.svg",
       "concept": "同じ道路の断面に引かれる三本の線を比べた図。道路区域の線、筆界、所有権の範囲を画する線が同じ位置に重なる場合と、別々の位置になる場合を並べる。道路区域の線は台帳に載る管理範囲の端であり、土地の境界を決めたものではない。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-cleaner-hours-estimate/img/figure-cleaning-section.svg",
+      "category": "civil-practice",
+      "slug": "road-cleaner-hours-estimate",
+      "name": "figure-cleaning-section.svg",
+      "concept": "工事区域の2つの出入口と、一般道に沿った清掃区間の延長を示す平面図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-cleaner-hours-estimate/img/figure-hours-build-up.svg",
+      "category": "civil-practice",
+      "slug": "road-cleaner-hours-estimate",
+      "name": "figure-hours-build-up.svg",
+      "concept": "区間の延長、作業の区切り、1日の時間、清掃日数、人日の順に組み立てる流れ。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -19328,6 +21669,78 @@
       "slug": "road-inspection-longevity-plan",
       "name": "figure-inspection-to-subsidy-flow.svg",
       "concept": "点検から補助申請までの事務の流れ。巡視、点検、診断（Ⅰ〜Ⅳ）、措置、記録、長寿命化修繕計画、補助の申請の順に進む。Ⅲ・Ⅳは次回点検まで5年以内に措置し、それまで監視や通行規制を行う。措置から、市町村の要請による国の代行が破線で分岐する。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-land-cost-drawing-to-record-trace/img/figure-cliff-rate-target.svg",
+      "category": "civil-practice",
+      "slug": "road-land-cost-drawing-to-record-trace",
+      "name": "figure-cliff-rate-target.svg",
+      "concept": "平坦部と崖地からなる画地の模式図。面積割合を織り込んだ格差率は画地全体に掛けることを示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-land-cost-drawing-to-record-trace/img/figure-document-chain.svg",
+      "category": "civil-practice",
+      "slug": "road-land-cost-drawing-to-record-trace",
+      "name": "figure-document-chain.svg",
+      "concept": "用地実測図の画地と面積から、標準地調査書、格差の認定基準表、評価調書を経て用地費へつながる流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-ledger-cadastral-map-width-mismatch/img/figure-consultation-routing.svg",
+      "category": "civil-practice",
+      "slug": "road-ledger-cadastral-map-width-mismatch",
+      "name": "figure-consultation-routing.svg",
+      "concept": "幅の相談を土地・道路・建物の3方向へ振り分ける流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/road-ledger-cadastral-map-width-mismatch/img/figure-width-overlay.svg",
+      "category": "civil-practice",
+      "slug": "road-ledger-cadastral-map-width-mismatch",
+      "name": "figure-width-overlay.svg",
+      "concept": "公示6.0m、台帳6.0m、公図4.2m、現地5.2mの幅を重ねた比較図。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -19611,6 +22024,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/rockfall-net-source-position-reading/img/figure-rockfall-net-check-order.svg",
+      "category": "civil-practice",
+      "slug": "rockfall-net-source-position-reading",
+      "name": "figure-rockfall-net-check-order.svg",
+      "concept": "浮石の位置、網の型、能力、手当て、設計図書の順に確かめ、空欄や食い違いは原因で戻し先を分ける流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/rockfall-net-source-position-reading/img/figure-rockfall-net-source-positions.svg",
+      "category": "civil-practice",
+      "slug": "rockfall-net-source-position-reading",
+      "name": "figure-rockfall-net-source-positions.svg",
+      "concept": "斜面の正面図で、浮石を開口より上、網が覆う範囲、網の幅の外の3か所に分けた自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/sabo-national-share-increase-check/img/figure-share-increase-contract-split.svg",
       "category": "civil-practice",
       "slug": "sabo-national-share-increase-check",
@@ -19845,6 +22294,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/scaffold-sidewalk-occupancy-range/img/figure-plan-area.svg",
+      "category": "civil-practice",
+      "slug": "scaffold-sidewalk-occupancy-range",
+      "name": "figure-plan-area.svg",
+      "concept": "足場の接地部分10.00×0.80と、朝顔の張り出し10.40×0.50を平面図で色分けした自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/scaffold-sidewalk-occupancy-range/img/figure-section-reading.svg",
+      "category": "civil-practice",
+      "slug": "scaffold-sidewalk-occupancy-range",
+      "name": "figure-section-reading.svg",
+      "concept": "足場と朝顔の断面図。道路境界から出幅0.90m、有効幅員2.70m、残り1.80m、朝顔の下端は路面から4.00mの自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/school-route-work-hourly-pedestrian-route-check/img/figure-1.svg",
       "category": "civil-practice",
       "slug": "school-route-work-hourly-pedestrian-route-check",
@@ -19868,6 +22353,42 @@
       "slug": "school-route-work-hourly-pedestrian-route-check",
       "name": "figure-2.svg",
       "concept": "7時から17時の帯図。当初は7時45分と15時15分の出入りが登下校に重なり、移した後は重ならない。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/security-guard-estimate-vs-actual-deployment/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "security-guard-estimate-vs-actual-deployment",
+      "name": "figure-check-order.svg",
+      "concept": "設計の条件、日報の実配置、差の理由、手続きの順に突き合わせる流れ。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/security-guard-estimate-vs-actual-deployment/img/figure-shift-timeline.svg",
+      "category": "civil-practice",
+      "slug": "security-guard-estimate-vs-actual-deployment",
+      "name": "figure-shift-timeline.svg",
+      "concept": "設計の2交替は8時から翌2時まで。規制が21時で終わる日に1人が通して立つ実績との比較。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -20007,6 +22528,150 @@
       }
     },
     {
+      "file": "content/site/civil-practice/separate-sewer-misconnection-pipe-map-reading/img/figure-sewage-storm-pipe-plan.svg",
+      "category": "civil-practice",
+      "slug": "separate-sewer-misconnection-pipe-map-reading",
+      "name": "figure-sewage-storm-pipe-plan.svg",
+      "concept": "赤の汚水管と青の雨水管を道路に並べ、MH1からMH4と沿道の家の取付管を示した平面図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/separate-sewer-misconnection-pipe-map-reading/img/figure-water-test-classification.svg",
+      "category": "civil-practice",
+      "slug": "separate-sewer-misconnection-pipe-map-reading",
+      "name": "figure-water-test-classification.svg",
+      "concept": "水を流した口と出た先の組み合わせで、想定どおりか誤接続かを分ける表。出た先が不明なら未確認とする。自作の整理",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/service-section-completion-gap/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "service-section-completion-gap",
+      "name": "figure-check-order.svg",
+      "concept": "公示と完成の区間のずれを確かめる順の流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/service-section-completion-gap/img/figure-section-comparison.svg",
+      "category": "civil-practice",
+      "slug": "service-section-completion-gap",
+      "name": "figure-section-comparison.svg",
+      "concept": "区域・供用公示・完成の区間を重ねて4区分する比較図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sewer-corrosion-prone-spot-list/img/figure-ledger-to-record.svg",
+      "category": "civil-practice",
+      "slug": "sewer-corrosion-prone-spot-list",
+      "name": "figure-ledger-to-record.svg",
+      "concept": "下水道台帳と竣工図の情報を区間番号で結んで点検対象の一覧を作り、点検の記録を戻す流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sewer-corrosion-prone-spot-list/img/figure-pipe-route.svg",
+      "category": "civil-practice",
+      "slug": "sewer-corrosion-prone-spot-list",
+      "name": "figure-pipe-route.svg",
+      "concept": "下水道の縦断の模式図。勾配の急変、落差、伏越し、圧送管の吐出し先の4つの目印を示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sewer-lining-material-selection/img/figure-quote-threshold.svg",
+      "category": "civil-practice",
+      "slug": "sewer-lining-material-selection",
+      "name": "figure-quote-threshold.svg",
+      "concept": "調達価格100万円未満かつ材料単価10万円未満だけ見積り可、他は特別調査などになる図。国の直轄の運用",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sewer-lining-material-selection/img/figure-selection-flow.svg",
+      "category": "civil-practice",
+      "slug": "sewer-lining-material-selection",
+      "name": "figure-selection-flow.svg",
+      "concept": "施工条件で絞り、耐力と流下能力を確かめ、材料単価を比べて価格の根拠を記録する4段の流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/sewerage-and-stormwater/img/figure-cost-bearing.svg",
       "category": "civil-practice",
       "slug": "sewerage-and-stormwater",
@@ -20079,11 +22744,83 @@
       }
     },
     {
+      "file": "content/site/civil-practice/sheet-pile-comparison-hat-type-omission/img/figure-cost-by-length.svg",
+      "category": "civil-practice",
+      "slug": "sheet-pile-comparison-hat-type-omission",
+      "name": "figure-cost-by-length.svg",
+      "concept": "延長90mではU形600が安く、450mではハット形900が安くなる架空の工費比較の棒グラフ。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sheet-pile-comparison-hat-type-omission/img/figure-sheet-width.svg",
+      "category": "civil-practice",
+      "slug": "sheet-pile-comparison-hat-type-omission",
+      "name": "figure-sheet-width.svg",
+      "concept": "板幅400mm、600mmのU形と900mmのハット形を並べ、延長70mの必要枚数が175、117、78枚になる模式図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/sheet-pile-snow-coating/img/figure-snow-analysis-forecast.svg",
       "category": "civil-practice",
       "slug": "sheet-pile-snow-coating",
       "name": "figure-snow-analysis-forecast.svg",
       "concept": "気象庁の雪の情報の関係図。解析積雪深から、増加分を読み取る解析降雪量と、出発点にして6時間先まで計算する降雪短時間予報に分かれ、読み違えやすい条件がその下に続く",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/shield-tunnel-as-built-control-value/img/figure-requirement-chain.svg",
+      "category": "civil-practice",
+      "slug": "shield-tunnel-as-built-control-value",
+      "name": "figure-requirement-chain.svg",
+      "concept": "設備の要件から設計図書の管理値、出来形管理表、測定へつながる順と、項目が欠けた場合の影響を示す自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/shield-tunnel-as-built-control-value/img/figure-rolling-offset.svg",
+      "category": "civil-practice",
+      "slug": "shield-tunnel-as-built-control-value",
+      "name": "figure-rolling-offset.svg",
+      "concept": "円形断面の頂部のインサートが中心軸まわりに回転し、弧の長さだけずれる模式図。半径と角度を示す自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -20156,6 +22893,42 @@
       "slug": "side-wall-revetment-earth-pressure",
       "name": "figure-soil-constants-direction.svg",
       "concept": "埋戻し土の三つの定数と主働土圧の関係。単位体積重量が大きいと土圧は大きくなる向き、粘着力が小さいと大きくなる向き、せん断抵抗角が大きいと小さくなる向き。合計は安定計算を回し直すまで分からない。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sidewalk-driveway-continuous-cross-slope/img/figure-continuous-comparison.svg",
+      "category": "civil-practice",
+      "slug": "sidewalk-driveway-continuous-cross-slope",
+      "name": "figure-continuous-comparison.svg",
+      "concept": "3つの測点で、歩道内すりつけ型は横断2%のまま、全面切下げで民地側固定は2%から6%へ増える比較図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/sidewalk-driveway-continuous-cross-slope/img/figure-four-points.svg",
+      "category": "civil-practice",
+      "slug": "sidewalk-driveway-continuous-cross-slope",
+      "name": "figure-four-points.svg",
+      "concept": "横断図に民地側端、通る帯の車道側端、縁石天端、車道面の4点を示し、平面図に測点を3つ置いた図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -20547,6 +23320,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/slope-protection-site-condition-check/img/figure-cut-slope-strata.svg",
+      "category": "civil-practice",
+      "slug": "slope-protection-site-condition-check",
+      "name": "figure-cut-slope-strata.svg",
+      "concept": "切土の横断図で、石灰岩を想定した法面の中ほどに泥岩が露出し、開放型の枠が泥岩を覆う位置を示す自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/slope-protection-site-condition-check/img/figure-strata-change-flow.svg",
+      "category": "civil-practice",
+      "slug": "slope-protection-site-condition-check",
+      "name": "figure-strata-change-flow.svg",
+      "concept": "地層が想定と違えば施工を止めて調査し、当初の型で性能を確保できれば施工、できなければ書面で変更する流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/sluice-operation-water-level-timeline/img/figure-record-alignment-flow.svg",
       "category": "civil-practice",
       "slug": "sluice-operation-water-level-timeline",
@@ -20853,6 +23662,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/spillway-wall-backfill-height-check/img/figure-1.svg",
+      "category": "civil-practice",
+      "slug": "spillway-wall-backfill-height-check",
+      "name": "figure-1.svg",
+      "concept": "洪水吐を水の流れる順に並べた模式図。流入部のL型とU型、整流部、取付水路の区間ごとに確認欄を持つ。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/spillway-wall-backfill-height-check/img/figure-2.svg",
+      "category": "civil-practice",
+      "slug": "spillway-wall-backfill-height-check",
+      "name": "figure-2.svg",
+      "concept": "U型水路の断面。右の盛土が高く左が低いので、土の力の差が左向きに残り、底面の摩擦が抵抗する。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/split-ordering-reason-in-approval-record/img/figure-approval-record-lookup.svg",
       "category": "civil-practice",
       "slug": "split-ordering-reason-in-approval-record",
@@ -21105,6 +23950,150 @@
       }
     },
     {
+      "file": "content/site/civil-practice/store-driveway-curb-cut-width-slope/img/figure-cross-section.svg",
+      "category": "civil-practice",
+      "slug": "store-driveway-curb-cut-width-slope",
+      "name": "figure-cross-section.svg",
+      "concept": "乗入れ部の横断の模式図。民地側に1m以上の平坦部、車道側にすりつけ部、歩車道境界の段差5cm",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/store-driveway-curb-cut-width-slope/img/figure-plan-view.svg",
+      "category": "civil-practice",
+      "slug": "store-driveway-curb-cut-width-slope",
+      "name": "figure-plan-view.svg",
+      "concept": "車両出入口の平面の模式図。乗入れ幅、車の軌跡、横断歩道からの5mを確かめる位置を示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/storm-drain-design-condition-section-check/img/figure-sheet-pile-pull.svg",
+      "category": "civil-practice",
+      "slug": "storm-drain-design-condition-section-check",
+      "name": "figure-sheet-pile-pull.svg",
+      "concept": "矢板を残す場合は壁際の摩擦が土の重さの一部を支え、抜く場合は地盤との縁が切れて管への荷重が大きくなる模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/storm-drain-design-condition-section-check/img/figure-trench-section.svg",
+      "category": "civil-practice",
+      "slug": "storm-drain-design-condition-section-check",
+      "name": "figure-trench-section.svg",
+      "concept": "開削した溝に雨水排水管を置いた断面。路面から管の外側の頂部までが土被りH、管の外径Dc、矢板中心の溝幅Bbを示す。自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-overflow-route-levels.svg",
+      "category": "civil-practice",
+      "slug": "stormwater-storage-outlet-overflow-route-check",
+      "name": "figure-overflow-route-levels.svg",
+      "concept": "貯留施設の余水吐の先にある通路P11.00、側溝の肩Q10.85、境R10.78、宅地S10.70の標高を示す平面図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-three-water-levels.svg",
+      "category": "civil-practice",
+      "slug": "stormwater-storage-outlet-overflow-route-check",
+      "name": "figure-three-water-levels.svg",
+      "concept": "水位が低い・計画高水位・計画を超える雨の三段階で、水が放流口と余水吐のどこから出るかを示す断面の模式図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/street-tree-root-heave-utility-overlay/img/figure-decision-flow.svg",
+      "category": "civil-practice",
+      "slug": "street-tree-root-heave-utility-overlay",
+      "name": "figure-decision-flow.svg",
+      "concept": "通報から段差の当面の処理、埋設物の確認、根の試掘、切る・残す判断へ進む流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/street-tree-root-heave-utility-overlay/img/figure-overlay-section.svg",
+      "category": "civil-practice",
+      "slug": "street-tree-root-heave-utility-overlay",
+      "name": "figure-overlay-section.svg",
+      "concept": "歩道の横断図に幹、根の範囲の目安、舗装の持ち上がり、深さの違う2本の管を重ねた模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/subcontract-additional-order-trace/img/figure-branch.svg",
       "category": "civil-practice",
       "slug": "subcontract-additional-order-trace",
@@ -21308,6 +24297,42 @@
       "slug": "subsidy-and-own-works-common-temporary-rate",
       "name": "figure-rate-by-target-amount.svg",
       "concept": "共通仮設費率は対象額が大きいほど下がる曲線で、契約全体の点より補助分だけの点が高い位置にある図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/subsidy-eligible-cost-split-bridge-inspection/img/figure-deduction-breakdown.svg",
+      "category": "civil-practice",
+      "slug": "subsidy-eligible-cost-split-bridge-inspection",
+      "name": "figure-deduction-breakdown.svg",
+      "concept": "橋の工事費8,000万円から占用者が負担する200万円を除き、交付対象事業費を7,800万円にする図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/subsidy-eligible-cost-split-bridge-inspection/img/figure-scope-match-flow.svg",
+      "category": "civil-practice",
+      "slug": "subsidy-eligible-cost-split-bridge-inspection",
+      "name": "figure-scope-match-flow.svg",
+      "concept": "交付決定の目的、業務の仕様書、成果品を順に対照し、耐震性の調査が含まれるかを確かめる図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -21627,6 +24652,78 @@
       }
     },
     {
+      "file": "content/site/civil-practice/survey-overlay-coordinate-mismatch-check/img/figure-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "survey-overlay-coordinate-mismatch-check",
+      "name": "figure-check-flow.svg",
+      "concept": "既知点を3点以上取り、差の表を作り、大きさと点間距離で型を分けて原因を確かめる流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/survey-overlay-coordinate-mismatch-check/img/figure-offset-patterns.svg",
+      "category": "civil-practice",
+      "slug": "survey-overlay-coordinate-mismatch-check",
+      "name": "figure-offset-patterns.svg",
+      "concept": "ずれの型4種の模式図。平行な矢印で長さが違う入替え、同じ矢印の平行移動、扇形の回転、遠くへ飛ぶ系違い",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-band-and-lid.svg",
+      "category": "civil-practice",
+      "slug": "tactile-paving-manhole-plan-check",
+      "name": "figure-band-and-lid.svg",
+      "concept": "30cmの帯と半径20cmの蓋を重ねた平面の模式図。中心の離れが35cm未満なら重なる",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-three-options.svg",
+      "category": "civil-practice",
+      "slug": "tactile-paving-manhole-plan-check",
+      "name": "figure-three-options.svg",
+      "concept": "蓋に掛かる帯の直し方3案。直線をずらす、蓋の上に敷く、緩やかに迂回するの平面の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/temporary-material-service-days-vs-schedule/img/figure-service-days-bands.svg",
       "category": "civil-practice",
       "slug": "temporary-material-service-days-vs-schedule",
@@ -21686,6 +24783,42 @@
       "slug": "temporary-road-designated-vs-optional-document-check",
       "name": "figure-temporary-road-change-flow.svg",
       "concept": "仮設道路の変更の相談を、確認表で3通りに読み分け、第19条の変更、現地条件の違いの確認、書類間の確認へつなぐ流れ",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/img/figure-boundary-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "tolerance-limit-raw-value-rounding-check",
+      "name": "figure-boundary-check-flow.svg",
+      "concept": "際の値を見たら元の記録を探し、あれば丸める前の差で内外を読み、無いか粗ければ協議し、扱いを残す流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/img/figure-rounding-compare.svg",
+      "category": "civil-practice",
+      "slug": "tolerance-limit-raw-value-rounding-check",
+      "name": "figure-rounding-compare.svg",
+      "concept": "同じ実測値で、元の差は外れ、値を先に丸めると内側、差をcmに丸めても内側になる比較表。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -21776,6 +24909,42 @@
       "slug": "trial-excavation-scope-change-order-timing",
       "name": "figure-reorder-decision-flow.svg",
       "concept": "範囲変更の連絡を受けてから、発注の組み直しを決めるまでの手順の流れ図。教育委員会に範囲・期間・経費の提示を求め、調査区と工区の境界を合わせる。調査未了の範囲を除いて区切れるなら調査済みの工区から先に発注し、除けないなら提示を受けるまで発注を延ばす。そのうえで契約・予算・補助の手当てを確かめ、経過を文書に残す。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/tunnel-turbid-water-capacity-selection/img/figure-clear-turbid-system.svg",
+      "category": "civil-practice",
+      "slug": "tunnel-turbid-water-capacity-selection",
+      "name": "figure-clear-turbid-system.svg",
+      "concept": "切羽側の濁水は処理設備へ、覆工区間の湧水は中央集水管で分けて清水として出す系統図。ためますで中央集水管の側への濁水の流入を止める",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/tunnel-turbid-water-capacity-selection/img/figure-flow-by-length.svg",
+      "category": "civil-practice",
+      "slug": "tunnel-turbid-water-capacity-selection",
+      "name": "figure-flow-by-length.svg",
+      "concept": "掘削延長が伸びると濁水量が増え、1.1kmで30m3/hの能力を超えるので大きい規格へ替える図。自作の架空の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -21951,6 +25120,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/unreadable-station-photo-position-map-check/img/figure-shooting-position-map.svg",
+      "category": "civil-practice",
+      "slug": "unreadable-station-photo-position-map-check",
+      "name": "figure-shooting-position-map.svg",
+      "concept": "擁壁の平面図に撮影位置と向きを番号で示し、集水桝と電柱と測点を重ねた撮影位置図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/unreadable-station-photo-position-map-check/img/figure-station-judgement-flow.svg",
+      "category": "civil-practice",
+      "slug": "unreadable-station-photo-position-map-check",
+      "name": "figure-station-judgement-flow.svg",
+      "concept": "撮影位置図と固定物と野帳を順に当て、決まる・範囲まで・決まらないの3つに分ける流れ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/urban-greening/img/figure-green-systems-map.svg",
       "category": "civil-practice",
       "slug": "urban-greening",
@@ -22046,6 +25251,42 @@
       "slug": "urban-park-management",
       "name": "figure-playground-inspection-flow.svg",
       "concept": "遊具の点検の流れ。設置直後に製造・施工者が行う初期点検が入口。管理者が日常点検と年1回以上の定期点検を行い、異常があれば直ちに使用を中止する。必要なら専門技術者に精密点検を委託し、補修・改良・更新・撤去から選び、最後に遊具履歴書へ記録する。",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/utility-pipe-relocation-depreciation-deduction/img/figure-compensation-structure.svg",
+      "category": "civil-practice",
+      "slug": "utility-pipe-relocation-depreciation-deduction",
+      "name": "figure-compensation-structure.svg",
+      "concept": "代替施設の建設費から処分利益と減耗分を引くと建設費の補償額になり、土地代などは別に扱う構成図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/utility-pipe-relocation-depreciation-deduction/img/figure-exception-check.svg",
+      "category": "civil-practice",
+      "slug": "utility-pipe-relocation-depreciation-deduction",
+      "name": "figure-exception-check.svg",
+      "concept": "控除するか、控除しないことができるかを、施設の種類、管理者の区分、やむを得ない事情の順に確かめる流れ図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -22167,6 +25408,114 @@
       }
     },
     {
+      "file": "content/site/civil-practice/water-intake-gauge-record-reconciliation/img/figure-record-chain.svg",
+      "category": "civil-practice",
+      "slug": "water-intake-gauge-record-reconciliation",
+      "name": "figure-record-chain.svg",
+      "concept": "水位計からデータロガー、伝送、換算、日報へと進む流れと、各段で生じる食い違いを示す自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/water-intake-gauge-record-reconciliation/img/figure-time-series-gap.svg",
+      "category": "civil-practice",
+      "slug": "water-intake-gauge-record-reconciliation",
+      "name": "figure-time-series-gap.svg",
+      "concept": "装置の値の線が欠測で途切れ、一定のずれを持つ区間と、現地の実測点を並べた自作の模式図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/water-main-switchover-outage-area-check/img/figure-switchover-check-flow.svg",
+      "category": "civil-practice",
+      "slug": "water-main-switchover-outage-area-check",
+      "name": "figure-switchover-check-flow.svg",
+      "concept": "切る区間を決め、締める弁を選び、弁の状態を確かめて範囲を数え、周知し、洗管して戻すまでの流れ図。自作の整理",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/water-main-switchover-outage-area-check/img/figure-valve-service-area.svg",
+      "category": "civil-practice",
+      "slug": "water-main-switchover-outage-area-check",
+      "name": "figure-valve-service-area.svg",
+      "concept": "水源から仕切弁V1からV6を経て地区N・S・Eと沿道へ配水する架空の管網図。V2とV3の間が切替区間",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/water-pipe-bridge-host-bridge-seismic-check/img/figure-decision-flow.svg",
+      "category": "civil-practice",
+      "slug": "water-pipe-bridge-host-bridge-seismic-check",
+      "name": "figure-decision-flow.svg",
+      "concept": "橋の管理者への照会から、耐震性が確保されれば添架、おそれや不明なら別の橋や独立水管橋を検討し、やむを得ず添架するなら応急対策を作る流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/water-pipe-bridge-host-bridge-seismic-check/img/figure-pipe-bridge-connection.svg",
+      "category": "civil-practice",
+      "slug": "water-pipe-bridge-host-bridge-seismic-check",
+      "name": "figure-pipe-bridge-connection.svg",
+      "concept": "道路橋の桁に支持金具で管を添架した図。支承、落橋を防ぐ仕組み、橋台の耐震性、橋台をまたぐ管の継手を確かめる位置に示す",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/water-ppp/img/figure-decided-timing.svg",
       "category": "civil-practice",
       "slug": "water-ppp",
@@ -22203,6 +25552,42 @@
       }
     },
     {
+      "file": "content/site/civil-practice/water-sewer-crossing-clearance-check/img/figure-check-order.svg",
+      "category": "civil-practice",
+      "slug": "water-sewer-crossing-clearance-check",
+      "name": "figure-check-order.svg",
+      "concept": "水道側と下水道側の基準と特記を開き、上下、離隔、保護、記録の順に確かめる流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/water-sewer-crossing-clearance-check/img/figure-crossing-section.svg",
+      "category": "civil-practice",
+      "slug": "water-sewer-crossing-clearance-check",
+      "name": "figure-crossing-section.svg",
+      "concept": "交差部の断面図。給水管の下端と汚水管の頂部の差が鉛直の離隔。地盤高、土かぶり、管底高で表す。自作の整理",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
       "file": "content/site/civil-practice/waterway-abolition-downstream-use-interview/img/figure-drainage-interview-map.svg",
       "category": "civil-practice",
       "slug": "waterway-abolition-downstream-use-interview",
@@ -22226,6 +25611,42 @@
       "slug": "waterway-abolition-downstream-use-interview",
       "name": "figure-survey-timing.svg",
       "concept": "非灌漑期の晴れた日、灌漑期、雨の後の三つに調査時期を分ける図。灌漑期の月は架空の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/waterway-bottom-slab-lap-length-check/img/figure-before-pouring.svg",
+      "category": "civil-practice",
+      "slug": "waterway-bottom-slab-lap-length-check",
+      "name": "figure-before-pouring.svg",
+      "concept": "配筋図、部材の仕様書、現物の寸法、撮影と確認の記録を打設前に突き合わせる自作の流れ図",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/waterway-bottom-slab-lap-length-check/img/figure-bottom-slab.svg",
+      "category": "civil-practice",
+      "slug": "waterway-bottom-slab-lap-length-check",
+      "name": "figure-bottom-slab.svg",
+      "concept": "L型部材2つの間の底版で、突出鉄筋と底版鉄筋の重なる長さを示した自作の横断模式図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -22442,6 +25863,42 @@
       "slug": "weep-hole-drainage-layer-extent-check",
       "name": "figure-weep-hole-layout.svg",
       "concept": "長さ12m高さ2.5mの壁面に水抜き孔10個を置く配置と、8個で1区画3.75平方メートルになる配置。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/wide-and-close-photo-same-member-link/img/figure-member-id-five-places.svg",
+      "category": "civil-practice",
+      "slug": "wide-and-close-photo-same-member-link",
+      "name": "figure-member-id-five-places.svg",
+      "concept": "部材W2の呼び名で、小黒板、引き写真、撮影位置図、写真管理項目、出来形管理図表を結ぶ図。自作の例",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/civil-practice/wide-and-close-photo-same-member-link/img/figure-wide-close-elevation.svg",
+      "category": "civil-practice",
+      "slug": "wide-and-close-photo-same-member-link",
+      "name": "figure-wide-close-elevation.svg",
+      "concept": "擁壁W1からW3の正面の模式図。W2とW3の目地をまたぐ寄り写真の範囲を赤枠で示す。自作の例",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
@@ -35240,6 +38697,78 @@
       "slug": "guide-resistance-circuit-calculation",
       "name": "figure-balanced-bridge.svg",
       "concept": "等しい上下枝を持つ平衡ブリッジでは中点CとDが等電位で中央抵抗の電流が0になる",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/rccm/guide-mondai1-keiken-ronbun/img/figure-1.svg",
+      "category": "rccm",
+      "slug": "guide-mondai1-keiken-ronbun",
+      "name": "figure-1.svg",
+      "concept": "問題Iは業務実績証明書の業務から選び、業務その3で技術上と実施上の問題点を書く",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/rccm/guide-mondai3-themes-2026/img/figure-1.svg",
+      "category": "rccm",
+      "slug": "guide-mondai3-themes-2026",
+      "name": "figure-1.svg",
+      "concept": "問題IIIは指定された1テーマで現状と課題から取組のあり方へ書き進める",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/rccm/guide-overview/img/figure-1.svg",
+      "category": "rccm",
+      "slug": "guide-overview",
+      "name": "figure-1.svg",
+      "concept": "RCCM試験は試験A（問題Iと問題II）と試験B（問題IIIと問題IV）が各130分",
+      "viewBox": "0 0 400 500",
+      "aspect": 0.8,
+      "canvas": "feed",
+      "fitStatus": "conforming",
+      "hasWideVariant": false,
+      "embedded": true,
+      "audit": {
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    {
+      "file": "content/site/surveyor/guide-assistant-keisan/img/figure-1.svg",
+      "category": "surveyor",
+      "slug": "guide-assistant-keisan",
+      "name": "figure-1.svg",
+      "concept": "水平角は正位と反位の読定値の差を平均し、鉛直角は天頂角を求める図",
       "viewBox": "0 0 400 500",
       "aspect": 0.8,
       "canvas": "feed",
