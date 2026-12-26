@@ -14,6 +14,9 @@ test('\\_ は _ に戻し、対になった括弧と 2 本目の URL を保つ',
   assert.deepEqual(splitBareUrls('http://example.jp/a_(b)'), [{ url: 'http://example.jp/a_(b)' }]);
   assert.deepEqual(splitBareUrls(`${a}）（${a}）`), [{ url: a }, '）（', { url: a }, '）']);
 });
+test('原本の「\\>」の名残の \\ は消す', () => {
+  assert.deepEqual(splitBareUrls(`${a}\\`), [{ url: a }]);
+});
 test('名前を付けたリンクは変えない', () => {
   const named = { type: 'element', tagName: 'a', properties: { href: a }, children: [{ type: 'text', value: '国土交通省' }] };
   const tree = { type: 'root', children: [named] };

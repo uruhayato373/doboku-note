@@ -8,7 +8,7 @@ const URL_RUN = /https?:\/\/[!-;=?-~]+/gu;
 
 /** 文字列を、文字と { url } の並びに分ける */
 export function splitBareUrls(text) {
-  const plain = text.replace(/\\([_*~])/gu, '$1');
+  const plain = text.replace(/\\([_*~]|$)/gu, '$1');
   const parts = [];
   let last = 0;
   for (const match of plain.matchAll(URL_RUN)) {
