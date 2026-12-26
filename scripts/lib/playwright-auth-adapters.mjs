@@ -2,6 +2,7 @@
  * auth CLI用のread-only account判定adapter。
  * アカウント値は既存configから読み、authenticatedは期待値を画面で確認できた場合だけ返す。
  */
+import { readAccountText } from './x-ui.mjs';
 import { getServiceEntry } from './playwright-auth-profile.mjs';
 import { GSC_PROPERTY, NOTE_CREATOR } from './site-identity.mjs';
 import { readDataset } from './dataset-io.mjs';
@@ -179,11 +180,7 @@ export async function captureAuthSnapshot(serviceId, page) {
     hasPasswordField: !!document.querySelector('input[type=password]'),
   }));
   if (serviceId === 'x') {
-    base.accountText = await page
-      .locator('[data-testid="SideNav_AccountSwitcher_Button"]')
-      .first()
-      .innerText()
-      .catch(() => '');
+    base.accountText = await readAccountText(page, 1000);
   }
   if (serviceId === 'moshimo') {
     // 選択中のメディア名（共用口座のどのサイトを見ているか）。一覧の全サイト名は拾わない。

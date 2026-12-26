@@ -72,7 +72,7 @@ npx tsx scripts/publish-x/publish-x.ts 004 --tweet 1 2026-05-09T08:00 --dry-run
 
 `✅ 予約投稿完了` ログは投稿成功の証拠にならない。実際に X 予約キュー（`https://x.com/compose/post/unsent/scheduled`）を開き、仮想スクロールで全セルをロードして本文・送信時刻の実在を確認するまで「完了」と報告しない。プロフィール（`x.com/<handle>`）のポスト数で即時投稿の誤爆も併せて確認する。検証パターンは [[feedback_x_suspension_guardrail]] / `.tmp/verify-final.mjs`（cellInnerDiv 末尾 scrollIntoView で全件ロード→regex マッチ＋時刻ヒストグラム）。
 
-> **2026-05-29 事故**: 9 件を予約したつもりが 0 件しか入っていなかった。原因は予約確定の `tweetButton.click()` が React onClick を発火できず compose が閉じない（=保存されない）のに、その手前の `予約モード確認OK` だけで success を返していたこと。下記の通り Ctrl+Enter 確定＋compose 閉鎖検証に修正済み。
+> **2026-05-29 事故**: 9 件を予約したつもりが 0 件しか入っていなかった。原因は予約確定の `tweetButton.click()` が React onClick を発火できず compose が閉じない（=保存されない）のに、その手前の `予約モード確認OK` だけで success を返していたこと。いまは「予約設定」ボタンを押し、書く画面が閉じたことを確かめる。
 
 ## ⚠️ 重要: 凍結回避（投稿頻度・間隔・自動化フットプリント）
 
@@ -179,20 +179,15 @@ npx tsx scripts/publish-x/publish-x.ts 004 \
    pkill -f "playwright-x-profile" 2>/dev/null; rm -f <auth root>/profiles/playwright-x-profile/SingletonLock
    ```
 
-## 実証済みセレクタ（2026-04-20 stats47 で検証）
+## 画面の部品の探し方（2026-12-26 の新しい画面）
 
-| 操作 | セレクタ |
-|---|---|
-| テキスト入力 | `page.getByRole("textbox").first()` |
-| 画像アップロード | `input[data-testid="fileInput"]`。初期 DOM に input が無い現行 UI は、`button[aria-label="画像や動画を追加"]`（英語は `Add photos or video`）押下時の `filechooser` を待ち受けて設定 |
-| 予約ボタン | `[role="dialog"] [data-testid="scheduleOption"]`（DOM `.click()` 必須） |
-| 日時 select | `[role="dialog"] select` × 5（options 内容からロール自動判定） |
-| 確認ボタン | `[data-testid="scheduledConfirmationPrimaryAction"]` |
-| 予約モード検証 | `[data-testid="tweetButton"]:has-text("予約設定")` |
-| 予約確定 | textbox focus → `ControlOrMeta+Enter`（`tweetButton.click()` は onClick 不発で保存されない）。確定後 compose クローズをループ検証し、閉じなければ中止＝偽成功を出さない（2026-05-29 修正） |
-| 本文入力検証 | paste 後 `textbox.innerText()` を読み戻し、空なら `keyboard.insertText` フォールバック → なお空なら中止（clipboard 不発の偽成功防止、2026-05-29 追加） |
+`data-testid` は無くなった。役割と表示名で探す共通部品 `scripts/lib/x-ui.mjs` に集める（画面は日本語）。画面が変わったらここだけ直す。
 
-セレクタが壊れた場合は SKILL.md の表を更新すること。
+- **入力欄**: `textarea` を含む dialog の中（ホームの上の入力欄と取り違えない）。本文は全文一致で確かめる
+- **日時（本文より先に決める）**: 「ポストを予約」→ カレンダー（「翌月」・「2027年1月8日金曜日」）と `input[type="time"]` → 小窓の「予約設定」
+- **予約モードの検証**: 「2027年1月8日(金)の8:12に送信されます」の日時が指定と一致し、「ポスト」が消えて「予約設定」に変わったこと
+- **確定**: 「予約設定」だけを押す（Ctrl+Enter は即時投稿にもなるので使わない）。書く画面が閉じなければ失敗
+- **未対応**: スレッドの即時投稿は古い画面の部品を探すため、途中で止まる（DN-1557）
 
 ## スクリプト本体
 

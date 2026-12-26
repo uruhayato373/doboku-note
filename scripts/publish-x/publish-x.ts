@@ -37,6 +37,7 @@ import { xApprovalBlock } from "../lib/registry-x-plan.mjs";
 import { REPO_ROOT as PROJECT_ROOT } from '../lib/repository-paths.mjs';
 import { stripHtmlComments } from "../lib/strip-markup.mjs";
 import { parseCliArgs } from "../lib/cli-args.mjs";
+import { assertAccount, assertScheduled, composer, discardComposer, scheduleParts, setSchedule } from "../lib/x-ui.mjs";
 
 // ─── 設定 ─────────────────────────────────────────────
 const DRAFTS_DIR = path.join(PROJECT_ROOT, "content/sns/x/draft");
@@ -315,14 +316,11 @@ async function ensureLogin(page: Page): Promise<void> {
 
   // ログイン済みだけでは不十分。旧凍結アカウントのセッションが残っていた事故を防ぐため、
   // 投稿前に現在選択中のハンドルを SSOT と照合し、不一致なら fail-closed で停止する。
-  const accountButton = page.locator('[data-testid="SideNav_AccountSwitcher_Button"]').first();
-  await accountButton.waitFor({ state: "visible", timeout: 15000 });
-  const accountText = await accountButton.innerText();
-  if (!accountText.includes(`@${EXPECTED_HANDLE}`)) {
+  try {
+    await assertAccount(page, EXPECTED_HANDLE);
+  } catch (e) {
     await saveScreenshot(page, `account-mismatch-expected-${EXPECTED_HANDLE}`);
-    throw new Error(
-      `Xアカウント不一致: expected=@${EXPECTED_HANDLE}, actual=${accountText.replace(/\s+/g, " ").trim()}`
-    );
+    throw e;
   }
   console.log(`✅ アカウント照合OK: @${EXPECTED_HANDLE}`);
 }
@@ -388,12 +386,25 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
   await page.goto("https://x.com/compose/post", { waitUntil: "domcontentloaded" });
   await page.waitForTimeout(3000);
 
-  const textbox = page.getByRole("textbox").first();
+  const textbox = composer(page).locator("textarea").first();
   await textbox.waitFor({ state: "visible", timeout: 15000 });
+
+  // 日時は本文と画像より先に決める。本文が入った時点で必ず予約の状態になり（2026-04-18 の即時投稿の再発防止）、
+  // リンクのカードで画面が伸びて日時の小窓が画面の外に開くこともない（2026-12-26）。
+  if (scheduledDate) {
+    try {
+      await setSchedule(page, scheduledDate);
+    } catch (e) {
+      console.error(`🚨 予約の日時を決められない、投稿中止: ${e}`);
+      await saveScreenshot(page, `${label}-schedule-not-set`);
+      await discardComposer(page).catch(() => {});
+      return false;
+    }
+  }
 
   // 画像アップロード（テキスト入力より先に実行）
   if (tweet.imagePath) {
-    const fileInput = page.locator('input[data-testid="fileInput"]').first();
+    const fileInput = composer(page).locator('input[type="file"]').first();
     if ((await fileInput.count()) > 0) {
       await fileInput.setInputFiles(tweet.imagePath);
     } else {
@@ -411,7 +422,7 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
     }
     console.log("📷 画像アップロード中...");
     try {
-      await page.locator('[data-testid="attachments"]').waitFor({ state: "visible", timeout: 10000 });
+      await composer(page).locator('img[src^="blob:"], video').first().waitFor({ state: "visible", timeout: 10000 });
       console.log("📷 画像プレビュー確認OK");
     } catch {
       console.log("⚠️  画像プレビューが検出できませんでした（投稿は継続）");
@@ -439,22 +450,19 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
   // 予約ボタンが disabled → クリックしても何も起きないのに success を返す「偽成功」が発生する
   // （実際に 9 件が空振り予約ゼロ）。空なら keyboard.insertText で再入力し、
   // それでも空なら投稿を中止する（偽成功を物理的に出さない）。
-  const readBackLen = async (): Promise<number> =>
-    (await textbox.innerText().catch(() => "")).replace(/\s+/g, "").length;
-  if ((await readBackLen()) === 0) {
-    console.log("⚠️  clipboard paste 不発、keyboard.insertText で再入力します");
-    await textbox.click();
-    await page.waitForTimeout(300);
-    await page.keyboard.insertText(tweet.text);
+  const isTyped = async (): Promise<boolean> =>
+    (await textbox.inputValue().catch(() => "")).trim() === tweet.text.trim();
+  if (!(await isTyped())) {
+    console.log("⚠️  clipboard paste の結果が本文と違うため、入れ直します");
+    await textbox.fill(tweet.text);
     await page.waitForTimeout(1500);
   }
-  const typedLen = await readBackLen();
-  if (typedLen === 0) {
-    console.error(`🚨 本文入力失敗（textbox が空）: ${label} — 投稿を中止します`);
-    await saveScreenshot(page, `${label}-empty-textbox`);
+  if (!(await isTyped())) {
+    console.error(`🚨 本文入力失敗（入力欄が本文と一致しない）: ${label} — 投稿を中止します`);
+    await saveScreenshot(page, `${label}-text-mismatch`);
     return false;
   }
-  console.log(`⌨️  本文入力確認OK（${typedLen} 文字）`);
+  console.log("⌨️  本文入力確認OK（全文一致）");
   await page.waitForTimeout(500);
 
   // ─── スレッド組成（[thread] 時）───
@@ -505,177 +513,33 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
 
   // 予約設定
   if (scheduledDate) {
-    const d = scheduledDate;
-    const month = d.getMonth() + 1;
-    const day = d.getDate();
-    const year = d.getFullYear();
-    const hour = d.getHours();
-    const minute = d.getMinutes();
-
-    // modal dialog 内の scheduleOption に scope（inline composer の誤クリック回避）
-    // 画像添付時に pointer event intercept が起きるため DOM レベル .click() を使用
-    const dialogScheduleBtn = page.locator('[role="dialog"] [data-testid="scheduleOption"]');
-    const fallbackScheduleBtn = page.locator('[data-testid="scheduleOption"]').first();
-    const scheduleBtn = (await dialogScheduleBtn.count()) > 0 ? dialogScheduleBtn.first() : fallbackScheduleBtn;
-    await scheduleBtn.waitFor({ state: "visible", timeout: 10000 });
-    await scheduleBtn.evaluate((el: HTMLElement) => el.click());
-    await page.waitForTimeout(2500);
-
-    // date select のロール判定（X UI の options 内容から推定、インデックス順不問）
-    const dialogSelects = page.locator('[role="dialog"] select');
-    const allSelects = (await dialogSelects.count()) > 0 ? dialogSelects : page.locator("select");
-    const selectCount = await allSelects.count();
-    if (selectCount < 5) {
-      console.error(`🚨 日時セレクトが想定(5)未満: ${selectCount} — UI 変更の可能性`);
-      await saveScreenshot(page, `${label}-date-selects-missing`);
-      await page.keyboard.press("Escape").catch(() => {});
-      await page.waitForTimeout(1000);
-      await page.keyboard.press("Escape").catch(() => {});
-      return false;
-    }
-
-    type SelectRole = "month" | "day" | "year" | "hour" | "minute";
-    const selectMeta: { i: number; role: SelectRole | null }[] = [];
-    for (let i = 0; i < selectCount; i++) {
-      const opts = await allSelects.nth(i).evaluate((el: HTMLSelectElement) =>
-        Array.from(el.options).map((o) => ({ value: o.value, text: o.text }))
-      );
-      const texts = opts.map((o) => o.text);
-      const values = opts.map((o) => o.value).filter((v) => v !== "");
-      const maxVal = Math.max(...values.map((v) => Number(v)).filter((n) => !isNaN(n)), 0);
-      let role: SelectRole | null = null;
-      if (texts.some((t) => t.includes("月")) && maxVal === 12) role = "month";
-      else if (texts.some((t) => /^20\d{2}$/.test(t))) role = "year";
-      else if (maxVal >= 28 && maxVal <= 31) role = "day";
-      else if (maxVal === 23) role = "hour";
-      else if (maxVal === 59) role = "minute";
-      selectMeta.push({ i, role });
-    }
-
-    const findByRole = (role: SelectRole): number => {
-      const hit = selectMeta.find((m) => m.role === role);
-      return hit ? hit.i : -1;
-    };
-    const idx = {
-      month: findByRole("month"),
-      day: findByRole("day"),
-      year: findByRole("year"),
-      hour: findByRole("hour"),
-      minute: findByRole("minute"),
-    };
-    const missing = Object.entries(idx).filter(([, v]) => v < 0).map(([k]) => k);
-    if (missing.length > 0) {
-      console.error(`🚨 日時セレクトのロール判定失敗 (${missing.join(",")}):`);
-      console.error("   selectMeta:", JSON.stringify(selectMeta));
-      await saveScreenshot(page, `${label}-date-select-role-unknown`);
-      await page.keyboard.press("Escape").catch(() => {});
-      await page.waitForTimeout(1000);
-      await page.keyboard.press("Escape").catch(() => {});
-      return false;
-    }
-
-    await allSelects.nth(idx.month).selectOption({ value: String(month) });
-    await page.waitForTimeout(200);
-    await allSelects.nth(idx.day).selectOption({ value: String(day) });
-    await page.waitForTimeout(200);
-    await allSelects.nth(idx.year).selectOption({ value: String(year) });
-    await page.waitForTimeout(200);
-    await allSelects.nth(idx.hour).selectOption({ value: String(hour) });
-    await page.waitForTimeout(200);
-    await allSelects.nth(idx.minute).selectOption({ value: String(minute) });
-    await page.waitForTimeout(300);
-
-    const confirmBtn = page.getByTestId("scheduledConfirmationPrimaryAction");
-    if ((await confirmBtn.count()) === 0) {
-      console.error("🚨 予約確認ボタンが見つかりません");
-      await saveScreenshot(page, `${label}-confirm-btn-missing`);
-      await page.keyboard.press("Escape").catch(() => {});
-      await page.waitForTimeout(1000);
-      await page.keyboard.press("Escape").catch(() => {});
-      return false;
-    }
-    await confirmBtn.click();
-    await page.waitForTimeout(3000);
-
-    // ★★★ FAIL-SAFE: 予約モード検出 ★★★
-    // 2026-04-18 事故再発防止: 予約モード未確認なら Escape で中止（即時投稿を絶対に発火させない）
-    const isScheduledMode = async (): Promise<boolean> => {
-      const indicators = [
-        page.locator('[data-testid="tweetButton"]:has-text("予約設定")'),
-        page.locator('[data-testid="tweetButton"]:has-text("Schedule")'),
-        page.locator('[data-testid="tweetButton"] span:text-is("予約設定")'),
-        page.locator('[data-testid="tweetButton"] span:text-is("Schedule")'),
-      ];
-      for (const ind of indicators) {
-        try { if ((await ind.count()) > 0) return true; } catch { /* ignore */ }
-      }
-      return false;
-    };
-
-    let scheduledModeConfirmed = false;
-    const start = Date.now();
-    while (Date.now() - start < 8000) {
-      if (await isScheduledMode()) { scheduledModeConfirmed = true; break; }
-      await page.waitForTimeout(500);
-    }
-
-    if (!scheduledModeConfirmed) {
-      console.error("🚨 予約モード未確認、投稿中止（即時投稿を回避）");
-      console.error("   X の UI が変更された可能性。screenshot を確認してセレクタを更新してください。");
+    // 本文を入れたあとも予約の状態のままかを確かめる
+    try {
+      await assertScheduled(page, scheduleParts(scheduledDate).iso);
+    } catch (e) {
+      console.error(`🚨 予約モード未確認、投稿中止（即時投稿を回避）: ${e}`);
       await saveScreenshot(page, `${label}-schedule-mode-not-confirmed`);
-      await page.keyboard.press("Escape").catch(() => {});
-      await page.waitForTimeout(1000);
-      await page.keyboard.press("Escape").catch(() => {});
+      await discardComposer(page).catch(() => {});
       return false;
     }
-
     console.log("📅 予約モード確認OK");
 
     if (IS_DRY_RUN) {
       console.log(`🧪 dry-run: 予約モードまで到達、投稿はスキップ`);
       await saveScreenshot(page, `${label}-dry-run-scheduled-mode`);
-      await page.keyboard.press("Escape").catch(() => {});
-      await page.waitForTimeout(1000);
-      await page.keyboard.press("Escape").catch(() => {});
+      await discardComposer(page);
       return true;
     }
 
-    // 予約確定 — 2026-05-29 事故再発防止
-    // tweetButton.click() は X の React onClick が不発で compose が閉じず、保存されないのに
-    // success を返していた（予約モード確認OK でも実際にはキューに入らない）。即時投稿側と同様に
-    // Ctrl+Enter（予約モードでは「予約設定」が primary action）で確定し、compose が閉じたことを
-    // 必ず検証する。閉じなければ保存失敗とみなして中止（偽成功を物理的に出さない）。
-    const composeClosed = async (): Promise<boolean> => {
-      const open = await page.evaluate(
-        () => document.querySelector('[data-testid="tweetTextarea_0"]') !== null
-      );
-      return !open || !page.url().startsWith("https://x.com/compose/post");
-    };
-    await textbox.focus();
-    await page.waitForTimeout(300);
-    await page.keyboard.press("ControlOrMeta+Enter");
-    let scheduled = false;
-    for (let i = 0; i < 16; i++) {
-      await page.waitForTimeout(500);
-      if (await composeClosed()) { scheduled = true; break; }
-    }
-    if (!scheduled) {
-      console.log("  Ctrl+Enter 不発、予約設定ボタンの DOM クリックを試行...");
-      const postBtn = page.getByTestId("tweetButton").first();
-      if ((await postBtn.count()) > 0) {
-        await postBtn.evaluate((el: HTMLElement) => el.click());
-        for (let i = 0; i < 8; i++) {
-          await page.waitForTimeout(500);
-          if (await composeClosed()) { scheduled = true; break; }
-        }
-      }
-    }
-    if (!scheduled) {
-      console.error(`🚨 予約確定失敗（compose が閉じない＝キューに保存されず）: ${label}`);
+    // 名前が「予約設定」のボタンだけを押す（Ctrl+Enter は即時投稿にもなるので使わない）。
+    // 書く画面が閉じたことを確かめ、閉じなければ保存失敗とみなす（2026-05-29 の偽成功の再発防止）。
+    try {
+      await composer(page).getByRole("button", { name: "予約設定", exact: true }).click();
+      await composer(page).waitFor({ state: "hidden", timeout: 12000 });
+    } catch (e) {
+      console.error(`🚨 予約確定失敗（書く画面が閉じない＝保存されていない）: ${label}: ${e}`);
       await saveScreenshot(page, `${label}-schedule-not-saved`);
-      await page.keyboard.press("Escape").catch(() => {});
-      await page.waitForTimeout(800);
-      await page.keyboard.press("Escape").catch(() => {});
+      await discardComposer(page).catch(() => {});
       return false;
     }
     console.log(`✅ 予約投稿完了: ${label}`);
@@ -692,53 +556,10 @@ async function publishTweet(page: Page, job: PostJob, index: number, total: numb
     return true;
   }
 
-  // 投稿実行: Ctrl+Enter（X 標準ショートカット）
-  // 注: 2026-05-25 — tweetButton.click() は click タイムアウト or onClick 不発で投稿失敗。
-  //     Ctrl+Enter が最確実（X 公式ショートカット）。
-  await textbox.focus();
-  await page.waitForTimeout(300);
-  await page.keyboard.press("ControlOrMeta+Enter");
-
-  // 投稿成功判定: 以下のいずれかで成功とみなす（最大 8 秒待機）
-  //   1. URL が /compose/post から離れた（/home などに navigate）
-  //   2. compose dialog の textbox が DOM から消えた
-  // 旧実装の問題: 2 秒の固定待機後に textbox 有無だけで判定していたが、X の
-  // 投稿後の DOM クリーンアップに時間がかかり偽陽性「compose 残存」を出していた。
-  const composedAt = "https://x.com/compose/post";
-  let posted = false;
-  for (let i = 0; i < 16; i++) {
-    await page.waitForTimeout(500);
-    const url = page.url();
-    const composeOpen = await page.evaluate(() =>
-      document.querySelector('[data-testid="tweetTextarea_0"]') !== null
-    );
-    if (!url.startsWith(composedAt) || !composeOpen) {
-      posted = true;
-      break;
-    }
-  }
-
-  if (!posted) {
-    // 8 秒待っても compose が閉じない → button click を最後のフォールバックとして試す
-    console.log("  Ctrl+Enter 不発、button click を試行...");
-    const postBtn = page.getByTestId("tweetButton").first();
-    if ((await postBtn.count()) > 0) {
-      await postBtn.evaluate((el: HTMLElement) => el.click());
-      await page.waitForTimeout(3000);
-    }
-    // 再判定
-    for (let i = 0; i < 6; i++) {
-      await page.waitForTimeout(500);
-      const url = page.url();
-      const composeOpen = await page.evaluate(() =>
-        document.querySelector('[data-testid="tweetTextarea_0"]') !== null
-      );
-      if (!url.startsWith(composedAt) || !composeOpen) {
-        posted = true;
-        break;
-      }
-    }
-  }
+  // 「ポスト」ボタンを押し、書く画面が閉じたことで投稿を確かめる。
+  const posted = await composer(page).getByRole("button", { name: "ポスト", exact: true }).click()
+    .then(() => composer(page).waitFor({ state: "hidden", timeout: 12000 }))
+    .then(() => true, () => false);
 
   if (!posted) {
     console.error(`🚨 投稿失敗（compose dialog が 11 秒経っても残存）: ${label}`);
