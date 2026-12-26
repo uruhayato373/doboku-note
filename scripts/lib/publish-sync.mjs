@@ -54,7 +54,7 @@ export function mergeDriveManifests(base, ours, theirs) {
  * それ以外の競合・同じキーの食い違いは rebase を中断せず例外にする（手で解くため状態を残す）。
  */
 export function pullRebaseResolvingManifest(root, { remote = 'origin', branch = 'develop', git } = {}) {
-  const run = git ?? ((args, opts = {}) => spawnSync('git', args, { cwd: root, encoding: 'utf8', ...opts }));
+  const run = git ?? ((args, opts = {}) => spawnSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 1024 * 1024 * 1024, ...opts }));
   const out = (r) => `${r.stdout ?? ''}${r.stderr ?? ''}`.trim();
   const first = run(['pull', '--rebase', remote, branch]);
   if (first.status === 0) return { resolved: 0 };
@@ -65,7 +65,10 @@ export function pullRebaseResolvingManifest(root, { remote = 'origin', branch = 
     if (files.length !== 1 || files[0] !== DRIVE_MANIFEST_REL) throw new Error(`drive-manifest 以外が競合している: ${files.join(', ')}`);
     const stage = (n) => {
       const r = run(['show', `:${n}:${DRIVE_MANIFEST_REL}`]);
-      return r.status === 0 ? JSON.parse(r.stdout) : null;
+      if (r.status === 0) return JSON.parse(r.stdout);
+      // 共通の祖先（:1）は、両側が新しく足したときだけ無い。読み取りの失敗を「空の台帳」とみなすと全件を消す
+      if (n === 1 && !r.error) return null;
+      throw new Error(`drive-manifest を読めない（:${n}）: ${r.error?.message ?? out(r).slice(0, 300)}`);
     };
     // rebase 中の :2 は取り込む側（upstream）、:3 は積み直す自分のコミット
     const merged = mergeDriveManifests(stage(1), stage(3), stage(2));
