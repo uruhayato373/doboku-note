@@ -204,7 +204,7 @@ node scripts/note/note-update-body.mjs --list   <list.txt>   --commit    # 複�
 **境界だけを戻す（2026-09-05 新設）**: 価格変更（`note-article-price-sweep`）は「有料エリア設定」を保存する際にラインを先頭へ戻す。復旧は `npm run note-reanchor-boundary -- --list <paths> --commit`（frontmatter `paidBoundary` の H2 へ再設定し、公開 API の無料プレビューが空でないことを 1 本ずつ検証。本文・画像・PDF 添付に触れない）。全文置換の `note-update-body` を復旧に使うと添付が消え画像を再アップロードするので、境界の復旧には使わない（コンクリート 45 本の ¥1,480 改定で実走・45/45）。
 
 **機械ゲート（2層）**:
-- **添付の位置（2026-12-17・DN-1461）**: `note-publish` と `note-attach-file` は、有料ラインより前に PDF の添付があると公開を止める（`boundaryVerdict` の `leakedFiles`）。有料記事で無料のまま配る PDF は frontmatter の `freeAttachments: "見本.pdf"` にファイル名を書く。有料エリア画面で添付のカードを読めるかは実機で未確認（DN-1357）
+- **添付の位置（2026-12-17・DN-1461）**: 有料ラインより前に PDF の添付があると、`note-publish`・`note-attach-file` は公開を、`publishLive`（更新系の共通フロー）・`note-append-cta`・`note-convert-to-paid` は更新を止める（`leakedFiles`。更新系の入口は `scripts/lib/note-paid-line-check.mjs`）。ラインを末尾に置く `--paid-line-bottom` だけは見ない。有料記事で無料のまま配る PDF は frontmatter の `freeAttachments: "見本.pdf"` にファイル名を書く。有料エリア画面で添付のカードを読めることは、実記事 31 本の添付時に確かめた（2026-12-26・DN-1357）
 - **保存できたのに検査で落ちた記事は 1 本ずつ読む**: 添付・有料境界・画像・公開側の表示を確かめる前に、まとめて再試行しない（再試行が添付の重複や図の欠落を重ねるため。DN-1313・DN-0360）。
 - **事前（ソース・network不要）**: `npm run check-note-boundary`（paid published の paidBoundary 解決可能性＝境界H2実在を検査）。pre-commit `--staged` ＋ quality-audit `ci` ＋ quality:audit:ci 全量。新規paid記事の境界欠落＝RULE_GAP を止める。
 - **事後（ライブ・note API）**: `npm run check-note-structure`（公開API無料本文とソース境界を突合し FULL_LOCK/PAYWALL_LEAK/BOUNDARY_SHIFT/IMG_MISSING/PRICE_MISMATCH を検出）。`--ci` で未許可 CRITICAL>0 なら exit 1。既知の境界定義ズレ（BK/総監の偽陽性）は `.claude/config/note-structure-allow.json` の allowlist で WAIVED（backlog解消時に空にする）。

@@ -10,13 +10,14 @@
 //   node scripts/note/note-convert-to-paid.mjs --list <file> --commit   # 1行1 article パス
 //   node scripts/note/note-convert-to-paid.mjs --article <path> --commit
 // 安全弁: account=dobokunote assert・price>0 かつ paidBoundary 必須・境界検証(boundaryBeforeExam)が
-//   false なら保存せず中断・更新後に公開API で price>0 を検証。
+//   false か、添付（PDF）がラインより前にあれば保存せず中断・更新後に公開API で price>0 を検証。
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { launchNoteContext, assertAccountGate, sleep } from '../lib/note-browser.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { requireNoStrayDraft } from '../lib/note-draft-guard.mjs';
+import { checkPaidLine } from '../lib/note-paid-line-check.mjs';
 
 const argv = process.argv.slice(2);
 const getArg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
@@ -99,16 +100,8 @@ try {
       if (!t.ok) { console.error('[4] ABORT: 境界解決不能'); fail++; continue; }
       await page.evaluate(() => { const el = document.querySelector('[data-np-target="1"]'); if (el) { el.scrollIntoView({ block: 'center' }); el.click(); } });
       await sleep(2500);
-      const v = await page.evaluate((b) => {
-        const re = new RegExp('^(' + b + ')');
-        const seq = Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'));
-        const lineIdx = seq.findIndex((el) => /このラインより先を有料にする/.test(el.innerText || ''));
-        const hIdx = seq.findIndex((el) => el.tagName === 'H2' && re.test((el.innerText || '').trim()));
-        let between = 0; if (lineIdx >= 0 && hIdx > lineIdx) for (let i = lineIdx + 1; i < hIdx; i++) { const tx = (seq[i].innerText || '').trim(); if (tx && !/ラインをこの場所に変更|このラインより先/.test(tx)) between++; }
-        return { lineIdx, hIdx, between, boundaryBeforeExam: lineIdx >= 0 && hIdx > lineIdx && between === 0 };
-      }, j.boundary);
-      console.log('[4] boundary verify:', JSON.stringify(v));
-      if (!v.boundaryBeforeExam) { console.error('[4] ABORT: 境界がBOUNDARY直前でない→保存せず中断'); await page.screenshot({ path: join(ROOT, `.tmp/nctp-${j.noteId}.png`) }); fail++; continue; }
+      const v = await checkPaidLine(page, j.noteId, { boundary: j.boundary, tag: '[4]' });
+      if (!v.ok) { console.error('[4] ABORT: 境界が境界見出しの直前でないか、添付が無料側にある→保存せず中断'); await page.screenshot({ path: join(ROOT, `.tmp/nctp-${j.noteId}.png`) }); fail++; continue; }
       // 更新する
       const upd = page.getByRole('button', { name: '更新する', exact: true });
       if (!(await upd.count())) { console.error('[5] ABORT: 更新する 未検出'); fail++; continue; }

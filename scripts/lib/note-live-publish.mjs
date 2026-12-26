@@ -7,13 +7,14 @@
 import { join } from 'node:path';
 import { REPO_ROOT as ROOT } from './repository-paths.mjs';
 import { sleep } from './sleep.mjs';
+import { checkPaidLine } from './note-paid-line-check.mjs';
 
 
 /**
  * 公開に進む →（有料なら境界設定）→ 更新する → 更新通知「いいえ」。
  * @param {import('playwright').Page} page
  * @param {string} noteId
- * @param {string} boundary 有料境界に使う H2 の先頭一致正規表現
+ * @param {string} boundary 有料境界に使う H2 の先頭一致（「|」区切りの候補。確定前の検査は文字どおりに照合する）
  * @param {boolean} isPaid notePricing: paid のとき true
  * @param {{keepBoundary?: boolean, trialLineBottom?: boolean, membershipLock?: boolean, paidLineBottom?: boolean, screenshotPrefix?: string,
  *          preserveLines?: boolean, onSettings?: (page) => Promise<boolean>, report?: {reason?: string}}} options
@@ -25,6 +26,7 @@ import { sleep } from './sleep.mjs';
  *   paidLineBottom: 有料記事の境界 line を本文の末尾へ置き直す（本文はほぼ全部無料・末尾だけ有料の記事用。2026-09-24 DN-0271）。
  *     下書きの line 位置は全文貼り替えで冒頭側へずれていることがある（序章 n3eb135ebdff7 で実測）ので、動かした後に
  *     line の前後のブロック数（前 ≥10・後 ≤1）で末尾に置けたと確かめられなければ保存しない。
+ *     添付の漏れの検査（checkPaidLine）もしない（末尾まで無料で見せる記事なので、添付も無料側にあるのが正しい）。
  *   membershipLock: 会員限定で公開してよい記事（notePricing: membership）のとき true
  * @returns {Promise<boolean>}
  */
@@ -104,6 +106,15 @@ async function setTrialLineBottom(page, shot, report) {
   return true;
 }
 
+/** ラインを動かさない更新の前に、有料の添付が無料側へ漏れていないかを確かめる（DN-1357）。漏れていれば false（保存しない）。 */
+async function attachmentsBehindLine(page, noteId, shot, report) {
+  if ((await checkPaidLine(page, noteId, { tag: '[5b]' })).ok) return true;
+  console.error('[5b] ABORT: 添付が有料側にあると確認できず。保存せず中断（paywall 保護）。');
+  report.reason = report.reason || 'boundary';
+  await page.screenshot({ path: shot('boundary') });
+  return false;
+}
+
 export async function publishLive(
   page,
   noteId,
@@ -153,6 +164,7 @@ export async function publishLive(
       let hasLine = false;
       for (let i = 0; i < 8 && !hasLine; i++) { await sleep(1200); hasLine = await page.evaluate(() => /このラインより先を有料にする/.test(document.body.innerText || '')); }
       if (!hasLine) { console.error('[5b] ABORT: 有料境界 line を確認できず。保存せず中断（paywall 保護）。'); report.reason = 'boundary'; return false; }
+      if (!(await attachmentsBehindLine(page, noteId, shot, report))) return false;
       console.log('[5b] 有料境界を保持（動かさない）');
     } else if (await page.getByRole('button', { name: '更新する', exact: true }).count()) {
       console.log('[5b] 更新するへ直行（試し読みラインに触らない）');
@@ -219,6 +231,7 @@ export async function publishLive(
       report.reason = report.reason || 'boundary';
       return false;
     }
+    if (!(await attachmentsBehindLine(page, noteId, shot, report))) return false;
   } else if (await area.count()) {
     console.log('[5b] 有料記事フロー（境界を試験/予想問題 H2 直前へ再設定）');
     await area.first().click(); await sleep(3500);
@@ -260,24 +273,10 @@ export async function publishLive(
       return false;
     }
     await sleep(2500);
-    const verify = await page.evaluate((pattern) => {
-      const re = new RegExp('^(' + pattern + ')');
-      const sequence = Array.from(document.querySelectorAll('h1,h2,h3,p,button,[role=button]'));
-      const lineIndex = sequence.findIndex((el) => /このラインより先を有料にする/.test(el.innerText || ''));
-      const headingIndex = sequence.findIndex((el) => el.tagName === 'H2' && re.test((el.innerText || '').trim()));
-      let between = 0;
-      if (lineIndex >= 0 && headingIndex > lineIndex) {
-        for (let i = lineIndex + 1; i < headingIndex; i++) {
-          const text = (sequence[i].innerText || '').trim();
-          if (text && !/ラインをこの場所に変更|このラインより先/.test(text)) between++;
-        }
-      }
-      return { lineIdx: lineIndex, hIdx: headingIndex, between, boundaryBeforeExam: lineIndex >= 0 && headingIndex > lineIndex && between === 0 };
-    }, boundary);
-    console.log('[5b] boundary verify:', JSON.stringify(verify));
+    const verify = await checkPaidLine(page, noteId, { boundary, tag: '[5b]' });
     await page.screenshot({ path: shot('boundary') });
-    if (!verify.boundaryBeforeExam) {
-      console.error('[5b] ABORT: 有料境界が「予想問題/試験問題」直前に揃わない。保存せず中断（paywall 保護）。');
+    if (!verify.ok) {
+      console.error('[5b] ABORT: 有料境界が境界見出しの直前に揃わないか、添付が無料側にある。保存せず中断（paywall 保護）。');
       report.reason = report.reason || 'boundary';
       return false;
     }
