@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "red-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "経験記述の",
+        "一文を直す",
+        "前と後"
+      ],
+      "accentLine": 1,
+      "subtitle": "実際の画面で実演",
+      "design": "pop-v2",
+      "pop": {
+        "variant": "compare",
+        "authority": "総監が制作"
+      }
+    }
+  }
+}
