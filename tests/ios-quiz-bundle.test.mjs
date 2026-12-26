@@ -134,3 +134,17 @@ test('Markdown しか無い問題（1級・2級土木）の図も同梱する画
   assert.match(q.bodyHtml, /src="images\/civil-construction-2\/primary-h26\/img\/q05-fig\.webp"/);
   assert.deepEqual(bundledImageRels(q), ['civil-construction-2/primary-h26/img/q05-fig.webp']);
 });
+
+test('選択肢に数式の生の記号を出さない（表から作った選択肢も組版する）', () => {
+  let checked = 0;
+  for (const source of SOURCES) {
+    for (const q of buildDataset(source).questions) {
+      for (const o of q.options) {
+        checked += 1;
+        const seen = o.html ? o.html.replace(/<annotation[\s\S]*?<\/annotation>/g, '').replace(/<[^>]+>/g, '') : o.text;
+        assert.doesNotMatch(seen, /\\[a-zA-Z]+|\$/, `${source.exam} ${q.id} の選択肢 ${o.num}`);
+      }
+    }
+  }
+  assert.ok(checked > 10000, `検査した選択肢 ${checked}`);
+});

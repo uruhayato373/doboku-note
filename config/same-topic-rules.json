@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "_doc": "同じ論点へのリンクの対応表。secondaryTopics は施工管理の第2次検定の設問を冒頭の問いの文で論点に分ける（上から順に最初の一致）。composite は複合問題（論点表より先に見て、結ばない）。textbookSections は 1級土木の教科書の節と、過去問の問題文の主題の対応（自動の照合で結べない節だけ）。出力は src/config/same-topic-links.json（npm run build-same-topic-links）。",
+  "secondaryTopics": [
+    {
+      "id": "concrete-hot-weather",
+      "label": "暑中コンクリート",
+      "match": [
+        "暑中コンクリートの(打込み|施工|養生)",
+        "日平均気温が25℃を超える",
+        "暑中コンクリートについて"
+      ]
+    },
+    {
+      "id": "concrete-cold-joint",
+      "label": "打重ね・コールドジョイント",
+      "match": [
+        "打ち重ねる場合",
+        "コールドジョイントの発生を"
+      ]
+    },
+    {
+      "id": "concrete-curing",
+      "label": "コンクリートの養生",
+      "match": [
+        "コンクリート(の)?養生(について|に関する|の役割|の目的)",
+        "設問1:養生の",
+        "コンクリートの養生は,"
+      ]
+    },
+    {
+      "id": "concrete-joint",
+      "label": "打継目",
+      "match": [
+        "コンクリートの打継目",
+        "打継目処理",
+        "(水平|鉛直)打継目(では|の施工)",
+        "打継目に関する"
+      ]
+    },
+    {
+      "id": "concrete-placing",
+      "label": "コンクリートの打込み・締固め",
+      "match": [
+        "コンクリートの(運搬,)?打込み(又は|,|及び|と)締固め",
+        "打込み,締固め",
+        "コンクリートの打込み時,又は締固め時",
+        "打込み前に鉄筋位置",
+        "内部振動機の使用方法",
+        "打込みと締固め"
+      ]
+    },
+    {
+      "id": "concrete-terms",
+      "label": "コンクリートの用語",
+      "match": [
+        "コンクリート(に関する)?(下記の|次の)?用語"
+      ]
+    },
+    {
+      "id": "concrete-crack",
+      "label": "ひび割れの原因と防止対策",
+      "match": [
+        "発生する,次のひび割れ",
+        "ひび割れ(等)?の(下記の)?状況図",
+        "発生したひび割れの状況図"
+      ]
+    },
+    {
+      "id": "concrete-durability",
+      "label": "コンクリートの劣化と耐久性",
+      "match": [
+        "劣化原因である",
+        "耐久性を向上させ"
+      ]
+    },
+    {
+      "id": "concrete-ready-mixed",
+      "label": "レディーミクストコンクリート",
+      "match": [
+        "レディーミクストコンクリート(\\(JISA5308\\))?(の工場|における工場|は荷卸し|の受入|の品質管理|を購入|の購入)",
+        "JISA5308に規定されているレディーミクスト",
+        "コンクリートの品質確保等"
+      ]
+    },
+    {
+      "id": "concrete-inspection",
+      "label": "コンクリートの非破壊検査・調査",
+      "match": [
+        "非破壊検査",
+        "調査及び検査に関する"
+      ]
+    },
+    {
+      "id": "rebar-formwork",
+      "label": "鉄筋の加工・組立と型枠の管理",
+      "match": [
+        "鉄筋の(加工・組立|組立|加工および組立|加工と組立)",
+        "鉄筋を加工し,組み立てる",
+        "鉄筋工の検査"
+      ]
+    },
+    {
+      "id": "soft-ground-embankment",
+      "label": "軟弱地盤上の盛土の留意点",
+      "match": [
+        "軟弱地盤(上|における)の?盛土施工の留意点"
+      ]
+    },
+    {
+      "id": "soft-ground-method",
+      "label": "軟弱地盤対策工法",
+      "match": [
+        "軟弱地盤対策",
+        "軟弱な基礎地盤に盛土を行う場合",
+        "軟弱地盤上に盛土を行う場合に用いられる"
+      ]
+    },
+    {
+      "id": "soil-improvement",
+      "label": "建設発生土の利用と安定処理",
+      "match": [
+        "建設発生土の(有効利用|現場利用)",
+        "盛土材料の改良に用いる固化材",
+        "建設発生土を有効利用"
+      ]
+    },
+    {
+      "id": "cut-slope-work",
+      "label": "切土法面の施工",
+      "match": [
+        "切土法面の施工に関する"
+      ]
+    },
+    {
+      "id": "cut-slope-drainage",
+      "label": "切土法面の排水",
+      "match": [
+        "切土法面(の)?(施工時における)?(排水|仮排水)",
+        "切土法面の施工時の排水",
+        "切土・盛土の施工に関し.*切土法面の施工時における仮排水"
+      ]
+    },
+    {
+      "id": "embankment-drainage",
+      "label": "盛土施工中の排水",
+      "match": [
+        "盛土施工中に行う仮排水",
+        "盛土施工時の排水"
+      ]
+    },
+    {
+      "id": "structure-backfill",
+      "label": "構造物と盛土の接続部",
+      "match": [
+        "構造物と(の接続部|盛土との接続部)",
+        "(橋台|カルバート).{0,20}盛土との接続部分"
+      ]
+    },
+    {
+      "id": "retaining-excavation",
+      "label": "土留め支保工と掘削",
+      "match": [
+        "土留め(支保工内の掘削|工による掘削)",
+        "(切梁式)?土留め支保工(内)?の掘削"
+      ]
+    },
+    {
+      "id": "retaining-assembly",
+      "label": "土留め支保工の組立て",
+      "match": [
+        "土留め支保工の組み立て",
+        "土止め支保工の切りばり"
+      ]
+    },
+    {
+      "id": "soil-field-test",
+      "label": "土の原位置試験",
+      "match": [
+        "土の原位置試験"
+      ]
+    },
+    {
+      "id": "compaction-test",
+      "label": "土の締固めの試験と品質管理",
+      "match": [
+        "土の締固めにおける試験及び品質管理",
+        "締固めで最も重要な特性",
+        "盛土の品質管理における,下記の試験",
+        "締固め度を測定するための"
+      ]
+    },
+    {
+      "id": "ict-compaction",
+      "label": "TS・GNSSによる締固め管理",
+      "match": [
+        "GNSS\\(全球測位衛星システム\\)を用いた盛土の締固め"
+      ]
+    },
+    {
+      "id": "compaction-method",
+      "label": "盛土の締固め管理方式",
+      "match": [
+        "締固め管理(方式|の規定方式)",
+        "締固め(施工)?管理(方法)?に関(する|して).{0,40}規定方式",
+        "品質規定方式及び工法規定方式",
+        "盛土の締固め管理(方法)?に関する"
+      ]
+    },
+    {
+      "id": "embankment-material",
+      "label": "盛土材料の条件",
+      "match": [
+        "盛土材料として(望ましい|,望ましい)",
+        "望ましい条件を2つ"
+      ]
+    },
+    {
+      "id": "embankment-work",
+      "label": "盛土の施工",
+      "match": [
+        "盛土の施工に関する",
+        "盛土工に関する",
+        "盛土の材料及び施工",
+        "盛土の締固め作業及び締固め機械"
+      ]
+    },
+    {
+      "id": "safety-crane",
+      "label": "移動式クレーンの安全対策",
+      "match": [
+        "移動式クレーン"
+      ]
+    },
+    {
+      "id": "safety-machinery",
+      "label": "車両系建設機械の災害防止",
+      "match": [
+        "車両系(建設)?機械",
+        "車両系建設機械"
+      ]
+    },
+    {
+      "id": "safety-fall",
+      "label": "墜落防止",
+      "match": [
+        "墜落(等)?(事故)?による危険",
+        "墜落事故の防止",
+        "墜落による危険を防止"
+      ]
+    },
+    {
+      "id": "safety-scaffold",
+      "label": "足場の作業と点検",
+      "match": [
+        "足場の組み立て",
+        "足場における作業を行うとき"
+      ]
+    },
+    {
+      "id": "safety-buried",
+      "label": "地下埋設物・架空線への近接",
+      "match": [
+        "地下埋設物",
+        "埋設物が予想される道路上"
+      ]
+    },
+    {
+      "id": "recycle",
+      "label": "建設リサイクル法と建設副産物",
+      "match": [
+        "建設リサイクル法",
+        "建設副産物適正処理推進要綱",
+        "建設副産物及び施工計画"
+      ]
+    },
+    {
+      "id": "waste-storage",
+      "label": "建設廃棄物の現場内保管",
+      "match": [
+        "建設廃棄物を現場内で保管"
+      ]
+    },
+    {
+      "id": "noise",
+      "label": "建設工事の騒音・振動対策",
+      "match": [
+        "騒音(又は振動)?を?防止(するため|対策)",
+        "騒音に関する",
+        "騒音防止のための",
+        "騒音防止対策"
+      ]
+    },
+    {
+      "id": "plan-document",
+      "label": "施工計画書の記載内容",
+      "match": [
+        "施工計画書を作成する"
+      ]
+    },
+    {
+      "id": "plan-drafting",
+      "label": "施工計画の立案",
+      "match": [
+        "施工計画の立案",
+        "施工計画作成時に留意すべき"
+      ]
+    },
+    {
+      "id": "procedure-pipe",
+      "label": "管渠の施工手順",
+      "match": [
+        "管(渠|きょ)を?(敷設|布設)する場合の施工手順"
+      ]
+    },
+    {
+      "id": "procedure-culvert",
+      "label": "プレキャストボックスカルバートの施工手順",
+      "match": [
+        "プレキャストボックスカルバートを(施工|設置)する場合の施工手順"
+      ]
+    },
+    {
+      "id": "schedule-chart-create",
+      "label": "工程表の作成と所要日数",
+      "match": [
+        "(施工手順に基づき).{0,60}(工程表|所要日数)"
+      ]
+    },
+    {
+      "id": "schedule-chart-feature",
+      "label": "工程表の種類と特徴",
+      "match": [
+        "工程表に関する",
+        "工程表の特徴",
+        "工程表.{0,10}から2つ選び"
+      ]
+    }
+  ],
+  "composite": [
+    "仕上げ,養生,打継目",
+    "コンクリートの施工に関する(次の|記述)",
+    "コンクリート構造物の施工について",
+    "労働災害防止の安全管理に関する",
+    "品質管理に関して",
+    "上下層を一体化して打ち込む"
+  ],
+  "textbookSections": [
+    {
+      "page": "textbook-building-standards",
+      "section": "建築基準法",
+      "match": "仮設(の現場事務所|建築物)"
+    },
+    {
+      "page": "textbook-cast-in-place-pile",
+      "section": "機械掘削方式の各工法",
+      "match": "場所打ち杭工法の施工"
+    },
+    {
+      "page": "textbook-cast-in-place-pile",
+      "section": "支持層確認から杭頭処理までの管理項目",
+      "match": "場所打ち杭.{0,30}支持層|場所打ち杭の鉄筋かご|場所打ち杭工法における孔底処理"
+    },
+    {
+      "page": "textbook-construction-mgmt-overview",
+      "section": "主な施工管理の内容",
+      "match": "原価管理"
+    },
+    {
+      "page": "textbook-construction-mgmt-overview",
+      "section": "三大管理の相互関係",
+      "match": "品質・工程・原価"
+    },
+    {
+      "page": "textbook-control-chart",
+      "section": "管理図の種類",
+      "match": "管理図"
+    },
+    {
+      "page": "textbook-crane",
+      "section": "クレーン",
+      "match": "移動式クレーン"
+    },
+    {
+      "page": "textbook-labor-standards",
+      "section": "労働基準法",
+      "match": "労働基準法"
+    },
+    {
+      "page": "textbook-leveling",
+      "section": "水準測量",
+      "match": "水準測量"
+    },
+    {
+      "page": "textbook-machinery-structure",
+      "section": "原動機",
+      "match": "建設機械用エンジン"
+    },
+    {
+      "page": "textbook-pavement-repair-quality",
+      "section": "アスファルト舗装の補修",
+      "match": "アスファルト舗装の(各種)?補修"
+    },
+    {
+      "page": "textbook-pavement-repair-quality",
+      "section": "コンクリート舗装の補修",
+      "match": "コンクリート舗装の補修"
+    },
+    {
+      "page": "textbook-quality-overview",
+      "section": "品質管理の方法",
+      "match": "品質特性及び試験"
+    },
+    {
+      "page": "textbook-rebar-formwork",
+      "section": "鉄筋の加工",
+      "match": "鉄筋の加工・組立に関する"
+    },
+    {
+      "page": "textbook-rebar-formwork",
+      "section": "鉄筋の継手",
+      "match": "鉄筋の継手"
+    },
+    {
+      "page": "textbook-road-act",
+      "section": "道路の占用",
+      "match": "道路占用"
+    },
+    {
+      "page": "textbook-road-act",
+      "section": "車両通行の禁止または制限および許可",
+      "match": "特殊な車両"
+    },
+    {
+      "page": "textbook-road-earthwork-subbase",
+      "section": "路床（構築路床）",
+      "match": "アスファルト舗装における路床の施工"
+    },
+    {
+      "page": "textbook-road-earthwork-subbase",
+      "section": "路盤の施工",
+      "match": "アスファルト舗装における(上層)?路盤の施工"
+    },
+    {
+      "page": "textbook-schedule-overview",
+      "section": "工程管理の基本",
+      "match": "工程管理曲線"
+    },
+    {
+      "page": "textbook-schedule-overview",
+      "section": "工程計画の作成手順",
+      "match": "工程計画の検討"
+    },
+    {
+      "page": "textbook-site-investigation",
+      "section": "事前調査",
+      "match": "施工計画.{0,6}事前調査"
+    },
+    {
+      "page": "textbook-surveying-basics",
+      "section": "測量の基本",
+      "match": "公共測量に関する"
+    }
+  ]
+}

@@ -70,7 +70,8 @@ export function SearchResults({
           {categoryLabel ? `「${categoryLabel}」の中に、` : ""}「{query}」に一致する記事が見つかりませんでした
         </p>
         {elsewhere > 0 ? (
-          <Button className="mt-3" onClick={onClearCategory}>
+          // 押した回数は AnalyticsProvider が internal_nav_click で送る（検索語は送らない）
+          <Button className="mt-3" onClick={onClearCategory} data-cta="nav" data-cta-label="search-clear-category">
             絞り込みを外して {elsewhere}件を見る
           </Button>
         ) : (

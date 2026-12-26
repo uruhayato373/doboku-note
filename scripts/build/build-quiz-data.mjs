@@ -193,6 +193,9 @@ function buildJsonDataset({ exam, examLabel, srcPath }) {
 
 const CIRCLED = { '①': 1, '②': 2, '③': 3, '④': 4, '⑤': 5 };
 
+/** 表のセルの文字。数式は印（$）を残し、呼び出し側の richFields が組版する（外すと \\dfrac などの記号がそのまま出る） */
+const cellText = (c) => (c.includes('$') ? c.trim() : stripMarkdown(c));
+
 /**
  * 組合せ問題で本文の表にしか無い選択肢（行が `| 1. | ア | イ |`・`| (1) | … |`・`| ① | … |`、または列の見出しが ①〜⑤）を取り出す。
  * 1 から連番で 2 つ以上そろったときだけ返し、そろわなければ空配列（呼び出し側がその問題を落として数える）。
@@ -202,7 +205,7 @@ export function optionsFromTable(body) {
   for (const line of String(body || '').split('\n')) {
     const m = /^\|\s*(?:\(?([1-5])[.)．）]?|([①-⑤]))\s*\|(.+)\|$/u.exec(line.trim());
     if (!m) continue;
-    const cells = m[3].split('|').map((c) => stripMarkdown(c)).filter(Boolean);
+    const cells = m[3].split('|').map(cellText).filter(Boolean);
     out.push({ num: m[1] ? Number(m[1]) : CIRCLED[m[2]], text: cells.join(' ／ ') });
   }
   if (out.length >= 2 && out.every((o, i) => o.num === i + 1)) return out;
@@ -211,7 +214,7 @@ export function optionsFromTable(body) {
   for (const line of String(body || '').split('\n')) {
     const m = /^\|\s*(?:\(([1-5])\)|([①-⑤]))\s*([^|]+)\|(.*)\|$/u.exec(line.trim());
     if (!m) continue;
-    const cells = [m[3], ...m[4].split('|')].map((c) => stripMarkdown(c)).filter(Boolean);
+    const cells = [m[3], ...m[4].split('|')].map(cellText).filter(Boolean);
     inline.push({ num: m[1] ? Number(m[1]) : CIRCLED[m[2]], text: cells.join(' ／ ') });
   }
   if (inline.length >= 2 && inline.every((o, i) => o.num === i + 1)) return inline;

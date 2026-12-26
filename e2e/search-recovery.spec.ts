@@ -78,3 +78,23 @@ test('最後のページを超えた番号でも、空の一覧のまま止ま�
   await page.goto(`/search?q=${encodeURIComponent('スランプ')}&page=9999`);
   await expect(page.locator('[data-cta-label="search-results"] a').first()).toBeVisible();
 });
+
+test('結果がちょうど 1 件なら、件数と 1 件だけを出し、ページ送りと 0 件の文は出さない', async ({ page }) => {
+  // 1 件になる語は索引の中身で変わるので、索引の応答を 1 件に差し替えて固定する
+  await page.route('**/pagefind/pagefind.js*', (route) => route.fulfill({
+    contentType: 'text/javascript',
+    body: `const data = { url: '/exam/civil-construction-1/textbook/scraper.html', meta: { title: '一件だけの記事' }, excerpt: '抜粋', filters: {} };
+export async function options() {}
+export async function init() {}
+export async function search() { const results = [{ id: 'one', data: async () => data }]; return { results, unfilteredResultCount: 1, filters: {}, totalFilters: {} }; }
+export async function filters() { return {}; }
+export async function preload() {}`,
+  }));
+  await page.goto(`/search?q=${encodeURIComponent('一件')}`);
+  await expect(page.getByText('「一件」の検索結果: 1件')).toBeVisible();
+  await expect(results(page)).toHaveCount(1);
+  await expect(results(page)).toContainText('一件だけの記事');
+  await expect(page.getByText('一致する記事が見つかりませんでした')).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /絞り込みを外して/ })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: '前へ', exact: true })).toHaveCount(0);
+});

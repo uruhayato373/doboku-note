@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { compareSales, horizonBuckets, periodSales, sameWeeks, seasonRows } from '../scripts/lib/season-plan.mjs';
+import { compareSales, horizonBuckets, periodSales, sameWeeks, seasonBurden, seasonRows } from '../scripts/lib/season-plan.mjs';
 import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 
@@ -43,4 +43,32 @@ test('重点資格のすべてに行があり、30・60・90日に分かれる',
   const b = horizonBuckets(config.horizonItems, '2026-12-26');
   assert.ok(b['30'].length && b['60'].length && b['90'].length);
   assert.equal(b.overdue.length, 0);
+});
+
+const burdenInput = {
+  measurements: [],
+  perHour: [{ name: '診断', productId: 'svc', variableYen: 0, minutes: 90 }, { name: '未計測の診断', productId: 'svc2', variableYen: 0, minutes: null }],
+  products: [{ id: 'svc', qualification: 'g', stage: 'second' }, { id: 'svc2', qualification: 'q', stage: 'written' }],
+  groups: { g: { members: ['q'] } },
+};
+const row = { qualification: 'q', stage: 'second' };
+
+test('記録が無ければ試算の仮定を見込みで出し、まとまりの商品も当てる', () => {
+  const b = seasonBurden(row, burdenInput);
+  assert.deepEqual([b.directCost.text, b.workload.text], ['診断 受注1件 ¥0', '診断 受注1件 1.5 時間']);
+  assert.equal(b.basis, '直接費: 見込み／負担: 見込み');
+});
+
+test('時間が未計測・対象の仮定なしは未記録（0 時間にしない）', () => {
+  assert.equal(seasonBurden({ qualification: 'q', stage: 'written' }, burdenInput).workload.text, '未記録');
+  assert.equal(seasonBurden({ qualification: 'r', stage: 'second' }, burdenInput).directCost.text, '未記録');
+});
+
+test('資格別の計測記録があれば新しい方を使い、一部の記録は確定にしない。全体の固定費は資格へ分けない', () => {
+  const rec = (qualification, endDate, values, coverage = 'complete') => ({ qualification, coverage, values, period: { startDate: '2026-11-01', endDate } });
+  const measurements = [rec('q', '2026-10-31', { costYen: 1 }), rec('q', '2026-11-30', { costYen: 1200 }), rec('q', '2026-11-30', { workMinutes: 120 }, 'partial'), rec('all', '2026-12-31', { costYen: 99999 })];
+  const b = seasonBurden(row, { ...burdenInput, measurements });
+  assert.match(b.directCost.text, /^¥1,200（.*確定）$/);
+  assert.match(b.workload.text, /^2 時間（.*一部の記録）$/);
+  assert.doesNotMatch(b.directCost.text, /99,999/);
 });
