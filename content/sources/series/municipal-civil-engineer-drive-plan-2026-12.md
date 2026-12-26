@@ -181,7 +181,7 @@ Search Console の実測。外部の検索量は調べていない。
 
 大部の資料 178 文書を最後まで読み、論点 144 件を見つけた。2026-12-24 に公表資料の最新版と照合し、143 件を記事に書いた。書かなかった 1 件は、小さな樋門の長寿命化計画（根拠が県の手引きの案だけで、公表版が見つからない）。論点と書いた先は [一覧](./municipal-civil-engineer-topic-candidates-2026-12.json) にある。
 
-- 新しい記事 8 本（A-93〜A-100。漁港 5 本、海岸 3 本）は非公開で入れた。公開の手順は [公開のチェックリスト](./municipal-civil-engineer-publish-checklist.md)
+- 新しい記事 8 本（A-93〜A-100。漁港 5 本、海岸 3 本）は、17 章と一緒に 2026-12-26 に公開へ切り替えた
 - 残りは既存の記事 54 本への追記。公開中の記事は、題名と冒頭を変えていない
 
 ## 5. 既存記事 22 本への追記
@@ -301,7 +301,7 @@ Next.js のまま、河川と道路の記事に仕事の順の目次を足す。
 
 ### 公開の切り替え
 
-波ごとのブランチと、公開する日の手順は[公開チェック表](./municipal-civil-engineer-publish-checklist.md)にある。下の 1〜2 はブランチで済ませてある。
+2026-12-26 に、波に分けずまとめて公開へ切り替えた（運営者の指示）。公開後に残る作業は[チェック表](./municipal-civil-engineer-publish-checklist.md)にある。下の手順は切り替えの記録として残す。
 
 1. 波の記事の frontmatter を `published: true`、`publishedAt` と `dateModified` を公開日にする。
 2. 棚と手引きは `config/practice-handbooks.json` の `published` を true にする。

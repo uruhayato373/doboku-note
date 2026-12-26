@@ -92,6 +92,9 @@ const NoteAttachmentsAllow = z.object({ _doc: note('説明'), _added: day, entri
 const NotePdfTextBaseline = z
   .object({ _doc: note('説明'), known: z.record(text, z.array(z.string().regex(/^[0-9a-f]{12}$/)).min(1)) })
   .strict();
+const NotePdfKnownErrors = z
+  .object({ _doc: note('説明'), errors: z.array(z.object({ id: text, text, reason: text, fixedBy: text }).strict()).min(1) })
+  .strict();
 const NoteIntroBenefitAllow = z
   .object({ _doc: note('説明'), _added: day, _caution: text, entries: z.array(noteAllowEntry) })
   .strict();
@@ -274,6 +277,7 @@ export const AGENT_CONFIG_SCHEMAS = {
   'note-live-tags-allow.json': NoteLiveTagsAllow,
   'note-overclaim-baseline.json': NoteOverclaimBaseline,
   'note-paid-cta-pending.json': NotePaidCtaPending,
+  'note-pdf-known-errors.json': NotePdfKnownErrors,
   'note-pdf-text-baseline.json': NotePdfTextBaseline,
   'note-public-view.json': NotePublicView,
   'note-structure-allow.json': NoteStructureAllow,

@@ -121,7 +121,9 @@ export function inspectHtml(html, slug) {
   // 右の欄のある 2 列のページは、本文の列を 1 枚の白い面（card-surface-section か、記事の bg-(--paper) の article）に載せる。
   // テーマのページ（個別・索引）が背景の上に直に載っていた（2026-11-23 運営者指摘）。検索は結果が 1 件ずつのカードなので除く
   for (const rail of rails) {
-    const body = rail.parentNode.childNodes.filter(n => n.tagName && n !== rail)[0];
+    // 本文の列は右の欄のすぐ前。実務の手引きは左に目次の列があるので、先頭の子では目次を見てしまう
+    const columns = rail.parentNode.childNodes.filter(n => n.tagName);
+    const body = columns[columns.indexOf(rail) - 1] ?? columns.find(n => n !== rail);
     const first = body?.childNodes.filter(n => n.tagName)[0];
     const onSurface = first && (hasClass(first, 'card-surface-section') || hasClass(first, 'bg-(--paper)') || first.querySelector(':scope > article.bg-\\(--paper\\), :scope > .card-surface-section'));
     if (body && !onSurface && slug !== 'search') add('main-without-surface', 1, 0, [], ['layout']);

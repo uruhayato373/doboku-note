@@ -178,7 +178,9 @@ async function main() {
           throw new Error(`画像設計のサイト図解が参照できません: ${source}`);
         }
       }
-      const svg = buildEditorialArtwork(scene, { theme: manifest.exam.startsWith('pe-') ? theme : undefined });
+      const image = scene.visual.art.type === 'screen'
+        ? `data:image/png;base64,${readFileSync(resolve(ROOT, source)).toString('base64')}` : undefined;
+      const svg = buildEditorialArtwork(scene, { theme: manifest.exam.startsWith('pe-') ? theme : undefined, image });
       writeFileSync(join(imgDir, `${pad}-${scene.sceneId}.svg`), svg);
       writeFileSync(pngPath, new Resvg(svg, { font: {
         fontFiles: [resolve(FONT_DIR, 'NotoSansJP-Bold.ttf')],

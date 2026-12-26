@@ -643,6 +643,36 @@ export const ConfigExamDayPages = z
   .strict()
   .meta({ title: '試験日・合格発表日の当日ページの対応表' });
 
+const assumedNumber = z.number().min(0).nullable().describe('仮定の値（未計測は null。0 と書かない）');
+const capacityMinutes = z.object({ first: assumedNumber, resubmit: assumedNumber, contact: assumedNumber }).strict();
+
+/** 添削の受注余力と制作費の回収件数の試算に使う仮定（npm run report-business-scenarios）。実績は入れない */
+export const ConfigBusinessScenarios = z
+  .object({
+    schemaVersion: z.literal(1),
+    _doc: text,
+    basis: text.describe('仮定の根拠と、実測へ置き換える条件'),
+    capacity: z
+      .object({
+        common: z.object({ hoursPerWeek: assumedNumber, reserveRatio: assumedNumber, backlogMinutes: assumedNumber, minutes: capacityMinutes }).strict(),
+        scenarios: z.array(z.object({ name: text, minutes: capacityMinutes.optional(), weeks: z.array(z.object({ orders: assumedNumber, resubmits: assumedNumber }).strict()).min(1) }).strict()).min(1),
+      })
+      .strict(),
+    investment: z
+      .array(z.object({ name: text, fixedYen: assumedNumber, hours: assumedNumber, hourlyYen: assumedNumber, receivedPerUnit: assumedNumber.describe('手数料を引いた後の受取額'), variablePerUnit: assumedNumber, lostPerUnit: assumedNumber.describe('1 件で既刊の受取が減る見込み') }).strict())
+      .min(1),
+    provision: z
+      .object({
+        hourlyYen: assumedNumber,
+        sensitivity: z.object({ people: z.array(z.number()).min(1), updatesPerYear: z.array(z.number()).min(1), inquiryMinutesPerPerson: z.array(z.number()).min(1) }).strict(),
+        conditions: z.array(z.object({ name: text, terms: text, setupHours: assumedNumber, hoursPerUpdate: assumedNumber, contractHours: assumedNumber, receivedPerContract: assumedNumber, receivedPerPerson: assumedNumber, people: assumedNumber, updatesPerYear: assumedNumber, inquiryMinutesPerPerson: assumedNumber }).strict()).min(2),
+      })
+      .strict()
+      .optional()
+      .describe('学校・社内研修向けの提供条件の仮定。公開ページに出さない'),
+  })
+  .strict();
+
 /** 収益カレンダーの設定（試験日からの週数・日数）。資格 id の実在と examEvent の実在は mapRevenueCalendar（revenue-calendar.mjs）が見る */
 export const ConfigRevenueCalendar = z
   .object({

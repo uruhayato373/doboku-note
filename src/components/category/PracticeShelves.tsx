@@ -41,7 +41,7 @@ export default function PracticeShelves({ shelves, blocks }: { shelves: readonly
                 {books.map((h) => <li key={h.id}><LinkTile href={handbookPath(h)} title={h.title} description={h.chapters.map((c) => c.title).join('・')} headingLevel="h3" /></li>)}
               </ul>
             )}
-            <CurriculumList blocks={s.blocks.map((b) => ({ ...b, label: shelfLabel(b.label) }))} collapsible />
+            <CurriculumList blocks={s.blocks.map((b) => ({ ...b, label: shelfLabel(b.label) }))} collapsible cardAdKey={`shelf-${s.id}`} />
           </CurriculumSection>
         );
       })}

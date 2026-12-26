@@ -32,6 +32,7 @@ import rehypeAnswerReveal, { type AnswerRevealOptions } from '@/lib/rehype-answe
 import rehypeYearLinks from '@/lib/rehype-year-links';
 import { isAnswerGated } from '@/lib/answer-gate';
 import AnswerUpsell from '@/components/ui/AnswerUpsell/AnswerUpsell';
+import PracticeSample from '@/components/ui/PracticeSample/PracticeSample';
 import rehypeMidCta from '@/lib/rehype-mid-cta';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeExternalLinks from 'rehype-external-links';
@@ -39,9 +40,10 @@ import { MDXProvider } from '@mdx-js/react';
 import SafeMdx from '@/components/mdx/SafeMdx';
 import { resolveHubCta } from '@/lib/hub-cta';
 import { resolveOffsiteCta } from '@/lib/offsite-cta';
-import { getMagazine, buildMagazineUrl } from '@/lib/note-magazines';
+import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magazines';
 import MagazineHeroCta from '@/components/ui/MagazineHeroCta/MagazineHeroCta';
 import SubjectLead from './SubjectLead';
+import { SUBJECT_LEAD_ENABLED, subjectLeadTargets } from '@/lib/subject-lead-experiment.mjs';
 import MagazineTopBanner from '@/components/ui/MagazineTopBanner';
 import KoshuLadder from '@/components/ui/KoshuLadder';
 import MetaRow from '@/components/ui/MetaRow/MetaRow';
@@ -261,7 +263,12 @@ export async function renderDocPage(slugStr: string) {
   const offsiteCta = resolveOffsiteCta(slugStr);
   // 記事冒頭 CTA（二次系高 intent ページのみ placement.top で設定）。getMagazine() ゲートを
   // 通すため未公開・退役したマガジンは自動非表示。末尾の画像カードと重複してよい。
-  const topSlot = magazinePlacement.top;
+  // 道路・土質の記事は、冒頭に同じ科目の過去問と答案例（SubjectLead）を出す。冒頭の商品の案内は 1 つだけにし、元の案内は末尾へ回す
+  const leadMagazineId = SUBJECT_LEAD_ENABLED ? subjectLeadTargets(slugStr)?.magazineId : undefined;
+  // 冒頭か本文で同じ科目の教材を案内している記事（論点・キーワード）は元の案内を動かさず、SubjectLead は過去問だけにする
+  const hasLeadProduct = Boolean(leadMagazineId) && (magazinePlacement.top?.magazineId === leadMagazineId || doc.content.includes(`"${leadMagazineId}"`));
+  const showsSubjectLead = !hasLeadProduct && Boolean(leadMagazineId && getMagazine(leadMagazineId as MagazineId));
+  const topSlot = showsSubjectLead ? undefined : magazinePlacement.top;
   const topMagazine = topSlot ? getMagazine(topSlot.magazineId) : null;
   // 2級 施工経験記述の工種別パックの段（placement.koshuLadder のページだけ）。例文ページは本文の例へ、案内記事は例文ページへ送る。
   const koshuLadder = magazinePlacement.koshuLadder;
@@ -273,7 +280,9 @@ export async function renderDocPage(slugStr: string) {
   const articleLawList = lawsOfArticle(doc.content, doc.meta.explainsLaw);
   const showTableOfContents = !isQuestionSeries && headings.some((h) => h.level === 2);
 
-  const { body, inlineCareerAd, careerMidCard, midSlot, endNoteSlot, midKinds, renderedCareerSlots, inline } = articlePlan;
+  const { body, inlineCareerAd, careerMidCard, midSlot, midKinds, renderedCareerSlots, inline } = articlePlan;
+  // 冒頭と同じ商品を末尾で繰り返さない
+  const endNoteSlot = [articlePlan.endNoteSlot, showsSubjectLead ? magazinePlacement.top : undefined].find((slot) => slot && !(showsSubjectLead && slot.magazineId === leadMagazineId));
   // AdSense の位置の 4 案の対象か（ad-placement-trials.mjs）
   const trialPage = { slug: slugStr, category, docGroup, career: isCareerDoc(doc.meta), h2Count: headings.filter((h) => h.level === 2).length, bodyLength: body.length };
   const groupEnd = usesAdPlacement('exam-group-end', trialPage) ? examGroupEndPosition(headings, articlePlan.effectiveMidPositions) : null;
@@ -294,6 +303,7 @@ export async function renderDocPage(slugStr: string) {
   const baseComponents = {
     ArticleInlineBanner: ({ slot }: { slot: string }) => <ArticleBanner placement={careerPlacements[slot]} kind="inline" />,
     ...components,
+    PracticeSample,
     // 学習記事内の移動は、既存の internal_nav_click と遷移元の pagePath で比較する。
     a: (p: React.ComponentProps<'a'>) => {
       const href = p.href ?? '';
@@ -375,7 +385,7 @@ export async function renderDocPage(slugStr: string) {
                   <TableOfContents headings={headings} variant="mobile" />
                 </div>
               )}
-              <SubjectLead slug={slugStr} />
+              <SubjectLead slug={slugStr} withProduct={!hasLeadProduct} />
               {/* 年度別過去問: 問1へのリンクと折りたたみ番号一覧（5 問以上） */}
               {isQuestionSeries && <QuestionJumpNav headings={headings} {...questionJumpLinks(slugStr, category, categoryArticles)} />}
               {/* 記事冒頭 CTA。全ページで小さめ表示（左に小さな表紙・右に商品名とボタン）。752×376 の画像が最初の画面の

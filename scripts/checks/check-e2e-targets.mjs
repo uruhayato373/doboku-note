@@ -48,6 +48,9 @@ const SITE_HOSTS = ['doboku-note.pages.dev', SITE_HOST];
  */
 const REDIRECT_TEST_MARKER = 'check-e2e-targets:redirect-source';
 
+/** この行内マーカーが付いた行の URL は「404 の案内ページを試すテスト」なので、実在しないのが正しい。 */
+const NOT_FOUND_TEST_MARKER = 'check-e2e-targets:expect-404';
+
 /** 検査対象外の URL（実ページを持たない・テスト用の意図的な存在しない URL）。 */
 const IGNORED = new Set(['/__e2e_not_found__']);
 
@@ -98,7 +101,7 @@ function collectUrls() {
     const file = path.join(E2E_DIR, name);
     const lines = fs.readFileSync(file, 'utf8').split('\n');
     lines.forEach((line, index) => {
-      if (line.includes(REDIRECT_TEST_MARKER)) return;
+      if (line.includes(REDIRECT_TEST_MARKER) || line.includes(NOT_FOUND_TEST_MARKER)) return;
       // コメント行は対象外。事故の説明文に旧 URL を書くのは正当で、テストが叩くわけではない
       // （この検査自身の由来を説明したコメントが最初の実行で誤検知した）。
       const head = line.trim();

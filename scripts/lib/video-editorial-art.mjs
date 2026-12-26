@@ -35,7 +35,7 @@ function block(x,y,w,h,value,max=66,min=48,color=C.ink,align='start'){
 }
 function footer(value){return value?block(96,855,1728,72,value,40,34,C.muted):'';}
 const diagramNames=new Set(['volume','curve','coldjoint','foundation','piles','excavation','organization','days','network','scaffold','five-management','decision','learning-loop','influence']);
-export const EDITORIAL_LAYOUTS=['chapter','focus','grid','recap','cards','mapping','compare','numbers','steps','sheet','timeline','checklist','diagram','closing'];
+export const EDITORIAL_LAYOUTS=['chapter','focus','grid','recap','cards','mapping','compare','numbers','steps','sheet','timeline','checklist','diagram','closing','screen'];
 export function validateEditorialArt(visual){
  const a=visual.art;
  if(!a||!EDITORIAL_LAYOUTS.includes(a.type))throw new Error(`画像の構図が未対応: ${a?.type}`);
@@ -43,6 +43,7 @@ export function validateEditorialArt(visual){
  if(a.type==='diagram'&&!diagramNames.has(a.diagram))throw new Error(`図が未対応: ${a.diagram}`);
  if(a.type==='diagram'&&!a.source)throw new Error('サイト図解の source が必要');
  if(a.type==='diagram'&&['decision','learning-loop','influence'].includes(a.diagram)&&(visual.items??[]).length!==4)throw new Error('この図には4項目が必要');
+ if(a.type==='screen'&&(!a.source||(visual.items??[]).length>3))throw new Error('画面の場面には source と3件以内の要点が必要');
  if(a.type==='mapping'&&(visual.items??[]).some(v=>!v.includes('→')))throw new Error('対応図には → で区切った対が必要');
 }
 function diagram(v){
@@ -139,7 +140,8 @@ function diagram(v){
  return s;
 }
 /** Render a scene as deterministic SVG; caller supplies the font to resvg. */
-export function buildEditorialArtwork(scene, { theme } = {}){
+/** screen は実画面の場面。image（PNG の data URI・1150×640 の比）は呼び手が art.source から読んで渡す。 */
+export function buildEditorialArtwork(scene, { theme, image } = {}){
  const v=scene.visual;validateEditorialArt(v);const a=v.art,items=v.items??[];
  let bg=C.paper,s='',dark=a.type==='chapter'||a.type==='recap'||a.type==='closing';
  if(dark)bg=C.green;
@@ -156,6 +158,14 @@ export function buildEditorialArtwork(scene, { theme } = {}){
  }else{
   s+=block(96,119,1728,140,v.heading,89,65,dark?'white':C.ink);
   if(a.type==='diagram')s+=diagram(v);
+  else if(a.type==='screen'){
+   if(!image)throw new Error(`実画面の画像が無い: ${a.source}`);
+   const w=1150,h=640,x=96,y=276;
+   s+=rect(x-4,y-4,w+8,h+8,'#B9C7BF',12)+`<image x="${x}" y="${y}" width="${w}" height="${h}" href="${image}" preserveAspectRatio="xMidYMid meet"/>`;
+   const gap=24,bh=(h-gap*(items.length-1))/Math.max(1,items.length);
+   items.forEach((t,i)=>{const by=y+i*(bh+gap);s+=rect(1290,by,534,bh,C.pale,18)+block(1316,by+Math.max(10,(bh-wrap(t,(482-15)/50).length*65)/2),482,bh-20,t,50,40);});
+   if(a.note)s+=label(96,y+h+38,a.note,28,C.muted);
+  }
   else if(a.type==='focus'){
    s+=rect(96,325,16,418,C.gold)+block(167,349,1600,180,items[0]??v.heading,83,60);
    if(items.length>1)s+=block(172,607,1550,185,items.slice(1).join('\n'),64,48,C.green);
@@ -180,7 +190,7 @@ export function buildEditorialArtwork(scene, { theme } = {}){
   }
  }
  // This small label is identification, not teaching content.
- s+=label(1824,1021,theme?.label??'2級土木施工管理技士',25,dark?'#C4DBCE':'#84968B','end');
+ s+=label(1824,1021,a.badge??theme?.label??'2級土木施工管理技士',25,dark?'#C4DBCE':'#84968B','end');
  let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><style>text{font-family:'Noto Sans JP';font-weight:700}</style>${rect(0,0,1920,1080,bg)}${s}</svg>`;
  if(theme){
   const colors={ [C.green]:theme.deep, [C.blue]:theme.base, [C.pale]:theme.soft??'#EEF3F8', '#245C46':theme.base, '#2B654C':theme.base };

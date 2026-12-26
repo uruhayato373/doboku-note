@@ -5,9 +5,20 @@ import { remark } from 'remark';
 import remarkGfm from 'remark-gfm';
 import remarkHtml from 'remark-html';
 
+const ENTITIES = { lt: '<', gt: '>', amp: '&', quot: '"', nbsp: ' ' };
+/** 文字参照（&#65292; や &lt;）を文字に戻す。プレーンテキストとして出す所では参照のまま見えてしまう */
+const decodeEntities = (s) =>
+  s
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&(lt|gt|quot|nbsp|amp);/g, (_, name) => ENTITIES[name]);
+
 export function stripMarkdown(value) {
-  return String(value || '')
-    .replace(/<[^>]+>/g, ' ')
+  // 数式の中の不等号（$A_1 < A_2$）はタグではない。数式の外にある、タグの形のものだけを消す
+  const text = String(value || '')
+    .split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/)
+    .map((part, i) => (i % 2 ? part : part.replace(/<\/?[A-Za-z][^>]*>/g, ' ')))
+    .join('');
+  return decodeEntities(text)
     .replace(/\*\*|__|`/g, '')
     .replace(/\$+/g, '')
     .replace(/\s+/g, ' ')
@@ -29,7 +40,8 @@ export function renderQuizMarkdown(value, { blanks = false } = {}) {
     return key;
   };
 
-  let source = String(value || '').trim();
+  // 記事に直接書いた JSX の属性（className・width={500}）は HTML の書き方にそろえる
+  let source = String(value || '').trim().replace(/(<[a-z][^>]*?)>/g, (tag) => tag.replace(/className=/g, 'class=').replace(/=\{(\d+)\}/g, '="$1"'));
   source = source.replace(/<ArticleImage\s+([\s\S]*?)\/>/g, (_, props) => {
     const src = (props.match(/src="([^"]+)"/) || [])[1] || '';
     const alt = (props.match(/alt="([^"]*)"/) || [])[1] || '';

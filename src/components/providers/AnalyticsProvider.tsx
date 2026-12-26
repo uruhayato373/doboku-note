@@ -5,7 +5,7 @@ import { useEffect } from "react";
 import * as gtag from "@/lib/gtag";
 import { AFFILIATE_EXPERIMENT_ID, affiliateExperimentLabel } from "@/lib/affiliate-experiment.mjs";
 import { BODY_LINK_CLICK_EVENT, bodyLinkOf } from "@/lib/body-link.mjs";
-import { noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
+import { NOTE_BODY_ADOPTED, noteBodyExperimentLabel } from "@/lib/note-body-experiment.mjs";
 import { isSameSubjectProduct, subjectLeadLabel } from "@/lib/subject-lead-experiment.mjs";
 import {
   PRODUCT_CLICK_EVENT,
@@ -30,7 +30,8 @@ function affiliateParams(root: HTMLElement) {
 }
 
 /** EXP-081: 本文中の note 案内の案（study / text）。案の枠（data-note-body-arm）の中の note CTA だけ。見えている案が割り当て */
-const noteBodyArmOf = (el: Element) => el.closest<HTMLElement>("[data-note-body-arm]")?.dataset.noteBodyArm;
+// 採用側を決めたあとは比較用の計測を送らない（note_cta_click などは続く）
+const noteBodyArmOf = (el: Element) => NOTE_BODY_ADOPTED ? undefined : el.closest<HTMLElement>("[data-note-body-arm]")?.dataset.noteBodyArm;
 
 const placementOf = (el: Element) =>
   el.closest<HTMLElement>("[data-cta-placement]")?.dataset.ctaPlacement || "(unknown)";

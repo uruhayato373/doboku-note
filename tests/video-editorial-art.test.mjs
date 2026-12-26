@@ -30,3 +30,9 @@ test('口頭対策23枚は資格テーマで描画でき、別資格の名称が
   }
   assert.equal(count, 23);
 });
+
+test('実画面の場面は画像を埋め込み、画像が無ければ停止する', () => {
+  const scene = { visual: { heading: '画面', items: ['要点'], art: { type: 'screen', source: '.tmp/media/a.png', badge: '1級土木' } } };
+  assert.match(buildEditorialArtwork(scene, { image: 'data:image/png;base64,AA==' }), /<image [^>]*href="data:image\/png/);
+  assert.throws(() => buildEditorialArtwork(scene), /実画面の画像が無い/);
+});
