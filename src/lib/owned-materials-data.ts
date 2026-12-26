@@ -1,7 +1,6 @@
 /** 総監・1級/2級土木の手持ち判定に渡すデータを作る（サーバー専用）。原稿のパスは画面へ渡さず、番号に置き換える。 */
-import { existsSync, readFileSync } from 'node:fs';
-import path from 'node:path';
 import catalog from '../../config/products.json';
+import coverage from '../config/kindle-coverage.json';
 import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magazines';
 import { basisIds, sharedSources, unitsOf, type ProductRow } from '@/lib/owned-materials';
 
@@ -56,11 +55,8 @@ type Row = ProductRow & {
 };
 const products = catalog.products as unknown as Row[];
 const rows = new Map(products.map((p) => [p.id, p]));
-function kindleSources(bookId: string): string[] {
-  const spec = path.join(process.cwd(), 'content/kindle/books', bookId, 'spec.json');
-  if (!existsSync(spec)) return [];
-  return (JSON.parse(readFileSync(spec, 'utf8')) as { sources?: string[] }).sources ?? [];
-}
+/** 本ごとの収録の原稿（scripts/build/build-kindle-coverage.mjs が作る。非公開の原稿の置き場は画面から読まない） */
+const kindleSources = (bookId: string): string[] => (coverage as Record<string, string[]>)[bookId] ?? [];
 
 /** 一度でも売り場に出た Kindle の本と、note と同じ中身のココナラ PDF */
 function otherMaterials(scope: OwnedScope, noteUnits: ReadonlySet<string>, code: (unit: string) => string): OtherMaterial[] {

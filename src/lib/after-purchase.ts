@@ -2,6 +2,8 @@
  * after-purchase.ts — 購入した人向けの学習順・対応する無料解説・訂正の確認状況（L8）。有料の本文と購入者の情報は持たない。
  * 訂正は原稿の変更の記録と配布PDF（npm run check-note-pdf-text -- --classify）を照合して書く。照合していない教材は state: 'unverified' とし、「訂正なし」と書かない。
  */
+import { examYearLabel } from './exam-year.mjs';
+
 export interface AfterPurchaseItem {
   readonly productId: string;
   /** 印刷物などから短く指すための節の id（/links#…） */
@@ -43,10 +45,10 @@ export const AFTER_PURCHASE: readonly AfterPurchaseItem[] = [
       ],
     },
     chapters: [8, 7, 6, 5, 4, 3].map((year) => ({
-      label: `令和${year}年度`,
-      free: `令和${year}年度の問題文を読む`,
+      label: examYearLabel(`r0${year}`),
+      free: `${examYearLabel(`r0${year}`)}の問題文を読む`,
       doc: `pe-construction-r0${year}-required`,
-      next: year > 3 ? `令和${year - 1}年度を同じ順番で解きます。` : '最初に解いた年度の骨子を書き直します。',
+      next: year > 3 ? `${examYearLabel(`r0${year - 1}`)}を同じ順番で解きます。` : '最初に解いた年度の骨子を書き直します。',
     })),
   },
   {
