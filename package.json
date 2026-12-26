@@ -132,6 +132,7 @@
     "build-capability-index": "node scripts/build/build-capability-index.mjs",
     "check-doc-lifecycle": "node scripts/checks/check-doc-lifecycle.mjs",
     "check-relative-links": "node scripts/checks/check-relative-links.mjs",
+    "check-built-links": "node scripts/checks/check-built-links.mjs",
     "check-command-guidance": "node scripts/checks/check-command-guidance.mjs",
     "check-doc-refs": "node scripts/checks/check-doc-refs.mjs",
     "check-claude-md-size": "node scripts/checks/check-claude-md-size.mjs",

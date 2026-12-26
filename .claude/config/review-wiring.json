@@ -98,6 +98,18 @@
           "role": "判断"
         },
         {
+          "command": "report-ad-revenue-breakdown",
+          "label": "広告収益の内訳（ページ分類・行の無い理由・配置の対象群）",
+          "stage": "受取・販売",
+          "role": "判断"
+        },
+        {
+          "command": "report-sns-funnel",
+          "label": "SNS の訪問の後の段（次の節・演習・自己点検・教材）",
+          "stage": "SNS",
+          "role": "点検"
+        },
+        {
           "command": "report-note-body-experiment",
           "label": "本文中の note 案内の画像／文字の A/B（EXP-053）",
           "stage": "受取・販売",

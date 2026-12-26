@@ -91,6 +91,9 @@ const EVENT_NAMES = [
   "coconala_cta_impression",
   // 過去問演習の完了（キーイベント）。AnalyticsProvider 外（演習クライアント）から送られる。
   "quiz_complete",
+  // 無料ツールの使い始めと、結果まで進んだこと（src/lib/tool-completion.mjs）。差が「途中でやめた・結果が出なかった」。--by-label でツール別
+  "tool_start",
+  "tool_complete",
   // 実務記事・共通仕様書の章末「業務経験 → 資格」カード（2026-09-25 新設・EXP-012）。
   // --by-label で立場別（orderer / contractor / qualification-map）、--by-placement で面別に分かれる。
   "qualification_bridge_impression",

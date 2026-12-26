@@ -1,7 +1,7 @@
 /** ad-revenue-breakdown.test.mjs — 広告収益の内訳で、欠測・打ち切り・別ホスト・重複・片群の欠けを、足したり 0 にしたりしないことを固定する */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { armOnDate, compareArms, eventsPer1000Sessions, explainChange, foldPages, joinInventory, namedRows, reportIssues, sensitivity, splitFlash, unallocated } from '../scripts/lib/ad-revenue-breakdown.mjs';
+import { armOnDate, byPageClass, compareArms, eventsPer1000Sessions, explainChange, foldPages, joinInventory, namedRows, noRowReason, parseInventory, placementBreakdown, provisionalReason, redirectLookup, reportIssues, sensitivity, splitFlash, unallocated } from '../scripts/lib/ad-revenue-breakdown.mjs';
 import { runReportAll } from '../scripts/lib/ga4-client.mjs';
 
 const ORIGIN = 'https://doboku-note.com';
@@ -117,4 +117,54 @@ test('操作の数は訪問あたりにそろえ、取れないときは 0 回�
   assert.deepEqual(eventsPer1000Sessions([{ eventName: 'body_link_click', eventCount: 5 }], 200), { body_link_click: { count: 5, per1000: 25 } });
   assert.equal(eventsPer1000Sessions(null, 200), null);
   assert.equal(eventsPer1000Sessions([], 0), null);
+});
+
+test('一覧の分類ごとに足し、行が無いページは件数だけ数える', () => {
+  const inventory = parseInventory(`\uFEFFURL,分類,ID\n${ORIGIN}/,ホーム,x\n${ORIGIN}/a/,実務,y\n"/b",実務\n/c\n`, ORIGIN);
+  assert.deepEqual([...inventory], [['/', 'ホーム'], ['/a', '実務'], ['/b', '実務'], ['/c', null]]);
+  const c = byPageClass([page('/a', 4, 100), page('/', 1, 10)], ['/b', '/c'], inventory);
+  assert.deepEqual([c['実務'].totalAdRevenue, c['実務'].pages, c['実務'].noRow, c['実務'].rpm], [4, 1, 1, 40]);
+  assert.deepEqual([c['分類なし'].noRow, c['分類なし'].rpm, c['ホーム'].pages], [1, null, 1]);
+});
+
+test('_redirects の旧 URL（route の表・固定・動的）は、転送先が一覧にあるときだけ別に数える', () => {
+  const redirects = redirectLookup('# route /docs/x-a /exam/x/a\n/docs/x-* /exam/x/:splat 301\n/category/old /exam/x 301\n');
+  const r = joinInventory([page('/docs/x-a', 1, 1), page('/category/old', 1, 1), page('/docs/x-zzz', 1, 1)], ['/exam/x/a', '/exam/x'], redirects);
+  assert.deepEqual(r.redirected.map((p) => p.page), ['/docs/x-a', '/category/old']);
+  assert.deepEqual(r.outside.map((p) => p.page), ['/docs/x-zzz']);
+  assert.equal(r.matched.length, 0, '旧 URL の値を現行へ足さない');
+});
+
+test('行が無いページは、転送・書き出しなし・noindex・正規 URL・公開日で分け、分からないものは原因未特定のまま', () => {
+  const at = { redirects: redirectLookup('/old /a 301'), startDate: '2026-11-27', endDate: '2026-12-24' };
+  const html = (published, extra = '') => `<link rel="canonical" href="${ORIGIN}/a"/>${extra}<script type="application/ld+json">{"datePublished":"${published}"}</script>`;
+  const reason = (path, h) => noRowReason(path, { ...at, html: h });
+  assert.match(reason('/old', null), /転送元/);
+  assert.match(reason('/a', null), /書き出しにも記事にも無い/);
+  assert.match(noRowReason('/a', { ...at, html: null, publishedAt: '2026-01-01' }), /書き出しが古い/);
+  assert.match(noRowReason('/a', { ...at, html: null, publishedAt: '2026-12-10' }), /途中で公開/);
+  assert.match(reason('/a', `<script type="application/ld+json">{"datePublished": "2026-12-10"}</script>`), /途中で公開/);
+  assert.equal(reason('/a', html('2026-01-01', '<meta name="robots" content="noindex, follow"/>')), 'noindex');
+  assert.match(reason('/b', html('2026-01-01')), /正規 URL/);
+  assert.match(reason('/a', html('2026-12-25')), /後に公開/);
+  assert.match(reason('/a', html('2026-12-01')), /途中で公開/);
+  assert.match(reason('/a', html('2026-01-01')), /原因未特定（期間の前/);
+  assert.match(reason('/a', `<link rel="canonical" href="${ORIGIN}/a"/>`), /公開日が分からない/);
+});
+
+test('適用件数と除外理由: 1 ページは適用か理由 1 つのどちらかに数える', () => {
+  const base = { slug: 'x-guide-a', docGroup: 'guide', category: 'pe-first-stage', career: false, h2Count: 6, bodyLength: 100, toc: true, groupEnd: null };
+  const pages = [base, { ...base, career: true }, { ...base, h2Count: 20 }, { ...base, bodyLength: 9000 }, { ...base, toc: false }, { ...base, docGroup: 'primary' }, { ...base, slug: 'x-guide-r08-answers' }];
+  const r = placementBreakdown('rail-first', pages);
+  assert.equal(r.usedCount, 1);
+  assert.equal(r.usedCount + Object.values(r.excluded).reduce((a, b) => a + b, 0), pages.length);
+  assert.deepEqual(r.excluded, { '転職の記事': 1, '見出しの数が範囲外': 1, 'C3 を優先する': 1, '目次が無い': 1, '案の対象の種類でない': 1, '当日の速報ページ': 1 });
+  const exam = { ...base, slug: 'pe-comprehensive-management-r05-primary' };
+  assert.deepEqual(placementBreakdown('exam-group-end', [exam, { ...exam, groupEnd: 15 }]).excluded, { '安全な位置が無い': 1 });
+});
+
+test('遅れて確定する値: 期間の末尾が 2 日未満なら確定前と言う', () => {
+  assert.equal(provisionalReason('2026-12-24', '2026-12-26'), null);
+  assert.match(provisionalReason('2026-12-25', '2026-12-26'), /確定前/);
+  assert.match(provisionalReason('2026-12-26', '2026-12-26'), /確定前/);
 });
