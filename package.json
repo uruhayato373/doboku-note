@@ -573,6 +573,7 @@
     "compare-note-sales": "node scripts/reports/compare-note-sales.mjs",
     "qualification-receipts": "node scripts/reports/qualification-receipts.mjs",
     "report-product-funnel": "node scripts/reports/report-product-funnel.mjs",
+    "report-sns-funnel": "node scripts/reports/report-sns-funnel.mjs",
     "report-note-body-experiment": "node scripts/reports/report-note-body-experiment.mjs",
     "sales-summary": "node scripts/reports/sales-summary.mjs",
     "sales-attribution": "node scripts/reports/sales-attribution.mjs",
