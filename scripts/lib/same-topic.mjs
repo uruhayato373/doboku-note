@@ -1,5 +1,6 @@
 // 「同じ論点」の判定（scripts/build/build-same-topic-links.mjs と tests/same-topic-links.test.mjs が使う唯一の実装）。
 // 論点は問題文の書き出しにある主題（「〜に関する」「〜について」の前）を正規化した文字列。似た語の部分一致では結ばない。
+import { stripTags } from './strip-markup.mjs';
 import { extractHeadings } from './heading-id.mjs';
 
 const EXPLANATION = /<summary>解答/;
@@ -36,9 +37,8 @@ export function stemOf(asked) {
     .find((l) => l && !/^(?:[<|!#$\[>-]|\*\*[^*]{0,20}\*\*$|出典|問題\d+〜)/.test(l)) ?? '';
 }
 
-export const plain = (text) => text.normalize('NFKC')
-  .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
-  .replace(/<[^>]*>/g, '')
+export const plain = (text) => stripTags(text.normalize('NFKC')
+  .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1'))
   .replace(/[*_「」『』“”"'\s]/g, '')
   .replace(/，/g, ',').replace(/、/g, ',');
 
